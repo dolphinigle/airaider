@@ -152,9 +152,9 @@
   "group": "negotiation",
   "job": "Negotiation (work skill)",
   "id": "negotiation-5",
-  "name": "Orc brewer's agent",
+  "name": "Orc dungeon-gate storekeeper",
   "archetypeFamily": "daddy",
-  "twist": "A warm old orc brewer's agent who ends clan quarrels over beer and good advice.",
+  "twist": "A warm old orc who keeps the general store at a dungeon gate and counts his customers safely back out.",
   "personality": "warm, fatherly, patient, good-humoured",
   "expression": "a broad, crinkle-eyed smile",
   "face": "moss-green skin, a wide, weathered, handsome face with laugh lines and ruddy cheeks, grey-streaked brown hair swept back, a big round grey-streaked beard, bushy brows, hazel eyes, large thick tusks worn smooth with age",
@@ -164,24 +164,24 @@
   "heightCm": 190,
   "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "waistcoat tight over the belly",
-  "clothes": "an ale-amber wool waistcoat buttoned tight over his broad chest and round belly, a cream linen shirt straining at the shoulders with sleeves rolled above thick forearms, a hop-green neckerchief, snug brown wool breeches, hop-green knitted stockings, sturdy brown buckled shoes",
+  "clothingSubtype": "shop apron tight over the belly",
+  "clothes": "a long hop-green canvas shop apron with deep, bulging pockets, tied snugly around the round belly, over a cream linen shirt straining at the shoulders with sleeves rolled above thick forearms, an ale-amber neckerchief, an ale-amber wool waistcoat showing at the sides, snug brown breeches, knitted cream stockings, sturdy buckled shoes",
   "palette": [
    [
-    "ale amber",
-    "#cf8520"
+    "hop green",
+    "#71923b"
    ],
    [
     "cream",
     "#f6e8c8"
    ],
    [
-    "hop green",
-    "#71923b"
+    "ale amber",
+    "#cf8520"
    ]
   ],
-  "kit": "a wooden tasting mug with a foaming head of beer and a notched wooden tally stick",
-  "variant": "mug and tally stick",
-  "work": "Negotiation: brewer's agent, trading ale and settling disputes between buyers at the trading post"
+  "kit": "a crate of torches, coiled rope, iron rations and small lanterns, and a notched wooden tally stick",
+  "variant": "dungeon supplies and tally stick",
+  "work": "Negotiation: keeps the general store at the trading post, selling rope, torches and rations at fair prices"
  }
 ]

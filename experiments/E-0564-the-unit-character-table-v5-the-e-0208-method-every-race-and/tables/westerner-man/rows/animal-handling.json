@@ -124,9 +124,9 @@
   "group": "animal-handling",
   "job": "Animal Handling (work skill)",
   "id": "animal-handling-4",
-  "name": "European boar wrangler",
+  "name": "European showman bullfighter",
   "archetypeFamily": "bad boy",
-  "twist": "A swaggering European boar wrangler who bets on himself and always wins back the herd.",
+  "twist": "A swaggering European bullfighter who bets on himself before every fight and turns his back on the bull to bow.",
   "personality": "cocky, reckless, competitive, charming",
   "expression": "lopsided smirk, chin up, daring eyes",
   "face": "a European face, fair skin sunburnt across the nose and cheekbones, a rough dark gold mohawk with short-cropped sides, half-lidded hazel eyes, thick slanted brows, a broad, slightly crooked nose, a heavy jaw with a cleft chin, light dark-gold stubble",
@@ -135,26 +135,26 @@
   "mark": "",
   "heightCm": 186,
   "bulge": "large",
-  "clothingFamily": "armored, light",
-  "clothingSubtype": "boiled-leather cuirass, sleeveless with deep V-shaped bands, orcish dress",
-  "clothes": "a sleeveless boar-proof cuirass of thick ochre boiled-leather bands, overlapping in deep V shapes down his chest and abs to the waist and held with heavy iron rivets, buckled shut at both sides, a raised leather collar set with tusk-cream boar tusks, bare thick arms, broad iron-studded leather bracers, a wide iron-plated belt with nothing hanging from it, tight bramble-purple wool trousers, heavy iron-capped brown boots",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, embroidered bullfighter's jacket",
+  "clothes": "a tight, waist-short bramble-purple bullfighter's jacket thick with gold embroidery, its stiff shoulders heavy with gold braid, worn open over his bare sunburnt chest and hard abs, a narrow black neck ribbon, a snug gold waistband with nothing hanging from it, tight bramble-purple wool trousers with a line of gold embroidery down each outer leg, white stockings and flat black slippers",
   "palette": [
-   [
-    "ochre hide",
-    "#c07f22"
-   ],
    [
     "bramble purple",
     "#6a2a6a"
    ],
    [
-    "tusk cream",
-    "#ead9b8"
+    "bright gold",
+    "#e3b341"
+   ],
+   [
+    "cape scarlet",
+    "#d3202c"
    ]
   ],
-  "kit": "a stout wooden capture pole with a rope noose, a spiked iron boar collar on a short chain",
-  "variant": "capture noose pole",
-  "work": "animal handling: herds and pens the war boars at the livestock yard",
+  "kit": "a wide scarlet cape with a gold lining and a long, thin, straight sword with a small red-wrapped hilt",
+  "variant": "red cape and thin sword",
+  "work": "Animal Handling: feeds, trains and pens the fighting bulls at the livestock yard",
   "heritage": "european",
   "skin": "fair",
   "dress": "orcish",

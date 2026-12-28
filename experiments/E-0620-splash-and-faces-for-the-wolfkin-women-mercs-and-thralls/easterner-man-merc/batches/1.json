@@ -345,22 +345,23 @@
  },
  {
   "id": "lore-3",
-  "plan": "Smiling genealogist chooses who joins the family tree",
-  "kind": "attitude",
-  "shape": "sit",
+  "plan": "Smiling tea master whisking between two glowering lords",
+  "kind": "quiet",
+  "shape": "kneel or crouch",
   "low": true,
   "eyes": "viewer",
-  "pose": "He sits with the painted family scroll across his knees, brush hovering over one tiny portrait, smiling pleasantly at the viewer",
-  "place": "On a rainy afternoon, in a timber archive lined with scroll shelves.",
-  "out": "a floor-length dove-grey pleated clerk's gown closed to the neck with long straight sleeves, a long orchid-purple stole down the front, a thin black cord belt, a soft black cap, black cloth shoes",
-  "kit": "a long painted family-tree scroll and a fine brush",
-  "look": "fair skin, clean-shaven, sleek short black hair tucked under a soft black cap, dark upturned eyes curved into crescents",
+  "pose": "He kneels between two glowering lords, unhurriedly whisking a bowl of bright green tea, his crescent-eyed smile turned to the viewer.",
+  "place": "On a rainy afternoon, in a quiet bamboo tea room with paper windows.",
+  "out": "a plain rice-white silk robe with a crossed collar and sleeves tied back, a long sleeveless moss-green overrobe to the ankles, a flat tea-brown sash with a folded linen cloth, a soft black cap, black cloth shoes",
+  "kit": "a dark glazed tea bowl, bamboo whisk, lidded tea caddy",
+  "look": "fair skin, dark upturned eyes, thin arched brows, sleek black hair tucked under a soft black cap",
   "faces": [
-   "head tilted, comparing your nose",
-   "lips tucked in, swallowing a secret",
-   "smile dropped, eyes coldly narrowed",
-   "smile upside down, eyes darting sideways"
-  ]
+   "a smooth, closed-lip smile",
+   "eyes curved into happy crescents",
+   "smile fixed, dark eyes opened",
+   "thin brows up, smile slipped"
+  ],
+  "ears": ""
  },
  {
   "id": "nature-2",

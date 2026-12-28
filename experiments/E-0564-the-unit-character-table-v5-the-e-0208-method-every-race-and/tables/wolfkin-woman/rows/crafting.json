@@ -76,9 +76,9 @@
   "group": "crafting",
   "job": "Crafting (work skill)",
   "id": "crafting-3",
-  "name": "Wolfkin bowl turner",
+  "name": "Wolfkin goddess sculptor",
   "archetypeFamily": "brat",
-  "twist": "A smug, spoiled wolfkin bowl turner who works a pole lathe and insists her bowls are the finest.",
+  "twist": "A smug wolfkin sculptor who carves marble goddesses with her own face and says no better model could be found.",
   "personality": "smug, spoiled, sharp-tongued, skilled, proud",
   "expression": "a smug half-smile with her chin tilted up",
   "face": "a round-cheeked adult face with fair pink skin, a short upturned nose, full pouting lips and a dimple in one cheek; narrow teal eyes under thin raised brows; honey-blonde hair in one high side ponytail of big bouncing curls, with a short swept fringe; small tawny wolf ears with dark tips",
@@ -87,8 +87,8 @@
   "mark": "",
   "heightCm": 163,
   "clothingFamily": "revealing",
-  "clothingSubtype": "laced bodice with a short ruffled skirt",
-  "clothes": "a firm lilac-pink bodice laced up the front with maple-brown cord and cut low to show cleavage, short puffed mint-cream sleeves, a short ruffled lilac-pink skirt over mint-cream bloomers, a maple-brown leather belt hung with a small tool roll, and laced maple-brown ankle boots; shoulders, upper chest and legs show",
+  "clothingSubtype": "one-shouldered draped short dress",
+  "clothes": "a short lilac-pink dress draped like a statue's gown, pinned on one shoulder with a gilt brooch and gathered under a firm laced maple-brown leather bodice, low at the neckline, over fitted cream shorts, a small maple leather tool apron on one hip, gilt laurel leaves in the hair, laced sandals to the knee; one shoulder, arms and legs show, dusted with marble",
   "palette": [
    [
     "lilac pink",
@@ -99,13 +99,13 @@
     "#a0602d"
    ],
    [
-    "mint cream",
-    "#dff2e3"
+    "laurel gilt",
+    "#e2bd55"
    ]
   ],
-  "kit": "a set of long-handled hook and gouge turning chisels and a polished maple-wood bowl",
-  "variant": "turning chisels",
-  "work": "Crafting: turns wooden bowls, cups and platters on a pole lathe in the workshop"
+  "kit": "a small beechwood mallet, a fine finishing chisel, and a knee-high marble goddess statuette still rooted in its block",
+  "variant": "finishing chisel and statuette",
+  "work": "Crafting: carves marble goddesses and fine statuettes in the workshop"
  },
  {
   "kind": "merc",

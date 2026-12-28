@@ -361,21 +361,21 @@
  },
  {
   "id": "lore-4",
-  "plan": "calmly forcing a cursed casket shut",
-  "kind": "movement",
-  "shape": "brace or block",
+  "plan": "Potion seller already holding the bottle you need",
+  "kind": "attitude",
+  "shape": "lean",
   "low": false,
   "eyes": "viewer",
-  "pose": "She slams the casket lid down against a burst of green light, coat flying, calmly smiling, her face and eyes on the viewer",
-  "place": "At night, in a vaulted museum cellar with iron-barred shelves.",
-  "out": "a plain matte black woven bodysuit closed from neck to ankle, a long verdigris wool coat worn open with ivory embroidered edges, a narrow black belt, elbow-length ivory gloves, flat black knee boots",
-  "kit": "an iron-banded ivory casket leaking green light",
-  "look": "dusky violet-grey skin, white hair in a long braid coiled at the nape, one smooth cheek lock, glowing green eyes",
+  "pose": "She leans over her counter tray of glowing potions, holding one shining bottle beside her cheek, smiling small and knowingly at the viewer.",
+  "place": "At night, in a vaulted stone cellar shop with shelves of glowing bottles.",
+  "out": "a close-fitted obsidian-black wool sheath dress, closed high at the neck and falling to the ankle, long tight buttoned sleeves, an old-ivory linen shop apron holding amber vials, an amber collar drop, flat black ankle boots",
+  "kit": "a wooden tray of round, glowing, corked potion bottles",
+  "look": "dusky violet-grey skin, glowing green almond-shaped eyes, dark plum lips, white hair in a long braid coiled low at the nape, one smooth lock beside her cheek",
   "faces": [
-   "closed lips, unreadable eyes",
-   "tiny smile, private joke",
-   "green eyes flaring, face still",
-   "smile slips, glow dims"
+   "a small, closed-lipped smile",
+   "eyes glinting with secret amusement",
+   "a slow, chilling head tilt",
+   "glowing eyes flicked wide"
   ],
   "ears": "pointed ears"
  },

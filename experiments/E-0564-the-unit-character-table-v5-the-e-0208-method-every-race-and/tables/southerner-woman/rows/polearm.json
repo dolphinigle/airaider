@@ -82,9 +82,9 @@
   "group": "polearm",
   "job": "Polearm (Melee fighting style)",
   "id": "polearm-3",
-  "name": "Island club-spear fighter",
+  "name": "Island feast valkyrie",
   "archetypeFamily": "tomboy",
-  "twist": "A laughing Island fighter who swings a hardwood club-spear and is one of the lads in every brawl.",
+  "twist": "A merry Island valkyrie who picks the bravest fighters off the battlefield and personally pours the first drink at their feast.",
   "personality": "easy-going, bold, sporty, generous",
   "expression": "a wide, toothy grin",
   "face": "a Polynesian islander face, sun-tanned skin, wavy dark brown hair piled in a messy bun, hazel eyes, a broad soft nose, high wide cheekbones, thick brows",
@@ -93,8 +93,8 @@
   "mark": "",
   "heightCm": 170,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "chest wrap and trunks",
-  "clothes": "sun-yellow tapa-print chest wrap tied at the back, bare midriff, short navy sailcloth trunks with a white rope belt, white cord anklets, bare feet",
+  "clothingSubtype": "chest wrap and mail skirt",
+  "clothes": "a polished bronze cap-helmet with short white seabird wings, a sun-yellow tapa-print chest wrap tied at the back, a short cape of white feathers over the shoulders, bare midriff, a short skirt of bright bronze mail over navy sailcloth trunks, a white rope belt, bronze forearm guards, white cord anklets, bare feet",
   "palette": [
    [
     "sunshine",
@@ -105,13 +105,13 @@
     "#1d2e4f"
    ],
    [
-    "white",
+    "seabird white",
     "#fafafa"
    ]
   ],
-  "kit": "a long hardwood club-spear with a flat bladed head and a pointed butt",
-  "variant": "hardwood club-spear",
-  "work": "crafting: splits and planes planks for the boatsheds",
+  "kit": "a long hardwood spear with a broad shining bronze head, and a carved drinking horn on a rope loop",
+  "variant": "long bronze-headed spear",
+  "work": "crafting: splits and planes planks for the boatsheds and the long feast tables",
   "heritage": "beach",
   "skin": "tanned",
   "dress": "southern"

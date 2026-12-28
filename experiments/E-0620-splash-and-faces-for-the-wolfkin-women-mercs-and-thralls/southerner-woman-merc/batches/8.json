@@ -364,22 +364,23 @@
  },
  {
   "id": "negotiation-4",
-  "plan": "Whipping her silk away from an ill-mannered prince",
-  "kind": "movement",
-  "shape": "turn",
-  "low": false,
+  "plan": "Haughty appraiser demanding that the fake gem apologise",
+  "kind": "attitude",
+  "shape": "sit",
+  "low": true,
   "eyes": "viewer",
-  "pose": "She whirls, whipping a long crimson silk out of a rude prince's hands as he tumbles, her cool, disdainful eyes on the viewer.",
-  "place": "In bright late-morning light, in a silk warehouse with carved teak pillars and tall shelves.",
-  "out": "a skin-close royal-purple silk qipao to the knee, gold-brocade mandarin collar closed to the neck, gold frog buttons, short cap sleeves, side slits, sheer ivory silk stockings, gold-embroidered cloth shoes",
-  "kit": "a gilt-edged leather ledger and a heavy gold seal ring",
-  "look": "fair wheat-toned skin, sleek black hair pinned high in a polished knot with gold pins, kohl-lined dark eyes, arched brows, a small gold nose stud",
+  "pose": "She sits regally behind her velvet tray, holding a dull fake gem away in gold tweezers, chin raised, looking disdainfully at the viewer.",
+  "place": "On a sunny morning, in a carved sandstone trading house with latticed windows.",
+  "out": "a magenta silk sari with a broad gold border, wrapped at the hips to the ankles and draped over one shoulder, a fitted gold brocade blouse, white silk elbow gloves, a slim gold belt, gold-embroidered slippers",
+  "kit": "a velvet tray of glowing rings and slender gold tweezers",
+  "look": "fair wheat-toned skin, kohl-lined dark eyes, a round gold loupe over one eye, small gold nose stud, sleek black hair in a high polished knot with gold pins",
   "faces": [
-   "chin raised, coolly unimpressed",
-   "a tiny, gracious, superior smile",
-   "an icy glare down her nose",
-   "scandalised, brows high, lips pursed"
-  ]
+   "a cool look down her nose",
+   "a tiny, regal, satisfied smile",
+   "sharp brows arched, lips pinched",
+   "loupe eye huge with outrage"
+  ],
+  "ears": ""
  },
  {
   "id": "smithing-3",

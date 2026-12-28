@@ -115,22 +115,23 @@
  },
  {
   "id": "lightning-1",
-  "plan": "storm mage sweeps lightning around her like silk",
-  "kind": "movement",
-  "shape": "cast",
+  "plan": "Strolling down a lightning bolt to praise tired soldiers",
+  "kind": "attitude",
+  "shape": "walk",
   "low": false,
   "eyes": "viewer",
-  "pose": "She sweeps her wand wide and a great ribbon of lightning whips around her, smiling warmly with her eyes on the viewer.",
-  "place": "At dusk, in a thunderstorm, on a grassy sea cliff with standing stones.",
-  "out": "a storm-violet silk corset-coat, close-boned, low curved neckline, tall gold leaf collar, long tight sleeves, two long tails lined in silver, violet hose with silver branching embroidery, silver heeled ankle boots",
-  "kit": "a slim silver wand with a leaf-shaped tip",
-  "look": "fair clear skin, long loose wavy lilac-blond hair past the shoulders, kind violet eyes, pale arched brows, full soft lips",
+  "pose": "She walks down a bolt of pale lightning like a staircase, spear upright, cape streaming, smiling softly, eyes on the viewer.",
+  "place": "At rainy daybreak, on a grey fjord shore, weary soldiers beside a beached longship.",
+  "out": "an open-faced silver winged helmet, a boned silver mail corset over a storm-violet silk sheath dress split to mid-thigh, a long pale violet cape with gold leaf clasps, long silver gloves, heeled silver boots",
+  "kit": "a slender silver spear, pale lightning branching from its leaf-shaped tip",
+  "look": "fair, clear skin, long loose lilac-blond hair in smooth waves past her shoulders, kind violet eyes, pale brows, full soft lips",
   "faces": [
-   "eyes lifted, listening for thunder",
-   "beaming upward, squinting into brightness",
-   "smile gone, brows dark as thunderclouds",
-   "blinking hard, hair floating with static"
-  ]
+   "a soft, knowing smile",
+   "a warm, crinkle-eyed laugh",
+   "a calm, disappointed gaze",
+   "parted lips, brows lifted gently"
+  ],
+  "ears": ""
  },
  {
   "id": "melee-natural-or-beast-2",

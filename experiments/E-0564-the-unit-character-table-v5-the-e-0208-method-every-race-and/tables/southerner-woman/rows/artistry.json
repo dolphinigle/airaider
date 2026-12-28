@@ -4,9 +4,9 @@
   "group": "artistry",
   "job": "Artistry (work skill)",
   "id": "artistry-1",
-  "name": "Desert sword dancer",
+  "name": "Desert belly dancer",
   "archetypeFamily": "femme fatale",
-  "twist": "A sultry Desert dancer who spins in coin-belt silks and holds the tavern breathless.",
+  "twist": "A sultry Desert belly dancer who can silence a tavern with one shake of her coins and enjoys making it wait.",
   "personality": "sultry, poised, teasing, self-assured",
   "expression": "a slow half-lidded smile over kohl-dark eyes",
   "face": "a Desert face with warm tanned skin, long dark eyes lined thick with kohl, arched black brows, a straight high-bridged nose, full wine-tinted lips, waist-length glossy black waves with a thin gold chain across the brow",
@@ -15,25 +15,25 @@
   "mark": "",
   "heightCm": 171,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "rosette-patterned bandeau with a bell-tassel skirt",
-  "clothes": "a wine silk bandeau woven with a gold leopard-rosette pattern, tied behind with long teal silk ribbons, a short skirt of hanging teal silk tassels each tipped with a tiny gold bell over wine silk shorts, gold armlets and belled anklets, bare midriff and arms",
+  "clothingSubtype": "coin-edged halter top with a veil skirt",
+  "clothes": "a teal silk halter top woven with a gold leopard-rosette pattern and edged with small gold coins, a wide hip scarf sewn with rows of large gold coins, slung low beneath her bare rounded midriff, a floor-length skirt of layered coral veils parting at both thighs over teal silk shorts, a sheer coral veil looped from wrist to wrist, coiled gold armlets and bare feet with gold anklets",
   "palette": [
    [
-    "wine",
-    "#7a1f3d"
+    "teal",
+    "#158b8b"
    ],
    [
     "gold",
     "#e0ae2b"
    ],
    [
-    "teal",
-    "#158b8b"
+    "coral veil",
+    "#f0806a"
    ]
   ],
-  "kit": "a slim curved dancing sabre and a coin-hung tambourine",
-  "variant": "sword dance",
-  "work": "Artistry: sword dancing for the tavern crowd",
+  "kit": "a long sheer coral dancing veil with coin-weighted corners and two pairs of small brass finger cymbals",
+  "variant": "veil and finger cymbals",
+  "work": "Artistry: belly dancing for the evening crowd in the tavern",
   "heritage": "desert",
   "skin": "tanned",
   "dress": "catfolk"

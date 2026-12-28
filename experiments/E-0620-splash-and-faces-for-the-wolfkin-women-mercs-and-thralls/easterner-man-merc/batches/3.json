@@ -286,22 +286,23 @@
  },
  {
   "id": "crafting-1",
-  "plan": "Shyly smoothing a sled runner by hand",
+  "plan": "Huge shy sculptor polishing a sleeping marble bear warm",
   "kind": "quiet",
   "shape": "sit",
   "low": true,
   "eyes": "away",
-  "pose": "He sits with a curved sled runner across his lap, gently shaving it smooth, smiling shyly with his eyes lowered to the wood.",
-  "place": "On a snowy afternoon, in a log workshop full of wood shavings and firelight.",
-  "out": "a thick snow-white fur collar over both shoulders, bare chest, a wide russet leather belt with carved bone plates, a heavy knee-length pine-green hide kilt, russet wrist wraps, fur-topped hide boots",
-  "kit": "a two-handled drawknife and curved wooden sled runners",
-  "look": "light tan skin, long black hair in one thick braid over the shoulder, gentle dark brown eyes, thick straight brows, clean-shaven",
+  "pose": "He sits cradling the sleeping marble bear in his lap, polishing its back tenderly, smiling shyly down at it with lowered eyes.",
+  "place": "On a snowy evening, beside a glowing brazier in a timber carving shed.",
+  "out": "a folded snow-white cloth band round the brow, a bare chest dusted with stone, a long pine-green hide apron from the waist, loose dark pine trousers, a wide russet belt with bone plates, fur-topped hide boots",
+  "kit": "a polishing stone and a melon-sized sleeping marble bear",
+  "look": "light tan skin, gentle dark brown eyes, thick straight brows, clean-shaven, long black hair in one thick braid over the shoulder, tied with russet cord",
   "faces": [
-   "lowered eyes, a soft mouth",
+   "a soft gaze, eyes lowered",
    "a shy, blushing smile",
-   "quiet frown, brows heavy, lips firm",
-   "a timid, wide-eyed blink"
-  ]
+   "a quiet, wounded frown",
+   "round eyes, lips softly parted"
+  ],
+  "ears": ""
  },
  {
   "id": "doctor-5",

@@ -421,21 +421,22 @@
  },
  {
   "id": "tailoring-5",
-  "plan": "Yanking a bright stitch tight through heavy leather",
-  "kind": "movement",
-  "shape": "work with the hands",
-  "low": false,
+  "plan": "Saddler astride her stand, showing how badly you sit",
+  "kind": "attitude",
+  "shape": "sit",
+  "low": true,
   "eyes": "viewer",
-  "pose": "She yanks waxed yellow thread tight through a heavy leather coat, awl in her other fist, smirking crookedly, eyes on the viewer",
-  "place": "On a rainy evening, at a scarred bench in a cramped timber tailor's shop.",
-  "out": "a sleeveless mid-thigh jerkin-dress of oxblood and gunpowder-grey leather patches with acid-yellow stitching, closed to a high collar, steel side buckles, grey leather wrist guard, dark grey hose, knee-high oxblood boots",
-  "kit": "a wooden-handled leather awl and acid-yellow waxed thread",
-  "look": "olive skin, choppy shoulder-length scarlet hair swept to one side, sharp green eyes, uneven spiky black horns, small fang, steel ear studs; wings: scarred spiky black bat wings folded loosely behind her shoulders",
+  "pose": "She sits astride her new saddle on its wooden stand, pointing her awl at the viewer with a crooked, challenging smirk.",
+  "place": "On a sunny morning, in a brick leather workshop hung with harness.",
+  "out": "a sleeveless saddle-tan leather bodice laced shut with acid-yellow cord over a cobalt-blue linen undershirt, a leather wrist cuff, close cobalt wool breeches with tan patches, a short scarred-hide half-apron, tall buckled tan boots",
+  "kit": "a padded saddle on a stand, an awl, yellow thread",
+  "look": "olive skin, green eyes with slit pupils, choppy scarlet shoulder-length hair swept to one side, uneven spiky black horns, a small pointed fang, steel ear studs",
   "faces": [
-   "a crooked, challenging smirk",
-   "a rough, fang-out grin",
-   "chin out, teeth bared",
-   "a scowl knocked wide open"
-  ]
+   "one brow cocked, unimpressed",
+   "a crooked, one-fanged smirk",
+   "fang bared, slit pupils thin",
+   "scarlet fringe blown up, gaping"
+  ],
+  "ears": ""
  }
 ]

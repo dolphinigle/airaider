@@ -324,22 +324,23 @@
  },
  {
   "id": "lore-2",
-  "plan": "Telling a sea-monster tale from her hammock",
+  "plan": "Shopkeeper in her hammock, letting you serve yourself",
   "kind": "attitude",
   "shape": "lie",
   "low": true,
   "eyes": "viewer",
-  "pose": "She sprawls in a net hammock, tankard on her belly, one hand clawed like a sea monster, her sleepy smile on the viewer",
-  "place": "On a rainy, sleepy afternoon, on a tavern's covered porch over the water.",
-  "out": "a cream ruffled cotton blouse worn off both shoulders, a laced turquoise waist cincher, a long rum-brown wrap skirt slit to mid-thigh and draped over her legs, a turquoise scarf, bare feet",
-  "kit": "a dark rum bottle and a pewter tankard",
-  "look": "warm brown skin, long curly black hair tied up in the scarf, dark heavy-lidded eyes, a broad soft nose, full lips",
+  "pose": "She lies stretched in her hammock above the brimming basket, dangling a ripe mango toward the viewer with a lazy, half-lidded smile.",
+  "place": "On a hot afternoon, on the palm-thatched porch of a beachside shop.",
+  "out": "a cream ruffled cotton blouse worn off both shoulders, a short turquoise half-apron, a long mango-orange wrap skirt with cream leaves covering her hips and thighs, a small-shell necklace, a plaited palm-straw bracelet",
+  "kit": "a wide basket of mangoes and rum, a brass scale",
+  "look": "warm brown skin, dark heavy-lidded eyes, full lips, long curly black hair tied up in a turquoise scarf, bare feet",
   "faces": [
-   "head leaned back, mid-story, brows raised",
-   "silent wheezing laugh, eyes watering",
-   "lips pushed out, slow headshake",
-   "story stopped, mouth open, blinking sideways"
-  ]
+   "a lazy, half-lidded smile",
+   "a slow, wry chuckle",
+   "one unimpressed, lifted eyelid",
+   "sleepy eyes suddenly wide open"
+  ],
+  "ears": ""
  },
  {
   "id": "nature-1",

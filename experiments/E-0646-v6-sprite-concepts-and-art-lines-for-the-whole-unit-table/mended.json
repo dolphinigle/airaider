@@ -146,7 +146,24 @@
 "celebrate": "He hovers just off the ground on flapping wooden clockwork wings, crowing with triumph."
 },
 "catkin-man/crafting-3": {
-"rest": "He slouches against a small half-carved wooden lady, elbow on her head, yawning rudely."
+"rest": "He sits slumped on a marble block, picking stone chips out of his tail, half asleep.",
+"who": "Muscular tiger catkin man with orange striped fur, side-swept blond hair, a long ringed tail, a violet breechclout, a round mallet and a marble nobleman's head",
+"idle": "He leans one elbow on top of the marble nobleman's head, mallet dangling, smirking lazily.",
+"sad": "He turns the marble nobleman's face away from him, shoulders sagging and ears flat.",
+"leisure": "He scratches a rude big-nosed caricature onto a slate, snickering at his own drawing.",
+"talk": "He holds his chisel under his nose as a noble's moustache, chatting with mock grandeur.",
+"angry": "He knocks the nose clean off the marble nobleman with his mallet, snarling.",
+"surprised": "He clutches his slipping breechclout at both hips, tail bristling straight up, eyes wide.",
+"torn": "breechclout ripped short with one side unlaced, chest strap snapped, neckerchief shredded",
+"celebrate": "He lifts the marble nobleman's head in both hands and smooches its cold lips.",
+"a": "He crouches before a straw training dummy in a crooked paper crown, dipping his brush low, smirking.",
+"b": "He springs up, brush flung wide, finishing a huge curly moustache on the crowned straw dummy, gleeful.",
+"other": "",
+"windup": "He crouches twisted away to the left, mallet drawn far back behind him, grinning.",
+"attack": "He swings the mallet up from the floor to the right, his whole body stretched behind it.",
+"carry": "Marble head under left arm, mallet in tail",
+"swing": "right",
+"grip": "right hand"
 },
 "catkin-man/crafting-5": {
 "rest": "He soaks his sore backside in a half-barrel of water, overalls and all, feet dangling out, groaning happily."
@@ -1921,8 +1938,24 @@
 "rest": "She dozes in a hanging seat of knotted sailcloth, one foot trailing, tail swinging, content."
 },
 "catkin-woman/negotiation-4": {
-"rest": "She dozes sitting up inside an open wool sack, only her head showing, snug.",
-"leisure": "She hangs a currant bun from her brass scale's hook and reads its weight, tickled."
+"rest": "She sits on a stool rubbing her stiff neck, seven heavy charms hanging from it.",
+"leisure": "She counts the leaves of a clover with one careful fingertip, ears pricked forward.",
+"who": "Catkin woman, hourglass figure, light brown skin, calico cat ears and long tail, two hip-long chestnut braids, clover-green dress, apron pinned with charms",
+"idle": "She opens her folding charm board with both hands, smiling small and sincerely over it.",
+"sad": "She holds a horseshoe upside down in both hands and looks at it, ears drooping.",
+"talk": "She counts on her raised fingers as she speaks, ears forward, earnest and honest.",
+"angry": "She sets one charm down firmly on a small table, tail bristling, frowning.",
+"surprised": "She gasps behind the raised charm board, charms flying off, tail bristling and ears flat.",
+"torn": "skirt split up one thigh, one sleeve ripped off, apron in tatters",
+"celebrate": "She kisses the horseshoe pendant held in both hands, eyes shut, tail straight up.",
+"a": "She raises a small hammer beside her ear, a clover-garlanded mule's hoof clamped between her knees, careful.",
+"b": "She bends low and taps the horseshoe onto the clover-garlanded mule's hoof between her knees, warmly satisfied.",
+"other": "",
+"windup": "She leans away to the left, whirling the iron horseshoe high behind her on its cord.",
+"attack": "She swings the horseshoe out to the right on its taut cord, braids flying, determined.",
+"carry": "Board under left arm, right hand clasping pendant",
+"swing": "none",
+"grip": "right hand"
 },
 "catkin-woman/polearm-1": {
 "a": "She slips one ranseur prong under the rim of a huge plumed helmet on a strutting thrall, expressionless.",
@@ -2564,9 +2597,24 @@
 "other": "thrall"
 },
 "catkin-woman/weapon-and-shield-2": {
-"a": "She peeks over her lion shield at the thrall standing at attention, sword low, mischievous.",
-"b": "She thrusts the golden lion's head at the thrall, who jumps back, roaring boldly.",
-"other": "thrall"
+"a": "She draws her golden lion shield back, spear upright, as a timid recruit lifts a wooden sword, encouraging.",
+"b": "She shoves the lion shield forward into the recruit's swinging wooden sword, spear upright, roaring proudly.",
+"other": "recruit",
+"who": "Tanned lion catkin woman with a strong hourglass build, a huge golden mane, winged half-helm, scarlet cloak and round golden lion-head shield",
+"idle": "She stands tall with her spear planted, lion shield on her forearm, smiling fearlessly ahead.",
+"sad": "She bows her head until her forehead rests against the lion shield's brow, tail hanging.",
+"leisure": "She combs out her great mane, admiring herself in the back of her propped-up shield.",
+"rest": "She sits on her shield, happily eating stew from her upturned winged helm.",
+"talk": "She points her spear onward to the right and calls out bravely, cloak flying.",
+"angry": "She beats her spear shaft against her shield, head thrown forward in a full roar.",
+"surprised": "She hides her torn scale mail behind the lion shield, tail bristling, eyes round.",
+"torn": "scale mail burst open at the waist, battle skirt and cloak in tatters",
+"celebrate": "She hoists the lion shield overhead in both hands like a rising sun, laughing.",
+"windup": "She coils back to the left behind her lion shield, spear raised high, grinning fiercely.",
+"attack": "She rams the lion shield far out to the right, spear thrusting in right behind it.",
+"carry": "Spear on the right shoulder, shield on back",
+"swing": "left",
+"grip": "one weapon in each hand"
 },
 "catkin-woman/weapon-and-shield-3": {
 "a": "She holds a smoking wine-red goblet out to a kneeling thrall, white shield on her arm, earnest smile.",
@@ -3215,8 +3263,24 @@
 "rest": "He reclines on one elbow beside his hoe, idly sniffing a rose, tired and half asleep."
 },
 "dragonkin-man/negotiation-1": {
-"rest": "He perches on his lacquer box, discreetly slipping a dumpling under the edge of his mask.",
-"surprised": "He snaps both wings shut around his torn silk coat, eyes wide behind his crooked mask."
+"rest": "He sits on a small chest, warming his gloved hands over a candle stub.",
+"surprised": "He reels back holding his slipping mask on with one hand, jaw open, tail rigid.",
+"who": "Dragonkin man, tall and broad-shouldered, iridescent black scales, straight horns with pearl bands, bronze half-mask, glowing white eyes, knee-long black silk coat, plum apron",
+"idle": "He holds a lit candlestick beside his bronze mask, smiling faintly at the viewer.",
+"sad": "He pinches out his candle with two gloved fingers, head bowed over the smoke.",
+"leisure": "He winds the clockwork bird and holds it close to his head, listening, delighted.",
+"talk": "He draws something small under a velvet cloth from his sleeve, bowing slightly, secretive.",
+"angry": "He leans in over his low candle, lit from below, eyes narrowed, tail raised.",
+"torn": "silk coat in tatters, open over the chest, one glove and sleeve shredded",
+"celebrate": "He opens his cupped hands and a bronze moth flies up, smiling softly after it.",
+"a": "He leans back beside a small icicle-hung water pump, lifting his mask's chin with two fingers, cheeks puffed, composed.",
+"b": "He bows forward under the raised mask, breathing a curling flame over the dripping little water pump, coolly focused.",
+"other": "",
+"windup": "He turns away to the left, the bronze key chain swung back high over his shoulder.",
+"attack": "He lashes the key chain out to the right at full stretch, coat and tail streaming.",
+"carry": "Candlestick raised in right hand, tray on left",
+"swing": "none",
+"grip": "right hand"
 },
 "dragonkin-man/negotiation-2": {
 "rest": "He leans back on his own thick tail like a chair, dabbing his neck with silk, weary.",
@@ -3295,10 +3359,24 @@
 "other": "thrall"
 },
 "dragonkin-man/single-weapon-2": {
-"a": "He holds his nicked broad sword just above a spinning grindstone, one foot on the treadle, grave.",
-"b": "He leans in and presses the blade to the grindstone, orange sparks fountaining past him, solemnly steadfast.",
-"other": "",
-"rest": "He sits on a low stone, both wings wrapped round him like a blanket, sipping broth, weary."
+"a": "He lowers his sword flat beneath a thrall's drooping arm, a full bucket hanging from it, grave.",
+"b": "He raises the flat blade, lifting the thrall's arm and bucket back to shoulder height, sternly patient.",
+"other": "thrall",
+"rest": "He dozes on his feet, both hands folded on the pommel of his upright sword, chin sunk.",
+"who": "Dragonkin man, massive and broad-shouldered, ash-black scales, one horn snapped, left eye scarred shut, dented steel helmet, mail shirt, blue armband, plain sword",
+"idle": "He stands square behind his grounded sword, both hands on the pommel, calm and watchful.",
+"sad": "He presses his forehead to the frayed blue armband on his raised arm, grieving quietly.",
+"leisure": "He whittles a little wooden knight with a small knife, smiling faintly at it.",
+"talk": "He speaks gravely with his dented helmet held to his chest, head slightly bowed.",
+"angry": "He draws a hand's width of blade from the scabbard at his hip, staring coldly.",
+"surprised": "He throws up an arm to guard his blind side, jaw open, torn mail sliding off.",
+"torn": "mail shirt and padded coat, split open and hanging off one shoulder",
+"celebrate": "He lifts the upright sword's hilt to his lips in salute, standing tall and proud.",
+"windup": "He draws back to the left, the sword upright high above his shoulder, grimly calm.",
+"attack": "He steps deep to the right and brings the sword straight down at full reach.",
+"carry": "Sheathed sword in the left hand",
+"swing": "right",
+"grip": "right hand"
 },
 "dragonkin-man/single-weapon-3": {
 "a": "He draws back his flame-tipped rapier before a straw dummy wearing an unlit candle, eyes sparkling.",
@@ -4779,9 +4857,24 @@
 "leisure": "She buttons a tiny quilted jacket round a small teapot, smiling fondly."
 },
 "dragonkin-woman/tailoring-5": {
-"a": "She rears back before a small unlit iron brazier, fists on hips, cheeks puffed full, defiant.",
-"b": "She thrusts her head forward and blows bright flame into the small iron brazier, which blazes up, fiercely gleeful.",
-"other": ""
+"a": "She is tugged forward, arms stretched along the lead rope, as a small sitting donkey leans away, snarling.",
+"b": "She throws herself backward, rope hauled to her chest, the small sitting donkey sliding toward her, triumphant.",
+"other": "",
+"who": "Dragonkin woman, sporty and strong, with choppy scarlet hair, uneven spiky black horns, a spiked black dragon tail and a padded leather saddle",
+"idle": "She leans one elbow on her saddle on its stand, twiddling her awl with a challenging smirk.",
+"sad": "She sits with a saddle flap on her lap, picking out old stitches, tail limp.",
+"leisure": "She pulls her tail round in front of her and polishes its spikes with a rag, pleased.",
+"rest": "She sleeps face down across the saddle on its stand, arms, legs and tail dangling.",
+"talk": "She slouches like a bad rider and jabs a thumb at her own bent back, mocking.",
+"angry": "She bites through a taut yellow thread stretched from her fist, glaring, tail lashing.",
+"surprised": "She clutches the saddle to her chest with both arms, gaping, tail shooting straight up.",
+"torn": "the leather bodice burst open at its laces, one breeches leg ripped at the thigh",
+"celebrate": "She rides her saddle like a bucking horse, one arm swinging high, whooping.",
+"windup": "She leans far back to the left, the saddle swung up behind her by its strap.",
+"attack": "She lunges right and slams the saddle down at the full length of its strap, snarling.",
+"carry": "Saddle over the right shoulder, awl in the left hand",
+"swing": "left",
+"grip": "both hands"
 },
 "dragonkin-woman/thrall-alchemy-1": {
 "rest": "She kneels neatly on a cushion, pretending to doze, one eye open and watching."
@@ -5428,11 +5521,24 @@
 "rest": "He lies on his side, head propped on one hand, lazily picking his teeth with a skewer."
 },
 "easterner-man/crafting-1": {
-"a": "He squats under a small tent's sagging ridge pole, shoulder against it, teacup held level, gentle.",
-"b": "He stands tall, the small tent's ridge pole lifted on his shoulder, sipping his tea, serene.",
+"a": "He squats low with a grey-muzzled old donkey draped across his shoulders, holding its legs gently, patient.",
+"b": "He stands up tall with the grey-muzzled old donkey across his shoulders, its ears flying up, smiling softly.",
 "other": "",
-"leisure": "He slides a thumb-sized wooden sled down his huge forearm, smiling shyly as it goes.",
-"talk": "He holds a sled runner out level at arm's length, softly explaining its bend to somebody."
+"leisure": "He lets a tiny snail climb along his huge raised finger, holding still in wonder.",
+"talk": "He speaks softly to the right, one dusty finger raised, the other hand resting on his mallet.",
+"who": "Huge, massively muscled Korean man with one thick black braid, a white brow band, a bare stone-dusted chest, a long green apron and a small sleeping marble bear",
+"idle": "He cradles the small sleeping marble bear in one massive arm, smiling shyly down at it.",
+"sad": "He lifts the marble bear and rests his forehead against its forehead, eyes closed.",
+"rest": "He sits dozing with his chin on his chest, leaning back on a square marble block, mallet loose in his lap.",
+"angry": "He crushes a marble chip in his raised fist, dust pouring down, silent and frowning.",
+"surprised": "He hunches protectively around the marble bear, apron torn to rags, eyes round.",
+"torn": "apron torn to rags, one trouser leg ripped open to the thigh",
+"celebrate": "He lifts the marble bear high overhead in one huge hand like a trophy, beaming.",
+"windup": "He sinks back to the left, one huge open palm drawn back beside his shoulder, calm.",
+"attack": "He shoves his open palm out to the right as if moving a mountain, braid flying.",
+"carry": "Marble bear on right shoulder, right hand steadying",
+"swing": "left",
+"grip": "right hand"
 },
 "easterner-man/crafting-3": {
 "leisure": "He shades his steaming teacup with a tiny paper umbrella, chuckling at his own joke."
@@ -5798,6 +5904,26 @@
 "b": "He jerks back, feather duster flung high, as the stone guardian lion sneezes a cloud of dust, glaring.",
 "other": "",
 "rest": "He sleeps seated on an empty trophy plinth, stiff as a statue, duster upright in his fist, scowling."
+},
+"easterner-man/lore-3": {
+"who": "Chinese man, trim and lean, with sleek black hair under a soft black cap, a rice-white robe, a long moss-green overrobe and a dark tea bowl",
+"idle": "He offers a steaming tea bowl on both palms with a slight bow, smiling smoothly.",
+"sad": "He kneels before an untouched tea bowl, watching its last thin steam, shoulders sunk.",
+"leisure": "He kneels and sets one plum twig into his tea caddy, head tilted, pleased.",
+"rest": "He sits on a low stool, kneading his numb knees with both hands, cap slid askew.",
+"talk": "He holds the tea bowl out and turns its best side forward with his fingertips, pleasant.",
+"angry": "He presses the lid down hard on the tea caddy with one flat palm, smiling too stiffly.",
+"surprised": "He teeters backward on one foot, saving the tea bowl high on his fingertips, smile gone.",
+"torn": "the white robe torn off both shoulders, the overrobe split up one side, a sleeve hanging",
+"celebrate": "He throws his head back and drains the tea bowl in one gulp, one arm flung up.",
+"a": "He stands between two glaring old goats, arms stretched wide, holding them apart by the horns, patient.",
+"b": "He draws both arms in, bringing the two old goats gently nose to nose before him, pleasantly smiling.",
+"other": "",
+"windup": "He leans back to the left, drawing the steaming tea bowl far behind him, eyes cold.",
+"attack": "He steps deep to the right and flings the scalding tea from the bowl, arm outstretched.",
+"carry": "Tea bowl on the left palm, covered by the right hand",
+"swing": "none",
+"grip": "right hand"
 },
 "easterner-man/lore-4": {
 "rest": "He lies flat on his front, chin on his satchel, reading one last page with drooping eyelids."
@@ -6684,7 +6810,24 @@
 "rest": "She lounges on one elbow, closed fan laid across her lips for silence, weary but regal."
 },
 "easterner-woman/artistry-2": {
-"rest": "She kneels with both hands soaking in a lacquer bowl of water, eyes closed, tired but composed."
+"rest": "She sleeps kneeling bolt upright, the lute laid neatly across her lap, perfectly dignified.",
+"who": "Tall, willowy Japanese woman, a geisha with a white-painted still face, waist-long white-streaked black hair, wisteria kimono and slender three-stringed lute",
+"idle": "She holds her lute upright, plectrum poised just above the strings, coolly making everyone wait.",
+"sad": "She turns away and hides her face behind one long hanging sleeve, lute drooping.",
+"leisure": "She solemnly paints a curly moustache onto her own reflection in a hand mirror.",
+"talk": "She leans in and delivers a punchline from behind her raised plectrum, utterly deadpan.",
+"angry": "She snaps a lute string with one hooked finger, staring coldly without a blink.",
+"surprised": "She grabs at her falling hairpins, hair tumbling, as the torn kimono slips off her shoulders.",
+"torn": "one kimono sleeve ripped away, the skirt split up to the thigh",
+"celebrate": "She balances a sake cup on her head, arms spread wide, completely unsmiling.",
+"a": "She stands stiff in a straw hat, sleeves stretched sideways, a crow perched on one arm, utterly blank.",
+"b": "She flings both long sleeves straight up, the crow tumbling off in a burst of feathers, still utterly blank.",
+"other": "",
+"windup": "She coils away to the left, lute drawn back upright in both hands, eyes calmly closed.",
+"attack": "She jabs the lute's long neck far out to the right, face turned away, bored.",
+"carry": "Lute hugged upright in the left arm",
+"swing": "none",
+"grip": "both hands"
 },
 "easterner-woman/artistry-4": {
 "a": "She dips at the knees, basket balanced on her head, a turnip held low in one hand, smirking.",
@@ -7142,9 +7285,24 @@
 "rest": "She squats on her heels, toasting dried squid over her sparking iron knuckles, tired but pleased."
 },
 "easterner-woman/lightning-3": {
-"a": "She sights through her brass spyglass at a plumed straw dummy, free hand raised high, expressionless.",
-"b": "She chops her hand down, one pale lightning strike blasting the plumed dummy, spyglass still raised, coldly certain.",
-"other": ""
+"a": "She holds her lightning spear upright above three tiny straw warriors on the ground, eyes narrowed, coldly judging.",
+"b": "She dips the spear level over the middle straw warrior, which lights up pale white, her face coldly certain.",
+"other": "",
+"who": "Japanese woman, hourglass and upright, with neat shoulder-length dark hair, a black-winged helmet, a black feather cloak and a spear with a lightning blade",
+"idle": "She stands tall and lowers her lightning spear to single somebody out, coldly measuring them.",
+"sad": "She looks down at one black feather lying on her open palm, quiet and still.",
+"leisure": "She holds a single black go stone up between two fingers, weighing it with narrowed eyes.",
+"rest": "She sleeps sitting upright, wrapped in her feather cloak, the spear standing against her shoulder.",
+"talk": "She raises one finger and states her verdict, stern and straight-backed, spear upright beside her.",
+"angry": "She crushes the lightning of her upright spear in her closing fist, eyes narrowed to slits.",
+"surprised": "She staggers back, pulling her feather cloak across her chest while her winged helmet flies off.",
+"torn": "the breastplate split open, the long skirt slashed up one thigh, one sleeve gone",
+"celebrate": "She plants her spear upright and gives one short, solemn nod, black feather cloak lifting, unsmiling.",
+"windup": "She hangs high in the air, arched back to the left, lightning spear raised behind her head.",
+"attack": "She plunges down to the right, driving the lightning spear in ahead of her, cloak streaming behind.",
+"carry": "Spear held low in the right hand, left hand behind the back",
+"swing": "none",
+"grip": "both hands"
 },
 "easterner-woman/lightning-4": {
 "a": "She hooks her hoe under a leafy mandrake in a wooden tub, shoulders hunched, dreading it.",
@@ -7887,10 +8045,24 @@
 "other": "wrestler"
 },
 "easterner-woman/unarmed-4": {
-"a": "She cocks her elbows high, facing the squadmate who braces a thick straw pad, grinning.",
-"b": "She slams her knee into the pad, the squadmate skidding back on her heels, cheerfully fierce.",
-"other": "squadmate",
-"leisure": "She keeps a paper shuttlecock bouncing off her raised knee, arms loose, happily counting aloud."
+"a": "She sways far backward before a straw dummy, hugging her rice-wine gourd, one elbow cocked, cheeks flushed, grinning.",
+"b": "She rolls forward and slams her hide elbow guard into the straw dummy, gourd still hugged, laughing.",
+"other": "",
+"leisure": "She kicks a feathered shuttlecock up off the side of her foot, arms out, delighted.",
+"who": "Korean woman, tan, sturdy and hourglass, with a short spiky black crop, a mint headband, red cheeks, a fur-edged hide jacket and a big two-bellied gourd",
+"idle": "She sways back on her heels, the big gourd slung over her shoulder, grinning rosily.",
+"sad": "She squats and hugs her big gourd, chin sunk on its top, staring at nothing.",
+"rest": "She lies flat out, legs propped up on her gourd, wet headband pulled over her eyes.",
+"talk": "She leans in and holds out a full cup, telling her story with a broad grin.",
+"angry": "She yanks her hand wrap tight with her teeth, fist raised, brows down.",
+"surprised": "She wobbles on one heel, hugging the gourd in front of her chest, jaw dropped.",
+"torn": "the hide jacket ripped open at the shoulder and side, one trouser leg torn away",
+"celebrate": "She backflips over her own gourd, upside down in the air, whooping.",
+"windup": "She reels far back to the left on one heel, right elbow cocked low behind her.",
+"attack": "She stumbles forward to the right, driving her right elbow up high, teeth bared.",
+"carry": "Gourd hanging from the right hand, left thumb in the belt",
+"swing": "none",
+"grip": "right hand"
 },
 "easterner-woman/weapon-and-shield-1": {
 "a": "She stands closed behind her round maroon shield, sword drawn back, only her eyes showing, watchful.",
@@ -9687,7 +9859,24 @@
 "rest": "She slouches on a barrel, holding her cold pewter shaker to the back of her neck, relieved."
 },
 "elf-woman/lore-4": {
-"rest": "She sits on the floor with her casket as a tea table, sipping from a steaming cup, drowsy."
+"rest": "She sits slumped on a crate, pressing a cold bottle to her tired neck, eyes closed.",
+"who": "Hourglass elf woman with dusky violet-grey skin, long pointed ears, glowing green eyes, a coiled white braid, a black dress and an ivory apron of potion vials",
+"idle": "She balances her potion tray on one palm and turns one glowing bottle, smiling knowingly.",
+"sad": "She cups one dimming potion in both hands, head bowed over its last glow.",
+"leisure": "She feeds a glowing moth a drop from a potion cork, quietly charmed.",
+"talk": "She holds up two bottles to compare them, slowly lowering the wrong one, amused.",
+"angry": "She uncorks a bottle of rising black smoke at arm's length, her small smile unchanged.",
+"surprised": "She clutches her apron over her torn dress and catches one falling bottle by its neck.",
+"torn": "dress split up one thigh, one long sleeve gone, a shoulder seam burst",
+"celebrate": "She clinks two bottles together overhead, bright colours fountaining up from both, laughing softly.",
+"a": "She tilts a round green bottle over a tiny glass on her tray, one drop hanging from its lip, watching it.",
+"b": "She holds the tiny glass out to the right, green steam curling up from it in a ring, smiling small.",
+"other": "",
+"windup": "She leans away to the left, an open vial drawn back high behind her head, smiling.",
+"attack": "She lunges to the right, flinging green fire from the vial at full stretch.",
+"carry": "Potion tray level on the left palm",
+"swing": "none",
+"grip": "right hand"
 },
 "elf-woman/lore-5": {
 "a": "She kneels upright by a small blank gravestone, cradling a red poppy at her chest, roots dangling, grave.",
@@ -9780,7 +9969,24 @@
 "leisure": "She weaves a little barley-straw man and tweaks his bristly beard, giggling."
 },
 "elf-woman/negotiation-1": {
-"rest": "She sinks sideways in a chair, knees over its arm, a long scroll for a blanket, drowsy."
+"rest": "She sits upright on a small stool, asleep behind a silk fan, one pin still between her fingers.",
+"who": "Fair hourglass elf woman with long pointed ears, a high looped dark green updo full of pearls and combs, an apricot gown and a black tool belt",
+"idle": "She clicks her curling tong beside one listening ear, smiling as if she just heard a secret.",
+"sad": "She pulls out her last comb and lets her grand updo collapse over her face.",
+"leisure": "She sniffs one tiny perfume vial and holds another away, choosing between them dreamily.",
+"talk": "She leans to the right and whispers gossip from behind her raised tortoiseshell comb.",
+"angry": "She snaps a comb in half with both hands, smiling far too sweetly.",
+"surprised": "She holds up her ripped gown with both arms, green hair tumbling loose, lips rounded.",
+"torn": "gown skirt ripped open to the thigh, one sheer sleeve hanging in shreds",
+"celebrate": "She crowns herself with every jewelled hairpin she has, chin high like a queen.",
+"a": "She bends over a standing sheep with a jewelled topknot, sliding hand shears low through its fleece, attentive.",
+"b": "She straightens beside the topknotted sheep, shears lowered, lifting one long curl of cut fleece high, slyly pleased.",
+"other": "",
+"windup": "She sways back to the left, curling tong open and raised high behind her, eyes narrowed.",
+"attack": "She lunges far to the right and clamps the curling tong shut at full reach.",
+"carry": "Comb between two fingers of the right hand",
+"swing": "right",
+"grip": "right hand"
 },
 "elf-woman/negotiation-3": {
 "rest": "She drapes herself sideways over a plump grain sack like a sofa, fanning her flushed neck, weary.",
@@ -11171,11 +11377,24 @@
 "other": "hooded spy"
 },
 "northerner-man/roguery-2": {
-"a": "He admires himself in his silver hand mirror, two crows pecking at a wheat sheaf beside him, smitten.",
-"b": "He thrusts the mirror out, a sunbeam flashing across the wheat sheaf and both crows fleeing, smug.",
+"a": "He raises his jewelled sword grandly over a fat goose that eyes his polished boot, chin high, smug.",
+"b": "He leaps back with his jewelled sword behind him as the fat goose pecks at his boot, terrified.",
 "other": "",
-"idle": "He gazes into his raised silver mirror, smoothing one eyebrow with a fingertip, utterly enchanted.",
-"celebrate": "He leans far back in triumph, hair sweeping the floor, mirror raised above his beaming face."
+"idle": "He holds the monster's head up high beside him, showing off his noble profile.",
+"celebrate": "He throws handfuls of rose petals over his own head, basking with his face turned up.",
+"who": "Nordic man, sculpted and narrow-waisted, with waist-length white-blond waves, gleaming golden full plate, a sky-blue cape and a horned green monster's head",
+"sad": "He rubs at one tiny scratch on his golden shoulder plate, pouting and close to tears.",
+"leisure": "He draws a silver brush down through his long hair, smiling dreamily at himself.",
+"rest": "He lounges on his spread cape, boots propped high on the monster's head, looking pampered.",
+"talk": "He spreads his hands as wide as they go, boasting how enormous the monster was.",
+"angry": "He bends over the gauntlet he has just thrown down, scowling and checking it for dents.",
+"surprised": "He faints backward with one hand on his brow, his golden breastplate split wide open.",
+"torn": "the golden breastplate split down the middle, the silk cape ripped to ribbons",
+"windup": "He twists far back to the left, hauling the monster's head behind him, eyes squeezed shut.",
+"attack": "He swings the monster's head out to the right, horns first, eyes still squeezed shut.",
+"carry": "Sword on the right shoulder, monster's head hanging by its horn from the left hand",
+"swing": "none",
+"grip": "both hands"
 },
 "northerner-man/roguery-4": {
 "a": "He holds a hand mirror to a peacock, soft brush low at its folded tail, mock-solemn.",
@@ -11731,11 +11950,24 @@
 "surprised": "He staggers in his torn shirt, arms pinned by a big chakram dropped over his shoulders, gaping."
 },
 "northerner-man/throwing-2": {
-"a": "He hooks a silver knife under one lifted knee, facing a dummy with an apple on top, smirking.",
-"b": "He flicks his hand out from under the knee, the knife splitting the dummy's apple, winking.",
+"a": "He plucks one glowing blue card from the fan at his chest, peeking at its painted moon, grinning wickedly.",
+"b": "He whips that arm out straight, the glowing card stuck in a small straw dummy's forehead, laughing wide.",
 "other": "",
-"rest": "He sleeps sitting against a small barrel, a fan of cards still clutched to his chest, smirking.",
-"celebrate": "He holds his fanned knives behind his head like a crown, strutting and crowing with glee."
+"rest": "He sleeps sprawled on a chair, one card laid over each eye, mouth open.",
+"celebrate": "He throws his arms wide under a shower of falling cards, head back, laughing.",
+"who": "Big, heavily muscled Nordic man with spiked blue-black hair and stubble, an open emerald velvet tailcoat over a bare chest, and glowing blue cards",
+"idle": "He riffles glowing cards in a tall arc from one hand to the other, smirking.",
+"sad": "He stares down at a single card gone dark, shoulders slumped, the rest scattered.",
+"leisure": "He builds a card tower on his own flexed forearm, holding his breath with delight.",
+"talk": "He leans to the right and offers a fan of cards, cheekily urging someone to pick.",
+"angry": "He tears one card slowly in half before his face, grinning through clenched teeth.",
+"surprised": "Cards burst out of both his sleeves in a fountain, and he snatches at them, eyes wide.",
+"torn": "tailcoat split with one sleeve gone, trousers ripped open along both thighs",
+"windup": "He coils away to the left, a card drawn from his cuff and held high behind him.",
+"attack": "He slings the glowing card to the right at full stretch, coat-tails flying, grinning recklessly.",
+"carry": "Right hand flipping a card, left hand pocketed",
+"swing": "none",
+"grip": "right hand"
 },
 "northerner-man/throwing-3": {
 "a": "He grips the raised arm of a small catapult, a sparrow perched on its tip, hesitant.",
@@ -12357,11 +12589,24 @@
 "celebrate": "She clicks her heels in mid-air, dispatch case swinging, her stern face cracking into a grin."
 },
 "northerner-woman/lightning-1": {
-"a": "She holds her slim silver wand upright while the tall warrior waits with folded arms, gently teasing.",
-"b": "She tips the wand, and soft pale lightning makes the tall warrior's long braids stand straight up, warmly laughing.",
-"other": "tall warrior",
-"celebrate": "She applauds daintily beside her cheek, tiny lightning forks leaping from her palms, beaming with pride.",
-"idle": "She holds her wand up like a parasol, pale lightning drooping round her like willow branches, serene."
+"a": "She raises her silver spear high over a small grey cloud floating at her waist, smiling warmly.",
+"b": "She lowers the spear tip gently onto the cloud, which puffs up glowing with tiny sparks, her smile teasing.",
+"other": "",
+"celebrate": "She lifts her spear to the sky, lightning branching up from its tip, laughing warmly.",
+"idle": "She stands with her spear upright, a tiny spark perched on one raised fingertip, smiling softly.",
+"who": "Tall, full-figured Nordic woman with long wavy lilac-blond hair, a silver winged helmet, a long pale violet cape and a slender silver lightning spear",
+"sad": "She holds her winged helmet against her heart, head bowed, cape hanging still.",
+"leisure": "She knits a tiny sock with two crackling lightning needles, quietly pleased.",
+"rest": "She sits on a boulder, warming her bare feet at her crackling speartip, blissful.",
+"talk": "She reaches one hand out gently at shoulder height to the right, speaking warm praise.",
+"angry": "She slowly lowers her spear, calm and stern, cape and hair rising in a storm wind.",
+"surprised": "She holds her torn cape closed around her, hair standing on end with static, lips parted.",
+"torn": "cape ripped to ribbons, dress slit torn higher, one long glove in shreds",
+"windup": "She arches back to the left, spear raised high overhead, serenely taking aim.",
+"attack": "She drives the spear down to the right like a thunderbolt, her whole body behind it.",
+"carry": "Spear in right hand, helmet under left arm",
+"swing": "none",
+"grip": "right hand"
 },
 "northerner-woman/lightning-3": {
 "a": "She whirls her crackling lightning lasso overhead, facing a big, full-grown stallion of dark stormcloud, daring.",
@@ -12391,6 +12636,26 @@
 "a": "She peers through her gold-handled magnifying glass at one lumpy potato held daintily up close, sceptical.",
 "b": "She tosses the lumpy potato over her shoulder toward a small basket, magnifying glass lowered, nose up, scornful.",
 "other": ""
+},
+"northerner-woman/lore-5": {
+"who": "Tall, full-figured Slavic woman with snow-fair skin, thin silver spectacles, straight collarbone-length ash-grey hair, a navy grid-skirted dress and a large glowing abacus",
+"idle": "She holds her abacus upright on one arm and slides a single glowing bead across, coolly.",
+"sad": "She takes off her spectacles and lowers her head, the abacus hanging from her hand.",
+"leisure": "She solves a wooden puzzle cube one-handed at eye level, faintly satisfied.",
+"rest": "She sits on a stack of ledgers, primly eating bread cut into exactly equal squares.",
+"talk": "She draws a glowing curve in the air with a counting rod, calmly explaining the answer.",
+"angry": "She pushes up her spectacles with one stiff finger, glaring frostily over the abacus.",
+"surprised": "She snatches at beads bursting from her abacus, spectacles slipping, her dress split to the hip.",
+"torn": "dress split up to the hip, shoulder cape shredded, one sleeve torn off",
+"celebrate": "She raises one hand and her ivory rods burst into a perfect circle around her.",
+"a": "She holds an upturned basket high over one chalk circle as a mouse scurries towards it, coolly certain.",
+"b": "She drops to one knee, clapping the basket down on the chalk circle, mouse tail poking out, unsurprised.",
+"other": "",
+"windup": "She leans back to the left, abacus held upright behind her, one finger cocked at a bead.",
+"attack": "She thrusts the abacus to the right and flicks the bead, ivory rods shooting forward.",
+"carry": "Abacus under the left arm, rods floating behind",
+"swing": "right",
+"grip": "left hand"
 },
 "northerner-woman/magic-unorthodox-1": {
 "a": "She holds a rose glass shard at arm's length before a small unfinished round window, critical.",
@@ -13151,11 +13416,24 @@
 "celebrate": "She tumbles through a lopsided cartwheel, one sandal flying off, laughing before she lands."
 },
 "northerner-woman/unarmed-4": {
-"a": "She crouches with one yellow-gloved finger drawn back before a thrall carrying a tall plate stack, sly.",
-"b": "She pokes the thrall right on the nose, the plate stack leaning dangerously, giggling.",
+"a": "She leans back with a brimming wine cup, finger raised at a thrall standing on one leg, smirking.",
+"b": "She tips forward and taps the wobbling thrall's nose, her wine cup perfectly level, gleefully cheeky.",
 "other": "thrall",
-"leisure": "She wriggles her whole body through a small barrel hoop, one arm already out, giggling.",
-"celebrate": "She hoists her own wrist aloft like a referee naming the champion, strutting and grinning."
+"leisure": "She walks a little beetle round the rim of her wine cup, watching it, amused.",
+"celebrate": "She pours a long stream of wine from the raised gourd into her low cup, laughing.",
+"who": "Nordic woman, tall and willowy, freckled, with short side-swept rose-pink hair, a red sleeveless tunic, long lemon sash, wine gourd and shallow cup",
+"idle": "She balances the full wine cup on one raised elbow, grinning slyly at the viewer.",
+"sad": "She swirls the last of her wine, staring down into the cup, shoulders drooping.",
+"rest": "She sleeps curled on her side on the ground, the red gourd for a pillow, smiling.",
+"talk": "She leans far forward on one leg, poking the air with one fingertip, grinning cheekily.",
+"angry": "She stands suddenly steady, wine gourd slung behind her, cracking her wrapped knuckles, grin gone.",
+"surprised": "She leans far back and catches her flying wine in the cup, eyes round.",
+"torn": "red tunic ripped at one shoulder and side, one legging torn at the thigh",
+"windup": "She sways far back to the left on one leg, full cup held high, grinning.",
+"attack": "She falls backwards as her heel kicks high to the right, the cup still level.",
+"carry": "Gourd on right shoulder, cup in left hand",
+"swing": "none",
+"grip": "left hand"
 },
 "northerner-woman/weapon-and-shield-1": {
 "a": "She braces behind her tall red shield, sword held low, a roped log swinging toward her, calm.",
@@ -13315,9 +13593,24 @@
 "other": "snoring soldier"
 },
 "orc-man/blood-4": {
-"a": "He lifts a long crimson spike off a spinning grindstone and squints along its point, unimpressed.",
-"b": "He bears down, pressing the crimson spike to the grindstone in a fan of red sparks, grim.",
-"other": ""
+"a": "He holds his crimson longsword upright beside a big round flask full of red light, grimly patient.",
+"b": "He tilts the blade down to the flask's mouth, and red light streams up into the steel, grimly satisfied.",
+"other": "",
+"who": "Orc man, massive and huge-shouldered, dark olive-green skin, blunt ivory tusks, black top knot, blood-red plate armour, torn black cape, glowing crimson longsword",
+"idle": "He holds the glowing sword upright and draws its red light into his open gauntlet, unblinking.",
+"sad": "He kneels over the sword across his knee, watching its crimson glow fade, shoulders heavy.",
+"leisure": "He cracks a walnut between two armoured fingers and looks at the kernel, faintly pleased.",
+"rest": "He sleeps sitting upright on a stone block, one gauntlet locked round his grounded sword's hilt.",
+"talk": "He looks up and jabs one gauntlet finger high to the right, blunt and fearless.",
+"angry": "He crushes a ball of red light in his raised fist, teeth bared.",
+"surprised": "He staggers back with arms flung wide, his breastplate bursting off, eyes wide.",
+"torn": "breastplate shattered off the chest, one shoulder plate gone, cape in shreds",
+"celebrate": "He beats his fist on his glowing breastplate, sword thrust high, grimly proud.",
+"windup": "He twists away to the left, gripping the glowing sword upright by his rear shoulder.",
+"attack": "He lunges right and rips the sword upward at full reach, red light trailing behind.",
+"carry": "Longsword across both shoulders, wrists hooked over it",
+"swing": "none",
+"grip": "both hands"
 },
 "orc-man/bow-1": {
 "a": "He waves an arrow with a burning orange ribbon high overhead, fingertips at his lips, dashing.",
@@ -13743,10 +14036,24 @@
 "leisure": "He hangs a little daisy wreath on his castle door's iron ring, smiling tenderly."
 },
 "orc-man/melee-unorthodox-2": {
-"a": "He yawns with arms stretched on his oak bench, a thrall beside him balancing stacked mugs, drowsy.",
-"b": "He slumps onto the thrall's shoulder on the oak bench, the stacked mugs teetering, blissfully asleep.",
+"a": "He leans back yawning, one hand on his barrel-sized gourd's rope, a thrall heaving at the other end, drowsy.",
+"b": "He slumps forward over the giant gourd, tugging the rope and toppling the thrall onto his belly, snoring.",
 "other": "thrall",
-"rest": "He sits on the floor with his bench as a table, nodding off over his stew."
+"rest": "He snores face down draped over the gourd, one sandal dangling from his toes.",
+"who": "Orc man, big-muscled with a big round belly, khaki-green skin, one thick tusk, bed-tangled black hair, open teal robe, enormous wine gourd",
+"idle": "He slouches against his giant gourd, scratching his bare belly with a sleepy smile.",
+"sad": "He hugs the tipped gourd and peers one-eyed into its empty mouth, crestfallen.",
+"leisure": "He whistles on a blade of grass between his thumbs, eyes shut, swaying happily.",
+"talk": "He yawns hugely in the middle of talking, one floppy hand waving to the right.",
+"angry": "He opens one grumpy eye and shoves the giant gourd aside with one palm.",
+"surprised": "He tumbles backwards wide awake, clutching up his ripped trousers with both hands.",
+"torn": "robe ripped off one arm, sash snapped, one trouser leg torn to the thigh",
+"celebrate": "He drums on his bare belly with both palms, laughing with his head thrown back.",
+"windup": "He topples back to the left, dozing, the giant gourd swung high on its rope.",
+"attack": "He falls forward still dozing, the gourd whipping out to the right on its taut rope.",
+"carry": "Drags the gourd by rope over right shoulder",
+"swing": "left",
+"grip": "both hands"
 },
 "orc-man/melee-unorthodox-4": {
 "a": "He pulls his stone roller back over gravel, a barefoot thrall standing stiff against a post, squinting.",
@@ -13794,7 +14101,24 @@
 "other": ""
 },
 "orc-man/negotiation-5": {
-"idle": "He holds out his foaming mug to the viewer, tally stick tucked behind one ear, smiling warmly."
+"idle": "He lifts a lit lantern in welcome, tally stick in hand, smiling with crinkled eyes.",
+"who": "Older orc man, big and heavy with a solid round belly, moss-green skin, thick tusks, big round grey-streaked beard, long hop-green apron with bulging pockets",
+"sad": "He runs his thumb over one notch on the tally stick, head bowed, shoulders sunken.",
+"leisure": "He tastes stew from a wooden spoon over a small iron pot, eyes shut, delighted.",
+"rest": "He sits on his crate, munching a raw onion like an apple, perfectly content.",
+"talk": "He holds out a coil of rope to the right, one finger raised in kindly advice.",
+"angry": "He wags the tally stick with one fist on his hip, frowning like a father.",
+"surprised": "He hugs an armful of spilling torches against his bared belly, eyebrows shot up.",
+"torn": "shirt and waistcoat burst open over the belly, apron hanging by one strap",
+"celebrate": "He throws both arms wide open for a big hug, laughing warmly.",
+"a": "He stands by a wooden post, cupping a small lit lantern at his belly, face glowing, tender.",
+"b": "He reaches up the wooden post, hanging the small lit lantern on its high hook, smiling hopefully.",
+"other": "",
+"windup": "He leans far back to the left, the loaded crate hoisted high in both arms.",
+"attack": "He thrusts his belly out to the right, bumping the crate forward, torches flying off it.",
+"carry": "Torch crate on right shoulder, lantern in left",
+"swing": "none",
+"grip": "both hands"
 },
 "orc-man/polearm-1": {
 "a": "He lifts his great halberd high beside a shield recruit cowering with shield lowered, shouting.",
@@ -14672,6 +14996,26 @@
 "b": "She rises, the handcart lifted level on her shoulder, the woman pushing the wheel on, dryly amused.",
 "other": "woman",
 "rest": "She slouches on a stump, eating sausage off her shield like a giant plate, utterly content."
+},
+"orc-woman/crafting-3": {
+"who": "Orc woman, tall and willowy, slate grey-green skin, slim tusks, waist-long iron-grey braid, cedar orange kerchief, long lake blue dress, iron hammer, marble head",
+"idle": "She carries the marble grandmother's head on her hip like a child, gazing calmly.",
+"sad": "She cradles the marble head and strokes its cheek with one thumb, her head bowed.",
+"leisure": "She kneels and rubs charcoal over paper laid on a small old gravestone, absorbed.",
+"rest": "She sits on a marble block, wiping stone dust from her eyes with her kerchief.",
+"talk": "She traces a wrinkle on her own cheek with one fingertip, marble head under her arm.",
+"angry": "She points her claw chisel straight ahead at arm's length, hammer lowered, staring coldly.",
+"surprised": "She hugs the marble head close and leans away over it, eyes wide, braid flying.",
+"torn": "dress ripped up one side to the thigh and at one shoulder, apron torn",
+"celebrate": "She lifts the marble grandmother's head high in both hands, smiling up at it proudly.",
+"a": "She bends low beside a small mossy gravestone, both fists gripping a bramble's thick stem, solemn.",
+"b": "She heaves upright beside the small mossy gravestone, the bramble's long root tearing free, quietly proud.",
+"other": "",
+"windup": "She leans back to the left, the iron hammer raised high behind her head, calm.",
+"attack": "She drops the hammer in one hard stroke to the right, her braid whipping behind.",
+"carry": "Marble head slung on back, hammer in right",
+"swing": "left",
+"grip": "right hand"
 },
 "orc-woman/crafting-4": {
 "leisure": "She waters a red tulip growing out of a big painted clog, smiling dreamily."
@@ -17101,10 +17445,24 @@
 "b": "She bends forward and lowers the sugarcane stalk into the tiny elephant's open mouth, smiling tenderly."
 },
 "southerner-woman/artistry-1": {
-"a": "She twists at the waist, long scythe swung out to her right beside standing barley, coin belt flying, teasing.",
-"b": "She sweeps the scythe low across to her left, the cut barley toppling in a fan, smiling proudly.",
+"a": "She stands in a small grape tub, skirt gathered up, one knee swung high, hip cocked, teasing.",
+"b": "She stamps that foot down in the small grape tub, hip dropping, purple juice splashing up, smugly pleased.",
 "other": "",
-"rest": "She sits with one leg stretched long, pouring cool water down the back of her neck, languid."
+"rest": "She sits on a low cushion, rubbing the sole of one sore foot, wincing softly.",
+"who": "Desert woman, tanned and very curvy, with waist-length glossy black waves, a teal halter top, a gold coin hip scarf, coral veils and bare feet",
+"idle": "She draws her long coral veil slowly across her face, just below her smiling eyes.",
+"sad": "She stands with bowed head, the long veil draped over her and sliding down to the floor.",
+"leisure": "She sits on a stool with one foot on her knee, painting henna vines along it.",
+"talk": "She holds up one hand and clicks a finger cymbal to make her point, teasing.",
+"angry": "She stills the coins on her hip with one flat hand, chin up, eyes flashing.",
+"surprised": "She freezes in mid-spin, one string of her coins snapped and scattering, eyes wide.",
+"torn": "the halter top's strap snapped, the coral veil ripped, the skirt torn to the thigh",
+"celebrate": "She flings her coral veil high into the air and laughs beneath it, arms wide open.",
+"windup": "She sways far to the left, hip cocked back, the veil pulled taut behind her.",
+"attack": "She slams her coin-heavy hip out to the right, veil streaming behind her from both hands.",
+"carry": "Coral veil trailing from the right hand, left hand on the hip",
+"swing": "none",
+"grip": "both hands"
 },
 "southerner-woman/artistry-2": {
 "rest": "She leans back on one elbow, tipping a coconut above her open mouth, hot and tired.",
@@ -17512,6 +17870,26 @@
 "swing": "right",
 "grip": "right hand"
 },
+"southerner-woman/lore-2": {
+"who": "Island woman, brown-skinned and hourglass, with curly black hair tied up in a turquoise scarf, a mango-orange wrap skirt, bare feet and a brass scale",
+"idle": "She stands with one hip out, letting the brass scale swing from one finger, lazily smiling.",
+"sad": "She sits slumped on her basket and pulls her headscarf down over her eyes with both hands.",
+"leisure": "She sucks on a mango stone, juice running down to her elbow, eyes shut in bliss.",
+"rest": "She dozes sitting against her big provisions basket, one bare leg stretched out, mouth open.",
+"talk": "She draws a sea monster's humps in the air with one hand, telling it with relish.",
+"angry": "She stands with a fist on her hip, holding out an open palm for payment, one eyebrow up.",
+"surprised": "She tumbles out of her ripped hammock, legs in the air, mangoes flying everywhere.",
+"torn": "the wrap skirt ripped up one thigh, a blouse ruffle torn off, the hammock split",
+"celebrate": "She sways her hips and shakes two coconut halves in the air, laughing.",
+"a": "She lounges in a small low hammock, fishing rod dipped, its line slack in a little pool, drowsy.",
+"b": "She lounges in the small low hammock, rod swung up high, a fat fish flapping on its line, grinning.",
+"other": "",
+"windup": "She leans back to the left, the brass scale whirling high behind her on its chains.",
+"attack": "She lunges right and whips the brass scale out to the full length of its chains.",
+"carry": "Basket on the head, steadied by the left hand",
+"swing": "right",
+"grip": "right hand"
+},
 "southerner-woman/lore-5": {
 "rest": "She sits enthroned on a relic crate, rubbing one sore foot, the bronze crown slipping over one eye."
 },
@@ -17605,7 +17983,24 @@
 "sad": "She gazes at her brass scales, one pan sunk under a single bruised mango, shoulders drooping."
 },
 "southerner-woman/negotiation-4": {
-"idle": "She rubs a silk swatch between two fingers, ledger under her arm, coolly unimpressed."
+"idle": "She holds a glowing ring up to her loupe in gold tweezers, chin raised, unimpressed.",
+"who": "Indian woman, tall and willowy, sleek black hair in a high knot with gold pins, round gold loupe, magenta gold-bordered sari, white elbow gloves",
+"sad": "She covers her loupe eye with one gloved hand and turns her head away, crushed.",
+"leisure": "She spreads her fingers before her, admiring ten glowing rings with a tiny satisfied smile.",
+"rest": "She sleeps upright on a cushioned stool, loupe still in, hugging the velvet tray.",
+"talk": "She pricks the air with her gold tweezers at every word, chin high, disdainful.",
+"angry": "She holds a dull gem out in tweezers and scolds it with one raised finger, outraged.",
+"surprised": "She clutches her unravelling sari with both hands, rings flying up everywhere, loupe eye huge.",
+"torn": "sari unravelled and ripped to the thigh, one glove in shreds, blouse sleeve torn",
+"celebrate": "She claps her gloved hands slowly beside her cheek, eyes half shut, regally pleased.",
+"a": "She bends low over a short carrot row, both hands gripping one leafy top, eyes narrowed in suspicion.",
+"b": "She rears back, both hands hoisting a sheepish little mandrake by its leafy top, glaring at it, insulted.",
+"other": "",
+"windup": "She twists away to the left, the velvet tray of rings drawn back high, chin raised.",
+"attack": "She slaps the velvet tray flat out to the right, rings flying off, utterly disgusted.",
+"carry": "Velvet tray level on the raised right palm",
+"swing": "left",
+"grip": "right hand"
 },
 "southerner-woman/negotiation-5": {
 "rest": "She reclines on one elbow like a banquet guest, pouring from her amphora, heavy-lidded and content."
@@ -17636,10 +18031,24 @@
 "grip": "both hands"
 },
 "southerner-woman/polearm-3": {
-"a": "She holds her club-spear level at chest height above a thrall bending backward beneath it, chuckling.",
-"b": "She lowers the club-spear to her waist, and the thrall bends almost flat, laughing loudly.",
-"other": "thrall",
-"rest": "She sits wide-legged on the sand, gulping from a green coconut, juice down her chin, happily spent."
+"a": "She draws her bronze-headed spear back from a hanging coconut, a full drinking horn held high, merry.",
+"b": "She thrusts the spear through the hanging coconut, milk splashing out, her drinking horn still high, triumphant.",
+"other": "",
+"rest": "She snores on her back, bare feet propped up on a barrel, winged helmet over her face.",
+"who": "Island woman, sun-tanned and hourglass, with a messy dark bun, a bronze helmet with white seabird wings, a sun-yellow chest wrap, bare feet and a long spear",
+"idle": "She leans on her upright spear and holds out a brimming drinking horn with a sunny grin.",
+"sad": "She pours her drinking horn slowly out onto the ground, head bowed, leaning on her spear.",
+"leisure": "She tips back her head and slurps from a cracked coconut, juice running down her chin.",
+"talk": "She sweeps one arm wide to call everyone closer, drinking horn in the other hand, laughing.",
+"angry": "She squats low in a war dance and slaps both thighs, jaw stuck out.",
+"surprised": "She hops backward on one foot, one forearm pinning her chest wrap in place, mouth open.",
+"torn": "the chest wrap torn but still covering, the feather cape in tatters, the mail skirt ripped",
+"celebrate": "She pours the drinking horn from high above into her open mouth, spear thrust up.",
+"windup": "She leans far back to the left, spear upright in both hands, one knee lifted to spring.",
+"attack": "She vaults on her planted spear, flying to the right with both bare feet kicking out.",
+"carry": "Spear across both shoulders, wrists hooked over it",
+"swing": "none",
+"grip": "both hands"
 },
 "southerner-woman/polearm-4": {
 "a": "She draws her long spear back beside her cowhide shield as a wicker hoop rolls near, patient.",
@@ -18335,8 +18744,24 @@
 "idle": "He holds up his pail, a grown duck headfirst in the grain, tail up, grinning."
 },
 "westerner-man/animal-handling-4": {
-"rest": "He wallows in a small mud puddle like a boar, arms behind his head, smugly blissful.",
-"leisure": "He roots about on all fours like a boar, a fat truffle in his teeth, smug."
+"rest": "He sits on an upturned bucket, dabbing a wet cloth on his sunburnt shoulder, wincing.",
+"leisure": "He flips a gold coin high off his thumb and watches it, smirking, sure of winning.",
+"who": "European man, huge and sculpted, with a dark gold mohawk, a short purple gold-embroidered jacket open over his bare chest, tight trousers and a scarlet cape",
+"idle": "He stands with his hip cocked and the scarlet cape slung over one shoulder, smirking.",
+"sad": "He sits huddled in his cape like a grandmother in her shawl, chin sunk, sulking.",
+"talk": "He bows with his back turned, chatting over his shoulder with a cocky grin.",
+"angry": "He lowers his head and snorts, two fingers raised at his brow like a bull's horns.",
+"surprised": "He clutches his cape over the seat of his trousers, knees together, looking back, pale.",
+"torn": "the trousers split at the seat, one jacket sleeve torn off, one stocking in shreds",
+"celebrate": "He slides on both knees, bare chest thrown out and arms flung wide, roaring in triumph.",
+"a": "He dips a wet white bedsheet low beside his laundry basket, one hip cocked, smirking.",
+"b": "He snaps the wet bedsheet out sideways above the laundry basket, droplets flying, chin high, triumphant.",
+"other": "",
+"windup": "He leans back to the left, cape flared in front of him, sword drawn back high behind.",
+"attack": "He lunges to the right, thrusting his sword out past the flaring cape at full stretch.",
+"carry": "Cape trailing from the left hand, sword in the right hand",
+"swing": "none",
+"grip": "right hand"
 },
 "westerner-man/artistry-2": {
 "a": "He crouches in his raging mask behind a cabbage, ragged cloak wrapped tight, two crows pecking, brooding.",
@@ -18920,6 +19345,26 @@
 "westerner-man/negotiation-3": {
 "rest": "He lounges on a wine cask, waistcoat unbuttoned, savouring an enormous wedge of cheese, tired but contented.",
 "idle": "He presents his green bottle across his forearm like a crown jewel, bowing with a roguish smile."
+},
+"westerner-man/negotiation-4": {
+"who": "European man, huge and round-bellied, with rough black hair, a big black beard, a fox-orange leather apron, one steel shoulder guard and a dented breastplate",
+"idle": "He holds up the dented breastplate and raps his knuckles on it, glaring as if daring doubt.",
+"sad": "He sits heavily and turns an empty old helmet slowly in his hands, head bowed.",
+"leisure": "He waters a daisy growing in an old helmet, stooping over it with a hidden smile.",
+"rest": "He sits on a low stool with each bare foot soaking in an old helmet, sighing.",
+"talk": "He holds out the breastplate and flips over its blank tag with one thick finger, gruff.",
+"angry": "He bends a steel shoulder guard double between his bare hands, scowling thunderously.",
+"surprised": "He hugs the breastplate over his round belly, knees knocking together, beard dropped open.",
+"torn": "the apron hanging by one burst strap, the tunic split open at belly and sleeve",
+"celebrate": "He claps two old helmets together over his head like cymbals, roaring with laughter.",
+"a": "He stoops over a small stew pot, ladle plunged deep, as the recruit timidly offers a bowl, scowling.",
+"b": "He tips the heaped ladle high over the recruit's bowl, which sags under the stew, gruffly glaring.",
+"other": "recruit",
+"windup": "He rears back to the left, a helmet worn on his right fist raised high behind him.",
+"attack": "He crashes forward to the right, clubbing down with the helmet on his outstretched fist.",
+"carry": "Breastplate on the back, two helmets hanging from the left fist",
+"swing": "right",
+"grip": "right hand"
 },
 "westerner-man/polearm-1": {
 "who": "European man, tall and athletic, short black beard and heavy brows, azure dragon-shaped plate armour, winged shoulders, dragon-head helmet with raised visor, scarlet half-cape, long lance",
@@ -19792,8 +20237,24 @@
 "other": ""
 },
 "westerner-woman/athletics-5": {
-"leisure": "She spits cherry stones into one of her buckets, a fistful of cherries ready, gleeful.",
-"sad": "She trudges along, dragging an empty bucket behind her by its rope, head low, sulking."
+"leisure": "She squats by a small fire, toasting a sausage on her fire hook's tip, hungry.",
+"sad": "She sits slumped on the upturned bucket, staring into the helmet in her lap.",
+"who": "European woman, toned and sporty, freckled, two tight dark chestnut braids, polished brass helmet, carrot-orange fire coat, tall black boots, iron fire hook and bucket",
+"idle": "She props one boot on her upturned bucket, fire hook on her shoulder, smirking cockily.",
+"rest": "She sits on a log and tips the whole water bucket over her head, sighing happily.",
+"talk": "She shouts to the right through cupped hands, leaning forward, her helmet askew.",
+"angry": "She hurls her brass helmet at the ground with both hands, shouting, braids flying.",
+"surprised": "She jumps back clasping the bucket to her chest, eyes wide, braids flying up.",
+"torn": "fire coat shredded open and off one shoulder, breeches ripped at one thigh",
+"celebrate": "She drums on the upturned bucket with both fists, head thrown back, cheering.",
+"a": "She stretches up, pushing her long fire hook under a small imp clinging to the top of a short post, stubborn.",
+"b": "She yanks the long fire hook down, the small imp popping off the short post, roaring with laughter.",
+"other": "",
+"windup": "She leans back to the left, knee pulled to her chest, fire hook held upright.",
+"attack": "She slams her boot sole straight out to the right, shouting, the fire hook trailing behind.",
+"carry": "Fire hook on right shoulder, bucket in left",
+"swing": "none",
+"grip": "right hand"
 },
 "westerner-woman/blood-1": {
 "a": "She touches her fingertips to her lips, a crimson kiss-mark glowing there, eyeing an upright empty armour, alluring.",
@@ -21159,9 +21620,24 @@
 "sad": "He sits slumped over his plane, one long wood shaving hanging unnoticed from his drooping ear."
 },
 "wolfkin-man/crafting-5": {
-"a": "He crouches behind a knee-high catapult, pressing down its hay-loaded arm, a goat waiting opposite, quietly careful.",
-"b": "He leans back, hands flung open, as the little catapult tosses hay to the goat, softly smiling.",
-"other": ""
+"a": "He leans back hauling the lever of a knee-high catapult, a letter sack in its cup, solemn.",
+"b": "He shoves the lever forward, the knee-high catapult's arm snaps up and the letter sack flies, hopeful.",
+"other": "",
+"who": "Black-furred wolfkin man, broad and hard-worked, with ash-brown hair over one eye, a full black tail, a long pale apron and a wooden pulp screen",
+"idle": "He holds a fresh white sheet of paper up to the light, quietly content.",
+"sad": "He sits bowed over a blank letter on his knee, quill unmoving, ears drooping.",
+"leisure": "He folds a small paper boat on his palm, ears pricked and smiling.",
+"rest": "He sits on an upturned bucket, wringing the water out of his own tail, tired.",
+"talk": "He offers a blank sheet of paper with both hands, bowing his head kindly.",
+"angry": "He twists an old rope tight between both fists, ears back, growling.",
+"surprised": "He drops to his knees with both paws clamped over his ears, tail tucked, haunted.",
+"torn": "the linen shirt in shreds off one shoulder, the waistcoat split, the apron ripped",
+"celebrate": "He tosses an armful of white paper sheets up like snow, laughing up at them, tail high.",
+"windup": "He leans far back to the left, the pulp screen hauled upright behind his head.",
+"attack": "He slams the pulp screen over and down to the right like a catapult arm, teeth bared.",
+"carry": "Paper stack under the left arm, pulp screen on the back",
+"swing": "right",
+"grip": "both hands"
 },
 "wolfkin-man/crossbow-1": {
 "a": "He peers through a small brass spyglass, chalk waiting over a slate on the parapet, coldly intent.",
@@ -22534,7 +23010,24 @@
 "leisure": "She rolls a small iron hoop along her outstretched arm and across her shoulders, smirking."
 },
 "wolfkin-woman/crafting-3": {
-"rest": "She reclines on a heap of wood shavings, soaking her sore fingers in a maple bowl, haughty."
+"rest": "She sits slumped against a marble block, blowing on sore fingers, her mallet dropped beside her.",
+"who": "Fair hourglass wolfkin woman with a high side ponytail of honey-blonde curls, small wolf ears, a fluffy tawny tail, a draped lilac-pink dress and a goddess statuette",
+"idle": "She holds the marble statuette beside her own tilted chin, both wearing the same smug smile.",
+"sad": "She holds up a small chipped marble hand, broken off, ears and tail drooping.",
+"leisure": "She dangles a bunch of grapes over her open mouth, posing like a goddess.",
+"talk": "She frames her own face with both hands, smugly explaining what perfection looks like.",
+"angry": "She snaps her head away with her nose in the air, curls whipping, mallet clenched.",
+"surprised": "She clutches her torn dress around her like statue drapery, mouth agape, ears shot up.",
+"torn": "dress ripped off one hip and hanging in strips, bodice laces burst",
+"celebrate": "She crowns her own marble statuette with her gilt laurels, tail wagging proudly.",
+"a": "She swings a wooden mallet high above a short scarecrow with straw wolf ears and her own smirk, smug.",
+"b": "She brings the mallet down on the wolf-eared scarecrow's post, straw puffing out as it sinks, smirking proudly.",
+"other": "",
+"windup": "She twists away to the left, mallet raised high behind her, chin up in disdain.",
+"attack": "She swings the mallet far out to the right, face turned disdainfully aside.",
+"carry": "Statuette in left arm, mallet in right hand",
+"swing": "right",
+"grip": "right hand"
 },
 "wolfkin-woman/crossbow-1": {
 "a": "She squats deep with the massive siege crossbow lying across her shoulders, teeth gritted, grumpy.",
@@ -23777,6 +24270,19 @@
 "catkin-man/crafting-2": {
 "work": "tests the coming weather with a homemade kite"
 },
+"catkin-man/crafting-3": {
+"idle": "leans an elbow on the marble nobleman's head",
+"sad": "turns the marble head's face away from him",
+"leisure": "scratches a rude caricature onto a slate",
+"rest": "picks marble chips out of his tail fur",
+"talk": "holds chisel under nose as a noble's moustache",
+"angry": "knocks the marble nobleman's nose clean off",
+"surprised": "grabs his breechclout's snapped laces, tail bristling",
+"celebrate": "smooches the marble nobleman on his cold lips",
+"work": "paints pompous noble faces on straw training dummies",
+"walk": "marble head under left arm, mallet in tail",
+"blow": "swings the round mallet up from the floor"
+},
 "catkin-man/crossbow-1": {
 "work": "keeping silent watch behind his shield"
 },
@@ -24537,6 +25043,19 @@
 "catkin-woman/negotiation-3": {
 "work": "bails out a flooded tent with a helmet"
 },
+"catkin-woman/negotiation-4": {
+"idle": "opens her folding charm board with both hands",
+"sad": "holds a horseshoe upside down, ears drooping",
+"leisure": "counts clover leaves with one careful fingertip",
+"rest": "rubs her stiff neck under seven heavy charms",
+"talk": "ticks lucky days off on her fingers",
+"angry": "unpins a charm and sets it down firmly",
+"surprised": "gasps behind the charm board, dress seams split",
+"celebrate": "kisses her horseshoe pendant, tail straight up",
+"work": "shoes the company's mule with her luckiest horseshoe",
+"walk": "board under left arm, right hand clasping pendant",
+"blow": "swings an iron horseshoe on its long cord"
+},
 "catkin-woman/polearm-1": {
 "work": "hooking a stolen helmet off a strutting thrall"
 },
@@ -24777,7 +25296,17 @@
 "work": "letting a thrall push uselessly against her shield"
 },
 "catkin-woman/weapon-and-shield-2": {
-"work": "startles a thrall with her golden lion shield"
+"work": "coaxing a brave blow from a timid recruit",
+"idle": "plants her spear, lion shield shining on forearm",
+"sad": "lowers her forehead to the lion shield's brow",
+"leisure": "combs her mane, the shield as mirror",
+"rest": "eats stew from her upturned winged helm",
+"talk": "points her spear onward, glancing back, speaking",
+"angry": "beats spear shaft on shield, roaring full-throated",
+"surprised": "hides torn scale mail behind shield, tail bristling",
+"celebrate": "hoists the shield overhead like a rising sun",
+"walk": "spear over right shoulder, shield on her back",
+"blow": "rams the shield's lion face, spear following"
 },
 "catkin-woman/weapon-and-shield-3": {
 "work": "serves a suspicious goblet to a terrified thrall",
@@ -25070,6 +25599,19 @@
 "dragonkin-man/nature-1": {
 "work": "levers a stuck cart wheel from mud"
 },
+"dragonkin-man/negotiation-1": {
+"idle": "holds a lit candlestick beside his bronze mask",
+"sad": "pinches out his candle with two gloved fingers",
+"leisure": "winds the clockwork bird, listening to its heart",
+"rest": "warms his gloved hands over a candle stub",
+"talk": "draws a covered curiosity from his silk sleeve",
+"angry": "leans in close, underlit by his candle",
+"surprised": "holds his slipping mask on, coat in tatters",
+"celebrate": "releases a bronze moth from his cupped hands",
+"work": "thaws the frozen yard pump with dragon breath",
+"walk": "candlestick raised in right hand, tray on left",
+"blow": "lashes out with his bronze chain of keys"
+},
 "dragonkin-man/polearm-1": {
 "work": "sneaking a bun up to a perched thrall"
 },
@@ -25098,7 +25640,17 @@
 "work": "duels a thrall armed with a wooden spoon"
 },
 "dragonkin-man/single-weapon-2": {
-"work": "Grinding old nicks from his order's sword"
+"work": "correcting a thrall's sagging bucket arm by sword",
+"idle": "stands square, both hands on his grounded sword",
+"sad": "presses the frayed blue armband to his brow",
+"leisure": "whittles a little wooden knight of his order",
+"rest": "dozes on his feet, leaning against a wall",
+"talk": "speaks bareheaded, dented helmet held to his chest",
+"angry": "silently draws a hand's width of blade",
+"surprised": "guards his blind side, torn mail sliding off",
+"celebrate": "lifts sword hilt to lips in old salute",
+"walk": "sheathed sword in left hand, right fist closed",
+"blow": "steps in behind one plain overhead cut"
 },
 "dragonkin-man/single-weapon-3": {
 "work": "Lighting a dummy's candle with a flaming rapier",
@@ -25749,7 +26301,17 @@
 "blow": "hooks an ankle and yanks with full weight"
 },
 "dragonkin-woman/tailoring-5": {
-"work": "lights the watch beacon with her own breath"
+"work": "hauls the company's stubborn pack donkey to its feet",
+"idle": "leans an elbow on her saddle, awl ready",
+"sad": "picks old stitches out of a saddle flap",
+"leisure": "polishes her tail spikes with saddle wax",
+"rest": "sleeps face down across the saddle, limbs dangling",
+"talk": "mimics a slouching rider, thumb jabbing her back",
+"angry": "bites through a taut yellow thread, glaring",
+"surprised": "clutches the saddle to her chest, bodice burst",
+"celebrate": "rides her bouncing saddle, one arm swinging high",
+"walk": "saddle over right shoulder, awl in left hand",
+"blow": "swings the saddle overhead by its girth strap"
 },
 "dragonkin-woman/thrall-alchemy-5": {
 "work": "blows giant soap bubbles on laundry duty"
@@ -25998,7 +26560,17 @@
 "work": "flying a signal kite toward the northern road"
 },
 "easterner-man/crafting-1": {
-"work": "shouldering up a sagging tent, tea in hand"
+"work": "carries a footsore old pack donkey on his shoulders",
+"idle": "cradles the sleeping marble bear in one arm",
+"sad": "rests his forehead against the marble bear's",
+"leisure": "lets a snail climb along his huge finger",
+"rest": "sleeps on his side, apron tucked round bear",
+"talk": "speaks softly, one hand over the bear's ears",
+"angry": "crushes a marble chip to dust, silently",
+"surprised": "hunches around the bear, apron torn to rags",
+"celebrate": "lifts the marble bear high like a newborn",
+"walk": "bear riding on his shoulder, one hand steadying",
+"blow": "shoves one open palm forward, moving a mountain"
 },
 "easterner-man/crossbow-1": {
 "work": "spanning his heavy arbalest, stake between his teeth",
@@ -26165,6 +26737,19 @@
 },
 "easterner-man/lore-1": {
 "work": "dusting the stone guardian lion's nose"
+},
+"easterner-man/lore-3": {
+"idle": "offers a steaming tea bowl on both palms",
+"sad": "watches the steam thin above an untouched bowl",
+"leisure": "arranges one plum twig in the tea caddy",
+"rest": "kneads his numb knees, cap slid askew",
+"talk": "turns the bowl's best side toward someone",
+"angry": "presses the caddy lid shut, smile fixed",
+"surprised": "saves bowl on fingertips, robe torn off shoulders",
+"celebrate": "drains the bowl in one gulp, beaming",
+"work": "makes peace between the company's two feuding goats",
+"walk": "bowl on left palm, right hand covering it",
+"blow": "flicks scalding tea straight ahead from the bowl"
 },
 "easterner-man/magic-unorthodox-1": {
 "work": "Stops falling sand with a single lute note",
@@ -26539,6 +27124,19 @@
 "easterner-woman/animal-handling-4": {
 "work": "hooks ripe persimmons down with her herding crook"
 },
+"easterner-woman/artistry-2": {
+"idle": "holds lute upright, plectrum poised above the strings",
+"sad": "hides her face behind one long sleeve",
+"leisure": "paints a moustache on her hand mirror's reflection",
+"rest": "sleeps kneeling bolt upright, lute across her lap",
+"talk": "delivers a punchline from behind her raised plectrum",
+"angry": "snaps a lute string, staring without a blink",
+"surprised": "catches falling hairpins, torn kimono slipping off shoulders",
+"celebrate": "balances a sake cup on her head, unsmiling",
+"work": "stands in as the bean patch's scarecrow",
+"walk": "hugs lute upright, other hand lifting kimono hem",
+"blow": "jabs the lute's neck sideways without looking"
+},
 "easterner-woman/artistry-4": {
 "work": "tosses harvested turnips into a basket on her head"
 },
@@ -26753,7 +27351,17 @@
 "work": "arm-wrestling a clay golem to test it"
 },
 "easterner-woman/lightning-3": {
-"work": "Striking down the plumed commander dummy"
+"work": "choosing one straw warrior with a lightning spear",
+"idle": "lowers her lightning spear, singling somebody out",
+"sad": "regards one fallen black feather on her palm",
+"leisure": "weighs a single go stone between gloved fingers",
+"rest": "sleeps seated inside her feather cloak, spear upright",
+"talk": "states her verdict, one gloved finger raised",
+"angry": "snuffs the spear's lightning in her closing fist",
+"surprised": "clutches feather cloak over split breastplate, helmet flying",
+"celebrate": "sends one lightning bolt skyward from raised spear",
+"walk": "spear low in right hand, left behind back",
+"blow": "drops from above, driving the lightning spear down"
 },
 "easterner-woman/lightning-4": {
 "work": "Hoeing up a shrieking mandrake for potions"
@@ -27030,7 +27638,17 @@
 "work": "blows a kiss, then hoists her opponent"
 },
 "easterner-woman/unarmed-4": {
-"work": "drives her knee into a squadmate's straw pad"
+"work": "swaying drunken elbow strike on a straw dummy",
+"idle": "sways on her heels, gourd slung over shoulder",
+"sad": "hugs her gourd, chin sunk on its top",
+"leisure": "kicks a feathered shuttlecock up off her instep",
+"rest": "lies flat, wet headband pulled over her eyes",
+"talk": "holds out a full cup, mid-story",
+"angry": "yanks her hand wraps tight with her teeth",
+"surprised": "wobbles on one heel, gourd hiding torn jacket",
+"celebrate": "backflips over her own gourd, whooping",
+"walk": "gourd swinging from right hand, left thumb in belt",
+"blow": "stumbles forward, driving her elbow guard upward"
 },
 "easterner-woman/weapon-and-shield-1": {
 "work": "Silent form: shield opens, sword strikes"
@@ -27804,6 +28422,19 @@
 "elf-woman/lore-1": {
 "work": "coaxing fresh ink from a live squid"
 },
+"elf-woman/lore-4": {
+"idle": "carries the potion tray, turning one bottle knowingly",
+"sad": "cups one dimming potion in both hands",
+"leisure": "feeds a glowing moth from a potion cork",
+"rest": "presses a cold bottle to her tired neck",
+"talk": "holds up two bottles, lowering one slowly",
+"angry": "uncorks a black smoking bottle, smile unchanged",
+"surprised": "clutches apron over torn dress, saving one bottle",
+"celebrate": "clinks two bottles, letting their colours fountain up",
+"work": "pouring a potion sample across the counter",
+"walk": "tray level on left palm, right behind back",
+"blow": "flicks a vial open, splashing green fire forward"
+},
 "elf-woman/lore-5": {
 "work": "plants poppies at a fallen comrade's grave"
 },
@@ -27842,6 +28473,19 @@
 },
 "elf-woman/nature-5": {
 "work": "thatching the henhouse roof with fresh straw"
+},
+"elf-woman/negotiation-1": {
+"idle": "clicks her curling tong beside one listening ear",
+"sad": "pulls out her combs, letting the updo collapse",
+"leisure": "sniffs tiny perfume vials, choosing between two",
+"rest": "slips off one heel, rubbing her aching foot",
+"talk": "whispers behind her raised tortoiseshell comb",
+"angry": "snaps a comb in half, smiling sweetly",
+"surprised": "holds up her ripped gown, green hair tumbling",
+"celebrate": "crowns herself with every jewelled hairpin she has",
+"work": "shearing a sheep, leaving it a towering jewelled topknot",
+"walk": "comb between two fingers, other hand on tool belt",
+"blow": "lunges with the curling tong, clamping it shut"
 },
 "elf-woman/polearm-1": {
 "work": "twirling her ribboned halberd like a festival baton"
@@ -28424,7 +29068,17 @@
 "work": "nets a prowling spy below the guard post"
 },
 "northerner-man/roguery-2": {
-"work": "Dazzling crows off the wheat with his mirror"
+"work": "fighting a cabbage-stealing goose",
+"idle": "holds up monster's head, offering his noble profile",
+"sad": "rubs one tiny scratch on his golden pauldron",
+"leisure": "brushes his waist-length waves with a silver brush",
+"rest": "lies on his spread cape, avoiding the dirt",
+"talk": "measures an enormous monster between his spread hands",
+"angry": "throws down his gauntlet, then checks for dents",
+"surprised": "faints backward, hand on brow, golden breastplate split",
+"celebrate": "showers himself with rose petals",
+"walk": "sword on shoulder, monster's head carried by horn",
+"blow": "swings the monster's head horns first, eyes shut"
 },
 "northerner-man/roguery-4": {
 "work": "grooms a vain peacock before a hand mirror"
@@ -28659,7 +29313,17 @@
 "work": "slicing three candles with one gold chakram"
 },
 "northerner-man/throwing-2": {
-"work": "throws a knife from under his knee"
+"work": "drawing a blind card and flinging it at a dummy",
+"idle": "riffles glowing cards in an arc between hands",
+"sad": "stares at a single card gone dark",
+"leisure": "builds a card tower on his flexed forearm",
+"rest": "sleeps with one card laid over each eye",
+"talk": "fans cards toward someone, urging a pick",
+"angry": "tears one card slowly in half, grinning tightly",
+"surprised": "cards burst from shredded clothes, one shielding hips",
+"celebrate": "showers himself with cards, arms thrown wide",
+"walk": "right hand flips a card, left hand pocketed",
+"blow": "draws a card from cuff and slings it"
 },
 "northerner-man/throwing-3": {
 "work": "hauls down the catapult arm, disturbing a sparrow"
@@ -28947,7 +29611,17 @@
 "work": "scolding the captain's muddy boot while brushing it"
 },
 "northerner-woman/lightning-1": {
-"work": "teasing a warrior friend with tickling lightning"
+"work": "knighting a bashful little storm cloud with her spear",
+"idle": "holds spear upright, a spark perched on fingertip",
+"sad": "holds her winged helmet against her heart",
+"leisure": "knits a tiny sock with lightning needles",
+"rest": "warms her bare feet at the crackling speartip",
+"talk": "lays one gloved hand on an unseen shoulder",
+"angry": "lowers her spear quietly, storm gathering behind her",
+"surprised": "holds torn cape closed, hair standing with static",
+"celebrate": "sends lightning branching skyward from her lifted spear",
+"walk": "spear in right hand, winged helmet under left",
+"blow": "hurls her spear downward like a thunderbolt"
 },
 "northerner-woman/lightning-3": {
 "work": "lassoing a full-grown stallion of stormcloud"
@@ -28963,6 +29637,19 @@
 },
 "northerner-woman/lore-4": {
 "work": "appraising potatoes for the kitchen stores"
+},
+"northerner-woman/lore-5": {
+"idle": "slides one glowing bead across her abacus",
+"sad": "takes off her spectacles, abacus hanging low",
+"leisure": "solves a wooden puzzle cube one-handed",
+"rest": "eats bread cut into exactly equal squares",
+"talk": "draws the answer in air with counting rod",
+"angry": "pushes up her spectacles with one stiff finger",
+"surprised": "snatches at bursting abacus beads, dress split hip-high",
+"celebrate": "sets her rods bursting in a perfect circle",
+"work": "catches the storeroom mouse exactly where she calculated",
+"walk": "abacus under left arm, rods floating behind",
+"blow": "flicks one bead, sending ivory rods shooting forward"
 },
 "northerner-woman/magic-unorthodox-1": {
 "work": "setting a glass shard into a rose window"
@@ -29271,7 +29958,17 @@
 "work": "greeting a butterfly with a thrall in headlock"
 },
 "northerner-woman/unarmed-4": {
-"work": "Booping a thrall who balances stacked plates"
+"work": "nose-tapping a thrall who balances on one leg",
+"idle": "balances the full cup on one raised elbow",
+"sad": "swirls her wine, staring down into the cup",
+"leisure": "walks a beetle round the wine cup's rim",
+"rest": "snores upside down against a wall, cup level",
+"talk": "taps an invisible nose with one fingertip",
+"angry": "pours her wine out slowly, grin gone",
+"surprised": "catches flying wine in the cup, tunic ripped",
+"celebrate": "pours wine from the gourd held high overhead",
+"walk": "gourd slung over right shoulder, cup in left",
+"blow": "falls backwards into a rising heel kick"
 },
 "northerner-woman/weapon-and-shield-1": {
 "work": "Holding her ground against a swinging log"
@@ -29358,7 +30055,17 @@
 "work": "tucking in a tired soldier with his ward"
 },
 "orc-man/blood-4": {
-"work": "grinding a crimson spike to a point"
+"work": "feeding his crimson sword from a bottled essence",
+"idle": "feeds red light from sword into his gauntlet",
+"sad": "watches the crimson glow fade from his blade",
+"leisure": "squeezes a blood orange over his open mouth",
+"rest": "sleeps sitting upright, gauntlet locked round sword hilt",
+"talk": "jabs one gauntlet finger upward at someone taller",
+"angry": "crushes red light inside his slowly closing fist",
+"surprised": "staggers back, breastplate shattered off, cape in shreds",
+"celebrate": "beats a fist twice on his glowing breastplate",
+"walk": "longsword flat across both shoulders, wrists hooked over",
+"blow": "rips the sword upward two-handed, red light trailing"
 },
 "orc-man/bow-1": {
 "work": "signals with a blazing ribboned arrow"
@@ -29566,7 +30273,17 @@
 "work": "braces his castle door against a butting ram"
 },
 "orc-man/melee-unorthodox-2": {
-"work": "dozing against a thrall balancing stacked mugs"
+"work": "dozing through a hopeless gourd tug-of-war",
+"idle": "slouches on his giant gourd, scratching his belly",
+"sad": "peers one-eyed into the empty gourd",
+"leisure": "whistles on a blade of grass, eyes shut",
+"rest": "snores draped over the gourd, one sandal dropping",
+"talk": "yawns mid-sentence, waving one floppy hand",
+"angry": "opens one eye, slowly pushing the gourd aside",
+"surprised": "tumbles wide awake, holding up his ripped trousers",
+"celebrate": "drums on his bare belly with both palms",
+"walk": "drags the gourd by rope over one shoulder",
+"blow": "topples over dozing, gourd whipping round after him"
 },
 "orc-man/melee-unorthodox-4": {
 "work": "rolls gravel right up to a thrall's toes"
@@ -29585,6 +30302,19 @@
 },
 "orc-man/negotiation-4": {
 "work": "patches the camp's cracked clay bread oven"
+},
+"orc-man/negotiation-5": {
+"idle": "lifts a lantern in welcome, tally stick ready",
+"sad": "runs his thumb over one unmatched tally notch",
+"leisure": "knits a thick woollen sock, humming",
+"rest": "sits on his crate, munching a raw onion",
+"talk": "holds out a coil of rope, advising kindly",
+"angry": "wags the tally stick like a stern father",
+"surprised": "catches spilling torches against his bared belly",
+"celebrate": "throws both arms open for a big hug",
+"work": "hangs the homecoming lantern for comrades still out",
+"walk": "torch crate on right shoulder, lantern in left",
+"blow": "bumps the loaded crate forward with his belly"
 },
 "orc-man/polearm-1": {
 "work": "drills a frightened recruit into a shield wall"
@@ -29978,6 +30708,19 @@
 },
 "orc-woman/crafting-2": {
 "work": "holds up a handcart while its wheel goes on"
+},
+"orc-woman/crafting-3": {
+"idle": "carries the marble grandmother's head on her hip",
+"sad": "strokes the marble cheek with one dusty thumb",
+"leisure": "rubs charcoal over paper on an old name",
+"rest": "wipes stone dust from her eyes with kerchief",
+"talk": "traces an old woman's wrinkles on own cheek",
+"angry": "grinds a marble chip to powder, silent",
+"surprised": "hugs the marble head close, dress ripped",
+"celebrate": "lifts the marble grandmother high to see",
+"work": "Clears brambles from a forgotten old grave",
+"walk": "marble head slung on back, hammer in right",
+"blow": "drops the iron hammer in one short stroke"
 },
 "orc-woman/crossbow-2": {
 "work": "shoots while treading a rolling log"
@@ -30998,7 +31741,17 @@
 "work": "Practising a silent ambush beside her cheetah"
 },
 "southerner-woman/artistry-1": {
-"work": "scythes the barley with a dancer's swing"
+"work": "treads the grape harvest with a dancer's hips",
+"idle": "draws the coral veil slowly below her eyes",
+"sad": "lets the veil slide down over bowed head",
+"leisure": "paints henna vines along her own foot",
+"rest": "rubs her sore sole, anklets pushed up",
+"talk": "clicks one finger cymbal to make her point",
+"angry": "stills her hip coins with one flat hand",
+"surprised": "catches her torn top, coins scattering, veil ripped",
+"celebrate": "flings her coral veil up, laughing beneath it",
+"walk": "veil trailing from right hand, left on hip",
+"blow": "slams her coin-heavy hip into the enemy"
 },
 "southerner-woman/blood-2": {
 "work": "Punches a runestone with crimson light needles"
@@ -31174,6 +31927,19 @@
 "walk": "chart under one arm, quadrant hanging from fingers",
 "blow": "sweeps her curved silver knife in a crescent"
 },
+"southerner-woman/lore-2": {
+"idle": "swings the brass scale from one lazy finger",
+"sad": "pulls the turquoise scarf down over her eyes",
+"leisure": "sucks a mango stone, juice running to elbow",
+"rest": "dozes in her hammock, one bare foot trailing",
+"talk": "draws a sea monster's humps in the air",
+"angry": "opens one eye, thumb pointing to the door",
+"surprised": "tumbles from torn hammock, skirt ripped, mangoes flying",
+"celebrate": "sways her hips, rum bottle balanced on head",
+"work": "fishes for the company's supper from her hammock",
+"walk": "basket on head, left hand steadying it",
+"blow": "whips the brass scale round by its chains"
+},
 "southerner-woman/magic-unorthodox-1": {
 "work": "painting a crab that leaps off the shield"
 },
@@ -31207,6 +31973,19 @@
 "southerner-woman/mining-3": {
 "work": "painting a company shield with red ochre"
 },
+"southerner-woman/negotiation-4": {
+"idle": "inspects a glowing ring in tweezers, chin raised",
+"sad": "covers her loupe eye with one gloved hand",
+"leisure": "admires ten rings on her own spread fingers",
+"rest": "sleeps sitting, loupe still in, clutching her tray",
+"talk": "pricks each word into the air with tweezers",
+"angry": "holds a fake gem out, demanding its apology",
+"surprised": "grabs her unravelling sari, rings scattering everywhere",
+"celebrate": "grants one slow, regal round of applause",
+"work": "weeds out a mandrake posing as a carrot",
+"walk": "velvet tray level on one raised palm",
+"blow": "slaps with the velvet tray, rings flying"
+},
 "southerner-woman/polearm-1": {
 "work": "commands a thrall rowing a dry washtub"
 },
@@ -31224,7 +32003,17 @@
 "blow": "dives from above behind her winged lance"
 },
 "southerner-woman/polearm-3": {
-"work": "Making a thrall limbo under her club-spear"
+"work": "spearing a coconut without spilling her drinking horn",
+"idle": "leans on her spear, offering a brimming horn",
+"sad": "pours her horn's drink slowly onto the ground",
+"leisure": "slurps from a cracked coconut, chin dripping",
+"rest": "snores on her back, winged helmet over face",
+"talk": "beckons everyone closer with one sweeping arm",
+"angry": "slaps her thighs in war dance, jaw out",
+"surprised": "hops backward, forearm pinning her torn chest wrap",
+"celebrate": "pours the horn from high into her mouth",
+"walk": "spear across both shoulders, wrists hooked over it",
+"blow": "vaults on her spear, both bare feet kicking"
 },
 "southerner-woman/polearm-4": {
 "work": "spears a rolling wicker hoop through its middle"
@@ -31468,6 +32257,19 @@
 },
 "westerner-man/animal-handling-1": {
 "work": "herding a stray raincloud over the cabbages"
+},
+"westerner-man/animal-handling-4": {
+"idle": "drapes scarlet cape over one shoulder, hip cocked",
+"sad": "huddles in his cape like grandmother's shawl",
+"leisure": "flips a betting coin off his thumb",
+"rest": "dabs water on his sunburnt shoulders, wincing",
+"talk": "bows with back turned, chatting over his shoulder",
+"angry": "snorts, two fingers raised as bull's horns",
+"surprised": "covers his split trouser seat with the cape",
+"celebrate": "slides on both knees, bare chest thrown out",
+"work": "Shakes out wet laundry with a bullfighter's flourish",
+"walk": "cape trailing from left hand, sword in right",
+"blow": "flares the cape, thrusts his sword past it"
 },
 "westerner-man/artistry-2": {
 "work": "plays a living scarecrow over the cabbage patch"
@@ -31732,6 +32534,19 @@
 "work": "adds coins to the scales until the buyer nods",
 "walk": "scales hanging from right, left holding coat closed",
 "blow": "whips the bronze scales round by their chains"
+},
+"westerner-man/negotiation-4": {
+"idle": "raps his knuckles on the dented breastplate",
+"sad": "turns an unclaimed helmet slowly in his hands",
+"leisure": "waters a daisy planted in an old helmet",
+"rest": "soaks both huge feet in two old helmets",
+"talk": "flips the blank tag over with thick finger",
+"angry": "bends a steel shoulder guard between bare hands",
+"surprised": "holds breastplate over his belly, apron straps burst",
+"celebrate": "claps two helmets together like cymbals",
+"work": "Glares while giving a hungry recruit extra stew",
+"walk": "breastplate on back, helmets swinging from left fist",
+"blow": "clubs down with a helmet worn on fist"
 },
 "westerner-man/polearm-1": {
 "idle": "rests his lance on one shoulder, chin high",
@@ -32101,6 +32916,19 @@
 },
 "westerner-woman/athletics-4": {
 "work": "lays a perfectly straight brick wall"
+},
+"westerner-woman/athletics-5": {
+"idle": "props one boot on her bucket, hook shouldered",
+"sad": "sits on the upturned bucket, helmet in lap",
+"leisure": "toasts a sausage on the fire hook's tip",
+"rest": "tips the whole water bucket over herself",
+"talk": "shouts through cupped hands, helmet askew",
+"angry": "hurls her brass helmet at the ground",
+"surprised": "clasps the bucket to her chest, coat shredded",
+"celebrate": "drums the upturned bucket with both fists",
+"work": "hooks a stuck imp out of a rain gutter",
+"walk": "fire hook on right shoulder, bucket swinging left",
+"blow": "boots an enemy like a locked door"
 },
 "westerner-woman/blood-1": {
 "work": "blows a kiss that weakens empty armour"
@@ -32670,7 +33498,17 @@
 "work": "saws frozen fish into rations for the stores"
 },
 "wolfkin-man/crafting-5": {
-"work": "feeds the goats with a tiny old catapult"
+"work": "launches the soldiers' mail home by little catapult",
+"idle": "holds a fresh white sheet to the light",
+"sad": "sits over a blank letter, quill unmoving",
+"leisure": "folds a tiny paper catapult, flicking its arm",
+"rest": "wrings pulp water out of his tired tail",
+"talk": "offers a blank sheet with both hands",
+"angry": "twists old rope tight between both fists",
+"surprised": "drops flat, paws over ears, shirt in shreds",
+"celebrate": "tosses white paper sheets up like snow",
+"walk": "paper stack under one arm, screen on back",
+"blow": "slams pulp screen down like a trebuchet arm"
 },
 "wolfkin-man/crossbow-1": {
 "work": "spies out shirkers and tallies them coolly"
@@ -33278,6 +34116,19 @@
 },
 "wolfkin-woman/bow-4": {
 "work": "pumps the beacon bellows past her shift"
+},
+"wolfkin-woman/crafting-3": {
+"idle": "holds the statuette beside her own tilted chin",
+"sad": "turns the statuette's smiling face away from her",
+"leisure": "dangles grapes over her mouth, goddess style",
+"rest": "blows on sore fingers, mallet dropped beside her",
+"talk": "frames her own face with both hands",
+"angry": "snaps her head away, curls whipping, mallet clenched",
+"surprised": "clutches torn dress like statue drapery, mouth agape",
+"celebrate": "crowns her own statuette with the gilt laurels",
+"work": "staking a scarecrow made in her own image",
+"walk": "statuette cradled in left arm, mallet in right",
+"blow": "swings the beechwood mallet, face turned disdainfully aside"
 },
 "wolfkin-woman/crossbow-1": {
 "work": "doing squats under her massive siege crossbow"

@@ -363,22 +363,23 @@
  },
  {
   "id": "negotiation-4",
-  "plan": "Glaring while shoving half your coins back",
-  "kind": "attitude",
-  "shape": "sit",
-  "low": true,
+  "plan": "Glaring dealer punches his armour to prove it holds",
+  "kind": "movement",
+  "shape": "thrust",
+  "low": false,
   "eyes": "viewer",
-  "pose": "He sits on a mountain of pelts, shoving half the coins back across a barrel, glaring heavily with eyes on the viewer",
-  "place": "On a freezing overcast morning, at a riverside fur market of log stalls.",
-  "out": "a close charcoal hide kaftan to the knee, closed to the neck with bone toggles, long fitted sleeves, deep fox-orange fur collar, charcoal wool trousers, fur-topped dark boots",
-  "kit": "a roped bundle of pelts and a notched tally stick",
-  "look": "ruddy fair skin, rough black shoulder-length hair, big thick black beard, steel-grey eyes, left eye half-closed under an old pale lid scar",
+  "pose": "He slams his huge fist into the dented breastplate held up in his other hand, proving its strength, glaring darkly at the viewer.",
+  "place": "On a rainy morning, under a canvas market stall hung with old armour.",
+  "out": "a thick fox-orange leather apron buckled over a fitted charcoal wool tunic with pushed-up sleeves, a short dark fur collar, a wide belt of spare buckles, one battered steel shoulder guard, charcoal trousers, fur-topped dark boots",
+  "kit": "a dented steel breastplate with a blank tag, two old helmets",
+  "look": "ruddy fair skin, steel-grey eyes, the left half-closed under an old pale lid scar, rough black shoulder-length hair, big thick black beard",
   "faces": [
-   "a brooding, one-eyed glare",
-   "a gruff, beard-hidden smile",
-   "a thunderous, silent scowl",
-   "even the scarred lid lifts"
-  ]
+   "a heavy, brooding glare",
+   "a gruff smile hidden in beard",
+   "a thunderous, one-eyed scowl",
+   "good eye bulging, beard dropped"
+  ],
+  "ears": ""
  },
  {
   "id": "smithing-3",

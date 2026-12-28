@@ -1,0 +1,250 @@
+[
+{
+"n": 0,
+"job": "sculptor",
+"id": "catkin-man/crafting-3",
+"why": "Already owns mallet, chisels and a fine contempt for patrons who pay for beauty.",
+"becomes": "A rebellious catkin sculptor who mocks the nobles who pose for him and still carves them more beautiful than they deserve.",
+"note": "a marble figure half out of its block, mallet and chisel, stone dust to the elbows, a kerchief or an apron over bare strong arms"
+},
+{
+"n": 1,
+"job": "sculptor",
+"id": "easterner-man/crafting-1",
+"why": "Huge arms, soft voice, and he smooths everything until nothing scratches.",
+"becomes": "A huge, soft-spoken Korean sculptor who carves sleeping bears and tigers in marble and polishes them until they seem warm.",
+"note": "a marble figure half out of its block, mallet and chisel, stone dust to the elbows, a kerchief or an apron over bare strong arms"
+},
+{
+"n": 2,
+"job": "sculptor",
+"id": "orc-woman/crafting-3",
+"why": "Quiet, steady, and she already lets her chisels do the speaking.",
+"becomes": "A quiet orc sculptor who carves her clan's forgotten grandmothers in marble, because nobody else ever made statues of them.",
+"note": "a marble figure half out of its block, mallet and chisel, stone dust to the elbows, a kerchief or an apron over bare strong arms"
+},
+{
+"n": 3,
+"job": "sculptor",
+"id": "wolfkin-woman/crafting-3",
+"why": "Smug, spoiled and certain that everything she makes is the finest.",
+"becomes": "A smug wolfkin sculptor who carves marble goddesses with her own face and says no better model could be found.",
+"note": "a marble figure half out of its block, mallet and chisel, stone dust to the elbows, a kerchief or an apron over bare strong arms"
+},
+{
+"n": 4,
+"job": "valkyrie",
+"id": "northerner-woman/lightning-1",
+"why": "A tall Nordic storm-bringer who already praises her friends as lightning falls.",
+"becomes": "A serene Nordic valkyrie who comes down with the lightning and gently tells each brave soldier how well they fought.",
+"note": "a winged helmet, bright mail or a breastplate, a spear and a shining shield; she picks the bravest off the battlefield"
+},
+{
+"n": 5,
+"job": "valkyrie",
+"id": "catkin-woman/weapon-and-shield-2",
+"why": "Proud and bold, she raises a shining shield and frightened soldiers become brave.",
+"becomes": "A proud catkin valkyrie with a golden lion shield who finds the bravery in frightened soldiers before they find it themselves.",
+"note": "a winged helmet, bright mail or a breastplate, a spear and a shining shield; she picks the bravest off the battlefield"
+},
+{
+"n": 6,
+"job": "valkyrie",
+"id": "southerner-woman/polearm-3",
+"why": "A laughing spear fighter who would make any warriors' heaven a good party.",
+"becomes": "A merry Island valkyrie who picks the bravest fighters off the battlefield and personally pours the first drink at their feast.",
+"note": "a winged helmet, bright mail or a breastplate, a spear and a shining shield; she picks the bravest off the battlefield"
+},
+{
+"n": 7,
+"job": "valkyrie",
+"id": "easterner-woman/lightning-3",
+"why": "She already searches a whole battlefield for the one person who matters.",
+"becomes": "A stern Japanese valkyrie who watches the whole battle from above, chooses one worthy warrior and never explains her choice.",
+"note": "a winged helmet, bright mail or a breastplate, a spear and a shining shield; she picks the bravest off the battlefield"
+},
+{
+"n": 8,
+"job": "drunken master",
+"id": "orc-man/melee-unorthodox-2",
+"why": "A drowsy tavern brawler who already sits down between rounds.",
+"becomes": "A drowsy orc drunken master who dozes through his students' lessons and beats all of them without quite waking up.",
+"note": "a big gourd of wine, red cheeks, a swaying stance that never misses"
+},
+{
+"n": 9,
+"job": "drunken master",
+"id": "northerner-woman/unarmed-4",
+"why": "Slippery, grinning and fond of tapping noses, she only needs the gourd.",
+"becomes": "A grinning Nordic drunken master who stumbles out of every hold, taps her opponent's nose and never spills her wine.",
+"note": "a big gourd of wine, red cheeks, a swaying stance that never misses"
+},
+{
+"n": 10,
+"job": "drunken master",
+"id": "easterner-woman/unarmed-4",
+"why": "She already boxes, wrestles and drinks with the whole squad.",
+"becomes": "A sporty Korean drunken master who learned her swaying style by outdrinking her old teacher and now buys the squad's rounds.",
+"note": "a big gourd of wine, red cheeks, a swaying stance that never misses"
+},
+{
+"n": 11,
+"job": "shopkeeper",
+"id": "orc-man/negotiation-5",
+"why": "A warm old peacemaker is exactly who quarrelling treasure hunters need.",
+"becomes": "A warm old orc who keeps the general store at a dungeon gate and counts his customers safely back out.",
+"note": "an apron over good clothes, a counter with mixed goods, a price for everything; each keeps another kind of shop (a general store at a dungeon gate, potions, curiosities, used armour, lucky charms, provisions)"
+},
+{
+"n": 12,
+"job": "shopkeeper",
+"id": "dragonkin-man/negotiation-1",
+"why": "A masked trader by candlelight belongs behind a counter of strange things.",
+"becomes": "A masked dragonkin who keeps a candlelit shop of curiosities and always seems to know what each customer came for.",
+"note": "an apron over good clothes, a counter with mixed goods, a price for everything; each keeps another kind of shop (a general store at a dungeon gate, potions, curiosities, used armour, lucky charms, provisions)"
+},
+{
+"n": 13,
+"job": "shopkeeper",
+"id": "westerner-man/negotiation-4",
+"why": "His glare stops haggling, and his soft heart sets the real prices.",
+"becomes": "A menacing European who sells used armour, glares at every haggler and quietly lets poor recruits pay when they come home.",
+"note": "an apron over good clothes, a counter with mixed goods, a price for everything; each keeps another kind of shop (a general store at a dungeon gate, potions, curiosities, used armour, lucky charms, provisions)"
+},
+{
+"n": 14,
+"job": "shopkeeper",
+"id": "southerner-woman/lore-2",
+"why": "She pours slowly, talks long and has never hurried for a customer.",
+"becomes": "An easy-going Island shopkeeper who sells provisions from her hammock and lets customers fetch, weigh and wrap everything themselves.",
+"note": "an apron over good clothes, a counter with mixed goods, a price for everything; each keeps another kind of shop (a general store at a dungeon gate, potions, curiosities, used armour, lucky charms, provisions)"
+},
+{
+"n": 15,
+"job": "shopkeeper",
+"id": "elf-woman/lore-4",
+"why": "Her small smile is the only label a mysterious bottle needs.",
+"becomes": "An enigmatic elf potion seller who answers every question about her bottles with a small smile and is never wrong.",
+"note": "an apron over good clothes, a counter with mixed goods, a price for everything; each keeps another kind of shop (a general store at a dungeon gate, potions, curiosities, used armour, lucky charms, provisions)"
+},
+{
+"n": 16,
+"job": "shopkeeper",
+"id": "catkin-woman/negotiation-4",
+"why": "Honest and thorough, she would really test every charm she sells.",
+"becomes": "A diligent catkin who sells lucky charms, wears each one for a week first and honestly reports how lucky she was.",
+"note": "an apron over good clothes, a counter with mixed goods, a price for everything; each keeps another kind of shop (a general store at a dungeon gate, potions, curiosities, used armour, lucky charms, provisions)"
+},
+{
+"n": 17,
+"job": "bullfighter",
+"id": "westerner-man/animal-handling-4",
+"why": "He swaggers before charging beasts and always bets on himself.",
+"becomes": "A swaggering European bullfighter who bets on himself before every fight and turns his back on the bull to bow.",
+"note": "a tight embroidered jacket, a red cape, a thin sword, all pride"
+},
+{
+"n": 18,
+"job": "belly dancer",
+"id": "southerner-woman/artistry-1",
+"why": "She already spins in a coin belt while the tavern holds its breath.",
+"becomes": "A sultry Desert belly dancer who can silence a tavern with one shake of her coins and enjoys making it wait.",
+"note": "coins on the hips, a bare midriff, flowing veils"
+},
+{
+"n": 19,
+"job": "geisha",
+"id": "easterner-woman/artistry-2",
+"why": "Perfect composure and heartbreaking strings are already her whole art.",
+"becomes": "A composed Japanese geisha who plays the three-stringed lute without a flicker and delivers her best jokes with the same still face.",
+"note": "a white-painted face, ornate hairpins, an elegant kimono, a three-stringed lute or a fan"
+},
+{
+"n": 20,
+"job": "tea ceremony master",
+"id": "easterner-man/lore-3",
+"why": "Pleasant and patient, he already steers great houses with a gentle touch.",
+"becomes": "A pleasant Chinese tea ceremony master who seats feuding lords side by side and whisks slowly until they have to talk.",
+"note": "plain fine robes, a tea bowl and a bamboo whisk, perfect calm"
+},
+{
+"n": 21,
+"job": "court hairdresser",
+"id": "elf-woman/negotiation-1",
+"why": "Stylish and silken, she lets others talk, as everyone does in her chair.",
+"becomes": "A silken elf court hairdresser who builds towering jewelled hairdos while her noble clients tell her absolutely everything.",
+"note": "combs, pins and hot irons in a belt, a towering jewelled hairdo of their own making"
+},
+{
+"n": 22,
+"job": "blood knight",
+"id": "orc-man/blood-4",
+"why": "A powerful, ruthless red-magic fighter who looks born for dark plate.",
+"becomes": "A ruthless orc blood knight whose glowing sword drinks his enemies' strength, so he always challenges the strongest one first.",
+"note": "dark red plate and a sword that glows deep red with stolen strength"
+},
+{
+"n": 23,
+"job": "papermaker",
+"id": "wolfkin-man/crafting-5",
+"why": "His steady hands left war behind, and old rope makes good paper.",
+"becomes": "A quiet wolfkin veteran who once built siege engines and now turns old rope into white paper for soldiers' letters home.",
+"note": "a wide pulp screen dripping over a vat, white sheets hung to dry, rolled sleeves"
+},
+{
+"n": 24,
+"job": "firefighter",
+"id": "westerner-woman/athletics-5",
+"why": "Rowdy, tough and already hauling water by her own rules.",
+"becomes": "A rowdy European firefighter who kicks in doors, ignores every order to wait and has never left anyone inside.",
+"note": "a soot-streaked coat, a bucket, a long hook, a helmet, water at their command"
+},
+{
+"n": 25,
+"job": "item appraiser",
+"id": "southerner-woman/negotiation-4",
+"why": "Haughty, hard to please and personally offended by anything second-rate.",
+"becomes": "A haughty Indian item appraiser who takes every fake as a personal insult and demands that it apologise to her.",
+"note": "a loupe in one eye, white gloves, a tray of glowing rings and odd amulets"
+},
+{
+"n": 26,
+"job": "arithmetician",
+"id": "northerner-woman/lore-5",
+"why": "Cool and exact, she finds any answer at once and wastes no word.",
+"becomes": "A cool Slavic arithmetician who works out where every enemy will step and has the answer waiting there for them.",
+"note": "a big abacus with glowing beads, rings of light and counting rods that strike far-off foes"
+},
+{
+"n": 27,
+"job": "card mage",
+"id": "northerner-man/throwing-2",
+"why": "A cheeky thrower with a fan of blades needs only change them for cards.",
+"becomes": "A cheeky Nordic card mage who stakes every fight on the next card he draws and grins widest at bad ones.",
+"note": "a fan of glowing cards, sleeves full of more, a gambler's smile"
+},
+{
+"n": 28,
+"job": "fake hero",
+"id": "northerner-man/roguery-2",
+"why": "Gorgeous, vain and sure of applause, he lacks only the heroic deeds.",
+"becomes": "A gorgeous Nordic fake hero who poses with monsters other people killed and faints if his golden armour gets scratched.",
+"note": "a splendid cape and spotless golden armour that has never seen a fight, a big pose, a monster head somebody else cut off"
+},
+{
+"n": 29,
+"job": "saddler",
+"id": "dragonkin-woman/tailoring-5",
+"why": "Leather, awl and waxed thread are already in her strong hands.",
+"becomes": "A brash dragonkin saddler who stitches saddles for riders of every shape and tells proud knights exactly how badly they sit.",
+"note": "a fine padded saddle on a wooden stand, an awl, waxed thread, strong hands"
+},
+{
+"n": 30,
+"job": "man-at-arms",
+"id": "dragonkin-man/single-weapon-2",
+"why": "Scarred, weary and loyal, he has outlived titles but not his duty.",
+"becomes": "A scarred dragonkin man-at-arms who outlived his famous order and is content to guard one small castle gate well.",
+"note": "a plain steel helmet, mail and a padded coat, an arming sword and a scuffed shield; the honest soldier of every castle"
+}
+]

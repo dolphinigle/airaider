@@ -148,10 +148,10 @@
   "group": "tailoring",
   "job": "Tailoring (work skill)",
   "id": "tailoring-5",
-  "name": "Dragonkin leather-coat stitcher",
+  "name": "Dragonkin saddler",
   "archetypeFamily": "delinquent",
-  "twist": "A brash dragonkin who stitches bold colours onto leather coats and stands up for every outcast who wears one.",
-  "personality": "brash, defiant, loyal, protective",
+  "twist": "A brash dragonkin saddler who stitches saddles for riders of every shape and tells proud knights exactly how badly they sit.",
+  "personality": "brash, defiant, blunt, loyal",
   "expression": "a crooked, challenging smirk with one brow raised",
   "face": "a strong-jawed adult face with olive skin, high cheekbones, a bold straight nose and dark angled brows; sharp green eyes with slit pupils; choppy scarlet hair to the shoulders, swept to one side; uneven spiky black horns, three points on one side and two on the other; a small pointed fang; plain steel ear studs",
   "body": "athletic",
@@ -159,25 +159,25 @@
   "mark": "",
   "heightCm": 180,
   "clothingFamily": "skintight",
-  "clothingSubtype": "tight leathers, patchwork jerkin-dress",
-  "clothes": "a sleeveless mid-thigh jerkin-dress of close-fitted oxblood and gunpowder-grey leather patches joined with thick acid-yellow stitching, a high collar, a row of steel buckles up the left side, bare arms with a gunpowder leather wrist guard, dark grey hose, tall oxblood boots to the knee",
+  "clothingSubtype": "laced leather bodice with fitted breeches",
+  "clothes": "a sleeveless saddle-tan leather bodice laced tight up the front with thick acid-yellow cord over a cobalt-blue linen undershirt, bare strong arms with a wide leather stitching cuff on one wrist, close-fitted cobalt wool breeches with tan leather patches inside the thighs, a short half-apron of scarred hide with loops for tools, and tall buckled tan boots",
   "palette": [
    [
-    "oxblood",
-    "#6e1f28"
+    "saddle tan",
+    "#b5713a"
+   ],
+   [
+    "cobalt",
+    "#2c4fa3"
    ],
    [
     "acid yellow",
     "#d8d23a"
-   ],
-   [
-    "gunpowder",
-    "#43464b"
    ]
   ],
-  "kit": "a wooden-handled leather awl and a spool of thick waxed acid-yellow thread",
-  "variant": "leather awl",
-  "work": "Tailoring: stitches and patches leather coats at the tailor's",
+  "kit": "a fine padded leather saddle on a wooden stand, a wooden-handled awl and a spool of waxed acid-yellow thread",
+  "variant": "saddle, awl and waxed thread",
+  "work": "Tailoring: cuts, pads and stitches leather saddles and harness at the tailor's",
   "wings": "scarred spiky black bat wings folded loosely behind her shoulders"
  }
 ]

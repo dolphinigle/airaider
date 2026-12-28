@@ -362,22 +362,23 @@
  },
  {
   "id": "negotiation-1",
-  "plan": "kneeling by candlelight, weighing one perfect pearl",
+  "plan": "Clockwork bird singing on the masked shopkeeper's finger",
   "kind": "quiet",
-  "shape": "kneel or crouch",
-  "low": true,
+  "shape": "power stance",
+  "low": false,
   "eyes": "viewer",
-  "pose": "He kneels at a low table, lowering one glowing pearl onto a small bronze scale, his masked eyes quietly on the viewer.",
-  "place": "Past midnight, in the candlelit cabin of a wooden river barge.",
-  "out": "a pearl-black silk coat-dress to the knee, closed to the neck, long sleeves, slanting nacre buttons, long pearl-black silk gloves, narrow aged-bronze belt, slim black boots",
-  "kit": "a small bronze pearl scale, a black lacquer box",
-  "look": "straight pearl-banded black horns, bronze half-mask over narrow snout, smooth head with no ears, iridescent black scales, pearl-pale jaw, no hair, white eyes; wings: iridescent black leathery wings folded like a cloak behind him",
+  "pose": "He stands behind his counter, the clockwork bird singing on his gloved finger, smiling faintly below the mask, eyes on the viewer.",
+  "place": "On a foggy morning, at the open-shuttered front of a timber trading post.",
+  "out": "a pearl-black silk coat-dress, closed to the neck and falling to the knee, slanting nacre buttons, a deep-plum velvet apron with bronze moths, long black silk gloves, a bronze chain of keys, slim black boots",
+  "kit": "a bronze candlestick and velvet tray of small curiosities",
+  "look": "dragon, iridescent black scales with blue-violet sheen, pearl-pale lower jaw and throat, bronze half-mask, glowing white eyes, straight black dragon horns with pearl bands, black tail",
   "faces": [
    "a faint, unreadable smile",
-   "mask tilted, lips curving",
-   "lips pressed thin, eyes flaring",
-   "lips parted below the mask"
-  ]
+   "a slow, secret-keeping smile",
+   "a thin mouth, white eyes narrowed",
+   "jaw parted, eyes flaring bright"
+  ],
+  "ears": ""
  },
  {
   "id": "roguery-5",

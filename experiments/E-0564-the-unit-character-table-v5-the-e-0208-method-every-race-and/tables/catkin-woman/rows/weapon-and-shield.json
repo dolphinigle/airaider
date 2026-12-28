@@ -40,9 +40,9 @@
   "group": "weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style)",
   "id": "weapon-and-shield-2",
-  "name": "Catkin lion-shield commander",
+  "name": "Catkin lion-shield valkyrie",
   "archetypeFamily": "born leader",
-  "twist": "A bold catkin commander who raises her lion shield and turns frightened soldiers into an army.",
+  "twist": "A proud catkin valkyrie with a golden lion shield who finds the bravery in frightened soldiers before they find it themselves.",
   "personality": "bold, inspiring, decisive, generous",
   "expression": "a bright, fearless smile with a steady gaze",
   "face": "tanned skin, a strong heart-shaped face with a firm chin, a broad straight nose and thick golden brows; bright blue eyes with slit pupils; a full golden mane of hair, thick and layered, swept back from the brow and spreading past her shoulders; round golden lion ears showing clearly through it, small neat fangs in her smile",
@@ -51,8 +51,8 @@
   "mark": "",
   "heightCm": 172,
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "brigandine with plated arms",
-  "clothes": "fitted bright scarlet brigandine covered in rows of golden studs, its high collar open at the throat, polished steel plate sleeves with gold-edged lion-faced shoulder guards, a banner-blue battle skirt split at both sides to mid-thigh over dark fitted breeches, a wide gold-buckled belt, steel knee guards and tall brown boots",
+  "clothingSubtype": "golden scale mail with winged helm",
+  "clothes": "a golden winged half-helm open at the top for the ears and mane, a shining shirt of golden scale mail shaped to the waist, broad steel shoulder guards, a bright scarlet cloak pinned at both shoulders, a scarlet battle skirt split at the sides to mid-thigh over dark fitted breeches, a banner-blue sash belt, golden greaves over brown boots",
   "palette": [
    [
     "lion gold",
@@ -67,8 +67,8 @@
     "#1f3c88"
    ]
   ],
-  "kit": "a blue kite shield with a raised golden lion's head, and a straight longsword with a gilded crossguard",
-  "variant": "kite shield, longsword",
+  "kit": "a round golden shield with a raised lion's head, and a sturdy one-handed spear with a broad steel blade",
+  "variant": "round lion shield, short spear",
   "work": "Leadership: drills new recruits into a steady shield line as drill trainer"
  },
  {

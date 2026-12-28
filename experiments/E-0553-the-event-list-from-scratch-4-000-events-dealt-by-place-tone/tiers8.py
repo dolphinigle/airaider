@@ -38,7 +38,7 @@ def write(name, *B):
 - Women and men have the same jobs, strength, faults and jokes here: no more about looks, love or tidiness with the one than with the other.
 ''' + '\n'.join(CARD[i] + stories(i, S[i]) + '\n   MISSING: ' + '; '.join(f'{n + 1} for "cast":"{s}" ({SAYS[s]})' for s, n in sorted(missing(S[i]).items())) for i in ids(g)) + '\n\nWrite the missing ones. There is one more for each cast than is needed, so that the best can be chosen.\nOne JSON line a story, nothing else:\n{"id":"n0001-2","cast":"1","title":"...","text":"..."}'
         r, k = ask(guide.text() + '\n\n---\n' + T.RULES.replace('4 is the land\'s.', ''), q, 'medium'); X = lines(r); print(g, len(X), k, 'tokens', flush=True); return X
-    with ThreadPoolExecutor(4) as ex: X = [x for r in ex.map(one, groups(list(B), 3)) for x in r]
+    with ThreadPoolExecutor(5) as ex: X = [x for r in ex.map(one, groups(list(B), 3)) for x in r]
     n = collections.Counter()
     for x in X: x['cast'] = str(x['cast']); n[x['id'], x['cast']] += 1; x['n'] = f"{x['id']}/{x['cast']}{'xyzuvw'[n[x['id'], x['cast']] - 1]}"
     put(P(name, 'raw'), X); print(len(X), 'candidates')
@@ -72,7 +72,7 @@ def choose(name, *B):
     def one(g):
         q = '\n\n'.join(CARD[i] + stories(i, S[i]) + '\n   TAKE: ' + ', '.join(f'{n} of cast {s}' for s, n in sorted(missing(S[i]).items())) + ''.join(f"\n   {x['n']} {x['title']}: {x['text']}" + ''.join('\n        ! ' + m for m in M[x['n']] + fault(i, x)) for x in X if x['id'] == i) for i in ids(g))
         r, k = ask(guide.text() + '\n\n---\n' + T.RULES.replace('4 is the land\'s.', ''), 'You are the editor. Of each tier-up\'s numbered stories take as many of each cast as it says: the ones a player would enjoy most, true to the rules, and all eight (with the standing ones) as unlike each other as can be, also unlike those of the building\'s other tiers. The readers\' marks (!) are hints: weigh them. Where a taken story has a real fault, mend it with as few words as possible, or tell it anew on another moment of the room if it is hollow; give "title" and "text" only then. Titles are all different.\n\n' + q + '\n\nOne JSON line for each taken story, nothing else:\n{"n":"n0010-2/1x"} or {"n":"n0010-2/1x","title":"...","text":"..."}', 'medium'); print(g, k, 'tokens', flush=True); return lines(r)
-    with ThreadPoolExecutor(4) as ex: Y = [y for r in ex.map(one, groups(list(B), 3)) for y in r]
+    with ThreadPoolExecutor(5) as ex: Y = [y for r in ex.map(one, groups(list(B), 3)) for y in r]
     by = {x['n']: x for x in X}; out = []; need = {i: missing(S[i]) for i in ids(B)}
     for y in Y: x = by[y['n']]; out.append(dict(id=x['id'], cast=x['cast'], title=y.get('title', x['title']), text=y.get('text', x['text']), n=x['n'], mended='text' in y))
     for i, m in need.items():

@@ -4,9 +4,9 @@
   "group": "lightning",
   "job": "Lightning (Magic fighting style)",
   "id": "lightning-1",
-  "name": "Nordic storm mage",
+  "name": "Nordic lightning valkyrie",
   "archetypeFamily": "onee-san",
-  "twist": "A serene Nordic storm mage who calls lightning softly and praises her friends as it falls.",
+  "twist": "A serene Nordic valkyrie who comes down with the lightning and gently tells each brave soldier how well they fought.",
   "personality": "serene, warm, encouraging, gently teasing",
   "expression": "a soft, knowing smile with relaxed eyes",
   "face": "a Nordic face, a grown woman's, with fair, clear skin, broad high cheekbones, a straight fine nose and full soft lips; kind violet eyes under gently arched pale brows; long loose lilac-blond hair falling in smooth waves past her shoulders",
@@ -15,8 +15,8 @@
   "mark": "",
   "heightCm": 176,
   "clothingFamily": "skintight",
-  "clothingSubtype": "corset-coat with split tails over embroidered hose",
-  "clothes": "a storm-violet silk corset-coat boned close to the body, with a low curved neckline beneath a tall soft-gold collar of overlapping leaves, long tight sleeves, hip-length in front and falling behind in two long pointed tails lined in lightning silver, close storm-violet hose veined with branching silver embroidery from hip to ankle, and silver heeled ankle boots",
+  "clothingSubtype": "silk sheath dress with mail corset",
+  "clothes": "an open-faced silver helmet with small swept-back wings of leaf-shaped feathers, a boned corset of fine lightning-silver mail with a low curved neckline over a storm-violet silk sheath dress, close to the hips and split to mid-thigh, soft-gold leaf clasps holding a long pale violet cape behind bare shoulders, long silver gloves, heeled silver boots",
   "palette": [
    [
     "storm violet",
@@ -31,9 +31,9 @@
     "#e7cf87"
    ]
   ],
-  "kit": "a slim silver wand with a leaf-shaped tip, pale branching lightning flowing from it",
-  "variant": "silver wand lightning",
-  "work": "doctor: tends the sick in the infirmary, easing stiff and aching muscles with a faint warm current",
+  "kit": "a slender silver spear with a leaf-shaped head, pale branching lightning streaming from its tip",
+  "variant": "lightning-casting spear",
+  "work": "doctor: tends the wounded in the infirmary, easing stiff and aching muscles with a faint warm current",
   "heritage": "nordic",
   "skin": "fair",
   "dress": "elven"

@@ -267,22 +267,23 @@
  },
  {
   "id": "athletics-5",
-  "plan": "rowdy hauler charging uphill with two brimming buckets",
+  "plan": "Firefighter kicking down the burning door to reach you",
   "kind": "movement",
-  "shape": "haul or carry",
+  "shape": "thrust",
   "low": false,
   "eyes": "viewer",
-  "pose": "She charges uphill under her yoke, two full buckets swinging and splashing, throwing the viewer a cocky smirk, eyes on the viewer.",
-  "place": "On a chilly, cloudy morning, on a steep muddy lane above a stone well.",
-  "out": "a tight pine-green hide tunic to mid-thigh, closed at the throat, side-laced in carrot orange, a loose orange-lined hood hanging behind, a broad grey belt, fitted ash-grey wool breeches, fur-cuffed hide boots",
-  "kit": "a carved shoulder yoke with two iron-banded oak buckets",
-  "look": "fair skin, light freckles, a firm square jaw, low straight brows, dark chestnut hair in two tight braids, heavy-lidded blue-grey eyes",
+  "pose": "She kicks a burning door to splinters, fire hook in one hand, water slopping from her bucket, smirking cockily at the viewer.",
+  "place": "At night, in the smoke-filled, burning hallway of a timber town house.",
+  "out": "a heavy carrot-orange wool fire coat to mid-thigh, buttoned shut in brass and belted, sooty and singed, a polished brass helmet with a leather neck flap, fitted soot-black breeches, leather gloves in the belt, tall fur-cuffed black boots",
+  "kit": "an iron fire hook on a pole and a water bucket",
+  "look": "fair freckled skin, sharp blue-grey eyes, low straight brows, dark chestnut hair in two tight braids to the shoulder blades, rough strands loose at the brow",
   "faces": [
-   "heavy-lidded, chin-out look",
-   "crooked, cocky half-smirk",
-   "snarl, brows down low",
-   "smirk gone, eyes popped open"
-  ]
+   "a bored look, chin raised",
+   "a cocky, sooty half-smirk",
+   "shouting, freckled nose wrinkled",
+   "heavy lids snapped wide open"
+  ],
+  "ears": ""
  },
  {
   "id": "crafting-4",

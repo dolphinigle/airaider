@@ -43,36 +43,36 @@
   "group": "artistry",
   "job": "Artistry (work skill)",
   "id": "artistry-2",
-  "name": "Japanese koto virtuoso",
+  "name": "Japanese lute-playing geisha",
   "archetypeFamily": "kuudere",
-  "twist": "A distant Japanese koto player whose face stays still while her music breaks hearts.",
-  "personality": "reserved, precise, composed, quietly tender",
+  "twist": "A composed Japanese geisha who plays the three-stringed lute without a flicker and delivers her best jokes with the same still face.",
+  "personality": "reserved, precise, composed, dryly funny",
   "expression": "still and cool, eyes half lowered",
   "face": "a Japanese face, a grown woman of about thirty with pale fair skin, a long refined face with a narrow high-bridged nose, thin straight brows, a small beauty spot below one eye, muted wine lips and long cool grey eyes; black hair streaked with white, perfectly straight, centre parted and falling to the waist",
   "body": "slender",
   "bodyText": "tall and willowy, with long legs, a narrow waist, a long neck and light muscle under pale fair skin",
   "mark": "",
   "heightCm": 171,
-  "clothingFamily": "skintight",
-  "clothingSubtype": "fitted silk kimono-dress",
-  "clothes": "an ink black silk kimono-dress wrapped close from collar to ankle, with snow-white inner collar edges, narrow wrist-length sleeves, a slim wisteria sash tied flat and a narrow trailing hem embroidered with wisteria blossoms, worn with white split-toed socks and black lacquered sandals; only the neck and hands show",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "formal geisha's kimono",
+  "clothes": "a formal ink-black silk kimono with wisteria blossoms trailing up from its long hem, the collar set low at the nape over a vermilion under-collar, long hanging sleeves, a broad silver-white brocade sash tied in a flat knot behind, white face paint with small red lips, ornate silver hairpins with silk wisteria drops at one side of her hair, white split-toed socks and black lacquered sandals",
   "palette": [
    [
     "ink black",
     "#101014"
    ],
    [
-    "snow",
-    "#f7f9fc"
-   ],
-   [
     "wisteria",
     "#8d7cc6"
+   ],
+   [
+    "vermilion",
+    "#d9412b"
    ]
   ],
-  "kit": "a long thirteen-string koto of pale polished wood with white bridges, and ivory finger picks on three fingers",
-  "variant": "thirteen-string koto",
-  "work": "Artistry: plays slow koto music for guests at the company's evening concerts",
+  "kit": "a slender three-stringed lute with a long dark neck and a square pale body, and a broad ivory plectrum",
+  "variant": "three-stringed lute",
+  "work": "Artistry: plays the lute, sings and tells deadpan jokes for guests at the company's evening concerts",
   "heritage": "japanese",
   "skin": "fair",
   "dress": "eastern"

@@ -112,9 +112,9 @@
   "group": "negotiation",
   "job": "Negotiation (work skill)",
   "id": "negotiation-4",
-  "name": "Catkin wool broker",
+  "name": "Catkin lucky-charm shopkeeper",
   "archetypeFamily": "earnest hard worker",
-  "twist": "A diligent catkin wool broker who checks every bale herself and always keeps her prices honest.",
+  "twist": "A diligent catkin who sells lucky charms, wears each one for a week first and honestly reports how lucky she was.",
   "personality": "diligent, honest, careful, warm, steady",
   "expression": "a small, sincere smile with focused, attentive eyes",
   "face": "a gently square adult face with light brown skin, a firm rounded chin, a straight slim nose, full dark brows and full lips; deep dark brown eyes with slit pupils under thick lashes; dark chestnut hair parted in the middle and worn in two long, smooth braids to the hips, tied with cream wool cord; brown-and-cream calico cat ears with cream inner fur",
@@ -123,25 +123,25 @@
   "mark": "",
   "heightCm": 166,
   "clothingFamily": "uniform, plain",
-  "clothingSubtype": "merchant's work dress",
-  "clothes": "a long, loose woad-blue wool work dress with a high square neckline and long sleeves turned back to the elbow in saffron cuffs, an ankle-length full skirt, an undyed grey linen half-apron tied at the waist with rows of sewn pockets, a short undyed grey hooded wool capelet buttoned at the collarbone, a saffron-dyed leather belt pouch and sturdy grey-brown leather ankle boots; covered, with light brown forearms showing",
+  "clothingSubtype": "shopkeeper's dress and charm-pinned apron",
+  "clothes": "a clover-green wool dress with a square neckline, a snug laced waist, sleeves rolled to the elbow and a full skirt to the ankle, under a cream linen shop apron pinned all over with little charms: tiny horseshoes, pressed four-leaf clovers, carved acorns and painted wooden stars; several knotted saffron cord bracelets on both wrists, a horseshoe pendant and sturdy brown leather ankle boots",
   "palette": [
    [
-    "woad blue",
-    "#3e5c9a"
+    "clover green",
+    "#4f8f3a"
    ],
    [
-    "saffron wool",
+    "cream linen",
+    "#f3e8cc"
+   ],
+   [
+    "saffron cord",
     "#e8a83a"
-   ],
-   [
-    "undyed grey",
-    "#b8b4ac"
    ]
   ],
-  "kit": "a brass hanging balance scale with a wool hook, and a bundle of notched wooden tally sticks tied with cord",
-  "variant": "hanging wool scale",
-  "work": "Negotiation: weighs, grades and trades bales of wool with drovers and buyers at the trading post"
+  "kit": "a folding wooden display board hung with rows of horseshoes, clover pendants, knotted cords and carved acorns, and a small coin box",
+  "variant": "lucky charm board",
+  "work": "Negotiation: tests, prices and sells lucky charms to travellers at the trading post"
  },
  {
   "kind": "merc",
