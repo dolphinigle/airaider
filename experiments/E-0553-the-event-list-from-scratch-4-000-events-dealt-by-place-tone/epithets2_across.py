@@ -4,7 +4,7 @@ from concurrent.futures import ThreadPoolExecutor
 import epithets as E, epithets2 as X
 from llm import ask, lines
 def rows():
-    G = ['pt', 'pm', 'yrs'] + [n for n in (f'g{i:02d}' for i in range(1, 28)) if os.path.exists(f'{X.O}{n}-pick.jsonl')]
+    G = ['pt', 'pm', 'yrs', 'p5'] + [n for n in (f'g{i:02d}' for i in range(1, 99)) if os.path.exists(f'{X.O}{n}-pick.jsonl')]
     R = [dict(r, id=f"{r['key']}/{r['cast']}") for g in G for r in X.picks(g)]; seen = {r['key'] for r in R}
     for k, v in X.DONE.items():
         if k not in seen: R += [dict(key=k, cast=c['v'], id=f"{k}/{c['v']}", title=c['title'], text=c['text'], old=1) for c in v]
@@ -19,7 +19,7 @@ def mend(R):  # too long, a man or woman missing, a repeat or a double title -> 
     for r in R:
         if r.get('old'): continue
         for f in X.faults(r): W[r['id']].append({'cast': 'variant %d: %s' % (r['cast'], {1: 'only men may be in it', 2: 'only women may be in it', 3: '{A} is a man, and a woman must have a part, said by her word or by she/her', 4: '{A} is a woman, and a man must have a part, said by his word or by he/him'}[r['cast']])}.get(f, f + ' (at most 40)' if 'words' in f else f))
-    keep = {r['id'] for r in R if r.get('old')} | {f"{r['key']}/{r['cast']}" for g in ('pt', 'pm', 'yrs') for r in X.picks(g)} | {'Once Upon a Time|thrall/4', 'Sea Legs|merc/4', 'Mining|merc/4', 'lazy|thrall/3', 'northerner|thrall/3'}  # accepted, or its picture is drawn
+    keep = {r['id'] for r in R if r.get('old')} | {f"{r['key']}/{r['cast']}" for g in ('pt', 'pm', 'yrs', 'p5') for r in X.picks(g)} | {'Once Upon a Time|thrall/4', 'Sea Legs|merc/4', 'Mining|merc/4', 'lazy|thrall/3', 'northerner|thrall/3'}  # accepted, or its picture is drawn
     Z = [x for x in map(json.loads, open(X.O + 'across.jsonl')) if len([i for i in x.get('ids', []) if i in B]) > 1]; n = collections.Counter(frozenset(x['ids']) for x in Z); new = {}
     for x in sorted(Z, key=lambda x: (-n[frozenset(x['ids'])], -x.get('serious', 0))):
         I = [i for i in x['ids'] if i in B and i not in new]

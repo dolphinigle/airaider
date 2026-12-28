@@ -643,6 +643,12 @@ All on Codex, free.
   - A placeholder path of the exact width was painted twice as wide. What worked: an orange column over the too wide path, "a footpath exactly half as wide as the orange column", and plain earth under the edge: 53 to 64 units (the old one 29).
   - Kept in both: the near shore hidden behind tree tops (point 3388), the lake with the mountains in it, the peaks (point 3365).
 
+### Round 75: the Taiga from scratch, the strip as thin as the Mountains' (point 3543). Waiting for the designer
+
+- Eight free drafts (`new-taiga-u1` to `u8`), nothing edited: attached a flat template with the Mountains' own front shape and a path 60 wide, then the accepted fort picture for place and style.
+- **Shown: T (`u7`, lowered by 33 units to the fort's floor: `u7low`).** Strip 712 to 775 (the Mountains 710 to about 780; R and S 110 to 130 thick), path .7 to 1 person, plants .3 to .6, near shore hidden, 8 of 10 beside the concept picture.
+- **Turned down:** u1 to u4 (flowers in the middle over a person high; "plain, closely mown turf" there mended it; u4's strip only 25), u5, u6, u8 (a shrub or tuft over .6, or the near shore seen).
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.
