@@ -1,0 +1,38 @@
+---
+id: E-0726
+title: The newspaper list page for v6: where old papers are found and read
+date: 2026-12-28
+status: running           # planned | running | done | abandoned
+type: research                 # sim | playtest | lab | judge | research
+question: What should the page look like where the player finds an old week's paper or a past year's special edition and reads it again?
+verdict:                  # one line, filled in when done: the answer
+decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+commit:                   # the commit or tag of the code it ran on, if any
+---
+
+## Question
+
+The special edition is accepted (E-0722, point 3494). The designer: "after this we want to conceptualize the "read old news" page"; "then we get the newspaper list page"; "go ahead and concept art the newspaper page. start with codex first".
+
+## Setup
+
+- `prompts/old-papers-brief.md`: a loose brief for Codex as the concept artist, four different ideas; references are an accepted week's paper, the accepted special edition and the accepted journal.
+- `concepts.sh old-papers ref-week ref-year ref-journal` draws them (ChatGPT subscription, $0) into `raw/pics/`.
+
+## Result
+
+**Round 1, Codex's four ideas** (2026-12-28, 12 minutes; `raw/pics/old-papers-1..4.png`; shown at https://claude.ai/artifact/CwrTd3mJZh6bN8vhW5fDmH#old-papers, waiting for the designer's pick):
+
+1. Tavern lines: papers on cords on the tavern wall, a cord a season; the special edition on a banner.
+2. Printer's table: a sorting tray, the special edition open beside it.
+3. The wheel: papers around the special edition, a lever a side for the years.
+4. The campaign map: footprints from paper to paper.
+
+A Haiku look: all words right, weeks 1 to 12 each once in all four; 1 the clearest at a glance, 4 the most charming; 3 has tilted papers, one overlapping, and no clear start of the year; in 4 the second row runs backwards. *For the pick:* the year's first paper is itself the special edition about the year before (point 3419), so a year has eleven weekly papers.
+
+**Round 2** (point 3504): the designer picked 2, "but the theme should be like office where newspapers are stored". Three offices by Codex on the same layout: `prompts/office-brief.md`, `offices.sh` -> `raw/pics/office-1..3.png`. Shown (tab "Reading old papers"). A Haiku look: all words right in all three; A (the clerk's archive) the clearest, though more a library; B (the editor's office) most a newspaper's store; C (the cellar) a vault rather than an office, its papers dimmer.
+
+**A usual paper with two MUST events** (point 3506): an edit of the accepted winter paper, `prompts/two-musts.txt` with `draw.sh`; stories e0053 and e0058 of the final event list. Shown (tab "Papers with MUST events"). The right line was too long and printed smaller: `two-musts-2` shortens it.
+
+## Verdict
+

@@ -47,3 +47,56 @@ Point 3484: "Envoy and fation leader we should do actually." Who are they, in on
 | Elven Woods | Emissary | A quiet, pale-haired elf archer in a leaf-green cloak, whom nobody ever sees arriving. | A dreamy elf sage with flowers in her long hair, who speaks only in verse. |
 | Dragon Throne | Appraiser | A dignified bronze dragonkin in a dark robe with a jeweller's lens, who puts a price on everything he sees. | A cool, immaculate dragonkin woman with a ledger and a small balance, who has never rounded a number. |
 | Orc Horde | Slave trader | A burly, grinning orc with ringed tusks and a belt full of cage keys, who treats every buyer as an old friend. | A muscular orc woman with a coiled whip, loud, cheerful and without any shame. |
+
+## What is needed now (point 3493)
+
+For each faction: **its home** as a picture for the Embassy's screen, and **two envoys**, each a splash on transparency and sprites for quests. The leaders are off (*Claude's reading*: not on the designer's list).
+
+- **Today's screen** (`building-13-embassy-faction.jpg`, E-0673 `prompts/h-*.txt`): one painting a faction, the home with an envoy painted into its right third. It has to come apart: the home alone, the envoy laid over it. The slot is 1156 x 804 px on a 1920 x 1080 screen, the pennants over its left edge.
+- **A merc's splash cannot serve:** it is painted with its scenery to every edge (`airaider-splash-v6/pics`; in `keyed/` only the four faces are cut out: 0% of the left part is see-through). Merc sprites are cut out, but a sprite has to show the same person as the splash, and those people can be hired.
+
+### Do the envoys' texts say who speaks?
+
+The texts are E-0683's `quest-texts.jsonl`, 700 a faction. 72 read at random, 8 a faction: none gives the envoy's gender. Then all 6,300 searched by code for words of gender beside "I" and "my", and the hits read:
+
+- **Eight factions, 5,600 texts: 6 give it away.** Isles `the-rooftops` and `the-temple-under-the-town` ("my wife"), Tribes `the-great-hive` ("my bride"), Bazaar `the-fountain-of-youth` and `the-swan-lake` ("my wife"), Horde `the-cloud-monastery` ("I'm a wicked man"). Reworded (point 3495).
+- **The Kingdom's 700 are letters** from the King and many nobles, some plainly a man or a woman ("asks her aunt, a Dowager Duchess"). The knight only reads them aloud, so they fit both envoys.
+- **Event stories** (E-0553) call an envoy "he" in some and "she" in others. The designer has them made neutral (point 3495), by the event writer.
+
+## Round 2: the pilot, the Western Kingdom, waiting for the designer
+
+Page: https://claude.ai/artifact/KkZK1m6Vbti9WNJEDLwcti (slug `97d963dc-b673-49fc-9771-cb571173ba83`, version `1798466793-548d`; `page.py` -> `raw/page/`).
+
+- `prompts/home-kingdom.txt` (1536 x 1024) and `prompts/envoy-kingdom-woman.txt` (1024 x 1536, real transparency), drawn by `draw.sh <id> <WxH>` on Codex, $0, 71 and 89 s, one try each, no picture attached.
+- `mock/shot.cjs kingdom woman -60 640 760` lays both on the working Embassy (E-0673 `raw/page/embassy.html`), the envoy 760 px high.
+- Measured: the cut-out's body is solid (alpha 252 to 254), 33% of the picture see-through. Haiku: no halo, no holes, the head in open sky, the castle in sight, one style.
+- For the next prompts: the hair touches the picture's top edge and the cloak its right edge (a flat cut, hidden here by the slot's own edge); ask for more room above and beside. The home's right third has a mill, a statue and a pole; ask for less there.
+
+## Round 3: the backgrounds (point 3499), waiting for the designer
+
+Two versions each for the Kingdom and the Elven Woods, Codex, $0, one try each, words only; on the page beside the screen's picture of today, the first try, an event picture and v5's Embassy tile (v5 has no picture of a home).
+
+- **B, fuller** (`home-*-2.txt`): the events' shared style block word for word. Its line "small props that tell whose place this is" put a sword, a shield, a chest and a barrel in the Kingdom's foreground, and a second great tree into the Woods' right third.
+- **A, quiet** (`home-*-3.txt`): the same block without that line; one great thing to look at, one tiny rider or boat for the scale, a bare dark foreground, the right third only mist and faint land. Haiku: the foreground simple, the Woods' right third free; the Kingdom's still has the bridge low down.
+- "Dark souls pretty" is said as scale, light, mist and two or three colours; no game's name is in a prompt.
+- The other seven homes have one sentence each on the page (`page.py` `L`), *Claude's*.
+
+## Round 4: B chosen, the other seven to read (point 3500)
+
+- **B for both homes** (`home-kingdom-2.png`, `home-woods-2.png`): the events' shared style block word for word. A is dropped.
+- **The other seven homes' art concepts** are on the page (`page.py` `L`), *Claude's*, waiting for the designer; not drawn.
+- **Envoys: four men and four women a faction, 72 in all**, different body types, faces and hair, one job and one personality a faction (`page.py` `P`, out of the faction document). The 18 concepts of round 1 are now at most two of each eight.
+- **Colours (point 3501):** every home and envoy has accents of its faction's scheme; the words for each are `page.py` `C`. Haiku on the two painted homes: the Kingdom's banners navy with gold lions, slate blue roofs; the Woods' banners green with cream emblems, white canopies and towers. So neither needs a redraw for this.
+
+## Round 5: the other seven homes (point 3503 and the one before it)
+
+- The personalities are in the faction document. A first run of seven prompts was stopped before a picture came: they were far views, and the designer asked for a part of the city.
+- **The prompts drawn, `home-*-3.txt`:** in front a street or quarter of the home seen close, above it the landmark, both out of the core map ([world-map.md](../../docs/design/world-map.md): the lands with `city`, their places' texts, and the map's picture read by Haiku). The Tribes and the Horde have no city on the map: the longhouse village, the tribes' gathering and the tusk fort; the wagon camp and the mountain of skulls.
+- The mood is pretty for five; the Dragon Throne grim and cool, the Orc Horde ferocious.
+- **The model (point 3505):** `home-kingdom-2.png` and `home-woods-2.png`, the city and the landmark together. The designer looks at the nine themself; no checks by a reader.
+- **All seven drawn** (Codex, $0, one try each, unchecked), on the page with the two models. **After the designer is happy** (their words: "after we're done, pls update the factions core document to include their building styles"): each faction's building style into `docs/design/factions.artifact.html`, from the final pictures.
+
+## Round 6: a different view for each, the right people (point 3510)
+
+- **Why round 5 failed:** one composition line for all seven ("a little above the street"); "townspeople" drew humans everywhere; the Horde got the map's mountain of skulls as its landmark instead of its camp.
+- **`home-*-4.txt`:** a viewpoint a home: Empire from the sky, Jarldom from the water, Isles from a palace terrace down, Tribes out of the dark forest, Bazaar at eye level in the street, Throne up from the foot of the stairs, Horde from the gate's watchtower. **The people are named by race, as [unit-art.md](../../docs/design/unit-art.md) draws them** (furry men; women with human faces, ears and tail), never "townspeople".

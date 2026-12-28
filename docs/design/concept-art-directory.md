@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 3 | 0 | 116 | 12 | 7 | 43 | 181 |
+| 2 | 0 | 117 | 12 | 8 | 43 | 182 |
 
 ## Starting the game
 
@@ -163,7 +163,8 @@
 | Needs none | Level-ups, training, goods ledger | v5's popup and tabs in the report |  | On the end-of-week screen | Report.tsx:559, 742, 761 |
 | In other work | A new blueprint | What a faction's blueprint opens |  | Comes as an event with its picture (18 in E-0553) | Report.tsx:605 |
 | Done | The paper: quiet week, company week, no events, a story opened |  | `screens/paper-1-quiet-week.jpg` and 4 more |  | Paper.tsx:38 |
-| **To do** | The paper: the special edition | The year's first week: no events, the year before in stories |  | Front accepted, screens/paper-5-special-edition.jpg (pt 3440, E-0722); the year's page, also the company's chronicle (pt 3464), and the front with a raid wait for the designer | Paper.tsx:74 |
+| Done | The paper: the special edition | The year's first week: the year before in stories; its year's page is also the company's chronicle | `screens/paper-5-special-edition.jpg` | pt 3494, E-0722; its guide: special-edition-guide/ | Paper.tsx:74 |
+| **To do** | The paper: reading old news | Where an old week's paper or an old year's is found and read again |  | Next (pt 3494) | Paper.tsx:74 |
 | Needs none | The paper in summer | The season's mural behind the masthead | `screens/paper-3-no-events-week.jpg` | Autumn, winter and spring are drawn. No more concept art needed (pt 3308) |  |
 | Done | Conditions | What helps or harms the company now, and for how long | `screens/paper-1-quiet-week.jpg` | "This Week" on the paper has them; v5 also has a list of its own. No more concept art needed (pt 3308) | Paper.tsx:236 |
 | Done | Calendar | The year in seasons and weeks, what was and what is known to come | `screens/calendar-1-year.jpg`, `screens/calendar-2-past-week.jpg` | Accepted (pt 3415, E-0720) | Paper.tsx:267 |
@@ -237,8 +238,8 @@
 | Done | A faction's marks | Banner, seal and paper for each of the nine | `screens/quest-1-selection.jpg`, `screens/building-13-embassy.jpg` | The nine marks in full colour are accepted (pt 2714) | Embassy.tsx:20, boardBits.tsx:24 |
 | In other work | In debt or out of favour | What a faction does then |  | Events with pictures (E-0553); a small mark on the Factions screen | events/data.ts:269 |
 | In other work | Between the factions | War, alliance, trade war, cold war: what is on and what is coming |  | 330 events with pictures (E-0553); a small mark on the Factions screen | factions/relations.ts:22 |
-| **To do** | Envoys | A man and a woman for each faction, who bring its quests | `quest/snow-wastes/snow-wastes-1-faction-envoy.jpg` | Eighteen units, splash and sprites: started (pt 3484, E-0725, FT-135) | factions.ts |
-| **To do** | Faction leaders | Nine named rulers |  | Started (pt 3484, E-0725) | factions.ts |
+| **To do** | Envoys and homes | For each faction its home, for the Embassy's screen, and four men and four women who bring its quests | `quest/snow-wastes/snow-wastes-1-faction-envoy.jpg` | Nine homes, two painted; 72 envoys, a cut-out splash and sprites: started (pt 3500, E-0725, FT-135) | factions.ts |
+| Later | Faction leaders | Nine named rulers |  | Not now (pt 3493); a kind of unit of their own is FT-042 | factions.ts |
 
 ## Pictures inside the game, drawn in other work
 

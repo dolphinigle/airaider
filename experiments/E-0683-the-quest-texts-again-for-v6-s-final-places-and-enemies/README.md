@@ -33,6 +33,8 @@ What changed:
 
 **Page:** https://claude.ai/artifact/SrXR6qyfZ9uSSfFD8BQzPH (`page.py`; 60 at random a voice, and 36 places, one an enemy, with all their texts).
 
+**After acceptance (point 3495):** the envoy who says a text can be a man or a woman; six texts that gave it away are reworded (E-0725 has the search).
+
 ## Verdict
 
 Same writer, same bar, same checks give the same quality on the new places. **Accepted (point 2780): "looks fine. save and record",** the two changed samples included. For v6: FT-134.
