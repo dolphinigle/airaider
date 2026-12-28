@@ -1,0 +1,559 @@
+{
+"catkin-man/crafting-3": {
+"kind": "merc",
+"job": "Crafting (work skill)",
+"id": "crafting-3",
+"name": "Catkin marble sculptor",
+"archetypeFamily": "bad boy",
+"twist": "A rebellious catkin sculptor who mocks the nobles who pose for him and still carves them more beautiful than they deserve.",
+"personality": "rebellious, mocking, proud, talented",
+"expression": "lazy, mocking smirk",
+"face": "a grown orange tiger's face, tawny-orange fur with sharp black stripes over the brow and cheeks, a pale cream muzzle, a square jaw, rounded ears with small silver rings, heavy-lidded green eyes, bleached blond hair swept to one side over a short dark undercut, growing out of his crown fur",
+"body": "hunk",
+"bodyText": "muscular, athletic furry build, broad shoulders, firm chest, cut abs and strong thighs, sleek tawny-orange fur with sharp black stripes and a pale cream chest and belly, a long heavy tail ringed in black",
+"mark": "",
+"heightCm": 183,
+"bulge": "large",
+"clothingFamily": "skimpy",
+"clothingSubtype": "hide breechclout with chisel strap",
+"clothes": "bare furry chest and belly under one broad slate leather strap of chisel loops running from shoulder to hip, a marble-white linen kerchief knotted loosely at the throat, a snug violet hide breechclout laced at both hips, bare thighs, slate leather gaiters from ankle to knee, violet wristbands, pale stone dust over both forearms to the elbows",
+"palette": [
+[
+"violet",
+"#6a3fa0"
+],
+[
+"marble white",
+"#ebe8e2"
+],
+[
+"slate",
+"#59616e"
+]
+],
+"kit": "a round iron-bound mallet, a steel point chisel, and a small marble nobleman's head, half out of its rough block, that fits under one arm",
+"variant": "mallet and point chisel",
+"work": "Crafting: carves marble busts and statues of wealthy patrons in the workshop",
+"lowerGarment": "a snug violet hide breechclout laced at both hips"
+},
+"easterner-man/crafting-1": {
+"kind": "merc",
+"job": "Crafting (work skill)",
+"id": "crafting-1",
+"name": "Korean marble-beast sculptor",
+"archetypeFamily": "gentle giant",
+"twist": "A huge, soft-spoken Korean sculptor who carves sleeping bears and tigers in marble and polishes them until they seem warm.",
+"personality": "gentle, patient, quiet, careful, protective",
+"expression": "a soft, shy smile with lowered eyes",
+"face": "a Korean face with light tan skin, a broad strong jaw, high flat cheekbones, a straight low-bridged nose, gentle dark brown single-lidded eyes under thick straight brows, clean-shaven; long black hair in one thick braid over the shoulder, tied with a russet cord",
+"body": "bara",
+"bodyText": "a huge bara build, massive light tan chest and shoulders, sculpted abs, thick arms, big careful hands",
+"mark": "",
+"heightCm": 185,
+"bulge": "none",
+"clothingFamily": "skimpy",
+"clothingSubtype": "bare-chested with a waist apron",
+"clothes": "chest, abs and massive arms bare and powdered with stone dust to the elbows, a folded snow-white cloth band tied around the brow, a long pine-green hide apron worn from the waist only, stitched in russet, over loose dark pine trousers, a wide russet leather belt with carved bone plates, fur-topped hide boots",
+"palette": [
+[
+"pine",
+"#2f5a43"
+],
+[
+"snow white",
+"#e9e6df"
+],
+[
+"russet",
+"#a4502c"
+]
+],
+"kit": "a broad flat chisel, a heavy wooden mallet, a polishing stone, and a melon-sized sleeping marble bear half out of its block",
+"variant": "flat chisel and polishing stone",
+"work": "Crafting: carves and polishes marble animals for halls and gardens in the workshop",
+"heritage": "korean",
+"skin": "light tan",
+"dress": "wolfkin"
+},
+"orc-woman/crafting-3": {
+"kind": "merc",
+"job": "Crafting (work skill)",
+"id": "crafting-3",
+"name": "Orc ancestor sculptor",
+"archetypeFamily": "stoic warrior",
+"twist": "A quiet orc sculptor who carves her clan's forgotten grandmothers in marble, because nobody else ever made statues of them.",
+"personality": "quiet, steady, focused, proud of her craft",
+"expression": "a calm, level gaze with closed lips",
+"face": "a striking mature adult orc woman's face with slate grey-green skin, a long oval shape, high sharp cheekbones, a long straight nose and hollow cheeks; slim upright tusks, long pointed ears, deep-set dark eyes under thin grey brows; iron-grey hair drawn smoothly back from a high forehead into one long braid down to the waist",
+"body": "slender",
+"bodyText": "tall and willowy with long legs, a narrow waist and light wiry muscle in the arms and shoulders, slate grey-green skin",
+"mark": "",
+"heightCm": 186,
+"clothingFamily": "skintight",
+"clothingSubtype": "sleeveless hide sheath dress with apron",
+"clothes": "a sleeveless lake blue soft hide dress fitted close from its short standing collar to the ankle, split behind to the knee, a narrow undyed linen apron tied flat over the front, a cedar orange kerchief bound smoothly over the top of the hair, a thin belt with one chisel loop, flat dark boots; long wiry arms bare and white with stone dust",
+"palette": [
+[
+"lake blue",
+"#1e4a6e"
+],
+[
+"undyed linen",
+"#d8d0bb"
+],
+[
+"cedar orange",
+"#c4632d"
+]
+],
+"kit": "a square iron stone hammer, a toothed claw chisel, and a small marble head of an old orc woman emerging from its block",
+"variant": "stone hammer and claw chisel",
+"work": "Crafting: carves marble busts and memorial statues in the workshop"
+},
+"wolfkin-woman/crafting-3": {
+"kind": "merc",
+"job": "Crafting (work skill)",
+"id": "crafting-3",
+"name": "Wolfkin goddess sculptor",
+"archetypeFamily": "brat",
+"twist": "A smug wolfkin sculptor who carves marble goddesses with her own face and says no better model could be found.",
+"personality": "smug, spoiled, sharp-tongued, skilled, proud",
+"expression": "a smug half-smile with her chin tilted up",
+"face": "a round-cheeked adult face with fair pink skin, a short upturned nose, full pouting lips and a dimple in one cheek; narrow teal eyes under thin raised brows; honey-blonde hair in one high side ponytail of big bouncing curls, with a short swept fringe; small tawny wolf ears with dark tips",
+"body": "curvy",
+"bodyText": "an hourglass figure with a full bust, a clear waist and round hips; fair pink skin; a fluffy tawny wolf tail with a dark tip",
+"mark": "",
+"heightCm": 163,
+"clothingFamily": "revealing",
+"clothingSubtype": "one-shouldered draped short dress",
+"clothes": "a short lilac-pink dress draped like a statue's gown, pinned on one shoulder with a gilt brooch and gathered under a firm laced maple-brown leather bodice, low at the neckline, over fitted cream shorts, a small maple leather tool apron on one hip, gilt laurel leaves in the hair, laced sandals to the knee; one shoulder, arms and legs show, dusted with marble",
+"palette": [
+[
+"lilac pink",
+"#d98ec9"
+],
+[
+"maple brown",
+"#a0602d"
+],
+[
+"laurel gilt",
+"#e2bd55"
+]
+],
+"kit": "a small beechwood mallet, a fine finishing chisel, and a knee-high marble goddess statuette still rooted in its block",
+"variant": "finishing chisel and statuette",
+"work": "Crafting: carves marble goddesses and fine statuettes in the workshop"
+},
+"northerner-woman/lightning-1": {
+"kind": "merc",
+"job": "Lightning (Magic fighting style)",
+"id": "lightning-1",
+"name": "Nordic lightning valkyrie",
+"archetypeFamily": "onee-san",
+"twist": "A serene Nordic valkyrie who comes down with the lightning and gently tells each brave soldier how well they fought.",
+"personality": "serene, warm, encouraging, gently teasing",
+"expression": "a soft, knowing smile with relaxed eyes",
+"face": "a Nordic face, a grown woman's, with fair, clear skin, broad high cheekbones, a straight fine nose and full soft lips; kind violet eyes under gently arched pale brows; long loose lilac-blond hair falling in smooth waves past her shoulders",
+"body": "voluptuous",
+"bodyText": "tall, with a very full bust, a defined waist, wide hips and soft strong thighs; fair, smooth skin on her shoulders and arms",
+"mark": "",
+"heightCm": 176,
+"clothingFamily": "skintight",
+"clothingSubtype": "silk sheath dress with mail corset",
+"clothes": "an open-faced silver helmet with small swept-back wings of leaf-shaped feathers, a boned corset of fine lightning-silver mail with a low curved neckline over a storm-violet silk sheath dress, close to the hips and split to mid-thigh, soft-gold leaf clasps holding a long pale violet cape behind bare shoulders, long silver gloves, heeled silver boots",
+"palette": [
+[
+"storm violet",
+"#5b4aa8"
+],
+[
+"lightning silver",
+"#d5daf0"
+],
+[
+"soft gold",
+"#e7cf87"
+]
+],
+"kit": "a slender silver spear with a leaf-shaped head, pale branching lightning streaming from its tip",
+"variant": "lightning-casting spear",
+"work": "doctor: tends the wounded in the infirmary, easing stiff and aching muscles with a faint warm current",
+"heritage": "nordic",
+"skin": "fair",
+"dress": "elven"
+},
+"catkin-woman/weapon-and-shield-2": {
+"kind": "merc",
+"job": "Weapon and shield (Melee fighting style)",
+"id": "weapon-and-shield-2",
+"name": "Catkin lion-shield valkyrie",
+"archetypeFamily": "born leader",
+"twist": "A proud catkin valkyrie with a golden lion shield who finds the bravery in frightened soldiers before they find it themselves.",
+"personality": "bold, inspiring, decisive, generous",
+"expression": "a bright, fearless smile with a steady gaze",
+"face": "tanned skin, a strong heart-shaped face with a firm chin, a broad straight nose and thick golden brows; bright blue eyes with slit pupils; a full golden mane of hair, thick and layered, swept back from the brow and spreading past her shoulders; round golden lion ears showing clearly through it, small neat fangs in her smile",
+"body": "curvy",
+"bodyText": "an hourglass figure with a full bust, a clear waist and round hips, strong shoulders and toned thighs, warm tanned skin, a slim golden lion tail with a dark gold tuft",
+"mark": "",
+"heightCm": 172,
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "golden scale mail with winged helm",
+"clothes": "a golden winged half-helm open at the top for the ears and mane, a shining shirt of golden scale mail shaped to the waist, broad steel shoulder guards, a bright scarlet cloak pinned at both shoulders, a scarlet battle skirt split at the sides to mid-thigh over dark fitted breeches, a banner-blue sash belt, golden greaves over brown boots",
+"palette": [
+[
+"lion gold",
+"#e3aa2e"
+],
+[
+"bright scarlet",
+"#c8202c"
+],
+[
+"banner blue",
+"#1f3c88"
+]
+],
+"kit": "a round golden shield with a raised lion's head, and a sturdy one-handed spear with a broad steel blade",
+"variant": "round lion shield, short spear",
+"work": "Leadership: drills new recruits into a steady shield line as drill trainer"
+},
+"southerner-woman/polearm-3": {
+"kind": "merc",
+"job": "Polearm (Melee fighting style)",
+"id": "polearm-3",
+"name": "Island feast valkyrie",
+"archetypeFamily": "tomboy",
+"twist": "A merry Island valkyrie who picks the bravest fighters off the battlefield and personally pours the first drink at their feast.",
+"personality": "easy-going, bold, sporty, generous",
+"expression": "a wide, toothy grin",
+"face": "a Polynesian islander face, sun-tanned skin, wavy dark brown hair piled in a messy bun, hazel eyes, a broad soft nose, high wide cheekbones, thick brows",
+"body": "curvy",
+"bodyText": "an hourglass figure, a full bust, a clear waist, round hips, a firm sun-tanned belly and arms",
+"mark": "",
+"heightCm": 170,
+"clothingFamily": "skimpy",
+"clothingSubtype": "chest wrap and mail skirt",
+"clothes": "a polished bronze cap-helmet with short white seabird wings, a sun-yellow tapa-print chest wrap tied at the back, a short cape of white feathers over the shoulders, bare midriff, a short skirt of bright bronze mail over navy sailcloth trunks, a white rope belt, bronze forearm guards, white cord anklets, bare feet",
+"palette": [
+[
+"sunshine",
+"#f5d04a"
+],
+[
+"navy",
+"#1d2e4f"
+],
+[
+"seabird white",
+"#fafafa"
+]
+],
+"kit": "a long hardwood spear with a broad shining bronze head, and a carved drinking horn on a rope loop",
+"variant": "long bronze-headed spear",
+"work": "crafting: splits and planes planks for the boatsheds and the long feast tables",
+"heritage": "beach",
+"skin": "tanned",
+"dress": "southern"
+},
+"easterner-woman/lightning-3": {
+"kind": "merc",
+"job": "Lightning (Magic fighting style)",
+"id": "lightning-3",
+"name": "Japanese chooser valkyrie",
+"archetypeFamily": "ruthless pragmatist",
+"twist": "A stern Japanese valkyrie who watches the whole battle from above, chooses one worthy warrior and never explains her choice.",
+"personality": "cold, decisive, efficient, disciplined, unsentimental",
+"expression": "a level, measuring stare with a closed mouth",
+"face": "a Japanese face, mature and elegant, with fair skin, a long oval shape, a slim high-bridged nose, defined cheekbones and thin, firm lips with muted rose colour; hard grey almond eyes under fine straight brows; dark grey-brown hair in a neat shoulder-length cut, parted at the side and tucked behind one ear",
+"body": "curvy",
+"bodyText": "an hourglass figure on a grown woman with upright shoulders, a full bust, a clear waist, round hips and long firm legs, fair skin",
+"mark": "",
+"heightCm": 168,
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "laced lamellar with winged helmet",
+"clothes": "a charcoal lacquered helmet with low black wings swept back along its sides, a smooth charcoal lamellar breastplate laced in ochre-yellow silk cord, layered lamellar shoulder guards and hip plates over a pale blue-white high-collared robe with narrow sleeves, a long dark pleated skirt, a cloak of black feathers, white gloves and polished black boots",
+"palette": [
+[
+"field charcoal",
+"#3d4147"
+],
+[
+"pale lightning",
+"#dbe4ff"
+],
+[
+"ochre yellow",
+"#d8a520"
+]
+],
+"kit": "a slim black-hafted spear whose blade is one straight, blinding bolt of pale lightning",
+"variant": "single aimed lightning bolt",
+"work": "Leadership: drills the recruits as the company's drill trainer",
+"heritage": "japanese",
+"skin": "fair",
+"dress": "eastern"
+},
+"orc-man/melee-unorthodox-2": {
+"kind": "merc",
+"job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+"id": "melee-unorthodox-2",
+"name": "Orc drunken master",
+"archetypeFamily": "lazy slacker",
+"twist": "A drowsy orc drunken master who dozes through his students' lessons and beats all of them without quite waking up.",
+"personality": "lazy, easy-going, good-humoured, hard to anger",
+"expression": "a sleepy, lopsided smile with half-shut eyes and wine-flushed cheeks",
+"face": "khaki-green skin, a wide square face with a strong jaw, half-shut gold eyes under heavy lids, a blunt flat nose, one thick tusk showing over a full lower lip, bed-tangled black hair sticking up on one side and a patchy black beard",
+"body": "musclegut",
+"bodyText": "big muscles with a big round belly, heavy chest and thick forearms, khaki-green skin",
+"mark": "",
+"heightCm": 188,
+"bulge": "none",
+"clothingFamily": "revealing",
+"clothingSubtype": "belly window in an open martial robe",
+"clothes": "a faded teal martial-arts robe hanging wide open over the heavy chest and bare round belly and slipping off one shoulder, its sleeves shoved up unevenly, a sleepy-lilac cloth sash tied low under the belly in a sloppy knot, baggy cream trousers rolled to different heights, worn straw sandals",
+"palette": [
+[
+"faded teal",
+"#3c8c88"
+],
+[
+"sleepy lilac",
+"#b9a8c9"
+],
+[
+"gourd tan",
+"#c99a52"
+]
+],
+"kit": "an enormous hard-shelled wine gourd, big as a barrel, swung on a thick knotted rope",
+"variant": "giant wine gourd on a rope",
+"work": "Lore: keeps the bar in the tavern, pouring wine and passing on travellers' news"
+},
+"northerner-woman/unarmed-4": {
+"kind": "merc",
+"job": "Unarmed (Melee fighting style)",
+"id": "unarmed-4",
+"name": "Nordic drunken master",
+"archetypeFamily": "trickster",
+"twist": "A grinning Nordic drunken master who stumbles out of every hold, taps her opponent's nose and never spills her wine.",
+"personality": "playful, sly, quick, cheeky",
+"expression": "a mischievous grin with one brow raised and rosy, wine-flushed cheeks",
+"face": "a Nordic face, adult and sharply pretty, fair freckled skin, high slim cheekbones, a pointed chin, a narrow upturned nose, mischievous almond-shaped green eyes, short wavy rose-pink hair swept to one side above the jaw",
+"body": "slender",
+"bodyText": "tall and willowy, long legs, a narrow waist, light supple muscle, slim bare shoulders with freckles on fair skin",
+"mark": "",
+"heightCm": 169,
+"clothingFamily": "skintight",
+"clothingSubtype": "close silk fighting tunic and leggings",
+"clothes": "a sleeveless candy-red silk fighting tunic cut close to the body, with a short standing collar, a slanting row of black knotted fastenings and high side slits, close black silk leggings to mid-calf, a long lemon sash wound twice around the waist and trailing at one hip, soft black slippers; freckled shoulders and arms bare",
+"palette": [
+[
+"candy red",
+"#e83a4f"
+],
+[
+"black silk",
+"#1f1c24"
+],
+[
+"lemon",
+"#f9ea7a"
+]
+],
+"kit": "lemon-yellow cloth hand wraps, a glossy red wine gourd on a cord, and a shallow wine cup",
+"variant": "swaying drunken grappling",
+"work": "roguery: entertains the Salon's guests as a witty, flirting courtier",
+"heritage": "nordic",
+"skin": "fair",
+"dress": "catfolk"
+},
+"easterner-woman/unarmed-4": {
+"kind": "merc",
+"job": "Unarmed (Melee fighting style)",
+"id": "unarmed-4",
+"name": "Korean drunken master",
+"archetypeFamily": "tomboy",
+"twist": "A sporty Korean drunken master who learned her swaying style by outdrinking her old teacher and now buys the squad's rounds.",
+"personality": "easy-going, sporty, frank, loyal",
+"expression": "a broad, toothy grin with warm red cheeks",
+"face": "a Korean face, a grown woman's, with warm tan skin; a strong square jaw, a short broad nose, wide cheekbones, thick straight black brows; grinning brown single-lidded eyes; black hair in a short spiky crop, pushed up off the forehead; a small bone stud in each ear",
+"body": "curvy",
+"bodyText": "tan skin, an hourglass figure, a full bust, a clear waist, round hips, solid upper arms and sturdy thighs",
+"mark": "",
+"heightCm": 166,
+"clothingFamily": "non-revealing, body-hugging",
+"clothingSubtype": "crossed hide jacket and bound trousers",
+"clothes": "a short chestnut hide jacket, sleeveless and crossed snugly over the chest with pale fur edging, a bright mint cloth belt knotted at the front, fitted charcoal navy wool trousers bound from ankle to knee with mint wraps, a mint headband under the spiky hair, sturdy fur-topped ankle boots; solid tan arms bare",
+"palette": [
+[
+"chestnut",
+"#8b4a2b"
+],
+[
+"bright mint",
+"#7fe0b8"
+],
+[
+"charcoal navy",
+"#262d3d"
+]
+],
+"kit": "thick mint hand wraps, hide elbow guards, and a big two-bellied rice-wine gourd on a leather shoulder strap",
+"variant": "drunken elbows and knees",
+"work": "athletics: chops wood and saws timber in the Work Yard",
+"heritage": "korean",
+"skin": "tanned",
+"dress": "wolfkin"
+},
+"orc-man/negotiation-5": {
+"kind": "merc",
+"job": "Negotiation (work skill)",
+"id": "negotiation-5",
+"name": "Orc dungeon-gate storekeeper",
+"archetypeFamily": "daddy",
+"twist": "A warm old orc who keeps the general store at a dungeon gate and counts his customers safely back out.",
+"personality": "warm, fatherly, patient, good-humoured",
+"expression": "a broad, crinkle-eyed smile",
+"face": "moss-green skin, a wide, weathered, handsome face with laugh lines and ruddy cheeks, grey-streaked brown hair swept back, a big round grey-streaked beard, bushy brows, hazel eyes, large thick tusks worn smooth with age",
+"body": "bear",
+"bodyText": "big, heavy, broad-chested build with thick arms and a solid round belly, weathered moss-green skin",
+"mark": "",
+"heightCm": 190,
+"bulge": "none",
+"clothingFamily": "non-revealing, body-hugging",
+"clothingSubtype": "shop apron tight over the belly",
+"clothes": "a long hop-green canvas shop apron with deep, bulging pockets, tied snugly around the round belly, over a cream linen shirt straining at the shoulders with sleeves rolled above thick forearms, an ale-amber neckerchief, an ale-amber wool waistcoat showing at the sides, snug brown breeches, knitted cream stockings, sturdy buckled shoes",
+"palette": [
+[
+"hop green",
+"#71923b"
+],
+[
+"cream",
+"#f6e8c8"
+],
+[
+"ale amber",
+"#cf8520"
+]
+],
+"kit": "a crate of torches, coiled rope, iron rations and small lanterns, and a notched wooden tally stick",
+"variant": "dungeon supplies and tally stick",
+"work": "Negotiation: keeps the general store at the trading post, selling rope, torches and rations at fair prices"
+},
+"dragonkin-man/negotiation-1": {
+"kind": "merc",
+"job": "Negotiation (work skill)",
+"id": "negotiation-1",
+"name": "Dragonkin curiosity-shop keeper",
+"archetypeFamily": "masked mystery",
+"twist": "A masked dragonkin who keeps a candlelit shop of curiosities and always seems to know what each customer came for.",
+"personality": "secretive, composed, polite, watchful",
+"expression": "a faint, unreadable smile below the mask",
+"face": "iridescent black scales with a blue-violet sheen, a pearl-pale lower jaw and throat, a long narrow snout, a smooth bronze half-mask over the brow and upper snout, luminous white eyes behind it, slender black dragon horns, obsidian-polished and straight, ringed with fine pearl bands, smooth sides to his head, no ears; no head hair: smooth scales over his crown between the horns",
+"body": "hunk",
+"bodyText": "tall hunk build, broad shoulders, firm chest and narrow waist, iridescent black scales, smooth pearl-coloured belly scales, a long smooth iridescent-black tail",
+"mark": "",
+"heightCm": 187,
+"bulge": "none",
+"clothingFamily": "skintight",
+"clothingSubtype": "fitted silk coat-dress with velvet apron",
+"clothes": "a pearl-black silk coat-dress cut close from its high collar to the knee, with a slanting row of nacre buttons, a narrow deep-plum velvet shopkeeper's apron embroidered at the hem with bronze moths, long black silk gloves, a fine bronze chain of odd little keys at the waist, slim black boots; only the masked face, horns and tail show",
+"palette": [
+[
+"pearl black",
+"#23272f"
+],
+[
+"deep plum",
+"#5a2748"
+],
+[
+"aged bronze",
+"#a07a3c"
+]
+],
+"kit": "a bronze candlestick and a velvet-lined tray holding a clockwork bird, a crystal eye and a tiny locked box",
+"variant": "tray of curiosities",
+"work": "negotiation: trader, selling strange antiques and curiosities to private buyers at the trading post",
+"wings": "iridescent black leathery wings folded like a cloak behind him"
+},
+"westerner-man/negotiation-4": {
+"kind": "merc",
+"job": "Negotiation (work skill)",
+"id": "negotiation-4",
+"name": "European used-armour dealer",
+"archetypeFamily": "scary softie",
+"twist": "A menacing European who sells used armour, glares at every haggler and quietly lets poor recruits pay when they come home.",
+"personality": "gruff, intimidating, fair, secretly kind",
+"expression": "a heavy, brooding glare with a firmly set mouth",
+"face": "a European face with ruddy fair skin, a broad, blunt nose, heavy brows and wide, strong cheekbones; steel-grey eyes, the left one half-closed under an old pale scar across the lid; rough black hair hanging to the shoulders; a big, thick black beard",
+"body": "bear",
+"bodyText": "huge, heavy-set build with a barrel chest, a solid round belly and massive forearms, ruddy fair skin",
+"mark": "eye: left eye half-closed under an old lid scar",
+"heightCm": 189,
+"bulge": "none",
+"clothingFamily": "non-revealing, body-hugging",
+"clothingSubtype": "fitted tunic with heavy leather apron",
+"clothes": "a thick fox-orange leather apron buckled close over the barrel chest and round belly, a fitted charcoal wool tunic beneath with sleeves pushed up massive forearms, a short collar of dark fur, a wide belt hung with spare buckles and straps, one battered steel shoulder guard, close charcoal trousers, fur-topped dark boots",
+"palette": [
+[
+"charcoal",
+"#38363a"
+],
+[
+"fox orange",
+"#c96a2c"
+],
+[
+"worn steel",
+"#a9b1b8"
+]
+],
+"kit": "a dented steel breastplate with a blank price tag on a string, two old helmets and a polishing rag",
+"variant": "second-hand breastplate and helmets",
+"work": "negotiation: buys, mends and sells used armour to recruits at the trading post",
+"heritage": "european",
+"skin": "fair",
+"dress": "wolfkin"
+},
+"southerner-woman/lore-2": {
+"kind": "merc",
+"job": "Lore (work skill)",
+"id": "lore-2",
+"name": "Island provisions shopkeeper",
+"archetypeFamily": "lazy / laid-back",
+"twist": "An easy-going Island shopkeeper who sells provisions from her hammock and lets customers fetch, weigh and wrap everything themselves.",
+"personality": "easy-going, warm, unhurried, wry",
+"expression": "a lazy half-lidded smile",
+"face": "An Island face, warm brown skin, long curly black hair tied up in a turquoise scarf, dark heavy-lidded eyes, a broad soft nose, full lips, round high cheekbones",
+"body": "curvy",
+"bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth brown shoulders and arms",
+"mark": "",
+"heightCm": 165,
+"clothingFamily": "revealing",
+"clothingSubtype": "off-shoulder blouse with a slit wrap skirt",
+"clothes": "a cream ruffled cotton blouse worn off both shoulders, a short turquoise half-apron with a coin pocket tied around the waist, a long mango-orange wrap skirt printed with cream leaves and slit to mid-thigh, a string of small shells at the neck, a plaited palm-straw bracelet, bare feet",
+"palette": [
+[
+"mango",
+"#f08a2c"
+],
+[
+"turquoise",
+"#1fb0b0"
+],
+[
+"cream",
+"#f5ead3"
+]
+],
+"kit": "a wide woven basket of mangoes, coconuts, dried fish and corked rum, with a small brass hanging scale",
+"variant": "provisions basket and hanging scale",
+"work": "Lore: barkeep, selling food and rum over the tavern counter and telling old sea legends",
+"heritage": "beach",
+"skin": "brown",
+"dress": "southern"
+}
+}

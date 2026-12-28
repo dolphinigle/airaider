@@ -41,11 +41,11 @@
   "group": "melee-unorthodox",
   "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
   "id": "melee-unorthodox-2",
-  "name": "Orc tavern-bench brawler",
+  "name": "Orc drunken master",
   "archetypeFamily": "lazy slacker",
-  "twist": "A drowsy orc who fights with a heavy tavern bench and sits down on it between rounds.",
+  "twist": "A drowsy orc drunken master who dozes through his students' lessons and beats all of them without quite waking up.",
   "personality": "lazy, easy-going, good-humoured, hard to anger",
-  "expression": "a sleepy, lopsided smile with half-shut eyes",
+  "expression": "a sleepy, lopsided smile with half-shut eyes and wine-flushed cheeks",
   "face": "khaki-green skin, a wide square face with a strong jaw, half-shut gold eyes under heavy lids, a blunt flat nose, one thick tusk showing over a full lower lip, bed-tangled black hair sticking up on one side and a patchy black beard",
   "body": "musclegut",
   "bodyText": "big muscles with a big round belly, heavy chest and thick forearms, khaki-green skin",
@@ -53,25 +53,25 @@
   "heightCm": 188,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "belly window",
-  "clothes": "a rumpled teal linen shirt with its buttons in the wrong holes, gaping open over the bare round belly and slipping off one collarbone, sleeves shoved up unevenly, sagging sleepy-lilac trousers held by a loose wood-brown leather belt, unlaced brown boots",
+  "clothingSubtype": "belly window in an open martial robe",
+  "clothes": "a faded teal martial-arts robe hanging wide open over the heavy chest and bare round belly and slipping off one shoulder, its sleeves shoved up unevenly, a sleepy-lilac cloth sash tied low under the belly in a sloppy knot, baggy cream trousers rolled to different heights, worn straw sandals",
   "palette": [
    [
-    "rumpled teal",
+    "faded teal",
     "#3c8c88"
-   ],
-   [
-    "tavern wood",
-    "#a5743f"
    ],
    [
     "sleepy lilac",
     "#b9a8c9"
+   ],
+   [
+    "gourd tan",
+    "#c99a52"
    ]
   ],
-  "kit": "a long, heavy oak tavern bench with thick legs and worn, dented edges",
-  "variant": "tavern bench",
-  "work": "Lore: keeps the bar in the tavern, pouring ale and passing on travellers' news"
+  "kit": "an enormous hard-shelled wine gourd, big as a barrel, swung on a thick knotted rope",
+  "variant": "giant wine gourd on a rope",
+  "work": "Lore: keeps the bar in the tavern, pouring wine and passing on travellers' news"
  },
  {
   "kind": "merc",

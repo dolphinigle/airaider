@@ -116,3 +116,7 @@ Thug and Bandit were made one afterwards, Outlaw (point 3372); `backgrounds/doc.
 ## The job list cut to 357 (point 3387)
 
 `jobs2/cut.txt`: 348 of the 705 taken out, each under the plain job it really is. `jobs2/list.json` keeps all 705, so a job brought back by a tick still has its text. **The lesson:** "search until nothing new comes" ends in splitting real jobs into variants. A job earns its place when a player would name themselves by it ("I'm a plague doctor"); a trade named by its material or its tool is a picture idea for the plain job, not a job.
+
+## The 18 picked jobs: 31 mercs (point 3407)
+
+`cast8.py` casts them into `picks/` (only people whose skill suits the job; all 31 came from those whose old job repeated), then `rows.py`, `mend8.py`, `chain-mercs.sh picks`, `work8.sh`, `mend8b.py` (the readers' finds), `apply.py`, `merge46.py`: every table is complete. Their backgrounds are in `backgrounds/map.json`. Pilot of 20: `raw/splash-pilot-picks.txt`; the other 11 wait for the designer.

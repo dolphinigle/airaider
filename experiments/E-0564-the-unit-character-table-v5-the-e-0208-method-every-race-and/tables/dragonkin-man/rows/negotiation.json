@@ -4,9 +4,9 @@
   "group": "negotiation",
   "job": "Negotiation (work skill)",
   "id": "negotiation-1",
-  "name": "Dragonkin masked pearl trader",
+  "name": "Dragonkin curiosity-shop keeper",
   "archetypeFamily": "masked mystery",
-  "twist": "A masked dragonkin who trades rare pearls by candlelight and never reveals whom he serves.",
+  "twist": "A masked dragonkin who keeps a candlelit shop of curiosities and always seems to know what each customer came for.",
   "personality": "secretive, composed, polite, watchful",
   "expression": "a faint, unreadable smile below the mask",
   "face": "iridescent black scales with a blue-violet sheen, a pearl-pale lower jaw and throat, a long narrow snout, a smooth bronze half-mask over the brow and upper snout, luminous white eyes behind it, slender black dragon horns, obsidian-polished and straight, ringed with fine pearl bands, smooth sides to his head, no ears; no head hair: smooth scales over his crown between the horns",
@@ -16,25 +16,25 @@
   "heightCm": 187,
   "bulge": "none",
   "clothingFamily": "skintight",
-  "clothingSubtype": "fitted silk coat-dress",
-  "clothes": "a pearl-black silk coat-dress cut close from its high collar to the knee, a slanting row of nacre buttons from shoulder to hip, nacre piping along the seams, long pearl-black silk gloves, a narrow aged-bronze belt, slim black boots, only his masked face and tail showing",
+  "clothingSubtype": "fitted silk coat-dress with velvet apron",
+  "clothes": "a pearl-black silk coat-dress cut close from its high collar to the knee, with a slanting row of nacre buttons, a narrow deep-plum velvet shopkeeper's apron embroidered at the hem with bronze moths, long black silk gloves, a fine bronze chain of odd little keys at the waist, slim black boots; only the masked face, horns and tail show",
   "palette": [
    [
     "pearl black",
     "#23272f"
    ],
    [
-    "nacre",
-    "#d9d4e3"
+    "deep plum",
+    "#5a2748"
    ],
    [
     "aged bronze",
-    "#7c5f34"
+    "#a07a3c"
    ]
   ],
-  "kit": "a small bronze pearl scale and a sealed black lacquer box of rare pearls",
-  "variant": "pearl scales",
-  "work": "negotiation: trader, selling rare pearls for the company to private buyers",
+  "kit": "a bronze candlestick and a velvet-lined tray holding a clockwork bird, a crystal eye and a tiny locked box",
+  "variant": "tray of curiosities",
+  "work": "negotiation: trader, selling strange antiques and curiosities to private buyers at the trading post",
   "wings": "iridescent black leathery wings folded like a cloak behind him"
  },
  {

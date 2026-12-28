@@ -210,22 +210,23 @@
  },
  {
   "id": "unarmed-4",
-  "plan": "Vaulting a wrestler and tapping his nose",
+  "plan": "Stumbling free, tapping his nose, never spilling her wine",
   "kind": "movement",
-  "shape": "leap",
+  "shape": "turn",
   "low": false,
   "eyes": "viewer",
-  "pose": "She vaults over a huge, grabbing wrestler and taps his nose in mid-air, grinning cheekily, her face and eyes on the viewer",
-  "place": "On a warm summer night, in a Salon garden with clipped hedges.",
-  "out": "a close sleeveless silk grappling suit, half candy red, half black, covering chest to mid-calf, a belled black collar, lemon sash, black slippers",
-  "kit": "padded fingerless grappling gloves in lemon-yellow leather",
-  "look": "fair freckled skin, pointed chin, upturned nose, short wavy rose-pink hair swept to one side above the jaw, almond-shaped green eyes",
+  "pose": "She twirls tipsily out of a burly wrestler's grab, tapping his nose, her full wine cup held high, grinning mischievously at the viewer.",
+  "place": "On a merry evening, in a crowded two-storey tavern with red wooden pillars.",
+  "out": "a sleeveless candy-red silk fighting tunic with a standing collar and slanting black knotted fastenings, close black silk leggings to mid-calf, a long lemon sash wound twice round the waist, soft black slippers",
+  "kit": "lemon-yellow hand wraps, a red wine gourd, a shallow cup",
+  "look": "fair freckled skin, almond-shaped green eyes, rosy wine-flushed cheeks, short wavy rose-pink hair swept to one side above the jaw",
   "faces": [
-   "a cheeky, crooked grin",
-   "tongue out, one eye winking",
-   "a pout, narrowed cat eyes",
-   "a mock gasp, sparkling eyes"
-  ]
+   "a sly look, one brow raised",
+   "a rosy, tongue-out grin",
+   "a tipsy, wrinkle-nosed scowl",
+   "a hiccup, green eyes round"
+  ],
+  "ears": ""
  },
  {
   "id": "alchemy-5",

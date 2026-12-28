@@ -153,9 +153,9 @@
   "group": "crafting",
   "job": "Crafting (work skill)",
   "id": "crafting-5",
-  "name": "Wolfkin siege-veteran ropemaker",
+  "name": "Wolfkin siege-veteran papermaker",
   "archetypeFamily": "haunted veteran",
-  "twist": "A quiet wolfkin veteran who once built siege engines and now makes rope with steady care.",
+  "twist": "A quiet wolfkin veteran who once built siege engines and now turns old rope into white paper for soldiers' letters home.",
   "personality": "quiet, careful, kind, haunted",
   "expression": "tired, watchful gaze with a faint soft smile",
   "face": "a lean, handsome adult wolf's face with soft black fur and a black muzzle flecked with grey; a long straight muzzle, an old pale rope-burn scar across the bridge of the nose, upright black ears, deep-set amber eyes; tousled ash-brown hair growing out of his crown fur, long bangs falling over the right eye, ears clear",
@@ -163,26 +163,26 @@
   "bodyText": "hard-worked hunk furry build, soft black fur with a dark grey furry chest, broad shoulders, defined arms and abs, old pale scars through the fur of both forearms, a full black wolf's tail",
   "heightCm": 185,
   "bulge": "none",
-  "clothingFamily": "armored, light",
-  "clothingSubtype": "leather half-armour",
-  "clothes": "battered saddle-brown leather half-armour, a fitted breastplate with a single layered pauldron on the left shoulder and scuffed bracers, buckled over a faded-teal linen ropemaker's shirt open at the throat with sleeves rolled above the bracers, leather tool loops along a wide hip belt, bone-grey wool breeches, worn knee boots",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "damp rolled-sleeve shirt, old army waistcoat and apron",
+  "clothes": "a paper-white linen shirt, damp and clinging over his chest and arms, open at the throat with sleeves rolled above the elbow, a fitted slate-blue engineer's waistcoat from his army days with two pewter buttons missing, a long waxed oatmeal canvas apron splashed with pale pulp and tied at the waist, slate wool breeches and worn brown knee boots",
   "palette": [
    [
-    "faded teal",
-    "#5d8583"
+    "paper white",
+    "#f5f3ea"
    ],
    [
-    "saddle",
-    "#9a6238"
+    "slate blue",
+    "#56708c"
    ],
    [
-    "bone grey",
-    "#c9c5ba"
+    "oatmeal canvas",
+    "#c8b48e"
    ]
   ],
-  "kit": "an iron rope hook with a wooden grip, a polished steel marlinspike and a neat coil of hemp rope",
-  "variant": "rope hook, marlinspike",
-  "work": "Crafting: makes rope and fits it to footbridges, hoists and cradles",
+  "kit": "a wide wooden-framed pulp screen dripping with wet white pulp, and a stack of fresh blank paper sheets",
+  "variant": "papermaker's pulp screen",
+  "work": "Crafting: beats old rope into pulp, lifts sheets from the vat and hangs white paper to dry",
   "mark": ""
  }
 ]

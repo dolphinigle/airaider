@@ -287,22 +287,23 @@
  },
  {
   "id": "crafting-3",
-  "plan": "carving a perfect bowl in a storm of shavings",
-  "kind": "movement",
-  "shape": "work with the hands",
-  "low": false,
+  "plan": "Reclining beside the marble goddess with her own face",
+  "kind": "attitude",
+  "shape": "lie",
+  "low": true,
   "eyes": "viewer",
-  "pose": "She drives a hooked chisel into a spinning maple bowl, long shavings flying past her, her smug half-smile and eyes on the viewer.",
-  "place": "In mid-morning sun, in a timber turner's workshop with shelves of wooden bowls.",
-  "out": "a firm lilac-pink bodice laced up the front with brown cord, low at the neckline, short puffed mint-cream sleeves, a short ruffled lilac-pink skirt over mint-cream bloomers, a brown belt, laced brown ankle boots",
-  "kit": "a long hook chisel, a maple bowl on a lathe",
-  "look": "fair pink skin, honey-blonde hair in one high side ponytail of big bouncing curls with a short swept fringe, small tawny wolf ears, narrow teal eyes, one dimple",
+  "pose": "She reclines along a marble slab beside her goddess statuette, cheek to its matching face, chin tilted up, smirking smugly at the viewer.",
+  "place": "At bright noon, in a vine-covered courtyard with white stone columns.",
+  "out": "a short lilac-pink dress draped like a statue's gown, pinned on one shoulder with a gilt brooch, a laced maple-brown leather bodice, fitted cream shorts, a small maple tool apron, gilt laurel leaves, knee-laced sandals",
+  "kit": "a beechwood mallet, a fine chisel, a marble goddess statuette",
+  "look": "fair pink skin, teal eyes, honey-blonde hair in one high side ponytail of big bouncing curls, short swept fringe, small tawny wolf ears with dark tips",
   "faces": [
-   "looking down her nose, sawdust-freckled",
-   "tongue out, one eyelid pulled down",
-   "spoiled scowl, teeth bared, eyes narrowed",
-   "smirk stuck, one ear slowly sinking"
-  ]
+   "a smug, dimpled half-smile",
+   "a preening grin, ears perked",
+   "a huge pout, cheeks puffed",
+   "mouth agape, ears shot up"
+  ],
+  "ears": ""
  },
  {
   "id": "intimidation-2",

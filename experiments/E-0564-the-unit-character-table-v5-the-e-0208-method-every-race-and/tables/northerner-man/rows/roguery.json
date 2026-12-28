@@ -46,10 +46,10 @@
   "group": "roguery",
   "job": "Roguery (work skill)",
   "id": "roguery-2",
-  "name": "Nordic long-haired Salon beauty",
+  "name": "Nordic fake hero",
   "archetypeFamily": "narcissist",
-  "twist": "A gorgeous Nordic who adores his own reflection and expects the whole Salon to agree.",
-  "personality": "vain, confident, charming, pampered",
+  "twist": "A gorgeous Nordic fake hero who poses with monsters other people killed and faints if his golden armour gets scratched.",
+  "personality": "vain, charming, pampered, boastful, cowardly",
   "expression": "a pleased, self-admiring half-smile with a lifted chin",
   "face": "a Nordic face with flawless pale skin, high wide cheekbones, a slim straight nose, a clean-shaven square jaw and soft pink lips; waist-length white-blond waves parted in the middle, long pale lashes, lavender-blue eyes and one pearl drop earring",
   "body": "hunk",
@@ -57,26 +57,26 @@
   "mark": "",
   "heightCm": 183,
   "bulge": "none",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open chest, elven gown-coat",
-  "clothes": "a long pale gold silk gown-coat with flowing split sleeves, cut open in a deep V to the navel over a bare chest and abs, a sea-mist satin sash at the waist, slim pearl-white trousers, a fine silver leaf necklace and leaf-shaped cuffs, pearl-white soft boots",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "spotless golden parade plate with a silk cape",
+  "clothes": "spotless mirror-polished golden full plate, its closed breastplate sculpted into a perfect chest and abs, with silver leaf engraving, leaf-shaped shoulder plates and slim fluted leg plates without one dent, a splendid sky-blue silk cape lined in pearl white flowing from both shoulders to the heels, a pearl clasp at the throat and golden boots that have never seen mud",
   "palette": [
    [
-    "pale gold",
-    "#efdc9a"
+    "hero gold",
+    "#f0c240"
+   ],
+   [
+    "sky blue",
+    "#5fb4e8"
    ],
    [
     "pearl",
     "#f6f2ee"
-   ],
-   [
-    "sea mist",
-    "#93c7c3"
    ]
   ],
-  "kit": "a long-handled silver hand mirror framed with leaves and a pearl-backed hair comb",
-  "variant": "silver mirror and comb",
-  "work": "Roguery: the Salon's celebrated beauty, who entertains admirers with charm and compliments",
+  "kit": "a horned green monster's head, clean and mounted on a carved wooden plaque, and a jewelled golden sword never once used",
+  "variant": "borrowed monster trophy",
+  "work": "Roguery: the Salon's celebrated hero, who entertains admirers with flattery and grand tales of other people's battles",
   "heritage": "nordic",
   "skin": "flawless pale",
   "dress": "elven",

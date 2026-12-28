@@ -153,22 +153,23 @@
  },
  {
   "id": "polearm-3",
-  "plan": "Laughing leap with the club-spear swinging",
-  "kind": "movement",
-  "shape": "leap",
-  "low": false,
+  "plan": "Valkyrie on the feast table pouring your first drink",
+  "kind": "attitude",
+  "shape": "sit",
+  "low": true,
   "eyes": "viewer",
-  "pose": "She leaps off a boat's bow swinging her club-spear wide, laughing with all her teeth, face turned to the viewer, eyes on the viewer",
-  "place": "On a breezy, sunny morning, on a timber slipway by the boatsheds.",
-  "out": "a sun-yellow patterned bark-cloth chest wrap tied at the back, short navy sailcloth trunks, a white rope belt, white cord anklets, bare feet",
-  "kit": "a long hardwood club-spear with a flat bladed head",
-  "look": "sun-tanned skin, wavy dark brown hair piled in a messy bun, hazel eyes, thick brows, a broad soft nose, high wide cheekbones",
+  "pose": "She sits on the long feast table, spear against her shoulder, holding out a brimming drinking horn to the viewer with a toothy grin.",
+  "place": "On a warm night, at a long timber feast table on a torchlit beach.",
+  "out": "a bronze cap-helmet with short white seabird wings, a sun-yellow tapa-print chest wrap, a short white feather cape, a short bronze mail skirt over navy sailcloth trunks, a white rope belt, bronze forearm guards, white cord anklets",
+  "kit": "a long bronze-headed hardwood spear and a carved drinking horn",
+  "look": "sun-tanned skin, hazel eyes, thick brows, wavy dark brown hair piled in a messy bun, bare feet",
   "faces": [
-   "chewing, one cheek full, brows up",
-   "nose-wrinkling snort, tongue between teeth",
-   "grinning lips, brows not joking",
-   "blushing, called pretty, scowling sideways"
-  ]
+   "an easy, sunny half-grin",
+   "a wide, toothy laugh",
+   "nose scrunched, jaw stuck out",
+   "thick brows high, mouth open"
+  ],
+  "ears": ""
  },
  {
   "id": "single-weapon-4",

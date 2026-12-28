@@ -41,10 +41,10 @@
   "group": "single-weapon",
   "job": "Single weapon (Melee fighting style)",
   "id": "single-weapon-2",
-  "name": "Dragonkin broadsword knight of a fallen order",
+  "name": "Dragonkin castle man-at-arms",
   "archetypeFamily": "haunted veteran",
-  "twist": "A scarred dragonkin, last of a shattered order, who still carries its broad sword with honour.",
-  "personality": "honourable, grave, steadfast, lonely",
+  "twist": "A scarred dragonkin man-at-arms who outlived his famous order and is content to guard one small castle gate well.",
+  "personality": "honourable, grave, steadfast, modest",
   "expression": "a tired, steady one-eyed gaze, mouth firmly closed",
   "face": "a rugged adult dragon face with matt ash-black scales broken by a grey ash-like crackle, a grey lower jaw, a broad, blunt, square snout, a heavy brow and short spines along the jaw, the left eye scarred shut under an old healed slash, the right eye a haunted clear blue; thick charcoal horns, the right one snapped off halfway; smooth sides to his head, no ears; no head hair: smooth matt scales over his crown",
   "body": "bara",
@@ -53,24 +53,24 @@
   "heightCm": 196,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "mail, worn knight's shirt with level steel bands and a half-cape",
-  "clothes": "a worn order-grey steel mail shirt to mid-thigh, tight over his broad chest and abs, with four wide level steel bands set into the rings across the chest and belly and buckled shut at the side with rust-red leather straps, short mail sleeves ending above the elbow, a dented steel neck guard, a frayed ultramarine half-cape hanging behind the left shoulder, dark grey padded trousers and plated boots; thick scaled forearms bare",
+  "clothingSubtype": "mail shirt over a padded coat, plain steel helmet",
+  "clothes": "a plain, dented open-faced steel helmet with a narrow brim, shaped around his horns, a thick quilted buff-coloured padded coat to mid-thigh, buttoned shut, under a short-sleeved steel mail shirt tight over his broad chest, a frayed ultramarine cloth band from his old order tied round one upper arm, a wide brown sword belt, brown wool trousers and sturdy boots; scaled forearms bare",
   "palette": [
    [
-    "order grey",
-    "#7c8288"
+    "plain steel",
+    "#8b9299"
    ],
    [
-    "frayed ultramarine",
-    "#2f4fb5"
+    "quilted buff",
+    "#cdb07a"
    ],
    [
-    "strap rust",
-    "#c2602f"
+    "faded ultramarine",
+    "#3d57a8"
    ]
   ],
-  "kit": "a heavy one-handed broad sword with a wide, nicked straight blade, a plain iron crossguard and a rust-red leather grip",
-  "variant": "heavy broad sword",
+  "kit": "a plain, well-kept one-handed arming sword with a straight steel blade, a simple crossguard and a worn brown leather grip",
+  "variant": "plain arming sword",
   "work": "Mining: cuts and hauls iron ore at the company mine",
   "wings": "torn old ash-black leathery wings folded low behind him"
  },

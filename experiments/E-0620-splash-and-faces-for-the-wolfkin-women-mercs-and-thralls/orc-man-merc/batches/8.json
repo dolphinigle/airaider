@@ -1,22 +1,23 @@
 [
  {
   "id": "blood-4",
-  "plan": "Fist hits the ground, crimson spikes erupt",
+  "plan": "Blood knight's crimson sword drinking the strongest foe's strength",
   "kind": "movement",
-  "shape": "kneel or crouch",
-  "low": true,
+  "shape": "side swing",
+  "low": false,
   "eyes": "viewer",
-  "pose": "He slams one fist into the ground and huge crimson spikes burst up around him, his hard, unblinking stare on the viewer.",
-  "place": "On a bleak winter noon, on a frozen plain before distant siege towers.",
-  "out": "a sleeveless breastplate of riveted maroon iron plates, closed over chest and belly, squared maroon shoulder plates, bare arms, iron wrist guards, brown belt, mud-brown trousers, maroon knee plates, heavy brown boots",
-  "kit": "a cluster of long floating spikes of crimson light",
-  "look": "dark olive-green skin, black hair shaved at the sides with a short top knot, deep-set orange eyes, large blunt ivory tusks, beardless cleft chin",
+  "pose": "He sweeps his glowing crimson longsword in one huge arc, streams of red light pouring into it, his hard stare on the viewer.",
+  "place": "Under a red evening sky, on a blackened moor of broken spears.",
+  "out": "full closed plate armour of dark blood-red steel, shut over chest and belly, layered pointed shoulder plates, black-edged gauntlets and thigh plates over black mail, faint crimson glowing channels, a short torn black cape, black boots",
+  "kit": "a broad black-edged longsword glowing deep crimson",
+  "look": "dark olive-green skin, hard orange eyes, large blunt ivory tusks, cleft beardless chin, black hair shaved at the sides, tied in a short top knot",
   "faces": [
    "a hard, unblinking stare",
-   "one grim, approving nod",
-   "jaw clenched, eyes burning orange",
-   "heavy brow jolted upward"
-  ]
+   "a grim, one-tusked smirk",
+   "jaw locked, orange eyes burning",
+   "heavy brow jolted up"
+  ],
+  "ears": ""
  },
  {
   "id": "dark-1",
@@ -364,22 +365,23 @@
  },
  {
   "id": "negotiation-5",
-  "plan": "Keg under one arm, beer for you",
-  "kind": "attitude",
+  "plan": "Fatherly shopkeeper heaving supplies up for your dungeon trip",
+  "kind": "movement",
   "shape": "haul or carry",
   "low": false,
   "eyes": "viewer",
-  "pose": "He hugs a big ale keg under one arm and holds out a foaming mug, his crinkle-eyed smile and gaze on the viewer.",
-  "place": "On a crisp, snowy morning, in the yard of a log-built trading post.",
-  "out": "an ale-amber wool waistcoat buttoned tight over chest and round belly, a cream linen shirt with sleeves rolled above the forearms, a hop-green neckerchief, snug brown wool breeches, hop-green knitted stockings, brown buckled shoes",
-  "kit": "a foaming wooden tasting mug and notched tally stick",
-  "look": "moss-green weathered skin, swept-back grey-streaked brown hair, big round grey-streaked beard, hazel eyes, laugh lines, ruddy cheeks, large smooth-worn tusks",
+  "pose": "He heaves a crate overflowing with torches, rope and lanterns onto his shop counter, his crinkle-eyed smile and eyes on the viewer.",
+  "place": "At dusk, in a timber general store beside a dungeon's dark stone gate.",
+  "out": "a long hop-green canvas apron with bulging pockets, a cream linen shirt with rolled sleeves, an ale-amber neckerchief and wool waistcoat, snug brown breeches, cream stockings, sturdy buckled shoes",
+  "kit": "a crate of torches, rope and lanterns, a tally stick",
+  "look": "moss-green skin, ruddy cheeks, hazel eyes, thick smooth-worn tusks, grey-streaked brown hair swept back, a big round grey-streaked beard, bushy brows",
   "faces": [
-   "foam on lip, one eye twinkling",
-   "head back, tears squeezed out, wheezing",
-   "smile gone, looking over lowered brows",
-   "cheeks bulging, about to spray beer"
-  ]
+   "a kindly, patient look",
+   "a broad, crinkle-eyed smile",
+   "a stern, fatherly frown",
+   "bushy brows up, tusks agape"
+  ],
+  "ears": ""
  },
  {
   "id": "smithing-4",

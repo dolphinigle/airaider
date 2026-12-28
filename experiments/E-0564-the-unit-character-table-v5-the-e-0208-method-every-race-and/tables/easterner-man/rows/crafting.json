@@ -4,9 +4,9 @@
   "group": "crafting",
   "job": "Crafting (work skill)",
   "id": "crafting-1",
-  "name": "Korean sled carver",
+  "name": "Korean marble-beast sculptor",
   "archetypeFamily": "gentle giant",
-  "twist": "A huge, soft-spoken Korean who carves sleds and cradles and sands them until nothing scratches.",
+  "twist": "A huge, soft-spoken Korean sculptor who carves sleeping bears and tigers in marble and polishes them until they seem warm.",
   "personality": "gentle, patient, quiet, careful, protective",
   "expression": "a soft, shy smile with lowered eyes",
   "face": "a Korean face with light tan skin, a broad strong jaw, high flat cheekbones, a straight low-bridged nose, gentle dark brown single-lidded eyes under thick straight brows, clean-shaven; long black hair in one thick braid over the shoulder, tied with a russet cord",
@@ -16,25 +16,25 @@
   "heightCm": 185,
   "bulge": "none",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with a hide kilt",
-  "clothes": "a thick snow-white fur collar over both shoulders, chest and abs bare, a wide russet leather belt set with carved bone plates, a heavy knee-length pine-green hide kilt with russet stitching, russet leather wrist wraps, fur-topped hide boots",
+  "clothingSubtype": "bare-chested with a waist apron",
+  "clothes": "chest, abs and massive arms bare and powdered with stone dust to the elbows, a folded snow-white cloth band tied around the brow, a long pine-green hide apron worn from the waist only, stitched in russet, over loose dark pine trousers, a wide russet leather belt with carved bone plates, fur-topped hide boots",
   "palette": [
-   [
-    "snow fur",
-    "#e9e6df"
-   ],
    [
     "pine",
     "#2f5a43"
+   ],
+   [
+    "snow white",
+    "#e9e6df"
    ],
    [
     "russet",
     "#a4502c"
    ]
   ],
-  "kit": "a two-handled drawknife and a pair of curved wooden sled runners",
-  "variant": "drawknife and runners",
-  "work": "Crafting: carves sleds, cradles and other woodenware in the workshop",
+  "kit": "a broad flat chisel, a heavy wooden mallet, a polishing stone, and a melon-sized sleeping marble bear half out of its block",
+  "variant": "flat chisel and polishing stone",
+  "work": "Crafting: carves and polishes marble animals for halls and gardens in the workshop",
   "heritage": "korean",
   "skin": "light tan",
   "dress": "wolfkin"

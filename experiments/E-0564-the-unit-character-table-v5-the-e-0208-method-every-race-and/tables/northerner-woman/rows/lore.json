@@ -160,9 +160,9 @@
   "group": "lore",
   "job": "Lore (work skill)",
   "id": "lore-5",
-  "name": "Slavic head archivist",
+  "name": "Slavic battle arithmetician",
   "archetypeFamily": "kuudere",
-  "twist": "A cool Slavic head archivist who finds any record at once and wastes no word.",
+  "twist": "A cool Slavic arithmetician who works out where every enemy will step and has the answer waiting there for them.",
   "personality": "cool, precise, composed, dependable",
   "expression": "cool, unreadable look, lips closed",
   "face": "a Slavic face with snow-fair skin, wide smooth cheekbones, a straight fine nose, a soft full mouth and a rounded chin; frosty blue eyes behind thin silver spectacles; straight ash-grey hair cut evenly at the collarbone with a side parting",
@@ -171,25 +171,25 @@
   "mark": "",
   "heightCm": 179,
   "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "archivist's fitted dress-coat",
-  "clothes": "a close-cut charcoal-violet wool dress-coat to the knee with one row of silver buttons, a crisp chalk-white collar and cuffs, icy-blue piping along the seams, a narrow black belt, opaque dark stockings and heeled black ankle boots",
+  "clothingSubtype": "scholar's fitted dress with a shoulder cape",
+  "clothes": "a close-cut ink-navy wool dress to the calf, fitted over the bust and waist, with a fine chalk-white grid stitched across the skirt, a stiff white collar and white cuffs, a short navy shoulder cape fastened with a silver compass-shaped clasp, a narrow belt with a leather case of slim ivory counting rods, dark stockings and heeled navy ankle boots",
   "palette": [
    [
-    "charcoal violet",
-    "#3c3747"
+    "ink navy",
+    "#1f2b4d"
    ],
    [
     "chalk",
     "#f4f4f1"
    ],
    [
-    "icy blue",
-    "#9cc6e0"
+    "icy glow",
+    "#8fdcff"
    ]
   ],
-  "kit": "a thick archive ledger with a plain blue cover and a small iron seal press",
-  "variant": "ledger and seal press",
-  "work": "Lore: scribe, heads the archive, where she files, seals and retrieves its records",
+  "kit": "a large dark-wood abacus with glowing ice-blue beads, thin rings of light turning around it and a few floating ivory counting rods",
+  "variant": "glowing abacus and counting rods",
+  "work": "Lore: scribe who calculates and records the company's supplies, distances and accounts in the library",
   "heritage": "slavic",
   "skin": "fair",
   "dress": "northern"

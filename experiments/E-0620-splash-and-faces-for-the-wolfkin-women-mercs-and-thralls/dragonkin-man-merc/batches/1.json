@@ -174,22 +174,23 @@
  },
  {
   "id": "single-weapon-2",
-  "plan": "alone in his order's ruined chapel, sword on knees",
-  "kind": "quiet",
-  "shape": "sit",
-  "low": true,
+  "plan": "One-eyed veteran holding one small castle gate",
+  "kind": "movement",
+  "shape": "brace or block",
+  "low": false,
   "eyes": "viewer",
-  "pose": "He sits on a fallen stone block, wiping his nicked sword across his knees, his tired one-eyed gaze lifted to the viewer.",
-  "place": "In cold moonlight, inside a ruined stone chapel with a broken roof.",
-  "out": "a worn grey steel mail shirt with four steel bands, buckled shut over chest and belly with rust-red straps, short mail sleeves, a dented neck guard, a frayed ultramarine half-cape, dark grey trousers, plated boots",
-  "kit": "a heavy, nicked broad sword with a rust-red grip",
-  "look": "charcoal horns, right one snapped halfway, left eye scarred shut, short jaw spines, smooth head with no ears, blunt square snout, ash-black scales with grey crackle, no hair, blue right eye; wings: torn old ash-black leathery wings folded low behind him",
+  "pose": "He stops a raider's crashing axe on his plain sword before the gate, mouth firmly closed, his steady blue eye on the viewer.",
+  "place": "On a rainy night, before the small oak gate of a stone castle.",
+  "out": "a dented open-faced steel helmet, a quilted buff padded coat to mid-thigh, buttoned shut, under a closed short-sleeved steel mail shirt, a frayed ultramarine cloth armband, a wide brown sword belt, brown wool trousers, sturdy boots",
+  "kit": "a plain, well-kept arming sword with a brown leather grip",
+  "look": "ash-black dragon, grey-crackled matt scales, grey lower jaw, left eye scarred shut, right eye clear blue, charcoal dragon horns, the right snapped halfway, black tail",
   "faces": [
-   "chin raised, as if on parade",
-   "eye closed, remembering an old joke",
-   "head lowered, eye under horn shadow",
-   "lips parted, hearing his name called"
-  ]
+   "a tired, steady one-eyed gaze",
+   "blue eye softening, jaw eased",
+   "jaw spines raised, teeth bared",
+   "blue eye haunted, breath stopped"
+  ],
+  "ears": ""
  },
  {
   "id": "spirit-unorthodox-3",

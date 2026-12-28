@@ -286,22 +286,23 @@
  },
  {
   "id": "crafting-5",
-  "plan": "Veteran ropemaker hauls a hanging footbridge tight",
+  "plan": "Old soldier heaving a white sheet from the vat",
   "kind": "movement",
   "shape": "haul or carry",
   "low": false,
   "eyes": "viewer",
-  "pose": "He throws his whole weight back, hauling a footbridge's thick rope tight, his tired, gentle face turned to the viewer.",
-  "place": "On a misty forenoon, at a half-built rope footbridge across a wooded ravine.",
-  "out": "closed saddle-brown leather half-armour shut over chest and belly, left pauldron, bracers, faded-teal linen shirt, wide tool belt, bone-grey breeches, worn knee boots",
-  "kit": "an iron rope hook, steel marlinspike and coiled hemp rope",
-  "look": "soft black fur, grey-flecked muzzle, dark grey chest, tousled ash-brown hair over right eye, amber eyes, pale rope-burn scar across the muzzle",
+  "pose": "He heaves the wide wooden pulp screen up from the vat, white water pouring off it, his tired, gentle eyes on the viewer.",
+  "place": "On a cold, bright morning, in a timber paper mill with sheets hung drying.",
+  "out": "a damp paper-white linen shirt open at the throat with rolled sleeves, a fitted slate-blue engineer's waistcoat missing two pewter buttons, a long oatmeal canvas apron splashed with pulp, slate wool breeches, worn brown knee boots",
+  "kit": "a wide wooden pulp screen and stacked blank paper sheets",
+  "look": "black wolf, soft black fur, chest and belly too, grey-flecked muzzle, pale rope-burn scar across the nose, amber eyes, tousled ash-brown hair over the right eye",
   "faces": [
    "a tired, watchful gaze",
-   "a faint, soft smile",
-   "a grim, clenched jaw",
-   "a far-off, haunted stare"
-  ]
+   "a faint smile, ears easing",
+   "ears back, a low growl",
+   "ears flat, a haunted flinch"
+  ],
+  "ears": ""
  },
  {
   "id": "intimidation-4",

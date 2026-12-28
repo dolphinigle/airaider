@@ -6761,3 +6761,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3404. **The new look screen becomes a screen for everything about who a unit is: looks, voice and the rest; to browse or to edit** (2026-12-28, the designer; E-0720). Its name is open ("a Look or Flavor or something screen"). Verbatim: "so new look should be a Look or Flavor or something screen. it covers looks, voice, etc." / "you can use it browse, or to edit" / "pls check v5 about the fields as well as new ones in v6 we might have".
 
 3405. **Of E-0720's screens, only this one is worked on now** (2026-12-28, the designer). Teaching, the lesson's end, the calendar and AI credit wait as drawn. Verbatim: "lets focus on just new look and calendar." / "acutally just new look".
+
+3407. **31 mercs get the 18 picked jobs** (2026-12-28, the designer; E-0710 `picks/`). Claude proposed the numbers, the tables first, then a pilot of 20: "shopkeeper should be 3/3. the rest are fine." So: sculptor 2 men 2 women, valkyrie 4 women more, drunken master 1 man 2 women more, shopkeeper 3/3, and one each of the other fourteen (a third card mage among them). Thralls stay as they are.

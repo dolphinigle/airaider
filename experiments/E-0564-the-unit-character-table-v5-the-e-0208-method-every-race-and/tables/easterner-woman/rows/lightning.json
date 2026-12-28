@@ -82,9 +82,9 @@
   "group": "lightning",
   "job": "Lightning (Magic fighting style)",
   "id": "lightning-3",
-  "name": "Japanese lightning-strike war mage",
+  "name": "Japanese chooser valkyrie",
   "archetypeFamily": "ruthless pragmatist",
-  "twist": "A cold Japanese war mage who strikes the commander first and considers the battle finished.",
+  "twist": "A stern Japanese valkyrie who watches the whole battle from above, chooses one worthy warrior and never explains her choice.",
   "personality": "cold, decisive, efficient, disciplined, unsentimental",
   "expression": "a level, measuring stare with a closed mouth",
   "face": "a Japanese face, mature and elegant, with fair skin, a long oval shape, a slim high-bridged nose, defined cheekbones and thin, firm lips with muted rose colour; hard grey almond eyes under fine straight brows; dark grey-brown hair in a neat shoulder-length cut, parted at the side and tucked behind one ear",
@@ -92,9 +92,9 @@
   "bodyText": "an hourglass figure on a grown woman with upright shoulders, a full bust, a clear waist, round hips and long firm legs, fair skin",
   "mark": "",
   "heightCm": 168,
-  "clothingFamily": "military",
-  "clothingSubtype": "fitted field officer",
-  "clothes": "a tailored charcoal field coat with a high stiff collar and a double row of brass buttons, cut to the hip with ochre-yellow cuffs and cord trim, a wide black leather belt, a knee-length charcoal pleated wool skirt lined in pale blue-white, spotless white gloves, dark stockings and polished black riding boots",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "laced lamellar with winged helmet",
+  "clothes": "a charcoal lacquered helmet with low black wings swept back along its sides, a smooth charcoal lamellar breastplate laced in ochre-yellow silk cord, layered lamellar shoulder guards and hip plates over a pale blue-white high-collared robe with narrow sleeves, a long dark pleated skirt, a cloak of black feathers, white gloves and polished black boots",
   "palette": [
    [
     "field charcoal",
@@ -109,8 +109,8 @@
     "#d8a520"
    ]
   ],
-  "kit": "a slim brass spyglass for marking her target, with one blinding pale lightning strike called from above",
-  "variant": "single aimed strike",
+  "kit": "a slim black-hafted spear whose blade is one straight, blinding bolt of pale lightning",
+  "variant": "single aimed lightning bolt",
   "work": "Leadership: drills the recruits as the company's drill trainer",
   "heritage": "japanese",
   "skin": "fair",

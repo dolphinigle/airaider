@@ -112,9 +112,9 @@
   "group": "lore",
   "job": "Lore (work skill)",
   "id": "lore-4",
-  "name": "Elf cursed-relic curator",
+  "name": "Elf potion shopkeeper",
   "archetypeFamily": "mysterious",
-  "twist": "An enigmatic elf curator who guards cursed relics and answers questions with a small smile.",
+  "twist": "An enigmatic elf potion seller who answers every question about her bottles with a small smile and is never wrong.",
   "personality": "enigmatic, composed, watchful, quietly amused",
   "expression": "a small closed-lipped smile, steady eyes",
   "face": "an ageless adult elf face with dusky violet-grey skin, swept-back pointed ears, sharp high cheekbones, a slim aquiline nose and dark plum lips; white hair in a long braid coiled low at the nape, with one smooth lock beside her cheek; glowing green almond-shaped eyes",
@@ -123,25 +123,25 @@
   "mark": "",
   "heightCm": 179,
   "clothingFamily": "skintight",
-  "clothingSubtype": "bodysuit under an open coat",
-  "clothes": "a plain obsidian-black bodysuit of fine matte woven cloth, high at the neck and close from throat to ankle, under a long verdigris wool curator's coat worn fully open with a tall collar and old-ivory embroidered edges, a narrow black leather belt with an ivory buckle, elbow-length old-ivory kid gloves and flat black knee boots; only her face shows bare, her figure clear between the open coat fronts",
+  "clothingSubtype": "sheath dress with a shop apron",
+  "clothes": "a close-fitted obsidian-black wool sheath dress, high at the neck and smooth over waist and hips to the ankle, with tight sleeves buttoned to the elbow, under a crisp old-ivory linen shop apron with narrow shoulder straps, a row of small stitched loops across its waistband holding corked amber glass vials, a fine amber drop at the collar and flat black ankle boots",
   "palette": [
    [
     "obsidian",
     "#18191c"
    ],
    [
-    "verdigris",
-    "#54a08d"
-   ],
-   [
     "old ivory",
     "#e9dcb9"
+   ],
+   [
+    "amber glass",
+    "#d98a1f"
    ]
   ],
-  "kit": "a small iron-banded ivory relic casket with a heavy clasp, faint green light seeping from under its lid",
-  "variant": "sealed relic casket",
-  "work": "Lore: curator who handles, studies and seals dangerous relics in the museum"
+  "kit": "a wooden counter tray of round corked potion bottles in many glowing colours, with small blank price tags on strings",
+  "variant": "tray of potion bottles",
+  "work": "Lore: shopkeeper who knows every brew by sight, and advises customers and pours samples across the tavern's potion counter"
  },
  {
   "kind": "merc",
