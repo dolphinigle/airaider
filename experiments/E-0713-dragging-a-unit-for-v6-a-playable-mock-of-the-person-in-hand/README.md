@@ -2,10 +2,10 @@
 id: E-0713
 title: "Dragging a unit for v6: a playable mock of the person in hand"
 date: 2026-12-28
-status: running
+status: done
 type: lab
 question: What do you hold when you drag a unit in v6, and how do the places say yes, best or no?
-verdict:
+verdict: "Accepted (point 3286): the person themselves hangs from the pointer; their mood, the room's colour and a short note say yes, best or no; they land, cheer and answer"
 decisions: [D-1103]
 commit:
 ---
@@ -35,4 +35,4 @@ Settled before: picking somebody up on the fort switches it to the Jobs layer (p
 
 Page: https://claude.ai/artifact/EQ1r8Bji5pzbbfsJBkVULj (slug `6c7d6e66-6057-4207-bcde-41a410af3ed4`). `look.mjs` plays 14 ways to drag, all right on the page and on the packed version. Haiku's first look found tabs 3 and 5 without anybody in hand (a press on a tab let go of the one before) and the "+22" over the figure's head; both mended, `look.mjs` counts the held figure now.
 
-**Waiting for the designer:** the person or the card in the hand; the answer on every drop, or less often.
+**Accepted** (point 3286): "yeah something like that works. good job." The question how often they answer got no word, so every drop stays (*Claude's reading*). Notes for building it: concept-art.md "Dragging a unit".

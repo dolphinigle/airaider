@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 36 | 15 | 97 | 8 | 8 | 13 | 177 |
+| 34 | 15 | 99 | 8 | 8 | 13 | 177 |
 
 ## Starting the game
 
@@ -28,9 +28,9 @@
 | Done | Full goods list | All 122 goods by the building that makes them, on paper | `screens/fort-2-goods-expanded.jpg` | v5's Stock screen and goods table are in it | shell.tsx:499, Stock.tsx:68 |
 | Done | A good's card | Stock, weeks left, who makes it and who uses it | `screens/fort-6-goods-card.jpg` |  | goodcard.tsx:71 |
 | Done | Unit tray | Cards along the bottom, filters, one sort, one or two rows | `screens/fort-1-busy.jpg`, `screens/fort-4-one-row.jpg` |  | tray/Tray.tsx:161 |
-| **To do** | Dragging a unit | The held face, the places that fit lit, the best one marked, a refused one with its reason |  | A playable mock is with the designer (E-0713) | tray/drag.tsx:191 |
+| Done | Dragging a unit | The person in the hand, swinging; the places that fit lit, the best one gold, a refusal with its reason; the landing | `drag-guide/01-fort.jpg` and 6 more | Accepted (pt 3286, E-0713); playable: https://claude.ai/artifact/EQ1r8Bji5pzbbfsJBkVULj | tray/drag.tsx:191 |
 | Needs none | Toasts | Small notes in the corner: gold, a good, an injury, a level, a rare find, an error |  | No concept art (pt 3284) | kit/toast.tsx:75 |
-| **To do** | A unit answers an order | A short speech bubble by its card after it is moved or sent |  | The bubble's look is settled mid-quest | App.tsx:318 |
+| Done | A unit answers an order | A short speech bubble by its card after it is moved or sent | `drag-guide/06-dropped.jpg` | Shown with dragging a unit (pt 3286, E-0713); one sent on a quest answers the same way (Claude's reading) | App.tsx:318 |
 | Done | Tooltip | The small dark note at the pointer | `screens/quest-3-early-board.jpg` |  | icons.tsx:167 |
 | **To do** | Waiting | "Writing the squad's lines", up to 20 seconds; "Writing next week"; the AI is off or cannot be reached |  |  | Tray.tsx:48, Report.tsx:639, Run.tsx:396 |
 | Needs none | Icon key | A popup that lists every icon |  | v6's icons say their name when pointed at (Claude's reading) | icons.tsx:217 |

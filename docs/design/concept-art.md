@@ -64,6 +64,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | **The world map, the game's core map:** nine kingdoms, twelve great cities, 225 landmarks, no text on it | `world/world-map.jpg`, `world/world-map-full.webp` (4000 × 2250) | pt 3208 (pts 3105-3202) | [E-0704](../../experiments/E-0704-the-world-map-for-v6-the-lands-planned-from-the-360-places-p/README.md) | [The world map](https://claude.ai/artifact/MTDD6yczSxXmrzQC2Q7on5); **its home is [world-map.md](world-map.md)**, with the data |
 | **Screens: the journal with the map and all collections (1 painted sample, 13 pages of its mock as the UI guide)** | `screens/journal-1-portraits.jpg` (the look); `journal-guide/*.jpg` (the layout) | pt 3251 (pts 3215-3245) | [E-0708](../../experiments/E-0708-the-map-screen-for-v6-the-world-map-in-the-bestiary-to-look-/README.md) | [The journal](https://claude.ai/artifact/KYVw9NSgvai5SxcS8qM4qX): painted, and every page to click |
 | **Screens: the Inventory, and using an item (9 pictures of its mock as the UI guide, nothing painted)** | `inventory-guide/*.jpg` | pt 3272 (pts 3253, 3262) | [E-0711](../../experiments/E-0711-the-inventory-for-v6-a-playable-mock-of-the-page-and-of-ever/README.md) | [The Inventory](https://claude.ai/artifact/NhvY6Q4g8itnjWxUZUnokz): every item to try |
+| **Screens: dragging a unit (7 pictures of its mock as the UI guide, nothing painted)** | `drag-guide/*.jpg` | pt 3286 (pt 3284) | [E-0713](../../experiments/E-0713-dragging-a-unit-for-v6-a-playable-mock-of-the-person-in-hand/README.md) | [Dragging a unit](https://claude.ai/artifact/EQ1r8Bji5pzbbfsJBkVULj): try it |
 | **Screens: the title screen (1); a new company (7) and its opening story (1)** | `screens/title.jpg`, `screens/start-1..8-*.jpg` | pt 2954 (pts 2928, 2941, 2943, 2946, 2952) | [E-0694](../../experiments/E-0694-starting-a-new-company-the-first-concept-pictures-the-artist/README.md), `prompts/*.txt` | [Starting a new company](https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX), with creating from scratch to click |
 | Art on paper: the line drawings behind the facts (always woodcuts, pt 2516; 11 early ones, 810 to draw) | `paper/*`, `paper/drawings/` | pts 2472, 2476 | E-0663; [art-on-paper.md](art-on-paper.md) | the same page |
 
@@ -603,6 +604,22 @@ Accepted (point 3272; E-0711). The working mock is the guide, for the page and f
   - Item names in plain words ("Risky star", "Forget a skill", "Cooking book"); no answer on them yet.
 - **The orbs' icons:** blue with two arrows for reroll, golden with a plus for exalt (E-0670 `orb-0-0`, `orb-0-1`; accepted, point 3279), here and on the relic page's two buttons. To draw some day: an icon for each half star of an item (FT-151).
 - *In the mock only:* the stock, the odds and some training numbers; the lines above the screen (each item ready to use, luck).
+
+### Dragging a unit: notes for the v6 implementor
+
+![Over the best place](../img/concept-art/drag-guide/03-the-best-place.jpg)
+
+Accepted (point 3286; E-0713). The working mock is the guide (seven pictures of it: `drag-guide/`): [Dragging a unit](https://claude.ai/artifact/EQ1r8Bji5pzbbfsJBkVULj), code in [E-0713](../../experiments/E-0713-dragging-a-unit-for-v6-a-playable-mock-of-the-person-in-hand/README.md) `mock/play/drag.js`. It works on top of the Jobs layer and the Jobs screen as accepted; the details below are *Claude's*, "something like that works".
+
+- **The person is in the hand, not a card.** Pulled out of a room, off a card or out of a seat, they hang from the pointer by the scruff and swing as it moves. The place under the middle of their body counts, not under the pointer.
+- **On the fort the Jobs layer comes up while somebody is held** and goes again after the drop, if the fort's plain rooms were showing before.
+- **The room under them keeps its colour, stronger:** green it gains, gold the best place, red it refuses. **Their mood says it too:** cheering over the best place, angry over a refusal (the sheet's celebrate and angry frames, no new art).
+- **A note beside them:** what they would add; whose place they take and where that one goes; in red why a place refuses ("No Cooking" with the skill struck out, "Mercs only", "No jobs here"). Over nothing: their name and best skill.
+- **Let go over a room that takes them:** they land on its floor with a little dust, cheer, the gain floats up, and they answer in a cream bubble with their archetype's "Given a job" line, on every drop. Anywhere else they fly back; after a refusal its note stays a moment.
+- **A free place goes before pushing somebody out.** On a worker's card the two swap when both can do it. Onto the row of cards: no job.
+- **Away or healing:** they cannot be lifted; the card shakes and says why.
+- A plain press picks up too and the next one puts down; Esc puts back.
+- *In the mock only:* v5's sprites, a sample line for each person.
 
 ### The fort's animations: notes for the v6 implementor
 
