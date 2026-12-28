@@ -1,0 +1,14 @@
+"""One angle over all jobs at once: python3 -B jobs2/angle.py ROUND K -> raw/storm/ROUND/angle-K.json"""
+import os,sys,json,re,glob; H=os.path.dirname(os.path.abspath(__file__)); N,Q=sys.argv[1],int(sys.argv[2]); sys.path.insert(0,H+'/..'); os.chdir(H+'/..'); P0=os.getcwd(); os.environ['ROUND']='more2'; sys.argv=['x']
+A=['a castle and its lord, from the cellar to the tower','a village and its fields through the four seasons','a big medieval town: its guilds, market, streets, courts and night','a port, the ships and the sea','an army on campaign and a siege, all ranks and helpers','roads, forests, mountains, hunting and the wild','Western role-playing games: classes, subclasses, prestige classes, and the people you meet in their towns','Japanese role-playing games, anime and manga: jobs, classes and well-loved character types','China, Japan and Korea: history, wuxia and folk tales','Arabia, Persia, Turkey, India, Africa, Mongolia','the ancient world, the Norse, the Celts, the Aztecs, Maya, Inca and the islands','the most attractive and memorable adult figures of fantasy, men (rugged, muscular, elegant) and women (strong, seductive, dangerous), by what they do for a living']
+out=f'raw/storm/{N}/angle-{Q}.json'; os.makedirs(os.path.dirname(out),exist_ok=True)
+if os.path.exists(out): sys.exit()
+import cast as K; os.chdir(P0); ask=(K.T.P if hasattr(K,'T') else K.P).ask; SK=open('raw/skills.txt').read().split()
+J=sorted({o['occ'] for o in json.load(open('occ.json'))}|{l.split('|')[0] for l in open(H+'/short.txt') if l.strip()}|{l.split('|')[1].lower() for l in open(H+'/propose.txt') if l.strip()}|set(json.load(open('jobcount.json')))|{x['job'].lower() for f in glob.glob('raw/storm/[0-9]*.json') if f!=f'raw/storm/{N}.json' for x in json.load(open(f))})
+msg=f"""A medieval-fantasy game has some 6,000 characters. These are all the jobs they have or will get:
+{'; '.join(J)}.
+
+Think your way through this one world, slowly and completely: {A[Q]}. Who works there, who fights there, who would a player look for? Which jobs are NOT in the list under any name? Name only what is truly missing and what a player would know or like at once. A job is what somebody does: no creatures, no small variants, no rider, nobody of a church, no bell, no beggar, nothing sexual, no children, no modern machine. [] is a good answer.
+JSON array on one line: [{{"job":"title of 1 to 4 words","see":"what you would see, under 15 words","from":"medieval|rpg|east|story","weight":"standard|classic|rare","skill":"the best skill, one of: {', '.join(SK)}"}}]"""
+r=ask('You know medieval life, world history and role-playing games very well, and you read lists carefully.',msg,effort='medium',writes=False)[0]
+L=[x for x in json.loads(re.search(r'\[.*\]',r,re.S).group()) if x['skill'] in SK]; json.dump(L,open(out,'w'),ensure_ascii=False); print(Q,len(L),[x['job'] for x in L],flush=True)
