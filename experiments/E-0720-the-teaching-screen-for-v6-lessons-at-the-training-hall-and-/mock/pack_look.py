@@ -71,5 +71,28 @@ D['who'] = dict(
  tala=dict(n='Tala Sugar', kind='thrall', race='Catfolk', sex='Woman', arch=['Serene'], body='Voluptuous', cm=171, lo=150, hi=180, persona='A princess who forgives everyone', strip='strip-t', art='tala',
   bio="Tala led the prayers of her river people, and whole villages came by boat to hear her.\n\nWhen raiders burned the river temple, she walked out to meet them with her lamp lit and asked them to let the children go. They did, and took her instead. She was sold twice before she came here.\n\nShe keeps the lamp burning and prays for anyone who asks.",
   bg=['Priest', 'River princess', 'bg-priest'], st=['Holy', 'Lotus lamp', 'sk-spirit'], atk='Pale Flame', ep=[], worn=-1))
+# colours: the unit table's own names with their real colour (6,767 of them): a grid to pick from, and a name typed finds its colour
+import collections, colorsys
+CN = collections.defaultdict(collections.Counter)
+def pals(o):
+    if isinstance(o, dict):
+        for p in o['palette'] if isinstance(o.get('palette'), list) else []:
+            if isinstance(p, list) and len(p) == 2 and re.fullmatch('#[0-9a-fA-F]{6}', p[1]): CN[p[0].lower()][p[1].lower()] += 1
+        for v in o.values(): pals(v)
+    elif isinstance(o, list):
+        for v in o: pals(v)
+for f in glob.glob(X('0564') + 'tables/**/*.json', recursive=True):
+    try: pals(json.load(open(f)))
+    except ValueError: pass
+D['names'] = {n: c.most_common(1)[0][0] for n, c in CN.items() if re.fullmatch("[a-z' -]{3,24}", n) and ' and ' not in n}
+CELL = {}; HUES = [0, 14, 28, 42, 60, 95, 145, 175, 200, 220, 262, 320]; COLS = 13; ROWS = 7
+for n, h in D['names'].items():
+    H, Li, Sa = colorsys.rgb_to_hls(*(int(h[i:i + 2], 16) / 255 for i in (1, 3, 5))); use = sum(CN[n].values()); col = 12 if Sa < .13 else min(range(12), key=lambda i: min(abs(H * 360 - HUES[i]), 360 - abs(H * 360 - HUES[i])))
+    r = min(ROWS - 1, int((1 - Li) * ROWS * .999)); ctr = 1 - (r + .5) / ROWS; q = (len(n.split()) <= 2, use, -abs(Li - ctr))
+    if (r, col) not in CELL or q > CELL[r, col][0]: CELL[r, col] = (q, n, h)
+D['grid'] = [[CELL[r, c][1:] if (r, c) in CELL else None for c in range(COLS)] for r in range(ROWS)]
+art = open(X('0663') + 'mock/play/deco.js').read()
+for q, n in (('wolfkin-man-merc', 'silvan'), ('catkin-woman-thrall', 'tala')):
+    for i in (1, 2, 3): open(f'{O}i/dc-{n}-{i}.webp', 'wb').write(base64.b64decode(re.search(rf'"dc-{q}-{i}\.webp":\s*"data:image/webp;base64,([^"]+)"', art)[1]))
 D['bio'] = L(1200); D['say'] = L(200)
 open(O + 'data.js', 'w').write('window.D=' + json.dumps(D, ensure_ascii=False)); print('new art' if NEW else 'NO new art yet', size['old']['idle'], size['new'].get('idle'), len(D['arch']))
