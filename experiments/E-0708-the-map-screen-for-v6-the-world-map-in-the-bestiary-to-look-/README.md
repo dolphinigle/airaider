@@ -24,7 +24,13 @@ A clickable mock of the whole page, 1920 x 1080, nothing drawn anew. `mock/play/
 
 ## Result
 
-**Round 5 (point 3234): the UI is fine; three changes made; the first painting of the finished look waits for the designer.**
+**Round 6 (point 3236): the journal as a real book, two paintings wait for the designer.** Two equal pages with the spine in the middle; left the section, right the chosen thing alone, very big, with its text under it; the chapters as page marks; no title, no resource bar (*Claude's*); Find and Newest as paper slips.
+
+- `book-3`: page marks down the right side, taller pages; the crown is 57% of the page's height, 69% with its rays. `book-4`: page marks along the top, wider pages; 65% and 68%. A relic is about square, so the page's width is the limit; a tall picture (a portrait) can take the full 75%.
+- **How:** words alone gave a crown of 43% (`book-1`, `book-2`). What worked: `art.py` wipes that page, pastes the picture and the text at their true size, and the artist paints over it. Painting straight over the mock's screen (`relics-2`, round 5) lost the book.
+- **Back** goes one level up, never to the chapter before (built in the mock; there is no back on a contents page). The mock's layout follows once the picture is settled.
+
+**Round 5 (point 3234): the UI is fine; three changes made; the painting `relics-2` turned down (point 3236).**
 
 - **Relics:** each effect stands with its own icon (E-0670's skill and attribute icons, E-0687's building icons), on the contents page, beside the section's name and on the relic. Five effects have no icon of their own yet and borrow one: Thrifty, All skills, All attributes, Squad leader, Prodigy fighter.
 - **Portraits** (*the name is Claude's*) in the place of People: all 5,526 splashes of mercs and thralls. Contents: mercs and thralls, women and men, each of nine peoples (36 tiles); a section's index is the skills and fighting styles with their icons. The titles are the concept table's own names, a stand-in.

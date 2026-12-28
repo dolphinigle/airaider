@@ -44,16 +44,48 @@ THE PICTURES. Attached picture 2 holds the fifteen relics. Use these pictures th
 jobs = []
 for i, (ref, body, *idea) in P.items(): open(f'prompts/{i}.txt', 'w').write('\n\n'.join((HEAD, *(idea or [IDEA]), body, FEEL, END)) + '\n'); jobs.append(' '.join([i, '1672x941'] + [f'raw/ref/{r}.jpg' for r in ref]))
 open('jobs.txt', 'w').write('\n'.join(jobs) + '\n'); print(len(jobs), 'prompts')
-# Round 5: the mock's layout in the painted journal's look. The mock's own screen is attached picture 1 (raw/look/<page>.png), the painted journal picture 2.
-LAY = '''A finished, beautiful screen of a fantasy game for the PC, 16:9 landscape, 1672 x 941 pixels, seen straight on and filling the picture.
+# Round 5: the mock's own screen painted over (relics-2; its prompt stays in prompts/). Turned down: not enough of a book.
+# Round 6: a real book. Two equal pages, the picture about three quarters of the height with its text under it, the chapters as page marks, no title, back goes one level up.
+SP = {(r[1], r[2]): r for r in TB if r[0] == 'spirit'}; b = Image.new('RGB', (1640, 860), 'white'); d = ImageDraw.Draw(b)
+for r in range(4):
+    for c in range(8):
+        x, y = c * 205 + 7, r * 215 + 7
+        if (r + 2, c + 1) in ((2, 7), (4, 2), (5, 6)): d.rectangle((x, y, x + 190, y + 200), '#d8c8a4'); d.text((x + 95, y + 100), '?', '#6b5a3c', F(90), 'mm'); continue
+        im = Image.open(f'/mnt/work/airaider/assets/v6/relics/spirit-{r + 2}-{c + 1}.webp').convert('RGBA'); im.thumbnail((190, 200), Image.LANCZOS); b.paste(im, (x + (190 - im.width) // 2, y + (200 - im.height) // 2), im)
+b.save('raw/ref/spirit.jpg', quality=93); im = Image.open('/mnt/work/airaider/assets/v6/relics/spirit-5-4.webp').convert('RGBA'); b = Image.new('RGB', im.size, 'white'); b.paste(im, (0, 0), im); b.save('raw/ref/crown.jpg', quality=94)
+from sys import path; path.append('mock'); W = json.load(open(glob.glob('../E-0670-*/where.json')[0])); im = Image.open(glob.glob('../E-0670-*')[0] + f"/raw/cut/{W['Skills and attributes / Spirit']}.webp").convert('RGBA'); b = Image.new('RGB', im.size, 'white'); b.paste(im, (0, 0), im); b.save('raw/ref/icon.jpg', quality=94)
+BOOK = '''A finished, beautiful screen of a fantasy game for the PC, 16:9 landscape, 1672 x 941 pixels, seen straight on. In this game a ragged company of mercenaries builds a fort and rides out on quests. This screen is the company's own journal: everything they have met is kept in it, and the player leafs through it.
 
-Attached picture 1 is the plain working mock of this screen. Attached picture 2 is a painted page of the same book. Make the screen of picture 1 in the look of picture 2.
+THE BOOK. One big open medieval journal fills the whole picture, from the top edge to the bottom edge: thick, handmade, well travelled. It is plainly a real book lying open: the spine in the middle, two pages of the same width curving down into it, the edges of many more pages stacked at both sides, a leather cover showing around them. Everything on the screen belongs to the book: ink, paper slips, ribbons, stitches, seals.
 
-FROM PICTURE 1, the layout: every part in its place and at its size, the same words, numbers, small pictures and icons. %s
+THE CHAPTERS are the book's page marks: %s Each has a small colour woodcut and its name, written level: "Map", "Enemies", "Places", "Curios", "Relics", "Events", "Goods", "Buildings", "Portraits", "Traits", "Items". "Relics" is the open one: its mark is red and longer than the others.
 
-FROM PICTURE 2, the look: the handmade medieval journal, its leather, worn page edges, bookmarks, stitching, dark ink, little marginal drawings, hand-drawn frames and lettering. Everything one can press belongs to the book: a bookmark, a paper slip, a stamp, a ribbon, a wax seal, never a plain computer button. The marginal drawings stay in the empty margins and off the words and pictures.
+THE LEFT PAGE. At the top a small ribbon with an arrow pointing left and "Relics", which leads back; beside it the page's heading "Spirit" in large letters, with the winged halo of attached picture 4. Under it the relics of attached picture 2: four rows of eight, in the same order, the same pictures in full colour, a "?" in the places where picture 2 has one. Each row begins with its stars: two, three, four, five. The crown in the bottom row is the chosen one, ringed in red ink.
 
-WORDS. Only the words and numbers of picture 1, spelled exactly so, horizontal and easy to read. No other writing.'''
-P5 = {'relics-2': ('relics-3_2', 'The left page is one effect, "Spirit", with its woodcut icon beside the name: four rows of eight relics, a row for each number of stars, a question mark in every place still missing, one relic chosen. The right page shows the chosen relic large.')}
-for i, (shot, t) in P5.items():
-    open(f'prompts/{i}.txt', 'w').write(LAY % t + '\n'); Image.open(f'raw/look/{shot}.png').convert('RGB').resize((1672, 941), Image.LANCZOS).save(f'raw/ref/mock-{i}.png'); open('jobs.txt', 'a').write(f'{i} 1672x941 raw/ref/mock-{i}.png raw/pics/enemies-1.png\n')
+THE RIGHT PAGE belongs to the chosen relic alone. The crown of attached picture 3 is very large, about three quarters of the page's height, in full colour, drawn straight onto the paper. Under it, in the last quarter: "Crown of Broken Chains", five gold stars, and "A priestess enslaved in the salt mines prayed until every shackle burst, then led nine hundred people home. They forged her this crown from their chains."
+
+IN THE MARGINS a paper slip with a magnifying glass and "Find", a paper slip with "Newest" and a red wax seal with "12", and a small cross to close the book.
+
+THE FEEL. Attached picture 1 is an earlier painting of this same journal: the same paper, ink, colour woodcuts, matte colours and lettering. Its layout is not this one.
+
+WORDS. Only the words given here in quotes, spelled exactly so, each once, horizontal and large enough to read with ease. The page marks keep clear of the words on the pages.'''
+for i, t in (('book-1', 'eleven leather and cloth tabs sewn to the pages, sticking out one below the other from the outer edge of the right page.'), ('book-2', 'eleven cloth ribbons and paper tabs sticking up side by side out of the top edge of the pages, across both pages.')):
+    open(f'prompts/{i}.txt', 'w').write(BOOK % t + '\n'); open('jobs.txt', 'a').write(f'{i} 1672x941 raw/pics/enemies-1.png raw/ref/spirit.jpg raw/ref/crown.jpg raw/ref/icon.jpg\n')
+# Round 6b: the crown was 43% of the height, not 75%. The page is laid out here (right page cleared, crown and text at their true size) and painted over.
+TX = ['A priestess enslaved in the salt mines prayed until every', 'shackle burst, then led nine hundred people home.', 'They forged her this crown from their chains.']; SF = lambda n: ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf', n)
+for i, (o, x0, y0, x1, y1, w, ts) in {'book-3': ('book-1', 812, 12, 1416, 876, 596, 17), 'book-4': ('book-2', 884, 118, 1592, 878, 690, 20)}.items():
+    b = Image.open(f'raw/pics/{o}.png').convert('RGB'); px = b.crop((x0 + 40, y0 + 110, x1 - 40, y0 + 135)).resize((1, 1), Image.BOX).getpixel((0, 0)); m = Image.new('L', b.size, 0); ImageDraw.Draw(m).rectangle((x0, y0, x1, y1), fill=255); b.paste((240, 224, 188), (0, 0), m)
+    c = Image.open('/mnt/work/airaider/assets/v6/relics/spirit-5-4.webp').convert('RGBA'); c = c.crop(c.getchannel('A').getbbox()); H = round((y1 - y0) * .75); s = min(w / c.width, H / c.height); c = c.resize((round(c.width * s), round(c.height * s)), Image.LANCZOS); cx = (x0 + x1) // 2; b.paste(c, (cx - c.width // 2, y0 + 8 + (H - c.height) // 2), c)
+    d = ImageDraw.Draw(b); y = y0 + H + 14; d.text((cx, y), 'Crown of Broken Chains', '#2f2015', SF(ts + 13), 'ma'); y += ts + 22; d.text((cx, y), '\u2605' * 5, '#c08a1e', F(ts + 8), 'ma'); y += ts + 16
+    for t in TX: d.text((cx, y), t, '#2f2015', SF(ts), 'ma'); y += round(ts * 1.42)
+    b.save(f'raw/ref/lay-{i}.png'); print(i, 'crown', c.size, 'of page', x1 - x0, y1 - y0, 'text ends', y)
+    open(f'prompts/{i}.txt', 'w').write('''Attached picture 1 is a painted game screen, an open medieval journal, on which the right page has been wiped clean and laid out anew: a crown pasted in and plain type under it. Finish the painting: the same picture, 1672 x 941, with the right page painted again in the hand of the rest of the book.
+
+THE RIGHT PAGE. The crown stays exactly as large as it is in picture 1, almost as wide as the page, and in the same place: it is the great woodcut of the page, printed in full colour straight onto the old paper, with fine golden rays behind it that reach up to the top of the page. The words under it stay in their place and at their size, in the book's own lettering: "Crown of Broken Chains", five gold stars, "A priestess enslaved in the salt mines prayed until every shackle burst, then led nine hundred people home. They forged her this crown from their chains." The paper is old and curves down into the spine like the left page, with a thin ink ornament at its edges only.
+
+THE LEFT PAGE stays as it is, except: the relics stand straight on the paper with no boxes around them, the chosen crown ringed in red ink. In the margin at the top right of this page hang two paper slips, apart from each other: one with a magnifying glass and "Find", one with "Newest" and beside the word a red wax seal with "12".
+
+THE CHAPTERS keep their places, as cloth and leather page marks sewn to the pages, with their pictures and names; "Relics" is red and longer than the others. A small cross in the top right corner of the book closes it.
+
+WORDS. Only the words that are already there, each once, spelled the same.
+'''); open('jobs.txt', 'a').write(f'{i} 1672x941 raw/ref/lay-{i}.png\n')
