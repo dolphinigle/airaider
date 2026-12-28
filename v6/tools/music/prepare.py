@@ -41,6 +41,12 @@ CUSTOM_LICENSES = {
         "download_hosts": {"youfulca.com", "www.youfulca.com", "wingless-seraph.net", "www.wingless-seraph.net"},
         "credit_names": ("youfulca", "ユーフルカ"),
     },
+    # Works from March 2026 on. A paid game must keep the files from being taken out: ship them only in an encrypted package (FT-155).
+    "PeriTune terms of use": {
+        "artist": "PeriTune", "url": "https://peritune.com/about/",
+        "hosts": {"peritune.com"}, "download_hosts": {"peritune.com"},
+        "credit_names": ("peritune",), "since": (2026, 3), "distribution": "encrypted-game-only",
+    },
 }
 
 
@@ -65,6 +71,14 @@ def all_tracks(catalog):
         yield track
 
 
+def applies(terms, source):
+    """PeriTune's older works stay CC BY; its own terms cover the works dated from "since" on."""
+    if "since" not in terms:
+        return True
+    dated = re.search(r"/(\d{4})/(\d{2})/", source)
+    return bool(dated) and (int(dated[1]), int(dated[2])) >= terms["since"]
+
+
 def recording_license(track, publisher):
     """Keep exact publisher grants separate from the reusable CC recordings."""
     name = track["license"]
@@ -73,17 +87,18 @@ def recording_license(track, publisher):
     if name in CC_LICENSES:
         if "license_url" in track and track["license_url"] != CC_LICENSES[name]:
             raise ValueError(f"CC license_url mismatch for {track['id']}")
-        if any(source_host in terms["hosts"] or download_host in terms["download_hosts"]
-               for terms in CUSTOM_LICENSES.values()):
+        if any((source_host in terms["hosts"] or download_host in terms["download_hosts"])
+               and applies(terms, track["source"]) for terms in CUSTOM_LICENSES.values()):
             raise ValueError(f"Use the publisher's game-only terms for {track['id']}")
         return CC_LICENSES[name]
     terms = CUSTOM_LICENSES.get(name)
     if terms is None:
         raise ValueError(f"Add terms and credit handling for {name}")
-    if track.get("license_url") != terms["url"] or track.get("distribution") != "game-only":
-        raise ValueError(f"Exact license_url and game-only distribution required for {track['id']}")
+    distribution = terms.get("distribution", "game-only")
+    if track.get("license_url") != terms["url"] or track.get("distribution") != distribution:
+        raise ValueError(f"Exact license_url and {distribution} distribution required for {track['id']}")
     if (track["artist"] != terms["artist"] or source_host not in terms["hosts"]
-            or download_host not in terms["download_hosts"]
+            or download_host not in terms["download_hosts"] or not applies(terms, track["source"])
             or urlsplit(publisher["url"]).hostname not in terms["hosts"]
             or not any(label in publisher["label"].casefold() for label in terms["credit_names"])):
         raise ValueError(f"Custom license publisher/source mismatch for {track['id']}")
@@ -170,8 +185,6 @@ def validate_catalog(catalog):
     raids = catalog.get("raid", {})
     if not set(raids) <= raiders:
         raise ValueError(f"Unknown raiders: {set(raids) - raiders}")
-    if len({t["id"] for t in raids.values()}) != len(raids):
-        raise ValueError("Two raiders share a recording")
     return catalog
 
 

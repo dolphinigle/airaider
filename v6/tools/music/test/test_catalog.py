@@ -142,6 +142,22 @@ class GameOnlyLicenses(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "publisher's game-only terms"):
             prepare.validate_catalog(self.library)
 
+    def test_newer_peritune_works_need_their_own_terms_and_an_encrypted_game(self):
+        url = "https://peritune.com/blog/{}/test/"
+        track = {"id": "test-peritune", "title": "Test newer work", "artist": "PeriTune", "source": url.format("2026/08/10"),
+                 "download": "https://peritune.com/music/test.zip", "source_sha256": "e" * 64, "license": "PeriTune terms of use",
+                 "license_url": "https://peritune.com/about/", "distribution": "encrypted-game-only", "seasons": ["spring"]}
+        self.library["hold"].append(track)
+        prepare.validate_catalog(self.library)
+        for change, error in (({"distribution": "game-only"}, "encrypted-game-only distribution required"),
+                              ({"source": url.format("2026/02/10")}, "publisher/source mismatch"),
+                              ({"license": "CC BY 4.0", "license_url": prepare.CC_LICENSES["CC BY 4.0"]}, "game-only terms")):
+            with self.subTest(change=change):
+                changed = copy.deepcopy(self.library)
+                changed["hold"][-1].update(change)
+                with self.assertRaisesRegex(ValueError, error):
+                    prepare.validate_catalog(changed)
+
     def test_default_game_only_master_fails_before_any_source_download(self):
         track = self.add_recording()
         with patch.object(prepare, "get_source", side_effect=AssertionError("Unexpected source access")):

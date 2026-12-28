@@ -21,7 +21,9 @@ def doc_words():  # {sex: {body: the painter's words}} from docs/design/body-typ
             if m: out.setdefault(g, {})[{'Beefy': 'musclegut', 'Burly': 'bear'}.get(m[1]) or m[2] or m[1].lower()] = m[3]
     assert all(set(out[g]) == set(T.BUILDS[g]) for g in out), out; return out
 WORDS = doc_words()
-def body(p): return BODY.get(p[3]) if len(p) > 4 and p[4].startswith(CROC) and p[3] in BODY else WORDS[p[2]].get(p[3]) or p[3] + ' build'
+def body(p):  # only the game's own body types (docs/design/body-shares.json); an old plan with another word stops here (D-1103 point 3591)
+    if len(p) > 4 and p[4].startswith(CROC) and p[3] in BODY: return BODY[p[3]]
+    assert p[3] in WORDS[p[2]], f'"{p[3]}" is no body type of a {p[2]}: {p}'; return WORDS[p[2]][p[3]]
 def beast(x, g, kind):  # a man is the whole animal, a woman has its ears and tail, or horns (point 2080)
     if x == 'dragonkin' and g == 'man' and kind.startswith(CROC): return f'a fully scaled anthro crocodile, a crocodile man, {kind.partition(", ")[2] or "a heavy ridged tail"}, with a true crocodile head: a long, broad, heavy snout, scaly lips that cover his teeth when his mouth is closed, bony ridges over his brows and down his neck, no horns, no ears, no hair'
     if g == 'man': return f'a scaled anthro dragonman, {kind}, with a snout, clearly visible overlapping scales of that same colour covering his face, neck, chest, belly and arms, a scaled chest' if x == 'dragonkin' else f'a furry anthro {animal(x, kind)}man, {kind}, with a snout, fur all over his face and body, a furry chest'
