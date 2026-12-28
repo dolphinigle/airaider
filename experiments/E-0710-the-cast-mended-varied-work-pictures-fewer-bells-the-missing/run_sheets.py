@@ -12,9 +12,10 @@ def log(*a):
     with LG: open(ME+'/raw/run.log','a').write(time.strftime('%d %H:%M ')+' '.join(map(str,a))+'\n')
 def splash(i): return next((p for p in (f'{ME}/raw/pics/{nm(i)}.png',f'{W7}/raw/pics/{nm(i)}.png',f'{V6}/{i}.png',f'{V6}/{i}.webp') if os.path.exists(p)),None)
 AN=json.load(open(ME+'/animals.json'))   # who turns into a real animal at work, and into what
+HG={k:re.sub(r'^(small )?hanging ',r'\1',v) for k,v in json.load(open(ME+'/hang.json')).items()}   # what hangs from nothing the line names
 def text(i):
     t=T.text(ART[i]); m='In both work pictures the thing they work on'; assert t.count(m)==1
-    if re.search(r'\b(hang\w*|dangl\w*|suspended|swinging)\b',ART[i]['a']+ART[i]['b']): t=t.replace(m,'What hangs in the work pictures hangs from a small wooden stand, seen whole. '+m)   # else its rope ends in the air (the pike mercenary's ring)
+    if i in HG: t=t.replace(m,f'The {HG[i]} hangs from a small wooden stand, seen whole. '+m)   # hang.py: else its rope ends in the air
     if i in AN: t=t.replace(m,AN[i]+' '+m)
     return t
 def sheet(i):

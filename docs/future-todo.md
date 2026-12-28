@@ -571,6 +571,8 @@ This builds on D-0247 (every shipped AI call goes through our server; players sp
 
 ## FT-065 — Low as an option for v6 unit art
 
+**DROPPED (2026-12-28, D-1103 point 3479):** v6 offers 2.5 Medium and 2.6 High only. What stands below is history.
+
 **Default settled by D-1103 points 1793–1794.** Follow [the core art guide](design/art.md#7-how-art-is-made-and-checked) for on-demand generation. Players can pick Low to save tokens. GPT Image 2.5 Sunburst Medium is the default across the six choices. When checking Low, verify native transparency on the source and exported portraits separately (E-0575).
 
 **Earlier requests.** The designer, verbatim (pt 881), "(btw pls add todo for final game to try gpt 2.5 LOW for splash/sprite generation to lower token usage)" and (pt 1094) "for v6 pls add a reminder to lower the image quality to low from medium for the ai server to save player tokens".
@@ -1379,11 +1381,11 @@ The designer, verbatim: "for this particular epithet the naming shouldnt stem fr
 
 ## FT-161 — Decide which AI options v6 offers
 
-**Status:** to do, for v6's design · **Reported:** 2026-12-28
+**Status:** decided (D-1103 point 3479): Luna for all writing, pictures by GPT Image 2.5 Medium or 2.6 High only, no key of the player's own; [ai-credit.md](design/ai-credit.md) · **Reported:** 2026-12-28
 
 The designer, verbatim: "add todo: decide what ai options to provide for v6".
 
-- **Already asked for:** FT-086, a switch in the settings for each use of the AI.
+- **Already asked for:** FT-086, a switch in the settings for each use of the AI. The switches stand on the AI credit box (accepted, D-1103 point 3476); its kinds are *Claude's* stand-ins: they follow the calls v6 makes.
 - **What bears on it:** our own AI server and credits (FT-064, D-0247, D-0248 as amended by D-1217), and the pictures' quality in the game (point 1094, in the notes above).
 
 ## FT-163: v6: the epithet events
