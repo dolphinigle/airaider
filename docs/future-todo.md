@@ -1056,8 +1056,8 @@ One drawing for each race, gender and skill or fighting style, the same for merc
 
 The designer (2026-12-25), on whether every level-up should have its own picture: "yes they should. pls todo the tier 5/6, since their concepts arent done yet."
 
-- **Levels 5 and 6:** no stories and no pictures: 106 of each (53 buildings, two levels). Start once the levels' concepts and upgrades are designed. The way: E-0553 `buildings_steps2.py` and `buildings_steps2_pick.py` for the stories, `steps2_art.py` and `art_lean.py` for the picture table.
-- **Levels 3 and 4:** every story is written; each building has one picture for the two (35 at level 3, 18 at level 4), so 53 more are to draw, and 21 of the drawn ones show an old room. Both wait for the rooms' looks. About $0.0433 a picture: $2.30 and $0.90; give the cost and ask first.
+- **Levels 5 and 6:** no stories and no pictures: 106 of each (53 buildings, two levels). Each level's one-line room concept is written (E-0648 `tiers.txt`), its upgrades are not (FT-072); start once they are designed. The way: E-0553 `buildings_steps2.py` and `buildings_steps2_pick.py` for the stories, `steps2_art.py` and `art_lean.py` for the picture table.
+- **Levels 3 and 4:** every story is written; each building has one picture for the two (35 at level 3, 18 at level 4), so 53 more are to draw, and 21 of the drawn ones show an old room. To draw: 18 at level 3 and 35 at level 4, and the 21 again. **No longer blocked:** the rooms of tiers 1 to 4 are accepted (point 3222; assets `v6/fort/rooms`). On the Codex subscription, no money; the picture table is shown to the designer first (tables.md). Not checked: whether the drawn level-ups of level 2, and the other 32 of levels 3 and 4, still look like the accepted rooms.
 
 ## FT-129 — v6: icons drawn on paper, and a font that fits them
 
