@@ -26,5 +26,7 @@ Pilot, four styles, 33 s in all, no cost: Frost 151 names, Bow 132, Two-handed h
 
 ## Next
 
+**On hold (point 3595):** v5 already has names for all 29 styles (E-0479); the steps below only if the designer wants new ones.
+
 1. Add the other 25 styles to `STYLE` in `names.py`, one plain line each (`foes.json` and `FIGHT_STYLES` in v5 `content.ts` name them; Unorthodox needs saying what it is for its class: odd weapons, songs, cards), then `python3 names.py all` (two at a time, about 15 s a style). It checks one or two words, no name twice in a style, at least 12 a kind; names with "of" or a small word between ("Cone of Cold") are listed as faults and are fine to keep or drop.
 2. Read all of them once, show the designer a sample, then wire: `names/moves.ts` reads the new file in place of `move-actions.json` and deals a front word only for the seven bonuses in `front-words.json`, never when the kind already does it. The old personality words go.

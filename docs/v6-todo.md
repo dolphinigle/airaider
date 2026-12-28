@@ -38,7 +38,7 @@ Every screen of the game is accepted. Left:
 |---|---|---|---|
 | B12 | **Epithet events,** written again | 237 | in work ([E-0553](../experiments/E-0553-the-event-list-from-scratch-4-000-events-dealt-by-place-tone/README.md), FT-163) |
 | B13 | **Epithet names for a game without AI** | 68 deeds, for 379 people each | to do (FT-159, E-0714) |
-| B14 | **Attack names for a game without AI:** one plain name for the fighting style and what the attack does | about 4,700, in 29 styles | in work: four styles written and ok, 25 to go (E-0727, FT-107) |
+| B14 | **Attack names for a game without AI:** one plain name for the fighting style and what the attack does | v5 has them, about 100 for each style and kind of attack | a small change to the code, waiting for the designer (point 3595, FT-107) |
 | B16 | **Quest texts for a war, a trade war, a cold war and an alliance** | to count | to do (FT-102) |
 | B17 | **What a merc says at each curio** | every curio, by personality | parked: one line a personality serves for now (point 2881, E-0689) |
 
