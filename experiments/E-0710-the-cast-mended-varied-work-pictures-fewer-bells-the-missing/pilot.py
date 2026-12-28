@@ -2,7 +2,7 @@
 import glob, importlib.util, json, os, random, sys, shutil
 ME = os.path.dirname(os.path.abspath(__file__)); EX = os.path.dirname(ME); LIB = '/mnt/work/airaider/1/experiments'; W7 = glob.glob(EX + '/E-0707-*')[0]; J = lambda f: json.load(open(f)); C = sys.argv[1]
 def load(n, f): s = importlib.util.spec_from_file_location(n, f); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
-ROWS = {i: {**x, 'id': i} for f in glob.glob(ME + '/rows/*.json') for i, x in J(f).items()}
+ROWS = {i: {**x, 'id': i} for f in glob.glob(ME + '/rows/*.json') + glob.glob(ME + '/mercs/rows/*.json') for i, x in J(f).items()}
 import re
 for i, x in ROWS.items():   # splash.py finds his animal in "adult <animal> face"
     if i.startswith('wolfkin-man/') and not re.search(r"adult ([\w ]*?)(?:'s)? (?:face|head)", x['face']): a = re.search(r'\b((?:[a-z]+ )?(?:wolf|husky|fox|dog|hound|jackal|coyote))\b', x['face']).group(1); x['face'] = f"adult {a.replace('broad ', '')} head, " + x['face']
@@ -19,6 +19,21 @@ if C == 'splash':
     def mod(t):
         old = sys.argv; k = 'thrall' if any(i.startswith(t + '/thrall-') for i in SPL) else 'merc'; sys.argv = ['write.py', t, k]; m = load('w_' + t.replace('-', '_') + k, glob.glob(LIB + '/E-0620-*/write.py')[0]); sys.argv = old; return m
     S.mod = mod; S.prompts(); gate([i.replace('/', '~') for i in SPL])
+if C == 'all':   # every splash of redraw.json (and of mercs/): prompts/<table>~<id>.txt and the full art concept table
+    import contextlib, io, traceback
+    S = load('sp7', W7 + '/splash.py'); S.H = ME; os.makedirs(ME + '/raw/lines', exist_ok=True); ids = [i for i in (J(sys.argv[2]) if len(sys.argv) > 2 else J(ME + '/redraw.json')['sheet_waits_for_splash'])]; MODS = {}; bad = []
+    def mod(t):
+        k = (t, S.K)
+        if k not in MODS: old = sys.argv; sys.argv = ['write.py', t, S.K]; MODS[k] = load('w_' + t.replace('-', '_') + S.K, glob.glob(LIB + '/E-0620-*/write.py')[0]); sys.argv = old
+        return MODS[k]
+    S.mod = mod
+    for i in ids:
+        S.K = 'thrall' if '/thrall-' in i else 'merc'; S.ROW = {i: ROWS[i]}; S.PICK = [i]; S.OUT = ME + '/raw/lines/one.json'; json.dump([line(i)], open(S.OUT, 'w'), ensure_ascii=False)
+        try:
+            with contextlib.redirect_stdout(io.StringIO()): S.prompts()
+            if 'antlers' in ROWS[i]['face']: f = f"{ME}/prompts/{i.replace('/', '~')}.txt"; p = open(f).read().replace('two matching horns', 'two matching antlers'); open(f, 'w').write(p)
+        except BaseException as e: bad.append((i, repr(e)[:230]))
+    print(len(ids) - len(bad), 'prompts'); [print('BAD', *b) for b in bad]
 if C == 'sheet':
     sys.path.insert(0, ME); A_ = sys.argv; sys.argv = ['x']; from work_all import T, trade, R, A, drawn, P; import work_read as WR, table as TB; sys.argv = A_; os.chdir(ME)
     ART = {f"{os.path.basename(f)[:-5]}/{x['id']}": {'id': f"{os.path.basename(f)[:-5]}/{x['id']}", **x['art']} for f in glob.glob(EX + '/E-0646-*/table/*.json') for x in J(f)}; V6 = '/mnt/work/airaider-splash-v6/pics'; WL = WR.lines(); r = random.Random(3269)

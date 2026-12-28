@@ -2,7 +2,7 @@
   python3 -B apply.py dry | go      later layers win: work pictures, poses, the bell lines, the new people's own lines"""
 from rows import *
 import work_read as WR
-EX = os.path.dirname(ME); g1 = lambda p: glob.glob(f'{EX}/{p}')[0]; go = ARG[:1] == ['go']
+EX = os.path.dirname(ROOT); g1 = lambda p: glob.glob(f'{EX}/{p}')[0]; go = ARG[:1] == ['go']
 def dump(o, f, raw): open(f, 'w').write(json.dumps(o, indent=1 if raw.startswith(('[\n ', '{\n ')) else 0 if '\n' in raw[:3] else None, ensure_ascii=False) + ('\n' if raw.endswith('\n') else ''))
 def put_rows(N, files, keep=()):
     n = 0; seen = set()

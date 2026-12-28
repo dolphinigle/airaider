@@ -4,7 +4,8 @@
 import sys, os, glob; ARG = sys.argv[1:]; ME = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, ME); os.environ['RUN'] = '1'
 from census import *
 import random, importlib.util, concurrent.futures as cf
-ME = os.path.dirname(os.path.abspath(__file__)); V = glob.glob(ME + '/../E-0646-*')[0]
+ROOT = ME = os.path.dirname(os.path.abspath(__file__)); V = glob.glob(ME + '/../E-0646-*')[0]
+if os.environ.get('ROUND'): ME = ROOT + '/' + os.environ['ROUND']; os.makedirs(ME, exist_ok=True)
 def load(n, f): s = importlib.util.spec_from_file_location(n, f); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
 os.environ['OLD'] = '/mnt/work/airaider/1'; sys.path.insert(0, glob.glob('/mnt/work/airaider/1/experiments/E-0646-*')[0])
 for m in ('table', 'work'): sys.modules.pop(m, None)
@@ -12,7 +13,7 @@ w2 = load('work2', V + '/work2.py'); T, K, P = w2.T, w2.K, w2.P; BUILD, MISC = w
 drawn = lambda k: os.path.exists(f"/mnt/work/airaider-splash/pages/pose10/out/{k[1].replace('/', '--')}.png") if k[0] == 'O' else os.path.exists(f"{W}/raw/pics/sheet-{k[1].replace('/', '~')}.png")
 trade = lambda k: T.trade(R[k]); SPL = J(V + '/pool/work2.json') if os.path.exists(V + '/pool/work2.json') else {}
 now = lambda k: (A[k].get('a') or '') + ' / ' + (A[k].get('b') or '')
-KEEP = set(J(ME + '/keep-pillory.json')) if os.path.exists(ME + '/keep-pillory.json') else set()
+KEEP = set(J(ROOT + '/keep-pillory.json')) if os.path.exists(ROOT + '/keep-pillory.json') else set()
 def todo():
     G = collections.defaultdict(list)
     for k in sorted(A):

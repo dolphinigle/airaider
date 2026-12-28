@@ -30,7 +30,8 @@ def runner(kind_, ids, extra, name):
             x['pose'] = x['pose'][0].upper() + x['pose'][1:]
         return {x['id']: x for x in r}
     return P.tries(go, name)
-def told(ids, L): return '\n\nPictures that their races have already; make other ones, in other places:\n' + '\n'.join(f'{t}: ' + ' / '.join(plans(t, set(BIG))) for t in sorted({i.split('/')[0] for i in ids})) + ('\n\nWritten for the others who change; stay well away from them:\n' + '\n'.join(f"- {x['plan']} ({x['shape']}). {x['place']}" for i, x in L.items() if i not in ids) if L else '')
+FIRST_SP = {i: x for f in sorted(glob.glob(ROOT + '/splash/*.json')) for i, x in J(f).items()} if ME != ROOT else {}
+def told(ids, L): L = {**FIRST_SP, **L}; return '\n\nPictures that their races have already; make other ones, in other places:\n' + '\n'.join(f'{t}: ' + ' / '.join(plans(t, set(BIG))) for t in sorted({i.split('/')[0] for i in ids})) + ('\n\nWritten for the others who change; stay well away from them:\n' + '\n'.join(f"- {x['plan']} ({x['shape']}). {x['place']}" for i, x in L.items() if i not in ids) if L else '')
 def chunks(L, s): n = max(1, round(len(L) / s)); return [L[k::n] for k in range(n)]
 def par(fn, Z, n=4):
     def safe(z):

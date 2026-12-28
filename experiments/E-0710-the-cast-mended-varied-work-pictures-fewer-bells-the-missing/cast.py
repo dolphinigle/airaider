@@ -1,6 +1,6 @@
 """Who becomes a missing RPG job, and who leaves the six odd trades (the designer, 2026-12-28). One casting over the whole cast, side by side. -> cast.json"""
 from work_all import *
-F = {q['job']: q for q in J(ME + '/found.json')}; O = J(ME + '/occ.json')
+F = {q['job']: q for q in J(ROOT + '/found.json')}; O = J(ROOT + '/occ.json')
 WANT = [l.split('|') for l in """ninja|2|smoke bombs, throwing stars, chain sickle, short straight sword. One of the two is the classic SLEEVELESS ninja of the old action games: a lean muscular man with bare arms, a tight dark sleeveless suit, a mask and hood or headband, long bracers|a cold, quiet or driven one
 monster hunter|3|trophy cloak, silver sword, big crossbow, potions on the belt|a weary professional, a grim or dry one
 witch|3|a pointed hat, cauldron, black cat, crooked broom|a teasing, vain, cranky or sultry woman
