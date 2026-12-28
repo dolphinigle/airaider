@@ -50,15 +50,15 @@
   "twist": "A good-natured Nordic goatherd who helps at every farm and is liked by every goat.",
   "personality": "friendly, helpful, easy-going, dependable",
   "expression": "a wide, open smile with crinkled eyes",
-  "face": "a Nordic face with fair, heavily freckled skin, round firm cheeks, a short broad nose and laugh lines; bright blue eyes under pale ginger brows; short ginger-blond curls; a full, curly ginger-blond beard, neatly rounded",
-  "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, thick arms and sturdy thighs; fair freckled skin with curly ginger-blond hair over the chest, belly and forearms",
+  "face": "a Nordic face with fair, heavily freckled skin, lean firm cheeks, a short broad nose and laugh lines; bright blue eyes under pale ginger brows; short ginger-blond curls; a full, curly ginger-blond beard, neatly rounded",
+  "body": "lean",
+  "bodyText": "a rangy, wiry hill-climber's build: long, tireless legs with hard calves, slim hips, a taut stomach and lean arms roped with muscle from milking; fair freckled skin with curly ginger-blond hair over the chest, stomach and forearms",
   "mark": "",
   "heightCm": 179,
-  "bulge": "large",
+  "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "shirt straining over the belly",
-  "clothes": "a tight rust and buttermilk checked wool shirt straining over his chest and round belly, sleeves rolled above the elbows and the hem tucked in; sturdy buttermilk cloth braces; snug meadow green wool trousers; thick buttermilk knitted socks folded over short rust-brown leather boots",
+  "clothingSubtype": "shirt snug over the stomach",
+  "clothes": "a tight rust and buttermilk checked wool shirt lying close over his lean chest and flat stomach, sleeves rolled above the elbows and the hem tucked in; sturdy buttermilk cloth braces; snug meadow green wool trousers; thick buttermilk knitted socks folded over short rust-brown leather boots",
   "palette": [
    [
     "checked rust",
@@ -80,7 +80,7 @@
   "skin": "fair, freckled",
   "dress": "northern",
   "bodyHair": "standard",
-  "lowerGarment": "snug meadow green wool trousers"
+  "lowerGarment": ""
  },
  {
   "kind": "merc",

@@ -78,7 +78,7 @@ def place(k,f,cap):
     al,_,ar,_=A.crop((0,round(t+.2*h),im.width,round(t+.5*h))).getbbox(); z=TALL*804/h   # slot pixels to one of the picture's
     right=-((im.width-ar)*z+OUT*(ar-al)*z)/1156*100; top=TOP*100-t*z/804*100
     cmp+=f'<figure><button class="st pl" style="background-image:url(home-{k}.webp)" aria-label="Enlarge"><img style="height:{im.height*z/804*100:.1f}%;top:{top:.1f}%;right:{right:.1f}%" src="{web(f"{RAW}/pics/{f}.png",f+".webp",1536,90)}" alt="{cap}"></button><figcaption><b>{cap}</b></figcaption></figure>'
-for k,f,n in (('kingdom','envoy-kingdom-f5','The knight'),('tribes','envoy-tribes-f8','The Wolfkin')): place(k,f,n+' on the Embassy screen'); stage(k,f,n+', full body')
+for k,f,n in (('kingdom','envoy-kingdom-g2','The knight'),('tribes','envoy-tribes-f8','The Wolfkin')): place(k,f,n+' on the Embassy screen'); stage(k,f,n+', full body')
 html=f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Faction envoys</title>
 <meta name="claude:search" content="The nine factions' envoys for a fantasy RPG: four men and four women each. Describes each envoy's look, faction by faction, and shows which body types every faction gets, one coloured band a faction with its mark, and bars comparing the wanted mix with the proposed one.">
 <meta name="viewport" content="width=device-width,initial-scale=1">

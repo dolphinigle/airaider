@@ -54,7 +54,7 @@
   "personality": "defiant, rowdy, fearless, stubborn",
   "expression": "an angry glare with bared fangs",
   "face": "a tough, handsome adult woman's face with bronze skin, a strong square jaw, a broad straight nose, thick dark brows and sharp fangs; fierce yellow eyes; a dark green mohawk crest running back into a long tail, the sides shaved close; black-green wolf ears laid back",
-  "body": "athletic",
+  "body": "toned",
   "bodyText": "hard, sporty muscle, firm broad shoulders, defined abs and strong thighs; bronze skin; a scruffy black-green wolf tail",
   "mark": "",
   "heightCm": 175,
@@ -218,5 +218,49 @@
   "restraint": "none",
   "jobPiece": "a string of fresh fish",
   "keepsake": "a single pink pearl on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-6",
+  "name": "Wolfkin forest-outlaw thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A swaggering wolfkin outlaw queen who ruled the deep forest for twenty years and still poaches supper for her friends.",
+  "personality": "swaggering, cunning, rebellious, generous, loyal",
+  "expression": "a cocky, fanged grin with narrowed eyes",
+  "face": "a rugged, beautiful mature woman's face with sun-browned skin, hard-lived lines down the cheeks and creases at the corners of the eyes; a long straight nose, strong cheekbones, a firm chin and a wide mouth with sharp fangs; a wild, thick russet mane tumbling past the shoulders, threaded with a few grey strands; russet wolf ears grizzled with grey; sharp amber eyes",
+  "body": "mature",
+  "bodyText": "a mature woman's rangy, athletic figure, wiry strong arms, a full bust, a lean waist, broad hips and long hard legs, sun-browned skin on the chest and hands; a bushy russet wolf tail grizzled with grey",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged moss-green wool coat to the knee, its hood down and its hem torn to strips, hanging open over a sleeveless bone-coloured buckskin top laced down the front with a low neckline, dark russet trousers patched at both knees, thin snare cords looped through a wide hide belt, and soft muddy boots",
+  "palette": [
+   [
+    "moss green",
+    "#5b6a3c"
+   ],
+   [
+    "russet",
+    "#8f4a2b"
+   ],
+   [
+    "bone white",
+    "#ddd2bb"
+   ]
+  ],
+  "kit": "a brace of wild ducks tied with cord",
+  "variant": "poached ducks",
+  "work": "Survival: hunts wild game and brings it to the kitchen",
+  "disposition": "Schemer",
+  "before": "An outlaw queen who ruled the deep forest",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle closes round each wrist, the two no longer joined, with a short length of broken chain swinging from the left one.",
+  "jobPiece": "a brace of wild ducks",
+  "keepsake": "a necklace of small white fox teeth"
  }
 ]

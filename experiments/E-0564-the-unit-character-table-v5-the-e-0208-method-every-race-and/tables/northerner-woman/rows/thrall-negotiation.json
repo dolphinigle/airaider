@@ -233,5 +233,52 @@
   "restraint": "A pair of soft rawhide cuffs tied with cord, one on each wrist over the sleeves, with no chain between them.",
   "jobPiece": "magnifying lens and small coin box",
   "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-6",
+  "name": "Slavic amber-heiress thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty Slavic amber heiress who once lent money to kings and now bargains brilliantly for better curtains.",
+  "personality": "haughty, shrewd, composed, generous in victory",
+  "expression": "a cool, superior half-smile, chin raised",
+  "face": "a Slavic face, a beautiful woman in her fifties with powdered fair skin, fine smile lines round the mouth and soft creases at the eyes; broad high cheekbones, a straight narrow nose, arched pale brows and rose-tinted lips; platinum hair with pure white temples, braided and coiled into a high crown; pale ice-blue eyes under heavy lids",
+  "body": "mature",
+  "bodyText": "a mature woman's stately figure, a full bust, a firm waist and full hips, a very straight back, fair powdered skin on the throat and shoulders",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted brocade court gown with fur cuffs",
+  "clothes": "a worn ice-blue brocade court gown, fitted closely through the bust and waist with a wide square neckline, the woven pattern rubbed smooth at the elbows, long narrow sleeves ending in mended white fur cuffs, a floor-length skirt with a neatly darned hem, and faded white brocade slippers",
+  "palette": [
+   [
+    "ice blue",
+    "#a9c6d6"
+   ],
+   [
+    "amber",
+    "#c9822b"
+   ],
+   [
+    "fur white",
+    "#ece8df"
+   ]
+  ],
+  "kit": "a folded sample of heavy amber-coloured curtain brocade",
+  "variant": "curtain brocade sample",
+  "work": "Negotiation: trader who bargains with cloth merchants for the household's curtains and furnishings",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Enduring",
+  "before": "An amber heiress who lent money to kings",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A plain, narrow bracelet of rough dark iron is closed round her left wrist over the fur cuff, with no ring and no chain.",
+  "jobPiece": "folded curtain brocade sample",
+  "keepsake": "a great necklace of polished honey-coloured amber stones"
  }
 ]

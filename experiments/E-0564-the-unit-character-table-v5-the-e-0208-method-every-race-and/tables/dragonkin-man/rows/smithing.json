@@ -123,14 +123,14 @@
   "personality": "grumpy, blunt, sceptical, honest",
   "expression": "a sour scowl with one raised brow",
   "face": "a gruff adult dragonkin face with dull bronze-green scales, a short, broad, rugged snout, a heavy tan jaw, thick bronze horns, faceted, lying close along the skull, smooth sides to his head, no ears, thick knobbed brow ridges, scowling orange eyes; no head hair: a low knobbly bronze-green ridge over his crown",
-  "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, a thick scaled chest, heavy shoulders and stout arms; dull bronze-green scales, a smooth tan chest and belly, a bronze-green tail with thorny spikes",
+  "body": "lean",
+  "bodyText": "a lean, rawboned craftsman's build, narrow hips and a tight, flat waist, a spare, hard scaled chest, ropy shoulders and long, sinewy forearms strong from the file; dull bronze-green scales, a smooth tan chest and stomach, a bronze-green tail with thorny spikes",
   "mark": "",
   "heightCm": 177,
-  "bulge": "large",
+  "bulge": "none",
   "clothingFamily": "revealing",
   "clothingSubtype": "belly window",
-  "clothes": "a short-sleeved brown leather work shirt, high at the neck, with a wide oval window criss-crossed by lock-brass lacing that bares his round tan belly, its hem ending at the waist, snug violet-blue wool trousers, a brown belt with a square lock-brass buckle and nothing hanging from it, brown leather wrist cuffs, heavy brown boots",
+  "clothes": "a short-sleeved brown leather work shirt, high at the neck, with a wide oval window criss-crossed by lock-brass lacing that bares his flat tan stomach, its hem ending at the waist, snug violet-blue wool trousers, a brown belt with a square lock-brass buckle and nothing hanging from it, brown leather wrist cuffs, heavy brown boots",
   "palette": [
    [
     "leather brown",
@@ -148,7 +148,7 @@
   "kit": "a small iron strongbox with an open brass lock plate and a set of slim metal files",
   "variant": "strongbox, lock files",
   "work": "Smithing: builds strongboxes, locks and keys for the armoury and the pay chests",
-  "lowerGarment": "snug violet-blue wool trousers"
+  "lowerGarment": ""
  },
  {
   "kind": "merc",

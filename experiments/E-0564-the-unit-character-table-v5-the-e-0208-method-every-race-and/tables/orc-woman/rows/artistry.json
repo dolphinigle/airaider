@@ -155,7 +155,7 @@
   "expression": "flushed cheeks and a laughing, inviting look",
   "face": "a round, handsome adult orc face with warm green skin, deeply flushed full cheeks, dimples, a short broad nose, full raspberry lips and blunt, sturdy tusks; bright green eyes with laugh lines at the corners; big loose ginger curls spilling past the shoulders",
   "body": "thick",
-  "bodyText": "heavy-set and soft with a very full bust, a round belly, broad hips and thighs and plump strong arms, warm green skin with a flush across the chest",
+  "bodyText": "lush and bold, with a full bust, a cinched waist and flat stomach, broad hips made for bumping in a dance, thick, strong thighs and shapely arms, warm green skin with a flush across the chest",
   "mark": "",
   "heightCm": 170,
   "clothingFamily": "revealing",
@@ -175,8 +175,44 @@
     "#b92b5b"
    ]
   ],
-  "kit": "a set of bagpipes with a plump patched leather bag, dark wooden pipes and raspberry tassels",
+  "kit": "a set of bagpipes with a round patched leather bag, dark wooden pipes and raspberry tassels",
   "variant": "leather bagpipes",
   "work": "Artistry: plays loud dance tunes on the bagpipes for tavern nights"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-6",
+  "name": "Orc opera diva",
+  "archetypeFamily": "idol / diva",
+  "twist": "A magnificent orc opera diva, forever on a farewell tour, whose low notes make hardened soldiers weep.",
+  "personality": "grand, passionate, vain, generous",
+  "expression": "a sweeping, radiant stage smile, chin high, brows raised",
+  "face": "a magnificent orc face in her fifties with bright jade-green skin, expressive lines across the forehead and deep curves around her smile, full rounded cheeks, a proud broad nose, scarlet-painted lips and small neat tusks with gold rings; large dark eyes with gold-painted lids; pointed ears with long gold drops; a great pile of auburn curls with one proud silver streak sweeping back from the brow",
+  "body": "mature",
+  "bodyText": "a mature woman's grand, full figure, a deep chest and very full bust, a firmly drawn waist, broad hips, soft round shoulders and arms, jade-green skin",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder stage gown with a train",
+  "clothes": "a scarlet satin stage gown with a wide off-shoulder neckline and a boned bodice worked in gold thread, short draped sleeves on the upper arms, a full skirt opening over a dark green silk underskirt, a long sweeping train embroidered with gold and dark green laurel, a broad gold necklace and scarlet heeled slippers",
+  "palette": [
+   [
+    "scarlet",
+    "#d01f2e"
+   ],
+   [
+    "gold",
+    "#e3b341"
+   ],
+   [
+    "dark green",
+    "#1c4a30"
+   ]
+  ],
+  "kit": "a large fan of scarlet and dark green feathers on gold ribs",
+  "variant": "opera singing, feathered fan",
+  "work": "Artistry: sings grand arias on the stage for the evening crowd"
  }
 ]

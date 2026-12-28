@@ -120,15 +120,15 @@
   "twist": "A lazy, good-humoured elf who catches eels with baited baskets and dozes on the riverbank.",
   "personality": "lazy, good-humoured, easygoing, friendly",
   "expression": "a sleepy, lopsided grin, eyes half closed",
-  "face": "a tanned adult elf face with pointed ears, full cheeks, a broad straight nose and a wide stubbled jaw; blond-brown hair, loose and messy to the shoulder; sleepy green eyes with heavy lids",
-  "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, heavy chest, thick arms and thighs, tanned skin",
+  "face": "a tanned adult elf face with pointed ears, lean cheeks, a broad straight nose and a wide stubbled jaw; blond-brown hair, loose and messy to the shoulder; sleepy green eyes with heavy lids",
+  "body": "lean",
+  "bodyText": "long, loose-limbed and wiry, a swimmer's tight shoulders, a slim chest and rippling flat stomach, rangy arms and hard, narrow thighs shaped by wading rivers, tanned skin",
   "mark": "",
   "heightCm": 187,
-  "bulge": "large",
+  "bulge": "none",
   "clothingFamily": "skimpy",
   "clothingSubtype": "loincloth",
-  "clothes": "a wide, shallow straw-coloured reed hat, a short reed-green neckerchief, bare chest and round bare belly, a low wrapped sea-green cotton loincloth snug around the hips, a plain rope belt with nothing hanging from it, a straw-coloured rope anklet and bare feet",
+  "clothes": "a wide, shallow straw-coloured reed hat, a short reed-green neckerchief, bare chest and flat bare stomach, a low wrapped sea-green cotton loincloth snug around the hips, a plain rope belt with nothing hanging from it, a straw-coloured rope anklet and bare feet",
   "palette": [
    [
     "reed green",
@@ -146,7 +146,7 @@
   "kit": "two long woven eel baskets and a coil of fishing line",
   "variant": "eel baskets",
   "work": "Survival: traps eels and river fish for the kitchen",
-  "lowerGarment": "a low wrapped sea-green cotton loincloth snug around the hips"
+  "lowerGarment": ""
  },
  {
   "kind": "merc",

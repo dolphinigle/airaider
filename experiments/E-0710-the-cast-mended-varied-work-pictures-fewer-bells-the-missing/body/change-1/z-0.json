@@ -1,0 +1,194 @@
+{
+"catkin-man/dual-wield-4": {
+"id": "catkin-man/dual-wield-4",
+"row": {
+"bodyText": "slender, light-footed furry build, slim shoulders flowing into a neat narrow waist, long nimble legs and smooth arms softly toned by years of kneading; golden-brown fur with dark tabby bars, an off-white chest and belly, a thick ringed tail",
+"face": "a tabby's face with golden-brown fur and darker brown stripes on the brow and cheeks, an off-white muzzle and chin, a pink nose, smooth cheeks, a strong blunt jaw and large nervous hazel eyes; short sleek striped fur over his crown, no head hair, and broad upright ears",
+"clothes": "a snug flour-blue linen shirt fitted over the slim arms and narrow waist, sleeves rolled above the elbows, a stitched crust-brown leather vest laced across the front, an off-white neckerchief, thick dark-brown wool trousers held by a wide leather belt, sturdy brown work boots",
+"clothingSubtype": "shirt fitted close over the arms and waist"
+},
+"splash": {},
+"sprites": {
+"who": "Golden-brown tabby catkin man, slender and light-footed with a narrow waist and long legs, thick ringed tail, flour-blue shirt, laced leather vest, two short swords.",
+"torn": "the shirt and vest are burst open over the flat stomach, the trousers are ripped at both thighs",
+"attack": "He swings both swords flat out to the right, tail swinging behind, eyes squeezed shut."
+},
+"note": ""
+},
+"catkin-man/magic-unorthodox-1": {
+"id": "catkin-man/magic-unorthodox-1",
+"row": {
+"bodyText": "tall, slender furry build with an easy, gentle grace, softly sloping shoulders, a slim waist, long, smoothly toned legs and fine, expressive storyteller's hands, warm brown-gold fur with a cream furry chest and belly, a tufted lion tail",
+"clothes": "a mulberry quilted smoking jacket with a honey-yellow satin collar, fastened by two corded buttons at the chest only and cut away below them in a wide curve that frames his bare, flat furry stomach and runs to short rounded tails behind, honey-yellow cord loops on the cuffs, high-backed storybook-green plaid wool trousers sitting just below his navel, mulberry felt slippers",
+"clothingSubtype": "midriff window, cutaway smoking jacket",
+"face": "a youthful adult lion face with warm brown-gold fur, a cream muzzle and chin, a dark-brown nose, rounded ears, thick brows and fond amber eyes; a full chestnut mane combed back from the brow, with one small plait beside the cheek"
+},
+"splash": {
+"out": "a mulberry quilted smoking jacket with a honey-yellow satin collar, buttoned at the chest and cut away to frame his bare flat stomach, high-backed green plaid trousers, mulberry felt slippers",
+"look": "warm brown-gold lion fur, cream muzzle and chin, cream chest and stomach, full combed-back chestnut mane with one small plait, fond amber eyes"
+},
+"sprites": {
+"who": "Lion catkin man, tall and slender with a slim waist and long legs, brown-gold fur, combed-back chestnut mane, mulberry smoking jacket, large pop-up book",
+"leisure": "He lies back and blows a little paper boat across his flat stomach, amused.",
+"surprised": "He curls himself round the book to shield it, gasping, his clothes tearing open.",
+"torn": "jacket split at the shoulders and back, trousers ripped open along both thighs",
+"celebrate": "He holds the open book overhead, laughing heartily as paper fireworks spring from its pages.",
+"carry": "Closed pop-up book under the right arm, left hand on his hip"
+},
+"note": "The stomach fur in the big picture is now cream, to match the body text."
+},
+"catkin-man/thrall-alchemy-1": {
+"id": "catkin-man/thrall-alchemy-1",
+"row": {
+"bodyText": "light, slender furry build, a willowy waist and flat midriff, softly toned chest and shoulders, slim forearms and nimble, delicate hands, long shapely legs, brown-orange fur with curling black stripes, a white chest and belly, a thick ringed tail",
+"face": "a handsome adult orange tiger's face, brown-orange fur with curling black stripes, an ink-stained white muzzle and chin, a dark line sweeping back from each eye, keen yellow-green eyes, a brick-pink nose, sleek striped cheeks, upright rounded ears, short sleek fur over his crown, no head hair",
+"clothes": "a wide, shin-length work gown of blotched undyed linen, splashed all over with violet and green ink, round-necked and roomy round his willowy waist, its frayed sleeves folded up and clipped with small wooden pegs so his slim forearms show"
+},
+"splash": {
+"out": "a wide, worn work gown of blotched undyed linen, round-necked, falling to the shins, splashed with violet and green ink, frayed sleeves folded up and pegged above slim forearms"
+},
+"sprites": {
+"who": "Catkin man, a slender striped brown-orange cat with a willowy waist, a flat white stomach, a thick ringed tail and violet-stained hands.",
+"celebrate": "He slaps both violet hands onto his slim stomach, covered in handprints, laughing.",
+"carry": "Ink bottle cradled against his stomach, both hands"
+},
+"note": ""
+},
+"dragonkin-man/thrall-fae-1": {
+"id": "dragonkin-man/thrall-fae-1",
+"row": {
+"bodyText": "a cosy, rounded reader's build with a big, soft, dumpling-round belly, plump cheeks, sloping shoulders, tender chubby arms and thick soft thighs, dusty-rose scales, a smooth cream chest and belly, a thick smooth tail with a plum fur tuft"
+},
+"splash": {
+"look": "satin dusty-rose scales, cream jaw and throat, lavender eyes, shaggy plum hair over one eye, modest smooth rose-grey dragon horns, plump dusty-rose tail with a plum fur tuft"
+},
+"sprites": {
+"who": "Dragonkin man, chubby and cosy with a big soft belly, plump cheeks and soft arms, dusty-rose scales, cream throat, shaggy plum hair over one eye, small smooth horns, plump plum-tufted tail, billowing cream shirt, teal breeches."
+},
+"note": "The tail in the pictures now ends in the plum fur tuft of the body text."
+},
+"dragonkin-man/thrall-ranged-unorthodox-1": {
+"id": "dragonkin-man/thrall-ranged-unorthodox-1",
+"row": {
+"bodyText": "a slim, light-footed build with long shapely legs, a neat narrow waist, smooth slender arms and nimble hands, fern-green scales, soft pink chest and belly, a long green tail with a low leaf-shaped crest",
+"clothes": "a straight, knee-length lichen-yellow sackcloth smock with a plain front falling loose over his chest and flat stomach, a broad round linen-grey collar lying flat on the shoulders, big square patch pockets with green plant stains, wide elbow-length sleeves with frayed ends, baggy faded-rust trousers gathered at the ankle, worn straw sandals"
+},
+"splash": {
+"out": "a straight knee-length lichen-yellow sackcloth smock loose over chest and stomach, broad round linen-grey collar, green-stained patch pockets, a pressed flower in a glass locket, baggy faded-rust trousers, worn straw sandals",
+"look": "fern-green scales, soft pink lower jaw and throat, bright amber eyes, short smooth dragon horns angled back, long fern-green tail with a low leaf-shaped crest"
+},
+"sprites": {
+"who": "Dragonkin man, slim and light-footed with long legs and a narrow waist, fern-green scales, pink throat, long tail with a low leaf-shaped crest, loose yellow smock, wooden bellows blower",
+"angry": "He puffs himself up, squeezing the bellows hard against his stomach in a scholarly huff.",
+"torn": "the smock ripped open across the stomach, one sleeve gone, one trouser leg in tatters",
+"celebrate": "He wiggles his slim hips and shakes two seed pods overhead like maracas, beaming."
+},
+"note": "The tail in the pictures now has the low leaf-shaped crest of the body text."
+},
+"elf-man/smithing-5": {
+"id": "elf-man/smithing-5",
+"row": {
+"twist": "A slender, gentle elf pot mender who fixes village kettles and hums softly at the anvil.",
+"face": "warm brown skin, pointed ears half showing through his hair, a slim, softly oval face with a broad rounded nose and heavy soft brows, gentle honey eyes, long loose dark brown curls falling past his shoulders, a short full dark brown beard",
+"clothes": "sleeveless indigo linen work shirt, unlaced all the way down and hanging open at the sides, cut off at the waist, baring the chest and flat stomach, pale wheat lacing cords and a pale wheat kerchief around the neck, snug warm brown wool trousers sitting low on the hips, a pale wheat rope belt knotted at the side with nothing hanging from it, kettle-copper wrist cuffs, worn brown boots",
+"clothingSubtype": "open chest and flat stomach, sleeveless",
+"bodyText": "slim and supple, a smooth, lightly toned chest tapering to a narrow waist, graceful arms with deft, gentle hands, long shapely legs, warm brown skin"
+},
+"splash": {
+"pose": "He sits hugging the mended kettle against his flat stomach, tapping it with his hammer to hear it ring, smiling warmly, eyes on the viewer.",
+"out": "a sleeveless indigo linen work shirt hanging open over his bare chest and flat stomach, a pale wheat kerchief, snug brown wool trousers, a pale rope belt, copper wrist cuffs, worn brown boots"
+},
+"sprites": {
+"who": "Elf man, slender and graceful with a narrow waist and long legs, warm brown skin, long loose dark curls, a short full beard and a patched copper kettle.",
+"surprised": "He gapes at an arrow stuck fast in his copper kettle, knees buckling, shirt in ribbons."
+},
+"note": ""
+},
+"northerner-man/roguery-1": {
+"id": "northerner-man/roguery-1",
+"row": {
+"bodyText": "a tall, supple dancer's build with long legs, smooth graceful shoulders, a flat stomach and a narrow waist above slim hips that sway with every step; flushed fair skin under thick dark brown chest and belly hair"
+},
+"splash": {},
+"sprites": {
+"who": "Slavic man, tall slender dancer's build with a narrow waist and a flat hairy stomach, thick dark beard, swept-back dark hair, open saffron robe, ruby chest chain",
+"sad": "He hugs himself tightly, his robe pulled shut to the chin, pouting like a scolded cat.",
+"celebrate": "He shimmies with his slim hips thrust out, ruby chain bouncing, cup held high, laughing."
+},
+"note": ""
+},
+"orc-man/thrall-magic-2": {
+"id": "orc-man/thrall-magic-2",
+"row": {
+"bodyText": "a lean, coiled fighter's body, every muscle drawn tight as a whipcord, with a hard flat chest, a deeply cut stomach, veined arms and long, fast thighs, red-brown green skin shining with steam and sweat",
+"clothes": "fitted steam-bleached rust cotton trunks torn at the upper thigh, a broad flat vapour-grey cloth waistband with nothing hanging from it, dark brown hide wraps round the forearms, his chest bare under the rawhide harness, his hard-cut stomach and legs bare",
+"restraint": "A wide rawhide harness with rough iron rings crosses his bare chest and frames his hard, lean shoulders, with a riveted iron collar round his neck and a thick iron cuff on each wrist above the hide wraps."
+},
+"splash": {
+"out": "worn, fitted dull-rust cotton trunks torn at the upper thigh, a broad flat grey cloth waistband, dark brown hide wraps round the forearms, a wide rawhide harness with iron rings across his bare chest, his hard-cut stomach and legs bare"
+},
+"sprites": {
+"who": "Orc man, lean and whipcord-muscled with a hard-cut stomach, red-brown green skin, bristling maroon hair and sideburns, hooked tusks, rawhide harness across his bare chest, steaming copper kettle.",
+"celebrate": "He leans back and slaps his hard wet stomach like a drum, roaring with laughter."
+},
+"note": "The rawhide harness of the restraint line is now named in the clothes and the big picture too, so every line shows it over a bare chest."
+},
+"southerner-man/frost-1": {
+"id": "southerner-man/frost-1",
+"row": {
+"bodyText": "slim, loose-limbed grace, long lazy legs and smooth slender arms, a narrow waist, light olive chest and flat belly bare in the deep keyhole of his tunic"
+},
+"splash": {},
+"sprites": {
+"who": "Mediterranean man, slim and graceful with long legs, a narrow waist and a flat bare belly, tousled brown curls, sleepy eyes, short fur-lined half-cape, clay wine cup",
+"celebrate": "He slides along the ice on his belly, cup held high, laughing."
+},
+"note": ""
+},
+"southerner-man/melee-unorthodox-3": {
+"id": "southerner-man/melee-unorthodox-3",
+"row": {
+"bodyText": "slender, long-legged build, smooth light olive arms with a boatman's light muscle, gently sloping shoulders and a slim chest tapering to a narrow, supple waist",
+"face": "a Mediterranean face, light olive skin, tired hazel eyes under heavy lids, a long straight Roman nose, slim smooth cheeks, a droopy brown moustache, flat wavy brown hair falling to the jaw",
+"clothes": "close canal-navy wool jerkin with small leaf-shaped silver buttons, fitted snug across the chest and narrow waist, mist-green and cream striped sleeves, snug navy trousers, low straw-coloured leather boots",
+"clothingSubtype": "tight jerkin",
+"kit": "a narrow broken wooden ship's rudder blade with a rusted iron tiller fitting",
+"twist": "A weary Mediterranean gondolier who fights with a ship's rudder and sighs before each swing."
+},
+"splash": {
+"pose": "He swings the long narrow rudder sideways, swatting a river pirate off his boat, sighing with half-lidded eyes on the viewer",
+"out": "a close canal-navy wool jerkin with small silver leaf buttons, shut over chest and narrow waist, long mist-green and cream striped sleeves, snug navy trousers, low straw-coloured leather boots",
+"look": "Mediterranean man, light olive skin, tired heavy-lidded hazel eyes, long straight Roman nose, slim smooth cheeks, droopy brown moustache, flat wavy brown jaw-length hair"
+},
+"sprites": {
+"who": "Mediterranean man, slender and long-legged with a narrow waist, recognisable by his droopy brown moustache, navy jerkin with striped sleeves and broken ship's rudder.",
+"sad": "He holds a leaf-shaped silver button plucked from his jerkin, staring down at it wearily."
+},
+"note": "Rudder made narrow so a slender man can believably swing it."
+},
+"northerner-man/thrall-magic-unorthodox-2": {
+"id": "northerner-man/thrall-magic-unorthodox-2",
+"row": {
+"bodyText": "a slim, springy tumbler's build, always half in the air, with a trim, lightly toned chest, a flat stomach, a neat waist, nimble arms and long, bouncing legs, rosy freckled fair skin with light ginger hair on the chest",
+"face": "a cheerful, handsome adult Slavic face with rosy fair skin, freckles across the nose, wide cheekbones, a broad upturned nose and deep dimples; laughing blue-green eyes; bouncy light-ginger curls and a short, neat ginger beard",
+"clothes": "a short, waist-length mage's jacket pieced from poppy-red, sky-blue and sunflower cloth, embroidered with crooked stars, hanging open over his bare chest and flat stomach, its edges singed brown, small burn holes across the back and one sleeve scorched off at the elbow; snug dull-sunflower wool trousers with a plain flat waistband, mismatched ankle boots, one red and one blue"
+},
+"splash": {
+"out": "a short waist-length jacket pieced from faded poppy-red, sky-blue and sunflower cloth, embroidered with crooked stars, singed and full of burn holes, one sleeve scorched off at the elbow, open over his bare chest and flat stomach, dull-sunflower wool trousers, one red and one blue ankle boot"
+},
+"sprites": {
+"who": "Slavic man, slim and springy with a neat waist and long legs, bouncy singed ginger curls, short beard, patchwork jacket open over his flat bare stomach",
+"rest": "He snores sitting against a wooden cask, long legs stretched out, petals puffing from his wand."
+},
+"note": ""
+},
+"southerner-man/thrall-melee-natural-or-beast-1": {
+"id": "southerner-man/thrall-melee-natural-or-beast-1",
+"row": {
+"bodyText": "a slender, cat-like build: a dancer's light muscle, smooth sloping shoulders, a narrow waist, long silent legs"
+},
+"splash": {},
+"sprites": {},
+"note": "The splash and sprites came empty, so there is no \"who\" line to change; the new build stands in bodyText. Both still need to be written for him."
+}
+}

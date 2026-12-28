@@ -179,5 +179,41 @@
   "kit": "a broad roll book marked with rows of tally strokes, a grey goose quill and a small brass inkhorn",
   "variant": "census roll book",
   "work": "Lore: the archive's scribe, who keeps the company's rolls and copies its records"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-6",
+  "name": "Dragonkin comet astronomer",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A rumpled dragonkin astronomer who has spent her life charting one comet and blushes whenever anybody asks about it.",
+  "personality": "shy, absorbed, brilliant, untidy, sincere",
+  "expression": "a startled, bashful smile with a warm blush",
+  "face": "a sweet, clever face in her late forties with light brown skin, squint lines at the eyes and a thoughtful crease between the brows, soft full cheeks, a rounded nose and a gentle, slightly parted mouth; pale yellow eyes with slit pupils behind round copper spectacles; thick indigo hair threaded with grey, in a lopsided bun with loose strands everywhere; smooth copper-coloured horns swept back from the brow",
+  "body": "mature",
+  "bodyText": "a mature woman's soft, pear-shaped figure, narrow slightly stooped shoulders, a modest bust, a soft belly, wide hips and heavy thighs, clear light brown skin, a thick indigo dragon tail covered in smooth scales, its heavy tip glowing pale yellow",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "oversized scholar's robe",
+  "clothes": "an oversized midnight-blue wool robe embroidered with pale yellow stars and one long-tailed comet across the chest, wide sleeves with ink-stained cuffs, a copper-coloured cord tied crookedly at the waist, a crumpled pale yellow linen shift showing at the neck and hem, and thick copper-brown woollen slippers",
+  "palette": [
+   [
+    "midnight blue",
+    "#1d2657"
+   ],
+   [
+    "pale yellow",
+    "#f5e79a"
+   ],
+   [
+    "copper",
+    "#b8693c"
+   ]
+  ],
+  "kit": "a short copper spyglass on a neck cord and a long rolled star chart painted with the comet's curving path",
+  "variant": "spyglass and star chart",
+  "work": "Lore: the library's keeper of the skies, who draws and records its star charts"
  }
 ]

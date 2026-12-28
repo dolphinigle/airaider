@@ -156,18 +156,18 @@
   "id": "smithing-5",
   "name": "Elf kettle mender",
   "archetypeFamily": "gentle giant",
-  "twist": "A large, gentle elf pot mender who fixes village kettles and hums softly at the anvil.",
+  "twist": "A tall, gentle elf pot mender who fixes village kettles and hums softly at the anvil.",
   "personality": "gentle, patient, kind, unhurried",
   "expression": "soft, warm smile",
-  "face": "warm brown skin, pointed ears half showing through his hair, a wide, full-cheeked face with a broad rounded nose and heavy soft brows, gentle honey eyes, long loose dark brown curls falling past his shoulders, a short full dark brown beard",
-  "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, heavy chest, thick arms and wide back, warm brown skin",
+  "face": "warm brown skin, pointed ears half showing through his hair, a wide, strong-cheeked face with a broad rounded nose and heavy soft brows, gentle honey eyes, long loose dark brown curls falling past his shoulders, a short full dark brown beard",
+  "body": "hunk",
+  "bodyText": "tall and handsomely forge-built, wide square shoulders, a firm sculpted chest, hard rounded arms, a flat stomach with clear-cut abs and a strong tapering back, warm brown skin",
   "mark": "",
   "heightCm": 188,
-  "bulge": "large",
+  "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "open chest and belly, sleeveless",
-  "clothes": "sleeveless indigo linen work shirt, unlaced all the way down and hanging open at the sides, cut off at the waist, baring the chest and round belly, pale wheat lacing cords and a pale wheat kerchief around the neck, snug warm brown wool trousers sitting low under the belly, a pale wheat rope belt knotted at the side with nothing hanging from it, kettle-copper wrist cuffs, worn brown boots",
+  "clothingSubtype": "open chest and stomach, sleeveless",
+  "clothes": "sleeveless indigo linen work shirt, unlaced all the way down and hanging open at the sides, cut off at the waist, baring the chest and flat, firm stomach, pale wheat lacing cords and a pale wheat kerchief around the neck, snug warm brown wool trousers sitting low on the hips, a pale wheat rope belt knotted at the side with nothing hanging from it, kettle-copper wrist cuffs, worn brown boots",
   "palette": [
    [
     "indigo",
@@ -185,6 +185,6 @@
   "kit": "a small tinker's hammer and a round dented copper kettle with a fresh riveted patch",
   "variant": "tinker's hammer",
   "work": "Smithing: mends kettles, pots and pans at the forge",
-  "lowerGarment": "snug warm brown wool trousers sitting low under the belly"
+  "lowerGarment": ""
  }
 ]

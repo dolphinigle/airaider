@@ -178,5 +178,41 @@
   "kit": "a round silver tea tray with a white porcelain teapot and two cups",
   "variant": "tea tray",
   "work": "Roguery: serves tea and polite company to the Salon's guests"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-6",
+  "name": "Catkin retired jewel thief",
+  "archetypeFamily": "trickster",
+  "twist": "A playful catkin who robbed palaces in her youth and now steals back whatever the company loses.",
+  "personality": "playful, sly, nimble, charming, loyal",
+  "expression": "a sly closed-lip grin, one eyebrow raised",
+  "face": "a chic, foxy adult face in her mid-forties with light olive skin, mischievous creases at the eyes and a fine line at each corner of her grin, a slim pointed nose, sharp cheekbones and a narrow chin; sapphire-blue eyes with slit pupils; ash-blonde hair in a sleek jaw-length bob tucked behind one side, with paler silver strands; charcoal-grey cat ears tipped in silver",
+  "body": "mature",
+  "bodyText": "a mature woman's slim, supple figure, a narrow waist, a small bust, neat hips and long toned legs, light olive skin, a slender charcoal-grey tail with a silver tip",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced suede jerkin and leggings with a half-cape",
+  "clothes": "a close-fitted charcoal suede jerkin with long sleeves, laced down the front from a small open collar, matching charcoal suede leggings laced at the outer calves, a narrow belt with flat pouches, a short emerald velvet half-cape over one shoulder, soft flat charcoal ankle boots and a silver choker with one great sapphire at the throat",
+  "palette": [
+   [
+    "charcoal",
+    "#3a3c42"
+   ],
+   [
+    "emerald",
+    "#0f8a5a"
+   ],
+   [
+    "sapphire",
+    "#2350c4"
+   ]
+  ],
+  "kit": "a coil of thin silk rope with a small padded hook, and an emerald velvet jewel pouch",
+  "variant": "silk rope and jewel pouch",
+  "work": "Roguery: delights noble guests of the Salon with sleight of hand and old palace gossip"
  }
 ]

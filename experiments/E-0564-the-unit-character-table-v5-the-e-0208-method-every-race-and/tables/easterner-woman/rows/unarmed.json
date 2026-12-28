@@ -10,7 +10,7 @@
   "personality": "cheerful, tireless, friendly, fearless",
   "expression": "a bright open smile, eyebrows raised, eager",
   "face": "a Chinese face, a grown woman's, with fair skin and a light flush on high round cheekbones; a small straight nose, a wide smiling mouth, a neat pointed chin; cheerful brown almond-shaped eyes under straight dark brows; dark brown hair in a short feathery crop, with one long thin lock at the nape bound in raspberry pink ribbon",
-  "body": "athletic",
+  "body": "toned",
   "bodyText": "fair skin, toned sporty muscle, firm shoulders, lean defined arms, a flat strong stomach, powerful kicker's thighs",
   "mark": "",
   "heightCm": 162,
@@ -154,5 +154,44 @@
   "heritage": "korean",
   "skin": "tanned",
   "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-5",
+  "name": "Chinese drunken-fist wine seller",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A drowsy Chinese wine-shop owner whose swaying drunken fist has put generations of proud champions on the floor.",
+  "personality": "drowsy, easy-going, amused, unshakeable",
+  "expression": "a sleepy, contented smile, eyes half closed, cheeks warm from wine",
+  "face": "a Chinese face, a lovely woman in her early fifties with light, warm-toned skin, sleepy crow's feet and soft lines around her smile, full round cheeks with a rosy wine flush, a small rounded nose and plump lips; heavy-lidded dark brown eyes; black hair in a loose, slipping topknot held by a jade pin, grey wisps falling at both temples",
+  "body": "mature",
+  "bodyText": "a mature woman's soft, rounded figure, a full bust, a gentle belly, wide hips, plump arms and light, nimble feet, light warm-toned skin on one bare shoulder",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder silk robe over a bound bodice",
+  "clothes": "a loose plum silk robe with very wide sleeves slipping off one shoulder, over a firm cream silk bodice bound high across the bust, a wide jade-green sash wrapped twice round the waist, roomy cream trousers gathered at the ankles and soft plum cloth shoes",
+  "palette": [
+   [
+    "plum",
+    "#6b2f5c"
+   ],
+   [
+    "cream",
+    "#f4e8cc"
+   ],
+   [
+    "jade green",
+    "#4fa283"
+   ]
+  ],
+  "kit": "bare hands, a large polished gourd wine flask on a jade-green cord",
+  "variant": "drunken fist",
+  "work": "Punisher: minds the Pillory Hall between naps and lets nobody slip past her",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
  }
 ]

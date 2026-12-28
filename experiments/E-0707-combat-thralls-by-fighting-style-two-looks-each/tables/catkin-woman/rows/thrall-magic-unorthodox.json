@@ -42,5 +42,49 @@
   "jobPiece": "round wooden embroidery hoop",
   "keepsake": "a silver thimble on a thin leaf-green ribbon",
   "work": "Mage: stitches protective charms into plain cloaks with glowing coloured thread"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-magic-unorthodox-3",
+  "name": "Catkin stage-magician thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical catkin stage magician who announces every spell grandly and traps astonished opponents inside her standing mirrors.",
+  "personality": "theatrical, grand, confident, inventive, warm-hearted",
+  "expression": "a triumphant, dramatic smile with one brow arched high",
+  "face": "a glamorous mature woman's heart-shaped face with light olive skin, crow's feet showing through silver eye paint and fine smile lines beside dark magenta lips; a slim, slightly pointed nose, a beauty spot under the left eye and one small fang; violet hair in a sleek, curved chin-length bob with a broad silver stripe through the front; dark violet cat ears with silver tips; bright silver-grey eyes with slit pupils",
+  "body": "mature",
+  "bodyText": "a mature woman's compact, shapely figure, a full bust, a slender waist, round hips and firm legs, light olive skin; a sleek dark violet cat tail with a silver tip",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "costume",
+  "clothingSubtype": "stage magician",
+  "clothes": "a faded magenta velvet tailcoat with silver braid and mismatched navy patches at the elbows, worn open over a fitted navy corset patterned with silver stars and a white blouse with a limp ruffled collar, short navy breeches, navy-and-silver striped stockings darned at one knee, scuffed heeled ankle boots, and a low, dented magenta top hat tilted between the ears",
+  "palette": [
+   [
+    "faded magenta",
+    "#b23a7c"
+   ],
+   [
+    "stage silver",
+    "#c3c7d0"
+   ],
+   [
+    "navy",
+    "#27325a"
+   ]
+  ],
+  "kit": "a silver cane topped with a small round mirror, and a silver-framed standing mirror clouded with pale light",
+  "variant": "mirror cane, standing mirror",
+  "disposition": "Charmer",
+  "before": "A stage magician who filled grand theatres every night",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A rough dark iron cuff closes round each ankle over the striped stockings, the two not joined and with no chain.",
+  "jobPiece": "a mirror-topped silver cane",
+  "keepsake": "",
+  "work": "Mage: polishes and enchants the tower's tall scrying mirrors"
  }
 ]

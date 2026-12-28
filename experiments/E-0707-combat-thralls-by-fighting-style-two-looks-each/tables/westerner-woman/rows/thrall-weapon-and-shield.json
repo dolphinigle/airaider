@@ -45,5 +45,52 @@
   "restraint": "A broad, rough dark iron cuff on each bare wrist, the two not joined and with no chain.",
   "jobPiece": "spiked flail and crescent shield",
   "keepsake": "a faded sky-blue silk neck scarf from her general"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-3",
+  "name": "Roman arena-champion thrall",
+  "archetypeFamily": "rival",
+  "twist": "An undefeated Roman arena champion who picks the best young fighter each season and dares them to finally beat her.",
+  "personality": "competitive, proud, blunt, fair, fearless",
+  "expression": "a daring, one-sided smirk with a hard, measuring stare",
+  "face": "a Roman face, a handsome woman in her late forties with fair, wind-weathered skin, deep fine lines at the eyes and a firm crease beside the mouth; a strong high-bridged nose, a square jaw, full lips and thick straight brows, a pale old scar cutting through the left one; short brown hair flecked with grey, brushed forward in a rough curling crop; steady hazel eyes",
+  "body": "mature",
+  "bodyText": "a mature woman's strong, stocky figure, thick muscled arms, broad shoulders, a full bust, a solid waist and powerful thighs, fair weathered skin on the arms and midriff",
+  "mark": "face scar: a pale old scar through her left brow",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "gladiator bandeau with a pleated fighting skirt and one shoulder guard",
+  "clothes": "a broad, thick bandeau of scuffed tan hide buckled firmly round the chest, a dented bronze guard strapped over the left shoulder, a faded crimson pleated fighting skirt to mid-thigh under a wide tan hide belt with bronze studs, tan linen wrapped tightly round both wrists, midriff bare, and worn laced sandals to the knee",
+  "palette": [
+   [
+    "faded crimson",
+    "#9c2f33"
+   ],
+   [
+    "dented bronze",
+    "#a9773f"
+   ],
+   [
+    "tan hide",
+    "#c39a6b"
+   ]
+  ],
+  "kit": "a short, broad gladius and a round bronze shield embossed with a laurel wreath",
+  "variant": "gladius, laurel round shield",
+  "work": "Gladiator: headlines the arena bouts and challenges the best young fighters",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Defiant",
+  "before": "An undefeated champion of a great Roman arena",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A riveted band collar of rough dark iron sits round her neck with a short broken chain hanging from its front, and a rough iron cuff closes round each ankle, the two not joined.",
+  "jobPiece": "gladius and laurel-embossed round shield",
+  "keepsake": ""
  }
 ]

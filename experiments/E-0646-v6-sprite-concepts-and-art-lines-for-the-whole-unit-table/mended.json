@@ -1,5 +1,8 @@
 {
 "art": {
+"catkin-man/alchemy-1": {
+"who": "Catkin man, chubby and soft with a big round belly, full cheeks and plump arms, orange and cream patched fur, round copper kettle, long wooden spoon, thick patched tail"
+},
 "catkin-man/alchemy-2": {
 "celebrate": "He sticks a blank label on his own chest like a medal, standing tall, tail quivering.",
 "leisure": "He taps a tune on three half-filled flasks with his pestle, ears perked, smiling."
@@ -41,6 +44,10 @@
 "a": "He stands beside a small kneeling elephant, pushing a wet canvas sack far across its back, calm.",
 "b": "He leans back beside the kneeling elephant, dragging the wet canvas sack towards himself, calm."
 },
+"catkin-man/animal-handling-3": {
+"torn": "the breeches split at the seat and thighs, the jacket burst open over the chest",
+"who": "Catkin lion man, tall and athletic with broad shoulders, strong arms and a flat stomach, dusty grey-brown fur, short clipped dark mane, one clouded white eye, faded-red riding jacket"
+},
 "catkin-man/animal-handling-4": {
 "sad": "He squats with his chin on the meat bucket's rim, holding out one scrap to nobody, forlorn.",
 "a": "He stands tall beside a small sitting griffin, feeding pole raised high with meat on its prong, proud.",
@@ -61,7 +68,8 @@
 },
 "catkin-man/artistry-3": {
 "rest": "He kneels with a towel over his head, breathing steam from a small bowl, soothed.",
-"celebrate": "He sings out on tiptoe, songbook flung high, astonished and glad at his own loudness."
+"celebrate": "He sings out on tiptoe, songbook flung high, astonished and glad at his own loudness.",
+"who": "Catkin lion man, chubby and gently rounded with a big soft belly and plump cheeks, honey-gold fur, shaggy cream-blond mane over one eye, long white choir robe with bell sleeves, small claret songbook, tufted tail."
 },
 "catkin-man/athletics-1": {
 "rest": "He slumps back against a short log, tugging a splinter from his palm with his teeth, grumpy.",
@@ -75,7 +83,9 @@
 "a": "He bends low, driving a wide wooden shovel into deep snow beside a small lit lantern, earnest.",
 "b": "He swings upright, a great heap of snow flying off the shovel over his shoulder, humbly happy.",
 "other": "",
-"rest": "He hangs limp over the top of an upright water barrel, arms and tail dangling, fast asleep."
+"rest": "He hangs limp over the top of an upright water barrel, arms and tail dangling, fast asleep.",
+"torn": "trousers in shreds up to the thighs, wrap jacket ripped open over the flat stomach",
+"who": "Catkin snow leopard man, lean and sinewy with hard shoulders and a tight waist, white rosetted fur, grey topknot, very long thick tail, water yoke."
 },
 "catkin-man/blood-1": {
 "a": "He stretches up and hooks long crimson light claws into a rope-wrapped post, intensely quiet.",
@@ -205,6 +215,11 @@
 "rest": "He slumps against a straw target, wearily chewing a sausage, his crossbow tucked under its polishing cloth.",
 "angry": "He jams one foot in the crossbow's stirrup and hauls the string back, growling through his teeth.",
 "leisure": "He kneels and carves one more notch into a long tally stick, tail flicking proudly."
+},
+"catkin-man/crossbow-4": {
+"angry": "He shoves his broad chest forward, both fists cocked back, shouting with bared fangs.",
+"torn": "the mesh top unravelled off chest and stomach, one trouser leg, one arm band",
+"who": "Lion catkin man, tall and athletic with broad shoulders, clear hard muscle and a flat stomach, golden fur, wild mane of deep-ginger curls, lime mesh top, tufted tail."
 },
 "catkin-man/dark-1": {
 "a": "He flicks a gold coin off his raised left shadow blade, the right held low, expressionless.",
@@ -639,6 +654,9 @@
 "rest": "He sits wide-legged with his head thrown back, gargling honey water to soothe his hoarse voice.",
 "carry": "Gilded speaking trumpet held in the right hand"
 },
+"catkin-man/negotiation-3": {
+"who": "Catkin tabby man, chubby and soft with a big round belly, full cheeks and plump arms, striped ginger fur, a long rose-striped desert robe, indigo shawl and curled-toe slippers."
+},
 "catkin-man/negotiation-4": {
 "celebrate": "He spins his silver cup on one fingertip, tail swaying, with a rare crooked smile."
 },
@@ -766,6 +784,10 @@
 "swing": "none",
 "grip": "both hands"
 },
+"catkin-man/smithing-4": {
+"attack": "He swings the nail pail out to the right at full stretch, chest first, nails flying, teeth clenched.",
+"who": "Black cat catkin man, tall and athletic with broad shoulders, hard muscle and a flat firm stomach, soot-dulled fur, sleepy copper eyes and one long rusted-red forge glove."
+},
 "catkin-man/smithing-5": {
 "celebrate": "He strikes his brass chestplate like a gong and cocks an ear to the ringing, beaming."
 },
@@ -802,7 +824,10 @@
 "catkin-man/spirit-unorthodox-2": {
 "a": "He lifts his iron ring of glowing blue tokens high, a ghost soldier drooping before him, weary.",
 "b": "He shakes the ring down to his waist, the ghost soldier snapping upright in salute, faintly smiling.",
-"other": "ghost soldier"
+"other": "ghost soldier",
+"surprised": "He stumbles back, clutching his bare scarred stomach with both arms, ears flat, blushing.",
+"torn": "The mail hauberk is ripped wide open over chest and stomach, the green straps snapped",
+"who": "Tall, lean and wiry ash-tan lion catkin man with a shaggy charcoal mane, one white forelock, a silver mail hauberk and an iron ring of tokens."
 },
 "catkin-man/spirit-unorthodox-3": {
 "a": "He arches far backward, ribboned staff flung behind him, magenta spirit wisps pouring into his chest, ecstatic.",
@@ -863,7 +888,10 @@
 "leisure": "He leans against his loom, lazily batting a dangling ball of red wool, faintly amused."
 },
 "catkin-man/thrall-alchemy-1": {
-"rest": "He kneels scrubbing his violet hands over a washbowl, yawning, his tail tip trailing in the suds."
+"rest": "He kneels scrubbing his violet hands over a washbowl, yawning, his tail tip trailing in the suds.",
+"carry": "Ink bottle cradled against his stomach, both hands",
+"celebrate": "He slaps both violet hands onto his bared, firm white stomach, covered in handprints, laughing.",
+"who": "Catkin man, a tall, athletic striped brown-orange cat with broad shoulders, clear hard muscles, a flat white stomach, a thick ringed tail and violet-stained hands."
 },
 "catkin-man/thrall-alchemy-2": {
 "rest": "He kneels and picks cooled wax out of the fur on his paw, drowsy and patient.",
@@ -908,6 +936,12 @@
 "b": "He stretches up on tiptoe, touching the pole's flame to a tall post lantern, smiling brilliantly.",
 "other": "",
 "leisure": "He spins a tin plate on the tip of his tail, pretending not to notice, smug."
+},
+"catkin-man/thrall-artistry-4": {
+"sad": "He cradles the drum against his chest and strokes its skin gently, smiling with empty eyes.",
+"surprised": "He staggers back, clutching his burst jacket together over his chest, still smiling, eyes huge.",
+"torn": "the jacket burst open over the chest and firm stomach, one breeches leg ripped to the thigh",
+"who": "Catkin man, tall broad-shouldered athletic build with hard, clear muscle and a flat stomach, slate-blue fur with blurred stripes, glassy pale green eyes, fixed smile, chained manacles, small round drum."
 },
 "catkin-man/thrall-artistry-5": {
 "a": "He stands at a small chopping block, knife raised above a fat onion, face turned aside, dreading.",
@@ -1059,7 +1093,10 @@
 "other": "strutting gladiator",
 "idle": "He rests his flail on one shoulder, the iron ball hanging behind him, gazing past everyone.",
 "celebrate": "He slowly raises his flail to an imagined crowd, one corner of his mouth lifting.",
-"leisure": "He brushes the faded crest of his old champion's helmet, slow and almost tender."
+"leisure": "He brushes the faded crest of his old champion's helmet, slow and almost tender.",
+"rest": "He sleeps sitting slumped over his knees, his mane fallen across his face, exhausted.",
+"torn": "the breastplate burst open over chest and taut stomach, the right sleeve padding in shreds",
+"who": "Catkin man, slim and wiry with long limbs and tight, hard muscle, faded gold lion fur, ragged ash-brown mane, battered brass plate armour, chained flail"
 },
 "catkin-man/thrall-melee-5": {
 "a": "He holds his sabre upright close under his chin, a small brass ring dangling before him, disdainful.",
@@ -1115,7 +1152,9 @@
 "catkin-man/thrall-ranged-3": {
 "a": "He whirls his three bolas stones in a wide halo overhead, free hand on his heart, majestic.",
 "b": "He sweeps into a deep bow while the bolas whirl on behind his back, radiant.",
-"other": ""
+"other": "",
+"surprised": "He totters dizzily on one foot, arms trussed to his waist by his own bolas, trousers split.",
+"who": "Catkin man, lion-like, tall and rangy with whipcord muscles and a sharply cut stomach, honey-gold fur, big curled golden-brown mane, long tufted tail."
 },
 "catkin-man/thrall-ranged-4": {
 "a": "He stands blindfolded, two small hand crossbows crossed flat against his chest, perfectly still, cold.",
@@ -1204,6 +1243,9 @@
 },
 "catkin-man/thrall-tailoring-1": {
 "rest": "He lies like a huge housecat, paws tucked under him, chin on his lace pillow, dozing grumpily."
+},
+"catkin-man/thrall-tailoring-2": {
+"who": "Cream-furred catkin man, tall, chubby and soft with a big round belly, full cheeks and plump arms, brown muzzle mask, ears and hands, chestnut fringe over one eye, pink ribbon on his long brown tail"
 },
 "catkin-man/thrall-tailoring-4": {
 "rest": "He has fallen asleep sitting up, darning needle still raised, the blanket across his knees, looking peaceful."
@@ -1471,7 +1513,11 @@
 },
 "catkin-woman/cooking-5": {
 "sad": "She stands holding one full bowl of soup gone cold, shoulders sunk, ears drooping.",
-"leisure": "She balances her tin ladle on the tip of her nose, arms spread wide, delighted."
+"leisure": "She balances her tin ladle on the tip of her nose, arms spread wide, delighted.",
+"attack": "She charges to the right shoulder-first, ramming the big copper pot ahead of her, shouting.",
+"carry": "Copper pot hugged to her waist in both arms",
+"who": "Catkin woman, short and curvy with a full bust, clear waist, flat stomach, wide hips, full thighs and strong forearms; round copper top bun, orange tabby ears, thick tabby tail, white bib apron.",
+"windup": "She leans far back to the left, hugging the big copper pot against her waist, determined."
 },
 "catkin-woman/crafting-1": {
 "rest": "She sinks deep into one of her own sturdy chairs, picking sawdust from her tail, weary."
@@ -2182,7 +2228,11 @@
 },
 "catkin-woman/thrall-animal-handling-4": {
 "sad": "She stands pressing an empty rope halter to her cheek, goad trailing, eyes wet.",
-"celebrate": "She hugs a small ox clean off the ground, its legs dangling, beaming."
+"celebrate": "She hugs a small ox clean off the ground, its legs dangling, beaming.",
+"attack": "She charges to the right, ramming the level mill beam forward with her hips, eyes squeezed shut.",
+"rest": "She sits dozing back to back with a small sleeping ox, peaceful and still.",
+"who": "Wide-hipped, strong-thighed catkin woman with ruddy-tan skin, a clear waist and a flat stomach, one long honey-brown braid, round cream ears and a ginger tail.",
+"windup": "She leans far back to the left, hugging the mill beam upright against her body, cheeks puffed."
 },
 "catkin-woman/thrall-artistry-2": {
 "rest": "She slouches against a barrel, gargling from her mug with her head tipped back, cheerfully hoarse."
@@ -2565,7 +2615,7 @@
 "rest": "She sprawls on her back, boots propped against her planted sword, grandly gnawing a drumstick."
 },
 "catkin-woman/two-handed-heavy-2": {
-"who": "Catkin woman, very tall and heavy-set, brown skin, tawny mane, round lioness ears, scorched grey plate, ember-orange cloak, door-wide slab greatsword",
+"who": "Catkin woman, very tall with full strong thighs, wide hips and a clear waist, brown skin, tawny mane, round lioness ears, scorched grey plate, ember-orange cloak, door-wide slab greatsword",
 "idle": "She leans back against her upright slab sword, arms folded, gazing calmly at the viewer.",
 "sad": "She holds one tooth of her necklace between her fingers, head bowed, eyes closed.",
 "leisure": "She squats and fries an egg on the hot flat of her slab sword, watching patiently.",
@@ -2596,10 +2646,17 @@
 "other": "thrall"
 },
 "catkin-woman/unarmed-1": {
-"a": "She draws back both huge red-banded hands, a sulky thrall holding up her own small palms, tender.",
+"a": "She draws back both red-banded hands, a sulky thrall holding up her own small palms, tender.",
 "b": "She claps her palms gently against the thrall's, who skids backward on her heels, sheepishly apologetic.",
 "other": "thrall",
-"angry": "She bear-hugs a thick log until it splinters, eyes squeezed shut, growling low."
+"angry": "She bear-hugs a thick log until it splinters, eyes squeezed shut, growling low.",
+"attack": "She lunges forward and clamps both strong arms shut in a crushing hug, eyes squeezed shut.",
+"idle": "She opens both strong arms wide, offering a hug with a soft, warm smile.",
+"leisure": "She cradles a curled-up hedgehog in one cupped palm, gazing down at it tenderly.",
+"rest": "She sleeps on her back, knees drawn up, both hands resting on her flat stomach.",
+"surprised": "She hunches up in shock, strong arms crossed over her unravelling chest wrap, cheeks flushed.",
+"who": "Catkin woman, very tall, with full strong thighs, wide hips, a clear waist, a flat stomach and strong arms, black topknot, big grey-brown tabby ears, thick tabby tail.",
+"windup": "She leans far back on one leg, both strong arms flung wide open, cheeks puffed."
 },
 "catkin-woman/unarmed-2": {
 "a": "She coils one knee to her chest beside a rigid thrall with an apple on her head, smirking.",
@@ -2687,6 +2744,11 @@
 "other": "",
 "rest": "He sits soaking his big clawed feet in a small tub of mint foam, sighing grandly."
 },
+"dragonkin-man/alchemy-5": {
+"rest": "He sleeps sitting on the ground, hugging the warm kettle to his broad chest, smiling.",
+"surprised": "He staggers back with his scarf blown across his eyes, coat buttons flying off his broad chest.",
+"who": "Dragonkin man, tall and athletic with wide shoulders, a broad firm chest and a flat stomach, maroon scales, short ivory horns, beard of tan spines, thick red scarf, steaming enamel kettle."
+},
 "dragonkin-man/animal-companion-1": {
 "a": "He pinches a meat scrap high above the black vulture perched on his forearm, its wings folded, eyes cold.",
 "b": "He lowers the scrap and the black vulture snatches it with wings flung wide, his face unmoved.",
@@ -2712,7 +2774,8 @@
 },
 "dragonkin-man/animal-handling-3": {
 "talk": "He holds his lizard drawing out to the right, copying its splayed toes with one hand, eager.",
-"rest": "He slumps on an upturned feed bucket, absently feeding himself noodles with his long lizard tongs, worn out."
+"rest": "He slumps on an upturned feed bucket, absently feeding himself noodles with his long lizard tongs, worn out.",
+"who": "Tall, athletic dragonkin man with broad shoulders, hard clear muscle and a flat stomach, lizard-green scales, yellow jaw, short broad snout, wide straw hat, long khaki coat, ridged tail."
 },
 "dragonkin-man/animal-handling-4": {
 "rest": "He sprawls back against a boulder on his outspread wings, hands behind his head, dozing.",
@@ -2910,7 +2973,8 @@
 "a": "He sets both palms on the rump of a plump pink pig wedged in a little garden gate, singing.",
 "b": "He shoves with arms straight, the plump pig popping halfway out of the little gate, cheering loudly.",
 "other": "",
-"leisure": "He sculpts a towering, pointed beard of white soap suds on his own chin, giggling."
+"leisure": "He sculpts a towering, pointed beard of white soap suds on his own chin, giggling.",
+"who": "Chubby, soft dragonkin man with a big round cream belly, plump arms and full cheeks, shiny plum-red scales, thick upright horns, short sandy hair and a tufted plum-red tail."
 },
 "dragonkin-man/draconic-1": {
 "a": "He flings both flaming brass-clawed gauntlets wide, chest thrust out and glowing faintly red, fervent.",
@@ -3082,7 +3146,8 @@
 "other": "",
 "leisure": "He catches one big snowflake on a knitting needle and studies its pattern up close, charmed.",
 "angry": "He knits furiously, elbows flying, a crooked red scarf piling up, snow snorting from his snout.",
-"rest": "He sleeps belly up like a round snowdrift, a red knitted hat pulled over his snout, content."
+"rest": "He sleeps belly up like a round snowdrift, a red knitted hat pulled over his snout, content.",
+"who": "Dragonkin man, chubby and soft with a big round belly, full cheeks and plump arms, powder-blue scales, short pale swept-back horns, fluffy white hair, long white pompom scarf, oversized lavender quilted coat."
 },
 "dragonkin-man/frost-4": {
 "a": "He holds his ice shield aside, frost plates hovering round his free hand before the comrade's chest, gentle care.",
@@ -3102,7 +3167,8 @@
 "other": "seated soldier",
 "rest": "He sits asleep, hands folded on his round belly, their glow dimmed like a night-light, peaceful.",
 "celebrate": "He lifts his glow overhead like a small sunrise, bouncing on his toes, tearful with joy.",
-"angry": "He thrusts one flat palm forward, its warm glow flaring fierce, his gentle face sternly set."
+"angry": "He thrusts one flat palm forward, its warm glow flaring fierce, his gentle face sternly set.",
+"who": "Dragonkin man, soft and chubby with a big round belly, full cheeks and plump arms, short swept-back golden horns, pale peach scales and a soft tail with a glowing tip."
 },
 "dragonkin-man/holy-3": {
 "a": "He kneels behind one lit candle, cracked amber light-shield held low at his bare left palm, face sorrowful.",
@@ -3126,7 +3192,11 @@
 },
 "dragonkin-man/intimidation-1": {
 "rest": "He sits with legs spread wide, scratching between his wings with his cane, groaning blissfully.",
-"celebrate": "He hoists his slim cane overhead like a loaded barbell, pretending it is heavy, grinning proudly."
+"celebrate": "He hoists his slim cane overhead like a loaded barbell, pretending it is heavy, grinning proudly.",
+"idle": "He flexes one long, wiry thigh and points his cane at it, smiling smugly at the viewer.",
+"leisure": "He buffs his hard, flat stomach to a shine with a velvet cloth, admiring it fondly.",
+"sad": "He stands slumped with his lean shoulders sagging, wings drooping and hair flopping over his face.",
+"who": "Dragonkin man, slim and wiry with tight, hard muscle, long limbs and a flat gold stomach, plum-black scales, slim swept-back horns, silver hair and broad bat wings."
 },
 "dragonkin-man/intimidation-5": {
 "a": "He crouches, padded spear drawn back beneath a sagging hammock where a recruit lies snoring, mischievously gleeful.",
@@ -3218,18 +3288,18 @@
 "other": ""
 },
 "dragonkin-man/magic-unorthodox-4": {
-"a": "He shakes the scorched leather dice cup beside his ear, round belly leaning back, one eyebrow slyly raised.",
+"a": "He shakes the scorched leather dice cup beside his ear, wiry body leaning back, one eyebrow slyly raised.",
 "b": "He slams the cup down and ivory dice tumble out, bursting with flames, snowflakes and petals, smirking.",
 "other": "",
-"celebrate": "He kisses his lucky die, round belly thrust out and dice cup raised high in triumph.",
+"celebrate": "He kisses his lucky die, lean chest thrust out and dice cup raised high in triumph.",
 "idle": "He rattles the dice cup beside his ear, listening with a lazy smirk, tail swaying.",
-"who": "Dragonkin man, big-muscled with a big round belly, glossy red scales, ivory chest and belly, black horns, open emerald coat, red tail with black tuft",
+"who": "Dragonkin man, whip-thin and wiry with tight muscle, long limbs and a flat stomach, glossy red scales, ivory chest and belly, black horns, open emerald coat, red tail with black tuft",
 "sad": "He turns both empty trouser pockets inside out, shoulders sagging and tail drooping to the ground.",
 "leisure": "He squats and sets the last big die on a wobbling tower of dice, holding his breath.",
 "rest": "He sits slumped on a stool, fanning his smoking tail tuft with a slipper, half asleep.",
 "talk": "He leans forward, offering one big die on his open palm, smirking like a gambler.",
 "angry": "He bites down on a big die, fangs bared, smoke streaming from his nostrils.",
-"surprised": "He hops and holds up his burning trousers, dice bouncing off his round belly, whiskers straight out.",
+"surprised": "He hops and holds up his burning trousers, dice bouncing off his flat stomach, whiskers straight out.",
 "torn": "coat blown to rags, one trouser leg burnt off at the thigh",
 "windup": "He rears back on one leg, dice cup raised high behind his head, smirking wickedly.",
 "attack": "He throws himself forward and slams the dice cup down at arm's length, dice bursting out ahead.",
@@ -3448,6 +3518,15 @@
 "swing": "left",
 "grip": "right hand"
 },
+"dragonkin-man/single-weapon-4": {
+"a": "He leans back, broad chest drawn away from a thrall locked in a small pillory, grinning cheekily.",
+"attack": "He swings the scimitar flat to the right at full reach, silk tassel and tail whirling behind, roaring merrily.",
+"b": "He thrusts his broad chest against the pillory, arms flung wide, as the locked thrall jolts, laughing.",
+"celebrate": "He leans back and balances his scimitar flat on his firm stomach, arms flung wide, laughing.",
+"idle": "He strokes his hard, flat stomach with the scimitar's silk tassel, grinning with heavy-lidded eyes.",
+"who": "Dragonkin man, tall and athletic with broad shoulders, clear hard muscle and a bare flat stomach, wine-red scales, thick curved horns hung with gold hoops, short broad snout, spade-tipped tail.",
+"windup": "He twists his whole broad frame away to the left, heavy scimitar drawn back high, grinning wickedly."
+},
 "dragonkin-man/single-weapon-5": {
 "a": "He holds up bronze scales, an onion level with a feather, before a cowering thrall, majestic.",
 "b": "He lets the onion's pan sink low, leaning his crocodile jaws toward the shrieking thrall, darkly amused.",
@@ -3464,7 +3543,10 @@
 "dragonkin-man/smithing-4": {
 "a": "He crouches far back, stretching a long spear toward a tiny cheese-baited mousetrap on the floor, suspicious.",
 "b": "He jerks backward, spear tip lifted high with the snapped mousetrap dangling from it, grumbling.",
-"other": ""
+"other": "",
+"idle": "He hugs his strongbox against his flat stomach, its key clamped between his teeth, scowling suspiciously.",
+"torn": "the leather shirt split wide open over the stomach, one trouser leg ripped at the thigh",
+"who": "Dragonkin man, lean and sinewy with long limbs and a flat stomach, with dull bronze-green scales, thick bronze horns, a short broad snout, a thorny tail and a small iron strongbox."
 },
 "dragonkin-man/spirit-nature-1": {
 "a": "He stands tall holding his silver water bowl, the glowing carp floating upright beside him, coolly proud.",
@@ -3526,10 +3608,11 @@
 "angry": "He rips a crooked quilt seam open with both hands, glaring through the gap, grumbling hotly."
 },
 "dragonkin-man/tailoring-4": {
-"a": "He crouches by a barrel spurting water, a balled-up gold-braided lord's coat drawn back in one fist, sneering.",
-"b": "He rams the gold-braided coat into the barrel's leak with both hands, the spurt choked to drips, smug.",
+"a": "He crouches by a wooden cask spurting water, a balled-up gold-braided lord's coat drawn back in one fist, sneering.",
+"b": "He rams the gold-braided coat into the cask's leak with both hands, the spurt choked to drips, smug.",
 "other": "",
-"leisure": "He embroiders a fat pig wearing a crown onto a fine silk handkerchief, smirking."
+"leisure": "He embroiders a fat pig wearing a crown onto a fine silk handkerchief, smirking.",
+"who": "Lean, wiry dragonkin man with tight hard muscle and long limbs, matt black scales, one snapped horn, heavy-jawed snout and a stout spiked tail"
 },
 "dragonkin-man/tailoring-5": {
 "rest": "He sits back on his heels, wrapping needle-pricked fingers in bright costume scraps, tired but proud.",
@@ -3651,7 +3734,9 @@
 "angry": "He winds a bandage tightly round his own snout to hold back angry words, eyes blazing."
 },
 "dragonkin-man/thrall-doctor-4": {
-"rest": "He sits twisted round, binding wooden splints to his own sore tail with linen strips, grumbling."
+"rest": "He sits twisted round, binding wooden splints to his own sore tail with linen strips, grumbling.",
+"surprised": "He folds double at his narrow waist, both straw slippers flying off, eyes bulging.",
+"who": "Dragonkin man, tall, lean and rangy with hard ropy muscle and a tight stomach, dull maroon scales, beige chest, low pale-tipped horns, heavy square snout, stout spiky tail"
 },
 "dragonkin-man/thrall-doctor-5": {
 "a": "He leans far left under a tall stack of soup bowls curving left above his hands, blank-faced.",
@@ -3697,7 +3782,9 @@
 "a": "He bars a small open gate with his tasselled cane held level, three geese waiting in line, mock-solemn.",
 "b": "He sweeps the tasselled cane aside and up, and the first goose struts through the gate, beaming.",
 "other": "",
-"rest": "He slumps on a big festival drum, dabbing his brow with the cane's tassel, gloriously exhausted."
+"rest": "He slumps on a big festival drum, dabbing his brow with the cane's tassel, gloriously exhausted.",
+"idle": "He twirls his tasselled cane beside him, broad chest thrust proudly out, beaming at the viewer.",
+"who": "Dragonkin man, tall and athletic with wide shoulders, hard clear muscle and a flat firm stomach, sunflower-yellow scales, massive gold-banded horns, broad yellow wings, open faded-scarlet parade coat, tasselled cane."
 },
 "dragonkin-man/thrall-lore-1": {
 "rest": "He sleeps laid out stiff and straight like a skeleton, fossil bones lined up beside him, blissful."
@@ -3880,7 +3967,9 @@
 "dragonkin-man/thrall-survival-4": {
 "a": "He swings a fat orange pumpkin low between his knees, a farmhand waiting with open arms, singing.",
 "b": "He flings both arms up, the fat pumpkin landing in the staggering farmhand's arms, laughing loudly.",
-"other": "farmhand"
+"other": "farmhand",
+"attack": "He flies chest-first to the right, knees tucked, trap high in both hands, roaring with laughter.",
+"who": "Dragonkin man, lean and long-limbed with tight swimmer's muscle and crisp abs, pale pink stag antlers, small rounded cheek fins, lobster-red scales and a broad finned tail."
 },
 "dragonkin-man/thrall-tailoring-1": {
 "rest": "He dozes on his feet like a sentry, knitting needles crossed under his heavy jaw, rumbling.",
@@ -4027,7 +4116,9 @@
 "b": "He knocks the hammer down on the dent, flakes of green paint jumping off, mouth wry.",
 "other": "",
 "leisure": "He rolls a marble round the dents of his upturned shield, tilting it carefully, drily amused.",
-"celebrate": "He shuffles a stiff little jig, shield on his back, one hand on his aching hip, smirking."
+"celebrate": "He shuffles a stiff little jig, shield on his back, one hand on his aching hip, smirking.",
+"attack": "He hooks the hammer low and far forward, his whole long body swinging after it, teeth gritted.",
+"who": "Dragonkin man, lean wiry build with long corded arms and a flat hard stomach, dull olive scales, cracked brown bull horns, ridged crocodile tail."
 },
 "dragonkin-woman/alchemy-1": {
 "rest": "She leans back on her thick tail like a chair, smoothing salve along her forearm, weary.",
@@ -4580,7 +4671,13 @@
 "leisure": "She powders her horns with a big soft puff before a small hand mirror, humming contentedly."
 },
 "dragonkin-woman/leadership-4": {
-"rest": "She sleeps on a tiny stool, heavy horns propped against a bedpost, keys sliding off her lap."
+"rest": "She sleeps on a tiny stool, heavy horns propped against a bedpost, keys sliding off her lap.",
+"a": "She stands at a small bunk, lifting a fluffy pillow high in both hands, smiling softly.",
+"angry": "She folds her strong arms and slowly lowers her ox horns, brows heavy.",
+"attack": "She barges to the right chest first, both arms with the key rings flung back behind her.",
+"celebrate": "She shakes a key ring in each raised hand like tambourines, hips swinging, laughing.",
+"who": "Dragonkin woman, tall and statuesque with a clear waist, flat stomach, generous hips and full strong thighs, huge cream ox horns, a loose auburn braid, a very thick hazel tail and a wide night-blue apron.",
+"windup": "She rears back to the left, stomach pulled tight, a key ring raised in each fist."
 },
 "dragonkin-woman/lightning-1": {
 "a": "She swings her lightning whip back over her shoulder before a trembling straw dummy, smirking.",
@@ -5023,7 +5120,9 @@
 "b": "She straightens up, lifting the sluice board to her chest as water gushes through below, smiling gently.",
 "other": "",
 "rest": "She sleeps sitting upright, arms still full of split logs, chin resting on the top one.",
-"leisure": "She slowly cranks a small wooden music box, head tilted, tail swaying, smiling dreamily."
+"leisure": "She slowly cranks a small wooden music box, head tilted, tail swaying, smiling dreamily.",
+"celebrate": "She claps her hands high above her head, wide hips swaying, laughing with eyes shut.",
+"who": "Dragonkin woman, tall and strong with wide hips, full thighs, a clear waist and a flat stomach, chestnut crown braid, blunt brown horns and a very thick teal tail."
 },
 "dragonkin-woman/thrall-cooking-1": {
 "rest": "She sits asleep on a fat oat sack, tail hanging down, roped hands open in her lap."
@@ -5510,6 +5609,9 @@
 "b": "He drops into bent knees, driving the tall pestle straight down into the mortar, rice grains jumping, intense.",
 "other": ""
 },
+"easterner-man/artistry-4": {
+"who": "Korean man, tall and slender with a narrow waist and slim arms, soft ear-length chestnut hair, blushing cheeks, open apricot jacket, full sky-blue trousers, long bamboo flute"
+},
 "easterner-man/artistry-5": {
 "a": "He crouches behind his scarlet lion head, a fat crow perched on the barley sheaf before him, grinning.",
 "b": "He lunges forward, thrusting the scarlet lion head at the sheaf, the crow flapping off, beaming.",
@@ -5652,6 +5754,14 @@
 "rest": "He sits on an upturned bucket, heaving off one long boot with both hands, groaning gladly.",
 "leisure": "He grooms his moustache with a horse brush, peering into a polished carriage lamp, pleased."
 },
+"easterner-man/crossbow-4": {
+"attack": "He bounds forward chest first, thrusting out the crossbow as it shoots, bellowing.",
+"idle": "He props his crossbow on his hip and scratches his beard, scowling sourly.",
+"rest": "He snores slumped upright against a camel saddle, boots crossed, hands folded on his flat stomach.",
+"surprised": "He clutches his hard, flat stomach as every coat buckle bursts, gaping and insulted.",
+"who": "Chinese man, lean and wiry with sinewy arms and a tight waist, stubby black tail, rough beard and bushy brows, copper-studded violet leather coat, stout crossbow",
+"windup": "He rears back to the left, stomach pulled tight, crossbow pulled up high against his shoulder, snarling."
+},
 "easterner-man/dark-1": {
 "a": "He strokes a silky shadow ribbon coiled round his wrist, its end dipping into a small bottle, tender.",
 "b": "He thumbs a cork into the bottle, the trapped ribbon writhing violet against the glass, cruelly smiling.",
@@ -5750,7 +5860,10 @@
 "a": "He squeezes a squat lump of spinning wet clay between both hands, water ringing it, focused.",
 "b": "He draws both hands upward, and the clay stretches into a tall jar ringed by flame, proud.",
 "other": "",
-"celebrate": "He treads a heap of wet clay barefoot, apron hitched high, knees pumping, laughing heartily."
+"celebrate": "He treads a heap of wet clay barefoot, apron hitched high, knees pumping, laughing heartily.",
+"rest": "He snores on his back, knees bent, hands on his flat stomach, headcloth pulled over his eyes.",
+"torn": "blue shirt burst open over chest and stomach, one sleeve ripped off",
+"who": "Japanese man, tall and athletic with broad shoulders, hard muscle and a flat stomach, knotted pale green headcloth, greying stubble, long clay-brown split apron, strong corded forearms"
 },
 "easterner-man/elemental-4": {
 "a": "He spreads his arms wide, dripping magma in one glove and jagged blue ice in the other, scowling.",
@@ -5758,6 +5871,9 @@
 "other": "",
 "celebrate": "He smashes magma and ice together above his head, roaring with laughter in the bursting steam.",
 "angry": "He grinds the block of ice against his own steaming forehead, teeth gritted, seething."
+},
+"easterner-man/fae-1": {
+"who": "Chinese man, soft and chubby with a big round belly and plump arms, rosy cheeks, a thick round black beard, a topknot with a peach blossom twig and a peach basket"
 },
 "easterner-man/fae-2": {
 "a": "He sways one big hand left, his living vines swinging a tiny hammock of sleeping fairies along, frowning softly.",
@@ -5775,7 +5891,8 @@
 "easterner-man/fae-4": {
 "a": "He stands straight, holding a green-sealed scroll to his chest before a haughty fairy lord, calmly courteous.",
 "b": "He bows low, offering the scroll on both palms as the fairy lord nods amid pink petals, smiling graciously.",
-"other": "fairy lord"
+"other": "fairy lord",
+"who": "Japanese man, slender and long-legged with a very narrow waist, swept-back dark brown hair, clouded silver left eye, long deep-green coat with a pink sash, rolled vellum bargains"
 },
 "easterner-man/faith-1": {
 "a": "He swigs from his wine gourd, glowing wooden bowl held level above a kneeling beggar, looking scornful.",
@@ -5835,6 +5952,15 @@
 "b": "He chops the fan straight down as the kneeling musketeer fires, his matchlock still shouldered, stern pride.",
 "other": "musketeer"
 },
+"easterner-man/firearm-3": {
+"attack": "He charges shoulder first to the right and slams the musket butt down at full reach, roaring.",
+"celebrate": "He hoists a string of bright signal pennants overhead with both hands, laughing with his whole chest.",
+"rest": "He naps curled on his side, shoeless, stockinged toes poking out, smiling contentedly.",
+"talk": "He tips an imaginary cap and leans forward from the waist, asking a warm, curious question.",
+"torn": "waistcoat burst open down the front, shirt split over the chest, one breeches leg ripped",
+"who": "Chinese man, tall and athletic with broad shoulders and a flat firm stomach, known by his full black beard, tight blue waistcoat and short polished musket",
+"windup": "He leans far back to the left, chest pushed out, the musket raised behind his head like a club."
+},
 "easterner-man/firearm-4": {
 "a": "He balances on a plank across a log, left end down, long matchlock levelled at his shoulder, laughing.",
 "b": "He tips with the plank, right end down, knees bent, long matchlock barrel swinging upward, whooping with glee.",
@@ -5857,7 +5983,8 @@
 "a": "He slides his closed white fan slowly through his fingers, frost creeping along it, smiling gently.",
 "b": "He lifts the closed fan upright, thin ice needles springing out round it in a half circle, still smiling.",
 "other": "",
-"rest": "He sits straight-backed on a travelling trunk, holding an icicle to his sore cheek, smiling politely."
+"rest": "He sits straight-backed on a travelling trunk, holding an icicle to his sore cheek, smiling politely.",
+"who": "Japanese man, slender and graceful with a narrow waist and long legs, pale blue-grey side-parted hair in a short nape tail, long pale blue officer's coat, silver sash, white gloves."
 },
 "easterner-man/holy-1": {
 "a": "He holds a skull above a seated skeleton's bare neck, brass lantern glowing beside them, humming patiently.",
@@ -5870,7 +5997,8 @@
 "a": "He crosses two round bronze mirrors before his chest, thin light leaking around their rims, solemnly grand.",
 "b": "He sweeps the bronze mirrors wide apart, throwing two broad beams of dawn skyward, triumphant.",
 "other": "",
-"celebrate": "He crosses both bronze mirrors high overhead, bathing himself in two beams of dawn light, radiant."
+"celebrate": "He crosses both bronze mirrors high overhead, bathing himself in two beams of dawn light, radiant.",
+"who": "Tall, slender, long-legged Chinese man, long glossy black half-tied hair, low gold crown, floor-length violet stage robe with huge coral-lined sleeves, two round bronze mirrors"
 },
 "easterner-man/holy-4": {
 "a": "He kneels upright before his dim longsword planted in the ground, palms pressed together, face ashamed.",
@@ -5949,6 +6077,11 @@
 "other": "",
 "rest": "He slumps on a low rock, pressing his wild, crackling hair flat with both hands, tired but proud."
 },
+"easterner-man/lightning-3": {
+"idle": "He proudly holds one war kite up above his head, chest out, chin high, smiling.",
+"rest": "He naps on his back with knees up, a war kite spread over his stomach as a blanket.",
+"who": "Korean man, slim and wiry with tight, hard muscle, long limbs and a bare taut stomach; low-tied long black hair, short purple rain cape, red-and-blue war kites."
+},
 "easterner-man/lightning-4": {
 "who": "Chinese man, tall and broad-shouldered with a tight waist, wet-looking dark blue hair to the collar, sleeveless teal priest's robe, wide yellow sash",
 "idle": "He holds up one yellow talisman between two fingers, peach-wood sword on his shoulder, unimpressed.",
@@ -5999,7 +6132,8 @@
 "rest": "He lies flat on his front, chin on his satchel, reading one last page with drooping eyelids."
 },
 "easterner-man/lore-5": {
-"leisure": "He taps a tune on a row of filled wine cups with two chopsticks, humming merrily."
+"leisure": "He taps a tune on a row of filled wine cups with two chopsticks, humming merrily.",
+"who": "Korean man, chubby and soft-shouldered with a big round bare belly, small greying topknot, full round beard, open green jacket, round brown wine jars."
 },
 "easterner-man/magic-unorthodox-1": {
 "a": "He kneels with his long-necked lute, plectrum lifted high, amber sand pouring in the floating hourglass, solemn.",
@@ -6102,14 +6236,17 @@
 },
 "easterner-man/negotiation-3": {
 "idle": "He merrily flourishes his brass-tipped yard measure up high, a bolt of silk resting on his shoulder.",
-"carry": "Silk bolts under left arm, yard measure in right"
+"carry": "Silk bolts under left arm, yard measure in right",
+"rest": "He snores on his back, knees drawn up, chest high, his head on a silk bolt.",
+"who": "Chinese man, tall and athletic with broad shoulders and a flat, muscular bare stomach, curled black moustache, thick looped-up braid, cropped violet silk jacket, wide mint trousers, curled-toe shoes."
 },
 "easterner-man/negotiation-5": {
 "a": "He stoops over a salt sack in his arm, wooden scoop dug inside, before one icy step, unhurried.",
 "b": "He sweeps the wooden scoop out sideways, white salt fanning across the icy step, quietly content.",
 "other": "",
 "rest": "He lolls on one elbow against a salt sack, dried fish drooping from his lips, dozing.",
-"leisure": "He sits over a palm-sized go board, patiently waiting for his own next move."
+"leisure": "He sits over a palm-sized go board, patiently waiting for his own next move.",
+"who": "Japanese man, lean and long-limbed with tight, wiry muscle, messy brown bun, full soft beard, loose sea-foam and cream striped robe, faded red fringed shawl, straw sandals."
 },
 "easterner-man/polearm-1": {
 "who": "Korean man, tall and broad-shouldered, jade helmet with two short horns and brass dragon brow, jade-scaled coat, crimson trousers, long crimson spear with a crescent-winged blade",
@@ -6132,9 +6269,12 @@
 "grip": "both hands"
 },
 "easterner-man/polearm-2": {
-"a": "He grips his war fork low, a thrall dangling by his belt from the prongs, grinning.",
-"b": "He heaves the war fork high overhead, the dangling thrall kicking at the sky, roaring gleefully.",
-"other": "thrall"
+"a": "He grips his war fork low, a skinny thrall dangling by his belt from the prongs, grinning.",
+"b": "He heaves the war fork high overhead, the dangling skinny thrall kicking at the sky, roaring gleefully.",
+"other": "thrall",
+"celebrate": "He leans back and drums on his hard, flat stomach with both palms, roaring with laughter.",
+"talk": "He bares his hard, flat stomach and points proudly at its claw scars, telling their tale.",
+"who": "Chinese steppe raider, a tall, lean man with hard, wiry muscle and long limbs, many beaded black braids, long moustache, two-pronged war fork"
 },
 "easterner-man/polearm-3": {
 "a": "He balances a striped paper ball between the side blades of his upright spear, knees bent, winking.",
@@ -6425,6 +6565,13 @@
 "other": "",
 "celebrate": "He makes the puzzle lock unfold into a tiny staircase between his palms, eyes quietly triumphant."
 },
+"easterner-man/thrall-crafting-5": {
+"idle": "He carries the wooden cradle against his broad chest in both arms, humming with a wistful smile.",
+"rest": "He sits rubbing his flat stomach, cheeks full of steamed bun, sleepy and content.",
+"surprised": "He wraps both arms round his broad bared chest, his tunic in rags, blushing and wide-eyed.",
+"torn": "the tunic front ripped open over the chest and stomach, one wide sleeve gone, one trouser leg split to the thigh",
+"who": "Chinese man, tall, athletic and broad-shouldered with a flat firm stomach, greying combed-back dark hair, a trimmed beard, a loose wood-brown tunic and a carved wooden cradle"
+},
 "easterner-man/thrall-doctor-2": {
 "rest": "He sits on his upturned washtub, a folded towel steaming on his head, gruffly at ease."
 },
@@ -6432,7 +6579,8 @@
 "rest": "He has fallen asleep sitting, a full spoon halfway to his mouth, head tilting gently sideways."
 },
 "easterner-man/thrall-intimidation-1": {
-"rest": "He sleeps sitting bolt upright, the key ring hanging from one finger, still smiling thinly."
+"rest": "He sleeps sitting bolt upright, the key ring hanging from one finger, still smiling thinly.",
+"who": "Tall, slender, elegant Japanese man with long straight black hair, one white streak, an open blood-plum kimono, a heavy iron collar and a big key ring."
 },
 "easterner-man/thrall-leadership-2": {
 "angry": "He stands rigidly at attention, blowing one endless furious blast on his whistle, cheeks scarlet."
@@ -6538,6 +6686,9 @@
 "other": "",
 "celebrate": "He spreads his long sleeves and chuckles softly, a pair of loquats hung over each ear."
 },
+"easterner-man/thrall-negotiation-1": {
+"who": "Korean man, chubby and soft all over with a big round bare belly, short brushed-up black hair, deep dimples, open patched hemp shirt, square wooden rice measure."
+},
 "easterner-man/thrall-ranged-1": {
 "a": "He holds both matchlock pistols upright under his chin, cheeks puffed over their smouldering match cords, bitter.",
 "b": "He blows hard across both pistols, the match cords flaring orange and spitting sparks, sneering.",
@@ -6565,7 +6716,8 @@
 "easterner-man/thrall-ranged-5": {
 "a": "He holds out a fistful of steel needles, only their tops showing, to a reaching gambler, slyly amused.",
 "b": "He spreads the needles into a wide fan, all equally long, as the gambler clutches his head, smirking.",
-"other": "gambler"
+"other": "gambler",
+"who": "Chinese man, sleek, slender and long-legged, with smoky brown hair, a long fringe over one cheek, a thin nape braid and a fan of long steel needles"
 },
 "easterner-man/thrall-roguery-1": {
 "rest": "He kneels slumped forward with his forehead on the cool sake flask, groaning and grinning."
@@ -6583,6 +6735,13 @@
 },
 "easterner-man/thrall-smithing-1": {
 "rest": "He perches on an upturned crate, shovelling noodles from his iron pan with chopsticks, tired and satisfied."
+},
+"easterner-man/thrall-smithing-2": {
+"attack": "He swings the sledgehammer sideways to the right at full reach, chest first, moustache blown out.",
+"celebrate": "He throws both arms up and bounces his big chest muscles, laughing under his moustache.",
+"leisure": "He pats a little hand drum held against his broad chest, humming happily.",
+"torn": "the smock split open from neck to waist, the apron strings snapped, one trouser knee ripped wide",
+"who": "Korean man, tall and athletic with massive arms, broad shoulders and a flat firm stomach, small tight black topknot, thick moustache, heavy hide apron, long sledgehammer"
 },
 "easterner-man/thrall-smithing-4": {
 "leisure": "He makes his iron gauntlet walk like a crab across his round breastplate, chuckling warmly."
@@ -6615,7 +6774,7 @@
 "b": "He tilts the cup with his wrist and the ghost flame bends to sip, glowing brighter, secretly tender.",
 "other": "",
 "leisure": "He holds a fan of flower cards close, smirking as the ghost flame peeks over his shoulder.",
-"who": "Korean man of lean-waisted, strong-shouldered build, with long loose dark purple hair, wide rainbow-striped sleeves, iron chains, a white paper-streamer spirit wand and a pale ghost flame.",
+"who": "Korean man of slim, willowy, narrow-waisted build, with long loose dark purple hair, wide rainbow-striped sleeves, iron chains, a white paper-streamer spirit wand and a pale ghost flame.",
 "idle": "He rustles the paper-streamer wand beside his ear, smirking wearily, as the ghost flame leans in to listen.",
 "angry": "He crushes the wand's paper streamers still in his fist and glares sideways, lip curled."
 },
@@ -6623,7 +6782,8 @@
 "rest": "He kneels low over a tiny twig fire, cuffed hands spread to its warmth, quietly tired."
 },
 "easterner-man/thrall-survival-2": {
-"rest": "He sleeps enthroned against a boulder, chin high and hands on his knees, snoring majestically."
+"rest": "He sleeps enthroned against a boulder, chin high and hands on his knees, snoring majestically.",
+"who": "Japanese man, a tall, slender, graceful mountain god with floor-length autumn-orange hair, a gold maple leaf ornament and an iron chain wound round his chest"
 },
 "easterner-man/thrall-survival-3": {
 "rest": "He sleeps squatting on his heels, net round his shoulders like a shawl, smiling contentedly.",
@@ -6694,7 +6854,7 @@
 "a": "He holds the chained black sword upright in its scabbard before a wide-eyed thrall, quietly patient.",
 "b": "He tilts its smoking guard to the thrall's ear, the thrall clamping both hands over his mouth, quietly patient.",
 "other": "thrall",
-"who": "Korean man, tall, broad-shouldered and muscular, long black hair tied low, faded-indigo overcoat, long black sheathed sword chained to his wrist",
+"who": "Korean man, tall, slender and graceful with a narrow waist, long black hair tied low, faded-indigo overcoat, long black sheathed sword chained to his wrist",
 "idle": "He stands calmly, holding the sheathed black sword upright, his thumb pressing the hilt firmly shut.",
 "sad": "He kneels with bowed head, drawing his overcoat over the scabbard in his arms.",
 "leisure": "He folds a small paper crane between his fingertips, barely smiling, the sheathed sword under his arm.",
@@ -7169,13 +7329,14 @@
 "other": "hungry ghost",
 "angry": "She slams a big lump of dough down from overhead with both hands, teeth bared, furious.",
 "leisure": "She squats beside a small clay kimchi jar, lifting its lid for one blissful sniff.",
-"who": "Korean woman, heavy-set and round-bellied, with brown braids pinned over the crown, a broad linen apron and a big iron cauldron lid-shield.",
+"who": "Korean woman, wide-hipped with full, strong thighs, a clear waist and a flat stomach, with brown braids pinned over the crown, a broad linen apron and a big iron cauldron lid-shield.",
 "idle": "She sips from her ladle, her lid-shield propped on her hip, smiling warmly at the viewer.",
 "rest": "She sits slumped against her upright lid-shield, gnawing a rice crust, tired and content.",
 "celebrate": "She dances a heavy jig on one foot, waving her lid-shield high overhead, beaming.",
-"windup": "She leans far back to the left, belly out, her lid-shield swung high behind her head, grinning.",
-"attack": "She barges to the right belly-first, slamming her lid-shield out in front of her, shouting merrily.",
-"carry": "Iron lid-shield on right arm, ladle in sash"
+"windup": "She leans far back to the left, hips out, her lid-shield swung high behind her head, grinning.",
+"attack": "She barges to the right hip-first, slamming her lid-shield out in front of her, shouting merrily.",
+"carry": "Iron lid-shield on right arm, ladle in sash",
+"sad": "She hunches over her soup bowl, crying big tears into it, her ladle drooping."
 },
 "easterner-woman/faith-3": {
 "a": "She sets her stone chisel at the top of the dark willow-carved tablet, head bowed, mournful.",
@@ -7333,7 +7494,11 @@
 "a": "She stoops to a wicker cage of three white pigeons, turning a key from her great iron ring, gentle.",
 "b": "She swings the cage door wide, the three white pigeons fluttering up past her face, warmly smiling.",
 "other": "",
-"rest": "She squeezes onto a tiny stool and rubs one enormous bare foot, sighing contentedly."
+"rest": "She perches on a tiny stool and rubs one tired bare foot, sighing contentedly.",
+"angry": "She stands firm as a door, both fists on her hips, frowning down sternly.",
+"idle": "She cups her glowing lantern in both hands, smiling softly down at it.",
+"talk": "She bends forward and holds out one open hand to the right, coaxing gently.",
+"who": "Tall Korean woman with wide hips, full sturdy thighs, a neat belted waist and a flat stomach, one thick dark braid, shaggy fur mantle, cream apron."
 },
 "easterner-woman/leadership-1": {
 "rest": "She sits on her enlistment book, slurping noodles off her drum top, her smile switched off."
@@ -7472,7 +7637,10 @@
 "rest": "She reclines against a rough boulder, a cool slice of jade laid over each closed eye."
 },
 "easterner-woman/mining-4": {
-"sad": "She stands bowed with both palms pressed up overhead, propping up nothing, tears rolling down."
+"sad": "She stands bowed with both palms pressed up overhead, propping up nothing, tears rolling down.",
+"surprised": "She hops with knees together, tugging her torn bib down over her flat stomach, squeaking.",
+"torn": "the work bib hanging by one strap, the undershirt ripped at the waist, one legging split",
+"who": "Japanese woman, sturdy and shapely with capable shoulders, a trim waist, flat stomach, wide hips and thick muscular thighs; glossy black bob with rounded bangs, oatmeal work bib, great iron-banded wooden mallet."
 },
 "easterner-woman/mining-5": {
 "a": "She squats beneath her bamboo carrying pole, a brimming water bucket on the ground at each end, resolute.",
@@ -7732,7 +7900,10 @@
 "b": "She leans back, the old pedlar popping up barefoot, two boots left standing in the mud, smiling kindly.",
 "other": "old pedlar",
 "rest": "She kneels at her stone block as if at a table, eating a big rice ball, content.",
-"leisure": "She keeps a paper-tasselled shuttlecock bouncing on the side of her foot, softly delighted."
+"leisure": "She keeps a paper-tasselled shuttlecock bouncing on the side of her foot, softly delighted.",
+"attack": "She shoves the stone block far out to the right with both hands, her strong hips behind it.",
+"sad": "She crouches behind her small stone block, far too tall to hide, peeking over it unhappily.",
+"who": "Korean woman, tall, with full strong thighs, wide hips, a clear waist and a flat stomach, one very thick waist-long dark brown braid, squared pale stone block"
 },
 "easterner-woman/thrall-athletics-3": {
 "a": "She stands on a tiny log raft beside a crate, long pole reaching far forward into water, dreamy.",
@@ -8305,7 +8476,8 @@
 "other": ""
 },
 "elf-man/cooking-3": {
-"rest": "He sits slumped against his warm stockpot, its lid tipped over his eyes, snoring softly."
+"rest": "He sits slumped against his warm stockpot, its lid tipped over his eyes, snoring softly.",
+"who": "Chubby, soft elf man with a big round belly, full cheeks and plump arms, rosy skin, tight ginger curls, drowsy green eyes, sage-green knit jumper, red neckerchief, long wooden ladle."
 },
 "elf-man/cooking-4": {
 "a": "He stoops to a single white rose, silver tongs closing on a fat green caterpillar, frowning.",
@@ -8327,7 +8499,8 @@
 "rest": "He sits beside his little steam box, eating dumplings cooked among the planks, humming contentedly."
 },
 "elf-man/crafting-5": {
-"celebrate": "He balances on one foot, pulling a tiny flag from a secret drawer in his heel, gleeful."
+"celebrate": "He balances on one foot, pulling a tiny flag from a secret drawer in his heel, gleeful.",
+"who": "Elf man, slender and lithe with a narrow waist, golden skin, jaw-length auburn waves, pointed ears with brass hoops, open peacock-blue waistcoat over a smooth bare chest, brass puzzle lock."
 },
 "elf-man/crossbow-1": {
 "a": "He bows deeply to a sweating thrall, tall buckled hat held out, crossbow on his back, smiling politely.",
@@ -8353,7 +8526,12 @@
 "a": "He holds his leaf-carved crossbow beside one long ear, finger hooked under the taut string, frowning.",
 "b": "He lets the string snap, leaning his ear closer as it quivers in a blur, grudgingly proud.",
 "other": "",
-"celebrate": "He strums his crossbow across his belly like a lute, beard flung high, singing proudly."
+"celebrate": "He strums his crossbow across his waist like a lute, beard flung high, singing proudly.",
+"attack": "He charges shoulder first to the right, ramming the crossbow's stock forward at full reach, roaring.",
+"surprised": "He reels back from his crossbow's snapped, whipping string, elbows flying out, mouth gaping.",
+"torn": "jerkin ripped open over the hard stomach, shirt split, one sleeve in ribbons",
+"who": "Lean, wiry elf man with a flat, hard stomach and ropy forearms, thick square-cut grey-brown beard, hooked nose, pointed ears, broad tool belt.",
+"windup": "He leans far back to the left, chest thrust out, crossbow raised behind his shoulder, scowling."
 },
 "elf-man/crossbow-4": {
 "a": "He points one straight arm at the ground, a thrall lying flat before him, face blank.",
@@ -8407,6 +8585,9 @@
 "b": "He tips the can, sprinkling the dragon's mossy spines while its amethyst eyes drift shut, peaceful.",
 "other": "",
 "rest": "He sits buried to the waist in warm earth his stone dragon heaps over him, sighing peacefully."
+},
+"elf-man/draconic-3": {
+"who": "A sleek, slender, long-legged elf man with fair skin, swept-back silver-blue hair, a skintight violet-blue riding suit, goggles, and an eagle-sized storm drake."
 },
 "elf-man/draconic-4": {
 "a": "He sweeps the jade pearl high on one arm, the golden dragon spiralling up after it, triumphant.",
@@ -8471,7 +8652,8 @@
 "a": "He kneels before a snail on a toadstool, holding his green briar lance upright, deadly solemn.",
 "b": "He lowers the lance's white thorn to the snail's shell, rose-pink thorns blooming round it, reverently serious.",
 "other": "",
-"rest": "He sits very upright beneath a huge leaf draped over his lance like a tent, solemnly weary."
+"rest": "He sits very upright beneath a huge leaf draped over his lance like a tent, solemnly weary.",
+"who": "Elf man, tall and slender with a narrow waist and long legs, long straight pale pink hair, white bark plate armour with deep pink roses, twisted green briar lance."
 },
 "elf-man/faith-1": {
 "a": "He raises his staff upside down over a stone basin, its red sun disc glowing, burning-eyed.",
@@ -8544,7 +8726,10 @@
 "b": "He sweeps the staff across, and the snow rolls aside from green grass and small flowers, kindly smiling.",
 "other": "",
 "leisure": "He cups a small hollow snow lantern in his mitts, watching its candle glow, softly delighted.",
-"rest": "He sits on a snowy stump, wringing meltwater out of his long beard, tired but kindly."
+"rest": "He sits on a snowy stump, wringing meltwater out of his long beard, tired but kindly.",
+"celebrate": "He rocks back with laughter, both mitts holding his firm, flat stomach.",
+"torn": "coat burst open over the hard chest and flat stomach, one sleeve ripped off, trousers in tatters",
+"who": "Very tall, athletic, broad-shouldered elf man with a full white beard, bushy brows, honey-coloured wool coat with fleece hood and a thick crosspiece staff"
 },
 "elf-man/holy-1": {
 "a": "He holds a small red demon by the scruff above a wooden tub of glowing holy water, glowering.",
@@ -8562,7 +8747,7 @@
 "other": "",
 "rest": "He sits on his winged helm, knees wide, breaking a loaf of bread, smiling warmly.",
 "leisure": "He plays chess alone on a small pocket board in his palm, chin in hand, amused.",
-"who": "Elf man, tall and broad-shouldered, long pale copper hair, silver helm with one broken wing, pale gold plate, long torn storm-blue cape, silver longsword",
+"who": "Elf man, tall, slender and long-legged, long pale copper hair, silver helm with one broken wing, pale gold plate, long torn storm-blue cape, silver longsword",
 "idle": "He rests his longsword across his armoured shoulders, cape thrown back, smiling with quiet defiance.",
 "sad": "He reads a long, worn paper roll of names, head bowed, one hand on his heart.",
 "talk": "He holds out an open hand, sword lowered in the other, rallying somebody with a warm smile.",
@@ -8843,12 +9028,17 @@
 "b": "He bows low with one hand on his heart, and the old bear bends clumsily with him, delighted.",
 "other": ""
 },
+"elf-man/roguery-4": {
+"who": "Chubby elf man with soft plump arms, full cheeks and a big round bare belly, full dark beard, silver temples, open emerald silk jacket, old-rose trousers, crystal wine decanter"
+},
 "elf-man/roguery-5": {
 "a": "He clutches a round loaf to his silk chest, nose turned up beside a kneeling beggar, sneering.",
 "b": "He drops his arm, pushing the loaf into the beggar's raised hands, face turned away, secretly smiling.",
 "other": "beggar",
 "rest": "He leans against a pillar, eyes shut, cooling his brow with the silver goblet, his sneer gone.",
-"leisure": "He pushes a rich admirer's gold ring deep into a bread loaf, nose averted, secretly pleased."
+"leisure": "He pushes a rich admirer's gold ring deep into a bread loaf, nose averted, secretly pleased.",
+"torn": "silk tunic slashed open across the smooth chest and flat stomach, one trouser leg ripped away",
+"who": "Elf man, tall and slender with a long smooth bare back and narrow waist, hip-length straight black hair, sleeveless black silk tunic, ruby collar, black folding fan, silver goblet"
 },
 "elf-man/single-weapon-1": {
 "a": "He shakes a leather dice cup by his ear beside a thrall hugging a brick stack, smirking.",
@@ -8879,7 +9069,8 @@
 },
 "elf-man/smithing-5": {
 "surprised": "He gapes at an arrow stuck fast in his copper kettle, knees buckling, apron in ribbons.",
-"rest": "He leans back against his anvil, the warm kettle pressed to his aching shoulder, humming drowsily."
+"rest": "He leans back against his anvil, the warm kettle pressed to his aching shoulder, humming drowsily.",
+"who": "Elf man, tall and athletic with broad shoulders and a flat, firm stomach, warm brown skin, long loose dark curls, a short full beard and a patched copper kettle."
 },
 "elf-man/spirit-nature-1": {
 "a": "He holds his driftwood bowl level over a small stone font, the silver salmon circling above it, serene.",
@@ -8916,7 +9107,7 @@
 "rest": "He snores on his back across a straw bale while three little scarecrows tuck him in."
 },
 "elf-man/spirit-unorthodox-4": {
-"who": "Elf man, tall and broad-shouldered, brown skin, long dark violet high tail, teal full plate, short black cape, three teal wisps holding blades",
+"who": "Elf man, tall, slender and narrow-waisted, brown skin, long dark violet high tail, teal full plate, short black cape, three teal wisps holding blades",
 "idle": "He inspects his nails, one hip cocked, while three wisps hold up his blades, bored.",
 "sad": "He cradles a broken sword across both palms, head bowed, his wisps drooping round him.",
 "leisure": "He sips wine with his little finger out and grimaces, finding fault with it.",
@@ -8938,7 +9129,9 @@
 "elf-man/survival-4": {
 "a": "He sits by a small round well, fishing rod drooping, its line down the shaft, drowsy.",
 "b": "He sits leaning back, rod jerked upright, a dripping old boot dangling above the small well, amused.",
-"other": ""
+"other": "",
+"rest": "He dozes on his back with knees drawn up, hat resting on his flat stomach.",
+"who": "Elf man, lean and wiry with long limbs and a flat, hard bare stomach, tanned skin, messy blond-brown hair, wide shallow reed hat, sea-green loincloth, long woven eel baskets"
 },
 "elf-man/survival-5": {
 "rest": "He sprawls propped on one elbow, letting an old fox steal his bread, too tired to growl.",
@@ -9095,7 +9288,11 @@
 "b": "He slams the staff down on the boulder, and roaring fire shoots from its cracks, glaring proudly.",
 "other": "",
 "angry": "He pounds the basalt head of his staff against his own chest, sparks flying, roaring a challenge.",
-"celebrate": "He blows a fat smoke ring and thrusts his flaming staff through it, bellowing with laughter."
+"celebrate": "He blows a fat smoke ring and thrusts his flaming staff through it, bellowing with laughter.",
+"rest": "He sleeps on his back with his knees drawn up, his flat stomach gently smoking.",
+"surprised": "He clutches his glowing stomach, cheeks bulging and eyes wide, smoke puffing out as his tunic bursts.",
+"torn": "tunic burst open over chest and stomach, its hem ripped to rags around the thighs",
+"who": "Tall, lean elf man with long limbs and tight, sinewy muscle, copper-bronze skin, a long black mane with ember-orange tips, a short black beard and a short staff with a burning stone head."
 },
 "elf-man/thrall-magic-4": {
 "a": "He holds up his round silver mirror, a hand of white light reaching out of the glass, charming smile.",
@@ -9203,10 +9400,17 @@
 "elf-man/thrall-ranged-5": {
 "a": "He holds a glowing ladle level above a small clay mould, bronze hand cannon at his feet, concentrating.",
 "b": "He tips the ladle, and a bright thread of molten bronze pours into the mould, sparks jumping, proud.",
-"other": ""
+"other": "",
+"attack": "He swings round and slams his copper-plated chest to the right, cannon flung out behind him, roaring.",
+"idle": "He rests his bronze hand cannon in the crook of his arm, buffing it with a rag, smiling proudly.",
+"rest": "He sleeps on his back, knees up, hands on his flat stomach, a rag over his face.",
+"torn": "The breastplate hanging by one strap, the jacket torn open over the stomach, one sleeve ripped off",
+"who": "Lean, wiry elf man with roped forearms and a flat stomach, short white crop, thick grey moustache, pointed ears, a copper breastplate and a short bronze hand cannon",
+"windup": "He twists far back to the left, cannon raised high in his right hand, stomach pulled taut."
 },
 "elf-man/thrall-roguery-1": {
-"idle": "He loops his neck chain over one finger like fine jewellery, fan half open, smugly serene."
+"idle": "He loops his neck chain over one finger like fine jewellery, fan half open, smugly serene.",
+"who": "Elf man, tall and exquisitely slim, porcelain-fair, with glossy plum hair loose to his knees, a torn sapphire court coat over a ruffled white shirt and a pale silk fan."
 },
 "elf-man/thrall-roguery-2": {
 "rest": "He kneels neatly and pours himself a cup at last, his polished smile slipping into weariness."
@@ -9259,7 +9463,8 @@
 "other": ""
 },
 "elf-man/thrall-survival-1": {
-"rest": "He dozes enthroned on his upturned fish trap, chained feet in a puddle, chin still regally high."
+"rest": "He dozes enthroned on his upturned fish trap, chained feet in a puddle, chin still regally high.",
+"who": "Elf man, tall, slender and supple with pale bluish skin, waist-long flowing aquamarine hair, a shell neckpiece, a blue-green silk hip drape and roped wrists."
 },
 "elf-man/thrall-survival-3": {
 "rest": "He sits with legs straight out, gnawing dried fish off his harpoon's point, staring at nothing."
@@ -9280,7 +9485,8 @@
 "other": "",
 "rest": "He nods off sitting, legs straight out, his spindle slowly unwinding across his round belly.",
 "angry": "He tugs at a hopeless yarn tangle with both hands and his teeth, crimson and quietly fuming.",
-"leisure": "He strokes a fat little sheep he has rolled from fleece, perched on his knee, smiling bashfully."
+"leisure": "He strokes a fat little sheep he has rolled from fleece, perched on his knee, smiling bashfully.",
+"who": "Elf man, tall, chubby and soft with a big round belly, plump arms and full cheeks, shaggy brown hair, full brown beard, pink ear tips, oversized lumpy wool tunic."
 },
 "elf-man/thrall-tailoring-4": {
 "rest": "He dozes on his back, legs in thick socks propped high on his giant yarn ball, smiling."
@@ -9305,7 +9511,8 @@
 "a": "He holds a flat bronze ring above the knee of a seated thrall, head tilted, pleasant.",
 "b": "He taps the ring down and the seated thrall's leg kicks straight out, knowingly amused.",
 "other": "seated thrall",
-"rest": "He sits with his head tipped back, squeezing soothing drops into his tired yellow eye, mouth ajar."
+"rest": "He sits with his head tipped back, squeezing soothing drops into his tired yellow eye, mouth ajar.",
+"who": "Tall, slender, long-legged elf man with long silver-brown hair over one shoulder, one yellow and one clouded white eye, and a wide-sleeved dove-blue gown-coat."
 },
 "elf-man/two-handed-graceful-1": {
 "a": "He raises two fingers, his pearl-hilted sword hovering high above a single falling blossom, dreamy.",
@@ -9525,7 +9732,15 @@
 "elf-woman/athletics-4": {
 "a": "She crouches in her leather shoulder straps, a scout with a splinted leg seated on the wooden cradle, calm.",
 "b": "She rises to her full height, the scout lifted high on the cradle and clinging on, smiling gently.",
-"other": "scout"
+"other": "scout",
+"attack": "She bumps her wide hip out to the right, both arms flung back, braid streaming behind her.",
+"carry": "Cradle on the back, both hands clasped over the stomach",
+"celebrate": "She claps tiny claps beneath her chin, shoulders raised, ears perked, eyes crinkled shut.",
+"idle": "She crouches and shades a small snail with one cupped hand, smiling softly.",
+"sad": "She sits hunched on the ground, rolling one small pebble between her palms, eyes lowered.",
+"surprised": "She curls protectively around her middle on tiptoe, braid flying up, eyes wide, holding her breath.",
+"who": "Elf woman, very tall, with long full thighs, wide hips, a trim waist, a flat stomach and firm arms, rosy, one long light brown braid, mauve tunic, wooden carrying cradle on her back.",
+"windup": "She leans far back to the left, hips drawn in, both arms raised behind her, cheeks puffed."
 },
 "elf-woman/athletics-5": {
 "a": "She dips one hand deep into the canvas sling of barley seed at her hip, beaming.",
@@ -10005,7 +10220,8 @@
 "elf-woman/melee-unorthodox-2": {
 "a": "She swings her giant oak paddle back beside a thrall rolled upright in a dusty rug, head poking out, cheerful.",
 "b": "She whacks the rug with the paddle's flat, dust bursting out, the rolled-up thrall sneezing, thoroughly satisfied.",
-"other": "thrall"
+"other": "thrall",
+"who": "Elf woman, sturdy and curvaceous with a snug waist, flat stomach, broad hips, ample firm thighs and toned arms, light brown bob under a tomato-red headscarf, broad apron, giant oak washing paddle."
 },
 "elf-woman/melee-unorthodox-3": {
 "a": "She holds both open steel fans drawn back beside a thrall balancing a card tower on a tray, smiling.",
@@ -10405,7 +10621,9 @@
 "a": "She grips a squat stone gargoyle by one horn, jamming her soapy brush into its fanged mouth, scowling.",
 "b": "She still grips the gargoyle's horn, brush yanked back past her shoulder, suds flying from its fangs, grumbling.",
 "other": "",
-"angry": "She slams her brush down into the pail so hard that suds burst around her, bellowing."
+"angry": "She slams her brush down into the pail so hard that suds burst around her, bellowing.",
+"rest": "She dozes sitting on her upturned pail, arms folded across her waist, chin sunk, still frowning.",
+"who": "A wide-hipped, full-thighed elf woman with a clear waist, a flat stomach and toned arms, brick-red topknot, long pointed ears, broad white apron and wooden clogs."
 },
 "elf-woman/thrall-doctor-2": {
 "rest": "She sits with her legs tucked sideways, cutting a long loaf into perfectly even slices, tired."
@@ -10531,7 +10749,9 @@
 },
 "elf-woman/thrall-mining-3": {
 "idle": "She carries her huge coal basket on one shoulder as lightly as a pillow, smiling shyly.",
-"leisure": "She plaits a tiny basket out of straw with her big, careful fingers, quietly delighted."
+"leisure": "She plaits a tiny basket out of straw with her strong, careful fingers, quietly delighted.",
+"torn": "the tunic at one shoulder and the waist, the skirt up one thigh",
+"who": "Elf woman, strikingly tall, with a drawn-in waist, broad hips and mighty rounded thighs, freckled golden skin, heavy brown braid, flour-sack tunic, timber coal cart"
 },
 "elf-woman/thrall-nature-1": {
 "a": "She bends over a giant half-buried turnip, both fists round its thick green leaves, grinning.",
@@ -10880,6 +11100,11 @@
 "other": "",
 "rest": "He sits pinned under his wolf, sprawled across his lap like a heavy blanket, wearily grinning."
 },
+"northerner-man/animal-companion-4": {
+"celebrate": "He drums on his bare flat stomach, laughing loudly, while the eagle flaps above him.",
+"rest": "He naps on his back with knees drawn up, the eagle roosting on his flat stomach.",
+"who": "Nordic man, slim and wiry with tight, hard muscle, full light red beard, orange knitted cap, open striped shirt and a white-tailed sea eagle."
+},
 "northerner-man/animal-handling-1": {
 "a": "He leans back on his planted crook in curling fog, chest swelling with a huge breath, stern.",
 "b": "He leans out over the crook, one hand cupped at his mouth, bellowing the fog apart, fierce.",
@@ -10892,7 +11117,9 @@
 },
 "northerner-man/animal-handling-2": {
 "leisure": "He kneels and plaits a shaggy old goat's long beard with great care, grinning.",
-"surprised": "He hugs his pail to his chest as a billy goat tears off his shirt, aghast."
+"surprised": "He hugs his pail to his chest as a billy goat tears off his shirt, aghast.",
+"torn": "the checked shirt ripped open over chest and stomach, one brace snapped, a trouser leg ripped",
+"who": "Nordic man, rangy and wiry with long limbs and lean, hard muscle, short ginger-blond curls, full curly beard, checked shirt with braces, wooden milking pail."
 },
 "northerner-man/animal-handling-3": {
 "idle": "He warms the bridle's cold bit between both hands, breathing on it, with a kind smile.",
@@ -10916,12 +11143,17 @@
 "attack": "He bonks the tuning fork down far to the right, face turned away, eyes squeezed shut.",
 "carry": "Tuning fork cupped silent in both hands"
 },
+"northerner-man/artistry-4": {
+"who": "Nordic man, tall and slender with slim arms, a narrow waist and long legs, ice-blond hair swept over one eye, black leather waistcoat, dark violin and slender bow."
+},
 "northerner-man/artistry-5": {
 "a": "He kneels by a small smoking campfire, pulling the handles of a hand bellows wide apart, weary.",
 "b": "He squeezes the hand bellows shut, and the small campfire leaps up bright before him, dryly amused.",
 "other": "",
 "rest": "He straddles a chair back to front, arms and chin hung over its back, utterly spent.",
-"leisure": "He lays out worn playing cards on his closed squeezebox, drily catching himself cheating."
+"leisure": "He lays out worn playing cards on his closed squeezebox, drily catching himself cheating.",
+"idle": "He rests his closed squeezebox on one raised knee like a shelf, smiling a tired, crooked smile.",
+"who": "Slavic man, spare and wiry with a flat hairy bare stomach, tousled greying dark hair, salt-and-pepper stubble, puffed blue sleeves, and a small wooden squeezebox."
 },
 "northerner-man/athletics-1": {
 "a": "He reaches far forward along a propped birch pole, a two-handled drawknife set on its bark, calm.",
@@ -10984,9 +11216,16 @@
 "other": "",
 "leisure": "He folds a finished contract into a small paper crow, sitting very straight, faintly satisfied."
 },
+"northerner-man/bow-4": {
+"attack": "He whacks the yew bow down to the right like a cudgel, lunging shoulder first, grinning scornfully.",
+"surprised": "He dangles upside down from a rope snare round one ankle, arms flailing, stomach bare, dumbfounded.",
+"torn": "the brigandine ripped open over chest and stomach, one green sleeve torn off, one trouser leg shredded",
+"who": "Slavic man, lean and wiry with hard, sinewy arms and a narrow waist, swept-back dark-blond hair, long stubble, patched brown leather brigandine, hare-grey fur collar, heavy yew bow."
+},
 "northerner-man/cooking-1": {
 "angry": "He brandishes a smoked fish by its tail like a club, red-faced and bellowing.",
-"talk": "He wafts the smell of his little fish rack to the right with one hand, chatting eagerly."
+"talk": "He wafts the smell of his little fish rack to the right with one hand, chatting eagerly.",
+"who": "Nordic man, soft and chubby with a big round belly and full cheeks, full round wheat-blond beard, white kerchief on his head, roomy sea-blue smock, rosy cheeks"
 },
 "northerner-man/cooking-2": {
 "rest": "He squats flat-footed, cooling the back of his neck with his iron ladle, quietly relieved."
@@ -11029,6 +11268,12 @@
 "other": "",
 "rest": "He squats before a small clockwork fan, spectacles pushed up, hair blowing back, blissfully relieved."
 },
+"northerner-man/crossbow-3": {
+"idle": "He leans back lazily with the arbalest propped upright on his hip, chewing a long straw.",
+"rest": "He sleeps sitting up, head tipped back and mouth open, his bolt case balanced on his lap.",
+"torn": "the plated coat split open over the stomach, one quilted sleeve gone, trousers ripped at the knee",
+"who": "Nordic man, tall, lean and wiry with long, hard-muscled arms, with a messy flame-red shag and full beard, a sleeveless brick-red coat of steel plates and a heavy steel arbalest"
+},
 "northerner-man/crossbow-4": {
 "a": "He bends over a sleeping bandaged soldier, gripping the blanket at his waist, huge crossbow slung, scowling.",
 "b": "He draws the blanket up to the sleeping bandaged soldier's chin, huge crossbow slung, scowling tenderly.",
@@ -11044,7 +11289,11 @@
 "northerner-man/dark-3": {
 "a": "He grips a shrieking wooden mask above a bronze bowl of black flames, sneering.",
 "b": "He shoves the mask into the flames, its dark curse coiling up his own arm, bitterly wincing.",
-"other": ""
+"other": "",
+"celebrate": "He raises the flaming bowl high in a toast, chest out, smirking with one corner of his mouth.",
+"rest": "He dozes on his back, knees drawn up, a bowl of snow balanced on his flat stomach.",
+"surprised": "He staggers back as a black flame bursts his sash, the collar knocked down over his eyes.",
+"who": "Slavic man, lean and whipcord-muscled with long limbs and a flat hairy stomach, thick grey-streaked black beard, broad bronze collar, open purple robe and bowl of black flames."
 },
 "northerner-man/dark-4": {
 "a": "He lowers his notched longsword, three misty shadow knights behind him lowering theirs, weary.",
@@ -11100,8 +11349,11 @@
 "a": "He holds a round copper kettle under a limp, crumpled wizard hat on a wooden stand, grinning.",
 "b": "He tips the kettle up and a burst of steam pops the wizard hat tall and pointed, jolly.",
 "other": "",
-"rest": "He snores sitting spread-legged, the warm kettle puffing steam on top of his round belly, content.",
-"celebrate": "He kicks out one leg from a deep squat, kettle steaming on his head, roaring happily."
+"rest": "He snores sitting spread-legged, the warm kettle puffing steam in his lap, content.",
+"celebrate": "He kicks out one leg from a deep squat, kettle steaming on his head, roaring happily.",
+"attack": "He drives his broad chest forward and thrusts the kettle far out to the right, roaring happily.",
+"idle": "He pats his firm, flat stomach and holds his steaming kettle up high, beaming proudly.",
+"who": "Slavic man, tall and strapping with wide shoulders and a firm, flat stomach, cropped brown hair, short bright green shoulder cape, round copper kettle, wooden clogs"
 },
 "northerner-man/elemental-3": {
 "a": "He tilts his red fan high, guiding a thread of rain into a small floating kettle, composed.",
@@ -11143,7 +11395,8 @@
 "a": "He holds a pink light ribbon looped loosely round the uneasy merchant's outstretched wrist, politely smiling.",
 "b": "He draws the ribbon tight with two fingers, its snowflake seal flashing as the merchant flinches, silkily smug.",
 "other": "uneasy merchant",
-"rest": "He lounges sideways on a heap of snow, pressing a cool snowflake seal to his tired brow."
+"rest": "He lounges sideways on a heap of snow, pressing a cool snowflake seal to his tired brow.",
+"who": "Slavic man, tall, slim and graceful with a narrow waist, with long straight ash-silver hair past his chest, a fur-edged frost-blue kaftan and glowing pink ribbons."
 },
 "northerner-man/fae-4": {
 "a": "He swings a broom back as a smoky little imp claws at his ivy-wrapped brass lantern, growling.",
@@ -11181,7 +11434,11 @@
 "northerner-man/fire-2": {
 "a": "He crouches with the huge drinking horn hugged upright to his chest, small flames licking its rim, gleeful.",
 "b": "He springs tall, thrusting the horn overhead as fire roars straight up out of sight, bellowing with joy.",
-"other": ""
+"other": "",
+"idle": "He hugs his huge smoking drinking horn against his broad chest, grinning contentedly.",
+"rest": "He lies curled on his side, scratching his flat stomach and yawning out a tiny flame.",
+"surprised": "He hiccups a big puff of black smoke, clutching his stomach, cross-eyed with shock.",
+"who": "Nordic man, towering and athletic with huge shoulders and a flat, hard-muscled stomach, wild orange mane, two thick beard braids with bone rings, huge gold-banded drinking horn"
 },
 "northerner-man/fire-3": {
 "a": "He steadies his long blowpipe and pinches the glowing bubble at its end with small tongs, concentrating.",
@@ -11217,6 +11474,9 @@
 "b": "He slams the gauntlets down and tall shields of blue ice shoot up before him, unmoved.",
 "other": ""
 },
+"northerner-man/frost-2": {
+"who": "Nordic man, big, chubby and softly round all over, with a large plush belly and full cheeks, with fluffy blond hair and full beard, sky-blue knitted cap and mittens, and a berry-pink quilted coat"
+},
 "northerner-man/frost-3": {
 "a": "He grips one of several long ice darts stuck in an upright, frosted log, coin purse at his belt, narrow-eyed.",
 "b": "He yanks the ice dart free and holds it up to the light, checking its point, coldly satisfied.",
@@ -11250,7 +11510,8 @@
 "other": "",
 "leisure": "He spins a small golden barrier on one fingertip like a plate, amazed at himself.",
 "surprised": "He clutches his ripped robe round his belly, gaping, as golden shards of his barrier scatter.",
-"rest": "He snores draped backwards over his round golden barrier, belly up, arms dangling, blissful."
+"rest": "He snores draped backwards over his round golden barrier, belly up, arms dangling, blissful.",
+"who": "Soft, chubby young adult Slavic man with a big round belly, full cheeks and plump arms, fluffy brown hair, rosy cheeks, cream quilted breastplate and one oversized golden pauldron."
 },
 "northerner-man/intimidation-1": {
 "rest": "He lounges with one leg over the chair arm, a goblet dangling from his fingers, languid.",
@@ -11318,7 +11579,16 @@
 "a": "He lifts the copper lid as cyan lightning leaps from the stout glass jar, hair on end, gleeful.",
 "b": "He slams the copper lid down with both hands, cyan lightning squashed inside the jar, laughing wildly.",
 "other": "",
-"rest": "He snores face down across a tall stack of books, glowing jar beside him, hair drifting upward."
+"rest": "He snores face down across a tall stack of books, glowing jar beside him, hair drifting upward.",
+"idle": "He cradles the glowing jar against his lean chest, tapping the glass with one finger, smiling dreamily.",
+"surprised": "He sits stuck in the ruins of his coat, holding the jar before his bare flat stomach, gasping.",
+"who": "Slavic man, slight and wiry with thin, strong arms, frizzy dark blond hair knot with copper pins, grey scholar's coat, glowing glass lightning jar"
+},
+"northerner-man/lore-1": {
+"attack": "He charges chest first to the right, thrusting the long quill like a lance, roaring happily.",
+"rest": "He sits leaning back on one strong arm, fanning his sweaty face with the open hero book.",
+"torn": "the striped hose split down both thighs, the doublet burst open over his chest",
+"who": "Nordic man, tall and athletic with broad shoulders and a flat, firm stomach, thick curly light blond mop, short blond beard, round brass spectacles, long goose quill"
 },
 "northerner-man/lore-2": {
 "rest": "He sits stiffly, scroll case across his knees, wearily rubbing the marks his spectacles left on his nose.",
@@ -11432,6 +11702,12 @@
 "angry": "He roars into a hollow pumpkin held up to his mouth, ears scarlet, shaking with rage.",
 "rest": "He sprawls in his wheelbarrow among the pumpkins, legs hanging over the front, snoring loudly."
 },
+"northerner-man/negotiation-1": {
+"celebrate": "He tosses a torn-up debt note high overhead like confetti, chest out, laughing gruffly.",
+"surprised": "He grabs his slipping sash with both hands, his kaftan flying wide open, sputtering and blushing.",
+"torn": "kaftan ripped open from collar to hem, both sleeves in tatters, sash hanging loose",
+"who": "Slavic man, lean and wiry with long limbs, receding dark brown hair, a full beard in two thick points, a hooked nose and a long moss-green kaftan."
+},
 "northerner-man/negotiation-2": {
 "leisure": "He ties a big red bow round a small wrapped present, beaming with fatherly pride.",
 "rest": "He sits bundled to the beard in his finest furs, nodding off like a contented bear."
@@ -11449,7 +11725,11 @@
 "northerner-man/polearm-2": {
 "a": "He shields a straw commander in a red cape, striped lance drawn back at his hip, proud.",
 "b": "He thrusts the striped lance forward past the straw commander, free arm still shielding it, fiercely loyal.",
-"other": ""
+"other": "",
+"angry": "He shoves forward chest-first, fists balled low, scarlet in the face and glaring.",
+"rest": "He sits slumped on the ground, breastplate straps undone, long legs stretched out, sighing with relief.",
+"talk": "He spreads both arms wide to welcome an old comrade, chest forward, laughing warmly.",
+"who": "Slavic man, slim and sinewy with long legs and hard, lean muscle, shaved head with one long dark scalp lock, thick long moustache, crimson coat, striped lance"
 },
 "northerner-man/polearm-3": {
 "a": "He hooks his bill over the shield of a paper-crowned straw king, smirking.",
@@ -11467,7 +11747,8 @@
 "a": "He fans picture cards face-down before a nervous thrall, bolas looped at his belt, grinning slyly.",
 "b": "He flourishes a skull card and holds out an open palm, the thrall gasping, his grin greedy.",
 "other": "thrall",
-"leisure": "He lies on his belly, stacking coins into a tower as high as his nose, gleeful."
+"leisure": "He lies on his belly, stacking coins into a tower as high as his nose, gleeful.",
+"who": "A Nordic man, slim and wiry with long, nimble limbs, mint turban over red-blond curls, short curly beard, violet fringed shawls and copper coin belt."
 },
 "northerner-man/ranged-unorthodox-3": {
 "a": "He leans forward gripping his tarred rope, a thrall clinging to it neck-deep in the moat, haunted.",
@@ -11692,7 +11973,9 @@
 "b": "He sweeps the scythe low across his body, the tall reeds toppling in a row, softly homesick.",
 "other": "",
 "rest": "He sleeps on his belly along a short log, one arm trailing as if in water, peaceful.",
-"leisure": "He lashes twigs into a tiny raft with a strand of hemp, smiling to himself."
+"leisure": "He lashes twigs into a tiny raft with a strand of hemp, smiling to himself.",
+"torn": "the canvas jerkin burst open over chest and flat stomach, one trouser leg ripped to the thigh",
+"who": "Slavic man, rangy and lean with long, hard-muscled arms, with chin-length dark ash hair, thick drooping moustache, pale canvas jerkin, green shoulder pads and a hemp hauling rope."
 },
 "northerner-man/thrall-athletics-5": {
 "a": "He reaches far forward on the bank, both fists gripping a small loaded raft's thick tow rope, scowling.",
@@ -11709,7 +11992,8 @@
 "leisure": "He folds a linen napkin into a perfect little crown, silent and privately satisfied."
 },
 "northerner-man/thrall-cooking-2": {
-"celebrate": "He hoists a small ale keg onto one shoulder and swings a foaming tankard high, laughing."
+"celebrate": "He hoists a small ale keg onto one shoulder and swings a foaming tankard high, laughing.",
+"who": "Slavic man, chubby and soft all over with a big round belly, full cheeks and plump arms, iron-grey hair, a thick grey moustache, a flour-grey bib and iron wrist cuffs"
 },
 "northerner-man/thrall-cooking-3": {
 "a": "He bends low in the snow, sliding a broad wooden shovel under a round white slab, cheeks rosy, eager.",
@@ -11801,6 +12085,12 @@
 "rest": "He snores flopped over the top of his upright cartwheel, chained arms and head dangling.",
 "celebrate": "He stands atop his flat cartwheel like a deck, blowing his bosun's pipe skyward, triumphant."
 },
+"northerner-man/thrall-lore-2": {
+"attack": "He swats the thick history book backhanded far to the right, his shawl swinging after it.",
+"carry": "History book balanced on one hip, both hands steadying it",
+"torn": "the sackcloth shift is ripped open over chest and flat stomach, the shawl shredded",
+"who": "Nordic man, lean and sinewy with long, wiry arms, receding copper-grey hair, pointed waxed moustache and goatee, a long fringed shawl and a fat book."
+},
 "northerner-man/thrall-magic-2": {
 "a": "He bends his knees, pointing his pale wand at the floor, wind curling round his feet, determined.",
 "b": "He wobbles a hand's breadth above the floor on whirling air, free arm flailing, brightly hopeful.",
@@ -11818,7 +12108,8 @@
 "other": "",
 "rest": "He reclines against a bolster, the cold silver mirror laid on his brow, wearily dignified.",
 "celebrate": "He tilts his mirror overhead and bathes in its pouring green light, allowing himself a proud smile.",
-"surprised": "He fumbles his glowing mirror from hand to hand, circlet over his nose, satin sleeves torn, aghast."
+"surprised": "He fumbles his glowing mirror from hand to hand, circlet over his nose, satin sleeves torn, aghast.",
+"who": "Tall, slender, elegant Nordic man with a narrow waist and long legs, hip-length straight pale-gold hair, a silver circlet, an open pale-green satin robe and a silver mirror glowing green and violet."
 },
 "northerner-man/thrall-magic-5": {
 "a": "He hooks his glowing stone gauntlet over the top of a waist-high standing stone, jaw set, brooding.",
@@ -11906,6 +12197,9 @@
 "idle": "He holds up his cod's-head gavel and taps it once on his palm, gloomily expecting nothing.",
 "surprised": "He clutches his shredded coat shut with both hands, the gavel's handle between his teeth, eyes wide open.",
 "carry": "Left hand holding the gavel low, right hand inside the coat"
+},
+"northerner-man/thrall-negotiation-4": {
+"who": "Slavic man, soft and chubby with a big round belly and plump arms, curly light-copper hair, bushy sideburns, a bare chin and a one-shouldered cheese-yellow wrap."
 },
 "northerner-man/thrall-negotiation-5": {
 "who": "Massive, broad-shouldered Slavic man, short honey-blond hair and beard, sea-green waistcoat, short apron, tall fisherman's boots, rope belt, wicker basket of silver fish",
@@ -12016,7 +12310,10 @@
 "a": "He leans out in his waders, holding a long staff to a traveller sunk chest-deep in bog, grumbling.",
 "b": "He hauls the staff back to his chest, the muddy traveller popping up to the knees, scowling.",
 "other": "muddy traveller",
-"celebrate": "He stomps a stiff little jig in his waders, herb bundle overhead, grinning against his will."
+"celebrate": "He stomps a stiff little jig in his waders, herb bundle overhead, grinning against his will.",
+"rest": "He sits slumped asleep with his arms folded over his stomach, a reed between his teeth.",
+"torn": "the hide coat burst open over chest and stomach, one sleeve ripped off",
+"who": "Slavic man, lean and wiry with ropy arms and long legs, straggly dark ash hair and patchy beard, thick crooked nose, tall bog-green waders"
 },
 "northerner-man/thrall-survival-3": {
 "rest": "He squats low on his heels, slowly picking burrs from his boar hide, heavy-eyed and calm.",
@@ -12037,7 +12334,13 @@
 "northerner-man/thrall-tailoring-2": {
 "a": "He stands braced on the moat's edge, dipping a long hooked pole under a floating boot, scowling.",
 "b": "He leans far back on the moat's edge, the hooked pole swung up with the dripping boot, disgusted.",
-"other": ""
+"other": "",
+"attack": "He barges to the right shoulder first, stabbing the sail needle out at full reach.",
+"celebrate": "He hoists his vest on an upright oar like a sail, bare chest out, grinning.",
+"rest": "He snores on his back, curled under a half-mended coat, his long shins sticking out.",
+"sad": "He sits slumped over his knees, staring at a short knotted twine in his fingers.",
+"talk": "He counts his complaints on long fingers, a needle between his teeth, scowling.",
+"who": "Nordic man, slim and wiry with tight, hard muscle and long limbs, a thick sandy chinstrap beard, an open cream sailcloth vest and iron ankle cuffs."
 },
 "northerner-man/thrall-tailoring-4": {
 "leisure": "He blows into a tan glove until its fingers stand up and wiggle, grinning at it."
@@ -12084,7 +12387,8 @@
 "a": "He slides his long sabre's tip beneath a page of an old picture book on a stand, solemn.",
 "b": "He tilts the sabre, turning the page over to another painted sword stance, quietly proud.",
 "other": "",
-"leisure": "He stitches the loose spine of an old sword manual, drawing the thread out long, quietly absorbed."
+"leisure": "He stitches the loose spine of an old sword manual, drawing the thread out long, quietly absorbed.",
+"who": "Slavic man, tall and slender with graceful slim arms and long legs, very pale, long honey-ash hair tied low, silver mail tunic, lilac sash, slender curved sabre"
 },
 "northerner-man/two-handed-graceful-2": {
 "a": "He sits by a small campfire, nodachi across his knees, a cloth pressed near its guard, weary.",
@@ -12288,7 +12592,9 @@
 },
 "northerner-woman/athletics-5": {
 "rest": "She dozes on a stool with a foot in each water bucket, pump handle across her lap, blissful.",
-"leisure": "She sits cracking sunflower seeds, the husks piling up on her round belly, perfectly content."
+"leisure": "She sits cracking sunflower seeds, the husks piling up in her lap, perfectly content.",
+"idle": "She leans on her upright pump handle, one wide hip out, smiling sleepily.",
+"who": "A Slavic woman with wide hips, full strong thighs, a clear waist and a flat stomach, a messy wheat-blond bun, loose duck-egg shift, terracotta under-bodice, walnut clogs and two water buckets"
 },
 "northerner-woman/blood-2": {
 "a": "She leans in, pressing a crimson thread of light to a wooden mannequin's chest, chart under her arm, absorbed.",
@@ -13003,7 +13309,10 @@
 "northerner-woman/smithing-1": {
 "a": "She props a leaning little stone arch with her head, holding the last block at her waist, patient.",
 "b": "She pushes the last block up into the arch's gap, head still propping the stones, softly pleased.",
-"other": ""
+"other": "",
+"attack": "She barges to the right shoulder first, shoving the crosswise hammer out ahead with both hands, resolute.",
+"torn": "the apron's snapped strap and ragged bib, the wool shirt split over the waist, one trouser leg",
+"who": "Nordic woman, tall and powerfully curved with strong shoulders, a well-marked waist, flat stomach, wide hips and mighty full thighs, thick red-blond braid, long tan leather apron, enormous forge hammer"
 },
 "northerner-woman/smithing-2": {
 "celebrate": "She sweeps past like a queen, the gold crown held high behind her, gloriously smug."
@@ -13337,7 +13646,13 @@
 },
 "northerner-woman/thrall-nature-4": {
 "rest": "She sleeps slouched against her crate, legs flopped wide, an apple balanced on her head.",
-"leisure": "She blows across the mouth of a fat cider jug to make it hum, cheeks round, contented."
+"leisure": "She blows across the mouth of a squat cider jug to make it hum, cheeks round, contented.",
+"angry": "She sits immovable on her crate, arms folded over her chest, pouting stubbornly.",
+"attack": "She charges hip-first to the right, ramming the crate ahead of her in both hands, apples bouncing.",
+"celebrate": "She shimmies her hips with both arms up, an apple clenched between her teeth, delighted.",
+"idle": "She rests her apple crate on her wide hip, munching an apple, drowsy and contented.",
+"who": "Nordic woman, wide-hipped with full strong thighs, a clear waist and a flat stomach, a messy strawberry-blond bun, a wide russet smock and an apple crate",
+"windup": "She rears back to the left, hugging the apple crate tight against her stomach, cheeks puffed."
 },
 "northerner-woman/thrall-negotiation-2": {
 "rest": "She stands on one leg like a stork, rubbing her sore bare foot, wearily counting sums.",
@@ -13609,7 +13924,8 @@
 "a": "He holds his long-spouted copper oil can upright beside a rusty knight's stiff, hanging arm, concerned.",
 "b": "He tips the copper can over the rusty knight's elbow, and the freed arm swings up high, delighted.",
 "other": "rusty knight",
-"rest": "He sits with one leg stretched out, rubbing lamp oil into his stiff knee, sighing."
+"rest": "He sits with one leg stretched out, rubbing lamp oil into his stiff knee, sighing.",
+"who": "Orc man, tall and athletic with broad shoulders, hard muscle and a flat firm stomach, moss-green, short brown hair, full round beard, long blue work coat, yellow neckerchief"
 },
 "orc-man/alchemy-5": {
 "a": "He kneels at a small fire-blackened tree, flat spatula of pale salve touching its lowest bark, sorrowful.",
@@ -13677,7 +13993,10 @@
 "a": "He stands reaching both big hands up to a lilac ribbon atop a small willow arch, misty-eyed.",
 "b": "He stands hauling both ribbon ends down to his chest, the small willow arch bending, tearfully happy.",
 "other": "",
-"leisure": "He plucks the petals off a big daisy one by one, lips moving, shyly hopeful."
+"leisure": "He plucks the petals off a big daisy one by one, lips moving, shyly hopeful.",
+"surprised": "He hides his flat bare stomach behind his tiny lute, knees together, gaping and blushing.",
+"torn": "Doublet burst open over chest and stomach, one sleeve torn off, hose ripped at the thigh",
+"who": "Orc man, towering, slim and wiry with long limbs and tight, hard muscle, slate-green skin, tall spiked black mohawk, long curved ringed tusks, spiked black collar."
 },
 "orc-man/athletics-1": {
 "rest": "He sits soaking his huge, sore hands in one small bowl of water, eyes closed, peaceful.",
@@ -13768,22 +14087,24 @@
 "a": "He winds a wicker carpet beater far back beside a general's gold-tasselled cloak on a line, sneering.",
 "b": "He whacks the wicker beater flat into the gold-tasselled cloak, which buckles in a dust cloud, smirking.",
 "other": "",
-"leisure": "He carves a fat general's face into a turnip, snickering at every new wrinkle."
+"leisure": "He carves a fat general's face into a turnip, snickering at every new wrinkle.",
+"torn": "the shirt burst open over his chest and stomach, one coat sleeve ripped off, trousers torn at the knees",
+"who": "Orc man, tall and athletic, wide back, hard muscle and flat firm stomach, slate grey-green skin, short oiled black tail, pointed goatee, hooked nose, long tobacco-brown work coat."
 },
 "orc-man/crossbow-1": {
 "a": "He presses down the duck's pan of a big balance scale, lifting the seated thrall high, deadpan.",
 "b": "He lets the duck's pan fly up, the seated thrall sinking to the ground, sighing wearily.",
 "other": "accused thrall",
 "rest": "He snores on his back, heels propped up on an upturned washtub, hat over his face.",
-"who": "Orc man, big and round-bellied, olive-green skin, thick grey-brown moustache between blunt tusks, sagging tall buckled hat, caped oilcloth coat, heavy windlass crossbow",
-"idle": "He leans on his upright crossbow and scratches his round belly, thoroughly bored.",
+"who": "Orc man, lean and sinewy with long legs, olive-green skin, thick grey-brown moustache between blunt tusks, sagging tall buckled hat, caped oilcloth coat, heavy windlass crossbow",
+"idle": "He leans on his upright crossbow and scratches his flat stomach, thoroughly bored.",
 "sad": "He pokes a finger through the hole in his battered hat and gazes at it glumly.",
 "leisure": "He whittles a wooden stake into a small duck, smiling dryly under his moustache.",
-"talk": "He counts on his thick fingers, one after another, with a weary, half-lidded stare.",
+"talk": "He counts on his long fingers, one after another, with a weary, half-lidded stare.",
 "angry": "He slowly crumples a letter in one raised fist, scowling over his tusks.",
 "surprised": "He grabs his slipping hose with both hands, knees knocked together, hat jumping off his head.",
-"torn": "mail shirt split open over the belly, coat cape shredded, hose ripped at the knees",
-"celebrate": "He raises a foaming tankard and pats his belly, moustache white with foam, contented.",
+"torn": "mail shirt split open over the stomach, coat cape shredded, hose ripped at the knees",
+"celebrate": "He raises a foaming tankard and pats his flat stomach, moustache white with foam, contented.",
 "windup": "He leans back heavily, hauling the crossbow behind his hip with both hands, eyes half shut.",
 "attack": "He thrusts the crossbow forward from the hip and fires, looking down at his boots, bored.",
 "carry": "Crossbow across both shoulders, wrists hung over it",
@@ -13853,7 +14174,8 @@
 "orc-man/doctor-5": {
 "a": "He bends to a bucket beside a small woven-stick wall, scooping up mud with his broad paddle, cheerful.",
 "b": "He straightens and slaps the loaded paddle flat against the small woven-stick wall, mud spreading, jolly.",
-"other": ""
+"other": "",
+"who": "Big, chubby orc man, soft and round with a big plump belly and soft arms, mud-flecked olive green skin, thick grey-brown beard, curved tusks, teal hip towel, short mud-brown shoulder cape."
 },
 "orc-man/draconic-1": {
 "a": "He rears back, fists on hips and cheeks bulging, before three fat unlit candles, looking lordly.",
@@ -13866,8 +14188,11 @@
 "a": "He cocks a sparking fist behind his ear as his azure dragon spits a crackling lightning ball, roaring.",
 "b": "He slams the sparking fist through the lightning ball, bolts bursting outward and the azure dragon hopping, laughing loudly.",
 "other": "",
-"rest": "He snores flat on his back, arms flung wide, his storm dragon draped across his big belly.",
-"angry": "He slams one charged fist into his palm, lightning bursting out, bellowing beside his snarling dragon."
+"rest": "He snores flat on his back, arms flung wide, his storm dragon draped across his flat stomach.",
+"angry": "He slams one charged fist into his palm, lightning bursting out, bellowing beside his snarling dragon.",
+"attack": "He charges chest-first to the right, slamming his sparking fist forward with a wild grin.",
+"who": "Teal-green orc man, lean and wiry with tight, hard muscle and a bare flat stomach, one long thick blue-black braid, dragon-claw collar, hound-sized azure storm dragon.",
+"windup": "He leans far back to the left, chest out, sparking fist cocked behind his head."
 },
 "orc-man/draconic-3": {
 "a": "He holds his scaled gauntlet open, a large ember claw hovering over an hourglass on a stump, calculating.",
@@ -13897,7 +14222,10 @@
 "a": "He holds a small rolled parchment up between his two war picks before a hopeful thrall, smiling.",
 "b": "He spreads his picks, the parchment tumbling open past the gaping thrall's toes, smiling even wider.",
 "other": "thrall",
-"celebrate": "He shakes his own hand warmly, as if sealing a splendid deal, grinning with real delight."
+"celebrate": "He shakes his own hand warmly, as if sealing a splendid deal, grinning with real delight.",
+"idle": "He steeples his fingers over his flat stomach, both picks on his belt, smiling knowingly.",
+"torn": "the saffron jerkin burst open over the ridged stomach, the violet breeches ripped and slipping",
+"who": "Orc man, lean and whip-tight with long sinewy arms and narrow hips, olive-green skin, tight black topknot, goatee, long hooked nose, one broken tusk, two iron war picks."
 },
 "orc-man/elemental-1": {
 "a": "He holds two magma-veined rocks apart above a stone bowl, a small thundercloud at his shoulder, smiling grandly.",
@@ -13930,6 +14258,9 @@
 "b": "He lowers the hand, and wind, frost and flame stream from the crown into the bottles, regally bored.",
 "other": "",
 "rest": "He sits very straight on a throne of frost, warming his bare feet at a small flame, aloof."
+},
+"orc-man/elemental-4": {
+"who": "Orc man, chubby and soft with a big round belly, full cheeks and plump arms, grass-green skin, short dark-brown curls, sage-green wrap tunic, wide apricot sash, three glowing orbs."
 },
 "orc-man/fae-1": {
 "a": "He dangles a gold coin on a briar vine before a tiny fairy lord's reaching hands, sneering.",
@@ -14292,6 +14623,9 @@
 "other": "",
 "rest": "He sprawls on his back over a heap of cushions, mirror on his chest, snoring blissfully."
 },
+"orc-man/roguery-4": {
+"who": "Orc man, soft and round with a big plush belly, full cheeks and soft arms, light olive-green skin, wavy dark blond hair, short beard, small tusks, tight tangerine waistcoat."
+},
 "orc-man/single-weapon-1": {
 "a": "He sits with the broadsword across his knees, whetstone at the silver crossguard, a family locket on his chest, solemn.",
 "b": "He pushes the whetstone out to the broadsword's tip, sparks trailing, the locket swinging forward, quietly devoted.",
@@ -14353,6 +14687,11 @@
 "leisure": "He gently straightens the drooping stem of a big sunflower, holding his breath in delight.",
 "rest": "He sits on his hardwood block, scratching his back with a bent sword, tired and blissful."
 },
+"orc-man/smithing-5": {
+"torn": "The wrap tunic slit open across the stomach, the sash hanging in strips, one trouser leg ripped",
+"who": "Tall, athletic orc man with broad shoulders, clear muscle and a flat firm stomach, grey-green skin, silver hair tied back, neat black chin beard, one silver-capped tusk",
+"windup": "He turns slowly to the left, the rolled-up chisel roll drawn back high over his shoulder, cold-eyed."
+},
 "orc-man/spirit-nature-2": {
 "a": "He leans far back, heels dug in, tugging his hazel wand from the glowing badger's teeth, straining hopefully.",
 "b": "He lurches forward, arms stretched long, as the glowing badger hauls the hazel wand its own way, yelping.",
@@ -14413,14 +14752,14 @@
 "other": "",
 "talk": "He leans in with one hand beside his mouth, delivering a punchline, eyebrows raised.",
 "angry": "He shakes a long bone like a scolding finger, the other fist on his hip, frowning.",
-"who": "Green orc man with big muscles and a big round belly, bushy red-brown sideburns, short tusks, a wide-brimmed leather hat and bare feet",
+"who": "Green orc man, lean and wiry with tight hard muscle and long limbs, bushy red-brown sideburns, short tusks, a wide-brimmed leather hat and bare feet",
 "idle": "He carries his bulging sack over one shoulder, lantern pole held high, grinning at his own joke.",
 "sad": "He sits beside a silent skull, his hat held low in both hands, shoulders slumped.",
 "leisure": "He scribbles in a soggy little notebook, chuckling at what he has just written.",
 "rest": "He sits on his treasure sack, wringing water out of his hat, wiggling his wet toes.",
 "surprised": "He clutches his hat over his hips with both hands, knees knocked together, bug-eyed.",
 "torn": "breeches ripped down to short rags behind the hat, hide jerkin in shreds",
-"celebrate": "He leans back and drums on his big round belly with both hands, roaring with laughter.",
+"celebrate": "He leans back and drums on his hard flat stomach with both hands, roaring with laughter.",
 "windup": "He twists back to the left, the heavy sack hauled up high behind his shoulder, grinning.",
 "attack": "He swings the heavy sack out to the right with both hands, gold coins flying, laughing.",
 "carry": "Sack on left shoulder, lantern pole in right",
@@ -14464,7 +14803,11 @@
 "orc-man/thrall-alchemy-3": {
 "a": "He leans hard on a long plunger, shoving it down into a small wooden privy seat, wearily resigned.",
 "b": "He sways back, still clutching the plunger, as a green tentacle pushes it up out of the privy, utterly unsurprised.",
-"other": ""
+"other": "",
+"attack": "He slams the ladle bowl down far to the right, his whole chest and weight thrown behind it.",
+"idle": "He scratches his flat stomach, the long tar ladle hooked over his shoulder, half asleep.",
+"leisure": "He lies propped on his elbows, sailing a little bark boat over his hard stomach, faintly smiling.",
+"who": "Tall, athletic orc man with broad shoulders, hard, clear muscle and a flat firm stomach, tar-smudged moss-green skin, shaggy brown hair under a brow rag, dark stubble, blunt tusks."
 },
 "orc-man/thrall-alchemy-4": {
 "rest": "He sleeps kneeling upright, chin propped on his wrist bar, incense smoke drifting past his peaceful face."
@@ -14481,7 +14824,7 @@
 },
 "orc-man/thrall-animal-handling-3": {
 "rest": "He slumps back in a heap of hay, arms spread wide, chewing one long straw, contented.",
-"who": "Orc man, big and muscular with a round belly, light meadow-green skin, straight straw-brown hair, long blue-grey smock, small carved wooden cow on a neck cord, wooden milk pail.",
+"who": "Orc man, chubby and soft with a big round belly and full cheeks, light meadow-green skin, straight straw-brown hair, long blue-grey smock, small carved wooden cow on a neck cord, wooden milk pail.",
 "angry": "He clamps the wooden cow at his neck in one fist, frowning sternly, his other fist on his hip.",
 "celebrate": "He holds his little wooden cow high above his head, up on his toes, beaming.",
 "carry": "Milk pail in the right hand, left hand on the wooden cow"
@@ -14754,10 +15097,11 @@
 "other": ""
 },
 "orc-man/thrall-ranged-4": {
-"a": "He sits on a barrel, trailing his stone bolas low while a rival swordsman crouches ready, smiling slyly.",
+"a": "He sits on a cask, trailing his stone bolas low while a rival swordsman crouches ready, smiling slyly.",
 "b": "He sweeps the bolas round under the rival swordsman, who hops with both knees high, chuckling.",
 "other": "rival swordsman",
-"rest": "He lolls in a sagging cargo net like a hammock, one leg hanging out, bolas trailing, drowsy."
+"rest": "He lolls in a sagging cargo net like a hammock, one leg hanging out, bolas trailing, drowsy.",
+"who": "Lithe, sinewy orc man with long arms and a tight, flat stomach, muddy green-brown skin, dark curls under a turquoise headscarf, one lopsided tusk, open striped shirt, stone bolas."
 },
 "orc-man/thrall-ranged-5": {
 "a": "He squats deep, harpoon launcher across his forearms, a skinny thrall sitting on top of it, cold-eyed.",
@@ -14838,10 +15182,21 @@
 "swing": "left",
 "grip": "right hand"
 },
+"orc-man/thrall-survival-5": {
+"surprised": "He scrambles backward on all fours, chest up, eyes round, breeches in ribbons.",
+"who": "Orc man, slim and wiry with tight, hard muscle and long limbs, dark swamp-green skin, black braided mohawk, savage tusks, white-grey wolf-pelt collar, iron chains, toothed snare trap"
+},
 "orc-man/thrall-tailoring-1": {
 "a": "He reaches up, long iron shears open at the ivy covering a small stone knight statue, silently intent.",
 "b": "He lowers the closed shears, the ivy sliding off like a cloak from the stone knight, quietly satisfied.",
 "other": ""
+},
+"orc-man/thrall-tailoring-2": {
+"attack": "He throws his whole chest forward, whipping the spindle out on its taut yarn, grinning nastily.",
+"carry": "Spindle dangling from the right hand, left hand scratching his flat stomach",
+"celebrate": "He dances with his broad shoulders bouncing, twirling the fringe of his poncho, laughing.",
+"torn": "poncho torn to long fringe over the hard flat stomach, one trouser leg ripped away",
+"who": "Tall, athletic, broad-shouldered orc man with muscular forearms, yellow-green skin, a balding crown, bushy brown side whiskers, a hooked nose and a bulky fringed poncho."
 },
 "orc-man/thrall-tailoring-5": {
 "a": "He reaches high up a rope on a short mast, a patched canvas sagging at its foot, glowering.",
@@ -14998,7 +15353,8 @@
 "b": "She presses the charm onto the boar's forehead and it snorts, scattering straw, her face flustered.",
 "other": "",
 "rest": "She kneels draped over her standing boar's back like a sack, arms dangling, fast asleep.",
-"surprised": "She yanks both her braids straight out sideways in fright, sleeve torn, her small boar bristling."
+"surprised": "She yanks both her braids straight out sideways in fright, sleeve torn, her small boar bristling.",
+"who": "Curvy orc woman with a tidy waist, broad rounded hips and thick firm thighs, with mossy green skin, two messy brown braids, a patched blue bib dress, and a small bristly boar"
 },
 "orc-woman/animal-handling-1": {
 "rest": "She leans back against a stocky standing boar, arms folded, ankles crossed, eyes half shut, calm.",
@@ -15040,7 +15396,8 @@
 "a": "She aims closed hand bellows at a small, startled ghost above a flour sack, cheeks puffed, gleeful.",
 "b": "She heaves the bellows wide open, the little ghost stretching thin into the nozzle, roaring with laughter.",
 "other": "",
-"angry": "She blows into her bagpipes until the bag swells like a boulder, scarlet-faced and glaring."
+"angry": "She blows into her bagpipes until the bag swells like a boulder, scarlet-faced and glaring.",
+"who": "Orc woman with a full bust, a cinched waist, a flat stomach, broad hips and thick strong thighs, warm green skin, big loose ginger curls, amber tavern dress, bagpipes with raspberry tassels"
 },
 "orc-woman/athletics-1": {
 "rest": "She squats between her two full buckets, trailing one tired hand in each, sighing contentedly.",
@@ -15261,7 +15618,8 @@
 "a": "She raises her wooden mallet while a coil of river water holds a stone over a little bridge, earnest.",
 "b": "She taps the stone snugly into the little bridge, the water coil splashing away, humbly hopeful.",
 "other": "",
-"rest": "She sits slumped on a floating stone block, sipping from the river coil at her lips, weary."
+"rest": "She sits slumped on a floating stone block, sipping from the river coil at her lips, weary.",
+"who": "Orc woman, clay grey-green skin, strong and womanly with a full bust, clear waist, flat stomach, wide hips, full muscled thighs and strong forearms, low dark brown bun, blunt tusks, wide red belt, blue skirt."
 },
 "orc-woman/fae-1": {
 "a": "She hoists a big wooden pestle above a mortar, red-capped mushroom sprites crouching round it, humming cheerfully.",
@@ -15576,6 +15934,11 @@
 "celebrate": "She vaults high over her planted turnip fork, boots kicking out sideways, whooping.",
 "leisure": "She toots a silly tune on a hollowed-out turnip, elbows out, eyes merry."
 },
+"orc-woman/nature-3": {
+"attack": "She charges to the right, one broad hip thrust out first, basket held safely behind her, bellowing.",
+"idle": "She hugs her basket of strawberries against her waist with both strong forearms, scowling and blushing.",
+"who": "Orc woman, broad-hipped with full solid thighs, a clear waist and a flat stomach, slate green skin, wide straw hat with a red band, large upcurved tusks with iron rings"
+},
 "orc-woman/nature-4": {
 "celebrate": "She fans herself with a sealed sales contract, hips swaying, laughing low and richly."
 },
@@ -15609,7 +15972,10 @@
 "orc-woman/polearm-3": {
 "a": "She swings her goedendag back one-handed beside a straw wolf, waving her other hand high, beaming.",
 "b": "She whacks the straw wolf with the iron-banded head, straw bursting out, still waving, laughing merrily.",
-"other": ""
+"other": "",
+"celebrate": "She somersaults through the air, knees tucked to her chest, pigtails flying and boots up, laughing.",
+"leisure": "She holds a big woolly caterpillar up on one finger and whispers to it behind her hand, delighted.",
+"who": "Very tall orc woman with a well-marked waist, flat stomach, broad hips and big springy thighs, light leaf-green skin, two short thick blonde pigtails, blunt tusks and a stout spiked club-spear."
 },
 "orc-woman/polearm-4": {
 "a": "She holds her long spear level at her chest, a thrall clinging beneath the shaft, teeth gritted.",
@@ -15983,7 +16349,8 @@
 "b": "She thumps the padded club onto the hole while the giant mole pops up behind her, giggling.",
 "other": "",
 "angry": "She slaps both thighs and drops into a low wrestler's crouch, bellowing.",
-"leisure": "She balances a toffee apple on her flexed upper arm, giggling as it wobbles."
+"leisure": "She balances a toffee apple on her flexed upper arm, giggling as it wobbles.",
+"who": "Orc woman, peachy-green, with full springy thighs, round wide hips, a nipped-in waist and a bare flat stomach, two fluffy bubblegum-pink braids, a knotted checked shirt and a huge wooden club with padded head."
 },
 "orc-woman/thrall-melee-5": {
 "a": "She draws her spear back, aiming at the laurel wreath on a small marble champion, eyes narrowed.",
@@ -15994,7 +16361,11 @@
 "orc-woman/thrall-mining-2": {
 "a": "She stoops at a small woven wattle panel, both muddy palms pressed to its bottom edge, mild.",
 "b": "She straightens, both palms smearing the mud up to the wattle panel's top edge, softly content.",
-"other": ""
+"other": "",
+"attack": "She charges to the right shoulders-first, ramming the heavy clay tub out ahead, eyes squeezed shut.",
+"leisure": "She sits cradling a little clay hen, shaping its tail with her thumbs, smiling fondly.",
+"who": "Orc woman, tall, long-legged and bottom-heavy with a cinched waist, flat stomach, lush wide hips, thick firm thighs and strong arms, warm brown-green skin, short fluffy russet curls, terracotta poncho, wooden clay tub",
+"windup": "She leans far back to the left, hugging the heavy clay tub to her waist, cheeks puffed."
 },
 "orc-woman/thrall-mining-4": {
 "a": "She crouches by a small barrel, both cuffed hands dangling cheese on a string before a peeking imp, smirking.",
@@ -16008,12 +16379,21 @@
 "rest": "She sits bolt upright, legs straight out, tucking soft flax fibre under her iron cuffs, quietly relieved."
 },
 "orc-woman/thrall-nature-2": {
-"surprised": "She lands bottom first in her bursting melon, shirt torn at the shoulder, suddenly wide awake."
+"surprised": "She lands bottom first in her bursting melon, shirt torn at the shoulder, suddenly wide awake.",
+"carry": "Melon on the left shoulder, right hand scratching hip",
+"idle": "She hugs a big striped melon to her stomach, swaying sleepily with a contented smile.",
+"torn": "the shirt in ribbons across the midriff and one side, one trouser leg ripped open",
+"who": "Orc woman, wide-hipped with full strong thighs, a clear waist and a flat stomach, olive-green skin, tousled dark green hair, sleepy eyes, two short rounded tusks."
 },
 "orc-woman/thrall-nature-3": {
 "rest": "She sits with her legs folded to one side, shelling beans into her lap, sleepily calm.",
 "celebrate": "She shakes two dry bean pods like rattles, swaying bashfully from foot to foot, eyes shining.",
 "sad": "She props up a limp bean vine with one finger, shoulders drooping as it sags, sorrowful."
+},
+"orc-woman/thrall-negotiation-1": {
+"attack": "She lunges to the right and rams the round jug forward with both arms, roaring.",
+"idle": "She strokes the curved side of her wine jug, beckoning the viewer with half-lidded eyes.",
+"who": "Orc woman, sultry and curvy with a clear waist, lavish hips and full thighs, olive-green skin, sleek black chin-length hair, small tusks, big round wine jug."
 },
 "orc-woman/thrall-negotiation-2": {
 "who": "Yellow-green orc woman, hourglass build, two fluffy loose golden tails tied with daisies, poppy-pink ruffled top and petal skirt, wicker basket of flowers",
@@ -16300,7 +16680,8 @@
 "grip": "right hand"
 },
 "southerner-man/alchemy-1": {
-"rest": "He squats at a small basin, moustache poking through a faceful of lather, sighing with relief."
+"rest": "He squats at a small basin, moustache poking through a faceful of lather, sighing with relief.",
+"who": "Mediterranean man, tall and athletic, wide shoulders, broad hard chest, strong arms and firm flat stomach, short tight greying curls, thick dark moustache, open sleeveless soap-green shirt."
 },
 "southerner-man/alchemy-2": {
 "surprised": "He claps the brass tray over his hips as hidden dice spill from his torn sleeves, grin frozen."
@@ -16315,7 +16696,9 @@
 "b": "He jerks the rope snake up with the mongoose hanging from it by its teeth, scolding fondly.",
 "other": "",
 "celebrate": "He wears the mongoose round his neck like a champion's garland, chest out, insulting it proudly.",
-"rest": "He lies flat on his back, the mongoose sprawled across his face, too tired to push it off."
+"rest": "He lies flat on his back, the mongoose sprawled across his face, too tired to push it off.",
+"torn": "red shirt ripped open over the stomach, vest ripped at the shoulder, one trouser leg torn",
+"who": "Indian man, slim wiry build with sinewy arms and tight flat stomach, messy black hair, thick black moustache, roomy chilli-red shirt with a mongoose inside"
 },
 "southerner-man/animal-companion-3": {
 "a": "He holds his staff upright with a wide shawl hung on it, old saluki asleep across his feet, patient.",
@@ -16387,6 +16770,9 @@
 "other": "",
 "rest": "He sits hunched on his bucket winch, dunking a rock-hard flatbread into the bucket, gloomily patient."
 },
+"southerner-man/blood-1": {
+"who": "Mediterranean man, tall and slender with a narrow waist, long slick black hair with a sharp widow's peak, high-collared teal coat open over smooth bare chest, glowing crimson goblet"
+},
 "southerner-man/blood-2": {
 "a": "He lifts one hand high over his honey-wood drum, pebbles lying still at his feet, eyes closed.",
 "b": "He slaps the drum's hide, and rings of red light toss the pebbles into the air, fiercely focused.",
@@ -16423,9 +16809,17 @@
 "rest": "He soaks his tired feet in a roasting pan, scratching his back with a fork, blissful.",
 "leisure": "He carves a pineapple into a grinning face with a little paring knife, hugely proud."
 },
+"southerner-man/cooking-2": {
+"attack": "He cracks the long brass ladle down hard to the right, his whole broad back behind it, shouting.",
+"celebrate": "He shimmies with his bare chest out, whirling his sash overhead in one hand, laughing.",
+"rest": "He lounges curled against a flour sack, fanning his bare abs with a limp flatbread, drowsy.",
+"surprised": "He hides his bare abs behind the copper pot, kurta hanging in ribbons, gasping and blushing.",
+"who": "Indian man, tall and athletic with broad shoulders, sculpted chest and hard flat abs, swept-back wavy black hair, short black beard, saffron kurta, long brass ladle, copper pot"
+},
 "southerner-man/cooking-3": {
 "rest": "He lounges on one elbow, holding his warm coffee pot against a stiff shoulder, languid.",
-"surprised": "He arches backward as coffee leaps from his pot in a great arc, vest torn, aghast."
+"surprised": "He arches backward as coffee leaps from his pot in a great arc, vest torn, aghast.",
+"who": "Desert man, chubby and soft with a big smooth round belly, plump cheeks and rounded arms, fair skin, smooth shoulder-length dark auburn hair, neat goatee, open rose-coloured hide vest with fur collar, long-handled brass coffee pot"
 },
 "southerner-man/cooking-5": {
 "a": "He holds a glowing red stone high in long iron tongs above a small wooden bathtub, eyes blazing.",
@@ -16459,6 +16853,10 @@
 "b": "He taps the jade leaf snugly into the rosewood stock and tilts his head, proudly satisfied.",
 "other": "",
 "celebrate": "He lifts his crossbow high on both open palms like a holy relic, chest swelled, beaming."
+},
+"southerner-man/crossbow-3": {
+"rest": "He sleeps curled up against a salt cask, hugging his crossbow, one eye still open.",
+"who": "Mediterranean man, lean and sinewy, with grey-brown stubble, a hooked nose, one clouded white eye and a buttoned deck-green marine coat."
 },
 "southerner-man/crossbow-4": {
 "a": "He peers far off through a brass spyglass, coconut in his other hand, crossbow at his hip, cool.",
@@ -16550,7 +16948,8 @@
 "a": "He holds his carved rain-stick upright beside a small copper cauldron, one eyebrow raised, sardonic.",
 "b": "He tips the rain-stick over the cauldron, and rain and red dust pour out of its end, smirking.",
 "other": "",
-"rest": "He slumps sideways with one elbow sunk in his own little cloud like a cushion, smugly drowsy."
+"rest": "He slumps sideways with one elbow sunk in his own little cloud like a cushion, smugly drowsy.",
+"who": "Tall, rangy Tribal man with deep brown skin, long sinewy limbs, short greying locs, a thick beard, a tight bare stomach, an open patterned mud-cloth coat and a rain-stick staff"
 },
 "southerner-man/elemental-2": {
 "a": "He kneels with one huge palm resting on a curled-up turtle of sand, softly hushing.",
@@ -16649,7 +17048,11 @@
 "a": "He hooks his brass blunderbuss's bayonet under the brim of a thrall's bulging straw hat, suspicious.",
 "b": "He lifts the hat high on the bayonet, baring a sausage on the cringing thrall's head, sneering.",
 "other": "thrall",
-"surprised": "He leaps back, his torn waistcoat skewered on his own sprung bayonet, eyes popping."
+"surprised": "He leaps back, his torn waistcoat skewered on his own sprung bayonet, eyes popping.",
+"attack": "He charges shoulder first to the right, thrusting the bayoneted blunderbuss out with both hands, roaring.",
+"idle": "He rests his blunderbuss across his lean stomach and side-eyes the viewer suspiciously.",
+"talk": "He leans in chin first and jabs a long finger to the right, grumbling.",
+"who": "Tanned Southern island man, lean and wiry with knotted arms and a hard flat stomach, scruffy beard and short ponytail, open teal waistcoat, brass bell-mouthed blunderbuss."
 },
 "southerner-man/firearm-2": {
 "a": "He holds his long inlaid musket low, a full teacup balanced on the barrel, serene.",
@@ -16667,6 +17070,10 @@
 "a": "He lounges on a cushion beside a steaming cauldron, frosty wine cup in hand, one finger raised, yawning.",
 "b": "He crooks the finger and a heap of shaved ice flops into the cauldron, sleepily amused.",
 "other": ""
+},
+"southerner-man/frost-2": {
+"torn": "the waistcoat ripped open over his flat stomach, one shirt sleeve ripped off, the breeches torn at the thigh",
+"who": "Island man, slim and sinewy with long strong arms and a trim waist, short black curls, full round beard, long mustard scarf, frosted fishing net"
 },
 "southerner-man/frost-3": {
 "a": "He holds a clear ice spear slantwise over a bucket, his curved dagger raised above its tip, calculating.",
@@ -16730,6 +17137,9 @@
 "idle": "He stoops to look smaller, net round his shoulders like a shawl, oar in hand, smiling timidly.",
 "rest": "He sits asleep on an upturned bucket, still rowing gently with his oar, smiling."
 },
+"southerner-man/intimidation-7": {
+"who": "Desert man, slim graceful build with a narrow waist, long straight white hair tied low, luminous gold eyes, long moon-silver robe with moss-green sash, brass lamp on a chain"
+},
 "southerner-man/leadership-2": {
 "a": "He raises one palm high over his war drum, a small grey cloud hanging above wilted cabbages, bellowing.",
 "b": "He slaps the war drum hard, rain pouring from the small cloud onto him and the cabbages, laughing.",
@@ -16758,7 +17168,8 @@
 "a": "He balances a needle-thin violet bolt on one fingertip, a gold ring resting round its base, haughty.",
 "b": "He flicks his wrist, and the gold ring spins up to the bolt's tip, looking away, coolly elegant.",
 "other": "",
-"rest": "He reclines on one elbow, two fingers pressed to his temple, wearily ignoring us all."
+"rest": "He reclines on one elbow, two fingers pressed to his temple, wearily ignoring us all.",
+"who": "Mediterranean man, slender and long-legged with a smooth flat chest, long swept silver hair, flowing platinum-white robe baring one shoulder, needle-thin violet lightning bolt at his fingertip."
 },
 "southerner-man/lore-1": {
 "rest": "He perches on his stack of scrolls, spooning honey from a big jar, hoarse and spent.",
@@ -16766,7 +17177,8 @@
 "angry": "He slaps an open scroll with the back of his hand, leaning forward and shouting indignantly."
 },
 "southerner-man/lore-3": {
-"rest": "He sits wide-legged against a barrel, scooping soft coconut from its shell, tired and contented."
+"rest": "He sits wide-legged against a barrel, scooping soft coconut from its shell, tired and contented.",
+"who": "Island man, soft and chubby with a big round bare belly, plump arms, brown skin, fluffy black hair, chinstrap beard, palm-green wrap-shirt, carved wine gourd"
 },
 "southerner-man/lore-4": {
 "rest": "He kneels at a low writing desk, chin on his fist, fast asleep with his pen poised."
@@ -16783,7 +17195,8 @@
 "other": "",
 "rest": "He sleeps flat on his stomach beside an unfinished powder flower, his nose pink with powder, smiling softly.",
 "angry": "He flings a fistful of red powder straight down at the ground, face turned away, trembling.",
-"leisure": "He sits with an old tortoise in his lap, dotting powder petals on its shell, smiling."
+"leisure": "He sits with an old tortoise in his lap, dotting powder petals on its shell, smiling.",
+"who": "Indian man, tall and slender with slim arms and delicate hands, long loose dark braid threaded with pink petals, three-tiered petal-hemmed green smock, brass powder tray"
 },
 "southerner-man/magic-unorthodox-4": {
 "a": "He gathers a glowing teal star chart at his hip like a fishing net, astrolabe in his teeth, calculating.",
@@ -16802,6 +17215,9 @@
 "b": "He tips forward as the sparring partner heaves the float back, cheering him on, overjoyed.",
 "other": "sparring partner",
 "rest": "He sits with his float across his lap, winding fresh rope round its grip, humming tiredly."
+},
+"southerner-man/melee-unorthodox-3": {
+"who": "Mediterranean man, lean and wiry with long corded arms, recognisable by his droopy brown moustache, navy jerkin with striped sleeves and broken ship's rudder."
 },
 "southerner-man/melee-unorthodox-4": {
 "a": "He whirls his long whip-sword in a wide steel ring above his head, wildly laughing.",
@@ -16828,6 +17244,15 @@
 "b": "He twists the small cloud like a washcloth, rain pouring from it into the barrel, quietly joyful.",
 "other": ""
 },
+"southerner-man/nature-4": {
+"attack": "He sweeps the leafy lemon bough forward at full reach, shoulder first, scolding loudly.",
+"who": "Mediterranean southerner man, lean and wiry with long sinewy arms and a hard flat stomach, salt-and-pepper curls, full grey-flecked beard, lemon-yellow tunic, coral-red trousers and curved pruning saw."
+},
+"southerner-man/nature-5": {
+"sad": "He lies on his front, chin on his arms, flower crown slipped over one eye.",
+"talk": "He scratches his flat stomach and waves one floppy hand, chatting with a sleepy smile.",
+"who": "Island southerner man, slim and wiry with long climber's limbs and a rippled brown stomach, long messy black curls, mint flower crown, hibiscus-pink knee breeches and woven climbing strap."
+},
 "southerner-man/negotiation-1": {
 "rest": "He sits on a stone block pouring a long stream of sand out of one boot, grinning wearily.",
 "who": "Desert man, tanned and firm-chested, with black chin-length curls, a thin beard, an open sleeveless ink-teal vest, gathered sand trousers and gold jewellery",
@@ -16848,6 +17273,9 @@
 "swing": "left",
 "grip": "both hands"
 },
+"southerner-man/negotiation-2": {
+"who": "Indian man, plump and soft-armed with full cheeks and a great round belly, a curled black moustache, a tight orange kurta and a brass tray of sweets"
+},
 "southerner-man/negotiation-4": {
 "idle": "He stands like a post, a grey salt bar under each arm, cowrie strings hanging, patient.",
 "leisure": "He threads one cowrie onto a fresh string at arm's length, one eye shut, content.",
@@ -16867,7 +17295,13 @@
 "southerner-man/polearm-3": {
 "a": "He sets his billhook in a neat coil of ship's rope beside a proud, tired thrall, stern.",
 "b": "He yanks the billhook back, the coil spilling into tangles, the thrall clutching his head, unmoved.",
-"other": "thrall"
+"other": "thrall",
+"attack": "He slams the billhook down far to the right, his whole wiry body behind it, teeth clenched.",
+"celebrate": "He leans back and slaps his broad belt with one hand, chest out, smirking grimly.",
+"sad": "He sits hunched over his knees, rubbing tarnish off his brass belt buckle, jaw set.",
+"surprised": "He grabs his belt with both hands, one brow jolted up, lean chest showing through his burst coat.",
+"torn": "the captain's coat burst open over chest and stomach, one sleeve ripped off, trousers split at the knee",
+"who": "Lean, wiry Mediterranean man with long roped arms and a flat hard stomach, buzzed hair, square-cut beard, buttoned storm-blue captain's coat, white belt, hooked billhook."
 },
 "southerner-man/polearm-4": {
 "a": "He draws his bamboo spear back, aiming at a small burning clay lamp on a stump, tongue out, earnest.",
@@ -16988,6 +17422,10 @@
 "b": "He rocks back with the fruit held high as the baobab spirit wobbles upright, his old face crinkled with delight.",
 "other": "",
 "rest": "He sits back to back with his sagging little baobab, a golden fruit balanced on his belly, drowsy."
+},
+"southerner-man/spirit-nature-3": {
+"torn": "the armour coat burst open over chest and stomach, one sleeve and breeches leg ripped",
+"who": "Tall, athletic, broad-shouldered young Indian man with short black curls and light moustache, green leather armour coat, small glowing lilac elephant-calf spirit."
 },
 "southerner-man/spirit-nature-4": {
 "a": "He draws both palms back to his hip in ankle-deep surf, his dark manta gliding low, calm.",
@@ -17142,10 +17580,14 @@
 "southerner-man/thrall-doctor-1": {
 "a": "He kneels beside a giant tortoise, washcloth pressed low on its mossy shell, its head tucked in, patient.",
 "b": "He sweeps the washcloth up over the shell's top, the giant tortoise stretching its neck out blissfully, warmly smiling.",
-"other": ""
+"other": "",
+"who": "Pacific Islander man, tall and athletic with broad shoulders, strong muscled arms and a flat firm stomach, short wavy black hair, long grey-white bathhouse tunic, steaming wooden bucket."
 },
 "southerner-man/thrall-doctor-3": {
 "rest": "He sits slumped on his vial case over a steaming cup, spectacles fogged white, blissfully weary."
+},
+"southerner-man/thrall-doctor-4": {
+"who": "Mediterranean man, lean, wiry and upright with neat firm shoulders and long sinewy arms, neat short black hair, dimpled chin, sea-blue double-breasted coat, tray of rolled bandages."
 },
 "southerner-man/thrall-intimidation-2": {
 "sad": "He squats low with the coiled whip hung over his bowed head, hollow-eyed and silent.",
@@ -17186,6 +17628,14 @@
 "southerner-man/thrall-lore-1": {
 "rest": "He dozes on a low rock, chin sunk, one finger still keeping his place on a cord."
 },
+"southerner-man/thrall-lore-2": {
+"angry": "He curls his whole body over the leaf bundle and hisses through his teeth like a cat.",
+"attack": "He slams backward to the right, wiry back first, feet skidding, the leaf bundle hugged tight, snarling.",
+"idle": "He hugs the palm-leaf bundle to his flat stomach with both arms, glowering sideways at the viewer.",
+"rest": "He dozes sitting hunched over like a roosting heron, the leaf bundle safe against his stomach.",
+"torn": "the shawl ripped open from shoulder to stomach, the dhoti torn up to one thigh",
+"who": "Indian man, tall, lean and wiry with hard sinewy arms, warm brown skin, black beard and low hair knot, iron collar, bundle of palm leaves."
+},
 "southerner-man/thrall-lore-3": {
 "a": "He is dragged forward, both hands clamped on a boot as a shaggy hound tugs its other end, stubborn.",
 "b": "He heaves back, both hands wrenching the boot to his chest, the shaggy hound skidding after it, triumphant.",
@@ -17200,7 +17650,8 @@
 "a": "He holds the brass fire bowl under his chin, flat bread across its rim, cheeks puffed, fierce scowl.",
 "b": "He blows into the bowl, orange flame flaring and the bread swelling round and golden, hidden smile.",
 "other": "",
-"celebrate": "He tips his head back and belches a great plume of flame, belly shaking with laughter."
+"celebrate": "He tips his head back and belches a great plume of flame, broad shoulders shaking with laughter.",
+"who": "Desert man, tall and powerfully muscled with broad shoulders, big arms and hard abs, shaved head, long black beard in two braids, iron collar chained to wrist cuffs, brass fire bowl."
 },
 "southerner-man/thrall-magic-2": {
 "a": "He swings a blue water ribbon overhead between his gourd and free hand, knees bent to jump, giddy.",
@@ -17274,9 +17725,18 @@
 "southerner-man/thrall-nature-4": {
 "rest": "He leans back to stretch his aching spine, roped hands raised high, yawning happily."
 },
+"southerner-man/thrall-nature-5": {
+"celebrate": "He kisses his bunched fingertips with his head thrown back, his lean shoulders shaking with laughter.",
+"rest": "He sits with his belt loosened over his flat stomach, dunking bread in a bowl of olive oil, content.",
+"torn": "the trousers ripped open down both thighs, the tunic split over the taut stomach",
+"who": "Lean, wiry Mediterranean man with long limbs and a trim waist, curly dark brown hair, a short beard, an olive-grey tunic and a long wooden olive rake."
+},
 "southerner-man/thrall-negotiation-1": {
 "rest": "He sits with legs stretched straight out, shaking the writing cramp from one hand, grinning tiredly.",
-"celebrate": "He drums on his ledger like a tabla, hopping from one foot to the other, thrilled."
+"celebrate": "He drums on his ledger like a tabla, hopping from one foot to the other, thrilled.",
+"attack": "He hurls himself to the right, wiry shoulder first, ledger still overhead, grinning.",
+"torn": "kurta ripped open from neck to stomach, one sleeve torn off, one trouser leg split",
+"who": "Indian man, slim and wiry with long limbs, springy black curls, a long mustard kurta, an iron collar and a hide-bound ledger."
 },
 "southerner-man/thrall-negotiation-2": {
 "rest": "He perches on a small wine cask, rolling one stiff shoulder, sniffing a cork with weary approval."
@@ -17382,7 +17842,8 @@
 "other": "",
 "rest": "He rubs his sore back up and down against a mooring post, knees bent, groaning happily.",
 "angry": "He tugs at a stubborn knot in his net with his teeth, red-faced and growling.",
-"talk": "He pokes his face through a hole in his raised net, cracking a joke to the right."
+"talk": "He pokes his face through a hole in his raised net, cracking a joke to the right.",
+"who": "Island man, chubby and soft with a big round belly and plump arms, warm brown skin, short black curls, sunflower-print knee shorts and braces over a bare chest."
 },
 "southerner-man/thrall-tailoring-5": {
 "a": "He stands at a slim wooden butter churn, bound hands raising its plunger up to his chin, calm.",
@@ -17666,6 +18127,10 @@
 "angry": "She shakes a red-hot oven stone in her long tongs, stamping one foot and bellowing.",
 "leisure": "She holds a big seashell to her mouth and shouts a greeting into it, laughing."
 },
+"southerner-woman/cooking-3": {
+"idle": "She cradles the iron pot against her wide hip, paddle upright in one hand, smiling warmly.",
+"who": "Tribal woman, compact and richly curved with a graceful waist, flat stomach, round wide hips and full strong thighs, tall yellow headwrap, long brown gown, three-legged iron pot, carved wooden paddle."
+},
 "southerner-woman/cooking-5": {
 "talk": "She draws a towering cake in the air with her piping cone, lecturing with lofty pride.",
 "sad": "She turns aside and squeezes the last cream from her piping cone into her own mouth, miserable."
@@ -17910,7 +18375,11 @@
 },
 "southerner-woman/intimidation-3": {
 "angry": "She bars the way with her spear held level in both hands, feet planted, silently stern.",
-"leisure": "She oils a huge old gate key with a feather, humming, perfectly content."
+"leisure": "She oils a huge old gate key with a feather, humming, perfectly content.",
+"celebrate": "She bounces on her toes, spear held overhead in both hands, shoulders shaking with laughter.",
+"sad": "She tugs down the hem of her tunic with both hands, strong shoulders rounded, looking ashamed.",
+"who": "Tribal woman, tall, with wide hips, full mighty thighs, a clear waist and a flat stomach, short black twists, quilted guard tunic, heavy broad-bladed spear",
+"windup": "She leans back low to the left, spear shaft held upright against her shoulder, calm and steady."
 },
 "southerner-woman/intimidation-4": {
 "rest": "She reclines on one elbow, eyes closed, dagger loose in her fingers, seemingly still listening."
@@ -18410,7 +18879,9 @@
 "rest": "She slouches on a plump flour sack, a warm flatbread draped over her tired eyes, dreamily smiling."
 },
 "southerner-woman/thrall-cooking-2": {
-"leisure": "She models a heap of wet seaweed as a grand wig, hip out, roaring with laughter."
+"leisure": "She models a heap of wet seaweed as a grand wig, hip out, roaring with laughter.",
+"rest": "She sits slumped with her knees up, fanning her bare midriff with a cabbage leaf, contented.",
+"who": "A short, curvy Polynesian woman with a snug waist, flat stomach, wide hips and full strong thighs, with rich brown skin, big black curls tied up high in a red band, and a deep wooden ladle."
 },
 "southerner-woman/thrall-cooking-3": {
 "rest": "She kneels back on her heels, rolling the heavy pestle along her sore thighs, quietly relieved.",
@@ -18545,7 +19016,8 @@
 "other": ""
 },
 "southerner-woman/thrall-nature-3": {
-"celebrate": "She skips over a long leafy yam vine, swinging it with both roped hands, beaming shyly."
+"celebrate": "She skips over a long leafy yam vine, swinging it with both roped hands, beaming shyly.",
+"who": "Tribal woman with deep brown skin, wide curving hips, full strong thighs, a clear waist and a flat stomach, tight black coils in a high puff, roped wrists and a long wooden hoe."
 },
 "southerner-woman/thrall-nature-4": {
 "rest": "She perches on her upturned tea basket, kneading one tired calf with both hands, softly sighing."
@@ -18841,13 +19313,20 @@
 },
 "westerner-man/alchemy-2": {
 "rest": "He reclines on one elbow, cucumber slices on both eyes, nibbling a third, utterly at peace.",
-"celebrate": "He dabs a beauty spot on his cheek with his silver spatula, one heel kicked up, triumphant."
+"celebrate": "He dabs a beauty spot on his cheek with his silver spatula, one heel kicked up, triumphant.",
+"who": "European man, slender and elegant with a tiny waist and long legs, with glossy black waves swept over one ear, rose-tinted lips, laced rose satin doublet and slim silver spatula."
 },
 "westerner-man/alchemy-3": {
 "a": "He lifts his big wooden scoop high over a muddy hound in a small foamy tub, singing.",
 "b": "He tips the scoop over the hound's head, pink suds splashing both of them, gleeful.",
 "other": "",
 "rest": "He sleeps wedged in his small foamy vat, arms and feet hanging over the rim, snoring bubbles."
+},
+"westerner-man/alchemy-4": {
+"angry": "He wrings his yellow headcloth in both fists, bareheaded, jaw shaking with rage.",
+"attack": "He swings the full amphora up from his knees and far out to the right, shoulder first, roaring.",
+"idle": "He hugs his little oil press against his broad chest, chin raised, proud and content.",
+"who": "Tall, athletic Roman man with broad shoulders, hard muscle and a flat stomach, a hooked nose, thick greying moustache, oil-yellow headcloth, clay-coloured coat and long dark leather bib."
 },
 "westerner-man/alchemy-5": {
 "rest": "He dozes bolt upright on a stool, empty teacup and saucer balanced on his knee, serene.",
@@ -18857,6 +19336,9 @@
 "a": "He kneels by his giant shaggy dog, scooping a ladle of shimmering holy water from a pail, patient.",
 "b": "He pours the shimmering ladle into the little cask on the dog's collar, its tongue lolling, quietly fond.",
 "other": ""
+},
+"westerner-man/animal-companion-2": {
+"who": "A slim, wiry, long-limbed Western European man with a thick dark auburn moustache, copper-brown leather armour, plum sleeves and a lean grey greyhound."
 },
 "westerner-man/animal-companion-3": {
 "a": "He raises his short herding stick, his big fawn mastiff pup balancing a grape on its muzzle, hopeful.",
@@ -18903,6 +19385,10 @@
 "swing": "none",
 "grip": "right hand"
 },
+"westerner-man/animal-handling-5": {
+"idle": "He stands scowling, arms folded, while a small lion nuzzles his firm stomach.",
+"who": "Roman man, tall and athletic with broad shoulders, hard muscle and a flat stomach, swept-back black hair, a squared black beard, a sleeveless lion-tan cuirass and wide maroon trousers"
+},
 "westerner-man/artistry-2": {
 "a": "He crouches in his raging mask behind a cabbage, ragged cloak wrapped tight, two crows pecking, brooding.",
 "b": "He springs up behind the cabbage in his raging mask, ragged cloak flung wide, two crows fleeing, wrathful.",
@@ -18913,7 +19399,13 @@
 },
 "westerner-man/artistry-3": {
 "leisure": "He dresses a plump goose in a paper crown and royal sash, bowing to it mockingly.",
-"talk": "He struts with belly out and nose in the air, mimicking some pompous prince, grinning wickedly."
+"talk": "He struts with chest out and nose in the air, mimicking some pompous prince, grinning wickedly.",
+"attack": "He whips the hurdy-gurdy out to the right on its taut strap, neckerchief and boots flying after it.",
+"idle": "He cranks the hurdy-gurdy resting on his lean hip, one eyebrow cocked, grinning slyly.",
+"rest": "He snores on his back with knees drawn up, the hurdy-gurdy lying on his flat stomach.",
+"surprised": "He claps a hand over his mouth, eyes popping, as buttons fly off his waistcoat.",
+"torn": "the waistcoat burst wide open, the shirt ripped across the stomach, one breeches leg split at the thigh",
+"who": "European man, lean and wiry with long limbs and a flat stomach, wild chestnut waves, short pointed beard, hooked nose, bottle-green waistcoat, battered wooden hurdy-gurdy on a strap"
 },
 "westerner-man/artistry-5": {
 "a": "He stands piping his hornpipe, leaning to the left with the ram's-head mouth dipped low, shyly smiling.",
@@ -18958,7 +19450,8 @@
 "a": "He slouches, flicking his hand up, a small gold coronet leaping to his shoulder on a scarlet ribbon, sullen.",
 "b": "He snaps the hand down, the gold coronet dropping to his boots on the same scarlet ribbon, defiant.",
 "other": "",
-"rest": "He slouches low in a small chair, rubbing his sore wrist beneath a pushed-up gold bangle, spent."
+"rest": "He slouches low in a small chair, rubbing his sore wrist beneath a pushed-up gold bangle, spent.",
+"who": "European man, slender and long-legged with graceful bare shoulders and a narrow waist, loose shoulder-length black hair, black silk halter top, scarlet light ribbons streaming from gold bangles"
 },
 "westerner-man/blood-5": {
 "who": "European man, towering and broad-shouldered, long straight ash-silver hair, glowing red eyes, wine-red full plate, long black cape, man-high wavy-bladed greatsword",
@@ -19066,7 +19559,12 @@
 "westerner-man/crossbow-3": {
 "a": "He crouches by a cowering thrall, huge crossbow on his back, gripping a low plank shield, grumbling.",
 "b": "He heaves the plank shield over the cowering thrall's head, two arrows stuck in it, bellowing.",
-"other": "cowering thrall"
+"other": "cowering thrall",
+"attack": "He throws his whole body forward and slams the cauldron lid down far to the right, roaring.",
+"idle": "He rests one elbow on his upright cauldron lid, one hip cocked, smirking sourly at the viewer.",
+"rest": "He sits slumped against his huge upright crossbow, snoring open-mouthed, belt unbuckled at his waist.",
+"torn": "siege coat shredded open over lean chest and flat stomach, one sleeve gone, breeches ripped at one thigh",
+"who": "Ruddy European man, slim and wiry with long, tightly muscled arms and a flat stomach, big thick chestnut moustache, chestnut hair balding at the temples, hip-length teal coat, iron cauldron lid."
 },
 "westerner-man/crossbow-4": {
 "a": "He slumps over his upright belly-bow, cheek sinking onto its curved stomach rest, eyes closed, weary.",
@@ -19091,14 +19589,16 @@
 "a": "He lifts the lid of an old trunk a crack, violet smoke fingers creeping out, bored.",
 "b": "He throws the lid open, and a smoky nightmare howls in his face, one eyebrow raised, unimpressed.",
 "other": "",
-"who": "European man, big and heavily muscled with a big round belly, black widow's peak, pointed black beard, dark green velvet coat, silver watchman's ratchet",
+"who": "European man, slim and wiry with long limbs and a taut flat stomach, black widow's peak, pointed black beard, dark green velvet coat, silver watchman's ratchet",
 "idle": "He stifles a yawn behind his hand, bored, his silver ratchet hanging at his side and trailing smoke.",
 "rest": "He snores sitting up, chin on his chest, hugging his silver ratchet like a toy bear.",
 "angry": "He drags a cringing smoke phantom up by its ear, glaring at it with his ratchet in his fist.",
 "surprised": "He plops down on his bottom, legs in the air, his silver ratchet spinning out of his hand.",
 "windup": "He leans back to the left, silver ratchet raised high behind his head, smoke pooling around it.",
 "attack": "He whirls the silver ratchet down overarm to the right, a huge smoke fist punching out of it.",
-"carry": "Silver ratchet held low in the right hand"
+"carry": "Silver ratchet held low in the right hand",
+"leisure": "He dunks a fat sausage into a mustard pot balanced on his raised knee, smirking contentedly.",
+"torn": "velvet coat split wide open over chest and flat stomach, one sleeve ripped off, hose torn at the thighs"
 },
 "westerner-man/doctor-1": {
 "a": "He stoops, sliding his long pointer staff under a green snake coiled beside an open basket, masked and wary.",
@@ -19114,7 +19614,8 @@
 },
 "westerner-man/doctor-3": {
 "rest": "He dozes tipped back on a stool, copper pot warming his lap, ladle slipping from his fingers.",
-"leisure": "He ties a bandage bonnet onto his ladle and chats with it like an old friend, chuckling."
+"leisure": "He ties a bandage bonnet onto his ladle and chats with it like an old friend, chuckling.",
+"who": "European man, chubby and soft with a big round belly and plump arms, full rosy cheeks, a soft white cap, a long cream apron and a cherry-red neckerchief."
 },
 "westerner-man/draconic-1": {
 "a": "He raises a stone gavel over a small block, bronze dragon wings folded, ghost soldier waiting, stern.",
@@ -19199,7 +19700,8 @@
 "westerner-man/fae-1": {
 "a": "He dips his curling vine wand to a clay pot, pink pixies sitting on a tiny sprout, dreamy.",
 "b": "He raises the wand, and the sprout shoots up heavy with grapes, pink pixies clinging on, enchanted.",
-"other": ""
+"other": "",
+"who": "Roman man, slim and graceful with a slender waist and long legs, very long light brown curls dotted with pink blossoms, petal-green one-shoulder drape, curling grapevine wand, tiny pink pixies"
 },
 "westerner-man/fae-3": {
 "a": "He swings his thornwood sword high over a fat honeycomb on a block, golden fairies scattering, earnest.",
@@ -19281,7 +19783,10 @@
 "b": "He drops the hailstone, its pan sinks, and the coins rise toward his waiting eyes, satisfied.",
 "other": "",
 "leisure": "He kneels on one knee, flicking a hailstone like a marble at a row of coins, coolly amused.",
-"celebrate": "He bites a new gold coin and nods once, hailstones hopping round his boots, faintly smiling."
+"celebrate": "He bites a new gold coin and nods once, hailstones hopping round his boots, faintly smiling.",
+"attack": "He wallops forward with the frozen coin purse at full stretch, his whole lean body thrown behind it, stone-faced.",
+"torn": "the mail shirt and wool tunic burst open over chest and flat stomach, one sleeve ripped away",
+"who": "European man, slim and wiry with long hard limbs, swept-back black hair, short frosted beard, one clouded white eye, dark mail shirt, shaggy fur collar"
 },
 "westerner-man/frost-4": {
 "a": "He holds a red apple on one palm, snow petals circling it slowly, one finger lifted, relaxed.",
@@ -19368,6 +19873,9 @@
 "angry": "He shoves forward with the oak bar held level across his chest, slow as an ox, frowning.",
 "leisure": "He holds out his upturned felt cap with a plump robin sitting in it, softly delighted."
 },
+"westerner-man/leadership-2": {
+"who": "Roman man, slim and wiry with a trim flat stomach and long springy legs, close-cropped black curls, bold aquiline nose, cocked cap, poppy-red drum"
+},
 "westerner-man/leadership-3": {
 "a": "He pushes his broom far forward into a small leaf pile beside a grinning little wind sprite, weary.",
 "b": "He slumps back, broom held upright, as the little wind sprite blows the leaves over him, sighing.",
@@ -19413,6 +19921,9 @@
 "a": "He leans toward a small round bush, long garden shears wide open around one stray twig, stern.",
 "b": "He snaps the long shears shut at the same round bush, the stray twig flying off, sternly satisfied.",
 "other": ""
+},
+"westerner-man/magic-unorthodox-1": {
+"who": "European man, chubby and soft with a big round belly, full cheeks and plump arms, light brown curls, small curled moustache, puffed cream cap and silver sweet tongs"
 },
 "westerner-man/magic-unorthodox-2": {
 "a": "He draws back his mosaic hammer from a loose gold tile on a sleeping mosaic lion's nose, focused.",
@@ -19476,6 +19987,10 @@
 },
 "westerner-man/nature-1": {
 "rest": "He sleeps slumped against a stack of flowerpots, one upturned on his head like a nightcap."
+},
+"westerner-man/nature-2": {
+"leisure": "He leans back and rolls an olive up his bare chest towards his open mouth, amused.",
+"who": "Roman man, slim and sinewy with long, tightly muscled arms and a flat stomach, short dark curls and beard, open sleeveless white shirt, terracotta calf wraps"
 },
 "westerner-man/nature-3": {
 "celebrate": "He waltzes with his upright hoe, his straw hat perched on its blade, roaring with laughter.",
@@ -19598,7 +20113,8 @@
 "a": "He holds one hand of a many-armed stone statue, feather duster raised to its brow, reserved.",
 "b": "He bows low over the same stone hand, feather duster swept down to the statue's feet, solemnly courteous.",
 "other": "",
-"leisure": "He conducts an unheard waltz with the blush rose as his baton, eyes closed, privately content."
+"leisure": "He conducts an unheard waltz with the blush rose as his baton, eyes closed, privately content.",
+"who": "European man, tall, slender and graceful with a narrow waist and long legs, long black hair tied low with a blush ribbon, peacock dress uniform with silver epaulettes"
 },
 "westerner-man/roguery-4": {
 "a": "He sits beside a sobbing bridge troll, reaching up to dab its huge wet cheek with a kerchief, tender.",
@@ -19628,7 +20144,12 @@
 "b": "He lifts the falcata from his stool and stops the thrall's wooden sword mid-swing, sighing.",
 "other": "thrall",
 "celebrate": "He lifts his falcata barely shoulder high, his other hand stifling a yawn, drily pleased.",
-"leisure": "He carves paper-thin slices off a fat sausage with his great curved falcata, quietly smug."
+"leisure": "He carves paper-thin slices off a fat sausage with his great curved falcata, quietly smug.",
+"attack": "He heaves forward shoulder first, falcata chopped down far to the right with both hands, grunting.",
+"idle": "He rests his falcata against his narrow hip and scratches his stubble, smiling tiredly.",
+"surprised": "He hugs his burst scale vest around his lean waist, knees knocked together, startled.",
+"who": "Roman man, lean and wiry with tight, hard muscle and long limbs, short greying hair, heavy stubble, sunburnt bare arms, date-brown scale vest, forward-curved falcata.",
+"windup": "He leans back from his narrow hips, falcata raised high overhead in both hands, scowling wearily."
 },
 "westerner-man/smithing-1": {
 "a": "He kneels hugging a dented bronze cauldron on its side, shield hammer drawn back beside his ear, focused.",
@@ -19664,7 +20185,8 @@
 "other": "",
 "rest": "He slumps on a milking stool, feeding his hedgehog the other half of his apple, happily tired.",
 "sad": "He squats down beside his dimmed hedgehog, one finger on its paw, sniffling quietly.",
-"angry": "He rolls up one sleeve with a hard scowl, elbows wide, the hedgehog bristling at his feet."
+"angry": "He rolls up one sleeve with a hard scowl, elbows wide, the hedgehog bristling at his feet.",
+"who": "European man, soft and chubby with a big round belly, full cheeks and plump arms, short brushed-back chestnut waves, short chestnut beard, harvest-gold smock-shirt, round glowing hedgehog spirit with golden-green spines"
 },
 "westerner-man/spirit-nature-4": {
 "a": "He lifts his bronze-bladed spear upright, the glowing laurel cluster floating close above his shoulder, solemn.",
@@ -19689,7 +20211,9 @@
 "b": "He slaps the cup down, big bone dice tumble across the coffin, and both ghosts clutch their heads, gleeful.",
 "other": "",
 "surprised": "He dangles by his torn coat tails from two small ghosts, dice spilling, jaw dropped.",
-"idle": "He rattles the dice cup beside his ear, small ghosts leaning out of it, grinning crookedly."
+"idle": "He rattles the dice cup beside his ear, small ghosts leaning out of it, grinning crookedly.",
+"torn": "waistcoat and shirt burst open over his flat stomach, trousers torn at the thighs, hips covered",
+"who": "European man, lean and wiry with hard ropy muscle and long limbs, thick chestnut muttonchops, a low crooked black hat and a roomy black undertaker's coat."
 },
 "westerner-man/survival-2": {
 "rest": "He sits with the worn basket between his outstretched legs, weaving in fresh willow, tired but peaceful."
@@ -19714,8 +20238,17 @@
 "swing": "none",
 "grip": "both hands"
 },
+"westerner-man/survival-5": {
+"attack": "He swings the smoked haunch sideways to the right with both hands, chest first, roaring.",
+"celebrate": "He leans back and blows his hunting horn at the sky, chest thrust out, joyful.",
+"rest": "He snores on his back with knees drawn up, hands folded on his flat stomach, content.",
+"torn": "the tartan shirt burst open over chest and stomach, one sleeve torn off, one brace snapped",
+"who": "European man, rangy and wiry with hard, lean muscle and long legs, short auburn hair, thick auburn beard streaked grey, violet-and-pink tartan shirt, brass-rimmed hunting horn"
+},
 "westerner-man/tailoring-3": {
-"leisure": "He squats, strapping a tiny padded sandal onto an old tortoise's foot, scowling tenderly."
+"leisure": "He squats, strapping a tiny padded sandal onto an old tortoise's foot, scowling tenderly.",
+"surprised": "He covers his bare stomach with two sandals, hunched and blushing, his snapped straps dangling.",
+"who": "Roman man, tall, slim and wiry with lean shoulders and a bare flat hard stomach, black hair with shaved sides, heavy stubble, crossed oxhide chest straps, one studded shoulder guard."
 },
 "westerner-man/tailoring-4": {
 "sad": "He dangles one bare, empty spool on its string, shoulders sunk, silent for once."
@@ -19729,6 +20262,11 @@
 "westerner-man/thrall-alchemy-1": {
 "rest": "He has slid down the wall on his oily back, legs splayed, chuckling wearily."
 },
+"westerner-man/thrall-alchemy-2": {
+"celebrate": "He drums on his flat stomach with two fingers, moustache lifted in a shy smile.",
+"surprised": "He drops flat on his stomach, both hands clapped over his ears, one eye squeezed shut.",
+"who": "European man, lean and rangy with long limbs and wiry forearms, thick brown-grey moustache, long burnt-hemmed grey smock, iron collar, long flat-bladed soap paddle"
+},
 "westerner-man/thrall-alchemy-4": {
 "a": "He grips the soapy helmet jammed over a seated recruit's face, chained hands tugging upward, scowling.",
 "b": "He staggers back with the helmet popped free in both hands, suds flying, the recruit gasping happily, gruffly relieved.",
@@ -19738,6 +20276,9 @@
 "westerner-man/thrall-alchemy-5": {
 "celebrate": "He bounds into the air and clicks his heels, flask clasped safely in both hands, beaming."
 },
+"westerner-man/thrall-animal-handling-1": {
+"who": "European man, big, chubby and cuddly with a soft round belly and soft arms, thick light brown mop, fluffy round beard, roomy grey smock, plump grey pigeon."
+},
 "westerner-man/thrall-animal-handling-2": {
 "a": "He stands before a small mud-stuck handcart, its plaited rope slack over his shoulder, cheerful.",
 "b": "He strains forward, the plaited rope taut over his shoulder, the small handcart lurching from the mud, beaming.",
@@ -19745,7 +20286,8 @@
 },
 "westerner-man/thrall-animal-handling-3": {
 "rest": "He sits back to back with his lion, both heads tipped back, grandly worn out.",
-"leisure": "He ties a big silk bow into his lion's mane with a hairdresser's flourish, thoroughly charmed."
+"leisure": "He ties a big silk bow into his lion's mane with a hairdresser's flourish, thoroughly charmed.",
+"who": "Roman man, slim and wiry with a taut bare chest and flat hard stomach, glossy swept-back black hair, grand upturned moustache, open tawny-gold jacket, maned lion companion."
 },
 "westerner-man/thrall-animal-handling-4": {
 "a": "He stretches over a small sheep-shaped bush, iron shears wide open at its leafy head, squinting carefully.",
@@ -19768,6 +20310,9 @@
 "a": "He stands in a tub of purple grapes, one knee kicked high, tambourine raised overhead, grinning.",
 "b": "He stomps down and smacks the tambourine at his hip, purple juice splashing over the tub, laughing.",
 "other": ""
+},
+"westerner-man/thrall-artistry-5": {
+"who": "European man, tall and athletic with broad shoulders, a deep hard chest and a flat stomach, straight russet hair, a full russet beard, a green blanket tunic and old bagpipes"
 },
 "westerner-man/thrall-athletics-2": {
 "a": "He swings a long wooden flail up behind his head over a sheaf of wheat, eager.",
@@ -19881,7 +20426,8 @@
 "talk": "He holds one flat hand high overhead, showing how tall the ghost stood, eyes twinkling."
 },
 "westerner-man/thrall-lore-4": {
-"rest": "He stands with his brow against a cold stone pillar, flexing his ink-stained writing hand, weary."
+"rest": "He stands with his brow against a cold stone pillar, flexing his ink-stained writing hand, weary.",
+"who": "European man, tall, slender and graceful with a narrow waist and long legs, with long dark gold hair tied at the nape, a blue-grey stand-collar tunic and a broken gold circlet piece on his white sash."
 },
 "westerner-man/thrall-lore-5": {
 "a": "He leans close to a chattering raven on a post, hand cupped to his ear, wax tablet lowered, attentive.",
@@ -19953,6 +20499,11 @@
 "other": "",
 "idle": "He grips his timber prop crosswise, snarling, while a stout old pit pony peeps round his legs."
 },
+"westerner-man/thrall-mining-2": {
+"attack": "He slams the full ore basket forward at waist height with both hands, teeth bitterly clenched.",
+"torn": "the gown is shredded open over chest and stomach, one sleeve torn off, the hem in ribbons",
+"who": "Lean, wiry Roman man with sloping shoulders and corded forearms, sallow skin, limp dark hair and beard, a sulphur-stained grey gown and a wicker ore basket."
+},
 "westerner-man/thrall-mining-4": {
 "a": "He kneels bent low, pushing his broad trowel into the soil beneath one leafy turnip, serene.",
 "b": "He kneels leaning back, lifting the fat turnip by its leaves, soil crumbling off, quietly blissful.",
@@ -19991,7 +20542,9 @@
 },
 "westerner-man/thrall-negotiation-4": {
 "rest": "He naps flat on his back, the big fish for a pillow, tally board over his face.",
-"talk": "He leans in to the right, tapping the chalk strokes on his tally board, haggling with shrewd good humour."
+"talk": "He leans in to the right, tapping the chalk strokes on his tally board, haggling with shrewd good humour.",
+"surprised": "He jumps back on one foot, hugging the fish tight to his stomach, jaw dropped.",
+"who": "Roman man, tall and athletic with broad shoulders and a bare, flat, firmly muscled stomach, iron-grey brush-cut hair, broad grey moustache, cropped faded coral pullover, big silver fish, wooden tally board."
 },
 "westerner-man/thrall-ranged-1": {
 "a": "He leans on a round straw butt with one palm, gripping the arrow sunk in its centre, patient.",
@@ -20057,7 +20610,10 @@
 "a": "He crouches by a grain sack, poking a long stick at the cheese in an open spring trap, curious.",
 "b": "He jerks back on his heels, the sprung trap clamped on the stick's end, cheese flying, thrilled.",
 "other": "",
-"rest": "He sleeps sitting on a big coiled spring, bobbing gently, head lolling, goggles askew, smiling."
+"rest": "He sleeps sitting on a big coiled spring, bobbing gently, head lolling, goggles askew, smiling.",
+"leisure": "He leans back and lets a small spring walk down his flat stomach, giggling.",
+"torn": "the ochre coat burst open over the stomach, buckles popping, one trouser knee ripped wide",
+"who": "European man, slim and wiry with tight hard muscle and long limbs, wiry dark hair standing up, short singed beard, brass goggles on his forehead, thick steel spring"
 },
 "westerner-man/thrall-smithing-4": {
 "leisure": "He chimes a row of nails hanging from a cord with his nail header, listening happily."
@@ -20072,7 +20628,11 @@
 "westerner-man/thrall-spirit-2": {
 "a": "He bends over his bronze bowl of dark water, the smoky raven above holding a pebble, looking gloomy.",
 "b": "He shuts his eyes as the raven's pebble plops into the bowl and splashes his face, utterly unsurprised.",
-"other": ""
+"other": "",
+"attack": "He throws his whole wiry body behind the bowl, swinging it flat to the right at full stretch.",
+"idle": "He rests his bronze bowl against his flat stomach, deadpan, while the raven nests in his curls.",
+"rest": "He snores on his back with his knees drawn up, the raven riding on his flat stomach.",
+"who": "Roman man, lean and wiry with long limbs and a flat stomach, thinning black curls, grey-shot beard, slipping raven-blue robe, bronze bowl and smoky raven spirit"
 },
 "westerner-man/thrall-spirit-4": {
 "a": "He lifts his gnarled staff, a sapling under one arm, the mossy badger spirit crouching ready, mild.",
@@ -20286,12 +20846,12 @@
 "rest": "She sits with her legs splayed around her small fruit press, chin on its handle, happily spent."
 },
 "westerner-woman/alchemy-3": {
-"who": "European woman, heavy-set and round-bellied with ruddy skin, a floppy black pointed hat, a bushy brown tail of hair, a patched plum skirt and striped stockings",
+"who": "European woman, wide-hipped and full-thighed with a clear waist and ruddy skin, a floppy black pointed hat, a bushy brown tail of hair, a patched plum skirt and striped stockings",
 "idle": "She leans heavily on her upright long ladle, one fist on her hip, squinting sourly.",
 "sad": "She pulls the floppy hat brim down over her ears with both hands, shoulders slumped.",
 "leisure": "She pops a pickled onion into her mouth from the jar hugged under her arm, smirking.",
 "rest": "She slumps against the upright crooked broom, rubbing her aching lower back, grimacing.",
-"talk": "She counts prices off on her thick fingers for someone off to the right, grumbling.",
+"talk": "She counts prices off on her strong fingers for someone off to the right, grumbling.",
 "angry": "She shakes the crooked broom by its neck, scolding its bristles nose to nose.",
 "surprised": "She jumps back, hugging her smoking hat against her burst bodice, eyes wide open.",
 "torn": "bodice laces burst, one blouse sleeve ripped off, skirt torn to the knee",
@@ -21727,7 +22287,9 @@
 "b": "He sinks at the knees, rope hauled down to his belt, a brimming bucket risen from the well, singing merrily.",
 "other": "",
 "rest": "He sits on a thick log, combing sawdust out of his bushy tail, humming tiredly.",
-"angry": "He saws through a log with wild, huge strokes, sawdust flying, singing through gritted teeth."
+"angry": "He saws through a log with wild, huge strokes, sawdust flying, singing through gritted teeth.",
+"idle": "He rests his long saw upright on one shoulder, drumming on his firm stomach and humming merrily.",
+"who": "Wolfkin man, tall and athletic with broad shoulders and a flat firm stomach, copper-red fur, white muzzle and belly, one flopped ear, curled plumed tail, long crosscut saw"
 },
 "wolfkin-man/blood-1": {
 "a": "He flips a gold coin above his palm, long crimson needles hovering in a ring round it, cold.",
@@ -21741,6 +22303,12 @@
 "other": "",
 "rest": "He squats and gnaws a ham bone, one ear still pricked, exhausted but watchful.",
 "leisure": "He holds up his master's velvet hat and brushes it with fussy, tender care."
+},
+"wolfkin-man/blood-3": {
+"attack": "He thrusts his broad chest far to the right, the orb bursting in his outstretched hand.",
+"celebrate": "He shimmies with both arms raised, his hips rolling and gold chain swinging, barely smirking.",
+"who": "Wolfkin man, tall and athletic with broad shoulders and a hard flat tan stomach, reddish-black fur, chin-length wine-red hair, gold monocle, knotted rose shirt.",
+"windup": "He leans far back to the left, chest pulled away, the glowing orb held high behind him."
 },
 "wolfkin-man/blood-4": {
 "a": "He braces low behind his crimson hexagonal shield while the staff fighter raises a pole overhead, silently calm.",
@@ -21881,6 +22449,10 @@
 "other": "",
 "rest": "He dozes seated on his upturned bucket, chin on his chest, a steaming towel round his neck."
 },
+"wolfkin-man/doctor-5": {
+"surprised": "He throws both arms overhead, rocking back on his heels, back arched, staring in shock.",
+"who": "Wolfkin man, lean and wiry with tight hard muscle and long limbs, dark sable fur, greying muzzle, scar across the snout, scruffy cheek ruffs, long bushy tail."
+},
 "wolfkin-man/draconic-2": {
 "a": "He raises his gold-ringed fist above soft wax on a small rattling casket, one eyebrow politely lifted.",
 "b": "He presses the ring down into the wax, violet flame licking round the now still casket, coldly satisfied.",
@@ -21915,6 +22487,11 @@
 "b": "He flings both sabres wide, tossing the veil high above the straw dummy, winking.",
 "other": "",
 "rest": "He sprawls face up like a slain stage hero, arms flung wide, silk rose between his teeth."
+},
+"wolfkin-man/elemental-1": {
+"celebrate": "He dances on one foot, shaking his hips, arms high, the orbs circling him.",
+"talk": "He drums on his taut stomach with both hands, loudly announcing the next marvel.",
+"who": "Wolfkin man, white-furred, slim and wiry with tight hard muscle and long limbs, mane streaked red, blue and gold, huge fluffy tail curled over his back, floating orbs"
 },
 "wolfkin-man/elemental-2": {
 "a": "He takes one end of a rolled star chart from a big owl's beak, glass sky sphere floating above, wistful.",
@@ -21987,6 +22564,9 @@
 "b": "He leans in and blows, and the ember flares orange across his tired face, faintly hopeful.",
 "other": ""
 },
+"wolfkin-man/faith-4": {
+"who": "A chubby, soft-armed wolfkin man with full cheeks, warm brown fur, a big soft round cream belly, a sky-blue robe knotted at the waist, and a satchel of loaves."
+},
 "wolfkin-man/fire-1": {
 "a": "He hugs a small potion cauldron between flaming arms, cheeks puffed, impatient.",
 "b": "He throws his head back roaring, flames leap, and the green potion boils over, proud.",
@@ -22014,7 +22594,11 @@
 "a": "He hoists a lantern high to peer into the dark, blunderbuss on his shoulder, gloomy.",
 "b": "He lets the lantern sink to his knee and sighs, ears drooping, blunderbuss still shouldered, weary.",
 "other": "",
-"rest": "He dozes on his feet, hung by his coat collar from a post, blunderbuss dangling, glum."
+"rest": "He dozes on his feet, hung by his coat collar from a post, blunderbuss dangling, glum.",
+"angry": "He slowly rolls one sleeve higher up his sinewy forearm, glowering with one eye wide open.",
+"attack": "He rams the blunderbuss stock far out to the right at waist height, his whole weight behind it.",
+"torn": "the leather coat ripped open over his flat stomach, one sleeve and both trouser knees ripped",
+"who": "Wolfkin man, lean, rangy build with long wiry limbs, drab brown fur, grey muzzle, one ear tipped sideways, chunky green scarf, stout brass-mouthed blunderbuss."
 },
 "wolfkin-man/firearm-3": {
 "a": "He aims his long musket dead level, a full water bucket hanging from the barrel, stern.",
@@ -22051,6 +22635,9 @@
 "carry": "Ice sword flat on the right shoulder",
 "swing": "left",
 "grip": "both hands"
+},
+"wolfkin-man/frost-4": {
+"who": "Wolfkin man, chubby and round with a big soft belly and plush cheeks, grey fur, one fang showing, sable hat, bulky quilted coat, long iron ice tongs"
 },
 "wolfkin-man/holy-1": {
 "a": "He flexes both bare arms until they blaze gold behind a slumped bandaged man on a stool, grinning proudly.",
@@ -22151,6 +22738,10 @@
 "swing": "none",
 "grip": "left hand"
 },
+"wolfkin-man/leadership-5": {
+"celebrate": "He jumps to the right with his broad chest thrust out, arms flung back, laughing.",
+"who": "Beige wolfkin man, tall and broad-shouldered with hard, clear muscle and a flat bare stomach, one flopped ear, shaggy brown hair, open coral coat, huge iron key ring"
+},
 "wolfkin-man/lightning-1": {
 "a": "He holds his two copper rods wide apart, tiny yellow sparks at their tips, beaming.",
 "b": "He taps the rods together, and a yellow flash stands all his fur on end, happily surprised.",
@@ -22238,7 +22829,8 @@
 "a": "He dips his huge frying pan, a golden pancake sizzling under the drooling thrall's nose, cheerful.",
 "b": "He flicks the pan up, and the pancake flips high past the thrall's snapping mouth, delighted.",
 "other": "thrall",
-"rest": "He sits on his upturned frying pan, belt loosened, rubbing his full belly with a drowsy grin."
+"rest": "He sits on his upturned frying pan, belt loosened, rubbing his full belly with a drowsy grin.",
+"who": "Wolfkin man, chubby and soft with a big round belly, full cheeks and plump arms, golden brown fur, white muzzle, curly dark topknot, striped cook's coat, giant iron frying pan"
 },
 "wolfkin-man/melee-unorthodox-2": {
 "a": "He whirls his barnacled anchor overhead on its chain beside a broken mast stump, sorrowful.",
@@ -22333,8 +22925,12 @@
 },
 "wolfkin-man/ranged-unorthodox-1": {
 "a": "He lies in a hammock, squinting through his raised pink-corded blowpipe like a spyglass, lazy.",
-"b": "He sags back in the hammock, blowpipe dropped across his belly, yawning hugely, shameless.",
-"other": ""
+"b": "He sags back in the hammock, blowpipe dropped across his stomach, yawning hugely, shameless.",
+"other": "",
+"idle": "He leans on his upright blowpipe and scratches his flat stomach, smiling drowsily.",
+"leisure": "He lounges with a coconut on his stomach, sipping from it through his blowpipe, utterly content.",
+"rest": "He sleeps face-down in a short, sagging hammock, both arms dangling, mouth open.",
+"who": "Wolfkin man, lean and wiry with long limbs and a hard flat stomach, sandy grey fur, loose dark curls, one tipped ear, palm-green loincloth and long bamboo blowpipe."
 },
 "wolfkin-man/ranged-unorthodox-3": {
 "a": "He cranks the big winding key of his brass disc launcher, winking over his shoulder, vain.",
@@ -22507,7 +23103,10 @@
 "surprised": "He catches a blow on the taut chain above his head, knees buckling, robe in tatters, aghast."
 },
 "wolfkin-man/thrall-alchemy-4": {
-"surprised": "He pinches his nose shut as his vial pops its stopper, his clothes in shreds, aghast."
+"surprised": "He pinches his nose shut as his vial pops its stopper, his clothes in shreds, aghast.",
+"celebrate": "He throws his head back and drains his own smoking vial, chest thrust out, gloating.",
+"rest": "He snores on his back, knees drawn up, the smoking vial standing on his flat stomach.",
+"who": "Wolfkin man, lean and wiry with long limbs and a hard flat stomach, glossy black fur, ivory face, slicked-back dark-green hair, huge puffed shoulders, iron collar chained to his cuffs."
 },
 "wolfkin-man/thrall-animal-handling-1": {
 "a": "He leans in, meat hook caught under the lid of a snapping, sharp-toothed treasure chest, snarling.",
@@ -22522,7 +23121,10 @@
 "b": "He slouches his whole weight onto the long pole, pushing it deep into the water, lazily content.",
 "other": "",
 "rest": "He lounges on one side in the hay with a milk jug, foam on his snout, contented.",
-"leisure": "He fishes with a line tied to his tail, hands behind his head, not bothered at all."
+"leisure": "He fishes with a line tied to his tail, hands behind his head, not bothered at all.",
+"attack": "He heaves the hay fork up and far to the right, as if pitching hay, chest first.",
+"celebrate": "He leans back and slaps a drumroll on his firm bare stomach, laughing.",
+"who": "Tall, athletic, broad-shouldered wolfkin man with hard, clear muscle and a flat stomach, soft grey fur, white belly, long messy sea-green-black hair, one folded ear, open straw-coloured shirt, wooden hay fork."
 },
 "wolfkin-man/thrall-animal-handling-4": {
 "rest": "He slumps against his meat bucket, studying the fresh toothmarks in his own boot, weary but intrigued."
@@ -22730,7 +23332,8 @@
 "surprised": "He lands bottom-first in his wicker basket, legs in the air, shirt torn, dumbfounded."
 },
 "wolfkin-man/thrall-nature-5": {
-"angry": "He hoists his pumpkin overhead to smash it, arms shaking, snarling, yet cannot let go."
+"angry": "He hoists his pumpkin overhead to smash it, arms shaking, snarling, yet cannot let go.",
+"who": "Wolfkin man, chubby and soft with a big round belly and full cheeks, black fur with white blaze and chest, shaggy dark-brown hair, green braces, big ribbed orange pumpkin."
 },
 "wolfkin-man/thrall-negotiation-1": {
 "a": "He bends over a straw nest, both huge hands cupped round a plump sitting hen, shy.",
@@ -22749,7 +23352,8 @@
 },
 "wolfkin-man/thrall-negotiation-5": {
 "rest": "He slouches against a post, massaging his aching jaw with both hands, eyes drooping, all talked out.",
-"angry": "He rips the label off his tonic bottle with a grand sweep of the arm, snarling."
+"angry": "He rips the label off his tonic bottle with a grand sweep of the arm, snarling.",
+"who": "Wolfkin man, chubby and soft with a big plush belly and full cheeks, black fur with tan chest, curled copper forelock, open peacock-blue tailcoat, striped trousers, green tonic bottle"
 },
 "wolfkin-man/thrall-ranged-1": {
 "a": "He lifts a ramrod high in both hands, his spoon-stuffed hand cannon clamped between his knees, grinning wickedly.",
@@ -22776,7 +23380,9 @@
 "a": "He spins a slim knife on one raised fingertip, other hand creeping toward a gawking gentleman's purse, sly.",
 "b": "He keeps the knife spinning and whisks the purse behind his back, the gawking gentleman applauding, smirking.",
 "other": "gawking gentleman",
-"rest": "He slouches against a post, picking his teeth with his slimmest knife, lazy and footsore."
+"rest": "He slouches against a post, picking his teeth with his slimmest knife, lazy and footsore.",
+"celebrate": "He shimmies with his hips swinging, arms high, poncho whirling round him, laughing.",
+"who": "Wolfkin man, lean and wiry with long limbs, dusty red fur, thick white-tipped fox tail, black hair over one eye, shapeless brown poncho."
 },
 "wolfkin-man/thrall-roguery-2": {
 "rest": "He sits with his legs splayed out, tossing grapes into his own mouth, tired and happy."
@@ -23115,7 +23721,11 @@
 "a": "She stands on an upturned crate, both red signal flags thrust out to her left, scowling.",
 "b": "She stands on the upturned crate, both red signal flags swung across to her right, barking crossly.",
 "other": "",
-"celebrate": "She thumps her iron rammer down hard, gravel jumping round her boots, one gruff grin escaping."
+"celebrate": "She thumps her iron rammer down hard, gravel jumping round her boots, one gruff grin escaping.",
+"idle": "She leans her hip on the upright rammer, squinting along the ground with one eye, unimpressed.",
+"leisure": "She puffs a stubby clay pipe, one hand on her hip, ears upright, secretly blissful.",
+"torn": "both braces snapped, shirt ripped open across the stomach, one trouser knee torn out",
+"who": "Wolfkin woman, rugged and hard-packed with a tight waist, flat stomach, wide sturdy hips, dense powerful thighs and firm forearms, rough iron-grey plait, broad dark-grey ears, thick tail, iron paving rammer"
 },
 "wolfkin-woman/blood-1": {
 "a": "She crosses two crimson crescents before her face, bowing to a straw dummy in a hat, haughty.",
@@ -23528,6 +24138,11 @@
 },
 "wolfkin-woman/intimidation-2": {
 "rest": "She straddles a backward chair, chin on its backrest, keys dangling from one finger, wearily watchful."
+},
+"wolfkin-woman/intimidation-3": {
+"attack": "She throws herself chest-first through the air to the right, staff held out ahead in both hands.",
+"idle": "She cradles her padded staff across her waist in both arms, smiling kindly.",
+"who": "Wolfkin woman, thick-thighed and wide-hipped with strong shoulders, a clear waist and a flat stomach, deep brown skin, a low puff of black curls and a sky-blue wrestling suit."
 },
 "wolfkin-woman/intimidation-4": {
 "a": "She slouches beside an open barrel, wooden sword on her shoulder, one hand tossing up a turnip, half asleep.",
@@ -24216,7 +24831,12 @@
 "celebrate": "She raises one closed fist wrapped in her own chain, silent, with a small, proud smile."
 },
 "wolfkin-woman/thrall-smithing-4": {
-"celebrate": "She clamps one fist around her own wagging tail, scowling, while a crooked grin escapes her."
+"celebrate": "She clamps one fist around her own wagging tail, scowling, while a crooked grin escapes her.",
+"attack": "She barges to the right shoulder-first behind the breastplate, both feet off the ground, bellowing.",
+"carry": "Breastplate hugged to the waist in both arms",
+"rest": "She snores on her back with knees drawn up, the breastplate over her stomach like a shell.",
+"who": "Wolfkin woman, solid and strong with a firm waist, wide hips and dense, powerful thighs, grey-streaked brown hair in a messy topknot, grizzled ears and thick tail, dented steel breastplate.",
+"windup": "She rocks back to the left on one heel, hugging the breastplate to her waist, scowling."
 },
 "wolfkin-woman/thrall-spirit-1": {
 "a": "She lifts her rattle staff, a frightened recruit huddled behind the green tortoise spirit, her smile teasing.",
@@ -24399,7 +25019,10 @@
 "b": "She heaves the oak shield up over the crouching comrade, the sandbag thudding against it, steadfast.",
 "other": "comrade",
 "rest": "She eats smoked fish off her shield, laid across her outstretched legs like a table, peaceful.",
-"sad": "She holds up a dark, unlit lantern towards the horizon, tail hanging low, quietly lonely."
+"sad": "She holds up a dark, unlit lantern towards the horizon, tail hanging low, quietly lonely.",
+"attack": "She throws her whole weight into the great shield, slamming it far to the right, fierce.",
+"who": "Wolfkin woman, tall and steadfast with strong shoulders, a defined waist, flat stomach, full curving hips and grand thick thighs, deep brown skin, short black curls, huge fluffy black tail, great round oak shield",
+"windup": "She leans far back to the left, hugging her great shield upright against her chest, determined."
 },
 "wolfkin-woman/weapon-and-shield-2": {
 "a": "She holds her mirrored shield low beside a thrall wearing a cap with donkey ears, blank-faced.",

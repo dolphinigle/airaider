@@ -1,0 +1,52 @@
+{
+"catkin-man/smithing-4": {
+"id": "catkin-man/smithing-4",
+"row": {
+"bodyText": "tall athletic furry build, broad hammer-swinger's shoulders, a deep hard chest, thick corded arms with strong forearms, a flat firm stomach with clear rows of muscle, long powerful legs, soot-dulled black fur, a slightly lighter charcoal-black chest and stomach, long thick black tail",
+"heightCm": 187,
+"clothes": "bare chest and bare flat stomach, loose low-slung stone-grey trousers with dull teal patches on the knees, a wide dull teal cloth sash wound low around the hips, an old rusted-red leather neck strap, one long rusted-red forge glove, scuffed grey boots"
+},
+"splash": {
+"out": "bare chest and bare flat stomach, loose low-slung stone-grey trousers with dull teal knee patches, a wide dull teal sash, an old rusted-red leather neck strap, one long rusted-red forge glove, scuffed grey boots",
+"look": "soot-dulled plain black fur, grey-smudged black muzzle, charcoal-black chest and stomach, heavy-lidded flat copper eyes"
+},
+"sprites": {
+"who": "Black cat catkin man, tall and athletic with broad shoulders, hard muscle and a flat firm stomach, soot-dulled fur, sleepy copper eyes and one long rusted-red forge glove.",
+"attack": "He swings the nail pail out to the right at full stretch, chest first, nails flying, teeth clenched."
+},
+"note": ""
+},
+"catkin-man/animal-handling-3": {
+"id": "catkin-man/animal-handling-3",
+"row": {
+"bodyText": "tall, upright cavalryman's furry build, wide strong shoulders, a firm full chest tapering to a trim waist and a flat hard stomach, well-cut arms with steady, sinewy forearms, long rider's thighs firm with muscle, short dusty grey-brown fur, pale cream chest and stomach, long tail with a dark brown tuft",
+"clothes": "tight faded-red wool riding jacket buttoned to the neck with pewter buttons and fitting close over the broad chest and flat stomach, saddle-tan leather patches on the elbows, close-fitting brown breeches, worn saddle-tan riding boots; covered from neck to toe, the athletic build plain under the cloth"
+},
+"splash": {
+"look": "dusty grey-brown lion fur, pale cream muzzle, chest and stomach, short dark brown mane trimmed like a clipped crest, left eye amber, right eye clouded milky white"
+},
+"sprites": {
+"who": "Catkin lion man, tall and athletic with broad shoulders, strong arms and a flat stomach, dusty grey-brown fur, short clipped dark mane, one clouded white eye, faded-red riding jacket",
+"torn": "the breeches split at the seat and thighs, the jacket burst open over the chest"
+},
+"note": ""
+},
+"catkin-man/crossbow-4": {
+"id": "catkin-man/crossbow-4",
+"row": {
+"bodyText": "tall, springy athletic furry build, big round shoulders, a proud broad chest, bold hard-muscled arms, a flat firm stomach with crisp muscle, strong bouncing thighs and tight calves, bright golden fur with a cream furry chest and stomach, a long golden tail with a fluffy deep-ginger tuft",
+"heightCm": 184,
+"clothes": "sleeveless lime-zest top of wide-knotted cord mesh showing his cream chest and flat stomach through the gaps, snug navy wool trousers, plain navy belt with nothing hanging from it, sunset-pink and navy striped arm bands, short soft navy boots with pink cuffs"
+},
+"splash": {
+"out": "a sleeveless lime top of wide-knotted cord mesh showing his chest and flat stomach, snug navy wool trousers, a navy belt, pink-and-navy striped arm bands, short navy boots with pink cuffs",
+"look": "bright golden fur, cream muzzle, cream chest and flat stomach, wild mane of deep-ginger corkscrew curls, laughing green eyes"
+},
+"sprites": {
+"who": "Lion catkin man, tall and athletic with broad shoulders, clear hard muscle and a flat stomach, golden fur, wild mane of deep-ginger curls, lime mesh top, tufted tail.",
+"angry": "He shoves his broad chest forward, both fists cocked back, shouting with bared fangs.",
+"torn": "the mesh top unravelled off chest and stomach, one trouser leg, one arm band"
+},
+"note": ""
+}
+}

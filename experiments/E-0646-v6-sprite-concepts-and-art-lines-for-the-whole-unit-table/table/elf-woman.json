@@ -807,22 +807,22 @@
    "blow": "belly-bumps forward, both arms flung back"
   },
   "art": {
-   "who": "Elf woman, very tall, heavy and soft with a round belly and big arms, rosy, one long light brown braid, mauve tunic, wooden carrying cradle on her back.",
-   "idle": "She crouches and shades a small snail with one enormous hand, smiling softly.",
-   "sad": "She sits hunched on the ground, rolling one small pebble between her huge palms, eyes lowered.",
+   "who": "Elf woman, very tall, with long full thighs, wide hips, a trim waist, a flat stomach and firm arms, rosy, one long light brown braid, mauve tunic, wooden carrying cradle on her back.",
+   "idle": "She crouches and shades a small snail with one cupped hand, smiling softly.",
+   "sad": "She sits hunched on the ground, rolling one small pebble between her palms, eyes lowered.",
    "leisure": "She kneels over a little family of pebbles with smiling faces, gently setting the smallest in place.",
    "rest": "She sits slumped against her wooden cradle, munching a honey bun, eyes closed in contentment.",
    "talk": "She bends low to the right, hands on her knees, speaking softly with a reassuring smile.",
    "angry": "She presses a stone between her palms until it cracks, brows low and lips closed.",
-   "surprised": "She curls protectively around her belly on tiptoe, braid flying up, eyes wide, holding her breath.",
+   "surprised": "She curls protectively around her middle on tiptoe, braid flying up, eyes wide, holding her breath.",
    "torn": "one tunic sleeve torn off, the tunic ripped at the side, big holes in the leggings",
-   "celebrate": "She claps tiny claps beneath her chin, shoulders raised, ears perked, eyes lost in her cheeks.",
+   "celebrate": "She claps tiny claps beneath her chin, shoulders raised, ears perked, eyes crinkled shut.",
    "a": "She crouches in her leather shoulder straps, a scout with a splinted leg seated on the wooden cradle, calm.",
    "b": "She rises to her full height, the scout lifted high on the cradle and clinging on, smiling gently.",
    "other": "scout",
-   "windup": "She leans far back to the left, belly drawn in, both arms raised behind her, cheeks puffed.",
-   "attack": "She bumps her big belly forward to the right, both arms flung back, braid streaming behind her.",
-   "carry": "Cradle on the back, both hands clasped over the belly",
+   "windup": "She leans far back to the left, hips drawn in, both arms raised behind her, cheeks puffed.",
+   "attack": "She bumps her wide hip out to the right, both arms flung back, braid streaming behind her.",
+   "carry": "Cradle on the back, both hands clasped over the stomach",
    "swing": "none",
    "grip": "both hands"
   }
@@ -1797,6 +1797,42 @@
    "carry": "Left hand on the scabbard, right turning collar up",
    "swing": "none",
    "grip": "both hands"
+  }
+ },
+ {
+  "id": "dark-5",
+  "concept": {
+   "idle": "strokes the sceptre's orb, smoke fingers rising",
+   "sad": "touches the broken point of her crown",
+   "leisure": "inks another traitor's name in a little book",
+   "rest": "sits enthroned upon her own kneeling shadow",
+   "talk": "confides a name behind one gloved hand",
+   "angry": "smiles, crushing a black rose to ash",
+   "surprised": "catches her falling crown, gown slashed",
+   "celebrate": "lets shadow hands applaud her, barely nodding",
+   "work": "peels the shadow off a candlestick, bottles it",
+   "walk": "sceptre in hand, shadows carrying her skirt hem",
+   "blow": "points her sceptre, smoke hands dragging foe down"
+  },
+  "art": {
+   "who": "Elf woman, mature, very tall and slender, with hip-length raven hair banded in silver, a broken silver crown and a high-collared black gown.",
+   "idle": "She strokes the dark orb of her sceptre, smoke fingers rising to meet hers, smiling tenderly.",
+   "sad": "She touches the broken point of her crown with one gloved fingertip, eyes lowered.",
+   "leisure": "She writes a name in a little black book with a long quill, smiling coldly.",
+   "rest": "She sits enthroned on the back of her own kneeling shadow, sceptre upright, eyes closed.",
+   "talk": "She leans to the right, confiding a name behind one gloved hand, smiling softly.",
+   "angry": "She crushes a black rose in her outstretched fist, ash trickling down, smiling with icy eyes.",
+   "surprised": "She sways backward, catching her falling crown with one hand, her composure cracked.",
+   "torn": "the long skirt slashed to the thigh, one sleeve, one side of the tall collar",
+   "celebrate": "She stands with a tiny regal nod while big shadow hands applaud on either side.",
+   "a": "She bends over a tall candlestick, bottle in one hand, pinching the edge of its shadow.",
+   "b": "She straightens, bottle in one hand, peeling the candlestick's shadow up high like a black cloth.",
+   "other": "",
+   "windup": "She leans back to the left, sceptre raised high behind her, free hand gathering smoke, smiling tenderly.",
+   "attack": "She sweeps forward, sceptre thrust far out to the right, smoke hands streaming from its orb.",
+   "carry": "Sceptre in right hand, shadows carrying skirt hem",
+   "swing": "left",
+   "grip": "right hand"
   }
  },
  {
@@ -4371,7 +4407,7 @@
    "blow": "slams the paddle down flat, two-handed"
   },
   "art": {
-   "who": "Elf woman, heavy-set and soft with a round belly and strong arms, light brown bob under a tomato-red headscarf, broad apron, giant oak washing paddle.",
+   "who": "Elf woman, sturdy and curvaceous with a snug waist, flat stomach, broad hips, ample firm thighs and toned arms, light brown bob under a tomato-red headscarf, broad apron, giant oak washing paddle.",
    "idle": "She wrings a wet shirt dry, her paddle tucked under one arm, smiling contentedly.",
    "sad": "She holds one odd stocking against her cheek, shoulders drooping, close to tears.",
    "leisure": "She carves a clothes-peg into a tiny laundress with a small knife, beaming at it.",
@@ -6804,6 +6840,42 @@
   }
  },
  {
+  "id": "thrall-animal-handling-6",
+  "concept": {
+   "idle": "carries leaf basket, moth perched on her fingertip",
+   "sad": "hides under her shawl, moths settling on it",
+   "leisure": "whispers secrets to a cocoon held close",
+   "rest": "sleeps in mulberry leaves, moths blanketing her shoulders",
+   "talk": "murmurs from behind her raised shawl",
+   "angry": "turns away, shielding her basket with both arms",
+   "surprised": "recoils, moths bursting from her torn outer dress",
+   "celebrate": "lifts both arms, moths spiralling upward",
+   "work": "scatters mulberry leaves over a tray of silkworms",
+   "walk": "basket held before her in both arms",
+   "blow": "jams the leaf basket over the foe's head"
+  },
+  "art": {
+   "who": "Elf woman, mature, slim and willowy, with very long mulberry-brown hair, one white forelock, a layered ivory silk dress and a gauzy mulberry shawl.",
+   "idle": "She holds her leaf basket on one arm, smiling shyly at a pale moth on her fingertip.",
+   "sad": "She huddles standing under her shawl, head bowed, pale moths settled all over it.",
+   "leisure": "She whispers a secret to a silk cocoon cupped close to her lips, blushing.",
+   "rest": "She sleeps sitting against a heap of mulberry leaves, pale moths covering her shoulders like a blanket.",
+   "talk": "She murmurs from behind her raised shawl, only her shy eyes showing over it.",
+   "angry": "She turns away, hugging her leaf basket with both arms, frowning back over her shoulder.",
+   "surprised": "She recoils on tiptoe, hands thrown up, as moths burst out of her torn dress.",
+   "torn": "the outer silk layers in ribbons, one wide sleeve, the skirt open to mid-thigh",
+   "celebrate": "She lifts both arms high, beaming, as pale moths spiral up around her.",
+   "a": "She stands tall, a handful of mulberry leaves raised above a small tray of silkworms, smiling.",
+   "b": "She bends low over the small tray of silkworms, mulberry leaves falling from her open hand.",
+   "other": "",
+   "windup": "She leans back to the left, the upturned leaf basket raised high in both hands, eyes shut.",
+   "attack": "She lunges right, slamming the upturned basket down at arm's length, leaves flying, face scarlet.",
+   "carry": "Leaf basket held before her in both arms",
+   "swing": "none",
+   "grip": "both hands"
+  }
+ },
+ {
   "id": "thrall-artistry-1",
   "concept": {
    "idle": "taps a quick roll on her saffron drum",
@@ -7539,11 +7611,11 @@
    "blow": "cracks the scrubbing brush down on knuckles"
   },
   "art": {
-   "who": "A heavy-set elf woman with a round belly and strong arms, brick-red topknot, long pointed ears, broad white apron and wooden clogs.",
+   "who": "A wide-hipped, full-thighed elf woman with a clear waist, a flat stomach and toned arms, brick-red topknot, long pointed ears, broad white apron and wooden clogs.",
    "idle": "She pinches her nose shut and holds her scrubbing brush ready, scowling sidelong at the viewer.",
    "sad": "She kneels hunched over her upturned pail, scrubbing one spot with the brush, tired and gloomy.",
    "leisure": "She sits on a low stool with both feet in her pail, toes wiggling, grudgingly blissful.",
-   "rest": "She dozes sitting on her upturned pail, arms folded over her belly, chin sunk, still frowning.",
+   "rest": "She dozes sitting on her upturned pail, arms folded across her waist, chin sunk, still frowning.",
    "talk": "She wrinkles her nose and points sternly off to the right, pail on her hip, scolding.",
    "angry": "She slams her brush down into the pail so hard that suds burst around her, bellowing.",
    "surprised": "She claps her pail over the front of her torn dress, gasping, deeply offended.",
@@ -8691,15 +8763,15 @@
    "blow": "swings her hips sideways, bumping someone flying"
   },
   "art": {
-   "who": "Elf woman, tall, heavy-set and soft with a round belly and broad hips, freckled golden skin, heavy brown braid, flour-sack tunic, timber coal cart",
+   "who": "Elf woman, strikingly tall, with a drawn-in waist, broad hips and mighty rounded thighs, freckled golden skin, heavy brown braid, flour-sack tunic, timber coal cart",
    "idle": "She carries her huge coal basket on one shoulder as lightly as a pillow, smiling shyly.",
    "sad": "She draws a drooping face in the coal dust on her palm, head hanging.",
-   "leisure": "She plaits a tiny basket out of straw with her big, careful fingers, quietly delighted.",
+   "leisure": "She plaits a tiny basket out of straw with her strong, careful fingers, quietly delighted.",
    "rest": "She sleeps curled up inside her own small coal cart, her braid hanging over the side.",
    "talk": "She murmurs bashfully from behind her neck kerchief, lifted to her mouth with both hands.",
    "angry": "She sits heavily on her small cart, arms folded, lips pressed tight, refusing to move.",
    "surprised": "She ducks behind a coal basket, too small to hide her, blushing in her torn tunic.",
-   "torn": "the tunic at one shoulder and the belly, the skirt up one thigh",
+   "torn": "the tunic at one shoulder and the waist, the skirt up one thigh",
    "celebrate": "She bounces and claps her hands, beaming, coal dust puffing off her clothes.",
    "a": "She stands at a small cart, hugging a large basket full of coal against her chest, gentle.",
    "b": "She leans over the small cart, tilting the large basket so coal slides out over its rim, gentle.",

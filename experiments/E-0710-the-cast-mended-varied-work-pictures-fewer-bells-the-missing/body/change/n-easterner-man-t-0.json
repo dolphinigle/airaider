@@ -1,0 +1,123 @@
+{
+"easterner-man/thrall-weapon-and-shield-2": {
+"id": "easterner-man/thrall-weapon-and-shield-2",
+"row": {
+"bodyText": "a slim, springy acrobat's build, all tight, hard muscle on long limbs, a lean corded chest, a flat hard stomach, sinewy arms and quick, wiry dancer's legs, light skin on the throat and hands",
+"face": "a Chinese face with light skin, a wide cheerful shape, lean cheeks, a short broad nose and a big laughing mouth; merry single-lidded hazel eyes under bushy, lively brows; copper-orange hair in short curls and a short round beard",
+"clothes": "a shaggy faded-orange lion dancer's jacket with long fringed sleeves, closed at the front with cloth loops and fitted close over his flat stomach, bands of worn-cream fringe at the chest and cuffs and several bald patches; matching orange trousers with thinning fringe down the legs; a dull-turquoise cloth belt; soft turquoise shoes",
+"restraint": "A single hinged collar of rough dark iron closes round his lean neck above the shaggy jacket, its front smooth and plain all the way round, with no chain."
+},
+"splash": {
+"out": "a shaggy faded-orange lion dancer's jacket, closed with cloth loops, close over his flat stomach, long fringed sleeves, worn-cream fringe bands, bald patches, matching fringed orange trousers, a dull-turquoise cloth belt, soft turquoise shoes",
+"look": "light skin; copper-orange hair in short curls; short round beard; lean cheeks; bushy lively brows; merry hazel eyes; big mouth"
+},
+"sprites": {
+"who": "Chinese man, slim and wiry with long, springy limbs, copper-orange curls and short round beard, shaggy orange lion-dancer's suit, round lion-faced shield, iron collar",
+"surprised": "He claps the lion shield over his hips as his jacket bursts open, jaw dropped.",
+"torn": "jacket burst open over chest and stomach, one sleeve hanging off, trouser legs ripped"
+},
+"note": ""
+},
+"easterner-man/thrall-spirit-5": {
+"id": "easterner-man/thrall-spirit-5",
+"row": {
+"bodyText": "a slim, willowy build with a narrow waist, a smooth flat bare chest and stomach, gently sloping shoulders, slim arms, long graceful legs and elegant, expressive hands, pale skin"
+},
+"splash": {},
+"sprites": {
+"who": "Korean man of slim, willowy, narrow-waisted build, with long loose dark purple hair, wide rainbow-striped sleeves, iron chains, a white paper-streamer spirit wand and a pale ghost flame."
+},
+"note": ""
+},
+"easterner-man/thrall-intimidation-1": {
+"id": "easterner-man/thrall-intimidation-1",
+"row": {
+"bodyText": "a tall, courtly, slender build, a smooth flat pale chest and stomach, a supple narrow waist, long legs, slim pale forearms and fine-boned, beautiful hands",
+"clothes": "a faded blood-plum kimono open to the belt over his smooth bare chest and flat stomach, its black lining showing at the frayed collar and scuffed sleeve edges, a worn bone-coloured cloth sash, close-fitting dark trousers patched at one knee, old straw sandals"
+},
+"splash": {},
+"sprites": {
+"who": "Tall, slender, elegant Japanese man with long straight black hair, one white streak, an open blood-plum kimono, a heavy iron collar and a big key ring."
+},
+"note": ""
+},
+"easterner-man/thrall-ranged-5": {
+"id": "easterner-man/thrall-ranged-5",
+"row": {
+"bodyText": "a sleek, slender build with light skin, a smooth flat chest and stomach, a narrow waist, loose easy shoulders, slim arms, long lounging legs and nimble, long-fingered hands"
+},
+"splash": {},
+"sprites": {
+"who": "Chinese man, sleek, slender and long-legged, with smoky brown hair, a long fringe over one cheek, a thin nape braid and a fan of long steel needles"
+},
+"note": ""
+},
+"easterner-man/thrall-survival-2": {
+"id": "easterner-man/thrall-survival-2",
+"row": {
+"bodyText": "a tall, regal, slender build, a smooth flat chest and stomach, a slim waist, long graceful arms, sweeping long legs and refined hands, glowing light tan skin on the bare arms and flanks",
+"restraint": "A rough dark iron chain wound several times round his chest and upper arms, pulled taut over his slender frame and pinning the upper arms to his sides with the forearms free, and a broad flat iron collar, its front smooth and plain all the way round."
+},
+"splash": {},
+"sprites": {
+"who": "Japanese man, a tall, slender, graceful mountain god with floor-length autumn-orange hair, a gold maple leaf ornament and an iron chain wound round his chest"
+},
+"note": ""
+},
+"easterner-man/thrall-crafting-5": {
+"id": "easterner-man/thrall-crafting-5",
+"row": {
+"bodyText": "a tall, athletic woodworker's build, light tan skin, wide sheltering shoulders, a broad firm chest, a flat hard stomach, strong clear-cut arms, thick forearms and large careful hands",
+"heightCm": 184,
+"clothes": "a loose wood-brown tunic hanging to mid-thigh over his flat stomach, wide sleeves pushed up to the forearms and patched in oat cloth, an oat-coloured cloth belt, thick loose wood-brown trousers, straw shoes"
+},
+"splash": {
+"out": "a loose worn wood-brown tunic to mid-thigh, closed over the flat stomach, wide sleeves pushed up and patched in oat cloth, an oat-coloured cloth belt, thick loose wood-brown trousers, straw shoes, a red thread bracelet on the left wrist"
+},
+"sprites": {
+"who": "Chinese man, tall, athletic and broad-shouldered with a flat firm stomach, greying combed-back dark hair, a trimmed beard, a loose wood-brown tunic and a carved wooden cradle",
+"idle": "He carries the wooden cradle against his broad chest in both arms, humming with a wistful smile.",
+"rest": "He sits rubbing his flat stomach, cheeks full of steamed bun, sleepy and content.",
+"surprised": "He wraps both arms round his broad bared chest, his tunic in rags, blushing and wide-eyed.",
+"torn": "the tunic front ripped open over the chest and stomach, one wide sleeve gone, one trouser leg split to the thigh"
+},
+"note": ""
+},
+"easterner-man/thrall-smithing-2": {
+"id": "easterner-man/thrall-smithing-2",
+"row": {
+"bodyText": "massive light tan forearms and shoulders, a deep, powerful chest, hammer-hardened arms, a strong straight back, a firm flat stomach ridged with muscle, and long, solid legs",
+"clothes": "a thick grey-brown hemp smock to the knees, blotched with soot, its sleeves hacked off raggedly at the elbow, under a heavy dark brown hide apron that lies flat over his firm stomach, with loose ash-grey trousers and rough cloth-wrapped feet; his forearms are bare"
+},
+"splash": {},
+"sprites": {
+"who": "Korean man, tall and athletic with massive arms, broad shoulders and a flat firm stomach, small tight black topknot, thick moustache, heavy hide apron, long sledgehammer",
+"leisure": "He pats a little hand drum held against his broad chest, humming happily.",
+"torn": "the smock split open from neck to waist, the apron strings snapped, one trouser knee ripped wide",
+"celebrate": "He throws both arms up and bounces his big chest muscles, laughing under his moustache.",
+"attack": "He swings the sledgehammer sideways to the right at full reach, chest first, moustache blown out."
+},
+"note": ""
+},
+"easterner-man/thrall-ranged-unorthodox-2": {
+"id": "easterner-man/thrall-ranged-unorthodox-2",
+"row": {
+"bodyText": "a tall, spare craftsman's build, thin but strong, with ropy muscle along his long arms, a tight, narrow chest, a hard flat stomach, sinewy wrists and wiry bare calves, light tan skin",
+"twist": "Good wood and honest work please this wiry Japanese toymaker, who polishes his fighting tops with pride.",
+"face": "a Japanese face with light tan skin, a lean square shape, firm cheeks, a wide straight nose and faint laugh lines; salt-and-pepper hair in a short crop, a full, neatly trimmed salt-and-pepper beard; thick dark brows; warm dark eyes",
+"clothes": "a snug faded-persimmon canvas jacket ending at the waist, its two rows of big wooden buttons running neatly down his chest and flat stomach, one button missing, with broad folded lapels, dull-green patches at the elbows and cuffs turned back from his wrists; snug wood-tan cotton breeches ending below the knee, bare calves, worn wooden clogs",
+"clothingSubtype": "double-breasted canvas jacket snug over the flat stomach"
+},
+"splash": {
+"out": "a snug faded-persimmon canvas jacket ending at the waist, two rows of big wooden buttons down his flat stomach, broad lapels, dull-green elbow patches, snug wood-tan breeches ending below the knee, bare calves, worn wooden clogs"
+},
+"sprites": {
+"who": "Japanese man, tall, slim and wiry with long sinewy arms, cropped salt-and-pepper hair and full beard, persimmon jacket with big wooden buttons, iron-rimmed spinning tops",
+"idle": "He buffs an iron-rimmed top on the front of his jacket, smiling down at it with pride.",
+"surprised": "His jacket bursts open, big wooden buttons shooting off, his arms flung up in shock.",
+"torn": "jacket burst wide open over chest and stomach, one sleeve split, breeches ripped at the knee",
+"attack": "He throws his whole long body right, his right hand slinging the iron-rimmed top overarm off its cord."
+},
+"note": ""
+}
+}

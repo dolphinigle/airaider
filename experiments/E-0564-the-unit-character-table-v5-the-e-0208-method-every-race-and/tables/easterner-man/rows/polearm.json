@@ -49,15 +49,15 @@
   "twist": "A roaring Chinese steppe raider who swings a great war fork and toasts brave enemies.",
   "personality": "boisterous, fearless, generous, hot-tempered",
   "expression": "a wide, roaring grin with fierce, bright eyes",
-  "face": "a Chinese face with light tan, wind-reddened skin, high wide cheekbones, a broad strong nose, heavy black brows and wild brown eyes; a long black moustache hanging past a thick, bare chin; black hair in many small braids tied with bone beads, falling to his shoulders; one stripe of sky-blue war paint under each eye",
-  "body": "musclegut",
-  "bodyText": "a massive musclegut build, big muscles with a big round belly, heavy chest and thick arms; light tan skin, with old healed claw marks raked across the belly and bands of sky-blue paint around the upper arms",
+  "face": "a Chinese face with light tan, wind-reddened skin, high wide cheekbones, a broad strong nose, heavy black brows and wild brown eyes; a long black moustache hanging past a hard, bare chin; black hair in many small braids tied with bone beads, falling to his shoulders; one stripe of sky-blue war paint under each eye",
+  "body": "lean",
+  "bodyText": "lean, slim and wiry, tall and wind-hardened, with long limbs, ropy arms, a tight chest and a hard, flat stomach, every muscle drawn like a bowstring; light tan skin, with old healed claw marks raked across the stomach and bands of sky-blue paint around the upper arms",
   "mark": "body scar: old healed claw marks raked across the belly",
   "heightCm": 188,
-  "bulge": "large",
+  "bulge": "none",
   "clothingFamily": "armored, light",
-  "clothingSubtype": "hardened horsehide armour, piebald, one-sleeved with a crossover front and broad belly band, wolfkin dress",
-  "clothes": "a waist-length raider's armour of thick, stiff horsehide with the short hair left on, steppe gold with big wolf-brown patches like a piebald horse, its heavy front panel folded left over right across his big chest and buckled shut at the side with three iron buckles, a very broad sky-blue hardened-leather belly band strapped tight around his whole round belly, one long horsehide sleeve on the left arm with a crest of black horse mane running from shoulder to elbow, the right arm bare to the shoulder above a plain wolf-brown leather wristguard, a plain narrow hide belt with nothing hanging from it, fitted matte wolf-brown hide trousers with a steppe-gold stripe down each outer seam, and smooth knee-high steppe-gold riding boots with slightly upturned toes",
+  "clothingSubtype": "hardened horsehide armour, piebald, one-sleeved with a crossover front and broad waist band, wolfkin dress",
+  "clothes": "a waist-length raider's armour of thick, stiff horsehide with the short hair left on, steppe gold with big wolf-brown patches like a piebald horse, its heavy front panel folded left over right across his chest and buckled shut at the side with three iron buckles, a very broad sky-blue hardened-leather waist band strapped tight around his whole lean middle, one long horsehide sleeve on the left arm with a crest of black horse mane running from shoulder to elbow, the right arm bare to the shoulder above a plain wolf-brown leather wristguard, a plain narrow hide belt with nothing hanging from it, fitted matte wolf-brown hide trousers with a steppe-gold stripe down each outer seam, and smooth knee-high steppe-gold riding boots with slightly upturned toes",
   "palette": [
    [
     "steppe gold",
@@ -78,7 +78,7 @@
   "heritage": "chinese",
   "skin": "light tan",
   "dress": "wolfkin",
-  "lowerGarment": "fitted matte wolf-brown hide trousers with a steppe-gold stripe down each outer seam"
+  "lowerGarment": ""
  },
  {
   "kind": "merc",

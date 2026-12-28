@@ -2,13 +2,17 @@
 import json,sys,os,re,glob
 ids=json.load(open(sys.argv[1])); PRE=sys.argv[2] if len(sys.argv)>2 else 'body-'; ME_=os.path.dirname(os.path.abspath(__file__)); F=json.load(open(ME_+'/body/final.json'))['change']
 src=open(ME_+'/pilot.py').read(); cut=src.index("if C == 'splash':"); sys.argv=['pilot.py','none']; exec(src[:cut])
+import contextlib,io
+with contextlib.redirect_stdout(io.StringIO()):
+    _o=sys.argv; sys.argv=['x','none']; import body_rows as BR; sys.argv=_o
 MN=json.load(open(ME_+'/mature20/rows/new.json')); MS={i:x for f in sorted(glob.glob(ME_+'/mature20/splash/*.json')) for i,x in J(f).items()}
-BODY={'thick':'a thick build: full strong thighs, wide hips, a clear waist, a flat stomach','mature':'a mature build','slender':'a slim, slender build: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs','lean':'a thin, wiry build: narrow shoulders, thin sinewy arms, a flat chest, long limbs','chubby':'a chubby build: a big soft belly, full cheeks, little visible muscle'}
+BODY={'thick':'a thick build: full strong thighs, wide hips, a clear waist, a flat stomach','mature':'a mature build','slender':'a slender bishounen build: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs','lean':'a thin, wiry build: narrow shoulders, thin sinewy arms, a flat chest, long limbs','chubby':'a chubby build: a big soft belly, full cheeks, little visible muscle'}
 import contextlib,io
 S=load('sp7',W7+'/splash.py'); S.H=ME; os.makedirs(ME+'/raw/lines',exist_ok=True); MODS={}; bad=[]
 hide=lambda x:{k:v.replace('leather','hide') if isinstance(v,str) else v for k,v in x.items()}
 for i in ids:
-    K='thrall' if '/thrall-' in i else 'merc'; row=dict(F[i]['row'] if i in F else MN[i],id=i); ln=hide(F[i]['splash'] if i in F else MS[i]); ln={**ln,'id':i,'res':ln.get('res',''),'ears':ln.get('ears','')}
+    K='thrall' if '/thrall-' in i else 'merc'; row=dict(F[i]['row'] if i in F else MN[i] if i in MN else BR.R[BR.KEY[i]],id=i); ln=hide(F[i]['splash'] if i in F else MS[i] if i in MS else BR.get_old(i)); ln={**ln,'id':i,'res':ln.get('res',''),'ears':ln.get('ears','')}
+    row['name']=row['name'].replace('black-leather','black-clad')
     if i.startswith('wolfkin-man/') and not re.search(r"adult ([\w ]*?)(?:'s)? (?:face|head)",row['face']): a=re.search(r'\b((?:[a-z]+ )?(?:wolf|husky|fox|dog|hound|jackal|coyote))\b',row['face']).group(1); row['face']=f"adult {a} head, "+row['face']
     def mod(t):
         if (t,K) not in MODS: old=sys.argv; sys.argv=['write.py',t,K]; MODS[t,K]=load('w_'+t.replace('-','_')+K,glob.glob(LIB+'/E-0620-*/write.py')[0]); sys.argv=old

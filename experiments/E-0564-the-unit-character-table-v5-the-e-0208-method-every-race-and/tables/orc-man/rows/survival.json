@@ -46,15 +46,15 @@
   "twist": "A joking orc dungeon delver who wades through flooded crypts with a treasure sack and tells the skeletons his worst jokes.",
   "personality": "funny, easy-going, warm, cheeky",
   "expression": "wide laughing grin, eyes crinkled",
-  "face": "bright moss-green skin, broad friendly face with round cheeks and a wide blunt nose, short thick wide-set tusks, laughing green eyes, messy red-brown tuft of hair, wide bushy red-brown sideburns, bare chin, short broad pointed ears",
-  "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, thick arms, heavy shoulders and strong broad back, bright moss-green skin",
+  "face": "bright moss-green skin, broad friendly face with lean cheeks and a wide blunt nose, short thick wide-set tusks, laughing green eyes, messy red-brown tuft of hair, wide bushy red-brown sideburns, bare chin, short broad pointed ears",
+  "body": "lean",
+  "bodyText": "lean and wiry as a cave climber, tight ropy arms, a hard flat stomach with every muscle drawn clear, a sinewy back and long, tireless wader's legs, bright moss-green skin",
   "mark": "",
   "heightCm": 183,
-  "bulge": "large",
+  "bulge": "none",
   "clothingFamily": "revealing",
   "clothingSubtype": "open hide jerkin over a bare chest, dungeon delver",
-  "clothes": "wide-brimmed weathered brown leather hat, a sleeveless brown hide jerkin open over his bare chest and round belly and ending at the waist, a thick coil of rope slung across one shoulder, bare arms with buckled leather bracers, tight marsh-orange breeches rolled above the knee, a brass-studded belt with nothing hanging from it, bare calves and feet",
+  "clothes": "wide-brimmed weathered brown leather hat, a sleeveless brown hide jerkin open over his bare chest and hard flat stomach and ending at the waist, a thick coil of rope slung across one shoulder, bare arms with buckled leather bracers, tight marsh-orange breeches rolled above the knee, a brass-studded belt with nothing hanging from it, bare calves and feet",
   "palette": [
    [
     "delver brown",
@@ -72,7 +72,7 @@
   "kit": "a bulging treasure sack spilling gold coins and goblets, and a shoulder-high wooden pole with a brass lantern on its hook",
   "variant": "treasure sack, lantern pole",
   "work": "Survival: catches cave fish and frogs in flooded tunnels for the hunting lodge",
-  "lowerGarment": "tight marsh-orange breeches rolled above the knee"
+  "lowerGarment": ""
  },
  {
   "kind": "merc",
