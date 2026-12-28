@@ -9,7 +9,7 @@ P=PO.POSE+['a','b']
 def share(p,F): x=re.compile(p,re.I); return round(100*sum(any(x.search(str(A[k].get(f) or '')) for f in F) for k in A)/n,1)
 for w,(p,F,g) in {**PO.RULE,'a pillory or stocks at work':(r'\b(?:pillor\w+|stocks)\b',('a','b'),1),'a bell':(PO.RULE['a bell'][0],P+['windup','attack'],2.3)}.items(): print(f'{w:30} {share(p,F):5}%  goal {g}')
 pic=lambda i:os.path.exists(f"{HERE}/raw/pics/{i.replace('/','~')}.png")
-V='/mnt/work/airaider-splash-v6/pics'; W=set(json.load(open(HERE+'/redraw.json'))['sheet_waits_for_splash']); again=set(json.load(open(HERE+'/redraw.json'))['sheet_again'])
+V='/mnt/work/airaider-splash-v6/pics'; W=set(json.load(open(HERE+'/redraw.json'))['sheet_waits_for_splash']); again=set(json.load(open(HERE+'/redraw.json'))['sheet_again'])|set(json.load(open(HERE+'/raw/again2.json')))
 o=collections.defaultdict(list); C=collections.Counter()
 for k in R:
     i=k[1]
