@@ -1,0 +1,35 @@
+[
+ {
+  "id": "ep-doctor-thrall-4",
+  "fault": "He walks into her arms while her face is to us, so the merc is seen from behind, though his walking again is what the story turns on.",
+  "set": {
+   "view": "medium, from the side, both faces clear"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-survival-thrall-4",
+  "fault": "The fort is in the distance while both walk towards us, so they seem to be leaving home instead of heading there. A fort in sight also weakens 'far from any road'.",
+  "set": {
+   "place": "a wild empty moor with no road in sight, a small shelter of branches behind them"
+  },
+  "serious": 4
+ },
+ {
+  "id": "ep-quiet-merc-4",
+  "fault": "Seen from the fork, the two roads lie behind the viewer and the riders face us, so the choice of road is missing and her left points to the right of the picture.",
+  "set": {
+   "view": "wide, from behind and to one side of the riders, both roads ahead, her face in profile"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-kind-thrall-4",
+  "fault": "The guard on a wall beyond the window would be tiny in the dark, but his waving back is what the story turns on.",
+  "set": {
+   "place": "an open upstairs window, the fort wall close by across a narrow yard",
+   "view": "close beside her, her face in profile, the guard large and clear on the near wall"
+  },
+  "serious": 3
+ }
+]

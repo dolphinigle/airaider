@@ -21,7 +21,7 @@ def build(name, group, *P):
     V = dict(p.rsplit('=', 1) for p in P); S = {(r['key'], r['cast']): r for g in group.split('+') for r in X.picks(g)}; out = []
     for n, k in enumerate(dict.fromkeys(k for k, _ in S)):
         if V and k not in V: continue
-        v = int(V.get(k, 3 + n % 2)); r = S[k, v]; w = k.split('|')[1]
+        v = int(V.get(k, 3 + (n + n // 2) % 2)); r = S[k, v]; w = k.split('|')[1]
         out.append(dict(id=f'{slug(k)}-{v}', why=f'{{A}} is a {w}. ' + re.sub(r'^\{A\} is a \w+\. ', '', X.event(k)).split(' The enemy is known')[0][:330], v=v, who='men and women', title=r['title'], text=r['text'].replace('{nickname}', 'Lucky')))
     A.save(name, out); open(A.D + name + '-note.txt', 'w').write(NOTE)
 def read(name):
@@ -35,7 +35,7 @@ def read(name):
     Q = [dict(r, **M.get(r['id'], {})) for r in A.load(A.D + name + '.jsonl')]; open(A.D + name + '.jsonl', 'w').write('\n'.join(json.dumps(r, ensure_ascii=False) for r in Q) + '\n'); print(len(L), 'read,', len(M), 'mended')
 def table(*N):  # MA.table writes the memories' file: keep that one
     m = "table/memories/art-table.json"; old = open(m).read(); MA.table(list(N)); os.replace(m, X.O + "art-table.json"); open(m, "w").write(old)
-def prompts(*N):
+def prompts(*N):  # the drawn prompts also say: any flag or shield is plain, no symbol (2026-12-28: the painter invents faction marks)
     [os.makedirs(R + d, exist_ok=True) for d in ('prompts', 'pics')]
     for n in N: A.prompts(n, '', [r['id'] for r in A.load(A.D + n + '.jsonl')], R + 'prompts/{id}.txt')
     for n in N:  # the example nickname out, the person's own name in: the painter made "Lucky" a second person (2026-12-28)

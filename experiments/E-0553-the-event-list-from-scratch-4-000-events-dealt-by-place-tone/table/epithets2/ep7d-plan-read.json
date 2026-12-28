@@ -1,0 +1,114 @@
+[
+ {
+  "id": "ep-found-the-off-switch-merc-4",
+  "fault": "The view down the long table puts Lucky at the far end, so the guest of honour would be tiny. The plan also has only one man on his feet, but in the story every man there stood up for her.",
+  "set": {
+   "place": "a guild dining room in town, machine drawings on the walls, all the guests on their feet around the table, only the guest of honour seated",
+   "view": "near her end of the table, her face large and clear, the standing guests around her"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-read-the-small-print-thrall-3",
+  "fault": "The hug the story turns on is not in the plan, so the two could be drawn just standing in a corridor.",
+  "set": {
+   "people": [
+    [
+     "Idris, the thrall and former merchant, being hugged, smiling gently, 47, iron collar, plain worn clothes",
+     "southerner",
+     "man",
+     "burly",
+     ""
+    ],
+    [
+     "the merc who has slept well at last, hugging him, relieved smile, 29",
+     "catfolk",
+     "woman",
+     "athletic",
+     "tiger, long orange hair"
+    ]
+   ],
+   "view": "close, from the side, the hug and both faces clear"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-too-late-for-a-doctor-thrall-4",
+  "fault": "Lucky is one of the listeners, so a view from among the listeners could show her from behind and hide her proud face.",
+  "set": {
+   "view": "from beside the stove, her face and the old merc's face both turned towards us, the other listeners around them"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-the-spelling-mistake-merc-4",
+  "fault": "They are walking home, but seen from ahead the fort in the distance would be behind them, so they would seem to be leaving it.",
+  "set": {
+   "place": "a winding hill road through open country, no fort in sight"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-broke-the-spell-thrall-4",
+  "fault": "Lucky sits in the middle of a wedding table with a flower wreath on her head, while nothing marks the bride, so the painter could make Lucky look like the bride.",
+  "set": {
+   "people": [
+    [
+     "Yrsa, the thrall and wizard, in the seat of honour, 43, iron collar, plain worn clothes",
+     "wolfkin",
+     "woman",
+     "thick",
+     "husky, long silver hair"
+    ],
+    [
+     "the groom, a farmhand, in his best clothes, sitting close to his bride, 28",
+     "westerner",
+     "man",
+     "athletic",
+     ""
+    ],
+    [
+     "the bride, in a wedding dress and flower wreath, holding the groom's hand, 27",
+     "southerner",
+     "woman",
+     "curvy",
+     ""
+    ]
+   ],
+   "view": "across the table, Yrsa in the middle, the bride and groom together at her side"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-sorry-grandfather-merc-3",
+  "fault": "The story turns on Lucky being carved into the totem's foot, but the plan never mentions the carving, and looking steeply upwards from the foot would hide it and shrink his face.",
+  "set": {
+   "people": [
+    [
+     "Bertrand, the merc and former shaman, steadying the tall totem, looking down at the carving, 49, bare chest",
+     "westerner",
+     "man",
+     "beefy",
+     ""
+    ],
+    [
+     "our best carver, kneeling with chisel at the totem's foot, carving Bertrand's face into the wood, 36, short work top",
+     "westerner",
+     "woman",
+     "athletic",
+     ""
+    ]
+   ],
+   "view": "from the front at the kneeling carver's height, the carved face at the totem's foot large and clear, both people's faces visible"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-sorry-grandfather-thrall-4",
+  "fault": "The wide view makes both people small under the stars, so the singing, the flute and the iron collar would be tiny.",
+  "set": {
+   "view": "full figures, near and slightly from below, both faces clear, the starry sky filling the space above them"
+  },
+  "serious": 4
+ }
+]

@@ -5,7 +5,8 @@ for k, L in S.items():
     if k[2] == t:
         print(A.cut(k) or f'{k} ok')
         for c, i in enumerate(L): at.setdefault(i, f'{k}-{c}')
-f = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 15); ids = [i for i in R if i in at]
+if t == 'a': print(A.cut('m-vol')); at['body-voluptuous'] = 'm-vol-2'; print(A.cut('m-mat')); at['body-mature-woman'] = 'm-mat-0'; print(A.cut('m-ton'), A.cut('m-mus')); at['body-toned'] = 'm-ton-0'; at['body-muscular-woman'] = 'm-mus-0'   # drawn alone, point 3568
+f = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 15); ids = [i for i in R if i in at]; at = {i: at[i] for i in ids}
 G = {}
 for i in ids: G.setdefault(i.rsplit('-', 1)[0] if R[i]['group'] == 'Items' else R[i]['group'], []).append(i)
 rows = [(g, L[j:j + 9]) for g, L in G.items() for j in range(0, len(L), 9)]; n = 0

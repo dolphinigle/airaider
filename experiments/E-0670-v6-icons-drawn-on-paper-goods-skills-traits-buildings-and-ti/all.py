@@ -23,7 +23,10 @@ def cut(k):
         al = q.split()[3].point(lambda v: 255 if v > 90 else 0).filter(ImageFilter.MaxFilter(15)).filter(ImageFilter.GaussianBlur(1.5)); r = Image.new('RGBA', q.size, (243, 233, 211, 0)); r.putalpha(al); r.alpha_composite(q); r.save(f[:-5] + '-r.webp', quality=92)
     return f'{k} ' + ', '.join(msg) if msg else ''
 def pack(j):
-    f, ids, z, rim = j; C = min(10, len(ids)); s = Image.new('RGBA', (C * z, -(-len(ids) // C) * z))
+    f, ids, z, rim = j;P = [f"raw/cut/{k}{'-r' if rim else ''}.webp" for k in ids]; n = f + '.ids'; w = ' '.join(ids)
+    if os.environ.get('SEED') and '/nw' not in f: open('raw/pack-' + os.path.basename(n), 'w').write(w); return ''   # the pictures there are known to be right
+    if os.path.exists(f) and os.path.exists('raw/pack-' + os.path.basename(n)) and open('raw/pack-' + os.path.basename(n)).read() == w and all(not os.path.exists(p) or os.path.getmtime(p) < os.path.getmtime(f) for p in P): return ''   # nothing new in this picture
+    open('raw/pack-' + os.path.basename(n), 'w').write(w); C = min(10, len(ids)); s = Image.new('RGBA', (C * z, -(-len(ids) // C) * z))
     for i, k in enumerate(ids):
         p = f"raw/cut/{k}{'-r' if rim else ''}.webp"
         if os.path.exists(p): s.paste(Image.open(p).convert('RGBA').resize((z, z), Image.LANCZOS), (i % C * z, i // C * z))

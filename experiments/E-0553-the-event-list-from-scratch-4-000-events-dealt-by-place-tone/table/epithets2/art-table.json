@@ -1,22 +1,1187 @@
 [
  {
-  "id": "ep-lucky-boot-thrall-4",
-  "concept": "Fireworks Over the Fort: The captain had saved some fireworks for the best day the company ever had. Then our thrall {A} came home from a quest with the finest treasure there is. He let Lucky light the first one, and everybody cheered.",
-  "artConcept": "Zahra, the thrall, thirty-two, in plain worn clothes and an iron collar, laughing up at the first firework she has just lit, a smoking taper in her raised hand: southerner woman, curvy; the captain, forty-five, in a good coat, cheering beside her: dragonkin man, muscular (blue dragon, tail with fins). the open yard of a plain stone fort; clear night, lit by one big golden firework bursting overhead; jubilant; low, from the front, sky above. Further back: westerner, wolfkin (grey wolf, German shepherd, brown wolf, white wolf), catfolk (lion, white tiger, black panther)."
+  "id": "ep-the-whole-army-thrall-3",
+  "concept": "She Pushed Him Forward: The captain thanked all three who had won our hardest quest. But the merc pushed our thrall {A} forward, because he had struck down every enemy, even their leader. She started the clapping for Lucky herself.",
+  "artConcept": "Kofi, the thrall, 32, iron collar, plain worn clothes, one step in front of everyone, surprised and proud: southerner man, muscular; the merc just behind his shoulder, 35, in good leather gear, clapping for him with a wide smile: wolfkin woman, athletic (wolf, short white hair). the front steps of a stone fort's main hall; clear morning; proud; from the front, slightly low. Further back: orc, easterner, dragonkin (green, black, gold)."
  },
  {
-  "id": "ep-sea-legs-thrall-3",
-  "concept": "A Day at the Sea: Our thrall {A}, once a sailor, had struck down the leader of the mermen, and the captain asked what he would like. He wanted to see the sea. She rode there with Lucky, and he swam until the sun went down.",
-  "artConcept": "Rajan, the thrall, once a sailor, thirty-five, in worn old trousers and an iron collar, swimming with a huge grin: catfolk man, beefy (orange tiger); the captain, looks about thirty, trousers rolled up, laughing at the water's edge: elf woman, athletic. a quiet sandy cove by the open sea; golden sunset, warm and clear; carefree joy; from the water, close on him."
+  "id": "ep-by-a-hair-merc-4",
+  "concept": "Back at Training: {A} came back to training today. The last time she fought, she beat the enemy leader on our hardest quest, one scratch from falling. The men stopped their drill and clapped for Lucky.",
+  "artConcept": "Sarkany, the merc, 34, in light training gear, walking into the yard: dragonkin woman, athletic (short silver hair, black dragon horns and a thick blue dragon tail covered in scales, with bony plates along the top); a merc who has stopped his drill, 30, shirtless, turned to her and clapping, his wooden practice sword lying in the sand: easterner man, muscular. a fort's sandy training yard; early morning, thin mist; warm welcome; over the yard, her face to us. Further back: catfolk (golden tiger, black panther, puma), northerner."
  },
  {
-  "id": "ep-never-again-merc-4",
-  "concept": "She Took Him Home: An old man was freed when {A} struck down the leader of the slavers, but he feared the long road home. {A} was a thrall once, and understood. Lucky walked with him to his village, which feasted for two days.",
-  "artConcept": "Runa, the merc, thirty-four, in good travel leathers, no collar, smiling as she leads the old man in by the arm: wolfkin woman, muscular (red wolf, long copper hair); the freed old man, seventy, in simple travel clothes, no collar, weeping with joy: easterner man, lean. the main lane of a small farming village, feast tables set out; bright midday, light clouds; joyful homecoming; from the front, at eye level. Further back: easterner, dragonkin (green, gold, red, black)."
+  "id": "ep-by-a-hair-thrall-4",
+  "concept": "Never Seen Such Courage: One more scratch would have felled our thrall {A}, but she beat the enemy leader on our hardest quest. The oldest merc had never seen such courage, and he told Lucky so in front of everyone.",
+  "artConcept": "Ilyana, the thrall, looks 30, iron collar, plain worn clothes: elf woman, lean; the oldest merc, 55, strong, grey at the temples: orc man, burly. a fort's long mess hall between the tables; midday, light from high windows; deep respect; close on the two, from the side. Further back: southerner, wolfkin (brown wolf, Samoyed, black wolf), westerner."
  },
  {
-  "id": "ep-humble-merc-3",
-  "concept": "The Woman He Saved: A woman came to thank the merc who once pulled her out of a river. In twenty years, {A} had never mentioned it, because he never talks about himself. Now we all know, and we are proud of Lucky.",
-  "artConcept": "Borug, the merc, forty-eight, strong and handsome, in a good linen shirt, bashful, one hand rubbing his neck: orc man, burly; the woman he once saved, forty, in a travelling cloak, holding his other hand in both of hers, grateful: northerner woman, plump. the plain stone dining hall of a fort; soft morning light, rain outside the windows; tender, proud; close, from the side, waist up. Further back: elf, dragonkin (white, purple, orange), catfolk (snow leopard, golden tiger, grey house cat)."
+  "id": "ep-thunderclap-merc-3",
+  "concept": "She Could Put Down Her Shield: The enemy leader still looked strong, and the merc beside {A} could hardly lift her shield any more. Then he won the fight with one blow. She sat down next to Lucky, and they both laughed with relief.",
+  "artConcept": "Hroald, the merc, 36, in open, dusty armour: wolfkin man, hunk (grey wolf); the merc beside him, 33, her dented shield laid down: southerner woman, curvy. the broken steps of an old ruined temple; late afternoon, sun breaking through clouds; laughing relief; close, at their eye level."
+ },
+ {
+  "id": "ep-thunderclap-thrall-3",
+  "concept": "Harder Than Our Best Fighter: Our hardest quest looked like a long fight, until our thrall {A} felled the enemy leader with one blow. The best fighter in the company was there, and she says Lucky hits harder than she does.",
+  "artConcept": "Durgash, the thrall, 38, iron collar, plain worn clothes: orc man, beefy; the company's best fighter, 40, with a hand on his big arm: northerner woman, muscular. the taproom of a roadside inn; evening, rain on the windows; frank admiration; across the table, no readable letters anywhere, only small marks. Further back: elf, catfolk (orange tiger, lynx, white tiger)."
+ },
+ {
+  "id": "ep-frying-pan-thrall-4",
+  "concept": "Painted Over the Door: Our thrall {A} never learned to fight, but she struck down the enemy leader on our hardest quest. The other workers were so proud that one man painted Lucky over their door in big letters.",
+  "artConcept": "Marguerite, the thrall cook, 42, iron collar, plain worn dress and apron: westerner woman, plump; the painter on a short ladder, a thrall, 33, iron collar, plain worn clothes, brush in hand: wolfkin man, lean (red fox). the front of the workers' stone house in a fort yard, a big bright painted picture of Marguerite's smiling face over the door, no letters; bright forenoon, small white clouds; beaming pride; from the front, slightly low, the painted face clear over the door, the cook below it with her face to us, no readable letters anywhere, only small marks. Further back: dragonkin (orange, grey, blue), southerner."
+ },
+ {
+  "id": "ep-last-word-merc-4",
+  "concept": "Whose Kill Was It?: Two men both claimed to have killed the strongest enemy we ever faced. But the wounds were black from {A}'s poison, and she lay knocked out behind them. They gave her the victory, and the name Lucky.",
+  "artConcept": "Neferu, the merc, 31, awake on a camp bed, a clean bandage round her head: catfolk woman, slender (black panther, short black hair); one of the two mercs, 45, kneeling by her bed: northerner man, burly; the other merc, 34, kneeling by her bed: southerner man, athletic. inside a healer's tent at a roadside camp; dusk, one hanging lantern; surprised, honoured; from the foot of the bed, no readable letters anywhere, only small marks."
+ },
+ {
+  "id": "ep-last-word-thrall-3",
+  "concept": "The Empty Poison Bottle: Our thrall {A} was knocked out before his poison killed the enemy's leader. The merc beside him brought the empty poison bottle home. It stands among our trophies now, and she calls him Lucky.",
+  "artConcept": "Thalion, the thrall, looks 32, iron collar, plain worn clothes, a clean bandage round his head: elf man, slender; the merc, 37, setting the small empty bottle on the shelf: dragonkin woman, voluptuous (long dark green hair, ivory dragon horns and a thick green dragon tail covered in smooth scales). a stone trophy room with old shields, banners and cups; afternoon, one dusty sunbeam; quiet pride; from beside the shelf, bottle large."
+ },
+ {
+  "id": "ep-one-good-arm-merc-3",
+  "concept": "She Had Bandaged That Arm: The healer spent weeks on {A}'s ruined arm, and worried when he left on our hardest quest. He came home having killed the enemy's leader with the other. She cried with joy, and called him Lucky.",
+  "artConcept": "Rajan, the merc, 38, in travel gear, one arm bound in a clean sling: catfolk man, muscular (white tiger); the healer, 36, in a clean apron: easterner woman, slender. the open gate of a stone fort; golden evening after rain; tears of joy; close, from the side. Further back: orc, wolfkin (husky, golden wolf, grey wolf)."
+ },
+ {
+  "id": "ep-one-good-arm-thrall-4",
+  "concept": "He Asked to Carry It: A merc offered to carry our thrall {A}'s weapon, because one of her arms is ruined. She said no, and struck down the enemy's leader with it. On the way home he asked again, as an honour, and Lucky let him.",
+  "artConcept": "Ushka, the thrall, 39, iron collar, plain worn clothes, one arm bound in a clean sling: orc woman, muscular; the merc, 29, her great axe held flat across both his arms: southerner man, athletic. a forest road with old mossy trees; noon, sun through the leaves; honour; walking towards us, full figures. Further back: dragonkin (white, purple, red), elf."
+ },
+ {
+  "id": "ep-first-day-merc-4",
+  "concept": "Done With Recruits' Drill: {A} won our hardest quest, and lined up for recruits' drill the next morning, because it was still her first week. The drill master sent her to the veterans. The men made room for Lucky.",
+  "artConcept": "Amara, the new merc, 27, in light training gear: southerner woman, voluptuous; the drill master, 46, shirtless, pointing her to the veterans' line: dragonkin man, musclegut (crocodile, dark olive scales, a pale yellow belly, a heavy ridged tail). a grassy drill field below a fort's walls; sunrise, long shadows; glad respect; along the line of veterans. Further back: northerner, catfolk (jaguar, lion, blue-grey tiger), orc."
+ },
+ {
+  "id": "ep-first-day-thrall-3",
+  "concept": "The Steward's Choice: The steward picked out {A} as our new thrall only days ago. Now he has won the hardest quest there is. She is so proud of her choice that she tells every visitor about Lucky.",
+  "artConcept": "Daichi, the thrall, 31, iron collar, plain worn clothes: easterner man, beefy; the steward, looks 35, neat dress, keys at her belt, showing him off: elf woman, lean. a fort's entrance hall with a guest table and wine cups; mid-morning, overcast, soft light; delighted pride; over the visitors' shoulders. Further back: westerner, dragonkin (blue, gold, brown)."
+ },
+ {
+  "id": "ep-the-brains-merc-3",
+  "concept": "She Will Do the Fighting: {A} cannot fight, but he solved all three tasks of our hardest quest by himself. A swordswoman wants to go on every quest with him now. She will do the fighting, and Lucky the thinking. He gladly agreed.",
+  "artConcept": "Anselm, the merc, 41, in a good coat, no weapon: westerner man, chubby; the swordswoman, 32, sword at her hip, clasping his hand: wolfkin woman, athletic (wolf, long brown hair in a braid). a wooden river landing with a small boat and packs; fresh morning, light wind; eager friendship; waist up, the river beyond."
+ },
+ {
+  "id": "ep-the-brains-thrall-4",
+  "concept": "The Steward's Accounts: The steward had searched his accounts for a mistake for days. Our thrall {A} can't fight, but she had solved all three tasks of our hardest quest alone, so he asked her. Lucky found it before supper, and he cheered.",
+  "artConcept": "Minette, the thrall, 33, iron collar, plain worn dress, a finger on the page: catfolk woman, curvy (cat, long cream hair); the steward, looks 38, ink on his cuffs, arms thrown up: elf man, lean. a steward's small office full of ledgers; late afternoon, low sun through a small window; triumph; from above the desk."
+ },
+ {
+  "id": "ep-against-the-odds-merc-4",
+  "concept": "Dice After Supper: {A} had hardly any chance at a task she had never learned, and still she did it. The mercs wanted to see if her luck would last. One man played dice against Lucky all evening, and she won most games.",
+  "artConcept": "Rosalind, the merc, 35, in a low-cut blouse, dice just leaving her hand: westerner woman, voluptuous; the merc who plays against her, 37, open shirt: catfolk man, hunk (lion). a corner table in a fort's vaulted cellar tavern; late evening, candlelight; playful thrill; low, across the dice. Further back: wolfkin (white wolf, Doberman, red wolf), easterner, orc."
+ },
+ {
+  "id": "ep-against-the-odds-thrall-3",
+  "concept": "He Chose the Songs: The captain asked who would try a task that looked hopeless. Our thrall {A} had never learned it, but he stepped forward, and he did it. That evening she let Lucky choose every song, and the whole hall sang.",
+  "artConcept": "Vardan, the thrall, 34, iron collar, plain worn clothes, singing with a raised cup: dragonkin man, burly (red dragon, tail with spikes along the top); the captain, looks 36, in a fine coat, singing beside him: elf woman, athletic. a fort's great hall with a big hearth; night, firelight and torches; celebration; wide, the two in the middle. Further back: southerner, catfolk (black panther, white tiger, house cat, cheetah), northerner."
+ },
+ {
+  "id": "ep-lucky-boot-merc-3",
+  "concept": "A Painting for the Hall: There is no finer treasure than the one {A} won on his quest. Our captain wanted people to remember who found it. She had a painter paint Lucky holding it, and hung the picture in the great hall.",
+  "artConcept": "Azhdar, the merc, 35, posing in an open shirt, the glowing treasure in his hands: dragonkin man, hunk (black dragon, long eastern tail with a fur tuft); the painter at the easel, 44, paint on his sleeves: easterner man, slender; the captain, 45, in a fine coat, looking on: northerner woman, thick. a bare tower room set up as a painter's studio; bright midday, cool window light; proud, solemn; from beside the easel, treasure in the middle, no readable letters anywhere, only small marks."
+ },
+ {
+  "id": "ep-butterfingers-thrall-4",
+  "concept": "Home Is What Counts: A thrall who loves {A}, a thrall like him, had feared for her all week. She told him that she had failed three hard tasks on our deadliest quest. He was just happy to have Lucky home, and kissed her.",
+  "artConcept": "Hanae, the thrall, 32, iron collar, plain worn travel clothes: easterner woman, slender; the thrall who loves her, 36, iron collar, plain worn clothes: orc man, muscular. beside the old well in a quiet corner of a fort yard; blue dusk, first stars; tender; close on the two faces, in profile."
+ },
+ {
+  "id": "ep-late-bloomer-thrall-4",
+  "concept": "She Asked to Join: The mercs held a contest, and our thrall {A} asked to join. She was ordinary when she came, but now she is the most gifted of all. The man she beat raised Lucky's arm himself.",
+  "artConcept": "Sorrel, the thrall, 28, iron collar, plain worn clothes: wolfkin woman, thick (husky, messy black hair); the merc she beat, 40, raising her arm high: northerner man, beefy. a meadow outside a fort, hung with banners; sunny afternoon, brisk wind; triumphant; low, from the front. Further back: orc, elf, dragonkin (teal, red, white, grey)."
+ },
+ {
+  "id": "ep-the-genius-merc-3",
+  "concept": "Two Squads Wanted Him: Two squads wanted {A} on the same day, each for a different skill, because he is now a master of both. The women leading them tossed a coin, and the winners cheered for getting Lucky.",
+  "artConcept": "Idris, the merc, 39, in good clothes, watching the coin: southerner man, lean; one squad leader, 42, eyes on the coin: orc woman, muscular; the other squad leader, 33, tossing the coin: catfolk woman, curvy (tiger, short orange hair). the walkway on top of a fort's wall; windy noon, racing clouds; gleeful suspense; close, the coin large in the air. Further back: wolfkin (brown wolf, German shepherd, grey wolf), westerner."
+ },
+ {
+  "id": "ep-the-genius-thrall-3",
+  "concept": "Learning a Third Together: Our thrall {A} has mastered two hard skills. A woman among the thralls asked how he did it, and he said that he just loves learning. Now she and Lucky are learning a third together.",
+  "artConcept": "Emeric, the thrall, 35, iron collar, plain worn clothes, one open book on his knees: wolfkin man, athletic (German shepherd); the woman learning with him, a thrall, 34, iron collar, plain worn dress: dragonkin woman, plump (curly brown hair, golden dragon horns and a thick red dragon tail covered in scales, with a low crest along the top). a hayloft with its wide door open; mild afternoon, hazy sun; shared curiosity; from the front, heads together."
+ },
+ {
+  "id": "ep-nowhere-to-run-merc-4",
+  "concept": "Flowers from Both: {A} jumps at every noise. Yet when the two men with her were knocked out, she beat the enemy's leader alone and got them safely home. They bring Lucky flowers every morning.",
+  "artConcept": "Liriel, the merc, looks 30, in a simple good robe: elf woman, slender; one of the two mercs, 34, holding out wildflowers: catfolk man, burly (orange tiger); the other merc, 43, holding out wildflowers: westerner man, athletic. the doorway of a small bedroom in a stone corridor; just after sunrise, warm light; shy delight; from the corridor, her face to us."
+ },
+ {
+  "id": "ep-nowhere-to-run-thrall-4",
+  "concept": "A Small, Quiet Feast: Loud feasts frighten our timid thrall {A}. So after she beat the strongest enemy alone, with both others knocked out, the cook made his best supper just for Lucky and her friends.",
+  "artConcept": "Suyin, the thrall, 37, iron collar, plain worn dress, seated at the table: easterner woman, plump; the cook, 48, in an apron, serving his best dish to her: northerner man, chubby. a small, snug castle kitchen with one table; evening, soft rain outside, candlelight; cosy, safe; across the table, the dish in front. Further back: southerner, wolfkin (Saint Bernard, black wolf, white wolf)."
+ },
+ {
+  "id": "ep-had-a-thought-merc-3",
+  "concept": "Reading Every Evening: {A} thinks slowly, yet he knew a piece of old lore on our deadliest quest that our best-read merc did not. She was delighted. Now she reads to Lucky every evening, and he loves it.",
+  "artConcept": "Bertram, the merc, 33, in a good loose shirt, listening closely: westerner man, hunk; the best-read merc, 38, an old book open in her hands: southerner woman, lean. a small library with a fur rug and a fireplace; late evening, firelight; rapt, content; from the rug, at floor level."
+ },
+ {
+  "id": "ep-had-a-thought-thrall-3",
+  "concept": "He Always Listened: An old thrall tells tales every night, and our thrall {A}, slow of wit, always asks to hear them again. On our deadliest quest he knew the old lore. She hugged Lucky tightly.",
+  "artConcept": "Tashi, the thrall, 30, iron collar, plain worn clothes: catfolk man, beefy (snow leopard); the storyteller, a thrall, 55, grey-streaked hair, iron collar, plain worn dress: westerner woman, thick. a fort's back yard with linen on the washing lines; breezy late morning, sunshine; heart-warming; close on the hug, his face to us. Further back: orc, dragonkin (black, gold, green)."
+ },
+ {
+  "id": "ep-wouldnt-hurt-a-fly-merc-4",
+  "concept": "The Woman with the Bandage: {A} gently bandaged a new merc's sore hand. Then the others told him that this kind woman had struck down every enemy on our deadliest quest. He asked to ride with Lucky next time.",
+  "artConcept": "Meilin, the merc, 40, in good riding gear, tying the bandage: easterner woman, athletic; the new merc, 26, his bandaged hand in hers, amazed: wolfkin man, muscular (black wolf). a stable aisle with saddled horses; grey morning, steady rain outside; wonder; close, the hands in the middle. Further back: elf, catfolk (leopard, orange tiger, black tiger)."
+ },
+ {
+  "id": "ep-wouldnt-hurt-a-fly-thrall-4",
+  "concept": "As Gently as Ever: Our kind thrall {A} struck down every enemy on our deadliest quest, and then bandaged a merc's cut as gently as ever. He had never met anyone like her. Now he wants Lucky on every quest.",
+  "artConcept": "Zahra, the thrall, 36, iron collar, plain worn dress, wrapping a clean bandage round his forearm: southerner woman, plump; the merc, 32, in worn travel gear: dragonkin man, athletic (teal dragon, tail with fins). inside a covered wagon on the way home; night, drizzle, a small lamp; gentle awe; close, his gaze on her face."
+ },
+ {
+  "id": "ep-not-the-face-merc-3",
+  "concept": "He Asked Her to Supper: {A} liked a woman here, but a wound ruined his handsome face, and he lost his courage. After he struck down the leader on our deadliest quest, he asked her to supper. She happily said yes to Lucky.",
+  "artConcept": "Caelen, the merc, looks 34, handsome, a large old healed scar across his face, shirt open: elf man, muscular; the woman he likes, 32, in an off-the-shoulder summer dress: wolfkin woman, voluptuous (fox, long auburn hair). an old stone bridge at the edge of a village; red sunset, warm and still; happy, romantic; waist up, his scarred side to us."
+ },
+ {
+  "id": "ep-not-the-face-thrall-3",
+  "concept": "He Sang Again: Our handsome thrall {A} stopped singing for the others when a wound ruined his face. After he struck down the leader on our deadliest quest, he stood up and sang again, and a woman joined Lucky.",
+  "artConcept": "Haruto, the thrall, 33, handsome, a large old healed scar across his face, iron collar, plain worn clothes, singing: easterner man, athletic; the woman who joins his song, a thrall, 35, iron collar, plain worn dress: northerner woman, curvy. an open fire in a fort yard, with log seats; clear starry night; moved, joyful; across the flames, both faces lit. Further back: elf, wolfkin (grey wolf, Samoyed, brown wolf), catfolk (lion, white tiger, puma)."
+ },
+ {
+  "id": "ep-forgot-the-bag-merc-3",
+  "concept": "The Captain's Best Wine: The squad's captain had left every potion at home, on our deadliest quest, and she felt terrible. {A} struck down the enemy leader without any. She opened her best wine for Lucky, and they shared it.",
+  "artConcept": "Tariq, the merc, 38, shirt open at the chest: southerner man, hunk; the squad's captain, 41, pouring the wine: dragonkin woman, voluptuous (long black hair, black dragon horns and a thick green dragon tail covered in smooth scales). the captain's small stone study, a table with one dusty bottle and two cups; late evening, candlelight; warm, grateful; close across the table, both faces."
+ },
+ {
+  "id": "ep-forgot-the-bag-thrall-4",
+  "concept": "He Rode After Them: The squad forgot its potions on our deadliest quest, and a stable hand rode after them all night. When he arrived, our thrall {A} had already struck down the enemy leader without any. He rode home beside Lucky, beaming.",
+  "artConcept": "Sayuri, the thrall, 34, iron collar, plain worn clothes, on horseback: easterner woman, athletic; the stable hand, 27, riding beside her, full potion bags on his saddle: wolfkin man, lean (brown wolf). a country road between green hills; early morning, golden mist; beaming, proud; from the front, both riders coming closer. Further back: northerner, dragonkin (white, green, black)."
+ },
+ {
+  "id": "ep-started-badly-merc-4",
+  "concept": "Who Else Was Standing?: The steward asked who had won the fight on our deadliest quest. Only {A}, said the others, who were both knocked out before one enemy fell. He wrote Lucky in the company's book, in his largest letters.",
+  "artConcept": "Runa, the merc, 36, in travel gear, smiling modestly: wolfkin woman, muscular (wolf, long white hair); the steward, looks about 30, writing in the book with a big quill: elf man, slender; a squadmate, 40, clean bandage round his head, pointing at her: orc man, burly. the steward's counting room, a huge open book on the desk; noon, sun through a narrow window; proud; over the open book, faces beyond it, no readable letters anywhere, only small marks. Further back: southerner, catfolk (lion, black panther, snow leopard)."
+ },
+ {
+  "id": "ep-started-badly-thrall-3",
+  "concept": "A Wife's Thanks: A merc's husband was knocked out before one enemy fell, on our deadliest quest, and so was the other merc. Our thrall {A} won alone and brought them back. She thanked Lucky before the whole company, crying with joy.",
+  "artConcept": "Gorrak, the thrall, 42, iron collar, plain worn clothes: orc man, beefy; the merc's wife, 35, holding both his hands, happy tears: westerner woman, plump; her husband, the merc, 38, clean bandage round his head, standing close behind her, smiling gratefully at the thrall: northerner man, lean. the fort's yard, just inside the gate; late afternoon, soft clouds; heart-warming; medium, from the side, all three faces visible. Further back: easterner, wolfkin (husky, black wolf, red fox), dragonkin (blue, gold, grey)."
+ },
+ {
+  "id": "ep-same-leg-again-merc-3",
+  "concept": "Steel for One Spot: {A}'s terrible wound had healed, and on his next quest he was hit in the same place, just as badly. The smith forged him a thick steel plate for that very spot, and she engraved it with Lucky.",
+  "artConcept": "Bayan, the merc, 35, shirtless, holding out his healed arm in its new thick steel plate: catfolk man, muscular (white tiger); the smith, 38, leather apron, buckling the plate on: orc woman, muscular. a hot stone smithy with a glowing forge; evening, orange forge light; glad, sturdy; close on the plate and both faces, no readable letters anywhere, only small marks."
+ },
+ {
+  "id": "ep-same-leg-again-thrall-4",
+  "concept": "The Captain's Medal: Our thrall {A} healed from a terrible wound, went straight on another quest, and was hit just as badly in the same place. The captain brought a medal to her bed. He had engraved it himself, for Lucky.",
+  "artConcept": "Ilvara, the thrall, looks about 30, iron collar, plain worn shirt, sitting up in bed, clean bandage on one leg: elf woman, slender; the captain, 50, sitting on the bedside, holding out the medal: northerner man, burly. a quiet infirmary room with a neat bed; morning, light rain at the window; tender, honoured; from the foot of the bed, no readable letters anywhere, only small marks."
+ },
+ {
+  "id": "ep-patchwork-merc-4",
+  "concept": "All Their Cloaks: {A} struck down the last and strongest enemy with two grave wounds she had brought from home. For the ride back, the men laid all their cloaks in the cart. Lucky slept soundly the whole way.",
+  "artConcept": "Zahra, the merc, 33, asleep on the cloaks, clean bandages, a small smile: southerner woman, curvy; a squadmate, 37, without his cloak, walking beside the cart and looking in fondly: dragonkin man, hunk (red dragon, tail with spikes along the top); another squadmate, 44, without his cloak, driving softly: easterner man, chubby. an open horse cart on a forest road, heaped with cloaks of many colours; dusk, clear pink sky; peaceful, caring; from above, down into the cart. Further back: orc, wolfkin (grey wolf, Samoyed, brown wolf)."
+ },
+ {
+  "id": "ep-patchwork-thrall-3",
+  "concept": "He Rode Her Horse Home: Our thrall {A} had two deep wounds when he set out, and still killed the leader on our hardest quest. A merc put him on her own horse, and walked beside Lucky all the way home.",
+  "artConcept": "Hroth, the thrall, 45, iron collar, plain worn clothes, clean bandages, upright in the saddle: wolfkin man, beefy (grey wolf); the merc, 32, on foot beside the horse, leading it and looking up at him: easterner woman, lean. a stone bridge over a wide river; midday, windy, bright drifting clouds; proud, calm; medium, on the bridge, from the front and a little to the side, rider, horse and walking merc large, both faces clear. Further back: westerner, catfolk (orange tiger, snow leopard, black panther)."
+ },
+ {
+  "id": "ep-jack-of-all-trades-merc-3",
+  "concept": "Her Bet Paid Off: Years ago a friend bet that {A} would master six different skills one day, and nobody else believed it. Now he has. She spent all her winnings on a feast for Lucky, and the whole company came.",
+  "artConcept": "Jinhai, the merc, 40, in the seat of honour, laughing: easterner man, athletic; his old friend, 39, one arm round his shoulders, turning out her empty purse: catfolk woman, thick (tiger, short orange hair). a great hall with long tables full of roasts, pies and fruit; night, torches and hearth fire; celebratory; along the laden table to them. Further back: elf, southerner, wolfkin (white wolf, Doberman, golden wolf)."
+ },
+ {
+  "id": "ep-jack-of-all-trades-thrall-4",
+  "concept": "She Won All Six: Our thrall {A} has mastered six different skills. A merc was sure that he could beat her at one of them, so they held a contest. Lucky won all six, and he clapped the loudest.",
+  "artConcept": "Vessa, the thrall, 31, iron collar, plain worn clothes, empty hands raised in victory: dragonkin woman, athletic (short white hair, silver dragon horns and a thick blue dragon tail covered in scales, with a crystal tip); the beaten merc, 36, clapping hard, grinning: catfolk man, burly (lion). the fort's yard, a slate on the wall with six chalk marks on one side and none on the other; late morning, bright sun; fun, triumphant; medium, slightly from below. Further back: orc, westerner."
+ },
+ {
+  "id": "ep-the-hard-way-merc-4",
+  "concept": "Racing Home With the News: {A} struck down the leader on our hardest quest, without the one thing everybody brings against such an enemy. A merc rode ahead to tell us. When Lucky arrived, he had the whole company lined up along the road.",
+  "artConcept": "Sigrid, the merc, 43, riding in, astonished and moved: northerner woman, muscular; the merc who rode ahead, 30, at the head of the line, sweeping an arm toward the cheering rows: southerner man, lean. the road up to the fort's open gate, people lined up on both sides; afternoon, clear blue sky; jubilant; from just inside the open gate, its arch framing the picture, she rides toward us, large in the middle, her face clear. Further back: westerner, catfolk (golden tiger, lion, leopard), dragonkin (red, purple, white)."
+ },
+ {
+  "id": "ep-the-hard-way-thrall-3",
+  "concept": "Asked to Dance: Our thrall {A} won against the most dangerous enemy there is, without the thing that is made to weaken it. At the victory dance, our best swordswoman walked straight up to him. She and Lucky danced first.",
+  "artConcept": "Drazhan, the thrall, 37, iron collar, plain worn clothes, dancing proudly: dragonkin man, muscular (black dragon, tail with a hook tip); the best swordswoman, looks about 30, in a fine evening dress, dancing with him: elf woman, athletic. an open dance floor in the fort's yard, strung with lanterns; night, starry, lantern light; joyful, romantic; full figures, mid-turn, onlookers in a ring. Further back: orc, southerner, catfolk (orange tiger, snow leopard, tabby cat)."
+ },
+ {
+  "id": "ep-the-show-off-merc-3",
+  "concept": "Inside His Shield: A merc offered to paint {A}'s three nicknames on his shield, but he is humble and wanted it plain. So she painted only his newest one, Lucky, on the inside, where he alone can see it. He loves it.",
+  "artConcept": "Throk, the merc, 46, tilting his plain shield to look at its painted inside, touched: orc man, burly; the merc who painted it, 29, paint on her fingers, watching his face: wolfkin woman, slender (fox, wavy red hair). a bench against the sunny outer wall of the fort; late afternoon, low warm sun; quietly happy; close, from the side at shoulder height, the shield tilted so that its painted inside is large and both faces are clear, no readable letters anywhere, only small marks."
+ },
+ {
+  "id": "ep-the-show-off-thrall-4",
+  "concept": "The Winner Names Her: Our thrall {A} is too modest to talk about her three nicknames, so the others made a game of it. Who knew best how she had earned them? The man who won got to choose the next one: Lucky.",
+  "artConcept": "Elinor, the thrall, 38, iron collar, plain worn clothes, blushing and smiling, hand on her cheek: westerner woman, plump; the winner of the game, 33, on his feet, cheering, one open hand toward her: catfolk man, athletic (black panther). a cosy common room with worn armchairs by the hearth; evening, rain outside, firelight; fun, affectionate; from within the circle of chairs. Further back: elf, easterner, dragonkin (teal, red, brown)."
+ },
+ {
+  "id": "ep-never-sat-down-merc-4",
+  "concept": "The Captain Carried the Tray: The captain promised lazy {A} breakfast in bed if she went on a quest every week for a year. She never missed one. This morning he carried the tray up himself, and wished Lucky a good morning.",
+  "artConcept": "Mirelle, the merc, 32, in a light nightshirt slipping off one shoulder, stretching among the pillows: catfolk woman, voluptuous (cat, messy black hair); the captain, 48, bringing a full breakfast tray to the bed: westerner man, hunk. a small stone bedroom with a big rumpled bed; early morning, sunbeams; lazy, delighted; medium, from the side of the bed, her face and the full tray both large, the captain's face clear."
+ },
+ {
+  "id": "ep-never-sat-down-thrall-3",
+  "concept": "The Captain Was Wrong: The captain once said that our thrall {A} was too lazy to last a month. He went on a quest every week for a year. She gladly told the whole hall that she had been wrong, and named him Lucky.",
+  "artConcept": "Daichi, the thrall, 36, iron collar, plain worn clothes, leaning back at ease with a proud grin: easterner man, chubby; the captain, 45, standing with one hand on his shoulder, the other on her heart, speaking to the hall: southerner woman, thick. the fort's hall at supper; evening, candle chandeliers; good-humoured, proud; medium, from the front tables. Further back: orc, northerner, wolfkin (German shepherd, black wolf, red wolf)."
+ },
+ {
+  "id": "ep-nothing-left-to-learn-merc-3",
+  "concept": "He Still Comes Along: {A} and a friend have trained together every evening for years. Now he has mastered everything he can, but she has not. So Lucky still comes along every evening, just to help her get there too.",
+  "artConcept": "Eirik, the merc, 41, shirtless, empty-handed, steadying her stance with a patient smile: northerner man, muscular; his friend, 37, in a short training top, empty-handed, concentrating hard: dragonkin woman, curvy (curly auburn hair, dark dragon horns and a thick purple dragon tail covered in scales, with a low crest along the top). an empty training yard with bare sand and high walls; sunset, warm long shadows; devoted, patient; full figures, from the side."
+ },
+ {
+  "id": "ep-nothing-left-to-learn-thrall-4",
+  "concept": "The Trainer Played the Fiddle: Our thrall {A} came for a lesson, but she has already mastered everything she can. So the trainer took out his fiddle instead. The other thralls came running, and Lucky led the first dance.",
+  "artConcept": "Amara, the thrall, 40, iron collar, plain worn clothes, leading the dance, skirt swinging: southerner woman, voluptuous; the trainer, 52, playing the fiddle, one foot tapping: orc man, beefy. a bare lesson room with the benches pushed to the walls, the people behind are all thralls in iron collars and plain worn clothes, hurrying in to dance; mid-afternoon, dusty sunbeams; lively, joyful; low, dancer in front, fiddler beside. Further back: elf, easterner, catfolk (white tiger, orange tiger, ginger cat)."
+ },
+ {
+  "id": "ep-the-wrong-talent-merc-4",
+  "concept": "Because It Was More Fun: {A} has a great gift, but first she mastered something she has little talent for. A friend asked why, and she told him it was more fun. That evening Lucky had the whole company trying new things.",
+  "artConcept": "Meilin, the merc, 35, laughing in the middle, urging everybody on: easterner woman, slender; her friend, 39, trying to juggle three apples, delighted: northerner man, beefy. the fort's yard, full of people juggling, painting, stilt-walking and playing flutes; early evening, violet sky, first lanterns; playful; medium, from a little above, she and her juggling friend large in front, the busy crowd smaller behind them. Further back: orc, southerner, dragonkin (black, green, orange)."
+ },
+ {
+  "id": "ep-the-wrong-talent-thrall-3",
+  "concept": "Lessons After Work: Our thrall {A} has a great gift, but he loved something else more. A merc gave him lessons in it after work, and he mastered that first. She hugged Lucky in front of the whole company.",
+  "artConcept": "Tobias, the thrall, 44, iron collar, plain worn clothes, beaming in the hug: westerner man, lean; the merc who taught him, 34, hugging him tight: wolfkin woman, athletic (husky, short grey and white hair). the broad steps before the fort's main door; after a shower, sun breaking through, wet stones; overjoyed; close on the hug, both faces visible. Further back: easterner, catfolk (lion, black tiger, jaguar), dragonkin (blue, red, white)."
+ },
+ {
+  "id": "ep-all-theory-merc-3",
+  "concept": "How the Enemy Fought: After every quest, a swordswoman attacks {A} just as the enemies attacked her, and he bravely stands his ground. He has never been on a quest, but he fights like a master now. She calls Lucky her toughest opponent.",
+  "artConcept": "Konrad, the merc, 34, shirtless, blocking her blow with a practice sword, unshaken: wolfkin man, hunk (German shepherd); the swordswoman, 36, in a sleeveless top, lunging fiercely with a practice sword: northerner woman, athletic. a pillared indoor practice hall with a sand floor; night, brazier light; fierce, thrilled; dynamic, medium, from the side, both fighters from the knees up, blades crossed between them, both faces clear."
+ },
+ {
+  "id": "ep-all-theory-thrall-4",
+  "concept": "The Head Guard Salutes: The guards let our thrall {A} join their drill because she was not afraid of hard knocks. She became a master fighter there, without ever going on a quest. Now the head guard salutes Lucky whenever she passes him.",
+  "artConcept": "Urzha, the thrall, 41, iron collar, plain worn clothes, walking tall, practice sword on her shoulder: orc woman, muscular; the head guard, 47, in polished armour, saluting her sharply: dragonkin man, burly (teal dragon, tail with fins). the walkway on top of the fort's wall; sunrise, crisp and clear; respectful, proud; along the wall, she walks toward us. Further back: northerner, wolfkin (grey wolf, husky, brown wolf)."
+ },
+ {
+  "id": "ep-raised-their-voice-merc-4",
+  "concept": "Tea with Honey: Calm {A} hardly ever raises her voice. On our most dangerous quest she shouted at the enemies until they backed away, and now she is hoarse. A grateful squadmate brings Lucky his own tea with honey every morning.",
+  "artConcept": "Seraphe, the merc, 42, a scarf round her throat, reaching for the steaming cup with a serene smile: dragonkin woman, lean (long silver hair, white dragon horns and a thick crimson dragon tail covered in scales, with small spikes along the top); the squadmate, looks about 30, offering the cup, a honey pot in his other hand: elf man, athletic. a deep window seat in a quiet stone corridor; morning, fog outside the window; gentle, grateful; close on cup, hands and faces."
+ },
+ {
+  "id": "ep-raised-their-voice-thrall-3",
+  "concept": "Told by Their Leader: The merc who led the most dangerous quest there is told everybody about our thrall {A}. He had been calm all the way, then shouted so fiercely that the enemy gave way. She named him Lucky.",
+  "artConcept": "Idris, the thrall, 48, iron collar, plain worn clothes, sitting calmly with a mug, a small proud smile: southerner man, burly; the merc who led the quest, 35, half out of her seat, telling the tale with wide gestures: catfolk woman, muscular (snow leopard, long white hair). a busy village tavern; night, warm lamplight; admiring, lively; from the next table, his face central. Further back: elf, westerner."
+ },
+ {
+  "id": "ep-just-one-more-merc-3",
+  "concept": "She Knew Him Before: A merc remembers {A} before ten magic gifts made him one of our best. He is as modest in his wants as ever, and still shares his cake with her. She proudly introduces Lucky to every newcomer.",
+  "artConcept": "Rajan, the merc, 39, in simple good clothes, handing her half of his small cake: catfolk man, hunk (orange tiger); his old friend, 42, taking the cake and presenting him proudly to the newcomers: westerner woman, curvy. a table under the arches beside the fort's gate; noon, mild and sunny; fond, proud; medium, newcomers with packs at the side. Further back: northerner, southerner."
+ },
+ {
+  "id": "ep-just-one-more-thrall-4",
+  "concept": "She Chose a Song: Ten magic gifts have made our thrall {A} one of our best. The captain offered her anything she liked to celebrate. She never asks for much, so Lucky chose a song, and he sang it for her himself.",
+  "artConcept": "Lunet, the thrall, 33, iron collar, plain worn clothes, listening with shining eyes, hands clasped: wolfkin woman, plump (wolf, long curly brown hair); the captain, 50, singing to her, one hand on his chest: easterner man, muscular. a wide balcony of the fort, cushions on the floor; evening, full moon, still air; moved, happy; her face in front, singer beside her. Further back: orc, dragonkin (gold, grey, red)."
+ },
+ {
+  "id": "ep-made-for-them-merc-4",
+  "concept": "The Best on the Table: The mercs compared their relics. {A}'s has three powers, none could be stronger, and she uses all of them in her work. The man who usually wins held it up himself and called out Lucky as the winner.",
+  "artConcept": "Thalindra, the merc, looks about 30, in a low-cut tunic, arms crossed, smiling confidently: elf woman, curvy; the usual winner, 38, sleeveless, holding her glowing three-stoned amulet up high: wolfkin man, beefy (black wolf). an armoury with a long table of glittering amulets, rings and cups; stormy afternoon, dim light, glowing relics; triumphant; from low at the table, amulet at the top centre. Further back: easterner, catfolk (tabby cat, orange tiger, cheetah)."
+ },
+ {
+  "id": "ep-made-for-them-thrall-3",
+  "concept": "A Drawing for Her Book: A scholar had only read of relics that suit their owner perfectly. Our thrall {A} showed her his, with three powers that could not be stronger, all useful in his work. She drew Lucky holding it for her book.",
+  "artConcept": "Faelar, the thrall, looks about 30, iron collar, plain worn clothes, holding up a bronze arm ring with three glowing gems: elf man, lean; the scholar, 46, sketching him in her big book, spellbound: northerner woman, plump. a scholar's tower room full of books; overcast day, soft grey window light; fascinated, proud; medium, from the side, the open book with his drawing visible in front, his face, the arm ring and her face all clear."
+ },
+ {
+  "id": "ep-too-much-talent-merc-3",
+  "concept": "Their Finest Pupil: Five teachers each called {A} their finest pupil. All were right: he has the greatest talent there is in five skills, when most people never have one. One teacher brought out her best wine, and they all toasted Lucky.",
+  "artConcept": "Aurelio, the merc, 32, in a fine open-necked shirt, raising his cup, a little shy: dragonkin man, athletic (gold dragon, long eastern tail with a fur tuft); one of his teachers, 53, holding her best wine, toasting him: southerner woman, voluptuous. a vine-covered terrace with a round table; golden hour, warm breeze; celebratory, proud; cups meeting in front, faces around. Further back: elf, northerner, wolfkin (Saint Bernard, white wolf, grey wolf)."
+ },
+ {
+  "id": "ep-too-much-talent-thrall-4",
+  "concept": "He Stayed All Week: A visiting master looks for great talent everywhere and rarely finds any. In our thrall {A} he found the greatest there is, in five different skills. He stayed all week, just for the joy of watching Lucky work.",
+  "artConcept": "Tamsin, the thrall, 30, iron collar, plain worn clothes, absorbed and smiling, her hands below the picture's edge: catfolk woman, lean (lynx, braided brown hair); the visiting master, 51, in a fine travelling coat, on a stool beside her, enchanted: westerner man, slender. a plain sunlit workroom with an open door, a workbench in front of her covered with tools and half-finished pieces; mid-morning, light spring-like sun; wonder, quiet joy; medium close on the two faces, the top of the workbench along the lower edge."
+ },
+ {
+  "id": "ep-steady-hands-merc-3",
+  "concept": "No Need to Worry: A merc wrote home that her mother need not worry any more. Reckless {A} had proved a fine doctor on the most dangerous quest there is, and he rides with her. In the letter she called him Lucky.",
+  "artConcept": "Rajan, the reckless merc, 34, a doctor's bag over his shoulder, grinning beside her: catfolk man, athletic (orange tiger); the merc writing the letter on her knee, looks about 30: elf woman, slender. a grassy roadside resting place with two saddled horses; bright morning, a light breeze; carefree, warm; medium, from the front, the letter large, no readable letters anywhere, only small marks."
+ },
+ {
+  "id": "ep-steady-hands-thrall-4",
+  "concept": "Written in the Company Book: The clerk writes our best deeds in the company book. Today he wrote that our reckless thrall {A} had done a doctor's work on the hardest quest of all. He read the page aloud, and everybody cheered for Lucky.",
+  "artConcept": "Vesna, the thrall, 36, plain worn clothes and an iron collar, beaming: dragonkin woman, athletic (short blue hair, dark curved dragon horns and a thick blue dragon tail covered in scales, with small spikes along the top); the clerk, 48, reading from the big open book: westerner man, lean. the fort's plain stone hall, by a tall writing desk; late afternoon, sun through high windows; proud, celebratory; wide, slightly from above. Further back: orc, catfolk (lion, snow leopard, orange tiger), southerner."
+ },
+ {
+  "id": "ep-even-the-dog-likes-them-merc-4",
+  "concept": "She Blushed: At supper a merc told everybody how kind {A} had been to an animal on the deadliest quest there is. People here only know her as cruel. Lucky went red, but she looked happy, and let him finish the story.",
+  "artConcept": "Sigrun, the merc, 41, sharp-faced, blushing with a small happy smile: northerner woman, muscular; the merc telling the story, 35, one hand open in mid-tale: dragonkin man, beefy (red dragon, tail with spikes along the top). a long supper table in a low vaulted room; evening, candlelight; touched, merry; medium close, across the table, her blushing face nearest and clear, the merc telling the story beside her, his face also visible. Further back: elf, wolfkin (grey wolf, Samoyed, brown wolf), easterner."
+ },
+ {
+  "id": "ep-even-the-dog-likes-them-thrall-3",
+  "concept": "The Dog Under the Stairs: A frightened stray dog hid under the stairs. A merc had seen our thrall {A}, cruel to people, gently calm an animal on the deadliest quest there is, so she fetched him. Now the dog sleeps at Lucky's feet.",
+  "artConcept": "Gorrak, the thrall, 45, stern, plain worn clothes and an iron collar, sitting on the lowest step, the dog asleep at his feet: orc man, burly; the merc who fetched him, 32, watching from the stairs, smiling: easterner woman, lean. the foot of a worn stone staircase in the fort; night, one lantern, rain outside; quiet, tender; low, near the dog."
+ },
+ {
+  "id": "ep-only-looked-at-the-monster-merc-3",
+  "concept": "Supper with Him: A beautiful merc always turned {A} down, because he looks at every woman. Then he fought beside her and another beauty, watched only the enemy, and won the hardest quest we ever took. She has asked Lucky to supper.",
+  "artConcept": "Kofi, the merc, 33, shirt open, looking only into her eyes: southerner man, hunk; the beautiful merc, 31, in an elegant low-cut dress, raising her cup to him: catfolk woman, voluptuous (snow leopard, long white hair). a small tavern balcony above a harbour; warm clear night, candles and moonlight; romantic, glad; close, from the side, across the table."
+ },
+ {
+  "id": "ep-only-looked-at-the-monster-thrall-4",
+  "concept": "On the Way Home: Two handsome men won our most dangerous quest beside our thrall {A}. She flirts with every man, but not in that fight. On the way home, Lucky flirted with both, and they gladly flirted back.",
+  "artConcept": "Celia, the thrall, 32, plain worn clothes and an iron collar, laughing, walking arm in arm between the two men: westerner woman, curvy; the first handsome merc, 30, smiling at her: easterner man, athletic; the second handsome merc, 34, leaning in with a grin: catfolk man, muscular (white tiger). a forest road by an old stone bridge; golden late afternoon, sun through the trees; playful, happy; medium, from the front, walking towards us."
+ },
+ {
+  "id": "ep-trusted-the-science-merc-4",
+  "concept": "His Cough Is Gone: A merc as devout as {A} had always refused medicine. When she trusted a potion, without a prayer, on our most dangerous quest, he let Lucky mix him one. His cough is gone.",
+  "artConcept": "Mei, the merc, 43, prayer beads at her wrist, a mixing bowl before her: easterner woman, slender; the devout merc, 46, a holy pendant on his chest, breathing deep and easy, the empty cup in his hand: wolfkin man, burly (grey wolf). a small stillroom with shelves of jars and dried herbs; early morning, soft mist at the window; relieved, warm; close on the two and the cup."
+ },
+ {
+  "id": "ep-trusted-the-science-thrall-3",
+  "concept": "She Drank It First: On a quest that few come back from, our thrall {A} mixed a potion without his usual prayers. A merc trusted him and drank it first, and it worked. She thanks Lucky for it every time they meet.",
+  "artConcept": "Neroth, the thrall, 40, plain worn clothes and an iron collar, prayer beads on his belt, a full bucket in one hand, smiling shyly: dragonkin man, lean (teal dragon, tail with fins along the top); the merc, 34, clasping his free hand in thanks: southerner woman, athletic. the well in the fort's yard; mid-morning, blue sky and small clouds; grateful, cheerful; medium, from the side, over the well. Further back: elf, northerner."
+ },
+ {
+  "id": "ep-sang-from-the-heart-merc-3",
+  "concept": "She Had Always Known: A friend always told {A} that there was a good heart under his sneering. On our most dangerous quest he sang, and meant every word. She hugged Lucky and said she had always known.",
+  "artConcept": "Corvin, the merc, 44, his usual sneer melted into a smile, his face towards us: wolfkin man, muscular (black wolf); his friend, 38, hugging him tightly, her cheek on his shoulder: catfolk woman, plump (cat, messy auburn hair). just inside the fort's open gate, travel packs dropped on the ground; sunset, a red sky after rain; heart-warming; close on the hug. Further back: dragonkin (green, white, orange), easterner."
+ },
+ {
+  "id": "ep-sang-from-the-heart-thrall-4",
+  "concept": "The Old Merc Wept: Our thrall {A} says that songs are for fools. But on the hardest quest there is, she sang for her comrades and meant every word. One hard old merc wept, and later he thanked Lucky.",
+  "artConcept": "Ilweth, the thrall, looks about 30, plain worn clothes and an iron collar, singing with a hand on her heart: elf woman, lean; the hard old merc, 54, strong, scarred, a tear on his cheek: orc man, beefy. a small camp among ruined pillars; deep night, campfire and stars; moved, solemn; medium, across the fire. Further back: catfolk (black panther, golden tiger, lynx), southerner."
+ },
+ {
+  "id": "ep-picked-the-lock-merc-4",
+  "concept": "His Best Lockpicks: On our most dangerous quest {A} picked a lock, though she had never broken a rule before. A comrade gave her his best lockpicks. He knows that Lucky, honest as she is, will only ever use them for us.",
+  "artConcept": "Runa, the merc, 35, open honest face, surprised and honoured: wolfkin woman, thick (wolf, long silver hair); her comrade, 42, roguish, sleeveless, laying an open leather roll of lockpicks in her hands: southerner man, lean. a window seat in a stone passage of the fort; noon, a bright shaft of sun; trusting, proud; close, the lockpicks large between them."
+ },
+ {
+  "id": "ep-picked-the-lock-thrall-3",
+  "concept": "He Asked if It Was Wrong: Our thrall {A}, honest to the bone, worried that picking a lock on our most dangerous quest had been wrong. A merc told him that it had saved her life. Lucky went to bed happy.",
+  "artConcept": "Halvard, the thrall, 47, plain worn clothes and an iron collar, his worried face easing into a smile: northerner man, chubby; the merc, 33, a hand on his shoulder, speaking earnestly: dragonkin woman, muscular (long black hair, ivory dragon horns and a thick green dragon tail covered in smooth scales). the doorway of a small plain bedroom; late evening, a single candle; gentle, relieved; close on the two faces."
+ },
+ {
+  "id": "ep-follow-me-im-honest-merc-3",
+  "concept": "She Lent Him Her Cloak: A comrade stopped lending {A} anything, because he lied about giving it back. Then he led her safely through our most dangerous quest. She lent Lucky her good cloak, and he brought it back on time.",
+  "artConcept": "Zahir, the merc, 37, sly-looking, holding out the neatly folded cloak: catfolk man, athletic (black panther); his comrade, 40, reaching for her cloak, pleasantly surprised: northerner woman, curvy. a covered walkway along the fort's yard; grey morning, steady rain beyond the arches; pleased, friendly; medium, from the side, the cloak in the middle. Further back: orc, dragonkin (blue, gold, grey)."
+ },
+ {
+  "id": "ep-follow-me-im-honest-thrall-4",
+  "concept": "The Story by the Fire: The mercs had trusted our thrall {A}, liar or not, to lead them on the most dangerous quest there is. Tonight the men asked her to tell the story. Lucky told it truthfully, and they clapped for a long time.",
+  "artConcept": "Amara, the thrall, 42, plain worn clothes and an iron collar, telling the story with lifted hands: southerner woman, voluptuous; a merc on the nearest bench, 36, leaning forward, listening wide-eyed, his hands still on his knees: westerner man, chubby. a great stone hearth with benches around it; night, firelight; spellbound, proud; medium, over the listeners' shoulders to her face. Further back: wolfkin (red wolf, black wolf, German shepherd), catfolk (orange tiger, leopard, white tiger), easterner."
+ },
+ {
+  "id": "ep-took-a-step-back-merc-4",
+  "concept": "Out of the Ring: {A} is too stubborn to give ground, so she wrestles badly. Then she sprang aside on the most dangerous quest there is, and saw how well it works. Lucky tried it in the ring today, and beat our best man.",
+  "artConcept": "Shagra, the merc, 32, in a short wrestling top and shorts, springing lightly aside, fierce grin: orc woman, muscular; our best wrestler, 38, bare-chested, lunging past her into empty air: catfolk man, hunk (lion). a sandy wrestling ring in the fort's yard; hot midday, strong sun, dust in the air; triumphant, thrilling; low, from the ring's edge. Further back: dragonkin (red, purple, white), westerner, easterner."
+ },
+ {
+  "id": "ep-took-a-step-back-thrall-3",
+  "concept": "No Holes to Mend: Our thrall {A} is too stubborn to dodge, so the woman who mends our shirts knows his best. On the most dangerous quest of all, he jumped aside. She found no new holes, and danced round the room with Lucky.",
+  "artConcept": "Daichi, the thrall, 41, a plain worn whole shirt and an iron collar, laughing as they dance: easterner man, beefy; the woman who mends the shirts, 45, a thimble on her finger, whirling him round by both hands: westerner woman, plump. a small mending room with baskets of shirts and spools of thread; early afternoon, sunny window; joyful; full figures, from the doorway."
+ },
+ {
+  "id": "ep-the-deserter-merc-3",
+  "concept": "The Captain Saluted First: {A} was a soldier for years, and always had to salute first. Now he has struck down the leader of a whole army. This time the captain raised her hand first, and saluted Lucky.",
+  "artConcept": "Konrad, the merc, 48, upright as a soldier, astonished and proud: wolfkin man, burly (German shepherd); the captain, 44, in polished armour, her hand raised in salute: dragonkin woman, athletic (braided blonde hair, bronze dragon horns and a thick gold dragon tail covered in scales, with bony plates along the top). a town's gatehouse with banners and a guard post; crisp early morning, long shadows; proud, respectful; medium, both in profile, face to face. Further back: wolfkin (white wolf, Doberman, brown wolf), northerner."
+ },
+ {
+  "id": "ep-the-deserter-thrall-4",
+  "concept": "Carried on a Shield: Our thrall {A}, once a soldier, struck down the leader of a whole army. The biggest merc lent his shield, and four mercs carried Lucky around the yard on it, as soldiers do with a victor.",
+  "artConcept": "Suyin, the thrall, 39, plain worn clothes and an iron collar, sitting high on the great round shield, one fist raised: easterner woman, athletic; the biggest merc, 40, underneath at the front left, the shield's rim on his shoulder: dragonkin man, muscular (crocodile, deep blue-green scales, a cream belly, a heavy ridged tail); the second merc bearer, 35, underneath at the front right, the shield's rim on his shoulder: orc man, hunk. the fort's yard below the walls, a great round shield carried level on the shoulders of four strong mercs, one at each side; late afternoon, racing clouds and sun; triumphant; low, looking up at her. Further back: catfolk (lion, blue-grey tiger, jaguar), elf, wolfkin (husky, grey wolf, red fox)."
+ },
+ {
+  "id": "ep-once-upon-a-time-merc-4",
+  "concept": "A Story for Her Father: {A}'s father told her stories about knights and dragons, and she became a knight. Now she has struck down the leader of the dragons, and Lucky rode home to tell him a story of her own.",
+  "artConcept": "Elke, the knight, 32, in travel-worn armour, sitting on a low stool, telling her tale with sweeping hands: wolfkin woman, athletic (wolf, long braided brown hair); her father, 55, strong, in an armchair, listening with shining eyes: wolfkin man, beefy (brown wolf, greying muzzle). a cosy cottage room with a small hearth; dusk, fireglow, wind outside; loving, full of wonder; medium, from beside the hearth."
+ },
+ {
+  "id": "ep-life-sentence-merc-3",
+  "concept": "The Judge's Best Wine: A judge used to send outlaws to {A}, who was her jailer. The bandits' leader was the one she never got. Now {A} has struck that leader down, and she opened her best wine for Lucky.",
+  "artConcept": "Morvane, the merc, 50, grim and handsome, an old ring of keys on his belt, holding out his glass: dragonkin man, hunk (black dragon, tail with a blade tip); the judge, 49, in a dark robe, pouring from a dusty bottle, a satisfied smile: easterner woman, curvy. a judge's study lined with law books; evening, lamplight, a violet sky in the window; satisfied, dignified; close, across the desk, the wine in the middle."
+ },
+ {
+  "id": "ep-life-sentence-thrall-3",
+  "concept": "A Cart Full of Apples: The bandits robbed the apple seller every month. Our thrall {A}, a jailer once, struck down their leader. The apple seller brought him a whole cart of her apples, and Lucky shared them with the fort.",
+  "artConcept": "Tariq, the thrall, 46, plain worn clothes and an iron collar, standing at the cart, a heap of apples held in one arm, holding out an apple to the crowd with his other hand, smiling: southerner man, burly; the apple seller, 36, in an apron, laughing beside her cart: wolfkin woman, thick (fox, long red hair). the fort's yard, just inside the gate, a wooden cart piled with red apples; sunny morning, clear sky; generous, merry; wide, from the front, the cart in the middle. Further back: orc, dragonkin (black, gold, teal), elf."
+ },
+ {
+  "id": "ep-same-old-gang-merc-4",
+  "concept": "The Merchant Chose Her: A merchant once hired guards against {A}, who was an outlaw then. Now she has struck down the leader of the bandits in our hardest fight ever, and he asked Lucky to guard him instead.",
+  "artConcept": "Pyrra, the merc, 35, bold, in a leather bodice with bare shoulders and midriff, shaking his hand with a crooked smile: dragonkin woman, voluptuous (long red hair, black dragon horns and a thick crimson dragon tail covered in scales, with a small flame at the tip); the merchant, looks about 30, in fine clothes, offering a fat purse: elf man, slender. a merchant's loading yard with covered wagons; windy noon, bright clouds; amused, confident; medium, from between two wagons. Further back: westerner, orc."
+ },
+ {
+  "id": "ep-same-old-gang-thrall-4",
+  "concept": "The Fight, Played Again: After our thrall {A}, an outlaw once, had struck down the bandits' leader, everybody in the yard wanted to see the fight. A merc played the leader, and he lost to Lucky again and again.",
+  "artConcept": "Tikka, the thrall, 37, plain worn clothes and an iron collar, a wooden practice sword in hand, in a winning lunge: catfolk woman, lean (tiger, short orange hair); the merc who plays the leader, 34, a bandit's scarf round his neck, dropping to one knee, his wooden sword knocked away: northerner man, muscular. a trampled corner of the fort's yard, hay bales as seats; mild evening, torches just lit; fun, lively; medium, from the front row of hay bales, both fighters full figure and large, their faces clear, the crowd behind them. Further back: wolfkin (golden wolf, black wolf, Saint Bernard), southerner, easterner."
+ },
+ {
+  "id": "ep-did-not-pay-merc-3",
+  "concept": "A Silk Shirt from the Dressmaker: A dressmaker paid the Catfolk Bazaar a share of every sale, until {A}, a thief in his old life, struck down its leader. She kept all her money this week, and sewed Lucky a silk shirt.",
+  "artConcept": "Faelar, the merc, looks about 30, slipping into the shirt, still open over his bare chest, a coin rolling across his knuckles: elf man, athletic; the dressmaker, 38, pins at her sleeve, straightening the silk collar, pleased: southerner woman, voluptuous. a dressmaker's shop with bolts of bright cloth and a tall mirror; afternoon, soft light through the shop window; flattered, bright; medium, beside the mirror, his face to us, no readable letters anywhere, only small marks."
+ },
+ {
+  "id": "ep-did-not-pay-thrall-3",
+  "concept": "A Round for the Whole Hall: The Catfolk Bazaar once cheated a merc of ours out of a month's pay. When our thrall {A}, a thief in his old life, struck down its leader, she bought the whole hall a round and drank to Lucky.",
+  "artConcept": "Torsten, the thrall, 43, plain worn clothes and an iron collar, nimble-fingered, a mug in hand, grinning proudly: northerner man, slender; the merc, 36, standing on a bench beside him, her mug raised high to him: orc woman, thick. the fort's hall with barrels and long benches; late night, many candles; rowdy, celebratory; wide, low across the tables. Further back: dragonkin (orange, green, black), catfolk (white tiger, puma, black panther), westerner."
+ },
+ {
+  "id": "ep-nobody-hunts-better-merc-4",
+  "concept": "Her Brother Admits It: {A} and her brother were both hunters, and always argued about who was better. Then she struck down the wolfkin Chieftain, the best hunter of all. He came to our hall and told everybody that Lucky had won.",
+  "artConcept": "Saelwen, the merc, looks about 30, in hunter's green, one arm held up high by her brother, her other hand on her hip, a glad victorious smile: elf woman, muscular; her brother, looks about 32, a hunter with the same features and hair, in a travel cloak, holding up her arm as the winner: elf man, lean. the open doorway end of our stone hall; noon, daylight pouring through the doors; proud, fond; medium, from the front, both faces. Further back: westerner, wolfkin (Samoyed, red wolf, grey wolf), southerner."
+ },
+ {
+  "id": "ep-nobody-hunts-better-thrall-4",
+  "concept": "A Deer at Last: One of our mercs loves hunting, but he never catches anything. He took along our thrall {A}, the hunter who had struck down the wolfkin Chieftain. Thanks to Lucky, he proudly carried home his first deer.",
+  "artConcept": "Nyra, the thrall, 40, plain worn clothes and an iron collar, a bow on her back, smiling sideways at him: catfolk woman, curvy (black panther, long black hair); the merc, 38, the deer across his broad shoulders, chest out with pride: orc man, chubby. a mossy woodland path leading home, deep forest behind them; early evening, low sun and light mist; proud, content; full figures, from the front, on the path."
+ },
+ {
+  "id": "ep-bad-dog-merc-3",
+  "concept": "The Best of the Litter: {A}, once a beast handler, struck down the leader of the beasts, and a dog breeder's kennels are safe at last. She let Lucky choose the best puppy of her new litter, and it sleeps on his bed now.",
+  "artConcept": "Haruto, the merc, 33, kneeling in the straw, holding up his chosen puppy, delighted: easterner man, hunk; the dog breeder, 44, leaning on the pen, the other puppies round her boots: northerner woman, lean. a straw-filled kennel barn with a wooden pen; morning, sunbeams through the boards; tender, delighted; low, at puppy height."
+ },
+ {
+  "id": "ep-bad-dog-thrall-3",
+  "concept": "The Sheep Are Safe: A shepherdess sat up every night to guard her sheep from the beasts. Then our thrall {A}, once a beast handler, struck down their leader. Now she sleeps all night, and she knitted Lucky a thick wool coat.",
+  "artConcept": "Bertran, the thrall, 52, strong, plain worn clothes and an iron collar, one arm in the sleeve of the new wool coat, touched: westerner man, muscular; the shepherdess, 35, well rested, helping him into the coat: southerner woman, plump. a high green pasture with a drystone wall and grazing sheep; cool dawn, pink sky; cosy, thankful; medium, from the front, the two and the wool coat large, the sheep and hills behind them."
+ },
+ {
+  "id": "ep-mud-on-the-carpet-merc-4",
+  "concept": "The Foreman Stopped Work: {A}, once a laborer, struck down the leader of the Western Kingdom's knights. Her old foreman, who never stopped work for anything, stopped it when she came by. He told all his men that Lucky had once worked for him.",
+  "artConcept": "Maren, the merc, 45, in good leather gear, a sword at her hip, strong worker's hands, smiling modestly: westerner woman, thick; her old foreman, 53, strong, dusty, one arm flung out towards her, calling to his men: easterner man, burly. a stone quarry with cranes and cut blocks; mid-afternoon, white haze and dust; proud, hearty; medium, from the front at ground level, Maren and the foreman large with clear faces, the workers with their tools down behind them. Further back: orc, northerner, catfolk (snow leopard, orange tiger, golden tiger)."
+ },
+ {
+  "id": "ep-mud-on-the-carpet-thrall-4",
+  "concept": "Their Banner in Our Hall: We brought home a banner of the Western Kingdom, whose leader was struck down by {A}, our thrall and once a laborer. One of the men held the ladder while Lucky hung it in our hall, and everybody clapped.",
+  "artConcept": "Yrsa, the thrall, 38, plain worn clothes and an iron collar, high on the ladder, fastening the great banner, looking back over her shoulder with a proud smile: wolfkin woman, muscular (wolf, short black hair); the merc holding the ladder, 41, looking up at her: southerner man, beefy. the high end wall of the fort's plain stone hall; morning, coloured light from a tall window; proud, festive; from the side, looking up the ladder. Further back: dragonkin (white, red, blue), northerner, elf."
+ },
+ {
+  "id": "ep-the-hotter-forge-merc-3",
+  "concept": "A Cup from a Helmet: {A}, once a smith, struck down the leader of the Dragon Throne and brought home a gilded helmet. He hammered it into a big cup for our hall. A merc filled it with wine, and she drank to Lucky.",
+  "artConcept": "Gorrak, the former smith, 42: orc man, hunk; the merc drinking from the big gilded cup, 30: easterner woman, athletic. our fort's stone hall, at the long table; evening, torchlight; proud, festive; close on the cup and both faces. Further back: northerner, wolfkin (grey wolf, husky, brown wolf), dragonkin (red, teal, white)."
+ },
+ {
+  "id": "ep-the-hotter-forge-thrall-4",
+  "concept": "The Best Iron We Have: Our smith keeps his best iron locked away. He gave it to the thrall {A}, a smith too, because she had killed the leader of the Dragon Throne. Lucky made a dragon's head for our hall door.",
+  "artConcept": "Urzha, the thrall smith fixing the iron dragon's head to the door, 38, iron collar, plain worn clothes: orc woman, muscular; our fort's smith, 50, leather apron: dragonkin man, burly (black dragon, tail with bony plates along the top). the big wooden door of our fort's hall, from outside; late morning, bright sun; proud; from the side, dragon's head in the middle. Further back: elf, catfolk (lion, white tiger, lynx)."
+ },
+ {
+  "id": "ep-found-the-off-switch-merc-4",
+  "concept": "The Engineers' Dinner: The engineers in town meet once a year, and they had never invited a merc. This time they invited {A}, who built things once and has beaten the leader of the machines. Every man there stood up for Lucky.",
+  "artConcept": "Mirette, the merc and former engineer, seated as guest of honour, 36: catfolk woman, curvy (cat, short brown hair); the head of the engineers, on his feet with raised glass, 55: westerner man, chubby. a guild dining room in town, machine drawings on the walls, all the guests on their feet around the table, only the guest of honour seated; night, chandelier light; honoured; near her end of the table, her face large and clear, the standing guests around her. Further back: easterner, elf, dragonkin (green, grey, orange)."
+ },
+ {
+  "id": "ep-found-the-off-switch-thrall-3",
+  "concept": "The Music Box: A merc had her mother's old music box, and nobody could repair it. Then our thrall {A}, once an engineer, beat the leader of the walking machines. She took it to Lucky, and that evening it played again.",
+  "artConcept": "Kenji, the thrall and former engineer, 45, iron collar, plain worn clothes: easterner man, lean; the merc whose music box it is, 33: northerner woman, thick. a small barracks room with a wooden table; evening, one oil lamp, rain outside; tender; close, the music box in front."
+ },
+ {
+  "id": "ep-thanks-for-the-silk-merc-3",
+  "concept": "The Weaver Named the Cloth: A weaver in town bought the spider silk that {A}, once a tailor, brought back after killing the leader of the giant insects. She wove it into fine cloth and named it Lucky. It sold out in a day.",
+  "artConcept": "Bastian, the merc and former tailor, 40, feeling the cloth: catfolk man, athletic (black panther); the weaver, holding up the shining cloth, 48: southerner woman, plump. a weaver's shop in town, open to the street; noon, sunny; glad, busy; from the street, cloth in the middle. Further back: westerner, orc, wolfkin (red fox, black wolf, Samoyed)."
+ },
+ {
+  "id": "ep-thanks-for-the-silk-thrall-4",
+  "concept": "A Toast to the Tailor: The town's tailor came to sell us cloth, and heard that our thrall {A}, once a tailor too, had killed the leader of the giant spiders. He called for wine at once, and we all drank to Lucky.",
+  "artConcept": "Ilmariel, the thrall and former tailor, looks thirty, iron collar, plain worn clothes: elf woman, slender; the town's tailor, raising his wine cup to her, 46, fine clothes: southerner man, beefy. our fort's yard, beside a cart full of cloth rolls; afternoon, light clouds; celebratory; waist up, cups in front. Further back: orc, dragonkin (blue, gold, black)."
+ },
+ {
+  "id": "ep-jelly-for-pudding-merc-4",
+  "concept": "A Guest from Long Ago: An old man who ate at {A}'s table, back when she fed people for a living, heard that she had struck down the leader of the slimes. He walked all day to hug Lucky.",
+  "artConcept": "Meilin, the merc and former cook, 44: easterner woman, plump; the old guest, dusty from walking, 65: wolfkin man, lean (grey wolf). the road just outside our fort's gate; sunset, golden light; heart-warming; close on the hug, her face. Further back: catfolk (orange tiger, snow leopard, puma)."
+ },
+ {
+  "id": "ep-jelly-for-pudding-thrall-3",
+  "concept": "Two Cooks in the Kitchen: Our cook never lets anybody into her kitchen. But our thrall {A}, who once fed people for a living, had struck down the leader of the slimes. She and Lucky made the feast together, and sang the whole time.",
+  "artConcept": "Torvald, the thrall and former cook, singing, 43, iron collar, plain worn clothes: northerner man, chubby; our fort's cook, singing, 50, apron: wolfkin woman, thick (wolf, greying brown hair in a bun). our fort's kitchen, a table full of food; morning, sun through steam; merry; across the kitchen table."
+ },
+ {
+  "id": "ep-the-butler-did-it-merc-3",
+  "concept": "Dinner with the Countess: A countess had long feared the vampires. When {A}, once a servant, struck down their leader, she invited him to dinner. She pulled out the chair for Lucky herself and poured his wine.",
+  "artConcept": "Aelric, the merc and former servant, seated, looks thirty, open fine shirt: elf man, athletic; the countess, pouring his wine herself, 40, low-cut gown: dragonkin woman, voluptuous (long black hair, dark curved dragon horns and a thick purple dragon tail covered in smooth scales). a rich dining room in a country manor; night, candlelight; warm, elegant; from the table's corner, near."
+ },
+ {
+  "id": "ep-the-butler-did-it-thrall-4",
+  "concept": "He Asked for the Knight: A visiting lord asked to meet the knight who had struck down the leader of the vampires. We brought him our thrall {A}, once a servant. He took off his hat and kissed Lucky's hand.",
+  "artConcept": "Clemence, the thrall and former servant, standing upright, 41, iron collar, plain worn clothes: westerner woman, lean; the visiting lord, bowing over her hand, hat off, 45, rich travel clothes: catfolk man, muscular (lion). the stone steps in front of our fort's keep; midday, windy, clear sky; dignified; full figures, slightly from below. Further back: elf, wolfkin (Doberman, white wolf, brown wolf)."
+ },
+ {
+  "id": "ep-read-the-small-print-merc-4",
+  "concept": "He Signed at Last: Because of the devils, a merc was afraid to sign anything, even his marriage papers. Then {A}, once a merchant, struck down their leader. He signed today, and Lucky stood beside him at the wedding.",
+  "artConcept": "Zahira, the merc and former merchant, beside the groom, 42: southerner woman, voluptuous; the groom, a merc, signing the marriage paper, 35: orc man, muscular; the bride, looks thirty: elf woman, slender. a village garden with a signing table under a flower arch; early afternoon, soft sun; joyful; from across the signing table. Further back: westerner, catfolk (white tiger, golden tiger, house cat), dragonkin (teal, red, brown)."
+ },
+ {
+  "id": "ep-read-the-small-print-thrall-3",
+  "concept": "The Bad Dreams Stopped: A merc once nearly signed a devil's contract, and she still dreamed about it. Then our thrall {A}, a merchant in his old life, struck down the devils' leader. She hugged Lucky, and the dreams stopped.",
+  "artConcept": "Idris, the thrall and former merchant, being hugged, smiling gently, 47, iron collar, plain worn clothes: southerner man, burly; the merc who has slept well at last, hugging him, relieved smile, 29: catfolk woman, athletic (tiger, long orange hair). a narrow barracks corridor with one window; dawn, pale pink light; relieved; close, from the side, the hug and both faces clear."
+ },
+ {
+  "id": "ep-closed-the-book-merc-3",
+  "concept": "Every Verse Correct: A singer was writing a song about how {A} struck down the leader of the Eldritch. He was a scholar, so he checked every verse with her until all of it was true. That night the whole fort sang \"Lucky\".",
+  "artConcept": "Vaeron, the merc and former scholar, song pages in hand, 44: dragonkin man, lean (blue dragon, tail with fins); the singer, with a lute, 32: westerner woman, curvy. a broad outdoor stair in our fort, hung with lanterns; dusk, deep blue sky; jubilant; from the foot of the stair. Further back: orc, southerner, catfolk (black panther, orange tiger, leopard)."
+ },
+ {
+  "id": "ep-closed-the-book-thrall-4",
+  "concept": "The First Thing He Wrote: An old merc who cannot write was very proud of our thrall {A}, the scholar who killed the leader of the Eldritch. He asked her to teach him to spell Lucky. It is the first thing he ever wrote.",
+  "artConcept": "Sythera, the thrall and former scholar, 40, iron collar, plain worn clothes: dragonkin woman, slender (long dark green hair in a braid, ivory dragon horns and a thick green dragon tail covered in scales, with small spikes along the top); the old merc, quill in his big hand, 62: northerner man, beefy. a small room full of books in our fort; morning, sun through a window; quiet pride; over the desk, paper in front, no readable letters anywhere, only small marks."
+ },
+ {
+  "id": "ep-there-is-an-explanation-merc-4",
+  "concept": "Past the Graves: The short way back from the tavern goes past the graves, and one old merc never dared to take it. {A}, the scientist who killed the leader of the ghosts, walked it with him. Thanks to Lucky, he goes alone now.",
+  "artConcept": "Saelwyn, the merc and former scientist, at ease with a lantern, looks thirty: elf woman, athletic; the old merc, walking close to her, 58: catfolk man, burly (orange tiger). a path between old gravestones, a tavern far behind; night, full moon, low mist; calm, reassuring; wide, the two walking towards us."
+ },
+ {
+  "id": "ep-there-is-an-explanation-thrall-3",
+  "concept": "The Green Bonfire: A merc lit a bonfire for our thrall {A}, who had struck down the leader of the ghosts. Once a scientist, he showed her how to turn the flames green. The whole yard cheered for Lucky.",
+  "artConcept": "Corvin, the thrall and former scientist, throwing powder into the fire, 41, iron collar, plain worn clothes: wolfkin man, athletic (black wolf); the merc who lit the bonfire, amazed, 31: southerner woman, muscular. our fort's yard, around a big bonfire; night, green firelight, stars; wonder, fun; low, green flames in the middle. Further back: northerner, easterner, dragonkin (red, white, purple)."
+ },
+ {
+  "id": "ep-too-late-for-a-doctor-merc-3",
+  "concept": "Sent to Bed: {A} had killed the leader of the zombies, and then, like any healer, looked after the wounded for two days. At last a merc sent him to bed and took over herself. When Lucky woke up, the whole room was cheering.",
+  "artConcept": "Haruto, the merc and healer, sitting up in bed just awake, 39, bare chest: easterner man, muscular; the merc who took over, rolled bandages in hand, 34, sleeveless top: orc woman, curvy. our fort's sickroom with rows of beds; late morning, bright windows; grateful, cheering; from the foot of his bed. Further back: southerner, wolfkin (golden wolf, German shepherd, grey wolf), catfolk (lion, black tiger, cheetah)."
+ },
+ {
+  "id": "ep-too-late-for-a-doctor-thrall-4",
+  "concept": "A New Hero: An old merc often tells us about a knight who beat the dead. Last night he told us about our thrall {A} instead, the healer who killed the leader of the zombies. He says Lucky is the better story.",
+  "artConcept": "Nivara, the thrall and healer, listening proudly, 37, iron collar, plain worn clothes: catfolk woman, lean (snow leopard, long silver hair); the old merc, telling the tale with big gestures, 60: orc man, beefy. the gatehouse guardroom, benches around a stove; night, stove glow, rain outside; cosy, proud; from beside the stove, her face and the old merc's face both turned towards us, the other listeners around them, no readable letters anywhere, only small marks. Further back: westerner, wolfkin (black wolf, husky, red wolf)."
+ },
+ {
+  "id": "ep-the-spelling-mistake-merc-4",
+  "concept": "He Carried Her Bag: As an apprentice, {A} always carried other people's bags. Then she struck down the leader of the golems. On the way home, an old merc took her bag, and he proudly carried it for Lucky.",
+  "artConcept": "Sigrun, the merc and former apprentice, walking with free hands, 30: northerner woman, athletic; the old merc, her bag on his shoulder, 57: dragonkin man, hunk (gold dragon, long eastern tail with a fur tuft). a winding hill road through open country, no fort in sight; late afternoon, passing clouds; proud, light-hearted; wide, from ahead on the road. Further back: southerner, orc."
+ },
+ {
+  "id": "ep-the-spelling-mistake-thrall-3",
+  "concept": "She Told Every Table: One of the mercs saw our thrall {A}, who was just an apprentice once, strike down the leader of the golems. She went from table to table to tell it. By bedtime the whole fort was talking about Lucky.",
+  "artConcept": "Thalion, the thrall and former apprentice, seated and smiling, looks thirty, iron collar, plain worn clothes: elf man, slender; the merc telling the tale, pointing to him, 33: dragonkin woman, voluptuous (short red hair, black dragon horns and a thick red dragon tail covered in scales, with bony plates along the top). our fort's low vaulted mess room, many small tables; late evening, candles; excited; from a table, her above, him beside. Further back: northerner, catfolk (blue-grey tiger, lion, jaguar), wolfkin (brown wolf, Saint Bernard, white wolf)."
+ },
+ {
+  "id": "ep-broke-the-spell-merc-3",
+  "concept": "He Knew Her Again: A woman's husband had been under the enchanters' spell, and did not know her. Then {A}, our wizard, struck down the leader of their thralls. Now her husband knows her again, and she hugged Lucky with tears of joy.",
+  "artConcept": "Rurik, the merc and wizard, being hugged, 46: catfolk man, burly (white tiger); the wife, hugging him, happy tears, 35: easterner woman, slender; her husband, a hand on her shoulder, 38: easterner man, athletic. the doorway of a village cottage; morning after rain, fresh light; overjoyed; near, all three faces."
+ },
+ {
+  "id": "ep-broke-the-spell-thrall-4",
+  "concept": "Home for His Wedding: Enchanters put a farmhand under their spell before his wedding. Then our thrall {A}, a wizard, struck down the leader of the mind-controlled thralls, and he came home. Lucky was guest of honour at the wedding.",
+  "artConcept": "Yrsa, the thrall and wizard, in the seat of honour, 43, iron collar, plain worn clothes: wolfkin woman, thick (husky, long silver hair); the groom, a farmhand, in his best clothes, sitting close to his bride, 28: westerner man, athletic; the bride, in a wedding dress and flower wreath, holding the groom's hand, 27: southerner woman, curvy. a farm orchard with a long wedding table; midday, sun through leaves; happy, festive; across the table, Yrsa in the middle, the bride and groom together at her side. Further back: easterner, orc, elf."
+ },
+ {
+  "id": "ep-the-witchs-turn-merc-4",
+  "concept": "He Brought His Wife: A farmer's wife is a witch, and for years he feared that the Inquisitors would take her. Then {A}, a witch too, struck down their leader. He brought his wife to our fort, and they thanked Lucky together.",
+  "artConcept": "Ragna, the merc and witch, 45, dark cloak: northerner woman, voluptuous; the farmer, holding a basket of gifts, 42: wolfkin man, beefy (brown wolf); his wife, a witch, clasping Ragna's hands, looks thirty: elf woman, lean. our fort's open gateway, under the stone arch; early morning, light fog; thankful; from the side, joined hands."
+ },
+ {
+  "id": "ep-the-witchs-turn-thrall-3",
+  "concept": "The Fortune-Teller's Tent: A fortune-teller had hidden from the Inquisitors for years. Our thrall {A}, who knows dark magic, struck down their leader, so she put up her tent by our gate. Lucky went in first, and she promised him good luck.",
+  "artConcept": "Drazhan, the thrall who knows dark magic, palm held out, 44, iron collar, plain worn clothes: dragonkin man, hunk (red dragon, tail with a flame tip); the fortune-teller, reading his palm, 50: catfolk woman, plump (black panther, curly black hair). inside a fortune-teller's tent, the flap open to our gate; afternoon, coloured light through cloth; mysterious, hopeful; close, over the small round table. Further back: southerner, elf."
+ },
+ {
+  "id": "ep-sorry-heaven-merc-3",
+  "concept": "One White Feather: As a priest, {A} had always dreamed of seeing an angel. Then he had to strike down the leader of heaven's army. A merc gave him a feather she had picked up, and Lucky treasures it.",
+  "artConcept": "Eskil, the merc and former priest, the white feather in his hands, 48: northerner man, muscular; the merc who found the feather, 32: dragonkin woman, lean (long white hair, pale blue dragon horns and a long eastern white dragon tail, thick at the base, covered in scales, with a fur tuft). the wall walk of our fort, high above the fields; sunrise, wide open sky; moved, peaceful; close, the feather against the sky."
+ },
+ {
+  "id": "ep-sorry-heaven-thrall-4",
+  "concept": "A Blessing Before the Quest: A merc was afraid of his next quest, so he asked our thrall {A} for a blessing. She had been a priestess, and she had beaten the leader of heaven's army. With the blessing of Lucky, he left in good spirits.",
+  "artConcept": "Liska, the thrall and former priestess, her hand on his bowed head, 42, iron collar, plain worn clothes: wolfkin woman, athletic (white wolf, long white hair); the merc, kneeling in travel gear, 30: easterner man, burly. our fort's stable, a saddled horse beside them; early morning, sunbeams through the door; serene, hopeful; from the side, light behind them."
+ },
+ {
+  "id": "ep-not-even-tempted-merc-4",
+  "concept": "She Told It Herself: {A} lived as a monk and never boasts. But she had resisted the demons and struck down their leader, and one merc begged her for the story. Lucky finally told it by the fire, and he hung on every word.",
+  "artConcept": "Rowena, the merc and former monk, telling her story, 38, light sleeveless wrap: wolfkin woman, muscular (red fox, short copper hair); the merc listening, leaning in, 33, bare chest: southerner man, athletic. a camp on a lake shore, a small fire; warm night, firelight, stars on the water; spellbound; across the fire, both faces lit."
+ },
+ {
+  "id": "ep-not-even-tempted-thrall-3",
+  "concept": "A Song About a Monk: A merc who loves music made a song about our thrall {A}, the former monk whom no demon could tempt, and who struck down their leader. She sang it in the hall, and everybody joined in whenever it came to Lucky.",
+  "artConcept": "Anselm, the thrall and former monk, sitting calm and upright, 46, iron collar, plain worn clothes: wolfkin man, muscular (German shepherd); the merc singing to him, playing a string instrument, 30: easterner woman, curvy. our fort's great hall with a big fireplace; night, big fire; rousing, warm; slightly from above, the two in the middle. Further back: westerner, orc, dragonkin (black, green, blue)."
+ },
+ {
+  "id": "ep-sorry-grandfather-merc-3",
+  "concept": "A Totem for Peace: {A}, a former shaman, struck down the leader of the spirits. He wanted to raise a totem to make peace, and our best carver offered her help. She carved Lucky into the foot of it.",
+  "artConcept": "Bertrand, the merc and former shaman, steadying the tall totem, looking down at the carving, 49, bare chest: westerner man, beefy; our best carver, kneeling with chisel at the totem's foot, carving Bertrand's face into the wood, 36, short work top: westerner woman, athletic. a grassy clearing outside our fort; noon, hot sun, blue sky; peaceful, hearty; from the front at the kneeling carver's height, the carved face at the totem's foot large and clear, both people's faces visible, no readable letters anywhere, only small marks. Further back: easterner, southerner."
+ },
+ {
+  "id": "ep-sorry-grandfather-thrall-4",
+  "concept": "A Song for the Ancestors: There were honoured ancestors among the spirits, so our thrall {A}, a former shaman, sang to them after striking down their leader. A merc fetched his flute and played along with Lucky until midnight.",
+  "artConcept": "Solveig, the thrall and former shaman, singing to the sky, 50, iron collar, plain worn clothes: northerner woman, plump; the merc playing the flute, looks thirty: elf man, lean. a bare hilltop with one old standing stone; near midnight, starry, light wind; solemn, heartfelt; full figures, near and slightly from below, both faces clear, the starry sky filling the space above them."
+ },
+ {
+  "id": "ep-slept-in-a-tent-merc-3",
+  "concept": "Riding Home in Triumph: Nobles ride home in triumph after a great victory. {A}, once a noble, had struck down the leader of the Tribesmen, so a merc led him through the gate on her own horse. Everyone lined up and shouted, \"Lucky!\"",
+  "artConcept": "Vharion, the former noble riding in the saddle, 48: dragonkin man, muscular (red dragon, medium-thick tail with plates along the top); the merc on foot leading her horse by the reins, 34: westerner woman, athletic. the open gate of a stone fort, seen from the yard; late afternoon, golden sun; triumphant; low, from the front. Further back: wolfkin (black wolf, husky, red fox), easterner, southerner."
+ },
+ {
+  "id": "ep-slept-in-a-tent-thrall-4",
+  "concept": "A Trophy in the Hall: Nobles hang trophies in their halls. Our thrall {A}, once a noble, struck down the leader of the Tribesmen, so the captain hung a tribal mask in ours. He wrote Lucky below it.",
+  "artConcept": "Ilyareth, the former noble, a thrall in plain worn clothes and an iron collar, looks 30: elf woman, slender; the captain, 46: catfolk man, beefy (lion). the plain stone great hall of a fort, a large carved wooden tribal mask hung on the wall as a trophy; morning, pale light from high windows; dignified, proud; medium, the two standing on either side of the wall mask, both faces seen, no readable letters anywhere, only small marks. Further back: northerner, dragonkin (gold, blue, white)."
+ },
+ {
+  "id": "ep-the-right-form-merc-4",
+  "concept": "A Seal of Her Own: {A}, once an official, had given back her seal. After she struck down the leader of the Eastern Empire's forces, a merc carved her another with his knife. It says Lucky, and she stamps it on every letter.",
+  "artConcept": "Shizuka, the former official at her desk, holding up a large carved wooden seal over a freshly stamped letter, 45: easterner woman, plump; the merc who carved the seal, watching her, his knife on his belt, 36: wolfkin man, burly (brown wolf). a small writing room with shelves of letters; rainy evening, candlelight; quietly pleased; close, across the desk, the big wooden seal large in front, a small carved flower on its face, both faces seen, no readable letters anywhere, only small marks."
+ },
+ {
+  "id": "ep-the-right-form-thrall-3",
+  "concept": "A Sash of Silk: Our thrall {A} wore a sash when he was an official. After he struck down the leader of the Eastern Empire's forces, a merc made him a new one from their silk. She tied it on Lucky herself.",
+  "artConcept": "Tariq, the former official, a thrall in plain worn clothes and an iron collar, 50: southerner man, chubby; the merc tying the sash, 32: dragonkin woman, curvy (long black hair, ivory dragon horns and a thick green dragon tail covered in smooth scales). a covered stone walkway beside a fort yard; bright mid-morning, clear; warm, honoured; three-quarter, knee up. Further back: orc, catfolk (black panther, snow leopard, orange tiger)."
+ },
+ {
+  "id": "ep-stole-the-show-merc-3",
+  "concept": "The Fiddler Came Home: The Southern Isles' crews had carried off a fiddler to play at their feasts. {A}, once an entertainer himself, struck down their leader and brought her home. She played in our yard, and Lucky danced.",
+  "artConcept": "Rajan, the former entertainer, dancing, 42: catfolk man, hunk (orange tiger); the fiddler, playing, 33: northerner woman, voluptuous. a fort yard cleared for dancing; warm dusk, torches; joyful; full figures, slightly low. Further back: dragonkin (green, black, orange), westerner, elf."
+ },
+ {
+  "id": "ep-stole-the-show-thrall-4",
+  "concept": "Told Again for the Guard: Our thrall {A}, once an entertainer, told us how she struck down the leader of the Southern Isles' fighters. The guard coming off duty had missed it, so Lucky told it again, just for him.",
+  "artConcept": "Zafira, the former entertainer, a thrall in plain worn clothes and an iron collar, 43: catfolk woman, lean (leopard, short curly black hair); the guard just off duty, listening, 38: orc man, burly. a small guardroom in a gatehouse; before dawn, lantern light; lively, spellbound; over the table, her face lit."
+ },
+ {
+  "id": "ep-everyones-a-critic-merc-4",
+  "concept": "A Statue for the Square: A mayor wanted a statue for his square, but the living statues had frightened everybody. {A}, an artist, had struck down their leader, so he asked her to carve it. Now people dance around Lucky's statue.",
+  "artConcept": "Caelwen, the artist, a chisel in her belt, looks 30: elf woman, athletic; the mayor, 52: southerner man, beefy. a town square with a new stone statue in the middle; noon, blue sky, small clouds; festive; wide, the two in front. Further back: catfolk (lion, lynx, golden tiger), northerner, easterner."
+ },
+ {
+  "id": "ep-everyones-a-critic-thrall-3",
+  "concept": "Candles in the Chapel: A priestess had to close her chapel when its statues came alive. Our thrall {A} struck down their leader. He was an artist once, and helped her make the chapel beautiful again. Now she prays for Lucky every evening.",
+  "artConcept": "Faelar, the former artist, a thrall in plain worn clothes and an iron collar, looks 30: elf man, slender; the priestess, lighting candles, 41: wolfkin woman, thick (wolf, long silver hair). a small old stone chapel; evening, last light through coloured glass; peaceful, grateful; medium, from beside the altar."
+ },
+ {
+  "id": "ep-overdressed-merc-3",
+  "concept": "He Asked Her First: Everybody wanted to dance with {A}, who had struck down the leader of the Elven Woods. As a good courtier, he noticed a shy merc sitting alone. Lucky asked her first, and she danced all evening.",
+  "artConcept": "Haruto, the former courtier, holding out his hand, 44: easterner man, lean; the shy merc sitting on a bench, 31: orc woman, muscular. a village dance barn hung with lanterns; night, warm lantern light; tender, hopeful; side view, close on both. Further back: wolfkin (white wolf, Samoyed, brown wolf), southerner, elf."
+ },
+ {
+  "id": "ep-overdressed-thrall-4",
+  "concept": "She Thanked the Smith: Everybody praised our thrall {A}, who struck down the leader of the Elven Woods. As gracious as she was at court, she thanked the smith for her armour. He beamed, and engraved Lucky on it.",
+  "artConcept": "Rosalind, the former courtier, a thrall in plain worn clothes and an iron collar, 45: westerner woman, curvy; the smith, with her breastplate on his bench, 47: dragonkin man, muscular (black dragon, medium-thick tail with a blade tip). a fort smithy; grey afternoon, forge glow; gracious, glad; medium, across the anvil, no readable letters anywhere, only small marks. Further back: elf, wolfkin (Doberman, grey wolf, golden wolf)."
+ },
+ {
+  "id": "ep-stand-up-straight-merc-4",
+  "concept": "A New Marching Song: {A}, a former officer, struck down the leader of the greenskins. Troops need a good marching song, so a merc wrote one about her. He called it Lucky, and we sing it on every road.",
+  "artConcept": "Brynzara, the former officer, marching in front, 49: dragonkin woman, athletic (short white hair, dark dragon horns and a thick blue dragon tail covered in scales, with bony plates along the top); the merc who wrote the song, singing with a small drum, 35: northerner man, chubby. a country road winding over green hills; early morning, thin mist lifting; rousing; front, the column stretching behind. Further back: orc, catfolk (white tiger, puma, black panther), southerner."
+ },
+ {
+  "id": "ep-stand-up-straight-thrall-3",
+  "concept": "He Made His Report: Our thrall {A} was an officer once. After he struck down the leader of the greenskins, he stood straight before our captain and made his report. She shook his hand and said, \"Well done, Lucky.\"",
+  "artConcept": "Konrad, the former officer, a thrall in plain worn clothes and an iron collar, standing straight, 51: wolfkin man, muscular (German shepherd); the captain, shaking his hand, 44: southerner woman, lean. the captain's plain stone office; midday, sunbeam through a narrow window; solemn, proud; side view, handshake in the middle. Further back: northerner, elf."
+ },
+ {
+  "id": "ep-just-business-merc-3",
+  "concept": "Half for Her: As a sword for hire, {A} never shared his pay. But a merc had guarded his back when he struck down the leader of the orcs, so he gave her half his reward. She and Lucky are good friends now.",
+  "artConcept": "Saevel, the former sellsword, sharing out coins, looks 30: elf man, athletic; the merc who guarded his back, 33: catfolk woman, voluptuous (tiger, long orange hair). a small camp on a riverbank; hot afternoon, sun on the water; friendly, easy; close, coins between them."
+ },
+ {
+  "id": "ep-just-business-thrall-4",
+  "concept": "She Knew Who Pays: As a sword for hire, our thrall {A} learned who pays bounties. After she struck down the orcs' leader, she sent our captain to the right merchant. He came home with the gold and toasted Lucky.",
+  "artConcept": "Runa, the former sellsword, a thrall in plain worn clothes and an iron collar, 46: wolfkin woman, muscular (wolf, short brown hair); the captain, cup raised to her, a sack of gold before him, 50: easterner man, burly. a fort dining room with long tables; night, rain outside, firelight; celebratory; from the table's end, eye level. Further back: dragonkin (white, red, green), westerner, orc."
+ },
+ {
+  "id": "ep-won-the-argument-merc-4",
+  "concept": "A Ring in the Yard: Since {A}, the old prizefighter, struck down the leader of the northerners, the whole company wants to box. The carpenter built a ring in the yard. He painted Lucky on it, and she won the first fight.",
+  "artConcept": "Grasha, the old prizefighter, the winner in hand wraps, 44: orc woman, muscular; the carpenter, raising her arm, 39: southerner man, hunk. a new wooden boxing ring in a fort yard; early afternoon, strong sun; victorious; low, from the ringside, no readable letters anywhere, only small marks. Further back: catfolk (jaguar, lion, white tiger), northerner, wolfkin (black wolf, German shepherd, red wolf)."
+ },
+ {
+  "id": "ep-won-the-argument-thrall-3",
+  "concept": "New Wraps for His Hands: Our thrall {A}, once a prizefighter, still wraps his hands before a fight. After he struck down the leader of the northerners, a thrall sewed him new wraps. She stitched Lucky on them, and he wore them proudly.",
+  "artConcept": "Drazhan, the former prizefighter, a thrall in plain worn clothes and an iron collar, 47: dragonkin man, beefy (teal dragon, medium-thick smooth tail); the thrall who sewed the wraps, in plain worn clothes and an iron collar, 36: southerner woman, plump. a bench by a window in a plain stone room; soft early morning light; touched, proud; close, wrapped hands and faces, no readable letters anywhere, only small marks."
+ },
+ {
+  "id": "ep-took-a-wrong-turn-merc-3",
+  "concept": "A Bargain with the Fae: {A}, a traveler all his life, struck down the leader of the fae. A fae lady came to offer him a bargain. She will leave the travelers on our road alone, and Lucky will leave her alone.",
+  "artConcept": "Corwin, the lifelong traveler, 52: westerner man, athletic; the fae lady, offering her hand, looks 30: elf woman, slender. a forest road beside an old ring of standing stones; blue twilight, low mist, fireflies; enchanted, wary; full figures, from the side."
+ },
+ {
+  "id": "ep-took-a-wrong-turn-thrall-4",
+  "concept": "No Walking Today: Our thrall {A} walked everywhere in her years as a traveler. After she struck down the leader of the fae, our cart driver would not let her walk home. Lucky sat beside him and waved at every village.",
+  "artConcept": "Sigrun, the former traveler, a thrall in plain worn clothes and an iron collar, waving from the cart seat, 48: northerner woman, thick; the cart driver, holding the reins, 41: catfolk man, chubby (white tiger). a village road between cottages, on an open cart; breezy morning, passing clouds; cheerful; front, slightly above the horse. Further back: easterner, southerner."
+ },
+ {
+  "id": "ep-one-hood-too-many-merc-4",
+  "concept": "A Song with Her Name: As an assassin, {A} made sure nobody knew her name. Since she struck down the leader of the masked cultists, everybody does. A singer has made a song about Lucky, and she danced while he sang.",
+  "artConcept": "Nerissa, the former assassin, dancing, 42: catfolk woman, athletic (cat, black hair in a sleek bob); the singer with a lute, looks 30: elf man, lean. a crowded harbour tavern; late night, amber lamplight; free, dazzling; slightly high, dancer in the middle. Further back: dragonkin (purple, gold, grey), orc, southerner."
+ },
+ {
+  "id": "ep-one-hood-too-many-thrall-3",
+  "concept": "He Carried the Flag: Our thrall {A} was an assassin once, and always kept out of sight. Then he struck down the leader of the masked cultists. Our standard-bearer gave Lucky her flag, and he led everybody home.",
+  "artConcept": "Jinhai, the former assassin, a thrall in plain worn clothes and an iron collar, carrying the flag, 45: easterner man, lean; the standard-bearer, walking beside him with empty hands, 37: dragonkin woman, muscular (long red hair, black dragon horns and a thick purple dragon tail covered in scales, with small spikes along the top). a windy heath road; sunset, wind and red clouds; stirring; low, from the front, his face clear, flag against the sky, the crowd following behind. Further back: elf, wolfkin (husky, brown wolf, white wolf), northerner."
+ },
+ {
+  "id": "ep-some-assembly-required-merc-3",
+  "concept": "Flowers on the Grave: An old woman was too frightened of the skeletons to visit her husband's grave. {A}, once a craftsman, struck down their leader, then mended the grave with his own hands. She laid down flowers, and thanked Lucky.",
+  "artConcept": "Edmund, the former craftsman, stone dust on his sleeves, 53: westerner man, burly; the old widow with flowers, 70: northerner woman, plump. a small hillside graveyard with an old wall; quiet morning, soft overcast; gentle, consoling; low, mended grave in front."
+ },
+ {
+  "id": "ep-some-assembly-required-thrall-4",
+  "concept": "Something Made for Her: Our thrall {A}, once a craftswoman, always made things for others. Then she struck down the leader of the skeletons. A merc made a wooden bowl for Lucky himself, and she treasures it.",
+  "artConcept": "Meilin, the former craftswoman, a thrall in plain worn clothes and an iron collar, holding the bowl, 47: easterner woman, lean; the merc who made the bowl, 35: westerner man, hunk. a corner of a fort kitchen, by the hearth; evening, hearth glow; heart-warming; close on bowl and her face. Further back: catfolk (orange tiger, grey house cat, snow leopard), wolfkin (black wolf, Saint Bernard, grey wolf)."
+ },
+ {
+  "id": "ep-just-passing-through-merc-4",
+  "concept": "Two Brothers Meet Again: A merc had not seen his brother for years, because the tribesmen's land lay between them. {A}, once a nomad, struck down the tribesmen's leader and led him across. The brothers embraced, and then they both embraced Lucky.",
+  "artConcept": "Amara, the former nomad, in the middle of the embrace, 43: southerner woman, athletic; the merc, one of the brothers, in travelling gear, 38: northerner man, beefy; his brother, in farm clothes, 41: northerner man, burly. a lone farmstead at the edge of a vast grassland; late afternoon, wide clear sky; overjoyed; medium close, her face frontal. Further back: northerner, orc."
+ },
+ {
+  "id": "ep-just-passing-through-thrall-3",
+  "concept": "A Nomad Supper: One of our mercs was born a nomad, and so was our thrall {A}. When he struck down the leader of the tribesmen, she was prouder than anybody. She cooked the whole fort a nomad supper, with Lucky beside her.",
+  "artConcept": "Orguz, the former nomad, a thrall in plain worn clothes and an iron collar, 49: orc man, muscular; the nomad-born merc, serving from a big pot, 40: easterner woman, voluptuous. cooking fires and rugs in a fort yard; starry night, firelight; proud, hearty; across the fire, seated height. Further back: dragonkin (blue, black, gold), westerner, catfolk (lion, black tiger, leopard)."
+ },
+ {
+  "id": "ep-count-to-ten-merc-3",
+  "concept": "Quiet in the Pit: Our cook hears {A} lose his temper every day. For weeks she heard him talk quietly with our best prisoner instead, and today the prisoner became a merc. She baked a big honey cake for Lucky.",
+  "artConcept": "Fenrik, the hot-tempered merc, now calm and moved, 46: wolfkin man, muscular (grey wolf); the cook, holding out a big honey cake, 50: westerner woman, plump. the edge of a sunken stone training pit; midday, hazy sunlight; warm, surprised; side view, cake in the middle. Further back: easterner, orc."
+ },
+ {
+  "id": "ep-for-rent-merc-4",
+  "concept": "The Miller Came Himself: {A} has been hired out for twenty weeks in all, and she was too proud to ask anyone for thanks. Today a miller brought his fee in person, and thanked Lucky in front of the whole company.",
+  "artConcept": "Vesna, the proud merc, chin high, softly moved, 44: wolfkin woman, curvy (fox, long red hair); the miller, flour on his apron, holding his cap and a purse, 48: orc man, musclegut. the wide steps before a fort's main door; fresh morning after rain, wet stones; honoured; from the foot of the steps, the two turned three-quarter towards each other, both faces seen, the company behind them. Further back: elf, easterner, westerner."
+ },
+ {
+  "id": "ep-melee-merc-3",
+  "concept": "The Town Guard Came to Watch: The captain of the town guard had never seen a true master of close combat. She brought all her guards to watch {A} fight. They clapped after every bout, and went home talking about Lucky.",
+  "artConcept": "Korrat, the master fighter, 42, just after a won bout: dragonkin man, muscular (crocodile, dark olive scales, a pale yellow belly, a heavy ridged tail); the captain of the town guard, 45, clapping: wolfkin woman, athletic (wolf, short grey hair). the sandy training yard of a stone fort; hot afternoon, clear sky; thrilled; low, from the sand. Further back: westerner, orc, wolfkin (German shepherd, black wolf, red fox)."
+ },
+ {
+  "id": "ep-melee-thrall-4",
+  "concept": "The Yard Saluted: Our thrall {A} won her last practice fight, and the trainer declared her a true master of close combat. Hardly anybody gets that far. Every man in the yard raised his weapon and saluted Lucky.",
+  "artConcept": "Tamsa, the thrall, 32, in plain worn clothes and an iron collar: catfolk woman, muscular (tiger, short orange hair); the trainer, 50, proud beside her: orc man, burly. a fort yard below high stone walls; early morning, thin mist; solemn pride; wide, from the front. Further back: northerner, catfolk (lion, black panther, snow leopard), dragonkin (red, black, gold)."
+ },
+ {
+  "id": "ep-ranged-merc-4",
+  "concept": "Across the Valley: {A} hits from afar like almost nobody else, so the guards put her target on the far side of the valley. Now the men climb the wall every evening to watch. \"Lucky is starting!\" they call.",
+  "artConcept": "Haruna, the markswoman, 34, aiming at the far side: easterner woman, lean; a guard, 38, calling the others: wolfkin man, hunk (grey wolf). the top of a fort wall above a green valley, a big bright round target clearly visible on the far slope; golden evening, clear; eager; from the side, her face in profile, the valley and the far target open beyond her. Further back: southerner, dragonkin (white, blue, red)."
+ },
+ {
+  "id": "ep-ranged-thrall-3",
+  "concept": "Cake for All the Thralls: At the village fair, the baker offered a cake for every hit on her far target. Our thrall {A} is a true master at that. Lucky came home with enough cake for all the thralls.",
+  "artConcept": "Rajan, the thrall, 36, in plain worn clothes and an iron collar, his arms full of cakes: catfolk man, beefy (orange tiger); the baker, 44, adding one more cake: westerner woman, plump. a baker's stall at a village fair, a round target full of hits standing at the far end of the green, clearly visible; bright noon, small white clouds; merry; medium, across the stall. Further back: elf, northerner, wolfkin (husky, brown wolf, white wolf)."
+ },
+ {
+  "id": "ep-magic-merc-3",
+  "concept": "They Studied Together: {A} and another mage have studied magic together for years. She stopped at the hard spells, as nearly everybody does, but he became a true master. She cried with joy, and was first to call him Lucky.",
+  "artConcept": "Faelar, the master mage, 40 but looking thirty, a great spell glowing in his hands: elf man, athletic; his fellow mage, 35, with tears of joy: dragonkin woman, voluptuous (long violet hair, black dragon horns and a thick purple dragon tail covered in smooth scales). a round tower room full of spell books; deep night, starry, lit by the spell; tender joy; medium close, both faces lit by the spell glowing between them."
+ },
+ {
+  "id": "ep-magic-thrall-4",
+  "concept": "A Spell Named after Her: Our thrall {A} has mastered magic so completely that she made a spell of her own. A scholar came to write it down for his library. He named the spell Lucky, and now we call her that too.",
+  "artConcept": "Zahira, the thrall, 38, in plain worn clothes and an iron collar, casting her own spell: southerner woman, curvy; the scholar, 48, writing in a big book: easterner man, slender. the flat roof of a stone tower; windy afternoon, racing clouds; wonder; low, the spell against the sky, no readable letters anywhere, only small marks."
+ },
+ {
+  "id": "ep-spirit-merc-4",
+  "concept": "His Hand Stopped Shaking: An archer's hand had shaken ever since an old wound. {A}, now one of the few true masters of the spirit, blessed it. His next arrow hit the target, and he shouted for Lucky to come and see.",
+  "artConcept": "Vesna, the spirit master, 33, a soft holy glow on her hands: wolfkin woman, slender (fox, long red hair); the archer, 41, showing her his steady hand, bow in the other: westerner man, athletic. a grassy archery range outside a fort wall, a round target close beside them with one arrow in its middle; fresh morning, light clouds; grateful joy; medium, the steady hand in front, both faces and the target with the arrow clear."
+ },
+ {
+  "id": "ep-spirit-thrall-3",
+  "concept": "Prayer Against Steel: Our best swordswoman wanted to fight a true master of the spirit, and our thrall {A} has just become one. His prayers turned her blade aside until she was out of breath. She raised Lucky's hand, and the yard cheered.",
+  "artConcept": "Daichi, the thrall, 45, in plain worn clothes and an iron collar, calm, a fading holy light around him: easterner man, lean; the swordswoman, 34, out of breath, raising his hand high: orc woman, muscular. a paved fort yard with weapon racks; late afternoon, long shadows; triumphant; low, the raised hands on top. Further back: southerner, westerner, catfolk (white tiger, orange tiger, lynx)."
+ },
+ {
+  "id": "ep-nature-merc-3",
+  "concept": "The Taste of Home: The cook missed a pepper that only grows in her homeland. {A}, now one of the few true masters of gardening, grew it here. She cooked her mother's stew for everybody, and named it Lucky, after him.",
+  "artConcept": "Varek, the master gardener, 47, earth on his sleeves, with the first bowl: dragonkin man, burly (red dragon, tail with spikes along the top); the cook, 40, with a big stew pot and a few bright peppers: southerner woman, thick. a long dining hall with stone walls; early evening, candles and firelight; heart-warming; across the table, eye level. Further back: elf, orc, wolfkin (grey wolf, Doberman, golden wolf)."
+ },
+ {
+  "id": "ep-nature-thrall-4",
+  "concept": "The King's Gardener Took Notes: The King's own gardener came to see our garden, and he wrote down everything our thrall {A} said. She has become one of the few true masters of plants. He put Lucky on the first page of his book.",
+  "artConcept": "Ilsaria, the thrall, looking thirty, in plain worn clothes and an iron collar, explaining a plant: elf woman, slender; the King's gardener, 52, in fine clothes, writing in his notebook: catfolk man, chubby (lion). a walled vegetable and herb garden; morning after rain, wet leaves; quiet pride; from between the plants, no readable letters anywhere, only small marks."
+ },
+ {
+  "id": "ep-athletics-merc-4",
+  "concept": "The Stolen Purse: A thief at the market grabbed an old merchant's purse and ran. {A}, who runs as only a few masters can, caught the thief before the bridge. The merchant got back every coin, and he treated Lucky to a fine supper.",
+  "artConcept": "Safira, the runner, 31, at full speed, grabbing the thief by the back of his shirt: catfolk woman, athletic (leopard, blonde ponytail); the thief, 29, purse in hand: northerner man, lean; the old merchant, 60, farther back, his arms raised in joy: southerner man, chubby. a cobbled market street just before a stone bridge; midday, strong sun; exciting; from the bridge, facing the runners. Further back: easterner, dragonkin (green, teal, grey)."
+ },
+ {
+  "id": "ep-athletics-thrall-3",
+  "concept": "Somebody Faster to Chase: A merc wanted to win the town race, and needed somebody faster to run with. Our thrall {A} is a true master of running, so they ran together every morning. She won, and shared the prize with Lucky.",
+  "artConcept": "Bjarki, the thrall, 35, in plain worn clothes and an iron collar, running a few steps ahead: wolfkin man, athletic (husky); the merc, 30, running hard after him: northerner woman, lean. a river path through open meadows; sunrise, mist over the water; joyful effort; from the front, low on the path."
+ },
+ {
+  "id": "ep-crafting-merc-3",
+  "concept": "A Lute of Her Own: A merc who loves to sing had never owned a lute. {A} is one of the few true masters of crafting now, and built her one. Her first song was about Lucky.",
+  "artConcept": "Idris, the master craftsman, 50, listening, wood shavings on his apron: southerner man, beefy; the singing merc, looking thirty, playing her new lute: elf woman, curvy. broad stone steps in a fort yard; dusk, pink sky, first lanterns; warm delight; medium, from the lower steps. Further back: northerner, catfolk (golden tiger, black panther, ginger house cat)."
+ },
+ {
+  "id": "ep-crafting-thrall-4",
+  "concept": "No More Pebbles: An old guard always played chess with pebbles. Our thrall {A}, now one of the few true masters of crafting, carved him a real set. He named the queen Lucky, and plays every evening.",
+  "artConcept": "Suyin, the thrall, 37, in plain worn clothes and an iron collar, handing over the carved queen: easterner woman, plump; the old guard, 58, sturdy and touched: dragonkin man, burly (black dragon, tail with a blade tip). a small guardroom beside the fort gate, a chessboard with a fine carved wooden chess set, a few old pebbles beside it; evening, one oil lamp; cosy; close, over the chessboard."
+ },
+ {
+  "id": "ep-tailoring-merc-4",
+  "concept": "The Lucky Coat: An old merc's lucky coat was full of holes. {A}, one of the few true masters of tailoring, mended it so well that it looks new. He put it on and danced around Lucky.",
+  "artConcept": "Thessra, the master tailor, 39, laughing, needle and thread still in hand: dragonkin woman, voluptuous (short dark green hair, brown dragon horns and a heavy green dragon tail covered in scales, with bony plates along the top); the old merc, 57, dancing in his mended coat: northerner man, beefy. a sewing room with rolls of bright cloth; afternoon, sunbeams through the window; playful joy; full figures, slightly from above."
+ },
+ {
+  "id": "ep-tailoring-thrall-3",
+  "concept": "The Red Silk Coat: A merc had dreamed all her life of a red silk coat. Our thrall {A}, one of the few true masters of tailoring, sewed her one. She walked around the yard arm in arm with Lucky.",
+  "artConcept": "Martin, the thrall, 43, in plain worn clothes and an iron collar: westerner man, slender; the merc, 38, in her red silk coat: southerner woman, athletic. a sunny fort yard with a well; bright morning, light breeze; proud; full figures, walking toward us. Further back: orc, wolfkin (Samoyed, black wolf, brown wolf)."
+ },
+ {
+  "id": "ep-mining-thrall-3",
+  "concept": "Marble Without a Crack: A sculptor needed one great block of marble without a crack. Our thrall {A}, one of the few true masters of mining, cut it out whole. She carved Lucky into the statue's foot beside her own name.",
+  "artConcept": "Borzug, the thrall, 44, in plain worn clothes and an iron collar, one big hand on the marble: orc man, muscular; the sculptor, 46, with hammer and chisel at the foot of the statue: easterner woman, slender. an open sculptor's yard with a towering white marble statue; noon, soft white overcast; quiet honour; low, beside the huge marble foot, the sculptor's chisel on the stone, only small unreadable scratches on it, no readable letters anywhere, only small marks."
+ },
+ {
+  "id": "ep-artistry-merc-4",
+  "concept": "The Song About Us: {A} has mastered music, as very few ever do, and she wrote a song about our company. A guard sang it at the inn. Soon the whole room sang along with him, and everybody wanted to meet Lucky.",
+  "artConcept": "Amara, the master musician, 36, smiling in the middle of the singing room: southerner woman, voluptuous; the singing guard, 40, mug raised: catfolk man, hunk (white tiger). a packed inn with low wooden beams; night, rain on the windows, firelight; rousing; from a table in the crowd. Further back: orc, easterner, wolfkin (grey wolf, German shepherd, red wolf)."
+ },
+ {
+  "id": "ep-artistry-thrall-4",
+  "concept": "Music under the Window: A shy merc wanted to propose to his sweetheart. Our thrall {A}, one of the few true masters of music, played under the window for him. The answer was yes, and he wants Lucky to play at the wedding.",
+  "artConcept": "Sigrid, the thrall, 41, in plain worn clothes and an iron collar, playing a fiddle: northerner woman, curvy; the shy merc, 30, holding flowers and looking up: wolfkin man, burly (brown wolf); his sweetheart, 30, leaning out of the window with joy: catfolk woman, plump (snow leopard, long silver hair). a narrow town lane below an open upstairs window; clear night, full moon; romantic; from the side, low in the lane, the fiddler's and the merc's faces in profile, the sweetheart clear in the window just above."
+ },
+ {
+  "id": "ep-negotiation-merc-3",
+  "concept": "Her Father Said Yes: A merc's father would not let her marry her sweetheart. {A}, now one of the few true masters at talking people round, spent an evening with him. He said yes, and at the wedding she thanked Lucky before anybody else.",
+  "artConcept": "Lethian, the master talker, looking thirty, in plain good clothes, a wedding guest: elf man, lean; the bride, 28, in a wedding dress and flower crown, one arm linked with her groom's, her free hand clasping Lethian's in thanks: westerner woman, curvy; the groom, 30, in wedding clothes with a flower crown, close at the bride's side: northerner man, athletic. a wedding feast in a green orchard, the proud old father clapping at the table behind the couple; mild dusk, paper lanterns; heartfelt; medium, the bride in the middle, all four faces clear. Further back: westerner, southerner, catfolk (lion, blue-grey tiger, orange tiger)."
+ },
+ {
+  "id": "ep-negotiation-thrall-3",
+  "concept": "She Asked for Him by Name: A merchant lady will only bargain with our thrall {A} now. She says that there are few true masters, and that a good bargain is a pleasure. The guards call out for Lucky whenever her cart comes.",
+  "artConcept": "Tariq, the thrall, 46, in plain worn clothes and an iron collar, bargaining with a sure smile: southerner man, athletic; the merchant lady, 42, richly dressed, enjoying it: dragonkin woman, thick (long black hair, golden dragon horns and a long, thick white eastern dragon tail covered in scales, with a fur tuft). a fort gate with a loaded merchant cart; mid-morning, windy, grey clouds; lively; medium, over the cart's goods. Further back: westerner, dragonkin (red, orange, blue)."
+ },
+ {
+  "id": "ep-leadership-merc-4",
+  "concept": "He Never Obeyed Anyone: One merc has argued with every leader he ever had. Then he was put under {A}, one of the few true masters of command, and he did all she asked. He says that Lucky is the best of them all.",
+  "artConcept": "Ylva, the commander, 43, pointing the way: wolfkin woman, muscular (wolf, long black braid); the stubborn merc, 37, nodding and already setting off: orc man, hunk. a rocky mountain pass road; afternoon, dark storm clouds, a break of sun; bold; low, from the road ahead of them, both faces toward us, the pass rising behind, no readable letters anywhere, only small marks. Further back: easterner, elf, catfolk (leopard, white tiger, black panther)."
+ },
+ {
+  "id": "ep-leadership-thrall-4",
+  "concept": "He Followed Her Orders: The river rose toward our stores, and our thrall {A} took command. She is one of the few true masters of it, and even our captain carried sacks for her. Everything stayed dry, and he thanked Lucky before everybody.",
+  "artConcept": "Clara, the thrall, 40, in plain worn clothes and an iron collar, giving orders with an outstretched arm: westerner woman, thick; the captain, 48, a heavy sack on his shoulder, listening to her: dragonkin man, muscular (teal dragon, tail with fins). a stone storehouse beside a swollen river; grey daybreak, heavy rain; determined; wide, from the storehouse door. Further back: northerner, elf, wolfkin (husky, golden wolf, black wolf)."
+ },
+ {
+  "id": "ep-intimidation-merc-3",
+  "concept": "The Cows Came Back: Thieves had taken a farmer's cows. {A}, now a true master of frightening people, went to have a word with them. By evening they had driven every cow home to her, and she hugged Lucky.",
+  "artConcept": "Fenrik, the fearsome merc, 45, scarred and softly smiling: wolfkin man, beefy (black wolf); the farmer, 35, hugging him: catfolk woman, plump (cat, messy brown hair); a cattle thief, 30, a little farther back, meekly driving the last cow through the gate with a nervous look at Fenrik: northerner man, lean. a small farm's pasture gate, cows coming through; sunset, warm red sky; relieved joy; medium, the hug in front, cows around them, the thief clear at the gate."
+ },
+ {
+  "id": "ep-intimidation-thrall-3",
+  "concept": "The Rude Guest Left: A drunken guest kept grabbing at one of the kitchen women. Our thrall {A}, now a true master of Intimidation, stepped between them and looked at him. The guest left at once, and she tells everybody about Lucky.",
+  "artConcept": "Zayan, the thrall, 40, in plain worn clothes and an iron collar, tall and calm between the two: catfolk man, hunk (black panther); the kitchen woman, looking thirty, safe behind him: elf woman, athletic; the drunken guest, 48, in rich clothes, backing away: westerner man, chubby. a fort's guest hall near the kitchen door; late night, candlelight; tense, proud; medium, from the side, his steady stare in the middle, the guest backing away on one side, the woman safe behind him on the other. Further back: orc, southerner."
+ },
+ {
+  "id": "ep-lore-merc-4",
+  "concept": "The Rules of the Game: A merc had found an ancient board game, but no rules. {A}, now one of the few true masters of Lore, knew them from an old book. Now he plays against Lucky every evening.",
+  "artConcept": "Ghorza, the master of old books, 47, moving a piece: orc woman, curvy; the merc, 33, deep in thought over the game: southerner man, muscular. a snug fireside corner with two armchairs; rainy evening, firelight; friendly rivalry; from the side, slightly above the table, both faces and the whole board clear."
+ },
+ {
+  "id": "ep-lore-thrall-4",
+  "concept": "How the Story Ended: A travelling storyteller knew an ancient tale, but its ending was lost. Our thrall {A}, who has mastered old books as few ever do, knew it. He tells it everywhere now, and says he learned it from Lucky.",
+  "artConcept": "Astrid, the thrall, 50, in plain worn clothes and an iron collar, telling the ending over an open ancient book: northerner woman, lean; the travelling storyteller, looking thirty, in a patched colourful cloak, spellbound: elf man, slender. an old library with tall crowded shelves; late afternoon, dusty golden light; enchanted; between two shelves, eye level, no readable letters anywhere, only small marks."
+ },
+ {
+  "id": "ep-smithing-merc-3",
+  "concept": "The Cook's New Pan: Our cook complained that every pan burned her pancakes. {A}, who works metal as only a few masters can, made her a perfect one. She made pancakes for the whole company, and gave the first stack to Lucky.",
+  "artConcept": "Torsten, the master smith, 44, in a leather apron, receiving a tall stack of pancakes: northerner man, muscular; the cook, 36, her shining new pan in hand: wolfkin woman, voluptuous (Samoyed dog, fluffy white hair). a big fort kitchen with a wide stove; early morning, sun through steam; cheerful; medium, from behind the stove. Further back: elf, easterner, dragonkin (gold, purple, black)."
+ },
+ {
+  "id": "ep-smithing-thrall-3",
+  "concept": "Her Father's Sword: A merc kept her father's broken sword for years, because no smith could mend it. Our thrall {A}, now one of the few true masters of Smithing, made it whole. She wears it proudly, and thanks Lucky.",
+  "artConcept": "Takeshi, the thrall, 49, in plain worn clothes and an iron collar, presenting the mended sword on both hands: easterner man, burly; the merc, 32, reaching for it, deeply moved: northerner woman, muscular. a dark smithy with a glowing forge; night, orange forge light; moving; close, the blade between them."
+ },
+ {
+  "id": "ep-roguery-merc-3",
+  "concept": "Stolen Back: A pickpocket took a merc's purse at the market. {A}, now one of the few true masters of stealing, took it back unnoticed. She laughed with relief, and bought Lucky supper.",
+  "artConcept": "Kasim, the master thief, 38, holding out the purse: catfolk man, athletic (black panther); the merc, 32, laughing with relief: orc woman, muscular. a busy town market; late afternoon, warm sun; relieved, sly; close, purse in the middle. Further back: easterner, dragonkin (red, gold, blue)."
+ },
+ {
+  "id": "ep-roguery-thrall-4",
+  "concept": "Two Days on One Lock: The company's best lockpicker had worked on a strange lock for two days. Then our thrall {A}, now one of the few true masters, opened it in front of him. He bowed to Lucky and meant it.",
+  "artConcept": "Mei, the thrall, 36, iron collar, plain worn clothes, beside the open lock: easterner woman, slender; the company's lockpicker, 40, bowing to her: wolfkin man, lean (black wolf). a stone strongroom with an iron-bound chest; night, lamplight; proud, respectful; low, her face from the front."
+ },
+ {
+  "id": "ep-animal-handling-merc-4",
+  "concept": "She Caught the Horses: Frightened horses ran off with a carter and his cart. {A}, who rides as only a few masters can, caught up and calmed them. He climbed down unhurt, and drank to Lucky that evening.",
+  "artConcept": "Zahra, the master rider, 34, on her own horse, calming the cart horses: southerner woman, athletic; the carter, 45, unhurt on the cart seat: dragonkin man, chubby (green dragon, long eastern tail with a fur tuft). a country road between open fields; midday, windy, racing clouds; thrilling relief; wide, from the roadside."
+ },
+ {
+  "id": "ep-animal-handling-thrall-3",
+  "concept": "The Horse with the Toothache: A merc's horse would not eat, and she was worried. Our thrall {A} knows animals as only a few masters do, and found the bad tooth at once. It eats again, and she hugged Lucky.",
+  "artConcept": "Grom, the thrall, 42, iron collar, plain worn clothes, one hand on the horse: orc man, burly; the merc, looks about 30, hugging him: elf woman, lean. a stable with a wide open door; early morning, soft sun; heart-warming; medium, horse eating beside them."
+ },
+ {
+  "id": "ep-doctor-merc-3",
+  "concept": "She Can Shoot Again: A merc's broken arm had healed crooked, and she could not draw her bow. {A}, now one of the few true masters of healing, set it right. Today she shot again, and Lucky cheered.",
+  "artConcept": "Faelar, the healer, looks about 30, cheering: elf man, athletic; the archer, 31, bow in hand, just after the shot: wolfkin woman, curvy (wolf, short white hair). an archery range below the fort wall; noon, hot bright sun; triumphant; from the side, both faces. Further back: northerner, southerner."
+ },
+ {
+  "id": "ep-doctor-thrall-4",
+  "concept": "Across the Yard Alone: A merc had not walked since a bad fall. Our thrall {A}, now one of the few true masters of healing, treated him for weeks. Today he crossed the yard alone and hugged Lucky.",
+  "artConcept": "Neris, the thrall, 39, iron collar, plain worn clothes, arms open: dragonkin woman, plump (short teal hair, dark dragon horns and a thick teal dragon tail covered in smooth scales); the merc, 35, walking into her arms: northerner man, beefy. the plain stone yard of the fort; morning, clearing after rain; moved, joyful; medium, from the side, both faces clear. Further back: westerner, wolfkin (husky, brown wolf, red fox)."
+ },
+ {
+  "id": "ep-alchemy-merc-4",
+  "concept": "One Small Bag of Powder: A boulder blocked our road, and ten men could not move it. {A}, one of the few true masters of powders, blew it to gravel with one small bag. The men carried Lucky home on their shoulders.",
+  "artConcept": "Sivra, the powder master, 33, sitting high on the two men's shoulders: catfolk woman, voluptuous (snow leopard, short white hair); a merc, 36, carrying her on one shoulder: orc man, hunk; a merc, 34, carrying her on his other side: southerner man, muscular. a rocky mountain road strewn with gravel; golden late afternoon, drifting dust; celebratory; low, looking up at her. Further back: westerner, wolfkin (grey wolf, Doberman, golden wolf)."
+ },
+ {
+  "id": "ep-alchemy-thrall-3",
+  "concept": "Bright Red Hair: A merc wanted bright red hair for the feast. Our thrall {A}, now one of the few true masters of alchemy, mixed her a perfect dye. Soon all her friends wanted a colour from Lucky, and they danced together.",
+  "artConcept": "Haru, the thrall, 35, iron collar, plain worn clothes, dye-stained fingers, dancing: easterner man, slender; the merc, 30, bright red hair flying as she dances with him: northerner woman, thick. a feast hall hung with lanterns; evening, warm lantern light; festive; medium, slightly tilted, mid-turn. Further back: elf, southerner."
+ },
+ {
+  "id": "ep-survival-merc-3",
+  "concept": "The Ranger's Trail: An old ranger hid her trail so well that only a true master tracker could follow it. {A} reached her campfire before the meat was done. She gladly shared it with Lucky, as she calls him now.",
+  "artConcept": "Torvald, the tracker, 44, stepping into the firelight: wolfkin man, muscular (grey wolf); the old ranger, 55, strong and weathered, offering him meat: westerner woman, lean. a small camp deep in an old forest; dusk, light mist; surprised, friendly; across the campfire."
+ },
+ {
+  "id": "ep-survival-thrall-4",
+  "concept": "Far from Any Road: A merc broke his leg far from any road. {A}, our thrall, has mastered the wild as few do. She built a shelter, hunted, and got him home. He says Lucky saved his life.",
+  "artConcept": "Runa, the thrall, 37, iron collar, plain worn clothes, holding him up: wolfkin woman, muscular (wolf, long brown hair); the merc, 33, one leg in a splint, leaning on her: easterner man, athletic. a wild empty moor with no road in sight, a small shelter of branches behind them; dawn, clear after a storm; grateful, proud; wide, both walking towards us, no readable letters anywhere, only small marks."
+ },
+ {
+  "id": "ep-brave-merc-4",
+  "concept": "Dancing on the Wall: One evening a man dared anybody to dance with him on top of the wall. Only {A} came up, because nothing has scared her in twenty years. Below them everybody clapped and called for Lucky.",
+  "artConcept": "Vesna, the merc, 43, fearless in the dance: dragonkin woman, curvy (long black hair, silver dragon horns and a thick purple dragon tail covered in scales, with a low crest along the top); the man who dared them all, 36, dancing with her: catfolk man, hunk (lion). the top of the fort's high wall; evening, red sunset; daring, joyful; from the wall top, crowd below. Further back: orc, northerner, catfolk (orange tiger, black panther, snow leopard)."
+ },
+ {
+  "id": "ep-brave-thrall-3",
+  "concept": "A Real Blade: A merc wanted to train with a real blade, and nobody would face her. Our thrall {A} picked up a shield, for in twenty years nothing has scared him. Now she trains with nobody but Lucky.",
+  "artConcept": "Idris, the thrall, 46, iron collar, plain worn clothes, shield raised, steady eyes: southerner man, beefy; the merc, 32, striking with a real sword: northerner woman, athletic. a sandy training ring; morning, grey sky; fearless; close, blade meeting shield. Further back: elf, catfolk (golden tiger, white tiger, lynx)."
+ },
+ {
+  "id": "ep-craven-thrall-3",
+  "concept": "One Big Candle: A woman saved her candle ends and made one big candle for {A}. Our thrall has been afraid of the dark for twenty years. She scratched Lucky into the wax, and tonight he slept soundly.",
+  "artConcept": "Morvan, the thrall, 48, iron collar, plain worn clothes, sleeping peacefully in bed: dragonkin man, burly (black dragon, tail with spikes along the top); the woman who made the candle, 41, setting it by his bed: southerner woman, plump. a small plain sleeping room; deep night, golden candlelight; tender, peaceful; close, big candle in the middle, no readable letters anywhere, only small marks."
+ },
+ {
+  "id": "ep-calm-merc-4",
+  "concept": "The Angry Trader: An angry trader was shouting at our gate, so the guards fetched {A}. She let him talk, calm as she has been for twenty years. He went home smiling, and the guards were proud of Lucky.",
+  "artConcept": "Ilyane, the merc, looks about 30, listening calmly: elf woman, slender; the trader, 50, his anger melting into a smile: westerner man, chubby. the open gate of the fort; afternoon, overcast; calm, warm; medium, from the side. Further back: orc, dragonkin (blue, gold, white)."
+ },
+ {
+  "id": "ep-calm-thrall-4",
+  "concept": "A Thumb in the Barrel: A beer barrel sprang a leak, and a merc ran around shouting. Our thrall {A}, never upset in twenty years, quietly put her thumb in the hole. The beer was saved, and he toasted Lucky.",
+  "artConcept": "Sigrun, the thrall, 47, iron collar, plain worn clothes, thumb in the barrel's hole, serene: northerner woman, thick; the merc, 34, raising his mug to her: catfolk man, muscular (orange tiger). a vaulted beer cellar; evening, torchlight; fun, serene; close on barrel and faces. Further back: southerner, wolfkin (white wolf, Samoyed, black wolf)."
+ },
+ {
+  "id": "ep-wrathful-merc-3",
+  "concept": "The Shouting Contest: A village fair held a shouting contest, and a merc put down {A}'s name. She has heard his temper for twenty years. Lucky won easily, and she carried the prize home beside him.",
+  "artConcept": "Urgak, the merc, 45, roaring with all his might: orc man, hunk; the merc who put his name down, 40, proud beside him: easterner woman, curvy. a wooden stage at a village fair; early afternoon, blue sky; fierce, festive; low, from the front row. Further back: westerner, catfolk (lion, leopard, blue-grey tiger)."
+ },
+ {
+  "id": "ep-wrathful-thrall-3",
+  "concept": "Nobody Touches His Hammer: Our thrall {A} has raged for twenty years whenever somebody touched his hammer. This week a new thrall needed one, and he gave her his. She is proud to use the hammer of Lucky.",
+  "artConcept": "Halvar, the thrall, 50, iron collar, plain worn clothes, stern but warm, holding out his hammer: northerner man, muscular; the new thrall, 30, iron collar, plain worn clothes, taking it in both hands: catfolk woman, lean (cat, messy brown hair). a workshop with a heavy workbench; morning, dusty sunbeams; gruff, touching; close, hammer between them."
+ },
+ {
+  "id": "ep-humble-thrall-4",
+  "concept": "She Named the Others: The captain asked each thrall who worked best. {A}, a humble thrall for twenty years, named all the others. He told her that all the others had named Lucky, and she beamed.",
+  "artConcept": "Amara, the thrall, 44, iron collar, plain worn clothes, beaming: southerner woman, voluptuous; the captain, looks about 30, a list in his hand, smiling at her: elf man, lean. the captain's plain stone study; late morning, rain on the window; heart-warming; over the desk, her face."
+ },
+ {
+  "id": "ep-proud-merc-4",
+  "concept": "She Asked Him Again: A new man beat {A} at wrestling. After twenty years here she was too proud to leave it at that, so she trained every night and challenged him again. She won, and he gladly shook hands with Lucky.",
+  "artConcept": "Shagra, the merc, 42, victorious, head high, clasping his hand: orc woman, athletic; the new man, 35, grinning, one knee on the ground: dragonkin man, musclegut (crocodile, dark olive scales, a pale yellow belly, a heavy ridged tail). a wrestling ring of packed earth; night, blazing torches; triumphant, sporting; low, clasped hands large. Further back: easterner, wolfkin (grey wolf, German shepherd, red wolf)."
+ },
+ {
+  "id": "ep-proud-thrall-3",
+  "concept": "Admired by the Queen: Our thrall {A} has boasted for twenty years that nobody polishes armour better. Our captain wore hers at court, and the queen admired it. When the captain told Lucky, he stood taller than ever.",
+  "artConcept": "Bertram, the thrall, 52, iron collar, plain worn clothes, chest out, polishing cloth in hand: westerner man, athletic; the captain, 38, in gleaming armour, telling him the news: dragonkin woman, muscular (long white hair, golden dragon horns and a thick white dragon tail covered in scales, with bony plates along the top). an armoury lined with armour stands; late afternoon, low sun; very proud; slightly low, full figures."
+ },
+ {
+  "id": "ep-patient-merc-3",
+  "concept": "She Finished the Story: One of our mercs stammers, and people always finish her sentences for her. {A}, who has never rushed anybody in twenty years, let her tell a whole story herself. She was so glad that she named him Lucky.",
+  "artConcept": "Ranjal, the merc, 47, listening with full attention: catfolk man, beefy (white tiger); the merc with the stammer, 32, happily telling her story with her hands: easterner woman, plump. a grassy bank by a mill stream; afternoon, dappled sunlight; gentle, glad; medium, sitting side by side."
+ },
+ {
+  "id": "ep-patient-thrall-4",
+  "concept": "The First Whole Page: A merc was ashamed that he could not read. Our thrall {A}, as patient as in all her twenty years here, went over the letters with him every evening. Today he proudly read a whole page to Lucky.",
+  "artConcept": "Maren, the thrall, 49, iron collar, plain worn clothes, listening proudly: westerner woman, slender; the merc, 33, reading aloud from the open book: wolfkin man, burly (German shepherd). a small room full of books; evening, candlelight; quiet pride; close, across the open book."
+ },
+ {
+  "id": "ep-reckless-merc-4",
+  "concept": "The Rising Drawbridge: The drawbridge was already going up when {A} rode for it and jumped the gap. The gatekeeper has seen her do such things for twenty years. He took off his hat, and wrote Lucky in the gate book.",
+  "artConcept": "Tigra, the merc, 41, on her horse in mid-leap over the gap: catfolk woman, athletic (tiger, long orange hair); the gatekeeper, 54, at the gate, taking off his hat: southerner man, chubby. a gatehouse and its half-raised drawbridge; sunset, storm clouds gathering; exhilarating; wide, from the side, low, no readable letters anywhere, only small marks."
+ },
+ {
+  "id": "ep-reckless-thrall-3",
+  "concept": "The Leap over the Fire: At the feast a dancer leapt over the bonfire, and asked who would follow her. Our thrall {A}, reckless in all his twenty years here, jumped at once. They leapt it again hand in hand, and the crowd shouted for Lucky.",
+  "artConcept": "Pyrros, the thrall, 42, iron collar, plain worn clothes, leaping high over the flames: dragonkin man, lean (red dragon, tail with a flame tip); the dancer, 31, leaping hand in hand with him: southerner woman, curvy. a village green with a great bonfire; night, starry, flying sparks; wild joy; low, from the front. Further back: elf, easterner, dragonkin (black, teal, white)."
+ },
+ {
+  "id": "ep-gregarious-merc-3",
+  "concept": "Not Lonely Anymore: A merc hated the night watch, because it was so lonely. {A} loves company, so he brought his supper up to her, and then half the barracks. She laughed all night, and named him Lucky, after twenty years here.",
+  "artConcept": "Bruno, the merc, 46, sharing his supper with her: wolfkin man, chubby (brown wolf); the merc on watch, 34, laughing: northerner woman, muscular. a watchtower platform under a wooden roof; night, full moon, lanterns; merry, cosy; medium, slightly from above. Further back: orc, elf, dragonkin (green, red, grey)."
+ },
+ {
+  "id": "ep-gregarious-thrall-4",
+  "concept": "Partners for Everybody: At the dance, the shy ones stood along the wall. Our thrall {A}, friends with all of them for twenty years, found each one a partner. Then the captain made his bow and asked Lucky for the last dance.",
+  "artConcept": "Hana, the thrall, 45, iron collar, plain worn clothes, delighted, giving him her hand: easterner woman, plump; the captain, 43, bowing to her: southerner man, hunk. a big barn cleared for dancing; late evening, strings of lanterns; honoured, festive; medium, her face to us. Further back: westerner, catfolk (black panther, orange tiger, puma), wolfkin (grey wolf, husky, red fox)."
+ },
+ {
+  "id": "ep-quiet-merc-4",
+  "concept": "She Said Left: The mercs argued about which road led home. Then {A} said, \"Left.\" She has spoken so rarely in twenty years that everybody listens when she does. The captain turned his horse at once, and Lucky was right.",
+  "artConcept": "Saelith, the merc, looks about 30, on horseback, pointing left: elf woman, athletic; the captain, 48, already turning his horse left: northerner man, burly. a fork in a forest road; morning, thin fog; quiet certainty; wide, from behind and to one side of the riders, both roads ahead, her face in profile. Further back: southerner, catfolk (lion, white tiger, jaguar)."
+ },
+ {
+  "id": "ep-quiet-thrall-3",
+  "concept": "He Asked for Soup: The cook asked what she should make, and everybody shouted. Then our thrall {A}, who never says much, said that he liked her soup. It was his first wish in twenty years, so she made soup for Lucky.",
+  "artConcept": "Jun, the thrall, 44, iron collar, plain worn clothes, a shy happy smile over his bowl: easterner man, muscular; the cook, 39, serving him steaming soup: wolfkin woman, voluptuous (fox, braided red hair). a dining hall with long tables; midday, soft window light; tender; close, soup in the middle. Further back: northerner, dragonkin (orange, black, blue)."
+ },
+ {
+  "id": "ep-kind-merc-3",
+  "concept": "As Far as the Bridge: A new merc was nervous before her first quest, so kind {A} walked with her as far as the bridge. He has done that for newcomers for twenty years. She came home safe, and ran to tell Lucky first.",
+  "artConcept": "Edmund, the merc, 51, a kind hand on her shoulder: westerner man, beefy; the new merc, 28, with her travel pack, taking heart: catfolk woman, athletic (black panther, wavy black hair). an old stone bridge over a river; sunrise, river mist; encouraging; medium, from along the bridge."
+ },
+ {
+  "id": "ep-kind-thrall-4",
+  "concept": "A Wave from the Window: Our thrall {A} thinks that the guard on the wall must be lonely, so she waves to him every night. She is so kind that she has done it for twenty years. He always waves back to Lucky.",
+  "artConcept": "Senna, the thrall, 48, iron collar, plain worn clothes, waving from the window: wolfkin woman, curvy (husky, grey and white hair); the guard, looks about 30, waving back from the wall with his lantern: elf man, slender. an open upstairs window, the fort wall close by across a narrow yard; clear night, moonlight; sweet, quiet; close beside her, her face in profile, the guard large and clear on the near wall."
+ },
+ {
+  "id": "ep-cruel-thrall-4",
+  "concept": "It Had to Sting: A merc came home with a deep scratch, and our thrall {A} washed it with strong vinegar. She has enjoyed hearing men howl for twenty years, and he howled loudly. The scratch healed well, and he named her Lucky.",
+  "artConcept": "Agnes, the thrall, 50, iron collar, plain worn clothes, a wicked smile, pressing a wet cloth to his arm: westerner woman, lean; the merc, 37, howling, gripping the bench: orc man, muscular. a bare stone sickroom; afternoon, rainy light; wicked fun; close, cloth covering the scratch, no readable letters anywhere, only small marks."
+ },
+ {
+  "id": "ep-fickle-merc-3",
+  "concept": "The One Thing He Kept: {A} has changed his beard, his horse and his plans more often than anyone can count. A merc told him that in twenty years he never once changed his company. She named him Lucky, and he hugged her.",
+  "artConcept": "Torvald, a merc of 44 with a freshly trimmed beard, shirt open: northerner man, burly; a merc of 32 in a sleeveless riding top: catfolk woman, athletic (white tiger, short white hair). the open front of the fort's stable, his newest horse beside them; late morning, bright sun; heart-warming; waist up, from the side."
+ },
+ {
+  "id": "ep-fickle-thrall-4",
+  "concept": "What She Likes Best: A merc asks our thrall {A} every day what she likes best, and in twenty years he has rarely heard the same answer twice. Today it was honey cake. He brought Lucky a big piece, and she was delighted.",
+  "artConcept": "Marisol, a delighted thrall of 45 in a plain worn dress and an iron collar, reaching for the cake: southerner woman, plump; a merc of 38 in a simple linen shirt, holding out a big piece of honey cake on a plate: orc man, beefy. a warm fort kitchen with a long worn table; mid-afternoon, sun through a small window; delighted; close, across the table. Further back: westerner, orc."
+ },
+ {
+  "id": "ep-zealous-merc-4",
+  "concept": "A Prayer over Every Door: In her twenty years here, devout {A} has carved a prayer over every door in the fort but one. Today a merc held the ladder for the last. He carved Lucky underneath it, and she was very proud.",
+  "artConcept": "Seraphine, a devout merc of 46 with a chisel, high on the ladder: dragonkin woman, muscular (braided white hair, gold dragon horns and a thick gold dragon tail covered in smooth scales); a merc who looks about 30, at the foot of the ladder: elf man, lean. a tall oak door in a plain stone passage of the fort, a ladder against the wall beside it, a freshly carved band of leaves and a rising sun over the door; early morning, slanting light; proud; from the side, slightly low, her face in profile beside the carving, no readable letters anywhere, only small marks."
+ },
+ {
+  "id": "ep-zealous-thrall-3",
+  "concept": "A Prayer She Had Forgotten: A merc remembered half of a prayer that her grandmother used to say. Our thrall {A}, who has lived for the gods all his twenty years here, knew the rest. Lucky said it with her, and she was very happy.",
+  "artConcept": "Ilarion, a thrall who looks about 30, in a plain worn tunic and an iron collar: elf man, slender; a merc of 36 in a wool cloak: northerner woman, curvy. a tiny stone shrine room with many candles; late evening, candlelight; tender, happy; close on the two faces."
+ },
+ {
+  "id": "ep-cynical-merc-3",
+  "concept": "The First Hug: {A} tells everyone who rides out that they will never come back. Yet for twenty years he has waited at the gate each time. Today a merc rode in and hugged Lucky first, and he was glad to see her.",
+  "artConcept": "Garrick, a weathered merc of 52 in a good leather coat, his face to us: wolfkin man, muscular (grey wolf); a merc of 34 in dusty travelling gear: orc woman, muscular. the open main gate of the fort, a saddled horse just behind; golden sunset, dust in the air; moved, glad; over her shoulder, on his face. Further back: easterner, catfolk (white tiger, lion, puma)."
+ },
+ {
+  "id": "ep-cynical-thrall-4",
+  "concept": "The Promised Dance: A merc promised our thrall {A} a dance at the feast. She has laughed at promises for twenty years, and did not believe him. But last night he bowed to Lucky, and they danced every dance.",
+  "artConcept": "Ysolde, a thrall who looks about 30, in a plain worn dress and an iron collar: elf woman, lean; a merc of 39 in a fine feast tunic: catfolk man, hunk (lion). the fort's great hall cleared for dancing; night, torches and hearth fire; joyful surprise; full length, mid-turn. Further back: southerner, wolfkin (brown wolf, German shepherd, white wolf), dragonkin (green, white, red)."
+ },
+ {
+  "id": "ep-chaste-thrall-4",
+  "concept": "A Proper Walk: A merc was courting a miller's daughter, and her father wanted somebody decent to walk with them. He agreed to our thrall {A}, known for twenty years as the most chaste woman here. Now Lucky is invited to the wedding.",
+  "artConcept": "Agnes, a dignified thrall of 50 in a neat plain worn dress and an iron collar, walking in the middle: westerner woman, thick; a merc of 30 with a bunch of wildflowers: easterner man, athletic; the miller's daughter, 27: catfolk woman, curvy (cat, wavy brown hair). a footpath along a mill stream, the watermill further back; mild afternoon, light clouds; gentle, sweet; from the front, walking towards us."
+ },
+ {
+  "id": "ep-lustful-merc-3",
+  "concept": "She Sang Back: For twenty years {A} has sung under the window of every beauty in the village. Last night a weaver opened hers and sang back to him. The whole street came out to listen, and clapped for her and Lucky.",
+  "artConcept": "Rajan, a handsome merc of 43 with a lute, shirt wide open, his face lifted in profile: catfolk man, hunk (orange tiger); the weaver, 35, leaning out of her window in a low-cut nightdress: dragonkin woman, voluptuous (long black hair, ivory dragon horns and a thick purple dragon tail covered in scales, with a low crest along the top). a narrow village street under an open upstairs window; clear night, moon and lanterns; romantic, merry; from the side, street to window. Further back: northerner, orc, wolfkin (golden wolf, Saint Bernard, black wolf)."
+ },
+ {
+  "id": "ep-lustful-thrall-3",
+  "concept": "Covered in Mud: The women came home from a quest covered in mud. Our thrall {A}, who has been smitten with all of them for twenty years, gazed at them as if they were queens. They walked in proudly, and named him Lucky.",
+  "artConcept": "Grom, a thrall of 48 in a plain worn shirt and an iron collar, holding the door open: orc man, chubby; a merc of 35 in muddy armour: northerner woman, muscular; a merc of 31 in muddy leathers: catfolk woman, athletic (lion, long golden hair). the wide entrance steps of the fort's main house; grey afternoon just after rain; adoring, proud; low, from beside the steps. Further back: elf, southerner, dragonkin (orange, teal, grey)."
+ },
+ {
+  "id": "ep-honest-merc-4",
+  "concept": "Straight Through the Gate: The town guard was searching every cart, and the line was long. He only asked {A} if we had anything to hide. She said no, and after twenty years of her honesty, he waved Lucky straight through.",
+  "artConcept": "Maud, a calm merc of 47 on the driver's bench of a loaded cart: westerner woman, thick; the town guard, 40, in a town tabard, waving her on: dragonkin man, burly (black dragon, tail with a blade tip). a busy town gate with a long line of carts; hazy morning; easy trust; wide, from the roadside. Further back: easterner, westerner, catfolk (golden tiger, house cat, leopard)."
+ },
+ {
+  "id": "ep-honest-thrall-4",
+  "concept": "Both of Them Won: The race round the fort was so close that both men claimed it. They asked our thrall {A}, whose word nobody has doubted in twenty years. She called it a tie, and they carried Lucky round the yard together.",
+  "artConcept": "Inara, a laughing thrall of 42 in a plain worn dress and an iron collar, sitting high on the two men's shoulders: southerner woman, slender; a merc and runner of 33, under her on the left: wolfkin man, athletic (husky); a merc and runner who looks about 28, under her on the right: elf man, muscular. the fort yard, along the inner wall; noon, blue sky; celebratory; full length, from the front. Further back: orc, dragonkin (gold, blue, brown)."
+ },
+ {
+  "id": "ep-deceitful-merc-3",
+  "concept": "Her Husband for an Evening: A stranger at the tavern kept bothering one of our women. {A}, who has lied smoothly for twenty years, said he was her husband and described their wedding. The stranger left, and she named him Lucky.",
+  "artConcept": "Renard, a charming merc of 41 in a half-open silk shirt, an arm around her: wolfkin man, lean (red fox); a merc who looks about 29, in a low-cut bodice: elf woman, voluptuous; the stranger, 45, turning away to leave: westerner man, beefy. a corner table of a crooked old tavern; evening, rain on the windows; sly, amused; close, across the table. Further back: southerner, catfolk (black tiger, lynx, white tiger)."
+ },
+ {
+  "id": "ep-deceitful-thrall-3",
+  "concept": "She Lost Her Boots: Nobody beats our thrall {A} at the dice game where you must lie about your throw. He has had twenty years of practice. Last night our best merc tried, lost her boots, and named him Lucky.",
+  "artConcept": "Jinpa, a smooth-faced thrall of 46 in a plain worn jacket and an iron collar, a dice cup in his hand and a pair of fine boots beside him: easterner man, slender; the company's best merc, 33, barefoot: wolfkin woman, athletic (fox, long red hair). a cramped barracks room, a barrel for a dice table; deep night, one oil lamp; playful, triumphant; low, at barrel height. Further back: northerner, dragonkin (white, green, black)."
+ },
+ {
+  "id": "ep-temperate-merc-4",
+  "concept": "Awake on Feast Night: Raiders came on the night of the feast, when every man was drunk. {A}, who has touched nothing but water for twenty years, was wide awake and barred the gate. The captain himself thanked Lucky.",
+  "artConcept": "Sigrun, a wide-awake merc of 49 in mail, one hand on the bar: northerner woman, muscular; the captain, 50, in rumpled feast clothes, clasping her hand: orc man, burly. inside the fort's gate, the heavy bar down across it; first grey light of dawn, torches burning low; grateful, proud; from the side, gate towering behind. Further back: elf, wolfkin (brown wolf, Samoyed, grey wolf)."
+ },
+ {
+  "id": "ep-temperate-thrall-4",
+  "concept": "The Night Before the Wedding: The night before his wedding, a merc asked our thrall {A} to keep him sober. She has refused second cups for twenty years, and now she refused his. He woke up fresh, and thanked Lucky.",
+  "artConcept": "Veshka, a firm, kindly thrall of 44 in a plain worn dress and an iron collar, her hand over his cup: dragonkin woman, plump (short auburn hair, dark dragon horns and a thick green dragon tail covered in scales, with bony plates along the top); the bridegroom, a merc of 31: catfolk man, athletic (snow leopard). a bench beside the wine barrels in a vaulted cellar room; late night, lantern light; fond, steady; close on hands and faces. Further back: elf, easterner, orc."
+ },
+ {
+  "id": "ep-greedy-merc-3",
+  "concept": "A Little More: A rich lady offered us a fair price for a quest. {A}, greedy for all his twenty years here, kept asking for a little more. She doubled it in the end, and we drank to Lucky.",
+  "artConcept": "Azhren, a confident merc of 45 in an open brocade vest, one finger raised for a little more: dragonkin man, hunk (blue dragon, smooth tail); the rich lady, 40, in a daring silk gown and jewels: southerner woman, voluptuous. a rich lady's parlour with a small table of coin stacks; warm late afternoon, balcony doors open; teasing, clever; from the side, coins between them."
+ },
+ {
+  "id": "ep-greedy-thrall-3",
+  "concept": "Buttons for the Bride: A bride of ours was short of buttons for her dress. Our thrall {A} has greedily kept every button he found for twenty years. She chose the prettiest, and Lucky got the biggest slice of cake.",
+  "artConcept": "Osric, a proud thrall of 53 in a plain worn vest and an iron collar, holding out an open box full of buttons: northerner man, chubby; the bride, 30, in a simple robe: easterner woman, slender. a small sewing room with a dress on its stand; fresh morning, soft window light; warm, generous; from above, on the button box."
+ },
+ {
+  "id": "ep-diligent-merc-4",
+  "concept": "On Every Page: The captain looked through twenty years of work lists. Hard-working {A} was on every page, always with more done than he had asked for. He wrote Lucky at the top of the new list, and everybody clapped.",
+  "artConcept": "Catalina, a merc of 43 with rolled-up sleeves, a hand on her heart: southerner woman, athletic; the captain, 51, with a quill over a fresh sheet: easterner man, lean. the fort's meeting room, a table heaped with old lists; midday, cloudy light; honoured, glad; across the table, both faces, no readable letters anywhere, only small marks. Further back: northerner, westerner, catfolk (jaguar, orange tiger, blue-grey tiger)."
+ },
+ {
+  "id": "ep-diligent-thrall-4",
+  "concept": "The Straight Woodpile: The captain stopped at our woodpile and stared. {A}, our diligent thrall, has stacked it for twenty years, and every single log lies straight. He called the mercs over to admire Lucky's work, and she stood there glowing.",
+  "artConcept": "Tamsa, a glowing thrall of 47 in a plain worn dress and an iron collar, one hand on the logs: catfolk woman, muscular (leopard, black hair in a thick braid); the captain, 48, in a long coat, pointing at the logs: wolfkin man, beefy (black wolf). a long, high woodpile against the fort's outer wall; crisp clear morning; glowing pride; wide, along the straight rows. Further back: westerner, dragonkin (purple, red, gold)."
+ },
+ {
+  "id": "ep-southerner-merc-3",
+  "concept": "Her First Waves: {A} comes from the southern isles, and has talked about the sea for twenty years. Today he and a merc who had never seen it reached the coast. Lucky ran into the waves with her, and she laughed for joy.",
+  "artConcept": "Joaquim, a bare-chested merc of 42, pulling her along by the hand: southerner man, muscular; a merc of 30 in a short, wet shift: wolfkin woman, curvy (husky, silver hair in a ponytail). a wide sandy beach with rolling surf; bright noon, sea wind; wild joy; from the water, facing them."
+ },
+ {
+  "id": "ep-southerner-thrall-3",
+  "concept": "Homesick for the Sea: A merc who grew up by the sea was homesick. {A}, our thrall for twenty years, comes from the southern isles, and he told her about the boats and harbours there. Lucky soon had her laughing and telling stories too.",
+  "artConcept": "Nuno, a thrall of 50 in a plain worn shirt and an iron collar, shaping a sail with his hands: southerner man, burly; a merc of 32 with a shell necklace: dragonkin woman, lean (wavy dark blue hair, pearl dragon horns and a thick teal dragon tail covered in scales, with small fins). a stone window seat high in the fort; blue dusk, gentle rain outside; laughing, comforted; waist up, window behind them."
+ },
+ {
+  "id": "ep-easterner-merc-4",
+  "concept": "The Quiet Garden: Behind the wall, {A} keeps a small garden of stones and moss, like those in her eastern empire. She has cared for it for twenty years. Last night a merc proposed to his sweetheart there, and they told Lucky first.",
+  "artConcept": "Hanae, a merc of 45 in a simple eastern robe, a rake in her hand: easterner woman, slender; the merc who proposed, 34: southerner man, athletic; his sweetheart, 29, showing her ring: westerner woman, plump. a small walled garden of raked gravel, stones and moss; moonlit night, one stone lantern; quiet happiness; wide, over the raked gravel."
+ },
+ {
+  "id": "ep-easterner-thrall-4",
+  "concept": "The Tallest Tower: The guards held a contest in stacking pebbles. {A}, our thrall for twenty years, has a steady hand from the brush writing of her eastern empire. Her tower stood taller than the captain's, and he led the cheers for Lucky.",
+  "artConcept": "Meilin, a focused thrall of 41 in a plain worn robe and an iron collar, laying the top pebble: easterner woman, athletic; the captain, 46, arms thrown up, his own low tower beside hers: westerner man, muscular. a flat stone ledge on top of the gatehouse; calm afternoon, high thin clouds; breathless cheer; very close, past the pebble tower. Further back: southerner, orc, catfolk (cheetah, black panther, golden tiger)."
+ },
+ {
+  "id": "ep-westerner-merc-3",
+  "concept": "The Cook's Ribbon: Western knights wear a lady's ribbon when they fight, so {A} asked our old cook for hers. He wore it and won the tournament. She has fed him for twenty years, and proudly cheered Lucky.",
+  "artConcept": "Roland, a merc of 44 in dented plate, no helmet, a ribbon tied on his arm: westerner man, hunk; the cook, 58, sturdy, in her apron, leaning over the rail: northerner woman, plump. the rail of a tournament field with bright pennants; sunny afternoon, breezy; triumphant; from the field, slightly low. Further back: elf, dragonkin (teal, orange, black), wolfkin (Doberman, red wolf, white wolf)."
+ },
+ {
+  "id": "ep-westerner-thrall-3",
+  "concept": "Her Mother's Ring: A merc left her mother's ring with our thrall {A}, a westerner who never breaks his word. She came home today, and it shone. After twenty years, the mercs trust nobody more than Lucky.",
+  "artConcept": "Edmund, an upright thrall of 49 in a plain worn tunic and an iron collar, the ring on his open palm: westerner man, lean; a merc of 35 in a travel cloak: easterner woman, muscular. a quiet stone hallway with a travel pack on the floor; overcast evening, a wall torch; deep trust; close, the shining ring in front."
+ },
+ {
+  "id": "ep-orc-thrall-4",
+  "concept": "Paint for Courage: Orcs wear war paint for courage. Our thrall {A} has painted our mercs before battle for twenty years, and today she painted a nervous recruit. He looked in the mirror, grinned and thanked Lucky.",
+  "artConcept": "Urzha, a motherly thrall of 51 in a plain worn dress and an iron collar, paint on her fingers: orc woman, thick; the recruit, 25, half in armour, fresh war paint on his face, a hand mirror held up: northerner man, athletic. the fort's armoury, racks of shields along the wall; red sunrise through the door; new courage; close on the painted face. Further back: elf, catfolk (white tiger, snow leopard, lion)."
+ },
+ {
+  "id": "ep-elf-thrall-4",
+  "concept": "She Saw Them First: The guard saw only dust on the road. Our thrall {A} has the sharp eyes of an elf, and told him all our mercs were coming home. After twenty years, he never doubts Lucky.",
+  "artConcept": "Liriel, a keen-eyed thrall who looks about 30, in a plain worn dress and an iron collar, pointing far out: elf woman, athletic; the guard on the wall, 42, a spear in his hand: dragonkin man, muscular (crocodile, dark olive scales, a pale yellow belly, a heavy ridged tail). the top of the fort's wall above a long road, a cloud of dust with tiny riders in it far away; windy late afternoon, long shadows; glad anticipation; wide, side on, road beyond."
+ },
+ {
+  "id": "ep-dragonkin-thrall-3",
+  "concept": "She Painted Him First: A painter visited, and she had never seen anybody stand as proudly as our thrall {A}, a dragonkin. She painted him first. After twenty years here, Lucky has his picture in our hall.",
+  "artConcept": "Vharos, a majestic thrall of 50 in plain worn clothes and an iron collar, chin high: dragonkin man, beefy (red dragon, tail with spikes along the top); the visiting painter, who looks about 30, in a paint-stained smock: elf woman, slender. the fort's hall, a large canvas on an easel by the tall window; late morning, clear side light; stately, admiring; canvas and model side by side."
+ },
+ {
+  "id": "ep-catfolk-thrall-3",
+  "concept": "The Flag on the Tower: Our flag caught on the very top of the tower. Our thrall {A}, a catfolk who has climbed everything here in twenty years, ran up and freed it. The sergeant had her men salute Lucky.",
+  "artConcept": "Kesh, a nimble thrall of 43 in plain worn clothes and an iron collar, up on the roof's peak with the flag streaming from his hand: catfolk man, lean (black panther); the sergeant, 40, on the platform just below, saluting: westerner woman, athletic. the tip of the fort's highest tower; blustery midday, racing clouds; daring, proud; level with him, looking slightly down. Further back: easterner, northerner, wolfkin (German shepherd, grey wolf, red fox)."
+ },
+ {
+  "id": "ep-wolfkin-merc-4",
+  "concept": "She Sat Between Them: Two men had quarrelled and would not speak. {A}, a wolfkin who cannot bear a split pack, sat between them until they shook hands. After twenty years of such evenings, both men call her Lucky.",
+  "artConcept": "Runa, a satisfied merc of 48, sitting in the middle: wolfkin woman, voluptuous (wolf, long brown hair); a merc of 37 on her left, shaking hands across her: orc man, athletic; a merc of 40 on her right, shaking hands across her: northerner man, beefy. a bench before the hearth in the common room; late evening, firelight; warm relief; straight on, from the hearth."
+ },
+ {
+  "id": "ep-wolfkin-thrall-4",
+  "concept": "Is Everybody In?: A wolfkin always knows who is missing from the pack, and our thrall {A} has not been wrong in twenty years. Now the gatekeeper never locks up for the night until he has asked Lucky.",
+  "artConcept": "Brenna, a sure, smiling thrall of 46 in a plain worn dress and an iron collar, nose lifted: wolfkin woman, lean (wolf, short grey hair); the gatekeeper, 54, with a big ring of keys and a lantern: easterner man, chubby. the fort's gate, one wing still open; nightfall, light mist, first stars; homely, safe; from just outside, looking in."
  }
 ]

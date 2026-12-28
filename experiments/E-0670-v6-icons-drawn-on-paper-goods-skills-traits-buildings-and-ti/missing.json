@@ -721,24 +721,24 @@
   "concept": "Hunk (Body types)"
  },
  {
-  "id": "body-muscular",
+  "id": "body-muscular-man",
   "group": "Body types",
-  "name": "Muscular",
+  "name": "Muscular man",
   "artConcept": "the whole figure of a grown man, head to feet, enormously muscular, a thick neck and huge arms, both arms raised and flexed, bare-chested in blue trousers",
-  "concept": "Muscular (Body types)"
+  "concept": "Muscular man (Body types)"
  },
  {
   "id": "body-beefy",
   "group": "Body types",
   "name": "Beefy",
-  "artConcept": "the whole figure of a grown man, head to feet, thick muscled arms and a big round belly, bare-chested in red trousers with a broad belt, a barrel on one shoulder",
+  "artConcept": "the whole figure of a grown man, head to feet, bald and clean-shaven, bare-chested, one huge muscled arm flexed, the other hand on his big round belly, in red trousers",
   "concept": "Beefy (Body types)"
  },
  {
   "id": "body-burly",
   "group": "Body types",
   "name": "Burly",
-  "artConcept": "the whole figure of a grown man, head to feet, wide and heavy as a bear, a full brown beard, arms crossed, in a green vest open over a hairy chest",
+  "artConcept": "the whole figure of a grown man, head to feet, as wide as a door, long shaggy brown hair and a huge bushy beard down to his chest, arms hanging heavy at his sides, in a brown fur coat and green trousers",
   "concept": "Burly (Body types)"
  },
  {
@@ -756,11 +756,11 @@
   "concept": "Lean (Body types)"
  },
  {
-  "id": "body-mature",
+  "id": "body-mature-man",
   "group": "Body types",
-  "name": "Mature",
+  "name": "Mature man",
   "artConcept": "the whole figure of a grown man, head to feet, about fifty, grey at the temples with a neat grey beard, upright in a long dark red coat",
-  "concept": "Mature (Body types)"
+  "concept": "Mature man (Body types)"
  },
  {
   "id": "body-slender-man",
@@ -777,6 +777,13 @@
   "concept": "Slender woman (Body types)"
  },
  {
+  "id": "body-mature-woman",
+  "group": "Body types",
+  "name": "Mature woman",
+  "artConcept": "the whole figure of a grown woman, head to feet, about fifty, dark hair with broad silver streaks pinned up, upright in a long dark red coat buttoned to the neck, one hand on her hip",
+  "concept": "Mature woman (Body types)"
+ },
+ {
   "id": "body-curvy",
   "group": "Body types",
   "name": "Curvy",
@@ -787,15 +794,22 @@
   "id": "body-voluptuous",
   "group": "Body types",
   "name": "Voluptuous",
-  "artConcept": "the whole figure of a grown woman, head to feet, a very full figure, a full bust, wide hips and thick thighs, one hand in her long hair, in a high-necked white blouse and a full violet skirt",
+  "artConcept": "the whole figure of a grown woman, head to feet, a strong hourglass figure: a full bust, a small narrow waist and wide round hips, slim arms, long wavy black hair, both hands on her waist, in a white blouse, a tight violet bodice and a long violet skirt",
   "concept": "Voluptuous (Body types)"
  },
  {
-  "id": "body-athletic",
+  "id": "body-toned",
   "group": "Body types",
-  "name": "Athletic",
-  "artConcept": "the whole figure of a grown woman, head to feet, toned and sporty, firm shoulders and strong legs, arms folded, in a blue sleeveless top and short trousers",
-  "concept": "Athletic (Body types)"
+  "name": "Toned",
+  "artConcept": "the whole figure of a grown woman, head to feet, slim and fit with light firm muscle, a flat firm waist and shapely legs, short red hair, one hand on her hip, in a short green top and long brown trousers",
+  "concept": "Toned (Body types)"
+ },
+ {
+  "id": "body-muscular-woman",
+  "group": "Body types",
+  "name": "Muscular woman",
+  "artConcept": "the whole figure of a grown woman, head to feet, strong and very muscular, broad shoulders, thick muscled arms, hard carved stomach muscles and powerful thighs, short black hair, both arms raised and flexed, in a blue sleeveless short top and long dark trousers",
+  "concept": "Muscular woman (Body types)"
  },
  {
   "id": "body-thick",
