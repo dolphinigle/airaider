@@ -15328,7 +15328,7 @@
 "bulge": "none",
 "clothingFamily": "revealing",
 "clothingSubtype": "open chest, off-the-shoulder court gown-coat",
-"clothes": "a torn sapphire satin court gown-coat slipped off both shoulders and open to the waist over his bare chest, its long skirts ripped at the hem and edged with tarnished silver braid, over close-fitting snagged white hose and scuffed white court shoes",
+"clothes": "a torn sapphire satin court gown-coat buttoned at the waist over a loose, ruffled white shirt, its long skirts ripped at the hem and edged with tarnished silver braid, over close-fitting snagged white hose and scuffed white court shoes",
 "palette": [
 [
 "torn sapphire",
@@ -15351,7 +15351,7 @@
 "clothesKind": "worn-out",
 "ragsCut": "",
 "restraintWeight": "middle",
-"restraint": "A slim dark iron collar sits round his neck with a short chain hanging from its front over his bare chest, and a rough iron cuff is locked round each wrist.",
+"restraint": "A slim dark iron collar sits round his neck with a short chain hanging from its front, and a rough iron cuff is locked round each wrist.",
 "jobPiece": "a folding fan of pale silk",
 "keepsake": "a small enamel rose brooch pinned to his coat"
 },
@@ -15364,8 +15364,8 @@
 "eyes": "viewer",
 "pose": "He sits upright on an overturned scrub bucket as if enthroned, spreading his silk fan, chin high, his cool half-smile and eyes on the viewer.",
 "place": "In the early morning, on the half-scrubbed marble floor of a grand candlelit salon.",
-"out": "a faded, torn sapphire satin court coat slipped off both shoulders, open over the bare chest, long ripped skirts with tarnished silver braid, an enamel rose brooch, snagged white hose, scuffed white shoes",
-"res": "a slim iron collar with a short chain hanging over his chest, and a rough iron cuff on each wrist",
+"out": "a faded, torn sapphire satin court coat buttoned at the waist over a loose, ruffled white shirt, long ripped skirts with tarnished silver braid, an enamel rose brooch, snagged white hose, scuffed white shoes",
+"res": "a slim iron collar with a short chain, and a rough iron cuff on each wrist",
 "kit": "a pale silk folding fan with tarnished silver ribs",
 "look": "porcelain-fair skin, glossy deep plum hair falling loose to his knees, long-lashed grey eyes, full lips",
 "ears": "pointed ear tips peeking out of the hair, silver-studded",
@@ -15377,7 +15377,7 @@
 ]
 },
 "sprites": {
-"who": "Elf man, tall and exquisitely slim, porcelain-fair, with glossy plum hair loose to his knees, a slipped-off sapphire court coat and a pale silk fan.",
+"who": "Elf man, tall and exquisitely slim, porcelain-fair, with glossy plum hair loose to his knees, a torn sapphire court coat over a ruffled white shirt and a pale silk fan.",
 "idle": "He loops his neck chain over one finger like fine jewellery, fan half open, smugly serene.",
 "sad": "He hides behind his open silk fan, only his puffy, tearful eyes peeking over it.",
 "leisure": "He drapes his long hair over one arm and combs it slowly, utterly pleased with himself.",
@@ -15396,9 +15396,14 @@
 },
 "changed": {
 "row": [
-"bodyText"
+"bodyText",
+"clothes",
+"restraint"
 ],
-"splash": [],
+"splash": [
+"out",
+"res"
+],
 "sprites": [
 "who"
 ]

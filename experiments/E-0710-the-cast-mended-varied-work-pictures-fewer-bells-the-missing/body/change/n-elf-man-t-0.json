@@ -16,11 +16,16 @@
 "elf-man/thrall-roguery-1": {
 "id": "elf-man/thrall-roguery-1",
 "row": {
-"bodyText": "tall and exquisitely slim, with smooth porcelain-fair skin, a long swan-like neck, fine collarbones above a smooth flat chest, a tiny waist, slender arms, delicate tapering fingers and endless legs"
+"bodyText": "tall and exquisitely slim, with smooth porcelain-fair skin, a long swan-like neck, fine collarbones above a smooth flat chest, a tiny waist, slender arms, delicate tapering fingers and endless legs",
+"clothes": "a torn sapphire satin court gown-coat buttoned at the waist over a loose, ruffled white shirt, its long skirts ripped at the hem and edged with tarnished silver braid, over close-fitting snagged white hose and scuffed white court shoes",
+"restraint": "A slim dark iron collar sits round his neck with a short chain hanging from its front, and a rough iron cuff is locked round each wrist."
 },
-"splash": {},
+"splash": {
+"out": "a faded, torn sapphire satin court coat buttoned at the waist over a loose, ruffled white shirt, long ripped skirts with tarnished silver braid, an enamel rose brooch, snagged white hose, scuffed white shoes",
+"res": "a slim iron collar with a short chain, and a rough iron cuff on each wrist"
+},
 "sprites": {
-"who": "Elf man, tall and exquisitely slim, porcelain-fair, with glossy plum hair loose to his knees, a slipped-off sapphire court coat and a pale silk fan."
+"who": "Elf man, tall and exquisitely slim, porcelain-fair, with glossy plum hair loose to his knees, a torn sapphire court coat over a ruffled white shirt and a pale silk fan."
 },
 "note": ""
 },
