@@ -6,7 +6,9 @@ os.chdir(os.path.dirname(os.path.abspath(__file__))); O = 'raw/page/'; os.makedi
 F = [('jarldom', 'Northern Jarldom'), ('kingdom', 'Western Kingdom'), ('empire', 'Eastern Empire'), ('isles', 'Southern Isles'), ('tribes', 'Wolfkin Tribes'), ('bazaar', 'Catfolk Bazaar'), ('woods', 'Elven Woods'), ('throne', 'Dragon Throne'), ('horde', 'Orc Horde')]
 def put(src, dst, q=90):
     if not os.path.exists(src): return None
-    i = Image.open(src); i.save(O + dst, 'WEBP', quality=q, method=4); return dst, i.size
+    i = Image.open(src); m = O + '.' + dst + '.from'; k = f'{src} {os.path.getmtime(src)} {q}'  # made again only when the picture changed
+    if not (os.path.exists(O + dst) and os.path.exists(m) and open(m).read() == k): i.save(O + dst, 'WEBP', quality=q, method=4); open(m, 'w').write(k)
+    return dst, i.size
 def fig(p, cap, cls=''): return f'<figure class="{cls}"><button><img src="{p[0]}" width="{p[1][0]}" height="{p[1][1]}" alt="{html.escape(cap)}"></button><figcaption>{html.escape(cap)}</figcaption></figure>' if p else ''
 # round 4: B chosen for both; the other seven homes and the envoys' personalities to read
 P = {  # the envoy's job, the personality the faction document gives (from its form and voice)
@@ -33,8 +35,8 @@ N = dict(F); e = html.escape
 sw = lambda k, i: f'<span class="sw" style="background:{C[k][0]}"></span><span class="sw" style="background:{C[k][1]}"></span> {C[k][2][0].upper() + C[k][2][1:]}: {C[k][i]}.'
 W = {  # where we stand in each picture
  'kingdom': 'from above its near roofs', 'woods': 'from the terrace over the lake', 'jarldom': 'from the water, looking up', 'empire': 'from the sky', 'isles': 'from a palace terrace, looking down',
- 'tribes': 'from a rock ledge over its valley', 'bazaar': 'from a high rooftop', 'throne': 'from the foot of the stairs, looking up', 'horde': 'from the watchtower at the gate'}
-O2 = ['kingdom', 'woods', 'jarldom', 'empire', 'isles', 'tribes', 'bazaar', 'throne', 'horde']; R = dict(kingdom=11, isles=19, empire=20, woods=19, jarldom=17, tribes=19, bazaar=19, horde=19, throne=19)  # the picture's round; 4 for the rest
+ 'tribes': 'from its market street', 'bazaar': 'from a high rooftop', 'throne': 'from the foot of the stairs, looking up', 'horde': 'from the watchtower at the gate'}
+O2 = ['kingdom', 'woods', 'jarldom', 'empire', 'isles', 'tribes', 'bazaar', 'throne', 'horde']; R = dict(kingdom=11, isles=19, empire=20, woods=19, jarldom=17, tribes=22, bazaar=21, horde=19, throne=23)  # the picture's round; 4 for the rest
 R = {k: next((m for m in range(n, 7, -1) if os.path.exists(f'raw/pics/home-{k}-{m}.png')), n) for k, n in R.items()}  # the newest drawn, while one is still being painted
 NEW = ['isles', 'woods', 'jarldom', 'tribes', 'bazaar', 'horde', 'empire', 'throne']
 def cut(p, n, x):  # flag x of the n in a row, alone, without the white
@@ -61,7 +63,7 @@ def uri(i):
 def tile(k, i, cap): u = uri(i); return f'<div><div class="tile" style="background:{CL[k]}">' + ''.join(f'<img src="data:image/webp;base64,{u}" alt="{e(cap)}" style="width:{z}px">' for z in (160, 48, 24)) + f'</div>{e(cap)}</div>'
 def cell(p, n): i = Image.open(p).convert('RGBA'); w, h = i.width // 2, i.height // 2; return i.crop((n % 2 * w, n // 2 * h, n % 2 * w + w, n // 2 * h + h))
 B0 = '<section><h2>The nine marks</h2><div class="pick">' + ''.join(tile(k, Image.open(f'raw/marks/{k}.png').convert('RGBA'), N[k]) for k in ('jarldom', 'kingdom', 'isles', 'bazaar', 'tribes', 'woods', 'horde', 'empire', 'throne')) + '</div></section>'
-B = B0 + '<section><h2>The nine homes</h2><div class="two">' + ''.join(fig(put(f'raw/pics/home-{k}-{R.get(k, 8)}.png', f'new-{k}-full.webp', 93), ('NEW: ' if k in NEW else '') + N[k] + ', ' + W[k]) for k in O2) + '</div></section>'
+B = B0 + '<section><h2>The nine homes</h2><div class="two">' + ''.join(fig(put(f'raw/pics/home-{k}-{R.get(k, 8)}.png', f'new-{k}-full.webp', 93), ('NEW: ' if k in NEW else '') + N[k] + ', ' + W[k]) for k in O2) + '</div></section>' + ''.join('<section><h2>' + t + '</h2><div class="two">' + ''.join(fig(put(f'raw/pics/{x}.png', f'{x}-full.webp', 93), c) for x, c in o if os.path.exists(f'raw/pics/{x}.png')) + '</div></section>' for t, o in (('Dragon Throne, all of them', (('home-throne-21', 'B: from scratch, the one you prefer'), ('home-throne-22', 'C: from scratch again'), ('home-throne-23', 'D: from scratch again'), ('fix-throne-1', 'A: the edited one'))), ('Wolfkin Tribes', (('home-tribes-22', 'NEW: from scratch, the men with furry arms'), ('home-tribes-21', 'The one before')))))
 B += '<section><h2>The envoys: one personality a faction</h2><p class="c">Four men and four women each, with different bodies, faces and hair, and all with this personality and their faction’s colours.</p><dl>' + ''.join(f'<dt>{n}</dt><dd><b>{e(P[k][0])}.</b> {e(P[k][1])}<br>{sw(k, 4)}</dd>' for k, n in F) + '</dl></section>'
 B += '<section><h2>The lady knight, from before</h2><div class="row">' + fig(put('raw/look/kingdom-woman.png', 'screen-kingdom-woman.webp', 88), 'On the faction screen') + fig(put('raw/pics/envoy-kingdom-woman.png', 'envoy-kingdom-woman.webp'), 'Cut out', 'cut small') + '</div></section>'
 open(O + 'index.html', 'w').write('''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Faction homes and envoys</title><meta name="claude:search" content="Concept art for the factions of a fantasy mercenary company game: each faction home as a painting, its envoys as cut-out figures, and both together on the game screen. Dark gallery page; pictures enlarge."><meta name="viewport" content="width=device-width,initial-scale=1"><style>

@@ -1,0 +1,20 @@
+"""The new icons cut out and laid side by side at play sizes, on paper and on dark: python3 missing-look.py OUTDIR a|z"""
+import json, sys, os; from PIL import Image, ImageDraw, ImageFont; import all as A
+S = json.load(open('missing-sheets.json')); R = {r['id']: r for r in json.load(open('missing.json'))}; out, t = sys.argv[1:3]; os.makedirs(out, exist_ok=True); at = {}
+for k, L in S.items():
+    if k[2] == t:
+        print(A.cut(k) or f'{k} ok')
+        for c, i in enumerate(L): at.setdefault(i, f'{k}-{c}')
+f = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 15); ids = [i for i in R if i in at]
+G = {}
+for i in ids: G.setdefault(i.rsplit('-', 1)[0] if R[i]['group'] == 'Items' else R[i]['group'], []).append(i)
+rows = [(g, L[j:j + 9]) for g, L in G.items() for j in range(0, len(L), 9)]; n = 0
+for p in range(0, len(rows), 3):
+    s = Image.new('RGB', (1500, 1020), (244, 234, 211)); d = ImageDraw.Draw(s)
+    for y, (g, L) in enumerate(rows[p:p + 3]):
+        Y = y * 340; d.rectangle((0, Y + 245, 1500, Y + 325), fill=(38, 30, 26))
+        for x, i in enumerate(L):
+            X = 8 + x * 165; d.text((X, Y + 4), R[i]['name'].replace('Raise a ', '').replace('★', '')[:19], font=f, fill=(60, 34, 20))
+            for z, dx, dy, rim in ((150, 0, 26, ''), (48, 0, 186, ''), (32, 60, 194, ''), (48, 0, 260, '-r'), (32, 60, 268, '-r')): q = Image.open(f'raw/cut/{at[i]}{rim}.webp').convert('RGBA').resize((z, z), Image.LANCZOS); s.paste(q, (X + dx, Y + dy), q)
+    s.save(f'{out}/{t}{n}.png'); n += 1
+json.dump(at, open(f'missing-at-{t}.json', 'w'), indent=1); print(n, 'pages', len(ids), 'icons')
