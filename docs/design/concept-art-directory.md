@@ -138,10 +138,10 @@
 | Needs none | Elements: six | Physical, fire, frost, lightning, dark, spirit | `quest/robbers-woods/robbers-woods-7-fight-magic-fireball.jpg`, `quest/crypt/crypt-6-fight-magic-frost.jpg`, `quest/snow-wastes/snow-wastes-8-fight-magic-lightning.jpg`, `quest/crypt/crypt-7-fight-spirit.jpg` | Missing: dark. Not named for the fights (pt 3308); presentation.md has the rules | stage/fx.ts |
 | Needs none | Statuses on a figure | Six kinds of lasting damage, weakened, stunned, marked, a ward | `quest/robbers-woods/robbers-woods-6-fight-magic-blink-two-statuses.jpg` | Two are drawn; a sheet of all ten is missing. Not named for the fights (pt 3308); presentation.md has the rules | stage/actor.ts:27, 321 |
 | Done | A hit: critical, weak, resisted | The number, its word, the blow and the foe thrown back | `fight-guide/04-crit.jpg`, `fight-guide/02-weak.jpg`, `fight-guide/06-crit-resist.jpg` | Accepted, live (pts 3352, 3398; E-0716) | stage/beat.ts:18 |
-| **To do** | The envoy at a faction quest's start | The faction's envoy gives the job on the stage and talks with the squad | `quest/snow-wastes/snow-wastes-1-faction-envoy.jpg` | Drawn, waiting for the designer (E-0716, pt 3367); the interface over it is missing |  |
-| **To do** | A quest under a condition | Blood Moon, Dread Fog, a region's danger or boon: what it does to the squad and the foes, shown as the quest starts |  | Drawn, waiting for the designer (E-0716, pt 3367) | events/read.ts:170 |
+| Done | The envoy at a faction quest's start | The faction's envoy gives the job on the stage and talks with the squad | `screens/midquest-13-envoy-speaks.jpg` | Accepted (pt 3403, E-0716) |  |
+| Done | A quest under a condition | Blood Moon, Dread Fog, a region's danger or boon: what it does to the squad and the foes, shown as the quest starts | `screens/midquest-14-blood-moon.jpg`, `screens/midquest-15-dread-fog.jpg` | Accepted (pt 3403, E-0716) | events/read.ts:170 |
 | Needs none | Elites and enraged bosses | The aura, the glowing weapon |  | Not named for the fights (pt 3308); presentation.md has the rules | stage/actor.ts:290 |
-| **To do** | Battle items at work | An item breaks an enemy's own mod; a potion heals, a bomb bursts, a ward holds |  | Drawn, waiting for the designer (E-0716, pt 3367): the mod breaking first | stage/fx.ts |
+| Done | Battle items at work | An item breaks an enemy's own mod; a potion heals, a bomb bursts, a ward holds | `screens/midquest-12-item-breaks-a-mod.jpg` | Accepted (pt 3403, E-0716) | stage/fx.ts |
 
 ## After a quest
 
@@ -258,7 +258,7 @@
 |---|---|---|---|---|---|
 | Done | The journal (Bestiary) | One book with a bookmark a collection: enemies, locations, curios, relics, events, goods, buildings, characters, traits, items; what is met and what is unknown | `screens/journal-1-portraits.jpg` and 13 more | Accepted (pt 3251, E-0708): Portraits painted as the sample, the mock is the UI guide for every other page. Kept from game to game; each option opened by a Prestige building (FT-149; pt 2996) |  |
 | Done | Opening story | Why the company wants a name | `screens/start-8-opening-story.jpg` | A popup with a picture and a few lines. Accepted (pt 2954, E-0694) |  |
-| **To do** | AI credit | How much is left, buying more, and using it |  | Drawn, waiting for the designer (E-0719, pt 3367); FT-064, to design first |  |
+| In other work | AI credit | How much is left, buying more, and using it |  | In another session (pt 3403); a first try in E-0719; FT-064, to design first |  |
 | Needs none | Loading | What stands on the screen while the game loads |  | Claude's. No more concept art needed (pt 3308) |  |
 | Later | The ending | The Prestige that ends the game |  | FT-039 |  |
 
