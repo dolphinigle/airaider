@@ -1129,7 +1129,7 @@ The designer (2026-12-26), verbatim: "envoy is basically just the envoy splash a
 
 ## FT-136 — v6: a grander picture for each building's "increase tier" step
 
-**Status:** all 53 buildings drawn at tiers 1 to 4; twelve accepted, 41 wait for the designer's look (https://claude.ai/artifact/GmhgqthHiK4eGreZAdWNzQ, [E-0709](../experiments/E-0709-the-increase-tier-pictures-every-building-as-a-small-island-/README.md)); then into the assets · **Reported:** 2026-12-26 (D-1103 point 2636)
+**Status:** all 53 buildings drawn at tiers 1 to 4; all accepted but three drawn again with restraints (Training Pit, Thrall Mess, Discipline Yard), which wait for the designer's look (https://claude.ai/artifact/GmhgqthHiK4eGreZAdWNzQ, [E-0709](../experiments/E-0709-the-increase-tier-pictures-every-building-as-a-small-island-/README.md)); then into the assets · **Reported:** 2026-12-26 (D-1103 point 2636)
 
 The upgrade menu's step to the next tier gets a grand picture, not an icon, for each building; only tiers 1 to 4 for now (53 buildings).
 
