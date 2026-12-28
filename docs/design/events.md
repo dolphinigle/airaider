@@ -312,7 +312,7 @@ What surely follows from what the player did or the week brought: a building sta
 
 ### A building's tier-up (points 3263, 3287, 3296)
 
-**A 1★ queued event, no longer small news:** it surely comes after the building reaches tier 2, 3 or 4, from the must-happen queue, one a week. Four stories a tier-up: 1 men only, 2 women only, 3 and 4 mixed. The first three fit any fort and give nothing; the fourth comes only in one land and brings a small gift where the story has one (a 1★'s worth). Every player sees these in every game, so they are varied. The rooms are the accepted ones (E-0691 `layouts.txt`). Made by `tiers4.py` in E-0553.
+**A 1★ queued event, no longer small news:** it surely comes after the building reaches tier 2, 3 or 4, from the must-happen queue, one a week. Four stories a tier-up: 1 men only, 2 women only, 3 and 4 mixed. The first three fit any fort and give nothing; the fourth can come only in one land, and there it shows half the time (50%, point 3305), otherwise one of the other three; it brings a small gift where the story has one (a 1★'s worth). Every player sees these in every game, so they are varied. The rooms are the accepted ones (E-0691 `layouts.txt`). Made by `tiers4.py` in E-0553.
 
 ### No events that teach the game (point 3186)
 
