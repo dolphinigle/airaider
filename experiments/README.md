@@ -599,4 +599,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0720](E-0720-the-teaching-screen-for-v6-lessons-at-the-training-hall-and-/) | The teaching screen for v6: lessons at the Training Hall and the Pit | lab | running |  | 2026-12-28 |
 | [E-0721](E-0721-teaching-and-lessons-for-v6-the-screen-as-concept-art/) | "Teaching and lessons for v6: the screen as concept art" | lab | done | "The Roster's UI with a lesson in place of the facts: every skill shows how far it could go, one press fills in the whole lesson, four places along the foot. Accepted (point 3424)." | 2026-12-28 |
 | [E-0722](E-0722-the-special-edition-for-v6-the-paper-of-the-year-s-first-wee/) | "The special edition for v6: the paper of the year's first week tells the year before (concept art)" | lab | running |  | 2026-12-28 |
+| [E-0723](E-0723-the-captive-list-for-v6-every-captive-on-one-screen-sold-tra/) | "The captive list for v6: every captive on one screen, sold, trained or kept, as concept art" | lab | running |  | 2026-12-28 |
 <!-- index:end -->

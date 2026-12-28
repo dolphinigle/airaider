@@ -554,6 +554,15 @@ All on Codex, free.
 - Spring (the finished picture), autumn C, D and winter A, B are good; which of the two letters goes on is still to be picked.
 - **Summer C = `wseason-summer10`, D = `summer7`**, attached: autumn C (`wseason-autumn5`), so the creeper stands in the same places and only turns red. "Dull, dark green with dry brown edges" gave almost no green (.1% of the picture); "every red leaf is a deep ivy green one, clearly green" gave 6.6%, beside autumn's 5.6% red. Ground bare and cracked in both. `summer9` is a spare, `summer8` had no green.
 
+### Round 65: the Wasteland's four seasons at full size, in the scene (point 3449)
+
+- **Paid: 12 pictures, $0.86,** none lost: `paid-w<season>-whole` (attached: summer `wseason-summer10`, autumn `wseason-autumn5`, winter `wseason-winter1b`), then `-front -close -mid` (attached: that season's full-size whole). About $17.65 of the $80 is left. Layers 0 to 3 px. Spring is `paid-waste-*`, already there.
+- **`seasonland.py` (new) saves money on every later season, free:** `far` = the finished back layer in the season's colours, with the season's own pixels where it is seen (no paid back layer); `earth` = the finished season's cut earth stone for stone, its brightness going over by 852 (so ONE deep picture, `DWS`, serves all four); `body` = every layer reaches as far as the finished one's and shows the whole's own pixels where it is seen.
+- **Fault found by `scenecheck.py`:** the painter had stopped the near ruins at 70% of the height, and `footcheck.py ... fix` filled the visible slope with mirrored stones (up to 82). With `body`: worst patch 14, 21, 14 (spring, made without it: 33). Do not run `footcheck fix` before `body`.
+- Layers `QS`, `QA`, `QW` (`FULL=1 FARLOW=.33 LOW=778 HIGH=.76 TRENCH=1`, winter `FROST=1`; `FLOOR=-99 detint.py`). 59 to 61 fps, looking down 31 in one run beside other work, not repeated; 0 missing.
+- **Winter without snow:** `dry: true` in `LANDS`: the plain fort, no Snow button, rain and storm clear up; `skies.winter`, a colder sky (Claude's choice). Left: a frosted fort.
+- `turn.mjs` takes `LAND=`. The page's other "with the fort" stills are 2,332 wide now, 21 MB less: about 243 of 256 MB.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

@@ -188,7 +188,7 @@
 | Done | A thrall's page |  | `merc/unit-page-3-thrall.jpg`, `merc/unit-page-4-thrall-with-everything.jpg` |  |  |
 | Done | A captive's page |  | `merc/unit-page-5-captive.jpg`, `merc/unit-page-6-captive-wolfkin.jpg` |  | Merc.tsx:455 |
 | Done | Roster | Everybody in one list, by any skill, attribute or workplace; mercs and thralls; the highlighted one large at the right | `roster-guide/01-painted.jpg` and 8 more | Accepted (pt 3314, E-0715); the painting for the look, the playable mock for the rest: https://claude.ai/artifact/6qdnmeSyxj86tiAszExeYQ | Roster.tsx:133 |
-| **To do** | Captive list | Every captive in one list, on a screen of their own beside the Roster |  | Asked for (pt 3437); the Roster is for mercs and thralls only (pt 3294) | Roster.tsx:24, Pens.tsx |
+| **To do** | Captive list | Every captive in one list, on a screen of their own beside the Roster |  | First design waits for the designer (pts 3437, 3448, E-0723); the Roster is for mercs and thralls only (pt 3294) | Roster.tsx:24, Pens.tsx |
 | Later | Relations | Family, friends, rivals, lovers, what they think of each other |  | Left out of the unit page for now. Later, together as one company history (pt 2879) | Relations.tsx:41 |
 | Later | Memories | One unit's own story, entry by entry |  | Later, together as one company history (pt 2879) | Chronicle.tsx:27 |
 | Later | Talk | The AI conversation: the face changes, bubbles, Say or Do; the AI off |  | After v6 is released (pt 3050, FT-154) | chat.tsx:43 |

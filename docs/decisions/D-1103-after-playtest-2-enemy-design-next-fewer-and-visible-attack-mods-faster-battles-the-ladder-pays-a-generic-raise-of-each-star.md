@@ -6826,23 +6826,27 @@ Next: the remaining concept art (concept-art.md section 7).
 
 3435. **A queued event's effect waits for its event; outdated queued events are out of scope** (2026-12-28, the designer). Verbatim: "yes for queued events, the effect waits. outdated events is out of scope just do wahtever, thats a rare thing." In events.md "When an event comes".
 
+3436. **The first injury has its minor event, with the other four memories of point 3432** (2026-12-28, the designer; E-0553). Verbatim: "add first injury too", in answer to "should I write the other four memory events ...?" *Claude's reading:* yes to the four, and the first injury besides: once a game, for the first merc who is hurt, in place of that week's "Somebody comes home hurt" line. 18 events, four variants each (`memories.py`).
+
 3437. **On the concept art list: the captive list** (2026-12-28, the designer). Verbatim: "add concept art todo: captive list". It is the screen of their own that point 3294 gave the captives, beside the Roster: every captive in one list.
 
 3438. **Lessons in the week's report: a row of their own, each marked finished or still going** (2026-12-28, the designer; E-0721). On the first picture, two finished lessons under the captives: "also indicate if their training still continue or if they finished"; "but yes looks fine". So the row shows every lesson, not only those that ended. *Claude's:* finished is a green tick and "6 > 11"; still going is an hourglass with the weeks left and a bar "9/11"; a captive in training stands here too, no longer beside the captives for sale. The new picture waits for the designer.
 
-3436. **The first injury has its minor event, with the other four memories of point 3432** (2026-12-28, the designer; E-0553). Verbatim: "add first injury too", in answer to "should I write the other four memory events ...?" *Claude's reading:* yes to the four, and the first injury besides: once a game, for the first merc who is hurt, in place of that week's "Somebody comes home hurt" line. 18 events, four variants each (`memories.py`).
-
 3439. **A minor event's title begins with what happened** (2026-12-28, the designer; E-0553). Verbatim: "btw minor events title should be prefaced clearly with what it is, e.g., Cozy Common Room Built: A friend's mistake". Every minor row of the final list has its fixed words in the field `head` (`heads.py`; the words are *Claude's*), shown before the story's title. In events.md "The small news".
-
-3442. **The new poses of the shooters and mages are accepted; the whole sprite run goes** (2026-12-28, the designer; E-0710). Verbatim: "yes they look fine now". Nobody is held back any more: mercs, the combat thralls' splashes and sheets, the work thralls; it pauses at 10% left of the Codex week.
-
-3443. **Lessons in the week's report are accepted** (2026-12-28, the designer; E-0721). Verbatim: "yes its good. save and record". Saved over `screens/week-2-thrall-company.jpg`; the rule is point 3438's; notes in concept-art.md "The end-of-week screen (2)". With it teaching for v6 is done.
 
 3440. **The special edition's front page is accepted; the year's page gives small news by title only, and a line on each week's quests with what they paid** (2026-12-28, the designer; E-0722). Verbatim: "the special edition: front page is good. the details: for the minor events, titles are enough (the titles are being fixed so they explain what they are, such as Smithy Built!). it should also give a line about quests done, and its rewards, if any of each week". *Claude's:* side quests done have their line too; a lost quest says Lost; the mock's titles are stand-ins until the list has its new ones. The front with a raid was not named and still waits.
 
 3441. **The figures on an event's picture stand a little outside it, at the bottom left** (2026-12-28, the designer; a rule for all events). Verbatim: "also this is a general event thing, but sprites on events should be put slightly to the botom-elft, a bit outside of the event, so its clearer". So they overlap the picture's frame at its left and lower edge, on the paper's stories, on its small news and in the opened story alike. The accepted paper pictures (point 2056) show them wholly inside; the game follows this point.
 
+3442. **The new poses of the shooters and mages are accepted; the whole sprite run goes** (2026-12-28, the designer; E-0710). Verbatim: "yes they look fine now". Nobody is held back any more: mercs, the combat thralls' splashes and sheets, the work thralls; it pauses at 10% left of the Codex week.
+
+3443. **Lessons in the week's report are accepted** (2026-12-28, the designer; E-0721). Verbatim: "yes its good. save and record". Saved over `screens/week-2-thrall-company.jpg`; the rule is point 3438's; notes in concept-art.md "The end-of-week screen (2)". With it teaching for v6 is done.
+
 3444. **A merc comments on the year on the special edition's front, next to READ MORE** (2026-12-28, the designer; E-0722). Verbatim: "mercs should also comment on the front page for the \"a first year\"" / "put it next to the read more i think". The usual paper's comment (a face and a speech bubble) at the left, the READ MORE block narrower at its right. *Claude's:* the line in the picture, and a comment under the raid's story too, since a main story always ends with one (point 2017). Drawn, not judged yet.
+
+3448. **The captive list is started, from v5's requirements and in the usual look** (2026-12-28, the designer; E-0723). Verbatim: "yes go ahead and do captive list. start with initial concept art. in particular has to be able to sell them, etc. look at v5 for the REQUIREMENTS. check how our usual ui vibe ise". A clickable first design waits for their look.
+
+3449. **The Wasteland's year is accepted and goes to full size: spring = the first finished picture, summer C (green creeper), autumn C (red creeper), winter A (frost and ice)** (2026-12-28, the designer; E-0700 round 65). Verbatim, to that set: "yup looks good. ok go ahead and openai ti".
 
 3445. **The year's page shows each quest as a picture: who went, where, against what, and how it ended** (2026-12-28, the designer; E-0722). Verbatim: "the quest summary should also show who goes, where against what. the quest image basically" / "and of course the result, win, victory, injury, etc". *Claude's:* the place's picture, the squad at the left and the enemies at the right in the game's own figures, the quest's name and "against Beasts" on it, Won or Lost in a printed block, a plaster over whoever was hurt; under it the names and the pay. Nothing new is drawn for it.
 
