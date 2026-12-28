@@ -25,6 +25,8 @@ Sources: D-0467 (facts are data, icons first), D-0491 (no "Tier N", roleplaying 
 14. **A horizontal merc card has the wood carving (v6, D-1103 point 2545).** Wherever a merc, thrall, captive or relic is a row, a small carved strip stands at its left end over the whole height, its ground in the rarity's colour (two colours for a half star), its ornament by kind: laurel, chain, bars and rope, treasures. The relic a merc carries has its own inside the merc's card, on its horizontal card (point 2546); a square picture has none (point 2551). The pieces: `../img/concept-art/merc/strips/`; the look: [art-on-paper.md](art-on-paper.md), "A list of people or relics".
 15. **Text is never part of an image (v6, D-1103 point 2804).** The designer: "texts should NOT be images, to support translations". Every word, name and number a player reads is live text the game sets over the art, from the string table (FT-078). A picture leaves clear ground for it: a blank banner, plate, sign or button, with room for a longer word in another language. A concept painting may show words to explain a screen; the finished pieces cut from it carry none.
 
+**v6, polish (pt 3517, FT-170):** things open and move as the real object would (the week's paper unfurls, a pennant drops open), polished and never annoying.
+
 ## 2. Tokens (`v5/src/web/tokens.css`)
 
 One `:root` block. No raw hex, px font size or radius outside this file and `kit/kit.css`. The light parchment theme stays; dark surfaces are scoped with `.on-dark`.

@@ -624,6 +624,14 @@ All on Codex, free.
 - **Checks:** scene against painting, worst patch 11 to 25; the coast 30 and 33, in a corner where the accepted spring has 31. 59 to 61 fps. Rims enlarged: 0 to 4 of 10 to notice (Volcanic winter's broken column 4).
 - The page: the three lands' season stills are off (they are in the scene), the Wasteland's fort and Gate stills too; the new layers are saved at quality 88 for the page, the originals in `raw/sky-q94`.
 
+### Round 73: the coast's winter in the scene; season drafts of the Taiga, the Plains and the Forest (point 3515)
+
+- **The coast's winter, paid: 2 pictures, $0.14** (`paid-coast-winter-whole`, attached: `cseason-winter11`; `-front`, attached: its full-size picture), layers `WAI`, by round 72's way with its two free pictures from the start: no fault found at either end of the camera, 61 fps. The Waterside has its year. About $16.35 of the $80 is left.
+- **Free drafts on Codex, 19 pictures.** Shown: Taiga `tseason-spring2`, `autumn3`, `winter2`; Plains `plseason-spring2`, `autumn2`, `winter1`; Forest `fseason-spring2`, `autumn2`, `winter2`. Ordinary four-season lands: blossom, gold, snow. Edges 0 px, sky moved by a few steps.
+- **Turned down before showing:** the first Taiga spring and autumn (the birches only changed colour: "seen through thin leaves" is too weak, "only loose handfuls of leaves left at the twig ends, the lake seen through the crowns" works); ferns and dry stalks as high as a person in the first Forest and Taiga pictures ("no stalk and no weed sticks out", "ends below a person's ankle" mended it).
+- The Forest's and the Plains' bushes stay as big as in their finished pictures (up to 2 persons).
+- The page: the big stills saved at quality 78 (15 MB less; the originals in `raw/whole-q90`).
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

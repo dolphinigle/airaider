@@ -1427,3 +1427,14 @@ The designer, verbatim: "for v6 add a "skip battle" button that just skip the cu
 - **What it does:** jumps to the end of the battle being watched; the quest then plays on (the next place, a check, the next battle). The result is the one already worked out, as with watching.
 - **Today:** v5's Skip (`Run.tsx`) jumps to the result of the whole quest. *Claude's question for the v6 screen:* keep that one beside it, or not.
 - **Where:** the watched quest's screen, `screens/midquest-1-fight.jpg` ([concept-art.md](design/concept-art.md)).
+
+## FT-170 — v6: polish, things move the way they would by hand
+
+**Status:** to do, v6 · **Reported:** 2026-12-28
+
+The designer, verbatim: "add note for v6: polish. for example, newspaper should unfurl, thigns like that. do not make it annoying but make it polished" (D-1103 point 3517).
+
+- **The idea:** when a thing opens, closes, arrives or is pressed, it moves as the real object would. The week's paper unfurls.
+- **Already asked for:** the faction pennant unfurls like a flag (point 2670), the sprites' own sounds (FT-066), rain bouncing off the roofs (point 3076).
+- **Never annoying, *Claude's* measure until the designer sets one:** under half a second for anything opened often; the player never waits for it (a press finishes it at once, and the content can be read and pressed meanwhile); the bigger moves only for things seen once a week or less; one switch in the settings turns them down.
+- **Next, in v6:** one pass over every screen with a list of its things and the one movement each gets, shown to the designer before it is built.
