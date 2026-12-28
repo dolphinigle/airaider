@@ -1,0 +1,58 @@
+[
+ {
+  "id": "n0874-3",
+  "fault": "The view over his shoulder shows the husband from behind, so his astonished face, which the story turns on, is hidden.",
+  "set": {
+   "view": "from the side at the garden gate, both faces visible, the cake and guests behind them"
+  },
+  "serious": 3
+ },
+ {
+  "id": "n0882-4",
+  "fault": "The view past her shoulder shows the captive from behind, so the famous woman's face and her curious, composed look are hidden.",
+  "set": {
+   "view": "side view along the corridor, the barred door between them, both faces visible"
+  },
+  "serious": 3
+ },
+ {
+  "id": "n0886-4",
+  "fault": "The old guard tells the story with both hands and wipes away a tear at the same time, which needs three hands and may confuse the painter.",
+  "set": {
+   "people": [
+    [
+     "Elena, the master, twenty-nine, sleeves rolled up, head thrown back, laughing loudest of all",
+     "westerner",
+     "woman",
+     "athletic",
+     ""
+    ],
+    [
+     "the old guard, sixty-eight, telling the story with one hand waving in the air, wiping away a tear of laughter with the other",
+     "northerner",
+     "man",
+     "burly",
+     ""
+    ]
+   ]
+  },
+  "serious": 2
+ },
+ {
+  "id": "n0867-3",
+  "fault": "Seen from behind the bench, Tobias has his back to us, so his touched, nearly laughing face is lost, and the trainer whispering to her squad may be turned away too.",
+  "set": {
+   "view": "from the side at bench height, his face and the trainer's both clear in front, the squad behind them in rows, half facing left and half facing right"
+  },
+  "serious": 3
+ },
+ {
+  "id": "n0883-4",
+  "fault": "Seen from behind the barrel, the shy merc has his back to us, so his peeping, blushing face is hidden. The place also calls the barrel big, while he is meant to be far too large for it.",
+  "set": {
+   "place": "a corner of the yard with a small water barrel",
+   "view": "from the side, the barrel between them, his blushing face and her beckoning hand both clear"
+  },
+  "serious": 3
+ }
+]
