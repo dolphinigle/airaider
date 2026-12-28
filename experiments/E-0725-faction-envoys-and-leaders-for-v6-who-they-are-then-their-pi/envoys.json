@@ -1,10 +1,21 @@
 {
+ "looks": {
+  "jarldom": "A Northern warrior with a big round shield, furs, leather and braids. Pale blue.",
+  "kingdom": "Shining armour and fine court clothes, a sword at the hip. Royal blue and gold.",
+  "empire": "Elegant silk robes, a long scroll and a brush. Red and white.",
+  "isles": "A pirate captain: a long coat over very little, gold jewellery, a cutlass. Orange gold.",
+  "tribes": "A hunter of the pack: hide, fur and bone, war paint, a spear. Brown and cream.",
+  "bazaar": "A dealer in stolen goods: silks, jewels, hidden pockets, a sly smile. Plum purple.",
+  "woods": "A stranger from the deep forest: thin flowing cloth, leaves and silver. Very light green.",
+  "throne": "A rich and strict jeweller: black and gold, an eyeglass, a small pair of scales.",
+  "horde": "A brute in straps and spikes, with keys, chains and a whip at the belt. Dark green."
+ },
  "kingdom": {
   "shared": "All eight are knights of the court: gallant, dutiful and always polite. They bow, stand straight, and read the King’s letter aloud word for word. Royal blue and gold on every one of them.",
   "man": [
    {"body": "hunk", "who": "The golden boy of the court, who kisses every hand he is offered.", "face": "Dark gold hair swept back, blue eyes, clean-shaven, a strong jaw and an easy smile.", "clothes": "A royal blue court coat open over his bare, sculpted chest, one gilded shoulder plate, tight white breeches, tall boots."},
    {"body": "bara", "who": "The King’s champion, a wall of muscle with perfect manners.", "face": "Short auburn hair and a trimmed beard, green eyes, a square, honest face.", "clothes": "A steel breastplate moulded to his huge chest, massive bare arms, a gold belt, a short blue cape."},
-   {"body": "bear", "who": "The big, warm knight who guards the castle gate and knows every guest by name.", "face": "Thick chestnut curls and a full beard, hazel eyes, rosy cheeks.", "clothes": "A white shirt unlaced at the neck and straining over his chest and belly, sleeves rolled up, a wide blue sash, a gold chain of office."},
+   {"body": "lean", "who": "The pretty boy of the court, who blushes at every compliment and has never broken an oath.", "face": "Soft honey-brown hair falling over one eye, long lashes, blue eyes, a fine, handsome face.", "clothes": "A dark blue velvet doublet cut to his slim waist and unlaced over his toned chest, tight black breeches, a short cape off one shoulder, a slim sword."},
    {"body": "mature", "who": "The old commander of the royal guard, more handsome every year.", "face": "Black hair gone silver at the temples, a short grey beard, grey eyes, fine lines.", "clothes": "A dark blue officer’s jacket cut tight over broad shoulders, gold epaulettes, white gloves, a sword at his hip."}
   ],
   "woman": [
