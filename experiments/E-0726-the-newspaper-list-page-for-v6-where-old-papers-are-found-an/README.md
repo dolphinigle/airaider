@@ -34,5 +34,15 @@ A Haiku look: all words right, weeks 1 to 12 each once in all four; 1 the cleare
 
 **A usual paper with two MUST events** (point 3506): an edit of the accepted winter paper, `prompts/two-musts.txt` with `draw.sh`; stories e0053 and e0058 of the final event list. Shown (tab "Papers with MUST events"). The right line was too long and printed smaller: `two-musts-2` shortens it.
 
+**Picked** (point 3511): two MUST events side by side. The office: first read as B; the designer then said C, the cellar, "because it doesnt have windows" (point 3512), with Week 1 as a paper and a year that is not complete: `prompts/cellar-full.txt`, `cellar-part.txt`.
+
+**The stamp on a MUST story** (point 3511): four looks by Codex, each on the two-event paper (URGENT twice) and on one with a lone event (BREAKING): `prompts/stamps-brief.md`, `stamps.sh` -> `raw/pics/stamp-1..4-two|alone.png`.
+
+The designer (point 3516): "ugly"; always BREAKING; "slightly diagonal, fading ink". Three real ink stamps on both papers: `inks.sh` -> `raw/pics/ink-a..c-two|alone.png`.
+
+A Haiku look at the ink stamps: the word right in all six, no face or title covered; C (the word alone) the most like worn ink, A the easiest to read, B a printed badge.
+
+**The people of the year** (point 3518): a sheet of ten proposed awards in the accepted page's look: E-0722 `mock/year/`, `?people`; its list `AWARDS` in `data.py`. Shown as the tab "People of the year".
+
 ## Verdict
 

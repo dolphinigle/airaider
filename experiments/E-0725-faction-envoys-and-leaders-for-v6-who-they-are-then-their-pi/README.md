@@ -100,3 +100,10 @@ Two versions each for the Kingdom and the Elven Woods, Codex, $0, one try each, 
 
 - **Why round 5 failed:** one composition line for all seven ("a little above the street"); "townspeople" drew humans everywhere; the Horde got the map's mountain of skulls as its landmark instead of its camp.
 - **`home-*-4.txt`:** a viewpoint a home: Empire from the sky, Jarldom from the water, Isles from a palace terrace down, Tribes out of the dark forest, Bazaar at eye level in the street, Throne up from the foot of the stairs, Horde from the gate's watchtower. **The people are named by race, as [unit-art.md](../../docs/design/unit-art.md) draws them** (furry men; women with human faces, ears and tail), never "townspeople".
+- **The designer's look (point 3513):** good: Kingdom and Woods (`-2`), Empire, Jarldom, Isles (`-4`). Again, as `home-*-5.txt`: **Tribes** a settlement, not a camp seen through trees (a great ring of longhouses, the chieftain's lodge); **Bazaar** the whole city from a rooftop, since a street at eye level hides the scale; **Throne** the same view, larger measures (stone dragons taller than towers, a palace as large as the mountain, a living dragon); **Horde** a camp that is lived in (tents as homes, cooking fires, tables, a smithy, a river).
+
+## Round 7: grand size, the real banners (point 3514)
+
+- **Why the banners were wrong:** the prompts named only colours, so the model made up emblems (Haiku: the Jarldom red with a dragon knot, the Isles a lotus, the Empire white with a flower, the Woods a teal tree, the Throne a dragon).
+- **`home-*-8.txt`, all nine painted from scratch**, never edited: each one's best prompt so far, "At first glance one sees how huge the city is", its people by race, a Banners paragraph, and **the faction's own pennant (E-0469) attached** as the only reference (`raw/ref/banner-*.png`, 192 px enlarged to 768).
+- Tribes: a whole valley of longhouses from a ledge. Horde: a camp to the horizon with the thrall market and its cages. Throne: a living dragon soaring beside the palace.
