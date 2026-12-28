@@ -1388,6 +1388,5 @@ The designer, verbatim: "add todo: decide what ai options to provide for v6".
 
 **Status:** open, next after FT-128's stories · **Reported:** 2026-12-28 (D-1103 point 3297)
 
-- **Two events for each of the 17 epithets of epithets.md, twenty years apart;** they come the first time in a playthrough that anybody gets it. Read epithets.md "For the event writer" first: the deed is the trigger, {A} can be a man or a woman, a merc or a thrall, and the story works with any name. Mercs only: the Rental; thralls only: Could Have Run.
-- **Twenty years: one event for each personality and one for each people** ("around 35"), about who {A} is, never about age or long service (point 3281).
+- **50 main events and 4 small news items (points 3297, 3305):** epithets.md "For the event writer". Read it first: the deed is the trigger, {A} can be a man or a woman, a merc or a thrall, and the story works with any name. Work: E-0553 `epithets.py`.
 - **To clear up:** the 43 nickname events already in the final list (E-0553 `one.jsonl`: a 5★ skill 21, mastering a skill at level 20 21, twenty years 1) were written for the older epithets.

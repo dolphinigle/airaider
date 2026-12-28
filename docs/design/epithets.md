@@ -53,12 +53,12 @@ An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the des
 
 ## For the event writer
 
-- **When:** the first time in a playthrough that anybody earns an epithet of that kind. So the event is seen at most once a game.
+- **Two kinds of event (point 3305).** *The main event:* once a game, the first time anybody earns an epithet of that kind. *The small news:* a line in the newspaper, only for the four epithets that several people can earn, each time somebody after the first earns it. **One of each is enough:** one main event an epithet, one small news item a repeatable epithet.
 - **The trigger is the deed itself.** {A} is the person who did it. The story may use what the deed and "What is also true" say, and nothing else: which quest, land, boss, squadmates, building or season it was changes from game to game.
 - **{A} can be a man or a woman.**
 - **{A} is a merc or a thrall, and the two are different stories.** A merc is one of the company: praised at the table, proud of the name. A thrall is a captive who serves it: the name comes from people who own them. An event for one of the 16 shared deeds must read rightly for both, or have a merc version and a thrall version. *Claude's:* where the story turns on being free or being owned, write two.
 - **The event is where the company gives {A} the name,** so the story must work with any name.
-- **How many events:** 17, and the level 21 one, which is 21 kinds. *Claude's default, asked and not answered:* one event for level 21, not one for each skill (that would be 38 in all).
+- **How many:** 17 main events (one for level 21, whatever the skill), and for twenty years one for each of the 24 personalities and one for each of the 9 peoples (point 3297): 50. Small news: 4 (Late Bloomer, Master of a skill, the Genius, twenty years).
 - **Twenty years:** the story is about who {A} is, never about age or long service (the rule below).
 - The rules of event writing: [prompts.md](prompts.md) "Writing events"; the design of events: [events.md](events.md).
 
