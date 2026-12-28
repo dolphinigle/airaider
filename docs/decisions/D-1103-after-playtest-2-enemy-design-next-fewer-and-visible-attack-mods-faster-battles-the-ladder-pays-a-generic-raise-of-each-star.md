@@ -6830,8 +6830,10 @@ Next: the remaining concept art (concept-art.md section 7).
 
 3438. **Lessons in the week's report: a row of their own, each marked finished or still going** (2026-12-28, the designer; E-0721). On the first picture, two finished lessons under the captives: "also indicate if their training still continue or if they finished"; "but yes looks fine". So the row shows every lesson, not only those that ended. *Claude's:* finished is a green tick and "6 > 11"; still going is an hourglass with the weeks left and a bar "9/11"; a captive in training stands here too, no longer beside the captives for sale. The new picture waits for the designer.
 
-3442. **The new poses of the shooters and mages are accepted; the whole sprite run goes** (2026-12-28, the designer; E-0710). Verbatim: "yes they look fine now". Nobody is held back any more: mercs, the combat thralls' splashes and sheets, the work thralls; it pauses at 10% left of the Codex week.
-
 3436. **The first injury has its minor event, with the other four memories of point 3432** (2026-12-28, the designer; E-0553). Verbatim: "add first injury too", in answer to "should I write the other four memory events ...?" *Claude's reading:* yes to the four, and the first injury besides: once a game, for the first merc who is hurt, in place of that week's "Somebody comes home hurt" line. 18 events, four variants each (`memories.py`).
 
 3439. **A minor event's title begins with what happened** (2026-12-28, the designer; E-0553). Verbatim: "btw minor events title should be prefaced clearly with what it is, e.g., Cozy Common Room Built: A friend's mistake". Every minor row of the final list has its fixed words in the field `head` (`heads.py`; the words are *Claude's*), shown before the story's title. In events.md "The small news".
+
+3442. **The new poses of the shooters and mages are accepted; the whole sprite run goes** (2026-12-28, the designer; E-0710). Verbatim: "yes they look fine now". Nobody is held back any more: mercs, the combat thralls' splashes and sheets, the work thralls; it pauses at 10% left of the Codex week.
+
+3443. **Lessons in the week's report are accepted** (2026-12-28, the designer; E-0721). Verbatim: "yes its good. save and record". Saved over `screens/week-2-thrall-company.jpg`; the rule is point 3438's; notes in concept-art.md "The end-of-week screen (2)". With it teaching for v6 is done.
