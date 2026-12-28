@@ -2,7 +2,7 @@
   python3 -B apply.py dry | go      later layers win: work pictures, poses, the bell lines, the new people's own lines"""
 from rows import *
 import work_read as WR
-EX = os.path.dirname(ME); g1 = lambda p: glob.glob(f'{EX}/{p}')[0]; go = ARG[:1] == ['go']
+EX = os.path.dirname(ROOT); g1 = lambda p: glob.glob(f'{EX}/{p}')[0]; go = ARG[:1] == ['go']
 def dump(o, f, raw): open(f, 'w').write(json.dumps(o, indent=1 if raw.startswith(('[\n ', '{\n ')) else 0 if '\n' in raw[:3] else None, ensure_ascii=False) + ('\n' if raw.endswith('\n') else ''))
 def put_rows(N, files, keep=()):
     n = 0; seen = set()
@@ -49,5 +49,9 @@ if __name__ == '__main__':
     n, s = put_rows({**SB, **SPN}, SF); print('splash', len(SB), 'bells and', len(SPN), 'new; written into', len(s), 'missing', sorted(set({**SB, **SPN}) - s)[:5])
     old = {i: v for i, v in L.items() if KEY[i][0] == 'O'}; new = {i: v for i, v in L.items() if KEY[i][0] == 'N'}; print('sprite lines: mercs and older thralls', len(old), 'new combat thralls', len(new), 'whole new sheets', sum(i in BIG for i in L))
     if go:
-        json.dump({'art': dict(sorted(old.items())), 'concept': {i: K2[i] for i in sorted(old) if i in K2}}, open(e46 + '/mended.json', 'w'), indent=0, ensure_ascii=False)
+        Z = {'art': {}, 'concept': {}} if ME == ROOT else J(e46 + '/mended.json')   # a later round is laid over the first
+        for i, v in old.items(): Z['art'][i] = {**Z['art'].get(i, {}), **v}
+        for i in old:
+            if i in K2: Z['concept'][i] = {**Z['concept'].get(i, {}), **K2[i]}
+        json.dump({k: dict(sorted(v.items())) for k, v in Z.items()}, open(e46 + '/mended.json', 'w'), indent=0, ensure_ascii=False)
         f = e07 + '/sprites/mend.json'; m = J(f); [m.setdefault(i, {}).update(v) for i, v in new.items()]; json.dump(m, open(f, 'w'), indent=1, ensure_ascii=False)

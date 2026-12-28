@@ -57,4 +57,10 @@ On the designer's word: the first 20 pictures of each group, shown first (point 
 
 ## The pilot of 20 (D-1103 point 3269)
 
-`pilot.py splash`, `pilot.py sheet six`, `pilot.py sheet four`, then `draw.sh`; the ids stand in `art-table.json`. Ten splashes and ten sheets drawn on the Codex subscription on 2026-12-28, each looked at by Haiku: no wrong limbs, no letters, nobody cut off; only small differences of dress (the smelter's shin guards, the witch's cloth apron, the shrine keeper's staff is taller than written). Shown on the page's Pilot tab with the count to draw again: 171 splashes and 151 sheets, 322 pictures (`redraw.json`). Waiting for the designer's word.
+`pilot.py splash`, `pilot.py sheet six`, `pilot.py sheet four`, then `draw.sh`; the ids stand in `art-table.json`. Ten splashes and ten sheets drawn on the Codex subscription on 2026-12-28, each looked at by Haiku: no wrong limbs, no letters, nobody cut off; only small differences of dress (the smelter's shin guards, the witch's cloth apron, the shrine keeper's staff is taller than written). Shown on the page's Pilot tab with the count to draw again: 171 splashes and 151 sheets, 322 pictures (`redraw.json`). Accepted (point 3275), but the ninja written and drawn again: huge, stoic, mask up (`ninja.py`).
+
+## The second round: mercs for every new job (point 3276)
+
+`cast2.py` casts 47 mercs (a man and a woman a job where it suits) into `mercs/cast.json`; the same scripts run on that folder with `ROUND=mercs` (`rows.py write`, `rowread.py`, `rowcheck.py`, then `chain-mercs.sh`). The redraw: `pilot.py all` writes the splash prompts, `guard.sh raw/splash.txt 10` draws them. Men with a large bulge are drawn with the plain clothed prompt (Claude's choice; the old fixed phrase is not used). `holy.py`: seven splash lines lost a chapel or a young animal first.
+
+The third round (point 3282): `cast3.py`, then `chain-mercs.sh mercs2`: 13 mercs for the older RPG jobs that missed a man or a woman.

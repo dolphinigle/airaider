@@ -1,5 +1,5 @@
 import json,glob,re,collections,os,sys
-S='/tmp/claude-1000/s/949761096634/scratchpad'; os.chdir('/mnt/work/airaider/1/experiments'); W=glob.glob(S+'/wt-thralls/experiments/E-0707-*')[0]
+S='/tmp/claude-1000/s/949761096634/scratchpad'; os.chdir(S+'/wt-thralls/experiments' if os.environ.get('ROUND') else '/mnt/work/airaider/1/experiments'); W=glob.glob(S+'/wt-thralls/experiments/E-0707-*')[0]
 R={}
 for p,t in ((glob.glob('E-0564-*')[0]+'/tables/*/rows/*.json','O'),(W+'/tables/*/rows/*.json','N')):
     for f in glob.glob(p):

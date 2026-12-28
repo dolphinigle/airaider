@@ -2,15 +2,17 @@
   python3 -B rows.py write | check | read | fix | show   -> rows.json {table/id: the whole new row}"""
 from cast import *
 import difflib
-DOC = open(ME + '/../../docs/design/unit-art.md').read(); sec = lambda h: DOC[DOC.index(h):DOC.find('\n## ', DOC.index(h) + 5)]
+DOC = open(ROOT + '/../../docs/design/unit-art.md').read(); sec = lambda h: DOC[DOC.index(h):DOC.find('\n## ', DOC.index(h) + 5)]
 row_rules = DOC[DOC.index('### One row'):DOC.index('### Who runs each step')]
 SAY = {w[0]: w for w in WANT}; FIELDS = ['name', 'twist', 'personality', 'expression', 'clothes', 'clothingFamily', 'clothingSubtype', 'palette', 'kit', 'variant', 'work']; TH = ['before', 'jobPiece', 'keepsake', 'restraint', 'clothesKind', 'ragsCut']
 def people():
     D = {}
     for x in J(ME + '/trades.json'): D[x['id']] = dict(new=x['trade'], becomes=x['becomes'], how='another trade')
-    for x in J(ME + '/cast.json'): D[x['id']] = dict(new=x['job'], becomes=x['becomes'], how='a classic RPG job', look=SAY.get(x['job'], [''] * 4)[2])
+    for x in J(ME + '/cast.json'): D[x['id']] = dict(new=x['job'], becomes=x['becomes'], how='a classic RPG job', look=x.get('note') or SAY.get(x['job'], [''] * 4)[2])
     for x in J(ME + '/bells.json'): D.setdefault(x['id'], dict(new='the same trade', becomes=x['who'], how='only the bell goes', instead=x['instead']))
+    if ME != ROOT: [v.setdefault('note', x.get('note')) for x in J(ME + '/cast.json') if x.get('note') for v in [D[x['id']]]]
     return D
+FIRST = J(ROOT + '/cast.json') + (J(ROOT + '/mercs/cast.json') if ME.endswith('mercs2') else []) if ME != ROOT else []
 KEY = {k[1]: k for k in R}
 def system(kind):
     return ('You write rows of the character table of a turn-based medieval-fantasy mercenary-company game: hundreds of finished, attractive, clearly different people that players collect and love. The guide below is the table\'s own. Follow it word for word.\n\n' + row_rules + '\n\n' + sec('## 3. Who is drawn') + '\n\n' + sec('## 4. The concept') + ('\n\n' + sec('## 5. Thralls') if kind == 'thrall' else '') +
@@ -65,7 +67,7 @@ def batches(D):
     for how, size in (('a classic RPG job', 16), ('another trade', 16), ('only the bell goes', 24)):
         for kind_ in ('merc', 'thrall'):
             L = [i for i in D if D[i]['how'] == how and R[KEY[i]]['kind'] == kind_]; n = max(1, round(len(L) / size)) if L else 0
-            names = '\n\nEVERYBODY who gets a classic RPG job, here and in the other batches (stay clear of the others\' look):\n' + '\n'.join(f"- {v['new']}: {v['becomes']}" for v in D.values() if v['how'] == how) if how == 'a classic RPG job' else ''
+            names = '\n\nEVERYBODY who gets a classic RPG job, here and in the other batches (stay clear of the others\' look):\n' + '\n'.join(f"- {v['new']}: {v['becomes']}" for v in [*D.values(), *(dict(new=x['job'], becomes=x['becomes'], how=how) for x in FIRST)] if v['how'] == how) if how == 'a classic RPG job' else ''
             B += [(kind_, f'{how.split()[-1]}-{j}', L[len(L) * j // n:len(L) * (j + 1) // n], D, names) for j in range(n)]
     return B
 def done(): return {i: x for f in sorted(glob.glob(ME + '/rows/*.json')) for i, x in J(f).items()}

@@ -1,0 +1,561 @@
+{
+"elf-woman/survival-5": {
+"kind": "merc",
+"job": "Survival (work skill)",
+"id": "survival-5",
+"name": "Elf dungeon delver",
+"archetypeFamily": "tomboy",
+"twist": "A daring elf dungeon delver in a wide hat who races her rivals to every tomb and always climbs out first.",
+"personality": "daring, sporty, friendly, competitive, straightforward",
+"expression": "wide, confident grin",
+"face": "an adult elf face with fair skin freckled across the nose and cheeks, pointed ears, a slightly upturned nose, defined cheekbones and a wide mouth; auburn hair in a short bob flipped outward at the ends; grinning green eyes under lively arched brows",
+"body": "curvy",
+"bodyText": "an hourglass figure with a full bust, a clear waist, round hips, a lightly toned stomach and firm runner's thighs; fair skin with freckles on the shoulders and arms",
+"mark": "",
+"heightCm": 166,
+"clothingFamily": "revealing",
+"clothingSubtype": "midriff top over full-length bottoms",
+"clothes": "a wide-brimmed fox-brown felt hat with a teal band, a short sleeveless marigold canvas vest laced closed down the front over a bare midriff, full-length pine-teal climbing trousers fitted through the leg with leather knee patches, a broad fox-brown tool belt with pouches, fingerless leather gloves and sturdy laced ankle boots; her arms and shoulders are bare",
+"palette": [
+[
+"marigold canvas",
+"#d99c33"
+],
+[
+"pine teal",
+"#2a6a66"
+],
+[
+"fox brown",
+"#8a4b2a"
+]
+],
+"kit": "a short lantern pole, a coil of climbing rope with an iron hook, a roll of trap tools and a bulging treasure sack",
+"variant": "lantern pole and climbing rope",
+"work": "Survival: climbs into the caves and ruins beyond the camp and brings back rare herbs, hides and buried finds"
+},
+"easterner-man/dark-4": {
+"kind": "merc",
+"job": "Dark (Magic fighting style)",
+"id": "dark-4",
+"name": "Korean pact warlock",
+"archetypeFamily": "jaded cynic",
+"twist": "A worn-out Korean warlock who has outlived three pacts and shrugs at the demon's shadowy hand resting on his shoulder.",
+"personality": "weary, dry, blunt, unshakeable",
+"expression": "a flat, tired stare with a faint wry pull at the mouth",
+"face": "a Korean face with fair, slightly sallow skin, lean cheeks under high flat cheekbones, a long straight nose, heavy-lidded tired green eyes with dark rings beneath them and a firm, handsome jaw; dull grey-brown hair, long and uneven, hanging in rough strands past the collarbones",
+"body": "hunk",
+"bodyText": "a hard, rangy hunk build with fair skin, broad square shoulders, a solid chest, tight abs and corded arms",
+"mark": "",
+"heightCm": 179,
+"bulge": "none",
+"clothingFamily": "revealing",
+"clothingSubtype": "open chest, ragged sleeveless warlock's coat",
+"clothes": "a floor-length ash-grey coat with torn-off sleeves and a ragged hem, hanging open over his bare chest and abs, a heavy iron chain worn as a collar, dull plum cloth wraps wound from wrist to elbow, a wide plum sash knotted at the waist, loose charcoal trousers tucked into scuffed iron-capped boots; his shoulders and upper arms are bare",
+"palette": [
+[
+"ash grey",
+"#77767a"
+],
+[
+"pact green",
+"#58d048"
+],
+[
+"dull plum",
+"#4d2f45"
+]
+],
+"kit": "a ball of green fire with a round pact mark burning inside it, and a large shadowy demon hand",
+"variant": "green pact fire",
+"work": "Mining: ore digger who works the deepest seams of the mine by the light of his green fire",
+"heritage": "korean",
+"skin": "fair",
+"dress": "orcish"
+},
+"wolfkin-woman/dark-4": {
+"kind": "merc",
+"job": "Dark (Magic fighting style)",
+"id": "dark-4",
+"name": "Wolfkin demon-bound warlock",
+"archetypeFamily": "sadist",
+"twist": "A languid, seductive wolfkin warlock who strokes the demon's shadowy hand on her shoulder and binds her enemies in its grip.",
+"personality": "languid, cruel, seductive, refined, commanding",
+"expression": "heavy-lidded, amused stare with a slow, cold smile",
+"face": "a mature-featured adult wolfkin woman's face with olive skin, a strong aquiline nose, thin arched brows and full, dark berry-painted lips; short silver hair set in smooth, sculpted waves close to the cheek; pointed silver-grey wolf ears with small gold earrings; heavy-lidded gold eyes",
+"body": "voluptuous",
+"bodyText": "tall and statuesque, a very full bust, a defined waist, wide hips, soft strong thighs, smooth olive skin, a plush silver-grey wolf tail",
+"mark": "",
+"heightCm": 178,
+"clothingFamily": "skintight",
+"clothingSubtype": "off-shoulder satin sheath gown",
+"clothes": "a blackberry satin sheath gown cut close from a boned, off-shoulder bodice to the ankle, a slit to mid-thigh on one side, poison-turquoise embroidery climbing from the hem like flames, a tall fan-shaped lace collar behind the neck, long cold-pink satin gloves, a jet choker with a turquoise stone and blackberry heeled shoes",
+"palette": [
+[
+"blackberry",
+"#411950"
+],
+[
+"poison turquoise",
+"#2db9aa"
+],
+[
+"cold pink",
+"#eb96b9"
+]
+],
+"kit": "a great clawed demon hand of glossy living shadow, its fingertips burning with small turquoise-green flames",
+"variant": "grasping demon hand",
+"work": "intimidation: serves the thrall master, breaking unruly thralls to obedience with her voice and stare"
+},
+"orc-woman/faith-3": {
+"kind": "merc",
+"job": "Faith (Spirit fighting style)",
+"id": "faith-3",
+"name": "Orc sleeping-god cultist",
+"archetypeFamily": "yandere",
+"twist": "A lovesick orc cultist in a hooded robe who whispers to her eye pendant and wants the sleeping god for herself.",
+"personality": "devoted, possessive, sweet-voiced, intense",
+"expression": "a tender smile, a fixed stare, a light blush",
+"face": "a beautiful heart-shaped adult orc face with soft sage-green skin, rounded cheekbones, a small straight nose, full garnet-tinted lips and slim, neat little tusks; large, heavy-lashed rose eyes with an unwavering stare; pointed ears; smooth garnet-red hair falling to the waist with a centre parting, a sheer rose half-veil pinned over one side of it",
+"body": "curvy",
+"bodyText": "a soft hourglass figure, a full bust, a clear waist, round hips, smooth arms, soft sage-green skin",
+"mark": "",
+"heightCm": 170,
+"clothingFamily": "non-revealing, plain",
+"clothingSubtype": "hooded cultist's robe",
+"clothes": "a loose, floor-length hooded robe in deep garnet wool, its wide hood framing her face and hair, wide sleeves lined in altar rose, a closed high collar, a border of stitched closed eyes in candle white along the hem and cuffs, a long rose cord wound twice round the waist, thin white gloves and soft garnet slippers",
+"palette": [
+[
+"deep garnet",
+"#741b2c"
+],
+[
+"altar rose",
+"#e7a1b4"
+],
+[
+"candle white",
+"#fff9ea"
+]
+],
+"kit": "a large golden eye pendant on a long chain, glowing rose when she whispers to it, and a curved ritual knife",
+"variant": "eye pendant and curved knife",
+"work": "Tailoring: needleworker in the tailor's shop, embroidering banners and fine linen"
+},
+"northerner-man/magic-unorthodox-4": {
+"kind": "merc",
+"job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+"id": "magic-unorthodox-4",
+"name": "Nordic floating-book archmage",
+"archetypeFamily": "ancient sage",
+"twist": "An ancient Nordic archmage in a long rich robe who has outlived nine kings and still argues with his floating books.",
+"personality": "wise, patient, kindly, talkative, stubborn",
+"expression": "warm, knowing smile",
+"face": "a handsome older Nordic face with pale, finely lined skin, a long straight nose, deep-set eyes and high cheekbones; silver hair cropped short; a neatly trimmed white beard; wise, clear grey eyes under thick silver brows",
+"body": "mature",
+"bodyText": "upright mature build, still firm, with square shoulders, a solid chest and strong lean forearms; pale skin with a light dusting of silver hair on the chest",
+"mark": "",
+"heightCm": 180,
+"bulge": "none",
+"clothingFamily": "non-revealing, plain",
+"clothingSubtype": "long velvet archmage's robe with a fur collar",
+"clothes": "a long, rich archmage's robe of loom-violet velvet falling to the floor, broad olive-gold brocade bands down the front and round the wide sleeves, a deep shoulder collar of silver-white fur closed with a silver leaf brooch, a pale rose silk under-robe showing at the neck and wrists, a heavy gold-stitched belt with a book clasp, and soft olive-brown leather shoes",
+"palette": [
+[
+"loom violet",
+"#5b3fa0"
+],
+[
+"brocade olive-gold",
+"#a08a2a"
+],
+[
+"pale rose",
+"#f0cdd0"
+]
+],
+"kit": "a carved ash staff with a crackling violet crystal, and four old leather-bound spellbooks floating open in the air",
+"variant": "floating spellbooks and crackling staff",
+"work": "Lore: curator of the old books and tapestries, explaining their histories to visitors",
+"heritage": "nordic",
+"skin": "pale",
+"dress": "elven",
+"bodyHair": "light"
+},
+"southerner-woman/polearm-2": {
+"kind": "merc",
+"job": "Polearm (Melee fighting style)",
+"id": "polearm-2",
+"name": "Desert dune dragoon",
+"archetypeFamily": "kuudere",
+"twist": "A cool, proud Desert dragoon in dragon-shaped armour who leaps from the high dunes and lets her long lance speak.",
+"personality": "calm, proud, reserved, watchful, quietly loyal",
+"expression": "a level, unreadable gaze",
+"face": "a Desert face, warm brown skin, black hair in a long low braid, cool grey eyes under straight dark brows, a high-bridged nose, sharp cheekbones",
+"body": "athletic",
+"bodyText": "toned, sporty muscle, firm shoulders, strong thighs, warm brown arms",
+"mark": "",
+"heightCm": 176,
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "dragon-shaped scale plate with a dragon helmet",
+"clothes": "close-fitting dragon-shaped armour in dune-gold steel, a cuirass of overlapping scales covering chest and belly, shoulder plates shaped like folded wings, clawed gauntlets, an open-faced helmet formed as a dragon's head with short swept-back horns, an indigo sash and split indigo riding skirt to the knee, fitted dark trousers and scaled greaves with taloned steel toes",
+"palette": [
+[
+"dune gold",
+"#d0a552"
+],
+[
+"indigo",
+"#283a7a"
+],
+[
+"steel",
+"#848b93"
+]
+],
+"kit": "a long steel lance with a slender winged head, a dragon-scaled socket and an indigo tassel",
+"variant": "long dragoon's lance",
+"work": "leadership: drill trainer who sets the guard watches",
+"heritage": "desert",
+"skin": "brown",
+"dress": "eastern"
+},
+"elf-man/two-handed-graceful-4": {
+"kind": "merc",
+"job": "Two-handed graceful (Melee fighting style)",
+"id": "two-handed-graceful-4",
+"name": "Elf dethroned dark lord",
+"archetypeFamily": "sadistic villain",
+"twist": "A cruel, elegant elf dark lord in a horned crown who lost his throne and savours planning his return.",
+"personality": "cruel, elegant, patient, arrogant",
+"expression": "a thin, cold smile with half-lidded, amused eyes",
+"face": "pointed elf ears, pale porcelain skin, a narrow, sharply sculpted adult face with high cutting cheekbones, a thin aquiline nose and thin curved lips, finely arched black brows over narrow violet eyes, sleek blue-black hair cut in a straight blunt line at the chin with a sharp side part",
+"body": "slender",
+"bodyText": "tall and slim with long limbs, narrow hips and a light, wiry frame, pale porcelain skin",
+"mark": "",
+"heightCm": 188,
+"bulge": "none",
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "slim thorn-spiked black full plate with a heavy cape",
+"clothes": "slim black lacquered full plate shaped to a narrow waist, every edge drawn out into fine thorn-like spikes, a tall flared collar rising to the jaw, long clawed gauntlets, pointed black greaves, a heavy floor-length cape of royal purple velvet with a frayed hem fastened by pale gold chains, and a slender black crown with two low, swept-back horns",
+"palette": [
+[
+"black lacquer",
+"#1a181d"
+],
+[
+"royal purple",
+"#54277d"
+],
+[
+"pale gold",
+"#d8bf78"
+]
+],
+"kit": "a long wavy-bladed black flamberge with a thorned pale-gold crossguard and a purple-wrapped grip",
+"variant": "black flamberge",
+"work": "Intimidation: thrall master, keeps the camp's thralls in line"
+},
+"northerner-woman/polearm-2": {
+"kind": "merc",
+"job": "Polearm (Melee fighting style)",
+"id": "polearm-2",
+"name": "Slavic dark lord of lost legions",
+"archetypeFamily": "chuunibyou",
+"twist": "A grandiose Slavic dark lord in spiked black armour who lost her empire and still gives orders to its vanished legions.",
+"personality": "theatrical, proud, fearless, imaginative, generous",
+"expression": "a grand, knowing smirk with one brow raised",
+"face": "a Slavic face with pale cool skin, high sharp cheekbones, a proud slightly hooked nose, a pointed chin and full wine-dark lips; long dark violet hair falling past her waist, with a heavy fringe swept to one side; large, upturned golden-brown eyes with a burning look under thin arched brows",
+"body": "voluptuous",
+"bodyText": "tall and stately with a very full bust, wide hips, soft strong thighs and a drawn-in waist, smooth pale skin",
+"mark": "",
+"heightCm": 177,
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "spiked half-plate over a leather gown, fur-mantled cape",
+"clothes": "a massive blackened-iron breastplate and belly plates closed over a fitted oxblood leather gown, its skirt split at the front over iron thigh plates, huge round shoulder plates set with thick bronze spikes, a broad oxblood cape with a black fur mantle, heavy iron gauntlets, tall spiked boots and a low, broad iron circlet of short bronze points",
+"palette": [
+[
+"blackened iron",
+"#33302f"
+],
+[
+"oxblood",
+"#7a1624"
+],
+[
+"dragon bronze",
+"#b07f3c"
+]
+],
+"kit": "a black iron war fork with two long straight prongs, a spiked bronze collar and a black lacquered shaft",
+"variant": "two-pronged war fork",
+"work": "artistry: performs heroic war ballads and dramatic monologues on the tavern stage",
+"heritage": "slavic",
+"skin": "fair",
+"dress": "dragonkin"
+},
+"elf-woman/two-handed-graceful-4": {
+"kind": "merc",
+"job": "Two-handed graceful (Melee fighting style)",
+"id": "two-handed-graceful-4",
+"name": "Elf one-eyed death knight",
+"archetypeFamily": "haunted veteran",
+"twist": "A haunted, one-eyed elf death knight in black plate who never sleeps and carries a curved rune blade burning cold blue.",
+"personality": "weary, watchful, gentle, steadfast",
+"expression": "a tired, distant gaze with a faint sad softness at the mouth",
+"face": "a gaunt, beautiful adult elf face with ash-grey skin, pointed ears, hollowed high cheekbones, a long straight nose and faint shadows beneath the eyes; a plain black leather patch over her left eye, her right eye a pale gold; white hair in a loose low braid drawn over one shoulder, long stray strands framing her face",
+"body": "slender",
+"bodyText": "tall and lean, long limbs, a narrow waist, smooth ash-grey skin",
+"mark": "eye: black patch over her left eye",
+"heightCm": 182,
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "slender black full plate with a tattered cloak",
+"clothes": "slender night-black full plate with smooth leaf-shaped plates and worn silver edges, closed over chest and belly, faint cold blue light glowing through the joints, a silver-rimmed high collar, one layered leaf shoulder plate on the left, close black mail sleeves, a long tattered frost-grey cloak falling from the shoulders, slim gauntlets and pointed black greaves",
+"palette": [
+[
+"night black",
+"#1d2027"
+],
+[
+"cold blue",
+"#58b8f0"
+],
+[
+"frost grey",
+"#a8b0b8"
+]
+],
+"kit": "a long two-handed elven greatblade with a sweeping single-edged curve, its runes burning with cold blue flame",
+"variant": "curved rune greatblade",
+"work": "Lore: curates old arms and relics in the museum"
+},
+"westerner-man/crossbow-2": {
+"kind": "merc",
+"job": "Crossbow (Ranged fighting style)",
+"id": "crossbow-2",
+"name": "European witch hunter",
+"archetypeFamily": "heartless sellsword",
+"twist": "A cold European witch hunter in a tall buckled hat who fires silver bolts, collects his fee and forgets the face.",
+"personality": "cold, quiet, efficient, detached",
+"expression": "a flat, half-lidded stare with no smile",
+"face": "a strikingly handsome adult European face with pale skin, a sharp jaw, a narrow high-bridged nose and thin lips; short black hair with a long side fringe falling over one eye, straight dark brows, cold grey eyes, clean-shaven",
+"body": "hunk",
+"bodyText": "athletic muscular build, broad shoulders, defined chest and abs, narrow waist, pale neck and fingers",
+"mark": "",
+"heightCm": 181,
+"bulge": "none",
+"clothingFamily": "non-revealing, plain",
+"clothingSubtype": "long leather witch hunter's coat with a buckled hat",
+"clothes": "a tall flat-topped bottle-green hat with a broad brim and a large silver buckle, a long bottle-green leather coat buttoned close over the chest and waist and flaring to the calf, a short shoulder cape, a high bone-white neckcloth, two crossed belts holding wooden stakes, black fitted breeches, black leather gloves and tall silver-buckled boots",
+"palette": [
+[
+"bottle green",
+"#20392f"
+],
+[
+"bolt silver",
+"#bcc4cb"
+],
+[
+"bone white",
+"#ebe4d2"
+]
+],
+"kit": "a compact black repeating crossbow with folding bow arms, a case of silver bolts, wooden stakes and a small iron lantern",
+"variant": "folding repeating crossbow with silver bolts",
+"work": "mining: cuts coal at the deep face and fills the carts",
+"heritage": "european",
+"skin": "fair",
+"dress": "eastern"
+},
+"easterner-man/crossbow-1": {
+"kind": "merc",
+"job": "Crossbow (Ranged fighting style)",
+"id": "crossbow-1",
+"name": "Japanese vampire hunter",
+"archetypeFamily": "heartless sellsword",
+"twist": "A brooding, handsome Japanese vampire hunter in a long coat who takes any night contract and loads his arbalest with stakes.",
+"personality": "brooding, cold, patient, mercenary, precise",
+"expression": "a cool, level stare with a faintly unimpressed mouth",
+"face": "a Japanese face with fair skin, a sharp lean jaw, high flat cheekbones, a narrow straight nose and thin straight dark brows; flat narrow dark brown single-lidded eyes; glossy straight black hair with a short blunt fringe across the brow, tied in a low tail at the nape",
+"body": "hunk",
+"bodyText": "broad fair-skinned chest and shoulders, defined abs, a narrow waist and long, strong thighs",
+"mark": "",
+"heightCm": 182,
+"bulge": "large",
+"clothingFamily": "revealing",
+"clothingSubtype": "open long coat over a bare chest",
+"clothes": "a long dusk-blue coat with a high turned-up collar and wide Eastern sleeves, worn wide open over his bare chest and abs and falling behind his legs, a narrow leather strap of small glass vials crossing his chest, garlic-white cloth wraps on both forearms, fitted rust-brown wool breeches, a plain dark leather belt with nothing hanging from it, and knee-high black boots",
+"palette": [
+[
+"dusk blue",
+"#2f4470"
+],
+[
+"rust brown",
+"#8a4a2c"
+],
+[
+"garlic white",
+"#eee8d8"
+]
+],
+"kit": "a heavy long-stocked arbalest with a steel bow, a quiver of sharpened wooden stakes and small vials of holy water",
+"variant": "stake-loaded arbalest",
+"work": "Survival: hunts deer and boar for the camp kitchen",
+"heritage": "japanese",
+"skin": "fair",
+"dress": "eastern",
+"lowerGarment": "fitted rust-brown wool breeches"
+},
+"southerner-man/two-handed-heavy-4": {
+"kind": "merc",
+"job": "Two-handed heavy (Melee fighting style)",
+"id": "two-handed-heavy-4",
+"name": "Desert oath-bound rune knight",
+"archetypeFamily": "loyal retainer",
+"twist": "A faithful, massive Desert rune knight whose oath to his prince glows in runes along his arms and twin-crescent axe.",
+"personality": "faithful, steady, dignified, watchful, quiet",
+"expression": "calm and unwavering, chin raised",
+"face": "a Desert face, deep warm brown skin, a high-bridged nose, deep-set unwavering brown eyes, a cleanly shaved head, a thick black curled moustache, a gold ring in one ear",
+"body": "bara",
+"bodyText": "tall sculpted bara build, broad shoulders and a huge chest, heavy arms",
+"mark": "",
+"heightCm": 187,
+"bulge": "none",
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "sleeveless rune-carved half-plate",
+"clothes": "a sleeveless night-indigo steel half-plate moulded to his huge chest and abs and buckled shut at both sides, bands of carved runes glowing turquoise across the breastplate, crescent-shaped plates over both shoulders, thick bare arms with lines of glowing turquoise runes from shoulder to wrist, open steel wrist guards, a flat white-jade cloth belt, full white-jade trousers and tall indigo boots",
+"palette": [
+[
+"night indigo",
+"#202a5c"
+],
+[
+"rune turquoise",
+"#38d6cc"
+],
+[
+"white jade",
+"#dfeee0"
+]
+],
+"kit": "a long-hafted great axe with twin crescent blades back to back, turquoise runes glowing along the steel and haft",
+"variant": "rune-carved twin-crescent great axe",
+"work": "Leadership: drill trainer of the gate guards",
+"heritage": "desert",
+"skin": "brown",
+"dress": "eastern"
+},
+"dragonkin-man/holy-3": {
+"kind": "merc",
+"job": "Holy (Spirit fighting style)",
+"id": "holy-3",
+"name": "Dragonkin fallen paladin",
+"archetypeFamily": "penitent",
+"twist": "A remorseful dragonkin fallen paladin in tarnished gold who shields the weak with dimmed light and never forgives himself.",
+"personality": "remorseful, gentle, steadfast, protective, humble",
+"expression": "a grave, soft gaze with lowered brows and a sorrowful half-frown",
+"face": "matt black scales with a pale gold lower jaw and throat, a straight, deep, noble snout, a heavy smooth brow, thick plain dark horns swept back, the right one snapped short, smooth sides to his head, no ears, a fine row of pale-gold-edged scales along the cheekbones, warm downcast gold eyes; no head hair: smooth black scales over his crown between the horns",
+"body": "bara",
+"bodyText": "broad, heavy bara build, huge shoulders and thick arms, sculpted abs, matt black scales all over, a broad pale-gold scaled chest and belly, a long black tail with blunt gold spikes",
+"mark": "",
+"heightCm": 192,
+"bulge": "none",
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "tarnished gold full plate with a cracked halo",
+"clothes": "once-splendid full plate in tarnished gold, dulled and scratched, a deep breastplate and belly plates moulded to his broad chest and abs and buckled shut, great rounded shoulder plates, a cracked golden halo ring fixed upright behind the collar, a torn sorrow-green half-cape, a plain oat rope tied round the waist, heavy greaves, one gauntlet on the right hand and the left hand bare",
+"palette": [
+[
+"tarnished gold",
+"#98773a"
+],
+[
+"sorrow green",
+"#3f5f52"
+],
+[
+"undyed oat",
+"#d8ccb0"
+]
+],
+"kit": "a broad round shield of dimmed amber light with fine cracks running through it, raised from his bare left palm",
+"variant": "dimmed light shield",
+"work": "Doctor: cleans and binds wounds in the infirmary and sits with the patients through the night"
+},
+"southerner-woman/single-weapon-2": {
+"kind": "merc",
+"job": "Single weapon (Melee fighting style)",
+"id": "single-weapon-2",
+"name": "Tribal broken-sun paladin",
+"archetypeFamily": "haunted veteran",
+"twist": "A solemn Tribal fallen paladin with a cracked sun disc who carries her broad blade in penance and refuses all thanks.",
+"personality": "solemn, quiet, watchful, self-reliant",
+"expression": "a level, faraway gaze with a closed mouth",
+"face": "a Tribal face, deep warm brown skin, high wide cheekbones, a broad nose, full lips, dark heavy-lidded eyes, close-cropped tight black curls",
+"body": "curvy",
+"bodyText": "an hourglass figure, a full bust, a clear waist, round hips; deep warm brown arms and legs",
+"mark": "",
+"heightCm": 175,
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "one-sleeved mail with a cracked sun disc and torn tabard",
+"clothes": "a graphite mail hauberk close over the chest and belly, one arm in a full mail sleeve and the other bare to the shoulder, a large cracked sun disc of dulled gold strapped across the breast, a faded sun-red half-tabard torn off at the knee, a broad leather girdle with gold studs, a single gold shoulder plate with its rays snapped short, dark breeches and iron-shinned boots",
+"palette": [
+[
+"graphite",
+"#4a4a50"
+],
+[
+"dulled gold",
+"#b8923f"
+],
+[
+"faded sun-red",
+"#b5533f"
+]
+],
+"kit": "a broad leaf-shaped short sword with a small sun on the pommel and a hide-wrapped grip, its golden light nearly gone",
+"variant": "sun-pommelled leaf blade",
+"work": "crafting: carves wooden bowls and tool handles in the workshop",
+"heritage": "tribal",
+"skin": "brown",
+"dress": "orcish"
+},
+"dragonkin-man/single-weapon-3": {
+"kind": "merc",
+"job": "Single weapon (Melee fighting style)",
+"id": "single-weapon-3",
+"name": "Dragonkin red mage duellist",
+"archetypeFamily": "free spirit",
+"twist": "A carefree dragonkin red mage in a feathered hat who duels with a rapier, throws fire and heals the loser afterwards.",
+"personality": "carefree, cheerful, restless, quick-witted, brave",
+"expression": "a wide, easy grin with bright, laughing eyes",
+"face": "glossy jade-green scales with a pale mint lower jaw and throat, a long, slim, tapering snout, a short windswept fan frill behind each jaw, fine brow ridges, bright laughing blue eyes with slit pupils, slim pale horns, rapier-straight, polished and raked back; no head hair: smooth jade scales over his crown between the horns",
+"body": "hunk",
+"bodyText": "tall hunk build, broad shoulders, a firm chest and flat abs, long legs, glossy jade-green scales all over, a pale mint scaled chest and belly, a slim jade-green tail with a small fin tip",
+"mark": "",
+"heightCm": 185,
+"bulge": "none",
+"clothingFamily": "skintight",
+"clothingSubtype": "fitted fencing doublet and breeches with a feathered hat",
+"clothes": "a wide scarlet hat set between his horns with one long cream feather curling back, a scarlet leather fencing doublet fitted tight from high collar to hips and closed with saffron cord, a short scarlet cape over one shoulder lined in cream silk, cream gauntlet gloves, slim cream breeches fitted to the thigh, a narrow saffron belt and tall scarlet boots with turned-down tops",
+"palette": [
+[
+"mage scarlet",
+"#c8202f"
+],
+[
+"feather cream",
+"#f6ead0"
+],
+[
+"wanderer saffron",
+"#efb02e"
+]
+],
+"kit": "a slim swept-hilt rapier with a gilded basket, a dancing orange flame and a soft white-green healing light",
+"variant": "swept-hilt rapier with fire and healing",
+"work": "Tailoring: stitches and mends the company's leather jerkins and cloaks at the needle bench"
+}
+}

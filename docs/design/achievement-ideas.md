@@ -1,6 +1,6 @@
 # Achievement ideas
 
-**Ideas for later, nothing here is accepted (2026-12-28, D-1103 point 3265).** They were proposed as epithets (E-0712) and turned down there; the designer: "the rest just put in a new document, achievement ideas, for later." All are *Claude's drafts*, names too. The goals are the achievements for now ([goals.md](goals.md), D-1103 point 2992), so these wait until achievements come up again. The accepted epithets: E-0712.
+**Ideas for later, nothing here is accepted (2026-12-28, D-1103 point 3265).** They were proposed as epithets (E-0712) and turned down there; the designer: "the rest just put in a new document, achievement ideas, for later." All are *Claude's drafts*, names too. The goals are the achievements for now ([goals.md](goals.md), D-1103 point 2992), so these wait until achievements come up again. The accepted epithets: [epithets.md](epithets.md).
 
 ## Moments
 
@@ -95,3 +95,20 @@ From the first list, too common for epithets.
 | Shames Them All | Did more work in a week as a thrall than any merc in the fort |
 | One Look | Kept ten thralls in line as the only one watching them |
 | Sweet Talker | Won a captive of 4★ or more over as a merc in a single week |
+
+## From the fourth list
+
+| Name | Deed |
+|---|---|
+| Still Not a Fighter | Won five Nightmare quests without ever having a fighting skill |
+| Still Pretty | Talked their way through a Nightmare Negotiation check with a 5★ injury to the face |
+| the Long Way Home | Ran away, was brought back, and later felled a Nightmare boss for the company |
+| Off the Chain | Was a thrall, was won over as a merc, then felled a Nightmare boss |
+| Nothing to Lose | Won a Nightmare quest in their first week as a thrall |
+| the Chain Gang | Won a Nightmare quest as the only merc, with two thralls beside them |
+| Old Score | Felled a Nightmare boss of the same enemy type that once gave them a 5★ injury |
+| Empty Stomach | Won a Nightmare quest in their second week without food, one week before they would have left |
+| Every Bone | Has had a 5★ injury to the arm, the leg, the head, the face and the chest |
+| the Jinx | Went on five quests in a row that were all lost |
+| Never Too Late | Went on their first quest after ten years at home, a Nightmare, and won it |
+| Walk It Off | Did the best week’s work in the whole fort while carrying two injuries |
