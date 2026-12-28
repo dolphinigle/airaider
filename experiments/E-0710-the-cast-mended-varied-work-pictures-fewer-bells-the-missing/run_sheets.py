@@ -1,9 +1,9 @@
 """The whole sprite run (the designer: "go ahead and do the sprite run"). Each sheet's prompt and inputs are made just before it is drawn and its copies cleared after.
-  ROUND=x python3 -B sheetplan.py ; ROUND=x python3 -B run_sheets.py WIDTH [N]     N = only the first N (a test)
+  ROUND=x python3 -B sheetplan.py ; ROUND=x python3 -B run_sheets.py WIDTH [N]     N = only the first N (a test), or a JSON list of ids
 Order: mercs, combat thralls' splashes, their sheets, work thralls. Log raw/run.log. Starts nothing new at 90% of the Codex week, under 5 GB of disk, or once raw/sp/STOP exists; run it again to go on."""
 import json,os,sys,random,shutil,subprocess,threading,time,glob,re
 from concurrent.futures import ThreadPoolExecutor
-ME=os.path.dirname(os.path.abspath(__file__)); W=int(sys.argv[1]); N=int(sys.argv[2]) if len(sys.argv)>2 else None; HOLD={'dragonkin-woman/single-weapon-2','easterner-woman/survival-4','northerner-man/two-handed-graceful-4','catkin-man/weapon-and-shield-3'}   # wait for the designer's pick
+ME=os.path.dirname(os.path.abspath(__file__)); W=int(sys.argv[1]); X=sys.argv[2] if len(sys.argv)>2 else ''; N=int(X) if X.isdigit() else None
 P=json.load(open(ME+'/raw/plan.json')); first=P['ready'][0]; json.dump([first],open(ME+'/raw/one-sheet.json','w'))
 G={'__name__':'pilot_sheets','__file__':ME+'/pilot.py'}; sys.argv=['pilot.py','sheet','list',ME+'/raw/one-sheet.json']; exec(compile(open(ME+'/pilot.py').read(),ME+'/pilot.py','exec'),G); T,ART,W7,V6=G['T'],G['ART'],G['W7'],G['V6']
 STOP=ME+'/raw/sp/STOP'; os.path.exists(STOP) and os.remove(STOP); LK=threading.Lock(); LG=threading.Lock(); bad=[]; n=[0]; run_bad=[0]
@@ -35,8 +35,8 @@ def watch():
         except Exception as e: log('no reading',repr(e))
         time.sleep(240)
 threading.Thread(target=watch,daemon=True).start(); r=random.Random(3420); mix=lambda L:(r.shuffle(L),L)[1]; th=lambda i:'/thrall-' in i; new={os.path.basename(f)[:-4].replace('~','/') for f in glob.glob(W7+'/prompts/*.txt')}; new={i for i in new if i in ART}
-rd=[i for i in P['ready'] if i not in HOLD]; Q=[(sheet,i) for i in mix([i for i in rd if not th(i)])]+[(spl,i) for i in mix(P['splash'][:])]+[(sheet,i) for i in mix([i for i in rd if i in new and th(i)]+P['splash'])]+[(sheet,i) for i in mix([i for i in rd if th(i) and i not in new])]
-Q=Q[:N]; log('START',len(Q),'pictures, width',W)
+HOLD=set(json.load(open(ME+'/raw/hold.json'))) if os.path.exists(ME+'/raw/hold.json') else set(); rd=[i for i in P['ready'] if i not in HOLD]; Q=[(sheet,i) for i in mix([i for i in rd if not th(i)])]+[(spl,i) for i in mix(P['splash'][:])]+[(sheet,i) for i in mix([i for i in rd if i in new and th(i)]+P['splash'])]+[(sheet,i) for i in mix([i for i in rd if th(i) and i not in new])]
+Q=[(sheet,i) for i in json.load(open(X))] if X and N is None else Q[:N]; log('START',len(Q),'pictures, width',W)
 for k in (1,2):
     with ThreadPoolExecutor(W) as ex: list(ex.map(lambda q:q[0](q[1]),Q))
     if os.path.exists(STOP) or not bad: break

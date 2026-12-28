@@ -3,7 +3,7 @@ import sys, json, tiers4_zoom as Z
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
 def one(a):
-    i, k, t = a; m = Image.open(f'raw/beast/pics/{i}.png').convert('RGB'); w, h = m.size; x = (k % 4) * .24; y = (k // 4) * .33; p = f'{Z.W}/{i}-c{k}-{t}.png'
+    i, k, t = a; m = Image.open(Z.B + f'pics/{i}.png').convert('RGB'); w, h = m.size; x = (k % 4) * .24; y = (k // 4) * .33; p = f'{Z.W}/{i}-c{k}-{t}.png'
     m.crop((int(x*w), int(y*h), int((x+.28)*w), int((y+.42)*h))).resize((int(.28*w*3), int(.42*h*3)), Image.LANCZOS).save(p)
     r = Z.ask(f'''Read the picture {p}, an enlarged part of an anime-style picture. For every head in it with animal ears or dragon horns that is wholly inside the picture, count the ears (or horns) really drawn. Do not assume the second one; many pictures are faulty. Where only one is drawn, say what is at the other's place. Answer with one JSON line only: {{"heads":[{{"who":"short, with place","count":2,"other":"" or "bare head in full view" or "hidden by hair, hat, a neighbour or the turn of the head"}}]}}''')
     return i, k, t, [(h['who'], h['other']) for h in (r or {}).get('heads', []) if h['count'] == 1], None if r else 'no answer'
