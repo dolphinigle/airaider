@@ -39,8 +39,8 @@ The design of every event: what writes its words, how one is valued against the 
 The rest, *Claude's* unless a point is named:
 
 - **The queue is first come, first shown.** Two that come due in the same week stand in the order of the list above.
-- **What a queued event brings comes with it, never before** (as points 1604 and 1657 have it for rewards): the recruit, the relic, the start of the war itself.
-- **An event whose facts are gone is dropped when its turn comes** (the merc who earned the epithet has left). One that owes the player something is never dropped.
+- **What a queued event brings comes with it, never before** (the designer, point 3435: "yes for queued events, the effect waits"): the recruit, the relic, the start of the war itself.
+- **A queued event whose facts are gone by its turn** is rare and out of scope (point 3435); the builder does whatever is simplest.
 - **After an event that lasts several weeks, the next week has no queued and no random event** (point 1631). A MUST still comes.
 - **The year's first week has none of the three** (point 3419). A MUST that was due comes the week after; the queue waits.
 - **Random events start at Prestige tier 4** (point 1631); MUST and QUEUED from the first week.
