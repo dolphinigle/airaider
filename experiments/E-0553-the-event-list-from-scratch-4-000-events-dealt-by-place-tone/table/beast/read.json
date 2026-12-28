@@ -4,10 +4,7 @@
 [
 {
 "id": null,
-"fault": "No cards were included in the message, so nothing could be checked.",
-"better": "",
-"serious": null,
-"note": "Please send the cards, each with its id, condition, text and effect."
+"error": "No event cards were in the message, only the instructions and the output format. Please send the cards, each with its id, condition, text and effect."
 }
 ]
 ],
@@ -16,34 +13,18 @@
 [
 {
 "ids": [
-"e5475-3",
-"e5475-4"
+"e5461-2",
+"e5461-4"
 ],
-"alike": "Clumsy {B} copies a trick from {A}'s beast handling days and smashes the crockery",
+"alike": "Stubborn contest drags on for hours, neither gives in, and they end as friends",
 "serious": 3
-},
-{
-"ids": [
-"e5460-2",
-"e5460-3"
-],
-"alike": "{A} picks out old, extra-strong beast cages; {B} takes them apart and rebuilds them",
-"serious": 2
-},
-{
-"ids": [
-"e5455-1",
-"e5455-2"
-],
-"alike": "Captives refuse, watch tame {B} do it first like herd animals, then obey",
-"serious": 2
 },
 {
 "ids": [
 "e5469-2",
 "e5469-4"
 ],
-"alike": "Liar {B} sells a false animal ware on {A}'s name; we repay buyers",
+"alike": "Liar sells a fake on {A}'s beast-handler name; buyer finds out, we repay",
 "serious": 2
 }
 ]

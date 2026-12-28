@@ -127,5 +127,71 @@
  "e5462-3": {
   "title": "The Muddy Dog",
   "text": "{A}, who used to handle beasts, brought a huge lost dog into our hall. It was covered in mud, and he had just started to brush it when it shook itself. Everybody had to wash, and our soap is going fast."
+ },
+ "e5450": {
+  "needs": "{A} is a dim merc; {B} is a thrall who was a beast handler",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "personality",
+    "u": "A",
+    "is": "dim"
+   },
+   {
+    "t": "kind",
+    "u": "B",
+    "is": "thrall"
+   },
+   {
+    "t": "past",
+    "u": "B",
+    "is": "beast handler"
+   }
+  ],
+  "general": "The thrall knows everything about animals, the merc believes every word, and little work gets done.",
+  "effect": "{A} works less this week",
+  "does": [
+   {
+    "t": "work",
+    "who": "A",
+    "by": "down"
+   }
+  ]
+ },
+ "e5450-1": {
+  "title": "Never Overtake a Snail",
+  "text": "{B}, a thrall who used to handle beasts, told {A} that it is rude to overtake a snail. {A}, a bit dim, met one while carrying bricks, and walked behind it all day. His work is not done.",
+  "sprites": {
+   "A": "idle",
+   "B": "talk"
+  }
+ },
+ "e5450-2": {
+  "title": "A Towel for the Ducks",
+  "text": "{B}, once a beast handler and now our thrall, told {A} that ducks catch cold if nobody dries them. {A} is a little dim, and she stood by the pond with a towel all week instead of working.",
+  "sprites": {
+   "A": "idle",
+   "B": "talk"
+  }
+ },
+ "e5450-3": {
+  "title": "Candles for the Moles",
+  "text": "{B}, who tamed beasts before she was a thrall, told {A} that moles are afraid of the dark. {A} is a bit simple, so he kept a candle burning on every molehill, and had no time to work.",
+  "sprites": {
+   "A": "idle",
+   "B": "talk"
+  }
+ },
+ "e5450-4": {
+  "title": "The Donkey's Turn to Rest",
+  "text": "{B}, a thrall and former beast handler, told {A} that donkeys expect to take turns. {A} is a little slow, so she pulled the cart every second trip while the donkey rested. Half her loads are still waiting.",
+  "sprites": {
+   "A": "idle",
+   "B": "talk"
+  }
  }
 }
