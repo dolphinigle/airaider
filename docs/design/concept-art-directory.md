@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 3 | 0 | 116 | 12 | 7 | 43 | 181 |
+| 2 | 0 | 116 | 12 | 8 | 43 | 181 |
 
 ## Starting the game
 
@@ -237,8 +237,8 @@
 | Done | A faction's marks | Banner, seal and paper for each of the nine | `screens/quest-1-selection.jpg`, `screens/building-13-embassy.jpg` | The nine marks in full colour are accepted (pt 2714) | Embassy.tsx:20, boardBits.tsx:24 |
 | In other work | In debt or out of favour | What a faction does then |  | Events with pictures (E-0553); a small mark on the Factions screen | events/data.ts:269 |
 | In other work | Between the factions | War, alliance, trade war, cold war: what is on and what is coming |  | 330 events with pictures (E-0553); a small mark on the Factions screen | factions/relations.ts:22 |
-| **To do** | Envoys | A man and a woman for each faction, who bring its quests | `quest/snow-wastes/snow-wastes-1-faction-envoy.jpg` | Eighteen units, splash and sprites: started (pt 3484, E-0725, FT-135) | factions.ts |
-| **To do** | Faction leaders | Nine named rulers |  | Started (pt 3484, E-0725) | factions.ts |
+| **To do** | Envoys and homes | For each faction its home, for the Embassy's screen, and a man and a woman who bring its quests | `quest/snow-wastes/snow-wastes-1-faction-envoy.jpg` | Nine homes; eighteen envoys, a cut-out splash and sprites: started (pt 3493, E-0725, FT-135) | factions.ts |
+| Later | Faction leaders | Nine named rulers |  | Not now (pt 3493); a kind of unit of their own is FT-042 | factions.ts |
 
 ## Pictures inside the game, drawn in other work
 
