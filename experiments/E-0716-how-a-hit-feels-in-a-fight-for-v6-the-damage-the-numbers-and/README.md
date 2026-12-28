@@ -75,3 +75,17 @@ Page: https://claude.ai/artifact/8sc2ed97FPHdtT79cC3rNg (slug `3fc0bf03-f429-4bd
 - Magenta is safe here only because the art is three flat colours that are snapped afterwards; painted cut-outs keep native transparency.
 
 **Only the border (point 3344):** the burst of `fx-frost-3` was "bad": Codex draws what comes in from the edges, Godot does everything on the enemy. `fx-frost-4` has the right place (62% of the picture open, the middle two thirds empty, all four edges covered) but read as a comic burst; `fx-frost-5`, "the edges of the wide screen freeze over in an instant", is in the page (Haiku in the fight: frost, 85%, against 70%). It clips the far-right waiting archer and the end of its health bar.
+
+**As light as the spikes, no outlines (point 3348):** `live/density.py` measures a border (`raw/refs/spikes-only.png` by `live/spikes-only.cjs` is the target).
+
+| Picture | Covered | At the very edge | Separate pieces | Reads as |
+|---|---|---|---|---|
+| Physical's spikes, the target | 25% | 47% | 60 | |
+| `fx-frost-5` | 38% | 99% | 1 | frost |
+| `fx-frost-6`, the spikes attached "only for density" | 21% | 51% | 49 | lightning, 80%: the attachment pulled it to thin streaks |
+| `fx-frost-7`, density in words, "a white lit side and a blue shaded side" | 12% | 39% | 37 | frost, 90%, too thin |
+| `fx-frost-8`, bigger pieces, "about a third" asked for, a black side on many | 27% | 64% | 51 | frost, 85%; in the page |
+
+- **For the other elements:** start from `prompts/fx-frost-8.txt`, attach nothing, ask for a third to get a quarter.
+
+**Back to the spikes for every type (point 3351):** "the physical one is still better ... use the physical just color it". The drawn Frost borders are turned down (`raw/fx-turned-down/`, `raw/pics/fx-frost-*.png`); the page shows the same spikes in the six types' colours.
