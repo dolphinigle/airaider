@@ -36,7 +36,7 @@ W = {  # where we stand in each picture
 O2 = ['kingdom', 'woods', 'jarldom', 'empire', 'isles', 'tribes', 'bazaar', 'throne', 'horde']; R = dict(kingdom=11, woods=9, jarldom=9, empire=9, isles=9)  # the picture's round; 4 for the rest
 NEW = ['woods', 'jarldom', 'empire', 'isles']
 FL = {  # round 3: what each flag shows, left to right, Claude's; the symbol is also the faction's icon in the game
- 'tribes': ['the same wolf, thicker lines', 'the same wolf, one solid shape'], 'bazaar': ['a cat’s face', 'a cat’s eye', 'a key', 'a clawed paw print'],
+ 'jarldom': ['bearded axes', 'double axes', 'broad axes', 'bearded axes with a knot'], 'tribes': ['the same wolf, thicker lines', 'the same wolf, one solid shape'], 'bazaar': ['a cat’s face', 'a cat’s eye', 'a key', 'a clawed paw print'],
  'throne': ['a dragon in a ring', 'a dragon’s wing', 'a winding dragon', 'a horned head from the front'], 'horde': ['a fist', 'two great tusks', 'a handprint', 'a simple tusked skull']}
 def cut(p, n, x):  # flag x of the n in a row, alone, without the white
     i = Image.open(p).convert('RGB'); w, h = i.size
@@ -58,7 +58,7 @@ B0 = '<section><h2>Flags to choose from</h2><p class="c">Under each picture, eve
 for k, o in FL.items():
     p = f'raw/pics/flag-{k}-3.png'
     if os.path.exists(p): B0 += '<div>' + fig(put(p, f'flag3-{k}.webp', 92), N[k] + '. ' + ', '.join(f'{n + 1}: {x}' for n, x in enumerate(o))) + '<div class="ics">' + ''.join(small(cut(p, len(o), n), str(n + 1)) for n in range(len(o))) + '</div></div>'
-B0 += '</div></section><section><h2>Chosen flags</h2><div class="ics">' + ''.join(small(cut(p, 2, 0), n) for n, p in OK) + ''.join(small(cut(f'raw/ref/banner-{k}.png', 1, 0), N[k]) for k in ('jarldom', 'kingdom')) + '</div></section>'
+B0 += '</div></section><section><h2>Chosen flags</h2><div class="ics">' + ''.join(small(cut(p, 2, 0), n) for n, p in OK) + ''.join(small(cut(f'raw/ref/banner-{k}.png', 1, 0), N[k]) for k in ('kingdom',)) + '</div></section>'
 B = B0 + '<section><h2>The nine homes; the last four wait for their flags</h2><div class="two">' + ''.join(fig(put(f'raw/pics/home-{k}-{R.get(k, 8)}.png', f'new-{k}-full.webp', 93), ('NEW: ' if k in NEW else '') + N[k] + ', ' + W[k]) for k in O2) + '</div></section>'
 B += '<section><h2>The envoys: one personality a faction</h2><p class="c">Four men and four women each, with different bodies, faces and hair, and all with this personality and their faction’s colours.</p><dl>' + ''.join(f'<dt>{n}</dt><dd><b>{e(P[k][0])}.</b> {e(P[k][1])}<br>{sw(k, 4)}</dd>' for k, n in F) + '</dl></section>'
 B += '<section><h2>The lady knight, from before</h2><div class="row">' + fig(put('raw/look/kingdom-woman.png', 'screen-kingdom-woman.webp', 88), 'On the faction screen') + fig(put('raw/pics/envoy-kingdom-woman.png', 'envoy-kingdom-woman.webp'), 'Cut out', 'cut small') + '</div></section>'
