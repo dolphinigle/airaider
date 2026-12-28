@@ -32,5 +32,5 @@ for e in MEM:
     r = e['row'] + (f": {e['thing']}" if e['thing'] else '')
     if r != last: last = r; me += f'<h2>{q(last)} <small>{e["star"]}★</small></h2>'
     me += '<div class="four">' + ''.join(f'<article><p class="w">{W[str(c["v"])]}</p><h4>{q(e["head"])}: {q(c["title"])}</h4><p>{q(c["text"])}</p></article>' for c in e['cards']) + '</div>'
-t = open('tiers8-shell.html').read().replace('@MEM@', ('<h2>Pictures so far</h2><div class="two">' + pil + '</div>' + me).replace('{A}', '<b>[Name]</b>').replace('{Difficulty}', 'Hard').replace('{Skill}', 'Cooking')).replace('@M@', str(len(MEM)))
+t = open('tiers8-shell.html').read().replace('@MEM@', ('<h2>The pictures</h2><div class="two">' + pil + '</div>' + me).replace('{A}', '<b>[Name]</b>').replace('{Difficulty}', 'Hard').replace('{Skill}', 'Cooking')).replace('@M@', str(len(MEM)))
 open(P + 'index.html', 'w').write(t.replace('@NEW@', f'<div class="two">{new}</div>').replace('@ALL@', al).replace('@N@', str(n))); print(n, 'new pictures on the page;', miss, 'events without a picture')
