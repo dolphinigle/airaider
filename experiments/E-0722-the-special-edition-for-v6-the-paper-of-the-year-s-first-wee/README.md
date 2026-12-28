@@ -22,12 +22,13 @@ The designer (D-1103 point 3419): the first week of the year has no events; its 
 
 ## The design (*Claude's*, inside points 3425, 3429 and 3434, to be judged)
 
-- **The front is the usual paper.** The middle has a printed headline with the year, the greatest thing of the year large, the four people of the year, the best thing of each season as a small picture, and READ MORE. READ MORE and TO THE HOLD are blocks of black printer's ink with a pointing hand, as old papers have; TO THE HOLD changes so on every week's paper.
+- **The front is the usual paper.** The middle has a printed headline with the year, the greatest thing of the year large, the four people of the year, the best thing of each season as a small picture, and at the foot a merc's comment beside READ MORE (point 3444). READ MORE and TO THE HOLD are blocks of black printer's ink with a pointing hand, as old papers have; TO THE HOLD changes so on every week's paper.
 - **With something unavoidable (a raid, a debt collected, an escape):** it has the main story's place, as in any week, and the year is a band under it: headline, READ MORE, the four people.
-- **The year's page scrolls to the right** (wheel, drag, arrow keys, the two hands, a press on a season). First the four people and six numbers; then a column a week: its event large, its small news under it with their pictures and whole texts; a week without an event gives the large place to its rarest small news. A press on a story opens it large. The first year has 11 weeks, since the game opens in the second week of spring.
+- **The year's page scrolls to the right** (wheel, drag, arrow keys, the two hands, a press on a season). First the four people and six numbers; then a column a week: its event large, its small news under it by picture and title only (point 3440), and a line for each quest done with what it paid, or Lost; a week without an event gives the large place to its rarest small news. A press on a story opens it large. The first year has 11 weeks, since the game opens in the second week of spring.
 - **People of the year,** by a plain count: most foes beaten, most goods made, most levels gained, most wounds.
 - **Nothing new to draw or write for the game.** "The first win at each difficulty", "a new building stands", "a merc joins", "the first time we beat each enemy" and the rest are small news in the final list already.
-- *In the mock only:* names, numbers, which week has what; "Raid Beaten", "The Lucky Boot" and "New Friends" on the front are not in its year; the front's week tiles show four weeks a season (the accepted paper's; the year stays 12, point 3415).
+- **Figures stand a little outside their picture** at its bottom left (point 3441), in the mock; the painted fronts still have them inside.
+- *In the mock only:* the small news' titles are stand-ins (the list's are being rewritten); names, numbers, which week has what; "Raid Beaten", "The Lucky Boot" and "New Friends" on the front are not in its year; the front's week tiles show four weeks a season (the accepted paper's; the year stays 12, point 3415).
 
 ## Result
 
@@ -35,3 +36,4 @@ The designer (D-1103 point 3419): the first week of the year has no events; its 
 - **`special-2`:** the year whole in the paper's middle, without a button; overtaken by READ MORE before it was shown.
 - **`front-1` and `inside-1`: "looks good", with changes (point 3429):** no ribbon, no plaques, the people on the front, and the page to scroll through everything.
 - **`front-2`, `raid-1` and the scrolling page,** waiting for the designer. 42 stories, every week fits its column, no broken picture, every button works. Haiku: the raid front clean; the figures with their white edge look like stickers (the accepted paper's way, point 2056).
+- **Round 3:** the front accepted (point 3440). The year's page redone: titles only, quest lines, figures outside the pictures; `front-3` and `raid-2` add a merc's comment (points 3444, 2017; `merge3.py`). Every week fits (551 to 796 of 800 px), no broken picture, both tabs work. Haiku: every word right, no seams; two small figures looked too young and were swapped.
