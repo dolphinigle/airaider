@@ -36,8 +36,17 @@ One pupil at a time in each building, a lesson 1 to 4 weeks, so the place is the
 5. "Is it still running, and can I change it?"
 The teacher is hardly a choice: the game fills in a good one, the player swaps them.
 
-Proposed: everybody in rows like the Roster, each skill showing now and how far it could go (3 > 8); a press on one fills in the whole lesson at the right.
+### The mock (point 3417: one menu, both buildings), waiting for the designer
+
+`python3 mock/pack.py` builds `raw/play/` (code: `mock/play/`; people, faces and icons from E-0720's mock); `node mock/shot.cjs raw/play raw/shots mock/steps.json` shoots and measures ten states. All *Claude's* design:
+
+- **Everybody in rows like the Roster;** each skill shows its level and how far a lesson could take it (6 > 11), faint when nobody can take it further (hover says why). The best lesson of a person is green, and the list is in order of what is most worth it: gain in work a week, their main skill x 3, a fighting skill x 2.
+- **A skill pressed** lists only that skill, who would end highest first, each with weeks and teacher.
+- **A press on any of them fills in the whole lesson:** goal, teacher, weeks, whose work stops. The teacher taken first goes furthest, then is quickest, then has no job, then is the least skilled. Teacher and goal can be changed. On opening, the best lesson for a free building is already filled in.
+- **The two buildings top right:** who learns, how far, weeks; free; or "Not built yet". One pupil each; at tier III a second teacher for the same pupil, for another skill.
+- **Captives** in the same list: Make a thrall, Win over.
+- *Stand-ins:* recruits' Morale and thralls' low Terror raised to about 47, as in a well-fed company; Terror's level table filled in by eye above and below the known rows; the 7-people company at tier I.
 
 ## Next
 
-The designer's word on the wants; then a clickable mock with 50 people; painted only when that works.
+The designer's word on the mock; then it is painted whole, and the end of a lesson goes into the end of week screen (point 3386).
