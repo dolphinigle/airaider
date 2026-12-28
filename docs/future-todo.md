@@ -417,7 +417,7 @@ Claude's idea from the event categories (point 479): a merc's own story turns up
 <!-- moved from NOW.md 2026-11-27 -->
 - Claude's own small debts (not the designer's): with Prestige held below Prestige in use, every cost may read "short of Prestige" (unverified); D-0664's formulas in the open cover buildings only; the GUI check's Reward step still expects the unit card (D-0609); skill names reach the model as game words ("failing Athletics"); rain is still a common recruit remark; the human races never had a browser look or AI samples against their masks (D-0823).
 
-**2026-12-28 (D-1103 point 3312):** the designer, verbatim: "add todo AFTER early access: merc backstory / quests". So a merc gets a backstory, and quests of their own come out of it *(Claude's reading: the two belong together)*. This replaces the "after 1.0" above.
+**2026-12-28 (D-1103 point 3312):** the designer, verbatim: "add todo AFTER early access: merc backstory / quests". So a merc gets a backstory, and quests of their own come out of it; the designer: "yes thats the asme thing". This replaces the "after 1.0" above.
 
 ## FT-046 — Each merc's bedroom, drawn by gpt-image from its Luxury goods
 
