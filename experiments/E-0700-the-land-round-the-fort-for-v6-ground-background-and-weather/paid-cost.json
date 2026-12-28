@@ -1780,5 +1780,77 @@
    "total_tokens": 3576
   },
   "usd": 0.0713
+ },
+ {
+  "id": "paid-marsh2-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1695,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 195
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3650
+  },
+  "usd": 0.0716
+ },
+ {
+  "id": "paid-marsh2-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1736,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 236
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3691
+  },
+  "usd": 0.0718
+ },
+ {
+  "id": "paid-marsh2-behind",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1758,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 258
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3713
+  },
+  "usd": 0.0719
+ },
+ {
+  "id": "paid-marsh2-deep",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1627,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 127
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3582
+  },
+  "usd": 0.0713
  }
 ]

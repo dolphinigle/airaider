@@ -508,6 +508,13 @@ All on Codex, free.
 - **Marsh:** draft P (`new-marsh-p8`) attached, only the mud changed: far land alike at .92 and .94, plants under .3.
 - **Shown:** Taiga J (`new-taiga-c6`), K (`-c5`); Marsh S (`new-marsh-c1`), T (`-c2`). For the full size: in the Taiga the path still runs down through the cut earth, as in the current one; `TRENCH=1` in `cutsplit.py` mends that.
 
+### Round 59: the Taiga's hidden shore, the Marsh T at full size (points 3388, 3389)
+
+- **Taiga L** (`new-taiga-d2`, attached: J, `new-taiga-c6`): "the near shore of the lake is hidden behind tree tops ... water meets only tree tops". Three takes, the shore hidden in all three crops of each; L is the most alike (9 of 10), detail 19.4, plants .6 at most. Waits for the designer.
+- **Marsh T, paid: 4 pictures, $0.29,** none lost: `paid-marsh2-whole` (attached: draft T, `new-marsh-c2`), `-front`, `-behind` (attached: the full-size whole), `-deep` (attached: `deep-marsh2-mended`). About $19.10 of the $80 left. `FULL=1 LOW=782 HIGH=.76 TRENCH=1 NAMES="MWfront MWclose"`; plane `sea=190,700`, `MW-plane1`, `MW-stand2` (37 cut-outs), `LOOSE=1` water lights `MWwater`; the ordinary sky. Deep line 5.6 at 882 (a level seam in the painting's own peat), 4.8 after `wavy.py`. 61 fps.
+- **The belt of reeds behind the path was lost at first:** the mask had taken it as one thing as wide as the picture, so `plane.py hole` cut it out and plain water was painted there. `MW-stand2` is the mask without the pieces wider than half the picture or hidden behind the front; **both `hole` and `lay` must be given that mask.** `scenecheck.py` (new) finds such a loss: scene against painting, 78 before, 17 after.
+- `down.mjs` needs `SEASONS=summer` for a land with one season.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

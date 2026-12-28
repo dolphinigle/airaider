@@ -2,10 +2,10 @@
 id: E-0716
 title: How a hit feels in a fight for v6: the damage, the numbers and the effects (concept art)
 date: 2026-12-28
-status: running           # planned | running | done | abandoned
+status: done
 type: lab
 question: What does a fight in v6 look like at the moments still missing, crit, weak, resisted, a mod broken by an item, the envoy at the start, a quest under a condition?
-verdict:                  # one line, filled in when done: the answer
+verdict: "Crit, health bar, damage types, weak and resisted live (points 3352, 3398); an item breaking a mod, the envoy, Blood Moon and Dread Fog as pictures (point 3403). All accepted."
 decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -110,8 +110,8 @@ Page: https://claude.ai/artifact/8sc2ed97FPHdtT79cC3rNg (slug `3fc0bf03-f429-4bd
 
 ## Where it stands (2026-12-28)
 
-**Accepted (point 3352):** the crit, the health bar that shows what a hit took, the six damage types with their colours. For the builder: `live/page.html` (`inkBurst` the spikes, `bar` the health bar, `draw` the timing).
+**Accepted:** the crit, the health bar, the six damage types with their colours (point 3352); weak and resisted as a ribbon on the number's corner that stacks with a crit (point 3398). Rules: presentation.md "Fights"; stills `docs/img/concept-art/fight-guide/`. For the builder: `live/page.html` (`inkBurst` the spikes, `bar` the health bar, `MARK` and `plate` the ribbon, `draw` the timing).
 
-**Waiting for the designer:** weak and resisted on the live page, https://claude.ai/artifact/8huQdz3czv4Az4CBvBLEuG; and the four pictures (mod broken, envoy, Blood Moon, Dread Fog), https://claude.ai/artifact/8sc2ed97FPHdtT79cC3rNg
+**Accepted (point 3403):** `break-1`, `envoy-2`, `moon-2`, `fog-1`, as `docs/img/concept-art/screens/midquest-12` to `-15`; notes in concept-art.md "The mid-quest screen". Nothing is left here.
 
 **Open for the designer:** should v6 have a condition that makes the squad stronger? Today none does.

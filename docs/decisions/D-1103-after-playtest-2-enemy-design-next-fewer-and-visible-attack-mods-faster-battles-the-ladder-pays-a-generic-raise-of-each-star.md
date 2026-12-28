@@ -6726,23 +6726,37 @@ Next: the remaining concept art (concept-art.md section 7).
 
 3387. **The list of missing jobs is cut from 705 to 357** (2026-12-28, the designer; E-0710). Verbatim: "why are there things like "immortality pill refiner" thats.... idiotic isnt it?" / "yes cut them." Variants of one plain job go (seven kinds of alchemist, twelve ways to be a miner) and so do the silly ones; the 51 of the first list stay. The 348 taken out stand folded at the bottom of the page with what each really is, and a tick brings one back. *Which ones went is Claude's choice* (E-0710 `jobs2/cut.txt`).
 
+3385. **Teaching is its own menu, the teaching screen** (2026-12-28, the designer; E-0720). Opened from the Training Hall and the Exercise Yard (v5's Training Ground and Pit), designed anew because the old one is bad. Verbatim: "teaching ui should be its own menu, the teaching screen. the one from training grounds/training pit. need to be redesignd since the old one is bad."
+
+3386. **A lesson that ends is no popup: it is a part of the end of week screen** (2026-12-28, the designer; E-0720). Verbatim: "the it ends shouldnt be a popup, just part of the end of week screen".
+
+3388. **The Taiga: draft J is the base; the lake's near shore is hidden behind tree tops (2026-12-28, the designer; E-0700).** "taiga J looks fine, but the lake coast should not be visible and hidden behind the tree tops".
+
+3389. **The Marsh is draft T, made at full size on OpenAI (2026-12-28, the designer; E-0700).** "marsh T is good." / "make T into openai thign".
+
 3390. **The Weak / Resist mark goes above the number or at its top right (2026-12-28, the designer, on point 3384's mark).** Verbatim: "try putting the weak etc thing ABOVE the number not under it or diagonally to its top right"; "vbut yes thats close to good". Both are on the live page with a switch (E-0716); which one is the designer's to pick.
 
 3391. **The mark lies diagonally on the number's top right corner (2026-12-28, the designer, on point 3390).** Verbatim: "the top right one should be diagonal, slightly overlapping the damag enumber" Live (E-0716): tilted 23 degrees, its lower end over the last digit's corner, clear of CRIT.
 
 3392. **The designer picked 18 missing jobs** (2026-12-28; E-0710 `jobs2/picks.json`). Verbatim: "i ticked all missing. honestly, not a lot, phew. you did a good job before then". Just one: bullfighter, belly dancer, geisha, tea ceremony master, court hairdresser, blood knight, papermaker, firefighter, item appraiser, arithmetician, card mage, fake hero, saddler, man-at-arms. More: sculptor, valkyrie, drunken master, shopkeeper. The search for missing jobs is closed. Next: how many each, then the tables, then a pilot of 20.
 
-3396. **The mark slopes down to the right (2026-12-28, the designer, on point 3391).** Verbatim: "the diagonal is the wrong way lol" Live (E-0716): like a ribbon across the number's top right corner, 22 degrees.
-
-3385. **Teaching is its own menu, the teaching screen** (2026-12-28, the designer; E-0720). Opened from the Training Hall and the Exercise Yard (v5's Training Ground and Pit), designed anew because the old one is bad. Verbatim: "teaching ui should be its own menu, the teaching screen. the one from training grounds/training pit. need to be redesignd since the old one is bad."
-
-3386. **A lesson that ends is no popup: it is a part of the end of week screen** (2026-12-28, the designer; E-0720). Verbatim: "the it ends shouldnt be a popup, just part of the end of week screen".
-
 3393. **The screen for changing a merc's look must hold everything v5's redraw has** (2026-12-28, the designer; E-0720). E-0719's drawn screen had room for a few short lines only. v5's rules stay: [unit-redraw.md](../design/unit-redraw.md). Verbatim: "is for the merc look thing, half done by another session. pls check v5, theres no way the ui fits for what we  wanted."
 
 3394. **The calendar looks fine; one must also see previous and future things; the events' pictures on it are good** (2026-12-28, the designer; E-0719, E-0720). Not yet accepted as final: the ways to look back and ahead are to be shown. Verbatim: "calendar: looks fine, but have to be able to see previous and future things. adding photo of the events is good."
 
 3395. **The year in review is designed later, on its own** (2026-12-28, the designer). E-0719's picture of it is set aside. Verbatim: "year in review needs its own thing later, we'll do that separatley"
+
+3396. **The mark slopes down to the right (2026-12-28, the designer, on point 3391).** Verbatim: "the diagonal is the wrong way lol" Live (E-0716): like a ribbon across the number's top right corner, 22 degrees.
+
+3398. **Accepted: weak and resisted hits (2026-12-28, the designer, on point 3396).** Verbatim: "looks good. save and record" A green WEAK or red RESIST ribbon across the number's top right corner, on a plain hit or a crit. Rules: presentation.md "Fights"; pictures: `docs/img/concept-art/fight-guide/`. The other pictures of point 3367 (an item breaking a mod, the envoy, Blood Moon, Dread Fog; lessons, year in review, calendar, AI credit) still wait for the designer's word.
+
+3397. **The Beast Handler events are accepted; the polecat is out (2026-12-28, the designer, on the pilot page of E-0553).** Verbatim: "polecat bad, because it "pees". peeing bad. change its concept. no need to check for other similar." then "just check among the new ones" and "the rest are good". The polecat's story and picture are now "The Muddy Dog" (a huge lost dog shakes its mud over everybody); no other of the 144 new stories has anything like it. The 36 events go into the final list and the other 31 pictures are drawn. For later events: no animal that sprays or wets anybody.
+
+3399. **The tier-ups lose their region story (2026-12-28, the designer).** Verbatim: "with the change of making tier up into MINOR events, i think we should lower it to just 1-2 events, and ditch the per region one"; then "you already drew / conceptualized some right? in that case, for the region specific just ditch. for the other one, just put as a variant". Done: the 159 land stories are out of the final list with their chance and their gifts (they stay in E-0553 `table/tiers/all.json`), so no tier-up gives anything, as minor news should. Each keeps its three stories for any fort as variants: men, women, both. The designer had taken the four stories for four events ("no no what i mean is, 1 event has 4 variants. previously for each tier up we have 4 events right?"); it was always one event a tier-up with four variants, the region one the fourth. So it is one event with three variants now; whether a fourth (women × men) is written is asked. One variant is drawn, the third, as for every event (all three for the five of the first demo). Replaces points 3296's and 3305's land story.
+
+3403. **Accepted: the item breaking a mod, the envoy, Blood Moon, Dread Fog; the last screens are another session's (2026-12-28, the designer).** Verbatim: "item breaking mod etc are accepted. other screens are done by a separate sesson" Saved as `screens/midquest-12` to `midquest-15` (concept-art.md, "The mid-quest screen"). The fights are done (E-0716). *Claude's reading:* "other screens" are all of E-0719's: lessons, the year in review, the calendar and AI credit, beside the merc's look (point 3384); its pictures stay there as first tries.
+
+3400. **Two events a tier-up, eight variants (2026-12-28, the designer, on point 3399).** Verbatim: "so what we want now is, for each tier up event, have TWO events, total 8 variants. and reuse as much of the image generated we have". Each of the two minor events has the usual four: men only, women only, men × women, women × men. The first keeps the three stories and the picture there are and gets the missing mixed one; the second is new, with a picture that is there where one fits (the five drawn region ones retold for any fort, older ones whose room is right), else a new one. No region, no gift.
 
 3404. **The new look screen becomes a screen for everything about who a unit is: looks, voice and the rest; to browse or to edit** (2026-12-28, the designer; E-0720). Its name is open ("a Look or Flavor or something screen"). Verbatim: "so new look should be a Look or Flavor or something screen. it covers looks, voice, etc." / "you can use it browse, or to edit" / "pls check v5 about the fields as well as new ones in v6 we might have".
 

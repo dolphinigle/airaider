@@ -114,11 +114,11 @@ N | Time of day on a quest | Morning, noon, dusk, night, outdoors |  | No more c
 D | Curios | What is worked, fought, prayed at or rested at; about 40 kinds | quest/crypt/crypt-2-curio-work-smithing.jpg, quest/snow-wastes/snow-wastes-2-curio-spirit-blessing.jpg, quest/snow-wastes/snow-wastes-3-curio-doctor-recruit.jpg | Missing: a trap, a locked chest, a person in need who turns hostile. No more concept art needed (pt 3308) | stage/assets.ts:17
 N | Elements: six | Physical, fire, frost, lightning, dark, spirit | quest/robbers-woods/robbers-woods-7-fight-magic-fireball.jpg, quest/crypt/crypt-6-fight-magic-frost.jpg, quest/snow-wastes/snow-wastes-8-fight-magic-lightning.jpg, quest/crypt/crypt-7-fight-spirit.jpg | Missing: dark. Not named for the fights (pt 3308); presentation.md has the rules | stage/fx.ts
 N | Statuses on a figure | Six kinds of lasting damage, weakened, stunned, marked, a ward | quest/robbers-woods/robbers-woods-6-fight-magic-blink-two-statuses.jpg | Two are drawn; a sheet of all ten is missing. Not named for the fights (pt 3308); presentation.md has the rules | stage/actor.ts:27, 321
-T | A hit: critical, weak, resisted | The number, its word, the blow and the foe thrown back | | NOW: E-0716 (pt 3308) | stage/beat.ts:18
-T | The envoy at a faction quest's start | The faction's envoy gives the job on the stage and talks with the squad | quest/snow-wastes/snow-wastes-1-faction-envoy.jpg | NOW: E-0716 (pt 3308); the interface over it is missing |
-T | A quest under a condition | Blood Moon, Dread Fog, a region's danger or boon: what it does to the squad and the foes, shown as the quest starts | | NOW: E-0716 (pt 3308) | events/read.ts:170
+D | A hit: critical, weak, resisted | The number, its word, the blow and the foe thrown back | fight-guide/04-crit.jpg, fight-guide/02-weak.jpg, fight-guide/06-crit-resist.jpg | Accepted, live (pts 3352, 3398; E-0716) | stage/beat.ts:18
+D | The envoy at a faction quest's start | The faction's envoy gives the job on the stage and talks with the squad | screens/midquest-13-envoy-speaks.jpg | Accepted (pt 3403, E-0716) | 
+D | A quest under a condition | Blood Moon, Dread Fog, a region's danger or boon: what it does to the squad and the foes, shown as the quest starts | screens/midquest-14-blood-moon.jpg, screens/midquest-15-dread-fog.jpg | Accepted (pt 3403, E-0716) | events/read.ts:170
 N | Elites and enraged bosses | The aura, the glowing weapon |  | Not named for the fights (pt 3308); presentation.md has the rules | stage/actor.ts:290
-T | Battle items at work | An item breaks an enemy's own mod; a potion heals, a bomb bursts, a ward holds | | NOW: E-0716 (pt 3308): the mod breaking first | stage/fx.ts
+D | Battle items at work | An item breaks an enemy's own mod; a potion heals, a bomb bursts, a ward holds | screens/midquest-12-item-breaks-a-mod.jpg | Accepted (pt 3403, E-0716) | stage/fx.ts
 
 ## After a quest
 D | Homecoming | Each merc's XP, a new level or held back by Morale; everything won; the squad at the Gate | loot/quest-end.jpg | | Reward.tsx:120, present/Homecoming.tsx:62
@@ -158,7 +158,7 @@ L | Talk | The AI conversation: the face changes, bubbles, Say or Do; the AI off
 D | The unit card | The small card with its rarity band, everywhere a unit is shown | rarity/rarity-card-*.jpg | | kit/portrait.tsx:101
 N | The unit's card over another screen | Right-click a face anywhere | | It opens the unit's page (Claude's reading) | unitcard.tsx:57
 N | A picture seen whole | A click on a big picture or an event | | The page and the paper do it | zoom.tsx:14
-T | Raising a skill's star | The choice and the moment it happens |  | Wanted (pt 3308) | Merc.tsx:290
+N | Raising a skill's star | The choice and the moment it happens |  | Needs none: the Inventory plays it (pt 3272) | Merc.tsx:290
 T | Changing a unit's look | Its words for looks, poses and voice, the six redraw buttons, the wait |  | All of v5 in it. Mock waits for the designer (E-0720, pts 3384, 3393) | MercArt.tsx:62, 281
 T | New art is ready | Old beside new, every picture; keep one |  | In the same mock (E-0720, pt 3393) | MercArt.tsx:247
 L | Chronicle | The company's bigger moments, season by season | | Later, together as one company history (pt 2879) | Chronicle.tsx:40
@@ -205,7 +205,7 @@ L | Feelings behind a face | Fire for anger, clouds for a dream |  | FT-116, wit
 ## Not in v5, but v6 needs them
 D | The journal (Bestiary) | One book with a bookmark a collection: enemies, locations, curios, relics, events, goods, buildings, characters, traits, items; what is met and what is unknown | screens/journal-1-portraits.jpg, journal-guide/*.jpg | Accepted (pt 3251, E-0708): Portraits painted as the sample, the mock is the UI guide for every other page. Kept from game to game; each option opened by a Prestige building (FT-149; pt 2996) |
 D | Opening story | Why the company wants a name | screens/start-8-opening-story.jpg | A popup with a picture and a few lines. Accepted (pt 2954, E-0694) | 
-T | AI credit | How much is left, buying more, and using it | | Wanted (pt 3308); FT-064, to design first |
+X | AI credit | How much is left, buying more, and using it |  | In another session (pt 3403); FT-064, to design first | 
 N | Loading | What stands on the screen while the game loads |  | Claude's. No more concept art needed (pt 3308) |
 L | The ending | The Prestige that ends the game | | FT-039 |
 

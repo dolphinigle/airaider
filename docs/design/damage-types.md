@@ -43,7 +43,7 @@ Copied from [enemy-types.md](enemy-types.md), which rules. Weak takes twice the 
 - **On a hit:** the trail, the burst and the sparks.
 - **On a crit:** also the coloured comic lines and the edge of the number. The black and white lines and the white digits are the same for every type.
 - **Never colour alone:** where the type matters to a choice (a card, a quest's Weak and Resists), its name or icon is there too.
-- **Not these:** the green Weak and red Resists tabs, the health bars and the damage a merc takes keep their own colours.
+- **Not these:** the green Weak and red Resists tabs and the WEAK and RESIST ribbons on a hit's number ([presentation.md](presentation.md) "Fights"), the health bars and the damage a merc takes keep their own colours.
 
 ## Why these colours
 

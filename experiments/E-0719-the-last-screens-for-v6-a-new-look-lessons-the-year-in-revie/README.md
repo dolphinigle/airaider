@@ -2,10 +2,10 @@
 id: E-0719
 title: "The last screens for v6: a new look, lessons, the year in review, the calendar, AI credit (concept art)"
 date: 2026-12-28
-status: running
+status: done
 type: lab
 question: "What do the last screens of the designer's list look like: changing a merc's look, lessons, the year in review, the calendar, AI credit?"
-verdict:
+verdict: "First tries only: every screen went to another session before it was judged (points 3384, 3403)."
 decisions: [D-1103]
 commit:
 ---
@@ -45,3 +45,7 @@ Page: https://claude.ai/artifact/CwrTd3mJZh6bN8vhW5fDmH (slug `60bd2b45-5095-464
 **Round 1: ten pictures,** 68 to 146 s each, waiting for the designer. Haiku: every word and number right in all ten, everybody a grown adult, nothing garbled or cut off, 7 or 8 of 10 as finished screens. Two were mended by a second edit: `credit-1v2` names its column ("Used this week"), `lesson-3v2` names the skill ("Nature"). Weak points it named: the calendar's numbers have no word "week"; the six small figures under each portrait of `look-2` are small (the magnifying glass is there for them).
 
 **`look-1` and `look-2` are handed over (point 3384):** another session makes the screens for changing a merc's look; this experiment goes on without them.
+
+## Verdict
+
+Handed over whole (point 3403): "other screens are done by a separate sesson". The ten pictures are free to use as a start; none has been accepted.

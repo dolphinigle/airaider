@@ -99,6 +99,7 @@ The designer agreed this on 2026-12-22 (point 2029), after a plain sale to a pro
 - **Then the effect is as big as the star,** in the words too: a few coins or a little beer at 1★, a good price at 2★, a great deal at 3★; a fortune belongs to 4★ and 5★ alone.
 - **4★ and 5★ need something truly big in the story itself:** a creature of legend, a ruler, a war, a disaster, a wonder.
 - **There are no giants in this world** (the designer, 2026-12-23: "giants dont exist in our game"). For something huge and alive use a dragon, a god, a spirit or a great beast. An animal or a plant may still be giant (giant rats).
+- **No animal pees, sprays or wets anybody** (D-1103 point 3397: a polecat that sprayed the room was "peeing", and out). Mud shaken off a coat is fine.
 - **Every star is as good an answer as any other.** Most of a year is 1★ and 2★, and a small event that is well told is what the game lives on.
 - **Sometimes the star is given,** because the game fixes it (a building's step, a job's ordinary and bigger days, the raids). Then find a story of that size.
 
