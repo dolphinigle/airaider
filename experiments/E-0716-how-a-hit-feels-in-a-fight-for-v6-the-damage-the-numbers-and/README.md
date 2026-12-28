@@ -106,6 +106,8 @@ Page: https://claude.ai/artifact/8sc2ed97FPHdtT79cC3rNg (slug `3fc0bf03-f429-4bd
 | Plain | 48 | 96, thrown back further, more sparks | 24, small, the foe does not move |
 | Crit | CRIT 96 | CRIT 192, a bigger burst | CRIT 48, a smaller burst |
 
+**Where the mark stands (point 3390):** "close to good"; under the number is out. The page has a switch: **Above** (over the number, over CRIT on a crit) and **Top right** (beside CRIT, over the number's last digit on a plain hit). The designer picks.
+
 ## Where it stands (2026-12-28)
 
 **Accepted (point 3352):** the crit, the health bar that shows what a hit took, the six damage types with their colours. For the builder: `live/page.html` (`inkBurst` the spikes, `bar` the health bar, `draw` the timing).
