@@ -116,7 +116,7 @@ The country's accepted fort picture, `raw/pics/t-<c>f.png`: the designer, "codex
 - **Hills:** B (`whole-hills5`, from the picked A with a thin front, point 3255); in the scene as a free draft (`sp-hills-front3 -mid3 -far1`, `deep-HI2`). Next, on the designer's go: 5 paid pictures, $0.36.
 - **Waterside:** summer, deep ground and sea cavern at full size (point 3260; `paid-sea-*`; `FULL=1 FARLOW=.36 LOW=783 HIGH=.76 TRENCH=1`, then `blossom.py`), water mask `WAwater`. The sea is one surface to the horizon (point 3264): `WAplane` and `WAstand`, not layers. Left: its other seasons.
 - **Savanna:** I, summer and deep ground at full size (point 3266; `paid-savanna-*`; `FULL=1 FARLOW=.36 LOW=779 HIGH=.76 TRENCH=1`). Left: its other seasons. No pink or purple patches.
-- **Marsh, Tundra, Desert, Volcanic:** drafts shown (point 3267): `new-marsh-1d`, `new-tundra-1d -2c`, `new-desert-1c -2b`, `new-volcanic-1c`; waiting for the pick, then 5 paid pictures each, $0.36.
+- **Marsh, Tundra, Desert, Volcanic:** second drafts shown (points 3291, 3292), from `lipask.py`: Marsh B C, Tundra C D, Desert A to D, Volcanic B C D (files in README round 49); waiting for the pick, then 5 paid pictures each, $0.36, then `plane.py`.
 - **A new land's draft, the quick way (round 48):** layout and accepted concept attached (`prompts/new-desert-1.txt`), then `newfront.py` (the Savanna's proven front) and `prompts/new-desert-1b.txt` (only its material changes), then one edit for tall plants (`-1c`), and water or lava taken out of the middle where there is some (`new-marsh-1c`, `new-volcanic-1c`).
 - `stills.py` makes a country's three page pictures. **A cave under the ground (points 3254, 3260):** `raw/earth/seacave-ask.png`, `prompts/seacave-A.txt`, then the paid pair (deep, cavern) and `joincave.py`; `tall: 1396` in `taiga.js`; all of it under the tenth floor.
 
@@ -133,3 +133,16 @@ Every land: front 1, `close` .5, `mid2` .3, `far` .12. Paint and pay for three l
 **After the cut, look at what the far layer SHOWS, not only for holes (point 3268):** the Hills' was a flat blue sheet behind the valley, "the weird fog". `ownfar.py ask`, one free picture, `ownfar.py lay`; then compare the scene's colours in the opening with the painting's: over 10 steps apart is a haze the designer sees.
 
 **An open sea is never cut into layers (point 3264):** its water seems to fall off an edge. One plane, each row at its own speed, the islands cut out and standing on it: `prompts/WA-isles2.txt`, `WA-beach1.txt`, `sea-plane1.txt`, `standups.py`, `sea()` in `taiga.js`.
+
+## One ground to the horizon (points 3264, 3290): Waterside, Riverlands, Plains, Savanna, and the Marsh when picked
+
+For open water and plains, in place of the three moving layers. Paid layers stay as they are; everything here is free.
+
+1. `plane.py open <page> <P> <L>far.webp <L>mid2.webp <L>close.webp`. If the land ends before the bottom edge where the front hill stood (print the last row of each column), paint it on first (`prompts/SA-under1.txt`).
+2. The mask: `prompts/RV-stand1.txt` on `open-<P>-s.png`; one flat colour a thing. `plane.py hole <P> <mask>`.
+3. The empty ground: `prompts/RV-plane1.txt` on `hole-<P>.png`.
+4. `plane.py lay <page> <P> <plane> <mask> sea=<horizon>,<front>`; horizon = the row where the plain meets the far hills. `standjs.py <P>stand=<P>`; `taiga.js`: `['<L>front', '<P>plane', '<P>stand']`, `sea: [horizon, front]`.
+5. `slide.py`: anything over 20 with a long contact is seen. Cliffs in terraces: near ones from the whole picture, those behind from a picture without the near ones (`back=`), and far hazy cliffs left in the ground picture.
+6. Shots at -320, 160, 320 shown to the cheap look BESIDE the painting, and the Gate view.
+
+Lands of hills, woods and mountains keep the three layers.
