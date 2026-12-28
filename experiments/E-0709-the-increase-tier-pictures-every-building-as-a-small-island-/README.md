@@ -4,7 +4,7 @@ title: The increase-tier pictures: every building as a small island of land, tie
 date: 2026-12-27
 status: running           # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
-question: The one question this answers, ending in a question mark?
+question: Which shape should the increase-tier pictures have, and do they work with the rooms accepted in E-0691?
 verdict:                  # one line, filled in when done: the answer
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
@@ -22,6 +22,8 @@ FT-136: the upgrade screen shows a grand picture for a building's next tier. The
 
 ## Result
 
-**Round 1, the Brewery, WAITING FOR THE DESIGNER.** First try. Haiku beside the smithy's and the tavern's sheets: "same set"; the copper a little shinier, the details a little denser; no people or letters, nothing cut off, each tier richer.
+**Round 2, five shapes of the Brewery, WAITING FOR THE DESIGNER'S PICK** ("can you demo several options. eg one without the buildings, one shaped like a room instaed of building, etc"). `options.py` writes the prompts, same style words and reference: A the building (round 1), B no building, only its things on a piece of ground, C the room as an open box, D the room from the front, 2:1 like the fort's rooms (3:2 sheet), E the main thing alone. One try each, 67 to 97 s. Haiku: all in the accepted style; tier 3 barely richer than 2 in B, 2 than 1 in D and E; no holes from the cutting.
 
-**Next, on their yes:** the table for the other buildings (two or three things a tier, from the rooms' rows), shown before the drawing ([tables.md](../../docs/design/tables.md)). Accepted sheets: Farm, Smithy, Tavern, Embassy. The ten of E-0688 were written from the older concepts (`tiers.txt`), before the rooms were conceived again: *Claude's* proposal is to draw them again with the rest, 48 sheets in all.
+**Round 1, the Brewery.** First try. Haiku beside the smithy's and the tavern's sheets: "same set"; the copper a little shinier, the details a little denser; no people or letters, nothing cut off, each tier richer.
+
+**Next, once a shape is picked:** the table for the other buildings (two or three things a tier, from the rooms' rows), shown before the drawing ([tables.md](../../docs/design/tables.md)). Accepted sheets: Farm, Smithy, Tavern, Embassy. The ten of E-0688 were written from the older concepts (`tiers.txt`), before the rooms were conceived again: *Claude's* proposal is to draw them again with the rest, 48 sheets in all.

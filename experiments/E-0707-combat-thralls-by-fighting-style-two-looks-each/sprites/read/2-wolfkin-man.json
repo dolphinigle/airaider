@@ -1,0 +1,864 @@
+[
+ {
+  "id": "thrall-unarmed-2",
+  "like": [
+   "orc-man/intimidation-4"
+  ],
+  "why": "nearly the same words: pushes his mouth corners up with two fingers",
+  "pose": "sad",
+  "kind": "double"
+ },
+ {
+  "id": "thrall-crossbow-2",
+  "like": [
+   "elf-woman/thrall-spirit-nature-2"
+  ],
+  "why": "nearly the same words: builds a tiny twig bridge for ants",
+  "pose": "leisure",
+  "kind": "double"
+ },
+ {
+  "id": "thrall-draconic-2",
+  "like": [
+   "westerner-man/thrall-draconic-2"
+  ],
+  "why": "nearly the same words: scrubs the dragon's fangs with a bristly brush",
+  "pose": "leisure",
+  "kind": "double"
+ },
+ {
+  "id": "thrall-frost-1",
+  "like": [
+   "catkin-man/unarmed-4"
+  ],
+  "why": "nearly the same words: catches snowflakes on his long tongue",
+  "pose": "leisure",
+  "kind": "double"
+ },
+ {
+  "id": "thrall-lightning-1",
+  "like": [
+   "catkin-woman/lightning-1"
+  ],
+  "why": "nearly the same words: makes a paper frog hop with tiny sparks",
+  "pose": "leisure",
+  "kind": "double"
+ },
+ {
+  "id": "thrall-melee-unorthodox-1",
+  "like": [
+   "westerner-woman/thrall-cooking-1"
+  ],
+  "why": "nearly the same words: dunks gingerbread into a mug of warm milk",
+  "pose": "leisure",
+  "kind": "double"
+ },
+ {
+  "id": "thrall-natural-weapons-1",
+  "like": [
+   "northerner-woman/frost-4"
+  ],
+  "why": "nearly the same words: sucks a frozen cranberry icicle like a sweet",
+  "pose": "leisure",
+  "kind": "double"
+ },
+ {
+  "id": "thrall-weapon-and-shield-2",
+  "like": [
+   "catkin-woman/thrall-intimidation-5"
+  ],
+  "why": "nearly the same words: plays cat's cradle with her knotted cord",
+  "pose": "leisure",
+  "kind": "double"
+ },
+ {
+  "id": "thrall-faith-2",
+  "like": [
+   "wolfkin-man/lore-2"
+  ],
+  "why": "nearly the same words: sleeps with an open book tented over his muzzle",
+  "pose": "rest",
+  "kind": "double"
+ },
+ {
+  "id": "thrall-two-handed-graceful-2",
+  "like": [
+   "westerner-man/firearm-3"
+  ],
+  "why": "nearly the same words: frames his own face between two hands, boasting",
+  "pose": "talk",
+  "kind": "double"
+ },
+ {
+  "id": "thrall-unarmed-1",
+  "like": [
+   "northerner-woman/unarmed-1"
+  ],
+  "why": "nearly the same words: holds up one wrapped finger: one more round",
+  "pose": "talk",
+  "kind": "double"
+ },
+ {
+  "id": "thrall-dual-wield-2",
+  "like": [
+   "orc-man/dual-wield-4"
+  ],
+  "why": "nearly the same words: hooks his falling breeches up with one pick",
+  "pose": "surprised",
+  "kind": "double"
+ },
+ {
+  "id": "thrall-bow-2",
+  "like": [
+   "elf-man/bow-1"
+  ],
+  "why": "nearly the same words: hooks a neck with his bow, knees upward",
+  "pose": "blow",
+  "kind": "double"
+ },
+ {
+  "id": "thrall-dual-wield-2",
+  "like": [
+   "dragonkin-woman/animal-handling-2"
+  ],
+  "why": "nearly the same words: hooks an ankle with the feeding hook, yanks",
+  "pose": "blow",
+  "kind": "double"
+ },
+ {
+  "id": "thrall-single-weapon-1",
+  "like": [
+   "mining-5",
+   "melee-unorthodox-4"
+  ],
+  "why": "both hands stacked atop planted weapon",
+  "pose": "idle",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-dual-wield-2",
+  "like": [
+   "smithing-1",
+   "thrall-magic-5"
+  ],
+  "why": "gear rested on big round belly",
+  "pose": "idle",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-single-weapon-2",
+  "like": [
+   "thrall-melee-5"
+  ],
+  "why": "both arms wrapped round upright club",
+  "pose": "idle",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-firearm-2",
+  "like": [
+   "crossbow-4"
+  ],
+  "why": "armed sentry sniffing the open air",
+  "pose": "idle",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-fae-1",
+  "like": [
+   "thrall-artistry-4"
+  ],
+  "why": "silent wind pipe held against cheek",
+  "pose": "sad",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-fire-2",
+  "like": [
+   "bow-3"
+  ],
+  "why": "cradles a small broken ornamental bird",
+  "pose": "sad",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-dual-wield-2",
+  "like": [
+   "thrall-lore-4"
+  ],
+  "why": "tips drinking mug, nothing left inside",
+  "pose": "sad",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-lightning-1",
+  "like": [
+   "thrall-crafting-1"
+  ],
+  "why": "listlessly turns a wheel by hand",
+  "pose": "sad",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-dark-2",
+  "like": [
+   "thrall-bow-2",
+   "roguery-5"
+  ],
+  "why": "hides eyes behind his own hair",
+  "pose": "sad",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-two-handed-graceful-2",
+  "like": [
+   "two-handed-graceful-2"
+  ],
+  "why": "slumps against his upright sword's hilt",
+  "pose": "sad",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-lightning-2",
+  "like": [
+   "smithing-3"
+  ],
+  "why": "sings into metal hollow, hears echo",
+  "pose": "leisure",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-holy-2",
+  "like": [
+   "holy-3"
+  ],
+  "why": "melts cheese on glowing holy gear",
+  "pose": "leisure",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-unarmed-2",
+  "like": [
+   "cooking-5"
+  ],
+  "why": "juggles small snacks as a trick",
+  "pose": "leisure",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-animal-companion-2",
+  "like": [
+   "two-handed-heavy-1",
+   "tailoring-4"
+  ],
+  "why": "tiny cute headwear for an animal",
+  "pose": "leisure",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-dark-1",
+  "like": [
+   "animal-companion-2"
+  ],
+  "why": "plays a tabletop game against bird",
+  "pose": "leisure",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-fae-2",
+  "like": [
+   "single-weapon-1"
+  ],
+  "why": "ties a feathered fishing fly too",
+  "pose": "leisure",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-bow-2",
+  "like": [
+   "thrall-animal-handling-1",
+   "thrall-survival-1",
+   "thrall-nature-2"
+  ],
+  "why": "braids an ornament into own hair",
+  "pose": "leisure",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-dual-wield-1",
+  "like": [
+   "animal-handling-2",
+   "mining-1"
+  ],
+  "why": "whittles a tiny animal from wood",
+  "pose": "leisure",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-blood-2",
+  "like": [
+   "thrall-athletics-2"
+  ],
+  "why": "scratches tiny picture into a stone",
+  "pose": "leisure",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-single-weapon-1",
+  "like": [
+   "thrall-doctor-4"
+  ],
+  "why": "hums a tune through a comb",
+  "pose": "leisure",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-blood-1",
+  "like": [
+   "thrall-doctor-3"
+  ],
+  "why": "binds a flower stem with thread",
+  "pose": "leisure",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-unarmed-1",
+  "like": [
+   "doctor-2"
+  ],
+  "why": "floats a toy walnut-shell boat again",
+  "pose": "leisure",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-dark-2",
+  "like": [
+   "thrall-intimidation-2"
+  ],
+  "why": "hand shadow puppets of an animal",
+  "pose": "leisure",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-unarmed-1",
+  "like": [
+   "melee-natural-or-beast-3"
+  ],
+  "why": "both bite into a raw onion",
+  "pose": "rest",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-dual-wield-1",
+  "like": [
+   "smithing-5"
+  ],
+  "why": "both gnaw meat off big bone",
+  "pose": "rest",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-dark-1",
+  "like": [
+   "dark-2",
+   "fae-3"
+  ],
+  "why": "asleep beneath his own feathered wings",
+  "pose": "rest",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-fae-2",
+  "like": [
+   "crossbow-3"
+  ],
+  "why": "asleep under cover, feet poking out",
+  "pose": "rest",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-ranged-unorthodox-2",
+  "like": [
+   "thrall-lore-4"
+  ],
+  "why": "sleeps hugging bulky gear like pillow",
+  "pose": "rest",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-animal-companion-1",
+  "like": [
+   "draconic-3"
+  ],
+  "why": "flat on back, beast on top",
+  "pose": "rest",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-elemental-2",
+  "like": [
+   "thrall-lightning-2"
+  ],
+  "why": "sleeps seated, eyes covered, tool in lap",
+  "pose": "rest",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-natural-weapons-1",
+  "like": [
+   "thrall-blood-2"
+  ],
+  "why": "overheated, panting, scooping snow to cool",
+  "pose": "rest",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-weapon-and-shield-1",
+  "like": [
+   "thrall-ranged-3"
+  ],
+  "why": "chews plain bread beside upright weapon",
+  "pose": "rest",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-melee-unorthodox-2",
+  "like": [
+   "ranged-unorthodox-2"
+  ],
+  "why": "eases sore shoulder with metal weapon",
+  "pose": "rest",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-fae-1",
+  "like": [
+   "thrall-smithing-3",
+   "fire-3"
+  ],
+  "why": "sits tending ankle sore from cuff",
+  "pose": "rest",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-lightning-2",
+  "like": [
+   "mining-2",
+   "lore-2"
+  ],
+  "why": "fiddling with belt trinket, speaking low",
+  "pose": "talk",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-single-weapon-1",
+  "like": [
+   "thrall-mining-5"
+  ],
+  "why": "finger sketches plan across own palm",
+  "pose": "talk",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-draconic-2",
+  "like": [
+   "animal-handling-3"
+  ],
+  "why": "hands measure a huge beast's teeth",
+  "pose": "talk",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-frost-1",
+  "like": [
+   "two-handed-heavy-1"
+  ],
+  "why": "arms thrown wide showing huge size",
+  "pose": "talk",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-faith-2",
+  "like": [
+   "holy-2",
+   "animal-companion-2"
+  ],
+  "why": "weighs two things on opposite palms",
+  "pose": "talk",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-elemental-2",
+  "like": [
+   "elemental-2"
+  ],
+  "why": "invites someone to seat beside him",
+  "pose": "talk",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-single-weapon-2",
+  "like": [
+   "thrall-melee-4"
+  ],
+  "why": "reads document aloud at arm's length",
+  "pose": "talk",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-dark-2",
+  "like": [
+   "magic-unorthodox-4"
+  ],
+  "why": "conjured dark beast speaks his words",
+  "pose": "talk",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-dual-wield-2",
+  "like": [
+   "thrall-dual-wield-1",
+   "dual-wield-3"
+  ],
+  "why": "both blades stabbed down into wood",
+  "pose": "angry",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-fae-2",
+  "like": [
+   "fae-2"
+  ],
+  "why": "bites through a thin held strand",
+  "pose": "angry",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-two-handed-graceful-2",
+  "like": [
+   "lore-4"
+  ],
+  "why": "flings handwear down as a challenge",
+  "pose": "angry",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-animal-companion-2",
+  "like": [
+   "thrall-melee-2",
+   "thrall-athletics-4"
+  ],
+  "why": "yanks his own shackle chain taut",
+  "pose": "angry",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-spirit-nature-2",
+  "like": [
+   "thrall-melee-2"
+  ],
+  "why": "strains his body against binding chain",
+  "pose": "angry",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-draconic-2",
+  "like": [
+   "athletics-4"
+  ],
+  "why": "winds a line round his fist",
+  "pose": "angry",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-bow-2",
+  "like": [
+   "lore-1",
+   "smithing-2"
+  ],
+  "why": "silent pointing finger orders you out",
+  "pose": "angry",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-melee-unorthodox-2",
+  "like": [
+   "cooking-1"
+  ],
+  "why": "smacks a heavy bar into palm",
+  "pose": "angry",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-single-weapon-1",
+  "like": [
+   "thrall-weapon-and-shield-2"
+  ],
+  "why": "turns tool's spike forward in menace",
+  "pose": "angry",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-blood-1",
+  "like": [
+   "frost-3",
+   "nature-5"
+  ],
+  "why": "coldly crushes small thing in fist",
+  "pose": "angry",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-dark-2",
+  "like": [
+   "thrall-dark-1",
+   "dark-3"
+  ],
+  "why": "strikes stick down, darkness swells around",
+  "pose": "angry",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-lightning-2",
+  "like": [
+   "intimidation-7"
+  ],
+  "why": "silences a bell with his hand",
+  "pose": "angry",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-fae-1",
+  "like": [
+   "thrall-tailoring-2"
+  ],
+  "why": "levels harmless tool like a blade",
+  "pose": "angry",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-weapon-and-shield-1",
+  "like": [
+   "thrall-athletics-4"
+  ],
+  "why": "same trip over his ankle chain",
+  "pose": "surprised",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-fire-2",
+  "like": [
+   "elemental-2"
+  ],
+  "why": "hugs big orb while clothes tear",
+  "pose": "surprised",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-natural-weapons-2",
+  "like": [
+   "lightning-3",
+   "polearm-4"
+  ],
+  "why": "clings frightened to his own shaft",
+  "pose": "surprised",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-unarmed-2",
+  "like": [
+   "thrall-doctor-4",
+   "thrall-nature-5"
+  ],
+  "why": "grabs falling trousers, same comic panic",
+  "pose": "surprised",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-draconic-2",
+  "like": [
+   "two-handed-heavy-1",
+   "thrall-ranged-2"
+  ],
+  "why": "stands holding up his torn breeches",
+  "pose": "surprised",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-single-weapon-2",
+  "like": [
+   "roguery-1",
+   "thrall-artistry-4"
+  ],
+  "why": "clutches torn cloth round his hips",
+  "pose": "surprised",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-single-weapon-1",
+  "like": [
+   "thrall-two-handed-graceful-2",
+   "mining-4",
+   "cooking-3"
+  ],
+  "why": "clutches ripped top closed at chest",
+  "pose": "surprised",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-fae-2",
+  "like": [
+   "thrall-ranged-2"
+  ],
+  "why": "same single lazy thumbs-up gesture",
+  "pose": "celebrate",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-unarmed-2",
+  "like": [
+   "holy-1"
+  ],
+  "why": "same pecs bouncing in turn joke",
+  "pose": "celebrate",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-natural-weapons-1",
+  "like": [
+   "leadership-5"
+  ],
+  "why": "same body bump with invisible friend",
+  "pose": "celebrate",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-spirit-nature-2",
+  "like": [
+   "intimidation-3"
+  ],
+  "why": "same tender nose rub with animal",
+  "pose": "celebrate",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-weapon-and-shield-2",
+  "like": [
+   "thrall-ranged-3"
+  ],
+  "why": "same armour rung like a bell",
+  "pose": "celebrate",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-throwing-2",
+  "like": [
+   "lightning-4"
+  ],
+  "why": "same toss and behind-the-back catch",
+  "pose": "celebrate",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-fae-1",
+  "like": [
+   "thrall-intimidation-3",
+   "crossbow-3"
+  ],
+  "why": "same showy blowing of many kisses",
+  "pose": "celebrate",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-single-weapon-1",
+  "like": [
+   "thrall-melee-1"
+  ],
+  "why": "same solemn salute, weapon held upright",
+  "pose": "celebrate",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-holy-1",
+  "like": [
+   "fire-3"
+  ],
+  "why": "both draw a candle from wax",
+  "pose": "work",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-bow-2",
+  "like": [
+   "thrall-ranged-2"
+  ],
+  "why": "same no-look trick shot at target",
+  "pose": "work",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-single-weapon-2",
+  "like": [
+   "thrall-dual-wield-2",
+   "thrall-melee-1"
+  ],
+  "why": "same flick knocking rival's weapon away",
+  "pose": "work",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-lightning-2",
+  "like": [
+   "thrall-frost-1"
+  ],
+  "why": "both ring bell, charging one crystal",
+  "pose": "work",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-lightning-1",
+  "like": [
+   "thrall-magic-2"
+  ],
+  "why": "both light small vessel with spark",
+  "pose": "work",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-natural-weapons-1",
+  "like": [
+   "doctor-5"
+  ],
+  "why": "same grab-and-hold headbutt, nothing new added",
+  "pose": "blow",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-unarmed-1",
+  "like": [
+   "thrall-intimidation-2",
+   "thrall-frost-2"
+  ],
+  "why": "same single rising knee strike, plainest",
+  "pose": "blow",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-frost-2",
+  "like": [
+   "thrall-intimidation-2"
+  ],
+  "why": "same upward knee drive, frost aside",
+  "pose": "blow",
+  "kind": "alike"
+ },
+ {
+  "id": "thrall-animal-companion-1",
+  "like": [
+   "animal-companion-3"
+  ],
+  "why": "same arm swing, big cat pouncing",
+  "pose": "blow",
+  "kind": "alike"
+ }
+]

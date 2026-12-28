@@ -19,13 +19,22 @@ ORIGINALS = {'e52cf34a': ('v5-merc-originals', 'Uncut originals of the first mer
              'd3f1c3c5': ('v5-thrall-originals', 'Uncut originals of the first thrall production (E-0530)')}
 
 
+def again(get, tries=6):
+    """One lost download among 150 small ones must not cost the bundle (2026-12-28)."""
+    for i in range(tries):
+        try: return get()
+        except RuntimeError:
+            if i == tries - 1: raise
+            time.sleep(5 * 2 ** i)
+
+
 def bundles(d):
     """The set's downloads: [(name, fetch into a folder)], each about half a GB."""
     if d.get('kind') == 'objects':
         store = Store()
         for i in range(0, len(d['files']), 150):
             def fetch(to, some=d['files'][i:i + 150]):
-                def one(f): q = cold.inside(to, f[0]); q.parent.mkdir(parents=True, exist_ok=True); store.get(f'{V1}objects/{f[1]}', q)
+                def one(f): q = cold.inside(to, f[0]); q.parent.mkdir(parents=True, exist_ok=True); again(lambda: store.get(f'{V1}objects/{f[1]}', q))
                 with ThreadPoolExecutor(4) as pool: list(pool.map(one, some))
             yield str(i), fetch, d['files'][i:i + 150]
         return
