@@ -293,3 +293,17 @@ E-0718 round 4 (point 3355): the designer picked three.
 | They Trust This One | A deceitful person was the envoy who won a faction’s highest favour |
 | Could Have Been Rich | A greedy person won over a 5★ captive as a merc, instead of selling them for a fortune |
 | Let the Others Do It | A diligent person came home from a won Nightmare quest having hit no enemy and passed no check |
+
+## From the ninth list
+
+E-0718 round 5 (point 3356): the designer picked four.
+
+| Name | Deed |
+|---|---|
+| Made a Run for It | A patient person passed an Athletics check on a Nightmare quest: no time to wait, just run |
+| Alone in the Woods | A gregarious person passed a Survival check on a Nightmare quest, with nobody around to talk to |
+| Found Another Way | A stubborn person passed a Crafting check on a Nightmare quest: the first plan did not work, so they made up another |
+| Kept Digging | A fickle person passed a Mining check on a Nightmare quest, and did not stop halfway |
+| the Birds and the Bees | A chaste person passed a Nature check on a Nightmare quest |
+| Dinner Is on Me | A greedy person passed a Cooking check on a Nightmare quest, and gave it all away |
+| One Stitch Will Do | A diligent person passed a Tailoring check on a Nightmare quest, with the least work possible |

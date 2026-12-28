@@ -1,8 +1,8 @@
-"""python3 page.py <out>: the page (index.html + pictures). Data: table/new5.py (round 5; before: new.py to new4.py, whose OLD_LIFE is still open), docs/design/epithets.md, docs/design/achievement-ideas.md"""
+"""python3 page.py <out>: the page (index.html + pictures). Data: table/new6.py (round 6; before: new.py to new5.py, whose OLD_LIFE is still open), docs/design/epithets.md, docs/design/achievement-ideas.md"""
 import sys,re,json,shutil,os,importlib.util
 H=os.path.dirname(os.path.abspath(__file__));R=os.path.join(H,'../..');out=sys.argv[1];os.makedirs(out,exist_ok=True)
 sp=importlib.util.spec_from_file_location('n',H+'/table/new2.py');m=importlib.util.module_from_spec(sp);sp.loader.exec_module(m)
-sp=importlib.util.spec_from_file_location('n3',H+'/table/new5.py');m3=importlib.util.module_from_spec(sp);sp.loader.exec_module(m3)
+sp=importlib.util.spec_from_file_location('n3',H+'/table/new6.py');m3=importlib.util.module_from_spec(sp);sp.loader.exec_module(m3)
 E=open(R+'/docs/design/epithets.md').read()
 have=[]
 for sec,who in (('### Mercs and thralls both',''),('### Mercs only','m'),('### Thralls only','t')):
@@ -11,13 +11,13 @@ for sec,who in (('### Mercs and thralls both',''),('### Mercs only','m'),('### T
         c=[x.strip() for x in l.strip('|').split('|')]
         if l.startswith('| ') and len(c)==4 and c[0] not in('Working name',):
             have.append([c[0].replace('(their core epithet)','(who they are)'),re.sub(r'\*\*.*?\*\*.*','',c[1]).strip().rstrip(':'),who,c[3]])
-assert len(have)==43,len(have)
+assert len(have)==47,len(have)
 old=[];g=None
 for l in open(R+'/docs/design/achievement-ideas.md').read().split('\n'):
     if l.startswith('## '): g=l[3:]
     c=[x.strip() for x in l.strip('|').split('|')]
     if l.startswith('| ') and c[0]!='Name' and len(c)==2: old.append([g,c[0],c[1]])
-new=[['Against their own nature','One for each of the 24 personalities. 13 are agreed. Here are the other 11, each with its own skill check, so no skill comes twice.','',[[g,n,d,w,False] for g,n,d,w in m3.NEW]]]
+new=[['Against their own nature','17 of the 24 personalities have one. Here are the other 7, each with its own skill check. Skills nobody has yet: '+m3.FREE+'.','',[[g,n,d,w,False] for g,n,d,w in m3.NEW]]]
 life=[[b,e,n,d] for b,e,n,d in m.OLD_LIFE]
 N=sum(not x[4] for g in new for x in g[3]);names=[x[1] for a in new for x in a[3]]
 taken={o[1].lower() for o in old}
