@@ -3,7 +3,7 @@ python3 tiers4_zoom.py zoom ID.. : ears, horns, hands, ages on four enlarged qua
 import glob, json, os, re, subprocess, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
-B = 'raw/tiers/all/'; W = tempfile.mkdtemp(); R = {r['id']: r for f in glob.glob('table/art/tu?.jsonl') for r in map(json.loads, open(f))}
+B = os.environ.get('PICS', 'raw/tiers/all/'); W = tempfile.mkdtemp(); R = {r['id']: r for f in glob.glob('table/art/t[uw]?.jsonl') for r in map(json.loads, open(f))}
 def ask(q):
     for _ in range(3):
         o = subprocess.run(['claude', '-p', q, '--model', 'haiku', '--allowedTools', 'Read', '--add-dir', W], stdin=subprocess.DEVNULL, capture_output=True, text=True).stdout; m = re.search(r'\{.*\}', o, re.S)

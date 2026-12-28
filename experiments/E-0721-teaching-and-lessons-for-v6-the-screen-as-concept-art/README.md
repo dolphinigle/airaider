@@ -2,10 +2,10 @@
 id: E-0721
 title: "Teaching and lessons for v6: the screen as concept art"
 date: 2026-12-28
-status: running
+status: done
 type: lab
 question: What does the screen look like on which the player picks who learns, what, and from whom?
-verdict:
+verdict: "The Roster's UI with a lesson in place of the facts: every skill shows how far it could go, one press fills in the whole lesson, four places along the foot. Accepted (point 3424)."
 decisions: [D-1103]
 commit:
 ---
@@ -36,17 +36,30 @@ One pupil at a time in each building, a lesson 1 to 4 weeks, so the place is the
 5. "Is it still running, and can I change it?"
 The teacher is hardly a choice: the game fills in a good one, the player swaps them.
 
-### The mock (point 3417: one menu, both buildings), waiting for the designer
+### Round 1 of the mock: "looks fine" (code: `mock/round1/`)
 
-`python3 mock/pack.py` builds `raw/play/` (code: `mock/play/`; people, faces and icons from E-0720's mock); `node mock/shot.cjs raw/play raw/shots mock/steps.json` shoots and measures ten states. All *Claude's* design:
+One menu for both buildings (point 3417): everybody in rows, each skill with how far a lesson could take it; a press fills in the whole lesson.
 
-- **Everybody in rows like the Roster;** each skill shows its level and how far a lesson could take it (6 > 11), faint when nobody can take it further (hover says why). The best lesson of a person is green, and the list is in order of what is most worth it: gain in work a week, their main skill x 3, a fighting skill x 2.
-- **A skill pressed** lists only that skill, who would end highest first, each with weeks and teacher.
-- **A press on any of them fills in the whole lesson:** goal, teacher, weeks, whose work stops. The teacher taken first goes furthest, then is quickest, then has no job, then is the least skilled. Teacher and goal can be changed. On opening, the best lesson for a free building is already filled in.
-- **The two buildings top right:** who learns, how far, weeks; free; or "Not built yet". One pupil each; at tier III a second teacher for the same pupil, for another skill.
-- **Captives** in the same list: Make a thrall, Win over.
-- *Stand-ins:* recruits' Morale and thralls' low Terror raised to about 47, as in a well-fed company; Terror's level table filled in by eye above and below the known rows; the 7-people company at tier I.
+### Round 2: in the Roster's frame, four lessons at once (points 3420, 3421): "looks good otherwise" (point 3423); a screen of its own, only the UI is the Roster's
+
+`nice python3 mock/pack.py` builds `raw/play/` (code: `mock/play/`, on top of E-0715's own `style.css`); `node mock/shot.cjs raw/play raw/shots mock/steps.json` shoots and measures the states. *Claude's* design:
+
+- **From the Roster as it is:** the bar with its icon filters (and Captives), count, one sort button with its menu; ten-to-a-screen rows with strip, face, level, name, race and gender, workplace; skill tiles with their colours, stars, red at a cap; arrow keys; the right card with strip, painting and name band.
+- **What teaching changes:** a tile says 8 > 11, faint when nobody can take it further (hover says why). No attributes, traits or relic in the row. The sort menu begins with "Most to gain"; the yellow outline, the Roster's mark for what it is sorted by, is on the best lesson. Sorted by a skill: who would end highest comes first.
+- **The right card:** the painting's upper part, then the lesson: skill, goal with minus and plus, what ends the climb, teachers as small rows, weeks, whose work stops, Start. A tile, a row or a free place fills all of it in.
+- **Along the foot the four places:** Training Hall and Exercise Yard, two each: who, what, how far, teacher, weeks; Free; "Not built yet". Both places are open from the start (point 3423). When both are taken, Start becomes "Instead of ..." twice.
+- **Order "most to gain":** gain in work a week, the main skill x 3, a fighting skill x 2. **The teacher taken first** goes furthest, then is quickest, then has no job, then is the least skilled.
+- **Levels are the own ones, without bonuses** (the Roster's rows show the sum): a lesson teaches the own level.
+- *Stand-ins:* recruits' Morale and new thralls' Terror raised to about 47, as in a well-kept company; Terror's level table filled in by eye outside the known rows.
+
+### The painting, `teach-2`: accepted (point 3424)
+
+From the mock (`mock/facts.cjs` shoots it), the painted Roster, Anselm's splash and the fifteen faces; Codex, $0, 93 s. Haiku, against the mock: every name, number and star right. It differs in small signs: no race signs beside the gender, a boot for Arung's Nature, Morale's face for Iwa's Terror, no heart on the hurt. Where the two differ the mock is right. With three teachers the lower part of the card is empty.
+
+## Verdict
+
+Accepted: "yes they look fine. save and record." Pictures: `docs/img/concept-art/teaching-guide/` (`mock/guide.json` shoots the mock's eight); notes: concept-art.md "The teaching screen". A first picture that began from a composition was "really not functional"; the list of what the player wants led to a mock that was right in its idea at once.
 
 ## Next
 
-The designer's word on the mock; then it is painted whole, and the end of a lesson goes into the end of week screen (point 3386).
+The end of a lesson inside the end of week screen (point 3386).

@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 5 | 0 | 109 | 13 | 13 | 39 | 179 |
+| 2 | 0 | 113 | 13 | 13 | 39 | 180 |
 
 ## Starting the game
 
@@ -85,7 +85,8 @@
 | Done | Handlers' Hall (Broker's Hall) | Captives in training, for sale or kept | `screens/building-6-obedience-classroom.jpg` | Requests move to the Contracts Office (FT-125) | Broker.tsx:52 |
 | Done | Training Pit | Lessons, Thrall or Merc | `screens/building-12-training-pit.jpg` |  | Training.tsx:353 |
 | Done | Training Hall | Mercs' lessons: trainee, trainer, skill, weeks | `screens/building-16-training-hall.jpg` |  | Training.tsx:369 |
-| **To do** | Training lessons, the whole of it | Pick the skill, the trainer and the goal, opened from a unit's page; the lesson as it runs and ends |  | Its own menu, the teaching screen; a lesson's end in the end of week report. Mock and picture wait for the designer (E-0720, pts 3385, 3386) | Training.tsx:205, 341 |
+| Done | Teaching | Who learns what from whom: everybody with how far a lesson could take each skill, up to four lessons at once in two buildings | `teaching-guide/01-painted.jpg` and 8 more | Accepted (pt 3424, E-0721); the painting for the look, the playable mock for the rest: https://claude.ai/artifact/LA5hUK5ah2y5QAn9aBCT77 | Training.tsx:205 |
+| **To do** | The end of a lesson | A part of the end of week screen, no popup |  | To do (pt 3386); a first picture on E-0720's page | Training.tsx:341 |
 | Done | War Room | The mix of quests, Hunt for, Do not drop | `screens/building-14-war-room.jpg` |  | Building.tsx:196, 216 |
 | Done | Embassy | Wagons of gifts, nine factions' favour, one's steps; one screen with the factions | `screens/building-13-embassy.jpg`, `screens/building-13-embassy-faction.jpg`, `screens/building-13-embassy-upgrades.jpg` | On paper, one screen with the factions (pt 2715) | Embassy.tsx:123 |
 | Done | Warehouse | What spoils, the relic combinator | `screens/building-5-warehouse.jpg` |  | Building.tsx:428 |
@@ -162,10 +163,10 @@
 | Needs none | Level-ups, training, goods ledger | v5's popup and tabs in the report |  | On the end-of-week screen | Report.tsx:559, 742, 761 |
 | In other work | A new blueprint | What a faction's blueprint opens |  | Comes as an event with its picture (18 in E-0553) | Report.tsx:605 |
 | Done | The paper: quiet week, company week, no events, a story opened |  | `screens/paper-1-quiet-week.jpg`, `screens/paper-2-company-week.jpg`, `screens/paper-3-no-events-week.jpg`, `screens/paper-4-news-popup.jpg` |  | Paper.tsx:38 |
-| **To do** | The paper: the year in review | Once a year: what happened in it, line by line |  | Later, on its own (pt 3395) | Paper.tsx:74 |
+| **To do** | The paper: the special edition | The year's first week: no events, the year before in stories |  | First picture waits for the designer: the special edition of the year's first week (pt 3419, E-0722) | Paper.tsx:74 |
 | Needs none | The paper in summer | The season's mural behind the masthead | `screens/paper-3-no-events-week.jpg` | Autumn, winter and spring are drawn. No more concept art needed (pt 3308) |  |
 | Done | Conditions | What helps or harms the company now, and for how long | `screens/paper-1-quiet-week.jpg` | "This Week" on the paper has them; v5 also has a list of its own. No more concept art needed (pt 3308) | Paper.tsx:236 |
-| Done | Calendar | The year in seasons and weeks, what was and what is known to come | `screens/calendar-*.jpg` | Accepted (pt 3415, E-0720) | Paper.tsx:267 |
+| Done | Calendar | The year in seasons and weeks, what was and what is known to come | `screens/calendar-1-year.jpg`, `screens/calendar-2-past-week.jpg` | Accepted (pt 3415, E-0720) | Paper.tsx:267 |
 | Done | Morale | Every good of every need, who is held back | `screens/mood-1-morale.jpg`, `screens/mood-3-morale-tier-vi.jpg` |  | Needs.tsx:420 |
 | Done | Terror | The same for thralls, Control against Defiance | `screens/mood-2-terror.jpg`, `screens/mood-4-terror-tier-vi.jpg` |  | Needs.tsx:422 |
 
@@ -194,7 +195,7 @@
 | Needs none | The unit's card over another screen | Right-click a face anywhere |  | It opens the unit's page (Claude's reading) | unitcard.tsx:57 |
 | Needs none | A picture seen whole | A click on a big picture or an event |  | The page and the paper do it | zoom.tsx:14 |
 | Needs none | Raising a skill's star | The choice and the moment it happens |  | Needs none: the Inventory plays it (pt 3272) | Merc.tsx:290 |
-| Done | Character: a unit's look, voice and story | Story, voice, portrait and figures, to browse or to edit | `character-guide/*.jpg` | Accepted (pt 3412, E-0720); the clickable mock is the guide | MercArt.tsx:62, 281 |
+| Done | Character: a unit's look, voice and story | Story, voice, portrait and figures, to browse or to edit | `character-guide/01-story.jpg` and 11 more | Accepted (pt 3412, E-0720); the clickable mock is the guide | MercArt.tsx:62, 281 |
 | Done | New art is ready | Old beside new, every picture; keep one | `character-guide/09-old-beside-new.jpg` | Accepted (pt 3412, E-0720) | MercArt.tsx:247 |
 | Later | Chronicle | The company's bigger moments, season by season |  | Later, together as one company history (pt 2879) | Chronicle.tsx:40 |
 | Later | Memorial | Everyone who is gone: who they were, how they went, how long they stayed |  | Later, together as one company history (pt 2879) | Chronicle.tsx:40, Roster.tsx:175 |

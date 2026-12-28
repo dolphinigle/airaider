@@ -68,6 +68,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | **Screens: the calendar (2)**: the year, a past week opened | `screens/calendar-1-year.jpg`, `calendar-2-past-week.jpg` | pt 3415 (pt 3394) | [E-0720](../../experiments/E-0720-the-teaching-screen-for-v6-lessons-at-the-training-hall-and-/README.md), `prompts/calendar-*.txt` | [The last screens](https://claude.ai/artifact/CwrTd3mJZh6bN8vhW5fDmH#calendar), tab Calendar |
 | **Screens: Character, a unit's story, voice, portrait and figures (12 pictures of its mock as the UI guide, nothing painted)** | `character-guide/*.jpg` | pt 3412 (pts 3393, 3404, 3409) | [E-0720](../../experiments/E-0720-the-teaching-screen-for-v6-lessons-at-the-training-hall-and-/README.md) | [The last screens](https://claude.ai/artifact/CwrTd3mJZh6bN8vhW5fDmH#character), tab Character: every page to click |
 | **Screens: the Roster (the painting for the look, 8 pictures of its mock as the UI guide)** | `roster-guide/*.jpg` | pt 3314 (pts 3294, 3298, 3299, 3300, 3306, 3313) | [E-0715](../../experiments/E-0715-the-roster-for-v6-everybody-mercs-and-thralls-on-one-screen-/README.md) | [Roster concept art](https://claude.ai/artifact/6qdnmeSyxj86tiAszExeYQ): the painting and the mock |
+| **Screens: teaching (the painting for the look, 8 pictures of its mock as the UI guide)** | `teaching-guide/*.jpg` | pt 3424 (pts 3385, 3417, 3420, 3421, 3423) | [E-0721](../../experiments/E-0721-teaching-and-lessons-for-v6-the-screen-as-concept-art/README.md) | [Teaching and lessons](https://claude.ai/artifact/LA5hUK5ah2y5QAn9aBCT77): the painting and the mock |
 | **Screens: the title screen (1); a new company (7) and its opening story (1)** | `screens/title.jpg`, `screens/start-1..8-*.jpg` | pt 2954 (pts 2928, 2941, 2943, 2946, 2952) | [E-0694](../../experiments/E-0694-starting-a-new-company-the-first-concept-pictures-the-artist/README.md), `prompts/*.txt` | [Starting a new company](https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX), with creating from scratch to click |
 | Art on paper: the line drawings behind the facts (always woodcuts, pt 2516; 11 early ones, 810 to draw) | `paper/*`, `paper/drawings/` | pts 2472, 2476 | E-0663; [art-on-paper.md](art-on-paper.md) | the same page |
 | **Screens: leaving on a quest (3)**: the shout, the march, the squad on the map | `screens/quest-7-shout.jpg`, `quest-8-march.jpg`, `quest-9-on-the-map.jpg` | pt 3324 (pt 3308) | [E-0717](../../experiments/E-0717-leaving-on-a-quest-for-v6-the-shout-the-march-off-and-the-sq/README.md) | [Leaving on a quest](https://claude.ai/artifact/P9Ayc9z2wXVKkkmANByJQL) |
@@ -681,6 +682,28 @@ Accepted (point 3314; E-0715). **The painting is the look, the clickable mock is
 - **The bar over the rows is the unit picker's** (pt 3300): the same icon filters and one sort button. *Claude's:* it also sorts by workplace; a funnel beside it shows one trait, race or gender.
 - A press on a row highlights it, on the splash shows it large, "Open" goes to the unit's page; the arrow keys go up and down *(Claude's)*.
 - *In the mock only:* the relics' pictures and the workplaces are made up. The painting's strips, paper and frame are its own drawing; the game uses the pieces it has (`merc/strips/`, icons, splashes).
+
+### The teaching screen: notes for the v6 implementor
+
+![The teaching screen](../img/concept-art/teaching-guide/01-painted.jpg)
+
+Accepted (point 3424; E-0721). **The painting is the look, the clickable mock is how it works and what is on it** ([both on one page](https://claude.ai/artifact/LA5hUK5ah2y5QAn9aBCT77); eight pictures of the mock: `teaching-guide/`; code in [E-0721](../../experiments/E-0721-teaching-and-lessons-for-v6-the-screen-as-concept-art/README.md) `mock/play/`). Where the two differ in a fact, the mock is right: the painting lost the race signs, the hurt hearts, Arung's Nature icon and Iwa's Terror.
+
+- **A screen of its own with the Roster's UI** (pts 3385, 3421, 3423): the same filter bar, sort button, rows, strips, skill tiles and right card; use the same pieces of code. The Roster itself stays as it is.
+- **One menu for both buildings** (pt 3417), opened from either. One not built yet is disabled: its places say "Not built yet"; *Claude's:* its people leave the list and their filters are grey, but thralls can still teach.
+- **The rule, new in v6** (pts 3420, 3423): a lesson is one pupil and one teacher. Two at once in the Training Hall (mercs), two in the Exercise Yard (thralls, captives), four at most. *Claude's reading:* both places are open from the start, at no tier. How long a lesson takes and what ends it stay v5's ([training.md](training.md), [captives.md](captives.md)).
+
+*All below is Claude's, accepted with the mock:*
+- **A skill tile says how far a lesson could take it now: 8 ▸ 11.** Faint when it cannot go further; the hover says why (Morale or Terror, stars, nobody better). The numbers are the own level without bonuses, which is what a lesson raises; the Roster's rows show the sum.
+- **The sort menu begins with "Most to gain",** the opening order: gain in work a week, the main skill x 3, a fighting skill x 2. The yellow outline, as in the Roster, marks what the list is sorted by, here each person's best lesson. Sorted by a skill, who would end highest comes first.
+- **A press fills in the whole lesson:** on a tile that skill, on a row the best one, on a free place the best for that building. On opening the best lesson is there already, so Start is one press.
+- **The teacher is chosen for the player:** who gets the pupil furthest, then quickest, then has no job, then is the least skilled. The list shows everybody who could, with level, workplace, weeks, and "up to 8" when they cannot reach the goal; minus and plus change the goal.
+- **What it costs:** the weeks and whose work stops.
+- **A running lesson** pressed shows on the card, to change or stop. With both places taken Start becomes two buttons, "Instead of Lyssi", "Instead of Anselm".
+- **Captives** have Make a thrall and Win over after their skills.
+- *In the mock only:* recruits' Morale and new thralls' Terror are raised; Terror's level table is partly filled in by eye.
+
+**Still to do:** the end of a lesson as a part of the end of week screen (pt 3386). The buildings' own pages (`screens/building-12`, `-16`) were drawn for v5's one pupil with two trainers; they need the new rule when they are built.
 
 ### Dragging a unit: notes for the v6 implementor
 
