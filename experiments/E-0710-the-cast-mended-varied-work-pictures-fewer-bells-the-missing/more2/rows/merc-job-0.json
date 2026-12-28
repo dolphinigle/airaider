@@ -1,0 +1,409 @@
+{
+"catkin-man/faith-4": {
+"kind": "merc",
+"job": "Faith (Spirit fighting style)",
+"id": "faith-4",
+"name": "Catkin hungry-god cultist",
+"archetypeFamily": "golden himbo",
+"twist": "A beaming, simple-hearted catkin cultist who hugs every stranger, shows off his eye pendant and promises that the hungry god loves them too.",
+"personality": "cheerful, simple, trusting, affectionate, loud",
+"expression": "a huge, beaming, open-mouthed grin",
+"face": "a friendly adult white tiger's face with fluffy white fur, soft brown-black stripes on the brow and cheeks, a cream muzzle, a pink nose, a strong wide jaw, rounded ears and beaming green eyes; short, spiky blond hair growing up from his crown between the ears",
+"body": "bara",
+"bodyText": "massive bara furry build, huge round shoulders, a deep heavy chest, thick arms, sculpted abs and powerful thighs; fluffy white fur with soft brown-black stripes, a cream chest and stomach, a thick ringed tail",
+"mark": "",
+"heightCm": 192,
+"bulge": "large",
+"clothingFamily": "revealing",
+"clothingSubtype": "open chest, cropped hooded cult robe",
+"clothes": "a bright marigold hooded half-robe with wide sleeves, cropped at the ribs and hanging open over his bare chest and abs, its hood pushed back behind his ears and its edges trimmed with a row of embroidered golden eyes, snug aubergine wool trousers, a plain rope belt with nothing hanging from it, simple tan sandals",
+"palette": [
+[
+"marigold",
+"#f5a623"
+],
+[
+"aubergine",
+"#43204f"
+],
+[
+"eye green",
+"#5fc25a"
+]
+],
+"kit": "a palm-sized golden eye pendant with a green glass iris, a short curved bronze ritual knife, and warm golden prayer light around his hands",
+"variant": "eye pendant and blessed hugs",
+"work": "cooking: kneads bread and serves hot breakfasts in the mess hall",
+"lowerGarment": "snug fresh-green trousers"
+},
+"northerner-woman/melee-unorthodox-3": {
+"kind": "merc",
+"job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+"id": "melee-unorthodox-3",
+"name": "Slavic black-candle cultist",
+"archetypeFamily": "dandere",
+"twist": "A timid Slavic cultist who tends the black candles of a many-eyed god in a cellar under the hills and whispers sorry to every offering.",
+"personality": "timid, kind, polite, dutiful, braver than she thinks",
+"expression": "a shy, apologetic half-smile with blushing cheeks",
+"face": "a Slavic face, adult and softly pretty; pale skin with a rosy blush over the cheeks, a gently rounded oval face with high cheekbones, a small straight nose, full soft lips; shy blue eyes with long dark lashes under fine dark brows; brown-black hair parted at the side and woven into one heavy low braid that reaches the waist",
+"body": "curvy",
+"bodyText": "a soft hourglass figure, a full bust, a clear waist, round hips, smooth strong arms; pale skin that flushes easily at the neck",
+"mark": "",
+"heightCm": 168,
+"clothingFamily": "non-revealing, plain",
+"clothingSubtype": "hooded cult robe",
+"clothes": "a floor-length ash-dove wool cult robe with a deep hood resting loosely on the back of her head, long wide sleeves lined in black, many small closed and open eyes embroidered in dark forest green around the hem and cuffs, a black cord wound twice about the waist, a small silver many-eyed pendant, black laced ankle boots; only the face, neck and hands show",
+"palette": [
+[
+"ash dove",
+"#aaa4b8"
+],
+[
+"wax black",
+"#1e1b24"
+],
+[
+"dark forest",
+"#26402f"
+]
+],
+"kit": "a heavy wrought-iron floor candlestick, chest-high, with a three-footed base and three thick black candles, and a small curved knife in a plain sheath",
+"variant": "black-candle floor candlestick",
+"work": "crafting: turns and carves wooden bowls, spoons and candle boxes in the workshop",
+"heritage": "slavic",
+"skin": "pale",
+"dress": "northern"
+},
+"southerner-woman/lore-1": {
+"kind": "merc",
+"job": "Lore (work skill)",
+"id": "lore-1",
+"name": "Desert star-eye cultist",
+"archetypeFamily": "aesthete",
+"twist": "A refined Desert cultist who found a star that blinked back at her and now charts the lovely night it will descend.",
+"personality": "refined, dreamy, gentle, exacting",
+"expression": "a soft, faraway smile",
+"face": "A Desert face, fair skin, long black hair in a loose messy bun with stray strands, grey eyes under long dark lashes, a fine straight nose, soft full lips, delicate arched brows",
+"body": "slender",
+"bodyText": "tall and willowy, long legs, a narrow waist, light muscle, fair smooth arms and shoulders",
+"mark": "",
+"heightCm": 173,
+"clothingFamily": "non-revealing, plain",
+"clothingSubtype": "high-collared silk robe with a cowl hood",
+"clothes": "a long, flowing rose-dust silk robe with a high collar and trailing bell-shaped sleeves, a wide twilight-violet cowl hood draped over her messy bun, a pale-gold leaf vine embroidered down the front whose buds open into tiny eyes, a slim gold girdle, a pale-gold pendant shaped as an eye inside a star, soft violet slippers",
+"palette": [
+[
+"rose dust",
+"#cf9dab"
+],
+[
+"twilight violet",
+"#4a3b7a"
+],
+[
+"pale gold",
+"#e6d08a"
+]
+],
+"kit": "a brass star-sighting quadrant with an eye-shaped sight, a rolled celestial chart, and a slender curved silver knife",
+"variant": "eye-sighted star quadrant",
+"work": "Lore: curator, keeping the observatory charts and marking the path of every star",
+"heritage": "desert",
+"skin": "fair",
+"dress": "elven"
+},
+"elf-man/crossbow-1": {
+"kind": "merc",
+"job": "Crossbow (Ranged fighting style)",
+"id": "crossbow-1",
+"name": "Elf gentleman witch hunter",
+"archetypeFamily": "gentleman",
+"twist": "A courteous elf witch hunter who bows, tips his tall buckled hat and turns terrifying the moment a witch lies to him.",
+"personality": "courteous, proud, composed, dangerous when crossed",
+"expression": "a polite, faint smile with cool, watchful eyes",
+"face": "light olive-tanned skin, pointed elf ears with the top half of the left ear gone in a healed, clean edge, a lean angular adult face with a sharp jaw and a firm cleft chin, clean-shaven, a straight narrow nose, dark slanted brows, calm grey eyes under heavy lids, neat short silver-white hair swept straight back from the brow, close-trimmed at the sides",
+"body": "hunk",
+"bodyText": "tall and broad-shouldered with a strong chest, defined arms and a trim waist, light olive-tanned skin",
+"mark": "fang or ear: the top half of his left ear gone",
+"heightCm": 187,
+"bulge": "none",
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "polished cuirass over a witch hunter's long coat",
+"clothes": "a tall hunter-teal felt hat with a square steel buckle, a mirror-polished steel cuirass shaped to the chest and buckled shut at the sides over a tailored teal wool long coat with a high standing collar and split skirts to the calf, a mulberry silk cravat at the throat, brown leather gloves, fitted dark teal breeches and tall polished brown riding boots",
+"palette": [
+[
+"hunter teal",
+"#1f5f5a"
+],
+[
+"polished steel",
+"#b8c0c8"
+],
+[
+"mulberry",
+"#6e2a55"
+]
+],
+"kit": "an engraved walnut hunting crossbow with a steel bow and leaf-and-stag carving on the stock, and a mulberry leather quiver of slim silver bolts",
+"variant": "engraved crossbow with silver bolts",
+"work": "Roguery: entertains guests as a courtier in the Salon"
+},
+"orc-man/crossbow-1": {
+"kind": "merc",
+"job": "Crossbow (Ranged fighting style)",
+"id": "crossbow-1",
+"name": "Orc weary witch hunter",
+"archetypeFamily": "jaded cynic",
+"twist": "An unimpressed orc witch hunter who has seen a hundred false accusations, sighs at each new one and loads a silver bolt anyway.",
+"personality": "dry, weary, dependable, blunt",
+"expression": "bored half-lidded stare, one brow slightly raised",
+"face": "olive-green skin, a broad square face with heavy cheeks and a strong chin, thinning short grey-brown hair combed back from a high forehead, a thick well-kept grey-brown moustache between two blunt medium tusks, bored hazel eyes with laugh lines at the corners, a wide flat nose",
+"body": "musclegut",
+"bodyText": "big muscles with a big round belly, thick arms, heavy chest and sturdy legs, olive-green skin",
+"mark": "",
+"heightCm": 183,
+"bulge": "none",
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "mail shirt under an oilcloth caped coat",
+"clothes": "a dented, sagging tall olive hat with a dull iron buckle, a dull iron mail shirt stretched over his chest and round belly to the hips, a worn-olive oilcloth long coat with a short shoulder cape hanging open over the mail, a loose maroon scarf, a broad leather belly belt, close brown wool hose and scuffed ankle boots",
+"palette": [
+[
+"worn olive",
+"#707048"
+],
+[
+"dull iron",
+"#8b8d8c"
+],
+[
+"scarf maroon",
+"#7a2b3a"
+]
+],
+"kit": "a heavy windlass crossbow with a worn walnut stock and two-handled crank, and a plain belt quiver holding thick silver bolts and wooden stakes",
+"variant": "windlass crossbow with silver bolts",
+"work": "cooking: ladles out stew and bread to the company in the mess hall"
+},
+"dragonkin-woman/crossbow-2": {
+"kind": "merc",
+"job": "Crossbow (Ranged fighting style)",
+"id": "crossbow-2",
+"name": "Dragonkin moon-judge witch hunter",
+"archetypeFamily": "chuunibyou",
+"twist": "A grandiose dragonkin witch hunter who believes the moon appointed her judge and reads each hex-caster a thunderous sentence before her silver bolt flies.",
+"personality": "grandiose, theatrical, proud, sincere",
+"expression": "a lofty, knowing half-smile with her chin raised",
+"face": "a long, elegant adult face with pale skin; dark purple hair, perfectly straight and falling to the hips, with a sharp centre parting; black horns shaped like spread bat wings, low and close to the head; glowing red eyes with slit pupils under thin arched brows, a narrow straight nose, dark plum lips",
+"body": "slender",
+"bodyText": "tall and willowy with long legs, a narrow waist and light muscle; pale skin, a long, heavy violet-black dragon tail covered in matt scales, with a tall jagged crest along the top",
+"mark": "",
+"heightCm": 177,
+"clothingFamily": "skintight",
+"clothingSubtype": "corseted coat-dress with a flared hem",
+"clothes": "a moon-silver satin coat-dress fitted closely from its high collar to the knee and closed by a long row of violet buttons, a boned corset waist ending in a sharp point, long tight sleeves, the hem flaring over an acid-teal lining, a tall omen-violet hat with a crescent-shaped silver buckle set between her horns, violet gloves, pointed black ankle boots",
+"palette": [
+[
+"moon silver",
+"#d5d9e6"
+],
+[
+"omen violet",
+"#3a1260"
+],
+[
+"acid teal",
+"#27c9b5"
+]
+],
+"kit": "a black crossbow whose two limbs are carved as bat wings, a crescent moon sight, and a slim violet case of silver bolts",
+"variant": "winged moon crossbow",
+"work": "Alchemy: brews potions and healing salves in the alchemy workshop",
+"wings": "huge black bat wings with violet membranes spread wide behind her"
+},
+"westerner-woman/crossbow-2": {
+"kind": "merc",
+"job": "Crossbow (Ranged fighting style)",
+"id": "crossbow-2",
+"name": "Roman coven-siege witch hunter",
+"archetypeFamily": "tough survivor",
+"twist": "A hard Roman witch hunter, the only survivor of a coven's siege, who trusts nothing but her lantern, her stakes and silver bolts.",
+"personality": "hard, wary, stubborn, resourceful",
+"expression": "narrowed, watchful eyes and a set jaw",
+"face": "a Roman face with weathered fair skin, a strong high-bridged nose, a square jaw, heavy straight brows and full unsmiling lips; dark umber hair pulled back in a short rough braid with loose strands at the temples; wary grey-green eyes",
+"body": "curvy",
+"bodyText": "a compact hourglass figure, a full bust, a clear waist, round hips, firm working arms and strong thighs, weathered fair skin",
+"mark": "",
+"heightCm": 167,
+"clothingFamily": "skintight",
+"clothingSubtype": "laced hunting leathers with a stake bandolier",
+"clothes": "scuffed oxblood hide leathers cut close from throat to ankle and laced up the front with black cord, a soot-black buckled hat with a tall crown and a scorched brim, a bandolier of sharpened wooden stakes across the chest, riveted iron forearm guards and kneecaps, a broad iron-studded belt and heavy hobnailed boots",
+"palette": [
+[
+"oxblood",
+"#6b1f22"
+],
+[
+"soot black",
+"#24211f"
+],
+[
+"lantern amber",
+"#e8a13c"
+]
+],
+"kit": "a heavy crossbow with a thick iron foot stirrup, a hide quiver of broad-headed silver bolts, and a small iron lantern at the belt",
+"variant": "stirrup crossbow with silver bolts",
+"work": "mining: breaks and hauls building stone in the quarry",
+"heritage": "roman",
+"skin": "fair",
+"dress": "orcish"
+},
+"elf-man/blood-1": {
+"kind": "merc",
+"job": "Blood (Magic fighting style)",
+"id": "blood-1",
+"name": "Elf ruby-pendulum hypnotist",
+"archetypeFamily": "smiling schemer",
+"twist": "A gentle-voiced elf hypnotist who swings a ruby pendulum on a crimson thread and thanks his enemies for surrendering their secrets.",
+"personality": "polite, patient, calculating, soft-spoken",
+"expression": "a gentle closed-lip smile, gold eyes half-hooded",
+"face": "a fine-boned, ageless adult elf face with pale fair skin, pointed ears, high cheekbones, a slim straight nose and a smooth narrow jaw; narrow gold eyes under thin arched brows; blood-red hair, long and smooth to the waist, parted at the side and tucked behind one ear",
+"body": "slender",
+"bodyText": "tall slender build with long legs, a narrow waist, a lightly toned chest and flat stomach, pale fair skin",
+"mark": "",
+"heightCm": 181,
+"bulge": "none",
+"clothingFamily": "revealing",
+"clothingSubtype": "open chest, silk gown-coat",
+"clothes": "a long silk-white gown-coat with a tall collar, fitted at the waist and open in one narrow line from throat to navel over bare skin, fine crimson spirals embroidered around the wide cuffs and split hem, a pale gold clasp at the waist, tight pale gold trousers, thin white silk gloves and white heeled boots",
+"palette": [
+[
+"silk white",
+"#f8f3ef"
+],
+[
+"crimson thread",
+"#c5112d"
+],
+[
+"pale gold",
+"#e5ca86"
+]
+],
+"kit": "a teardrop ruby pendulum on a long glowing crimson thread of blood magic, with finer red threads drifting loose around it",
+"variant": "ruby pendulum on a blood thread",
+"work": "Negotiation: brokers supply contracts and settles prices with visiting merchants at the trading house"
+},
+"southerner-man/fire-4": {
+"kind": "merc",
+"job": "Fire (Magic fighting style)",
+"id": "fire-4",
+"name": "Indian flame-pendulum hypnotist",
+"archetypeFamily": "smiling schemer",
+"twist": "A gracious, broad-shouldered Indian hypnotist whose tiny flame swings on a brass chain while guards politely hand him their keys.",
+"personality": "gracious, charming, observant, calculating",
+"expression": "a soft, knowing smile under heavy-lidded eyes",
+"face": "an Indian face, warm brown skin, almond-shaped kohl-lined amber eyes, a straight fine nose, arched brows, a fine black moustache, smooth black shoulder-length hair, small gold hoops in pierced ears",
+"body": "hunk",
+"bodyText": "broad-shouldered hunk build, smooth warm-brown chest and toned abs",
+"mark": "",
+"heightCm": 178,
+"bulge": "none",
+"clothingFamily": "revealing",
+"clothingSubtype": "open chest, sleeveless silk robe-coat",
+"clothes": "a sleeveless dark jade silk robe-coat reaching the calves and open to the waist over his bare chest, widening rings of gold thread embroidered across the back and shoulders, a broad secret-plum sash knotted flat at one hip, loose lamplight-gold silk trousers gathered at the ankle, gold bands on both upper arms, curled plum slippers",
+"palette": [
+[
+"dark jade",
+"#0f5a4a"
+],
+[
+"lamplight",
+"#ffcf70"
+],
+[
+"secret plum",
+"#6f2158"
+]
+],
+"kit": "a small brass filigree pendulum on a fine chain with one bright flame burning inside, and a few tiny flames floating near it",
+"variant": "flame pendulum",
+"work": "Lore: barkeep at the camp tavern",
+"heritage": "indian",
+"skin": "brown",
+"dress": "catfolk"
+},
+"wolfkin-woman/blood-3": {
+"kind": "merc",
+"job": "Blood (Magic fighting style)",
+"id": "blood-3",
+"name": "Wolfkin heartbeat hypnotist",
+"archetypeFamily": "femme fatale",
+"twist": "A beguiling wolfkin hypnotist who turns a slow garnet-red spiral of light above her palm until your heartbeat keeps time with it.",
+"personality": "seductive, patient, self-assured, perceptive",
+"expression": "a slow, inviting half-smile under lowered lashes",
+"face": "bronze skin, a soft oval adult face with full lips, a rounded nose and a beauty spot below one eye; thick dark wine curls falling loose past her shoulders; dark brown wolf ears with small gold earrings; inviting ruby eyes with long lashes",
+"body": "voluptuous",
+"bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, glowing bronze skin, a thick, silky dark brown wolf tail",
+"mark": "",
+"heightCm": 170,
+"clothingFamily": "revealing",
+"clothingSubtype": "halter gown with a bare back and side slit",
+"clothes": "a smoky-brown satin evening gown with a wide gold halter collar, a structured bodice and a fully bare back, a line of garnet beads spiralling from the waist down around the long draped skirt, which is slit to mid-thigh on one side over a garnet lining, sheer smoky gloves to the elbow, gold heeled sandals",
+"palette": [
+[
+"smoky brown",
+"#4a3434"
+],
+[
+"garnet",
+"#a3152f"
+],
+[
+"gold",
+"#e5bd63"
+]
+],
+"kit": "a slowly turning garnet-red spiral of light, pulsing like a heartbeat, and slender gold finger rings that catch its glow",
+"variant": "heartbeat spiral of light",
+"work": "roguery: the Salon's courtier, who charms important guests and wins their confidence"
+},
+"northerner-woman/dark-4": {
+"kind": "merc",
+"job": "Dark (Magic fighting style)",
+"id": "dark-4",
+"name": "Nordic sleep-lantern hypnotist",
+"archetypeFamily": "lazy / laid-back",
+"twist": "A drowsy Nordic hypnotist, once an inn's night porter, whose endless yawn and slowly turning spiral lantern put whole patrols to sleep.",
+"personality": "drowsy, kind, unhurried, patient",
+"expression": "half-closed eyes and a small, sleepy smile",
+"face": "a Nordic face, a woman in her late twenties with pale skin, a long oval shape, soft high cheekbones, a narrow straight nose and a wide gentle mouth; half-shut grey eyes with heavy lids and pale lashes; long sleep-mussed ash-blond hair to the waist, parted at the side, with stray locks across the brow",
+"body": "slender",
+"bodyText": "tall and willowy, with long legs, a narrow waist, a modest bust and light muscle; pale, cool-toned skin at the throat and hands",
+"mark": "",
+"heightCm": 176,
+"clothingFamily": "uniform, plain",
+"clothingSubtype": "inn porter's long coat",
+"clothes": "a loose, calf-length navy wool porter's coat slipping a little at the shoulders, with two rows of brass buttons and deep cuffs turned back to a clay-pink lining, a large pale spiral stitched on each pocket, a thick butter-yellow scarf, a soft slouching navy cap, a belt with an iron key ring, straight navy trousers and clay-pink felt shoes",
+"palette": [
+[
+"drowsy navy",
+"#26305a"
+],
+[
+"moon butter",
+"#f2dc8c"
+],
+[
+"clay pink",
+"#c78f86"
+]
+],
+"kit": "a round brass lantern with a slowly turning spiral-cut shade, spilling butter-yellow light and soft, quilt-like ribbons of sleepy darkness",
+"variant": "spiral sleep lantern",
+"work": "leadership: serves as steward, keeping the keys and assigning the beds",
+"heritage": "nordic",
+"skin": "fair",
+"dress": "northern"
+}
+}
