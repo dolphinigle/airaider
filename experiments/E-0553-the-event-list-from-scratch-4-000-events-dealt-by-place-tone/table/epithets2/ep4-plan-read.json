@@ -1,0 +1,33 @@
+[
+ {
+  "id": "ep-mining-merc-4",
+  "fault": "The story says Lucky dug the man out, but Lucky is missing from the plan and Veshra does the digging instead. The man is also buried only to the chest, while the story has just his hat showing, so he should be barely uncovered. Lucky's looks and status are not given in the row: the southerner man below is a placeholder, so swap in Lucky's real looks, and add an iron collar if Lucky is a thrall.",
+  "set": {
+   "people": [
+    [
+     "Veshra, the master miner, a merc of 32 in good sturdy work clothes, no collar, standing beside the pile with her pickaxe resting on her shoulder, laughing in triumph",
+     "dragonkin",
+     "woman",
+     "muscular",
+     "short black hair, dark curved dragon horns and a thick copper dragon tail covered in scales, with bony plates along the top"
+    ],
+    [
+     "the man who lost the bet, 38, unhurt and laughing at himself, buried in the stone pile up to his chin, only his face and his dusty straw hat showing",
+     "easterner",
+     "man",
+     "burly",
+     ""
+    ],
+    [
+     "Lucky, an adult of 30 in plain work clothes, kneeling on the pile and pulling stones away from around the buried man with both hands, grinning",
+     "southerner",
+     "man",
+     "lean",
+     "short curly dark hair"
+    ]
+   ],
+   "view": "low, close on the pile, the buried man's face and hat large in the middle, Lucky kneeling at one side of him and Veshra standing at the other, all three faces seen"
+  },
+  "serious": 4
+ }
+]
