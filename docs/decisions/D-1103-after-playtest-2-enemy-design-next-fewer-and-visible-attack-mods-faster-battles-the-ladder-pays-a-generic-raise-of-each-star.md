@@ -6583,3 +6583,11 @@ Next: the remaining concept art (concept-art.md section 7).
 3314. **The Roster is accepted: the corrected painting for the look, the mock for how it works** (2026-12-28, the designer, on E-0715 "1, corrected"). Verbatim: "yes looks good. save and record it." Pictures and notes: [concept-art.md](../design/concept-art.md), "The Roster".
 
 3315. **The crit: the woodcut if the game can do it, else the first and the Persona one (2026-12-28, the designer; E-0716).** On four crits: "the woodcut thing isnt possible to do right? it have to woodcut everything?", then "woodcut filter would be best but only if thats possible, it fits the game well" / "if not i think crit 1 and crit 4 are decent." *Claude's answer, tried on the game's own pictures:* possible; every place gets a woodcut print of itself made ahead of time, by a script or by the artist, and the waiting fighters turn to ink live. The live test waits for the designer's look: https://claude.ai/artifact/PgNTUoUNYBzNzXz6v4Xhq8.
+
+3316. **The Marsh must be panoramic and pretty: it was too close; it is seen behind a fort (2026-12-28, the designer).** "marsh one isnt very panoramic, not pretty too. theyre too "close". pls fix their scaling, rmb its against a fort."
+
+3317. **Tundra H is very good and goes to full size on OpenAI (2026-12-28, the designer).** "thundra H is very good, go ahead and openai that."
+
+3318. **Desert F is good, but its oasis river looks unnatural and ugly: from scratch (2026-12-28, the designer).** "F deser tis good, but the oasis river looks unnatural and ugly. redraw from scratch"
+
+3319. **Volcanic: C, with the red parts glowing red and the black parts black; E is too hot; from scratch, not edited (2026-12-28, the designer).** "voclanci: E is Too hot. we want C but the red parts are GLOWING red, the black parts are black" "redo from scratch dont edit / the volacnic one"
