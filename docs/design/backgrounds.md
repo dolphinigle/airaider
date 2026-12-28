@@ -19,7 +19,7 @@
 
 ## How many backgrounds suit each skill
 
-All 21 skills are covered, each by at least 3. A background is counted under each skill it suits.
+All 21 skills are covered, each by at least 4. A background is counted under each skill it suits.
 
 | Skill | Backgrounds | Which |
 |---|---|---|
@@ -38,19 +38,19 @@ All 21 skills are covered, each by at least 3. A background is counted under eac
 | Cooking | 4 | Farmer, Freed Thrall, Cook, Attendant |
 | Crafting | 4 | Craftsman, Engineer, Scientist, Artist |
 | Doctor | 4 | Scientist, Healer, Priest, Shaman |
+| Intimidation | 4 | Officer, Mercenary, Outlaw, Jailer |
 | Magic | 4 | Apprentice, Wizard, Witch, Shaman |
 | Mining | 4 | Laborer, Freed Thrall, Smith, Engineer |
 | Nature | 4 | Farmer, Beast Handler, Nomad, Shaman |
 | Roguery | 4 | Thief, Assassin, Merchant, Courtier |
 | Smithing | 4 | Smith, Craftsman, Engineer, Scientist |
-| Intimidation | 3 | Mercenary, Outlaw, Jailer |
 
 ## Fighting
 
 | Background | Who they are | Covers | Suits | Mercs | Thralls |
 |---|---|---|---|---|---|
 | **Soldier** | Someone who served in the ranks, or stood guard. | foot soldiers, guards, bodyguards, gatekeepers, watchmen, bouncers, army archers, scouts, gunners, deserters, beacon keepers | Melee, Ranged | 255 | 155 |
-| **Officer** | Someone who led troops. | captains, sergeants, generals, centurions, warlords, drill masters, camp marshals, recruiters, quartermasters | Leadership, Melee | 151 | 46 |
+| **Officer** | Someone who led troops. | captains, sergeants, generals, centurions, warlords, drill masters, camp marshals, recruiters, quartermasters | Leadership, Melee, Intimidation | 151 | 46 |
 | **Knight** | A sworn warrior with an oath and a code, kept or broken. | knights, paladins, death knights, fallen paladins, samurai, temple knights, squires, valkyries, dragon knights, chosen heroes | Melee, Leadership, Animal Handling | 106 | 18 |
 | **Mercenary** | Someone who fought for whoever paid. | sellswords, bounty hunters, hired guards of caravans, ronin | Melee, Ranged, Intimidation | 57 | 28 |
 | **Fighter** | Someone who fought for sport, fame or the art of it. | gladiators, pit fighters, arena champions, boxers, wrestlers, duelists, martial artists, fencing teachers, berserkers, knife and axe throwers | Melee, Athletics, Ranged | 251 | 96 |
