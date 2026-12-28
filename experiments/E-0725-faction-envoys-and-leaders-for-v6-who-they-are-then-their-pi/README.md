@@ -169,14 +169,18 @@ Two versions each for the Kingdom and the Elven Woods, Codex, $0, one try each, 
 - **Themes and clothes** a faction (points 3581, 3583, 3588, 3604): `envoys.json`, "themes" and "clothing". Generic, never a fixed item for all eight.
 - **How the message arrives** and the personality: the cards in `docs/design/factions.artifact.html` (point 3600: the Wolfkin brings nothing, the Elves a poem in a letter or spoken).
 - **As hot as possible** (point 3570). One voice a gender in each faction, so the eight are alike in personality.
-- **The picture:** full body, transparent, 1024 x 1536; **the body a little to the left, the face and eyes to the viewer** (point 3600). Drawn from the words alone: no picture attached, never edited ("dont "copy"", "just redraw").
+- **The picture:** full body, transparent, 1024 x 1536; **the body a little to the left, the whole face seen, the eyes on the viewer unless he reads** (points 3600, 3613). Drawn from the words alone: no picture attached, never edited ("dont "copy"", "just redraw").
 - **Where they stand:** `place` in `envoys.py`, the same for all (point 3604).
 - **The Wolfkin bara man:** `envoy-tribes-f8` (point 3612). A longer greatsword with its tip by the leg was tried (`f9`): the one before was better.
 
-**The wording that works:** `prompts/envoy-tribes-f8.txt`. Copy its shape: "an anime game splash", "An attractive ...", the body in full, "a grown adult with a mature adult face", the clothes from the theme, one sentence of who he is and how he stands out of the faction's card, then framing, the merc splash's style lines, layered light in the home's own light. What spoiled earlier tries: "a cut-out character picture", plain daylight, an age, a smile the card does not have, a prop in the hand (the fang: "realy weird"). Clothes said in few words ("muscle-hugging harness") beat a long description.
+- **The knight, the Kingdom's bara man:** `envoy-kingdom-g2` (point 3621). Personality: gallant, strictly by the book, proud bearing, a sharp gaze.
+- **The action** (point 3613): each envoy is caught in the middle of bringing his message, his faction's own way. Who speaks looks at us; who reads has the page turned to his own eyes and looks at it.
+- **Both concepts and the rules learned:** [concept-art.md](../../docs/design/concept-art.md) "The envoys"; the words in `envoys.json`, "pilot", "accepted".
+
+**The wording that works:** `prompts/envoy-kingdom-g2.txt` (the newest: clothes, person and action, framing, each its own paragraph) and `prompts/envoy-tribes-f8.txt`. "An anime game splash", "An attractive ...", the body, "a grown adult with a mature adult face", the clothes from the theme, who he is and what he does out of the faction's card, then framing, the merc splash's style lines, layered light in the home's own light. The mark on him: `draw.sh <id> 1024x1536 raw/ref/kingdom-lion.png` (E-0670 `raw/cut/fac-mark-<faction>-full.webp` laid on the faction's colour; the Empire, Tribes, Woods, Throne and Horde have newer marks, `docs/img/concept-art/factions/marks.png`), with "only shows the emblem, a flat sign: interpret it freely". What spoiled tries: "a cut-out character picture", plain daylight, an age, a smile the card does not have, a needless prop (the fang), armour described by how tight it fits, eyes on us while he reads.
 
 **Next, in order:**
-1. **The knight** (the Kingdom's bara man): `envoy-kingdom-g2`, on the page, waits for the designer (points 3613 to 3620). He is the pilot for the action: each envoy is caught in the middle of bringing his message, and what he reads he really looks at, his whole face still seen. His armour is "the showpiece", designed by the painter, never described by how it fits (it bulged like muscles); his head must not look small in it. The faction's mark is on him: `draw.sh envoy-kingdom-g2 1024x1536 raw/ref/kingdom-lion.png`, the mark attached as the emblem's design only, "interpret it freely".
+1. Done: the knight and the Wolfkin.
 2. **The other seven bara men** the same way; their first pilots (`envoy-<faction>-bara`) face us head on in flat light. The words are in `envoys.json`, "pilot".
 3. **The words for all 72**, shown to the designer, then drawn. The Kingdom's eight in `envoys.json` are a first draft; its women show too much for the theme.
 4. Sprites from the pictures.
