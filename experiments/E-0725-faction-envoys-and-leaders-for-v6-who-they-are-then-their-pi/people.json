@@ -1,0 +1,776 @@
+{
+ "jarldom": {
+  "man": [
+   {
+    "body": "bara",
+    "type": "Rugged barbarian",
+    "who": "The Jarl’s champion axeman.",
+    "look": "Fair skin, long ash-blond hair with braids, a thick beard, ice-blue eyes.",
+    "clothes": "White fur mantle on a bare chest, ice blue tattoos, a two-handed axe.",
+    "act": "Points to where the trouble is, with a cold, hard stare.",
+    "pic": "envoy-jarldom-i2",
+    "id": "envoy-jarldom-i2"
+   },
+   {
+    "body": "hunk",
+    "type": "Bad boy",
+    "who": "A raider with a price on his head in three harbours.",
+    "look": "pale, freckled skin, copper hair shaved at the sides and falling over one eye, copper stubble, green eyes, a silver ring in one ear",
+    "clothes": "a grey wolf pelt slung over one shoulder of his bare, sculpted chest, crossed leather straps, ice blue tattoos down one arm, low-slung dark leather breeches, fur boots; two bearded axes, the coolest you can design",
+    "act": "He has just knocked his two axes together for silence and holds one of them pointed at the viewer’s left, naming the job, with a hard, challenging look and one corner of his mouth raised.",
+    "pic": null,
+    "id": "envoy-jarldom-man2"
+   },
+   {
+    "body": "musclegut",
+    "type": "Wild bruiser",
+    "who": "The strongest arm in the great hall.",
+    "look": "fair, wind-reddened skin, a bald head tattooed in ice blue, a huge braided dark red beard, grey eyes",
+    "clothes": "a brown bearskin coat open over his bare chest and big bare belly, a wide iron-studded belt, dark breeches, fur boots; a giant war hammer, the most massive you can design",
+    "act": "He leans with one forearm on his standing hammer and holds up his other fist, to the left, counting off the pay, with a fierce, level stare.",
+    "pic": null,
+    "id": "envoy-jarldom-man3"
+   },
+   {
+    "body": "bear",
+    "type": "Gruff mountain daddy",
+    "who": "The Jarl’s old shipmate, as shaggy as a bear.",
+    "look": "ruddy skin, a shaggy black mane and full black beard, a broad handsome face, a hairy chest, dark brown eyes",
+    "clothes": "a great white bear hide over his shoulders, his chest and belly bare, ice blue tattoos on his arms, a broad belt, pale blue trousers, fur boots; a long, heavy spear",
+    "act": "He jerks his thumb to the left, toward the mountains, and says what waits there, gruff and calm.",
+    "pic": null,
+    "id": "envoy-jarldom-man4"
+   }
+  ],
+  "woman": [
+   {
+    "body": "curvy",
+    "type": "Shieldmaiden heroine",
+    "who": "The shieldmaiden all the northern songs are about.",
+    "look": "fair, freckled skin, a thick strawberry-blond braid over one shoulder, bright blue eyes, full lips",
+    "clothes": "a white fur mantle, a low-cut bodice of pale blue leather and fur that leaves her midriff bare, a wide war belt, a short leather battle skirt, fur boots; a two-handed Viking axe, the coolest you can design",
+    "act": "She points to the left, to where the trouble is, her other hand on the haft of her standing axe, her stare hard and proud.",
+    "pic": null,
+    "id": "envoy-jarldom-woman1"
+   },
+   {
+    "body": "voluptuous",
+    "type": "Onee-san",
+    "who": "The big sister of the mead hall, whom no man there dares to cross.",
+    "look": "fair skin, long platinum waves, grey eyes, a beauty mark by her lips, dark rose lipstick",
+    "clothes": "a magnificent long white fur coat worn off her shoulders over a low-cut, laced ice-blue gown with a high slit, silver clasps, tall boots; a long-hafted great axe",
+    "act": "One hand holds the haft of her standing axe. With her other hand she turns up her palm to the left: that is the job, take it. A cool, confident look under lowered lashes.",
+    "pic": null,
+    "id": "envoy-jarldom-woman2"
+   },
+   {
+    "body": "slender",
+    "type": "Ice queen",
+    "who": "The Jarl’s cold voice, whom nobody asks twice.",
+    "look": "snow-pale skin, straight ash-white hair to her waist, pale blue eyes, a thin silver circlet",
+    "clothes": "a close, floor-length gown of ice-blue silk with bare shoulders and a slit to the thigh, a white fur collar, long silver gloves; a slim silver spear, the most beautiful you can design",
+    "act": "She lowers the tip of her spear to the left, at the place she means, her chin high, her face like ice.",
+    "pic": null,
+    "id": "envoy-jarldom-woman3"
+   },
+   {
+    "body": "toned",
+    "type": "Tomboy raider",
+    "who": "The first over the side of every ship.",
+    "look": "sun-reddened fair skin, short, messy flame-red hair, green eyes, freckles",
+    "clothes": "a leather chest band edged with fur, a bare midriff, ice blue tribal tattoos down both arms, tight dark breeches, a pelt at her hips, fur boots; two hand axes",
+    "act": "She has one axe over her shoulder and jabs the other to the left, naming the job, blunt and unimpressed.",
+    "pic": null,
+    "id": "envoy-jarldom-woman4"
+   }
+  ]
+ },
+ "kingdom": {
+  "man": [
+   {
+    "body": "hunk",
+    "type": "Prince charming",
+    "who": "The golden prince of the tournament field.",
+    "look": "fair skin, dark gold hair swept back, clear blue eyes, clean-shaven, a perfect jaw",
+    "clothes": "the most beautiful suit of parade armour you can design: bright silver plate with gold edges, a gold lion’s head on one shoulder, a long royal blue cape lined with white; a tall tournament lance",
+    "act": "One hand holds the open, unrolled parchment to the left at the height of {his} chest, tilted up toward {his} own face as anyone holds a letter to read it; we see its back, with the King's red wax seal hanging from its lower edge. {He} bends {his} head a little over it, {his} eyelids lowered: both {his} eyes look down at the page in {his} hand, sharp and intent on its lines, not at the viewer. {His} lips are softly parted. His other hand holds the lance upright at his side.",
+    "pic": null,
+    "id": "envoy-kingdom-man1"
+   },
+   {
+    "body": "bara",
+    "type": "Stoic knight",
+    "who": "The King’s champion.",
+    "look": "Fair skin, short auburn hair, green eyes, light stubble.",
+    "clothes": "Magnificent steel and gold plate, royal blue tabard and cape, a longsword.",
+    "act": "Reads the letter aloud, one hand at his sword.",
+    "pic": "envoy-kingdom-g2",
+    "id": "envoy-kingdom-g2"
+   },
+   {
+    "body": "slender",
+    "type": "Bishounen",
+    "who": "The pretty boy of the court, who has never broken an oath.",
+    "look": "fair skin, soft honey-brown hair falling over one eye, long lashes, violet-grey eyes, a fine, beautiful face",
+    "clothes": "a splendid court dress of dark blue velvet and gold, buttoned to the throat, with gold lions, a white lace cravat, white gloves, a short cape off one shoulder, white breeches, tall boots; a slim, jewelled rapier",
+    "act": "One hand holds the open, unrolled parchment to the left at the height of {his} chest, tilted up toward {his} own face as anyone holds a letter to read it; we see its back, with the King's red wax seal hanging from its lower edge. {He} bends {his} head a little over it, {his} eyelids lowered: both {his} eyes look down at the page in {his} hand, sharp and intent on its lines, not at the viewer. {His} lips are softly parted. His other hand lies on his heart.",
+    "pic": null,
+    "id": "envoy-kingdom-man3"
+   },
+   {
+    "body": "mature",
+    "type": "Silver fox",
+    "who": "The commander of the royal guard, more handsome every year.",
+    "look": "fair skin, black hair gone silver at the temples, a short, neat grey beard, steel-grey eyes, fine lines on a handsome face of fifty",
+    "clothes": "a dark blue officer’s greatcoat with gold epaulettes and gold braid, closed over a polished steel breastplate, black gloves, tall boots; a cavalry sabre",
+    "act": "One hand holds the open, unrolled parchment to the left at the height of {his} chest, tilted up toward {his} own face as anyone holds a letter to read it; we see its back, with the King's red wax seal hanging from its lower edge. {He} bends {his} head a little over it, {his} eyelids lowered: both {his} eyes look down at the page in {his} hand, sharp and intent on its lines, not at the viewer. {His} lips are softly parted. His other hand is behind his back.",
+    "pic": null,
+    "id": "envoy-kingdom-man4"
+   }
+  ],
+  "woman": [
+   {
+    "body": "curvy",
+    "type": "Lady knight",
+    "who": "The lady knight.",
+    "look": "Fair skin, long wavy honey-brown hair, sharp blue eyes, full lips.",
+    "clothes": "The same magnificent plate, closed to the throat, royal blue tabard and cape, a longsword.",
+    "act": "Reads the letter aloud, her eyes on the page.",
+    "pic": "envoy-kingdom-w2",
+    "id": "envoy-kingdom-w2"
+   },
+   {
+    "body": "slender",
+    "type": "Prince-like cool beauty",
+    "who": "The court’s finest duellist, for whom half the ladies sigh.",
+    "look": "fair skin, straight black hair in a high tail, grey eyes, high cheekbones, a beauty mark under one eye",
+    "clothes": "a dashing cavalry uniform in royal blue and gold, buttoned to the throat, a half-cape over one shoulder, white gloves, close white breeches, tall black boots; a slim rapier",
+    "act": "One hand holds the open, unrolled parchment to the left at the height of {his} chest, tilted up toward {his} own face as anyone holds a letter to read it; we see its back, with the King's red wax seal hanging from its lower edge. {He} bends {his} head a little over it, {his} eyelids lowered: both {his} eyes look down at the page in {his} hand, sharp and intent on its lines, not at the viewer. {His} lips are softly parted. Her other hand is behind her back, straight as an officer.",
+    "pic": null,
+    "id": "envoy-kingdom-woman2"
+   },
+   {
+    "body": "voluptuous",
+    "type": "Ojou-sama",
+    "who": "A duke’s daughter who was born to give orders.",
+    "look": "fair skin, rich auburn curls to her waist, emerald eyes, red lips, a proud chin",
+    "clothes": "the most splendid royal blue velvet court gown you can design, long-sleeved, close at the waist, its bodice one solid piece of velvet that covers her fully from the waist up to a high lace collar at her throat, gold lions down its skirt, one shoulder in gilded armour; a ceremonial sword on a gold belt",
+    "act": "One hand holds the open, unrolled parchment to the left at the height of {his} chest, tilted up toward {his} own face as anyone holds a letter to read it; we see its back, with the King's red wax seal hanging from its lower edge. {He} bends {his} head a little over it, {his} eyelids lowered: both {his} eyes look down at the page in {his} hand, sharp and intent on its lines, not at the viewer. {His} lips are softly parted. Her other hand rests on her sword, her chin proud.",
+    "pic": null,
+    "id": "envoy-kingdom-woman3"
+   },
+   {
+    "body": "mature",
+    "type": "Royal guardian",
+    "who": "The Queen’s own bodyguard for thirty years.",
+    "look": "fair skin, a dark gold crown braid with threads of silver, hazel eyes",
+    "clothes": "a magnificent suit of white-enamelled and gold plate, closed to the throat, a long blue cape; a great two-handed sword",
+    "act": "One hand holds the open, unrolled parchment to the left at the height of {his} chest, tilted up toward {his} own face as anyone holds a letter to read it; we see its back, with the King's red wax seal hanging from its lower edge. {He} bends {his} head a little over it, {his} eyelids lowered: both {his} eyes look down at the page in {his} hand, sharp and intent on its lines, not at the viewer. {His} lips are softly parted. Her other hand rests on the pommel of her standing sword.",
+    "pic": null,
+    "id": "envoy-kingdom-woman4"
+   }
+  ]
+ },
+ "empire": {
+  "man": [
+   {
+    "body": "hunk",
+    "type": "Elegant beauty",
+    "who": "The most admired hand in the palace archive.",
+    "look": "fair skin, very long, silky black hair half tied up with a gold pin, amber eyes, a beautiful, noble face",
+    "clothes": "the most beautiful flowing robes of white and crimson silk you can design, open low over his sculpted chest, a wide crimson sash; a slim straight sword with a red tassel",
+    "act": "He unties the red cord of a scroll that he holds out to the left, his eyes on the viewer, with the faintest courteous smile.",
+    "pic": null,
+    "id": "envoy-empire-man1"
+   },
+   {
+    "body": "bara",
+    "type": "Gentle giant",
+    "who": "A gentle giant of a scribe.",
+    "look": "Light skin, long black hair in a topknot, dark eyes, a neat goatee.",
+    "clothes": "Crimson and white silk robe off one shoulder, open over his chest.",
+    "act": "Presents the scroll with both hands and a small bow.",
+    "pic": "envoy-empire-h1",
+    "id": "envoy-empire-h1"
+   },
+   {
+    "body": "lean",
+    "type": "Genius scholar",
+    "who": "The youngest master the academy ever had.",
+    "look": "fair skin, straight black hair to his jaw, narrow dark eyes behind round gold spectacles, a clever, handsome face",
+    "clothes": "a long, high-collared crimson scholar’s coat buttoned to the throat and slit at the sides, white trousers, white cherry blossoms on the hem, scrolls in a case on his back",
+    "act": "He bows lightly and holds out an open palm with a sealed scroll on it to the left, his other hand behind his back, cool and courteous.",
+    "pic": null,
+    "id": "envoy-empire-man3"
+   },
+   {
+    "body": "hunk",
+    "type": "Stoic samurai",
+    "who": "The swordsman who guards the Empress’s letters.",
+    "look": "light tan skin, black hair in a high tail with loose strands, a straight nose, dark, steady eyes, short stubble",
+    "clothes": "his white kimono slipped down to his waist, his strong chest, shoulders and arms bare, wide crimson hakama with white cherry blossoms, one lacquered shoulder guard; a magnificent katana at his hip",
+    "act": "He presents a sealed scroll to the left with one hand, his other hand flat over his heart, his head bowed a little, silent and patient.",
+    "pic": null,
+    "id": "envoy-empire-man4"
+   }
+  ],
+  "woman": [
+   {
+    "body": "curvy",
+    "type": "Yamato nadeshiko",
+    "who": "The Empress’s favourite lady of the brush.",
+    "look": "fair skin, long, straight black hair with cut bangs, dark eyes, red lips, a red flower in her hair",
+    "clothes": "the most beautiful crimson kimono you can design, white cherry blossoms all over it, worn off her bare shoulders, a wide white and gold sash",
+    "act": "She presents a rolled scroll to the left with both hands and a graceful bow of the head, gentle and patient.",
+    "pic": null,
+    "id": "envoy-empire-woman1"
+   },
+   {
+    "body": "slender",
+    "type": "Kuudere scholar",
+    "who": "She has read every law of the empire and forgets none.",
+    "look": "fair skin, a sleek dark blue-black bob, cool grey eyes behind thin silver spectacles, a calm, beautiful face",
+    "clothes": "a sleek, high-collared white dress coat with crimson trim, close to her body, slit to the thigh over white stockings; a writing brush behind one ear",
+    "act": "She holds a sealed scroll out to the left with one hand, a closed ledger under her other arm, cool, correct and without a smile.",
+    "pic": null,
+    "id": "envoy-empire-woman2"
+   },
+   {
+    "body": "voluptuous",
+    "type": "Femme fatale",
+    "who": "The Empress’s smile, sent where swords have failed.",
+    "look": "light golden skin, black hair in a high knot with golden pins, amber eyes, a beauty mark under her red lips",
+    "clothes": "a tight crimson silk qipao with golden blossoms, a keyhole at the bust and a high slit, long golden earrings, a white fur stole; a folding fan",
+    "act": "She holds out a scroll tied with a red ribbon to the left between two fingers, her open fan at her shoulder, polite, patient and very sure of the answer.",
+    "pic": null,
+    "id": "envoy-empire-woman3"
+   },
+   {
+    "body": "plump",
+    "type": "Sweetheart",
+    "who": "Everybody at court brings their troubles to her.",
+    "look": "fair skin, rosy round cheeks, long, dark brown hair in a thick braid with red ribbons, warm brown eyes",
+    "clothes": "a lovely hanbok, a short white jacket with crimson ribbons over a full crimson skirt with white cherry blossoms, tied high under her bust",
+    "act": "She offers a rolled scroll to the left with both hands, with a warm, patient, dimpled smile.",
+    "pic": null,
+    "id": "envoy-empire-woman4"
+   }
+  ]
+ },
+ "isles": {
+  "man": [
+   {
+    "body": "hunk",
+    "type": "Golden sunshine",
+    "who": "The luckiest captain on the coast, and the happiest.",
+    "look": "bronze-brown skin, long sun-bleached wavy hair, bright hazel eyes, clean-shaven, dazzling white teeth",
+    "clothes": "a tight saffron shirt open to his belt over a sculpted chest, a teal sash, tight white breeches, a shell necklace, tall boots; a cutlass",
+    "act": "He laughs and tosses a ripe golden mango in his hand to the left, about to throw it to the viewer.",
+    "pic": null,
+    "id": "envoy-isles-man1"
+   },
+   {
+    "body": "bara",
+    "type": "Jovial pirate",
+    "who": "A captain as big as his laugh.",
+    "look": "Brown skin, wavy black hair, a short beard, a gold earring.",
+    "clothes": "Orange-gold captain’s coat, tight open shirt, a cutlass.",
+    "act": "Shouts “Ahoy!”, a keg of rum under his arm.",
+    "pic": "envoy-isles-h1",
+    "id": "envoy-isles-h1"
+   },
+   {
+    "body": "mature",
+    "type": "Pirate daddy",
+    "who": "The old sea wolf whom every harbour knows.",
+    "look": "weathered tan skin, long silver-streaked dark hair, a silver beard, sea-blue eyes, laugh lines on a handsome face of fifty",
+    "clothes": "a great captain’s hat with a feather, the most splendid long orange-gold and dark brown captain’s coat you can design, his tight white shirt open low on a broad chest, gold chains, black boots; a heavy sabre",
+    "act": "He raises a brimming golden goblet to the left and roars his greeting with a wide, roguish grin.",
+    "pic": null,
+    "id": "envoy-isles-man3"
+   },
+   {
+    "body": "bear",
+    "type": "Jolly cook",
+    "who": "The ship’s cook who became its captain.",
+    "look": "olive skin, curly chestnut hair and a full curly beard, a broad, warm, handsome face, brown eyes",
+    "clothes": "a tight, sleeveless orange-gold waistcoat open over his bare broad chest and belly, a striped teal sash, dark breeches, a red scarf round his head; a big boarding axe at his belt",
+    "act": "He holds a great platter of grilled fish and fruit out to the left and calls the viewer to dinner, beaming.",
+    "pic": null,
+    "id": "envoy-isles-man4"
+   }
+  ],
+  "woman": [
+   {
+    "body": "curvy",
+    "type": "Genki",
+    "who": "The loudest captain in the fleet, and the first to dance.",
+    "look": "sun-kissed tan skin, wavy dark brown hair under an orange scarf, sparkling hazel eyes, freckles on her nose",
+    "clothes": "a white blouse low on her shoulders under a tight orange-gold corset, a short ruffled striped skirt, a teal sash, tall boots; a cutlass",
+    "act": "She throws one arm wide to the left and shouts her “ahoy”, laughing, a small keg of rum under her other arm.",
+    "pic": null,
+    "id": "envoy-isles-woman1"
+   },
+   {
+    "body": "voluptuous",
+    "type": "Pirate queen",
+    "who": "She has never lost a ship, a bet or an argument.",
+    "look": "warm brown skin, long black curls, golden-brown eyes, full lips, gold hoops",
+    "clothes": "a great captain’s hat, the most splendid long orange-gold captain’s coat you can design, open over a low-cut black corset, a dark skirt slit to the thigh, gold chains, tall boots; a jewelled sabre",
+    "act": "She raises a golden goblet to the left, one hand on her hip, and toasts the viewer with a bold, delighted laugh.",
+    "pic": null,
+    "id": "envoy-isles-woman2"
+   },
+   {
+    "body": "slender",
+    "type": "Festival dancer",
+    "who": "She bought her ship with one night’s dancing.",
+    "look": "tan skin, very long, straight sun-bleached hair, turquoise eyes, a pink hibiscus behind her ear",
+    "clothes": "a saffron halter top, a long teal and orange wrap skirt tied at one hip and open along one leg, golden anklets and bangles, a flower garland; a slim curved dagger",
+    "act": "She holds out a cut pineapple full of fruit to the left with a swing of her hips, singing out her greeting with a bright, open smile.",
+    "pic": null,
+    "id": "envoy-isles-woman3"
+   },
+   {
+    "body": "toned",
+    "type": "Tomboy",
+    "who": "The best diver in the isles, and one of the lads.",
+    "look": "brown skin, short, tousled dark curls wet from the sea, bright green eyes, a wide grin",
+    "clothes": "a tight orange-gold sleeveless swimming suit with a low neckline, a knotted teal sash, bare legs, sandals, a rope of pearls; a long harpoon over her shoulder",
+    "act": "She holds up a huge, shining lobster to the left, her catch and her present, grinning from ear to ear.",
+    "pic": null,
+    "id": "envoy-isles-woman4"
+   }
+  ]
+ },
+ "tribes": {
+  "man": [
+   {
+    "body": "bara",
+    "type": "Stoic hunter",
+    "who": "A hunter who says it once.",
+    "look": "Dark grey fur, a cream muzzle and chest, amber eyes, short messy hair.",
+    "clothes": "Muscle-hugging fang harness, a greatsword, a fur loincloth.",
+    "act": "Has said it, one hand on his strap, and waits.",
+    "pic": "envoy-tribes-f8",
+    "id": "envoy-tribes-f8"
+   },
+   {
+    "body": "hunk",
+    "type": "Lone wolf",
+    "who": "He hunts alone and trusts nobody.",
+    "look": "black fur, a silver-grey muzzle, chest and belly, ice-blue eyes, a shaggy black mop of hair falling over one of them, a torn ear",
+    "clothes": "muscle-hugging crossed hunting straps on his bare furry chest, a black hooded pelt round his shoulders, a short dark fur loincloth, bare thighs, bare clawed feet; a great bow and a quiver on his back",
+    "act": "He has said it, and waits with folded arms, looking at the viewer from the corner of his eyes, cold and distrustful.",
+    "pic": null,
+    "id": "envoy-tribes-man2"
+   },
+   {
+    "body": "bear",
+    "type": "Gentle giant",
+    "who": "The guardian of the winter camp.",
+    "look": "shaggy brown fur, a cream muzzle, chest and round belly, warm golden eyes, a thick mane",
+    "clothes": "a broad, tight harness with a shoulder guard of bone on his bare furry chest, a short fur loincloth, bare thighs, bare clawed feet; a huge club set with tusks",
+    "act": "He leans on his standing club and holds his other big hand out to the left, palm up, waiting for a yes or a no, grave, calm and steady.",
+    "pic": null,
+    "id": "envoy-tribes-man3"
+   },
+   {
+    "body": "bara",
+    "type": "Noble alpha",
+    "who": "The white wolf, whom the whole pack follows.",
+    "look": "snow-white fur, a pale grey mask, piercing ice-blue eyes, long white hair tied back with a leather cord",
+    "clothes": "a muscle-hugging black harness with silver claws on his bare furry chest, a magnificent white fur cape, a short white fur loincloth, bare thighs, bare clawed feet; two great bone-handled axes on his back",
+    "act": "He holds his open hand out to the left to seal the hunt, his head high, proud, silent and unblinking.",
+    "pic": null,
+    "id": "envoy-tribes-man4"
+   }
+  ],
+  "woman": [
+   {
+    "body": "curvy",
+    "type": "Wild huntress",
+    "who": "She brought down her first elk alone.",
+    "look": "sun-bronzed skin, long, shaggy chestnut hair, brown wolf ears, a bushy brown tail, amber eyes, a small fang",
+    "clothes": "a tight leather hunting harness hung with fangs over a fur chest band, a bare midriff, a short fur loincloth over hide shorts, bare thighs, fur boots; a great bow on her back",
+    "act": "She has said it, one hand on the strap of her harness, and waits, calm, hard and wary, her mouth shut.",
+    "pic": null,
+    "id": "envoy-tribes-woman1"
+   },
+   {
+    "body": "slender",
+    "type": "Kuudere",
+    "who": "The silent scout of the snows.",
+    "look": "pale skin, long, straight silver-white hair, white wolf ears, a white tail, pale blue eyes",
+    "clothes": "a close white leather hunting suit, sleeveless and cut away at the waist, a white fur collar, tight laced straps, thigh-high fur boots; a long bone spear",
+    "act": "She has said it, and waits, leaning on her spear with one hand on her hip, her face quiet and unreadable.",
+    "pic": null,
+    "id": "envoy-tribes-woman2"
+   },
+   {
+    "body": "voluptuous",
+    "type": "Pack mother, onee-san",
+    "who": "The pack’s she-wolf, whom even the Chieftain obeys.",
+    "look": "light brown skin, a wild black mane to her hips, black wolf ears, a thick black tail, golden eyes, dark lips",
+    "clothes": "a great black fur cape, a low-cut bodice of black leather straps and fur, a long fur loincloth open at both sides over her bare thighs, bone and amber jewellery; a big hunting knife at her belt",
+    "act": "She holds one hand out to the left, palm up: yes, or no? A calm, heavy, knowing look.",
+    "pic": null,
+    "id": "envoy-tribes-woman3"
+   },
+   {
+    "body": "toned",
+    "type": "Wild fighter",
+    "who": "The pack’s fastest claws.",
+    "look": "tan skin, short, choppy red-brown hair, red-brown wolf ears and tail, green eyes",
+    "clothes": "a tight cropped harness of dark leather and wolf teeth over a hide chest band, a bare midriff, torn hide shorts, one fur leg guard; a pair of great iron claws on her hands",
+    "act": "She has said it, and waits in a loose fighter’s stance, one clawed hand half raised to the left, her mouth closed, her stare calm and hard.",
+    "pic": null,
+    "id": "envoy-tribes-woman4"
+   }
+  ]
+ },
+ "bazaar": {
+  "man": [
+   {
+    "body": "hunk",
+    "type": "Smooth spy",
+    "who": "He hears everything and saw nothing.",
+    "look": "a furry anthro black panther: sleek black fur, golden eyes, gold rings in both ears, a long black tail",
+    "clothes": "a muscle-hugging barman’s suit, buttoned up: a plum silk shirt with the sleeves rolled up his forearms, a tight black waistcoat with gold embroidery, a black tie, dark trousers",
+    "act": "He lays a finger to his lips, to the left, and leans in, with a smooth, knowing half-smile.",
+    "pic": null,
+    "id": "envoy-bazaar-man1"
+   },
+   {
+    "body": "bara",
+    "type": "Teasing barman",
+    "who": "The fence behind the bar.",
+    "look": "Orange tiger fur, a white muzzle, green eyes, a gold earring.",
+    "clothes": "Muscle-hugging barman’s suit, plum waistcoat, bow tie.",
+    "act": "Grins and crooks a finger: come closer.",
+    "pic": "envoy-bazaar-h1",
+    "id": "envoy-bazaar-h1"
+   },
+   {
+    "body": "hunk",
+    "type": "Flashy showman",
+    "who": "He could sell you your own purse, and you would clap.",
+    "look": "a furry anthro lion: golden fur, a cream muzzle, a full, magnificent dark brown mane, amber eyes, a tufted tail",
+    "clothes": "a muscle-hugging white shirt with golden sleeve garters, a tight plum and gold brocade waistcoat, a loosely tied silk cravat, close dark trousers, rings on his fingers",
+    "act": "He rolls a gold coin over the knuckles of his raised hand, to the left, and nods the viewer closer with a dazzling, cheeky grin.",
+    "pic": null,
+    "id": "envoy-bazaar-man3"
+   },
+   {
+    "body": "lean",
+    "type": "Pretty thief",
+    "who": "The quickest fingers in the bazaar.",
+    "look": "a furry anthro snow leopard: pale grey fur with dark rosettes, a white muzzle, ice-blue eyes, soft white hair over one eye, a very long, thick tail",
+    "clothes": "a slim, elegant plum suit, buttoned up, with a long tailcoat, a silver-grey waistcoat, black gloves, a silk scarf",
+    "act": "He holds a folded note up to the left between two gloved fingers, just out of the viewer’s reach, with a sly, playful smile.",
+    "pic": null,
+    "id": "envoy-bazaar-man4"
+   }
+  ],
+  "woman": [
+   {
+    "body": "curvy",
+    "type": "Smug tease",
+    "who": "The barmaid who knows what you did last night.",
+    "look": "peach skin, long, wavy orange hair with black stripes, tiger ears and tail, green slit-pupilled eyes, a small fang",
+    "clothes": "a barmaid’s suit that hugs her figure: a tight plum silk waistcoat with gold embroidery over a white blouse with an open collar, a bow tie, a short black skirt, black stockings, heels",
+    "act": "She leans forward and crooks one finger at the viewer, to the left, with a wide, teasing grin that dares them to come closer.",
+    "pic": null,
+    "id": "envoy-bazaar-woman1"
+   },
+   {
+    "body": "slender",
+    "type": "Cat burglar",
+    "who": "No lock in the city has kept her out.",
+    "look": "fair skin, a sleek black bob, black cat ears, a long black tail, golden slit-pupilled eyes",
+    "clothes": "a close black leather suit from throat to ankle under a cropped plum tailcoat with plain sleeves and gold buttons, black gloves, a silk scarf, heeled boots; a ring of lockpicks at her belt",
+    "act": "She holds a folded note up to the left between two fingers and winks over it, with a sly, playful half-smile.",
+    "pic": null,
+    "id": "envoy-bazaar-woman2"
+   },
+   {
+    "body": "voluptuous",
+    "type": "Femme fatale",
+    "who": "The lioness who owns the bar, and half the street.",
+    "look": "warm brown skin, a great mane of golden curls, lion ears, a tufted tail, amber eyes, dark red lips",
+    "clothes": "a tight plum velvet evening gown, low-cut, with a waistcoat bodice buttoned in gold and a slit to the thigh, long black gloves, golden jewellery",
+    "act": "She lays one gloved finger to her lips, to the left, her other hand on her hip, with a slow, knowing smile.",
+    "pic": null,
+    "id": "envoy-bazaar-woman3"
+   },
+   {
+    "body": "thick",
+    "type": "Bold flirt",
+    "who": "She calls everybody darling and overcharges them all.",
+    "look": "light tan skin, long, white and ginger hair in a high tail, calico cat ears and tail, blue slit-pupilled eyes, pink lips",
+    "clothes": "a tight cropped white shirt under an open plum waistcoat, a loose bow tie, short black shorts with a gold belt, sheer black tights on her full, strong thighs, ankle boots, many gold bangles",
+    "act": "She flips a gold coin in the air to the left, one hip out and a hand on it, and beckons the viewer over with a cheeky grin.",
+    "pic": null,
+    "id": "envoy-bazaar-woman4"
+   }
+  ]
+ },
+ "woods": {
+  "man": [
+   {
+    "body": "hunk",
+    "type": "Dream prince",
+    "who": "The dawn watcher of the high branches.",
+    "look": "fair skin, long, straight golden hair, high cheekbones, a thin silver circlet",
+    "clothes": "a sleeveless suit of very light green silk and silver, close as a second skin, with a long split tunic and silver bracers, his strong arms bare, a white cloak; two slender curved swords, the most beautiful you can design",
+    "act": "His hand is laid on his heart, his head tilted a little as if he listened to the words himself.",
+    "pic": null,
+    "id": "envoy-woods-man1"
+   },
+   {
+    "body": "bara",
+    "type": "Ancient sage",
+    "who": "An emissary as silent as an old tree.",
+    "look": "Sun-bronzed skin, long silver-white hair.",
+    "clothes": "Sleeveless light green suit with silver leaves, a longbow.",
+    "act": "Speaks the prophecy with his eyes closed, one hand raised.",
+    "pic": "envoy-woods-h1",
+    "id": "envoy-woods-h1"
+   },
+   {
+    "body": "slender",
+    "type": "Ethereal bishounen",
+    "who": "A dreamer of whom nobody knows how old he is.",
+    "look": "moon-pale skin, very long, pale silver-blond hair with small white flowers in it, long lashes, a fine, beautiful face",
+    "clothes": "the most beautiful elven robe you can design, white and very light green, sleeveless and close to his slim body, high at the throat, its long skirts falling open like petals; a slender staff of living wood with white blossoms",
+    "act": "One hand is raised to the left, open, as if he let the words fly away.",
+    "pic": null,
+    "id": "envoy-woods-man3"
+   },
+   {
+    "body": "lean",
+    "type": "Dark ranger",
+    "who": "The scout whom nobody ever saw arrive.",
+    "look": "dusky, violet-grey skin, short, tousled white hair, silver rings along his ears, a sharp, handsome face",
+    "clothes": "a tight, sleeveless hunting suit of moss green leather with a high collar, his sinewy arms bare, a short, torn leaf-green cloak with its hood down; two long black knives",
+    "act": "One finger is lifted to the left, as if the wind were telling him the words.",
+    "pic": null,
+    "id": "envoy-woods-man4"
+   }
+  ],
+  "woman": [
+   {
+    "body": "slender",
+    "type": "Holy maiden",
+    "who": "The voice of the great tree.",
+    "look": "moon-pale skin, silver hair to her knees, a crown of white flowers, long lashes",
+    "clothes": "the most beautiful elven gown you can design, white and very light green, sleeveless, close to her slim body and falling in long petals; a tall staff of living wood with white blossoms",
+    "act": "One hand is raised to the left, open, as if she let the words fly away.",
+    "pic": null,
+    "id": "envoy-woods-woman1"
+   },
+   {
+    "body": "curvy",
+    "type": "Forest sweetheart",
+    "who": "Deer follow her home.",
+    "look": "warm honey skin, long, wavy pale green hair with small leaves in it, rosy lips",
+    "clothes": "a close, sleeveless bodice of light green leaves and silver, low at the neck, a long skirt of leaf-green silk open along one leg, bare arms with silver leaf bracelets; a small golden harp on her back",
+    "act": "Both her hands are folded over her heart, her head tilted a little.",
+    "pic": null,
+    "id": "envoy-woods-woman2"
+   },
+   {
+    "body": "voluptuous",
+    "type": "Onee-san of the grove",
+    "who": "She has sung the whole forest to sleep.",
+    "look": "sun-bronzed skin, long copper-red waves, freckled shoulders, full lips, a circlet of silver branches",
+    "clothes": "a close, sleeveless gown of deep and light green silk with silver vines, low-cut, slit to the thigh, a long, sheer cape from her shoulders over it; a great elven bow on her back",
+    "act": "One finger is raised to her lips, to the left, as if she shared a secret with the trees.",
+    "pic": null,
+    "id": "envoy-woods-woman3"
+   },
+   {
+    "body": "slender",
+    "type": "Dark archer",
+    "who": "The night watch of the deep woods.",
+    "look": "dusky, violet-grey skin, a long white braid, silver rings along her ears, a sharp, beautiful face",
+    "clothes": "a tight, sleeveless suit of moss green leather, open at the back and the sides of her waist, thigh-high boots, one silver shoulder guard, a short hooded cloak; a long black bow, the coolest you can design",
+    "act": "One hand is lifted to the left, two fingers raised, as if she felt the wind for the words.",
+    "pic": null,
+    "id": "envoy-woods-woman4"
+   }
+  ]
+ },
+ "throne": {
+  "man": [
+   {
+    "body": "hunk",
+    "type": "Ruthless tycoon",
+    "who": "The head of the red house, who has never been cheated.",
+    "look": "two long, smooth black dragon horns raked straight back, smooth head with no ears, a strong, straight, heavy snout, glossy crimson scales, cream-gold scales on his jaw, throat, chest and belly, glowing golden eyes, a long crimson dragon tail with a crest of black spikes",
+    "clothes": "the coolest long, high-collared black coat you can design, richly worked in gold, open over his bare, sculpted scaled chest, close black trousers, a heavy gold belt, gold rings; a great black and gold sword",
+    "act": "He holds a folded contract with a red wax seal out to the left between two claws, his other hand on the pommel of his standing sword.",
+    "pic": null,
+    "id": "envoy-throne-man1"
+   },
+   {
+    "body": "bara",
+    "type": "Dragon king",
+    "who": "The Hoardlord’s appraiser.",
+    "look": "Black scales, a dull gold throat and chest, long gold horns.",
+    "clothes": "Bare chest, plated from the waist down, his coat as a cape, a giant sword.",
+    "act": "Holds up the sealed contract between two claws.",
+    "pic": "envoy-throne-n1",
+    "id": "envoy-throne-n1"
+   },
+   {
+    "body": "musclegut",
+    "type": "Greedy vault lord",
+    "who": "The keeper of the deepest vault.",
+    "look": "two heavy ivory dragon horns raked back, smooth head with no ears, a massive, square, blunt snout, short spines along his jaw, dark bronze scales, pale gold scales on his throat, chest and belly, orange eyes, a very thick bronze dragon tail with plates along the top",
+    "clothes": "a sleeveless black and gold robe-coat open over his huge bare chest and great round belly, thick gold chains, a gold belt, black and gold plate armour on his legs; a colossal war hammer",
+    "act": "He holds a folded contract with a red wax seal and a small pair of golden scales up to the left in one claw, his other hand on his standing hammer.",
+    "pic": null,
+    "id": "envoy-throne-man3"
+   },
+   {
+    "body": "hunk",
+    "type": "Ice-cold officer",
+    "who": "The coldest pen in the counting house.",
+    "look": "two slim, straight silver dragon horns raked back, smooth head with no ears, a long, straight, heavy snout, matt white scales, pale grey scales on his jaw and throat, ice-blue eyes, a long white dragon tail with a silver fin along the top",
+    "clothes": "a perfectly cut black officer’s coat with a high collar and gold braid, buttoned to the throat and tight over his chest, one shoulder in black and gold armour, black gloves with the claws bare, close trousers; a tall black and gold halberd",
+    "act": "He lets a long contract with a red wax seal fall open to the left from one raised claw, its back to us, his other hand on his halberd.",
+    "pic": null,
+    "id": "envoy-throne-man4"
+   }
+  ],
+  "woman": [
+   {
+    "body": "curvy",
+    "type": "Cold boss",
+    "who": "She has worked out what you are worth before you speak.",
+    "look": "fair skin, a sleek, long black bob, smooth golden horns raked back, a heavy black dragon tail with golden spikes, golden slit-pupilled eyes, red lips",
+    "clothes": "the coolest long black coat worked in gold, hung over her shoulders like a cape, over a tight, sleeveless black dress with a high collar and a slit to the thigh, a gold belt, black gloves, heels; a slim black and gold sword",
+    "act": "She holds a folded contract with a red wax seal out to the left between two fingers, her other hand on her sword, her chin raised.",
+    "pic": null,
+    "id": "envoy-throne-woman1"
+   },
+   {
+    "body": "voluptuous",
+    "type": "Dragon queen",
+    "who": "The mistress of the vaults, who bows to one man only.",
+    "look": "rich brown skin, very long, deep red hair, great black horns raked back, a very thick dark red dragon tail with black plates, glowing amber eyes, dark lips",
+    "clothes": "a low-cut black gown slit to the thigh, with golden dragon-scale armour on her hips and one shoulder, a high-collared black and red coat worn off her shoulders, a broad gold collar; a monstrous black and gold great axe",
+    "act": "She holds a small pair of golden scales up to the left with a sealed contract in the same hand, her other hand on her standing axe.",
+    "pic": null,
+    "id": "envoy-throne-woman2"
+   },
+   {
+    "body": "slender",
+    "type": "Strict perfectionist",
+    "who": "She found the one coin that was missing.",
+    "look": "porcelain skin, white hair in a tight, elegant knot, slim silver horns raked back, a heavy white dragon tail with a silver crest, ice-blue slit-pupilled eyes",
+    "clothes": "a perfectly cut long black coat with a high collar and gold braid, buttoned to the throat and close at the waist, tight black breeches, white gloves, tall black boots; a tall black and gold halberd",
+    "act": "She lets a long contract with a red wax seal fall open to the left from one raised hand, its back to us, without a flicker of feeling.",
+    "pic": null,
+    "id": "envoy-throne-woman3"
+   },
+   {
+    "body": "curvy",
+    "type": "Dangerous beauty",
+    "who": "People sign, and only then notice the dagger.",
+    "look": "light bronze skin, long, wavy dark teal hair, polished jade-green horns raked back, a heavy dark green dragon tail with golden fins, golden slit-pupilled eyes, a beauty mark by her lips",
+    "clothes": "a short, double-breasted black and gold coat-dress, open at the neckline, a black fur collar, thigh-high black boots with golden plates, gold earrings; a jewelled dagger",
+    "act": "She offers a sealed contract to the left, held on the flat of her jewelled dagger, her other hand on her hip, one cold eyebrow raised.",
+    "pic": null,
+    "id": "envoy-throne-woman4"
+   }
+  ]
+ },
+ "horde": {
+  "man": [
+   {
+    "body": "bara",
+    "type": "Brutal killer",
+    "who": "A killer whom the whole camp fears.",
+    "look": "Moss-green skin, red war paint across his eyes, black hair tied high, a short black beard, amber eyes.",
+    "clothes": "Spiked shoulder guard on a bare chest, a green loincloth, a jagged cleaver.",
+    "act": "Slams his fist on his chest, his offer a threat.",
+    "pic": "envoy-horde-p1m",
+    "id": "envoy-horde-p1m"
+   },
+   {
+    "body": "hunk",
+    "type": "Cocky berserker",
+    "who": "He would rather fight you than bargain.",
+    "look": "olive-green skin, long dark red hair in thick braids, clean-shaven, a handsome, sharp face, yellow eyes, small tusks",
+    "clothes": "a spiked collar and crossed studded straps on his bare, sculpted chest, tight dark hide breeches, a torn dark green waistcloth, iron-plated boots; two jagged swords, the coolest you can design",
+    "act": "One jagged sword is levelled to the left, the other rests on his shoulder, with a dangerous, daring half-grin and burning eyes.",
+    "pic": null,
+    "id": "envoy-horde-man2"
+   },
+   {
+    "body": "musclegut",
+    "type": "Brutal warlord",
+    "who": "The camp’s butcher, whose price nobody refuses twice.",
+    "look": "dark pine-green skin, a bald head, a thick, braided black beard, a hard, handsome face, big tusks capped with iron, cold brown eyes",
+    "clothes": "a massive spiked iron shoulder guard, his chest and big belly bare, a wide studded belt with iron keys, a long dark green loincloth, fur boots; a gigantic spiked club",
+    "act": "He carries the club on his shoulder and holds his other hand out to the left, palm up, for the gold, growling, with a cold stare.",
+    "pic": null,
+    "id": "envoy-horde-man3"
+   },
+   {
+    "body": "bara",
+    "type": "Dark champion",
+    "who": "The Warchief’s pit champion, who has never lost.",
+    "look": "grey-green skin, a black mohawk, a white skull painted on his handsome, hard face, deep red eyes, medium tusks",
+    "clothes": "spiked iron guards on both shoulders, a black fur cape, heavy straps on his bare chest, a dark green fur-edged loincloth, iron-clawed boots; a giant jagged axe, the most brutal you can design",
+    "act": "He clenches one enormous raised fist to the left, his arm swelling, his other hand on his standing axe, silent and deadly, his jaw set.",
+    "pic": null,
+    "id": "envoy-horde-man4"
+   }
+  ],
+  "woman": [
+   {
+    "body": "curvy",
+    "type": "Bad girl raider",
+    "who": "She takes what she wants and then asks the price.",
+    "look": "bright moss-green skin, a wild black high tail, amber eyes, a stripe of dark red war paint across them, full lips",
+    "clothes": "a spiked shoulder guard, a studded strap top, a bare midriff, a short torn dark green hide skirt over tight shorts, bare thighs, fur boots; a huge jagged cleaver, the coolest you can design",
+    "act": "She carries the cleaver on her shoulder and slams her fist against her chest, to the left, with a savage, fanged grin.",
+    "pic": null,
+    "id": "envoy-horde-woman1"
+   },
+   {
+    "body": "voluptuous",
+    "type": "Warlord queen",
+    "who": "She runs the wagons, and the men who run them.",
+    "look": "deep pine-green skin, a great dark red mane, yellow eyes, gold rings on her tusks, dark lips",
+    "clothes": "a magnificent black fur cloak, a low-cut studded leather corset with iron plates, a long dark green loincloth open at both sides, a heavy belt with a ring of iron keys, spiked boots; a spiked iron mace",
+    "act": "She holds her hand out to the left, palm up, for the gold, her mace over her shoulder, with a slow, dangerous smile.",
+    "pic": null,
+    "id": "envoy-horde-woman2"
+   },
+   {
+    "body": "slender",
+    "type": "Cold assassin",
+    "who": "You will not hear her come for the money.",
+    "look": "grey-green skin, long, thin black braids with bone beads, pale yellow eyes, small neat tusks, a cold, beautiful face",
+    "clothes": "a close suit of black and dark green leather straps, open at the waist and the back, a bone mask pushed up on her hair, a short hooded cloak, thigh-high boots; two long curved knives",
+    "act": "She points one knife to the left, at the viewer’s purse, the other held low, with a cold, flat stare.",
+    "pic": null,
+    "id": "envoy-horde-woman3"
+   },
+   {
+    "body": "muscular",
+    "type": "Amazon champion",
+    "who": "The pit’s champion, whom no man there has thrown.",
+    "look": "olive-green skin, a short, rough black crop, orange eyes, a scar through one brow, a strong, beautiful face",
+    "clothes": "a studded iron chest band, one spiked shoulder guard, hand wraps, a wide champion’s belt with an iron skull, a short dark green loincloth over tight shorts, bare thighs, fur boots; a giant jagged axe",
+    "act": "She raises one clenched fist to the left, her arm swelling, her other hand on her standing axe, with a fierce, dangerous stare.",
+    "pic": null,
+    "id": "envoy-horde-woman4"
+   }
+  ]
+ }
+}
