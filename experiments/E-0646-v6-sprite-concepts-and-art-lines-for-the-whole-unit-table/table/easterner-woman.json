@@ -2607,9 +2607,9 @@
    "blow": "barges in belly-first, bell swinging down overhead"
   },
   "art": {
-   "who": "Korean woman, heavy-set and round-bellied, with brown braids pinned over the crown, a broad linen apron and a big iron cauldron lid-shield.",
+   "who": "Korean woman, wide-hipped with full, strong thighs, a clear waist and a flat stomach, with brown braids pinned over the crown, a broad linen apron and a big iron cauldron lid-shield.",
    "idle": "She sips from her ladle, her lid-shield propped on her hip, smiling warmly at the viewer.",
-   "sad": "She hunches over her soup bowl, crying fat tears into it, her ladle drooping.",
+   "sad": "She hunches over her soup bowl, crying big tears into it, her ladle drooping.",
    "leisure": "She squats beside a small clay kimchi jar, lifting its lid for one blissful sniff.",
    "rest": "She sits slumped against her upright lid-shield, gnawing a rice crust, tired and content.",
    "talk": "She leans to the right, holding out a brimming ladle with a hand under it, eagerly coaxing.",
@@ -2620,8 +2620,8 @@
    "a": "She dips her wooden ladle deep into a steaming pot, a hungry ghost holding out a bowl, earnest.",
    "b": "She lifts the ladle and fills the bowl, the hungry ghost glowing pink with delight, kindly satisfied.",
    "other": "hungry ghost",
-   "windup": "She leans far back to the left, belly out, her lid-shield swung high behind her head, grinning.",
-   "attack": "She barges to the right belly-first, slamming her lid-shield out in front of her, shouting merrily.",
+   "windup": "She leans far back to the left, hips out, her lid-shield swung high behind her head, grinning.",
+   "attack": "She barges to the right hip-first, slamming her lid-shield out in front of her, shouting merrily.",
    "carry": "Iron lid-shield on right arm, ladle in sash",
    "swing": "left",
    "grip": "right hand"
@@ -3471,13 +3471,13 @@
    "blow": "drops her whole weight on them, sitting down"
   },
   "art": {
-   "who": "Very tall, heavy-set, soft Korean woman with a round belly and big arms, one thick dark braid, shaggy fur mantle, cream apron.",
-   "idle": "She cups her glowing lantern in both big hands, smiling softly down at it.",
+   "who": "Tall Korean woman with wide hips, full sturdy thighs, a neat belted waist and a flat stomach, one thick dark braid, shaggy fur mantle, cream apron.",
+   "idle": "She cups her glowing lantern in both hands, smiling softly down at it.",
    "sad": "She stands hunched and buries her face in her shaggy fur mantle, crying quietly.",
    "leisure": "She knits one enormous striped sock that hangs to her knees, humming with eyes shut.",
-   "rest": "She squeezes onto a tiny stool and rubs one enormous bare foot, sighing contentedly.",
-   "talk": "She bends forward and holds out one huge open hand to the right, coaxing gently.",
-   "angry": "She stands wide as a door, both fists on her hips, frowning down sternly.",
+   "rest": "She perches on a tiny stool and rubs one tired bare foot, sighing contentedly.",
+   "talk": "She bends forward and holds out one open hand to the right, coaxing gently.",
+   "angry": "She stands firm as a door, both fists on her hips, frowning down sternly.",
    "surprised": "She sits down hard with her legs out, clutching her apron close, eyes round and blushing.",
    "torn": "the robe split off both shoulders and up one thigh, one sleeve gone, the underskirt ragged",
    "celebrate": "She waltzes on tiptoe, hugging her lantern like a dance partner, braid flying, beaming.",
@@ -4587,15 +4587,15 @@
    "blow": "drops the banded mallet like a pile driver"
   },
   "art": {
-   "who": "Japanese woman, big, heavy-set and soft with a round belly and broad shoulders; glossy black bob with rounded bangs, oatmeal work bib, great iron-banded wooden mallet.",
+   "who": "Japanese woman, sturdy and shapely with capable shoulders, a trim waist, flat stomach, wide hips and thick muscular thighs; glossy black bob with rounded bangs, oatmeal work bib, great iron-banded wooden mallet.",
    "idle": "She pats the rope pad on her shoulder, offering to carry something, her mallet standing beside her, smiling kindly.",
    "sad": "She stands bowed with both palms pressed up overhead, propping up nothing, tears rolling down.",
    "leisure": "She kneels and sets one more wedge on a wobbly little pagoda of timber wedges, delighted.",
    "rest": "She sits heavily with legs crossed, breaking open a steaming sweet potato, blissful.",
    "talk": "She turns a timber wedge between her fingers, shoulders hunched, smiling shyly as she speaks.",
    "angry": "She plants her feet wide and spreads both arms like a wall, glaring to the right.",
-   "surprised": "She hops with knees together, tugging her torn bib down over her round belly, squeaking.",
-   "torn": "the work bib hanging by one strap, the undershirt ripped at the belly, one legging split",
+   "surprised": "She hops with knees together, tugging her torn bib down over her flat stomach, squeaking.",
+   "torn": "the work bib hanging by one strap, the undershirt ripped at the waist, one legging split",
    "celebrate": "She stamps like a sumo wrestler, one leg lifted high, hands on her knees, beaming.",
    "a": "She swings the great wooden mallet far back in both hands beside an upright timber prop, gentle-faced.",
    "b": "She twists forward, the great mallet thumping sideways against the foot of the upright timber prop, kindly smiling.",
@@ -6444,6 +6444,42 @@
   }
  },
  {
+  "id": "tailoring-6",
+  "concept": {
+   "idle": "searches for the spectacles on her own head",
+   "sad": "dabs her eyes with the unfinished crane panel",
+   "leisure": "fishes a lost needle out of her teacup",
+   "rest": "nods off mid-stitch, needle still raised",
+   "talk": "apologises with waving hands, threads trailing from sleeves",
+   "angry": "scolds tearfully, shaking one tiny needle",
+   "surprised": "leaps off a hidden needle, skirt ripped",
+   "celebrate": "flies the crane panel overhead like a kite",
+   "work": "pulls stitches tight, embroidered crane flapping its wing",
+   "walk": "hugs the crane panel, thread spool unrolling behind",
+   "blow": "jabs her needle out, eyes squeezed shut"
+  },
+  "art": {
+   "who": "Korean woman, slight and delicate, with a messy low bun, silver spectacles on top of her head, short pink hanbok jacket, and very full mint skirt",
+   "idle": "She pats about her face for the spectacles sitting on top of her head, puzzled.",
+   "sad": "She dabs her tears with a corner of the unfinished crane panel, shoulders drooping.",
+   "leisure": "She fishes a lost needle out of her teacup by its thread, happily relieved.",
+   "rest": "She sits on a low stool, nodding off over her sewing, the threaded needle still raised.",
+   "talk": "She apologises with both hands waving, loose threads trailing from her sleeves, flustered.",
+   "angry": "She shakes one tiny needle at arm's length like a sword, scolding tearfully.",
+   "surprised": "She leaps high off a hidden needle, clutching her behind, skirt billowing, in panic.",
+   "torn": "the full skirt ripped open up one side, one long jacket sleeve torn off",
+   "celebrate": "She runs with the crane panel flying overhead like a kite on its threads, overjoyed.",
+   "a": "She bends close over a small embroidery frame, pushing her needle into a silk crane.",
+   "b": "She leans back from the small frame, pulling the thread high, as the silk crane lifts a wing.",
+   "other": "",
+   "windup": "She shrinks away to the left, the needle held back high behind her head, terrified.",
+   "attack": "She lunges to the right, jabbing the needle out at full reach, eyes squeezed shut.",
+   "carry": "Crane panel hugged to the chest, thread spool trailing",
+   "swing": "none",
+   "grip": "right hand"
+  }
+ },
+ {
   "id": "thrall-alchemy-1",
   "concept": {
    "idle": "tucks red rocket inside coat, glancing sideways",
@@ -7035,9 +7071,9 @@
    "blow": "shoves the block forward with her belly behind"
   },
   "art": {
-   "who": "Korean woman, tall, heavy-set and soft with a round belly and big arms, one very thick waist-long dark brown braid, squared pale stone block",
+   "who": "Korean woman, tall, with full strong thighs, wide hips, a clear waist and a flat stomach, one very thick waist-long dark brown braid, squared pale stone block",
    "idle": "She hugs her stone block to her chest like a dear old friend, smiling softly down at it.",
-   "sad": "She crouches behind her small stone block, far too big to hide, peeking over it unhappily.",
+   "sad": "She crouches behind her small stone block, far too tall to hide, peeking over it unhappily.",
    "leisure": "She keeps a paper-tasselled shuttlecock bouncing on the side of her foot, softly delighted.",
    "rest": "She kneels at her stone block as if at a table, eating a big rice ball, content.",
    "talk": "She bends down kindly to the right and offers one open palm, smiling gently.",
@@ -7049,7 +7085,7 @@
    "b": "She leans back, the old pedlar popping up barefoot, two boots left standing in the mud, smiling kindly.",
    "other": "old pedlar",
    "windup": "She leans far back to the left, hugging the stone block high against her chest, brows lowered.",
-   "attack": "She shoves the stone block far out to the right with both hands, her big belly behind it.",
+   "attack": "She shoves the stone block far out to the right with both hands, her strong hips behind it.",
    "carry": "Stone block on the right shoulder, left hand held out",
    "swing": "none",
    "grip": "both hands"
@@ -10797,6 +10833,42 @@
    "carry": "Gourd hanging from the right hand, left thumb in the belt",
    "swing": "none",
    "grip": "right hand"
+  }
+ },
+ {
+  "id": "unarmed-5",
+  "concept": {
+   "idle": "sways on one foot, gourd on her shoulder",
+   "sad": "hugs her gourd, cheek resting against it",
+   "leisure": "balances a full wine cup on her forehead",
+   "rest": "lies with gourd for pillow, one eye open",
+   "talk": "waves a wine cup mid-story, spilling nothing",
+   "angry": "corks her gourd slowly, one eye open",
+   "surprised": "hiccups backward, robe ripped, sash unravelling",
+   "celebrate": "pours wine in a high arc into her mouth",
+   "work": "staggers at pilloried thrall, palm stopping before his nose",
+   "walk": "gourd dangling behind from one lazy finger",
+   "blow": "stumbles forward, elbow and hip striking together"
+  },
+  "art": {
+   "who": "Chinese woman, mature, soft and rounded, with a slipping black topknot, rosy cheeks, a loose wide-sleeved plum robe and a large wine gourd.",
+   "idle": "She sways on one foot, wine gourd slung over her shoulder, smiling sleepily at the viewer.",
+   "sad": "She hugs her big wine gourd, cheek resting against it, gazing down wistfully.",
+   "leisure": "She balances a full wine cup on her forehead, arms spread wide, smiling drowsily.",
+   "rest": "She lies with her head on her gourd, feet up on a wine jar, one eye open.",
+   "talk": "She tells a story with sweeping sleeves, waving a brimming wine cup, amused and drowsy.",
+   "angry": "She slowly pushes the cork into her gourd, one eye open, not amused.",
+   "surprised": "She hiccups and tips backward on her heels, eyes round, her sash unravelling through the air.",
+   "torn": "one wide robe sleeve, the robe's hem in strips, one trouser leg below the thigh",
+   "celebrate": "She holds her gourd high overhead, pouring wine in a long arc into her mouth.",
+   "a": "She sways far back on her heels, palm drawn back, and the pilloried thrall watches her warily.",
+   "b": "She lurches forward, palm stopping at the pilloried thrall's nose, and the pilloried thrall flinches, knees knocking.",
+   "other": "pilloried thrall",
+   "windup": "She teeters far back to the left, gourd raised high in her left hand, smiling drowsily.",
+   "attack": "She stumbles right, elbow and hip striking out together, gourd trailing behind in her left hand.",
+   "carry": "Gourd dangling behind from one right finger",
+   "swing": "left",
+   "grip": "left hand"
   }
  },
  {

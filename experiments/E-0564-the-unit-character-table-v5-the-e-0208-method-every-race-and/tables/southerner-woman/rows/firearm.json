@@ -127,7 +127,7 @@
   "personality": "cocky, reckless, loud, loyal to her crew",
   "expression": "a lopsided cocky grin, one brow raised",
   "face": "a Tribal face, warm tanned skin, a long narrow face with a sharp chin, a straight slim nose, wide full lips, thick straight dark brows over heavy-lidded dark brown eyes; black hair shaved close on the left side, long thin twists falling over the right shoulder",
-  "body": "athletic",
+  "body": "toned",
   "bodyText": "toned, sporty muscle, firm shoulders, strong thighs; warm tanned bare midriff, arms and shoulders",
   "mark": "",
   "heightCm": 173,
@@ -154,5 +154,44 @@
   "heritage": "tribal",
   "skin": "tanned",
   "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-5",
+  "name": "Mediterranean pirate admiral",
+  "archetypeFamily": "lusty",
+  "twist": "A sun-browned Mediterranean pirate admiral who fires two pistols, winks at the survivors and invites the handsomest to dinner.",
+  "personality": "bold, flirtatious, merry, shameless, generous",
+  "expression": "a flushed, inviting grin with a slow wink",
+  "face": "a Mediterranean face, a ripe beauty in her late forties with sun-browned olive skin and a warm flush, sun creases at the corners of her eyes and deep smile lines, a proud curved nose, wide coral lips and bold black brows; dark brown eyes lined in kohl; a thick cloud of near-black shoulder-length curls with a few silver threads, tied back from her brow with a white scarf; big gold hoop earrings",
+  "body": "mature",
+  "bodyText": "a mature woman's curvy figure, a very full bust, a soft waist, wide hips and strong thighs, sun-browned olive skin at the throat and chest",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "costume",
+  "clothingSubtype": "pirate, open admiral's coat",
+  "clothes": "a long turquoise admiral's coat with broad gold-braided cuffs and lapels worn wide open, a white blouse with full sleeves and a deep laced neckline, a turquoise-and-gold striped sash low on the hips, two crossed brown pistol belts, close white breeches and tan sea boots with gold buckles",
+  "palette": [
+   [
+    "turquoise",
+    "#1fa7a3"
+   ],
+   [
+    "gold",
+    "#e0b03c"
+   ],
+   [
+    "white",
+    "#faf7ef"
+   ]
+  ],
+  "kit": "a pair of long flintlock pistols with gold-chased barrels and turquoise-inlaid grips",
+  "variant": "paired flintlock pistols",
+  "work": "Overseer: keeps the lookout on the Watchtower with a brass spyglass",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
  }
 ]

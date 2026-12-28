@@ -134,7 +134,7 @@ Drawn together with the body changes, once the designer has settled the distribu
 - **Desert salt-mine foreman** (`southerner-man/mining-3`): three arms ("add note to redo desert saltmin foreman since he has three arms"). His sprite sheet is fine.
 - Done: **Chinese horseback archer** (`easterner-woman/bow-3`), "her arms is drawn the wrong way": drawn again on 2026-12-29 without the twist backward (`raw/pics/easterner-woman~bow-3.png`; a second version is `fix-b-…`), waits for the designer's look.
 
-## The new bodies in the table (29 December 2026): staged, waiting for the designer's look
+## The new bodies in the table (29 December 2026): accepted (point 3619) and in the tables
 
 D-1103 point 3602. 210 men and 41 women change body, 20 mature women are new (12 mercs, 8 thralls); page "Body types", https://claude.ai/artifact/EEjRNJW5t2SavvbJns3kjA.
 - `body_pick.py` (first round, `pick-1.json`), then `slender_pick.py` and `hunk_fix.py` after the designer's words of point 3614: Slender is the bishounen, 4.8%, new ones only elves and humans, chosen from the Hunks; Lean mostly human; Hunk keeps its number, so as many Beefy men become Hunks (`body/pick.json`). `body_rows.py write|read|stale|fix`: only the body words change in row, splash and sprite lines (`body/change/`); fresh readers `body/read.json`, `read2.json`. `body_final.py` joins all into `body/final.json` (change: whole rows and lines; label: women whose word changes only). `thick_split.py`: the Thick and Plump split, varied.
@@ -143,4 +143,4 @@ D-1103 point 3602. 210 men and 41 women change body, 20 mature women are new (12
 - `chubby_look.py`: 11 of the new Chubby men look it already and keep their picture. `body/net.json`: what must be drawn again (213 splashes, 156 sheets, and the 20 new women).
 - `elf-man/thrall-roguery-1` (court beauty, bare chest, collar): the image tool refused his splash ("moderation_blocked"); write him a milder scene and more clothes before the run.
 - Open: `southerner-man/thrall-melee-natural-or-beast-1` has a row but no splash or sprite lines at all (older than this round).
-- **After the designer's yes:** write `body/final.json` and `mature20/` into the tables as `apply.py` and `newmercs.py` do, set the art gate, draw.
+- `apply_bodies.py dry|go`, then `merge46.py`: written into the tables; `body_check.py` counts them fresh. Drawing: `body/draw.json` (224 splashes, 176 sheets), `body_run.sh`; the pictures of the old bodies are in `raw/old-body/`. The 27 changed combat thralls not drawn before have their new prompts in E-0707 `prompts/`.

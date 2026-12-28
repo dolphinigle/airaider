@@ -218,5 +218,49 @@
   "restraint": "A plain cuff of rough dark iron sits on each bare wrist, the two not joined.",
   "jobPiece": "a covered wicker snake basket",
   "keepsake": "a coiled copper snake armlet on her left upper arm"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-6",
+  "name": "Elf silk-moth keeper thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A shy elf silk-moth keeper who whispers to her moths all evening and blushes when a person answers instead.",
+  "personality": "shy, gentle, soft-spoken, patient",
+  "expression": "a shy, blushing half-smile with lowered eyes",
+  "face": "a gentle, fine-boned mature elf face with fair ivory skin, faint lines under the eyes and at the corners of the mouth, and a soft blush over high cheekbones; pointed ears, a small straight nose and pale rose lips; very long, straight mulberry-brown hair, loosely tied low at the back, with one white forelock falling beside the cheek; soft moss-green eyes with long lashes",
+  "body": "mature",
+  "bodyText": "a mature woman's slim, willowy figure, narrow shoulders, a small bust, a slender waist and long graceful arms, fair ivory skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose, ankle-length dress of undyed ivory silk in three thin layers, the outer ones frayed and snagged over an opaque underdress, with wide elbow sleeves and a soft green cord at the waist, a gauzy mulberry-dyed shawl round the shoulders with a few pale moths resting on it, bare feet",
+  "palette": [
+   [
+    "undyed ivory",
+    "#e9dfc9"
+   ],
+   [
+    "mulberry",
+    "#7a3f5c"
+   ],
+   [
+    "soft green",
+    "#9cb088"
+   ]
+  ],
+  "kit": "a shallow woven basket of fresh mulberry leaves, a few pale silk moths resting on her shawl",
+  "variant": "mulberry-leaf basket",
+  "work": "Animal Handling: feeds the silk moths with mulberry leaves and tends their cocoons",
+  "disposition": "Earnest worker",
+  "before": "A silk-moth keeper at a quiet forest weaving house",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single thin hide cord is tied loosely round her right ankle.",
+  "jobPiece": "basket of mulberry leaves",
+  "keepsake": ""
  }
 ]

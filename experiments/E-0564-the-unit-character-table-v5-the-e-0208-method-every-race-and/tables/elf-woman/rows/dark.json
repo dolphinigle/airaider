@@ -142,5 +142,41 @@
   "kit": "drifting black mist that seeps from her gloves and coat hem, with an empty brass-tipped sabre scabbard on her belt",
   "variant": "drifting black mist",
   "work": "Leadership: serves as steward, setting the company's watches and duty rosters"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-5",
+  "name": "Elf deposed shadow queen",
+  "archetypeFamily": "sadist",
+  "twist": "A deposed elf shadow queen who smiles tenderly while her darkness closes in, and never forgets a traitor's name.",
+  "personality": "regal, cruel, patient, soft-spoken, unforgiving",
+  "expression": "a tender, chilling smile with cold, steady eyes",
+  "face": "a mature adult elf face, regal and beautiful, with pale skin faintly tinted violet, thin lines beside the mouth and fine creases beneath the eyes, pointed ears, long hollowed cheeks, a high narrow nose and thin dark violet lips; pale silver eyes under straight black brows; raven hair falling straight to the hips, streaked with long bands of silver",
+  "body": "mature",
+  "bodyText": "a mature woman's very tall, slender figure, a long neck, narrow waist, slim hips and endless legs, pale violet-tinted skin",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "high-collared court gown with a slashed skirt",
+  "clothes": "a black silk court gown fitted close from throat to hip, with a tall stiff collar standing open behind the neck, tarnished silver embroidery like bare branches down the bodice, a long skirt slashed into panels to mid-thigh that show a vivid violet lining, long black gloves past the elbow, pointed black boots and a low, tarnished silver crown with two of its points broken off",
+  "palette": [
+   [
+    "black",
+    "#15131b"
+   ],
+   [
+    "violet",
+    "#6f3bb0"
+   ],
+   [
+    "tarnished silver",
+    "#8e8f94"
+   ]
+  ],
+  "kit": "a slim tarnished silver sceptre tipped with a fist-sized orb of darkness that trails black, hand-shaped smoke",
+  "variant": "royal sceptre of darkness",
+  "work": "Mage: works shadow spells and binds darkness into orbs in the Mage Tower"
  }
 ]

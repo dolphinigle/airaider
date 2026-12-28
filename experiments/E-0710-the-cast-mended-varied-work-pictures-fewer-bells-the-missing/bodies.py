@@ -1,4 +1,7 @@
 """The body types: python3 -B bodies.py -> women-bodies.json (who changes), docs/design/body-types.md, and the page's data and pictures in the folder given as argument."""
+import sys
+if '--again' not in sys.argv: raise SystemExit('The tables hold the new bodies since 29 December 2026 (apply_bodies.py): the "before" numbers would come out wrong. Change body-shares.md by hand.')
+
 import contextlib,io,re,collections,os,json,random,sys; OUT=sys.argv[1] if len(sys.argv)>1 else ''
 src=open('mature_mix.py').read().split('\npick={}')[0]
 with contextlib.redirect_stdout(io.StringIO()): exec(src)
@@ -106,7 +109,7 @@ shares=f'''# Body shares: the locked target table
 
 **For any new work** (events' people, envoys, new mercs and thralls): use the **target share** column. It counts all races together; a race may lean its own way ([unit-art.md](unit-art.md) section 9) as long as the whole comes out here. Machine copy: `body-shares.json`.
 
-**The state of the character table:** the changes are written and staged (`body/final.json`, `mature20/`), waiting for the designer's word. Folder 1 (E-0710) puts them in, all at once; nobody else changes a merc's or a thrall's body.
+**The state of the character table:** it holds these shares since 2026-12-29 (E-0710). Nobody changes a merc's or a thrall's body without the designer's word.
 
 ## Women
 

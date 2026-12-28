@@ -154,5 +154,44 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-5",
+  "name": "European rapier-and-dagger duellist",
+  "archetypeFamily": "femme fatale",
+  "twist": "A velvet-voiced European duellist with rapier and dagger who has outlived every rival and still dances with their brothers.",
+  "personality": "seductive, poised, witty, dangerous",
+  "expression": "a slow, amused half-smile with one brow lifted",
+  "face": "a European face, an elegant beauty in her late forties with fair ivory skin, fine lines at the outer corners of her eyes and a soft crease beside her smile, sculpted cheekbones, a slender slightly arched nose and full wine-red lips; warm hazel eyes under dark arched brows; wavy black hair swept into a loose knot at the nape, one broad white lock curving down from her temple",
+  "body": "mature",
+  "bodyText": "a mature woman's slim, elegant figure, very long legs, a narrow waist, a modest bust, a fencer's lean arms, fair ivory skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted velvet doublet and breeches",
+  "clothes": "a wine-red velvet doublet cut close to the waist with rows of tiny black buttons and slashed sleeves showing ivory silk, a wide ivory lace collar lying open at the throat, tight black breeches, soft black boots to the thigh with turned-down cuffs, a narrow black sword belt and one long black glove on the left hand",
+  "palette": [
+   [
+    "wine red",
+    "#7a1730"
+   ],
+   [
+    "black",
+    "#19161a"
+   ],
+   [
+    "ivory",
+    "#f3ead7"
+   ]
+  ],
+  "kit": "a long rapier with a blackened swept hilt and a matching parrying dagger with a wine-red grip",
+  "variant": "rapier and parrying dagger",
+  "work": "Punisher: keeps the Pillory Hall in order with a soft voice and a sharp smile",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

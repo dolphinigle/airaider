@@ -87,12 +87,12 @@
    "blow": "swats with the broom like beating carpets"
   },
   "art": {
-   "who": "European woman, heavy-set and round-bellied with ruddy skin, a floppy black pointed hat, a bushy brown tail of hair, a patched plum skirt and striped stockings",
+   "who": "European woman, wide-hipped and full-thighed with a clear waist and ruddy skin, a floppy black pointed hat, a bushy brown tail of hair, a patched plum skirt and striped stockings",
    "idle": "She leans heavily on her upright long ladle, one fist on her hip, squinting sourly.",
    "sad": "She pulls the floppy hat brim down over her ears with both hands, shoulders slumped.",
    "leisure": "She pops a pickled onion into her mouth from the jar hugged under her arm, smirking.",
    "rest": "She slumps against the upright crooked broom, rubbing her aching lower back, grimacing.",
-   "talk": "She counts prices off on her thick fingers for someone off to the right, grumbling.",
+   "talk": "She counts prices off on her strong fingers for someone off to the right, grumbling.",
    "angry": "She shakes the crooked broom by its neck, scolding its bristles nose to nose.",
    "surprised": "She jumps back, hugging her smoking hat against her burst bodice, eyes wide open.",
    "torn": "bodice laces burst, one blouse sleeve ripped off, skirt torn to the knee",
@@ -177,6 +177,42 @@
    "carry": "Mortar on left hip, pestle in right hand",
    "swing": "right",
    "grip": "both hands"
+  }
+ },
+ {
+  "id": "alchemy-6",
+  "concept": {
+   "idle": "draws the glass dipper along her wrist",
+   "sad": "sniffs the last trace in an empty vial",
+   "leisure": "trails a peach blossom down her own throat",
+   "rest": "cools her sore bare feet with rose petals",
+   "talk": "offers her scented wrist for an opinion",
+   "angry": "pinches her nose, fanning the stench with her mantle",
+   "surprised": "clutches her torn stola, vials scattering from the girdle",
+   "celebrate": "showers herself with petals from the dish",
+   "work": "dips a rose in warm oil, lifts it dripping",
+   "walk": "bottle held in two fingers, mantle trailing",
+   "blow": "flings stinging perfume into the foe's eyes"
+  },
+  "art": {
+   "who": "Roman woman with an hourglass figure, honey-blonde hair rolled at the nape, floor-length peach stola, amethyst mantle, and a girdle hung with coloured vials",
+   "idle": "She draws the glass dipper slowly along her raised wrist, smiling dreamily.",
+   "sad": "She holds an empty vial to her nose, sniffing wistfully for the last trace.",
+   "leisure": "She tips back her head and trails a peach blossom down her throat, blissful.",
+   "rest": "She sits on a low stool, rubbing rose petals over one sore bare foot, relieved.",
+   "talk": "She holds out her scented wrist to be smelled, smiling, sure of the answer.",
+   "angry": "She pinches her nose and fans away a stench with her mantle, disgusted.",
+   "surprised": "She staggers back clutching her torn stola, breathless, as vials scatter from her girdle.",
+   "torn": "the stola's skirt ripped up one thigh, one shoulder torn open, the mantle in shreds",
+   "celebrate": "She tips the petal dish high over her head and laughs under the falling petals.",
+   "a": "She bends over a small bowl of warm oil, dipping a long-stemmed rose deep into it.",
+   "b": "She leans back from the small bowl, lifting the dripping rose high above it, delighted.",
+   "other": "",
+   "windup": "She leans far back to the left, the open perfume bottle drawn behind her head, coldly smiling.",
+   "attack": "She lunges to the right, flinging perfume from the bottle at full reach, nose wrinkled in scorn.",
+   "carry": "Amethyst bottle dangling from two right-hand fingers",
+   "swing": "left",
+   "grip": "right hand"
   }
  },
  {
@@ -918,7 +954,7 @@
    "who": "European seamstress, a slender, willowy grown woman with a long light-brown fringe, loose low braid, wide pale blue lace collar and belt of thread spools",
    "idle": "She winds a glowing red thread around one raised finger, smiling bashfully at the viewer.",
    "sad": "She unpicks a red embroidered heart from a small cloth, its thread dangling, close to tears.",
-   "leisure": "She stretches a web of glowing red thread between her fingers, shaped like a flower, shyly enchanted.",
+   "leisure": "She stretches a web of glowing red thread between her fingers, shaped like a chapel window, shyly enchanted.",
    "rest": "She sleeps curled up on her side around a big thread spool, red thread round her fingertips.",
    "talk": "She lifts her lace collar over her mouth and peeks to the right, speaking shyly.",
    "angry": "She bites through a red thread stretched tight between her fists, glaring through her fringe.",
@@ -2265,6 +2301,42 @@
    "carry": "One fan-blade on the right shoulder",
    "swing": "left",
    "grip": "right hand"
+  }
+ },
+ {
+  "id": "dual-wield-5",
+  "concept": {
+   "idle": "balances her dagger's point on a gloved fingertip",
+   "sad": "reads an old rival's letter, dagger lowered",
+   "leisure": "peels an orange in one ribbon with dagger",
+   "rest": "kneads her weary calf, one thigh boot off",
+   "talk": "traces her words in air with rapier tip",
+   "angry": "draws off her long glove, finger by finger",
+   "surprised": "parries blindly with the dagger, doublet slashed",
+   "celebrate": "dances cheek to cheek with her upright rapier",
+   "work": "flicks an apple off pilloried thrall's head",
+   "walk": "dagger spinning in right hand, left on rapier",
+   "blow": "catches high with dagger, thrusts rapier beneath"
+  },
+  "art": {
+   "who": "European woman, slim and very long-legged, with a loose black knot and one white lock, wine-red doublet, black thigh boots, rapier and dagger",
+   "idle": "She balances her dagger upright by its point on one gloved fingertip, coolly amused.",
+   "sad": "She reads an old rival's letter, her dagger hanging forgotten at her side, wistful.",
+   "leisure": "She peels an orange with her dagger in one long dangling ribbon, quietly pleased.",
+   "rest": "She sits on a stool with one boot off, kneading her weary calf, sighing.",
+   "talk": "She traces her words in the air with the tip of her rapier, smiling slyly.",
+   "angry": "She draws off her long glove finger by finger, smiling sweetly with deadly eyes.",
+   "surprised": "She sways backward, parrying blindly with her dagger, lips parted, hair coming loose.",
+   "torn": "the doublet slashed open across the waist, one sleeve cut away, the breeches slit at one thigh",
+   "celebrate": "She dances cheek to cheek with her upright rapier, eyes closed, as if with a lover.",
+   "a": "She draws her rapier back, eyeing the apple on the head of the pilloried thrall, who cringes.",
+   "b": "She leans in and flicks the apple away with her rapier as the pilloried thrall jerks back.",
+   "other": "pilloried thrall",
+   "windup": "She coils back to the left, dagger held up in guard, rapier drawn far behind her, smiling.",
+   "attack": "She lunges low to the right, dagger raised high, rapier thrust beneath it at full reach.",
+   "carry": "Dagger spinning in right hand, left on rapier hilt",
+   "swing": "none",
+   "grip": "one weapon in each hand"
   }
  },
  {

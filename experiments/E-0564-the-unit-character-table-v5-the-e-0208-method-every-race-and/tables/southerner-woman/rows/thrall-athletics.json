@@ -10,7 +10,7 @@
   "personality": "fiery, proud, quick-tempered, tireless",
   "expression": "a hard glare, jaw clenched",
   "face": "a Desert face with deep brown skin, black hair shaved at both sides with one long braid down her back, fierce dark eyes under straight heavy brows, a strong straight nose, full lips pressed tight",
-  "body": "athletic",
+  "body": "toned",
   "bodyText": "toned, corded athletic muscle, firm shoulders and strong thighs, a bare deep brown midriff and long brown legs",
   "mark": "",
   "heightCm": 172,
@@ -104,7 +104,7 @@
   "personality": "easy-going, hardy, sporty, cheerful toiler",
   "expression": "a crooked, sweaty grin",
   "face": "a Tribal face with brown skin, short springy twists, warm dark eyes, high wide cheekbones, a broad nose and a strong square jaw",
-  "body": "athletic",
+  "body": "toned",
   "bodyText": "toned, sporty muscle, broad firm shoulders, strong arms and thighs, brown skin shining with sweat",
   "mark": "",
   "heightCm": 175,
@@ -233,5 +233,52 @@
   "restraint": "none",
   "jobPiece": "a bucksaw",
   "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-6",
+  "name": "Island deep-reef diver thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A barefoot Island pearl diver who holds her breath longer than anyone and swears no owner can hold the sea.",
+  "personality": "independent, calm, playful, stubborn",
+  "expression": "a serene, knowing smile with a stubborn lift of the chin",
+  "face": "a Polynesian islander face, a lovely woman in her mid-forties with warm brown skin, salt-worn laugh lines fanning from the eyes and soft lines round the mouth; high wide cheekbones, a broad soft nose and full lips; long, loose dark-brown waves to the waist, their sun-bleached streaks turning silver; deep sea-green eyes",
+  "body": "mature",
+  "bodyText": "a mature woman's lean, long-limbed swimmer's figure, strong sloping shoulders, a modest bust, a long supple waist and long firm legs, warm brown skin on the midriff, arms and legs",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a faded coral cloth wrap top crossed over the chest and tied behind the neck, its ends frayed, a short sea-green skirt of torn sailcloth knotted at the left hip, strings of small white shells round both ankles, midriff and legs bare, bare feet",
+  "palette": [
+   [
+    "faded coral",
+    "#d4775f"
+   ],
+   [
+    "sea green",
+    "#4d8c7b"
+   ],
+   [
+    "pearl black",
+    "#2b2d35"
+   ]
+  ],
+  "kit": "a thick coil of wet hauling rope",
+  "variant": "hauling rope",
+  "work": "Athletics: hauls water barrels up from the well by rope in the Work Yard",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Defiant",
+  "before": "A pearl diver who worked the deep reefs",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A plain rough rope belt is knotted low round her waist with one small blank wooden tag hanging at the right side.",
+  "jobPiece": "a coil of hauling rope",
+  "keepsake": "a single black pearl on a thin cord at her throat"
  }
 ]

@@ -82,7 +82,7 @@
   "personality": "easy-going, sporty, friendly, always hungry",
   "expression": "a broad, lopsided grin, bright relaxed eyes",
   "face": "warm brown skin, a handsome adult face with a firm jaw, a broad straight nose, thick dark brows and a wide mouth; light amber eyes; short tousled black hair pushed back off her forehead; black wolf ears, one tipped sideways",
-  "body": "athletic",
+  "body": "toned",
   "bodyText": "toned, sporty muscle, firm shoulders, strong forearms, a flat defined stomach, strong thighs; warm brown skin; a bushy black wolf tail with a grey tip",
   "mark": "",
   "heightCm": 170,
@@ -178,5 +178,41 @@
   "kit": "a long two-tined iron basting fork and a lidded black iron smoke pot with thin curls of hickory smoke rising from its vents",
   "variant": "basting fork and smoke pot",
   "work": "Cooking: smokes and slow-roasts the meat for the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-6",
+  "name": "Wolfkin chocolate maker",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender wolfkin chocolate maker who remembers everyone's favourite and saves an extra piece for whoever had a hard day.",
+  "personality": "tender, attentive, warm, generous",
+  "expression": "a soft, loving smile with crinkled eyes",
+  "face": "a warm, pretty adult face in her late forties with golden tan skin, soft lines in her cheeks when she smiles and gentle creases beneath the eyes, round rosy cheeks, a short soft nose and a full, kind mouth; deep brown eyes; wavy chestnut hair greying at the temples, gathered at the crown with a wide rose ribbon and falling loose behind; fluffy chestnut wolf ears with cream inner fur",
+  "body": "mature",
+  "bodyText": "a mature woman's plump, cosy figure, a full soft bust, a round belly, wide round hips and soft strong arms, golden tan skin, a thick chestnut wolf tail with a cream tip",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted linen work dress with an apron",
+  "clothes": "a rose linen dress with a rounded neckline, a bodice fitted snugly over her full figure and a gathered skirt to the calf, sleeves rolled above the elbows, a cream half-apron dusted with cocoa, chocolate-brown piping at neck and hem, chocolate-brown stockings and rose-buckled brown clogs",
+  "palette": [
+   [
+    "rose",
+    "#d9788a"
+   ],
+   [
+    "cream",
+    "#f8ecd4"
+   ],
+   [
+    "chocolate brown",
+    "#4e2c1e"
+   ]
+  ],
+  "kit": "a copper whisk, a small copper pot of melted chocolate and a flat tray of moulded chocolates",
+  "variant": "copper whisk, chocolate pot",
+  "work": "Cooking: melts, whisks and moulds chocolates in the kitchen for the mess hall"
  }
 ]

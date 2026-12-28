@@ -1311,7 +1311,7 @@
    "blow": "charges belly-first behind the big copper pot"
   },
   "art": {
-   "who": "Catkin woman, heavy-set and soft with a round belly, full bust and strong forearms; round copper top bun, orange tabby ears, thick tabby tail, white bib apron.",
+   "who": "Catkin woman, short and curvy with a full bust, clear waist, flat stomach, wide hips, full thighs and strong forearms; round copper top bun, orange tabby ears, thick tabby tail, white bib apron.",
    "idle": "She blows on a steaming ladle of soup and offers a taste, smiling warmly.",
    "sad": "She stands holding one full bowl of soup gone cold, shoulders sunk, ears drooping.",
    "leisure": "She balances her tin ladle on the tip of her nose, arms spread wide, delighted.",
@@ -1324,9 +1324,9 @@
    "a": "She stands bent over the copper pot, her tin ladle dipped deep in the soup, determined.",
    "b": "She stands straight and lifts the full tin ladle high above the copper pot, soup dripping, pleased.",
    "other": "",
-   "windup": "She leans far back to the left, hugging the big copper pot against her belly, determined.",
-   "attack": "She charges to the right belly-first, ramming the big copper pot ahead of her, shouting.",
-   "carry": "Copper pot hugged to her belly in both arms",
+   "windup": "She leans far back to the left, hugging the big copper pot against her waist, determined.",
+   "attack": "She charges to the right shoulder-first, ramming the big copper pot ahead of her, shouting.",
+   "carry": "Copper pot hugged to her waist in both arms",
    "swing": "none",
    "grip": "both hands"
   }
@@ -5508,6 +5508,42 @@
   }
  },
  {
+  "id": "roguery-6",
+  "concept": {
+   "idle": "swings the emerald pouch from one fingertip",
+   "sad": "winds silk rope round her hand, ears drooping",
+   "leisure": "cracks a tiny strongbox, ear pressed close",
+   "rest": "dozes in a hammock knotted from silk rope",
+   "talk": "hands back a ring, shrugging innocently",
+   "angry": "snaps the silk rope taut between her fists",
+   "surprised": "springs backward, tail bristling, jerkin laces burst",
+   "celebrate": "piles on every stolen-back necklace at once",
+   "work": "whisks a noble guest's necklace off, refastens it",
+   "walk": "rope coil on shoulder, pouch tossed in palm",
+   "blow": "whips the rope's hook round in an arc"
+  },
+  "art": {
+   "who": "Catkin woman, mature, slim and supple, with a jaw-length ash-blonde bob, silver-tipped charcoal ears and tail, and a short emerald half-cape.",
+   "idle": "She swings the emerald pouch from one fingertip, hip cocked, grinning slyly at the viewer.",
+   "sad": "She slowly winds the silk rope round her hand, head bowed and ears drooping.",
+   "leisure": "She holds a tiny strongbox against her ear, turning its dial with delighted concentration.",
+   "rest": "She dozes in a small hammock knotted from silk rope, legs and tail dangling over the edge.",
+   "talk": "She holds out a stolen ring with one hand and shrugs, all innocence.",
+   "angry": "She snaps the silk rope taut between her fists, ears flat and eyes narrowed.",
+   "surprised": "She springs backward off the ground, tail bristling, as the laces of her jerkin burst.",
+   "torn": "the jerkin open at the midriff, one sleeve, one legging below the thigh",
+   "celebrate": "She throws her arms wide, laughing, with a dozen stolen-back necklaces heaped round her neck.",
+   "a": "She leans in and slips the necklace off the noble guest, who gazes away, unaware.",
+   "b": "She leans back, dangling the necklace high, and the noble guest clutches her bare throat, astonished.",
+   "other": "noble guest",
+   "windup": "She leans far back to the left, whirling the hooked rope high behind her, grinning.",
+   "attack": "She lunges low to the right, whipping the rope's hook out in a long, flat arc.",
+   "carry": "Rope coil on left shoulder, right hand tossing pouch",
+   "swing": "left",
+   "grip": "right hand"
+  }
+ },
+ {
   "id": "single-weapon-1",
   "concept": {
    "idle": "lights a flame on her rapier's tip",
@@ -6783,11 +6819,11 @@
    "blow": "rams the mill beam forward with her belly"
   },
   "art": {
-   "who": "Big, soft, heavy-set catkin woman with ruddy-tan skin, a round belly, one long honey-brown braid, round cream ears and a ginger tail.",
+   "who": "Wide-hipped, strong-thighed catkin woman with ruddy-tan skin, a clear waist and a flat stomach, one long honey-brown braid, round cream ears and a ginger tail.",
    "idle": "She carries a short mill beam across both shoulders, arms hooked over it, smiling shyly.",
    "sad": "She stands pressing an empty rope halter to her cheek, goad trailing, eyes wet.",
    "leisure": "She hums softly to a ladybird climbing up her raised thumb, charmed.",
-   "rest": "She sits dozing back to back with a small sleeping ox, peaceful and heavy.",
+   "rest": "She sits dozing back to back with a small sleeping ox, peaceful and still.",
    "talk": "She twists the end of her rope belt and speaks shyly down to her toes.",
    "angry": "She lowers her head like a charging ox, fists clenched, puffing hard through her nose.",
    "surprised": "She hides behind her upright mill beam, far too narrow for her, peeking out in alarm.",
@@ -6796,8 +6832,8 @@
    "a": "She stands with feet braced, arms stretched toward a small ox, gripping its halter rope, patient.",
    "b": "She stands with feet braced, leaning far back, pulling the small ox's halter rope to her chest, patient.",
    "other": "",
-   "windup": "She leans far back to the left, hugging the mill beam upright against her belly, cheeks puffed.",
-   "attack": "She charges to the right, ramming the level mill beam forward with her belly, eyes squeezed shut.",
+   "windup": "She leans far back to the left, hugging the mill beam upright against her body, cheeks puffed.",
+   "attack": "She charges to the right, ramming the level mill beam forward with her hips, eyes squeezed shut.",
    "carry": "Mill beam on the right shoulder",
    "swing": "left",
    "grip": "both hands"
@@ -10599,7 +10635,7 @@
    "blow": "topples the slab sword like a falling door"
   },
   "art": {
-   "who": "Catkin woman, very tall and heavy-set, brown skin, tawny mane, round lioness ears, scorched grey plate, ember-orange cloak, door-wide slab greatsword",
+   "who": "Catkin woman, very tall with full strong thighs, wide hips and a clear waist, brown skin, tawny mane, round lioness ears, scorched grey plate, ember-orange cloak, door-wide slab greatsword",
    "idle": "She leans back against her upright slab sword, arms folded, gazing calmly at the viewer.",
    "sad": "She holds one tooth of her necklace between her fingers, head bowed, eyes closed.",
    "leisure": "She squats and fries an egg on the hot flat of her slab sword, watching patiently.",
@@ -10707,21 +10743,21 @@
    "blow": "clamps both arms shut in a crushing hug"
   },
   "art": {
-   "who": "Catkin woman, very tall and heavy-set with a soft round belly and huge arms, black topknot, big grey-brown tabby ears, thick tabby tail.",
-   "idle": "She opens both huge arms wide, offering a hug with a soft, warm smile.",
+   "who": "Catkin woman, very tall, with full strong thighs, wide hips, a clear waist, a flat stomach and strong arms, black topknot, big grey-brown tabby ears, thick tabby tail.",
+   "idle": "She opens both strong arms wide, offering a hug with a soft, warm smile.",
    "sad": "She wraps both arms round herself and rocks gently, chin tucked, ears low.",
-   "leisure": "She cradles a curled-up hedgehog in one huge palm, gazing down at it tenderly.",
-   "rest": "She sleeps on her back, knees drawn up, both hands resting on her round belly.",
+   "leisure": "She cradles a curled-up hedgehog in one cupped palm, gazing down at it tenderly.",
+   "rest": "She sleeps on her back, knees drawn up, both hands resting on her flat stomach.",
    "talk": "She squats down low facing right, shyly twiddling her thumbs as she speaks to somebody.",
    "angry": "She bear-hugs a thick log until it splinters, eyes squeezed shut, growling low.",
-   "surprised": "She hunches up in shock, big arms crossed over her unravelling chest wrap, cheeks flushed.",
+   "surprised": "She hunches up in shock, strong arms crossed over her unravelling chest wrap, cheeks flushed.",
    "torn": "chest wrap unravelling in long loose strips, trunks ripped at one thigh, leg wraps trailing, chest covered",
    "celebrate": "She bounces on one foot, beaming upward, both hands cupped high above her broad shoulders.",
-   "a": "She draws back both huge red-banded hands, a sulky thrall holding up her own small palms, tender.",
+   "a": "She draws back both red-banded hands, a sulky thrall holding up her own small palms, tender.",
    "b": "She claps her palms gently against the thrall's, who skids backward on her heels, sheepishly apologetic.",
    "other": "thrall",
-   "windup": "She leans far back on one leg, both huge arms flung wide open, cheeks puffed.",
-   "attack": "She lunges forward and clamps both huge arms shut in a crushing hug, eyes squeezed shut.",
+   "windup": "She leans far back on one leg, both strong arms flung wide open, cheeks puffed.",
+   "attack": "She lunges forward and clamps both strong arms shut in a crushing hug, eyes squeezed shut.",
    "carry": "Empty hands, right fiddling with left red wristband",
    "swing": "none",
    "grip": "both hands"

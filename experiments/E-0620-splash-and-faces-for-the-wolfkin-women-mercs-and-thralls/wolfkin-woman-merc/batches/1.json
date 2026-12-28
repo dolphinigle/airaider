@@ -239,7 +239,7 @@
   "eyes": "viewer",
   "pose": "She braces her great shield against a huge crashing wave, spray bursting round it, looking calmly back, soft eyes on the viewer",
   "place": "At dawn, in a wild storm, on a stone harbour wall below a lighthouse.",
-  "out": "closed rounded sea-green plate armour, shut over chest and belly, a knee-length butter-yellow quilted gambeson, bare forearms, oak-brown belt, trousers, boots with knee plates",
+  "out": "closed rounded sea-green plate armour, shut over chest and stomach, a knee-length butter-yellow quilted gambeson, bare forearms, oak-brown belt, trousers, boots with knee plates",
   "kit": "a great round oak shield and a round-headed mace",
   "look": "deep brown skin, short thick black curls, upright black wolf ears, large soft chocolate-brown eyes, full round cheeks, wide nose",
   "faces": [
@@ -438,6 +438,25 @@
    "a squealing smile, eyes sparkling",
    "an offended glare, lip curled",
    "a scandalised gasp, gold lids wide"
+  ]
+ },
+ {
+  "id": "cooking-6",
+  "plan": "Whipping chocolate into flying ribbons for someone's hard day",
+  "kind": "movement",
+  "shape": "work with the hands",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She whips melted chocolate so hard that ribbons fly round her copper pot, smiling lovingly, her face and eyes on the viewer.",
+  "place": "On a rainy evening, in a warm stone kitchen with hanging copper pans.",
+  "out": "a rose linen dress with rounded neckline, snug bodice and gathered calf-length skirt, sleeves rolled above the elbows, chocolate-brown piping, a cocoa-dusted cream half-apron, chocolate-brown stockings, rose-buckled brown clogs",
+  "kit": "a copper whisk, a small copper pot, a tray of chocolates",
+  "look": "golden tan skin, rosy cheeks, wavy chestnut hair greying at the temples, half gathered under a wide rose ribbon, fluffy chestnut wolf ears with cream fur, deep brown eyes",
+  "faces": [
+   "a gentle, listening look",
+   "crinkled eyes, soft loving smile",
+   "a hurt frown, ears drooping",
+   "a small gasp, ears perked"
   ]
  }
 ]

@@ -348,7 +348,7 @@
   "eyes": "viewer",
   "pose": "She carries her huge sulking wolf in both arms toward the wash trough, laughing, her face turned to the viewer, eyes on the viewer.",
   "place": "On a bright morning, in a walled thrall yard with a stone wash trough.",
-  "out": "a faded moss-green homespun halter wrap knotted behind the neck, belly bare, a short ragged grey-brown skirt with a matted cream fleece edge over fitted homespun shorts, a cord belt, frayed fleece calf wraps, a carved wooden whistle on a cord",
+  "out": "a faded moss-green homespun halter wrap knotted behind the neck, flat stomach bare, a short ragged grey-brown skirt with a matted cream fleece edge over fitted homespun shorts, a cord belt, frayed fleece calf wraps, a carved wooden whistle on a cord",
   "res": "a wide collar of plaited rawhide cord round her neck, its front smooth and plain",
   "kit": "a grown grey she-wolf, pale ruff, dark back, amber eyes",
   "look": "fair rosy skin, broad round face, dimpled chin, soft blue eyes, thick chestnut brows, chestnut hair in two long heavy braids over her chest",
@@ -677,6 +677,26 @@
    "proud beam, chin lifted high",
    "freckled nose scrunched, nostrils flared",
    "jaw drops, eyes perfectly round"
+  ]
+ },
+ {
+  "id": "thrall-weapon-and-shield-3",
+  "plan": "Shield punch staggers this season's best young challenger",
+  "kind": "movement",
+  "shape": "thrust",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She slams her shield into a big young gladiator, gladius drawn back, smirking, her hard stare turned to the viewer",
+  "place": "In pouring rain, in a walled gladiators' training yard, chained fighters watching.",
+  "out": "a broad, thick bandeau of scuffed tan hide buckled firmly round the chest, a dented bronze guard on the left shoulder, a faded crimson pleated fighting skirt to mid-thigh, a wide tan hide belt with bronze studs, tan linen wrist wraps, midriff bare, worn laced sandals to the knee",
+  "res": "a riveted dark iron band collar with a short broken chain hanging from its front, and a separate rough iron cuff round each ankle",
+  "kit": "a short, broad gladius and a round laurel-embossed bronze shield",
+  "look": "short brown hair flecked with grey, a rough curling crop brushed forward; fair, wind-weathered skin; steady hazel eyes; a pale old scar through the left brow",
+  "faces": [
+   "one-sided smirk, measuring stare",
+   "broad grin, scarred brow up",
+   "jaw set, teeth bared",
+   "eyes wide, smirk gone"
   ]
  }
 ]

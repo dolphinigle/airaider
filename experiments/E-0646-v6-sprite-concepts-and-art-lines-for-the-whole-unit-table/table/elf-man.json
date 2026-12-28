@@ -1239,7 +1239,7 @@
    "blow": "swats backhanded with the ladle, not even looking"
   },
   "art": {
-   "who": "Big, broad elf man with a big round belly, rosy skin, tight ginger curls, drowsy green eyes, sage-green knit jumper, red neckerchief, long wooden ladle.",
+   "who": "Chubby, soft elf man with a big round belly, full cheeks and plump arms, rosy skin, tight ginger curls, drowsy green eyes, sage-green knit jumper, red neckerchief, long wooden ladle.",
    "idle": "He props his chin on top of his upright ladle, drowsing on his feet with a lazy smile.",
    "sad": "He lies face down in a heap, the ladle limp in one outstretched hand, utterly glum.",
    "leisure": "He leans back with arms spread, balancing a soup spoon on his nose, happily cross-eyed.",
@@ -1491,7 +1491,7 @@
    "blow": "jabs the chisel out from behind his back"
   },
   "art": {
-   "who": "Elf man, trim and well-cut, golden skin, jaw-length auburn waves, pointed ears with brass hoops, open peacock-blue waistcoat over a bare chest, brass puzzle lock.",
+   "who": "Elf man, slender and lithe with a narrow waist, golden skin, jaw-length auburn waves, pointed ears with brass hoops, open peacock-blue waistcoat over a smooth bare chest, brass puzzle lock.",
    "idle": "He dangles the brass puzzle lock from one finger, hip cocked, smiling knowingly at the viewer.",
    "sad": "He sits hunched, peering through the keyhole of his brass lock, his smile gone.",
    "leisure": "He fits a tiny drawer into a walnut shell held up close to his eye, delighted.",
@@ -1563,21 +1563,21 @@
    "blow": "bounces foe off his belly, crossbow stock following"
   },
   "art": {
-   "who": "Burly elf man with a big round belly and powerful forearms, thick square-cut grey-brown beard, hooked nose, pointed ears, broad tool belt.",
+   "who": "Lean, wiry elf man with a flat, hard stomach and ropy forearms, thick square-cut grey-brown beard, hooked nose, pointed ears, broad tool belt.",
    "idle": "He plucks the string of his upright crossbow, one pointed ear bent close, listening critically.",
    "sad": "He drops a broken crossbow trigger into his open bolt case, shoulders sagging, bitterly disappointed.",
    "leisure": "He cracks a hazelnut in the middle of his crossbow, squinting with gleeful concentration.",
    "rest": "He sits cross-legged, picking crumbs out of his beard and eating them, thoroughly satisfied.",
    "talk": "He knocks on the stock of his upright crossbow with his knuckles, proudly vouching for it.",
    "angry": "He bites a bowstring in two, yanking both ends apart with his fists, furious.",
-   "surprised": "He reels back from his crossbow's snapped, whipping string, belly bouncing out, mouth gaping.",
-   "torn": "jerkin burst open over the belly, shirt split, one sleeve in ribbons",
-   "celebrate": "He strums his crossbow across his belly like a lute, beard flung high, singing proudly.",
+   "surprised": "He reels back from his crossbow's snapped, whipping string, elbows flying out, mouth gaping.",
+   "torn": "jerkin ripped open over the hard stomach, shirt split, one sleeve in ribbons",
+   "celebrate": "He strums his crossbow across his waist like a lute, beard flung high, singing proudly.",
    "a": "He holds his leaf-carved crossbow beside one long ear, finger hooked under the taut string, frowning.",
    "b": "He lets the string snap, leaning his ear closer as it quivers in a blur, grudgingly proud.",
    "other": "",
-   "windup": "He leans far back to the left, belly thrust out, crossbow raised behind his shoulder, scowling.",
-   "attack": "He charges belly first to the right, ramming the crossbow's stock forward at full reach, roaring.",
+   "windup": "He leans far back to the left, chest thrust out, crossbow raised behind his shoulder, scowling.",
+   "attack": "He charges shoulder first to the right, ramming the crossbow's stock forward at full reach, roaring.",
    "carry": "Crossbow hanging from the belt hook, hands twisting bowstring",
    "swing": "none",
    "grip": "both hands"
@@ -2067,7 +2067,7 @@
    "blow": "dives in knee-first, trailing the drake's lime sparks"
   },
   "art": {
-   "who": "A streamlined, wide-shouldered elf man with fair skin, swept-back silver-blue hair, a skintight violet-blue riding suit, goggles, and an eagle-sized storm drake.",
+   "who": "A sleek, slender, long-legged elf man with fair skin, swept-back silver-blue hair, a skintight violet-blue riding suit, goggles, and an eagle-sized storm drake.",
    "idle": "He snaps the strap of his goggles with a sharp smirk, the storm drake perched on his forearm.",
    "sad": "He turns away with his head low while the storm drake tugs at his limp hand.",
    "leisure": "He flicks a cherry stone into the air, smirking as the storm drake leaps to snap it up.",
@@ -2535,7 +2535,7 @@
    "blow": "lunges full length behind the white thorn point"
   },
   "art": {
-   "who": "Elf man, tall and muscular with powerful shoulders, long straight pale pink hair, white bark plate armour with deep pink roses, twisted green briar lance.",
+   "who": "Elf man, tall and slender with a narrow waist and long legs, long straight pale pink hair, white bark plate armour with deep pink roses, twisted green briar lance.",
    "idle": "He stands guard with his lance upright, a snail on a velvet cushion in his palm, solemn.",
    "sad": "He kneels with his head bowed, laying his lance on the ground before him, lost.",
    "leisure": "He crouches and feeds a pink rose petal to the snail on its velvet cushion, adoring.",
@@ -3111,7 +3111,7 @@
    "blow": "shoves a snowdrift forward with the staff's crosspiece"
   },
   "art": {
-   "who": "Huge, big-bellied, muscular elf man with a full white beard, bushy brows, honey-coloured wool coat with fleece hood and a thick crosspiece staff",
+   "who": "Very tall, athletic, broad-shouldered elf man with a full white beard, bushy brows, honey-coloured wool coat with fleece hood and a thick crosspiece staff",
    "idle": "He leans on his great staff and holds one coat flap wide open as a windbreak, smiling kindly.",
    "sad": "He pulls his big hood tightly shut around his beard with both mitts, shoulders drooping.",
    "leisure": "He cups a small hollow snow lantern in his mitts, watching its candle glow, softly delighted.",
@@ -3119,8 +3119,8 @@
    "talk": "He bends forward on his staff and offers his open mitt, gently inviting someone along.",
    "angry": "He thumps his staff down hard with both hands, glaring, his beard bristling with frost.",
    "surprised": "He tumbles onto his backside, boots in the air, his hood fallen over one startled eye.",
-   "torn": "coat burst open over the belly, one sleeve ripped off, trousers in tatters",
-   "celebrate": "He rocks back with laughter, both mitts holding his big round belly.",
+   "torn": "coat burst open over the hard chest and flat stomach, one sleeve ripped off, trousers in tatters",
+   "celebrate": "He rocks back with laughter, both mitts holding his firm, flat stomach.",
    "a": "He plants his crosspiece staff to one side against a waist-high snowdrift, flakes whirling round him, patient.",
    "b": "He sweeps the staff across, and the snow rolls aside from green grass and small flowers, kindly smiling.",
    "other": "",
@@ -3183,7 +3183,7 @@
    "blow": "charges behind a two-handed thrust, bright edge blazing"
   },
   "art": {
-   "who": "Elf man, tall and broad-shouldered, long pale copper hair, silver helm with one broken wing, pale gold plate, long torn storm-blue cape, silver longsword",
+   "who": "Elf man, tall, slender and long-legged, long pale copper hair, silver helm with one broken wing, pale gold plate, long torn storm-blue cape, silver longsword",
    "idle": "He rests his longsword across his armoured shoulders, cape thrown back, smiling with quiet defiance.",
    "sad": "He reads a long, worn paper roll of names, head bowed, one hand on his heart.",
    "leisure": "He plays chess alone on a small pocket board in his palm, chin in hand, amused.",
@@ -4273,8 +4273,8 @@
    "surprised": "He jumps upright, black hound ears springing from his hair, jacket bursting open, eyes wide.",
    "torn": "the jacket burst open down the front, one sleeve ripped off, trousers torn at the thigh",
    "celebrate": "He spins round after his own wagging black hound tail, laughing with delight.",
-   "a": "The black hound stands braced on four legs, jaws open before a padded partner's thick sleeve, alert.",
-   "b": "The black hound clamps its jaws on the sleeve and hauls back, the padded partner skidding, its tail wagging.",
+   "a": "He crouches as a black hound beast, jaws open before a padded partner's thick sleeve, alert.",
+   "b": "He clamps his hound jaws on the sleeve and hauls back, the padded partner skidding, tail wagging, eager.",
    "other": "padded partner",
    "windup": "He crouches low, twisted away to the left, cudgel drawn far back, growling.",
    "attack": "He lunges far to the right, jabbing the cudgel's silver cap upward, snarling fiercely.",
@@ -5451,7 +5451,7 @@
    "blow": "smacks down hard with his emerald velvet slipper"
   },
   "art": {
-   "who": "Big elf man with thick arms and a big round bare belly, full dark beard, silver temples, open emerald silk jacket, old-rose trousers, crystal wine decanter",
+   "who": "Chubby elf man with soft plump arms, full cheeks and a big round bare belly, full dark beard, silver temples, open emerald silk jacket, old-rose trousers, crystal wine decanter",
    "idle": "He swirls the wine in his glass and pats his round belly, grinning knowingly at the viewer.",
    "sad": "He pulls his open jacket closed over his round belly with both hands, looking down, hurt.",
    "leisure": "He rubs oil into his full beard with both hands, eyes closed, humming happily.",
@@ -5487,7 +5487,7 @@
    "blow": "hurls his silver goblet at a forehead"
   },
   "art": {
-   "who": "Elf man, tall and sculpted with a broad bare back, hip-length straight black hair, sleeveless black silk tunic, ruby collar, black folding fan, silver goblet",
+   "who": "Elf man, tall and slender with a long smooth bare back and narrow waist, hip-length straight black hair, sleeveless black silk tunic, ruby collar, black folding fan, silver goblet",
    "idle": "He looks over the edge of his open black fan at the viewer, one brow raised, sneering.",
    "sad": "He stands with his bare back to the viewer, head bowed, hiding his face behind his long hair.",
    "leisure": "He pushes a rich admirer's gold ring deep into a bread loaf, nose averted, secretly pleased.",
@@ -5495,7 +5495,7 @@
    "talk": "He inspects the fingernails of one raised hand, hip cocked, delivering an insult with a sneer.",
    "angry": "He pours his goblet out onto the floor at arm's length, smiling sweetly with cold eyes.",
    "surprised": "He hides his hips behind his open fan, nose in the air, cheeks burning.",
-   "torn": "silk tunic slashed open across the chest and abs, one trouser leg ripped away",
+   "torn": "silk tunic slashed open across the smooth chest and flat stomach, one trouser leg ripped away",
    "celebrate": "He taps his closed fan against his palm in one slow clap, chin high, almost smiling.",
    "a": "He clutches a round loaf to his silk chest, nose turned up beside a kneeling beggar, sneering.",
    "b": "He drops his arm, pushing the loaf into the beggar's raised hands, face turned away, secretly smiling.",
@@ -5811,7 +5811,7 @@
    "blow": "bonks straight down with the kettle's round bottom"
   },
   "art": {
-   "who": "Elf man, big and muscular with a round belly, warm brown skin, long loose dark curls, a short full beard and a patched copper kettle.",
+   "who": "Elf man, tall and athletic with broad shoulders and a flat, firm stomach, warm brown skin, long loose dark curls, a short full beard and a patched copper kettle.",
    "idle": "He holds up his copper kettle and taps it with a small hammer, tilting his ear to it dreamily.",
    "sad": "He sits slumped, peering with one sad eye through the hole in a ruined pot.",
    "leisure": "He places a tiny copper lid on an acorn between two fingertips, smiling with delight.",
@@ -6099,7 +6099,7 @@
    "blow": "lazily waves wisps in, three blades chopping together"
   },
   "art": {
-   "who": "Elf man, tall and broad-shouldered, brown skin, long dark violet high tail, teal full plate, short black cape, three teal wisps holding blades",
+   "who": "Elf man, tall, slender and narrow-waisted, brown skin, long dark violet high tail, teal full plate, short black cape, three teal wisps holding blades",
    "idle": "He inspects his nails, one hip cocked, while three wisps hold up his blades, bored.",
    "sad": "He cradles a broken sword across both palms, head bowed, his wisps drooping round him.",
    "leisure": "He sips wine with his little finger out and grimaces, finding fault with it.",
@@ -6243,11 +6243,11 @@
    "blow": "slaps foe silly with a long wet eel"
   },
   "art": {
-   "who": "Elf man, big and muscular with a round bare belly, tanned skin, messy blond-brown hair, wide shallow reed hat, sea-green loincloth, long woven eel baskets",
+   "who": "Elf man, lean and wiry with long limbs and a flat, hard bare stomach, tanned skin, messy blond-brown hair, wide shallow reed hat, sea-green loincloth, long woven eel baskets",
    "idle": "He leans on his upright eel basket, tipping up his hat with a sleepy grin.",
    "sad": "He sits slumped, pulling his wide hat brim down over both ears, sulking.",
    "leisure": "He sits tickling the chin of a fat trout in his water-filled hat, chuckling.",
-   "rest": "He dozes on his back with knees drawn up, hat resting on his round belly.",
+   "rest": "He dozes on his back with knees drawn up, hat resting on his flat stomach.",
    "talk": "He stands with both hands stretched wide apart, boasting about the size of an eel.",
    "angry": "He sits on his own squashed hat, arms folded, grumpy as a woken bear.",
    "surprised": "He hops on one foot with an eel wrapped round his thighs, wide awake and yelping.",
@@ -8367,15 +8367,15 @@
    "blow": "slams the staff down, fire bursting ahead"
   },
   "art": {
-   "who": "Massive, big-bellied elf man with copper-bronze skin, a long black mane with ember-orange tips, a short black beard and a short staff with a burning stone head.",
+   "who": "Tall, lean elf man with long limbs and tight, sinewy muscle, copper-bronze skin, a long black mane with ember-orange tips, a short black beard and a short staff with a burning stone head.",
    "idle": "He stands planted with the flaming staff upright in his fist, thumb in his rope belt, glaring.",
    "sad": "He sits hunched, stroking the singed fur at his neck, his staff burnt down to a wisp.",
    "leisure": "He squats and pinches a glowing lump of lava into a tiny boar, grinning with pride.",
-   "rest": "He sleeps on his back with his knees drawn up, his big round belly gently smoking.",
+   "rest": "He sleeps on his back with his knees drawn up, his flat stomach gently smoking.",
    "talk": "He scorches a line on the ground with his staff and growls his terms across it.",
    "angry": "He pounds the basalt head of his staff against his own chest, sparks flying, roaring a challenge.",
-   "surprised": "He clutches his glowing belly, cheeks bulging and eyes wide, smoke puffing out as his tunic bursts.",
-   "torn": "tunic burst open over chest and belly, its hem ripped to rags around the thighs",
+   "surprised": "He clutches his glowing stomach, cheeks bulging and eyes wide, smoke puffing out as his tunic bursts.",
+   "torn": "tunic burst open over chest and stomach, its hem ripped to rags around the thighs",
    "celebrate": "He blows a fat smoke ring and thrusts his flaming staff through it, bellowing with laughter.",
    "a": "He heaves his flaming basalt-headed staff over his shoulder above a cracked black boulder, snarling.",
    "b": "He slams the staff down on the boulder, and roaring fire shoots from its cracks, glaring proudly.",
@@ -9339,21 +9339,21 @@
    "blow": "swings his copper-plated belly round like a bell"
   },
   "art": {
-   "who": "Big, heavy elf man with a round belly, short white crop, thick grey moustache, pointed ears, a copper breastplate and a short bronze hand cannon",
-   "idle": "He rests his bronze hand cannon on his round belly, buffing it with a rag, smiling proudly.",
+   "who": "Lean, wiry elf man with roped forearms and a flat stomach, short white crop, thick grey moustache, pointed ears, a copper breastplate and a short bronze hand cannon",
+   "idle": "He rests his bronze hand cannon in the crook of his arm, buffing it with a rag, smiling proudly.",
    "sad": "He holds a cracked bronze bell to his ear, head bowed, listening with sorrowful eyes.",
    "leisure": "He sits filing the rim of a small handbell, squinting closely, quietly pleased.",
-   "rest": "He sleeps on his back, knees up, hands on his round belly, a rag over his face.",
+   "rest": "He sleeps on his back, knees up, hands on his flat stomach, a rag over his face.",
    "talk": "He faces right, drawing a huge round shape in the air with both hands, beaming proudly.",
    "angry": "He folds his polishing rag into a tiny square, shoulders hunched, moustache bristling, glaring.",
    "surprised": "He flies backwards off his feet, arms flung wide, moustache drooping, his breastplate swinging loose.",
-   "torn": "The breastplate hanging by one strap, the jacket burst open over the belly, one sleeve ripped off",
+   "torn": "The breastplate hanging by one strap, the jacket torn open over the stomach, one sleeve ripped off",
    "celebrate": "He drums on his copper breastplate with both fists, head thrown back, laughing loudly.",
    "a": "He holds a glowing ladle level above a small clay mould, bronze hand cannon at his feet, concentrating.",
    "b": "He tips the ladle, and a bright thread of molten bronze pours into the mould, sparks jumping, proud.",
    "other": "",
-   "windup": "He twists far back to the left, cannon raised high in his right hand, belly pulled in.",
-   "attack": "He swings round and slams his copper-plated belly to the right, cannon flung out behind him, roaring.",
+   "windup": "He twists far back to the left, cannon raised high in his right hand, stomach pulled taut.",
+   "attack": "He swings round and slams his copper-plated chest to the right, cannon flung out behind him, roaring.",
    "carry": "Cannon in left arm, rag over right shoulder",
    "swing": "right",
    "grip": "right hand"
@@ -9375,7 +9375,7 @@
    "blow": "slaps backhand with the folded fan, face averted"
   },
   "art": {
-   "who": "Elf man, tall and well-muscled, porcelain-fair, with glossy plum hair loose to his knees, a slipped-off sapphire court coat and a pale silk fan.",
+   "who": "Elf man, tall and exquisitely slim, porcelain-fair, with glossy plum hair loose to his knees, a torn sapphire court coat over a ruffled white shirt and a pale silk fan.",
    "idle": "He loops his neck chain over one finger like fine jewellery, fan half open, smugly serene.",
    "sad": "He hides behind his open silk fan, only his puffy, tearful eyes peeking over it.",
    "leisure": "He drapes his long hair over one arm and combs it slowly, utterly pleased with himself.",
@@ -9915,7 +9915,7 @@
    "blow": "sweeps both roped fists upward, a wave crashing ahead"
   },
   "art": {
-   "who": "Elf man, tall and muscular with pale bluish skin, waist-long flowing aquamarine hair, a shell neckpiece, a blue-green silk hip drape and roped wrists.",
+   "who": "Elf man, tall, slender and supple with pale bluish skin, waist-long flowing aquamarine hair, a shell neckpiece, a blue-green silk hip drape and roped wrists.",
    "idle": "He holds a big silver fish upright like a sceptre, chin high, coolly expectant.",
    "sad": "He unthreads the shells from his neckpiece one by one, head bowed, quietly grieving.",
    "leisure": "He kneels over a large water-filled shell, blowing a tiny leaf boat across it, amused.",
@@ -10167,7 +10167,7 @@
    "blow": "swings a stuffed wool sack, eyes squeezed shut"
   },
   "art": {
-   "who": "Elf man, huge and muscular with a big round belly, shaggy brown hair, full brown beard, pink ear tips, oversized lumpy wool tunic.",
+   "who": "Elf man, tall, chubby and soft with a big round belly, plump arms and full cheeks, shaggy brown hair, full brown beard, pink ear tips, oversized lumpy wool tunic.",
    "idle": "He peeks shyly over an enormous armful of fleece, blushing at the viewer.",
    "sad": "He huddles inside loose yarn wound round and round himself, chin tucked and sulking.",
    "leisure": "He strokes a fat little sheep he has rolled from fleece, perched on his knee, smiling bashfully.",
@@ -10383,7 +10383,7 @@
    "blow": "skims a poisoned ring sidearm from his sleeve"
   },
   "art": {
-   "who": "Tall, broad-shouldered elf man with long silver-brown hair over one shoulder, one yellow and one clouded white eye, and a wide-sleeved dove-blue gown-coat.",
+   "who": "Tall, slender, long-legged elf man with long silver-brown hair over one shoulder, one yellow and one clouded white eye, and a wide-sleeved dove-blue gown-coat.",
    "idle": "He holds a flat bronze ring up to his yellow eye and peers through it, smiling knowingly.",
    "sad": "He stands with bowed head and lets his bronze rings drop from his hand one by one.",
    "leisure": "He plays chess against himself on a tiny board in his palm, moving a piece with a sly smile.",

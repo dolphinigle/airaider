@@ -843,10 +843,10 @@
    "blow": "swings a full bucket round, water and all"
   },
   "art": {
-   "who": "A heavy-set, round-bellied Slavic woman with a messy wheat-blond bun, loose duck-egg shift, terracotta under-bodice, walnut clogs and two water buckets",
-   "idle": "She leans on her upright pump handle, round belly out, smiling sleepily.",
+   "who": "A Slavic woman with wide hips, full strong thighs, a clear waist and a flat stomach, a messy wheat-blond bun, loose duck-egg shift, terracotta under-bodice, walnut clogs and two water buckets",
+   "idle": "She leans on her upright pump handle, one wide hip out, smiling sleepily.",
    "sad": "She crouches by her bucket and slowly stirs the water with one finger, downcast.",
-   "leisure": "She sits cracking sunflower seeds, the husks piling up on her round belly, perfectly content.",
+   "leisure": "She sits cracking sunflower seeds, the husks piling up in her lap, perfectly content.",
    "rest": "She dozes on a stool with a foot in each water bucket, pump handle across her lap, blissful.",
    "talk": "She rests her chin on top of her upright pump handle, chatting lazily.",
    "angry": "She stands over her two set-down buckets, slowly rolling up a sleeve, brows low.",
@@ -5631,7 +5631,7 @@
    "blow": "barges in belly first, hammer held crosswise"
   },
   "art": {
-   "who": "Nordic woman, tall, heavy-set and soft with a round belly and big shoulders, thick red-blond braid, long tan leather apron, enormous forge hammer",
+   "who": "Nordic woman, tall and powerfully curved with strong shoulders, a well-marked waist, flat stomach, wide hips and mighty full thighs, thick red-blond braid, long tan leather apron, enormous forge hammer",
    "idle": "She stands beside her enormous upright hammer, patting its iron head fondly like a good ox.",
    "sad": "She sits hunched on the ground, gazing sadly at one big anchor link in her palm.",
    "leisure": "She sits cross-legged, tying a big sailor's knot in a thick rope, smiling contentedly.",
@@ -5639,13 +5639,13 @@
    "talk": "She bends forward kindly, showing a tiny anchor charm in her cupped hands, explaining it gently.",
    "angry": "She stands broad over her laid-down hammer, raising both bare fists, heavy brows lowered.",
    "surprised": "She has landed on her bottom, legs out, blinking in shock, her torn apron hanging from one strap.",
-   "torn": "the apron's snapped strap and ragged bib, the wool shirt split over the belly, one trouser leg",
+   "torn": "the apron's snapped strap and ragged bib, the wool shirt split over the waist, one trouser leg",
    "celebrate": "She hugs her enormous hammer to her chest and swings it off the ground, chuckling happily.",
    "a": "She props a leaning little stone arch with her head, holding the last block at her waist, patient.",
    "b": "She pushes the last block up into the arch's gap, head still propping the stones, softly pleased.",
    "other": "",
    "windup": "She leans far back to the left, hammer held crosswise in both hands against her shoulder, jaw set.",
-   "attack": "She barges to the right belly first, shoving the crosswise hammer out ahead with both hands, resolute.",
+   "attack": "She barges to the right shoulder first, shoving the crosswise hammer out ahead with both hands, resolute.",
    "carry": "Hammer across both shoulders, wrists draped over it",
    "swing": "none",
    "grip": "both hands"
@@ -8907,21 +8907,21 @@
    "blow": "charges belly-first, ramming the crate ahead"
   },
   "art": {
-   "who": "Nordic woman, heavy-set and soft with a round belly and broad hips, a messy strawberry-blond bun, a wide russet smock and an apple crate",
-   "idle": "She rests her apple crate on her round belly, munching an apple, drowsy and contented.",
+   "who": "Nordic woman, wide-hipped with full strong thighs, a clear waist and a flat stomach, a messy strawberry-blond bun, a wide russet smock and an apple crate",
+   "idle": "She rests her apple crate on her wide hip, munching an apple, drowsy and contented.",
    "sad": "She sits on her crate, turning an unbitten apple round in her hands, gloomily quiet.",
-   "leisure": "She blows across the mouth of a fat cider jug to make it hum, cheeks round, contented.",
+   "leisure": "She blows across the mouth of a squat cider jug to make it hum, cheeks round, contented.",
    "rest": "She sleeps slouched against her crate, legs flopped wide, an apple balanced on her head.",
    "talk": "She waves a half-eaten apple in a lazy circle as she chats, easygoing and kind.",
-   "angry": "She sits immovable on her crate, arms folded over her belly, pouting stubbornly.",
+   "angry": "She sits immovable on her crate, arms folded over her chest, pouting stubbornly.",
    "surprised": "She flails on one leg, arms thrown wide, apples flying up from her tipping crate.",
    "torn": "the smock ripped off one shoulder and split up one side to the thigh, one sleeve gone",
-   "celebrate": "She shimmies her belly with both arms up, an apple clenched between her teeth, delighted.",
+   "celebrate": "She shimmies her hips with both arms up, an apple clenched between her teeth, delighted.",
    "a": "She stands stretching one arm up to a red apple on a small apple tree, crate on hip, calm.",
    "b": "She stands by the same tree, lowering the red apple into the crate on her hip, quietly content.",
    "other": "",
-   "windup": "She rears back to the left, hugging the apple crate tight against her belly, cheeks puffed.",
-   "attack": "She charges belly-first to the right, ramming the crate ahead of her in both hands, apples bouncing.",
+   "windup": "She rears back to the left, hugging the apple crate tight against her stomach, cheeks puffed.",
+   "attack": "She charges hip-first to the right, ramming the crate ahead of her in both hands, apples bouncing.",
    "carry": "Apple crate on left shoulder",
    "swing": "right",
    "grip": "both hands"
@@ -9141,6 +9141,42 @@
    "carry": "Coin box hugged in the left arm",
    "swing": "right",
    "grip": "both hands"
+  }
+ },
+ {
+  "id": "thrall-negotiation-6",
+  "concept": {
+   "idle": "drapes amber brocade over one arm, chin raised",
+   "sad": "counts her necklace's stones, lids lowered",
+   "leisure": "holds a bee in amber to the candle",
+   "rest": "rubs one aching foot, back perfectly straight",
+   "talk": "names her price with two raised fingers",
+   "angry": "turns her back, flinging brocade over her shoulder",
+   "surprised": "clutches brocade round her ripped court gown",
+   "celebrate": "parades with the brocade as a royal train",
+   "work": "fingers the merchant's cloth, drops it disdainfully",
+   "walk": "brocade under one arm, other hand lifting skirt",
+   "blow": "slaps with her iron-braceleted hand, looking away"
+  },
+  "art": {
+   "who": "Slavic woman, mature, stately and very straight-backed, with a high crown of platinum braids, a faded ice-blue court gown and a great amber necklace.",
+   "idle": "She stands very straight, amber brocade draped over one arm, chin raised in a cool half-smile.",
+   "sad": "She counts the stones of her amber necklace between her fingers, head bowed, eyes lowered.",
+   "leisure": "She holds an amber stone up to a candle, admiring the bee trapped inside.",
+   "rest": "She sits on a stool, back perfectly straight, rubbing one bare foot with a pained look.",
+   "talk": "She names her price with two raised fingers, looking coolly down her nose.",
+   "angry": "She turns her back and flings the brocade over her shoulder, nose in the air.",
+   "surprised": "She staggers back, clutching the amber brocade to her ripped gown, mouth open.",
+   "torn": "one gown sleeve, the skirt slit to mid-thigh, a strip at the waist",
+   "celebrate": "She parades with the amber brocade trailing from her shoulders like a royal train, smiling graciously.",
+   "a": "She lifts a cloth high between two fingers, inspecting it, and the cloth merchant leans in hopefully.",
+   "b": "She drops the cloth, face turned away in disdain, and the cloth merchant slumps, clutching her head.",
+   "other": "cloth merchant",
+   "windup": "She leans back to the left, braceleted left hand raised high behind her, eyes haughtily closed.",
+   "attack": "She slaps far out to the right with her braceleted left hand, looking away, bored.",
+   "carry": "Brocade under right arm, left hand lifting skirt",
+   "swing": "none",
+   "grip": "left hand"
   }
  },
  {
@@ -10652,6 +10688,42 @@
    "attack": "She whirls round, warhammer flying out to the right at arm's length in both hands, laughing.",
    "carry": "Warhammer on right shoulder, left arm waving high",
    "swing": "left",
+   "grip": "both hands"
+  }
+ },
+ {
+  "id": "two-handed-heavy-5",
+  "concept": {
+   "idle": "shoulders her greataxe, fist on belt, laughing",
+   "sad": "hugs her axe, bearskin pulled over her head",
+   "leisure": "whittles a toy longship with the huge greataxe",
+   "rest": "snores face-down on her spread bearskin",
+   "talk": "acts out an old battle with both arms",
+   "angry": "bellows, hurling her bearskin to the ground",
+   "surprised": "skids back on her heels, tunic in tatters",
+   "celebrate": "hoists an ale barrel overhead, drinking the stream",
+   "work": "lifts pillory and thrall together like a barbell",
+   "walk": "greataxe across both shoulders, wrists hooked over haft",
+   "blow": "spins full circle, greataxe at arm's reach"
+  },
+  "art": {
+   "who": "Nordic woman, mature, towering and powerfully muscled, with one very thick steel-grey braid, a shaggy white bearskin mantle and a massive double-bitted greataxe.",
+   "idle": "She stands with the greataxe on her shoulder, fist on her belt, laughing at the viewer.",
+   "sad": "She sits hugging her upright greataxe, the bearskin pulled over her head like a hood.",
+   "leisure": "She whittles a tiny toy longship with the blade of her huge greataxe, wholly absorbed.",
+   "rest": "She snores face-down over a barrel spread with her bearskin, arms and legs dangling.",
+   "talk": "She acts out an old battle, swinging an invisible axe with both arms, roaring merrily.",
+   "angry": "She bellows, red-cheeked, hurling her bearskin to the ground with both hands.",
+   "surprised": "She skids back on her heels, arms wheeling, her dropped jaw turning into a grin.",
+   "torn": "the tunic's hem in tatters, its midriff ripped open, one shoulder strap, one boot top",
+   "celebrate": "She hoists an ale barrel overhead with both arms and drinks from the pouring stream.",
+   "a": "She squats, gripping a pillory like a barbell, and the pilloried thrall braces both feet on the floor.",
+   "b": "She lifts the pillory overhead, laughing, and the pilloried thrall dangles from it, legs kicking.",
+   "other": "pilloried thrall",
+   "windup": "She twists far round to the left, greataxe drawn back high in both hands, laughing.",
+   "attack": "She spins with the greataxe flung out to the right at arm's length, braid flying, roaring.",
+   "carry": "Greataxe across both shoulders, wrists hooked over haft",
+   "swing": "none",
    "grip": "both hands"
   }
  },

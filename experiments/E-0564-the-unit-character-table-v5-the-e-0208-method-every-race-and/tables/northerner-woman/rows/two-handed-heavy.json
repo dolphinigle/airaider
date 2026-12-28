@@ -49,7 +49,7 @@
   "personality": "cold, practical, disciplined, blunt",
   "expression": "flat, measuring stare, mouth set straight",
   "face": "a Nordic face, weathered fair skin, a long narrow face with hard cheekbones, a high-bridged nose, thin straight brows, a firm jaw, flat grey eyes, ash-brown hair pulled back into one hard, tight braid",
-  "body": "athletic",
+  "body": "toned",
   "bodyText": "lean and toned, firm square shoulders, strong forearms, a flat hard stomach, long powerful thighs, weathered fair skin",
   "mark": "",
   "heightCm": 175,
@@ -154,5 +154,44 @@
   "heritage": "nordic",
   "skin": "fair",
   "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-5",
+  "name": "Nordic greataxe champion",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A roaring Nordic greataxe champion who keeps retiring and always comes back laughing for one more fight.",
+  "personality": "loud, fearless, merry, stubborn, big-hearted",
+  "expression": "a huge roaring laugh, eyes blazing with joy",
+  "face": "a Nordic face, a handsome woman in her fifties with ruddy, wind-burnt fair skin, deep laugh lines around her mouth and fans of creases at the eyes, broad high cheekbones, a strong straight nose, a wide mouth and thick grey brows; bright pale blue eyes; steel-grey hair in one very thick, loose-woven braid over her shoulder, held with bronze rings",
+  "body": "mature",
+  "bodyText": "a mature woman's towering, powerfully muscled figure, very broad shoulders, thick strong arms, a full bust, a solid waist and mighty thighs, ruddy fair skin with freckled shoulders",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sleeveless short war tunic with side slits",
+  "clothes": "a sleeveless deep blue wool tunic to mid-thigh with short side slits and bronze-braided edges, snug across the bust and shoulders, a broad bronze-studded war belt, a shaggy white bearskin mantle over both shoulders held by a heavy bronze chain, heavy brown boots laced to the knee with white fur tops; arms and thighs bare",
+  "palette": [
+   [
+    "deep blue",
+    "#1f3f7d"
+   ],
+   [
+    "bronze",
+    "#a9743a"
+   ],
+   [
+    "bear white",
+    "#f1eee6"
+   ]
+  ],
+  "kit": "a massive double-bitted greataxe with bronze-inlaid blades and a thick blue-wrapped haft",
+  "variant": "double-bitted greataxe",
+  "work": "Punisher: runs the Pillory Hall with a booming voice and a heavy hand",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
  }
 ]
