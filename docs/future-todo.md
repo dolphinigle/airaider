@@ -1357,7 +1357,7 @@ The designer: "we are adding a new biome: Wasteland." What a land has in v6, to 
 
 ## FT-159: v6: design the epithets
 
-**Status:** OPEN AGAIN, towards about 100, which are also the hard achievements (points 3328, 3339, 3346, E-0718: round 3 waits for the designer's picks); 34 deeds agreed, and one for each background once the new ones are in ([epithets.md](design/epithets.md), points 3280, 3281); final (point 3283); left: the 521,504 offline names (E-0714: being written, point 3293); the events are another session's (FT-150) ([E-0712](../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md)), v6 · **Reported:** 2026-12-28
+**Status:** OPEN AGAIN, towards about 100, which are also the hard achievements (points 3328, 3339, 3346, 3354, E-0718: round 4 waits for the designer's picks); 40 deeds agreed, and one for each background once the new ones are in ([epithets.md](design/epithets.md), points 3280, 3281); final (point 3283); left: the offline names of the 22 newer deeds and the backgrounds (the first 18's 521,502 are written: E-0714 `final/`); the events are another session's (FT-150) ([E-0712](../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md)), v6 · **Reported:** 2026-12-28
 
 The designer, verbatim: "add todo for design for v6: epithets".
 
@@ -1389,3 +1389,9 @@ The designer, verbatim: "add todo: decide what ai options to provide for v6".
 - **Two main events for every epithet both can earn, one merc's and one thrall's (point 3343), one for the others, and 4 small news items (points 3297, 3305):** epithets.md "For the event writer". Read it first: the deed is the trigger, {A} can be a man or a woman, and the story works with any name.
 - **The pilot's shared main events were written to fit both,** so each becomes the merc's or the thrall's (whichever its stories suit) and the other one is written new. `epithets.py` still tells its writer "true for both": change that first. Work: E-0553 `epithets.py`.
 - **No reward (point 3322).** The 43 older nickname events are out of the final list (kept in E-0553 `table/tiers/taken-out.jsonl`).
+
+## FT-166 — Map every merc's and thrall's job to an in-game background trait
+
+**Status:** to do after the new jobs (D-1103 point 3326, E-0710 `jobs2/`) are chosen and written · **Reported:** 2026-12-28
+
+The designer: "while youre doing job, remind me later to also map every single one to an existing in-game background trait, to see if theres a particular background trait gap that we should add". Every job in the cast (the old ones and the new ones) gets one existing background trait; jobs that fit none, and traits that nobody has, go on a list with proposed new traits. Claude reminds the designer when the list of new jobs is handed over.

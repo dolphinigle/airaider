@@ -76,3 +76,23 @@ The pilot of 20 and the rest of the tab are accepted ("trest are good", "the res
 Drawn again (point 3326): the Nordic reaper, the dragonkin death knight and the Chinese treasure hunter, three tries each (`three.sh`), and the catkin hoplite with dark brown breeches, because white fur beside white cloth runs together. **How to check an arm or a weapon:** Haiku misses a bent haft on the whole picture; on an enlarged crop with asked-for coordinates it sees it (`zoom.py`). The first 20 pillory sheets are drawn (`pilot.py sheet list`, `raw/sheets-first20.txt`), four of them twice for a cut foot, a stray boot, bare hips and a cut sword; the other 99 (`raw/sheets-rest.json`) wait for the designer.
 
 **The second search for jobs (`jobs2/`).** Class lists of about 40 games and lists of medieval trades, court offices and eastern roles were read on the web; `cand.txt` holds 322 names. `match.py` counts titles, but titles vary ("relic hunter" is a treasure hunter), so twelve readers went over all 6,189 people for the 112 jobs of `short.txt` (`read.py`, result `found2.json`). The proposal: `propose.txt` and `donors.txt`. Partial or no lists found: Warhammer careers, Battle Brothers, Bravely Default, Octopath, Etrian Odyssey, MapleStory, Disgaea, Tactics Ogre.
+
+## The third search: every job, skill by skill (point 3353)
+
+The first two searches missed many, because one reader looked over everything at once. This one asks a fresh reader for ONE skill at a time, with everybody who has that skill in front of it, and goes on until it dries up (`jobs2/rounds.sh`): `storm.py` (what is missing), `merge.py` (doubles), `check.py` (who in the cast has it already, 12 parts).
+
+| Round | Asked by | Finds after merging | Nobody has it |
+|---|---|---|---|
+| 1 | skill | 473 | 225 |
+| 2 | skill | 297 | 186 |
+| 3 | skill | 43 | 24 |
+| 4 | skill | 29 | 14 |
+| 5 | skill | 27 | 14 |
+| 6 | skill | 35 | 17 |
+| 7 | world (castle, village, town, port, army, wild, Western games, Japanese games, East Asia, Arabia to Mongolia, the ancient world, hot figures; `angle.py`) | 150 | 46 |
+| 8 | world | 80 | 50 |
+| 9 | world | 63 | 43 |
+
+Rounds 8 and 9 still name jobs, but odd ones (cheese-rolling racer, stone-money carver), so Claude stopped there.
+
+Then `pool.py` (all finds that at most one merc has), `plan.py` (one reader a skill picks the jobs and the merc who gives way: one whose job repeats or is plain; race, sex, body, face, temper and skill stay), `clean.py` (out: what the designer refused before, creatures, riders), `double.py` (three readers over the whole list: doubles, rule breaks, dull ones), `final.py` -> **`jobs2/list.json`: 796 mercs, 705 jobs** (110 places of the first 51 jobs, 139 everyday trades, 365 classics, 182 rare). No old job loses its last merc. Drawing: 796 splashes, about 16% of a Codex week; 3 of them have a sprite sheet that has to be drawn again. **Waiting for the designer's pick.** When the jobs are chosen, tables first, then a pilot of 20, then FT-166 (every job against the background traits).

@@ -1,6 +1,19 @@
 # Round 3, Claude's draft (2026-12-28): earned ones only (the player can work towards each). rows: (tag, name, deed, who)
 NEW=[
 ("Against their own nature",[
+("Brave","All Theory","A brave person reached level 20 in a fighting skill without ever having gone on a quest",""),
+("Calm","Raised Their Voice","A calm person passed an Intimidation check on a Nightmare quest",""),
+("Proud","For Rent","A proud person was sent out on loan 20 times, to work for strangers","m"),
+("Patient","Straight Away","A patient person struck down three Nightmare bosses, each in the first week its quest was on the board",""),
+("Reckless","Had a Plan","A reckless person won a Nightmare quest with the battle item made against its boss, and nobody in the squad was knocked out",""),
+("Gregarious","Not a Word","A gregarious person sneaked past everybody: they passed a Roguery check on a Nightmare quest",""),
+("Stubborn","Tried Everything","A stubborn person has worked in ten different buildings",""),
+("Zealous","the Wrong Side","A zealous person struck down the Nightmare boss of the Celestials, who are heaven’s own army",""),
+("Chaste","Seen It All","A chaste person worked in the Bathhouse for five years",""),
+("Lustful","Took the Vows","A lustful person worked as a priest in the Shrine for five years",""),
+("Honest","Learned to Flatter","An honest person worked as a courtier in the Salon for five years, where nobody ever says what they mean",""),
+("Temperate","Just One More","A temperate person drank five healing potions",""),
+("Greedy","After You","A greedy person struck down a Nightmare boss without a relic, while both others in the squad held a Mythic one",""),
 ("Diligent","Never Worked a Day","A diligent person reached level 20 in a skill without one single week of work in any building",""),
 ("Fickle","Same Old Chair","A fickle person kept the same job for ten years",""),
 ("Cruel","the Gentle Teacher","A cruel person taught three others all the way to level 20",""),
