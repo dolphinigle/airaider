@@ -2,10 +2,10 @@
 id: E-0717
 title: "Leaving on a quest, for v6: the shout, the march off, and the squad on the map"
 date: 2026-12-28
-status: running
+status: done
 type: lab
 question: "What does the player see from the press on Send until the squad is on its way?"
-verdict:
+verdict: "Three moments: the shout over the whole screen, the march out with SENT on the notice, the squad walking on the board's real map. Accepted (point 3324)."
 decisions: [D-1103]
 commit:
 ---
@@ -24,8 +24,12 @@ Three whole-screen pictures, 1672 x 941, on Codex (`draw.sh`, $0), each an edit 
 
 ### Round 1
 
-Shown: https://claude.ai/artifact/P9Ayc9z2wXVKkkmANByJQL (slug `b34d2609-e086-4f33-b24c-598def283d6d`, `page.py`), three tabs. Waiting for the designer.
+Shown: https://claude.ai/artifact/P9Ayc9z2wXVKkkmANByJQL (slug `b34d2609-e086-4f33-b24c-598def283d6d`, `page.py`), three tabs.
 
 - `shout-1`: first try. Sonnet: the same three people, whole, adult, nothing left of the lists.
 - `march-2` (1: steps alike, nobody had left yet, the stamp tilted over the beasts).
 - `board.png` is assembled by `board.py` from the accepted board, the real map and painted figures (`walkers`), as the repaint `map-1` lost landmarks, added two pins and had the leader walking last. The stamp is its own print, laid level on both notices by code.
+
+## Verdict
+
+Accepted (point 3324: "yeah looks fine."), "Call Back" too. Saved as `docs/img/concept-art/screens/quest-7` to `quest-9`; notes for v6 in [concept-art.md](../../docs/design/concept-art.md), "Leaving on a quest".
