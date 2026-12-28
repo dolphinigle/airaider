@@ -17,7 +17,8 @@ def section(R, new=False):
     for key in sorted(dict.fromkeys(r['key'] for r in R), key=X.KEYS.index):
         k, w = key.split('|'); C = [r for r in R if r['key'] == key]; pic = next((r for r in C if os.path.exists(f"{Y.R}pics/{Y.slug(key)}-{r['cast']}.png")), None)
         if k != last: s += f'<h2>{q(what(k))}</h2>'; last = k
-        s += f'<h3 class="who">{"A merc" if w == "merc" else "A thrall"} earns it</h3><div class="ev">' + (card(k, pic, C, f"{Y.slug(key)}-{pic['cast']}") if pic else '')
+        trig = f'<p class="w">Trigger: {q({"merc": "a merc", "thrall": "a thrall"}[w])} with the background {q(X.OWN[k][0])} strikes down the Nightmare boss of the {q(X.OWN[k][1])}</p>' if k in X.OWN else ''
+        s += f'<h3 class="who">{"A merc" if w == "merc" else "A thrall"} earns it</h3>{trig}<div class="ev">' + (card(k, pic, C, f"{Y.slug(key)}-{pic['cast']}") if pic else '')
         s += '<div class="rest">' + ''.join(f'<article>{story(r, k)}</article>' for r in C if r is not pic) + '</div></div>'
     return s
 R = [r for g in ARG for r in X.picks(g)]; K = list(dict.fromkeys(r['key'] for r in R)); s = section(R); five = ''
