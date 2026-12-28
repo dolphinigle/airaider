@@ -6844,4 +6844,6 @@ Next: the remaining concept art (concept-art.md section 7).
 
 3444. **A merc comments on the year on the special edition's front, next to READ MORE** (2026-12-28, the designer; E-0722). Verbatim: "mercs should also comment on the front page for the \"a first year\"" / "put it next to the read more i think". The usual paper's comment (a face and a speech bubble) at the left, the READ MORE block narrower at its right. *Claude's:* the line in the picture, and a comment under the raid's story too, since a main story always ends with one (point 2017). Drawn, not judged yet.
 
+3448. **The captive list is started, from v5's requirements and in the usual look** (2026-12-28, the designer; E-0723). Verbatim: "yes go ahead and do captive list. start with initial concept art. in particular has to be able to sell them, etc. look at v5 for the REQUIREMENTS. check how our usual ui vibe ise". A clickable first design waits for their look.
+
 3449. **The Wasteland's year is accepted and goes to full size: spring = the first finished picture, summer C (green creeper), autumn C (red creeper), winter A (frost and ice)** (2026-12-28, the designer; E-0700 round 65). Verbatim, to that set: "yup looks good. ok go ahead and openai ti".
