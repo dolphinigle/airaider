@@ -1,0 +1,121 @@
+{
+"northerner-man/cooking-1": {
+"id": "northerner-man/cooking-1",
+"row": {
+"bodyText": "soft and round all over, with a big, cosy belly that shakes when he laughs, full cheeks, plump rounded shoulders and soft, pillowy arms, rosy fair skin, a light dusting of blond hair on the chest and forearms",
+"clothes": "a roomy sea-blue linen cook's smock falling to mid-thigh over his round belly, sleeves rolled above soft, plump bare forearms, a white kerchief tied over the hair, a smoked-salmon pink cloth belt, loose white linen trousers, brown leather ankle shoes"
+},
+"splash": {},
+"sprites": {
+"who": "Nordic man, soft and chubby with a big round belly and full cheeks, full round wheat-blond beard, white kerchief on his head, roomy sea-blue smock, rosy cheeks"
+},
+"note": ""
+},
+"northerner-man/roguery-1": {
+"id": "northerner-man/roguery-1",
+"row": {
+"bodyText": "a tall, supple dancer's build with long legs, a narrow waist, smooth graceful shoulders and a flat stomach that sways with every step; flushed fair skin under thick dark brown chest and belly hair"
+},
+"splash": {},
+"sprites": {
+"who": "Slavic man, tall slender dancer's build with a narrow waist and a flat hairy stomach, thick dark beard, swept-back dark hair, open saffron robe, ruby chest chain",
+"sad": "He hugs himself tightly, his robe pulled shut to the chin, pouting like a scolded cat.",
+"celebrate": "He shimmies with his slim hips thrust out, ruby chain bouncing, cup held high, laughing."
+},
+"note": ""
+},
+"northerner-man/ranged-unorthodox-1": {
+"id": "northerner-man/ranged-unorthodox-1",
+"row": {
+"bodyText": "a lithe, nimble figure with a slender waist, long shapely legs, slim quick arms and the light, springy muscle of a tumbler, fair skin with a warm pink flush",
+"clothes": "layered mystic-violet fringed shawls crossed over the chest and draped from the shoulders, a close violet wrap shirt smooth over the narrow waist with sleeves pushed up to bare slim forearms, a wide belt of overlapping copper coins, full violet trousers gathered at the ankle, soft copper-brown slippers, a low mint turban patterned with small stars"
+},
+"splash": {},
+"sprites": {
+"who": "A Nordic man, slender and lithe with a narrow waist and long legs, mint turban over red-blond curls, short curly beard, violet fringed shawls and copper coin belt."
+},
+"note": ""
+},
+"northerner-man/animal-companion-4": {
+"id": "northerner-man/animal-companion-4",
+"row": {
+"bodyText": "a slim, swimmer-smooth body with long, graceful legs, a neat waist, a flat stomach and gently toned shoulders and arms, rosy fair skin under thick light red hair on the chest and belly",
+"clothes": "a blue-and-white striped linen shirt worn fully open with the sleeves rolled above the elbows, baring his hairy chest and flat stomach, snug pale canvas trousers, a plain narrow leather belt with nothing hanging from it, a beak-orange knitted cap and short brown sea boots"
+},
+"splash": {
+"out": "a blue-and-white striped linen shirt fully open over his hairy chest and flat stomach, sleeves rolled, snug pale canvas trousers, narrow brown belt, beak-orange knitted cap, short brown sea boots"
+},
+"sprites": {
+"who": "Nordic man, slim and graceful with long legs and a flat stomach, full light red beard, orange knitted cap, open striped shirt and a white-tailed sea eagle.",
+"rest": "He naps on his back with knees drawn up, the eagle roosting on his flat stomach.",
+"celebrate": "He drums on his bare flat stomach, laughing loudly, while the eagle flaps above him."
+},
+"note": ""
+},
+"northerner-man/artistry-5": {
+"id": "northerner-man/artistry-5",
+"row": {
+"bodyText": "a slim, graceful body with a long elegant back, long legs, a narrow waist, a flat stomach and light, smooth muscle in the arms from years at the bellows, ruddy skin under thick dark body hair lightly touched with grey",
+"clothes": "a cropped washed-out blue minstrel's doublet laced tight just under the chest, with a low square neckline showing the chest hair and short puffed sleeves slashed with pale lager-yellow cloth, the hairy flat stomach fully bare below it, old tobacco-brown wool trousers with a wide worn leather belt, scuffed brown ankle boots",
+"clothingSubtype": "bare midriff, cropped minstrel's doublet"
+},
+"splash": {
+"pose": "He leans back against the bar with his squeezebox pulled wide open across his bare stomach, giving the viewer a tired, crooked half-smile.",
+"out": "a cropped washed-out blue doublet laced under the chest, low square neckline, short puffed sleeves slashed with pale yellow, flat stomach bare below, old tobacco-brown wool trousers, a wide worn leather belt, scuffed brown ankle boots",
+"look": "ruddy skin, hairy chest and stomach, tousled dark hair greying at the temples, thick salt-and-pepper stubble, tired creased grey eyes"
+},
+"sprites": {
+"who": "Slavic man, slim and graceful with a narrow waist and a hairy, flat bare stomach, tousled greying dark hair, salt-and-pepper stubble, puffed blue sleeves, and a small wooden squeezebox.",
+"idle": "He rests his closed squeezebox on his cocked hip like a shelf, smiling a tired, crooked smile."
+},
+"note": ""
+},
+"northerner-man/elemental-2": {
+"id": "northerner-man/elemental-2",
+"row": {
+"bodyText": "a sleek, slender build glowing from the steam, with slim arms, a narrow, supple waist and long, finely toned dancer's legs, rosy fair skin with a light trail of brown hair down the flat stomach",
+"clothes": "a short bright green wool shoulder cape closed with a round copper clasp, chest and flat stomach bare; a snug steam-white linen loincloth knotted at one hip; copper wrist cuffs and wooden clogs with copper studs, legs bare"
+},
+"splash": {
+"out": "a short bright green wool shoulder cape with a round copper clasp, bare chest and flat stomach, a snug steam-white linen loincloth knotted at one hip, copper wrist cuffs, copper-studded wooden clogs"
+},
+"sprites": {
+"who": "Slavic man, slender and sleek with a slim waist and long toned legs, cropped brown hair, short bright green shoulder cape, round copper kettle, wooden clogs",
+"idle": "He pats his flat stomach and holds his steaming kettle up high, beaming proudly.",
+"rest": "He snores sitting spread-legged, the warm kettle puffing steam in his lap, content.",
+"attack": "He bumps his slim hips forward and thrusts the kettle far out to the right, roaring happily."
+},
+"note": ""
+},
+"northerner-man/negotiation-1": {
+"id": "northerner-man/negotiation-1",
+"row": {
+"bodyText": "a lean, wiry build, slim and long-limbed, with tight, hard muscle, a taut flat stomach, strong sinewy forearms and quick, sure hands, fair skin",
+"clothes": "a heavy ankle-length moss-green velvet kaftan, closed down the front and roomy on the lean frame, with dark sable trim at the collar, cuffs and hem, a broad old-gold sash set with metal rings, and dark brown leather boots; only the face and hands show"
+},
+"splash": {},
+"sprites": {
+"who": "Slavic man, lean and wiry with long limbs, receding dark brown hair, a full beard in two thick points, a hooked nose and a long moss-green kaftan.",
+"surprised": "He grabs his slipping sash with both hands, his kaftan flying wide open, sputtering and blushing.",
+"torn": "kaftan ripped open from collar to hem, both sleeves in tatters, sash hanging loose",
+"celebrate": "He tosses a torn-up debt note high overhead like confetti, chest out, laughing gruffly."
+},
+"note": ""
+},
+"northerner-man/nature-5": {
+"id": "northerner-man/nature-5",
+"row": {
+"bodyText": "a lean, field-hardened body, all long limbs and tight, springy muscle, with strong wiry arms, a firm chest and a slim, hard waist, fair rosy skin with a light trail of blond hair down the flat stomach",
+"clothes": "a milk-white linen shirt with pumpkin-orange embroidery at the collar and cuffs, open to the belt over the bare chest and flat stomach, sleeves rolled to the elbow, a pumpkin-orange neckerchief, snug cornflower-blue wool trousers, a plain brown belt with nothing hanging from it and short brown leather boots"
+},
+"splash": {
+"out": "a milk-white linen shirt open to the belt over bare chest and flat stomach, pumpkin-orange embroidery, rolled sleeves, orange neckerchief, snug cornflower-blue wool trousers, plain brown belt, short brown boots"
+},
+"sprites": {
+"who": "Slavic man, lean and wiry with long limbs and a hard flat stomach; flaxen bowl-cut curls, short blond beard, rosy cheeks, open white linen shirt, orange neckerchief, blue trousers.",
+"idle": "He hugs a big pumpkin against his side with one arm, spade on his shoulder, beaming.",
+"attack": "He swings the spade flat to the right at full reach, shirt and curls flying, whooping."
+},
+"note": ""
+}
+}

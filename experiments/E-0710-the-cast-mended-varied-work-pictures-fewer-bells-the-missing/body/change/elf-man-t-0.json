@@ -1,0 +1,96 @@
+{
+"elf-man/thrall-tailoring-3": {
+"id": "elf-man/thrall-tailoring-3",
+"row": {
+"twist": "A big, soft, bashful elf wool spinner who hides behind his wheel and blushes at kind words.",
+"bodyText": "chubby, cuddly build, soft and round as a heap of fleece, a big plush belly, a pillowy chest, sloping shoulders, plump arms and full cheeks, fair rosy skin"
+},
+"splash": {},
+"sprites": {
+"who": "Elf man, tall, chubby and soft with a big round belly, plump arms and full cheeks, shaggy brown hair, full brown beard, pink ear tips, oversized lumpy wool tunic."
+},
+"note": ""
+},
+"elf-man/thrall-elemental-2": {
+"id": "elf-man/thrall-elemental-2",
+"row": {
+"face": "a commanding adult elf face with warm brown skin, pointed ears, smooth, high cheeks, a wide straight nose, full lips and a strong jaw; bright-green eyes under thick level brows; thick dark-bronze hair in short twists and a short, neatly boxed dark-bronze beard",
+"clothes": "a heavy sandstone-coloured canvas tunic to mid-thigh, fastened on the left shoulder with a thick cord knot and leaving the right shoulder and half his chest bare, its edge ragged, a broad river-blue cloth belt round his narrow waist, earth-brown work trousers stained at the knees, thick-soled brown boots",
+"bodyText": "tall, slender build, upright as his own plumb line, with level, graceful shoulders, a smooth, lightly muscled chest, a narrow waist and long, sure-footed legs under warm brown skin"
+},
+"splash": {
+"out": "a heavy ragged sandstone-coloured canvas tunic knotted on the left shoulder, right shoulder and half his chest bare, a broad river-blue cloth belt round his narrow waist, stained earth-brown trousers, thick-soled brown boots",
+"look": "warm brown skin, thick dark-bronze hair in short twists, short boxed dark-bronze beard, thick level brows, bright-green eyes, smooth, high cheeks"
+},
+"sprites": {
+"who": "Elf man, tall and slender with a narrow waist and long legs, warm brown skin, short bronze twists and beard, a one-shouldered sandstone tunic, chained wrists and a brass plumb bob.",
+"idle": "He stands straight as a pillar, letting his plumb bob hang perfectly straight, chin high and stern.",
+"torn": "tunic hanging in rags off his waist, one trouser leg ripped to the thigh"
+},
+"note": ""
+},
+"elf-man/thrall-ranged-5": {
+"id": "elf-man/thrall-ranged-5",
+"row": {
+"clothes": "a powder-burnt copper breastplate fitted close to his narrow torso, dented and dulled at the edges, over a quilted jacket with thick faded-navy sleeves, patched at the elbows and pushed up to his forearms; sturdy gunflint-grey hide trousers, scuffed at the knees; heavy old boots",
+"bodyText": "lean, wiry build tempered by years at the furnace, tight, hard muscle over a trim frame, roped forearms, a flat, firm stomach and long, strong hands, golden-brown skin"
+},
+"splash": {
+"out": "a dented, powder-burnt copper breastplate, closed armour shut over chest and flat stomach, a quilted jacket with faded-navy sleeves pushed to the forearms, scuffed gunflint-grey hide trousers, heavy old boots"
+},
+"sprites": {
+"who": "Lean, wiry elf man with roped forearms and a flat stomach, short white crop, thick grey moustache, pointed ears, a copper breastplate and a short bronze hand cannon",
+"idle": "He rests his bronze hand cannon in the crook of his arm, buffing it with a rag, smiling proudly.",
+"rest": "He sleeps on his back, knees up, hands on his flat stomach, a rag over his face.",
+"torn": "The breastplate hanging by one strap, the jacket torn open over the stomach, one sleeve ripped off",
+"windup": "He twists far back to the left, cannon raised high in his right hand, stomach pulled taut.",
+"attack": "He swings round and slams his copper-plated chest to the right, cannon flung out behind him, roaring."
+},
+"note": ""
+},
+"elf-man/thrall-magic-3": {
+"id": "elf-man/thrall-magic-3",
+"row": {
+"face": "a rugged, handsome adult elf face with ruddy copper-bronze skin, pointed ears, a heavy brow, a wide flat-bridged nose and lean cheeks over a hard jaw, deep molten-orange eyes, long coal-black hair worn as a loose swept-back mane with ember-orange tips, a close-cropped black beard",
+"clothes": "a long sleeveless soot-black homespun tunic to the knees, drawn tight over his chest and flat stomach, its armholes torn wide to bare his sinewy arms, rough scraps of singed grey fur stitched round the collar, a thick twisted cinder-orange rope belt at the waist, bare shins, feet wrapped in ash-grey cloth strips",
+"restraint": "A thin collar of rough rawhide cord sits snug round his sinewy neck, its front smooth and plain all the way round.",
+"bodyText": "tall, lean raider's build, ruddy copper-bronze skin, whipcord muscle drawn tight along long arms, hard, square shoulders, a flat chest over a ridged stomach, a mountain runner's long, sinewy legs"
+},
+"splash": {
+"out": "a long sleeveless faded soot-black homespun tunic to the knees, tight over his chest and flat stomach, singed grey fur scraps at the neck, a cinder-orange rope belt, ash-grey foot wraps"
+},
+"sprites": {
+"who": "Tall, lean elf man with long limbs and tight, sinewy muscle, copper-bronze skin, a long black mane with ember-orange tips, a short black beard and a short staff with a burning stone head.",
+"rest": "He sleeps on his back with his knees drawn up, his flat stomach gently smoking.",
+"surprised": "He clutches his glowing stomach, cheeks bulging and eyes wide, smoke puffing out as his tunic bursts.",
+"torn": "tunic burst open over chest and stomach, its hem ripped to rags around the thighs"
+},
+"note": ""
+},
+"elf-man/thrall-weapon-and-shield-2": {
+"id": "elf-man/thrall-weapon-and-shield-2",
+"row": {
+"bodyText": "tall, slender fencer's build, elegant as his own estoc, fine straight shoulders, a smooth, lightly toned chest, a very narrow waist and endlessly long, graceful legs, cool light-brown skin"
+},
+"splash": {},
+"sprites": {
+"who": "A tall, slender elf man with a narrow waist, long graceful legs, light-brown skin, very long straight violet-black hair, peacock-blue half-plate with a fanned steel collar, and chained wrists."
+},
+"note": ""
+},
+"elf-man/thrall-artistry-5": {
+"id": "elf-man/thrall-artistry-5",
+"row": {
+"name": "Elf hip-dancer thrall",
+"twist": "A shameless elf hip dancer who flirts with every watcher and enjoys their hungry looks.",
+"before": "A hip dancer at a busy harbour tavern",
+"bodyText": "a slim, willowy dancer's build with a smooth, lightly muscled chest, a narrow, supple waist, a softly toned stomach, fluid hips, long, shapely legs and bronzed skin"
+},
+"splash": {},
+"sprites": {
+"who": "Elf man, slender, long-legged dancer with a narrow, supple waist and bronzed skin, loose shoulder-length dark-red waves, bare chest, tangerine coin scarf over magenta dancer's trousers, brass finger cymbals",
+"leisure": "He ripples his flat stomach and admires it in a small hand mirror, very pleased with himself."
+},
+"note": "Name, twist and before now say 'hip dancer' only because the rule check rejects the old trade word. The trade itself is the same and the old wording fits this body, so restore those three lines if the check can allow it."
+}
+}

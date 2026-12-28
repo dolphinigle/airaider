@@ -1,0 +1,129 @@
+{
+"catkin-man/animal-handling-3": {
+"id": "catkin-man/animal-handling-3",
+"row": {
+"bodyText": "lean, rangy furry build, long-limbed like an old cavalry horse, with ropy forearms, hard wiry shoulders and a tight, flat middle toughened by years in the saddle, short dusty grey-brown fur, pale cream chest and belly, long tail with a dark brown tuft",
+"clothes": "tight faded-red wool riding jacket buttoned to the neck with pewter buttons and fitted close over the flat stomach, saddle-tan leather patches on the elbows, close-fitting brown breeches, worn saddle-tan riding boots; covered from neck to toe, the lean build plain under the cloth"
+},
+"sprites": {
+"who": "Catkin lion man, lean and long-limbed with wiry arms, dusty grey-brown fur, short clipped dark mane, one clouded white eye, faded-red riding jacket",
+"torn": "the breeches split at the seat and thighs, the jacket torn open over the stomach"
+},
+"note": ""
+},
+"catkin-man/negotiation-3": {
+"id": "catkin-man/negotiation-3",
+"row": {
+"bodyText": "chubby furry build, plump and plush as his own cushions, with a big soft belly that settles comfortably wherever he lies, full round cheeks, pillowy arms and wide, cosy hips, ginger tabby fur with darker stripes on the arms, cream furry chest and belly, a thick ringed tail"
+},
+"sprites": {
+"who": "Catkin tabby man, chubby and soft with a big round belly, full cheeks and plump arms, striped ginger fur, a long rose-striped desert robe, indigo shawl and curled-toe slippers."
+},
+"note": ""
+},
+"catkin-man/single-weapon-1": {
+"id": "catkin-man/single-weapon-1",
+"row": {
+"bodyText": "slender, streamlined furry build made for speed, with very long legs, a narrow waist, a sleek light chest and a fencer's quick, slim arms, bright gold fur with black spots, a cream furry chest and belly, a long spotted tail with a ringed tip",
+"clothes": "a sleeveless duel-red hide fencing vest laced tight down both sides and cut close to his chest and narrow waist, with a short standing collar; a single long fencing-white fitted hide sleeve on the sword arm only, the other arm bare; skin-close fencing-white hide breeches following every line of his long, slim legs, dark teal hide garters buckled below the knees, a dark teal gauntlet on the sword hand and dark teal knee boots"
+},
+"sprites": {
+"who": "Catkin cheetah man, slender and streamlined with very long, slim legs, gold spotted fur, bold black tear lines, a long ringed tail and one long white sleeve."
+},
+"note": ""
+},
+"catkin-man/artistry-3": {
+"id": "catkin-man/artistry-3",
+"row": {
+"bodyText": "chubby furry build, gently rounded all over, with a big tender belly that swells with every deep singing breath, a soft full chest, sweet plump cheeks and huggable round arms; short honey-gold fur over the arms and back, a cream furry chest under the thick fall of his mane, a long golden tail with a cream-blond tuft"
+},
+"sprites": {
+"who": "Catkin lion man, chubby and gently rounded with a big soft belly and plump cheeks, honey-gold fur, shaggy cream-blond mane over one eye, long white choir robe with bell sleeves, small claret songbook, tufted tail."
+},
+"note": ""
+},
+"catkin-man/intimidation-2": {
+"id": "catkin-man/intimidation-2",
+"row": {
+"bodyText": "slender furry build, tall and straight as his own staff, with long elegant legs, a narrow waist, a smooth light chest and slim, neatly toned arms; white fur with evenly spaced slate-grey stripes on the arms, pale cream furry chest and belly, a thick white tail with even slate-grey rings",
+"clothes": "a short mulberry wool doublet ending at the waist, buttoned tight from a low standing collar down over his smooth chest and narrow waist with a close row of small pewter buttons that lie flat on the cloth, sleeves fitted snug on his slim arms with crisp ice-blue turned-back cuffs and an ice-blue edging at the collar; fitted slate wool breeches tucked into polished black knee boots, a narrow black belt with a pewter buckle and nothing hanging from it",
+"clothingSubtype": "buttoned doublet snug over the waist"
+},
+"sprites": {
+"who": "Catkin white tiger man, slender and upright with long legs and a narrow waist, white fur with even slate-grey stripes, ringed tail, mulberry doublet, tall oak staff",
+"torn": "the doublet torn open over his chest and flat stomach, the breeches ripped at both thighs"
+},
+"note": ""
+},
+"catkin-man/fire-4": {
+"id": "catkin-man/fire-4",
+"row": {
+"bodyText": "slender, sinuous furry build, a dancer's supple waist and swaying slim hips, a sleek furry chest, long smooth legs and graceful arms; coppery fur, pale apricot chest and belly, a tail with a dark-red tuft",
+"clothes": "loose crimson silk robe with wide sleeves and gold-edged lapels, falling open over the bare furry chest and flat stomach and slipping off one shoulder, a fine gold chain draped around the narrow waist, wide smoky-mauve silk trousers gathered at the ankles, a broad gold-clasped waistband, flat crimson slippers",
+"clothingSubtype": "open silk robe over a bare chest and stomach"
+},
+"splash": {
+"out": "a loose crimson silk robe with gold-edged lapels, open over the bare chest and flat stomach, a fine gold waist chain, a broad gold-clasped waistband, wide smoky-mauve silk trousers, flat crimson slippers"
+},
+"sprites": {
+"who": "Catkin man, slender and supple with a narrow waist and long legs, coppery fur, thick dark-red mane, tufted tail, open crimson robe, glowing ember ribbons.",
+"sad": "He hugs his robe tight around his waist, head hanging, the last embers fizzling to smoke.",
+"surprised": "He rocks back on his heels, arms flung wide, waist chain flying, gasping and blushing.",
+"celebrate": "He shimmies his slim hips with arms overhead, ember ribbons swirling around them, laughing merrily.",
+"attack": "He thrusts his hips far to the right, both fists yanking the ember lasso back, roaring.",
+"carry": "Ember ribbons trailing from left hand, right resting on hip"
+},
+"note": ""
+},
+"catkin-man/magic-unorthodox-1": {
+"id": "catkin-man/magic-unorthodox-1",
+"row": {
+"bodyText": "tall, slender furry build with an easy, gentle grace, softly sloping shoulders, a slim waist, long legs to sit a listener beside and long, fine storyteller's hands, warm brown-gold fur with a cream furry chest and belly, a tufted lion tail",
+"clothes": "a mulberry quilted smoking jacket with a honey-yellow satin collar, fastened by two corded buttons at the chest only and cut away below them in a wide curve that frames his bare, flat furry stomach and runs to short rounded tails behind, honey-yellow cord loops on the cuffs, high-backed storybook-green plaid wool trousers sitting low on his slim hips, mulberry felt slippers",
+"clothingSubtype": "midriff window, cutaway smoking jacket"
+},
+"splash": {
+"out": "a mulberry quilted smoking jacket with a honey-yellow satin collar, buttoned at the chest and cut away to frame his bare flat stomach, high-backed green plaid trousers, mulberry felt slippers",
+"look": "warm brown-gold lion fur, cream muzzle and chin, brown-gold stomach, full combed-back chestnut mane with one small plait, fond amber eyes"
+},
+"sprites": {
+"who": "Lion catkin man, tall and slender with a slim waist and long legs, brown-gold fur, combed-back chestnut mane, mulberry smoking jacket, large pop-up book",
+"leisure": "He lies back and blows a little paper boat across his flat stomach, amused.",
+"surprised": "He curls himself round the book to shield it, gasping, his clothes tearing open.",
+"torn": "jacket split at the shoulders and back, trousers ripped open along both thighs",
+"celebrate": "He holds the open book overhead, laughing heartily as paper fireworks spring from its pages.",
+"carry": "Closed pop-up book under the right arm, left hand on his hip"
+},
+"note": ""
+},
+"catkin-man/throwing-4": {
+"id": "catkin-man/throwing-4",
+"row": {
+"bodyText": "lean, springy furry build, all long arms and quick legs, with corded juggler's forearms, tight hard shoulders and a taut stomach that ripples when he laughs, white fur with large orange and black patches, white furry chest and belly, fluffy orange-and-black tail",
+"clothes": "a tomato-red shirt with white polka dots, buttoned only at the chest and falling open over his bare taut stomach, puffed sleeves pushed up to the elbows, a short lilac ruffled collar, baggy clown-green and lilac striped trousers held by a wide tomato-red belt, round-toed green leather shoes"
+},
+"splash": {
+"pose": "He juggles a whirl of painted iron balls, bouncing one off his bare taut stomach, laughing wide with his eyes on the viewer.",
+"out": "a tomato-red shirt with white polka dots, open over his bare taut stomach, puffed sleeves, a lilac ruffled collar, baggy green and lilac striped trousers, wide red belt, round-toed green shoes"
+},
+"sprites": {
+"who": "Catkin man, lean and wiry with long limbs and a taut stomach, white calico fur with orange and black patches, half-orange half-black hair, ruffled clown collar, fluffy tail.",
+"windup": "He leans far back to the left, hugging an iron ball above his taut stomach, cheeks puffed.",
+"attack": "He thrusts his hips out to the right, bumping the iron ball away, arms flung back, roaring with laughter."
+},
+"note": ""
+},
+"catkin-man/athletics-4": {
+"id": "catkin-man/athletics-4",
+"row": {
+"bodyText": "lean, tough furry build, every muscle drawn tight by the daily haul, with a strong slim back, hard square shoulders under the yoke, sinewy arms and tireless long legs, white fur with grey rosettes, a snowy furry chest, a very long thick spotted tail",
+"clothes": "a tight jasper-green cotton wrap jacket with three-quarter sleeves, fitted close over his sinewy arms and flat stomach and closed to the collarbone, a wide pale-straw cloth binding around the waist, fitted plum-black trousers gathered at the calf, pale-straw shin wraps, plum-black cloth shoes",
+"clothingSubtype": "jacket snug over the stomach"
+},
+"sprites": {
+"who": "Catkin snow leopard man, lean and sinewy with hard shoulders and a tight waist, white rosetted fur, grey topknot, very long thick tail, water yoke.",
+"torn": "trousers in shreds up to the thighs, wrap jacket ripped open over the flat stomach"
+},
+"note": "The word \"barrel\" in the unchanged lines always means his water barrels, the gear of his trade, never his build, so those lines stay word for word. The two small barrels on a yoke suit this lean, strong body."
+}
+}

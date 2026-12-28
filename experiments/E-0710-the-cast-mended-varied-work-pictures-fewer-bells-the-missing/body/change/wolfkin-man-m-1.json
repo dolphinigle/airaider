@@ -1,0 +1,119 @@
+{
+"wolfkin-man/nature-4": {
+"id": "wolfkin-man/nature-4",
+"row": {
+"bodyText": "a slender furry build, lithe and loose-limbed as a young vine, long smooth legs, a slim waist and flat stomach, softly toned arms and easy sloping shoulders, white fur down the chest and over the belly, creamy white sides and back, a ruffled, unbrushed creamy white plume of a tail curled over his back",
+"clothes": "a short parchment linen drape splashed with grape stains, pinned on the left shoulder with a wooden peg and slung across one pec to the opposite ribs, its loose end falling down his back, leaving the other half of his chest, both arms and his slim waist bare, a loose garland of leaf-green vine leaves round his neck, snug grape-purple wool knee breeches under a plain leather belt with nothing hanging from it, bare calves and bare paws"
+},
+"splash": {
+"out": "a short grape-stained parchment linen drape pinned on the left shoulder across one pec, a vine leaf garland, snug grape-purple knee breeches, a plain leather belt, his slim waist, calves and paws bare"
+},
+"sprites": {
+"who": "Wolfkin man, slender and lithe with long legs and a slim waist, creamy white fur, messy umber hair, vine leaf garland, ruffled plume tail curled over his back.",
+"idle": "He scratches his flat stomach with a lazy grin, the grape basket hanging from his elbow.",
+"celebrate": "He tips the whole basket over his open mouth, grapes bouncing off his chest, gleeful."
+},
+"note": ""
+},
+"wolfkin-man/animal-companion-3": {
+"id": "wolfkin-man/animal-companion-3",
+"row": {
+"bodyText": "slender furry build, tall and straight as a young birch, long legs, a trim waist, graceful shoulders and a poised, quiet strength in every line, dense black fur with a grey furry chest, very full black tail",
+"heightCm": 189
+},
+"splash": {},
+"sprites": {
+"who": "Tall, slender, long-legged wolfkin man, dense black fur, grey muzzle, long snow-white coat, violet hood, one heavy charcoal braid, very full black tail, white snow lynx",
+"windup": "He twists back to the left, his long right forearm raised high, the lynx crouching beside him.",
+"attack": "He swings his long right forearm far out to the right, the lynx pouncing alongside."
+},
+"note": "Height lowered from 196 to 189 cm to suit the slender build. He keeps the thralls in order through his stillness, his stare and the lynx."
+},
+"wolfkin-man/single-weapon-1": {
+"id": "wolfkin-man/single-weapon-1",
+"row": {
+"bodyText": "tall slender furry build, a fencer's long legs and light, springing step, a slim smooth chest tapering to a narrow waist, refined wrists and an upright, courtly bearing, silver-fawn fur with a white furry chest and a full silver-fawn tail"
+},
+"splash": {},
+"sprites": {
+"who": "Wolfkin man, tall, slender and long-legged with a narrow waist, silver-fawn fur, full tail, black eye mask, flat wide-brimmed black hat, long black cape lined in burgundy"
+},
+"note": ""
+},
+"wolfkin-man/doctor-5": {
+"id": "wolfkin-man/doctor-5",
+"row": {
+"bodyText": "lean furry build, a marching veteran's body, spare and tough as whipcord, tight hard muscle over long limbs, a narrow waist, corded forearms and broad steady paws, dark sable fur with a black saddle over the back and a tan chest and belly, a German shepherd's long bushy sable tail",
+"clothes": "a hip-length khaki wool field jacket with a low standing collar, closed by a slanting flap of horn buttons from left shoulder to right hip and pulled taut over his hard chest and flat stomach, long sleeves tight on his arms, a broad band of old-bandage cream linen wound firmly around his narrow waist, close dark maroon knee breeches, cream linen strips wound from knee to ankle, scuffed dark maroon marching shoes"
+},
+"splash": {},
+"sprites": {
+"who": "Wolfkin man, lean and wiry with tight hard muscle and long limbs, dark sable fur, greying muzzle, scar across the snout, scruffy cheek ruffs, long bushy tail.",
+"surprised": "He throws both arms overhead, rocking back on his heels, back arched, staring in shock."
+},
+"note": ""
+},
+"wolfkin-man/melee-unorthodox-1": {
+"id": "wolfkin-man/melee-unorthodox-1",
+"row": {
+"bodyText": "chubby furry build, plump and huggable as rising dough, a big soft belly fed on a hundred recipes, full cheeks, soft round arms and cosy sloping shoulders, golden brown fur with a white furry chest and belly"
+},
+"splash": {},
+"sprites": {
+"who": "Wolfkin man, chubby and soft with a big round belly, full cheeks and plump arms, golden brown fur, white muzzle, curly dark topknot, striped cook's coat, giant iron frying pan"
+},
+"note": "The giant pan stays because it is the heart of the idea; he swings it with his weight and the spin of his whole body."
+},
+"wolfkin-man/blood-3": {
+"id": "wolfkin-man/blood-3",
+"row": {
+"bodyText": "slender furry build, long elegant legs and a supple narrow waist made for swaying, a smooth chest and graceful arms with a dancer's light muscle, reddish-black fur with a tan furry chest and stomach, bushy dark tail",
+"clothes": "a rose brocade-silk shirt with full gathered sleeves and old-gold cuffs, its plunging front showing his tan chest and its tails knotted high under his chest, his whole slim waist bare with one fine old-gold chain around it, fitted maroon wool knee breeches sitting low on his hips, a narrow belt with a gold buckle and nothing hanging from it, rose silk stockings and maroon court shoes with gold buckles",
+"clothingSubtype": "silk shirt knotted under the chest, waist bare"
+},
+"splash": {
+"out": "a rose brocade shirt with full sleeves, knotted high above his bare slim waist, a gold waist chain, maroon knee breeches, rose stockings and maroon buckled shoes",
+"look": "reddish-black fur, tan muzzle, chest and stomach, tan brow spots, chin-length wine-red hair, rose-red eyes, a gold monocle, two gold earrings"
+},
+"sprites": {
+"who": "Wolfkin man, slender and long-legged with a narrow bare tan waist, reddish-black fur, chin-length wine-red hair, gold monocle, knotted rose shirt.",
+"celebrate": "He shimmies with both arms raised, his slim hips swaying and gold chain swinging, barely smirking.",
+"windup": "He leans far back to the left, hips pulled away, the glowing orb held high behind him.",
+"attack": "He thrusts his slim hips far to the right, the orb bursting in his outstretched hand.",
+"carry": "Orb on right fingertips, left thumb in waist chain"
+},
+"note": ""
+},
+"wolfkin-man/ranged-unorthodox-1": {
+"id": "wolfkin-man/ranged-unorthodox-1",
+"row": {
+"bodyText": "lean furry build, rangy and sun-loosened, long wiry limbs, tight ropy arms, a hard flat stomach and a deep-breathing hunter's ribcage, sandy grey fur with a white furry chest and stomach",
+"clothes": "a snug low-slung palm-green cotton loincloth printed with hammock-cream leaves, knotted at both hips, a fishbone necklace with one hibiscus-pink shell bead, a hibiscus-pink woven band around one wiry upper arm, cream cord anklets and bare paws, his chest, flat stomach and thighs all bare"
+},
+"splash": {
+"out": "a snug palm-green cotton loincloth with a cream leaf pattern knotted at both hips, a bare chest and flat stomach, a fishbone necklace with a pink bead, a pink woven armband, cream cord anklets, bare paws",
+"look": "sandy grey fur, white muzzle, cheeks, chest and stomach, loose dark brown curls, heavy-lidded amber eyes, one ear tipped sideways"
+},
+"sprites": {
+"who": "Wolfkin man, lean and wiry with long limbs and a hard flat stomach, sandy grey fur, loose dark curls, one tipped ear, palm-green loincloth and long bamboo blowpipe.",
+"idle": "He leans on his upright blowpipe and scratches his flat stomach, smiling drowsily.",
+"leisure": "He lounges with a coconut on his stomach, sipping from it through his blowpipe, utterly content.",
+"rest": "He sleeps face-down in a short, sagging hammock, both arms dangling, mouth open.",
+"b": "He sags back in the hammock, blowpipe dropped across his stomach, yawning hugely, shameless."
+},
+"note": ""
+},
+"wolfkin-man/frost-4": {
+"id": "wolfkin-man/frost-4",
+"row": {
+"bodyText": "short-legged chubby furry build, round and snug as a well-stocked storehouse, a big pillowy belly, plush cheeks, a soft chest and padded arms, warm to hug in any frost, grey fur with an off-white chest and belly, a full grey tail"
+},
+"splash": {
+"pose": "He heaves a clear ice block off a sledge with his iron tongs, frost bursting around it, smirking with his eyes on the viewer."
+},
+"sprites": {
+"who": "Wolfkin man, chubby and round with a big soft belly and plush cheeks, grey fur, one fang showing, sable hat, bulky quilted coat, long iron ice tongs"
+},
+"note": "The ice block in the splash is now an ordinary size instead of huge; his frost magic, which already floats the blocks, helps bear the weight."
+}
+}

@@ -1,0 +1,159 @@
+{
+"westerner-man/thrall-spirit-2": {
+"id": "westerner-man/thrall-spirit-2",
+"row": {
+"bodyText": "a slender, long-lined build with a narrow waist, a smooth lightly muscled chest, a flat stomach, graceful sloping shoulders and long, quiet hands, fair skin",
+"clothes": "a faded raven-blue draped robe top with frayed edges, slipping off one shoulder and hanging open over the bare chest and flat stomach, tucked into a twisted parchment-coloured cloth belt, loose dull-grey trousers with patched knees and torn hems, bare feet"
+},
+"splash": {
+"out": "a worn, faded raven-blue draped robe top slipping off one shoulder, open over bare chest and flat stomach, a twisted parchment-coloured cloth belt, loose dull-grey trousers with patched knees, bare feet"
+},
+"sprites": {
+"who": "Roman man, slender and graceful with a narrow waist, thinning black curls, grey-shot beard, slipping raven-blue robe, bronze bowl and smoky raven spirit",
+"idle": "He rests his bronze bowl on his slim hip, deadpan, while the raven nests in his curls.",
+"rest": "He snores on his back with his knees drawn up, the raven riding on his flat stomach.",
+"attack": "He throws his whole body behind the bowl, swinging it flat to the right at full stretch."
+},
+"note": ""
+},
+"westerner-man/thrall-artistry-5": {
+"id": "westerner-man/thrall-artistry-5",
+"row": {
+"bodyText": "a tall, willowy build with smooth fair shoulders, slim supple forearms, a slender waist and long, shapely bare calves light from country dancing",
+"face": "a European face with fair skin, a freckled rounded nose, a wide forehead and soft cheeks; straight russet hair to the shoulders, a full soft russet beard, wistful blue eyes under sloping brows"
+},
+"splash": {
+"look": "fair skin, freckled rounded nose, soft cheeks, straight russet hair to the shoulders, full russet beard, wistful blue eyes under sloping brows"
+},
+"sprites": {
+"who": "European man, tall and willowy with a slender waist and long legs, straight russet hair, a full russet beard, a green blanket tunic and old bagpipes"
+},
+"note": ""
+},
+"westerner-man/thrall-magic-4": {
+"id": "westerner-man/thrall-magic-4",
+"row": {
+"bodyText": "a slim, elegant showman's figure with a neat narrow waist, a smooth light chest, supple arms, nimble long-fingered hands and long, well-turned legs; fair skin",
+"face": "a European face with fair skin, smooth cheeks, a strong broad nose and a firm chin; receding wavy brown hair brushed back to the collar; a long waxed moustache with drooping tips; heavy-lidded dry grey eyes with smudged black eyeliner",
+"clothes": "a faded violet carnival conjurer's coat with stale-yellow panels, buttoned snugly over the narrow waist, torn yellow star trim along the hem and cuffs, a drooping yellowed ruff lying low on the shoulders with the neck bare above it, loose dusty-black breeches, darned stockings and scuffed buckled shoes"
+},
+"splash": {
+"out": "a faded violet conjurer's coat with stale-yellow panels, buttoned snugly over his narrow waist, torn yellow star trim, a drooping yellowed ruff low on the shoulders, loose dusty-black breeches, darned stockings, scuffed buckled shoes",
+"look": "fair skin, smooth cheeks, receding wavy brown hair brushed back to the collar, a long drooping waxed moustache, heavy-lidded grey eyes with smudged black eyeliner"
+},
+"sprites": {
+"who": "European man, slim and elegant with a narrow waist and long legs, a long drooping waxed moustache, a violet and yellow conjurer's coat, a ruff and large floating brass linking rings",
+"rest": "He sleeps sitting upright, ruff pulled up over his eyes, hands folded on his flat stomach.",
+"talk": "He faces right with his fingers steepled over his waist, rolling his eyes as he drawls.",
+"torn": "the coat burst open over the stomach, one sleeve gone, the breeches split",
+"attack": "He lunges chest first to the right, clashing two brass rings together at arm's length, gleeful.",
+"carry": "Hands folded at waist, brass rings floating behind"
+},
+"note": ""
+},
+"westerner-man/thrall-animal-handling-3": {
+"id": "westerner-man/thrall-animal-handling-3",
+"row": {
+"bodyText": "a sleek, slender build with a proud dancer's carriage, an open smooth chest, a trim flat stomach, slim hips and long, lightly muscled legs, fair skin",
+"face": "a Roman face, adult and smooth, fair skin; oiled black hair swept back in glossy waves, a grand black moustache with upturned ends, a smooth chin; flashing green eyes, a high-bridged Roman nose, strong arched brows, a small gold hoop in one pierced ear",
+"clothes": "a short tawny-gold tamer's jacket, cropped at the waist, with black braid trim coming loose and one cuff torn, hanging wide open over a bare chest and bare flat stomach; fitted maroon breeches with faded side seams, a plain black belt with nothing hanging from it, scuffed tall black boots"
+},
+"splash": {
+"out": "a short faded tawny-gold jacket with loose black braid trim, wide open over bare chest and flat stomach, fitted maroon breeches, plain black belt, scuffed tall black boots"
+},
+"sprites": {
+"who": "Roman man, sleek and slender with a flat stomach and long legs, glossy swept-back black hair, grand upturned moustache, open tawny-gold jacket, maned lion companion."
+},
+"note": ""
+},
+"westerner-man/thrall-artistry-1": {
+"id": "westerner-man/thrall-artistry-1",
+"row": {
+"bodyText": "tall, slender aerialist's build with a smooth fair chest, a tiny trim waist, neat shoulders and very long, supple legs with a dancer's light muscle"
+},
+"splash": {},
+"sprites": {
+"who": "European man, tall and slender with a trim waist and long supple legs, springy auburn curls, a curled auburn moustache and a scarlet-ended balancing pole"
+},
+"note": ""
+},
+"westerner-man/thrall-lightning-1": {
+"id": "westerner-man/thrall-lightning-1",
+"row": {
+"bodyText": "a tall, wiry climber's build with ropy arms, a hard flat stomach, a tight chest, long sinewy thighs and an iron grip; fair skin, wind-burnt red at the neck and hands",
+"clothes": "a faded storm-violet ribbed wool jersey stretched tight over his chest, wiry arms and flat stomach, its low rolled neck and long sleeves darned in verdigris yarn, a broad scuffed brown hide belt at the waist, sturdy slate-grey canvas work trousers with worn-pale knees, heavy cracked grey boots"
+},
+"splash": {
+"out": "a faded storm-violet ribbed wool jersey tight over chest and flat stomach, low rolled neck and long sleeves darned in verdigris yarn, a broad scuffed brown hide belt at the waist, sturdy slate-grey canvas trousers with worn-pale knees, heavy cracked grey boots"
+},
+"sprites": {
+"who": "European man, tall, lean and wiry with long hard-muscled limbs, drooping dark moustache, storm-violet jersey, flat wooden plank locking neck and both wrists, chained ankles",
+"torn": "jersey split open over chest and stomach, one trouser leg ripped to the thigh"
+},
+"note": ""
+},
+"westerner-man/thrall-mining-2": {
+"id": "westerner-man/thrall-mining-2",
+"row": {
+"bodyText": "a spare, work-hardened build with lean sloping shoulders, corded forearms, a taut narrow middle and long, tough legs, fair, sallow skin dusted with yellow"
+},
+"splash": {},
+"sprites": {
+"who": "Lean, wiry Roman man with sloping shoulders and corded forearms, sallow skin, limp dark hair and beard, a sulphur-stained grey gown and a wicker ore basket.",
+"torn": "the gown is shredded open over chest and stomach, one sleeve torn off, the hem in ribbons",
+"attack": "He slams the full ore basket forward at waist height with both hands, teeth bitterly clenched."
+},
+"note": ""
+},
+"westerner-man/thrall-ranged-unorthodox-2": {
+"id": "westerner-man/thrall-ranged-unorthodox-2",
+"row": {
+"bodyText": "a rangy old hunter's build, all tight sinew and seasoned hard muscle, with a flat firm chest, a ridged stomach, a strong lean neck and knotted forearms, fair, weathered skin",
+"clothes": "a long bottle-green wool coat with a high turned-up collar and wide cuffs, worn pale at the elbows and hanging open over a garlic-white linen shirt that sits close across his chest and flat stomach; a thick braid of garlic bulbs slung across the chest; a broad brown hide belt with loops of small glass vials; patched brown breeches, heavy strapped boots",
+"clothingSubtype": "long coat over a close-fitting shirt"
+},
+"splash": {},
+"sprites": {
+"who": "Roman man, older, lean and rangy with tight wiry muscle, a patch over the right eye, grey stubble, a long green coat, a garlic braid and a bronze stake-thrower",
+"idle": "He rests his bronze stake-thrower on one shoulder and pats his flat stomach, grinning heartily.",
+"talk": "He counts rules on his long fingers, leaning forward and barking at a beginner off to the right.",
+"surprised": "He grabs at garlic bulbs flying from his snapped braid, eye popping, stomach bare.",
+"torn": "the shirt ripped open over the stomach, one coat sleeve gone, one breeches leg split"
+},
+"note": ""
+},
+"westerner-man/thrall-melee-unorthodox-2": {
+"id": "westerner-man/thrall-melee-unorthodox-2",
+"row": {
+"bodyText": "a plump, well-fed build with a big soft round belly, a pillowy chest, tender rounded arms, dimpled hands and plush thighs, smooth-toned fair skin, pink at the elbows"
+},
+"splash": {},
+"sprites": {
+"who": "European man, chubby and soft with a big round belly and rounded arms, dark chestnut curls and thick sideburns, tight black velvet jacket, butter-yellow breeches, copper kettle on a chain"
+},
+"note": ""
+},
+"westerner-man/thrall-animal-handling-1": {
+"id": "westerner-man/thrall-animal-handling-1",
+"row": {
+"bodyText": "a big, cuddly build made for hugs, with round sloping shoulders, thick soft arms, a downy-soft chest and a generous, cushiony belly, fair skin flushed pink at the shoulders"
+},
+"splash": {},
+"sprites": {
+"who": "European man, big, chubby and cuddly with a soft round belly and soft arms, thick light brown mop, fluffy round beard, roomy grey smock, plump grey pigeon."
+},
+"note": ""
+},
+"westerner-man/thrall-dual-wield-1": {
+"id": "westerner-man/thrall-dual-wield-1",
+"row": {
+"bodyText": "a duellist's slender, fluid grace, a smooth, softly defined chest, a narrow waist, elegant shoulders, supple wrists and long, light-footed legs, fair skin"
+},
+"splash": {},
+"sprites": {
+"who": "European man, slender and graceful fencer's build, fair skin, auburn hair and pointed beard, black eye mask, wide-brimmed black hat, long cape, chained wrists.",
+"rest": "He dozes in a chair, hat over his face, boots propped on a keg, chained hands on his flat stomach."
+},
+"note": "The flagged word was the wooden prop under his boots in \"rest\", not his body; it is now a keg, and the pose is the same."
+}
+}

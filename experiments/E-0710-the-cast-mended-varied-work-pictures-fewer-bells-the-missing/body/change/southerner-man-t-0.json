@@ -1,0 +1,130 @@
+{
+"southerner-man/thrall-doctor-1": {
+"id": "southerner-man/thrall-doctor-1",
+"row": {
+"bodyText": "long, gentle arms and softly sloping shoulders, a supple swimmer's waist and slim, flowing legs, smooth warm brown skin",
+"face": "a Polynesian islander face, warm brown skin, round cheeks, a broad soft nose, full lips, short wavy black hair, gentle brown eyes"
+},
+"splash": {
+"look": "warm brown skin, short wavy black hair, gentle brown eyes, round cheeks, a broad soft nose, full lips"
+},
+"sprites": {
+"who": "Pacific Islander man, slender with long gentle arms and a supple narrow waist, short wavy black hair, long grey-white bathhouse tunic, steaming wooden bucket."
+},
+"note": "Cheeks eased from \"round full\" to \"round\" to suit the slender body."
+},
+"southerner-man/thrall-doctor-4": {
+"id": "southerner-man/thrall-doctor-4",
+"row": {
+"bodyText": "an upright, elegant figure, straight slim shoulders, fine-wristed arms with a light, sure strength, a trim waist and long poised legs, olive skin"
+},
+"splash": {},
+"sprites": {
+"who": "Mediterranean man, slender and upright with straight slim shoulders and a trim waist, neat short black hair, dimpled chin, sea-blue double-breasted coat, tray of rolled bandages."
+},
+"note": ""
+},
+"southerner-man/thrall-nature-5": {
+"id": "southerner-man/thrall-nature-5",
+"row": {
+"bodyText": "a sleek, willowy build, smooth olive arms and shoulders, a slim chest over a flat stomach, a narrow waist and long, lazily graceful legs",
+"face": "a Mediterranean face, light olive skin, curly dark brown hair, a short neat beard, hazel eyes with a sly glint, a strong aquiline nose, smooth cheeks"
+},
+"splash": {
+"look": "Mediterranean man, light olive skin, curly dark brown hair, short neat beard, sly hazel eyes, strong aquiline nose, smooth cheeks"
+},
+"sprites": {
+"who": "Sleek, willowy Mediterranean man with a narrow waist and long legs, curly dark brown hair, a short beard, an olive-grey tunic and a long wooden olive rake.",
+"rest": "He sits with his belt loosened over his flat stomach, dunking bread in a bowl of olive oil, content.",
+"torn": "the trousers ripped open down both thighs, the tunic split over the flat stomach",
+"celebrate": "He kisses his bunched fingertips with his head thrown back, his slim shoulders shaking with laughter."
+},
+"note": "\"Full cheeks\" became \"smooth cheeks\" to suit the slender body."
+},
+"southerner-man/thrall-melee-natural-or-beast-1": {
+"id": "southerner-man/thrall-melee-natural-or-beast-1",
+"row": {
+"bodyText": "a slender, cat-like build: a dancer's light muscle, smooth sloping shoulders, a narrow waist, long silent legs"
+},
+"splash": {},
+"sprites": {},
+"note": "The splash and sprites came empty, so there was no \"who\" line to change."
+},
+"southerner-man/thrall-mining-3": {
+"id": "southerner-man/thrall-mining-3",
+"row": {
+"bodyText": "a spare, hard build cut by years at the sledge, sinewy olive shoulders, a tight chest, a flat rock-hard belly, long corded arms and lean thighs, his olive skin dusted white with marble dust",
+"restraint": "A rough dark iron wrist bar locks a cuff on his left wrist and a cuff on his right wrist a forearm apart, the cuffs biting into his wiry flexed arms; a riveted iron collar, its front smooth and plain all the way round; a dark iron fetter on his left ankle and another on his right ankle, joined by a short chain."
+},
+"splash": {},
+"sprites": {
+"who": "A lean, sinewy Mediterranean man with short black curls and beard white with marble dust, an iron bar between his wrists and a small green lizard.",
+"sad": "He sits hunched, gloomily drawing one finger through the white marble dust on his flat belly.",
+"rest": "He sleeps on his back with his knees drawn up, the green lizard asleep on his flat belly."
+},
+"note": ""
+},
+"southerner-man/thrall-survival-5": {
+"id": "southerner-man/thrall-survival-5",
+"row": {
+"bodyText": "a tall, rangy build made for long marches, slim hips and tireless long legs, brown throat and sinewy brown forearms, a narrow, tight-muscled chest under the robe"
+},
+"splash": {},
+"sprites": {
+"who": "Desert man, tall, slim and wiry, deep brown skin, long black braid wrapped in indigo cord, trimmed beard, hooked nose, long faded indigo robe, goat-hide water skin."
+},
+"note": ""
+},
+"southerner-man/thrall-tailoring-3": {
+"id": "southerner-man/thrall-tailoring-3",
+"row": {
+"bodyText": "soft and round all over, a big bouncing belly that joins in every laugh, plump huggable arms and a cushiony warm-brown chest"
+},
+"splash": {},
+"sprites": {
+"who": "Island man, chubby and soft with a big round belly and plump arms, warm brown skin, short black curls, sunflower-print knee shorts and braces over a bare chest."
+},
+"note": ""
+},
+"southerner-man/thrall-magic-unorthodox-1": {
+"id": "southerner-man/thrall-magic-unorthodox-1",
+"row": {
+"bodyText": "pillowy and slow-moving, a soft plump chest and smooth round arms, cosy love handles and a big, warm, doughy bare belly made for napping on, warm brown skin"
+},
+"splash": {},
+"sprites": {
+"who": "A Desert man, chubby and pillowy-soft with a big round bare belly, long messy brown waves, a cropped lavender pullover, baggy saffron trousers and a small brass water pipe."
+},
+"note": ""
+},
+"southerner-man/thrall-negotiation-1": {
+"id": "southerner-man/thrall-negotiation-1",
+"row": {
+"bodyText": "a slim, graceful, springy build, slender brown arms and neat shoulders, a smooth brown chest tapering to a narrow waist, long light-footed legs with a dancer's light muscle",
+"restraint": "A riveted rough dark iron collar sits snug round his slender neck, its front smooth and plain all the way round."
+},
+"splash": {},
+"sprites": {
+"who": "Indian man, slim and graceful with a narrow waist and long legs, springy black curls, a long mustard kurta, an iron collar and a hide-bound ledger.",
+"torn": "kurta ripped open from neck to waist, one sleeve torn off, one trouser leg split",
+"attack": "He hurls himself to the right, slim shoulder first, ledger still overhead, grinning."
+},
+"note": ""
+},
+"southerner-man/thrall-magic-1": {
+"id": "southerner-man/thrall-magic-1",
+"row": {
+"bodyText": "a lean, wiry build, slim and hard as a desert thorn tree, long sinewy arms, a tight-muscled chest over a flat, ridged stomach, long strong legs, warm brown skin dusted with ash",
+"clothes": "scorched short dark-brown hide breeches, fitted, a plain cord belt with nothing hanging from it, bare ash-dusted chest and stomach",
+"restraint": "Rough dark iron cuffs on his left wrist and his right wrist are chained up close to a riveted iron collar, its front smooth and plain all the way round, the short chains drawn taut across his lean, hard chest."
+},
+"splash": {
+"out": "scorched short dark-brown hide breeches, worn and fitted, a plain cord belt, his ash-dusted chest and stomach bare"
+},
+"sprites": {
+"who": "Desert man, lean and wiry with long sinewy arms and a flat, hard stomach, shaved head, long black beard in two braids, iron collar chained to wrist cuffs, brass fire bowl.",
+"celebrate": "He tips his head back and belches a great plume of flame, shoulders shaking with laughter."
+},
+"note": ""
+}
+}

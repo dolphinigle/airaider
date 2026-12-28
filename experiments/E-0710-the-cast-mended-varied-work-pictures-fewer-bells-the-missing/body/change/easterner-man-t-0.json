@@ -1,0 +1,90 @@
+{
+"easterner-man/thrall-negotiation-1": {
+"id": "easterner-man/thrall-negotiation-1",
+"row": {
+"bodyText": "a soft, round, huggable body with a big plump belly, a pillowy chest, rounded shoulders and soft, full arms, light warm skin on the bare chest, belly and forearms"
+},
+"splash": {},
+"sprites": {
+"who": "Korean man, chubby and soft all over with a big round bare belly, short brushed-up black hair, deep dimples, open patched hemp shirt, square wooden rice measure."
+},
+"note": ""
+},
+"easterner-man/thrall-weapon-and-shield-2": {
+"id": "easterner-man/thrall-weapon-and-shield-2",
+"row": {
+"face": "a Chinese face with light skin, a wide round shape, smooth cheeks, a short broad nose and a big laughing mouth; merry single-lidded hazel eyes under bushy, lively brows; copper-orange hair in short curls and a short round beard",
+"clothes": "a shaggy faded-orange lion dancer's jacket with long fringed sleeves, closed at the front with cloth loops and fitted close to his narrow waist, bands of worn-cream fringe at the chest and cuffs and several bald patches; matching orange trousers with thinning fringe down the legs; a dull-turquoise cloth belt; soft turquoise shoes",
+"restraint": "A single hinged collar of rough dark iron closes round his slim neck above the shaggy jacket, its front smooth and plain all the way round, with no chain.",
+"bodyText": "a slim, springy festival dancer's build with long nimble legs, a narrow waist, a supple back and light, smooth muscle, light skin on the throat and hands"
+},
+"splash": {
+"out": "a shaggy faded-orange lion dancer's jacket, closed with cloth loops, close at his narrow waist, long fringed sleeves, worn-cream fringe bands, bald patches, matching fringed orange trousers, a dull-turquoise cloth belt, soft turquoise shoes",
+"look": "light skin; copper-orange hair in short curls; short round beard; smooth cheeks; bushy lively brows; merry hazel eyes; big mouth"
+},
+"sprites": {
+"who": "Chinese man, slim and long-legged with a narrow waist, copper-orange curls and short round beard, shaggy orange lion-dancer's suit, round lion-faced shield, iron collar",
+"surprised": "He claps the lion shield over his hips as his jacket bursts open, jaw dropped."
+},
+"note": ""
+},
+"easterner-man/thrall-melee-2": {
+"id": "easterner-man/thrall-melee-2",
+"row": {
+"bodyText": "tall, willowy build with very long legs, a slim waist, straight elegant shoulders, a smooth, lightly toned chest and fair, graceful arms"
+},
+"splash": {},
+"sprites": {
+"who": "Korean man, tall, slender and long-legged with a slim waist, long dark teal hair in a high ponytail, sleeveless grey-blue tunic, a long crescent-bladed glaive"
+},
+"note": ""
+},
+"easterner-man/thrall-draconic-1": {
+"id": "easterner-man/thrall-draconic-1",
+"row": {
+"clothes": "a faded deep-blue wool jersey with a high folded neck, lying close over the chest and arms, its elbows darned in dull-pearl yarn and its hem unravelling; close storm-grey riding trousers with darker cloth patches inside the thighs; a plain grey cloth belt; cracked knee-high black riding boots",
+"bodyText": "spare, wiry scout's build, long limbs, a narrow chest with tight, clean-cut muscle, flat hard abs, sinewy rider's thighs, tough lean forearms, light tan skin"
+},
+"splash": {},
+"sprites": {
+"who": "Chinese man, lean, wiry and long-limbed, black patch over the left eye, charcoal hair with a white front lock, blue high-necked jersey, tall riding boots, chained wrists"
+},
+"note": ""
+},
+"easterner-man/thrall-smithing-2": {
+"id": "easterner-man/thrall-smithing-2",
+"row": {
+"face": "a Korean face with light tan skin, high wide cheekbones, a broad flat-bridged nose and a hard rounded jaw; black hair pulled into a small tight topknot; a thick black moustache over a clean-shaven chin; calm, single-lidded black eyes",
+"clothes": "a thick grey-brown hemp smock to the knees, blotched with soot, its sleeves hacked off raggedly at the elbow, under a heavy dark brown hide apron that hangs straight down his front, with loose ash-grey trousers and rough cloth-wrapped feet; his forearms are bare",
+"bodyText": "a wiry striker's build, all tight, hard muscle on long limbs, with rope-hard light tan forearms and shoulders, a trim chest and a taut, flat stomach"
+},
+"splash": {},
+"sprites": {
+"who": "Korean man, lean and wiry with long, hard-muscled arms and a flat stomach, small tight black topknot, thick moustache, heavy hide apron, long sledgehammer",
+"leisure": "He pats a little hand drum resting on his knee, humming happily.",
+"torn": "the smock split open from neck to waist, the apron strings snapped, one trouser knee ripped wide",
+"celebrate": "He throws both arms up and bounces on his toes, laughing under his moustache.",
+"windup": "He turns far to the left, the sledgehammer drawn back level behind him, calm and steady.",
+"attack": "He swings the sledgehammer sideways to the right at full reach, hips first, moustache blown out."
+},
+"note": ""
+},
+"easterner-man/thrall-crafting-5": {
+"id": "easterner-man/thrall-crafting-5",
+"row": {
+"clothes": "a loose wood-brown tunic hanging to mid-thigh over his narrow waist, wide sleeves pushed up to the forearms and patched in oat cloth, an oat-coloured cloth belt, thick loose wood-brown trousers, straw shoes",
+"bodyText": "a slim, gently graceful build with a narrow waist and long legs, light tan skin, smooth sloping shoulders, slender forearms with a craftsman's light muscle, and long careful hands"
+},
+"splash": {
+"out": "a loose worn wood-brown tunic to mid-thigh, closed at the waist, wide sleeves pushed up and patched in oat cloth, an oat-coloured cloth belt, thick loose wood-brown trousers, straw shoes, a red thread bracelet on the left wrist"
+},
+"sprites": {
+"who": "Chinese man, slim and graceful with a narrow waist and long legs, greying combed-back dark hair, a trimmed beard, a loose wood-brown tunic and a carved wooden cradle",
+"idle": "He carries the wooden cradle against his chest in both arms, humming with a wistful smile.",
+"rest": "He sits rubbing his flat stomach, cheeks full of steamed bun, sleepy and content.",
+"surprised": "He wraps both arms round his slim bared waist, his tunic in rags, blushing and wide-eyed.",
+"torn": "the tunic front ripped open down to the waist, one wide sleeve gone, one trouser leg split to the thigh"
+},
+"note": ""
+}
+}

@@ -1,0 +1,816 @@
+{
+"northerner-woman/thrall-negotiation-6": {
+"kind": "thrall",
+"group": "thrall-negotiation",
+"job": "Negotiation (top skill of a thrall)",
+"name": "Slavic amber-heiress thrall",
+"archetypeFamily": "ojou-sama",
+"twist": "A haughty Slavic amber heiress who once lent money to kings and now bargains brilliantly for better curtains.",
+"personality": "haughty, shrewd, composed, generous in victory",
+"expression": "a cool, superior half-smile, chin raised",
+"face": "a Slavic face, a beautiful woman in her fifties with powdered fair skin, fine smile lines round the mouth and soft creases at the eyes; broad high cheekbones, a straight narrow nose, arched pale brows and rose-tinted lips; platinum hair with pure white temples, braided and coiled into a high crown; pale ice-blue eyes under heavy lids",
+"body": "mature",
+"bodyText": "a mature woman's stately figure, a full bust, a firm waist and full hips, a very straight back, fair powdered skin on the throat and shoulders",
+"mark": "",
+"heightCm": 176,
+"clothingFamily": "non-revealing, body-hugging",
+"clothingSubtype": "fitted brocade court gown with fur cuffs",
+"clothes": "a worn ice-blue brocade court gown, fitted closely through the bust and waist with a wide square neckline, the woven pattern rubbed smooth at the elbows, long narrow sleeves ending in mended white fur cuffs, a floor-length skirt with a neatly darned hem, and faded white brocade slippers",
+"palette": [
+[
+"ice blue",
+"#a9c6d6"
+],
+[
+"amber",
+"#c9822b"
+],
+[
+"fur white",
+"#ece8df"
+]
+],
+"kit": "a folded sample of heavy amber-coloured curtain brocade",
+"variant": "curtain brocade sample",
+"work": "Negotiation: trader who bargains with cloth merchants for the household's curtains and furnishings",
+"heritage": "slavic",
+"skin": "fair",
+"dress": "northern",
+"disposition": "Enduring",
+"before": "An amber heiress who lent money to kings",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "light",
+"restraint": "A plain, narrow bracelet of rough dark iron is closed round her left wrist over the fur cuff, with no ring and no chain.",
+"jobPiece": "folded curtain brocade sample",
+"keepsake": "a great necklace of polished honey-coloured amber stones",
+"id": "thrall-negotiation-6"
+},
+"westerner-woman/thrall-weapon-and-shield-3": {
+"kind": "thrall",
+"group": "thrall-weapon-and-shield",
+"job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+"name": "Roman arena-champion thrall",
+"archetypeFamily": "rival",
+"twist": "An undefeated Roman arena champion who picks the best young fighter each season and dares them to finally beat her.",
+"personality": "competitive, proud, blunt, fair, fearless",
+"expression": "a daring, one-sided smirk with a hard, measuring stare",
+"face": "a Roman face, a handsome woman in her late forties with fair, wind-weathered skin, deep fine lines at the eyes and a firm crease beside the mouth; a strong high-bridged nose, a square jaw, full lips and thick straight brows, a pale old scar cutting through the left one; short brown hair flecked with grey, brushed forward in a rough curling crop; steady hazel eyes",
+"body": "mature",
+"bodyText": "a mature woman's strong, stocky figure, thick muscled arms, broad shoulders, a full bust, a solid waist and powerful thighs, fair weathered skin on the arms and midriff",
+"mark": "face scar: a pale old scar through her left brow",
+"heightCm": 168,
+"clothingFamily": "skimpy",
+"clothingSubtype": "gladiator bandeau with a pleated fighting skirt and one shoulder guard",
+"clothes": "a broad, thick bandeau of scuffed tan hide buckled firmly round the chest, a dented bronze guard strapped over the left shoulder, a faded crimson pleated fighting skirt to mid-thigh under a wide tan hide belt with bronze studs, tan linen wrapped tightly round both wrists, midriff bare, and worn laced sandals to the knee",
+"palette": [
+[
+"faded crimson",
+"#9c2f33"
+],
+[
+"dented bronze",
+"#a9773f"
+],
+[
+"tan hide",
+"#c39a6b"
+]
+],
+"kit": "a short, broad gladius and a round bronze shield embossed with a laurel wreath",
+"variant": "gladius, laurel round shield",
+"work": "Gladiator: headlines the arena bouts and challenges the best young fighters",
+"heritage": "roman",
+"skin": "fair",
+"dress": "western",
+"disposition": "Defiant",
+"before": "An undefeated champion of a great Roman arena",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "middle",
+"restraint": "A riveted band collar of rough dark iron sits round her neck with a short broken chain hanging from its front, and a rough iron cuff closes round each ankle, the two not joined.",
+"jobPiece": "gladius and laurel-embossed round shield",
+"keepsake": "",
+"id": "thrall-weapon-and-shield-3"
+},
+"elf-woman/thrall-animal-handling-6": {
+"kind": "thrall",
+"group": "thrall-animal-handling",
+"job": "Animal Handling (top skill of a thrall)",
+"name": "Elf silk-moth keeper thrall",
+"archetypeFamily": "dandere",
+"twist": "A shy elf silk-moth keeper who whispers to her moths all evening and blushes when a person answers instead.",
+"personality": "shy, gentle, soft-spoken, patient",
+"expression": "a shy, blushing half-smile with lowered eyes",
+"face": "a gentle, fine-boned mature elf face with fair ivory skin, faint lines under the eyes and at the corners of the mouth, and a soft blush over high cheekbones; pointed ears, a small straight nose and pale rose lips; very long, straight mulberry-brown hair, loosely tied low at the back, with one white forelock falling beside the cheek; soft moss-green eyes with long lashes",
+"body": "mature",
+"bodyText": "a mature woman's slim, willowy figure, narrow shoulders, a small bust, a slender waist and long graceful arms, fair ivory skin",
+"mark": "",
+"heightCm": 172,
+"clothingFamily": "",
+"clothingSubtype": "",
+"clothes": "a loose, ankle-length dress of undyed ivory silk in three thin layers, the outer ones frayed and snagged over an opaque underdress, with wide elbow sleeves and a soft green cord at the waist, a gauzy mulberry-dyed shawl round the shoulders with a few pale moths resting on it, bare feet",
+"palette": [
+[
+"undyed ivory",
+"#e9dfc9"
+],
+[
+"mulberry",
+"#7a3f5c"
+],
+[
+"soft green",
+"#9cb088"
+]
+],
+"kit": "a shallow woven basket of fresh mulberry leaves, a few pale silk moths resting on her shawl",
+"variant": "mulberry-leaf basket",
+"work": "Animal Handling: feeds the silk moths with mulberry leaves and tends their cocoons",
+"disposition": "Earnest worker",
+"before": "A silk-moth keeper at a quiet forest weaving house",
+"clothesKind": "rags",
+"ragsCut": "covered",
+"restraintWeight": "very light",
+"restraint": "A single thin hide cord is tied loosely round her right ankle.",
+"jobPiece": "basket of mulberry leaves",
+"keepsake": "",
+"id": "thrall-animal-handling-6"
+},
+"orc-woman/thrall-smithing-6": {
+"kind": "thrall",
+"group": "thrall-smithing",
+"job": "Smithing (top skill of a thrall)",
+"name": "Orc locksmith thrall",
+"archetypeFamily": "joker",
+"twist": "A wisecracking orc locksmith who built half the locks in the camp and politely pretends she cannot open them.",
+"personality": "witty, clever, good-humoured, relaxed",
+"expression": "an innocent smile with raised brows and laughing eyes",
+"face": "a warm, handsome mature orc face with moss-green skin, crinkled lines at the eyes and deep dimpled laugh lines round a wide mouth; full cheeks, a short broad nose and two small neat tusks, pointed ears; thick, curly black hair greying at the temples, bundled into a messy bun on top of the head; lively golden-brown eyes",
+"body": "mature",
+"bodyText": "a mature woman's sturdy, busty figure, a full bust, a soft strong waist, wide hips and big capable hands, moss-green skin on the strong bare forearms",
+"mark": "",
+"heightCm": 173,
+"clothingFamily": "uniform, plain",
+"clothingSubtype": "locksmith's work shirt, bib apron and trousers",
+"clothes": "a faded mustard linen work shirt with an open collar and sleeves rolled above the elbow, a scratched brown hide bib apron with deep tool pockets, dozens of odd brass and iron keys hanging on rings from the apron belt, loose brown trousers rolled to mid-calf with a patched knee, and sturdy scuffed shoes",
+"palette": [
+[
+"faded mustard",
+"#c79a35"
+],
+[
+"workshop brown",
+"#5f4431"
+],
+[
+"brass",
+"#b8924a"
+]
+],
+"kit": "a big brass padlock and a slim steel file",
+"variant": "padlock and file",
+"work": "Smithing: makes and repairs locks, hinges and keys at the forge",
+"disposition": "Cheerful survivor",
+"before": "A master locksmith who built locks for rich merchants",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "light",
+"restraint": "A hinged collar of rough dark iron sits round her neck, closed at the front by one small plain padlock, with no chain.",
+"jobPiece": "a brass padlock and a file",
+"keepsake": "a brass magnifying eyepiece on a narrow band, pushed up on her brow",
+"id": "thrall-smithing-6"
+},
+"dragonkin-woman/thrall-fire-3": {
+"kind": "thrall",
+"group": "thrall-fire",
+"job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
+"name": "Dragonkin volcano-queen thrall",
+"archetypeFamily": "tsundere",
+"twist": "A fallen dragonkin volcano queen who insists she despises everyone here, yet circles them in flame whenever danger comes.",
+"personality": "imperious, prickly, fiery, secretly protective",
+"expression": "a scornful frown with a faint, betraying blush",
+"face": "a regal, striking mature woman's face with clear deep-bronze skin, sharp frown lines between the brows and fine creases at the eyes; high angular cheekbones, a long proud nose, dark full lips and a firm chin; ember-red hair swept back from the brow, falling straight and heavy to the hips and fading to ash-grey ends; molten-orange eyes with slit pupils; a matched pair of smooth, polished black dragon horns raked back to sharp points",
+"body": "mature",
+"bodyText": "a mature woman's tall, voluptuous figure, a very full bust, a clear waist, wide hips and strong soft thighs, clear deep-bronze skin; a heavy obsidian-black dragon tail covered in scales, very thick at the base, with a row of jagged plates along the top that glow orange at their roots",
+"mark": "",
+"heightCm": 183,
+"clothingFamily": "revealing",
+"clothingSubtype": "royal robe open over a low-cut bodice and slit skirt",
+"clothes": "a torn black royal robe with wide trailing sleeves and a molten-orange lining, scorched along the hem and hanging open from the shoulders, over a firm boned bodice covered in polished obsidian plates with a low neckline, a long black silk skirt slit to mid-thigh with a frayed orange border, a tarnished gold girdle, and bare feet",
+"palette": [
+[
+"obsidian black",
+"#26232a"
+],
+[
+"molten orange",
+"#e0662a"
+],
+[
+"tarnished gold",
+"#c39a3f"
+]
+],
+"kit": "a broad ring of molten orange flame that burns round her open hands",
+"variant": "ring of flame",
+"disposition": "Resentful",
+"before": "A queen who ruled a volcano and its people",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "light",
+"restraint": "A broad, heavy cuff of scratched gold is locked round each wrist, the two not joined and with no chain.",
+"jobPiece": "a ring of molten flame",
+"keepsake": "gold horn bands set with cracked fire opals",
+"work": "Mage: keeps the tower's great furnace burning with her own flame",
+"id": "thrall-fire-3"
+},
+"catkin-woman/thrall-magic-unorthodox-3": {
+"kind": "thrall",
+"group": "thrall-magic-unorthodox",
+"job": "Unorthodox (Magic fighting style of a combat thrall: a gladiator)",
+"name": "Catkin stage-magician thrall",
+"archetypeFamily": "chuunibyou",
+"twist": "A theatrical catkin stage magician who announces every spell grandly and traps astonished opponents inside her standing mirrors.",
+"personality": "theatrical, grand, confident, inventive, warm-hearted",
+"expression": "a triumphant, dramatic smile with one brow arched high",
+"face": "a glamorous mature woman's heart-shaped face with light olive skin, crow's feet showing through silver eye paint and fine smile lines beside dark magenta lips; a slim, slightly pointed nose, a beauty spot under the left eye and one small fang; violet hair in a sleek, curved chin-length bob with a broad silver stripe through the front; dark violet cat ears with silver tips; bright silver-grey eyes with slit pupils",
+"body": "mature",
+"bodyText": "a mature woman's compact, shapely figure, a full bust, a slender waist, round hips and firm legs, light olive skin; a sleek dark violet cat tail with a silver tip",
+"mark": "",
+"heightCm": 161,
+"clothingFamily": "costume",
+"clothingSubtype": "stage magician",
+"clothes": "a faded magenta velvet tailcoat with silver braid and mismatched navy patches at the elbows, worn open over a fitted navy corset patterned with silver stars and a white blouse with a limp ruffled collar, short navy breeches, navy-and-silver striped stockings darned at one knee, scuffed heeled ankle boots, and a low, dented magenta top hat tilted between the ears",
+"palette": [
+[
+"faded magenta",
+"#b23a7c"
+],
+[
+"stage silver",
+"#c3c7d0"
+],
+[
+"navy",
+"#27325a"
+]
+],
+"kit": "a silver cane topped with a small round mirror, and a silver-framed standing mirror clouded with pale light",
+"variant": "mirror cane, standing mirror",
+"disposition": "Charmer",
+"before": "A stage magician who filled grand theatres every night",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "light",
+"restraint": "A rough dark iron cuff closes round each ankle over the striped stockings, the two not joined and with no chain.",
+"jobPiece": "a mirror-topped silver cane",
+"keepsake": "",
+"work": "Mage: polishes and enchants the tower's tall scrying mirrors",
+"id": "thrall-magic-unorthodox-3"
+},
+"wolfkin-woman/thrall-survival-6": {
+"kind": "thrall",
+"group": "thrall-survival",
+"job": "Survival (top skill of a thrall)",
+"name": "Wolfkin forest-outlaw thrall",
+"archetypeFamily": "delinquent",
+"twist": "A swaggering wolfkin outlaw queen who ruled the deep forest for twenty years and still poaches supper for her friends.",
+"personality": "swaggering, cunning, rebellious, generous, loyal",
+"expression": "a cocky, fanged grin with narrowed eyes",
+"face": "a rugged, beautiful mature woman's face with sun-browned skin, hard-lived lines down the cheeks and creases at the corners of the eyes; a long straight nose, strong cheekbones, a firm chin and a wide mouth with sharp fangs; a wild, thick russet mane tumbling past the shoulders, threaded with a few grey strands; russet wolf ears grizzled with grey; sharp amber eyes",
+"body": "mature",
+"bodyText": "a mature woman's rangy, athletic figure, wiry strong arms, a full bust, a lean waist, broad hips and long hard legs, sun-browned skin on the chest and hands; a bushy russet wolf tail grizzled with grey",
+"mark": "",
+"heightCm": 177,
+"clothingFamily": "",
+"clothingSubtype": "",
+"clothes": "a ragged moss-green wool coat to the knee, its hood down and its hem torn to strips, hanging open over a sleeveless bone-coloured buckskin top laced down the front with a low neckline, dark russet trousers patched at both knees, thin snare cords looped through a wide hide belt, and soft muddy boots",
+"palette": [
+[
+"moss green",
+"#5b6a3c"
+],
+[
+"russet",
+"#8f4a2b"
+],
+[
+"bone white",
+"#ddd2bb"
+]
+],
+"kit": "a brace of wild ducks tied with cord",
+"variant": "poached ducks",
+"work": "Survival: hunts wild game and brings it to the kitchen",
+"disposition": "Schemer",
+"before": "An outlaw queen who ruled the deep forest",
+"clothesKind": "rags",
+"ragsCut": "open",
+"restraintWeight": "middle",
+"restraint": "A rough dark iron manacle closes round each wrist, the two no longer joined, with a short length of broken chain swinging from the left one.",
+"jobPiece": "a brace of wild ducks",
+"keepsake": "a necklace of small white fox teeth",
+"id": "thrall-survival-6"
+},
+"southerner-woman/thrall-athletics-6": {
+"kind": "thrall",
+"group": "thrall-athletics",
+"job": "Athletics (top skill of a thrall)",
+"name": "Island deep-reef diver thrall",
+"archetypeFamily": "free spirit",
+"twist": "A barefoot Island pearl diver who holds her breath longer than anyone and swears no owner can hold the sea.",
+"personality": "independent, calm, playful, stubborn",
+"expression": "a serene, knowing smile with a stubborn lift of the chin",
+"face": "a Polynesian islander face, a lovely woman in her mid-forties with warm brown skin, salt-worn laugh lines fanning from the eyes and soft lines round the mouth; high wide cheekbones, a broad soft nose and full lips; long, loose dark-brown waves to the waist, their sun-bleached streaks turning silver; deep sea-green eyes",
+"body": "mature",
+"bodyText": "a mature woman's lean, long-limbed swimmer's figure, strong sloping shoulders, a modest bust, a long supple waist and long firm legs, warm brown skin on the midriff, arms and legs",
+"mark": "",
+"heightCm": 174,
+"clothingFamily": "",
+"clothingSubtype": "",
+"clothes": "a faded coral cloth wrap top crossed over the chest and tied behind the neck, its ends frayed, a short sea-green skirt of torn sailcloth knotted at the left hip, strings of small white shells round both ankles, midriff and legs bare, bare feet",
+"palette": [
+[
+"faded coral",
+"#d4775f"
+],
+[
+"sea green",
+"#4d8c7b"
+],
+[
+"pearl black",
+"#2b2d35"
+]
+],
+"kit": "a thick coil of wet hauling rope",
+"variant": "hauling rope",
+"work": "Athletics: hauls water barrels up from the well by rope in the Work Yard",
+"heritage": "beach",
+"skin": "brown",
+"dress": "southern",
+"disposition": "Defiant",
+"before": "A pearl diver who worked the deep reefs",
+"clothesKind": "rags",
+"ragsCut": "bare",
+"restraintWeight": "very light",
+"restraint": "A plain rough rope belt is knotted low round her waist with one small blank wooden tag hanging at the right side.",
+"jobPiece": "a coil of hauling rope",
+"keepsake": "a single black pearl on a thin cord at her throat",
+"id": "thrall-athletics-6"
+},
+"northerner-woman/two-handed-heavy-5": {
+"kind": "merc",
+"group": "two-handed-heavy",
+"job": "Two-handed heavy (Melee fighting style)",
+"name": "Nordic greataxe champion",
+"archetypeFamily": "hot-blooded",
+"twist": "A roaring Nordic greataxe champion who keeps retiring and always comes back laughing for one more fight.",
+"personality": "loud, fearless, merry, stubborn, big-hearted",
+"expression": "a huge roaring laugh, eyes blazing with joy",
+"face": "a Nordic face, a handsome woman in her fifties with ruddy, wind-burnt fair skin, deep laugh lines around her mouth and fans of creases at the eyes, broad high cheekbones, a strong straight nose, a wide mouth and thick grey brows; bright pale blue eyes; steel-grey hair in one very thick, loose-woven braid over her shoulder, held with bronze rings",
+"body": "mature",
+"bodyText": "a mature woman's towering, powerfully muscled figure, very broad shoulders, thick strong arms, a full bust, a solid waist and mighty thighs, ruddy fair skin with freckled shoulders",
+"mark": "",
+"heightCm": 180,
+"clothingFamily": "revealing",
+"clothingSubtype": "sleeveless short war tunic with side slits",
+"clothes": "a sleeveless deep blue wool tunic to mid-thigh with short side slits and bronze-braided edges, snug across the bust and shoulders, a broad bronze-studded war belt, a shaggy white bearskin mantle over both shoulders held by a heavy bronze chain, heavy brown boots laced to the knee with white fur tops; arms and thighs bare",
+"palette": [
+[
+"deep blue",
+"#1f3f7d"
+],
+[
+"bronze",
+"#a9743a"
+],
+[
+"bear white",
+"#f1eee6"
+]
+],
+"kit": "a massive double-bitted greataxe with bronze-inlaid blades and a thick blue-wrapped haft",
+"variant": "double-bitted greataxe",
+"work": "Punisher: runs the Pillory Hall with a booming voice and a heavy hand",
+"heritage": "nordic",
+"skin": "fair",
+"dress": "northern",
+"id": "two-handed-heavy-5"
+},
+"westerner-woman/dual-wield-5": {
+"kind": "merc",
+"group": "dual-wield",
+"job": "Dual wield (Melee fighting style)",
+"name": "European rapier-and-dagger duellist",
+"archetypeFamily": "femme fatale",
+"twist": "A velvet-voiced European duellist with rapier and dagger who has outlived every rival and still dances with their brothers.",
+"personality": "seductive, poised, witty, dangerous",
+"expression": "a slow, amused half-smile with one brow lifted",
+"face": "a European face, an elegant beauty in her late forties with fair ivory skin, fine lines at the outer corners of her eyes and a soft crease beside her smile, sculpted cheekbones, a slender slightly arched nose and full wine-red lips; warm hazel eyes under dark arched brows; wavy black hair swept into a loose knot at the nape, one broad white lock curving down from her temple",
+"body": "mature",
+"bodyText": "a mature woman's slim, elegant figure, very long legs, a narrow waist, a modest bust, a fencer's lean arms, fair ivory skin",
+"mark": "",
+"heightCm": 174,
+"clothingFamily": "non-revealing, body-hugging",
+"clothingSubtype": "fitted velvet doublet and breeches",
+"clothes": "a wine-red velvet doublet cut close to the waist with rows of tiny black buttons and slashed sleeves showing ivory silk, a wide ivory lace collar lying open at the throat, tight black breeches, soft black boots to the thigh with turned-down cuffs, a narrow black sword belt and one long black glove on the left hand",
+"palette": [
+[
+"wine red",
+"#7a1730"
+],
+[
+"black",
+"#19161a"
+],
+[
+"ivory",
+"#f3ead7"
+]
+],
+"kit": "a long rapier with a blackened swept hilt and a matching parrying dagger with a wine-red grip",
+"variant": "rapier and parrying dagger",
+"work": "Punisher: keeps the Pillory Hall in order with a soft voice and a sharp smile",
+"heritage": "european",
+"skin": "fair",
+"dress": "western",
+"id": "dual-wield-5"
+},
+"easterner-woman/unarmed-5": {
+"kind": "merc",
+"group": "unarmed",
+"job": "Unarmed (Melee fighting style)",
+"name": "Chinese drunken-fist wine seller",
+"archetypeFamily": "lazy / laid-back",
+"twist": "A drowsy Chinese wine-shop owner whose swaying drunken fist has put generations of proud champions on the floor.",
+"personality": "drowsy, easy-going, amused, unshakeable",
+"expression": "a sleepy, contented smile, eyes half closed, cheeks warm from wine",
+"face": "a Chinese face, a lovely woman in her early fifties with light, warm-toned skin, sleepy crow's feet and soft lines around her smile, full round cheeks with a rosy wine flush, a small rounded nose and plump lips; heavy-lidded dark brown eyes; black hair in a loose, slipping topknot held by a jade pin, grey wisps falling at both temples",
+"body": "mature",
+"bodyText": "a mature woman's soft, rounded figure, a full bust, a gentle belly, wide hips, plump arms and light, nimble feet, light warm-toned skin on one bare shoulder",
+"mark": "",
+"heightCm": 164,
+"clothingFamily": "revealing",
+"clothingSubtype": "off-shoulder silk robe over a bound bodice",
+"clothes": "a loose plum silk robe with very wide sleeves slipping off one shoulder, over a firm cream silk bodice bound high across the bust, a wide jade-green sash wrapped twice round the waist, roomy cream trousers gathered at the ankles and soft plum cloth shoes",
+"palette": [
+[
+"plum",
+"#6b2f5c"
+],
+[
+"cream",
+"#f4e8cc"
+],
+[
+"jade green",
+"#4fa283"
+]
+],
+"kit": "bare hands, a large polished gourd wine flask on a jade-green cord",
+"variant": "drunken fist",
+"work": "Punisher: minds the Pillory Hall between naps and lets nobody slip past her",
+"heritage": "chinese",
+"skin": "fair",
+"dress": "eastern",
+"id": "unarmed-5"
+},
+"southerner-woman/firearm-5": {
+"kind": "merc",
+"group": "firearm",
+"job": "Firearm (Ranged fighting style)",
+"name": "Mediterranean pirate admiral",
+"archetypeFamily": "lusty",
+"twist": "A sun-browned Mediterranean pirate admiral who fires two pistols, winks at the survivors and invites the handsomest to dinner.",
+"personality": "bold, flirtatious, merry, shameless, generous",
+"expression": "a flushed, inviting grin with a slow wink",
+"face": "a Mediterranean face, a ripe beauty in her late forties with sun-browned olive skin and a warm flush, sun creases at the corners of her eyes and deep smile lines, a proud curved nose, wide coral lips and bold black brows; dark brown eyes lined in kohl; a thick cloud of near-black shoulder-length curls with a few silver threads, tied back from her brow with a white scarf; big gold hoop earrings",
+"body": "mature",
+"bodyText": "a mature woman's curvy figure, a very full bust, a soft waist, wide hips and strong thighs, sun-browned olive skin at the throat and chest",
+"mark": "",
+"heightCm": 169,
+"clothingFamily": "costume",
+"clothingSubtype": "pirate, open admiral's coat",
+"clothes": "a long turquoise admiral's coat with broad gold-braided cuffs and lapels worn wide open, a white blouse with full sleeves and a deep laced neckline, a turquoise-and-gold striped sash low on the hips, two crossed brown pistol belts, close white breeches and tan sea boots with gold buckles",
+"palette": [
+[
+"turquoise",
+"#1fa7a3"
+],
+[
+"gold",
+"#e0b03c"
+],
+[
+"white",
+"#faf7ef"
+]
+],
+"kit": "a pair of long flintlock pistols with gold-chased barrels and turquoise-inlaid grips",
+"variant": "paired flintlock pistols",
+"work": "Overseer: keeps the lookout on the Watchtower with a brass spyglass",
+"heritage": "mediterranean",
+"skin": "olive",
+"dress": "southern",
+"id": "firearm-5"
+},
+"elf-woman/dark-5": {
+"kind": "merc",
+"group": "dark",
+"job": "Dark (Magic fighting style)",
+"name": "Elf deposed shadow queen",
+"archetypeFamily": "sadist",
+"twist": "A deposed elf shadow queen who smiles tenderly while her darkness closes in, and never forgets a traitor's name.",
+"personality": "regal, cruel, patient, soft-spoken, unforgiving",
+"expression": "a tender, chilling smile with cold, steady eyes",
+"face": "a mature adult elf face, regal and beautiful, with pale skin faintly tinted violet, thin lines beside the mouth and fine creases beneath the eyes, pointed ears, long hollowed cheeks, a high narrow nose and thin dark violet lips; pale silver eyes under straight black brows; raven hair falling straight to the hips, streaked with long bands of silver",
+"body": "mature",
+"bodyText": "a mature woman's very tall, slender figure, a long neck, narrow waist, slim hips and endless legs, pale violet-tinted skin",
+"mark": "",
+"heightCm": 184,
+"clothingFamily": "non-revealing, body-hugging",
+"clothingSubtype": "high-collared court gown with a slashed skirt",
+"clothes": "a black silk court gown fitted close from throat to hip, with a tall stiff collar standing open behind the neck, tarnished silver embroidery like bare branches down the bodice, a long skirt slashed into panels to mid-thigh that show a vivid violet lining, long black gloves past the elbow, pointed black boots and a low, tarnished silver crown with two of its points broken off",
+"palette": [
+[
+"black",
+"#15131b"
+],
+[
+"violet",
+"#6f3bb0"
+],
+[
+"tarnished silver",
+"#8e8f94"
+]
+],
+"kit": "a slim tarnished silver sceptre tipped with a fist-sized orb of darkness that trails black, hand-shaped smoke",
+"variant": "royal sceptre of darkness",
+"work": "Mage: works shadow spells and binds darkness into orbs in the Mage Tower",
+"id": "dark-5"
+},
+"orc-woman/artistry-6": {
+"kind": "merc",
+"group": "artistry",
+"job": "Artistry (work skill)",
+"name": "Orc opera diva",
+"archetypeFamily": "idol / diva",
+"twist": "A magnificent orc opera diva, forever on a farewell tour, whose low notes make hardened soldiers weep.",
+"personality": "grand, passionate, vain, generous",
+"expression": "a sweeping, radiant stage smile, chin high, brows raised",
+"face": "a magnificent orc face in her fifties with bright jade-green skin, expressive lines across the forehead and deep curves around her smile, full rounded cheeks, a proud broad nose, scarlet-painted lips and small neat tusks with gold rings; large dark eyes with gold-painted lids; pointed ears with long gold drops; a great pile of auburn curls with one proud silver streak sweeping back from the brow",
+"body": "mature",
+"bodyText": "a mature woman's grand, full figure, a deep chest and very full bust, a firmly drawn waist, broad hips, soft round shoulders and arms, jade-green skin",
+"mark": "",
+"heightCm": 184,
+"clothingFamily": "revealing",
+"clothingSubtype": "off-shoulder stage gown with a train",
+"clothes": "a scarlet satin stage gown with a wide off-shoulder neckline and a boned bodice worked in gold thread, short draped sleeves on the upper arms, a full skirt opening over a dark green silk underskirt, a long sweeping train embroidered with gold and dark green laurel, a broad gold necklace and scarlet heeled slippers",
+"palette": [
+[
+"scarlet",
+"#d01f2e"
+],
+[
+"gold",
+"#e3b341"
+],
+[
+"dark green",
+"#1c4a30"
+]
+],
+"kit": "a large fan of scarlet and dark green feathers on gold ribs",
+"variant": "opera singing, feathered fan",
+"work": "Artistry: sings grand arias on the stage for the evening crowd",
+"id": "artistry-6"
+},
+"dragonkin-woman/lore-6": {
+"kind": "merc",
+"group": "lore",
+"job": "Lore (work skill)",
+"name": "Dragonkin comet astronomer",
+"archetypeFamily": "otaku / NEET",
+"twist": "A rumpled dragonkin astronomer who has spent her life charting one comet and blushes whenever anybody asks about it.",
+"personality": "shy, absorbed, brilliant, untidy, sincere",
+"expression": "a startled, bashful smile with a warm blush",
+"face": "a sweet, clever face in her late forties with light brown skin, squint lines at the eyes and a thoughtful crease between the brows, soft full cheeks, a rounded nose and a gentle, slightly parted mouth; pale yellow eyes with slit pupils behind round copper spectacles; thick indigo hair threaded with grey, in a lopsided bun with loose strands everywhere; smooth copper-coloured horns swept back from the brow",
+"body": "mature",
+"bodyText": "a mature woman's soft, pear-shaped figure, narrow slightly stooped shoulders, a modest bust, a soft belly, wide hips and heavy thighs, clear light brown skin, a thick indigo dragon tail covered in smooth scales, its heavy tip glowing pale yellow",
+"mark": "",
+"heightCm": 168,
+"clothingFamily": "non-revealing, plain",
+"clothingSubtype": "oversized scholar's robe",
+"clothes": "an oversized midnight-blue wool robe embroidered with pale yellow stars and one long-tailed comet across the chest, wide sleeves with ink-stained cuffs, a copper-coloured cord tied crookedly at the waist, a crumpled pale yellow linen shift showing at the neck and hem, and thick copper-brown woollen slippers",
+"palette": [
+[
+"midnight blue",
+"#1d2657"
+],
+[
+"pale yellow",
+"#f5e79a"
+],
+[
+"copper",
+"#b8693c"
+]
+],
+"kit": "a short copper spyglass on a neck cord and a long rolled star chart painted with the comet's curving path",
+"variant": "spyglass and star chart",
+"work": "Lore: the library's keeper of the skies, who draws and records its star charts",
+"id": "lore-6"
+},
+"catkin-woman/roguery-6": {
+"kind": "merc",
+"group": "roguery",
+"job": "Roguery (work skill)",
+"name": "Catkin retired jewel thief",
+"archetypeFamily": "trickster",
+"twist": "A playful catkin who robbed palaces in her youth and now steals back whatever the company loses.",
+"personality": "playful, sly, nimble, charming, loyal",
+"expression": "a sly closed-lip grin, one eyebrow raised",
+"face": "a chic, foxy adult face in her mid-forties with light olive skin, mischievous creases at the eyes and a fine line at each corner of her grin, a slim pointed nose, sharp cheekbones and a narrow chin; sapphire-blue eyes with slit pupils; ash-blonde hair in a sleek jaw-length bob tucked behind one side, with paler silver strands; charcoal-grey cat ears tipped in silver",
+"body": "mature",
+"bodyText": "a mature woman's slim, supple figure, a narrow waist, a small bust, neat hips and long toned legs, light olive skin, a slender charcoal-grey tail with a silver tip",
+"mark": "",
+"heightCm": 167,
+"clothingFamily": "skintight",
+"clothingSubtype": "laced suede jerkin and leggings with a half-cape",
+"clothes": "a close-fitted charcoal suede jerkin with long sleeves, laced down the front from a small open collar, matching charcoal suede leggings laced at the outer calves, a narrow belt with flat pouches, a short emerald velvet half-cape over one shoulder, soft flat charcoal ankle boots and a silver choker with one great sapphire at the throat",
+"palette": [
+[
+"charcoal",
+"#3a3c42"
+],
+[
+"emerald",
+"#0f8a5a"
+],
+[
+"sapphire",
+"#2350c4"
+]
+],
+"kit": "a coil of thin silk rope with a small padded hook, and an emerald velvet jewel pouch",
+"variant": "silk rope and jewel pouch",
+"work": "Roguery: delights noble guests of the Salon with sleight of hand and old palace gossip",
+"id": "roguery-6"
+},
+"wolfkin-woman/cooking-6": {
+"kind": "merc",
+"group": "cooking",
+"job": "Cooking (work skill)",
+"name": "Wolfkin chocolate maker",
+"archetypeFamily": "sweetheart",
+"twist": "A tender wolfkin chocolate maker who remembers everyone's favourite and saves an extra piece for whoever had a hard day.",
+"personality": "tender, attentive, warm, generous",
+"expression": "a soft, loving smile with crinkled eyes",
+"face": "a warm, pretty adult face in her late forties with golden tan skin, soft lines in her cheeks when she smiles and gentle creases beneath the eyes, round rosy cheeks, a short soft nose and a full, kind mouth; deep brown eyes; wavy chestnut hair greying at the temples, gathered at the crown with a wide rose ribbon and falling loose behind; fluffy chestnut wolf ears with cream inner fur",
+"body": "mature",
+"bodyText": "a mature woman's plump, cosy figure, a full soft bust, a round belly, wide round hips and soft strong arms, golden tan skin, a thick chestnut wolf tail with a cream tip",
+"mark": "",
+"heightCm": 162,
+"clothingFamily": "non-revealing, body-hugging",
+"clothingSubtype": "fitted linen work dress with an apron",
+"clothes": "a rose linen dress with a rounded neckline, a bodice fitted snugly over her full figure and a gathered skirt to the calf, sleeves rolled above the elbows, a cream half-apron dusted with cocoa, chocolate-brown piping at neck and hem, chocolate-brown stockings and rose-buckled brown clogs",
+"palette": [
+[
+"rose",
+"#d9788a"
+],
+[
+"cream",
+"#f8ecd4"
+],
+[
+"chocolate brown",
+"#4e2c1e"
+]
+],
+"kit": "a copper whisk, a small copper pot of melted chocolate and a flat tray of moulded chocolates",
+"variant": "copper whisk, chocolate pot",
+"work": "Cooking: melts, whisks and moulds chocolates in the kitchen for the mess hall",
+"id": "cooking-6"
+},
+"westerner-woman/alchemy-6": {
+"kind": "merc",
+"group": "alchemy",
+"job": "Alchemy (work skill)",
+"name": "Roman perfumer",
+"archetypeFamily": "aesthete",
+"twist": "A sensuous Roman perfumer who blends courage, sleep and longing into tiny bottles and judges everyone by their scent.",
+"personality": "sensuous, refined, perceptive, particular",
+"expression": "a dreamy, pleased smile, eyes half closed",
+"face": "a Roman face, a graceful beauty in her mid-forties with fair, rose-toned skin, delicate lines at the eyes and around the lips, a long elegant high-bridged nose, a smooth oval jaw and soft rose-painted lips; amethyst-grey eyes with fair lashes; honey-blonde hair in soft waves parted in the middle, rolled up at the nape beneath a thin rose-gold band",
+"body": "mature",
+"bodyText": "a mature woman's hourglass figure, a full bust, a clear waist, softly rounded hips and belly, graceful rounded arms, fair rose-toned skin",
+"mark": "",
+"heightCm": 166,
+"clothingFamily": "revealing",
+"clothingSubtype": "draped stola with bare arms and open shoulders",
+"clothes": "a floor-length peach silk stola in deep soft folds, held at each shoulder by a large amethyst clasp set in rose gold, with a draped low neckline and bare arms, a rose-gold girdle under the bust and round the waist hung with small coloured glass perfume vials, a thin amethyst silk mantle falling from one elbow, and rose-gold sandals",
+"palette": [
+[
+"peach",
+"#f7b995"
+],
+[
+"amethyst",
+"#8a5bb5"
+],
+[
+"rose gold",
+"#c98a78"
+]
+],
+"kit": "a slender amethyst glass perfume bottle with a long glass dipper, and a shallow dish of rose petals and resin",
+"variant": "perfume bottle and dipper",
+"work": "Alchemy: distils perfumes, scented oils and sleeping draughts in the alchemy workshop",
+"heritage": "roman",
+"skin": "fair",
+"dress": "western",
+"id": "alchemy-6"
+},
+"southerner-woman/polearm-5": {
+"kind": "merc",
+"group": "polearm",
+"job": "Polearm (Melee fighting style)",
+"name": "Tribal royal spear guard",
+"archetypeFamily": "scary softie",
+"twist": "A fearsome Tribal royal spear guard whose stare empties a road, though she secretly carries sweets for homesick recruits.",
+"personality": "stern, vigilant, dutiful, secretly tender",
+"expression": "a hard, piercing stare, brows drawn, lips pressed shut",
+"face": "a Tribal face, a striking woman in her fifties with rich brown skin, stern lines between the brows and firm creases from nose to mouth, high wide cheekbones, a broad straight nose, full lips and a strong square jaw; piercing amber-brown eyes; silver hair cropped close and even all over her head; small copper ear studs",
+"body": "mature",
+"bodyText": "a mature woman's tall, strong, lean-muscled figure, square shoulders, defined arms, a firm waist and long powerful legs, rich brown skin",
+"mark": "",
+"heightCm": 178,
+"clothingFamily": "armored, light",
+"clothingSubtype": "shaped leather chest guard with a wrapped war skirt",
+"clothes": "a stiff dark tan leather chest guard covering bust and belly and buckled shut at the sides, a broad flat collar of white and copper beads over the shoulders, an ochre cloth war skirt wrapped to the knee with a white zigzag border and a slit at one side, a beaded white belt, stacked copper rings on the bare upper arms, copper shin guards and plain hide sandals",
+"palette": [
+[
+"ochre",
+"#c9822b"
+],
+[
+"copper",
+"#a4532e"
+],
+[
+"bright white",
+"#fbfaf5"
+]
+],
+"kit": "a tall dark-shafted spear with a long leaf-shaped steel blade and a white horsehair collar, and a small cloth pouch of honey sweets at her belt",
+"variant": "royal guard's leaf-bladed spear",
+"work": "Punisher: stands stern watch over the Pillory Hall and quietly sees that everyone is fed",
+"heritage": "tribal",
+"skin": "brown",
+"dress": "southern",
+"id": "polearm-5"
+},
+"easterner-woman/tailoring-6": {
+"kind": "merc",
+"group": "tailoring",
+"job": "Tailoring (work skill)",
+"name": "Korean court embroiderer",
+"archetypeFamily": "dojikko / anxious klutz",
+"twist": "A flustered Korean court embroiderer who loses her needles, her tea and her spectacles, yet stitches cranes that seem to breathe.",
+"personality": "anxious, scatterbrained, gifted, kind",
+"expression": "a flustered, apologetic smile, brows tilted up in worry",
+"face": "a Korean face, a delicate beauty in her early fifties with fair skin, worried lines across the forehead and fine creases around the eyes, a slim face with gentle cheekbones, a small low-bridged nose and a thin, tender mouth; soft black single-lidded eyes; dark hair in a low bun at the nape with white strands escaping all around it, thin silver spectacles pushed up and forgotten on top",
+"body": "mature",
+"bodyText": "a mature woman's slight, delicate figure, narrow shoulders, a small waist, gently rounded hips and fine, quick hands, fair skin",
+"mark": "",
+"heightCm": 158,
+"clothingFamily": "non-revealing, plain",
+"clothingSubtype": "court hanbok",
+"clothes": "a short pale pink silk hanbok jacket with curved sleeves, a pearl-white collar and a long pink ribbon tied slightly crooked, a very full high-waisted mint silk skirt to the floor with loose coloured threads clinging to it, a round pearl-white pincushion strapped to one wrist and white padded socks in pink silk shoes",
+"palette": [
+[
+"pale pink",
+"#f6c9d0"
+],
+[
+"mint",
+"#a5dcc3"
+],
+[
+"pearl",
+"#f3f0ea"
+]
+],
+"kit": "a long panel of pearl silk embroidered with white cranes in flight, a threaded needle and a tangle of pink and mint silk threads",
+"variant": "crane-embroidered silk panel",
+"work": "Tailoring: embroiders court silks and fine hangings in the tailor's workshop",
+"heritage": "korean",
+"skin": "fair",
+"dress": "eastern",
+"id": "tailoring-6"
+}
+}
