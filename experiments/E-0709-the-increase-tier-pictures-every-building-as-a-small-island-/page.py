@@ -17,7 +17,7 @@ def islands(k, f, cols, want, out):   # as the Jobs screen's (E-0687 mock/assets
 S5, S8 = G('E-0675-*')+'/raw/pics/', G('E-0678-*')+'/raw/pics/'
 0 and islands('smithy', S5+'tu-smithy-1.png', 3, (1, 2, 3), O); 0 and islands('smithy', S5+'tu-smithy-2.png', 3, (4,), O); 0 and islands('tavern', S8+'tu-tavern.png', 3, (1, 2, 3, 4), O)
 for k in (): islands(k, f'raw/pics/tu-{k}.png', 2, (1, 2, 3, 4), 'raw/cut'); [Image.open(f'raw/cut/{k}-{t}.webp').save(f'{O}/{k}-{t}.webp', quality=92, alpha_quality=100) for t in (1, 2, 3, 4)]
-OPT = {'room-inn': ('Inn', 'II to IV new'), 'room-embassy': ('Embassy', 'new, no flags'), 'room-captive-market': ('Captive Market', 'new, with people'), 'room-gate': ('Gate', 'II new, no banners')}; OPT.update({'room-'+b.lower().replace(' ', '-'): (b, 'good') for b in ('Prison', 'Torture Chamber', 'Mine', 'Farm', 'Port', 'Library', 'Bathhouse', 'Brewery')})   # round 7
+OPT = {'room-captive-market': ('Captive Market', 'new, the captives too'), 'room-inn': ('Inn', 'II to IV new'), 'room-embassy': ('Embassy', 'new, no flags'), 'room-gate': ('Gate', 'II new, no banners')}; OPT.update({'room-'+b.lower().replace(' ', '-'): (b, 'good') for b in ('Prison', 'Torture Chamber', 'Mine', 'Farm', 'Port', 'Library', 'Bathhouse', 'Brewery')})   # round 7
 KEEP = {'room-inn': (1,), 'room-gate': (1, 3, 4)}   # tiers kept from the sheet before (raw/pics/old/<k>-1.png)
 for k in OPT: islands(k, f'raw/pics/{k}.png', 2, tuple(t for t in (1, 2, 3, 4) if t not in KEEP.get(k, ())), O); k in KEEP and islands(k, f'raw/pics/old/{k}-1.png', 2, KEEP[k], O)
 C = ['#6e6152', '#475c2c', '#315a7f', '#754068']; N = ['I', 'II', 'III', 'IV']; nm = lambda b, t: html.escape(F.row(b, t, False)['name'])
