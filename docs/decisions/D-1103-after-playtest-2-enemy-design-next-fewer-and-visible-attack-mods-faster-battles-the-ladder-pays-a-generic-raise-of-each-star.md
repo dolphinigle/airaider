@@ -6499,3 +6499,7 @@ Next: the remaining concept art (concept-art.md section 7).
 3274. **v6: the Contracts Office always has one resource request and one loan request, once it has two (2026-12-28, the designer; FT-125).** "also pls add note to change how contract office work in v6: after you unlock two sidequests, it always guarnatee one rss request and 1 loan request". *Claude's reading:* from the second place (v5's tier-2 Second Offer upgrade), one place always deals a Supply request and the other always a Merc loan, in place of v5's random kind for each; captive requests keep their own places (point 2437).
 
 3279. **The two orbs' icons are accepted** (2026-12-28, the designer, on the blue orb with two arrows and the golden orb with a plus, E-0670 `orb-0`). Verbatim: "ok they look good. save and record. then redy for compact and whats next"
+
+3277. **Who stands behind is accepted: the shares and the 15 samples (2026-12-28, the designer; E-0553, points 3261, 3270).** "for the "who stands behind" the distrbition and samples look excellent". Every event picture still to draw is drawn this way.
+
+3278. **A demo of 20 tier-up events (2026-12-28, the designer; E-0553, FT-128, point 3263).** "for the tier up pls demo 20." *Claude's reading:* twenty of the pilot's tier-up stories, each with its picture, from the five pilot buildings.
