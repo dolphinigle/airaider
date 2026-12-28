@@ -39,7 +39,7 @@ def gather():
 def read(only=()):
     import lands_in as LI, lands; lands_new, LI.NEW = LI.NEW, NEW; j = json.dump; LI.json = type('J', (), dict(loads=json.loads, dumps=json.dumps, load=json.load, dump=staticmethod(lambda o, f, **k: j(o, open(O + 'read.json', 'w'), **k)))); keep = open('table/lands/read.json').read(); LI.read(only); open('table/lands/read.json', 'w').write(keep)
 def put_in():
-    if not os.path.exists(NEW): return
+    if not os.path.exists(O + 'accepted.txt'): return  # the designer's yes to the pilot, with its point; without it finalize.py leaves the 36 events out
     p = 'table/final/four.jsonl'; L = [e for e in rd(p) if not e['src'].startswith('beast/')]; assert max(e['id'] for e in L) == f'e{FIRST - 1}', 'the ids have moved'; N = rd(NEW)
     L += [{k: e[k] for k in ('id', 'src', 'kind', 'cat', 'row', 'thing', 'star', 'side', 'needs', 'when', 'general', 'effect', 'does', 'cards')} for e in N]; w = lambda f, L: open(f, 'w').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in L)); w(p, L)
     q = 'table/final/one.jsonl'; A = [e for e in rd(q) if e['id'] != JOIN]; w(q, A + [json.load(open(O + 'join.json'))]); print('beast handler:', len(N), 'events and one line of minor news')

@@ -85,7 +85,7 @@
 | Done | Handlers' Hall (Broker's Hall) | Captives in training, for sale or kept | `screens/building-6-obedience-classroom.jpg` | Requests move to the Contracts Office (FT-125) | Broker.tsx:52 |
 | Done | Training Pit | Lessons, Thrall or Merc | `screens/building-12-training-pit.jpg` |  | Training.tsx:353 |
 | Done | Training Hall | Mercs' lessons: trainee, trainer, skill, weeks | `screens/building-16-training-hall.jpg` |  | Training.tsx:369 |
-| **To do** | Training lessons, the whole of it | Pick the skill, the trainer and the goal, opened from a unit's page; the lesson as it runs and ends |  | Drawn, waiting for the designer (E-0719, pt 3367): all of it, a gap | Training.tsx:205, 341 |
+| **To do** | Training lessons, the whole of it | Pick the skill, the trainer and the goal, opened from a unit's page; the lesson as it runs and ends |  | Its own menu, the teaching screen; a lesson's end in the end of week report. Mock and picture wait for the designer (E-0720, pts 3385, 3386) | Training.tsx:205, 341 |
 | Done | War Room | The mix of quests, Hunt for, Do not drop | `screens/building-14-war-room.jpg` |  | Building.tsx:196, 216 |
 | Done | Embassy | Wagons of gifts, nine factions' favour, one's steps; one screen with the factions | `screens/building-13-embassy.jpg`, `screens/building-13-embassy-faction.jpg`, `screens/building-13-embassy-upgrades.jpg` | On paper, one screen with the factions (pt 2715) | Embassy.tsx:123 |
 | Done | Warehouse | What spoils, the relic combinator | `screens/building-5-warehouse.jpg` |  | Building.tsx:428 |
@@ -137,7 +137,7 @@
 | Done | Curios | What is worked, fought, prayed at or rested at; about 40 kinds | `quest/crypt/crypt-2-curio-work-smithing.jpg`, `quest/snow-wastes/snow-wastes-2-curio-spirit-blessing.jpg`, `quest/snow-wastes/snow-wastes-3-curio-doctor-recruit.jpg` | Missing: a trap, a locked chest, a person in need who turns hostile. No more concept art needed (pt 3308) | stage/assets.ts:17 |
 | Needs none | Elements: six | Physical, fire, frost, lightning, dark, spirit | `quest/robbers-woods/robbers-woods-7-fight-magic-fireball.jpg`, `quest/crypt/crypt-6-fight-magic-frost.jpg`, `quest/snow-wastes/snow-wastes-8-fight-magic-lightning.jpg`, `quest/crypt/crypt-7-fight-spirit.jpg` | Missing: dark. Not named for the fights (pt 3308); presentation.md has the rules | stage/fx.ts |
 | Needs none | Statuses on a figure | Six kinds of lasting damage, weakened, stunned, marked, a ward | `quest/robbers-woods/robbers-woods-6-fight-magic-blink-two-statuses.jpg` | Two are drawn; a sheet of all ten is missing. Not named for the fights (pt 3308); presentation.md has the rules | stage/actor.ts:27, 321 |
-| **To do** | A hit: critical, weak, resisted | The number, its word, the blow and the foe thrown back |  | Drawn, waiting for the designer (E-0716, pt 3367) | stage/beat.ts:18 |
+| Done | A hit: critical, weak, resisted | The number, its word, the blow and the foe thrown back | `fight-guide/04-crit.jpg`, `fight-guide/02-weak.jpg`, `fight-guide/06-crit-resist.jpg` | Accepted, live (pts 3352, 3398; E-0716) | stage/beat.ts:18 |
 | **To do** | The envoy at a faction quest's start | The faction's envoy gives the job on the stage and talks with the squad | `quest/snow-wastes/snow-wastes-1-faction-envoy.jpg` | Drawn, waiting for the designer (E-0716, pt 3367); the interface over it is missing |  |
 | **To do** | A quest under a condition | Blood Moon, Dread Fog, a region's danger or boon: what it does to the squad and the foes, shown as the quest starts |  | Drawn, waiting for the designer (E-0716, pt 3367) | events/read.ts:170 |
 | Needs none | Elites and enraged bosses | The aura, the glowing weapon |  | Not named for the fights (pt 3308); presentation.md has the rules | stage/actor.ts:290 |
@@ -162,10 +162,10 @@
 | Needs none | Level-ups, training, goods ledger | v5's popup and tabs in the report |  | On the end-of-week screen | Report.tsx:559, 742, 761 |
 | In other work | A new blueprint | What a faction's blueprint opens |  | Comes as an event with its picture (18 in E-0553) | Report.tsx:605 |
 | Done | The paper: quiet week, company week, no events, a story opened |  | `screens/paper-1-quiet-week.jpg`, `screens/paper-2-company-week.jpg`, `screens/paper-3-no-events-week.jpg`, `screens/paper-4-news-popup.jpg` |  | Paper.tsx:38 |
-| **To do** | The paper: the year in review | Once a year: what happened in it, line by line |  | Drawn, waiting for the designer (E-0719, pt 3367) | Paper.tsx:74 |
+| **To do** | The paper: the year in review | Once a year: what happened in it, line by line |  | Later, on its own (pt 3395) | Paper.tsx:74 |
 | Needs none | The paper in summer | The season's mural behind the masthead | `screens/paper-3-no-events-week.jpg` | Autumn, winter and spring are drawn. No more concept art needed (pt 3308) |  |
 | Done | Conditions | What helps or harms the company now, and for how long | `screens/paper-1-quiet-week.jpg` | "This Week" on the paper has them; v5 also has a list of its own. No more concept art needed (pt 3308) | Paper.tsx:236 |
-| **To do** | Calendar | The year in seasons and weeks, what is known to come |  | The paper has twelve weeks as a strip. Drawn, waiting for the designer (E-0719, pt 3367) | Paper.tsx:267 |
+| **To do** | Calendar | The year in seasons and weeks, what is known to come |  | Looks fine; past and future to be seen. Drawn, waiting for the designer (E-0720, pt 3394) | Paper.tsx:267 |
 | Done | Morale | Every good of every need, who is held back | `screens/mood-1-morale.jpg`, `screens/mood-3-morale-tier-vi.jpg` |  | Needs.tsx:420 |
 | Done | Terror | The same for thralls, Control against Defiance | `screens/mood-2-terror.jpg`, `screens/mood-4-terror-tier-vi.jpg` |  | Needs.tsx:422 |
 
@@ -194,8 +194,8 @@
 | Needs none | The unit's card over another screen | Right-click a face anywhere |  | It opens the unit's page (Claude's reading) | unitcard.tsx:57 |
 | Needs none | A picture seen whole | A click on a big picture or an event |  | The page and the paper do it | zoom.tsx:14 |
 | Needs none | Raising a skill's star | The choice and the moment it happens |  | Needs none: the Inventory plays it (pt 3272) | Merc.tsx:290 |
-| **To do** | Changing a unit's look | Its words for looks, poses and voice, the six redraw buttons, the wait |  | In another session (pt 3384); a first try in E-0719 | MercArt.tsx:62, 281 |
-| **To do** | New art is ready | Old beside new, every picture; keep one |  | In another session (pt 3384); a first try in E-0719 | MercArt.tsx:247 |
+| **To do** | Changing a unit's look | Its words for looks, poses and voice, the six redraw buttons, the wait |  | All of v5 in it. Mock waits for the designer (E-0720, pts 3384, 3393) | MercArt.tsx:62, 281 |
+| **To do** | New art is ready | Old beside new, every picture; keep one |  | In the same mock (E-0720, pt 3393) | MercArt.tsx:247 |
 | Later | Chronicle | The company's bigger moments, season by season |  | Later, together as one company history (pt 2879) | Chronicle.tsx:40 |
 | Later | Memorial | Everyone who is gone: who they were, how they went, how long they stayed |  | Later, together as one company history (pt 2879) | Chronicle.tsx:40, Roster.tsx:175 |
 

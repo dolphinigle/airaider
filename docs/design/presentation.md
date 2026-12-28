@@ -68,7 +68,7 @@ The goal is a watched quest that is fun because it is **a show** and because **e
   - **Small:** the hit lands.
   - **Medium:** a word, a hit-stop and a shake.
   - **Big:** a fast cut-in (point 183), a zoom, slow motion on the kill.
-- **WEAK and CRIT** are stamped badges over the number (point 183). There is no matchup banner; the WEAK on the hit is enough (point 191).
+- **WEAK and CRIT** are stamped badges over the number (point 183; v6's look: below). There is no matchup banner; the WEAK on the hit is enough (point 191).
 - **The boss** opens on a full-screen intro: its splash art, name, ability and each mod with its effect (point 184). Only bosses get splash art.
 - **Statuses show** (point 187):
   - Weakened, Poisoned and Stunned appear as pills over the HP bar.
@@ -76,6 +76,11 @@ The goal is a watched quest that is fun because it is **a show** and because **e
   - The foes give their battle cry as a fight opens.
 - **Credit:** ability names on use, kills flying to the killer, and a live meter. The full stats show once, on the quest's reward screen (point 186).
 - **The crit, accepted (point 3352; E-0716; live: https://claude.ai/artifact/8huQdz3czv4Az4CBvBLEuG, its code `live/page.html`):** big, thick comic lines over everybody but the attacker and the defender, and a slight loss of colour on everything but those two; never a change of the whole screen, which tires the eyes, and no border. The coloured lines, the number's edge, the trail, the burst and the sparks take the damage type's colour ([damage-types.md](damage-types.md)). The attack's ordinary Godot effects play on top, so no effect is made twice. The lines come from all around and are the same spikes for every damage type: black, white and some in the type's colour, made by code, no drawn border (point 3351). Everything on the enemy is Godot's.
+- **Weak and resisted, accepted (point 3398; points 3373 to 3396; same live page, `MARK` and `plate` in its code; stills: [fight-guide](../img/concept-art/fight-guide/)):** a mark apart from the crit, so both can stand on one hit.
+  - **The mark** is a ribbon across the number's top right corner, running down to the right (22 degrees): a white and an ink edge like the health bar's, the crit's lettering. Green, an arrow up, WEAK; red, an arrow down, RESIST: the colours of the tabs on the merc's card. It covers a corner of the last digit, never the word CRIT or a health bar, and lands just after the number (0.07 s).
+  - **CRIT keeps its place above the number** and alone brings the spikes, the outlines and the held blow.
+  - **The number** is the same lettering for every hit, edged in the damage type's colour; its size follows the hit: a crit 205 (170 when resisted), weak 132, plain 104, resisted 84 on a 1600 x 900 stage.
+  - **The foe:** weak throws it back further with more sparks; a plain resisted hit does not move it (*Claude's*, seen and accepted with it).
 - **The health bar shows what a hit took (point 3325):** it drops to the new HP at once; the lost part stays lit in another colour, then drains away. The struck unit's bar lies on top of every effect, a crit's red screen too.
 - **Foes are mirrored in the fight:** every v6 sheet is drawn facing right, the enemies' too, so the game turns the foes to face the squad (E-0716).
 
