@@ -24,6 +24,18 @@ The pictures:
 def lines_of(ids, P, E):
     for i in ids:
         r = P[i]; e, k = i.rsplit('-', 1); x = A.row(E[e], int(k) - 1); yield f"{i} | {x['title']}: {x['text']} | place: {r['place']}, {r['hour']} | main: {'; '.join(f'{p[0]} ({p[1]} {p[2]})' for p in r['people']) or 'no people'} | behind: {', '.join(o if isinstance(o, str) else o[0] for o in r['others']) or 'none planned'}"
+def tidy(x):  # the kinds of a beast people sometimes stand one place too far: ["id","few",["orc","wolfkin"],"husky, grey wolf, red fox"]
+    if not isinstance(x, list) or len(x) < 3 or not isinstance(x[2], list): return x
+    if len(x[2]) == 2 and x[2][0] in A.ANIMAL and isinstance(x[2][1], str) and ',' in x[2][1]: return [x[0], x[1], [x[2]]]
+    more = [y for y in x[3:]]; out = []
+    for o in x[2]:
+        if o in A.ANIMAL if isinstance(o, str) else False:
+            k = next((y for y in more if isinstance(y, str) and ',' in y), None)
+            if k: more.remove(k); out.append([o, k])
+            elif len(x[2]) > 1: continue  # no kinds given: the other peoples stand there
+            else: out.append(o)
+        else: out.append(o)
+    return [x[0], x[1], out]
 def fault(x, P):
     if not isinstance(x, list) or len(x) < 2 or x[0] not in P or x[1] not in SAY: return 'line'
     r = P[x[0]]
@@ -41,7 +53,7 @@ def batch(k, P, E, ids):
         need = [i for i in ids if i not in got]
         if not need: break
         for l in llm.ask(S, R + '\n'.join(lines_of(need, P, E)), effort='low', writes=False)[0].splitlines():
-            try: x = json.loads(l.strip().rstrip(','))
+            try: x = tidy(json.loads(l.strip().rstrip(',')))
             except Exception: continue
             if not fault(x, P): got[x[0]] = x
     miss = [i for i in ids if i not in got]
@@ -65,7 +77,7 @@ def main(c, *a):
             rows = A.load(f); ch = 0
             for r in rows:
                 x = W.get(r['id'])
-                if x and r['id'] in P: r['behind'] = SAY[x[1]]; r['others'] = [] if x[1] == 'nobody' else r['others'] or x[2]; ch += 1
+                if x and r['id'] in P: r['behind'] = SAY[x[1]]; r['others'] = [] if x[1] == 'nobody' else r['others'] or (x[2] if len(x) > 2 else P[r['id']]['others']); ch += 1  # an older row of the same story may name nobody
             if ch: open(f + '.tmp', 'w').writelines(json.dumps(r, ensure_ascii=False) + '\n' for r in rows); os.replace(f + '.tmp', f); n += ch
         print(n, 'rows')
 if __name__ == '__main__': main(*sys.argv[1:])
