@@ -6731,3 +6731,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3391. **The mark lies diagonally on the number's top right corner (2026-12-28, the designer, on point 3390).** Verbatim: "the top right one should be diagonal, slightly overlapping the damag enumber" Live (E-0716): tilted 23 degrees, its lower end over the last digit's corner, clear of CRIT.
 
 3392. **The designer picked 18 missing jobs** (2026-12-28; E-0710 `jobs2/picks.json`). Verbatim: "i ticked all missing. honestly, not a lot, phew. you did a good job before then". Just one: bullfighter, belly dancer, geisha, tea ceremony master, court hairdresser, blood knight, papermaker, firefighter, item appraiser, arithmetician, card mage, fake hero, saddler, man-at-arms. More: sculptor, valkyrie, drunken master, shopkeeper. The search for missing jobs is closed. Next: how many each, then the tables, then a pilot of 20.
+
+3396. **The mark slopes down to the right (2026-12-28, the designer, on point 3391).** Verbatim: "the diagonal is the wrong way lol" Live (E-0716): like a ribbon across the number's top right corner, 22 degrees.
