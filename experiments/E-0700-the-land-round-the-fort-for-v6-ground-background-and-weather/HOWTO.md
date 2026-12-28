@@ -107,7 +107,7 @@ The link to the designer first; then the README's round, the points word for wor
 The country's accepted fort picture, `raw/pics/t-<c>f.png`: the designer, "codex gets my accepted mountains picture". The accepted Taiga was made so too (point 3144). This is for the free Codex draft. Paid calls keep to their own rows above, and say what is attached first.
 
 ## Where the countries stand
-- **Taiga, new:** drafts Y and W shown, after the first concept's snowy mountains (points 3350, 3365); README round 57. **The old one below stays in the scene until then.**
+- **Taiga, new:** drafts J and K shown (`new-taiga-c6`, `-c5`), painted from the current one with only the foreground new (point 3382); README round 58. **The old one below stays in the scene until then.**
 - **Taiga:** done, four seasons and deep ground, all full size.
 - **Mountains:** done at full size, four seasons and deep ground (round 34); waiting on the designer's word. `LOW=775 HIGH=.76` for `cutsplit.py`; `mount.sh` holds every command. No lake: no `water` in `LANDS`. Summer has old snow (point 3172). The blizzard is not made yet.
 - **Plains:** summer at full size, accepted (point 3203). Spring, autumn, winter (`PNS PNA PNW`) and the deep ground (`DPU DPS DPA DPW`) are Codex drafts in the scene. Next, on the designer's go: 14 paid pictures, $1.00 (3 wholes from `pseason-*1`, 9 layers, the deep rock from `deep-plains1`, its join). Cut with `FARLOW=.37 LOW=775 HIGH=.76 TRENCH=1` (`FULL=1` paid, `FROST=1` winter), then `detint.py`.
@@ -120,12 +120,13 @@ The country's accepted fort picture, `raw/pics/t-<c>f.png`: the designer, "codex
 - **Tundra:** H, summer and deep ground at full size (point 3317; `paid-tundra-*`), one ground `TUplane TUstand`, `bend`. Left: its other seasons; winter all white and frozen.
 - **Volcanic:** C, summer and deep ground at full size (point 3332; `paid-volcanic-*`), one ground `VOplane VOstand`, `glow`, README round 53. Left: its other seasons.
 - **Desert:** K, summer and deep ground at full size (point 3340; `paid-desert-*`), one ground `DEplane DEstand`, README round 54. Left: its other seasons.
-- **Marsh:** drafts Q and R shown, in the concept picture's style, a belt of swamp forest behind the path instead of mud (points 3358, 3366), README round 57; N at full size (`paid-marsh-*`, in the scene) is put aside.
+- **Marsh:** drafts S and T shown (`new-marsh-c1`, `-c2`), painted from draft P with only its near mud gone (points 3358, 3366, 3382); README round 58; N at full size (`paid-marsh-*`, in the scene) is put aside.
 - **A grove or anything that reaches from near to far stays painted on the ground**, never one cut-out.
 - **Winter: every land has one, the Jungle too; the Wasteland's is frost and ice, no snow (point 3333).**
 - **A one-ground land's still water is made by the game, as the Taiga's (point 3329):** mask `<L>-water1`, `planewater.py`, then `ripple`, `mirror`, `deepw` in `LANDS`.
 - **`python3 weeds.py <pic>` before any draft is shown: no weed or bush on the near rise over .6 of a person** (point 3331).
 - **A new land is a panorama seen from high up:** say how small the largest tree below is; `panorama.py` 6 or more.
+- **When the designer likes a picture and wants one thing changed, attach that picture** and say what stays, then the change (words: `prompts/new-taiga-c6.txt`, point 3382). Drawing it again from scratch loses what they liked. From scratch is for new lands and for faults in a turned-down draft.
 - **Behind the path lies forest or dry land, never water or mud (point 3366):** near water brings lily pads, humps and logs as wide as the path. **Mountains stand high only when the prompt gives the layout from top to bottom with a high horizon** (`prompts/new-taiga-y.txt`).
 - **A new land's art style comes from samples, never from a style line (point 3357):** attach the plain template (`lip-plain.png`) and a sheet of pieces of the land's accepted concept picture (`stylesheet.py`; its grass and flowers at .42 of their size); words from `prompts/new-taiga-p.txt`. **Check with `checkland.py`: detail near the concept picture's own (Taiga 15, Marsh 12), plants under .6.** `stylelook.py` is not a test of it.
 - **A new land's draft, the quick way (round 48):** layout and accepted concept attached (`prompts/new-desert-1.txt`), then `newfront.py` (the Savanna's proven front) and `prompts/new-desert-1b.txt` (only its material changes), then one edit for tall plants (`-1c`), and water or lava taken out of the middle where there is some (`new-marsh-1c`, `new-volcanic-1c`).

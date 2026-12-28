@@ -500,6 +500,14 @@ All on Codex, free.
 - New: `plants.py` (three more readings of a crop near the bar), `askland.py` (one question on several pictures).
 - **Shown:** Taiga Y (`new-taiga-y`, detail 13.8, plants under .5) and W (`-w`, 12.5, plants .5 to .6; two first readings of .7 were not borne out by three more each); Marsh Q, R (`new-marsh-p17`, `-p18`, 11.5 and 11.2). A cheap look still calls the Marsh's nearest crowns fairly near (3 to 5 of 10): they are two to three path-widths across, a small tree's true size.
 
+### Round 58: the Taiga from the current one, only the foreground new (point 3382)
+
+- Round 57's drafts were all turned down. Now the picture itself is attached (`raw/earth/current-taiga.png`, the full-size one made small), and the prompt says what stays, then what changes: "it is loved as it is. Paint it again with one change: the footpath goes straight down over the edge of a hill".
+- **It holds:** highest peak at 146 to 151 units (the current one 147), detail 17 to 19 (from scratch: 10 to 14), the far land alike at .77 to .88.
+- **The first four** (`new-taiga-c1` to `-c4`) had lupins and fireweed one person high at the sides: not shown. "The tall flower spikes, ferns and bushes are gone ... tiny flowers, like coloured dust" gave .4 to .6 (`-c5` to `-c7`). The plain template as a second picture made no difference.
+- **Marsh:** draft P (`new-marsh-p8`) attached, only the mud changed: far land alike at .92 and .94, plants under .3.
+- **Shown:** Taiga J (`new-taiga-c6`), K (`-c5`); Marsh S (`new-marsh-c1`), T (`-c2`). For the full size: in the Taiga the path still runs down through the cut earth, as in the current one; `TRENCH=1` in `cutsplit.py` mends that.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.
