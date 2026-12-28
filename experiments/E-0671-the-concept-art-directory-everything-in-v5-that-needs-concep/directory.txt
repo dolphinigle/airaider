@@ -163,7 +163,7 @@ N | A picture seen whole | A click on a big picture or an event | | The page and
 N | Raising a skill's star | The choice and the moment it happens |  | Needs none: the Inventory plays it (pt 3272) | Merc.tsx:290
 D | Character: a unit's look, voice and story | Story, voice, portrait and figures, to browse or to edit | character-guide/*.jpg | Accepted (pt 3412, E-0720); the clickable mock is the guide | MercArt.tsx:62, 281
 D | New art is ready | Old beside new, every picture; keep one | character-guide/09-old-beside-new.jpg | Accepted (pt 3412, E-0720) | MercArt.tsx:247
-L | Chronicle | The company's bigger moments, season by season | | Later, together as one company history (pt 2879) | Chronicle.tsx:40
+N | Chronicle | The company's bigger moments, season by season | | The special edition's page, reused (pt 3464, E-0722) | Chronicle.tsx:40
 L | Memorial | Everyone who is gone: who they were, how they went, how long they stayed | | Later, together as one company history (pt 2879) | Chronicle.tsx:40, Roster.tsx:175
 
 ## Opening the unknown

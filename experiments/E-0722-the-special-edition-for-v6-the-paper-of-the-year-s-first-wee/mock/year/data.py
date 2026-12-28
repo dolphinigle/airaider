@@ -39,3 +39,5 @@ SQ = [[], [], [('Pasture goods delivered', dict(gold=45))], [], [('Gurda lent as
 N = [[('Odo', 'reached level 2')], [('Hesk', 'injured, 1 week'), ('Odo', 'learned Negotiation')], [('Hesk', 'healed'), ('Tamsin', 'reached level 3')], [('Liswen', 'injured, 2 weeks'), ('Kessa', 'reached level 3')], [('Maren', 'reached level 4'), ('Vorn', 'reached level 4')],
   [('Zorai', 'injured, 1 week'), ('Greta', 'injured, 2 weeks'), ('Liswen', 'healed')], [('Zorai', 'healed'), ('Hesk', 'reached level 5'), ('Bram', 'learned Brewing')], [('Tamsin', 'injured, 1 week'), ('Greta', 'healed')], [('Liswen', 'badly injured, 4 weeks'), ('Tamsin', 'healed'), ('Rusk', 'reached level 5')],
   [('Maren', 'reached level 7'), ('Gurda', 'learned Cooking')], [('Maren', 'injured, 2 weeks'), ('Hesk', 'reached level 7')]]
+# each week's quest: 1 easy, 2 medium, 3 hard (its headline is as large as a story of that many stars)
+DIF = [1, 1, 2, 2, 2, 2, 2, 3, 3, 0, 3]

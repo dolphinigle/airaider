@@ -19,11 +19,11 @@ def quest(q):
     up = next((w for w in who if w not in hurt), 0); pose = lambda w: 'hurt' if w in hurt else 'serious' if not won else 'celebrate' if w == up else 'idle'   # one of them cheers
     for w in who: p = pose(w); cast.add((w, p)); C.append([f'{w}-{p}', int(w in hurt), w])
     for t in types.split(): f = f'{e}--{t}'; ff.add(f); F.append('f-' + f)
-    return dict(n=n, foe=foe, loc='l-' + loc.replace('/', '-'), c=C, f=F, won=won, pay=pay, a=fold([f'{UN}{D.U[w]}-{pose(w)}.webp' for w in who], 288, [1] * 9), b=fold([f'{UN}foes/arch/{e}--{t}-idle.webp' for t in types.split()], 205, [1.35 if 'boss' in t else 1 for t in types.split()]))
+    return dict(n=n, foe=foe, loc='l-' + loc.replace('/', '-'), c=C, f=F, won=won, pay=pay, a=fold([f'{UN}{D.U[w]}-{pose(w)}.webp' for w in who], 290, [1] * 9), b=fold([f'{UN}foes/arch/{e}--{t}-idle.webp' for t in types.split()], 215, [1.35 if 'boss' in t else 1 for t in types.split()]))
 def wide(f): im = Image.open(f).convert('RGBA').getchannel('A').point(lambda v: 255 if v > 30 else 0).getbbox(); return (im[2] - im[0]) / (im[3] - im[1])
-def fold(fs, room, hs):   # the overlap in px a figure, at 123 px of height
-    w = [wide(f) * 123 * h for f, h in zip(fs, hs)]; return max(14, round((sum(w) - room) / max(1, len(w) - 1)))
-Y = [dict(e=e and story(e), m=[story(m) for m in ms], q=[quest(x) for x in q], s=sq, n=nn) for (e, ms), q, sq, nn in zip(D.W, D.Q, D.SQ, D.N)]
+def fold(fs, room, hs):   # the overlap in px a figure, at 165 px of height
+    w = [wide(f) * 165 * h for f, h in zip(fs, hs)]; return max(14, round((sum(w) - room) / max(1, len(w) - 1)))
+Y = [dict(e=e and story(e), m=[story(m) for m in ms], q=[dict(quest(x), d=dd) for x in q], s=sq, n=nn) for (e, ms), q, sq, nn, dd in zip(D.W, D.Q, D.SQ, D.N, D.DIF)]
 SKY = {'mountains-frozen-north': ((138, 158, 178), (226, 230, 230)), 'ruins': ((122, 132, 150), (222, 206, 182)), 'stronghold': ((134, 134, 146), (226, 208, 180))}
 def room(l):
     f = O + 'i/l-' + l.replace('/', '-') + '.webp'
@@ -33,14 +33,15 @@ def room(l):
 def small(src, dst, h):
     if os.path.exists(dst): return
     im = Image.open(src).convert('RGBA'); im = im.crop(im.getchannel('A').point(lambda v: 255 if v > 30 else 0).getbbox()); im.resize((round(im.width * h / im.height), h), Image.LANCZOS).save(dst, quality=84, method=4)
+ST = {s['k']: s['s'] for w in Y for s in [w['e'], *w['m']] if s}
 def pic(k):
     f = O + f'i/{k}.webp'
     if os.path.exists(f): return
-    im = Image.open('raw/pics/marshal.png' if k == 'marshal' else EV + k + '.webp').convert('RGB'); im.resize((840, round(840 * im.height / im.width)), Image.LANCZOS).save(f, quality=82, method=4)
+    im = Image.open('raw/pics/marshal.png' if k == 'marshal' else EV + k + '.webp').convert('RGB'); w = 1500 if ST[k] > 3 else 900; im.resize((w, round(w * im.height / im.width)), Image.LANCZOS).save(f, quality=82, method=4)
 def spr(a):
     w, p = a; f = O + f'i/s-{w}-{p}.webp'
     if os.path.exists(f): return
-    im = Image.open(f'{UN}{D.U[w]}-{p}.webp').convert('RGBA'); im = im.crop(im.getchannel('A').point(lambda v: 255 if v > 30 else 0).getbbox()); r = 300 / im.height; im.resize((round(im.width * r), 300), Image.LANCZOS).save(f, quality=84, method=4)
+    im = Image.open(f'{UN}{D.U[w]}-{p}.webp').convert('RGBA'); im = im.crop(im.getchannel('A').point(lambda v: 255 if v > 30 else 0).getbbox()); r = 420 / im.height; im.resize((round(im.width * r), 420), Image.LANCZOS).save(f, quality=84, method=4)
 with TP(3) as p: list(p.map(pic, shots)); list(p.map(spr, cast)); list(p.map(room, rooms)); list(p.map(lambda f: small(f'{UN}foes/arch/{f}-idle.webp', f'{O}i/f-{f}.webp', 300), ff)); list(p.map(lambda w: small(f'{UN}{D.U[w]}-face.webp', f'{O}i/h-{w}.webp', 96), {w for n in D.N for w, _ in n}))
 shutil.copy(glob.glob('../E-0711-*')[0] + '/raw/page/i/hurt.webp', O + 'i/r-hurt.webp')
 AR = ''.join(open(glob.glob('../E-0679-*')[0] + '/raw/page/' + f).read() for f in ('art-market.js', 'art.js'))   # the goods' pictures as the Market's mock has them
