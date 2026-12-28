@@ -15,7 +15,7 @@
 
 **Who has which.** All 6,189 mercs and thralls are sorted by these rules: 5,771 are right at once, 417 pass, 1 fit none well. The list, by id: E-0710 `backgrounds/map.json`. New people get theirs from this page.
 
-**Changed from v5:** Beast Handler is new, and Thug and Bandit are one, Outlaw (point 3372). So v6 has 38 too, though not the same 38.
+**Changed from v5:** Beast Handler is new, and Thug and Bandit are one, Outlaw (point 3372). Wanderer is called Traveler (point 3377). So v6 has 38 too, though not the same 38.
 
 ## How many backgrounds suit each skill
 
@@ -24,7 +24,7 @@ All 21 skills are covered, each by at least 4. A background is counted under eac
 | Skill | Backgrounds | Which |
 |---|---|---|
 | Melee | 8 | Soldier, Officer, Knight, Mercenary, Fighter, Outlaw, Monk, Noble |
-| Lore | 7 | Wanderer, Scholar, Scientist, Apprentice, Wizard, Priest, Official |
+| Lore | 7 | Traveler, Scholar, Scientist, Apprentice, Wizard, Priest, Official |
 | Alchemy | 6 | Assassin, Cook, Scholar, Scientist, Healer, Witch |
 | Animal Handling | 6 | Knight, Farmer, Hunter, Beast Handler, Nomad, Entertainer |
 | Athletics | 6 | Fighter, Thief, Sailor, Laborer, Freed Thrall, Entertainer |
@@ -32,7 +32,7 @@ All 21 skills are covered, each by at least 4. A background is counted under eac
 | Spirit | 6 | Healer, Apprentice, Witch, Priest, Monk, Shaman |
 | Leadership | 5 | Officer, Knight, Jailer, Noble, Official |
 | Negotiation | 5 | Attendant, Merchant, Noble, Official, Courtier |
-| Survival | 5 | Hunter, Beast Handler, Nomad, Wanderer, Sailor |
+| Survival | 5 | Hunter, Beast Handler, Nomad, Traveler, Sailor |
 | Tailoring | 5 | Craftsman, Engineer, Tailor, Attendant, Artist |
 | Artistry | 4 | Tailor, Courtier, Entertainer, Artist |
 | Cooking | 4 | Farmer, Freed Thrall, Cook, Attendant |
@@ -72,7 +72,7 @@ All 21 skills are covered, each by at least 4. A background is counted under eac
 | **Hunter** | Someone who caught prey, on land, in the water or worse. | huntsmen, trappers, fishers, gamekeepers, rangers, poachers, monster hunters, witch hunters, demon hunters | Ranged, Survival, Animal Handling | 130 | 103 |
 | **Beast Handler** | Someone who lived with animals and beasts. New in v6. | shepherds, herders, breeders, stable hands, falconers, hound masters, tamers, keepers of griffins and dragons, milkers | Animal Handling, Nature, Survival | 129 | 125 |
 | **Nomad** | Someone from a people that is always on the move, or lives far from towns. | steppe and desert folk, jungle and island tribespeople, tribal warriors, caravan folk, barbarians | Animal Handling, Survival, Nature | 36 | 25 |
-| **Wanderer** | Someone with no home who kept walking. | drifters, explorers, treasure hunters, guides, messengers, pilgrims, castaways | Survival, Lore | 78 | 33 |
+| **Traveler** | Someone who spent their life on the road. | explorers, wandering swordsmen, drifters, treasure hunters, guides, messengers, pilgrims, castaways | Survival, Lore | 78 | 33 |
 | **Sailor** | Someone who lived on the water. | deckhands, helmsmen, ship captains, pirates, ferrymen, whalers, divers, lighthouse keepers, surfers | Athletics, Survival | 54 | 60 |
 
 ## Work
