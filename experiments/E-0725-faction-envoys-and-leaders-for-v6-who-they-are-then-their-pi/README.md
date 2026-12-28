@@ -158,4 +158,27 @@ Two versions each for the Kingdom and the Elven Woods, Codex, $0, one try each, 
 6. **Pilot, one bara man a faction (point 3583):** the words are "pilot" in `envoys.json`, `envoy_prompts.py` makes the prompts, `draw.sh envoy-<faction>-bara 1024x1536` draws them (about a minute each, no cost, no reference picture). Shown on the envoys' page in front of each home; waits for the designer. Learned: the elf in thin draped cloth alone was blocked as sexual, a sleeveless robe and trousers passed; every cut-out has a very faint haze at its edge (alpha under 60, 2 to 3% of the picture), taken off by `envoys.py`.
 7. **Second pilot, the Wolfkin and the knight (points 3588, 3593):** the merc splash's wording, thighs up, turned left, the home's light; `envoy_prompts2.py`, pictures `envoy-tribes-v3`, `envoy-kingdom-v4` (its prompt is by hand from v3's). Shown on the page on the Embassy's 1156 x 804 slot. Learned: "turned a little toward the left edge" is not obeyed, and a hand on the heart with the eyes on us keeps him frontal even with "three-quarter view"; what turns him is "three-quarter view: his chest and his face are both turned toward the left edge, looking to the left" and something to do toward the left (offering a hand to somebody there).
 8. **Full body, shown cropped (point 3598):** the Wolfkin again, `envoy-tribes-f6` (point 3600: body a little to the left, face to the viewer, empty hands), no picture attached; `envoys.py` `crop` cuts the head to mid-thigh (60% of the figure) for the Embassy's slot. The three knights for the knight's prompt are drawn and not shown yet: `envoy-kingdom-f1` (transparent), `sheet-kingdom-f2` (a merc sheet word for word), `sheet-kingdom-f3` (the same without the scene).
-9. **Settled (point 3604):** the position of every envoy on the Embassy's slot (`envoys.py`, `place`: `TALL`, `TOP`, `OUT`). The Wolfkin in a fur loincloth, a muscle-hugging harness and short messy hair: `envoy-tribes-f9` (`prompts/envoy-tribes-f9.txt` is the wording to follow for the others: a merc splash's opening and style lines, full body, body a little to the left, face to the viewer, the expression from the faction's card). **Next: the knight's prompt**, then the other seven.
+9. **Settled (point 3604):** the position of every envoy on the Embassy's slot (`envoys.py`, `place`: `TALL`, `TOP`, `OUT`). The Wolfkin in a fur loincloth, a muscle-hugging harness and short messy hair: `envoy-tribes-f8` (`prompts/envoy-tribes-f8.txt` is the wording to follow for the others: a merc splash's opening and style lines, full body, body a little to the left, face to the viewer, the expression from the faction's card). **Next: the knight's prompt**, then the other seven.
+
+## The envoys, START HERE (2026-12-29; it wins over the list above)
+
+**Page:** https://claude.ai/artifact/BF5WZJTEebRAafbCw6VKay (slug `52f29419-f0d9-4aa4-8cbc-34709d02ef6a`), made by `envoys.py` into `raw/envoys/`, published from there.
+
+**Settled by the designer:**
+- **The men's bodies** (points 3578, 3579), four a faction: `envoys.py`. The women's mix is on the page and was never confirmed by itself.
+- **Themes and clothes** a faction (points 3581, 3583, 3588, 3604): `envoys.json`, "themes" and "clothing". Generic, never a fixed item for all eight.
+- **How the message arrives** and the personality: the cards in `docs/design/factions.artifact.html` (point 3600: the Wolfkin brings nothing, the Elves a poem in a letter or spoken).
+- **As hot as possible** (point 3570). One voice a gender in each faction, so the eight are alike in personality.
+- **The picture:** full body, transparent, 1024 x 1536; **the body a little to the left, the face and eyes to the viewer** (point 3600). Drawn from the words alone: no picture attached, never edited ("dont "copy"", "just redraw").
+- **Where they stand:** `place` in `envoys.py`, the same for all (point 3604).
+- **The Wolfkin bara man:** `envoy-tribes-f8` (point 3612). A longer greatsword with its tip by the leg was tried (`f9`): the one before was better.
+
+**The wording that works:** `prompts/envoy-tribes-f8.txt`. Copy its shape: "an anime game splash", "An attractive ...", the body in full, "a grown adult with a mature adult face", the clothes from the theme, one sentence of who he is and how he stands out of the faction's card, then framing, the merc splash's style lines, layered light in the home's own light. What spoiled earlier tries: "a cut-out character picture", plain daylight, an age, a smile the card does not have, a prop in the hand (the fang: "realy weird"). Clothes said in few words ("muscle-hugging harness") beat a long description.
+
+**Next, in order:**
+1. **The knight** (the Kingdom's bara man), written anew in the wording above: `envoy-kingdom-f5` (point 3613), on the page, waits for the designer. He is the pilot for the action: each envoy is caught in the middle of bringing his message. The faction's mark is on his clothes: `draw.sh envoy-kingdom-f5 1024x1536 raw/ref/kingdom-lion.png`, the mark attached "only shows the emblem's design, a flat sign: interpret it freely"; hands and letter kept off it.
+2. **The other seven bara men** the same way; their first pilots (`envoy-<faction>-bara`) face us head on in flat light. The words are in `envoys.json`, "pilot".
+3. **The words for all 72**, shown to the designer, then drawn. The Kingdom's eight in `envoys.json` are a first draft; its women show too much for the theme.
+4. Sprites from the pictures.
+
+**Asked, not answered:** rewording five quest texts of E-0683 that still name a leaf letter or a fang token (point 3600).
