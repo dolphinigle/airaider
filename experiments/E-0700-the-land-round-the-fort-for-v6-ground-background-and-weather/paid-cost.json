@@ -1024,5 +1024,203 @@
    "total_tokens": 3629
   },
   "usd": 0.0715
+ },
+ {
+  "id": "paid-forest-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1639,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 139
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3594
+  },
+  "usd": 0.0713
+ },
+ {
+  "id": "paid-forest-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1722,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 222
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3677
+  },
+  "usd": 0.0718
+ },
+ {
+  "id": "paid-jungle-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1642,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 142
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3597
+  },
+  "usd": 0.0714
+ },
+ {
+  "id": "paid-jungle-far",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1717,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 217
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3672
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-forest-mid",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1746,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 246
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3701
+  },
+  "usd": 0.0719
+ },
+ {
+  "id": "paid-jungle-mid",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1723,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 223
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3678
+  },
+  "usd": 0.0718
+ },
+ {
+  "id": "paid-forest-far",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1701,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 201
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3656
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-jungle-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1711,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 211
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3666
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-jungle-deep",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1634,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 134
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3589
+  },
+  "usd": 0.0713
+ },
+ {
+  "id": "paid-forest-deep",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1628,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 128
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3583
+  },
+  "usd": 0.0713
+ },
+ {
+  "id": "paid-forest-deep2",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1628,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 128
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3583
+  },
+  "usd": 0.0713
  }
 ]

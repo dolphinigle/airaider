@@ -367,7 +367,19 @@ All on Codex, free.
 - **Darkness:** the sides went to 55% near black over the edits. The original's own sides (a slightly different piece of the picture) have 19 to 24%. `lift.py` lifts the shadows by code to 34%.
 - **The Forest:** the original's giant oaks came back whenever it was painted from the original (`forest21`, `22`: trunks 4 to 5%). So F keeps its places and heights and only the kind of tree changes (`forest27`, `28`), then the halving pass (`forest29`, `30`): trunks 2.5 to 3%, plants 0.3 to 0.6.
 - **Shown:** Forest F, G = `whole-forest29`, H = `whole-forest30`; Jungle E = `whole-jungle36b`, F = `whole-jungle37b`. The trunks of G and H are above the path's width (1.8%); said to the designer.
-- **Waiting on the designer:** the picks; the money: Plains' rest 14 pictures $1.00.
+- **The designer:** points 3230, 3231
+
+### Round 43: Forest H and Jungle F at full size with deep ground; drafts of the Savanna, the Hills and the Waterside (points 3230, 3231)
+
+- **Paid: 11 pictures, $0.79.** Forest and Jungle: whole (attached: the draft), front, middle, back (attached: the full-size whole), deep ground (attached: the mended draft). One of them, the Forest's first deep ground, was lost: it had a dark band.
+- **Jungle F was mended free before paying:** its fallen leaves were as wide as a person and the path ran down through the cut earth (`whole-jungle40`, only the floor laid in: `jungle40b`).
+- **The Forest's front edge lay at 793 units, the other lands' at 750 to 780:** the fort would stand over a band of grass. `up.py` moves the whole and its layers up together.
+- **The dark band:** the draft had a nearly black rim along its foot, and the deep ground took it over (rows of 14 against 45 around it). `linecheck.py` did not call it a line; the row profile did. Lifting the light by code left a trace; the strip painted anew (`deep-FO-band3`) is smooth.
+- **Layers:** 0 to 4 px, no gaps, 59 to 61 frames a second. **Water masks:** colour alone cannot tell the lake from the blue woods; the painter made the masks free (`FO-water1`, `JU-water1`).
+- **The three new countries come from `fromart.py`** (boxes for them; flat orange as the empty colour where the plants are pink). **What passes at once: the true ground of the country named in the first prompt** ("the wind keeps everything low here: a springy, finger-high mat of turf ... no fern, no bush, no tall grass"): Waterside 3, 4 and Savanna 7. Without it three mending passes were needed (Savanna 2). "Short grass" alone gave 1 to 2 persons.
+- **`rocks.py` (new)** measures rocks, logs and trunks at both sides: the Savanna's rocks were 1.5 to 1.7 persons, now 0.7 to 0.9; Hills and Waterside 0.7 to 1.2; trunks 0.2 to 0.8.
+- **Shown:** Savanna A = `whole-savanna2v` (close to the picture, with a river and flowers), B = `whole-savanna7r` (after the rains); Hills A = `whole-hills2`, B = `whole-hills1b`; Waterside A = `whole-waterside3`, B = `whole-waterside4`. Plants 0.2 to 0.6 of a person by the close-up look (`Savanna B` one bush of 0.6). A cheap look finds all six the same place as their picture, 7 to 8 of 10; in the Savanna it does not see the land drop behind the Gate.
+- **Waiting on the designer:** the picks; the money for the Plains' rest, 14 pictures, $1.00.
 
 ## Next, in an experiment of its own
 

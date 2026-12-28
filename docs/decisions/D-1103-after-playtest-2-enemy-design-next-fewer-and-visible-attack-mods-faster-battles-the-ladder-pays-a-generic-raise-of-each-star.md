@@ -6409,3 +6409,7 @@ Next: the remaining concept art (concept-art.md section 7).
 3225. **The Forest F is good; the sizes of flowers and plants are watched (2026-12-28, the designer).** "F is good. just take notice about the flowers etc sizes."
 
 3226. **The Jungle is reworked, and both the Jungle and the Forest go back to their original concept pictures (2026-12-28, the designer).** "jungle should be reworked, it doesnt look like a tropical jungle at all." / "pls check the original concept arts" / "forest too actually". So a country's wide land is made from its own accepted concept picture, not from words about it.
+
+3230. **Forest H and Jungle F are good and are painted at full size (2026-12-28, the designer).** "forest H is good. jungle F is good. openai both."
+
+3231. **Savanna, Hills and Waterside are drafted next, each from its concept picture; the Savanna may be made prettier than its picture (2026-12-28, the designer).** "Then create the savanna, hills, and waterside drafts. Pls dont make the same mistake as before, use the concept art as guides." / "savanna in particular if you can make it more pretty you should"
