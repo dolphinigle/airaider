@@ -455,6 +455,17 @@ All on Codex, free.
 - Shown: Marsh H (`new-marsh-v`), I (`-r`); Desert H (`new-desert-l`, a belt of palm groves with the river inside it), I (`-m`); Volcanic H (`new-volcanic-q`), I (`-r`): a purple cast had come from the violet sky, gone with a charcoal or ash grey one.
 - **Waiting on the designer:** the pick for Marsh, Desert, Volcanic; about $0.29 to $0.36 each. The Tundra's other seasons: only on the designer's word.
 
+### Round 53: the Volcanic at full size, the Tundra's living water, new Marsh and Desert drafts (points 3329 to 3333)
+
+- **Volcanic C, paid: 4 pictures, $0.29,** none lost: `paid-volcanic-whole` (attached: draft C, `new-volcanic-f5`), `-front` and `-behind` (attached: the full-size whole), `-deep` (attached: `deep-volcanic-mended`). Cut with `FULL=1 LOW=782 HIGH=.76 TRENCH=1 NAMES="VOfront VOclose"`; plane `sea=400,690`, `VO-stand1`, `VO-plane1`; the right cliff with its ruins and lava falls moves as one block (`block.py VO 1395 2340 530 520`, new). A dark smoky sky of its own, no sun. 61 fps; the cheap look finds no more faults in the scene than in the painting; join 2.2.
+- **Lava glows (`glow.py`, new; `glow: true` in `LANDS`):** the lava of each layer is laid over the darkened land, so it still shines at night and in storms: `python3 glow.py <page> VOplane+ VOstand VOfront@778 DVO`.
+- **The mask left out the bright core of the lava falls,** so they turned grey: `plane.py` now gives a lava fall to the cliff it runs down. Found by counting hot pixels against the painting (3,305 painted, 3,010 in the scene); the cheap look only spoke of a "red ghost", which measuring showed is not there.
+- **The Tundra's water is made by the game (`mirror`, `ripple`, `deepw` in `LANDS`; `planewater.py`, new, cuts its mask):** the mountains turn over at the far shore, each spire and cliff at its own foot, in thin swaying rows, then the water's colour and the ripples; rain rings. With the weather's grey it read as murky (6 of 10); a glacier turquoise of its own and half the sway: 7. 61 fps.
+- **Fog on a one-ground land** began with a hard line at the horizon; it now fades in over 150 units above it.
+- **`weeds.py` (new): the tallest weed or bush on the WHOLE near rise, five crops.** Desert I had passed because only the front edge was measured; it reads 1.7 to 2.0 persons there. The bar is .6, now asked of every draft.
+- **Marsh, from scratch:** J (`new-marsh-x3`: panoramic 8, weeds .4) and K (`new-marsh-x2`: panoramic 7, likeness to the Black Marsh 7 of 10; weeds .8 to 1.0 in the middle). Their line work is still softer than the other lands (anime 4 to 7).
+- Recorded, for later: every land gets a winter; the Wasteland's is icy, without snow (point 3333).
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

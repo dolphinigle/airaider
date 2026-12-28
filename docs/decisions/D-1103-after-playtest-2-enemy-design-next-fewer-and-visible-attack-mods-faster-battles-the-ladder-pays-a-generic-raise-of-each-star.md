@@ -6607,3 +6607,13 @@ Next: the remaining concept art (concept-art.md section 7).
 3325. **The health bar makes the damage of each attack clear (2026-12-28, the designer; E-0716).** "also the hp bar needs to be fixed, to make it clear how much damage they lost from the attack. for example, id so something like [--new hp--][-----old hp-----] with the old hp one starting from full then going to new hp, leaving a readable trail that disspiates after a while". *Claude's reading:* for every hit, on both sides; the struck unit's bar also shows through a crit's red screen. Live on the same page.
 
 3327. **A crit never changes the whole screen; it adds a border. The health bar is accepted (2026-12-28, the designer; E-0716).** "ok after testing and lookinar doun persona, switching the entire screen then back is not good, not even persona do that. / both are bad in this aspect, it tires the eyes"; "i think what you want is just add BORDER to the screen, not replace the entire screen". On point 3325's health bar: "the hp bar is godo". *Claude's reading:* this replaces the red screen and the silhouettes of point 3323; its ordinary Godot effects on top stay. The border's look is not yet accepted.
+
+3329. **The Tundra's water, when it is not frozen, is made by the game, the Taiga's way (2026-12-28, the designer; E-0700).** "for tundra you lkekly want to use taiga method of handling water when its not frozen". So no painted reflections: the game mirrors the ice and the mountains, lets the water sway and shows the rain on it.
+
+3330. **Marsh: think Black Marsh, and above all a panorama (2026-12-28, the designer; E-0700).** "marsh is still bad. think black marsh in eso and the like. the vibe is almost correct but as a panorama it doesnt work. key here is panorama."
+
+3331. **Desert I is great, but its weeds are as tall as a floor: redo at the right scale, then on OpenAI (2026-12-28, the designer; E-0700).** "I is great for desert, go and openai it. but wait no, the scale is not right, the weeds are as tall as a first floor building. pls redo with that scale in mind."
+
+3332. **Volcanic: C is fine, on OpenAI (2026-12-28, the designer; E-0700).** "for volcanic.. you know hwat i think C is fine. go ahead and openai it."
+
+3333. **Every land gets a winter; a dry one's is cold and icy, without snow (2026-12-28, the designer; E-0700).** "ad note later when designing winter, soem biome like jungle normally dont have winter. here just put iwnter on them dont matter."; "for things like wasteland, it doesnt snow, make it cold but not snowy things like that / its more like icy there not snow". *Claude's reading:* the Jungle gets a normal snowy winter; the Wasteland frost, ice and a pale cold light, and no snow falls there.
