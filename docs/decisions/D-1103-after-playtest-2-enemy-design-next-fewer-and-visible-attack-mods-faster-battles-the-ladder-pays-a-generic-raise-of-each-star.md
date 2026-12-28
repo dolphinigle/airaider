@@ -7019,3 +7019,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3527. **Old papers: while the year runs, no empty frame; the artist thinks of something for the place** (2026-12-28, the designer; E-0726; corrects point 3523). Verbatim: "reading old papers: when the left one is empty it shouldnt leave a border etc. ci think ask the artist to think of something to put ther".
 
 3528. **Old papers: of five stars the middle one is bigger** (2026-12-28, the designer; E-0726). Verbatim: "for five stars, the middle star should be bigger".
+
+3529. **The Jarldom's flag is drawn again: the crossed axes stay, their lines get better** (2026-12-28, the designer; E-0725, on point 3524). Verbatim: "actually we should redo jarldom flag too"; "the lines are not good but the concept is good". *Claude's reading:* both lines are about the Jarldom's flag.
