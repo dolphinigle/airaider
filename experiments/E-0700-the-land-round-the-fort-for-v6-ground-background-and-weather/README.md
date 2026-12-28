@@ -601,8 +601,9 @@ All on Codex, free.
 
 ### Round 70: Jungle and Savanna the same way (point 3481)
 
+- **Both ACCEPTED (point 3488), the Savanna's winter without snow too.**
 - Free, 28 pictures on Codex. **Shown:** Jungle `jseason-spring15`, `autumn12`, `winter12`; Savanna `sseason-spring17`, `autumn18`, `winter16`. The land's edges in place (0 to 1 px), nearly no tint (spring and autumn; the winters' sky up to 20 bluer).
-- **The Savanna's winter has frost and no snow: Claude's reading of "for things like wasteland, it doesnt snow" (point 3333), not yet confirmed.** The Jungle's keeps its thin snow (point 3333).
+- **The Savanna's winter has frost and no snow: Claude's reading of "for things like wasteland, it doesnt snow" (point 3333).** The Jungle's keeps its thin snow (point 3333).
 - **Mistake: the word "bushes" turned the Savanna's red termite mounds into bushes a person high (11 to 14); "no round clump there" then took the mounds away (15, 16).** Mend: name the thing ("The rounded red-brown lumps ... are termite mounds of bare earth, ten in all: every one stays"). **Before a season prompt, ask a look what every round or unclear thing on the near ground is.** `moundcheck.py` (new) compares them.
 - "Coppery new leaves" in the Jungle's spring (13, 14) read as autumn: light green only.
 - The Jungle's far crowns change least in spring (the look's score 1 to 3); its palms, ferns and vines 4 to 8.
