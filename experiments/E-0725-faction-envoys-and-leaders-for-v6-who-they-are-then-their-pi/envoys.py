@@ -75,7 +75,7 @@ def crop(f,share=.6):   # the full body, cut as on the screen: the head to the m
     if os.path.exists(src):
         im=Image.open(src); l,t,r,b=im.getchannel('A').point(lambda v:255*(v>120)).getbbox(); im.crop((0,max(0,t-20),im.width,round(t+(b-t)*share))).save(f'{RAW}/pics/{f}-crop.png')
     return f+'-crop'
-stage('tribes','envoy-tribes-f4','Full body'); stage('tribes',crop('envoy-tribes-f4'),'The same picture, cropped'); stage('tribes','envoy-tribes-v3','The one before: smirking, plain harness')
+stage('tribes','envoy-tribes-f6','Full body'); stage('tribes',crop('envoy-tribes-f6'),'The same picture, cropped'); stage('tribes','envoy-tribes-v3','The one whose pose you liked')
 html=f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Faction envoys</title>
 <meta name="claude:search" content="The nine factions' envoys for a fantasy RPG: four men and four women each. Describes each envoy's look, faction by faction, and shows which body types every faction gets, one coloured band a faction with its mark, and bars comparing the wanted mix with the proposed one.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
