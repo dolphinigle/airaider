@@ -79,9 +79,9 @@
   "group": "single-weapon",
   "job": "Single weapon (Melee fighting style)",
   "id": "single-weapon-3",
-  "name": "Dragonkin roving rapier duellist",
+  "name": "Dragonkin red mage duellist",
   "archetypeFamily": "free spirit",
-  "twist": "A carefree dragonkin duellist who roams the roads with a slim rapier and laughs off every rule.",
+  "twist": "A carefree dragonkin red mage in a feathered hat who duels with a rapier, throws fire and heals the loser afterwards.",
   "personality": "carefree, cheerful, restless, quick-witted, brave",
   "expression": "a wide, easy grin with bright, laughing eyes",
   "face": "glossy jade-green scales with a pale mint lower jaw and throat, a long, slim, tapering snout, a short windswept fan frill behind each jaw, fine brow ridges, bright laughing blue eyes with slit pupils, slim pale horns, rapier-straight, polished and raked back; no head hair: smooth jade scales over his crown between the horns",
@@ -91,24 +91,24 @@
   "heightCm": 185,
   "bulge": "none",
   "clothingFamily": "skintight",
-  "clothingSubtype": "laced leather fencing jerkin, fitted breeches",
-  "clothes": "a saffron leather fencing jerkin fitted tight from the high collar to the hips and laced up the front with ocean-blue cord, close sleeves to the wrist, tall dusky-rose leather gauntlet gloves reaching mid-forearm, slim ocean-blue breeches fitted to the thigh, a narrow dusky-rose belt, and tall saffron-trimmed ocean-blue boots",
+  "clothingSubtype": "fitted fencing doublet and breeches with a feathered hat",
+  "clothes": "a wide scarlet hat set between his horns with one long cream feather curling back, a scarlet leather fencing doublet fitted tight from high collar to hips and closed with saffron cord, a short scarlet cape over one shoulder lined in cream silk, cream gauntlet gloves, slim cream breeches fitted to the thigh, a narrow saffron belt and tall scarlet boots with turned-down tops",
   "palette": [
+   [
+    "mage scarlet",
+    "#c8202f"
+   ],
+   [
+    "feather cream",
+    "#f6ead0"
+   ],
    [
     "wanderer saffron",
     "#efb02e"
-   ],
-   [
-    "ocean blue",
-    "#2b7fb0"
-   ],
-   [
-    "dusky rose",
-    "#c27a86"
    ]
   ],
-  "kit": "a slim swept-hilt rapier with a dusky-rose grip and a gilded basket of curved bars, with its blue leather scabbard",
-  "variant": "swept-hilt rapier",
+  "kit": "a slim swept-hilt rapier with a gilded basket, a dancing orange flame and a soft white-green healing light",
+  "variant": "swept-hilt rapier with fire and healing",
   "work": "Tailoring: stitches and mends the company's leather jerkins and cloaks at the needle bench"
  },
  {

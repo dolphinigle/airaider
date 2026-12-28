@@ -115,22 +115,23 @@
  },
  {
   "id": "magic-unorthodox-1",
-  "plan": "One slashing chord sends violet blades flying",
-  "kind": "movement",
-  "shape": "cast",
-  "low": false,
+  "plan": "One lute note stops every falling leaf",
+  "kind": "quiet",
+  "shape": "sit",
+  "low": true,
   "eyes": "viewer",
-  "pose": "He rips the plectrum across his lute strings, curved violet blades bursting outward, his calm face turned and eyes on the viewer.",
-  "place": "On a still autumn night, in a ruined stone amphitheatre overgrown with grass.",
-  "out": "a pleated light rain-violet mantle falling loose from shoulders to knees, a wrapped soft grey neckcloth, dark moss under-tunic with amber cord belt, wide moss trousers, black cloth shoes",
-  "kit": "a long-necked three-stringed amber-wood lute and broad fan-shaped plectrum",
-  "look": "light tan skin, long dark brown hair tied low at the nape with loose strands at the temples, quiet hazel eyes, clean-shaven",
+  "pose": "He sits playing one note on his lute, the hourglass floating beside him, every falling leaf stopped mid-air, calm eyes on the viewer.",
+  "place": "On a golden autumn evening, on the wooden porch of an old maple-garden temple.",
+  "out": "a long pleated moss-green mantle fading to sand amber at the hem, a rain-grey kimono crossed high at the throat with long sleeves, a flat amber sash with a bronze sundial disc, wide moss-green hakama, black cloth shoes",
+  "kit": "a three-stringed lute with fan-shaped plectrum, a floating amber-sand hourglass",
+  "look": "Japanese, light tan skin, long dark brown hair tied low, loose strands at the temples, quiet hazel single-lidded eyes, clean-shaven jaw",
   "faces": [
-   "a calm, listening look",
-   "closed eyes, proud small smile",
-   "a slow, disdainful side look",
-   "a head jerked up, frowning"
-  ]
+   "level eyes, closed lips",
+   "eyes softening, mouth unmoved",
+   "a slow, heavy frown",
+   "one long, delayed blink"
+  ],
+  "ears": ""
  },
  {
   "id": "melee-unorthodox-2",

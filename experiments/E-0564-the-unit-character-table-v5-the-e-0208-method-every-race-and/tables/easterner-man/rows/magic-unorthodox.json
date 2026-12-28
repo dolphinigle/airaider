@@ -4,9 +4,9 @@
   "group": "magic-unorthodox",
   "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
   "id": "magic-unorthodox-1",
-  "name": "Japanese battle-lute player",
+  "name": "Japanese still-sand time mage",
   "archetypeFamily": "stoic warrior",
-  "twist": "A silent Japanese whose three-stringed lute sends cutting notes and lets no one hurry him.",
+  "twist": "A silent Japanese time mage whose single lute note stops the sand in his floating hourglass, and whom nobody can hurry.",
   "personality": "silent, patient, steady, proud",
   "expression": "calm and level, lips closed",
   "face": "a Japanese face with light tan skin, a long straight nose, high flat cheekbones and a firm clean-shaven jaw; quiet hazel single-lidded eyes under straight dark brows; long dark brown hair tied low at the nape, a few strands loose at the temples",
@@ -16,24 +16,24 @@
   "heightCm": 182,
   "bulge": "none",
   "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "pleated musician's mantle",
-  "clothes": "a pleated light rain-violet musician's mantle falling loose from the shoulders to the knees, a wrapped soft grey neckcloth, a dark moss under-tunic with a lute-amber cord belt, wide dark moss trousers tied at the ankles, plain black cloth shoes; only his face, hands and wrists show",
+  "clothingSubtype": "pleated mantle over kimono and hakama",
+  "clothes": "a long pleated dark moss mantle falling loose from the shoulders to the knees and fading to sand amber at the hem like settling sand, over a rain-grey kimono crossed high at the throat, a flat amber sash with a small bronze sundial disc at the hip, wide dark moss hakama and plain black cloth shoes; only his face, hands and wrists show",
   "palette": [
-   [
-    "light rain violet",
-    "#a58ad6"
-   ],
-   [
-    "lute amber",
-    "#c87a24"
-   ],
    [
     "dark moss",
     "#35401f"
+   ],
+   [
+    "sand amber",
+    "#d39a45"
+   ],
+   [
+    "rain grey",
+    "#aeb7bd"
    ]
   ],
-  "kit": "a long-necked three-stringed lute with a square amber-wood body and a broad fan-shaped plectrum, its notes flying out as thin curved blades of violet light",
-  "variant": "blade-note lute",
+  "kit": "a floating wooden-framed hourglass with amber sand hanging still in mid-fall, and a long-necked three-stringed lute with a fan-shaped plectrum",
+  "variant": "hourglass and three-stringed lute",
   "work": "Artistry: plays slow lute music for the evening audience at the stage",
   "heritage": "japanese",
   "skin": "light tan",

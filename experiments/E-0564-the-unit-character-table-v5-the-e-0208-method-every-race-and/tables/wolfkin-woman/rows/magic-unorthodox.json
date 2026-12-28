@@ -40,9 +40,9 @@
   "group": "magic-unorthodox",
   "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
   "id": "magic-unorthodox-2",
-  "name": "Wolfkin living-ink library clerk",
+  "name": "Wolfkin big-hatted apprentice mage",
   "archetypeFamily": "dojikko / anxious klutz",
-  "twist": "An anxious wolfkin librarian's clerk whose enchanted letters fly off the page and always land well.",
+  "twist": "An anxious, grown wolfkin apprentice mage in an oversized hat whose spells always go a little wrong and somehow still save the day.",
   "personality": "anxious, careful, clever, kind",
   "expression": "flustered, brows lifted, a small hopeful smile and a light blush",
   "face": "a soft heart-shaped adult face with fair skin, blushing cheeks, a small upturned nose and a gentle full lower lip; large flustered green eyes behind gold half-moon spectacles sitting low on her nose; a fluffy dark-brown bob with a side-swept fringe and a few flyaway locks; dark brown wolf ears tilted outward",
@@ -50,26 +50,26 @@
   "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth fair skin, a bushy dark brown wolf tail",
   "mark": "",
   "heightCm": 161,
-  "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "clerk's fitted waistcoat and narrow skirt",
-  "clothes": "a trim tawny wool clerk's waistcoat buttoned close to the waist over a blush blouse with a frilled front and full sleeves caught in tight cuffs, a narrow ink-violet skirt to mid-calf with a short slit behind, a thin violet ribbon at the collar, dark stockings and buttoned tawny leather ankle boots",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "oversized apprentice's robe and hat over a laced bodice",
+  "clothes": "a floppy ink-violet mage's hat far too big for her, its wide brim dipping over one ear and its soft point folded down; a roomy tawny wool mage's robe with sleeves past her knuckles, worn open and slipping off one shoulder, over a blush blouse and a fitted ink-violet laced bodice; a narrow blush skirt to mid-calf, dark stockings and buttoned leather ankle boots",
   "palette": [
    [
     "tawny",
     "#c37d32"
    ],
    [
-    "blush",
-    "#f5cdc8"
-   ],
-   [
     "ink violet",
     "#4b2d69"
+   ],
+   [
+    "blush",
+    "#f5cdc8"
    ]
   ],
-  "kit": "an open leather-bound folio with blank cream pages, dark violet ink strokes and swirls streaming up from it, and a feather quill",
-  "variant": "flying ink folio",
-  "work": "lore: copies records and keeps the shelves in order as the library's scribe"
+  "kit": "a plain wooden staff, its tip sputtering violet sparks that turn into flowers, soap bubbles and startled paper birds",
+  "variant": "plain staff and misfiring spells",
+  "work": "lore: copies spell records and keeps the shelves in order as the library's scribe"
  },
  {
   "kind": "merc",

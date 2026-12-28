@@ -153,22 +153,23 @@
  },
  {
   "id": "polearm-2",
-  "plan": "Dark marshal eyeing you between her fork's prongs",
-  "kind": "attitude",
-  "shape": "power stance",
+  "plan": "Dark lord slamming her war fork, lava erupting",
+  "kind": "movement",
+  "shape": "thrust",
   "low": false,
   "eyes": "viewer",
-  "pose": "She holds her black war fork across her face and peers between its two prongs, smirking knowingly, one burning eye on the viewer.",
-  "place": "At blood-red sunset, on the windy wall walk of an abandoned hill castle.",
-  "out": "an oxblood marshal's coat closed to the neck, high stiff collar, long lilac-lined tails, bronze scale epaulettes and claw clasps, a smoky-lilac sash, close oxblood breeches, lilac gloves, tall dark boots with bronze shin plates",
-  "kit": "a black iron war fork with two long straight prongs",
-  "look": "pale cool skin, sharp cheekbones, proud hooked nose, wine-dark lips, upturned golden-brown eyes, dark violet hair past her waist with a heavy side-swept fringe",
+  "pose": "She slams her war fork into the black rock, lava bursting up around her, smirking grandly, eyes on the viewer.",
+  "place": "On a smoky night, on a black volcano's slope strewn with empty helmets.",
+  "out": "a massive blackened-iron breastplate and belly plates, closed over a fitted oxblood leather gown split over iron thigh plates, huge bronze-spiked shoulder plates, an oxblood cape with black fur mantle, iron gauntlets, tall spiked boots",
+  "kit": "a black iron war fork with two long prongs",
+  "look": "dark violet hair falling past her waist with a heavy side-swept fringe, pale cool skin, large golden-brown eyes, wine-dark lips, a low iron circlet of bronze points",
   "faces": [
-   "a grand, knowing smirk",
-   "a triumphant villain's laugh",
-   "a doom-laden, burning scowl",
-   "her grandeur cracking, blushing hard"
-  ]
+   "a lofty, chin-high smirk",
+   "a huge, triumphant villain's laugh",
+   "blazing eyes, curled dark lip",
+   "grand pose cracking, mouth agape"
+  ],
+  "ears": ""
  },
  {
   "id": "single-weapon-3",

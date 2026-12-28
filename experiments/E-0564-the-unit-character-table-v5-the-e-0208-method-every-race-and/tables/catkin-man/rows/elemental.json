@@ -4,9 +4,9 @@
   "group": "elemental",
   "job": "Elemental (Magic fighting style)",
   "id": "elemental-1",
-  "name": "Catkin weather scholar",
+  "name": "Catkin monster-spell blue mage",
   "archetypeFamily": "genius scientist",
-  "twist": "A boastful catkin weather scholar who mixes steam, frost and sparks with a triumphant grin.",
+  "twist": "A boastful catkin blue mage who lets monsters hit him on purpose, then grins and throws their own spells back.",
   "personality": "brilliant, boastful, curious, energetic",
   "expression": "a wide triumphant grin, one brow raised",
   "face": "a handsome adult orange tiger's face, burnt-orange fur with dark brown stripes on the cheeks and one zigzag stripe across the brow, a cream muzzle and chin, a straight nose, a strong jaw, rounded upright ears, short sleek fur over his crown, no head hair, gleeful copper eyes",
@@ -16,24 +16,24 @@
   "heightCm": 181,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "open chest, one-armed scholar's robe",
-  "clothes": "cobalt-violet scholar's robe worn on one arm and shoulder only, the other arm, shoulder and half the furry chest bare, spark-pink lining and a wide pink sash at the waist, straight steam-grey trousers, soft dark ankle boots",
+  "clothingSubtype": "open chest, high-collared mage's coat",
+  "clothes": "a vivid ultramarine mage's long coat with a tall flared collar and scorched, frayed tails, worn wide open over his bare furry chest and abs, one sleeve torn away at the shoulder, toad-green scale embroidery along the edges, a wide green sash, a leather strap of monster scales and feathers across the chest, parchment-coloured trousers and dark blue boots",
   "palette": [
    [
-    "cobalt violet",
-    "#5b5bd6"
+    "ultramarine",
+    "#2447c8"
    ],
    [
-    "spark pink",
-    "#ff7ab8"
+    "toad green",
+    "#8ccf3f"
    ],
    [
-    "steam grey",
-    "#b5c4c2"
+    "parchment",
+    "#ead9b0"
    ]
   ],
-  "kit": "three round glass orbs holding swirling steam, white frost and pink sparks, with a padded leather orb case at the belt",
-  "variant": "glass element orbs",
+  "kit": "spells learned from monsters: a huge glossy toad's bubble, a coiling green serpent's breath and crackling blue eel sparks",
+  "variant": "toad, serpent and eel spells",
   "work": "alchemy: distils oils and potions over carefully controlled heat in the alchemy workshop"
  },
  {

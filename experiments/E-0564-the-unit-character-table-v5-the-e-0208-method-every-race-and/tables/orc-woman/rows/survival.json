@@ -4,9 +4,9 @@
   "group": "survival",
   "job": "Survival (work skill)",
   "id": "survival-1",
-  "name": "Orc snow-country trapper",
+  "name": "Orc iron-tooth trap maker",
   "archetypeFamily": "kuudere",
-  "twist": "A wordless orc trapper who reads the snow like a letter and returns with full sledges.",
+  "twist": "A wordless orc trap maker who files every iron tooth herself, sets her springs by touch and waits calmly for the snap.",
   "personality": "silent, observant, patient, self-reliant",
   "expression": "cool and level, lips closed, eyes steady",
   "face": "a handsome adult orc face with pale grey-green skin, a smooth oval shape, high cheekbones and a straight nose; small neat white tusks; long pointed ears; pale lilac eyes under straight silver brows; silver hair parted in the centre and worn in two long thick braids",
@@ -15,25 +15,25 @@
   "mark": "",
   "heightCm": 176,
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted winter furs, laced waist",
-  "clothes": "a hip-length snow-white fur parka cut close to the body, its waist drawn in by a wide sealskin-blue lacing, a thick white fur hood lying back on the shoulders, amber toggles down the front, tight dark blue sealskin leggings, white fur-topped boots and dark hide mittens; only the face and braids are bare",
+  "clothingSubtype": "trap maker's laced leather work bodice over fitted knit",
+  "clothes": "a snow-white knitted wool tunic with a high collar, fitted close and pushed up to the elbows, under an iron-grey leather work bodice laced firmly at the waist and set with loops for files and pincers; a wide amber-brown belt hung with coiled wire and steel springs, thick grey hide gloves, tight charcoal leather leggings and sturdy boots topped with white fur",
   "palette": [
+   [
+    "iron grey",
+    "#4d545c"
+   ],
    [
     "snow",
     "#eef3f7"
    ],
    [
-    "sealskin blue",
-    "#2a3550"
-   ],
-   [
-    "polar amber",
+    "amber",
     "#d98a3d"
    ]
   ],
-  "kit": "a pair of iron jaw traps on a short chain and a small wooden hand sledge loaded with rolled pelts",
-  "variant": "iron traps, sledge",
-  "work": "Survival: traps fur animals in the snow and brings the pelts and meat back to camp"
+  "kit": "a large toothed iron jaw trap with a heavy spring, a coil of wire and a leather tool roll of files and pincers",
+  "variant": "toothed spring traps and tool roll",
+  "work": "Survival: builds and sets traps for fur animals and brings the pelts and meat back to camp"
  },
  {
   "kind": "merc",

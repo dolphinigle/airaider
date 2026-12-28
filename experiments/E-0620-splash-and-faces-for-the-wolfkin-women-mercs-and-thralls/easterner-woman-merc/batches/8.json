@@ -20,22 +20,23 @@
  },
  {
   "id": "dark-1",
-  "plan": "Seated on a crescent moon of her own",
+  "plan": "Answering your question with another constellation",
   "kind": "attitude",
-  "shape": "sit",
-  "low": true,
+  "shape": "cast",
+  "low": false,
   "eyes": "viewer",
-  "pose": "She sits on a floating crescent of dim moonlight, shadow ribbons curling around her, smiling faintly, her eyes on the viewer.",
-  "place": "At violet dusk, in still air, in the overgrown cloister of an old archive.",
-  "out": "a close-cut black silk gown falling to the floor, shallow open neckline, long black lace sleeves, grey-violet silk side panels, a girdle of silver leaves, soft black slippers",
-  "kit": "ribbons of living shadow and a dim moonlight crescent",
-  "look": "pale skin, long dark silver eyes, mauve lips, very long smooth black hair parted in the centre under a sheer black lace veil pinned back",
+  "pose": "She floats the turning brass star globe above one palm while dark ribbons of constellations curl round her, smiling faintly at the viewer.",
+  "place": "On a clear starry night, on the stone terrace of an old Korean palace observatory.",
+  "out": "a floor-length night-blue silk robe, close from collarbone to knee, with a flowing hem of embroidered white constellations, long wide sleeves lined in moon-white silk, a low girdle of brass crescents, night-blue slippers",
+  "kit": "a brass star globe of nested rings, ribbons of starry darkness",
+  "look": "very long, smooth black hair parted in the centre under a sheer black lace veil pinned with silver leaves, pale fair skin, dark silver eyes, mauve lips",
   "faces": [
    "a faint, unreadable smile",
-   "a slow, secret smile",
-   "a chilling, unblinking stillness",
-   "one brow raised, lips parted"
-  ]
+   "softly narrowed, secretly amused eyes",
+   "a still, starless, chilling stare",
+   "lips just parted, eyes widening"
+  ],
+  "ears": ""
  },
  {
   "id": "dual-wield-2",
@@ -115,22 +116,23 @@
  },
  {
   "id": "magic-unorthodox-2",
-  "plan": "Heaving fresh paper from the vat with birds",
+  "plan": "Shrine maiden whirling inside a ring of golden charms",
   "kind": "movement",
-  "shape": "work with the hands",
+  "shape": "turn",
   "low": false,
   "eyes": "viewer",
-  "pose": "She heaves a dripping paper screen from the pulp vat, paper birds tugging its corners, her determined face turned to the viewer.",
-  "place": "On a clear winter morning, in a timber papermaking shed beside a mill stream.",
-  "out": "a fitted origami-blue kimono wrapped close to the neck, leaf-gold collar edging, flat gold sash, sleeves tied back with gold cords, blush-white apron, straight ankle-length skirt, white split-toed socks, wooden sandals",
-  "kit": "a wooden paper screen and a flock of folded white birds",
-  "look": "fair skin, lightly flushed cheeks, large attentive brown eyes, dark brown hair in two neat braids crossed over her crown, short side-parted bangs",
+  "pose": "She whirls in a sacred dance, sweeping her streamered wand as golden paper charms fly round her, smiling determinedly, eyes on the viewer.",
+  "place": "On a spring morning, before a red wooden shrine gate among falling cherry blossoms.",
+  "out": "a crisp white shrine kimono top wrapped close over the chest, wide sleeves tied back with red cords, bright vermilion pleated hakama to the ankles with a large flat bow, white split-toed socks, red-thonged wooden sandals",
+  "kit": "a short wand of zigzag white paper streamers, folded charms",
+  "look": "fair skin, dark brown hair in two neat braids crossed over her crown, short side-parted bangs, large brown eyes, a gold hair ornament with white paper streamers",
   "faces": [
-   "an attentive, checking look",
-   "a small, satisfied smile",
-   "puffed cheeks, a firm frown",
-   "a horrified stare, spotting a crease"
-  ]
+   "attentive, carefully watching eyes",
+   "a small, determined smile",
+   "puffed cheeks, stern brows",
+   "a flustered, flushed gasp"
+  ],
+  "ears": ""
  },
  {
   "id": "melee-unorthodox-3",

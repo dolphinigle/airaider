@@ -172,22 +172,23 @@
  },
  {
   "id": "single-weapon-3",
-  "plan": "Vaulting the toll gate without paying",
+  "plan": "Red mage vaulting in with rapier and flame",
   "kind": "movement",
   "shape": "leap",
   "low": false,
   "eyes": "viewer",
-  "pose": "He vaults sideways over a wooden toll gate, slim rapier flung out behind him, laughing, his face turned to the viewer, eyes on the viewer.",
-  "place": "On a breezy summer noon, at a country tollhouse on a white dusty road.",
-  "out": "a fitted saffron leather fencing jerkin closed to the neck, laced with ocean-blue cord, long close sleeves, tall dusky-rose gauntlet gloves, slim ocean-blue breeches, a narrow dusky-rose belt, tall saffron-trimmed ocean-blue boots",
-  "kit": "a slim rapier with a gilded basket hilt, blue scabbard",
-  "look": "slim pale polished rapier-straight horns raked back, short windswept fan frills behind the jaws, long slim tapering snout, jade-green scales, pale mint jaw and throat, no hair, bright blue eyes",
+  "pose": "He vaults a stone railing, rapier drawn and orange flame dancing in his free hand, cape flying, grinning easily, eyes on the viewer.",
+  "place": "On a bright afternoon, in a palace garden with marble stairs and fountains.",
+  "out": "a wide scarlet hat with a long cream feather, a tight scarlet leather doublet closed to the high collar with saffron cord, a short scarlet cape lined in cream silk, cream gauntlet gloves, slim cream breeches, a saffron belt, tall scarlet boots",
+  "kit": "a gilded swept-hilt rapier, orange flame, soft white-green healing light",
+  "look": "dragon, glossy jade-green scales, pale mint jaw and throat, fan frills behind the jaw, slim pale raked-back dragon horns, bright blue eyes, a jade tail",
   "faces": [
-   "breezy, half-amused look",
-   "open, laughing grin",
-   "narrowed eyes, sharp smile",
-   "frills snapped wide, eyebrows up"
-  ]
+   "a breezy, sideways smile",
+   "a laughing, toothy snout-wide grin",
+   "frills flared, a hot-headed snarl",
+   "frills up, blinking blue eyes"
+  ],
+  "ears": ""
  },
  {
   "id": "spirit-unorthodox-4",

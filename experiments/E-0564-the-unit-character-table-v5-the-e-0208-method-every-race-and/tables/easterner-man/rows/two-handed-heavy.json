@@ -84,10 +84,10 @@
   "group": "two-handed-heavy",
   "job": "Two-handed heavy (Melee fighting style)",
   "id": "two-handed-heavy-3",
-  "name": "Korean great-axe veteran",
+  "name": "Korean ember-axe death knight",
   "archetypeFamily": "jaded cynic",
-  "twist": "A tired Korean axeman who has outlived every banner and still turns up for the fight.",
-  "personality": "weary, dry, blunt, dependable",
+  "twist": "A weary Korean death knight, raised by the enemy who burned his kingdom, whose rune axe smoulders ember-red and hungers for that master.",
+  "personality": "weary, dry, blunt, vengeful, dependable",
   "expression": "a flat, bored look with a faint crooked smirk",
   "face": "a Korean face with fair skin, long and ruggedly handsome, a high-bridged nose, hollow cheeks, a strong unshaven jaw, heavy straight brows, one bored single-lidded brown eye, the right eye scarred shut under an old healed cut, shaggy dark grey hair falling round his ears",
   "body": "hunk",
@@ -96,24 +96,24 @@
   "heightCm": 182,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "mail, long-sleeved shirt with upright belly plates, northern dress",
-  "clothes": "a pewter-blue steel mail shirt with sleeves to the wrist, close over his chest and upper arms and ending at the upper thigh, with two rows of long upright steel plates set into the rings across the belly and buckled shut at the side, a thick rust-orange fox-fur collar over the shoulders, a wide plain iron belt, dark hide forearm wraps, fitted dark wool trousers and heavy dark hide boots topped with fox fur",
+  "clothingSubtype": "Korean lamellar coat, scorched black",
+  "clothes": "a long Korean lamellar coat of small soot-black iron plates laced in charred red cord, closed over the chest and split at the thighs, with layered plate shoulder guards and black iron forearm guards; a ragged ash-grey half cape over one shoulder, its hem singed; a plain iron browband across his forehead, dark padded trousers and iron-plated boots; a few plate edges glowing like embers",
   "palette": [
    [
-    "pewter blue",
-    "#64798c"
+    "soot black",
+    "#2b2523"
    ],
    [
-    "fox fur",
-    "#b46a38"
+    "ember red",
+    "#e2401f"
    ],
    [
-    "dark wool",
-    "#35302e"
+    "ash grey",
+    "#a39b94"
    ]
   ],
-  "kit": "a broad two-handed great axe with one wide, plain steel blade, a worn ash haft and a grip bound in dark hide",
-  "variant": "broad great axe",
+  "kit": "a broad two-handed great axe with one wide black crescent blade, its cracked runes smouldering ember-red, on a charred ash haft",
+  "variant": "crescent-bladed rune great axe",
   "work": "Mining: breaks and hauls building stone at the quarry face",
   "heritage": "korean",
   "skin": "fair",

@@ -4,9 +4,9 @@
   "group": "magic-unorthodox",
   "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
   "id": "magic-unorthodox-1",
-  "name": "Elf bass-lute spellplayer",
+  "name": "Elf spoon-and-boulder mind mage",
   "archetypeFamily": "cool guy",
-  "twist": "An easy, unhurried elf whose enchanted bass lute shakes walls while he hardly moves.",
+  "twist": "An easy, unhurried elf mind mage who rests two fingers on his temple and moves boulders without getting up.",
   "personality": "relaxed, confident, unhurried, quietly charming",
   "expression": "half-lidded eyes and a slow, lazy half-smile",
   "face": "a handsome adult elf face with fair skin, pointed ears with small silver hoops, a loose full copper mane falling past the shoulders, half-lidded rose eyes, a long straight nose, a strong smooth jaw and full lips",
@@ -16,15 +16,15 @@
   "heightCm": 187,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "cutouts",
-  "clothes": "a deep indigo one-shouldered stage tunic cut away over the ribs on both sides, leaving one shoulder, half the chest and the flanks bare, fine silver chains linking the cut edges, narrow black trousers, a silver-buckled belt and soft black ankle boots with bright rose stitching",
+  "clothingSubtype": "cutouts, open-chested mage's coat",
+  "clothes": "a sleeveless deep indigo mage's long coat with a high stiff collar, cut away over the ribs on both sides and open down the front over his bare chest and abs, fine silver chains linking the cut edges, a slim silver circlet across the brow, a wide bright rose sash, narrow indigo trousers and soft grey ankle boots",
   "palette": [
    [
     "deep indigo",
     "#2d2f78"
    ],
    [
-    "chain silver",
+    "circlet silver",
     "#c4cad3"
    ],
    [
@@ -32,9 +32,9 @@
     "#f04f86"
    ]
   ],
-  "kit": "an enchanted long-necked bass lute of dark indigo wood with silver pegs and thick strings that glow rose, giving off low ripples of rose light",
-  "variant": "enchanted bass lute",
-  "work": "Artistry: plays slow evening music for the company and its guests in the tavern"
+  "kit": "a ring of floating grey stones and bent silver spoons, each wrapped in a thin glow of rose light",
+  "variant": "floating stones and spoons",
+  "work": "Artistry: performs mind tricks in the tavern, floating cups, spoons and stools above the delighted guests"
  },
  {
   "kind": "merc",

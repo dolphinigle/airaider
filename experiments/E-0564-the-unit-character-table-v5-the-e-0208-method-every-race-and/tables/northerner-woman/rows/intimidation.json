@@ -199,9 +199,9 @@
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-6",
-  "name": "Nordic velvet-voiced warden",
+  "name": "Nordic red-gloved inquisitor",
   "archetypeFamily": "schemer",
-  "twist": "A sweetly smiling Nordic warden who knows every prisoner's weakness and never needs a whip.",
+  "twist": "A sweetly smiling Nordic inquisitor in red gloves who opens her heavy book and already knows what you will confess.",
   "personality": "sweet-mannered, calculating, patient, perceptive",
   "expression": "a sweet, gentle smile with watchful eyes",
   "face": "a Nordic face with fair skin, soft full cheeks over high cheekbones, a small straight nose and rosy, gently curved lips; pale rose-gold hair swept into a loose side roll, with a few strands at the neck; calm grey-green eyes",
@@ -210,25 +210,25 @@
   "mark": "",
   "heightCm": 170,
   "clothingFamily": "revealing",
-  "clothingSubtype": "off-shoulder gown with a deep neckline",
-  "clothes": "a floor-length dusty teal damask gown with a deep neckline edged in cream lace and bare shoulders; a boned mulberry corset waist laced at the back; fitted elbow sleeves ending in falls of cream lace; a silver key chatelaine at the waist; mulberry heeled shoes",
+  "clothingSubtype": "off-shoulder gown with a deep neckline and long gloves",
+  "clothes": "a floor-length iron-grey wool gown fitted close to the hips, its deep square neckline edged in cream lace and its shoulders bare, a stiff boned bodice buttoned in silver, a short iron-grey half-cape fastened low across the upper arms, long blood-red leather gloves to above the elbow, a red leather belt with a silver key chatelaine, and red heeled shoes",
   "palette": [
    [
-    "dusty teal",
-    "#4f8787"
+    "iron grey",
+    "#5b616b"
+   ],
+   [
+    "glove red",
+    "#c01f2e"
    ],
    [
     "cream lace",
     "#f3e8d6"
-   ],
-   [
-    "mulberry",
-    "#7a2348"
    ]
   ],
-  "kit": "a thick prison register with a blank mulberry leather cover and a chatelaine of silver cell keys",
-  "variant": "register and keys",
-  "work": "Intimidation: warden serving as thrall master, questioning captives softly and using their weaknesses to win obedience",
+  "kit": "a heavy iron-clasped book bound in blank red leather, a slim grey quill and a ring of silver cell keys",
+  "variant": "iron-clasped book and red gloves",
+  "work": "Intimidation: serves as thrall master, questioning captives softly over her open book until they obey",
   "heritage": "nordic",
   "skin": "fair",
   "dress": "western"

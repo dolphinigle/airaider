@@ -154,22 +154,23 @@
  },
  {
   "id": "polearm-1",
-  "plan": "Blushing halberdier stands proud at his lady's door",
+  "plan": "Shy reaper offering his hand at the last door",
   "kind": "attitude",
   "shape": "power stance",
   "low": false,
   "eyes": "viewer",
-  "pose": "He stands tall on guard, halberd upright beside him and a fist over his heart, blushing faintly, eyes on the viewer.",
-  "place": "Quiet morning light, before a carved oak door in a castle hallway.",
-  "out": "closed mirror-polished silver full plate shut over chest and belly, a sleeveless sky-blue surcoat with navy trim, navy-edged pauldrons, silver gauntlets and greaves, an open-faced helm with a sky-blue plume",
-  "kit": "a silver ceremonial halberd with a sky-blue tassel",
-  "look": "light grey fur, white muzzle and cheeks, white inner ears, calm sky-blue eyes, dark grey brows, a pink blush across the nose",
+  "pose": "He stands tall before the last door, scythe upright, holding out a gauntleted hand to guide us, blushing dutifully, eyes on the viewer.",
+  "place": "At misty twilight, before a giant lone stone door in a field of white flowers.",
+  "out": "a deep raven-black hood with ear openings, a heavy ragged black mantle lined in pale sky-blue, a blackened steel scale cuirass, closed armour shut over chest and belly, bare furry upper arms, steel gauntlets, a belt with a silver key clasp, black trousers, greaves",
+  "kit": "a great silver-bladed war scythe with a pale-blue lantern",
+  "look": "wolf, light grey fur, white muzzle, short sleek crown fur, sky-blue eyes, tall upright ears with white inner fur, a pink blush across the nose",
   "faces": [
-   "a composed, dutiful look",
-   "a shy, blushing smile",
-   "a stern, set jaw",
-   "a flustered, deep blush"
-  ]
+   "formal calm, a faint blush",
+   "a bashful smile, ears tipping",
+   "a stern muzzle, ears flat",
+   "ears bolt upright, deep blush"
+  ],
+  "ears": ""
  },
  {
   "id": "single-weapon-2",
@@ -211,22 +212,23 @@
  },
  {
   "id": "two-handed-graceful-4",
-  "plan": "Calm commander signals the charge from a rearing horse",
+  "plan": "Chained black blade sweeping a ring of violet smoke",
   "kind": "movement",
-  "shape": "thrust",
+  "shape": "side swing",
   "low": false,
   "eyes": "viewer",
-  "pose": "He rides a rearing black horse, thrusting his longsword forward to signal the charge, cape streaming, smiling faintly at the viewer",
-  "place": "On a clear moonlit night, on a high grassy ridge above distant enemy campfires.",
-  "out": "slim moon-silver full plate closed over chest and belly, with fluted ridges, small pointed pauldrons, slender gauntlets, long pointed steel shoes, black joint padding, a black sword belt, a long black cape lined in vivid violet",
-  "kit": "a slim silver longsword, violet grip, black scabbard",
-  "look": "midnight-black fur, charcoal muzzle, chest and belly, pale gold eyes, a white streak through one brow, silky white hair swept to one side",
+  "pose": "He sweeps the chained black sword in one huge slash, violet smoke streaming round him, faintly smiling, relaxed eyes on the viewer.",
+  "place": "On a windy night, under a crescent moon, in a wide field of silver grass.",
+  "out": "a long moon-silver coat with a high collar, open over his bare furry chest and hard stomach, the right sleeve cut away, a black iron vambrace wound in dark chain, a silver left pauldron, a wide violet sash, black trousers, tall black boots",
+  "kit": "a long black two-handed sword chained to his vambrace",
+  "look": "wolf, midnight-black fur, charcoal muzzle, chest and belly, silky white jaw-length hair swept to one side, pale gold eyes, a white streak through one brow",
   "faces": [
-   "a relaxed, knowing look",
-   "the faintest warm smile",
-   "a quiet, chilling stare",
-   "one brow slightly lifted"
-  ]
+   "a relaxed, heavy-lidded calm",
+   "the faintest knowing smile",
+   "a silent, gold-eyed chill",
+   "ears forward, eyes fully open"
+  ],
+  "ears": ""
  },
  {
   "id": "unarmed-4",

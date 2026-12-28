@@ -1,0 +1,18 @@
+"""Six more death knights, mercs only (the designer: "in particular death knight should be more frequent because its a cool concept", "(not on thralls though)"). ROUND=dk -> dk/cast.json"""
+import os; os.environ['ROUND'] = 'dk'
+from cast import *
+FIRST = [x for f in ('cast.json', 'mercs/cast.json', 'mercs2/cast.json') for x in J(f'{ROOT}/{f}')]; taken = {i for f in glob.glob(ROOT + '/rows/*.json') + glob.glob(ROOT + '/mercs*/rows/*.json') for i in J(f)}
+sh = {tuple(k) for o in O if o['occ'] in ('shapeshifter', 'dragon rider') for k in o['ids']}; hold = {tuple(k) for q in F.values() if q['classic'] >= 2 and q['n'] <= 14 for k in q['ids']}
+ST = re.compile(r'/(?:two-handed|polearm|single-weapon|dual-wield|weapon-and-shield|melee-unorthodox|dark|frost|blood|spirit)')
+L = [k for k in A if kind(k) == 'merc' and not drawn(k) and k[1] not in taken and k not in sh and k not in hold and ST.search(k[1])]; random.Random(44).shuffle(L)
+NOTE = 'black or frost-pale plate, a rune weapon, a cold blue (or pale green, violet, ember-red) ghost fire, a fallen realm; a different suit, helm, weapon and fire for each'
+if __name__ == '__main__':
+    print(len(L), 'read', flush=True); had = [x for x in FIRST if x['job'] == 'death knight']
+    SY = 'You cast a medieval-fantasy mercenary-company game: hundreds of finished mercenaries, each with a body, a face, a temper and a fighting style that stay as they are. You find the people who ought to have been a classic role-playing-game job all along.'
+    msg = 'THE JOB: death knight, the grim fallen knight of role-playing games. Players love it, and there should be more of them: six new ones. How a player knows it: ' + NOTE + '\n\nTHE DEATH KNIGHTS THERE ARE; each new one is clearly another person with another story:\n' + '\n'.join(f"{x['id']} | {x['becomes']}" for x in had) + '\n\nOTHERS WHOSE LOOK IS TAKEN:\n' + '\n'.join(f"{x['job']} | {x['becomes']}" for x in FIRST if x['job'] in ('dark lord', 'reaper', 'fallen paladin', 'rune knight', 'cursed swordsman')) + '\n\nTHE MERCS: id | name | temper family | body | who they are | what they carry\n' + '\n'.join(f"{k[1]} | {R[k]['name']} | {R[k]['archetypeFamily']} | {R[k]['body']} | {R[k]['twist'][:120]} | {R[k]['kit'][:70]}" for k in L) + '''\n\nCast six: three men and three women, six different races or peoples, none twice, at most two with the same fighting style. Most death knights brood, are silent, cold or haunted; one of the six may surprise. Two of the men are huge and muscular ("bara"); the women powerful or shapely. Prefer people whose present trade is the most ordinary or the most repeated; leave a person who is already special as they are. The id shows race, gender and style, and the style stays.
+Reply with one JSON object on ONE line for each: {"job": "death knight", "sex": "man|woman", "id": "...", "why": "in 5 to 15 words, why this person", "becomes": "the new person in one plain sentence, 12 to 25 words, the way the 'who they are' lines are written; with their own story and their own fire"}.'''
+    ids = {k[1] for k in L}
+    def go():
+        q = [json.loads(l) for l in P.ask(SY, msg, effort='medium', writes=False)[0].split('\n') if l.strip().startswith('{')]; assert len(q) == 6 and all(x['id'] in ids and x['sex'] == x['id'].split('/')[0].split('-')[1] for x in q), 'id'; assert len({x['id'].split('/')[0] for x in q}) == 6 and sum(x['sex'] == 'man' for x in q) == 3, 'spread'; return q
+    q = P.tries(go, 'cast dk'); [x.update(note=NOTE) for x in q]; json.dump(q, open(ME + '/cast.json', 'w'), indent=0, ensure_ascii=False); [json.dump([], open(f'{ME}/{f}.json', 'w')) for f in ('trades', 'bells')]
+    for x in q: print(f"{x['id']} | {x['becomes']} | {x['why']}")

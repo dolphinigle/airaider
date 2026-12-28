@@ -116,9 +116,9 @@
   "group": "leadership",
   "job": "Leadership (work skill)",
   "id": "leadership-4",
-  "name": "Wolfkin hearthside recruiter",
+  "name": "Wolfkin hearthside guild master",
   "archetypeFamily": "daddy",
-  "twist": "A fatherly wolfkin recruiter who welcomes every newcomer with a warm meal and a kind ear.",
+  "twist": "A fatherly wolfkin guild master in a great fur-collared coat who hands out quest scrolls with hot stew and waits up for every party.",
   "personality": "fatherly, caring, unhurried, flirtatious",
   "expression": "warm crinkle-eyed smile, slightly worried brows",
   "face": "a friendly, handsome adult Saint Bernard's face, lean and well proportioned, with russet fur, a deep white muzzle, soft russet drop ears, a blunt nose, gentle honey-brown eyes with laugh creases; soft brown hair growing out of his crown fur, combed back into a short low tail with one lock falling loose",
@@ -127,13 +127,9 @@
   "heightCm": 191,
   "bulge": "none",
   "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "long greatcoat with winter knits",
-  "clothes": "a roomy camel wool greatcoat falling to the ankles, with a wide turned-down collar and big horn buttons, a chunky forest-berry knitted scarf wound twice round the neck, a loose cloud-white wool shirt beneath, full camel-brown trousers, soft cloud-grey felt boots, a spare pair of rolled berry socks peeking from one deep pocket",
+  "clothingSubtype": "guild master's fur-collared greatcoat",
+  "clothes": "a great forest-berry wool coat falling to the ankles, with a huge cloud-white fur collar spread over both shoulders, deep cuffs and big horn buttons; a round brass guild medal on a short ribbon at the chest, a camel knitted waistcoat stretched over his full belly, a loose cream shirt, full camel trousers, a wide leather belt with a big ring of keys, and soft brown boots",
   "palette": [
-   [
-    "camel",
-    "#c39a62"
-   ],
    [
     "forest berry",
     "#8a2f4a"
@@ -141,11 +137,15 @@
    [
     "cloud",
     "#e9ebea"
+   ],
+   [
+    "camel",
+    "#c39a62"
    ]
   ],
-  "kit": "a thick enlistment ledger with a blank leather cover, a quill tucked in its strap, and a steaming clay mug",
-  "variant": "enlistment ledger",
-  "work": "Leadership: interviews newcomers over supper and signs them on",
+  "kit": "an armful of rolled quest scrolls with plain wax seals, and a steaming clay bowl of stew",
+  "variant": "quest scrolls and guild keys",
+  "work": "Leadership: recruiter, welcomes newcomers over supper, signs them on and matches them to their first quests",
   "mark": ""
  },
  {

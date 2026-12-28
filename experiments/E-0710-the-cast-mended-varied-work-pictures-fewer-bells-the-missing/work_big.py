@@ -7,7 +7,8 @@ for f in glob.glob(ME + '/lines/*.json'):
     for x in J(f): WA.A[KEY[x['id']]] = {**WA.A[KEY[x['id']]], **{k: v for k, v in x.items() if k != 'id'}}
 G = collections.defaultdict(list)
 for i in sorted(BIG): t = WA.trade(KEY[i]); G[t if t in WA.BUILD else 'job'].append(KEY[i])
-B = [(t, 90, L) for t, L in G.items()]; print({t: len(L) for t, _, L in B}, flush=True)
+have = {x['id'] for f in glob.glob(WA.ME + '/work/*.json') for x in J(f)}; nr = 90 + len(glob.glob(WA.ME + '/work/job-9*.json')) if have else 90   # who was left out comes in a file of its own
+B = [(t, nr, [k for k in L if k[1] not in have]) for t, L in G.items()]; B = [b for b in B if b[2]]; print({t: len(L) for t, _, L in B}, flush=True)
 def safe(b):
     try: WA.one(b)
     except BaseException as e: print('FAILED', b[:2], repr(e)[:300], flush=True)

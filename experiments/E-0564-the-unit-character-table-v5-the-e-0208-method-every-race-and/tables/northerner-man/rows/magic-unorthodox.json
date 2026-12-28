@@ -128,10 +128,10 @@
   "group": "magic-unorthodox",
   "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
   "id": "magic-unorthodox-4",
-  "name": "Nordic spell-weaver sage",
+  "name": "Nordic floating-book archmage",
   "archetypeFamily": "ancient sage",
-  "twist": "An ancient Nordic who weaves spells into tapestry and is happy to explain each thread.",
-  "personality": "wise, patient, kindly, talkative",
+  "twist": "An ancient Nordic archmage in a long rich robe who has outlived nine kings and still argues with his floating books.",
+  "personality": "wise, patient, kindly, talkative, stubborn",
   "expression": "warm, knowing smile",
   "face": "a handsome older Nordic face with pale, finely lined skin, a long straight nose, deep-set eyes and high cheekbones; silver hair cropped short; a neatly trimmed white beard; wise, clear grey eyes under thick silver brows",
   "body": "mature",
@@ -140,25 +140,25 @@
   "heightCm": 180,
   "bulge": "none",
   "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "gown with a tapestry poncho",
-  "clothes": "a heavy fringed tapestry poncho woven in olive-gold and loom-violet leaf patterns, reaching the hips, over a narrow ankle-length pale-rose gown with long fitted sleeves, a slim silver leaf brooch at the neck, a braided violet cord belt, soft olive-brown leather shoes",
+  "clothingSubtype": "long velvet archmage's robe with a fur collar",
+  "clothes": "a long, rich archmage's robe of loom-violet velvet falling to the floor, broad olive-gold brocade bands down the front and round the wide sleeves, a deep shoulder collar of silver-white fur closed with a silver leaf brooch, a pale rose silk under-robe showing at the neck and wrists, a heavy gold-stitched belt with a book clasp, and soft olive-brown leather shoes",
   "palette": [
-   [
-    "tapestry olive-gold",
-    "#8a7a1e"
-   ],
    [
     "loom violet",
     "#5b3fa0"
+   ],
+   [
+    "brocade olive-gold",
+    "#a08a2a"
    ],
    [
     "pale rose",
     "#f0cdd0"
    ]
   ],
-  "kit": "a small wooden hand loom strung with glowing violet and olive-gold threads, with a carved shuttle and a half-woven picture tapestry that holds a spell",
-  "variant": "spell-weaving hand loom",
-  "work": "Lore: curator of the old tapestries, explaining their pictured histories to visitors",
+  "kit": "a carved ash staff with a crackling violet crystal, and four old leather-bound spellbooks floating open in the air",
+  "variant": "floating spellbooks and crackling staff",
+  "work": "Lore: curator of the old books and tapestries, explaining their histories to visitors",
   "heritage": "nordic",
   "skin": "pale",
   "dress": "elven",

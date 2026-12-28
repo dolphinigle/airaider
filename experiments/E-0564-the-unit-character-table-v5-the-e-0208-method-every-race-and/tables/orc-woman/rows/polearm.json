@@ -112,9 +112,9 @@
   "group": "polearm",
   "job": "Polearm (Melee fighting style)",
   "id": "polearm-4",
-  "name": "Orc war-bill tournament champion",
+  "name": "Orc long-spear amazon",
   "archetypeFamily": "rival",
-  "twist": "A fierce orc champion who trains with her hooked bill until no rival can match her.",
+  "twist": "A fierce orc amazon with strong bare shoulders who trains with her long spear until no rival tribe can match her.",
   "personality": "competitive, proud, disciplined, fearless",
   "expression": "a sharp, challenging smirk with a fixed stare",
   "face": "a striking adult orc face with vivid green skin, long pointed ears and slim, sharp white tusks; a defined jaw, a narrow high-bridged nose, strong straight white brows over deep blue eyes; pure white hair pulled back into one tight, high braid that falls to her waist",
@@ -122,25 +122,25 @@
   "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and firm, trained thighs, smooth vivid green skin",
   "mark": "",
   "heightCm": 173,
-  "clothingFamily": "skintight",
-  "clothingSubtype": "halved corset-jacket with riding breeches",
-  "clothes": "a boned tournament corset-jacket split down the middle into one scarlet half and one white half, laced tight up the back with deep cobalt cord, with a low stand collar, tight sleeves in the opposite colours and a pointed hip-length hem, over snug plain white riding breeches, a small white-enamelled steel guard on the left shoulder, cobalt gloves and knee-high cobalt boots",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered short battle tunic",
+  "clothes": "a short tourney-scarlet battle tunic pinned on one shoulder with a round bronze brooch, leaving the other shoulder and both arms bare, a firm moulded bronze-studded leather bodice, a pleated skirt to mid-thigh split at one hip over fitted white shorts, a deep cobalt sash, a bronze band on each upper arm, bronze greaves on bare legs and laced sandals",
   "palette": [
    [
     "tourney scarlet",
     "#e0262b"
    ],
    [
-    "pure white",
-    "#fafafa"
+    "warm bronze",
+    "#b9803a"
    ],
    [
     "deep cobalt",
     "#123f8c"
    ]
   ],
-  "kit": "a war bill with a hooked steel blade, a top spike and a short back spur on a cobalt-painted shaft",
-  "variant": "hooked war bill",
+  "kit": "a long ash spear with a broad leaf-shaped bronze head, a bronze butt spike and a cobalt-wrapped grip",
+  "variant": "long bronze spear",
   "work": "Athletics: chopping and splitting logs for the Work Yard's timber stacks"
  }
 ]

@@ -324,22 +324,23 @@
  },
  {
   "id": "leadership-4",
-  "plan": "Fatherly recruiter leans over supper, offering you a mug",
-  "kind": "attitude",
-  "shape": "lean",
+  "plan": "Hurrying into the snow with your hot stew",
+  "kind": "movement",
+  "shape": "walk",
   "low": false,
   "eyes": "viewer",
-  "pose": "He leans across the supper table, holding out a steaming mug, the thick ledger under his arm, smiling warmly at the viewer.",
-  "place": "On a cold autumn evening, in a farmhouse kitchen with a stew pot over the fire.",
-  "out": "a roomy ankle-length camel wool greatcoat with horn buttons, a chunky berry-red knitted scarf, a loose white wool shirt, full camel-brown trousers and soft grey felt boots",
-  "kit": "a thick leather ledger, a quill, a clay mug",
-  "look": "russet fur, white muzzle, chest and belly, thick cheek ruffs, soft brown hair in a low tail, honey-brown eyes with laugh creases",
+  "pose": "He hurries out through the snow, steaming stew held out to us, quest scrolls spilling from his arm, smiling with relief at the viewer.",
+  "place": "Late on a snowy night, before the glowing open door of a timber guild house.",
+  "out": "a great forest-berry wool coat falling to the ankles with a huge cloud-white fur collar and horn buttons, a round brass medal, a camel knitted waistcoat over a cream shirt, full camel trousers, a wide belt with keys, soft brown boots",
+  "kit": "an armful of rolled quest scrolls, a steaming clay stew bowl",
+  "look": "a Saint Bernard with russet fur, a white muzzle, chest and belly, soft russet drop ears, honey-brown eyes, soft brown hair in a short low tail",
   "faces": [
-   "a kind, listening look",
-   "a warm, crinkle-eyed smile",
-   "a stern, disappointed frown",
-   "a worried, fatherly gasp"
-  ]
+   "crinkled eyes, slightly worried brows",
+   "a jowly, tail-wagging beam",
+   "a deep, disappointed fatherly frown",
+   "drop ears lifted, muzzle open"
+  ],
+  "ears": ""
  },
  {
   "id": "mining-3",

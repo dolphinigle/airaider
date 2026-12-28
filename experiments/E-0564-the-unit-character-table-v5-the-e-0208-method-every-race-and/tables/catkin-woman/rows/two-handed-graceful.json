@@ -40,9 +40,9 @@
   "group": "two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style)",
   "id": "two-handed-graceful-2",
-  "name": "Catkin temple-sweeper scimitar fighter",
+  "name": "Catkin temple-step sword immortal",
   "archetypeFamily": "dandere",
-  "twist": "A quiet catkin temple sweeper whose long scimitar moves as softly as her voice.",
+  "twist": "A quiet catkin sword immortal in white robes who still sweeps the temple steps while her long curved sword flies overhead.",
   "personality": "shy, gentle, observant, quietly brave",
   "expression": "a shy, soft look with a faint blush and closed lips",
   "face": "a gentle oval adult face with brown skin, a soft rounded nose, a small full mouth and fine straight brows; downturned lilac eyes with slit pupils; very long dusty-violet hair in a low tail tied with a moss-green ribbon, wispy strands at the temples; sand-coloured cat ears with pale tips",
@@ -50,25 +50,25 @@
   "bodyText": "tall and willowy with long legs, a narrow waist and light muscle in the arms and shoulders, even brown skin, a slim sand-coloured cat tail",
   "mark": "",
   "heightCm": 168,
-  "clothingFamily": "uniform, plain",
-  "clothingSubtype": "temple attendant's robe",
-  "clothes": "a long, loose temple attendant's robe in pale wisteria cotton, crossed at the front and falling to the ankles, its wide sleeves tied back to the elbow with deep moss cords; a broad ash-wood-brown cloth sash, a plain deep moss underskirt showing at the hem, simple wooden sandals; only the forearms and neck show",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "high-waisted immortal's robe with ribbon shawl",
+  "clothes": "a high-waisted white robe crossed neatly at the chest, its long pleated skirt falling to the ankles and fading to pale wisteria at the hem, long sleeves tied back to the elbow with deep moss cords; a wide deep moss sash knotted under the bust, a long wisteria gauze ribbon shawl floating around the arms, and simple wooden sandals",
   "palette": [
    [
-    "pale wisteria",
-    "#d6cdf2"
+    "petal white",
+    "#faf7fb"
    ],
    [
-    "ash wood",
-    "#b8a68e"
+    "pale wisteria",
+    "#cbbdf0"
    ],
    [
     "deep moss",
     "#37472b"
    ]
   ],
-  "kit": "a long two-handed scimitar with a broad, gently curved plain steel blade, a long ash-wood grip and a deep moss cord tied at the pommel",
-  "variant": "two-handed scimitar",
+  "kit": "a long two-handed scimitar with an ash-wood grip and moss cord, hovering in soft wisteria light, and a plain twig broom",
+  "variant": "flying two-handed scimitar",
   "work": "Tailoring: washes, presses and mends the company's robes and linens in the laundry"
  },
  {

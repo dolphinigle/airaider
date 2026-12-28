@@ -172,22 +172,23 @@
  },
  {
   "id": "spirit-unorthodox-2",
-  "plan": "writing a contract while its ghost waits",
-  "kind": "quiet",
-  "shape": "sit",
-  "low": true,
+  "plan": "Talisman priest sealing a ghost with one sword thrust",
+  "kind": "movement",
+  "shape": "thrust",
+  "low": false,
   "eyes": "viewer",
-  "pose": "She sits writing a contract with her glowing quill while a pale ghost waits politely behind her, smiling faintly, eyes on the viewer",
-  "place": "At the witching hour, on a stone tomb in a moonlit family crypt.",
-  "out": "a tight black wool jacket closed to the neck with ghost-green buttons, long narrow sleeves, a plum silk cravat, a long black pencil skirt to mid-calf, black stockings, low-heeled buckled shoes",
-  "kit": "a glowing bone quill and a case of plum-sealed scrolls",
-  "look": "pale olive skin, glossy black hair parted in the middle and drawn into a low knot, neat dark grey wolf ears, patient ghost-green eyes, plum lips",
+  "pose": "She lunges, thrusting her wooden sword through a yellow talisman into a howling pale ghost, smiling knowingly, eyes on the viewer.",
+  "place": "At midnight, in an abandoned wooden ancestral hall with rows of dusty coffins.",
+  "out": "a black silk priest's robe crossed high at the neck, falling to the ankles with side slits, long wide sleeves lined in talisman yellow, a broad yellow sash, a green cord with jade disc, slim black trousers, black cloth boots",
+  "kit": "a peach-wood sword, yellow talismans trailing green ghost-light",
+  "look": "pale olive skin, glossy black hair parted in the middle in a low knot at the nape, ghost-green eyes, pointed dark grey wolf ears, a flat square black cap",
   "faces": [
-   "a discreet, measuring gaze",
-   "a faint, deal-closed smile",
-   "a quiet, contract-breaking stare",
-   "one ear twitching, lips parted"
-  ]
+   "steady, measuring eyes",
+   "a faint, contract-won smile",
+   "a polite, razor-thin frown",
+   "ears pricked, eyes calculating"
+  ],
+  "ears": ""
  },
  {
   "id": "two-handed-graceful-3",

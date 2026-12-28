@@ -77,22 +77,23 @@
  },
  {
   "id": "faith-3",
-  "plan": "Praying by candlelight to her one beloved",
+  "plan": "Lovesick cultist whispers to her sleeping god's eye",
   "kind": "quiet",
   "shape": "kneel or crouch",
   "low": true,
   "eyes": "viewer",
-  "pose": "She kneels in prayer, holding her candelabrum close to her blushing cheek, smiling tenderly, her unblinking eyes fixed on the viewer.",
-  "place": "At midnight, in a small stone shrine crowded with melting candles.",
-  "out": "a loose, floor-length candle-white shrine robe with wide rose sleeves and front panels, closed round collar with garnet piping, garnet leather belt holding white candles, long white cloth gloves, rose slippers",
-  "kit": "a brass hand candelabrum with three rose-gold flames",
-  "look": "soft sage-green skin, smooth waist-long garnet-red hair with a centre parting, sheer rose half-veil, large rose eyes, garnet lips, slim tusks, light blush",
+  "pose": "She kneels, whispering tenderly to the glowing eye pendant cupped at her lips, blushing, her fixed stare on the viewer.",
+  "place": "At midnight, in a candlelit cave shrine before a giant sleeping stone face.",
+  "out": "a loose, floor-length deep garnet wool robe with a wide hood, closed high collar, wide rose-lined sleeves, stitched white closed eyes along the hem, a rose cord belt, white gloves, garnet slippers",
+  "kit": "a large golden eye pendant glowing rose, a curved knife",
+  "look": "soft sage-green skin, waist-long smooth garnet-red hair with a centre parting, a sheer rose half-veil over one side, rose eyes, slim neat little tusks",
   "faces": [
    "a tender, unblinking stare",
-   "a melting, adoring smile",
-   "a sweet smile, dead eyes",
-   "a trembling lip, pinned gaze"
-  ]
+   "a blushing, lovesick smile",
+   "a sweet smile, murderous eyes",
+   "a jealous, trembling gasp"
+  ],
+  "ears": ""
  },
  {
   "id": "firearm-4",

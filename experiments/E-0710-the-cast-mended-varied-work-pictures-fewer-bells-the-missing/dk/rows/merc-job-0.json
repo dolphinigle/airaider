@@ -1,0 +1,224 @@
+{
+"westerner-man/two-handed-heavy-1": {
+"kind": "merc",
+"job": "Two-handed heavy (Melee fighting style)",
+"id": "two-handed-heavy-1",
+"name": "European greatsword death knight",
+"archetypeFamily": "stoic warrior",
+"twist": "A silent European death knight who shut the gate on his own dying city and now carries its pale green fire on his greatsword.",
+"personality": "silent, steadfast, grim, patient, protective",
+"expression": "level, unreadable stare, mouth firmly closed",
+"face": "a European face with fair skin, a strong straight nose, a heavy square jaw and deep-set steady grey eyes under thick straight brows; short black hair brushed back, a dense black beard trimmed square",
+"body": "bara",
+"bodyText": "towering and massively muscled, very broad shoulders, thick chest and sculpted abs, powerful arms, fair skin",
+"mark": "",
+"heightCm": 189,
+"bulge": "none",
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "full plate, black with a gate-barred helm",
+"clothes": "massive black full plate with large square pauldrons, a high steel collar and heavy gauntlets, its edges trimmed in green-tarnished bronze and a barred castle gate embossed across the closed breastplate; an open-faced black great helm with a raised visor of thick gate bars; a long, tattered black cloak hanging from both shoulders; pale green light glowing in the seams of the armour",
+"palette": [
+[
+"gate black",
+"#1d2022"
+],
+[
+"pale green fire",
+"#a4f0b4"
+],
+[
+"tarnished bronze",
+"#5f7f6c"
+]
+],
+"kit": "an enormous wide-bladed black greatsword with a straight crossguard, deep-cut runes down the blade burning with pale green ghost fire",
+"variant": "wide-bladed rune greatsword",
+"work": "Mining: cuts and lifts building stone at the quarry",
+"heritage": "european",
+"skin": "fair",
+"dress": "western"
+},
+"southerner-man/weapon-and-shield-2": {
+"kind": "merc",
+"job": "Weapon and shield (Melee fighting style)",
+"id": "weapon-and-shield-2",
+"name": "Indian rune-shield death knight",
+"archetypeFamily": "kuudere",
+"twist": "A cold, expressionless Indian death knight whose kingdom drowned in one night, and whose rune sword and shield still burn deep violet.",
+"personality": "cold, quiet, steady, unflappable, loyal",
+"expression": "a calm, unreadable level stare",
+"face": "an Indian face, deep warm brown skin, short neat black hair, a full close-trimmed black beard, calm unreadable dark brown eyes under thick level brows, a strong straight nose, a broad square jaw",
+"body": "bara",
+"bodyText": "big bara build, heavy brown arms, a broad deep chest and sculpted abs, thick strong thighs",
+"mark": "",
+"heightCm": 185,
+"bulge": "none",
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "mail with mirror plates and a spiked dome helm",
+"clothes": "a knee-length coat of dark mail with short sleeves that bare his heavy brown forearms, four large tarnished-silver mirror plates engraved with waves and strapped over chest, sides and back; a spiked, domed silver helmet, open at the face, with a mail curtain falling to the shoulders; a wide sea-teal silk sash with a salt-faded hem, dark fitted trousers and silver shin guards",
+"palette": [
+[
+"tarnished silver",
+"#8d9499"
+],
+[
+"deep violet fire",
+"#7a35d6"
+],
+[
+"drowned teal",
+"#14474f"
+]
+],
+"kit": "a broad, straight Indian khanda sword and a round domed steel shield, both cut with runes that burn with deep violet ghost fire",
+"variant": "khanda rune sword and domed round shield",
+"work": "Athletics: splitting firewood and stacking logs in the work yard",
+"heritage": "indian",
+"skin": "brown",
+"dress": "northern"
+},
+"easterner-man/two-handed-heavy-3": {
+"kind": "merc",
+"job": "Two-handed heavy (Melee fighting style)",
+"id": "two-handed-heavy-3",
+"name": "Korean ember-axe death knight",
+"archetypeFamily": "jaded cynic",
+"twist": "A weary Korean death knight, raised by the enemy who burned his kingdom, whose rune axe smoulders ember-red and hungers for that master.",
+"personality": "weary, dry, blunt, vengeful, dependable",
+"expression": "a flat, bored look with a faint crooked smirk",
+"face": "a Korean face with fair skin, long and ruggedly handsome, a high-bridged nose, hollow cheeks, a strong unshaven jaw, heavy straight brows, one bored single-lidded brown eye, the right eye scarred shut under an old healed cut, shaggy dark grey hair falling round his ears",
+"body": "hunk",
+"bodyText": "hard, seasoned hunk build with broad shoulders, a solid chest and thick forearms, fair skin",
+"mark": "eye: right eye scarred shut under an old healed cut",
+"heightCm": 182,
+"bulge": "none",
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "Korean lamellar coat, scorched black",
+"clothes": "a long Korean lamellar coat of small soot-black iron plates laced in charred red cord, closed over the chest and split at the thighs, with layered plate shoulder guards and black iron forearm guards; a ragged ash-grey half cape over one shoulder, its hem singed; a plain iron browband across his forehead, dark padded trousers and iron-plated boots; a few plate edges glowing like embers",
+"palette": [
+[
+"soot black",
+"#2b2523"
+],
+[
+"ember red",
+"#e2401f"
+],
+[
+"ash grey",
+"#a39b94"
+]
+],
+"kit": "a broad two-handed great axe with one wide black crescent blade, its cracked runes smouldering ember-red, on a charred ash haft",
+"variant": "crescent-bladed rune great axe",
+"work": "Mining: breaks and hauls building stone at the quarry face",
+"heritage": "korean",
+"skin": "fair",
+"dress": "northern"
+},
+"catkin-woman/weapon-and-shield-3": {
+"kind": "merc",
+"job": "Weapon and shield (Melee fighting style)",
+"id": "weapon-and-shield-3",
+"name": "Catkin court death knight",
+"archetypeFamily": "blind loyalist",
+"twist": "An obedient catkin death knight who poisoned her lord's court at his command and still awaits new orders, her rune sword burning bone-white.",
+"personality": "devoted, obedient, earnest, unquestioning, proud",
+"expression": "an earnest, unwavering gaze with a small, proud set to her lips",
+"face": "a round-cheeked adult face with warm tawny skin, a soft square jaw, a short straight nose and full lips; wide dark gold eyes with slit pupils under straight dark brows; glossy dark brown hair cut sharp and straight at the jaw with a neat side part; tortoiseshell cat ears mottled black, ginger and cream, with cream inner fur",
+"body": "curvy",
+"bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth warm tawny skin, a long tortoiseshell tail mottled black and ginger",
+"mark": "",
+"heightCm": 166,
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "fluted courtly plate, frost-white, with a velvet skirt",
+"clothes": "elegant frost-white plate shaped close over bust and waist, with small fluted pauldrons, slim gauntlets and a high steel gorget; a narrow silver half-helm that frames her face and leaves her cat ears free; a heavy silver livery chain across the breastplate; a deep-wine velvet skirt split to mid-thigh over white plate leg armour and pointed steel shoes; a short wine velvet cape lined in black",
+"palette": [
+[
+"frost white",
+"#e4ebee"
+],
+[
+"poisoned wine",
+"#6e1734"
+],
+[
+"court silver",
+"#aeb4c2"
+]
+],
+"kit": "a slender straight arming sword with runes burning bone-white, and a round white steel shield bearing a wine-red goblet",
+"variant": "rune arming sword and round steel shield",
+"work": "Smithing: scours, oils and refits the household's mail and helmets in the armoury"
+},
+"orc-woman/dual-wield-4": {
+"kind": "merc",
+"job": "Dual wield (Melee fighting style)",
+"id": "dual-wield-4",
+"name": "Orc sword-and-axe death knight",
+"archetypeFamily": "stoic warrior",
+"twist": "A grim orc death knight who buried her whole clan, then rose from the earth beside them with sword and axe burning sulphur-yellow.",
+"personality": "grim, steady, quiet, protective",
+"expression": "a calm, level gaze, mouth closed and firm",
+"face": "dark moss-green skin, a broad, handsome adult face with heavy cheekbones and a strong high-bridged nose, deep-set grey-green eyes under straight brows, long smooth tusks each capped with a copper band, pointed ears, dark red hair centre-parted into twin war braids bound with copper wire",
+"body": "voluptuous",
+"bodyText": "a tall, powerful frame with a very full bust, wide hips and soft strong thighs, dark moss-green skin, thick muscled shoulders and arms",
+"mark": "",
+"heightCm": 187,
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "sleeveless banded iron cuirass with a bone-cheeked helm",
+"clothes": "a sleeveless cuirass of broad, overlapping black iron bands closed high at the throat, baring her muscled green shoulders and upper arms; a rounded iron half-helm with a short nose guard and two curved bone cheek plates; heavy iron bracers, a wide belt hung with her clan's carved bone tokens, a long, ragged peat-brown wool skirt split to mid-thigh over black leggings, and iron-capped fur boots",
+"palette": [
+[
+"peat brown",
+"#5a4030"
+],
+[
+"sulphur yellow",
+"#e8dc3a"
+],
+[
+"pitted iron",
+"#45443f"
+]
+],
+"kit": "a broad, notched black iron sword and a one-handed bearded axe, the runes on both burning with sulphur-yellow ghost fire",
+"variant": "rune sword and bearded rune axe",
+"work": "Animal handling: feeds, waters and brushes down the caravan's oxen and pack horses"
+},
+"dragonkin-woman/single-weapon-2": {
+"kind": "merc",
+"job": "Single weapon (Melee fighting style)",
+"id": "single-weapon-2",
+"name": "Dragonkin rune-hammer death knight",
+"archetypeFamily": "earnest hard worker",
+"twist": "A cheerful dragonkin death knight who died on patrol, never missed a shift and still guards her ruined kingdom's roads with a cold blue rune hammer.",
+"personality": "diligent, cheerful, sincere, dependable, eager",
+"expression": "a bright, determined look with a small honest smile",
+"face": "an open adult face with peach skin, warm cheeks, a straight nose, a firm rounded jaw and thick tidy brows; sincere hazel eyes; orange-brown hair in one practical braid down the back, with short loose strands at the forehead; tidy medium-length tawny horns curving back",
+"body": "curvy",
+"bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm working shoulders, peach skin, a thick tawny-orange dragon tail covered in broad matt scales",
+"mark": "",
+"heightCm": 171,
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "blue-black half-plate with a kettle helmet and patrol cape",
+"clothes": "well-kept blue-black half-plate: a rounded, closed breastplate over a dark quilted coat, layered shoulder plates rimmed with frost, plate forearm guards and round knee plates; a wide-brimmed steel kettle helmet with notches for her horns; a short, hooded midnight-blue patrol cape pinned with a small tower badge; a frayed dandelion-yellow sash knotted at the side, padded dark breeches and sturdy steel-shinned marching boots",
+"palette": [
+[
+"midnight steel",
+"#26344f"
+],
+[
+"cold blue fire",
+"#58c4f5"
+],
+[
+"faded dandelion",
+"#dfb93c"
+]
+],
+"kit": "a one-handed war hammer with a square blue-black steel head, a short back spike and runes burning with cold blue ghost fire",
+"variant": "one-handed rune war hammer",
+"work": "Crafting: turns and fits wooden tool handles, buckets and stools in the workshop"
+}
+}

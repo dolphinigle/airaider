@@ -148,10 +148,10 @@
   "group": "survival",
   "job": "Survival (work skill)",
   "id": "survival-5",
-  "name": "Elf hide tanner",
+  "name": "Elf dungeon delver",
   "archetypeFamily": "tomboy",
-  "twist": "A sporty elf tanner who tracks deer on foot and races anyone who will join her.",
-  "personality": "sporty, friendly, competitive, straightforward",
+  "twist": "A daring elf dungeon delver in a wide hat who races her rivals to every tomb and always climbs out first.",
+  "personality": "daring, sporty, friendly, competitive, straightforward",
   "expression": "wide, confident grin",
   "face": "an adult elf face with fair skin freckled across the nose and cheeks, pointed ears, a slightly upturned nose, defined cheekbones and a wide mouth; auburn hair in a short bob flipped outward at the ends; grinning green eyes under lively arched brows",
   "body": "curvy",
@@ -160,23 +160,23 @@
   "heightCm": 166,
   "clothingFamily": "revealing",
   "clothingSubtype": "midriff top over full-length bottoms",
-  "clothes": "a short sleeveless fox-red suede vest edged with birch-white fur and closed down the front with three wooden toggles, full-length heather-purple dyed hide trousers sitting low on the waist and fitted through the leg, a braided birch-white belt, a heather-purple cloth band on one wrist, flat fox-red suede shoes; her arms, shoulders and whole midriff are bare",
+  "clothes": "a wide-brimmed fox-brown felt hat with a teal band, a short sleeveless marigold canvas vest laced closed down the front over a bare midriff, full-length pine-teal climbing trousers fitted through the leg with leather knee patches, a broad fox-brown tool belt with pouches, fingerless leather gloves and sturdy laced ankle boots; her arms and shoulders are bare",
   "palette": [
    [
-    "fox red",
-    "#c65a2b"
+    "marigold canvas",
+    "#d99c33"
    ],
    [
-    "heather",
-    "#9a72ad"
+    "pine teal",
+    "#2a6a66"
    ],
    [
-    "birch",
-    "#dfe0d0"
+    "fox brown",
+    "#8a4b2a"
    ]
   ],
-  "kit": "a two-handled curved hide scraper and a small wooden stretching frame with a deer hide laced into it",
-  "variant": "two-handled hide scraper",
-  "work": "Survival: scrapes, stretches and tans deer hides at the tannery"
+  "kit": "a short lantern pole, a coil of climbing rope with an iron hook, a roll of trap tools and a bulging treasure sack",
+  "variant": "lantern pole and climbing rope",
+  "work": "Survival: climbs into the caves and ruins beyond the camp and brings back rare herbs, hides and buried finds"
  }
 ]

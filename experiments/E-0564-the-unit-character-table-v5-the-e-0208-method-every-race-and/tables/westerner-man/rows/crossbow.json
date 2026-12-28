@@ -44,9 +44,9 @@
   "group": "crossbow",
   "job": "Crossbow (Ranged fighting style)",
   "id": "crossbow-2",
-  "name": "European contract-killer crossbowman",
+  "name": "European witch hunter",
   "archetypeFamily": "heartless sellsword",
-  "twist": "A cold European contract killer who shoots a folding crossbow and forgets the face at once.",
+  "twist": "A cold European witch hunter in a tall buckled hat who fires silver bolts, collects his fee and forgets the face.",
   "personality": "cold, quiet, efficient, detached",
   "expression": "a flat, half-lidded stare with no smile",
   "face": "a strikingly handsome adult European face with pale skin, a sharp jaw, a narrow high-bridged nose and thin lips; short black hair with a long side fringe falling over one eye, straight dark brows, cold grey eyes, clean-shaven",
@@ -55,25 +55,25 @@
   "mark": "",
   "heightCm": 181,
   "bulge": "none",
-  "clothingFamily": "armored, light",
-  "clothingSubtype": "assassin's leather armour, long-sleeved with narrow ribbed plates, eastern dress",
-  "clothes": "black-green leather armour in an Eastern assassin's cut, narrow hardened-leather ribs running level across the chest and belly and fitted to every line of his torso, buckled shut down the right side, each rib edged with a thin line of cyan cord, a high stiff collar, long close leather sleeves with ribbed forearm guards, a fog-violet sash wound flat at the waist, close black-green trousers with leather knee guards, fingerless gloves, soft split-toed boots",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long leather witch hunter's coat with a buckled hat",
+  "clothes": "a tall flat-topped bottle-green hat with a broad brim and a large silver buckle, a long bottle-green leather coat buttoned close over the chest and waist and flaring to the calf, a short shoulder cape, a high bone-white neckcloth, two crossed belts holding wooden stakes, black fitted breeches, black leather gloves and tall silver-buckled boots",
   "palette": [
    [
-    "storm black-green",
-    "#1f332e"
+    "bottle green",
+    "#20392f"
    ],
    [
-    "cord cyan",
-    "#4fc3cf"
+    "bolt silver",
+    "#bcc4cb"
    ],
    [
-    "fog violet",
-    "#9b93ad"
+    "bone white",
+    "#ebe4d2"
    ]
   ],
-  "kit": "a compact black wooden repeating crossbow with hinged folding bow arms and a bolt box on top, and a flat case of short bolts",
-  "variant": "folding repeating crossbow",
+  "kit": "a compact black repeating crossbow with folding bow arms, a case of silver bolts, wooden stakes and a small iron lantern",
+  "variant": "folding repeating crossbow with silver bolts",
   "work": "mining: cuts coal at the deep face and fills the carts",
   "heritage": "european",
   "skin": "fair",

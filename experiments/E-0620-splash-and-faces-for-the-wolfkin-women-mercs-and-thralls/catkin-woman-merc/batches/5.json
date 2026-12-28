@@ -324,22 +324,23 @@
  },
  {
   "id": "leadership-3",
-  "plan": "Enthroned, entrusting you with one golden castle key",
-  "kind": "attitude",
-  "shape": "sit",
-  "low": true,
+  "plan": "Sultana showering her desert city with gold",
+  "kind": "movement",
+  "shape": "throw",
+  "low": false,
   "eyes": "viewer",
-  "pose": "She sits enthroned in her high-backed chair, graciously holding out one golden key from her great ring, eyes on the viewer.",
-  "place": "At daybreak, in a stone castle linen hall with tall oak cupboards.",
-  "out": "a grand imperial-purple velvet gown with a gold-embroidered bodice, bare shoulders, tight long sleeves, heavy full skirt to the floor, white lace standing collar, gold choker, gold chain belt",
-  "kit": "a large gold ring of ornate castle keys",
-  "look": "fair rosy skin, deep violet hair piled high in coils with gold pins, one long loose curl, heavy-lidded gold slit eyes, plum lips, silver cat ears",
+  "pose": "She flings a great handful of gold coins from her balcony, mantle streaming, smiling coolly, her gold eyes on the viewer.",
+  "place": "On a bright, windy morning, high above a white-domed desert city.",
+  "out": "a structured royal-purple satin bodice cut straight below bare shoulders and embroidered in gold, a full purple silk skirt slit to mid-thigh, a wide gold coin girdle, a long sheer pearl mantle trailing from gold armlets, gold sandals",
+  "kit": "a jewelled curved sword in a purple velvet scabbard",
+  "look": "deep violet hair in an upsweep of gold-pinned coils, one long curl beside the neck, a pearl-white turban with amethyst and white feather, silver cat ears, fair rosy skin, gold slit-pupilled eyes",
   "faces": [
-   "cool, lowered lids",
-   "gracious, queenly half-smile",
-   "icy stare, chin raised",
-   "wide eyes, composure slipping"
-  ]
+   "lowered lids, gracious half-smile",
+   "a purring, plum-lipped smile",
+   "ears flat, an icy stare",
+   "ears straight up, pupils wide"
+  ],
+  "ears": ""
  },
  {
   "id": "mining-2",

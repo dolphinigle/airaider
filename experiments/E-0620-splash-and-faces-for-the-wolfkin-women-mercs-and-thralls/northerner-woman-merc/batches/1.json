@@ -172,22 +172,23 @@
  },
  {
   "id": "single-weapon-2",
-  "plan": "Leaving the saved village before morning",
-  "kind": "attitude",
-  "shape": "walk",
+  "plan": "Masked avenger knocking a soldier's sword flying at night",
+  "kind": "movement",
+  "shape": "side swing",
   "low": false,
   "eyes": "viewer",
-  "pose": "She walks away with her sheathed sword in hand, looking back over her shoulder, solemn and kind, her eyes on the viewer",
-  "place": "Before dawn, in mist, on a muddy road leaving a thatched village.",
-  "out": "a rain-grey wool travelling kaftan crossed closed at the front, long sleeves, falling to the ankles, a deep soft hood, a long maroon scarf, a maroon sash, dark grey trousers, black boots, fingerless gloves",
-  "kit": "a plain arming sword in an undecorated dark scabbard",
-  "look": "pale cool skin, long straight dark-ash hair, side-parted and falling past the chest from her hood, deep-set silver-grey eyes, straight dark brows",
+  "pose": "She slashes a soldier's sword out of his hand, her black cape sweeping round her, solemn and calm, eyes on the viewer.",
+  "place": "On a snowy night, in a village square of log houses lit by torches.",
+  "out": "a narrow black leather eye mask, a hooded black wool cape falling to the ankles, a rain-grey wool tunic closed to the neck with birch-white embroidery, long sleeves, a wide deep maroon sash, dark grey trousers, fingerless black gloves, black boots",
+  "kit": "a thin straight sword with a maroon grip, a black scabbard",
+  "look": "pale cool skin, long straight dark-ash hair parted at the side, falling past the chest from under her hood, solemn silver-grey eyes, pale lips",
   "faces": [
-   "face half turned away, eyes lowered",
-   "glancing back over collar, eyes warm",
-   "collar up, only hard eyes showing",
-   "caught leaving, brows up, cheeks pink"
-  ]
+   "a solemn, closed-lipped gaze",
+   "a quiet softening round the eyes",
+   "a hard, silent stare",
+   "eyes flashing behind the mask"
+  ],
+  "ears": ""
  },
  {
   "id": "spirit-unorthodox-3",

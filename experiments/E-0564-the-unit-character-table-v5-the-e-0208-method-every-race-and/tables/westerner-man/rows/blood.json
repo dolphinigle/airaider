@@ -4,11 +4,11 @@
   "group": "blood",
   "job": "Blood (Magic fighting style)",
   "id": "blood-1",
-  "name": "European blood-thread court physician",
+  "name": "European crimson-pendulum hypnotist",
   "archetypeFamily": "smiling schemer",
-  "twist": "A smiling European court physician whose crimson threads guide his patients' hearts and their decisions.",
+  "twist": "A smiling European hypnotist, physician to the court, who swings a crimson pendulum and leaves his patients agreeing with everything.",
   "personality": "charming, patient, observant, manipulative",
-  "expression": "a warm, knowing smile with half-lidded eyes",
+  "expression": "a warm, knowing smile with hooded, half-lidded eyes",
   "face": "a European face in his fifties, pale skin, smooth collar-length silver hair tucked behind the ears, hazel eyes with fine laugh lines, a long straight nose, high cheekbones, a clean-shaven narrow chin",
   "body": "mature",
   "bodyText": "trim, well-kept mature build, firm chest, narrow waist, long legs, pale skin",
@@ -16,24 +16,24 @@
   "heightCm": 179,
   "bulge": "none",
   "clothingFamily": "skintight",
-  "clothingSubtype": "laced corset-waistcoat with close hose",
-  "clothes": "antique-rose brocade waistcoat laced tight down the front to a narrow waist, over a close deep-teal shirt with a high stiff collar and slim sleeves, thread-crimson lacing and cuffs, skin-close deep-teal hose, polished low black shoes with silver buckles",
+  "clothingSubtype": "laced corset-waistcoat with velvet tailcoat",
+  "clothes": "a close-cut deep-teal velvet tailcoat with a high collar and crimson silk lining, open over an antique-rose brocade waistcoat laced tight to a narrow waist; a white silk cravat held by a round ruby pin, skin-close deep-teal hose, thin white gloves and polished black shoes with silver buckles",
   "palette": [
-   [
-    "antique rose",
-    "#b5737f"
-   ],
-   [
-    "thread crimson",
-    "#b01030"
-   ],
    [
     "deep teal",
     "#123f45"
+   ],
+   [
+    "pendulum crimson",
+    "#b01030"
+   ],
+   [
+    "antique rose",
+    "#b5737f"
    ]
   ],
-  "kit": "slim silver finger rings trailing glowing crimson puppet threads, a small flat physician's case",
-  "variant": "crimson puppet threads",
+  "kit": "a teardrop pendulum of glowing crimson glass on a fine silver chain, thin threads of red light curling from its tip",
+  "variant": "crimson blood-glass pendulum",
   "work": "Negotiation: brokers supply contracts and prices at the trading house",
   "heritage": "european",
   "skin": "fair",

@@ -172,22 +172,23 @@
  },
  {
   "id": "spirit-unorthodox-2",
-  "plan": "Spending one coin, a ghost knight charges out",
+  "plan": "Paying the angry ghosts in their own coins",
   "kind": "movement",
-  "shape": "cast",
+  "shape": "throw",
   "low": false,
   "eyes": "viewer",
-  "pose": "She flicks a grave coin into the air and a huge pale-green ghost knight bursts from it, her cool stare on the viewer.",
-  "place": "On a moonless night, in low mist, in a sunken graveyard of leaning headstones.",
-  "out": "a sleeveless dark blue satin bodice closed at the throat by a stiff grave-moss collar, a matching narrow satin skirt falling to the ankles, a slim moss leather belt with pouches, pointed black heeled boots",
-  "kit": "large blank gold grave coins leaking pale-green ghost smoke",
-  "look": "ashen brown skin, short sleek black hair side-parted and combed flat, cold pale-green slit-pupilled eyes, dark lips, straight dark horns ringed with gold coins",
+  "pose": "She flings a sweep of smoking gold coins at the rising ghosts, spade on her shoulder, her cool stare fixed on the viewer.",
+  "place": "On a foggy night, at the opened stone barrow of a dead king.",
+  "out": "a sleeveless moss-green leather coat-dress closed to the high stiff collar with dull gold buttons, its long skirt split over tight bruised-blue breeches, a tarnished gold crown, looted rings over black gloves, a coin-pouch belt, tall muddy black boots",
+  "kit": "a narrow iron spade, a black ghost-light lantern, smoking gold coins",
+  "look": "short sleek black hair, side-parted and combed flat, straight dark horns ringed with gold coins, ashen brown skin, pale-green slit-pupilled eyes, dark-painted lips",
   "faces": [
-   "one eye shut, the other appraising",
-   "brows lifted, thin satisfied smile",
-   "pleasant shopkeeper's smile, dead eyes",
-   "lips stopped mid-count, eyes flicked upward"
-  ]
+   "a cold, price-weighing stare",
+   "one lip corner drily lifted",
+   "a flat, pitiless glare",
+   "slit pupils widening, lips tight"
+  ],
+  "ears": ""
  },
  {
   "id": "two-handed-graceful-3",

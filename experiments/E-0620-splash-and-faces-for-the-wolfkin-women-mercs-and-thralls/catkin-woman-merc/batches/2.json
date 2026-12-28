@@ -96,22 +96,23 @@
  },
  {
   "id": "firearm-3",
-  "plan": "Smoking pistol up, palm out for payment",
+  "plan": "Lounging on the robbed coach, waiting for her thanks",
   "kind": "attitude",
-  "shape": "power stance",
-  "low": false,
+  "shape": "sit",
+  "low": true,
   "eyes": "viewer",
-  "pose": "She rests one smoking pearl pistol against her shoulder and holds out an open palm for payment, smirking smugly at the viewer.",
-  "place": "In golden late afternoon, outside a timber trading post on a dusty road.",
-  "out": "a lilac satin corset jacket laced up the front, square neckline, long tight sleeves and short peplum, close pearl-white breeches, teal suede thigh boots, narrow teal pistol belt",
-  "kit": "two slim flintlock pistols with pearl handles, two teal holsters",
-  "look": "light brown skin, long silver-pink hair in a sleek side ponytail, upswept lilac eyes, rose lips, silver cat ears with grey spots, pearl earrings",
+  "pose": "She lounges cross-legged on the robbed coach's roof, one pearl pistol levelled at us, the other on her shoulder, smirking at the viewer.",
+  "place": "On a moonlit night, in thin mist, on a forest road beside a stopped wooden coach.",
+  "out": "a long deep teal riding coat worn open over a lilac satin corset with a square neckline, tight pearl-white breeches, high black thigh boots, a lilac half mask, a wide teal cocked hat with a white plume",
+  "kit": "two slim flintlock pistols with pearl handles, twin black holsters",
+  "look": "long silver-pink hair in a sleek side ponytail over one shoulder, silver cat ears with grey spots, light brown skin, lilac slit-pupilled eyes, pearl earrings",
   "faces": [
-   "one brow up, unimpressed",
-   "a smug, one-fanged smile",
-   "nose wrinkled, lips curled",
-   "an insulted, open-mouthed gasp"
-  ]
+   "a smug, one-fanged half-smile",
+   "a gloating, fang-baring grin",
+   "an insulted pout, ears flat",
+   "mouth agape, ears shot up"
+  ],
+  "ears": ""
  },
  {
   "id": "holy-4",

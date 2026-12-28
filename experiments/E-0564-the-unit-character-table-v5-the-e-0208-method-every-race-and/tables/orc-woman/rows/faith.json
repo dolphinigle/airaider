@@ -76,9 +76,9 @@
   "group": "faith",
   "job": "Faith (Spirit fighting style)",
   "id": "faith-3",
-  "name": "Orc candle-shrine keeper",
+  "name": "Orc sleeping-god cultist",
   "archetypeFamily": "yandere",
-  "twist": "A fervent orc shrine keeper who loves one chosen saint-knight and prays for nobody else.",
+  "twist": "A lovesick orc cultist in a hooded robe who whispers to her eye pendant and wants the sleeping god for herself.",
   "personality": "devoted, possessive, sweet-voiced, intense",
   "expression": "a tender smile, a fixed stare, a light blush",
   "face": "a beautiful heart-shaped adult orc face with soft sage-green skin, rounded cheekbones, a small straight nose, full garnet-tinted lips and slim, neat little tusks; large, heavy-lashed rose eyes with an unwavering stare; pointed ears; smooth garnet-red hair falling to the waist with a centre parting, a sheer rose half-veil pinned over one side of it",
@@ -86,10 +86,14 @@
   "bodyText": "a soft hourglass figure, a full bust, a clear waist, round hips, smooth arms, soft sage-green skin",
   "mark": "",
   "heightCm": 170,
-  "clothingFamily": "uniform, plain",
-  "clothingSubtype": "shrine keeper's robe",
-  "clothes": "a loose, floor-length shrine robe in candle white with wide altar-rose sleeves and front panels, a closed round collar with deep garnet piping, a garnet leather belt with loops holding slim white candles, long white cloth gloves, soft rose slippers, a sheer altar-rose half-veil",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded cultist's robe",
+  "clothes": "a loose, floor-length hooded robe in deep garnet wool, its wide hood framing her face and hair, wide sleeves lined in altar rose, a closed high collar, a border of stitched closed eyes in candle white along the hem and cuffs, a long rose cord wound twice round the waist, thin white gloves and soft garnet slippers",
   "palette": [
+   [
+    "deep garnet",
+    "#741b2c"
+   ],
    [
     "altar rose",
     "#e7a1b4"
@@ -97,14 +101,10 @@
    [
     "candle white",
     "#fff9ea"
-   ],
-   [
-    "deep garnet",
-    "#741b2c"
    ]
   ],
-  "kit": "a brass hand candelabrum of three votive candles whose rose-gold flames flare with her prayers, spare candles on her belt",
-  "variant": "votive candelabrum",
+  "kit": "a large golden eye pendant on a long chain, glowing rose when she whispers to it, and a curved ritual knife",
+  "variant": "eye pendant and curved knife",
   "work": "Tailoring: needleworker in the tailor's shop, embroidering banners and fine linen"
  },
  {

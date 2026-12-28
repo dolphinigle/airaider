@@ -43,9 +43,9 @@
   "group": "polearm",
   "job": "Polearm (Melee fighting style)",
   "id": "polearm-2",
-  "name": "Slavic war-fork dark marshal",
+  "name": "Slavic dark lord of lost legions",
   "archetypeFamily": "chuunibyou",
-  "twist": "A grandiose Slavic who raises a black war fork and commands armies only she can see.",
+  "twist": "A grandiose Slavic dark lord in spiked black armour who lost her empire and still gives orders to its vanished legions.",
   "personality": "theatrical, proud, fearless, imaginative, generous",
   "expression": "a grand, knowing smirk with one brow raised",
   "face": "a Slavic face with pale cool skin, high sharp cheekbones, a proud slightly hooked nose, a pointed chin and full wine-dark lips; long dark violet hair falling past her waist, with a heavy fringe swept to one side; large, upturned golden-brown eyes with a burning look under thin arched brows",
@@ -53,24 +53,24 @@
   "bodyText": "tall and stately with a very full bust, wide hips, soft strong thighs and a drawn-in waist, smooth pale skin",
   "mark": "",
   "heightCm": 177,
-  "clothingFamily": "military",
-  "clothingSubtype": "dragon marshal's tailcoat",
-  "clothes": "an oxblood marshal's coat with a high stiff collar, fitted through the waist and opening into two long trailing tails lined in smoky lilac; layered dragon-bronze scale epaulettes, bronze claw clasps down the front and a smoky-lilac sash; close oxblood breeches, tall dark boots with bronze scaled shin plates and lilac gloves",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "spiked half-plate over a leather gown, fur-mantled cape",
+  "clothes": "a massive blackened-iron breastplate and belly plates closed over a fitted oxblood leather gown, its skirt split at the front over iron thigh plates, huge round shoulder plates set with thick bronze spikes, a broad oxblood cape with a black fur mantle, heavy iron gauntlets, tall spiked boots and a low, broad iron circlet of short bronze points",
   "palette": [
    [
+    "blackened iron",
+    "#33302f"
+   ],
+   [
     "oxblood",
-    "#6a1420"
+    "#7a1624"
    ],
    [
     "dragon bronze",
-    "#a8793b"
-   ],
-   [
-    "smoky lilac",
-    "#a797b8"
+    "#b07f3c"
    ]
   ],
-  "kit": "a black iron war fork with two long straight prongs, a bronze scaled collar and a black lacquered shaft",
+  "kit": "a black iron war fork with two long straight prongs, a spiked bronze collar and a black lacquered shaft",
   "variant": "two-pronged war fork",
   "work": "artistry: performs heroic war ballads and dramatic monologues on the tavern stage",
   "heritage": "slavic",

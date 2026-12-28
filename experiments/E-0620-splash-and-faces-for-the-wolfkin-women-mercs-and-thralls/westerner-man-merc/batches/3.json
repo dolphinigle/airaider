@@ -229,22 +229,23 @@
  },
  {
   "id": "weapon-and-shield-3",
-  "plan": "Militia man lunges out from behind his shield",
+  "plan": "Hedge knight's battered shield stops a troll's club",
   "kind": "movement",
-  "shape": "thrust",
+  "shape": "brace or block",
   "low": false,
   "eyes": "viewer",
-  "pose": "He lunges in a long sword thrust, his shield bristling with arrows, his face turned to the viewer with a brave, friendly smile.",
-  "place": "At smoky dawn, at the wooden gate of a thatched farming village.",
-  "out": "a sleeveless leaf-green quilted arming jack buckled shut over chest and belly, brown leather shoulder caps, an oat linen shirt with rolled sleeves, brown bracers, fitted oat wool hose, knee-high brown boots",
-  "kit": "a plain arming sword and a green-and-oat wooden heater shield",
-  "look": "fair skin, freckles over nose and cheeks, honey-brown hair in loose short waves over the forehead, bright blue eyes, clean-shaven",
+  "pose": "He heaves his battered shield against a troll's crashing wooden club, sword drawn back, smiling bravely, eyes on the viewer.",
+  "place": "On a harvest morning, by a stone well between thatched cottages and barley fields.",
+  "out": "closed dented steel armour, shut over chest and belly, a faded leaf-green surcoat with big oat and brown patches, a rope belt, mismatched pauldrons, a short mail skirt, steel gauntlets, oat wool hose, knee guards, brown boots",
+  "kit": "a nicked arming sword, a green-and-oat wooden heater shield",
+  "look": "fair skin, freckles over the nose and cheeks, honey-brown hair in loose short waves over his forehead, bright blue eyes, clean-shaven",
   "faces": [
-   "brows up, already nodding yes",
-   "ears pink, bashful smile, eyes down",
-   "chin firm, brows low, eyes unwavering",
-   "eyebrows high, chin tucked, eyes round"
-  ]
+   "a friendly, open look",
+   "a crinkly, freckled smile",
+   "a troubled, earnest frown",
+   "a sheepish, wide-eyed blink"
+  ],
+  "ears": ""
  },
  {
   "id": "animal-handling-3",

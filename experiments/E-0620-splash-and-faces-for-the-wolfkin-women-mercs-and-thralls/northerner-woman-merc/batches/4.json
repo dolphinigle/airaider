@@ -325,22 +325,23 @@
  },
  {
   "id": "leadership-3",
-  "plan": "Running with her recruits, bellowing praise",
+  "plan": "Bellowing her comrades' deeds over the battle",
   "kind": "movement",
-  "shape": "walk",
+  "shape": "overhead",
   "low": false,
   "eyes": "viewer",
-  "pose": "She runs at full tilt ahead of her recruits, drill sword waving them on, cheering with a huge open grin, eyes on the viewer.",
-  "place": "On a drizzly morning, on a muddy drill field beside rows of tents.",
-  "out": "a closed grass-green boiled-leather cuirass with two bone-white boar tusks, a bone linen shirt with full sleeves to the elbow, a knee-length umber-and-bone checked wool kilt, umber leggings, one iron cuff, umber ankle boots",
-  "kit": "a heavy wooden drill sword and a curved signal horn",
-  "look": "tanned freckled skin, orange-red hair in two thick war braids with a short rough fringe, thick copper brows, bright blue eyes",
+  "pose": "She throws her axe high and bellows her battle song, war horn swinging in her other hand, grinning straight at the viewer.",
+  "place": "On a bright, cold morning, on a snowy hillside before two clashing shield walls.",
+  "out": "a shaggy bark-brown bear-fur mantle with a bone clasp, a grass-green boiled-leather cuirass shut over chest and belly and embossed with tusks, fur-trimmed leather bracers, a short pleated wool skirt over brown leggings, tall fur-wrapped boots",
+  "kit": "a great bronze-banded war horn and a bearded axe",
+  "look": "orange-red hair in two thick war braids with a short rough fringe, tanned freckled skin, thick copper brows, bright blue eyes",
   "faces": [
-   "puffing cheeks, sweaty brow, keen eyes",
-   "proud tears, chin crumpled, huge smile",
-   "lips clamped, shout swelling her cheeks",
-   "mouth square, eyes wide, brows high"
-  ]
+   "a wide, ready-to-sing grin",
+   "head-back, booming laughter",
+   "a red-faced, bellowing scowl",
+   "jaw dropped, copper brows sky-high"
+  ],
+  "ears": ""
  },
  {
   "id": "mining-2",
@@ -363,22 +364,23 @@
  },
  {
   "id": "negotiation-1",
-  "plan": "Tipping the salt scales with a kind smile",
+  "plan": "Reclining with her loupe, kindly halving your price",
   "kind": "attitude",
-  "shape": "lean",
-  "low": false,
+  "shape": "lie",
+  "low": true,
   "eyes": "viewer",
-  "pose": "She leans over her counter, gently tipping the salt scales in her favour with a slow, kind smile, half-lidded eyes on the viewer.",
-  "place": "On a snowy forenoon, at a wooden counter in a stone-arched market hall.",
-  "out": "a floor-length silver-fox fur greatcoat, long-sleeved, worn open over a deep garnet velvet dress with a low square neckline and side slit, long pale-gold gloves, a silver-fox fur hat, heeled dark boots",
-  "kit": "silver hand scales and a carved casket of salt crystals",
-  "look": "pale cool skin, a beauty mark beside the mouth, long thick ash-blond waves past the shoulders, heavy-lidded ice-blue eyes, rose lips",
+  "pose": "She reclines on a couch with one arm over her locked casket, lifting her brass loupe near her eye, smiling slowly at the viewer.",
+  "place": "On a snowy night, in a candlelit pawnshop back room with dark timber walls.",
+  "out": "a deep emerald velvet gown with an off-the-shoulder neckline, long tight sleeves, gold braid and a side slit to mid-thigh, a silver-fox stole low over her elbows, a rounded silver-fox hat, jewelled rings, a heavy gold necklace, heeled black boots",
+  "kit": "a brass loupe on a gold chain, a small iron-bound casket",
+  "look": "long thick ash-blond waves falling past the shoulders, pale cool skin, heavy-lidded ice-blue eyes, full rose lips, a beauty mark beside the mouth",
   "faces": [
-   "eyes lowered, a small unhurried smile",
-   "lips tucked, brows lifted, eyes warm",
-   "elegant smile cooled, brows sternly level",
-   "lips just parted, brows elegantly raised"
-  ]
+   "a slow, half-lidded kind smile",
+   "a low, throaty, indulgent laugh",
+   "a sweet smile, frozen eyes",
+   "heavy lids lifting, lips parted"
+  ],
+  "ears": ""
  },
  {
   "id": "roguery-5",

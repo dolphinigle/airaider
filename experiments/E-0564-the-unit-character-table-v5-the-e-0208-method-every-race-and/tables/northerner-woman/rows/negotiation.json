@@ -4,9 +4,9 @@
   "group": "negotiation",
   "job": "Negotiation (work skill)",
   "id": "negotiation-1",
-  "name": "Slavic salt merchant",
+  "name": "Slavic stolen-jewel fence",
   "archetypeFamily": "onee-san",
-  "twist": "An elegant Slavic salt merchant who pours the drinks, smiles kindly and never loses a bargain.",
+  "twist": "An elegant Slavic fence with rings on every finger who pours you a drink, lifts her loupe and kindly names half the price.",
   "personality": "elegant, warm, teasing, shrewd, unhurried",
   "expression": "a slow, kind smile under half-lowered lids",
   "face": "a Slavic face with pale cool skin, high wide cheekbones, a straight fine nose and full rose lips, a small beauty mark beside the mouth, heavy-lidded ice-blue eyes, long thick ash-blond waves falling past the shoulders",
@@ -15,25 +15,25 @@
   "mark": "",
   "heightCm": 178,
   "clothingFamily": "revealing",
-  "clothingSubtype": "open greatcoat over a low-cut dress",
-  "clothes": "a floor-length silver-fox fur greatcoat worn open over a deep garnet velvet dress with a low square neckline, a fitted waist and a side slit to mid-thigh, pale-gold satin piping and long pale-gold gloves, a rounded silver-fox fur hat, heeled dark boots; collarbones, cleavage and one thigh show",
+  "clothingSubtype": "off-the-shoulder velvet gown with fur stole",
+  "clothes": "a deep emerald velvet gown with an off-the-shoulder neckline, long tight sleeves, a fitted waist and a side slit to mid-thigh, trimmed with narrow gold braid; a broad silver-fox fur stole lying low over her elbows and a rounded silver-fox hat; jewelled gold rings on every finger, a heavy gold necklace and heeled black boots; shoulders, cleavage and one thigh show",
   "palette": [
+   [
+    "deep emerald",
+    "#0f6b45"
+   ],
    [
     "silver fox",
     "#b9b8b4"
    ],
    [
-    "garnet",
-    "#8a1c3a"
-   ],
-   [
-    "pale gold",
-    "#e3c98a"
+    "ring gold",
+    "#e2b84e"
    ]
   ],
-  "kit": "a pair of silver merchant's hand scales and a small carved casket of white salt crystals",
-  "variant": "salt scales",
-  "work": "Negotiation: trader, weighs and sells salt and settles the price with buyers",
+  "kit": "a brass jeweller's loupe on a fine gold chain and a small iron-bound casket with a heavy lock",
+  "variant": "loupe and locked casket",
+  "work": "Negotiation: trader, appraises jewels and valuables at the trading post and settles the price with buyers",
   "heritage": "slavic",
   "skin": "fair",
   "dress": "northern"

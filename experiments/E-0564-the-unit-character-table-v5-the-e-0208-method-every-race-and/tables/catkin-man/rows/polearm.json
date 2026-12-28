@@ -79,9 +79,9 @@
   "group": "polearm",
   "job": "Polearm (Melee fighting style)",
   "id": "polearm-3",
-  "name": "Catkin trident general",
+  "name": "Catkin lion shogun",
   "archetypeFamily": "born leader",
-  "twist": "A commanding catkin general who plants his trident and rallies everyone who hears him.",
+  "twist": "A commanding catkin shogun in layered armour and a horned helmet who raises his war fan and moves whole armies.",
   "personality": "commanding, confident, generous, bold",
   "expression": "a proud, steady gaze with a confident half-smile",
   "face": "a majestic adult lion face with rich golden fur, a pale cream muzzle, a strong square jaw, a straight nose, a short auburn chin beard and commanding orange eyes under heavy brows; a great flowing auburn mane swept back from the brow and falling past his shoulders, the rounded ears clear",
@@ -91,24 +91,24 @@
   "heightCm": 195,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "sleeveless scale cuirass with cloak",
-  "clothes": "sleeveless gilded scale cuirass shaped to the huge chest and abs, a long sea-green cloak pinned at both shoulders with round gilt clasps, a wide belt with a gilt lion-face buckle, a knee-length garnet war-kilt under gilt-studded leather strips, gilded bracers and greaves, strapped sandals; the powerful upper arms bare",
+  "clothingSubtype": "lacquered samurai armour",
+  "clothes": "a sea-green lacquered samurai helmet with a flared neck guard, short gilt horns and openings for the ears, the auburn mane flowing out beneath it; layered sea-green lamellar armour laced in garnet cord, its broad chest plate shut over the huge torso, large square shoulder guards, gilt-edged forearm plates, hanging skirt plates over wide garnet trousers, armoured shins and straw sandals",
   "palette": [
+   [
+    "sea-green lacquer",
+    "#1f8577"
+   ],
    [
     "gilt",
     "#d8a93a"
-   ],
-   [
-    "sea green",
-    "#1f8577"
    ],
    [
     "garnet",
     "#7f1f30"
    ]
   ],
-  "kit": "a heavy bronze war trident with three broad barbed prongs and a garnet leather-bound shaft",
-  "variant": "bronze war trident",
+  "kit": "a heavy three-pronged war spear with a garnet-lacquered shaft, and a gilt iron war fan with a plain garnet disc",
+  "variant": "three-pronged samurai spear",
   "work": "leadership: recruiter who speaks to volunteers and signs new soldiers into the company"
  },
  {

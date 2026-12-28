@@ -112,9 +112,9 @@
   "group": "elemental",
   "job": "Elemental (Magic fighting style)",
   "id": "elemental-4",
-  "name": "Wolfkin fire-and-water trickster mage",
+  "name": "Wolfkin toad-and-serpent blue mage",
   "archetypeFamily": "trickster",
-  "twist": "A cheeky wolfkin who swaps fire for water at the last moment and laughs at the steam.",
+  "twist": "A cheeky wolfkin blue mage who teases toads and serpents until they show her their tricks, then swaps them mid-cast.",
   "personality": "cheeky, quick-witted, playful, bold, good-natured",
   "expression": "a teasing, lopsided grin with one brow raised",
   "face": "golden-tan skin, an adult face with wide cheekbones, a pointed chin, a short straight nose and a wide mouth; teasing amber eyes with thick dark lashes; a wavy jaw-length bob parted in the middle, one half bright red and the other half bright blue; light brown wolf ears with small steel hoop earrings",
@@ -123,24 +123,24 @@
   "mark": "",
   "heightCm": 163,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "crossed two-tone sashes with a sarong",
-  "clothes": "one wide red sash and one wide blue sash crossed firmly over the chest, pinned to a steam-white lining and knotted behind the neck, bare arms, back and waist, a knee-length cotton sarong split into a red half and a blue half with the sides swapped, knotted low at the front with long steam-white ends over fitted white shorts, one red and one blue cloth wristband, odd red and blue flat sandals",
+  "clothingSubtype": "halter top and short puffed breeches with a cape",
+  "clothes": "a short bright azure shoulder cape with a coral-red lining patterned like serpent scales, over a firm azure halter top with a foam-white band beneath the bust, bare arms and midriff, short puffed azure breeches slashed with coral red, a low belt hung with small shells and shed snakeskin, one azure and one coral-red thigh-high stocking, and flat laced shoes",
   "palette": [
    [
-    "half red",
-    "#e8453c"
+    "bright azure",
+    "#2f9be0"
    ],
    [
-    "half blue",
-    "#2f74d0"
+    "coral red",
+    "#ee5a4a"
    ],
    [
-    "steam white",
-    "#f1f4f6"
+    "foam white",
+    "#f1f6f4"
    ]
   ],
-  "kit": "a ball of fire and a ball of water that trade places mid-cast in a burst of white steam",
-  "variant": "swapped fire and water",
+  "kit": "a wobbling blue toad's bubble and a curling red serpent's breath of fire that trade places in a burst of steam",
+  "variant": "swapped toad and serpent spells",
   "work": "Cooking: boils the soups and steams the dumplings in the kitchen"
  }
 ]

@@ -40,10 +40,10 @@
   "group": "spirit-unorthodox",
   "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
   "id": "spirit-unorthodox-2",
-  "name": "Dragonkin grave-coin spirit buyer",
+  "name": "Dragonkin dead-king's-crown grave robber",
   "archetypeFamily": "ruthless pragmatist",
-  "twist": "A pitiless dragonkin who buys restless spirits with grave coins and spends them in battle.",
-  "personality": "pitiless, exact, composed, shrewd",
+  "twist": "A dry, pitiless dragonkin grave robber who wears a dead king's crown, shoulders her spade and pays any angry ghost in its own coins.",
+  "personality": "pitiless, exact, composed, dry, shrewd",
   "expression": "a cool, weighing stare, lips closed and level",
   "face": "a lean adult face with ashen brown skin, sharp high cheekbones, a narrow straight nose and thin dark-painted lips; cold pale-green eyes with slit pupils under fine, straight brows; short sleek black hair, parted at the side and combed flat behind the ears; straight dark horns angled back, each ringed with plain gold coins",
   "body": "slender",
@@ -51,24 +51,24 @@
   "mark": "",
   "heightCm": 181,
   "clothingFamily": "skintight",
-  "clothingSubtype": "back-laced bodice with hobble skirt",
-  "clothes": "a sleeveless bruised-blue satin bodice boned close to the body and laced up the spine with gold cord, a stiff, high grave-moss collar closed at the throat, a matching narrow blue satin hobble skirt to the ankle, a slim moss leather belt with coin pouches, and pointed black heeled boots; bare arms and a thin line of back between the lacing show",
+  "clothingSubtype": "fitted sleeveless leather coat-dress over breeches",
+  "clothes": "a sleeveless moss-green leather coat-dress moulded to her body, with a stiff high collar, a row of dull gold buttons to the hip and a long skirt split at the front over tight bruised-blue breeches; a low, tarnished old gold crown between her horns, looted rings over black leather gloves, bare upper arms, a belt of coin pouches and tall black boots with muddied soles",
   "palette": [
    [
-    "grave moss",
+    "moss",
     "#5f6b3a"
-   ],
-   [
-    "coin gold",
-    "#c4a04a"
    ],
    [
     "bruised blue",
     "#2a3366"
+   ],
+   [
+    "coin gold",
+    "#c4a04a"
    ]
   ],
-  "kit": "a handful of large, smooth, blank gold grave coins, each leaking a thin curl of pale-green ghost smoke, with more in the belt pouches",
-  "variant": "ghost-filled grave coins",
+  "kit": "a narrow iron spade, a shuttered black lantern leaking pale-green ghost light, and blank gold coins trailing curls of ghost smoke",
+  "variant": "ghost-filled coins and spade",
   "work": "Negotiation: buys and sells goods for the company at the trading post and beats down every price"
  },
  {

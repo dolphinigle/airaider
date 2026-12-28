@@ -58,22 +58,23 @@
  },
  {
   "id": "fae-2",
-  "plan": "Strolling unhurried between lowered spears",
+  "plan": "Hypnotist leaning on the knight she has entranced",
   "kind": "attitude",
-  "shape": "walk",
+  "shape": "lean",
   "low": false,
   "eyes": "viewer",
-  "pose": "She strolls between spellbound guards lowering their spears, silver thread trailing from her spindle, her slow half-smile and heavy-lidded eyes on the viewer.",
-  "place": "On a misty moonlit night, along a palace garden path between tall clipped hedges.",
-  "out": "a floor-length opaque mauve spider-silk gown with a firm boned bodice and halter neck, skirt slit to mid-thigh, silver side panels, a copper girdle, copper arm cuffs, copper-strapped sandals",
-  "kit": "a copper spindle of silver thread, shimmering mauve glamour",
-  "look": "dusky jade skin, long midnight-purple waves swept over one shoulder, heavy-lidded silver eyes, full mauve lips, slim copper-capped tusks, thin silver hoops",
+  "pose": "She leans against a spellbound knight, her copper pendulum swinging from one raised hand, half-smiling, hooded silver eyes on the viewer.",
+  "place": "On a sunny afternoon, in a marble palace hall with a spiral staircase.",
+  "out": "a floor-length twilight-mauve silk halter gown with a firm boned bodice, bare back, and an opaque thigh-slit skirt embroidered with silver spirals, a sheer silver shawl over both elbows, a copper ring girdle, copper arm cuffs, strapped sandals",
+  "kit": "a round copper pendulum trailing soft mauve rings of light",
+  "look": "long midnight-purple waves swept over one shoulder, dusky jade skin, silver eyes, mauve lips, slim copper-capped tusks, long pointed ears with silver hoops, a copper circlet with a moonstone",
   "faces": [
-   "eyes half closed, lips softly parted",
-   "glowing freckles, chin sunk, sleepy grin",
-   "chin lifted, pupils thin as needles",
-   "glamour flickering, one eye squinting, frowning"
-  ]
+   "a slow, hooded half-smile",
+   "a low, velvety, tusked laugh",
+   "narrowed silver eyes, smile gone",
+   "lashes wide, lips just parted"
+  ],
+  "ears": ""
  },
  {
   "id": "fire-3",

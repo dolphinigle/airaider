@@ -230,22 +230,23 @@
  },
  {
   "id": "weapon-and-shield-3",
-  "plan": "kneeling in vow with sword and shield",
-  "kind": "attitude",
+  "plan": "Kneeling in the poisoned court, awaiting your orders",
+  "kind": "quiet",
   "shape": "kneel or crouch",
   "low": true,
   "eyes": "viewer",
-  "pose": "She kneels in sworn service, sword planted before her and round shield on her arm, gazing up proudly with her eyes on the viewer",
-  "place": "In early morning light, in a great stone hall hung with plain banners.",
-  "out": "a fitted padded doublet halved mustard and forest green, buttoned to a standing collar, long matching sleeves, a steel gorget, short padded green trunk hose, halved wool hose, knee-high brown boots",
-  "kit": "a steel arming sword and quartered mustard-and-green round shield",
-  "look": "warm tawny skin, glossy dark brown hair cut straight at the jaw with a side part, wide dark gold eyes, tortoiseshell cat ears",
+  "pose": "She kneels on one knee behind her upright sword, awaiting an order, her earnest face turned up, eyes on the viewer.",
+  "place": "By cold moonlight, in a cobwebbed castle banquet hall with toppled goblets on long tables.",
+  "out": "frost-white plate armour closed over chest and belly up to a high steel gorget, a silver livery chain, a narrow silver half-helm, a deep-wine velvet skirt split over white plate leg armour, a short wine velvet cape, pointed steel shoes",
+  "kit": "a slender sword burning bone-white, a white shield with a wine-red goblet",
+  "look": "warm tawny skin, glossy dark brown hair cut sharp and straight at the jaw, dark gold slit-pupilled eyes, tortoiseshell cat ears in black, ginger and cream",
   "faces": [
-   "an earnest, unwavering gaze",
-   "glowing with quiet pride",
-   "chin high, deeply offended",
-   "lost wide eyes, lips parted"
-  ]
+   "an earnest gaze, ears upright",
+   "a proud glow, chin lifted",
+   "ears flat, a loyal glare",
+   "round gold eyes, ears back"
+  ],
+  "ears": ""
  },
  {
   "id": "animal-handling-3",

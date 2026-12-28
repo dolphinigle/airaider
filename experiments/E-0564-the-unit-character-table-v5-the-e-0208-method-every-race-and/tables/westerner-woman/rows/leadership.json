@@ -121,9 +121,9 @@
   "group": "leadership",
   "job": "Leadership (work skill)",
   "id": "leadership-4",
-  "name": "Roman head steward",
+  "name": "Roman quest-ledger guild master",
   "archetypeFamily": "onee-san",
-  "twist": "A calm, affectionate Roman head steward who scolds tired officers to bed and manages everything.",
+  "twist": "A calm, motherly Roman guild master in a tailored coat who runs every quest from her ledger and scolds wounded heroes to bed.",
   "personality": "calm, affectionate, capable, teasing, protective",
   "expression": "a warm, knowing smile with one brow slightly raised",
   "face": "a Roman face, a mature adult beauty, warm ivory skin, a softly arched nose, full lips, faint laugh lines, warm brown eyes with heavy lashes, mahogany hair in a thick loose side braid over one shoulder with soft strands at the temples",
@@ -132,9 +132,13 @@
   "mark": "",
   "heightCm": 172,
   "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "steward's waistcoat-gown",
-  "clothes": "a pearl-grey wool steward's gown with a fitted waistcoat bodice fastened by two rows of dark steel buttons, a wine silk cravat at the throat, close sleeves turned back to the elbow over wine lining, a smooth skirt fitted at the top and easing out to the ankle, a dark steel belt with a key hook, low black boots",
+  "clothingSubtype": "guild master's tailored coat and waistcoat",
+  "clothes": "a tailored slate-blue wool coat to the knee, cut close at the waist with sharp lapels, two rows of silver buttons and pearl-grey turned-back cuffs; a silver guild medal on a wine ribbon pinned to the lapel, a fitted pearl-grey waistcoat over a white blouse, a wine silk cravat, a smooth pearl-grey skirt fitted over the hips and easing out to the ankle, and low black boots",
   "palette": [
+   [
+    "slate blue",
+    "#4a6078"
+   ],
    [
     "pearl grey",
     "#c5c4c8"
@@ -142,15 +146,11 @@
    [
     "wine",
     "#6f1f3c"
-   ],
-   [
-    "dark steel",
-    "#3c4450"
    ]
   ],
-  "kit": "a large iron ring of household keys and a thick wine-red ledger with a plain cover",
-  "variant": "key ring, ledger",
-  "work": "Leadership: steward, runs the officers' house, its stores, keys and staff",
+  "kit": "a thick wine-red quest ledger with silver corners and a plain cover, ribbon markers between its pages, and a silver-nibbed quill",
+  "variant": "quest ledger and guild medal",
+  "work": "Leadership: steward, runs the guild house, assigns its quests and looks after its stores, staff and tired officers",
   "heritage": "roman",
   "skin": "fair",
   "dress": "western"

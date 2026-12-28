@@ -79,9 +79,9 @@
   "group": "two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style)",
   "id": "two-handed-graceful-3",
-  "name": "Dragonkin willow-leaf greatsword master",
+  "name": "Dragonkin willow-leaf sword immortal",
   "archetypeFamily": "ancient sage",
-  "twist": "A serene old dragonkin master who moves slowly with his willow-leaf greatsword and is never hit.",
+  "twist": "A serene old dragonkin sword immortal in flowing white robes who strolls through battle while his willow-leaf sword flies alone.",
   "personality": "serene, wise, patient, kind",
   "expression": "calm, with a small knowing smile",
   "face": "a distinguished, handsome older dragon face with matt porcelain-white scales and an ivory lower jaw, a long, narrow, refined snout, fine lines at the eyes, long trailing ivory whiskers, long pale brown stag antlers, slender and matching, smooth sides to his head, no ears, white hair growing from his crown and tied in a neat topknot between the antlers, calm jade eyes",
@@ -90,25 +90,25 @@
   "mark": "",
   "heightCm": 181,
   "bulge": "none",
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted crossover jacket and close trousers",
-  "clothes": "fitted bamboo-green crossover jacket with knotted cloth buttons, close over the chest and arms, turned-back white cuffs, narrow river-stone grey waist sash, close river-stone grey trousers, white ankle wraps, flat black cloth shoes",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-chested immortal's robe",
+  "clothes": "a flowing cloud-white silk robe with very wide sleeves, worn open to the waist over the smooth ivory scaled chest, its long edges trimmed in bamboo green; a light outer robe of thin white gauze drifting behind, a broad river-stone grey sash with a round jade pendant, loose white trousers, a jade pin through the topknot and flat grey cloth shoes",
   "palette": [
+   [
+    "cloud white",
+    "#f5f3ea"
+   ],
    [
     "bamboo",
     "#8bab4d"
-   ],
-   [
-    "cuff white",
-    "#f5f3ea"
    ],
    [
     "river stone",
     "#6f7f86"
    ]
   ],
-  "kit": "a slender two-handed sword with a gently curved willow-leaf blade, a small round guard and a long grey-corded grip",
-  "variant": "willow-leaf greatsword",
+  "kit": "a slender two-handed sword with a curved willow-leaf blade and grey-corded grip, floating by itself in a faint pale green glow",
+  "variant": "flying willow-leaf greatsword",
   "work": "lore: copies and restores old sword manuals as a scribe in the library"
  },
  {

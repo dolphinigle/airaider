@@ -4,9 +4,9 @@
   "group": "dark",
   "job": "Dark (Magic fighting style)",
   "id": "dark-1",
-  "name": "Korean dusk shadow mage",
+  "name": "Korean star-globe mage",
   "archetypeFamily": "mysterious",
-  "twist": "An enigmatic Korean shadow mage who arrives with the dusk and answers questions with questions.",
+  "twist": "An enigmatic Korean star mage in a night-blue robe who turns her brass star globe and answers every question with another constellation.",
   "personality": "enigmatic, composed, observant, quietly amused",
   "expression": "a faint closed-lip smile, steady unreadable gaze",
   "face": "a Korean face, adult and elegant, pale fair skin, a smooth oval shape with high soft cheekbones, a slim straight nose, long single-lidded dark silver eyes, straight black brows, muted mauve lips; very long, smooth black hair parted in the centre, under a thin sheer black lace veil pinned back off the face with small silver leaves",
@@ -15,25 +15,25 @@
   "mark": "",
   "heightCm": 169,
   "clothingFamily": "skintight",
-  "clothingSubtype": "fitted lace-sleeved gown",
-  "clothes": "a floor-length black silk gown cut close from collarbone to knee and falling straight to the hem, a shallow open neckline, long black lace sleeves that show the skin of the arms, dusk grey-violet silk panels down both sides, a low girdle of linked silver leaves, soft black slippers",
+  "clothingSubtype": "close-cut star-embroidered mage's robe",
+  "clothes": "a floor-length night-blue silk robe cut close from collarbone to knee, then flowing out into a long hem scattered with embroidered moon-white stars joined by fine lines into constellations; a shallow open neckline, long wide sleeves lined in moon-white silk, a low girdle of linked brass crescents and soft night-blue slippers",
   "palette": [
    [
-    "dusk grey-violet",
-    "#57507a"
+    "night blue",
+    "#1b2460"
    ],
    [
-    "black",
-    "#131116"
+    "brass",
+    "#c2953f"
    ],
    [
-    "silver leaf",
-    "#c8cfcb"
+    "moon white",
+    "#e9ecf5"
    ]
   ],
-  "kit": "no weapon in hand; ribbons of living shadow and a small dimmed crescent of moonlight that answer to her, a silver leaf ring on each forefinger",
-  "variant": "shadows and dimmed moonlight",
-  "work": "lore: scribe, copies the archive's old night tales and star records onto fresh scrolls",
+  "kit": "a brass star globe of nested turning rings, with ribbons of living darkness in which small bright constellations hang",
+  "variant": "star globe and constellations in shadow",
+  "work": "lore: scribe, charts the stars and copies the archive's old sky records onto fresh scrolls",
   "heritage": "korean",
   "skin": "fair",
   "dress": "elven"

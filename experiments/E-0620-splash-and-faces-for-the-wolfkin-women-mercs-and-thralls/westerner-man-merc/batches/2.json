@@ -210,22 +210,23 @@
  },
  {
   "id": "two-handed-heavy-1",
-  "plan": "Snow-covered gate knight, a robin on his greatsword",
-  "kind": "quiet",
+  "plan": "Standing guard forever at the gate he shut",
+  "kind": "attitude",
   "shape": "power stance",
   "low": false,
   "eyes": "viewer",
-  "pose": "He stands snow-dusted and unmoving behind his planted greatsword, a small robin perched on its crossguard, his level stare on the viewer.",
-  "place": "On a snowy winter morning, before the great iron-bound gate of a stone castle.",
-  "out": "plain browned-steel full plate, closed armour shut over chest and belly, large square pauldrons, high steel collar, heavy gauntlets, a belted knee-length plum tabard edged in barley yellow",
-  "kit": "an enormous wide-bladed greatsword with a plum leather grip",
+  "pose": "He stands huge behind his planted greatsword, both hands on it, his unreadable face turned to the viewer, eyes on the viewer.",
+  "place": "On a moonless, misty night, before the shut iron-bound gate of a dead city.",
+  "out": "massive black full plate with bronze-green edges, closed over chest and belly, a barred gate embossed on the breastplate, green light in its seams, an open-faced black great helm with raised visor, a long tattered black cloak",
+  "kit": "an enormous black greatsword, its runes burning pale green ghost fire",
   "look": "fair skin, short black hair brushed back, a dense black beard trimmed square, deep-set steady grey eyes under thick straight brows",
   "faces": [
-   "snow on lashes, not blinking",
-   "eyes shut, one long nose-breath",
-   "chin sinking, eyes under brow ridge",
-   "one eyebrow up, mouth unmoved"
-  ]
+   "a level, stony stare",
+   "grey eyes softening, mouth shut",
+   "brows sinking, jaw locked hard",
+   "a frozen, unblinking stare"
+  ],
+  "ears": ""
  },
  {
   "id": "weapon-and-shield-2",

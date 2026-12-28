@@ -82,9 +82,9 @@
   "group": "leadership",
   "job": "Leadership (work skill)",
   "id": "leadership-3",
-  "name": "Nordic war-kilted drill trainer",
+  "name": "Nordic horn-and-axe war skald",
   "archetypeFamily": "genki",
-  "twist": "A booming Nordic drill trainer who runs beside her recruits and praises every honest effort.",
+  "twist": "A booming Nordic war skald in thick furs who blows her horn, lifts her axe and sings her comrades' deeds while they fight.",
   "personality": "loud, tireless, encouraging, honest",
   "expression": "a wide, open-mouthed grin",
   "face": "a Nordic face with tanned, freckled skin, a strong square jaw, broad cheekbones, a short sturdy nose and a wide mouth; lively bright blue eyes under thick copper brows; orange-red hair in two thick war braids bound with hide cord, with a short rough fringe",
@@ -93,9 +93,13 @@
   "mark": "",
   "heightCm": 174,
   "clothingFamily": "armored, light",
-  "clothingSubtype": "boiled-leather cuirass: tusk-embossed war leather over a full-sleeved shirt and long checked kilt, orcish dress",
-  "clothes": "a smooth grass-green boiled-leather cuirass embossed with two great curved boar tusks painted bone white, sweeping up from the belly to frame the chest, moulded to her bust and firm waist and buckled shut down both sides with iron buckles, with a wide scooped neckline and a hem cut to a blunt point below the waist; a bone-coloured linen shirt beneath with loose, full sleeves gathered at the elbow, bare freckled forearms with one broad iron cuff on the left wrist; a heavy knee-length pleated wool war kilt in a bold umber and bone check, wrapped across the front and pinned at the hip with an iron ring; close umber wool leggings and low, iron-toed umber ankle boots",
+  "clothingSubtype": "sleeveless boiled-leather cuirass with bear-fur mantle, skald",
+  "clothes": "a thick, shaggy bark-brown bear-fur mantle over both shoulders, held by a heavy bone clasp; a sleeveless grass-green boiled-leather cuirass embossed with two curved tusks, moulded to her firm waist and buckled shut at the sides; bare freckled arms with fur-trimmed leather bracers, a short pleated wool skirt over close brown leggings, and tall fur-wrapped boots bound with hide cord",
   "palette": [
+   [
+    "bark brown",
+    "#5a3a22"
+   ],
    [
     "grass green",
     "#5aa832"
@@ -103,15 +107,11 @@
    [
     "bone",
     "#e8dcc0"
-   ],
-   [
-    "umber",
-    "#5a3a22"
    ]
   ],
-  "kit": "a heavy wooden drill sword with a hide-wrapped grip and a curved signal horn on a green cord",
-  "variant": "drill sword and horn",
-  "work": "Leadership: drill trainer, teaching recruits to march, hold formation and answer horn signals",
+  "kit": "a great curved war horn banded in bronze on a green cord, and a bearded axe with a carved ash haft",
+  "variant": "war horn and bearded axe",
+  "work": "Leadership: drill trainer, teaching recruits to march and hold formation to her horn and battle songs",
   "heritage": "nordic",
   "skin": "tanned",
   "dress": "orcish"

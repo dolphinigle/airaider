@@ -1,41 +1,43 @@
 [
  {
   "id": "blood-1",
-  "plan": "Seated physician plucks a patient's heart-thread like a harp",
+  "plan": "Court hypnotist swinging his crimson pendulum at us",
   "kind": "attitude",
-  "shape": "sit",
-  "low": true,
+  "shape": "lean",
+  "low": false,
   "eyes": "viewer",
-  "pose": "He sits back in an armchair, plucking glowing crimson threads like harp strings, smiling warmly with half-lidded eyes on the viewer.",
-  "place": "On a dim, rainy evening, in a panelled consulting room with heavy velvet curtains.",
-  "out": "an antique-rose brocade waistcoat laced tight with crimson, a deep-teal shirt closed to the neck with long slim sleeves, deep-teal hose, black silver-buckled shoes",
-  "kit": "silver finger rings trailing glowing crimson threads, a flat physician's case",
-  "look": "pale skin, smooth collar-length silver hair tucked behind the ears, hazel eyes with laugh lines, long straight nose, clean-shaven narrow chin",
+  "pose": "He leans toward us, swinging his glowing crimson pendulum, red threads of light curling out, smiling warmly, hooded eyes on the viewer.",
+  "place": "On a rainy night, in a candlelit palace study with velvet chairs and curtains.",
+  "out": "a close-cut deep-teal velvet tailcoat with a high collar and crimson lining, an antique-rose brocade waistcoat laced to a narrow waist, a white silk cravat with a ruby pin, deep-teal hose, thin white gloves, black buckled shoes",
+  "kit": "a glowing crimson glass pendulum on a silver chain",
+  "look": "man in his fifties, pale skin, smooth collar-length silver hair tucked behind the ears, hooded hazel eyes, fine laugh lines, clean-shaven narrow chin",
   "faces": [
-   "head tilted, silently counting a heartbeat",
-   "brows raised, lips pursed, contentedly humming",
-   "smile dropped, cold eyes fixed ahead",
-   "smile left on one side only"
-  ]
+   "a soothing bedside gaze",
+   "a crinkle-eyed, too-warm smile",
+   "a smile thinned to a line",
+   "hooded eyes snapping wide awake"
+  ],
+  "ears": ""
  },
  {
   "id": "crossbow-2",
-  "plan": "Killer shoots sideways mid-stride, already forgetting the target",
+  "plan": "Witch hunter spinning, silver bolts streaming into the fog",
   "kind": "movement",
   "shape": "draw or aim",
   "low": false,
   "eyes": "viewer",
-  "pose": "He strides along the roof ridge, firing his crossbow out to the side without looking, his flat, bored stare on the viewer.",
-  "place": "Late at night, in thin rain, on the slate rooftops of an old town.",
-  "out": "closed black-green leather armour ribbed across chest and belly, thin cyan cord edging, high stiff collar, long leather sleeves, fog-violet sash, black-green trousers, soft split-toed boots",
-  "kit": "a compact black repeating crossbow with folding arms, a bolt case",
-  "look": "pale skin, short black hair with a long side fringe over one eye, cold grey eyes, straight dark brows, sharp clean-shaven jaw",
+  "pose": "He spins with his coat flaring and fires a stream of silver bolts sideways, face blank and cold, eyes on the viewer.",
+  "place": "On a foggy night, before a witch's crooked hut in a dead wood.",
+  "out": "a tall flat-topped bottle-green hat with a silver buckle, a long bottle-green leather coat buttoned close, a short shoulder cape, a high bone-white neckcloth, crossed stake belts, black breeches, gloves and tall silver-buckled boots",
+  "kit": "a compact black repeating crossbow, a small iron lantern",
+  "look": "pale skin, short black hair with a long side fringe falling over one eye, straight dark brows, cold grey eyes, clean-shaven",
   "faces": [
-   "eyes looking straight past you",
-   "mouth flat, brows pleasantly raised",
-   "one-eyed aiming squint, head tilted",
-   "puzzled frown, almost remembering you"
-  ]
+   "a flat, half-lidded stare",
+   "a thin, joyless lip twitch",
+   "a silent, freezing squint",
+   "one eye slightly widened"
+  ],
+  "ears": ""
  },
  {
   "id": "draconic-3",

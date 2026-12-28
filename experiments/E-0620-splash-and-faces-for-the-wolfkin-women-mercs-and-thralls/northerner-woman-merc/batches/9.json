@@ -305,22 +305,23 @@
  },
  {
   "id": "intimidation-6",
-  "plan": "Tempting a captive with his favourite honey cake",
+  "plan": "Inquisitor with open book, already knowing your confession",
   "kind": "attitude",
-  "shape": "lean",
-  "low": false,
+  "shape": "sit",
+  "low": true,
   "eyes": "viewer",
-  "pose": "She leans across the questioning table, sliding a slice of honey cake toward the viewer, smiling sweetly, her watchful eyes on the viewer.",
-  "place": "Late at night, by one candle, in a bare stone questioning room.",
-  "out": "a floor-length dusty teal damask gown with bare shoulders and a deep cream-lace neckline, a mulberry corset waist, elbow sleeves with lace falls, a silver key chain, mulberry heeled shoes",
-  "kit": "a thick mulberry leather register and silver cell keys",
-  "look": "fair skin, pale rose-gold hair swept into a loose side roll with strands at the neck, calm grey-green eyes, soft cheeks, rosy lips",
+  "pose": "She sits on the table's edge with her heavy book open on her lap, quill at her sweetly smiling lips, eyes on the viewer.",
+  "place": "On a rainy afternoon, in a grey stone questioning room with an iron candle stand.",
+  "out": "a floor-length iron-grey wool gown with a deep square neckline edged in cream lace, a stiff silver-buttoned bodice, a short iron-grey half-cape across the upper arms, long blood-red leather gloves, a red belt, red heeled shoes",
+  "kit": "a heavy iron-clasped red book, grey quill, silver cell keys",
+  "look": "fair skin, pale rose-gold hair swept into a loose side roll with a few strands at the neck, calm grey-green eyes, rosy lips",
   "faces": [
-   "a sweet smile, watchful eyes",
-   "a dimpled, knowing purr",
-   "a smile gone very still",
+   "gentle smile, watchful eyes",
+   "a honeyed, head-tilted beam",
+   "a smile without any warmth",
    "a slow, intrigued blink"
-  ]
+  ],
+  "ears": ""
  },
  {
   "id": "lore-3",

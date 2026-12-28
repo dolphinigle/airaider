@@ -79,9 +79,9 @@
   "group": "holy",
   "job": "Holy (Spirit fighting style)",
   "id": "holy-3",
-  "name": "Dragonkin penitent paladin",
+  "name": "Dragonkin fallen paladin",
   "archetypeFamily": "penitent",
-  "twist": "A remorseful dragonkin paladin who shields the weak with warm radiant light and never forgives himself.",
+  "twist": "A remorseful dragonkin fallen paladin in tarnished gold who shields the weak with dimmed light and never forgives himself.",
   "personality": "remorseful, gentle, steadfast, protective, humble",
   "expression": "a grave, soft gaze with lowered brows and a sorrowful half-frown",
   "face": "matt black scales with a pale gold lower jaw and throat, a straight, deep, noble snout, a heavy smooth brow, thick plain dark horns swept back, the right one snapped short, smooth sides to his head, no ears, a fine row of pale-gold-edged scales along the cheekbones, warm downcast gold eyes; no head hair: smooth black scales over his crown between the horns",
@@ -91,9 +91,13 @@
   "heightCm": 192,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "full plate, penitent's plate shaped like a monk's robe with a hooped steel skirt",
-  "clothes": "matt sorrow-green full plate covering him from neck to foot and shaped like a monk's robe, a smooth plain breastplate moulded to his broad chest and abs and buckled shut at both sides, a wide bell-shaped skirt of level steel hoops falling from the waist to the knees, a thick knotted rope belt sculpted in candle-gold metal around the middle, a broad round steel shoulder cape like a monk's cowl lying below his bare throat, full arm plates with one gauntlet on the right hand and the left hand bare, undyed oat quilted padding showing at the neck and elbows, plain green greaves and blunt plated boots",
+  "clothingSubtype": "tarnished gold full plate with a cracked halo",
+  "clothes": "once-splendid full plate in tarnished gold, dulled and scratched, a deep breastplate and belly plates moulded to his broad chest and abs and buckled shut, great rounded shoulder plates, a cracked golden halo ring fixed upright behind the collar, a torn sorrow-green half-cape, a plain oat rope tied round the waist, heavy greaves, one gauntlet on the right hand and the left hand bare",
   "palette": [
+   [
+    "tarnished gold",
+    "#98773a"
+   ],
    [
     "sorrow green",
     "#3f5f52"
@@ -101,15 +105,11 @@
    [
     "undyed oat",
     "#d8ccb0"
-   ],
-   [
-    "candle gold",
-    "#e8b84a"
    ]
   ],
-  "kit": "a broad round shield of warm candle-gold light raised from his bare left palm",
-  "variant": "radiant light shield",
-  "work": "Doctor: cleans and binds the wounded's cuts in the infirmary and sits with them through the night"
+  "kit": "a broad round shield of dimmed amber light with fine cracks running through it, raised from his bare left palm",
+  "variant": "dimmed light shield",
+  "work": "Doctor: cleans and binds wounds in the infirmary and sits with the patients through the night"
  },
  {
   "kind": "merc",

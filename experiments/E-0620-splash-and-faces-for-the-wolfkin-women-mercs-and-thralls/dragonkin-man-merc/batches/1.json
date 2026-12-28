@@ -115,41 +115,43 @@
  },
  {
   "id": "holy-3",
-  "plan": "carrying a wounded man out through falling fire",
+  "plan": "Fallen paladin holding the town gate against wraiths",
   "kind": "movement",
-  "shape": "haul or carry",
+  "shape": "brace or block",
   "low": false,
   "eyes": "viewer",
-  "pose": "He strides from the fire carrying a wounded soldier over one shoulder, light shield raised against falling beams, his sorrowful eyes on the viewer.",
-  "place": "At night, in thick smoke, at the doorway of a burning thatched farmhouse.",
-  "out": "matt sorrow-green full plate, closed armour shut over chest and belly, bell-shaped skirt of steel hoops to the knees, golden metal rope belt, round steel shoulder cape, green greaves, plated boots",
-  "kit": "a round shield of warm golden light from his palm",
-  "look": "thick plain dark horns swept back, right one snapped short, smooth head with no ears, straight deep snout, matt black scales, pale gold jaw, pale-gold-edged cheek scales, no hair, warm gold eyes",
+  "pose": "He braces his cracked amber light shield against a crashing tide of shadow wraiths, sorrowful, his face turned, eyes on the viewer.",
+  "place": "On a dark, windy evening, in the broken gateway of an old walled town.",
+  "out": "scratched, tarnished gold full plate, closed and buckled shut over chest and belly, great rounded shoulder plates, a cracked golden halo ring behind the collar, a torn sorrow-green half-cape, an oat rope at the waist, heavy greaves, one right gauntlet, his left hand bare",
+  "kit": "a round, cracked shield of dimmed amber light",
+  "look": "a dragon with matt black scales, pale gold lower jaw and throat, thick dark dragon horns swept back, the right snapped short, warm gold eyes, no hair, a black-scaled tail",
   "faces": [
-   "a grave, downcast gaze",
-   "a faint, undeserving smile",
-   "grave frown, eyes hard with resolve",
-   "a stricken, parted-mouth stare"
-  ]
+   "lowered brow, grave soft gaze",
+   "a shy, disbelieving small smile",
+   "bared fangs, grieving eyes",
+   "jaw slack, gold eyes stricken"
+  ],
+  "ears": ""
  },
  {
   "id": "magic-unorthodox-4",
-  "plan": "slinging five glowing dice straight at us",
+  "plan": "Wild mage's dice burst into fire, snow and petals",
   "kind": "movement",
   "shape": "throw",
   "low": false,
   "eyes": "viewer",
-  "pose": "He slings five glowing dice from his leather cup toward the viewer, belly swinging, smirking and winking, his face to the viewer.",
-  "place": "Late at night, in a low-beamed gaming room with green cloth tables and brass lamps.",
-  "out": "an emerald silk drape with an ivory border pinned at the left shoulder, right chest and half his belly bare, wide black dice-set belt, loose ivory silk trousers, black slippers",
-  "kit": "five fist-sized ivory dice glowing green, a leather cup",
-  "look": "swept-back black dragon horns strung with jade beads, smooth head with no ears, long whiskers, ivory dice-like cheek spots, short wide wedge snout, glossy bright red scales, ivory throat, no hair, gold eyes",
+  "pose": "He flings five big dice from his cup, bursting into flames, snowflakes and petals, smirking and winking, one eye on the viewer.",
+  "place": "At night, in a gilded gaming hall with round card tables and chandeliers.",
+  "out": "a sleeveless emerald mage's coat with a big upturned collar and scorched ragged hem, open over his bare chest and belly, a black leather belt set with ivory dice, baggy ivory silk trousers with one singed leg, leather wrist cuffs, black slippers",
+  "kit": "five fist-sized ivory dice, a scorched leather dice cup",
+  "look": "a dragon with glossy bright red scales, ivory muzzle underside, throat, chest and belly, ivory cheek spots, black dragon horns strung with jade beads, gold eyes, red tail with singed tuft",
   "faces": [
-   "a lazy, half-lidded smirk",
-   "a slow wink, cheeks full",
-   "smile gone, whiskers stiff",
-   "both sly eyes popped open"
-  ]
+   "sly, half-lidded gold eyes",
+   "a lazy smirk, one wink",
+   "smoking nostrils, bared fangs",
+   "whiskers shot straight out"
+  ],
+  "ears": ""
  },
  {
   "id": "polearm-1",

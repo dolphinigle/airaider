@@ -125,9 +125,9 @@
   "group": "two-handed-heavy",
   "job": "Two-handed heavy (Melee fighting style)",
   "id": "two-handed-heavy-4",
-  "name": "Desert twin-crescent axe palace guard",
+  "name": "Desert oath-bound rune knight",
   "archetypeFamily": "loyal retainer",
-  "twist": "A faithful Desert palace guard whose enormous crescent axe has never left his prince's doorway.",
+  "twist": "A faithful, massive Desert rune knight whose oath to his prince glows in runes along his arms and twin-crescent axe.",
   "personality": "faithful, steady, dignified, watchful, quiet",
   "expression": "calm and unwavering, chin raised",
   "face": "a Desert face, deep warm brown skin, a high-bridged nose, deep-set unwavering brown eyes, a cleanly shaved head, a thick black curled moustache, a gold ring in one ear",
@@ -137,24 +137,24 @@
   "heightCm": 187,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "half-plate, sleeveless lacquered palace cuirass with an inlaid crescent moon and crescent shoulder plates, eastern dress",
-  "clothes": "a sleeveless half-plate in smooth night-indigo lacquered steel, a deep breastplate and one broad belly plate moulded to his huge chest and abs, buckled shut at both sides and ending at the waist, one great palace-ochre crescent moon inlaid across the chest with its points turned up, a wide crescent-shaped ochre-rimmed steel plate over each shoulder, thick arms bare down to plain indigo steel forearm guards, a flat white-jade cloth belt, very full white-jade trousers gathered into tall night-indigo boots with ochre soles",
+  "clothingSubtype": "sleeveless rune-carved half-plate",
+  "clothes": "a sleeveless night-indigo steel half-plate moulded to his huge chest and abs and buckled shut at both sides, bands of carved runes glowing turquoise across the breastplate, crescent-shaped plates over both shoulders, thick bare arms with lines of glowing turquoise runes from shoulder to wrist, open steel wrist guards, a flat white-jade cloth belt, full white-jade trousers and tall indigo boots",
   "palette": [
    [
     "night indigo",
     "#202a5c"
    ],
    [
-    "palace ochre",
-    "#c8882c"
+    "rune turquoise",
+    "#38d6cc"
    ],
    [
     "white jade",
     "#dfeee0"
    ]
   ],
-  "kit": "a long-hafted great axe with twin crescent blades back to back",
-  "variant": "twin-crescent great axe",
+  "kit": "a long-hafted great axe with twin crescent blades back to back, turquoise runes glowing along the steel and haft",
+  "variant": "rune-carved twin-crescent great axe",
   "work": "Leadership: drill trainer of the gate guards",
   "heritage": "desert",
   "skin": "brown",

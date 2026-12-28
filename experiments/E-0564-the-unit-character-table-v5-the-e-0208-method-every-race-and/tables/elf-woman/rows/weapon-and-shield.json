@@ -76,9 +76,9 @@
   "group": "weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style)",
   "id": "weapon-and-shield-3",
-  "name": "Elf shield-wall captain",
+  "name": "Elf phalanx hoplite captain",
   "archetypeFamily": "strict disciplinarian",
-  "twist": "A severe elf captain who drills the shield wall and corrects every foot out of place.",
+  "twist": "A severe elf hoplite in a crested bronze helmet who drills the shield wall and corrects every foot out of place.",
   "personality": "severe, exacting, disciplined, fair",
   "expression": "a cool, critical stare with one brow raised",
   "face": "fair skin, pointed ears, a long elegant adult face with sharp high cheekbones, a narrow high-bridged nose and firm dark-rose lips, sharp green eyes under straight pale brows, platinum hair combed smooth from a side parting into a tight low bun",
@@ -86,25 +86,25 @@
   "bodyText": "an upright hourglass figure, a full bust, a clear waist, round hips, firm toned legs, smooth fair skin",
   "mark": "",
   "heightCm": 178,
-  "clothingFamily": "military",
-  "clothingSubtype": "fitted infantry officer's coat",
-  "clothes": "a parade green infantry coat tailored close at the waist, closed by two rows of black buttons, with a stiff black collar, black cuffs and short tails behind, two broad crossbelt white leather belts crossing the chest, spotless white gloves, tight white breeches, polished black boots over the knee",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "layered-linen hoplite cuirass",
+  "clothes": "a polished pale-bronze helmet with long cheek guards and a trim parade-green crest running side to side; a spotless white layered-linen cuirass shaped to the bust and waist, its middle covered in small bronze scales, stiff white shoulder flaps tied down in front, a pleated parade-green skirt to mid-thigh beneath white linen strips, bronze greaves and laced white sandals",
   "palette": [
+   [
+    "linen white",
+    "#f4f1e6"
+   ],
    [
     "parade green",
     "#2d6a3e"
    ],
    [
-    "crossbelt white",
-    "#f4f1e6"
-   ],
-   [
-    "black",
-    "#202222"
+    "pale bronze",
+    "#c9a866"
    ]
   ],
-  "kit": "a steel heater shield painted parade green with one white diagonal band, and a straight infantry sabre with a black grip",
-  "variant": "heater shield, straight sabre",
+  "kit": "a long straight spear with a narrow steel head, and a large round shield painted parade green with one white diagonal band",
+  "variant": "phalanx spear and round shield",
   "work": "Leadership: drill trainer who teaches recruits to march and hold formation"
  },
  {

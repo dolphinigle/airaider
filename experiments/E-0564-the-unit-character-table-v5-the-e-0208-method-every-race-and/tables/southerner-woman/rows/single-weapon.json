@@ -43,9 +43,9 @@
   "group": "single-weapon",
   "job": "Single weapon (Melee fighting style)",
   "id": "single-weapon-2",
-  "name": "Tribal leaf-blade veteran",
+  "name": "Tribal broken-sun paladin",
   "archetypeFamily": "haunted veteran",
-  "twist": "A solemn Tribal swordswoman who carries a broad leaf blade and asks for nothing.",
+  "twist": "A solemn Tribal fallen paladin with a cracked sun disc who carries her broad blade in penance and refuses all thanks.",
   "personality": "solemn, quiet, watchful, self-reliant",
   "expression": "a level, faraway gaze with a closed mouth",
   "face": "a Tribal face, deep warm brown skin, high wide cheekbones, a broad nose, full lips, dark heavy-lidded eyes, close-cropped tight black curls",
@@ -54,24 +54,24 @@
   "mark": "",
   "heightCm": 175,
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "mail: one-sleeved heavy mail with a slanted hem and an iron-plated girdle, orcish dress",
-  "clothes": "a hauberk of thick graphite-black iron ring mail, close over the chest and belly from a high riveted collar, one arm in a full mail sleeve under a plain round iron shoulder plate, the other arm bare to the shoulder, the hem cut on a long slant from one hip down to the opposite knee, a broad ochre leather girdle set with square iron plates buckled tight around her waist, fitted ochre leather breeches, a pale green sash knotted at the hip, tall iron-shinned boots",
+  "clothingSubtype": "one-sleeved mail with a cracked sun disc and torn tabard",
+  "clothes": "a graphite mail hauberk close over the chest and belly, one arm in a full mail sleeve and the other bare to the shoulder, a large cracked sun disc of dulled gold strapped across the breast, a faded sun-red half-tabard torn off at the knee, a broad leather girdle with gold studs, a single gold shoulder plate with its rays snapped short, dark breeches and iron-shinned boots",
   "palette": [
    [
     "graphite",
     "#4a4a50"
    ],
    [
-    "ochre",
-    "#c98b2f"
+    "dulled gold",
+    "#b8923f"
    ],
    [
-    "pale green",
-    "#b7d3a8"
+    "faded sun-red",
+    "#b5533f"
    ]
   ],
-  "kit": "a broad leaf-shaped iron short sword with a hide-wrapped grip",
-  "variant": "iron leaf blade",
+  "kit": "a broad leaf-shaped short sword with a small sun on the pommel and a hide-wrapped grip, its golden light nearly gone",
+  "variant": "sun-pommelled leaf blade",
   "work": "crafting: carves wooden bowls and tool handles in the workshop",
   "heritage": "tribal",
   "skin": "brown",

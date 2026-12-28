@@ -4,9 +4,9 @@
   "group": "spirit-unorthodox",
   "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
   "id": "spirit-unorthodox-1",
-  "name": "Orc masked bone-reader",
+  "name": "Orc bone-rattle witch doctor",
   "archetypeFamily": "masked mystery",
-  "twist": "A masked orc bone-reader who rattles carved ancestor bones and never says what they told him.",
+  "twist": "A secretive orc witch doctor in a big carved mask who shakes his bone rattle and never says whom he hexed.",
   "personality": "calm, secretive, watchful, patient",
   "expression": "a still, unreadable gaze through the mask",
   "face": "a lean, handsome adult orc face with ash-green skin, a carved pale bone half-mask shaped like an ancestor's brow covering the forehead and around the eyes, calm amber eyes behind its round eyeholes, high sharp cheekbones, a straight nose, a firm clean-shaven jaw, two small neat tusks, a smoothly shaved head with one small dark topknot tied with coral cord, pointed ears",
@@ -16,8 +16,8 @@
   "heightCm": 189,
   "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "close wrap tunic",
-  "clothes": "a long-sleeved spirit-ultramarine wrap tunic crossed over the chest and wound close to the shoulders, chest and waist, bound round the waist, forearms and calves with ember-coral cords, fitted ash-lavender wool trousers, soft ultramarine wrapped boots, a carved pale bone half-mask over the brow and eyes",
+  "clothingSubtype": "close wrap tunic with bone collar and big mask",
+  "clothes": "a big carved pale bone mask over the brow and eyes, its painted crest and short coral feathers rising a hand above his head, his jaw and tusks showing; a close spirit-ultramarine wrap tunic wound tight over chest and waist, a broad collar of small bones and coral beads, ember-coral cords round the forearms, fitted ash-lavender trousers and wrapped ultramarine boots",
   "palette": [
    [
     "spirit ultramarine",
@@ -32,8 +32,8 @@
     "#b8aed0"
    ]
   ],
-  "kit": "a bundle of small carved ancestor bones strung on a coral cord, with faint lavender spirit light flickering between them",
-  "variant": "ancestor bones",
+  "kit": "a long rattle of carved ancestor bones tied with coral cord, trailing lavender hex-smoke in which faint spirit faces drift",
+  "variant": "ancestor-bone rattle",
   "work": "Animal Handling: feeds, grooms and minds the company's pack mules"
  },
  {
