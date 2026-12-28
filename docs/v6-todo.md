@@ -31,9 +31,9 @@ Every screen of the game is accepted. Left:
 | B5 | **Woodcuts behind the buildings' sheets,** two a building | 100 | to do: first the table (FT-141, [woodcuts.md](design/woodcuts.md) section 2) |
 | B6 | **Newspaper pictures:** adverts, small news, large pictures for quiet weeks, each with its line of text | 200, 100 and 50 | to do: first the table (FT-147, woodcuts.md section 4) |
 | B7 | **Decorations for the fort,** in the fort's own style | 48 or more | to do (FT-145) |
-| B8 | **Item icons,** one for every half star of potions, raises, orbs and the like | 102 | to do (FT-151) |
-| B9 | **Icons for the body types** | 12 | to do (FT-168) |
-| B10 | **Small icons still missing:** the backgrounds Outlaw and Beast Handler, moodlets, weather, settings, Relics in the Decorate menu, a faction in debt or at war | a few dozen | to do (FT-166, FT-129, FT-145) |
+| B8 | **Item icons,** one for every half star of potions, raises, orbs and the like | 102 | in work, E-0670 (FT-151) |
+| B9 | **Icons for the body types** | 12 | in work, E-0670 (FT-168) |
+| B10 | **Small icons still missing:** Beast Handler, Relics, five relic effects, moodlets, weather and omens | 32 | in work, E-0670 (FT-166, FT-129) |
 | B11 | **Pictures for the epithet events** | 237 | after their stories (B12) |
 
 ### Texts
@@ -43,7 +43,6 @@ Every screen of the game is accepted. Left:
 | B12 | **Epithet events,** written again | 237 | in work ([E-0553](../experiments/E-0553-the-event-list-from-scratch-4-000-events-dealt-by-place-tone/README.md), FT-163) |
 | B13 | **Epithet names for a game without AI** | 68 deeds, for 379 people each | to do (FT-159, E-0714) |
 | B14 | **Attack names for a game without AI:** enough that a whole game does not repeat them | to count | to do (FT-107) |
-| B15 | **Enemy attack names,** about three for each kind of enemy and attack ("Cleave": Heave, Sweep) | to count | to do (FT-077) |
 | B16 | **Quest texts for a war, a trade war, a cold war and an alliance** | to count | to do (FT-102) |
 | B17 | **What a merc says at each curio** | every curio, by personality | parked: one line a personality serves for now (point 2881, E-0689) |
 
@@ -65,7 +64,6 @@ Every screen of the game is accepted. Left:
 | C1 | **Tiers 5 and 6 of the buildings:** what they do, their rooms, their 106 level-up events | for the release or after (FT-072, FT-128) |
 | C2 | **Prestige tiers 21 to 30:** the late game and its events | for the late game (FT-104) |
 | C3 | **More scenarios** beside the mercenary company | Early Access has one ([new-company.md](design/new-company.md)) |
-| C4 | **Building materials** that are not always wood, and no "this or that" in a price | to do (FT-048) |
 | C5 | **A bedroom of its own for each merc,** drawn from its luxury goods | to do (FT-046, FT-047) |
 | C6 | **Decoration slots inside buildings:** what goes in, and whether it does anything | to do (FT-144) |
 | C7 | **Translation:** which languages first | to do; the game is built ready for it (FT-078) |
@@ -78,7 +76,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 |---|---|---|
 | C8 | **The AI server,** with sharing drawn mercs between players, a switch for every use of the AI, and the AI painting your fort | FT-064, FT-095, FT-086, FT-120 |
 | C9 | **Rules that change from v5:** people leave and sales happen at End week, no Power number, undo a Prestige purchase, demolish, toggles take goods before needs, a warning before a building nobody can work in, all requests from the Contracts Office, the Bestiaries and new bonuses for eight Prestige buildings | FT-113, FT-114, FT-123, FT-130, FT-139, FT-146, FT-148, FT-125, FT-149 |
-| C10 | **Words and numbers:** whole numbers everywhere, "command limit" for manpower, "treasure chest" for lootbox, plain words for fan slang | FT-052, FT-094, FT-081, FT-079 |
+| C10 | **Words and numbers:** no decimals on the screen (9.2 bread reads 92), "command limit" for manpower, "treasure chest" for lootbox, ordinary words for fan slang such as "bara" | FT-052, FT-094, FT-081, FT-079 |
 | C11 | **Quests:** a faster and smarter success chance, a "skip battle" button, one music a quest, firearms and other shots | FT-157, FT-169, FT-111, FT-083 |
 | C12 | **Polish:** things move as they would by hand (the paper unfurls), building is animated, a build shows at once | FT-170, FT-057, FT-069 |
 
