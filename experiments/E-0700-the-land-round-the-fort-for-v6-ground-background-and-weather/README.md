@@ -531,6 +531,15 @@ All on Codex, free.
 - **Scene:** `FULL=1 FARLOW=.28 LOW=775 HIGH=.76 TRENCH=1` (`HLfront HLmid HLfar`), `layin.py`, split free by `near-HL1` and `rest-HL1` (0.14% of the dots differ), the valley's far end by `ownfar.py` (`far-HL1`; `FULL=1` is new there, it had shrunk paid layers to half size). Scene against painting: worst patch 17, most under 7. Deep ground 3.1, no line. 61 fps, 0 missing, no gap at any camera place.
 - The draft layers `HI*` were taken away online.
 
+### Round 62: the Wasteland's spring, autumn and winter, free drafts (point 3422)
+
+- **Each season has a colour of its own on the grey stone, else a dead city looks the same all year** (Claude's idea, for the designer to judge): spring wet dark ash, thin moss, tiny snowdrops between the graves; autumn wine-red creeper on the ruins and rust-brown grass; winter frost, icicles and blue ice, no snow (point 3333).
+- `wseason-<season>1`, `2`, attached: the full-size summer made small (`raw/earth/waste-summer-small.png`). 0 to 1 px moved, every landmark kept, no snow found.
+- **Turned down by the checks:** spring 1 (flower clumps .8 of a person); both winters (frosted grass tufts .7 to 1.0; the summer's own are .4 to .5). The winters' grass was lowered in an edit of the picture itself (`wseason-winter1b`, `2b`): .3 and .5.
+- **Shown:** Spring (`spring2`), Autumn A, B (`autumn1`, `2`), Winter A, B (`winter1b`, `2b`), tab "Wasteland seasons".
+- **For later:** the cut earth is only .55 to .77 like the summer's though the prompt asked for "stone for stone": lay the summer's own earth in by code. The winter fort is the snowy one; the Wasteland needs a frosted one without snow, and no snowfall in the scene.
+- The page holds about 252 of its 256 MB: take something away before the next land's stills.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.
