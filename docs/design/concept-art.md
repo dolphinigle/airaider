@@ -747,10 +747,10 @@ Accepted (point 3476; E-0724). **The [clickable mock](https://claude.ai/artifact
 - **The box:** what is left, also in hours of play and in new looks; what each use took this week, the sum of its rows in History. What the AI writes by itself has a switch a kind (FT-086); what is only made at the press of a button has none.
 - **Prices:** Input, Cached input, Output; under it what that comes to; and openly that it is 2.5 times OpenAI's.
 - **History:** each use with its tokens and credits.
-- **Buying:** packs at one rate, none marked as the best; the price in the player's own currency, Steam's own window asks for the money. An unused pack has Return. Spent first is what came with the game, then the oldest pack.
-- **A button that paints shows its price before the press,** one for each quality; with too few credits it says "Get more".
+- **Buying:** five packs at one rate, $5, $10, $20, $40 and $100 (pt 3479), none marked as the best; the price in the player's own currency, Steam's own window asks for the money. An unused pack has Return. Spent first is what came with the game, then the oldest pack.
+- **A button that paints shows its price before the press,** one for each quality, Medium (GPT Image 2.5) and High (2.6), the only two (pt 3479); with too few credits it says "Get more".
 - **Run out:** "Get more" or "Play on" (pt 893). **First start:** asks once whether to use the AI.
-- *In the mock only:* the numbers, the pack sizes, the kinds of use (FT-161 decides them), Steam's window.
+- *In the mock only:* the numbers, the kinds of use, Steam's window.
 
 ### Dragging a unit: notes for the v6 implementor
 
