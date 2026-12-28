@@ -3526,5 +3526,41 @@
    "total_tokens": 3594
   },
   "usd": 0.0713
+ },
+ {
+  "id": "paid-taigau-autumn-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1763,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 263
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3718
+  },
+  "usd": 0.072
+ },
+ {
+  "id": "paid-taigau-autumn-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1722,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 222
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3677
+  },
+  "usd": 0.0718
  }
 ]
