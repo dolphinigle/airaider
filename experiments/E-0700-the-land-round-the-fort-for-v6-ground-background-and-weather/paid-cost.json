@@ -1996,5 +1996,221 @@
    "total_tokens": 3679
   },
   "usd": 0.0718
+ },
+ {
+  "id": "paid-wsummer-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1676,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 176
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3631
+  },
+  "usd": 0.0715
+ },
+ {
+  "id": "paid-wwinter-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1692,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 192
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3647
+  },
+  "usd": 0.0716
+ },
+ {
+  "id": "paid-wautumn-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1687,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 187
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3642
+  },
+  "usd": 0.0716
+ },
+ {
+  "id": "paid-wsummer-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1739,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 239
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3694
+  },
+  "usd": 0.0718
+ },
+ {
+  "id": "paid-wautumn-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1741,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 241
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3696
+  },
+  "usd": 0.0719
+ },
+ {
+  "id": "paid-wautumn-close",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1767,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 267
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3722
+  },
+  "usd": 0.072
+ },
+ {
+  "id": "paid-wsummer-close",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1767,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 267
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3722
+  },
+  "usd": 0.072
+ },
+ {
+  "id": "paid-wwinter-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1745,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 245
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3700
+  },
+  "usd": 0.0719
+ },
+ {
+  "id": "paid-wwinter-close",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1771,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 271
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3726
+  },
+  "usd": 0.072
+ },
+ {
+  "id": "paid-wsummer-mid",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1750,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 250
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3705
+  },
+  "usd": 0.0719
+ },
+ {
+  "id": "paid-wwinter-mid",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1754,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 254
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3709
+  },
+  "usd": 0.0719
+ },
+ {
+  "id": "paid-wautumn-mid",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1750,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 250
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3705
+  },
+  "usd": 0.0719
  }
 ]

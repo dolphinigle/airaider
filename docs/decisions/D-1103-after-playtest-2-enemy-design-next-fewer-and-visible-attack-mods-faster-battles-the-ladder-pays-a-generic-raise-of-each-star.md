@@ -6815,3 +6815,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3428. **After a lesson, pupil and teacher go back to the job they had, if any** (2026-12-28, the designer). Verbatim: "v5: incorrect. after lesson pupil and teacher are returned to their pevious job, in any." v5 does this since point 1472 (nobody leaves a seat, it only idles while the lesson runs; `endFinishedLessons`); point 1110's "become idle" no longer holds, and v6 does the same.
 
 3431. **The Wasteland's spring, autumn and winter are good; its summer gets a little green, like the autumn's creeper** (2026-12-28, the designer; E-0700 round 64). Verbatim: "all good except summer, it should have a little greeneries mimicing the autumn one".
+
+3449. **The Wasteland's year is accepted and goes to full size: spring = the first finished picture, summer C (green creeper), autumn C (red creeper), winter A (frost and ice)** (2026-12-28, the designer; E-0700 round 65). Verbatim, to that set: "yup looks good. ok go ahead and openai ti".
