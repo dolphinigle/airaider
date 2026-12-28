@@ -229,22 +229,23 @@
  },
  {
   "id": "weapon-and-shield-3",
-  "plan": "Marching past the crowd with a sword salute",
+  "plan": "Radiant valkyrie standing proud in wings of light",
   "kind": "attitude",
-  "shape": "walk",
+  "shape": "power stance",
   "low": false,
   "eyes": "viewer",
-  "pose": "She struts in a parade march, sword upright in salute and polished shield gleaming, flashing a dimpled open smile, eyes on the viewer.",
-  "place": "On a bright noon, with petals falling, on a city street of plaster houses.",
-  "out": "a fitted parade-blue coat buttoned from high silver-braided collar to waist, rose madder cuffs and facings, silver sash, white wool breeches, tall black riding boots, white gauntlet gloves, blue shako with rose plume",
-  "kit": "a mirror-polished heater shield with silver rose, an arming sword",
-  "look": "deep moss-green skin, long glossy copper-red high ponytail with a short side fringe, warm brown eyes, deep dimples, small tusks, silver studs",
+  "pose": "She stands proud with great wings of light spread behind her, spear upright and mirror shield gleaming, smiling warmly, her sparkling eyes on the viewer.",
+  "place": "In golden evening light, on a snowy mountain peak above the clouds.",
+  "out": "a closed white scale corselet edged in gold, shut to the collar over chest and belly, gold feathered shoulder and hip plates, a short pleated white skirt, white leggings, white gloves, gold greaves, a rose half-cape and an open winged gold helm",
+  "kit": "a mirror-bright round shield and a slender white spear",
+  "look": "deep moss-green skin, long glossy copper-red hair in a high ponytail with a short swept fringe, warm brown eyes, dimples, small tusks, pointed ears with silver studs",
   "faces": [
-   "eyes front, smile tucked in, dimpled",
-   "beaming, eyes squeezed, happy tears",
-   "glaring over shield rim, brows slanted",
-   "helmet slipped, one eye showing, agape"
-  ]
+   "a gracious, dimpled glow",
+   "a beaming, crowd-loving smile",
+   "proud chin up, brows stern",
+   "a hushed O between tusks"
+  ],
+  "ears": ""
  },
  {
   "id": "animal-handling-3",

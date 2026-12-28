@@ -1,0 +1,826 @@
+{
+"easterner-woman/lightning-1": {
+"kind": "merc",
+"job": "Lightning (Magic fighting style)",
+"id": "lightning-1",
+"name": "Japanese thunder-song stage star",
+"archetypeFamily": "idol / diva",
+"twist": "A sparkling Japanese stage star who sings with the thunder and lights up the whole field.",
+"personality": "radiant, confident, hard-working, generous, a little vain",
+"expression": "a dazzling open smile with bright eyes",
+"face": "a Japanese face, adult and lively, with fair skin, a softly tapered jaw, a small straight nose, high smooth cheeks and full rosy lips; large upturned golden eyes with long dark lashes; blonde hair in a long high side tail tied with a pink-violet ribbon, side-swept bangs",
+"body": "slender",
+"bodyText": "tall and willowy grown woman, long legs, a narrow waist, light dancer's muscle, fair skin on her bare midriff and shoulders",
+"mark": "",
+"heightCm": 166,
+"clothingFamily": "skimpy",
+"clothingSubtype": "crop top with a short skirt",
+"clothes": "a sleeveless electric yellow satin crop top edged with tiny brass thunderbolts, a bare midriff, a short pink-violet and deep blue striped skirt over fitted blue shorts, a deep blue silk sash knotted at one hip, loose pink-violet silk cuffs at the wrists and tall deep blue boots with yellow laces",
+"palette": [
+[
+"electric yellow",
+"#fff03a"
+],
+[
+"pink violet",
+"#d25be0"
+],
+[
+"deep blue",
+"#22309a"
+]
+],
+"kit": "a short brass stage wand hung with brass thunderbolts and ribbons, with golden bolts of light that ring out from her singing",
+"variant": "singing thunder",
+"work": "Artistry: sings and dances for the evening crowd on the tavern stage",
+"heritage": "japanese",
+"skin": "fair",
+"dress": "catfolk"
+},
+"elf-man/leadership-5": {
+"kind": "merc",
+"job": "Leadership (work skill)",
+"id": "leadership-5",
+"name": "Elf courteous majordomo",
+"archetypeFamily": "gentleman",
+"twist": "A courteous elf majordomo who runs the great house gracefully and bows to soldier and lord.",
+"personality": "courteous, warm, attentive, composed",
+"expression": "a gentle, welcoming smile with soft eyes",
+"face": "golden skin, light brown hair neatly combed back and tied at the nape with a forest-green ribbon, kind green eyes, soft straight brows, a fine long nose, a clean-shaven, handsome oval face with a faint dimple, pointed ears",
+"body": "hunk",
+"bodyText": "a strong, well-proportioned build, broad shoulders, full firm chest, neat waist, golden skin",
+"mark": "",
+"heightCm": 185,
+"bulge": "none",
+"clothingFamily": "uniform, body-hugging",
+"clothingSubtype": "butler's tailcoat",
+"clothes": "a fitted bronze-brown tailcoat with forest-green lapels, cut tight across the shoulders and arms, a snug cream waistcoat with leaf-shaped buttons hugging the chest, a neat white cravat, white gloves, slim forest-green trousers, polished brown buckled shoes",
+"palette": [
+[
+"bronze brown",
+"#7a5a35"
+],
+[
+"cream",
+"#f4ecd8"
+],
+[
+"forest",
+"#2e4b38"
+]
+],
+"kit": "a green leather household ledger with a plain cover and a great ring of polished brass house keys",
+"variant": "ledger and house keys",
+"work": "Leadership: steward, directs the household staff, receives guests and keeps the great house in order"
+},
+"elf-man/unarmed-4": {
+"kind": "merc",
+"job": "Unarmed (Melee fighting style)",
+"id": "unarmed-4",
+"name": "Elf champion prizefighter",
+"archetypeFamily": "jaded cynic",
+"twist": "A weary elf prizefighter who has won everything twice and still shows up for the next bout.",
+"personality": "weary, dry, steady, experienced",
+"expression": "a tired, dry half-smile",
+"face": "fair skin, pointed ears, a handsome mature face with a long jaw, a once-broken nose, lined eyes and hollow cheeks; short grey-blond hair swept back; grey stubble; tired green eyes",
+"body": "mature",
+"bodyText": "mature, well-kept boxer's build, solid chest, dense shoulders, long arms and a firm waist, fair skin",
+"mark": "",
+"heightCm": 177,
+"bulge": "none",
+"clothingFamily": "skimpy",
+"clothingSubtype": "boxing trunks and champion's belt",
+"clothes": "bare chest, loose faded-purple cloth boxing trunks to mid-thigh with worn-gold side bands, a wide old champion's belt of purple leather with a plain worn-gold plate, a frayed purple ringside towel slung round his neck, white cloth wraps on the hands, low laced leather boots",
+"palette": [
+[
+"faded purple",
+"#87709e"
+],
+[
+"worn gold",
+"#bfa050"
+],
+[
+"linen white",
+"#efeee8"
+]
+],
+"kit": "fists wrapped in white cloth for boxing, a frayed purple ringside towel",
+"variant": "cloth-wrapped boxing",
+"work": "Intimidation: trains new fighters in the Training Pit and keeps them in line"
+},
+"elf-woman/faith-3": {
+"kind": "merc",
+"job": "Faith (Spirit fighting style)",
+"id": "faith-3",
+"name": "Elf choir singer",
+"archetypeFamily": "idol / diva",
+"twist": "A soulful elf choir singer whose hymns fill the battlefield and steady every heart.",
+"personality": "soulful, warm, confident, uplifting",
+"expression": "a radiant, open smile with shining eyes",
+"face": "a striking adult elf face with deep brown skin, pointed ears with small gold hoops, high round cheekbones, a broad soft nose and full lips tinted dark red; long, thick black curls falling past the shoulders, swept back from one temple with gold pins; radiant amber eyes with long lashes",
+"body": "curvy",
+"bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth deep brown skin with a warm sheen",
+"mark": "",
+"heightCm": 173,
+"clothingFamily": "uniform, body-hugging",
+"clothingSubtype": "fitted choir gown",
+"clothes": "a floor-length choir-crimson velvet gown cut close from the shoulders to the knees and flaring at the hem, with a modest square neckline edged in gold braid; sleeves tight to the elbow, then opening wide, lined with sky-silver satin; a long cream-gold silk stole embroidered with simple sunrays, resting around the neck and held flat by a narrow gold belt; crimson heeled slippers",
+"palette": [
+[
+"choir crimson",
+"#a31f3c"
+],
+[
+"cream gold",
+"#f6e2a6"
+],
+[
+"sky silver",
+"#b9cfe0"
+]
+],
+"kit": "a gilded crimson hymnal, soft rings of golden light spreading from it with her singing",
+"variant": "gilded hymnal and hymns",
+"work": "Artistry: sings for the company and its guests in the evenings"
+},
+"northerner-man/animal-handling-2": {
+"kind": "merc",
+"job": "Animal Handling (work skill)",
+"id": "animal-handling-2",
+"name": "Nordic goatherd",
+"archetypeFamily": "nice guy",
+"twist": "A good-natured Nordic goatherd who helps at every farm and is liked by every goat.",
+"personality": "friendly, helpful, easy-going, dependable",
+"expression": "a wide, open smile with crinkled eyes",
+"face": "a Nordic face with fair, heavily freckled skin, round firm cheeks, a short broad nose and laugh lines; bright blue eyes under pale ginger brows; short ginger-blond curls; a full, curly ginger-blond beard, neatly rounded",
+"body": "musclegut",
+"bodyText": "big muscles with a big round belly, thick arms and sturdy thighs; fair freckled skin with curly ginger-blond hair over the chest, belly and forearms",
+"mark": "",
+"heightCm": 179,
+"bulge": "large",
+"clothingFamily": "non-revealing, body-hugging",
+"clothingSubtype": "shirt straining over the belly",
+"clothes": "a tight rust and buttermilk checked wool shirt straining over his chest and round belly, sleeves rolled above the elbows and the hem tucked in; sturdy buttermilk cloth braces; snug meadow green wool trousers; thick buttermilk knitted socks folded over short rust-brown leather boots",
+"palette": [
+[
+"checked rust",
+"#c25b34"
+],
+[
+"meadow green",
+"#5f9c46"
+],
+[
+"buttermilk",
+"#f8ecc4"
+]
+],
+"kit": "birch-bark herding pipes on a leather strap, and a wooden milking pail",
+"variant": "herding pipes and pail",
+"work": "Animal Handling: milks the goats and leads the herd in and out of the goat barn",
+"heritage": "nordic",
+"skin": "fair, freckled",
+"dress": "northern",
+"bodyHair": "standard",
+"lowerGarment": "snug meadow green wool trousers"
+},
+"northerner-man/artistry-3": {
+"kind": "merc",
+"job": "Artistry (work skill)",
+"id": "artistry-3",
+"name": "Slavic bass singer",
+"archetypeFamily": "gentle giant",
+"twist": "A shy, enormous Slavic bass singer whose deep, soft voice quiets every room.",
+"personality": "shy, gentle, sincere, calm",
+"expression": "a small bashful smile with blushing cheeks",
+"face": "a broad Slavic face with fair skin and a steady blush over wide cheekbones, a soft rounded nose and heavy gentle brows; short chestnut-ash hair brushed forward, a broad full chestnut beard, soft brown-green eyes",
+"body": "bear",
+"bodyText": "enormous heavy build with a massive chest, a solid thick belly and great round arms, fair skin with a light dusting of chestnut hair on the chest and forearms",
+"mark": "",
+"heightCm": 190,
+"bulge": "none",
+"clothingFamily": "non-revealing, body-hugging",
+"clothingSubtype": "tunic straining over the chest and belly",
+"clothes": "a hip-length burgundy wool choir tunic stretched tight over the chest, belly and upper arms, a high standing collar and cuffs embroidered in antique gold, a narrow pale pink woven belt, fitted dark burgundy trousers, polished brown boots",
+"palette": [
+[
+"burgundy",
+"#6d1a30"
+],
+[
+"antique gold",
+"#bf9a4a"
+],
+[
+"pale pink",
+"#efc9c6"
+]
+],
+"kit": "a large antique-gold tuning fork with a turned wooden handle for giving the opening note",
+"variant": "bass voice, tuning fork",
+"work": "Artistry: sings deep choral songs and ballads for the tavern's guests",
+"heritage": "slavic",
+"skin": "fair",
+"dress": "northern",
+"bodyHair": "light"
+},
+"northerner-man/intimidation-8": {
+"kind": "merc",
+"job": "Intimidation (work skill)",
+"id": "intimidation-8",
+"name": "Nordic pit master",
+"archetypeFamily": "daddy",
+"twist": "A fatherly Nordic pit master who scares new fighters straight and feeds them afterwards.",
+"personality": "fatherly, stern, warm, loud",
+"expression": "a broad, proud grin",
+"face": "a Nordic face, ruddy freckled skin, a big straight nose, laugh lines, round cheeks, warm green eyes under bushy red brows, short red hair greying at the temples, a big full red beard with grey streaks",
+"body": "musclegut",
+"bodyText": "stout musclegut build, big muscles with a big round belly, thick hairy forearms, ruddy freckled skin under heavy greying red chest hair",
+"mark": "",
+"heightCm": 185,
+"bulge": "none",
+"clothingFamily": "armored, light",
+"clothingSubtype": "boiled-leather trainer's armour, separate chest and belly plates, northern dress",
+"clothes": "thick brick-red boiled-leather trainer's armour in two smooth pieces, a broad chest plate and a big rounded belly plate joined by short brown straps and buckled shut at the sides, one large square leather shoulder guard on the right, a bright blue cloth armband on the left upper arm, an oatmeal padded shirt beneath with the sleeves rolled above the elbows, long brick-red leather forearm guards, loose oatmeal trousers tucked into sturdy brown boots with leather shin guards",
+"palette": [
+[
+"brick",
+"#a8492f"
+],
+[
+"armband blue",
+"#3565b5"
+],
+[
+"oatmeal",
+"#dccfb3"
+]
+],
+"kit": "a broad wooden training sword and a huge iron stew ladle hung at his belt",
+"variant": "wooden training sword",
+"work": "Intimidation: Training Pit master, toughens up new fighters with hard drills and a roaring voice",
+"heritage": "nordic",
+"skin": "ruddy",
+"dress": "northern",
+"bodyHair": "standard"
+},
+"northerner-woman/roguery-4": {
+"kind": "merc",
+"job": "Roguery (work skill)",
+"id": "roguery-4",
+"name": "Slavic Salon dancer",
+"archetypeFamily": "idol / diva",
+"twist": "A celebrated Slavic dancer who makes the whole Salon hold its breath and then applaud.",
+"personality": "radiant, proud, passionate, generous",
+"expression": "dazzling, self-assured smile with shining eyes",
+"face": "a Slavic face, fair skin, wide high cheekbones, a strong elegant nose, brilliant grey eyes lined in black, dark arched brows, full magenta lips, long glossy black-brown curls falling past the shoulders",
+"body": "voluptuous",
+"bodyText": "a very full bust, wide hips, strong dancer's thighs, a fair, softly muscled back",
+"mark": "",
+"heightCm": 171,
+"clothingFamily": "revealing",
+"clothingSubtype": "backless silk dance dress",
+"clothes": "magenta silk dance dress with a firm gold-jewelled bodice, a halter neck and a fully bare back, a swirling calf-length skirt slit to mid-thigh, two turquoise patterned sashes tied at the hips, gold bangles, flat gold dancing sandals",
+"palette": [
+[
+"magenta",
+"#c81f7c"
+],
+[
+"turquoise",
+"#28b5b5"
+],
+[
+"gold",
+"#f0c75a"
+]
+],
+"kit": "gold-inlaid ebony castanets on turquoise silk cords and a long turquoise silk dancing veil",
+"variant": "castanets, veil",
+"work": "Roguery: the Salon's star courtier, enchanting noble guests with private dances and keeping their favour",
+"heritage": "slavic",
+"skin": "fair",
+"dress": "catfolk"
+},
+"orc-woman/animal-companion-1": {
+"kind": "merc",
+"job": "Animal companion (Spirit fighting style)",
+"id": "animal-companion-1",
+"name": "Orc ram-companion wanderer",
+"archetypeFamily": "airhead",
+"twist": "A happy orc who wanders into battle beside her shaggy ram and trusts him completely.",
+"personality": "happy, trusting, dreamy, affectionate",
+"expression": "a wide, carefree smile with bright, slightly unfocused eyes",
+"face": "an adult orc woman's soft heart-shaped face, light spring-green skin with a rosy tint on the cheeks, large pink eyes with pale lashes, a short rounded nose, full lips, two small neat white tusks, long pointed ears, a big puffy cloud of cream-white curls to the shoulders",
+"body": "curvy",
+"bodyText": "an hourglass figure with a full bust, a clear soft waist, round hips and strong smooth thighs, light spring-green skin",
+"mark": "",
+"heightCm": 173,
+"clothingFamily": "skimpy",
+"clothingSubtype": "two-piece",
+"clothes": "a fluffy lamb-cream wool band top with wide shoulder straps and matching high-cut fluffy wool shorts, a broad meadow-pink ribbon sash tied in a bow at one side, grass-green and cream striped knitted leg warmers over soft hide ankle boots; bare shoulders, midriff and thighs",
+"palette": [
+[
+"lamb cream",
+"#fff4dc"
+],
+[
+"meadow pink",
+"#f58fb0"
+],
+[
+"grass",
+"#5fae3b"
+]
+],
+"kit": "a shaggy cream fighting ram with heavy curled horns, a pink ribbon and a half-nibbled plaited straw wreath round his neck",
+"variant": "shaggy fighting ram",
+"work": "Animal Handling: shears, brushes and feeds the sheep in the livestock barn"
+},
+"orc-woman/doctor-2": {
+"kind": "merc",
+"job": "Doctor (work skill)",
+"id": "doctor-2",
+"name": "Orc infirmary matron",
+"archetypeFamily": "strict disciplinarian",
+"twist": "A strict orc matron who enforces clean sheets, clean hands and early bedtimes in the infirmary.",
+"personality": "strict, orderly, sharp-eyed, dutiful, caring",
+"expression": "stern look with one raised brow",
+"face": "a striking adult orc face with sage green skin, high cheekbones, a narrow straight nose, thin arched brows, sharp grey-green eyes, firm dark rose lips and small neat polished tusks; dark brown hair in a tight, smooth chignon, small silver earrings in her pointed ears",
+"body": "curvy",
+"bodyText": "an hourglass figure, a full bust, a clear waist, round hips, upright shoulders, smooth sage green skin",
+"mark": "",
+"heightCm": 176,
+"clothingFamily": "uniform, body-hugging",
+"clothingSubtype": "fitted matron's dress",
+"clothes": "crisp white matron's dress cut close from its high collar to below the knee, two rows of navy buttons down the front, mint-green cuffs and collar edge, wide navy belt with a silver buckle, low stiff white cap with a navy band, white stockings, navy heeled shoes",
+"palette": [
+[
+"hospital white",
+"#f8f9f7"
+],
+[
+"navy",
+"#1d2f5e"
+],
+[
+"mint",
+"#9bd6bd"
+]
+],
+"kit": "a stout navy-lacquered cane for rapping on bedposts, and a slim navy leather case holding a glass thermometer",
+"variant": "lacquered cane and thermometer",
+"work": "Doctor: matron of the infirmary, running the ward and checking patients for fever"
+},
+"orc-woman/intimidation-8": {
+"kind": "merc",
+"job": "Intimidation (work skill)",
+"id": "intimidation-8",
+"name": "Orc hooded interrogator",
+"archetypeFamily": "mysterious",
+"twist": "A hooded orc interrogator who already seems to know the answers before she asks.",
+"personality": "quiet, perceptive, secretive, unhurried",
+"expression": "a faint closed smile with a searching gaze",
+"face": "grey-violet-green skin, a lean adult face with hollow cheeks, a long fine nose and dark lips, thin tusks ringed in silver, deep-set pale green eyes shaded by a hood, long silver-violet hair spilling out on both sides of the hood",
+"body": "slender",
+"bodyText": "tall and lean, long neck, fine bare shoulders, a narrow waist, long legs, cool grey-violet-green skin",
+"mark": "",
+"heightCm": 174,
+"clothingFamily": "revealing",
+"clothingSubtype": "bare-shouldered open robe",
+"clothes": "a deep-violet robe cut off both shoulders with a separate deep hood, wide sleeves edged in moon grey, worn open below a broad poison-green sash, a moon-grey wrapped bodice beneath, deep-violet trousers wound with grey cloth bands to the knee and soft pointed shoes",
+"palette": [
+[
+"deep violet",
+"#3f2463"
+],
+[
+"moon grey",
+"#c5c8d0"
+],
+[
+"poison green",
+"#7fbf3f"
+]
+],
+"kit": "a small lantern of carved bone with a poison-green flame and a silver eye pendulum on a long fine chain",
+"variant": "bone lantern and pendulum",
+"work": "Intimidation: interrogator for the thrall master, questions captives and learns who they were"
+},
+"southerner-man/animal-handling-1": {
+"kind": "merc",
+"job": "Animal Handling (work skill)",
+"id": "animal-handling-1",
+"name": "Indian royal elephant driver",
+"archetypeFamily": "loyal retainer",
+"twist": "A devoted Indian elephant driver who bathes the royal elephants and sleeps beside their stalls.",
+"personality": "devoted, steady, proud, gentle with animals",
+"expression": "calm, loyal half-smile",
+"face": "an Indian face, warm brown skin, a strong straight nose, thick dark brows, a full black beard trimmed square, short black hair under a wound red turban, loyal dark brown eyes",
+"body": "bara",
+"bodyText": "broad heavy shoulders and sculpted brown chest and arms, thick neck, flat hard abs",
+"mark": "",
+"heightCm": 186,
+"bulge": "none",
+"clothingFamily": "uniform, body-hugging",
+"clothingSubtype": "fitted crossover mahout court jacket",
+"clothes": "short fitted royal-red crossover court jacket tied at the side, gold braid along the edges and cuffs, straining over his chest and arms, a gold-tasselled royal-red elephant headcloth over one shoulder, narrow white trousers, red turban, bare feet with brass ankle rings",
+"palette": [
+[
+"royal red",
+"#b81d2c"
+],
+[
+"elephant grey",
+"#8e9299"
+],
+[
+"gold braid",
+"#e2bd55"
+]
+],
+"kit": "a long-handled scrubbing brush and a gold-tasselled royal-red elephant headcloth",
+"variant": "scrub brush, elephant headcloth",
+"work": "Animal Handling: bathing, feeding and grooming the elephants at the stables",
+"heritage": "indian",
+"skin": "brown",
+"dress": "southern"
+},
+"southerner-man/faith-4": {
+"kind": "merc",
+"job": "Faith (Spirit fighting style)",
+"id": "faith-4",
+"name": "Indian bandit turned pilgrim",
+"archetypeFamily": "penitent",
+"twist": "A remorseful Indian former bandit who now keeps a roadside shrine and prays quietly for those he wronged.",
+"personality": "remorseful, quiet, humble, patient, steady",
+"expression": "downcast eyes and a faint, rueful smile",
+"face": "an Indian face, deep warm brown skin, thick wavy black hair falling loose to the shoulders, a short dense black beard, downcast dark brown eyes under heavy straight brows, a broad strong nose, a square jaw, full lips",
+"body": "hunk",
+"bodyText": "tall hunk build, broad brown shoulders and strong forearms, a firm chest and flat stomach",
+"mark": "",
+"heightCm": 181,
+"bulge": "none",
+"clothingFamily": "non-revealing, plain",
+"clothingSubtype": "hooded pilgrim's robe",
+"clothes": "long loose dusty-indigo wool pilgrim's robe to the ankles with wide sleeves pushed back to the forearms, its deep hood lowered onto his shoulders, a long marigold cloth stole hanging down both sides of the chest, a knotted walnut-brown rope belt, plain worn leather sandals",
+"palette": [
+[
+"dusty indigo",
+"#4a5578"
+],
+[
+"marigold",
+"#e8a838"
+],
+[
+"walnut brown",
+"#5a3a24"
+]
+],
+"kit": "a shoulder-high wooden pilgrim's staff topped with his broken bandit sabre, its head ringed by a soft warm ward of light",
+"variant": "sabre-topped staff",
+"work": "Nature: tending the vegetable garden and planting seedlings",
+"heritage": "indian",
+"skin": "brown",
+"dress": "southern"
+},
+"southerner-man/spirit-unorthodox-2": {
+"kind": "merc",
+"job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+"id": "spirit-unorthodox-2",
+"name": "Island drowned-crew warden",
+"archetypeFamily": "stoic warrior",
+"twist": "A silent Island guardian who commands a drowned crew's ghosts and has promised them all rest.",
+"personality": "silent, steadfast, solemn, loyal",
+"expression": "a calm, solemn gaze with closed lips",
+"face": "a Polynesian islander face with brown skin, a broad nose, strong square jaw and heavy brows; long black braids with a wet sheen; a short full black beard; solemn, steady dark brown eyes",
+"body": "bara",
+"bodyText": "a massive bara build, a broad chest, sculpted abs, thick arms, sea-darkened brown skin on the forearms and neck",
+"mark": "",
+"heightCm": 186,
+"bulge": "none",
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "mail",
+"clothes": "a hip-length dark green mail shirt crusted with small barnacles, pale whale-bone pauldrons, a kelp-dark half-cloak over one shoulder, a short rope across the chest for the barnacled ship's wheel, bare brown forearms, fitted dark trousers, wrapped boots",
+"palette": [
+[
+"drowned green",
+"#37594f"
+],
+[
+"whale bone",
+"#e3dcc8"
+],
+[
+"ghost blue",
+"#86c5ee"
+]
+],
+"kit": "an old barnacled ship's wheel on a short rope, wreathed in the pale blue ghosts of a drowned crew",
+"variant": "drowned crew ghosts",
+"work": "Survival: casts and hauls fishing nets for the camp's table",
+"heritage": "beach",
+"skin": "brown",
+"dress": "northern"
+},
+"southerner-woman/faith-2": {
+"kind": "merc",
+"job": "Faith (Spirit fighting style)",
+"id": "faith-2",
+"name": "Indian temple guard captain",
+"archetypeFamily": "strict disciplinarian",
+"twist": "A stern Indian temple guard captain who drills her sisters at dawn and keeps every vow.",
+"personality": "strict, upright, dutiful, demanding, fair",
+"expression": "firm mouth, sharp watchful eyes",
+"face": "an Indian face, tanned golden-brown skin, a long thick black braid falling from under a rose-white turban scarf, brown almond eyes under strong arched brows, a straight nose, a small gold nose stud",
+"body": "curvy",
+"bodyText": "an hourglass figure, a full bust, a clear waist, round hips; tanned golden-brown hands and throat",
+"mark": "",
+"heightCm": 170,
+"clothingFamily": "uniform, plain",
+"clothingSubtype": "temple guard's angarkha coat",
+"clothes": "a long deep-violet quilted temple guard's angarkha coat tied at the side and falling to the calves, worn over loose leaf-green salwar trousers; a fringed leaf-green waist sash, a rose-white turban scarf with its tail crossing the chest, and leather sandals",
+"palette": [
+[
+"deep violet",
+"#3e2f8a"
+],
+[
+"leaf green",
+"#5aa03a"
+],
+[
+"rose white",
+"#f6e0e0"
+]
+],
+"kit": "long brass-bound lathi staff, a rayed brass sun-disc seal on her sash, and vow prayers",
+"variant": "brass-bound lathi",
+"work": "Intimidation: trains fighters in the Training Pit with staff drills",
+"heritage": "indian",
+"skin": "tanned",
+"dress": "southern"
+},
+"southerner-woman/roguery-4": {
+"kind": "merc",
+"job": "Roguery (work skill)",
+"id": "roguery-4",
+"name": "Indian Salon beauty",
+"archetypeFamily": "gyaru",
+"twist": "A glamorous, chatty Indian beauty who knows all the Salon's gossip and dresses to start more.",
+"personality": "chatty, glamorous, sociable, fashionable, lively",
+"expression": "a bright gossiping grin, eyes wide with news",
+"face": "an Indian face, warm tanned skin, long loose black waves with a jewelled side clip, large brown eyes lined in kohl, arched thick brows, a small gold nose stud, glossy rosy lips",
+"body": "voluptuous",
+"bodyText": "a very full bust, wide hips, soft strong thighs, smooth tanned waist and back",
+"mark": "",
+"heightCm": 165,
+"clothingFamily": "revealing",
+"clothingSubtype": "low-backed lehenga with bare midriff",
+"clothes": "a rose-pink lehenga skirt embroidered in gold, a short rose choli tied with gold tassels across a bare back, a sheer mint dupatta draped over one arm, bare midriff, layered gold necklaces, silver peacock anklets dripping with mint glass beads",
+"palette": [
+[
+"rose pink",
+"#e46e95"
+],
+[
+"mint",
+"#a6dcc2"
+],
+[
+"gold",
+"#d8b34a"
+]
+],
+"kit": "silver peacock anklets dripping with mint glass beads and stacked glass and gold bangles",
+"variant": "peacock anklets",
+"work": "Roguery: Salon courtier, trading gossip and charming guests",
+"heritage": "indian",
+"skin": "tanned",
+"dress": "southern"
+},
+"westerner-man/dark-4": {
+"kind": "merc",
+"job": "Dark (Magic fighting style)",
+"id": "dark-4",
+"name": "European haunted-house watchman",
+"archetypeFamily": "bishop cynic",
+"twist": "A sardonic European night watchman of haunted houses who scorns superstition and commands the dark himself.",
+"personality": "sardonic, unshakeable, sharp-tongued, quietly caring",
+"expression": "one eyebrow raised, a dry, crooked smirk",
+"face": "a European face with pale skin, broad cheeks, a strong hooked nose and a deep smile line beside the mouth; black hair receding to a sharp widow's peak and combed back, a neat pointed black beard; heavy-lidded green eyes under thick angled brows",
+"body": "musclegut",
+"bodyText": "musclegut build, big muscles with a big round belly, heavy shoulders and thick arms, pale skin",
+"mark": "",
+"heightCm": 180,
+"bulge": "none",
+"clothingFamily": "skintight",
+"clothingSubtype": "tight coat-dress, elven velvet",
+"clothes": "a knee-length night-pine velvet coat-dress cut close to the chest, arms and round belly, a curved row of tarnished-silver buttons down one side, a high collar of overlapping tarnished-silver leaves, nightmare-violet silk piping and tight cuffs, close black hose and soft pointed boots",
+"palette": [
+[
+"night pine",
+"#1d3b34"
+],
+[
+"tarnished silver",
+"#9da3a2"
+],
+[
+"nightmare violet",
+"#6f48a0"
+]
+],
+"kit": "a silver watchman's ratchet that whirls nightmares out as curling black and violet smoke",
+"variant": "nightmare ratchet",
+"work": "Doctor: night watch in the infirmary, giving sleeping draughts and easing the patients' bad dreams",
+"heritage": "european",
+"skin": "fair",
+"dress": "elven"
+},
+"westerner-woman/fae-2": {
+"kind": "merc",
+"job": "Fae (Spirit fighting style)",
+"id": "fae-2",
+"name": "European pea-fairy gardener",
+"archetypeFamily": "dandere",
+"twist": "A bashful European gardener whom small fairies adopted, and who fights only when they ask.",
+"personality": "shy, gentle, patient, quietly brave",
+"expression": "a small, shy smile with blushing cheeks",
+"face": "a European face, pale fair skin with a warm blush across the cheeks, long loose honey-brown hair to the waist with small white and pink flowers tucked in it, shy soft blue eyes under long lashes, a long oval adult face, a straight slim nose, soft full lips",
+"body": "slender",
+"bodyText": "tall and willowy, long legs, a narrow waist and light muscle in the arms, graceful bare shoulders, pale fair skin",
+"mark": "",
+"heightCm": 169,
+"clothingFamily": "revealing",
+"clothingSubtype": "off-shoulder petal dress",
+"clothes": "a foxglove-pink dress with a fitted, boned bodice that leaves the shoulders and collarbones bare, loose petal-cream sleeves starting at the upper arm, a flared skirt of overlapping pink petals over a cream underskirt ending just above the knee, a stem-green sash of sewn leaves tied at the waist and soft green lace-up shoes",
+"palette": [
+[
+"foxglove",
+"#cf7fc0"
+],
+[
+"petal cream",
+"#fdf1e4"
+],
+[
+"stem green",
+"#4b8a4f"
+]
+],
+"kit": "a tall living pea-vine staff whose glowing pods house a few thumb-sized winged flower fairies",
+"variant": "pea-pod fairies",
+"work": "Nature: plants, waters and weeds the flower beds in the garden",
+"heritage": "european",
+"skin": "fair",
+"dress": "elven"
+},
+"wolfkin-man/artistry-4": {
+"kind": "merc",
+"job": "Artistry (work skill)",
+"id": "artistry-4",
+"name": "Wolfkin caravan flute player",
+"archetypeFamily": "innocent sweetheart",
+"twist": "A sweet, wide-eyed wolfkin who plays the flute and is happy to meet everyone who listens.",
+"personality": "sweet, trusting, affectionate, easily delighted",
+"expression": "soft open-mouthed smile, faint blush, bright eyes",
+"face": "a friendly young adult fox's face with bright red fur, a slim white muzzle, a clean strong jawline, large warm honey-brown eyes, a pink-brown nose, large pointed, softly tilted ears with black backs; a fluffy strawberry-blond swept tuft of hair growing out of his crown fur between the ears, one lock falling across his forehead",
+"body": "hunk",
+"bodyText": "hunk furry build, broad shoulders, firm pecs and a flat defined stomach, bright red fur with a soft white furry chest and belly, a fox's thick red brush with a white tip",
+"heightCm": 179,
+"bulge": "none",
+"clothingFamily": "revealing",
+"clothingSubtype": "open chest, short vest with loose trousers",
+"clothes": "a short sleeveless mint vest with chestnut braid edging, open over his bare furry chest and stomach, loose peach cotton trousers gathered at the ankles, a wide woven chestnut waist sash knotted at the hip, rattles of dried seed pods on mint thread around both ankles, bare paws",
+"palette": [
+[
+"mint",
+"#9fe0c0"
+],
+[
+"peach",
+"#ffc09a"
+],
+[
+"chestnut",
+"#7d4428"
+]
+],
+"kit": "a long reed flute bound with mint thread, and a pair of ankle rattles of dried seed pods",
+"variant": "reed flute",
+"work": "Artistry: plays cheerful caravan tunes for the crowd",
+"mark": ""
+},
+"wolfkin-man/intimidation-7": {
+"kind": "merc",
+"job": "Intimidation (work skill)",
+"id": "intimidation-7",
+"name": "Wolfkin white-gloved bodyguard",
+"archetypeFamily": "loyal retainer",
+"twist": "A devoted wolfkin bodyguard in white gloves who stands silently by his master and watches for liars.",
+"personality": "loyal, silent, spotless, watchful",
+"expression": "composed, lowered gaze, jaw set",
+"face": "a handsome adult German shepherd's face with deep brown-tan fur and a black muzzle, a smooth, long strong muzzle with a black nose, tall upright ears, deep-set bright cyan eyes; short brushed fur over his crown, no head hair",
+"body": "bara",
+"bodyText": "bara furry build, deep brown-tan fur with a black saddle across the back and a tan furry chest, massive pecs, sculpted abs, thick arms and powerful thighs, a German shepherd's long bushy tail",
+"heightCm": 191,
+"bulge": "none",
+"clothingFamily": "uniform, body-hugging",
+"clothingSubtype": "steward's jacket",
+"clothes": "a waist-length midnight-blue steward's jacket with silver buttons, stretched tight across his chest and upper arms, a crisp white high collar, a broad cyan silk sash wound flat around his waist, spotless white gloves, pressed midnight-blue trousers close over his thighs, and polished black shoes",
+"palette": [
+[
+"midnight",
+"#1f2552"
+],
+[
+"glove white",
+"#f3f3f5"
+],
+[
+"cyan sash",
+"#39b3d7"
+]
+],
+"kit": "a polished silver serving tray under one gloved arm, and otherwise only his bare strength in white gloves",
+"variant": "silver tray, fists",
+"work": "Intimidation: guards the thrall master and keeps buyers honest",
+"mark": ""
+},
+"wolfkin-woman/animal-handling-2": {
+"kind": "merc",
+"job": "Animal Handling (work skill)",
+"id": "animal-handling-2",
+"name": "Wolfkin war-goat keeper",
+"archetypeFamily": "delinquent",
+"twist": "A brash wolfkin who keeps the stubborn war goats and respects them for their bad tempers.",
+"personality": "brash, stubborn, rowdy, loyal",
+"expression": "a crooked smirk, narrowed challenging eyes",
+"face": "an adult square-jawed face with tan skin, thick dark brows, a strong nose, full lips, narrowed orange eyes, messy maroon hair to the shoulders with a rough fringe pushed to one side, dark maroon wolf ears with small brass hoops",
+"body": "voluptuous",
+"bodyText": "a very full bust, wide hips, soft strong thighs and sturdy working arms; warm tan skin; a thick, rough-furred dark maroon wolf tail",
+"mark": "",
+"heightCm": 174,
+"clothingFamily": "skintight",
+"clothingSubtype": "laced hide dungaree one-piece",
+"clothes": "a close-fitting one-piece dungaree suit of rough black goat hide with a high laced bib and full-length legs, broad brass-studded braces over bare shoulders, a shaggy goat-white fur trim at the ankles, a grass-green cloth knotted at the belt and heavy black hobnailed boots",
+"palette": [
+[
+"black hide",
+"#2b2724"
+],
+[
+"goat white",
+"#ece4d4"
+],
+[
+"grass",
+"#5f9e3f"
+]
+],
+"kit": "a stout wooden shepherd's hook and a studded leather strap hung with broken goat horns",
+"variant": "hook and goat-horn strap",
+"work": "Animal Handling: herds, feeds and milks the war goats at the stockyard"
+},
+"northerner-woman/intimidation-1": {
+"kind": "merc",
+"job": "Intimidation (work skill)",
+"id": "intimidation-1",
+"name": "Slavic dice-games mistress",
+"archetypeFamily": "trickster",
+"twist": "A sly, smiling Slavic who trains new captives with games they never notice they are losing.",
+"personality": "sly, playful, patient, observant",
+"expression": "a sly, closed-lipped smile with one brow raised",
+"face": "a Slavic face with fair skin, high wide cheekbones, a small upturned nose and a pointed chin; short copper-brown hair cut asymmetrically, cropped close to the nape on one side and falling to the jaw on the other; playful, slightly tilted amber-green eyes",
+"body": "curvy",
+"bodyText": "an hourglass figure with a full bust, a clear waist and round hips; smooth fair arms and shoulders",
+"mark": "",
+"heightCm": 168,
+"clothingFamily": "skintight",
+"clothingSubtype": "laced satin vest-bodice with fitted breeches",
+"clothes": "a sleeveless lime satin vest-bodice patterned with violet diamonds, laced tight up the front to a low square neckline; a violet silk sash strung with big brass dice; tight breeches with one ink-black leg and one violet leg; soft ink-black ankle boots; bare arms",
+"palette": [
+[
+"lime",
+"#b7d13a"
+],
+[
+"violet",
+"#7d3cb5"
+],
+[
+"ink",
+"#23202e"
+]
+],
+"kit": "a short training crop wrapped in violet ribbon and a braided cord strung with big brass dice",
+"variant": "training crop and dice cord",
+"work": "Intimidation: thrall master, teaching new captives obedience through games and rewards",
+"heritage": "slavic",
+"skin": "fair",
+"dress": "catfolk"
+}
+}

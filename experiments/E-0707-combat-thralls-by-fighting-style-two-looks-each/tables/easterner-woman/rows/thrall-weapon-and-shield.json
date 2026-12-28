@@ -51,9 +51,9 @@
   "group": "thrall-weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-weapon-and-shield-2",
-  "name": "Japanese tax-guard thrall",
+  "name": "Japanese fallen paladin thrall",
   "archetypeFamily": "penitent",
-  "twist": "A sorrowful Japanese tax guard who now uses her tall shield to protect the weaker fighters.",
+  "twist": "A sorrowful Japanese fallen paladin in tarnished gold who failed her oath and now shelters weaker captives behind her shield.",
   "personality": "remorseful, quiet, protective, dutiful",
   "expression": "sad and gentle, eyes lowered, lips softly closed",
   "face": "a Japanese face, an adult woman with fair skin, a soft oval shape, smooth full cheeks, a small straight nose and full pale-rose lips; downcast grey eyes with long lashes under soft, sloping brows; ash-brown hair in a long loose braid over one shoulder",
@@ -62,35 +62,35 @@
   "mark": "",
   "heightCm": 169,
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "samurai cuirass with mail sleeves and a divided skirt, eastern dress",
-  "clothes": "a closed samurai cuirass of brown-lacquered iron bands, shaped to her full bust and waist, scratched to bare metal at the edges and tied with frayed ash-grey lacing; short laced hip plates, close iron mail sleeves on ash-grey cloth, a wide dull-blue divided skirt torn at the hem, ash-grey split-toed socks and straw sandals",
+  "clothingSubtype": "gilded samurai armour with a cape, eastern dress",
+  "clothes": "a closed samurai cuirass of tarnished gold plates shaped to her full bust and waist, its lacing frayed; wide layered gold shoulder guards, one missing its lowest row, and gold forearm guards; a long ash-white divided skirt torn at the hem; a ragged dove-blue cape; a slim, cracked gold halo ring fixed behind her head as a hair ornament; split-toed socks, straw sandals",
   "palette": [
    [
-    "lacquer brown",
-    "#5c3a2c"
+    "tarnished gold",
+    "#a98d4b"
    ],
    [
-    "ash grey",
-    "#a39e96"
+    "ash white",
+    "#d9d4c8"
    ],
    [
-    "dull blue",
-    "#55708a"
+    "dove blue",
+    "#7288a0"
    ]
   ],
-  "kit": "a tall rectangular shield of plain, scarred wooden planks and a short, slightly curved single-edged sword",
-  "variant": "tall shield and short sword",
+  "kit": "a tall, scarred gold-faced shield with a faint, fading glow along its rim, and a short, slightly curved single-edged sword",
+  "variant": "dimmed gold tower shield and short sword",
   "heritage": "japanese",
   "skin": "fair",
   "dress": "eastern",
   "disposition": "Resigned",
-  "before": "A tax guard who took grain from poor farmers",
+  "before": "A paladin who failed to protect a village",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
   "restraint": "A plain, rough iron cuff sits on each wrist, the two not joined.",
-  "jobPiece": "a tall wooden shield and a short sword",
-  "keepsake": "a short string of plain grain seeds",
+  "jobPiece": "a tall gold-faced shield and a short sword",
+  "keepsake": "",
   "work": "Gladiator: guards the weakest fighters of her side in the team battles"
  }
 ]

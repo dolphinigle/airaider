@@ -4,9 +4,9 @@
   "group": "thrall-smithing",
   "job": "Smithing (top skill of a thrall)",
   "id": "thrall-smithing-1",
-  "name": "Wolfkin bell founder thrall",
+  "name": "Wolfkin farrier thrall",
   "archetypeFamily": "gentle giant",
-  "twist": "A giant, soft-hearted wolfkin bell founder who handles hot metal and people with equal care.",
+  "twist": "A giant, soft-hearted wolfkin farrier who calms nervous horses with a murmur and handles hot iron with equal care.",
   "personality": "gentle, careful, obedient, kind",
   "expression": "soft closed-mouth smile, calm lowered eyes",
   "face": "a handsome adult malamute's face with black fur, a clean, strong white muzzle and a white blaze running up between the brows, a long straight nose bridge, a strong jaw, soft slate-blue eyes with pale lashes, upright black ears with one rounded tip folded forward; short sleek black fur over his crown, no head hair",
@@ -16,7 +16,7 @@
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a full, bell-shaped tunic of heavy soot-grey wool, hanging in deep pleats from a round burnt-orange yoke across his broad shoulders and flaring out to the knee, with a wide burnt-orange band round the singed hem, loose flared sleeves ending at the elbow and a plain round neck showing a little white fur, his white forearms, shins and paws bare",
+  "clothes": "a knee-length smock of heavy soot-grey wool, patched at the shoulders with burnt orange, its wide sleeves ending raggedly at the elbow and its plain round neck showing a little white fur; over it a long farrier's apron of scorched tan hide, split up the middle into two leg flaps and tied behind with cord; white forearms, shins and paws bare",
   "palette": [
    [
     "soot grey",
@@ -27,20 +27,20 @@
     "#b56a3a"
    ],
    [
-    "tan fur",
-    "#c79e6b"
+    "scorched tan hide",
+    "#a9834f"
    ]
   ],
-  "kit": "a small bronze handbell with a plain turned wooden handle",
-  "variant": "bronze handbell",
-  "work": "Smithing: melts bronze and casts bells and fittings at the forge",
+  "kit": "a short farrier's hammer with a worn ash handle; two iron horseshoes hooked on his apron tie",
+  "variant": "farrier's hammer and horseshoes",
+  "work": "Smithing: forges horseshoes and shoes the household's horses at the forge",
   "disposition": "Docile",
-  "before": "A bell founder who cast bells for mountain villages",
+  "before": "A farrier who shod horses for mountain villages",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "light",
   "restraint": "A single heavy cuff of rough dark iron sits closed round his right wrist, broad and plain, with no chain on it.",
-  "jobPiece": "small bronze handbell",
+  "jobPiece": "short farrier's hammer",
   "keepsake": "",
   "mark": ""
  },

@@ -4,9 +4,9 @@
   "group": "thrall-fae",
   "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-fae-1",
-  "name": "Korean pine-forest keeper thrall",
+  "name": "Korean old sword immortal thrall",
   "archetypeFamily": "ancient sage",
-  "twist": "At peace wherever he sits, a wise old Korean pine keeper trusts the fairies to guide him.",
+  "twist": "A serene old Korean sword immortal who sits beneath his pine while glowing spirits carry his sword through the air.",
   "personality": "wise, serene, patient, kindly",
   "expression": "a faint, peaceful smile with half-closed eyes",
   "face": "a Korean face, handsome and mature, with fair, finely lined skin, high smooth cheekbones, a straight slender nose and calm single-lidded sage-green eyes; long silver hair in a loose low knot, a few strands free at the temples; a soft, short silver beard",
@@ -17,34 +17,34 @@
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a thick moss-green wool blanket wrapped as a long gown to the ankles and pegged over his left shoulder with a plain wooden pin, its edge frayed; under it a pine-brown hemp robe crossed at the chest, with wide wrist-length sleeves and mushroom-beige patches at the elbows; flat straw sandals",
+  "clothes": "a broad-brimmed black horsehair hat, sheer and slightly dented, tied under the chin with a plain cord; a long, wide-sleeved robe of undyed white hemp crossed at the chest, tied with a narrow pine-green cord, its elbows patched in pine green and its hem worn to threads; loose white trousers bound at the ankles, flat straw sandals",
   "palette": [
    [
-    "moss green",
-    "#66744d"
+    "undyed white",
+    "#e4dfcf"
    ],
    [
-    "pine brown",
-    "#6e4f3a"
+    "pine green",
+    "#41604a"
    ],
    [
-    "mushroom beige",
-    "#c9b79b"
+    "horsehair black",
+    "#2b2a28"
    ]
   ],
-  "kit": "a gnarled, shoulder-high pine staff, with three hand-sized fairies in softly glowing mushroom caps floating around it",
-  "variant": "mushroom fairies, pine staff",
-  "work": "Priest: leaves mushroom offerings for the fairies and passes on their quiet advice",
+  "kit": "a plain old straight sword carried through the air by three hand-sized pine spirits glowing soft green",
+  "variant": "sword borne by pine spirits",
+  "work": "Priest: sets out pine-seed offerings for the spirits and passes on their quiet advice",
   "heritage": "korean",
   "skin": "fair",
   "dress": "eastern",
   "disposition": "Serene",
-  "before": "A keeper of an ancient pine forest",
+  "before": "A sword immortal who lived beneath an ancient pine",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a gnarled pine staff that his mushroom fairies follow",
+  "jobPiece": "an old straight sword carried by pine spirits",
   "keepsake": ""
  },
  {

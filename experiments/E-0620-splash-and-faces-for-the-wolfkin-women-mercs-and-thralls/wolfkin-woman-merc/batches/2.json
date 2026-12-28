@@ -115,22 +115,23 @@
  },
  {
   "id": "holy-4",
-  "plan": "hauling the great bell rope full-weight",
+  "plan": "Sweeping the shadows out with a blessed broom",
   "kind": "movement",
-  "shape": "haul or carry",
+  "shape": "work with the hands",
   "low": false,
   "eyes": "viewer",
-  "pose": "She hauls down the great bell rope with her whole weight, braids flying, her determined smile turned to the viewer",
-  "place": "At dawn, in a stone bell tower with a huge bronze bell above.",
-  "out": "a loose candle-yellow linen surplice to the knee with wide sleeves, over a wisteria-blue wool under-robe closed to the neck and falling to the floor, long green scarf, brown leather shoes",
-  "kit": "a birch broom with softly glowing bristles, slung behind her",
-  "look": "light brown skin with rosy cheeks, brown hair parted in the middle in two simple braids, bright brown eyes, soft brown wolf ears",
+  "pose": "She sweeps her glowing broom in a wide arc, driving dark shadows from the floor in golden light, smiling with determination, eyes on the viewer.",
+  "place": "At early morning, in a long temple hall with tall wooden pillars.",
+  "out": "a loose candle-yellow linen over-robe crossed closed at the chest, wide sleeves tied back with green cord, a long wisteria-blue pleated skirt to the ankle, a broad green sash with a white cloth, white stockings and soft brown shoes",
+  "kit": "a sturdy birch broom shedding soft golden light",
+  "look": "light brown skin, brown hair parted in the middle in two simple braids over the shoulders, soft brown wolf ears, bright brown eyes, rosy cheeks",
   "faces": [
-   "eyes turned upward, one ear folded",
-   "eyes closed, humming along, cheeks rosy",
-   "nose wrinkled, tongue-tip out, brows low",
-   "eyes wobbling dizzily, teeth chattering"
-  ]
+   "attentive eyes, ears pricked forward",
+   "a bright, rosy, earnest smile",
+   "a firm frown, ears levelled",
+   "ears drooping, mouth a small gasp"
+  ],
+  "ears": ""
  },
  {
   "id": "melee-natural-or-beast-1",

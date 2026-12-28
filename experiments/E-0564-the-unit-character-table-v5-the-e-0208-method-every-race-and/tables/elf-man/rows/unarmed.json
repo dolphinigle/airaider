@@ -118,7 +118,7 @@
   "id": "unarmed-4",
   "name": "Elf champion prizefighter",
   "archetypeFamily": "jaded cynic",
-  "twist": "A weary elf prizefighter who has won everything twice and still shows up for the bell.",
+  "twist": "A weary elf prizefighter who has won everything twice and still shows up for the next bout.",
   "personality": "weary, dry, steady, experienced",
   "expression": "a tired, dry half-smile",
   "face": "fair skin, pointed ears, a handsome mature face with a long jaw, a once-broken nose, lined eyes and hollow cheeks; short grey-blond hair swept back; grey stubble; tired green eyes",
@@ -129,7 +129,7 @@
   "bulge": "none",
   "clothingFamily": "skimpy",
   "clothingSubtype": "boxing trunks and champion's belt",
-  "clothes": "bare chest, loose faded-purple cloth boxing trunks to mid-thigh with worn-gold side bands, a wide old champion's belt of purple leather with a plain worn-gold plate, a white linen towel around the neck, white cloth wraps on the hands, low laced leather boots",
+  "clothes": "bare chest, loose faded-purple cloth boxing trunks to mid-thigh with worn-gold side bands, a wide old champion's belt of purple leather with a plain worn-gold plate, a frayed purple ringside towel slung round his neck, white cloth wraps on the hands, low laced leather boots",
   "palette": [
    [
     "faded purple",
@@ -140,11 +140,11 @@
     "#bfa050"
    ],
    [
-    "towel white",
+    "linen white",
     "#efeee8"
    ]
   ],
-  "kit": "fists wrapped in white cloth for boxing",
+  "kit": "fists wrapped in white cloth for boxing, a frayed purple ringside towel",
   "variant": "cloth-wrapped boxing",
   "work": "Intimidation: trains new fighters in the Training Pit and keeps them in line"
  }

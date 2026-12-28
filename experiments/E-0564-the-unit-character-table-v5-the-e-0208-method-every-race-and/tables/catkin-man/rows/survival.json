@@ -78,9 +78,9 @@
   "group": "survival",
   "job": "Survival (work skill)",
   "id": "survival-3",
-  "name": "Catkin honey hunter",
+  "name": "Catkin mountain guide",
   "archetypeFamily": "genki",
-  "twist": "A lively catkin honey hunter who climbs the tallest trees and laughs at every sting.",
+  "twist": "A lively catkin mountain guide who climbs ahead with the rope and laughs at every slip.",
   "personality": "lively, fearless, cheerful, restless",
   "expression": "a wide, bright grin showing his fangs",
   "face": "a young adult leopard face with deep gold fur and crisp black rosettes, a cream muzzle and chin; short dark-brown curls tumbling out of his crown fur between small round ears; bright orange eyes, black-rimmed lids, a neat dark nose and a lean, sharp jaw",
@@ -90,25 +90,25 @@
   "heightCm": 174,
   "bulge": "none",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "loincloth",
-  "clothes": "a short leaf-green cloth loincloth with a honey-yellow hem, tied over a twisted bark-grey vine rope at the hips; a second vine rope looped slantwise over the bare chest, honey-yellow painted wooden armbands on both upper arms, bark-grey cord wraps at the wrists, bare thighs and bare feet",
+  "clothingSubtype": "loincloth with rope harness",
+  "clothes": "a short slate-grey hide loincloth trimmed with white fleece, held by a broad climbing belt with iron rings, a rope harness crossing the bare chest and shoulders, a long alpine-red wool scarf wound round the neck with its ends flying behind, fingerless grey wool gloves, and fleece-lined climbing boots with iron studs; chest, abs and thighs bare",
   "palette": [
    [
-    "leaf green",
-    "#4da13a"
+    "alpine red",
+    "#d93a35"
    ],
    [
-    "honey yellow",
-    "#f6b92c"
+    "slate grey",
+    "#66727f"
    ],
    [
-    "bark grey",
-    "#77695d"
+    "fleece white",
+    "#f4f1e8"
    ]
   ],
-  "kit": "a coiled climbing rope with a wooden hook, and a small clay smoke pot on a cord",
-  "variant": "climbing rope",
-  "work": "survival: gathers wild honey and beeswax from the treetops"
+  "kit": "a long coiled climbing rope with an iron grappling hook, and a short wooden-handled ice axe",
+  "variant": "climbing rope and ice axe",
+  "work": "survival: leads the company's gatherers over the high passes for mountain herbs and game"
  },
  {
   "kind": "merc",

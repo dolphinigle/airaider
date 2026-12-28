@@ -341,23 +341,24 @@
  },
  {
   "id": "thrall-smithing-1",
-  "plan": "kneeling to hear his new bell ring",
+  "plan": "Shoeing a warhorse that rests its chin on him",
   "kind": "quiet",
-  "shape": "kneel or crouch",
-  "low": true,
+  "shape": "work with the hands",
+  "low": false,
   "eyes": "away",
-  "pose": "He kneels by the broken clay mould, ringing the new handbell beside his ear, smiling softly, his eyes lowered to the bell.",
-  "place": "At dusk, in a brick bell foundry behind a barred iron door, furnace glowing.",
-  "out": "a full, bell-shaped heavy soot-grey wool tunic in deep pleats, closed at a plain round neck, a burnt-orange yoke and wide hem band at the knee, loose elbow sleeves, bare forearms, shins and paws",
-  "res": "a single heavy cuff of rough dark iron, broad and plain, closed round his right wrist",
-  "kit": "a small bronze handbell with a wooden handle",
-  "look": "black fur, white muzzle, blaze and chest, white forearms, shins and paws, white cheek ruffs, no head hair, slate-blue eyes, one folded ear tip",
+  "pose": "He bends to hammer a shoe onto a warhorse's raised hoof while it nuzzles his ear, smiling softly, his eyes on the hoof",
+  "place": "On a frosty morning, at a forge in the hold's walled stable yard.",
+  "out": "a ragged knee-length smock of heavy soot-grey wool, closed to the neck, patched with burnt orange, wide sleeves ending at the elbow, a long split farrier's apron of scorched tan hide, bare forearms, shins and paws",
+  "res": "a single heavy cuff of rough dark iron round his right wrist, with no chain on it",
+  "kit": "a short farrier's hammer, two horseshoes hooked on his apron",
+  "look": "a malamute with black fur, white muzzle, white blaze, white chest and belly, white forearms, soft slate-blue eyes, upright black ears, one tip folded forward",
   "faces": [
-   "calm, lowered eyes",
-   "tender, closed-mouth smile",
-   "gentle brow lowered, jaw firmly set",
-   "ears perked, lips parted"
-  ]
+   "lowered eyes, soft closed smile",
+   "folded ear bouncing, tail-wag grin",
+   "ears back, worried frown",
+   "both ears straight up, jaw loose"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-spirit-1",

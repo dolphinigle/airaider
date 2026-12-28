@@ -4,54 +4,54 @@
   "group": "thrall-two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-two-handed-graceful-1",
-  "name": "Dragonkin border-cavalryman thrall",
+  "name": "Dragonkin cursed swordsman thrall",
   "archetypeFamily": "haunted veteran",
-  "twist": "A kind, tired dragonkin cavalryman who survived a long border war and quietly steadies the captives around him.",
-  "personality": "kind, weary, steady, protective",
-  "expression": "a tired, gentle look with a faint, reassuring smile",
+  "twist": "A kind, tired dragonkin swordsman chained to a whispering black sabre who begs the captives around him to keep their distance.",
+  "personality": "kind, weary, gentle, protective",
+  "expression": "a tired, gentle look with a faint, apologetic smile",
   "face": "a handsome adult dragon face with burnished copper scales and a smoky brown throat, a long, straight snout, soft grey-blue eyes, the left half-closed under an old pale scar; long straight matt-black horns raked back; smooth sides, no ears; short grey-streaked black hair swept back",
   "body": "hunk",
   "bodyText": "a tall, athletic hunk build, broad shoulders, a firm smoky brown scaled chest and defined abs, burnished copper scales on the back and limbs, a long copper tail ending in a black fur tuft",
   "mark": "damaged eye: left eye half-closed under an old pale scar",
   "heightCm": 190,
   "bulge": "none",
-  "clothingFamily": "armored, heavy",
-  "clothingSubtype": "splinted riding coat",
-  "clothes": "a scuffed faded-heather wool riding coat buckled shut down the front, its chest, belly and back faced with upright riveted splints of worn, dented steel, long close sleeves, flared knee-length skirts with frayed hems, pale-sand riding breeches, scuffed dark hide boots to the knee",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, one-sleeved wanderer's long coat",
+  "clothes": "a long, tattered charcoal wool swordsman's coat with a high collar, hanging open to the waist over his scaled chest and abs, its right sleeve torn away at the shoulder to bare the whole arm, its split tails ragged to the calf; a broad faded-heather cloth sash wound flat at the waist, loose ash-grey trousers bound at the shins, scuffed dark hide boots",
   "palette": [
+   [
+    "charcoal",
+    "#34323a"
+   ],
    [
     "faded heather",
     "#8a7093"
    ],
    [
-    "worn steel",
-    "#8d9298"
-   ],
-   [
-    "pale sand",
-    "#cdbb98"
+    "ash grey",
+    "#a9a6a1"
    ]
   ],
-  "kit": "a long two-handed cavalry sabre with a slender curved blade and a pale-sand cord-wrapped grip",
-  "variant": "two-handed cavalry sabre",
+  "kit": "a long two-handed sabre with a black curved blade breathing violet smoke, its hilt fixed to his right forearm by coiled black chain",
+  "variant": "cursed two-handed black sabre",
   "disposition": "Enduring",
-  "before": "A cavalryman who fought through a long border war",
+  "before": "A wandering swordsman who picked up a cursed sabre",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
-  "restraint": "Rough rope is tied round each wrist over the coat sleeves with a forearm's length of rope between them, and a broad hinged iron collar is locked round his neck, its front smooth and plain all the way round.",
-  "jobPiece": "long curved two-handed cavalry sabre",
+  "restraint": "Rough rope is tied round each wrist with a forearm's length of rope between them, and a broad hinged iron collar is locked round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a black two-handed sabre chained to his forearm",
   "keepsake": "",
-  "work": "Gladiator: turns charging rivals aside with long, patient sweeps of his sabre"
+  "work": "Gladiator: ends each bout in one long sweep before the black sabre can ask for more"
  },
  {
   "kind": "thrall",
   "group": "thrall-two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-two-handed-graceful-2",
-  "name": "Dragonkin tomb-guard thrall",
+  "name": "Dragonkin temple-gate sentinel thrall",
   "archetypeFamily": "brainwashed",
-  "twist": "Years of drill left this tranquil dragonkin tomb guard perfectly still until his master gives the word.",
+  "twist": "A tranquil dragonkin temple guard who stands perfectly still with his sword-staff until his master gives the word.",
   "personality": "tranquil, obedient, silent, precise",
   "expression": "a calm, distant look with a closed, even mouth",
   "face": "a beautiful, fine-boned adult dragon face with smooth pearl-white scales, a pale gold throat, a slim, softly tapering snout, high cheek ridges, calm, distant jade-green eyes; slender straight horns angled back; smooth sides to his head, no ears, no head hair: sleek bare crown",
@@ -62,30 +62,30 @@
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a close chalk-white linen top with long tight sleeves and a high round neck, cropped to a frayed edge above his bare abs, narrow faded-jade trousers rising to the waist and tied with a flat old-gold cloth band, thin at the knees, bare clawed feet",
+  "clothes": "a faded temple-red cloth wrapped close across the chest from the right shoulder and cropped to a frayed edge above his bare abs, the left shoulder and both arms bare, rice-white wrappings from wrist to elbow, narrow rice-white trousers under a broad, flat old-gold waistband, faded red cloth bound snugly round the shins, bare clawed feet",
   "palette": [
    [
-    "chalk",
-    "#ddd8ca"
+    "temple red",
+    "#ab4238"
    ],
    [
-    "faded jade",
-    "#7f9f8c"
+    "rice white",
+    "#e6dfce"
    ],
    [
     "old gold",
     "#b3924f"
    ]
   ],
-  "kit": "a slender two-handed sword-staff, its long straight double-edged blade set on an equally long jade-lacquered shaft",
+  "kit": "a slender two-handed sword-staff, its long straight double-edged blade set on an equally long red-lacquered shaft with a gold collar",
   "variant": "two-handed sword-staff",
   "disposition": "Perfectly trained",
-  "before": "A tomb guard who kept watch over buried emperors",
+  "before": "A temple guard who kept watch at the great gate",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "very light",
-  "restraint": "A soft pale cord is tied neatly round his left wrist.",
-  "jobPiece": "slender sword-staff",
+  "restraint": "A soft pale cord is tied neatly round his left wrist over the wrappings.",
+  "jobPiece": "slender red-lacquered sword-staff",
   "keepsake": "",
   "work": "Gladiator: sweeps his blade in slow, perfect circles until every rival steps back"
  }

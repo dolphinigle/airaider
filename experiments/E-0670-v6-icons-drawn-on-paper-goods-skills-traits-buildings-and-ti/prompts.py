@@ -198,3 +198,5 @@ for i in range(2): once(f'sg-{i + 2}', empty([w for _, w in SIGN2[i * 4:i * 4 + 
 # round 17 (Codex): two that were hard to see on a pale board; two ideas each, the first in use
 PAL = ['one red shirt and one blue shirt pegged on a short washing line', 'a black slate board with a brown wooden frame, five big thick white chalk tally strokes on it', 'a wooden washtub with a blue shirt over its rim and white soap suds', 'a black slate with a brown wooden frame and one big white chalk letter A on it, a short iron chain hanging from its corner']
 once('r-pal', icons4(PAL))
+# the two orbs for relics (D-1103 point 3262's answer; the Inventory, E-0711): idea A on top, idea B below. draw-codex.sh orb-0
+open('prompts/orb-0.txt', 'w').write(icons4(["a blue glass orb with two white arrows chasing each other in a circle inside it", "a golden glass orb with one thick white plus sign inside it", "a blue glass orb with a white die inside it", "a golden glass orb with short golden rays shining out all around it"]))

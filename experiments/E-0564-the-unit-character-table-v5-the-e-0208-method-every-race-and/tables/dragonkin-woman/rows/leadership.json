@@ -4,9 +4,9 @@
   "group": "leadership",
   "job": "Leadership (work skill)",
   "id": "leadership-1",
-  "name": "Dragonkin camp quartermaster",
+  "name": "Dragonkin guild receptionist",
   "archetypeFamily": "genki",
-  "twist": "A bright, tireless dragonkin quartermaster who runs the camp stores and greets every soldier with a grin.",
+  "twist": "A bright, tireless dragonkin guild receptionist who stamps every quest scroll with a grin and remembers each adventurer's name.",
   "personality": "bright, energetic, friendly, organised, tireless",
   "expression": "a big open grin with crinkled, sparkling eyes",
   "face": "light skin with a heavy spray of freckles over the nose, cheeks and brow; a long adult face with a firm squared jaw, a straight slightly long nose, a wide grinning mouth and strong straight copper brows; bright grass-green eyes with slit pupils; thick copper-red hair pulled into a high bouncy ponytail that swings past the shoulders, a few short wisps loose at the temples; short stubby sand-coloured horns rising just behind the hairline",
@@ -15,25 +15,25 @@
   "mark": "",
   "heightCm": 172,
   "clothingFamily": "uniform, plain",
-  "clothingSubtype": "quartermaster's work coat",
-  "clothes": "a roomy knee-length tangerine canvas quartermaster's work coat, single-breasted with wooden toggle buttons, rolled cuffs and four deep storeroom-navy patch pockets, worn over a store-mint linen shirt buttoned to the collar; loose storeroom-navy wool trousers gathered into sturdy brown leather work boots, a plain brown leather belt over the coat; covered from collar to boot",
+  "clothingSubtype": "guild receptionist's waistcoat and skirt",
+  "clothes": "a neat tangerine wool waistcoat with two rows of brass buttons over a crisp cream blouse with puffed upper sleeves and turned-back cuffs, a big guild-navy ribbon bow at the collar, a round brass guild badge with a plain star, a full guild-navy skirt to mid-calf with a tangerine hem band, cream stockings and buckled brown shoes",
   "palette": [
    [
     "tangerine",
     "#f48a2c"
    ],
    [
-    "storeroom navy",
+    "guild navy",
     "#23365a"
    ],
    [
-    "store mint",
-    "#a8dcc0"
+    "blouse cream",
+    "#f7ecd2"
    ]
   ],
-  "kit": "a bundle of notched wooden tally sticks tied with mint cord and a thick navy-bound supply ledger with a blank cover",
-  "variant": "tally sticks and supply ledger",
-  "work": "Leadership: camp steward, keeps the stores, counts the supplies and hands out rations and kit to the troops"
+  "kit": "a big round wooden stamp with a star face, a navy counter book and a stack of ribbon-tied quest scrolls",
+  "variant": "star stamp and quest scrolls",
+  "work": "Leadership: recruiter, signs up new adventurers at the guild counter and hands each company its quests"
  },
  {
   "kind": "merc",

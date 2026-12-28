@@ -115,9 +115,9 @@
   "group": "dark",
   "job": "Dark (Magic fighting style)",
   "id": "dark-4",
-  "name": "Catkin grave warden",
+  "name": "Catkin night watchman",
   "archetypeFamily": "stoic warrior",
-  "twist": "A silent catkin grave warden who walks with the night and lets nothing pass him.",
+  "twist": "A silent catkin night watchman who walks the walls wrapped in living darkness and lets nothing pass him.",
   "personality": "silent, steadfast, solemn, watchful",
   "expression": "a calm, level gaze with a firm mouth",
   "face": "a square-jawed adult black tiger's face with smoky charcoal fur and pale silver stripes, a silver-grey muzzle, a flat nose, small rounded ears, moon-pale eyes, short sleek fur over his crown, no head hair",
@@ -127,24 +127,24 @@
   "heightCm": 192,
   "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted warden's tunic",
-  "clothes": "a close charcoal-green high-necked wool tunic stretched over his chest and arms, long fitted sleeves, tarnished-silver grave chains crossing from shoulder to hip, a wide dark belt with a candle-red wax seal stamped with a plain moon, fitted dark green-black trousers and heavy dark boots",
+  "clothingSubtype": "fitted watchman's tunic",
+  "clothes": "a close midnight-blue quilted wool tunic stretched over his chest and arms, with a high collar and long fitted sleeves, a pewter crescent badge on the breast, a broad black baldric, a wide belt with a heavy ring of gate keys, dark leather bracers, fitted black trousers and tall, soft-soled black boots with a dull ochre cuff",
   "palette": [
    [
-    "grave green",
-    "#2f3f38"
+    "midnight blue",
+    "#1f2a48"
    ],
    [
-    "tarnished silver",
-    "#a5a79f"
+    "pewter",
+    "#8f979f"
    ],
    [
-    "candle red",
-    "#b83224"
+    "dull ochre",
+    "#b98a35"
    ]
   ],
-  "kit": "a heavy cloak of living night that flows from his shoulders like dark smoke, with faint pale stars inside it",
-  "variant": "living night cloak",
-  "work": "nature: digs the beds and tends the yew hedges and night-blooming flowers in the garden"
+  "kit": "a heavy cloak of living darkness that flows from his shoulders like smoke, with faint pale stars inside it",
+  "variant": "living darkness cloak",
+  "work": "nature: digs the beds and tends the hedges and night-blooming flowers in the garden"
  }
 ]

@@ -4,23 +4,23 @@
   "group": "thrall-melee-unorthodox",
   "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-melee-unorthodox-2",
-  "name": "Desert tent-dancer thrall",
+  "name": "Desert hypnotist thrall",
   "archetypeFamily": "femme fatale",
-  "twist": "A velvet-voiced Desert tent dancer whose slow smile makes rivals forget the blade on her silk cord.",
+  "twist": "A velvet-voiced Desert hypnotist whose crescent pendulum swings on its silk cord until rivals forget they were fighting.",
   "personality": "alluring, composed, clever, dangerous",
-  "expression": "slow knowing smile, eyes half-lidded",
+  "expression": "a slow, knowing smile, eyes half-lidded",
   "face": "a Desert face, fair skin with a warm golden tint, a slim high-bridged nose, sculpted cheekbones, long golden eyes lined in kohl, tapered dark brows, full wine-red lips, deep burgundy long waves swept over one eye",
   "body": "voluptuous",
   "bodyText": "a very full bust, a soft narrow waist, wide hips and soft strong thighs, fair warm-tinted skin at the waist and leg",
   "mark": "",
   "heightCm": 169,
   "clothingFamily": "revealing",
-  "clothingSubtype": "a gown with side cutouts and a slit",
-  "clothes": "faded night-blue silk column gown to the ankle, lined bodice with a low square neckline and broad shoulder straps, an oval cutout at each side of the waist, long full sheer smoke-grey sleeves gathered at the wrist, one snagged, dull bronze disc girdle, one slit to mid-thigh with a frayed edge, bare feet",
+  "clothingSubtype": "plunging halter gown with a bare back, southern dress",
+  "clothes": "a faded indigo velvet gown, close to the hips and flaring to the floor, its firmly lined halter bodice plunging between broad straps, back and arms bare; one great spiral in dull bronze thread winding from the waist down round the skirt, worn away in places; a slit to mid-thigh, a smoke-grey gauze shawl looped over the elbows, a thin bronze chain across her brow, bare feet",
   "palette": [
    [
-    "faded night blue",
-    "#3f4b73"
+    "faded indigo",
+    "#3a3a78"
    ],
    [
     "dull bronze",
@@ -31,19 +31,19 @@
     "#8a8488"
    ]
   ],
-  "kit": "a long smoke-grey silk cord tipped with a small, sharp bronze crescent blade",
-  "variant": "crescent blade on a cord",
+  "kit": "a polished bronze crescent pendulum with a sharp edge, swinging on a long smoke-grey silk cord",
+  "variant": "bladed crescent pendulum",
   "heritage": "desert",
   "skin": "fair",
   "dress": "southern",
   "disposition": "Charmer",
-  "before": "A dancer who entertained rival warlords in their tents",
+  "before": "A hypnotist who entertained warlords in their tents",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
   "restraint": "A rough dark iron cuff closes on each wrist, joined by a short chain, and a thin hammered iron ring collar circles her throat, its front smooth and plain all the way round.",
-  "jobPiece": "a silk cord with a crescent blade",
+  "jobPiece": "a crescent pendulum on a silk cord",
   "keepsake": "",
-  "work": "Gladiator: snares sword arms with her silk cord in slow, dancing duels"
+  "work": "Gladiator: lulls rivals with her swinging crescent, then snares their sword arms with its cord"
  }
 ]

@@ -1,0 +1,66 @@
+---
+id: E-0710
+title: the cast mended: varied work pictures, fewer bells, the missing RPG jobs
+date: 2026-12-28
+status: running
+type: lab
+question: Can the whole cast be mended in text (work pictures, bells, odd trades, common poses, the missing RPG jobs) in big batches without losing quality?
+verdict:                  # one line, filled in when done: the answer
+decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+commit:                   # the commit or tag of the code it ran on, if any
+---
+
+## Question
+
+The first sheets showed the same things again and again (D-1103 point 3238; counts in E-0646 `repeats/`): a pillory with nine in ten melee mercs, 331 people with a bell, 46% resting curled up, 27 bell-ringers. The designer asked for all of it to be mended in text, with the RPG jobs that were missing (point 3247). We would change our minds if the new lines read worse than the old ones, or if new repeats took the place of the old.
+
+## Setup
+
+Checkout with E-0646, E-0707 and E-0620; writers are Opus through the local CLI (`P.ask`). Every script: `python3 -B <name>.py <step>`, run again to go on.
+
+1. `census.py`: loads all 6,164 people and their sprite lines. `keep.py`: which 60 of the 179 drawn pillory sheets stay.
+2. `work_all.py write 7`: a new work picture for 4,946 people, 145 batches of 20 to 40 side by side (brief E-0646 `work2.md`, loose ideas `pool/work2.json`); only a line that breaks a rule goes back. `work_read.py read|fix 1`, `2`: fresh readers name what is alike and what makes no sense; those are written again.
+3. `cast.py`: 43 missing RPG jobs cast in one call onto 92 people who already suit them, undrawn thralls before drawn ones. The two werewolves were left out (the shapeshifters have them).
+4. `odd.py trades|bells`: the six odd trades down to 10 each; the people who hold a real bell get another thing.
+5. `rows.py write`, `rowread.py`, `rowmend.py`, `rowcheck.py`: those people's rows. `art.py splash|splashfix|concept|lines|bells`: their splash and sprite lines. `work_big.py`: their work pictures with the new brief.
+6. `poses.py plan|write|read|fix`: code counts what is over the goals and picks who changes, only people without a sheet; the writer gives them another picture. `young.py`: 279 undrawn pictures with a young animal or a mount go into the same round.
+7. `apply.py go`, `merge46.py`: everything into E-0564, E-0707, E-0614/0619/0620 and E-0646's `mended.json` and `table/`. `recount.py`: before and after. `redraw.py`: what is drawn already and no longer true.
+
+**Mistake to remember:** the short id ("single-weapon-2") stands in many tables. The first `rows.py` showed the short id and matched on it: 4 of 35 people got another person's row. Always the whole id, `table/id`, matched exactly. And a person written new must get the NEW brief: `art.py` still used E-0646's old workplace lines, and 17 of 139 had a pillory again until `work_big.py`.
+
+## Result
+
+3,272 work pictures (of 4,946 people looked at; the others keep their own workplace), 5,354 other poses, 90 people with a missing RPG job, 50 with a new trade, 122 with another thing in place of their bell. Two fresh readings each: 761 and 196 work pictures sent back, 1,626 and 566 poses. In % of all 6,164 people (`recount.json`):
+
+| | before | now | goal |
+|---|---|---|---|
+| curled up | 47.5 | 13.7 | 14 |
+| a pillory at work | 9.6 | 1.0 | 1 |
+| a bell | 5.4 | 2.2 | 2.3 |
+| sitting cross-legged | 13.3 | 6.0 | 7 |
+| stamping | 10.7 | 4.7 | 5 |
+| a kiss | 6.6 | 1.9 | 2 |
+| twirling | 6.3 | 3.7 | 4.5 |
+| birds (furthest off) | 6.3 | 5.4 | 4 |
+
+Fighters, shooters, spirit people and mages: 43 to 52% at the building in each group. No new habit took the old one's place: the commonest rest is "sits", 26% of the new ones, in many ways.
+
+To draw again (`redraw.json`): 171 splashes and 151 sheets (118 pillory, 33 changed people). 79 changed people had no splash yet. **Nobody in `sheet_waits_for_splash` gets a sheet before the new splash.** 60 drawn pillory sheets stay.
+
+## Verdict
+
+Yes: big batches side by side, a check that sends back only broken lines, and two fresh readings keep the quality. Shown to the designer on https://claude.ai/artifact/YB4bAEhGisE3Ur1vnQgucD; not accepted yet.
+
+## Next
+
+On the designer's word: the first 20 pictures of each group, shown first (point 3232), then the redraws and the rest. Rows that still name a young animal (about 60 people, `young.py`) wait for the designer.
+
+## The pilot of 20 (D-1103 point 3269)
+
+`pilot.py splash`, `pilot.py sheet six`, `pilot.py sheet four`, then `draw.sh`; the ids stand in `art-table.json`. Ten splashes and ten sheets drawn on the Codex subscription on 2026-12-28, each looked at by Haiku: no wrong limbs, no letters, nobody cut off; only small differences of dress (the smelter's shin guards, the witch's cloth apron, the shrine keeper's staff is taller than written). Shown on the page's Pilot tab with the count to draw again: 171 splashes and 151 sheets, 322 pictures (`redraw.json`). Accepted (point 3275), but the ninja written and drawn again: huge, stoic, mask up (`ninja.py`).
+
+## The second round: mercs for every new job (point 3276)
+
+`cast2.py` casts 47 mercs (a man and a woman a job where it suits) into `mercs/cast.json`; the same scripts run on that folder with `ROUND=mercs` (`rows.py write`, `rowread.py`, `rowcheck.py`, then `chain-mercs.sh`). The redraw: `pilot.py all` writes the splash prompts, `guard.sh raw/splash.txt 10` draws them. Men with a large bulge are drawn with the plain clothed prompt (Claude's choice; the old fixed phrase is not used). `holy.py`: seven splash lines lost a chapel or a young animal first.
+
+The third round (point 3282): `cast3.py`, then `chain-mercs.sh mercs2`: 13 mercs for the older RPG jobs that missed a man or a woman.

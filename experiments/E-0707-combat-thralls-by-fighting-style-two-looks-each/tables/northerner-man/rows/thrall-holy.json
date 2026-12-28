@@ -4,9 +4,9 @@
   "group": "thrall-holy",
   "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-holy-1",
-  "name": "Slavic sunflower-farmer thrall",
+  "name": "Slavic fallen paladin thrall",
   "archetypeFamily": "bishop cynic",
-  "twist": "A caustic Slavic sunflower farmer who despises every master and heals his fellow captives with a grumble.",
+  "twist": "A bitter Slavic fallen paladin with a cracked sun disc who curses his old order and heals captives with dimmed light.",
   "personality": "caustic, bitter, stubborn, secretly caring",
   "expression": "a scornful sidelong scowl with one brow raised",
   "face": "a Slavic face with sun-reddened fair skin, wide flat cheekbones, a big rounded nose and a heavy stubbled jaw; scornful pale-blue eyes under bushy brows; receding light-brown hair cut short; a huge drooping light-brown moustache",
@@ -15,37 +15,37 @@
   "mark": "",
   "heightCm": 182,
   "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a wide dusty-black overshirt sewn from coarse seed sacks, hanging loose to the knees, with a high standing collar, roomy sleeves frayed at the wrists and one big faded-sunflower patch on the chest, over baggy trousers striped in dull leaf green and faded sunflower, feet wrapped in dusty-black cloth",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "mail coat with a torn surcoat",
+  "clothes": "a heavy knee-length mail coat, dark with old rust and stretched over his thick chest and round belly; a torn dusty-black surcoat with the faded outline of a sun where its gold emblem was ripped away; one large tarnished-gold shoulder plate and one matching gauntlet; a wide hide belt, dusty-black wool trousers and battered iron greaves",
   "palette": [
    [
     "dusty black",
     "#3e3b38"
    ],
    [
-    "faded sunflower",
-    "#c2a04c"
+    "blackened gold",
+    "#8f7434"
    ],
    [
-    "dull leaf green",
-    "#6b7a4f"
+    "rusted iron",
+    "#7a6a5f"
    ]
   ],
-  "kit": "a shoulder-high wooden staff topped with one large sunflower head that blazes with golden light",
-  "variant": "sunflower staff",
-  "work": "Priest: heals sick field hands with warm golden light, grumbling at each one",
+  "kit": "a shoulder-high iron staff topped with a cracked gold sun disc, dim amber light seeping through the crack",
+  "variant": "cracked sun-disc staff",
+  "work": "Priest: heals sick field hands with dim amber light, grumbling at each one",
   "heritage": "slavic",
   "skin": "fair, sun-reddened",
   "dress": "northern",
   "bodyHair": "standard",
   "disposition": "Resentful",
-  "before": "A sunflower farmer who lost his land to a duke",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
+  "before": "A paladin whose order betrayed him",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
   "restraintWeight": "middle",
-  "restraint": "A rough iron manacle on each wrist is joined to the other by a long dark chain, and a hinged iron collar sits round his neck outside the cloth collar, its front smooth and plain all the way round.",
-  "jobPiece": "blazing sunflower-headed staff",
+  "restraint": "A rough iron manacle on each wrist is joined to the other by a long dark chain, and a hinged iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "staff with a cracked sun disc",
   "keepsake": ""
  },
  {

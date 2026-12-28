@@ -46,9 +46,9 @@
   "group": "smithing",
   "job": "Smithing (work skill)",
   "id": "smithing-2",
-  "name": "Slavic bell maker",
+  "name": "Slavic gentle locksmith",
   "archetypeFamily": "gentle giant",
-  "twist": "A gentle Slavic bell maker who works so softly that nobody fears his huge hands.",
+  "twist": "A gentle Slavic locksmith whose huge hands work so softly that not even the smallest spring slips.",
   "personality": "gentle, patient, modest, careful",
   "expression": "a soft, closed-mouth smile with kind, lowered eyes",
   "face": "a Slavic face, fair skin with warm pink cheeks, a wide round face, a broad soft nose, thick straight brows, gentle brown-green eyes, dark ash hair in a close crop, a full round dark ash beard",
@@ -58,12 +58,12 @@
   "heightCm": 188,
   "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "shirt straining over the arms and belly",
-  "clothes": "an olive linen shirt straining over his arms and round belly, sleeves rolled to the elbow, cream embroidery at the collar, a bell-bronze-brown leather apron tied at the waist, cream linen trousers tucked into tall brown boots",
+  "clothingSubtype": "shirt and waistcoat straining over the belly",
+  "clothes": "an olive linen shirt straining over his arms and round belly, sleeves rolled to the elbow, cream embroidery at the collar, under a snug iron-grey wool waistcoat buttoned tight across the belly, a wide brown belt with a big iron ring of keys at one hip, a row of small tool loops at the other, iron-grey trousers tucked into tall brown boots",
   "palette": [
    [
-    "bell bronze",
-    "#b98a3c"
+    "iron grey",
+    "#5c6066"
    ],
    [
     "olive",
@@ -74,9 +74,9 @@
     "#f0e6cf"
    ]
   ],
-  "kit": "a long-handled casting ladle and a few polished bronze hand bells",
-  "variant": "casting ladle",
-  "work": "Smithing: casts and finishes bronze bells and fittings at the forge",
+  "kit": "a heavy iron padlock with its inner works open, a slim steel file and a large ring of keys",
+  "variant": "padlock and file",
+  "work": "Smithing: files keys and fits locks, hinges and strongbox springs at the forge",
   "heritage": "slavic",
   "skin": "fair",
   "dress": "northern",

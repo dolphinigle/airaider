@@ -85,9 +85,9 @@
   "group": "crafting",
   "job": "Crafting (work skill)",
   "id": "crafting-3",
-  "name": "Roman veteran hive maker",
+  "name": "Roman veteran wheelwright",
   "archetypeFamily": "haunted veteran",
-  "twist": "A quiet Roman who once built army bridges and now makes beehives far from any war.",
+  "twist": "A quiet Roman wheelwright who once built army bridges and now mends farm carts far from any war.",
   "personality": "quiet, weary, careful, kind",
   "expression": "a tired, distant gaze that stays gentle",
   "face": "a Roman face with fair, tired skin, a strong high-bridged nose, deep-set hazel eyes with shadows beneath them, heavy brows and light lines across the forehead; greying brown hair in a rough crop, a full greying brown beard",
@@ -97,8 +97,8 @@
   "heightCm": 178,
   "bulge": "none",
   "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "old military cloak over a loose tunic",
-  "clothes": "heavy faded-madder wool military cloak pinned at one shoulder with a plain bronze disc, loose straw-coloured long-sleeved tunic falling to the knee, wide smoke-grey cloth belt, smoke-grey wool leg wraps, thick worn leather boots",
+  "clothingSubtype": "loose work tunic with heavy apron",
+  "clothes": "a loose straw-coloured wool tunic to the knee with sleeves pushed up his forearms, a heavy smoke-grey leather apron over it scattered with wood shavings, a faded-madder scarf cut from his old army cloak and pinned with a plain bronze disc, a wide work belt with a folded measuring cord, smoke-grey leg wraps and thick worn leather boots",
   "palette": [
    [
     "faded madder",
@@ -113,9 +113,9 @@
     "#66666b"
    ]
   ],
-  "kit": "a short-handled carpenter's adze and a half-built wooden box hive",
-  "variant": "adze and wooden hive",
-  "work": "crafting: cuts boards and joins wooden beehives in the workshop",
+  "kit": "a two-handled drawknife and a half-built wooden cart wheel with a few spokes still missing",
+  "variant": "drawknife and cart wheel",
+  "work": "crafting: shapes spokes, joins wheels and mends farm carts in the workshop",
   "heritage": "roman",
   "skin": "fair",
   "dress": "western"

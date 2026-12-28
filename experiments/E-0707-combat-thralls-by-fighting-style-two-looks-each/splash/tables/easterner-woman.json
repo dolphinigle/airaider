@@ -142,23 +142,24 @@
  },
  {
   "id": "thrall-faith-1",
-  "plan": "Drumming a bedtime prayer, lying among sleeping captives",
+  "plan": "Drumming the forbidden chant down the candlelit cells",
   "kind": "quiet",
-  "shape": "lie",
-  "low": true,
-  "eyes": "away",
-  "pose": "She lies on her back in the straw, softly beating the drum on her belly, smiling peacefully, her distant eyes on the rafters.",
-  "place": "Late at night, in a barred timber thrall pen, chained captives asleep all around, golden light rippling upward.",
-  "out": "a snug sleeveless one-piece work suit of dull russet sackcloth, round-necked, tied down the left side with faded sunflower cords, close legs frayed at the knee, a wide chalk-white cloth round the waist, plain hemp shoes",
-  "res": "one thin cord tied round the right wrist",
-  "kit": "a flat hand drum painted with a sunflower, a cloth-wrapped beater",
-  "look": "Korean, sun-browned freckled skin, black-cherry hair in a short blunt bob with a straight fringe, wide distant pale-amber single-lidded eyes",
+  "shape": "walk",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She walks slowly, beating her painted hand drum, smiling faintly, her distant eyes on the viewer.",
+  "place": "At midnight, in a stone cell corridor lined with candles, captives behind bars.",
+  "out": "a worn, narrow, sleeveless chalk-white sackcloth robe crossed flat and closed at the chest, bound from ribs to hips with black cord, frayed at mid-calf, its deep pointed hood up and painted with one large dull-red eye, plain hemp shoes",
+  "res": "one thin cord tied round her right wrist",
+  "kit": "a flat hand drum painted with an eye, a beater",
+  "look": "sun-browned skin with freckles across the nose, black-cherry hair in a short blunt bob with a straight fringe, wide distant pale-amber eyes",
   "faces": [
-   "head tilted, lips parted, listening",
-   "beaming, flushed cheeks, tearful eyes",
-   "smile fixed, one brow twitching",
-   "smile gone, eyes suddenly awake"
-  ]
+   "peaceful smile, unfocused gaze",
+   "too-bright smile, unblinking eyes",
+   "smile fixed, eyes gone flat",
+   "lips parted, blank slow blink"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-fire-2",
@@ -202,43 +203,45 @@
  },
  {
   "id": "thrall-holy-2",
-  "plan": "Catching her falling jailer in a golden lotus",
-  "kind": "movement",
+  "plan": "Blessing chained gladiators with golden light before the bout",
+  "kind": "quiet",
   "shape": "cast",
   "low": false,
   "eyes": "away",
-  "pose": "She sweeps up one arm, her great golden lotus catching a falling, wide-eyed jailer, smiling calmly, her softened eyes on him.",
-  "place": "On a misty morning, in the captives' log-fenced pen, under a watchtower's broken ladder.",
-  "out": "a loose calf-length smock of faded pale-yellow linen, modest round neckline, short wide sleeves, a skirt of petal-shaped panels edged in lotus pink, pond-green patches at the frayed hem, a thin pond-green waist cord, feet bare",
+  "pose": "She sweeps her paper wand over kneeling chained gladiators, golden light trailing from it, smiling forgivingly, her eyes lowered to them",
+  "place": "In the early morning, in the sandy stone tunnel beneath the arena stands.",
+  "out": "a worn white cotton shrine robe crossed high at the collar, very wide knee-long sleeves edged with red cord, faded high-waisted vermilion pleated trousers falling to the ankles, a flat red bow, white split-toed socks, straw sandals",
   "res": "",
-  "kit": "a shield-wide lotus blossom of golden light above her palm",
-  "look": "Chinese, fair skin, very long straight light copper hair loosely tied near the ends, calm water-green eyes, pale-pink lips",
+  "kit": "a peeled-wood wand hung with white zigzag paper streamers",
+  "look": "fair skin, light copper hair, very long and straight, loosely tied near the ends, calm water-green eyes, pale-pink lips",
   "faces": [
-   "half-lowered lids, lips loosely parted",
-   "open laugh, chin lifted, eyes shining",
-   "one brow raised, slow disappointed sigh",
-   "brows lifted, one slow blink"
-  ]
+   "softened eyes, calm small smile",
+   "eyes closed, cheeks gently pink",
+   "smile gone, sorrowful steady eyes",
+   "pale lips parted, slow blink"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-magic-unorthodox-2",
-  "plan": "Telling guards' fortunes through the cage wagon bars",
+  "plan": "Talisman priest holds court among her jarred ghosts",
   "kind": "attitude",
   "shape": "sit",
   "low": true,
   "eyes": "viewer",
-  "pose": "She sits in a cage wagon holding painted cards out through the bars to queueing guards, half-smiling, her keen eyes sliding to the viewer.",
-  "place": "At golden sunset, on a muddy roadside, in a barred wooden prison wagon.",
-  "out": "a snug square-necked patchwork bodice of washed navy, plum and ochre diamonds, long tight sleeves, one plum, one navy, very full dull sackcloth trousers with a high buttoned waistband, paint-splashed and ragged, straw sandals, a plum-blossom card in the waistband",
-  "res": "a rough hide collar tied with cord at the nape, and a rope knotted round each wrist, long slack between them",
-  "kit": "a fan of painted flower cards, more floating with gold-glowing edges",
-  "look": "Japanese, light tan skin, dark plum hair in an angled bob with a gold-dyed fringe, keen upturned golden-brown eyes, wide expressive mouth",
+  "pose": "She sits cross-legged on a great sealed jar, a fan of talismans beneath her chin, smiling slyly, keen eyes on the viewer.",
+  "place": "At night, in a locked cellar of clay jars with pale ghosts leaking out.",
+  "out": "a snug sleeveless wrap tunic of faded mustard sackcloth with ragged split skirts mended in plum, a wide plum cloth waistband, full ink-black trousers gathered below the knee, black forearm wraps spotted with red ink, straw sandals",
+  "res": "a rough hide collar tied with cord, and a rope knotted round each wrist with a long slack length between",
+  "kit": "a fan of yellow paper talismans, more circling, glowing",
+  "look": "dark plum hair in an angled bob with a gold-dyed fringe, a bamboo paintbrush behind one ear, light tan skin, keen golden-brown upturned eyes",
   "faces": [
    "friendly half-smile, measuring eyes",
-   "sly grin, eyes narrowed",
-   "smile stiffens, eyes calculating",
-   "mask slips, eyes darting"
-  ]
+   "foxy grin, one eye narrowed",
+   "smile fixed, eyes gone sharp",
+   "fringe flying, wide mouth agape"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-polearm-2",
@@ -282,23 +285,24 @@
  },
  {
   "id": "thrall-two-handed-graceful-2",
-  "plan": "Smitten giant hands over his club, her sword hidden",
-  "kind": "attitude",
-  "shape": "power stance",
+  "plan": "Floating down to the arena, her sword circling",
+  "kind": "movement",
+  "shape": "leap",
   "low": false,
   "eyes": "viewer",
-  "pose": "She hides her long sword behind her back as a smitten giant gladiator hands her his club, smiling knowingly, eyes on the viewer.",
-  "place": "At night, on torchlit arena sand, under high stone walls and packed stands.",
-  "out": "a short fitted jacket of faded jade-black silk, low round neckline, long flared sleeves, a diamond window over the midriff edged in faded gold, high-waisted very wide pleated wine silk trousers, frayed hems, low wine slippers, a green jade hairpin",
-  "res": "a thin hammered iron ring collar, smooth and plain, close round the neck",
-  "kit": "a long slender two-handed straight sword with a wine silk tassel",
-  "look": "Chinese, pale skin, blue-black hair in a low side chignon with one long loose lock, long amber eyes, full wine-red lips",
+  "pose": "She floats down with her sleeves streaming, her sword flying a ring around her, smiling knowingly, her eyes on the viewer.",
+  "place": "At misty sunrise, over a sandy arena, beaten gladiators below, iron gate shut.",
+  "out": "a flowing snow-white silk gown with a lined bodice cut straight and low over the bust, a high silver-blue sash, layered skirts with one slit to mid-thigh, a sheer ice-blue outer robe with sweeping sleeves slipped to the elbows, its hem frayed, white silk slippers",
+  "res": "a thin plain hammered iron collar close round her neck",
+  "kit": "a long slender flying sword trailing pale-blue light",
+  "look": "pale skin, blue-black hair in a low side chignon with one long loose lock and a carved green jade hairpin, long amber eyes, wine-red lips",
   "faces": [
-   "slow smile, half-lowered eyes",
-   "velvet laugh, lashes low",
-   "smile sharpens, amber eyes cold",
-   "eyes fully open, smile paused"
-  ]
+   "eyes half-lowered, faraway smile",
+   "slow smile, lashes sinking",
+   "sweet smile, eyes like blades",
+   "lashes lifting, smile forgotten"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-two-handed-heavy-2",
@@ -342,23 +346,24 @@
  },
  {
   "id": "thrall-weapon-and-shield-2",
-  "plan": "Dragging a hurt fighter home on her shield",
+  "plan": "Fallen paladin shielding quarrymen from a rockslide",
   "kind": "movement",
-  "shape": "haul or carry",
+  "shape": "brace or block",
   "low": false,
   "eyes": "away",
-  "pose": "She leans hard forward, dragging her tall shield like a sled with a hurt fighter resting on it, sad and gentle, her eyes lowered.",
-  "place": "At dusk, in the long sandy stone tunnel leading out of the arena.",
-  "out": "closed armour of scratched brown-lacquered iron bands, shut over chest and belly, frayed ash-grey lacing, short hip plates, close iron mail sleeves on ash-grey cloth, a wide dull-blue divided skirt torn at the hem, ash-grey split-toed socks, straw sandals, a short string of grain seeds",
-  "res": "a plain rough iron cuff on each wrist, the two not joined",
-  "kit": "a tall scarred plank shield, a short curved sword at her hip",
-  "look": "Japanese, fair skin, ash-brown hair in a long loose braid over one shoulder, downcast grey eyes with long lashes, pale-rose lips",
+  "pose": "She braces her tall shield against crashing rocks, short sword held low, her face sad and gentle, her eyes lowered to the ground.",
+  "place": "On a rainy afternoon, below a stone quarry cliff, old chained quarrymen huddled safe behind her.",
+  "out": "a closed samurai cuirass of tarnished gold plates, shut over chest and belly, its lacing frayed, wide layered gold shoulder guards, one missing its lowest row, gold forearm guards, a long ash-white divided skirt torn at the hem, a ragged dove-blue cape, a slim cracked gold halo ring behind her head, split-toed socks, straw sandals",
+  "res": "a plain, rough iron cuff on each wrist, the two not joined",
+  "kit": "a tall scarred gold-faced shield, faintly glowing, and a short sword",
+  "look": "fair skin, ash-brown hair in a long loose braid over one shoulder, downcast grey eyes with long lashes, soft sloping brows, full pale-rose lips",
   "faces": [
-   "lowered eyes, softly closed lips",
-   "faint sad smile, damp lashes",
-   "quiet frown, eyes finally raised",
-   "stricken eyes, breath held"
-  ]
+   "grey eyes lowered, lips closed",
+   "small sad smile, lashes wet",
+   "brows drawn, jaw quietly set",
+   "grey eyes lifted, breath caught"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-animal-companion-2",
@@ -462,23 +467,24 @@
  },
  {
   "id": "thrall-fae-2",
-  "plan": "Fending off a kitten's monstrous shadow",
+  "plan": "Tripping on her skirt, fairies to the rescue",
   "kind": "movement",
-  "shape": "brace or block",
+  "shape": "lean",
   "low": false,
-  "eyes": "away",
-  "pose": "She shrinks back behind her raised firefly cage, smiling nervously, wide eyes on a small grey cat casting a monstrous shadow.",
-  "place": "At midnight, in a locked granary with iron window bars, an unfinished heap of threshing around.",
-  "out": "a baggy, ragged hip-length farm tunic of straw-coloured hemp, crossed high at the collar, wide long sleeves, dull-olive patches, faded evening-blue cloth belt, loose hemp trousers gathered below the knee, flat straw sandals",
+  "eyes": "viewer",
+  "pose": "She trips over her long skirt, paper charms flying, tiny fairy lights tugging her sleeves, her panicked eyes on the viewer.",
+  "place": "On a bright autumn morning, on wooden shrine steps inside the walled thrall yard.",
+  "out": "a worn sleeveless cream hemp wrap top crossed closed over the bust, patched dull olive, bare shoulders, separate wide cream sleeves tied on with red cord, one slipping down, an overlong ragged brick-red pleated skirt hitched unevenly to show one calf, flat straw sandals",
   "res": "a rough hide cuff tied with cord round each ankle, the two not joined",
-  "kit": "a round reed cage of tiny glowing yellow-green firefly fairies",
-  "look": "Japanese, light tan skin, freckles across nose and cheeks, soft heart-shaped face, warm brown hair in two short uneven braids, round blue-violet eyes",
+  "kit": "a straw rope of paper charms, four yellow-green firefly fairies",
+  "look": "light tan skin with freckles across nose, cheeks and shoulders, warm brown hair in two short uneven braids, round blue-violet eyes, full lips",
   "faces": [
-   "worried eyes, nervous half smile",
-   "relieved, teary, wobbly grin",
-   "trembling pout, brows pinched together",
-   "huge eyes, squeaking, shoulders up"
-  ]
+   "worried eyes, lip bitten",
+   "shy blushing smile, shoulders up",
+   "cheeks puffed, eyes watering",
+   "squeaking, braids bouncing, eyes round"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-faith-2",

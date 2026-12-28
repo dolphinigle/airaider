@@ -96,22 +96,23 @@
  },
  {
   "id": "frost-3",
-  "plan": "Haunted veteran raises an ice wall for the wounded",
-  "kind": "movement",
-  "shape": "cast",
+  "plan": "Walking alone past the frozen army he lost",
+  "kind": "quiet",
+  "shape": "walk",
   "low": false,
   "eyes": "viewer",
-  "pose": "He sweeps his gauntlet forward, a wall of jagged ice bursting up against flying arrows, his weary face turned to the viewer.",
-  "place": "At bleak twilight, in a blizzard, on a mountain road with abandoned wagons.",
-  "out": "closed, battered rime-grey full plate from neck to foot, one shoulder plate larger, frosted gauntlets and greaves, dark grey fur collar, ragged blue cloak, faded frozen-rose sash at the waist",
-  "kit": "creeping frost and a ring of jagged floating ice shards",
-  "look": "dark grey fur, frost-white muzzle, chest and belly, rough slate mane streaked white, left eye pale ice-blue, right eye clouded frost-white",
+  "pose": "He walks slowly past the frozen soldiers he lost, his ice sword trailing frost, weary and guarded, his eyes on the viewer.",
+  "place": "Deep at night, under faint green northern lights, on a frozen lake between black cliffs.",
+  "out": "battered blue-black full plate dulled with rime, closed over chest and belly, an ice-filled crack in the breastplate, one icicle-hung shoulder guard, a thick white fur mantle, frost-crusted gauntlets, a tattered faded violet cloak and matching sash",
+  "kit": "a rune-carved clear blue ice sword, floating ice shards",
+  "look": "malamute, dark grey fur, frost-white muzzle, chest and belly, dark slate mane streaked white, left eye pale ice-blue, right eye clouded frost-white",
   "faces": [
    "a tired, steady stare",
-   "a faint, dry smile",
-   "a cold, clenched glare",
-   "a haunted, faraway look"
-  ]
+   "a dry, one-sided smile",
+   "a low, frosty snarl",
+   "ears back, breath caught"
+  ],
+  "ears": ""
  },
  {
   "id": "lightning-4",

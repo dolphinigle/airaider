@@ -4,9 +4,9 @@
   "group": "thrall-two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-two-handed-graceful-1",
-  "name": "Orc wandering-duellist thrall",
+  "name": "Orc soul-reaper thrall",
   "archetypeFamily": "mysterious",
-  "twist": "A courteous, faintly smiling orc duellist who never gives her name and lets nobody read her.",
+  "twist": "A courteous, faintly smiling orc reaper who never gives her name and thanks each soul before her scythe falls.",
   "personality": "courteous, secretive, composed, distant",
   "expression": "a faint, closed smile with cool, unreadable eyes",
   "face": "a refined, narrow adult orc face with slate-green skin, a smooth high forehead, a slim straight nose, thin curved lips, small slender tusks, pointed ears, cool grey eyes with pale lashes, and silver-white hair falling straight to the waist with a blunt fringe",
@@ -15,33 +15,33 @@
   "mark": "",
   "heightCm": 184,
   "clothingFamily": "revealing",
-  "clothingSubtype": "high-collared robe with a bare back",
-  "clothes": "a long, slim robe of faded wisteria silk with a high ash-white collar fastened at the throat, the front fully closed, the back bare to the waist, narrow sleeves frayed at the wrists, a plain ink-black sash, a narrow side slit to the knee, a worn ankle-length hem, flat ink-black cloth slippers",
+  "clothingSubtype": "hooded gown with a bare back",
+  "clothes": "a small, pointed ink-black silk hood joined to a high closed collar, framing her pale fringe; a long, slim ash-white silk gown, fully closed in front, bare at the back to the waist, with a narrow side slit to the knee; long ink-black gloves worn thin at the fingertips; a wisteria sash with trailing ends; the ankle-length hem frayed and greyed; flat black slippers",
   "palette": [
    [
-    "wisteria",
-    "#8f86b5"
-   ],
-   [
     "ash white",
-    "#d8d5cd"
+    "#dcd9d2"
    ],
    [
     "ink",
     "#2b2b3a"
+   ],
+   [
+    "wisteria",
+    "#8f86b5"
    ]
   ],
-  "kit": "a slim long-handled naginata with a narrow curved blade and a worn ink-black lacquered shaft",
-  "variant": "slim naginata",
+  "kit": "a slender two-handed scythe with a long, thin silver blade and a worn ink-black lacquered shaft",
+  "variant": "slender silver scythe",
   "disposition": "Cold",
-  "before": "A wandering duellist who answered village challenges",
+  "before": "A reaper who came quietly to the dying",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
   "restraint": "A dark iron cuff on each ankle, the two cuffs joined by a walking chain, and a thin hammered iron collar, its front smooth and plain all the way round.",
-  "jobPiece": "a slim naginata",
+  "jobPiece": "a slender silver scythe",
   "keepsake": "a white silk tassel on a cord",
-  "work": "Gladiator: bows to each challenger, then disarms them with one quiet sweep"
+  "work": "Gladiator: bows to each challenger, then ends the bout with one quiet sweep"
  },
  {
   "kind": "thrall",

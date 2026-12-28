@@ -4,10 +4,10 @@
   "group": "thrall-dark",
   "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-dark-1",
-  "name": "European town-burglar thrall",
+  "name": "European phantom thief thrall",
   "archetypeFamily": "sly rogue",
-  "twist": "A smooth European burglar who smiles pleasantly, learns the guards' habits and quietly plans his way out.",
-  "personality": "smooth, patient, observant, cunning",
+  "twist": "A flamboyant European phantom thief in a top hat who sends calling cards first and lets his shadow take the jewels.",
+  "personality": "flamboyant, smooth, cunning, observant",
   "expression": "a pleasant closed-lip smile with watchful, narrowed eyes",
   "face": "a European face with fair skin, a slim pointed chin, a long fine nose, hollow cheeks and a clean-shaven jaw; dark-brown hair in a long fringe swept to one side, short at the back; thin arched brows; narrow yellow-green eyes",
   "body": "lean",
@@ -15,35 +15,35 @@
   "mark": "",
   "heightCm": 175,
   "bulge": "none",
-  "clothingFamily": "skintight",
-  "clothingSubtype": "laced hide jerkin and breeches",
-  "clothes": "a scuffed blackberry hide jerkin with long tight sleeves and a low open collar, laced close down both sides with dull-lime cord, matching blackberry hide breeches laced along the outer legs, rubbed pale at the knees, one elbow patched in soot-black cloth, soft split soot-black ankle boots",
+  "clothingFamily": "costume",
+  "clothingSubtype": "phantom thief",
+  "clothes": "a low blackberry silk top hat with a crushed edge and a white half mask over one eye; a sweeping white satin cape, lined in blackberry, its hem grey with dust and torn at one corner; a trim blackberry velvet tailcoat over a dull-lime waistcoat and an open-necked white shirt, tight white breeches, tall black hide boots, one white glove",
   "palette": [
+   [
+    "satin white",
+    "#ebe8e4"
+   ],
    [
     "blackberry",
     "#43304f"
-   ],
-   [
-    "soot",
-    "#2f2d33"
    ],
    [
     "dull lime",
     "#9da35a"
    ]
   ],
-  "kit": "a pair of long, grasping hands made of living shadow, stretching out from his own fingertips",
-  "variant": "grasping shadow hands",
+  "kit": "a fan of blank black-edged calling cards, and two long, grasping shadow hands reaching out from under his cape",
+  "variant": "calling cards, shadow hands",
   "heritage": "european",
   "skin": "fair",
   "dress": "western",
   "disposition": "Schemer",
-  "before": "A burglar who robbed rich town houses",
+  "before": "A phantom thief who robbed the richest town houses",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
   "restraint": "A dark iron manacle closes on each wrist, the two joined by a short chain, and a thin rawhide collar sits on his neck, its front smooth and plain all the way round.",
-  "jobPiece": "a pair of shadow hands",
+  "jobPiece": "a fan of blank calling cards",
   "keepsake": "",
   "work": "Mage: sends shadow hands to fetch spell books from the highest shelves"
  },

@@ -4,9 +4,9 @@
   "group": "thrall-ranged-unorthodox",
   "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-ranged-unorthodox-2",
-  "name": "Dragonkin map-swindler thrall",
+  "name": "Dragonkin treasure-hunter thrall",
   "archetypeFamily": "trickster",
-  "twist": "A smooth-talking dragonkin map swindler who charms her guards, watches everything and waits for her chance.",
+  "twist": "A greedy, smooth-talking dragonkin treasure hunter in a wide hat who cracks her whipcord and sells the map twice.",
   "personality": "smooth-talking, watchful, patient, charming, sly",
   "expression": "a soft, closed-lipped smile with sharp, measuring eyes",
   "face": "a fine-boned adult face with warm beige skin, high cheekbones, a long slim nose and a neat, narrow chin; dark raspberry hair, jaw-length and wavy, swept to one side; slim, smooth parchment-pale horns angled back; bright grey-green eyes with slit pupils",
@@ -16,31 +16,31 @@
   "heightCm": 174,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a close, long-sleeved top of faded verdigris sackcloth, high at the neck with both shoulders cut bare, tied snug at the waist with dull-raspberry cord; a narrow parchment wrap skirt slanting from knee to mid-thigh, its hem frayed and one raspberry patch at the hip; parchment cloth strips bound round the shins, flat verdigris cloth shoes",
+  "clothes": "a battered wide-brimmed explorer's hat of saddle-brown felt, its brim resting in front of her swept-back horns; a snug dull-raspberry sackcloth jerkin, high at the neck and bare at both shoulders, laced down the front and frayed at the hip; close parchment-coloured breeches patched at one thigh; a long map tube slung at her back on a cord; brown cloth strips bound round the shins, flat cloth shoes",
   "palette": [
    [
-    "faded verdigris",
-    "#5e8577"
+    "dull raspberry",
+    "#9A4F66"
    ],
    [
-    "dull raspberry",
-    "#9a4f66"
+    "saddle brown",
+    "#6F4B33"
    ],
    [
     "parchment",
-    "#cfc09c"
+    "#CFC09C"
    ]
   ],
-  "kit": "a handful of sharp-pointed iron spinning tops and a long braided whipcord with a short wooden grip",
+  "kit": "a long braided whipcord with a short wooden grip, and a handful of sharp-pointed iron spinning tops in a belt pouch",
   "variant": "whipcord spinning tops",
   "disposition": "Schemer",
-  "before": "A swindler who sold false treasure maps in harbour inns",
+  "before": "A treasure hunter who sold every map twice",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "light",
   "restraint": "One broad, rough dark iron cuff is locked round her right wrist, with no chain.",
-  "jobPiece": "her iron spinning tops and whipcord",
+  "jobPiece": "her whipcord and iron spinning tops",
   "keepsake": "",
-  "work": "Marksman: whips spinning tops across a long table to knock down numbered pegs"
+  "work": "Marksman: whips spinning tops across a long table to knock down rows of wooden pegs"
  }
 ]

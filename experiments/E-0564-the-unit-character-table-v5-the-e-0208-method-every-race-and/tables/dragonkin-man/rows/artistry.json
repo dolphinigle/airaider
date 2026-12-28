@@ -69,9 +69,9 @@
     "#8f6a35"
    ]
   ],
-  "kit": "a small bronze hand frame hung with slim jade chimes and a thin bronze striker",
-  "variant": "jade hand chimes",
-  "work": "artistry: sings old court songs to the sound of his chimes at feasts and formal evenings",
+  "kit": "a slender moon lute inlaid with jade and bronze",
+  "variant": "jade moon lute",
+  "work": "artistry: sings old court songs to the sound of his lute at feasts and formal evenings",
   "wings": "long slender pearl-white wings folded, trailing softly behind him"
  },
  {
@@ -154,9 +154,9 @@
   "group": "artistry",
   "job": "Artistry (work skill)",
   "id": "artistry-5",
-  "name": "Dragonkin fire juggler",
+  "name": "Dragonkin rebel tattooist",
   "archetypeFamily": "bad boy",
-  "twist": "A rebellious dragonkin fire juggler who ignores every rule of the stage except a good ending.",
+  "twist": "A rebellious dragonkin tattooist who ignores every rule of the craft except a clean line.",
   "personality": "rebellious, daring, mocking, confident",
   "expression": "crooked, mocking grin with one fang showing",
   "face": "a roguishly handsome adult anthro dragon face with glossy scarlet scales, a dark plum-black lower jaw and plum-black flame licks on the cheeks, a lean, smooth, medium snout, swept-back dark horns set with steel studs, smooth sides to his head, no ears, black hair shaved close at the sides and falling long to one side of his crown, mocking yellow eyes with slit pupils",
@@ -166,24 +166,24 @@
   "heightCm": 188,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "chest window, bare back",
-  "clothes": "a sleeveless deep-plum hide top with a tall buckled collar, a deep flame-shaped window edged in flame yellow baring his chest from collarbone to breastbone, the back fully open between two crossing straps, black hide wristbands, low-slung stone-grey trousers with thin steel chains looped at one hip, scuffed plum boots",
+  "clothingSubtype": "open sleeveless vest over a bare chest",
+  "clothes": "a sleeveless ink-black hide vest hanging open over his bare chest and abs, its back painted with a coiling bone-white serpent, a tall turned-up collar with steel studs, black finger-stained half gloves, a wide belt holding rows of small ink vials, low-slung ink-teal trousers with a cloth tucked at one hip, and scuffed black boots",
   "palette": [
    [
-    "deep plum",
-    "#4a1f4f"
+    "ink black",
+    "#26232b"
    ],
    [
-    "flame yellow",
-    "#ffc531"
+    "ink teal",
+    "#167a86"
    ],
    [
-    "stone",
-    "#86827c"
+    "bone white",
+    "#ece3d0"
    ]
   ],
-  "kit": "three short juggling torches with steel grips and burning yellow heads",
-  "variant": "juggling torches",
-  "work": "artistry: juggles fire as the closing act of the evening show"
+  "kit": "a slender wooden tattooing rod with fine steel needles, and three small open pots of coloured ink",
+  "variant": "needle rod and ink pots",
+  "work": "artistry: inks tattoos for the company and paints bold body designs on the evening's performers"
  }
 ]

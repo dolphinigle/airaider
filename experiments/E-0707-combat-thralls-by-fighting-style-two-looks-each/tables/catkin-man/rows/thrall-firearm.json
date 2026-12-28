@@ -4,9 +4,9 @@
   "group": "thrall-firearm",
   "job": "Firearm (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-firearm-2",
-  "name": "Catkin shooting-instructor thrall",
+  "name": "Catkin witch-hunter thrall",
   "archetypeFamily": "strict perfectionist",
-  "twist": "Trained to perfection, this catkin shooting instructor loads, aims and stands at rest on a single word.",
+  "twist": "A stern catkin witch hunter in a tall buckled hat who polishes each silver bullet and permits no doubt.",
   "personality": "exact, disciplined, obedient, composed",
   "expression": "a calm, attentive look with a firmly closed mouth",
   "face": "a clean-cut, handsome adult snow leopard's face, cool grey fur with neat black rosettes, a pale grey muzzle, a white chin, a charcoal nose, clear steel-blue eyes, small rounded ears, short sleek fur over his crown, no head hair",
@@ -17,31 +17,31 @@
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a straight sky-grey homespun tunic to mid-thigh, its high neck closed with plain cloth ties, square dull-orange patches on both elbows, a long tear down one side mended in tiny even stitches, a flat dull-orange cloth belt, straight chalk-white sackcloth trousers with worn hems, plain grey cloth shoes",
+  "clothes": "a tall, flat-topped umber felt hat with a square pewter buckle, set straight between his clear round ears; a long, straight coat of patched dark-umber sackcloth to the calves, buttoned to the throat, every tear mended in tiny even stitches, with a square chalk-white linen collar; a flat belt with a row of silver bullets and two wooden stakes; straight umber trousers and plain cloth shoes",
   "palette": [
    [
-    "sky grey",
-    "#8a9bab"
-   ],
-   [
-    "dull orange",
-    "#b8713f"
+    "dark umber",
+    "#4F4037"
    ],
    [
     "chalk white",
-    "#dcd8cb"
+    "#DCD8CB"
+   ],
+   [
+    "pewter silver",
+    "#9FA5AB"
    ]
   ],
-  "kit": "a flintlock hunting rifle with a short heavy barrel and dark walnut stock, and a small powder horn",
-  "variant": "short flintlock rifle",
+  "kit": "a flintlock hunting rifle with a short heavy barrel and dark walnut stock, a small powder horn and polished silver bullets",
+  "variant": "short flintlock rifle, silver bullets",
   "disposition": "Perfectly trained",
-  "before": "A shooting instructor for a royal regiment",
+  "before": "A witch hunter trained by a strict order",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "light",
   "restraint": "A slim plain iron collar is locked round his neck over the cloth, its front smooth and plain all the way round.",
   "jobPiece": "a short flintlock hunting rifle",
-  "keepsake": "a polished brass regiment button on a cord",
-  "work": "Marksman: rings small distant bells with single shots, each fired on command"
+  "keepsake": "a polished silver bullet on a cord",
+  "work": "Marksman: splits thin wooden stakes across the grounds with single shots, each fired on command"
  }
 ]

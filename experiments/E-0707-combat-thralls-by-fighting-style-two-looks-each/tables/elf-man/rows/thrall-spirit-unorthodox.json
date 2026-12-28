@@ -50,9 +50,9 @@
   "group": "thrall-spirit-unorthodox",
   "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-spirit-unorthodox-2",
-  "name": "Elf royal tomb-keeper thrall",
+  "name": "Elf valet thrall",
   "archetypeFamily": "kuudere",
-  "twist": "Few words come from this composed elf tomb keeper, whose careful service shows how much he cares.",
+  "twist": "A composed elf valet of few words whose quiet household ghosts fetch, carry and guard whatever he cares for.",
   "personality": "composed, reserved, careful, quietly caring",
   "expression": "a calm, blank face, eyes half-lowered, lips closed",
   "face": "a serene, beautiful adult elf face with smooth dark-brown skin, pointed ears, a long oval shape, a straight broad-bridged nose, full lips and a clean-shaven jaw; expressionless ice-grey eyes under fine silver brows; straight silver-blue hair to mid-back, parted in the centre",
@@ -61,34 +61,34 @@
   "mark": "",
   "heightCm": 190,
   "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "an old tomb-grey linen burial shroud wound round him in broad overlapping bands from the neck to the shins, its faded-cobalt border making slanting stripes across chest and hips, the frayed end thrown over the left shoulder and down his back, candle-white sleeves to the elbow beneath, flat woven reed sandals",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "valet's tailcoat and waistcoat",
+  "clothes": "a faded midnight-blue valet's tailcoat with long narrow tails and mended elbows, buttoned once at the waist over a high-cut silver-grey waistcoat, a worn candle-white shirt with its plain collar folded open at the throat, one white cotton glove, straight midnight-blue trousers shiny at the knees, polished but cracked black shoes",
   "palette": [
    [
-    "tomb grey",
-    "#a09fa3"
+    "midnight blue",
+    "#2b3558"
    ],
    [
-    "faded cobalt",
-    "#3f5a9a"
+    "silver grey",
+    "#a7abb3"
    ],
    [
     "candle white",
     "#ece6d6"
    ]
   ],
-  "kit": "a wide iron ring of long old tomb keys, small white ghosts circling round it",
-  "variant": "haunted tomb keys",
+  "kit": "small white household ghosts carrying a round silver tray, a clothes brush and a folded white cloth",
+  "variant": "household ghosts",
   "disposition": "Devoted",
-  "before": "A keeper of royal burial halls",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
+  "before": "A valet in a great elven house",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
   "restraintWeight": "very light",
-  "restraint": "A thin cord collar is tied round his neck above the linen bands, with one small blank bone tag hanging from it.",
-  "jobPiece": "a ring of haunted tomb keys",
+  "restraint": "A thin cord collar is tied round his bare throat inside the open shirt collar, with one small blank bone tag hanging from it.",
+  "jobPiece": "a silver tray carried by small ghosts",
   "keepsake": "a cobalt glass bead on a cord round his right wrist",
   "lowerGarment": "",
-  "work": "Priest: opens the ancestors' small altar doors with his keys and lays fresh offerings inside"
+  "work": "Priest: sends his ghosts to carry fresh offerings and lay out the altar cloths"
  }
 ]

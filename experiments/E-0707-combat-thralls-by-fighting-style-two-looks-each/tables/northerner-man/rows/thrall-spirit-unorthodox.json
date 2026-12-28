@@ -4,9 +4,9 @@
   "group": "thrall-spirit-unorthodox",
   "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-spirit-unorthodox-2",
-  "name": "Nordic gravedigger thrall",
+  "name": "Nordic road-builder thrall",
   "archetypeFamily": "earnest rookie",
-  "twist": "A nervous Nordic gravedigger who grows braver with each bout and speaks politely to his ghosts.",
+  "twist": "A nervous Nordic road builder who grows braver with each bout and speaks politely to the ghosts around his shovel.",
   "personality": "nervous, polite, earnest, kind",
   "expression": "a nervous, hopeful look with raised brows",
   "face": "a handsome young adult Nordic face with pale fair skin, freckles over the nose and cheeks, broad cheekbones, a straight nose and a firm square clean-shaven jaw; wide pale-green eyes; floppy light-copper hair falling over the brow",
@@ -17,35 +17,35 @@
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a shin-length kaftan pieced from big uneven squares of grave-grey, dull-violet and chalk-white cloth, wrapped across the body and tied at one side with three short cords, a wide crossed collar folded flat at the neck, straight sleeves ending ragged at mid-forearm, loose grave-grey trousers, soft chalk-white cloth shoes",
+  "clothes": "a roomy knee-length smock of clay-brown sackcloth with a doubled, darker yoke stitched across the shoulders, closed at the neck, sleeves rolled above the elbows, a wide rope belt with a stubby wooden paving mallet hanging at the hip, gravel-grey trousers cross-tied with cord below the knees, dusty rawhide boots with thick soles",
   "palette": [
    [
-    "grave grey",
-    "#77787a"
+    "clay brown",
+    "#94694a"
    ],
    [
-    "dull violet",
-    "#6d5f7e"
+    "gravel grey",
+    "#85878a"
    ],
    [
-    "chalk",
-    "#cdc9bd"
+    "moss",
+    "#6f7748"
    ]
   ],
-  "kit": "a long-handled iron burial spade with a worn wooden shaft, wreathed in small pale wispy ghosts",
-  "variant": "haunted burial spade",
+  "kit": "a broad, long-handled iron road shovel with a worn ash shaft, wreathed in small pale wispy ghosts",
+  "variant": "haunted road shovel",
   "heritage": "nordic",
   "skin": "fair, pale",
   "dress": "northern",
   "bodyHair": "none",
   "disposition": "Fearful",
-  "before": "A gravedigger who tended a windswept island churchyard",
+  "before": "A road builder who laid stone roads through the hills",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "light",
   "restraint": "A single rough iron cuff sits round his bare left wrist, with a few links of broken chain hanging from it.",
-  "jobPiece": "haunted burial spade with pale ghosts",
-  "keepsake": "a dull pewter pendant shaped like a coffin nail",
-  "work": "Priest: lights candles for the dead and politely passes on their messages"
+  "jobPiece": "haunted road shovel with pale ghosts",
+  "keepsake": "a smooth moss-green pebble with a hole, on a cord round his neck",
+  "work": "Priest: lays the stone path to the shrine and politely passes on what the wayside spirits say"
  }
 ]

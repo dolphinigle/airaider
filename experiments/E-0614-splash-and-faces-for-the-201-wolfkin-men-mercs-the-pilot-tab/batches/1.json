@@ -77,22 +77,23 @@
  },
  {
   "id": "faith-1",
-  "plan": "Barefoot pilgrim wades a flooded river with lamp",
-  "kind": "movement",
+  "plan": "Walking barefoot behind his eye lamp, inviting us along",
+  "kind": "attitude",
   "shape": "walk",
   "low": false,
   "eyes": "viewer",
-  "pose": "He wades hard through a rushing river, holding his small burning lamp out before him, smiling with certainty, eyes on the viewer.",
-  "place": "Before dawn, in heavy rain, at a flooded river ford below pine hills.",
-  "out": "a short ochre cotton wrap skirt knotted on one hip, a dusk-blue sash, scarlet prayer cords crossed over his bare chest, scarlet cord round one upper arm, dusk-blue shin wraps, bare paws",
-  "kit": "a small bronze oil lamp on a short chain",
-  "look": "dusty grey fur, paler grey chest and belly, white muzzle and brow spots, dark stripe down the nose, bright amber eyes",
+  "pose": "He walks slowly forward, holding out his glowing eye-shaped lamp on its chain, with a small, certain smile, burning eyes on the viewer.",
+  "place": "Deep underground, on the wet stone steps of a drowned sea temple.",
+  "out": "a long dark teal hooded robe edged with stitched gold eyes, open to the waist over his bare furry chest, a bone-pale rope belt, a gold eye pendant, pale shin wraps and bare paws",
+  "kit": "an eye-shaped bronze lamp with a golden flame, a curved ritual knife",
+  "look": "a wolf with dusty grey fur, white muzzle and brow spots, white-grey chest and belly, a dark stripe down the nose, bright amber eyes",
   "faces": [
    "a calm, burning gaze",
    "a small, certain smile",
-   "a stern, blazing stare",
-   "an awed, parted-lipped look"
-  ]
+   "ears flat, whispering through fangs",
+   "ears high, eyes shining in awe"
+  ],
+  "ears": ""
  },
  {
   "id": "firearm-2",
@@ -272,9 +273,9 @@
   "shape": "turn",
   "low": false,
   "eyes": "viewer",
-  "pose": "He spins on one paw while playing his long flute, ankle bells swinging, blushing with bright, smiling eyes on the viewer.",
+  "pose": "He spins on one paw while playing his long flute, seed-pod ankle rattles swinging, blushing with bright, smiling eyes on the viewer.",
   "place": "Warm evening, by a campfire among painted wooden caravan wagons.",
-  "out": "a short sleeveless mint vest with chestnut braid edging, open over his bare chest and stomach, loose peach cotton trousers gathered at the ankles, a wide chestnut sash, brass ankle bells, bare paws",
+  "out": "a short sleeveless mint vest with chestnut braid edging, open over his bare chest and stomach, loose peach cotton trousers gathered at the ankles, a wide chestnut sash, ankle rattles of dried seed pods on mint thread, bare paws",
   "kit": "a long reed flute bound with mint thread",
   "look": "bright red fur, white muzzle, chest and belly, black ear backs, fluffy strawberry-blond tuft, large honey-brown eyes",
   "faces": [

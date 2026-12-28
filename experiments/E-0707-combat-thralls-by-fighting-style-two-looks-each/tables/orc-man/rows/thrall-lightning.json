@@ -4,9 +4,9 @@
   "group": "thrall-lightning",
   "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-lightning-1",
-  "name": "Orc lighthouse-keeper thrall",
+  "name": "Orc storm-archmage thrall",
   "archetypeFamily": "daddy",
-  "twist": "A warm, fatherly orc lighthouse keeper who fights with steady lightning and looks after the other thralls.",
+  "twist": "A wise old orc archmage in a long rich robe who teaches kindly while his staff crackles and his books circle.",
   "personality": "warm, steady, protective, patient",
   "expression": "a calm, fatherly half-smile with kind, tired eyes",
   "face": "handsome, dignified older orc; weathered sea-green skin, long straight nose, high cheekbones, firm square jaw; medium ivory tusks; wavy silver-grey hair swept back to the nape; full, neatly trimmed silver beard; pointed ears; warm amber eyes",
@@ -16,33 +16,33 @@
   "heightCm": 190,
   "bulge": "none",
   "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "long oilcloth storm coat with a shoulder cape",
-  "clothes": "a long weathered sea-teal oilcloth storm coat falling well below the knee, with a short shoulder cape, a patched elbow and two rows of dull lamp-brass buttons, over a salt-white linen shirt open at the throat; straight dark slate wool trousers with mended knees; salt-stained dark hide sea boots",
+  "clothingSubtype": "long brocade archmage's robe with an embroidered stole",
+  "clothes": "a long, once-rich archmage's robe of deep peacock-teal brocade, faded at the folds, with wide hanging sleeves and a broad stole of pearl-grey silk embroidered with old-gold lightning bolts; a patched elbow and a worn hem brushing the floor; under it a pearl-grey linen shirt open at the throat; a wide old-gold sash and soft dark cloth shoes",
   "palette": [
    [
-    "weathered sea-teal",
-    "#4f7f7c"
+    "peacock teal",
+    "#256B73"
    ],
    [
-    "salt-white",
-    "#d9d5c7"
+    "pearl grey",
+    "#C9CBC9"
    ],
    [
-    "dull lamp-brass",
-    "#a08444"
+    "old gold",
+    "#B8923F"
    ]
   ],
-  "kit": "a thick round lighthouse lens in a hand-held brass frame, steady pale-gold lightning streaming from its centre",
-  "variant": "brass-framed lighthouse lens",
+  "kit": "a shoulder-high dark wooden staff topped with a storm crystal crackling with pale-gold lightning, and two old spell books floating beside him",
+  "variant": "storm-crystal staff",
   "disposition": "Enduring",
-  "before": "A lighthouse keeper on a stormy northern cape",
+  "before": "An archmage who taught in a stormy coastal tower",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
   "restraint": "A hinged dark iron collar sits round his neck inside the open shirt collar, its front smooth and plain all the way round.",
-  "jobPiece": "brass-framed lighthouse lens",
-  "keepsake": "a small brass lighthouse key on a cord round his neck",
-  "work": "Mage: focuses gentle lightning through his lens to charge rows of storm crystals"
+  "jobPiece": "storm-crystal staff",
+  "keepsake": "a small brass key to his old tower on a cord round his neck",
+  "work": "Mage: charges rows of storm crystals with gentle lightning while explaining each step to the younger mages"
  },
  {
   "kind": "thrall",

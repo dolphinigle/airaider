@@ -96,22 +96,23 @@
  },
  {
   "id": "firearm-2",
-  "plan": "Pushing a bribe across with a pistol",
+  "plan": "Tipping her hat with one pistol, aiming the other",
   "kind": "attitude",
-  "shape": "lean",
+  "shape": "draw or aim",
   "low": false,
   "eyes": "viewer",
-  "pose": "She leans on a trading table, nudging a fat coin purse toward the viewer with one pistol, her smile and eyes on the viewer.",
-  "place": "In late golden afternoon, in a timber trading house stacked with chests.",
-  "out": "an ivory officer's tailcoat, fully buttoned and closed to the neck, violet lapels and cravat, bronze epaulettes, ivory breeches, violet gloves, tall violet boots",
-  "kit": "a matched pair of bronze-locked flintlock pistols and holster belt",
-  "look": "smooth fair skin, a high-cheeked Chinese face, glossy black hair in a low curled side tail, long upswept dark eyes, deep rose lips",
+  "pose": "She tips up her hat brim with one pistol while casually levelling the other to the side, smiling knowingly, eyes on the viewer.",
+  "place": "At red sunset, in low mist, on a wooden bridge outside a timbered old town.",
+  "out": "a tall flat-topped regal-violet hat with a silver buckle, a long ivory leather coat with short shoulder cape, violet lining and silver buckles, high violet cravat, violet waistcoat, dark aubergine breeches, violet gloves, tall buckled boots",
+  "kit": "two silver-mounted flintlock pistols and a double holster belt",
+  "look": "smooth fair skin, glossy black hair swept into a low curled side tail over one shoulder, long upswept dark eyes, deep rose lips",
   "faces": [
    "a knowing, close-lipped smile",
-   "a rich, winning grin",
-   "smile fixed, eyes turned cold",
-   "smile slipping, brows shooting up"
-  ]
+   "a sly, sweet, sidelong smile",
+   "a smile with frozen eyes",
+   "smile slipping, one brow high"
+  ],
+  "ears": ""
  },
  {
   "id": "holy-3",

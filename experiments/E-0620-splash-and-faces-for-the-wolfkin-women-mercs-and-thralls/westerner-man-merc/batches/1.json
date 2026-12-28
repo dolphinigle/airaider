@@ -153,22 +153,23 @@
  },
  {
   "id": "polearm-1",
-  "plan": "driving his scarlet lance home at full charge",
-  "kind": "movement",
-  "shape": "thrust",
+  "plan": "First onto the wall, waiting for his soldiers",
+  "kind": "attitude",
+  "shape": "power stance",
   "low": false,
   "eyes": "viewer",
-  "pose": "He drives his scarlet lance forward at full charge, whole body behind the point, with a sure half-smile, his face turned to the viewer, eyes on the viewer.",
-  "place": "In the bright morning, under racing clouds, on a muddy battlefield below a castle.",
-  "out": "shining silver full plate with dark edges, closed armour shut over chest and belly, one great smooth left shoulder guard, a smaller layered right one, heavy steel gauntlets, a low steel collar, a short pleated skirt quartered scarlet and gold yellow",
-  "kit": "a stout scarlet war lance with a flared steel guard",
-  "look": "fair wind-reddened skin, cropped black hair, short black beard along a square jaw, cleft chin, sharp hazel eyes under heavy brows",
+  "pose": "He stands proudly atop the breached wall, lance on his shoulder, beckoning his soldiers up with a confident half-smile, eyes on the viewer.",
+  "place": "On a bright, windy morning, on a broken castle wall with siege ladders and smoke below.",
+  "out": "closed azure full plate shaped like a dragon, scale plates shut over chest and belly, silver ridges, winged shoulder guards, clawed gauntlets, taloned greaves, a dragon-head helmet with its visor raised, a split scarlet half-cape",
+  "kit": "a long steel lance, spiralled azure shaft, dragon-wing guard",
+  "look": "fair, wind-reddened skin, cropped black hair, short black beard along a square jaw, cleft chin, sharp hazel eyes under straight heavy brows",
   "faces": [
-   "a firm, commanding stare",
-   "a confident, lopsided grin",
-   "a barking, thunderous scowl",
-   "a jaw-set, narrowed double take"
-  ]
+   "a firm, level stare",
+   "a proud half-smile",
+   "a parade-ground roar",
+   "heavy brows shot up"
+  ],
+  "ears": ""
  },
  {
   "id": "single-weapon-2",
@@ -275,7 +276,7 @@
   "pose": "He sits hunched on a small bench, softly playing his hornpipe, cheeks blushing, peeking up shyly with his eyes on the viewer.",
   "place": "On a snowy evening, by the hearth of a timber-beamed tavern.",
   "out": "a close moss-green felt pullover tunic to the hip, closed to the neck, a broad round yoke of berry-red embroidered flowers, long fitted sleeves with oat knitted cuffs, snug oat trousers wound with berry-red bands, soft brown ankle boots",
-  "kit": "a carved wooden hornpipe with cow-horn bell, berry-red cord",
+  "kit": "a carved wooden hornpipe with flaring ram's-head mouth, berry-red cord",
   "look": "fair skin, pink cheeks, light brown hair in short soft curls, gentle green eyes, wide square jaw, dimpled chin, light stubble",
   "faces": [
    "a shy, lowered glance",

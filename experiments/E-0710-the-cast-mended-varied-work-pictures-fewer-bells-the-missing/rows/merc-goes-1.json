@@ -1,0 +1,821 @@
+{
+"orc-woman/dark-3": {
+"kind": "merc",
+"job": "Dark (Magic fighting style)",
+"id": "dark-3",
+"name": "Orc shadow-moth watchwoman",
+"archetypeFamily": "dandere",
+"twist": "A soft-spoken orc, once a border-tower watchwoman, whose shadow moths scout the dark for the camp.",
+"personality": "shy, gentle, watchful, patient",
+"expression": "a small, shy smile with lowered eyes and a faint blush",
+"face": "a delicate, long adult orc face with pale grey-green skin, a narrow nose, a small mouth and a faint blush; large, dim teal eyes under soft, straight grey brows; two slim, short tusks; dark grey hair tied in a low, loose tail with long strands falling beside the cheeks; long pointed ears, slightly drooping",
+"body": "slender",
+"bodyText": "tall and willowy with long legs, a narrow waist, a modest bust and light muscle, smooth pale grey-green skin",
+"mark": "",
+"heightCm": 179,
+"clothingFamily": "uniform, plain",
+"clothingSubtype": "watchwoman's long coat",
+"clothes": "a long night-plum wool watch coat, straight-cut to the calf, with a double row of moth-gold brass buttons, a deep turned-up collar and wide cuffs, a moonlit-aqua knotted neckcloth, loose dark plum trousers tucked into soft grey felt boots, only the face and hands showing",
+"palette": [
+[
+"night plum",
+"#40203f"
+],
+[
+"moth gold",
+"#d9b45c"
+],
+[
+"moonlit aqua",
+"#9fd8d8"
+]
+],
+"kit": "a swarm of palm-sized shadow moths with faint aqua glints on their wings, and a long brass spyglass with shadow moths clinging to it",
+"variant": "shadow moth swarm",
+"work": "crafting: twists and splices strong rope in the workshop"
+},
+"orc-woman/fae-4": {
+"kind": "merc",
+"job": "Fae (Spirit fighting style)",
+"id": "fae-4",
+"name": "Orc fairy-court handmaid",
+"archetypeFamily": "brainwashed",
+"twist": "A placid orc handmaid of the fairy court who smiles and obeys every silver whisper.",
+"personality": "placid, obedient, polite, distant",
+"expression": "a small, fixed, serene smile with an empty gaze",
+"face": "a grown orc woman's face with pale mint-green skin, smooth symmetrical features, a strong square jaw, a straight flat-bridged nose, pale lips, small polished tusks of equal length, long pointed ears, perfectly straight pale gold hair parted in the centre and falling to the waist, and blank silver eyes with no visible pupils",
+"body": "curvy",
+"bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong shoulders, flawless pale mint-green skin",
+"mark": "",
+"heightCm": 175,
+"clothingFamily": "uniform, plain",
+"clothingSubtype": "court handmaid's dress",
+"clothes": "a long silver-blue court handmaid's gown with a high neck, long straight sleeves and a smooth skirt falling to the ankle, a crisp blank-white overapron edged in faint gold, a plain polished silver collar, spotless white gloves and white slippers",
+"palette": [
+[
+"court silver blue",
+"#c3d3e8"
+],
+[
+"blank white",
+"#fcfcfd"
+],
+[
+"faint gold",
+"#e8dca8"
+]
+],
+"kit": "a circle of small whispering silver fairy lights, and a slim silver wand tipped with a crescent moon that calls them",
+"variant": "whispering fairy lights",
+"work": "Tailoring: sews fine hems and embroiders linen at the needle table"
+},
+"southerner-man/artistry-4": {
+"kind": "merc",
+"job": "Artistry (work skill)",
+"id": "artistry-4",
+"name": "Indian temple-hall dancer",
+"archetypeFamily": "strict perfectionist",
+"twist": "A severe Indian temple-hall dancer who holds every pose exactly and corrects even his musicians.",
+"personality": "exacting, proud, disciplined, graceful",
+"expression": "cool exacting stare",
+"face": "An Indian face, deep brown skin, smooth long black hair in a tight knot, piercing black eyes lined with kohl, sharp high cheekbones, a fine straight nose, gold studs in both ears",
+"body": "slender",
+"bodyText": "tall slender dancer's build, long legs, lean brown arms, a narrow waist",
+"mark": "",
+"heightCm": 176,
+"bulge": "none",
+"clothingFamily": "skintight",
+"clothingSubtype": "fitted dance silks",
+"clothes": "high-waisted pleated lotus-magenta silk dance trousers fanning at the knees, fitted short-sleeved emerald silk top close to the chest, temple-gold belt, broad engraved gold ankle cuffs",
+"palette": [
+[
+"lotus magenta",
+"#d13a86"
+],
+[
+"emerald",
+"#0f7a55"
+],
+[
+"temple gold",
+"#e0b23c"
+]
+],
+"kit": "broad engraved gold ankle cuffs and a pair of small brass hand cymbals",
+"variant": "classical dance",
+"work": "Artistry: classical dancer for the company's guests",
+"heritage": "indian",
+"skin": "brown",
+"dress": "southern"
+},
+"southerner-man/smithing-3": {
+"kind": "merc",
+"job": "Smithing (work skill)",
+"id": "smithing-3",
+"name": "Tribal sun-shield smith showman",
+"archetypeFamily": "showman",
+"twist": "A grand Tribal smith who forges sun shields before a crowd and dances between hammer blows.",
+"personality": "flamboyant, joyful, confident, rhythmic, warm",
+"expression": "a wide, flashing showman's smile",
+"face": "a Tribal face, tanned brown skin, black hair in a tall ponytail tied with short red and blue feathers, flashing hazel eyes, a broad nose, strong cheekbones, gold rings in both pierced ears",
+"body": "bara",
+"bodyText": "a powerful bara build with sculpted abs, tanned brown chest and thick arms",
+"mark": "",
+"heightCm": 185,
+"bulge": "none",
+"clothingFamily": "revealing",
+"clothingSubtype": "open chest",
+"clothes": "an open macaw-red feathered shoulder cape with blue-tipped feathers over a bare chest, loose macaw-blue trousers banded with gold rings at the calves, a gold-plated belt",
+"palette": [
+[
+"macaw red",
+"#e3263a"
+],
+[
+"macaw blue",
+"#1a7fd4"
+],
+[
+"sun gold",
+"#e8b93f"
+]
+],
+"kit": "a round-headed forging hammer and a gleaming bronze sun shield",
+"variant": "forging hammer and sun shield",
+"work": "Smithing: casting and hammering bronze sun shields at the forge",
+"heritage": "tribal",
+"skin": "tanned",
+"dress": "southern"
+},
+"southerner-woman/faith-1": {
+"kind": "merc",
+"job": "Faith (Spirit fighting style)",
+"id": "faith-1",
+"name": "Tribal shrine elder",
+"archetypeFamily": "old hand",
+"twist": "A seasoned Tribal shrine elder who teaches young acolytes the old prayers sternly and shares her bread.",
+"personality": "stern, patient, generous, steady, dry-humoured",
+"expression": "level gaze with a faint knowing smile",
+"face": "a Tribal face, deep brown skin, short tight coils gone silver at the temples, dark calm eyes, high wide cheekbones, a broad soft nose and full lips, fine laugh lines at the eyes",
+"body": "athletic",
+"bodyText": "toned, sporty muscle, firm shoulders, strong thighs; smooth deep brown arms, shoulders and midriff",
+"mark": "",
+"heightCm": 172,
+"clothingFamily": "revealing",
+"clothingSubtype": "one-shoulder wrap with bare midriff",
+"clothes": "a cloud-white cloth wrapped across the bust and knotted on one shoulder, leaving the other shoulder and the midriff bare; a kingfisher-blue wrap skirt split to mid-thigh; a deep-brown beaded waist cord and plain leather sandals",
+"palette": [
+[
+"cloud white",
+"#f8f6f0"
+],
+[
+"kingfisher blue",
+"#1f8fc4"
+],
+[
+"deep brown",
+"#4a2a1a"
+]
+],
+"kit": "a carved hardwood prayer staff topped with a ram skull, and old chanted prayers",
+"variant": "ram-skull prayer staff",
+"work": "Cooking: bakes flatbread and stews millet for the mess hall",
+"heritage": "tribal",
+"skin": "brown",
+"dress": "southern"
+},
+"southerner-woman/intimidation-7": {
+"kind": "merc",
+"job": "Intimidation (work skill)",
+"id": "intimidation-7",
+"name": "Island dockside overseer",
+"archetypeFamily": "ruthless pragmatist",
+"twist": "A stern Island dockside overseer who counts every crate the thralls load and permits no delay.",
+"personality": "stern, efficient, cold, exacting",
+"expression": "lips pressed thin, a level unblinking stare",
+"face": "a Polynesian islander face, warm tanned skin, black hair in a tight high bun, brown eyes, wide high cheekbones, a broad soft nose, straight heavy brows",
+"body": "curvy",
+"bodyText": "an hourglass figure, a full bust, a clear waist, round hips, tanned forearms",
+"mark": "",
+"heightCm": 168,
+"clothingFamily": "uniform, body-hugging",
+"clothingSubtype": "a fitted harbour coat",
+"clothes": "a fitted white linen harbour coat with a stand collar and short sleeves, a deep teal sash cinched at the waist, a slim khaki calf-length skirt, laced sandals",
+"palette": [
+[
+"khaki",
+"#a99a6c"
+],
+[
+"deep teal",
+"#145a5a"
+],
+[
+"white",
+"#f5f5f5"
+]
+],
+"kit": "a knotted tally cord and a polished brass cargo hook",
+"variant": "tally cord",
+"work": "Intimidation: the thrall master, setting the thralls' work",
+"heritage": "beach",
+"skin": "tanned",
+"dress": "western"
+},
+"westerner-man/artistry-5": {
+"kind": "merc",
+"job": "Artistry (work skill)",
+"id": "artistry-5",
+"name": "Roman hornpipe dance-player",
+"archetypeFamily": "gentle giant",
+"twist": "A shy, massive Roman whose soft hornpipe tunes coax everyone gently onto the dance floor.",
+"personality": "shy, kind, patient, warm",
+"expression": "a small bashful smile with a light blush",
+"face": "a Roman face, fair with pink cheeks, with a broad straight nose, a wide square jaw and a dimpled chin under light stubble; gentle green eyes; light brown hair in short soft curls",
+"body": "bara",
+"bodyText": "massive shoulders, a huge chest, thick arms and sculpted abs, fair skin",
+"mark": "",
+"heightCm": 190,
+"bulge": "none",
+"clothingFamily": "non-revealing, body-hugging",
+"clothingSubtype": "fitted felt tunic with embroidered yoke",
+"clothes": "a close moss-green felt pullover tunic to the hip, moulded over the great chest and sculpted waist, with a broad round yoke of berry-red embroidered flowers across the shoulders, long fitted sleeves ending in oat knitted cuffs, snug oat wool trousers wound below the knee with berry-red woven bands, soft brown ankle boots",
+"palette": [
+[
+"moss",
+"#66753a"
+],
+[
+"berry red",
+"#b23347"
+],
+[
+"oat",
+"#e4d5b5"
+]
+],
+"kit": "a carved wooden hornpipe with a flaring ram's-head mouth and a berry-red cord",
+"variant": "wooden hornpipe",
+"work": "Artistry: plays dance tunes on the hornpipe for the tavern's dance floor",
+"heritage": "roman",
+"skin": "fair",
+"dress": "northern"
+},
+"westerner-man/intimidation-1": {
+"kind": "merc",
+"job": "Intimidation (work skill)",
+"id": "intimidation-1",
+"name": "European whistle-trained cell attendant",
+"archetypeFamily": "brainwashed",
+"twist": "A calm European cell attendant, conditioned long ago, who smiles softly and obeys every whistle.",
+"personality": "calm, obedient, soft-spoken, unshakeable",
+"expression": "a soft, empty smile and an unblinking gaze",
+"face": "a handsome European face with very fair skin, a straight narrow nose, high even cheekbones and full pale lips; honey-brown hair in a smooth centre parting, curving to the cheekbones; wide, blank light-blue eyes under level brows; clean-shaven",
+"body": "hunk",
+"bodyText": "broad shoulders, a firm full chest and a trim waist, very fair skin with a faint pink warmth",
+"mark": "",
+"heightCm": 181,
+"bulge": "none",
+"clothingFamily": "uniform, body-hugging",
+"clothingSubtype": "fitted attendant's jacket",
+"clothes": "a spotless pale apricot attendant's jacket, hip-length and cut tight over the chest and arms, fastened down one side with covered buttons, a close turquoise stand collar and turquoise cuffs, close graphite-plum trousers with a pressed crease, polished plum ankle boots",
+"palette": [
+[
+"pale apricot",
+"#f6cfae"
+],
+[
+"turquoise",
+"#5cc8c0"
+],
+[
+"graphite plum",
+"#4a3d55"
+]
+],
+"kit": "a polished silver whistle and a brass ring of cell keys",
+"variant": "whistle and keys",
+"work": "Intimidation: thrall master's attendant, drilling captives to rise, eat and sleep by the whistle",
+"heritage": "european",
+"skin": "very fair",
+"dress": "western"
+},
+"westerner-woman/leadership-2": {
+"kind": "merc",
+"job": "Leadership (work skill)",
+"id": "leadership-2",
+"name": "European recruiting hostess",
+"archetypeFamily": "airhead",
+"twist": "A sunny, forgetful European hostess who signs up recruits because she likes their faces.",
+"personality": "sunny, forgetful, friendly, trusting, generous",
+"expression": "a wide, open smile with bright, slightly lost eyes",
+"face": "a European face, adult and soft-featured, rosy fair skin, full cheeks with dimples, a small upturned nose, full pink lips, round blue eyes under light arched brows, wheat-gold hair in fluffy long curls past the shoulders with a cherry-pink ribbon at one side",
+"body": "voluptuous",
+"bodyText": "a very full bust, wide hips, soft strong thighs, round bare shoulders, rosy fair skin",
+"mark": "",
+"heightCm": 163,
+"clothingFamily": "revealing",
+"clothingSubtype": "off-shoulder dress with cleavage and slit",
+"clothes": "a sky-blue satin tea dress with a boned bodice, a heart-shaped neckline and bare shoulders, short puffed cream sleeves worn low on the arms, a cherry-pink waist sash, a full skirt with whipped-cream ruffles and a side slit to mid-thigh, white stockings and cherry-pink heeled shoes",
+"palette": [
+[
+"sky",
+"#8ec7f0"
+],
+[
+"whipped cream",
+"#fff6e6"
+],
+[
+"cherry pink",
+"#e4577d"
+]
+],
+"kit": "a huge pink feather quill and a white china bowl full of wrapped sweets",
+"variant": "feather quill, sweets bowl",
+"work": "Leadership: recruiter, welcomes newcomers at the recruiting table and signs them up",
+"heritage": "european",
+"skin": "fair",
+"dress": "western"
+},
+"wolfkin-man/faith-2": {
+"kind": "merc",
+"job": "Faith (Spirit fighting style)",
+"id": "faith-2",
+"name": "Wolfkin giant shrine keeper",
+"archetypeFamily": "gentle giant",
+"twist": "A huge, gentle wolfkin shrine keeper who calms every fight with his quiet prayers.",
+"personality": "soft-spoken, careful, easily flustered, protective",
+"expression": "bashful, tender half-smile with lowered eyes",
+"face": "broad wolf head with snowy cream fur, pale tan ears that tip slightly outward, a soft tan smudge over each eye, a wide blunt muzzle with a rosy-brown nose, gentle moss-green eyes with long pale lashes; short sleek fur over his crown, no head hair",
+"body": "bara",
+"bodyText": "towering, massively muscular furry build with huge shoulders, heavy pecs, sculpted abs and very large paws; snowy cream fur, whiter on the furry chest",
+"heightCm": 198,
+"bulge": "none",
+"clothingFamily": "non-revealing, plain",
+"clothingSubtype": "layered shrine robes",
+"clothes": "wide cedar-green shrine robes with deep square sleeves, falling in heavy folds to the ankles, crossed high at the neck over a blossom-pink under-robe that shows at the collar, cuffs and hem; a thick braided straw rope tied as a sash around his waist, straw sandals",
+"palette": [
+[
+"shrine cedar",
+"#2f6f5f"
+],
+[
+"blossom pink",
+"#f2a0b8"
+],
+[
+"rope straw",
+"#e2cf8e"
+]
+],
+"kit": "a plain wooden prayer staff no taller than his shoulder, its head hung with blank white folded-paper streamers and topped with a smooth cedar ring",
+"variant": "paper-streamer staff",
+"work": "Doctor: washes, lifts and settles the weakest patients",
+"mark": ""
+},
+"wolfkin-man/two-handed-heavy-2": {
+"kind": "merc",
+"job": "Two-handed heavy (Melee fighting style)",
+"id": "two-handed-heavy-2",
+"name": "Wolfkin iron-maul berserker",
+"archetypeFamily": "berserker",
+"twist": "A placid wolfkin mule-driver who fights with a huge iron maul and goes wild at the sight of blood.",
+"personality": "placid, patient, helpful, savage when roused",
+"expression": "calm, heavy-lidded, a faint ember in the eyes",
+"face": "a handsome, square-jawed adult wolf's face with dark umber-brown fur, a lighter brown muzzle, heavy-lidded amber eyes with a thin red ring around the iris, a straight muzzle with a black nose, one lower fang showing over the lip; short sleek fur over his crown, no head hair; his upright ears stand clear through gaps in an open-faced helm",
+"body": "musclegut",
+"bodyText": "heavy musclegut furry build, big muscles with a big round belly, dark umber-brown fur with an umber furry chest and belly, enormous rounded shoulders, thick bare upper arms, tree-trunk legs, a short thick umber-brown tail",
+"heightCm": 187,
+"bulge": "none",
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "black iron plate over mail",
+"clothes": "dented black iron chest plates strapped over a sleeveless mail shirt, a great domed belly-plate curving over his round belly, a wide rage-red wool sash under the plate, thick upper arms bare above tarnished brass-edged iron vambraces, loose rage-red padded trousers under iron knee plates, heavy black boots, an open-faced black iron helm with two short curved horns",
+"palette": [
+[
+"black iron",
+"#2f3136"
+],
+[
+"rage red",
+"#c21f1f"
+],
+[
+"tarnish",
+"#8f8456"
+]
+],
+"kit": "a massive iron siege maul with a blunt block head and a thick red-wrapped haft, a worn iron mule shoe hung at his hip",
+"variant": "siege maul",
+"work": "Mining: breaks stone and drives the quarry's mule carts",
+"mark": ""
+},
+"wolfkin-woman/draconic-1": {
+"kind": "merc",
+"job": "Draconic (Spirit fighting style)",
+"id": "draconic-1",
+"name": "Wolfkin rose-dragon priestess",
+"archetypeFamily": "holy saint",
+"twist": "A peaceful wolfkin priestess whose rose-coloured dragon spirit coils around the innocent and harms nobody.",
+"personality": "peaceful, merciful, patient, quietly brave",
+"expression": "a serene, tender smile with softly lowered eyes",
+"face": "light golden skin, a soft oval adult face with high cheekbones, a small straight nose and full rose lips; long pearl-pink hair falling loose and straight to her hips, parted in the middle; tall white wolf ears with pale pink insides; peaceful golden eyes under long pale lashes",
+"body": "curvy",
+"bodyText": "an hourglass figure, a full bust, a clear waist and round hips, smooth light golden skin, a long soft white wolf tail",
+"mark": "",
+"heightCm": 168,
+"clothingFamily": "revealing",
+"clothingSubtype": "temple robe with open shoulders and front slit",
+"clothes": "a floor-length pale jade silk temple robe hanging from a stiff collar of overlapping dragon-rose scales, shoulders and upper arms bare, loose detached jade sleeves from the elbow, a broad dusk-blue sash wound at the waist, the skirt slit in front to mid-thigh over a dusk-blue silk underskirt, flat rose silk slippers",
+"palette": [
+[
+"dragon rose",
+"#e1829b"
+],
+[
+"pale jade",
+"#aad7b9"
+],
+[
+"dusk blue",
+"#5a69a0"
+]
+],
+"kit": "a slender, translucent rose-coloured serpent dragon spirit with petal-shaped scales and a pale mane, whose glowing coils form a shield; a carved jade dragon pearl glowing soft rose",
+"variant": "shielding rose dragon",
+"work": "doctor: tends the infirmary's weakest patients, changing dressings and bringing down fevers"
+},
+"catkin-man/artistry-2": {
+"kind": "merc",
+"job": "Artistry (work skill)",
+"id": "artistry-2",
+"name": "Catkin snow leopard longhorn player",
+"archetypeFamily": "stoic warrior",
+"twist": "A silent catkin who plays the long bronze horn and holds every note like a vow.",
+"personality": "silent, steadfast, disciplined, calm",
+"expression": "a level, unmoved gaze with a closed mouth",
+"face": "a snow leopard face with thick pale grey fur and dark charcoal rosettes over the brow and cheeks, a white muzzle and chin, a dark grey nose, steady ice-grey eyes under a heavy brow, small rounded ears; short sleek fur over his crown, no head hair",
+"body": "bara",
+"bodyText": "bara furry build, massive shoulders, a huge deep chest, thick arms and sculpted abs, dense pale grey fur with dark rosettes, white furry chest and belly, a very long thick ringed tail",
+"mark": "",
+"heightCm": 192,
+"bulge": "none",
+"clothingFamily": "non-revealing, plain",
+"clothingSubtype": "heavy wool robe",
+"clothes": "a heavy ink-violet wool robe crossed high at the chest, with wide straight sleeves and a thick shin-length skirt, a broad turmeric-yellow wool sash wound several times around the waist, a plain turmeric band along the collar, pale snowmelt-blue felt boots with thick soles",
+"palette": [
+[
+"ink violet",
+"#4b2e6b"
+],
+[
+"turmeric",
+"#d99a1c"
+],
+[
+"snowmelt blue",
+"#b7dbe0"
+]
+],
+"kit": "a long straight bronze horn with a dragon-head mouth and plain raised rings along the tube, no longer than his shoulder height",
+"variant": "long bronze horn",
+"work": "Artistry: sounds slow, deep horn music at the evening concerts"
+},
+"catkin-man/magic-unorthodox-4": {
+"kind": "merc",
+"job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+"id": "magic-unorthodox-4",
+"name": "Catkin glass-trumpet blower",
+"archetypeFamily": "craftsman",
+"twist": "A proud catkin glassblower who makes his own trumpets and lets their notes break stone.",
+"personality": "proud, focused, exacting, quietly warm",
+"expression": "a calm, sure half-smile with a listening look",
+"face": "a striking adult leopard face with pale gold fur and fine dark rosettes, a cream muzzle, high cheekbones, a straight nose, dark-rimmed attentive sea-green eyes and small rounded ears; long dark-brown hair braided back from his crown, with sea-green glass beads at the braid ends",
+"body": "bara",
+"bodyText": "bara furry build, a deep chest, sculpted abs and heavy, rounded arms, pale gold fur with dark rosettes and a cream furry chest and stomach, a long spotted tail",
+"mark": "",
+"heightCm": 184,
+"bulge": "none",
+"clothingFamily": "revealing",
+"clothingSubtype": "sleeveless robe open at the chest",
+"clothes": "a sleeveless knee-length robe of washed-sand linen with a sea-glass-green lining and hem band, open from neck to waist over his bare furry chest and abs, held by a broad brown leather sash with loops of glassworking tools, loose deep-violet trousers gathered at the ankle, flat leather sandals",
+"palette": [
+[
+"sea glass",
+"#8fd6c0"
+],
+[
+"washed sand",
+"#d9c9a3"
+],
+[
+"deep violet",
+"#3f2a6b"
+]
+],
+"kit": "a hand-blown, coiled sea-green glass trumpet rippling with pale sound",
+"variant": "enchanted glass trumpet",
+"work": "Artistry: singer and trumpet player who performs evening concerts on the tavern stage"
+},
+"catkin-man/spirit-unorthodox-2": {
+"kind": "merc",
+"job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+"id": "spirit-unorthodox-2",
+"name": "Catkin ghost-company gravekeeper",
+"archetypeFamily": "haunted veteran",
+"twist": "A sleepless catkin gravekeeper who calls his lost company to march beside him once more.",
+"personality": "weary, faithful, quiet, kind",
+"expression": "tired, gentle gaze with a faint sad smile",
+"face": "adult lion's face, dull ash-tan fur, a pale ash muzzle, cheeks, nose, rounded ears, an unkempt charcoal mane with one white forelock falling between his ears, sleepless pale-green eyes with shadowed lids",
+"body": "musclegut",
+"bodyText": "musclegut furry build, big muscles with a big round belly, heavy arms and shoulders, dull ash-tan lion fur with a pale ash chest and belly, the charcoal mane spilling onto his shoulders, a wide healed burn of smooth pinkish skin over one side of the belly, thick ash-tan tail with a charcoal tuft",
+"mark": "body scar: a wide healed burn over the belly",
+"heightCm": 184,
+"bulge": "none",
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "mail, old soldier's knee-length hauberk with crossed shoulder straps",
+"clothes": "a worn silver mail hauberk to the knee, split at both sides and stretched over his chest and round belly, its sleeves ending at mid-forearm, a few mended patches of brighter rings, two broad gambeson-green leather straps buckled across it from shoulder to hip, a thick quilted gambeson-green collar open at the throat, a wide old leather belt under the belly, loose dark charcoal trousers, scuffed heavy boots",
+"palette": [
+[
+"gambeson green",
+"#596b4a"
+],
+[
+"worn silver",
+"#b4b8b5"
+],
+[
+"ghost blue",
+"#a6d8f0"
+]
+],
+"kit": "a tattered company banner glowing ghost blue, no taller than his shoulder",
+"variant": "ghost-calling banner",
+"work": "Mining: cuts and hauls stone in the quarry"
+},
+"catkin-woman/holy-1": {
+"kind": "merc",
+"job": "Holy (Spirit fighting style)",
+"id": "holy-1",
+"name": "Catkin wandering pilgrim",
+"archetypeFamily": "free spirit",
+"twist": "A carefree catkin pilgrim who wanders from shrine to shrine and heals with warm holy light.",
+"personality": "carefree, cheerful, curious, kind",
+"expression": "an easy, bright grin with sparkling eyes and dimpled cheeks",
+"face": "a round, sunny adult face with light tan skin, a light dusting of freckles over the cheeks, a small snub nose, dimples and a wide, full-lipped smile; bright blue eyes with slit pupils under soft honey-coloured brows; a short, bouncy honey-blonde bob with a choppy fringe and ends that flip outward; rounded golden cat ears with rose-pink inner fur",
+"body": "curvy",
+"bodyText": "an hourglass figure, a full bust, a clear waist and round hips, smooth light tan skin, a long golden cat tail with a fluffy tip",
+"mark": "",
+"heightCm": 163,
+"clothingFamily": "uniform, plain",
+"clothingSubtype": "pilgrim's habit",
+"clothes": "a loose ankle-length road-sage wool pilgrim's habit with wide sleeves turned back at the wrist and a deep hood lying open on the shoulders, tied at the waist by a broad sunbeam-yellow sash knotted at one hip with long fringed ends, warm rose cord stitched along the hood edge and hem, a small rose-coloured cloth scrip on a cross strap and sturdy brown leather sandals",
+"palette": [
+[
+"road sage",
+"#8c9a6e"
+],
+[
+"sunbeam",
+"#ffd54a"
+],
+[
+"warm rose",
+"#e86f7a"
+]
+],
+"kit": "a shoulder-high knobbed pilgrim's staff of pale ash wood topped with a golden scallop, the scallop glowing with warm golden holy light",
+"variant": "pilgrim's scallop staff",
+"work": "Survival: gathers wild herbs and roots for the camp's stores"
+},
+"dragonkin-man/artistry-2": {
+"kind": "merc",
+"job": "Artistry (work skill)",
+"id": "artistry-2",
+"name": "Dragonkin court singer",
+"archetypeFamily": "aloof prince",
+"twist": "A distant, elegant dragonkin who sings old court songs and never performs the same one twice.",
+"personality": "distant, elegant, proud, exacting, quietly melancholy",
+"expression": "cool, lowered gaze, lips barely parted",
+"face": "a fine-boned adult anthro dragon face with glossy pearl-white scales and a soft gold throat, a long, slender, narrow snout, long slender dragon horns the colour of old ivory, in one gentle sabre curve, smooth sides to his head, no ears, a waist-long pale green mane flowing from his crown and between the horns, narrow cool jade eyes with long lashes",
+"body": "slender",
+"bodyText": "tall and slender scaled build with a long neck, graceful shoulders and light muscle, glossy pearl-white scales with a gold chest and belly, a long slim pearl-white tail with a pale-green tuft",
+"mark": "",
+"heightCm": 190,
+"bulge": "none",
+"clothingFamily": "non-revealing, plain",
+"clothingSubtype": "trailing court robe",
+"clothes": "trailing white-gold silk court robe crossed high at the throat, long wide sleeves edged in bronze brocade, a belt of carved jade plaques at the waist, a plain white-gold under-robe to the ankles, flat bronze silk slippers; only his head, hands and tail show",
+"palette": [
+[
+"white gold",
+"#efe3bf"
+],
+[
+"jade",
+"#3f9b78"
+],
+[
+"bronze",
+"#8f6a35"
+]
+],
+"kit": "a slender moon lute inlaid with jade and bronze",
+"variant": "jade moon lute",
+"work": "artistry: sings old court songs to the sound of his lute at feasts and formal evenings",
+"wings": "long slender pearl-white wings folded, trailing softly behind him"
+},
+"dragonkin-man/spirit-unorthodox-2": {
+"kind": "merc",
+"job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+"id": "spirit-unorthodox-2",
+"name": "Dragonkin ghost-scolding sexton",
+"archetypeFamily": "bishop cynic",
+"twist": "A grumbling dragonkin who scolds ghosts for lingering and quietly finishes every task they left behind.",
+"personality": "grumpy, blunt, dutiful, secretly kind",
+"expression": "tired scowl with one brow ridge raised",
+"face": "dragon head with matt earth-green scales, a short, blunt, broad tan muzzle and tan chin, short thick horns chipped at the edges with moss in the grooves, smooth sides to his head, no ears, no head hair: a tombstone-like row of bony plates over his crown, grumpy blue eyes under jutting brow ridges, a beard of short chin spines",
+"body": "bear",
+"bodyText": "big, heavy bear build with a broad scaled chest, thick arms and a solid round belly, matt earth-green scales, tan chest and belly scales, a heavy earth-green tail with tombstone-shaped plates",
+"mark": "",
+"heightCm": 187,
+"bulge": "none",
+"clothingFamily": "revealing",
+"clothingSubtype": "open chest",
+"clothes": "old knee-length sexton's coat in faded green wool with a wide turned-up collar and patched elbows, hanging open over his bare scaled chest and round belly, sleeves pushed to the forearms, dark soil-brown trousers on a broad leather belt, heavy muddy boots",
+"palette": [
+[
+"sexton green",
+"#3f5b48"
+],
+[
+"grave soil",
+"#4f4038"
+],
+[
+"ghost blue",
+"#a8d4e0"
+]
+],
+"kit": "a stubby birch broom for shooing his three little pale-blue household ghosts, round wisps with sheepish faces",
+"variant": "household ghosts",
+"work": "nature: digs, plants and weeds the vegetable beds in the farm garden"
+},
+"easterner-man/faith-3": {
+"kind": "merc",
+"job": "Faith (Spirit fighting style)",
+"id": "faith-3",
+"name": "Korean wandering pilgrim",
+"archetypeFamily": "nice guy",
+"twist": "A warm Korean pilgrim who sings blessings over tired soldiers and gladly carries their packs.",
+"personality": "warm, kind, generous, steady",
+"expression": "a warm, easy smile with soft creased eyes",
+"face": "a Korean face with light tan skin, a broad round face with full cheeks, a wide flat nose and kind dark single-lidded eyes under thick level brows; a full, neatly trimmed black beard along a heavy jaw; short black hair cut close at the sides and a little longer on top",
+"body": "bear",
+"bodyText": "big, broad light tan chest and heavy shoulders, thick strong arms, a round solid belly and heavy, powerful thighs",
+"mark": "",
+"heightCm": 184,
+"bulge": "large",
+"clothingFamily": "revealing",
+"clothingSubtype": "open sleeveless pilgrim's tunic",
+"clothes": "a sleeveless sand-linen pilgrim's tunic cut short to the waist and left open down the front, its edges stitched with sunflower-yellow zigzag embroidery, baring his chest and round belly; fitted olive-leaf cotton trousers to the ankle; a plain wide olive leather belt with nothing hanging from it; a loose sand-linen hood lying round his neck; sunflower cloth wraps at the wrists; open leather sandals",
+"palette": [
+[
+"sand linen",
+"#e3cfa4"
+],
+[
+"sunflower",
+"#f2b82c"
+],
+[
+"olive leaf",
+"#5f6e32"
+]
+],
+"kit": "a short, sturdy wooden pilgrim's staff hung with knotted golden prayer ribbons, its tip glowing with soft sunflower-gold light as his warding hymns rise around it",
+"variant": "pilgrim's staff and warding hymns",
+"work": "Cooking: bakes flatbread and stews lentils for the mess hall",
+"heritage": "korean",
+"skin": "light tan",
+"dress": "southern",
+"lowerGarment": "fitted olive-leaf cotton trousers"
+},
+"easterner-man/leadership-1": {
+"kind": "merc",
+"job": "Leadership (work skill)",
+"id": "leadership-1",
+"name": "Japanese muster officer",
+"archetypeFamily": "strict perfectionist",
+"twist": "A severe Japanese muster officer who plans every watch and march and accepts no late report.",
+"personality": "severe, exact, disciplined, fair",
+"expression": "a cool, level stare with a firm mouth",
+"face": "a Japanese face with fair skin, a long straight nose, high flat cheekbones and a sharp clean jaw; narrow single-lidded cold steel-grey eyes under straight black brows; black hair combed flat back from the forehead",
+"body": "hunk",
+"bodyText": "tall upright build with square shoulders, a firm chest, flat hard stomach and strong riding thighs; fair skin",
+"mark": "",
+"heightCm": 179,
+"bulge": "none",
+"clothingFamily": "military",
+"clothingSubtype": "cavalry officer, short shoulder cape",
+"clothes": "a short prussian-blue cape fastened over both shoulders, a fitted prussian-blue field tunic with a high collar and brick-rose piping, belted tight over a sulphur-yellow waist sash, close brick-rose riding breeches and tall black boots; fully covered, the broad shoulders and narrow waist showing in the cut",
+"palette": [
+[
+"prussian blue",
+"#15426e"
+],
+[
+"sulphur",
+"#e8dc4e"
+],
+[
+"brick rose",
+"#b35a5a"
+]
+],
+"kit": "a pair of hinged wooden duty boards marked with plain tally strokes and a long brass signal whistle on a brick-rose cord",
+"variant": "duty boards and whistle",
+"work": "Leadership: drill trainer, sets the watches and musters the company in the drill yard",
+"heritage": "japanese",
+"skin": "fair",
+"dress": "western"
+},
+"easterner-man/spirit-nature-4": {
+"kind": "merc",
+"job": "Nature (Spirit fighting style)",
+"id": "spirit-nature-4",
+"name": "Japanese ox-spirit forester",
+"archetypeFamily": "berserker",
+"twist": "A patient Japanese forester who shares his body with a raging ox spirit when trees burn.",
+"personality": "patient, protective, stubborn, furious when roused",
+"expression": "quiet frown, smouldering eyes",
+"face": "a Japanese face with light tan skin, narrow red-brown eyes with a faint ember glow, thick angled brows, a high-bridged nose, a wide square jaw and no beard; a thick dark red-brown mane tied back, with rough locks loose at the temples",
+"body": "hunk",
+"bodyText": "powerful hunk build, thick neck, broad shoulders, hard-muscled arms, firm chest and abs, strong thighs, light tan skin",
+"mark": "",
+"heightCm": 181,
+"bulge": "none",
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "bark-and-iron plates with hide skirt",
+"clothes": "layered chest plates of ash-blue iron and dark bark laced with ember-peach cord, one iron shoulder guard with two short curved ox horns, bare upper arms, ash-blue iron bracers, a thick oxblood hide skirt to the knee under a wide iron-studded belt, heavy oxblood hide boots",
+"palette": [
+[
+"oxblood",
+"#7a1c2a"
+],
+[
+"ember peach",
+"#f7a868"
+],
+[
+"ash blue",
+"#7d90a4"
+]
+],
+"kit": "a charging red ox spirit, chest-high with ember-bright horns, and a heavy iron ox nose-ring on a thick cord",
+"variant": "ox spirit",
+"work": "Athletics: fells, saws and stacks timber in the Work Yard",
+"heritage": "japanese",
+"skin": "light tan",
+"dress": "orcish"
+},
+"easterner-woman/faith-2": {
+"kind": "merc",
+"job": "Faith (Spirit fighting style)",
+"id": "faith-2",
+"name": "Korean temple cook",
+"archetypeFamily": "earnest hard worker",
+"twist": "A sturdy Korean temple cook whose honest prayers and full bowls keep the company standing.",
+"personality": "honest, hard-working, generous, dependable",
+"expression": "a broad, warm smile with rosy cheeks",
+"face": "a Korean face, adult and open, fair skin with rosy cheeks and light freckles, a round shape with full cheeks, a small soft nose, single-lidded honest brown eyes, thick straight brows, warm brown hair in two sturdy braids pinned up over the crown with short wisps at the temples",
+"body": "thick",
+"bodyText": "heavy-set and soft, a round belly, broad hips and thighs, strong rounded arms, fair skin flushed pink at the forearms",
+"mark": "",
+"heightCm": 161,
+"clothingFamily": "uniform, plain",
+"clothingSubtype": "temple cook's smock",
+"clothes": "a roomy knee-length smock of heavy blue wool with a warm red woven border at the collar and hem, sleeves rolled to the elbow over bare forearms, a broad barley-coloured linen apron tied with a red sash, thick barley wool stockings, brown fur-lined leather boots",
+"palette": [
+[
+"heavy blue wool",
+"#4f6fa5"
+],
+[
+"barley",
+"#e8d6a0"
+],
+[
+"warm red",
+"#c14b3b"
+]
+],
+"kit": "a heavy iron cauldron lid-shield with a worn wooden grip and a red cord, its rim glowing with warm hearth light, a wooden ladle tucked in her sash",
+"variant": "iron cauldron lid-shield",
+"work": "cooking: cooks barley porridge and stews for the mess hall",
+"heritage": "korean",
+"skin": "fair",
+"dress": "northern"
+}
+}

@@ -4,10 +4,10 @@
   "group": "thrall-dual-wield",
   "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-dual-wield-1",
-  "name": "European fencing-tutor thrall",
+  "name": "European masked avenger thrall",
   "archetypeFamily": "lecher",
-  "twist": "A warm-voiced European fencing tutor who flirts with rivals, guards and spectators and enjoys all their blushes.",
-  "personality": "flirtatious, warm, confident, playful",
+  "twist": "A dashing European masked avenger who flirts as a harmless fencing tutor by day and humbles tyrants with his rapier by night.",
+  "personality": "flirtatious, daring, warm, confident",
   "expression": "a slow, inviting half-smile, one brow raised, cheeks lightly flushed",
   "face": "a European face, fair skin, wavy auburn hair tied loosely at the nape with a few strands falling by the cheeks, a neat pointed auburn beard and slim moustache, a long elegant nose, high cheekbones, playful heavy-lidded green eyes",
   "body": "hunk",
@@ -16,20 +16,20 @@
   "heightCm": 181,
   "bulge": "large",
   "clothingFamily": "revealing",
-  "clothingSubtype": "open chest, satin fencing jacket",
-  "clothes": "a faded-plum satin fencing jacket cut short at the waist, hanging fully open over his bare chest and abs, with a stand-up collar, frayed quilted shoulders, dull brass buttons with several missing and tight sleeves pushed up the forearms, tight worn-cream breeches with one mended knee, scuffed plum hide knee boots",
+  "clothingSubtype": "open chest, masked avenger's shirt and cape",
+  "clothes": "a black cloth mask across the eyes and a flat, wide-brimmed black hat; a loose black silk shirt open to the waist over his bare chest and abs, its sleeves pushed up the forearms and one cuff torn; a long black cape lined in faded plum, thrown back behind both shoulders; tight worn-cream breeches with one mended knee, scuffed black hide knee boots",
   "palette": [
    [
-    "faded plum",
-    "#7a4a6c"
+    "night black",
+    "#26242b"
    ],
    [
     "worn cream",
     "#dccfb2"
    ],
    [
-    "dull brass",
-    "#a3874c"
+    "faded plum",
+    "#7a4a6c"
    ]
   ],
   "kit": "a slim rapier with a swept brass hilt and a matching parrying dagger with long crossguards",
@@ -38,7 +38,7 @@
   "skin": "fair",
   "dress": "western",
   "disposition": "Charmer",
-  "before": "A fencing tutor in great noble houses",
+  "before": "A fencing tutor who fought tyrants behind a mask",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",

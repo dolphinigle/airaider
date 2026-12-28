@@ -39,22 +39,23 @@
  },
  {
   "id": "dual-wield-1",
-  "plan": "Dropping silently from the wall, twin scimitars drawn",
+  "plan": "Blindfolded, cutting through demon smoke with both blades",
   "kind": "movement",
-  "shape": "leap",
+  "shape": "side swing",
   "low": false,
   "eyes": "viewer",
-  "pose": "He drops silently from a high wall, black robe spread like wings, both scimitars drawn wide, his still gaze on the viewer.",
-  "place": "Under cold moonlight, in the empty courtyard of an abandoned mud-brick caravan fort.",
-  "out": "a long ink-black desert robe open from collar to waist over his bare chest, a wide wrapped night-sand waistband, loose dark trousers gathered at the ankle, soft boots",
-  "kit": "two matched curved scimitars, plain dark scabbards at his waist",
-  "look": "warm brown skin, black hair hidden under a loose moon-pale headcloth, a short neat black beard, straight heavy brows, deep-set still dark brown eyes",
+  "pose": "He sweeps both glowing curved blades sideways through a demon of black smoke, his calm blindfolded face turned straight to the viewer.",
+  "place": "At dusk, in blowing sand, in a ruined desert temple with broken sandstone columns.",
+  "out": "a loose moon-pale headcloth, a dark blindfold, a sleeveless ink-black desert robe open from collar to waist over his bare chest, a leather chest strap hung with small curved demon horns, wide green waistband, black forearm wraps, loose dark ankle-gathered trousers, soft boots",
+  "kit": "two broad curved blades with horn grips, edges glowing green",
+  "look": "a Desert man, warm brown skin, short neat black beard, straight heavy brows, eyes hidden behind a dark blindfold glowing faintly green",
   "faces": [
-   "a still, level gaze, mouth closed",
-   "eyes softening, lips barely curved",
-   "narrowed eyes, utterly silent",
-   "a slow, slight widening of eyes"
-  ]
+   "still and level, mouth closed",
+   "beard lifting in a faint smile",
+   "blindfold flaring green, teeth set",
+   "head jerked up, lips parted"
+  ],
+  "ears": ""
  },
  {
   "id": "fae-2",
@@ -381,15 +382,15 @@
  },
  {
   "id": "smithing-3",
-  "plan": "Booming the finished gong, dust and feathers flying",
+  "plan": "Hammering the finished sun shield, sparks and feathers flying",
   "kind": "movement",
   "shape": "side swing",
   "low": false,
   "eyes": "viewer",
-  "pose": "He swings his hammer sideways into a huge hanging bronze gong, the boom blasting dust outward, his flashing smile and eyes on the viewer.",
-  "place": "On a clear, warm evening, in an open timber gong foundry facing a village crowd.",
+  "pose": "He swings his hammer sideways into a huge standing bronze sun shield, the blow blasting sparks outward, his flashing smile and eyes on the viewer.",
+  "place": "On a clear, warm evening, in an open timber shield forge facing a village crowd.",
   "out": "an open macaw-red feathered shoulder cape with blue-tipped feathers over a bare chest, a gold-plated belt, loose macaw-blue trousers banded with gold rings at the calves",
-  "kit": "a round-headed gong hammer and a gleaming bronze gong",
+  "kit": "a round-headed forging hammer and a gleaming bronze sun shield",
   "look": "tanned brown skin, black hair in a tall ponytail tied with short red and blue feathers, flashing hazel eyes, gold rings in both ears",
   "faces": [
    "a bright, stage-ready smile",

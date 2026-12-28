@@ -1,6 +1,6 @@
 # Achievement ideas
 
-**Ideas for later, nothing here is accepted (2026-12-28, D-1103 point 3265).** They were proposed as epithets (E-0712) and turned down there; the designer: "the rest just put in a new document, achievement ideas, for later." All are *Claude's drafts*, names too. The goals are the achievements for now ([goals.md](goals.md), D-1103 point 2992), so these wait until achievements come up again. The accepted epithets: E-0712.
+**Ideas for later, nothing here is accepted (2026-12-28, D-1103 point 3265).** They were proposed as epithets (E-0712) and turned down there; the designer: "the rest just put in a new document, achievement ideas, for later." All are *Claude's drafts*, names too. The goals are the achievements for now ([goals.md](goals.md), D-1103 point 2992), so these wait until achievements come up again. The accepted epithets: [epithets.md](epithets.md).
 
 ## Moments
 
@@ -55,3 +55,60 @@ From the first list, too common for epithets.
 | Twice Bitten | Divorced twice |
 | the Net | Captured 10 people on quests |
 | Three Trades | Got three skills to level 20 |
+
+## From the second list
+
+| Name | Deed |
+|---|---|
+| Round Two | Was knocked down in the first fight of a Nightmare quest, then felled its boss |
+| Underdog | Felled a Nightmare boss as a fighter of 2★ or less |
+| Giant Killer | Felled a boss five levels above their own |
+| Too Quick | Felled a Nightmare boss before it could strike once |
+| Two Birds | Felled a Nightmare boss and another enemy with the same blow |
+| Clean Sweep | Struck down five enemies with one blow |
+| Fair Trade | Felled a Nightmare boss and was knocked out by its thorns with the same blow |
+| Hedgehog | Let a Nightmare boss kill itself on their spikes |
+| Hot Streak | Landed four critical hits in a row in a Nightmare quest |
+| the Eel | Dodged five hits in a row in a Nightmare quest |
+| Second Breath | Healed more in one fight than the whole squad’s health put together |
+| the Wall | Struck down every raider in an attack on the fort |
+| Loose Shoelace | Failed a skill check with a chance of 95% or more |
+| Safe Hands | Passed twenty skill checks in a row |
+| the Headhunter | Brought in a 5★ merc as the Inn’s recruiter |
+| the Collector | Brought in a 5★ captive for the Captive Market |
+| Golden Leash | Trained a captive who sold for 15,000 gold |
+| New Tricks | Reached level 20 in a skill they did not come with |
+| the Summit | Was the first in the company to reach level 22 |
+
+## From the third list
+
+| Name | Deed |
+|---|---|
+| One Job | Was taken on a Nightmare quest for a skill check, without any fighting skill, and failed it |
+| Not in My Kitchen | Felled the leader of a raid in the very room where they work |
+| Never Left Home | Became the highest-level person in the company without ever going on a quest |
+| the Workhorse | Did more work in a week than everybody else in their building put together, with at least three others there |
+| Teacher’s Regret | Became better at a skill than the person who taught them, at level 15 or higher |
+| the Other Side | Was a thrall, became a merc, and now keeps the thralls in line |
+| Almost Free | Ran away and was caught in the very last week before they were gone for good |
+| the Hound | Once ran away themselves, then helped to catch another runaway |
+| Shames Them All | Did more work in a week as a thrall than any merc in the fort |
+| One Look | Kept ten thralls in line as the only one watching them |
+| Sweet Talker | Won a captive of 4★ or more over as a merc in a single week |
+
+## From the fourth list
+
+| Name | Deed |
+|---|---|
+| Still Not a Fighter | Won five Nightmare quests without ever having a fighting skill |
+| Still Pretty | Talked their way through a Nightmare Negotiation check with a 5★ injury to the face |
+| the Long Way Home | Ran away, was brought back, and later felled a Nightmare boss for the company |
+| Off the Chain | Was a thrall, was won over as a merc, then felled a Nightmare boss |
+| Nothing to Lose | Won a Nightmare quest in their first week as a thrall |
+| the Chain Gang | Won a Nightmare quest as the only merc, with two thralls beside them |
+| Old Score | Felled a Nightmare boss of the same enemy type that once gave them a 5★ injury |
+| Empty Stomach | Won a Nightmare quest in their second week without food, one week before they would have left |
+| Every Bone | Has had a 5★ injury to the arm, the leg, the head, the face and the chest |
+| the Jinx | Went on five quests in a row that were all lost |
+| Never Too Late | Went on their first quest after ten years at home, a Nightmare, and won it |
+| Walk It Off | Did the best week’s work in the whole fort while carrying two injuries |

@@ -48,9 +48,9 @@
   "group": "thrall-dark",
   "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-dark-2",
-  "name": "Dragonkin night-scout thrall",
+  "name": "Dragonkin soul-bargain warlock thrall",
   "archetypeFamily": "haunted veteran",
-  "twist": "Grief has made this dragonkin night scout quiet, but anyone sleeping near her is safely guarded.",
+  "twist": "A tormented dragonkin warlock who bargained away her soul in grief and still feels the demon's shadowy hand on her shoulder.",
   "personality": "quiet, grieving, watchful, protective, enduring",
   "expression": "a tired, steady gaze with closed lips",
   "face": "a lean, handsome adult face with wan olive-beige skin, hollow cheeks, a long straight nose, a firm jaw and faint shadows under sleepless moss-green eyes; chin-length charcoal hair with one grey streak, roughly swept back; matt black horns raked low",
@@ -59,26 +59,26 @@
   "mark": "",
   "heightCm": 179,
   "clothingFamily": "skintight",
-  "clothingSubtype": "slant-buckled hide coat-dress",
-  "clothes": "a narrow coat-dress of scuffed charcoal hide, cut close from a high plain collar to the knee and shut by a slanting line of six small dried-clay straps and dull buckles from shoulder to hip, long tight sleeves, one side vent to mid-thigh over opaque dull-moss hose, soft flat charcoal ankle boots",
+  "clothingSubtype": "side-laced hide sheath gown with a high pointed collar",
+  "clothes": "a narrow, floor-length sheath gown of scuffed charcoal hide, moulded close from a high pointed collar to the hips, laced up one side with dull-moss cord over an opaque storm-grey lining, long tight sleeves ending in points over the hands, one side slit to mid-thigh over dull-moss hose, the hem worn to tatters above flat charcoal ankle boots",
   "palette": [
    [
     "scuffed charcoal",
-    "#3d3f42"
+    "#3D3F42"
    ],
    [
     "dull moss",
-    "#626a4c"
+    "#626A4C"
    ],
    [
-    "dried clay",
-    "#8d6552"
+    "storm grey",
+    "#8C939B"
    ]
   ],
-  "kit": "a long, slim spear of solid black shadow with a smoky, leaf-shaped point",
-  "variant": "shadow spear",
+  "kit": "a long, slim spear of solid black shadow edged in pale green fire, and one clawed hand of black smoke resting on her shoulder",
+  "variant": "green-edged shadow spear",
   "disposition": "Enduring",
-  "before": "A night scout who lost her whole patrol",
+  "before": "A night scout who bargained for her dead patrol",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",

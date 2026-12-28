@@ -4,9 +4,9 @@
   "group": "thrall-weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-weapon-and-shield-1",
-  "name": "Nordic hall-guard thrall",
+  "name": "Nordic shield-valkyrie thrall",
   "archetypeFamily": "kuudere",
-  "twist": "Few words come from this Nordic hall guard, but her shield always reaches her friends first.",
+  "twist": "A cool, proud Nordic valkyrie in a winged helm who says little and carries the bravest fallen home behind her shield.",
   "personality": "quiet, composed, devoted, protective",
   "expression": "cool, still face, a trace of warmth in the eyes",
   "face": "a Nordic face, porcelain-fair skin, a smooth broad oval with high wide cheekbones, a small straight nose and full, pale rose lips; icy pale blue eyes with light lashes; platinum hair in a smooth braid wound round her head like a crown, with a straight fringe",
@@ -15,34 +15,34 @@
   "mark": "",
   "heightCm": 180,
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "scale coat",
-  "clothes": "a knee-length coat of small overlapping white-steel scales, dulled with age and missing a few at the hem, closed up to the collarbone and drawn in by a wide dark-slate belt; long, faded glacier-blue wool sleeves darned at the elbows, close dark-slate leggings and low boots trimmed with grey fur",
+  "clothingSubtype": "white scale coat and breastplate with a winged helm",
+  "clothes": "an open-faced white-steel helm with a short, swept-back white feather wing at each side, set over her braided crown; a knee-length coat of small white-steel scales, dulled and missing a few at the hem, under a rounded breastplate edged in pale gold; faded glacier-blue wool sleeves and a worn blue cloak; close white leggings, pale-gold shin guards and grey fur-trimmed boots",
   "palette": [
    [
     "white steel",
-    "#BCC4C8"
+    "#C6CED2"
+   ],
+   [
+    "pale gold",
+    "#D6BC72"
    ],
    [
     "glacier blue",
-    "#7FA3B8"
-   ],
-   [
-    "dark slate",
-    "#3D4750"
+    "#6E9BB8"
    ]
   ],
-  "kit": "a winged spear with a broad steel head and a long, faded glacier-blue kite shield rimmed in steel",
-  "variant": "winged spear, kite shield",
+  "kit": "a winged spear with a broad steel head and a long, shining white kite shield rimmed in pale gold",
+  "variant": "winged spear, shining kite shield",
   "heritage": "nordic",
   "skin": "fair",
   "dress": "northern",
   "disposition": "Devoted",
-  "before": "A hall guard sworn to a kindly jarl",
+  "before": "A valkyrie sworn to a kindly jarl's hall",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
   "restraint": "A thin ring collar of hammered dark iron rests at the base of her bare neck, its front smooth and plain all the way round.",
-  "jobPiece": "winged spear and kite shield",
+  "jobPiece": "winged spear and white kite shield",
   "keepsake": "",
   "work": "Gladiator: guards her teammates in group battles, catching every blow on her shield"
  },

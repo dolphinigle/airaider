@@ -267,22 +267,23 @@
  },
  {
   "id": "artistry-5",
-  "plan": "torches whirling, one tossed from behind his back",
-  "kind": "movement",
-  "shape": "throw",
-  "low": false,
+  "plan": "Tattooist perched on his table, choosing your skin",
+  "kind": "attitude",
+  "shape": "kneel or crouch",
+  "low": true,
   "eyes": "viewer",
-  "pose": "He whips a burning torch up from behind his back while two more spin overhead, grinning mockingly, face and eyes on the viewer.",
-  "place": "At night, on a rough timber stage in a crowded town square.",
-  "out": "a sleeveless deep-plum hide top with a tall buckled collar and a flame-shaped open chest edged in yellow, black hide wristbands, low-slung stone-grey trousers with steel chains, scuffed plum boots",
-  "kit": "three short burning torches with steel grips",
-  "look": "swept-back dark horns with steel studs, plum-black lower jaw and cheek flames, smooth head with no ears, lean smooth snout, glossy scarlet scales, long black side-swept hair, yellow slit-pupilled eyes",
+  "pose": "He crouches on top of his worktable, aiming his slender tattooing rod at the viewer, with a crooked, one-fanged grin, mocking eyes on the viewer.",
+  "place": "At night, in the red-lamplit back room of a harbour tavern.",
+  "out": "a sleeveless ink-black hide vest open over his bare chest, a tall studded collar, black half gloves, a wide belt of small ink vials, low-slung ink-teal trousers with a cloth tucked at the hip and scuffed black boots",
+  "kit": "a wooden tattooing rod with steel needles, three open ink pots",
+  "look": "a dragon with glossy scarlet scales, plum-black jaw and cheek flames, scarlet chest and belly, swept-back studded dark dragon horns, scarlet tail, black side-swept hair, yellow eyes",
   "faces": [
-   "a crooked, one-fanged sneer",
-   "a wild grin, tongue out",
-   "fangs bared, smoke from nostrils",
-   "caught out, grin slipping"
-  ]
+   "a lazy, insolent stare",
+   "a crooked, one-fanged grin",
+   "lip curled, yellow eyes slitted",
+   "jaw slack, cockiness gone"
+  ],
+  "ears": ""
  },
  {
   "id": "cooking-4",
@@ -324,15 +325,15 @@
  },
  {
   "id": "intimidation-7",
-  "plan": "glancing back, tiny silver bell dangling from his sleeve",
+  "plan": "glancing back, tiny silver key dangling from his sleeve",
   "kind": "attitude",
   "shape": "turn",
   "low": false,
   "eyes": "viewer",
-  "pose": "He turns back mid-corridor, his little silver bell dangling from one long sleeve, smiling kindly over his shoulder, narrowed eyes on the viewer.",
+  "pose": "He turns back mid-corridor, his little silver key dangling from one long sleeve, smiling kindly over his shoulder, narrowed eyes on the viewer.",
   "place": "At dusk, in a long stone corridor lit by oil lamps.",
   "out": "a loose olive-silver satin robe coat closed to the neck with coral knots, falling to the ankles, a tall stiff collar, long wide violet-lined sleeves, deep violet trousers, soft violet shoes",
-  "kit": "a long coral silk cord with a small silver bell",
+  "kit": "a long coral silk cord with a small silver key",
   "look": "slim pale gold-tipped dragon horns close along the skull, long thin trailing jaw whiskers, smooth head with no ears, narrow viper-like snout, glossy white scales, cream jaw, no hair, narrowed dark-gold eyes",
   "faces": [
    "a kind smile, eyes slitted",

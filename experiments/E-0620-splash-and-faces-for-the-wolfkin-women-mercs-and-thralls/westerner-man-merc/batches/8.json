@@ -305,22 +305,23 @@
  },
  {
   "id": "intimidation-5",
-  "plan": "Polite warden displays one speck of dust",
+  "plan": "Seated with his book, courteously awaiting your confession",
   "kind": "attitude",
-  "shape": "power stance",
-  "low": false,
+  "shape": "sit",
+  "low": true,
   "eyes": "viewer",
-  "pose": "He stands perfectly upright, holding out a white glove smudged with dust, politely disappointed, his eyes on the viewer.",
-  "place": "At exactly noon, in a spotless whitewashed guardroom with a black iron stove.",
-  "out": "an immaculate mulberry-black officer's tailcoat with champagne piping and slim epaulettes, buttoned champagne silk waistcoat, folded sea-glass cravat, white gloves, straight mulberry-black trousers, mirror-polished black boots",
-  "kit": "a slim black walking cane with a rounded silver top",
-  "look": "fair skin with fine lines, silver hair in smooth waves swept back, thin silver moustache, cool clear blue eyes, long elegant nose",
+  "pose": "He sits upright in a high-backed chair, heavy book open on his knee, one red-gloved hand inviting confession, politely disappointed, eyes on the viewer.",
+  "place": "Very late at night, in a vaulted stone chamber lit by tall candles.",
+  "out": "an immaculate long black coat closed to the neck by a stiff standing collar, close row of silver buttons, falling straight to the ankles, short black shoulder cape lined in deep red, heavy silver chain with plain round medallion, blood-red leather gloves, mirror-polished black boots",
+  "kit": "a heavy iron-cornered black book, a slim silver-topped cane",
+  "look": "a mature European man, fair skin, silver hair in smooth swept-back waves, thin silver moustache, cool clear blue eyes, fine lines",
   "faces": [
-   "a polite, faintly disappointed look",
-   "a brief, gracious nod-smile",
-   "a soft smile, icy eyes",
-   "one brow sharply lifted"
-  ]
+   "polite, faintly disappointed",
+   "a gracious, thin-moustached smile",
+   "courteous mouth, freezing blue eyes",
+   "one brow up, composure cracked"
+  ],
+  "ears": ""
  },
  {
   "id": "lore-2",

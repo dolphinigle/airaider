@@ -77,15 +77,15 @@
  },
  {
   "id": "faith-2",
-  "plan": "Swinging the great bell in hearth light",
+  "plan": "Swinging the great lid-shield in hearth light",
   "kind": "movement",
   "shape": "side swing",
   "low": false,
   "eyes": "viewer",
-  "pose": "She swings her heavy iron bell in a wide arc trailing warm golden light, smiling broadly, her face and eyes on the viewer",
+  "pose": "She swings her heavy iron lid-shield in a wide arc trailing warm golden light, smiling broadly, her face and eyes on the viewer",
   "place": "On a snowy evening, in the stone courtyard of a mountain temple",
   "out": "a roomy knee-length blue wool smock with red woven borders, sleeves rolled to the elbow, a broad barley linen apron, a red sash, thick wool stockings, brown fur-lined boots",
-  "kit": "a glowing iron hand bell, a wooden ladle in her sash",
+  "kit": "a heavy iron cauldron lid-shield with a glowing rim, a wooden ladle in her sash",
   "look": "fair freckled skin, rosy round cheeks, warm brown hair in two sturdy braids pinned over the crown, honest brown eyes, thick straight brows",
   "faces": [
    "a calm, rosy, open look",
@@ -115,22 +115,23 @@
  },
  {
   "id": "holy-4",
-  "plan": "Walking the graves with the army's lantern",
+  "plan": "Golden shield raised for the living, prayers for the dead",
   "kind": "attitude",
-  "shape": "walk",
+  "shape": "brace or block",
   "low": false,
   "eyes": "viewer",
-  "pose": "She walks slowly with the glowing bronze lantern held out before her, sad and steady, her face and eyes on the viewer",
-  "place": "At blue dusk, in falling snow, on an old battlefield with grave mounds",
-  "out": "a long faded-white campaign coat buttoned over the chest, long sleeves with green cuffs, a bronze scale collar, a wide green sash, dark green trousers, brown boots, bronze shin guards",
-  "kit": "a bronze lantern of golden light, a sheathed short sword",
-  "look": "light tan skin, black hair in a loose low tail with one broad white lock at the forehead, weary golden-brown eyes, faint eye lines",
+  "pose": "She raises her shield of golden light protectively, prayer book pressed to her heart, sorrowful but steady, her eyes on the viewer.",
+  "place": "Under heavy grey clouds, in a trampled field beside torn army tents.",
+  "out": "a long faded-white campaign coat with worn green cuffs, fitted at the waist, buttoned over the chest and closed to the neck, long sleeves, long campaign-green stole edged in gold, broad brown officer's belt with prayer-book case, fitted dark green trousers, scuffed brown marching boots",
+  "kit": "a round golden light shield, a worn leather prayer book",
+  "look": "a Chinese woman in her late thirties, light tan skin, black hair in a loose low tail, one broad white forelock, weary golden-brown eyes",
   "faces": [
-   "a weary, level gaze",
-   "a faint smile, eyes wet",
-   "a cold, heavy-browed silence",
-   "a haunted, breathless stare"
-  ]
+   "tired, steady, faintly sad",
+   "a small, aching smile",
+   "grief hardened into a glare",
+   "colour drained, lips trembling"
+  ],
+  "ears": ""
  },
  {
   "id": "melee-natural-or-beast-1",

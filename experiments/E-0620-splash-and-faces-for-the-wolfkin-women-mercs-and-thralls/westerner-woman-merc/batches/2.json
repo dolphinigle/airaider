@@ -210,22 +210,23 @@
  },
  {
   "id": "two-handed-heavy-1",
-  "plan": "her greatsword as a roof against the hail",
+  "plan": "Greatsword raised in salute as the runes wake",
   "kind": "attitude",
-  "shape": "overhead",
+  "shape": "power stance",
   "low": false,
   "eyes": "viewer",
-  "pose": "She holds her enormous greatsword flat overhead, sheltering an old shepherd and his lambs from bouncing hail, her calm eyes on the viewer.",
-  "place": "On a dark spring afternoon, in heavy hail, on an open sheep moor.",
-  "out": "full silver-grey fluted plate armour, closed armour shut over chest and belly, with rounded pauldrons, gauntlets and greaves, a sleeveless dark blue surcoat split at the front, an oak-brown leather sword belt",
-  "kit": "a huge broad greatsword with a plain steel crossguard",
-  "look": "fair skin, a long oval face, a straight narrow nose, strong level dark brows, steady blue eyes, long straight dark brown hair, middle-parted, tied low",
+  "pose": "She holds her greatsword upright before her in a solemn salute, amber runes blazing from blade to shoulders, her quiet eyes on the viewer.",
+  "place": "In early morning mist, inside a ring of mossy standing stones on a hill.",
+  "out": "closed polished silver plate armour, shut over chest and belly and shaped at the waist, amber glowing runes on gauntlets, arm plates, broad rounded pauldrons and breastplate, knight-blue half cape over one shoulder, knight-blue cloth skirt split at the front over plate greaves",
+  "kit": "a broad greatsword with glowing amber runes down the blade",
+  "look": "a European woman, fair skin, long straight dark brown hair parted in the middle and tied low at the nape, steady blue eyes",
   "faces": [
-   "a quiet, steady gaze",
-   "warm eyes, lips still closed",
-   "brows lowered, jaw like stone",
-   "a slow blink, brows raised"
-  ]
+   "a level, quiet gaze",
+   "a brief, reassuring smile",
+   "brows low, chin set firm",
+   "a sharp breath, blue eyes wide"
+  ],
+  "ears": ""
  },
  {
   "id": "weapon-and-shield-2",
@@ -343,22 +344,23 @@
  },
  {
   "id": "lore-4",
-  "plan": "Coin historian's eye huge behind her lens",
-  "kind": "quiet",
-  "shape": "work with the hands",
-  "low": false,
+  "plan": "Kneeling over the coin that names the murderer",
+  "kind": "attitude",
+  "shape": "kneel or crouch",
+  "low": true,
   "eyes": "viewer",
-  "pose": "She pauses over an old silver coin, magnifying lens raised before one cool grey-green eye, looking levelly through it at the viewer.",
-  "place": "On a rainy afternoon, by a tall window in a coin museum.",
-  "out": "an ivory wool tunic with a standing collar, closed to the neck, falling to mid-calf with bronze side buttons, slate-blue sleeve guards, slim slate-blue trousers, flat verdigris leather shoes",
-  "kit": "a bronze magnifying lens and a small coin cabinet",
-  "look": "pale ivory skin, short black hair in sculpted waves to the jaw, parted at the side, cool grey-green eyes, thin precise brows",
+  "pose": "She kneels with her lens over a scratched silver coin, looking up from the clue with cool certainty, eyes on the viewer.",
+  "place": "On a foggy evening, in a narrow cobbled alley under an iron oil lamp.",
+  "out": "a long camel-brown wool coat with short double shoulder cape and wide lapels, open over a buttoned slate-blue waistcoat, high-collared ivory shirt closed to the neck with verdigris silk cravat, slim slate-blue trousers, thin brown leather gloves, flat laced brown ankle boots",
+  "kit": "a bronze-handled magnifying lens and a scratched old silver coin",
+  "look": "a Roman woman, pale ivory skin, short black jaw-length hair in sculpted side-parted waves, cool grey-green eyes with heavy upper lids",
   "faces": [
-   "a cool, exact gaze",
-   "one corner of mouth lifted",
-   "a thin-browed, icy squint",
-   "heavy lids suddenly wide"
-  ]
+   "a cool, measuring gaze",
+   "a dry, heavy-lidded near-smile",
+   "thin brows knit, stare fixed",
+   "heavy lids flown wide open"
+  ],
+  "ears": ""
  },
  {
   "id": "nature-3",

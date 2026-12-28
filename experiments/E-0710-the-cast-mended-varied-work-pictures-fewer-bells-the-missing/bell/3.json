@@ -1,0 +1,339 @@
+[
+{
+"id": "catkin-woman/dark-1",
+"splash": {
+"kit": "veils of soft shadow, a smoked-silver vial of captured pain on her sash"
+},
+"sprites": {}
+},
+{
+"id": "easterner-man/artistry-1",
+"splash": {
+"kit": "two teal folding fans, a white fox-tail streamer"
+},
+"sprites": {
+"angry": "He pulls the fox mask down over his face and snaps a teal fan shut in a raised fist, coldly furious.",
+"carry": "Closed fan behind his back, left hand; fox-tail streamer gathered in right fist"
+}
+},
+{
+"id": "easterner-woman/holy-1",
+"splash": {
+"kit": "a small golden hand harp and ribbons of golden song"
+},
+"sprites": {
+"idle": "She plucks her small golden hand harp beside her cheek, golden ribbons curling round her, smiling warmly.",
+"talk": "She leans to the right, holding out her harp in one hand, coaxing with a bright smile.",
+"a": "She stands singing before a small rack of wooden charms, golden hand harp raised high beside her, joyful.",
+"b": "She leans towards the same charm rack, still singing, golden hand harp swept down low before her, joyful.",
+"carry": "Hand harp in left hand, golden ribbon in right"
+}
+},
+{
+"id": "northerner-man/faith-3",
+"splash": {
+"pose": "He leans over the serving table to offer a steaming bowl of stew, his ladle glowing beside him, smiling kindly at the viewer.",
+"kit": "a glowing blessed bronze ladle with a wooden handle"
+},
+"sprites": {
+"idle": "He holds his glowing ladle and rests the other hand on his round belly, smiling kindly.",
+"a": "He raises the glowing bronze ladle high above a wooden charm on a small stand, beaming warmly.",
+"b": "He tips the bronze ladle down low over the wooden charm, leaning in, beaming warmly.",
+"windup": "He leans back and swings the ladle far behind him in his right hand, sternly glaring.",
+"attack": "He lunges belly first, swinging the ladle underhand up to chin height at full reach, roaring.",
+"carry": "Ladle in right hand, stewpot in left hand"
+}
+},
+{
+"id": "orc-man/spirit-nature-3",
+"splash": {
+"plan": "Sorrowful guide poles his ferry into the mist",
+"pose": "He kneels in the bow, gently pushing with his notched ferry pole, tired eyes searching the mist, the glowing crane's wings spread behind him.",
+"kit": "a tall glowing white crane spirit and tall notched ferry pole bound with marsh reeds"
+},
+"sprites": {
+"idle": "He leans gently on his planted ferry pole, his glowing crane standing one-legged close behind him, wistful.",
+"talk": "He points the safe way with an open hand, ferry pole upright at his side, gently serious.",
+"windup": "He coils back, ferry pole drawn low behind him, his crane's neck drawn back, stern.",
+"attack": "He lunges and thrusts the ferry pole upward at full reach, his crane's beak stabbing along.",
+"carry": "Ferry pole slanted low ahead in right hand"
+}
+},
+{
+"id": "southerner-man/smithing-3",
+"splash": {
+"plan": "Hammering the finished sun shield, sparks and feathers flying",
+"pose": "He swings his hammer sideways into a huge standing bronze sun shield, the blow blasting sparks outward, his flashing smile and eyes on the viewer.",
+"place": "On a clear, warm evening, in an open timber shield forge facing a village crowd.",
+"kit": "a round-headed forging hammer and a gleaming bronze sun shield"
+},
+"sprites": {
+"idle": "He spins his bronze sun shield upright on one fingertip, beaming like a showman.",
+"leisure": "He kneels at a short row of tiny sun shields, buffing them with his fingertips, delighted.",
+"rest": "He snores curled up inside his upturned shield like a cat in a bowl, ponytail dangling out.",
+"talk": "He tells a grand boast with one arm flung wide, softly tapping his shield for effect.",
+"angry": "He hides his shield under his cape and turns up his nose in a grand, offended pout.",
+"surprised": "He wobbles on one leg, arms flailing, clutching his shuddering shield, trousers in rags, mouth round.",
+"celebrate": "He drums on the shield held high overhead, stamping one foot, laughing with joy.",
+"a": "He twists away from a bronze sun shield propped in a small frame, hammer swung far behind him, beaming.",
+"b": "He swings his whole body round, hammer striking the propped shield's face, free arm flung out, exultant.",
+"windup": "He coils to the left in a dancer's twist, forging hammer drawn high behind him, smiling wickedly.",
+"attack": "He whirls out of his spin and backhands the forging hammer far to the right, beaming.",
+"carry": "Sun shield on back, twirling hammer in right hand"
+}
+},
+{
+"id": "westerner-man/intimidation-1",
+"splash": {
+"plan": "blowing the whistle, smiling without a blink",
+"pose": "He stands perfectly straight, holding his silver whistle just at his lips, head tilted, smiling softly and emptily, his unblinking eyes on the viewer",
+"kit": "a polished silver whistle, a brass ring of cell keys"
+},
+"sprites": {
+"who": "European man, broad-shouldered and trim-waisted, with smooth centre-parted honey-brown hair, a short pale apricot jacket with turquoise collar, a polished silver whistle and a brass ring of keys",
+"idle": "He stands perfectly straight, holding the silver whistle just at his lips, head tilted, smiling softly and emptily.",
+"sad": "He stands with bowed head, closing the silent whistle in his fingers, his soft smile trembling.",
+"rest": "He sleeps sitting bolt upright and cross-legged, smiling, the ring of keys cradled in his lap.",
+"talk": "He swings the key ring sideways like a metronome, softly counting aloud with one finger raised.",
+"surprised": "He lunges after the whistle bouncing out of his fingers, his smile frozen and eyes huge.",
+"celebrate": "He waltzes alone on tiptoe, jingling the ring of keys high above his head, smiling dreamily.",
+"a": "He stands holding the silver whistle high beside his head, a captive kneeling slumped before him, smiling softly.",
+"b": "He brings the whistle down to his lips and blows before the kneeling captive, who jerks his back straight and chin up, eyes softly smiling.",
+"windup": "He leans far back to the left, the heavy ring of keys raised high behind his head, smiling softly.",
+"attack": "He lunges far to the right and cracks the ring of keys down at full reach, still smiling.",
+"carry": "Ring of keys held level before him in the right hand"
+}
+},
+{
+"id": "wolfkin-woman/draconic-1",
+"splash": {
+"kit": "a glowing rose-coloured serpent dragon spirit, a carved jade dragon pearl glowing soft rose"
+},
+"sprites": {
+"idle": "She holds up a glowing jade dragon pearl with a serene smile while her slender rose dragon sways to its light.",
+"sad": "She presses the jade dragon pearl to her heart with both hands, head bowed, eyes closed.",
+"talk": "She holds out one open palm and speaks gently, her other hand closed around the jade pearl.",
+"a": "She lifts a glowing jade dragon pearl high above a wooden charm on a low altar, serene.",
+"b": "She bows and lowers the glowing jade dragon pearl down close over the charm on the altar, serene.",
+"carry": "Jade pearl in left hand, dragon draped over elbows"
+}
+},
+{
+"id": "dragonkin-man/artistry-2",
+"splash": {
+"pose": "He sits in an open window, softly singing and plucking his moon lute, his melancholy gaze lowered to the moonlit water below.",
+"kit": "a slender moon lute inlaid with jade and bronze"
+},
+"sprites": {
+"idle": "He holds his slender moon lute up beside his head, listening to one note, eyes lowered.",
+"sad": "He stills the lute's strings with one palm, head bowed, wings drooping to the floor.",
+"surprised": "He curls his wings round the moon lute in his arms, shielding it, eyes wide with shock.",
+"a": "He stands tall, holding the moon lute upright, his plucking hand drawn wide to the side, coolly distant.",
+"b": "He stands tall, sweeping his fingers across the moon lute's strings, mouth open in song, serene.",
+"carry": "Moon lute in left hand, right hand lifting robe hem"
+}
+},
+{
+"id": "easterner-man/spirit-nature-4",
+"splash": {
+"kit": "a chest-high glowing red ox spirit and a heavy iron ox nose-ring on a thick cord"
+},
+"sprites": {
+"idle": "He holds his ox by one horn, the iron nose-ring hanging by its cord from his other fist, patient.",
+"celebrate": "He whirls the iron nose-ring high overhead on its cord, head thrown back, bellowing with joy.",
+"carry": "Iron nose-ring in left hand, ox's cord in right"
+}
+},
+{
+"id": "elf-man/unarmed-4",
+"splash": {},
+"sprites": {
+"a": "He raises a frayed purple towel high beside the thrall dozing in a small pillory, weary.",
+"b": "He snaps the towel down by the pilloried thrall's ear, and the thrall jerks awake, weary."
+}
+},
+{
+"id": "northerner-man/intimidation-8",
+"splash": {
+"plan": "Fatherly pit master calls the fighters to supper",
+"pose": "He stands planted with his wooden sword on one shoulder, holding up his iron stew ladle, grinning broadly and proudly at the viewer.",
+"kit": "a broad wooden training sword and a huge iron stew ladle"
+},
+"sprites": {
+"idle": "He balances the iron ladle on top of his big round belly, hands on hips, grinning proudly.",
+"angry": "He roars and shakes the iron ladle, held before his face like a club, red-faced and furious.",
+"surprised": "He clutches his bursting belly plates with both arms, the ladle flying off above him, gasping.",
+"celebrate": "He waves the iron ladle high overhead and wipes away a tear, beaming with pride.",
+"carry": "Wooden sword on the right shoulder, ladle in the left fist"
+}
+},
+{
+"id": "orc-woman/intimidation-8",
+"splash": {
+"kit": "a small carved-bone lantern with green flame, a silver eye pendulum on a long fine chain"
+},
+"sprites": {
+"celebrate": "She twirls her silver eye pendulum beside her ear, swaying on tiptoe with a secret smile."
+}
+},
+{
+"id": "southerner-woman/faith-2",
+"splash": {
+"kit": "a long brass-bound staff, a rayed brass sun-disc seal on her sash"
+},
+"sprites": {
+"a": "She stands straight beside a small standing brass sun disc, her long staff drawn far back, solemn.",
+"b": "She stands beside the small sun disc, leaning in, her staff's end pressed against its middle, solemn."
+}
+},
+{
+"id": "wolfkin-man/artistry-4",
+"splash": {
+"pose": "He spins on one paw while playing his long flute, seed-pod ankle rattles swinging, blushing with bright, smiling eyes on the viewer.",
+"out": "a short sleeveless mint vest with chestnut braid edging, open over his bare chest and stomach, loose peach cotton trousers gathered at the ankles, a wide chestnut sash, ankle rattles of dried seed pods on mint thread, bare paws"
+},
+"sprites": {
+"celebrate": "He skips on one foot, kicking the other up to shake his seed-pod ankle rattles, laughing."
+}
+},
+{
+"id": "northerner-man/thrall-animal-companion-2",
+"splash": {},
+"sprites": {
+"a": "He reaches high up a hanging hide cord with both hands, a boar-tusk toggle at its top, his boar biting its slack end.",
+"b": "He hauls the toggled hide cord down to his knees, his boar tugging its end backward."
+}
+},
+{
+"id": "westerner-woman/thrall-fire-1",
+"splash": {
+"plan": "Smoking out the arena master's hated orders mid-bark",
+"pose": "She hoists her blazing brazier under the barking arena master's nose until he chokes on his orders, scowling, chains swinging, her eyes on the viewer."
+},
+"sprites": {}
+},
+{
+"id": "easterner-woman/thrall-animal-handling-1",
+"splash": {
+"out": "a shaggy goat-wool cream vest tied shut at the front over a worn hay-gold sackcloth shift ending at mid-thigh, a chestnut cloth belt with a curled goat-horn charm, chestnut cloth calf wraps, flat straw shoes"
+},
+"sprites": {
+"who": "Chinese woman, hourglass build with springy legs, loose curly reddish-brown hair, shaggy cream goat-wool vest, crooked shoulder-high herding stick, curled goat-horn charm",
+"idle": "She leans on her upright crooked stick and dangles her little goat-horn charm, grinning.",
+"celebrate": "She leaps up, waving her goat-horn charm high overhead and bleating with joy."
+}
+},
+{
+"id": "elf-woman/thrall-spirit-4",
+"splash": {
+"pose": "She boops a towering armoured gladiator's nose with her gourd rattle stick, grinning broadly, her face turned to the viewer, eyes on the viewer."
+},
+"sprites": {
+"idle": "She boops her own nose with the gourd rattle stick, going cross-eyed and grinning.",
+"talk": "She holds up the rattle stick like a chattering puppet and jokes along with it, smirking.",
+"angry": "She sits biting her rattle stick like a bone, drumming both feet, scowling comically.",
+"a": "She stands on one leg by a wooden charm on a post, gourd rattle stick flung high, grinning.",
+"b": "She bops the gourd rattle stick down onto the wooden charm, still on one leg, ribbons flying, laughing.",
+"windup": "She winds up far to the left on one leg, rattle stick high behind her, smirking.",
+"attack": "She whacks the rattle stick far out to the right with a big hip-bump, grinning.",
+"carry": "Gourd rattle stick on the right shoulder, fairy lights riding it"
+}
+},
+{
+"id": "orc-woman/thrall-animal-handling-4",
+"splash": {
+"pose": "She walks steadily ahead of a huge shaggy yak, leading it by her braided rope, ankle chain dragging, calm face and eyes on the viewer.",
+"kit": "a thick coil of braided yak-hair rope with horn toggles"
+},
+"sprites": {
+"who": "Orc woman, tall and willowy with long legs and wiry light muscle, grey-green skin, two waist-long rope braids, orange tassels on one, thick coil of braided yak-hair rope with horn toggles.",
+"idle": "She stands braced against the wind, braids streaming, one hand steadying the coiled yak-hair rope, calm and watchful.",
+"angry": "She pulls the yak-hair rope taut between her fists before her, staring over it coldly.",
+"windup": "She coils away to the left, the rope's toggled end swung up high behind her, eyes narrowed.",
+"attack": "She whips the toggled rope sideways to the right, pulled taut, arm at full stretch, coldly focused.",
+"carry": "Rope coil over right shoulder, right thumb hooked beneath"
+}
+},
+{
+"id": "westerner-man/thrall-ranged-3",
+"splash": {
+"out": "a ragged sheep-brown blanket tunic falling to the shins, patched with shaggy off-white fleece, wide sleeves pushed to the elbows, a rope belt with a tuft of white lambswool, a faded sky-blue neck cloth, rag-wrapped feet"
+},
+"sprites": {
+"who": "European man, towering and hugely muscled with rounded shoulders, curly light auburn hair, freckles, fleece-patched brown blanket tunic, lambswool tuft on his belt, long wool sling.",
+"talk": "He stoops forward, stroking his belt's lambswool tuft with one hand, whispering an embarrassed apology.",
+"celebrate": "He skips high like a spring lamb, arms flung wide, lambswool tuft bouncing at his belt, laughing happily."
+}
+},
+{
+"id": "elf-woman/thrall-animal-companion-1",
+"splash": {
+"out": "a faded burgundy sleeveless wool coat-dress, stand-collared, buttoned down the front, open-backed, calf-length with a high side slit, tan breeches, a tan hide guard on the left forearm, tan knee boots, a plumed burgundy leather falcon hood at the hip"
+},
+"sprites": {
+"leisure": "She polishes her little plumed leather falcon hood with a cloth, beaming at its shine."
+}
+},
+{
+"id": "southerner-woman/thrall-draconic-2",
+"splash": {
+"out": "a thick quilted faded sky-blue racing jacket with sand-gold sunbursts, buckled shut from collar to waist, a short split sky-blue skirt over saddle-brown riding shorts, worn saddle-brown knee boots, a red-tasselled camel rein coiled at the hip"
+},
+"sprites": {
+"a": "She stands beside a tiny shrine, twirling her red-tasselled camel rein high overhead, smiling and beckoning.",
+"b": "She leans forward beside the tiny shrine, swinging the red-tasselled rein down low, still beckoning."
+}
+},
+{
+"id": "dragonkin-man/thrall-doctor-5",
+"splash": {
+"plan": "answering the night call, cup perfectly level",
+"place": "In the dead of night, in a narrow servants' passage beneath swinging brass lanterns."
+},
+"sprites": {
+"celebrate": "He holds a small pewter-framed sandglass high overhead, standing on tiptoe, his face perfectly blank."
+}
+},
+{
+"id": "easterner-man/thrall-spirit-5",
+"splash": {
+"kit": "a white paper-streamer spirit wand, one pale violet-white ghost flame"
+},
+"sprites": {
+"who": "Korean man of lean-waisted, strong-shouldered build, with long loose dark purple hair, wide rainbow-striped sleeves, iron chains, a white paper-streamer spirit wand and a pale ghost flame.",
+"idle": "He rustles the paper-streamer wand beside his ear, smirking wearily, as the ghost flame leans in to listen.",
+"angry": "He crushes the wand's paper streamers still in his fist and glares sideways, lip curled.",
+"a": "He stands at a small charm stand, paper-streamer wand drawn back beside his shoulder, sneering.",
+"b": "He stands at the small charm stand, paper-streamer wand swept low over the wooden charm, softly soothing."
+}
+},
+{
+"id": "northerner-man/thrall-crafting-4",
+"splash": {
+"out": "a baggy, closed, knee-length faded-plum wool coat with long sleeves, snow-grey fleece collar and cuffs, mustard patches, a wide mustard sash with a palm-sized carved toy sled, loose snow-grey trousers, floppy felt boots"
+},
+"sprites": {
+"sad": "He stands with drooping shoulders, cradling his little carved toy sled in one fleece cuff, lips pouting.",
+"celebrate": "He throws both arms up and shakes his big belly to bounce the toy sled at his sash, laughing loudly."
+}
+},
+{
+"id": "southerner-man/thrall-athletics-3",
+"splash": {
+"plan": "Sprinting for his dinner, buckets sloshing everywhere",
+"pose": "He sprints for his dinner, lunch tin bouncing on its cord, two sloshing buckets swinging from his roped hands, laughing hungrily, his eyes on the viewer.",
+"out": "a torn, dull madder-red sleeveless cotton vest hanging open over his chest and round belly, a short dusty cotton dhoti knotted at the hips, a dented round brass lunch tin on a cord, bare feet"
+},
+"sprites": {}
+},
+{
+"id": "westerner-woman/thrall-animal-handling-3",
+"splash": {
+"kit": "a braided rope halter, a worn iron mule shoe at her waist"
+},
+"sprites": {
+"leisure": "She sits cross-legged, tapping a tune on her worn iron mule shoe with a spoon, singing merrily.",
+"celebrate": "She stomps a heel dance, one knee high, arms thrown up, the iron mule shoe bouncing at her hip."
+}
+}
+]

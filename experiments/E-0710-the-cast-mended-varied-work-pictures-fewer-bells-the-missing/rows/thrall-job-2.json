@@ -1,0 +1,828 @@
+{
+"easterner-woman/thrall-holy-2": {
+"kind": "thrall",
+"job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+"id": "thrall-holy-2",
+"name": "Japanese shrine maiden thrall",
+"archetypeFamily": "holy saint",
+"twist": "A serene Japanese shrine maiden in white and red who forgives her captors and purifies the arena with her paper wand.",
+"personality": "serene, forgiving, patient, steady",
+"expression": "a calm, forgiving smile with softened eyes",
+"face": "a Japanese face, fair skin, a long graceful adult face with smooth cheekbones, a delicate straight nose and full pale-pink lips, calm water-green eyes under light arched brows, light copper hair, very long and straight, loosely tied near the ends",
+"body": "slender",
+"bodyText": "fair skin, a slim, long-limbed build, a graceful neck, a narrow waist, light muscle in the arms and calves",
+"mark": "",
+"heightCm": 165,
+"clothingFamily": "non-revealing, plain",
+"clothingSubtype": "shrine maiden's robe and pleated red trousers, eastern dress",
+"clothes": "a worn white cotton shrine robe crossed high at the collar, its very wide sleeves hanging to the knee and threaded with red cord along the edges, tucked into long, high-waisted vermilion pleated trousers as full as a skirt, faded at the folds and frayed at the hem, a flat red bow at the waist, white split-toed socks, straw sandals",
+"palette": [
+[
+"shrine white",
+"#f0ebe0"
+],
+[
+"vermilion",
+"#c4402f"
+],
+[
+"pale gold",
+"#e2c069"
+]
+],
+"kit": "a peeled-wood wand hung with white zigzag paper streamers that shed sheets of clear golden light",
+"variant": "purifying paper wand",
+"work": "Priest: sweeps bad luck from kneeling pilgrims with her paper wand and golden light",
+"heritage": "chinese",
+"skin": "fair",
+"dress": "eastern",
+"disposition": "Serene",
+"before": "A shrine maiden at a quiet mountain shrine",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "none",
+"restraint": "none",
+"jobPiece": "a paper-streamer wand",
+"keepsake": ""
+},
+"easterner-woman/thrall-fae-2": {
+"kind": "thrall",
+"job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+"id": "thrall-fae-2",
+"name": "Japanese firefly-shrine maiden thrall",
+"archetypeFamily": "dojikko / anxious klutz",
+"twist": "A clumsy Japanese shrine maiden who trips on her red skirts and drops her charms while firefly fairies stand guard.",
+"personality": "timid, clumsy, kind, hard-working",
+"expression": "a worried, wide-eyed look with a nervous half smile",
+"face": "a Japanese face, a grown woman's, light tan skin with freckles across the nose and cheeks, a soft heart shape with a defined chin, a short rounded nose and full lips, round blue-violet eyes, warm brown hair in two short uneven braids",
+"body": "curvy",
+"bodyText": "light tan skin, freckled shoulders, an hourglass figure, a full bust, a clear waist, round hips, strong farm-worked calves",
+"mark": "",
+"heightCm": 157,
+"clothingFamily": "",
+"clothingSubtype": "",
+"clothes": "a sleeveless cream hemp wrap top, crossed over the bust and patched in dull olive, leaving her freckled shoulders bare, with separate wide cream sleeves tied on above the elbows by red cord, one slipping down; an overlong brick-red pleated skirt, ragged at the hem and hitched up unevenly on one side to show her calf, flat straw sandals",
+"palette": [
+[
+"hemp cream",
+"#e0d2ac"
+],
+[
+"brick red",
+"#a23d3a"
+],
+[
+"firefly green",
+"#b4c94e"
+]
+],
+"kit": "a loop of straw rope strung with folded white paper charms, guarded by four thumb-sized firefly fairies glowing yellow-green",
+"variant": "firefly fairies, paper charms",
+"work": "Priest: folds paper prayer charms while her firefly fairies hang them along the shrine's rafters",
+"heritage": "japanese",
+"skin": "light tan",
+"dress": "eastern",
+"disposition": "Fearful",
+"before": "A shrine maiden in a valley of fireflies",
+"clothesKind": "rags",
+"ragsCut": "open",
+"restraintWeight": "light",
+"restraint": "A rough hide cuff tied with cord sits round each ankle, the two not joined.",
+"jobPiece": "a straw rope of folded paper charms",
+"keepsake": ""
+},
+"orc-woman/thrall-magic-unorthodox-2": {
+"kind": "thrall",
+"job": "Unorthodox (Magic fighting style of a combat thrall: a gladiator)",
+"id": "thrall-magic-unorthodox-2",
+"name": "Orc time mage thrall",
+"archetypeFamily": "onee-san",
+"twist": "A warm, unhurried orc time mage who slows the falling sand and teases the anxious, since there is always time.",
+"personality": "warm, unhurried, teasing, composed",
+"expression": "a slow, teasing smile with relaxed, half-lidded eyes",
+"face": "a beautiful mature orc face with golden-green skin, a soft heart shape, a smooth rounded nose, full rosewood-painted lips and two small, polished tusks; long pointed ears with brass drop earrings; heavy-lidded topaz eyes under arched black brows; glossy black hair in hip-length waves over one shoulder",
+"body": "voluptuous",
+"bodyText": "a very full bust, soft waist, wide hips and soft, strong thighs, smooth golden-green skin over rounded bare shoulders and arms",
+"mark": "",
+"heightCm": 181,
+"clothingFamily": "revealing",
+"clothingSubtype": "off-the-shoulder mage's gown with a low neckline",
+"clothes": "a floor-length dusk-violet velvet mage's gown, firmly lined, its wide neckline lying off both shoulders and dipping low over the cleavage, long sleeves that open at the elbow and trail, rings of tarnished brass hour marks embroidered round the full skirt, a broad sand-gold satin girdle rubbed thin at the edges, worn violet slippers",
+"palette": [
+[
+"dusk violet",
+"#5d4a7d"
+],
+[
+"sand gold",
+"#dcbf83"
+],
+[
+"tarnished brass",
+"#947339"
+]
+],
+"kit": "a floating brass-framed hourglass as big as her head, its glowing golden sand slowed to drifting grains that circle it",
+"variant": "floating hourglass, slowed sand",
+"disposition": "Unruffled",
+"before": "A time mage in a quiet city tower",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "none",
+"restraint": "none",
+"jobPiece": "a floating brass hourglass",
+"keepsake": "",
+"work": "Mage: slows unstable spells with her hourglass until the other mages can mend them"
+},
+"orc-woman/thrall-elemental-2": {
+"kind": "thrall",
+"job": "Elemental (Magic fighting style of a combat thrall: a gladiator)",
+"id": "thrall-elemental-2",
+"name": "Orc blue mage thrall",
+"archetypeFamily": "otaku / NEET",
+"twist": "A studious, stammering orc blue mage who bottles a toad's bubble and a serpent's breath and glows when explaining them.",
+"personality": "shy, studious, curious, gentle",
+"expression": "a shy, blushing half-smile with wide, bright eyes",
+"face": "a fine-boned adult orc face with light seafoam skin, a blush over high cheekbones, a slim, slightly arched nose, a narrow mouth and two short pointed tusks; long pointed ears; amber eyes behind round brass spectacles; messy teal hair pinned up with a wooden pin",
+"body": "slender",
+"bodyText": "tall and slim, with long legs, a narrow waist, slender arms and long fingers, light seafoam skin",
+"mark": "",
+"heightCm": 174,
+"clothingFamily": "non-revealing, plain",
+"clothingSubtype": "high-collared mage's coat with a shoulder cape",
+"clothes": "a bright azure wool mage's coat, straight and loose to the knee, with a tall turned-up collar and a short matching shoulder cape fastened by one brass clasp, both faded along the seams; azure trousers tucked into toad-green cloth boots, green fingerless gloves, a wide belt of rough hide with small corked vials and a battered sketchbook of monsters",
+"palette": [
+[
+"azure",
+"#2f78c4"
+],
+[
+"toad green",
+"#7d9a4a"
+],
+[
+"brass",
+"#b5924c"
+]
+],
+"kit": "two round glass bottles on a brass ring, one blowing big shining water bubbles, one pouring a serpent's icy green breath",
+"variant": "bottled monster spells",
+"disposition": "Shy",
+"before": "A blue mage who studied monsters in the marshes",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "none",
+"restraint": "none",
+"jobPiece": "two bottles of monster spells",
+"keepsake": "",
+"work": "Mage: bottles the breath and bubbles of captured monsters for the tower's spell stores"
+},
+"dragonkin-man/thrall-two-handed-graceful-1": {
+"kind": "thrall",
+"job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+"id": "thrall-two-handed-graceful-1",
+"name": "Dragonkin cursed swordsman thrall",
+"archetypeFamily": "haunted veteran",
+"twist": "A kind, tired dragonkin swordsman chained to a whispering black sabre who begs the captives around him to keep their distance.",
+"personality": "kind, weary, gentle, protective",
+"expression": "a tired, gentle look with a faint, apologetic smile",
+"face": "a handsome adult dragon face with burnished copper scales and a smoky brown throat, a long, straight snout, soft grey-blue eyes, the left half-closed under an old pale scar; long straight matt-black horns raked back; smooth sides, no ears; short grey-streaked black hair swept back",
+"body": "hunk",
+"bodyText": "a tall, athletic hunk build, broad shoulders, a firm smoky brown scaled chest and defined abs, burnished copper scales on the back and limbs, a long copper tail ending in a black fur tuft",
+"mark": "damaged eye: left eye half-closed under an old pale scar",
+"heightCm": 190,
+"bulge": "none",
+"clothingFamily": "revealing",
+"clothingSubtype": "open chest, one-sleeved wanderer's long coat",
+"clothes": "a long, tattered charcoal wool swordsman's coat with a high collar, hanging open to the waist over his scaled chest and abs, its right sleeve torn away at the shoulder to bare the whole arm, its split tails ragged to the calf; a broad faded-heather cloth sash wound flat at the waist, loose ash-grey trousers bound at the shins, scuffed dark hide boots",
+"palette": [
+[
+"charcoal",
+"#34323a"
+],
+[
+"faded heather",
+"#8a7093"
+],
+[
+"ash grey",
+"#a9a6a1"
+]
+],
+"kit": "a long two-handed sabre with a black curved blade breathing violet smoke, its hilt fixed to his right forearm by coiled black chain",
+"variant": "cursed two-handed black sabre",
+"disposition": "Enduring",
+"before": "A wandering swordsman who picked up a cursed sabre",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "middle",
+"restraint": "Rough rope is tied round each wrist with a forearm's length of rope between them, and a broad hinged iron collar is locked round his neck, its front smooth and plain all the way round.",
+"jobPiece": "a black two-handed sabre chained to his forearm",
+"keepsake": "",
+"work": "Gladiator: ends each bout in one long sweep before the black sabre can ask for more"
+},
+"dragonkin-man/thrall-weapon-and-shield-1": {
+"kind": "thrall",
+"job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+"id": "thrall-weapon-and-shield-1",
+"name": "Dragonkin hedge knight thrall",
+"archetypeFamily": "nice guy",
+"twist": "A poor, honest dragonkin hedge knight in dented armour who guards everyone for free and shares his last supper.",
+"personality": "honest, friendly, dependable, generous",
+"expression": "a warm, easy smile with kind eyes",
+"face": "a friendly, good-looking adult dragon face with matt moss-green scales and a butter-yellow jaw and throat, a medium-long, rounded, blunt snout, full strong cheeks, warm brown eyes; smooth medium grey-brown horns curving gently back; smooth sides, no ears; no head hair",
+"body": "musclegut",
+"bodyText": "a solid musclegut build, heavy shoulders, big arms and a big round butter-yellow belly, matt moss-green scales on the back and limbs, a thick moss-green tail with a low row of rounded plates",
+"mark": "",
+"heightCm": 186,
+"bulge": "none",
+"clothingFamily": "armoured, heavy",
+"clothingSubtype": "dented plate and mail with a patched surcoat",
+"clothes": "a dented steel breastplate hammered out to fit his big round belly, mismatched shoulder plates, one round and one square, over a coat of old mail to the elbows; a sleeveless washed-blue surcoat, belted with rope, its short skirt covered in butter-yellow and brown cloth patches; plain padded trousers, one steel knee guard, worn hide boots",
+"palette": [
+[
+"dented steel",
+"#8f959b"
+],
+[
+"washed blue",
+"#6485a8"
+],
+[
+"butter yellow",
+"#dcc274"
+]
+],
+"kit": "a broad-bladed falchion with a notched edge and a battered triangular knight's shield with flaking plain blue paint",
+"variant": "falchion, battered knight's shield",
+"disposition": "Devoted",
+"before": "A poor wandering knight who guarded villages for free",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "none",
+"restraint": "none",
+"jobPiece": "notched falchion and battered knight's shield",
+"keepsake": "",
+"work": "Gladiator: guards his partner in team bouts and helps fallen opponents up"
+},
+"southerner-man/thrall-two-handed-graceful-1": {
+"kind": "thrall",
+"job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+"id": "thrall-two-handed-graceful-1",
+"name": "Desert sultan thrall",
+"archetypeFamily": "gentleman",
+"twist": "A generous Desert sultan who keeps his jewelled turban and fine manners in captivity and bows to every opponent.",
+"personality": "generous, courteous, dignified, composed",
+"expression": "a calm, courteous half-smile, chin level",
+"face": "a Desert face, fair skin with a light golden tone, long straight black hair half tied back, a short neat black beard, calm grey eyes under fine dark brows, a high-bridged nose, high cheekbones, a noble jaw",
+"body": "hunk",
+"bodyText": "a tall, well-proportioned fair-skinned body, square shoulders, a firm muscular chest, a trim waist, strong swordsman's forearms and long legs",
+"mark": "",
+"heightCm": 187,
+"bulge": "none",
+"clothingFamily": "non-revealing, plain",
+"clothingSubtype": "sultan's brocade kaftan and jewelled turban, southern dress",
+"clothes": "a round pearl-white silk turban pinned at the front with a large emerald and a short white plume; an ankle-length deep-emerald silk kaftan with wide sleeves, its gold brocade borders rubbed thin and a few threads hanging, worn open over a close pearl-white silk under-robe buttoned to the throat, a broad tarnished-gold sash, soft white boots with upturned toes",
+"palette": [
+[
+"deep emerald",
+"#1f6b4f"
+],
+[
+"pearl white",
+"#e6e0d2"
+],
+[
+"tarnished gold",
+"#ad8b45"
+]
+],
+"kit": "a long two-handed shamshir with a slender, deeply curved steel blade and a gilded hilt set with one emerald",
+"variant": "royal two-handed shamshir",
+"heritage": "desert",
+"skin": "fair",
+"dress": "southern",
+"disposition": "Captured noble",
+"before": "A sultan who ruled a rich desert city",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "none",
+"restraint": "none",
+"jobPiece": "a long two-handed shamshir with a gilded hilt",
+"keepsake": "a silver signet ring on a cord round his neck",
+"work": "Gladiator: salutes each opponent, then wins formal duels with long, sweeping cuts"
+},
+"southerner-woman/thrall-holy-1": {
+"kind": "thrall",
+"job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+"id": "thrall-holy-1",
+"name": "Desert sultana thrall",
+"archetypeFamily": "brat",
+"twist": "A spoilt Desert sultana who pouts at her silk cushions, commands the guards with a wink and dazzles rivals with sunlight.",
+"personality": "spoiled, playful, vain, charming",
+"expression": "a smug pout and a sidelong, teasing look",
+"face": "a Desert face, fair skin with a peach glow, a narrow high-bridged nose, large upturned light hazel eyes with long dark lashes, a neat pointed chin, full pouting lips, long rose-gold hair in a half-up knot with curled ends",
+"body": "curvy",
+"bodyText": "an hourglass figure, a full bust, a narrow waist and round hips, long shapely legs, smooth fair skin on her bare arms, shoulders and sides",
+"mark": "",
+"heightCm": 166,
+"clothingFamily": "revealing",
+"clothingSubtype": "midriff bodice with full silk trousers and a jewelled turban, southern dress",
+"clothes": "a small apricot silk turban set with a sun-shaped gold brooch and strings of tiny pearls, her long hair loose below it; a lined turquoise satin bodice with a low neckline and short cap sleeves, ending above a bare midriff; a wide jewelled gold girdle with several stones missing, very full apricot silk trousers slit along the outer legs and gathered at the ankle, turquoise slippers",
+"palette": [
+[
+"turquoise",
+"#2fa3a0"
+],
+[
+"apricot",
+"#eba871"
+],
+[
+"sun gold",
+"#d9ab3f"
+]
+],
+"kit": "a short, gilded curved sword whose blade blazes with sunlight and throws broad golden rays",
+"variant": "sunlit curved sword",
+"heritage": "desert",
+"skin": "fair",
+"dress": "southern",
+"disposition": "Charmer",
+"before": "A sultana who ruled from a sunlit palace",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "none",
+"restraint": "none",
+"jobPiece": "a gilded curved sword shining with sunlight",
+"keepsake": "",
+"work": "Priest: warms the shrine's sick visitors with golden sunlight from her gilded sword"
+},
+"easterner-man/thrall-two-handed-heavy-2": {
+"kind": "thrall",
+"job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
+"id": "thrall-two-handed-heavy-2",
+"name": "Japanese shogun thrall",
+"archetypeFamily": "born leader",
+"twist": "A captured Japanese shogun in a horned lacquered helmet who still outranks every overseer and makes quarrelling men march together.",
+"personality": "commanding, stubborn, fair, plain-spoken",
+"expression": "a hard, level glare with a set jaw",
+"face": "a Japanese face with sun-browned light tan skin, broad high cheekbones, a straight blunt nose and a firm square jaw; bright olive-green single-lidded eyes under thick straight brows; short side-parted dark bronze hair and a short full beard",
+"body": "hunk",
+"bodyText": "broad shoulders, a firm muscular chest and clear abs, strong corded forearms and solid calves, sun-browned light tan skin all over",
+"mark": "",
+"heightCm": 181,
+"bulge": "none",
+"clothingFamily": "armoured, heavy",
+"clothingSubtype": "lacquered samurai armour with a horned helmet, eastern dress",
+"clothes": "a black lacquered helmet with two short gilded horns and a flared neck guard, his face uncovered; a chipped black lacquered cuirass of layered plates laced in crimson silk cord, closed over chest and belly, one great square shoulder guard left and the other torn off, his arms bare; hanging thigh plates with loose lacing, baggy crimson trousers, black shin guards, straw sandals",
+"palette": [
+[
+"black lacquer",
+"#231f22"
+],
+[
+"crimson",
+"#9c2430"
+],
+[
+"old gold",
+"#b8934a"
+]
+],
+"kit": "a huge two-handed iron-studded war club, and a folded iron war fan tucked into his belt",
+"variant": "giant iron-studded war club",
+"heritage": "korean",
+"skin": "tanned",
+"dress": "eastern",
+"disposition": "Defiant",
+"before": "A shogun who lost his last great battle",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "middle",
+"restraint": "A rough dark iron cuff closes round each wrist, the two joined by a long, heavy chain with plenty of slack, and a collar of twisted rawhide cord sits round his neck, its front plain.",
+"jobPiece": "a huge iron-studded war club",
+"keepsake": "",
+"work": "Gladiator: breaks shield lines with his war club and commands the losing side to victory"
+},
+"easterner-woman/thrall-two-handed-graceful-2": {
+"kind": "thrall",
+"job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+"id": "thrall-two-handed-graceful-2",
+"name": "Chinese sword immortal thrall",
+"archetypeFamily": "femme fatale",
+"twist": "An elegant Chinese sword immortal in flowing white robes who smiles from far away while her long sword flies by itself.",
+"personality": "elegant, distant, dangerous, patient",
+"expression": "a slow, knowing smile, eyes half-lowered",
+"face": "a Chinese face, a mature adult woman with pale skin, a soft heart shape, a delicate high-bridged nose and full wine-red lips; long amber eyes with heavy lashes under fine arched brows; blue-black hair in a low side chignon with one long loose lock",
+"body": "curvy",
+"bodyText": "an hourglass figure, pale smooth skin, a full bust, a clear waist, round hips, long legs and a lightly muscled bare midriff",
+"mark": "",
+"heightCm": 165,
+"clothingFamily": "revealing",
+"clothingSubtype": "low-cut immortal's gown with a sheer outer robe, eastern dress",
+"clothes": "a flowing snow-white silk gown with a fitted, lined bodice cut straight and low over the bust, a high silver-blue sash, and layered skirts parted by one slit to mid-thigh; over it a long, sheer ice-blue outer robe with sweeping sleeves, slipped to the elbows to bare her shoulders, its trailing hem frayed; white silk slippers",
+"palette": [
+[
+"snow white",
+"#f4f5f3"
+],
+[
+"ice blue",
+"#b5d0de"
+],
+[
+"silver blue",
+"#7f95ab"
+]
+],
+"kit": "a long, slender two-handed straight sword that hovers and flies by itself, trailing a thin ribbon of pale-blue light",
+"variant": "flying two-handed straight sword",
+"work": "Gladiator: lets her flying sword disarm bold rivals and ends the bout in one stroke",
+"heritage": "chinese",
+"skin": "pale",
+"dress": "eastern",
+"disposition": "Charmer",
+"before": "A sword immortal who lived on a misty peak",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "light",
+"restraint": "A thin hammered iron ring of a collar sits close round her neck, its front smooth and plain all the way round.",
+"jobPiece": "a long flying straight sword",
+"keepsake": "a carved green jade hairpin"
+},
+"easterner-man/thrall-fae-1": {
+"kind": "thrall",
+"job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+"id": "thrall-fae-1",
+"name": "Korean old sword immortal thrall",
+"archetypeFamily": "ancient sage",
+"twist": "A serene old Korean sword immortal who sits beneath his pine while glowing spirits carry his sword through the air.",
+"personality": "wise, serene, patient, kindly",
+"expression": "a faint, peaceful smile with half-closed eyes",
+"face": "a Korean face, handsome and mature, with fair, finely lined skin, high smooth cheekbones, a straight slender nose and calm single-lidded sage-green eyes; long silver hair in a loose low knot, a few strands free at the temples; a soft, short silver beard",
+"body": "mature",
+"bodyText": "mature, upright build, still firm and well-kept, straight shoulders, a flat chest, lean strong forearms and long hands, fair, finely lined skin",
+"mark": "",
+"heightCm": 173,
+"bulge": "none",
+"clothingFamily": "",
+"clothingSubtype": "",
+"clothes": "a broad-brimmed black horsehair hat, sheer and slightly dented, tied under the chin with a plain cord; a long, wide-sleeved robe of undyed white hemp crossed at the chest, tied with a narrow pine-green cord, its elbows patched in pine green and its hem worn to threads; loose white trousers bound at the ankles, flat straw sandals",
+"palette": [
+[
+"undyed white",
+"#e4dfcf"
+],
+[
+"pine green",
+"#41604a"
+],
+[
+"horsehair black",
+"#2b2a28"
+]
+],
+"kit": "a plain old straight sword carried through the air by three hand-sized pine spirits glowing soft green",
+"variant": "sword borne by pine spirits",
+"work": "Priest: sets out pine-seed offerings for the spirits and passes on their quiet advice",
+"heritage": "korean",
+"skin": "fair",
+"dress": "eastern",
+"disposition": "Serene",
+"before": "A sword immortal who lived beneath an ancient pine",
+"clothesKind": "rags",
+"ragsCut": "covered",
+"restraintWeight": "none",
+"restraint": "none",
+"jobPiece": "an old straight sword carried by pine spirits",
+"keepsake": ""
+},
+"easterner-woman/thrall-magic-unorthodox-2": {
+"kind": "thrall",
+"job": "Unorthodox (Magic fighting style of a combat thrall: a gladiator)",
+"id": "thrall-magic-unorthodox-2",
+"name": "Japanese talisman priest thrall",
+"archetypeFamily": "ambitious",
+"twist": "A sly Japanese talisman priest who paints yellow charms, seals ghosts for a fee and befriends only the useful dead.",
+"personality": "sly, ambitious, charming, observant",
+"expression": "a friendly half-smile with keen, measuring eyes",
+"face": "a Japanese face, an adult woman with light tan skin, a heart-shaped face with a firm chin, a short straight nose and a wide, expressive mouth; keen golden-brown upturned eyes under angled brows; dark plum hair in an angled bob with a gold-dyed fringe",
+"body": "curvy",
+"bodyText": "light tan skin, a full bust, a neat waist, round hips, a smooth throat and slim, quick hands",
+"mark": "",
+"heightCm": 159,
+"clothingFamily": "",
+"clothingSubtype": "",
+"clothes": "a snug, sleeveless priest's wrap tunic of faded mustard sackcloth, crossed tightly over the bust and bound at the waist with a wide plum cloth band, its short split skirts ragged at the edges and mended with plum squares; full ink-black trousers gathered below the knee, black cloth wraps on both forearms, spotted with red ink, straw sandals",
+"palette": [
+[
+"faded mustard",
+"#cfa032"
+],
+[
+"plum",
+"#74405f"
+],
+[
+"ink black",
+"#2a2830"
+]
+],
+"kit": "a fan of long yellow paper talismans painted with red ink swirls, several more circling her with glowing edges",
+"variant": "yellow paper talismans",
+"heritage": "japanese",
+"skin": "light tan",
+"dress": "eastern",
+"disposition": "Schemer",
+"before": "A travelling priest who sealed ghosts for a fee",
+"clothesKind": "rags",
+"ragsCut": "fitted",
+"restraintWeight": "middle",
+"restraint": "She wears a rough hide collar tied with cord at the nape, and a rope knotted round each wrist with a long slack length between them.",
+"jobPiece": "a fan of yellow paper talismans",
+"keepsake": "an old bamboo paintbrush tucked behind one ear",
+"work": "Mage: paints sealing talismans that keep the tower's restless ghosts in their jars"
+},
+"southerner-woman/thrall-melee-unorthodox-2": {
+"kind": "thrall",
+"job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+"id": "thrall-melee-unorthodox-2",
+"name": "Desert hypnotist thrall",
+"archetypeFamily": "femme fatale",
+"twist": "A velvet-voiced Desert hypnotist whose crescent pendulum swings on its silk cord until rivals forget they were fighting.",
+"personality": "alluring, composed, clever, dangerous",
+"expression": "a slow, knowing smile, eyes half-lidded",
+"face": "a Desert face, fair skin with a warm golden tint, a slim high-bridged nose, sculpted cheekbones, long golden eyes lined in kohl, tapered dark brows, full wine-red lips, deep burgundy long waves swept over one eye",
+"body": "voluptuous",
+"bodyText": "a very full bust, a soft narrow waist, wide hips and soft strong thighs, fair warm-tinted skin at the waist and leg",
+"mark": "",
+"heightCm": 169,
+"clothingFamily": "revealing",
+"clothingSubtype": "plunging halter gown with a bare back, southern dress",
+"clothes": "a faded indigo velvet gown, close to the hips and flaring to the floor, its firmly lined halter bodice plunging between broad straps, back and arms bare; one great spiral in dull bronze thread winding from the waist down round the skirt, worn away in places; a slit to mid-thigh, a smoke-grey gauze shawl looped over the elbows, a thin bronze chain across her brow, bare feet",
+"palette": [
+[
+"faded indigo",
+"#3a3a78"
+],
+[
+"dull bronze",
+"#94703f"
+],
+[
+"smoke grey",
+"#8a8488"
+]
+],
+"kit": "a polished bronze crescent pendulum with a sharp edge, swinging on a long smoke-grey silk cord",
+"variant": "bladed crescent pendulum",
+"heritage": "desert",
+"skin": "fair",
+"dress": "southern",
+"disposition": "Charmer",
+"before": "A hypnotist who entertained warlords in their tents",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "middle",
+"restraint": "A rough dark iron cuff closes on each wrist, joined by a short chain, and a thin hammered iron ring collar circles her throat, its front smooth and plain all the way round.",
+"jobPiece": "a crescent pendulum on a silk cord",
+"keepsake": "",
+"work": "Gladiator: lulls rivals with her swinging crescent, then snares their sword arms with its cord"
+},
+"dragonkin-man/thrall-blood-1": {
+"kind": "thrall",
+"job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+"id": "thrall-blood-1",
+"name": "Dragonkin hypnotist thrall",
+"archetypeFamily": "lecher",
+"twist": "A slow-smiling dragonkin hypnotist with hooded eyes who spins a crimson pendulum and says only one soft word: sleep.",
+"personality": "confident, flirtatious, unhurried, warm",
+"expression": "a slow smile showing one gold fang, eyes hooded",
+"face": "a sleek, handsome adult dragon face with deep wine-red scales, a blush-cream lower jaw and throat, a long, smooth, straight snout, one gold fang and half-lidded gold eyes; polished black dragon horns laid close to the skull; smooth sides to his head, no ears; long sleek black hair tied low",
+"body": "hunk",
+"bodyText": "tall, well-cut hunk build with a full scaled chest, defined abs and a narrow waist; deep wine-red scales, a blush-cream chest and belly, a long wine-red tail ending in a black fur tuft",
+"mark": "fang or ear: one gold fang that shows when he smiles",
+"heightCm": 186,
+"bulge": "none",
+"clothingFamily": "revealing",
+"clothingSubtype": "open chest, satin lounging robe with a shawl collar",
+"clothes": "a knee-length dull-burgundy satin lounging robe with a deep ivory shawl collar, hanging open to the waist over his bare scaled chest and abs, ivory spirals turning round its wide cuffs and scuffed hem, one shoulder seam split; a flat ivory silk sash, close soft-black hose worn thin at the knees, black velvet slippers",
+"palette": [
+[
+"dull burgundy",
+"#743a45"
+],
+[
+"faded ivory",
+"#e3d7bc"
+],
+[
+"soft black",
+"#38343a"
+]
+],
+"kit": "a teardrop pendulum of glowing crimson crystal on a fine black chain, sending slow red rings of light through the air",
+"variant": "crimson crystal pendulum",
+"disposition": "Charmer",
+"before": "A hypnotist in the parlours of a harbour city",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "middle",
+"restraint": "A slim iron manacle on each wrist, the two joined by a long chain hanging low before his bare abs, and a thin hammered iron collar, its front smooth and plain all the way round.",
+"jobPiece": "a crimson pendulum on a fine chain",
+"keepsake": "",
+"work": "Mage: soothes wild enchanted beasts to sleep with his crimson pendulum before spells are cast"
+},
+"westerner-man/thrall-dark-1": {
+"kind": "thrall",
+"job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+"id": "thrall-dark-1",
+"name": "European phantom thief thrall",
+"archetypeFamily": "sly rogue",
+"twist": "A flamboyant European phantom thief in a top hat who sends calling cards first and lets his shadow take the jewels.",
+"personality": "flamboyant, smooth, cunning, observant",
+"expression": "a pleasant closed-lip smile with watchful, narrowed eyes",
+"face": "a European face with fair skin, a slim pointed chin, a long fine nose, hollow cheeks and a clean-shaven jaw; dark-brown hair in a long fringe swept to one side, short at the back; thin arched brows; narrow yellow-green eyes",
+"body": "lean",
+"bodyText": "lean, wiry build with a flat hard stomach, narrow hips, long limbs and corded forearms; fair skin at the throat and hands",
+"mark": "",
+"heightCm": 175,
+"bulge": "none",
+"clothingFamily": "costume",
+"clothingSubtype": "phantom thief",
+"clothes": "a low blackberry silk top hat with a crushed edge and a white half mask over one eye; a sweeping white satin cape, lined in blackberry, its hem grey with dust and torn at one corner; a trim blackberry velvet tailcoat over a dull-lime waistcoat and an open-necked white shirt, tight white breeches, tall black hide boots, one white glove",
+"palette": [
+[
+"satin white",
+"#ebe8e4"
+],
+[
+"blackberry",
+"#43304f"
+],
+[
+"dull lime",
+"#9da35a"
+]
+],
+"kit": "a fan of blank black-edged calling cards, and two long, grasping shadow hands reaching out from under his cape",
+"variant": "calling cards, shadow hands",
+"heritage": "european",
+"skin": "fair",
+"dress": "western",
+"disposition": "Schemer",
+"before": "A phantom thief who robbed the richest town houses",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "middle",
+"restraint": "A dark iron manacle closes on each wrist, the two joined by a short chain, and a thin rawhide collar sits on his neck, its front smooth and plain all the way round.",
+"jobPiece": "a fan of blank calling cards",
+"keepsake": "",
+"work": "Mage: sends shadow hands to fetch spell books from the highest shelves"
+},
+"westerner-man/thrall-dual-wield-1": {
+"kind": "thrall",
+"job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+"id": "thrall-dual-wield-1",
+"name": "European masked avenger thrall",
+"archetypeFamily": "lecher",
+"twist": "A dashing European masked avenger who flirts as a harmless fencing tutor by day and humbles tyrants with his rapier by night.",
+"personality": "flirtatious, daring, warm, confident",
+"expression": "a slow, inviting half-smile, one brow raised, cheeks lightly flushed",
+"face": "a European face, fair skin, wavy auburn hair tied loosely at the nape with a few strands falling by the cheeks, a neat pointed auburn beard and slim moustache, a long elegant nose, high cheekbones, playful heavy-lidded green eyes",
+"body": "hunk",
+"bodyText": "a fencer's trim, athletic muscle, a firm defined chest, tight abs, strong shoulders and hard thighs, fair skin",
+"mark": "",
+"heightCm": 181,
+"bulge": "large",
+"clothingFamily": "revealing",
+"clothingSubtype": "open chest, masked avenger's shirt and cape",
+"clothes": "a black cloth mask across the eyes and a flat, wide-brimmed black hat; a loose black silk shirt open to the waist over his bare chest and abs, its sleeves pushed up the forearms and one cuff torn; a long black cape lined in faded plum, thrown back behind both shoulders; tight worn-cream breeches with one mended knee, scuffed black hide knee boots",
+"palette": [
+[
+"night black",
+"#26242b"
+],
+[
+"worn cream",
+"#dccfb2"
+],
+[
+"faded plum",
+"#7a4a6c"
+]
+],
+"kit": "a slim rapier with a swept brass hilt and a matching parrying dagger with long crossguards",
+"variant": "rapier and parrying dagger",
+"heritage": "european",
+"skin": "fair",
+"dress": "western",
+"disposition": "Charmer",
+"before": "A fencing tutor who fought tyrants behind a mask",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "middle",
+"restraint": "A rough iron manacle on each wrist, the two joined by a long slack chain, and a thin hammered iron collar round his bare neck, its front plain all the way round.",
+"jobPiece": "a rapier and a parrying dagger",
+"keepsake": "a pale pink silk ribbon tied round the left forearm just above the manacle",
+"lowerGarment": "tight worn-cream breeches",
+"work": "Gladiator: disarms rivals with his parrying dagger, then offers them a charming bow"
+},
+"southerner-man/thrall-weapon-and-shield-2": {
+"kind": "thrall",
+"job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+"id": "thrall-weapon-and-shield-2",
+"name": "Mediterranean hoplite thrall",
+"archetypeFamily": "brainwashed",
+"twist": "A stern, disciplined Mediterranean hoplite in a crested bronze helmet who holds his place in line even when standing alone.",
+"personality": "obedient, stern, disciplined, tireless",
+"expression": "a blank, unblinking stare straight ahead",
+"face": "a Mediterranean face, tanned golden-brown skin, black hair pulled back into one long tight braid, blank light brown eyes under straight heavy brows, a high-bridged nose, hard cheekbones, a closed firm mouth, a square clean-shaven jaw",
+"body": "bara",
+"bodyText": "a massive tanned body, very broad shoulders, a huge sculpted chest, hard deep-cut abs, thick arms, strong veined tanned hands and powerful thighs",
+"mark": "",
+"heightCm": 186,
+"bulge": "none",
+"clothingFamily": "armoured, heavy",
+"clothingSubtype": "moulded bronze cuirass and crested helmet, southern dress",
+"clothes": "a bronze helmet with an open face, cheek guards and a short, ragged teal horsehair crest; a scuffed bronze cuirass moulded to his huge chest and abs, closed at the sides, with a fringe of stiffened linen strips at the hips; a short sand-linen tunic beneath, his thick arms and thighs bare, dented bronze shin guards, worn hide sandals",
+"palette": [
+[
+"aged bronze",
+"#a9763c"
+],
+[
+"sand linen",
+"#d8c8a2"
+],
+[
+"faded teal",
+"#3f7577"
+]
+],
+"kit": "a stout thrusting spear with a leaf-shaped iron head and a great round bronze shield with a plain, dented face",
+"variant": "spear and great round shield",
+"heritage": "desert",
+"skin": "tanned",
+"dress": "southern",
+"disposition": "Blind loyalty",
+"before": "A front-line hoplite who defended a coastal city",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "none",
+"restraint": "none",
+"jobPiece": "thrusting spear and great round bronze shield",
+"keepsake": "",
+"work": "Gladiator: advances behind his shield on command and stops the instant he is told"
+},
+"northerner-man/thrall-magic-unorthodox-2": {
+"kind": "thrall",
+"job": "Unorthodox (Magic fighting style of a combat thrall: a gladiator)",
+"id": "thrall-magic-unorthodox-2",
+"name": "Slavic wild mage thrall",
+"archetypeFamily": "genki",
+"twist": "A bubbly Slavic wild mage with singed hair who never knows what his spells will do and applauds every explosion.",
+"personality": "bubbly, playful, reckless, warm",
+"expression": "a big, open-mouthed laugh with bright eyes",
+"face": "a cheerful, handsome adult Slavic face with rosy fair skin, freckles across the nose, wide cheekbones, full cheeks, a broad upturned nose and deep dimples; laughing blue-green eyes; bouncy light-ginger curls and a short, neat ginger beard",
+"body": "musclegut",
+"bodyText": "big muscles with a big round belly, thick arms and sturdy thighs, rosy freckled fair skin with light ginger hair on the chest",
+"mark": "",
+"heightCm": 180,
+"bulge": "large",
+"clothingFamily": "revealing",
+"clothingSubtype": "open chest, scorched patchwork mage's jacket, northern dress",
+"clothes": "a short, waist-length mage's jacket pieced from poppy-red, sky-blue and sunflower cloth, embroidered with crooked stars, hanging open over his bare chest and big round belly, its edges singed brown, small burn holes across the back and one sleeve scorched off at the elbow; snug dull-sunflower wool trousers with a plain flat waistband, mismatched ankle boots, one red and one blue",
+"palette": [
+[
+"poppy red",
+"#d0503a"
+],
+[
+"dull sunflower",
+"#c79f45"
+],
+[
+"sky blue",
+"#6fa9cf"
+]
+],
+"kit": "a crooked, smoking wooden wand that bursts into coloured sparks, flowers and small fireballs all at once",
+"variant": "misfiring wild magic",
+"heritage": "slavic",
+"skin": "fair, rosy",
+"dress": "northern",
+"bodyHair": "light",
+"disposition": "Dramatic",
+"before": "A wild mage who toured the winter fairs",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "very light",
+"restraint": "A simple cord with a small blank wooden tag is tied round his left wrist.",
+"jobPiece": "a crooked, smoking wooden wand",
+"keepsake": "",
+"lowerGarment": "snug dull-sunflower wool trousers with a plain flat waistband",
+"work": "Mage: tests unknown spells behind a thick stone screen and cheers whatever comes out"
+}
+}

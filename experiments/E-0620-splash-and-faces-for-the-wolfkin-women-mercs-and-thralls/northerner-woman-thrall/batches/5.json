@@ -41,23 +41,24 @@
  },
  {
   "id": "thrall-artistry-5",
-  "plan": "Ringing on serenely while the masters' dinner erupts",
-  "kind": "attitude",
-  "shape": "power stance",
-  "low": false,
-  "eyes": "away",
-  "pose": "She stands ringing her raised handbells, smiling faintly while masters throw food behind her, her face to the viewer, eyes gazing past into nothing.",
-  "place": "In the evening, beside the high table in the masters' candlelit banquet hall.",
-  "out": "a long loose faded white gown falling straight to the ankles, sky-blue yoke, small round collar, full long sleeves with sky-blue cuffs, bronze buttons, white slippers",
-  "res": "a thin white cord tied round her left wrist, its long end knotted to the master's chair",
-  "kit": "a pair of dull bronze handbells with wooden handles",
+  "plan": "Nobody told her how many birds to stitch",
+  "kind": "quiet",
+  "shape": "sit",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "She sits stitching amid heaps of white linen covered in identical crimson birds, smiling blankly, her glazed eyes on the viewer.",
+  "place": "By candlelight, in a locked tower workroom with one small barred window.",
+  "out": "a long loose faded-white court gown closed to the neck, falling straight to the ankles, with a pale sky-blue yoke, small round collar, long full sleeves in sky-blue cuffs, bands of dull crimson flowers and birds, a round pincushion at one wrist, worn white slippers",
+  "res": "a thin white cord tied round her left wrist",
+  "kit": "a round embroidery hoop, a needle trailing crimson thread",
   "look": "porcelain-fair skin, pale gold hair in a smooth collar-length pageboy cut with a straight fringe, unfocused light blue eyes, pale rose lips",
   "faces": [
-   "faint smile, eyes on nothing",
-   "smiling, head tipped as if listening",
-   "smile turned upside down, eyes vacant",
-   "smile gone lopsided, one eye wider"
-  ]
+   "faint smile, eyes seeing nothing",
+   "placid smile, a shade brighter",
+   "tiny puzzled crease, still smiling",
+   "smile frozen, pale brows raised"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-athletics-5",

@@ -141,43 +141,45 @@
  },
  {
   "id": "thrall-fae-2",
-  "plan": "The champion's axe stuck fast in his honey shield",
-  "kind": "attitude",
-  "shape": "brace or block",
-  "low": false,
+  "plan": "Tethered like his goats, and just as content",
+  "kind": "quiet",
+  "shape": "lie",
+  "low": true,
   "eyes": "viewer",
-  "pose": "He holds his honeycomb shield against a big gladiator's axe stuck in stringy honey, his contented face turned to the viewer, eyes on the viewer.",
-  "place": "On a warm evening, in a small torchlit fighting pit with wooden walls.",
-  "out": "a loose sleeveless washed-amber sackcloth smock torn low at the neck, open sides held by faded-clover cloth ties, baggy bark-brown mid-calf trousers with a clover knee patch, bare feet",
-  "res": "a single thin braided cord tied round his left ankle",
-  "kit": "a glowing honeycomb shield, three fairies riding plump bees",
-  "look": "a red-brown tiger with dark brow stripes, cream muzzle, chest and belly, loose light-brown locks to the shoulders with two wooden beads, clear grey eyes",
+  "pose": "He lies back on his sleeping goats, ankle tethered like theirs, smiling drowsily while fairies hover, his eyes on the viewer.",
+  "place": "On a warm afternoon, in a flowery pasture inside the hold's high walls.",
+  "out": "a worn, loose, sleeveless smock of shaggy cream goat-hair wool to the hips, neck torn low, both sides open and held by one faded-clover cloth tie each, baggy moss-green trousers with a clover patch on one knee, frayed at mid-calf, bare feet",
+  "res": "a single thin braided cord round his left ankle, tied to a wooden tether post",
+  "kit": "a clover-twined wooden crook, three tiny glowing meadow fairies",
+  "look": "tiger with soft red-brown fur, dark stripes, cream muzzle, chest and belly, loose light-brown locks to the shoulders with two wooden beads, clear grey eyes",
   "faces": [
-   "soft smile, relaxed eyes",
-   "licking honey, eyes closed",
-   "disappointed sigh, ears drooping",
-   "round mouth, delighted eyes"
-  ]
+   "sleepy eyes, contented muzzle",
+   "soft smile, eyes slowly closing",
+   "gentle frown, ears turned sideways",
+   "half-awake blink, ears popping up"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-faith-2",
-  "plan": "Straightening a dead champion's helmet, unimpressed",
-  "kind": "quiet",
-  "shape": "work with the hands",
+  "plan": "Full-length prayer over the porridge while everyone starves",
+  "kind": "attitude",
+  "shape": "side swing",
   "low": false,
   "eyes": "viewer",
-  "pose": "He straightens a dusty helmet on a shelf, his glowing casket tucked under one arm, his flat face turned to the viewer, eyes on the viewer.",
-  "place": "By candlelight, in a locked cellar lined with dead gladiators' dented armour.",
-  "out": "a wide dust-brown sackcloth poncho-robe falling from shoulders to shins, a flat faded-wine neckband, baggy long sleeves with cobweb-grey elbow patches, a frayed wax-spotted hem, soft cobweb-grey cloth shoes",
-  "res": "a thin hammered dark iron collar with a smooth plain front",
-  "kit": "a small iron-bound relic casket trailing smoky grey light",
-  "look": "an orange tiger with dull copper fur, faded dark stripes, grey-white muzzle, straight nose, sleek crown without head hair, half-lidded olive eyes",
+  "pose": "He swings his smoking censer over the great porridge pot as hungry thralls wait, utterly unimpressed, his half-lidded eyes on the viewer",
+  "place": "On a grey morning, in the thralls' low-beamed mess hall with long rough tables.",
+  "out": "a ragged loose monk's habit of coarse oatmeal wool falling to the ankles, wide long sleeves, a deep hood folded behind the shoulders, a long walnut-brown panel front and back, a thick knotted rope belt, elbow patches, rope sandals",
+  "res": "a thin hammered dark iron collar round his neck, its front smooth and plain",
+  "kit": "a small pierced iron censer on a chain, pouring grey incense",
+  "look": "an orange tiger with dull copper fur, faded dark stripes, grey-white muzzle, chest and belly, half-lidded olive eyes, rounded ears",
   "faces": [
-   "flat half-lidded look",
-   "one dry whisker twitch",
-   "slow stare, nostrils flared",
-   "both brows barely up"
-  ]
+   "flat half-lidded look, brow raised",
+   "one whisker lifted, eyes flat",
+   "slow sigh, ears turned sideways",
+   "both eyes actually fully open"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-fire-2",
@@ -581,23 +583,24 @@
  },
  {
   "id": "thrall-firearm-2",
-  "plan": "Nobody said \"at ease\", so the snow piles up",
+  "plan": "Inspecting one silver bullet before the morning shoot",
   "kind": "attitude",
   "shape": "power stance",
   "low": false,
   "eyes": "viewer",
-  "pose": "He stands at perfect attention, rifle upright at his side, thick snow heaped on his head and shoulders, composed eyes on the viewer.",
-  "place": "At blue dusk, after heavy snowfall, in the empty drill yard outside the thralls' barracks.",
-  "out": "a straight sky-grey homespun tunic to mid-thigh, high neck tied closed, long sleeves with dull-orange elbow patches, a flat dull-orange cloth belt, chalk-white trousers, a brass button on a cord, grey cloth shoes",
+  "pose": "He stands perfectly straight, rifle at his shoulder, holding one silver bullet up to inspect, his stern eyes on the viewer.",
+  "place": "Before dawn, in a barred cell beside the shooting yard, lantern lit, fog outside.",
+  "out": "a tall flat-topped umber felt hat with a square pewter buckle, a worn, patched, long-sleeved dark-umber sackcloth coat falling to the calves, buttoned to the throat, a square chalk-white linen collar, a belt of silver bullets and two wooden stakes, umber trousers, cloth shoes",
   "res": "a slim plain iron collar locked round his neck over the cloth",
-  "kit": "a short flintlock hunting rifle and small powder horn",
-  "look": "a snow leopard with cool grey fur, neat black rosettes, a pale grey muzzle, white chin, chest and belly, short sleek crown fur, steel-blue eyes",
+  "kit": "a short flintlock hunting rifle, a polished silver bullet",
+  "look": "snow leopard with cool grey fur and black rosettes, white chin, pale chest and belly, charcoal nose, small rounded ears, steel-blue eyes, no head hair",
   "faces": [
-   "level gaze, mouth firmly closed",
-   "chin up, proud tiny smile",
-   "jaw set, whiskers rigid",
-   "one blink, ears snap forward"
-  ]
+   "mouth shut, attentive level stare",
+   "small proud nod, whiskers lifting",
+   "eyes narrowed under hat brim",
+   "ears upright, pupils suddenly huge"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-frost-2",
@@ -641,23 +644,24 @@
  },
  {
   "id": "thrall-melee-unorthodox-1",
-  "plan": "His wrist plank makes a fine drinks tray",
-  "kind": "attitude",
-  "shape": "walk",
+  "plan": "Swinging out of the masters' vault with a golden idol",
+  "kind": "movement",
+  "shape": "leap",
   "low": false,
   "eyes": "viewer",
-  "pose": "He struts between the tables, foaming ale mugs balanced on the plank that locks his wrists, grinning crookedly, eyes on the viewer.",
-  "place": "On a rowdy evening, in the guards' low-beamed drinking hall.",
-  "out": "a salt-grey linen shirt torn open to the waist, its sleeves shredded to the elbow, dull-yellow canvas trousers rolled to mid-calf with a tar-brown knee stain, a tar-brown rope belt knotted at the hip, bare paws",
-  "res": "both forearms locked through two holes in one short thick wooden plank, open hands beyond it, a rawhide cord collar",
-  "kit": "mugs on the plank, a roped grappling hook at hip",
-  "look": "a puma with plain tan fur, white muzzle edged dark brown, pale chest and belly, tousled sandy-brown hair, sea-green eyes, a ring in his right ear",
+  "pose": "He swings on his grappling rope, hugging a golden idol to his bare chest, grinning crookedly, eyes on the viewer.",
+  "place": "By lantern light, in the masters' stone treasure vault, guards shouting behind bars.",
+  "out": "a ragged sleeveless faded-teal waistcoat hanging open over his bare chest, a slanting strap of small tool pockets, dust-brown canvas trousers torn at mid-calf with a knee patch, a wide rope belt with a tin lantern and a bulging sack, bare paws",
+  "res": "a rough rawhide cord collar, and a heavy iron cuff on each wrist joined by a long slack chain",
+  "kit": "a three-pronged grappling hook on a rope, a golden idol",
+  "look": "puma with smooth tan fur, pale tan chest and belly, white muzzle edged dark brown, tousled sandy-brown hair, sea-green eyes, small ring in the right ear",
   "faces": [
-   "crooked grin, one brow up",
-   "wink, tongue between teeth",
-   "grin turned thin, ears back",
-   "both brows up, sheepish grin"
-  ]
+   "one brow up, sly half-grin",
+   "crooked grin, ears perked",
+   "tight grin, ears flattened",
+   "whiskers stiff, sheepish wide eyes"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-natural-weapons-1",
@@ -681,23 +685,24 @@
  },
  {
   "id": "thrall-polearm-2",
-  "plan": "Guarding the thralls' one small pie like royal treasure",
+  "plan": "The reaper walks slowly out of the opening gate",
   "kind": "attitude",
-  "shape": "power stance",
+  "shape": "walk",
   "low": false,
   "eyes": "viewer",
-  "pose": "He stands guard before one small steaming pie on a stool, bardiche upright, hungry guards hovering behind, his calm eyes on the viewer.",
-  "place": "On a cold noon, beside the brick oven in the thralls' low stone cookhouse.",
-  "out": "a knee-length closed armour coat of dull-steel splints, buckled shut from collar to waist with rust-brown straps, thick faded-indigo padded sleeves, faded-indigo trousers, a small brass key on a cord, heavy rust-brown boots",
-  "res": "a broad flat smooth iron collar, and dark iron wrist manacles joined by a long hanging chain",
-  "kit": "a broad-bladed bardiche on a thick dark shaft",
-  "look": "a white tiger with snow-white fur on face, chest and belly, bold black stripes, a pale pink nose, short sleek crown fur, still ice-blue eyes",
+  "pose": "He walks slowly out through the rising gate, great scythe on his shoulder, chain swinging, his face calm, his eyes on the viewer",
+  "place": "On a freezing foggy morning, under the raised iron gate of the arena.",
+  "out": "a huge torn black wool hood and shoulder cloak falling to the knee, a closed coat of long black-iron splints shut over chest and belly, spiked iron forearm guards, a rust-red cloth belt, thick black trousers, iron-plated boots",
+  "res": "a dark iron manacle on each wrist joined by a long hanging chain, and a plain broad flat iron collar",
+  "kit": "a massive great scythe with a broad, notched blade",
+  "look": "a white tiger with snow-white fur, bold black stripes on brow and cheeks, white muzzle, pale pink nose, ice-blue eyes, a small old brass key on a cord",
   "faces": [
-   "lids half lowered, jaw relaxed",
-   "eyes gently closed, ears loose",
-   "chin dips, stare turns icy",
-   "head draws back, nostrils wide"
-  ]
+   "still ice-blue stare, mouth shut",
+   "slow blink, whiskers easing",
+   "ears flat, one fang showing",
+   "ears upright, pupils huge"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-throwing-1",

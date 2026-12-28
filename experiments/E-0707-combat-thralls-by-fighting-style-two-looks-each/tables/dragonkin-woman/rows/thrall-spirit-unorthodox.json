@@ -4,9 +4,9 @@
   "group": "thrall-spirit-unorthodox",
   "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-spirit-unorthodox-1",
-  "name": "Dragonkin shadow-puppeteer thrall",
+  "name": "Dragonkin bookbinder thrall",
   "archetypeFamily": "otaku / NEET",
-  "twist": "Bashful with people, this dragonkin shadow-puppet maker talks happily for hours about old plays and their heroes.",
+  "twist": "A bashful dragonkin bookbinder whose haunted pages flutter up to defend her, and who talks for hours about old heroes.",
   "personality": "bashful, imaginative, knowledgeable, warm-hearted",
   "expression": "a timid, lopsided smile with an eager gleam behind her spectacles",
   "face": "a narrow, fine-boned adult face with pale sallow skin, a pointed chin, a long straight nose and thin, soft lips; large golden-brown eyes with slit pupils behind round spectacles; long, straight ink-black hair half hiding one eye; slender ochre horns curving back",
@@ -16,32 +16,32 @@
   "heightCm": 179,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a boxy, calf-length coat pieced from faded ink-blue theatre curtain, tied shut down the front with paper-cream tapes, its square patches in different blues and its sleeves hanging past the wrists; a thick lamplight-ochre scarf wound round the neck, loose cream trousers with frayed cuffs and soft cloth shoes; only the face and fingertips show",
+  "clothes": "a boxy, calf-length work coat pieced from scraps of moss-green binding cloth, sewn with thick parchment-coloured thread in neat rows like a book's spine and tied shut with parchment ribbons, sleeves hanging past the wrists, a thick burgundy scarf wound round the neck, loose parchment trousers with glue-stained knees, soft cloth shoes",
   "palette": [
    [
-    "faded ink blue",
-    "#46506e"
+    "moss green",
+    "#5f6e46"
    ],
    [
-    "lamplight ochre",
-    "#c1994f"
+    "parchment",
+    "#dccfac"
    ],
    [
-    "paper cream",
-    "#d9cdb0"
+    "burgundy",
+    "#6e2a3c"
    ]
   ],
-  "kit": "a handful of small, flat, cut-hide shadow puppets on thin rods, moved by wisps of pale ghost light",
-  "variant": "haunted shadow puppets",
+  "kit": "an old half-bound book with a burgundy cover, its loose haunted pages fluttering round it in pale ghost light",
+  "variant": "haunted book pages",
   "disposition": "Shy",
-  "before": "A shadow-puppet maker with a small lantern theatre",
+  "before": "A bookbinder with a small shop full of old tales",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "small haunted shadow puppets",
-  "keepsake": "a small brass puppet pin",
-  "work": "Priest: tells worshippers the old spirit tales with shadow puppets and altar light"
+  "jobPiece": "a half-bound book with haunted pages",
+  "keepsake": "a smooth bone paper-folder on a cord round her neck",
+  "work": "Priest: mends the shrine's old prayer books and reads the spirit tales aloud to worshippers"
  },
  {
   "kind": "thrall",

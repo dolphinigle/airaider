@@ -229,22 +229,23 @@
  },
  {
   "id": "weapon-and-shield-3",
-  "plan": "Tripped into spilled camel feed, shield stopping every arrow",
-  "kind": "attitude",
-  "shape": "sit",
-  "low": true,
+  "plan": "Tripping over her scabbard, still stopping the blow",
+  "kind": "movement",
+  "shape": "brace or block",
+  "low": false,
   "eyes": "viewer",
-  "pose": "She sits where she tripped in spilled camel feed, raised shield bristling with arrows, smiling nervously, her face and eyes on the viewer.",
-  "place": "On a bright, dusty morning, at a ruined stone way station on a trade road.",
-  "out": "a knee-length short-sleeved coat of ink-black scales edged in saffron gold, closed over chest and belly, saffron sash, loose coral-pink trousers, black leather boots and bracers",
-  "kit": "a curved shamshir and a round spiked steel shield",
-  "look": "sun-tanned skin, long brown hair in a loose side braid with escaping strands, soft brown eyes, slender aquiline nose, small mole under one eye",
+  "pose": "She trips over her long scabbard yet throws up her sun shield, stopping a giant mace in sparks, smiling nervously, eyes on the viewer.",
+  "place": "On a hot, clear day, on a muddy tournament field with wooden fences.",
+  "out": "a closed dented steel breastplate, shut over chest and belly, one oversized scratched shoulder plate, short-sleeved mail shirt, sun-faded saffron surcoat with coral-pink patches and frayed knee-length split hem, wide leather belt with too-long scabbard, loose cream trousers, mismatched knee plates, scuffed brown boots",
+  "kit": "a curved shamshir, a dented round shield with saffron sun",
+  "look": "a Desert woman, sun-tanned skin, long brown hair in a loose side braid with escaping strands, soft brown eyes, small mole under one eye",
   "faces": [
-   "looking down, watching her feet",
-   "amazed at herself, small crooked grin",
-   "worry gone, brows perfectly straight",
-   "mid-stumble, eyes shut, mouth square"
-  ]
+   "a nervous little smile",
+   "a relieved, teary beam",
+   "wobbly lip, worried brows, determined",
+   "a squeak, eyes enormous"
+  ],
+  "ears": ""
  },
  {
   "id": "animal-handling-3",

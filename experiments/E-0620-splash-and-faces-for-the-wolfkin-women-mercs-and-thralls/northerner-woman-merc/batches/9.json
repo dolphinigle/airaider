@@ -381,22 +381,23 @@
  },
  {
   "id": "smithing-5",
-  "plan": "Smashing a clay mould to free a cowbell",
+  "plan": "Singing as the glowing iron pours",
   "kind": "movement",
-  "shape": "kneel or crouch",
-  "low": true,
+  "shape": "work with the hands",
+  "low": false,
   "eyes": "viewer",
-  "pose": "She kneels and smashes open a clay mould with her hammer, shards bursting off a gleaming new cowbell, laughing, eyes on the viewer.",
-  "place": "On a bright, breezy morning, in an open-sided bell foundry beside a cow pasture.",
-  "out": "a very short sleeveless alpine-green wool smock laced at both sides with cherry-pink cord, fitted cherry-pink wool shorts, a broad bronze-brown leather tool belt, matching wristbands and ankle boots",
-  "kit": "a small hammer and bronze cowbells on a leather strap",
-  "look": "fair skin, rosy cheeks, deep dimples, a fluffy halo of bright blond curls touching the shoulders, laughing bright blue eyes, an upturned nose",
+  "pose": "She tips her long ladle, pouring a blazing stream of molten iron into the moulds amid flying sparks, singing and grinning, eyes on the viewer.",
+  "place": "At night, in a brick smelting house beside a roaring stone furnace.",
+  "out": "a short sleeveless soot-black leather vest laced firmly shut up the front and ending above the navel, fitted cherry-pink wool shorts, broad dark tool belt with iron buckle, one long heavy leather glove, molten-orange neck kerchief, thick leather shin guards, sturdy black boots, bare midriff and thighs",
+  "kit": "a long iron ladle of glowing metal, heavy furnace tongs",
+  "look": "a Nordic woman, fair skin, rosy dimpled cheeks, bright blond hair in a fluffy halo of curls just touching the shoulders, bright blue eyes",
   "faces": [
-   "a bright, dimpled grin",
-   "a roaring, head-back laugh",
-   "puffed cheeks, stormy pout",
-   "round eyes, delighted open mouth"
-  ]
+   "a bright, dimpled smile",
+   "head back, roaring with laughter",
+   "cheeks red, lips in a pout",
+   "a delighted, dimpled gasp"
+  ],
+  "ears": ""
  },
  {
   "id": "tailoring-4",

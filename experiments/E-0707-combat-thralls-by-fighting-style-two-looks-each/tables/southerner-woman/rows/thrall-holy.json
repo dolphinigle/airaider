@@ -4,9 +4,9 @@
   "group": "thrall-holy",
   "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-holy-1",
-  "name": "Desert sun-temple favourite thrall",
+  "name": "Desert sultana thrall",
   "archetypeFamily": "brat",
-  "twist": "A pampered Desert sun-temple favourite who pouts, preens and wins the guards over with a wink.",
+  "twist": "A spoilt Desert sultana who pouts at her silk cushions, commands the guards with a wink and dazzles rivals with sunlight.",
   "personality": "spoiled, playful, vain, charming",
   "expression": "a smug pout and a sidelong, teasing look",
   "face": "a Desert face, fair skin with a peach glow, a narrow high-bridged nose, large upturned light hazel eyes with long dark lashes, a neat pointed chin, full pouting lips, long rose-gold hair in a half-up knot with curled ends",
@@ -15,36 +15,36 @@
   "mark": "",
   "heightCm": 166,
   "clothingFamily": "revealing",
-  "clothingSubtype": "an open-sided tabard over a band and trousers",
-  "clothes": "a floor-length temple tabard of worn white cotton, its front and back panels joined only by broad shoulder straps and a dusty-peach sash, both sides bare from armpit to hip, a sunburst in thinning gold embroidery across the chest, over a snug peach band and loose white trousers, flat sandals",
+  "clothingSubtype": "midriff bodice with full silk trousers and a jewelled turban, southern dress",
+  "clothes": "a small apricot silk turban set with a sun-shaped gold brooch and strings of tiny pearls, her long hair loose below it; a lined turquoise satin bodice with a low neckline and short cap sleeves, ending above a bare midriff; a wide jewelled gold girdle with several stones missing, very full apricot silk trousers slit along the outer legs and gathered at the ankle, turquoise slippers",
   "palette": [
    [
-    "worn white",
-    "#e3dcc8"
+    "turquoise",
+    "#2fa3a0"
    ],
    [
-    "faded sun gold",
-    "#d0a646"
+    "apricot",
+    "#eba871"
    ],
    [
-    "dusty peach",
-    "#d3a083"
+    "sun gold",
+    "#d9ab3f"
    ]
   ],
-  "kit": "a gilded hand fan that spreads broad golden sun rays as blades and shields",
-  "variant": "sun-ray hand fan",
+  "kit": "a short, gilded curved sword whose blade blazes with sunlight and throws broad golden rays",
+  "variant": "sunlit curved sword",
   "heritage": "desert",
   "skin": "fair",
   "dress": "southern",
   "disposition": "Charmer",
-  "before": "A temple favourite who opened the sun festivals",
+  "before": "A sultana who ruled from a sunlit palace",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a gilded hand fan",
+  "jobPiece": "a gilded curved sword shining with sunlight",
   "keepsake": "",
-  "work": "Priest: lights the shrine's morning lamps with golden sunlight from her fan"
+  "work": "Priest: warms the shrine's sick visitors with golden sunlight from her gilded sword"
  },
  {
   "kind": "thrall",

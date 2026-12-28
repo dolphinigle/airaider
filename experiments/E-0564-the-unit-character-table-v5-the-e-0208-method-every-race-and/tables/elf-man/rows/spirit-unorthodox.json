@@ -115,9 +115,9 @@
   "group": "spirit-unorthodox",
   "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
   "id": "spirit-unorthodox-4",
-  "name": "Elf spirit puppeteer",
+  "name": "Elf sneering quartermaster",
   "archetypeFamily": "bishop cynic",
-  "twist": "A sneering elf puppeteer whose small spirit marionettes fight for him while he mocks the crowd.",
+  "twist": "A sneering elf quartermaster whose bound spirits hurl spare blades at the enemy while he mocks their footwork.",
   "personality": "scornful, sharp-tongued, proud, clever",
   "expression": "a lopsided sneer with one brow raised and amused, half-lidded eyes",
   "face": "pointed elf ears with small gold cuffs, smooth brown skin, a striking adult face with high sharp cheekbones, a long straight nose, a narrow clean-shaven jaw and thin arched brows, glittering gold eyes, long sleek dark violet hair drawn back tight from the brow into a smooth high tail falling past the shoulder blades",
@@ -127,24 +127,24 @@
   "heightCm": 186,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "full plate, puppeteer's plate with ball joints like a marionette",
-  "clothes": "bitter-teal enamelled full plate covering him from neck to foot and built like a marionette, with large round smoke-black steel balls at the shoulders, elbows and knees, a smooth breastplate and two belly plates fitted to his chest and narrow waist and buckled shut at the sides, thin curling thread patterns inlaid in black across the front, slim plated arms with fine-fingered black gauntlets, a short rust-rose cape hanging from the back of the collar to the shoulder blades, slim plated legs and pointed plated shoes, no helmet",
+  "clothingSubtype": "plate and mail, quartermaster's bandolier",
+  "clothes": "bitter-teal enamelled plate fitted to his chest and narrow waist and buckled shut at the sides, layered shoulder plates with brass rims, smoke-black mail sleeves under slim plated forearms, a brass-buckled bandolier of small supply pouches across the breastplate, a wide belt with storeroom keys, a short smoke-black cape at one shoulder, plated legs and boots, no helmet",
   "palette": [
    [
     "bitter teal",
     "#1f6b6e"
    ],
    [
-    "rust rose",
-    "#b85a5e"
+    "stores brass",
+    "#c8a04a"
    ],
    [
     "smoke black",
     "#232226"
    ]
   ],
-  "kit": "three small hand-sized spirit marionettes of knights and jesters with faint teal glow, hanging on glowing teal strings from a carved black wooden cross-shaped control bar",
-  "variant": "spirit marionettes",
-  "work": "Artistry: performs satirical puppet shows for the camp"
+  "kit": "three small teal spirit wisps, each holding up a spare blade: a dagger, a short sword and a hatchet",
+  "variant": "blade-throwing spirits",
+  "work": "Artistry: performs mocking songs and satirical verses for the camp"
  }
 ]

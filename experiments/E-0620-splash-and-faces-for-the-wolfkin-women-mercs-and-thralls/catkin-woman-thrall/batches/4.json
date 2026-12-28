@@ -41,23 +41,24 @@
  },
  {
   "id": "thrall-artistry-4",
-  "plan": "her tiny dragon's giant shadow ends the world",
-  "kind": "movement",
-  "shape": "thrust",
+  "plan": "Unveiling one tiny cup like the world's end",
+  "kind": "attitude",
+  "shape": "overhead",
   "low": false,
   "eyes": "viewer",
-  "pose": "She thrusts her little dragon puppet toward the firelight, its giant shadow rearing behind her, smirking grandly, blazing eyes on the viewer.",
-  "place": "At night, in a marching camp, before a canvas-covered prison wagon and shackled captives.",
-  "out": "a ragged soot-black shirt with a deep open cowl over a wide parchment chest band, tattered long sleeves, a split black overskirt with ember-orange hem, parchment knee breeches, an orange cloth belt, bare feet",
-  "res": "rough dark iron cuffs on both wrists joined by one long hanging chain, and a smooth riveted iron collar round her neck",
-  "kit": "a small flat horned-dragon shadow puppet on a stick",
-  "look": "dusky brown skin, sharp cheekbones, arched nose; long spiky black hair with white ends, swept back; black cat ears; crimson slit-pupilled eyes ringed with soot",
+  "pose": "She thrusts one tiny dragon cup high overhead, wrist chain hanging in a curve, smirking grandly, her blazing eyes on the viewer.",
+  "place": "By red kiln glow, in a locked pottery shed, among shelves of clay pots.",
+  "out": "a ragged sleeveless terracotta sackcloth wrap vest plunging open over a wide slip-white chest band covering the bust, a short clay-crusted apron tied low on the hips, a twisted turquoise rag belt, baggy glaze-splashed slip-white trousers rolled to the knees, bare feet",
+  "res": "a riveted plain iron collar, and rough dark iron cuffs on both wrists joined by one long chain",
+  "kit": "a small turquoise-glazed clay cup with a dragon handle",
+  "look": "dusky brown skin streaked with dried clay, long spiky swept-back black hair with white ends, black cat ears, crimson slit-pupilled eyes ringed with soot, dark lips",
   "faces": [
-   "brooding through one eye, face half-shadowed",
-   "head flung back, villain's cackle",
-   "slow doom-laden glare from under brows",
-   "small plain blink, drama forgotten"
-  ]
+   "chin high, commanding smirk",
+   "triumphant fanged grin, eyes ablaze",
+   "ears flat, slanted brows crashing",
+   "slit pupils blown, lips trembling"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-athletics-4",

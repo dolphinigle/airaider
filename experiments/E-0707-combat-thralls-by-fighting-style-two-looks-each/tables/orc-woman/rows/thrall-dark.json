@@ -4,9 +4,9 @@
   "group": "thrall-dark",
   "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-dark-1",
-  "name": "Orc night-baker thrall",
+  "name": "Orc witch doctor thrall",
   "archetypeFamily": "joker",
-  "twist": "A quick-witted orc night baker whose dry, friendly jokes keep tired captives laughing.",
+  "twist": "A laughing orc witch doctor in a big carved mask who puffs black hex-smoke and jokes with whoever she has cursed.",
   "personality": "quick-witted, dry, friendly, resilient",
   "expression": "a crooked, knowing smile with amused eyes",
   "face": "a warm, round-cheeked adult orc face with soft pea-green skin, a rounded chin, a short wide nose, full rosy-brown lips, two small blunt tusks, a dimple in one cheek and pointed ears; bright lavender eyes; fluffy chocolate-brown curls to the shoulders",
@@ -16,55 +16,55 @@
   "heightCm": 170,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a snug wrap dress sewn from faded dusky-pink bed ticking with thin flour-white stripes, crossed over the bust to a modest V neck, with short sleeves, tied down one side with three blackberry cloth bows, its frayed hem just above the knee, one blackberry patch at the hip, bare calves and flat cloth shoes",
+  "clothes": "a wide carved wooden mask with a huge laughing mouth, painted hot pink and black, worn tilted over one side of her curls so her face shows; a snug, strapless wrap dress of patched blackberry cloth with a frayed edge, tied at one hip; a short, shaggy overskirt of dry straw; strings of chunky wooden beads, straw anklets, bare arms and feet",
   "palette": [
-   [
-    "dusky pink",
-    "#c98b95"
-   ],
-   [
-    "flour white",
-    "#f1ece0"
-   ],
    [
     "blackberry",
     "#4a2f52"
+   ],
+   [
+    "straw",
+    "#d3b566"
+   ],
+   [
+    "hot pink",
+    "#d4568a"
    ]
   ],
-  "kit": "a cluster of round, floating puffs of soft blackberry-dark shadow, plump as risen dough",
-  "variant": "soft shadow puffs",
+  "kit": "a short bone rattle with straw tassels, and round, plump puffs of black hex-smoke with violet edges",
+  "variant": "black hex-smoke",
   "disposition": "Cheerful survivor",
-  "before": "A night baker who made a town's morning bread",
+  "before": "A witch doctor who cured and cursed a swamp town",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "floating puffs of soft shadow",
+  "jobPiece": "short straw-tasselled bone rattle",
   "keepsake": "",
-  "work": "Mage: wraps light-shy spell scrolls in soft shadow so their ink never fades"
+  "work": "Mage: brews thick hex-smoke in the tower's braziers to test the wards"
  },
  {
   "kind": "thrall",
   "group": "thrall-dark",
   "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-dark-2",
-  "name": "Orc cemetery-gardener thrall",
+  "name": "Orc fever-ward nurse thrall",
   "archetypeFamily": "holy saint",
-  "twist": "A quiet orc cemetery gardener who sits with the grieving and speaks gently of the dead.",
+  "twist": "A quiet orc night nurse who sits with the feverish and dims the room with soft, gentle shadow.",
   "personality": "serene, gentle, patient, compassionate",
   "expression": "a soft, closed-lipped smile with calm, lowered eyes",
   "face": "a graceful, long adult orc face with pale grey-green skin, a high smooth forehead, hollow cheeks, a narrow straight nose and two slim ivory tusks; long pointed ears; deep indigo eyes under thin silver brows; long, straight silver-lavender hair tied near the ends",
   "body": "slender",
-  "bodyText": "tall and willowy, with a long neck, narrow waist, long legs and lightly muscled gardener's arms, smooth pale grey-green skin",
+  "bodyText": "tall and willowy, with a long neck, narrow waist, long legs and lightly muscled arms, smooth pale grey-green skin",
   "mark": "",
   "heightCm": 180,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a knee-length raven-grey sackcloth mantle, sewn shut down the front with thick ivory stitches, its pointed iris-lined hood lowered behind the neck, two side slits letting the arms through, over a narrow ivory linen shirt with long close sleeves and straight raven-grey trousers earth-stained at the frayed hems, soft grey cloth shoes",
+  "clothes": "a straight, mid-calf nursing dress of washed dove-blue linen with long sleeves turned back at the wrists, a full-length ivory bib apron patched at the pocket, an ivory kerchief tied over the crown of her hair, a short iris-purple shoulder cape with a frayed edge, soft ivory cloth shoes",
   "palette": [
    [
-    "raven grey",
-    "#4b4a52"
+    "dove blue",
+    "#8fa3b5"
    ],
    [
     "ivory",
@@ -72,19 +72,19 @@
    ],
    [
     "iris",
-    "#7d6bb0"
+    "#66558f"
    ]
   ],
-  "kit": "a loose bunch of long-stemmed black lilies made of living shadow, their petals fading into dark mist",
-  "variant": "shadow lilies",
+  "kit": "soft violet-black shadow drifting from her palm like a thin curtain, and a folded damp fever cloth",
+  "variant": "soothing shadow veil",
   "disposition": "Serene",
-  "before": "A cemetery gardener who grew flowers for the graves",
+  "before": "A night nurse in a town fever house",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "very light",
-  "restraint": "A soft rope is tied loosely round her waist over the mantle as a belt, with a small blank wooden tag hanging from its knot.",
-  "jobPiece": "a bunch of shadow lilies",
-  "keepsake": "a pressed purple iris in a small glass locket on a thin cord",
-  "work": "Mage: grows shadow lilies that drink up stray curses in the Mage Tower"
+  "restraint": "A soft rope is tied loosely round her waist over the apron as a belt, with a small blank wooden tag hanging from its knot.",
+  "jobPiece": "a folded fever cloth trailing soft shadow",
+  "keepsake": "a dried lavender sprig in a small glass locket on a thin cord",
+  "work": "Mage: dims the glare of unruly spells so tired apprentices can rest their eyes"
  }
 ]

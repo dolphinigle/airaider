@@ -4,9 +4,9 @@
   "group": "thrall-ranged-unorthodox",
   "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-ranged-unorthodox-1",
-  "name": "Mediterranean discus champion thrall",
+  "name": "Mediterranean amazon thrall",
   "archetypeFamily": "tomboy",
-  "twist": "This sporty Mediterranean discus champion loves aching muscles and asks the trainers for another hard round.",
+  "twist": "A sporty Mediterranean amazon who hurls javelins from behind her bronze shield and asks every rival for another hard round.",
   "personality": "sporty, hardy, eager, good-humoured",
   "expression": "a broad, breathless grin with bright, eager eyes",
   "face": "a Mediterranean face, sun-warmed olive skin, a tousled dark copper pixie cut with short pieces over the brow, bright hazel eyes under straight thick brows, a strong straight nose, lean cheeks, a square chin, a wide grin",
@@ -16,35 +16,35 @@
   "heightCm": 175,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a short one-piece athlete's suit pieced from thick old-white wool scraps, fastened over one shoulder with the other left bare, close at the waist and cut high at the legs, faded laurel-green binding along its frayed edges, a clay-red rope belt, one darned side seam, bare legs and feet",
+  "clothes": "a very short old-white wool tunic fastened over one shoulder, the other shoulder bare, its frayed hem high on the thigh over short white trunks; a wide, dented bronze waist-belt with a fringe of short clay-red hide strips; a narrow bronze band across the brow; one bronze forearm guard; clay-red cords wound up her bare calves above flat sandals",
   "palette": [
    [
     "old white",
     "#d9d2c0"
    ],
    [
-    "faded laurel green",
-    "#7c8c5e"
+    "worn bronze",
+    "#b0843f"
    ],
    [
     "clay red",
-    "#a7654a"
+    "#a7543e"
    ]
   ],
-  "kit": "a heavy bronze throwing discus with a sharpened steel edge and a plain grip",
-  "variant": "steel-edged discus",
+  "kit": "three slim bronze-tipped javelins and a round, polished bronze shield with a dented rim",
+  "variant": "javelins and bronze shield",
   "heritage": "mediterranean",
   "skin": "olive",
   "dress": "southern",
   "disposition": "Masochistic",
-  "before": "A discus champion of a coastal city's games",
+  "before": "An amazon who won her city's javelin games",
   "clothesKind": "rags",
   "ragsCut": "bare",
   "restraintWeight": "middle",
   "restraint": "Rough iron fetters on both ankles joined by a short chain, and a riveted iron collar round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a steel-edged bronze discus",
+  "jobPiece": "bronze-tipped javelins and a round shield",
   "keepsake": "",
-  "work": "Marksman: hurls her heavy discus through a row of posts, then asks for more"
+  "work": "Marksman: hurls javelins through a row of posts, then asks for more"
  },
  {
   "kind": "thrall",

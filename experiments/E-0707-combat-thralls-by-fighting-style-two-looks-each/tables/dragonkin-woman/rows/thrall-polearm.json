@@ -4,9 +4,9 @@
   "group": "thrall-polearm",
   "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-polearm-1",
-  "name": "Dragonkin city-lamplighter thrall",
+  "name": "Dragonkin caravan-guard thrall",
   "archetypeFamily": "old hand",
-  "twist": "A seasoned dragonkin lamplighter who has seen hard years and patiently shows newcomers how to last.",
+  "twist": "A seasoned dragonkin caravan guard who has walked hard roads with her pike and patiently shows newcomers how to last.",
   "personality": "patient, seasoned, steady, kind",
   "expression": "a calm, knowing half-smile",
   "face": "a handsome, mature adult face with weathered golden-tan skin, full cheeks, a rounded nose and fine lines beside a wide mouth; warm hazel eyes with slit pupils; steel-grey hair in a short, full, wavy cut swept back; broad brass-coloured horns curving back",
@@ -14,34 +14,34 @@
   "bodyText": "a very full bust, wide hips, soft strong thighs; weathered golden-tan skin; a thick soot-black dragon tail covered in scales, its heavy tip glowing like an ember",
   "mark": "",
   "heightCm": 173,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a snug wrap-over jacket cut from a faded brass-yellow blanket, crossed at the collarbones and bound flat with a broad smoky-blue cloth belt, its close sleeves singed at the cuffs; a narrow soot-black wool skirt to mid-calf with two smoky-blue patches; thick black stockings and low, worn hide boots",
+  "clothingFamily": "armoured, light",
+  "clothingSubtype": "quilted arming jack with studded hide",
+  "clothes": "a close-fitting quilted arming jack in faded desert sand, buckled shut to the collarbones, with scuffed saddle-brown studded hide plates over the shoulders and forearms, a long smoky-blue dust scarf lying loose round the shoulders below her collar, a broad hide belt with a water gourd, sand-coloured trousers and tall, road-worn brown boots",
   "palette": [
    [
-    "faded brass yellow",
-    "#b3934f"
+    "desert sand",
+    "#c9a877"
    ],
    [
-    "soot black",
-    "#34312f"
+    "saddle brown",
+    "#6d4429"
    ],
    [
     "smoky blue",
     "#64788a"
    ]
   ],
-  "kit": "a head-high lamplighter's pike with a brass spearhead, a small side hook and a burning wick below the point",
-  "variant": "lamplighter's pike",
+  "kit": "a head-high travel pike with a broad steel spearhead, a small side hook and a smoky-blue cloth strip tied below it",
+  "variant": "hooked caravan pike",
   "disposition": "Enduring",
-  "before": "A lamplighter who walked an old city's streets",
-  "clothesKind": "rags",
-  "ragsCut": "fitted",
+  "before": "A guard who walked beside desert trade caravans",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
   "restraintWeight": "light",
   "restraint": "One broad, flat band of rough dark iron sits round her neck as a collar, its front smooth and plain all the way round.",
-  "jobPiece": "a brass-headed lamplighter's pike",
+  "jobPiece": "a hooked caravan pike",
   "keepsake": "",
-  "work": "Gladiator: lights the arena's fire bowls mid-bout and holds opponents back with flame"
+  "work": "Gladiator: holds the arena's centre with her pike and wears rivals out with steady footwork"
  },
  {
   "kind": "thrall",

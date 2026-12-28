@@ -136,9 +136,9 @@
   "group": "thrall-artistry",
   "job": "Artistry (top skill of a thrall)",
   "id": "thrall-artistry-4",
-  "name": "Catkin shadow-theatre player thrall",
+  "name": "Catkin potter thrall",
   "archetypeFamily": "chuunibyou",
-  "twist": "A grand catkin shadow-theatre player who introduces each small show as the end of the world.",
+  "twist": "A grand catkin potter who unveils each small cup as though it foretold the end of the world.",
   "personality": "theatrical, grand, passionate, proud",
   "expression": "a commanding smirk, chin high, eyes wide and blazing",
   "face": "an adult angular face with dusky brown skin, sharp cheekbones, a strong arched nose, dark full lips and bold slanted brows; long spiky black hair with white ends, swept back from the brow; black cat ears; crimson eyes with thin slit pupils and smudged soot round the lids",
@@ -148,31 +148,31 @@
   "heightCm": 169,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a ragged soot-black dyed linen shirt with a deep draped cowl, plunging open over a wide parchment-coloured chest band, long sleeves torn to tatters below the elbow, a ragged black overskirt split at the front over close parchment knee breeches, its hem dyed ember orange, a knotted ember-orange cloth belt, bare feet; collarbones, cleavage and shins show",
+  "clothes": "a sleeveless wrap vest of terracotta-dyed sackcloth plunging open over a wide slip-white chest band, bare arms streaked with dried clay, a short clay-crusted apron tied low on the hips, baggy slip-white trousers rolled to the knees and splashed with glaze, a twisted turquoise rag as a belt, bare feet; collarbones, cleavage and shins show",
   "palette": [
    [
-    "soot black",
-    "#34313a"
+    "terracotta",
+    "#b0603f"
    ],
    [
-    "ember orange",
-    "#b5633a"
+    "slip white",
+    "#e3d9c6"
    ],
    [
-    "old parchment",
-    "#d4c39c"
+    "glaze turquoise",
+    "#3f9794"
    ]
   ],
-  "kit": "a flat cut-hide shadow puppet of a horned dragon, hand-sized, on a short thin stick",
-  "variant": "dragon shadow puppet",
-  "work": "Artistry: performs shadow plays and voices every part",
+  "kit": "a small clay cup with a gleaming turquoise glaze and a tiny horned dragon curled round it as the handle",
+  "variant": "dragon-handled cup",
+  "work": "Artistry: shapes cups at the wheel and presents each one to the household as a grand show",
   "disposition": "Dramatic",
-  "before": "A shadow-play performer who toured the market towns",
+  "before": "A potter who sold her wares at market towns",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "middle",
   "restraint": "Rough dark iron cuffs on both wrists are joined by one long chain that hangs in a deep curve across her front, and a riveted iron collar closes round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "shadow puppet on a stick",
+  "jobPiece": "a small turquoise-glazed dragon cup",
   "keepsake": ""
  },
  {

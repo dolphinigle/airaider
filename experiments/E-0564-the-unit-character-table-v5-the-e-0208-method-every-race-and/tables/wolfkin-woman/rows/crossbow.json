@@ -76,9 +76,9 @@
   "group": "crossbow",
   "job": "Crossbow (Ranged fighting style)",
   "id": "crossbow-3",
-  "name": "Wolfkin border-war widow",
+  "name": "Wolfkin widowed vampire hunter",
   "archetypeFamily": "haunted veteran",
-  "twist": "A sorrowful wolfkin widow of the border war whose crossbow guards the bridge where it ended.",
+  "twist": "A brooding wolfkin vampire hunter who lost her husband to the night and waits for his killer with a silver-inlaid crossbow.",
   "personality": "sorrowful, gentle, steadfast, quiet",
   "expression": "a soft, sad gaze with lips gently closed",
   "face": "a beautiful, mature adult face with olive skin, a long oval shape, a high-bridged nose, full lips, long dark lashes and a small beauty spot below one eye; long dark brown hair in loose waves down her back, half covered behind by a pale mauve lace veil; black-brown wolf ears clear of the lace; sad violet eyes",
@@ -87,25 +87,25 @@
   "mark": "",
   "heightCm": 172,
   "clothingFamily": "revealing",
-  "clothingSubtype": "gown with a deep neckline and bare back",
-  "clothes": "a floor-length dark grey wool mourning gown with a boned bodice, a deep square neckline edged in pale mauve lace, long close sleeves, an open back crossed with pale mauve laces down to the waist, a full plain skirt and a tarnished silver chain belt; her collarbones, cleavage and back show",
+  "clothingSubtype": "open hunter's coat over a low-cut bodice",
+  "clothes": "a long black leather hunter's coat with a high turned-up collar and wine-red lining, worn open over a boned wine-red bodice with a deep square neckline edged in pale mauve lace, close black breeches, tall buckled boots, and a slanting belt of small holy-water vials and silver-tipped stakes; her collarbones and cleavage show",
   "palette": [
    [
-    "mourning grey",
-    "#4d4f57"
+    "hunter black",
+    "#1f1b24"
+   ],
+   [
+    "wine red",
+    "#6a1f38"
    ],
    [
     "pale mauve",
     "#c2aebf"
-   ],
-   [
-    "tarnished silver",
-    "#8f9290"
    ]
   ],
-  "kit": "an old, slender latch crossbow of dark wood with worn silver vine inlay, and a narrow grey leather bolt case",
+  "kit": "a slender latch crossbow of dark wood with bright silver vine inlay, silver-tipped wooden bolts and glass vials of holy water",
   "variant": "silver-inlaid latch crossbow",
-  "work": "Nature: grows white flowers and winter vegetables in the garden beds"
+  "work": "Nature: grows garlic, white flowers and winter vegetables in the garden beds"
  },
  {
   "kind": "merc",

@@ -6,7 +6,7 @@ Most pictures are taller than wide, so what is long stands upright or stays clos
 
 What each picture needs:
 - idle: good to look at for hours.
-- rest: a little narrower than they are tall, so whoever lies down curls up.
+- rest: a little narrower than they are tall: most sit, slump, lean, squat, kneel or doze on their feet; whoever lies down has the legs up on something, or hangs over it. Curled up is for one in eight at most (D-1103 pt 3238: it was 46%).
 - talk: on their feet, speaking to somebody off to the right who is not in the picture.
 - surprised: works for a blow and for a shock. Two or three big pieces of clothing are torn, plain from far away, the body still a joy to look at, a little daring, safe for work, the skin unhurt.
 - work: "a" and "b" are ONE movement, the way an animator draws two key frames, for the game flips between them over and over: the hammer is up, the hammer is down. Same spot, same stance, same tool in the same hands, same small thing in the same place; only the lean, the arms and the tool move, and they move plainly. A fighter's weapon is put away unless it is the tool. Somebody else is there only when the job is done to or with a person (punisher, doctor, intimidation, negotiation, roguery, gladiator, or a leader who plainly commands or teaches): then a dark silhouette in both pictures, called by the same word in both, who answers with the whole body. Everybody else works alone and "other" is "".

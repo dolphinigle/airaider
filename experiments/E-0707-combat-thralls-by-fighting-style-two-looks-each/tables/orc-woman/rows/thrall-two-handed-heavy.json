@@ -4,9 +4,9 @@
   "group": "thrall-two-handed-heavy",
   "job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-two-handed-heavy-2",
-  "name": "Orc battering-ram captain thrall",
+  "name": "Orc rune knight thrall",
   "archetypeFamily": "born leader",
-  "twist": "Nothing hurries this orc battering-ram captain, who gives short, clear orders that other fighters gladly follow.",
+  "twist": "An unhurried orc rune knight who speaks one short word and sets every rune along her great axe alight.",
   "personality": "calm, decisive, steady, fair",
   "expression": "a level, unhurried gaze with a slight, sure smile",
   "face": "a commanding, handsome adult orc face with warm umber-green skin, a broad brow, wide cheekbones, a strong rounded chin, full lips, thick straight tusks, pointed ears, calm hazel eyes under low dark brows, and short, tousled mahogany hair brushed back from the brow",
@@ -14,33 +14,33 @@
   "bodyText": "warm umber-green skin, a very full bust, a firm waist, wide hips, soft strong thighs, broad shoulders and powerful arms",
   "mark": "",
   "heightCm": 184,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a scorched halter of thick tent canvas, its two broad bands crossed over the bust and tied behind the neck, a soot-blue kilt of overlapping ragged canvas strips to mid-thigh over short canvas breeches, a wide rust-brown cloth belt, rust-brown shin wraps, bare midriff, arms and feet",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "sleeveless lamellar with one great shoulder plate",
+  "clothes": "a sleeveless cuirass of broad, overlapping slate-iron plates laced with rust-brown cord, closed to the neck and shaped to her full bust and waist, several plates dented; one massive square shoulder plate cut with ember-gold runes; a thick rust-brown fur-edged belt; a split skirt of iron-plated strips to the knee over short breeches; heavy iron-shod boots, powerful bare arms",
   "palette": [
    [
-    "tent canvas",
-    "#cbb994"
-   ],
-   [
-    "soot blue",
-    "#46566b"
+    "slate iron",
+    "#4d5661"
    ],
    [
     "rust brown",
     "#8a4b32"
+   ],
+   [
+    "ember gold",
+    "#f0a03c"
    ]
   ],
-  "kit": "a huge two-handed great axe with a crescent-shaped iron blade and a thick, cloth-wrapped oak haft",
-  "variant": "crescent great axe",
+  "kit": "a huge two-handed great axe with a crescent iron blade and thick oak haft, both carved with runes burning ember-gold",
+  "variant": "rune-carved crescent great axe",
   "disposition": "Unruffled",
-  "before": "A siege captain who led a battering-ram crew",
-  "clothesKind": "rags",
-  "ragsCut": "bare",
+  "before": "A rune knight who led a mountain hold's guard",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
   "restraintWeight": "middle",
   "restraint": "A wide, hinged collar of rough dark iron with a smooth, plain front, and a thick iron manacle on each wrist, the two manacles joined by one long, slack chain.",
-  "jobPiece": "a crescent-bladed great axe",
+  "jobPiece": "a rune-carved great axe",
   "keepsake": "",
-  "work": "Gladiator: breaks down a mock fortress gate while calling orders to her team"
+  "work": "Gladiator: breaks down a mock fortress gate with one word and one blazing swing"
  }
 ]

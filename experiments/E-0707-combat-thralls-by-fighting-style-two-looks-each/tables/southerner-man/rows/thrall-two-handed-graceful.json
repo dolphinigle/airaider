@@ -4,10 +4,10 @@
   "group": "thrall-two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-two-handed-graceful-1",
-  "name": "Desert fortress lord thrall",
+  "name": "Desert sultan thrall",
   "archetypeFamily": "gentleman",
-  "twist": "A gracious Desert lord who once hosted travellers in his mountain fortress and bows to every opponent.",
-  "personality": "gracious, courteous, dignified, composed",
+  "twist": "A generous Desert sultan who keeps his jewelled turban and fine manners in captivity and bows to every opponent.",
+  "personality": "generous, courteous, dignified, composed",
   "expression": "a calm, courteous half-smile, chin level",
   "face": "a Desert face, fair skin with a light golden tone, long straight black hair half tied back, a short neat black beard, calm grey eyes under fine dark brows, a high-bridged nose, high cheekbones, a noble jaw",
   "body": "hunk",
@@ -16,34 +16,34 @@
   "heightCm": 187,
   "bulge": "none",
   "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "long wide-sleeved lord's robe with a shoulder mantle, southern dress",
-  "clothes": "a long threadbare pearl-white lord's robe to the ankles, crossed shut high on the chest, wide sleeves worn thin at the elbows, a broad tarnished-silver woven sash at the waist, a dusty-plum wool mantle lying over both shoulders with its silver-thread border half unpicked, soft grey cloth boots",
+  "clothingSubtype": "sultan's brocade kaftan and jewelled turban, southern dress",
+  "clothes": "a round pearl-white silk turban pinned at the front with a large emerald and a short white plume; an ankle-length deep-emerald silk kaftan with wide sleeves, its gold brocade borders rubbed thin and a few threads hanging, worn open over a close pearl-white silk under-robe buttoned to the throat, a broad tarnished-gold sash, soft white boots with upturned toes",
   "palette": [
    [
+    "deep emerald",
+    "#1f6b4f"
+   ],
+   [
     "pearl white",
-    "#ddd8cc"
+    "#e6e0d2"
    ],
    [
-    "dusty plum",
-    "#6d4a63"
-   ],
-   [
-    "tarnished silver",
-    "#9a9a98"
+    "tarnished gold",
+    "#ad8b45"
    ]
   ],
-  "kit": "a long two-handed shamshir with a slender, deeply curved steel blade and a plain silvered hilt",
-  "variant": "two-handed shamshir",
+  "kit": "a long two-handed shamshir with a slender, deeply curved steel blade and a gilded hilt set with one emerald",
+  "variant": "royal two-handed shamshir",
   "heritage": "desert",
   "skin": "fair",
   "dress": "southern",
   "disposition": "Captured noble",
-  "before": "A lord who kept a mountain-pass fortress for travellers",
+  "before": "A sultan who ruled a rich desert city",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "long two-handed shamshir",
+  "jobPiece": "a long two-handed shamshir with a gilded hilt",
   "keepsake": "a silver signet ring on a cord round his neck",
   "work": "Gladiator: salutes each opponent, then wins formal duels with long, sweeping cuts"
  },

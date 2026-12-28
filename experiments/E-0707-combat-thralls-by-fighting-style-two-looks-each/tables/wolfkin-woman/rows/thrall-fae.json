@@ -4,9 +4,9 @@
   "group": "thrall-fae",
   "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-fae-1",
-  "name": "Wolfkin beekeeper thrall",
+  "name": "Wolfkin dairy worker thrall",
   "archetypeFamily": "sweetheart",
-  "twist": "A tender wolfkin beekeeper who loves her new household dearly and asks her fairies to protect it.",
+  "twist": "A tender wolfkin dairy worker who leaves out cream for her fairies and asks them to protect her beloved new household.",
   "personality": "tender, loving, patient, protective",
   "expression": "a soft, loving smile with warm, shining eyes",
   "face": "a grown woman's full, heart-shaped face with warm tan skin, soft cheeks, a short rounded nose, full lips and a light natural blush; clear green eyes; honey-brown hair in a soft, loose side braid; honey-brown wolf ears with cream inner fur",
@@ -16,11 +16,11 @@
   "heightCm": 167,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a buttoned, hip-length capelet of worn milk-white wool with a frayed scalloped edge, over a high-necked honey-yellow linen blouse with long close sleeves mended at the cuffs; a wide, thickly quilted ankle-length skirt of honey, clover-green and milk-white patchwork squares, its padding showing at one torn seam; flat woven straw shoes",
+  "clothes": "a milk-white linen kerchief tied over her hair behind the wolf ears, a high-necked milk-white blouse with full sleeves mended at the cuffs, a laced butter-yellow wool bodice faded at the seams, and a wide, gathered clover-green skirt to the ankles, patched and frayed at the hem, under a long, milk-splashed white apron; worn wooden clogs",
   "palette": [
    [
-    "honey",
-    "#d9a441"
+    "butter yellow",
+    "#e3c56a"
    ],
    [
     "clover green",
@@ -31,17 +31,17 @@
     "#efe8d8"
    ]
   ],
-  "kit": "a short wooden wand tipped with golden beeswax; a few palm-sized honey-gold fairies with clear bee wings",
-  "variant": "honey fairies, beeswax wand",
+  "kit": "a long-handled wooden cream ladle used as a wand; a few palm-sized, milk-white glowing fairies with clear wings",
+  "variant": "cream fairies, wooden ladle wand",
   "disposition": "Devoted",
-  "before": "A beekeeper beside an old fairy wood",
+  "before": "A dairy worker beside an old fairy wood",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "very light",
   "restraint": "A thin braided straw cord is tied loosely round her left wrist, joined to nothing.",
-  "jobPiece": "a beeswax-tipped wooden wand",
-  "keepsake": "a small lump of beeswax in a green pouch",
-  "work": "Priest: lights beeswax candles for each visitor with help from her fairies"
+  "jobPiece": "a long-handled wooden cream ladle",
+  "keepsake": "a small wooden butter stamp carved with a clover leaf, hung at her apron tie",
+  "work": "Priest: fills the shrine's offering bowls with fresh cream and calls her fairies to bless visitors"
  },
  {
   "kind": "thrall",

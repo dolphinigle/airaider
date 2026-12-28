@@ -253,10 +253,10 @@
   "shape": "draw or aim",
   "low": false,
   "eyes": "viewer",
-  "pose": "He sounds his long bronze horn with a mighty breath, golden leaves blasting away from its bell, his steady eyes on the viewer.",
+  "pose": "He sounds his long bronze horn with a mighty breath, golden leaves blasting away from its dragon-head mouth, his steady eyes on the viewer.",
   "place": "On a cold autumn evening, on broad monastery steps above a mountain valley.",
   "out": "a heavy ink-violet wool robe crossed high and closed to the neck, wide long sleeves, a thick shin-length skirt, a broad turmeric-yellow wool sash, a turmeric collar band, pale blue felt boots",
-  "kit": "a long straight bronze horn with a flared bell",
+  "kit": "a long straight bronze horn with a dragon-head mouth",
   "look": "thick pale grey snow leopard fur with charcoal rosettes, white muzzle and chin, no head hair, ice-grey eyes",
   "faces": [
    "nostrils wide, drawing a long breath",
@@ -381,22 +381,23 @@
  },
  {
   "id": "smithing-3",
-  "plan": "Out giving away his armful of crooked bells",
+  "plan": "Kneeling to give you the crooked pot",
   "kind": "attitude",
-  "shape": "walk",
-  "low": false,
+  "shape": "kneel or crouch",
+  "low": true,
   "eyes": "viewer",
-  "pose": "He strolls along with an armful of little brass bells, holding out a crooked one as a gift, blushing softly at the viewer.",
-  "place": "On a mild spring morning, on a hollyhock-lined path beside a brick smithy.",
-  "out": "a sleeveless baby-green linen shirt unlaced to the belt and tucked in, showing his chest and abs, a sunny yellow neckerchief, snug chestnut wool trousers, plain belt, short chestnut gloves, soft brown boots",
-  "kit": "an armful of little brass garden bells, some crooked",
-  "look": "lion with pale straw fur, cream muzzle, chest and belly, short fluffy wheat-gold mane, soft blue eyes with light lashes",
+  "pose": "He kneels and holds out a shining, slightly crooked copper pot as a gift, smiling softly with a blush, his blue eyes on the viewer.",
+  "place": "On a sunny morning, at a cottage door in a cobbled village lane.",
+  "out": "a sleeveless baby-green linen shirt unlaced to the belt over his bare chest, a cream neckerchief, broad copper forearm cuffs, snug chestnut trousers, a belt with a round copper buckle, chestnut gloves and soft brown boots",
+  "kit": "a crooked copper pot, a wooden mallet and a small anvil",
+  "look": "a lion with pale straw fur, cream muzzle, chest and belly, rosy-brown nose, short fluffy wheat-gold mane, rounded ears, soft blue eyes",
   "faces": [
-   "one ear cocked, smiling softly",
-   "mouth singing \"ding\", eyes squeezed happy",
-   "chin tucked, brows trying to frown",
-   "ears clapped down, one eye peeking"
-  ]
+   "gentle, trusting blue eyes",
+   "a soft smile, blushing muzzle",
+   "a wobbly frown, mane puffed",
+   "round ears up, mouth agape"
+  ],
+  "ears": ""
  },
  {
   "id": "tailoring-2",

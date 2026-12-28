@@ -210,22 +210,23 @@
  },
  {
   "id": "two-handed-heavy-4",
-  "plan": "Sprinting first, cleaver dragging sparks, calling his friends on",
+  "plan": "Giant ringed cleaver swung through a dragon's fire",
   "kind": "movement",
-  "shape": "walk",
+  "shape": "side swing",
   "low": false,
   "eyes": "viewer",
-  "pose": "He sprints ahead, dragging his ringed cleaver in a trail of sparks and waving his friends on, shouting joyfully, eyes on the viewer.",
-  "place": "At blazing noon, along the stone top of a besieged city wall.",
-  "out": "a verdigris-green bronze dragon-scale guard covering one arm, a dark copper strap across his bare chest, a broad copper belt, tight scarlet wool breeches, green scaled greaves, dark brown boots",
-  "kit": "a giant steel cleaver with nine copper back-edge rings",
-  "look": "light tan skin, crimson hair in a high spiky tail with loose spikes over the forehead, fierce upturned gold eyes, bold upswept dark brows",
+  "pose": "He swings his giant ringed cleaver sideways through a dragon's roaring fire, shouting with a fierce grin, his face turned to the viewer, eyes on the viewer.",
+  "place": "At red sunset, in a dragon's rocky mountain lair strewn with old bones.",
+  "out": "a necklace of big ivory dragon teeth on his bare chest, one arm in scorched bronze dragon-scale armour, a tooth-studded wristband, a broad bronze belt, tight scarlet breeches, scaled greaves and heavy boots",
+  "kit": "a giant fire-blackened cleaver with nine copper rings",
+  "look": "Chinese, light tan skin, crimson hair in a high spiky tail with loose spikes over the forehead, fierce gold eyes, bold dark brows, clean-shaven",
   "faces": [
-   "a restless, jutting-jaw grin",
-   "a huge, eye-crinkling shout",
-   "bared teeth, blazing gold eyes",
-   "jaw dropped, brows flying up"
-  ]
+   "a cocky, jutting chin",
+   "a huge open-mouthed battle grin",
+   "a roaring mouth, blazing gold eyes",
+   "bulging eyes, boast cut short"
+  ],
+  "ears": ""
  },
  {
   "id": "alchemy-1",

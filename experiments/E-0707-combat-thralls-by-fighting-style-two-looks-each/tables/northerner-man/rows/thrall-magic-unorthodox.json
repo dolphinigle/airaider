@@ -4,10 +4,10 @@
   "group": "thrall-magic-unorthodox",
   "job": "Unorthodox (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-magic-unorthodox-2",
-  "name": "Slavic toy-pedlar thrall",
+  "name": "Slavic wild mage thrall",
   "archetypeFamily": "genki",
-  "twist": "A bubbly Slavic toy pedlar who turns each bout into a merry show for the stands.",
-  "personality": "bubbly, playful, theatrical, warm",
+  "twist": "A bubbly Slavic wild mage with singed hair who never knows what his spells will do and applauds every explosion.",
+  "personality": "bubbly, playful, reckless, warm",
   "expression": "a big, open-mouthed laugh with bright eyes",
   "face": "a cheerful, handsome adult Slavic face with rosy fair skin, freckles across the nose, wide cheekbones, full cheeks, a broad upturned nose and deep dimples; laughing blue-green eyes; bouncy light-ginger curls and a short, neat ginger beard",
   "body": "musclegut",
@@ -15,38 +15,38 @@
   "mark": "",
   "heightCm": 180,
   "bulge": "large",
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "tight waistcoat and trousers",
-  "clothes": "a faded poppy-red waistcoat embroidered with sunflowers, ending at the waist and buttoned tight over his round belly, some threads pulled loose, a soft-cream linen shirt straining at the upper arms with patched elbows, snug dull-sunflower wool trousers with a plain flat waistband, and scuffed red-brown ankle boots",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, scorched patchwork mage's jacket, northern dress",
+  "clothes": "a short, waist-length mage's jacket pieced from poppy-red, sky-blue and sunflower cloth, embroidered with crooked stars, hanging open over his bare chest and big round belly, its edges singed brown, small burn holes across the back and one sleeve scorched off at the elbow; snug dull-sunflower wool trousers with a plain flat waistband, mismatched ankle boots, one red and one blue",
   "palette": [
    [
-    "faded poppy",
-    "#b8503f"
+    "poppy red",
+    "#d0503a"
    ],
    [
     "dull sunflower",
     "#c79f45"
    ],
    [
-    "soft cream",
-    "#d9ccb0"
+    "sky blue",
+    "#6fa9cf"
    ]
   ],
-  "kit": "a set of hand-sized painted wooden nesting dolls that pop open in bursts of colourful magic",
-  "variant": "enchanted nesting dolls",
+  "kit": "a crooked, smoking wooden wand that bursts into coloured sparks, flowers and small fireballs all at once",
+  "variant": "misfiring wild magic",
   "heritage": "slavic",
   "skin": "fair, rosy",
   "dress": "northern",
   "bodyHair": "light",
   "disposition": "Dramatic",
-  "before": "A toy pedlar who toured the winter fairs",
+  "before": "A wild mage who toured the winter fairs",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
   "restraint": "A simple cord with a small blank wooden tag is tied round his left wrist.",
-  "jobPiece": "enchanted wooden nesting dolls",
+  "jobPiece": "a crooked, smoking wooden wand",
   "keepsake": "",
   "lowerGarment": "snug dull-sunflower wool trousers with a plain flat waistband",
-  "work": "Mage: packs leftover spells into painted wooden dolls for safe keeping, singing loudly"
+  "work": "Mage: tests unknown spells behind a thick stone screen and cheers whatever comes out"
  }
 ]

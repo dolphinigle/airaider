@@ -4,12 +4,12 @@
   "group": "dual-wield",
   "job": "Dual wield (Melee fighting style)",
   "id": "dual-wield-1",
-  "name": "Desert twin-scimitar wanderer",
+  "name": "Desert blindfolded demon hunter",
   "archetypeFamily": "stoic warrior",
-  "twist": "A quiet Desert wanderer whose twin scimitars speak once, quickly, and then return to silence.",
+  "twist": "A blindfolded Desert demon hunter who gave his eyes to see demons and lets his twin curved blades speak once.",
   "personality": "calm, watchful, patient, self-possessed",
-  "expression": "still, level gaze, mouth closed",
-  "face": "a Desert face, warm brown skin, a strong high-bridged nose, deep-set still dark brown eyes under straight heavy brows, a short neat black beard along a square jaw, black hair hidden under a loose moon-pale headcloth",
+  "expression": "still and level behind the blindfold, mouth closed",
+  "face": "a Desert face, warm brown skin, a strong high-bridged nose, his eyes always hidden behind a dark blindfold that glows faintly green, straight heavy brows above it, a short neat black beard along a square jaw, black hair hidden under a loose moon-pale headcloth",
   "body": "bara",
   "bodyText": "heavily muscled bara build, broad warm brown chest and sculpted abs, thick arms",
   "mark": "",
@@ -17,23 +17,23 @@
   "bulge": "none",
   "clothingFamily": "revealing",
   "clothingSubtype": "open chest",
-  "clothes": "long ink-black desert robe worn open from collar to waist over the bare chest, a wide wrapped night-sand waistband in several turns, loose dark trousers gathered at the ankle, soft boots, loose pale headcloth",
+  "clothes": "a dark cloth blindfold with a faint green glow behind it, under a loose moon-pale headcloth; a sleeveless ink-black desert robe worn open from collar to waist over the bare chest, a leather strap across it hung with small curved demon horns, a wide green wrapped waistband, black forearm wraps, loose dark trousers gathered at the ankle and soft boots",
   "palette": [
-   [
-    "night sand",
-    "#8f7a5c"
-   ],
    [
     "ink black",
     "#111216"
+   ],
+   [
+    "demon green",
+    "#4fae5a"
    ],
    [
     "pale moon",
     "#e7e6d7"
    ]
   ],
-  "kit": "two matched curved scimitars in plain dark scabbards",
-  "variant": "twin scimitars",
+  "kit": "two matched, broad curved blades with horn grips and a thin green glow along their edges",
+  "variant": "twin curved demon blades",
   "work": "Survival: tracking and hunting game in the hills, curing the hides",
   "heritage": "desert",
   "skin": "brown",

@@ -4,9 +4,9 @@
   "group": "thrall-blood",
   "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-blood-1",
-  "name": "Orc pit-owner thrall",
+  "name": "Orc dark-lord thrall",
   "archetypeFamily": "sadistic villain",
-  "twist": "A brutal, grinning orc pit owner who enjoys frightening strong fighters and laughs loudly at his own chains.",
+  "twist": "A brutal, beaten orc dark lord in a horned crown who laughs at his chains and promises that his night will return.",
   "personality": "cruel, loud, fearless, domineering",
   "expression": "a wide, wicked grin with a hungry stare",
   "face": "a brutally handsome adult orc face with sallow olive-green skin, a heavy clean-shaven jaw, a broad blunt nose and thick low brows; stout, wide-set yellowed tusks; bone-blond hair slicked straight back over shaved sides; pointed ears; pale orange eyes",
@@ -16,33 +16,33 @@
   "heightCm": 188,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "flared velvet brigandine with puffed, slashed sleeves",
-  "clothes": "a battered steel-plated brigandine of scuffed oxblood velvet studded with rows of dark-brass rivets, buckled shut to the collarbones, nipped at the waist and flaring to mid-thigh in stiff plated skirts, huge puffed worn-black sleeves slashed with oxblood and torn at the elbows, bare forearms, close worn-black hose, dark-brass knee plates, scuffed black shoes",
+  "clothingSubtype": "massive spiked black plate with a fur-collared cape and horned crown",
+  "clothes": "a battered suit of massive pitch-black plate, its closed breastplate dented and scored, huge shoulder plates set with short iron spikes, some snapped off; a heavy oxblood cape with a matted black fur collar, its lower edge ripped to strips; a low, broad iron crown with two thick curved horns; bare forearms, spiked knee plates and cracked black iron boots",
   "palette": [
    [
+    "pitch black",
+    "#232125"
+   ],
+   [
     "oxblood",
-    "#6e2a2c"
+    "#6E2A2C"
    ],
    [
-    "dark brass",
-    "#8f7336"
-   ],
-   [
-    "worn black",
-    "#2b2828"
+    "rusted iron",
+    "#8A5A3F"
    ]
   ],
-  "kit": "a huge pair of snapping, saw-toothed trap jaws made of glowing crimson light",
-  "variant": "crimson trap jaws",
+  "kit": "a gigantic clawed gauntlet made of glowing crimson light, floating in the air before him",
+  "variant": "crimson tyrant's claw",
   "disposition": "Menacing",
-  "before": "A fighting-pit owner who staged cruel matches",
+  "before": "A dark lord whose black fortress was overthrown",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "heavy",
   "restraint": "A broad, riveted dark iron collar sits round his neck, and a thick iron cuff on each wrist is chained up close to it on a few short, heavy links, holding both fists near his collarbones.",
-  "jobPiece": "snapping trap jaws of crimson light",
+  "jobPiece": "a giant claw of crimson light",
   "keepsake": "",
-  "work": "Mage: clamps cracked ward stones back together with jaws of crimson light"
+  "work": "Mage: squeezes cracked ward stones back together in a huge claw of crimson light"
  },
  {
   "kind": "thrall",

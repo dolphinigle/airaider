@@ -4,9 +4,9 @@
   "group": "thrall-natural-weapons",
   "job": "Natural weapons (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-natural-weapons-1",
-  "name": "Dragonkin honey-gatherer thrall",
+  "name": "Dragonkin sailor thrall",
   "archetypeFamily": "free spirit",
-  "twist": "Light-hearted, this dragonkin honey gatherer laughs easily, shares her food and still loves open skies.",
+  "twist": "A light-hearted dragonkin sailor who fills slack sails with her own howling breath and still loves open skies.",
   "personality": "light-hearted, generous, hopeful, independent",
   "expression": "a bright, open laugh with lifted brows",
   "face": "an adult dragonkin woman's finely cut face with light golden skin, high cheekbones, a slim straight nose, a pointed chin and a wide, laughing mouth; bright sky-blue eyes with slit pupils; windswept, feathered pale turquoise hair to the collar; slim white horns sweeping back",
@@ -16,15 +16,15 @@
   "heightCm": 170,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a one-piece playsuit cut from old sailcloth-white canvas, its sleeveless front rising to a wide straight neckline on two thin sky-grey rope straps, the back open to the waist, a rounded cutout at each side, one faded-marigold patch on the hip, its short legs cut off high and frayed; arms and legs bare, bare feet",
+  "clothes": "a one-piece playsuit cut from old sailcloth-white canvas with broad faded navy stripes, its sleeveless front rising to a wide straight neckline on two thin rope straps, the back open to the waist, a rounded cutout at each side, a knotted rope belt, its short legs cut off high and frayed; a faded marigold sailor's neckerchief; arms and legs bare, bare feet",
   "palette": [
    [
     "sailcloth white",
     "#d0cab9"
    ],
    [
-    "sky grey",
-    "#93a4b0"
+    "faded navy",
+    "#46566f"
    ],
    [
     "faded marigold",
@@ -34,13 +34,13 @@
   "kit": "no weapon in hand, her own howling gale breathed from her mouth in long pale gusts",
   "variant": "gale breath",
   "disposition": "Cheerful survivor",
-  "before": "A gatherer of wild honey on high cliffs",
+  "before": "A sailor on a fast merchant ship",
   "clothesKind": "rags",
   "ragsCut": "bare",
   "restraintWeight": "light",
   "restraint": "One rough dark iron cuff sits round her bare left ankle, with no chain on it.",
   "jobPiece": "her own gale breath",
-  "keepsake": "a faded marigold scarf tied round her neck",
+  "keepsake": "a faded marigold sailor's neckerchief",
   "wings": "slim turquoise dragon wings with paler membranes, folded behind her back",
   "work": "Gladiator: blows armoured rivals off their feet with a howling breath of wind"
  },

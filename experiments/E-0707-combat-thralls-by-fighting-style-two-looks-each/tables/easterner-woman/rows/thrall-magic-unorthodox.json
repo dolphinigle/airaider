@@ -4,10 +4,10 @@
   "group": "thrall-magic-unorthodox",
   "job": "Unorthodox (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-magic-unorthodox-2",
-  "name": "Japanese card-painter thrall",
+  "name": "Japanese talisman priest thrall",
   "archetypeFamily": "ambitious",
-  "twist": "Hungry for a better life, this Japanese card painter befriends useful people and plans her next step.",
-  "personality": "ambitious, charming, observant, patient",
+  "twist": "A sly Japanese talisman priest who paints yellow charms, seals ghosts for a fee and befriends only the useful dead.",
+  "personality": "sly, ambitious, charming, observant",
   "expression": "a friendly half-smile with keen, measuring eyes",
   "face": "a Japanese face, an adult woman with light tan skin, a heart-shaped face with a firm chin, a short straight nose and a wide, expressive mouth; keen golden-brown upturned eyes under angled brows; dark plum hair in an angled bob with a gold-dyed fringe",
   "body": "curvy",
@@ -16,34 +16,34 @@
   "heightCm": 159,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a snug square-necked bodice pieced from washed-navy, plum and ochre cloth diamonds, hooked down the back, its long tight sleeves in odd colours, one plum and one navy, both frayed at the wrist; very full sackcloth trousers with a high, broad buttoned waistband, splashed with dried paint and ragged at the ankles, straw sandals",
+  "clothes": "a snug, sleeveless priest's wrap tunic of faded mustard sackcloth, crossed tightly over the bust and bound at the waist with a wide plum cloth band, its short split skirts ragged at the edges and mended with plum squares; full ink-black trousers gathered below the knee, black cloth wraps on both forearms, spotted with red ink, straw sandals",
   "palette": [
    [
-    "washed navy",
-    "#35466e"
+    "faded mustard",
+    "#cfa032"
    ],
    [
     "plum",
     "#74405f"
    ],
    [
-    "ochre",
-    "#c58f3d"
+    "ink black",
+    "#2a2830"
    ]
   ],
-  "kit": "a fan of stiff painted flower cards, several more flying round her with softly glowing gold edges",
-  "variant": "flower-card magic",
+  "kit": "a fan of long yellow paper talismans painted with red ink swirls, several more circling her with glowing edges",
+  "variant": "yellow paper talismans",
   "heritage": "japanese",
   "skin": "light tan",
   "dress": "eastern",
   "disposition": "Schemer",
-  "before": "A card painter who supplied the city's gaming rooms",
+  "before": "A travelling priest who sealed ghosts for a fee",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "middle",
   "restraint": "She wears a rough hide collar tied with cord at the nape, and a rope knotted round each wrist with a long slack length between them.",
-  "jobPiece": "a fan of painted flower cards",
-  "keepsake": "one old painted plum-blossom card tucked into her waistband",
-  "work": "Mage: paints spells onto blank cards for the company's mages"
+  "jobPiece": "a fan of yellow paper talismans",
+  "keepsake": "an old bamboo paintbrush tucked behind one ear",
+  "work": "Mage: paints sealing talismans that keep the tower's restless ghosts in their jars"
  }
 ]

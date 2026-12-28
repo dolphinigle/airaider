@@ -142,23 +142,24 @@
  },
  {
   "id": "thrall-fae-1",
-  "plan": "A fairy-light umbrella over the thrall in the stocks",
+  "plan": "Stretching up to feed cream to fairies at the bars",
   "kind": "quiet",
-  "shape": "cast",
+  "shape": "overhead",
   "low": false,
   "eyes": "away",
-  "pose": "She raises her wand so her glowing fairies shelter a man locked in the stocks from rain, smiling tenderly, her eyes on him.",
-  "place": "On a rainy evening, beside the wooden stocks in a muddy hold yard.",
-  "out": "a buttoned, worn milk-white wool capelet with a scalloped edge, a high-necked honey-yellow linen blouse with long sleeves, a wide quilted ankle-length patchwork skirt of honey, clover-green and milk-white, a green pouch, flat woven straw shoes",
+  "pose": "She stretches up, holding her cream ladle to the glowing fairies slipping between the window bars, smiling lovingly, her eyes on them",
+  "place": "On a moonlit night, in a locked stone dairy cellar with one barred window.",
+  "out": "a milk-white kerchief, a worn high-necked milk-white blouse with full long sleeves, a laced faded butter-yellow wool bodice, a wide patched clover-green skirt falling to the ankles, a long splashed white apron with a butter stamp, wooden clogs",
   "res": "a thin braided straw cord tied loosely round her left wrist, joined to nothing",
-  "kit": "a beeswax-tipped wand; small honey-gold fairies with bee wings",
+  "kit": "a long-handled wooden cream ladle and small milk-white glowing fairies",
   "look": "warm tan skin with a light blush, honey-brown hair in a soft loose side braid, honey-brown wolf ears with cream inner fur, clear green eyes",
   "faces": [
-   "soft smile, warm shining eyes",
-   "rosy cheeks, eyes happily closed",
-   "motherly frown, lips pressed tight",
-   "teary eyes, mouth softly open"
-  ]
+   "shining eyes, soft loving smile",
+   "rosy cheeks, ears tipping outward",
+   "ears flattened, lips pressed protectively",
+   "hands-to-cheeks gasp, ears pricked"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-faith-2",
@@ -782,22 +783,23 @@
  },
  {
   "id": "thrall-weapon-and-shield-1",
-  "plan": "Climbing the prison bars to see her mountain",
+  "plan": "Amazon crouched to hold the mountain pass once more",
   "kind": "attitude",
-  "shape": "haul or carry",
-  "low": false,
-  "eyes": "away",
-  "pose": "She hangs high on the tall window bars, hair blown wild, fangs bared, her burning eyes fixed on the distant mountain.",
-  "place": "At red sunrise, in a high stone cell with a huge barred window.",
-  "out": "a worn mustard wool halter tabard dress with a faded navy mountain, a sand cloth belt, a ragged fringed hem high on the thigh, dull-navy trunks, sand shin wraps, a brass button on a neck cord",
-  "res": "iron chain loops round both shoulders to a back ring, wrist manacles joined by a long chain, a plain riveted iron collar",
-  "kit": "a navy shield with mustard mountain, propped below her",
-  "look": "tanned skin, flame-red hair in a wild shoulder-length mane, bright orange-gold eyes, slanting red brows, sharp little fangs, red wolf ears laid back",
+  "shape": "kneel or crouch",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "She crouches low beside her bronze shield, spear levelled forward, long wrist chain hanging, fangs bared, her burning eyes on the viewer.",
+  "place": "On a windy grey morning, in a narrow rocky mountain pass, a chained captive column behind her.",
+  "out": "a mustard wool halter top tied behind the neck, trimmed with ragged dark-brown fur, midriff and back bare, a low-slung short skirt of torn hide and fur strips over dull-navy trunks, a broad mustard cloth sash, one thick bronze armlet, dark fur wraps from ankle to knee bound with navy cord, bare feet",
+  "res": "a riveted iron collar, chains round both shoulders to a ring between her shoulder blades, wrist manacles joined by a long chain",
+  "kit": "a long bronze-headed spear and a round bronze mountain-crest shield",
+  "look": "tanned skin, flame-red hair in a wild shoulder-length mane, red wolf ears laid back, bright orange-gold eyes, slanting red brows, sharp little fangs",
   "faces": [
-   "chin high, cold sidelong stare",
-   "lopsided sneer, one fang showing",
-   "lips sealed, nostrils flared, eyes blazing",
-   "ears spring up, mouth open"
-  ]
+   "hard stare, ears half back",
+   "sneering grin, one fang showing",
+   "snarl, ears flat, eyes ablaze",
+   "ears shot upright, fangs parted"
+  ],
+  "ears": ""
  }
 ]

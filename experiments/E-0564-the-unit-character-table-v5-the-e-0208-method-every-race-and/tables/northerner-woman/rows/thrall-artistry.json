@@ -192,9 +192,9 @@
   "group": "thrall-artistry",
   "job": "Artistry (top skill of a thrall)",
   "id": "thrall-artistry-5",
-  "name": "Nordic court-handbell-player thrall",
+  "name": "Nordic court embroiderer thrall",
   "archetypeFamily": "brainwashed",
-  "twist": "A placid Nordic court handbell player who smiles faintly and plays whatever she is told.",
+  "twist": "A placid Nordic court embroiderer who smiles faintly and stitches whatever pattern she is told.",
   "personality": "placid, obedient, quiet, precise",
   "expression": "a faint, blank smile and an unfocused gaze",
   "face": "a Nordic face, an adult woman with porcelain-fair skin, smooth high cheekbones, a long straight nose, a slender jaw and pale rose lips; unfocused light blue eyes under fine pale brows; pale gold hair in a smooth pageboy cut to the collar with a straight fringe",
@@ -203,8 +203,8 @@
   "mark": "",
   "heightCm": 173,
   "clothingFamily": "uniform, plain",
-  "clothingSubtype": "court musician's gown",
-  "clothes": "a long, loose, faded white court musician's gown falling straight to the ankles, with a pale sky-blue yoke, a small round collar, full sleeves gathered into sky-blue cuffs, dull bronze buttons down the front and a neatly mended hem; plain worn white slippers",
+  "clothingSubtype": "court embroiderer's gown",
+  "clothes": "a long, loose, faded white court gown falling straight to the ankles, with a pale sky-blue yoke and a small round collar, full sleeves gathered into sky-blue cuffs, and wide bands of dull crimson flowers and birds embroidered down the front and round the neatly mended hem; a small round pincushion tied at one wrist; plain worn white slippers",
   "palette": [
    [
     "faded white",
@@ -215,23 +215,23 @@
     "#A6BACB"
    ],
    [
-    "dull bell bronze",
-    "#94794C"
+    "dull crimson thread",
+    "#A1484C"
    ]
   ],
-  "kit": "a pair of dull bronze handbells with wooden handles",
-  "variant": "pair of handbells",
-  "work": "Artistry: plays handbell music for the household's meals and ceremonies",
+  "kit": "a round wooden embroidery hoop holding white linen with a half-stitched crimson bird, a needle trailing crimson thread",
+  "variant": "embroidery hoop and needle",
+  "work": "Artistry: embroiders bright picture cloths before the household's evening guests",
   "heritage": "nordic",
   "skin": "fair",
   "dress": "western",
   "disposition": "Brainwashed",
-  "before": "A handbell player in a northern royal court",
+  "before": "An embroiderer in a northern royal court",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
   "restraint": "She wears a thin white cord tied round her left wrist.",
-  "jobPiece": "a pair of bronze handbells",
+  "jobPiece": "a round wooden embroidery hoop",
   "keepsake": ""
  }
 ]

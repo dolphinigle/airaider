@@ -165,10 +165,10 @@
   "group": "survival",
   "job": "Survival (work skill)",
   "id": "survival-5",
-  "name": "Korean pearl diver",
+  "name": "Korean dungeon delver",
   "archetypeFamily": "genki",
-  "twist": "A bright Korean pearl diver who shouts from the waves and always surfaces with a grin.",
-  "personality": "bright, loud, tireless, friendly",
+  "twist": "A daring Korean dungeon delver who jumps first into every dark shaft and climbs out grinning with a full sack.",
+  "personality": "bright, daring, loud, tireless, friendly",
   "expression": "huge, open-mouthed grin, eyes sparkling",
   "face": "a Korean face with sun-warmed light tan skin, smooth high cheekbones, a straight nose with a rounded tip and a clean-cut jaw; sparkling dark brown monolid eyes under lively brows; teal-black short hair, wet-looking and pushed up off the forehead in loose spikes, clean-shaven",
   "body": "hunk",
@@ -177,25 +177,25 @@
   "heightCm": 175,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "open chest",
-  "clothes": "a thin surf-white diving shirt hanging fully open over the bare chest and abs, sleeves rolled above the elbow, a starfish-orange netted belt, short deep-aqua wrapped trousers ending above the knee, bare shins, a cord necklace with a single pearl, light rope sandals",
+  "clothingSubtype": "open chest, delver's vest with rope and wide hat",
+  "clothes": "a wide low-crowned woven reed hat pushed back off his forehead, a sleeveless canvas-sand delver's vest hanging fully open over his bare chest and abs, a coil of thick rope slung across his body, a broad lantern-orange sash, deep-aqua trousers rolled above the knee, leather knee guards, fingerless climbing gloves, sturdy ankle boots and an old gold coin on a neck cord",
   "palette": [
    [
-    "surf white",
-    "#f2f7f5"
+    "canvas sand",
+    "#dcc491"
    ],
    [
     "deep aqua",
     "#087f93"
    ],
    [
-    "starfish orange",
-    "#f58a4b"
+    "lantern orange",
+    "#f58a34"
    ]
   ],
-  "kit": "a round net bag of oysters with a gourd float, and a short flat iron prying hook",
-  "variant": "prying hook",
-  "work": "Survival: dives for pearls, oysters and other shellfish for the kitchen and the trader",
+  "kit": "a bulging treasure sack, a short bamboo pole with a hanging lantern, an iron grapple hook and a roll of trap picks",
+  "variant": "lantern pole and treasure sack",
+  "work": "Survival: climbs down into caves and ravines to gather mushrooms, roots and wild honey for the kitchen",
   "heritage": "korean",
   "skin": "light tan",
   "dress": "southern"

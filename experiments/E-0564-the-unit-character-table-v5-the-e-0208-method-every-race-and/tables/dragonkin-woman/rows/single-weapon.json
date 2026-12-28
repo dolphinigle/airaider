@@ -114,9 +114,9 @@
   "group": "single-weapon",
   "job": "Single weapon (Melee fighting style)",
   "id": "single-weapon-4",
-  "name": "Dragonkin machete trail guard",
+  "name": "Dragonkin swamp-monster hunter",
   "archetypeFamily": "gruff grump",
-  "twist": "A cranky dragonkin trail guard who hacks a path with her heavy machete and complains about every mile.",
+  "twist": "A cranky dragonkin monster hunter in a trophy cloak who complains about every swamp, every potion and every unpaid bounty.",
   "personality": "cranky, blunt, capable, loyal",
   "expression": "an irritated scowl with one raised brow",
   "face": "a strong adult face with dark olive skin, a wide nose, a square chin, full downturned lips and heavy dark brows; yellow slit-pupilled eyes; short, thick brown hair pushed up and back by a tan cloth headband; rough, knobbly dark brown horns, short and thick",
@@ -125,24 +125,24 @@
   "mark": "",
   "heightCm": 167,
   "clothingFamily": "skintight",
-  "clothingSubtype": "one-piece laced hide suit",
-  "clothes": "a sleeveless one-piece jungle-green hide jerkin-suit, close from its short stand collar to the ankles, laced up the front and stitched with clay-brown leather panels at the sides and knees; bare arms, a tan neckcloth, a wide clay-brown tool belt, buckled clay-brown leather shin guards and heavy trail boots",
+  "clothingSubtype": "one-piece laced hide suit with a scaled trophy cloak",
+  "clothes": "a sleeveless one-piece swamp-green hide suit, close from its short stand collar to the ankles and laced up the front, a ragged short cloak of overlapping bog-ochre monster scales edged with a row of long fangs and thrown back from her bare arms, a tan cloth headband, a wide leather belt of corked potion-red vials, and mud-dark thigh-high wading boots",
   "palette": [
    [
-    "jungle green",
-    "#335c2e"
+    "swamp green",
+    "#47632a"
    ],
    [
-    "dry clay",
-    "#b9764c"
+    "bog ochre",
+    "#c28c34"
    ],
    [
-    "sweatcloth tan",
-    "#dfcc9f"
+    "potion red",
+    "#c8352f"
    ]
   ],
-  "kit": "a heavy, broad-bladed trail machete with a wooden grip, and its clay-brown leather sheath",
-  "variant": "heavy trail machete",
+  "kit": "a heavy broad-bladed machete with a silvered edge and a horn grip, and a belt of small corked potion vials",
+  "variant": "silver-edged monster machete",
   "work": "Survival: hunts game and gathers wild roots and herbs for the camp's stores"
  }
 ]

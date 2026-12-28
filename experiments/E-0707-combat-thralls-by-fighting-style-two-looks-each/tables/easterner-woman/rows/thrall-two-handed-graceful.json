@@ -51,10 +51,10 @@
   "group": "thrall-two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-two-handed-graceful-2",
-  "name": "Chinese governor's-bodyguard thrall",
+  "name": "Chinese sword immortal thrall",
   "archetypeFamily": "femme fatale",
-  "twist": "Elegant and dangerous, a Chinese governor's bodyguard smiles at her rivals until they forget her blade.",
-  "personality": "elegant, charming, dangerous, patient",
+  "twist": "An elegant Chinese sword immortal in flowing white robes who smiles from far away while her long sword flies by itself.",
+  "personality": "elegant, distant, dangerous, patient",
   "expression": "a slow, knowing smile, eyes half-lowered",
   "face": "a Chinese face, a mature adult woman with pale skin, a soft heart shape, a delicate high-bridged nose and full wine-red lips; long amber eyes with heavy lashes under fine arched brows; blue-black hair in a low side chignon with one long loose lock",
   "body": "curvy",
@@ -62,35 +62,35 @@
   "mark": "",
   "heightCm": 165,
   "clothingFamily": "revealing",
-  "clothingSubtype": "midriff-window silk jacket over wide pleated trousers, eastern dress",
-  "clothes": "a short, fitted jacket of faded jade-black silk with a low round neckline, long flared sleeves and a wide diamond-shaped window over the bare midriff, edged in rubbed faded-gold embroidery; high-waisted, very wide trousers of pleated wine silk, held by a flat jade-black waistband, their hems frayed over low wine slippers",
+  "clothingSubtype": "low-cut immortal's gown with a sheer outer robe, eastern dress",
+  "clothes": "a flowing snow-white silk gown with a fitted, lined bodice cut straight and low over the bust, a high silver-blue sash, and layered skirts parted by one slit to mid-thigh; over it a long, sheer ice-blue outer robe with sweeping sleeves, slipped to the elbows to bare her shoulders, its trailing hem frayed; white silk slippers",
   "palette": [
    [
-    "jade black",
-    "#1f3b36"
+    "snow white",
+    "#f4f5f3"
    ],
    [
-    "faded gold",
-    "#b99a55"
+    "ice blue",
+    "#b5d0de"
    ],
    [
-    "wine",
-    "#6e2438"
+    "silver blue",
+    "#7f95ab"
    ]
   ],
-  "kit": "a long, slender two-handed straight sword with a small faded-gold guard and a wine silk tassel",
-  "variant": "slender two-handed straight sword",
-  "work": "Gladiator: lures bold rivals close with a smile and ends the bout in one stroke",
+  "kit": "a long, slender two-handed straight sword that hovers and flies by itself, trailing a thin ribbon of pale-blue light",
+  "variant": "flying two-handed straight sword",
+  "work": "Gladiator: lets her flying sword disarm bold rivals and ends the bout in one stroke",
   "heritage": "chinese",
   "skin": "pale",
   "dress": "eastern",
   "disposition": "Charmer",
-  "before": "A governor's companion who was secretly her bodyguard",
+  "before": "A sword immortal who lived on a misty peak",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
   "restraint": "A thin hammered iron ring of a collar sits close round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a long slender straight sword",
+  "jobPiece": "a long flying straight sword",
   "keepsake": "a carved green jade hairpin"
  }
 ]

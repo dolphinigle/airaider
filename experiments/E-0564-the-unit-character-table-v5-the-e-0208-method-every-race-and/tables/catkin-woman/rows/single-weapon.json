@@ -4,9 +4,9 @@
   "group": "single-weapon",
   "job": "Single weapon (Melee fighting style)",
   "id": "single-weapon-1",
-  "name": "Catkin rapier swashbuckler",
+  "name": "Catkin red mage",
   "archetypeFamily": "trickster",
-  "twist": "A laughing catkin swashbuckler who cuts belts with her rapier and bows to the victim.",
+  "twist": "A dashing catkin red mage who cuts belts with her rapier, sets the hat alight and heals the victim with a bow.",
   "personality": "playful, daring, quick-witted, charming",
   "expression": "a wide, laughing grin with one eyebrow raised",
   "face": "sun-tanned skin, a lean adult face with high cheekbones, a pointed chin and a wide mouth with one small fang showing; bright sea-green eyes with slit pupils; long dark caramel hair in loose waves down her back under a wide teal hat with a mustard feather; ginger cat ears through the hat brim, a small gold hoop in one",
@@ -15,9 +15,13 @@
   "mark": "",
   "heightCm": 174,
   "clothingFamily": "revealing",
-  "clothingSubtype": "open-front top, swashbuckler",
-  "clothes": "a loose ruffle-white shirt with full sleeves, its front laces open in a deep neckline and its collar slipping off one sun-tanned shoulder, a laced sea-teal waist cincher, fitted dark teal breeches, a mustard-gold sash knotted at the side and high brown cuffed boots",
+  "clothingSubtype": "open-front shirt under a red mage's tailcoat",
+  "clothes": "a wide teal hat with a long mustard feather, a sweeping crimson short cape clasped at one shoulder, a sleeveless crimson tailcoat open over a loose ruffle-white shirt with full sleeves and a deep unlaced neckline, a laced crimson waist cincher, fitted white breeches, a single teal glove and high cuffed crimson boots",
   "palette": [
+   [
+    "mage crimson",
+    "#c4202f"
+   ],
    [
     "ruffle white",
     "#f8f3e8"
@@ -25,14 +29,10 @@
    [
     "sea teal",
     "#187a8c"
-   ],
-   [
-    "mustard gold",
-    "#cc9420"
    ]
   ],
-  "kit": "a slim rapier with a swept gold hilt and a teal leather scabbard",
-  "variant": "swept-hilt rapier",
+  "kit": "a slim rapier with a swept gold hilt, a small bright flame and a soft green healing light",
+  "variant": "swept-hilt rapier with fire and healing magic",
   "work": "Negotiation: haggles with travelling merchants at the trading post and talks their prices down"
  },
  {
@@ -40,9 +40,9 @@
   "group": "single-weapon",
   "job": "Single weapon (Melee fighting style)",
   "id": "single-weapon-2",
-  "name": "Catkin straight-sword duellist",
+  "name": "Catkin smoke-veil ninja",
   "archetypeFamily": "kuudere",
-  "twist": "A detached catkin who ends fights with one straight cut and cleans her blade in silence.",
+  "twist": "A detached catkin ninja who drops from the smoke, makes one straight cut and cleans her short sword in silence.",
   "personality": "calm, reserved, exact, quietly considerate",
   "expression": "a cool, level gaze with closed lips",
   "face": "pale beige skin, a smooth oval adult face with a straight nose, long dark lashes and full, unsmiling lips; cool blue almond-shaped eyes with slit pupils; very long, straight dark blue hair with even bangs; cream cat ears darkening to blue-grey tips",
@@ -51,24 +51,24 @@
   "mark": "",
   "heightCm": 169,
   "clothingFamily": "skintight",
-  "clothingSubtype": "wrapped cloth suit with split overskirt",
-  "clothes": "a close-fitting ink-blue suit of wrapped matt cloth with a high collar and long sleeves, pale grey binding along the crossed front, a wide muted-teal waist sash, a short ink-blue overskirt split at both sides over tight matching leggings, pale grey forearm wraps and soft dark ankle boots",
+  "clothingSubtype": "wrapped ninja suit with split overskirt and scarf",
+  "clothes": "a close-fitting long-sleeved midnight-indigo ninja suit of wrapped cloth, crossed at the front over a fine dark mesh collar, a long smoke-lilac scarf wound loosely round the neck with two trailing ends, a wide lilac waist sash, a short overskirt split at both sides over tight matching leggings, silver-plated hand guards and soft split-toed boots",
   "palette": [
    [
-    "ink blue",
-    "#1f2f57"
+    "midnight indigo",
+    "#262a63"
    ],
    [
-    "pale grey",
-    "#cdd2d6"
+    "smoke lilac",
+    "#bcb3d6"
    ],
    [
-    "muted teal",
-    "#4f8d93"
+    "moon silver",
+    "#dfe4ea"
    ]
   ],
-  "kit": "a straight single-edged sword with a small square guard, a grey-wrapped grip and a plain ink-blue scabbard",
-  "variant": "straight single-edged sword",
+  "kit": "a short straight sword with a small square guard and an indigo scabbard, three round smoke bombs and a pouch of throwing stars",
+  "variant": "short straight ninja sword",
   "work": "Doctor: cleans and stitches wounds in the infirmary with a steady hand"
  },
  {

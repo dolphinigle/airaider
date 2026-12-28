@@ -4,9 +4,9 @@
   "group": "bow",
   "job": "Bow (Ranged fighting style)",
   "id": "bow-1",
-  "name": "Korean noble dawn archer",
+  "name": "Korean dawn-light arcane archer",
   "archetypeFamily": "aloof prince",
-  "twist": "A distant Korean noble archer who shoots one arrow at dawn and never misses it.",
+  "twist": "A proud Korean arcane archer who looses one arrow of dawn light each morning and never needs a second.",
   "personality": "distant, proud, disciplined, quietly courteous",
   "expression": "cool, remote gaze with closed lips",
   "face": "a Korean face with fair, clear skin, a long refined oval shape, high smooth cheekbones, a straight slim nose, single-lidded remote dark grey eyes and fine straight brows; clean-shaven; glossy black hair drawn up into a neat topknot held by a pale jade ring",
@@ -16,24 +16,24 @@
   "heightCm": 180,
   "bulge": "none",
   "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "courtly tunic and overgown",
-  "clothes": "a knee-length sage-green brocade tunic with a broad round collar and straight sleeves, a black belt with small jade plates, an open sleeveless quilted overgown in pale coral, loose white trousers gathered at the ankle and black felt boots; only the face, neck and hands show",
+  "clothingSubtype": "pleated noble archer's coat",
+  "clothes": "a noble archer's long ivory silk coat with a crossed collar, fitted at the waist and pleated below to the knee, its hem fading into dawn coral, gold cloud embroidery over the shoulders, a coral cord belt with a jade ring, one sleeve bound close by a gold-trimmed archer's guard, loose white trousers and black felt boots",
   "palette": [
    [
-    "sage brocade",
-    "#a3b79a"
+    "ivory silk",
+    "#f6efe0"
    ],
    [
-    "belt black",
-    "#2a2a2c"
+    "dawn coral",
+    "#f08f78"
    ],
    [
-    "pale coral",
-    "#efa995"
+    "sunrise gold",
+    "#e2b04a"
    ]
   ],
-  "kit": "a short, deeply curved horn recurve bow with a black-wrapped grip, a jade thumb ring and a slim black quiver of white-feathered arrows",
-  "variant": "horn recurve bow",
+  "kit": "a short, deeply curved horn recurve bow with gold inlay, a jade thumb ring and one arrow of rose-gold light",
+  "variant": "horn recurve bow with arrows of dawn light",
   "work": "Artistry: plays the two-stringed fiddle for the company's evening performances",
   "heritage": "korean",
   "skin": "fair",

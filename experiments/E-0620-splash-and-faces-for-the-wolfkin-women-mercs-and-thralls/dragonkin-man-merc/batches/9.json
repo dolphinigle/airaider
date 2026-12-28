@@ -134,22 +134,23 @@
  },
  {
   "id": "melee-unorthodox-4",
-  "plan": "one-armed push-ups under his iron weight",
+  "plan": "Bursting out of prison behind his swinging iron ball",
   "kind": "movement",
-  "shape": "lie",
-  "low": true,
+  "shape": "side swing",
+  "low": false,
   "eyes": "viewer",
-  "pose": "He powers through a one-armed push-up with the great iron weight on his back, smirking in challenge, his eyes on the viewer.",
-  "place": "On a hot, sunny noon, on a plank wrestling platform in a village square.",
-  "out": "a sleeveless cobalt-blue linen shirt ripped open down both sides and baring his flanks, tight grey wool breeches, plain red belt, red cloth wrist wraps, low grey leather boots",
-  "kit": "a heavy round iron weight on a long chain",
-  "look": "thick steel-dark dragon horns, dead straight, raked back, short dark cheek spikes, short crown spines, long straight snout, jutting silver chin, glossy royal-blue scales, no hair, narrow red eyes",
+  "pose": "He bursts out through a shattered prison wall, swinging his iron ball on its chain, smirking in challenge, his hard red eyes on the viewer.",
+  "place": "On a rainy night, outside a stone prison, with guards' lanterns far behind.",
+  "out": "a ragged black and dirty-white striped prison shirt, sleeves torn off, ripped open over his bare scaled chest, matching striped breeches torn below the knee, a rope belt, broken iron shackles on both wrists and bare clawed feet",
+  "kit": "a black iron prison ball on a long chain",
+  "look": "a dragon with glossy royal-blue scales, silver throat, chest and belly, straight steel-dark dragon horns, cheek spikes, crown spines, blue tail, narrow red eyes",
   "faces": [
-   "glancing sideways, counting your lifts",
-   "panting, tongue out, triumphant",
-   "cheeks bulging, holding breath, purple snout",
-   "reluctant awe, lower lip pushed up"
-  ]
+   "a hard, direct stare",
+   "a daring, blade-toothed smirk",
+   "jaw jutting, spikes flared",
+   "red eyes wide, snout jerked back"
+  ],
+  "ears": ""
  },
  {
   "id": "single-weapon-1",
@@ -172,15 +173,15 @@
  },
  {
   "id": "spirit-unorthodox-2",
-  "plan": "scolding three sheepish ghosts with his handbell",
+  "plan": "scolding three sheepish ghosts with his broom",
   "kind": "attitude",
   "shape": "power stance",
   "low": false,
   "eyes": "viewer",
-  "pose": "He shakes his handbell at three sheepish little ghosts, fist on hip, his tired scowl turned to the viewer, eyes on the viewer",
+  "pose": "He shakes his stubby birch broom at three sheepish little ghosts, fist on hip, his tired scowl turned to the viewer, eyes on the viewer",
   "place": "On a drizzly grey afternoon, in a muddy cabbage field by a crooked fence.",
   "out": "an old knee-length faded green wool coat with a wide turned-up collar and patched elbows, open over his bare chest and round belly, broad leather belt, soil-brown trousers, muddy boots",
-  "kit": "a small iron handbell and three pale-blue ghosts",
+  "kit": "a stubby birch broom and three pale-blue ghosts",
   "look": "short chipped horns with mossy grooves, crown row of tombstone-like bony plates, beard of chin spines, smooth head with no ears, blunt tan snout, earth-green scales, no hair, blue eyes",
   "faces": [
    "a tired, put-upon scowl",

@@ -4,10 +4,10 @@
   "group": "two-handed-heavy",
   "job": "Two-handed heavy (Melee fighting style)",
   "id": "two-handed-heavy-1",
-  "name": "Dragonkin cleaver-sword berserker",
+  "name": "Dragonkin blue-flame death knight",
   "archetypeFamily": "berserker",
-  "twist": "A quiet dragonkin who swings a huge cleaver-blade and becomes a red storm once battle starts.",
-  "personality": "quiet, patient, steady, frightening in battle",
+  "twist": "A huge, silent dragonkin death knight whose rune sword burns blue and drags him into slaughter once battle starts.",
+  "personality": "silent, patient, steady, frightening in battle",
   "expression": "a calm, half-lidded quiet look",
   "face": "a handsome adult dragon face with matt blood-red scales and a smoky grey jaw and throat, a long viper-like wedge-shaped snout, flat bony cheek plates, massive dark dragon horns, rugged, notched by blades and raked back, pale yellow eyes with slit pupils, three healed claw marks raked across the snout; no head hair: smooth blood-red scales over his crown",
   "body": "bara",
@@ -15,25 +15,25 @@
   "mark": "face scar: three healed claw marks raked across the snout",
   "heightCm": 194,
   "bulge": "none",
-  "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "long hooded wool coat",
-  "clothes": "a long loose lichen-grey heavy wool coat to the shins, closed with deep rust toggles and a wide rust cloth sash, its broad hood down at the back of his neck, frost-white wool lining at the cuffs and collar, loose deep rust wool trousers tucked into tall grey hide boots",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "full plate, black spiked death knight's plate",
+  "clothes": "massive pitch-black full plate with jagged edges covering him from neck to foot, cold blue flame glowing through the narrow seams of the breastplate and belly plates, huge spiked shoulder guards, clawed gauntlets, heavy pointed greaves, a tall black collar open in front of his throat, a torn oxblood waist cloth hanging between broad thigh plates, his horned head bare",
   "palette": [
    [
-    "lichen grey",
-    "#8a8f84"
+    "pitch black",
+    "#18191e"
    ],
    [
-    "deep rust",
-    "#8c3b1e"
+    "cold flame blue",
+    "#35a9f5"
    ],
    [
-    "frost white",
-    "#edeff0"
+    "oxblood",
+    "#6a1c20"
    ]
   ],
-  "kit": "a huge greatsword with a broad square-tipped cleaver blade and a long grip wrapped in rust-red leather",
-  "variant": "cleaver greatsword",
+  "kit": "a huge black greatsword with a square-tipped cleaver blade, a row of carved runes burning with cold blue flame along it",
+  "variant": "burning rune greatsword",
   "work": "Mining: breaks ore from the rock face in the mine"
  },
  {

@@ -51,9 +51,9 @@
   "group": "thrall-two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-two-handed-graceful-2",
-  "name": "Nordic royal-bodyguard thrall",
+  "name": "Nordic death-knight thrall",
   "archetypeFamily": "haunted veteran",
-  "twist": "A grave Nordic bodyguard who lost her king and still stands watch through sleepless nights.",
+  "twist": "A grave Nordic death knight who fell beside her king and still keeps his watch with a cold blue rune sword.",
   "personality": "grave, watchful, loyal, weary, enduring",
   "expression": "tired, watchful eyes, lips closed in quiet sorrow",
   "face": "a Nordic face, a mature beauty with fair skin, faint shadows under the eyes, high cheekbones, a high-bridged nose and full, unsmiling lips; deep-set storm-blue eyes under straight brows; ash-brown, shoulder-length waves half tied back, a few strands loose at the temples",
@@ -62,34 +62,34 @@
   "mark": "",
   "heightCm": 175,
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "fluted half-plate",
-  "clothes": "a dented half-plate of fluted dull steel, with a closed breastplate narrowing to the waist, broad shoulder plates edged in tarnished brass, plated upper arms and short hip plates, over a faded burgundy quilted arming dress with long sleeves and a torn calf-length skirt; dull steel shin guards over dark boots",
+  "clothingSubtype": "frost-rimed fluted black plate with a shredded wool skirt",
+  "clothes": "a dented full harness of fluted blackened steel, rimed with pale frost along every edge, its closed breastplate narrowing to the waist, with smooth rounded shoulder plates and slim plated sleeves; faint cold-blue runes glow down the breastplate; a long split skirt of shredded ash-grey wool under short hip plates, a thin ash-grey cloak in tatters, plated black boots",
   "palette": [
    [
-    "dull steel",
-    "#8A8F94"
+    "blackened steel",
+    "#343B45"
    ],
    [
-    "faded burgundy",
-    "#6E3540"
+    "cold blue",
+    "#6CB4DC"
    ],
    [
-    "tarnished brass",
-    "#9C8350"
+    "ash grey",
+    "#A9ACAF"
    ]
   ],
-  "kit": "a long, straight zweihander with a plain steel crossguard and a worn burgundy-wrapped grip",
-  "variant": "straight zweihander",
+  "kit": "a long, straight zweihander of dark steel, its blade cut with glowing blue runes and licked by a cold blue flame",
+  "variant": "runed zweihander",
   "heritage": "nordic",
   "skin": "fair",
   "dress": "western",
   "disposition": "Enduring",
-  "before": "A royal bodyguard who outlived her king",
+  "before": "A royal bodyguard who fell beside her king",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
   "restraint": "A broad, flat collar of rough dark iron circles her neck, its front smooth and plain all the way round, and a heavy iron cuff on each wrist is joined to the other by a long iron chain.",
-  "jobPiece": "straight zweihander",
+  "jobPiece": "cold blue rune zweihander",
   "keepsake": "a tarnished brass royal badge pinned at her belt",
   "work": "Gladiator: fights the closing duel and shields the beaten from further blows"
  }

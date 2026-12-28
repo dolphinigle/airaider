@@ -4,9 +4,9 @@
   "group": "thrall-dual-wield",
   "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-dual-wield-2",
-  "name": "Orc cane-cutter thrall",
+  "name": "Orc demon hunter thrall",
   "archetypeFamily": "rival",
-  "twist": "A headstrong orc cane cutter who refuses every order and means to outdo everyone.",
+  "twist": "A headstrong, tattooed orc demon hunter, cast out by her clan, who refuses every order and means to outkill every rival.",
   "personality": "headstrong, competitive, fiery, proud",
   "expression": "a hot, challenging glare with a crooked sneer",
   "face": "a bold, striking adult orc face with deep pine-green skin, a strong angular jaw, full cheeks, a broad nose, wide full lips, thick upward-curving tusks, pointed ears, fierce gold eyes under slanted brows, and orange-red hair in a short, spiky layered cut",
@@ -16,31 +16,31 @@
   "heightCm": 178,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a sleeveless knee-length tunic-dress of dusty-cobalt sackcloth with a deep V neckline laced across at its lowest point, ragged armholes, both sides split to mid-thigh over short cobalt breeches, a wide dull-lime cloth sash knotted at one hip, frayed bone-coloured strips wound round the shins, bare arms and feet",
+  "clothes": "a sleeveless night-blue hide vest with ragged armholes, laced under the bust over a bone-coloured cloth band, its deep open neckline showing cleavage; a long torn night-blue half-skirt split at both sides over short breeches; a blood-orange sash with one curled black demon horn hung from it; bold, jagged bone-white tattoos down both bare arms; bone shin wraps, bare feet",
   "palette": [
    [
-    "dusty cobalt",
-    "#3f5f9e"
-   ],
-   [
-    "dull lime",
-    "#a3ad4a"
+    "night blue",
+    "#2f3f6b"
    ],
    [
     "bone",
     "#ddd3bd"
+   ],
+   [
+    "blood orange",
+    "#c4532d"
    ]
   ],
-  "kit": "a matched pair of broad short swords with heavy chopping blades and bone-coloured cloth grips",
-  "variant": "twin broad short swords",
+  "kit": "a matched pair of broad, crescent-curved swords with blackened steel blades and bone-coloured cloth grips",
+  "variant": "twin crescent blades",
   "disposition": "Defiant",
-  "before": "A sugar-cane cutter who won every harvest contest",
+  "before": "A demon hunter cast out by her clan",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "middle",
   "restraint": "A rough dark iron manacle on each wrist, the two joined by a long slack chain, and a riveted iron collar, its front smooth and plain all the way round.",
-  "jobPiece": "a pair of broad short swords",
-  "keepsake": "a faded lime ribbon round one upper arm",
-  "work": "Gladiator: races her partner to beat the most opponents before the horn"
+  "jobPiece": "a pair of crescent-curved swords",
+  "keepsake": "",
+  "work": "Gladiator: races her partner to beat the most opponents in every bout"
  }
 ]

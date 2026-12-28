@@ -1,0 +1,766 @@
+{
+"northerner-woman/thrall-holy-2": {
+"kind": "thrall",
+"job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+"id": "thrall-holy-2",
+"name": "Slavic vampire-hunter thrall",
+"archetypeFamily": "chuunibyou",
+"twist": "A theatrical Slavic vampire hunter who swears grand oaths against the night and cracks a blazing whip of holy light.",
+"personality": "theatrical, fervent, proud, brave",
+"expression": "a blazing, wide-eyed look with a grand, daring smile",
+"face": "a Slavic face, a grown woman's, with luminous fair skin, wide sculpted cheekbones, a slim straight nose, full rose lips and a defined chin; jet-black hair in a high ponytail with long loose side locks; burning pale-gold eyes under sharply arched black brows",
+"body": "voluptuous",
+"bodyText": "a very full bust, a clear waist, wide hips and soft strong thighs, luminous fair skin on the bare shoulders, arms and back",
+"mark": "",
+"heightCm": 172,
+"clothingFamily": "revealing",
+"clothingSubtype": "sleeveless long hunter's coat open over a halter blouse with a cleavage keyhole",
+"clothes": "a long sleeveless hunter's coat of faded crimson wool, its high collar turned back and its tattered skirts reaching the calves, worn open over a fitted smoke-white halter blouse with a cleavage keyhole; high-waisted black wool breeches, a wide belt holding a row of small stoppered holy-water vials and one garlic bulb, scuffed tall black boots; bare arms and shoulders",
+"palette": [
+[
+"faded crimson",
+"#8E2F3A"
+],
+[
+"smoke white",
+"#DCDAD3"
+],
+[
+"worn black",
+"#2A282C"
+]
+],
+"kit": "a long whip of blazing white light springing from a short silver-bound handle, and small glass vials of holy water",
+"variant": "whip of holy light",
+"heritage": "slavic",
+"skin": "fair, luminous",
+"dress": "western",
+"disposition": "Dramatic",
+"before": "A vampire hunter who guarded a great foggy city",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "middle",
+"restraint": "A rough dark iron cuff on each wrist, the two joined by a long iron chain, and a riveted iron collar around her neck, its front smooth and plain all the way round.",
+"jobPiece": "a whip of white light with a silver-bound handle",
+"keepsake": "a small silver-capped holy-water vial on a cord at her waist",
+"work": "Priest: blesses rows of water vials at the shrine with sparks of white light and grand vows"
+},
+"southerner-man/thrall-crossbow-2": {
+"kind": "thrall",
+"job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
+"id": "thrall-crossbow-2",
+"name": "Island monster-hunter thrall",
+"archetypeFamily": "jaded cynic",
+"twist": "A weary Island monster hunter who shrugs at sea serpents and glory alike and lets his huge crossbow answer.",
+"personality": "weary, cynical, dry, steady, resigned",
+"expression": "a tired, flat look with one corner of the mouth pulled down",
+"face": "a Polynesian islander face, weathered tanned skin, shoulder-length dark hair streaked with grey in a low tail, dark stubble, weary sea-green eyes with fine creases, heavy straight brows, a wide strong nose, a heavy square jaw",
+"body": "bara",
+"bodyText": "a massive sculpted build, one huge tanned shoulder and thick chest muscle showing, hard abs, heavy rower's arms, broad tanned calves",
+"mark": "",
+"heightCm": 187,
+"bulge": "none",
+"clothingFamily": "",
+"clothingSubtype": "",
+"clothes": "a long ragged tunic of sail-cream sackcloth to the shins, slung from the left shoulder with the right shoulder bare, its hem frayed and salt-stiff; over the left shoulder a heavy trophy cloak of torn kelp-green sea-serpent hide, its edge hung with long ivory serpent teeth; a tarred rope belt holding three stoppered potion bottles; bare feet",
+"palette": [
+[
+"kelp green",
+"#4A6350"
+],
+[
+"sail cream",
+"#D8CFB6"
+],
+[
+"tar black",
+"#35302D"
+]
+],
+"kit": "a huge, heavy monster-hunting crossbow with thick bow arms of pale sea-beast rib, and a bundle of long barbed bolts",
+"variant": "giant rib-armed crossbow",
+"heritage": "beach",
+"skin": "tanned",
+"dress": "southern",
+"disposition": "Resigned",
+"before": "A monster hunter who lost his ship to debt",
+"clothesKind": "rags",
+"ragsCut": "covered",
+"restraintWeight": "heavy",
+"restraint": "A heavy riveted dark iron collar, with one chain running down from it to a rough iron cuff on his left wrist and a second chain running down to a matching cuff on his right wrist.",
+"jobPiece": "huge monster-hunting crossbow",
+"keepsake": "",
+"work": "Marksman: puts one heavy bolt after another through a swinging wooden sea serpent, without cheering"
+},
+"catkin-woman/thrall-dark-1": {
+"kind": "thrall",
+"job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+"id": "thrall-dark-1",
+"name": "Catkin potion-witch thrall",
+"archetypeFamily": "onee-san",
+"twist": "A mellow, teasing catkin witch with a crooked broom and a black shadow cat who spoils the nervous fighters with sweet potions.",
+"personality": "mellow, teasing, generous, contented",
+"expression": "a lazy, knowing smile with warm half-lidded eyes",
+"face": "a mature, beautiful adult face with olive skin, high cheekbones, a long, elegant nose and wide, full lips; ash-silver hair in a loose low bun with falling strands; silver cat ears with black tips; plum eyes with slit pupils under dark arched brows",
+"body": "voluptuous",
+"bodyText": "a tall, full figure with a very full bust, wide hips and soft strong thighs; smooth olive shoulders lightly smudged with soot; a long silver tail",
+"mark": "",
+"heightCm": 175,
+"clothingFamily": "",
+"clothingSubtype": "",
+"clothes": "a soft, patched pointed hat of soot-black felt with a drooping tip, worn far back so both cat ears stand clear in front of its brim; a faded plum sackcloth wrap blouse off both shoulders, its deep neckline crossed over a firm lining, with loose ragged sleeves; a honey-yellow waist cloth hung with small round potion bottles; a full, torn soot-black skirt to the ankles; flat black cloth shoes",
+"palette": [
+[
+"faded plum",
+"#74506F"
+],
+[
+"soot black",
+"#29272A"
+],
+[
+"honey yellow",
+"#C79A4A"
+]
+],
+"kit": "a crooked witch's broom with rough twigs trailing soft black shadow, and a slender black cat made of the same shadow",
+"variant": "crooked shadow broom",
+"disposition": "Content in slavery",
+"before": "A witch who sold sweet potions in a city",
+"clothesKind": "rags",
+"ragsCut": "open",
+"restraintWeight": "none",
+"restraint": "none",
+"jobPiece": "crooked witch's broom",
+"keepsake": "",
+"work": "Mage: sweeps lingering curses out of old enchanted objects with her crooked shadow broom"
+},
+"southerner-woman/thrall-fire-2": {
+"kind": "thrall",
+"job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
+"id": "thrall-fire-2",
+"name": "Island fire-witch thrall",
+"archetypeFamily": "brat",
+"twist": "A smug Island witch in an enormous pointed hat who teases every rival and lights her cauldron with a snap.",
+"personality": "smug, teasing, spoiled, confident, charming",
+"expression": "a smug, lopsided smirk with one raised brow and half-lowered eyes",
+"face": "a Polynesian islander face with warm brown skin, high wide cheekbones, a soft rounded nose, full lips and a defined adult jaw; glossy copper-brown hair in big loose curls gathered in a high side ponytail, soft bangs swept across the brow; bright hazel eyes under neat arched brows",
+"body": "voluptuous",
+"bodyText": "a very full bust, wide hips, soft strong thighs, smooth warm brown skin on the open neckline, forearms and calves",
+"mark": "",
+"heightCm": 169,
+"clothingFamily": "revealing",
+"clothingSubtype": "witch's dress with a cleavage window, short in front with a long train",
+"clothes": "an enormous wide-brimmed pointed hat of charred-black felt, its tall tip folded over and its band faded ember orange, tilted above the side ponytail; a fitted ember-orange witch's dress with a laced black bodice and a cleavage window, short puffed sleeves, the skirt cut short in front over snug ash-white shorts and falling behind in a long singed, ragged train; bare legs and feet",
+"palette": [
+[
+"faded ember orange",
+"#C4642F"
+],
+[
+"charred black",
+"#302A2B"
+],
+[
+"ash white",
+"#CFC8BD"
+]
+],
+"kit": "a small, round black iron cauldron with a carrying handle, brimming with bright orange flame, and little sparks at her fingertips",
+"variant": "hand cauldron of flame",
+"work": "Mage: lights the tower's spell braziers from her little cauldron and teases the slower mages",
+"heritage": "beach",
+"skin": "brown",
+"dress": "southern",
+"disposition": "Charmer",
+"before": "A spoiled witch who tended a volcano's fires",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "middle",
+"restraint": "A rough dark iron manacle closes round each wrist, the two joined by a short chain, and a hinged iron collar sits round her neck, its front smooth and plain all the way round.",
+"jobPiece": "a small iron cauldron of flame",
+"keepsake": ""
+},
+"catkin-man/thrall-melee-unorthodox-1": {
+"kind": "thrall",
+"job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+"id": "thrall-melee-unorthodox-1",
+"name": "Catkin tomb-delver thrall",
+"archetypeFamily": "sly rogue",
+"twist": "A cheeky catkin treasure hunter who swings into forgotten tombs on his grappling rope and charms his way back out.",
+"personality": "quick-witted, cheerful, charming, resourceful",
+"expression": "a crooked, easy grin with one raised brow",
+"face": "a roguish, handsome adult puma face, smooth plain tan fur, a white muzzle edged in dark brown, a pink-brown nose, dark ear backs, a small plain ring in the right ear, sly sea-green eyes; tousled sandy-brown hair falling between clear ears",
+"body": "hunk",
+"bodyText": "agile, well-cut hunk furry build, firm chest, tight abs and strong climber's shoulders, smooth tan fur, a creamy white furry chest, a long dark-tipped tail",
+"mark": "",
+"heightCm": 178,
+"bulge": "none",
+"clothingFamily": "",
+"clothingSubtype": "",
+"clothes": "a ragged, sleeveless faded-teal waistcoat hanging open over his bare furry chest and abs, a slanting strap of small pockets holding lock picks and little trap tools, dust-brown canvas trousers torn off at mid-calf with a square patch on one knee, a wide rope belt carrying a small tin lantern and a bulging little treasure sack, bare paws",
+"palette": [
+[
+"faded teal",
+"#3F7F83"
+],
+[
+"dust brown",
+"#94795A"
+],
+[
+"old gold",
+"#C9A03F"
+]
+],
+"kit": "a three-pronged iron grappling hook on a long coiled rope, hanging at the hip beside a small tin lantern",
+"variant": "grappling hook",
+"disposition": "Cheerful survivor",
+"before": "A treasure hunter who climbed into sealed tombs",
+"clothesKind": "rags",
+"ragsCut": "open",
+"restraintWeight": "heavy",
+"restraint": "A heavy iron cuff on each wrist, the two joined by a long, slack iron chain that lets his arms swing wide, with a rough rawhide cord collar round his neck.",
+"jobPiece": "a grappling hook on a rope",
+"keepsake": "",
+"work": "Gladiator: hooks shields away from his rivals and winks at the stands"
+},
+"dragonkin-woman/thrall-ranged-unorthodox-2": {
+"kind": "thrall",
+"job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
+"id": "thrall-ranged-unorthodox-2",
+"name": "Dragonkin treasure-hunter thrall",
+"archetypeFamily": "trickster",
+"twist": "A greedy, smooth-talking dragonkin treasure hunter in a wide hat who cracks her whipcord and sells the map twice.",
+"personality": "smooth-talking, watchful, patient, charming, sly",
+"expression": "a soft, closed-lipped smile with sharp, measuring eyes",
+"face": "a fine-boned adult face with warm beige skin, high cheekbones, a long slim nose and a neat, narrow chin; dark raspberry hair, jaw-length and wavy, swept to one side; slim, smooth parchment-pale horns angled back; bright grey-green eyes with slit pupils",
+"body": "slender",
+"bodyText": "tall and willowy with long legs, a narrow waist and light muscle; warm beige skin, a long verdigris dragon tail covered in scales, heavy at the base, with a low crest",
+"mark": "",
+"heightCm": 174,
+"clothingFamily": "",
+"clothingSubtype": "",
+"clothes": "a battered wide-brimmed explorer's hat of saddle-brown felt, its brim resting in front of her swept-back horns; a snug dull-raspberry sackcloth jerkin, high at the neck and bare at both shoulders, laced down the front and frayed at the hip; close parchment-coloured breeches patched at one thigh; a long map tube slung at her back on a cord; brown cloth strips bound round the shins, flat cloth shoes",
+"palette": [
+[
+"dull raspberry",
+"#9A4F66"
+],
+[
+"saddle brown",
+"#6F4B33"
+],
+[
+"parchment",
+"#CFC09C"
+]
+],
+"kit": "a long braided whipcord with a short wooden grip, and a handful of sharp-pointed iron spinning tops in a belt pouch",
+"variant": "whipcord spinning tops",
+"disposition": "Schemer",
+"before": "A treasure hunter who sold every map twice",
+"clothesKind": "rags",
+"ragsCut": "fitted",
+"restraintWeight": "light",
+"restraint": "One broad, rough dark iron cuff is locked round her right wrist, with no chain.",
+"jobPiece": "her whipcord and iron spinning tops",
+"keepsake": "",
+"work": "Marksman: whips spinning tops across a long table to knock down rows of wooden pegs"
+},
+"dragonkin-woman/thrall-dark-2": {
+"kind": "thrall",
+"job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+"id": "thrall-dark-2",
+"name": "Dragonkin soul-bargain warlock thrall",
+"archetypeFamily": "haunted veteran",
+"twist": "A tormented dragonkin warlock who bargained away her soul in grief and still feels the demon's shadowy hand on her shoulder.",
+"personality": "quiet, grieving, watchful, protective, enduring",
+"expression": "a tired, steady gaze with closed lips",
+"face": "a lean, handsome adult face with wan olive-beige skin, hollow cheeks, a long straight nose, a firm jaw and faint shadows under sleepless moss-green eyes; chin-length charcoal hair with one grey streak, roughly swept back; matt black horns raked low",
+"body": "slender",
+"bodyText": "wan olive-beige skin, a tall, willowy build with long legs, a narrow waist and light muscle; a long charcoal dragon tail covered in scales, heavy at the base, with worn plates",
+"mark": "",
+"heightCm": 179,
+"clothingFamily": "skintight",
+"clothingSubtype": "side-laced hide sheath gown with a high pointed collar",
+"clothes": "a narrow, floor-length sheath gown of scuffed charcoal hide, moulded close from a high pointed collar to the hips, laced up one side with dull-moss cord over an opaque storm-grey lining, long tight sleeves ending in points over the hands, one side slit to mid-thigh over dull-moss hose, the hem worn to tatters above flat charcoal ankle boots",
+"palette": [
+[
+"scuffed charcoal",
+"#3D3F42"
+],
+[
+"dull moss",
+"#626A4C"
+],
+[
+"storm grey",
+"#8C939B"
+]
+],
+"kit": "a long, slim spear of solid black shadow edged in pale green fire, and one clawed hand of black smoke resting on her shoulder",
+"variant": "green-edged shadow spear",
+"disposition": "Enduring",
+"before": "A night scout who bargained for her dead patrol",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "none",
+"restraint": "none",
+"jobPiece": "a spear of black shadow",
+"keepsake": "a dead comrade's small bone whistle on a cord, worn over her collar",
+"work": "Mage: pins restless curses inside circles of shadow through the night watch"
+},
+"northerner-man/thrall-fire-2": {
+"kind": "thrall",
+"job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
+"id": "thrall-fire-2",
+"name": "Slavic green-fire warlock thrall",
+"archetypeFamily": "lecher",
+"twist": "A seductive Slavic warlock who dances with green fire, shows off his pact mark and invites admirers to sign too.",
+"personality": "flirtatious, warm, bold, playful",
+"expression": "a slow, inviting smile with one brow raised",
+"face": "a handsome adult Slavic face with fair, warmly flushed skin, wide cheekbones, a rounded straight nose, full lips and dimpled cheeks; teasing green eyes under thick auburn brows; wavy auburn-red hair falling to the jaw and a neat auburn goatee",
+"body": "musclegut",
+"bodyText": "big muscles with a big round belly, heavy chest and thick strong thighs, fair flushed skin with a light dusting of auburn hair",
+"mark": "",
+"heightCm": 183,
+"bulge": "large",
+"clothingFamily": "skimpy",
+"clothingSubtype": "bare-chested with a high-collared short warlock's cape and shorts",
+"clothes": "a short black shoulder cape with a tall flared collar and a faded poison-green lining, frayed along its edge and thrown back behind both shoulders, held by a dull-gold chain across the upper chest; his chest, big belly, arms and thighs bare; a broad dull-gold band on each upper arm; snug charcoal wool shorts with singed hems and a plain waistband; charcoal ankle wraps and bare feet",
+"palette": [
+[
+"poison green",
+"#5E9A48"
+],
+[
+"charcoal black",
+"#2F2C2E"
+],
+[
+"dull gold",
+"#B0924E"
+]
+],
+"kit": "a long, rippling ribbon of living green flame flowing from his open palm, and a simple horned pact mark glowing green over his heart",
+"variant": "green flame ribbon",
+"heritage": "slavic",
+"skin": "fair, warmly flushed",
+"dress": "southern",
+"bodyHair": "light",
+"disposition": "Charmer",
+"before": "A warlock who danced for admirers in night markets",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "light",
+"restraint": "A riveted dark iron cuff sits close round each thick wrist, with no chain between them.",
+"jobPiece": "a ribbon of living green flame",
+"keepsake": "",
+"work": "Mage: lights the tower's spell braziers with a slow, swaying ribbon of green flame",
+"lowerGarment": "snug charcoal wool shorts with singed hems"
+},
+"easterner-woman/thrall-faith-1": {
+"kind": "thrall",
+"job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+"id": "thrall-faith-1",
+"name": "Korean chant-drummer cultist thrall",
+"archetypeFamily": "brainwashed",
+"twist": "A blank, obedient Korean cultist who drums the forbidden chant in perfect time and believes every whispered word.",
+"personality": "calm, obedient, trusting, devout",
+"expression": "a faint, peaceful smile with a distant, unfocused gaze",
+"face": "a Korean face, sun-browned skin with freckles across the nose, an adult oval face with wide cheekbones, a small straight nose and softly full lips, wide, distant pale-amber single-lidded eyes, black-cherry hair in a short blunt bob with a straight fringe",
+"body": "slender",
+"bodyText": "sun-browned skin with freckled shoulders, tall and willowy, long legs, a narrow waist, light muscle in the arms",
+"mark": "",
+"heightCm": 168,
+"clothingFamily": "",
+"clothingSubtype": "",
+"clothes": "a narrow, sleeveless hooded robe of chalk-white sackcloth, the deep pointed hood resting on her straight fringe, crossed flat at the chest and bound snug from ribs to hips with many turns of black cord; its slim skirt frayed at mid-calf and split at both sides to the knee; one large open eye painted in dull vermilion on the front of the hood; plain hemp shoes",
+"palette": [
+[
+"chalk white",
+"#EBE7DC"
+],
+[
+"cord black",
+"#26242A"
+],
+[
+"dull vermilion",
+"#B5442F"
+]
+],
+"kit": "a flat round hand drum painted with one wide staring eye, a cloth-wrapped beater, and a small curved ritual knife at the waist",
+"variant": "eye-painted chant drum",
+"work": "Priest: leads the evening chant with a slow, even beat on her drum",
+"heritage": "korean",
+"skin": "sun-browned",
+"dress": "eastern",
+"disposition": "Brainwashed",
+"before": "A drummer for a hidden mountain cult",
+"clothesKind": "rags",
+"ragsCut": "fitted",
+"restraintWeight": "very light",
+"restraint": "She wears one thin cord tied round her right wrist.",
+"jobPiece": "a flat hand drum painted with an eye",
+"keepsake": ""
+},
+"dragonkin-woman/thrall-faith-2": {
+"kind": "thrall",
+"job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+"id": "thrall-faith-2",
+"name": "Dragonkin cult-recruiter thrall",
+"archetypeFamily": "onee-san",
+"twist": "A too-friendly dragonkin cultist who hands out eye pendants, laughs warmly and invites every captive to tonight's little ceremony.",
+"personality": "warm, talkative, unshaken, teasing, devout",
+"expression": "a broad, easy smile with crinkled, friendly eyes",
+"face": "a broad, handsome adult face with rich mahogany skin, strong cheekbones, a wide soft nose and generous lips; smiling gold-brown eyes with slit pupils under thick curved brows; dark indigo hair in many long, thin braids gathered behind; broad ochre-gold horns sweeping back",
+"body": "voluptuous",
+"bodyText": "a very full bust, broad hips and soft strong arms and thighs; rich mahogany skin, a very thick indigo dragon tail covered in scales with a golden-brown fur tuft",
+"mark": "",
+"heightCm": 179,
+"clothingFamily": "",
+"clothingSubtype": "",
+"clothes": "a roomy, floor-length ritual robe of washed-indigo sackcloth with very wide sleeves lined in faded ochre, closed to the throat, its big hood lying down behind her horns; a broad ochre cloth panel down the front painted with a column of plain open eyes; a frayed hem, one tin-grey patch at the knee, a knotted rope belt and rope sandals; only the forearms and feet show",
+"palette": [
+[
+"washed indigo",
+"#434B78"
+],
+[
+"faded ochre",
+"#B58840"
+],
+[
+"tin grey",
+"#969998"
+]
+],
+"kit": "a shoulder-high wooden staff with a curled top, hung with many small tin eye pendants, and a sheathed curved knife at the belt",
+"variant": "eye-pendant staff",
+"disposition": "Unruffled",
+"before": "A cultist who welcomed newcomers at a hidden temple",
+"clothesKind": "rags",
+"ragsCut": "covered",
+"restraintWeight": "light",
+"restraint": "A riveted iron collar sits round her neck, one short length of chain hanging from its front.",
+"jobPiece": "a wooden staff hung with eye pendants",
+"keepsake": "",
+"work": "Priest: hands blessed tin eye pendants to visitors and prays aloud for each one"
+},
+"orc-man/thrall-lightning-1": {
+"kind": "thrall",
+"job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+"id": "thrall-lightning-1",
+"name": "Orc storm-archmage thrall",
+"archetypeFamily": "daddy",
+"twist": "A wise old orc archmage in a long rich robe who teaches kindly while his staff crackles and his books circle.",
+"personality": "warm, steady, protective, patient",
+"expression": "a calm, fatherly half-smile with kind, tired eyes",
+"face": "handsome, dignified older orc; weathered sea-green skin, long straight nose, high cheekbones, firm square jaw; medium ivory tusks; wavy silver-grey hair swept back to the nape; full, neatly trimmed silver beard; pointed ears; warm amber eyes",
+"body": "mature",
+"bodyText": "tall, solid older man's build with broad square shoulders, a firm full chest, strong forearms and a trim waist, weathered sea-green skin",
+"mark": "",
+"heightCm": 190,
+"bulge": "none",
+"clothingFamily": "non-revealing, plain",
+"clothingSubtype": "long brocade archmage's robe with an embroidered stole",
+"clothes": "a long, once-rich archmage's robe of deep peacock-teal brocade, faded at the folds, with wide hanging sleeves and a broad stole of pearl-grey silk embroidered with old-gold lightning bolts; a patched elbow and a worn hem brushing the floor; under it a pearl-grey linen shirt open at the throat; a wide old-gold sash and soft dark cloth shoes",
+"palette": [
+[
+"peacock teal",
+"#256B73"
+],
+[
+"pearl grey",
+"#C9CBC9"
+],
+[
+"old gold",
+"#B8923F"
+]
+],
+"kit": "a shoulder-high dark wooden staff topped with a storm crystal crackling with pale-gold lightning, and two old spell books floating beside him",
+"variant": "storm-crystal staff",
+"disposition": "Enduring",
+"before": "An archmage who taught in a stormy coastal tower",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "light",
+"restraint": "A hinged dark iron collar sits round his neck inside the open shirt collar, its front smooth and plain all the way round.",
+"jobPiece": "storm-crystal staff",
+"keepsake": "a small brass key to his old tower on a cord round his neck",
+"work": "Mage: charges rows of storm crystals with gentle lightning while explaining each step to the younger mages"
+},
+"orc-man/thrall-blood-1": {
+"kind": "thrall",
+"job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+"id": "thrall-blood-1",
+"name": "Orc dark-lord thrall",
+"archetypeFamily": "sadistic villain",
+"twist": "A brutal, beaten orc dark lord in a horned crown who laughs at his chains and promises that his night will return.",
+"personality": "cruel, loud, fearless, domineering",
+"expression": "a wide, wicked grin with a hungry stare",
+"face": "a brutally handsome adult orc face with sallow olive-green skin, a heavy clean-shaven jaw, a broad blunt nose and thick low brows; stout, wide-set yellowed tusks; bone-blond hair slicked straight back over shaved sides; pointed ears; pale orange eyes",
+"body": "hunk",
+"bodyText": "powerful, well-cut build with a deep chest, wide shoulders, hard abs and thick forearms, sallow olive-green skin on his forearms and neck",
+"mark": "",
+"heightCm": 188,
+"bulge": "none",
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "massive spiked black plate with a fur-collared cape and horned crown",
+"clothes": "a battered suit of massive pitch-black plate, its closed breastplate dented and scored, huge shoulder plates set with short iron spikes, some snapped off; a heavy oxblood cape with a matted black fur collar, its lower edge ripped to strips; a low, broad iron crown with two thick curved horns; bare forearms, spiked knee plates and cracked black iron boots",
+"palette": [
+[
+"pitch black",
+"#232125"
+],
+[
+"oxblood",
+"#6E2A2C"
+],
+[
+"rusted iron",
+"#8A5A3F"
+]
+],
+"kit": "a gigantic clawed gauntlet made of glowing crimson light, floating in the air before him",
+"variant": "crimson tyrant's claw",
+"disposition": "Menacing",
+"before": "A dark lord whose black fortress was overthrown",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "heavy",
+"restraint": "A broad, riveted dark iron collar sits round his neck, and a thick iron cuff on each wrist is chained up close to it on a few short, heavy links, holding both fists near his collarbones.",
+"jobPiece": "a giant claw of crimson light",
+"keepsake": "",
+"work": "Mage: squeezes cracked ward stones back together in a huge claw of crimson light"
+},
+"dragonkin-man/thrall-single-weapon-2": {
+"kind": "thrall",
+"job": "Single weapon (Melee fighting style of a combat thrall: a gladiator)",
+"id": "thrall-single-weapon-2",
+"name": "Dragonkin dethroned dark-lord thrall",
+"archetypeFamily": "narcissist",
+"twist": "A vain, defeated dragonkin dark lord who still wears his spiked black armour and expects every captive to kneel.",
+"personality": "vain, haughty, confident, eloquent",
+"expression": "a self-satisfied half-smile under raised brows",
+"face": "a splendid adult dragon face with bright gold scales, an ivory throat, a long, broad, noble snout, a strong square chin, proud sea-green eyes; long polished horns swept back; thick wavy black hair combed back from his crown between them; smooth sides, no ears",
+"body": "hunk",
+"bodyText": "a tall, statuesque hunk build, wide shoulders, full ivory chest and firm abs, bright gold scales, a long gold tail ending in a black fur tuft",
+"mark": "",
+"heightCm": 190,
+"bulge": "none",
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "slim black lacquered plate with one spiked arm, a silk side cape and crown",
+"clothes": "an elegant, close-fitted cuirass of black lacquered plates edged in tarnished silver, the lacquer chipped, one tall spiked shoulder plate and full spiked armour on the left arm, the right arm bare; a long royal-purple silk cape hanging from the left shoulder, torn at the hem; a slim spiked silver crown set between his horns; fitted black breeches and tall silver-tipped boots",
+"palette": [
+[
+"royal purple",
+"#5B3A86"
+],
+[
+"lacquer black",
+"#1E1D27"
+],
+[
+"tarnished silver",
+"#A9ABB0"
+]
+],
+"kit": "a one-handed backsword with a straight black single-edged blade and a full basket hilt of spiked tarnished silver",
+"variant": "black basket-hilted backsword",
+"disposition": "Captured noble",
+"before": "A dark lord who ruled a chain of islands",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "middle",
+"restraint": "A dark iron cuff is locked on each wrist with a long chain hanging between the two, and a thin hammered iron collar is closed round his neck, its front smooth and plain all the way round.",
+"jobPiece": "black basket-hilted backsword",
+"keepsake": "",
+"work": "Gladiator: slices the plume off a rival's helmet and waits for the applause"
+},
+"northerner-woman/thrall-two-handed-graceful-2": {
+"kind": "thrall",
+"job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+"id": "thrall-two-handed-graceful-2",
+"name": "Nordic death-knight thrall",
+"archetypeFamily": "haunted veteran",
+"twist": "A grave Nordic death knight who fell beside her king and still keeps his watch with a cold blue rune sword.",
+"personality": "grave, watchful, loyal, weary, enduring",
+"expression": "tired, watchful eyes, lips closed in quiet sorrow",
+"face": "a Nordic face, a mature beauty with fair skin, faint shadows under the eyes, high cheekbones, a high-bridged nose and full, unsmiling lips; deep-set storm-blue eyes under straight brows; ash-brown, shoulder-length waves half tied back, a few strands loose at the temples",
+"body": "curvy",
+"bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm swordswoman's shoulders and arms, fair skin",
+"mark": "",
+"heightCm": 175,
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "frost-rimed fluted black plate with a shredded wool skirt",
+"clothes": "a dented full harness of fluted blackened steel, rimed with pale frost along every edge, its closed breastplate narrowing to the waist, with smooth rounded shoulder plates and slim plated sleeves; faint cold-blue runes glow down the breastplate; a long split skirt of shredded ash-grey wool under short hip plates, a thin ash-grey cloak in tatters, plated black boots",
+"palette": [
+[
+"blackened steel",
+"#343B45"
+],
+[
+"cold blue",
+"#6CB4DC"
+],
+[
+"ash grey",
+"#A9ACAF"
+]
+],
+"kit": "a long, straight zweihander of dark steel, its blade cut with glowing blue runes and licked by a cold blue flame",
+"variant": "runed zweihander",
+"heritage": "nordic",
+"skin": "fair",
+"dress": "western",
+"disposition": "Enduring",
+"before": "A royal bodyguard who fell beside her king",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "middle",
+"restraint": "A broad, flat collar of rough dark iron circles her neck, its front smooth and plain all the way round, and a heavy iron cuff on each wrist is joined to the other by a long iron chain.",
+"jobPiece": "cold blue rune zweihander",
+"keepsake": "a tarnished brass royal badge pinned at her belt",
+"work": "Gladiator: fights the closing duel and shields the beaten from further blows"
+},
+"northerner-woman/thrall-weapon-and-shield-1": {
+"kind": "thrall",
+"job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+"id": "thrall-weapon-and-shield-1",
+"name": "Nordic shield-valkyrie thrall",
+"archetypeFamily": "kuudere",
+"twist": "A cool, proud Nordic valkyrie in a winged helm who says little and carries the bravest fallen home behind her shield.",
+"personality": "quiet, composed, devoted, protective",
+"expression": "cool, still face, a trace of warmth in the eyes",
+"face": "a Nordic face, porcelain-fair skin, a smooth broad oval with high wide cheekbones, a small straight nose and full, pale rose lips; icy pale blue eyes with light lashes; platinum hair in a smooth braid wound round her head like a crown, with a straight fringe",
+"body": "voluptuous",
+"bodyText": "tall and full-figured, a very full bust, wide hips, soft strong thighs, sturdy shoulders, smooth porcelain-fair skin",
+"mark": "",
+"heightCm": 180,
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "white scale coat and breastplate with a winged helm",
+"clothes": "an open-faced white-steel helm with a short, swept-back white feather wing at each side, set over her braided crown; a knee-length coat of small white-steel scales, dulled and missing a few at the hem, under a rounded breastplate edged in pale gold; faded glacier-blue wool sleeves and a worn blue cloak; close white leggings, pale-gold shin guards and grey fur-trimmed boots",
+"palette": [
+[
+"white steel",
+"#C6CED2"
+],
+[
+"pale gold",
+"#D6BC72"
+],
+[
+"glacier blue",
+"#6E9BB8"
+]
+],
+"kit": "a winged spear with a broad steel head and a long, shining white kite shield rimmed in pale gold",
+"variant": "winged spear, shining kite shield",
+"heritage": "nordic",
+"skin": "fair",
+"dress": "northern",
+"disposition": "Devoted",
+"before": "A valkyrie sworn to a kindly jarl's hall",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "light",
+"restraint": "A thin ring collar of hammered dark iron rests at the base of her bare neck, its front smooth and plain all the way round.",
+"jobPiece": "winged spear and white kite shield",
+"keepsake": "",
+"work": "Gladiator: guards her teammates in group battles, catching every blow on her shield"
+},
+"northerner-woman/thrall-lightning-1": {
+"kind": "thrall",
+"job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+"id": "thrall-lightning-1",
+"name": "Slavic thunder-valkyrie thrall",
+"archetypeFamily": "born leader",
+"twist": "A commanding Slavic valkyrie in white and gold who rallies her fellow captives and leads them into battle on rolling thunder.",
+"personality": "steadfast, commanding, fair-minded, brave",
+"expression": "a firm, level gaze with a confident closed mouth",
+"face": "a Slavic face, a grown woman's, with even fair skin, wide high cheekbones, a straight strong nose, a rounded firm chin and full lips; clear blue eyes under straight dark brows; sleek, shoulder-length deep brown hair with one silver streak",
+"body": "voluptuous",
+"bodyText": "a very full bust, wide hips and soft strong thighs on a tall, upright frame; even fair skin on her bare shoulder and arms",
+"mark": "",
+"heightCm": 178,
+"clothingFamily": "revealing",
+"clothingSubtype": "one-shouldered gown with a gold corselet, side slit and winged circlet",
+"clothes": "a slim golden circlet with a small feathered wing at each temple; a floor-length ivory gown draped from one shoulder, the other shoulder and both arms bare, held by a moulded gold corselet, scratched and dulled, that closes over the bust and waist; a storm-violet sash, the skirt slit at one side to mid-thigh, its hem torn; worn gold sandals laced to the knee",
+"palette": [
+[
+"ivory white",
+"#EFE6D0"
+],
+[
+"deep gold",
+"#B5852F"
+],
+[
+"storm violet",
+"#5A4A80"
+]
+],
+"kit": "a slender golden spear, no taller than her shoulder, with white-violet lightning crackling round its long leaf-shaped head",
+"variant": "lightning spear",
+"heritage": "slavic",
+"skin": "fair",
+"dress": "western",
+"disposition": "Captured noble",
+"before": "A valkyrie commander who kept a city's gates shut",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "middle",
+"restraint": "A rough dark iron cuff on each wrist, the two joined by a long iron chain, and a flat rough hide collar round her neck, its front smooth and plain all the way round.",
+"jobPiece": "lightning-charged golden spear",
+"keepsake": "a silver wing-shaped clasp from her old command, pinning her gown at the shoulder",
+"work": "Mage: charges the tower's copper storm jars with slow, steady bolts"
+},
+"catkin-man/thrall-firearm-2": {
+"kind": "thrall",
+"job": "Firearm (Ranged fighting style of a combat thrall: a gladiator)",
+"id": "thrall-firearm-2",
+"name": "Catkin witch-hunter thrall",
+"archetypeFamily": "strict perfectionist",
+"twist": "A stern catkin witch hunter in a tall buckled hat who polishes each silver bullet and permits no doubt.",
+"personality": "exact, disciplined, obedient, composed",
+"expression": "a calm, attentive look with a firmly closed mouth",
+"face": "a clean-cut, handsome adult snow leopard's face, cool grey fur with neat black rosettes, a pale grey muzzle, a white chin, a charcoal nose, clear steel-blue eyes, small rounded ears, short sleek fur over his crown, no head hair",
+"body": "hunk",
+"bodyText": "hunk furry build, square shoulders, a firm chest, a trim waist, strong forearms, cool grey fur with black rosettes, a white furry chest, a thick long tail",
+"mark": "",
+"heightCm": 177,
+"bulge": "none",
+"clothingFamily": "",
+"clothingSubtype": "",
+"clothes": "a tall, flat-topped umber felt hat with a square pewter buckle, set straight between his clear round ears; a long, straight coat of patched dark-umber sackcloth to the calves, buttoned to the throat, every tear mended in tiny even stitches, with a square chalk-white linen collar; a flat belt with a row of silver bullets and two wooden stakes; straight umber trousers and plain cloth shoes",
+"palette": [
+[
+"dark umber",
+"#4F4037"
+],
+[
+"chalk white",
+"#DCD8CB"
+],
+[
+"pewter silver",
+"#9FA5AB"
+]
+],
+"kit": "a flintlock hunting rifle with a short heavy barrel and dark walnut stock, a small powder horn and polished silver bullets",
+"variant": "short flintlock rifle, silver bullets",
+"disposition": "Perfectly trained",
+"before": "A witch hunter trained by a strict order",
+"clothesKind": "rags",
+"ragsCut": "covered",
+"restraintWeight": "light",
+"restraint": "A slim plain iron collar is locked round his neck over the cloth, its front smooth and plain all the way round.",
+"jobPiece": "a short flintlock hunting rifle",
+"keepsake": "a polished silver bullet on a cord",
+"work": "Marksman: splits thin wooden stakes across the grounds with single shots, each fired on command"
+}
+}

@@ -112,9 +112,9 @@
   "group": "holy",
   "job": "Holy (Spirit fighting style)",
   "id": "holy-4",
-  "name": "Wolfkin chapel bell keeper",
+  "name": "Wolfkin temple attendant",
   "archetypeFamily": "earnest hard worker",
-  "twist": "A faithful wolfkin chapel bell keeper who works from dawn to dusk and drives back evil with a blessed broom.",
+  "twist": "A faithful wolfkin temple attendant who sweeps the halls from dawn to dusk and drives back evil with a blessed broom.",
   "personality": "diligent, sincere, modest, steadfast",
   "expression": "a bright, determined smile",
   "face": "a fresh, open adult face with light brown skin, brown hair parted in the middle and worn in two simple braids over the shoulders, soft brown wolf ears, bright sincere brown eyes, high cheekbones, a slim nose, rosy warmth on the cheeks",
@@ -123,8 +123,8 @@
   "mark": "",
   "heightCm": 169,
   "clothingFamily": "uniform, plain",
-  "clothingSubtype": "surplice over a long under-robe",
-  "clothes": "a loose candle-yellow linen surplice to the knee with a square yoke, very wide open sleeves and a band of drawn-thread embroidery at the hem, over a plain floor-length wisteria-blue wool under-robe with narrow sleeves, a long chapel-green bell-ringer's scarf hanging loose from the neck, a small brass handbell on a green cord at one side, soft brown leather shoes",
+  "clothingSubtype": "temple attendant's robe and pleated skirt",
+  "clothes": "a loose candle-yellow linen over-robe crossed at the chest, its wide sleeves tied back for work with a chapel-green cord, over a long, full wisteria-blue pleated skirt to the ankle, a broad chapel-green sash knotted at the back, a plain white cloth folded over the sash for polishing, white stockings and soft brown leather shoes",
   "palette": [
    [
     "wisteria blue",
@@ -141,6 +141,6 @@
   ],
   "kit": "a sturdy birch broom with a smooth ash handle bound in yellow cord, its bristles shedding soft golden light",
   "variant": "blessed broom",
-  "work": "Crafting: twists bell ropes and carves broom handles in the workshop"
+  "work": "Crafting: binds brooms and carves their handles in the workshop"
  }
 ]

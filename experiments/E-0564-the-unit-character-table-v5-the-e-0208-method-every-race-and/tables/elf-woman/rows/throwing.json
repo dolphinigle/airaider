@@ -76,9 +76,9 @@
   "group": "throwing",
   "job": "Throwing (Ranged fighting style)",
   "id": "throwing-3",
-  "name": "Elf iron-dart scavenger",
+  "name": "Elf shackle-throwing escaped prisoner",
   "archetypeFamily": "tough survivor",
-  "twist": "A wary elf scavenger who survives on her wits and throws heavy iron darts with deadly calm.",
+  "twist": "A wary elf escaped prisoner who sleeps with one eye open and throws her broken shackles with deadly calm.",
   "personality": "wary, calm, resourceful, self-reliant",
   "expression": "a cool, level stare with her lips pressed in a faint, unimpressed line",
   "face": "a striking adult elf face with tanned skin, pointed ears, wide-set sea-grey eyes under low level brows, a narrow straight nose, a small cleft chin and a full lower lip; tousled dark ash-brown hair to the shoulders with a few small braids threaded with rust-orange clay beads",
@@ -86,25 +86,25 @@
   "bodyText": "a curvy build with an hourglass figure, a full bust, a clear waist and round hips, smooth tanned skin on a bare right shoulder and thighs",
   "mark": "",
   "heightCm": 172,
-  "clothingFamily": "armored, light",
-  "clothingSubtype": "boiled-leather cuirass, patched",
-  "clothes": "a hard flint-brown boiled-leather cuirass moulded close to the body from collarbone to waist, its cracks mended with riveted rust-orange leather patches, buckled shut at both sides, a thick frost-grey fur collar, one oversized boiled-leather shoulder guard on the left and the right shoulder bare, short flint-brown hide shorts with a stiff leather guard plate strapped at each side, a wide belt hung with dart loops, bare thighs, mismatched leather knee guards over frost-grey wool leg wraps, and soft hide boots",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "ragged prison stripes, bare midriff",
+  "clothes": "a loose prison tunic in rust-orange and sand stripes, slipped off the right shoulder, torn short and knotted above a bare midriff over a firm sand-coloured chest band, ragged striped shorts frayed at mid-thigh, a wide stolen guard's belt hung with iron shackles, one open iron cuff on the left wrist, sand cloth shin wraps and worn hide sandals",
   "palette": [
    [
-    "flint brown",
-    "#6e5a46"
-   ],
-   [
-    "rust orange",
+    "prison rust",
     "#c8622a"
    ],
    [
-    "frost grey",
-    "#cdd3d6"
+    "sand stripe",
+    "#d8c39a"
+   ],
+   [
+    "dark iron",
+    "#55585e"
    ]
   ],
-  "kit": "a set of heavy weighted iron throwing darts with short leather-wrapped grips and rust-orange fletching, more in the loops at her belt",
-  "variant": "weighted iron darts",
+  "kit": "a set of broken iron shackles with short lengths of heavy chain, weighted for throwing, more hanging at her belt",
+  "variant": "thrown broken shackles",
   "work": "Survival: hunts game and skins the hides"
  },
  {

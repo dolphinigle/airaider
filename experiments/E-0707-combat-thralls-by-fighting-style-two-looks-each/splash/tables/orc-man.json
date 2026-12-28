@@ -222,23 +222,24 @@
  },
  {
   "id": "thrall-lightning-1",
-  "plan": "His lens leads the chain gang home through fog",
+  "plan": "Old archmage teaches with lightning in his locked tower",
   "kind": "movement",
-  "shape": "walk",
+  "shape": "cast",
   "low": false,
-  "eyes": "away",
-  "pose": "He strides ahead holding his shining lens high, looking back with a fatherly half-smile at the line of chained thralls following his light.",
-  "place": "At nightfall, in thick fog, on a plank path across a peat marsh.",
-  "out": "a long weathered sea-teal oilcloth coat below the knee, short shoulder cape, patched elbow, dull brass buttons, salt-white shirt open at the throat, dark slate trousers, dark hide sea boots, a brass key on a neck cord",
-  "res": "a smooth hinged dark iron collar inside his open shirt collar",
-  "kit": "a round brass-framed lighthouse lens streaming pale-gold lightning",
-  "look": "weathered sea-green skin, wavy silver-grey hair swept back to the nape, full trimmed silver beard, long straight nose, ivory tusks, pointed ears, warm amber eyes",
+  "eyes": "viewer",
+  "pose": "He raises his staff and sends pale-gold lightning into rows of crystals, smiling kindly, his eyes on the viewer.",
+  "place": "On a stormy night, in a round stone tower room with heavily barred windows.",
+  "out": "a faded peacock-teal brocade archmage's robe to the floor with wide hanging sleeves and a patched elbow, a pearl-grey silk stole with old-gold lightning bolts, an open-throated pearl-grey linen shirt, an old-gold sash, dark cloth shoes, a small brass key on a cord",
+  "res": "a hinged dark iron collar, smooth and plain, round his neck inside the open shirt collar",
+  "kit": "a crackling storm-crystal staff and two floating spell books",
+  "look": "an older orc with weathered sea-green skin, wavy silver-grey hair swept back to the nape, a full trimmed silver beard, ivory tusks, warm amber eyes",
   "faces": [
-   "smooth brow, patient steady gaze",
-   "eyes shut, hearty open chuckle",
-   "silver brows knit, slow headshake",
-   "mouth falls open, brows peaked"
-  ]
+   "fatherly half-smile, tired kind eyes",
+   "crinkled eyes, beard lifting proudly",
+   "heavy brows lowered, disappointed frown",
+   "silver brows high, tusks parted"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-magic-unorthodox-1",
@@ -349,7 +350,7 @@
   "eyes": "viewer",
   "pose": "He sweeps his long blade through the tall grass in one easy arc, cut hay flying, his lopsided smile and eyes on the viewer.",
   "place": "In hot summer sun, in a hayfield where collared thralls rake under a mounted overseer.",
-  "out": "a faded-teal felt riding jacket cut short at the waist, its open front laced with worn-tan cord over bare chest and abs, long slit frayed sleeves, full charcoal-brown trousers, tan knee boots, a silver bell on a cord",
+  "out": "a faded-teal felt riding jacket cut short at the waist, its open front laced with worn-tan cord over bare chest and abs, long slit frayed sleeves, full charcoal-brown trousers, tan knee boots, a chunk of rose-pink rock salt on a cord",
   "res": "one thin smooth hammered iron ring collar round his neck",
   "kit": "a long-handled horse-cutting sword with a broad curved blade",
   "look": "dark pine-green skin, plum-black hair in one thick side braid, full lower lip, slim tusks, silver-grey eyes, pointed ears, one with a small silver stud",
@@ -382,23 +383,24 @@
  },
  {
   "id": "thrall-blood-1",
-  "plan": "His crimson jaws crunch the heavier chains meant for him",
+  "plan": "Dark lord laughing as his crimson claw bends the bars",
   "kind": "attitude",
   "shape": "power stance",
   "low": false,
   "eyes": "viewer",
-  "pose": "He roars with laughter, chained fists at his collarbones, as glowing crimson jaws bite a huge new chain apart, eyes on the viewer.",
-  "place": "At night, by forge glow, in the hold's low stone shackle room with startled guards.",
-  "out": "a battered, scuffed oxblood velvet brigandine with dark-brass rivets, closed armour shut over chest and belly, flaring plated skirts, huge torn black sleeves slashed oxblood, bare forearms, worn black hose, dark-brass knee plates, scuffed black shoes",
-  "res": "a broad riveted dark iron collar, and thick iron wrist cuffs chained up close to it on short heavy links",
-  "kit": "huge saw-toothed trap jaws of glowing crimson light",
-  "look": "sallow olive-green skin, bone-blond hair slicked straight back over shaved sides, pale orange eyes, stout wide-set yellowed tusks, heavy clean-shaven jaw",
+  "pose": "He stands laughing wickedly, chained fists at his collar, while his giant crimson claw crushes the cell bars, his eyes on the viewer",
+  "place": "On a stormy night, in a deep dungeon cell, lightning at the barred window.",
+  "out": "a battered suit of massive pitch-black plate, closed armour shut over chest and belly, spiked shoulder plates, a ripped oxblood cape with matted black fur collar, a horned iron crown, bare forearms, cracked black iron boots",
+  "res": "a broad riveted dark iron collar, and a thick iron cuff on each wrist chained up close to it",
+  "kit": "a gigantic floating clawed gauntlet of glowing crimson light",
+  "look": "sallow olive-green skin, bone-blond hair slicked straight back over shaved sides, pale orange eyes, stout yellowed tusks, pointed ears",
   "faces": [
-   "hungry stare, lazy wicked grin",
-   "head back, roaring open-mouthed laugh",
-   "grin frozen, eyes gone flat",
-   "brows up, delighted wolfish gape"
-  ]
+   "hungry stare, wide wicked grin",
+   "roaring laugh, tusks bared high",
+   "low brows, jaw grinding tusks",
+   "grin frozen, orange eyes bulging"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-bow-1",

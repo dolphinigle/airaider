@@ -53,9 +53,9 @@
   "group": "thrall-blood",
   "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-blood-2",
-  "name": "Nordic border-scout thrall",
+  "name": "Nordic arcane archer thrall",
   "archetypeFamily": "haunted veteran",
-  "twist": "Winter war took this quiet Nordic scout's sleep, but his new master has all his trust.",
+  "twist": "A quiet Nordic arcane archer who draws a great bow of crimson light and never wastes one of its burning arrows.",
   "personality": "quiet, weary, watchful, devoted",
   "expression": "a tired, steady gaze that softens with trust",
   "face": "a ruggedly handsome adult Nordic face with pale fair skin, lean cheeks under high cheekbones, a slightly crooked strong nose and faint shadows beneath tired ice-green eyes; long ash-brown hair half tied back, and a rough short beard",
@@ -64,35 +64,35 @@
   "mark": "body scar: a broad healed sword cut over the left shoulder and upper arm",
   "heightCm": 187,
   "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a one-shouldered snow-grey wool tunic to the hip, stitched tight down the right side with thick dried-berry-red yarn and fitted over the chest and abs, its top edge frayed, the left shoulder and both arms bare, close pine-black trousers with a patched knee, dried-berry-red cloth ankle wraps and worn flat boots",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "one-shouldered studded jerkin with a hooded half-cape",
+  "clothes": "a snow-grey hooded half-cape pinned over the right shoulder, its hem ragged; a one-shouldered pine-green studded hide jerkin fitted tight over his chest and abs, the left shoulder and both arms bare; a long hide archer's guard on the left forearm, etched with crimson lines; a crimson cord belt, close dark-green trousers patched at one knee, soft worn knee boots",
   "palette": [
+   [
+    "pine green",
+    "#34493f"
+   ],
    [
     "snow grey",
     "#b9bbb8"
    ],
    [
-    "dried-berry red",
-    "#7d3f48"
-   ],
-   [
-    "pine black",
-    "#343b38"
+    "crimson light",
+    "#d8344a"
    ]
   ],
-  "kit": "a great war bow shaped from glowing crimson light, with slender arrows of the same light",
+  "kit": "a great war bow shaped from glowing crimson light, with slender burning arrows of the same light",
   "variant": "crimson light war bow",
   "heritage": "nordic",
   "skin": "fair, pale",
   "dress": "northern",
   "bodyHair": "none",
   "disposition": "Devoted",
-  "before": "A border scout who survived a long winter war",
-  "clothesKind": "rags",
-  "ragsCut": "fitted",
+  "before": "An arcane archer who survived a long winter war",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
   "restraintWeight": "middle",
-  "restraint": "A heavy dark iron cuff sits on each wrist, the two joined by a rough iron chain, with a plain rawhide collar round his neck.",
+  "restraint": "A heavy dark iron cuff sits on each wrist, each trailing a few broken links of chain, his arms free to draw, with a plain rawhide collar round his neck.",
   "jobPiece": "a war bow of crimson light",
   "keepsake": "a faded blue wool strip tied round the right upper arm",
   "work": "Mage: shoots crimson light arrows into the high beams to renew the tower's wards"

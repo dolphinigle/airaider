@@ -124,10 +124,10 @@
   "group": "two-handed-heavy",
   "job": "Two-handed heavy (Melee fighting style)",
   "id": "two-handed-heavy-4",
-  "name": "Chinese nine-ring cleaver charger",
+  "name": "Chinese nine-ring dragon slayer",
   "archetypeFamily": "hot-blooded hero",
-  "twist": "A hot-headed Chinese who charges first with a giant ringed cleaver and shouts his friends' names.",
-  "personality": "hot-headed, brave, loud, big-hearted",
+  "twist": "A boastful Chinese dragon slayer who charges first with his giant ringed blade and shouts the name of every dragon felled.",
+  "personality": "boastful, hot-headed, brave, loud, big-hearted",
   "expression": "a fierce, open-mouthed battle grin",
   "face": "a Chinese face with light tan skin, a square clean-shaven jaw, a short strong nose, bold upswept dark brows, fierce upturned gold eyes, crimson hair pulled into a high spiky tail with loose spikes over his forehead",
   "body": "bara",
@@ -136,24 +136,24 @@
   "heightCm": 176,
   "bulge": "large",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with breeches and one armoured arm",
-  "clothes": "a verdigris-green bronze arm guard of overlapping dragon scales covering one arm from shoulder to wrist, held by a single dark copper strap across his bare chest, his other arm bare with a dark copper wristband, a broad dark copper belt with nothing hanging from it, tight scarlet wool breeches, verdigris scaled greaves over dark brown boots",
+  "clothingSubtype": "bare-chested with breeches, one scorched armoured arm and a dragon-tooth necklace",
+  "clothes": "a necklace of big ivory dragon teeth across his bare chest and sculpted abs, one arm covered from shoulder to wrist in scorched bronze armour of real dragon scales held by a single leather strap, his other arm bare with a tooth-studded wristband, a broad scorched-bronze belt with nothing hanging from it, tight scarlet wool breeches and soot-darkened scaled greaves over heavy boots",
   "palette": [
    [
     "scarlet",
     "#ee3a1c"
    ],
    [
-    "verdigris",
-    "#3f9c8c"
+    "scorched bronze",
+    "#6b4526"
    ],
    [
-    "dark copper",
-    "#5c2f1c"
+    "tooth ivory",
+    "#efe3c2"
    ]
   ],
-  "kit": "a giant two-handed cleaver with a wide, heavy steel blade, nine copper rings set along its thick back edge, and a long grip wrapped in scarlet cloth",
-  "variant": "nine-ring great cleaver",
+  "kit": "a giant two-handed cleaver with a wide steel blade blackened by dragon fire, nine copper rings along its back and a scarlet-wrapped grip",
+  "variant": "nine-ring dragon-slaying cleaver",
   "work": "Smithing: hammers out heavy blades and axe heads at the forge",
   "heritage": "chinese",
   "skin": "light tan",

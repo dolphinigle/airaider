@@ -82,10 +82,10 @@
   "shape": "cast",
   "low": false,
   "eyes": "viewer",
-  "pose": "He stands perfectly straight, striking his raised brass chime as golden rings of light spread, staring critically at the viewer",
-  "place": "In the evening, in a stone chapel lit by candles.",
+  "pose": "He stands perfectly straight, holding up his ringing silver tuning fork as golden rings of light spread, staring critically at the viewer",
+  "place": "In the evening, in a stone prayer hall lit by candles.",
   "out": "a close-cut white jacket with wine-red front panels, closed to a stiff high wine collar, brass buttons, long sleeves, short wine shoulder cape, pressed wine trousers, black shoes",
-  "kit": "a brass tuning chime and a slim striker",
+  "kit": "a silver tuning fork ringing out circles of golden light",
   "look": "near-black fur with thin, even silver stripes, dark grey muzzle, dark grey chest and belly, neat side-parted black hair, severe bright blue eyes",
   "faces": [
    "neck stretched tall, lips shaping \"ooo\"",
@@ -400,21 +400,22 @@
  },
  {
   "id": "survival-3",
-  "plan": "Whirling his smoke pot through a bee swarm",
+  "plan": "Leaping the crevasse first, rope flying behind",
   "kind": "movement",
-  "shape": "side swing",
+  "shape": "leap",
   "low": false,
   "eyes": "viewer",
-  "pose": "He stands on a high bough, whirling his smoking clay pot on its cord through a swarm of bees, laughing brightly at the viewer.",
-  "place": "On a bright morning, high in the leafy crown of a giant jungle tree.",
-  "out": "a short leaf-green loincloth with a honey-yellow hem, wrapped snugly and tied with grey vine rope, a second vine rope across his bare chest, honey-yellow wooden armbands, grey wrist wraps, bare feet",
-  "kit": "a small clay smoke pot, a coiled climbing rope on his shoulder",
-  "look": "leopard with deep gold fur, crisp black rosettes, cream muzzle, chest and belly, short tumbling dark-brown curls, black-rimmed bright orange eyes",
+  "pose": "He leaps across a deep ice crevasse, ice axe swung high and rope streaming behind, laughing with fangs showing, eyes on the viewer.",
+  "place": "On a dazzling clear morning, on a blue glacier between high snowy peaks.",
+  "out": "a short slate-grey hide loincloth trimmed with white fleece, broad climbing belt with iron rings, rope harness crossing his bare chest and shoulders, long alpine-red wool scarf flying behind, fingerless grey wool gloves, fleece-lined climbing boots with iron studs, bare abs and thighs",
+  "kit": "a long rope with grappling hook, a short ice axe",
+  "look": "a leopard, deep gold fur with crisp black rosettes, cream muzzle, chest and belly, short dark-brown curls, small round ears, bright orange eyes",
   "faces": [
-   "a perky, ready-to-climb smile",
-   "wide laugh, one eye winced shut",
-   "nose scrunched, one fang out",
-   "curls on end, eyes huge"
-  ]
+   "a restless, fang-tipped grin",
+   "eyes squeezed shut, laughing loud",
+   "ears flat, whiskers bristling, snarling",
+   "fur puffed, orange eyes round"
+  ],
+  "ears": ""
  }
 ]

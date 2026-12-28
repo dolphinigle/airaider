@@ -4,9 +4,9 @@
   "group": "thrall-weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-weapon-and-shield-1",
-  "name": "Wolfkin mountain-militia fighter thrall",
+  "name": "Wolfkin mountain-amazon thrall",
   "archetypeFamily": "hot-blooded",
-  "twist": "A fierce, passionate wolfkin who held a mountain pass and has not surrendered in her heart.",
+  "twist": "A fierce wolfkin amazon who held a mountain pass with spear and bronze shield and has not surrendered in her heart.",
   "personality": "fierce, passionate, brave, proud, unyielding",
   "expression": "a burning glare with bared fangs",
   "face": "a grown woman's fierce, angular face with tanned skin, a strong jaw, a bold straight nose, defined cheekbones and sharp little fangs; bright orange-gold eyes under slanting red brows; flame-red hair in a wild shoulder-length mane; red wolf ears laid back",
@@ -16,31 +16,31 @@
   "heightCm": 172,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a mustard wool militia banner worn as a short tabard dress, tied behind the neck in a halter with the whole back bare, a faded navy mountain peak across the front, a broad sand-coloured cloth belt at the waist, its fringed hem ragged high on the thigh over dull-navy trunks, sand cloth shin wraps; shoulders, thighs and feet bare",
+  "clothes": "a mustard wool halter top tied behind the neck, trimmed with ragged dark-brown fur, leaving her midriff and whole back bare; a low-slung short skirt of torn hide and fur strips over dull-navy trunks; a broad mustard cloth sash; one thick bronze armlet; dark fur wraps from ankle to knee bound with navy cord; bare shoulders, thighs and feet",
   "palette": [
    [
     "mustard",
     "#c79a2e"
    ],
    [
-    "dull navy",
-    "#34405c"
+    "dark fur brown",
+    "#4e382b"
    ],
    [
-    "sand",
-    "#c4a578"
+    "dull navy",
+    "#34405c"
    ]
   ],
-  "kit": "a curved single-edged sabre and a round wooden shield painted with a mustard mountain peak on navy",
-  "variant": "sabre and round shield",
+  "kit": "a long ash spear with a broad leaf-shaped bronze head, and a big round bronze shield embossed with a mountain peak",
+  "variant": "long spear and bronze shield",
   "disposition": "Defiant",
-  "before": "A militia fighter who defended a mountain pass",
+  "before": "An amazon who defended a mountain pass",
   "clothesKind": "rags",
   "ragsCut": "bare",
   "restraintWeight": "heavy",
   "restraint": "A rough iron chain loops round each shoulder and through each armpit to a ring between her bare shoulder blades, with an iron manacle on each wrist joined by a long chain and a riveted iron collar with a smooth, plain front.",
-  "jobPiece": "a curved sabre and a painted round shield",
-  "keepsake": "a brass militia button on a cord round her neck",
+  "jobPiece": "a long spear and a round bronze shield",
+  "keepsake": "",
   "work": "Gladiator: charges behind her shield and holds the arena gate against all challengers"
  },
  {

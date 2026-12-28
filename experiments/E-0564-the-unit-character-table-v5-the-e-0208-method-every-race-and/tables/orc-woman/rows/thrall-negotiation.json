@@ -48,9 +48,9 @@
   "group": "thrall-negotiation",
   "job": "Negotiation (top skill of a thrall)",
   "id": "thrall-negotiation-2",
-  "name": "Orc honey-seller thrall",
+  "name": "Orc flower-seller thrall",
   "archetypeFamily": "airhead",
-  "twist": "A sweet, dreamy orc honey seller whom buyers trust because she could never cheat them.",
+  "twist": "A sweet, dreamy orc flower seller whom buyers trust because she could never cheat them.",
   "personality": "sweet, dreamy, honest, trusting, cheerful",
   "expression": "a wide, dreamy smile with bright, wondering eyes",
   "face": "a soft, pretty adult orc woman's face with warm yellow-green skin; thick golden hair in two fluffy, loose tails that fall past her shoulders, with wavy strands at the temples; wide sky-blue eyes, golden brows, high round cheekbones, a short straight nose, a generous mouth and two tiny, rounded tusks",
@@ -59,33 +59,33 @@
   "mark": "",
   "heightCm": 169,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "crop top with a short skirt",
-  "clothes": "a faded honey-yellow ruffled cotton top tied in a bow at the front, and a short skirt of overlapping petal-shaped panels in honey yellow and warm white over bee-brown cotton bloomers; a mended ruffle, thin worn edges, patched bee-brown ankle boots; shoulders, midriff and legs bare",
+  "clothingSubtype": "crop top with a short petal skirt",
+  "clothes": "a faded poppy-pink ruffled cotton top tied in a bow at the front, and a short skirt of overlapping petal-shaped panels in poppy pink and pale lilac over leaf-green cotton bloomers; fresh daisies tucked into both hair ties, a mended ruffle, thin worn edges, patched leaf-green ankle boots; shoulders, midriff and legs bare",
   "palette": [
    [
-    "honey",
-    "#cfa047"
+    "faded poppy pink",
+    "#d9808a"
    ],
    [
-    "warm white",
-    "#e6dcc4"
+    "pale lilac",
+    "#c9b6d6"
    ],
    [
-    "bee brown",
-    "#65472f"
+    "leaf green",
+    "#5f7d4a"
    ]
   ],
-  "kit": "a glass jar of golden honey with a cloth cover tied on",
-  "variant": "honey jar",
-  "work": "Negotiation: trader who sells the household's honey and beeswax to market buyers at an honest price",
+  "kit": "a flat, wide-handled wicker basket overflowing with poppies, daisies and cornflowers in small tied bunches",
+  "variant": "flower basket",
+  "work": "Negotiation: trader who sells the household's garden flowers to market buyers at an honest price",
   "disposition": "Cheerful survivor",
-  "before": "A beekeeper's daughter who sold honey at country markets",
+  "before": "A flower seller who walked the country markets",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
   "restraint": "A thin band of rough hide is tied round her left wrist, with one small blank wooden tag hanging from it.",
-  "jobPiece": "a jar of honey",
-  "keepsake": "a small brass bee charm on a cord round her neck"
+  "jobPiece": "a wicker basket of fresh flowers",
+  "keepsake": "a pressed violet in a small round glass pendant on a cord"
  },
  {
   "kind": "thrall",

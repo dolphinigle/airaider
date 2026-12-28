@@ -4,9 +4,9 @@
   "group": "thrall-fire",
   "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-fire-2",
-  "name": "Slavic fire-dancer thrall",
+  "name": "Slavic green-fire warlock thrall",
   "archetypeFamily": "lecher",
-  "twist": "A bold Slavic fire dancer who enjoys an admiring glance and always returns it warmly.",
+  "twist": "A seductive Slavic warlock who dances with green fire, shows off his pact mark and invites admirers to sign too.",
   "personality": "flirtatious, warm, bold, playful",
   "expression": "a slow, inviting smile with one brow raised",
   "face": "a handsome adult Slavic face with fair, warmly flushed skin, wide cheekbones, a rounded straight nose, full lips and dimpled cheeks; teasing green eyes under thick auburn brows; wavy auburn-red hair falling to the jaw and a neat auburn goatee",
@@ -16,37 +16,37 @@
   "heightCm": 183,
   "bulge": "large",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with a dance collar and shorts",
-  "clothes": "a broad faded-copper cloth dance collar lying over the shoulders and upper chest, edged with long copper fringe thinned by wear and dull-gold stitching, snug charcoal wool shorts with singed hems and a plain dull-gold waistband, his belly, arms and thighs bare, soft charcoal ankle wraps and bare feet",
+  "clothingSubtype": "bare-chested with a high-collared short warlock's cape and shorts",
+  "clothes": "a short black shoulder cape with a tall flared collar and a faded poison-green lining, frayed along its edge and thrown back behind both shoulders, held by a dull-gold chain across the upper chest; his chest, big belly, arms and thighs bare; a broad dull-gold band on each upper arm; snug charcoal wool shorts with singed hems and a plain waistband; charcoal ankle wraps and bare feet",
   "palette": [
    [
-    "faded copper",
-    "#b5693f"
+    "poison green",
+    "#5E9A48"
    ],
    [
-    "charcoal",
-    "#3d3936"
+    "charcoal black",
+    "#2F2C2E"
    ],
    [
     "dull gold",
-    "#b0924e"
+    "#B0924E"
    ]
   ],
-  "kit": "a long, rippling ribbon of living orange flame that flows from his open palm",
-  "variant": "flame ribbon",
+  "kit": "a long, rippling ribbon of living green flame flowing from his open palm, and a simple horned pact mark glowing green over his heart",
+  "variant": "green flame ribbon",
   "heritage": "slavic",
   "skin": "fair, warmly flushed",
   "dress": "southern",
   "bodyHair": "light",
   "disposition": "Charmer",
-  "before": "A fire dancer who performed in night markets",
+  "before": "A warlock who danced for admirers in night markets",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
   "restraint": "A riveted dark iron cuff sits close round each thick wrist, with no chain between them.",
-  "jobPiece": "a ribbon of living flame",
+  "jobPiece": "a ribbon of living green flame",
   "keepsake": "",
-  "work": "Mage: lights the tower's spell lamps with a slow, swaying ribbon of flame",
+  "work": "Mage: lights the tower's spell braziers with a slow, swaying ribbon of green flame",
   "lowerGarment": "snug charcoal wool shorts with singed hems"
  }
 ]

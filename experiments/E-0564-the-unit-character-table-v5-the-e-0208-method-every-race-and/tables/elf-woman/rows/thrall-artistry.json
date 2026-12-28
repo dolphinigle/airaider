@@ -4,9 +4,9 @@
   "group": "thrall-artistry",
   "job": "Artistry (top skill of a thrall)",
   "id": "thrall-artistry-1",
-  "name": "Elf fairground juggler thrall",
+  "name": "Elf drummer thrall",
   "archetypeFamily": "genki",
-  "twist": "A bright, tireless elf juggler who performs any trick her master asks with a delighted grin.",
+  "twist": "A bright, tireless elf drummer who plays any beat her master asks with a delighted grin.",
   "personality": "bright, tireless, eager, loyal, cheerful",
   "expression": "a wide, delighted grin with sparkling eyes",
   "face": "a lively, round-cheeked adult elf face with pointed ears angled up through her curls, sun-bronzed skin, a soft rounded chin, a short straight nose and a broad dimpled smile; bright green eyes under arched copper brows; thick copper-red curls gathered in two high bunches on top of her head, a few loose ringlets at the temples",
@@ -15,32 +15,32 @@
   "mark": "",
   "heightCm": 168,
   "clothingFamily": "revealing",
-  "clothingSubtype": "off-shoulder dress with a split skirt over shorts",
-  "clothes": "a faded saffron tumbler's dress worn off both shoulders, its fitted bodice laced up the front with frayed teal cord and patched at one side, short puffed sleeves slipping down the upper arms, a knee-length skirt split high at both sides to mid-thigh over snug faded teal shorts, a worn cream sash knotted at the waist, scuffed cream cloth slippers with darned toes; shoulders and thighs bare",
+  "clothingSubtype": "off-shoulder blouse and braided waistcoat with a short skirt",
+  "clothes": "a worn cream blouse slipping off both shoulders, under a short, faded saffron drummer's waistcoat with rows of frayed plum braid across the front, fastened below the bust to leave a strip of bare midriff, a short, flared plum skirt with a saffron border over snug shorts, bare thighs, darned cream knee stockings and scuffed plum ankle boots",
   "palette": [
    [
     "faded saffron",
-    "#d0a14e"
+    "#d6a043"
    ],
    [
-    "faded teal",
-    "#4f8682"
+    "plum",
+    "#6f3a62"
    ],
    [
     "worn cream",
-    "#e7dcc3"
+    "#e9dfc8"
    ]
   ],
-  "kit": "three wooden juggling clubs, painted saffron and teal, the paint chipped at the ends",
-  "variant": "wooden juggling clubs",
-  "work": "Artistry: juggles and tumbles to entertain guests in the hall",
+  "kit": "a saffron-painted wooden side drum with plum cords on a hide shoulder strap, and two round-tipped drumsticks",
+  "variant": "corded side drum",
+  "work": "Artistry: drums lively beats for dances and feasts in the hall",
   "disposition": "Blind loyalty",
-  "before": "A juggler and tumbler with a travelling fair",
+  "before": "A drummer with a travelling fair band",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "three wooden juggling clubs",
+  "jobPiece": "a corded side drum and two drumsticks",
   "keepsake": ""
  },
  {

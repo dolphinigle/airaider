@@ -1,0 +1,583 @@
+{
+"catkin-woman/leadership-3": {
+"kind": "merc",
+"job": "Leadership (work skill)",
+"id": "leadership-3",
+"name": "Catkin desert sultana",
+"archetypeFamily": "ojou-sama",
+"twist": "A queenly catkin sultana in silks and a jewelled turban who rules the desert from her cushions and forgets no debt.",
+"personality": "regal, proud, exacting, shrewd, generous",
+"expression": "a cool, gracious half-smile with lowered lids",
+"face": "a mature, elegant woman's face with fair, rosy-toned skin, a long refined nose, high arched brows, a soft rounded chin and full plum-painted lips; heavy-lidded gold eyes with slit pupils; deep violet hair piled in an elaborate upsweep of coils held with gold pins, one long curl falling beside the neck; long-haired silver cat ears with soft white tufts",
+"body": "voluptuous",
+"bodyText": "a tall, stately figure with a very full bust, a drawn-in waist, wide hips and soft strong thighs, smooth fair shoulders and arms, a large plumed silver tail",
+"mark": "",
+"heightCm": 176,
+"clothingFamily": "revealing",
+"clothingSubtype": "bare-shouldered sultana silks",
+"clothes": "a pearl-white silk turban wound around her upswept hair, open for the silver ears, with a large amethyst and a short white feather at the front; a structured royal-purple satin bodice cut straight below bare shoulders, embroidered in gold; a full purple silk skirt slit to mid-thigh, a wide gold coin girdle, a long sheer pearl mantle trailing from gold armlets, and gold sandals",
+"palette": [
+[
+"royal purple",
+"#56217a"
+],
+[
+"sultan's gold",
+"#d0a238"
+],
+[
+"pearl white",
+"#f0edf5"
+]
+],
+"kit": "a jewelled curved sword with a gold hilt, in a purple velvet scabbard with gold fittings",
+"variant": "jewelled court scimitar",
+"work": "Leadership: steward, directs the castle household and assigns its daily duties"
+},
+"catkin-man/polearm-3": {
+"kind": "merc",
+"job": "Polearm (Melee fighting style)",
+"id": "polearm-3",
+"name": "Catkin lion shogun",
+"archetypeFamily": "born leader",
+"twist": "A commanding catkin shogun in layered armour and a horned helmet who raises his war fan and moves whole armies.",
+"personality": "commanding, confident, generous, bold",
+"expression": "a proud, steady gaze with a confident half-smile",
+"face": "a majestic adult lion face with rich golden fur, a pale cream muzzle, a strong square jaw, a straight nose, a short auburn chin beard and commanding orange eyes under heavy brows; a great flowing auburn mane swept back from the brow and falling past his shoulders, the rounded ears clear",
+"body": "bara",
+"bodyText": "a towering bara furry build, enormous shoulders and arms, a massive chest and sculpted abs, sleek golden fur, a cream furry chest and belly, a long tail with an auburn tuft",
+"mark": "",
+"heightCm": 195,
+"bulge": "none",
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "lacquered samurai armour",
+"clothes": "a sea-green lacquered samurai helmet with a flared neck guard, short gilt horns and openings for the ears, the auburn mane flowing out beneath it; layered sea-green lamellar armour laced in garnet cord, its broad chest plate shut over the huge torso, large square shoulder guards, gilt-edged forearm plates, hanging skirt plates over wide garnet trousers, armoured shins and straw sandals",
+"palette": [
+[
+"sea-green lacquer",
+"#1f8577"
+],
+[
+"gilt",
+"#d8a93a"
+],
+[
+"garnet",
+"#7f1f30"
+]
+],
+"kit": "a heavy three-pronged war spear with a garnet-lacquered shaft, and a gilt iron war fan with a plain garnet disc",
+"variant": "three-pronged samurai spear",
+"work": "leadership: recruiter who speaks to volunteers and signs new soldiers into the company"
+},
+"dragonkin-man/two-handed-graceful-3": {
+"kind": "merc",
+"job": "Two-handed graceful (Melee fighting style)",
+"id": "two-handed-graceful-3",
+"name": "Dragonkin willow-leaf sword immortal",
+"archetypeFamily": "ancient sage",
+"twist": "A serene old dragonkin sword immortal in flowing white robes who strolls through battle while his willow-leaf sword flies alone.",
+"personality": "serene, wise, patient, kind",
+"expression": "calm, with a small knowing smile",
+"face": "a distinguished, handsome older dragon face with matt porcelain-white scales and an ivory lower jaw, a long, narrow, refined snout, fine lines at the eyes, long trailing ivory whiskers, long pale brown stag antlers, slender and matching, smooth sides to his head, no ears, white hair growing from his crown and tied in a neat topknot between the antlers, calm jade eyes",
+"body": "mature",
+"bodyText": "upright, fit older anthro dragon build with lean, well-kept muscle, matt porcelain-white scales all over, a smooth ivory scaled chest and belly, firm shoulders, a long white tail with a silky white tuft",
+"mark": "",
+"heightCm": 181,
+"bulge": "none",
+"clothingFamily": "revealing",
+"clothingSubtype": "open-chested immortal's robe",
+"clothes": "a flowing cloud-white silk robe with very wide sleeves, worn open to the waist over the smooth ivory scaled chest, its long edges trimmed in bamboo green; a light outer robe of thin white gauze drifting behind, a broad river-stone grey sash with a round jade pendant, loose white trousers, a jade pin through the topknot and flat grey cloth shoes",
+"palette": [
+[
+"cloud white",
+"#f5f3ea"
+],
+[
+"bamboo",
+"#8bab4d"
+],
+[
+"river stone",
+"#6f7f86"
+]
+],
+"kit": "a slender two-handed sword with a curved willow-leaf blade and grey-corded grip, floating by itself in a faint pale green glow",
+"variant": "flying willow-leaf greatsword",
+"work": "lore: copies and restores old sword manuals as a scribe in the library"
+},
+"catkin-woman/two-handed-graceful-2": {
+"kind": "merc",
+"job": "Two-handed graceful (Melee fighting style)",
+"id": "two-handed-graceful-2",
+"name": "Catkin temple-step sword immortal",
+"archetypeFamily": "dandere",
+"twist": "A quiet catkin sword immortal in white robes who still sweeps the temple steps while her long curved sword flies overhead.",
+"personality": "shy, gentle, observant, quietly brave",
+"expression": "a shy, soft look with a faint blush and closed lips",
+"face": "a gentle oval adult face with brown skin, a soft rounded nose, a small full mouth and fine straight brows; downturned lilac eyes with slit pupils; very long dusty-violet hair in a low tail tied with a moss-green ribbon, wispy strands at the temples; sand-coloured cat ears with pale tips",
+"body": "slender",
+"bodyText": "tall and willowy with long legs, a narrow waist and light muscle in the arms and shoulders, even brown skin, a slim sand-coloured cat tail",
+"mark": "",
+"heightCm": 168,
+"clothingFamily": "non-revealing, plain",
+"clothingSubtype": "high-waisted immortal's robe with ribbon shawl",
+"clothes": "a high-waisted white robe crossed neatly at the chest, its long pleated skirt falling to the ankles and fading to pale wisteria at the hem, long sleeves tied back to the elbow with deep moss cords; a wide deep moss sash knotted under the bust, a long wisteria gauze ribbon shawl floating around the arms, and simple wooden sandals",
+"palette": [
+[
+"petal white",
+"#faf7fb"
+],
+[
+"pale wisteria",
+"#cbbdf0"
+],
+[
+"deep moss",
+"#37472b"
+]
+],
+"kit": "a long two-handed scimitar with an ash-wood grip and moss cord, hovering in soft wisteria light, and a plain twig broom",
+"variant": "flying two-handed scimitar",
+"work": "Tailoring: washes, presses and mends the company's robes and linens in the laundry"
+},
+"wolfkin-woman/spirit-unorthodox-2": {
+"kind": "merc",
+"job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+"id": "spirit-unorthodox-2",
+"name": "Wolfkin ghost-sealing talisman priest",
+"archetypeFamily": "schemer",
+"twist": "A discreet, sly wolfkin talisman priest who writes yellow paper charms like contracts and finds the clause that seals each ghost.",
+"personality": "discreet, sly, shrewd, patient, courteous",
+"expression": "a faint, knowing smile with steady, measuring eyes",
+"face": "a refined adult face with pale olive skin, a narrow jaw, high cheekbones, a straight nose, thin arched brows and plum-tinted lips; patient ghost-green eyes, slightly narrowed; glossy black hair parted exactly in the middle and drawn into a low knot at the nape; neat, pointed dark grey wolf ears",
+"body": "slender",
+"bodyText": "slim and upright, a long neck, a narrow waist, long legs and light muscle; smooth pale olive skin; a sleek, well-brushed dark grey wolf tail",
+"mark": "",
+"heightCm": 170,
+"clothingFamily": "uniform, body-hugging",
+"clothingSubtype": "fitted talisman priest's robe",
+"clothes": "a black silk priest's robe crossed high at the neck and tailored close to the waist and hips, falling to the ankles with side slits to the knee over slim black trousers; long sleeves widening at the wrist and lined in talisman yellow, a broad yellow sash, a ghost-green cord with a jade disc, a small flat square black cap between the ears and black cloth boots",
+"palette": [
+[
+"priest black",
+"#2b2a30"
+],
+[
+"talisman yellow",
+"#f2c832"
+],
+[
+"ghost green",
+"#a7e3bf"
+]
+],
+"kit": "a slim peach-wood sword and a fan of yellow paper talismans brushed with red ink strokes, trailing thin green ghost-light",
+"variant": "paper talismans and peach-wood sword",
+"work": "negotiation: brokers the company's hiring terms and trade agreements at the trading house"
+},
+"westerner-man/blood-1": {
+"kind": "merc",
+"job": "Blood (Magic fighting style)",
+"id": "blood-1",
+"name": "European crimson-pendulum hypnotist",
+"archetypeFamily": "smiling schemer",
+"twist": "A smiling European hypnotist, physician to the court, who swings a crimson pendulum and leaves his patients agreeing with everything.",
+"personality": "charming, patient, observant, manipulative",
+"expression": "a warm, knowing smile with hooded, half-lidded eyes",
+"face": "a European face in his fifties, pale skin, smooth collar-length silver hair tucked behind the ears, hazel eyes with fine laugh lines, a long straight nose, high cheekbones, a clean-shaven narrow chin",
+"body": "mature",
+"bodyText": "trim, well-kept mature build, firm chest, narrow waist, long legs, pale skin",
+"mark": "",
+"heightCm": 179,
+"bulge": "none",
+"clothingFamily": "skintight",
+"clothingSubtype": "laced corset-waistcoat with velvet tailcoat",
+"clothes": "a close-cut deep-teal velvet tailcoat with a high collar and crimson silk lining, open over an antique-rose brocade waistcoat laced tight to a narrow waist; a white silk cravat held by a round ruby pin, skin-close deep-teal hose, thin white gloves and polished black shoes with silver buckles",
+"palette": [
+[
+"deep teal",
+"#123f45"
+],
+[
+"pendulum crimson",
+"#b01030"
+],
+[
+"antique rose",
+"#b5737f"
+]
+],
+"kit": "a teardrop pendulum of glowing crimson glass on a fine silver chain, thin threads of red light curling from its tip",
+"variant": "crimson blood-glass pendulum",
+"work": "Negotiation: brokers supply contracts and prices at the trading house",
+"heritage": "european",
+"skin": "fair",
+"dress": "western"
+},
+"orc-woman/fae-2": {
+"kind": "merc",
+"job": "Fae (Spirit fighting style)",
+"id": "fae-2",
+"name": "Orc fairy-pendulum hypnotist",
+"archetypeFamily": "femme fatale",
+"twist": "An alluring, unhurried orc hypnotist whose copper pendulum swings on a silver thread until every enemy lowers his weapon.",
+"personality": "alluring, unhurried, confident, calculating",
+"expression": "a slow half-smile under hooded, heavy-lidded eyes",
+"face": "a mature orc woman's face with dusky jade skin, high sculpted cheekbones, a long straight nose, full mauve-painted lips, slim tusks capped in copper, long pointed ears with thin silver hoops, long midnight-purple waves swept over one shoulder, and silver eyes under dark lashes",
+"body": "voluptuous",
+"bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, a smooth broad back, dusky jade skin",
+"mark": "",
+"heightCm": 184,
+"clothingFamily": "revealing",
+"clothingSubtype": "bare-back spiral-embroidered gown",
+"clothes": "a floor-length twilight-mauve silk gown with a firm boned bodice, a halter neck and a back bare to the waist, the opaque skirt slit to mid-thigh and embroidered with large silver spirals; a sheer silver shawl draped low over both elbows, a copper girdle of linked rings, a thin copper circlet with a moonstone at the brow, copper arm cuffs and strapped sandals",
+"palette": [
+[
+"twilight mauve",
+"#7d5ba6"
+],
+[
+"spider silver",
+"#d7dbe3"
+],
+[
+"fairy copper",
+"#c26a4a"
+]
+],
+"kit": "a round copper pendulum on a long enchanted silver thread, leaving soft rings of mauve fairy glamour in the air",
+"variant": "copper pendulum glamour",
+"work": "Roguery: a courtier at the Salon who charms noble guests with conversation and court manners"
+},
+"orc-man/crossbow-3": {
+"kind": "merc",
+"job": "Crossbow (Ranged fighting style)",
+"id": "crossbow-3",
+"name": "Orc grapple-crossbow phantom thief",
+"archetypeFamily": "sly rogue",
+"twist": "A quick-witted orc phantom thief in a top hat and white cape who shoots his calling card in before the rope.",
+"personality": "quick-witted, sly, confident, playful",
+"expression": "sly sideways smirk, eyes bright with mischief",
+"face": "smooth slate-green skin, a lean angular young adult face with high cheekbones and a sharp clean-shaven jaw, short tousled black hair with one thin braid falling beside the left ear, small pointed tusks, narrow sly green eyes under arched brows, a small gold hoop in one ear",
+"body": "hunk",
+"bodyText": "athletic and well-muscled, a firm chest, wide shoulders, a trim waist and strong climber's thighs, smooth slate-green skin",
+"mark": "",
+"heightCm": 176,
+"bulge": "none",
+"clothingFamily": "costume",
+"clothingSubtype": "phantom thief",
+"clothes": "a low white silk top hat with an orange band, a white half mask over one eye, and a long white cape lined in bright orange; a charcoal evening tailcoat cut close to the wide shoulders, a fitted orange waistcoat, a white shirt with a loose bow tie, slim charcoal trousers, white gloves and soft black climbing boots",
+"palette": [
+[
+"cape white",
+"#f7f5ef"
+],
+[
+"evening charcoal",
+"#3d424a"
+],
+[
+"bright orange",
+"#ee7b30"
+]
+],
+"kit": "a compact crossbow with a three-pronged grappling bolt, a rope reel under the stock, and white calling cards marked with an orange mask",
+"variant": "rope-firing grapple crossbow",
+"work": "crafting: twists and splices strong rope in the workshop"
+},
+"elf-woman/dual-wield-1": {
+"kind": "merc",
+"job": "Dual wield (Melee fighting style)",
+"id": "dual-wield-1",
+"name": "Elf twin-dagger phantom thief",
+"archetypeFamily": "trickster",
+"twist": "A sly elf phantom thief in a half mask and white cape who leaves a calling card wherever a jewel used to be.",
+"personality": "sly, playful, quick-witted, greedy, bold",
+"expression": "a sly, lopsided grin with one raised brow",
+"face": "a fair-skinned adult elf face with pointed ears, high cheekbones and a narrow chin; violet hair in a short asymmetrical bob, one side to the jaw and the other cut above the ear; impish yellow eyes with a foxlike upward tilt, thin arched brows, a small gold hoop in each ear",
+"body": "slender",
+"bodyText": "tall and willowy, long legs, a narrow waist and light muscle, smooth fair skin",
+"mark": "",
+"heightCm": 170,
+"clothingFamily": "skintight",
+"clothingSubtype": "phantom thief leotard with stockings and short cape",
+"clothes": "a slim midnight-blue half mask across the eyes; a midnight-blue satin leotard with a boned, laced front, a sweetheart neckline and lemon piping, bare shoulders, and a short white cape fastened by a lemon ribbon at the throat; long white gloves, dark opaque stockings, a narrow belt with a jewel pouch, and midnight-blue knee boots with neat heels",
+"palette": [
+[
+"midnight blue",
+"#1a2350"
+],
+[
+"moonlit white",
+"#f3f2fa"
+],
+[
+"lemon",
+"#f6ec6b"
+]
+],
+"kit": "two matching short curved daggers with lilac-wrapped grips, and a few white calling cards marked with a small lemon star",
+"variant": "twin curved daggers",
+"work": "Roguery: a courtier in the Salon who charms the guests with flattery and witty talk"
+},
+"wolfkin-man/single-weapon-1": {
+"kind": "merc",
+"job": "Single weapon (Melee fighting style)",
+"id": "single-weapon-1",
+"name": "Wolfkin rapier avenger",
+"archetypeFamily": "gentleman",
+"twist": "A courteous wolfkin masked avenger who dines politely with tyrants by day and returns at night with cape and rapier.",
+"personality": "gracious, attentive, unhurried, proud",
+"expression": "a courteous half-smile, eyes a little too calm",
+"face": "a handsome wolf's face with silver-fawn fur, a white muzzle, a long refined snout, warm hazel eyes with dark lash lines; wavy chestnut hair growing out of his crown fur, falling between and behind his clear upright ears and tied at the nape with a teal ribbon",
+"body": "hunk",
+"bodyText": "tall hunk furry build, broad shoulders, firm chest and a narrow waist, silver-fawn fur with a white furry chest and a full silver-fawn tail",
+"heightCm": 188,
+"bulge": "none",
+"clothingFamily": "revealing",
+"clothingSubtype": "open-chested masked swordsman's shirt and cape",
+"clothes": "a black cloth mask tied across the eyes and a flat, wide-brimmed black hat with ear openings; a loose black silk shirt open to the waist over the white furry chest, a long black cape lined in burgundy satin, a teal silk waist sash, close-fitted black breeches with burgundy side lacing, black gloves and tall polished riding boots",
+"palette": [
+[
+"night black",
+"#1d1a20"
+],
+[
+"cape burgundy",
+"#74203a"
+],
+[
+"sash teal",
+"#2a9aa0"
+]
+],
+"kit": "a slender rapier with a swept silver basket hilt and a teal silk sword knot",
+"variant": "basket-hilted rapier",
+"work": "Negotiation: brokers contracts and settles prices at the trading house",
+"mark": ""
+},
+"northerner-woman/single-weapon-2": {
+"kind": "merc",
+"job": "Single weapon (Melee fighting style)",
+"id": "single-weapon-2",
+"name": "Slavic hooded village avenger",
+"archetypeFamily": "stoic warrior",
+"twist": "A solitary Slavic masked avenger in a black cape who frees villages by night and lives among them unnoticed by day.",
+"personality": "solitary, calm, dutiful, quiet, kind",
+"expression": "a solemn, level gaze, lips closed",
+"face": "a Slavic face, an adult woman with pale cool skin, a long oval shape, high wide cheekbones, a slim straight nose, deep-set solemn silver-grey eyes under straight dark brows, pale lips; long straight dark-ash hair parted at the side, falling past the chest from under her hood",
+"body": "slender",
+"bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the shoulders and forearms; pale cool skin",
+"mark": "",
+"heightCm": 179,
+"clothingFamily": "non-revealing, plain",
+"clothingSubtype": "hooded black cape over a village tunic",
+"clothes": "a narrow black leather mask around the eyes beneath the deep hood of a heavy black wool cape that falls to the ankles; under it a rain-grey wool tunic to the knee with a high side-buttoned collar and birch-white embroidered edging, a wide deep maroon sash, plain dark grey trousers, fingerless black gloves and worn black leather boots",
+"palette": [
+[
+"cape black",
+"#24262b"
+],
+[
+"rain grey",
+"#8d99a3"
+],
+[
+"deep maroon",
+"#551a28"
+]
+],
+"kit": "a thin straight sword with a simple steel crossguard and a maroon-wrapped grip, and a plain black scabbard",
+"variant": "slim straight sword",
+"work": "crafting: shapes planks and pegs for doors, shutters and fences in the woodworking shop",
+"heritage": "slavic",
+"skin": "fair",
+"dress": "northern"
+},
+"wolfkin-man/roguery-5": {
+"kind": "merc",
+"job": "Roguery (work skill)",
+"id": "roguery-5",
+"name": "Wolfkin pipe-smoking detective",
+"archetypeFamily": "cool guy",
+"twist": "A cool wolfkin detective in a long coat who smokes his pipe, says little and listens until the guilty talk.",
+"personality": "cool, quiet, attentive, dry, perceptive",
+"expression": "cool half-lidded gaze, barest hint of a smile",
+"face": "a striking adult wolf's face with blue-black fur and a long slate-grey muzzle; steady pale amber eyes, a slate-grey fleck under each one; smooth steel-blue hair growing out of his crown fur, long bangs falling over one eye, cropped short at the back",
+"body": "hunk",
+"bodyText": "athletic hunk furry build, blue-black fur with a slate-grey furry chest, firm pecs, broad shoulders tapering to a narrow waist, a long smooth tail",
+"heightCm": 188,
+"bulge": "none",
+"clothingFamily": "non-revealing, body-hugging",
+"clothingSubtype": "detective's caped coat over a tight high-neck shirt",
+"clothes": "a long tobacco-brown wool coat with a short shoulder cape and a turned-up collar, hanging open over a tight bright-mulberry fine-knit shirt with a high neck, stretched across his chest and abs; a brown leather belt with an amber buckle and a small notebook pouch, narrow dark brown trousers, thin leather gloves and polished ankle boots",
+"palette": [
+[
+"tobacco brown",
+"#6b4a30"
+],
+[
+"bright mulberry",
+"#b03a78"
+],
+[
+"pipe amber",
+"#e0a458"
+]
+],
+"kit": "a curved smoking pipe with an amber mouthpiece, a round brass-framed magnifying lens and a small leather notebook",
+"variant": "pipe, lens and notebook",
+"work": "Roguery: keeps company with nobles at the Salon and draws out their secrets by listening",
+"mark": ""
+},
+"westerner-man/weapon-and-shield-4": {
+"kind": "merc",
+"job": "Weapon and shield (Melee fighting style)",
+"id": "weapon-and-shield-4",
+"name": "Roman red-crested hoplite",
+"archetypeFamily": "hot-blooded hero",
+"twist": "A hot-headed Roman hoplite in a crested bronze helmet who boasts loudly, breaks the line and shields his friends first.",
+"personality": "passionate, reckless, boastful, loyal, proud",
+"expression": "a fierce, eager grin, brows drawn down",
+"face": "a Roman face with flushed fair skin, a strong high-bridged nose, sharp cheekbones and a lean, firm jaw, clean-shaven; short spiky auburn hair swept up from the brow; blazing green eyes under angled auburn brows",
+"body": "hunk",
+"bodyText": "athletic, hard-muscled build with a deep chest, cut abs, a narrow waist and strong legs, fair skin flushed over the chest and shoulders",
+"mark": "",
+"heightCm": 175,
+"bulge": "large",
+"clothingFamily": "skimpy",
+"clothingSubtype": "bare-chested hoplite with cloak and short breeches",
+"clothes": "a bright bronze open-faced helmet with cheek guards and a low flame-red horsehair crest; a bare chest and abs crossed by one black leather strap, a flame-red cloak pinned at one shoulder and falling behind the back, a wide black belt with nothing hanging from it, short fitted flame-red wool breeches, bare thighs, bronze forearm guards, bronze greaves and strapped sandals",
+"palette": [
+[
+"flame red",
+"#e63b24"
+],
+[
+"bright bronze",
+"#cf9440"
+],
+[
+"strap black",
+"#2a2422"
+]
+],
+"kit": "a leaf-bladed bronze spear with a dark ash shaft, and a large round bronze shield painted with a flame-red bull's head",
+"variant": "hoplite spear and bull shield",
+"work": "Smithing: hammers out helmets and shield rims at the armoury forge",
+"heritage": "roman",
+"skin": "fair",
+"dress": "western",
+"lowerGarment": "short fitted flame-red wool breeches"
+},
+"elf-woman/weapon-and-shield-3": {
+"kind": "merc",
+"job": "Weapon and shield (Melee fighting style)",
+"id": "weapon-and-shield-3",
+"name": "Elf phalanx hoplite captain",
+"archetypeFamily": "strict disciplinarian",
+"twist": "A severe elf hoplite in a crested bronze helmet who drills the shield wall and corrects every foot out of place.",
+"personality": "severe, exacting, disciplined, fair",
+"expression": "a cool, critical stare with one brow raised",
+"face": "fair skin, pointed ears, a long elegant adult face with sharp high cheekbones, a narrow high-bridged nose and firm dark-rose lips, sharp green eyes under straight pale brows, platinum hair combed smooth from a side parting into a tight low bun",
+"body": "curvy",
+"bodyText": "an upright hourglass figure, a full bust, a clear waist, round hips, firm toned legs, smooth fair skin",
+"mark": "",
+"heightCm": 178,
+"clothingFamily": "armored, light",
+"clothingSubtype": "layered-linen hoplite cuirass",
+"clothes": "a polished pale-bronze helmet with long cheek guards and a trim parade-green crest running side to side; a spotless white layered-linen cuirass shaped to the bust and waist, its middle covered in small bronze scales, stiff white shoulder flaps tied down in front, a pleated parade-green skirt to mid-thigh beneath white linen strips, bronze greaves and laced white sandals",
+"palette": [
+[
+"linen white",
+"#f4f1e6"
+],
+[
+"parade green",
+"#2d6a3e"
+],
+[
+"pale bronze",
+"#c9a866"
+]
+],
+"kit": "a long straight spear with a narrow steel head, and a large round shield painted parade green with one white diagonal band",
+"variant": "phalanx spear and round shield",
+"work": "Leadership: drill trainer who teaches recruits to march and hold formation"
+},
+"dragonkin-man/magic-unorthodox-4": {
+"kind": "merc",
+"job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+"id": "magic-unorthodox-4",
+"name": "Dragonkin dice-rolling wild mage",
+"archetypeFamily": "sly rogue",
+"twist": "A sly, round-bellied dragonkin wild mage with a singed tail tuft who rolls dice for every spell and bets on the damage.",
+"personality": "sly, charming, reckless, confident, easy-going",
+"expression": "lazy smirk, one gold eye winking",
+"face": "an adult anthro dragon's head with glossy bright red scales, an ivory muzzle underside and throat, ivory dice-like spots on the cheeks, a short, wide, viper-like wedge snout with full cheeks, two long thin whiskers, arched brow ridges, stout black dragon horns, faceted and swept back, strung with round jade beads, smooth sides to his head, no ears, sly half-lidded gold eyes; no head hair: smooth glossy scales over his crown between the horns",
+"body": "musclegut",
+"bodyText": "musclegut scaled build, big muscles with a big round belly, thick round shoulders, heavy pecs and strong arms, glossy bright red scales all over, smooth ivory scaled chest and belly, a glossy red tail with a black fur tuft",
+"mark": "",
+"heightCm": 175,
+"bulge": "none",
+"clothingFamily": "revealing",
+"clothingSubtype": "scorched mage's coat open over a bare belly",
+"clothes": "a sleeveless emerald mage's coat with a big upturned collar, worn wide open over his heavy pecs and round ivory belly, its long hem scorched black and ragged with a few smoking holes; a wide black leather belt set with ivory dice, baggy ivory silk trousers with one leg singed to the shin, soot-smudged leather wrist cuffs and black slippers",
+"palette": [
+[
+"gambler emerald",
+"#1c9a5b"
+],
+[
+"soot black",
+"#1f1a22"
+],
+[
+"dice ivory",
+"#f6eeda"
+]
+],
+"kit": "five enchanted fist-sized ivory dice with black pips, bursting with mismatched flames, snowflakes and flower petals, and a scorched leather dice cup",
+"variant": "wild-magic dice",
+"work": "roguery: a Salon courtier who hosts the gaming table and charms the guests at it"
+},
+"southerner-woman/elemental-1": {
+"kind": "merc",
+"job": "Elemental (Magic fighting style)",
+"id": "elemental-1",
+"name": "Indian frog-storm wild mage",
+"archetypeFamily": "genki",
+"twist": "A cheerful Indian wild mage with singed hair who calls for sunshine, gets a flood of frogs and laughs the loudest.",
+"personality": "cheerful, loud, tireless, warm, impulsive",
+"expression": "a wide open grin, eyes bright",
+"face": "an Indian face, warm tanned skin, long black hair in two thick braids tied with saffron tassels, large brown eyes under strong arched brows, a straight nose with a small gold nose stud, full smiling lips, round soft cheeks",
+"body": "curvy",
+"bodyText": "an hourglass figure, a full bust, a clear waist, round hips; warm tanned shoulders, arms and collarbone",
+"mark": "",
+"heightCm": 163,
+"clothingFamily": "revealing",
+"clothingSubtype": "midriff choli and singed tiered skirt",
+"clothes": "a rani-pink silk choli with short puffed sleeves and a scooped neckline, a bare midriff, and a full tiered skirt in rani pink and storm blue, its hem scorched on one side and dripping wet on the other; a long chartreuse scarf with singed ends tied across the hips, stacked glass bangles, and frizzled, smoking tips on both braids",
+"palette": [
+[
+"rani pink",
+"#d93a7a"
+],
+[
+"storm blue",
+"#4a6a8a"
+],
+[
+"chartreuse",
+"#c8d84a"
+]
+],
+"kit": "a crooked wooden staff topped with a spinning brass sun, circled by sparks, a small raincloud and tumbling little green frogs",
+"variant": "misfiring weather staff",
+"work": "Nature: waters and tends the farm's crop terraces and garden beds",
+"heritage": "indian",
+"skin": "tanned",
+"dress": "southern"
+}
+}

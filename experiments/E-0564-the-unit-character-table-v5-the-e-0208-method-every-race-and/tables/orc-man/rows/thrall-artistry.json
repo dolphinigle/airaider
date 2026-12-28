@@ -140,9 +140,9 @@
   "group": "thrall-artistry",
   "job": "Artistry (top skill of a thrall)",
   "id": "thrall-artistry-4",
-  "name": "Orc puppet-player thrall",
+  "name": "Orc shield-painter thrall",
   "archetypeFamily": "hero otaku",
-  "twist": "An excited orc puppet player who performs the old hero tales and can think of nothing else.",
+  "twist": "An excited orc shield painter who covers every board with the old heroes and can talk of nothing else.",
   "personality": "excitable, devoted, imaginative, talkative",
   "expression": "shining wide eyes and an eager, breathless grin",
   "face": "a lively, good-looking adult orc face with fresh sea-green skin, neat medium tusks, a firm square jaw, a straight nose, expressive thin brows, shining orange eyes, pointed ears, and choppy teal hair to the ears with one stubborn cowlick standing up at the crown",
@@ -153,31 +153,31 @@
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a close faded-navy tunic with short frayed sleeves, hand-sewn with scattered scrap-cream cloth stars, held snug to the chest and waist by a rope crossbelt, over slim dull-brown trousers with a darned knee and scrap-cream foot wraps; his arms show",
+  "clothes": "a close, sleeveless tunic of faded paint-blue linen, smeared across the chest with vermilion and yellow finger marks, held snug by a wide hide belt with loops full of brushes, slim bare-wood-brown trousers spattered to the knee, a vermilion rag knotted round one bare upper arm, frayed foot wraps",
   "palette": [
    [
-    "faded navy",
-    "#49587a"
+    "paint blue",
+    "#3f62a0"
    ],
    [
-    "scrap cream",
-    "#d6c8a5"
+    "vermilion",
+    "#bd4630"
    ],
    [
-    "dull brown",
-    "#69503f"
+    "bare wood",
+    "#a98458"
    ]
   ],
-  "kit": "a small wooden knight hand puppet with a cloth body and a painted shield",
-  "variant": "knight hand puppet",
-  "work": "Artistry: performs hero tales as puppet shows for the household",
+  "kit": "a round wooden shield with a half-finished painted knight fighting a dragon, and a broad paint-loaded brush",
+  "variant": "painted hero shield",
+  "work": "Artistry: paints hero tales on shields and boards and performs each story for the household",
   "disposition": "Obsessive",
-  "before": "A puppet player with a small travelling cart theatre",
+  "before": "A shield painter who worked for tournament knights",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a small wooden knight hand puppet",
+  "jobPiece": "a half-painted round shield and a brush",
   "keepsake": ""
  },
  {

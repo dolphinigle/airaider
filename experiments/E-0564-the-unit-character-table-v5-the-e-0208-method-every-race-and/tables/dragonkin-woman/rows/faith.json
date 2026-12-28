@@ -4,9 +4,9 @@
   "group": "faith",
   "job": "Faith (Spirit fighting style)",
   "id": "faith-1",
-  "name": "Dragonkin handbell sister",
+  "name": "Dragonkin silent pilgrim",
   "archetypeFamily": "kuudere",
-  "twist": "A silent dragonkin sister who answers the battlefield with one clear handbell and an unshaken prayer.",
+  "twist": "A silent dragonkin pilgrim who walks every road alone and answers the battlefield with one unshaken prayer.",
   "personality": "silent, composed, devout, steady, quietly kind",
   "expression": "calm and unreadable, lips closed, a level gaze",
   "face": "a smooth oval adult face with light brown skin, a straight nose, full closed lips and tranquil grey eyes under straight silver brows; smooth silver hair, centre parted and falling straight to the collarbones under a short slate-violet head-cloth; simple curved grey horns rising through the cloth",
@@ -14,25 +14,25 @@
   "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; light brown skin, a long violet-grey dragon tail, thick at the base and covered in small matt scales",
   "mark": "",
   "heightCm": 170,
-  "clothingFamily": "uniform, plain",
-  "clothingSubtype": "sister's habit dress",
-  "clothes": "a long slate-violet wool habit dress falling straight to the ankle with wide plain sleeves, a broad pale linen collar, a candle-wax yellow cord belt knotted at the waist, a short slate-violet head-cloth and flat dark leather shoes; only the face and hands show",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "pilgrim's cloak and robe",
+  "clothes": "a long slate-violet wool travelling cloak with a short shoulder cape, its hem dusty from the road, over a plain oatmeal wool robe to the ankle, a knotted rope belt, a worn brown leather satchel on a cross strap, a rolled blanket tied beneath it, a short slate-violet head-cloth, thick wool stockings and sturdy walking sandals",
   "palette": [
    [
     "slate violet",
     "#5f5a78"
    ],
    [
-    "pale collar",
-    "#f1eff0"
+    "oatmeal",
+    "#d9ccb4"
    ],
    [
-    "candle wax",
-    "#e8d9a8"
+    "road brown",
+    "#7d6048"
    ]
   ],
-  "kit": "a polished brass prayer handbell with a turned wooden handle",
-  "variant": "prayer handbell",
+  "kit": "a plain shoulder-high wooden pilgrim's staff, worn smooth, with a white prayer ribbon tied near the top",
+  "variant": "pilgrim's staff",
   "work": "Tailoring: washes, mends and presses the company's linen in the laundry"
  },
  {

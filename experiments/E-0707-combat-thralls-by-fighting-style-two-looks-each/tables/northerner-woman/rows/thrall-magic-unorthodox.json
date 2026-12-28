@@ -4,10 +4,10 @@
   "group": "thrall-magic-unorthodox",
   "job": "Unorthodox (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-magic-unorthodox-2",
-  "name": "Nordic board-game-scholar thrall",
+  "name": "Nordic mind mage thrall",
   "archetypeFamily": "otaku / NEET",
-  "twist": "A shy Nordic board-game scholar who avoids every gaze until her enchanted pieces take the field.",
-  "personality": "shy, clever, absorbed, patient",
+  "twist": "A shy Nordic mind mage who avoids every gaze, hears too many thoughts and makes stones and spoons float when flustered.",
+  "personality": "shy, clever, sensitive, patient",
   "expression": "a sidelong, bashful glance with a light blush, lips pressed together",
   "face": "a Nordic face, adult and softly heart-shaped, with pale indoor skin, faint freckles, wide cheekbones, a small straight nose and a full lower lip; soft warm grey eyes; strawberry-brown hair in a thick, uneven bob falling over one eye",
   "body": "curvy",
@@ -16,34 +16,34 @@
   "heightCm": 168,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a layered, elbow-length shoulder cape of faded walnut wool with ragged edges, over an old-ivory linen blouse buttoned high to the throat, its long sleeves darned at the elbows; very wide, ankle-length dusty-teal sackcloth trousers tied at the waist with walnut cord; flat walnut cloth shoes",
+  "clothes": "a long dusty-lilac wool robe with a deep hood lying on the shoulders, a high wrapped collar and very wide sleeves frayed at the ends, darned at one elbow and gathered at her waist with a braided old-ivory cord; a large spiral stitched in ivory thread across the chest; an uneven, ragged hem over ivory underskirts; a thin pewter circlet across the brow; soft grey cloth shoes",
   "palette": [
    [
-    "faded walnut",
-    "#6C5241"
+    "dusty lilac",
+    "#9a86ad"
    ],
    [
     "old ivory",
-    "#E0D5BB"
+    "#e0d5bb"
    ],
    [
-    "dusty teal",
-    "#5E8385"
+    "pewter",
+    "#737880"
    ]
   ],
-  "kit": "giant enchanted game pieces of carved bone, a tower, a ship and a horse's head, floating close around her",
-  "variant": "giant bone game pieces",
-  "work": "Mage: moves enchanted pieces across a great board to test new battle spells",
+  "kit": "a ring of smooth river stones and bent pewter spoons floating round her, each edged with a faint violet glow",
+  "variant": "floating stones and spoons",
+  "work": "Mage: sorts heavy spell crystals onto high shelves by thought alone",
   "heritage": "nordic",
   "skin": "fair",
   "dress": "northern",
   "disposition": "Shy",
-  "before": "A board-game expert who wrote books of winning moves",
+  "before": "A mind reader who advised a jarl's court",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "very light",
   "restraint": "A thin cord tied round her left wrist, with no chain.",
-  "jobPiece": "floating bone game pieces",
-  "keepsake": "a small carved bone game piece on a teal cord round her neck"
+  "jobPiece": "floating stones and pewter spoons",
+  "keepsake": "a small bent spoon on a cord round her neck"
  }
 ]

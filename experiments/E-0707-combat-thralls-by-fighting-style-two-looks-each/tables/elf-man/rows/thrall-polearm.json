@@ -4,10 +4,10 @@
   "group": "thrall-polearm",
   "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-polearm-1",
-  "name": "Elf reed-cutter thrall",
+  "name": "Elf reaper thrall",
   "archetypeFamily": "cool guy",
-  "twist": "Nothing hurries this easygoing elf reed cutter, who treats an arena bout like a slow river afternoon.",
-  "personality": "easygoing, unhurried, confident, friendly",
+  "twist": "A calm elf reaper with a pale lantern who never hurries, because everyone meets his long scythe in the end.",
+  "personality": "easygoing, unhurried, confident, calm",
   "expression": "a sleepy, half-lidded look with a faint, relaxed smile",
   "face": "a lean, handsome adult elf face with sun-bronzed skin, pointed ears, chin-length silver-green hair tucked behind one ear and falling loose on the other side, sleepy grey eyes under low straight brows, a long nose, a wide easy mouth",
   "body": "lean",
@@ -17,32 +17,32 @@
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a loose reed-yellow homespun shirt unlaced to the waist, its open front showing his bronzed chest and abs, full sleeves rolled above the elbow and one shoulder seam split; faded river-teal trousers, loose in the leg, with mud-brown stains at the frayed hems; a flat mud-brown cloth belt; bare feet",
+  "clothes": "a loose, faded-black hooded robe hanging open to the waist over his bronzed chest and abs, the hood wide and resting far back on his hair, the sleeves torn off ragged at the elbow, the long skirts shredded into strips at the shin; a deep river-teal sash tied low; loose black trousers frayed at the hems; bare feet",
   "palette": [
    [
-    "reed yellow",
-    "#c2ad62"
+    "faded black",
+    "#33353a"
    ],
    [
-    "faded river teal",
-    "#4f7f7c"
+    "river teal",
+    "#3f7375"
    ],
    [
-    "mud brown",
-    "#5e4c39"
+    "pale lantern light",
+    "#e6ebb8"
    ]
   ],
-  "kit": "a reed-cutting glaive with a slim hooked blade on a head-high, water-worn wooden shaft",
-  "variant": "reed-cutting glaive",
+  "kit": "a long scythe with a slim curved blade on a water-worn wooden shaft, and a small iron lantern with a pale, still light",
+  "variant": "long scythe and pale lantern",
   "disposition": "Unruffled",
-  "before": "A reed cutter on a wide lake",
+  "before": "A reaper who guided souls across a wide lake",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "light",
-  "restraint": "A flat riveted iron collar sits round his neck above the open shirt, its front smooth and plain all the way round.",
-  "jobPiece": "long-handled reed-cutting glaive",
+  "restraint": "A flat riveted iron collar sits round his neck above the open robe, its front smooth and plain all the way round.",
+  "jobPiece": "long-shafted scythe",
   "keepsake": "",
-  "work": "Gladiator: sweeps opponents off their feet with low, lazy glaive strokes"
+  "work": "Gladiator: sweeps opponents off their feet with low, lazy scythe strokes"
  },
  {
   "kind": "thrall",

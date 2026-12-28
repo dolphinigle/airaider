@@ -115,9 +115,9 @@
   "group": "lore",
   "job": "Lore (work skill)",
   "id": "lore-4",
-  "name": "Elf ledger scribe",
+  "name": "Elf guild receptionist",
   "archetypeFamily": "berserker",
-  "twist": "A mild, orderly elf scribe who loves quiet rooms and becomes a terror when battle starts.",
+  "twist": "A mild elf guild receptionist in a neat waistcoat who loves tidy forms and becomes a terror when anyone starts a brawl.",
   "personality": "mild, orderly, quiet, ferocious in battle",
   "expression": "quiet, level look with a hint of heat in the eyes",
   "face": "a strong-boned adult elf face with fair skin, a square jaw, a firm straight mouth and heavy dark brows, pointed ears, quiet rust-red eyes, long dark red hair tied loosely low at the back with a few strands escaping over the temples",
@@ -126,26 +126,26 @@
   "mark": "",
   "heightCm": 188,
   "bulge": "none",
-  "clothingFamily": "uniform, plain",
-  "clothingSubtype": "scribe's coat",
-  "clothes": "roomy knee-length maroon scribe's coat hanging straight from broad shoulders, a neat row of graphite buttons up to a closed standing collar, clean linen sleeve covers tied from wrist to elbow, plain graphite trousers and polished graphite shoes; only the face and big hands show",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "guild receptionist's waistcoat",
+  "clothes": "a neat bottle-green waistcoat with small brass buttons, stretched snugly over a broad chest, a white linen shirt with a buttoned collar and sleeves rolled above thick forearms, brass sleeve bands round the upper arms, a narrow bottle-green neck ribbon, a small brass guild pin, straight dark brown trousers and polished brown shoes",
   "palette": [
    [
-    "maroon",
-    "#6f2232"
+    "bottle green",
+    "#1f5a3c"
    ],
    [
-    "linen",
-    "#eee3cd"
+    "white linen",
+    "#f3efe4"
    ],
    [
-    "graphite",
-    "#55565c"
+    "guild brass",
+    "#c49a45"
    ]
   ],
-  "kit": "a great iron-cornered ledger with a blank cover and a long grey quill",
-  "variant": "great ledger",
-  "work": "Lore: scribe who keeps the company's records in the library"
+  "kit": "a thick iron-cornered counter book with a blank cover, a heavy brass hand stamp and a tidy stack of quest scrolls",
+  "variant": "counter book and brass stamp",
+  "work": "Lore: guild scribe who records, sorts and files every quest and its outcome in the library"
  },
  {
   "kind": "merc",

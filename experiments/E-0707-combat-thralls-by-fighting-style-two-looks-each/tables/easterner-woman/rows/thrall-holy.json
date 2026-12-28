@@ -4,46 +4,46 @@
   "group": "thrall-holy",
   "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-holy-2",
-  "name": "Chinese lotus-pond keeper thrall",
+  "name": "Japanese shrine maiden thrall",
   "archetypeFamily": "holy saint",
-  "twist": "A peaceful Chinese lotus-pond keeper who forgives her captors and ends every bout without cruelty.",
-  "personality": "peaceful, forgiving, patient, steady",
+  "twist": "A serene Japanese shrine maiden in white and red who forgives her captors and purifies the arena with her paper wand.",
+  "personality": "serene, forgiving, patient, steady",
   "expression": "a calm, forgiving smile with softened eyes",
-  "face": "a Chinese face, fair skin, a long graceful adult face with smooth cheekbones, a delicate straight nose and full pale-pink lips, calm water-green eyes under light arched brows, light copper hair, very long and straight, loosely tied near the ends",
+  "face": "a Japanese face, fair skin, a long graceful adult face with smooth cheekbones, a delicate straight nose and full pale-pink lips, calm water-green eyes under light arched brows, light copper hair, very long and straight, loosely tied near the ends",
   "body": "slender",
   "bodyText": "fair skin, a slim, long-limbed build, a graceful neck, a narrow waist, light muscle in the arms and calves",
   "mark": "",
   "heightCm": 165,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a loose calf-length smock of pale-yellow linen with a modest round neckline and short wide sleeves, its skirt made of overlapping petal-shaped panels edged in faded lotus pink, pond-green patches along the frayed hem, a thin pond-green cord at the waist, feet bare",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "shrine maiden's robe and pleated red trousers, eastern dress",
+  "clothes": "a worn white cotton shrine robe crossed high at the collar, its very wide sleeves hanging to the knee and threaded with red cord along the edges, tucked into long, high-waisted vermilion pleated trousers as full as a skirt, faded at the folds and frayed at the hem, a flat red bow at the waist, white split-toed socks, straw sandals",
   "palette": [
    [
-    "pale yellow",
-    "#eedf9c"
+    "shrine white",
+    "#f0ebe0"
    ],
    [
-    "faded lotus pink",
-    "#d99aa5"
+    "vermilion",
+    "#c4402f"
    ],
    [
-    "pond green",
-    "#6f8f72"
+    "pale gold",
+    "#e2c069"
    ]
   ],
-  "kit": "a great open lotus blossom of golden light, as wide as a shield, floating above her palm",
-  "variant": "lotus of light",
-  "work": "Priest: heals tired pilgrims by bathing their hands in golden lotus light",
+  "kit": "a peeled-wood wand hung with white zigzag paper streamers that shed sheets of clear golden light",
+  "variant": "purifying paper wand",
+  "work": "Priest: sweeps bad luck from kneeling pilgrims with her paper wand and golden light",
   "heritage": "chinese",
   "skin": "fair",
   "dress": "eastern",
   "disposition": "Serene",
-  "before": "A keeper of the lotus pond at a temple",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
+  "before": "A shrine maiden at a quiet mountain shrine",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a lotus blossom of golden light",
+  "jobPiece": "a paper-streamer wand",
   "keepsake": ""
  }
 ]

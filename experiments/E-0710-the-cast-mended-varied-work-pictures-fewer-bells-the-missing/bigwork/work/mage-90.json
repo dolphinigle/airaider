@@ -1,0 +1,226 @@
+[
+{
+"id": "catkin-man/dark-4",
+"where": "out",
+"work": "Catches a stray will-o'-wisp in his starry cloak",
+"a": "He holds one edge of his starry dark cloak wide as a glowing wisp drifts close, eyes narrowed.",
+"b": "He sweeps the cloak edge shut around the wisp, its glow shining dimly through the folds, solemn.",
+"other": ""
+},
+{
+"id": "catkin-woman/magic-unorthodox-2",
+"where": "out",
+"work": "Stops a flying dagger and bends it limp",
+"a": "She touches her temple and raises one finger, a flying dagger halted before her nose, perfectly calm.",
+"b": "She touches her temple and curls that finger down, the hanging dagger drooping like a noodle, faintly amused.",
+"other": ""
+},
+{
+"id": "catkin-woman/thrall-dark-1",
+"where": "station",
+"work": "Stirs sweet potion with her broomstick, cat helping",
+"a": "She pushes her broom handle deep into a pink potion pot, shadow cat crouched beside it, smiling lazily.",
+"b": "She pulls the broom handle up dripping, and the shadow cat bats at a heart-shaped steam puff, teasing.",
+"other": ""
+},
+{
+"id": "dragonkin-man/thrall-blood-1",
+"where": "out",
+"work": "Hypnotises a proud rooster with his crimson pendulum",
+"a": "He swings his crimson pendulum left before a rooster on a stump, its head following, eyes hooded.",
+"b": "He swings the pendulum right, red rings spreading, and the rooster flops over asleep, slowly smiling.",
+"other": ""
+},
+{
+"id": "dragonkin-woman/thrall-dark-2",
+"where": "out",
+"work": "Drills spear thrusts against the demon hand's pull",
+"a": "She draws her black shadow spear back in both hands, the smoke claw gripping her shoulder, sorrowful.",
+"b": "She thrusts the shadow spear forward, the smoke claw stretched thin behind her but still clinging, jaw set.",
+"other": ""
+},
+{
+"id": "easterner-man/lightning-4",
+"where": "station",
+"work": "Seals a cheeky ghost inside a clay jar",
+"a": "He raises his peach-wood sword, a talisman stuck on its tip, over a ghost peeking from a jar, scowling.",
+"b": "He jabs the talisman down onto the jar, sparks flying, the ghost squashed inside to its eyes, grumbling.",
+"other": ""
+},
+{
+"id": "easterner-man/thrall-dark-1",
+"where": "out",
+"work": "Pours wine into a cup on his tiger's head",
+"a": "He lifts his copper kettle high, wine arcing into a cup balanced on his shadow tiger's head, beaming.",
+"b": "He dips the kettle low with a bow, the cup brimming, the shadow tiger licking its lips, proud.",
+"other": ""
+},
+{
+"id": "easterner-woman/thrall-magic-unorthodox-2",
+"where": "station",
+"work": "Paints charms while a hired ghost holds the ink",
+"a": "She lifts a red-dripping brush above a yellow talisman, a small ghost holding up her ink dish, smirking.",
+"b": "She sweeps the brush down in a red swirl, the talisman's edges glowing, the small ghost flinching, sly.",
+"other": ""
+},
+{
+"id": "elf-woman/fire-4",
+"where": "station",
+"work": "Corrects an apprentice's crooked flame with her staff",
+"a": "She lifts her fire-topped staff beside an apprentice cupping a crooked little flame, burning books floating near, eyebrow raised.",
+"b": "She raps the staff down, the apprentice's flame snaps upright, and the burning books flip a page, stern.",
+"other": "apprentice"
+},
+{
+"id": "northerner-man/thrall-blood-2",
+"where": "out",
+"work": "Lights a candle with one burning arrow",
+"a": "He draws his crimson light bow to his cheek, aiming at an unlit candle on a post, intent.",
+"b": "He opens his drawing hand, the bowstring quivering, the arrow gone past and the candle now burning, quietly weary.",
+"other": ""
+},
+{
+"id": "northerner-man/thrall-fire-2",
+"where": "out",
+"work": "Dances with a rippling ribbon of green fire",
+"a": "He whirls the green flame ribbon high overhead, hips swung left, the pact mark glowing on his chest, winking.",
+"b": "He sweeps the flame ribbon low round his waist, hips swung right, the pact mark flaring, grinning boldly.",
+"other": ""
+},
+{
+"id": "northerner-man/thrall-magic-unorthodox-2",
+"where": "station",
+"work": "Tests an unpredictable wand on an old boot",
+"a": "He raises his crooked, smoking wand high over an old boot on a workbench, giddy.",
+"b": "He whips the wand down, and the old boot erupts in flowers, sparks and tiny fireballs, overjoyed.",
+"other": ""
+},
+{
+"id": "northerner-woman/elemental-3",
+"where": "out",
+"work": "Braids fire and water above a copper bathtub",
+"a": "She spreads her arms wide over a copper tub, fire streaming from one palm, water from the other, confident.",
+"b": "She sweeps her palms together, fire and water twisting into one steaming braid above the copper tub, triumphant.",
+"other": ""
+},
+{
+"id": "northerner-woman/thrall-dark-1",
+"where": "station",
+"work": "Packs potions with a light-pawed shadow fox",
+"a": "She holds her iron-cornered box open while a shadow fox drops a purple potion bottle inside, glancing sideways.",
+"b": "She claps the box shut, the shadow fox's tail left sticking out from under the lid, smirking.",
+"other": ""
+},
+{
+"id": "northerner-woman/thrall-lightning-1",
+"where": "out",
+"work": "Calls thunder down onto her golden spear",
+"a": "She grips her golden spear low in both hands, a small dark thundercloud rumbling above her, resolute.",
+"b": "She thrusts the golden spear skyward, a white-violet bolt joining its head to the thundercloud, shouting fiercely.",
+"other": ""
+},
+{
+"id": "northerner-woman/thrall-magic-unorthodox-2",
+"where": "out",
+"work": "Hides behind her book as spoons betray her",
+"a": "She peeks over an open book held in both hands, stones and spoons circling slowly around her, timid.",
+"b": "She jerks the book up to her eyes, the stones and spoons shooting outward in every direction, blushing.",
+"other": ""
+},
+{
+"id": "orc-man/thrall-blood-1",
+"where": "station",
+"work": "Crushes raw crystal with his giant spectral gauntlet",
+"a": "He holds his fists at his collar, the huge crimson gauntlet spread open above a lump of crystal, sneering.",
+"b": "He clenches his fists at his collar, and the crimson gauntlet crushes the crystal into glittering dust, roaring with laughter.",
+"other": ""
+},
+{
+"id": "orc-man/thrall-lightning-1",
+"where": "station",
+"work": "Fills a glass bottle with pale-gold lightning",
+"a": "He holds his crackling staff upright beside an empty glass bottle on a stool, two books floating near, patient.",
+"b": "He tips the staff's crystal to the bottle, gold lightning pouring in, the two books leaning closer, smiling warmly.",
+"other": ""
+},
+{
+"id": "orc-woman/thrall-dark-1",
+"where": "out",
+"work": "Hexes donkey ears onto a good-humoured volunteer",
+"a": "She lifts her bone rattle, mask tipped up, a black smoke puff hovering over the volunteer's head, grinning.",
+"b": "She shakes the rattle down, the smoke puff bursts, and the volunteer clutches new donkey ears, laughing.",
+"other": "volunteer"
+},
+{
+"id": "orc-woman/thrall-dark-2",
+"where": "out",
+"work": "Cools a patient's brow beneath soft shadow",
+"a": "She holds a folded damp cloth above a patient on a cot, soft shadow drifting from her other palm, tender.",
+"b": "She lays the cloth on the patient's brow, the shadow settling over the cot, the patient's eyes closing, serene.",
+"other": "patient"
+},
+{
+"id": "orc-woman/thrall-elemental-2",
+"where": "station",
+"work": "Bottles a fat toad's magic water bubble",
+"a": "She holds a round glass bottle low before a fat toad blowing a shining water bubble, breathless.",
+"b": "She scoops the bottle upward with the shining bubble bouncing inside, the fat toad blinking, delighted.",
+"other": ""
+},
+{
+"id": "orc-woman/thrall-magic-unorthodox-2",
+"where": "station",
+"work": "Turns back time on a spilled potion",
+"a": "She lifts one palm beneath her floating hourglass, a tipped flask and its blue splash frozen mid-air, unworried.",
+"b": "She rolls that palm over, golden sand swirling, and the blue splash pours back into the upright flask, chuckling.",
+"other": ""
+},
+{
+"id": "southerner-man/thrall-lightning-1",
+"where": "station",
+"work": "Burns a spiral into a runestone with lightning",
+"a": "He raises his bone-and-shell rattle above a plain flat stone, aqua lightning crackling between the bones, masked and still.",
+"b": "He shakes the rattle down, aqua lightning burning a glowing spiral into the flat stone, masked and unreadable.",
+"other": ""
+},
+{
+"id": "southerner-woman/thrall-dark-2",
+"where": "station",
+"work": "Draws a curtain of darkness across a sun-orb",
+"a": "She reaches her brass-hooked pole to one side, black darkness bunched on it, beside a blazing orb, placid.",
+"b": "She draws the pole across, the smooth sheet of darkness covering half the blazing orb, blankly gentle.",
+"other": ""
+},
+{
+"id": "southerner-woman/thrall-fire-2",
+"where": "station",
+"work": "Snaps up a fiery little copy of herself",
+"a": "She holds pinched fingers over her small black cauldron, its orange flames burning low, one eyebrow cocked.",
+"b": "She snaps her fingers upward, and the cauldron's flame leaps into a tiny dancing witch in a pointed hat, smug.",
+"other": ""
+},
+{
+"id": "westerner-man/thrall-dark-1",
+"where": "out",
+"work": "Rehearses swapping a ruby for a calling card",
+"a": "He hides his smile behind fanned black-edged cards, two shadow hands creeping toward a ruby on a cushion, sly.",
+"b": "He flicks the fan down, one card on the cushion, the shadow hands holding the ruby aloft, gloating.",
+"other": ""
+},
+{
+"id": "westerner-man/thrall-fire-2",
+"where": "out",
+"work": "Scorches a potted rose, then heals it",
+"a": "He thrusts his flaming palm toward a potted rose, green-glowing hand drawn back, the rose charred black, dramatic.",
+"b": "He sweeps his green-glowing palm forward, flaming hand drawn back, the potted rose blooming red again, awaiting applause.",
+"other": ""
+},
+{
+"id": "wolfkin-man/frost-3",
+"where": "out",
+"work": "Wakes ice shards with his planted rune sword",
+"a": "He lifts his blue ice sword point-down in both hands above a small patch of bare frost, haunted.",
+"b": "He drives the ice sword down into the frost, and jagged ice shards spring up around it, grimly amused.",
+"other": ""
+}
+]

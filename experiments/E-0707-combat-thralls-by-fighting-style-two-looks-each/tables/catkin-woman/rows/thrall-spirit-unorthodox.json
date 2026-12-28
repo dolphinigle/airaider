@@ -48,9 +48,9 @@
   "group": "thrall-spirit-unorthodox",
   "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-spirit-unorthodox-2",
-  "name": "Catkin cemetery bell-ringer thrall",
+  "name": "Catkin launderer thrall",
   "archetypeFamily": "brainwashed",
-  "twist": "A calm, smiling catkin bell ringer who calls up the cemetery's ghosts whenever her masters command it.",
+  "twist": "A calm, smiling catkin launderer whose clean white sheets rise up as obedient ghosts whenever her masters command it.",
   "personality": "calm, obedient, gentle, empty-minded",
   "expression": "a soft, unchanging smile and a blank, distant gaze",
   "face": "a full, softly rounded adult face with light honey skin, smooth cheeks, a short straight nose and plump rose lips; large, half-lidded blank rose eyes with faint slit pupils; hip-length champagne-beige hair in two smooth plaits; beige cat ears",
@@ -59,32 +59,32 @@
   "mark": "",
   "heightCm": 172,
   "clothingFamily": "revealing",
-  "clothingSubtype": "long dress with a square neckline and laced side openings",
-  "clothes": "an ankle-length faded apricot wool dress with a deep square neckline over a firm fitted bodice, narrow openings down both sides from ribs to hip crossed with faded-rose laces, long wide bell sleeves with thinning edges, a dull-silver cord belt, a carefully mended hem and worn grey felt shoes",
+  "clothingSubtype": "long laundry dress with a square neckline and laced side openings",
+  "clothes": "an ankle-length faded apricot wool dress with a deep square neckline over a firm fitted bodice, narrow openings down both sides from ribs to hip crossed with faded-rose laces, sleeves rolled and pinned above the elbows, a long linen-white washing apron with a water-stained hem and a row of wooden clothes pegs along its waistband, worn wooden clogs",
   "palette": [
    [
     "faded apricot",
     "#e8b98e"
    ],
    [
-    "dull silver",
-    "#9ea3a6"
+    "linen white",
+    "#ece8dd"
    ],
    [
     "faded rose",
     "#c58e92"
    ]
   ],
-  "kit": "a long-handled iron cemetery bell; two small, pale wisp-like ghosts floating beside it",
-  "variant": "iron cemetery bell",
-  "work": "Priest: rings her iron bell to call the dead to evening prayers",
+  "kit": "a flat wooden washing paddle; two small ghosts made of clean white linen sheets floating beside her",
+  "variant": "washing paddle and linen-sheet ghosts",
+  "work": "Priest: washes and folds the shrine's altar cloths while her sheet ghosts hang them to dry",
   "disposition": "Brainwashed",
-  "before": "A bell ringer from a lonely hill cemetery",
+  "before": "A launderer at a lonely hillside wash-house",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
   "restraint": "A broad iron collar sits round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "iron cemetery bell",
+  "jobPiece": "flat wooden washing paddle",
   "keepsake": ""
  }
 ]

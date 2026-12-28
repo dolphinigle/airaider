@@ -76,9 +76,9 @@
   "group": "animal-companion",
   "job": "Animal companion (Spirit fighting style)",
   "id": "animal-companion-3",
-  "name": "Dragonkin wolverine berserker",
+  "name": "Dragonkin wolverine trapper",
   "archetypeFamily": "berserker",
-  "twist": "A polite dragonkin beekeeper who fights beside her wolverine and turns as wild as it does.",
+  "twist": "A polite dragonkin trapper who fights beside her wolverine and turns as wild as it does.",
   "personality": "polite, gentle, hardworking, savage in battle",
   "expression": "a mild, courteous smile with small fangs showing",
   "face": "a broad, handsome adult face with ruddy fair skin, strong cheekbones, a short nose, thick brows and small sharp fangs; tangled dark honey hair falling to the waist; soft amber eyes with slit pupils; thick, rough-ridged dark brown horns curving out and up",
@@ -87,25 +87,25 @@
   "mark": "",
   "heightCm": 170,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "short laced bodice with fur mantle and low trousers",
-  "clothes": "a shaggy wolverine-brown fur mantle over the shoulders, fastened with an amber-honey clasp; a short heather wool bodice, laced firmly up the front and ending at the ribs; low-slung wolverine-brown hide trousers with an amber-honey cord belt; fur-topped hide boots and wrapped wrists; bare midriff and upper arms show",
+  "clothingSubtype": "short laced bodice with fur mantle and buckskin trousers",
+  "clothes": "a shaggy wolverine-brown fur mantle over the shoulders, tied with rawhide cords; a short pine-green hide bodice, laced firmly up the front and ending at the ribs; low-slung tan buckskin trousers with fringed outer seams, a wide belt hung with coiled rope snares and wooden pegs; fur-topped hide boots and wrapped wrists; bare midriff and upper arms show",
   "palette": [
    [
     "wolverine brown",
     "#4a3128"
    ],
    [
-    "heather",
-    "#b58fc0"
+    "pine green",
+    "#2f5d46"
    ],
    [
-    "amber honey",
-    "#e8a92f"
+    "buckskin tan",
+    "#c99a62"
    ]
   ],
-  "kit": "a stocky, snarling wolverine with a pale honey stripe along each flank; no weapon in hand, only her own claws",
+  "kit": "a stocky, snarling wolverine with a pale stripe along each flank; no weapon in hand, only her own claws",
   "variant": "snarling wolverine",
-  "work": "Nature: keeps the beehives and tends the flowering beds and orchard on the farm"
+  "work": "Nature: tends the orchard and vegetable beds on the farm and keeps pests off the crops"
  },
  {
   "kind": "merc",

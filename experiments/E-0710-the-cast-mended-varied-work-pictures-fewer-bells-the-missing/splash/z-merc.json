@@ -1,0 +1,202 @@
+{
+"catkin-woman/single-weapon-2": {
+"id": "catkin-woman/single-weapon-2",
+"plan": "Silently wiping her blade as the smoke thins",
+"kind": "attitude",
+"shape": "kneel or crouch",
+"low": true,
+"eyes": "viewer",
+"pose": "She kneels in thinning smoke, wiping her short sword clean with her scarf's end, her calm face and eyes on the viewer.",
+"place": "Late at night, by lamplight, in a mansion corridor of neatly sliced paper doors.",
+"out": "a close-fitting long-sleeved midnight-indigo wrapped ninja suit over a dark mesh collar, long smoke-lilac scarf, wide lilac sash, short split overskirt, matching leggings, silver-plated hand guards, soft split-toed boots",
+"kit": "a short straight sword with a small square guard",
+"look": "pale beige skin, very long straight dark blue hair with even bangs, cream cat ears with blue-grey tips, cool blue slit-pupilled eyes",
+"faces": [
+"a cool, level gaze",
+"softened eyes, lips still closed",
+"an icy, narrowed stare",
+"ears up, pupils wide"
+],
+"ears": ""
+},
+"dragonkin-woman/single-weapon-4": {
+"id": "dragonkin-woman/single-weapon-4",
+"plan": "Hauling a monster's giant head in for payment",
+"kind": "movement",
+"shape": "haul or carry",
+"low": false,
+"eyes": "viewer",
+"pose": "She hauls a swamp monster's enormous fanged head behind her by a rope over her shoulder, scowling crossly, eyes on the viewer.",
+"place": "In late afternoon sun, after rain, on the muddy main street of a thatched village.",
+"out": "a sleeveless swamp-green hide suit, closed from collar to ankles and laced up the front, a ragged short cloak of bog-ochre monster scales edged with fangs, a wide leather belt of red vials, mud-dark thigh-high wading boots",
+"kit": "a heavy broad machete with a silvered edge, belted",
+"look": "dark olive skin, short thick brown hair pushed up and back by a tan cloth headband, short knobbly dark brown horns, yellow slit-pupilled eyes, heavy brows",
+"faces": [
+"an irritated scowl, one brow raised",
+"a grudging, crooked smirk",
+"teeth bared, mid-complaint",
+"scowl gone, jaw hanging"
+],
+"ears": ""
+},
+"westerner-man/polearm-1": {
+"id": "westerner-man/polearm-1",
+"plan": "First onto the wall, waiting for his soldiers",
+"kind": "attitude",
+"shape": "power stance",
+"low": false,
+"eyes": "viewer",
+"pose": "He stands proudly atop the breached wall, lance on his shoulder, beckoning his soldiers up with a confident half-smile, eyes on the viewer.",
+"place": "On a bright, windy morning, on a broken castle wall with siege ladders and smoke below.",
+"out": "closed azure full plate shaped like a dragon, scale plates shut over chest and belly, silver ridges, winged shoulder guards, clawed gauntlets, taloned greaves, a dragon-head helmet with its visor raised, a split scarlet half-cape",
+"kit": "a long steel lance, spiralled azure shaft, dragon-wing guard",
+"look": "fair, wind-reddened skin, cropped black hair, short black beard along a square jaw, cleft chin, sharp hazel eyes under straight heavy brows",
+"faces": [
+"a firm, level stare",
+"a proud half-smile",
+"a parade-ground roar",
+"heavy brows shot up"
+],
+"ears": ""
+},
+"catkin-woman/two-handed-heavy-2": {
+"id": "catkin-woman/two-handed-heavy-2",
+"plan": "Slab sword crashing down on a dragon's horns",
+"kind": "movement",
+"shape": "overhead",
+"low": false,
+"eyes": "viewer",
+"pose": "She brings her huge slab sword crashing down on a charging dragon's horns, shattering them, her calm face turned to the viewer, eyes on the viewer.",
+"place": "On a pale winter morning, in heavy snow, on an old stone bridge over a gorge.",
+"out": "heavy ash-grey plate burnt black at its edges, closed over chest and belly, one huge soot-stained shoulder guard, bare upper arms, massive forearm guards, dragon-tooth necklace, ragged ember-orange cloak, thick quilted black skirt, broad thigh plates, plated boots",
+"kit": "a door-wide, square-tipped, fire-stained slab greatsword",
+"look": "deep brown skin, a thick tawny mane of hair tied back at the nape, rounded tawny lioness ears, steady gold eyes under heavy lids",
+"faces": [
+"a calm, heavy-lidded gaze",
+"a slow, tiny smile",
+"jaw set, ears flat",
+"one long, slow blink"
+],
+"ears": ""
+},
+"northerner-man/single-weapon-2": {
+"id": "northerner-man/single-weapon-2",
+"plan": "Blushing hero cleaves a shadow beast in the wheat",
+"kind": "movement",
+"shape": "side swing",
+"low": false,
+"eyes": "viewer",
+"pose": "He sweeps his shining sword in a wide white arc through a lunging shadow beast, frowning and blushing, his eyes on the viewer.",
+"place": "In golden evening light, in a ripe wheat field beside a wooden windmill, villagers cheering behind.",
+"out": "a polished silver breastplate closed to the throat over a short forest-green arming jacket, layered silver shoulder guards, slim forearm plates, long forest-green cape with a silver star clasp, narrow plain belt, tight rose-grey wool breeches, knee-high silver-plated boots",
+"kit": "a slightly curved, softly shining white sword, green pommel stone",
+"look": "fair skin flushed pink, messy auburn-red hair falling over the forehead under a plain silver circlet, clean-shaven, bright green eyes under sharp angled brows",
+"faces": [
+"an annoyed, sideways frown",
+"a smile bitten back, blushing",
+"a red-faced, shouting scowl",
+"scarlet cheeks, mouth stammering open"
+],
+"ears": ""
+},
+"wolfkin-man/frost-3": {
+"id": "wolfkin-man/frost-3",
+"plan": "Walking alone past the frozen army he lost",
+"kind": "quiet",
+"shape": "walk",
+"low": false,
+"eyes": "viewer",
+"pose": "He walks slowly past the frozen soldiers he lost, his ice sword trailing frost, weary and guarded, his eyes on the viewer.",
+"place": "Deep at night, under faint green northern lights, on a frozen lake between black cliffs.",
+"out": "battered blue-black full plate dulled with rime, closed over chest and belly, an ice-filled crack in the breastplate, one icicle-hung shoulder guard, a thick white fur mantle, frost-crusted gauntlets, a tattered faded violet cloak and matching sash",
+"kit": "a rune-carved clear blue ice sword, floating ice shards",
+"look": "malamute, dark grey fur, frost-white muzzle, chest and belly, dark slate mane streaked white, left eye pale ice-blue, right eye clouded frost-white",
+"faces": [
+"a tired, steady stare",
+"a dry, one-sided smile",
+"a low, frosty snarl",
+"ears back, breath caught"
+],
+"ears": ""
+},
+"elf-woman/throwing-3": {
+"id": "elf-woman/throwing-3",
+"plan": "Leaping from the prison drain above a waterfall",
+"kind": "movement",
+"shape": "leap",
+"low": false,
+"eyes": "viewer",
+"pose": "She leaps from a prison drain high beside a waterfall, broken shackles whipping from her hand, deadly calm, eyes on the viewer.",
+"place": "On a clear, bright morning, high above a green river gorge below old stone foundations.",
+"out": "a loose rust-orange and sand striped prison tunic off the right shoulder, knotted above a bare midriff over a firm sand-coloured chest band, ragged striped mid-thigh shorts, wide guard's belt, iron cuff on the left wrist, sand cloth shin wraps, hide sandals",
+"kit": "broken iron shackles on heavy chain, more at her belt",
+"look": "tanned skin, tousled dark ash-brown shoulder-length hair with a few small braids threaded with rust-orange clay beads, wide-set sea-grey eyes, small cleft chin",
+"faces": [
+"a flat, unimpressed stare",
+"one mouth corner barely lifting",
+"a cold, unblinking glare",
+"eyes wide, already glancing aside"
+],
+"ears": "pointed ear tips peeking out of the hair"
+},
+"dragonkin-woman/leadership-1": {
+"id": "dragonkin-woman/leadership-1",
+"plan": "Tossing quests to a crowd of eager adventurers",
+"kind": "movement",
+"shape": "throw",
+"low": false,
+"eyes": "viewer",
+"pose": "She flings an armful of ribbon-tied quest scrolls to adventurers' reaching hands across her counter, grinning widely, her sparkling eyes on the viewer.",
+"place": "At sunset, at the guild's open-air wooden stall in a harbour square hung with lanterns.",
+"out": "a neat tangerine wool waistcoat with two rows of brass buttons over a cream puff-sleeved blouse, big navy ribbon bow at the collar, round brass star badge, full navy mid-calf skirt with a tangerine hem band, cream stockings, buckled brown shoes",
+"kit": "a big round star stamp and ribbon-tied quest scrolls",
+"look": "light, heavily freckled skin, thick copper-red hair in a high bouncy ponytail past the shoulders, short stubby sand-coloured horns, bright grass-green slit-pupilled eyes",
+"faces": [
+"a bright, ready-to-help smile",
+"a huge, eye-crinkling grin",
+"puffed cheeks, stern copper brows",
+"a round-mouthed, sparkling gasp"
+],
+"ears": ""
+},
+"wolfkin-woman/crossbow-3": {
+"id": "wolfkin-woman/crossbow-3",
+"plan": "Waiting on the rooftops for her husband's killer",
+"kind": "attitude",
+"shape": "sit",
+"low": true,
+"eyes": "viewer",
+"pose": "She sits waiting on a high roof ridge, silver-inlaid crossbow resting across her lap, her face soft and sad, eyes on the viewer.",
+"place": "Under a huge full moon, on the slate roof of an old town house among brick chimneys.",
+"out": "a long black leather hunter's coat with a high collar and wine-red lining, open over a boned wine-red bodice with a deep square mauve-lace neckline, close black breeches, tall buckled boots, a slanting belt of vials and stakes",
+"kit": "a slender dark wood crossbow with silver vine inlay",
+"look": "olive skin, long dark brown hair in loose waves under a pale mauve lace veil, black-brown wolf ears, sad violet eyes, small beauty spot below one eye",
+"faces": [
+"a soft, sorrowful gaze",
+"a tender, faraway smile",
+"wet eyes gone hard",
+"lips parted, ears pricked"
+],
+"ears": ""
+},
+"easterner-woman/firearm-2": {
+"id": "easterner-woman/firearm-2",
+"plan": "Tipping her hat with one pistol, aiming the other",
+"kind": "attitude",
+"shape": "draw or aim",
+"low": false,
+"eyes": "viewer",
+"pose": "She tips up her hat brim with one pistol while casually levelling the other to the side, smiling knowingly, eyes on the viewer.",
+"place": "At red sunset, in low mist, on a wooden bridge outside a timbered old town.",
+"out": "a tall flat-topped regal-violet hat with a silver buckle, a long ivory leather coat with short shoulder cape, violet lining and silver buckles, high violet cravat, violet waistcoat, dark aubergine breeches, violet gloves, tall buckled boots",
+"kit": "two silver-mounted flintlock pistols and a double holster belt",
+"look": "smooth fair skin, glossy black hair swept into a low curled side tail over one shoulder, long upswept dark eyes, deep rose lips",
+"faces": [
+"a knowing, close-lipped smile",
+"a sly, sweet, sidelong smile",
+"a smile with frozen eyes",
+"smile slipping, one brow high"
+],
+"ears": ""
+}
+}

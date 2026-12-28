@@ -82,9 +82,9 @@
   "group": "weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style)",
   "id": "weapon-and-shield-3",
-  "name": "Desert caravan shieldmaiden",
+  "name": "Desert hedge knight",
   "archetypeFamily": "dojikko / anxious klutz",
-  "twist": "A capable Desert caravan guard who stumbles over her own feet but never lets a blow past her shield.",
+  "twist": "A clumsy Desert hedge knight in a patched surcoat who trips over her own scabbard but never lets a blow through.",
   "personality": "clumsy, anxious, earnest, kind, steady when it counts",
   "expression": "a nervous little smile, brows lifted in worry",
   "face": "a Desert face, sun-tanned skin, a slender aquiline nose, long dark lashes, soft brows that knot with worry, a small mole under one eye, soft brown eyes, long brown hair in a loose side braid with strands escaping around her face",
@@ -93,24 +93,24 @@
   "mark": "",
   "heightCm": 162,
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "scale coat over loose trousers",
-  "clothes": "knee-length short-sleeved scale coat of enamelled ink-black scales edged in saffron gold, split front and back for riding, cinched at the waist with a saffron sash, loose coral-pink cotton trousers tucked into soft black leather boots, black leather bracers",
+  "clothingSubtype": "dented mail and plate under a patched surcoat",
+  "clothes": "a dented steel breastplate and one oversized, scratched shoulder plate over a short-sleeved mail shirt, covered by a sun-faded saffron surcoat with big hand-stitched coral-pink patches and a frayed knee-length hem split at both sides, a wide leather belt with a too-long scabbard, loose cream cotton trousers, mismatched knee plates and scuffed brown boots",
   "palette": [
    [
-    "saffron gold",
+    "faded saffron",
     "#e4a72a"
    ],
    [
-    "ink black",
-    "#1d1d24"
+    "dented steel",
+    "#8d949c"
    ],
    [
     "coral pink",
     "#f08a8a"
    ]
   ],
-  "kit": "a curved shamshir sword and a round steel shield with a short central spike",
-  "variant": "shamshir and spiked round shield",
+  "kit": "a curved shamshir sword and a round, much-dented steel shield with a short central spike and a saffron painted sun",
+  "variant": "shamshir and dented round shield",
   "work": "Animal Handling: feeds and grooms the camp's camels and mules",
   "heritage": "desert",
   "skin": "tanned",

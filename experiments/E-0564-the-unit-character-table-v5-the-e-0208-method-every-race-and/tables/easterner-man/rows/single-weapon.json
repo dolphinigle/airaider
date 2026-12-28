@@ -44,9 +44,9 @@
   "group": "single-weapon",
   "job": "Single weapon (Melee fighting style)",
   "id": "single-weapon-2",
-  "name": "Chinese one-eyed broadsword sellsword",
+  "name": "Chinese one-eyed monster hunter",
   "archetypeFamily": "heartless sellsword",
-  "twist": "A cold Chinese blade for hire who counts the coins twice and never asks a name.",
+  "twist": "A grim, one-eyed Chinese monster hunter who names his price per head and carries a broad silver sword.",
   "personality": "cold, greedy, exact, fearless",
   "expression": "a flat, icy stare with one corner of the mouth slightly raised",
   "face": "a Chinese face with fair skin, high sharp cheekbones, a strong square chin, clean-shaven, a high-bridged nose, a black leather patch over the left eye, one narrow icy brown right eye under a slanted brow, black hair with bold white streaks tied back in a thick tail, two loose white strands at the temples",
@@ -55,25 +55,25 @@
   "mark": "eye: black leather patch over the left eye",
   "heightCm": 184,
   "bulge": "none",
-  "clothingFamily": "armored, heavy",
-  "clothingSubtype": "full plate, worn purple sellsword's plate with a clawed shoulder, wolfkin dress",
-  "clothes": "dull purple lacquered full plate worn down to bare iron grey along every edge, a plain angular breastplate and three belly plates fitted close to his chest and waist, one oversized iron shoulder plate on the right set with three curved wolf claws and a small plain one on the left, full arm plates and iron gauntlets, narrow thigh and shin plates and iron-plated boots, a thick frost-grey fur ruff around the open neck and a wide dark hide belt; the head bare",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "studded leather cuirass with a beast-pelt trophy cloak, wolfkin dress",
+  "clothes": "a fitted cuirass of dull purple boiled leather with iron studs, shut to the collar and moulded to his broad chest, matching studded sleeves and heavy claw-scored bracers, a great shaggy frost-grey beast pelt worn as a cloak and pinned across the shoulders with three huge curved claws, a wide dark hide belt with two potion flasks, dark hide trousers and tall buckled boots",
   "palette": [
-   [
-    "dull iron grey",
-    "#474d55"
-   ],
-   [
-    "frost fur",
-    "#c8ccd0"
-   ],
    [
     "dull purple",
     "#594067"
+   ],
+   [
+    "frost pelt",
+    "#c8ccd0"
+   ],
+   [
+    "dark hide",
+    "#4a3426"
    ]
   ],
-  "kit": "a heavy single-edged Chinese broadsword with a wide curved blade, an iron ring pommel and a purple-wrapped grip, a fat coin pouch on the belt",
-  "variant": "heavy dao broadsword",
+  "kit": "a broad single-edged Chinese sword with a bright silver blade, an iron ring pommel and a purple-wrapped grip, a fat coin pouch on the belt",
+  "variant": "broad silver sword",
   "work": "Intimidation: thrall master who keeps the thralls in order with few words",
   "heritage": "chinese",
   "skin": "fair",

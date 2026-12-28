@@ -172,22 +172,23 @@
  },
  {
   "id": "single-weapon-2",
-  "plan": "mending a child's torn cloth bear",
-  "kind": "quiet",
-  "shape": "work with the hands",
+  "plan": "Silently wiping her blade as the smoke thins",
+  "kind": "attitude",
+  "shape": "kneel or crouch",
   "low": true,
   "eyes": "viewer",
-  "pose": "She sits stitching up a child's torn cloth bear with a surgeon's care, sheathed sword beside her, lifting cool, quiet eyes to the viewer.",
-  "place": "On a rainy evening, on the lantern-lit covered porch of a timber house.",
-  "out": "a close ink-blue suit of wrapped matt cloth, closed to the high collar, long sleeves, pale grey binding, muted-teal waist sash, split ink-blue overskirt over matching leggings, grey forearm wraps, dark ankle boots",
-  "kit": "a straight sword in a plain ink-blue scabbard",
-  "look": "pale beige skin, very long straight dark blue hair with even bangs, cool blue almond-shaped eyes, long dark lashes, cream cat ears with blue-grey tips",
+  "pose": "She kneels in thinning smoke, wiping her short sword clean with her scarf's end, her calm face and eyes on the viewer.",
+  "place": "Late at night, by lamplight, in a mansion corridor of neatly sliced paper doors.",
+  "out": "a close-fitting long-sleeved midnight-indigo wrapped ninja suit over a dark mesh collar, long smoke-lilac scarf, wide lilac sash, short split overskirt, matching leggings, silver-plated hand guards, soft split-toed boots",
+  "kit": "a short straight sword with a small square guard",
+  "look": "pale beige skin, very long straight dark blue hair with even bangs, cream cat ears with blue-grey tips, cool blue slit-pupilled eyes",
   "faces": [
-   "a cool, still, closed-lip gaze",
-   "eyes softened, the faintest smile",
-   "a flat, colder, unblinking stare",
-   "a slight blink, one ear twitching"
-  ]
+   "a cool, level gaze",
+   "softened eyes, lips still closed",
+   "an icy, narrowed stare",
+   "ears up, pupils wide"
+  ],
+  "ears": ""
  },
  {
   "id": "spirit-unorthodox-3",

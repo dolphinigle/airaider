@@ -115,22 +115,23 @@
  },
  {
   "id": "lightning-4",
-  "plan": "Told-you-so lean as his predicted lightning strikes",
-  "kind": "attitude",
-  "shape": "lean",
+  "plan": "Flinging lightning talismans to seal the ghost",
+  "kind": "movement",
+  "shape": "cast",
   "low": false,
   "eyes": "viewer",
-  "pose": "He leans on a scarecrow's post, fanning himself with crackling charms as lightning strikes behind him, with a dry half-smile, eyes on the viewer.",
-  "place": "In late afternoon, under a breaking black storm, in a wide barley field.",
-  "out": "a sleeveless rain-teal wrap coat to the knee, crossed high over the chest, open down both sides to bare his flanks, a wide slate sash edged yellow, slate wrist guards, slate trousers, dark teal boots",
-  "kit": "a fan of yellow storm-picture charms crackling with blue-white lightning",
-  "look": "fair skin, wet-looking dark blue hair loose to the collar with heavy strands beside the face, narrow violet-grey eyes, clean-shaven long jaw",
+  "pose": "He flings out a sweep of yellow talismans crackling with blue-white lightning, peach-wood sword raised, with a dry half-smile, his scornful eyes on the viewer.",
+  "place": "At midnight, in fog, in an empty village street with paper lanterns.",
+  "out": "a sleeveless deep teal priest's robe crossed high over the chest, open at the sides, with yellow borders and embroidered clouds, a wide yellow sash, a cord of bronze coins, brown wrist guards, dark teal trousers and black cloth boots",
+  "kit": "a carved peach-wood sword and yellow paper talismans",
+  "look": "Chinese, fair skin, dark blue wet-looking hair loose to the collar with heavy strands beside narrow violet-grey eyes, slanting brows, clean-shaven",
   "faces": [
-   "one eye skyward, mouth pulled sideways",
-   "smug, eyes shut, rain running down",
-   "sardonic sneer, brows slammed low",
-   "wet hair flattened, mouth clamped shut"
-  ]
+   "one brow raised, unimpressed",
+   "a dry, crooked half-smile",
+   "a curled lip, sparking glare",
+   "both brows up, told-you-so gone"
+  ],
+  "ears": ""
  },
  {
   "id": "melee-unorthodox-1",
@@ -256,7 +257,7 @@
   "pose": "He crouches like a playful fox, holding two open teal fans above his mask like great ears, smiling knowingly, eyes on the viewer.",
   "place": "In the last daylight, on a small plank stage in a tavern courtyard with unlit lanterns.",
   "out": "a snow-white outer robe with wide long sleeves and a flame-patterned orange hem, over a fox-orange under-robe, closed high at the neck, teal knotted waist cords, white split-toed socks, straw sandals",
-  "kit": "two teal folding fans, brass hand bells on a cord",
+  "kit": "two teal folding fans, a white fox-tail streamer",
   "look": "fair skin, a painted orange fox half-mask with upright ears and plum brow strokes, narrow pale gold eyes, straight white-blond hair past the waist",
   "faces": [
    "mask pushed aside, one calm eye",
@@ -400,21 +401,22 @@
  },
  {
   "id": "survival-5",
-  "plan": "Prying oysters loose deep under the waves",
+  "plan": "Outrunning a giant rolling boulder with the treasure",
   "kind": "movement",
-  "shape": "thrust",
+  "shape": "walk",
   "low": false,
   "eyes": "viewer",
-  "pose": "He dives headlong underwater, stabbing his hook under an oyster to pry it free, bubbles bursting from his huge grin, eyes on the viewer.",
-  "place": "At midday, underwater in clear sunlit sea, by a rocky oyster reef.",
-  "out": "a thin surf-white diving shirt fully open over his bare chest and abs, sleeves rolled above the elbow, a starfish-orange netted belt, short deep-aqua wrapped trousers ending above the knee, light rope sandals",
-  "kit": "a round net bag of oysters, a flat iron hook",
-  "look": "sun-warmed light tan skin, short wet teal-black hair pushed up in loose spikes, sparkling dark brown eyes, clean-shaven, single-pearl cord necklace",
+  "pose": "He sprints toward us ahead of a giant rolling boulder, treasure sack over his shoulder, laughing with an open mouth, eyes on the viewer.",
+  "place": "By lantern light, in a dusty stone tunnel of an ancient underground tomb.",
+  "out": "a wide woven reed hat pushed back, sleeveless canvas-sand vest fully open over his bare chest and abs, coiled rope across his body, lantern-orange sash, deep-aqua trousers rolled above the knee, leather knee guards, fingerless gloves, ankle boots, old gold coin on a neck cord",
+  "kit": "a bulging treasure sack and a lantern on a bamboo pole",
+  "look": "a Korean man, sun-warmed light tan skin, short teal-black hair in loose wet-looking spikes, sparkling dark brown monolid eyes, clean-shaven",
   "faces": [
-   "perky, ready to shout",
-   "a huge, dripping-wet grin",
-   "cheeks puffed, holding his breath",
-   "a loud, bug-eyed whoop"
-  ]
+   "an eager, ready grin",
+   "a huge open-mouthed laugh",
+   "cheeks puffed, brows bunched",
+   "eyes popping, still half grinning"
+  ],
+  "ears": ""
  }
 ]

@@ -4,9 +4,9 @@
   "group": "thrall-dark",
   "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-dark-1",
-  "name": "Slavic shadow-player thrall",
+  "name": "Slavic smuggler thrall",
   "archetypeFamily": "trickster",
-  "twist": "A quick-fingered Slavic theatre player whose playful shadow beasts distract guards from her next plan.",
+  "twist": "A quick-fingered Slavic smuggler whose playful shadow beasts distract the guards from her next plan.",
   "personality": "clever, playful, watchful, daring",
   "expression": "a sly, closed-lip smile, one eyebrow raised",
   "face": "a Slavic face, a grown woman's, with light, even fair skin, high wide cheekbones, a narrow nose and a pointed chin; mischievous grey-green eyes; dark brown hair in a short asymmetrical bob, one long front lock falling past her jaw",
@@ -15,34 +15,34 @@
   "mark": "",
   "heightCm": 171,
   "clothingFamily": "skintight",
-  "clothingSubtype": "side-laced velvet player's doublet and hose",
-  "clothes": "a faded aubergine velvet player's doublet, hip-long and close to every line, laced down both sides with soot-grey cord, a small standing collar, one tight sleeve in pale orange with a darned elbow, matching aubergine hose worn thin at the knees, and scuffed soft soot-grey ankle-low shoes",
+  "clothingSubtype": "laced hide jacket and fitted breeches",
+  "clothes": "a hip-long, tar-black hide jacket fitted to every line and laced up the front, its half-turned hem showing rows of small hidden pockets, a rust-red neckerchief knotted at the throat, storm-grey breeches as close as a second skin and darned at one thigh, a slim belt hung with flat pouches, scuffed soft black boots to the knee",
   "palette": [
    [
-    "faded aubergine",
-    "#4D3A55"
+    "tar black",
+    "#2c2b2e"
    ],
    [
-    "pale orange",
-    "#D59A62"
+    "rust red",
+    "#a34a2c"
    ],
    [
-    "soot grey",
-    "#55555A"
+    "storm grey",
+    "#7a828b"
    ]
   ],
-  "kit": "a small brass hand lamp that casts living shadow animals, a fox, a hare and a crow",
-  "variant": "shadow-animal lamp",
+  "kit": "a small flat contraband box with iron corners that spills out living shadow animals, a fox, a hare and a crow",
+  "variant": "shadow beasts from a contraband box",
   "heritage": "slavic",
   "skin": "fair",
   "dress": "western",
   "disposition": "Schemer",
-  "before": "A shadow-theatre player who travelled between towns",
+  "before": "A smuggler who moved goods across a guarded river",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "One rough dark iron cuff closed round each ankle over the hose, the two cuffs separate, with no chain between them.",
-  "jobPiece": "small brass shadow lamp",
+  "restraint": "One rough dark iron cuff closed round each ankle over the boots, the two cuffs separate, with no chain between them.",
+  "jobPiece": "small iron-cornered contraband box",
   "keepsake": "",
   "work": "Mage: sends shadow animals up the high shelves to fetch spell books"
  },

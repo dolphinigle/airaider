@@ -121,9 +121,9 @@
   "group": "lore",
   "job": "Lore (work skill)",
   "id": "lore-4",
-  "name": "Roman coin historian",
+  "name": "Roman coin-reading detective",
   "archetypeFamily": "kuudere",
-  "twist": "An exact, distant Roman coin historian who dates an empire by touch and never boasts.",
+  "twist": "A sharp, distant Roman detective in a long coat who reads a scratched coin through her lens and names the murderer.",
   "personality": "exact, distant, modest, patient, observant",
   "expression": "a cool, level gaze with closed lips",
   "face": "a Roman face with pale ivory skin, a fine aquiline nose, long smooth cheeks, a narrow chin and thin precise brows; cool grey-green eyes with heavy upper lids; short black hair set in sculpted waves close to the head, parted at the side and ending at the jaw",
@@ -131,13 +131,13 @@
   "bodyText": "tall and slim with upright shoulders, a long neck, a narrow waist and long legs, long fine hands, pale ivory skin",
   "mark": "",
   "heightCm": 176,
-  "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "curator's fitted side-buttoned tunic with trousers",
-  "clothes": "a curator's ivory wool tunic cut close through the waist and falling to mid-calf, fastened down one side with small verdigris bronze buttons, with a low standing collar, side splits to the knee, slate-blue sleeve guards from wrist to elbow, slim slate-blue ankle trousers and flat verdigris leather shoes",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "detective's long caped coat",
+  "clothes": "a long camel-brown wool coat with a short double shoulder cape, wide lapels and deep pockets, worn open over a fitted slate-blue waistcoat with small bronze buttons, a high-collared ivory shirt with a verdigris silk cravat, slim slate-blue trousers, thin brown leather gloves and flat laced brown ankle boots",
   "palette": [
    [
-    "curator ivory",
-    "#ece3cf"
+    "camel brown",
+    "#b0855a"
    ],
    [
     "slate blue",
@@ -148,9 +148,9 @@
     "#5f9a8a"
    ]
   ],
-  "kit": "a bronze-handled magnifying lens and a small flat coin cabinet with shallow drawers of old bronze and silver coins",
-  "variant": "lens and coins",
-  "work": "Lore: curator who dates, sorts and records the old coins",
+  "kit": "a bronze-handled magnifying lens, a small leather notebook with a blank cover and one scratched old silver coin",
+  "variant": "magnifying lens and notebook",
+  "work": "Lore: curator who examines, dates and records old coins and curious evidence in the library",
   "heritage": "roman",
   "skin": "fair",
   "dress": "western"

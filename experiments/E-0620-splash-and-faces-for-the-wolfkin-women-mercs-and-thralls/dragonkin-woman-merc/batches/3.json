@@ -1,22 +1,23 @@
 [
  {
   "id": "animal-companion-3",
-  "plan": "Pouncing claws-first side by side with her wolverine",
+  "plan": "Bounding into the fight beside her wolverine",
   "kind": "movement",
   "shape": "leap",
   "low": false,
   "eyes": "viewer",
-  "pose": "She pounces claws-first beside her leaping wolverine, both snarling alike, her face turned to the viewer, eyes on the viewer.",
-  "place": "At golden dusk, in a blossoming apple orchard with straw beehives.",
-  "out": "a shaggy wolverine-brown fur mantle with an amber clasp, a short laced heather wool bodice, low brown hide trousers, an amber cord belt, wrapped wrists, fur-topped hide boots",
-  "kit": "a stocky snarling wolverine with pale honey flank stripes",
-  "look": "ruddy fair skin, tangled dark honey hair to the waist, soft amber slit-pupilled eyes, thick brows, small fangs, rough dark brown horns curving up",
+  "pose": "She bounds over a fallen log beside her snarling wolverine, claws spread, her polite smile turning wild and fanged, amber eyes on the viewer.",
+  "place": "On a windy autumn afternoon, in a birch forest full of yellow leaves.",
+  "out": "a shaggy brown fur mantle tied with rawhide cords, a short pine-green hide bodice laced firmly up the front, bare midriff, low-slung tan fringed buckskin trousers, a wide belt of rope snares and pegs, wrist wraps and fur-topped hide boots",
+  "kit": "a stocky, snarling wolverine with a pale stripe along each flank",
+  "look": "ruddy fair skin, tangled dark honey hair falling to the waist, soft amber slit-pupilled eyes, thick ridged dark brown horns curving out and up, small sharp fangs",
   "faces": [
-   "a mild, courteous smile",
-   "a sweet, small-fanged beam",
-   "a wild, wolverine-like snarl",
-   "polite smile frozen, eyes round"
-  ]
+   "a mild, well-mannered look",
+   "a courteous, small-fanged smile",
+   "a wild snarl, pupils thin",
+   "a polite gasp, brows high"
+  ],
+  "ears": ""
  },
  {
   "id": "bow-4",
@@ -172,22 +173,23 @@
  },
  {
   "id": "single-weapon-4",
-  "plan": "Hacking through a wall of vines, complaining",
+  "plan": "Hauling a monster's giant head in for payment",
   "kind": "movement",
-  "shape": "side swing",
+  "shape": "haul or carry",
   "low": false,
   "eyes": "viewer",
-  "pose": "She hacks sideways through a wall of thick vines with her machete, leaves flying, scowling, her irritated eyes on the viewer.",
-  "place": "At midday, in warm rain, on an overgrown stone road through deep jungle.",
-  "out": "a sleeveless jungle-green hide suit laced shut from ankles to a short stand collar, clay-brown side and knee panels, a tan neckcloth, a wide tool belt, buckled shin guards, heavy boots",
-  "kit": "a heavy broad-bladed machete and its clay-brown sheath",
-  "look": "dark olive skin, short thick brown hair pushed up by a tan headband, yellow slit-pupilled eyes, heavy brows, short knobbly dark brown horns, a rough patch of green scales on her forearm",
+  "pose": "She hauls a swamp monster's enormous fanged head behind her by a rope over her shoulder, scowling crossly, eyes on the viewer.",
+  "place": "In late afternoon sun, after rain, on the muddy main street of a thatched village.",
+  "out": "a sleeveless swamp-green hide suit, closed from collar to ankles and laced up the front, a ragged short cloak of bog-ochre monster scales edged with fangs, a wide leather belt of red vials, mud-dark thigh-high wading boots",
+  "kit": "a heavy broad machete with a silvered edge, belted",
+  "look": "dark olive skin, short thick brown hair pushed up and back by a tan cloth headband, short knobbly dark brown horns, yellow slit-pupilled eyes, heavy brows",
   "faces": [
-   "mid-grumble, mouth crooked, eyes rolled",
-   "scowling brows, humming through closed lips",
-   "grumbling stopped, lips shut, eyes hard",
-   "lips twisted, eyes screwed shut"
-  ]
+   "an irritated scowl, one brow raised",
+   "a grudging, crooked smirk",
+   "teeth bared, mid-complaint",
+   "scowl gone, jaw hanging"
+  ],
+  "ears": ""
  },
  {
   "id": "throwing-1",
