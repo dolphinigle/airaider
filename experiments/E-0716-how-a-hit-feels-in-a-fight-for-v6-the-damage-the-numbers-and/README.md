@@ -90,14 +90,17 @@ Page: https://claude.ai/artifact/8sc2ed97FPHdtT79cC3rNg (slug `3fc0bf03-f429-4bd
 
 **Back to the spikes for every type (point 3351):** "the physical one is still better ... use the physical just color it". The drawn Frost borders are turned down (`raw/fx-turned-down/`, `raw/pics/fx-frost-*.png`); the page shows the same spikes in the six types' colours.
 
+**The other moments (2026-12-28; the designer: "go ahead and concept art the rest"):** one try each, 126 to 146 s, on the page's six tabs; the old crit tabs are off it. They wait for the designer.
+- `break-1`: the skeletons are Ethereal, pale and see-through; the one Hesk's coated axe hits is solid again, its ghost skin flying off like glass. The mod's icon breaks in two with "Ethereal broken", the vial on his card is ringed in gold.
+- `envoy-2`: the envoy speaks before the first stop (0/8), his name on the accepted bubble, the faction's emblem at the top left. (`envoy-1` had a stray icon in the route, patched.)
+- `moon-2`: a banner names the condition and what it changes, a third badge at the top left keeps it on the screen; red moon and red-glowing foes, the stage itself stays in its colours. (`moon-1` had lost a stop of the route, the accepted row pasted back.)
+- `fog-1`: every bar half green, the lost half yellow (measured), the squad cold and bent, "Rewards +100%" (R117).
+- `weak-2`, `resist-2`: redrawn in the accepted crit's manner: white number edged in Spirit's gold under the green tab, the foe flung back; a small grey number under the red tab, the arrow in pieces, the foe unmoved. The lost part of the bar yellow in both.
+
 ## Where it stands (2026-12-28)
 
-**Accepted (point 3352):** the crit, the health bar that shows what a hit took, the six damage types with their colours. The page shows them all; for the builder: `live/page.html` (`inkBurst` the spikes, `bar` the health bar, `draw` the timing).
+**Accepted (point 3352):** the crit, the health bar that shows what a hit took, the six damage types with their colours. For the builder: `live/page.html` (`inkBurst` the spikes, `bar` the health bar, `draw` the timing).
 
-**Next, in order:**
-1. A battle item breaking an enemy's mod (Soulbane coating against Ethereal).
-2. The envoy speaking at the start of a faction's quest.
-3. A quest under a condition: Blood Moon, Dread Fog.
-4. Weak and resisted hits: the first pictures have had no word from the designer; draw them again in the accepted crit's manner, the struck foe clearly hurt (`weak-1` read as attacking).
+**Waiting for the designer:** the six pictures above: https://claude.ai/artifact/8sc2ed97FPHdtT79cC3rNg
 
 **Open for the designer:** should v6 have a condition that makes the squad stronger? Today none does.

@@ -595,4 +595,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0716](E-0716-how-a-hit-feels-in-a-fight-for-v6-the-damage-the-numbers-and/) | How a hit feels in a fight for v6: the damage, the numbers and the effects (concept art) | lab | running |  | 2026-12-28 |
 | [E-0717](E-0717-leaving-on-a-quest-for-v6-the-shout-the-march-off-and-the-sq/) | "Leaving on a quest, for v6: the shout, the march off, and the squad on the map" | lab | done | "Three moments: the shout over the whole screen, the march out with SENT on the notice, the squad walking on the board's real map. Accepted (point 3324)." | 2026-12-28 |
 | [E-0718](E-0718-a-hundred-epithets-for-v6-the-hard-achievements-what-exists-/) | A hundred epithets for v6, the hard achievements: what exists and many new ones | research | running |  | 2026-12-28 |
+| [E-0719](E-0719-the-last-screens-for-v6-a-new-look-lessons-the-year-in-revie/) | "The last screens for v6: a new look, lessons, the year in review, the calendar, AI credit (concept art)" | lab | running |  | 2026-12-28 |
 <!-- index:end -->
