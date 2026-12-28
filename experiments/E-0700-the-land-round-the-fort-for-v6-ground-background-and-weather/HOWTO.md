@@ -107,6 +107,7 @@ The link to the designer first; then the README's round, the points word for wor
 The country's accepted fort picture, `raw/pics/t-<c>f.png`: the designer, "codex gets my accepted mountains picture". The accepted Taiga was made so too (point 3144). This is for the free Codex draft. Paid calls keep to their own rows above, and say what is attached first.
 
 ## Where the countries stand
+- **Taiga, new:** drafts A and B shown (point 3350: its path must go straight down); README round 55. **The old one below stays in the scene until then.**
 - **Taiga:** done, four seasons and deep ground, all full size.
 - **Mountains:** done at full size, four seasons and deep ground (round 34); waiting on the designer's word. `LOW=775 HIGH=.76` for `cutsplit.py`; `mount.sh` holds every command. No lake: no `water` in `LANDS`. Summer has old snow (point 3172). The blizzard is not made yet.
 - **Plains:** summer at full size, accepted (point 3203). Spring, autumn, winter (`PNS PNA PNW`) and the deep ground (`DPU DPS DPA DPW`) are Codex drafts in the scene. Next, on the designer's go: 14 paid pictures, $1.00 (3 wholes from `pseason-*1`, 9 layers, the deep rock from `deep-plains1`, its join). Cut with `FARLOW=.37 LOW=775 HIGH=.76 TRENCH=1` (`FULL=1` paid, `FROST=1` winter), then `detint.py`.
@@ -119,7 +120,7 @@ The country's accepted fort picture, `raw/pics/t-<c>f.png`: the designer, "codex
 - **Tundra:** H, summer and deep ground at full size (point 3317; `paid-tundra-*`), one ground `TUplane TUstand`, `bend`. Left: its other seasons; winter all white and frozen.
 - **Volcanic:** C, summer and deep ground at full size (point 3332; `paid-volcanic-*`), one ground `VOplane VOstand`, `glow`, README round 53. Left: its other seasons.
 - **Desert:** K, summer and deep ground at full size (point 3340; `paid-desert-*`), one ground `DEplane DEstand`, README round 54. Left: its other seasons.
-- **Marsh:** M and N shown (point 3341), README round 54; waiting for the pick, then 4 paid pictures, $0.29.
+- **Marsh:** N, summer and deep ground at full size (point 3349; `paid-marsh-*`), one ground `MAplane MAstand`, README round 55. Left: its other seasons.
 - **A grove or anything that reaches from near to far stays painted on the ground**, never one cut-out.
 - **Winter: every land has one, the Jungle too; the Wasteland's is frost and ice, no snow (point 3333).**
 - **A one-ground land's still water is made by the game, as the Taiga's (point 3329):** mask `<L>-water1`, `planewater.py`, then `ripple`, `mirror`, `deepw` in `LANDS`.

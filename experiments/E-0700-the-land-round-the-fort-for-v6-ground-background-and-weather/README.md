@@ -474,6 +474,14 @@ All on Codex, free.
 - **A level line in layered stone** (6.7 at 972 units, where the attached strip had ended): `wavy.py` (new) bends the rows round it into a wavy layer; 3.1 after.
 - **Marsh, from scratch, eight takes (`new-marsh-z1` to `-z8`).** Shown: M (`-z7`: firm mud behind the path, likeness to the Black Marsh 7 of 10, weeds .4, anime 6 to 7), N (`-z5`: panoramic 8, weeds .4, anime 6). What made it a swamp: opaque black-brown water half under duckweed, mud banks and hummocks between the pools, trees on stilt roots; "patches of water simmer with fine bubbles, each as tiny as a pebble". **"Dead", "rotting" and "half-dead" pulled the style to western painting (anime 3 to 4);** plain words for the same things and "clean, dark ink outlines ... flat colours in two or three clear tones" brought it back.
 
+### Round 55: the Desert's far mesa, the Marsh at full size, a new Taiga (points 3347, 3349, 3350)
+
+- **The mesa:** `plane.py lay` and then `block.py` had tied it to the cliff before it (slide 22 units, now 9). `ownfoot.py` (new) gives a cut-out its own distance; the sign is its haze: as pale as the farthest mesas. A block takes only pieces of one haze.
+- **Marsh N, paid: 4 pictures, $0.29,** none lost: `paid-marsh-whole` (attached: draft N, `new-marsh-z5`), `-front`, `-behind` (attached: the full-size whole), `-deep` (attached: `deep-marsh-mended`). `FULL=1 LOW=782 HIGH=.76 TRENCH=1 NAMES="MAfront MAclose"`; plane `sea=210,700`, `MA-plane1`, `MA-stand1` (104 cut-outs), quiet water lights `MAwater`; a hazy olive-gold sky of its own. The colossal tree touched the top of the screen (47 units), so its cut-out was made 14% smaller about its foot. Join 2.4; 61 fps.
+- **Fog on a one-ground land:** standing things now fade with their distance; before, the far tree stayed crisp and seemed to float.
+- **The new Taiga, from scratch,** attached only the bare front strip (`lip-tundra.png`): nine takes (`new-taiga-a` to `-i`). Shown: A (`-h`: panoramic 8 to 9, anime 8, plants .5 at most) and B (`-i`: panoramic 7, anime 8 to 9, plants .5). Not shown for plants over .6: `-a` to `-g`, `e` among them at 1.2 in one reading. What cured the bushes: "one smooth, even, close-mown green, and the front edge has only a thin fringe of short grass".
+- **Waiting on the designer:** A or B; then 4 paid pictures ($0.29) for summer and deep ground; the old Taiga's three other seasons fall away with it.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

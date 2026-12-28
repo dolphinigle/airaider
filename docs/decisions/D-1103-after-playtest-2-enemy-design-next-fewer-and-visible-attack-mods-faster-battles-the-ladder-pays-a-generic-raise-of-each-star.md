@@ -6645,3 +6645,9 @@ Next: the remaining concept art (concept-art.md section 7).
 3344. **An element's drawn effect is only the border of the screen; what happens on the enemy is Godot's (2026-12-28, the designer; E-0716).** On point 3342's Frost, a burst round the fighters: "bad. we just want the borders. the animation on enemy is by godot". Drawn again as ice that closes in from all four edges, the middle empty; not yet accepted.
 
 3345. **The four variants of every event are men only, men × women, women × men, women only; the first word is the lead (2026-12-28, the designer; points 1586, 1755).** "and do do do write that the 4 variants are men only, men x women, women x men, women only. for example, for the epithet one, the men x women means the epithet gainer is a man but can have women as npcs. this should have already been written just checking its there and is read". It stood in events.md and in the epithet script; now also in the guide every event writer is given (prompts.md, checked by `guide.py`) and in epithets.md. The numbers stay: 1 men only, 2 women only, 3 men × women, 4 women × men.
+
+3347. **The Desert's left far mesa stood one layer too near (2026-12-28, the designer; E-0700).** "desert: one of the far mesa is incorrectly placed i think, one layer too front / the left one". It moved with the near cliff; it now moves with the farthest mesas.
+
+3349. **Marsh N: on OpenAI (2026-12-28, the designer; E-0700).** "N is good. / do marsh N".
+
+3350. **The Taiga is reconceived: its path goes straight down like the others' (2026-12-28, the designer; E-0700).** "then i want you to reconcept taiga because the path doesnt go straight down unliek the others / as always do from scratch draw from scratch dont give it edit or etc". This replaces "the Taiga stays as it is".
