@@ -34,4 +34,6 @@ Whole screens, 1672 x 941 (the size of the accepted ones), on the Codex subscrip
 
 ## Result
 
-Round 1: `crit-1`, being drawn.
+Page: https://claude.ai/artifact/8sc2ed97FPHdtT79cC3rNg (slug `3fc0bf03-f429-4bda-8421-ae39ed3d4aad`; `page.py <out>` builds it, a tab a picture).
+
+**Round 1: `crit-1`,** an edit of `midquest-1-fight` with the word of `midquest-5`; 141 s; shown alone, waits for the designer. Haiku: three mercs and three skeletons, every word and number right, no face covered, reads as strong; weak point: the struck foe's health bar is hard to read. The foe's fall has no frame of its own in v6: its hurt frame, tipped and thrown by Godot, as a merc's (E-0699).
