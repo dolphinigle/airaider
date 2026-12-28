@@ -119,7 +119,7 @@ Haiku on the pairs: easier to see on the pale board when large, about equal at 4
 
 **The two orbs for relics, accepted (2026-12-28, D-1103 points 3272, 3279; Codex, no cost, one sheet, 79 s):** `orb-0`, two ideas each, `icons4` word for word. In use: `orb-0-0` reroll, a blue orb with two white arrows, `orb-0-1` exalt, a golden orb with a white plus; both in `table.txt`, `rest.py` and `where.json`. Spares: `orb-0-2` a die in the blue orb, `orb-0-3` golden rays. Haiku, beside five other item icons (`orbs-look.py`): whole, the same hand, a pair, clear at 32 px; the first sample (`k-6-1`, an orb on a stand) reads worse when small.
 
-## The missing icons (2026-12-28, D-1103 point 3562; FT-151, FT-168, FT-166, FT-129): all 150 drawn, wait for the designer's look
+## The missing icons (2026-12-28, D-1103 point 3562; FT-151, FT-168, FT-166, FT-129): all 150 drawn and accepted (point 3590)
 
 `missing.py POINT` holds the whole table, 150 rows (102 items by half star, 16 bodies, 32 small ones), and writes `missing.json`, `missing-sheets.json`, the prompts (`icons4` word for word) and two job lists: `jobs-m-pilot.txt` (9 sheets, drawn) and `jobs-m.txt` (28 sheets, waiting). Page: the first tab of "Icons on paper", the rest of the table in words.
 
@@ -133,4 +133,5 @@ Haiku on the pairs: easier to see on the pale board when large, about equal at 4
 - **Toned and Muscular women (point 3574):** sheets `m-ton` and `m-mus`, four takes each, the first of each in use. Athletic is gone; its old drawing stays unused in `m-a06`.
 - **Plump and Thick (point 3577):** the yellow dress is Plump; Thick is new, sheet `m-thi`, the first of four. `m-plu` (four more for Plump) is spare. The words follow the draft of the body types' document (E-0710, point 3575).
 - **All drawn (point 3580):** the 28 sheets (at most 87 s each, five at a time, no cost), `m-a02` and `m-a03` again with an iron star at 2.5★ and a solid orange sun behind the wings at 5★. Haiku: every potion, star and book step told apart at 32 px; of the orbs 2★ and 3★ differ only by the frame. Five small ones drawn again (`m-y0`, `m-y1`): Fog, Blizzard and Ashfall were too pale on paper, Good riddance read as loot, Family is gone as the Experience wreath.
-- **When accepted:** the names into `table.txt`, `icons.txt`, `where.json` and `rest.py`; the row in `docs/v6-todo.md` leaves. "Training for one skill" has an empty round label for that skill's icon.
+- **In the set (point 3590):** `where.json` holds all 150 under their group ("Items / Healing Potion 1★", "Body types / Hunk", "Moodlets / Dumped"), beside the three shared ones. `rest.py` would write `where.json` without them: do not run it. "Training for one skill" has an empty round label for that skill's icon.
+- **Raise a star is the plain star,** no arrow (sheets `m-x0`, `m-x1`).

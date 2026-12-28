@@ -649,7 +649,7 @@ Accepted (point 3272; E-0711). The working mock is the guide, for the page and f
   - The sides dim, the item flies into the person, the outcome plays: an injury is healed, the new half star pops in, the level bar fills; **where chance decides, all it can pick is seen and a light runs over it and stops;** a new attack is swung; a rerolled relic spins and becomes another; an exalt orb fills the free slot. They cheer, or are sad when a risky star goes down. A press skips to the end.
   - Selling asks with the general dialog, gold strips.
   - Item names in plain words ("Risky star", "Forget a skill", "Cooking book"); no answer on them yet.
-- **The orbs' icons:** blue with two arrows for reroll, golden with a plus for exalt (E-0670 `orb-0-0`, `orb-0-1`; accepted, point 3279), here and on the relic page's two buttons. To draw some day: an icon for each half star of an item (FT-151).
+- **The orbs' icons:** blue with two arrows for reroll, golden with a plus for exalt (E-0670 `orb-0-0`, `orb-0-1`; accepted, point 3279), here and on the relic page's two buttons. Every item has an icon for each half star (E-0670, point 3590).
 - *In the mock only:* the stock, the odds and some training numbers; the lines above the screen (each item ready to use, luck).
 
 ### Leaving on a quest (3): notes for the v6 implementor
@@ -1180,6 +1180,7 @@ One loot card, two sizes, wherever the player sees loot (D-1103 points 2383, 238
 - **The homecoming, top to bottom** (pts 2570, 2574, FT-133):
   - **A paper card a merc, in the squad's order from left to right:** the wood carving in the rarity's colour (pt 2545), the portrait with the level, the name, the XP bar. The three cases: plain XP, "+38" and the part just gained brighter; a new level, a gold "Level 9", the bar begun again, the card glowing; held back by Morale, a red padlock with "29 / 32" (Morale now, Morale needed) and a full bar.
   - **The prizes** on large cards under them.
+  - **Behind them the Gate of the fort's tier with the country's own land through it, pulled back:** sizes and floor lines in [land-and-sky.md, "The Gate view"](land-and-sky.md#the-gate-view-the-squad-comes-home).
   - **The squad on the floor of the Gate's room, evenly apart over the whole width, the rightmost turned left to the others.** Their lines are speech bubbles that stay. "Continue" is small in the corner.
   - *Claude's, for the build:* the mercs walk in, then the XP cards fill one after the other as in v5 (`present/Homecoming.tsx`), then the prizes land. A squad of one or two keeps the same card size, centred.
   - **In the picture only:** Hesk is turned three quarters, in the game he plainly faces left; Maren laughs although she is held back.

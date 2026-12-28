@@ -2,10 +2,10 @@
 id: E-0727
 title: Attack names for a game without AI: one plain name per style and attack
 date: 2026-12-28
-status: running           # planned | running | done | abandoned
+status: abandoned         # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Do whole plain names, one call a fighting style, read better than the two dealt parts of E-0479, and are there enough of them?
-verdict:                  # one line, filled in when done: the answer
+verdict: Not needed. v5 already has names for all 29 styles (E-0479) and v6 uses them as they are (D-1103 point 3596)
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -22,4 +22,8 @@ The designer dropped the personality front word (D-1103 point 3568; FT-107): an 
 
 ## Result
 
-Pilot, four styles, 33 s in all, no cost: Frost 151 names, Bow 132, Two-handed heavy 171, Holy 203; about a third taken from the old lists. In `names/`. All 29 styles come to about 4,700. Waits for the designer's read.
+Pilot, four styles, 33 s in all, no cost: Frost 151 names, Bow 132, Two-handed heavy 171, Holy 203; about a third taken from the old lists. In `names/`. All 29 styles come to about 4,700. The designer's ok on samples of the four: point 3594.
+
+## Verdict
+
+Stopped after four styles (point 3596): v5's names, about 100 for each style and kind of attack, go into v6 as they are. The 657 names in `names/` and `front-words.json` are not used.

@@ -5,7 +5,7 @@ for k, L in S.items():
     if k[2] == t:
         print(A.cut(k) or f'{k} ok')
         for c, i in enumerate(L): at.setdefault(i, f'{k}-{c}')
-if t == 'a': print(A.cut('m-vol')); at['body-voluptuous'] = 'm-vol-2'; print(A.cut('m-mat')); at['body-mature-woman'] = 'm-mat-0'; print(A.cut('m-ton'), A.cut('m-mus')); at['body-toned'] = 'm-ton-0'; at['body-muscular-woman'] = 'm-mus-0'; print(A.cut('m-thi')); at['body-thick'] = 'm-thi-0'   # drawn alone, point 3568
+if t == 'a': print(A.cut('m-x0'), A.cut('m-x1')); at.update({f'raise-{x}': f'm-x{j // 4}-{j % 4}' for j, x in enumerate(('2.5', '3', '3.5', '4', '4.5', '5'))}); print(A.cut('m-vol')); at['body-voluptuous'] = 'm-vol-2'; print(A.cut('m-mat')); at['body-mature-woman'] = 'm-mat-0'; print(A.cut('m-ton'), A.cut('m-mus')); at['body-toned'] = 'm-ton-0'; at['body-muscular-woman'] = 'm-mus-0'; print(A.cut('m-thi')); at['body-thick'] = 'm-thi-0'   # drawn alone, point 3568
 if t == 'z': print(A.cut('m-y0'), A.cut('m-y1')); at.update({'family-is-gone': 'm-y0-0', 'good-riddance': 'm-y0-1', 'fog': 'm-y0-2', 'blizzard': 'm-y0-3', 'ashfall': 'm-y1-0'})   # drawn again, point 3580
 f = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 15); ids = [i for i in R if i in at]; at = {i: at[i] for i in ids}
 G = {}

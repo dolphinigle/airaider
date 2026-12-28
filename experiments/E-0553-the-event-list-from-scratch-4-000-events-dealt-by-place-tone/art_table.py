@@ -10,7 +10,7 @@ F = 'table/final/'; T = 'table/art/'; os.makedirs(T, exist_ok=True)
 load = lambda f: [json.loads(l) for l in open(f)]
 A = open('../../docs/design/art.md').read(); sec = lambda n: re.search(rf'^## {n}\. .*?(?=^## )', A, re.M | re.S)[0]
 RACES = 'northerner westerner easterner southerner wolfkin catfolk elf dragonkin orc'.split()
-BUILDS = {'man': 'hunk muscular beefy burly chubby athletic lean slender'.split(), 'woman': 'curvy voluptuous athletic muscular thick plump lean slender'.split()}
+SHARES = json.load(open('../../docs/design/body-shares.json')); BUILDS = {g: list(SHARES[g]) for g in ('man', 'woman')}  # the game's own body types and their locked shares, never a list of our own (D-1103 point 3587)
 TONES = {  # point 1507, the designer's three tones; the clothes themselves are the writer's, person by person
     'slice': 'They are grown adults with ordinary, everyday faces and builds, in plain clothes.',
     'middle': 'They are striking, attractive grown adults, drawn as appealingly as the heroes of a popular fantasy gacha game, in flattering everyday clothes.',

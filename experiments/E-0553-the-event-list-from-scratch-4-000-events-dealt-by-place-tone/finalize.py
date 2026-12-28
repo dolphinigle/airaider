@@ -107,4 +107,5 @@ if __name__ == '__main__':
     import epithets_in; epithets_in.put_in()  # the 271 epithet events, e5480 on, and their four small news, n0888 on (D-1103 points 3491, 3498, 3522)
     import slots; slots.put_in()  # when each comes: must, queued, random, minor (D-1103 point 3433); last
     import envoys; envoys.put_in()  # an envoy is they, a man or a woman (D-1103 point 3497)
+    import body_events; body_events.put_in()  # the women's new body types: Toned, Muscular, Plump, Thick (D-1103 points 3574, 3587)
     import heads; heads.put_in()  # the fixed words before a minor event's title (D-1103 point 3439); last
