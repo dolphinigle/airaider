@@ -706,11 +706,11 @@
   },
   {
    "title": "Her Notice Was There",
-   "text": "An old soldier came to our new Busy Contracts Office with a notice for his sister. He had lost her in the last battle of the wasteland. Hers was already hanging there, and it was for him. They gave us some silver.",
+   "text": "People still look for those they lost in the old war in the wasteland. An old soldier came to our new Busy Contracts Office with a notice for his sister. Hers was already hanging there, and it was for him.",
    "v": 4,
    "who": "men and women",
    "land": "wasteland",
-   "gift": "gold"
+   "gift": "Morale"
   }
  ],
  "n0069-3": [
@@ -1441,8 +1441,8 @@
  ],
  "n0124-4": [
   {
-   "title": "Without the Double Chin",
-   "text": "Our Artists' Studio is an Atelier now, and a rich lord had his portrait painted there. He asked the painter to leave out his wart and his double chin. When his brother saw the picture, he asked who the man was.",
+   "title": "Better in Brown",
+   "text": "Our Artists' Studio is an Atelier now, with a blue paint that costs more than gold. A lord wanted to be painted in a blue coat. When the painter told him the price, he said that he had always looked better in brown.",
    "v": 1,
    "who": "men"
   },
@@ -1553,8 +1553,8 @@
    "alone": true
   },
   {
-   "title": "They Talked About Supper",
-   "text": "Two captives planned their escape together every evening. Tonight was their first in our new Dungeon. He looked at the chains and she looked at the thick walls, and then they talked about supper instead.",
+   "title": "Both of Her Shoes",
+   "text": "Four captives share the cell in our new Dungeon, and one of the men snores terribly. The woman in the next bunk threw both her shoes at him. In the morning he politely gave them back, and asked if he had snored.",
    "v": 3,
    "who": "men and women"
   },
@@ -2557,12 +2557,12 @@
    "who": "men and women"
   },
   {
-   "title": "The Food on Board",
-   "text": "A merc found a bottle with a letter on our beach, but he could not read the language. The librarian in our new Library worked on it all day with her books. It said that the food on board was terrible.",
+   "title": "Every Coast He Had Seen",
+   "text": "An old sailor came up from the bay to see the huge globe in our new Library. He showed the librarian every coast that he had seen. She asked him which one he liked best, and he pointed at ours.",
    "v": 4,
    "who": "men and women",
    "land": "waterside",
-   "gift": "none"
+   "gift": "Morale"
   }
  ],
  "n0241-2": [
@@ -3881,8 +3881,8 @@
    "mended": false
   },
   {
-   "title": "They Know the Tune",
-   "text": "The torturer cleans her tools in our new Inquisitor's Torture Room every evening, and hums while she does it. The thralls in the passage know the tune by now. When the cook hummed it at breakfast, all the women stopped eating.",
+   "title": "A Pair of Bellows",
+   "text": "One thrall has to light the coals under the iron chair in our new Inquisitor's Torture Room every morning. She always takes as long as she can. The torturer noticed it, and today she gave her a pair of bellows.",
    "v": 2,
    "who": "women"
   },
@@ -3896,12 +3896,12 @@
    "mended": false
   },
   {
-   "title": "The Hole in the Floor",
-   "text": "Two guards filled a jar with acid from a pool on the volcano, for our new Inquisitor's Torture Room. The first drop burned a deep hole in the stone floor. Not one thrall has asked what the acid is for.",
+   "title": "The Chains Began to Rattle",
+   "text": "A thrall would not say who stole the keys, so she was led into our new Inquisitor's Torture Room. Then the volcano rumbled, and all the chains began to rattle. She named him at once.",
    "v": 4,
    "who": "men and women",
    "land": "volcanic",
-   "gift": "acid"
+   "gift": "Terror"
   }
  ],
  "n0306-4": [
@@ -4280,8 +4280,8 @@
    "mended": false
   },
   {
-   "title": "Whose Flag Hangs Higher",
-   "text": "Two foreign envoys quarrelled over whose flag hangs higher in our new High Envoy's Office. Our envoy took each of them aside, and told her in secret that it was hers. Both women went home happy.",
+   "title": "The Place of Honor",
+   "text": "Two envoys quarrelled over whose flag has the better place in our new High Envoy's Office. Our envoy told one that the top row is the place of honor, and the other that it is the bottom row. Both women went home happy.",
    "v": 2,
    "who": "women"
   },
@@ -4736,8 +4736,8 @@
  ],
  "n0379-2": [
   {
-   "title": "When He Got to the Sausage",
-   "text": "The captives in our new Strict Obedience Classroom were told to kneel, and none of the men moved. The handler unpacked his lunch, and ate it slowly in front of them. When he got to the sausage, they all knelt.",
+   "title": "One Word Was Wrong",
+   "text": "The handler writes all his rules on a big slate in our new Strict Obedience Classroom. One captive politely told him that a word was spelled wrong. It is spelled right now, and the captive has to wipe the slate all week.",
    "v": 1,
    "who": "men"
   },
