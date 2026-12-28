@@ -46,5 +46,9 @@ A Haiku look at the ink stamps: the word right in all six, no face or title cove
 
 **The stamp is C, accepted** (point 3519): `ink-c-two` and `ink-c-alone`, filed as `screens/paper-6-two-must-events.jpg` and `paper-7-special-edition-must-event.jpg`.
 
+**The running year, corrected** (point 3523): no "Year So Far", the large frame is empty: `prompts/cellar-part-2.txt`.
+
+**The stars** (point 3525) on top of each paper, the week's highest event: `prompts/cellar-full-stars.txt`, `cellar-part-stars.txt`. A Haiku count on enlarged halves: every number of stars right in both, none beside a label, all words right.
+
 ## Verdict
 
