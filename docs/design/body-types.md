@@ -9,7 +9,7 @@ A body is what a stranger sees first, before clothes and face. Every merc and th
 - Go by the picture: what is the first thing you notice?
 - **Mature goes first.** If the face clearly shows age, the body is Mature, whatever the figure.
 - Then a belly: Plump for a woman; Beefy, Burly or Chubby for a man.
-- Then clear muscle: slim arms are Toned, big arms are Muscular. Then what is largest: the bust is Voluptuous, the thighs are Thick.
+- Then clear muscle: a full six-pack or big defined arms are Muscular, only a hint of muscle is Toned. Then what is largest: the bust is Voluptuous, the thighs are Thick.
 - Everybody is a grown adult and attractive in every body. No body is a joke.
 
 ## Women
@@ -18,11 +18,11 @@ A body is what a stranger sees first, before clothes and face. Every merc and th
 |---|---|---|---|---|---|
 | **Curvy** | An hourglass: full bust, clear waist, round hips. The commonest woman. | Everything in balance; nothing is very big. | "a curvy hourglass build: a full bust, a clear waist, round hips" | 618, 34.4% | 451, 35.2% |
 | **Slender** | Tall and willowy: long legs, narrow waist, slim arms. | No big curves and no clear muscle. | "a tall, willowy build: long legs, a narrow waist, light muscle" | 476, 26.5% | 338, 26.3% |
-| **Voluptuous** | A very full bust first, with wide hips and a soft waist. | The bust is what you notice. In Thick it is the legs. | "a voluptuous build: a very full bust, wide hips, soft strong thighs" | 363, 20.2% | 249, 19.4% |
+| **Voluptuous** | A very full bust first, with wide hips and a soft waist. | The bust is what you notice. In Thick it is the legs. | "a voluptuous build: a very full bust, wide hips, soft strong thighs" | 365, 20.3% | 249, 19.4% |
 | **Thick** | Big, heavy thighs and wide hips, with a flat stomach. | The lower body is the heaviest part. No belly. | "a thick build: big heavy thighs, wide hips, a clear waist, a flat stomach" | 18, 1.0% | 19, 1.5% |
 | **Plump** | Soft and heavy all over: a round belly, full cheeks, soft arms. | She has a belly. It is the women's Chubby. | "a plump, soft build: a round belly, full cheeks, broad hips and soft thighs" | 34, 1.9% | 28, 2.2% |
-| **Toned** | Lean and fit: lines on the stomach, firm shoulders, slim arms. | You see muscle, but the arms stay slim. | "a toned build: lean, sporty muscle, a flat defined stomach, firm shoulders, slim arms" | 109, 6.1% | 83, 6.5% |
-| **Muscular** | A strongwoman: thick arms, broad shoulders, hard abs, big thighs. | The arms are big. If they are slim, she is Toned. | "a muscular build: thick strong arms, broad shoulders, hard abs, powerful thighs" | 80, 4.5% | 51, 4.0% |
+| **Toned** | Slim, firm and fit: a flat stomach with only a hint of muscle. | Only hints. Between an ordinary build and Muscular. | "a toned build: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms" | 88, 4.9% | 60, 4.7% |
+| **Muscular** | Clear muscle: a full six-pack, strong defined arms, broad shoulders. | A full six-pack is always Muscular. | "a muscular build: thick strong arms, broad shoulders, hard abs, powerful thighs" | 99, 5.5% | 74, 5.8% |
 | **Mature** | A woman in her late thirties to fifties, seasoned and still beautiful. | Her face shows it: lines at the eyes and mouth, or grey in the hair. Any figure. | "a mature build: a seasoned woman in her forties, fine lines at the eyes and mouth, a full womanly figure" | 97, 5.4% | 64, 5.0% |
 
 **Athletic is gone:** the women it held are Toned or Muscular, by their picture. **The old Thick was described with a round belly**, so all of them are Plump, and Thick is new: thighs and hips, no belly.
@@ -48,14 +48,14 @@ Rules that stay in [unit-art.md](unit-art.md): the mix by race, body hair, the b
 |---|---|---|---|---|
 | Curvy | 669 (37.3%) | 618 (34.4%) | 480 (37.4%) | 451 (35.2%) |
 | Slender | 492 (27.4%) | 476 (26.5%) | 345 (26.9%) | 338 (26.3%) |
-| Voluptuous | 413 (23.0%) | 363 (20.2%) | 299 (23.3%) | 249 (19.4%) |
+| Voluptuous | 413 (23.0%) | 365 (20.3%) | 299 (23.3%) | 249 (19.4%) |
 | Thick | 42 (2.3%) | 18 (1.0%) | 32 (2.5%) | 19 (1.5%) |
 | Plump | 0 (0.0%) | 34 (1.9%) | 0 (0.0%) | 28 (2.2%) |
-| Toned | 0 (0.0%) | 109 (6.1%) | 0 (0.0%) | 83 (6.5%) |
-| Muscular | 0 (0.0%) | 80 (4.5%) | 0 (0.0%) | 51 (4.0%) |
+| Toned | 0 (0.0%) | 88 (4.9%) | 0 (0.0%) | 60 (4.7%) |
+| Muscular | 0 (0.0%) | 99 (5.5%) | 0 (0.0%) | 74 (5.8%) |
 | Athletic | 179 (10.0%) | 0 (0.0%) | 127 (9.9%) | 0 (0.0%) |
 | Mature | 0 (0.0%) | 97 (5.4%) | 0 (0.0%) | 64 (5.0%) |
 
-Nobody is added: people already drawn change their label (`women-bodies.json` in E-0710). How each was found: Mature by the written description (`mature.json`), Toned and Muscular by a look at the splash (Toned when clothes hide it), Plump all the old Thick, Thick by the written description only, not checked in the pictures.
+Nobody is added: people already drawn change their label (`women-bodies.json` in E-0710). How each was found: Mature by the written description (`mature.json`), Toned and Muscular by the splash, beside two women the designer named (the Desert pit brawler is Muscular, the Orc great-cleaver berserker is Toned; Toned when clothes hide it), Plump all the old Thick, Thick by the written description; their pictures were drawn from "a curvy hourglass build", so they must be drawn again to look it.
 
 **NIKKE for comparison** ([E-0048](../../experiments/E-0048-archetype-and-body-type-census-of-live-a-hero-and-nikke/README.md), 179 women): curvy 38%, slender 29%, voluptuous 23%, athletic 8% (by their descriptions lean and toned, not muscular), thick 1%. It did not count mature, plump or muscular women.

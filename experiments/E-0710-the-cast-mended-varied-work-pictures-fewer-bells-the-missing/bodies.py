@@ -4,17 +4,20 @@ src=open('mature_mix.py').read().split('\npick={}')[0]
 with contextlib.redirect_stdout(io.StringIO()): exec(src)
 V=json.load(open('mature.json')); M={i for i in V if V[i]>=2 or look(i)=='MATURE' and V[i]>0}
 bulk=lambda i:open(f'{H}/raw/bulk/{nm(i)}.txt').read().strip().split()[-1].strip('.*') if os.path.exists(f'{H}/raw/bulk/{nm(i)}.txt') else ''
+RUL={'southerner-woman/intimidation-6':'MUSCULAR','orc-woman/two-handed-heavy-1':'TONED'}   # the designer's two measures
+def build(i):   # toned2.py: beside both measures; clothes hide her: the first look (bulk.py), else toned
+    f=f'raw/toned2/{nm(i)}.txt'; v=RUL.get(i) or (re.sub('[^A-Z]','',open(f).read().strip().split()[-1]) if os.path.exists(f) else ''); return v if v in('MUSCULAR','TONED') else bulk(i)
 be=re.compile(r'belly|heavy-set|plump|soft stomach',re.I); tx=re.compile(r'\b(thick|heavy|massive|powerful|big|sturdy),? (?:\w+,? )?thighs|very wide hips|broad hips',re.I); new={}
 for i in (i for i in R if '-woman/' in i):
-    b,t=R[i]['body'],R[i]['bodyText']; new[i]='mature' if i in M else 'plump' if b=='thick' else 'muscular' if bulk(i)=='MUSCULAR' else 'toned' if b=='athletic' else 'thick' if b in('curvy','voluptuous') and tx.search(t) and not be.search(t) else b
+    b,t=R[i]['body'],R[i]['bodyText']; new[i]='mature' if i in M else 'plump' if b=='thick' else 'muscular' if build(i)=='MUSCULAR' else 'toned' if b=='athletic' else 'thick' if b in('curvy','voluptuous') and tx.search(t) and not be.search(t) else b
 json.dump({i:n for i,n in sorted(new.items()) if n!=R[i]['body']},open('women-bodies.json','w'),indent=0)
 WO=[('curvy','Curvy','An hourglass: full bust, clear waist, round hips. The commonest woman.','Everything in balance; nothing is very big.','a curvy hourglass build: a full bust, a clear waist, round hips'),
 ('slender','Slender','Tall and willowy: long legs, narrow waist, slim arms.','No big curves and no clear muscle.','a tall, willowy build: long legs, a narrow waist, light muscle'),
 ('voluptuous','Voluptuous','A very full bust first, with wide hips and a soft waist.','The bust is what you notice. In Thick it is the legs.','a voluptuous build: a very full bust, wide hips, soft strong thighs'),
 ('thick','Thick','Big, heavy thighs and wide hips, with a flat stomach.','The lower body is the heaviest part. No belly.','a thick build: big heavy thighs, wide hips, a clear waist, a flat stomach'),
 ('plump','Plump','Soft and heavy all over: a round belly, full cheeks, soft arms.','She has a belly. It is the women\'s Chubby.','a plump, soft build: a round belly, full cheeks, broad hips and soft thighs'),
-('toned','Toned','Lean and fit: lines on the stomach, firm shoulders, slim arms.','You see muscle, but the arms stay slim.','a toned build: lean, sporty muscle, a flat defined stomach, firm shoulders, slim arms'),
-('muscular','Muscular','A strongwoman: thick arms, broad shoulders, hard abs, big thighs.','The arms are big. If they are slim, she is Toned.','a muscular build: thick strong arms, broad shoulders, hard abs, powerful thighs'),
+('toned','Toned','Slim, firm and fit: a flat stomach with only a hint of muscle.','Only hints. Between an ordinary build and Muscular.','a toned build: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms'),
+('muscular','Muscular','Clear muscle: a full six-pack, strong defined arms, broad shoulders.','A full six-pack is always Muscular.','a muscular build: thick strong arms, broad shoulders, hard abs, powerful thighs'),
 ('mature','Mature','A woman in her late thirties to fifties, seasoned and still beautiful.','Her face shows it: lines at the eyes and mouth, or grey in the hair. Any figure.','a mature build: a seasoned woman in her forties, fine lines at the eyes and mouth, a full womanly figure')]
 MO=[('hunk','Hunk','Tall and athletic: hard muscle, abs, narrow waist.','Big, but still slim at the waist.','an athletic hunk build: hard muscle, sculpted abs, strong shoulders, a narrow waist'),
 ('bara','Muscular','Towering: huge chest, thick arms and thighs, sculpted abs.','Bigger everywhere than a Hunk. Always abs, never a belly.','a towering bara build: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs'),
@@ -30,12 +33,12 @@ for g in('woman','man'):
         w=[i for i in R if f'-{g}/' in i and ('/thrall-' in i)==(k=='thrall')]; a=collections.Counter(R[i]['body'] for i in w); n=collections.Counter(new.get(i,R[i]['body']) for i in w); cnt[g,k]=(len(w),a,n); assert sum(n.values())==len(w)
         print(g,k,len(w),{b:(a[b],n[b],round(100*n[b]/len(w),1)) for b in ORD[g] if a[b] or n[b]})
 pc=lambda x,t:f'{100*x/t:.1f}%'
-EX=dict(woman=dict(thick=['northerner-woman/mining-3','easterner-woman/unarmed-3']),man={}); r=random.Random(11); SK=('revealing','skimpy','skintight','body-hugging')
+MORE={}; EX=dict(woman=dict(toned=['orc-woman/two-handed-heavy-1'],muscular=['southerner-woman/intimidation-6']),man={}); r=random.Random(11); SK=('revealing','skimpy','skintight','body-hugging')
 for g,T in(('woman',WO),('man',MO)):
     for b,*_ in T:
         c=[i for i in R if f'-{g}/' in i and '/thrall-' not in i and new.get(i,R[i]['body'])==b and splash(i) and any(s in str(R[i].get('clothingFamily')) for s in SK)]
         if b=='mature' and g=='woman': c=[i for i in c if look(i)=='MATURE'] or [i for i in R if '-woman/' in i and new[i]=='mature' and look(i)=='MATURE']
-        if b in('toned','muscular') and g=='woman': c=[i for i in c if bulk(i)==b.upper()]
+        if b in('toned','muscular') and g=='woman': c=[i for i in c if build(i)==b.upper() and os.path.exists(f'raw/toned2/{nm(i)}.txt') and 'COVERED' not in open(f'raw/toned2/{nm(i)}.txt').read()]; MORE[b]=c
         r.shuffle(c); e=EX[g].get(b,[]); e=[i for i in e if new.get(i)==b]
         for i in c:
             if len(e)<2 and i not in e and i.split('-')[0] not in [j.split('-')[0] for j in e]: e.append(i)
@@ -49,7 +52,15 @@ if OUT:
             P=[]
             for i in EX[s][b]:
                 f=f"{b}-{i.replace('/','-')}.webp"; im=Image.open(splash(i)).convert('RGB'); im.thumbnail((760,1140),Image.LANCZOS); im.save(OUT+'/'+f,quality=86); P.append([f,R[i]['name'],im.width,im.height])
-            D[g].append(dict(id=b,n=n,see=see,tell=tell,pics=P,merc=[m[1][b],m[2][b],m[0]],thrall=[t[1][b],t[2][b],t[0]]))
+            if b=='thick':
+                P=[]
+                for k,l in(('a','first wording'),('b','stronger wording')):
+                    for i in('orc-woman/fire-3','westerner-woman/mining-1'):
+                        f=f"thick-test-{k}-{i.replace('/','-')}.webp"; im=Image.open(f"raw/pics/thick-{k}-{i.replace('/','~')}.png").convert('RGB'); im=im.crop((0,0,round(im.width*.742),im.height)); im.thumbnail((900,1140),Image.LANCZOS); im.save(OUT+'/'+f,quality=86); P.append([f,R[i]['name']+', '+l,im.width,im.height])
+            more=[]
+            for i in [j for j in MORE.get(b,[]) if j not in EX[s][b]][:12] if s=='woman' else []:
+                f=f"more-{i.replace('/','-')}.webp"; im=Image.open(splash(i)).convert('RGB'); im.thumbnail((760,1000),Image.LANCZOS); im.save(OUT+'/'+f,quality=84); more.append([f,R[i]['name'],im.width,im.height])
+            D[g].append(dict(more=more,id=b,n=n,see=see,tell=tell,pics=P,merc=[m[1][b],m[2][b],m[0]],thrall=[t[1][b],t[2][b],t[0]]))
     json.dump(D,open(OUT+'/data.json','w'),ensure_ascii=False)
 def tab(g,T):
     m,t=cnt[g,'merc'],cnt[g,'thrall']; return '| Body | What you see | How to tell it apart | Words for the painter | Mercs | Thralls |\n|---|---|---|---|---|---|\n'+'\n'.join(f'| **{n}**{f" (`{b}`)" if n.lower()!=b else ""} | {s} | {d} | "{p}" | {m[2][b]}, {pc(m[2][b],m[0])} | {t[2][b]}, {pc(t[2][b],t[0])} |' for b,n,s,d,p in T)
@@ -65,7 +76,7 @@ A body is what a stranger sees first, before clothes and face. Every merc and th
 - Go by the picture: what is the first thing you notice?
 - **Mature goes first.** If the face clearly shows age, the body is Mature, whatever the figure.
 - Then a belly: Plump for a woman; Beefy, Burly or Chubby for a man.
-- Then clear muscle: slim arms are Toned, big arms are Muscular. Then what is largest: the bust is Voluptuous, the thighs are Thick.
+- Then clear muscle: a full six-pack or big defined arms are Muscular, only a hint of muscle is Toned. Then what is largest: the bust is Voluptuous, the thighs are Thick.
 - Everybody is a grown adult and attractive in every body. No body is a joke.
 
 ## Women
@@ -86,7 +97,7 @@ Rules that stay in [unit-art.md](unit-art.md): the mix by race, body hair, the b
 |---|---|---|---|---|
 '''+'\n'.join(f'| {x[0].capitalize()} | {x[1]} ({x[3]}) | {x[2]} ({x[4]}) | {y[1]} ({y[3]}) | {y[2]} ({y[4]}) |' for x,y in zip(mv('merc'),mv('thrall')))+'''
 
-Nobody is added: people already drawn change their label (`women-bodies.json` in E-0710). How each was found: Mature by the written description (`mature.json`), Toned and Muscular by a look at the splash (Toned when clothes hide it), Plump all the old Thick, Thick by the written description only, not checked in the pictures.
+Nobody is added: people already drawn change their label (`women-bodies.json` in E-0710). How each was found: Mature by the written description (`mature.json`), Toned and Muscular by the splash, beside two women the designer named (the Desert pit brawler is Muscular, the Orc great-cleaver berserker is Toned; Toned when clothes hide it), Plump all the old Thick, Thick by the written description; their pictures were drawn from "a curvy hourglass build", so they must be drawn again to look it.
 
 **NIKKE for comparison** ([E-0048](../../experiments/E-0048-archetype-and-body-type-census-of-live-a-hero-and-nikke/README.md), 179 women): curvy 38%, slender 29%, voluptuous 23%, athletic 8% (by their descriptions lean and toned, not muscular), thick 1%. It did not count mature, plump or muscular women.
 '''
