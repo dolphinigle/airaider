@@ -1,0 +1,338 @@
+[
+{
+"n": 0,
+"job": "fallen paladin",
+"id": "easterner-man/holy-4",
+"why": "A devoted paladin with a shining sword; his loyalty is the crack.",
+"becomes": "An ashamed Korean fallen paladin who broke his holy oath to save his queen and still polishes his tarnished gold armour."
+},
+{
+"n": 1,
+"job": "fallen paladin",
+"id": "orc-man/holy-1",
+"why": "Already a cast-out rebel with a crooked halo of light.",
+"becomes": "A rebellious orc fallen paladin who wears his cracked halo crooked, grins about his fall and heals whomever the temple refused."
+},
+{
+"n": 2,
+"job": "fallen paladin",
+"id": "wolfkin-man/weapon-and-shield-4",
+"why": "A gruff old grumbler who still shields everyone he complains about.",
+"becomes": "A gruff old wolfkin fallen paladin who calls every god a liar and still lifts his dented sun shield over strangers."
+},
+{
+"n": 3,
+"job": "fallen paladin",
+"id": "elf-man/holy-2",
+"why": "A radiant commander has the furthest and most splendid way to fall.",
+"becomes": "A proud elf fallen paladin who disobeyed heaven to spare his soldiers and lifts his dimmed sword without a single regret."
+},
+{
+"n": 4,
+"job": "fallen paladin",
+"id": "wolfkin-woman/holy-2",
+"why": "Her blushing denials suit a paladin who hides her prayers.",
+"becomes": "A bad-tempered wolfkin fallen paladin who swears she is done with heaven and blushes furiously when caught praying at night."
+},
+{
+"n": 5,
+"job": "fallen paladin",
+"id": "westerner-woman/holy-3",
+"why": "A commanding standard-bearer whose sun disc can crack and dim.",
+"becomes": "A commanding Roman fallen paladin, tempted by a demon's promise of victory, who still rallies soldiers beneath her cracked sun standard."
+},
+{
+"n": 6,
+"job": "fallen paladin",
+"id": "northerner-woman/weapon-and-shield-4",
+"why": "A weathered veteran already haunted by comrades she could not save.",
+"becomes": "A weathered Slavic fallen paladin who fled one battle, lost her whole order and wears their broken sun discs on her armour."
+},
+{
+"n": 7,
+"job": "fallen paladin",
+"id": "catkin-woman/holy-2",
+"why": "She forgives everyone, which is exactly how a saint could fall.",
+"becomes": "A calm catkin fallen paladin who was stripped of her light for forgiving a demon and would gladly forgive it again."
+},
+{
+"n": 8,
+"job": "rune knight",
+"id": "orc-man/two-handed-heavy-1",
+"why": "A silent, massive orc whose stone-cleaving greatsword begs for runes.",
+"becomes": "A silent orc rune knight whose stone-cleaving greatsword stays dark until no other way remains, then blazes with his ancestors' runes."
+},
+{
+"n": 9,
+"job": "rune knight",
+"id": "elf-man/two-handed-heavy-4",
+"why": "A stern perfectionist would cut every rune exactly true.",
+"becomes": "A stern elf rune knight who recuts the glowing runes on his great warhammer nightly and accepts no crooked line."
+},
+{
+"n": 10,
+"job": "rune knight",
+"id": "catkin-man/polearm-1",
+"why": "A massive, peaceful guard with a broad axe blade for runes.",
+"becomes": "A massive, peaceful catkin rune knight who hums to the warm runes on his arms and halberd until they push enemies back."
+},
+{
+"n": 11,
+"job": "rune knight",
+"id": "northerner-woman/weapon-and-shield-3",
+"why": "A fiery Nordic shieldmaiden with a bearded axe suits northern runes.",
+"becomes": "A blazing-hearted Nordic rune knight who beats axe on shield until every rune along her arms flares, then charges first."
+},
+{
+"n": 12,
+"job": "rune knight",
+"id": "wolfkin-woman/two-handed-heavy-1",
+"why": "A cool northern axe sergeant with a broad blade to inscribe.",
+"becomes": "A cool, unflinching wolfkin rune knight whose great axe bears one frost-blue rune for every winter her regiment survived."
+},
+{
+"n": 13,
+"job": "rune knight",
+"id": "dragonkin-woman/two-handed-graceful-3",
+"why": "A hardy mountain woman who could learn runes from old stones.",
+"becomes": "A dry-humoured dragonkin rune knight who copied her glowing runes from mountain standing stones and admits she cannot read them all."
+},
+{
+"n": 14,
+"job": "reaper",
+"id": "southerner-man/two-handed-graceful-3",
+"why": "Languid, amused and soft with a long blade, like Death at leisure.",
+"becomes": "A languid, amused Desert reaper who lets the dying bargain for one more hour and smiles softly as his scythe swings."
+},
+{
+"n": 15,
+"job": "reaper",
+"id": "northerner-man/two-handed-graceful-4",
+"why": "A lean, exacting master who would never reap a minute early.",
+"becomes": "A lean, exacting Nordic reaper who keeps a list of names, corrects its spelling and never swings his scythe a minute early."
+},
+{
+"n": 16,
+"job": "reaper",
+"id": "westerner-man/two-handed-graceful-3",
+"why": "An elderly gentleman who bows to everyone before the end.",
+"becomes": "A courtly old European reaper who lifts his black hood, offers his arm and lights each soul's way with a pale lantern."
+},
+{
+"n": 17,
+"job": "reaper",
+"id": "southerner-woman/two-handed-graceful-2",
+"why": "Her possessive love and sweeping glaive make a frighteningly tender Death.",
+"becomes": "A devoted Island reaper who fell in love with a living soldier and swings her scythe at anything that might take him first."
+},
+{
+"n": 18,
+"job": "reaper",
+"id": "easterner-woman/polearm-2",
+"why": "A gentle lady with a curved polearm makes death feel kind.",
+"becomes": "A graceful Japanese reaper in a black hood who carries lost travellers' souls home by lantern light and hums them lullabies."
+},
+{
+"n": 19,
+"job": "sword immortal",
+"id": "easterner-man/two-handed-graceful-3",
+"why": "A mocking Chinese master who always arrives in time, now from above.",
+"becomes": "A mocking Chinese sword immortal in white robes who sneers at mortal heroes and sends his flying sabre to save them."
+},
+{
+"n": 20,
+"job": "sword immortal",
+"id": "elf-man/two-handed-graceful-1",
+"why": "A refined, ageless swordsman who already lives only for beauty.",
+"becomes": "A refined elf sword immortal who spent three centuries perfecting one stroke and now lets his pearl-hilted sword dance it alone."
+},
+{
+"n": 21,
+"job": "sword immortal",
+"id": "easterner-woman/two-handed-graceful-2",
+"why": "A radiant eastern beauty whose slender sword already dances.",
+"becomes": "A radiant Korean sword immortal who came down from heaven for the music and dances in white silk beside her flying sword."
+},
+{
+"n": 22,
+"job": "sword immortal",
+"id": "orc-woman/two-handed-graceful-2",
+"why": "Her huge sabre already drifts about as if it moved itself.",
+"becomes": "An unhurried orc sword immortal who naps in flowing white robes on a cloud while her enormous sabre flies out to fight."
+},
+{
+"n": 23,
+"job": "blue mage",
+"id": "northerner-man/elemental-4",
+"why": "A caring outdoorsman who would befriend monsters and learn from them.",
+"becomes": "A fatherly Slavic blue mage who nurses sick monsters back to health and is taught their breath, bubbles and roars in thanks."
+},
+{
+"n": 24,
+"job": "blue mage",
+"id": "southerner-man/frost-4",
+"why": "A dreamy scholar of living languages turns naturally to monster speech.",
+"becomes": "A dreamy Indian blue mage who studies monster spells as a language and softly answers an ice serpent in its own breath."
+},
+{
+"n": 25,
+"job": "blue mage",
+"id": "dragonkin-woman/dark-4",
+"why": "She already blows magic bubbles, just like the toad's famous spell.",
+"becomes": "A scatterbrained dragonkin blue mage who learned bubbles from a swamp toad and keeps forgetting which monster taught her the rest."
+},
+{
+"n": 26,
+"job": "blue mage",
+"id": "easterner-woman/elemental-3",
+"why": "A contented idler who would let monsters do the teaching.",
+"becomes": "A contented Korean blue mage who naps among monsters, wakes up knowing their spells and prefers the sleepy ones."
+},
+{
+"n": 27,
+"job": "demon hunter",
+"id": "westerner-man/dual-wield-1",
+"why": "Masked, nameless and twin-bladed; the mask simply becomes a blindfold.",
+"becomes": "A nameless European demon hunter who hides burnt-out eyes behind a blindfold and whose twin curved blades speak for him."
+},
+{
+"n": 28,
+"job": "demon hunter",
+"id": "dragonkin-man/dual-wield-3",
+"why": "A horned, cold fighter whose twin sickles are already curved blades.",
+"becomes": "A cold dragonkin demon hunter who drank demon blood for strength and sells each horned trophy to pay for his cure."
+},
+{
+"n": 29,
+"job": "demon hunter",
+"id": "wolfkin-woman/dual-wield-4",
+"why": "Her whispered apologies turn eerie with a demon listening inside her.",
+"becomes": "A soft-spoken wolfkin demon hunter with a demon sealed in her tattoos who whispers apologies to it whenever she kills its kin."
+},
+{
+"n": 30,
+"job": "demon hunter",
+"id": "easterner-woman/dual-wield-3",
+"why": "A twin-blade show-off who would adore trophies and glowing tattoos.",
+"becomes": "A spoiled Chinese demon hunter who flaunts her glowing tattoos and horned trophies and expects even blindfolded kills to be applauded."
+},
+{
+"n": 31,
+"job": "treasure hunter or dungeon delver",
+"id": "westerner-man/survival-4",
+"why": "He already pokes dark cellars with a trap pole, expecting the worst.",
+"becomes": "A dry European dungeon delver who taps every flagstone with his lantern pole, expects a trap and is usually right."
+},
+{
+"n": 32,
+"job": "treasure hunter or dungeon delver",
+"id": "orc-man/survival-2",
+"why": "A big wading joker who would keep laughing in flooded tombs.",
+"becomes": "A joking orc dungeon delver who wades through flooded crypts with a treasure sack and tells the skeletons his worst jokes."
+},
+{
+"n": 33,
+"job": "treasure hunter or dungeon delver",
+"id": "wolfkin-woman/survival-1",
+"why": "Her truffle-hunting nose can just as well find buried gold.",
+"becomes": "A capable, teasing wolfkin treasure hunter who sniffs out buried gold like truffles and packs lunch for the whole expedition."
+},
+{
+"n": 34,
+"job": "treasure hunter or dungeon delver",
+"id": "easterner-woman/survival-4",
+"why": "A grinning trickster with line and net outwits traps and buyers.",
+"becomes": "A grinning Chinese treasure hunter who fishes jewels out of trapped vaults with a rope and hook and never touches the floor."
+},
+{
+"n": 35,
+"job": "hoplite",
+"id": "catkin-man/weapon-and-shield-3",
+"why": "He already carries the spear and round bronze shield.",
+"becomes": "A beaming, simple catkin hoplite who loves his bronze crested helmet, holds the line perfectly and waves to the enemy phalanx."
+},
+{
+"n": 36,
+"job": "hoplite",
+"id": "wolfkin-man/weapon-and-shield-3",
+"why": "A starry-eyed hero worshipper with bronze shield seeks a legend to copy.",
+"becomes": "A starry-eyed wolfkin hoplite who knows every legend of the last stand at the pass and longs to hold one himself."
+},
+{
+"n": 37,
+"job": "cultist",
+"id": "westerner-woman/faith-3",
+"why": "Her muddled prayers are always answered, but nobody asked by whom.",
+"becomes": "A happy, muddled European cultist who once mixed up her prayers, was answered by something beneath the sea and thanks it daily."
+},
+{
+"n": 38,
+"job": "cursed swordsman",
+"id": "easterner-man/two-handed-graceful-1",
+"why": "His never-drawn sword finally gets a terrible reason to stay sheathed.",
+"becomes": "A quiet Korean swordsman who keeps the whispering black blade chained to his arm sheathed, because it remembers every name it hears."
+},
+{
+"n": 39,
+"job": "cursed swordsman",
+"id": "elf-woman/two-handed-graceful-3",
+"why": "Too proud to admit she needs help, even with a cursed sword.",
+"becomes": "A proud elf swordswoman who insists she mastered the black blade chained to her arm and argues aloud with its whispers."
+},
+{
+"n": 40,
+"job": "dark lord",
+"id": "catkin-man/two-handed-graceful-4",
+"why": "A smiling black panther who circles his rivals is biding his time.",
+"becomes": "A smiling catkin dark lord in spiked black armour who serves as a humble mercenary and kindly remembers who will kneel first."
+},
+{
+"n": 41,
+"job": "dark lord",
+"id": "westerner-woman/weapon-and-shield-3",
+"why": "A grand, vain countess with mace and mirror needs only the crown.",
+"becomes": "A grand European dark lord who lost her black castle to heroes and demands they return, apologise and be properly announced."
+},
+{
+"n": 42,
+"job": "red mage",
+"id": "southerner-man/single-weapon-4",
+"why": "A grinning, handsome swordsman with a quick tongue suits the feathered hat.",
+"becomes": "A grinning Island red mage in a feathered hat who sets ships alight, duels their captains and heals them for a fee."
+},
+{
+"n": 43,
+"job": "red mage",
+"id": "wolfkin-woman/single-weapon-2",
+"why": "A flushed rapier duellist who would heal rivals to continue the fun.",
+"becomes": "A flushed, wicked wolfkin red mage who scorches her rivals, pins them with her rapier and heals them for another round."
+},
+{
+"n": 44,
+"job": "wild mage",
+"id": "orc-man/elemental-2",
+"why": "His mud, steam and sparks already look like spells gone wrong.",
+"becomes": "A mischievous orc wild mage with singed hair who aims for lightning, gets hot mud and swears he meant it."
+},
+{
+"n": 45,
+"job": "wild mage",
+"id": "elf-woman/fire-3",
+"why": "An excitable fireworks maker is one wrong word from cheerful disaster.",
+"becomes": "An excitable elf wild mage with singed hair whose healing spells burst into fireworks and whose fireworks occasionally heal someone."
+},
+{
+"n": 46,
+"job": "witch hunter",
+"id": "wolfkin-man/crossbow-3",
+"why": "A harsh bounty hunter with crossbows who is secretly kind to captives.",
+"becomes": "A sharp-tongued wolfkin witch hunter in a tall buckled hat who loudly condemns every witch and quietly smuggles the innocent away."
+},
+{
+"n": 47,
+"job": "witch hunter",
+"id": "northerner-woman/firearm-2",
+"why": "A hollow-eyed survivor with a sure musket needs only someone to blame.",
+"becomes": "A hollow-eyed Slavic witch hunter who blames one witch for the winter that killed her regiment and saves a silver ball for her."
+}
+]
