@@ -6669,3 +6669,7 @@ Next: the remaining concept art (concept-art.md section 7).
 3356. **v6 epithets: four more skill checks picked, 105 with one a background; 7 personalities left** (2026-12-28, the designer, on E-0718 round 5; FT-159). Verbatim: "Epithets I pick: Trusted the Science; Sang From the Heart; Picked the Lock; Follow Me, I’m Honest -- tell me there what remaining skill checks are avialable" Free: Athletics, Cooking, Crafting, Mining, Nature, Smithing, Survival and Tailoring.
 
 3360. **v6 epithets: Took a Step Back picked, 106 with one a background; the last six personalities may stay without one** (2026-12-28, the designer, on E-0718 round 6; FT-159). Verbatim: "Epithets I pick: Took a Step Back -- the rest doesnt work, ok give me ideas. try thinking out of the box etc. if you cant find its fine we can leave them out"
+
+3357. **The Taiga keeps its original art style (2026-12-28, the designer; E-0700).** On drafts H and I: "both bad. i want something like the original artstyle, why is the artyslte very much notabily different". The drafts had been asked for ink outlines, flat colours and simple shapes, with no sample of the original shown to the painter.
+
+3358. **The Marsh too: back to the original style, its concept picture is the marsh we want (2026-12-28, the designer; E-0700).** "yeah for marsh, i think you also want to revert to the original prompt style. pls check the concetp art, thats the style of marsh we want". This puts aside Marsh N at full size (point 3349).

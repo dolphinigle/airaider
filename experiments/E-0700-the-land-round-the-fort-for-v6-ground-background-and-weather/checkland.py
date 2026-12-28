@@ -1,0 +1,10 @@
+"""python3 checkland.py <pic> ...   a new draft in one go: tallest plant of the near rise in persons (six crops with a one-person bar), detail against the accepted draft's, and what a cheap look sees (path, drop, cut off, odd things)"""
+import sys, re, numpy as np, look as K; from PIL import Image, ImageDraw; from concurrent.futures import ThreadPoolExecutor as T
+o = lambda f: Image.open(f).convert('RGB'); F = sys.argv[1:]
+def crop(f, x): c = o(f).resize((2332, 972)).crop((x, 540, x+540, 800)).resize((1620, 780)); ImageDraw.Draw(c).rectangle((20, 560, 34, 725), fill=(255, 0, 0)); return c
+q = 'Near ground of a fantasy landscape. The red bar at the lower left is exactly one person high. How high, in persons, is the tallest grass tuft, reed, weed, flower or bush that grows on the NEAR ground (not trees, not things far below behind the edge)? Say N=<number>, then which and where in few words.'
+q2 = 'A landscape for a fantasy game; a fort will stand on the front strip. Short one-line answers. 1 Does the footpath go straight up to the edge, with the land dropping away right behind it (you look DOWN on the country)? 0-10. 2 What lies straight behind the footpath in the middle: ground or water? 3 Does the footpath seem to lead into a lake or river? 4 Anything cut off at the top edge, person, house, magenta gap, misshapen thing? 5 Is anything on the near rise gigantic (a trunk wider than the footpath x2)? 6 What is it like in five words? 7 Beauty 0-10.'
+J = [(f, x) for f in F for x in (0, 420, 880, 1340, 1792)]
+with T(6) as e:
+    A = e.map(lambda j: K.L.ask([crop(*j)], q), J); B = e.map(lambda f: K.L.ask([o(f)], q2), F); A = list(A); B = list(B)
+for f, b in zip(F, B): print('==', f.split('/')[-1], 'detail', round(float(np.abs(np.diff(np.asarray(o(f).resize((1942, 809), Image.LANCZOS).convert('L')).astype(float)[80:600], axis=1)).mean()), 1), 'plants', [(x, (re.search(r'N\W{0,6}([\d.]+)', r) or [0, '?'])[1], '' if not re.search(r'N\W{0,6}(0\.[7-9]|[1-9])', r) else r[8:90].replace('\n', ' ')) for (g, x), r in zip(J, A) if g == f]); print(b[:760])

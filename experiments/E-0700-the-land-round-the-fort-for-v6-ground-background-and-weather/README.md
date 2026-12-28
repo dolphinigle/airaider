@@ -482,6 +482,16 @@ All on Codex, free.
 - **The new Taiga, from scratch,** attached only the bare front strip (`lip-tundra.png`): nine takes (`new-taiga-a` to `-i`). Shown: H (`-h`: panoramic 8 to 9, anime 8, plants .5 at most) and I (`-i`: panoramic 7, anime 8 to 9, plants .5). Not shown for plants over .6: `-a` to `-g`, `e` among them at 1.2 in one reading. What cured the bushes: "one smooth, even, close-mown green, and the front edge has only a thin fringe of short grass".
 - **Waiting on the designer:** H or I; then 4 paid pictures ($0.29) for summer and deep ground; the old Taiga's three other seasons fall away with it.
 
+### Round 56: back to the original art style, Taiga and Marsh (points 3357, 3358)
+
+- **Why the style had moved:** from round 49 on the prompts opened with a style line of their own ("anime ... hard-edged cel shadows ... big, simple, clean shapes"), for the Marsh even "ink outlines, flat colours", and the only attached picture was the smooth front strip. The accepted lands took their style from the attached concept picture.
+- **Measured as fine detail** (steps between neighbouring dots at draft size): the old Taiga's draft 16.9, its concept picture 14.8, the Marsh's concept 12.4; the turned-down H 10.4. The cheap look cannot see it: it gave H the same 8 of 10 as the good ones, and `stylelook.py` had rewarded the wrong style.
+- **What works, from scratch:** two pictures attached: the bare front as a plain template in flat colours (`raw/earth/lip-plain.png`, `stylesheet.py lip`), and a sheet of loose pieces of the accepted picture (`style-taiga2.png`, `style-marsh.png`): "take only the style from it; the place is a new one". No style line of our own.
+- **The sheet's large grass and flowers came out one to two persons high;** shown at .42 of their size, with "a smooth, close-cropped lawn ... flowers only as single dots of colour", they stay under .5. For the Marsh the far land then lost its richness (6 to 8) until the prompt asked for "every reed bed with its single blades, every root, every curtain of moss".
+- `checkland.py` (new): plants in five crops with a one-person bar, detail, path and faults, one call.
+- **Shown:** Taiga O (`new-taiga-o`, 15.1) and P (`-p`, 15.1); Marsh P (`new-marsh-p8`, 12.0). `new-taiga-j` to `-n` and `new-marsh-p1` to `-p7`, `-p9` not shown: tall plants, too plain, or a crown at the top edge.
+- **Possibly the same drift, accepted by the designer:** Tundra, Desert and Volcanic measure 11 to 12 at full size, the older full-size lands 15 to 31.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.
