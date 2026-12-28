@@ -571,6 +571,7 @@ Accepted (point 3251; E-0708). **The painting is the look, the mock is the layou
 | ![The map](../img/concept-art/journal-guide/08-map.jpg) | The map covers both pages (*Claude's*) |
 | ![Large](../img/concept-art/journal-guide/13-picture-large.jpg) | A picture opened large |
 
+- **The menu's button for it says "Journal"** (point 3253).
 - **It looks like a real book, and no title stands on it** (point 3236). The chapters are bookmarks down the left side; the open one is red and longer (point 3245).
 - **Left page the collection, right page the one thing picked.** Its picture is very big: a merc's splash in its own shape, 3:4, fills 75% of the screen's height, with a little text under it (points 3236, 3237). The right page is only as wide as that needs.
 - **A press on the big picture opens it large** (point 3245). The arrows go to the next one, Escape or a press closes it; a magnifying glass on the corner shows that it opens (*Claude's*).
@@ -580,6 +581,7 @@ Accepted (point 3251; E-0708). **The painting is the look, the mock is the layou
 - **Portraits** shows the splashes of mercs and thralls (point 3234; the name is *Claude's*), by people, women and men, with the 21 skills as the index. **Traits** have no "seen on" (point 3234).
 - **Browsing thousands of entries** (*Claude's*, "the ui looks fine", point 3234): contents, section, pages of pictures; Find and Newest on every page; "New" on what is not yet looked at; a slider to jump in a long list; "?" for what is not found; nothing scrolls. Three event topics are long and may be split: Any week (301), Conflicts and alliances (276), Stores and finds (167).
 - **A chapter whose building does not stand** has a lock on its bookmark and says what to build (*Claude's*; "Four missing" on the mock's page).
+- **The Items chapter's list is wrong in the mock** (*Claude's slip*): it shows some prizes that are not items ("New race to find", "Blueprint", "Goods as a prize") and lacks the reroll and exalt orbs. The true list, sixteen kinds, is the Inventory's (E-0711).
 - *In the mock only:* what is found, names, levels and stars; blurry large pictures (small copies; the game shows the full ones); the controls above the screen (new player, halfway, almost everything).
 
 ### The fort's animations: notes for the v6 implementor
