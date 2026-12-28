@@ -1347,7 +1347,7 @@ The designer, verbatim: "talking with a unit is for after v6 is released so just
 
 PeriTune's works from March 2026 on may go in a paid game if the files cannot be taken out directly ([terms](https://peritune.com/about/)). Godot can encrypt its package. Then the 22 works E-0489 held back and the newer *Emperor's Capital* and *Snowy Stroll* are free to add; *Relentless* is a full battle piece.
 
-**Now a must (D-1103 point 3608):** the designer picked *Relentless* (soldiers' raid), *Gilded Bazaar* (Catfolk Bazaar) and *Emperor's Capital* (the fort in spring), so the released game must be an encrypted Godot package. The catalogue marks such pieces `encrypted-game-only`.
+**Not worth encrypting for (the designer, D-1103 point 3609: "thats annoying"):** no such piece is used. Only if the released game is encrypted anyway.
 
 ## FT-156: an event when Prestige first reaches rung 6: raids may soon begin
 

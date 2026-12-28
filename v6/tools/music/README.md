@@ -18,9 +18,6 @@ MusMus and YouFulca support commercial game BGM under their own terms. Record th
 | --- | --- | --- |
 | MusMus | `MusMus free BGM terms` | https://musmus.main.jp/info.html |
 | YouFulca | `YouFulca free game-music terms` | https://youfulca.com/kiyaku_jp/ |
-| PeriTune, works from March 2026 on | `PeriTune terms of use` | https://peritune.com/about/ |
-
-PeriTune's newer works take `distribution: "encrypted-game-only"`: a paid game may use them only if the files cannot be taken out directly, so the released game must be an encrypted package (FT-155). Older works stay CC BY 4.0; the validator tells them apart by the date in the work page's address.
 
 Use that artist identity in `credits`, with the publisher’s own site and recognizable credit label. The validator binds these grants to the official source/download hosts and rejects relabeling their materials as CC works. MusMus requires its credit; credit YouFulca as well. Download authorized production files from the publisher rather than streaming versions. Only YouFulca’s original unrestricted materials qualify here; RPG Maker-only materials and Touhou arrangements remain outside this selection.
 
