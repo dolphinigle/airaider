@@ -38,4 +38,6 @@ def table(*N):  # MA.table writes the memories' file: keep that one
 def prompts(*N):
     [os.makedirs(R + d, exist_ok=True) for d in ('prompts', 'pics')]
     for n in N: A.prompts(n, '', [r['id'] for r in A.load(A.D + n + '.jsonl')], R + 'prompts/{id}.txt')
+    for n in N:  # the example nickname out, the person's own name in: the painter made "Lucky" a second person (2026-12-28)
+        for r in A.load(A.D + n + '.jsonl'): f = R + f"prompts/{r['id']}.txt"; t = open(f).read(); open(f, 'w').write(re.sub(r'\bLucky\b', (r.get('names') or {}).get('A') or 'Lucky', t))
 if __name__ == '__main__': dict(build=build, read=read, show=lambda *N: MA.show(list(N)), table=table, prompts=prompts)[sys.argv[1]](*sys.argv[2:])
