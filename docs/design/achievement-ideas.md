@@ -203,3 +203,48 @@ E-0718, the first 107 towards a hundred (point 3339); the designer picked ten. T
 | Still the Best | One of the first three people of the company was still its highest-level one after ten years |
 | Nobody Went Hungry | Was the only worker in the Mess Hall for a whole winter, and at least 30 people never went short |
 | the One They Come to See | Brought the fort more Prestige in a week than all its other Prestige workers together, at least four of them |
+
+## From the sixth list
+
+E-0718 round 2 (point 3346): the designer picked three. "many are auto rejected because they are not earned".
+
+| Name | Deed |
+|---|---|
+| the Quiet Life | A brave fighter went ten years without a single quest |
+| Not So Calm Now | A calm person had three nemeses at the same time |
+| Swallowed It Whole | A proud person took a lesson from their own nemesis |
+| Could Not Wait | A patient person reached level 20 within two years of joining |
+| Not One Scar | A reckless fighter won 20 quests and never came home hurt |
+| Talks to the Broom | A gregarious person worked alone for five years, the only one in their building |
+| Everybody’s Darling | A cruel person had three best friends at the same time |
+| Changed Their Mind | A stubborn person became best friends with somebody who was once their nemesis |
+| Made Up Their Mind | A fickle person stayed married to the same person for ten years |
+| Asked Too Many Questions | A zealous person reached level 20 in Lore, the skill of scholars |
+| Fine, I Like It Here | A cynical person had the highest Morale of everybody in the fort, with at least 20 mercs there |
+| Third Time’s the Charm | A chaste person got married for the third time |
+| Sleeps Alone | A lustful person went ten years without a lover |
+| an Honest Living | An honest person reached level 20 in Roguery, the skill of thieves |
+| Believed Every Word | A deceitful person became best friends with an honest one |
+| Never Touched a Drop | A temperate person worked in the Tavern for ten years |
+| Owns Nothing | A greedy person went ten years without ever being given a relic |
+| the Day Off | A diligent person was knocked out in every fight of a Nightmare quest, and the squad still won |
+| Taught the Teacher | Gave a lesson to the person who once taught them |
+| the Family Trade | Reached level 20 in a skill that their own mother or father taught them |
+| Beat You to It | Reached level 21 in a skill before their nemesis, who has the same skill |
+| Two of a Kind | Reached level 21 in the same skill as their husband or wife |
+| Overqualified | Reached level 20 in one skill, then worked a whole year in a job that uses their worst one |
+| It’s Nothing | Worked every week for a year with the same 5★ injury, without a day in bed |
+| Heal Thyself | The fort’s own doctor had three injuries at the same time |
+| the Hungry Cook | The fort’s only cook went two weeks without food |
+| Not One Enemy | Lived in the fort for ten years, with at least 30 others, and never had a rival |
+| the Whole Clan | Had five members of their own family in the fort at the same time |
+| the Last of the First | Is the only one left of everybody who was here in the first year |
+| the Hundredth | Was the hundredth person ever to join the company |
+| Front Page | Was the top story of the fort’s newspaper three weeks in a row |
+| Made for Them | Holds a Mythic relic, and every single bonus on it is one they can use |
+| Stay This Time | Won over a captive who had already run away twice |
+| Left the Gate Open | Two thralls ran away in the same week while this merc was the only one watching them |
+| the Long Way Round | Was a thrall for ten years, and then became a merc |
+| the Open Door | A thrall stayed for a whole year in which nobody at all was watching the thralls |
+| the Treasure Keeper | A thrall was given a Mythic relic to hold |
+| Passed It On | A thrall taught another thrall until they reached level 20 |

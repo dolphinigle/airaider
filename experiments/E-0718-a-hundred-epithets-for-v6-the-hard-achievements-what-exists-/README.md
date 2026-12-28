@@ -33,6 +33,10 @@ Rules read for it: boss types and their looks (enemy-types.md), traits, backgrou
 
 Jack of All Trades (six skills at level 18): 4,696 XP a skill, about 14 weeks of lessons under a level 20 trainer, but only where the stars allow it. A 1★ skill's cap is level 12 and XP past it falls to a tenth, then a thirtieth and on, so its way to 18 never ends; each of the six needs about 3.5★ or more, raised with items. Asked: would four skills do?
 
+**Round 2, answered in point 3346:** the Show-Off, Never Sat Down and Nothing Left to Learn picked, the last with a level 20 skill; a new one from the designer, a weaker skill at level 20 before the best one (the Wrong Talent, *Claude's name*). The rest was not *earned*: what is pure chance and out of the player's hands gives no epithet. The backgrounds against enemies wait for a few new backgrounds. Each skill's mastery counts by itself, so 54 + 38 backgrounds = 92.
+
+**Round 3, waits for the designer** (`table/new3.py`): 12 more, each one something the player can work towards.
+
 ## Next
 
 The picks; then epithets.md, the Guild Hall's bonus (full at 10 today), the names with the AI off, and the events (FT-163).
