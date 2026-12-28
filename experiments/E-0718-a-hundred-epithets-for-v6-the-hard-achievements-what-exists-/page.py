@@ -17,8 +17,9 @@ for l in open(R+'/docs/design/achievement-ideas.md').read().split('\n'):
     if l.startswith('## '): g=l[3:]
     c=[x.strip() for x in l.strip('|').split('|')]
     if l.startswith('| ') and c[0]!='Name' and len(c)==2: old.append([g,c[0],c[1]])
-new=[['Against their own nature','18 of the 24 personalities have one. Here are ideas for the other six, without skill checks. One each is enough.','',[[g,n,d,w,False] for g,n,d,w in m3.NEW]]]
-life=[[b,e,n,d] for b,e,n,d in m.OLD_LIFE]
+sp=importlib.util.spec_from_file_location('n8',H+'/table/new8.py');m8=importlib.util.module_from_spec(sp);sp.loader.exec_module(m8)
+life=[[f'{b}<br> against {e}',n,d,'m' if b=='Freed Thrall' else '',False] for b,e,n,d in m8.ROWS]
+new=[['Old lives against monsters','One for each of the 39 backgrounds, each on a Nightmare quest. All 36 kinds of enemy are used; the Skeletons, the Bandits and the Orc Horde come twice.','',life],['Against their own nature','18 of the 24 personalities have one. Here are ideas for the other six, without skill checks. One each is enough.','',[[g,n,d,w,False] for g,n,d,w in m3.NEW]]]
 N=sum(not x[4] for g in new for x in g[3]);names=[x[1] for a in new for x in a[3]]
 taken={o[1].lower() for o in old}
 print('new',N,'have',len(have),'old',len(old),'| same name:',[n for n in names if n.lower() in taken or names.count(n)>1],'| long:',[x[1] for a in new for x in a[3] if len(x[2])>125])
@@ -28,5 +29,5 @@ nick={s['id']:s['nick'] for v in F.values() for s in (v if isinstance(v,list) el
 src=R+'/experiments/E-0553-the-event-list-from-scratch-4-000-events-dealt-by-place-tone/raw/epithets/page/p/'
 for p,_ in P: shutil.copy(src+p+'.jpg',out)
 pics=''.join(f'<figure><img src="{p}.jpg" alt=""><figcaption><b>“{nick.get(p,"")}”</b> {t}</figcaption></figure>' for p,t in P)
-T=open(H+'/page.html').read().replace('/*DATA*/',f'const HAVE={json.dumps(have,ensure_ascii=False)},NEW={json.dumps(new,ensure_ascii=False)},OLD={json.dumps(old,ensure_ascii=False)},LIFE={json.dumps(life,ensure_ascii=False)};').replace('<!--PICS-->',pics).replace('{N}',str(N)).replace('{O}',str(len(old)))
+T=open(H+'/page.html').read().replace('/*DATA*/',f'const HAVE={json.dumps(have,ensure_ascii=False)},NEW={json.dumps(new,ensure_ascii=False)},OLD={json.dumps(old,ensure_ascii=False)};').replace('<!--PICS-->',pics).replace('{N}',str(N)).replace('{O}',str(len(old)))
 open(out+'/index.html','w').write(T)
