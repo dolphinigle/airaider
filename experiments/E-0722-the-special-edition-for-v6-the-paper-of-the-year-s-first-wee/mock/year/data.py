@@ -43,4 +43,5 @@ N = [[('Odo', 'reached level 2')], [('Hesk', 'injured 2'), ('Odo', 'learned Nego
   [('Maren', 'reached level 7'), ('Gurda', 'learned Cooking')], [('Maren', 'injured 3'), ('Hesk', 'reached level 7')]]
 # each week's quest: 1 easy, 2 medium, 3 hard (its headline is as large as a story of that many stars)
 DIF = [1, 1, 2, 2, 2, 2, 2, 3, 3, 0, 3]
-
+# the skill whose icon stands beside a new level (point 3489)
+MAIN = dict(Odo='leadership', Tamsin='ranged', Kessa='athletics', Maren='spirit', Vorn='smithing', Hesk='melee', Rusk='survival')

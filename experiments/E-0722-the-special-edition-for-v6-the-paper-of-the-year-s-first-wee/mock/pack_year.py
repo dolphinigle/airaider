@@ -38,6 +38,12 @@ def room(l):
 def ink(src, box, dst, w):   # a woodcut cut out of its sheet: the ink stays, the white goes; the paper shows through
     im = Image.open(src).convert('L').crop(box).point(lambda v: 0 if v > 225 else min(255, round((225 - v) * 1.45))); bb = im.point(lambda v: 255 if v > 60 else 0).getbbox(); im = im.crop(bb); im = im.resize((w, round(w * im.height / im.width)), Image.LANCZOS)
     o = Image.new('RGBA', im.size, (62, 40, 22, 255)); o.putalpha(im); o.save(O + 'i/' + dst + '.webp', quality=88, method=4)
+def loose(box, dst, r, paper):   # a coloured piece cut off its white sheet: the white round it goes, its edge fades by its own ink; an emblem's inner white becomes the paper's
+    from PIL import ImageDraw, ImageFilter, ImageChops
+    im = Image.open('raw/pics/ribbon-pieces.png').convert('RGB').crop(box); W, Hh = im.size; low = Image.merge('RGB', [im.getchannel('B')] * 3).point(lambda v: 255 if v > 236 else 0); ImageDraw.floodfill(low, (0, 0), (255, 0, 0)); out = Image.new('L', im.size); out.putdata([255 if p == (255, 0, 0) else 0 for p in low.getdata()])
+    ink = im.convert('L').point(lambda v: min(255, round((255 - v) * 1.3))); near = out.filter(ImageFilter.MaxFilter(5)); al = Image.composite(ink, Image.new('L', im.size, 255), near); al = Image.composite(Image.new('L', im.size, 0), al, out)
+    if paper: im = ImageChops.multiply(im, Image.new('RGB', im.size, (245, 234, 208)))
+    im.putalpha(al); im = im.crop(al.getbbox()); im.resize((round(im.width * r), round(im.height * r)), Image.LANCZOS).save(O + 'i/' + dst + '.webp', quality=90, method=4); return im.size
 def small(src, dst, h):
     if os.path.exists(dst): return
     im = Image.open(src).convert('RGBA'); im = im.crop(im.getchannel('A').point(lambda v: 255 if v > 30 else 0).getbbox()); im.resize((round(im.width * h / im.height), h), Image.LANCZOS).save(dst, quality=84, method=4)
@@ -52,8 +58,10 @@ def spr(a):
     im = Image.open(f'{UN}{D.U[w]}-{p}.webp').convert('RGBA'); im = im.crop(im.getchannel('A').point(lambda v: 255 if v > 30 else 0).getbbox()); r = 420 / im.height; im.resize((round(im.width * r), 420), Image.LANCZOS).save(f, quality=84, method=4)
 with TP(3) as p: list(p.map(pic, shots)); list(p.map(spr, cast)); list(p.map(room, rooms)); list(p.map(lambda f: small(f'{UN}foes/arch/{f}-idle.webp', f'{O}i/f-{f}.webp', 300), ff)); 0
 im = Image.open(glob.glob('../E-0711-*')[0] + '/raw/page/i/northerner-woman--thrall-roguery-2.webp').convert('RGBA').crop((36, 6, 214, 368)); im = im.crop(im.getchannel('A').point(lambda v: 255 if v > 30 else 0).getbbox()); im.save(O + 'i/s-thrall-idle.webp', quality=90, method=4)   # the sheet's first figure
-SK.add('roguery')
+SK |= {'roguery', *D.MAIN.values()}
 for k in SK: shutil.copy(glob.glob('../E-0711-*')[0] + f'/raw/page/i/sk-{k}.webp', O + 'i/')
+print('ribbon', loose((90, 45, 1446, 270), 'rib', .6, 0))
+for k, b in dict(injured=(80, 332, 382, 576), healed=(382, 332, 734, 576), level=(734, 332, 1134, 576), learned=(1134, 332, 1500, 576), hired=(146, 656, 565, 976), made=(565, 656, 940, 976), sold=(940, 656, 1404, 976)).items(): loose(b, 'm-' + k, .55, 1)
 for i, k in [(4, 'goods')]: x, y = i % 3, i // 3; ink('raw/pics/notice-scenes.png', ((0, 484, 1020)[x], y * 512, (484, 1020, 1536)[x], y * 512 + 512), 'w-' + k, 440)
 ink('raw/pics/frame-woodcut.png', (0, 0, 1122, 1402), 'frame', 700)
 if os.path.exists('raw/pics/season-strips.png'):
@@ -68,6 +76,6 @@ for r in {r for q in D.Q for x in q for r in x[-1]} | {'gold'}:
 for n, f in (('front', 'front-3m'), ('raid', 'raid-2m')):
     if os.path.exists(f'raw/pics/{f}.png'): Image.open(f'raw/pics/{f}.png').convert('RGB').save(f'{O}i/{n}.webp', quality=90, method=4)
 shutil.copy(glob.glob('../E-0720-*')[0] + '/raw/look/mw.woff2', O)
-open(O + 'data.js', 'w').write('window.Y=' + json.dumps(dict(w=Y, p=D.PEOPLE, p2=D.PEOPLE2, n=D.NUM), ensure_ascii=False) + ';')
+open(O + 'data.js', 'w').write('window.Y=' + json.dumps(dict(w=Y, p=D.PEOPLE, p2=D.PEOPLE2, sk=D.MAIN, n=D.NUM), ensure_ascii=False) + ';')
 for f in ('index.html', 'style.css', 'game.js'): shutil.copy('mock/year/' + f, O)
 print(len(shots), 'pictures', len(cast), 'figures', sum(os.path.getsize(O + 'i/' + f) for f in os.listdir(O + 'i')) >> 10, 'KB')
