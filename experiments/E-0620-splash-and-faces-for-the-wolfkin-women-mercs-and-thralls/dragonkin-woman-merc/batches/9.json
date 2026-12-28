@@ -192,22 +192,23 @@
  },
  {
   "id": "two-handed-graceful-3",
-  "plan": "Hauling a dangling merchant up over the cliff edge",
-  "kind": "movement",
-  "shape": "haul or carry",
+  "plan": "So that is what that rune does",
+  "kind": "attitude",
+  "shape": "power stance",
   "low": false,
   "eyes": "viewer",
-  "pose": "She heaves a dangling merchant up a cliff with one arm, hanging onto her wedged longsword, a wry half-smile, eyes on the viewer.",
-  "place": "On a cold, clear afternoon, on a narrow cliff path over a deep gorge.",
-  "out": "worn-grey cloth arming wraps bound close from neck to hips with lichen-yellow patches, one dried-rose leather sleeve, one bare arm, close grey hose with yellow knee cords, a narrow dried-rose belt, laced climbing boots",
-  "kit": "a plain, well-used two-handed longsword with a worn grip",
-  "look": "weathered tan skin, uneven brown hair hacked off at the shoulders, alert yellow slit-pupilled eyes, thick straight brows, short rough stone-grey horns, a faint grey touch of scales on one forearm",
+  "pose": "She shrugs with her glowing longsword across her shoulders as boulders float up around her, smiling wryly at the viewer.",
+  "place": "On a windy afternoon, on a rocky mountain pasture with startled goats.",
+  "out": "worn-grey cloth wraps bound close from neck to hips, one full dried-rose leather sleeve with glowing lichen-green runes, one grey steel shoulder plate, close grey hose, a narrow dried-rose belt, laced climbing boots",
+  "kit": "a long narrow two-handed longsword with glowing lichen-green runes",
+  "look": "weathered tan skin, uneven brown hair hacked off at the shoulders, yellow slit-pupilled eyes, short thick stone-rough grey horns, green runes painted on her bare arm",
   "faces": [
-   "scarf to chin, one brow up",
-   "deadpan mouth, eyes crinkled with mirth",
-   "hard squint, lip corners down",
-   "frosted brows jumping, cheeks blown out"
-  ]
+   "alert, narrowed yellow eyes",
+   "a wry half-smile",
+   "dry scowl, chapped lips tight",
+   "a slow, puzzled blink"
+  ],
+  "ears": ""
  },
  {
   "id": "unarmed-4",

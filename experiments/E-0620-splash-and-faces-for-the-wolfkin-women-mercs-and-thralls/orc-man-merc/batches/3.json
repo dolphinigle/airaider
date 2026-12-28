@@ -58,22 +58,23 @@
  },
  {
   "id": "elemental-2",
-  "plan": "Mischief-maker hurls a steaming mud ball",
+  "plan": "Surfing his own accidental wave of hot mud",
   "kind": "movement",
-  "shape": "throw",
+  "shape": "cast",
   "low": false,
   "eyes": "viewer",
-  "pose": "He twists his whole body to hurl a steaming mud ball, splatter and sparks trailing, grinning crookedly with his eyes on the viewer.",
-  "place": "At noon, after rain, in a puddled barracks yard hung with clean white laundry.",
-  "out": "a bright cyan linen shirt torn off at the ribs with one long loose sleeve and one bare arm, bare abs, knotted rope belt, loose mud-brown trousers with spark-red patches, brown ankle boots",
-  "kit": "a dripping mud ball wrapped in white steam and red sparks",
-  "look": "warm clay-brown skin, jagged chin-length teal hair with dark roots, bright cyan eyes, crooked nose, short uneven tusks, iron rings in both ears",
+  "pose": "He surfs a great wave of steaming hot mud, lightning crackling in one hand, grinning as if he meant it, eyes on the viewer.",
+  "place": "On a sunny market day, down a steep cobbled street in an old hill town.",
+  "out": "a storm-violet wizard's robe with lightning-yellow zigzag trim, burnt wide open over his bare chest and abs, one wide sleeve whole, the other scorched away at the shoulder, hem charred at the knees, a knotted rope belt, loose mud-splashed brown trousers, scuffed ankle boots",
+  "kit": "a ball of yellow lightning melting into hot mud and steam",
+  "look": "warm clay-brown skin, jagged chin-length teal hair with dark roots and smoking singed ends, bright cyan eyes, short uneven tusks, small iron rings in pointed ears",
   "faces": [
-   "a lazy, plotting smirk",
-   "a crooked, mud-flecked cackle",
-   "a hot, steaming scowl",
-   "a caught-in-the-act grimace"
-  ]
+   "one eyebrow up, looking innocent",
+   "a wide, crooked, tusky grin",
+   "scowling, singed hair sparking",
+   "cyan eyes huge, soot-faced"
+  ],
+  "ears": ""
  },
  {
   "id": "faith-3",

@@ -4,9 +4,9 @@
   "group": "polearm",
   "job": "Polearm (Melee fighting style)",
   "id": "polearm-1",
-  "name": "Catkin halberd gate guard",
+  "name": "Catkin humming rune knight",
   "archetypeFamily": "gentle giant",
-  "twist": "A massive, peaceful catkin gate guard who pushes attackers back gently with his great halberd.",
+  "twist": "A massive, peaceful catkin rune knight who hums to the warm runes on his arms and halberd until they push enemies back.",
   "personality": "peaceful, patient, protective, soft-spoken",
   "expression": "a small, sleepy, kind smile",
   "face": "an adult snow leopard's face with dark smoke-grey fur and large charcoal rosettes, a cream muzzle, small rounded ears, a dusky-pink nose, heavy brows and soft hazel eyes; short sleek fur over his crown, no head hair",
@@ -16,8 +16,8 @@
   "heightCm": 192,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "full plate, gate guard's round olive plate with bell-shaped hip plates",
-  "clothes": "smooth olive-green enamelled full plate covering him from neck to foot, a great rounded breastplate and three deep belly plates curving over his broad chest and belly, big domed shoulder plates, thick round arm plates with mitten gauntlets, wide bell-shaped hip plates, rounded thigh and knee plates and broad plated boots, warm-cream quilting puffing out at every joint, a chunky dusty-coral knitted scarf tucked around the neck, head bare",
+  "clothingSubtype": "full plate, rounded olive plate with rune-lit arms",
+  "clothes": "smooth olive-green enamelled full plate, a great rounded breastplate and three deep belly plates curving over his broad chest and belly, big domed shoulder plates, thick round arm plates with large rounded runes glowing soft coral from shoulder to wrist, mitten gauntlets, wide rounded hip plates, broad plated boots, warm-cream quilting puffing out at every joint, a chunky cream knitted scarf around the neck, head bare",
   "palette": [
    [
     "olive green",
@@ -28,12 +28,12 @@
     "#f5e7c9"
    ],
    [
-    "dusty coral",
-    "#d98a78"
+    "rune coral",
+    "#ff8f6b"
    ]
   ],
-  "kit": "a great halberd with a very broad, blunt-cornered axe blade, a short top spike and a thick dark oak shaft",
-  "variant": "broad-bladed halberd",
+  "kit": "a great halberd with a very broad, blunt-cornered axe blade bearing coral-glowing runes and a thick dark oak shaft",
+  "variant": "rune-lit broad halberd",
   "work": "nature: digs, plants and waters the vegetable beds at the farm"
  },
  {

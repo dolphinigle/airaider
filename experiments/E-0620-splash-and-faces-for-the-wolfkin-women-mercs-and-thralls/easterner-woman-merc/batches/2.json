@@ -154,22 +154,23 @@
  },
  {
   "id": "polearm-2",
-  "plan": "Pinning a thief's sleeve to the post like a stitch",
-  "kind": "movement",
-  "shape": "thrust",
+  "plan": "Humming a lost soul to sleep on the way home",
+  "kind": "quiet",
+  "shape": "walk",
   "low": false,
   "eyes": "viewer",
-  "pose": "She lunges, her naginata pinning a startled burglar's sleeve to a wooden post, smiling gently, her face turned to the viewer, eyes on the viewer.",
-  "place": "On a rainy evening, in the earthen-floored entrance hall of an old country house.",
-  "out": "a pale apricot cotton kimono closed at the crossed collar, wisteria flowers at the sleeve hems, sleeves tied back with wisteria-purple cords, long pleated dark tea-green hakama falling to the ankles, flat wisteria sash, white split-toed socks, straw sandals",
-  "kit": "a curved-bladed naginata, dark green shaft, wisteria silk tassel",
-  "look": "fair skin, smooth oval face, glossy black hair, long and straight, parted in the centre and tied low with a white ribbon, soft dark almond eyes, long lashes",
+  "pose": "She walks humming, cradling a tiny glowing soul against her chest, lantern swinging from her shouldered scythe, smiling softly at the viewer.",
+  "place": "On a still, snowy night, on a mountain path between tall cedars.",
+  "out": "a black silk travelling hood over hair and shoulders, a long-sleeved mist-grey kimono closed to the neck with white spider lilies, long pleated blue-black hakama, an apricot sash, white split-toed socks, straw sandals",
+  "kit": "a slender black-lacquered scythe, a white paper lantern glowing apricot",
+  "look": "fair skin, smooth oval face, long straight glossy black hair parted in the centre and tied low with a white ribbon, dark almond eyes",
   "faces": [
+   "a gentle, steady gaze",
    "a soft, closed-lipped smile",
-   "a tender smile, eyes crinkling",
-   "gently scolding frown, lips firm",
-   "lips parted, lashes fluttering wide"
-  ]
+   "quiet, disappointed frown",
+   "a sleeve-hushed little gasp"
+  ],
+  "ears": ""
  },
  {
   "id": "single-weapon-3",

@@ -113,9 +113,9 @@
   "group": "dark",
   "job": "Dark (Magic fighting style)",
   "id": "dark-4",
-  "name": "Dragonkin shadow-bubble performer",
+  "name": "Dragonkin toad-bubble blue mage",
   "archetypeFamily": "airhead",
-  "twist": "A cheerful, scatterbrained dragonkin who blows bubbles of soft shadow and waves at whoever falls asleep.",
+  "twist": "A scatterbrained dragonkin blue mage who learned bubbles from a swamp toad and keeps forgetting which monster taught her the rest.",
   "personality": "cheerful, scatterbrained, friendly, trusting",
   "expression": "a bright, open-mouthed smile with a dreamy gaze",
   "face": "a pretty, soft-featured adult face with fair skin, rosy cheeks, a small upturned nose and glossy full lips; large, long-lashed yellow eyes with star-like glints; long, loose, bouncy midnight-blue curls with a side-swept fringe; smooth pale-cream horns curved like two crescent moons; dangling star earrings",
@@ -124,24 +124,24 @@
   "mark": "",
   "heightCm": 169,
   "clothingFamily": "skintight",
-  "clothingSubtype": "strapless side-laced leotard with a sheer train",
-  "clothes": "a strapless high-cut dusky pink satin leotard with a boned bodice, sweetheart neckline and star-yellow lacing down both sides, fully opaque, a sheer twilight-teal train falling only behind from a wide yellow satin waist ribbon, long teal gloves, soft pink heeled dance shoes; shoulders and legs bare",
+  "clothingSubtype": "strapless beaded leotard with a short mage's cape",
+  "clothes": "a strapless high-cut sapphire satin leotard with a boned bodice, sweetheart neckline and round pearl beads scattered over it like bubbles, fully opaque; a short toad-green shoulder cape with a big pink bow, a sheer sapphire train falling only behind from the waist, long pink gloves and pink heeled ankle boots; legs bare",
   "palette": [
    [
+    "sapphire",
+    "#1f63d6"
+   ],
+   [
+    "toad green",
+    "#a6cf3f"
+   ],
+   [
     "dusky pink",
-    "#d98fb5"
-   ],
-   [
-    "twilight teal",
-    "#1f5a66"
-   ],
-   [
-    "star yellow",
-    "#fbe98a"
+    "#e58fb8"
    ]
   ],
-  "kit": "a small brass bubble ring on a short handle, with a drift of round, soft bubbles of teal-black shadow",
-  "variant": "shadow bubbles",
+  "kit": "a fat green swamp toad companion, a drift of round teal-black shadow bubbles, and a wobbling puff of dark serpent breath",
+  "variant": "swamp-toad shadow bubbles",
   "work": "Artistry: performs bubble tricks and light dances for the company's evening shows"
  }
 ]

@@ -4,9 +4,9 @@
   "group": "two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style)",
   "id": "two-handed-graceful-1",
-  "name": "Elf greatblade aesthete",
+  "name": "Elf one-stroke sword immortal",
   "archetypeFamily": "aesthete",
-  "twist": "A refined elf swordsman who lives for beauty and fights each duel like a slow dance.",
+  "twist": "A refined elf sword immortal who spent three centuries perfecting one stroke and now lets his pearl-hilted sword dance it alone.",
   "personality": "refined, dreamy, gracious, exacting about beauty",
   "expression": "a soft, admiring half-smile under lowered lashes",
   "face": "fair, smooth skin with a cool rosy tint; pointed ears with small pearl drops; pearl-white hair, long, loose and flowing past the waist; rose-violet eyes with long pale lashes; a fine straight nose, high cheekbones and a full lower lip; an ageless adult face",
@@ -16,24 +16,24 @@
   "heightCm": 184,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "open chest, flowing silk robe",
-  "clothes": "a floor-length pale rose silk robe with wide drifting sleeves, open in front from collar to hem over his bare chest and stomach, held loosely at the waist by looped pearl cords; fitted high-waisted pearl-white trousers; a sea-jade silk lining and sea-jade slippers",
+  "clothingSubtype": "open chest, flowing immortal's silk robes",
+  "clothes": "a floor-length pearl-white silk robe with wide drifting sleeves, open in front from collar to hem over his bare chest and stomach and lined in deep sea-jade; a sheer moon-lilac outer robe slipping from both shoulders; looped pearl cords around the narrow waist, fitted high-waisted white trousers and sea-jade slippers",
   "palette": [
    [
-    "pale rose",
-    "#f3cfd2"
-   ],
-   [
-    "pearl",
+    "pearl white",
     "#f6f1e8"
    ],
    [
-    "sea jade",
-    "#5fa79a"
+    "deep sea jade",
+    "#2f7f74"
+   ],
+   [
+    "moon lilac",
+    "#b8abdc"
    ]
   ],
-  "kit": "a slim curved elven greatblade with a long pearl-inlaid grip and a sea-jade silk tassel",
-  "variant": "curved elven greatblade",
+  "kit": "a slim curved elven greatblade with a long pearl-inlaid hilt and a sea-jade tassel, hovering and turning in the air by itself",
+  "variant": "flying pearl-hilted greatblade",
   "work": "Artistry: plays the harp and dances slow court dances for the evening audience"
  },
  {

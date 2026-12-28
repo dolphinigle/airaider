@@ -1,0 +1,234 @@
+[
+{
+"id": "catkin-man/polearm-1",
+"where": "out",
+"work": "slow halberd lifts without waking a perched sparrow",
+"a": "He holds the coral-runed halberd level at his waist, a sparrow asleep on its blade, humming peacefully.",
+"b": "He raises the level halberd above his head, the sparrow still asleep on its blade, humming peacefully.",
+"other": ""
+},
+{
+"id": "catkin-man/two-handed-graceful-4",
+"where": "station",
+"work": "mock-knighting a kneeling thrall in a bucket helmet",
+"a": "He rests his flame-shaped zweihander on the left shoulder of a kneeling, bucket-helmeted thrall, smiling charmingly.",
+"b": "He lifts the zweihander across to the right shoulder of the cringing, bucket-helmeted thrall, smiling charmingly.",
+"other": "thrall"
+},
+{
+"id": "catkin-man/weapon-and-shield-3",
+"where": "out",
+"work": "holding the line against a swinging sandbag",
+"a": "He braces behind his bronze sun shield and waves his spear at a sandbag swinging in, beaming.",
+"b": "He leans hard into the shield as the sandbag thuds against it, bronze crest shaking, still beaming.",
+"other": ""
+},
+{
+"id": "dragonkin-man/dual-wield-3",
+"where": "station",
+"work": "appraising a thrall's fake horns as a trophy",
+"a": "He stretches a knotted cord along the straw horns tied on a nervous thrall's head, coldly intent.",
+"b": "He lets the cord drop slack and flicks one straw horn crooked, the thrall wincing, coldly unimpressed.",
+"other": "thrall"
+},
+{
+"id": "dragonkin-woman/two-handed-graceful-3",
+"where": "station",
+"work": "turning a thrall into a standing stone",
+"a": "She holds a flat stone above the small pile balanced on a stiff thrall's head, drily amused.",
+"b": "She sets the stone on top of the pile, the thrall's knees buckling beneath it, drily amused.",
+"other": "thrall"
+},
+{
+"id": "easterner-man/two-handed-graceful-1",
+"where": "station",
+"work": "letting the cursed sword listen for a name",
+"a": "He holds the chained black sword upright in its scabbard before a wide-eyed thrall, quietly patient.",
+"b": "He tilts its smoking guard to the thrall's ear, the thrall clamping both hands over his mouth, quietly patient.",
+"other": "thrall"
+},
+{
+"id": "easterner-man/two-handed-graceful-3",
+"where": "station",
+"work": "flying sabre corrects a thrall's sagging horse stance",
+"a": "He points a finger down, his sabre hovering flat beneath the seat of a squatting thrall, sneering.",
+"b": "He flicks the finger up, and the flat of the sabre smacks the yelping thrall's seat higher, smirking.",
+"other": "thrall"
+},
+{
+"id": "easterner-woman/dual-wield-3",
+"where": "station",
+"work": "making a weary thrall applaud every flourish",
+"a": "She crosses her mint-glowing butterfly sabres overhead while a weary thrall holds her palms apart, smug.",
+"b": "She sweeps both sabres wide with a cocked hip as the weary thrall claps, utterly smug.",
+"other": "thrall"
+},
+{
+"id": "easterner-woman/polearm-2",
+"where": "out",
+"work": "rocking a lantern on her scythe like a cradle",
+"a": "She sways left, the paper lantern swinging gently from the tip of her long scythe, humming tenderly.",
+"b": "She sways right, the lantern swinging back beneath the scythe's slender blade, eyes closed, humming tenderly.",
+"other": ""
+},
+{
+"id": "easterner-woman/two-handed-graceful-2",
+"where": "out",
+"work": "silk-sleeve dance in step with her flying sword",
+"a": "She throws one long white sleeve high, her flying sword soaring beside it with coral ribbons streaming, radiant.",
+"b": "She sweeps the white sleeve low, the flying sword dipping beside it with ribbons curling, radiant.",
+"other": ""
+},
+{
+"id": "elf-man/two-handed-graceful-1",
+"where": "out",
+"work": "one perfect stroke through one falling blossom",
+"a": "He raises two fingers, his pearl-hilted sword hovering high above a single falling blossom, dreamy.",
+"b": "He lowers the two fingers, the sword sweeping down by itself and halving the blossom, dreamily pleased.",
+"other": ""
+},
+{
+"id": "elf-man/two-handed-heavy-4",
+"where": "out",
+"work": "recutting a crooked rune on his warhammer",
+"a": "He lifts a tiny mallet above a chisel set on his great warhammer's glowing head, frowning sternly.",
+"b": "He taps the mallet down on the chisel, scarlet sparks hopping from the rune, frowning sternly.",
+"other": ""
+},
+{
+"id": "elf-woman/two-handed-graceful-3",
+"where": "out",
+"work": "tug-of-war with her own disobedient cursed blade",
+"a": "She is yanked forward by the chain as her black zweihander strains towards a straw dummy, scolding furiously.",
+"b": "She leans back on her heels and hauls the straining zweihander in by its chain, proudly defiant.",
+"other": ""
+},
+{
+"id": "northerner-man/two-handed-graceful-4",
+"where": "station",
+"work": "timing a bucket-holding thrall to the last grain",
+"a": "He lifts one warning finger beside a nearly empty hourglass, a trembling thrall holding out two buckets, exacting.",
+"b": "He flips the hourglass over to start again, the thrall sagging between his two buckets, perfectly strict.",
+"other": "thrall"
+},
+{
+"id": "northerner-woman/weapon-and-shield-3",
+"where": "station",
+"work": "waking a dozing thrall with a shield-beat",
+"a": "She lifts her bearded axe high over her blue shield beside a dozing thrall, grinning wildly.",
+"b": "She crashes the axe on the shield, orange runes flaring, the thrall jumping awake, roaring gleefully.",
+"other": "thrall"
+},
+{
+"id": "northerner-woman/weapon-and-shield-4",
+"where": "out",
+"work": "honing her old sabre beside the sun buckler",
+"a": "She sits with the curved sabre across her knees, whetstone resting by its tarnished guard, weary.",
+"b": "She slides the whetstone all the way to the sabre's tip, bending low over it, sadly thoughtful.",
+"other": ""
+},
+{
+"id": "orc-man/two-handed-heavy-1",
+"where": "out",
+"work": "waking the ancestors' runes to split a boulder",
+"a": "He raises his huge greatsword overhead, its runes dark, above a waist-high boulder, silently calm.",
+"b": "He brings the greatsword down through the boulder, its runes blazing violet as it splits, silently resolute.",
+"other": ""
+},
+{
+"id": "orc-woman/two-handed-graceful-2",
+"where": "station",
+"work": "raining on a thrall from her napping cloud",
+"a": "She lounges on her plump floating cloud, palm lifted, a dry thrall standing worried beneath it, drowsy.",
+"b": "She pats the cloud lazily and rain pours from it over the hunched, soaked thrall, contentedly sleepy.",
+"other": "thrall"
+},
+{
+"id": "southerner-man/single-weapon-4",
+"where": "station",
+"work": "making a thrall walk the plank above a washtub",
+"a": "He points his boarding sabre at a thrall teetering on a short plank above a washtub, grinning.",
+"b": "He stamps on the plank's near end, the thrall flapping his arms above the washtub, laughing slyly.",
+"other": "thrall"
+},
+{
+"id": "southerner-man/two-handed-graceful-3",
+"where": "station",
+"work": "a cup game that the thrall never wins",
+"a": "He lifts the left of two cups, nothing under it, scythe on his shoulder, the thrall hopeful, amused.",
+"b": "He lifts the right cup instead, nothing there either, the thrall clutching his hair, softly amused.",
+"other": "thrall"
+},
+{
+"id": "westerner-man/dual-wield-1",
+"where": "out",
+"work": "snuffing two candles blindfolded with twin blades",
+"a": "He stands blindfolded between two lit candles on tall stands, curved blades crossed at his chest, listening.",
+"b": "He snaps both blades outward, snuffing the two candles at once in curls of smoke, silently composed.",
+"other": ""
+},
+{
+"id": "westerner-man/two-handed-graceful-3",
+"where": "station",
+"work": "teaching a thrall to bow with a teacup",
+"a": "He stands tall with his scythe, fingers on his black hood, facing a thrall balancing a teacup, courteous.",
+"b": "He lifts the hood and bows deeply, the thrall bowing too as the teacup tips off his head, kindly.",
+"other": "thrall"
+},
+{
+"id": "westerner-woman/weapon-and-shield-3",
+"where": "station",
+"work": "conducting a thrall's trumpet fanfare for herself",
+"a": "She raises her rosebud mace like a baton, a nervous thrall lifting a dented trumpet, chin high, haughty.",
+"b": "She sweeps the mace down as the red-cheeked thrall blows the dented trumpet hard, haughtily displeased.",
+"other": "thrall"
+},
+{
+"id": "wolfkin-man/weapon-and-shield-3",
+"where": "out",
+"work": "playing the legendary last stand between two rocks",
+"a": "He crouches between two boulders behind his blue mountain shield, slim spear drawn back, starry-eyed.",
+"b": "He thrusts the spear far out over the shield's rim, still wedged between the boulders, howling proudly.",
+"other": ""
+},
+{
+"id": "wolfkin-man/weapon-and-shield-4",
+"where": "out",
+"work": "flail practice on a smug little clay idol",
+"a": "He whirls his flail overhead behind the dented sun shield, a clay idol smiling on a stump, scowling.",
+"b": "He slams the iron ball down on the stump, the clay idol bursting into shards, grimly satisfied.",
+"other": ""
+},
+{
+"id": "wolfkin-woman/dual-wield-4",
+"where": "out",
+"work": "apologising to a horned dummy while cutting it",
+"a": "She bows her head to a horned straw dummy, ember-edged sickle blades held wide around it, apologetic.",
+"b": "She crosses both blades through the dummy's middle, straw puffing out, ears drooping, terribly sorry.",
+"other": ""
+},
+{
+"id": "wolfkin-woman/single-weapon-2",
+"where": "out",
+"work": "pinning a sparring partner's sleeve to a post",
+"a": "She draws her rapier back, fire curling in her free hand, her sparring partner against a post, wicked.",
+"b": "She lunges and pins her startled sparring partner's loose sleeve to the post, fire flaring, wickedly delighted.",
+"other": "sparring partner"
+},
+{
+"id": "wolfkin-woman/two-handed-heavy-1",
+"where": "out",
+"work": "deep squats under her axe and frozen buckets",
+"a": "She stands straight, great axe across her shoulders, an icy bucket hanging from each end, unflinching.",
+"b": "She sinks into a deep squat beneath the axe, both icy buckets touching the ground, coolly steady.",
+"other": ""
+},
+{
+"id": "southerner-woman/two-handed-graceful-2",
+"where": "out",
+"work": "reaping a straw dummy that threatens her love",
+"a": "She clutches a heart-shaped locket to her chest, scythe drawn back one-handed beside a straw dummy, glaring jealously.",
+"b": "She sweeps the scythe through the dummy's neck, its straw head flying, locket still clutched close, fiercely devoted.",
+"other": ""
+}
+]

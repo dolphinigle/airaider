@@ -1,0 +1,591 @@
+{
+"orc-man/survival-2": {
+"kind": "merc",
+"job": "Survival (work skill)",
+"id": "survival-2",
+"name": "Orc dungeon delver",
+"archetypeFamily": "joker",
+"twist": "A joking orc dungeon delver who wades through flooded crypts with a treasure sack and tells the skeletons his worst jokes.",
+"personality": "funny, easy-going, warm, cheeky",
+"expression": "wide laughing grin, eyes crinkled",
+"face": "bright moss-green skin, broad friendly face with round cheeks and a wide blunt nose, short thick wide-set tusks, laughing green eyes, messy red-brown tuft of hair, wide bushy red-brown sideburns, bare chin, short broad pointed ears",
+"body": "musclegut",
+"bodyText": "big muscles with a big round belly, thick arms, heavy shoulders and strong broad back, bright moss-green skin",
+"mark": "",
+"heightCm": 183,
+"bulge": "large",
+"clothingFamily": "revealing",
+"clothingSubtype": "open hide jerkin over a bare chest, dungeon delver",
+"clothes": "wide-brimmed weathered brown leather hat, a sleeveless brown hide jerkin open over his bare chest and round belly and ending at the waist, a thick coil of rope slung across one shoulder, bare arms with buckled leather bracers, tight marsh-orange breeches rolled above the knee, a brass-studded belt with nothing hanging from it, bare calves and feet",
+"palette": [
+[
+"delver brown",
+"#6e4526"
+],
+[
+"marsh orange",
+"#e87722"
+],
+[
+"treasure gold",
+"#f2c53d"
+]
+],
+"kit": "a bulging treasure sack spilling gold coins and goblets, and a shoulder-high wooden pole with a brass lantern on its hook",
+"variant": "treasure sack, lantern pole",
+"work": "Survival: catches cave fish and frogs in flooded tunnels for the hunting lodge",
+"lowerGarment": "tight marsh-orange breeches rolled above the knee"
+},
+"wolfkin-woman/survival-1": {
+"kind": "merc",
+"job": "Survival (work skill)",
+"id": "survival-1",
+"name": "Wolfkin treasure hunter",
+"archetypeFamily": "onee-san",
+"twist": "A capable, teasing wolfkin treasure hunter who sniffs out buried gold like truffles and packs lunch for the whole expedition.",
+"personality": "warm, teasing, capable, generous",
+"expression": "a warm, knowing smile with laughing eyes",
+"face": "light tan skin, a soft oval adult face with full cheeks, a rounded nose and full lips; laughing brown eyes under thick soft brows; long toffee-brown hair in a thick fishtail braid with loose strands at the temples; upright toffee wolf ears with cream inner fur",
+"body": "voluptuous",
+"bodyText": "tall and full-figured, a very full bust, wide hips, soft strong thighs, smooth light tan skin, a thick toffee wolf tail",
+"mark": "",
+"heightCm": 174,
+"clothingFamily": "non-revealing, body-hugging",
+"clothingSubtype": "laced leather waistcoat and tight breeches, explorer",
+"clothes": "a snug cream linen shirt with sleeves rolled to the elbow, buttoned to the collar under a close-fitting cranberry leather waistcoat laced at the front, tight fawn riding breeches that follow her hips, a wide tool belt with brush, small pick and rolled map, a cranberry kerchief tied over her hair behind the wolf ears, tall brown lace-up boots",
+"palette": [
+[
+"cranberry",
+"#a32a3e"
+],
+[
+"fawn",
+"#c79a63"
+],
+[
+"cream linen",
+"#f3e8cf"
+]
+],
+"kit": "a short narrow-bladed digging spade with a wooden handle, and a lidded wicker basket holding bread, cheese and a jewelled gold goblet",
+"variant": "digging spade, expedition basket",
+"work": "Survival: leads foraging trips and digs up truffles and wild roots for the camp's stores"
+},
+"easterner-woman/survival-4": {
+"kind": "merc",
+"job": "Survival (work skill)",
+"id": "survival-4",
+"name": "Chinese vault treasure hunter",
+"archetypeFamily": "trickster",
+"twist": "A grinning Chinese treasure hunter who fishes jewels out of trapped vaults with a rope and hook and never touches the floor.",
+"personality": "sly, playful, confident, quick-witted",
+"expression": "a crooked, teasing grin with one raised brow",
+"face": "a Chinese face, an adult woman with sun-tanned skin, a lively diamond-shaped face, wide cheekbones, a softly rounded nose, upturned teasing brown eyes, arched brows and a wide, full-lipped mouth; black hair in a messy braid to the waist, with loose damp strands around her face and a carp-orange cord at its end",
+"body": "curvy",
+"bodyText": "an hourglass figure with a full bust, a trim waist and round hips, toned arms, tanned shoulders, sides and belly",
+"mark": "",
+"heightCm": 166,
+"clothingFamily": "revealing",
+"clothingSubtype": "midriff top over full-length trousers, vault climber",
+"clothes": "a sleeveless jade-green silk top with a high collar and knot buttons, cut off below the bust and open at both sides over an ink-black chest wrap, a bare midriff, a carp-orange rope harness buckled around the waist and hips, full-length ink-black trousers bound close from knee to ankle, black fingerless gloves and soft split-toed climbing shoes",
+"palette": [
+[
+"vault jade",
+"#1fa37a"
+],
+[
+"ink black",
+"#1c2130"
+],
+[
+"carp orange",
+"#ff8438"
+]
+],
+"kit": "a long orange silk rope with a three-pronged bronze hook, a roll of slim lockpicks and a small pouch of bright jewels",
+"variant": "rope and grappling hook",
+"work": "Survival: catches river fish with line and hook for the camp's kitchen",
+"heritage": "chinese",
+"skin": "tanned",
+"dress": "eastern"
+},
+"catkin-man/weapon-and-shield-3": {
+"kind": "merc",
+"job": "Weapon and shield (Melee fighting style)",
+"id": "weapon-and-shield-3",
+"name": "Catkin bronze-crested hoplite",
+"archetypeFamily": "golden himbo",
+"twist": "A beaming, simple catkin hoplite who loves his bronze crested helmet, holds the line perfectly and waves to the enemy phalanx.",
+"personality": "cheerful, simple, friendly, brave",
+"expression": "a wide, beaming open smile",
+"face": "a handsome snow leopard face with warm white fur and soft brown rosettes, a pure white muzzle, a pink nose, short curly sandy hair growing out of his crown fur between small round ears, cheerful green eyes, fluffy cheeks and a strong chin",
+"body": "bara",
+"bodyText": "bara furry build, very broad shoulders, big round pecs and sculpted abs, warm white fur with soft brown rosettes, a pure white furry chest, a very thick, long spotted tail",
+"mark": "",
+"heightCm": 187,
+"bulge": "large",
+"clothingFamily": "revealing",
+"clothingSubtype": "bare chest with hoplite helmet, cloak and greaves",
+"clothes": "a polished bronze open-faced helmet with a short bright red horsehair crest and gaps for his round ears, a bare furry chest crossed by one brown leather strap, a cheerful red cloak pinned at the shoulders and hanging only down his back, tight white wool breeches, a plain bronze-buckled belt with nothing hanging from it, bronze bracers, tall bronze greaves and leather sandals",
+"palette": [
+[
+"sun bronze",
+"#c78a3b"
+],
+[
+"white",
+"#fffdf5"
+],
+[
+"cheerful red",
+"#e6392f"
+]
+],
+"kit": "a long ash spear with a leaf-shaped bronze head and a large round bronze shield with a raised sun",
+"variant": "long spear, great round shield",
+"work": "athletics: chops firewood and stacks heavy logs in the Work Yard",
+"lowerGarment": "tight white wool breeches"
+},
+"wolfkin-man/weapon-and-shield-3": {
+"kind": "merc",
+"job": "Weapon and shield (Melee fighting style)",
+"id": "weapon-and-shield-3",
+"name": "Wolfkin mountain-pass hoplite",
+"archetypeFamily": "hero worshipper",
+"twist": "A starry-eyed wolfkin hoplite who knows every legend of the last stand at the pass and longs to hold one himself.",
+"personality": "cocky, starstruck, enthusiastic, talkative",
+"expression": "borrowed cocky smirk, bright starstruck eyes",
+"face": "a sleek, handsome young adult German shepherd's face, lean and well proportioned, with red-tan fur and a dark muzzle, short sleek fur over his crown, no head hair, a slim laurel-green circlet of leaves, tall upright pointed black ears with a bronze hoop in the right one, vivid violet eyes, a long straight muzzle with one fang showing",
+"body": "hunk",
+"bodyText": "athletic hunk furry build, defined pecs and cut abs, narrow waist, strong thighs, red-tan fur with a black saddle over the back and a tan furry chest and stomach, a German shepherd's long bushy tail",
+"heightCm": 181,
+"bulge": "none",
+"clothingFamily": "armored, light",
+"clothingSubtype": "layered linen cuirass, hoplite",
+"clothes": "a sleeveless cuirass of stiff layered cream linen, closed over chest and belly, with broad tied shoulder flaps and an Aegean-blue key-pattern border, a skirt of blue-edged linen strips to mid-thigh over dark fitted shorts, a dark bronze open-faced helmet with a short blue crest, ear gaps and his laurel circlet around its brow, a bronze armguard, dark bronze greaves and strapped sandals",
+"palette": [
+[
+"Aegean blue",
+"#2b62a8"
+],
+[
+"cream linen",
+"#e9dfc6"
+],
+[
+"dark bronze",
+"#86602f"
+]
+],
+"kit": "a forward-curved single-edged short sword, a slim bronze-headed spear and a round blue shield bearing a bronze mountain pass",
+"variant": "curved short sword, spear, painted round shield",
+"work": "Lore: cares for old battle trophies and guides visitors at the museum",
+"mark": ""
+},
+"westerner-woman/faith-3": {
+"kind": "merc",
+"job": "Faith (Spirit fighting style)",
+"id": "faith-3",
+"name": "European deep-sea cultist",
+"archetypeFamily": "airhead",
+"twist": "A happy, muddled European cultist who once mixed up her prayers, was answered by something beneath the sea and thanks it daily.",
+"personality": "happy, muddled, trusting, kind",
+"expression": "a bright open smile with slightly puzzled eyes",
+"face": "a European face with rosy fair skin, full cheeks over a soft adult jaw, a short rounded nose with a dusting of freckles and a wide smiling mouth; cheerful blue eyes with pale lashes; honey-blonde hair in one loose fluffy braid, with wispy strands escaping around the face",
+"body": "curvy",
+"bodyText": "an hourglass figure, a full bust, a clear waist, round hips and sturdy walker's calves, rosy fair skin with light freckles on the forearms",
+"mark": "",
+"heightCm": 162,
+"clothingFamily": "uniform, plain",
+"clothingSubtype": "hooded cult robe",
+"clothes": "a loose abyss-teal hooded cult robe to mid-calf, its deep hood resting over her honey-blonde hair with the braid falling out in front, wide elbow sleeves lined in seafoam, wavy tentacle shapes embroidered in coral around the hem, a coral rope tied at the waist, a large blue glass eye pendant in a silver shell on her chest, and flat coral sandals",
+"palette": [
+[
+"abyss teal",
+"#0f5a5e"
+],
+[
+"coral",
+"#f28a7c"
+],
+[
+"seafoam",
+"#bfead9"
+]
+],
+"kit": "a curved ritual knife with a pearly shell handle, and a glass eye pendant shining with soft sea-green light and drifting bubbles",
+"variant": "eye pendant, curved ritual knife",
+"work": "Cooking: kneads the bread and ladles out soup in the mess hall",
+"heritage": "european",
+"skin": "fair",
+"dress": "southern"
+},
+"easterner-man/two-handed-graceful-1": {
+"kind": "merc",
+"job": "Two-handed graceful (Melee fighting style)",
+"id": "two-handed-graceful-1",
+"name": "Korean cursed-blade swordsman",
+"archetypeFamily": "stoic warrior",
+"twist": "A quiet Korean swordsman who keeps the whispering black blade chained to his arm sheathed, because it remembers every name it hears.",
+"personality": "quiet, patient, steady, self-controlled",
+"expression": "calm and still, lips closed, a level gaze",
+"face": "a Korean face, fair skin, a strong straight nose, high flat cheekbones, a firm square jaw, single-lidded still dark brown eyes under straight black brows, long black hair loosely tied low with a few strands loose at the temples, clean-shaven",
+"body": "hunk",
+"bodyText": "tall, broad-shouldered muscular build, fair skin, a deep firm chest, strong forearms and large hands",
+"mark": "",
+"heightCm": 184,
+"bulge": "none",
+"clothingFamily": "non-revealing, plain",
+"clothingSubtype": "long Korean overcoat with a chained sword arm",
+"clothes": "a long faded-indigo Korean overcoat with a frayed calf-length hem, crossed at the chest and tied with a long ash-grey ribbon, over a high-collared ash-grey tunic, loose ash trousers bound at the shins with dark cloth, black cloth boots; the right sleeve is tied up above the elbow, and a black iron chain winds over the wrapped forearm to a heavy wrist cuff",
+"palette": [
+[
+"faded indigo",
+"#47557f"
+],
+[
+"ash grey",
+"#c9c6be"
+],
+[
+"iron black",
+"#1f1f26"
+]
+],
+"kit": "a long straight two-handed black sword in a cord-bound black scabbard, its pommel chained to his wrist cuff, thin dark smoke seeping from the guard",
+"variant": "chained black longsword, sheathed",
+"work": "Survival: gathers wild herbs and roots and brings in fish for the camp stores",
+"heritage": "korean",
+"skin": "fair",
+"dress": "eastern"
+},
+"elf-woman/two-handed-graceful-3": {
+"kind": "merc",
+"job": "Two-handed graceful (Melee fighting style)",
+"id": "two-handed-graceful-3",
+"name": "Elf cursed-blade swordswoman",
+"archetypeFamily": "tsundere",
+"twist": "A proud elf swordswoman who insists she mastered the black blade chained to her arm and argues aloud with its whispers.",
+"personality": "proud, prickly, hard-working, secretly caring",
+"expression": "a defiant pout with a faint blush, chin raised",
+"face": "a striking adult elf face with fair skin, freckles across the nose and cheeks, pointed ears that flush pink at the tips, a small upturned nose, a firm pointed chin and strong angled brows; defiant bright green eyes; thick orange-red hair in two long wavy tails tied high with charcoal ribbons, choppy bangs over her forehead",
+"body": "curvy",
+"bodyText": "an hourglass figure, a full bust, a clear waist, round hips, toned thighs and firm forearms, fair skin freckled over the shoulders",
+"mark": "",
+"heightCm": 168,
+"clothingFamily": "military",
+"clothingSubtype": "fitted tailed officer's jacket with one bare chained arm",
+"clothes": "a fitted forest-green officer's jacket with a high collar, two rows of bone buttons and short tails at the back only, its left sleeve full and its right cut away at the shoulder, the bare arm wrapped in bone-white cloth and a tight black chain, a bone sash at the waist, close black breeches, one black glove and polished black knee boots with green cuffs",
+"palette": [
+[
+"forest green",
+"#1f6b45"
+],
+[
+"bone",
+"#eadfc8"
+],
+[
+"black steel",
+"#23222b"
+]
+],
+"kit": "a tall black zweihander with a waved edge and a cracked violet gem in the crossguard, chained from its long grip to her forearm",
+"variant": "chained black waved-edge zweihander",
+"work": "Tailoring: sews and embroiders the company's coats at the needle table"
+},
+"catkin-man/two-handed-graceful-4": {
+"kind": "merc",
+"job": "Two-handed graceful (Melee fighting style)",
+"id": "two-handed-graceful-4",
+"name": "Catkin black panther dark lord",
+"archetypeFamily": "smiling schemer",
+"twist": "A smiling catkin dark lord in spiked black armour who serves as a humble mercenary and kindly remembers who will kneel first.",
+"personality": "polite, calculating, confident, charming, ruthless",
+"expression": "a pleasant closed-mouth smile with narrowed eyes",
+"face": "an adult black panther's face with smooth glossy black fur, a slightly lighter charcoal muzzle, a long elegant jaw, sharp cheekbones, fine dark whiskers and narrow gold eyes; sleek dark violet hair growing out of his crown fur, swept to one side between his neat rounded ears",
+"body": "hunk",
+"bodyText": "tall athletic hunk furry build, square shoulders, a full firm chest and a trim waist, glossy black fur with a charcoal chest, a long sleek black tail",
+"mark": "",
+"heightCm": 188,
+"bulge": "none",
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "spiked black full plate with cape and horned crown",
+"clothes": "slim, elegant full plate in polished black steel, closed to the throat, with tall layered shoulder guards ending in sharp spikes, clawed gauntlets, spiked elbows and knees, thin champagne-gold edging, a low black iron crown with two short curved horns set between his ears, and a heavy black floor-length cape lined in wine-red velvet and fastened with gold clasps",
+"palette": [
+[
+"polished black",
+"#1d1b22"
+],
+[
+"wine red",
+"#8a1c36"
+],
+[
+"champagne gold",
+"#e8cd92"
+]
+],
+"kit": "an elegant black steel zweihander with a long flame-shaped blade, a horned champagne-gold crossguard and a dark red gem in its pommel",
+"variant": "black flame-bladed zweihander",
+"work": "Negotiation: brokers the company's contracts and supply deals with merchants at the trading house"
+},
+"westerner-woman/weapon-and-shield-3": {
+"kind": "merc",
+"job": "Weapon and shield (Melee fighting style)",
+"id": "weapon-and-shield-3",
+"name": "European black-rose dark lord",
+"archetypeFamily": "ojou-sama",
+"twist": "A grand European dark lord who lost her black castle to heroes and demands they return, apologise and be properly announced.",
+"personality": "haughty, elegant, fearless, exacting, commanding",
+"expression": "lifted chin, cool and superior half-smile",
+"face": "a European face, porcelain fair skin with a touch of rose on the cheeks, a slim upturned nose, fine arched brows, full rose lips, haughty blue eyes with long lashes, dark gold hair in long drill ringlets over both shoulders, held back by a slim gold circlet",
+"body": "voluptuous",
+"bodyText": "a stately figure, a very full bust, a drawn-in waist, wide hips, soft strong thighs, smooth porcelain shoulders",
+"mark": "",
+"heightCm": 172,
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "thorned black plate over a battle gown",
+"clothes": "a sculpted black-violet breastplate closed high over the chest and covered in raised thorn spikes, bare shoulders, thorned plate gauntlets to above the elbow, two short black horns rising from her gold circlet, flared petal-shaped hip plates over a vast thorn-rose silk battle gown split in front to mid-thigh, black greaves and heeled sabatons, a heavy violet cape with a high standing collar",
+"palette": [
+[
+"black violet",
+"#35204a"
+],
+[
+"thorn rose",
+"#d4477f"
+],
+[
+"royal gold",
+"#d8b044"
+]
+],
+"kit": "a black spiked mace shaped like a closed rosebud and a mirror-polished dark heater shield with a gold thorn rim",
+"variant": "rosebud mace, dark mirror shield",
+"work": "negotiation: bargains with noble houses over contracts and fees at the trading office",
+"heritage": "european",
+"skin": "fair",
+"dress": "western"
+},
+"southerner-man/single-weapon-4": {
+"kind": "merc",
+"job": "Single weapon (Melee fighting style)",
+"id": "single-weapon-4",
+"name": "Island corsair red mage",
+"archetypeFamily": "sly rogue",
+"twist": "A grinning Island red mage in a feathered hat who sets ships alight, duels their captains and heals them for a fee.",
+"personality": "sly, witty, easy-going, persuasive, daring",
+"expression": "crooked grin, one eye glinting",
+"face": "a Polynesian islander face, sun-tanned skin, one mischievous brown eye and a black patch over the right eye, a broad soft nose, wide high cheekbones, a short dark goatee, long sea-tangled dark brown hair, gold hoops in both ears",
+"body": "hunk",
+"bodyText": "athletic hunk build, sun-tanned chest and flat stomach showing through an open jacket",
+"mark": "eye: black patch over the right eye",
+"heightCm": 180,
+"bulge": "large",
+"clothingFamily": "revealing",
+"clothingSubtype": "open short jacket over a bare chest, red mage",
+"clothes": "a wide mage-red hat with one curling white plume, a waist-length mage-red jacket with rolled cuffs and gold braid, worn open over a bare tanned chest and stomach, a short red cape hanging from one shoulder down his back, tight teal-and-white striped breeches, a rum-brown leather belt with nothing hanging from it, and soft brown boots folded below the knee",
+"palette": [
+[
+"mage red",
+"#d3222c"
+],
+[
+"pirate teal",
+"#067a80"
+],
+[
+"sail white",
+"#f9f8f1"
+]
+],
+"kit": "a fine boarding sabre with a brass shell guard, a small bright flame and a soft green healing glow",
+"variant": "boarding sabre, fire and healing magic",
+"work": "Negotiation: broker at the trading post, haggling over salvaged cargo",
+"heritage": "beach",
+"skin": "tanned",
+"dress": "southern",
+"lowerGarment": "tight teal-and-white striped breeches"
+},
+"wolfkin-woman/single-weapon-2": {
+"kind": "merc",
+"job": "Single weapon (Melee fighting style)",
+"id": "single-weapon-2",
+"name": "Wolfkin rapier red mage",
+"archetypeFamily": "lusty",
+"twist": "A wicked, quick-witted wolfkin red mage who scorches her rivals, pins their sleeves with her rapier and heals them so the duel can go on.",
+"personality": "cruel, fiery, proud, teasing, merciless",
+"expression": "a triumphant smirk under half-lowered eyes",
+"face": "a sharp, beautiful adult face with creamy fair skin, a pointed chin, high fine cheekbones, a small upturned nose and full dark-red lips curled at one corner; glossy black hair in long loose ringlets swept over one shoulder, the other side pinned back with a champagne comb; tall black wolf ears with dark inner fur; heavy-lidded crimson eyes under long black lashes and thin arched brows",
+"body": "voluptuous",
+"bodyText": "a very full bust, a cinched waist, wide hips and soft strong thighs; creamy fair skin on bare shoulders; a long glossy black wolf tail",
+"mark": "",
+"heightCm": 172,
+"clothingFamily": "skintight",
+"clothingSubtype": "laced velvet coat-dress with thigh-high boots, red mage",
+"clothes": "a skin-close garnet velvet coat-dress worn off both shoulders, its boned bodice laced firmly shut with ember-gold cord, long tight sleeves, a narrow skirt split at one side to mid-thigh over opaque black stockings, black thigh-high boots with gold buckles, a black choker, and a broad black hat tilted between her wolf ears with a long ember-gold feather swept backward",
+"palette": [
+[
+"garnet",
+"#8c1238"
+],
+[
+"black",
+"#17141c"
+],
+[
+"ember gold",
+"#f0a13c"
+]
+],
+"kit": "a needle-thin rapier with a swept gold basket hilt, a curl of orange fire and a soft rosy healing light",
+"variant": "needle-thin rapier, fire and healing magic",
+"work": "Roguery: entertains Salon guests as a courtier with sharp, teasing wit"
+},
+"orc-man/elemental-2": {
+"kind": "merc",
+"job": "Elemental (Magic fighting style)",
+"id": "elemental-2",
+"name": "Orc mud-and-lightning wild mage",
+"archetypeFamily": "bad boy",
+"twist": "A mischievous orc wild mage with singed hair who aims for lightning, gets hot mud and swears he meant it.",
+"personality": "mischievous, cocky, rebellious, playful",
+"expression": "a wide, crooked grin with one eyebrow raised",
+"face": "a roguish young adult orc face with warm clay-brown skin, a lean angular jaw, a broad slightly crooked nose and thick dark brows; short sharp tusks, one sitting a little higher than the other; bright cyan eyes; teal-dyed hair cut jagged to the chin with dark roots showing; small iron rings in both pointed ears",
+"body": "hunk",
+"bodyText": "athletic muscular build with firm round shoulders, a defined chest, tight abs and a narrow waist; warm clay-brown skin with a few splashes of drying mud",
+"mark": "",
+"heightCm": 183,
+"bulge": "none",
+"clothingFamily": "revealing",
+"clothingSubtype": "burnt-open wizard's robe, ragged",
+"clothes": "a storm-violet wizard's robe with lightning-yellow zigzag trim, its front burnt wide open over his bare chest and abs, one wide sleeve whole and the other scorched away at the shoulder, the ragged hem charred black at the knees, a knotted rope belt, loose mud-brown trousers splashed with drying mud and scuffed ankle boots; the jagged ends of his teal hair are singed and smoking",
+"palette": [
+[
+"storm violet",
+"#6a45b8"
+],
+[
+"mud brown",
+"#6b5237"
+],
+[
+"lightning yellow",
+"#ffe14a"
+]
+],
+"kit": "a crackling ball of yellow lightning that melts into dripping hot mud and curling white steam",
+"variant": "misfiring lightning, mud and steam",
+"work": "alchemy: boils and stirs the big soap vats in the alchemy workshop"
+},
+"elf-woman/fire-3": {
+"kind": "merc",
+"job": "Fire (Magic fighting style)",
+"id": "fire-3",
+"name": "Elf fireworks wild mage",
+"archetypeFamily": "genki",
+"twist": "An excitable elf wild mage with singed hair whose healing spells burst into fireworks and whose fireworks occasionally heal someone.",
+"personality": "excitable, cheerful, loud, tireless, friendly",
+"expression": "a huge open grin with shining eyes",
+"face": "a lively adult elf face with light tan skin, pointed ears with round yellow earrings, soft full cheeks, a wide mouth, a short upturned nose, thick expressive brows, bright yellow eyes with starry highlights, and magenta hair in a bouncy chin-length curly bob",
+"body": "curvy",
+"bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth light tan skin and a bare midriff",
+"mark": "",
+"heightCm": 162,
+"clothingFamily": "skimpy",
+"clothingSubtype": "bandeau and short skirt under a scorched cropped mage's jacket",
+"clothes": "a cropped healing-mint mage's jacket with flared elbow sleeves, scorched cuffs and small star-shaped burn holes, worn open over a thick smoke-grey laced bandeau, a bare midriff, a short ruffled rocket-pink skirt over snug grey shorts, a wide mint sash with a big bow at the back, bare legs and pink ankle boots with sooty toes; the tips of her magenta curls are singed",
+"palette": [
+[
+"healing mint",
+"#7fe8c0"
+],
+[
+"rocket pink",
+"#f0439b"
+],
+[
+"smoke grey",
+"#5a5563"
+]
+],
+"kit": "a glowing mint healing orb bursting into pink and gold fireworks, with bright sparks scattering in every direction",
+"variant": "healing orb turned to fireworks",
+"work": "Alchemy: mixes lamp oils and bright potions in the alchemy workshop"
+},
+"wolfkin-man/crossbow-3": {
+"kind": "merc",
+"job": "Crossbow (Ranged fighting style)",
+"id": "crossbow-3",
+"name": "Wolfkin witch hunter crossbowman",
+"archetypeFamily": "bishop cynic",
+"twist": "A sharp-tongued wolfkin witch hunter in a tall buckled hat who loudly condemns every witch and quietly smuggles the innocent away.",
+"personality": "sharp-tongued, cynical, shameless, secretly kind",
+"expression": "lopsided sneer with one fang showing, tired amused eyes",
+"face": "a rugged, roguish, handsome adult fox's face, lean and well proportioned, with deep red fur, a tapered cream muzzle, tall pointed black ears, a strong jaw, sharp amber-orange eyes under thick dark brows and a bold, cross-shaped pale scar on the left cheek; coarse black hair growing out of his crown fur and tied back in a rough tail between his ears, a few loose strands along the right cheek",
+"body": "bara",
+"bodyText": "bara furry build, massive chest and shoulders, sculpted abs and thick arms, deep red fur with a cream chest and stomach, a fox's thick red brush with a cream tip",
+"heightCm": 190,
+"bulge": "none",
+"clothingFamily": "armored, light",
+"clothingSubtype": "studded leather under a witch hunter's long coat",
+"clothes": "a tall black hat with a broad brim and a big silver buckle, his pointed ears showing through slits, a long soot-black leather coat with a high collar and short shoulder cape hanging open over a dark teal studded leather jerkin laced shut to the collar, crossed chest straps holding silver bolts and wooden stakes, tight black hide breeches, studded thigh guards and heavy buckled boots",
+"palette": [
+[
+"soot black",
+"#2b2624"
+],
+[
+"dark teal",
+"#1d5f66"
+],
+[
+"buckle silver",
+"#c6ccd2"
+]
+],
+"kit": "a matched pair of silver-fitted hand crossbows, silver-tipped bolts and sharpened wooden stakes in the chest straps",
+"variant": "paired hand crossbows, silver bolts",
+"work": "Negotiation: haggles bounties, ransoms and contract fees",
+"mark": "face scar: bold cross-shaped scar on the left cheek"
+},
+"northerner-woman/firearm-2": {
+"kind": "merc",
+"job": "Firearm (Ranged fighting style)",
+"id": "firearm-2",
+"name": "Slavic winter witch hunter",
+"archetypeFamily": "haunted veteran",
+"twist": "A hollow-eyed Slavic witch hunter who blames one witch for the winter that killed her regiment and saves a silver ball for her.",
+"personality": "quiet, watchful, enduring, dutiful, melancholy",
+"expression": "a tired, distant gaze with closed lips",
+"face": "a Slavic face, a grown woman in her thirties with very pale skin, wide high cheekbones over lean cheeks, a slim straight nose and pale, finely cut lips; deep-set, hollow blue eyes with faint shadows beneath them; limp pale-blond hair, parted at the side, hanging straight to her shoulders",
+"body": "slender",
+"bodyText": "tall and willowy with long legs, a narrow waist and light, wiry muscle; very pale skin with a cold pink tint at the shoulders and knuckles",
+"mark": "",
+"heightCm": 176,
+"clothingFamily": "military",
+"clothingSubtype": "infantry greatcoat with a witch hunter's buckled hat",
+"clothes": "a long frost-white regimental greatcoat, double-breasted with tarnished buttons, belted at the narrow waist and frayed at the calf-length hem, a frostbitten-violet wool scarf loose around her bare throat, a tall slate felt hat with a dull silver buckle and a brim edged in grey fur, violet fingerless gloves, close slate wool trousers, tall grey felt boots, and one silver musket ball hanging on a neck cord",
+"palette": [
+[
+"frost white",
+"#dde3ea"
+],
+[
+"frostbitten violet",
+"#82709c"
+],
+[
+"slate",
+"#363c4b"
+]
+],
+"kit": "a long flintlock musket with a dark worn stock and silver-banded barrel, a leather cartridge box and a small iron lantern",
+"variant": "silver-banded flintlock musket",
+"work": "survival: hunts winter game and brings in meat and hides for the camp stores",
+"heritage": "slavic",
+"skin": "fair",
+"dress": "northern"
+}
+}

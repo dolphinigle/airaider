@@ -229,22 +229,23 @@
  },
  {
   "id": "weapon-and-shield-4",
-  "plan": "Gruff veteran leans on his arrow-riddled shield, unimpressed",
-  "kind": "attitude",
-  "shape": "lean",
+  "plan": "His shield stops a falling god from crushing a pilgrim",
+  "kind": "movement",
+  "shape": "brace or block",
   "low": false,
   "eyes": "viewer",
-  "pose": "He leans heavily on his planted shield, plucking out one of its many arrows with a flat, unimpressed stare at the viewer.",
-  "place": "At overcast midday, in a muddy siege trench shored up with timber.",
-  "out": "a tight quilted brown arming jacket buttoned to the neck with sleeves pushed up, grey steel elbow cups, a wide worn belt with a steel buckle, snug sour-green wool hose, scuffed brown knee boots",
-  "kit": "a battered grey steel kite shield, a flail at his belt",
-  "look": "black-grey fur, grizzled salt-and-pepper muzzle, chest and belly, scruffy cheek ruffs, left eye scarred shut under a pale slash, right eye pale yellow-green, crooked nose",
+  "pose": "He heaves his dented shield up against a toppling god statue, growling and unimpressed, his face and eyes on the viewer.",
+  "place": "On a stormy afternoon, in a crumbling marble temple, a pilgrim cowering behind him.",
+  "out": "a tight quilted rust-brown arming jacket buttoned to the neck, sleeves pushed up, dull gold shoulder and elbow plates, a wide worn belt, sour-green wool hose, dull gold knee plates, scuffed brown boots",
+  "kit": "a dented kite shield with cracked gold sun, a flail",
+  "look": "a wolf with black-grey fur, grizzled salt-and-pepper muzzle, crooked nose, pale yellow-green right eye, left eye scarred shut under a pale slash",
   "faces": [
-   "a flat, unimpressed stare",
-   "a grudging half-smirk",
-   "a gruff, one-eyed scowl",
-   "a disbelieving, raised-brow squint"
-  ]
+   "a flat, one-eyed stare",
+   "a grudging, crooked muzzle twitch",
+   "grizzled lips peeled off fangs",
+   "one eye wide, ears back"
+  ],
+  "ears": ""
  },
  {
   "id": "animal-handling-4",

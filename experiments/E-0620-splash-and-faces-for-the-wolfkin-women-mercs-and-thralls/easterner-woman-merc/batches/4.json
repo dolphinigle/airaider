@@ -58,22 +58,23 @@
  },
  {
   "id": "elemental-3",
-  "plan": "Wringing out a rain cloud like laundry",
-  "kind": "movement",
-  "shape": "work with the hands",
-  "low": false,
+  "plan": "Learning new spells in a heap of sleeping monsters",
+  "kind": "attitude",
+  "shape": "lie",
+  "low": true,
   "eyes": "viewer",
-  "pose": "She wrings a small rain cloud like a wet cloth, water pouring over the lettuces, her sleepy, contented smile turned to the viewer.",
-  "place": "On a warm, hazy afternoon, among lettuce rows beside a thatched farmhouse.",
-  "out": "a loose rain-blue wool wrap top edged in cream fur, crossed over the chest and tied at the waist, wide elbow-length sleeves, a long soft-moss skirt, a braided hide belt with bone beads, cream fur-topped boots",
-  "kit": "a small rain cloud and round mossy stones rolling behind",
-  "look": "light tan skin, round cheeks, full lips, grey-brown eyes under heavy lids, ash-brown hair in long loose waves past the shoulders, one lock with a bone bead",
+  "pose": "She lies against a heap of sleeping monsters, hugging her fluffy one, yawning out mist and bubbles, drowsy eyes on the viewer.",
+  "place": "On a warm, drizzly afternoon, in a mossy hollow of an old forest.",
+  "out": "a loose powder-blue wool wrap top crossed closed in front with an open back, a cream monster-fur stole, a long low slate-blue skirt, a braided hide belt with bone beads and horn tips, moss-green fur-topped boots",
+  "kit": "a round fluffy horned monster, bubbles, floating mossy stones",
+  "look": "light tan skin, round cheeks, ash-brown hair in long loose waves past the shoulders with a bone bead, relaxed grey-brown eyes, full lips",
   "faces": [
-   "a drowsy, half-lidded look",
-   "a slow, sleepy smile",
-   "a grumpy, just-woken squint",
-   "one eye popping open"
-  ]
+   "drowsy, faraway eyes",
+   "a cosy, round-cheeked smile",
+   "a sulky, sleepy huff",
+   "a yawn stopped halfway"
+  ],
+  "ears": ""
  },
  {
   "id": "faith-4",
@@ -400,21 +401,22 @@
  },
  {
   "id": "survival-4",
-  "plan": "Casting her net wide right at us",
+  "plan": "Fishing a giant ruby without touching the floor",
   "kind": "movement",
   "shape": "throw",
   "low": false,
   "eyes": "viewer",
-  "pose": "She twists and hurls her round net so it blooms open toward the viewer, spraying water, with a crooked, teasing grin at the viewer.",
-  "place": "In late golden sun, on a small wooden boat below tall river cliffs.",
-  "out": "a sleeveless carp-orange blouse, high collar, knot buttons, open sides, tied above the waist over a reed-cream chest wrap, bare midriff, long loose deep-blue trousers knotted at the calves, rope belt, sandals",
-  "kit": "a weighted round cast net",
-  "look": "sun-tanned skin, messy waist-length black braid tied with carp-orange cord, damp strands around the face, upturned teasing brown eyes, wide full-lipped mouth",
+  "pose": "She swings in her rope harness above deadly spikes, flinging her hook around a huge ruby, grinning at the viewer.",
+  "place": "In dusty beams of moonlight, in an ancient painted stone vault.",
+  "out": "a sleeveless jade-green silk top with high collar and knot buttons, cut off below the bust, over an ink-black chest wrap, a carp-orange rope harness, full-length ink-black trousers, black fingerless gloves, split-toed climbing shoes",
+  "kit": "an orange silk rope with three-pronged bronze hook, lockpicks",
+  "look": "sun-tanned skin, waist-long messy black braid with loose damp strands and a carp-orange cord, upturned teasing brown eyes, wide full-lipped mouth",
   "faces": [
-   "a crooked, one-brow grin",
-   "a snickering, tongue-out grin",
-   "a cheated, squinting scowl",
-   "a caught-out, frozen grin"
-  ]
+   "sly, sizing-up eyes",
+   "a crooked, teasing grin",
+   "tongue clicked, eyes narrowed",
+   "frozen, holding her breath"
+  ],
+  "ears": ""
  }
 ]

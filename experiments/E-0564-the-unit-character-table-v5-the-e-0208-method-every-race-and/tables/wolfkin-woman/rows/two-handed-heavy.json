@@ -4,9 +4,9 @@
   "group": "two-handed-heavy",
   "job": "Two-handed heavy (Melee fighting style)",
   "id": "two-handed-heavy-1",
-  "name": "Wolfkin winter axe sergeant",
+  "name": "Wolfkin frost-rune knight",
   "archetypeFamily": "kuudere",
-  "twist": "A cool, unflinching wolfkin axe sergeant of a winter regiment who swings a broad bearded great axe.",
+  "twist": "A cool, unflinching wolfkin rune knight whose great axe bears one frost-blue rune for every winter her regiment survived.",
   "personality": "cool, steady, disciplined, quietly protective",
   "expression": "a level, unblinking gaze with a closed, calm mouth",
   "face": "a strong adult face with fair, faintly wind-pinked skin, a firm squared jaw, a straight nose and straight pale brows; long straight platinum-blonde hair tied in a low tail with black cord, a side-swept fringe across the brow; upright pale silver-grey wolf ears; clear ice-blue eyes",
@@ -15,24 +15,24 @@
   "mark": "",
   "heightCm": 178,
   "clothingFamily": "military",
-  "clothingSubtype": "winter regiment greatcoat, fitted",
-  "clothes": "a calf-length ash-grey wool regimental greatcoat cut close at the waist, double-breasted with ice-teal facings and dark buttons, a thick white fur collar and fur cuffs, the skirts split at the back; two black leather belts crossed over the chest; a short grey fur cap with a plain ice-teal badge; fitted black breeches, black gauntlets and tall black boots",
+  "clothingSubtype": "winter regiment greatcoat with rune-lit steel arms",
+  "clothes": "a calf-length ash-grey wool regimental greatcoat cut close at the waist and split at the back, double-breasted with dark buttons, a thick white fur collar, blackened steel shoulder plates and full arm plates buckled over the sleeves, a column of frost-blue runes glowing down each arm, a black steel gorget, a broad black belt, fitted black breeches and tall black boots",
   "palette": [
    [
     "ash grey",
     "#9a9da3"
    ],
    [
-    "black",
+    "black steel",
     "#1e1e22"
    ],
    [
-    "ice teal",
-    "#7fc8c9"
+    "frost blue",
+    "#7fd4ff"
    ]
   ],
-  "kit": "a broad bearded great axe with a black-iron head and a long ash haft bound in black leather",
-  "variant": "bearded great axe",
+  "kit": "a broad bearded great axe, its black-iron head crossed by a row of frost-blue glowing runes, with a long ash haft",
+  "variant": "frost-runed bearded great axe",
   "work": "Athletics: splits and stacks firewood in the Work Yard"
  },
  {

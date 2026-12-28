@@ -96,22 +96,23 @@
  },
  {
   "id": "holy-2",
-  "plan": "shielding everyone from arrows, scolding and blushing",
-  "kind": "movement",
-  "shape": "brace or block",
-  "low": false,
-  "eyes": "away",
-  "pose": "She throws her weight behind a curved barrier of white light as arrows shatter on it, blushing hotly and scolding, eyes turned aside",
-  "place": "At night, in falling ash, in a burning village square with a stone well.",
-  "out": "a knee-length hauberk of silver scales, closed armour shut over chest and belly to a high collar, violet belt and neck bow, white quilted sleeves, silver gauntlets, white breeches and knee boots",
-  "kit": "a radiant winged longsword and a white light barrier",
-  "look": "fair skin, hotly blushing cheeks, bright blonde hair in a high side tail with loose temple strands, blonde wolf ears, upward-tilted violet eyes",
+  "plan": "Caught praying at midnight and absolutely furious about it",
+  "kind": "attitude",
+  "shape": "kneel or crouch",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "She kneels in prayer before her planted longsword, caught, blushing hotly and scowling at the viewer while white light flickers behind her.",
+  "place": "Late at night, in a stone armoury hung with shields, by one small candle.",
+  "out": "a sleeveless thigh-length hauberk of dark tarnished gold scales closed to a high collar, a broad plum leather belt, cream quilted long sleeves, scale gauntlets, a large plum ribbon behind the collar, plum breeches, cream knee boots with dulled gold knee plates",
+  "kit": "a longsword with one gold guard wing snapped, a cracked white-light barrier",
+  "look": "bright blonde hair in a high side tail, loose strands at the temples, upright blonde wolf ears, fair skin, blushing cheeks, indignant violet eyes",
   "faces": [
-   "a pouting, sidelong frown",
-   "a tiny smile, furiously hidden",
-   "a scarlet, shouting scowl",
-   "a crimson, speechless stammer"
-  ]
+   "a huffy sideways frown",
+   "a smile bitten back, cheeks pink",
+   "a snarl with a scarlet blush",
+   "a caught-out gape, ears bolt upright"
+  ],
+  "ears": ""
  },
  {
   "id": "magic-unorthodox-3",

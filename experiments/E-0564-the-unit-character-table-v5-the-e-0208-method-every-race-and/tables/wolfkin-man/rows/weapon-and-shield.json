@@ -78,9 +78,9 @@
   "group": "weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style)",
   "id": "weapon-and-shield-3",
-  "name": "Wolfkin gladiator devotee",
+  "name": "Wolfkin mountain-pass hoplite",
   "archetypeFamily": "hero worshipper",
-  "twist": "A starry-eyed wolfkin who fights with gladius and buckler, just like the gladiator he worships.",
+  "twist": "A starry-eyed wolfkin hoplite who knows every legend of the last stand at the pass and longs to hold one himself.",
   "personality": "cocky, starstruck, enthusiastic, talkative",
   "expression": "borrowed cocky smirk, bright starstruck eyes",
   "face": "a sleek, handsome young adult German shepherd's face, lean and well proportioned, with red-tan fur and a dark muzzle, short sleek fur over his crown, no head hair, a slim laurel-green circlet of leaves, tall upright pointed black ears with a bronze hoop in the right one, vivid violet eyes, a long straight muzzle with one fang showing",
@@ -89,25 +89,25 @@
   "heightCm": 181,
   "bulge": "none",
   "clothingFamily": "armored, light",
-  "clothingSubtype": "boiled-leather muscle cuirass, gladiator",
-  "clothes": "a sleeveless imperial-purple boiled-leather cuirass sculpted with the lines of his chest and abs and edged in bronze, cut low at the neck to show his chest fur, short purple leather strips at the shoulders and a skirt of bronze-tipped leather strips to mid-thigh over dark fitted shorts, one segmented bronze armguard from shoulder to wrist, a laurel-green cloth tied around the other bare bicep, strapped sandals with bronze shin guards",
+  "clothingSubtype": "layered linen cuirass, hoplite",
+  "clothes": "a sleeveless cuirass of stiff layered cream linen, closed over chest and belly, with broad tied shoulder flaps and an Aegean-blue key-pattern border, a skirt of blue-edged linen strips to mid-thigh over dark fitted shorts, a dark bronze open-faced helmet with a short blue crest, ear gaps and his laurel circlet around its brow, a bronze armguard, dark bronze greaves and strapped sandals",
   "palette": [
    [
-    "arena bronze",
-    "#b87a3a"
+    "Aegean blue",
+    "#2b62a8"
    ],
    [
-    "laurel",
-    "#4c8c3c"
+    "cream linen",
+    "#e9dfc6"
    ],
    [
-    "imperial purple",
-    "#6a1f7a"
+    "dark bronze",
+    "#86602f"
    ]
   ],
-  "kit": "a short broad-bladed gladius and a small polished bronze buckler with an embossed laurel wreath",
-  "variant": "gladius, buckler",
-  "work": "Lore: cares for arena trophies and guides visitors at the museum",
+  "kit": "a forward-curved single-edged short sword, a slim bronze-headed spear and a round blue shield bearing a bronze mountain pass",
+  "variant": "curved short sword, spear, painted round shield",
+  "work": "Lore: cares for old battle trophies and guides visitors at the museum",
   "mark": ""
  },
  {
@@ -115,35 +115,35 @@
   "group": "weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style)",
   "id": "weapon-and-shield-4",
-  "name": "Wolfkin dented-shield veteran",
+  "name": "Wolfkin sun-shield veteran",
   "archetypeFamily": "bishop cynic",
-  "twist": "A gruff old wolfkin veteran who complains about everyone and still shields them from every arrow.",
+  "twist": "A gruff old wolfkin fallen paladin who calls every god a liar and still lifts his dented sun shield over strangers.",
   "personality": "gruff, cynical, dry, dependable",
-  "expression": "flat, unimpressed stare, one brow raised",
+  "expression": "a flat, unimpressed stare, one brow raised",
   "face": "a blunt, heavy wolf face with black-grey fur and a grizzled salt-and-pepper muzzle, short coarse fur over his crown, no head hair, the left eye scarred shut under one straight pale slash, the right eye half-lidded and pale yellow-green, a crooked once-broken nose bridge",
   "body": "musclegut",
   "bodyText": "burly musclegut furry build, big muscles with a big round belly, barrel chest, thick forearms, black-grey fur with a grizzled grey belly",
   "heightCm": 186,
   "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "tight arming jacket over the belly",
-  "clothes": "a tight quilted brown arming jacket buttoned to the neck and straining over his broad chest and round belly, sleeves pushed up to thick forearms, a wide worn belt with a dull grey steel buckle slung under the belly, snug sour-green wool hose, scuffed brown knee boots, plain grey steel elbow cups",
+  "clothingSubtype": "tight arming jacket with leftover gold plates",
+  "clothes": "a tight quilted rust-brown arming jacket buttoned to the neck and straining over his broad chest and round belly, dull gold shoulder and elbow plates still buckled on from his old armour, sleeves pushed up to thick forearms, a wide worn belt slung under the belly, snug sour-green wool hose, dull gold knee plates over scuffed brown boots",
   "palette": [
    [
-    "arming brown",
+    "rust brown",
     "#7b4b2a"
    ],
    [
-    "dent grey",
-    "#a9a9a4"
+    "dull gold",
+    "#b08d3c"
    ],
    [
     "sour green",
-    "#a3a83a"
+    "#8f9440"
    ]
   ],
-  "kit": "a battered grey steel kite shield covered in arrow dents and a one-handed flail with a ridged iron ball",
-  "variant": "kite shield, flail",
+  "kit": "a dented kite shield with a cracked, tarnished gold sun and a one-handed flail with a ridged iron ball",
+  "variant": "dented sun shield, flail",
   "work": "Athletics: splits firewood and stacks logs in the Work Yard",
   "mark": "eye: left eye scarred shut under a straight slash"
  }

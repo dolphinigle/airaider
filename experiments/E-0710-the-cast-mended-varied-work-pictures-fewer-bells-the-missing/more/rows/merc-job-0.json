@@ -1,0 +1,590 @@
+{
+"easterner-man/holy-4": {
+"kind": "merc",
+"job": "Holy (Spirit fighting style)",
+"id": "holy-4",
+"name": "Korean oathbroken paladin",
+"archetypeFamily": "loyal retainer",
+"twist": "An ashamed Korean fallen paladin who broke his holy oath to save his queen and still polishes his tarnished gold armour.",
+"personality": "faithful, ashamed, disciplined, modest",
+"expression": "lowered, earnest eyes with a faint, sad smile",
+"face": "a Korean face with fair skin, a square clean-shaven jaw, a straight nose, wide smooth cheekbones and a firm mouth; short neat dark brown hair brushed off the forehead, straight dark brows, devoted deep brown eyes with a soft fold",
+"body": "bara",
+"bodyText": "massive, upright bara build, very broad shoulders, thick chest, sculpted abs, strong neck and heavy arms, fair skin",
+"mark": "",
+"heightCm": 183,
+"bulge": "none",
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "tarnished gold full plate with a frayed half-cape",
+"clothes": "full plate of once-bright gold, now tarnished brown in every groove, a broad breastplate shaped to his chest with a cracked sun disc at its centre, large rounded shoulder plates rubbed bright only where he polishes them, heavy gauntlets and greaves, a faded violet half-cape with a frayed hem hanging from one shoulder, ash-white quilting at the joints, head bare",
+"palette": [
+[
+"tarnished gold",
+"#a8842f"
+],
+[
+"faded violet",
+"#6b5a8e"
+],
+[
+"ash white",
+"#c9cbd0"
+]
+],
+"kit": "a straight knightly longsword with a dulled gilded crossguard, its white-gold light sunk to a dim glow",
+"variant": "dimmed knightly longsword",
+"work": "Leadership: drills new recruits as the company's drill trainer",
+"heritage": "korean",
+"skin": "fair",
+"dress": "western"
+},
+"orc-man/holy-1": {
+"kind": "merc",
+"job": "Holy (Spirit fighting style)",
+"id": "holy-1",
+"name": "Orc crooked-halo paladin",
+"archetypeFamily": "bad boy",
+"twist": "A rebellious orc fallen paladin who wears his cracked halo crooked, grins about his fall and heals whomever the temple refused.",
+"personality": "rebellious, cocky, blunt, secretly caring",
+"expression": "a lazy, insolent grin with one brow raised",
+"face": "moss-green skin, a lean adult face with sharp cheekbones and a strong straight nose, medium tusks with a thin gold ring on the right one, black hair in an undercut slicked back from the brow, insolent gold eyes under angled black brows, clean-shaven, small gold hoops in both pointed ears",
+"body": "bara",
+"bodyText": "massive sculpted build, moss-green skin, heavy chest, hard-cut abs and obliques, wide back, thick arms",
+"mark": "",
+"heightCm": 191,
+"bulge": "none",
+"clothingFamily": "revealing",
+"clothingSubtype": "cutouts, torn temple tunic with remnants of gold plate",
+"clothes": "a sleeveless soot-black temple tunic with a high stiff collar, closed at the front, its sides and back torn out so the bare flanks and back show, one oversized tarnished gold shoulder plate strapped across the chest, a single matching gauntlet, a broad belt with a cracked sun buckle, fitted black wool trousers and scuffed boots with old gold shin plates",
+"palette": [
+[
+"soot black",
+"#1f1e22"
+],
+[
+"old brass",
+"#8f7434"
+],
+[
+"ember orange",
+"#ff9a3c"
+]
+],
+"kit": "a cracked halo of ember-orange healing light floating crooked above his head, with no weapon",
+"variant": "cracked crooked halo",
+"work": "Roguery: a courtier of the Salon who charms guests with bold talk and frank compliments"
+},
+"wolfkin-man/weapon-and-shield-4": {
+"kind": "merc",
+"job": "Weapon and shield (Melee fighting style)",
+"id": "weapon-and-shield-4",
+"name": "Wolfkin sun-shield veteran",
+"archetypeFamily": "bishop cynic",
+"twist": "A gruff old wolfkin fallen paladin who calls every god a liar and still lifts his dented sun shield over strangers.",
+"personality": "gruff, cynical, dry, dependable",
+"expression": "a flat, unimpressed stare, one brow raised",
+"face": "a blunt, heavy wolf face with black-grey fur and a grizzled salt-and-pepper muzzle, short coarse fur over his crown, no head hair, the left eye scarred shut under one straight pale slash, the right eye half-lidded and pale yellow-green, a crooked once-broken nose bridge",
+"body": "musclegut",
+"bodyText": "burly musclegut furry build, big muscles with a big round belly, barrel chest, thick forearms, black-grey fur with a grizzled grey belly",
+"heightCm": 186,
+"bulge": "none",
+"clothingFamily": "non-revealing, body-hugging",
+"clothingSubtype": "tight arming jacket with leftover gold plates",
+"clothes": "a tight quilted rust-brown arming jacket buttoned to the neck and straining over his broad chest and round belly, dull gold shoulder and elbow plates still buckled on from his old armour, sleeves pushed up to thick forearms, a wide worn belt slung under the belly, snug sour-green wool hose, dull gold knee plates over scuffed brown boots",
+"palette": [
+[
+"rust brown",
+"#7b4b2a"
+],
+[
+"dull gold",
+"#b08d3c"
+],
+[
+"sour green",
+"#8f9440"
+]
+],
+"kit": "a dented kite shield with a cracked, tarnished gold sun and a one-handed flail with a ridged iron ball",
+"variant": "dented sun shield, flail",
+"work": "Athletics: splits firewood and stacks logs in the Work Yard",
+"mark": "eye: left eye scarred shut under a straight slash"
+},
+"elf-man/holy-2": {
+"kind": "merc",
+"job": "Holy (Spirit fighting style)",
+"id": "holy-2",
+"name": "Elf defiant fallen commander",
+"archetypeFamily": "born leader",
+"twist": "A proud elf fallen paladin who disobeyed heaven to spare his soldiers and lifts his dimmed sword without a single regret.",
+"personality": "proud, brave, warm, unrepentant",
+"expression": "a sure, defiant smile with a clear, steady look",
+"face": "fair elf face with pointed ears, high cheekbones, a clean-shaven strong chin, a slim high-bridged nose, clear gold-green eyes, long flowing pale copper hair falling from under an open-faced silver helm",
+"body": "hunk",
+"bodyText": "tall hunk build, broad fair shoulders, firm full chest, narrow waist, strong long legs",
+"mark": "",
+"heightCm": 188,
+"bulge": "none",
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "fluted pale gold full plate, winged helm and long cape",
+"clothes": "slender fluted full plate in pale gold, tarnished dark along every edge, a rising sun on the breastplate split by one deep crack, pointed layered shoulder plates, long slim greaves, an open-faced silver helm with one low swept wing broken off, a long storm-blue cape torn at the hem, storm-blue cloth showing at the elbows and waist",
+"palette": [
+[
+"pale tarnished gold",
+"#c7ac69"
+],
+[
+"storm blue",
+"#3f5470"
+],
+[
+"helm silver",
+"#cdd5dc"
+]
+],
+"kit": "a straight silver longsword whose sunlight has dimmed to one thin bright line along the edge",
+"variant": "dimmed sunlight longsword",
+"work": "Leadership: drills new recruits and builds their courage as the company's drill trainer"
+},
+"westerner-woman/holy-3": {
+"kind": "merc",
+"job": "Holy (Spirit fighting style)",
+"id": "holy-3",
+"name": "Roman demon-tempted paladin",
+"archetypeFamily": "born leader",
+"twist": "A commanding Roman fallen paladin, tempted by a demon's promise of victory, who still rallies soldiers beneath her cracked sun standard.",
+"personality": "commanding, ambitious, fearless, generous",
+"expression": "a proud, dark, confident smile",
+"face": "a Roman face with golden ivory skin, a strong high-bridged nose, broad cheekbones, a firm chin and a wide, full mouth; bright hazel eyes under bold arched brows; long thick dark gold curls swept off the forehead and bound back with a plain gold band, falling behind her shoulders",
+"body": "voluptuous",
+"bodyText": "a very full bust, wide hips, soft strong thighs, firm rounded shoulders, golden ivory skin",
+"mark": "",
+"heightCm": 177,
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "cracked gold cuirass with strap skirt",
+"clothes": "a moulded dark gold cuirass with raised sun rays, a jagged crack through them glowing faintly red, small rounded shoulder plates blackened at the rims, a full demon-crimson cloak hanging behind from two round clasps, a knee-length skirt of black leather straps tipped with tarnished gold, dark gold forearm guards, greaves over laced black sandals; her upper arms and knees are bare",
+"palette": [
+[
+"dark gold",
+"#b5872a"
+],
+[
+"demon crimson",
+"#a3182b"
+],
+[
+"strap black",
+"#1d1a1d"
+]
+],
+"kit": "a gold-hilted short sword and a shoulder-high standard with a plain crimson cloth and a cracked sun disc shedding dim light",
+"variant": "cracked sun standard, short sword",
+"work": "leadership: drills new recruits and teaches them to hold a line together",
+"heritage": "roman",
+"skin": "fair",
+"dress": "western"
+},
+"northerner-woman/weapon-and-shield-4": {
+"kind": "merc",
+"job": "Weapon and shield (Melee fighting style)",
+"id": "weapon-and-shield-4",
+"name": "Slavic last-of-her-order paladin",
+"archetypeFamily": "haunted veteran",
+"twist": "A weathered Slavic fallen paladin who fled one battle, lost her whole order and wears their broken sun discs on her armour.",
+"personality": "weary, guilty, dutiful, quietly kind",
+"expression": "a tired, steady look with a faint sad smile",
+"face": "a Slavic face, mature and handsome, with pale skin, broad cheekbones, a high-bridged nose, full lips and fine lines at the eyes; the right eye deep blue, the left clouded white; long chestnut hair streaked with grey, loosely tied back with strands falling at the temples",
+"body": "voluptuous",
+"bodyText": "a very full bust, wide hips and soft strong thighs, solid soldier's shoulders, pale skin",
+"mark": "eye: left eye clouded white",
+"heightCm": 179,
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "verdigris lamellar hung with broken sun discs",
+"clothes": "a waist-length lamellar cuirass of old gilded plates gone green with verdigris, broken sun discs of different sizes strung in rows across the chest and over one shoulder, worn over a knee-length umber wool coat split at the sides, with neatly mended sleeves and faded-rose cuffs, a faded-rose scarf at the throat, dark umber breeches and scuffed tall boots",
+"palette": [
+[
+"worn umber",
+"#5f4a38"
+],
+[
+"verdigris",
+"#6f9a8a"
+],
+[
+"faded rose",
+"#c99a9a"
+]
+],
+"kit": "a curved cavalry sabre with a tarnished gold guard and a small round buckler bossed with a dim sun",
+"variant": "cavalry sabre, sun-bossed buckler",
+"work": "intimidation: trains new fighters in the Training Pit",
+"heritage": "slavic",
+"skin": "fair",
+"dress": "northern"
+},
+"catkin-woman/holy-2": {
+"kind": "merc",
+"job": "Holy (Spirit fighting style)",
+"id": "holy-2",
+"name": "Catkin merciful fallen paladin",
+"archetypeFamily": "holy saint",
+"twist": "A calm catkin fallen paladin who was stripped of her light for forgiving a demon and would gladly forgive it again.",
+"personality": "forgiving, serene, warm, unshaken",
+"expression": "a calm, gentle smile with softly lowered lashes",
+"face": "a mature adult catkin woman's face with golden-tan skin, a long graceful shape, high cheekbones, a straight fine nose and a generous mouth; almond-shaped golden eyes with slit pupils and long pale lashes; shining golden-blonde hair, centre-parted and falling straight and heavy to her hips; tall golden cat ears with pale cream tips",
+"body": "voluptuous",
+"bodyText": "a tall, stately figure with a very full bust, wide hips and soft strong thighs; glowing golden-tan skin over smooth round shoulders and arms; a long, sleek golden tail",
+"mark": "",
+"heightCm": 176,
+"clothingFamily": "revealing",
+"clothingSubtype": "off-shoulder gown with a gold half-cuirass and side slit",
+"clothes": "a floor-length pearl-grey draped gown, bare at the shoulders, under a low-cut old gold half-cuirass that leaves a small cleavage window, tarnished gold bands on the upper arms holding long open sleeves lined in dusk mauve, layered gold hip plates, a pleated skirt slit on one side to mid-thigh over a slim gold greave, a sunray circlet with several rays broken off",
+"palette": [
+[
+"pearl grey",
+"#d9d4cf"
+],
+[
+"old gold",
+"#b89a52"
+],
+[
+"dusk mauve",
+"#a57c95"
+]
+],
+"kit": "a shoulder-high tarnished gold staff topped with a cracked sun disc, one last thin glow in the crack",
+"variant": "cracked sun staff",
+"work": "Leadership: serves as steward, settling disputes and sharing out the company's duties"
+},
+"orc-man/two-handed-heavy-1": {
+"kind": "merc",
+"job": "Two-handed heavy (Melee fighting style)",
+"id": "two-handed-heavy-1",
+"name": "Orc ancestor-rune knight",
+"archetypeFamily": "stoic warrior",
+"twist": "A silent orc rune knight whose stone-cleaving greatsword stays dark until no other way remains, then blazes with his ancestors' runes.",
+"personality": "silent, steady, restrained, dutiful",
+"expression": "calm, level stare, closed mouth",
+"face": "dark pine-green skin, a long square-jawed face with a straight heavy nose and strong cheekbones, black hair in a high topknot with shaved sides, straight black brows, steady amber eyes, medium tusks capped in plain steel, clean-shaven",
+"body": "bara",
+"bodyText": "massive, broad-shouldered build with a deep chest, sculpted abs and thick bare upper arms, smooth dark pine-green skin",
+"mark": "",
+"heightCm": 196,
+"bulge": "none",
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "matte rune-cut full plate with bare upper arms",
+"clothes": "matte dark green plate with a flat-fronted breastplate and thick squared shoulder plates edged in cold steel, each plate cut with one large angular ancestor rune, bare upper arms painted with a column of violet-glowing runes, heavy steel-rimmed gauntlets, a broad steel-buckled belt over a short grey wolf-hide waistcloth, dark green greaves over black padded trousers",
+"palette": [
+[
+"matte green",
+"#2f4a3a"
+],
+[
+"cold steel",
+"#9aa5ad"
+],
+[
+"rune violet",
+"#a56bff"
+]
+],
+"kit": "a huge stone-cleaving greatsword with a thick, straight blade, deep ancestral runes down its middle blazing violet",
+"variant": "rune-carved stone-cleaving greatsword",
+"work": "Mining: splits and hauls out heavy building stone at the quarry"
+},
+"elf-man/two-handed-heavy-4": {
+"kind": "merc",
+"job": "Two-handed heavy (Melee fighting style)",
+"id": "two-handed-heavy-4",
+"name": "Elf exacting rune knight",
+"archetypeFamily": "strict perfectionist",
+"twist": "A stern elf rune knight who recuts the glowing runes on his great warhammer nightly and accepts no crooked line.",
+"personality": "stern, disciplined, exacting, honourable",
+"expression": "a level, severe stare, lips pressed thin",
+"face": "a sharply handsome adult elf face with fair, even skin, pointed ears, high cheekbones, a high-bridged nose and a clean-shaven, chiselled jaw; short dark brown hair strictly combed to one side; severe violet eyes under straight dark brows",
+"body": "hunk",
+"bodyText": "upright and powerfully built, square shoulders, a firm chest, a trim waist and strong legs, fair skin",
+"mark": "",
+"heightCm": 186,
+"bulge": "none",
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "immaculate enamelled full plate with engraved rune rows",
+"clothes": "spotless ivory-enamelled full plate with fine black edging, a fluted breastplate shaped to the chest and matched round shoulder plates, small scarlet runes glowing in perfectly straight engraved rows down both arm plates and gauntlets, a neat black neckcloth at the gorget, a straight knee-length pleated skirt of black mail, polished ivory greaves, a slim case of engraving chisels at the belt, no helmet",
+"palette": [
+[
+"ivory enamel",
+"#f0e8d6"
+],
+[
+"black",
+"#222126"
+],
+[
+"rune scarlet",
+"#e0313f"
+]
+],
+"kit": "a great two-handed warhammer, its large square steel head covered in crisp rows of scarlet-glowing runes, with a black-wrapped haft",
+"variant": "rune-engraved square warhammer",
+"work": "Leadership: drills the company's recruits in formation as drill trainer"
+},
+"catkin-man/polearm-1": {
+"kind": "merc",
+"job": "Polearm (Melee fighting style)",
+"id": "polearm-1",
+"name": "Catkin humming rune knight",
+"archetypeFamily": "gentle giant",
+"twist": "A massive, peaceful catkin rune knight who hums to the warm runes on his arms and halberd until they push enemies back.",
+"personality": "peaceful, patient, protective, soft-spoken",
+"expression": "a small, sleepy, kind smile",
+"face": "an adult snow leopard's face with dark smoke-grey fur and large charcoal rosettes, a cream muzzle, small rounded ears, a dusky-pink nose, heavy brows and soft hazel eyes; short sleek fur over his crown, no head hair",
+"body": "bear",
+"bodyText": "a huge, heavy bear furry build, thick arms, a deep chest and a big solid belly, dense dark smoke-grey fur with large charcoal rosettes, a cream furry chest and belly, large round paws and a very long, very thick rosetted tail",
+"mark": "",
+"heightCm": 192,
+"bulge": "none",
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "full plate, rounded olive plate with rune-lit arms",
+"clothes": "smooth olive-green enamelled full plate, a great rounded breastplate and three deep belly plates curving over his broad chest and belly, big domed shoulder plates, thick round arm plates with large rounded runes glowing soft coral from shoulder to wrist, mitten gauntlets, wide rounded hip plates, broad plated boots, warm-cream quilting puffing out at every joint, a chunky cream knitted scarf around the neck, head bare",
+"palette": [
+[
+"olive green",
+"#7a7d3e"
+],
+[
+"warm cream",
+"#f5e7c9"
+],
+[
+"rune coral",
+"#ff8f6b"
+]
+],
+"kit": "a great halberd with a very broad, blunt-cornered axe blade bearing coral-glowing runes and a thick dark oak shaft",
+"variant": "rune-lit broad halberd",
+"work": "nature: digs, plants and waters the vegetable beds at the farm"
+},
+"northerner-woman/weapon-and-shield-3": {
+"kind": "merc",
+"job": "Weapon and shield (Melee fighting style)",
+"id": "weapon-and-shield-3",
+"name": "Nordic flaring-rune shieldmaiden",
+"archetypeFamily": "hot-blooded",
+"twist": "A blazing-hearted Nordic rune knight who beats axe on shield until every rune along her arms flares, then charges first.",
+"personality": "fiery, fearless, loud, generous",
+"expression": "fierce open grin, blazing eyes",
+"face": "a Nordic face with ruddy, freckled skin, sharp high cheekbones, a strong straight nose and a square jaw; fierce pale-blue eyes under red brows; flame-red hair in one thick braid along the crown and down her back, the sides shaved close",
+"body": "athletic",
+"bodyText": "toned, sporty muscle with firm shoulders, defined abs and strong thighs; ruddy, freckled skin, with blue knotwork tattooed over one bare shoulder and down the arm",
+"mark": "tattoo: blue knotwork winding over her bare shoulder and arm",
+"heightCm": 174,
+"clothingFamily": "skimpy",
+"clothingSubtype": "high-cut hide one-piece with an iron rune shoulder plate",
+"clothes": "a sleeveless woad-blue hide one-piece cut high at the hips and laced down the front, one heavy iron shoulder plate cut with fiery runes and strapped across to the hip, the tattooed shoulder bare, wildfire-orange runes glowing along both arms down to rune-cut iron forearm guards, a broad belt with a square iron buckle, iron shin plates over grey fur boots; thighs and hips bare",
+"palette": [
+[
+"wildfire rune",
+"#ff6a1f"
+],
+[
+"woad",
+"#1f4f8e"
+],
+[
+"iron grey",
+"#7d8087"
+]
+],
+"kit": "a one-handed bearded axe and a round woad-blue shield with an iron rim, both ringed with flaring orange runes",
+"variant": "rune-lit bearded axe, round shield",
+"work": "athletics: chops and stacks the firewood in the Work Yard",
+"heritage": "nordic",
+"skin": "ruddy",
+"dress": "northern"
+},
+"wolfkin-woman/two-handed-heavy-1": {
+"kind": "merc",
+"job": "Two-handed heavy (Melee fighting style)",
+"id": "two-handed-heavy-1",
+"name": "Wolfkin frost-rune knight",
+"archetypeFamily": "kuudere",
+"twist": "A cool, unflinching wolfkin rune knight whose great axe bears one frost-blue rune for every winter her regiment survived.",
+"personality": "cool, steady, disciplined, quietly protective",
+"expression": "a level, unblinking gaze with a closed, calm mouth",
+"face": "a strong adult face with fair, faintly wind-pinked skin, a firm squared jaw, a straight nose and straight pale brows; long straight platinum-blonde hair tied in a low tail with black cord, a side-swept fringe across the brow; upright pale silver-grey wolf ears; clear ice-blue eyes",
+"body": "athletic",
+"bodyText": "toned, sporty muscle with firm shoulders, strong arms and strong thighs; fair skin; a thick pale silver-grey wolf tail",
+"mark": "",
+"heightCm": 178,
+"clothingFamily": "military",
+"clothingSubtype": "winter regiment greatcoat with rune-lit steel arms",
+"clothes": "a calf-length ash-grey wool regimental greatcoat cut close at the waist and split at the back, double-breasted with dark buttons, a thick white fur collar, blackened steel shoulder plates and full arm plates buckled over the sleeves, a column of frost-blue runes glowing down each arm, a black steel gorget, a broad black belt, fitted black breeches and tall black boots",
+"palette": [
+[
+"ash grey",
+"#9a9da3"
+],
+[
+"black steel",
+"#1e1e22"
+],
+[
+"frost blue",
+"#7fd4ff"
+]
+],
+"kit": "a broad bearded great axe, its black-iron head crossed by a row of frost-blue glowing runes, with a long ash haft",
+"variant": "frost-runed bearded great axe",
+"work": "Athletics: splits and stacks firewood in the Work Yard"
+},
+"dragonkin-woman/two-handed-graceful-3": {
+"kind": "merc",
+"job": "Two-handed graceful (Melee fighting style)",
+"id": "two-handed-graceful-3",
+"name": "Dragonkin standing-stone rune knight",
+"archetypeFamily": "tough survivor",
+"twist": "A dry-humoured dragonkin rune knight who copied her glowing runes from mountain standing stones and admits she cannot read them all.",
+"personality": "hardy, dry-humoured, watchful, dependable",
+"expression": "a wry half-smile and alert, narrowed eyes",
+"face": "a lean, adult, square-jawed face with weathered tan skin, alert yellow slit-pupilled eyes, thick straight brows, a strong slightly broad nose and wind-chapped lips; uneven brown hair roughly hacked off at the shoulders; short, thick grey horns curving back, their surface rough like stone",
+"body": "athletic",
+"bodyText": "a toned, hard-working build with firm shoulders, a flat muscled stomach and strong climber's thighs; weathered tan skin, a faint grey touch of scales on one forearm, a strong stone-grey dragon tail covered in rough matt scales, with a row of small rough spikes along the top",
+"mark": "",
+"heightCm": 174,
+"clothingFamily": "skintight",
+"clothingSubtype": "arming wraps with one rune-painted leather sleeve",
+"clothes": "worn-grey cloth arming wraps bound close from neck to hips, one full dried-rose leather sleeve strapped across the chest with rough lichen-green runes glowing down its length, the other arm bare from the shoulder and painted with uneven glowing runes, one plain grey steel shoulder plate, close grey hose bound at the knees, a narrow dried-rose belt, sturdy laced climbing boots",
+"palette": [
+[
+"stone grey",
+"#85827e"
+],
+[
+"lichen glow",
+"#c6e04a"
+],
+[
+"dried rose",
+"#8c4a52"
+]
+],
+"kit": "a plain two-handed longsword with a long narrow blade, rough hand-cut runes glowing lichen-green along it",
+"variant": "hand-runed longsword",
+"work": "Survival: hunts mountain game and cures the hides for the camp"
+},
+"southerner-man/two-handed-graceful-3": {
+"kind": "merc",
+"job": "Two-handed graceful (Melee fighting style)",
+"id": "two-handed-graceful-3",
+"name": "Desert bargaining reaper",
+"archetypeFamily": "heartless sellsword",
+"twist": "A languid, amused Desert reaper who lets the dying bargain for one more hour and smiles softly as his scythe swings.",
+"personality": "cold, amused, unhurried, patient",
+"expression": "a lazy, knowing smile that does not reach the eyes",
+"face": "A Desert face with tanned skin, a strong aquiline nose, heavy-lidded amused grey eyes, sharp cheekbones and a square jaw with short dark stubble; long ash-brown hair tied low at the nape, loose strands at the temples",
+"body": "hunk",
+"bodyText": "tall and hunky, broad tanned chest and shoulders, defined abs, strong arms",
+"mark": "",
+"heightCm": 186,
+"bulge": "none",
+"clothingFamily": "revealing",
+"clothingSubtype": "open chest, hooded desert robe",
+"clothes": "a long ash-black desert robe with a deep pointed hood and ragged, wind-torn hems, hanging open over a bare chest and defined abs, a dull crimson sash knotted at the hip, loose dune-brown trousers gathered at the ankle, ash-black cloth wraps around the forearms, a thin bone clasp at the collar, soft wrapped boots",
+"palette": [
+[
+"ash black",
+"#2f2d30"
+],
+[
+"dune shadow",
+"#a08a6f"
+],
+[
+"dull crimson",
+"#8a2f35"
+]
+],
+"kit": "a great scythe with a long thin crescent blade and a dark wood shaft, and a small pale lantern at the sash",
+"variant": "crescent great scythe, pale lantern",
+"work": "Negotiation: broker who sets the company's hiring contracts",
+"heritage": "desert",
+"skin": "tanned",
+"dress": "southern"
+},
+"northerner-man/two-handed-graceful-4": {
+"kind": "merc",
+"job": "Two-handed graceful (Melee fighting style)",
+"id": "two-handed-graceful-4",
+"name": "Nordic punctual reaper",
+"archetypeFamily": "strict perfectionist",
+"twist": "A lean, exacting Nordic reaper who keeps a list of names, corrects its spelling and never swings his scythe a minute early.",
+"personality": "exacting, precise, self-critical, fair",
+"expression": "a sharp, assessing look, one brow raised",
+"face": "a lean Nordic face, pale skin, high cheekbones with hollow cheeks, a narrow high-bridged nose, thin arched brows, sharp blue eyes, a clean-shaven pointed chin, smooth platinum hair drawn back and tied with a yellow ribbon",
+"body": "lean",
+"bodyText": "lean, wiry fencer's build with a narrow waist, tight defined muscle and long strong legs, pale skin",
+"mark": "",
+"heightCm": 180,
+"bulge": "none",
+"clothingFamily": "non-revealing, body-hugging",
+"clothingSubtype": "fitted doublet and hose with a hooded shoulder cape",
+"clothes": "a black quilted doublet buttoned tightly from waist to throat and moulded to his lean torso, a short pointed black hood and shoulder cape lying neatly around his face, a crisp chalk-white collar and cuffs, narrow sharp-yellow piping along the seams, tight black hose showing his long legs, black leather gloves, a slim scroll case and quill at the belt, low buckled shoes",
+"palette": [
+[
+"reaper black",
+"#1c1c20"
+],
+[
+"chalk",
+"#e9e6de"
+],
+[
+"sharp yellow",
+"#e6d21f"
+]
+],
+"kit": "a tall, slim great scythe with a narrow, perfectly straight-edged steel blade and a black wire-bound shaft",
+"variant": "slim straight-bladed scythe",
+"work": "Tailoring: cuts and sews fitted doublets and coats at the tailor's bench",
+"heritage": "nordic",
+"skin": "pale",
+"dress": "western",
+"bodyHair": "none"
+},
+"wolfkin-woman/holy-2": {
+"kind": "merc",
+"job": "Holy (Spirit fighting style)",
+"id": "holy-2",
+"name": "Wolfkin lapsed paladin",
+"archetypeFamily": "tsundere",
+"twist": "A bad-tempered wolfkin fallen paladin who swears she is done with heaven and blushes furiously when caught praying at night.",
+"personality": "proud, prickly, brave, secretly devout",
+"expression": "an indignant frown with a hot blush",
+"face": "a sharp, pretty adult face with fair skin and blushing cheeks, bright blonde hair in a high side tail with loose strands at the temples, upright blonde wolf ears, indignant violet eyes with a slight upward tilt, fine straight brows, a small pointed chin",
+"body": "curvy",
+"bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm thighs, fair skin, a bushy blonde wolf tail",
+"mark": "",
+"heightCm": 164,
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "sleeveless tarnished gold scale hauberk",
+"clothes": "a sleeveless thigh-length hauberk of small gold scales gone dark with tarnish, with a high standing collar, belted tight at the waist with broad plum leather, a small cracked sun disc half tucked into the belt, cream quilted arming sleeves under scale gauntlets, fitted plum breeches, a large plum ribbon tied at the back of the collar, cream knee boots with dulled gold knee plates",
+"palette": [
+[
+"darkened gold scale",
+"#947a35"
+],
+[
+"plum",
+"#6e2f5c"
+],
+[
+"cream",
+"#f3ece0"
+]
+],
+"kit": "a longsword with one wing of its gold guard snapped off, and a cracked, flickering barrier of white light",
+"variant": "broken-winged longsword, flickering barrier",
+"work": "Smithing: hammers out dents and rivets armour plates in the armoury"
+}
+}

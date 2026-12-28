@@ -96,22 +96,23 @@
  },
  {
   "id": "holy-2",
-  "plan": "Flooding a black crypt with morning light",
-  "kind": "movement",
-  "shape": "cast",
-  "low": false,
+  "plan": "Comforting the weeping demon she forgave",
+  "kind": "attitude",
+  "shape": "kneel or crouch",
+  "low": true,
   "eyes": "viewer",
-  "pose": "She sweeps her sun staff forward and golden morning bursts through the darkness, hair streaming, smiling calmly, her face and eyes turned to the viewer.",
-  "place": "In the dead of night, in a cobwebbed stone crypt beneath a cathedral.",
-  "out": "a floor-length dawn-white draped gown, gold-embroidered bodice with a small cleavage window, bare shoulders, long open sleeves lined in rose, a wide gold girdle, a slit skirt, a sunray circlet, gold sandals",
-  "kit": "a golden staff topped with a glowing rising-sun disc",
-  "look": "golden-tan skin, shining golden-blonde hair, centre-parted, straight to her hips, golden slit-pupil eyes with pale lashes, tall golden cat ears with cream tips",
+  "pose": "She kneels cradling a huge weeping demon's horned head in her lap, one hand stroking it, smiling gently, her eyes on the viewer.",
+  "place": "In soft morning light, in an overgrown walled garden full of white roses.",
+  "out": "a floor-length pearl-grey draped gown, bare at the shoulders, a low-cut old gold half-cuirass over her bust with a small cleavage window, tarnished gold armbands holding long open sleeves lined in dusk mauve, layered gold hip plates, a pleated skirt slit on one side to mid-thigh, a slim gold greave",
+  "kit": "a tarnished gold staff topped with a cracked, faintly glowing sun disc",
+  "look": "golden-blonde hair, centre-parted, straight and heavy to her hips; tall golden cat ears with cream tips; golden-tan skin, golden slit-pupilled eyes, a sunray circlet with broken rays",
   "faces": [
-   "face lifted, light on closed lids",
-   "laughing silently, nose crinkled, glowing",
-   "serene smile gone, solemn piercing gaze",
-   "squinting, dazzled by her own light"
-  ]
+   "serene, lashes softly lowered",
+   "a warm smile, ears relaxed",
+   "a sorrowful frown, ears tilted back",
+   "ears straight up, slit pupils round"
+  ],
+  "ears": ""
  },
  {
   "id": "magic-unorthodox-3",

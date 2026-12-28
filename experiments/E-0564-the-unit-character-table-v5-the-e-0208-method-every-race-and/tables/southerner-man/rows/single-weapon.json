@@ -124,36 +124,36 @@
   "group": "single-weapon",
   "job": "Single weapon (Melee fighting style)",
   "id": "single-weapon-4",
-  "name": "Island boarding-sabre corsair",
+  "name": "Island corsair red mage",
   "archetypeFamily": "sly rogue",
-  "twist": "A grinning Island corsair who fights with a boarding sabre and talks his way out afterwards.",
+  "twist": "A grinning Island red mage in a feathered hat who sets ships alight, duels their captains and heals them for a fee.",
   "personality": "sly, witty, easy-going, persuasive, daring",
   "expression": "crooked grin, one eye glinting",
   "face": "a Polynesian islander face, sun-tanned skin, one mischievous brown eye and a black patch over the right eye, a broad soft nose, wide high cheekbones, a short dark goatee, long sea-tangled dark brown hair, gold hoops in both ears",
   "body": "hunk",
-  "bodyText": "athletic hunk build, sun-tanned chest and flat stomach showing through an open shirt",
+  "bodyText": "athletic hunk build, sun-tanned chest and flat stomach showing through an open jacket",
   "mark": "eye: black patch over the right eye",
   "heightCm": 180,
   "bulge": "large",
   "clothingFamily": "revealing",
-  "clothingSubtype": "open chest",
-  "clothes": "loose white linen shirt open to the belt and tucked in, sleeves rolled, bare tanned chest, tight teal-and-white striped breeches, a rum-brown leather belt with nothing hanging from it, bare feet",
+  "clothingSubtype": "open short jacket over a bare chest, red mage",
+  "clothes": "a wide mage-red hat with one curling white plume, a waist-length mage-red jacket with rolled cuffs and gold braid, worn open over a bare tanned chest and stomach, a short red cape hanging from one shoulder down his back, tight teal-and-white striped breeches, a rum-brown leather belt with nothing hanging from it, and soft brown boots folded below the knee",
   "palette": [
    [
-    "sail white",
-    "#f9f8f1"
+    "mage red",
+    "#d3222c"
    ],
    [
     "pirate teal",
     "#067a80"
    ],
    [
-    "rum brown",
-    "#7a3e1d"
+    "sail white",
+    "#f9f8f1"
    ]
   ],
-  "kit": "a short boarding sabre with a brass shell guard",
-  "variant": "boarding sabre",
+  "kit": "a fine boarding sabre with a brass shell guard, a small bright flame and a soft green healing glow",
+  "variant": "boarding sabre, fire and healing magic",
   "work": "Negotiation: broker at the trading post, haggling over salvaged cargo",
   "heritage": "beach",
   "skin": "tanned",

@@ -20,22 +20,23 @@
  },
  {
   "id": "crossbow-3",
-  "plan": "Sneering bounty hunter grudgingly offers his own blanket",
+  "plan": "Hunting witches loudly with one under his coat",
   "kind": "attitude",
-  "shape": "lean",
+  "shape": "draw or aim",
   "low": false,
   "eyes": "viewer",
-  "pose": "He leans on the prison wagon, crossbow on his shoulder, gruffly holding out his rose blanket, sneering, eyes on the viewer.",
-  "place": "On a cold, starry night, beside a barred prison wagon on a forest road.",
-  "out": "a tight teal-blue leather jerkin with brass-studded panels, open at the collar, studded thigh guards, teal hide breeches, crossed bolt straps, a long open teal-black coat, heavy black boots",
-  "kit": "two brass-fitted hand crossbows, a captive's rope at his hip",
-  "look": "deep red fur, cream muzzle, chest and belly, black ears, black hair in rough tail, amber-orange eyes, cross-shaped scar on left cheek",
+  "pose": "He aims one hand crossbow into the mist while his coat hides a frightened grown woman, sneering slyly at the viewer.",
+  "place": "At cold, misty daybreak, in a village square beside an unlit pyre.",
+  "out": "a tall black broad-brimmed hat with big silver buckle, a long soot-black leather coat with short shoulder cape, a dark teal studded leather jerkin laced shut to the collar, crossed chest straps, black hide breeches, studded thigh guards, heavy buckled boots",
+  "kit": "two silver-fitted hand crossbows, silver bolts and wooden stakes",
+  "look": "a fox with deep red fur, cream muzzle, tall black ears, amber-orange eyes, black hair in a rough tail, pale cross-shaped scar on the left cheek",
   "faces": [
-   "a tired, lopsided sneer",
-   "a shameless one-fanged smirk",
-   "a cold, cutting glare",
-   "a caught-out, blinking stare"
-  ]
+   "tired, amused amber eyes",
+   "a lopsided, one-fanged sneer",
+   "a preacher's snarl, ears flat",
+   "caught out, ears shot up"
+  ],
+  "ears": ""
  },
  {
   "id": "draconic-4",

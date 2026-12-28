@@ -191,22 +191,23 @@
  },
  {
   "id": "two-handed-graceful-3",
-  "plan": "courteous salute with the estoc before the duel",
+  "plan": "The gentleman reaper offers you his arm",
   "kind": "attitude",
-  "shape": "power stance",
+  "shape": "lean",
   "low": false,
   "eyes": "viewer",
-  "pose": "He salutes his opponent with the estoc held upright before his face, smiling politely, his steady eyes on the viewer.",
-  "place": "At pale dawn, in thin ground fog, on a gravel avenue of clipped lime trees.",
-  "out": "a tailored dark green military tailcoat, high collar closed to the neck, two rows of ivory buttons, a fitted ivory waistcoat, an old-rose silk sash, slim ivory breeches, ivory gloves, tall dark green boots",
-  "kit": "a long two-handed estoc with an ivory grip",
-  "look": "fair skin with fine lines beside the eyes, silver-grey hair combed neatly back, a trimmed silver beard and moustache, sharp hazel eyes",
+  "pose": "He bows and offers his arm, pale lantern raised, his great scythe planted upright in the earth behind him, smiling kindly, eyes on the viewer.",
+  "place": "On a misty autumn night, in a long avenue of golden trees.",
+  "out": "a long black wool mantle, its deep hood lined in old-rose silk and worn back from his face, a tailored charcoal tailcoat with ivory buttons, a fitted ivory waistcoat, a high ivory neckcloth, slim charcoal breeches, ivory gloves, tall polished black boots",
+  "kit": "a great ivory-inlaid black scythe, a small silver lantern with white flame",
+  "look": "silver-grey hair combed neatly back, closely trimmed silver beard and moustache, fair skin, fine lines beside sharp hazel eyes, dark grey brows",
   "faces": [
-   "a composed, courteous gaze",
+   "composed, patient, steady eyes",
    "a polite, knowing smile",
-   "one stern, commanding shout",
-   "eyes slightly widened, lips closed"
-  ]
+   "a grave look, one brow raised",
+   "a courteous, startled blink"
+  ],
+  "ears": ""
  },
  {
   "id": "unarmed-4",

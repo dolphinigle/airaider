@@ -4,9 +4,9 @@
   "group": "two-handed-heavy",
   "job": "Two-handed heavy (Melee fighting style)",
   "id": "two-handed-heavy-1",
-  "name": "Orc greatsword captain",
+  "name": "Orc ancestor-rune knight",
   "archetypeFamily": "stoic warrior",
-  "twist": "A silent orc captain who lifts his stone-cleaving greatsword only when no other way remains.",
+  "twist": "A silent orc rune knight whose stone-cleaving greatsword stays dark until no other way remains, then blazes with his ancestors' runes.",
   "personality": "silent, steady, restrained, dutiful",
   "expression": "calm, level stare, closed mouth",
   "face": "dark pine-green skin, a long square-jawed face with a straight heavy nose and strong cheekbones, black hair in a high topknot with shaved sides, straight black brows, steady amber eyes, medium tusks capped in plain steel, clean-shaven",
@@ -16,8 +16,8 @@
   "heightCm": 196,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "matte full plate with bare upper arms",
-  "clothes": "matte dark green plate armour with a flat-fronted breastplate and thick squared pauldrons edged in cold steel, bare upper arms between pauldrons and heavy steel-rimmed gauntlets, a muted purple waistcloth under a broad steel-buckled belt, dark green plate greaves over black padded trousers",
+  "clothingSubtype": "matte rune-cut full plate with bare upper arms",
+  "clothes": "matte dark green plate with a flat-fronted breastplate and thick squared shoulder plates edged in cold steel, each plate cut with one large angular ancestor rune, bare upper arms painted with a column of violet-glowing runes, heavy steel-rimmed gauntlets, a broad steel-buckled belt over a short grey wolf-hide waistcloth, dark green greaves over black padded trousers",
   "palette": [
    [
     "matte green",
@@ -28,12 +28,12 @@
     "#9aa5ad"
    ],
    [
-    "muted purple",
-    "#7a4f8f"
+    "rune violet",
+    "#a56bff"
    ]
   ],
-  "kit": "a huge stone-cleaving greatsword with a thick, straight cold-steel blade, a squared crossguard and a purple-wrapped grip",
-  "variant": "stone-cleaving greatsword",
+  "kit": "a huge stone-cleaving greatsword with a thick, straight blade, deep ancestral runes down its middle blazing violet",
+  "variant": "rune-carved stone-cleaving greatsword",
   "work": "Mining: splits and hauls out heavy building stone at the quarry"
  },
  {

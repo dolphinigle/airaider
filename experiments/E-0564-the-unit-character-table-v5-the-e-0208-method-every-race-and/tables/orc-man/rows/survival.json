@@ -41,9 +41,9 @@
   "group": "survival",
   "job": "Survival (work skill)",
   "id": "survival-2",
-  "name": "Orc marsh frog catcher",
+  "name": "Orc dungeon delver",
   "archetypeFamily": "joker",
-  "twist": "A joking orc frog catcher who wades the marsh and makes even the rain funny.",
+  "twist": "A joking orc dungeon delver who wades through flooded crypts with a treasure sack and tells the skeletons his worst jokes.",
   "personality": "funny, easy-going, warm, cheeky",
   "expression": "wide laughing grin, eyes crinkled",
   "face": "bright moss-green skin, broad friendly face with round cheeks and a wide blunt nose, short thick wide-set tusks, laughing green eyes, messy red-brown tuft of hair, wide bushy red-brown sideburns, bare chin, short broad pointed ears",
@@ -53,25 +53,25 @@
   "heightCm": 183,
   "bulge": "large",
   "clothingFamily": "revealing",
-  "clothingSubtype": "cutouts, open-sided bib top",
-  "clothes": "frog-green waxed bib top stretched over the chest and round belly and ending at the waist, broad reed-beige shoulder straps, bare arms, bare sides and bare back, tight marsh-orange breeches rolled above the knee, plain reed-beige belt with nothing hanging from it, bare calves and feet",
+  "clothingSubtype": "open hide jerkin over a bare chest, dungeon delver",
+  "clothes": "wide-brimmed weathered brown leather hat, a sleeveless brown hide jerkin open over his bare chest and round belly and ending at the waist, a thick coil of rope slung across one shoulder, bare arms with buckled leather bracers, tight marsh-orange breeches rolled above the knee, a brass-studded belt with nothing hanging from it, bare calves and feet",
   "palette": [
    [
-    "frog green",
-    "#5fc13a"
+    "delver brown",
+    "#6e4526"
    ],
    [
     "marsh orange",
     "#e87722"
    ],
    [
-    "reed beige",
-    "#d8caa0"
+    "treasure gold",
+    "#f2c53d"
    ]
   ],
-  "kit": "a long-handled frog net and a lidded reed basket",
-  "variant": "long frog net",
-  "work": "Survival: catches frogs and marsh fish for the hunting lodge",
+  "kit": "a bulging treasure sack spilling gold coins and goblets, and a shoulder-high wooden pole with a brass lantern on its hook",
+  "variant": "treasure sack, lantern pole",
+  "work": "Survival: catches cave fish and frogs in flooded tunnels for the hunting lodge",
   "lowerGarment": "tight marsh-orange breeches rolled above the knee"
  },
  {

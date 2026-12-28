@@ -115,9 +115,9 @@
   "group": "two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style)",
   "id": "two-handed-graceful-4",
-  "name": "Catkin black panther zweihander officer",
+  "name": "Catkin black panther dark lord",
   "archetypeFamily": "smiling schemer",
-  "twist": "A smiling catkin officer who praises his rivals kindly while his zweihander circles closer.",
+  "twist": "A smiling catkin dark lord in spiked black armour who serves as a humble mercenary and kindly remembers who will kneel first.",
   "personality": "polite, calculating, confident, charming, ruthless",
   "expression": "a pleasant closed-mouth smile with narrowed eyes",
   "face": "an adult black panther's face with smooth glossy black fur, a slightly lighter charcoal muzzle, a long elegant jaw, sharp cheekbones, fine dark whiskers and narrow gold eyes; sleek dark violet hair growing out of his crown fur, swept to one side between his neat rounded ears",
@@ -126,25 +126,25 @@
   "mark": "",
   "heightCm": 188,
   "bulge": "none",
-  "clothingFamily": "military",
-  "clothingSubtype": "fitted officer's long coat",
-  "clothes": "a long wine-red officer's coat buttoned close over the chest and cut in at the waist, with wide black lapels, champagne-gold shoulder cords and buttons, a high black collar, slim black trousers, fitted black gloves and polished black knee boots",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "spiked black full plate with cape and horned crown",
+  "clothes": "slim, elegant full plate in polished black steel, closed to the throat, with tall layered shoulder guards ending in sharp spikes, clawed gauntlets, spiked elbows and knees, thin champagne-gold edging, a low black iron crown with two short curved horns set between his ears, and a heavy black floor-length cape lined in wine-red velvet and fastened with gold clasps",
   "palette": [
    [
-    "wine red",
-    "#7d1c33"
+    "polished black",
+    "#1d1b22"
    ],
    [
-    "black",
-    "#26222a"
+    "wine red",
+    "#8a1c36"
    ],
    [
     "champagne gold",
     "#e8cd92"
    ]
   ],
-  "kit": "an elegant steel zweihander with a long wavy-edged blade, a champagne-gold crossguard and a black leather grip",
-  "variant": "wavy-edged zweihander",
+  "kit": "an elegant black steel zweihander with a long flame-shaped blade, a horned champagne-gold crossguard and a dark red gem in its pommel",
+  "variant": "black flame-bladed zweihander",
   "work": "Negotiation: brokers the company's contracts and supply deals with merchants at the trading house"
  }
 ]

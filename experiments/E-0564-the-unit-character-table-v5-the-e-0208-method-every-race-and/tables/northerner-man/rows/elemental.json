@@ -129,9 +129,9 @@
   "group": "elemental",
   "job": "Elemental (Magic fighting style)",
   "id": "elemental-4",
-  "name": "Slavic weather-keeper",
+  "name": "Slavic monster-nursing blue mage",
   "archetypeFamily": "daddy",
-  "twist": "A protective Slavic weather-keeper who stops storms for travellers and reminds them to dress warmly.",
+  "twist": "A fatherly Slavic blue mage who nurses sick monsters back to health and is taught their breath, bubbles and roars in thanks.",
   "personality": "protective, warm, steady, a little bossy",
   "expression": "a fond, reassuring smile with crinkled eyes",
   "face": "a Slavic face with ruddy skin, broad high cheekbones, a strong rounded nose and laugh lines; thick grey-brown hair swept back, a broad full beard greying at the chin, heavy brows, warm hazel-green eyes",
@@ -141,25 +141,25 @@
   "heightCm": 189,
   "bulge": "none",
   "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "long winter coat with a hood",
-  "clothes": "a long, loose cloud-grey wool coat in three overlapping layers, closed to the neck with wooden toggles; a wide sunbreak-yellow shawl with grey stripes around the shoulders; a turf-green hood lined with pale fur, worn down; green wool mittens and sturdy grey felt boots",
+  "clothingSubtype": "embroidered wool kaftan with a fur collar",
+  "clothes": "a long, roomy cobalt-blue wool kaftan closed with carved horn toggles, its cuffs and hem banded in oatmeal embroidery of toads, serpents and drakes; a thick collar of shaggy oatmeal fur; a broad copper-brown hide apron-belt with deep pockets full of salve jars and herbs; blue wool trousers and heavy brown felt boots",
   "palette": [
    [
-    "rain cloud",
-    "#7d7fa8"
+    "cobalt blue",
+    "#2b4fae"
    ],
    [
-    "sunbreak yellow",
-    "#f4d35e"
+    "oatmeal",
+    "#e6d6b4"
    ],
    [
-    "turf green",
-    "#3f7a2e"
+    "copper brown",
+    "#9a5a30"
    ]
   ],
-  "kit": "a thick knotted weather rope that looses earth, rain and wind from its knots",
-  "variant": "knotted weather rope",
-  "work": "Nature: waters the fields and shelters the seedlings from frost on the farm",
+  "kit": "a plump, blue-spotted toad companion, big shining water bubbles, and a swirl of drake's fire breath and storm wind",
+  "variant": "toad bubbles and drake breath",
+  "work": "Nature: grows healing herbs and shelters the seedlings from frost on the farm",
   "heritage": "slavic",
   "skin": "fair, ruddy",
   "dress": "northern",

@@ -41,11 +41,11 @@
   "group": "holy",
   "job": "Holy (Spirit fighting style)",
   "id": "holy-2",
-  "name": "Elf dawn-sword commander",
+  "name": "Elf defiant fallen commander",
   "archetypeFamily": "born leader",
-  "twist": "A radiant elf commander who lifts his shining sword and carries frightened soldiers forward.",
-  "personality": "brave, warm, confident, steady",
-  "expression": "a bright, sure smile with a clear, steady look",
+  "twist": "A proud elf fallen paladin who disobeyed heaven to spare his soldiers and lifts his dimmed sword without a single regret.",
+  "personality": "proud, brave, warm, unrepentant",
+  "expression": "a sure, defiant smile with a clear, steady look",
   "face": "fair elf face with pointed ears, high cheekbones, a clean-shaven strong chin, a slim high-bridged nose, clear gold-green eyes, long flowing pale copper hair falling from under an open-faced silver helm",
   "body": "hunk",
   "bodyText": "tall hunk build, broad fair shoulders, firm full chest, narrow waist, strong long legs",
@@ -53,24 +53,24 @@
   "heightCm": 188,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "full plate, enamelled, with a long cape",
-  "clothes": "polished silver full plate with dawn-pink enamel on the breastplate, shoulder plates and knees, the breastplate shaped to his chest, a sunrise crest in raised silver, an open-faced silver helm with low swept wings, a long ivory cape with a pink hem",
+  "clothingSubtype": "fluted pale gold full plate, winged helm and long cape",
+  "clothes": "slender fluted full plate in pale gold, tarnished dark along every edge, a rising sun on the breastplate split by one deep crack, pointed layered shoulder plates, long slim greaves, an open-faced silver helm with one low swept wing broken off, a long storm-blue cape torn at the hem, storm-blue cloth showing at the elbows and waist",
   "palette": [
    [
-    "dawn pink",
-    "#f3b9a8"
+    "pale tarnished gold",
+    "#c7ac69"
    ],
    [
-    "bright steel",
+    "storm blue",
+    "#3f5470"
+   ],
+   [
+    "helm silver",
     "#cdd5dc"
-   ],
-   [
-    "ivory",
-    "#f7f1e0"
    ]
   ],
-  "kit": "a straight silver longsword whose blade shines with sunlight",
-  "variant": "sunlit longsword",
+  "kit": "a straight silver longsword whose sunlight has dimmed to one thin bright line along the edge",
+  "variant": "dimmed sunlight longsword",
   "work": "Leadership: drills new recruits and builds their courage as the company's drill trainer"
  },
  {

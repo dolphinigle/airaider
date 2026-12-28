@@ -76,9 +76,9 @@
   "group": "fire",
   "job": "Fire (Magic fighting style)",
   "id": "fire-3",
-  "name": "Elf fireworks mage",
+  "name": "Elf fireworks wild mage",
   "archetypeFamily": "genki",
-  "twist": "An excitable elf who makes fireworks from magic and turns every battle into a celebration.",
+  "twist": "An excitable elf wild mage with singed hair whose healing spells burst into fireworks and whose fireworks occasionally heal someone.",
   "personality": "excitable, cheerful, loud, tireless, friendly",
   "expression": "a huge open grin with shining eyes",
   "face": "a lively adult elf face with light tan skin, pointed ears with round yellow earrings, soft full cheeks, a wide mouth, a short upturned nose, thick expressive brows, bright yellow eyes with starry highlights, and magenta hair in a bouncy chin-length curly bob",
@@ -87,24 +87,24 @@
   "mark": "",
   "heightCm": 162,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "bandeau and shorts under an open cropped jacket",
-  "clothes": "a firework magenta cropped jacket with short puffed sleeves and spark yellow starburst embroidery, worn open over a thick night indigo bandeau laced at the front, a bare midriff, short puffed breeches in indigo and magenta stripes gathered at the upper thigh with yellow ribbon, a wide yellow sash tied at the hip, bare legs and indigo ankle boots with curled toes",
+  "clothingSubtype": "bandeau and short skirt under a scorched cropped mage's jacket",
+  "clothes": "a cropped healing-mint mage's jacket with flared elbow sleeves, scorched cuffs and small star-shaped burn holes, worn open over a thick smoke-grey laced bandeau, a bare midriff, a short ruffled rocket-pink skirt over snug grey shorts, a wide mint sash with a big bow at the back, bare legs and pink ankle boots with sooty toes; the tips of her magenta curls are singed",
   "palette": [
    [
-    "firework magenta",
-    "#f0239b"
+    "healing mint",
+    "#7fe8c0"
    ],
    [
-    "spark yellow",
-    "#fff04d"
+    "rocket pink",
+    "#f0439b"
    ],
    [
-    "night indigo",
-    "#2a2370"
+    "smoke grey",
+    "#5a5563"
    ]
   ],
-  "kit": "glowing magic spheres that burst into magenta and yellow fireworks",
-  "variant": "firework spheres",
+  "kit": "a glowing mint healing orb bursting into pink and gold fireworks, with bright sparks scattering in every direction",
+  "variant": "healing orb turned to fireworks",
   "work": "Alchemy: mixes lamp oils and bright potions in the alchemy workshop"
  },
  {

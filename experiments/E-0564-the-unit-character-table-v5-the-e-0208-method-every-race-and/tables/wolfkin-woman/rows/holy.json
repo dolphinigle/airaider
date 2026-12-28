@@ -40,10 +40,10 @@
   "group": "holy",
   "job": "Holy (Spirit fighting style)",
   "id": "holy-2",
-  "name": "Wolfkin longsword paladin",
+  "name": "Wolfkin lapsed paladin",
   "archetypeFamily": "tsundere",
-  "twist": "A blushing, bad-tempered wolfkin paladin who shields her friends with light and scolds them for needing it.",
-  "personality": "proud, prickly, brave, secretly caring",
+  "twist": "A bad-tempered wolfkin fallen paladin who swears she is done with heaven and blushes furiously when caught praying at night.",
+  "personality": "proud, prickly, brave, secretly devout",
   "expression": "an indignant frown with a hot blush",
   "face": "a sharp, pretty adult face with fair skin and blushing cheeks, bright blonde hair in a high side tail with loose strands at the temples, upright blonde wolf ears, indignant violet eyes with a slight upward tilt, fine straight brows, a small pointed chin",
   "body": "curvy",
@@ -51,24 +51,24 @@
   "mark": "",
   "heightCm": 164,
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "sleeveless silver scale hauberk",
-  "clothes": "a sleeveless knee-length hauberk of small bright silver scales with a high standing collar, belted tight at the waist with a broad violet leather belt and split front and back over fitted white breeches, white quilted arming sleeves under silver scale gauntlets, a large violet silk ribbon tied in a bow at the back of the collar, white knee boots with rounded silver knee cops",
+  "clothingSubtype": "sleeveless tarnished gold scale hauberk",
+  "clothes": "a sleeveless thigh-length hauberk of small gold scales gone dark with tarnish, with a high standing collar, belted tight at the waist with broad plum leather, a small cracked sun disc half tucked into the belt, cream quilted arming sleeves under scale gauntlets, fitted plum breeches, a large plum ribbon tied at the back of the collar, cream knee boots with dulled gold knee plates",
   "palette": [
    [
-    "paladin silver",
-    "#d5dae0"
+    "darkened gold scale",
+    "#947a35"
    ],
    [
-    "violet",
-    "#7a52b8"
+    "plum",
+    "#6e2f5c"
    ],
    [
-    "white",
-    "#fbfaf5"
+    "cream",
+    "#f3ece0"
    ]
   ],
-  "kit": "a radiant longsword with a winged silver guard and violet grip, and a curved barrier of white light",
-  "variant": "radiant longsword",
+  "kit": "a longsword with one wing of its gold guard snapped off, and a cracked, flickering barrier of white light",
+  "variant": "broken-winged longsword, flickering barrier",
   "work": "Smithing: hammers out dents and rivets armour plates in the armoury"
  },
  {

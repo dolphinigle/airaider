@@ -82,35 +82,35 @@
   "group": "holy",
   "job": "Holy (Spirit fighting style)",
   "id": "holy-3",
-  "name": "Roman sun-standard paladin",
+  "name": "Roman demon-tempted paladin",
   "archetypeFamily": "born leader",
-  "twist": "A commanding Roman paladin who raises her sunlit standard and gives every soldier new heart.",
-  "personality": "commanding, generous, fearless, warm",
-  "expression": "a proud, bright, confident smile",
+  "twist": "A commanding Roman fallen paladin, tempted by a demon's promise of victory, who still rallies soldiers beneath her cracked sun standard.",
+  "personality": "commanding, ambitious, fearless, generous",
+  "expression": "a proud, dark, confident smile",
   "face": "a Roman face with golden ivory skin, a strong high-bridged nose, broad cheekbones, a firm chin and a wide, full mouth; bright hazel eyes under bold arched brows; long thick dark gold curls swept off the forehead and bound back with a plain gold band, falling behind her shoulders",
   "body": "voluptuous",
   "bodyText": "a very full bust, wide hips, soft strong thighs, firm rounded shoulders, golden ivory skin",
   "mark": "",
   "heightCm": 177,
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "breastplate with strap skirt",
-  "clothes": "a gilded sun-gold cuirass with raised sun rays spreading from the centre, small rounded gold shoulder plates, a dawn-pink cloak hanging behind from two round clasps, a knee-length skirt of sky-enamel blue leather straps tipped with gold over a short white underskirt, gold forearm guards, gilded greaves over laced sandals; her upper arms and knees are bare",
+  "clothingSubtype": "cracked gold cuirass with strap skirt",
+  "clothes": "a moulded dark gold cuirass with raised sun rays, a jagged crack through them glowing faintly red, small rounded shoulder plates blackened at the rims, a full demon-crimson cloak hanging behind from two round clasps, a knee-length skirt of black leather straps tipped with tarnished gold, dark gold forearm guards, greaves over laced black sandals; her upper arms and knees are bare",
   "palette": [
    [
-    "sun gold",
-    "#f2bd3a"
+    "dark gold",
+    "#b5872a"
    ],
    [
-    "dawn pink",
-    "#f4a6a0"
+    "demon crimson",
+    "#a3182b"
    ],
    [
-    "sky enamel",
-    "#2f78c0"
+    "strap black",
+    "#1d1a1d"
    ]
   ],
-  "kit": "a straight gold-hilted short sword and a shoulder-high standard with a plain dawn-pink cloth and a gilded sun disc that sheds holy light",
-  "variant": "radiant standard and sword",
+  "kit": "a gold-hilted short sword and a shoulder-high standard with a plain crimson cloth and a cracked sun disc shedding dim light",
+  "variant": "cracked sun standard, short sword",
   "work": "leadership: drills new recruits and teaches them to hold a line together",
   "heritage": "roman",
   "skin": "fair",

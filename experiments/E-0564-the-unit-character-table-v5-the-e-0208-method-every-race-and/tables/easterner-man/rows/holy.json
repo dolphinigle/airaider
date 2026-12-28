@@ -125,11 +125,11 @@
   "group": "holy",
   "job": "Holy (Spirit fighting style)",
   "id": "holy-4",
-  "name": "Korean queen's paladin",
+  "name": "Korean oathbroken paladin",
   "archetypeFamily": "loyal retainer",
-  "twist": "A faithful Korean paladin who guards his queen with a shining blade and quiet devotion.",
-  "personality": "faithful, disciplined, modest, brave",
-  "expression": "a steady, earnest gaze with a faint warm smile",
+  "twist": "An ashamed Korean fallen paladin who broke his holy oath to save his queen and still polishes his tarnished gold armour.",
+  "personality": "faithful, ashamed, disciplined, modest",
+  "expression": "lowered, earnest eyes with a faint, sad smile",
   "face": "a Korean face with fair skin, a square clean-shaven jaw, a straight nose, wide smooth cheekbones and a firm mouth; short neat dark brown hair brushed off the forehead, straight dark brows, devoted deep brown eyes with a soft fold",
   "body": "bara",
   "bodyText": "massive, upright bara build, very broad shoulders, thick chest, sculpted abs, strong neck and heavy arms, fair skin",
@@ -137,24 +137,24 @@
   "heightCm": 183,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "half-plate, queen's palace guard cuirass with striped puffed sleeves and knee breeches, western dress",
-  "clothes": "a queen's palace guard half-plate in polished gold, a smooth, unadorned breastplate with one upright ridge down the middle, moulded to his broad chest and joined to two plain belly plates narrowing to the waist, buckled shut at both sides with violet leather straps; a small pleated pale-sky ruff at the throat; very full puffed sleeves in broad upright stripes of queen's violet and pale sky, gathered at the elbow into plain golden forearm guards and violet leather gloves; a wide violet leather belt, full knee-length breeches in the same violet and pale-sky stripes, close pale-sky hose over strong calves and low violet leather shoes with gold buckles; no shoulder plates, no cape, the head bare",
+  "clothingSubtype": "tarnished gold full plate with a frayed half-cape",
+  "clothes": "full plate of once-bright gold, now tarnished brown in every groove, a broad breastplate shaped to his chest with a cracked sun disc at its centre, large rounded shoulder plates rubbed bright only where he polishes them, heavy gauntlets and greaves, a faded violet half-cape with a frayed hem hanging from one shoulder, ash-white quilting at the joints, head bare",
   "palette": [
    [
-    "paladin gold",
-    "#e3b94a"
+    "tarnished gold",
+    "#a8842f"
    ],
    [
-    "queen's violet",
-    "#5a3aa0"
+    "faded violet",
+    "#6b5a8e"
    ],
    [
-    "pale sky",
-    "#cfe6f7"
+    "ash white",
+    "#c9cbd0"
    ]
   ],
-  "kit": "a straight knightly longsword with a gilded crossguard, its blade shining with clear white-gold light",
-  "variant": "shining longsword",
+  "kit": "a straight knightly longsword with a dulled gilded crossguard, its white-gold light sunk to a dim glow",
+  "variant": "dimmed knightly longsword",
   "work": "Leadership: drills new recruits as the company's drill trainer",
   "heritage": "korean",
   "skin": "fair",

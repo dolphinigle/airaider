@@ -193,22 +193,23 @@
  },
  {
   "id": "two-handed-graceful-1",
-  "plan": "Never-drawn sword serves as his fish-carrying pole",
+  "plan": "Say no names: the black blade is listening",
   "kind": "attitude",
-  "shape": "walk",
-  "low": false,
+  "shape": "kneel or crouch",
+  "low": true,
   "eyes": "viewer",
-  "pose": "He strolls through the shallows, fish and herb bundles swinging from the sheathed longsword on his shoulder, his still gaze on the viewer.",
-  "place": "In hazy early sun, at a pebbled river ford below green hills.",
-  "out": "a heavy slate wool hooded cloak falling to the calves, a loose pale wheat wrap tunic with long sleeves, wide black-cherry trousers gathered at the ankles, dark cloth boots",
-  "kit": "a long two-handed sword in a black-cherry wooden scabbard",
-  "look": "fair skin, long black hair loosely tied low with strands at the temples, straight black brows, still dark brown eyes, clean-shaven",
+  "pose": "He kneels holding his smoking black sword firmly sheathed, one hand to his lips for silence, his calm eyes on the viewer.",
+  "place": "At windy dusk, beneath a lone bare tree on a grassy hill.",
+  "out": "a long faded-indigo Korean overcoat crossed closed at the chest with frayed calf-length hem and ash-grey ribbon, a high-collared ash-grey tunic, one sleeve tied up, loose ash trousers bound at the shins, black cloth boots",
+  "kit": "a long black sword in cord-bound scabbard, chained to his wrist",
+  "look": "fair skin, firm square clean-shaven jaw, long black hair tied low with loose strands at the temples, still dark brown eyes, straight black brows",
   "faces": [
-   "a still, untroubled gaze",
-   "a quiet warmth, eyes softened",
-   "a slow breath, jaw set",
-   "a short, puzzled pause"
-  ]
+   "still, lips closed",
+   "eyes softening, barely a smile",
+   "a silent, darkened gaze",
+   "breath caught, eyes on his sword"
+  ],
+  "ears": ""
  },
  {
   "id": "unarmed-2",

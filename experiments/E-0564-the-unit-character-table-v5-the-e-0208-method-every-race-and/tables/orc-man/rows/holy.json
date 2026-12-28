@@ -4,11 +4,11 @@
   "group": "holy",
   "job": "Holy (Spirit fighting style)",
   "id": "holy-1",
-  "name": "Orc outcast priest",
+  "name": "Orc crooked-halo paladin",
   "archetypeFamily": "bad boy",
-  "twist": "A rebellious orc priest thrown out of three temples whose healing light never fails.",
+  "twist": "A rebellious orc fallen paladin who wears his cracked halo crooked, grins about his fall and heals whomever the temple refused.",
   "personality": "rebellious, cocky, blunt, secretly caring",
-  "expression": "a lazy, insolent smirk with one brow raised",
+  "expression": "a lazy, insolent grin with one brow raised",
   "face": "moss-green skin, a lean adult face with sharp cheekbones and a strong straight nose, medium tusks with a thin gold ring on the right one, black hair in an undercut slicked back from the brow, insolent gold eyes under angled black brows, clean-shaven, small gold hoops in both pointed ears",
   "body": "bara",
   "bodyText": "massive sculpted build, moss-green skin, heavy chest, hard-cut abs and obliques, wide back, thick arms",
@@ -16,24 +16,24 @@
   "heightCm": 191,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "cutouts",
-  "clothes": "a sleeveless white priest's tunic closed at the front up to a high stiff collar, its sides and back torn out so the bare flanks and back show, loose gold cords slung around the waist, fitted black wool trousers, scuffed black boots",
+  "clothingSubtype": "cutouts, torn temple tunic with remnants of gold plate",
+  "clothes": "a sleeveless soot-black temple tunic with a high stiff collar, closed at the front, its sides and back torn out so the bare flanks and back show, one oversized tarnished gold shoulder plate strapped across the chest, a single matching gauntlet, a broad belt with a cracked sun buckle, fitted black wool trousers and scuffed boots with old gold shin plates",
   "palette": [
    [
-    "torn white",
-    "#fafaf5"
+    "soot black",
+    "#1f1e22"
    ],
    [
-    "temple black",
-    "#202024"
+    "old brass",
+    "#8f7434"
    ],
    [
-    "halo orange",
-    "#ffae42"
+    "ember orange",
+    "#ff9a3c"
    ]
   ],
-  "kit": "a crooked halo of warm orange-gold healing light, with no weapon",
-  "variant": "crooked healing halo",
+  "kit": "a cracked halo of ember-orange healing light floating crooked above his head, with no weapon",
+  "variant": "cracked crooked halo",
   "work": "Roguery: a courtier of the Salon who charms guests with bold talk and frank compliments"
  },
  {

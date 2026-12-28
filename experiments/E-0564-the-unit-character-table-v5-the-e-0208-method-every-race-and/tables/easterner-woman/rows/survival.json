@@ -121,9 +121,9 @@
   "group": "survival",
   "job": "Survival (work skill)",
   "id": "survival-4",
-  "name": "Chinese river fisher",
+  "name": "Chinese vault treasure hunter",
   "archetypeFamily": "trickster",
-  "twist": "A grinning Chinese fisher who tricks the cleverest carp and the cleverest customers alike.",
+  "twist": "A grinning Chinese treasure hunter who fishes jewels out of trapped vaults with a rope and hook and never touches the floor.",
   "personality": "sly, playful, confident, quick-witted",
   "expression": "a crooked, teasing grin with one raised brow",
   "face": "a Chinese face, an adult woman with sun-tanned skin, a lively diamond-shaped face, wide cheekbones, a softly rounded nose, upturned teasing brown eyes, arched brows and a wide, full-lipped mouth; black hair in a messy braid to the waist, with loose damp strands around her face and a carp-orange cord at its end",
@@ -132,25 +132,25 @@
   "mark": "",
   "heightCm": 166,
   "clothingFamily": "revealing",
-  "clothingSubtype": "midriff top over full-length trousers",
-  "clothes": "a sleeveless carp-orange river blouse with a high collar and silk knot buttons, open down both sides and tied above the waist over a reed-cream chest wrap, long loose deep-blue trousers knotted at the calves, a reed-cream rope belt and flat sandals; bare arms, sides and midriff",
+  "clothingSubtype": "midriff top over full-length trousers, vault climber",
+  "clothes": "a sleeveless jade-green silk top with a high collar and knot buttons, cut off below the bust and open at both sides over an ink-black chest wrap, a bare midriff, a carp-orange rope harness buckled around the waist and hips, full-length ink-black trousers bound close from knee to ankle, black fingerless gloves and soft split-toed climbing shoes",
   "palette": [
+   [
+    "vault jade",
+    "#1fa37a"
+   ],
+   [
+    "ink black",
+    "#1c2130"
+   ],
    [
     "carp orange",
     "#ff8438"
-   ],
-   [
-    "deep water",
-    "#1b4f72"
-   ],
-   [
-    "reed cream",
-    "#e8e0b2"
    ]
   ],
-  "kit": "a weighted round cast net and a slim bamboo fishing rod with a cork float",
-  "variant": "cast net and rod",
-  "work": "Survival: catches river fish for the camp's kitchen",
+  "kit": "a long orange silk rope with a three-pronged bronze hook, a roll of slim lockpicks and a small pouch of bright jewels",
+  "variant": "rope and grappling hook",
+  "work": "Survival: catches river fish with line and hook for the camp's kitchen",
   "heritage": "chinese",
   "skin": "tanned",
   "dress": "eastern"

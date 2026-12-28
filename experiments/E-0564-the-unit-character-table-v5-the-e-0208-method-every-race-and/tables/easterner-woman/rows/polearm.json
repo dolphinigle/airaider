@@ -43,9 +43,9 @@
   "group": "polearm",
   "job": "Polearm (Melee fighting style)",
   "id": "polearm-2",
-  "name": "Japanese naginata gentlewoman",
+  "name": "Japanese lullaby reaper",
   "archetypeFamily": "sweetheart",
-  "twist": "A graceful Japanese lady who defends her household with a naginata and a gentle word.",
+  "twist": "A graceful Japanese reaper in a black hood who carries lost travellers' souls home by lantern light and hums them lullabies.",
   "personality": "gentle, devoted, graceful, steadfast",
   "expression": "a soft, closed-lipped smile with a steady gaze",
   "face": "a Japanese face with fair skin, a smooth oval shape, a slim high-bridged nose and small soft lips; soft dark almond eyes with long lashes under fine arched brows; glossy black hair, long and straight, parted in the centre and tied low with a white ribbon",
@@ -53,25 +53,25 @@
   "bodyText": "tall and willowy with long legs, a narrow waist, a graceful neck and light muscle, fair skin on slim forearms",
   "mark": "",
   "heightCm": 164,
-  "clothingFamily": "uniform, plain",
-  "clothingSubtype": "household retainer's kimono and hakama",
-  "clothes": "a pale apricot cotton retainer's kimono with a neat crossed collar and a small wisteria-flower pattern at the hem of the sleeves, the sleeves tied back with wisteria-purple cords, tucked into long pleated dark tea-green hakama with a flat wisteria waist sash, white split-toed socks and straw sandals; covered and loose, only the forearms and neck showing",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded kimono and hakama",
+  "clothes": "a black silk travelling hood draped softly over her hair and shoulders, a mist-grey kimono with a neatly crossed white collar and small white spider lilies at the sleeve hems, tucked into long pleated blue-black hakama with a flat apricot waist sash; white split-toed socks and straw sandals; covered and loose, only her face and hands showing",
   "palette": [
    [
+    "night black",
+    "#1d2230"
+   ],
+   [
+    "mist grey",
+    "#cdd3dc"
+   ],
+   [
     "pale apricot",
-    "#ffd2a8"
-   ],
-   [
-    "wisteria",
-    "#9f86d6"
-   ],
-   [
-    "dark tea green",
-    "#3c4a2c"
+    "#ffc48f"
    ]
   ],
-  "kit": "a naginata with a slim curved steel blade, a small round guard and a dark green lacquered shaft with a wisteria silk tassel",
-  "variant": "lacquered naginata",
+  "kit": "a long-shafted scythe with a slender curved blade and black lacquered shaft, and a white paper lantern with a pale apricot glow",
+  "variant": "long-shafted lacquered scythe",
   "work": "tailoring: sews and mends the company's kimono, shirts and bedding by needle",
   "heritage": "japanese",
   "skin": "fair",
