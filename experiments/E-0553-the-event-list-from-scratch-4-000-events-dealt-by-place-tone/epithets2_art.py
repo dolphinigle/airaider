@@ -21,7 +21,7 @@ def build(name, group, *P):
     V = dict(p.rsplit('=', 1) for p in P); S = {(r['key'], r['cast']): r for g in group.split('+') for r in X.picks(g)}; out = []
     for n, k in enumerate(dict.fromkeys(k for k, _ in S)):
         if V and k not in V: continue
-        v = int(V.get(k, 3 + n % 2)); r = S[k, v]; w = k.split('|')[1]
+        v = int(V.get(k, 3 + (n + n // 2) % 2)); r = S[k, v]; w = k.split('|')[1]
         out.append(dict(id=f'{slug(k)}-{v}', why=f'{{A}} is a {w}. ' + re.sub(r'^\{A\} is a \w+\. ', '', X.event(k)).split(' The enemy is known')[0][:330], v=v, who='men and women', title=r['title'], text=r['text'].replace('{nickname}', 'Lucky')))
     A.save(name, out); open(A.D + name + '-note.txt', 'w').write(NOTE)
 def read(name):

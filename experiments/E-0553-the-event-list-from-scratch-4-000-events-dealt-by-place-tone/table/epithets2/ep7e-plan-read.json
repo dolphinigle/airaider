@@ -1,0 +1,52 @@
+[
+ {
+  "id": "ep-slept-in-a-tent-thrall-4",
+  "fault": "The trophy mask on the wall is what the story turns on, but only the view mentions it. \"Mask between the two\" could be painted as a mask held or worn by someone.",
+  "set": {
+   "place": "the plain stone great hall of a fort, a large carved wooden tribal mask hung on the wall as a trophy",
+   "view": "medium, the two standing on either side of the wall mask, both faces seen"
+  },
+  "serious": 2
+ },
+ {
+  "id": "ep-the-right-form-merc-4",
+  "fault": "The carved seal is what the story turns on, but the plan never shows it or has her using it. It would be missing or tiny.",
+  "set": {
+   "people": [
+    [
+     "Shizuka, the former official at her desk, holding up a large carved wooden seal over a freshly stamped letter, 45",
+     "easterner",
+     "woman",
+     "plump",
+     ""
+    ],
+    [
+     "the merc who carved the seal, watching her, his knife on his belt, 36",
+     "wolfkin",
+     "man",
+     "burly",
+     "brown wolf"
+    ]
+   ],
+   "view": "close, across the desk, the seal large in front, both faces seen"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-one-hood-too-many-thrall-3",
+  "fault": "He leads everybody home, but the fort is in the distance. If they walk towards it, his face is seen from behind; if they face us, they are marching away from home.",
+  "set": {
+   "place": "a windy heath road",
+   "view": "low, from the front, his face clear, flag against the sky, the crowd following behind"
+  },
+  "serious": 4
+ },
+ {
+  "id": "ep-for-rent-merc-4",
+  "fault": "The view is confusing: looking from the steps, a merc standing at the door would be seen from behind, and with her face frontal the miller facing her would show only his back.",
+  "set": {
+   "view": "from the foot of the steps, the two turned three-quarter towards each other, both faces seen, the company behind them"
+  },
+  "serious": 2
+ }
+]
