@@ -324,7 +324,7 @@ Page: https://claude.ai/artifact/A1H4YWh59gqdZ5RGvZJ7Kj (`lands_page2.py`): the 
 - **The pilot (point 3270): the painter keeps to it.** Five undrawn stories of each kind by chance (`table/art/behind-pilot.json`; `behind_draw.sh`, `behind_look.sh`, `behind_page.py`; page https://claude.ai/artifact/Bx6TafAJMximu8StMgLL9g). Haiku counted the people behind without knowing the plan: nobody 0, 0, 0, 0, 0; a few 3, 3, 4, 5, 5; a crowd 12, 14, 15, 20+, 20+. One drawn again (e0566-3: the kneeling thrall's face too young; his age written into the prompt; first try in `raw/behind/tries`). **Accepted (point 3277):** "the distrbition and samples look excellent"; the 15 are filed in the final set (`pilot_file.py`, mark `behind` in `drawn.json`), so 17,055 planned stories are undrawn.
 - **Left:** 231 undrawn stories have no plan yet (210 of them the land and region events' other three).
 
-## Four stories for every tier-up of a building (2026-12-28; points 3263, 3322, FT-128): IN THE FINAL LIST, ALL 159 PICTURES DRAWN; the pictures wait for the designer's look
+## Four stories for every tier-up of a building (2026-12-28; points 3263, 3322, FT-128): IN THE FINAL LIST, ALL 159 PICTURES DRAWN AND ACCEPTED
 
 Page: https://claude.ai/artifact/ESxoyc64SjLKDTVUDzyRir (`tiers4_page.py`): five buildings in full, and the land and idea of all 159 tier-ups.
 
