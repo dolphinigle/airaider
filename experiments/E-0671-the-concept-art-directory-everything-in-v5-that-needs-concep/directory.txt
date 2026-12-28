@@ -170,10 +170,10 @@ D | The covers and the foyer | Cloaks, cages, wrapped relics; six foyers | openi
 D | Lootbox | From landing to the best find | lootbox/open-*.jpg | | BoxReveal.tsx:80
 
 ## Items and relics
-T | Inventory | The potions, books and orbs in stock; who or what each can be used on; Sell | | Was "needs none" (pt 2389); asked for in pt 2996 (FT-152) | Inventory.tsx:44
-T | Using an item | The moment it works, and what changed | | | Inventory.tsx:105
+D | Inventory | The potions, books and orbs in stock; who or what each can be used on; Sell | inventory-guide/*.jpg | Accepted (pt 3272, E-0711): the mock is the guide, nothing painted | Inventory.tsx:44
+D | Using an item | The moment it works, and what changed | inventory-guide/03-star-used.jpg | In the middle of the Inventory's page, every item to try in the mock (pt 3272, E-0711) | Inventory.tsx:105
 D | Relic page | A relic picked, a person picked, on paper | relics/relic-page-*.jpg | | Relics.tsx:292
-T | An orb on a relic | The slots spin, a bonus changes | | | Relics.tsx:65, 487
+D | An orb on a relic | The slots spin, a bonus changes | inventory-guide/07-relic-rerolled.jpg | In the Inventory's mock (pt 3272, E-0711) | Relics.tsx:65, 487
 D | A prize from anywhere | One card over the screen | loot/any-other-prize.jpg | | RewardPopup.tsx:47
 
 ## Market

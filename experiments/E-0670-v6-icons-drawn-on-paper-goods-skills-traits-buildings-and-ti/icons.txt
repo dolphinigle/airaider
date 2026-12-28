@@ -72,7 +72,7 @@ Climbing rope; Whetstone; Padded jack; Map; Healing draught; Smelling salts
 Venom coating; Corrosive coating; Soulbane coating; Melting coating; Withering rite; Null ward; Vigil charm; Fire ward scroll; Frost ward scroll; Storm ward scroll; Shrapnel Bomb; Spirit Bomb; Dark Bomb; Turn undead scroll; Chilling elixir; Blinding smoke
 
 == Prizes and items | things | loot, Warehouse, quests
-Healing Potion; Raise a star; Raise a random skill; Raise the best skill; Risky star raise; Skill training (any skill); Random skill training; Add a craft skill; Add a fighting skill; Risky new skill; Trade attributes; New attack; Remove a skill
+Healing Potion; Raise a star; Raise a random skill; Raise the best skill; Risky star raise; Skill training (any skill); Random skill training; Add a craft skill; Add a fighting skill; Risky new skill; Trade attributes; New attack; Remove a skill; Reroll orb; Exalt orb
 Recruit (a cloaked figure); Captive (a covered cage); Lootbox; Blueprint; New race to find (blueprint); Decoration; Goods as a prize (a crate); Manpower +1
 ~ a training book or star raise for one skill = the book or star with that skill's icon
 * the 15 opened and closed boxes; the painted loot card pictures: gold twice, potion, three books
@@ -181,5 +181,5 @@ Winter: Farm, Pasture, Hunter's Lodge
 ? Atelier: Figurines 2
 # NOT NEEDED IN V6, by the designer's rulings: Power (2414); Hunt, Best fit, Pin (2346); workers' faces on tiles (2196); a warning for a busy merc (1930); zoom, minimap and alert tabs on the fort (2067); "Won" (2164); relic slots on rooms; the icon key, the AI log; the Disable switch (2533).
 # WORDS OR PAINT, not icons: rarity (a painted band), body type and height, thralls' dispositions, foe types and archetypes (the foe's face), hits in a fight.
-# RELICS WAIT: reworked completely (the designer, 2026-12-26), so nothing that is only for relics is listed: their kinds, effects, orbs, prize, menu, buttons, quest mix, the Combinator.
+# RELICS WAIT: reworked completely (the designer, 2026-12-26), so nothing that is only for relics is listed: their kinds, effects, prize, menu, buttons, quest mix, the Combinator.
 # LATER, on the designer's word (2026-12-26): moodlets and the weather and seasons abroad (Blood Moon and the like), once v6's events are built; settings, sound and saves, once v6's settings are built. As listed before: git, commit "E-0670 round 7".

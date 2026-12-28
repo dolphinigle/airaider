@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 40 | 15 | 94 | 8 | 8 | 12 | 177 |
+| 37 | 15 | 97 | 8 | 8 | 12 | 177 |
 
 ## Starting the game
 
@@ -57,7 +57,7 @@
 | **Part done** | Life in the fort | Work, walk, rest, chat | `hold/detail-6-work-sprites-in-rooms-mixed-T3.jpg`, `hold/detail-1-zoom-2x3-mixed-T3.jpg` | Missing: patients in bed, sparring, a lesson, the squad waiting in the War Room, arrivals on the road | hold/Life.tsx:62 |
 | **To do** | A room with an event in it | The room lit up, its people in the scene |  |  | Hold.tsx:116 |
 | **To do** | Pops at the week's end | "+2 Morale", "Level 9!" over the heads in the fort |  |  | hold/Life.tsx:178 |
-| **Part done** | The rooms | 53 buildings, six tiers | `rooms/room-handlers-hall.jpg` and 17 more | Seven rooms and four earlier ones are drawn as concepts; the rest is the rooms' own job | hold/art.ts:21 |
+| **Part done** | The rooms | 53 buildings, six tiers | `rooms/increase-tier-brewery.jpg` and 21 more | Seven rooms and four earlier ones are drawn as concepts; the rest is the rooms' own job | hold/art.ts:21 |
 | Done | How a room is built from layers | Facade, walkway, rail, foreground | `hold/detail-9-smithy-foreground-in-room-mixed-T3.jpg`, `hold/detail-11-broker-foreground-in-room-mixed.jpg` | Tiers 3 and 4 have their piece sheets |  |
 | **To do** | Piece sheets for tiers 1, 2, 5 and 6 | Facade, stair, walkway, rail and decorations, cut out |  | v5: 70 pieces | hold/scene.ts:111 |
 | Needs none | Simple view | Tiny houses with face tokens in place of the rooms |  | The data view took its place (Claude's reading) | Hold.tsx:134 |
@@ -73,7 +73,7 @@
 | **To do** | How the numbers add up | The work of a building, line by line |  |  | Building.tsx:59 |
 | **To do** | Who works here | The list to fill a seat: skill, work before and after, where they come from |  |  | JobSlots.tsx:155 |
 | Done | Upgrades | A row a tier, the next one big; V and VI at the end of the game | `screens/building-2-farm-upgrades.jpg`, `screens/building-2-farm-upgrades-tier-v.jpg`, `screens/building-3-smithy-upgrades.jpg` | On paper (pts 2645, 2649) | Research.tsx:193 |
-| **Done** | The "increase tier" picture | The building's room as an open box, the tier's colour on its walls, one a tier | `rooms/increase-tier-*.jpg` | All 53 buildings at tiers 1 to 4 drawn and accepted (pts 3233 to 3252), in the assets repo `v6/fort/increase-tier`; tiers 5 and 6 wait for their upgrades (FT-072) | Research.tsx:193 |
+| **Part done** | The "increase tier" picture | The whole building as a small island of land, one a tier | `screens/building-2-farm-upgrades-tier-v.jpg` | The look is picked on the farm (pt 2641), the smithy drawn too; the other buildings: FT-136 | Research.tsx:193 |
 | Needs none | A building not built yet | Its page greyed, with Build |  | Dropped: the shelf and the tree show it (pt 2795) | Research.tsx:166 |
 | Done | Morale buildings | What it serves, on, off, run out | `screens/building-4-tavern.jpg`, `screens/building-7-dormitory.jpg` |  |  |
 | Done | Dormitory's rooms | Each merc in their people's room | `screens/building-8-dormitory-rooms.jpg`, `screens/rooms-1.jpg`, `screens/rooms-2.jpg`, `screens/rooms-3.jpg` |  | Housing.tsx:52 |
@@ -211,10 +211,10 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| **To do** | Inventory | The potions, books and orbs in stock; who or what each can be used on; Sell |  | Was "needs none" (pt 2389); asked for in pt 2996 (FT-152) | Inventory.tsx:44 |
-| **To do** | Using an item | The moment it works, and what changed |  |  | Inventory.tsx:105 |
+| Done | Inventory | The potions, books and orbs in stock; who or what each can be used on; Sell | `inventory-guide/01-page.jpg` and 8 more | Accepted (pt 3272, E-0711): the mock is the guide, nothing painted | Inventory.tsx:44 |
+| Done | Using an item | The moment it works, and what changed | `inventory-guide/03-star-used.jpg` | In the middle of the Inventory's page, every item to try in the mock (pt 3272, E-0711) | Inventory.tsx:105 |
 | Done | Relic page | A relic picked, a person picked, on paper | `relics/relic-page-1-relic-picked.jpg`, `relics/relic-page-2-person-picked.jpg` |  | Relics.tsx:292 |
-| **To do** | An orb on a relic | The slots spin, a bonus changes |  |  | Relics.tsx:65, 487 |
+| Done | An orb on a relic | The slots spin, a bonus changes | `inventory-guide/07-relic-rerolled.jpg` | In the Inventory's mock (pt 3272, E-0711) | Relics.tsx:65, 487 |
 | Done | A prize from anywhere | One card over the screen | `loot/any-other-prize.jpg` |  | RewardPopup.tsx:47 |
 
 ## Market
