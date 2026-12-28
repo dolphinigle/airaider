@@ -33,7 +33,7 @@ for k,name,race,bg,ink,m,w in F:
         BOD[k,g]=top+chosen
         for x in top+chosen: got[g][x]=got[g].get(x,0)+1
         cells+=f'<div class="g"><b>{"Men" if g=="man" else "Women"}</b><ul>'+''.join(f'<li>{x}</li>' for x in top)+''.join(f'<li class="f">{x}</li>' for x in chosen)+'</ul></div>'
-    rows+=f'<section style="--c:{bg};--t:{ink}"><h2><img src="{mark(k)}" alt="" width="64" height="64">{name}</h2><div class="job"><h4>{card(name)[0]}</h4><p>{card(name)[1]}</p><p><b>Look:</b> {CON["looks"][k]}</p></div><div class="gs">{cells}</div></section>'
+    rows+=f'<section style="--c:{bg};--t:{ink}"><h2><img src="{mark(k)}" alt="" width="64" height="64">{name}</h2><div class="job"><h4>{card(name)[0]}</h4><p>{card(name)[1]}</p><p><b>Theme:</b> {CON["themes"][k]}</p></div><div class="gs">{cells}</div></section>'
 # mature women (point 3571) have no quota yet: the men's share is used, the rest scaled down
 n=sum(want['woman'].values()); m=want['man']['mature']/sum(want['man'].values()); want['woman']['mature']=n*m/(1-m)
 def bars(g):
