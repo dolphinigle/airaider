@@ -1,0 +1,502 @@
+[
+ {
+  "id": "wolf",
+  "concept": "Wolf (Beasts)",
+  "artConcept": "A wolf's head, howling."
+ },
+ {
+  "id": "stag",
+  "concept": "Stag (Beasts)",
+  "artConcept": "A stag's head with wide antlers."
+ },
+ {
+  "id": "bear",
+  "concept": "Bear (Beasts)",
+  "artConcept": "A bear standing on its hind legs, its claws raised."
+ },
+ {
+  "id": "boar",
+  "concept": "Boar (Beasts)",
+  "artConcept": "A charging boar with big tusks."
+ },
+ {
+  "id": "lion",
+  "concept": "Lion (Beasts)",
+  "artConcept": "A lion's head with a full mane, roaring."
+ },
+ {
+  "id": "horse",
+  "concept": "Horse (Beasts)",
+  "artConcept": "A horse rearing up."
+ },
+ {
+  "id": "fox",
+  "concept": "Fox (Beasts)",
+  "artConcept": "A sitting fox, its bushy tail curled round its feet."
+ },
+ {
+  "id": "bull",
+  "concept": "Bull (Beasts)",
+  "artConcept": "A bull's head with long horns, seen from the front."
+ },
+ {
+  "id": "ram",
+  "concept": "Ram (Beasts)",
+  "artConcept": "A ram's head with thick, curled horns."
+ },
+ {
+  "id": "cat",
+  "concept": "Cat (Beasts)",
+  "artConcept": "A cat with an arched back and its tail in the air."
+ },
+ {
+  "id": "hound",
+  "concept": "Hound (Beasts)",
+  "artConcept": "A lean hound running at full stretch."
+ },
+ {
+  "id": "rat",
+  "concept": "Rat (Beasts)",
+  "artConcept": "A rat sitting up with a piece of cheese in its paws."
+ },
+ {
+  "id": "hare",
+  "concept": "Hare (Beasts)",
+  "artConcept": "A hare sitting up with long, straight ears."
+ },
+ {
+  "id": "bee",
+  "concept": "Bee (Beasts)",
+  "artConcept": "A fat bee seen from above, its wings open."
+ },
+ {
+  "id": "snake",
+  "concept": "Snake (Beasts)",
+  "artConcept": "A coiled snake, its head raised to strike."
+ },
+ {
+  "id": "scorpion",
+  "concept": "Scorpion (Beasts)",
+  "artConcept": "A scorpion seen from above, its sting curled over."
+ },
+ {
+  "id": "spider",
+  "concept": "Spider (Beasts)",
+  "artConcept": "A fat spider seen from above."
+ },
+ {
+  "id": "bat",
+  "concept": "Bat (Beasts)",
+  "artConcept": "A bat with its wings spread wide."
+ },
+ {
+  "id": "elephant",
+  "concept": "Elephant (Beasts)",
+  "artConcept": "An elephant's head with long tusks, seen from the front."
+ },
+ {
+  "id": "hedgehog",
+  "concept": "Hedgehog (Beasts)",
+  "artConcept": "A hedgehog with all its spines up."
+ },
+ {
+  "id": "lark",
+  "concept": "Lark (Birds and sea creatures)",
+  "artConcept": "A lark in flight."
+ },
+ {
+  "id": "raven",
+  "concept": "Raven (Birds and sea creatures)",
+  "artConcept": "A cawing raven, seen from the side."
+ },
+ {
+  "id": "eagle",
+  "concept": "Eagle (Birds and sea creatures)",
+  "artConcept": "An eagle with spread wings, seen from the front."
+ },
+ {
+  "id": "owl",
+  "concept": "Owl (Birds and sea creatures)",
+  "artConcept": "An owl with big round eyes, looking straight ahead."
+ },
+ {
+  "id": "rooster",
+  "concept": "Rooster (Birds and sea creatures)",
+  "artConcept": "A crowing rooster with a proud tail."
+ },
+ {
+  "id": "swan",
+  "concept": "Swan (Birds and sea creatures)",
+  "artConcept": "A swan with its wings raised."
+ },
+ {
+  "id": "peacock",
+  "concept": "Peacock (Birds and sea creatures)",
+  "artConcept": "A peacock with its tail open like a fan."
+ },
+ {
+  "id": "octopus",
+  "concept": "Octopus (Birds and sea creatures)",
+  "artConcept": "An octopus with its arms spread."
+ },
+ {
+  "id": "crab",
+  "concept": "Crab (Birds and sea creatures)",
+  "artConcept": "A crab with both claws raised."
+ },
+ {
+  "id": "shark",
+  "concept": "Shark (Birds and sea creatures)",
+  "artConcept": "A leaping shark with open jaws."
+ },
+ {
+  "id": "whale",
+  "concept": "Whale (Birds and sea creatures)",
+  "artConcept": "A whale blowing a fountain of water."
+ },
+ {
+  "id": "seahorse",
+  "concept": "Seahorse (Birds and sea creatures)",
+  "artConcept": "A seahorse with a curled tail."
+ },
+ {
+  "id": "turtle",
+  "concept": "Turtle (Birds and sea creatures)",
+  "artConcept": "A turtle seen from above."
+ },
+ {
+  "id": "shell",
+  "concept": "Shell (Birds and sea creatures)",
+  "artConcept": "A scallop shell."
+ },
+ {
+  "id": "dragon",
+  "concept": "Dragon (Monsters)",
+  "artConcept": "A dragon curled up with its wings raised."
+ },
+ {
+  "id": "griffin",
+  "concept": "Griffin (Monsters)",
+  "artConcept": "A standing griffin, one claw raised."
+ },
+ {
+  "id": "hydra",
+  "concept": "Hydra (Monsters)",
+  "artConcept": "Three snarling snake heads on one body."
+ },
+ {
+  "id": "unicorn",
+  "concept": "Unicorn (Monsters)",
+  "artConcept": "A unicorn's head with a long horn."
+ },
+ {
+  "id": "phoenix",
+  "concept": "Phoenix (Monsters)",
+  "artConcept": "A phoenix rising out of flames."
+ },
+ {
+  "id": "medusa",
+  "concept": "Medusa (Monsters)",
+  "artConcept": "A woman's stern face, big snakes for hair."
+ },
+ {
+  "id": "winged-horse",
+  "concept": "Winged horse (Monsters)",
+  "artConcept": "A flying horse with spread wings."
+ },
+ {
+  "id": "demon",
+  "concept": "Demon (Monsters)",
+  "artConcept": "A grinning demon's face with big horns."
+ },
+ {
+  "id": "winged-eye",
+  "concept": "Winged eye (Monsters)",
+  "artConcept": "One big open eye with bat wings."
+ },
+ {
+  "id": "sea-serpent",
+  "concept": "Sea serpent (Monsters)",
+  "artConcept": "A sea serpent, its head and two loops of its body above the waves."
+ },
+ {
+  "id": "goblin",
+  "concept": "Goblin (Monsters)",
+  "artConcept": "A goblin's sly face with long, pointed ears."
+ },
+ {
+  "id": "ghost",
+  "concept": "Ghost (Monsters)",
+  "artConcept": "A wailing ghost with its arms raised."
+ },
+ {
+  "id": "crossed-swords",
+  "concept": "Crossed swords (Arms)",
+  "artConcept": "Two crossed swords."
+ },
+ {
+  "id": "war-axe",
+  "concept": "War axe (Arms)",
+  "artConcept": "One big double-bladed axe, upright."
+ },
+ {
+  "id": "helmet",
+  "concept": "Helmet (Arms)",
+  "artConcept": "A closed knight's helmet with a plume."
+ },
+ {
+  "id": "bow",
+  "concept": "Bow (Arms)",
+  "artConcept": "A drawn bow with an arrow on the string."
+ },
+ {
+  "id": "shield",
+  "concept": "Shield (Arms)",
+  "artConcept": "A round shield with an iron boss."
+ },
+ {
+  "id": "war-hammer",
+  "concept": "War hammer (Arms)",
+  "artConcept": "A heavy war hammer, upright."
+ },
+ {
+  "id": "mailed-fist",
+  "concept": "Mailed fist (Arms)",
+  "artConcept": "A raised fist in an iron glove."
+ },
+ {
+  "id": "trident",
+  "concept": "Trident (Arms)",
+  "artConcept": "A trident, upright."
+ },
+ {
+  "id": "flail",
+  "concept": "Flail (Arms)",
+  "artConcept": "A spiked iron ball on a chain and a stick."
+ },
+ {
+  "id": "pierced-heart",
+  "concept": "Pierced heart (Arms)",
+  "artConcept": "A heart with a dagger through it."
+ },
+ {
+  "id": "cannon",
+  "concept": "Cannon (Arms)",
+  "artConcept": "A cannon on two wheels."
+ },
+ {
+  "id": "sword-in-the-stone",
+  "concept": "Sword in the stone (Arms)",
+  "artConcept": "A sword stuck in a rock."
+ },
+ {
+  "id": "tower",
+  "concept": "Tower (Fort and trades)",
+  "artConcept": "A castle tower."
+ },
+ {
+  "id": "gate",
+  "concept": "Gate (Fort and trades)",
+  "artConcept": "A castle gate with its iron grating down."
+ },
+ {
+  "id": "crown",
+  "concept": "Crown (Fort and trades)",
+  "artConcept": "A crown with tall points."
+ },
+ {
+  "id": "anvil",
+  "concept": "Anvil (Fort and trades)",
+  "artConcept": "An anvil with a hammer lying on it."
+ },
+ {
+  "id": "anchor",
+  "concept": "Anchor (Fort and trades)",
+  "artConcept": "An anchor with a rope round it."
+ },
+ {
+  "id": "ship",
+  "concept": "Ship (Fort and trades)",
+  "artConcept": "A sailing ship with a full sail."
+ },
+ {
+  "id": "horn",
+  "concept": "Horn (Fort and trades)",
+  "artConcept": "A curved hunting horn on a cord."
+ },
+ {
+  "id": "bell",
+  "concept": "Bell (Fort and trades)",
+  "artConcept": "A big bell."
+ },
+ {
+  "id": "book",
+  "concept": "Book (Fort and trades)",
+  "artConcept": "An open book."
+ },
+ {
+  "id": "chalice",
+  "concept": "Chalice (Fort and trades)",
+  "artConcept": "A chalice set with jewels."
+ },
+ {
+  "id": "cauldron",
+  "concept": "Cauldron (Fort and trades)",
+  "artConcept": "A bubbling cauldron on three legs."
+ },
+ {
+  "id": "lute",
+  "concept": "Lute (Fort and trades)",
+  "artConcept": "A lute."
+ },
+ {
+  "id": "old-oak",
+  "concept": "Old oak (Plants)",
+  "artConcept": "An old oak tree with its roots."
+ },
+ {
+  "id": "rose",
+  "concept": "Rose (Plants)",
+  "artConcept": "A rose in bloom on its thorny stem."
+ },
+ {
+  "id": "wheat",
+  "concept": "Wheat (Plants)",
+  "artConcept": "A tied sheaf of wheat."
+ },
+ {
+  "id": "thistle",
+  "concept": "Thistle (Plants)",
+  "artConcept": "A thistle flower with spiky leaves."
+ },
+ {
+  "id": "pine",
+  "concept": "Pine (Plants)",
+  "artConcept": "A tall pine tree."
+ },
+ {
+  "id": "fleur-de-lis",
+  "concept": "Fleur-de-lis (Plants)",
+  "artConcept": "A fleur-de-lis."
+ },
+ {
+  "id": "grapes",
+  "concept": "Grapes (Plants)",
+  "artConcept": "A bunch of grapes with one leaf."
+ },
+ {
+  "id": "toadstool",
+  "concept": "Toadstool (Plants)",
+  "artConcept": "A spotted toadstool."
+ },
+ {
+  "id": "acorn",
+  "concept": "Acorn (Plants)",
+  "artConcept": "An acorn with two oak leaves."
+ },
+ {
+  "id": "laurel",
+  "concept": "Laurel (Plants)",
+  "artConcept": "A laurel wreath."
+ },
+ {
+  "id": "sun",
+  "concept": "Sun (Sky and fire)",
+  "artConcept": "A sun with a calm face and thick rays."
+ },
+ {
+  "id": "moon",
+  "concept": "Moon (Sky and fire)",
+  "artConcept": "A crescent moon with a sleeping face."
+ },
+ {
+  "id": "star",
+  "concept": "Star (Sky and fire)",
+  "artConcept": "A star with eight points."
+ },
+ {
+  "id": "comet",
+  "concept": "Comet (Sky and fire)",
+  "artConcept": "A comet with a long tail."
+ },
+ {
+  "id": "lightning",
+  "concept": "Lightning (Sky and fire)",
+  "artConcept": "One bold bolt of lightning."
+ },
+ {
+  "id": "campfire",
+  "concept": "Campfire (Sky and fire)",
+  "artConcept": "A campfire on crossed logs."
+ },
+ {
+  "id": "torch",
+  "concept": "Torch (Sky and fire)",
+  "artConcept": "A burning torch."
+ },
+ {
+  "id": "snowflake",
+  "concept": "Snowflake (Sky and fire)",
+  "artConcept": "One big snowflake."
+ },
+ {
+  "id": "crowned-skull",
+  "concept": "Crowned skull (Death and luck)",
+  "artConcept": "A skull wearing a crown."
+ },
+ {
+  "id": "skull-and-bones",
+  "concept": "Skull and bones (Death and luck)",
+  "artConcept": "A skull over two crossed bones."
+ },
+ {
+  "id": "hourglass",
+  "concept": "Hourglass (Death and luck)",
+  "artConcept": "An hourglass."
+ },
+ {
+  "id": "dice",
+  "concept": "Dice (Death and luck)",
+  "artConcept": "Two dice showing a six and a one."
+ },
+ {
+  "id": "horseshoe",
+  "concept": "Horseshoe (Death and luck)",
+  "artConcept": "A horseshoe."
+ },
+ {
+  "id": "clover",
+  "concept": "Clover (Death and luck)",
+  "artConcept": "A clover with four leaves."
+ },
+ {
+  "id": "angry-goose",
+  "concept": "Angry goose (Misfits)",
+  "artConcept": "An angry goose with its neck stretched out."
+ },
+ {
+  "id": "old-boot",
+  "concept": "Old boot (Misfits)",
+  "artConcept": "A worn-out boot, a toe peeking through the hole."
+ },
+ {
+  "id": "tankard",
+  "concept": "Tankard (Misfits)",
+  "artConcept": "A foaming beer tankard."
+ },
+ {
+  "id": "teddy-bear",
+  "concept": "Teddy bear (Misfits)",
+  "artConcept": "A patched teddy bear with a button eye."
+ },
+ {
+  "id": "castle-snail",
+  "concept": "Castle snail (Misfits)",
+  "artConcept": "A snail with a little castle for its shell."
+ },
+ {
+  "id": "flying-pig",
+  "concept": "Flying pig (Misfits)",
+  "artConcept": "A fat pig with small wings."
+ }
+]
