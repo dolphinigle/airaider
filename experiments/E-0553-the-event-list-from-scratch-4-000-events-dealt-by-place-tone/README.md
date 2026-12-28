@@ -362,7 +362,7 @@ Page: https://claude.ai/artifact/A1H4YWh59gqdZ5RGvZJ7Kj (`lands_page2.py`): the 
 
 ## The Beast Handler events (FT-167, D-1103 points 3369, 3374; 2026-12-28)
 
-36 events, four stories each (e5444 to e5479: 19 ★, 14 ★★, 2 ★★★, 1 ★★★★; 25 good, 11 bad), and one line of minor news for "a merc joins" (n0863). **Pilot page with 5 pictures and the plan of the other 31: https://claude.ai/artifact/9JmEAH82JZNNzEhdm3N1Zq (slug 43440258-80d0-4fae-828b-8f89fe189658). Accepted (point 3397: "the rest are good"; the polecat became the Muddy Dog); in the final list. All 36 pictures are drawn (40 draws: four again, for a too young face, a man read as a woman, bare skin, a tiny magpie) and on the page. 34 accepted and filed (`beast_file.py`, point 3411); the horse picture is drawn again and the cruel merc's event (e5450) thought of anew with a dim merc (`beast_event.py`): these two wait for a look.**
+36 events, four stories each (e5444 to e5479: 19 ★, 14 ★★, 2 ★★★, 1 ★★★★; 25 good, 11 bad), and one line of minor news for "a merc joins" (n0863). **Pilot page with 5 pictures and the plan of the other 31: https://claude.ai/artifact/9JmEAH82JZNNzEhdm3N1Zq (slug 43440258-80d0-4fae-828b-8f89fe189658). Accepted (point 3397: "the rest are good"; the polecat became the Muddy Dog); in the final list. All 36 pictures are drawn (40 draws: four again, for a too young face, a man read as a woman, bare skin, a tiny magpie) and on the page. 34 accepted and filed (`beast_file.py`, point 3411); the horse picture is drawn again and the cruel merc's event (e5450) thought of anew with a dim merc (`beast_event.py`): "excellent" (point 3413), filed: all 36 done.**
 
 - **How:** `beast.py` (deal, plan, read, cards), `beast_join.py`, `beast_in.py gather` (hand mends in `table/beast/mends.json`) and `read`, `beast_new.py` (four new tries where a story is told already), `beast_art.py`, `beast_draw.sh`, `beast_look.sh`, `beast_ears.py` (ears and horns counted on enlarged crops), `beast_page.py`.
 - **The last readers:** 26 of the 144 were near a story of the older 5,425 events; 16 of them were replaced, the 10 milder ones stay (another merc, another animal, another end). Four more were swapped because two stories of one event were alike.
@@ -371,7 +371,7 @@ Page: https://claude.ai/artifact/A1H4YWh59gqdZ5RGvZJ7Kj (`lands_page2.py`): the 
 
 ## Two events a tier-up, eight variants (D-1103 point 3400; 2026-12-28)
 
-**Sample of 5 buildings (15 tier-ups, 120 stories, 70 of them new) on the tier-up page's first tab: https://claude.ai/artifact/ESxoyc64SjLKDTVUDzyRir. Waits for the designer.** `tiers8.py stand / write / read / choose / show`, results in `table/tiers8/`.
+**Sample of 5 buildings (15 tier-ups, 120 stories, 70 of them new) on the tier-up page's first tab: https://claude.ai/artifact/ESxoyc64SjLKDTVUDzyRir. "Fine" (point 3413): the other 48 buildings follow as `all`.** `tiers8.py stand / write / read / choose / show`, results in `table/tiers8/`.
 
 - The first event keeps its three stories and its picture and gets the missing mixed one; the second is new. Who leads a standing mixed story comes from its words or its picture.
 - **Pictures there are to reuse:** 159 for the first events; for the second only the five region ones of the demo (`retold.json`: told anew for any fort). Haiku set the 15 older pictures that were set aside (`tiers8_old.py`, `old.json`) beside the accepted rooms: none shows its room (at best 5 of 10). So 154 new ones.
