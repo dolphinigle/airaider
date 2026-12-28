@@ -21,7 +21,7 @@ WO=[('curvy','Curvy','An hourglass: full bust, clear waist, round hips. The comm
 ('mature','Mature','A woman in her late thirties to fifties, seasoned and still beautiful.','Her face shows it: lines at the eyes and mouth, or grey in the hair. Any figure.','a mature build: a seasoned woman in her forties, fine lines at the eyes and mouth, a full womanly figure')]
 MO=[('hunk','Hunk','Tall and athletic: hard muscle, abs, narrow waist.','Big, but still slim at the waist.','an athletic hunk build: hard muscle, sculpted abs, strong shoulders, a narrow waist'),
 ('bara','Muscular','Towering: huge chest, thick arms and thighs, sculpted abs.','Bigger everywhere than a Hunk. Always abs, never a belly.','a towering bara build: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs'),
-('musclegut','Beefy','Big muscles with a big round belly.','Hard arms and chest over the belly.','a heavy musclegut build: big muscles with a big round belly, heavy shoulders, thick forearms'),
+('musclegut','Beefy','A Muscular man\'s huge, hard arms, shoulders and chest, but with a big round belly.','Look at the arms: as big and hard as a Muscular man\'s. A belly with soft arms is Chubby, just fat.','a musclegut build: huge, hard, clearly defined arms, shoulders and chest, with a big round belly'),
 ('bear','Burly','Huge and heavy: barrel chest, thick arms, soft middle, often hairy.','Broad and soft over strength; less cut than Beefy.','a huge bear build: a broad barrel chest, thick arms, a heavy soft middle'),
 ('chubby','Chubby','Soft and round: a big soft belly, full cheeks.','Hardly any muscle to see. Rare.','a chubby build: a big soft belly, full cheeks, little visible muscle'),
 ('lean','Lean','Slim and wiry: tight muscle, long limbs.','Thin but hard. A Slender man is smoother.','a lean build: wiry muscle, long limbs'),
@@ -30,7 +30,9 @@ MO=[('hunk','Hunk','Tall and athletic: hard muscle, abs, narrow waist.','Big, bu
 ORD={'woman':['curvy','slender','voluptuous','thick','plump','toned','muscular','athletic','mature'],'man':[m[0] for m in MO]}; cnt={}
 for g in('woman','man'):
     for k in('merc','thrall'):
-        w=[i for i in R if f'-{g}/' in i and ('/thrall-' in i)==(k=='thrall')]; a=collections.Counter(R[i]['body'] for i in w); n=collections.Counter(new.get(i,R[i]['body']) for i in w); cnt[g,k]=(len(w),a,n); assert sum(n.values())==len(w)
+        w=[i for i in R if f'-{g}/' in i and ('/thrall-' in i)==(k=='thrall')]; a=collections.Counter(R[i]['body'] for i in w); n=collections.Counter(new.get(i,R[i]['body']) for i in w); 
+        if g=='man': d=n['lean']-n['slender']; n['slender']+=d; n['musclegut']-=d   # the designer, 2026-12-29: slender men as many as lean, out of Beefy; WHO moves is not chosen yet
+        cnt[g,k]=(len(w),a,n); assert sum(n.values())==len(w)
         print(g,k,len(w),{b:(a[b],n[b],round(100*n[b]/len(w),1)) for b in ORD[g] if a[b] or n[b]})
 pc=lambda x,t:f'{100*x/t:.1f}%'
 MORE={}; EX=dict(woman=dict(mature=['southerner-woman/crafting-5','orc-woman/polearm-1'],toned=['orc-woman/two-handed-heavy-1'],muscular=['southerner-woman/intimidation-6','catkin-woman/athletics-4']),man=dict(bara=['wolfkin-man/two-handed-heavy-5'],musclegut=['northerner-man/athletics-5','orc-man/smithing-5'],bear=['southerner-man/mining-3','northerner-man/crafting-1'])); r=random.Random(11); SK=('revealing','skimpy','skintight','body-hugging')
@@ -88,6 +90,8 @@ A body is what a stranger sees first, before clothes and face. Every merc and th
 ## Men
 
 {tab('man',MO)}
+
+**Slender men go up to Lean's number, taken from Beefy** (the designer, 2026-12-29: "increase slender men proportion to 4.8% to mirror lean", "compensate by reducing beefy"): mercs 64 to 87 (Beefy 236 to 213), thralls 46 to 67 (Beefy 170 to 149; *Claude's reading:* the thralls mirror their own Lean). Which 44 men change is not chosen yet; they need new splashes and sheets.
 
 Rules that stay in [unit-art.md](unit-art.md): the mix by race, body hair, the bulge, heights, no mature catkin or wolfkin men and very few mature dragonkin men. Women have no such limit.
 
