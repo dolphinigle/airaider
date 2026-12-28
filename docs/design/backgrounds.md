@@ -1,6 +1,6 @@
 # The backgrounds: what each person was in life
 
-**The core document for the 38 backgrounds (D-1103 point 3364). Waiting for the designer's word.** One entry for each: who they are, what the background covers, and the skills it suits. To read on a page, with everybody's name: https://claude.ai/artifact/YB4bAEhGisE3Ur1vnQgucD, tab "Backgrounds".
+**The core document for the 38 backgrounds (D-1103 point 3364). FINAL: settled by the designer on 2026-12-28 (point 3381).** One entry for each: who they are, what the background covers, and the skills it suits. To read on a page, with everybody's name: https://claude.ai/artifact/YB4bAEhGisE3Ur1vnQgucD, tab "Backgrounds".
 
 **What it is for.** A background is one word for what a person was in life. Every merc and thrall has exactly one. It has no effect in a fight; the card can show the person's exact trade in its place (a Fighter reads "Gladiator"). Events, epithets and captive requests ask for it, so a player must be able to guess it from the person's look and title.
 
