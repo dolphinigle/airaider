@@ -326,7 +326,7 @@ Page: https://claude.ai/artifact/A1H4YWh59gqdZ5RGvZJ7Kj (`lands_page2.py`): the 
 
 ## Four stories for every tier-up of a building (2026-12-28; points 3263, 3322, FT-128): IN THE FINAL LIST, ALL 159 PICTURES DRAWN AND ACCEPTED
 
-Page: https://claude.ai/artifact/ESxoyc64SjLKDTVUDzyRir (`tiers4_page.py`): five buildings in full, and the land and idea of all 159 tier-ups.
+**The land stories are out since point 3399** (final list: three stories a tier-up, no gifts; the five drawn ones are in `/mnt/work/airaider-events/taken-out`). Page: https://claude.ai/artifact/ESxoyc64SjLKDTVUDzyRir (`tiers4_page.py`): five buildings in full, and the land and idea of all 159 tier-ups.
 
 - **`tiers4.py`** (Opus medium, the writing guide in every call): `lands` planned all 159 land stories in one call, three lands a tier-up, best first; `pick` kept the writer's first choice for 154 of them and the 14 lands still come out 5 (forest) to 16 (volcanic, wasteland); `generic` and `story` write more than are needed, to choose from. The rooms of tiers 1 to 4 are accepted, so a story may use what stands in the room.
 - **The pilot:** Hunter's Hut, Wash House, Quarry, Taproom, Captive Yard: 60 stories, 20 old ones, 25 new generic, 15 of a land. `tiers4_read.py` (five fresh readers: sense, alike, told already in the whole list), then Claude's choice and mends in `tiers4_page.py` -> `table/tiers/p1.json`. Lesson: a generic story names no river, wood or grass, since it must fit every land.
@@ -362,9 +362,17 @@ Page: https://claude.ai/artifact/ESxoyc64SjLKDTVUDzyRir (`tiers4_page.py`): five
 
 ## The Beast Handler events (FT-167, D-1103 points 3369, 3374; 2026-12-28)
 
-36 events, four stories each (e5444 to e5479: 19 ★, 14 ★★, 2 ★★★, 1 ★★★★; 25 good, 11 bad), and one line of minor news for "a merc joins" (n0863). **Pilot page with 5 pictures and the plan of the other 31: https://claude.ai/artifact/9JmEAH82JZNNzEhdm3N1Zq (slug 43440258-80d0-4fae-828b-8f89fe189658). Waits for the designer; not in the final list yet.**
+36 events, four stories each (e5444 to e5479: 19 ★, 14 ★★, 2 ★★★, 1 ★★★★; 25 good, 11 bad), and one line of minor news for "a merc joins" (n0863). **Pilot page with 5 pictures and the plan of the other 31: https://claude.ai/artifact/9JmEAH82JZNNzEhdm3N1Zq (slug 43440258-80d0-4fae-828b-8f89fe189658). Accepted (point 3397: "the rest are good"; the polecat became the Muddy Dog); in the final list. All 36 pictures are drawn (40 draws: four again, for a too young face, a man read as a woman, bare skin, a tiny magpie) and on the page; the 31 new ones wait for a look, then filing.**
 
 - **How:** `beast.py` (deal, plan, read, cards), `beast_join.py`, `beast_in.py gather` (hand mends in `table/beast/mends.json`) and `read`, `beast_new.py` (four new tries where a story is told already), `beast_art.py`, `beast_draw.sh`, `beast_look.sh`, `beast_ears.py` (ears and horns counted on enlarged crops), `beast_page.py`.
 - **The last readers:** 26 of the 144 were near a story of the older 5,425 events; 16 of them were replaced, the 10 milder ones stay (another merc, another animal, another end). Four more were swapped because two stories of one event were alike.
 - **The pictures (Codex, first try, all five kept):** Haiku found the story and the people right in all five; the ear count found no one-eared head (the one doubt is cut by the picture's edge).
 - **On the designer's yes:** write the point and their words in `table/beast/accepted.txt`, `python3 finalize.py`, set `art-table.json` to `table/beast/art-table.json` with that point (`table/tiers/art-gate-tiers.json` keeps the tier-ups' one), draw the 31, file them like the lands'.
+
+## Two events a tier-up, eight variants (D-1103 point 3400; 2026-12-28)
+
+**Sample of 5 buildings (15 tier-ups, 120 stories, 70 of them new) on the tier-up page's first tab: https://claude.ai/artifact/ESxoyc64SjLKDTVUDzyRir. Waits for the designer.** `tiers8.py stand / write / read / choose / show`, results in `table/tiers8/`.
+
+- The first event keeps its three stories and its picture and gets the missing mixed one; the second is new. Who leads a standing mixed story comes from its words or its picture.
+- **Pictures there are to reuse:** 159 for the first events; for the second only the five region ones of the demo (`retold.json`: told anew for any fort). Haiku set the 15 older pictures that were set aside (`tiers8_old.py`, `old.json`) beside the accepted rooms: none shows its room (at best 5 of 10). So 154 new ones.
+- Of 127 candidates the readers marked 34 times; the editor took 70 and mended 20; one more was swapped by hand (told already).
