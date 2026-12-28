@@ -114,4 +114,14 @@ The country's accepted fort picture, `raw/pics/t-<c>f.png`: the designer, "codex
 - **Riverlands:** summer and deep ground at full size (point 3221; `paid-river-*`; `FULL=1 FARLOW=.37 LOW=775 HIGH=.76 TRENCH=1`), river mask `RVwater`, the lake in `DRU`. Left: its other seasons (the river frozen in winter).
 - **Forest, Jungle:** summer and deep ground at full size (point 3230; `paid-forest-*` moved up by `up.py`, deep `paid-forest-deep2`; `paid-jungle-*`; `FULL=1 LOW=775 HIGH=.76 TRENCH=1`, `FARLOW` .28 and .3), water masks painted (`FO-water1`, `JU-water1`). Left: their other seasons (the Jungle has rains and a dry season, `lands.txt`).
 - **Hills:** A (`whole-hills2`) picked (point 3242); in the scene as a free draft (`sp-hills-*1`, `deep-HI2`). Next, on the designer's go: 5 paid pictures, $0.36.
-- **Savanna:** C, D without the river (`whole-savanna9v`, `8v`), waiting for the pick. **Waterside:** a new concept, C to F (`whole-sea1l`, `2d`, `3l`, `4l`), waiting for the pick (point 3243). Water: `ripple`, the mask made by the painter. `stills.py` makes a country's three page pictures.
+- **Savanna:** E (`whole-savanna14`), **Waterside:** G (`whole-sea8`), both made from the designer's C (points 3249, 3250), waiting for the word. Water: `ripple`, the mask made by the painter. `stills.py` makes a country's three page pictures.
+
+## Three moving layers behind the front (point 3248), after step 3 and after step 4
+
+Every land: front 1, `close` .5, `mid2` .3, `far` .12. Paint and pay for three layers as above; the middle one is split free.
+
+1. `near-<L>1`: attached the middle layer on magenta; the near land only, everything else magenta (`prompts/near-FO1.txt`). Its top must stand well above the front's back edge (`strip.py`), else nobody sees it; if it does not, `nearhole.py ... curve` cuts it higher (`near-JU2.txt`).
+2. `nearhole.py <page> <L> near-<L>1 raw/earth/hole-<L>.png`; `rest-<L>2`: only the orange place is painted (`prompts/rest-RV2.txt`).
+3. `split3.py <page> <L> near-<L>1 rest-<L>2 write` (`edge` after a curve cut); `same3.py` under 0.5%; `gapcheck.py` far and mid2; look for black in the far layer; `taiga.js`: `['<L>front', '<L>mid2', '<L>far', '<L>close']`. Each season has its own near and rest.
+
+**The draft's front (point 3249):** 45 units thick at the road, a shallow bowl rising to both sides, never a flat band: `bowl.py`, `trench.py`, `strip.py`.

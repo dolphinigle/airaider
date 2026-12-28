@@ -6448,3 +6448,9 @@ Next: the remaining concept art (concept-art.md section 7).
 3246. **The increase-tier pictures: the Inn, Embassy, Captive Market and Gate accepted, all the others ordered (2026-12-28).** "looks good. make it more even male:famel though" / "ok do the rest then." The Captive Market's captives are half men, half women (its traders and buyers mixed too), and the other 41 buildings are drawn (E-0709 round 8), many with their own icon row under point 3239; shown, not yet judged.
 
 3251. **The page with the map and all collections is accepted: one painted sample, and the mock as the UI guide** (2026-12-28, the designer, on E-0708 round 8). The Portraits painting shows the look, the clickable mock shows the layout of every other page; no other page is painted. Verbatim: "yes looks good. no need to paint everything, just have the portraits as sample and the mock as the ui guide"
+
+3248. **Every land has THREE moving layers behind its front, not two (2026-12-28, the designer).** "forest should have extra middle layer of parallax, it looks weird without it. split the mid layer to two. same with hills, should have second parallax. in general i think we should have 3 layers of palralalx instead of 2. plains in paritcular need it too. wasteland already have it. riverlands need it too. forest too. jugnle maybe." and "also pls note we are doing three paralallax layers now."
+
+3249. **The front ground is thin at the road, and curved, never a thick flat band (2026-12-28, the designer).** "savanna C is god but the "road" in the middle is still too vertically thick. make it less. the ground on the mid is too flat. should curve more."
+
+3250. **The Waterside is C, the sea of islands, with the same front, and a beach one can see (2026-12-28, the designer).** "C is best for seasdie but same complaints, ALSO, the beach should be visible."
