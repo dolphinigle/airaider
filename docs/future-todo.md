@@ -1417,3 +1417,13 @@ The designer, verbatim: "ad todo to add icons for all the body types too".
 
 - **Which (12, `BODY_TYPES` in v5's `content.ts`):** Hunk, Bara, Musclegut, Bear, Chubby, Lean, Mature, Slender, Curvy, Voluptuous, Athletic, Thick. They show an emoji today (D-1212) and were not among E-0670's 902 icons. Slender is a man's and a woman's; *Claude's question:* one icon or two.
 - **How:** the accepted colour woodcuts, four to a call ([art.md](design/art.md#8-icons-and-small-art), E-0670).
+
+## FT-169 — v6: a "skip battle" button
+
+**Status:** to build, v6 · **Reported:** 2026-12-28
+
+The designer, verbatim: "for v6 add a "skip battle" button that just skip the current battle, pls add this note" (D-1103 point 3507).
+
+- **What it does:** jumps to the end of the battle being watched; the quest then plays on (the next place, a check, the next battle). The result is the one already worked out, as with watching.
+- **Today:** v5's Skip (`Run.tsx`) jumps to the result of the whole quest. *Claude's question for the v6 screen:* keep that one beside it, or not.
+- **Where:** the watched quest's screen, `screens/midquest-1-fight.jpg` ([concept-art.md](design/concept-art.md)).

@@ -95,3 +95,8 @@ Two versions each for the Kingdom and the Elven Woods, Codex, $0, one try each, 
 - The mood is pretty for five; the Dragon Throne grim and cool, the Orc Horde ferocious.
 - **The model (point 3505):** `home-kingdom-2.png` and `home-woods-2.png`, the city and the landmark together. The designer looks at the nine themself; no checks by a reader.
 - **All seven drawn** (Codex, $0, one try each, unchecked), on the page with the two models. **After the designer is happy** (their words: "after we're done, pls update the factions core document to include their building styles"): each faction's building style into `docs/design/factions.artifact.html`, from the final pictures.
+
+## Round 6: a different view for each, the right people (point 3510)
+
+- **Why round 5 failed:** one composition line for all seven ("a little above the street"); "townspeople" drew humans everywhere; the Horde got the map's mountain of skulls as its landmark instead of its camp.
+- **`home-*-4.txt`:** a viewpoint a home: Empire from the sky, Jarldom from the water, Isles from a palace terrace down, Tribes out of the dark forest, Bazaar at eye level in the street, Throne up from the foot of the stairs, Horde from the gate's watchtower. **The people are named by race, as [unit-art.md](../../docs/design/unit-art.md) draws them** (furry men; women with human faces, ears and tail), never "townspeople".

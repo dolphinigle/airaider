@@ -338,7 +338,7 @@ What surely follows from what the player did or the week brought: a building sta
 
 **A faction's envoy can be a man or a woman, so no event says which** (point 3495): every faction has two, and either may come. An envoy is "they" (point 3497), or is called by their job ("the trade captain") where "they" could mean somebody else. 80 stories changed (`envoys.py` in E-0553); other people of a faction keep their he and she. The rule: [factions](factions.artifact.html).
 
-**Every important memory has one** (points 3432, 3433, 3436): a memory is important when it is Rare or up, or a first.
+**Every important memory has one** (points 3432, 3433, 3436): a memory is important when it is Rare or up, or a first. The first 5★ captive sold through a captive request is one of them (point 3509, `first_sale.py`); that week it replaces the ordinary handover's news.
 
 ### A building's tier-up (points 3263, 3287, 3296, 3322, 3370, 3399, 3400, 3413)
 
