@@ -16,7 +16,7 @@ The designer (D-1103 point 3253): "Yes do inventory next. in paritcular mock how
 
 ## Setup
 
-**The page:** https://claude.ai/artifact/NhvY6Q4g8itnjWxUZUnokz (slug `afc6a7cb-4c00-4e22-af6e-2b38129e3b67`, version `1798435358-ab63`). Code in `mock/play/`; `python3 mock/pack.py` makes `raw/page/` (`code`: only the code), `mock/bundle.py` packs the pictures for the artifact into `raw/out/`.
+**The page:** https://claude.ai/artifact/NhvY6Q4g8itnjWxUZUnokz (slug `afc6a7cb-4c00-4e22-af6e-2b38129e3b67`, version `1798436556-dc52`). Code in `mock/play/`; `python3 mock/pack.py` makes `raw/page/` (`code`: only the code), `mock/bundle.py` packs the pictures for the artifact into `raw/out/`.
 
 - **The items are v5's** (`engine/inventory`, [currency.md](../../docs/design/currency.md)): all sixteen kinds, what each works on, their stars, rarity, gold and XP from the engine (`mock/tiers.mts` -> `tiers.json`). The people are E-0663's forty mercs, eight thralls and eight captives; relics E-0660; icons E-0670.
 - **The layout is the accepted relic page's** (E-0657): the stock, the item in hand, who can use it, best first; on paper, with the unit selector's filters and one sort. An orb lists relics in place of people.
@@ -28,8 +28,10 @@ All of this but the rules is *Claude's*, the item names too (v5's "Volatile rais
 
 Round 1. `node look.mjs` (`all`: every item on everybody it works on, 608 uses, none sticks out of its box or breaks; numbers: single items before, during, after).
 
+**Round 2** (point 3262, "overall they look fine. good job"): the picker's filters are the usual ones (mercs, thralls, captives; no job, on a quest, hurt; the four fighting skills) with the usual sort button; "Forget a skill" needs three skills. 606 uses checked, none breaks.
+
 **In the mock only:** XP past a skill's own cap is roughened, so are the odds; the two orbs are stand-ins drawn by code (no icon yet); the stock is an example.
 
 ## Next
 
-The designer's look.
+The designer's last word; then the acceptance (concept-art.md has the notes).

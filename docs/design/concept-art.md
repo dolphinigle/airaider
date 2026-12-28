@@ -585,6 +585,22 @@ Accepted (point 3251; E-0708). **The painting is the look, the mock is the layou
 - **The Items chapter's list is wrong in the mock** (*Claude's slip*): it shows some prizes that are not items ("New race to find", "Blueprint", "Goods as a prize") and lacks the reroll and exalt orbs. The true list, sixteen kinds, is the Inventory's (E-0711).
 - *In the mock only:* what is found, names, levels and stars; blurry large pictures (small copies; the game shows the full ones); the controls above the screen (new player, halfway, almost everything).
 
+### The Inventory, and using an item: notes for the v6 implementor
+
+The working mock is the guide, for the page and for every moment of use: [The Inventory](https://claude.ai/artifact/NhvY6Q4g8itnjWxUZUnokz), code in [E-0711](../../experiments/E-0711-the-inventory-for-v6-a-playable-mock-of-the-page-and-of-ever/README.md) `mock/play/`. The designer: "overall they look fine. good job" (point 3262). No painting. The rules of the items: [currency.md](currency.md).
+
+- **Three columns, as on the relic page:** the stock, the item in hand, who can use it. An orb lists relics in place of people.
+- **The people are the game's usual unit picker, not one of its own** (point 3262): the same icon filters, each switching on its own, and the same one sort button; only its cards lie as rows here, with the carved strip at the left end. A row shows what this item would do for them.
+- **"Forget a skill" cannot be used on somebody with fewer than three skills** (point 3262; every skill counts, *Claude's reading*). v5 has no such rule yet. The main skill is never forgotten.
+- *Claude's, "they look good overall":*
+  - Best first; those it does nothing for stand below, pale, with the reason in a word or two.
+  - **Using one plays in the middle of the page, no window over it:** press somebody, they step in with what will change under them; where the player chooses (which skill, which injury), the choice stands there; then "Use". It is used up at once, so nothing is picked beforehand.
+  - The sides dim, the item flies into the person, the outcome plays: an injury is healed, the new half star pops in, the level bar fills; **where chance decides, all it can pick is seen and a light runs over it and stops;** a new attack is swung; a rerolled relic spins and becomes another; an exalt orb fills the free slot. They cheer, or are sad when a risky star goes down. A press skips to the end.
+  - Selling asks with the general dialog, gold strips.
+  - Item names in plain words ("Risky star", "Forget a skill", "Cooking book"); no answer on them yet.
+- **To draw:** icons for the reroll orb and the exalt orb (stand-ins in the mock), and one for each half star of an item (FT-151).
+- *In the mock only:* the stock, the odds and some training numbers; the lines above the screen (each item ready to use, luck).
+
 ### The fort's animations: notes for the v6 implementor
 
 ![A new place on top](../img/concept-art/screens/build-anim-1-new-place.jpg)
