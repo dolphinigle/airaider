@@ -6,26 +6,46 @@ An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the des
 
 ## The list
 
-| Working name | Deed | Who | What is also true | Who can earn it |
-|---|---|---|---|---|
-| the Whole Army | Struck down every enemy in a Nightmare boss fight, the boss too | either | Two others were in the squad and struck down nobody. | once |
-| By a Hair | Beat a Nightmare boss with 1 HP left | either | They won standing, one scratch from falling. | once |
-| Thunderclap | Felled a Nightmare boss from over half its health with one blow | either | The fight looked long, and then it was over. | once |
-| Frying Pan | Felled a Nightmare boss without having any fighting skill | either | They are a worker: a cook, a tailor, a miner. Their best work skill is known. | once |
-| Last Word | Was already down when their poison finished a Nightmare boss | either | They were knocked out, so they are hurt, and they did not see it happen. | once |
-| One Good Arm | Felled a Nightmare boss in melee with a 5★ injury to the arm | either | A melee fighter. The arm was ruined before the quest, not in this fight. | once |
-| First Day | Won a Nightmare quest in their first week with the company | either | Hardly anybody here knows them yet. | once |
-| Could Have Run | Won a Nightmare quest as a thrall after both mercs beside them were knocked out | thrall | Nobody was left to stop them from running. They stayed, won, and both mercs came home hurt. | once |
-| the Brains | Passed all three skill checks of a Nightmare quest by themselves, without any fighting skill | either | A worker again. The quest itself may have been won or lost. | once |
-| Against the Odds | Passed a skill check they had a 1% chance to pass | either | They have little or no skill at that task. It can be a quest of any difficulty. | once |
-| Lucky Boot | Won a Mythic prize from a skill check | either | The company now owns the best thing there is to find. | once |
-| Butterfingers | Failed three skill checks in one Nightmare quest | either | They were the best the squad had at each. The quest itself may have been won or lost. | once |
-| the Rental | Was sent out on loan 50 times | merc | 50 separate weeks at work for other people, for a fee. | once |
-| Never Good at It | Got a skill 3 levels above its natural cap | either | They have little talent for it and got there by lessons, for most of a year or longer. | once |
-| Late Bloomer | Came with nothing above 3★ and now has a 5★ skill | either | Nobody expected much when they came. | several |
-| Master of a skill | Reached level 21 in a skill. **21 epithets, one a skill:** the 17 work skills, and Melee, Ranged, Magic, Spirit | either, **a merc version and a thrall version** | Past level 20, where nearly everybody stops. The skill is known. | several |
-| the Genius | Reached level 21 in two skills | either | They already have the epithet for one of the two. | several |
-| (their core epithet) | Served the company for twenty years | either | Everybody here knows exactly who they are. See the rule under Names. | several |
+**Mercs and thralls are kept apart** (the designer, points 3273 and 3293): a merc can earn 17 of the 18, a thrall 17 of the 18, and the names of the two are never mixed.
+
+| | Mercs | Thralls |
+|---|---|---|
+| Deeds | the 16 shared + the Rental | the 16 shared + Could Have Run |
+| Who gives the names their voice | 165 archetypes (315 with the gender) | 32 dispositions (64 with the gender) |
+| Written names, AI off | 433,440 | 88,064 |
+
+### Mercs and thralls both (16)
+
+| Working name | Deed | What is also true | How many people can earn it |
+|---|---|---|---|
+| the Whole Army | Struck down every enemy in a Nightmare boss fight, the boss too | Two others were in the squad and struck down nobody. | once |
+| By a Hair | Beat a Nightmare boss with 1 HP left | They won standing, one scratch from falling. | once |
+| Thunderclap | Felled a Nightmare boss from over half its health with one blow | The fight looked long, and then it was over. | once |
+| Frying Pan | Felled a Nightmare boss without having any fighting skill | They are a worker: a cook, a tailor, a miner. Their best work skill is known. | once |
+| Last Word | Was already down when their poison finished a Nightmare boss | They were knocked out, so they are hurt, and they did not see it happen. | once |
+| One Good Arm | Felled a Nightmare boss in melee with a 5★ injury to the arm | A melee fighter. The arm was ruined before the quest, not in this fight. | once |
+| First Day | Won a Nightmare quest in their first week with the company | Hardly anybody here knows them yet. | once |
+| the Brains | Passed all three skill checks of a Nightmare quest by themselves, without any fighting skill | A worker again. The quest itself may have been won or lost. | once |
+| Against the Odds | Passed a skill check they had a 1% chance to pass | They have little or no skill at that task. It can be a quest of any difficulty. | once |
+| Lucky Boot | Won a Mythic prize from a skill check | The company now owns the best thing there is to find. | once |
+| Butterfingers | Failed three skill checks in one Nightmare quest | They were the best the squad had at each. The quest itself may have been won or lost. | once |
+| Never Good at It | Got a skill 3 levels above its natural cap | They have little talent for it and got there by lessons, for most of a year or longer. | once |
+| Late Bloomer | Came with nothing above 3★ and now has a 5★ skill | Nobody expected much when they came. | several |
+| Master of a skill | Reached level 21 in a skill. **21 epithets, one a skill:** the 17 work skills, and Melee, Ranged, Magic, Spirit | Past level 20, where nearly everybody stops. The skill is known. | several |
+| the Genius | Reached level 21 in two skills | They already have the epithet for one of the two. | several |
+| (their core epithet) | Served the company for twenty years | Everybody here knows exactly who they are. See the rule under Names. | several |
+
+### Mercs only (1)
+
+| Working name | Deed | What is also true | How many people can earn it |
+|---|---|---|---|
+| the Rental | Was sent out on loan 50 times | 50 separate weeks at work for other people, for a fee. | once |
+
+### Thralls only (1)
+
+| Working name | Deed | What is also true | How many people can earn it |
+|---|---|---|---|
+| Could Have Run | Won a Nightmare quest as a thrall after both mercs beside them were knocked out | Nobody was left to stop them from running. They stayed, won, and both mercs came home hurt. | once |
 
 - **The working name is only a handle.** The real name is the AI's, or a written one with the AI off, and it differs from game to game.
 - **"Once":** only the first person to do it in a playthrough gets it. **"Several":** more people can earn it later, and only the first brings the event.
@@ -35,9 +55,10 @@ An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the des
 
 - **When:** the first time in a playthrough that anybody earns an epithet of that kind. So the event is seen at most once a game.
 - **The trigger is the deed itself.** {A} is the person who did it. The story may use what the deed and "What is also true" say, and nothing else: which quest, land, boss, squadmates, building or season it was changes from game to game.
-- **{A} can be a man or a woman,** and a merc or a thrall unless the table says one. An event that reads wrongly for a thrall needs its own thrall version, as level 21 has.
+- **{A} can be a man or a woman.**
+- **{A} is a merc or a thrall, and the two are different stories.** A merc is one of the company: praised at the table, proud of the name. A thrall is a captive who serves it: the name comes from people who own them. An event for one of the 16 shared deeds must read rightly for both, or have a merc version and a thrall version. *Claude's:* where the story turns on being free or being owned, write two.
 - **The event is where the company gives {A} the name,** so the story must work with any name.
-- **How many events:** 17, and the level 21 one, which is 21 kinds. *Open, the designer's:* one event for level 21 or one for each skill (38 in all).
+- **How many events:** 17, and the level 21 one, which is 21 kinds. *Claude's default, asked and not answered:* one event for level 21, not one for each skill (that would be 38 in all).
 - **Twenty years:** the story is about who {A} is, never about age or long service (the rule below).
 - The rules of event writing: [prompts.md](prompts.md) "Writing events"; the design of events: [events.md](events.md).
 
@@ -45,7 +66,8 @@ An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the des
 
 - **RULE, for the AI and for the written names (the designer, point 3281): the twenty years' epithet is the unit's CORE epithet.** After twenty years it unlocks the name that sums up who they are. It never comes from age, time or long service ("Old Reliable", "Twenty Winters", "Gray Muzzle" are wrong). So the AI's call for this one gets the person (archetype or disposition, persona, bio, skill, their history), and never the twenty years as the thing to name. v5's `service` pool in `epithets.json` breaks this rule: never carry it to v6. To build: FT-162.
 - **Every other epithet, AI on:** the AI writes the name from the deed and the person.
-- **AI off: two names for each (epithet, gender, skill or fighting style, archetype or thrall disposition)** (points 3281, 3283: the full number is agreed, "everything is fine i think"). 315 gendered archetypes (165; 9 women only, 6 men only) + 64 gendered dispositions, x 46 (17 work skills + 29 fighting styles) x 2 = 34,868 for an epithet that anyone can earn; **521,504 for all 18** (the Rental mercs only, Could Have Run thralls only, Frying Pan and the Brains the 17 work skills only, One Good Arm the 10 melee styles only). The way to write them: [E-0714](../../experiments/E-0714-epithet-names-the-cheap-way-how-few-tokens-a-name-can-cost-a/README.md) (Opus, a whole person a call, no reader: about $104 by the CLI's prices, half an hour); six people are written, the rest waits for the designer's look. A name may be written for two different people; the game never gives one already worn in the company.
+- **A merc's name and a thrall's name are written apart, in every epithet both can earn,** with the AI on or off: the AI's call says which one it is.
+- **AI off: two names for each (epithet, gender, skill or fighting style, archetype or thrall disposition)** (points 3281, 3283: the full number is agreed, "everything is fine i think"). 315 gendered archetypes (165; 9 women only, 6 men only) + 64 gendered dispositions, x 46 (17 work skills + 29 fighting styles) x 2 = 34,868 for an epithet that anyone can earn; **521,504 for all 18** (the Rental mercs only, Could Have Run thralls only, Frying Pan and the Brains the 17 work skills only, One Good Arm the 10 melee styles only). The way to write them: [E-0714](../../experiments/E-0714-epithet-names-the-cheap-way-how-few-tokens-a-name-can-cost-a/README.md) (Opus, a whole person a call, no reader: about $104 by the CLI's prices, half an hour); all are being written (point 3293). A name may be written for two different people; the game never gives one already worn in the company.
 - *Claude's, unopposed by the designer:* the Guild Hall's bonus is full at 10 epithets.
 
 ## For the builder
