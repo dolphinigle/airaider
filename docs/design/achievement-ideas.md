@@ -241,10 +241,69 @@ E-0718 round 2 (point 3346): the designer picked three. "many are auto rejected 
 | the Last of the First | Is the only one left of everybody who was here in the first year |
 | the Hundredth | Was the hundredth person ever to join the company |
 | Front Page | Was the top story of the fort’s newspaper three weeks in a row |
-| Made for Them | Holds a Mythic relic, and every single bonus on it is one they can use |
 | Stay This Time | Won over a captive who had already run away twice |
 | Left the Gate Open | Two thralls ran away in the same week while this merc was the only one watching them |
 | the Long Way Round | Was a thrall for ten years, and then became a merc |
 | the Open Door | A thrall stayed for a whole year in which nobody at all was watching the thralls |
 | the Treasure Keeper | A thrall was given a Mythic relic to hold |
 | Passed It On | A thrall taught another thrall until they reached level 20 |
+
+## From the seventh list
+
+E-0718 round 3 (point 3354): the designer picked four.
+
+| Name | Deed |
+|---|---|
+| Straight Away | A patient person struck down three Nightmare bosses, each in the first week its quest was on the board |
+| Had a Plan | A reckless person won a Nightmare quest with the battle item made against its boss, and nobody in the squad was knocked out |
+| Not a Word | A gregarious person sneaked past everybody: they passed a Roguery check on a Nightmare quest |
+| Tried Everything | A stubborn person has worked in ten different buildings |
+| the Wrong Side | A zealous person struck down the Nightmare boss of the Celestials, who are heaven’s own army |
+| Seen It All | A chaste person worked in the Bathhouse for five years |
+| Took the Vows | A lustful person worked as a priest in the Shrine for five years |
+| Learned to Flatter | An honest person worked as a courtier in the Salon for five years, where nobody ever says what they mean |
+| After You | A greedy person struck down a Nightmare boss without a relic, while both others in the squad held a Mythic one |
+| Never Worked a Day | A diligent person reached level 20 in a skill without one single week of work in any building |
+| Same Old Chair | A fickle person kept the same job for ten years |
+| the Gentle Teacher | A cruel person taught three others all the way to level 20 |
+| Trusted with the Keys | A deceitful person was the only one watching at least ten thralls for a whole year, and not one got away |
+| Maybe People Are Good | A cynical person won over five captives as mercs |
+| Class Trip | Won a Nightmare quest beside two people whom they had taught to fight |
+| Own Handiwork | Struck down a Nightmare boss while holding a relic that they forged themselves |
+| Travels Light | Struck down a Nightmare boss without holding any relic |
+| All Four of Them | Struck down all four kinds of Nightmare boss: Undying, Ironclad, Frenzied and Herculean |
+| the Famous Three | Struck down a Nightmare boss in a squad where all three already had an epithet |
+| Day Job | Reached level 20 in both a fighting skill and a work skill |
+| Ahead of the Masters | A thrall reached level 20 before any merc in the company did |
+
+## From the eighth list
+
+E-0718 round 4 (point 3355): the designer picked three.
+
+| Name | Deed |
+|---|---|
+| Couldn’t Wait Their Turn | A patient person landed the first blow in every fight of a Nightmare quest |
+| the Bookworm | A gregarious person reached level 20 in Lore, alone with their books |
+| Old Dog, New Tricks | A stubborn person reached level 20 in a skill they did not have when they came |
+| Finished One Thing | A fickle person reached level 20 in a skill without ever having had a lesson in any other |
+| Met Them Halfway | A zealous person passed a Negotiation check on a Nightmare quest |
+| Gave Everybody Hope | A cynical person passed a Leadership check on a Nightmare quest |
+| Danced on the Table | A chaste person passed an Artistry check on a Nightmare quest |
+| Played Dirty | An honest person struck down a Nightmare boss after the squad had blinded it with smoke |
+| They Trust This One | A deceitful person was the envoy who won a faction’s highest favour |
+| Could Have Been Rich | A greedy person won over a 5★ captive as a merc, instead of selling them for a fortune |
+| Let the Others Do It | A diligent person came home from a won Nightmare quest having hit no enemy and passed no check |
+
+## From the ninth list
+
+E-0718 round 5 (point 3356): the designer picked four.
+
+| Name | Deed |
+|---|---|
+| Made a Run for It | A patient person passed an Athletics check on a Nightmare quest: no time to wait, just run |
+| Alone in the Woods | A gregarious person passed a Survival check on a Nightmare quest, with nobody around to talk to |
+| Found Another Way | A stubborn person passed a Crafting check on a Nightmare quest: the first plan did not work, so they made up another |
+| Kept Digging | A fickle person passed a Mining check on a Nightmare quest, and did not stop halfway |
+| the Birds and the Bees | A chaste person passed a Nature check on a Nightmare quest |
+| Dinner Is on Me | A greedy person passed a Cooking check on a Nightmare quest, and gave it all away |
+| One Stitch Will Do | A diligent person passed a Tailoring check on a Nightmare quest, with the least work possible |

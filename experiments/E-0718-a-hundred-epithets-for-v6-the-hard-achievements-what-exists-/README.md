@@ -37,6 +37,18 @@ Jack of All Trades (six skills at level 18): 4,696 XP a skill, about 14 weeks of
 
 **Round 3, waits for the designer** (`table/new3.py`): 25, each one something the player can work towards: the 18 personalities that have none yet (the designer: "we want one per personality right"), and 7 more.
 
+**Round 3, answered in point 3354:** All Theory (Melee only), Raised Their Voice, For Rent and Just One More (ten items that change the person) picked, and the designer's own: a relic with three 5★ mods, all useful (Made for Them), and five 5★ skills (Too Much Talent). 40 deeds; 60 with the skills apart; 98 with 38 backgrounds.
+
+**Round 4, waits for the designer** (`table/new4.py`): one for each of the 14 personalities still without one.
+
+**Round 4, answered in point 3355:** Steady Hands, Even the Dog Likes Them and Only Looked at the Monster picked: 101 in all. The way for the rest: a skill check that goes against who they are, no skill twice.
+
+**Round 5, waits for the designer** (`table/new5.py`): the last 11 personalities, each with its own skill.
+
+**Round 5, answered in point 3356:** Trusted the Science, Sang From the Heart, Picked the Lock and Follow Me, I’m Honest picked: 105 in all.
+
+**Round 6, waits for the designer** (`table/new6.py`): the last 7 personalities, new pairs from the 8 skills still free (Athletics, Cooking, Crafting, Mining, Nature, Smithing, Survival and Tailoring).
+
 ## Next
 
 The picks; then epithets.md, the Guild Hall's bonus (full at 10 today), the names with the AI off, and the events (FT-163).
