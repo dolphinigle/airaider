@@ -1852,5 +1852,59 @@
    "total_tokens": 3582
   },
   "usd": 0.0713
+ },
+ {
+  "id": "paid-taiga2-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1705,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 205
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3660
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-taiga2-behind",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1768,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 268
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3723
+  },
+  "usd": 0.072
+ },
+ {
+  "id": "paid-taiga2-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1722,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 222
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3677
+  },
+  "usd": 0.0718
  }
 ]

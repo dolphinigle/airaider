@@ -68,6 +68,10 @@ The Gate is open magenta right after its floor (pt 3103). **The road is painted 
 
 **The lake, river or sea is left empty in the painting; Godot makes the water** (E-0700 round 11, shown to the designer, pt 3109): a shader turns over what stands above the waterline, in thin swaying rows, and lays the water's own colour and ripples on it. So it always mirrors the sky, light and season of that moment, and no weather needs a second painting. Rain adds rings, fog pales it, the moon lays a path. In winter the same shader makes ice: a pale cover, a still faint mirror, blown snow, no ripples (E-0700 round 30, accepted, pt 3162).
 
+**The Marsh's water needs its own water effect in Godot (pt 3401).** The painted water stands still but for small lights in the demo, which is fine there. In v6 (C): slow ripples, a soft sway in the mirrored trees, mist drifting over it.
+
+**Where the painting's own mirror image is the beauty of the lake, the painted water stays** and the game adds only lights, ripples and rain rings (C; the Taiga L, whose snowy peaks stand in the lake, E-0700 round 60).
+
 **The near shore belongs to the near land** (pt 3120): everything on this side of the water moves with the fort. The middle layer has only the far shore and what stands behind it; its lake is open down to the bottom.
 
 ## How the sky works
@@ -114,5 +118,20 @@ From Godot's own documentation (4.8, read 2026-12-27); not yet tried in our proj
 **First thing to try in v6:** one roof, rain and splashes, on the graphics settings the game ships with.
 
 ## Polish for v6, not in the demo (pt 3076)
+
+**Some panoramas get particles and lights of their own (pt 3406)**, "eg city glowing at night, lava, etc". The first two are the designer's; the rest is a first list (C), to be settled when v6 is built:
+
+| Country | What lives in it |
+|---|---|
+| Wasteland | the dead city glows at night: windows and lamps come on, faint lights drift between the ruins |
+| Volcanic | the lava glows and flows; sparks and embers rise from it, heat shimmers over it, ash drifts |
+| Marsh | fireflies at night, small bubbles, wisps of mist |
+| Forest, Jungle | pollen and small insects in the light by day, fireflies at night |
+| Desert, Savanna | thin blowing sand or dust |
+| Tundra, Mountains, Taiga | glittering ice dust on cold days; northern lights at night over the Tundra |
+| Waterside, Riverlands | glints on the water, spray where waves or falls break |
+
+In Godot: `GPUParticles2D` on the layer the thing stands in, so it moves with that layer; glowing places from a mask of the painting (the Volcanic land has one, `tg-<layer>glow.webp`). They follow the setting for weather effects (C).
+
 
 What was taken out of the paintings, moving: ships and gulls, deer, sheep and elephants, parrots and herons, a camel caravan, the volcano's smoke (pt 3086). Splashes and drips; smoke and flags that bend with the wind; trees that sway; puddles; snow puffs; lightning on the roofs' edges; soft moving fog in place of the demo's flat veil; birds on clear days; the weather's sound ([sound.md](sound.md)). Settings: weather effects full, less or off, and lightning flashes off (C).

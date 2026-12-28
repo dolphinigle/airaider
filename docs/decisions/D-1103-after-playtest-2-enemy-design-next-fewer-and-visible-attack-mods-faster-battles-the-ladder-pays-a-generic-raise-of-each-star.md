@@ -6749,3 +6749,9 @@ Next: the remaining concept art (concept-art.md section 7).
 3396. **The mark slopes down to the right (2026-12-28, the designer, on point 3391).** Verbatim: "the diagonal is the wrong way lol" Live (E-0716): like a ribbon across the number's top right corner, 22 degrees.
 
 3398. **Accepted: weak and resisted hits (2026-12-28, the designer, on point 3396).** Verbatim: "looks good. save and record" A green WEAK or red RESIST ribbon across the number's top right corner, on a plain hit or a crit. Rules: presentation.md "Fights"; pictures: `docs/img/concept-art/fight-guide/`. The other pictures of point 3367 (an item breaking a mod, the envoy, Blood Moon, Dread Fog; lessons, year in review, calendar, AI credit) still wait for the designer's word.
+
+3401. **v6: the Marsh's water needs a water effect in Godot (2026-12-28, the designer; E-0700).** "add note marsh water needs water effect on godot. its fine for this one." (This one: the moving scene on the page.)
+
+3402. **The Taiga is draft L (2026-12-28, the designer; E-0700).** "taiga L looks fine." (Said to the question whether L goes to OpenAI for about $0.29; Claude took it as the go.)
+
+3406. **v6: some panoramas have particles (2026-12-28, the designer).** "add note for v6: some panorama should have particles, eg city glowing at night, lava, etc".

@@ -512,8 +512,17 @@ All on Codex, free.
 
 - **Taiga L** (`new-taiga-d2`, attached: J, `new-taiga-c6`): "the near shore of the lake is hidden behind tree tops ... water meets only tree tops". Three takes, the shore hidden in all three crops of each; L is the most alike (9 of 10), detail 19.4, plants .6 at most. Waits for the designer.
 - **Marsh T, paid: 4 pictures, $0.29,** none lost: `paid-marsh2-whole` (attached: draft T, `new-marsh-c2`), `-front`, `-behind` (attached: the full-size whole), `-deep` (attached: `deep-marsh2-mended`). About $19.10 of the $80 left. `FULL=1 LOW=782 HIGH=.76 TRENCH=1 NAMES="MWfront MWclose"`; plane `sea=190,700`, `MW-plane1`, `MW-stand2` (37 cut-outs), `LOOSE=1` water lights `MWwater`; the ordinary sky. Deep line 5.6 at 882 (a level seam in the painting's own peat), 4.8 after `wavy.py`. 61 fps.
-- **The belt of reeds behind the path was lost at first:** the mask had taken it as one thing as wide as the picture, so `plane.py hole` cut it out and plain water was painted there. `MW-stand2` is the mask without the pieces wider than half the picture or hidden behind the front; **both `hole` and `lay` must be given that mask.** `scenecheck.py` (new) finds such a loss: scene against painting, 78 before, 17 after.
+- **The belt of reeds behind the path was lost at first:** the mask had taken it as one thing as wide as the picture, so `plane.py hole` cut it out and plain water was painted there. `MW-stand2` is the mask without the pieces wider than half the picture or hidden behind the front; **both `hole` and `lay` must be given that mask.** `scenecheck.py` (new) finds such a loss: scene against painting, 78 before, 17 after (unsoftened).
 - `down.mjs` needs `SEASONS=summer` for a land with one season.
+
+### Round 60: the new Taiga at full size (point 3402); two notes for v6 (points 3401, 3406)
+
+- **Taiga L, paid: 3 pictures, $0.22,** none lost: `paid-taiga2-whole` (attached: draft L, `new-taiga-d2`), `-front`, `-behind` (attached: the full-size whole). About $18.90 of the $80 left. **No deep picture was needed:** the old Taiga's (`paid-taiga-deep`) laid under the new front gives no line (3.3; a new Codex one 4.8). Try the country's older deep ground first.
+- **The scene:** `FULL=1 LOW=782 HIGH=.76 TRENCH=1 NAMES="TLfront TLclose"`, `plane.py open TL`, `ownback.py`, then `belt.py` (new): the near forest is one piece as wide as the land and goes at .4, the lake runs on under it (`TL-plane1`), the mountains go at .05, the far shore at .09. So the tree tops slide over the water and the shore stays hidden at every camera place. 61 fps.
+- **The game-made water (as on the old Taiga) was tried and taken out:** it lost the bright mirrored peaks (lake 4 to 6 of 10; painted 7 to 8). The painted lake moves almost with the mountains, so its mirror stays true; the game adds small lights and rain rings.
+- `scenecheck.py` now softens both pictures first: in a very detailed one a dot's shift had looked like a loss. The bar is 30.
+- In the scene "Taiga" is the new one, summer only; "Old Taiga, four seasons" is the last button until the new one has its own.
+- v6 notes in `land-and-sky.md`: a water effect for the Marsh; particles and lights for some panoramas.
 
 ## Next, in an experiment of its own
 
