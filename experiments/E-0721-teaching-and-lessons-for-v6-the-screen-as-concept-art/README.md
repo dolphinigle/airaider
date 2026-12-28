@@ -60,6 +60,12 @@ From the mock (`mock/facts.cjs` shoots it), the painted Roster, Anselm's splash 
 
 Accepted: "yes they look fine. save and record." Pictures: `docs/img/concept-art/teaching-guide/` (`mock/guide.json` shoots the mock's eight); notes: concept-art.md "The teaching screen". A first picture that began from a composition was "really not functional"; the list of what the player wants led to a mock that was right in its idea at once.
 
+## A lesson's end in the week's report (point 3386): proposal, waiting for the designer
+
+*Claude's* proposal, on the accepted report of week 57: a group of its own in the right column, under the captives, with its own thin divider (an open book). A lesson is the pupil's rarity card with the teacher as a small round face at its corner, the skill's icon and "6 > 11". Only lessons that ended that week; none, no group. The pupil is not shown again among the lone skill rises. It takes 130 px, so here the forest strip leaves, as the report's own rule says. A captive's end (thrall or merc) goes in the same group; not drawn yet. Both go back to the job they had, if any (points 1472, 3428), so the row is only news.
+
+`mock/week_plan.py` makes the room by code, `prompts/week-1.txt` paints the row (Codex, $0), `mock/week_merge.py week-1` puts only that row into the accepted picture. The pupils look stern, the brief said happy.
+
 ## Next
 
-The end of a lesson inside the end of week screen (point 3386).
+The designer's word on it; then over `screens/week-2-thrall-company.jpg` with a line in concept-art.md "The end-of-week screen (2)".

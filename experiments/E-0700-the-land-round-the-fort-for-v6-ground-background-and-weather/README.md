@@ -540,6 +540,15 @@ All on Codex, free.
 - **For later:** the cut earth is only .55 to .77 like the summer's though the prompt asked for "stone for stone": lay the summer's own earth in by code. The winter fort is the snowy one; the Wasteland needs a frosted one without snow, and no snowfall in the scene.
 - The page holds about 252 of its 256 MB: take something away before the next land's stills.
 
+### Round 63: the Wasteland desolate in every season; the finished picture becomes spring (points 3426, 3427)
+
+- **The designer on round 62:** winter fine; spring and autumn "a grassy field"; autumn's creeper the right idea.
+- **Spring = the finished full-size picture** (ash and dead tan grass). **New summer:** drought, bare cracked ash (`wseason-summer4` = A, `summer3b` = B). **New autumn:** bare dark ash, creeper on the ruins only (`autumn5` = C, blood red; `autumn4b` = D, sparse).
+- **The words that did it:** "the ground is bare", "the grass is gone but for a few single withered wisps", "nothing thrives here". A cheap look asked "wasteland, grassy field or overgrown ruin?" called the old two an overgrown ruin (desolate 7, plants up to 30%) and the new ones a wasteland (9, plants 2 to 10%).
+- "Dying, torn patches" took the red from 11% of the picture to under 1%, and autumn read as no season; "deep blood red ... the only colour in a dead grey land" gave 5.6% (C). `autumn6` is a spare.
+- Single tufts came out .7 to 1.4 of a person: `summer3b`, `autumn3b`, `4b` are edits that flatten only them.
+- The page holds about 255 of its 256 MB.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.
