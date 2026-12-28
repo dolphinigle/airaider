@@ -58,11 +58,7 @@ def web(src,name,h,q):   # beside the page; made once
         if im.mode=='RGBA': im.putalpha(im.getchannel('A').point(lambda v:max(0,round((v-60)*255/195))))   # the painter leaves a faint haze round every cut-out
         im.thumbnail((9999,h)); im.save(o,quality=q)
     return name
-for k,name,*_ in F:
-    src=f'{RAW}/pics/envoy-{k}-bara.png'
-    if not os.path.exists(src): print('not drawn yet:',k); continue
-    a=web(src,f'{k}-bara.webp',1536,90); b=web(HERE+f'/../../docs/img/concept-art/factions/home-{name.lower().replace(" ","-")}.jpg',f'home-{k}.webp',900,82)
-    pil+=f'<figure><button style="background-image:url({b})" aria-label="Enlarge {name}"><img src="{a}" alt="{name}: {CON["pilot"][k]["who"]}" loading="lazy"></button><figcaption><b>{name}</b>{CON["pilot"][k]["who"]}</figcaption></figure>'
+for k,name,*_ in F: web(HERE+f'/../../docs/img/concept-art/factions/home-{name.lower().replace(" ","-")}.jpg',f'home-{k}.webp',900,82)
 cmp=''
 def stage(k,f,cap):   # the Embassy's slot, 1156 x 804: the home, the envoy at its bottom right
     global cmp
@@ -76,8 +72,10 @@ def place(k,f,cap):
     al,_,ar,_=A.crop((0,round(t+.2*h),im.width,round(t+.5*h))).getbbox(); z=TALL*804/h   # slot pixels to one of the picture's
     right=-((im.width-ar)*z+OUT*(ar-al)*z)/1156*100; top=TOP*100-t*z/804*100
     cmp+=f'<figure><button class="st pl" style="background-image:url(home-{k}.webp)" aria-label="Enlarge"><img style="height:{im.height*z/804*100:.1f}%;top:{top:.1f}%;right:{right:.1f}%" src="{web(f"{RAW}/pics/{f}.png",f+".webp",1536,90)}" alt="{cap}"></button><figcaption><b>{cap}</b></figcaption></figure>'
+for k,f,n in (('jarldom','envoy-jarldom-h1','Northern Jarldom'),('empire','envoy-empire-h1','Eastern Empire'),('isles','envoy-isles-h1','Southern Isles'),('bazaar','envoy-bazaar-h1','Catfolk Bazaar'),('woods','envoy-woods-h1','Elven Woods'),('throne','envoy-throne-h1','Dragon Throne'),('horde','envoy-horde-h1','Orc Horde')): place(k,f,n+' on the Embassy screen'); stage(k,f,n+', full body')
+new,cmp=cmp,''
 for k,f,n in (('kingdom','envoy-kingdom-g2','The knight'),('kingdom','envoy-kingdom-w2','The lady knight'),('tribes','envoy-tribes-f8','The Wolfkin')): place(k,f,n+' on the Embassy screen'); stage(k,f,n+', full body')
-PIC={'kingdom':('envoy-kingdom-g2','Accepted'),'tribes':('envoy-tribes-f8','Accepted'),'jarldom':('envoy-jarldom-g1','First try')}   # a picture beside its row
+PIC={'kingdom':('envoy-kingdom-g2','Accepted'),'tribes':('envoy-tribes-f8','Accepted'),**{k:(f'envoy-{k}-h1','Pilot') for k in('jarldom','empire','isles','bazaar','woods','throne','horde')}}   # a picture beside its row
 bold=lambda t:re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',t); ctab=''
 for k,name,bg,ink in F:
     c=CON['concepts'][k]; p=''
@@ -109,6 +107,8 @@ article{{background:var(--c);color:var(--t);padding:34px max(5vw,16px) 40px}}art
 @media(max-width:760px){{section,main{{grid-template-columns:minmax(0,1fr)}}}}
 </style></head><body>
 <header><h1>Faction envoys</h1><p>Who comes from each faction: one job and one personality for its four men and four women.</p></header>
+<header><h3>New: the seven pilots</h3><p>Click to enlarge.</p></header>
+<div class="pics two">{new}</div>
 <header><h3>The nine bara men: the concepts</h3><p>The knight and the Wolfkin are accepted. The women follow the same concepts afterwards.</p></header>
 <div class="wide"><table class="con"><thead><tr><th></th><th>Who he is</th><th>Caught in the middle of</th><th>Clothes</th><th>Bearing</th><th>This man</th></tr></thead><tbody>{ctab}</tbody></table></div>
 <header><h3>The bodies, locked</h3><p>Four men and four women from each faction, set against our body mix.</p></header>
@@ -116,8 +116,6 @@ article{{background:var(--c);color:var(--t);padding:34px max(5vw,16px) 40px}}art
 <main><div><h3>36 men</h3>{counts('man')}</div><div><h3>36 women</h3>{counts('woman')}</div></main>
 <header><h3>Accepted: the knight, the lady knight and the Wolfkin</h3><p>Click to enlarge.</p></header>
 <div class="pics two">{cmp}</div>
-<header><h3>The first pilots, to be drawn again</h3></header>
-<div class="pics">{pil}</div>
 <header><h3>The nine concepts</h3></header>
 {rows}
 <header><h3>The Kingdom’s eight, a first draft</h3></header>

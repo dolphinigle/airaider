@@ -181,7 +181,7 @@ Two versions each for the Kingdom and the Elven Woods, Codex, $0, one try each, 
 
 **Next, in order:**
 1. Done: the knight, the Wolfkin, **the lady knight** (Curvy, `envoy-kingdom-w2`, point 3630: the knight's words with "The plate covers her fully, up to a high steel collar" and "both her eyes look down at the page in her hand, ... not at the viewer"; without them she had a cleavage cut-out and looked at us).
-2. **The table of the nine bara men's concepts** (point 3631): `envoys.json`, "concepts", on the page; waits for the designer. Then the other seven are drawn from it, one first. The Jarldom's first try, `envoy-jarldom-g1`, is beside its row. `pilot` holds the older words.
+2. **The table of the nine bara men's concepts** (point 3631): `envoys.json`, "concepts", on the page; waits for the designer. Four rows changed and all seven piloted (point 3633): `prompts/envoy-<faction>-h1.txt`, each with its emblem `raw/ref/emblem-<faction>.png`; they wait for the designer. `pilot` holds the older words.
    **The women follow the same concepts** once the men are done (point 3630): keep who, message and bearing; the clothes by the faction's clothes theme; a new face, hair and body.
 3. **The words for all 72**, shown to the designer, then drawn. The Kingdom's eight in `envoys.json` are a first draft; its women show too much for the theme.
 4. Sprites from the pictures.
