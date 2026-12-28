@@ -194,8 +194,8 @@
 | Needs none | The unit's card over another screen | Right-click a face anywhere |  | It opens the unit's page (Claude's reading) | unitcard.tsx:57 |
 | Needs none | A picture seen whole | A click on a big picture or an event |  | The page and the paper do it | zoom.tsx:14 |
 | Needs none | Raising a skill's star | The choice and the moment it happens |  | Needs none: the Inventory plays it (pt 3272) | Merc.tsx:290 |
-| **To do** | Changing a unit's look | Its words for looks, poses and voice, the six redraw buttons, the wait |  | All of v5 in it. Mock waits for the designer (E-0720, pts 3384, 3393) | MercArt.tsx:62, 281 |
-| **To do** | New art is ready | Old beside new, every picture; keep one |  | In the same mock (E-0720, pt 3393) | MercArt.tsx:247 |
+| Done | Character: a unit's look, voice and story | Story, voice, portrait and figures, to browse or to edit | `character-guide/*.jpg` | Accepted (pt 3412, E-0720); the clickable mock is the guide | MercArt.tsx:62, 281 |
+| Done | New art is ready | Old beside new, every picture; keep one | `character-guide/09-old-beside-new.jpg` | Accepted (pt 3412, E-0720) | MercArt.tsx:247 |
 | Later | Chronicle | The company's bigger moments, season by season |  | Later, together as one company history (pt 2879) | Chronicle.tsx:40 |
 | Later | Memorial | Everyone who is gone: who they were, how they went, how long they stayed |  | Later, together as one company history (pt 2879) | Chronicle.tsx:40, Roster.tsx:175 |
 

@@ -30,7 +30,7 @@ E-0719 drew the last screens. The designer sent back the merc's look (no room fo
 
 ## Result
 
-Page: https://claude.ai/artifact/CwrTd3mJZh6bN8vhW5fDmH (tabs: Character, Teaching, A lesson ends, Calendar, AI credit). Waiting for the designer.
+Page: https://claude.ai/artifact/CwrTd3mJZh6bN8vhW5fDmH (tabs: Character, Teaching, A lesson ends, Calendar, AI credit). **The Character screen is accepted (point 3412)**; pictures `mock/guide.json`, notes in concept-art.md "Character". The other four wait (point 3405).
 
 ## Next
 

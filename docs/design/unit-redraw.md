@@ -40,6 +40,8 @@ The build handover for v5's regenerate button (D-1215): what a unit stores, what
 
 ## 3. The regenerate: what the player sees
 
+**v6's screen for all of this is Character** (D-1103 point 3412): [concept-art.md](concept-art.md) "Character". What follows is v5's.
+
 - **Two buttons on the merc card, the redraw in two parts (D-1103 point 915; the designer: "image generation should have two buttons, one that generates the concept and splash,a nd one that generates the poses and psrites. so that if player doesnt like the splash they DONT have to do the sprites, and vice versa can just refresh the sprites"):**
   - **Redraw look and splash:** the look write as today (look, clothes, colours, gear and the pose lines) and the splash with faces (section 4 steps 1-4, the splash part of 6-7). No sprite sheet: the merc's current sprite files are copied into the new run folder, so the new set is whole and Keep new swaps only the look, splash and faces. The stored pose lines change with the new look; the sprites show the old poses until the second button is pressed. About a minute, about $0.02.
   - **Redraw poses and sprites:** keeps the current look and splash. The pose write (section 4 step 2b) writes new pose lines for the sheet on the stored look, then the sheet is drawn from the current splash.png and cut and read (steps 5-9); the current splash and faces are copied into the new run folder. About two minutes, about $0.04.
