@@ -1357,7 +1357,7 @@ The designer: "we are adding a new biome: Wasteland." What a land has in v6, to 
 
 ## FT-159: v6: design the epithets
 
-**Status:** OPEN AGAIN, towards about 100, which are also the hard achievements (points 3328, 3339 to 3368, E-0718: Thug and Nomad wait for the designer); 85 deeds agreed ([epithets.md](design/epithets.md), points 3280, 3281); final (point 3283); left: the offline names of the 67 newer deeds (the first 18's 521,502 are written: E-0714 `final/`); the events are another session's (FT-150) ([E-0712](../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md)), v6 · **Reported:** 2026-12-28
+**Status:** designed, FINAL at 106, which are also the hard achievements (points 3328, 3371, 3376; [epithets.md](design/epithets.md), E-0718); left: the offline names of the 68 newer deeds (the first 18's 521,502 are written: E-0714 `final/`); the events are another session's (FT-150) ([E-0712](../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md)), v6 · **Reported:** 2026-12-28
 
 The designer, verbatim: "add todo for design for v6: epithets".
 
@@ -1384,13 +1384,15 @@ The designer, verbatim: "add todo: decide what ai options to provide for v6".
 
 ## FT-163: v6: the epithet events
 
-**Status:** on hold until the designer has added more epithets (point 3320); the pilot is liked, 35 of today's list are left · **Reported:** 2026-12-28 (D-1103 point 3297)
+**Status:** to do: the list is full and final (point 3371), the hold is over; 271 main events, the pilot is liked · **Reported:** 2026-12-28 (D-1103 point 3297)
 
 - **Two main events for every epithet both can earn, one merc's and one thrall's (point 3343), one for the others, and 4 small news items (points 3297, 3305):** epithets.md "For the event writer". Read it first: the deed is the trigger, {A} can be a man or a woman, and the story works with any name.
 - **The pilot's shared main events were written to fit both,** so each becomes the merc's or the thrall's (whichever its stories suit) and the other one is written new. `epithets.py` still tells its writer "true for both": change that first. Work: E-0553 `epithets.py`.
 - **No reward (point 3322).** The 43 older nickname events are out of the final list (kept in E-0553 `table/tiers/taken-out.jsonl`).
 
 ## FT-166 — Map every merc's and thrall's job to an in-game background trait
+
+**Thug and Bandit are one, Outlaw (point 3372); still to do:** (the epithet is done, point 3376: Same Old Gang, the Outlaw against the Bandits;) the v6 events triggered by Thug or Bandit take Outlaw (E-0553 `table/final`); Outlaw's icon.
 
 **Status:** done for today's cast: Beast Handler is the one new background (D-1103 point 3361, E-0710 `backgrounds/map.json`, docs/design/backgrounds.md); left: its icon, and the new jobs' people once the jobs are chosen · **Reported:** 2026-12-28
 

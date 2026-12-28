@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>A hundred epithets</title>
-<meta name="claude:search" content="Epithets (nicknames earned by one rare deed) for a fantasy fort game, which also serve as its hard achievements. Tabs: the last {N} ideas, the agreed ones, and the ones turned down before. Tap an idea to pick it; a bar counts towards 100 and copies the list.">
+<meta name="claude:search" content="The final list of 106 epithets (nicknames earned by one rare deed) for a fantasy fort game, which also serve as its hard achievements, and the ideas that were turned down.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;0,900;1,400&display=swap">
 <style>
@@ -38,34 +38,25 @@ button.r{cursor:pointer}button.r:hover{background:light-dark(#faf5f7,#271320)}
 #bar button:disabled{opacity:.5;cursor:default}
 textarea{width:100%;height:150px;font:14px/1.4 monospace}
 :focus-visible{outline:3px solid var(--hot);outline-offset:-3px}
-@media(max-width:700px){body{padding-bottom:240px}.r,.r.t,.h .r{grid-template-columns:28px minmax(0,1fr)}.k br{display:none}.h .r{grid-template-columns:minmax(0,1fr)}.r i{grid-row:1/5;align-self:start;margin-top:2px}.r .o{text-align:left}.p{gap:8px}figcaption{font-size:13px}}
+@media(max-width:700px){.r,.r.t,.h .r{grid-template-columns:28px minmax(0,1fr)}.k br{display:none}.h .r{grid-template-columns:minmax(0,1fr)}.r i{grid-row:1/5;align-self:start;margin-top:2px}.r .o{text-align:left}.p{gap:8px}figcaption{font-size:13px}}
 </style></head><body>
 <header><div class="w">
 <h1>A hundred epithets</h1>
-<p>A nickname a merc or thrall earns by one rare deed. Each kind is also a hard achievement: “Have somebody earn the Frying Pan epithet.” 105 are agreed. Here are {N} ideas for the last two backgrounds. Tap the ones you like.</p>
+<p>A nickname a merc or thrall earns by one rare deed. Each kind is also a hard achievement: “Have somebody earn the Frying Pan epithet.” This is the final list: 106 of them.</p>
 <div class="p"><!--PICS--></div>
-<nav role="tablist"><button role="tab" id="t-new" data-t="new">New ideas ({N})</button><button role="tab" id="t-have" data-t="have">Already agreed (105)</button><button role="tab" id="t-old" data-t="old">Turned down before ({O})</button></nav>
+<nav role="tablist"><button role="tab" id="t-list" data-t="list">The list (106)</button><button role="tab" id="t-old" data-t="old">Turned down ({O})</button></nav>
 </div></header>
 <main class="w" id="main"></main>
-<div id="bar"><div class="w"><b id="c"></b><div id="m" aria-hidden="true"></div><button id="copy">Copy my picks</button><button id="clear">Clear</button></div><div class="w" id="ta" hidden></div></div>
 <script>{
 /*DATA*/
-const W={'':'Merc or thrall',m:'Mercs only',t:'Thralls only'},$=i=>document.getElementById(i),K='ep100';
-let on=new Set();try{on=new Set(JSON.parse(localStorage.getItem(K)||'[]'))}catch(e){}
-const all=[...NEW.flatMap(g=>g[3].filter(r=>!r[4]).map(r=>r[1])),...OLD.map(r=>r[1])];on=new Set([...on].filter(n=>all.includes(n)));
+const W={'':'Merc or thrall',m:'Mercs only',t:'Thralls only'},$=i=>document.getElementById(i);
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const row=(n,d,o,t)=>`<button class="r${t?' t':''}" data-n="${esc(n)}" aria-pressed="${on.has(n)}"><i></i>${t?`<span class="k">${t}</span>`:''}<b>${esc(n)}</b><span>${esc(d)}</span><span class="o">${o}</span></button>`;
+const row=(n,d,o)=>`<div class="r"><b>${esc(n)}</b><span>${esc(d)}</span><span class="o">${o}</span></div>`;
+const T={'Mercs and thralls both':'For everybody','One for each background':'One for each background','Mercs only':'Mercs only','Thralls only':'Thralls only'};
 const V={
-new:()=>NEW.map(g=>`<h2>${g[0]} (${g[3].length})</h2>${g[1]?`<p class="l">${g[1]}</p>`:''}${g[3].map(r=>r[4]?`<div class="r t a"><i></i><span class="k">${r[0]}</span><b>${esc(r[1])}</b><span>${esc(r[2])}</span><span class="o">Agreed</span></div>`:row(r[1],r[2],W[r[3]],r[0])).join('')}`).join(''),
-have:()=>`<h2>The 105 agreed ones</h2><p class="l">The name here is only the name of the kind. The real nickname is written for the person, so every game has other ones. “Master of a skill” is 21 epithets, one for each skill. “Once a game”: only the first person to do it gets it.</p><div class="h">${HAVE.map(r=>`<div class="r"><b>${esc(r[0])}</b><span>${esc(r[1])}</span><span class="o">${W[r[2]]}<br>${r[3]=='once'?'Once a game':'Several people can'}</span></div>`).join('')}</div>`,
-old:()=>`<h2>Turned down before</h2><p class="l">From the earlier rounds, and what you did not pick from the last list. Tap any that should come back.</p>${[...new Set(OLD.map(r=>r[0]))].map(g=>`<h2>${g}</h2>${OLD.filter(r=>r[0]==g).map(r=>row(r[1],r[2],'')).join('')}`).join('')}`};
-const count=()=>{const n=on.size;$('c').textContent=`105 agreed + ${n} picked = ${105+n}`;$('m').innerHTML=`<s style="width:96.3%"></s><u style="width:${n/109*100}%"></u>`;$('copy').disabled=$('clear').disabled=!n};
-const show=()=>{const t=V[location.hash.slice(1)]?location.hash.slice(1):'new';document.querySelectorAll('[role=tab]').forEach(b=>b.setAttribute('aria-selected',b.dataset.t==t));$('main').innerHTML=V[t]();count()};
+list:()=>`<p class="l" style="margin-top:28px">The name here is only the name of the kind. The real nickname is written for the person, so every game has other ones. “Once a game”: only the first person to do it gets it.</p>${Object.keys(T).map(k=>`<h2>${T[k]}</h2><div class="h">${HAVE.filter(r=>r[0]==k).map(r=>row(r[1],r[2]+(r[1]=='Master of a skill'?' This one is 21 epithets, one for each skill.':''),W[r[3]]+'<br>'+(r[4]=='once'?'Once a game':'Several people can'))).join('')}</div>`).join('')}`,
+old:()=>[...new Set(OLD.map(r=>r[0]))].map(g=>`<h2>${g}</h2><div class="h">${OLD.filter(r=>r[0]==g).map(r=>row(r[1],r[2],'')).join('')}</div>`).join('')};
+const show=()=>{const t=V[location.hash.slice(1)]?location.hash.slice(1):'list';document.querySelectorAll('[role=tab]').forEach(b=>b.setAttribute('aria-selected',b.dataset.t==t));$('main').innerHTML=V[t]()};
 document.querySelector('nav').onclick=e=>{const t=e.target.dataset.t;if(t){history.replaceState(null,'','#'+t);show()}};
-addEventListener('hashchange',show);
-const save=()=>{try{localStorage.setItem(K,JSON.stringify([...on]))}catch(e){}count()};
-$('main').onclick=e=>{const a=e.target.closest('.pa');if(a){NEW[a.dataset.g][3].forEach(r=>on.add(r[1]));save();show();return}const b=e.target.closest('button.r');if(!b)return;const n=b.dataset.n;on.has(n)?on.delete(n):on.add(n);b.setAttribute('aria-pressed',on.has(n));save()};
-$('clear').onclick=()=>{on.clear();save();show()};
-$('copy').onclick=async()=>{const s='Epithets I pick: '+all.filter(n=>on.has(n)).join('; ');try{await navigator.clipboard.writeText(s);$('copy').textContent='Copied';setTimeout(()=>$('copy').textContent='Copy my picks',1500)}catch(e){$('ta').hidden=false;$('ta').innerHTML='<textarea readonly aria-label="My picks"></textarea>';const a=$('ta').firstChild;a.value=s;a.select()}};
-show();
+addEventListener('hashchange',show);show();
 }</script></body></html>

@@ -4,9 +4,7 @@ H = os.path.dirname(os.path.abspath(__file__)); O = sys.argv[1]; os.makedirs(O, 
 T = [('break', 'An item breaks a mod', 'The enemies are Ethereal: half ghost, blades pass through them. Hesk’s Soulbane coating makes the one he hits solid again. The mod’s icon breaks in two, and the item on his card lights up.'),
      ('envoy', 'Faction talk at the start', 'The faction’s envoy gives the job before the first stop. The faction’s emblem hangs where the quest’s mods usually are.'),
      ('moon', 'Blood Moon', 'As a fight begins, a banner says what the moon changes. The enemies glow red, and the moon stays in the sky for the whole quest.'),
-     ('fog', 'Dread Fog', 'The fog drains the squad as the quest starts. Every health bar drops to half, with the lost part shown in yellow.'),
-     ('weak', 'Weak', 'The number is edged in the damage type’s colour, under the same green tab as on the merc’s card. The enemy is thrown back, clearly hurt.'),
-     ('resist', 'Resisted', 'The arrow snaps, the number is small and grey under the red tab, and the enemy does not move.')]
+     ('fog', 'Dread Fog', 'The fog drains the squad as the quest starts. Every health bar drops to half, with the lost part shown in yellow.')] # weak and resisted: in the live crit page, live/page.html (pt 3373)
 T = [t for t in T if glob.glob(f'{H}/raw/pics/{t[0]}-*.png')]
 new = lambda k: max(glob.glob(f'{H}/raw/pics/{k}-*.png'), key=lambda f: int(re.findall(r'-(\d+)\.png', f)[0]))
 for k, *_ in T: Image.open(new(k)).convert('RGB').save(f'{O}/{k}.jpg', quality=93, subsampling=0); print(k, os.path.basename(new(k)))
