@@ -324,7 +324,7 @@ Page: https://claude.ai/artifact/A1H4YWh59gqdZ5RGvZJ7Kj (`lands_page2.py`): the 
 - **The pilot (point 3270): the painter keeps to it.** Five undrawn stories of each kind by chance (`table/art/behind-pilot.json`; `behind_draw.sh`, `behind_look.sh`, `behind_page.py`; page https://claude.ai/artifact/Bx6TafAJMximu8StMgLL9g). Haiku counted the people behind without knowing the plan: nobody 0, 0, 0, 0, 0; a few 3, 3, 4, 5, 5; a crowd 12, 14, 15, 20+, 20+. One drawn again (e0566-3: the kneeling thrall's face too young; his age written into the prompt; first try in `raw/behind/tries`). **Accepted (point 3277):** "the distrbition and samples look excellent"; the 15 are filed in the final set (`pilot_file.py`, mark `behind` in `drawn.json`), so 17,055 planned stories are undrawn.
 - **Left:** 231 undrawn stories have no plan yet (210 of them the land and region events' other three).
 
-## Four stories for every tier-up of a building (2026-12-28; points 3263, 3322, FT-128): IN THE FINAL LIST; 129 pictures wait for a yes to their table
+## Four stories for every tier-up of a building (2026-12-28; points 3263, 3322, FT-128): IN THE FINAL LIST, ALL 159 PICTURES DRAWN; the pictures wait for the designer's look
 
 Page: https://claude.ai/artifact/ESxoyc64SjLKDTVUDzyRir (`tiers4_page.py`): five buildings in full, and the land and idea of all 159 tier-ups.
 
@@ -343,7 +343,10 @@ Page: https://claude.ai/artifact/ESxoyc64SjLKDTVUDzyRir (`tiers4_page.py`): five
 - **The pictures, one an event, the third story:**
   - *Kept:* 25 old ones and the demo's 5 events, filed under the new ids. `tiers4_rooms.py` (Haiku) looked at 77 old pictures whose story stands: 63 show another room than the accepted one; `tiers4_elsewhere.py` kept 11 of those, whose story plays elsewhere. The 149 pictures of what went out lie in `airaider-events/taken-out/`.
   - *To draw:* 129, `tiers4_plan.py build`, `art_lean.py write tu1..tu3`, `read` (twice), `tiers4_mend.py` (43 rows), `prompts`, `table`. Lesson: the planner tends to leave out the one thing the joke turns on (the fish, the bun, the arrow); the readers found about 30.
-  - *Next, on the designer's yes to the table:* `approved` in `art-table.json`, `tiers4_all.sh`, Haiku (arms, ages, both ears), `tiers4_file.py all`.
+  - *Drawn (point 3335), 2026-12-28:* 129 in about 35 minutes, eight at a time, no refusal; filed by `tiers4_file.py all`. 44 drawn again (`tiers4_again.py`; first tries in `raw/tiers/all/v1` to `v3`): 31 for the walls, 7 for a head with one ear, 7 for the story, clothes or age (n0010t2 and n0138t2 twice).
+  - **Lesson, the walls:** "a white brick hall, plum walls" gives bare white brick with plum banners, in 30 of 129. What works: leave the stone or brick out, and add "All the walls are painted plain plum from floor to ceiling, so the whole room is plum: no bare stone, no bare brick" (31 of 31 right; `tiers4_zoom.py walls` measures it).
+  - **Lesson, the ears:** Haiku asked "is there a head with only one ear?" said fine to a known one-eared wolf. Asked to COUNT left and right on each head, on enlarged crops (`tiers4_ears.py`), it finds it. Try every new check on a picture with the known fault first.
+  - Left as it is: n0253t3, the flat walnut looks golden in the furnace light.
   - `art-gate.mjs` does not check that a picture belongs to the approved table: with the lands' yes still in `art-table.json` it let these through (nothing was drawn). Point `art-table.json` at the new table first.
 
 ## The epithet events (FT-163, D-1103 points 3297, 3305, 3307; 2026-12-28)
