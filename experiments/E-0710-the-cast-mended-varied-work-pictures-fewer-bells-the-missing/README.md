@@ -126,3 +126,9 @@ Thug and Bandit were made one afterwards, Outlaw (point 3372); `backgrounds/doc.
 `ROUND=x python3 -B sheetplan.py` counts the overused poses in the table as it stands and writes who has no sheet yet (`raw/plan.json`); `ROUND=x python3 -B run_sheets.py 12` draws them: mercs, the combat thralls' splashes (into E-0707), their sheets, the work thralls, each group in mixed order. It makes each prompt just before drawing, tries failures once more, and starts nothing new at 90% of the Codex week, under 5 GB of disk or once `raw/sp/STOP` exists. Run both lines again to go on. Log: `raw/run.log`; sheets: `raw/pics/sheet-<table>~<id>.png`. Before it, 58 sprite lines were mended (`nowords.py`): young animals, ridden animals, chapels. `raw/hold.json` lists who waits (empty now); `./go.sh 14` does it all in one line. The 25 shapeshifters are E-0705's.
 
 **Work pictures mended during the run (point 3442 and the one before):** `aim2.py read|write|rest|again` found 317 people whose target stood at the tip of their weapon and gave them another picture (`aim/work`, `apply_aim.py`); `animals.json` describes the four who turn into a real animal; what hangs from nothing gets a small stand (`hang.py` reads who, 51 people; a word match before it gave needless stands to 48 sheets, set aside as `raw/old/*-stand.png` and drawn again; `stands.py` is the check). Check of sheets: `sheetlook.py`, of the work pictures alone: `worklook.py`.
+
+## Splashes to redo (`redo.json`)
+
+Drawn together with the body changes, once the designer has settled the distribution ("lets get these table changes done then we do all together", 2026-12-29). Add each new one to `redo.json`.
+
+- **Desert salt-mine foreman** (`southerner-man/mining-3`): three arms ("add note to redo desert saltmin foreman since he has three arms"). His sprite sheet is fine.
