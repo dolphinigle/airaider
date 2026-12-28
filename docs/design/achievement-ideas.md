@@ -346,3 +346,5 @@ E-0718 rounds 7 and 8 (point 3363): nine backgrounds that got another enemy, and
 | Split It Three Ways | A greedy person won a Nightmare quest beside two temperate people |
 | Did All the Work | A diligent person won a Nightmare quest beside two lazy people |
 | the Long Holiday | A diligent person with a level 20 skill had no job at all for ten weeks |
+| Punched a Fairy | A former thug struck down the Nightmare boss of the Fae |
+| Time to Move On | A nomad struck down the Nightmare boss of the Skeletons, who have not left their tomb for hundreds of years |

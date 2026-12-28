@@ -59,6 +59,8 @@ Jack of All Trades (six skills at level 18): 4,696 XP a skill, about 14 weeks of
 
 **Round 9, waits for the designer** (`table/new9.py`): the other nine backgrounds with new enemies; Courtier against the Elven Woods is the designer's.
 
+**Round 9, answered in point 3368:** seven of the nine picked: 85 deeds, 105 in all. **Round 10, waits for the designer** (`table/new10.py`): two ideas each for Thug and Nomad.
+
 ## Next
 
 The picks; then epithets.md, the Guild Hall's bonus (full at 10 today), the names with the AI off, and the events (FT-163).

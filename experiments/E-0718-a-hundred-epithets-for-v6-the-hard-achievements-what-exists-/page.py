@@ -1,4 +1,4 @@
-"""python3 page.py <out>: the page (index.html + pictures). Data: table/new9.py (round 9, the last nine backgrounds; before: new.py to new8.py), docs/design/epithets.md, docs/design/achievement-ideas.md"""
+"""python3 page.py <out>: the page (index.html + pictures). Data: table/new10.py (round 10, the last two backgrounds; before: new.py to new9.py), docs/design/epithets.md, docs/design/achievement-ideas.md"""
 import sys,re,json,shutil,os,importlib.util
 H=os.path.dirname(os.path.abspath(__file__));R=os.path.join(H,'../..');out=sys.argv[1];os.makedirs(out,exist_ok=True)
 sp=importlib.util.spec_from_file_location('n',H+'/table/new2.py');m=importlib.util.module_from_spec(sp);sp.loader.exec_module(m)
@@ -11,15 +11,15 @@ for sec,who in (('### Mercs and thralls both',''),('### One for each background'
         c=[x.strip() for x in l.strip('|').split('|')]
         if l.startswith('| ') and len(c)==4 and c[0] not in('Working name',):
             have.append([c[0].replace('(their core epithet)','(who they are)'),re.sub(r'\*\*.*?\*\*.*','',c[1]).strip().rstrip(':'),'m' if c[0]=='Never Again' else who,c[3]])
-assert len(have)==78,len(have)
+assert len(have)==85,len(have)
 old=[];g=None
 for l in open(R+'/docs/design/achievement-ideas.md').read().split('\n'):
     if l.startswith('## '): g=l[3:]
     c=[x.strip() for x in l.strip('|').split('|')]
     if l.startswith('| ') and c[0]!='Name' and len(c)==2: old.append([g,c[0],c[1]])
-sp=importlib.util.spec_from_file_location('n8',H+'/table/new9.py');m8=importlib.util.module_from_spec(sp);sp.loader.exec_module(m8)
+sp=importlib.util.spec_from_file_location('n8',H+'/table/new10.py');m8=importlib.util.module_from_spec(sp);sp.loader.exec_module(m8)
 life=[[f'{b}<br> against {e}',n,d,'',False] for b,e,n,d in m8.ROWS]
-new=[['Old lives against monsters','30 of the 39 backgrounds are agreed. Here are the other nine, each with a new enemy. All 36 kinds of enemy are used; the Bandits, the Fae and the Skeletons come twice.','',life]]
+new=[['Old lives against monsters','Only the thug and the nomad are left. Two ideas for each; one each is enough. All 36 kinds of enemy are used already.','',life]]
 N=sum(not x[4] for g in new for x in g[3]);names=[x[1] for a in new for x in a[3]]
 taken={o[1].lower() for o in old}
 print('new',N,'have',len(have),'old',len(old),'| same name:',[n for n in names if n.lower() in taken or names.count(n)>1],'| long:',[x[1] for a in new for x in a[3] if len(x[2])>125])

@@ -1,6 +1,6 @@
 # Epithets (v6): the core document
 
-**OPEN AGAIN (2026-12-28, D-1103 point 3328): the designer wants about 100, and they are also the hard achievements ("have a merc get the xxx epithet").** **78 are agreed (points 3339 to 3363), in the tables below; the last nine, backgrounds, wait for the designer:** 107 in all then, as each skill of "Master of a skill" counts by itself (the designer: "yes separte, since they have separate events"). 18 of the 24 personalities have one, by skill check no skill twice (point 3355); Patient, Gregarious, Fickle, Chaste, Greedy and Diligent stay without (point 3360: "if you cant find its fine we can leave them out"). [E-0718](../../experiments/E-0718-a-hundred-epithets-for-v6-the-hard-achievements-what-exists-/README.md).
+**OPEN AGAIN (2026-12-28, D-1103 point 3328): the designer wants about 100, and they are also the hard achievements ("have a merc get the xxx epithet").** **85 are agreed (points 3339 to 3368), in the tables below; only the backgrounds Thug and Nomad wait for the designer:** 105 in all now, 107 with those two, as each skill of "Master of a skill" counts by itself (the designer: "yes separte, since they have separate events"). 18 of the 24 personalities have one, by skill check no skill twice (point 3355); Patient, Gregarious, Fickle, Chaste, Greedy and Diligent stay without (point 3360: "if you cant find its fine we can leave them out"). [E-0718](../../experiments/E-0718-a-hundred-epithets-for-v6-the-hard-achievements-what-exists-/README.md).
 
 **FINAL (2026-12-28, D-1103 point 3283, the designer: "record and finalize the list of epithets so i can give it to the event writer").** 18 deeds. To look at: https://claude.ai/artifact/A2eDGR7ftwvQq5c3vvUZsP. How the list came about: E-0712. v5 keeps its own ([mercs.md](mercs.md) "Epithets").
 
@@ -10,11 +10,11 @@ An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the des
 
 ## The list
 
-**Mercs and thralls are kept apart** (the designer, points 3273 and 3293): a merc can earn 77 of the 78, a thrall 74, and the names of the two are never mixed.
+**Mercs and thralls are kept apart** (the designer, points 3273 and 3293): a merc can earn 84 of the 85, a thrall 81, and the names of the two are never mixed.
 
 | | Mercs | Thralls |
 |---|---|---|
-| Deeds | the 44 shared + 30 backgrounds + the Rental, Count to Ten, For Rent | the 44 shared + 29 backgrounds + Could Have Run |
+| Deeds | the 44 shared + 37 backgrounds + the Rental, Count to Ten, For Rent | the 44 shared + 36 backgrounds + Could Have Run |
 | Who gives the names their voice | 165 archetypes (315 with the gender) | 32 dispositions (64 with the gender) |
 | Written names, AI off (the first 18 only): E-0714 `final/mercs.json`, `final/thralls.json` | 433,440 | 88,064 |
 
@@ -67,9 +67,9 @@ An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the des
 | Follow Me, I’m Honest | A deceitful person passed a Leadership check on a Nightmare quest | Deceitful. Everybody trusted them. | once |
 | Took a Step Back | A stubborn person passed an Athletics check on a Nightmare quest | Stubborn. They got out of the way for once. | once |
 
-### One for each background (30 of 39)
+### One for each background (37 of 39)
 
-Mercs and thralls both; Never Again only mercs, as a freed thrall is a merc. All 36 enemy types are used once or twice. Nine wait for the designer: E-0718 `table/new9.py`.
+Mercs and thralls both; Never Again only mercs, as a freed thrall is a merc. All 36 enemy types are used once or twice. Thug and Nomad wait for the designer: E-0718 `table/new10.py`.
 
 | Working name | Deed | What is also true | How many people can earn it |
 |---|---|---|---|
@@ -103,6 +103,13 @@ Mercs and thralls both; Never Again only mercs, as a freed thrall is a merc. All
 | the Right Form | An official struck down the Nightmare boss of the Eastern Empire, where nothing happens without a letter | Official against Eastern Empire. | once |
 | Stole the Show | An entertainer struck down the Nightmare boss of the Southern Isles, famous for their feasts | Entertainer against Southern Isles. | once |
 | Everyone’s a Critic | An artist struck down the Nightmare boss of the Gargoyles, who are living statues | Artist against Gargoyles. | once |
+| Overdressed | A courtier struck down the Nightmare boss of the Elven Woods, who all wear leather and live in the trees | Courtier against Elven Woods. | once |
+| Stand Up Straight | A former officer struck down the Nightmare boss of the Greenskins, the loudest and messiest army there is | Officer against Greenskins. | once |
+| Just Business | A sellsword struck down the Nightmare boss of the Orc Horde, who fight for pay and tribute too | Mercenary against Orc Horde. | once |
+| Won the Argument | A prizefighter struck down the Nightmare boss of the Northern Jarldom, who settle every quarrel with steel | Fighter against Northern Jarldom. | once |
+| Took a Wrong Turn | A wanderer struck down the Nightmare boss of the Fae, who live in a hidden world beside ours | Wanderer against Fae. | once |
+| One Hood Too Many | An assassin struck down the Nightmare boss of the Cultists, who all hide under robes and masks | Assassin against Cultists. | once |
+| Some Assembly Required | A craftsman struck down the Nightmare boss of the Skeletons, some of whom are built from the bones of many | Craftsman against Skeletons. | once |
 
 ### Mercs only (3)
 
