@@ -1,0 +1,103 @@
+{
+"southerner-man/melee-unorthodox-3": {
+"id": "southerner-man/melee-unorthodox-3",
+"row": {
+"bodyText": "slender, long-legged build, smooth light olive arms with a boatman's light muscle, gently sloping shoulders and a slim chest tapering to a narrow, supple waist",
+"clothes": "close canal-navy wool jerkin with small leaf-shaped silver buttons, fitted snug across the chest and narrow waist, mist-green and cream striped sleeves, snug navy trousers, low straw-coloured leather boots",
+"clothingSubtype": "tight jerkin",
+"kit": "a narrow broken wooden ship's rudder blade with a rusted iron tiller fitting"
+},
+"splash": {
+"pose": "He swings the long narrow rudder sideways, swatting a river pirate off his boat, sighing with half-lidded eyes on the viewer",
+"out": "a close canal-navy wool jerkin with small silver leaf buttons, shut over chest and narrow waist, long mist-green and cream striped sleeves, snug navy trousers, low straw-coloured leather boots"
+},
+"sprites": {
+"who": "Mediterranean man, slender and long-legged with a narrow waist, recognisable by his droopy brown moustache, navy jerkin with striped sleeves and broken ship's rudder."
+},
+"note": "Rudder made narrow so a slender man can believably swing it."
+},
+"southerner-man/elemental-1": {
+"id": "southerner-man/elemental-1",
+"row": {
+"bodyText": "tall, willowy build, a smooth deep brown chest with a dancer's light muscle, a slim waist, graceful long arms and long, easy-striding legs",
+"clothes": "a sleeveless knee-length dark brown mud-cloth coat patterned in pale silver-grey, worn open over his bare chest and slim waist, parched-yellow cloth trousers wrapped tight at the shins, bare feet"
+},
+"splash": {
+"out": "a sleeveless knee-length dark brown mud-cloth coat patterned in pale silver-grey, open over his bare chest and slim waist, parched-yellow trousers wrapped tight at the shins, bare feet"
+},
+"sprites": {
+"who": "Tall, slender Tribal man with deep brown skin, short greying locs, a thick beard, a slim bare waist, an open patterned mud-cloth coat and a rain-stick staff"
+},
+"note": ""
+},
+"southerner-man/two-handed-graceful-1": {
+"id": "southerner-man/two-handed-graceful-1",
+"row": {
+"bodyText": "tall, slender swordsman's build, elegant straight shoulders, a smooth, lightly muscled brown chest and abdomen, a narrow waist, supple forearms and long, poised legs"
+},
+"splash": {},
+"sprites": {
+"who": "Indian man, tall, slender and graceful, long black hair with one white streak, scarred closed left eye, open ash-grey robe, long two-handed talwar"
+},
+"note": ""
+},
+"southerner-man/melee-natural-or-beast-1": {
+"id": "southerner-man/melee-natural-or-beast-1",
+"row": {
+"bodyText": "lean, rangy build, long deep brown arms corded from years of poling, wiry shoulders, a flat, tight stomach and long sinewy legs"
+},
+"splash": {},
+"sprites": {
+"who": "Indian man, lean and wiry with long limbs, grey-streaked hair in a low knot, a long faded kurta, a kingfisher-blue shoulder cloth and a bamboo staff",
+"leisure": "He chews a betel leaf, one cheek bulging, hands on his flat stomach, eyes blissfully half shut.",
+"torn": "the kurta shredded open over chest and flat stomach, one trouser leg ripped to the thigh, hips still covered"
+},
+"note": ""
+},
+"southerner-man/unarmed-4": {
+"id": "southerner-man/unarmed-4",
+"row": {
+"bodyText": "lean, whip-tight brawler's build, long hard-knotted arms, compact wiry shoulders and a flat, ridged olive stomach crossed by a wide old pale gash scar",
+"clothes": "bouncer-grey work shirt with the sleeves torn off, cut short above the bare flat stomach, wine-red neckerchief, broad dark olive leather belt, fitted dark olive work trousers, heavy boots",
+"clothingSubtype": "midriff window"
+},
+"splash": {
+"out": "a bouncer-grey work shirt with torn-off sleeves, cut short above the bare flat stomach, a wine-red neckerchief, a broad dark olive belt, fitted dark olive work trousers, heavy boots",
+"look": "olive skin, a clean-shaved head, a thick black moustache, heavy dark brows, level brown eyes, a wide old scar across the flat stomach"
+},
+"sprites": {
+"who": "Lean, wiry Mediterranean man with long hard arms, a shaved head, a thick black moustache, and a bare, flat scarred stomach under a cropped grey shirt",
+"leisure": "He leans far back, balancing a foaming tankard on his flat, hard stomach, arms spread, smirking.",
+"surprised": "He doubles over, both arms wrapped around his stomach, blinking in disbelief.",
+"celebrate": "He hoists a small keg overhead and drinks from its tap, thoroughly happy."
+},
+"note": "The whole barrel in \"celebrate\" became a small keg so a lean man can believably hold it overhead."
+},
+"southerner-man/lore-3": {
+"id": "southerner-man/lore-3",
+"row": {
+"bodyText": "soft, chubby build, plump brown arms made for hugs, a cushiony chest, a big round belly that jiggles when he laughs, soft love handles and full, padded thighs"
+},
+"splash": {},
+"sprites": {
+"who": "Island man, soft and chubby with a big round bare belly, plump arms, brown skin, fluffy black hair, chinstrap beard, palm-green wrap-shirt, carved wine gourd"
+},
+"note": ""
+},
+"southerner-man/crossbow-3": {
+"id": "southerner-man/crossbow-3",
+"row": {
+"bodyText": "lean, weather-hardened build, a sinewy olive neck, ropy arms made by rigging and oars, a trim, hard chest and a taut, flat stomach under the coat",
+"clothes": "a faded deck-green marine coat with signal-orange facings and cuffs, buttoned tight over his flat stomach, a loosened deep-navy neckcloth, navy breeches and worn black buckled shoes"
+},
+"splash": {
+"pose": "He crouches behind a salt cask, deck crossbow levelled across its lid, frowning wearily, his face and mismatched eyes on the viewer.",
+"out": "a faded deck-green marine coat with signal-orange facings and cuffs, buttoned tight over his flat stomach, a loose deep-navy neckcloth, navy breeches, worn black buckled shoes"
+},
+"sprites": {
+"who": "Mediterranean man, lean and sinewy, with grey-brown stubble, a hooked nose, one clouded white eye and a buttoned deck-green marine coat.",
+"rest": "He sleeps curled up against a salt cask, hugging his crossbow, one eye still open."
+},
+"note": "The flagged word \"barrel\" was only the salt barrel he crouches behind and sleeps against, not his body; it is now \"cask\" in both lines, the same object."
+}
+}

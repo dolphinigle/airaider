@@ -1,0 +1,113 @@
+{
+"catkin-man/frost-4": {
+"id": "catkin-man/frost-4",
+"row": {
+"bodyText": "slender, poised furry build, long straight legs, a narrow waist and a smooth, gently toned chest, slim arms and an upright, elegant back; short plush pale blue-grey fur with faint slate stripes, a pearl-white furry chest and belly, long smooth slate-ringed tail",
+"clothes": "a close ice-teal satin-backed waistcoat buttoned snugly over the narrow waist, a pale primrose linen shirt lying smooth at the chest and upper arms, an aubergine silk neckcloth with a small silver snowflake pin, spotless white gloves, fitted high-waisted aubergine trousers, polished dark aubergine buckled shoes"
+},
+"splash": {
+"out": "a tight ice-teal satin waistcoat buttoned over his narrow waist, a pale primrose long-sleeved shirt closed to the neck, an aubergine neckcloth with a silver snowflake pin, white gloves, aubergine trousers, buckled shoes"
+},
+"sprites": {
+"who": "Catkin man, slender and elegant with a narrow waist and long legs, pale blue-grey fur, slicked-back white hair, ice-teal satin waistcoat, long slate-ringed tail.",
+"torn": "The waistcoat and shirt are burst open over his flat stomach, the trousers in ribbons up the thighs.",
+"attack": "He lunges far to the right, ramming the snowflake shield forward with his shoulder behind it, determined."
+},
+"note": ""
+},
+"catkin-man/polearm-2": {
+"id": "catkin-man/polearm-2",
+"row": {
+"bodyText": "tall, slender furry build with a lazy, supple grace, very long rider's legs, slim hips, a flat stomach and a light dancer's muscle across the chest and shoulders; golden-orange fur with bold black stripes on the arms and flanks, a cream furry chest and belly, a long black-ringed tail",
+"clothes": "a short hunter-green cavalry dolman jacket ending at the lower ribs, rows of pale-gold braid frogging across its front and pale-gold cuffs on the tight sleeves, worn hanging open over his bare furry chest and flat stomach; fitted jet-black wool riding breeches tucked into tall black cavalry boots, a narrow jet leather belt with a small pale-gold buckle and nothing hanging from it",
+"clothingSubtype": "open chest: short hussar dolman open over bare chest and flat stomach"
+},
+"splash": {
+"out": "a short hunter-green cavalry jacket hanging open over his bare chest and flat stomach, pale-gold braid and cuffs, long tight sleeves, jet-black riding breeches, a narrow black belt, tall black cavalry boots"
+},
+"sprites": {
+"who": "Catkin man, a tiger-striped golden-orange furry, tall and slender with long legs and a slim waist, slicked-back copper hair, one gold fang, long black-ringed tail.",
+"angry": "He slowly buttons his jacket over his chest, glaring coldly, gold fang bared.",
+"celebrate": "He slaps his bare flat stomach and tosses his jacket high overhead, laughing."
+},
+"note": ""
+},
+"catkin-man/dual-wield-4": {
+"id": "catkin-man/dual-wield-4",
+"row": {
+"bodyText": "slender, light-footed furry build, slim shoulders flowing into a neat narrow waist, long nimble legs and smooth arms softly toned by years of kneading; golden-brown fur with dark tabby bars, an off-white chest and belly, a thick ringed tail",
+"clothes": "a snug flour-blue linen shirt fitted over the slim arms and narrow waist, sleeves rolled above the elbows, a stitched crust-brown leather vest laced across the front, an off-white neckerchief, thick dark-brown wool trousers held by a wide leather belt, sturdy brown work boots",
+"clothingSubtype": "shirt fitted close over the arms and waist"
+},
+"sprites": {
+"who": "Golden-brown tabby catkin man, slender and light-footed with a narrow waist and long legs, thick ringed tail, flour-blue shirt, laced leather vest, two short swords.",
+"torn": "the shirt and vest are burst open over the flat stomach, the trousers are ripped at both thighs",
+"attack": "He swings both swords flat out to the right, tail swinging behind, eyes squeezed shut."
+},
+"note": ""
+},
+"catkin-man/crossbow-4": {
+"id": "catkin-man/crossbow-4",
+"row": {
+"bodyText": "lean, springy furry build, tight hard muscle on a slim frame, a flat ridged stomach, corded arms and long bouncing legs, bright golden fur with a cream furry chest and belly, a long golden tail with a fluffy deep-ginger tuft",
+"clothes": "sleeveless lime-zest top of wide-knotted cord mesh showing his cream chest and hard flat stomach through the gaps, snug navy wool trousers, plain navy belt with nothing hanging from it, sunset-pink and navy striped arm bands, short soft navy boots with pink cuffs"
+},
+"splash": {
+"out": "a sleeveless lime top of wide-knotted cord mesh showing his chest and hard flat stomach, snug navy wool trousers, a navy belt, pink-and-navy striped arm bands, short navy boots with pink cuffs",
+"look": "bright golden fur, cream muzzle, cream chest and flat stomach, wild mane of deep-ginger corkscrew curls, laughing green eyes"
+},
+"sprites": {
+"who": "Lion catkin man, lean and wiry with tight hard muscle and long limbs, golden fur, wild mane of deep-ginger curls, lime mesh top, tufted tail.",
+"angry": "He shoves his chest forward, both fists cocked back, shouting with bared fangs."
+},
+"note": ""
+},
+"catkin-man/alchemy-1": {
+"id": "catkin-man/alchemy-1",
+"row": {
+"bodyText": "chubby, huggable furry build, a big soft round belly, full cheeks, plump soft arms, sloping shoulders and a cosy, pillowy chest, orange and cream patched fur, cream chest and belly, a thick patched tail",
+"clothes": "a tight blueberry-blue and cream striped shirt straining over his soft chest and round belly, sleeves rolled above plump forearms, a waxed pale-mint bib apron tied snugly at the back, fitted syrup-amber trousers, sturdy brown leather shoes"
+},
+"sprites": {
+"who": "Catkin man, chubby and soft with a big round belly, full cheeks and plump arms, orange and cream patched fur, round copper kettle, long wooden spoon, thick patched tail"
+},
+"note": ""
+},
+"catkin-man/nature-5": {
+"id": "catkin-man/nature-5",
+"row": {
+"bodyText": "lean, hill-climber's furry build, slim and long-limbed with firm sinewy arms, hard calves, a spare flat stomach and quiet strength in the back; dense silver-grey fur, white furry chest and belly, large paws, a short black-tipped tail"
+},
+"sprites": {
+"who": "Catkin man, a lean, long-limbed silver-grey lynx with wiry strength, long white hair tied low, a wide straw hat, loose robe and short black-tipped tail."
+},
+"note": ""
+},
+"catkin-man/artistry-1": {
+"id": "catkin-man/artistry-1",
+"row": {
+"bodyText": "slender, willowy furry build, a long graceful neck, fine sloping shoulders, a smooth lightly toned chest, a narrow waist and long dancer's legs, creamy gold fur with dark brown rosettes on the arms and flanks, ivory furry chest and belly, a long spotted tail"
+},
+"sprites": {
+"who": "Catkin leopard man, slender and willowy with a narrow waist and long legs, creamy gold spotted fur, long wavy auburn hair, lilac toga baring one shoulder, gilded lap harp, long spotted tail."
+},
+"note": ""
+},
+"catkin-man/spirit-unorthodox-2": {
+"id": "catkin-man/spirit-unorthodox-2",
+"row": {
+"bodyText": "lean, march-hardened furry build, rope-tight muscle over a tall narrow frame, sinewy quarryman's arms, square shoulders and a taut, narrow waist, dull ash-tan lion fur with a pale ash chest and stomach, the charcoal mane spilling onto his shoulders, a wide healed burn of smooth pinkish skin over one side of the stomach, thick ash-tan tail with a charcoal tuft",
+"clothes": "a worn silver mail hauberk to the knee, split at both sides and hanging straight over his chest and flat stomach, its sleeves ending at mid-forearm, a few mended patches of brighter rings, two broad gambeson-green leather straps buckled across it from shoulder to hip, a thick quilted gambeson-green collar open at the throat, a wide old leather belt round the waist, loose dark charcoal trousers, scuffed heavy boots"
+},
+"splash": {
+"out": "a worn, patched silver mail hauberk to the knee, closed armour shut over chest and stomach, broad green leather cross straps, thick quilted green collar, wide old belt, loose charcoal trousers, scuffed heavy boots",
+"look": "dull ash-tan fur, pale ash muzzle, chest and stomach, burn-scarred stomach, unkempt charcoal mane with one white forelock, sleepless pale-green eyes"
+},
+"sprites": {
+"who": "Tall, lean and wiry ash-tan lion catkin man with a shaggy charcoal mane, one white forelock, a silver mail hauberk and an iron ring of tokens.",
+"surprised": "He stumbles back, clutching his bare scarred stomach with both arms, ears flat, blushing.",
+"torn": "The mail hauberk is ripped wide open over chest and stomach, the green straps snapped"
+},
+"note": ""
+}
+}

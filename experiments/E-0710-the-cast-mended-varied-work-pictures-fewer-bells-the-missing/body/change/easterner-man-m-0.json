@@ -1,0 +1,150 @@
+{
+"easterner-man/fae-1": {
+"id": "easterner-man/fae-1",
+"row": {
+"bodyText": "soft and round as a ripe peach, a big plush belly that wobbles when he laughs, plump cuddly arms, round sloping shoulders and a broad, softly padded back, light tan skin"
+},
+"splash": {},
+"sprites": {
+"who": "Chinese man, soft and chubby with a big round belly and plump arms, rosy cheeks, a thick round black beard, a topknot with a peach blossom twig and a peach basket"
+},
+"note": ""
+},
+"easterner-man/lore-5": {
+"id": "easterner-man/lore-5",
+"row": {
+"bodyText": "a warm, chubby hearthside build: a big soft belly made for hugs, a pillowy chest, round shoulders and smooth, plump forearms, light tan skin"
+},
+"splash": {},
+"sprites": {
+"who": "Korean man, chubby and soft-shouldered with a big round bare belly, small greying topknot, full round beard, open green jacket, round brown wine jars."
+},
+"note": ""
+},
+"easterner-man/negotiation-3": {
+"id": "easterner-man/negotiation-3",
+"row": {
+"bodyText": "slim and showy as a stage dancer: long graceful legs, a narrow supple waist, a smooth flat stomach and light, elegant muscle in the arms and shoulders, light tan skin",
+"face": "a Chinese face with light tan skin, smooth ruddy cheeks, a broad rounded nose and a strong wide jaw; merry brown eyes with laugh lines at the corners; a glossy black moustache curled up at the ends; black hair in a thick, shining braid looped up behind his head; one bright gold fang in his grin",
+"clothes": "a cropped royal violet silk jacket patterned with tangerine paw-and-flower roundels, buttoned across the chest with big tangerine knots and ending at the ribs, short wide flared sleeves lined in tangerine, his narrow waist fully bare, wide mint silk trousers sitting low on the hips on a tangerine cord with small brass discs at one hip, soft violet shoes with curled toes",
+"clothingSubtype": "cropped buttoned jacket, bare waist"
+},
+"splash": {
+"out": "a cropped royal violet silk jacket with tangerine roundels, buttoned across the chest, short bell-shaped sleeves, slim bare waist, wide mint silk trousers on a tangerine cord, violet shoes with curled toes"
+},
+"sprites": {
+"who": "Chinese man, slender and long-legged with a narrow bare waist, curled black moustache, thick looped-up braid, cropped violet silk jacket, wide mint trousers, curled-toe shoes.",
+"rest": "He snores on his back, knees drawn up, one hand on his flat stomach, his head on a silk bolt."
+},
+"note": ""
+},
+"easterner-man/elemental-2": {
+"id": "easterner-man/elemental-2",
+"row": {
+"bodyText": "slim and finely shaped like a tall thrown vase: a narrow waist, long smooth legs, a lightly muscled chest, light tan skin, graceful forearms and deft, long-fingered hands",
+"face": "a mature-looking Japanese face with light tan skin, smooth cheeks, a broad nose and laugh lines; narrow warm brown eyes under heavy brows; short greying black hair under a knotted celadon headcloth, salt-and-pepper stubble on a wide jaw",
+"clothes": "a tight cobalt-blue knit shirt streaked with wet clay, smooth over his chest, arms and narrow waist; a long clay-brown hide potter's apron split down the middle into two leg panels; forearms bound in celadon cloth strips; close grey leggings and split-toed work boots",
+"clothingSubtype": "shirt clinging to the arms and waist"
+},
+"splash": {},
+"sprites": {
+"who": "Japanese man, slender with a narrow waist and long legs, knotted pale green headcloth, greying stubble, long clay-brown split apron, graceful forearms",
+"rest": "He snores on his back, knees bent, hands on his flat stomach, headcloth pulled over his eyes.",
+"torn": "blue shirt torn open over chest and stomach, one sleeve ripped off",
+"windup": "He leans back to the left, swinging a wide, thin clay slab high behind his head with both hands.",
+"attack": "He throws his whole weight to the right, slamming the wide, thin clay slab down with both hands, bellowing."
+},
+"note": "The huge clay slab of windup and attack is now wide and thin, so that a slender man can swing it."
+},
+"easterner-man/crossbow-4": {
+"id": "easterner-man/crossbow-4",
+"row": {
+"bodyText": "lean and tough as dried leather: sinewy arms, corded shoulders, a tight waist and long, tireless caravan-walker's legs, light tan skin",
+"face": "a rough, attractive Chinese face with light tan skin, firm weathered cheeks, a broad blunt nose and a wide stubborn mouth; narrow dark brown eyes under bushy slanted brows; a rough short black beard, and coarse black hair pulled into a stubby tail at the back of the head",
+"clothes": "a thick desert-violet leather coat to mid-thigh, set with close upright lines of small copper studs, fitted over his chest and tight waist and buckled shut down the middle with five copper buckles, short stiff sleeves capped with layered buffalo-hide shoulder pieces, bare upper arms above wide buffalo-hide wrist guards, a low stand collar open at the throat, a heavy buffalo-hide belt at the hips, snug dark brown trousers and iron-toed boots"
+},
+"splash": {
+"pose": "He sits slouched against a kneeling camel, crossbow resting on his flat stomach, scowling sourly with his eyes on the viewer.",
+"out": "a thick desert-violet leather coat with copper studs, buckled shut over chest and stomach, buffalo-hide shoulder pieces and wrist guards, dark brown trousers, iron-toed boots"
+},
+"sprites": {
+"who": "Chinese man, lean and wiry with sinewy arms and a tight waist, stubby black tail, rough beard and bushy brows, copper-studded violet leather coat, stout crossbow",
+"idle": "He props his crossbow on his hip and scratches his beard, scowling sourly.",
+"rest": "He snores slumped upright against a camel saddle, boots crossed, hands folded on his flat stomach.",
+"surprised": "He clutches his hard, flat stomach as every coat buckle bursts, gaping and insulted.",
+"windup": "He rears back to the left, stomach pulled tight, crossbow pulled up high against his shoulder, snarling.",
+"attack": "He bounds forward chest first, thrusting out the crossbow as it shoots, bellowing."
+},
+"note": ""
+},
+"easterner-man/negotiation-5": {
+"id": "easterner-man/negotiation-5",
+"row": {
+"bodyText": "loose-limbed and lean like a seasoned fisherman: long, stringy-strong arms, a flat, hard chest, a trim middle and quiet strength from years of hauling nets and salt, light tan skin",
+"face": "a Japanese face with sun-warmed light tan skin, a broad soft nose, lean cheeks and a wide, relaxed mouth; sleepy brown heavy-lidded eyes under thick soft brows; brown hair in a messy bun with loose strands around the ears, a full soft brown beard"
+},
+"splash": {},
+"sprites": {
+"who": "Japanese man, lean and long-limbed with tight, wiry muscle, messy brown bun, full soft beard, loose sea-foam and cream striped robe, faded red fringed shawl, straw sandals."
+},
+"note": ""
+},
+"easterner-man/animal-handling-2": {
+"id": "easterner-man/animal-handling-2",
+"row": {
+"bodyText": "tall, upright and slender as one of his cranes: very long, elegant legs, a narrow waist, smooth, gently sloping shoulders and a dancer's light, balanced muscle, fair skin"
+},
+"splash": {},
+"sprites": {
+"who": "Korean man, tall, upright and slender with long, graceful legs, clean-shaven, wide-brimmed black horsehair hat, long loose white scholar's coat with black bands and red chest cord."
+},
+"note": ""
+},
+"easterner-man/polearm-2": {
+"id": "easterner-man/polearm-2",
+"row": {
+"bodyText": "lean, slim and wiry, tall and wind-hardened, with long limbs, ropy arms, a tight chest and a hard, flat stomach, every muscle drawn like a bowstring; light tan skin, with old healed claw marks raked across the stomach and bands of sky-blue paint around the upper arms",
+"face": "a Chinese face with light tan, wind-reddened skin, high wide cheekbones, a broad strong nose, heavy black brows and wild brown eyes; a long black moustache hanging past a hard, bare chin; black hair in many small braids tied with bone beads, falling to his shoulders; one stripe of sky-blue war paint under each eye",
+"clothes": "a waist-length raider's armour of thick, stiff horsehide with the short hair left on, steppe gold with big wolf-brown patches like a piebald horse, its heavy front panel folded left over right across his chest and buckled shut at the side with three iron buckles, a very broad sky-blue hardened-leather waist band strapped tight around his whole lean middle, one long horsehide sleeve on the left arm with a crest of black horse mane running from shoulder to elbow, the right arm bare to the shoulder above a plain wolf-brown leather wristguard, a plain narrow hide belt with nothing hanging from it, fitted matte wolf-brown hide trousers with a steppe-gold stripe down each outer seam, and smooth knee-high steppe-gold riding boots with slightly upturned toes",
+"clothingSubtype": "hardened horsehide armour, piebald, one-sleeved with a crossover front and broad waist band, wolfkin dress"
+},
+"splash": {
+"out": "a waist-length gold and brown piebald horsehide armour, closed armour shut over the chest, a broad sky-blue leather waist band, one long left sleeve with black mane crest, bare right arm, brown hide trousers, gold knee boots"
+},
+"sprites": {
+"who": "Chinese steppe raider, a tall, lean man with hard, wiry muscle and long limbs, many beaded black braids, long moustache, two-pronged war fork",
+"talk": "He bares his hard, flat stomach and points proudly at its claw scars, telling their tale.",
+"celebrate": "He leans back and drums on his hard, flat stomach with both palms, roaring with laughter.",
+"a": "He grips his war fork low, a skinny thrall dangling by his belt from the prongs, grinning.",
+"b": "He heaves the war fork high overhead, the dangling skinny thrall kicking at the sky, roaring gleefully."
+},
+"note": "The thrall on the fork is now skinny, so that a lean man can believably lift him."
+},
+"easterner-man/firearm-2": {
+"id": "easterner-man/firearm-2",
+"row": {
+"bodyText": "slim and perfectly straight-backed, with neat, level shoulders, a trim waist, long, disciplined legs and smooth, lightly toned arms, fair skin",
+"kit": "a very long, slim, dark matchlock musket with brass fittings and a coiled slow match, and a small lacquered powder flask"
+},
+"splash": {},
+"sprites": {
+"who": "Japanese man, slender and upright with a trim waist and long legs, known by his flat black hat, stiff wide maroon shoulders and very long matchlock"
+},
+"note": ""
+},
+"easterner-man/melee-unorthodox-4": {
+"id": "easterner-man/melee-unorthodox-4",
+"row": {
+"bodyText": "sleek and willowy, with a slim, smooth chest, a very narrow waist, a softly toned flat stomach and long, light, quick legs that move like a dancer's, fair skin",
+"clothes": "a sleeveless scale-indigo boiled-leather armour with smooth hard sides moulded to his waist and a middle column of broad ridged plates running from the breastbone to the hips like a dragon's underside, buckled shut down the back and edged with toxic-green lacing, a ridged bronze throat guard, small pointed bronze shoulder caps, bare upper arms above long stiff indigo leather arm guards, a slim bronze-buckled belt, tight dark indigo leggings with leather knee guards and knee-high hide boots with toxic-green lacing",
+"clothingSubtype": "boiled-leather armour, ridged like a dragon's underside, dragonkin dress"
+},
+"splash": {
+"out": "sleeveless indigo leather, closed armour shut over chest and stomach, ridged plates down the middle, toxic-green lacing, a bronze throat guard, small bronze shoulder caps, long indigo arm guards, tight indigo leggings, knee-high hide boots"
+},
+"sprites": {
+"who": "Japanese man, slender and willowy with a narrow waist and long legs, rough silver-grey spiky hair, heavy bored eyelids, and a short war sickle chained to a bronze weight."
+},
+"note": ""
+}
+}

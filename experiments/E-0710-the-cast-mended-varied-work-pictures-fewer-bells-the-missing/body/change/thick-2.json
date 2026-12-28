@@ -1,0 +1,135 @@
+{
+"catkin-woman/two-handed-heavy-2": {
+"id": "catkin-woman/two-handed-heavy-2",
+"row": {
+"bodyText": "very tall and powerfully curved, thighs like temple pillars, wide steady hips under a clear waist, a flat firm stomach, strong shapely upper arms, deep brown skin, a long tawny lioness tail with a dark tuft",
+"clothes": "heavy ash-grey plate burnt black along its edges, with a rounded breastplate drawn in at the waist and marked by an old blast of flame, one huge soot-stained shoulder guard, massive forearm guards and plated boots, her powerful upper arms bare, a double-strung necklace of long dragon teeth, a charred ember-orange cloak burnt ragged at the knee and a thick quilted black skirt under broad thigh plates"
+},
+"splash": {
+"out": "matt black iron plate closed over chest and waist, heavy forearm guards, bare upper arms, shaggy tawny fur mantle, deep crimson quilted skirt to the knee, broad thigh plates, plated boots"
+},
+"sprites": {
+"who": "Catkin woman, very tall, with full powerful thighs, wide hips and a clear waist, brown skin, tawny mane, round lioness ears, scorched grey plate, ember-orange cloak, door-wide slab greatsword"
+},
+"note": ""
+},
+"easterner-woman/thrall-firearm-2": {
+"id": "easterner-woman/thrall-firearm-2",
+"row": {
+"twist": "A tall, patient Chinese wagon driver who follows orders quietly and walks beside anyone who is afraid.",
+"bodyText": "tall and calmly statuesque, with a full bust, a trim waist and flat stomach, wide swaying hips, long full thighs strong from walking beside the wagon, and tanned skin on her strong forearms"
+},
+"sprites": {
+"who": "Chinese woman, tall and statuesque with a trim waist, wide hips and long full thighs, chestnut hair in a big loose low bun, long faded teal surcoat, broad hide collar, three-barrelled pole gun",
+"leisure": "She sits braiding a tiny straw pony with her strong fingers, gently absorbed.",
+"angry": "She slowly rolls one sleeve higher up her strong forearm, jaw clenched, glaring."
+},
+"note": ""
+},
+"elf-woman/thrall-mining-3": {
+"id": "elf-woman/thrall-mining-3",
+"row": {
+"twist": "A tall, soft-spoken elf cart pusher who does as she is told and helps tired miners.",
+"bodyText": "strikingly tall, with a full bust, a gently drawn-in waist and flat stomach, broad graceful hips, mighty rounded thighs from pushing carts uphill, and long strong arms; freckled golden skin"
+},
+"sprites": {
+"who": "Elf woman, strikingly tall, with a drawn-in waist, broad hips and mighty rounded thighs, freckled golden skin, heavy brown braid, flour-sack tunic, timber coal cart",
+"leisure": "She plaits a tiny basket out of straw with her strong, careful fingers, quietly delighted.",
+"torn": "the tunic at one shoulder and the waist, the skirt up one thigh"
+},
+"note": ""
+},
+"orc-woman/animal-companion-4": {
+"id": "orc-woman/animal-companion-4",
+"row": {
+"bodyText": "bottom-heavy and pretty, a full bust over a tidy waist, a flat stomach, broad rounded hips, thick firm thighs braced by years of boar-wrangling and sturdy working arms, mossy green skin"
+},
+"sprites": {
+"who": "Curvy orc woman with a tidy waist, broad rounded hips and thick firm thighs, with mossy green skin, two messy brown braids, a patched blue bib dress, and a small bristly boar"
+},
+"note": ""
+},
+"southerner-woman/thrall-cooking-2": {
+"id": "southerner-woman/thrall-cooking-2",
+"row": {
+"bodyText": "thick: short and sun-strong, juicy full thighs, wide dancing hips, a snug waist and a flat stomach; rich brown bare midriff, arms and legs"
+},
+"sprites": {
+"who": "A short, curvy Polynesian woman with a snug waist, flat stomach, wide hips and full strong thighs, with rich brown skin, big black curls tied up high in a red band, and a deep wooden ladle.",
+"rest": "She sits slumped with her knees up, fanning her bare midriff with a cabbage leaf, contented."
+},
+"note": ""
+},
+"westerner-woman/thrall-animal-companion-2": {
+"id": "westerner-woman/thrall-animal-companion-2",
+"row": {
+"twist": "A tall, cheerful European shepherd who loves regular meals, good company and her faithful grey wolf.",
+"clothes": "a faded moss homespun halter wrap, doubled thick over the bust and knotted behind the neck and back, her shoulders and flat stomach bare, a short grey-brown skirt with a matted fleece-cream edge and one moss patch over fitted homespun shorts, a plain cord belt, thighs bare, and frayed fleece wraps round her calves",
+"bodyText": "tall and hearty, with a very full bust, a bare flat stomach, a clear waist flaring into broad hips, magnificent thick thighs from climbing mountain pastures, firm strong arms, fair rosy skin"
+},
+"splash": {
+"out": "a faded moss-green homespun halter wrap knotted behind the neck, flat stomach bare, a short ragged grey-brown skirt with a matted cream fleece edge over fitted homespun shorts, a cord belt, frayed fleece calf wraps, a carved wooden whistle on a cord"
+},
+"sprites": {
+"who": "European woman, tall and hearty with a bare flat stomach, clear waist, broad hips and thick strong thighs, two long chestnut braids, moss-green halter wrap, huge grey she-wolf",
+"celebrate": "She drums on her bare thighs with both hands, laughing hugely, her wolf howling along."
+},
+"note": ""
+},
+"wolfkin-woman/thrall-smithing-4": {
+"id": "wolfkin-woman/thrall-smithing-4",
+"row": {
+"clothes": "a faded olive-and-black striped linen work shirt fitted at the waist and buttoned to the collarbone, patched at one elbow, sleeves rolled above the forearms, wide burnt-sienna cloth braces, thick black wool trousers fitted over the legs with scorched burnt-sienna knee patches, battered black work boots; only neck and forearms bare",
+"clothingSubtype": "fitted work shirt with braces",
+"bodyText": "solid and handsomely curved, hard-won strength in her wide shoulders and forearms, a firm waist and flat stomach, proud wide hips and dense, heavy-muscled thighs; ruddy tan skin; a thick grizzled brown wolf tail"
+},
+"sprites": {
+"who": "Wolfkin woman, solid and strong with a firm waist, wide hips and dense, powerful thighs, grey-streaked brown hair in a messy topknot, grizzled ears and thick tail, dented steel breastplate.",
+"rest": "She snores on her back with knees drawn up, the breastplate over her stomach like a shell.",
+"windup": "She rocks back to the left on one heel, hugging the breastplate to her waist, scowling.",
+"attack": "She barges to the right shoulder-first behind the breastplate, both feet off the ground, bellowing.",
+"carry": "Breastplate hugged to the waist in both arms"
+},
+"note": ""
+},
+"easterner-woman/faith-2": {
+"id": "easterner-woman/faith-2",
+"row": {
+"bodyText": "compact and curvy, a neat waist above generous round hips, full sturdy thighs made for long hours at the hearth, a flat stomach, firm capable arms, fair skin flushed pink at the forearms"
+},
+"sprites": {
+"who": "Korean woman, compact and curvy with a neat waist, wide hips and full sturdy thighs, with brown braids pinned over the crown, a broad linen apron and a big iron cauldron lid-shield.",
+"sad": "She hunches over her soup bowl, crying big tears into it, her ladle drooping.",
+"windup": "She leans far back to the left, hips out, her lid-shield swung high behind her head, grinning.",
+"attack": "She barges to the right hip-first, slamming her lid-shield out in front of her, shouting merrily."
+},
+"note": ""
+},
+"orc-woman/polearm-3": {
+"id": "orc-woman/polearm-3",
+"row": {
+"twist": "A tall, beaming orc who whirls a goedendag club-spear and waves at friends between swings.",
+"clothes": "a sunflower-yellow woolly sleeveless vest top, cropped short and tied at the front with thick cords, short padded baby-blue breeches ending high on the thigh, a wide brown leather belt, brown leather wristguards and sturdy ankle boots with yellow wool cuffs; flat stomach, arms and thighs bare",
+"bodyText": "towering and bouncy on her feet, big springy thighs, broad hips that swing with every step, a well-marked waist, a smooth flat stomach, strong upper arms, smooth light leaf-green skin"
+},
+"sprites": {
+"who": "Very tall orc woman with a well-marked waist, flat stomach, broad hips and big springy thighs, light leaf-green skin, two short thick blonde pigtails, blunt tusks and a stout spiked club-spear.",
+"leisure": "She holds a big woolly caterpillar up on one finger and whispers to it behind her hand, delighted.",
+"celebrate": "She somersaults through the air, knees tucked to her chest, pigtails flying and boots up, laughing."
+},
+"note": ""
+},
+"orc-woman/thrall-negotiation-1": {
+"id": "orc-woman/thrall-negotiation-1",
+"row": {
+"kit": "a round stoneware wine jug with a cork stopper",
+"bodyText": "ripe and sultry, a clear laced-in waist and flat stomach, lavish hips that roll as she walks, full strong thighs, strong round shoulders and smooth deep olive-green skin"
+},
+"sprites": {
+"who": "Orc woman, sultry and curvy with a clear waist, lavish hips and full thighs, olive-green skin, sleek black chin-length hair, small tusks, big round wine jug.",
+"idle": "She strokes the curved side of her wine jug, beckoning the viewer with half-lidded eyes.",
+"attack": "She lunges to the right and rams the round jug forward with both arms, roaring."
+},
+"note": ""
+}
+}

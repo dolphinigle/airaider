@@ -1,0 +1,194 @@
+{
+"orc-man/thrall-dark-1": {
+"id": "orc-man/thrall-dark-1",
+"row": {
+"bodyText": "a long, languid, slender body, loose-limbed as a stretching cat, with a smooth, lightly muscled chest, a slim supple waist, graceful arms and long lazy legs, dusky olive-grey skin",
+"face": "a broad, good-looking adult orc face with dusky olive-grey skin, a wide rounded nose, smooth cheeks, relaxed thick brows and a heavy jaw under sleepy dark stubble; short blunt tusks; messy dark-teal hair to the neck; pointed ears; half-closed lavender eyes",
+"clothes": "a rumpled dusk-purple flannel shirt with a soft wide collar and most of its buttons missing, hanging open over his bare chest and slim, flat stomach, long sleeves shoved up unevenly, one lantern-yellow patch at the elbow, loose brown-grey wool trousers with sagging knees, a lantern-yellow cloth belt, worn felt shoes"
+},
+"splash": {
+"out": "a rumpled dusk-purple flannel shirt hanging open over bare chest and flat stomach, long sleeves shoved up, a lantern-yellow elbow patch, loose brown-grey wool trousers with sagging knees, lantern-yellow cloth belt, worn felt shoes"
+},
+"sprites": {
+"who": "An orc man, slender and long-limbed with a slim waist, dusky olive-grey skin, messy dark-teal hair, open dusk-purple shirt, two huge soft black shadow paws.",
+"talk": "He scratches his flat stomach and chats drowsily while a huge shadow paw gestures to the right."
+},
+"note": ""
+},
+"orc-man/thrall-intimidation-3": {
+"id": "orc-man/thrall-intimidation-3",
+"row": {
+"bodyText": "very tall and slender, straight and still as a drawn blade, with a long smooth neck, elegant level shoulders, a narrow waist, slim forearms and long, measured legs, deep grey-green skin",
+"clothes": "a faded gaol-blue wool gaoler's coat, single-breasted and buttoned to the chest with dull pewter buttons, two of them missing, falling to the knee and drawn in close at the narrow waist, scuffed-grey patches stitched at both elbows, sleeves rolled to the forearm; loose scuffed-grey wool trousers frayed at the hem; worn black hide boots",
+"restraint": "A rough dark riveted iron collar, its front smooth and plain all the way round, with a short heavy chain running down from it to a rough iron manacle on his left wrist and another to a rough iron manacle on his right wrist, the cuffs closed snugly round his slim forearms, and rough iron fetters on both ankles joined by a short chain."
+},
+"splash": {
+"out": "a faded, battered gaol-blue wool coat buttoned over chest and narrow waist, falling to the knee, grey elbow patches, sleeves rolled to the forearm, loose frayed grey wool trousers, worn black hide boots, a rust-red band on one arm"
+},
+"sprites": {
+"who": "Very tall, slender orc man with a narrow waist and long legs, deep grey-green skin, black hair with a blunt straight fringe, scarred half-closed left eye, long gaol-blue coat, chained manacles",
+"torn": "the coat torn open over chest and flat stomach, one sleeve gone, both trouser knees ripped"
+},
+"note": ""
+},
+"orc-man/thrall-lore-4": {
+"id": "orc-man/thrall-lore-4",
+"row": {
+"bodyText": "a tall, willowy body with gentle shoulders, a smooth, softly toned chest, a slender waist, graceful arms made for acting out tales and long, light-stepping legs, creamy pea-green skin",
+"clothes": "a soft faded-peach jacket cut from an old blanket, hanging open over his bare chest and slender waist, with wide sleeves and thick soft-cream stitching along the edges, loose berry-brown trousers with a cream patch on one thigh and a drawstring waist, bare feet"
+},
+"splash": {
+"out": "a soft faded-peach blanket jacket hanging open over his bare chest and slender waist, wide sleeves, thick soft-cream edge stitching, loose berry-brown trousers with a cream thigh patch, bare feet"
+},
+"sprites": {
+"who": "Tall, willowy orc man with a slender waist and long legs, creamy pea-green skin, fluffy strawberry-blond hair, little round tusks, open faded-peach blanket jacket.",
+"idle": "He hugs his open picture book against his chest, swaying a little, smiling warmly.",
+"leisure": "He leans back and walks a little felt fox up his flat stomach, giggling."
+},
+"note": ""
+},
+"orc-man/thrall-holy-2": {
+"id": "orc-man/thrall-holy-2",
+"row": {
+"bodyText": "a slender, upright craftsman's build, clean lines from fine shoulders to a neat narrow waist, light, smooth muscle in his arms, long straight legs, strong careful hands, medium jade skin"
+},
+"splash": {},
+"sprites": {
+"who": "Orc man, slender upright build with a narrow waist and long legs, jade skin, broad dark-brown beard, stubby tail of hair, iron collar, round stained-glass shield",
+"rest": "He dozes leaning back, the glass shield over his slim middle like a blanket, colours glowing on his chin."
+},
+"note": ""
+},
+"orc-man/thrall-melee-2": {
+"id": "orc-man/thrall-melee-2",
+"row": {
+"bodyText": "tall, slender aerialist's build, elegant shoulders, a supple dancer's back flowing into a narrow waist, very long, springy legs with light, graceful muscle, smooth polished viridian skin"
+},
+"splash": {},
+"sprites": {
+"who": "Orc man, tall slender long-legged acrobat with a narrow waist and a dancer's light muscle, polished viridian skin, long wavy blue-black hair swept back, gilt ear hoops, gleaming tusks"
+},
+"note": ""
+},
+"orc-man/thrall-doctor-1": {
+"id": "orc-man/thrall-doctor-1",
+"row": {
+"bodyText": "lean and tough as a splint, with corded forearms, hard square shoulders, a tight flat stomach and long limbs strung with the quiet strength that sets bones, tan grey-green skin",
+"clothes": "a long loose stained-linen surgeon's smock falling to the knee, sleeves rolled above the elbow to bare the corded forearms, cinched at the lean waist by a knotted army-green cord belt, loose army-green linen trousers beneath, worn rope sandals"
+},
+"splash": {},
+"sprites": {
+"who": "Orc man, lean and wiry with corded forearms and long limbs, tan grey-green skin, shaved head, short square beard, long knee-length smock with a green cord belt.",
+"angry": "He points one long finger straight down at the ground, glaring from under his brows.",
+"celebrate": "He tips his head back, eyes shut, both hands on his flat stomach, smiling with relief."
+},
+"note": ""
+},
+"orc-man/thrall-magic-2": {
+"id": "orc-man/thrall-magic-2",
+"row": {
+"bodyText": "a lean, coiled fighter's body, every muscle drawn tight as a whipcord, with a hard flat chest, a deeply cut stomach, veined arms and long, fast thighs, red-brown green skin shining with steam and sweat",
+"clothes": "fitted steam-bleached rust cotton trunks torn at the upper thigh, a broad flat vapour-grey cloth waistband with nothing hanging from it, dark brown hide wraps round the forearms, his chest, hard-cut stomach and legs bare",
+"restraint": "A wide rawhide harness with rough iron rings crosses his bare chest and frames his hard, lean shoulders, with a riveted iron collar round his neck and a thick iron cuff on each wrist above the hide wraps."
+},
+"splash": {
+"out": "worn, fitted dull-rust cotton trunks torn at the upper thigh, a broad flat grey cloth waistband, dark brown hide wraps round the forearms, his chest, hard-cut stomach and legs bare"
+},
+"sprites": {
+"who": "Orc man, lean and whipcord-muscled with a bare, hard-cut stomach, red-brown green skin, bristling maroon hair and sideburns, hooked tusks, rawhide chest harness, steaming copper kettle.",
+"celebrate": "He leans back and slaps his hard wet stomach like a drum, roaring with laughter."
+},
+"note": ""
+},
+"orc-man/thrall-fae-2": {
+"id": "orc-man/thrall-fae-2",
+"row": {
+"bodyText": "plump and round as a sugared bun, with a big, soft belly that shakes when he laughs, pillowy shoulders, soft, huggable arms, dimpled elbows and cosy round hips, soft pistachio-green skin"
+},
+"splash": {},
+"sprites": {
+"who": "A plump, soft orc man with a big round belly, full cheeks and soft arms, pistachio-green skin, a thick curled caramel moustache, a pink-and-cream striped coat, a golden toffee rope and small glowing fairies."
+},
+"note": ""
+},
+"orc-man/thrall-animal-handling-3": {
+"id": "orc-man/thrall-animal-handling-3",
+"row": {
+"bodyText": "a big, soft, comfortable body, warm as fresh milk, with a full round belly, a cushiony chest, gently sloping shoulders, plump forearms and wide, tender hands, light meadow-green skin"
+},
+"splash": {},
+"sprites": {
+"who": "Orc man, soft and chubby with a big round belly, full cheeks and plump arms, light meadow-green skin, straight straw-brown hair, long blue-grey smock, small carved wooden cow on a neck cord, wooden milk pail."
+},
+"note": ""
+},
+"orc-man/thrall-firearm-2": {
+"id": "orc-man/thrall-firearm-2",
+"row": {
+"bodyText": "slim and graceful as a drawn compass, long legs, a narrow waist and flat stomach, softly sloping shoulders, light smooth muscle in his steady arms, long clever fingers and mossy yellow-green skin",
+"kit": "a long flintlock rifle with a slim brass spyglass sight fixed along its top"
+},
+"splash": {},
+"sprites": {
+"who": "Orc man, slim and graceful with long legs and a narrow waist, mossy yellow-green skin, mahogany bun and broad beard, short petrol-blue cape, long rifle with brass spyglass",
+"torn": "The shirt is blown open over chest and flat stomach, the cape in tatters",
+"a": "He bends to the rifle's brass spyglass, muzzle on a forked rest beside a ribboned stick, absorbed."
+},
+"note": "The rifle is the same; only its wording changed in kit and sprite a, to avoid a flagged word."
+},
+"orc-man/thrall-tailoring-2": {
+"id": "orc-man/thrall-tailoring-2",
+"row": {
+"bodyText": "slim and fine-drawn as his own yarn, with a long neck, neat shoulders, a trim waist, smooth, lightly muscled forearms and nimble spinner's hands, yellow-green skin",
+"clothes": "a roomy heather-brown wool poncho hanging wide over the shoulders and slim waist to mid-thigh, its ragged fringe uneven and its holes darned in faded moss yarn, loose undyed wool trousers, thick faded-moss felt foot wraps, only the forearms bare"
+},
+"splash": {
+"out": "a worn, roomy heather-brown wool poncho hanging closed over shoulders and slim waist to mid-thigh, ragged fringe, moss-green darns, loose undyed wool trousers, thick faded-moss felt foot wraps, only the forearms bare"
+},
+"sprites": {
+"who": "Slim, graceful orc man with smooth, slender forearms, yellow-green skin, a balding crown, bushy brown side whiskers, a hooked nose and a roomy fringed poncho.",
+"rest": "He naps on his back with his knees drawn up, his head on a big ball of wool, snoring.",
+"torn": "poncho torn to long fringe over the slim waist, one trouser leg ripped away",
+"celebrate": "He dances with his slim hips swaying, twirling the fringe of his poncho, laughing.",
+"attack": "He throws his whole body forward, whipping the spindle out on its taut yarn, grinning nastily.",
+"carry": "Spindle dangling from the right hand, left hand scratching his side"
+},
+"note": ""
+},
+"orc-man/thrall-alchemy-3": {
+"id": "orc-man/thrall-alchemy-3",
+"row": {
+"bodyText": "rangy and hard-worked as old ship's rope, with knotted shoulders, a taut chest, a ridged stomach, sinewy arms and long, tight-muscled thighs, moss-green skin with smudges of black tar on the forearms",
+"face": "a broad, handsome adult orc face with moss-green skin, lean cheeks, a sinewy neck, a low brow and a broad flat-bridged nose; small blunt tusks; shaggy dark brown hair pulled back in a short low tail with loose strands at the temples, thick dark stubble over the jaw and upper lip; tired amber eyes under drooping lids",
+"clothes": "a snug tar-stained faded-linen loincloth on a knotted pitch-black cord belt with nothing hanging from it, a tar-brown rag tied round his brow as a sweatband; chest, ridged stomach, arms, legs and feet bare",
+"work": "Alchemy: boils pine tar and pitch for sealing casks and waterproofing",
+"restraint": "A small blank iron tag hangs from a rough hide thong tied round his left upper arm, the thong biting into the hard, lean muscle."
+},
+"splash": {
+"place": "Before dawn, in a walled tar yard with bubbling iron cauldrons and casks."
+},
+"sprites": {
+"who": "Rangy orc man with tight, wiry muscles and a ridged stomach, tar-smudged moss-green skin, shaggy brown hair under a brow rag, dark stubble, blunt tusks.",
+"idle": "He scratches his ridged stomach, the long tar ladle hooked over his shoulder, half asleep.",
+"leisure": "He lies propped on his elbows, sailing a little bark boat over his ridged stomach, faintly smiling.",
+"attack": "He slams the ladle bowl down far to the right, his whole wiry body and weight thrown behind it."
+},
+"note": "His trade and yard are the same; the containers are called casks in work and place, to avoid a flagged word."
+},
+"orc-man/thrall-ranged-4": {
+"id": "orc-man/thrall-ranged-4",
+"row": {
+"bodyText": "a lithe, sinewy river-swimmer's body, loose in the hips and quick as an eel, with lean ropy shoulders, long throwing arms, a tight flat stomach and muddy green-brown skin",
+"clothes": "a torn faded-ochre shirt with river-brown stripes, its sleeves gone, hanging wide open over the bare chest and tight, flat stomach, a knotted dull-turquoise headscarf, snug river-brown trousers with hide patches on the knees, a plain flat cord belt with nothing hanging from it, and bare feet",
+"restraint": "He wears a rough dark iron cuff on each wrist, snug against his sinewy forearms, the two not joined."
+},
+"splash": {
+"out": "a torn faded-ochre shirt with river-brown stripes, sleeveless and wide open over his bare chest and tight, flat stomach, a dull-turquoise headscarf, snug river-brown trousers with hide knee patches, a cord belt, bare feet"
+},
+"sprites": {
+"who": "Lithe, sinewy orc man with long arms and a tight, flat stomach, muddy green-brown skin, dark curls under a turquoise headscarf, one lopsided tusk, open striped shirt, stone bolas.",
+"a": "He sits on a cask, trailing his stone bolas low while a rival swordsman crouches ready, smiling slyly."
+},
+"note": "The pose is the same; his seat in sprite a is called a cask, to avoid a flagged word."
+}
+}

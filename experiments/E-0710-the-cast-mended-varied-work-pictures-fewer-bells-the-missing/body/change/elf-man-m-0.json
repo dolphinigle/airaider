@@ -1,0 +1,143 @@
+{
+"elf-man/cooking-3": {
+"id": "elf-man/cooking-3",
+"row": {
+"bodyText": "soft and round all over, a big cosy belly like a rising loaf, full cheeks, plump arms, a pillowy chest and sloping, huggable shoulders, rosy fair skin",
+"clothes": "a snug sage-green cable-knit wool jumper hugging the soft chest and plump arms and stretched round over the belly, its sleeves pushed up to the elbows, a paprika-red cotton neckerchief knotted loosely at the throat, fitted charcoal-brown wool breeches buckled below the knee, thick oatmeal wool stockings and soft brown leather shoes"
+},
+"splash": {},
+"sprites": {
+"who": "Chubby, soft elf man with a big round belly, full cheeks and plump arms, rosy skin, tight ginger curls, drowsy green eyes, sage-green knit jumper, red neckerchief, long wooden ladle."
+},
+"note": ""
+},
+"elf-man/roguery-4": {
+"id": "elf-man/roguery-4",
+"row": {
+"bodyText": "generously plump and velvety, a big soft belly made for resting a glass on, a tender, cushioned chest, round shoulders, soft heavy arms and full cheeks above the beard, tanned skin"
+},
+"splash": {},
+"sprites": {
+"who": "Chubby elf man with soft plump arms, full cheeks and a big round bare belly, full dark beard, silver temples, open emerald silk jacket, old-rose trousers, crystal wine decanter"
+},
+"note": ""
+},
+"elf-man/frost-4": {
+"id": "elf-man/frost-4",
+"row": {
+"twist": "A tall, gentle elf who walks ahead in blizzards and opens a warm path for others.",
+"face": "tanned skin with ruddy, wind-warmed cheeks, pointed ears, a slim adult face with a firm jaw, a broad nose and deep smile lines; white hair in thick short waves, a full white beard; soft green eyes under bushy white brows",
+"clothes": "long, loose honey-coloured wool coat to the knee with a wide hood lined in snow-white fleece and big wooden toggles, thick mitts striped in juniper blue and white, loose juniper-blue wool trousers and heavy white fleece-topped snow boots",
+"bodyText": "tall and slender as a young birch, very long legs with an easy, gliding stride, a narrow waist, gently sloped shoulders and smooth, light muscle, tanned, ruddy skin"
+},
+"splash": {
+"out": "a long, loose honey-coloured wool coat closed to the neck with wooden toggles, wide white fleece-lined hood lying down, blue-and-white striped mitts, loose juniper-blue wool trousers, white fleece-topped snow boots"
+},
+"sprites": {
+"who": "Tall, slender, long-legged elf man with a narrow waist, a full white beard, bushy brows, honey-coloured wool coat with fleece hood and a thick crosspiece staff",
+"torn": "coat torn open over the flat stomach, one sleeve ripped off, trousers in tatters",
+"celebrate": "He rocks back with laughter, both mitts pressed to his flat stomach."
+},
+"note": ""
+},
+"elf-man/smithing-5": {
+"id": "elf-man/smithing-5",
+"row": {
+"twist": "A slender, gentle elf pot mender who fixes village kettles and hums softly at the anvil.",
+"face": "warm brown skin, pointed ears half showing through his hair, a slim, smooth-cheeked face with a broad rounded nose and heavy soft brows, gentle honey eyes, long loose dark brown curls falling past his shoulders, a short full dark brown beard",
+"clothes": "sleeveless indigo linen work shirt, unlaced all the way down and hanging open at the sides, cut off at the waist, baring the chest and flat stomach, pale wheat lacing cords and a pale wheat kerchief around the neck, snug warm brown wool trousers sitting low on the hips, a pale wheat rope belt knotted at the side with nothing hanging from it, kettle-copper wrist cuffs, worn brown boots",
+"clothingSubtype": "open chest and flat stomach, sleeveless",
+"bodyText": "slim and supple, a smooth, lightly toned chest tapering to a narrow waist, graceful arms with deft, gentle hands, long shapely legs, warm brown skin"
+},
+"splash": {
+"pose": "He sits hugging the mended kettle against his flat stomach, tapping it with his hammer to hear it ring, smiling warmly, eyes on the viewer.",
+"out": "a sleeveless indigo linen work shirt hanging open over his bare chest and flat stomach, a pale wheat kerchief, snug brown wool trousers, a pale rope belt, copper wrist cuffs, worn brown boots"
+},
+"sprites": {
+"who": "Elf man, slender and graceful with a narrow waist and long legs, warm brown skin, long loose dark curls, a short full beard and a patched copper kettle."
+},
+"note": ""
+},
+"elf-man/crossbow-2": {
+"id": "elf-man/crossbow-2",
+"row": {
+"clothes": "a tight sleeveless work-olive wool jerkin toggled over a flat, hard stomach, a pale steel-grey linen shirt fitted over wiry arms with the sleeves held above the elbow by varnish-brown leather garters, a thick varnish-brown belt hung at the sides with small carving tools, fitted dark olive trousers and sturdy brown ankle boots",
+"clothingSubtype": "shirt and jerkin close over arms and waist",
+"bodyText": "lean and tough as seasoned yew, ropy forearms strung tight from years of drawing bows, a flat, hard stomach, a spare, firm chest and long sinewy limbs, tanned skin"
+},
+"splash": {
+"out": "a tight sleeveless olive wool jerkin toggled shut over a flat, hard stomach, a steel-grey linen shirt with brown leather sleeve garters, a thick brown tool belt, dark olive trousers, brown ankle boots"
+},
+"sprites": {
+"who": "Lean, wiry elf man with a flat, hard stomach and ropy forearms, thick square-cut grey-brown beard, hooked nose, pointed ears, broad tool belt.",
+"surprised": "He reels back from his crossbow's snapped, whipping string, elbows flying out, mouth gaping.",
+"torn": "jerkin ripped open over the hard stomach, shirt split, one sleeve in ribbons",
+"celebrate": "He strums his crossbow across his waist like a lute, beard flung high, singing proudly.",
+"windup": "He leans far back to the left, chest thrust out, crossbow raised behind his shoulder, scowling.",
+"attack": "He charges shoulder first to the right, ramming the crossbow's stock forward at full reach, roaring."
+},
+"note": ""
+},
+"elf-man/survival-4": {
+"id": "elf-man/survival-4",
+"row": {
+"face": "a tanned adult elf face with pointed ears, lean cheeks, a broad straight nose and a wide stubbled jaw; blond-brown hair, loose and messy to the shoulder; sleepy green eyes with heavy lids",
+"clothes": "a wide, shallow straw-coloured reed hat, a short reed-green neckerchief, bare chest and flat bare stomach, a low wrapped sea-green cotton loincloth snug around the hips, a plain rope belt with nothing hanging from it, a straw-coloured rope anklet and bare feet",
+"bodyText": "long, loose-limbed and wiry, a swimmer's tight shoulders, a slim chest and rippling flat stomach, rangy arms and hard, narrow thighs shaped by wading rivers, tanned skin"
+},
+"splash": {
+"pose": "He sprawls against his eel basket, tipping up his hat to give the viewer a sleepy grin while an eel wriggles free over his flat stomach",
+"out": "a wide shallow straw-coloured reed hat, a short reed-green neckerchief, bare chest and flat bare stomach, a low wrapped sea-green cotton loincloth snug around the hips, a plain rope belt, a rope anklet, bare feet",
+"look": "tanned skin, messy loose blond-brown hair to the shoulder, sleepy heavy-lidded green eyes, lean cheeks, a wide stubbled jaw"
+},
+"sprites": {
+"who": "Elf man, lean and wiry with long limbs and a flat, hard bare stomach, tanned skin, messy blond-brown hair, wide shallow reed hat, sea-green loincloth, long woven eel baskets",
+"rest": "He dozes on his back with knees drawn up, hat resting on his flat stomach."
+},
+"note": ""
+},
+"elf-man/single-weapon-4": {
+"id": "elf-man/single-weapon-4",
+"row": {
+"bodyText": "upright and slender as his own blade, a long straight back, level shoulders, a smooth, lightly muscled chest, a narrow waist, elegant wrists and long, poised legs, fair skin"
+},
+"splash": {},
+"sprites": {
+"who": "Upright, slender, long-legged elf man with a narrow waist, pointed ears, a tight high black topknot, a lapis-blue lamellar vest, wide pleated trousers and a straight longsword."
+},
+"note": ""
+},
+"elf-man/frost-2": {
+"id": "elf-man/frost-2",
+"row": {
+"bodyText": "sleek figure skater's build, slim and lithe with a smooth, lightly toned chest and stomach, a slender waist and long, graceful legs, fair skin, blue frost patterns tattooed over the chest and down the left arm"
+},
+"splash": {},
+"sprites": {
+"who": "Slender, lithe, long-legged elf man with a messy white undercut, blue frost tattoos on chest and left arm, tiny white fur cape and thigh-high black skate boots"
+},
+"note": ""
+},
+"elf-man/draconic-3": {
+"id": "elf-man/draconic-3",
+"row": {
+"bodyText": "slim and swift as a swallow, neat shoulders, a tapered waist, a supple spine and long, light runner's legs with smooth, quick muscle, fair skin over a bare, graceful back"
+},
+"splash": {},
+"sprites": {
+"who": "A slender, streamlined elf man with a narrow waist, long legs, fair skin, swept-back silver-blue hair, a skintight violet-blue riding suit, goggles, and an eagle-sized storm drake."
+},
+"note": ""
+},
+"elf-man/doctor-5": {
+"id": "elf-man/doctor-5",
+"row": {
+"bodyText": "spare and wiry from long nights on his feet, a tight, flat chest, a taut, slim waist, long limbs corded with quiet strength, veined forearms and steady, long-fingered hands, smooth dusky grey skin"
+},
+"splash": {},
+"sprites": {
+"who": "Elf man, lean and wiry with long limbs, dusky grey skin, with messy dark blue shoulder-length hair, shadowed lilac eyes, black laced waistcoat and a jade-flamed brass lamp."
+},
+"note": ""
+}
+}

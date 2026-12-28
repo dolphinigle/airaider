@@ -1,0 +1,158 @@
+{
+"northerner-man/thrall-negotiation-4": {
+"id": "northerner-man/thrall-negotiation-4",
+"row": {
+"bodyText": "a soft, round, cuddly build with a big plush belly that shakes when he laughs, a pillowy chest, plump arms and round shoulders, rosy fair skin with a light trail of copper hair down the belly"
+},
+"splash": {},
+"sprites": {
+"who": "Slavic man, soft and chubby with a big round belly and plump arms, curly light-copper hair, bushy sideburns, a bare chin and a one-shouldered cheese-yellow wrap."
+},
+"note": ""
+},
+"northerner-man/thrall-cooking-2": {
+"id": "northerner-man/thrall-cooking-2",
+"row": {
+"bodyText": "a big, comfortable, well-fed build made for hugs, with a wide, soft, dumpling-round belly, full cheeks, a soft, heavy chest, sloping shoulders and plump ruddy arms, grey-dusted dark hair thick over the chest and belly"
+},
+"splash": {},
+"sprites": {
+"who": "Slavic man, chubby and soft all over with a big round belly, full cheeks and plump arms, iron-grey hair, a thick grey moustache, a flour-grey bib and iron wrist cuffs"
+},
+"note": ""
+},
+"northerner-man/thrall-draconic-2": {
+"id": "northerner-man/thrall-draconic-2",
+"row": {
+"bodyText": "a long, slender swimmer's build, loose and easy as drifting kelp, with smooth, sleek shoulders, slim arms, a flat stomach and long, lazy legs, fair sun-touched skin, light white-blond chest hair, bold blue waves tattooed across the chest and left shoulder",
+"clothes": "a ragged salt-canvas yoke that covers only the shoulders and collarbones, with wide, loose sleeves falling to mid-forearm, the left shoulder seam split, its frayed edge ending above his bare chest and flat stomach, snug faded-sea-blue knee breeches with wet-sand-brown patches on the thighs, a plain waistband with nothing hanging from it, bare feet"
+},
+"splash": {
+"out": "a ragged salt-canvas yoke covering only his shoulders and collarbones, loose sleeves to mid-forearm, split left shoulder seam, chest and flat stomach bare, snug faded-sea-blue knee breeches with wet-sand-brown thigh patches, bare feet"
+},
+"sprites": {
+"who": "Nordic man, slender and long-limbed with a flat bare stomach, a white-blond braided chin beard, a blue wave tattoo on the chest, and a finned, misty blue sea dragon",
+"idle": "He lolls back against his upright sea dragon, long legs crossed, smiling sleepily.",
+"leisure": "He leans back and carefully stacks oyster shells into a tower on his flat stomach, amused.",
+"talk": "He scratches his stomach and drawls something friendly to the right, one eye half open.",
+"angry": "He folds his arms over his chest and pouts, his dragon squirting water beside him.",
+"celebrate": "He wiggles his hips, arms up, under the water his dragon spouts, grinning blissfully."
+},
+"note": ""
+},
+"northerner-man/thrall-lore-2": {
+"id": "northerner-man/thrall-lore-2",
+"row": {
+"bodyText": "a slim, elegant courtier's build with a long neck, a straight, proud back, a trim waist, graceful forearms and slender, well-turned calves, fair ruddy skin on the neck, forearms and calves"
+},
+"splash": {},
+"sprites": {
+"who": "Nordic man, slender and elegant with a long neck and a trim waist, receding copper-grey hair, pointed waxed moustache and goatee, a long fringed shawl and a fat book.",
+"torn": "the sackcloth shift is ripped open over chest and stomach, the shawl shredded",
+"attack": "He swats the thick history book backhanded far to the right, his hips swinging after it.",
+"carry": "History book balanced on one hip, both hands steadying it"
+},
+"note": ""
+},
+"northerner-man/thrall-fae-1": {
+"id": "northerner-man/thrall-fae-1",
+"row": {
+"bodyText": "a slender, light-footed build, willowy as a young birch, with gentle shoulders, smooth, lightly toned arms, a narrow waist and long legs with neat hill-walker's calves, milky fair skin with freckles across the shoulders",
+"clothes": "a short-sleeved dull meadow-green homespun smock to mid-thigh, belted snug round the narrow waist with a broad plaited straw belt, one faded-heather patch at the shoulder, a frayed neckline, straw-coloured linen trousers ending ragged at the knee, bare calves, simple woven straw shoes"
+},
+"splash": {},
+"sprites": {
+"who": "Nordic man, slender and willowy with a narrow waist and long legs, fluffy pale-blond hair over his eyes, clean-shaven, blushing freckled cheeks, long birch-bark horn.",
+"surprised": "He tugs his ripped smock down over his thighs, gasping and scarlet, his straw belt snapping.",
+"torn": "smock split open across chest and stomach, one sleeve gone, straw belt snapped"
+},
+"note": ""
+},
+"northerner-man/thrall-frost-1": {
+"id": "northerner-man/thrall-frost-1",
+"row": {
+"bodyText": "a slender, long-lined ice dancer's build with poised shoulders, a smooth, finely toned chest, a slim, supple waist and very long, graceful skater's legs, clear fair skin"
+},
+"splash": {},
+"sprites": {
+"who": "Nordic man, slender and graceful with a slim waist and very long legs, silver-blond chin-length hair, short ice-blue velvet jacket, tight white breeches, two large crescent blades of blue ice"
+},
+"note": ""
+},
+"northerner-man/thrall-survival-1": {
+"id": "northerner-man/thrall-survival-1",
+"row": {
+"bodyText": "a lean, wiry build, tough as marsh root, with hard, knotted shoulders, ropy forearms, a tight, flat stomach and long, tireless wader's legs, ruddy fair skin with a light dusting of dark ash hair on the chest",
+"clothes": "a heavy mid-thigh coat of large round-ended reed-brown boiled-hide plates overlapping in rows like roof tiles, cracked and water-stained with a few plates torn away, covering his chest and flat stomach and buckled shut down the front, broad layered hide shoulder guards, a wide belt of plain bog-green hide, the loose sleeves of a thick mist-grey wool shirt showing below the shoulders, and tall cracked bog-green waders reaching the thighs"
+},
+"splash": {
+"out": "a heavy mid-thigh coat of cracked reed-brown boiled-hide plates, closed armour shut over chest and stomach, layered shoulder guards, wide bog-green hide belt, loose mist-grey wool sleeves, tall cracked bog-green thigh waders"
+},
+"sprites": {
+"who": "Slavic man, lean and wiry with ropy arms and long legs, straggly dark ash hair and patchy beard, thick crooked nose, tall bog-green waders",
+"rest": "He sits slumped asleep with his arms folded over his stomach, a reed between his teeth.",
+"torn": "the hide coat burst open over chest and stomach, one sleeve ripped off"
+},
+"note": ""
+},
+"northerner-man/thrall-fire-2": {
+"id": "northerner-man/thrall-fire-2",
+"row": {
+"bodyText": "a slender, supple dancer's build with a narrow, swaying waist, a smooth, lightly muscled chest, a flat stomach and long, shapely legs, fair flushed skin with a light dusting of auburn hair",
+"clothes": "a short black shoulder cape with a tall flared collar and a faded poison-green lining, frayed along its edge and thrown back behind both shoulders, held by a dull-gold chain across the upper chest; his chest, flat stomach, arms and thighs bare; a broad dull-gold band on each upper arm; snug charcoal wool shorts with singed hems and a plain waistband; charcoal ankle wraps and bare feet",
+"restraint": "A riveted dark iron cuff sits close round each slim wrist, with no chain between them."
+},
+"splash": {
+"out": "a frayed short black shoulder cape with a tall flared collar and faded poison-green lining, a dull-gold chest chain, dull-gold armbands, singed charcoal wool shorts, charcoal ankle wraps, bare chest, stomach and feet"
+},
+"sprites": {
+"who": "A slender, graceful Slavic man with a narrow waist, flat bare stomach and long legs, wavy auburn hair and goatee, short flared-collar cape and glowing green pact mark.",
+"rest": "He sprawls back on a cask, fanning his sweaty stomach with the edge of his cape.",
+"celebrate": "He dances with rolling hips inside a ring of green flame, arms raised high, laughing with flushed cheeks."
+},
+"note": ""
+},
+"northerner-man/thrall-magic-unorthodox-2": {
+"id": "northerner-man/thrall-magic-unorthodox-2",
+"row": {
+"bodyText": "a slim, springy tumbler's build, always half in the air, with a light, smooth chest, a flat stomach, a neat waist, nimble arms and long, bouncing legs, rosy freckled fair skin with light ginger hair on the chest",
+"face": "a cheerful, handsome adult Slavic face with rosy fair skin, freckles across the nose, wide cheekbones, smooth cheeks, a broad upturned nose and deep dimples; laughing blue-green eyes; bouncy light-ginger curls and a short, neat ginger beard",
+"clothes": "a short, waist-length mage's jacket pieced from poppy-red, sky-blue and sunflower cloth, embroidered with crooked stars, hanging open over his bare chest and flat stomach, its edges singed brown, small burn holes across the back and one sleeve scorched off at the elbow; snug dull-sunflower wool trousers with a plain flat waistband, mismatched ankle boots, one red and one blue"
+},
+"splash": {
+"out": "a short waist-length jacket pieced from faded poppy-red, sky-blue and sunflower cloth, embroidered with crooked stars, singed and full of burn holes, one sleeve scorched off at the elbow, open over his bare chest and flat stomach, dull-sunflower wool trousers, one red and one blue ankle boot"
+},
+"sprites": {
+"who": "Slavic man, slim and springy with a neat waist and long legs, bouncy singed ginger curls, short beard, patchwork jacket open over his flat bare stomach",
+"rest": "He snores sitting against a cask, long legs stretched out, petals puffing from his wand."
+},
+"note": ""
+},
+"northerner-man/thrall-smithing-3": {
+"id": "northerner-man/thrall-smithing-3",
+"row": {
+"bodyText": "a lean, spare craftsman's build honed like his own blades, with a tight, hard chest, a flat stomach, sinewy arms and corded grinder's forearms, fair ruddy skin, a light dusting of copper hair across the chest and a thin trail down the stomach",
+"clothes": "a snug faded-teal quilted grinder's jerkin, scuffed and patched with whetstone-grey cloth, laced up both sides with grey cord so it hugs his chest and narrow waist, the sleeves cut off at the elbow with frayed edges and his corded forearms bare, fitted whetstone-grey wool trousers pocked with small spark burns on the thighs, worn hide ankle boots",
+"clothingSubtype": "quilted work jerkin snug over the waist"
+},
+"splash": {
+"out": "a snug, scuffed faded-teal quilted jerkin laced up both sides, closed over chest and stomach, sleeves cut at the elbow, whetstone-grey wool trousers with spark burns, worn hide ankle boots"
+},
+"sprites": {
+"who": "Slavic man, lean and sinewy with a narrow waist and corded forearms, cropped copper-red hair, short full copper beard, faded-teal quilted jerkin and dark iron collar",
+"attack": "He sweeps the curved knife in a wide backhand to the far right, hips and shoulders thrown behind it."
+},
+"note": ""
+},
+"northerner-man/thrall-negotiation-2": {
+"id": "northerner-man/thrall-negotiation-2",
+"row": {
+"bodyText": "a tall, lean, wiry build like a weathered harbour mast, slim through the waist, with square, hard shoulders, long arms roped with tight muscle, a taut, flat stomach and long, sinewy legs, ruddy fair skin under thick ash-brown chest and body hair"
+},
+"splash": {},
+"sprites": {
+"who": "Nordic man, tall, lean and wiry with long, sinewy limbs, a thick salt-and-ash beard, shaggy hair and a long hooded seaweed-green coat."
+},
+"note": ""
+}
+}

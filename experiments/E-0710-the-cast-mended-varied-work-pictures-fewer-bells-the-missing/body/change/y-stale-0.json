@@ -1,0 +1,98 @@
+{
+"easterner-man/negotiation-3": {
+"id": "easterner-man/negotiation-3",
+"row": {
+"bodyText": "slender and showy as a stage dancer, long springy legs, a supple narrow waist with a smooth flat stomach, neat shoulders and graceful, lightly muscled arms made for grand gestures, light tan skin",
+"face": "a Chinese face with light tan skin, smooth ruddy cheeks, a broad rounded nose and a strong wide jaw; merry brown eyes with laugh lines at the corners; a glossy black moustache curled up at the ends; black hair in a thick, shining braid looped up behind his head; one bright gold fang in his grin",
+"clothes": "a cropped royal violet silk jacket patterned with tangerine paw-and-flower roundels, buttoned across the chest with big tangerine knots and ending at the ribs, short wide flared sleeves lined in tangerine, his slim, smooth waist fully bare, wide mint silk trousers sitting low on the hips on a tangerine cord with small brass discs at one hip, soft violet shoes with curled toes",
+"clothingSubtype": "cropped buttoned jacket, bare waist"
+},
+"splash": {
+"out": "a cropped royal violet silk jacket with tangerine roundels, buttoned across the chest, short bell-shaped sleeves, slim bare waist, wide mint silk trousers on a tangerine cord, violet shoes with curled toes"
+},
+"sprites": {
+"who": "Chinese man, slender and long-legged with a slim bare waist, curled black moustache, thick looped-up braid, cropped violet silk jacket, wide mint trousers, curled-toe shoes.",
+"rest": "He snores on his back, knees drawn up, one slim arm flung wide, his head on a silk bolt."
+},
+"note": ""
+},
+"orc-man/survival-2": {
+"id": "orc-man/survival-2",
+"row": {
+"bodyText": "lean and wiry as a cave climber, tight ropy arms, a hard flat stomach with every muscle drawn clear, a sinewy back and long, tireless wader's legs, bright moss-green skin",
+"face": "bright moss-green skin, broad friendly face with lean cheeks and a wide blunt nose, short thick wide-set tusks, laughing green eyes, messy red-brown tuft of hair, wide bushy red-brown sideburns, bare chin, short broad pointed ears",
+"clothes": "wide-brimmed weathered brown leather hat, a sleeveless brown hide jerkin open over his bare chest and hard flat stomach and ending at the waist, a thick coil of rope slung across one shoulder, bare arms with buckled leather bracers, tight marsh-orange breeches rolled above the knee, a brass-studded belt with nothing hanging from it, bare calves and feet"
+},
+"splash": {
+"out": "a wide-brimmed brown leather hat, a sleeveless brown hide jerkin open over his bare chest and hard flat stomach, a thick rope coil, buckled leather bracers, marsh-orange breeches rolled above the knee, a brass-studded belt, bare feet",
+"look": "bright moss-green skin, lean cheeks, short thick tusks, laughing green eyes, messy red-brown tuft of hair, bushy red-brown sideburns, short broad pointed ears"
+},
+"sprites": {
+"who": "Green orc man, lean and wiry with tight hard muscle and long limbs, bushy red-brown sideburns, short tusks, a wide-brimmed leather hat and bare feet",
+"celebrate": "He leans back and drums on his hard flat stomach with both hands, roaring with laughter."
+},
+"note": ""
+},
+"westerner-man/dark-4": {
+"id": "westerner-man/dark-4",
+"row": {
+"bodyText": "slender and poised like a candle in a dark hall, a long straight back, a trim waist, fine shoulders, slim arms with a smooth hint of muscle and long, quiet-stepping legs, pale skin",
+"clothes": "a knee-length night-pine velvet coat-dress cut close to the chest, arms and trim waist, a curved row of tarnished-silver buttons down one side, a high collar of overlapping tarnished-silver leaves, nightmare-violet silk piping and tight cuffs, close black hose and soft pointed boots"
+},
+"splash": {
+"out": "a knee-length dark pine-green velvet coat closed to the neck, cut close over chest and trim waist, curved row of tarnished-silver buttons, silver-leaf collar, violet piping, long tight sleeves, black hose, soft pointed boots"
+},
+"sprites": {
+"who": "European man, slender and long-legged with a trim waist, black widow's peak, pointed black beard, dark green velvet coat, silver watchman's ratchet",
+"leisure": "He dunks a fat sausage into a mustard pot balanced on his slim knee, smirking contentedly.",
+"torn": "velvet coat split wide open over chest and flat stomach, one sleeve ripped off, hose torn at the thighs"
+},
+"note": ""
+},
+"wolfkin-man/single-weapon-1": {
+"id": "wolfkin-man/single-weapon-1",
+"row": {
+"bodyText": "tall, slender furry build with a fencer's easy grace, sleek sloping shoulders, a light, finely toned chest, a slim waist and very long, elegant legs, silver-fawn fur with a white furry chest and a full silver-fawn tail"
+},
+"splash": {},
+"sprites": {
+"who": "Wolfkin man, tall, slender and long-legged with a slim waist, silver-fawn fur, full tail, black eye mask, flat wide-brimmed black hat, long black cape lined in burgundy"
+},
+"note": ""
+},
+"orc-man/single-weapon-2": {
+"id": "orc-man/single-weapon-2",
+"row": {
+"bodyText": "tall, slim and silken in every movement, a smooth, lightly sculpted chest tapering to a narrow, swaying waist, long elegant legs and graceful swordsman's arms, smooth deep jade-green skin",
+"face": "deep jade-green skin, a smooth bald head, a wide clean-shaven face with smooth cheeks, a strong rounded nose and fine arched black brows, short thick tusks with gold caps, gold hoop earrings in pointed ears, narrow gold eyes with smile lines",
+"clothes": "a great silk-cream turban pinned with a large magenta jewel and a short peacock feather, a long peacock-blue silk robe with wide sleeves and gold-embroidered edges worn open over his bare smooth chest and narrow waist, a broad deep magenta sash, loose cream silk trousers gathered at the ankle, layered gold necklaces, broad gold bracelets and magenta slippers with curled toes"
+},
+"splash": {
+"out": "a great cream silk turban with a magenta jewel and peacock feather, a long peacock-blue silk robe edged in gold, open over his bare smooth chest and narrow waist, a magenta sash, loose cream trousers, gold necklaces and bracelets, curled magenta slippers",
+"look": "deep jade-green skin, bald, clean-shaven smooth cheeks, narrow gold eyes with smile lines, short thick gold-capped tusks, gold hoops in pointed ears"
+},
+"sprites": {
+"who": "Orc man, slender and graceful with a narrow waist and long legs, deep green skin, gold-capped tusks, huge cream turban with peacock feather, open peacock-blue silk robe",
+"idle": "He pats his smooth flat stomach, scimitar resting on his shoulder, smiling warmly with narrowed eyes.",
+"talk": "He throws both arms wide in welcome, chest first, beaming like a generous host.",
+"celebrate": "He dances with swaying hips, a heaped platter of food held high above his head, laughing.",
+"windup": "He leans back behind his thrust-out hip, scimitar raised high behind his head, smiling slyly.",
+"attack": "He charges chest first and slashes the scimitar out to full reach, beaming with gold tusks."
+},
+"note": ""
+},
+"easterner-woman/faith-2": {
+"id": "easterner-woman/faith-2",
+"row": {
+"bodyText": "strong and shapely, full, powerful thighs and wide, generous hips under a clear waist and a flat stomach, sturdy calves, firm arms toned by years of stirring and lifting, fair skin flushed pink at the forearms"
+},
+"splash": {},
+"sprites": {
+"who": "Korean woman, wide-hipped with full, strong thighs, a clear waist and a flat stomach, with brown braids pinned over the crown, a broad linen apron and a big iron cauldron lid-shield.",
+"sad": "She hunches over her soup bowl, crying big tears into it, her ladle drooping.",
+"windup": "She leans far back to the left, hips out, her lid-shield swung high behind her head, grinning.",
+"attack": "She barges to the right hip-first, slamming her lid-shield out in front of her, shouting merrily."
+},
+"note": ""
+}
+}
