@@ -4,7 +4,7 @@ set -uo pipefail
 cd "$(dirname "$0")"; id=$1; size=$2; shift 2; here=$(pwd); mkdir -p raw/pics raw/logs
 [[ -f raw/pics/$id.png ]] && exit 0
 unset OPENAI_API_KEY CODEX_API_KEY OPENAI_BASE_URL CODEX_THREAD_ID
-tr=""; [[ $id == envoy-* ]] && tr="Set transparent_background true. "
+tr=""; [[ $id == envoy-* || $id == mark-* ]] && tr="Set transparent_background true. "
 img=(); at="Use no reference image."
 for ref in "$@"; do img+=(-i "$(realpath "$ref")"); done
 (( $# == 1 )) && at="Pass the attached picture as the only referenced image."
