@@ -1,6 +1,6 @@
 # The body types: what each one looks like
 
-**The core document for bodies: the men's 8 and the women's 8, one definition each. PROPOSED on 2026-12-28 for the designer (E-0710); the women's Toned, Muscular, Plump and Mature are their wish, the definitions and numbers are *Claude's*.** Pages that name a body (unit-art.md, the art tables, the icons, the game's `BODY_LOOK`) follow this one once it is accepted.
+**The core document for bodies: the men's 8 and the women's 8, one definition each (E-0710, D-1103 points 3575 to 3584 and after). How many of each: the locked target table, [body-shares.md](body-shares.md).** Pages that name a body (unit-art.md, the art tables, the icons, the game's `BODY_LOOK`) follow this one.
 
 A body is what a stranger sees first, before clothes and face. Every merc and thrall has exactly one. It has no effect in a fight; it is a trait on the card, and events may ask for it.
 
@@ -9,55 +9,36 @@ A body is what a stranger sees first, before clothes and face. Every merc and th
 - Go by the picture: what is the first thing you notice?
 - **Mature goes first.** If the face clearly shows age, the body is Mature, whatever the figure.
 - Then a belly: Plump for a woman; Beefy, Burly or Chubby for a man.
-- Then clear muscle: a full six-pack or big defined arms are Muscular, only a hint of muscle is Toned. Then what is largest: the bust is Voluptuous, the thighs are Thick.
+- Then clear muscle: for a woman, defined abs and visible muscle on arms and legs are Muscular, only a hint of muscle is Toned. Then what is largest: the bust is Voluptuous, the thighs are Thick.
 - Everybody is a grown adult and attractive in every body. No body is a joke.
 
 ## Women
 
-| Body | What you see | How to tell it apart | Words for the painter | Mercs | Thralls |
-|---|---|---|---|---|---|
-| **Curvy** | An hourglass: full bust, clear waist, round hips. The commonest woman. | Everything in balance; nothing is very big. | "a curvy hourglass build: a full bust, a clear waist, round hips" | 618, 34.4% | 451, 35.2% |
-| **Slender** | Tall and willowy: long legs, narrow waist, slim arms. | No big curves and no clear muscle. | "a tall, willowy build: long legs, a narrow waist, light muscle" | 476, 26.5% | 338, 26.3% |
-| **Voluptuous** | A very full bust first, with wide hips and a soft waist. | The bust is what you notice. In Thick it is the legs. | "a voluptuous build: a very full bust, wide hips, soft strong thighs" | 365, 20.3% | 249, 19.4% |
-| **Thick** | Big, heavy thighs and wide hips, with a flat stomach. | The lower body is the heaviest part. No belly. | "a thick build: big heavy thighs, wide hips, a clear waist, a flat stomach" | 18, 1.0% | 19, 1.5% |
-| **Plump** | Soft and heavy all over: a round belly, full cheeks, soft arms. | She has a belly. It is the women's Chubby. | "a plump, soft build: a round belly, full cheeks, broad hips and soft thighs" | 34, 1.9% | 28, 2.2% |
-| **Toned** | Slim, firm and fit: a flat stomach with only a hint of muscle. | Only hints. Between an ordinary build and Muscular. | "a toned build: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms" | 88, 4.9% | 60, 4.7% |
-| **Muscular** | Clear muscle: a full six-pack, strong defined arms, broad shoulders. | A full six-pack is always Muscular. | "a muscular build: thick strong arms, broad shoulders, hard abs, powerful thighs" | 99, 5.5% | 74, 5.8% |
-| **Mature** | A woman in her late thirties to fifties, seasoned and still beautiful. | Her face shows it: lines at the eyes and mouth, or grey in the hair. Any figure. | "a mature build: a seasoned woman in her forties, fine lines at the eyes and mouth, a full womanly figure" | 97, 5.4% | 64, 5.0% |
+| Body | What you see | How to tell it apart | Words for the painter |
+|---|---|---|---|
+| **Curvy** | An hourglass: full bust, clear waist, round hips. The commonest woman. | Everything in balance; nothing is very big. | "a curvy hourglass build: a full bust, a clear waist, round hips" |
+| **Slender** | Tall and willowy: long legs, narrow waist, slim arms. | No big curves and no clear muscle. | "a tall, willowy build: long legs, a narrow waist, light muscle" |
+| **Voluptuous** | A very full bust first, with wide hips and a soft waist. | The bust is what you notice. In Thick it is the legs. | "a voluptuous build: a very full bust, wide hips, soft strong thighs" |
+| **Thick** | Full, strong thighs and wide hips, with a flat stomach. | A little heavier in the legs than Curvy, never huge. No belly. | "a thick build: full strong thighs, wide hips, a clear waist, a flat stomach" |
+| **Plump** | Soft and heavy all over: a round belly, full cheeks, soft arms. | She has a belly. It is the women's Chubby. | "a plump, soft build: a round belly, full cheeks, broad hips and soft thighs" |
+| **Toned** | Slim, firm and fit: a flat stomach with only a hint of muscle. | Most women with muscle are Toned. | "a toned build: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms" |
+| **Muscular** | Clean muscle: defined abs, visible muscle on arms and legs. Still sexy. | Never hyper-muscular. A full six-pack is always Muscular; Toned has only hints. | "a muscular build: clean, clearly visible muscle on the arms and legs, defined abs, a sexy, feminine figure" |
+| **Mature** | A woman in her late thirties to fifties, seasoned and still beautiful. | Her face shows it: lines at the eyes and mouth, or grey in the hair. Any figure. | "a mature build: a seasoned woman in her forties, fine lines at the eyes and mouth, a full womanly figure" |
 
-**Athletic is gone:** the women it held are Toned or Muscular, by their picture. **The old Thick was described with a round belly**, so all of them are Plump, and Thick is new: thighs and hips, no belly.
+**Athletic is gone:** its women are Toned, a few Muscular. **The old Thick was described with a round belly:** that is Plump now. Thick is full thighs and wide hips with a flat stomach, as drawn on the Orc fire-burst leaper and the European ore-sledge hauler ("borderline thick which is good enough"; thicker tests were "too thick").
 
 ## Men
 
-| Body | What you see | How to tell it apart | Words for the painter | Mercs | Thralls |
-|---|---|---|---|---|---|
-| **Hunk** | Tall and athletic: hard muscle, abs, narrow waist. | Big, but still slim at the waist. | "an athletic hunk build: hard muscle, sculpted abs, strong shoulders, a narrow waist" | 629, 34.7% | 448, 34.5% |
-| **Muscular** (`bara`) | Towering: huge chest, thick arms and thighs, sculpted abs. | Bigger everywhere than a Hunk. Always abs, never a belly. | "a towering bara build: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs" | 567, 31.3% | 403, 31.0% |
-| **Beefy** (`musclegut`) | A Muscular man's huge, hard arms, shoulders and chest, but with a big round belly. | Look at the arms: as big and hard as a Muscular man's. A belly with soft arms is Chubby, just fat. | "a musclegut build: huge, hard, clearly defined arms, shoulders and chest, with a big round belly" | 133, 7.3% | 97, 7.5% |
-| **Burly** (`bear`) | Huge and heavy: barrel chest, thick arms, soft middle, often hairy. | Broad and soft over strength; less cut than Beefy. | "a huge bear build: a broad barrel chest, thick arms, a heavy soft middle" | 132, 7.3% | 96, 7.4% |
-| **Chubby** | Soft and round: a big soft belly, full cheeks. | Hardly any muscle to see. Rare. | "a chubby build: a big soft belly, full cheeks, little visible muscle" | 11, 0.6% | 10, 0.8% |
-| **Lean** | Slim and wiry: tight muscle, long limbs. | Thin but hard. A Slender man is smoother. | "a lean build: wiry muscle, long limbs" | 132, 7.3% | 96, 7.4% |
-| **Slender** | Slim and graceful: long legs, narrow waist, a dancer's light muscle. | Elegant, not wiry. | "a slender build: long legs, a narrow waist, a dancer's light muscle" | 132, 7.3% | 96, 7.4% |
-| **Mature** | An older man, forties to fifties, solid and strong. | His face shows it: lines, grey hair or beard. | "a mature build: an older, solid, strong body" | 78, 4.3% | 54, 4.2% |
-
-**Beefy, Burly, Lean and Slender men get equal shares** (the designer, 2026-12-29: "beefy, burly, lean, slender should all just have equal %."): 132 or 133 mercs each (from 236, 142, 87 and 64), 96 or 97 thralls each (from 170, 102, 67 and 46). So 113 mercs and 79 thralls leave Beefy and Burly for Lean and Slender. Which men is not chosen yet; they need new splashes and sheets.
+| Body | What you see | How to tell it apart | Words for the painter |
+|---|---|---|---|
+| **Hunk** | Tall and athletic: hard muscle, abs, narrow waist. | Big, but still slim at the waist. | "an athletic hunk build: hard muscle, sculpted abs, strong shoulders, a narrow waist" |
+| **Muscular** (`bara`) | Towering: huge chest, thick arms and thighs, sculpted abs. | Bigger everywhere than a Hunk. Always abs, never a belly. | "a towering bara build: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs" |
+| **Beefy** (`musclegut`) | A Muscular man's huge, hard arms, shoulders and chest, but with a big round belly. | Look at the arms: as big and hard as a Muscular man's. A belly with soft arms is Chubby, just fat. | "a musclegut build: huge, hard, clearly defined arms, shoulders and chest, with a big round belly" |
+| **Burly** (`bear`) | Huge and heavy: barrel chest, thick arms, soft middle, often hairy. | Broad and soft over strength; less cut than Beefy. | "a huge bear build: a broad barrel chest, thick arms, a heavy soft middle" |
+| **Chubby** | Soft and round: a big soft belly, full cheeks. | Hardly any muscle to see. | "a chubby build: a big soft belly, full cheeks, little visible muscle" |
+| **Lean** | Slim and wiry: tight muscle, long limbs. | Thin but hard. A Slender man is smoother. | "a lean build: wiry muscle, long limbs" |
+| **Slender** | Slim and graceful: long legs, narrow waist, a dancer's light muscle. | Elegant, not wiry. | "a slender build: long legs, a narrow waist, a dancer's light muscle" |
+| **Mature** | An older man, forties to fifties, solid and strong. | His face shows it: lines, grey hair or beard. | "a mature build: an older, solid, strong body" |
 
 Rules that stay in [unit-art.md](unit-art.md): the mix by race, body hair, the bulge, heights, no mature catkin or wolfkin men and very few mature dragonkin men. Women have no such limit.
 
-## The women's mix, old to new
-
-| Body | Mercs before | Mercs after | Thralls before | Thralls after |
-|---|---|---|---|---|
-| Curvy | 669 (37.3%) | 618 (34.4%) | 480 (37.4%) | 451 (35.2%) |
-| Slender | 492 (27.4%) | 476 (26.5%) | 345 (26.9%) | 338 (26.3%) |
-| Voluptuous | 413 (23.0%) | 365 (20.3%) | 299 (23.3%) | 249 (19.4%) |
-| Thick | 42 (2.3%) | 18 (1.0%) | 32 (2.5%) | 19 (1.5%) |
-| Plump | 0 (0.0%) | 34 (1.9%) | 0 (0.0%) | 28 (2.2%) |
-| Toned | 0 (0.0%) | 88 (4.9%) | 0 (0.0%) | 60 (4.7%) |
-| Muscular | 0 (0.0%) | 99 (5.5%) | 0 (0.0%) | 74 (5.8%) |
-| Athletic | 179 (10.0%) | 0 (0.0%) | 127 (9.9%) | 0 (0.0%) |
-| Mature | 0 (0.0%) | 97 (5.4%) | 0 (0.0%) | 64 (5.0%) |
-
-Nobody is added: people already drawn change their label (`women-bodies.json` in E-0710). How each was found: Mature by the written description (`mature.json`), Toned and Muscular by the splash, beside two women the designer named (the Desert pit brawler is Muscular, the Orc great-cleaver berserker is Toned; Toned when clothes hide it), Plump all the old Thick, Thick by the written description; their pictures were drawn from "a curvy hourglass build", so they must be drawn again to look it.
-
-**NIKKE for comparison** ([E-0048](../../experiments/E-0048-archetype-and-body-type-census-of-live-a-hero-and-nikke/README.md), 179 women): curvy 38%, slender 29%, voluptuous 23%, athletic 8% (by their descriptions lean and toned, not muscular), thick 1%. Plump was looked for (as "soft") and found on nobody. Mature and muscular women had no group of their own.

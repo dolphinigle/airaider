@@ -1,3 +1,4 @@
+# The 150 of point 3580 (items by half star, body types, moodlets, weather and omens, relic effects) stand in missing.json
 # What each icon of icons.txt draws: name | one line. "= Group / Name" shares that drawing. Personality and mood: concepts.txt. Checked by python3 table.py.
 == Goods
 Vegetables | a round green cabbage and two orange carrots
@@ -449,7 +450,7 @@ Chilling elixir | a frosted blue flask with icicles hanging from it
 Blinding smoke | a clay ball with thick grey smoke pouring out
 == Prizes and items
 Healing Potion | a big heart-shaped bottle of red potion
-Raise a star | a golden star with a green arrow pointing up beside it
+Raise a star | a golden star
 Raise a random skill | a golden star on a white die
 Raise the best skill | a golden star wearing a small crown
 Risky star raise | a golden star with a crack down its middle

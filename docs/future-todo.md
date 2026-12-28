@@ -935,6 +935,8 @@ The designer (2026-12-16), verbatim: "add todo for v6: weather in base too (back
 
 ## FT-107 — Before v6: random skill names for the offline version
 
+**Status:** done (D-1103 point 3596): v6 uses v5's system and its lists as they are, personality word included; copy `names/moves.ts`, `move-modifiers.json` and `move-actions.json` over.
+
 The designer (2026-12-16), verbatim: "add todo for before v6 to generate random skill names for the offline version". To do before v6 starts. What exists: with the AI off a move's name is two dealt parts, a front word from the merc's personality or the move's mod and an action word for its skill, style and move (E-0479, `v5/src/engine/names/moves.ts`, "Furious Rank Breaker"); `data/pools/move-names.json` (87 keys, 8,492 whole names by move and personality) is written and unwired. Owed: check that every skill, style and move has enough names that a whole offline game does not repeat them, read them for quality, and fill the gaps.
 
 ## FT-108 — Redo the room pictures in the shared scene style
@@ -1076,7 +1078,7 @@ The designer (2026-12-25), on whether every level-up should have its own picture
 
 ## FT-129 — v6: icons drawn on paper, and a font that fits them
 
-**Status:** icons started in E-0670: colour woodcut picked (point 2559), the work tiles' look accepted (point 2577); every icon drawn 2026-12-26 (902 pictures, E-0670, point 2613) and accepted (point 2624); left: moodlets, weather and settings (each waits for its design), relics (E-0660), and copying the icons (`raw/cut/`, `where.json`) into the v6 assets when v6 needs them · **Reported:** 2026-12-25 (D-1103 points 2524, 2525)
+**Status:** icons started in E-0670: colour woodcut picked (point 2559), the work tiles' look accepted (point 2577); every icon drawn 2026-12-26 (902 pictures, E-0670, point 2613) and accepted (point 2624); moodlets, weather and omens, body types and items by half star done (point 3590); settings are words only (E-0703); left: copying the icons (`raw/cut/`, `where.json`) into the v6 assets when v6 needs them · **Reported:** 2026-12-25 (D-1103 points 2524, 2525)
 
 - **Icons:** every icon of the v6 interface (goods, skills, traits, gold, Prestige, Morale, Terror, weeks, arrows) in the style of the end of the week's version A, "looks like drawn on paper". The model: `docs/img/concept-art/paper/icons-on-paper.jpg`; the rule: design/ui-language.md, principle 13. v5's painted icons and the inline SVG icons of the concept mocks are stand-ins until then. First one sheet of a few icons for the designer, then the list, then all.
 - **Font:** one with a free licence for a Steam game (OFL) close to the lettering in version A (`experiments/E-0669-*/raw/pics/dr-a2.png`): compare a handful side by side on the real screen, with numbers, minus signs and accents. **Done: Merriweather** (point 2770, E-0682), files in `v6/apps/game/fonts/merriweather/`; the credits screen must show its licence.
@@ -1302,7 +1304,7 @@ The designer, verbatim: "the first time you get an epithet of a kind an event sh
 
 ## FT-151 — v6: an item that comes in several rarities has an icon for each
 
-**Status:** to draw, v6 · **Reported:** 2026-12-27 (D-1103 point 2996)
+**Status:** done 2026-12-29 (D-1103 point 3590, E-0670): 102 icons, one for each half star · **Reported:** 2026-12-27 (D-1103 point 2996)
 
 The designer, verbatim: "add a todo: items like haling potion that have different rarities shouldhave different icons too"
 
@@ -1404,9 +1406,9 @@ The designer, verbatim: "add todo: decide what ai options to provide for v6".
 
 ## FT-166 — Map every merc's and thrall's job to an in-game background trait
 
-**Thug and Bandit are one, Outlaw (point 3372); still to do:** (the epithet is done, point 3376: Same Old Gang, the Outlaw against the Bandits; the events are done too: 45 for Outlaw, 27 for Traveler (points 3375, 3379; E-0553 `renames.py`);) left: the icons of Outlaw and Beast Handler.
+**Thug and Bandit are one, Outlaw (point 3372); still to do:** (the epithet is done, point 3376: Same Old Gang, the Outlaw against the Bandits; the events are done too: 45 for Outlaw, 27 for Traveler (points 3375, 3379; E-0553 `renames.py`);) the icons too (point 3590): Outlaw has the Bandit's, Beast Handler its own.
 
-**Status:** done for today's cast: Beast Handler is the one new background (D-1103 point 3361, E-0710 `backgrounds/map.json`, docs/design/backgrounds.md); left: its icon, and the new jobs' people once the jobs are chosen · **Reported:** 2026-12-28
+**Status:** done for today's cast: Beast Handler is the one new background (D-1103 point 3361, E-0710 `backgrounds/map.json`, docs/design/backgrounds.md); left: the new jobs' people once the jobs are chosen · **Reported:** 2026-12-28
 
 The designer: "while youre doing job, remind me later to also map every single one to an existing in-game background trait, to see if theres a particular background trait gap that we should add". Every job in the cast (the old ones and the new ones) gets one existing background trait; jobs that fit none, and traits that nobody has, go on a list with proposed new traits. Claude reminds the designer when the list of new jobs is handed over.
 
@@ -1417,7 +1419,7 @@ The designer: "while youre doing job, remind me later to also map every single o
 
 ## FT-168 — v6: an icon for every body type
 
-**Status:** to draw, v6 · **Reported:** 2026-12-28
+**Status:** done 2026-12-29 (D-1103 point 3590, E-0670): 16, eight for women and eight for men · **Reported:** 2026-12-28
 
 The designer, verbatim: "ad todo to add icons for all the body types too".
 

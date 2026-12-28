@@ -1,1 +1,15 @@
-{"table": "table/epithets2/art-table.json", "reader": "2026-12-28: fresh Opus readers read all 237 rows against their stories (table/epithets2/ep7*-plan-read.json); 52 mended", "approved": {"point": 3566, "words": "yes theyre good."}}
+{
+ "table": "table/epithets2/art-table.json",
+ "reader": "2026-12-28: fresh Opus readers read all 237 rows against their stories (table/epithets2/ep7*-plan-read.json); 52 mended",
+ "approved": {
+  "point": 3566,
+  "words": "yes theyre good."
+ },
+ "pilot": {
+  "ids": [
+   "e0913-4"
+  ],
+  "point": 3592,
+  "words": "make changes as necessary"
+ }
+}

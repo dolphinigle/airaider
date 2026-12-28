@@ -132,3 +132,4 @@ Thug and Bandit were made one afterwards, Outlaw (point 3372); `backgrounds/doc.
 Drawn together with the body changes, once the designer has settled the distribution ("lets get these table changes done then we do all together", 2026-12-29). Add each new one to `redo.json`.
 
 - **Desert salt-mine foreman** (`southerner-man/mining-3`): three arms ("add note to redo desert saltmin foreman since he has three arms"). His sprite sheet is fine.
+- Done: **Chinese horseback archer** (`easterner-woman/bow-3`), "her arms is drawn the wrong way": drawn again on 2026-12-29 without the twist backward (`raw/pics/easterner-woman~bow-3.png`; a second version is `fix-b-…`), waits for the designer's look.
