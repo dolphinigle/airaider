@@ -9,6 +9,7 @@ def one(a):
     return i, k, t, [(h['who'], h['other']) for h in (r or {}).get('heads', []) if h['count'] == 1], None if r else 'no answer'
 if __name__ == '__main__':
     with ThreadPoolExecutor(5) as ex:
-        for r in ex.map(one, [(i, k, t) for i in sys.argv[1:] for k in range(8) for t in (1, 2)]):
-            if r[3] or r[4]: print(*r)
+        A = [r for r in ex.map(one, [(i, k, 1) for i in sys.argv[1:] for k in range(8)]) if r[3] or r[4]]
+        for r in ex.map(one, [(r[0], r[1], 2) for r in A]):  # only what the first look marked is looked at again
+            if r[3] or r[4]: print(*r, flush=True)
     print('looked')
