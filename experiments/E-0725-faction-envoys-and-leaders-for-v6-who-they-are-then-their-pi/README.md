@@ -127,3 +127,5 @@ Two versions each for the Kingdom and the Elven Woods, Codex, $0, one try each, 
 
 - All of `flag-*-3` are out. **`icon-*-1.txt`: only the symbol, solid black on white** (code colours it and sets it on any cloth), no picture attached, "thick enough to recognise from a distance and at 24 pixels". Jarldom, Tribes and Throne four each, Bazaar and Horde six ideas each.
 - The deer, the sakura and the sun and wave still need their icon without the flag.
+- **My mistake (point 3531): v5's colours and v5's pennants (E-0469) were used all along.** v6's are final in [ui-language.md](../../docs/design/ui-language.md) (point 2692), and nine full-colour marks were accepted on 2026-12-26 (point 2714, E-0670 `raw/cut/fac-mark-*-full.webp`). Before any faction art: read those two. The homes `-8`, `-9` carry the old Jarldom slate, Horde black and red, Woods white and Empire black.
+- The page shows the nine accepted marks, the new icons on the v6 colours, and the three chosen symbols lifted off their flags (`lift.py`, `raw/icons`), the sakura white on red.
