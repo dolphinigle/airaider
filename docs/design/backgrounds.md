@@ -17,6 +17,34 @@
 
 **v5 still has 38:** Beast Handler is new in v6.
 
+## How many backgrounds suit each skill
+
+All 21 skills are covered, each by at least four. A background is counted under each skill it suits.
+
+| Skill | Backgrounds | Which |
+|---|---|---|
+| Melee | 8 | Soldier, Officer, Knight, Mercenary, Fighter, Thug, Monk, Noble |
+| Lore | 7 | Wanderer, Scholar, Scientist, Apprentice, Wizard, Priest, Official |
+| Alchemy | 6 | Assassin, Cook, Scholar, Scientist, Healer, Witch |
+| Animal Handling | 6 | Knight, Farmer, Hunter, Beast Handler, Nomad, Entertainer |
+| Athletics | 6 | Fighter, Thief, Sailor, Laborer, Freed Thrall, Entertainer |
+| Ranged | 6 | Soldier, Mercenary, Fighter, Bandit, Assassin, Hunter |
+| Spirit | 6 | Healer, Apprentice, Witch, Priest, Monk, Shaman |
+| Survival | 6 | Bandit, Hunter, Beast Handler, Nomad, Wanderer, Sailor |
+| Leadership | 5 | Officer, Knight, Jailer, Noble, Official |
+| Negotiation | 5 | Attendant, Merchant, Noble, Official, Courtier |
+| Tailoring | 5 | Craftsman, Engineer, Tailor, Attendant, Artist |
+| Artistry | 4 | Tailor, Courtier, Entertainer, Artist |
+| Cooking | 4 | Farmer, Freed Thrall, Cook, Attendant |
+| Crafting | 4 | Craftsman, Engineer, Scientist, Artist |
+| Doctor | 4 | Scientist, Healer, Priest, Shaman |
+| Intimidation | 4 | Mercenary, Thug, Bandit, Jailer |
+| Magic | 4 | Apprentice, Wizard, Witch, Shaman |
+| Mining | 4 | Laborer, Freed Thrall, Smith, Engineer |
+| Nature | 4 | Farmer, Beast Handler, Nomad, Shaman |
+| Roguery | 4 | Thief, Assassin, Merchant, Courtier |
+| Smithing | 4 | Smith, Craftsman, Engineer, Scientist |
+
 ## Fighting
 
 | Background | Who they are | Covers | Suits | Mercs | Thralls |
