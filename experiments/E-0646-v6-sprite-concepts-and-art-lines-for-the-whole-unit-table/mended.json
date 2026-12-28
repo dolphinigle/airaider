@@ -6210,6 +6210,12 @@
 "celebrate": "He slides along on both knees, his sieve of glittering opals held high, roaring in triumph.",
 "idle": "He fans three raw opals between his fingers like winning cards, pick on his shoulder, smug."
 },
+"easterner-man/mining-3": {
+"a": "He stands before a big cracked boulder, tapping an iron wedge into its crack with a small mallet, focused.",
+"b": "He stands leaning back as the boulder falls into two clean halves, mallet lowered, slyly pleased.",
+"surprised": "He jumps back from a puff of smoke, arms flung out, hair standing on end, stunned.",
+"torn": "the olive coat singed at the hem, one sleeve gone"
+},
 "easterner-man/mining-5": {
 "rest": "He dozes sprawled sideways on his ore sack, one arm plunged inside to the shoulder, smiling slyly."
 },
@@ -7205,7 +7211,12 @@
 "rest": "She squats beside a steel basin, scrubbing her forearms up to the elbow, heavy-eyed and silent."
 },
 "easterner-woman/doctor-4": {
-"celebrate": "She fans a dozen silver needles between her fingers like a peacock's tail, smiling slyly behind them."
+"celebrate": "She fans a dozen silver needles between her fingers like a peacock's tail, smiling slyly behind them.",
+"a": "She stands behind a seated patient in a thick robe, a long silver needle raised high in her fingers, calm.",
+"b": "She leans in and sets the needle in the robed patient's shoulder as the patient sighs, smiling knowingly.",
+"rest": "She sits curled up with her hair swept aside, eyes closed, breathing in her incense, calm.",
+"surprised": "She steps back with one hand raised, hair flying and needles scattering, wide-eyed.",
+"torn": "one long glove in shreds, the hem of the gown ragged"
 },
 "easterner-woman/draconic-1": {
 "a": "She draws her jade rod back to one shoulder, the azure dragon curling water around its raised tail, haughty.",
@@ -13485,8 +13496,10 @@
 "rest": "She slouches on a plump flour sack, timing her own short rest by a sandglass, sternly tired."
 },
 "northerner-woman/thrall-cooking-3": {
-"rest": "She sits slumped with legs stretched out, squeezing icing straight into her mouth, blissfully worn out.",
-"celebrate": "She sets a tall honey cake on her head like a fashionable hat and struts, delighted."
+"rest": "She sits slumped with legs stretched out, nibbling a small honey cake, blissfully worn out.",
+"celebrate": "She sets a tall honey cake on her head like a fashionable hat and struts, delighted.",
+"surprised": "She jumps back with both hands thrown up, the icing bag flying over her head, gasping.",
+"torn": "one sleeve ripped, the hem of the skirt ragged and floury"
 },
 "northerner-woman/thrall-cooking-4": {
 "rest": "She sleeps sunk deep in an empty herring tub, knees hooked over the rim, boots dangling, peaceful.",
@@ -16628,9 +16641,12 @@
 "other": "thrall"
 },
 "orc-woman/two-handed-heavy-4": {
-"a": "She sways the hanging flail head left before a kneeling thrall, whose wide eyes follow it, smirking.",
-"b": "She sways the hanging flail head right, the kneeling thrall's wide eyes following it back, gloating.",
-"other": "thrall"
+"a": "She sways the hanging flail head left before a standing guard in a long coat, whose eyes follow it, smirking.",
+"b": "She sways the hanging flail head right, the guard's eyes following it back, gloating.",
+"other": "thrall",
+"rest": "She sits on the ground, elbows on her knees, fanning herself with an empty glove.",
+"surprised": "She staggers back, both arms up before her face, eyes round, gasping.",
+"torn": "one glove shredded, one thigh boot ripped open at the side"
 },
 "orc-woman/unarmed-2": {
 "a": "She hovers one linen-wrapped fingertip above the shoulder of a thrall standing with puffed-out chest, impassive.",
@@ -21644,7 +21660,10 @@
 "westerner-woman/spirit-nature-2": {
 "a": "She folds her big arms round a stooped pilgrim, her glowing green badger sniffing the pilgrim's heels, tender.",
 "b": "She lifts the pilgrim clean off the floor, green light bursting from the straightened back, beaming.",
-"other": "stooped pilgrim"
+"other": "stooped pilgrim",
+"rest": "She sleeps sitting against her big badger, hands folded in her lap, snoring.",
+"surprised": "She stumbles back with both hands thrown up, her badger hiding behind her legs, eyes round.",
+"torn": "the knit dress unravelled at the hem and at one sleeve"
 },
 "westerner-woman/spirit-nature-3": {
 "a": "She kneels with one ear pressed to the ground, her black salamander nose-deep in a small hole, intently listening.",
@@ -23138,7 +23157,10 @@
 },
 "wolfkin-man/thrall-artistry-4": {
 "rest": "He lies stretched on his side, head on his pipe bag, too tired to close his eyes.",
-"celebrate": "He throws back his head and howls, bagpipes hugged under one arm, tearful with joy."
+"celebrate": "He throws back his head and howls, bagpipes hugged under one arm, tearful with joy.",
+"surprised": "He reels back on one heel, ears up, holding his bagpipes high out of reach.",
+"torn": "one sleeve of the robe gone, the hem and the plaid shawl in rags",
+"angry": "He turns his muzzle away, hard eyes narrowed, both arms folded over his bagpipes."
 },
 "wolfkin-man/thrall-artistry-5": {
 "a": "He holds a round flour sieve high beside his head like a tambourine, hips tilted, tongue out, hopeful.",
