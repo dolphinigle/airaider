@@ -352,3 +352,4 @@ E-0718 rounds 7 and 8 (point 3363): nine backgrounds that got another enemy, and
 | the Harder Head | A former thug struck down the Nightmare boss of the Golems, who are made of clay and iron |
 | Never Grew Roots | A nomad struck down the Nightmare boss of the Plants |
 | Too Much Luggage | A nomad struck down the Nightmare boss of the Dragons, who can never leave their pile of gold |
+| Resisting Arrest | A former thug struck down the Nightmare boss of the Soldiers, in their uniforms (the thug became the Outlaw, point 3372) |

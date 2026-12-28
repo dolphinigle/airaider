@@ -1,8 +1,8 @@
 # Epithets (v6): the core document
 
-**FINAL (2026-12-28, D-1103 point 3371): 107 epithets, which are also the hard achievements ("have a merc get the xxx epithet", point 3328).** 87 deeds in the tables below; "Master of a skill" is 21 of them, one a skill (the designer: "yes separte, since they have separate events"). To look at: https://claude.ai/artifact/CM8Rj57DeyKxCC9gM7qUzH. How the list came about: [E-0712](../../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md) (the first 18), [E-0718](../../experiments/E-0718-a-hundred-epithets-for-v6-the-hard-achievements-what-exists-/README.md). v5 keeps its own ([mercs.md](mercs.md) "Epithets").
+**FINAL (2026-12-28, D-1103 points 3371, 3376): 106 epithets, which are also the hard achievements ("have a merc get the xxx epithet", point 3328).** 86 deeds in the tables below; "Master of a skill" counts as 21, one a skill (the designer: "yes separte, since they have separate events"). To look at: https://claude.ai/artifact/CM8Rj57DeyKxCC9gM7qUzH. How the list came about: [E-0712](../../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md) (the first 18), [E-0718](../../experiments/E-0718-a-hundred-epithets-for-v6-the-hard-achievements-what-exists-/README.md). v5 keeps its own ([mercs.md](mercs.md) "Epithets").
 
-18 of the 24 personalities have one, by skill check no skill twice (point 3355); Patient, Gregarious, Fickle, Chaste, Greedy and Diligent stay without (point 3360). Each of the 39 backgrounds has one, against its own enemy type.
+18 of the 24 personalities have one, by skill check no skill twice (point 3355); Patient, Gregarious, Fickle, Chaste, Greedy and Diligent stay without (point 3360). Each of the 38 backgrounds has one, against its own enemy type.
 
 An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the designer), because the first of each kind in a playthrough fires an event (FT-150), is news in the week's paper, and counts for the Guild Hall's bonus (FT-149).
 
@@ -10,11 +10,11 @@ An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the des
 
 ## The list
 
-**Mercs and thralls are kept apart** (the designer, points 3273 and 3293): a merc can earn 86 of the 87 deeds, a thrall 83, and the names of the two are never mixed.
+**Mercs and thralls are kept apart** (the designer, points 3273 and 3293): a merc can earn 85 of the 86 deeds, a thrall 82, and the names of the two are never mixed.
 
 | | Mercs | Thralls |
 |---|---|---|
-| Deeds | the 44 shared + 39 backgrounds + the Rental, Count to Ten, For Rent | the 44 shared + 38 backgrounds + Could Have Run |
+| Deeds | the 44 shared + 38 backgrounds + the Rental, Count to Ten, For Rent | the 44 shared + 37 backgrounds + Could Have Run |
 | Who gives the names their voice | 165 archetypes (315 with the gender) | 32 dispositions (64 with the gender) |
 | Written names, AI off (the first 18 only): E-0714 `final/mercs.json`, `final/thralls.json` | 433,440 | 88,064 |
 
@@ -67,16 +67,16 @@ An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the des
 | Follow Me, I’m Honest | A deceitful person passed a Leadership check on a Nightmare quest | Deceitful. Everybody trusted them. | once |
 | Took a Step Back | A stubborn person passed an Athletics check on a Nightmare quest | Stubborn. They got out of the way for once. | once |
 
-### One for each background (39)
+### One for each background (38)
 
-Mercs and thralls both; Never Again only mercs, as a freed thrall is a merc. All 36 enemy types are used once or twice. Bandits, Soldiers and Tribesmen come twice.
+Mercs and thralls both; Never Again only mercs, as a freed thrall is a merc. All 36 enemy types are used once or twice. Bandits and Tribesmen come twice.
 
 | Working name | Deed | What is also true | How many people can earn it |
 |---|---|---|---|
 | the Deserter | A former soldier struck down the Nightmare boss of the Soldiers | Soldier against Soldiers. | once |
 | Once Upon a Time | A knight struck down the Nightmare boss of the Dragons | Knight against Dragons. | once |
 | Life Sentence | A former jailer struck down the Nightmare boss of the Bandits | Jailer against Bandits. | once |
-| Same Old Gang | A former bandit struck down the Nightmare boss of the Bandits | Bandit against Bandits. | once |
+| Same Old Gang | A former outlaw struck down the Nightmare boss of the Bandits | Outlaw against Bandits. | once |
 | Did Not Pay | A thief struck down the Nightmare boss of the Catfolk Bazaar, the biggest market in the world | Thief against Catfolk Bazaar. | once |
 | Weeding Day | A farmer struck down the Nightmare boss of the Plants | Farmer against Plants. | once |
 | Nobody Hunts Better | A hunter struck down the Nightmare boss of the Wolfkin Tribes, whose chieftain leads because nobody hunts better | Hunter against Wolfkin Tribes. | once |
@@ -110,7 +110,6 @@ Mercs and thralls both; Never Again only mercs, as a freed thrall is a merc. All
 | Took a Wrong Turn | A wanderer struck down the Nightmare boss of the Fae, who live in a hidden world beside ours | Wanderer against Fae. | once |
 | One Hood Too Many | An assassin struck down the Nightmare boss of the Cultists, who all hide under robes and masks | Assassin against Cultists. | once |
 | Some Assembly Required | A craftsman struck down the Nightmare boss of the Skeletons, some of whom are built from the bones of many | Craftsman against Skeletons. | once |
-| Resisting Arrest | A former thug struck down the Nightmare boss of the Soldiers, in their uniforms | Thug against Soldiers. | once |
 | Just Passing Through | A nomad struck down the Nightmare boss of the Tribesmen, who drive every stranger off their land | Nomad against Tribesmen. | once |
 
 ### Mercs only (3)
@@ -141,7 +140,7 @@ Mercs and thralls both; Never Again only mercs, as a freed thrall is a merc. All
 - **Four stories an event, the same four variants as every event (point 3345):** 1 men only; 2 women only; 3 men × women: a man earns the epithet, and women can be in the story; 4 women × men: a woman earns it, and men can be in the story. So each of the merc's and the thrall's events has all four.
 - **{A} is a merc or a thrall, and the two are different stories.** A merc is one of the company: praised at the table, proud of the name. A thrall is a captive who serves it: the name comes from people who own them. **So every epithet that both can earn has two main events, one for a merc and one for a thrall (point 3343)**, the twenty years' ones too; the game shows the one that fits the person. One that only a merc or only a thrall can earn has one.
 - **The event is where the company gives {A} the name,** so the story must work with any name.
-- **How many: 273 main events**, four stories each. 42 shared deeds × 2 (84); Master of a skill, 21 skills × 2 (42; each skill has its own event, point 3346); 38 backgrounds × 2 (76); Never Again, the Rental, Count to Ten, For Rent and Could Have Run one each (5); twenty years for each of the 24 personalities and 9 peoples × 2 (66; points 3297, 3343). Small news: 4 (Late Bloomer, Master of a skill, the Genius, twenty years).
+- **How many: 271 main events**, four stories each. 42 shared deeds × 2 (84); Master of a skill, 21 skills × 2 (42; each skill has its own event, point 3346); 37 backgrounds × 2 (74); Never Again, the Rental, Count to Ten, For Rent and Could Have Run one each (5); twenty years for each of the 24 personalities and 9 peoples × 2 (66; points 3297, 3343). Small news: 4 (Late Bloomer, Master of a skill, the Genius, twenty years).
 - **Twenty years:** the story is about who {A} is, never about age or long service (the rule below).
 - The rules of event writing: [prompts.md](prompts.md) "Writing events"; the design of events: [events.md](events.md).
 
@@ -151,7 +150,7 @@ Mercs and thralls both; Never Again only mercs, as a freed thrall is a merc. All
 - **Every other epithet, AI on:** the AI writes the name from the deed and the person.
 - **A merc's name and a thrall's name are written apart, in every epithet both can earn,** with the AI on or off: the AI's call says which one it is.
 - **AI off: two names for each (epithet, gender, skill or fighting style, archetype or thrall disposition)** (points 3281, 3283: the full number is agreed, "everything is fine i think"). 315 gendered archetypes (165; 9 women only, 6 men only) + 64 gendered dispositions, x 46 (17 work skills + 29 fighting styles) x 2 = 34,868 for an epithet that anyone can earn; **521,504 for all 18** (the Rental mercs only, Could Have Run thralls only, Frying Pan and the Brains the 17 work skills only, One Good Arm the 10 melee styles only). The way to write them: [E-0714](../../experiments/E-0714-epithet-names-the-cheap-way-how-few-tokens-a-name-can-cost-a/README.md) (Opus, a whole person a call, no reader: about $104 by the CLI's prices, half an hour); all are being written (point 3293). A name may be written for two different people; the game never gives one already worn in the company.
-- *Claude's, unopposed by the designer:* the Guild Hall's bonus is full at 10 epithets (set when there were 18; to be set again for 107).
+- *Claude's, unopposed by the designer:* the Guild Hall's bonus is full at 10 epithets (set when there were 18; to be set again for 106).
 
 ## For the builder
 

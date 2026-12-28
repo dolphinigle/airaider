@@ -5,7 +5,7 @@ date: 2026-12-28
 status: done              # planned | running | done | abandoned
 type: research            # sim | playtest | lab | judge | research
 question: Which about 80 more deeds earn an epithet, now that epithets are also the game's hard achievements?
-verdict: "107 in all, 87 deeds: what the player can work towards, a check or a win that goes against who somebody is, and one enemy boss for each background"  # one line, filled in when done: the answer
+verdict: "106 in all, 86 deeds: what the player can work towards, a check or a win that goes against who somebody is, and one enemy boss for each background"  # one line, filled in when done: the answer
 decisions: [D-1103]       # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -63,6 +63,8 @@ Jack of All Trades (six skills at level 18): 4,696 XP a skill, about 14 weeks of
 
 **Round 10, answered in point 3371:** neither; the designer gave the enemies, the thug against the Soldiers (Resisting Arrest) and the nomad against the Tribesmen (Just Passing Through). **Final: 107.**
 
+**After (point 3376):** Thug and Bandit became one background, Outlaw, which keeps Same Old Gang against the Bandits; Resisting Arrest is gone. **106.**
+
 ## Next
 
-The events (FT-163), the names with the AI off for the 69 newer deeds, and the Guild Hall's bonus (full at 10, set for 18).
+The events (FT-163), the names with the AI off for the 68 newer deeds, and the Guild Hall's bonus (full at 10, set for 18).

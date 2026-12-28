@@ -9,7 +9,7 @@ for sec,who in (('### Mercs and thralls both',''),('### One for each background'
         c=[x.strip() for x in l.strip('|').split('|')]
         if l.startswith('| ') and len(c)==4 and c[0] not in('Working name',):
             have.append([sec[4:],c[0].replace('(their core epithet)','(who they are)'),re.sub(r'\*\*.*?\*\*.*','',c[1]).strip().rstrip(':'),'m' if c[0]=='Never Again' else who,c[3]])
-assert len(have)==87,len(have)
+assert len(have)==86,len(have)
 old=[];g=None
 for l in open(R+'/docs/design/achievement-ideas.md').read().split('\n'):
     if l.startswith('## '): g=l[3:]
