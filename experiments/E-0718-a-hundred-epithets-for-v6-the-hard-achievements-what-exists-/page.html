@@ -41,9 +41,9 @@ textarea{width:100%;height:150px;font:14px/1.4 monospace}
 </style></head><body>
 <header><div class="w">
 <h1>A hundred epithets</h1>
-<p>A nickname a merc or thrall earns by one rare deed. Each kind is also a hard achievement: “Have somebody earn the Frying Pan epithet.” With one for each background there are 105 now. Here are {N} more, for the personalities that have none yet. Tap the ones you like.</p>
+<p>A nickname a merc or thrall earns by one rare deed. Each kind is also a hard achievement: “Have somebody earn the Frying Pan epithet.” With one for each background there are 106 now. Here are {N} more, for the personalities that have none yet. Tap the ones you like.</p>
 <div class="p"><!--PICS--></div>
-<nav role="tablist"><button role="tab" id="t-new" data-t="new">New ideas ({N})</button><button role="tab" id="t-have" data-t="have">Already agreed (67)</button><button role="tab" id="t-life" data-t="life">Backgrounds (38, waiting)</button><button role="tab" id="t-old" data-t="old">Turned down before ({O})</button></nav>
+<nav role="tablist"><button role="tab" id="t-new" data-t="new">New ideas ({N})</button><button role="tab" id="t-have" data-t="have">Already agreed (68)</button><button role="tab" id="t-life" data-t="life">Backgrounds (38, waiting)</button><button role="tab" id="t-old" data-t="old">Turned down before ({O})</button></nav>
 </div></header>
 <main class="w" id="main"></main>
 <div id="bar"><div class="w"><b id="c"></b><div id="m" aria-hidden="true"></div><button id="copy">Copy my picks</button><button id="clear">Clear</button></div><div class="w" id="ta" hidden></div></div>
@@ -56,10 +56,10 @@ const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&qu
 const row=(n,d,o,t)=>`<button class="r${t?' t':''}" data-n="${esc(n)}" aria-pressed="${on.has(n)}"><i></i>${t?`<span class="k">${t}</span>`:''}<b>${esc(n)}</b><span>${esc(d)}</span><span class="o">${o}</span></button>`;
 const V={
 new:()=>NEW.map(g=>`<h2>${g[0]} (${g[3].length})</h2>${g[1]?`<p class="l">${g[1]}</p>`:''}${g[3].map(r=>r[4]?`<div class="r t a"><i></i><span class="k">${r[0]}</span><b>${esc(r[1])}</b><span>${esc(r[2])}</span><span class="o">Agreed</span></div>`:row(r[1],r[2],W[r[3]],r[0])).join('')}`).join(''),
-have:()=>`<h2>The 67 agreed ones</h2><p class="l">The name here is only the name of the kind. The real nickname is written for the person, so every game has other ones. “Master of a skill” is 21 epithets, one for each skill. “Once a game”: only the first person to do it gets it.</p><div class="h">${HAVE.map(r=>`<div class="r"><b>${esc(r[0])}</b><span>${esc(r[1])}</span><span class="o">${W[r[2]]}<br>${r[3]=='once'?'Once a game':'Several people can'}</span></div>`).join('')}</div>`,
+have:()=>`<h2>The 68 agreed ones</h2><p class="l">The name here is only the name of the kind. The real nickname is written for the person, so every game has other ones. “Master of a skill” is 21 epithets, one for each skill. “Once a game”: only the first person to do it gets it.</p><div class="h">${HAVE.map(r=>`<div class="r"><b>${esc(r[0])}</b><span>${esc(r[1])}</span><span class="o">${W[r[2]]}<br>${r[3]=='once'?'Once a game':'Several people can'}</span></div>`).join('')}</div>`,
 life:()=>`<h2>One for each background</h2><p class="l">Waiting for the new backgrounds. All 36 kinds of enemy have a match in this draft. Soldier with officer and thug with jailer share a row for now; with one each, two kinds of enemy are used twice.</p><div class="h">${LIFE.map(r=>`<div class="r"><b>${esc(r[2])}</b><span>${esc(r[3])}</span><span class="o">${r[0]}<br>against ${r[1]}</span></div>`).join('')}</div>`,
 old:()=>`<h2>Turned down before</h2><p class="l">From the earlier rounds, and what you did not pick from the last list. Tap any that should come back.</p>${[...new Set(OLD.map(r=>r[0]))].map(g=>`<h2>${g}</h2>${OLD.filter(r=>r[0]==g).map(r=>row(r[1],r[2],'')).join('')}`).join('')}`};
-const count=()=>{const n=on.size;$('c').textContent=`105 + ${n} picked = ${105+n}`;$('m').innerHTML=`<s style="width:93.75%"></s><u style="width:${n/112*100}%"></u>`;$('copy').disabled=$('clear').disabled=!n};
+const count=()=>{const n=on.size;$('c').textContent=`106 + ${n} picked = ${106+n}`;$('m').innerHTML=`<s style="width:91.4%"></s><u style="width:${n/116*100}%"></u>`;$('copy').disabled=$('clear').disabled=!n};
 const show=()=>{const t=V[location.hash.slice(1)]?location.hash.slice(1):'new';document.querySelectorAll('[role=tab]').forEach(b=>b.setAttribute('aria-selected',b.dataset.t==t));$('main').innerHTML=V[t]();count()};
 document.querySelector('nav').onclick=e=>{const t=e.target.dataset.t;if(t){history.replaceState(null,'','#'+t);show()}};
 addEventListener('hashchange',show);

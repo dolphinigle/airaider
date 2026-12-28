@@ -307,3 +307,16 @@ E-0718 round 5 (point 3356): the designer picked four.
 | the Birds and the Bees | A chaste person passed a Nature check on a Nightmare quest |
 | Dinner Is on Me | A greedy person passed a Cooking check on a Nightmare quest, and gave it all away |
 | One Stitch Will Do | A diligent person passed a Tailoring check on a Nightmare quest, with the least work possible |
+
+## From the tenth list
+
+E-0718 round 6 (point 3360): the designer picked one.
+
+| Name | Deed |
+|---|---|
+| Ate It Half Raw | A patient person passed a Cooking check on a Nightmare quest, and would not wait for it to be done |
+| Alone in the Dark | A gregarious person passed a Mining check on a Nightmare quest, deep down where nobody could hear them talk |
+| the Thousandth Blow | A fickle person passed a Smithing check on a Nightmare quest, hitting the same spot again and again until it was done |
+| the Daring Dress | A chaste person passed a Tailoring check on a Nightmare quest, and nobody expected them to sew that |
+| Left Some for the Birds | A greedy person passed a Nature check on a Nightmare quest, and did not pick everything |
+| Slept Under a Tree | A diligent person passed a Survival check on a Nightmare quest, and had a nap |

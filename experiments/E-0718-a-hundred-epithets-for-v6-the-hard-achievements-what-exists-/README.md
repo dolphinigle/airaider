@@ -49,6 +49,10 @@ Jack of All Trades (six skills at level 18): 4,696 XP a skill, about 14 weeks of
 
 **Round 6, waits for the designer** (`table/new6.py`): the last 7 personalities, new pairs from the 8 skills still free (Athletics, Cooking, Crafting, Mining, Nature, Smithing, Survival and Tailoring).
 
+**Round 6, answered in point 3360:** Took a Step Back picked: 106 in all, 18 of 24 personalities. The last six may stay without.
+
+**Round 7, waits for the designer** (`table/new7.py`): ten ideas for the last six, without skill checks.
+
 ## Next
 
 The picks; then epithets.md, the Guild Hall's bonus (full at 10 today), the names with the AI off, and the events (FT-163).
