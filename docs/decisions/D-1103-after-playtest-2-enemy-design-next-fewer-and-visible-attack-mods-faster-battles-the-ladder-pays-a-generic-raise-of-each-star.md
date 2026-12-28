@@ -6809,3 +6809,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3426. **The Wasteland looks desolate in every season; its winter is fine** (2026-12-28, the designer; E-0700 round 62). Verbatim: "winter is fine. spring and autumn bad, because it doesnt look like a wasteland but a grassy field. autumn has the correct idea i think. just that all three has to look DESOLATE."
 
 3427. **The Wasteland's finished summer picture may become its spring, with a new summer** (2026-12-28, the designer; tried as free concepts first, E-0700 round 63). Verbatim: "i think switching summer and spring might work?" / "yes try on codex first as concepts".
+
+3428. **After a lesson, pupil and teacher go back to the job they had, if any** (2026-12-28, the designer). Verbatim: "v5: incorrect. after lesson pupil and teacher are returned to their pevious job, in any." v5 does this since point 1472 (nobody leaves a seat, it only idles while the lesson runs; `endFinishedLessons`); point 1110's "become idle" no longer holds, and v6 does the same.

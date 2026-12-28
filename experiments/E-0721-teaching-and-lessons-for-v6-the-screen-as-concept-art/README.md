@@ -62,7 +62,7 @@ Accepted: "yes they look fine. save and record." Pictures: `docs/img/concept-art
 
 ## A lesson's end in the week's report (point 3386): proposal, waiting for the designer
 
-*Claude's* proposal, on the accepted report of week 57: a group of its own in the right column, under the captives, with its own thin divider (an open book). A lesson is the pupil's rarity card with the teacher as a small round face at its corner, the skill's icon and "6 > 11". Only lessons that ended that week; none, no group. The pupil is not shown again among the lone skill rises. It takes 130 px, so here the forest strip leaves, as the report's own rule says. A captive's end (thrall or merc) goes in the same group; not drawn yet. Both are idle afterwards (point 1110): the report does not say so, "End the week?" lists people without a job.
+*Claude's* proposal, on the accepted report of week 57: a group of its own in the right column, under the captives, with its own thin divider (an open book). A lesson is the pupil's rarity card with the teacher as a small round face at its corner, the skill's icon and "6 > 11". Only lessons that ended that week; none, no group. The pupil is not shown again among the lone skill rises. It takes 130 px, so here the forest strip leaves, as the report's own rule says. A captive's end (thrall or merc) goes in the same group; not drawn yet. Both go back to the job they had, if any (points 1472, 3428), so the row is only news.
 
 `mock/week_plan.py` makes the room by code, `prompts/week-1.txt` paints the row (Codex, $0), `mock/week_merge.py week-1` puts only that row into the accepted picture. The pupils look stern, the brief said happy.
 
