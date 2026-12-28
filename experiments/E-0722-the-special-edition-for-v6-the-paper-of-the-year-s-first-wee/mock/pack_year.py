@@ -59,6 +59,7 @@ def spr(a):
     im = Image.open(f'{UN}{D.U[w]}-{p}.webp').convert('RGBA'); im = im.crop(im.getchannel('A').point(lambda v: 255 if v > 30 else 0).getbbox()); r = 420 / im.height; im.resize((round(im.width * r), 420), Image.LANCZOS).save(f, quality=84, method=4)
 with TP(3) as p: list(p.map(pic, shots)); list(p.map(spr, cast)); list(p.map(room, rooms)); list(p.map(lambda f: small(f'{UN}foes/arch/{f}-idle.webp', f'{O}i/f-{f}.webp', 300), ff)); 0
 im = Image.open(glob.glob('../E-0711-*')[0] + '/raw/page/i/northerner-woman--thrall-roguery-2.webp').convert('RGBA').crop((36, 6, 214, 368)); im = im.crop(im.getchannel('A').point(lambda v: 255 if v > 30 else 0).getbbox()); im.save(O + 'i/s-thrall-idle.webp', quality=90, method=4)   # the sheet's first figure
+for k in (17, 5): small(glob.glob('../E-0711-*')[0] + f'/raw/page/i/rl-{k}.webp', f'{O}i/rl-{k}.webp', 260)   # relics, for NEW RELIC
 for k in SK: shutil.copy(glob.glob('../E-0711-*')[0] + f'/raw/page/i/sk-{k}.webp', O + 'i/')
 print('ribbon', loose((90, 45, 1446, 270), 'rib', .6, 0))
 for k, b in dict(injured=(80, 332, 382, 576), healed=(382, 332, 734, 576), level=(734, 332, 1134, 576), learned=(1134, 332, 1500, 576), hired=(146, 656, 565, 976), made=(565, 656, 940, 976), sold=(940, 656, 1404, 976)).items(): loose(b, 'm-' + k, .55, 1)

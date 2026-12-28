@@ -361,8 +361,8 @@ What surely follows from what the player did or the week brought: a building sta
     **The small news box** (points 3486, 3489, 3492), one recipe for every kind, so more can be added:
     1. **A word** on the ribbon: one or two short words, at most eleven letters.
     2. **An emblem** above it: one small drawing in the ribbon's hand, known at once at 60 px.
-    3. **The people**, each as their sprite in the pose that shows the news: hurt, cheering or standing.
-    4. **One fact** under each person: an icon, or stars, or a number, or an icon with one of them. Never a sentence, never a name spelled out.
+    3. **What the news is about**, large (point 3496): a person, as their sprite in the pose that shows the news (hurt, cheering, standing), or the thing itself, as a new relic.
+    4. **One fact** under each: an icon, or stars, or a number, or an icon with one of them. Never a sentence, never a name spelled out.
 
     | Word | Emblem | Pose | Fact |
     |---|---|---|---|
@@ -374,7 +374,7 @@ What surely follows from what the player did or the week brought: a building sta
     | HIRED | scroll | standing | the gold earned, lent out on a side quest |
     | MADE THRALL | barrel | standing | the icon of their best skill |
     | SOLD | cart | no person: the cart | the gold for the goods |
-    | *Ready, not used yet:* NEW TRAIT, NEW RELIC, FREED | masks, ring, broken chain | | the trait's icon; the relic's icon and stars; the best skill's icon |
+    | *Ready, not used yet:* NEW TRAIT, NEW RELIC, FREED | masks, ring, broken chain | | the merc, the trait's icon; the relic itself, its stars; the freed one, their best skill's icon |
 
     - *Claude's:* **What gets a box:** one person changed, and no event of its own tells it. A thing with a story is small news or an event, never both.
     - *Claude's:* **One box a kind a week,** in the table's order. More than eight people in one: seven and "+5". Boxes that do not fit on one line go on to the next.
