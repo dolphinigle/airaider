@@ -30,5 +30,7 @@ The special edition is accepted (E-0722, point 3494). The designer: "after this 
 
 A Haiku look: all words right, weeks 1 to 12 each once in all four; 1 the clearest at a glance, 4 the most charming; 3 has tilted papers, one overlapping, and no clear start of the year; in 4 the second row runs backwards. *For the pick:* the year's first paper is itself the special edition about the year before (point 3419), so a year has eleven weekly papers.
 
+**Round 2** (point 3504): the designer picked 2, "but the theme should be like office where newspapers are stored". Three offices by Codex on the same layout: `prompts/office-brief.md`, `offices.sh` -> `raw/pics/office-1..3.png`.
+
 ## Verdict
 
