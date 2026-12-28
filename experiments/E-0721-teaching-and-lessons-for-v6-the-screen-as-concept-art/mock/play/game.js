@@ -10,7 +10,7 @@ const CONV = { thrall: { name: 'Make a thrall', icon: 'make', skill: 'Intimidati
 const FEW = [4, 0, 19, 31, 27, 41, 48], NEXT = [[0, 3, 6, 9, 12, 16, 20, 26, 32, 38, 45, 52, 59, 68, 78, 89, 102, 118, 137, 158, 999], [0, 3, 6, 10, 14, 19, 25, 31, 36, 41, 47, 54, 62, 71, 81, 92, 105, 121, 140, 161, 999]], RESIST = [0, 2, 3.3, 5.5, 9.2, 15.2];
 
 let n = 54, built = { hall: 1, yard: 1 }, fl = new Set(), sort = 'gain', menu = 0, les = [], cur = null, id = 0; // les: {id, h, p, t, k, L, w, done}; cur: the lesson on the card {p, k, t, L}
-const people = () => n < 9 ? FEW.map(i => D.U[i]) : D.U, home = u => u.t ? 'yard' : 'hall', room = () => n < 9 ? 1 : 2, at = h => les.filter(l => l.h === h);
+const people = () => n < 9 ? FEW.map(i => D.U[i]) : D.U, home = u => u.t ? 'yard' : 'hall', room = () => 2, at = h => les.filter(l => l.h === h);
 const lv = (u, k) => u.sk.find(z => z[0] === k)?.[2] ?? 0, star = (u, k) => u.sk.find(z => z[0] === k)?.[1] ?? 0, need = k => CONV[k]?.skill ?? k;
 const learns = u => les.find(l => l.p === u.i), teaches = u => les.find(l => l.t === u.i);
 const moodCap = u => u.t === 2 ? 20 : NEXT[u.t].findIndex((v, L) => L && u.mo < v), starCap = (u, k) => star(u, k) >= 5 ? 20 : 10 + 2 * star(u, k), cap = (u, k) => Math.min(20, moodCap(u), starCap(u, k));
@@ -59,7 +59,7 @@ const sorts = () => `<div class="pop so3">${Object.entries(SO).map(([k, [i, t]])
 const what = l => CONV[l.k] ? `${I(CONV[l.k].icon)}<span>${CONV[l.k].name}</span>` : `${sk(l.k)}<span>${lv(D.U[l.p], l.k)}<i>▸</i>${l.L}</span>`;
 function group(h) {
   const L = at(h), [name, icon] = PLACE[h];
-  const cards = [0, 1].map(j => { const l = L[j]; if (!built[h]) return '<div class="pc none"></div>'; if (j >= room()) return `<div class="pc none">Opens at tier III</div>`; if (!l) return `<button class="pc free" data-free="${h}">Free</button>`;
+  const cards = [0, 1].map(j => { const l = L[j]; if (!built[h]) return '<div class="pc none"></div>'; if (!l) return `<button class="pc free" data-free="${h}">Free</button>`;
     const u = D.U[l.p], t = D.U[l.t]; return `<button class="pc" data-l="${l.id}" aria-pressed="${cur?.p === l.p && cur.k === l.k}" title="${t.n} teaches ${u.n}">${face(u, 0, 0)}<span class="in"><b class="pn">${u.n}</b><span class="wt">${what(l)}</span><span class="br"><u style="width:${l.done}%"></u></span></span><span class="by">${face(t, 0, 0)}</span><span class="tm">${I('weeks', 'Weeks left')}${l.w}</span></button>`; }).join('');
   return `<div class="gr ${built[h] ? '' : 'off'}"><h3>${I(icon)}${name}${built[h] ? '' : '<small>Not built yet</small>'}</h3><div>${cards}</div></div>`;
 }

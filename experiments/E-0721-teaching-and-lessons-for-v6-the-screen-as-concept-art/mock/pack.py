@@ -4,7 +4,8 @@ import base64, glob, io, json, os, shutil, sys; from PIL import Image
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); X = lambda n: glob.glob(f'../E-{n}-*')[0] + '/'; O = 'raw/play/'; os.makedirs(O, exist_ok=True)
 R, T = X('0715') + 'raw/page/', X('0720') + 'raw/teach/i/'
 open(O + 'style.css', 'w').write(open(X('0715') + 'mock/play/style.css').read().replace('url(i/bar.webp)', 'var(--bar)').replace('url(i/ground.webp)', 'var(--ground)') + open('mock/play/teach.css').read())
-for f in ('index.html', 'game.js'): shutil.copy('mock/play/' + f, O + f)
+Image.open('raw/pics/teach-2.png').convert('RGB').save(O + 'painted.jpg', quality=94, subsampling=0)
+for f in ('index.html', 'game.js', 'paint.js'): shutil.copy('mock/play/' + f, O + f)
 if 'code' in sys.argv: sys.exit()
 uri = lambda b: 'data:image/webp;base64,' + base64.b64encode(b).decode(); A = {}; F = lambda k, f: A.__setitem__(k, uri(open(f, 'rb').read()))
 for f in glob.glob(R + 'i/*.webp'):
