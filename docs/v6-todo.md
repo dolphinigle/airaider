@@ -32,7 +32,7 @@ Every screen of the game is accepted. Left:
 | B6 | **Newspaper pictures:** adverts, small news, large pictures for quiet weeks, each with its line of text | 200, 100 and 50 | to do: first the table (FT-147, woodcuts.md section 4) |
 | B7 | **Decorations for the fort,** in the fort's own style | 48 or more | to do (FT-145) |
 | B8 | **Item icons,** one for every half star of potions, raises, orbs and the like | 102 | in work, E-0670 (FT-151) |
-| B9 | **Icons for the body types** | 12 | in work, E-0670 (FT-168) |
+| B9 | **Icons for the body types** | 14 | in work, E-0670 (FT-168) |
 | B10 | **Small icons still missing:** Beast Handler, Relics, five relic effects, moodlets, weather and omens | 32 | in work, E-0670 (FT-166, FT-129) |
 | B11 | **Pictures for the epithet events** | 237 | after their stories (B12) |
 
