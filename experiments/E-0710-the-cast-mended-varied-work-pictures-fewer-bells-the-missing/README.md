@@ -62,3 +62,5 @@ On the designer's word: the first 20 pictures of each group, shown first (point 
 ## The second round: mercs for every new job (point 3276)
 
 `cast2.py` casts 47 mercs (a man and a woman a job where it suits) into `mercs/cast.json`; the same scripts run on that folder with `ROUND=mercs` (`rows.py write`, `rowread.py`, `rowcheck.py`, then `chain-mercs.sh`). The redraw: `pilot.py all` writes the splash prompts, `guard.sh raw/splash.txt 10` draws them. Men with a large bulge are drawn with the plain clothed prompt (Claude's choice; the old fixed phrase is not used). `holy.py`: seven splash lines lost a chapel or a young animal first.
+
+The third round (point 3282): `cast3.py`, then `chain-mercs.sh mercs2`: 13 mercs for the older RPG jobs that missed a man or a woman.

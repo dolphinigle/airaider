@@ -8,11 +8,11 @@ SAY = {w[0]: w for w in WANT}; FIELDS = ['name', 'twist', 'personality', 'expres
 def people():
     D = {}
     for x in J(ME + '/trades.json'): D[x['id']] = dict(new=x['trade'], becomes=x['becomes'], how='another trade')
-    for x in J(ME + '/cast.json'): D[x['id']] = dict(new=x['job'], becomes=x['becomes'], how='a classic RPG job', look=SAY.get(x['job'], [''] * 4)[2])
+    for x in J(ME + '/cast.json'): D[x['id']] = dict(new=x['job'], becomes=x['becomes'], how='a classic RPG job', look=x.get('note') or SAY.get(x['job'], [''] * 4)[2])
     for x in J(ME + '/bells.json'): D.setdefault(x['id'], dict(new='the same trade', becomes=x['who'], how='only the bell goes', instead=x['instead']))
     if ME != ROOT: [v.setdefault('note', x.get('note')) for x in J(ME + '/cast.json') if x.get('note') for v in [D[x['id']]]]
     return D
-FIRST = J(ROOT + '/cast.json') if ME != ROOT else []
+FIRST = J(ROOT + '/cast.json') + (J(ROOT + '/mercs/cast.json') if ME.endswith('mercs2') else []) if ME != ROOT else []
 KEY = {k[1]: k for k in R}
 def system(kind):
     return ('You write rows of the character table of a turn-based medieval-fantasy mercenary-company game: hundreds of finished, attractive, clearly different people that players collect and love. The guide below is the table\'s own. Follow it word for word.\n\n' + row_rules + '\n\n' + sec('## 3. Who is drawn') + '\n\n' + sec('## 4. The concept') + ('\n\n' + sec('## 5. Thralls') if kind == 'thrall' else '') +

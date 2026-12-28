@@ -2,13 +2,15 @@
 import glob, importlib.util, json, os, random, sys, shutil
 ME = os.path.dirname(os.path.abspath(__file__)); EX = os.path.dirname(ME); LIB = '/mnt/work/airaider/1/experiments'; W7 = glob.glob(EX + '/E-0707-*')[0]; J = lambda f: json.load(open(f)); C = sys.argv[1]
 def load(n, f): s = importlib.util.spec_from_file_location(n, f); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
-ROWS = {i: {**x, 'id': i} for f in glob.glob(ME + '/rows/*.json') + glob.glob(ME + '/mercs/rows/*.json') for i, x in J(f).items()}
+ROWS = {i: {**x, 'id': i} for f in glob.glob(ME + '/rows/*.json') + glob.glob(ME + '/mercs*/rows/*.json') for i, x in J(f).items()}
 import re
 for i, x in ROWS.items():   # splash.py finds his animal in "adult <animal> face"
     if i.startswith('wolfkin-man/') and not re.search(r"adult ([\w ]*?)(?:'s)? (?:face|head)", x['face']): a = re.search(r'\b((?:[a-z]+ )?(?:wolf|husky|fox|dog|hound|jackal|coyote))\b', x['face']).group(1); x['face'] = f"adult {a.replace('broad ', '')} head, " + x['face']
 SPL = J(ME + '/pilot-splash.json')
 def line(i):
     t, r = i.split('/')
+    for f in sorted(glob.glob(ME + '/mercs*/splash/*.json'), reverse=True):   # z-*.json, the mended ones, first
+        if i in J(f): x = {k: v.replace('leather', 'hide') if isinstance(v, str) else v for k, v in J(f)[i].items()}; return {**x, 'res': x.get('res', ''), 'ears': x.get('ears', '')}
     for f in glob.glob(f'{EX}/E-0620-*/{t}-*/batches/*.json') + (glob.glob(EX + '/E-0614-*/batches/*.json') + glob.glob(EX + '/E-0619-*/batches/*.json') if t == 'wolfkin-man' else []) + glob.glob(f'{W7}/splash/tables/{t}.json'):
         for x in J(f):
             if x['id'] == r: x = {k: v.replace('leather', 'hide') if isinstance(v, str) else v for k, v in x.items()}; return {**x, 'id': i, 'res': x.get('res', ''), 'ears': x.get('ears', '')}
@@ -31,6 +33,7 @@ if C == 'all':   # every splash of redraw.json (and of mercs/): prompts/<table>~
         S.K = 'thrall' if '/thrall-' in i else 'merc'; S.ROW = {i: ROWS[i]}; S.PICK = [i]; S.OUT = ME + '/raw/lines/one.json'; json.dump([line(i)], open(S.OUT, 'w'), ensure_ascii=False)
         try:
             with contextlib.redirect_stdout(io.StringIO()): S.prompts()
+            f = f"{ME}/prompts/{i.replace('/', '~')}.txt"; p = re.sub(r'(a furry anthro) (?:striking|handsome|rugged|noble|broad) ', r'\1 ', open(f).read()); open(f, 'w').write(p)
             if 'antlers' in ROWS[i]['face']: f = f"{ME}/prompts/{i.replace('/', '~')}.txt"; p = open(f).read().replace('two matching horns', 'two matching antlers'); open(f, 'w').write(p)
         except BaseException as e: bad.append((i, repr(e)[:230]))
     print(len(ids) - len(bad), 'prompts'); [print('BAD', *b) for b in bad]
