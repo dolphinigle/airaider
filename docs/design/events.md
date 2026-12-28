@@ -312,7 +312,7 @@ What surely follows from what the player did or the week brought: a building sta
 
 ### A building's tier-up (points 3263, 3287, 3296, 3322, 3370, 3399)
 
-**1★ minor news (small news above):** it stands in the newspaper's left column the week the building reaches tier 2, 3 or 4, and never takes the week's event slot. Three stories a tier-up, variants of one event: men only, women only, both. They fit any fort and give nothing. (The fourth, tied to a land, with its gift, is out: point 3399.) Every player sees these in every game, so they are varied. **Accepted and in the final list (point 3322):** 159 events, `one.jsonl` row "A building reaches tier 2, 3 or 4" (`tiers4_in.py`); one picture each, the third story's. The rooms are the accepted ones (E-0691 `layouts.txt`). Made by `tiers4.py` in E-0553.
+**1★ minor news (small news above):** it stands in the newspaper's left column the week the building reaches tier 2, 3 or 4, and never takes the week's event slot. Three stories a tier-up, variants of one event: men only, women only, both. They fit any fort and give nothing. (The fourth, tied to a land, with its gift, is out: point 3399.) **Coming: two events a tier-up, each with the usual four variants (point 3400);** the sample is on the page. Every player sees these in every game, so they are varied. **Accepted and in the final list (point 3322):** 159 events, `one.jsonl` row "A building reaches tier 2, 3 or 4" (`tiers4_in.py`); one picture each, the third story's. The rooms are the accepted ones (E-0691 `layouts.txt`). Made by `tiers4.py` in E-0553.
 
 ### No events that teach the game (point 3186)
 

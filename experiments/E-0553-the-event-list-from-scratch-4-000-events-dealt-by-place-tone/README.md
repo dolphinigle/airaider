@@ -368,3 +368,11 @@ Page: https://claude.ai/artifact/A1H4YWh59gqdZ5RGvZJ7Kj (`lands_page2.py`): the 
 - **The last readers:** 26 of the 144 were near a story of the older 5,425 events; 16 of them were replaced, the 10 milder ones stay (another merc, another animal, another end). Four more were swapped because two stories of one event were alike.
 - **The pictures (Codex, first try, all five kept):** Haiku found the story and the people right in all five; the ear count found no one-eared head (the one doubt is cut by the picture's edge).
 - **On the designer's yes:** write the point and their words in `table/beast/accepted.txt`, `python3 finalize.py`, set `art-table.json` to `table/beast/art-table.json` with that point (`table/tiers/art-gate-tiers.json` keeps the tier-ups' one), draw the 31, file them like the lands'.
+
+## Two events a tier-up, eight variants (D-1103 point 3400; 2026-12-28)
+
+**Sample of 5 buildings (15 tier-ups, 120 stories, 70 of them new) on the tier-up page's first tab: https://claude.ai/artifact/ESxoyc64SjLKDTVUDzyRir. Waits for the designer.** `tiers8.py stand / write / read / choose / show`, results in `table/tiers8/`.
+
+- The first event keeps its three stories and its picture and gets the missing mixed one; the second is new. Who leads a standing mixed story comes from its words or its picture.
+- **Pictures there are to reuse:** 159 for the first events; for the second only the five region ones of the demo (`retold.json`: told anew for any fort). Haiku set the 15 older pictures that were set aside (`tiers8_old.py`, `old.json`) beside the accepted rooms: none shows its room (at best 5 of 10). So 154 new ones.
+- Of 127 candidates the readers marked 34 times; the editor took 70 and mended 20; one more was swapped by hand (told already).
