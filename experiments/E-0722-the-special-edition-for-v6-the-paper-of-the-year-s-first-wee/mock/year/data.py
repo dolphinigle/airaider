@@ -36,12 +36,17 @@ Q = [
  [],
  [('The Necropolis', 'Skeletons', 'ruins/skeletons/great-mausoleum', 'balanced-fighter--boss shooter balanced-fighter', H + ['Zorai'], 1, ['Maren'], dict(gold=900, jewelry=2, relic=1))]]
 # side quests: (what, {reward: amount})
-SQ = [[], [], [('Pasture goods delivered', dict(gold=45))], [], [], [('Gurda lent as a cook', dict(gold=70), 'Gurda')], [], [('Sewing Room goods delivered', dict(gold=110))], [], [('Vorn lent as a crafter', dict(gold=120), 'Vorn')], []]
-# plain lines at the foot of a week: what is no small news (point 3446): (who, what)
-N = [[('Odo', 'reached level 2')], [('Hesk', 'injured 2'), ('Odo', 'learned Negotiation')], [('Hesk', 'healed 2'), ('Tamsin', 'reached level 3')], [('Liswen', 'injured 3'), ('Kessa', 'reached level 3')], [('Maren', 'reached level 4'), ('Vorn', 'reached level 4')],
-  [('Zorai', 'injured 2'), ('Greta', 'injured 3'), ('Liswen', 'healed 3'), ('Hesk', 'reached level 5'), ('Rusk', 'reached level 5'), ('Maren', 'reached level 5'), ('Odo', 'learned Intimidation'), ('thrall', 'made thrall')], [('Zorai', 'healed 2'), ('Tamsin', 'reached level 5'), ('Bram', 'learned Survival')], [('Tamsin', 'injured 2'), ('Greta', 'healed 3')], [('Liswen', 'injured 5'), ('Tamsin', 'healed 2'), ('Vorn', 'reached level 5')],
-  [('Maren', 'reached level 7'), ('Gurda', 'learned Cooking')], [('Maren', 'injured 3'), ('Hesk', 'reached level 7')]]
+# the small news of each week, what has no event of its own (points 3446, 3492): (who, kind, the fact); the kinds are the table KIND in game.js
+N = [[('Odo', 'level', 'leadership', 2)],
+  [('Hesk', 'injured', 2), ('Odo', 'learned', 'negotiation')],
+  [('Hesk', 'healed', 2), ('Tamsin', 'level', 'ranged', 3), ('goods', 'sold', 45)],
+  [('Liswen', 'injured', 3), ('Kessa', 'level', 'athletics', 3), ('Tamsin', 'star', 'ranged', 4)],
+  [('Maren', 'level', 'spirit', 4), ('Vorn', 'level', 'smithing', 4)],
+  [('Zorai', 'injured', 2), ('Greta', 'injured', 3), ('Liswen', 'healed', 3), ('Hesk', 'level', 'melee', 5), ('Rusk', 'level', 'survival', 5), ('Maren', 'level', 'spirit', 5), ('Odo', 'learned', 'intimidation'), ('thrall', 'made', 'roguery'), ('Gurda', 'hired', 70)],
+  [('Zorai', 'healed', 2), ('Tamsin', 'level', 'ranged', 5), ('Bram', 'learned', 'survival')],
+  [('Tamsin', 'injured', 2), ('Greta', 'healed', 3), ('goods', 'sold', 110), ('Maren', 'star', 'spirit', 5)],
+  [('Liswen', 'injured', 5), ('Tamsin', 'healed', 2), ('Vorn', 'level', 'smithing', 5)],
+  [('Maren', 'level', 'spirit', 7), ('Gurda', 'learned', 'cooking'), ('Vorn', 'hired', 120), ('Hesk', 'star', 'melee', 4)],
+  [('Maren', 'injured', 3), ('Hesk', 'level', 'melee', 7)]]
 # each week's quest: 1 easy, 2 medium, 3 hard (its headline is as large as a story of that many stars)
 DIF = [1, 1, 2, 2, 2, 2, 2, 3, 3, 0, 3]
-# the skill whose icon stands beside a new level (point 3489)
-MAIN = dict(Odo='leadership', Tamsin='ranged', Kessa='athletics', Maren='spirit', Vorn='smithing', Hesk='melee', Rusk='survival')

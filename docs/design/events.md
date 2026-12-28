@@ -356,6 +356,27 @@ What surely follows from what the player did or the week brought: a building sta
     - **1★ and 2★:** small, four in a row, picture and headline only, thin type (2★ bolder), the picture in brown ink like the paper's filler; its colours come back under the pointer and when opened.
   - **The quest is a story like them, by its difficulty** (easy 1, medium 2, hard 3, nightmare 4): the place, who went, against whom, Won or Lost, who was hurt, what it paid.
   - **At the foot the small personal news** (points 3446, 3482, 3486, 3489), what is no small news event: a bordered box a kind of news, its word on a carved ribbon over the border's top line with a small emblem on it (a bandage, a sprig, a laurel, a book, a scroll, a barrel, a cart); in it the people's sprites in colour, several side by side, one fact under each. INJURED and HEALED: the injury's stars; LEVEL UP: the skill's icon and its new level; LEARNED: the skill's icon, never its name; HIRED (lent out) and SOLD: the gold; MADE THRALL: the icon of what the thrall is good at. A click on a small story above opens it large.
+    **The small news box** (points 3486, 3489, 3492), one recipe for every kind, so more can be added:
+    1. **A word** on the ribbon: one or two short words, at most eleven letters.
+    2. **An emblem** above it: one small drawing in the ribbon's hand, known at once at 60 px.
+    3. **The people**, each as their sprite in the pose that shows the news: hurt, cheering or standing.
+    4. **One fact** under each person: an icon, or stars, or a number, or an icon with one of them. Never a sentence, never a name spelled out.
+
+    | Word | Emblem | Pose | Fact |
+    |---|---|---|---|
+    | INJURED | bandage | hurt | the injury's stars |
+    | HEALED | sprig | cheering | the injury's stars |
+    | LEVEL UP | laurel | cheering | the skill's icon, its new level |
+    | STAR UP | star | cheering | the skill's icon, its new stars as "4★" |
+    | LEARNED | open book | standing | the new skill's icon |
+    | HIRED | scroll | standing | the gold earned, lent out on a side quest |
+    | MADE THRALL | barrel | standing | the icon of their best skill |
+    | SOLD | cart | no person: the cart | the gold for the goods |
+    | *Ready, not used yet:* NEW TRAIT, NEW RELIC, FREED | masks, ring, broken chain | | the trait's icon; the relic's icon and stars; the best skill's icon |
+
+    - *Claude's:* **What gets a box:** one person changed, and no event of its own tells it. A thing with a story is small news or an event, never both.
+    - *Claude's:* **One box a kind a week,** in the table's order. More than eight people in one: seven and "+5". Boxes that do not fit on one line go on to the next.
+    - **To add a kind:** one line in the table `KIND` of the mock (E-0722 `mock/year/game.js`), one emblem (its prompt: `prompts/ribbon-pieces-2.txt`), one row here.
   - **It opens with the year's name, six numbers and the people of the year** (point 3478): their sprites large, each in a woodcut frame (point 3482) with a comment in a bubble, the title and the statistic under it.
   - **The week's name stands in a woodcut of its season** (point 3474): blossoms, wheat, grapes, snowy branches.
 - **The same page is the company's chronicle** (points 3447, 3464): there is no other company history. Opened at any time it shows the running year so far, and a switch turns to every past year.
