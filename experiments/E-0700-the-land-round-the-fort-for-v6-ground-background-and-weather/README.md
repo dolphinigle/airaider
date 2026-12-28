@@ -572,6 +572,12 @@ All on Codex, free.
 - **`seasoncheck.py` (new):** a season's drafts against the finished picture in one go.
 - Page: about 250 of 256 MB, after the lands' Gate stills were made 2,332 wide.
 
+### Round 67: the Jungle's seasons as small differences (point 3465)
+
+- The first three repainted the forest (large colours moved by 27 to 47 of 255, green from 58% of the picture to 16 to 51%). Now "Edit the attached picture ... the jungle looks nearly the same all year ... with only small changes": moved by 17 to 20, green 63 to 73%.
+- **Shown:** Spring `jseason-spring4` (lighter green, more of the pink vine flowers), Autumn `autumn4` (a touch deeper, few yellow leaves), Winter `winter2` (thin dusting on the crowns, white peaks). Orange blossom on some crowns (`spring2`, `3`) read as autumn; "deeper and darker, wet" (`autumn2`, `3`) made the whole picture dark (33 to 36).
+- **For a land that is green all year (perhaps the Riverlands' and the Forest's evergreens too): small differences by an edit, never a season repaint.**
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

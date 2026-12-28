@@ -6873,3 +6873,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3454. **The first injury is five events, one for each kind of injury** (2026-12-28, the designer; E-0553). Verbatim: "firs injury should have 5 variants dpeending on the injury type". Arm, leg, head, face, chest; each has its four variants (men only, women only, men × women, women × men), and its story names the hurt part (`first_injury.py`). The memory events are 22 now, n0865 to n0886.
 
 3456. **The memory stories are accepted; five pictures as a pilot** (2026-12-28, the designer; E-0553). Verbatim: "the memory stories seem fine. pls pilot 5". Said before the five injury events were written; those still need the designer's look.
+
+3465. **The Jungle's seasons are only small differences; the Volcanic land's spring is A, the ember-red buds** (2026-12-28, the designer; E-0700 round 67). Verbatim: "spring A is fine for volcanic. jungle is completely wrong, i think you just want minor differences maybe? the spring in particular is terrible."
