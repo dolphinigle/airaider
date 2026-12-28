@@ -1,6 +1,6 @@
 # AI credit: what players pay for the AI, and how
 
-**The one place for the player's side of AI credit** (D-1103 point 3466). The server's side: D-1227 and [the AI server page](ai-server.artifact.html) (FT-064). Screens: to draw after this design is agreed; a first try is in E-0719, parked.
+**The one place for the player's side of AI credit** (D-1103 point 3466). The server's side: D-1227 and [the AI server page](ai-server.artifact.html) (FT-064). Screens: [E-0724](../../experiments/E-0724-ai-credit-for-v6-how-much-is-left-what-it-costs-buying-and-r/README.md), https://claude.ai/artifact/Fuu3yXZCVkXKYG4NBG2big, not judged yet.
 
 ## Settled (the designer)
 
@@ -8,10 +8,10 @@
 - **Charged by what the call really used, never a flat fee** (point 871), **as a price per million tokens, like OpenAI's own price list** (point 3466).
 - Sold on Steam only at first; $10 buys about $4 of our spend at the provider (D-1217), so our price is 2.5 times the provider's.
 - Each bought copy brings $2 of our spend, the same as $5 at the shop (points 896, 897).
-- Never expires; a failed or refused call is free; no spend cap; the balance is always on screen, each call's charge in the AI log (D-1227). Bought credit is never refunded (D-1227; see "Open").
+- Never expires; a failed or refused call is free; no spend cap; the balance is always on screen, each call's charge in the AI log (D-1227). **An unused pack can be returned within 14 days, nothing else** (point 3471, amends D-1227).
 - The game plays fully offline; out of credit it offers to go on offline or to buy more (point 893). A switch for each use of the AI (FT-086).
 
-## The price list (*Claude's proposal*)
+## The price list (point 3471)
 
 **1 credit = 1 US cent at the shop,** so $10 = 1,000, and 1 credit is $0.004 of our spend. OpenAI's standard prices, read 2026-12-28 on developers.openai.com/api/docs/pricing, times 2.5:
 
@@ -49,6 +49,6 @@ What it comes to:
 
 ## Open
 
-1. Credits or plain dollars as the balance. *Claude's:* credits, with the real price in the player's own money beside every pack.
-2. Unused packs: D-1227 says no refunds; the EU guidance wants unused currency returnable. *Claude's:* a pack nobody has spent from can be returned within 14 days, everything else stays final.
-3. The packs' sizes; a player's own API key (D-1217); which uses of the AI v6 offers (FT-161).
+1. The packs' sizes: 500, 1,000 and 2,000 for $5, $10 and $20 in the mock are *Claude's*.
+2. A player's own API key (D-1217); which uses of the AI v6 offers (FT-161).
+3. Before release: a lawyer's look at the EU guidance.
