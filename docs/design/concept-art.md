@@ -69,6 +69,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | **Screens: Character, a unit's story, voice, portrait and figures (12 pictures of its mock as the UI guide, nothing painted)** | `character-guide/*.jpg` | pt 3412 (pts 3393, 3404, 3409) | [E-0720](../../experiments/E-0720-the-teaching-screen-for-v6-lessons-at-the-training-hall-and-/README.md) | [The last screens](https://claude.ai/artifact/CwrTd3mJZh6bN8vhW5fDmH#character), tab Character: every page to click |
 | **Screens: the Roster (the painting for the look, 8 pictures of its mock as the UI guide)** | `roster-guide/*.jpg` | pt 3314 (pts 3294, 3298, 3299, 3300, 3306, 3313) | [E-0715](../../experiments/E-0715-the-roster-for-v6-everybody-mercs-and-thralls-on-one-screen-/README.md) | [Roster concept art](https://claude.ai/artifact/6qdnmeSyxj86tiAszExeYQ): the painting and the mock |
 | **Screens: teaching (the painting for the look, 8 pictures of its mock as the UI guide)** | `teaching-guide/*.jpg` | pt 3424 (pts 3385, 3417, 3420, 3421, 3423) | [E-0721](../../experiments/E-0721-teaching-and-lessons-for-v6-the-screen-as-concept-art/README.md) | [Teaching and lessons](https://claude.ai/artifact/LA5hUK5ah2y5QAn9aBCT77): the painting and the mock |
+| **Screens: the captive list (8 pictures of its mock, the UI guide; no painting)** | `captives-guide/*.jpg` | pt 3459 (pts 3437, 3448, 3452, 3453, 3455) | [E-0723](../../experiments/E-0723-the-captive-list-for-v6-every-captive-on-one-screen-sold-tra/README.md) | [The captive list](https://claude.ai/artifact/CEso4sh45ypq6CHB6VDpFw): the mock |
 | **Screens: the title screen (1); a new company (7) and its opening story (1)** | `screens/title.jpg`, `screens/start-1..8-*.jpg` | pt 2954 (pts 2928, 2941, 2943, 2946, 2952) | [E-0694](../../experiments/E-0694-starting-a-new-company-the-first-concept-pictures-the-artist/README.md), `prompts/*.txt` | [Starting a new company](https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX), with creating from scratch to click |
 | Art on paper: the line drawings behind the facts (always woodcuts, pt 2516; 11 early ones, 810 to draw) | `paper/*`, `paper/drawings/` | pts 2472, 2476 | E-0663; [art-on-paper.md](art-on-paper.md) | the same page |
 | **Screens: leaving on a quest (3)**: the shout, the march, the squad on the map | `screens/quest-7-shout.jpg`, `quest-8-march.jpg`, `quest-9-on-the-map.jpg` | pt 3324 (pt 3308) | [E-0717](../../experiments/E-0717-leaving-on-a-quest-for-v6-the-shout-the-march-off-and-the-sq/README.md) | [Leaving on a quest](https://claude.ai/artifact/P9Ayc9z2wXVKkkmANByJQL) |
@@ -707,6 +708,29 @@ Accepted (point 3424; E-0721). **The painting is the look, the clickable mock is
 - *In the mock only:* recruits' Morale and new thralls' Terror are raised; Terror's level table is partly filled in by eye.
 
 **What becomes of a lesson is told in the week's report** (pt 3443): "The end-of-week screen (2)". The buildings' own pages (`screens/building-12`, `-16`) were drawn for v5's one pupil with two trainers; they need the new rule when they are built.
+
+### The captive list: notes for the v6 implementor
+
+![The captive list](../img/concept-art/captives-guide/01-list.jpg)
+
+Accepted (point 3459; E-0723). **The [clickable mock](https://claude.ai/artifact/CEso4sh45ypq6CHB6VDpFw) is both the look and how it works;** there is no painting (eight pictures of it: `captives-guide/`; code in [E-0723](../../experiments/E-0723-the-captive-list-for-v6-every-captive-on-one-screen-sold-tra/README.md) `mock/play/`). The rules are v5's ([captives.md](captives.md)) with v6's changes: a sale is only marked and paid at End week (FT-114), requests come from the Contracts Office and only once the Obedience Classroom stands (FT-125).
+
+- **A screen of its own beside the Roster, with the Roster's UI** (pt 3294): the same filter bar, sort button, funnel, rows and right card; use the same pieces of code.
+- **On a row:** carved strip, face, name, race and gender, how things stand ("Trained", "In training", "Waiting"), the five attributes (pt 3452), the skills with stars, traits, the training bar with the weeks, the price.
+- **The rarity colour is plain to see on the carving** (pt 3453): the captives' strips to use are the stronger ones, `merc/strips/strong/`, 28 px wide. *Open:* the mercs' and thralls' on the Roster are still the pale ones.
+- **No "Sell all trained"; nothing under "Let go"** (pt 3455).
+
+*All below is Claude's, accepted with the mock:*
+- **The price is the button.** Trained: green, "Sell". Not yet: "Sell when trained", which is v5's mark "train, then sell". Pressed: yellow with a tick, "leaves this week" or "sells in 2 weeks"; pressed again, they stay. So nothing asks "are you sure".
+- **The better buyer is taken by itself:** who fits an open request that pays more shows its pay and the request's icon in place of the coin, and goes there. One not trained yet is then trained first (v5's train and fulfil).
+- **Skills show stars only,** since a captive's skills are at level 1; a level belongs there when one is higher (a thrall sent back).
+- **Along the foot:** the requests (skill and star, race or trait, pay, weeks left, who goes; a faint face with "?" is somebody who could); a press puts those who fit on top and fades the others. Beside them who leaves when the week ends, and the gold.
+- **The right card:** attributes, traits by name, the training with Train first and No training, then Sell, Let go, Make a thrall, Win over, with the weeks and the teacher the game takes; when both lessons of the Exercise Yard are taken it says so. Another teacher is chosen on the teaching screen.
+- **A runaway stands on top** with "Catch him" and the weeks left in place of the price; it opens the quest. The card opens on the first captive who is not running.
+- **Order on opening:** runaway, trained by price, then by who is ready next. The pens stand in the bar, red when full.
+- **Before the classroom stands** prices are shown but cannot be pressed, and nobody asks for captives.
+- Sending a thrall back to the pens is done from the thrall's own page, not here.
+- *In the mock only:* eight of the sixteen captives, the classroom's 12 work a week, the teachers, both requests.
 
 ### Dragging a unit: notes for the v6 implementor
 

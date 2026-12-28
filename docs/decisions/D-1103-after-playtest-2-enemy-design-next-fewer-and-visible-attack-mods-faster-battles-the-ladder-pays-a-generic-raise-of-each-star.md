@@ -6865,3 +6865,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3455. **The captive list: no "Sell all trained", nothing under "Let go"; the rest is good** (2026-12-28, the designer, on E-0723 round 2). Verbatim: "Let go the text underneath that just remove. remove "sell all trained". other than that its good". Each captive is sold by the price on their own row. *Claude's reading:* not yet the word to save it.
 
 3457. **The Wasteland's four seasons look good; the seasons of the Volcanic land, the Desert and the Jungle are drafted next** (2026-12-28, the designer; E-0700 round 66). Verbatim: "looks good imo. do volcanic, desert, and jungle next. the \"ewierd\" ones".
+
+3459. **The captive list is accepted** (2026-12-28, the designer; E-0723). Verbatim: "ok its fine. accept it." The clickable mock is the concept art, without a painting; eight pictures in `docs/img/concept-art/captives-guide/`, notes in concept-art.md "The captive list". *Open:* whether the mercs' and thralls' carvings on the Roster take the same stronger rarity colours (asked, not answered).

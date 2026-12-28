@@ -2,10 +2,10 @@
 id: E-0723
 title: "The captive list for v6: every captive on one screen, sold, trained or kept, as concept art"
 date: 2026-12-28
-status: running
+status: done
 type: lab
 question: What does the screen look like on which the player sees every captive and decides who is sold, trained, turned or let go?
-verdict:
+verdict: "The Roster's UI with the price as the sell button, requests and leavers along the foot. Accepted as a clickable mock (point 3459)."
 decisions: [D-1103]
 commit:
 ---
@@ -51,8 +51,8 @@ Haiku read twelve states: words whole, no overlaps; the sum of the six sales is 
 
 ## Verdict
 
-Open.
+Accepted (point 3459): "ok its fine. accept it." The mock is the concept art; no painting. Three rounds: v5's functions first, in the usual frame.
 
 ## Next
 
-The designer's look; then a painting if they want one, notes in concept-art.md, the directory row.
+Nothing. Open with the designer: the same stronger rarity colours on the Roster's merc and thrall carvings.
