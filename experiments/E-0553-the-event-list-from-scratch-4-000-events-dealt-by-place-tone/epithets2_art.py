@@ -35,7 +35,7 @@ def read(name):
     Q = [dict(r, **M.get(r['id'], {})) for r in A.load(A.D + name + '.jsonl')]; open(A.D + name + '.jsonl', 'w').write('\n'.join(json.dumps(r, ensure_ascii=False) for r in Q) + '\n'); print(len(L), 'read,', len(M), 'mended')
 def table(*N):  # MA.table writes the memories' file: keep that one
     m = "table/memories/art-table.json"; old = open(m).read(); MA.table(list(N)); os.replace(m, X.O + "art-table.json"); open(m, "w").write(old)
-def prompts(*N):
+def prompts(*N):  # the drawn prompts also say: any flag or shield is plain, no symbol (2026-12-28: the painter invents faction marks)
     [os.makedirs(R + d, exist_ok=True) for d in ('prompts', 'pics')]
     for n in N: A.prompts(n, '', [r['id'] for r in A.load(A.D + n + '.jsonl')], R + 'prompts/{id}.txt')
     for n in N:  # the example nickname out, the person's own name in: the painter made "Lucky" a second person (2026-12-28)
