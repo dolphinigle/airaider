@@ -62,3 +62,4 @@ Page: https://claude.ai/artifact/8sc2ed97FPHdtT79cC3rNg (slug `3fc0bf03-f429-4bd
 
 **The health bar shows what was lost (point 3325):** the bar drops to the new HP at once; the lost part stays lit in yellow, then drains down to the new HP and is gone. The struck unit's bar stays on top of everything, the crit's red screen too. *Claude's* timing: the yellow holds until 0.38 s after the crit's freeze ends (0.45 s after a plain hit's), then drains in 0.52 s; the first 0.09 s it is white. Measured on the page: 100% red before, 20% red and 80% yellow at a 96 crit, 20% red and empty after.
 
+**Never the whole screen (point 3327):** both looks turned the entire screen and back, and that "tires the eyes"; the designer: "just add BORDER to the screen". The health bar is accepted. The whole-screen versions are kept in `live/page-whole-screen.html`; `live/page.html` is the border, with and without the eyes.
