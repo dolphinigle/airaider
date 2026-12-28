@@ -29,14 +29,14 @@ Every screen of the game is accepted. Left:
 | B5 | **Woodcuts behind the buildings' sheets,** two a building | 100 | to do: first the table (FT-141, [woodcuts.md](design/woodcuts.md) section 2) |
 | B6 | **Newspaper pictures:** adverts, small news, large pictures for quiet weeks, each with its line of text | 200, 100 and 50 | to do: first the table (FT-147, woodcuts.md section 4) |
 | B7 | **Decorations for the fort,** in the fort's own style | 48 or more | to do (FT-145) |
-| B11 | **Pictures for the epithet events** | 237 | after their stories (B12) |
+| B11 | **Pictures for the epithet events** | 237 | in work, the same session as B12 ([E-0553](../experiments/E-0553-the-event-list-from-scratch-4-000-events-dealt-by-place-tone/README.md)) |
 
 ### Texts
 
 | | What | How many | Where it stands |
 |---|---|---|---|
 | B12 | **Epithet events,** written again | 237 | in work ([E-0553](../experiments/E-0553-the-event-list-from-scratch-4-000-events-dealt-by-place-tone/README.md), FT-163) |
-| B13 | **Epithet names for a game without AI** | 68 deeds, for 379 people each | to do (FT-159, E-0714) |
+| B13 | **Epithet names for a game without AI** | 68 newer deeds, for 379 people each | the first 18 deeds are written (E-0714); the 68 added after them to do (FT-159) |
 | B16 | **Quest texts for a war, a trade war, a cold war and an alliance** | to count | to do (FT-102) |
 | B17 | **What a merc says at each curio** | every curio, by personality | parked: one line a personality serves for now (point 2881, E-0689) |
 

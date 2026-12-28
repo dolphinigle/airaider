@@ -70,8 +70,12 @@ def stage(k,f,cap):   # the Embassy's slot, 1156 x 804: the home, the envoy at i
     global cmp
     if not os.path.exists(f'{RAW}/pics/{f}.png'): print('not drawn yet:',f); return
     cmp+=f'<figure><button class="st" style="background-image:url(home-{k}.webp)" aria-label="Enlarge"><img src="{web(f"{RAW}/pics/{f}.png",f+".webp",1536,90)}" alt="{cap}"></button><figcaption><b>{cap}</b></figcaption></figure>'
-for k,name in (('tribes','Wolfkin Tribes'),('kingdom','Western Kingdom')):
-    stage(k,f'envoy-{k}-'+{'tribes':'v3','kingdom':'v4'}[k],name+', new'); stage(k,f'envoy-{k}-bara',name+', the first pilot')
+def crop(f,share=.6):   # the full body, cut as on the screen: the head to the middle of the thighs
+    src=f'{RAW}/pics/{f}.png'
+    if os.path.exists(src):
+        im=Image.open(src); l,t,r,b=im.getchannel('A').point(lambda v:255*(v>120)).getbbox(); im.crop((0,max(0,t-20),im.width,round(t+(b-t)*share))).save(f'{RAW}/pics/{f}-crop.png')
+    return f+'-crop'
+stage('tribes','envoy-tribes-f4','Full body'); stage('tribes',crop('envoy-tribes-f4'),'The same picture, cropped'); stage('tribes','envoy-tribes-v3','The one before: smirking, plain harness')
 html=f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Faction envoys</title>
 <meta name="claude:search" content="The nine factions' envoys for a fantasy RPG: four men and four women each. Describes each envoy's look, faction by faction, and shows which body types every faction gets, one coloured band a faction with its mark, and bars comparing the wanted mix with the proposed one.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -99,7 +103,7 @@ article{{background:var(--c);color:var(--t);padding:34px max(5vw,16px) 40px}}art
 @media(max-width:760px){{section,main{{grid-template-columns:minmax(0,1fr)}}}}
 </style></head><body>
 <header><h1>Faction envoys</h1><p>Who comes from each faction: one job and one personality for its four men and four women.</p></header>
-<header><h3>On their screen: the new pilot and the first</h3><p>The Embassy’s picture, with the envoy at the bottom right.</p></header>
+<header><h3>The Wolfkin, full body and cropped</h3><p>At the bottom right of the Embassy’s picture. Click to enlarge.</p></header>
 <div class="pics two">{cmp}</div>
 <header><h3>The pilot: one bara man from each</h3><p>Each stands in front of his faction’s home. Click one to enlarge.</p></header>
 <div class="pics">{pil}</div>
