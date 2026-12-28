@@ -51,22 +51,22 @@ def small(c, lab=''):
         o += f'<img src="data:image/png;base64,{base64.b64encode(b.getvalue()).decode()}" alt="{lab} small" style="height:{z}px;width:auto">'
     return f'<span class="ic"><b>{lab}</b>{o}</span>'
 OK = [('Elven Woods', 'raw/pics/flag-woods-2.png'), ('Eastern Empire', 'raw/pics/flag-empire-2.png'), ('Southern Isles', 'raw/pics/flag-isles-2.png')]  # A of round 2
-CL = dict(jarldom='#9ec7dc', kingdom='#233468', empire='#af3328', isles='#f3a310', tribes='#775441', bazaar='#704063', woods='#b2d67e', throne='#2c2828', horde='#1e4a2c')  # docs/design/ui-language.md, final (point 2692)
+CL = dict(jarldom='#9ec7dc', kingdom='#233468', empire='#af3328', isles='#f3a310', tribes='#775441', bazaar='#704063', woods='#f4f1e6', throne='#2c2828', horde='#1e4a2c')  # docs/design/ui-language.md, final (point 2692; the Woods white since E-0725 round 12, Claude's shade)
 MK = '../' + [x for x in os.listdir('..') if x.startswith('E-0670-')][0] + '/raw/cut/fac-mark-%s-full.webp'
-IC = {  # round 11: full-colour marks in the accepted style, four on a sheet, transparent
- 'empire': ['pink heart', 'golden heart', 'two blossoms', 'on a twig'], 'tribes': ['grey', 'ivory, big ruff', 'before the moon', 'white, angular'], 'woods': ['golden antlers', 'dark green', 'leafy antlers', 'from the side'],
- 'throne': ['fire forward', 'fire upward', 'golden dragon', 'curved neck'], 'horde': ['roaring orc', 'orc skull', 'spiked helmet', 'spiked clubs']}
+IC = {  # round 12: full-colour marks in the accepted style, four on a sheet, transparent
+ 'empire': ['white, crimson heart', 'white, golden heart', 'black, crimson heart', 'black, golden heart'], 'woods': ['as on the earlier flag', 'wide crown', 'tall and ancient', 'one round shape'],
+ 'throne': ['rearing dragon', 'claw with an ember', 'coiled in a ring', 'head from the front'], 'horde': ['plain', 'red stripe', 'heavy jaw', 'red war paint over one eye']}
 def uri(i):
     i = i.crop(i.split()[3].point(lambda v: 255 if v > 40 else 0).getbbox()); q = max(i.size); m = Image.new('RGBA', (q, q)); m.paste(i, ((q - i.width) // 2, (q - i.height) // 2)); m = m.resize((320, 320), Image.LANCZOS)
     b = io.BytesIO(); m.save(b, 'WEBP', quality=92); return base64.b64encode(b.getvalue()).decode()
 def tile(k, i, cap): u = uri(i); return f'<div><div class="tile" style="background:{CL[k]}">' + ''.join(f'<img src="data:image/webp;base64,{u}" alt="{e(cap)}" style="width:{z}px">' for z in (160, 48, 24)) + f'</div>{e(cap)}</div>'
+def cell(p, n): i = Image.open(p).convert('RGBA'); w, h = i.width // 2, i.height // 2; return i.crop((n % 2 * w, n // 2 * h, n % 2 * w + w, n // 2 * h + h))
 old = lambda k: Image.open(MK % dict(F)[k].lower().replace(' ', '-')).convert('RGBA')
-B0 = '<section><h2>These four stay</h2><div class="pick">' + ''.join(tile(k, old(k), N[k]) for k in ('jarldom', 'kingdom', 'isles', 'bazaar')) + '</div></section><section><h2>New marks to choose from, in the same style</h2><p class="c">Large, and at 48 and 24 pixels.</p>'
+B0 = '<section><h2>Settled</h2><div class="pick">' + ''.join(tile(k, old(k), N[k]) for k in ('jarldom', 'kingdom', 'isles', 'bazaar')) + tile('tribes', cell('raw/pics/mark-tribes-1.png', 2), N['tribes']) + '</div></section><section><h2>New marks to choose from, in the same style</h2><p class="c">Large, and at 48 and 24 pixels.</p>'
 for k, o in IC.items():
-    p = f'raw/pics/mark-{k}-1.png'
+    p = f'raw/pics/mark-{k}-2.png'
     if not os.path.exists(p): continue
-    i = Image.open(p).convert('RGBA'); w, h = i.width // 2, i.height // 2
-    B0 += f'<h3>{N[k]}</h3><div class="pick">' + ''.join(tile(k, i.crop((n % 2 * w, n // 2 * h, n % 2 * w + w, n // 2 * h + h)), f'{n + 1}. {x}') for n, x in enumerate(o)) + '</div>'
+    B0 += f'<h3>{N[k]}</h3><div class="pick">' + ''.join(tile(k, cell(p, n), f'{n + 1}. {x}') for n, x in enumerate(o)) + '</div>'
 B0 += '</section>'
 B = B0 + '<section><h2>The nine homes; the last four wait for their flags</h2><div class="two">' + ''.join(fig(put(f'raw/pics/home-{k}-{R.get(k, 8)}.png', f'new-{k}-full.webp', 93), ('NEW: ' if k in NEW else '') + N[k] + ', ' + W[k]) for k in O2) + '</div></section>'
 B += '<section><h2>The envoys: one personality a faction</h2><p class="c">Four men and four women each, with different bodies, faces and hair, and all with this personality and their faction’s colours.</p><dl>' + ''.join(f'<dt>{n}</dt><dd><b>{e(P[k][0])}.</b> {e(P[k][1])}<br>{sw(k, 4)}</dd>' for k, n in F) + '</dl></section>'

@@ -133,3 +133,4 @@ Two versions each for the Kingdom and the Elven Woods, Codex, $0, one try each, 
 ## Round 11: marks in the accepted style (point 3532)
 
 - Kept: E-0670's axes, lion, sun and key. **`mark-*-1.txt`:** four options each for the Empire, Tribes, Woods, Throne and Horde, in E-0670's woodcut words, with the four kept marks on one sheet as the style reference (`raw/ref/marks-kept.png`), transparent. `icon-*-1`, `lift.py` and `raw/icons` are dropped.
+- **Round 12 (point 3537):** settled: the Tribes' wolf before the moon (`mark-tribes-1.png`, the third). **`mark-*-2`** for the Empire (the earlier flag's blossom attached), the Woods (the earlier tree attached, on white), the Throne (four ideas, no fire) and the Horde (the skull in a few big shapes).
