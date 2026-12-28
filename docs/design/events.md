@@ -379,7 +379,20 @@ What surely follows from what the player did or the week brought: a building sta
     - *Claude's:* **What gets a box:** one person changed, and no event of its own tells it. A thing with a story is small news or an event, never both.
     - *Claude's:* **One box a kind a week,** in the table's order. More than eight people in one: seven and "+5". Boxes that do not fit on one line go on to the next.
     - **To add a kind:** one line in the table `KIND` of the mock (E-0722 `mock/year/game.js`), one emblem (its prompt: `prompts/ribbon-pieces-2.txt`), one row here.
-  - **It opens with the year's name, six numbers and the people of the year** (point 3478): their sprites large, each in a woodcut frame (point 3482) with a comment in a bubble, the title and the statistic under it.
+  - **It opens with the year's name, six numbers and the people of the year** (point 3478): their sprites large, each in a carved woodcut frame of the award's own (points 3482, 3549) with a comment in a bubble, the title and the statistic under it. **Eight awards, the full list** (points 3544, 3549, accepted 3552); each goes to whoever has the most:
+
+    | Award | The most | Only if |
+    |---|---|---|
+    | Best Fighter | damage dealt | |
+    | Best Worker | work done (total WP), in any building; mercs | |
+    | Best Thrall | work done, the same way; thralls | there is a thrall |
+    | Toughest | damage taken | |
+    | Quick Thinker | skill checks passed | |
+    | Rising Star | XP gained, all skills together | |
+    | Most Hurt | injuries | somebody was injured |
+    | Best Loaner | gold from being lent out | *Claude's:* somebody was lent out |
+
+    *Claude's:* they stand in this order, four a row; an award nobody earned is left out and the rest move up; the first four that are given also stand on the front page.
   - **The week's name stands in a woodcut of its season** (point 3474): blossoms, wheat, grapes, snowy branches.
 - **The same page is the company's chronicle** (points 3447, 3464): there is no other company history. A switch turns to every past year. It is opened from the old papers, where the Year in Review hangs once its year is over; while a year runs nothing hangs there (points 3512, 3523, 3540; [concept-art.md](concept-art.md) "Reading old papers").
 - The pictures and the working page: [concept-art.md](concept-art.md) section 5, [E-0722](../../experiments/E-0722-the-special-edition-for-v6-the-paper-of-the-year-s-first-wee/README.md).

@@ -2,11 +2,11 @@
 id: E-0726
 title: The newspaper list page for v6: where old papers are found and read
 date: 2026-12-28
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: research                 # sim | playtest | lab | judge | research
 question: What should the page look like where the player finds an old week's paper or a past year's special edition and reads it again?
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: The cellar where the papers are stored, a year on one screen in twelve slots with the stars on each paper; also accepted are the BREAKING stamp, two MUST events side by side, and eight people of the year in carved frames of their own.
+decisions: [D-1103]       # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -62,3 +62,4 @@ A Haiku look at the ink stamps: the word right in all six, no face or title cove
 
 ## Verdict
 
+All accepted (point 3552). Reading old papers is a cellar archive: one year on one screen, twelve slots, the stars of the week's highest event on each paper, the Year in Review at the left once the year is over and a carved empty board until then. Every MUST story carries a red BREAKING stamp; two at once stand side by side. The people of the year are eight awards, each in a carved frame of its own. Notes for the implementor: [concept-art.md](../../docs/design/concept-art.md) "Reading old papers" and "The special edition"; rules: [events.md](../../docs/design/events.md).
