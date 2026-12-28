@@ -362,7 +362,7 @@ Page: https://claude.ai/artifact/A1H4YWh59gqdZ5RGvZJ7Kj (`lands_page2.py`): the 
 
 ## The Beast Handler events (FT-167, D-1103 points 3369, 3374; 2026-12-28)
 
-36 events, four stories each (e5444 to e5479: 19 ★, 14 ★★, 2 ★★★, 1 ★★★★; 25 good, 11 bad), and one line of minor news for "a merc joins" (n0863). **Pilot page with 5 pictures and the plan of the other 31: https://claude.ai/artifact/9JmEAH82JZNNzEhdm3N1Zq (slug 43440258-80d0-4fae-828b-8f89fe189658). Accepted (point 3397: "the rest are good"; the polecat became the Muddy Dog); in the final list. The other 31 pictures are being drawn.**
+36 events, four stories each (e5444 to e5479: 19 ★, 14 ★★, 2 ★★★, 1 ★★★★; 25 good, 11 bad), and one line of minor news for "a merc joins" (n0863). **Pilot page with 5 pictures and the plan of the other 31: https://claude.ai/artifact/9JmEAH82JZNNzEhdm3N1Zq (slug 43440258-80d0-4fae-828b-8f89fe189658). Accepted (point 3397: "the rest are good"; the polecat became the Muddy Dog); in the final list. All 36 pictures are drawn (40 draws: four again, for a too young face, a man read as a woman, bare skin, a tiny magpie) and on the page; the 31 new ones wait for a look, then filing.**
 
 - **How:** `beast.py` (deal, plan, read, cards), `beast_join.py`, `beast_in.py gather` (hand mends in `table/beast/mends.json`) and `read`, `beast_new.py` (four new tries where a story is told already), `beast_art.py`, `beast_draw.sh`, `beast_look.sh`, `beast_ears.py` (ears and horns counted on enlarged crops), `beast_page.py`.
 - **The last readers:** 26 of the 144 were near a story of the older 5,425 events; 16 of them were replaced, the 10 milder ones stay (another merc, another animal, another end). Four more were swapped because two stories of one event were alike.
