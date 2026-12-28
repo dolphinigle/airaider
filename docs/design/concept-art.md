@@ -1180,6 +1180,7 @@ One loot card, two sizes, wherever the player sees loot (D-1103 points 2383, 238
 - **The homecoming, top to bottom** (pts 2570, 2574, FT-133):
   - **A paper card a merc, in the squad's order from left to right:** the wood carving in the rarity's colour (pt 2545), the portrait with the level, the name, the XP bar. The three cases: plain XP, "+38" and the part just gained brighter; a new level, a gold "Level 9", the bar begun again, the card glowing; held back by Morale, a red padlock with "29 / 32" (Morale now, Morale needed) and a full bar.
   - **The prizes** on large cards under them.
+  - **Behind them the Gate of the fort's tier with the country's own land through it, pulled back:** sizes and floor lines in [land-and-sky.md, "The Gate view"](land-and-sky.md#the-gate-view-the-squad-comes-home).
   - **The squad on the floor of the Gate's room, evenly apart over the whole width, the rightmost turned left to the others.** Their lines are speech bubbles that stay. "Continue" is small in the corner.
   - *Claude's, for the build:* the mercs walk in, then the XP cards fill one after the other as in v5 (`present/Homecoming.tsx`), then the prizes land. A squad of one or two keeps the same card size, centred.
   - **In the picture only:** Hesk is turned three quarters, in the game he plainly faces left; Maren laughs although she is held back.

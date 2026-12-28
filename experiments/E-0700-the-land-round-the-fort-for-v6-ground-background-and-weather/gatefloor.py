@@ -1,0 +1,5 @@
+"""python3 gatefloor.py <stills folder>   the four finished Gates in the Gate view (shots.mjs, VIEW=1, FLOOR = each Gate's own line): does the land meet the floor? asked cheaply"""
+import sys, glob; sys.path.insert(0, '.'); import look as K; from PIL import Image; from concurrent.futures import ThreadPoolExecutor as T
+q = 'A game screen: the inside of a fort gate, seen from the front; through the opening one looks out at the land. Short, one line each: 1 Where the floor ends and the land begins: any gap, sky, bare earth, black or straight strip between them? 2 Is the path in the middle of the opening and does it meet the floor? 3 Which can be seen: near ground, land further off, hills or mountains, sky? 4 Is any edge of the land picture itself visible? 5 Anything broken?'
+F = sorted(glob.glob(sys.argv[1] + '/out-*/tall_clear*.png'))
+with T(4) as x: [print('==', '/'.join(f.split('/')[-2:]), r[:700].replace('\n', ' '), '\n') for f, r in zip(F, x.map(lambda f: K.L.ask([Image.open(f).convert('RGB')], q), F))]
