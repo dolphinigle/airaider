@@ -33,13 +33,13 @@ for g in('woman','man'):
         w=[i for i in R if f'-{g}/' in i and ('/thrall-' in i)==(k=='thrall')]; a=collections.Counter(R[i]['body'] for i in w); n=collections.Counter(new.get(i,R[i]['body']) for i in w); cnt[g,k]=(len(w),a,n); assert sum(n.values())==len(w)
         print(g,k,len(w),{b:(a[b],n[b],round(100*n[b]/len(w),1)) for b in ORD[g] if a[b] or n[b]})
 pc=lambda x,t:f'{100*x/t:.1f}%'
-MORE={}; EX=dict(woman=dict(toned=['orc-woman/two-handed-heavy-1'],muscular=['southerner-woman/intimidation-6']),man={}); r=random.Random(11); SK=('revealing','skimpy','skintight','body-hugging')
+MORE={}; EX=dict(woman=dict(mature=['southerner-woman/crafting-5','orc-woman/polearm-1'],toned=['orc-woman/two-handed-heavy-1'],muscular=['southerner-woman/intimidation-6','catkin-woman/athletics-4']),man=dict(bara=['wolfkin-man/two-handed-heavy-5'],musclegut=['northerner-man/athletics-5','orc-man/smithing-5'],bear=['southerner-man/mining-3','northerner-man/crafting-1'])); r=random.Random(11); SK=('revealing','skimpy','skintight','body-hugging')
 for g,T in(('woman',WO),('man',MO)):
     for b,*_ in T:
         c=[i for i in R if f'-{g}/' in i and '/thrall-' not in i and new.get(i,R[i]['body'])==b and splash(i) and any(s in str(R[i].get('clothingFamily')) for s in SK)]
         if b=='mature' and g=='woman': c=[i for i in c if look(i)=='MATURE'] or [i for i in R if '-woman/' in i and new[i]=='mature' and look(i)=='MATURE']
         if b in('toned','muscular') and g=='woman': c=[i for i in c if build(i)==b.upper() and os.path.exists(f'raw/toned2/{nm(i)}.txt') and 'COVERED' not in open(f'raw/toned2/{nm(i)}.txt').read()]; MORE[b]=c
-        r.shuffle(c); e=EX[g].get(b,[]); e=[i for i in e if new.get(i)==b]
+        r.shuffle(c); e=EX[g].get(b,[]); e=[i for i in e if new.get(i,R[i]['body'])==b]
         for i in c:
             if len(e)<2 and i not in e and i.split('-')[0] not in [j.split('-')[0] for j in e]: e.append(i)
         EX[g][b]=e
@@ -99,6 +99,6 @@ Rules that stay in [unit-art.md](unit-art.md): the mix by race, body hair, the b
 
 Nobody is added: people already drawn change their label (`women-bodies.json` in E-0710). How each was found: Mature by the written description (`mature.json`), Toned and Muscular by the splash, beside two women the designer named (the Desert pit brawler is Muscular, the Orc great-cleaver berserker is Toned; Toned when clothes hide it), Plump all the old Thick, Thick by the written description; their pictures were drawn from "a curvy hourglass build", so they must be drawn again to look it.
 
-**NIKKE for comparison** ([E-0048](../../experiments/E-0048-archetype-and-body-type-census-of-live-a-hero-and-nikke/README.md), 179 women): curvy 38%, slender 29%, voluptuous 23%, athletic 8% (by their descriptions lean and toned, not muscular), thick 1%. It did not count mature, plump or muscular women.
+**NIKKE for comparison** ([E-0048](../../experiments/E-0048-archetype-and-body-type-census-of-live-a-hero-and-nikke/README.md), 179 women): curvy 38%, slender 29%, voluptuous 23%, athletic 8% (by their descriptions lean and toned, not muscular), thick 1%. Plump was looked for (as "soft") and found on nobody. Mature and muscular women had no group of their own.
 '''
 open('../../docs/design/body-types.md','w').write(doc); print({g:{b:[R[i]['name'] for i in e] for b,e in EX[g].items()} for g in EX})
