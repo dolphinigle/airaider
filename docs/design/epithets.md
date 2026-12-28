@@ -1,5 +1,7 @@
 # Epithets (v6): the core document
 
+**OPEN AGAIN (2026-12-28, D-1103 point 3328): the designer wants about 100, and they are also the hard achievements ("have a merc get the xxx epithet").** The 18 below stand; 107 new ideas wait for picks: [E-0718](../../experiments/E-0718-a-hundred-epithets-for-v6-the-hard-achievements-what-exists-/README.md).
+
 **FINAL (2026-12-28, D-1103 point 3283, the designer: "record and finalize the list of epithets so i can give it to the event writer").** 18 deeds. To look at: https://claude.ai/artifact/A2eDGR7ftwvQq5c3vvUZsP. How the list came about: E-0712. v5 keeps its own ([mercs.md](mercs.md) "Epithets").
 
 An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the designer), because the first of each kind in a playthrough fires an event (FT-150), is news in the week's paper, and counts for the Guild Hall's bonus (FT-149).

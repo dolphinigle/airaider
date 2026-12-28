@@ -1,0 +1,31 @@
+---
+id: E-0718
+title: A hundred epithets for v6, the hard achievements: what exists and many new ones
+date: 2026-12-28
+status: running           # planned | running | done | abandoned
+type: research            # sim | playtest | lab | judge | research
+question: Which about 80 more deeds earn an epithet, now that epithets are also the game's hard achievements?
+verdict:                  # one line, filled in when done: the answer
+decisions: [D-1103]       # decisions it led to or proposed, e.g. [D-0005]
+commit:                   # the commit or tag of the code it ran on, if any
+---
+
+## Question
+
+D-1103 point 3328. The pilot events were "very, very good" (point 3320), so the designer wants more epithets, around 100; each is also a hard achievement: "have a merc get the xxx epithet".
+
+## Setup
+
+Page: https://claude.ai/artifact/CM8Rj57DeyKxCC9gM7qUzH (slug `5be3fa2e-fc05-40ad-8781-e29e33ce92e6`), three tabs: new ideas, the 18 agreed, the 77 turned down before. A tap picks one, a button copies the picks. `page.py <out>` builds it from `table/new.py`, epithets.md and achievement-ideas.md.
+
+## Result
+
+**Round 1, waits for the designer:** 107 new deeds in ten groups, all *Claude's draft*. What was accepted in E-0712 was one big win in spite of who somebody is, or loud luck; counters, work records and love by itself were turned down. So the lens here is **who they are against what they beat**: a work skill against a kind of enemy (17), a personality or body trait (25), a people (11), an old life (6), a fighting style (7), against the odds (14), luck and embarrassment (9), thralls (8), for somebody else, always in a fight (5), the long road (5).
+
+Rules read for it: boss types and their looks (enemy-types.md), traits, backgrounds, injuries (mercs.md), the elite Undying (rises once), Gate and Wound checks (quests.md), a recruit waits three weeks, a squad always has a merc in it.
+
+*Claude's defaults, not asked yet:* the working name becomes the achievement's name, the person's real nickname stays written for them; the workers' group counts on Hard too, everything else on Nightmare; each is once a game; a deed that earns two epithets gives both, one a week, the rarest first.
+
+## Next
+
+The picks; then epithets.md, the Guild Hall's bonus (full at 10 today), the names with the AI off, and the events (FT-163).
