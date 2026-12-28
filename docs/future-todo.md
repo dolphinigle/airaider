@@ -1284,6 +1284,7 @@ The designer, verbatim: "the first time you get an epithet of a kind an event sh
 
 - **The event:** the first time in a playthrough that anyone earns an epithet of a kind, an event fires, with its picture and story. It is the same moment the kind starts to count for the Guild Hall's bonus (FT-149).
 - **The news:** the epithet is in the week's newspaper. Point 2005 already asks for small news "per type of epithet or several variations"; that covers the later ones of a kind too *(Claude's reading)*.
+- **They are designed (point 3283): write from [epithets.md](design/epithets.md) "For the event writer".**
 - **After the new epithets are designed:** the list of kinds sets how many events are written and drawn. Point 2005 has the news' variations.
 - **A changed ruling:** an epithet was taken off the events' triggers before ([events.md](design/events.md), "Removed from the triggers"); it comes back for the first of a kind only.
 - **To settle:** whether the event gives anything or only celebrates.
@@ -1357,7 +1358,7 @@ The designer: "we are adding a new biome: Wasteland." What a land has in v6, to 
 
 ## FT-159: v6: design the epithets
 
-**Status:** the list is settled, 18 deeds ([epithets.md](design/epithets.md), points 3280, 3281); the designer picks how many offline names (521,504 or 81,106); then how often each comes, the names, the events (FT-150) ([E-0712](../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md)), v6 · **Reported:** 2026-12-28
+**Status:** the list is settled, 18 deeds ([epithets.md](design/epithets.md), points 3280, 3281); final (point 3283); left: the cheapest way to write the 521,504 offline names, how often each comes, the events (FT-150) ([E-0712](../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md)), v6 · **Reported:** 2026-12-28
 
 The designer, verbatim: "add todo for design for v6: epithets".
 
