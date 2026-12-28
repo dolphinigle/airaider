@@ -1,0 +1,6 @@
+"""python3 evenrows.py <front.webp> <deep.webp> <from> <to>   a dark rim along the foot of the land's picture shows as a dark band where the deep ground begins (the Forest, round 43): between these rows (picture units) every row's brightness is brought onto the straight line from the light above to the light below; both pieces are saved"""
+import sys, numpy as np; from PIL import Image; from scipy import ndimage as N
+ff, fd, y0, y1 = sys.argv[1], sys.argv[2], float(sys.argv[3]), float(sys.argv[4]); F = np.asarray(Image.open(ff).convert('RGBA'), float); D = np.asarray(Image.open(fd).convert('RGB'), float); s = 2332/D.shape[1]; sm = lambda z: N.gaussian_filter1d(z.mean((1, 2)), 4/s)
+ys = 852+np.arange(len(D))*s; g = sm(D); at = lambda y: g[np.abs(ys-y) < 8].mean(); a, b = at(y0), at(y1); want = a+(b-a)*np.clip((ys-y0)/(y1-y0), 0, 1); k = np.where((ys > y0) & (ys < y1), np.clip(want/np.maximum(g, 3), .8, 3.6), 1); k = N.gaussian_filter1d(k, 2/s)
+D2 = (D*k[:, None, None]).clip(0, 255); print('light above', round(a), 'below', round(b), 'strongest lift', k.max().round(2)); Image.fromarray(D2.astype('uint8')).save(fd, quality=94, method=4)
+sf = 2332/F.shape[1]; yf = np.arange(len(F))*sf; kf = np.interp(yf, ys, k, left=1); F[..., :3] = (F[..., :3]*kf[:, None, None]).clip(0, 255); Image.fromarray(F.astype('uint8')).save(ff, quality=94, method=4)
