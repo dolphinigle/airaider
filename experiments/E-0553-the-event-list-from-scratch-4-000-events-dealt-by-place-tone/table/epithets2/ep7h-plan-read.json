@@ -1,0 +1,42 @@
+[
+ {
+  "id": "ep-fickle-thrall-4",
+  "fault": "The honey cake the story turns on is nowhere in the plan, so the picture may show only two people at a kitchen table.",
+  "set": {
+   "people": [
+    [
+     "Marisol, a delighted thrall of 45 in a plain worn dress and an iron collar, reaching for the cake",
+     "southerner",
+     "woman",
+     "plump",
+     ""
+    ],
+    [
+     "a merc of 38 in a simple linen shirt, holding out a big piece of honey cake on a plate",
+     "orc",
+     "man",
+     "beefy",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-zealous-merc-4",
+  "fault": "She faces the wall over the door as she carves, so a view from below up the ladder shows her back and hides her proud face and the carving. A low door also does not need her high on a ladder.",
+  "set": {
+   "place": "a tall oak door in a plain stone passage of the fort, a ladder against the wall beside it, a freshly carved prayer over the door",
+   "view": "from the side, slightly low, her face in profile beside the carving"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-elf-thrall-4",
+  "fault": "The road is called empty, but the story needs dust on it from the mercs coming home, so she would be pointing at nothing.",
+  "set": {
+   "place": "the top of the fort's wall above a long road, a cloud of dust with tiny riders in it far away"
+  },
+  "serious": 4
+ }
+]

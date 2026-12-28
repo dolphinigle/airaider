@@ -30,8 +30,22 @@ def prompt2(L):
     s[1] += ' Drawn in exactly the style of the attached pictures.'; s[2] = ' '.join(f'{a}: {x[1]}.' for a, x in zip(w, L)); s[3] = s[3].replace('no badges,', 'no badges, no round discs behind the objects,'); return '\n\n'.join(s)
 # accepted (D-1103 point 2714): which drawing each faction flies
 FINAL = {n: n for n in M} | {'Eastern Empire': 'Eastern Empire gold', 'Elven Woods': 'Elven Woods first', 'Catfolk Bazaar': 'Catfolk Bazaar first', 'Orc Horde': 'tusk'}
+# redrawn in this same style and chosen 2026-12-28 (E-0725, D-1103 point 3550): name: (its picture in E-0725's raw/marks, cloth)
+NEW = {'Eastern Empire': ('empire', '#af3328'), 'Wolfkin Tribes': ('tribes', '#775441'), 'Elven Woods': ('woods', '#deebc8'), 'Dragon Throne': ('throne', '#2c2828'), 'Orc Horde': ('horde', '#1e4a2c')}
+FINAL |= {n: n + ' 2' for n in NEW}
 INK = (42, 28, 20)
 def rgb(h): return tuple(int(h[i:i + 2], 16) for i in (1, 3, 5))
+def cut_new(n):
+    import glob
+    import numpy as np
+    from PIL import Image, ImageDraw
+    k, cloth = NEW[n]; b = Image.open(glob.glob('../E-0725-*/raw/marks/')[0] + k + '.png').convert('RGBA'); b = b.crop(b.split()[3].point(lambda v: 255 if v > 76 else 0).getbbox()); key = n.lower().replace(' ', '-') + '-2'
+    r = 512 * .96 / max(b.size); q = b.resize((round(b.width * r), round(b.height * r)), Image.LANCZOS); a = Image.new('RGBA', (512, 512)); a.alpha_composite(q, ((512 - q.width) // 2, (512 - q.height) // 2)); a.save(f'raw/marks/full-mark-{key}.webp', lossless=True); emblem(b, cloth, key); return key, b.size
+def emblem(b, cloth, key):
+    import numpy as np
+    from PIL import Image, ImageDraw
+    Z = 2048; d = Image.new('RGBA', (Z, Z)); g = ImageDraw.Draw(d); g.ellipse((24, 24, Z - 24, Z - 24), fill=INK); g.ellipse((84, 84, Z - 84, Z - 84), fill=rgb(cloth)); d = d.resize((512, 512), Image.LANCZOS)
+    al = np.asarray(b)[..., 3] > 80; yy, xx = np.where(al); cy, cx = (yy.min() + yy.max()) / 2, (xx.min() + xx.max()) / 2; r = 256 * .8 / np.hypot(yy - cy, xx - cx).max(); e = b.resize((round(b.width * r), round(b.height * r)), Image.LANCZOS); d.alpha_composite(e, (round(256 - cx * r), round(256 - cy * r))); d.save(f'raw/marks/full-emblem-{key}.webp', lossless=True)
 def cut(name):
     import numpy as np
     from PIL import Image, ImageDraw, ImageFilter
@@ -42,8 +56,7 @@ def cut(name):
     for j, (y, x) in enumerate(nd.center_of_mass(A > .3, lab, range(1, m + 1)), 1): own[j] = (int(y * 2 / H) * 2 + int(x * 2 / W) == n) and (A[lab == j] > .3).sum() > 60
     p[..., 3] = p[..., 3] * own[lab]; ys, xs = np.where(p[..., 3] > 76); b = Image.fromarray(p).crop((xs.min(), ys.min(), xs.max() + 1, ys.max() + 1)); key = name.lower().replace(' ', '-')
     r = 512 * .96 / max(b.size); q = b.resize((round(b.width * r), round(b.height * r)), Image.LANCZOS); a = Image.new('RGBA', (512, 512)); a.alpha_composite(q, ((512 - q.width) // 2, (512 - q.height) // 2)); a.save(f'raw/marks/full-mark-{key}.webp', lossless=True)
-    Z = 2048; d = Image.new('RGBA', (Z, Z)); g = ImageDraw.Draw(d); g.ellipse((24, 24, Z - 24, Z - 24), fill=INK); g.ellipse((84, 84, Z - 84, Z - 84), fill=rgb(cloth)); d = d.resize((512, 512), Image.LANCZOS)
-    al = np.asarray(b)[..., 3] > 80; yy, xx = np.where(al); cy, cx = (yy.min() + yy.max()) / 2, (xx.min() + xx.max()) / 2; r = 256 * .8 / np.hypot(yy - cy, xx - cx).max(); e = b.resize((round(b.width * r), round(b.height * r)), Image.LANCZOS); d.alpha_composite(e, (round(256 - cx * r), round(256 - cy * r))); d.save(f'raw/marks/full-emblem-{key}.webp', lossless=True)
+    emblem(b, cloth, key)
     return key, b.size
 if __name__ == '__main__':
     V = list(M.values())
@@ -51,6 +64,7 @@ if __name__ == '__main__':
     elif sys.argv[1] == 'final':
         from PIL import Image, ImageFilter
         k = lambda n: n.lower().replace(' ', '-')
+        [print(n, cut_new(n)) for n in NEW]
         for n, m in FINAL.items():
             for w in ('mark', 'emblem'):
                 q = Image.open(f'raw/marks/full-{w}-{k(m)}.webp').convert('RGBA').resize((384, 384), Image.LANCZOS); f = f'raw/cut/fac-{w}-{k(n)}-full'; q.save(f + '.webp', quality=95)

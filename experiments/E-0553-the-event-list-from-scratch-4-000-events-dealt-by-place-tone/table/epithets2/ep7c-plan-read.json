@@ -1,0 +1,155 @@
+[
+ {
+  "id": "ep-even-the-dog-likes-them-merc-4",
+  "fault": "A close view on her face alone would crop out the merc telling the story, so nothing shows why she blushes.",
+  "set": {
+   "view": "medium close, across the table, her blushing face nearest and clear, the merc telling the story beside her, his face also visible"
+  },
+  "serious": 2
+ },
+ {
+  "id": "ep-follow-me-im-honest-thrall-4",
+  "fault": "She is still telling the story while the merc in front is already clapping; the story has the clapping after the end, so two moments are mixed.",
+  "set": {
+   "people": [
+    [
+     "Amara, the thrall, 42, plain worn clothes and an iron collar, telling the story with lifted hands",
+     "southerner",
+     "woman",
+     "voluptuous",
+     ""
+    ],
+    [
+     "a merc on the nearest bench, 36, leaning forward, listening wide-eyed, his hands still on his knees",
+     "westerner",
+     "man",
+     "chubby",
+     ""
+    ]
+   ]
+  },
+  "serious": 2
+ },
+ {
+  "id": "ep-the-deserter-thrall-4",
+  "fault": "Four mercs carry the shield in the story, but only two bearers are planned, so the shield would look badly held or the count would be wrong.",
+  "set": {
+   "people": [
+    [
+     "Suyin, the thrall, 39, plain worn clothes and an iron collar, sitting high on the great round shield, one fist raised",
+     "easterner",
+     "woman",
+     "athletic",
+     ""
+    ],
+    [
+     "the biggest merc, 40, underneath at the front left, the shield's rim on his shoulder",
+     "dragonkin",
+     "man",
+     "muscular",
+     "crocodile, deep blue-green scales, a cream belly, a heavy ridged tail"
+    ],
+    [
+     "the second merc bearer, 35, underneath at the front right, the shield's rim on his shoulder",
+     "orc",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "the third merc bearer, 37, underneath at the back left, the shield's rim on his shoulder",
+     "northerner",
+     "man",
+     "burly",
+     ""
+    ],
+    [
+     "the fourth merc bearer, 33, underneath at the back right, the shield's rim on her shoulder",
+     "southerner",
+     "woman",
+     "muscular",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-life-sentence-thrall-3",
+  "fault": "He cannot hand out apples with both arms full; the painter gets two poses that clash.",
+  "set": {
+   "people": [
+    [
+     "Tariq, the thrall, 46, plain worn clothes and an iron collar, standing at the cart, a heap of apples held in one arm, holding out an apple to the crowd with his other hand, smiling",
+     "southerner",
+     "man",
+     "burly",
+     ""
+    ],
+    [
+     "the apple seller, 36, in an apron, laughing beside her cart",
+     "wolfkin",
+     "woman",
+     "thick",
+     "fox, long red hair"
+    ]
+   ]
+  },
+  "serious": 2
+ },
+ {
+  "id": "ep-same-old-gang-thrall-4",
+  "fault": "Seen from above on the wall, the two fighters would be small and mostly the tops of their heads, so the mock fight and the faces are lost.",
+  "set": {
+   "view": "medium, from the front row of hay bales, both fighters full figure and large, their faces clear, the crowd behind them"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-nobody-hunts-better-merc-4",
+  "fault": "Her arms are crossed while her brother holds up her arm as the winner; both cannot be drawn.",
+  "set": {
+   "people": [
+    [
+     "Saelwen, the merc, looks about 30, in hunter's green, one arm held up high by her brother, her other hand on her hip, a glad victorious smile",
+     "elf",
+     "woman",
+     "muscular",
+     ""
+    ],
+    [
+     "her brother, looks about 32, a hunter with the same features and hair, in a travel cloak, holding up her arm as the winner",
+     "elf",
+     "man",
+     "lean",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "ep-nobody-hunts-better-thrall-4",
+  "fault": "They are seen from the front with the fort's towers beyond the trees behind them, so they seem to walk away from home, not carry the deer home.",
+  "set": {
+   "place": "a mossy woodland path leading home, deep forest behind them"
+  },
+  "serious": 2
+ },
+ {
+  "id": "ep-bad-dog-thrall-3",
+  "fault": "A wide view of the pasture and hills would make the two people small and the gift of the coat, which the story turns on, tiny.",
+  "set": {
+   "view": "medium, from the front, the two and the wool coat large, the sheep and hills behind them"
+  },
+  "serious": 2
+ },
+ {
+  "id": "ep-mud-on-the-carpet-merc-4",
+  "fault": "A wide view from a quarry ledge would make Maren and the foreman tiny, and his proud announcement would be lost.",
+  "set": {
+   "view": "medium, from the front at ground level, Maren and the foreman large with clear faces, the workers with their tools down behind them"
+  },
+  "serious": 3
+ }
+]

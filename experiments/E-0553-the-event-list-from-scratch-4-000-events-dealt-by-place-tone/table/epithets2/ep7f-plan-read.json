@@ -1,0 +1,167 @@
+[
+ {
+  "id": "ep-ranged-merc-4",
+  "fault": "The target across the valley, which the story turns on, is not in the plan, and a view along the wall may leave it out.",
+  "set": {
+   "place": "the top of a fort wall above a green valley, a big bright round target clearly visible on the far slope",
+   "view": "from the side, her face in profile, the valley and the far target open beyond her"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-ranged-thrall-3",
+  "fault": "The far target is missing, so nothing shows that the cakes were won by hitting from afar.",
+  "set": {
+   "place": "a baker's stall at a village fair, a round target full of hits standing at the far end of the green, clearly visible"
+  },
+  "serious": 2
+ },
+ {
+  "id": "ep-magic-merc-3",
+  "fault": "A close view on the two faces can cut off the great spell in his hands, the only sign of his mastery.",
+  "set": {
+   "view": "medium close, both faces lit by the spell glowing between them"
+  },
+  "serious": 2
+ },
+ {
+  "id": "ep-spirit-merc-4",
+  "fault": "A still picture cannot show that a hand has stopped shaking, and the arrow in the target, which proves it, is not in the plan.",
+  "set": {
+   "place": "a grassy archery range outside a fort wall, a round target close beside them with one arrow in its middle",
+   "view": "medium, the steady hand in front, both faces and the target with the arrow clear"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-athletics-merc-4",
+  "fault": "\"Catching the thief by the collar\" can make the painter put an iron collar on the thief, who is not a thrall.",
+  "set": {
+   "people": [
+    [
+     "Safira, the runner, 31, at full speed, grabbing the thief by the back of his shirt",
+     "catfolk",
+     "woman",
+     "athletic",
+     "leopard, blonde ponytail"
+    ],
+    [
+     "the thief, 29, purse in hand",
+     "northerner",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "the old merchant, 60, farther back, his arms raised in joy",
+     "southerner",
+     "man",
+     "chubby",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-artistry-thrall-4",
+  "fault": "Seen from the lane looking up, the shy merc and the fiddler may both have their backs to us, and his face matters most.",
+  "set": {
+   "view": "from the side, low in the lane, the fiddler's and the merc's faces in profile, the sweetheart clear in the window just above"
+  },
+  "serious": 2
+ },
+ {
+  "id": "ep-negotiation-merc-3",
+  "fault": "The groom is missing, and the bride holds both of {A}'s hands, so {A} looks like the man she is marrying.",
+  "set": {
+   "people": [
+    [
+     "Lethian, the master talker, looking thirty, in plain good clothes, a wedding guest",
+     "elf",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "the bride, 28, in a wedding dress and flower crown, one arm linked with her groom's, her free hand clasping Lethian's in thanks",
+     "westerner",
+     "woman",
+     "curvy",
+     ""
+    ],
+    [
+     "the groom, 30, in wedding clothes with a flower crown, close at the bride's side",
+     "northerner",
+     "man",
+     "athletic",
+     ""
+    ],
+    [
+     "her father, 55, smiling behind the couple",
+     "westerner",
+     "man",
+     "burly",
+     ""
+    ]
+   ],
+   "view": "medium, the bride in the middle, all four faces clear"
+  },
+  "serious": 4
+ },
+ {
+  "id": "ep-leadership-merc-4",
+  "fault": "Seen from below up the road, the commander and the merc setting off may be walking away from us, with their faces hidden.",
+  "set": {
+   "view": "low, from the road ahead of them, both faces toward us, the pass rising behind"
+  },
+  "serious": 2
+ },
+ {
+  "id": "ep-intimidation-merc-3",
+  "fault": "The thieves, frightened into bringing the cows back, are missing, so the picture shows only a hug among cows and not {A}'s skill.",
+  "set": {
+   "people": [
+    [
+     "Fenrik, the fearsome merc, 45, scarred and softly smiling",
+     "wolfkin",
+     "man",
+     "beefy",
+     "black wolf"
+    ],
+    [
+     "the farmer, 35, hugging him",
+     "catfolk",
+     "woman",
+     "plump",
+     "cat, messy brown hair"
+    ],
+    [
+     "a cattle thief, 30, a little farther back, meekly driving the last cow through the gate with a nervous look at Fenrik",
+     "northerner",
+     "man",
+     "lean",
+     ""
+    ]
+   ],
+   "view": "medium, the hug in front, cows around them, the thief clear at the gate"
+  },
+  "serious": 2
+ },
+ {
+  "id": "ep-intimidation-thrall-3",
+  "fault": "A close view on his stare cuts out the woman behind him and the guest backing away, so the story is lost.",
+  "set": {
+   "view": "medium, from the side, his steady stare in the middle, the guest backing away on one side, the woman safe behind him on the other"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-lore-merc-4",
+  "fault": "A view from above shows mostly the tops of the two heads and hides their faces.",
+  "set": {
+   "view": "from the side, slightly above the table, both faces and the whole board clear"
+  },
+  "serious": 2
+ }
+]

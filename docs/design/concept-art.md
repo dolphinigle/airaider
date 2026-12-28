@@ -33,6 +33,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | Screens: Morale and Terror, on paper | `screens/mood-1-morale.jpg`, `mood-2-terror.jpg`; with tiers V and VI `mood-3-*`, `mood-4-*` (4) | pts 2555, 2650 (pts 2495, 2526, 2544, 2548, 2552) | [E-0667](../../experiments/E-0667-morale-and-terror-screens-for-v6-first-concept-pictures/README.md) | [Morale and Terror](https://claude.ai/artifact/JxHrWgfgreqRKdfMoDPQmd) |
 | **Screens: a building on paper, the new interface of the production buildings (5)** | `screens/building-1-farm.jpg`, `building-2-farm-upgrades*.jpg`, `building-3-smithy*.jpg` | pts 2649, 2656 (pts 2633-2643) | [E-0675](../../experiments/E-0675-the-production-building-screens-on-paper-concept-art-for-v6/README.md) | [Production buildings on paper](https://claude.ai/artifact/CMWHd7V4Efbg74k4gDsgqP) |
 | **Screens: the top bar of every screen; the Embassy with the factions, on paper (4)** | `screens/top-bar.jpg`, `building-13-embassy*.jpg` | pt 2715 (pts 2619, 2656-2711) | [E-0673](../../experiments/E-0673-the-factions-screen-and-the-nine-factions-concept-art-for-v6/README.md) | Factions concept art https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx |
+| **The nine factions: each one's home (9), and the nine marks** | `factions/home-<faction>.jpg` (9), `factions/marks.png` | pts 3550, 3567 (pts 3499-3563) | [E-0725](../../experiments/E-0725-faction-envoys-and-leaders-for-v6-who-they-are-then-their-pi/README.md) | Faction homes and envoys https://claude.ai/artifact/KkZK1m6Vbti9WNJEDLwcti; notes below |
 | **Screens: the inside of every other building, on paper (18). THE CORE CONCEPT ART for the inside of buildings,** with the production buildings and the Embassy above | `screens/building-4..12-*.jpg`, `-14..17-*.jpg` | pts 2736, 2743, 2750 (pts 2728, 2745, 2746, 2749) | [E-0678](../../experiments/E-0678-the-inside-building-screens-in-the-paper-frame-the-tavern-fi/README.md); the contents: [E-0642](../../experiments/E-0642-building-screen-for-v6-several-layouts-as-a-clickable-mock-a/README.md) | [Inside the buildings](https://claude.ai/artifact/QhN3CKJTHWHBNWGqUVxEfh), clickable |
 | **Screens: the Market, a menu of its own (9)** | `screens/market-1..8-*.jpg`, `building-18-market.jpg` | pts 2762, 2856, 2863 (pts 2756-2761) | [E-0679](../../experiments/E-0679-the-market-as-a-menu-of-its-own-all-its-goods-on-one-sheet-c/README.md) | [The Market menu](https://claude.ai/artifact/57x6z33Vq1xrbthcs5RWqg) |
 | The units' rooms and cells, one a race and gender (6 sheets) | `screens/rooms-1..3.jpg`, `screens/cells-1..3.jpg` | pt 2210 (pt 2204) | [E-0642](../../experiments/E-0642-building-screen-for-v6-several-layouts-as-a-clickable-mock-a/README.md) round 14 | used in the Dormitory and the Prison |
@@ -452,6 +453,23 @@ Of 1920 x 1080:
 - What the company does not have yet is left out (no Terror, Control or captives before the first thrall); the few things then stand together at the left, only the settings at the right.
 - *Open:* what stands in the leaf's place in winter, spring and summer (the mural was refused, point 2705).
 
+### The nine factions' homes and marks
+
+**Accepted (D-1103 points 3550, 3567).** The background of a faction's screen, 1536 x 1024. How each people builds (walls, roofs, details, landmark, layout, light): the cards of [factions.artifact.html](factions.artifact.html). Rules: the whole city and its landmark at first glance, each from its own angle, its own people in it, pretty first; painted again from scratch, never edited; a mark appears only where it is pretty, keeps its shape and takes a colour that fits.
+
+| Picture | Shows |
+|---|---|
+| ![Western Kingdom](../img/concept-art/factions/home-western-kingdom.jpg) `factions/home-western-kingdom.jpg` | Western Kingdom: the white castle over its blue slate city, from above the near roofs |
+| ![Northern Jarldom](../img/concept-art/factions/home-northern-jarldom.jpg) `factions/home-northern-jarldom.jpg` | Northern Jarldom: the timber hall over the fjord, from the water; the axes painted and carved, no flags on ships |
+| ![Eastern Empire](../img/concept-art/factions/home-eastern-empire.jpg) `factions/home-eastern-empire.jpg` | Eastern Empire: the crimson palace at sunset, from the sky; no flags |
+| ![Southern Isles](../img/concept-art/factions/home-southern-isles.jpg) `factions/home-southern-isles.jpg` | Southern Isles: white houses and turquoise domes over the harbour, from a palace terrace |
+| ![Wolfkin Tribes](../img/concept-art/factions/home-wolfkin-tribes.jpg) `factions/home-wolfkin-tribes.jpg` | Wolfkin Tribes: the village climbing into the giant pines, from its market street |
+| ![Catfolk Bazaar](../img/concept-art/factions/home-catfolk-bazaar.jpg) `factions/home-catfolk-bazaar.jpg` | Catfolk Bazaar: the golden dome by the oasis lake, from a high rooftop |
+| ![Elven Woods](../img/concept-art/factions/home-elven-woods.jpg) `factions/home-elven-woods.jpg` | Elven Woods: pale towers grown from giant trees over the lake |
+| ![Dragon Throne](../img/concept-art/factions/home-dragon-throne.jpg) `factions/home-dragon-throne.jpg` | Dragon Throne: the great stairs between stone dragons, a lone warlord, a dragon in the sky |
+| ![Orc Horde](../img/concept-art/factions/home-orc-horde.jpg) `factions/home-orc-horde.jpg` | Orc Horde: the war camp, its thrall market and the tusked hall, from the gate |
+| ![The marks](../img/concept-art/factions/marks.png) `factions/marks.png` | The nine marks, alone and on their colour, in the order above |
+
 ### The Embassy, with the factions
 
 **Accepted (D-1103 point 2715; points 2619, 2656 to 2707):** "embassyg ood too". One screen for both, in the buildings' frame. The working screen: [the page](https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx); code [E-0673](../../experiments/E-0673-the-factions-screen-and-the-nine-factions-concept-art-for-v6/README.md) `mock/play/embassy.html` (`#<faction>`, `#ups-c-<tier>`).
@@ -466,7 +484,7 @@ Of 1920 x 1080:
 - **Press one:** only that pennant opens long, with the name, the favour, and how the change comes about: work done and decay, beside the net. **In the game it unfurls like a flag** (point 2670). The room's picture turns into that people's, with Back.
 - **Its details stand at the bottom right of the great sheet,** few and clean: the steps of favour and what each gives.
 - **The tiles are wagons of gifts,** each with its faction's round seal; press or drag to give a wagon to a faction. No Auto here (point 2670).
-- **Colours of the nine:** [ui-language.md](ui-language.md) (final, point 2692). The marks are the icon maker's, accepted (point 2714).
+- **Colours of the nine:** [ui-language.md](ui-language.md) (final, point 2692). The marks: four of point 2714, five drawn anew (point 3550); this screen's pictures still show the old five.
 
 ### The building tree and a building finished: notes for the v6 implementor
 

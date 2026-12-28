@@ -1,0 +1,145 @@
+[
+ {
+  "id": "ep-started-badly-merc-4",
+  "fault": "Both others were knocked out and both name her, but only one hurt squadmate is shown; the people behind look like unhurt strangers.",
+  "set": {
+   "people": [
+    [
+     "Runa, the merc, 36, in travel gear, smiling modestly",
+     "wolfkin",
+     "woman",
+     "muscular",
+     "wolf, long white hair"
+    ],
+    [
+     "the steward, looks about 30, writing in the book with a big quill",
+     "elf",
+     "man",
+     "slender",
+     ""
+    ],
+    [
+     "a squadmate, 40, clean bandage round his head, pointing at her",
+     "orc",
+     "man",
+     "burly",
+     ""
+    ],
+    [
+     "the other squadmate, 33, arm in a clean sling, nodding toward her",
+     "southerner",
+     "woman",
+     "lean",
+     ""
+    ]
+   ],
+   "behind": "nobody",
+   "others": []
+  },
+  "serious": 2
+ },
+ {
+  "id": "ep-started-badly-thrall-3",
+  "fault": "The husband he brought back, the reason for her thanks, is missing from the picture.",
+  "set": {
+   "people": [
+    [
+     "Gorrak, the thrall, 42, iron collar, plain worn clothes",
+     "orc",
+     "man",
+     "beefy",
+     ""
+    ],
+    [
+     "the merc's wife, 35, holding both his hands, happy tears",
+     "westerner",
+     "woman",
+     "plump",
+     ""
+    ],
+    [
+     "her husband, the merc, 38, clean bandage round his head, standing close behind her, smiling gratefully at the thrall",
+     "northerner",
+     "man",
+     "lean",
+     ""
+    ]
+   ],
+   "view": "medium, from the side, all three faces visible"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-patchwork-thrall-3",
+  "fault": "A wide view from the riverbank makes both people tiny, and the bridge wall would hide the merc on foot, so his wounds, his collar and her walking beside him are lost.",
+  "set": {
+   "view": "medium, on the bridge, from the front and a little to the side, rider, horse and walking merc large, both faces clear"
+  },
+  "serious": 4
+ },
+ {
+  "id": "ep-the-hard-way-merc-4",
+  "fault": "She rides in toward the gate with her face to us, so the gate must be on our side; as planned, the painter may put it behind her, as if she were leaving, and the wide view makes her small.",
+  "set": {
+   "view": "from just inside the open gate, its arch framing the picture, she rides toward us, large in the middle, her face clear"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-the-show-off-merc-3",
+  "fault": "The view is garbled: 'over his shoulder height from the side' could be read as over his shoulder, which hides his touched face.",
+  "set": {
+   "view": "close, from the side at shoulder height, the shield tilted so that its painted inside is large and both faces are clear"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-never-sat-down-merc-4",
+  "fault": "From beside the pillows we look past her toward the captain, so her delighted face would be seen from behind or cut off.",
+  "set": {
+   "view": "medium, from the side of the bed, her face and the full tray both large, the captain's face clear"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-nothing-left-to-learn-thrall-4",
+  "fault": "The people behind are the other thralls, but nothing says so, and they would be painted without iron collars.",
+  "set": {
+   "place": "a bare lesson room with the benches pushed to the walls, the people behind are all thralls in iron collars and plain worn clothes, hurrying in to dance"
+  },
+  "serious": 4
+ },
+ {
+  "id": "ep-the-wrong-talent-merc-4",
+  "fault": "In a wide view from above, with a crowd doing many different things, she and her friend would be tiny and lost.",
+  "set": {
+   "view": "medium, from a little above, she and her juggling friend large in front, the busy crowd smaller behind them"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-all-theory-merc-3",
+  "fault": "Close on the crossed blades can crop out the faces and his firm stance, though the story turns on him standing his ground.",
+  "set": {
+   "view": "dynamic, medium, from the side, both fighters from the knees up, blades crossed between them, both faces clear"
+  },
+  "serious": 2
+ },
+ {
+  "id": "ep-made-for-them-thrall-3",
+  "fault": "'From behind the drawing' is unclear: it may show only the back of the book, or the scholar from behind, hiding the drawing or her spellbound face.",
+  "set": {
+   "view": "medium, from the side, the open book with his drawing visible in front, his face, the arm ring and her face all clear"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-too-much-talent-thrall-4",
+  "fault": "The story turns on the joy of watching her work, but her hands are out of the picture and nothing shows that she is working.",
+  "set": {
+   "place": "a plain sunlit workroom with an open door, a workbench in front of her covered with tools and half-finished pieces",
+   "view": "medium close on the two faces, the top of the workbench along the lower edge"
+  },
+  "serious": 2
+ }
+]
