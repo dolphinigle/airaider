@@ -275,9 +275,9 @@ The relationships system (D-1123) already makes the milestones: engaged, the wed
 - The fixed title and the effect chips are the facts. The AI writes one flavor line from a dealt pool per event key; with the AI off, the pool line shows.
 - **These events are for v6 only; v5 keeps its old ones (point 2308). For Early Access each event has one picture, of a story with both men and women: all drawn, the final 360 locations and 36 enemies too; the rest after v6 is fully built** (points 2072, 2143, 2759; the list `table/art/drawn.json` in E-0553, the pictures in `/mnt/work/airaider-events/pics/`). In the end every story has its picture.
 - **Four versions of every event picture** (the designer, 2026-12-13: "add note for events: have three versions for each. a male only, female only, and mixed genders. if units are not appropriate, just have three variations."; then: "i think you want four versions, since some are asymmetric (eg merc vs thrall). so male merc vs female thrall"):
-  - **The four versions, by cast (points 1500, 1586, 1754, 1755; the one table to trust):**
+  - **The four versions, by cast (points 1500, 1586, 1754, 1755, 3345; the one table to trust; the first word is the lead):**
 
-    | Cast | 1 | 2 | 3 | 4 |
+    | Cast | 1: men only | 2: women only | 3: men × women | 4: women × men |
     |---|---|---|---|---|
     | Nobody named (a group, the squad, everyone) | all men | all women | mixed | mixed |
     | {A} alone | all men | all women | {A} a man, the rest mixed | {A} a woman, the rest mixed |

@@ -5,5 +5,5 @@ f=$(claude -p "Read the picture $D/pics/$i.png and the text $D/prompts/$i.txt it
 l=$(claude -p "Look at the picture $D/pics/$i.png. For each of the main people, and each clear person behind, follow every arm from the shoulder to its hand. Is there any person with three arms or three hands, a hand that belongs to nobody, or a missing arm that nothing hides? One line: OK, or who and where." --model haiku --allowedTools Read --add-dir "$D" < /dev/null | tail -1)
 [ -n "$f" ] && printf '== %s\n   LIMBS: %s\n%s\n' "$i" "$l" "$f" > look/$i.txt; }; export -f look
 N=$(ls prompts | wc -l); last=$(date +%s); while [ $(ls look | wc -l) -lt $N ]; do
- T=$(for p in $(find pics -name '*.png' -mmin +0.2); do i=$(basename $p .png); [ -s look/$i.txt ] || echo $i; done)
+ T=$(for p in $(find pics -name '*.png' ! -newermt '-15 seconds'); do i=$(basename $p .png); [ -s look/$i.txt ] || echo $i; done)
  if [ -n "$T" ]; then last=$(date +%s); echo "$T" | xargs -P 4 -I{} bash -c 'look {} '"$D"; else [ $(( $(date +%s) - last )) -gt 900 ] && break; sleep 20; fi; done; echo "looked at $(ls look | wc -l) of $N"
