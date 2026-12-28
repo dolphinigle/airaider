@@ -40,6 +40,11 @@ Page: https://claude.ai/artifact/CEso4sh45ypq6CHB6VDpFw (slug `5b047f51-ca4d-4df
 
 Haiku read twelve states: words whole, no overlaps; the sum of the six sales is right. The first "1 fits" box was unclear, now a faint face with a question mark.
 
+### Round 2 (points 3452, 3453; waits for the designer)
+
+- **Attributes in every row,** in the Roster's place and colours, and in the sort menu (*Claude's*). The skill tiles are 53 px wide in place of 66, so six still fit.
+- **The rarity on the carving:** `mock/strips.py` recolours the captives' nine strips into `raw/strips/`; before, a rare strip averaged a near grey (128, 140, 138) in the row, now (80, 127, 159). The strip is 28 px wide in place of 20. The mercs' and thralls' strips in the Roster are as pale; not touched.
+
 ## Verdict
 
 Open.

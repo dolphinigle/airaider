@@ -18,3 +18,8 @@
 .nil{display:grid;place-items:center;align-content:center;gap:14px;position:absolute;inset:0;font-size:27px;font-weight:700;text-align:center;padding:0 60px}.nil img{width:120px;height:120px}
 .rc{grid-template-columns:auto minmax(0,1fr) 62px;gap:6px}.rc .fc,.rc .q{width:62px;height:70px}.rc .wn img{width:46px;height:46px}.rc .wn>img{width:38px;height:38px}.pw .w.pw{margin-left:5px;gap:1px}.rc .q{position:relative;font-size:15px}.rc .q img{width:100%;height:100%;object-fit:cover;opacity:.38}.rc .q i{position:absolute;inset:0;display:grid;place-items:center;font-style:normal;font-size:42px;font-weight:800;color:#2f2015}
 .pop:not(.so3) button{font-size:17px;gap:5px;padding:0 5px}.pop:not(.so3) small{padding-left:3px;font-size:16px}
+/* attributes in the row (point 3452): the rest moves closer */
+.rw{grid-template-columns:20px 85px 176px 172px minmax(0,1fr) 138px 98px 150px;gap:0 7px}.rw .fc{width:85px}.rw .at{font-size:23px}.rw .at img{width:31px;height:31px}.rw .at>span.on{background:#f0b94a;border-radius:6px;box-shadow:0 0 0 2px #2f2015}
+.rw .sks{gap:3px}.rw .sk{width:53px;grid-template-rows:42px 1fr}.rw .sk img{width:39px;height:39px}.rw .sk .st{font-size:14px}.rw .sk .st svg{margin-right:-.3em}.rw .sk .st svg:last-child{margin-right:0}.rw .sk .st .h{margin-right:-.5em}
+.rw .wk{font-size:16px;gap:3px}.rw .pr{width:150px}.rw .pr small{font-size:15.500px;letter-spacing:-.2px}.rw .pr.can small{font-size:20px}.rw .pr.red small{font-size:18px}.rw .lsn{width:150px}
+.rw{grid-template-columns:28px 85px 172px 170px minmax(0,1fr) 138px 98px 150px;gap:0 6px}.rw .stp{box-shadow:inset -2px 0 #2f2015}
