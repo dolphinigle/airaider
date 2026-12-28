@@ -320,3 +320,29 @@ E-0718 round 6 (point 3360): the designer picked one.
 | the Daring Dress | A chaste person passed a Tailoring check on a Nightmare quest, and nobody expected them to sew that |
 | Left Some for the Birds | A greedy person passed a Nature check on a Nightmare quest, and did not pick everything |
 | Slept Under a Tree | A diligent person passed a Survival check on a Nightmare quest, and had a nap |
+
+## From the eleventh list
+
+E-0718 rounds 7 and 8 (point 3363): nine backgrounds that got another enemy, and the last six personalities, which stay without.
+
+| Name | Deed |
+|---|---|
+| At Ease | A former officer struck down the Nightmare boss of the Skeletons, who still obey orders given hundreds of years ago |
+| Only Believes in Gold | A sellsword struck down the Nightmare boss of the Cultists, who fight for their dark god |
+| the New Champion | A prizefighter struck down the Nightmare boss of the Orc Horde, where the best fighter rules |
+| Took It Outside | A former thug struck down the Nightmare boss of the Northern Jarldom, who settle every quarrel with steel |
+| Killed Him Again | An assassin struck down the Nightmare boss of the Skeletons, who was dead already |
+| This Camp Is Taken | A nomad struck down the Nightmare boss of the Orc Horde, whose war camp is always on the move too |
+| Left the Path | A wanderer struck down the Nightmare boss of the Elven Woods |
+| Shoddy Work | A craftsman struck down the Nightmare boss of the Greenskins, who build everything out of scrap |
+| the Better Dressed | A courtier struck down the Nightmare boss of the Fae, with their masks and bright clothes |
+| Overnight | A patient person gained five levels in a skill in a single week |
+| Fine, We Go Now | A patient person won a Nightmare quest beside two reckless people |
+| Somebody Say Something | A gregarious person won a Nightmare quest beside two quiet people |
+| Missed Every Party | A gregarious person was away on loan ten weeks in a row |
+| the Lucky Charm | A fickle person struck down a Nightmare boss while holding the same 1★ relic they have had for five years |
+| Two Against One | A fickle person won a Nightmare quest beside two stubborn people |
+| the Chaperone | A chaste person won a Nightmare quest beside two lustful people |
+| Split It Three Ways | A greedy person won a Nightmare quest beside two temperate people |
+| Did All the Work | A diligent person won a Nightmare quest beside two lazy people |
+| the Long Holiday | A diligent person with a level 20 skill had no job at all for ten weeks |

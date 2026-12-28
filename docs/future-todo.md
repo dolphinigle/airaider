@@ -1060,7 +1060,7 @@ One drawing for each race, gender and skill or fighting style, the same for merc
 The designer (2026-12-25), on whether every level-up should have its own picture: "yes they should. pls todo the tier 5/6, since their concepts arent done yet."
 
 - **Levels 5 and 6:** no stories and no pictures: 106 of each (53 buildings, two levels). Each level's one-line room concept is written (E-0648 `tiers.txt`), its upgrades are not (FT-072); start once they are designed. The way: E-0553 `buildings_steps2.py` and `buildings_steps2_pick.py` for the stories, `steps2_art.py` and `art_lean.py` for the picture table.
-- **Tiers 2, 3 and 4: the stories are done (point 3322):** four a tier-up, 159 events in the final list. **Left: 129 pictures,** planned and read, waiting for the designer's yes to the table (E-0553 README "Four stories for every tier-up", `tiers4_all.sh`). For tiers 5 and 6 write the same way: 1★ queued, four casts, the fourth tied to a land.
+- **Tiers 2, 3 and 4: the stories are done (point 3322):** four a tier-up, 159 events in the final list. Every event has its picture (point 3335; E-0553 README "Four stories for every tier-up"). For tiers 5 and 6 write the same way: 1★ queued, four casts, the fourth tied to a land.
 
 ## FT-129 — v6: icons drawn on paper, and a font that fits them
 
@@ -1357,7 +1357,7 @@ The designer: "we are adding a new biome: Wasteland." What a land has in v6, to 
 
 ## FT-159: v6: design the epithets
 
-**Status:** OPEN AGAIN, towards about 100, which are also the hard achievements (points 3328, 3339, 3346, 3354, 3355, 3356, 3360, E-0718: round 7 waits for the designer's picks); 48 deeds agreed, and one for each background once the new ones are in ([epithets.md](design/epithets.md), points 3280, 3281); final (point 3283); left: the offline names of the 30 newer deeds and the backgrounds (the first 18's 521,502 are written: E-0714 `final/`); the events are another session's (FT-150) ([E-0712](../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md)), v6 · **Reported:** 2026-12-28
+**Status:** OPEN AGAIN, towards about 100, which are also the hard achievements (points 3328, 3339 to 3363, E-0718: the last nine wait for the designer); 78 deeds agreed ([epithets.md](design/epithets.md), points 3280, 3281); final (point 3283); left: the offline names of the 60 newer deeds (the first 18's 521,502 are written: E-0714 `final/`); the events are another session's (FT-150) ([E-0712](../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md)), v6 · **Reported:** 2026-12-28
 
 The designer, verbatim: "add todo for design for v6: epithets".
 
