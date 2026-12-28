@@ -204,11 +204,11 @@
    "accepted": "envoy-throne-n1"
   },
   "horde": {
-   "who": "The Warchief’s slave trader, the loudest man in any camp, who likes a good fight, a good price and his own jokes.",
+   "who": "The Warchief’s slave trader, a killer whom the whole camp fears.",
    "clothes": "**Showpiece: a huge spiked shoulder guard of iron and bone** on straps over his bare chest, with the red-striped skull; a studded belt with big iron keys, a dark green loincloth, a jagged cleaver.",
-   "message": "**Bellowing his offer** and laughing about it. A: he pounds his bare chest with his fist, his cleaver on his shoulder. B: he flexes one enormous arm, the cleaver at his side.",
-   "bearing": "Crude, blunt and boisterous: a huge, rowdy grin full of teeth and tusks.",
-   "bara": "Handsome: deep moss-green skin, long black hair shaved at the sides and tied high, a square jaw with a short black beard, amber eyes, medium tusks."
+   "message": "**Barking his offer like a threat:** he slams his fist against his bare chest, his cleaver on his shoulder.",
+   "bearing": "Crude, blunt, loud and dangerous: burning eyes under low brows, bared teeth; never cheerful.",
+   "bara": "Handsome and hard: deep moss-green skin, battle scars, a stripe of dark red war paint across his eyes, long black hair shaved at the sides and tied high, a square jaw with a short black beard, amber eyes, medium tusks."
   }
  },
  "men": {
@@ -463,11 +463,11 @@
   "horde": [
    {
     "body": "bara",
-    "who": "The loudest man in any camp.",
-    "look": "Moss-green skin, black hair tied high, short black beard, amber eyes.",
+    "who": "A killer whom the whole camp fears.",
+    "look": "Moss-green skin, red war paint across his eyes, black hair tied high, short black beard, amber eyes.",
     "clothes": "Spiked shoulder guard, green loincloth, jagged cleaver.",
-    "moment": "Bellows his offer and pounds his chest.",
-    "pic": "envoy-horde-k1"
+    "moment": "Barks his offer like a threat and slams his fist on his chest.",
+    "pic": "envoy-horde-p1m"
    },
    {
     "body": "hunk",
@@ -478,17 +478,17 @@
    },
    {
     "body": "musclegut",
-    "who": "The camp’s biggest eater and hardest bargainer.",
+    "who": "The camp’s butcher, whose bargains nobody refuses twice.",
     "look": "Dark pine-green skin, a bald head, a big black beard, huge tusks capped with iron, brown eyes.",
     "clothes": "A studded belt under his bare round belly, a spiked iron shoulder guard, a green loincloth; a spiked club.",
-    "moment": "Slaps his belly and roars with laughter at his own price."
+    "moment": "Drops his club on his shoulder and growls the price, once."
    },
    {
     "body": "bara",
     "who": "The Warchief’s pit champion.",
     "look": "Grey-green skin, a black mohawk, a white skull painted over his eyes, red eyes, medium tusks.",
     "clothes": "Spiked guards on both shoulders, heavy straps over his bare chest, a green fur-edged loincloth; a giant jagged axe.",
-    "moment": "Flexes one enormous arm and asks who else wants the job."
+    "moment": "Flexes one enormous arm and glares: who else wants the job?"
    }
   ]
  }
