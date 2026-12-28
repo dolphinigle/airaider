@@ -1,0 +1,1616 @@
+[
+{
+"job": "warrior",
+"kind": "fighter",
+"is": "armored fighter with sword and shield",
+"classic": 3
+},
+{
+"job": "knight",
+"kind": "fighter",
+"is": "noble in shining full plate armor",
+"classic": 3
+},
+{
+"job": "paladin",
+"kind": "fighter",
+"is": "holy knight with glowing sword and oath",
+"classic": 3
+},
+{
+"job": "barbarian",
+"kind": "fighter",
+"is": "bare-chested tribal brute with huge axe",
+"classic": 3
+},
+{
+"job": "berserker",
+"kind": "fighter",
+"is": "howling fighter lost in blood rage",
+"classic": 3
+},
+{
+"job": "monk",
+"kind": "fighter",
+"is": "unarmed martial artist channeling inner ki",
+"classic": 3
+},
+{
+"job": "samurai",
+"kind": "fighter",
+"is": "disciplined eastern warrior with a katana",
+"classic": 3
+},
+{
+"job": "gladiator",
+"kind": "fighter",
+"is": "arena fighter with trident, net and crowd",
+"classic": 3
+},
+{
+"job": "mercenary",
+"kind": "fighter",
+"is": "scarred professional who fights for coin",
+"classic": 3
+},
+{
+"job": "soldier",
+"kind": "fighter",
+"is": "uniformed army fighter in the ranks",
+"classic": 3
+},
+{
+"job": "guard",
+"kind": "fighter",
+"is": "armed watcher standing at the town gate",
+"classic": 3
+},
+{
+"job": "dark knight",
+"kind": "fighter",
+"is": "grim black-armored swordsman trading life for power",
+"classic": 3
+},
+{
+"job": "death knight",
+"kind": "fighter",
+"is": "undead armored warrior with a cursed runeblade",
+"classic": 2
+},
+{
+"job": "dragoon",
+"kind": "fighter",
+"is": "dragon-armored lancer who leaps from the sky",
+"classic": 3
+},
+{
+"job": "duelist",
+"kind": "fighter",
+"is": "precise one-on-one fighter with a slim rapier",
+"classic": 2
+},
+{
+"job": "swashbuckler",
+"kind": "fighter",
+"is": "dashing charmer with light blade and feathered hat",
+"classic": 2
+},
+{
+"job": "crusader",
+"kind": "fighter",
+"is": "zealous holy soldier with cross on tabard",
+"classic": 2
+},
+{
+"job": "templar",
+"kind": "fighter",
+"is": "armored brother of a secretive holy order",
+"classic": 2
+},
+{
+"job": "cavalier",
+"kind": "fighter",
+"is": "mounted warrior charging with a lance",
+"classic": 2
+},
+{
+"job": "spearman",
+"kind": "fighter",
+"is": "infantry fighter with long spear and shield",
+"classic": 2
+},
+{
+"job": "halberdier",
+"kind": "fighter",
+"is": "foot soldier with long axe-bladed polearm",
+"classic": 1
+},
+{
+"job": "axeman",
+"kind": "fighter",
+"is": "burly fighter swinging a heavy battle axe",
+"classic": 2
+},
+{
+"job": "hammer fighter",
+"kind": "fighter",
+"is": "heavy bruiser smashing armor with a warhammer",
+"classic": 1
+},
+{
+"job": "greatsword fighter",
+"kind": "fighter",
+"is": "mercenary swinging a sword taller than himself",
+"classic": 2
+},
+{
+"job": "shield bearer",
+"kind": "fighter",
+"is": "immovable protector behind a huge tower shield",
+"classic": 2
+},
+{
+"job": "blade master",
+"kind": "fighter",
+"is": "legendary calm expert of every sword art",
+"classic": 2
+},
+{
+"job": "blade dancer",
+"kind": "fighter",
+"is": "graceful twin-blade fighter who whirls like dancing",
+"classic": 2
+},
+{
+"job": "ronin",
+"kind": "fighter",
+"is": "masterless swordsman in worn straw hat",
+"classic": 2
+},
+{
+"job": "wandering swordsman",
+"kind": "fighter",
+"is": "roaming wuxia hero who rights wrongs",
+"classic": 1
+},
+{
+"job": "viking",
+"kind": "fighter",
+"is": "bearded northern sea raider with axe",
+"classic": 2
+},
+{
+"job": "valkyrie",
+"kind": "fighter",
+"is": "winged-helmed spear maiden serving the gods",
+"classic": 2
+},
+{
+"job": "amazon",
+"kind": "fighter",
+"is": "warrior woman with javelins, spear and bow",
+"classic": 2
+},
+{
+"job": "brawler",
+"kind": "fighter",
+"is": "rough street fighter with taped fists",
+"classic": 2
+},
+{
+"job": "wrestler",
+"kind": "fighter",
+"is": "masked grappler who throws foes around",
+"classic": 1
+},
+{
+"job": "pit fighter",
+"kind": "fighter",
+"is": "scarred bruiser from brutal underground bouts",
+"classic": 1
+},
+{
+"job": "warlord",
+"kind": "fighter",
+"is": "fearsome battlefield leader commanding a horde",
+"classic": 2
+},
+{
+"job": "general",
+"kind": "fighter",
+"is": "towering army commander in ornate plate",
+"classic": 2
+},
+{
+"job": "standard bearer",
+"kind": "fighter",
+"is": "soldier rallying troops with a tall banner",
+"classic": 1
+},
+{
+"job": "squire",
+"kind": "fighter",
+"is": "young knight-in-training carrying his master's gear",
+"classic": 2
+},
+{
+"job": "hedge knight",
+"kind": "fighter",
+"is": "poor wandering knight in dented armor",
+"classic": 1
+},
+{
+"job": "royal guard",
+"kind": "fighter",
+"is": "elite ceremonial protector beside the throne",
+"classic": 2
+},
+{
+"job": "legionnaire",
+"kind": "fighter",
+"is": "disciplined imperial infantry with big rectangular shield",
+"classic": 1
+},
+{
+"job": "hoplite",
+"kind": "fighter",
+"is": "bronze-helmed spearman behind a round shield",
+"classic": 1
+},
+{
+"job": "town militiaman",
+"kind": "fighter",
+"is": "nervous townsman armed to defend home",
+"classic": 1
+},
+{
+"job": "deserter",
+"kind": "fighter",
+"is": "ragged soldier who fled his army",
+"classic": 1
+},
+{
+"job": "old veteran",
+"kind": "fighter",
+"is": "grey retired soldier taking up arms again",
+"classic": 1
+},
+{
+"job": "bodyguard",
+"kind": "fighter",
+"is": "silent protector always beside their charge",
+"classic": 1
+},
+{
+"job": "dragon slayer",
+"kind": "fighter",
+"is": "legendary fighter wearing trophies of dragons",
+"classic": 3
+},
+{
+"job": "dragon rider",
+"kind": "fighter",
+"is": "lancer fighting from a dragon's back",
+"classic": 2
+},
+{
+"job": "pegasus knight",
+"kind": "fighter",
+"is": "lance maiden riding a winged white horse",
+"classic": 2
+},
+{
+"job": "gryphon rider",
+"kind": "fighter",
+"is": "sky warrior mounted on a feathered gryphon",
+"classic": 1
+},
+{
+"job": "monster hunter",
+"kind": "fighter",
+"is": "professional beast killer with silver sword",
+"classic": 3
+},
+{
+"job": "troll slayer",
+"kind": "fighter",
+"is": "orange-mohawked dwarf seeking a glorious death",
+"classic": 1
+},
+{
+"job": "vampire hunter",
+"kind": "fighter",
+"is": "grim stalker with stakes, whip and crossbow",
+"classic": 2
+},
+{
+"job": "witch hunter",
+"kind": "fighter",
+"is": "stern man in tall hat hunting heretics",
+"classic": 2
+},
+{
+"job": "demon hunter",
+"kind": "fighter",
+"is": "blindfolded outcast with twin glaives",
+"classic": 2
+},
+{
+"job": "spellblade",
+"kind": "fighter",
+"is": "sword fighter whose blade burns with magic",
+"classic": 3
+},
+{
+"job": "rune knight",
+"kind": "fighter",
+"is": "warrior with glowing runes on his weapon",
+"classic": 2
+},
+{
+"job": "blood knight",
+"kind": "fighter",
+"is": "cursed warrior who spends health to strike",
+"classic": 1
+},
+{
+"job": "dragon knight",
+"kind": "fighter",
+"is": "scaled warrior breathing fire like a dragon",
+"classic": 2
+},
+{
+"job": "battle priest",
+"kind": "fighter",
+"is": "armored cleric praying with a warhammer",
+"classic": 2
+},
+{
+"job": "fallen paladin",
+"kind": "fighter",
+"is": "oathbreaker in tarnished armor serving darkness",
+"classic": 2
+},
+{
+"job": "leper king",
+"kind": "fighter",
+"is": "masked, bandaged king with a broken greatsword",
+"classic": 1
+},
+{
+"job": "hero",
+"kind": "fighter",
+"is": "chosen one with legendary sword and cape",
+"classic": 3
+},
+{
+"job": "archer",
+"kind": "shooter",
+"is": "sharp-eyed fighter with a longbow",
+"classic": 3
+},
+{
+"job": "ranger",
+"kind": "shooter",
+"is": "hooded wilderness tracker with bow and blades",
+"classic": 3
+},
+{
+"job": "hunter",
+"kind": "shooter",
+"is": "woodsman tracking game with bow and knife",
+"classic": 3
+},
+{
+"job": "beastmaster",
+"kind": "shooter",
+"is": "wild hunter fighting beside a loyal animal",
+"classic": 3
+},
+{
+"job": "crossbowman",
+"kind": "shooter",
+"is": "armored shooter with a heavy crossbow",
+"classic": 2
+},
+{
+"job": "sniper",
+"kind": "shooter",
+"is": "patient marksman making impossible long shots",
+"classic": 2
+},
+{
+"job": "gunslinger",
+"kind": "shooter",
+"is": "daring shooter with a pair of pistols",
+"classic": 2
+},
+{
+"job": "musketeer",
+"kind": "shooter",
+"is": "plumed soldier with long-barrelled musket",
+"classic": 2
+},
+{
+"job": "cannoneer",
+"kind": "shooter",
+"is": "stout gunner carrying a huge hand cannon",
+"classic": 1
+},
+{
+"job": "horse archer",
+"kind": "shooter",
+"is": "steppe rider shooting at full gallop",
+"classic": 2
+},
+{
+"job": "arcane archer",
+"kind": "shooter",
+"is": "elegant bowman loosing glowing magic arrows",
+"classic": 2
+},
+{
+"job": "javelin thrower",
+"kind": "shooter",
+"is": "light skirmisher with a bundle of javelins",
+"classic": 1
+},
+{
+"job": "slinger",
+"kind": "shooter",
+"is": "simple fighter whirling stones from a sling",
+"classic": 1
+},
+{
+"job": "siege engineer",
+"kind": "shooter",
+"is": "crew leader loading catapults and ballistae",
+"classic": 1
+},
+{
+"job": "bomb thrower",
+"kind": "shooter",
+"is": "soot-faced maniac hurling lit bombs",
+"classic": 2
+},
+{
+"job": "falconer",
+"kind": "shooter",
+"is": "gloved hunter with a hawk on arm",
+"classic": 1
+},
+{
+"job": "houndmaster",
+"kind": "shooter",
+"is": "handler hunting beside a trained war dog",
+"classic": 1
+},
+{
+"job": "scout",
+"kind": "shooter",
+"is": "light, quick pathfinder ahead of the party",
+"classic": 2
+},
+{
+"job": "poacher",
+"kind": "shooter",
+"is": "illegal hunter sneaking through the lord's woods",
+"classic": 1
+},
+{
+"job": "wizard",
+"kind": "magic",
+"is": "bearded scholar with staff, hat and spellbook",
+"classic": 3
+},
+{
+"job": "sorcerer",
+"kind": "magic",
+"is": "caster with raw magic in the blood",
+"classic": 3
+},
+{
+"job": "sorceress",
+"kind": "magic",
+"is": "glamorous woman wielding striking destructive magic",
+"classic": 3
+},
+{
+"job": "warlock",
+"kind": "magic",
+"is": "sinister caster bound by a demonic pact",
+"classic": 3
+},
+{
+"job": "witch",
+"kind": "magic",
+"is": "pointy-hatted hexer with cauldron and black cat",
+"classic": 3
+},
+{
+"job": "necromancer",
+"kind": "magic",
+"is": "pale dark caster raising skeletons",
+"classic": 3
+},
+{
+"job": "summoner",
+"kind": "magic",
+"is": "horned-robed caster calling mighty creatures",
+"classic": 3
+},
+{
+"job": "illusionist",
+"kind": "magic",
+"is": "trickster mage creating false sights and doubles",
+"classic": 3
+},
+{
+"job": "enchanter",
+"kind": "magic",
+"is": "mage who charms minds and imbues items",
+"classic": 2
+},
+{
+"job": "elementalist",
+"kind": "magic",
+"is": "caster juggling fire, water, earth and air",
+"classic": 3
+},
+{
+"job": "fire mage",
+"kind": "magic",
+"is": "red-robed caster hurling roaring flames",
+"classic": 3
+},
+{
+"job": "ice mage",
+"kind": "magic",
+"is": "blue-robed caster freezing foes with frost",
+"classic": 2
+},
+{
+"job": "storm mage",
+"kind": "magic",
+"is": "caster calling wind, thunder and lightning",
+"classic": 2
+},
+{
+"job": "earth mage",
+"kind": "magic",
+"is": "caster drawing attacks from stone and terrain",
+"classic": 1
+},
+{
+"job": "white mage",
+"kind": "magic",
+"is": "white-hooded healer who cures and revives",
+"classic": 3
+},
+{
+"job": "black mage",
+"kind": "magic",
+"is": "shadow-faced caster in a tall pointed hat",
+"classic": 3
+},
+{
+"job": "red mage",
+"kind": "magic",
+"is": "stylish fencer mixing black and white magic",
+"classic": 2
+},
+{
+"job": "blue mage",
+"kind": "magic",
+"is": "odd caster who learns monsters' own spells",
+"classic": 2
+},
+{
+"job": "time mage",
+"kind": "magic",
+"is": "clock-bearing caster who slows and stops time",
+"classic": 2
+},
+{
+"job": "blood mage",
+"kind": "magic",
+"is": "forbidden caster powering spells with blood",
+"classic": 2
+},
+{
+"job": "shadow mage",
+"kind": "magic",
+"is": "caster shaping living darkness into weapons",
+"classic": 2
+},
+{
+"job": "battle mage",
+"kind": "magic",
+"is": "armored caster blasting spells up close",
+"classic": 2
+},
+{
+"job": "archmage",
+"kind": "magic",
+"is": "supreme wizard crackling with ancient power",
+"classic": 3
+},
+{
+"job": "apprentice mage",
+"kind": "magic",
+"is": "clumsy student with oversized robe and book",
+"classic": 2
+},
+{
+"job": "court wizard",
+"kind": "magic",
+"is": "royal spellcaster advising beside the throne",
+"classic": 2
+},
+{
+"job": "hedge witch",
+"kind": "magic",
+"is": "village magic woman with charms and herbs",
+"classic": 1
+},
+{
+"job": "curse caster",
+"kind": "magic",
+"is": "gloomy hexer weakening foes with curses",
+"classic": 2
+},
+{
+"job": "psychic",
+"kind": "magic",
+"is": "mind-powered caster who moves things by thought",
+"classic": 2
+},
+{
+"job": "hypnotist",
+"kind": "magic",
+"is": "staring charmer who bends weak minds",
+"classic": 1
+},
+{
+"job": "rune master",
+"kind": "magic",
+"is": "caster drawing glowing symbols in the air",
+"classic": 2
+},
+{
+"job": "shapeshifter",
+"kind": "magic",
+"is": "caster who takes the shape of monsters",
+"classic": 2
+},
+{
+"job": "puppeteer",
+"kind": "magic",
+"is": "eerie fighter pulling strings of living puppets",
+"classic": 1
+},
+{
+"job": "golem maker",
+"kind": "magic",
+"is": "mage commanding a hulking stone servant",
+"classic": 1
+},
+{
+"job": "magic painter",
+"kind": "magic",
+"is": "artist whose brushstrokes come alive",
+"classic": 1
+},
+{
+"job": "card mage",
+"kind": "magic",
+"is": "caster throwing enchanted cards at foes",
+"classic": 1
+},
+{
+"job": "alchemist",
+"kind": "magic",
+"is": "brewer of bubbling potions, elixirs and acids",
+"classic": 3
+},
+{
+"job": "artificer",
+"kind": "magic",
+"is": "goggled inventor building magical devices",
+"classic": 2
+},
+{
+"job": "wild mage",
+"kind": "magic",
+"is": "caster whose spells go chaotically wrong",
+"classic": 1
+},
+{
+"job": "star mage",
+"kind": "magic",
+"is": "robed caster drawing power from constellations",
+"classic": 2
+},
+{
+"job": "occultist",
+"kind": "magic",
+"is": "robed scholar of skulls, candles and forbidden rites",
+"classic": 2
+},
+{
+"job": "monster tamer",
+"kind": "magic",
+"is": "befriender of monsters who fight alongside",
+"classic": 2
+},
+{
+"job": "lich",
+"kind": "magic",
+"is": "crowned skeletal sorcerer beyond death",
+"classic": 3
+},
+{
+"job": "cleric",
+"kind": "spirit",
+"is": "armored priest with mace and holy symbol",
+"classic": 3
+},
+{
+"job": "priest",
+"kind": "spirit",
+"is": "robed temple servant who blesses and heals",
+"classic": 3
+},
+{
+"job": "priestess",
+"kind": "spirit",
+"is": "serene holy woman bearing sacred healing power",
+"classic": 3
+},
+{
+"job": "high priest",
+"kind": "spirit",
+"is": "elderly church leader in golden vestments",
+"classic": 2
+},
+{
+"job": "druid",
+"kind": "spirit",
+"is": "nature priest who turns into animals",
+"classic": 3
+},
+{
+"job": "shaman",
+"kind": "spirit",
+"is": "tribal spirit caller with totems and drums",
+"classic": 3
+},
+{
+"job": "witch doctor",
+"kind": "spirit",
+"is": "masked jungle caster with curses and zombies",
+"classic": 2
+},
+{
+"job": "healer",
+"kind": "spirit",
+"is": "gentle caster with glowing, curing hands",
+"classic": 3
+},
+{
+"job": "oracle",
+"kind": "spirit",
+"is": "veiled seer speaking visions of fate",
+"classic": 3
+},
+{
+"job": "fortune teller",
+"kind": "spirit",
+"is": "mysterious reader of cards and crystal ball",
+"classic": 3
+},
+{
+"job": "astrologer",
+"kind": "spirit",
+"is": "reader of fates in the night stars",
+"classic": 2
+},
+{
+"job": "prophet",
+"kind": "spirit",
+"is": "wild-eyed holy man announcing the end",
+"classic": 2
+},
+{
+"job": "exorcist",
+"kind": "spirit",
+"is": "stern priest driving out possessing demons",
+"classic": 2
+},
+{
+"job": "inquisitor",
+"kind": "spirit",
+"is": "feared church investigator rooting out heresy",
+"classic": 2
+},
+{
+"job": "nun",
+"kind": "spirit",
+"is": "habited sister devoted to prayer and care",
+"classic": 2
+},
+{
+"job": "cloister monk",
+"kind": "spirit",
+"is": "tonsured brother copying books and brewing ale",
+"classic": 2
+},
+{
+"job": "temple novice",
+"kind": "spirit",
+"is": "young acolyte sweeping shrines and lighting candles",
+"classic": 2
+},
+{
+"job": "shrine maiden",
+"kind": "spirit",
+"is": "eastern priestess in white and red robes",
+"classic": 2
+},
+{
+"job": "talisman priest",
+"kind": "spirit",
+"is": "Taoist sealing ghosts with paper talismans",
+"classic": 1
+},
+{
+"job": "onmyoji",
+"kind": "spirit",
+"is": "eastern court sorcerer summoning paper spirits",
+"classic": 1
+},
+{
+"job": "immortal cultivator",
+"kind": "spirit",
+"is": "flying sword sage refining inner energy",
+"classic": 1
+},
+{
+"job": "spirit medium",
+"kind": "spirit",
+"is": "trance speaker who lets the dead talk",
+"classic": 2
+},
+{
+"job": "ghost binder",
+"kind": "spirit",
+"is": "blindfolded caster commanding chained spirits",
+"classic": 1
+},
+{
+"job": "hermit",
+"kind": "spirit",
+"is": "bearded recluse living in a lonely cave",
+"classic": 2
+},
+{
+"job": "pilgrim",
+"kind": "spirit",
+"is": "dusty traveller walking between holy shrines",
+"classic": 2
+},
+{
+"job": "saint",
+"kind": "spirit",
+"is": "haloed holy figure who works miracles",
+"classic": 2
+},
+{
+"job": "flagellant",
+"kind": "spirit",
+"is": "bleeding zealot who whips himself in prayer",
+"classic": 1
+},
+{
+"job": "wise woman",
+"kind": "spirit",
+"is": "village elder reading dreams, bones and omens",
+"classic": 2
+},
+{
+"job": "fire keeper",
+"kind": "spirit",
+"is": "quiet woman tending a sacred bonfire",
+"classic": 1
+},
+{
+"job": "plague doctor",
+"kind": "spirit",
+"is": "beak-masked healer with vials and cane",
+"classic": 2
+},
+{
+"job": "thief",
+"kind": "rogue",
+"is": "hooded burglar picking locks and pockets",
+"classic": 3
+},
+{
+"job": "rogue",
+"kind": "rogue",
+"is": "sly dagger fighter striking from the shadows",
+"classic": 3
+},
+{
+"job": "assassin",
+"kind": "rogue",
+"is": "hooded hired killer with poisoned blade",
+"classic": 3
+},
+{
+"job": "ninja",
+"kind": "rogue",
+"is": "masked eastern shadow with shuriken and smoke",
+"classic": 3
+},
+{
+"job": "bard",
+"kind": "rogue",
+"is": "charming lute player whose songs carry magic",
+"classic": 3
+},
+{
+"job": "dancer",
+"kind": "rogue",
+"is": "graceful veiled performer who bewitches foes",
+"classic": 2
+},
+{
+"job": "songstress",
+"kind": "rogue",
+"is": "beautiful singer whose voice stirs hearts",
+"classic": 2
+},
+{
+"job": "war skald",
+"kind": "rogue",
+"is": "northern warrior poet roaring battle songs",
+"classic": 1
+},
+{
+"job": "jester",
+"kind": "rogue",
+"is": "belled fool with jokes and hidden knives",
+"classic": 2
+},
+{
+"job": "acrobat",
+"kind": "rogue",
+"is": "agile tumbler leaping over enemies",
+"classic": 2
+},
+{
+"job": "juggler",
+"kind": "rogue",
+"is": "circus performer tossing knives and torches",
+"classic": 1
+},
+{
+"job": "mime",
+"kind": "rogue",
+"is": "silent white-faced performer copying others' moves",
+"classic": 1
+},
+{
+"job": "actor",
+"kind": "rogue",
+"is": "costumed stage player with many faces",
+"classic": 1
+},
+{
+"job": "pirate",
+"kind": "rogue",
+"is": "cutlass-swinging sea raider hunting plunder",
+"classic": 3
+},
+{
+"job": "pirate captain",
+"kind": "rogue",
+"is": "feared ship master with hat and hook",
+"classic": 2
+},
+{
+"job": "sky pirate",
+"kind": "rogue",
+"is": "daring airship outlaw chasing treasure",
+"classic": 2
+},
+{
+"job": "bandit",
+"kind": "rogue",
+"is": "masked robber ambushing travelers on roads",
+"classic": 3
+},
+{
+"job": "highwayman",
+"kind": "rogue",
+"is": "cloaked coach robber with pistol and dirk",
+"classic": 2
+},
+{
+"job": "smuggler",
+"kind": "rogue",
+"is": "sneaky trader moving forbidden goods by night",
+"classic": 2
+},
+{
+"job": "spy",
+"kind": "rogue",
+"is": "secret agent in disguise gathering information",
+"classic": 2
+},
+{
+"job": "bounty hunter",
+"kind": "rogue",
+"is": "tracker with wanted posters and shackles",
+"classic": 3
+},
+{
+"job": "gambler",
+"kind": "rogue",
+"is": "lucky risk taker with dice and cards",
+"classic": 2
+},
+{
+"job": "con artist",
+"kind": "rogue",
+"is": "smiling swindler with many false names",
+"classic": 2
+},
+{
+"job": "pickpocket",
+"kind": "rogue",
+"is": "nimble street child cutting purses",
+"classic": 2
+},
+{
+"job": "phantom thief",
+"kind": "rogue",
+"is": "masked gentleman burglar leaving calling cards",
+"classic": 1
+},
+{
+"job": "treasure hunter",
+"kind": "rogue",
+"is": "adventurer with map, rope and shovel",
+"classic": 3
+},
+{
+"job": "tomb raider",
+"kind": "rogue",
+"is": "looter braving traps in ancient graves",
+"classic": 2
+},
+{
+"job": "grave robber",
+"kind": "rogue",
+"is": "night digger stealing from the dead",
+"classic": 2
+},
+{
+"job": "trap maker",
+"kind": "rogue",
+"is": "cunning saboteur laying snares and mines",
+"classic": 2
+},
+{
+"job": "poisoner",
+"kind": "rogue",
+"is": "quiet killer with vials and venom",
+"classic": 1
+},
+{
+"job": "fence",
+"kind": "rogue",
+"is": "back-alley dealer in stolen goods",
+"classic": 2
+},
+{
+"job": "gang boss",
+"kind": "rogue",
+"is": "criminal chief ruling the back alleys",
+"classic": 2
+},
+{
+"job": "masked avenger",
+"kind": "rogue",
+"is": "noble by day, masked justice by night",
+"classic": 1
+},
+{
+"job": "beggar",
+"kind": "rogue",
+"is": "ragged street dweller who hears everything",
+"classic": 2
+},
+{
+"job": "vagabond",
+"kind": "rogue",
+"is": "homeless drifter with a bundle on stick",
+"classic": 1
+},
+{
+"job": "escaped prisoner",
+"kind": "rogue",
+"is": "ragged captive with broken shackles",
+"classic": 2
+},
+{
+"job": "blacksmith",
+"kind": "worker",
+"is": "muscled smith hammering glowing steel",
+"classic": 3
+},
+{
+"job": "merchant",
+"kind": "worker",
+"is": "trader with loaded pack and scales",
+"classic": 3
+},
+{
+"job": "shopkeeper",
+"kind": "worker",
+"is": "counter clerk selling weapons and items",
+"classic": 3
+},
+{
+"job": "peddler",
+"kind": "worker",
+"is": "travelling seller with a cart of trinkets",
+"classic": 2
+},
+{
+"job": "innkeeper",
+"kind": "worker",
+"is": "cheerful host renting beds to travelers",
+"classic": 3
+},
+{
+"job": "bartender",
+"kind": "worker",
+"is": "tavern keeper pouring drinks and rumours",
+"classic": 3
+},
+{
+"job": "barmaid",
+"kind": "worker",
+"is": "tavern server carrying foaming mugs of ale",
+"classic": 2
+},
+{
+"job": "guild receptionist",
+"kind": "worker",
+"is": "friendly clerk handing out quests",
+"classic": 2
+},
+{
+"job": "guild master",
+"kind": "worker",
+"is": "gruff leader of the adventurers' guild",
+"classic": 2
+},
+{
+"job": "cook",
+"kind": "worker",
+"is": "aproned chef with ladle and frying pan",
+"classic": 3
+},
+{
+"job": "baker",
+"kind": "worker",
+"is": "floury townsperson with fresh bread",
+"classic": 2
+},
+{
+"job": "butcher",
+"kind": "worker",
+"is": "bloody-aproned meat cutter with a cleaver",
+"classic": 2
+},
+{
+"job": "brewer",
+"kind": "worker",
+"is": "maker of ale beside great barrels",
+"classic": 1
+},
+{
+"job": "miller",
+"kind": "worker",
+"is": "mill owner grinding grain into flour",
+"classic": 1
+},
+{
+"job": "farmer",
+"kind": "worker",
+"is": "field worker with straw hat and pitchfork",
+"classic": 3
+},
+{
+"job": "shepherd",
+"kind": "worker",
+"is": "flock keeper with crook and sheep",
+"classic": 2
+},
+{
+"job": "beekeeper",
+"kind": "worker",
+"is": "veiled hive tender collecting honey",
+"classic": 1
+},
+{
+"job": "gardener",
+"kind": "worker",
+"is": "patient grower of flowers and vegetables",
+"classic": 1
+},
+{
+"job": "fisherman",
+"kind": "worker",
+"is": "patient angler with rod by the water",
+"classic": 3
+},
+{
+"job": "miner",
+"kind": "worker",
+"is": "dusty digger with pickaxe and lamp",
+"classic": 3
+},
+{
+"job": "lumberjack",
+"kind": "worker",
+"is": "brawny woodcutter with a felling axe",
+"classic": 2
+},
+{
+"job": "charcoal burner",
+"kind": "worker",
+"is": "sooty forest worker by smoking woodpiles",
+"classic": 1
+},
+{
+"job": "trapper",
+"kind": "worker",
+"is": "fur-clad woodsman with snares and pelts",
+"classic": 1
+},
+{
+"job": "herbalist",
+"kind": "worker",
+"is": "plant gatherer with basket of healing herbs",
+"classic": 3
+},
+{
+"job": "apothecary",
+"kind": "worker",
+"is": "medicine seller among jars and potions",
+"classic": 2
+},
+{
+"job": "doctor",
+"kind": "worker",
+"is": "medic treating wounds with bandages and tools",
+"classic": 2
+},
+{
+"job": "carpenter",
+"kind": "worker",
+"is": "woodworker with saw, hammer and planks",
+"classic": 2
+},
+{
+"job": "mason",
+"kind": "worker",
+"is": "builder shaping stone with a chisel",
+"classic": 1
+},
+{
+"job": "bowyer",
+"kind": "worker",
+"is": "craftsman carving bows and feathering arrows",
+"classic": 1
+},
+{
+"job": "leatherworker",
+"kind": "worker",
+"is": "crafter turning hides into boots and armor",
+"classic": 2
+},
+{
+"job": "tailor",
+"kind": "worker",
+"is": "cloth worker with needle, thread and robes",
+"classic": 2
+},
+{
+"job": "weaver",
+"kind": "worker",
+"is": "cloth maker working at a loom",
+"classic": 1
+},
+{
+"job": "jeweler",
+"kind": "worker",
+"is": "fine crafter cutting gems and rings",
+"classic": 2
+},
+{
+"job": "potter",
+"kind": "worker",
+"is": "clay-handed shaper of pots and bowls",
+"classic": 1
+},
+{
+"job": "glassblower",
+"kind": "worker",
+"is": "furnace worker shaping glowing molten glass",
+"classic": 1
+},
+{
+"job": "sculptor",
+"kind": "worker",
+"is": "artist carving lifelike statues from stone",
+"classic": 1
+},
+{
+"job": "engineer",
+"kind": "worker",
+"is": "goggled builder of machines and gears",
+"classic": 2
+},
+{
+"job": "shipwright",
+"kind": "worker",
+"is": "dockside builder of wooden ships",
+"classic": 1
+},
+{
+"job": "sailor",
+"kind": "worker",
+"is": "weathered deckhand who knows the sea",
+"classic": 2
+},
+{
+"job": "navigator",
+"kind": "worker",
+"is": "chart reader steering ships by stars",
+"classic": 1
+},
+{
+"job": "ferryman",
+"kind": "worker",
+"is": "hooded boatman carrying passengers across water",
+"classic": 2
+},
+{
+"job": "coachman",
+"kind": "worker",
+"is": "driver of carriages along dangerous roads",
+"classic": 1
+},
+{
+"job": "stable master",
+"kind": "worker",
+"is": "keeper of horses and other mounts",
+"classic": 2
+},
+{
+"job": "porter",
+"kind": "worker",
+"is": "carrier hauling the party's enormous backpack",
+"classic": 1
+},
+{
+"job": "messenger",
+"kind": "worker",
+"is": "hurried runner with a letter satchel",
+"classic": 2
+},
+{
+"job": "map maker",
+"kind": "worker",
+"is": "explorer drawing charts of unknown lands",
+"classic": 2
+},
+{
+"job": "archaeologist",
+"kind": "worker",
+"is": "ruin explorer with brush and old relics",
+"classic": 2
+},
+{
+"job": "scholar",
+"kind": "worker",
+"is": "bespectacled researcher surrounded by old books",
+"classic": 3
+},
+{
+"job": "scribe",
+"kind": "worker",
+"is": "ink-stained writer copying scrolls by candle",
+"classic": 2
+},
+{
+"job": "librarian",
+"kind": "worker",
+"is": "quiet keeper of towering bookshelves",
+"classic": 2
+},
+{
+"job": "storyteller",
+"kind": "worker",
+"is": "old weaver of tales by firelight",
+"classic": 1
+},
+{
+"job": "detective",
+"kind": "worker",
+"is": "sharp-eyed investigator following clues",
+"classic": 1
+},
+{
+"job": "banker",
+"kind": "worker",
+"is": "careful clerk guarding vaults of gold",
+"classic": 2
+},
+{
+"job": "tax collector",
+"kind": "worker",
+"is": "unpopular official with ledger and coin sack",
+"classic": 1
+},
+{
+"job": "gravedigger",
+"kind": "worker",
+"is": "shovel-carrying worker among the tombstones",
+"classic": 2
+},
+{
+"job": "executioner",
+"kind": "worker",
+"is": "black-hooded headsman with a huge axe",
+"classic": 2
+},
+{
+"job": "jailer",
+"kind": "worker",
+"is": "dungeon keeper with a ring of keys",
+"classic": 2
+},
+{
+"job": "rat catcher",
+"kind": "worker",
+"is": "sewer vermin hunter with small dog",
+"classic": 1
+},
+{
+"job": "maid",
+"kind": "worker",
+"is": "uniformed servant with broom and apron",
+"classic": 2
+},
+{
+"job": "butler",
+"kind": "worker",
+"is": "impeccable manservant serving a grand house",
+"classic": 1
+},
+{
+"job": "snake charmer",
+"kind": "worker",
+"is": "bazaar flutist swaying a cobra",
+"classic": 1
+},
+{
+"job": "village elder",
+"kind": "worker",
+"is": "old respected villager asking for help",
+"classic": 3
+},
+{
+"job": "king",
+"kind": "noble or villain",
+"is": "crowned ruler sending heroes on quests",
+"classic": 3
+},
+{
+"job": "queen",
+"kind": "noble or villain",
+"is": "regal crowned woman ruling from her throne",
+"classic": 3
+},
+{
+"job": "prince",
+"kind": "noble or villain",
+"is": "handsome royal heir with elegant sword",
+"classic": 2
+},
+{
+"job": "princess",
+"kind": "noble or villain",
+"is": "royal daughter often kidnapped or runaway",
+"classic": 3
+},
+{
+"job": "emperor",
+"kind": "noble or villain",
+"is": "imposing ruler of a conquering empire",
+"classic": 2
+},
+{
+"job": "noble",
+"kind": "noble or villain",
+"is": "richly dressed aristocrat with land and influence",
+"classic": 3
+},
+{
+"job": "sultan",
+"kind": "noble or villain",
+"is": "turbaned desert ruler in a golden palace",
+"classic": 1
+},
+{
+"job": "evil vizier",
+"kind": "noble or villain",
+"is": "scheming adviser whispering behind the throne",
+"classic": 2
+},
+{
+"job": "shogun",
+"kind": "noble or villain",
+"is": "eastern warlord in horned lacquered armor",
+"classic": 1
+},
+{
+"job": "tribal chieftain",
+"kind": "noble or villain",
+"is": "feathered or furred leader of a tribe",
+"classic": 2
+},
+{
+"job": "tactician",
+"kind": "noble or villain",
+"is": "clever battle planner with maps and tome",
+"classic": 2
+},
+{
+"job": "cultist",
+"kind": "noble or villain",
+"is": "hooded fanatic chanting to a dark god",
+"classic": 3
+},
+{
+"job": "vampire",
+"kind": "noble or villain",
+"is": "pale undead aristocrat thirsting for blood",
+"classic": 3
+},
+{
+"job": "werewolf",
+"kind": "noble or villain",
+"is": "cursed person becoming a savage wolf",
+"classic": 3
+},
+{
+"job": "dark lord",
+"kind": "noble or villain",
+"is": "armored overlord commanding armies of evil",
+"classic": 3
+},
+{
+"job": "reaper",
+"kind": "noble or villain",
+"is": "hooded scythe wielder harvesting souls",
+"classic": 2
+}
+]
