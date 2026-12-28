@@ -1,0 +1,7 @@
+Make a mask from the attached landscape, for a game. Same picture format, nothing moved by even a dot.
+
+Everything that stands up out of the ground and is higher than about a fortieth of the picture's height is painted in flat colour: each piece of hedge or row of trees, each single tree, each bush. Each thing gets ONE flat colour of its own, clearly different from the things beside it, before it and behind it: red, green, blue, yellow, cyan, white, orange, purple. Things that grow in one clump at one distance are one thing. Where a nearer thing covers part of a farther one, the edge between their two colours follows the nearer thing's outline. Each ends where it meets the ground.
+
+Everything flat becomes pure black, #000000: the meadows, the wheat fields, the rivers, all small things far away, everything along the horizon, and the magenta.
+
+Only flat colours, crisp edges, no shading, nothing else.

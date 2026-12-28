@@ -424,6 +424,15 @@ All on Codex, free.
 - **`cutedge.py` (new):** where the cut-open earth begins on any ground; `edge2.py` wants grass.
 - **Waiting on the designer:** which of the four go to full size ($0.36 each); the Riverlands' cave ($0.07), Hills B ($0.36), the Plains' rest ($1.00); Taiga and Mountains in three moving layers.
 
+### Round 49: one ground to the horizon for Riverlands, Plains and Savanna; new concepts for the last four lands (points 3290 to 3292)
+
+- **`plane.py` (new)** does for any land what round 48 did for the sea: `open` (the land behind the front as one picture), a painted mask of the standing things (`prompts/RV-stand1.txt`), `hole`, the empty ground painted free (`RV-plane1`), `lay` (ground, sheet of cut-outs, their feet); `standjs.py` puts the feet into `taiga.js`. All from the paid pixels, $0. Riverlands 148 things (horizon 240, front 690), Plains 83 in each of four seasons (345; the summer's mask fits all, shifted 1 to 2 px), Savanna 123 (325). 55 to 61 fps.
+- **The Savanna took five tries. What was wrong, in order:** (1) the land behind ended where the front hill covered it, sky showed when dragged: `SA-under1` paints it on; (2) read from that picture, the mask made all left cliffs one piece: `pieces.py` keeps the first mask's pieces and grows them into the second; (3) terraces that touch slid up to 83 units apart: the near ones are cut from the whole picture, those behind from a picture where the near ones are taken away (`SC-under1`), and long shared edges move as one; (4) edges smeared on in code were seen as grey slabs; (5) cliffs nearly at the horizon now belong to the ground picture. `slide.py` lists what slides apart. A made-up purple cliff on the right was taken out.
+- **Stills at the camera's middle hide all of this: look at -320, 160 and 320 beside the painting.**
+- **Four lands from scratch:** `lipask.py` (only the finished front attached), nine ideas (`new-<c>-e -f -g`), then mending: water and lava out of the middle, the volcano lowered, boulders halved, and after every edit `lippaste.py`, because the painter lets the front's plants grow again each time. Shown: Marsh B `-e6`, C `-f8`; Tundra C `-e6`, D `-f6`; Desert A, B (old), C `-e`, D `-f5`; Volcanic B `-e5`, C `-f5`, D `-g5`.
+- The Volcanic drafts have a dark sky; in the scene the land needs a sky of its own, as the Wasteland has.
+- **Waiting on the designer:** the pick for the four lands ($0.36 each at full size); as in round 48 the Riverlands' cave, Hills B, the Plains' rest, Taiga and Mountains.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

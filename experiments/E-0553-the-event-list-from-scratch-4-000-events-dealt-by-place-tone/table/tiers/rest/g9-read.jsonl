@@ -1,0 +1,32 @@
+{"kind": "sense", "id": "n0098-4L2", "fault": "Horse armor standing inside a room could not be seen shining through a window from miles away.", "serious": 3}
+{"kind": "sense", "id": "n0176-4G1", "fault": "If the overseer needs a spyglass to see the cards, her sister could hardly read her signs from below.", "serious": 2}
+{"kind": "sense", "id": "n0176-4L1", "fault": "No reason is given for watching a runaway all day instead of riding out to catch him at once.", "serious": 3}
+{"kind": "sense", "id": "n0342-2L1", "fault": "Nothing depends on the savanna; traffickers could pass by and then stop at a fort in any land.", "serious": 3}
+{"kind": "sense", "id": "n0342-3G2", "fault": "No reason why one lady would send two maids for the same captive without telling them.", "serious": 3}
+{"kind": "sense", "id": "n0342-4L1", "fault": "Traffickers would not mark hidden camps on a shared map, where rivals could take the captives first.", "serious": 3}
+{"kind": "sense", "id": "n0098-3G3", "fault": "a guard who wears her own helmet every day would know it again by its fit and its dents", "serious": 2}
+{"kind": "sense", "id": "n0098-4L2", "fault": "armor standing inside a room would not be seen shining through a window from miles away", "serious": 3}
+{"kind": "sense", "id": "n0176-4L1", "fault": "overseers would not watch a runaway all day; they would ride after him at once, and the story does not say why they waited", "serious": 3}
+{"kind": "sense", "id": "n0271-3G3", "fault": "'giving her friend her cake' is unclear about whose cake goes to whom, so the trick needs a second reading", "serious": 2}
+{"kind": "sense", "id": "n0342-2L1", "fault": "nothing in it needs the savanna; traffickers could walk past the fort and then turn in at the gate in any land", "serious": 3}
+{"kind": "sense", "id": "n0342-3G2", "fault": "two maids of the same lady would know each other, and a lady would not send both to bid for the same captive", "serious": 4}
+{"kind": "sense", "id": "n0342-4L1", "fault": "traffickers would not mark hidden camps on a shared map for their rivals to use", "serious": 3}
+{"kind": "same", "ids": ["n0342-2L2", "n0342-4L2"], "alike": "Bad weather traps traders inside, so they keep dealing and we profit", "serious": 4}
+{"kind": "same", "ids": ["n0271-3L1", "n0271-3L2"], "alike": "Fresh news of moving lava keeps the squad off a burning road", "serious": 4}
+{"kind": "same", "ids": ["n0176-2G2", "n0176-4G3"], "alike": "Resting thrall is spotted from above and gets a friendly but chilling signal", "serious": 4}
+{"kind": "same", "ids": ["n0098-4L1", "n0098-4L2"], "alike": "Golden horse armor draws plains riders in, and they buy something costly", "serious": 4}
+{"kind": "same", "ids": ["n0271-2G3", "n0271-2L2"], "alike": "Mercs who always get lost use the new map and come home on time", "serious": 4}
+{"kind": "same", "ids": ["n0098-2G3", "n0098-3L2"], "alike": "Cleaning a rusty old weapon at the bench reveals a hidden surprise", "serious": 3}
+{"kind": "same", "ids": ["n0176-2L1", "n0176-4L1"], "alike": "Thrall runs, but overseers see the open ground, so the escape fails", "serious": 3}
+{"kind": "same", "ids": ["n0342-3L1", "n0342-3L2"], "alike": "Sketches sell captives to buyers in advance, with ships crossing the sea", "serious": 3}
+{"kind": "told", "new": "n0176-2G2", "old": "e0515-3", "same": "Thrall resting behind the woodpile is caught by a watcher, goes straight back to work", "serious": 5}
+{"kind": "told", "new": "n0271-4G2", "old": "n0473-1", "same": "Toughest merc, secretly scared of monsters, leaves a candle burning at night", "serious": 4}
+{"kind": "told", "new": "n0342-3G2", "old": "e0553-2", "same": "Two buyers for the same purse bid each other up", "serious": 3}
+{"kind": "told", "new": "n0098-2G1", "old": "n0098-4", "same": "Freshly oiled weapon is too slippery, and its merc is made a fool", "serious": 3}
+{"kind": "told", "new": "n0176-4G4", "old": "e1152-2", "same": "Overseer sees people from afar, tells the cook, hot soup is waiting on arrival", "serious": 5}
+{"kind": "told", "new": "n0342-3G3", "old": "e0302-4", "same": "Captive market buyer pays with false coins and is caught at once", "serious": 4}
+{"kind": "told", "new": "n0176-3L2", "old": "e4272-1", "same": "Runaway gets stuck in the marsh, is glad of rescue, ends up captive", "serious": 3}
+{"kind": "told", "new": "n0176-4L2", "old": "n0663-3", "same": "Our mercs mend a trader's broken cart wheel and get goods in thanks", "serious": 3}
+{"kind": "told", "new": "n0176-2L2", "old": "e3634-1", "same": "Hunter waits where deer come to drink, brings home huge amount of meat", "serious": 3}
+{"kind": "told", "new": "n0271-4G3", "old": "e3335-3", "same": "Helpful tidier sorts everything by colour, ruining the order and costing work", "serious": 3}
+{"kind": "told", "new": "n0098-2L2", "old": "e2689-3", "same": "Outsiders bring rusty weapons to our weapon room; we oil them, get paid", "serious": 3}

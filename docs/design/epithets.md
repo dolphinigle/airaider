@@ -53,12 +53,12 @@ An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the des
 
 ## For the event writer
 
-- **When:** the first time in a playthrough that anybody earns an epithet of that kind. So the event is seen at most once a game.
+- **Two kinds of event (point 3305).** *The main event:* once a game, the first time anybody earns an epithet of that kind. *The small news:* a line in the newspaper, only for the four epithets that several people can earn, each time somebody after the first earns it. **One of each is enough:** one main event an epithet, one small news item a repeatable epithet.
 - **The trigger is the deed itself.** {A} is the person who did it. The story may use what the deed and "What is also true" say, and nothing else: which quest, land, boss, squadmates, building or season it was changes from game to game.
 - **{A} can be a man or a woman.**
 - **{A} is a merc or a thrall, and the two are different stories.** A merc is one of the company: praised at the table, proud of the name. A thrall is a captive who serves it: the name comes from people who own them. An event for one of the 16 shared deeds must read rightly for both, or have a merc version and a thrall version. *Claude's:* where the story turns on being free or being owned, write two.
 - **The event is where the company gives {A} the name,** so the story must work with any name.
-- **How many events:** 17, and the level 21 one, which is 21 kinds. *Claude's default, asked and not answered:* one event for level 21, not one for each skill (that would be 38 in all).
+- **How many:** 17 main events (one for level 21, whatever the skill), and for twenty years one for each of the 24 personalities and one for each of the 9 peoples (point 3297): 50. Small news: 4 (Late Bloomer, Master of a skill, the Genius, twenty years).
 - **Twenty years:** the story is about who {A} is, never about age or long service (the rule below).
 - The rules of event writing: [prompts.md](prompts.md) "Writing events"; the design of events: [events.md](events.md).
 
@@ -72,6 +72,10 @@ An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the des
 
 ## For the builder
 
+- **Which name shows** (point 3304): the latest epithet earned, until the player picks another they have. *Claude's reading:* a picked name stays when a new one is earned.
+- **No two people in the company wear the same name:** a written name already in use is skipped.
+- **The AI's call gets:** the deed and "What is also true"; merc or thrall; gender; archetype or disposition with its Who and Talks ([archetypes.md](archetypes.md)); persona and bio; the skill or fighting style; the names already worn; two or three written names for the same person and deed as examples. It gives back one name of one to four plain words, said between the first and last name. For twenty years, the core rule under Names, and the call never mentions the years.
+- **Not wanted** (point 3304): lines for the moment of gaining one, written newspaper pieces, working out how often each comes.
 - **Lucky Boot:** a check must be able to pay a Mythic (v5 caps a check's prize at 40% of the quest's budget).
 - **Butterfingers, the Brains:** need a Nightmare quest with three checks.
 - **Never Good at It:** the cap is the star's (2 levels a star + 10; mercs.md). XP three levels past it costs 11,157 at 1★, 17,230 at 2★, 24,833 at 3★, 70,163 at 4★: about 33, 51, 73 and 208 weeks of lessons under a level 20 trainer (338 XP a week, *Claude's estimate from the Merc WP table x 10*); out of reach by Job work alone. At 4★ it is level 21, so it can come with a level 21 epithet.

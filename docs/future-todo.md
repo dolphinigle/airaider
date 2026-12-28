@@ -1359,7 +1359,7 @@ The designer: "we are adding a new biome: Wasteland." What a land has in v6, to 
 
 ## FT-159: v6: design the epithets
 
-**Status:** the list is settled, 18 deeds ([epithets.md](design/epithets.md), points 3280, 3281); final (point 3283); left: the 521,504 offline names (E-0714: being written, point 3293), how often each comes, the events (FT-150) ([E-0712](../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md)), v6 · **Reported:** 2026-12-28
+**Status:** the list is settled, 18 deeds ([epithets.md](design/epithets.md), points 3280, 3281); final (point 3283); left: the 521,504 offline names (E-0714: being written, point 3293); the events are another session's (FT-150) ([E-0712](../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md)), v6 · **Reported:** 2026-12-28
 
 The designer, verbatim: "add todo for design for v6: epithets".
 
@@ -1372,6 +1372,7 @@ The designer, verbatim: "add todo for design for v6: epithets".
 
 The designer, verbatim: "for this particular epithet the naming shouldnt stem from things like old etc. it should be the core epithet of the unit, so essentially their epithet is unlocked after 20 years. pls RECORD this rule also for later when v6 impl ai epitehts".
 
+- What the AI's call gets for every epithet, and which name the card shows: [epithets.md](design/epithets.md) "For the builder" (point 3304).
 - The call for this epithet is given who they are, never "twenty years" as the thing to name; the written names for the AI-off game follow the same rule ([epithets.md](design/epithets.md) "Names").
 
 ## FT-161 — Decide which AI options v6 offers
@@ -1387,6 +1388,5 @@ The designer, verbatim: "add todo: decide what ai options to provide for v6".
 
 **Status:** open, next after FT-128's stories · **Reported:** 2026-12-28 (D-1103 point 3297)
 
-- **Two events for each of the 17 epithets of epithets.md, twenty years apart;** they come the first time in a playthrough that anybody gets it. Read epithets.md "For the event writer" first: the deed is the trigger, {A} can be a man or a woman, a merc or a thrall, and the story works with any name. Mercs only: the Rental; thralls only: Could Have Run.
-- **Twenty years: one event for each personality and one for each people** ("around 35"), about who {A} is, never about age or long service (point 3281).
+- **50 main events and 4 small news items (points 3297, 3305):** epithets.md "For the event writer". Read it first: the deed is the trigger, {A} can be a man or a woman, a merc or a thrall, and the story works with any name. Work: E-0553 `epithets.py`.
 - **To clear up:** the 43 nickname events already in the final list (E-0553 `one.jsonl`: a 5★ skill 21, mastering a skill at level 20 21, twenty years 1) were written for the older epithets.
