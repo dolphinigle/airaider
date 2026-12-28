@@ -6499,3 +6499,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3274. **v6: the Contracts Office always has one resource request and one loan request, once it has two (2026-12-28, the designer; FT-125).** "also pls add note to change how contract office work in v6: after you unlock two sidequests, it always guarnatee one rss request and 1 loan request". *Claude's reading:* from the second place (v5's tier-2 Second Offer upgrade), one place always deals a Supply request and the other always a Merc loan, in place of v5's random kind for each; captive requests keep their own places (point 2437).
 
 3279. **The two orbs' icons are accepted** (2026-12-28, the designer, on the blue orb with two arrows and the golden orb with a plus, E-0670 `orb-0`). Verbatim: "ok they look good. save and record. then redy for compact and whats next"
+
+3284. **Next concept: dragging a unit; the corner notes (toasts) need no concept art** (2026-12-28, the designer; E-0713, E-0671). Verbatim: "then yes lets finish up the concept arts. concept art dragging a unit. corner notes doesnt need one i think."

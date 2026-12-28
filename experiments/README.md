@@ -589,4 +589,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0710](E-0710-the-cast-mended-varied-work-pictures-fewer-bells-the-missing/) | the cast mended: varied work pictures, fewer bells, the missing RPG jobs | lab | running |  | 2026-12-28 |
 | [E-0711](E-0711-the-inventory-for-v6-a-playable-mock-of-the-page-and-of-ever/) | The Inventory for v6: a playable mock of the page and of every item being used | lab | done | accepted (D-1103 point 3272): three columns, and the item is used in the middle of the page with no window over it; the mock is the guide, nothing painted | 2026-12-28 |
 | [E-0712](E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/) | "Epithets for v6: the conditions, rare enough that each first one is an event" | research | running |  | 2026-12-28 |
+| [E-0713](E-0713-dragging-a-unit-for-v6-a-playable-mock-of-the-person-in-hand/) | "Dragging a unit for v6: a playable mock of the person in hand" | lab | running |  | 2026-12-28 |
 <!-- index:end -->
