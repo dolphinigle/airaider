@@ -46,7 +46,7 @@ Every item has a star (D-0963). Unit items work on mercs, captives and thralls a
 5. **Attribute trade**: +1 to one attribute and −1 to another. The odds tend to flatten the attributes, but by luck it can skew them further.
 6. **Healing potion**: heals an injury.
 7. **Reroll an attack**: rerolls all of a fighter's attack mods with the usual odds (a higher star gives more mods), so the count can rise or fall. The attack gets a new name (D-0967).
-8. **Annul a skill** (Orb of Annulment): removes a random skill. It is high risk and very rare (D-0967).
+8. **Annul a skill** (Orb of Annulment): removes a random skill. It is high risk and very rare (D-0967). **v6: only on a unit with three skills or more** (D-1103 point 3262; v5 does not ask for it).
 
 The volatile forms and Annul are chosen risks on a unit. The plain forms stay risk-free (D-0961, D-0962).
 

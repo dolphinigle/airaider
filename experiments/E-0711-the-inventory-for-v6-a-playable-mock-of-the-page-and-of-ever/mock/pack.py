@@ -17,7 +17,7 @@ for f in ('people.js', 'others.js'):
 SK = 'Mining Leadership Lore Roguery Survival Artistry Negotiation Intimidation Smithing Doctor Alchemy Melee Ranged Magic Spirit Nature Athletics Cooking Crafting Tailoring'.split() + ['Animal Handling']
 I = {**{'Skills and attributes / ' + k: 'sk-' + slug(k) for k in SK}, **{'Skills and attributes / ' + k: 'at-' + a for a, k in dict(str='Strength', dex='Dexterity', int='Intelligence', cha='Charisma', con='Constitution').items()},
  **{'Prizes and items / ' + k: 'it-' + v for k, v in {'Healing Potion': 'heal', 'Raise a star': 'raise', 'Raise the best skill': 'best', 'Risky star raise': 'risky', 'Skill training': 'xp', 'Random skill training': 'xpr', 'Add a craft skill': 'craft', 'Add a fighting skill': 'fight', 'Risky new skill': 'newrisk', 'Trade attributes': 'attr', 'New attack': 'attack', 'Remove a skill': 'annul'}.items()},
- **{'Injuries / ' + k: 'in-' + a for a, k in dict(str='Arm', dex='Leg', int='Head', cha='Face', con='Chest').items()}, **{'What a unit is or does / ' + k: k.lower() for k in ('Merc', 'Thrall', 'Captive')}, 'Company numbers / Gold': 'gold', **{'Damage types / ' + k: 'dt-' + slug(k) for k in 'Physical Lightning Frost Dark Spirit Fire'.split()}}
+ **{'Injuries / ' + k: 'in-' + a for a, k in dict(str='Arm', dex='Leg', int='Head', cha='Face', con='Chest').items()}, **{'What a unit is or does / ' + k: slug(k) for k in ('Merc', 'Thrall', 'Captive', 'Idle', 'On a quest', 'Hurt')}, 'Company numbers / Gold': 'gold', **{'Damage types / ' + k: 'dt-' + slug(k) for k in 'Physical Lightning Frost Dark Spirit Fire'.split()}}
 for k, n in I.items(): ico(k, n, 170 if n.startswith('it-') else 110)
 A = X('0663') + 'mock/play/art/'
 def one(p):
