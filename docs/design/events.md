@@ -30,7 +30,7 @@ The design of every event: what writes its words, how one is valued against the 
 
 **Every event is one of four kinds** (the designer, 2026-12-28: "each event has three catgoeries: MUST, QUEUED, and RANDOM"; "minor events does not apply"). For v6; the final list says it in the field `slot` (E-0553 `slots.py`). At the start of each week the game goes down this list and stops at the first line that gives something:
 
-1. **MUST: everything due this week is shown, and nothing else.** Two at once are both shown. They never wait. Raiders are coming, the raid hit us, a faction comes to collect, a captive or thrall escapes.
+1. **MUST: everything due this week is shown, and nothing else.** Two at once are both shown, side by side and equally large, and every MUST story carries a red BREAKING stamp, also alone (points 3511, 3519). They never wait. Raiders are coming, the raid hit us, a faction comes to collect, a captive or thrall escapes.
 2. **QUEUED: the first in the queue is shown, one a week.** The rest wait. A building opens, the Embassy opens, a new Prestige tier, a faction's first times (favour, blueprint, recruit, gift), a faction may start raiding us, everything about a conflict or an alliance between factions (brewing, start, end), and the first time ever for each epithet.
 3. **RANDOM: only now is the roll made** (its chance and shares: "The values" above). Most events are these: 5,316 of the list.
 
@@ -336,7 +336,9 @@ What surely follows from what the player did or the week brought: a building sta
 
 **A new friendship or rivalry is no news** (point 3484; the designer: "the "x becomes friends" etc shouldnt be a news, its not important. the important ones area already minor events"). *Claude's reading:* the paper and the week's report tell neither; the `small.py` rows "friends, rivals" stay unused. Good friends, best friends, sworn enemies, love, weddings and break-ups keep their small news.
 
-**Every important memory has one** (points 3432, 3433, 3436): a memory is important when it is Rare or up, or a first.
+**A faction's envoy can be a man or a woman, so no event says which** (point 3495): every faction has two, and either may come. An envoy is "they" (point 3497), or is called by their job ("the trade captain") where "they" could mean somebody else. 80 stories changed (`envoys.py` in E-0553); other people of a faction keep their he and she. The rule: [factions](factions.artifact.html).
+
+**Every important memory has one** (points 3432, 3433, 3436): a memory is important when it is Rare or up, or a first. The first 5★ captive sold through a captive request is one of them (point 3509, `first_sale.py`); that week it replaces the ordinary handover's news.
 
 ### A building's tier-up (points 3263, 3287, 3296, 3322, 3370, 3399, 3400, 3413)
 
@@ -355,10 +357,44 @@ What surely follows from what the player did or the week brought: a building sta
     - **3★:** large, heavy headline, in colour, with its story; alone beside its picture, or two side by side.
     - **1★ and 2★:** small, four in a row, picture and headline only, thin type (2★ bolder), the picture in brown ink like the paper's filler; its colours come back under the pointer and when opened.
   - **The quest is a story like them, by its difficulty** (easy 1, medium 2, hard 3, nightmare 4): the place, who went, against whom, Won or Lost, who was hurt, what it paid.
-  - **At the foot the small personal news** (points 3446, 3482, 3486), what is no small news event: a bordered box a kind of news, its word set into the border's top line; in it the people's sprites in colour, several side by side, one fact under each. INJURED and HEALED: the injury's stars; LEVEL UP: the new level; LEARNED: the skill's icon, never its name; HIRED (lent out) and SOLD: the gold; MADE THRALL: the icon of what the thrall is good at. A click on a small story above opens it large.
-  - **It opens with the year's name, six numbers and the people of the year** (point 3478): their sprites large, each in a woodcut frame (point 3482) with a comment in a bubble, the title and the statistic under it.
+  - **At the foot the small personal news** (points 3446, 3482, 3486, 3489), what is no small news event: a bordered box a kind of news, its word on a carved ribbon over the border's top line with a small emblem on it (a bandage, a sprig, a laurel, a book, a scroll, a barrel, a cart); in it the people's sprites in colour, several side by side, one fact under each. INJURED and HEALED: the injury's stars; LEVEL UP: the skill's icon and its new level; LEARNED: the skill's icon, never its name; HIRED (lent out) and SOLD: the gold; MADE THRALL: the icon of what the thrall is good at. A click on a small story above opens it large.
+    **The small news box** (points 3486, 3489, 3492), one recipe for every kind, so more can be added:
+    1. **A word** on the ribbon: one or two short words, at most eleven letters.
+    2. **An emblem** above it: one small drawing in the ribbon's hand, known at once at 60 px.
+    3. **What the news is about**, large (point 3496): a person, as their sprite in the pose that shows the news (hurt, cheering, standing), or the thing itself, as a new relic.
+    4. **One fact** under each: an icon, or stars, or a number, or an icon with one of them. Never a sentence, never a name spelled out.
+
+    | Word | Emblem | Pose | Fact |
+    |---|---|---|---|
+    | INJURED | bandage | hurt | the injury's stars |
+    | HEALED | sprig | cheering | the injury's stars |
+    | LEVEL UP | laurel | cheering | the skill's icon, its new level |
+    | STAR UP | star | cheering | the skill's icon, its new stars as "4★" |
+    | LEARNED | open book | standing | the new skill's icon |
+    | HIRED | scroll | standing | the gold earned, lent out on a side quest |
+    | MADE THRALL | barrel | standing | the icon of their best skill |
+    | SOLD | cart | no person: the cart | the gold for the goods |
+    | *Ready, not used yet:* NEW TRAIT, NEW RELIC, FREED | masks, ring, broken chain | | the merc, the trait's icon; the relic itself, its stars; the freed one, their best skill's icon |
+
+    - *Claude's:* **What gets a box:** one person changed, and no event of its own tells it. A thing with a story is small news or an event, never both.
+    - *Claude's:* **One box a kind a week,** in the table's order. More than eight people in one: seven and "+5". Boxes that do not fit on one line go on to the next.
+    - **To add a kind:** one line in the table `KIND` of the mock (E-0722 `mock/year/game.js`), one emblem (its prompt: `prompts/ribbon-pieces-2.txt`), one row here.
+  - **It opens with the year's name, six numbers and the people of the year** (point 3478): their sprites large, each in a carved woodcut frame of the award's own (points 3482, 3549) with a comment in a bubble, the title and the statistic under it. **Eight awards, the full list** (points 3544, 3549, accepted 3552); each goes to whoever has the most:
+
+    | Award | The most | Only if |
+    |---|---|---|
+    | Best Fighter | damage dealt | |
+    | Best Worker | work done (total WP), in any building; mercs | |
+    | Best Thrall | work done, the same way; thralls | there is a thrall |
+    | Toughest | damage taken | |
+    | Quick Thinker | skill checks passed | |
+    | Rising Star | XP gained, all skills together | |
+    | Most Hurt | injuries | somebody was injured |
+    | Best Loaner | gold from being lent out | *Claude's:* somebody was lent out |
+
+    *Claude's:* they stand in this order, four a row; an award nobody earned is left out and the rest move up; the first four that are given also stand on the front page.
   - **The week's name stands in a woodcut of its season** (point 3474): blossoms, wheat, grapes, snowy branches.
-- **The same page is the company's chronicle** (points 3447, 3464): there is no other company history. Opened at any time it shows the running year so far, and a switch turns to every past year.
+- **The same page is the company's chronicle** (points 3447, 3464): there is no other company history. A switch turns to every past year. It is opened from the old papers, where the Year in Review hangs once its year is over; while a year runs nothing hangs there (points 3512, 3523, 3540; [concept-art.md](concept-art.md) "Reading old papers").
 - The pictures and the working page: [concept-art.md](concept-art.md) section 5, [E-0722](../../experiments/E-0722-the-special-edition-for-v6-the-paper-of-the-year-s-first-wee/README.md).
 
 ### No events that teach the game (point 3186)

@@ -1,0 +1,4 @@
+"""python3 holdtone.py <paid whole.png> <approved draft.png> <out.png>   the full-size picture with the approved draft's large colours, free: the paid artist draws the same picture but lightens or blues it by 10 to 30 steps (round 72); only what is wider than 60 units moves, every line stays"""
+import sys, numpy as np; from PIL import Image; from scipy import ndimage as N
+a = Image.open(sys.argv[1]).convert('RGB'); s = (972, 405); lo = lambda im: np.stack([N.gaussian_filter(np.asarray(im.convert('RGB').resize(s, Image.LANCZOS)).astype(np.float32)[..., i], 25) for i in range(3)], -1)
+d = lo(Image.open(sys.argv[2]))-lo(a); D = np.stack([np.asarray(Image.fromarray(d[..., i]).resize(a.size, Image.BICUBIC)) for i in range(3)], -1); o = (np.asarray(a).astype(np.float32)+D).clip(0, 255); Image.fromarray(o.astype('uint8')).save(sys.argv[3]); print(sys.argv[3].split('/')[-1], 'moved by', d.mean((0, 1)).round(1), 'most', np.abs(d).max().round())

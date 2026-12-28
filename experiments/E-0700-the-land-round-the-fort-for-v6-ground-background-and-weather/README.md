@@ -597,15 +597,80 @@ All on Codex, free.
 - **Turned down before showing:** winters 7 (asked for cool light: the sky moved by 86 to 110), Riverlands winter 8 (thick frost, near snow: say "only the tips ... carry a thin rim of white frost. No snow, no white ground"), Desert autumn 7 (dry tufts as high as a person: say "withered down ... no higher than a person's shin"), Desert spring 7 (bushes .7).
 - **`plantcheck.py` (new):** a cheap look at three thirds beside the finished picture: each plant's form changed, or only its colour, 0 to 10. The round before scored 1 to 3 on palms and bushes; this one 5 to 10 on trees, bushes and reeds.
 - **Both ACCEPTED (point 3481), the bar for every land's seasons.** Saved in `docs/img/concept-art/hold/land/seasons/`.
-- **Drawn and not yet looked at or shown:** `vseason-*7`, `marseason-{spring,autumn}7`, `marseason-winter8`, `cseason-{summer,autumn}7`, `cseason-winter8`, the same way. The page's Marsh, coast and Volcanic tabs are off until then.
+- **Drawn then, looked at in round 71:** `vseason-*7`, `marseason-{spring,autumn}7`, `marseason-winter8`, `cseason-{summer,autumn}7`, `cseason-winter8`, the same way.
 
 ### Round 70: Jungle and Savanna the same way (point 3481)
 
+- **Both ACCEPTED (point 3488), the Savanna's winter without snow too.**
 - Free, 28 pictures on Codex. **Shown:** Jungle `jseason-spring15`, `autumn12`, `winter12`; Savanna `sseason-spring17`, `autumn18`, `winter16`. The land's edges in place (0 to 1 px), nearly no tint (spring and autumn; the winters' sky up to 20 bluer).
-- **The Savanna's winter has frost and no snow: Claude's reading of "for things like wasteland, it doesnt snow" (point 3333), not yet confirmed.** The Jungle's keeps its thin snow (point 3333).
+- **The Savanna's winter has frost and no snow: Claude's reading of "for things like wasteland, it doesnt snow" (point 3333).** The Jungle's keeps its thin snow (point 3333).
 - **Mistake: the word "bushes" turned the Savanna's red termite mounds into bushes a person high (11 to 14); "no round clump there" then took the mounds away (15, 16).** Mend: name the thing ("The rounded red-brown lumps ... are termite mounds of bare earth, ten in all: every one stays"). **Before a season prompt, ask a look what every round or unclear thing on the near ground is.** `moundcheck.py` (new) compares them.
 - "Coppery new leaves" in the Jungle's spring (13, 14) read as autumn: light green only.
 - The Jungle's far crowns change least in spring (the look's score 1 to 3); its palms, ferns and vines 4 to 8.
+
+### Round 71: Volcanic, Marsh and Waterside the same way (point 3488)
+
+- Free on Codex (29 pictures with round 69's first tries). **Shown:** Volcanic `vseason-spring12`, `autumn8`, `winter9`; Marsh `marseason-spring9`, `autumn7`, `winter10`; Waterside `cseason-summer10`, `autumn9`, `winter9`, its finished picture as spring (Claude's choice, not yet confirmed). Edges in place (0 to 1 px), sky moved by 5 at most.
+- **Turned down before showing:** Volcanic 7 (ground plants up to 1.8 persons), spring 8, 9 (red creepers on the ruins read as bloodstains), 10, 11 ("new shoots" came out green: name the colour); Marsh spring 7 (hanging violet blossom: a fairy grove, no witch marsh), winter 8 (thick frost, 60% of the ground white; now a thin rim); Waterside summer 7 to 9 (bushes a third bigger: "a little smaller than in the attached picture" mended it).
+- The Waterside's bushes are 1 to 2 persons high in its finished picture too; the seasons keep their size.
+- Page: the accepted lands' tabs keep only the plain view, to stay under 256 MB (about 248).
+
+### Round 72: the coast's winter bare; Volcanic, Marsh and coast seasons at full size, in the scene (point 3508)
+
+- **The coast's winter:** the old one (`cseason-winter9`) left the islands' trees in green leaf, greener than autumn (20% against 13%). `cseason-winter11`, drawn from the autumn picture ("every broad-leaved tree and bush is only trunk, branches and fine twigs"; only the pines keep green): 3%. Edges in place. Waits for the designer.
+- **Paid: 16 pictures, $1.15,** none lost: `paid-<land>-<season>-whole` (attached: the accepted draft), `-front` (attached: that season's own full-size picture). About $16.50 of the $80 is left. Layers 0 to 4 px.
+- **The paid pictures came back lighter or bluer than their drafts** (Volcanic +14 everywhere, Marsh and coast skies up to 29): `holdtone.py` (new) puts the draft's large colours back, free; `fin-*.png` are the pictures to use.
+- **`seasonplane.py` (new):** a season of a one-ground land from its whole, one paid front and two free Codex pictures (`behind-*`, `ground-*`). First tried with recolouring alone: green shrubs came into view in the Marsh's winter, and cut-outs had pale rims.
+- **Checks:** scene against painting, worst patch 11 to 25; the coast 30 and 33, in a corner where the accepted spring has 31. 59 to 61 fps. Rims enlarged: 0 to 4 of 10 to notice (Volcanic winter's broken column 4).
+- The page: the three lands' season stills are off (they are in the scene), the Wasteland's fort and Gate stills too; the new layers are saved at quality 88 for the page, the originals in `raw/sky-q94`.
+
+### Round 73: the coast's winter in the scene; season drafts of the Taiga, the Plains and the Forest (point 3515)
+
+- **The coast's winter, paid: 2 pictures, $0.14** (`paid-coast-winter-whole`, attached: `cseason-winter11`; `-front`, attached: its full-size picture), layers `WAI`, by round 72's way with its two free pictures from the start: no fault found at either end of the camera, 61 fps. The Waterside has its year. About $16.35 of the $80 is left.
+- **Free drafts on Codex, 19 pictures.** Shown: Taiga `tseason-spring2`, `autumn3`, `winter2`; Plains `plseason-spring2`, `autumn2`, `winter1`; Forest `fseason-spring2`, `autumn2`, `winter2`. Ordinary four-season lands: blossom, gold, snow. Edges 0 px, sky moved by a few steps.
+- **Turned down before showing:** the first Taiga spring and autumn (the birches only changed colour: "seen through thin leaves" is too weak, "only loose handfuls of leaves left at the twig ends, the lake seen through the crowns" works); ferns and dry stalks as high as a person in the first Forest and Taiga pictures ("no stalk and no weed sticks out", "ends below a person's ankle" mended it).
+- The Forest's and the Plains' bushes stay as big as in their finished pictures (up to 2 persons).
+- The page: the big stills saved at quality 78 (15 MB less; the originals in `raw/whole-q90`).
+
+### Round 74: Plains and Forest seasons in the scene; the Taiga drawn again; the Wasteland's winter roofs (points 3534 to 3536)
+
+- **Paid: 12 pictures, $0.86,** none lost: `paid-{plains,forest}-{spring,autumn,winter}-{whole,front}`, attached: the accepted draft, then the full-size picture (`fin-*`). About $15.49 of the $80 is left.
+- **Forest, $0.14 a season instead of $0.29:** `seasonmove.py` (new) makes the three layers behind the front from the finished summer's shapes and two free pictures (HOWTO step 0c). No fault found at either end of the camera, 61 fps.
+- **Plains:** by step 0b. A flat purple smudge beside the oak at one end of the camera: a spot the summer's cut-out had never painted, hidden behind another one (dark green in summer). `seasonplane.py` now cuts such flat hidden spots away; the summer is mended too.
+- **Wasteland:** `snowroof` in `LANDS`; the land has no snow.
+- **The Taiga, 12 free drafts.** Shown: R (`new-taiga-te1`) and S (`new-taiga-te3`). The concept picture was laid into the wide frame (`fromart.py taiga`), the painter filled the rest.
+  - Turned down: the first four (fireweed 1.4 to 2.4 persons high, because what is painted was to stay; path 90 to 120 units; a trench through the earth). With the banks emptied too, the plants are .3 to .6.
+  - A placeholder path of the exact width was painted twice as wide. What worked: an orange column over the too wide path, "a footpath exactly half as wide as the orange column", and plain earth under the edge: 53 to 64 units (the old one 29).
+  - Kept in both: the near shore hidden behind tree tops (point 3388), the lake with the mountains in it, the peaks (point 3365).
+
+### Round 75: the Taiga from scratch, the strip as thin as the Mountains' (point 3543). Waiting for the designer
+
+- Eight free drafts (`new-taiga-u1` to `u8`), nothing edited: attached a flat template with the Mountains' own front shape and a path 60 wide, then the accepted fort picture for place and style.
+- **Shown: T (`u7`, lowered by 33 units to the fort's floor: `u7low`).** Strip 712 to 775 (the Mountains 710 to about 780; R and S 110 to 130 thick), path .7 to 1 person, plants .3 to .6, near shore hidden, 8 of 10 beside the concept picture.
+- **Turned down:** u1 to u4 (flowers in the middle over a person high; "plain, closely mown turf" there mended it; u4's strip only 25), u5, u6, u8 (a shrub or tuft over .6, or the near shore seen).
+
+### Round 76: four lands' seasons at full size; Hills and Tundra drafts; Taiga U and V (points 3557 to 3559)
+
+- **Paid: 24 pictures, $1.72,** none lost: `paid-{riverlands,jungle,savanna,desert}-{spring,autumn,winter}-{whole,front}`, attached: the accepted draft, then the full-size picture. About $13.77 of the $80 is left. In the scene: `RVS RVA RVW`, `JUS JUA JUW` (step 0c), `SAS SAA SAW`, `DES DEA DEW`. 49 to 60 fps; no fault left at either end of the camera.
+- **Mended by code, free:**
+  - The separately painted fronts made stacked ledges of the near path. `pathown.py` (new) lays the full-size picture's own path back, also in the Plains' and the Forest's seasons.
+  - Hidden magenta in cut-outs that stand before the sky (the Savanna's far mountains, seen at one end of the camera; also out of sight in the Marsh's spring and the coast). `seasonplane.py` finds it now; those lands were laid again.
+  - The Desert's rock under the path had a smeared patch since the summer (the trench cover); the painting's own rock is back in all four seasons.
+- **Free drafts on Codex, waiting for the designer.** Hills: `hseason-spring1`, `autumn2`, `winter1`; turned down: `autumn1`, `autumn3`. Tundra: `useason-spring1` (41% white), `autumn1` (19%), `winter1` (38%), no green in any. Edges 0 px.
+- **Taiga U (`new-taiga-rt1`) and V (`new-taiga-st2`):** T's front cut out and laid over the land of R and of S, whose hidden part was painted in free (`behind-taiga-*`). Strip 710 to 775.
+- **The page:** the old Taiga (rounds 20 to 31) is off it, the finished lands' stills are 2,332 wide: 260 of the 268 MB it may hold.
+
+### Round 77: Hills and Tundra seasons at full size; the picked Taiga U through the year (point 3561)
+
+- **Paid: 12 pictures, $0.86,** none lost: `paid-{hills,tundra}-{spring,autumn,winter}-{whole,front}`, attached: the accepted draft, then the full-size picture. About $12.91 of the $80 is left. In the scene: `HLS HLA HLW` (step 0c), `TUS TUA TUW` (step 0b, `LOW=779`). 61 fps, no fault left at either end of the camera.
+- **New small tools, all free:**
+  - `icewater.py`: the fjord's living water only where the season's sea is open (spring 32%, autumn 57%, winter none); `darker` in `LANDS`: the seasons' darker water.
+  - `rockown.py`: the painting's own rock under the path (the trench cover had smeared the Tundra's ice wedge, in summer too; round 76's Desert mend made a tool).
+  - `noghost.py`: outlines of the ice spires left on the hidden ground, seen as thin wires beside them when the camera moves.
+  - `snowfar.py`: summer green on winter hills that only show when the camera moves.
+- **Taiga U's seasons, 7 free drafts, waiting for the designer:** `uuseason-spring3`, `autumn2`, `winter1`; attached: U. Birches bare 6 to 8 of 10, near and in the valley; edges 0 px; plants .6 at most.
+  - Turned down: `spring1`, `autumn1` (the valley's small birches only changed colour; "no round leafy crown is left anywhere" mended it), `spring2`, `autumn3` (bushes over .6 on the near ground).
+- The page is at about 267 of 268 MB: the older Taiga L has to leave it when U is at full size.
 
 ## Next, in an experiment of its own
 

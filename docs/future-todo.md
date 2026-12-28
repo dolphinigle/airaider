@@ -2,6 +2,8 @@
 
 Designer ideas recorded for later consideration. These are not approved implementations or additions to the current balance pass. Current playtest balance feedback lives in [balancer-todo.md](balancer-todo.md).
 
+**What is left for v6, on one page: [v6-todo.md](v6-todo.md)** (D-1103 point 3556). An entry here keeps the exact words and the details; a v6 entry also gets its row there.
+
 ## FT-001 — Deadline request system
 
 **Status:** superseded and built: the Contracts Office board (D-0405, D-0418) and the captives and training rework (D-1094, D-1096; design/captives.md, training.md) replaced D-0389's request handover · **Reported:** 2026-11-06
@@ -382,7 +384,7 @@ So a faction's war, crisis, feast or change of leader is a long-lasting event. I
 
 ## FT-042 — Faction leaders, and the NPC unit kind they need
 
-**Status:** their pictures are started for v6 (D-1103 point 3484, E-0725); the NPC kind of unit stays a todo · **Reported:** 2026-11-25 (D-1103 points 347, 348)
+**Status:** todo, a new system; no pictures of them for now (D-1103 point 3493, Claude's reading) · **Reported:** 2026-11-25 (D-1103 points 347, 348)
 
 The designer, verbatim: "leader is defo a todo. it requires a NPC mechanic which we dont have yet. i.e., now unit is either merc, thrall, or captive. this adds a new one NPC. so difficult and a new system". So a faction's named leader waits for a fourth kind of unit, the NPC, beside mercs, thralls and captives. The research behind it: Songs of Syx's rulers with traits and heirs; Kenshi's, CK3's and Bannerlord's leaders whose fate changes their faction; Shadow of Mordor's Nemesis (docs/reference/world-alive-factions-games.md). An NPC could later also serve envoys, guests and the like.
 
@@ -436,6 +438,8 @@ The designer, verbatim: "add to todo for the real game to make the base view has
 **Merc bedrooms too** (2026-11-28, D-1103 point 597). The designer, verbatim: "btw for the real game, pls add note next to the one saying building should have multiple views: should also allow you to view merc bedrooms in a similar "room" views." So the same room view also shows the Dormitory's merc bedrooms: each merc's own bedroom image (FT-046, drawn from its Quarters goods), with the merc's sprite inside, to zoom and pan around like the buildings' rooms.
 
 ## FT-048 — Building materials: not always wood, and no "a or b" options
+
+**BUILT (D-1136, D-1165):** each cost names its goods by building and half-tier, every one required.
 
 **Status:** for the real game, not designed · **Reported:** 2026-11-27 (D-1103 point 566)
 
@@ -670,6 +674,8 @@ The designer, verbatim: "the goods screen on the left is way too crowded i think
 - **(2b) Integers in storage too (D-1103 point 1112):** the designer, verbatim: "for v6 coding, pls note that we want integers for most stored things, e.g,. manpower calcs, etc. for example, thralls take 0.5 while mercs take 1.0 right? we can just internally store them as 1 and 2. thingsl ike that." v6 stores counts and costs as whole numbers in a smaller unit (manpower: a merc 2, a thrall 1; goods, favour, XP and WP the same way, one scale each), so sums never drift with floating point and saves compare exactly; display divides where a player should read the old number. List every fractional stored field from v5's types first (P's halves and tenths included) and pick each one's scale.
 
 ## FT-077 — Enemy skills: several names each, per faction
+
+**DROPPED (2026-12-28, D-1103 point 3562), the designer:** "they should be just generic names, nobody read them."
 
 **Status:** v5 or later, to do · **Reported:** 2026-12-06 (D-1103 point 1099)
 
@@ -1130,9 +1136,9 @@ The designer (2026-12-25), verbatim: "yup looks good. pls record as final concep
 
 The designer (2026-12-26), verbatim: "we are going to remoev (pls note this) those texts in v6. only actual quests have texts. ordinary requests only have the quest giver as flavor". Leave out v5's sentences on requests (`contracts/index.ts` and `contracts/broker.ts`, `o.text` / `r.text`): a goods, relic, loan or captive request shows its giver (`quest-givers.json`) and its data. A quest's text comes from the pool by location and faction (E-0683, for v6's final places; point 2773): `experiments/E-0683-the-quest-texts-again-for-v6-s-final-places-and-enemies/quest-texts.jsonl`, a line for each of the 360 places (`id` as in E-0676, one enemy each), 2 texts a faction and 4 for nobody's (`none`); " / " in the woods' texts is a line break, which replaces v5's one `HOOK` a faction (`factions/deals.ts`).
 
-## FT-135 — v6: draw the eighteen envoys, and the nine faction homes
+## FT-135 — v6: draw the 72 envoys, and the nine faction homes
 
-**Status:** the envoys are started (D-1103 point 3484, [E-0725](../experiments/E-0725-faction-envoys-and-leaders-for-v6-who-they-are-then-their-pi/README.md)); the homes wait · **Reported:** 2026-12-26 (D-1103 point 2602)
+**Status:** the envoys and the homes are started; now four men and four women a faction, different bodies, one personality (D-1103 points 3484, 3493, 3500, [E-0725](../experiments/E-0725-faction-envoys-and-leaders-for-v6-who-they-are-then-their-pi/README.md)) · **Reported:** 2026-12-26 (D-1103 point 2602)
 
 The designer (2026-12-26), verbatim: "envoy is basically just the envoy splash and sprites, correct? in that case, we want two for each faction, one male one female". Each faction's envoy (title, race, look and voice in `v5/src/engine/data/factions.ts`: a shieldbearer, a knight of the court, a court scribe, a trade captain, a warrior, a fence, an emissary, an appraiser, a slave trader) as a man and as a woman, a splash and sprites by [unit-art.md](design/unit-art.md). The scene: `quest/snow-wastes/snow-wastes-1-faction-envoy.jpg`. The nine homes (one line each: `v5/src/engine/data/worldmap.json` landmarks) are places for the world map and the quests that events open, drawn as any place.
 
@@ -1417,3 +1423,24 @@ The designer, verbatim: "ad todo to add icons for all the body types too".
 
 - **Which (12, `BODY_TYPES` in v5's `content.ts`):** Hunk, Bara, Musclegut, Bear, Chubby, Lean, Mature, Slender, Curvy, Voluptuous, Athletic, Thick. They show an emoji today (D-1212) and were not among E-0670's 902 icons. Slender is a man's and a woman's; *Claude's question:* one icon or two.
 - **How:** the accepted colour woodcuts, four to a call ([art.md](design/art.md#8-icons-and-small-art), E-0670).
+
+## FT-169 — v6: a "skip battle" button
+
+**Status:** to build, v6 · **Reported:** 2026-12-28
+
+The designer, verbatim: "for v6 add a "skip battle" button that just skip the current battle, pls add this note" (D-1103 point 3507).
+
+- **What it does:** jumps to the end of the battle being watched; the quest then plays on (the next place, a check, the next battle). The result is the one already worked out, as with watching.
+- **Today:** v5's Skip (`Run.tsx`) jumps to the result of the whole quest. *Claude's question for the v6 screen:* keep that one beside it, or not.
+- **Where:** the watched quest's screen, `screens/midquest-1-fight.jpg` ([concept-art.md](design/concept-art.md)).
+
+## FT-170 — v6: polish, things move the way they would by hand
+
+**Status:** to do, v6 · **Reported:** 2026-12-28
+
+The designer, verbatim: "add note for v6: polish. for example, newspaper should unfurl, thigns like that. do not make it annoying but make it polished" (D-1103 point 3517).
+
+- **The idea:** when a thing opens, closes, arrives or is pressed, it moves as the real object would. The week's paper unfurls.
+- **Already asked for:** the faction pennant unfurls like a flag (point 2670), the sprites' own sounds (FT-066), rain bouncing off the roofs (point 3076).
+- **Never annoying, *Claude's* measure until the designer sets one:** under half a second for anything opened often; the player never waits for it (a press finishes it at once, and the content can be read and pressed meanwhile); the bigger moves only for things seen once a week or less; one switch in the settings turns them down.
+- **Next, in v6:** one pass over every screen with a list of its things and the one movement each gets, shown to the designer before it is built.

@@ -116,3 +116,13 @@ Haiku on the pairs: easier to see on the pale board when large, about equal at 4
 **The points icon is a gold star now (2026-12-27, D-1103 points 3088, 3090; E-0701):** `raw/cut/points-star.webp`, in `where.json` by hand (`rest.py` would put the old wooden figure back).
 
 **The two orbs for relics, accepted (2026-12-28, D-1103 points 3272, 3279; Codex, no cost, one sheet, 79 s):** `orb-0`, two ideas each, `icons4` word for word. In use: `orb-0-0` reroll, a blue orb with two white arrows, `orb-0-1` exalt, a golden orb with a white plus; both in `table.txt`, `rest.py` and `where.json`. Spares: `orb-0-2` a die in the blue orb, `orb-0-3` golden rays. Haiku, beside five other item icons (`orbs-look.py`): whole, the same hand, a pair, clear at 32 px; the first sample (`k-6-1`, an orb on a stand) reads worse when small.
+
+## The missing icons (2026-12-28, D-1103 point 3562; FT-151, FT-168, FT-166, FT-129): 36 drawn, the rest waits for the designer's yes
+
+`missing.py POINT` holds the whole table, 147 rows (102 items by half star, 13 bodies, 32 small ones), and writes `missing.json`, `missing-sheets.json`, the prompts (`icons4` word for word) and two job lists: `jobs-m-pilot.txt` (9 sheets, drawn) and `jobs-m.txt` (28 sheets, waiting). Page: the first tab of "Icons on paper", the rest of the table in words.
+
+- **One ladder for every item, Claude's:** the kind keeps its accepted sign; the better, the richer: worn, plain, rope or straw, dark red copper, silver, gold, wings, wings on a sunburst.
+- **Shared, not drawn:** A friend is gone = Someone leaves; Outlaw = the Bandit's; Traveler = the Wanderer's; settings are words only (E-0703); a faction in debt or at war has icons already.
+- **To go on after the yes:** `approved` in `art-table.json`, `xargs -P 5 -I{} bash draw-codex.sh {} < jobs-m.txt`, `python3 missing-look.py raw/look/missing z`, a Haiku look, `python3 all.py OUT`. When accepted: names into `table.txt`, `rest.py` and `where.json`.
+- **Learned from three rounds (the first takes are in `raw/pics/first`, `second`, `third`):** a step that is only a colour of trim, small wings or a rope of the same colour is lost at 32 px; a step needs its own shape or a strong colour. "Tiny" and "small" do nothing, since every icon is cut to fill its square. Pale wings vanish on paper.
+- **Beefy and Burly drawn apart (point 3564):** two big bellied men with the same bare chest looked the same; bald and flexing against shaggy, bearded and in fur. The first take of that sheet: `raw/pics/fourth`.

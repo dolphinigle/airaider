@@ -1,0 +1,1031 @@
+[
+ {
+  "id": "heal-1",
+  "group": "Items",
+  "name": "Healing Potion 1★",
+  "artConcept": "a tiny heart-shaped glass vial with only a few drops of red potion at the bottom",
+  "concept": "Healing Potion 1★ (Items)"
+ },
+ {
+  "id": "heal-1.5",
+  "group": "Items",
+  "name": "Healing Potion 1.5★",
+  "artConcept": "a clear heart-shaped bottle, the lower half red potion and the upper half empty glass, a scrap of blue cloth stuffed in its neck",
+  "concept": "Healing Potion 1.5★ (Items)"
+ },
+ {
+  "id": "heal-2",
+  "group": "Items",
+  "name": "Healing Potion 2★",
+  "artConcept": "a heart-shaped bottle full of red potion, a cork in its neck",
+  "concept": "Healing Potion 2★ (Items)"
+ },
+ {
+  "id": "heal-2.5",
+  "group": "Items",
+  "name": "Healing Potion 2.5★",
+  "artConcept": "a heart-shaped bottle full of red potion, its lower half sitting in a yellow straw basket",
+  "concept": "Healing Potion 2.5★ (Items)"
+ },
+ {
+  "id": "heal-3",
+  "group": "Items",
+  "name": "Healing Potion 3★",
+  "artConcept": "a heart-shaped bottle full of red potion, with broad dark red copper bands round it",
+  "concept": "Healing Potion 3★ (Items)"
+ },
+ {
+  "id": "heal-3.5",
+  "group": "Items",
+  "name": "Healing Potion 3.5★",
+  "artConcept": "a heart-shaped bottle full of red potion, standing on a pale silver foot, a silver ball for a stopper",
+  "concept": "Healing Potion 3.5★ (Items)"
+ },
+ {
+  "id": "heal-4",
+  "group": "Items",
+  "name": "Healing Potion 4★",
+  "artConcept": "a heart-shaped bottle full of red potion, with broad golden bands, a golden crown for a stopper",
+  "concept": "Healing Potion 4★ (Items)"
+ },
+ {
+  "id": "heal-4.5",
+  "group": "Items",
+  "name": "Healing Potion 4.5★",
+  "artConcept": "a heart-shaped bottle full of red potion with two broad golden wings spread to its sides",
+  "concept": "Healing Potion 4.5★ (Items)"
+ },
+ {
+  "id": "heal-5",
+  "group": "Items",
+  "name": "Healing Potion 5★",
+  "artConcept": "a heart-shaped bottle full of red potion with two broad golden wings, in front of a big yellow sunburst",
+  "concept": "Healing Potion 5★ (Items)"
+ },
+ {
+  "id": "raise-2.5",
+  "group": "Items",
+  "name": "Raise a star 2.5★",
+  "artConcept": "a brown wooden star, one thick pale rope tied round its middle, a green arrow pointing up beside it",
+  "concept": "Raise a star 2.5★ (Items)"
+ },
+ {
+  "id": "raise-3",
+  "group": "Items",
+  "name": "Raise a star 3★",
+  "artConcept": "a dark red copper star, a green arrow pointing up beside it",
+  "concept": "Raise a star 3★ (Items)"
+ },
+ {
+  "id": "raise-3.5",
+  "group": "Items",
+  "name": "Raise a star 3.5★",
+  "artConcept": "a pale silver star, a green arrow pointing up beside it",
+  "concept": "Raise a star 3.5★ (Items)"
+ },
+ {
+  "id": "raise-4",
+  "group": "Items",
+  "name": "Raise a star 4★",
+  "artConcept": "a golden star, a green arrow pointing up beside it",
+  "concept": "Raise a star 4★ (Items)"
+ },
+ {
+  "id": "raise-4.5",
+  "group": "Items",
+  "name": "Raise a star 4.5★",
+  "artConcept": "a golden star with two big dark red wings, each as big as the star, spread to its sides, a green arrow pointing up beside it",
+  "concept": "Raise a star 4.5★ (Items)"
+ },
+ {
+  "id": "raise-5",
+  "group": "Items",
+  "name": "Raise a star 5★",
+  "artConcept": "a golden star with two big dark red wings, in front of a big orange sunburst, a green arrow pointing up beside it",
+  "concept": "Raise a star 5★ (Items)"
+ },
+ {
+  "id": "raise-any-2",
+  "group": "Items",
+  "name": "Raise a random skill 2★",
+  "artConcept": "a brown wooden star, standing on a white die",
+  "concept": "Raise a random skill 2★ (Items)"
+ },
+ {
+  "id": "raise-any-2.5",
+  "group": "Items",
+  "name": "Raise a random skill 2.5★",
+  "artConcept": "a brown wooden star, one thick pale rope tied round its middle, standing on a white die",
+  "concept": "Raise a random skill 2.5★ (Items)"
+ },
+ {
+  "id": "raise-any-3",
+  "group": "Items",
+  "name": "Raise a random skill 3★",
+  "artConcept": "a dark red copper star, standing on a white die",
+  "concept": "Raise a random skill 3★ (Items)"
+ },
+ {
+  "id": "raise-any-3.5",
+  "group": "Items",
+  "name": "Raise a random skill 3.5★",
+  "artConcept": "a pale silver star, standing on a white die",
+  "concept": "Raise a random skill 3.5★ (Items)"
+ },
+ {
+  "id": "raise-any-4",
+  "group": "Items",
+  "name": "Raise a random skill 4★",
+  "artConcept": "a golden star, standing on a white die",
+  "concept": "Raise a random skill 4★ (Items)"
+ },
+ {
+  "id": "raise-any-4.5",
+  "group": "Items",
+  "name": "Raise a random skill 4.5★",
+  "artConcept": "a golden star with two big dark red wings, each as big as the star, spread to its sides, standing on a white die",
+  "concept": "Raise a random skill 4.5★ (Items)"
+ },
+ {
+  "id": "raise-any-5",
+  "group": "Items",
+  "name": "Raise a random skill 5★",
+  "artConcept": "a golden star with two big dark red wings, in front of a big orange sunburst, standing on a white die",
+  "concept": "Raise a random skill 5★ (Items)"
+ },
+ {
+  "id": "raise-best-2.5",
+  "group": "Items",
+  "name": "Raise the best skill 2.5★",
+  "artConcept": "a brown wooden star, one thick pale rope tied round its middle, wearing a small red and gold crown",
+  "concept": "Raise the best skill 2.5★ (Items)"
+ },
+ {
+  "id": "raise-best-3",
+  "group": "Items",
+  "name": "Raise the best skill 3★",
+  "artConcept": "a dark red copper star, wearing a small red and gold crown",
+  "concept": "Raise the best skill 3★ (Items)"
+ },
+ {
+  "id": "raise-best-3.5",
+  "group": "Items",
+  "name": "Raise the best skill 3.5★",
+  "artConcept": "a pale silver star, wearing a small red and gold crown",
+  "concept": "Raise the best skill 3.5★ (Items)"
+ },
+ {
+  "id": "raise-best-4",
+  "group": "Items",
+  "name": "Raise the best skill 4★",
+  "artConcept": "a golden star, wearing a small red and gold crown",
+  "concept": "Raise the best skill 4★ (Items)"
+ },
+ {
+  "id": "raise-best-4.5",
+  "group": "Items",
+  "name": "Raise the best skill 4.5★",
+  "artConcept": "a golden star with two big dark red wings, each as big as the star, spread to its sides, wearing a small red and gold crown",
+  "concept": "Raise the best skill 4.5★ (Items)"
+ },
+ {
+  "id": "raise-best-5",
+  "group": "Items",
+  "name": "Raise the best skill 5★",
+  "artConcept": "a golden star with two big dark red wings, in front of a big orange sunburst, wearing a small red and gold crown",
+  "concept": "Raise the best skill 5★ (Items)"
+ },
+ {
+  "id": "raise-risky-2.5",
+  "group": "Items",
+  "name": "Risky star raise 2.5★",
+  "artConcept": "a brown wooden star, one thick pale rope tied round its middle, a wide jagged black crack splitting it nearly in two",
+  "concept": "Risky star raise 2.5★ (Items)"
+ },
+ {
+  "id": "raise-risky-3",
+  "group": "Items",
+  "name": "Risky star raise 3★",
+  "artConcept": "a dark red copper star, a wide jagged black crack splitting it nearly in two",
+  "concept": "Risky star raise 3★ (Items)"
+ },
+ {
+  "id": "raise-risky-3.5",
+  "group": "Items",
+  "name": "Risky star raise 3.5★",
+  "artConcept": "a pale silver star, a wide jagged black crack splitting it nearly in two",
+  "concept": "Risky star raise 3.5★ (Items)"
+ },
+ {
+  "id": "raise-risky-4",
+  "group": "Items",
+  "name": "Risky star raise 4★",
+  "artConcept": "a golden star, a wide jagged black crack splitting it nearly in two",
+  "concept": "Risky star raise 4★ (Items)"
+ },
+ {
+  "id": "raise-risky-4.5",
+  "group": "Items",
+  "name": "Risky star raise 4.5★",
+  "artConcept": "a golden star with two big dark red wings, each as big as the star, spread to its sides, a wide jagged black crack splitting it nearly in two",
+  "concept": "Risky star raise 4.5★ (Items)"
+ },
+ {
+  "id": "raise-risky-5",
+  "group": "Items",
+  "name": "Risky star raise 5★",
+  "artConcept": "a golden star with two big dark red wings, in front of a big orange sunburst, a wide jagged black crack splitting it nearly in two",
+  "concept": "Risky star raise 5★ (Items)"
+ },
+ {
+  "id": "xp-1",
+  "group": "Items",
+  "name": "Skill training 1★",
+  "artConcept": "a few loose green pages tied with string, a big yellow star on the front",
+  "concept": "Skill training 1★ (Items)"
+ },
+ {
+  "id": "xp-1.5",
+  "group": "Items",
+  "name": "Skill training 1.5★",
+  "artConcept": "a thin green booklet with worn edges, a big yellow star on the front",
+  "concept": "Skill training 1.5★ (Items)"
+ },
+ {
+  "id": "xp-2",
+  "group": "Items",
+  "name": "Skill training 2★",
+  "artConcept": "a thick green book, a big yellow star on the front",
+  "concept": "Skill training 2★ (Items)"
+ },
+ {
+  "id": "xp-2.5",
+  "group": "Items",
+  "name": "Skill training 2.5★",
+  "artConcept": "a thick green book with thick pale rope tied across its top and bottom, a big yellow star on the front",
+  "concept": "Skill training 2.5★ (Items)"
+ },
+ {
+  "id": "xp-3",
+  "group": "Items",
+  "name": "Skill training 3★",
+  "artConcept": "a thick green book with big dark red copper corners, a big yellow star on the front",
+  "concept": "Skill training 3★ (Items)"
+ },
+ {
+  "id": "xp-3.5",
+  "group": "Items",
+  "name": "Skill training 3.5★",
+  "artConcept": "a thick green book with pale silver corners and a silver clasp, a big yellow star on the front",
+  "concept": "Skill training 3.5★ (Items)"
+ },
+ {
+  "id": "xp-4",
+  "group": "Items",
+  "name": "Skill training 4★",
+  "artConcept": "a thick green book with broad golden edges, a big yellow star on the front",
+  "concept": "Skill training 4★ (Items)"
+ },
+ {
+  "id": "xp-4.5",
+  "group": "Items",
+  "name": "Skill training 4.5★",
+  "artConcept": "a thick green book with golden corners and two broad golden wings spread to its sides, a big yellow star on the front",
+  "concept": "Skill training 4.5★ (Items)"
+ },
+ {
+  "id": "xp-5",
+  "group": "Items",
+  "name": "Skill training 5★",
+  "artConcept": "a thick green book with golden corners and two broad golden wings, in front of a big yellow sunburst, a big yellow star on the front",
+  "concept": "Skill training 5★ (Items)"
+ },
+ {
+  "id": "xp-any-1",
+  "group": "Items",
+  "name": "Random skill training 1★",
+  "artConcept": "a few loose green pages tied with string, a big white die on the front",
+  "concept": "Random skill training 1★ (Items)"
+ },
+ {
+  "id": "xp-any-1.5",
+  "group": "Items",
+  "name": "Random skill training 1.5★",
+  "artConcept": "a thin green booklet with worn edges, a big white die on the front",
+  "concept": "Random skill training 1.5★ (Items)"
+ },
+ {
+  "id": "xp-any-2",
+  "group": "Items",
+  "name": "Random skill training 2★",
+  "artConcept": "a thick green book, a big white die on the front",
+  "concept": "Random skill training 2★ (Items)"
+ },
+ {
+  "id": "xp-any-2.5",
+  "group": "Items",
+  "name": "Random skill training 2.5★",
+  "artConcept": "a thick green book with thick pale rope tied across its top and bottom, a big white die on the front",
+  "concept": "Random skill training 2.5★ (Items)"
+ },
+ {
+  "id": "xp-any-3",
+  "group": "Items",
+  "name": "Random skill training 3★",
+  "artConcept": "a thick green book with big dark red copper corners, a big white die on the front",
+  "concept": "Random skill training 3★ (Items)"
+ },
+ {
+  "id": "xp-any-3.5",
+  "group": "Items",
+  "name": "Random skill training 3.5★",
+  "artConcept": "a thick green book with pale silver corners and a silver clasp, a big white die on the front",
+  "concept": "Random skill training 3.5★ (Items)"
+ },
+ {
+  "id": "xp-any-4",
+  "group": "Items",
+  "name": "Random skill training 4★",
+  "artConcept": "a thick green book with broad golden edges, a big white die on the front",
+  "concept": "Random skill training 4★ (Items)"
+ },
+ {
+  "id": "xp-any-4.5",
+  "group": "Items",
+  "name": "Random skill training 4.5★",
+  "artConcept": "a thick green book with golden corners and two broad golden wings spread to its sides, a big white die on the front",
+  "concept": "Random skill training 4.5★ (Items)"
+ },
+ {
+  "id": "xp-any-5",
+  "group": "Items",
+  "name": "Random skill training 5★",
+  "artConcept": "a thick green book with golden corners and two broad golden wings, in front of a big yellow sunburst, a big white die on the front",
+  "concept": "Random skill training 5★ (Items)"
+ },
+ {
+  "id": "xp-one-1",
+  "group": "Items",
+  "name": "Training for one skill 1★",
+  "artConcept": "a few loose blue pages tied with string, a big empty round pale label on the front",
+  "concept": "Training for one skill 1★ (Items)"
+ },
+ {
+  "id": "xp-one-1.5",
+  "group": "Items",
+  "name": "Training for one skill 1.5★",
+  "artConcept": "a thin blue booklet with worn edges, a big empty round pale label on the front",
+  "concept": "Training for one skill 1.5★ (Items)"
+ },
+ {
+  "id": "xp-one-2",
+  "group": "Items",
+  "name": "Training for one skill 2★",
+  "artConcept": "a thick blue book, a big empty round pale label on the front",
+  "concept": "Training for one skill 2★ (Items)"
+ },
+ {
+  "id": "xp-one-2.5",
+  "group": "Items",
+  "name": "Training for one skill 2.5★",
+  "artConcept": "a thick blue book with thick pale rope tied across its top and bottom, a big empty round pale label on the front",
+  "concept": "Training for one skill 2.5★ (Items)"
+ },
+ {
+  "id": "xp-one-3",
+  "group": "Items",
+  "name": "Training for one skill 3★",
+  "artConcept": "a thick blue book with big dark red copper corners, a big empty round pale label on the front",
+  "concept": "Training for one skill 3★ (Items)"
+ },
+ {
+  "id": "xp-one-3.5",
+  "group": "Items",
+  "name": "Training for one skill 3.5★",
+  "artConcept": "a thick blue book with pale silver corners and a silver clasp, a big empty round pale label on the front",
+  "concept": "Training for one skill 3.5★ (Items)"
+ },
+ {
+  "id": "xp-one-4",
+  "group": "Items",
+  "name": "Training for one skill 4★",
+  "artConcept": "a thick blue book with broad golden edges, a big empty round pale label on the front",
+  "concept": "Training for one skill 4★ (Items)"
+ },
+ {
+  "id": "xp-one-4.5",
+  "group": "Items",
+  "name": "Training for one skill 4.5★",
+  "artConcept": "a thick blue book with golden corners and two broad golden wings spread to its sides, a big empty round pale label on the front",
+  "concept": "Training for one skill 4.5★ (Items)"
+ },
+ {
+  "id": "xp-one-5",
+  "group": "Items",
+  "name": "Training for one skill 5★",
+  "artConcept": "a thick blue book with golden corners and two broad golden wings, in front of a big yellow sunburst, a big empty round pale label on the front",
+  "concept": "Training for one skill 5★ (Items)"
+ },
+ {
+  "id": "add-craft-1",
+  "group": "Items",
+  "name": "Add a craft skill 1★",
+  "artConcept": "a few loose brown pages tied with string, a big hammer on the front",
+  "concept": "Add a craft skill 1★ (Items)"
+ },
+ {
+  "id": "add-craft-1.5",
+  "group": "Items",
+  "name": "Add a craft skill 1.5★",
+  "artConcept": "a thin brown booklet with worn edges, a big hammer on the front",
+  "concept": "Add a craft skill 1.5★ (Items)"
+ },
+ {
+  "id": "add-craft-2",
+  "group": "Items",
+  "name": "Add a craft skill 2★",
+  "artConcept": "a thick brown book, a big hammer on the front",
+  "concept": "Add a craft skill 2★ (Items)"
+ },
+ {
+  "id": "add-craft-2.5",
+  "group": "Items",
+  "name": "Add a craft skill 2.5★",
+  "artConcept": "a thick brown book with thick pale rope tied across its top and bottom, a big hammer on the front",
+  "concept": "Add a craft skill 2.5★ (Items)"
+ },
+ {
+  "id": "add-craft-3",
+  "group": "Items",
+  "name": "Add a craft skill 3★",
+  "artConcept": "a thick brown book with big dark red copper corners, a big hammer on the front",
+  "concept": "Add a craft skill 3★ (Items)"
+ },
+ {
+  "id": "add-craft-3.5",
+  "group": "Items",
+  "name": "Add a craft skill 3.5★",
+  "artConcept": "a thick brown book with pale silver corners and a silver clasp, a big hammer on the front",
+  "concept": "Add a craft skill 3.5★ (Items)"
+ },
+ {
+  "id": "add-craft-4",
+  "group": "Items",
+  "name": "Add a craft skill 4★",
+  "artConcept": "a thick brown book with broad golden edges, a big hammer on the front",
+  "concept": "Add a craft skill 4★ (Items)"
+ },
+ {
+  "id": "add-craft-4.5",
+  "group": "Items",
+  "name": "Add a craft skill 4.5★",
+  "artConcept": "a thick brown book with golden corners and two broad golden wings spread to its sides, a big hammer on the front",
+  "concept": "Add a craft skill 4.5★ (Items)"
+ },
+ {
+  "id": "add-craft-5",
+  "group": "Items",
+  "name": "Add a craft skill 5★",
+  "artConcept": "a thick brown book with golden corners and two broad golden wings, in front of a big yellow sunburst, a big hammer on the front",
+  "concept": "Add a craft skill 5★ (Items)"
+ },
+ {
+  "id": "add-fight-1",
+  "group": "Items",
+  "name": "Add a fighting skill 1★",
+  "artConcept": "a few loose red pages tied with string, a big sword on the front",
+  "concept": "Add a fighting skill 1★ (Items)"
+ },
+ {
+  "id": "add-fight-1.5",
+  "group": "Items",
+  "name": "Add a fighting skill 1.5★",
+  "artConcept": "a thin red booklet with worn edges, a big sword on the front",
+  "concept": "Add a fighting skill 1.5★ (Items)"
+ },
+ {
+  "id": "add-fight-2",
+  "group": "Items",
+  "name": "Add a fighting skill 2★",
+  "artConcept": "a thick red book, a big sword on the front",
+  "concept": "Add a fighting skill 2★ (Items)"
+ },
+ {
+  "id": "add-fight-2.5",
+  "group": "Items",
+  "name": "Add a fighting skill 2.5★",
+  "artConcept": "a thick red book with thick pale rope tied across its top and bottom, a big sword on the front",
+  "concept": "Add a fighting skill 2.5★ (Items)"
+ },
+ {
+  "id": "add-fight-3",
+  "group": "Items",
+  "name": "Add a fighting skill 3★",
+  "artConcept": "a thick red book with big dark red copper corners, a big sword on the front",
+  "concept": "Add a fighting skill 3★ (Items)"
+ },
+ {
+  "id": "add-fight-3.5",
+  "group": "Items",
+  "name": "Add a fighting skill 3.5★",
+  "artConcept": "a thick red book with pale silver corners and a silver clasp, a big sword on the front",
+  "concept": "Add a fighting skill 3.5★ (Items)"
+ },
+ {
+  "id": "add-fight-4",
+  "group": "Items",
+  "name": "Add a fighting skill 4★",
+  "artConcept": "a thick red book with broad golden edges, a big sword on the front",
+  "concept": "Add a fighting skill 4★ (Items)"
+ },
+ {
+  "id": "add-fight-4.5",
+  "group": "Items",
+  "name": "Add a fighting skill 4.5★",
+  "artConcept": "a thick red book with golden corners and two broad golden wings spread to its sides, a big sword on the front",
+  "concept": "Add a fighting skill 4.5★ (Items)"
+ },
+ {
+  "id": "add-fight-5",
+  "group": "Items",
+  "name": "Add a fighting skill 5★",
+  "artConcept": "a thick red book with golden corners and two broad golden wings, in front of a big yellow sunburst, a big sword on the front",
+  "concept": "Add a fighting skill 5★ (Items)"
+ },
+ {
+  "id": "add-risky-1",
+  "group": "Items",
+  "name": "Risky new skill 1★",
+  "artConcept": "a few loose black pages tied with string, a crack across the front with violet light coming out",
+  "concept": "Risky new skill 1★ (Items)"
+ },
+ {
+  "id": "add-risky-1.5",
+  "group": "Items",
+  "name": "Risky new skill 1.5★",
+  "artConcept": "a thin black booklet with worn edges, a crack across the front with violet light coming out",
+  "concept": "Risky new skill 1.5★ (Items)"
+ },
+ {
+  "id": "add-risky-2",
+  "group": "Items",
+  "name": "Risky new skill 2★",
+  "artConcept": "a thick black book, a crack across the front with violet light coming out",
+  "concept": "Risky new skill 2★ (Items)"
+ },
+ {
+  "id": "add-risky-2.5",
+  "group": "Items",
+  "name": "Risky new skill 2.5★",
+  "artConcept": "a thick black book with thick pale rope tied across its top and bottom, a crack across the front with violet light coming out",
+  "concept": "Risky new skill 2.5★ (Items)"
+ },
+ {
+  "id": "add-risky-3",
+  "group": "Items",
+  "name": "Risky new skill 3★",
+  "artConcept": "a thick black book with big dark red copper corners, a crack across the front with violet light coming out",
+  "concept": "Risky new skill 3★ (Items)"
+ },
+ {
+  "id": "add-risky-3.5",
+  "group": "Items",
+  "name": "Risky new skill 3.5★",
+  "artConcept": "a thick black book with pale silver corners and a silver clasp, a crack across the front with violet light coming out",
+  "concept": "Risky new skill 3.5★ (Items)"
+ },
+ {
+  "id": "add-risky-4",
+  "group": "Items",
+  "name": "Risky new skill 4★",
+  "artConcept": "a thick black book with broad golden edges, a crack across the front with violet light coming out",
+  "concept": "Risky new skill 4★ (Items)"
+ },
+ {
+  "id": "add-risky-4.5",
+  "group": "Items",
+  "name": "Risky new skill 4.5★",
+  "artConcept": "a thick black book with golden corners and two broad golden wings spread to its sides, a crack across the front with violet light coming out",
+  "concept": "Risky new skill 4.5★ (Items)"
+ },
+ {
+  "id": "add-risky-5",
+  "group": "Items",
+  "name": "Risky new skill 5★",
+  "artConcept": "a thick black book with golden corners and two broad golden wings, in front of a big yellow sunburst, a crack across the front with violet light coming out",
+  "concept": "Risky new skill 5★ (Items)"
+ },
+ {
+  "id": "reroll-2",
+  "group": "Items",
+  "name": "Reroll orb 2★",
+  "artConcept": "a blue glass orb with two white arrows chasing each other in a circle inside it, bare",
+  "concept": "Reroll orb 2★ (Items)"
+ },
+ {
+  "id": "reroll-2.5",
+  "group": "Items",
+  "name": "Reroll orb 2.5★",
+  "artConcept": "a blue glass orb with two white arrows chasing each other in a circle inside it, held in a loop of brown rope",
+  "concept": "Reroll orb 2.5★ (Items)"
+ },
+ {
+  "id": "reroll-3",
+  "group": "Items",
+  "name": "Reroll orb 3★",
+  "artConcept": "a blue glass orb with two white arrows chasing each other in a circle inside it, set in a broad dark red copper ring",
+  "concept": "Reroll orb 3★ (Items)"
+ },
+ {
+  "id": "reroll-3.5",
+  "group": "Items",
+  "name": "Reroll orb 3.5★",
+  "artConcept": "a blue glass orb with two white arrows chasing each other in a circle inside it, held up by a pale silver claw stand",
+  "concept": "Reroll orb 3.5★ (Items)"
+ },
+ {
+  "id": "reroll-4",
+  "group": "Items",
+  "name": "Reroll orb 4★",
+  "artConcept": "a blue glass orb with two white arrows chasing each other in a circle inside it, set in a wide golden ring with four long points, a dark line between ring and orb",
+  "concept": "Reroll orb 4★ (Items)"
+ },
+ {
+  "id": "reroll-4.5",
+  "group": "Items",
+  "name": "Reroll orb 4.5★",
+  "artConcept": "a blue glass orb with two white arrows chasing each other in a circle inside it, with two broad golden wings spread to its sides",
+  "concept": "Reroll orb 4.5★ (Items)"
+ },
+ {
+  "id": "reroll-5",
+  "group": "Items",
+  "name": "Reroll orb 5★",
+  "artConcept": "a blue glass orb with two white arrows chasing each other in a circle inside it, with two broad golden wings, in front of a big orange sunburst",
+  "concept": "Reroll orb 5★ (Items)"
+ },
+ {
+  "id": "exalt-2",
+  "group": "Items",
+  "name": "Exalt orb 2★",
+  "artConcept": "a yellow glass orb with one thick white plus sign inside it, bare",
+  "concept": "Exalt orb 2★ (Items)"
+ },
+ {
+  "id": "exalt-2.5",
+  "group": "Items",
+  "name": "Exalt orb 2.5★",
+  "artConcept": "a yellow glass orb with one thick white plus sign inside it, held in a loop of brown rope",
+  "concept": "Exalt orb 2.5★ (Items)"
+ },
+ {
+  "id": "exalt-3",
+  "group": "Items",
+  "name": "Exalt orb 3★",
+  "artConcept": "a yellow glass orb with one thick white plus sign inside it, set in a broad dark red copper ring",
+  "concept": "Exalt orb 3★ (Items)"
+ },
+ {
+  "id": "exalt-3.5",
+  "group": "Items",
+  "name": "Exalt orb 3.5★",
+  "artConcept": "a yellow glass orb with one thick white plus sign inside it, held up by a pale silver claw stand",
+  "concept": "Exalt orb 3.5★ (Items)"
+ },
+ {
+  "id": "exalt-4",
+  "group": "Items",
+  "name": "Exalt orb 4★",
+  "artConcept": "a yellow glass orb with one thick white plus sign inside it, set in a wide golden ring with four long points, a dark line between ring and orb",
+  "concept": "Exalt orb 4★ (Items)"
+ },
+ {
+  "id": "exalt-4.5",
+  "group": "Items",
+  "name": "Exalt orb 4.5★",
+  "artConcept": "a yellow glass orb with one thick white plus sign inside it, with two broad golden wings spread to its sides",
+  "concept": "Exalt orb 4.5★ (Items)"
+ },
+ {
+  "id": "exalt-5",
+  "group": "Items",
+  "name": "Exalt orb 5★",
+  "artConcept": "a yellow glass orb with one thick white plus sign inside it, with two broad golden wings, in front of a big orange sunburst",
+  "concept": "Exalt orb 5★ (Items)"
+ },
+ {
+  "id": "body-hunk",
+  "group": "Body types",
+  "name": "Hunk",
+  "artConcept": "the whole figure of a grown man, head to feet, tall and handsome, broad shoulders, a narrow waist and a flat hard belly, an open white shirt showing his chest, brown trousers, arms loose at his sides",
+  "concept": "Hunk (Body types)"
+ },
+ {
+  "id": "body-muscular",
+  "group": "Body types",
+  "name": "Muscular",
+  "artConcept": "the whole figure of a grown man, head to feet, enormously muscular, a thick neck and huge arms, both arms raised and flexed, bare-chested in blue trousers",
+  "concept": "Muscular (Body types)"
+ },
+ {
+  "id": "body-beefy",
+  "group": "Body types",
+  "name": "Beefy",
+  "artConcept": "the whole figure of a grown man, head to feet, bald and clean-shaven, bare-chested, one huge muscled arm flexed, the other hand on his big round belly, in red trousers",
+  "concept": "Beefy (Body types)"
+ },
+ {
+  "id": "body-burly",
+  "group": "Body types",
+  "name": "Burly",
+  "artConcept": "the whole figure of a grown man, head to feet, as wide as a door, long shaggy brown hair and a huge bushy beard down to his chest, arms hanging heavy at his sides, in a brown fur coat and green trousers",
+  "concept": "Burly (Body types)"
+ },
+ {
+  "id": "body-chubby",
+  "group": "Body types",
+  "name": "Chubby",
+  "artConcept": "the whole figure of a grown man, head to feet, round and soft, a cheerful round face, both hands on his big belly, in a yellow shirt",
+  "concept": "Chubby (Body types)"
+ },
+ {
+  "id": "body-lean",
+  "group": "Body types",
+  "name": "Lean",
+  "artConcept": "the whole figure of a grown man, head to feet, thin and wiry, sleeves rolled up, leaning on one leg with his thumbs in his belt",
+  "concept": "Lean (Body types)"
+ },
+ {
+  "id": "body-mature",
+  "group": "Body types",
+  "name": "Mature",
+  "artConcept": "the whole figure of a grown man, head to feet, about fifty, grey at the temples with a neat grey beard, upright in a long dark red coat",
+  "concept": "Mature (Body types)"
+ },
+ {
+  "id": "body-slender-man",
+  "group": "Body types",
+  "name": "Slender man",
+  "artConcept": "the whole figure of a grown man, head to feet, tall and willowy with long legs, light and graceful, one arm raised like a dancer, in a pale blue tunic",
+  "concept": "Slender man (Body types)"
+ },
+ {
+  "id": "body-slender-woman",
+  "group": "Body types",
+  "name": "Slender woman",
+  "artConcept": "the whole figure of a grown woman, head to feet, tall and willowy with long legs, light and graceful, in a long narrow green dress",
+  "concept": "Slender woman (Body types)"
+ },
+ {
+  "id": "body-curvy",
+  "group": "Body types",
+  "name": "Curvy",
+  "artConcept": "the whole figure of a grown woman, head to feet, an hourglass figure with a clear waist and round hips, one hand on her hip, in a red dress to the knee with a wide black belt",
+  "concept": "Curvy (Body types)"
+ },
+ {
+  "id": "body-voluptuous",
+  "group": "Body types",
+  "name": "Voluptuous",
+  "artConcept": "the whole figure of a grown woman, head to feet, a very full figure, a full bust, wide hips and thick thighs, one hand in her long hair, in a high-necked white blouse and a full violet skirt",
+  "concept": "Voluptuous (Body types)"
+ },
+ {
+  "id": "body-athletic",
+  "group": "Body types",
+  "name": "Athletic",
+  "artConcept": "the whole figure of a grown woman, head to feet, toned and sporty, firm shoulders and strong legs, arms folded, in a blue sleeveless top and short trousers",
+  "concept": "Athletic (Body types)"
+ },
+ {
+  "id": "body-thick",
+  "group": "Body types",
+  "name": "Thick",
+  "artConcept": "the whole figure of a grown woman, head to feet, heavy-set and soft, a round belly, broad hips and thighs, laughing with both hands on her hips, in a yellow dress",
+  "concept": "Thick (Body types)"
+ },
+ {
+  "id": "beast-handler",
+  "group": "Backgrounds",
+  "name": "Beast Handler",
+  "artConcept": "a big grey wolf sitting, a red collar and a leash on it",
+  "concept": "Beast Handler (Backgrounds)"
+ },
+ {
+  "id": "relics",
+  "group": "Menus and layers",
+  "name": "Relics",
+  "artConcept": "a golden amulet with a huge green stone, on a chain",
+  "concept": "Relics (Menus and layers)"
+ },
+ {
+  "id": "thrifty",
+  "group": "Relic effects",
+  "name": "Thrifty",
+  "artConcept": "a pink clay piggy bank",
+  "concept": "Thrifty (Relic effects)"
+ },
+ {
+  "id": "all-skills",
+  "group": "Relic effects",
+  "name": "All skills",
+  "artConcept": "an open wooden toolbox with a hammer, a paintbrush and a ladle sticking out",
+  "concept": "All skills (Relic effects)"
+ },
+ {
+  "id": "all-attributes",
+  "group": "Relic effects",
+  "name": "All attributes",
+  "artConcept": "a big star whose five points are red, green, blue, yellow and violet",
+  "concept": "All attributes (Relic effects)"
+ },
+ {
+  "id": "squad-leader",
+  "group": "Relic effects",
+  "name": "Squad leader",
+  "artConcept": "one golden helmet in front of three grey helmets",
+  "concept": "Squad leader (Relic effects)"
+ },
+ {
+  "id": "prodigy-fighter",
+  "group": "Relic effects",
+  "name": "Prodigy fighter",
+  "artConcept": "an upright golden sword between two green laurel branches",
+  "concept": "Prodigy fighter (Relic effects)"
+ },
+ {
+  "id": "fell-in-love",
+  "group": "Moodlets",
+  "name": "Fell in love",
+  "artConcept": "a red heart with two little white wings",
+  "concept": "Fell in love (Moodlets)"
+ },
+ {
+  "id": "at-the-wedding",
+  "group": "Moodlets",
+  "name": "At the wedding",
+  "artConcept": "a white wedding cake in three tiers with pink flowers",
+  "concept": "At the wedding (Moodlets)"
+ },
+ {
+  "id": "dumped",
+  "group": "Moodlets",
+  "name": "Dumped",
+  "artConcept": "a wilted red rose, its petals falling",
+  "concept": "Dumped (Moodlets)"
+ },
+ {
+  "id": "divorced",
+  "group": "Moodlets",
+  "name": "Divorced",
+  "artConcept": "one golden ring broken in two",
+  "concept": "Divorced (Moodlets)"
+ },
+ {
+  "id": "broke-it-off",
+  "group": "Moodlets",
+  "name": "Broke it off",
+  "artConcept": "an open hand letting a red heart drop",
+  "concept": "Broke it off (Moodlets)"
+ },
+ {
+  "id": "heartbroken",
+  "group": "Moodlets",
+  "name": "Heartbroken",
+  "artConcept": "a cracked red heart with one big blue tear",
+  "concept": "Heartbroken (Moodlets)"
+ },
+ {
+  "id": "family-is-gone",
+  "group": "Moodlets",
+  "name": "Family is gone",
+  "artConcept": "a wreath of black leaves with a white ribbon",
+  "concept": "Family is gone (Moodlets)"
+ },
+ {
+  "id": "kin-in-chains",
+  "group": "Moodlets",
+  "name": "Kin in chains",
+  "artConcept": "two hands clasped, one of them in an iron shackle",
+  "concept": "Kin in chains (Moodlets)"
+ },
+ {
+  "id": "good-riddance",
+  "group": "Moodlets",
+  "name": "Good riddance",
+  "artConcept": "a big brown boot kicking a bundle away",
+  "concept": "Good riddance (Moodlets)"
+ },
+ {
+  "id": "raided",
+  "group": "Moodlets",
+  "name": "Raided",
+  "artConcept": "a broken wooden gate with an axe stuck in it",
+  "concept": "Raided (Moodlets)"
+ },
+ {
+  "id": "clear",
+  "group": "Weather and omens",
+  "name": "Clear",
+  "artConcept": "a plain yellow sun with long straight rays",
+  "concept": "Clear (Weather and omens)"
+ },
+ {
+  "id": "rain",
+  "group": "Weather and omens",
+  "name": "Rain",
+  "artConcept": "three big blue raindrops",
+  "concept": "Rain (Weather and omens)"
+ },
+ {
+  "id": "downpour",
+  "group": "Weather and omens",
+  "name": "Downpour",
+  "artConcept": "an open blue umbrella under thick slanting rain",
+  "concept": "Downpour (Weather and omens)"
+ },
+ {
+  "id": "thunderstorm",
+  "group": "Weather and omens",
+  "name": "Thunderstorm",
+  "artConcept": "a black cloud with two yellow lightning bolts under it",
+  "concept": "Thunderstorm (Weather and omens)"
+ },
+ {
+  "id": "fog",
+  "group": "Weather and omens",
+  "name": "Fog",
+  "artConcept": "three dark fir trees fading into grey mist",
+  "concept": "Fog (Weather and omens)"
+ },
+ {
+  "id": "snow",
+  "group": "Weather and omens",
+  "name": "Snow",
+  "artConcept": "a snowman with a carrot nose and a red scarf",
+  "concept": "Snow (Weather and omens)"
+ },
+ {
+  "id": "blizzard",
+  "group": "Weather and omens",
+  "name": "Blizzard",
+  "artConcept": "a fir tree bent over by the wind, snow flying sideways",
+  "concept": "Blizzard (Weather and omens)"
+ },
+ {
+  "id": "sandstorm",
+  "group": "Weather and omens",
+  "name": "Sandstorm",
+  "artConcept": "a brown-yellow whirlwind of sand",
+  "concept": "Sandstorm (Weather and omens)"
+ },
+ {
+  "id": "ashfall",
+  "group": "Weather and omens",
+  "name": "Ashfall",
+  "artConcept": "a small green tree half buried in falling grey ash",
+  "concept": "Ashfall (Weather and omens)"
+ },
+ {
+  "id": "blood-moon",
+  "group": "Weather and omens",
+  "name": "Blood Moon",
+  "artConcept": "a big blood-red full moon behind a bare black branch",
+  "concept": "Blood Moon (Weather and omens)"
+ },
+ {
+  "id": "dread-fog",
+  "group": "Weather and omens",
+  "name": "Dread Fog",
+  "artConcept": "a bank of violet mist with two glowing red eyes in it",
+  "concept": "Dread Fog (Weather and omens)"
+ },
+ {
+  "id": "favourable-omens",
+  "group": "Weather and omens",
+  "name": "Favourable Omens",
+  "artConcept": "a golden shooting star with a long tail",
+  "concept": "Favourable Omens (Weather and omens)"
+ },
+ {
+  "id": "rockfall",
+  "group": "Weather and omens",
+  "name": "Rockfall",
+  "artConcept": "three grey boulders tumbling down a slope",
+  "concept": "Rockfall (Weather and omens)"
+ },
+ {
+  "id": "overgrowth",
+  "group": "Weather and omens",
+  "name": "Overgrowth",
+  "artConcept": "thick green vines strangling a stone pillar",
+  "concept": "Overgrowth (Weather and omens)"
+ },
+ {
+  "id": "floods",
+  "group": "Weather and omens",
+  "name": "Floods",
+  "artConcept": "a small house standing up to its windows in blue water",
+  "concept": "Floods (Weather and omens)"
+ }
+]

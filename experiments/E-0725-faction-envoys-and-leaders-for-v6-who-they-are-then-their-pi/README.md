@@ -47,3 +47,103 @@ Point 3484: "Envoy and fation leader we should do actually." Who are they, in on
 | Elven Woods | Emissary | A quiet, pale-haired elf archer in a leaf-green cloak, whom nobody ever sees arriving. | A dreamy elf sage with flowers in her long hair, who speaks only in verse. |
 | Dragon Throne | Appraiser | A dignified bronze dragonkin in a dark robe with a jeweller's lens, who puts a price on everything he sees. | A cool, immaculate dragonkin woman with a ledger and a small balance, who has never rounded a number. |
 | Orc Horde | Slave trader | A burly, grinning orc with ringed tusks and a belt full of cage keys, who treats every buyer as an old friend. | A muscular orc woman with a coiled whip, loud, cheerful and without any shame. |
+
+## What is needed now (point 3493)
+
+For each faction: **its home** as a picture for the Embassy's screen, and **two envoys**, each a splash on transparency and sprites for quests. The leaders are off (*Claude's reading*: not on the designer's list).
+
+- **Today's screen** (`building-13-embassy-faction.jpg`, E-0673 `prompts/h-*.txt`): one painting a faction, the home with an envoy painted into its right third. It has to come apart: the home alone, the envoy laid over it. The slot is 1156 x 804 px on a 1920 x 1080 screen, the pennants over its left edge.
+- **A merc's splash cannot serve:** it is painted with its scenery to every edge (`airaider-splash-v6/pics`; in `keyed/` only the four faces are cut out: 0% of the left part is see-through). Merc sprites are cut out, but a sprite has to show the same person as the splash, and those people can be hired.
+
+### Do the envoys' texts say who speaks?
+
+The texts are E-0683's `quest-texts.jsonl`, 700 a faction. 72 read at random, 8 a faction: none gives the envoy's gender. Then all 6,300 searched by code for words of gender beside "I" and "my", and the hits read:
+
+- **Eight factions, 5,600 texts: 6 give it away.** Isles `the-rooftops` and `the-temple-under-the-town` ("my wife"), Tribes `the-great-hive` ("my bride"), Bazaar `the-fountain-of-youth` and `the-swan-lake` ("my wife"), Horde `the-cloud-monastery` ("I'm a wicked man"). Reworded (point 3495).
+- **The Kingdom's 700 are letters** from the King and many nobles, some plainly a man or a woman ("asks her aunt, a Dowager Duchess"). The knight only reads them aloud, so they fit both envoys.
+- **Event stories** (E-0553) call an envoy "he" in some and "she" in others. The designer has them made neutral (point 3495), by the event writer.
+
+## Round 2: the pilot, the Western Kingdom, waiting for the designer
+
+Page: https://claude.ai/artifact/KkZK1m6Vbti9WNJEDLwcti (slug `97d963dc-b673-49fc-9771-cb571173ba83`, version `1798466793-548d`; `page.py` -> `raw/page/`).
+
+- `prompts/home-kingdom.txt` (1536 x 1024) and `prompts/envoy-kingdom-woman.txt` (1024 x 1536, real transparency), drawn by `draw.sh <id> <WxH>` on Codex, $0, 71 and 89 s, one try each, no picture attached.
+- `mock/shot.cjs kingdom woman -60 640 760` lays both on the working Embassy (E-0673 `raw/page/embassy.html`), the envoy 760 px high.
+- Measured: the cut-out's body is solid (alpha 252 to 254), 33% of the picture see-through. Haiku: no halo, no holes, the head in open sky, the castle in sight, one style.
+- For the next prompts: the hair touches the picture's top edge and the cloak its right edge (a flat cut, hidden here by the slot's own edge); ask for more room above and beside. The home's right third has a mill, a statue and a pole; ask for less there.
+
+## Round 3: the backgrounds (point 3499), waiting for the designer
+
+Two versions each for the Kingdom and the Elven Woods, Codex, $0, one try each, words only; on the page beside the screen's picture of today, the first try, an event picture and v5's Embassy tile (v5 has no picture of a home).
+
+- **B, fuller** (`home-*-2.txt`): the events' shared style block word for word. Its line "small props that tell whose place this is" put a sword, a shield, a chest and a barrel in the Kingdom's foreground, and a second great tree into the Woods' right third.
+- **A, quiet** (`home-*-3.txt`): the same block without that line; one great thing to look at, one tiny rider or boat for the scale, a bare dark foreground, the right third only mist and faint land. Haiku: the foreground simple, the Woods' right third free; the Kingdom's still has the bridge low down.
+- "Dark souls pretty" is said as scale, light, mist and two or three colours; no game's name is in a prompt.
+- The other seven homes have one sentence each on the page (`page.py` `L`), *Claude's*.
+
+## Round 4: B chosen, the other seven to read (point 3500)
+
+- **B for both homes** (`home-kingdom-2.png`, `home-woods-2.png`): the events' shared style block word for word. A is dropped.
+- **The other seven homes' art concepts** are on the page (`page.py` `L`), *Claude's*, waiting for the designer; not drawn.
+- **Envoys: four men and four women a faction, 72 in all**, different body types, faces and hair, one job and one personality a faction (`page.py` `P`, out of the faction document). The 18 concepts of round 1 are now at most two of each eight.
+- **Colours (point 3501):** every home and envoy has accents of its faction's scheme; the words for each are `page.py` `C`. Haiku on the two painted homes: the Kingdom's banners navy with gold lions, slate blue roofs; the Woods' banners green with cream emblems, white canopies and towers. So neither needs a redraw for this.
+
+## Round 5: the other seven homes (point 3503 and the one before it)
+
+- The personalities are in the faction document. A first run of seven prompts was stopped before a picture came: they were far views, and the designer asked for a part of the city.
+- **The prompts drawn, `home-*-3.txt`:** in front a street or quarter of the home seen close, above it the landmark, both out of the core map ([world-map.md](../../docs/design/world-map.md): the lands with `city`, their places' texts, and the map's picture read by Haiku). The Tribes and the Horde have no city on the map: the longhouse village, the tribes' gathering and the tusk fort; the wagon camp and the mountain of skulls.
+- The mood is pretty for five; the Dragon Throne grim and cool, the Orc Horde ferocious.
+- **The model (point 3505):** `home-kingdom-2.png` and `home-woods-2.png`, the city and the landmark together. The designer looks at the nine themself; no checks by a reader.
+- **All seven drawn** (Codex, $0, one try each, unchecked), on the page with the two models. **After the designer is happy** (their words: "after we're done, pls update the factions core document to include their building styles"): each faction's building style into `docs/design/factions.artifact.html`, from the final pictures.
+
+## Round 6: a different view for each, the right people (point 3510)
+
+- **Why round 5 failed:** one composition line for all seven ("a little above the street"); "townspeople" drew humans everywhere; the Horde got the map's mountain of skulls as its landmark instead of its camp.
+- **`home-*-4.txt`:** a viewpoint a home: Empire from the sky, Jarldom from the water, Isles from a palace terrace down, Tribes out of the dark forest, Bazaar at eye level in the street, Throne up from the foot of the stairs, Horde from the gate's watchtower. **The people are named by race, as [unit-art.md](../../docs/design/unit-art.md) draws them** (furry men; women with human faces, ears and tail), never "townspeople".
+- **The designer's look (point 3513):** good: Kingdom and Woods (`-2`), Empire, Jarldom, Isles (`-4`). Again, as `home-*-5.txt`: **Tribes** a settlement, not a camp seen through trees (a great ring of longhouses, the chieftain's lodge); **Bazaar** the whole city from a rooftop, since a street at eye level hides the scale; **Throne** the same view, larger measures (stone dragons taller than towers, a palace as large as the mountain, a living dragon); **Horde** a camp that is lived in (tents as homes, cooking fires, tables, a smithy, a river).
+
+## Round 7: grand size, the real banners (point 3514)
+
+- **Why the banners were wrong:** the prompts named only colours, so the model made up emblems (Haiku: the Jarldom red with a dragon knot, the Isles a lotus, the Empire white with a flower, the Woods a teal tree, the Throne a dragon).
+- **`home-*-8.txt`, all nine painted from scratch**, never edited: each one's best prompt so far, "At first glance one sees how huge the city is", its people by race, a Banners paragraph, and **the faction's own pennant (E-0469) attached** as the only reference (`raw/ref/banner-*.png`, 192 px enlarged to 768).
+- Tribes: a whole valley of longhouses from a ledge. Horde: a camp to the horizon with the thrall market and its cages. Throne: a living dragon soaring beside the palace.
+
+## Round 8: the flags (point 3520)
+
+- **Why they looked like clipart:** a flat icon attached with "every banner is this same banner, the same cloth, edge and emblem". The model pasted it, everywhere and facing the viewer.
+- **Seven new flags, two ideas each** (`flag-*-1.txt`; A left, B right), in the factions' own colours, as embroidered cloth. The Jarldom's axes and the Kingdom's lion stay.
+- **Pilot on the Kingdom:** four or five small far flags, folded, in the scene's light; `home-kingdom-9` with the flag attached as a design only, `-10` words only.
+- **Then, for the other homes:** few and subtle flags everywhere; the Jarldom with far fewer people and its axes painted on the sails; the Horde without the odd orc at the bottom left. Apart from the flags all but the Horde look good (the Tribes were not named).
+
+## Round 9: simple flags (point 3521)
+
+- The embroidered flags (`flag-*-1`) are out: too complicated for a symbol the whole UI uses. **`flag-*-2.txt`: plain cloth, thin edge, one symbol in one flat colour,** the Kingdom's pennant attached as the measure of simplicity; the page shows each at 72 and 36 px too.
+- **Pilot 1 is great** (`home-kingdom-9`: the flag attached as a design only, four or five small far flags in the scene's light). Again as `-11`, closer to the city with its citizens seen, from a little higher.
+- **Chosen (point 3524):** deer, sakura, sun and wave (`flag-*-2.png`, the left one of each). **Again in `flag-*-3`:** the howling wolf bolder, two ways; four options each for the Bazaar, the Throne (unlike the wolf's head) and the Horde. The bar is now 24 px: one big solid shape, no thin lines.
+- **The Kingdom, `home-kingdom-11.png`, is very good (point 3526).** The Woods, the Empire, the Isles and the Jarldom follow as `home-*-9`: their `-8` prompts with the Kingdom's flag wording and the chosen flag attached as a design only. The Jarldom: four or five small people, its axes painted on the sails, no flags on the ships.
+- **The Jarldom's axes too (point 3529):** the concept stays, `flag-jarldom-3` has four better drawings of it. `home-jarldom-9` still shows the old axes and is painted again after the pick.
+
+## Round 10: the icons alone (point 3530)
+
+- All of `flag-*-3` are out. **`icon-*-1.txt`: only the symbol, solid black on white** (code colours it and sets it on any cloth), no picture attached, "thick enough to recognise from a distance and at 24 pixels". Jarldom, Tribes and Throne four each, Bazaar and Horde six ideas each.
+- The deer, the sakura and the sun and wave still need their icon without the flag.
+- **My mistake (point 3531): v5's colours and v5's pennants (E-0469) were used all along.** v6's are final in [ui-language.md](../../docs/design/ui-language.md) (point 2692), and nine full-colour marks were accepted on 2026-12-26 (point 2714, E-0670 `raw/cut/fac-mark-*-full.webp`). Before any faction art: read those two. The homes `-8`, `-9` carry the old Jarldom slate, Horde black and red, Woods white and Empire black.
+- The page shows the nine accepted marks, the new icons on the v6 colours, and the three chosen symbols lifted off their flags (`lift.py`, `raw/icons`), the sakura white on red.
+
+## Round 11: marks in the accepted style (point 3532)
+
+- Kept: E-0670's axes, lion, sun and key. **`mark-*-1.txt`:** four options each for the Empire, Tribes, Woods, Throne and Horde, in E-0670's woodcut words, with the four kept marks on one sheet as the style reference (`raw/ref/marks-kept.png`), transparent. `icon-*-1`, `lift.py` and `raw/icons` are dropped.
+- **Round 12 (point 3537):** settled: the Tribes' wolf before the moon (`mark-tribes-1.png`, the third). **`mark-*-2`** for the Empire (the earlier flag's blossom attached), the Woods (the earlier tree attached, on white), the Throne (four ideas, no fire) and the Horde (the skull in a few big shapes).
+- **Round 13 (point 3539):** settled marks in `raw/marks/<faction>.png` and on their cloth (`raw/ref/cloth-*.png`), made by `flags.py`: Jarldom, Kingdom, Isles, Bazaar (E-0670's), Tribes `mark-tribes-1` 4, Woods `mark-woods-2` 1, Horde `mark-horde-2` 2. Again: the Empire (plain five petals) and the Throne (no golden beast, too like the lion), `mark-*-3`. **Homes `-12`** for the Woods, Jarldom, Tribes, Bazaar and Horde with the v6 colours and the cloth attached; every far figure named by race; nobody close in the Horde.
+- **Round 14 (point 3542):** the Empire's mark is `mark-empire-3` 2; its home again as `home-empire-12`. The Throne: `mark-throne-4`, four dragons as in an ancient temple mural (winding, spiral, from above, head and neck).
+- **The Empire's mark again (point 3545):** `mark-empire-5.png`, the blossom of `flag-empire-2` recoloured white and turned into a woodcut; five notched petals and the five stamens kept (Haiku). Its home is `home-empire-13`.
+- **Round 15 (point 3546):** the Throne as a flat gold silhouette with a few cuts, `mark-throne-6` (crawling, ring, from above, in flight). `mark-throne-5` was the same as a skeleton: dropped, the designer wants a living dragon. The Empire's home `home-empire-13` is painted.
+- **The Woods (point 3548):** `home-woods-14`, from scratch: three whole banners on poles, the complete tree in the middle, an uncut banner attached (`raw/ref/plain-woods.png`). Waiting for the designer's look.
+- **Round 16 (point 3550): all nine marks chosen**, in `raw/marks/`; the Throne's is `mark-throne-7` 2, the flying dragon of `mark-throne-6` in red and yellow. `flags.py` now makes the banner given to a painter with a pole and an edge, as the Kingdom's was.
+- **Flags that look natural:** `home-woods-14` ("whole", "hanging straight down from a wooden pole", a plain rectangle attached) looked like a clipboard. `-15` has the Kingdom's flag paragraph with only the names changed: almost right, the colours too much the flag's own. `-16` adds that the forest's light changes the cloth's colour and no flag is brighter than what is around it. The Throne's home: `home-throne-15`, the Kingdom's paragraph.
+- **Round 17 (point 3553): the mark's shape is kept, its colour is free.** `home-jarldom-17`: the axes painted on a sail, carved into a mast or prow and the hall's gable. The Woods: `-16` (the forest's light on the cloth) is better than `-17`, but a flag was cut; `-18` is `-16` with three flags, each seen whole.
+- **Round 18 (point 3554): the Jarldom (`home-jarldom-17`) looks good.** From here a painter gets only the logo on plain grey (`raw/ref/logo-*.png`) and chooses the thing it is on: hanging, tapestry, flag, screen, gate, carving. `home-empire-18` in three or four places; `-19` sparingly, only where it is appropriate. The Woods: `-18` waits for the designer's look.
+- **Round 19 (point 3555): pretty first, the logo optional.** `home-*-19` for the Tribes, Bazaar, Horde, Isles, Throne and Woods: only the logo given, "never force it ... just as good with no logo at all". The Empire's flags looked really ugly (`-18`, `-19`): `home-empire-20` has none.
+- **Accepted (point 3560):** `home-kingdom-11`, `home-jarldom-17`, `home-isles-19`, `home-bazaar-19`, `home-horde-19`, `home-woods-19`, `home-empire-20` (no flags). **Edits of one thing, on the designer's word:** `fix-bazaar-1` (the citizens' tails), `fix-throne-1` (the dragonkin on the stairs, and its tail), each beside its original. **`home-tribes-21`:** from the market street at eye level, the village running up into the forest.
+- **Round 21 (point 3563): painting again beat every edit** (Bazaar, Throne, Tribes). The Bazaar is `home-bazaar-21`: "long tails on every one of them" had put a hook on each tiny person; now two cat ears mark the small ones and robes cover their tails, only the nearest show one. The Throne: `home-throne-21` with the warlord written into the scene, `-22` and `-23` from the same words. The Tribes: `home-tribes-22`, the men furry over the whole body.
+- **All nine homes accepted (point 3567):** `home-kingdom-11`, `home-woods-19`, `home-jarldom-17`, `home-empire-20`, `home-isles-19`, `home-tribes-22`, `home-bazaar-21`, `home-throne-22`, `home-horde-19`. The building styles, v6 colours and marks are in `docs/design/factions.artifact.html`. **Next: the envoys**, one faction's eight in words first. The page's copy: `raw/facdoc/`.

@@ -2,10 +2,10 @@
 id: E-0722
 title: "The special edition for v6: the paper of the year's first week tells the year before (concept art)"
 date: 2026-12-28
-status: running
+status: done
 type: lab
 question: "What does the paper of the year's first week look like, when it tells the year before in place of the week's event?"
-verdict:
+verdict: "Accepted (points 3440, 3494): the usual paper with the year before in its middle; READ MORE opens the year as a newspaper that scrolls down, type and room by the stars, with small news boxes; the same page is the company chronicle."
 decisions: [D-1103]
 commit:
 ---
@@ -51,3 +51,6 @@ The designer (D-1103 point 3419): the first week of the year has no events; its 
 - **Round 14 (points 3482, 3483), waiting for the designer:** the people of the year in a woodcut frame (`prompts/frame-woodcut.txt`, stretched as a border image). The small news handed to Codex with a loose brief (`prompts/notices-brief.md`, `concepts.sh`, $0): 1 Portrait Register, 2 The Procession, 3 Type and Faces, 4 Three Columns (`raw/pics/notices-1..4.png`). The page keeps the old squares until one is picked.
 - **Round 15 (point 3486), waiting for the designer:** Codex's four are out ("not great"). Built in the mock: a bordered box a category, its word in the border's top line. The busiest week (six boxes, nine people) stands on one line.
 - **Round 16 (point 3487):** the boxes stand; Codex draws four ways to make them beautiful (`prompts/boxes-brief.md`, `concepts-boxes.sh`, $0), `raw/pics/boxes-1..4.png`.
+- **Round 17 (point 3489):** look 2, Carved Ribbons, is picked and built: one ribbon that stretches (`border-image`, its two ends kept) and seven emblems, cut from one sheet by `pack_year.py` `loose()`. The busiest week is 1,396 of 1,412 px wide.
+- **Round 18 (points 3492, 3494): accepted.** The small news box is one table, `KIND` in `mock/year/game.js` (`?box` shows every kind, a week with twelve level-ups, and three kinds for later); six more emblems, `prompts/ribbon-pieces-2.txt`, the iron collar among them for MADE THRALL if the barrel is swapped. Filed in `docs/img/concept-art/special-edition-guide/`.
+- **After it (point 3496):** NEW RELIC shows the relic itself; everything else is settled. The newspaper list page is the next job, an experiment of its own.

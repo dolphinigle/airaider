@@ -1,5 +1,5 @@
 """The page of every icon: python3 all.py OUT. Cuts each sheet once (raw/cut/ID-n.webp, and -r with a paper rim), packs a picture a group (OUT/g/), writes OUT/index.html. Contact sheets for a check: raw/contact/"""
-import json, os, sys, numpy as np
+import re, json, os, sys, numpy as np
 from concurrent.futures import ProcessPoolExecutor
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 from scipy import ndimage as nd
@@ -57,5 +57,9 @@ if __name__ == '__main__':
         list(ex.map(pack, J))
         if '-c' in sys.argv:
             new = [(x[2], x[0]) for _, L, _ in G for x in L if x[2][:2] == 'z-']; list(ex.map(contact, [(j // 16, new[j:j + 16]) for j in range(0, len(new), 16)])); print('contact sheets', -(-len(new) // 16), 'icons', len(new))
-    h = open('all.html').read().replace('/*DATA*/', 'const G=' + json.dumps([[t, [[n, w, a] for n, w, _, a in L], o] for t, L, o in G], ensure_ascii=False, separators=(',', ':')) + ',PK=' + json.dumps([[t, w] for t, w, _ in PICK], ensure_ascii=False) + ',CM=' + json.dumps(CMP, ensure_ascii=False) + ';')
+    # the missing icons (missing.py): drawn ones as pictures, the others in words
+    at = {}; [at.update(json.load(open(f))) for f in ('missing-at-a.json', 'missing-at-z.json') if os.path.exists(f)]; NW = {}
+    for r in json.load(open('missing.json')): NW.setdefault(re.sub(r' [\d.]+★$', '', r['name']) if r['group'] == 'Items' else r['group'], []).append([r['name'], r['artConcept'], at.get(r['id'])])
+    NW = sorted(NW.items(), key=lambda x: not x[1][0][2]); nk = [i[2] for _, L in NW for i in L if i[2]]; [pack((f'{out}/g/nw{r}.webp', nk, z, r)) for r, z in (('', 256), ('r', 112))]
+    h = open('all.html').read().replace('/*DATA*/', 'const NW=' + json.dumps([[t, [[n, w, nk.index(k) if k else -1] for n, w, k in L]] for t, L in NW], ensure_ascii=False) + ',NN=' + str(len(nk)) + ';' + 'const G=' + json.dumps([[t, [[n, w, a] for n, w, _, a in L], o] for t, L, o in G], ensure_ascii=False, separators=(',', ':')) + ',PK=' + json.dumps([[t, w] for t, w, _ in PICK], ensure_ascii=False) + ',CM=' + json.dumps(CMP, ensure_ascii=False) + ';')
     open(out + '/index.html', 'w').write(h); print(len(G), 'groups', sum(len(L) for _, L, _ in G), 'icons', sum(os.path.getsize(f'{out}/g/{f}') for f in os.listdir(out + '/g')) // 1024, 'KB')
