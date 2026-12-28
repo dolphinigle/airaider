@@ -649,6 +649,17 @@ All on Codex, free.
 - **Shown: T (`u7`, lowered by 33 units to the fort's floor: `u7low`).** Strip 712 to 775 (the Mountains 710 to about 780; R and S 110 to 130 thick), path .7 to 1 person, plants .3 to .6, near shore hidden, 8 of 10 beside the concept picture.
 - **Turned down:** u1 to u4 (flowers in the middle over a person high; "plain, closely mown turf" there mended it; u4's strip only 25), u5, u6, u8 (a shrub or tuft over .6, or the near shore seen).
 
+### Round 76: four lands' seasons at full size; Hills and Tundra drafts; Taiga U and V (points 3557 to 3559)
+
+- **Paid: 24 pictures, $1.72,** none lost: `paid-{riverlands,jungle,savanna,desert}-{spring,autumn,winter}-{whole,front}`, attached: the accepted draft, then the full-size picture. About $13.77 of the $80 is left. In the scene: `RVS RVA RVW`, `JUS JUA JUW` (step 0c), `SAS SAA SAW`, `DES DEA DEW`. 49 to 60 fps; no fault left at either end of the camera.
+- **Mended by code, free:**
+  - The separately painted fronts made stacked ledges of the near path. `pathown.py` (new) lays the full-size picture's own path back, also in the Plains' and the Forest's seasons.
+  - Hidden magenta in cut-outs that stand before the sky (the Savanna's far mountains, seen at one end of the camera; also out of sight in the Marsh's spring and the coast). `seasonplane.py` finds it now; those lands were laid again.
+  - The Desert's rock under the path had a smeared patch since the summer (the trench cover); the painting's own rock is back in all four seasons.
+- **Free drafts on Codex, waiting for the designer.** Hills: `hseason-spring1`, `autumn2`, `winter1`; turned down: `autumn1`, `autumn3`. Tundra: `useason-spring1` (41% white), `autumn1` (19%), `winter1` (38%), no green in any. Edges 0 px.
+- **Taiga U (`new-taiga-rt1`) and V (`new-taiga-st2`):** T's front cut out and laid over the land of R and of S, whose hidden part was painted in free (`behind-taiga-*`). Strip 710 to 775.
+- **The page:** the old Taiga (rounds 20 to 31) is off it, the finished lands' stills are 2,332 wide: 260 of the 268 MB it may hold.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

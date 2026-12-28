@@ -2,6 +2,8 @@
 
 Designer ideas recorded for later consideration. These are not approved implementations or additions to the current balance pass. Current playtest balance feedback lives in [balancer-todo.md](balancer-todo.md).
 
+**What is left for v6, on one page: [v6-todo.md](v6-todo.md)** (D-1103 point 3556). An entry here keeps the exact words and the details; a v6 entry also gets its row there.
+
 ## FT-001 — Deadline request system
 
 **Status:** superseded and built: the Contracts Office board (D-0405, D-0418) and the captives and training rework (D-1094, D-1096; design/captives.md, training.md) replaced D-0389's request handover · **Reported:** 2026-11-06
@@ -437,6 +439,8 @@ The designer, verbatim: "add to todo for the real game to make the base view has
 
 ## FT-048 — Building materials: not always wood, and no "a or b" options
 
+**BUILT (D-1136, D-1165):** each cost names its goods by building and half-tier, every one required.
+
 **Status:** for the real game, not designed · **Reported:** 2026-11-27 (D-1103 point 566)
 
 The designer, verbatim: "add todo later to update the "building materials" to not always wood, and to remove the "a or b" option there and just have mandatory ones." So: building and upgrade costs draw on different materials by building and tier, not wood every time (the new tiers: bricks are a T2 material and glassware a T3 one), and a cost never offers a choice between two goods: every material it lists is required.
@@ -670,6 +674,8 @@ The designer, verbatim: "the goods screen on the left is way too crowded i think
 - **(2b) Integers in storage too (D-1103 point 1112):** the designer, verbatim: "for v6 coding, pls note that we want integers for most stored things, e.g,. manpower calcs, etc. for example, thralls take 0.5 while mercs take 1.0 right? we can just internally store them as 1 and 2. thingsl ike that." v6 stores counts and costs as whole numbers in a smaller unit (manpower: a merc 2, a thrall 1; goods, favour, XP and WP the same way, one scale each), so sums never drift with floating point and saves compare exactly; display divides where a player should read the old number. List every fractional stored field from v5's types first (P's halves and tenths included) and pick each one's scale.
 
 ## FT-077 — Enemy skills: several names each, per faction
+
+**DROPPED (2026-12-28, D-1103 point 3562), the designer:** "they should be just generic names, nobody read them."
 
 **Status:** v5 or later, to do · **Reported:** 2026-12-06 (D-1103 point 1099)
 

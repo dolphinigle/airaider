@@ -23,7 +23,7 @@ def quest(q):
 def wide(f): im = Image.open(f).convert('RGBA').getchannel('A').point(lambda v: 255 if v > 30 else 0).getbbox(); return (im[2] - im[0]) / (im[3] - im[1])
 def fold(fs, room, hs):   # the overlap in px a figure, at 165 px of height
     w = [wide(f) * 165 * h for f, h in zip(fs, hs)]; return max(14, round((sum(w) - room) / max(1, len(w) - 1)))
-for x in D.PEOPLE + D.PEOPLE2 + [q for _, l in D.AWARDS for q in l if q[0] != 'thrall']: cast.add((x[0], x[1]))
+for x in [q for q in D.PEOPLE + D.PEOPLE2 if q[0] != 'thrall']: cast.add((x[0], x[1]))
 POSE = dict(injured='hurt', healed='celebrate', level='celebrate', star='celebrate')   # else idle; as KIND in game.js
 for w in D.N:
     for x in w: x[0] in D.U and cast.add((x[0], POSE.get(x[1], 'idle')))
@@ -65,9 +65,8 @@ print('ribbon', loose((90, 45, 1446, 270), 'rib', .6, 0))
 for k, b in dict(injured=(80, 332, 382, 576), healed=(382, 332, 734, 576), level=(734, 332, 1134, 576), learned=(1134, 332, 1500, 576), hired=(146, 656, 565, 976), made=(565, 656, 940, 976), sold=(940, 656, 1404, 976)).items(): loose(b, 'm-' + k, .55, 1)
 for i, k in enumerate('star collar trait relic freed attack'.split()): x, y = i % 3, i // 3; loose((x * 512, y * 512, x * 512 + 512, y * 512 + 512), 'm-' + k, .5, 1, 'ribbon-pieces-2')
 for i, k in [(4, 'goods')]: x, y = i % 3, i // 3; ink('raw/pics/notice-scenes.png', ((0, 484, 1020)[x], y * 512, (484, 1020, 1536)[x], y * 512 + 512), 'w-' + k, 440)
-FT = {}   # an award's pedestal: [its height at 338 px of width, how far up the feet stand]
-for k, y in json.load(open('raw/pics/ped/feet.json')).items(): im = Image.open(f'raw/pics/ped/{k}.png'); h = 338 * im.height / im.width; FT[k] = [round(h), round(h * (1 - y))]; im.resize((620, round(620 * im.height / im.width)), Image.LANCZOS).save(f'{O}i/pd-{k}.webp', quality=88, method=4)
-ink('raw/pics/frame-woodcut.png', (0, 0, 1122, 1402), 'frame', 700)
+FR = json.load(open('raw/pics/fr/fr.json'))   # each award's carved frame and its empty inside (E-0726 cut_frames.py)
+for k in FR: small(f'raw/pics/fr/{k}.png', f'{O}i/fr-{k}.webp', 520)
 if os.path.exists('raw/pics/season-strips.png'):
     for i in range(4): y = (0, 264, 512, 768, 1024); [ink('raw/pics/season-strips.png', (a, y[i], b, y[i + 1]), f'b-{i}{c}', 760) for c, a, b in (('l', 0, 764), ('r', 764, 1536))]
 shutil.copy(glob.glob('../E-0711-*')[0] + '/raw/page/i/hurt.webp', O + 'i/r-hurt.webp')
@@ -80,6 +79,6 @@ for r in {r for q in D.Q for x in q for r in x[-1]} | {'gold'}:
 for n, f in (('front', 'front-3m'), ('raid', 'raid-2m')):
     if os.path.exists(f'raw/pics/{f}.png'): Image.open(f'raw/pics/{f}.png').convert('RGB').save(f'{O}i/{n}.webp', quality=90, method=4)
 shutil.copy(glob.glob('../E-0720-*')[0] + '/raw/look/mw.woff2', O)
-open(O + 'data.js', 'w').write('window.Y=' + json.dumps(dict(w=Y, p=D.PEOPLE, p2=D.PEOPLE2, aw=D.AWARDS, ft=FT, n=D.NUM), ensure_ascii=False) + ';')
+open(O + 'data.js', 'w').write('window.Y=' + json.dumps(dict(w=Y, p=D.PEOPLE, p2=D.PEOPLE2, fr=FR, n=D.NUM), ensure_ascii=False) + ';')
 for f in ('index.html', 'style.css', 'game.js'): shutil.copy('mock/year/' + f, O)
 print(len(shots), 'pictures', len(cast), 'figures', sum(os.path.getsize(O + 'i/' + f) for f in os.listdir(O + 'i')) >> 10, 'KB')

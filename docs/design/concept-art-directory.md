@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 1 | 0 | 119 | 12 | 8 | 43 | 183 |
+| 1 | 0 | 120 | 11 | 8 | 43 | 183 |
 
 ## Starting the game
 
@@ -252,7 +252,7 @@
 | Done | Building icons and tiles | One object each, never a house |  | The tool on a hanging sign, a sign for each family, pale with a coloured border (pts 2596, 2611, 2624); with and without the sign (pt 2617); tiles drawn (E-0670) | look.ts:33, 322 |
 | In other work | Relic pictures | One for each kind of thing |  | The relics' effects are settled first (E-0660) | look.ts:217 |
 | In other work | Event pictures | Weekly events, raids, winters, openings, the levels of buildings, each faction's first quest, recruit, gift and blueprint |  | 6,157 in v5; new ones in E-0666, FT-128. The factions' 90 first times and their wars have stories and pictures in v6's set (E-0553), not in v5 | common.tsx:104, events/firsts.ts:46 |
-| In other work | Woodcuts behind the unit pages | One for each people and weapon | `paper/art-on-paper-wolf.jpg` | 18 of 810 drawn (E-0668, FT-127) |  |
+| Done | Woodcuts behind the unit pages | One for each people and weapon | `paper/art-on-paper-wolf.jpg` | All 810 drawn (pt 2630, E-0668) |  |
 | Needs none | Two mercs talking | A scene on the paper or in the fort |  | The company's week on the paper shows it (pt 1978) | MomentScene.tsx:40 |
 | Later | Feelings behind a face | Fire for anger, clouds for a dream |  | FT-116, with talking |  |
 
