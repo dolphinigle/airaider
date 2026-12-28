@@ -379,7 +379,41 @@ All on Codex, free.
 - **The three new countries come from `fromart.py`** (boxes for them; flat orange as the empty colour where the plants are pink). **What passes at once: the true ground of the country named in the first prompt** ("the wind keeps everything low here: a springy, finger-high mat of turf ... no fern, no bush, no tall grass"): Waterside 3, 4 and Savanna 7. Without it three mending passes were needed (Savanna 2). "Short grass" alone gave 1 to 2 persons.
 - **`rocks.py` (new)** measures rocks, logs and trunks at both sides: the Savanna's rocks were 1.5 to 1.7 persons, now 0.7 to 0.9; Hills and Waterside 0.7 to 1.2; trunks 0.2 to 0.8.
 - **Shown:** Savanna A = `whole-savanna2v` (close to the picture, with a river and flowers), B = `whole-savanna7r` (after the rains); Hills A = `whole-hills2`, B = `whole-hills1b`; Waterside A = `whole-waterside3`, B = `whole-waterside4`. Plants 0.2 to 0.6 of a person by the close-up look (`Savanna B` one bush of 0.6). A cheap look finds all six the same place as their picture, 7 to 8 of 10; in the Savanna it does not see the land drop behind the Gate.
-- **Waiting on the designer:** the picks; the money for the Plains' rest, 14 pictures, $1.00.
+- **The designer:** points 3241 to 3243
+
+### Round 44: the Jungle's peaks whole; Hills A in the scene; the Savanna without its river; four new Watersides (points 3241 to 3243)
+
+- **The Jungle:** its highest peak stood at 12 units; the screen starts at 47. No other land had it (Mountains 60, Taiga 77). `skyline.py` (new) measures it. "About a third lower" sank the range to 187 and only its top 100 units showed over the trees (`whole-jungle41`, and the two paid pictures made from it: not used). "Only as much as needed", asked twice (`jungle44`, then `46`), gave 72 with the range as mighty as before. **Paid: 4 pictures, $0.29** (`paid-jungle-whole2 -far2` lost; `-whole3 -far3` in use; the layer is laid 18 units lower, peak at 90). Front and middle are still the first paid ones.
+- **Hills A, free:** layers `sp-hills-*1`, `HIfront HImid HIfar` (`FARLOW=.25`), `layin.py` for the heather the front had left out, deep ground `deep-HI2` (chalk with flints; no join needed, 2.2). A dark rim on the ridge wall was taken off.
+- **Savanna C, D = `whole-savanna9v`, `8v`:** A (`savanna2r`) with the river painted away; the front strip laid back from A by code. D still has a corner of the watering hole left of the middle.
+- **Waterside, a new concept:** only the front strip of `waterside3` attached, everything above it empty (`raw/earth/sea-ask.png`), four ideas (`whole-sea1` to `4`): islands with arches and waterfalls; a white harbour city; a crescent bay with sea stacks and pink blossom; a drowned marble city. Boulders and bushes were halved afterwards (`sea2b`, `2c`, `2d`, `3b`, `4b`). Shown as C (`sea1l`), D (`sea2d`), E (`sea3l`), F (`sea4l`). Plants 0.3 to 0.7.
+- **Waiting on the designer:** the picks; money: Hills at full size (5 pictures, $0.36), the Plains' rest (14 pictures, $1.00).
+
+### Round 45: three moving layers behind every front; the Savanna and the Waterside with a thin, curved front (points 3248 to 3250)
+
+- **The split is free, the paid pictures stay as they are:** `mid` becomes `close` (.5) and `mid2` (.3). The painter shows which land is near (`near-<L>1`, 5 to 8 from the paid layer); `nearhole.py` empties that place; the painter fills only the hole (`rest-<L>2`, 4 to 7 beside it; asked to repaint the whole layer it was 20 to 28 off); `split3.py ... write` cuts the layer's own pixels. `same3.py`: standing still 0.1 to 0.4% of the dots differ, the Jungle 2.2% (its near edge was cut along a curve and its crowns painted new: `edge`).
+- **Done:** Forest, Riverlands, Jungle, Hills, the Plains in four seasons. 61 fps, 0 files missing. The Wasteland had it. **Taiga and Mountains are as they were** (two layers); asked.
+- The Jungle's first near land lay wholly behind the front: compare its top with `strip.py` first.
+- **Fault found:** the Hills' far layer was black behind the big hills and the parallax uncovered it; painted on (`far-HI2`). The other lands have none.
+- **Savanna E = `whole-savanna14`, Waterside G = `whole-sea8`:** `bowl.py` empties everything between a shallow bowl and the far land, so the painter puts a near land there (golden swells; the beach). Front ground at the road 100 to 130 units before, 45 to 70 now, 130 to 250 at the sides. `closepath.py` empties the earth where the path ran down through it.
+- **Waiting on the designer:** Savanna E, Waterside G; Taiga and Mountains; money: Hills at full size (5 pictures, $0.36, the split is free), the Plains' rest ($1.00).
+
+### Round 46: a painted cave under the tenth floor; the Hills' valley runs on; the Savanna's front a deep bowl (points 3254 to 3257)
+
+- **The Riverlands' cave, free draft:** before, a see-through teal strip with a ruler-straight rim, and moving lines by code on it: both gone. The ground is deeper now (`tall: 1396` in `taiga.js`): rock on to scene y 1,726, one floor under the lowest cellar (1,628); the cave with pillars, dripstones and crystals; its lake from 1,960; the end at 2,202. `cave-A` (attached: `raw/earth/cave2-ask.png`), joined to the paid ground by code at 1,470 to 1,540 (`DRC`). Takes `lake-A` to `F` had their roof beside the cellars: not used.
+- **The Hills:** no layer ended in view (tested with the layers' ends coloured). The front was 91 thick and flat across the valley: `whole-hills3`, `4`, then the lip `5` = B; 52 now. Layers `sp-hills-front3 -mid3`, `near-HI3`, `rest-HI3`; the far layer kept.
+- **The Savanna F = `whole-savanna19`:** `bowl` with 43 at the road, 85 at 330 from it, 145 at 530, 265 at the sides; measured 49, 69, 109, 209.
+- New tools: `thick.py` (the front's thickness across the picture; the Waterside G: 49, 89, 129), `lip.py` (the lip emptied for a smooth short lawn: tufts there came back at a person's height three times), `lipcheck.py`.
+- **Waiting on the designer:** the cave, Hills B, Savanna F; money: the cave $0.07, the Hills $0.36, the Plains' rest $1.00; Taiga and Mountains in three moving layers.
+
+### Round 47: the Waterside at full size with a sea cavern; four Savannas from scratch (points 3258, 3260)
+
+- **The Waterside, paid: 6 pictures, $0.43,** none lost: `paid-sea-whole` (attached: draft G, `whole-sea8`), `-front -mid -far` (attached: the full-size whole), `-deep` (attached: the draft `deep-sea-mended`), `-cavern` (attached: the draft `seacave-C`). Layers 0 to 3 px, no gaps, 58 to 61 fps. Cut with `FULL=1 FARLOW=.36 LOW=783 HIGH=.76 TRENCH=1`.
+- **Free:** the beach as its own moving layer (`near-WA1`, `rest-WA1`), the water mask (`WA-water1`; only blue dots count, or sand and rock glitter), the join in the rock (`deep-sea-join1`, 16 to 4.4), three cavern takes.
+- **`blossom.py` (new):** taking the magenta out washed the pink blossoms out (246,158,199 to 226,180,184): the whole's own pixels are laid in there.
+- **`joincave.py` (new):** ground and cavern as one tall picture; the cavern's roof is at scene 1,690 or lower, the lowest cellar ends at 1,628.
+- **The Savanna from scratch:** only the thin curved lip attached (`raw/earth/savanna-ask.png`), four ideas (`new-savanna-a` to `d`), boulders and tufts made smaller afterwards (`-a2` to `-d2`). Shown as G (golden grass, snowy mountain), H (baobabs, red boulders, a cliff with waterfalls), I (a rift valley), J (after the rains). Boulders 0.5 to 0.8 of a person, plants 0.25 to 0.5; pink and violet 0 to 2%, H's being its red rock.
+- **Waiting on the designer:** the Savanna's pick; the Riverlands' cave and Hills B at full size ($0.07, $0.36); the Plains' rest ($1.00); Taiga and Mountains in three moving layers.
 
 ## Next, in an experiment of its own
 

@@ -316,3 +316,9 @@ Page: https://claude.ai/artifact/A1H4YWh59gqdZ5RGvZJ7Kj (`lands_page2.py`): the 
 - **Filed** by `lands_file.py`: `/mnt/work/airaider-events/pics/STORY.webp`, the prompts beside, marked `lands` in `table/art/drawn.json`. The other three stories of each event have no picture, as everywhere in the list.
 - **The Wasteland is old battlefields and old ruins (point 3213)**; its ten events stand as written.
 
+## Who stands behind: nobody, a few or a crowd (2026-12-28; point 3261)
+
+- **Why:** Haiku counted the people in 191 drawn pictures picked at random: six or more behind in 79%, 1 to 5 in 17%, none in 3%. The plan named only the peoples behind, never how many, and the painter filled the space, even in 24 of 30 pictures planned with nobody behind.
+- **The rule (designer):** no shares, "just what makes most sense"; an event of the whole company shows several people. The drawn pictures stay.
+- **Done:** `behind` is a field of the plan (`art_lean.py`, checked by `art_run.py`) and a line in the prompt. `behind.py` chose it for the 17,070 planned and undrawn stories (Opus low, 143 batches of 120, 12 minutes), then once more, stricter, for 280 where our mercs act together and nobody stood behind (143 became "a few"): 4,875 nobody, 9,459 a few, 2,736 a crowd. Choices in `table/art/behind/`; written into `run/`, `rest/`, `places/` and the other plan files. Only `behind` and `others` changed; 34 rows the check named, five real and mended.
+- **Not tried yet:** whether the painter keeps to "nobody" and "a few"; count again on the first pictures drawn this way (the tier-ups, FT-128). 231 undrawn stories have no plan yet (210 of them the land and region events' other three).

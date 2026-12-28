@@ -237,6 +237,19 @@ Every upgrade is **a thing one can see in the room** of the tier that opens it (
 
 **To change a name, a room or an upgrade:** edit `tiers.txt` or `upgrades.txt` in E-0648, run `python3 sheet.py` (it stops on a missing upgrade, a double name, a room too long, gold too early), then `python3 build.py`, which writes the tables here, place-rooms.md and the page.
 
+## The increase-tier pictures
+
+The picture of a building's next tier on its upgrade screen (352 px at most). **All 53 buildings at tiers 1 to 4 are done and accepted for v6** (points 3228 to 3252), in the assets repo `v6/fort/increase-tier`; how they are drawn: [E-0709](../../experiments/E-0709-the-increase-tier-pictures-every-building-as-a-small-island-/README.md) (`rooms_box.py`, `icon_rows.py`).
+
+1. **The room as an open box, a colour woodcut**, drawn from scratch, all four tiers of a building on one sheet (3233, 3235).
+2. **The tier's colour is on the walls only**: brown, green, blue, purple. No carpet unless the room's row names one (3235).
+3. **The room's row is the start.** Where it does not say at a glance what the building is, the icon gets its own row (3239): the Inn has made beds and a laid table, the Prison is one whole cell behind its bars.
+4. **No flags or banners**; they are too busy at this size.
+5. **People only where the building is about them**: the Captive Market has traders and captives, as many men as women, the men shirtless and muscular.
+6. **The Training Pit shows its restraints**, in the icon and in the fort's room (3252).
+
+Tiers 5 and 6 wait for their upgrades (FT-072).
+
 ## Facade details by kind (*Claude's draft*)
 
 One facade a tier for the whole fort, by the Gate's tier, seamless from bay to bay (pt 2216). A building's kind shows by an alternate of the bay's details; the arch, the pillars' places and the edges where two bays meet stay the same.

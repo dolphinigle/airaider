@@ -34,6 +34,8 @@ A country is about 18 pictures with its deep ground, **$1.29**; name the price a
 - **`python3 plants3.py raw/pics/whole-<c>1.png`: the same asked three times in five crops, and whether the path is there; the one to believe when `flowersize.py` is near the limit.** A stubborn front: `prompts/whole-wasteF3.txt` ("a thin, flat cover on the ground, no higher than a hand"), two takes.
 - `python3 pathwidth.py raw/pics/whole-<c>1.png`: 32 to 50 units at the front edge, in the middle (1,166). It only works beside green: not in autumn or winter, nor on bare rock, so there measure by eye with the fort stood in.
 - `python3 standin.py raw/pics/whole-<c>1.png <out.jpg>`: the fort stands in it; the path meets the Gate. `python3 gatewhole.py raw/pics/whole-<c>1.png <out.jpg>`: the same draft At the Gate.
+- **`python3 skyline.py raw/pics/whole-<c>1.png`: the far land's highest peak at 60 units or lower (the screen starts at 47), else it is cut off (point 3241).** To lower it: `whole-jungle44.txt`, "only as much as they need to", twice; never "a third lower".
+- **The road leads over open land, never toward a river or lake in the middle (point 3242).**
 - By a cheap look: no water, trees or shapes that make it the twin of another country.
 - **A fault in one spot is mended, never the whole repainted:** attach the draft, ask for the one change, "everything else line for line". Only the changed spots are taken from the answer (`lowflowers.py` shows how, also for a full-size picture cut into 1920 x 800 pieces).
 - Show both takes on the page, each also with the fort. The designer picks.
@@ -109,6 +111,19 @@ The country's accepted fort picture, `raw/pics/t-<c>f.png`: the designer, "codex
 - **Mountains:** done at full size, four seasons and deep ground (round 34); waiting on the designer's word. `LOW=775 HIGH=.76` for `cutsplit.py`; `mount.sh` holds every command. No lake: no `water` in `LANDS`. Summer has old snow (point 3172). The blizzard is not made yet.
 - **Plains:** summer at full size, accepted (point 3203). Spring, autumn, winter (`PNS PNA PNW`) and the deep ground (`DPU DPS DPA DPW`) are Codex drafts in the scene. Next, on the designer's go: 14 paid pictures, $1.00 (3 wholes from `pseason-*1`, 9 layers, the deep rock from `deep-plains1`, its join). Cut with `FARLOW=.37 LOW=775 HIGH=.76 TRENCH=1` (`FULL=1` paid, `FROST=1` winter), then `detint.py`.
 - **Wasteland:** summer at full size (points 3209), four layers `WHfront WHclose WHmid WHfar` from `paid-waste-*` (`FULL=1 FARLOW=.33 LOW=778 HIGH=.76 TRENCH=1`; `FLOOR=-99 detint.py`; `footcheck.py WHclose WHfront fix`). Deep ground `DWS` is a draft. Left: the seasons, if the designer wants them here, and the deep ground at full size.
-- **Riverlands:** summer and deep ground at full size (point 3221; `paid-river-*`; `FULL=1 FARLOW=.37 LOW=775 HIGH=.76 TRENCH=1`), river mask `RVwater`, the lake in `DRU`. Left: its other seasons (the river frozen in winter).
+- **Riverlands:** summer and deep ground at full size (point 3221; `paid-river-*`; `FULL=1 FARLOW=.37 LOW=775 HIGH=.76 TRENCH=1`), river mask `RVwater`, the cave with its lake in `DRC` (point 3254; a draft under the paid ground: at full size 1 picture, $0.07, attached `cave-A`). Left: its other seasons (the river frozen in winter).
 - **Forest, Jungle:** summer and deep ground at full size (point 3230; `paid-forest-*` moved up by `up.py`, deep `paid-forest-deep2`; `paid-jungle-*`; `FULL=1 LOW=775 HIGH=.76 TRENCH=1`, `FARLOW` .28 and .3), water masks painted (`FO-water1`, `JU-water1`). Left: their other seasons (the Jungle has rains and a dry season, `lands.txt`).
-- **Savanna, Hills, Waterside:** two drafts each on the page (round 43), waiting for the picks (point 3231). Then step 3. The Waterside's sea and the Savanna's river can use `ripple`, the mask made by the painter. `stills.py` makes a country's three page pictures.
+- **Hills:** B (`whole-hills5`, from the picked A with a thin front, point 3255); in the scene as a free draft (`sp-hills-front3 -mid3 -far1`, `deep-HI2`). Next, on the designer's go: 5 paid pictures, $0.36.
+- **Waterside:** summer, deep ground and sea cavern at full size (point 3260; `paid-sea-*`; `FULL=1 FARLOW=.36 LOW=783 HIGH=.76 TRENCH=1`, then `blossom.py`), water mask `WAwater`. Left: its other seasons.
+- **Savanna:** from scratch (point 3258): G to J (`new-savanna-a2` to `d2`), waiting for the pick. No pink or purple patches.
+- `stills.py` makes a country's three page pictures. **A cave under the ground (points 3254, 3260):** `raw/earth/seacave-ask.png`, `prompts/seacave-A.txt`, then the paid pair (deep, cavern) and `joincave.py`; `tall: 1396` in `taiga.js`; all of it under the tenth floor.
+
+## Three moving layers behind the front (point 3248), after step 3 and after step 4
+
+Every land: front 1, `close` .5, `mid2` .3, `far` .12. Paint and pay for three layers as above; the middle one is split free.
+
+1. `near-<L>1`: attached the middle layer on magenta; the near land only, everything else magenta (`prompts/near-FO1.txt`). Its top must stand well above the front's back edge (`strip.py`), else nobody sees it; if it does not, `nearhole.py ... curve` cuts it higher (`near-JU2.txt`).
+2. `nearhole.py <page> <L> near-<L>1 raw/earth/hole-<L>.png`; `rest-<L>2`: only the orange place is painted (`prompts/rest-RV2.txt`).
+3. `split3.py <page> <L> near-<L>1 rest-<L>2 write` (`edge` after a curve cut); `same3.py` under 0.5%; `gapcheck.py` far and mid2; look for black in the far layer; `taiga.js`: `['<L>front', '<L>mid2', '<L>far', '<L>close']`. Each season has its own near and rest.
+
+**The draft's front (point 3249):** 45 units thick at the road, a shallow bowl rising to both sides, never a flat band: `bowl.py`, then `lip.py` for the lawn at the road, `closepath.py`; `thick.py` against the Waterside G (49 at the road, 89, 129 to the sides), `lipcheck.py`.

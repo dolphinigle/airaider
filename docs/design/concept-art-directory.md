@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 40 | 17 | 92 | 8 | 8 | 12 | 177 |
+| 40 | 15 | 94 | 8 | 8 | 12 | 177 |
 
 ## Starting the game
 
@@ -73,7 +73,7 @@
 | **To do** | How the numbers add up | The work of a building, line by line |  |  | Building.tsx:59 |
 | **To do** | Who works here | The list to fill a seat: skill, work before and after, where they come from |  |  | JobSlots.tsx:155 |
 | Done | Upgrades | A row a tier, the next one big; V and VI at the end of the game | `screens/building-2-farm-upgrades.jpg`, `screens/building-2-farm-upgrades-tier-v.jpg`, `screens/building-3-smithy-upgrades.jpg` | On paper (pts 2645, 2649) | Research.tsx:193 |
-| **Part done** | The "increase tier" picture | The whole building as a small island of land, one a tier | `screens/building-2-farm-upgrades-tier-v.jpg` | The look is picked on the farm (pt 2641), the smithy drawn too; the other buildings: FT-136 | Research.tsx:193 |
+| **Done** | The "increase tier" picture | The building's room as an open box, the tier's colour on its walls, one a tier | `rooms/increase-tier-*.jpg` | All 53 buildings at tiers 1 to 4 drawn and accepted (pts 3233 to 3252), in the assets repo `v6/fort/increase-tier`; tiers 5 and 6 wait for their upgrades (FT-072) | Research.tsx:193 |
 | Needs none | A building not built yet | Its page greyed, with Build |  | Dropped: the shelf and the tree show it (pt 2795) | Research.tsx:166 |
 | Done | Morale buildings | What it serves, on, off, run out | `screens/building-4-tavern.jpg`, `screens/building-7-dormitory.jpg` |  |  |
 | Done | Dormitory's rooms | Each merc in their people's room | `screens/building-8-dormitory-rooms.jpg`, `screens/rooms-1.jpg`, `screens/rooms-2.jpg`, `screens/rooms-3.jpg` |  | Housing.tsx:52 |
@@ -110,7 +110,7 @@
 | Done | Battle items for the squad | A panel over the unit list: the three mercs and their items, to try and swap; what only they can carry, what anyone can | `screens/quest-5-battle-items.jpg` | Accepted (pt 2993, E-0697) | Board.tsx:362 |
 | Done | Filling a side quest | The unit selector slides in over the board: who can go and what each earns | `screens/quest-6-side-quest.jpg` | Accepted (pt 3024, E-0698); captives and goods in its working mock | Fetch.tsx:63, 224 |
 | **To do** | The send-off | The squad shouts, marches off, the SENT stamp |  |  | present/Briefing.tsx:92 |
-| **Part done** | World map, whole screen | The painted land with nine factions' countries, the fort, the quests | `world/world-map.jpg` | The map itself is accepted (pt 3208, E-0704, world-map.md); the screen on it is a chapter of the Bestiary, mocked in E-0708 (pts 3215, 3224). Only to look around, no quests; the Zoo opens it | Map.tsx:154 |
+| Done | World map, whole screen | The painted land with nine factions' countries, the fort, the quests | `world/world-map.jpg`, `journal-guide/08-map.jpg` | The map: pt 3208, E-0704, world-map.md. Its screen is a chapter of the journal, the mock is the guide (pt 3251, E-0708). Only to look around, no quests; the Zoo opens it | Map.tsx:154 |
 | **To do** | The squad on the map | Small figures walking out and home again |  |  | Map.tsx:208 |
 
 ## During a quest
@@ -254,7 +254,7 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| **Part done** | Bestiary | One menu with an option a collection: enemies, locations, curios, relics, events, goods, buildings, characters, traits, items; what is met and what is unknown |  | Kept from game to game; each option opened by a Prestige building (FT-149; pt 2996, FT-152). The whole page is mocked, waiting for the designer (E-0708, pt 3224); its name is open |  |
+| Done | The journal (Bestiary) | One book with a bookmark a collection: enemies, locations, curios, relics, events, goods, buildings, characters, traits, items; what is met and what is unknown | `screens/journal-1-portraits.jpg` and 13 more | Accepted (pt 3251, E-0708): Portraits painted as the sample, the mock is the UI guide for every other page. Kept from game to game; each option opened by a Prestige building (FT-149; pt 2996) |  |
 | Done | Opening story | Why the company wants a name | `screens/start-8-opening-story.jpg` | A popup with a picture and a few lines. Accepted (pt 2954, E-0694) |  |
 | **To do** | AI credit | How much is left, buying more |  | FT-064; not designed |  |
 | **To do** | Loading | What stands on the screen while the game loads |  | Claude's |  |

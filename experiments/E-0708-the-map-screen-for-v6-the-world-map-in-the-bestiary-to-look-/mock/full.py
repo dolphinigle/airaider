@@ -3,19 +3,23 @@ nice python3 mock/full.py [events enemies relics curios places people]   (source
 import sys, os; sys.argv, A = [sys.argv[0]], sys.argv[1:]
 from packs import *; from multiprocessing import Pool
 os.makedirs('raw/page/s', exist_ok=True)
+def day(im):   # an outdoor place's sky is cut out (the game puts its own behind it): a plain pale one here
+    if im.mode != 'RGBA': return im
+    g = Image.fromarray(np.linspace((150, 186, 206), (240, 228, 200), im.height).astype('uint8')[:, None, :]).resize(im.size); g.paste(im, (0, 0), im); return g
 def sheet(j):   # name, cols, rows, w, h, alpha, quality, [path or None ...]
     n, c, r, w, h, al, q, L = j; o = f'raw/page/s/{n}.webp'
     if os.path.exists(o): return
     S = Image.new('RGBA' if al else 'RGB', (c * w, r * h), (0, 0, 0, 0) if al else (90, 78, 60))
     for i, f in enumerate(L):
         if not f: continue
-        im = Image.open(f).convert('RGBA' if al else 'RGB')
+        im = Image.open(f).convert('RGBA') if al else day(Image.open(f)).convert('RGB')
         if al: im = im.crop(im.getchannel('A').getbbox() or (0, 0, *im.size)); im.thumbnail((w - 4, h - 4), Image.LANCZOS, reducing_gap=2)
         else:
             if n.startswith('pe'): a = np.asarray(im.reduce(2)).astype(int)[:, :463]; m = np.minimum(a[..., 0], a[..., 2]) - a[..., 1] > 90; b = np.nonzero(m[:, 350:].mean(0) > .25)[0]; im = im.crop((0, 0, 2 * (350 + int(b[0])) - 6 if len(b) else 926, im.height))
             s = max(w / im.width, h / im.height); W2, H2 = max(w, round(im.width * s)), max(h, round(im.height * s)); im = im.resize((W2, H2), Image.LANCZOS, reducing_gap=2); x = (W2 - w) // 2; im = im.crop((x, 0 if n.startswith('pe') else (H2 - h) // 2, x + w, (0 if n.startswith('pe') else (H2 - h) // 2) + h))
         S.paste(im, (i % c * w + ((w - im.width) // 2 if al else 0), i // c * h + (h - im.height if al else 0)))
     S.save(o, quality=q, method=3)
+def paths(k, L): json.dump(L, open(f'raw/page/paths-{k}.json', 'w'))   # where each entry's own picture is, for the large copies (big.py)
 def run(J):
     with Pool(3) as p:
         for _ in p.imap_unordered(sheet, J): pass
@@ -62,28 +66,28 @@ def events():
         E.append((s, t, e['id'], [x[:2] for x in T], list(dict.fromkeys(tags)), e.get('star') or 1, AR + 'airaider-events/pics/' + f))
     E.sort(key=lambda x: (x[0], x[1], x[2])); put('events', dict(sec=SEC, l=[[s, t, T, g, st] for s, t, _, T, g, st, _ in E])); c = collections.Counter((s, t) for s, t, *_ in E)
     for i, n in enumerate(SEC): z = sorted([(v, k[1]) for k, v in c.items() if k[0] == i], reverse=True); print(' ', n, sum(v for v, _ in z), len(z), 'topics, biggest', z[:3])
-    run([(f'ev{i}', 8, 6, 240, 160, 0, 44, [x[6] for x in q]) for i, q in enumerate(cut(E, 48))])
+    paths('ev', [x[6] for x in E]); run([(f'ev{i}', 8, 6, 240, 160, 0, 44, [x[6] for x in q]) for i, q in enumerate(cut(E, 48))])
 def enemies():
     D = json.load(open(X('0654') + 'drawn.json')); K = collections.defaultdict(lambda: collections.defaultdict(list)); kd = kinds(); o = []; J = []
     for i, d in D.items(): c = d['concept']; K[c['faction']][c['archetype']].append(({'normal': 0, 'elite': 1, 'boss': 2}[c['rank']], i, c['who']))
     for n, F in enumerate(sorted(K)):
         st = sorted(K[F]); L = [sorted(K[F][s]) for s in st]; i = kd.get(F, ['', '', '']); o.append(dict(n=F, d=i[0], r=i[1], w=i[2], st=st, l=[[x[2] for x in q] for q in L])); J += [(f'en{n}-{h}', 8, 8, 240, 240, 0, 42, [f'{AR}airaider-enemies-v6/splash/{q[r][1]}.png' for r in range(8) for q in L[h * 8:h * 8 + 8]]) for h in (0, 1)]
-    put('enemies', o); run(J)
+    paths('en', [f'{AR}airaider-enemies-v6/splash/{q[1]}.png' for F in sorted(K) for a in sorted(K[F]) for q in sorted(K[F][a])]); put('enemies', o); run(J)
 def relics():
     R = json.load(open(X('0660') + 'table.json')); EF = R['effects']; o = []; J = []
     for n, (k, name) in enumerate(EF): L = sorted([r for r in R['rows'] if r[0] == k], key=lambda r: (r[1], r[2])); o.append(dict(n=name, l=[[r[4], r[1], r[7], r[5]] for r in L])); J.append((f're{n}', 8, 4, 150, 150, 1, 62, [f'{AR}assets/v6/relics/{r[0]}-{r[1]}-{r[2]}.webp' for r in L]))
-    put('relics', o); run(J)
+    paths('re', [f for j in J for f in j[7]]); put('relics', o); run(J)
 def places():
     o = []; P = []
     for p in MAP: R = LOCS[p['name']]['rooms']; o.append([[r['name'], r['concept']] for r in R]); P.append([f"{E6}raw/pics/{Q[p['name']]}-r{n + 1}.png" for n in range(12)])
-    put('places', o); run([(f'ro{i}', 12, 4, 208, 117, 0, 46, sum(q, [])) for i, q in enumerate(cut(P, 4))])
+    paths('pl', [f"{E6}raw/pics/{Q[p['name']]}-r{next((i for i, r in enumerate(LOCS[p['name']]['rooms']) if r['cover'] == 'outdoors'), 0) + 1}.png" for p in MAP]); put('places', o); run([(f'ro{i}', 12, 4, 208, 117, 0, 46, sum(q, [])) for i, q in enumerate(cut(P, 4))])
 def curios():
     o = []; P = []; bad = 0
     for p in MAP:
         q = Q[p['name']]; F = {}
         for f in glob.glob(f'{E6}raw/cuts/{q}-[cw]*a.png'): m = re.match(r'.*-([cw])(\d+)(?:-(\d+))?-(\d)a\.png$', f); F[int(m[2] if m[4] == '1' else m[3])] = f
         C = LOCS[p['name']]['curios'][:13]; bad += sum(i + 1 not in F for i in range(len(C))); o.append([[c['name'], c['concept'], HOLD[c['holds'][0]][0], [[s[0], s[1]] for s in c['skills']]] for c in C]); P.append([F.get(i + 1) for i in range(13)])
-    print('curios without a picture', bad); put('curios', o); run([(f'cu{i}', 13, 4, 150, 150, 1, 56, sum(q, [])) for i, q in enumerate(cut(P, 4))])
+    print('curios without a picture', bad); put('curios', o); paths('cu', sum(P, [])); run([(f'cu{i}', 13, 4, 150, 150, 1, 56, sum(q, [])) for i, q in enumerate(cut(P, 4))])
 STY = {'weapon-and-shield': 'Weapon and shield', 'dual-wield': 'Dual wield', 'single-weapon': 'Single weapon', 'two-handed-heavy': 'Two-handed, heavy', 'two-handed-graceful': 'Two-handed, graceful', 'animal-companion': 'Animal companion', 'spirit-nature': 'Nature'}
 RAC = ['wolfkin', 'northerner', 'elf', 'westerner', 'dragonkin', 'easterner', 'orc', 'southerner', 'catkin']; PIX = AR + 'airaider-splash-v6/pics/'
 def looks():   # every merc and thrall picture: 36 sections (merc women, merc men, thrall women, thrall men, each of nine peoples), then by skill or fighting style
@@ -111,7 +115,7 @@ def people():
         if a in W: ef[n] = ico(a, 116); continue
         b = BL[n]; f = f"{glob.glob(AR + '4/experiments/E-0687-*/mock/play/i/')[0]}b-{re.sub(r'[^a-z]+', '-', b.lower()).strip('-')}.webp"; ef[n] = uri(Image.open(f), 116, q=78)
     put('icons', dict(style=ics, effect=ef, race=[ico('Peoples, bodies, marks / ' + cap(r), 72) for r in RAC]))
-    run([(f'pe{i}', 8, 5, 204, 272, 0, 42, [x[4] for x in q]) for i, q in enumerate(cut(L, 40))])
+    paths('pe', [x[4] for x in L]); run([(f'pe{i}', 8, 5, 204, 272, 0, 42, [x[4] for x in q]) for i, q in enumerate(cut(L, 40))])
     S = Image.new('RGB', (9 * 200, 4 * 200)); Z = [rnd(k + 41).choice([x for x in L if x[0] == k]) for k in range(36)]
     for k, x in enumerate(Z): S.paste(Image.open(x[4]).convert('RGB').crop((150, 20, 830, 700)).resize((200, 200), Image.LANCZOS), (k % 9 * 200, k // 9 * 200))
     S.save('raw/page/s/co-people.webp', quality=70)

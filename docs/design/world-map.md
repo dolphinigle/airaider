@@ -33,4 +33,4 @@ Accepted with these: the prison island's tower stands before a bit of the round 
 
 ## Next
 
-**The map screen** ([E-0708](../../experiments/E-0708-the-map-screen-for-v6-the-world-map-in-the-bestiary-to-look-/README.md)): only to look around, no quests on it, opened by the Zoo (points 3215, 3224); it is one chapter of the book of collections, and the mock of the whole book waits for the designer. **The page where a new company picks its spot is done** (point 3216): v6 puts this map into the accepted `screens/start-5-home.jpg` ([new-company.md](new-company.md), "Home"), nothing to mock again.
+**The map screen** ([E-0708](../../experiments/E-0708-the-map-screen-for-v6-the-world-map-in-the-bestiary-to-look-/README.md)): only to look around, no quests on it, opened by the Zoo (points 3215, 3224); it is one chapter of the book of collections, accepted (point 3251): [concept-art.md](concept-art.md) "The journal with the map and all collections". **The page where a new company picks its spot is done** (point 3216): v6 puts this map into the accepted `screens/start-5-home.jpg` ([new-company.md](new-company.md), "Home"), nothing to mock again.

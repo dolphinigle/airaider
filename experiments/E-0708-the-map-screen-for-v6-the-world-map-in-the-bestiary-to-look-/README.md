@@ -2,11 +2,11 @@
 id: E-0708
 title: The map screen for v6: the world map in the Bestiary, to look around
 date: 2026-12-28
-status: running           # planned | running | done | abandoned
+status: done           # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: What does the page with the world map and all collections look like?
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: Accepted (point 3251). A real journal with bookmarks at the left; Portraits is the painted sample, the clickable mock is the UI guide for every other page.
+decisions: [D-1103]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -24,12 +24,23 @@ A clickable mock of the whole page, 1920 x 1080, nothing drawn anew. `mock/play/
 
 ## Result
 
-**Round 7 (point 3237): a merc on the page, bookmarks at the right or at the top; two paintings wait for the designer.** `merc-side-2`, `merc-top-2`: Portraits, Wolfkin men, Melee.
+**Accepted (point 3251): the painting as the sample, the mock as the UI guide; no other page is painted.** In [concept-art.md](../../docs/design/concept-art.md) "The journal with the map and all collections".
+
+**Round 8 (point 3245): bookmarks at the left; the painting `journal-left` and the mock in the same layout.**
+
+- **The painting:** the back ribbon is an arrow alone; a small seal with a magnifying glass says that the picture opens large.
+- **The mock follows the painting:** page marks at the left, a wide left page, the right page as wide as a 3:4 picture at 75% of the height; no title, no resource bar; one heading in place of the path; the old layout is `mock/round7/`.
+- **Zoom:** a press on the large picture opens it at the screen's full height; the arrows go to the next one on the page; Escape or a press closes it.
+- **The map lies over both pages** (*Claude's*); its list of kingdoms went, their names stand on the map.
+- **Enemies have the 16 styles as an index** (*Claude's*), 20 pictures a page in place of 128 tiny ones; elites and bosses carry their mark. Portraits have the 21 skills.
+- **Sharp large pictures** for 540 entries only (all Wolfkin men, the first of every section), because the page may hold 256 MB: `pick.mjs`, `mock/big.py`.
+
+**Round 7 (points 3237, 3240): a merc on the page; bookmarks at the right, the top or the left: left chosen (point 3245).** `merc-side-2`, `merc-top-2`, and with the bookmarks at the left (point 3240) `merc-left-2`: Portraits, Wolfkin men, Melee.
 
 - **The picture is a splash's own shape, 3:4** (unit-art.md), at 75% of the screen's height: 530 x 706 at the side, 520 x 694 (74%) at the top. The right page is only as wide as that needs (590 of 1672), the left page is wider.
 - **The index is the 21 skills** (*Claude's*), one short column with icons; the fighting styles stand inside Melee, Ranged, Magic and Spirit. The mock's index of 43 styles follows it.
 - **The text under a picture** is the concept table's name and its one line about who this is, a stand-in.
-- **How:** `art.py` lays the page out at true size, the artist paints it. The artist shrank the splash to 66% and cropped it, so `fit.py` sets the true splash in at its size. One small portrait drawn too young was replaced there.
+- **How:** `art.py` lays the page out at true size, the artist paints it. The artist shrank the splash to 66% and cropped it, so `fit.py` sets the true splash in at its size. Small portraits drawn too young (one at the top, three at the left) have their true pictures back there.
 
 **Round 6 (point 3236): the journal as a real book, two paintings with a relic; the right page too wide (point 3237).** Two equal pages with the spine in the middle; left the section, right the chosen thing alone, very big, with its text under it; the chapters as page marks; no title, no resource bar (*Claude's*); Find and Newest as paper slips.
 
@@ -75,4 +86,4 @@ A clickable mock of the whole page, 1920 x 1080, nothing drawn anew. `mock/play/
 
 ## Next
 
-The designer's word on the browsing and on the book's name; then the real screens are designed in the journal's look and painted.
+Nothing open here. The Inventory is FT-152.

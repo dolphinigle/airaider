@@ -103,8 +103,11 @@ def lay(i, L, Rp, cols, top):   # L, Rp: the boxes of the two pages
     for k, n in enumerate(NAMES):
         on = n == 'Portraits'; f = glob.glob(f'raw/page/i/{CHI[n]}.webp'); im = Image.open(f[0]).convert('RGBA'); im.thumbnail((40, 40))
         if top: w = (Rp[2] - L[0] - 20) / 11; x = L[0] + 10 + k * w; d.rectangle((x + 3, 6, x + w - 3, L[1] + (46 if on else 4)), '#a3241c' if on else '#cdb684', INK, 2); put(im, x + 26, 34); d.text((x + 46, 34), n, '#fff3d8' if on else INK, SER(15), 'lm')
+        elif top is None: y = 40 + k * 78; x = L[0] + (34 if on else 0); d.rectangle((8, y, x, y + 62), '#a3241c' if on else '#cdb684', INK, 2); put(im, 34, y + 31); d.text((62, y + 31), n, '#fff3d8' if on else INK, SER(20), 'lm')
         else: y = 50 + k * 76; x = Rp[2] - (34 if on else 0); d.rectangle((x, y, 1664, y + 62), '#a3241c' if on else '#cdb684', INK, 2); put(im, x + 36, y + 31); d.text((x + 66, y + 31), n, '#fff3d8' if on else INK, SER(20), 'lm')
-    d.rectangle(L, PAP); d.rectangle(Rp, PAP); d.line((L[2] + 1, L[1], L[2] + 1, L[3]), '#8a6a3c', 5)
+    d.rectangle(L, PAP); d.rectangle(Rp, PAP)
+    if top is None: y = 40 + 8 * 78; d.rectangle((L[0] - 6, y, L[0] + 12, y + 62), '#a3241c')
+    d.line((L[2] + 1, L[1], L[2] + 1, L[3]), '#8a6a3c', 5)
     if top: k = 8; w = (Rp[2] - L[0] - 20) / 11; x = L[0] + 10 + k * w; d.polygon([(x + 3, L[1] - 4), (x + w - 3, L[1] - 4), (x + w - 3, L[1] + 40), (x + w / 2, L[1] + 26), (x + 3, L[1] + 40)], '#a3241c')
     # left page: back ribbon, heading, slips, index, pictures, page turner
     y = L[1] + 44; d.polygon([(L[0] + 14, y), (L[0] + 34, y - 20), (L[0] + 168, y - 20), (L[0] + 168, y + 20), (L[0] + 34, y + 20)], '#a3241c'); d.text((L[0] + 40, y), 'Portraits', '#fff3d8', SER(20), 'lm'); d.text((L[0] + 190, y), 'Wolfkin men', INK, SER(32), 'lm')
@@ -126,8 +129,8 @@ def lay(i, L, Rp, cols, top):   # L, Rp: the boxes of the two pages
     y += ph + 12; d.text((c, y), 'Longsword Night Commander', INK, SER(26), 'ma'); y += 38
     for t in ('A calm wolfkin commander who leads and fights with', 'a longsword without ever raising his voice.'): d.text((c, y), t, INK, SER(17), 'ma'); y += 24
     b.save(f'raw/ref/lay-{i}.png'); print(i, 'grid tile', gw, gh, 'right page', Rp[2] - Rp[0], 'text ends', y, 'of', Rp[3])
-lay('merc-side', (24, 14, 862, 922), (866, 14, 1456, 922), 4, False); lay('merc-top', (24, 66, 1056, 926), (1060, 66, 1648, 926), 5, True)
-for i, o, t in (('merc-side', 'book-3', 'down the outer edge of the right page, one below the other: strips of coloured cloth and leather sewn to the page edges, sticking out of the book like real bookmarks, each a different length by a finger or so. "Portraits" is the open chapter: a long red ribbon that comes from under the page.'), ('merc-top', 'book-4', 'along the top edge of both pages, side by side: strips of coloured cloth and leather tucked between the pages, sticking up out of the book like real bookmarks. "Portraits" is the open chapter: a long red ribbon that hangs down onto the page.')):
+lay('merc-side', (24, 14, 862, 922), (866, 14, 1456, 922), 4, False); lay('merc-top', (24, 66, 1056, 926), (1060, 66, 1648, 926), 5, True); lay('merc-left', (212, 14, 1054, 922), (1058, 14, 1648, 922), 4, None)
+for i, o, t in (('merc-side', 'book-3', 'down the outer edge of the right page, one below the other: strips of coloured cloth and leather sewn to the page edges, sticking out of the book like real bookmarks, each a different length by a finger or so. "Portraits" is the open chapter: a long red ribbon that comes from under the page.'), ('merc-top', 'book-4', 'along the top edge of both pages, side by side: strips of coloured cloth and leather tucked between the pages, sticking up out of the book like real bookmarks. "Portraits" is the open chapter: a long red ribbon that hangs down onto the page.'), ('merc-left', 'book-3', 'down the outer edge of the left page, one below the other: strips of coloured cloth and leather sewn to the page edges, sticking out of the book to the left like real bookmarks, each a different length by a finger or so. "Portraits" is the open chapter: a red ribbon, longer than the others, that is sewn onto the page itself. The right side of the book has no bookmarks, only its cover and page edges.')):
     open(f'prompts/{i}.txt', 'w').write(f'''A finished, beautiful screen of a fantasy game for the PC, 16:9 landscape, 1672 x 941 pixels, seen straight on: a mercenary company's own journal, lying open and filling the whole picture.
 
 Attached picture 1 is the flat layout of this screen: where everything stands and how large it is. Attached picture 2 is a painting of the same journal, open at another chapter: how it looks. Paint the screen of picture 1 as the book of picture 2.

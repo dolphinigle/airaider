@@ -18,6 +18,8 @@ commit:                   # the commit or tag of the code it ran on, if any
 - **In the fort, with roofs, walkways and stairs:** https://claude.ai/artifact/S44wmXKRXAMP7t8VieGJ6z: 92 rooms, one fort a tier (20, 22, 24, 26 rooms), every building at least once. The plans are the `FORTS` lists in `infort.py`.
 - **Kept as they are** (point 3222, "nah its fine"): the table down the middle of the Guild Hall of tier 3, the round flask of the Alchemy Lab below at tiers 1 and 4.
 
+**Round 57, the Training Pit's restraints, accepted (point 3252).** Its 8 rooms and rows are new, in the assets, `raw/final` and Google Drive (`fort-rooms-training-pit-2026-12`; the 8 before: `raw/pics/old57`). 18 rooms of the Thrall Mess, Captive Yard, Discipline Yard and Broker's Hall were drawn with restraints too, and went back on the designer's word: "just the training pit, keep the rest" (`raw/pics/not-used57`). `restraints.py` asks Haiku whether they show. The page of the rooms in the fort still shows the Training Pit's old picture.
+
 Next, on the designer's word only:
 1. What they say of the rooms in the fort.
 2. ~~The pictures into the game's assets~~ done (point 3228, round 56): assets repo `v6/fort/rooms`, its README says how a room is put together; the PNGs are in Google Drive too, `fort-rooms-2026-12`.

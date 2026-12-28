@@ -23,6 +23,8 @@ def beast(x, g, kind):  # a man is the whole animal, a woman has its ears and ta
     return f'a woman with {a} ears and a tail, {hair}' if hair and 'hair' not in a else f'a woman with {ANIMAL[x]} ears and a tail, {kind}'
 MANY = {'northerner': 'fair-skinned human', 'westerner': 'olive-skinned human', 'easterner': 'East Asian human', 'southerner': 'dark-skinned human', 'elf': 'elven', 'orc': 'orc'}
 def others(r, sex):  # the people behind, by the peoples the row names; [people, kind] for the beast peoples
+    how = r.get('behind')  # nobody, a few or a crowd (D-1103 point 3261); the pictures drawn before it have none and keep their words
+    if how == 'nobody': return ' Nobody else is in the picture.'
     if not r['others']: return {'men': ' Anybody else near them is a man.', 'women': ' Anybody else near them is a woman.'}.get(sex, '')
     def one(o, g):
         x, k = (o, '') if isinstance(o, str) else (o + [''])[:2]
@@ -30,7 +32,7 @@ def others(r, sex):  # the people behind, by the peoples the row names; [people,
         croc = x == 'dragonkin' and CROC in k; k = ', '.join(y for y in k.split(', ') if CROC not in y); k = ' or '.join(k.rsplit(', ', 1)); pick = f' ({k})' if k else ''  # several kinds to choose from, so that no two behind are the same animal (point 2104)
         if g == 'women': return f'grown women in their thirties with {"dragon horns and tails" if x == "dragonkin" else ANIMAL[x] + " ears and tails"}, no two with the same colours'
         return f'scaled anthro dragonmen with snouts, no two the same colour{pick}' + (', and one massive, heavily muscled crocodile man without horns' if croc else '') if x == 'dragonkin' else f'furry anthro men with animal snouts and fur all over, no two the same animal{pick}'
-    return ' Around them, further back: ' + '; '.join(' and '.join(one(o, g) for g in (sex.split(' and ') if ' and ' in sex else [sex])) for o in r['others']) + '.'
+    return {'a few': ' Behind them, small and further back, only two to five other people, of these: ', 'a crowd': ' Around them, further back, a crowd of: '}.get(how, ' Around them, further back: ') + '; '.join(' and '.join(one(o, g) for g in (sex.split(' and ') if ' and ' in sex else [sex])) for o in r['others']) + '.'
 SYS = 'You are the art director of a fantasy RPG about a mercenary company, its mercs and its thralls. You choose how the pictures of its events look. A script then builds the prompt for an image model: it adds the story itself, the art style and what each people looks like.'
 RULES = f'''Choose the picture of every story below. The image model reads the story too, so never describe the scene again: fill in only what the story leaves open, in a few plain words, and leave the rest to the painter.
 
@@ -39,7 +41,12 @@ You see the whole table at once. Vary the pictures across it: the places, the pe
 - "names": a fitting name for {{A}} and {{B}} where the story has them, else {{}}.
 - "place": what the place is, plainly ("a big castle kitchen").
 - "people": the main one to three, each [who they are, with their name if they have one ("Mateo, the farmer", never "{{A}}"); people; "man" or "woman"; build; kind]. Peoples: {', '.join(T.RACES)}: what the story or its trigger says, else whoever fits it naturally. Cast them as "The cast" below says. Builds: {', '.join(T.BUILDS['man'])} for men (for a crocodile bara, now and then musclegut); {', '.join(T.BUILDS['woman'])} for women. The sexes as "who is in it" says. Everybody is a grown adult of ordinary size: never a child, never a giant. "kind" is for wolfkin, catfolk and dragonkin only, "" for everybody else: a few words, by "The cast" below: the animal and its colour for a wolfkin or catfolk man ("orange tiger", "black wolf", "German shepherd", "red fox"); the colour and the tail for a dragonkin man ("red dragon, tail with spikes along the top"), or for a crocodile "crocodile", then his scales and tail ("crocodile, dark olive scales, a pale yellow belly, a heavy ridged tail"); the animal, then only her hair, for a wolfkin or catfolk woman ("wolf, long black hair", "tiger, short orange hair", "cat, messy grey hair"); the hair, horns and tail for a dragonkin woman ("long red hair, ivory dragon horns and a thick red dragon tail covered in scales, with small spikes along the top"). For a picture with no people, [].
-- "others": which one to three peoples the people around them are, where the place would have others ("dragonkin" at the Dragon Throne's court; our own company is mixed); our pictures are lively, so name them wherever others would naturally be about (a yard, a hall, a kitchen, a market, a road, a camp, a tavern); [] only where the story has the main people alone. For the three beast peoples write [people, three or four different kinds] by the shares in "The cast", and none like a main person's: the painter picks from them, so that no two people behind are the same animal (["catfolk", "orange tiger, black panther, lion"], ["wolfkin", "grey wolf, husky, red fox"], ["dragonkin", "red, black, teal"]).
+- "behind": how many people stand behind the main ones, by what makes sense at that place, at that moment. No share to aim for: judge every story by itself.
+  - "nobody": somebody is alone or two are among themselves; a secret, a night watch, a lonely or closed place; or others there would contradict the story (nobody saw the thief).
+  - "a few": two to five others who have a reason to be there: they work there, wait, pass by or lend a hand.
+  - "a crowd": the moment itself is one: a feast, a fair, a market day, a match, a battle, a show, the whole company together.
+  We are a mercenary company of many people: when a story is about the whole company ("our mercs", "everybody"), several people are in the picture, "a few" when some of them do it, "a crowd" when all of them do.
+- "others": which one to three peoples those behind are ("dragonkin" at the Dragon Throne's court; our own company is mixed); [] when "behind" is "nobody". For the three beast peoples write [people, three or four different kinds] by the shares in "The cast", and none like a main person's: the painter picks from them, so that no two people behind are the same animal (["catfolk", "orange tiger, black panther, lion"], ["wolfkin", "grey wolf, husky, red fox"], ["dragonkin", "red, black, teal"]).
 - "tone": "slice" (everyday people, an everyday moment), "middle" (attractive people in an ordinary moment) or "hot" (attractive people showing skin). Your choice, as the story suits; use all three readily. A thrall's picture is never hot. Two members of one family together are never hot.
 - "mood": one or two words.
 - "hour": the time of day and the weather. Snow or autumn leaves only where the story or its trigger has them.
@@ -57,7 +64,7 @@ The cast. You hand out the peoples over the whole table yourself. First see whic
 Write the cast first, one short line a story: its id, then each person as people, sex and kind. Look it over as a whole against the aim and mend it where one people or animal comes too often or not at all. Then write the pictures with that cast.
 
 After the cast, one JSON line a story, in this order, and nothing after them:
-{{"id":"...","names":{{}},"place":"...","people":[["who","people","man","build","kind"]],"others":["people",["people","kind, kind, kind"]],"tone":"...","mood":"...","hour":"...","view":"..."}}
+{{"id":"...","names":{{}},"place":"...","people":[["who","people","man","build","kind"]],"behind":"nobody / a few / a crowd","others":["people",["people","kind, kind, kind"]],"tone":"...","mood":"...","hour":"...","view":"..."}}
 
 The stories:
 '''
@@ -79,7 +86,7 @@ def write(name):
 def count(name):
     R = load(D + name + '.jsonl'); P = [p for r in R for p in r['people']]; C = lambda it: dict(collections.Counter(it).most_common(20))
     print(len(R), 'pictures', len(P), 'people'); print('tone', C(r['tone'] for r in R)); [print(s, C(p[1] for p in P if p[2] == s), C(p[3] for p in P if p[2] == s)) for s in ('man', 'woman')]
-    print('kinds', *(f'{x} {g}: ' + ', '.join(p[4] for p in P if p[1] == x and p[2] == g) for x in ANIMAL for g in ('man', 'woman')), sep='\n  '); print('others', C(o if isinstance(o, str) else o[0] for r in R for o in r['others']), sum(not r['others'] for r in R), 'alone', *(f"{x}: " + ' / '.join(o[1] for r in R for o in r['others'] if o[0] == x) for x in ANIMAL), sep='\n  '); print('mood', C(r['mood'] for r in R)); print('hour', C(next(iter(re.findall('dawn|sunrise|morning|noon|midday|afternoon|dusk|sunset|evening|night', r['hour'].lower())), '?') for r in R))
+    print('kinds', *(f'{x} {g}: ' + ', '.join(p[4] for p in P if p[1] == x and p[2] == g) for x in ANIMAL for g in ('man', 'woman')), sep='\n  '); print('others', C(o if isinstance(o, str) else o[0] for r in R for o in r['others']), sum(not r['others'] for r in R), 'alone', C(r.get('behind') for r in R), *(f"{x}: " + ' / '.join(o[1] for r in R for o in r['others'] if o[0] == x) for x in ANIMAL), sep='\n  '); print('mood', C(r['mood'] for r in R)); print('hour', C(next(iter(re.findall('dawn|sunrise|morning|noon|midday|afternoon|dusk|sunset|evening|night', r['hour'].lower())), '?') for r in R))
 def who_is(t, names):  # "{A}, the merc Mateo" -> "the merc Mateo"; "{A}, the merc" -> "Mateo, the merc"
     m = re.search(r'\{([AB])\}[,:]? *', t)
     if not m: return t

@@ -1056,8 +1056,11 @@ One drawing for each race, gender and skill or fighting style, the same for merc
 
 The designer (2026-12-25), on whether every level-up should have its own picture: "yes they should. pls todo the tier 5/6, since their concepts arent done yet."
 
-- **Levels 5 and 6:** no stories and no pictures: 106 of each (53 buildings, two levels). Start once the levels' concepts and upgrades are designed. The way: E-0553 `buildings_steps2.py` and `buildings_steps2_pick.py` for the stories, `steps2_art.py` and `art_lean.py` for the picture table.
-- **Levels 3 and 4:** every story is written; each building has one picture for the two (35 at level 3, 18 at level 4), so 53 more are to draw, and 21 of the drawn ones show an old room. Both wait for the rooms' looks. About $0.0433 a picture: $2.30 and $0.90; give the cost and ask first.
+- **Levels 5 and 6:** no stories and no pictures: 106 of each (53 buildings, two levels). Each level's one-line room concept is written (E-0648 `tiers.txt`), its upgrades are not (FT-072); start once they are designed. The way: E-0553 `buildings_steps2.py` and `buildings_steps2_pick.py` for the stories, `steps2_art.py` and `art_lean.py` for the picture table.
+- **Levels 3 and 4:** every story is written; each building has one picture for the two (35 at level 3, 18 at level 4), so 53 more are to draw, and 21 of the drawn ones show an old room. To draw: 18 at level 3 and 35 at level 4, and the 21 again. **No longer blocked:** the rooms of tiers 1 to 4 are accepted (point 3222; assets `v6/fort/rooms`). On the Codex subscription, no money; the picture table is shown to the designer first (tables.md). Not checked: whether the drawn level-ups of level 2, and the other 32 of levels 3 and 4, still look like the accepted rooms.
+- **NEXT, after the pictures' background people are fixed (point 3263): four stories for every tier-up of tiers 2, 3 and 4.** Three generic ones without a trigger, and one tied to the fort's biome (one biome a story, the one that makes sense for the building: "maybe hunter lodge upgrade nets you a lot of fish because your biome is on the coast"); spread over the 14 lands as far as it comes naturally, never forced. Each with its own picture. There are 212 (1, 2 and 1 a building for tiers 2, 3, 4): to write 265 generic (2, 1, 2 a building) and 159 of a biome. To draw: 530, and the 21 with an old room.
+  - **The same quality as the rest of the list:** prompts.md "Writing events" and tables.md first; the way of the land events (E-0553 README, last section): ideas side by side, fresh readers for sense, sameness and "told already in the whole list", hand mends; a few buildings to the designer first, then all; the picture table (`behind` included) shown before anything is drawn.
+  - **To settle with the first few:** whether the biome's story gives something (the fish), as tier-ups give nothing today; how the game picks among the four when the biome fits.
 
 ## FT-129 — v6: icons drawn on paper, and a font that fits them
 
@@ -1129,14 +1132,14 @@ The designer (2026-12-26), verbatim: "envoy is basically just the envoy splash a
 
 ## FT-136 — v6: a grander picture for each building's "increase tier" step
 
-**Status:** concept picked (D-1103 point 2641); a sample with the accepted rooms, the Brewery, waits for the designer ([E-0709](../experiments/E-0709-the-increase-tier-pictures-every-building-as-a-small-island-/README.md)); then all 53 buildings · **Reported:** 2026-12-26 (D-1103 point 2636)
+**Status:** done: all 53 buildings at tiers 1 to 4 accepted and in the assets repo, `v6/fort/increase-tier` (D-1103 point 3252, [E-0709](../experiments/E-0709-the-increase-tier-pictures-every-building-as-a-small-island-/README.md)); tiers 5 and 6 wait for their upgrades (FT-072) · **Reported:** 2026-12-26 (D-1103 point 2636)
 
 The upgrade menu's step to the next tier gets a grand picture, not an icon, for each building; only tiers 1 to 4 for now (53 buildings).
 
 - **Where it goes:** the head card of a tier's column. In the accepted menu (`docs/img/concept-art/screens/building-2-farm-upgrades.jpg`) it is about 160 x 125 px with a building picture of about 110 x 50; in the paper farm (E-0675 `mock/play/farm.html#ups`) a tier step looks like any other upgrade, 142 x 132 px, with one stand-in icon (`step`).
 - **What each tier is:** names and what stands in it, E-0648 `tiers.txt`; the rooms in words, `rooms.txt`; tier 1's rooms are painted (`raw/final`), tiers 2 to 4 wait.
 - **The icons without a sign and the empty signs** (E-0670 `rest.py` `PLAIN`, `raw/cut/sign-*.webp`) are there to build on.
-- **Changed (point 3233): the room as an open box, a floor and two walls, no building, in the same woodcut style;** the tier's color on the upper walls, contents from the rooms' table (point 3235, E-0709). Before that: the whole building with its ground as one small island of land, cut out, no frame, seen from above at an angle, a colour woodcut.** The pattern is the farm's: E-0675 `prompts/tu-c-2.txt` (written by `tiers.py`, kind `c`), result `raw/pics/tu-c-2.png`, with E-0670 `raw/pics/c4-farm1.png` as the style reference. One sheet a building keeps its tiers alike and each step grander: the farm's has six (2 rows of 3, 1536 x 1024); tiers 1 to 4 are wanted now, so 2 rows of 2.
+- **Changed (point 3233): the room as an open box, a floor and two walls, no building, in the same woodcut style;** the tier's color on the upper walls, contents from the rooms' table (point 3235, E-0709), or from the icon's own row where the room's does not read, never a flag (point 3239, `icon_rows.py`). Before that: the whole building with its ground as one small island of land, cut out, no frame, seen from above at an angle, a colour woodcut.** The pattern is the farm's: E-0675 `prompts/tu-c-2.txt` (written by `tiers.py`, kind `c`), result `raw/pics/tu-c-2.png`, with E-0670 `raw/pics/c4-farm1.png` as the style reference. One sheet a building keeps its tiers alike and each step grander: the farm's has six (2 rows of 3, 1536 x 1024); tiers 1 to 4 are wanted now, so 2 rows of 2.
 - **Words to fill in a tier:** the material from place-art.md "The six tiers", the two to four big things from `tiers.txt`.
 - **Cutting out:** E-0675 `mock/assets.py`, the block "the grand tier pictures" (cuts along the emptiest lines, clears the paper outside each island). Shown up to 352 px square for the next tier, about 110 to 180 px for the others, so each needs about 500 px.
 - **Ten more are drawn (E-0688, point 2847), and none is an icon:** at about 100 px an island cannot be read; only for the big picture.
@@ -1150,7 +1153,7 @@ The designer: "we can put this as toggles in the fort screen later". The room's 
 
 ## FT-138 — v6: every inside-building screen's concept art redone in the new paper frame, with a wood carving for each building
 
-**Status:** the screens are done and accepted (D-1103 point 2750, E-0678); left: the woodcuts (FT-141), the tier pictures (FT-136), the rooms above tier I · **Reported:** 2026-12-26 (point 2682)
+**Status:** the screens are done and accepted (D-1103 point 2750, E-0678); left: the woodcuts (FT-141), the rooms above tier I · **Reported:** 2026-12-26 (point 2682)
 
 The designer: "after we finalize the top bar and embassy concept arts, we should redo the concept arts for morale buildings, domritory rooms, basically all the inside building concept arts to use the new one). in particular, you have to create the wood carving for every single building."
 
@@ -1269,7 +1272,7 @@ The designer, verbatim: "add note for v6 only: change guild hall to be based on 
 - **How full each is at Lv 21 in normal play** (Claude's estimate, one quest a week for 366 weeks): Zoo 100%, Garden 90% or more, Armory about 85%, Library 83%, Colosseum 77%, Tournament Grounds 52 to 70%, Port about 45%, Museum 15%. The Salon is not worked out: a T5 blueprint asks 1,000 favour with its faction. The Guild Hall waits for the new epithets.
 - **What counts as an item** *(Claude's reading)*: the consumables of the Inventory, v5's 16 kinds at each star they come in: 105. The items for one skill ("Raise Cooking") count once for all skills. Battle items, tickets, goods and relics are not in it.
 - **What counts as a trait** *(Claude's reading)*: race 9, gender 2, background 38, fighting style 26, personality 24, body 10, body type 12, mark 2, mood 4, as in v5's lists; injuries do not count. A trait stays counted when its unit leaves. More blueprints later (FT-043) raise the Salon's count.
-- **Screens:** the Bestiary's menu has no concept art yet (FT-152), and the Museum's picture (`screens/building-10-museum.jpg`) still shows "relics held".
+- **Screens:** the Bestiary is the journal, accepted (point 3251, E-0708); the Museum's picture (`screens/building-10-museum.jpg`) still shows "relics held".
 - **The curios have a collection after all** (point 2977, the designer: "have museum unlock curio bestiary and lbirary unlock events bestiary. actually sure just make museum bonus scale with curio completion why not"; this replaces point 2976's no). Goods and buildings came in with point 2979.
 
 ## FT-150 — v6: the first epithet of each kind fires an event, and an epithet gained is news
@@ -1298,11 +1301,12 @@ The designer, verbatim: "add a todo: items like haling potion that have differen
 
 ## FT-152 — v6: concept art for the Bestiary and the Inventory
 
-**Status:** to do, v6 · **Reported:** 2026-12-27 (D-1103 point 2996)
+**Status:** the Bestiary done, the Inventory in work (E-0711), v6 · **Reported:** 2026-12-27 (D-1103 point 2996)
 
 The designer, verbatim: "add a todo: concept art for bestiary and inventory"
 
-- **The Bestiary:** mocked whole in E-0708 round 2 (point 3224), waiting for the designer; its name is open. One menu with an option for each collection: the map, enemies, locations, curios, relics, events, goods, buildings, characters, traits, items (FT-149). To show: what is met and what is still unknown, how far each collection is, an option whose building does not stand yet, and one entry opened.
+- **The Bestiary: done** (point 3251, E-0708): the journal, [concept-art.md](design/concept-art.md) "The journal with the map and all collections".
+- **The Inventory:** a playable mock of the page and of every item being used, E-0711, waits for the designer's look (point 3253). To draw: icons for the reroll orb and the exalt orb, which have none.
 - **The Inventory:** the potions, books and orbs in stock, who or what each can be used on, Sell. It was put down as needing no picture (point 2389); this changes that. With it: using an item, still to do in the [directory](design/concept-art-directory.md).
 
 ## FT-153 — v6: a gold level costs a little Prestige
@@ -1353,7 +1357,7 @@ The designer: "we are adding a new biome: Wasteland." What a land has in v6, to 
 
 ## FT-159: v6: design the epithets
 
-**Status:** to design, v6 · **Reported:** 2026-12-28
+**Status:** in work, seven accepted, round 2 waits for the designer (point 3265) ([E-0712](../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md)), v6 · **Reported:** 2026-12-28
 
 The designer, verbatim: "add todo for design for v6: epithets".
 
