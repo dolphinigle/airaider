@@ -6797,3 +6797,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3420. **v6: a lesson is one pupil and one teacher; each training building runs two at once, four at most** (2026-12-28, the designer; E-0721). Verbatim: "also you acn have several trainings goind in parlalle at the same time. v6 going to change how it works: right now its one student 2 teachers. in v6 its going to be 2 students 2 teacher, so 1 student - 1 teacher only at a time / but each training can have 2 parallel / so at most 4". *Claude's reading:* the second lesson opens at tier III, where v5 opens its second Trainer.
 
 3421. **The teaching menu follows the Roster** (2026-12-28, the designer; E-0721). Verbatim, on the first clickable mock: "looks fine, but you should make it consistent with the roster menu." Rebuilt on the Roster's own style sheet, https://claude.ai/artifact/LA5hUK5ah2y5QAn9aBCT77, not judged yet.
+
+3422. **The lands' other seasons begin with the hardest one, the Wasteland, as free Codex drafts** (2026-12-28, the designer; E-0700 round 62). Verbatim: "ok draft it on codexx for the hard one first: wasteland".
