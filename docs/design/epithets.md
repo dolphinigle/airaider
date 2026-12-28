@@ -56,6 +56,7 @@ An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the des
 ## For the event writer
 
 - **Two kinds of event (point 3305).** *The main event:* once a game, the first time anybody earns an epithet of that kind. *The small news:* a line in the newspaper, only for the four epithets that several people can earn, each time somebody after the first earns it. **One of each is enough:** one main event an epithet, one small news item a repeatable epithet.
+- **No reward (point 3322):** an epithet's event has no effect; the epithet is the prize.
 - **The trigger is the deed itself.** {A} is the person who did it. The story may use what the deed and "What is also true" say, and nothing else: which quest, land, boss, squadmates, building or season it was changes from game to game.
 - **{A} can be a man or a woman.**
 - **{A} is a merc or a thrall, and the two are different stories.** A merc is one of the company: praised at the table, proud of the name. A thrall is a captive who serves it: the name comes from people who own them. An event for one of the 16 shared deeds must read rightly for both, or have a merc version and a thrall version. *Claude's:* where the story turns on being free or being owned, write two.

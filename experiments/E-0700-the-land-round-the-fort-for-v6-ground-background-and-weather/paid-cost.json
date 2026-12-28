@@ -1492,5 +1492,77 @@
    "total_tokens": 3576
   },
   "usd": 0.0713
+ },
+ {
+  "id": "paid-tundra-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1664,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 164
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3619
+  },
+  "usd": 0.0715
+ },
+ {
+  "id": "paid-tundra-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1706,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 206
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3661
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-tundra-behind",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1732,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 232
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3687
+  },
+  "usd": 0.0718
+ },
+ {
+  "id": "paid-tundra-deep",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1621,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 121
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3576
+  },
+  "usd": 0.0713
  }
 ]

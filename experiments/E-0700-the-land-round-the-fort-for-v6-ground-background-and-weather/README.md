@@ -447,6 +447,14 @@ All on Codex, free.
 - Shown: Marsh F (`new-marsh-l`), G (`-n`); Tundra F (the old one), G (`new-tundra-k`), H (`-n`), low land green in summer; Desert F (`new-desert-h`), G (`-i`); Volcanic C, E, F (old) and G (`new-volcanic-l`).
 - **Waiting on the designer:** the pick for each land; then $0.36 each.
 
+### Round 52: the Tundra at full size; Marsh, Desert, Volcanic drafts again (points 3316 to 3319)
+
+- **Tundra H, paid: 4 pictures, $0.29,** none lost: `paid-tundra-whole` (attached: draft H, `new-tundra-n`), `-front` and `-behind` (attached: the full-size whole), `-deep` (attached: the draft `deep-tundra-mended`). Cut with `FULL=1 LOW=779 HIGH=.76 TRENCH=1 NAMES="TUfront TUclose"`. **A land with one ground needs only TWO layers, the front and all the land behind,** not three. `ownback.py` (new) lays the painting's own pixels in wherever the front does not hide it, and takes pink rims off. The empty ground behind the cliffs stays the free one (`TU-plane1`).
+- **`bend` in `LANDS` (new):** with a straight curve every row of water moves at its own speed, and the tall ice's mirror image in the water broke into steps. The far fjord now moves nearly in one piece (0 to .13 down to y 580, then .32 at 690), in rows of 2. Control: the cheap look finds 2 of 10 faults in the painting itself, 3 in the scene; 61 fps. Deep ground softened to contrast 30 like the others (43 as painted), join 2.7.
+- **"Too close", measured with `panorama.py` (new; beside the accepted Savanna, 9):** the turned-down marshes 3, the new ones 6 to 8. The words that did it: "a grand, wide panorama seen from high up ... dozens of miles deep ... the largest tree below is no taller than the footpath is wide, the pools are small shining patches, hundreds of them".
+- Shown: Marsh H (`new-marsh-v`), I (`-r`); Desert H (`new-desert-l`, a belt of palm groves with the river inside it), I (`-m`); Volcanic H (`new-volcanic-q`), I (`-r`): a purple cast had come from the violet sky, gone with a charcoal or ash grey one.
+- **Waiting on the designer:** the pick for Marsh, Desert, Volcanic; about $0.29 to $0.36 each. The Tundra's other seasons: only on the designer's word.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

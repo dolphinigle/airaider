@@ -1053,18 +1053,14 @@ One drawing for each race, gender and skill or fighting style, the same for merc
 - **How:** the table of all 810 is written; **follow [HOWTO.md](../experiments/E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/HOWTO.md) step by step**; the look in [art-on-paper.md](design/art-on-paper.md).
 - **Drawn:** `v6/paper-drawings/<race>-<gender>/two-handed-heavy.webp` (assets repo), one for each race and gender; and one for each of the other 44 jobs. The eleven early ones by kind (`docs/img/concept-art/paper/drawings/`) are concept art only.
 
-## FT-128 — Level-up events for building levels 5 and 6, and the missing pictures of levels 3 and 4
+## FT-128 — Level-up events for building levels 5 and 6, and the pictures of levels 2 to 4
 
 **Status:** open, v6 events · **Reported:** 2026-12-25 (D-1103 point 2512)
 
 The designer (2026-12-25), on whether every level-up should have its own picture: "yes they should. pls todo the tier 5/6, since their concepts arent done yet."
 
 - **Levels 5 and 6:** no stories and no pictures: 106 of each (53 buildings, two levels). Each level's one-line room concept is written (E-0648 `tiers.txt`), its upgrades are not (FT-072); start once they are designed. The way: E-0553 `buildings_steps2.py` and `buildings_steps2_pick.py` for the stories, `steps2_art.py` and `art_lean.py` for the picture table.
-- **Levels 3 and 4:** every story is written; each building has one picture for the two (35 at level 3, 18 at level 4), so 53 more are to draw, and 21 of the drawn ones show an old room. To draw: 18 at level 3 and 35 at level 4, and the 21 again. **No longer blocked:** the rooms of tiers 1 to 4 are accepted (point 3222; assets `v6/fort/rooms`). On the Codex subscription, no money; the picture table is shown to the designer first (tables.md). Not checked: whether the drawn level-ups of level 2, and the other 32 of levels 3 and 4, still look like the accepted rooms.
-- **NEXT, after the pictures' background people are fixed (point 3263): four stories for every tier-up of tiers 2, 3 and 4.** Three generic ones without a trigger, and one tied to the fort's biome (one biome a story, the one that makes sense for the building: "maybe hunter lodge upgrade nets you a lot of fish because your biome is on the coast"); spread over the 14 lands as far as it comes naturally, never forced. Each with its own picture. There are 212 (1, 2 and 1 a building for tiers 2, 3, 4): to write 265 generic (2, 1, 2 a building) and 159 of a biome. To draw: 530, and the 21 with an old room.
-  - **The same quality as the rest of the list:** prompts.md "Writing events" and tables.md first; the way of the land events (E-0553 README, last section): ideas side by side, fresh readers for sense, sameness and "told already in the whole list", hand mends; a few buildings to the designer first, then all; the picture table (`behind` included) shown before anything is drawn.
-  - **The four casts (point 3287; events.md "Four versions"):** story 1 men only, 2 women only, 3 and 4 mixed; the biome's is the fourth. **The rooms are the accepted ones** (E-0691 `layouts.txt`, never E-0648 `tiers.txt`), in the story and in the picture.
-  - **Settled (point 3296):** all 1★ queued events; the biome's story brings a small gift where it comes naturally. Claude's: when the biome fits, its story is the one that comes.
+- **Tiers 2, 3 and 4: the stories are done (point 3322):** four a tier-up, 159 events in the final list. **Left: 129 pictures,** planned and read, waiting for the designer's yes to the table (E-0553 README "Four stories for every tier-up", `tiers4_all.sh`). For tiers 5 and 6 write the same way: 1★ queued, four casts, the fourth tied to a land.
 
 ## FT-129 — v6: icons drawn on paper, and a font that fits them
 
@@ -1391,4 +1387,4 @@ The designer, verbatim: "add todo: decide what ai options to provide for v6".
 **Status:** on hold until the designer has added more epithets (point 3320); the pilot is liked, 35 of today's list are left · **Reported:** 2026-12-28 (D-1103 point 3297)
 
 - **50 main events and 4 small news items (points 3297, 3305):** epithets.md "For the event writer". Read it first: the deed is the trigger, {A} can be a man or a woman, a merc or a thrall, and the story works with any name. Work: E-0553 `epithets.py`.
-- **To clear up:** the 43 nickname events already in the final list (E-0553 `one.jsonl`: a 5★ skill 21, mastering a skill at level 20 21, twenty years 1) were written for the older epithets.
+- **No reward (point 3322).** The 43 older nickname events are out of the final list (kept in E-0553 `table/tiers/taken-out.jsonl`).
