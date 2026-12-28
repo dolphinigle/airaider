@@ -97,4 +97,5 @@ if __name__ == '__main__':
     import event_places; event_places.put_in()  # the v6 locations (D-1103 point 2742)
     p = OUT + 'one.jsonl'; L = [l for l in open(p) if 'The first autumn: how winter works' not in l]; open(p, 'w').writelines(L)  # n0859 is dropped, the goal "The first winter" explains winter (D-1103 point 3186); taken out here, so that no id moves
     import both; both.put_in()  # the Colosseum and the Guild Hall take mercs and thralls (D-1103 point 2876); after everything else
-    import lands_in; lands_in.put_in()  # the lands' and the regions' 70 events, e5374 to e5443 (D-1103 points 3187, 3191); last
+    import lands_in; lands_in.put_in()  # the lands' and the regions' 70 events, e5374 to e5443 (D-1103 points 3187, 3191)
+    import tiers4_in; tiers4_in.put_in()  # the 159 tier-ups in, the old step rows and the older nickname events out (D-1103 point 3322); last

@@ -324,7 +324,7 @@ Page: https://claude.ai/artifact/A1H4YWh59gqdZ5RGvZJ7Kj (`lands_page2.py`): the 
 - **The pilot (point 3270): the painter keeps to it.** Five undrawn stories of each kind by chance (`table/art/behind-pilot.json`; `behind_draw.sh`, `behind_look.sh`, `behind_page.py`; page https://claude.ai/artifact/Bx6TafAJMximu8StMgLL9g). Haiku counted the people behind without knowing the plan: nobody 0, 0, 0, 0, 0; a few 3, 3, 4, 5, 5; a crowd 12, 14, 15, 20+, 20+. One drawn again (e0566-3: the kneeling thrall's face too young; his age written into the prompt; first try in `raw/behind/tries`). **Accepted (point 3277):** "the distrbition and samples look excellent"; the 15 are filed in the final set (`pilot_file.py`, mark `behind` in `drawn.json`), so 17,055 planned stories are undrawn.
 - **Left:** 231 undrawn stories have no plan yet (210 of them the land and region events' other three).
 
-## Four stories for every tier-up of a building (2026-12-28; point 3263, FT-128): PILOT WRITTEN, waits for the designer
+## Four stories for every tier-up of a building (2026-12-28; points 3263, 3322, FT-128): IN THE FINAL LIST; 129 pictures wait for a yes to their table
 
 Page: https://claude.ai/artifact/ESxoyc64SjLKDTVUDzyRir (`tiers4_page.py`): five buildings in full, and the land and idea of all 159 tier-ups.
 
@@ -339,7 +339,12 @@ Page: https://claude.ai/artifact/ESxoyc64SjLKDTVUDzyRir (`tiers4_page.py`): five
 - **ALL 53 BUILDINGS WRITTEN (point 3296): 159 tier-ups, 636 stories, `table/tiers/all.json`; on the page (tab "All 636 stories"), waits for the designer.** Tier-ups are 1★ queued events now, no longer small news. The way, in order: `tiers4_check.py` (the 222 standing stories and the land ideas against the accepted rooms: about 90 mended, and which casts each story can have); `tiers4_rest.py` slots / write / read (542 generic candidates for the missing casts, 288 land tellings, five readers a group); Claude's choice (`table/tiers/rest/choice.txt`) and mends (`tiers4_final.py`); `tiers4_last.py` (all 636 side by side) and `tiers4_changed.py` (the changed ones again).
 - **Lesson:** groups written apart tell the same joke twice, and each group's own readers cannot see it: about 40 stories went after the reading side by side. A tier-up is seen in every game, so the player would notice.
 - Single people: 87 stories of one woman, 67 of one man in the women-only and men-only ones (many mixed ones are about one man). Gifts: 71 goods, 32 gold, 24 Morale, 2 Terror, 30 nothing.
-- **Next:** on the designer's word: into the final list (`finalize.py`: one event a tier-up with four cards, ids `n0005t2-1`; the old cards keep their drawn pictures through `card` in all.json), then the picture table, shown before drawing. A drawn picture whose story was mended (`mended`), or that shows an old room, is drawn again.
+- **ACCEPTED AND FILED (point 3322):** `tiers4_in.py put_in`, called last by `finalize.py`: 159 events, ids `n0005t2`, kind `big`, row "A building reaches tier 2, 3 or 4", four cards; card 4 has `when` (its land), `chance` 0.5 and `does`. The 53 old "A building grows a step" rows and the 43 older nickname events are out, kept in `table/tiers/taken-out.jsonl` (the scripts that need them read them there); no other event changed. Poses: `tiers4_sprites.py`.
+- **The pictures, one an event, the third story:**
+  - *Kept:* 25 old ones and the demo's 5 events, filed under the new ids. `tiers4_rooms.py` (Haiku) looked at 77 old pictures whose story stands: 63 show another room than the accepted one; `tiers4_elsewhere.py` kept 11 of those, whose story plays elsewhere. The 149 pictures of what went out lie in `airaider-events/taken-out/`.
+  - *To draw:* 129, `tiers4_plan.py build`, `art_lean.py write tu1..tu3`, `read` (twice), `tiers4_mend.py` (43 rows), `prompts`, `table`. Lesson: the planner tends to leave out the one thing the joke turns on (the fish, the bun, the arrow); the readers found about 30.
+  - *Next, on the designer's yes to the table:* `approved` in `art-table.json`, `tiers4_all.sh`, Haiku (arms, ages, both ears), `tiers4_file.py all`.
+  - `art-gate.mjs` does not check that a picture belongs to the approved table: with the lands' yes still in `art-table.json` it let these through (nothing was drawn). Point `art-table.json` at the new table first.
 
 ## The epithet events (FT-163, D-1103 points 3297, 3305, 3307; 2026-12-28)
 
