@@ -17,15 +17,20 @@ def islands(k, f, cols, want, out):   # as the Jobs screen's (E-0687 mock/assets
 S5, S8 = G('E-0675-*')+'/raw/pics/', G('E-0678-*')+'/raw/pics/'
 0 and islands('smithy', S5+'tu-smithy-1.png', 3, (1, 2, 3), O); 0 and islands('smithy', S5+'tu-smithy-2.png', 3, (4,), O); 0 and islands('tavern', S8+'tu-tavern.png', 3, (1, 2, 3, 4), O)
 for k in (): islands(k, f'raw/pics/tu-{k}.png', 2, (1, 2, 3, 4), 'raw/cut'); [Image.open(f'raw/cut/{k}-{t}.webp').save(f'{O}/{k}-{t}.webp', quality=92, alpha_quality=100) for t in (1, 2, 3, 4)]
-OPT = {'room-captive-market': ('Captive Market', 'new, the captives too'), 'room-inn': ('Inn', 'II to IV new'), 'room-embassy': ('Embassy', 'new, no flags'), 'room-gate': ('Gate', 'II new, no banners')}; OPT.update({'room-'+b.lower().replace(' ', '-'): (b, 'good') for b in ('Prison', 'Torture Chamber', 'Mine', 'Farm', 'Port', 'Library', 'Bathhouse', 'Brewery')})   # round 7
-KEEP = {'room-inn': (1,), 'room-gate': (1, 3, 4)}   # tiers kept from the sheet before (raw/pics/old/<k>-1.png)
-for k in OPT: islands(k, f'raw/pics/{k}.png', 2, tuple(t for t in (1, 2, 3, 4) if t not in KEEP.get(k, ())), O); k in KEEP and islands(k, f'raw/pics/old/{k}-1.png', 2, KEEP[k], O)
+import rooms_box as RB
+SEEN = dict.fromkeys(b for b, t in F.W.rows(False)); Q = [l.strip() for l in open('raw/queue.txt') if l.strip()]; key = lambda b: 'room-'+RB.slug(b); GOOD = [b for b in SEEN if key(b) not in Q]; have = lambda k: os.path.exists(f'raw/pics/{k}.png')
+OPT = {k: (next(b for b in SEEN if key(b) == k), 'new') for k in Q if have(k)}; OPT.update({key(b): (b, 'even now' if b == 'Captive Market' else 'good') for b in sorted(GOOD, key=lambda b: b != 'Captive Market') if have(key(b))})   # round 8: every building
+KEEP = {'room-inn': (1,), 'room-work-yard': (1, 2, 3), 'room-gate': (1, 3, 4)}   # tiers kept from the sheet before (raw/pics/old/<k>-1.png)
+for k in OPT:   # cut only what is new
+    f = f'raw/pics/{k}.png'
+    if all(os.path.exists(f'{O}/{k}-{t}.webp') and os.path.getmtime(f'{O}/{k}-{t}.webp') > os.path.getmtime(f) for t in (1, 2, 3, 4)): continue
+    islands(k, f, 2, tuple(t for t in (1, 2, 3, 4) if t not in KEEP.get(k, ())), O); k in KEEP and islands(k, f'raw/pics/old/{k}-1.png', 2, KEEP[k], O)
 C = ['#6e6152', '#475c2c', '#315a7f', '#754068']; N = ['I', 'II', 'III', 'IV']; nm = lambda b, t: html.escape(F.row(b, t, False)['name'])
 def row(k, b, note, new=''): return f'<section class="{new}"><h2>{b} <span>{note}</span></h2><div class="r">'+''.join(f'<figure><img src="{k}-{t}.webp" loading="lazy" alt="{nm(b, t)}"><figcaption><i style="background:{C[t-1]}">{N[t-1]}</i>{nm(b, t)}</figcaption></figure>' for t in (1, 2, 3, 4))+'</div></section>'
 new = [(k, v[0]) for k, v in B.items()]; opt = [(k, q, *v) for q, (k, v) in zip(range(99), OPT.items())]; font = G('E-0687-*/mock/play/mw.woff2'); open(O+'/mw.woff2', 'wb').write(open(font, 'rb').read())
 open(O+'/index.html', 'w').write(f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Increase-tier pictures</title><style>
 @font-face{{font-family:Mw;src:url(mw.woff2);font-weight:300 900}}*{{box-sizing:border-box;margin:0}}body{{background:#f3e7cb;color:#2f2015;font:17px/1.45 Mw,Georgia,serif;padding:28px max(16px,calc(50vw - 760px)) 60px}}h1{{font-size:34px;line-height:1.2}}p{{max-width:70ch;margin-top:8px}}h2{{font-size:26px;border-top:2px solid #8a6a3c;padding-top:14px;margin-top:28px}}h2 span{{font-size:17px;font-weight:400}}
 .r{{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:10px}}figure{{display:grid;justify-items:center;align-content:end;gap:8px}}figure img{{width:100%;max-width:352px;height:auto;aspect-ratio:1;object-fit:contain}}figcaption{{font-weight:700;text-align:center;line-height:1.25}}i{{font-style:normal;color:#fff;font-size:15px;padding:2px 9px;margin-right:8px;border-radius:3px}}.s{{display:flex;flex-wrap:wrap;gap:14px;margin-top:12px;align-items:end}}.s img{{width:150px;height:150px;object-fit:contain}}@media(max-width:700px){{.r{{grid-template-columns:repeat(2,minmax(0,1fr))}}.s img{{width:calc(50% - 7px);height:auto}}}}
-</style></head><body><h1>Increase-tier pictures</h1><p>The four changed ones first, then the eight you found good. The big size first, then the small one.</p>
-{''.join(row(k, n, d).replace('</div></section>', '</div><div class="s">'+''.join(f'<img src="{k}-{t}.webp" alt="">' for t in (1, 2, 3, 4))+'</div></section>') for k, q, n, d in opt)}</body></html>''')
+</style></head><body><h1>Increase-tier pictures</h1><p>All buildings at tiers I to IV, the new ones first, then the twelve you found good. The big size first, then the small one.</p>
+{''.join(row(k, n, d).replace('</div></section>', '</div><div class="s">'+''.join(f'<img src="{k}-{t}.webp" loading="lazy" alt="">' for t in (1, 2, 3, 4))+'</div></section>') for k, q, n, d in opt)}</body></html>''')
 print(sum(os.path.getsize(f'{O}/{f}') for f in os.listdir(O))//1024, 'KB')
