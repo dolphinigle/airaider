@@ -1,5 +1,5 @@
 """The year's page, scrolling to the right -> raw/year/ (opens from the disk; the artifact takes it as it is). nice python3 mock/pack_year.py"""
-import json, os, re, shutil, sys; from PIL import Image; from concurrent.futures import ThreadPoolExecutor as TP
+import json, math, os, re, shutil, sys; from PIL import Image; from concurrent.futures import ThreadPoolExecutor as TP
 H = os.path.dirname(os.path.abspath(__file__)); os.chdir(os.path.dirname(H)); sys.path.insert(0, H + '/year'); import glob, data as D
 E = glob.glob('../E-0553-*')[0] + '/table/final/'; O = 'raw/year/'; os.makedirs(O + 'i', exist_ok=True); EV = '/mnt/work/airaider/airaider-events/pics/'; UN = '../../v5/public/img/units/'
 L = {}
@@ -23,8 +23,8 @@ def quest(q):
 def wide(f): im = Image.open(f).convert('RGBA').getchannel('A').point(lambda v: 255 if v > 30 else 0).getbbox(); return (im[2] - im[0]) / (im[3] - im[1])
 def fold(fs, room, hs):   # the overlap in px a figure, at 165 px of height
     w = [wide(f) * 165 * h for f, h in zip(fs, hs)]; return max(14, round((sum(w) - room) / max(1, len(w) - 1)))
-for (n, t) in (x for w in D.N for x in w): cast.add((n, 'hurt' if 'injured' in t else 'celebrate' if 'level' in t else 'idle'))
-for x in (x for w in D.SQ for x in w if len(x) > 2): cast.add((x[2], 'idle'))
+for x in D.PEOPLE + D.PEOPLE2: cast.add((x[0], x[1]))
+PO = {(n, 'shocked' if 'injured' in t else '' if 'learned' in t else 'happy') for w in D.N for n, t in w} | {(x[2], 'happy') for w in D.SQ for x in w if len(x) > 2}   # the square portraits at a week's foot
 Y = [dict(e=e and story(e), m=[story(m) for m in ms], q=[dict(quest(x), d=dd) for x in q], s=sq, n=nn) for (e, ms), q, sq, nn, dd in zip(D.W, D.Q, D.SQ, D.N, D.DIF)]
 SKY = {'mountains-frozen-north': ((138, 158, 178), (226, 230, 230)), 'ruins': ((122, 132, 150), (222, 206, 182)), 'stronghold': ((134, 134, 146), (226, 208, 180))}
 def room(l):
@@ -47,8 +47,12 @@ def spr(a):
     w, p = a; f = O + f'i/s-{w}-{p}.webp'
     if os.path.exists(f): return
     im = Image.open(f'{UN}{D.U[w]}-{p}.webp').convert('RGBA'); im = im.crop(im.getchannel('A').point(lambda v: 255 if v > 30 else 0).getbbox()); r = 420 / im.height; im.resize((round(im.width * r), 420), Image.LANCZOS).save(f, quality=84, method=4)
-with TP(3) as p: list(p.map(pic, shots)); list(p.map(spr, cast)); list(p.map(room, rooms)); list(p.map(lambda f: small(f'{UN}foes/arch/{f}-idle.webp', f'{O}i/f-{f}.webp', 300), ff)); list(p.map(lambda w: small(f'{UN}{D.U[w]}-face.webp', f'{O}i/h-{w}.webp', 96), {w for n in D.N for w, _ in n}))
-for i, k in enumerate('hurt well level lesson goods hired'.split()): x, y = i % 3, i // 3; ink('raw/pics/notice-scenes.png', ((0, 484, 1020)[x], y * 512, (484, 1020, 1536)[x], y * 512 + 512), 'w-' + k, 440)
+with TP(3) as p: list(p.map(pic, shots)); list(p.map(spr, cast)); list(p.map(room, rooms)); list(p.map(lambda f: small(f'{UN}foes/arch/{f}-idle.webp', f'{O}i/f-{f}.webp', 300), ff)); 0
+def face(n, f):   # a printed portrait: grey, each lifted or lowered to the same middle tone, a dark face too
+    im = Image.open(f"{UN}{D.U[n]}-face{'-' + f if f else ''}.webp").convert('RGBA'); a = im.getchannel('A'); g = im.convert('L'); v = [p for p, q in zip(g.getdata(), a.getdata()) if q > 200]; lo, hi = sorted(v)[len(v) // 50], sorted(v)[-len(v) // 50]; g = g.point(lambda p: max(0, min(255, round((p - lo) * 255 / max(1, hi - lo)))))
+    v = sorted(p for p, q in zip(g.getdata(), a.getdata()) if q > 200); m = max(8, v[len(v) // 2]) / 255; e = math.log(.47) / math.log(m) if m < .98 else 1; g = g.point(lambda p: round(255 * (p / 255) ** max(.45, min(1.6, e)))); Image.merge('LA', (g, a)).convert('RGBA').save(f"{O}i/q-{n}-{f or 'plain'}.webp", quality=88, method=4)
+for n, f in PO: face(n, f)
+for i, k in [(4, 'goods')]: x, y = i % 3, i // 3; ink('raw/pics/notice-scenes.png', ((0, 484, 1020)[x], y * 512, (484, 1020, 1536)[x], y * 512 + 512), 'w-' + k, 440)
 if os.path.exists('raw/pics/season-strips.png'):
     for i in range(4): y = (0, 264, 512, 768, 1024); [ink('raw/pics/season-strips.png', (a, y[i], b, y[i + 1]), f'b-{i}{c}', 760) for c, a, b in (('l', 0, 764), ('r', 764, 1536))]
 shutil.copy(glob.glob('../E-0711-*')[0] + '/raw/page/i/hurt.webp', O + 'i/r-hurt.webp')
@@ -58,10 +62,9 @@ for r in {r for q in D.Q for x in q for r in x[-1]} | {'gold'}:
     b = re.search('"' + ('gold' if r == 'gold' else 'g-' + r) + '": *"data:image/\\w+;base64,([^"]+)"', AR); f = f'{O}i/r-{r}.webp'
     if r == 'relic': shutil.copy(glob.glob('../E-0711-*')[0] + '/raw/page/i/rl-17.webp', f)
     else: open(f, 'wb').write(base64.b64decode(b[1]))
-for f in glob.glob('/home/irvan/.claude/jobs/4d8d5c8b/tmp/face-*.png'): Image.open(f).convert('RGB').save(O + 'i/' + os.path.basename(f)[:-4] + '.webp', quality=88)
 for n, f in (('front', 'front-3m'), ('raid', 'raid-2m')):
     if os.path.exists(f'raw/pics/{f}.png'): Image.open(f'raw/pics/{f}.png').convert('RGB').save(f'{O}i/{n}.webp', quality=90, method=4)
 shutil.copy(glob.glob('../E-0720-*')[0] + '/raw/look/mw.woff2', O)
-open(O + 'data.js', 'w').write('window.Y=' + json.dumps(dict(w=Y, p=D.PEOPLE, n=D.NUM), ensure_ascii=False) + ';')
+open(O + 'data.js', 'w').write('window.Y=' + json.dumps(dict(w=Y, p=D.PEOPLE, p2=D.PEOPLE2, n=D.NUM), ensure_ascii=False) + ';')
 for f in ('index.html', 'style.css', 'game.js'): shutil.copy('mock/year/' + f, O)
 print(len(shots), 'pictures', len(cast), 'figures', sum(os.path.getsize(O + 'i/' + f) for f in os.listdir(O + 'i')) >> 10, 'KB')

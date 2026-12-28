@@ -17,7 +17,9 @@ W = [
  (('marshal', {}, [], ''), [('n0134-2', dict(A='Kessa', B='Odo'), ['Kessa', 'Odo'], ''), ('n0179-8', dict(A='Isolde'), ['Isolde'], '')]),
 ]
 MARSHAL = dict(star=4, title='The Hollow Marshal Falls', text='Hesk, Tamsin and Maren went down into the Necropolis, and beat the Hollow Marshal. He was our first boss.')
-PEOPLE = [('hesk', 'Best Fighter', 'Hesk', '31 foes beaten'), ('vorn', 'Best Worker', 'Vorn', '84 swords made'), ('maren', 'Rising Star', 'Maren', '6 levels gained'), ('liswen', 'Most Hurt', 'Liswen', '5 wounds')]
+# who, their pose, the title, the count, what was counted, what they say (points 3477, 3478)
+PEOPLE = [('Hesk', 'idle', 'Best Fighter', '31', 'foes beaten', 'I just hit them until they stay down.'), ('Vorn', 'work', 'Best Worker', '84', 'swords made', 'Eighty-four swords. My arm still hurts.'), ('Maren', 'celebrate', 'Rising Star', '6', 'levels gained', "Last spring I couldn't even heal a scratch."), ('Liswen', 'hurt', 'Most Hurt', '5', 'wounds', 'Next year somebody else goes first.')]
+PEOPLE2 = [('Maren', 'serious', 'Best Fighter', '58', 'foes beaten', 'They never expect it from a healer.'), ('Hesk', 'work', 'Best Worker', '121', 'swords made', 'I would rather be out fighting.'), ('Vorn', 'celebrate', 'Rising Star', '5', 'levels gained', 'Not bad for a smith.'), ('Liswen', 'hurt', 'Most Hurt', '6', 'wounds', "Don't say a word.")]
 NUM = [('9', 'quests won'), ('18,400', 'gold earned'), ('46', 'Prestige'), ('14', 'joined us'), ('1', 'raid beaten'), ('9', 'buildings')]
 # the quests of each week: (name, enemy, place's picture in v5/public/loc, enemies' types, who went, won, who was hurt, {reward: amount}); the names and enemies are the final quest list's (E-0683)
 H, M4 = 'Hesk Tamsin Maren'.split(), 'Hesk Tamsin Maren Greta'.split()
@@ -36,8 +38,9 @@ Q = [
 # side quests: (what, {reward: amount})
 SQ = [[], [], [('Pasture goods delivered', dict(gold=45))], [], [('Gurda lent as a cook', dict(gold=70), 'Gurda')], [], [], [('Sewing Room goods delivered', dict(gold=110))], [], [('Vorn lent as a crafter', dict(gold=120), 'Vorn')], []]
 # plain lines at the foot of a week: what is no small news (point 3446): (who, what)
-N = [[('Odo', 'reached level 2')], [('Hesk', 'injured, 1 week'), ('Odo', 'learned Negotiation')], [('Hesk', 'healed'), ('Tamsin', 'reached level 3')], [('Liswen', 'injured, 2 weeks'), ('Kessa', 'reached level 3')], [('Maren', 'reached level 4'), ('Vorn', 'reached level 4')],
-  [('Zorai', 'injured, 1 week'), ('Greta', 'injured, 2 weeks'), ('Liswen', 'healed')], [('Zorai', 'healed'), ('Hesk', 'reached level 5'), ('Bram', 'learned Brewing')], [('Tamsin', 'injured, 1 week'), ('Greta', 'healed')], [('Liswen', 'badly injured, 4 weeks'), ('Tamsin', 'healed'), ('Rusk', 'reached level 5')],
-  [('Maren', 'reached level 7'), ('Gurda', 'learned Cooking')], [('Maren', 'injured, 2 weeks'), ('Hesk', 'reached level 7')]]
+N = [[('Odo', 'reached level 2')], [('Hesk', 'injured 2'), ('Odo', 'learned Negotiation')], [('Hesk', 'healed 2'), ('Tamsin', 'reached level 3')], [('Liswen', 'injured 3'), ('Kessa', 'reached level 3')], [('Maren', 'reached level 4'), ('Vorn', 'reached level 4')],
+  [('Zorai', 'injured 2'), ('Greta', 'injured 3'), ('Liswen', 'healed 3')], [('Zorai', 'healed 2'), ('Hesk', 'reached level 5'), ('Bram', 'learned Brewing')], [('Tamsin', 'injured 2'), ('Greta', 'healed 3')], [('Liswen', 'injured 5'), ('Tamsin', 'healed 2'), ('Rusk', 'reached level 5')],
+  [('Maren', 'reached level 7'), ('Gurda', 'learned Cooking')], [('Maren', 'injured 3'), ('Hesk', 'reached level 7')]]
 # each week's quest: 1 easy, 2 medium, 3 hard (its headline is as large as a story of that many stars)
 DIF = [1, 1, 2, 2, 2, 2, 2, 3, 3, 0, 3]
+
