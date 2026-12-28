@@ -114,7 +114,9 @@ The country's accepted fort picture, `raw/pics/t-<c>f.png`: the designer, "codex
 - **Riverlands:** summer and deep ground at full size (point 3221; `paid-river-*`; `FULL=1 FARLOW=.37 LOW=775 HIGH=.76 TRENCH=1`), river mask `RVwater`, the cave with its lake in `DRC` (point 3254; a draft under the paid ground: at full size 1 picture, $0.07, attached `cave-A`). Left: its other seasons (the river frozen in winter).
 - **Forest, Jungle:** summer and deep ground at full size (point 3230; `paid-forest-*` moved up by `up.py`, deep `paid-forest-deep2`; `paid-jungle-*`; `FULL=1 LOW=775 HIGH=.76 TRENCH=1`, `FARLOW` .28 and .3), water masks painted (`FO-water1`, `JU-water1`). Left: their other seasons (the Jungle has rains and a dry season, `lands.txt`).
 - **Hills:** B (`whole-hills5`, from the picked A with a thin front, point 3255); in the scene as a free draft (`sp-hills-front3 -mid3 -far1`, `deep-HI2`). Next, on the designer's go: 5 paid pictures, $0.36.
-- **Savanna:** F (`whole-savanna19`, point 3256), **Waterside:** G (`whole-sea8`, its front "excellent", point 3257), both made from the designer's C (points 3249, 3250), waiting for the word. Water: `ripple`, the mask made by the painter. `stills.py` makes a country's three page pictures.
+- **Waterside:** summer, deep ground and sea cavern at full size (point 3260; `paid-sea-*`; `FULL=1 FARLOW=.36 LOW=783 HIGH=.76 TRENCH=1`, then `blossom.py`), water mask `WAwater`. Left: its other seasons.
+- **Savanna:** from scratch (point 3258): G to J (`new-savanna-a2` to `d2`), waiting for the pick. No pink or purple patches.
+- `stills.py` makes a country's three page pictures. **A cave under the ground (points 3254, 3260):** `raw/earth/seacave-ask.png`, `prompts/seacave-A.txt`, then the paid pair (deep, cavern) and `joincave.py`; `tall: 1396` in `taiga.js`; all of it under the tenth floor.
 
 ## Three moving layers behind the front (point 3248), after step 3 and after step 4
 

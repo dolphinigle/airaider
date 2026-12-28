@@ -406,6 +406,15 @@ All on Codex, free.
 - New tools: `thick.py` (the front's thickness across the picture; the Waterside G: 49, 89, 129), `lip.py` (the lip emptied for a smooth short lawn: tufts there came back at a person's height three times), `lipcheck.py`.
 - **Waiting on the designer:** the cave, Hills B, Savanna F; money: the cave $0.07, the Hills $0.36, the Plains' rest $1.00; Taiga and Mountains in three moving layers.
 
+### Round 47: the Waterside at full size with a sea cavern; four Savannas from scratch (points 3258, 3260)
+
+- **The Waterside, paid: 6 pictures, $0.43,** none lost: `paid-sea-whole` (attached: draft G, `whole-sea8`), `-front -mid -far` (attached: the full-size whole), `-deep` (attached: the draft `deep-sea-mended`), `-cavern` (attached: the draft `seacave-C`). Layers 0 to 3 px, no gaps, 58 to 61 fps. Cut with `FULL=1 FARLOW=.36 LOW=783 HIGH=.76 TRENCH=1`.
+- **Free:** the beach as its own moving layer (`near-WA1`, `rest-WA1`), the water mask (`WA-water1`; only blue dots count, or sand and rock glitter), the join in the rock (`deep-sea-join1`, 16 to 4.4), three cavern takes.
+- **`blossom.py` (new):** taking the magenta out washed the pink blossoms out (246,158,199 to 226,180,184): the whole's own pixels are laid in there.
+- **`joincave.py` (new):** ground and cavern as one tall picture; the cavern's roof is at scene 1,690 or lower, the lowest cellar ends at 1,628.
+- **The Savanna from scratch:** only the thin curved lip attached (`raw/earth/savanna-ask.png`), four ideas (`new-savanna-a` to `d`), boulders and tufts made smaller afterwards (`-a2` to `-d2`). Shown as G (golden grass, snowy mountain), H (baobabs, red boulders, a cliff with waterfalls), I (a rift valley), J (after the rains). Boulders 0.5 to 0.8 of a person, plants 0.25 to 0.5; pink and violet 0 to 2%, H's being its red rock.
+- **Waiting on the designer:** the Savanna's pick; the Riverlands' cave and Hills B at full size ($0.07, $0.36); the Plains' rest ($1.00); Taiga and Mountains in three moving layers.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

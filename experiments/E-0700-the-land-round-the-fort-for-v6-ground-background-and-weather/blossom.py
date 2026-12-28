@@ -1,0 +1,5 @@
+"""python3 blossom.py <whole.png> <front.webp>   pink blossoms lose colour when the magenta is taken out of the front layer: there the whole picture's own pixels are laid in (point 3260)"""
+import sys, numpy as np; from PIL import Image; from scipy import ndimage as N
+w, f = sys.argv[1:]; F = np.asarray(Image.open(f).convert('RGBA')).astype(float).copy(); q = F.shape[1]/2332; h = min(round(690*q), F.shape[0]); W = np.asarray(Image.open(w).convert('RGB').resize((F.shape[1], round(F.shape[1]*972/2332)), Image.LANCZOS)).astype(float)[:h]
+r, g, b = W[..., 0], W[..., 1], W[..., 2]; p = (r > 170) & (r-g > 28) & (b > g-6) & (b < r+12); m = N.gaussian_filter(N.binary_dilation(p, iterations=1).astype(float), .7); m = np.where(p, 1, m*(r > g+8))*(F[:h, :, 3] > 8); F[:h, :, :3] = F[:h, :, :3]*(1-m[..., None])+W*m[..., None]
+Image.fromarray(F.clip(0, 255).astype('uint8')).save(f, quality=94, method=4); print('blossom', f'{(m > .5).mean():.1%}', 'now', F[:h, :, :3][p & (F[:h, :, 3] > 128)].mean(0).round(), 'whole', W[p & (F[:h, :, 3] > 128)].mean(0).round())

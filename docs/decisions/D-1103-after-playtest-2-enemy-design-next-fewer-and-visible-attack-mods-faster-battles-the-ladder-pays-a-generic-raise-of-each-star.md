@@ -6466,3 +6466,7 @@ Next: the remaining concept art (concept-art.md section 7).
 3256. **The Savanna's front curves even more at the road, like the Waterside's (2026-12-28, the designer).** "savanna, the road part should curve even more. like the seaside one is excellent."
 
 3257. **The Waterside's front (draft G) is excellent: the bar for every land's front (2026-12-28, the designer).** The same words as point 3256.
+
+3258. **The Savanna is drawn from scratch as a pretty one, with no pink or purple patches: they do not feel like a savanna (2026-12-28, the designer).** "savanna looks fine now, but the pink and purple patches doesnt give savanna like vibe. i think start from scratch, ask it to give a pretty one."
+
+3260. **The Waterside (G) is amazing: at full size on OpenAI, with a sea cavern at the bottom of its rock, like the wetlands' cave (2026-12-28, the designer).** "seaside is amazing, go ahead and impl with openai. same as wasteland, it should have water cavern at the bottom of the rocks because its near sea, this time its like a sea cavern". *Claude's reading:* "wasteland" is the wetlands, the Riverlands (point 3254).
