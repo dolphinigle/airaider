@@ -72,15 +72,23 @@ def place(k,f,cap):
     al,_,ar,_=A.crop((0,round(t+.2*h),im.width,round(t+.5*h))).getbbox(); z=TALL*804/h   # slot pixels to one of the picture's
     right=-((im.width-ar)*z+OUT*(ar-al)*z)/1156*100; top=TOP*100-t*z/804*100
     cmp+=f'<figure><button class="st pl" style="background-image:url(home-{k}.webp)" aria-label="Enlarge"><img style="height:{im.height*z/804*100:.1f}%;top:{top:.1f}%;right:{right:.1f}%" src="{web(f"{RAW}/pics/{f}.png",f+".webp",1536,90)}" alt="{cap}"></button><figcaption><b>{cap}</b></figcaption></figure>'
-for k,f,n in (('throne','envoy-throne-n1','Dragon Throne'),('horde','envoy-horde-k1','Orc Horde A, pounding his chest'),('horde','envoy-horde-k2','Orc Horde B, showing off his arm')): place(k,f,n+' on the Embassy screen'); stage(k,f,n+', full body')
+for k,f,n in (('horde','envoy-horde-k1','Orc Horde A, pounding his chest'),('horde','envoy-horde-k2','Orc Horde B, showing off his arm')): place(k,f,n+' on the Embassy screen'); stage(k,f,n+', full body')
 new,cmp=cmp,''
-for k,f,n in (('jarldom','envoy-jarldom-i2','Northern Jarldom'),('empire','envoy-empire-h1','Eastern Empire'),('isles','envoy-isles-h1','Southern Isles'),('bazaar','envoy-bazaar-h1','Catfolk Bazaar'),('woods','envoy-woods-h1','Elven Woods'),('kingdom','envoy-kingdom-g2','The knight'),('kingdom','envoy-kingdom-w2','The lady knight'),('tribes','envoy-tribes-f8','The Wolfkin'),('throne','envoy-throne-i2','Dragon Throne, the hunk')): place(k,f,n+' on the Embassy screen'); stage(k,f,n+', full body')
-PIC={'kingdom':('envoy-kingdom-g2','Accepted'),'tribes':('envoy-tribes-f8','Accepted'),**{k:(f'envoy-{k}-h1','Accepted') for k in('empire','isles','bazaar','woods')},'jarldom':('envoy-jarldom-i2','Accepted'),'throne':('envoy-throne-n1','New'),'horde':('envoy-horde-k1','New, A')}   # a picture beside its row
+for k,f,n in (('jarldom','envoy-jarldom-i2','Northern Jarldom'),('empire','envoy-empire-h1','Eastern Empire'),('isles','envoy-isles-h1','Southern Isles'),('bazaar','envoy-bazaar-h1','Catfolk Bazaar'),('woods','envoy-woods-h1','Elven Woods'),('kingdom','envoy-kingdom-g2','The knight'),('kingdom','envoy-kingdom-w2','The lady knight'),('tribes','envoy-tribes-f8','The Wolfkin'),('throne','envoy-throne-n1','Dragon Throne'),('throne','envoy-throne-i2','Dragon Throne, the hunk’s concept')): place(k,f,n+' on the Embassy screen'); stage(k,f,n+', full body')
+PIC={'kingdom':('envoy-kingdom-g2','Accepted'),'tribes':('envoy-tribes-f8','Accepted'),**{k:(f'envoy-{k}-h1','Accepted') for k in('empire','isles','bazaar','woods')},'jarldom':('envoy-jarldom-i2','Accepted'),'throne':('envoy-throne-n1','Accepted'),'horde':('envoy-horde-k1','New, A')}   # a picture beside its row
 bold=lambda t:re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',t); ctab=''
 for k,name,bg,ink in F:
     c=CON['concepts'][k]; p=''
     if k in PIC: p=f'<figure><button style="background-image:url(home-{k}.webp)" aria-label="Enlarge {name}"><img src="{web(f"{RAW}/pics/{PIC[k][0]}.png",PIC[k][0]+".webp",1536,90)}" alt="{name}"></button></figure><small>{PIC[k][1]}</small>'
     ctab+=f'<tr><th scope="row" style="--c:{bg};--t:{ink}">{name}{p}</th>'+''.join(f'<td>{bold(c[x])}</td>' for x in('who','message','clothes','bearing','bara'))+'</tr>'
+mtab=''
+for k,name,bg,ink in F:
+    c=CON['concepts'][k]
+    mtab+=f'<article style="--c:{bg};--t:{ink}"><h2><img src="{mark(k)}" alt="" width="64" height="64">{name}</h2><div class="four">'
+    for e in CON['men'][k]:
+        p=f'<figure><button style="background-image:url(home-{k}.webp)" aria-label="Enlarge"><img src="{web(RAW+"/pics/"+e["pic"]+".png",e["pic"]+".webp",1536,90)}" alt="{e["who"]}" loading="lazy"></button></figure>' if 'pic' in e else ''
+        mtab+=f'<div><b class="b">{nm(e["body"])}</b>{p}<p class="who">{e["who"]}</p><p>{e["look"]}</p><p>{e["clothes"]}</p><p><b>{e["moment"]}</b></p></div>'
+    mtab+='</div></article>'
 html=f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Faction envoys</title>
 <meta name="claude:search" content="The nine factions' envoys for a fantasy RPG: four men and four women each. Describes each envoy's look, faction by faction, and a table of which body types every faction gets, with the counts beside the wanted mix.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -107,19 +115,19 @@ article{{background:var(--c);color:var(--t);padding:34px max(5vw,16px) 40px}}art
 @media(max-width:760px){{section,main{{grid-template-columns:minmax(0,1fr)}}}}
 </style></head><body>
 <header><h1>Faction envoys</h1><p>Who comes from each faction: one job and one personality for its four men and four women.</p></header>
-<header><h3>New: the Dragon Throne and the Orcs</h3><p>Click to enlarge.</p></header>
+<header><h3>All 36 men</h3><p>A faction’s four share the job, the message and the bearing. The men with a picture are drawn, the others are new.</p></header>
+{mtab}
+<header><h3>The orc, still to choose</h3></header>
 <div class="pics two">{new}</div>
-<header><h3>The nine bara men: the concepts</h3><p>The women follow the same concepts afterwards.</p></header>
+<header><h3>What each faction’s envoys share</h3><p>The women follow the same concepts afterwards.</p></header>
 <div class="wide"><table class="con"><thead><tr><th></th><th>Who he is</th><th>Caught in the middle of</th><th>Clothes</th><th>Bearing</th><th>This man</th></tr></thead><tbody>{ctab}</tbody></table></div>
 <header><h3>The bodies, locked</h3><p>Four men and four women from each faction, set against our body mix.</p></header>
 <div class="wide"><table class="bod"><thead><tr><th></th><th colspan="4" class="e">Men</th><th colspan="4" class="e">Women</th></tr></thead><tbody>{tab}</tbody></table></div>
 <main><div><h3>36 men</h3>{counts('man')}</div><div><h3>36 women</h3>{counts('woman')}</div></main>
-<header><h3>Accepted: nine of the 72</h3><p>Click to enlarge.</p></header>
+<header><h3>Accepted</h3><p>Click to enlarge.</p></header>
 <div class="pics two">{cmp}</div>
 <header><h3>The nine concepts</h3></header>
 {rows}
-<header><h3>The Kingdom’s eight, a first draft</h3></header>
-{con}
 <dialog id="big"><div><img alt=""></div></dialog>
 <script>{{const d=document.getElementById('big');document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{{d.firstChild.style.backgroundImage=b.style.backgroundImage;d.querySelector('img').src=b.firstChild.src;d.firstChild.className=b.className;d.querySelector('img').style.cssText=b.firstChild.style.cssText;d.showModal()}});d.onclick=()=>d.close()}}</script>
 </body></html>'''
