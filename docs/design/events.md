@@ -346,7 +346,8 @@ What surely follows from what the player did or the week brought: a building sta
 
 - **It is the usual paper** (point 3425) with its week counter, week tiles, News, This Week and Coming Up; the year stands in the middle, where the week's event would, and READ MORE opens the year's own page. A merc comments on the year next to READ MORE (point 3444). The small news comes as always.
 - **A MUST still comes** (point 3434): it takes the main story's place, and the year becomes a band under it. QUEUED waits a week, RANDOM is not rolled.
-- **The year's page scrolls to the right through every week** (points 3429, 3440): its event with picture and text, its small news by picture and title only, and a line for each quest done with what it paid.
+- **The year's page scrolls to the right through every week** (points 3429, 3440, 3445, 3446). A week has: its event with picture and text; its quest as a picture (the place, who went, against whom, Won or Lost, who was hurt) with what it paid; a line for each side quest; its small news by picture and title only; and at the foot plain lines for what is no small news: injured, healed, a level reached, a lesson finished.
+- **Every past year's paper can be read again** (point 3447): a switch on the page, and the calendar opens the year it shows.
 - The pictures and the working page: [concept-art.md](concept-art.md) section 5, [E-0722](../../experiments/E-0722-the-special-edition-for-v6-the-paper-of-the-year-s-first-wee/README.md).
 
 ### No events that teach the game (point 3186)
