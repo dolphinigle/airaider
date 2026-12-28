@@ -596,6 +596,7 @@ All on Codex, free.
 - **Shown:** Desert `dseason-spring9`, `autumn8`, `winter10`; Riverlands `rseason-spring7`, `autumn7`, `winter9`. Sky moved by 0 to 4 of 255, the land's edges by 0 to 2 px (one patch at the water 6, on the ice rim); tufts at most .5 of a person in the Desert.
 - **Turned down before showing:** winters 7 (asked for cool light: the sky moved by 86 to 110), Riverlands winter 8 (thick frost, near snow: say "only the tips ... carry a thin rim of white frost. No snow, no white ground"), Desert autumn 7 (dry tufts as high as a person: say "withered down ... no higher than a person's shin"), Desert spring 7 (bushes .7).
 - **`plantcheck.py` (new):** a cheap look at three thirds beside the finished picture: each plant's form changed, or only its colour, 0 to 10. The round before scored 1 to 3 on palms and bushes; this one 5 to 10 on trees, bushes and reeds.
+- **Both ACCEPTED (point 3481), the bar for every land's seasons.** Saved in `docs/img/concept-art/hold/land/seasons/`.
 - **Drawn and not yet looked at or shown:** `vseason-*7`, `marseason-{spring,autumn}7`, `marseason-winter8`, `cseason-{summer,autumn}7`, `cseason-winter8`, the same way. The page's Marsh, coast and Volcanic tabs are off until then.
 
 ## Next, in an experiment of its own
