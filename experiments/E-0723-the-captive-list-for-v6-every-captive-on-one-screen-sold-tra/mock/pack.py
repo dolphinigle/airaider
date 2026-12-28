@@ -12,7 +12,7 @@ def ico(k, n, s=88): im = Image.open(f'{X("0670")}raw/cut/{W[k]}.webp').convert(
 for f in glob.glob(R + 'i/*.webp'):
     k = os.path.basename(f)[:-5]
     if k[:3] in ('sk-', 'ra-', 'at-') or k in ('ground', 'bar'): A[k] = 'data:image/webp;base64,' + base64.b64encode(open(f, 'rb').read()).decode()
-for f in glob.glob('../../docs/img/concept-art/merc/strips/captive-*.webp'): im = Image.open(f); im.thumbnail((48, 4000), Image.LANCZOS); put('ws-' + os.path.basename(f)[:-5], im)
+for f in glob.glob('raw/strips/captive-*.webp'): im = Image.open(f); im.thumbnail((48, 4000), Image.LANCZOS); put('ws-' + os.path.basename(f)[:-5], im)
 U_ = 'What a unit is or does / '; B_ = 'Buttons / '
 for n, k in {'captive': U_ + 'Captive', 'trained': U_ + 'Trained captive', 'run': U_ + 'On the run', 'turning': U_ + 'Being made a thrall or won over', 'studying': U_ + 'Studying', 'wanted': U_ + 'Wanted by a side quest', 'sold': U_ + 'Sold', 'leaves': U_ + 'Leaves this week', 'thrall': B_ + 'Make a thrall', 'merc': B_ + 'Win over', 'letgo': B_ + 'Let go', 'sell': B_ + 'Sell', 'hold': B_ + 'Keep, no training', 'first': B_ + 'Train first', 'hand': B_ + 'Hand over a captive', 'gold': 'Company numbers / Gold', 'obedience': 'Company numbers / Obedience', 'weeks': 'Time / Weeks left', 'endweek': 'Time / End week', 'pens': 'Company numbers / Captives held', 'office': 'Buildings / Contracts Office', 'classroom': 'Buildings / Captive Classroom', 'quests': 'Menus and layers / Quests', 'locked': 'States of things and buildings / Locked'}.items(): ico(k, n)
 s = open(X('0663') + 'mock/play/others.js').read(); C = [p for p in json.loads(s[s.index('[{'):s.rindex(']') + 1]) if p.get('kind') == 'captive']
