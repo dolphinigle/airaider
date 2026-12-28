@@ -115,22 +115,23 @@
  },
  {
   "id": "holy-3",
-  "plan": "charging uphill, raising her blazing sun standard",
+  "plan": "First off the ship, standard in hand",
   "kind": "movement",
-  "shape": "overhead",
+  "shape": "leap",
   "low": false,
   "eyes": "viewer",
-  "pose": "She charges up the breach, thrusting her blazing sun standard high, short sword drawn, shouting with a proud smile, eyes on the viewer.",
-  "place": "At sunrise, under clearing storm clouds, on a broken castle wall.",
-  "out": "a gilded cuirass with raised sun rays, closed over chest and belly, gold shoulder plates, a dawn-pink cloak, a knee-length blue leather strap skirt over a white underskirt, gold greaves over laced sandals",
-  "kit": "a gold-hilted short sword and a pink sun-disc standard",
-  "look": "golden ivory skin, long thick dark gold curls swept back under a plain gold band, bright hazel eyes, bold arched brows, a strong nose",
+  "pose": "She leaps from a warship's prow into the surf, cracked sun standard streaming, short sword drawn, smiling proudly, her eyes on the viewer.",
+  "place": "On a stormy morning, in crashing surf below white chalk cliffs, soldiers aboard ship behind.",
+  "out": "a closed moulded dark gold cuirass with raised sun rays and a faintly red-glowing crack, shut over chest and belly, blackened round shoulder plates, a full demon-crimson cloak, a knee-length black leather strap skirt covering her thighs, dark gold forearm guards, greaves, laced black sandals",
+  "kit": "a gold-hilted short sword, a crimson standard with cracked sun disc",
+  "look": "long thick dark gold curls swept off the forehead, bound back with a plain gold band, falling behind her shoulders; golden ivory skin, bright hazel eyes",
   "faces": [
-   "chin up, a commanding calm",
-   "a proud, blazing smile",
-   "a thunderous general's glare",
-   "brows high, mouth set firm"
-  ]
+   "chin high, sizing up the field",
+   "a proud, dark, confident smile",
+   "bold brows down, shouting orders",
+   "hazel eyes wide, then a grin"
+  ],
+  "ears": ""
  },
  {
   "id": "magic-unorthodox-4",

@@ -191,22 +191,23 @@
  },
  {
   "id": "two-handed-graceful-3",
-  "plan": "Weighing your coins on his glaive blade",
+  "plan": "Crouching by your side, offering one more hour",
   "kind": "attitude",
-  "shape": "lean",
-  "low": false,
+  "shape": "kneel or crouch",
+  "low": true,
   "eyes": "viewer",
-  "pose": "He leans back on the parapet, balancing a small pile of gold coins on his outstretched glaive blade, smiling coldly, eyes on the viewer.",
-  "place": "At overcast noon, in still air, on an old stone bridge over a dry riverbed.",
-  "out": "charcoal ash-grey cloth wraps bound close around the forearms, waist and legs, a dull crimson sash, one dune-brown leather strap across the bare chest, soft wrapped boots",
-  "kit": "a long narrow glaive with a dull crimson cord",
-  "look": "tanned skin, long ash-brown hair tied low with loose strands, heavy-lidded grey eyes, a strong aquiline nose, short dark stubble on a square jaw",
+  "pose": "He crouches close with his scythe on his shoulder, holding his pale lantern out like a bargain, smiling lazily, his eyes on the viewer.",
+  "place": "At moonrise, at an old stone well among palm trees and pale sand dunes.",
+  "out": "a long ash-black hooded desert robe with ragged hems, hanging open over a bare chest and abs, a bone clasp at the collar, a dull crimson sash, loose dune-brown trousers, ash-black forearm wraps, soft wrapped boots",
+  "kit": "a great thin-bladed crescent scythe, a small pale lantern",
+  "look": "tanned skin, long ash-brown hair tied low with loose strands at the temples, heavy-lidded grey eyes, short dark stubble",
   "faces": [
-   "a lazy smile, cold eyes",
-   "a low, purring chuckle",
-   "smile gone, eyes like slate",
-   "a slow, appraising double take"
-  ]
+   "a heavy-lidded, patient half-smile",
+   "a soft, cold, private chuckle",
+   "a smile gone thin and still",
+   "one lazy brow raised, intrigued"
+  ],
+  "ears": ""
  },
  {
   "id": "unarmed-4",

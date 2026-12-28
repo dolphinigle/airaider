@@ -76,9 +76,9 @@
   "group": "two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style)",
   "id": "two-handed-graceful-3",
-  "name": "Elf zweihander fencer",
+  "name": "Elf cursed-blade swordswoman",
   "archetypeFamily": "tsundere",
-  "twist": "A proud elf fencer who masters the zweihander and hates admitting that she needs help.",
+  "twist": "A proud elf swordswoman who insists she mastered the black blade chained to her arm and argues aloud with its whispers.",
   "personality": "proud, prickly, hard-working, secretly caring",
   "expression": "a defiant pout with a faint blush, chin raised",
   "face": "a striking adult elf face with fair skin, freckles across the nose and cheeks, pointed ears that flush pink at the tips, a small upturned nose, a firm pointed chin and strong angled brows; defiant bright green eyes; thick orange-red hair in two long wavy tails tied high with charcoal ribbons, choppy bangs over her forehead",
@@ -87,24 +87,24 @@
   "mark": "",
   "heightCm": 168,
   "clothingFamily": "military",
-  "clothingSubtype": "fitted regimental jacket with slashed sleeves",
-  "clothes": "a short, fitted cardinal-red regimental jacket buttoned to a charcoal-blue standing collar and cut off at the waist, its puffed upper sleeves slashed to show straw-yellow lining, a straw-yellow waist sash knotted at one hip, tight charcoal-blue breeches, charcoal leather gauntlets and tall polished boots to just above the knee with cardinal turned-down cuffs; fully covered, with a neat waist and close-fitting legs",
+  "clothingSubtype": "fitted tailed officer's jacket with one bare chained arm",
+  "clothes": "a fitted forest-green officer's jacket with a high collar, two rows of bone buttons and short tails at the back only, its left sleeve full and its right cut away at the shoulder, the bare arm wrapped in bone-white cloth and a tight black chain, a bone sash at the waist, close black breeches, one black glove and polished black knee boots with green cuffs",
   "palette": [
    [
-    "cardinal",
-    "#b7202e"
+    "forest green",
+    "#1f6b45"
    ],
    [
-    "straw yellow",
-    "#f0d675"
+    "bone",
+    "#eadfc8"
    ],
    [
-    "charcoal blue",
-    "#2f3a4a"
+    "black steel",
+    "#23222b"
    ]
   ],
-  "kit": "a tall zweihander with a waved-edge steel blade, two small parrying lugs, a wide ring-ended crossguard and a long grip wrapped in straw-yellow leather",
-  "variant": "waved-edge zweihander",
+  "kit": "a tall black zweihander with a waved edge and a cracked violet gem in the crossguard, chained from its long grip to her forearm",
+  "variant": "chained black waved-edge zweihander",
   "work": "Tailoring: sews and embroiders the company's coats at the needle table"
  },
  {

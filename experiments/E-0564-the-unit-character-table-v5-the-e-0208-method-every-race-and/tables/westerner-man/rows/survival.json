@@ -124,9 +124,9 @@
   "group": "survival",
   "job": "Survival (work skill)",
   "id": "survival-4",
-  "name": "European rat catcher",
+  "name": "European trap-wary dungeon delver",
   "archetypeFamily": "jaded cynic",
-  "twist": "A dry European rat catcher who expects the worst from every cellar and usually finds it.",
+  "twist": "A dry European dungeon delver who taps every flagstone with his lantern pole, expects a trap and is usually right.",
   "personality": "dry, pessimistic, observant, dependable",
   "expression": "a flat, unimpressed look with one brow raised",
   "face": "a lean, sharply handsome European face with pale skin, high cheekbones, a long narrow nose and a thin wry mouth; heavy-lidded hazel eyes with faint shadows beneath; lank black hair to the chin, dark stubble along a narrow jaw",
@@ -136,25 +136,25 @@
   "heightCm": 176,
   "bulge": "none",
   "clothingFamily": "skintight",
-  "clothingSubtype": "tight oiled coat",
-  "clothes": "a tight knee-length oiled cellar-brown leather coat buttoned from chin to hip and fitted close to the narrow waist, a short matching hood lined in candle yellow, long rat-grey leather gloves to the elbow, close rat-grey leg wraps, slim dark ankle boots",
+  "clothingSubtype": "tight oiled delver's coat with a wide hat",
+  "clothes": "a wide-brimmed, battered brown leather hat, a tight knee-length oiled leather coat buttoned from chin to hip and fitted close to the narrow waist, a thick coil of hemp rope worn crosswise over the chest, a belt of picks, hooks and iron wedges, long verdigris-green leather gloves, close-fitting brown breeches and scuffed knee boots",
   "palette": [
    [
     "cellar brown",
     "#4e3a30"
    ],
    [
-    "rat grey",
-    "#8c8782"
+    "hemp rope",
+    "#cdb27c"
    ],
    [
-    "candle yellow",
-    "#f0d27a"
+    "verdigris",
+    "#4f8f7f"
    ]
   ],
-  "kit": "a chest-high wooden trap pole with a wire noose at the tip and two small wire cages on a strap",
-  "variant": "trap pole",
-  "work": "Survival: traps rats and other vermin in the cellars and food stores and cures the pelts",
+  "kit": "a shoulder-high iron-tipped wooden pole with a small brass lantern hanging from its hook, and a half-full canvas treasure sack",
+  "variant": "lantern pole and trap tools",
+  "work": "Survival: gathers edible mushrooms, healing moss and cave fish from old cellars and caverns for the company's stores",
   "heritage": "european",
   "skin": "fair",
   "dress": "western"

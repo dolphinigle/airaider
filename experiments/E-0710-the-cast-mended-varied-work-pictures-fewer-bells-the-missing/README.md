@@ -66,3 +66,7 @@ On the designer's word: the first 20 pictures of each group, shown first (point 
 The third round (point 3282): `cast3.py`, then `chain-mercs.sh mercs2`: 13 mercs for the older RPG jobs that missed a man or a woman.
 
 The fourth round (point 3288): `cast4.py`, `chain-mercs.sh dk`: six death knights. `men.json` and `jobcount.json`: the man shown for each new job and the counts. All rounds are in the tables (`ROUND=<name> apply.py go`, `merge46.py`).
+
+The fifth round (point 3295): `cast5.py`, `chain-mercs.sh more`: 48 mercs to reach the designer's men/women numbers. The rune knight `southerner-man/two-handed-heavy-4` is drawn again in a standing pose; Haiku (`arms.py`) passed the faulty arms too, so it cannot judge this fault.
+
+The tables of these 48 are complete (rows, splash ideas, sprite lines, work pictures) and written into the unit tables. A fresh reader read the rows (`mend5.py`) and, new in this round, all sprite and work lines side by side (`lineread.py`: 24 finds, then 10; `mend5c.py`, `mend5d.py`). Pilot of 20 splashes: `raw/splash-pilot-more.txt`; all other drawing waits for the designer's word ("ok create the tables first before any drawing, per usual. once done, pilot 20 then ask me").

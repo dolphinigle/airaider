@@ -191,22 +191,23 @@
  },
  {
   "id": "two-handed-graceful-2",
-  "plan": "Spinning glaive shreds her rivals' love letters",
+  "plan": "Scything arrows from the air before they reach him",
   "kind": "movement",
-  "shape": "turn",
+  "shape": "side swing",
   "low": false,
   "eyes": "viewer",
-  "pose": "She spins with her long glaive, slicing a flurry of rivals' love letters in half, smiling sweetly, intent eyes on the viewer.",
-  "place": "On a still, moonlit night, under a wisteria trellis in a walled garden.",
-  "out": "a cropped long-sleeved orchid-lilac silk jeogori with a seafoam ribbon bow over a fitted seafoam silk band, a long pleated deep-wine chima slit over fitted wine shorts, soft wine slippers",
-  "kit": "a long curved glaive, wine shaft, seafoam ribbon tassels",
-  "look": "fair warm skin, long straight glossy black hair to the waist with heavy blunt bangs, large dark doe eyes, full rosy lips, small pearl ear studs",
+  "pose": "She sweeps her scythe through a flight of arrows, ribbons and long hair whirling, smiling sweetly with too-intent eyes fixed on the viewer.",
+  "place": "At violet dusk, on a palm-lined island beach with gentle waves.",
+  "out": "a cropped black wrapped bark-cloth top with long loose sleeves and a soft black hood, tied with an orchid ribbon over an orchid band, bare midriff, a long deep-wine fern-printed wrapped skirt slit over fitted black shorts, a shell anklet, bare feet",
+  "kit": "a slim crescent scythe with orchid ribbons, a round lilac-flamed lantern",
+  "look": "straight glossy black hair to the waist with heavy blunt bangs, fair warm skin, large dark doe eyes, full rosy lips, small pearl ear studs",
   "faces": [
-   "soft smile, fixed intent gaze",
-   "lovestruck, blushing, melting smile",
-   "sweet smile, dead dark eyes",
-   "smile vanished, pupils tiny"
-  ]
+   "a soft smile, unblinking eyes",
+   "a melting, lovestruck, rosy beam",
+   "a sweet smile, eyes gone dead",
+   "wide wet eyes, lips trembling"
+  ],
+  "ears": ""
  },
  {
   "id": "unarmed-3",

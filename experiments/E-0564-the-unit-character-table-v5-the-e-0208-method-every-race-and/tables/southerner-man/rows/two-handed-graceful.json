@@ -84,10 +84,10 @@
   "group": "two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style)",
   "id": "two-handed-graceful-3",
-  "name": "Desert glaive sellsword",
+  "name": "Desert bargaining reaper",
   "archetypeFamily": "heartless sellsword",
-  "twist": "A languid, amused Desert blade for hire who wields a long glaive softly and smiles at prices.",
-  "personality": "cold, amused, unhurried, mercenary",
+  "twist": "A languid, amused Desert reaper who lets the dying bargain for one more hour and smiles softly as his scythe swings.",
+  "personality": "cold, amused, unhurried, patient",
   "expression": "a lazy, knowing smile that does not reach the eyes",
   "face": "A Desert face with tanned skin, a strong aquiline nose, heavy-lidded amused grey eyes, sharp cheekbones and a square jaw with short dark stubble; long ash-brown hair tied low at the nape, loose strands at the temples",
   "body": "hunk",
@@ -96,24 +96,24 @@
   "heightCm": 186,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "open chest",
-  "clothes": "charcoal ash-grey cloth wraps bound close around the forearms, waist and legs, a dull crimson sash knotted at the hip, one dune-brown leather strap across the otherwise bare chest and shoulders, soft wrapped boots",
+  "clothingSubtype": "open chest, hooded desert robe",
+  "clothes": "a long ash-black desert robe with a deep pointed hood and ragged, wind-torn hems, hanging open over a bare chest and defined abs, a dull crimson sash knotted at the hip, loose dune-brown trousers gathered at the ankle, ash-black cloth wraps around the forearms, a thin bone clasp at the collar, soft wrapped boots",
   "palette": [
+   [
+    "ash black",
+    "#2f2d30"
+   ],
    [
     "dune shadow",
     "#a08a6f"
-   ],
-   [
-    "ash grey",
-    "#58595c"
    ],
    [
     "dull crimson",
     "#8a2f35"
    ]
   ],
-  "kit": "a long narrow glaive with a slim curved head and a dull crimson cord bound below the blade",
-  "variant": "narrow-headed glaive",
+  "kit": "a great scythe with a long thin crescent blade and a dark wood shaft, and a small pale lantern at the sash",
+  "variant": "crescent great scythe, pale lantern",
   "work": "Negotiation: broker who sets the company's hiring contracts",
   "heritage": "desert",
   "skin": "tanned",

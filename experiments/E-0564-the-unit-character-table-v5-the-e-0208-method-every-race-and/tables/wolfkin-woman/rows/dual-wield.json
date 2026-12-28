@@ -112,9 +112,9 @@
   "group": "dual-wield",
   "job": "Dual wield (Melee fighting style)",
   "id": "dual-wield-4",
-  "name": "Wolfkin twin-sickle gleaner",
+  "name": "Wolfkin demon-sealed hunter",
   "archetypeFamily": "dandere",
-  "twist": "A soft-spoken wolfkin gleaner who fights with two sickles and apologises under her breath.",
+  "twist": "A soft-spoken wolfkin demon hunter with a demon sealed in her tattoos who whispers apologies to it whenever she kills its kin.",
   "personality": "shy, gentle, polite, steadfast",
   "expression": "a shy sideways glance with a faint blush",
   "face": "light brown skin, a soft oval adult face with a small rounded nose, gentle straight brows and full lips; shy plum-coloured eyes half hidden by a long fringe; thick dark brown hair in a low side tail over one shoulder; dark brown wolf ears tilted slightly back",
@@ -123,24 +123,24 @@
   "mark": "",
   "heightCm": 163,
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "snug knit with a fitted skirt",
-  "clothes": "a snug sky-grey ribbed wool farm jumper with a rolled neck and long sleeves pushed to the elbow, tucked into a high-waisted barley-yellow wool skirt that fits close and ends at the knee, a wide plum-brown leather belt, thick plum-brown knitted leggings and sturdy laced ankle boots",
+  "clothingSubtype": "sleeveless knit with a fitted hide skirt",
+  "clothes": "a snug sleeveless ash-grey knitted top with a high rolled neck, baring arms covered from shoulder to wrist in softly glowing ember-orange seal tattoos; a close-fitting plum-brown hide skirt to the knee, laced at one side, a wide belt with a single small demon horn, a long grey blindfold cloth knotted at the hip, plum leggings and laced boots",
   "palette": [
    [
-    "sky grey",
-    "#a7bac7"
-   ],
-   [
-    "barley",
-    "#d9bc6e"
+    "ash grey",
+    "#a9adb3"
    ],
    [
     "plum brown",
     "#5d3a3f"
+   ],
+   [
+    "ember orange",
+    "#ff8a3c"
    ]
   ],
-  "kit": "a pair of curved iron harvest sickles with worn, pale wooden handles",
-  "variant": "twin harvest sickles",
+  "kit": "a pair of sickle-curved hunting blades with pale wooden handles, their edges glowing faint ember-orange like her tattoos",
+  "variant": "twin sickle-curved blades",
   "work": "nature: reaps, gleans and binds the grain on the farm"
  }
 ]

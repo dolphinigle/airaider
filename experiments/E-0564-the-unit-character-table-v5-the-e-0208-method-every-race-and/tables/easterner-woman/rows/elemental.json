@@ -82,9 +82,9 @@
   "group": "elemental",
   "job": "Elemental (Magic fighting style)",
   "id": "elemental-3",
-  "name": "Korean gentle-weather mage",
+  "name": "Korean drowsy blue mage",
   "archetypeFamily": "lazy / laid-back",
-  "twist": "A contented Korean weather mage who calls a warm breeze, soft rain and a longer rest.",
+  "twist": "A contented Korean blue mage who naps among monsters, wakes up knowing their spells and prefers the sleepy ones.",
   "personality": "relaxed, contented, kind, unhurried",
   "expression": "sleepy, contented smile",
   "face": "a Korean face, light tan skin, a round-cheeked heart shape with a soft low-bridged nose and full lips; relaxed grey-brown eyes under heavy smooth lids and soft straight brows; ash-brown hair in long loose waves past the shoulders, a small bone bead tied into one lock",
@@ -93,24 +93,24 @@
   "mark": "",
   "heightCm": 160,
   "clothingFamily": "revealing",
-  "clothingSubtype": "open-back wrap with a long skirt",
-  "clothes": "a loose rain-blue wool wrap top edged in cream fur, crossed over the front and tied at the neck and waist, sleeves wide to the elbow, the back open to the waist, a long soft-moss skirt sitting low under a braided hide belt with bone beads, cream fur-topped soft boots",
+  "clothingSubtype": "open-back wrap with a fur stole and long skirt",
+  "clothes": "a loose powder-blue wool wrap top crossed over the front and tied at the neck and waist, the back open to the waist, with a big fluffy stole of cream monster fur slipping off her shoulders; a long slate-blue skirt sitting low under a braided hide belt hung with bone beads and shed horn tips; soft moss-green fur-topped boots",
   "palette": [
    [
-    "rain blue",
-    "#8db3d1"
+    "powder blue",
+    "#9cc6e8"
    ],
    [
-    "soft moss",
-    "#9aa86e"
+    "slate blue",
+    "#4a6487"
    ],
    [
     "warm cream",
     "#f7e6cb"
    ]
   ],
-  "kit": "a small drifting rain cloud, a curl of warm wind and a few round mossy stones that roll after her",
-  "variant": "gentle rain cloud",
+  "kit": "a round, fluffy horned monster the size of a cat, warm curls of sleep-mist breath, rain bubbles and small floating mossy stones",
+  "variant": "sleepy monster spells",
   "work": "Nature: waters the seedbeds and tends the vegetable rows on the farm",
   "heritage": "korean",
   "skin": "light tan",

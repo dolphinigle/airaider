@@ -40,9 +40,9 @@
   "group": "two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style)",
   "id": "two-handed-graceful-2",
-  "name": "Orc great-sabre drifter",
+  "name": "Orc cloud-napping sword immortal",
   "archetypeFamily": "lazy / laid-back",
-  "twist": "An unhurried orc whose enormous curved sabre drifts through a fight like a lazy river.",
+  "twist": "An unhurried orc sword immortal who naps in flowing white robes on a cloud while her enormous sabre flies out to fight.",
   "personality": "relaxed, unhurried, good-natured, confident",
   "expression": "sleepy half-smile, heavy-lidded eyes",
   "face": "a soft, round adult orc face with warm olive-green skin, full cheeks, a broad soft nose and full lips; short blunt tusks; pointed ears with small copper hoops; half-closed gold eyes under relaxed, thick brows; long, loose brown waves, a little tousled, parted off-centre and falling past the shoulders",
@@ -51,24 +51,24 @@
   "mark": "",
   "heightCm": 178,
   "clothingFamily": "revealing",
-  "clothingSubtype": "open-front robe over a band top",
-  "clothes": "a loose pond-green cotton robe patterned with pale lilac-grey water ripples, worn open with wide sleeves and slipping a little at one shoulder, over a snug dusty-orange wrapped band top that leaves the midriff bare, baggy pale lilac-grey trousers gathered at the ankles, a knotted orange sash and flat straw sandals",
+  "clothingSubtype": "open immortal's robes over a band top",
+  "clothes": "loose, flowing white cotton robes with very wide sleeves and pond-green cloud swirls along the hems, worn open and slipping from one shoulder over a snug dusky-orange wrapped band top that leaves the midriff bare; baggy white trousers gathered at the ankles, a thick knotted orange cord at the hips, a string of large green jade beads and bare feet",
   "palette": [
    [
-    "pond green",
-    "#6f9f86"
+    "soft white",
+    "#f4f1e6"
    ],
    [
     "dusky orange",
-    "#d9814a"
+    "#d9762f"
    ],
    [
-    "pale lilac grey",
-    "#cfc9da"
+    "pond green",
+    "#5f9a78"
    ]
   ],
-  "kit": "a giant two-handed curved sabre with a broad, sweeping blade and a long orange-wrapped grip",
-  "variant": "giant curved sabre",
+  "kit": "a giant curved sabre with a broad sweeping blade and orange-wrapped grip that flies by itself, and a small, plump white cloud",
+  "variant": "giant flying sabre",
   "work": "nature: tends the water gardens and rice beds on the farm"
  },
  {

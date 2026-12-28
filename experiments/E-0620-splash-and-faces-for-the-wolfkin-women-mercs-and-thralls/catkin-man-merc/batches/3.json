@@ -230,22 +230,23 @@
  },
  {
   "id": "weapon-and-shield-3",
-  "plan": "Blocking arrows while waving to the crowd",
+  "plan": "Holding the whole enemy phalanx while waving hello",
   "kind": "movement",
   "shape": "brace or block",
   "low": false,
   "eyes": "viewer",
-  "pose": "He blocks a hail of arrows on his bronze shield while waving his spear in greeting, beaming, eyes on the viewer",
-  "place": "At bright noon, on the sand of a stone arena.",
-  "out": "a layered bronze shoulder guard on a brown strap across his bare chest, a red cloak down his back, tight white breeches, bronze bracer and greaves, leather sandals",
-  "kit": "a short broad-headed spear and a round bronze sun shield",
-  "look": "warm white snow leopard fur, soft brown rosettes, pure white muzzle, chest and belly, short curly sandy hair, cheerful green eyes",
+  "pose": "He shoves back a wall of enemy spears with his bronze shield while waving his own spear hello, beaming with his eyes on the viewer.",
+  "place": "On a clear morning, on a rocky hillside among old olive trees.",
+  "out": "a polished bronze open-faced helmet with a short bright red crest, one brown leather strap across a bare furry chest, a red cloak down his back, tight white wool breeches, a plain bronze-buckled belt, bronze bracers, tall bronze greaves, leather sandals",
+  "kit": "a long bronze-headed ash spear, a large round sun shield",
+  "look": "a snow leopard with warm white fur, soft brown rosettes, white muzzle, chest and belly, a pink nose, short curly sandy hair, small round ears, green eyes",
   "faces": [
-   "mouth open, eyes wandering happily upward",
-   "gap-wide grin, tongue flopping sideways",
-   "brows knotted, cheeks puffed, glaring",
-   "smile still on, eyes gone round"
-  ]
+   "a cheerful, empty-headed little smile",
+   "a huge beam, cheeks fluffed out",
+   "a puzzled pout, trying to glare",
+   "a dropped jaw, tiny fangs showing"
+  ],
+  "ears": ""
  },
  {
   "id": "animal-handling-3",

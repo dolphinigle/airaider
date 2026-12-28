@@ -59,22 +59,23 @@
  },
  {
   "id": "dual-wield-4",
-  "plan": "both sickles sweeping through the ripe grain",
-  "kind": "movement",
-  "shape": "side swing",
+  "plan": "Whispering sorry to the demon in her tattoos",
+  "kind": "quiet",
+  "shape": "lean",
   "low": false,
-  "eyes": "viewer",
-  "pose": "She sweeps both sickles through the tall barley, cut stalks flying, blushing, with a shy sideways glance at the viewer",
-  "place": "In late afternoon, golden sun, in a barley field by a stone barn.",
-  "out": "a snug sky-grey wool jumper closed to the neck, sleeves pushed to the elbow, barley-yellow wool skirt to the knee, plum-brown belt, knitted leggings, ankle boots",
-  "kit": "two curved iron sickles with pale wooden handles",
-  "look": "light brown skin, dark brown hair in a low side tail, long fringe half hiding plum-coloured eyes, dark brown wolf ears tilted back",
+  "eyes": "away",
+  "pose": "She leans on a stone pillar, blades lowered among fading embers, blushing and glancing shyly aside as she whispers sorry to her glowing tattooed arm.",
+  "place": "At blue dusk, under an old mossy stone bridge beside a quiet stream.",
+  "out": "a snug sleeveless ash-grey knitted top with a high rolled neck, a close-fitting plum-brown hide skirt to the knee, a wide belt with one small demon horn, a long grey cloth knotted at the hip, plum leggings, laced boots",
+  "kit": "two sickle-curved blades with ember-orange glowing edges",
+  "look": "thick dark brown hair in a low side tail, long fringe, dark brown wolf ears tilted back, light brown skin, plum eyes, ember-orange seal tattoos down both arms",
   "faces": [
-   "a shy sidelong glance, faint blush",
-   "a tiny smile behind her fringe",
-   "trembling frown, eyes suddenly hard",
-   "scarlet cheeks, ears pinned back"
-  ]
+   "a shy glance under her fringe",
+   "a tiny smile, blushing, ears low",
+   "a trembling, tearful, firm little frown",
+   "a silent start, ears pressed flat"
+  ],
+  "ears": ""
  },
  {
   "id": "faith-1",
@@ -173,22 +174,23 @@
  },
  {
   "id": "single-weapon-2",
-  "plan": "a deep lunge behind the rapier's point",
+  "plan": "Pinning a rival's sleeve, already healing him for more",
   "kind": "movement",
   "shape": "thrust",
   "low": false,
   "eyes": "viewer",
-  "pose": "She lunges deep to the side, rapier thrust out long, cape flying, with a flushed, hungry smirk, face and eyes on the viewer",
-  "place": "Late at night, in a candlelit ballroom with black and white marble floors.",
-  "out": "a crimson leather corset laced over a closed crimson panel, bare arms, teal suede breeches, crimson thigh-high boots, short teal shoulder cape, crimson fingerless gloves",
-  "kit": "a needle-thin rapier with a swept champagne-gold hilt",
-  "look": "fair skin with a deep pink flush, long black ringlets over one shoulder, champagne comb, black wolf ears, heavy-lidded crimson eyes, dark-red lips",
+  "pose": "She lunges and pins a rival's sleeve to the wall with her rapier, fire and rosy light curling round her, smirking at the viewer.",
+  "place": "Late in the evening, in a red-curtained salon with gilt mirrors and crystal lamps.",
+  "out": "a skin-close garnet velvet coat-dress worn off both shoulders, boned bodice laced shut with ember-gold cord, long tight sleeves, a narrow side-split skirt over opaque black stockings, black thigh-high boots, a black choker, a broad black hat with an ember-gold feather",
+  "kit": "a needle-thin gold-hilted rapier, orange fire, rosy healing light",
+  "look": "glossy black hair in long loose ringlets over one shoulder, a champagne comb, tall black wolf ears, creamy fair skin, heavy-lidded crimson eyes, dark-red lips",
   "faces": [
-   "flushed, looking along her nose, bored",
-   "blushing deeply, biting back a giggle",
-   "flush drained, lips white, eyes fixed",
-   "red to ears, mouth clamped, blinking"
-  ]
+   "a heavy-lidded, wicked, weighing look",
+   "a curled red smirk, fangs peeking",
+   "a smouldering glare, ears back",
+   "a sharp breath, crimson eyes flashing"
+  ],
+  "ears": ""
  },
  {
   "id": "spirit-unorthodox-3",
@@ -401,22 +403,23 @@
  },
  {
   "id": "survival-1",
-  "plan": "strolling home with a basket of truffles",
-  "kind": "attitude",
-  "shape": "walk",
+  "plan": "One stroke of her spade, gold flying everywhere",
+  "kind": "movement",
+  "shape": "work with the hands",
   "low": false,
   "eyes": "viewer",
-  "pose": "She strolls along with a full truffle basket on her hip and spade on her shoulder, smiling knowingly, laughing eyes on the viewer",
-  "place": "On an autumn afternoon, after rain, on a leaf-covered path through beech woods.",
-  "out": "a close acorn-brown suede tunic dress to the knee, closed to the neck, long sleeves, green laced collar, brown belt, cranberry neckerchief, green stockings, ankle boots",
-  "kit": "a wooden-handled truffle spade, a basket of dark truffles",
-  "look": "light tan skin, long toffee-brown hair in a thick fishtail braid, upright toffee wolf ears, laughing brown eyes, full cheeks",
+  "pose": "She heaves up a spadeful of earth and gold coins from a buried chest, laughing warmly, her face turned to the viewer, eyes on the viewer.",
+  "place": "On a bright afternoon, in overgrown jungle ruins with huge tree roots over old stones.",
+  "out": "a snug cream linen shirt buttoned to the collar with rolled sleeves, a close-fitting laced cranberry leather waistcoat, tight fawn riding breeches, a wide tool belt with brush, pick and map, a cranberry hair kerchief, tall brown lace-up boots",
+  "kit": "a short digging spade, a lunch basket with a jewelled goblet",
+  "look": "long toffee-brown hair in a thick fishtail braid, upright toffee wolf ears with cream inner fur, light tan skin, laughing brown eyes, full lips",
   "faces": [
-   "a warm, knowing, comfortable smile",
-   "a hearty chuckle, full cheeks round",
-   "a scolding look, lips pursed",
-   "nose twitching, brown eyes popping"
-  ]
+   "a warm, knowing, sidelong smile",
+   "a rich laugh, nose crinkled",
+   "a big-sister stare, ears forward",
+   "a delighted sniff, brows up"
+  ],
+  "ears": ""
  },
  {
   "id": "tailoring-5",

@@ -42,9 +42,9 @@
   "group": "elemental",
   "job": "Elemental (Magic fighting style)",
   "id": "elemental-2",
-  "name": "Orc mud-and-steam troublemaker",
+  "name": "Orc mud-and-lightning wild mage",
   "archetypeFamily": "bad boy",
-  "twist": "A mischievous orc who throws mud, steam and sparks and laughs at ruined uniforms.",
+  "twist": "A mischievous orc wild mage with singed hair who aims for lightning, gets hot mud and swears he meant it.",
   "personality": "mischievous, cocky, rebellious, playful",
   "expression": "a wide, crooked grin with one eyebrow raised",
   "face": "a roguish young adult orc face with warm clay-brown skin, a lean angular jaw, a broad slightly crooked nose and thick dark brows; short sharp tusks, one sitting a little higher than the other; bright cyan eyes; teal-dyed hair cut jagged to the chin with dark roots showing; small iron rings in both pointed ears",
@@ -54,24 +54,24 @@
   "heightCm": 183,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "torn cropped shirt, bare midriff",
-  "clothes": "a bright cyan linen shirt torn off raggedly at the ribs, with one long loose sleeve and the other arm bare to the shoulder, bare abs and waist, a knotted rope belt, loose mud-brown trousers with spark-red patches at the knees and thigh, scuffed brown ankle boots",
+  "clothingSubtype": "burnt-open wizard's robe, ragged",
+  "clothes": "a storm-violet wizard's robe with lightning-yellow zigzag trim, its front burnt wide open over his bare chest and abs, one wide sleeve whole and the other scorched away at the shoulder, the ragged hem charred black at the knees, a knotted rope belt, loose mud-brown trousers splashed with drying mud and scuffed ankle boots; the jagged ends of his teal hair are singed and smoking",
   "palette": [
    [
-    "torn cyan",
-    "#19b5c9"
+    "storm violet",
+    "#6a45b8"
    ],
    [
-    "mud",
+    "mud brown",
     "#6b5237"
    ],
    [
-    "spark red",
-    "#f24a3d"
+    "lightning yellow",
+    "#ffe14a"
    ]
   ],
-  "kit": "a dripping ball of wet mud wrapped in curling white steam, with a scatter of hot red sparks",
-  "variant": "mud, steam, sparks",
+  "kit": "a crackling ball of yellow lightning that melts into dripping hot mud and curling white steam",
+  "variant": "misfiring lightning, mud and steam",
   "work": "alchemy: boils and stirs the big soap vats in the alchemy workshop"
  },
  {

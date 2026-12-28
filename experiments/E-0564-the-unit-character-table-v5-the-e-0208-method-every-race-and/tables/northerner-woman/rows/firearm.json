@@ -43,9 +43,9 @@
   "group": "firearm",
   "job": "Firearm (Ranged fighting style)",
   "id": "firearm-2",
-  "name": "Slavic winter-retreat musket veteran",
+  "name": "Slavic winter witch hunter",
   "archetypeFamily": "haunted veteran",
-  "twist": "A hollow-eyed Slavic rifle veteran who survived a winter retreat and still shoots without missing.",
+  "twist": "A hollow-eyed Slavic witch hunter who blames one witch for the winter that killed her regiment and saves a silver ball for her.",
   "personality": "quiet, watchful, enduring, dutiful, melancholy",
   "expression": "a tired, distant gaze with closed lips",
   "face": "a Slavic face, a grown woman in her thirties with very pale skin, wide high cheekbones over lean cheeks, a slim straight nose and pale, finely cut lips; deep-set, hollow blue eyes with faint shadows beneath them; limp pale-blond hair, parted at the side, hanging straight to her shoulders",
@@ -54,24 +54,24 @@
   "mark": "",
   "heightCm": 176,
   "clothingFamily": "military",
-  "clothingSubtype": "infantry greatcoat",
-  "clothes": "a long frostbitten-violet infantry greatcoat, frayed at the calf-length hem and cuffs, double-breasted with dull buttons, cut straight and belted at the narrow waist with a mud-brown leather cartridge belt; a thick old-sulphur-yellow wool scarf wrapped loosely around an open collar that shows her throat; close mud-brown wool trousers, tall grey felt boots, a low brown fur cap with the ear flaps tied up, fingerless old-sulphur-yellow gloves",
+  "clothingSubtype": "infantry greatcoat with a witch hunter's buckled hat",
+  "clothes": "a long frost-white regimental greatcoat, double-breasted with tarnished buttons, belted at the narrow waist and frayed at the calf-length hem, a frostbitten-violet wool scarf loose around her bare throat, a tall slate felt hat with a dull silver buckle and a brim edged in grey fur, violet fingerless gloves, close slate wool trousers, tall grey felt boots, and one silver musket ball hanging on a neck cord",
   "palette": [
+   [
+    "frost white",
+    "#dde3ea"
+   ],
    [
     "frostbitten violet",
     "#82709c"
    ],
    [
-    "old sulphur",
-    "#c9b23a"
-   ],
-   [
-    "frozen mud",
-    "#4a3a2a"
+    "slate",
+    "#363c4b"
    ]
   ],
-  "kit": "a long flintlock musket with a dark, worn stock and a cloth-wrapped lock, with a leather cartridge box and a small powder horn",
-  "variant": "long flintlock musket",
+  "kit": "a long flintlock musket with a dark worn stock and silver-banded barrel, a leather cartridge box and a small iron lantern",
+  "variant": "silver-banded flintlock musket",
   "work": "survival: hunts winter game and brings in meat and hides for the camp stores",
   "heritage": "slavic",
   "skin": "fair",

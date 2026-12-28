@@ -172,22 +172,23 @@
  },
  {
   "id": "single-weapon-4",
-  "plan": "Offering a handshake, sabre behind his back",
-  "kind": "attitude",
-  "shape": "lean",
+  "plan": "Boarding by air, sabre and flame in hand",
+  "kind": "movement",
+  "shape": "leap",
   "low": false,
   "eyes": "viewer",
-  "pose": "He leans in over a barrel, offering a handshake while hiding his sabre behind his back, grinning crookedly, his eye on the viewer",
-  "place": "By lantern light in the evening, in a timber trading post stacked with crates.",
-  "out": "a loose white linen shirt open to the belt, sleeves rolled, bare chest, tight teal-and-white striped breeches, a plain rum-brown leather belt, bare feet",
-  "kit": "a short boarding sabre with a brass shell guard",
-  "look": "sun-tanned skin, long tangled dark brown hair, a short dark goatee, one brown eye, black patch over the right eye, gold hoop earrings",
+  "pose": "He leaps from ship to ship, sabre sweeping, a bright flame in his other hand, grinning crookedly at the viewer.",
+  "place": "At orange sunset, between two wooden sailing ships, one with burning sails.",
+  "out": "a wide mage-red hat with curling white plume, a waist-length mage-red jacket with gold braid open over his bare chest and stomach, a short red cape, tight teal-and-white striped breeches, a rum-brown belt, folded brown boots",
+  "kit": "a brass-guarded boarding sabre, a bright flame, green healing glow",
+  "look": "sun-tanned skin, long sea-tangled dark brown hair, short dark goatee, one mischievous brown eye, black patch over the right eye, gold hoop earrings",
   "faces": [
-   "a sly, weighing squint",
-   "a crooked, glinting grin",
-   "a thin smile gone cold",
-   "a caught-out, sheepish wince"
-  ]
+   "a lazy, one-eyed appraisal",
+   "a crooked, gold-hooped grin",
+   "grin gone, eye like flint",
+   "eye round above dropped jaw"
+  ],
+  "ears": ""
  },
  {
   "id": "throwing-1",

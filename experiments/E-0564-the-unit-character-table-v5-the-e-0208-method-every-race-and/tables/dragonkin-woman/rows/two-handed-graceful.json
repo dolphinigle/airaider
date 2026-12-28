@@ -76,9 +76,9 @@
   "group": "two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style)",
   "id": "two-handed-graceful-3",
-  "name": "Dragonkin mountain-pass guide",
+  "name": "Dragonkin standing-stone rune knight",
   "archetypeFamily": "tough survivor",
-  "twist": "A hardy, dry-humoured dragonkin mountain guide who keeps wolves and bandits off the pass with her longsword.",
+  "twist": "A dry-humoured dragonkin rune knight who copied her glowing runes from mountain standing stones and admits she cannot read them all.",
   "personality": "hardy, dry-humoured, watchful, dependable",
   "expression": "a wry half-smile and alert, narrowed eyes",
   "face": "a lean, adult, square-jawed face with weathered tan skin, alert yellow slit-pupilled eyes, thick straight brows, a strong slightly broad nose and wind-chapped lips; uneven brown hair roughly hacked off at the shoulders; short, thick grey horns curving back, their surface rough like stone",
@@ -87,24 +87,24 @@
   "mark": "",
   "heightCm": 174,
   "clothingFamily": "skintight",
-  "clothingSubtype": "patched arming wraps",
-  "clothes": "worn-grey cloth arming wraps bound close from neck to hips and patched in lichen yellow, one full dried-rose leather sleeve strapped across the chest, the other arm bare from the shoulder, close grey hose bound at the knees with lichen-yellow cords, a narrow dried-rose belt, sturdy laced climbing boots",
+  "clothingSubtype": "arming wraps with one rune-painted leather sleeve",
+  "clothes": "worn-grey cloth arming wraps bound close from neck to hips, one full dried-rose leather sleeve strapped across the chest with rough lichen-green runes glowing down its length, the other arm bare from the shoulder and painted with uneven glowing runes, one plain grey steel shoulder plate, close grey hose bound at the knees, a narrow dried-rose belt, sturdy laced climbing boots",
   "palette": [
    [
-    "worn grey",
+    "stone grey",
     "#85827e"
    ],
    [
-    "lichen yellow",
-    "#b9b04e"
+    "lichen glow",
+    "#c6e04a"
    ],
    [
     "dried rose",
     "#8c4a52"
    ]
   ],
-  "kit": "a plain, well-used two-handed longsword with a long narrow blade, its tip reground short and sharp, a simple straight guard and a worn leather grip",
-  "variant": "reground longsword",
+  "kit": "a plain two-handed longsword with a long narrow blade, rough hand-cut runes glowing lichen-green along it",
+  "variant": "hand-runed longsword",
   "work": "Survival: hunts mountain game and cures the hides for the camp"
  },
  {

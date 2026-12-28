@@ -39,22 +39,23 @@
  },
  {
   "id": "dual-wield-3",
-  "plan": "Twin blades shredding a whirl of pink ribbons",
-  "kind": "movement",
-  "shape": "side swing",
+  "plan": "The demon is falling, so where is her applause?",
+  "kind": "attitude",
+  "shape": "power stance",
   "low": false,
   "eyes": "viewer",
-  "pose": "She slashes both butterfly blades sideways through a whirl of pink ribbons, smirking smugly, her face turned to the viewer, eyes on the viewer.",
-  "place": "On a warm feast night, in an open tavern courtyard under strings of lanterns.",
-  "out": "a stiff brocade-pink sleeveless bodice woven with butterflies, high-collared and closed with mint-jade knots, close-fitting full-length maroon trousers embroidered with pink flowers, a mint-jade sash, jade wrist cuffs, maroon ankle boots",
-  "kit": "two short, broad butterfly blades with brass knuckle guards",
-  "look": "fair skin, black hair in two braided loops tied with pink ribbons, side-swept fringe, upturned brown eyes lined in deep red, jade drop earrings",
+  "pose": "She flings her glowing sabres wide as a giant demon topples behind her, smirking at the viewer for applause.",
+  "place": "On a festival night, in an old Chinese street hung with red lanterns.",
+  "out": "a stiff maroon brocade halter bodice laced tight at both sides, close-fitting maroon trousers with pink flowers, a hot-pink silk blindfold pushed up on the forehead, gilded demon horns on the belt, jade cuffs, pink ankle boots",
+  "kit": "two broad butterfly sabres, brass knuckle guards, mint-glowing edges",
+  "look": "fair skin, black hair in two braided loops with pink ribbons and side-swept fringe, brown upturned eyes, glossy rose lips, jade earrings, glowing mint-jade arm tattoos",
   "faces": [
-   "inspecting nails, eyes checking who's watching",
-   "tongue out, one eyelid pulled down",
-   "nose scrunched, stamping, eyes squeezed shut",
-   "smile stiff, one eye twitching"
-  ]
+   "bored, chin in the air",
+   "a smug, curled-lip smirk",
+   "a spoiled, stamping pout",
+   "outraged, glossy mouth open"
+  ],
+  "ears": ""
  },
  {
   "id": "fae-4",
