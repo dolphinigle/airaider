@@ -6442,3 +6442,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3242. **The Savanna is like A, but the river is not in the middle: the road must not seem to lead into it. Hills A is good (2026-12-28, the designer).** "savanna doe something like A but dont have the river gob smack in the middle, it looks like the road is leading to the river which is wrong. A is good for hills."
 
 3243. **The Waterside gets an entirely new concept, a gorgeous one, with islands (2026-12-28, the designer).** "seaside should look gorgeous but this one isnt, redo the entire concept. have things like islands etc." So its first concept picture no longer binds it.
+
+3246. **The increase-tier pictures: the Inn, Embassy, Captive Market and Gate accepted, all the others ordered (2026-12-28).** "looks good. make it more even male:famel though" / "ok do the rest then." The Captive Market's captives are half men, half women (its traders and buyers mixed too), and the other 41 buildings are drawn (E-0709 round 8), many with their own icon row under point 3239; shown, not yet judged.
