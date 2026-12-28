@@ -106,7 +106,7 @@ Page: https://claude.ai/artifact/8sc2ed97FPHdtT79cC3rNg (slug `3fc0bf03-f429-4bd
 | Plain | 48 | 96, thrown back further, more sparks | 24, small, the foe does not move |
 | Crit | CRIT 96 | CRIT 192, a bigger burst | CRIT 48, a smaller burst |
 
-**Where the mark stands (point 3390):** "close to good"; under the number is out. The page has a switch: **Above** (over the number, over CRIT on a crit) and **Top right** (beside CRIT, over the number's last digit on a plain hit). The designer picks.
+**Where the mark stands (point 3390):** "close to good"; under the number is out. The page has a switch: **Above** (over the number, over CRIT on a crit) and **Top right** (beside CRIT, over the number's last digit on a plain hit). The designer picks. **Then (point 3391):** the top right one lies diagonally, like a stamp on the number's corner: tilted 23 degrees, covering a corner of the last digit, never CRIT. The page opens on it.
 
 ## Where it stands (2026-12-28)
 
