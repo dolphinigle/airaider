@@ -660,6 +660,18 @@ All on Codex, free.
 - **Taiga U (`new-taiga-rt1`) and V (`new-taiga-st2`):** T's front cut out and laid over the land of R and of S, whose hidden part was painted in free (`behind-taiga-*`). Strip 710 to 775.
 - **The page:** the old Taiga (rounds 20 to 31) is off it, the finished lands' stills are 2,332 wide: 260 of the 268 MB it may hold.
 
+### Round 77: Hills and Tundra seasons at full size; the picked Taiga U through the year (point 3561)
+
+- **Paid: 12 pictures, $0.86,** none lost: `paid-{hills,tundra}-{spring,autumn,winter}-{whole,front}`, attached: the accepted draft, then the full-size picture. About $12.91 of the $80 is left. In the scene: `HLS HLA HLW` (step 0c), `TUS TUA TUW` (step 0b, `LOW=779`). 61 fps, no fault left at either end of the camera.
+- **New small tools, all free:**
+  - `icewater.py`: the fjord's living water only where the season's sea is open (spring 32%, autumn 57%, winter none); `darker` in `LANDS`: the seasons' darker water.
+  - `rockown.py`: the painting's own rock under the path (the trench cover had smeared the Tundra's ice wedge, in summer too; round 76's Desert mend made a tool).
+  - `noghost.py`: outlines of the ice spires left on the hidden ground, seen as thin wires beside them when the camera moves.
+  - `snowfar.py`: summer green on winter hills that only show when the camera moves.
+- **Taiga U's seasons, 7 free drafts, waiting for the designer:** `uuseason-spring3`, `autumn2`, `winter1`; attached: U. Birches bare 6 to 8 of 10, near and in the valley; edges 0 px; plants .6 at most.
+  - Turned down: `spring1`, `autumn1` (the valley's small birches only changed colour; "no round leafy crown is left anywhere" mended it), `spring2`, `autumn3` (bushes over .6 on the near ground).
+- The page is at about 267 of 268 MB: the older Taiga L has to leave it when U is at full size.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.
