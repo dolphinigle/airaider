@@ -6466,3 +6466,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3256. **The Savanna's front curves even more at the road, like the Waterside's (2026-12-28, the designer).** "savanna, the road part should curve even more. like the seaside one is excellent."
 
 3257. **The Waterside's front (draft G) is excellent: the bar for every land's front (2026-12-28, the designer).** The same words as point 3256.
+
+3259. **v6: epithets are RARE, because the first of each kind in a game fires an event (2026-12-28, the designer; FT-159, FT-150, E-0712).** "i think epithet should be next" / "create an artifact first for this. the concept of epithet is that they should be RARE, because the first time you get them, i tspawns an event." Claude's first list (74 conditions, many of them counters) was not rare enough. *Claude's reading, on the page and not yet answered:* a deed is a moment, never a counter; about 10 epithet events a game.
