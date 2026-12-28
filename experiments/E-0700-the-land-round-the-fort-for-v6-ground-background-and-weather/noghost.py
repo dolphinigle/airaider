@@ -1,0 +1,7 @@
+"""python3 noghost.py <page folder> <season prefix> ... [to=480]   a one-ground land: the outlines of tall cut-outs left on the hidden ground behind them are wiped (they peeked out as thin wires beside the Tundra's ice spires, round 77); only where a cut-out covers the ground, down to <to>"""
+import sys, numpy as np; from PIL import Image; from scipy import ndimage as N
+O, *A = sys.argv[1:]; to = round(float(next((a[3:] for a in A if a.startswith('to=')), 480))*3840/2332); Z = 8
+for p in [a for a in A if '=' not in a]:
+    f = f'{O}/sky/tg-{p}plane.webp'; F = np.asarray(Image.open(f).convert('RGBA')).copy(); P = F[:to].astype('float32'); H = np.asarray(Image.open(f'{O}/sky/tg-{p}stand.webp').convert('RGBA'))[:to, :, 3] > 40; G = np.where(P[..., 3] > 200, P[..., :3].mean(-1), 230)
+    d = N.grey_closing(G, (21, 21))-G; bad = N.binary_dilation((d > 12) & H, iterations=4) & N.binary_dilation(H, iterations=3); ix = N.distance_transform_edt(bad | (P[..., 3] < 200), return_distances=False, return_indices=True); C = P[..., :3][ix[0], ix[1]]; C = N.gaussian_filter(C, (Z, Z, 0)); k = np.clip(N.gaussian_filter(bad.astype('float32'), 1.5)*1.6, 0, 1)*(P[..., 3] > 200); F[:to, :, :3] = (P[..., :3]*(1-k[..., None])+C*k[..., None]).clip(0, 255); Image.fromarray(F).save(f, quality=94, method=4)
+    g = F[:to, :, :3].mean(-1); print(p, 'outlines on the hidden ground', int(((d > 30) & H).sum()), '->', int(((N.grey_closing(np.where(P[..., 3] > 200, g, 230), (15, 15))-g > 30) & H).sum()))
