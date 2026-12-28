@@ -721,11 +721,11 @@
   "concept": "Hunk (Body types)"
  },
  {
-  "id": "body-muscular",
+  "id": "body-muscular-man",
   "group": "Body types",
-  "name": "Muscular",
+  "name": "Muscular man",
   "artConcept": "the whole figure of a grown man, head to feet, enormously muscular, a thick neck and huge arms, both arms raised and flexed, bare-chested in blue trousers",
-  "concept": "Muscular (Body types)"
+  "concept": "Muscular man (Body types)"
  },
  {
   "id": "body-beefy",
@@ -798,11 +798,18 @@
   "concept": "Voluptuous (Body types)"
  },
  {
-  "id": "body-athletic",
+  "id": "body-toned",
   "group": "Body types",
-  "name": "Athletic",
-  "artConcept": "the whole figure of a grown woman, head to feet, toned and sporty, firm shoulders and strong legs, arms folded, in a blue sleeveless top and short trousers",
-  "concept": "Athletic (Body types)"
+  "name": "Toned",
+  "artConcept": "the whole figure of a grown woman, head to feet, slim and fit with light firm muscle, a flat firm waist and shapely legs, short red hair, one hand on her hip, in a short green top and long brown trousers",
+  "concept": "Toned (Body types)"
+ },
+ {
+  "id": "body-muscular-woman",
+  "group": "Body types",
+  "name": "Muscular woman",
+  "artConcept": "the whole figure of a grown woman, head to feet, strong and very muscular, broad shoulders, thick muscled arms, hard carved stomach muscles and powerful thighs, short black hair, both arms raised and flexed, in a blue sleeveless short top and long dark trousers",
+  "concept": "Muscular woman (Body types)"
  },
  {
   "id": "body-thick",
