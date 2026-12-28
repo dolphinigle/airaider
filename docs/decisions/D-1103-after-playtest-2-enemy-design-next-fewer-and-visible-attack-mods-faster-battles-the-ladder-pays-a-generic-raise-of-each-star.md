@@ -6579,3 +6579,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3311. **The Desert is good; it gets an oasis on the near land at the right, where the trees grow, leading to the river; the left has only desert bushes, as it has no water; and cactus. Redrawn, not edited (2026-12-28, the designer).** "desert is good now, but pls add oasis at the near land where the trees grow, e.g., on the right, leading to that river thing. the left should just have desert bushes since no water" "also missing the classic desert thing... cactus" "redo, dont edit"
 
 3312. **After Early Access (v7): merc backstories and their own quests (2026-12-28, the designer; FT-045).** "add todo AFTER early access: merc backstory / quests". It joins the personal quests already on the list, and moves them: they were for "after 1.0", now after Early Access.
+
+3314. **The Roster is accepted: the corrected painting for the look, the mock for how it works** (2026-12-28, the designer, on E-0715 "1, corrected"). Verbatim: "yes looks good. save and record it." Pictures and notes: [concept-art.md](../design/concept-art.md), "The Roster".

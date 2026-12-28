@@ -65,6 +65,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | **Screens: the journal with the map and all collections (1 painted sample, 13 pages of its mock as the UI guide)** | `screens/journal-1-portraits.jpg` (the look); `journal-guide/*.jpg` (the layout) | pt 3251 (pts 3215-3245) | [E-0708](../../experiments/E-0708-the-map-screen-for-v6-the-world-map-in-the-bestiary-to-look-/README.md) | [The journal](https://claude.ai/artifact/KYVw9NSgvai5SxcS8qM4qX): painted, and every page to click |
 | **Screens: the Inventory, and using an item (9 pictures of its mock as the UI guide, nothing painted)** | `inventory-guide/*.jpg` | pt 3272 (pts 3253, 3262) | [E-0711](../../experiments/E-0711-the-inventory-for-v6-a-playable-mock-of-the-page-and-of-ever/README.md) | [The Inventory](https://claude.ai/artifact/NhvY6Q4g8itnjWxUZUnokz): every item to try |
 | **Screens: dragging a unit (7 pictures of its mock as the UI guide, nothing painted)** | `drag-guide/*.jpg` | pt 3286 (pt 3284) | [E-0713](../../experiments/E-0713-dragging-a-unit-for-v6-a-playable-mock-of-the-person-in-hand/README.md) | [Dragging a unit](https://claude.ai/artifact/EQ1r8Bji5pzbbfsJBkVULj): try it |
+| **Screens: the Roster (the painting for the look, 8 pictures of its mock as the UI guide)** | `roster-guide/*.jpg` | pt 3314 (pts 3294, 3298, 3299, 3300, 3306, 3313) | [E-0715](../../experiments/E-0715-the-roster-for-v6-everybody-mercs-and-thralls-on-one-screen-/README.md) | [Roster concept art](https://claude.ai/artifact/6qdnmeSyxj86tiAszExeYQ): the painting and the mock |
 | **Screens: the title screen (1); a new company (7) and its opening story (1)** | `screens/title.jpg`, `screens/start-1..8-*.jpg` | pt 2954 (pts 2928, 2941, 2943, 2946, 2952) | [E-0694](../../experiments/E-0694-starting-a-new-company-the-first-concept-pictures-the-artist/README.md), `prompts/*.txt` | [Starting a new company](https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX), with creating from scratch to click |
 | Art on paper: the line drawings behind the facts (always woodcuts, pt 2516; 11 early ones, 810 to draw) | `paper/*`, `paper/drawings/` | pts 2472, 2476 | E-0663; [art-on-paper.md](art-on-paper.md) | the same page |
 
@@ -604,6 +605,22 @@ Accepted (point 3272; E-0711). The working mock is the guide, for the page and f
   - Item names in plain words ("Risky star", "Forget a skill", "Cooking book"); no answer on them yet.
 - **The orbs' icons:** blue with two arrows for reroll, golden with a plus for exalt (E-0670 `orb-0-0`, `orb-0-1`; accepted, point 3279), here and on the relic page's two buttons. To draw some day: an icon for each half star of an item (FT-151).
 - *In the mock only:* the stock, the odds and some training numbers; the lines above the screen (each item ready to use, luck).
+
+### The Roster: notes for the v6 implementor
+
+![The Roster](../img/concept-art/roster-guide/01-painted.jpg)
+
+Accepted (point 3314; E-0715). **The painting is the look, the clickable mock is how it works and what is on it** ([both on one page](https://claude.ai/artifact/6qdnmeSyxj86tiAszExeYQ); eight pictures of the mock: `roster-guide/`; code in [E-0715](../../experiments/E-0715-the-roster-for-v6-everybody-mercs-and-thralls-on-one-screen-/README.md) `mock/play/`). Where the two differ in a fact, the mock is right: a painting's small numbers and trait pictures are not to be copied.
+
+- **Everybody in the company, mercs and thralls together, up to 50; captives have a screen of their own** (pt 3294).
+- **Statistics at a glance** (pt 3298): a row a person, ten on the screen, the list scrolls. On each: carved strip (rank's colour; laurel merc, chain thrall), face with the level as a number in a circle, name, race and gender as signs, workplace with its picture ("No job" in red), five attributes, every skill with its number and stars, traits as pictures, Morale or Terror, relic; a bandaged heart when hurt.
+- **Every fact stands in the same column on every row** (pt 3313): the traits begin at one line, whether somebody has four skills or seven.
+- **A skill at its cap is red** (pt 3299), and red means nothing else on a row but "No job"; low attributes are brown *(Claude's)*.
+- **At the right the highlighted person** (pt 3298): the splash whole, 3:4; level, name, stars, race and gender over its foot on a dark see-through band, so nothing hides the picture (pt 3313). *Claude's:* the workplace in the band too, a carved strip beside the splash.
+- **On that card a skill and an attribute are the own value and the bonus: 11+3**, on the rows the sum (pt 3300). *Claude's:* green up, brown down; the attribute's own value is the one born with, the bonus is traits, relic and injuries.
+- **The bar over the rows is the unit picker's** (pt 3300): the same icon filters and one sort button. *Claude's:* it also sorts by workplace; a funnel beside it shows one trait, race or gender.
+- A press on a row highlights it, on the splash shows it large, "Open" goes to the unit's page; the arrow keys go up and down *(Claude's)*.
+- *In the mock only:* the relics' pictures and the workplaces are made up. The painting's strips, paper and frame are its own drawing; the game uses the pieces it has (`merc/strips/`, icons, splashes).
 
 ### Dragging a unit: notes for the v6 implementor
 
