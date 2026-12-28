@@ -60,7 +60,7 @@ From the mock (`mock/facts.cjs` shoots it), the painted Roster, Anselm's splash 
 
 Accepted: "yes they look fine. save and record." Pictures: `docs/img/concept-art/teaching-guide/` (`mock/guide.json` shoots the mock's eight); notes: concept-art.md "The teaching screen". A first picture that began from a composition was "really not functional"; the list of what the player wants led to a mock that was right in its idea at once.
 
-## Lessons in the week's report (points 3386, 3438): round 2 waits for the designer
+## Lessons in the week's report (points 3386, 3438): accepted (point 3443)
 
 On the accepted report of week 57: a group of its own in the right column, under the captives, with its own thin divider (an open book). Round 1 (`week-1`) showed two finished lessons, wider: "yes looks fine", and "also indicate if their training still continue or if they finished". Round 2 (`week-2`), *Claude's* layout: all lessons, at most four, one row, each 128 px wide.
 
@@ -75,4 +75,4 @@ On the accepted report of week 57: a group of its own in the right column, under
 
 ## Next
 
-The designer's word on it; then over `screens/week-2-thrall-company.jpg` with a line in concept-art.md "The end-of-week screen (2)".
+Nothing. Accepted (point 3443): "yes its good. save and record"; saved over `docs/img/concept-art/screens/week-2-thrall-company.jpg`, notes in concept-art.md "The end-of-week screen (2)".

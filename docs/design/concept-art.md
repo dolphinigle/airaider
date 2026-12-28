@@ -355,6 +355,7 @@ The quest's watched screen with its interface, for v6, accepted as the final con
 - **Middle, fixed places, loose pieces** (pts 2915, 2926): the new levels and one remark; a separator; who only raised a skill beside who is held back; the farm landscape at the bottom. **What does not fit is behind "…and 5 more",** which opens on hover and on click. *Claude's numbers:* four new levels with thralls and three without, two skills, two held back, nine buildings.
 - **Right, the only part that changes its length** (pts 2915, 2921): quest, side quests, captives, goods running out, from the top down. A captive's price or weeks stand beside the face (pt 2944). **Each separator is a piece of its own and belongs to the group under it:** it goes up and down with it and is gone when the group is. The forest strip stands at the bottom if there is room.
 - **A right side too full** (*Claude's* order): first the remark under the goods goes, then the goods down to two with "…and N more", then the quest's remark. Tried in a quiet, a normal and a full week: the working mock, E-0669 `mock/onepaper/` (its look is rougher; only its behaviour counts).
+- **Lessons have a row of their own on the right, under the captives** (pts 3386, 3438, 3443; E-0721), with a separator that has an open book. It shows every lesson in the Training Hall and the Exercise Yard, at most four, and is gone when there is none. Each lesson: the pupil's rarity card, the teacher as a small round face at its lower left corner, the icon of what is learned. **Finished:** a green seal with a tick, "6 ▸ 11" under the card. **Still going:** an hourglass with the weeks left, a bar "9/11" (the level now, the goal), as full as its number. *Claude's:* a captive in training stands here, not beside the captives for sale, and its bar has no number; a pupil is not shown again among the lone skill rises; the row takes 140 px of 941, so the forest strip leaves first. A finished pair goes back to the job it had (pt 3428), so the row asks nothing of the player.
 - **Separators are thin and as long as their column** (pt 2924): 24 to 35 px high at 508 wide, a slender vine with one small thing in its middle. One straight upright vine between the columns, nothing growing out of it.
 - **The title is a scribe's heading** (pt 2934): "Week" with a large red initial W, fine brown pen flourishes and two leaves, the rest and the digits in dark brown round gothic letters, on every report. The digits 0 to 9 are still to be drawn in the same hand (`prompts/title-a.txt`); "Week 25" is `raw/pics/title-a.png`, "Week 57" `title-57.png`.
 - **Next Week is the red carved board of "End the week?"** (pt 2934), no gold plate: `raw/pics/button-a.png`.
@@ -366,14 +367,14 @@ The screen after End Week, for v6, designed from scratch and settled on a clicka
 
 - **Left:** the week's gold, its bars of where it came from and went, no graph (pt 2157); Prestige with the next prize; average Morale, with Terror beside it in a company with thralls, each with the next level it is enough for (pts 2150, 2151, 2159). Prestige, Morale and Terror each have a bar, the week's change and a graph of the last ten weeks.
 - **Middle:** who reached a new level, as big cards with the skills that rose (pt 2155); who only raised a skill, as smaller cards in their own panel (pt 2157); who is held back, with what is missing. Nothing on who is close to a level (pt 2157).
-- **Right:** the quest, only if there was one: its picture, the squad with an MVP tag, an injured merc in a red frame with the weeks, the gold and prize; "Lost" is marked, a win is not (pts 2160, 2162, 2164); the side quests done, what was given and the gold for it (pt 2160); in a company with thralls, Control against Defiance with their changes (pt 2153) and the captives in training, at most four, then "..." (pt 2160); the goods running out, with the cause in pictures.
+- **Right:** the quest, only if there was one: its picture, the squad with an MVP tag, an injured merc in a red frame with the weeks, the gold and prize; "Lost" is marked, a win is not (pts 2160, 2162, 2164); the side quests done, what was given and the gold for it (pt 2160); in a company with thralls, Control against Defiance with their changes (pt 2153) and the captives for sale (those in training stand in the lessons' row, pt 3438); the goods running out, with the cause in pictures.
 - **Bottom:** every production building with its good and the week's net, made less used (pt 2160), and Next Week.
 - **Comments:** mercs and thralls speak beside the facts, on the quest too, at most four a week (pts 2146, 2166).
 
 | File | Shows |
 |---|---|
 | `screens/week-1-merc-company.jpg` | **On one big paper (pt 2932).** Week 25: three level-ups, two lone skill rises, one held back by poor beds; a quest won in the snow, two side deals; wood and boots running out. |
-| `screens/week-2-thrall-company.jpg` | **On one big paper, a company with thralls (pt 2944).** Week 57: four level-ups, two lone skill rises, two held back; a quest won with one merc injured, two side quests, Control and Defiance, two captives; ore running out. |
+| `screens/week-2-thrall-company.jpg` | **On one big paper, a company with thralls (pt 2944).** Week 57: four level-ups, two lone skill rises, two held back; a quest won with one merc injured, two side quests, Control and Defiance, a captive for sale, four lessons (two finished, two still going; pt 3443); ore running out. |
 
 In both, the building tiles are rooms seen from the front.
 
@@ -703,7 +704,7 @@ Accepted (point 3424; E-0721). **The painting is the look, the clickable mock is
 - **Captives** have Make a thrall and Win over after their skills.
 - *In the mock only:* recruits' Morale and new thralls' Terror are raised; Terror's level table is partly filled in by eye.
 
-**Still to do:** the end of a lesson as a part of the end of week screen (pt 3386). The buildings' own pages (`screens/building-12`, `-16`) were drawn for v5's one pupil with two trainers; they need the new rule when they are built.
+**What becomes of a lesson is told in the week's report** (pt 3443): "The end-of-week screen (2)". The buildings' own pages (`screens/building-12`, `-16`) were drawn for v5's one pupil with two trainers; they need the new rule when they are built.
 
 ### Dragging a unit: notes for the v6 implementor
 
