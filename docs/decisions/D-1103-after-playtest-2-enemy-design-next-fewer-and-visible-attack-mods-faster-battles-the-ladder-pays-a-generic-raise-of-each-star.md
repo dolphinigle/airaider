@@ -7180,3 +7180,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3606. **The company flag starts with a demo (2026-12-29, the designer; E-0728, FT-143).** "open the todolist for v6. i think B14 is the big one left? the flag?" / "yup do B4. pls create an artifact then demo first". So a page with a few patterns and emblems to put together comes before the lists of about 100 each.
 
 3607. **The Wolfkin envoy: a muscle-hugging harness, short messy hair** (2026-12-29, the designer; E-0725, on point 3604). Verbatim: "almost. his harness should be TIGHT, its weird now because its not tight. redo.", "just say muscle hugging harness", "his hair also should be short", "short and messy". Redrawn from the words as `envoy-tribes-f8`, waiting for the designer.
+
+3611. **The flag's method is workable; its style is to be woodcut (2026-12-29, the designer, on E-0728 round 1).** "good. this is workable then. however, style wise i think you want woodchip to make consistent with the rest of the game? pls demo woodchip styles". So emblems drawn, patterns and cloth by code, all in a woodcut style; four are shown for the pick (round 2).
