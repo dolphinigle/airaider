@@ -1,0 +1,7 @@
+"""python3 page.py <out>: the page, one tab a picture"""
+import os, sys; from PIL import Image
+O = sys.argv[1]; os.makedirs(O, exist_ok=True)
+T = [('shout-1', '1. The shout', 'Send is pressed. The lists slide away, the scene fills the screen, and the squad shouts.'), ('march', '2. The march', 'They walk out of the picture. The notice is stamped SENT.'), ('board', '3. On the map', 'Back on the quest board: the squad walks across the map to its quest. “Call Back” works until the week ends.')]
+for k, *_ in T: Image.open(f'raw/pics/{k}.png').convert('RGB').save(f'{O}/{k}.jpg', quality=93, subsampling=0)
+src = open([d for d in __import__('glob').glob('../E-0699*/page.py')][0]).read(); css = src[src.index('<style>'):src.index('</style>') + 8]; js = src[src.index('<script>'):src.index("</script>") + 9]
+open(O + '/index.html', 'w').write('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Leaving on a Quest</title><meta name="claude:search" content="Leaving on a quest in Fort Misfits, a fantasy management game: concept pictures of the squad shouting, marching off, and walking across the map on the quest board.">' + css + '</head><body><nav>' + ''.join(f'<button data-t="{i}">{t}</button>' for i, (_, t, _) in enumerate(T)) + '</nav>' + ''.join(f'<section><p>{d}</p><img src="{k}.jpg" alt="{t}"></section>' for k, t, d in T) + js + '</body></html>')

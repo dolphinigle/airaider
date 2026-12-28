@@ -32,7 +32,7 @@ RULES = '''Epithets. {A}, one of our people, has just earned a nickname by one r
 rd = lambda p: [json.loads(l) for l in open(p)] if os.path.exists(p) else []
 def put(p, R): open(O + p, 'w').write(''.join(json.dumps(r, ensure_ascii=False) + '\n' for r in R))
 def write(name, *K):
-    K = K or KEYS + NEWS; old = [r for r in rd('table/final/one.jsonl') if 'nickname' in r['row']]
+    K = K or KEYS + NEWS; old = [r for r in rd('table/tiers/taken-out.jsonl') if 'nickname' in r['row']]
     told = 'Older nickname stories, told already, never again:\n' + '\n'.join(f"{c['title']}: {c['text']}" for r in old for c in r['cards'])
     F = rd('table/final/four.jsonl')
     for k in K:
