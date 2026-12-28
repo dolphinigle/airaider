@@ -47,8 +47,9 @@ What it comes to:
 - **Not mentioned on the pages read:** a link to a shop outside Steam; a player's own API key.
 - **EU guidance (the consumer authorities' principles of 21 March 2025, read in law firms' summaries only; guidance, not law):** show the price in real money beside the currency, one currency only, no need to buy more than is wanted, and bought currency that is still unused can be given back within the withdrawal time (14 days). To check with a lawyer before release.
 
-## Open
+## Decided last (point 3479)
 
-1. The packs' sizes: 500, 1,000 and 2,000 for $5, $10 and $20 in the mock are *Claude's*.
-2. A player's own API key (D-1217); which uses of the AI v6 offers (FT-161).
-3. Before release: a lawyer's look at the EU guidance.
+- **Five packs, one rate:** 500, 1,000, 2,000, 4,000 and 10,000 credits for $5, $10, $20, $40 and $100.
+- **No key of the player's own:** the AI is used through our server only.
+- **The models of v6:** gpt-6-luna writes everything; pictures are GPT Image 2.5 Medium or 2.6 High, nothing else (no Low).
+- A lawyer's look at the EU guidance is out of scope: players first.
