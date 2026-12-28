@@ -7045,3 +7045,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3540. **Reading old papers is accepted: the cellar archive, with the fort at sunrise carved into the empty board of a running year** (2026-12-28, the designer; E-0726; points 3504 to 3533). Verbatim: "(3) is good." Asked was: which carving, the press, the goat or the fort.
 
 3541. **The epithet events are written again; their mood is any of glad, proud, fun, celebratory or heart-warming, and never funny or jokey** (2026-12-28, the designer; E-0553, FT-163, on point 3538 and in place of point 3485's tone). Verbatim: "yes the mood is glad, proud, or fun."; "never funny or jokey"; "mood is: glad, proud, fun, celebratory"; "heart-warming"; "(can be ANY of these)". The 30 events of the accepted pilots stay; the other 241 are written again, and 20 random ones go to the designer before anything is drawn.
+
+3542. **The Eastern Empire's mark is the plain white sakura with a cut in each petal; the Dragon Throne's is tried as a mural** (2026-12-28, the designer; E-0725, on point 3539). Verbatim: "eastern empire: (2) is good. dragon throne still not good. i think a dragon MURAL maybe?"
