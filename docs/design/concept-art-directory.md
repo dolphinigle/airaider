@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 1 | 0 | 115 | 13 | 13 | 39 | 181 |
+| 1 | 0 | 115 | 13 | 9 | 43 | 181 |
 
 ## Starting the game
 
@@ -189,8 +189,8 @@
 | Done | A captive's page |  | `merc/unit-page-5-captive.jpg`, `merc/unit-page-6-captive-wolfkin.jpg` |  | Merc.tsx:455 |
 | Done | Roster | Everybody in one list, by any skill, attribute or workplace; mercs and thralls; the highlighted one large at the right | `roster-guide/01-painted.jpg` and 8 more | Accepted (pt 3314, E-0715); the painting for the look, the playable mock for the rest: https://claude.ai/artifact/6qdnmeSyxj86tiAszExeYQ | Roster.tsx:133 |
 | Done | Captive list | Every captive in one list: attributes, skills, traits, training and price; sold, trained first, made a thrall, won over or let go; requests at the foot | `captives-guide/01-list.jpg` and 7 more | Accepted (pt 3459, E-0723); the playable mock is the look and the guide: https://claude.ai/artifact/CEso4sh45ypq6CHB6VDpFw | Roster.tsx:24, Pens.tsx |
-| Later | Relations | Family, friends, rivals, lovers, what they think of each other |  | Left out of the unit page for now. Later, together as one company history (pt 2879) | Relations.tsx:41 |
-| Later | Memories | One unit's own story, entry by entry |  | Later, together as one company history (pt 2879) | Chronicle.tsx:27 |
+| Needs none | Relations | Family, friends, rivals, lovers, what they think of each other |  | Was part of the company history, which the year's papers replace (pt 3462); whether v6 still shows who likes whom is open | Relations.tsx:41 |
+| Needs none | Memories | One unit's own story, entry by entry |  | The year's papers replace it (pt 3462) | Chronicle.tsx:27 |
 | Later | Talk | The AI conversation: the face changes, bubbles, Say or Do; the AI off |  | After v6 is released (pt 3050, FT-154) | chat.tsx:43 |
 | Done | The unit card | The small card with its rarity band, everywhere a unit is shown | `rarity/rarity-card-six-words.jpg`, `rarity/rarity-card-thirteen-tiers.jpg` |  | kit/portrait.tsx:101 |
 | Needs none | The unit's card over another screen | Right-click a face anywhere |  | It opens the unit's page (Claude's reading) | unitcard.tsx:57 |
@@ -198,8 +198,8 @@
 | Needs none | Raising a skill's star | The choice and the moment it happens |  | Needs none: the Inventory plays it (pt 3272) | Merc.tsx:290 |
 | Done | Character: a unit's look, voice and story | Story, voice, portrait and figures, to browse or to edit | `character-guide/01-story.jpg` and 11 more | Accepted (pt 3412, E-0720); the clickable mock is the guide | MercArt.tsx:62, 281 |
 | Done | New art is ready | Old beside new, every picture; keep one | `character-guide/09-old-beside-new.jpg` | Accepted (pt 3412, E-0720) | MercArt.tsx:247 |
-| Later | Chronicle | The company's bigger moments, season by season |  | Later, together as one company history (pt 2879) | Chronicle.tsx:40 |
-| Later | Memorial | Everyone who is gone: who they were, how they went, how long they stayed |  | Later, together as one company history (pt 2879) | Chronicle.tsx:40, Roster.tsx:175 |
+| Needs none | Chronicle | The company's bigger moments, season by season |  | The year's papers replace it, in the same interface (pt 3462, E-0722) | Chronicle.tsx:40 |
+| Needs none | Memorial | Everyone who is gone: who they were, how they went, how long they stayed |  | The year's papers replace it (pt 3462) | Chronicle.tsx:40, Roster.tsx:175 |
 
 ## Opening the unknown
 

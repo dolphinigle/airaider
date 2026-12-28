@@ -154,8 +154,8 @@ D | A thrall's page | | merc/unit-page-3-thrall.jpg, merc/unit-page-4-thrall-wit
 D | A captive's page | | merc/unit-page-5-captive.jpg, merc/unit-page-6-captive-wolfkin.jpg | | Merc.tsx:455
 D | Roster | Everybody in one list, by any skill, attribute or workplace; mercs and thralls; the highlighted one large at the right | roster-guide/*.jpg | Accepted (pt 3314, E-0715); the painting for the look, the playable mock for the rest: https://claude.ai/artifact/6qdnmeSyxj86tiAszExeYQ | Roster.tsx:133
 D | Captive list | Every captive in one list: attributes, skills, traits, training and price; sold, trained first, made a thrall, won over or let go; requests at the foot | captives-guide/*.jpg | Accepted (pt 3459, E-0723); the playable mock is the look and the guide: https://claude.ai/artifact/CEso4sh45ypq6CHB6VDpFw | Roster.tsx:24, Pens.tsx
-L | Relations | Family, friends, rivals, lovers, what they think of each other | | Left out of the unit page for now. Later, together as one company history (pt 2879) | Relations.tsx:41
-L | Memories | One unit's own story, entry by entry | | Later, together as one company history (pt 2879) | Chronicle.tsx:27
+N | Relations | Family, friends, rivals, lovers, what they think of each other | | Was part of the company history, which the year's papers replace (pt 3462); whether v6 still shows who likes whom is open | Relations.tsx:41
+N | Memories | One unit's own story, entry by entry | | The year's papers replace it (pt 3462) | Chronicle.tsx:27
 L | Talk | The AI conversation: the face changes, bubbles, Say or Do; the AI off |  | After v6 is released (pt 3050, FT-154) | chat.tsx:43
 D | The unit card | The small card with its rarity band, everywhere a unit is shown | rarity/rarity-card-*.jpg | | kit/portrait.tsx:101
 N | The unit's card over another screen | Right-click a face anywhere | | It opens the unit's page (Claude's reading) | unitcard.tsx:57
@@ -163,8 +163,8 @@ N | A picture seen whole | A click on a big picture or an event | | The page and
 N | Raising a skill's star | The choice and the moment it happens |  | Needs none: the Inventory plays it (pt 3272) | Merc.tsx:290
 D | Character: a unit's look, voice and story | Story, voice, portrait and figures, to browse or to edit | character-guide/*.jpg | Accepted (pt 3412, E-0720); the clickable mock is the guide | MercArt.tsx:62, 281
 D | New art is ready | Old beside new, every picture; keep one | character-guide/09-old-beside-new.jpg | Accepted (pt 3412, E-0720) | MercArt.tsx:247
-L | Chronicle | The company's bigger moments, season by season | | Later, together as one company history (pt 2879) | Chronicle.tsx:40
-L | Memorial | Everyone who is gone: who they were, how they went, how long they stayed | | Later, together as one company history (pt 2879) | Chronicle.tsx:40, Roster.tsx:175
+N | Chronicle | The company's bigger moments, season by season | | The year's papers replace it, in the same interface (pt 3462, E-0722) | Chronicle.tsx:40
+N | Memorial | Everyone who is gone: who they were, how they went, how long they stayed | | The year's papers replace it (pt 3462) | Chronicle.tsx:40, Roster.tsx:175
 
 ## Opening the unknown
 D | Fortune (tickets waiting) | The unopened recruits, captives, relics and treasure chests; Open 5 | opening/fortune.jpg | Says where each comes from, no level (points 2955 to 2957). Where on the fort it opens from is still open | Unknowns.tsx:26
