@@ -5,15 +5,15 @@ S = 'Hesk Tamsin Maren'.split()
 # week: (the week's event or None, [small news]); a story: (id-variant, {slot: name}, [who stands on the picture], pose of all of them when the list gives none)
 W = [
  (None, [('n0219-1', {}, ['Hesk', 'Odo', 'Gurda'], 'happy'), ('n0450-2', {}, S, 'happy'), ('n0365-4', dict(A='Dagny'), ['Dagny'], ''), ('n0014-2', {}, [], '')]),
- (('e2883-4', dict(A='Greta'), ['Greta'], ''), [('n0017-1', {}, ['Brakk'], 'idle'), ('n0204-4', dict(A='Ama'), ['Ama'], '')]),
- (('e3404-4', {}, ['Odo', 'Dagny'], 'leisure'), [('n0211-2', {}, ['Hesk', 'Tamsin'], 'celebrate'), ('n0032-1', {}, ['Ama'], 'walk'), ('n0393-3', dict(A='Zorai'), ['Zorai'], '')]),
+ (('e0727-3', {}, [], ''), [('n0017-1', {}, ['Brakk'], 'idle'), ('n0204-4', dict(A='Ama'), ['Ama'], '')]),
+ (('e2592-4', {}, [], ''), [('n0211-2', {}, ['Hesk', 'Tamsin'], 'celebrate'), ('n0032-1', {}, ['Ama'], 'walk'), ('n0393-3', dict(A='Zorai'), ['Zorai'], '')]),
  (('e0054-3', {}, [], ''), [('n0055-1', {}, S, 'celebrate'), ('n0143-30', dict(A='Kessa', B='Brakk'), ['Kessa', 'Brakk'], '')]),
- (None, [('n0096-1', {}, ['Hesk', 'Zorai', 'Greta'], 'attack'), ('n0082-1', {}, S, 'attack'), ('n0135-3', dict(A='Gurda'), ['Gurda'], '')]),
+ (None, [('n0096-1', {}, ['Hesk', 'Zorai', 'Greta'], 'celebrate'), ('n0082-1', {}, S, 'idle'), ('n0135-3', dict(A='Gurda'), ['Gurda'], '')]),
  (('e1423-4', dict(A='Gurda'), ['Gurda'], ''), [('n0127-4', {}, ['Odo', 'Lark'], 'leisure'), ('n0474-4', dict(A='Lark'), ['Lark'], ''), ('n0154-1', {}, ['Vorn'], 'work')]),
- (('e4581-3', {}, ['Bram', 'Rusk'], 'surprised'), [('n0006-3', {}, ['Brakk'], 'surprised'), ('n0031-3', dict(A='Rusk', B='Kessa'), ['Rusk', 'Kessa'], ''), ('n0046-1', {}, ['Bram'], 'leisure')]),
+ (('e4581-3', {}, ['Bram', 'Rusk'], 'surprised'), [('n0031-3', dict(A='Rusk', B='Kessa'), ['Rusk', 'Kessa'], ''), ('n0046-1', {}, ['Bram'], 'leisure')]),
  (('e5316-3', dict(A='Bram'), ['Bram'], ''), [('n0350-1', {}, S, 'walk'), ('n0123-3', dict(A='Odo', B='Kessa'), ['Odo', 'Kessa'], ''), ('n0227-1', {}, ['Yuna'], 'idle')]),
- (('e2330-3', dict(A='Rusk'), ['Rusk'], ''), [('n0201-9', {}, ['Lark', 'Greta'], 'talk'), ('n0033-2', {}, ['Greta'], 'surprised')]),
- (('e1941-4', {}, ['Gurda', 'Zorai'], 'rest'), [('n0243-1', {}, ['Hesk'], 'surprised'), ('n0070-3', dict(A='Vorn'), ['Vorn'], '')]),
+ (('e2856-4', {}, [], ''), [('n0201-9', {}, ['Lark', 'Greta'], 'talk'), ('n0033-2', {}, ['Greta'], 'surprised')]),
+ (('e2892-3', {}, [], ''), [('n0243-1', {}, ['Hesk'], 'surprised'), ('n0070-3', dict(A='Vorn'), ['Vorn'], '')]),
  (None, [('marshal', {}, [], ''), ('n0134-2', dict(A='Kessa', B='Odo'), ['Kessa', 'Odo'], ''), ('n0179-8', dict(A='Isolde'), ['Isolde'], '')]),
 ]
 MARSHAL = dict(star=4, title='The Hollow Marshal Falls', text='Hesk, Tamsin and Maren went down into the Necropolis, and beat the Hollow Marshal. He was our first boss.')
