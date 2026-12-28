@@ -49,11 +49,14 @@ A good nickname:
 - fits this kind of person first of all: read the names alone and you would guess who it is
 - takes its picture from the deed or from the skill, whichever gives the better name; it need not hold both
 - is understood at once, and is something people would really shout across a yard
-- suits the gender given
-The two for one skill are different ideas. Over the whole answer use many different words: people, tools, food, animals, weather, sounds, places, habits, insults meant kindly.
+- suits the gender given, and a medieval fantasy world: only things such people could own or have seen
+- is fit for every player: teasing is fine, nothing sexual and no swear words
+The two for one skill are different ideas. Over the whole answer use many different words: people, tools, food, animals, weather, sounds, places, habits, insults meant kindly. Never lean on one word: a title or word that suits this person (Lady, Big, Boss) may come at most ten times in the whole answer.
 
-Answer in this shape and with nothing else: a line "#" and the deed's word, then one line for each of its skills in the order given, starting with the skill's number: 3 First Name|Second Name
+{SHAPE}
 Write the answer straight away. Do not plan, draft or check anything first.'''
+NUM = '--bare' not in A  # --bare: no numbers, an eighth fewer tokens, but one person in five lost a line (t2-opus)
+SYS = SYS.replace('{SHAPE}', '''Answer in this shape and with nothing else: a line "#" and the deed's word, then one line for each of its skills, in the order given, none left out: ''' + ('''starting with the skill's number: 3 First Name|Second Name''' if NUM else '''First Name|Second Name'''))
 def deeds(p): th = ENT[p.split('|')[0]]['thrall']; return [d for d in DEEDS if d[3] == 'b' or d[3] == ('t' if th else 'm')]
 def user(p):
     k, g = p.split('|'); e = ENT[k]; w = {'m': 'man', 'w': 'woman'}[g]
@@ -71,19 +74,28 @@ def ask(p, model):
         if not j.get('is_error'): return j, time.time() - t
         print('AGAIN', p, str(j.get('result'))[:200], flush=True); time.sleep(20)
     raise RuntimeError(p)
+OUT = re.compile(r'\b(bus|train|car|phone|robot|electric|plastic|radio|camera|film|movie|bitch|slut|whore|cunt|fuck\w*|shit\w*|bastard|tits?|boobs?)\b', re.I)
+def worn(names, most=40):
+    """a word that carries too many of one person's names: the whole person is written again"""
+    c = collections.Counter(w for x in names.values() for w in set(x.lower().split()) if len(w) > 3 and w not in ('with', 'that', 'from', 'them', 'this', 'over'))
+    return [(w, n) for w, n in c.most_common(3) if n > most]
+def fits(x): return x.lower() not in ('none', 'n/a') and not OUT.search(x) and 1 <= len(x.split()) <= 4 and len(x) <= 26 and not re.search(r'\d|\||#', x)
 def parse(p, text):
-    got = {}; bad = []; d = None; want = {x[0]: set(i + 1 for i in IDX[x[2]]) for x in deeds(p)}
-    for l in text.splitlines():
-        l = l.strip()
-        if l.startswith('#'): d = l.lstrip('# ').split()[0].strip(':') if l.lstrip('# ') else None; continue
-        m = re.match(r'(\d+)[.):]?\s+(.+?)\s*\|\s*(.+)$', l)
-        if not m or d not in want or int(m[1]) not in want[d]:
-            if l: bad.append(l)
-            continue
-        for i, x in enumerate((m[2], m[3])):
-            x = x.strip(' "“”')
-            if 1 <= len(x.split()) <= 4 and len(x) <= 26 and not re.search(r'\d|\|', x): got[f'{d}/{m[1]}/{i + 1}'] = x
-            else: bad.append(x)
+    """without numbers a deed counts only when it has exactly its lines, so no name can slip to another skill"""
+    got = {}; bad = []; want = {x[0]: [i + 1 for i in IDX[x[2]]] for x in deeds(p)}; blocks = {}; d = None
+    for l in map(str.strip, text.splitlines()):
+        if l.startswith('#'): d = (l.lstrip('# ').split() or [''])[0].strip(':'); blocks[d] = []
+        elif l and d is not None: blocks[d].append(l)
+    for d, w in want.items():
+        L = blocks.get(d, [])
+        if NUM or (L and all(re.match(r'\d+\s', l) for l in L)): L = {int(m[1]): m[2] for m in (re.match(r'(\d+)[.):]?\s+(.+)$', l) for l in L) if m}
+        elif len(L) == len(w): L = dict(zip(w, L))
+        else: bad.append(f'{d}: {len(L)} lines of {len(w)}'); continue
+        for i in w:
+            for n, x in enumerate(L.get(i, '').split('|')[:2]):
+                x = x.strip(' "\u201c\u201d')
+                if x and fits(x): got[f'{d}/{i}/{n + 1}'] = x
+                elif x: bad.append(x)
     return got, bad
 slug = lambda p: re.sub(r'[^a-z0-9]+', '-', p.lower()).strip('-')
 def run(tag, model, people, lanes):
@@ -95,7 +107,7 @@ def run(tag, model, people, lanes):
         with lock:
             f.write_text(json.dumps(dict(person=p, names=got, bad=bad), ensure_ascii=False, indent=0)); (D / f'{slug(p)}.txt').write_text(j['result'])
             with open(D / 'calls.jsonl', 'a') as h: h.write(json.dumps(dict(p=p, model=model, out=u.get('output_tokens'), inp=u.get('input_tokens', 0) + u.get('cache_creation_input_tokens', 0) + u.get('cache_read_input_tokens', 0), usd=j.get('total_cost_usd'), s=round(s), n=len(got), bad=len(bad))) + '\n')
-        print(p, len(got), 'names', len(bad), 'bad', u.get('output_tokens'), 'tokens', round(s), 's', round(j.get('total_cost_usd', 0), 3), flush=True)
+        print('WORN' if worn(got) else 'ok', worn(got), p, len(got), 'names', len(bad), 'bad', u.get('output_tokens'), 'tokens', round(s), 's', round(j.get('total_cost_usd', 0), 3), flush=True)
     with ThreadPoolExecutor(lanes) as ex: list(ex.map(one, people))
 def stats(tag):
     D = RAW / tag; C = [json.loads(l) for l in open(D / 'calls.jsonl')]; n = sum(c['n'] for c in C); usd = sum(c['usd'] for c in C); out = sum(c['out'] for c in C)
