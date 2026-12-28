@@ -25,5 +25,9 @@
   "words": "pls pilot these stories, 5 from each category"
  },
  "table": "table/tiers/art-table.json",
- "reader": "2026-12-28: fresh Opus readers read all 129 rows against their stories and rooms and all side by side, twice (tiers4_plan.py read, table/tiers/plan-read.json); 43 rows mended (tiers4_mend.py)"
+ "reader": "2026-12-28: fresh Opus readers read all 129 rows against their stories and rooms and all side by side, twice (tiers4_plan.py read, table/tiers/plan-read.json); 43 rows mended (tiers4_mend.py)",
+ "approved": {
+  "point": 3335,
+  "words": "yup go ahead."
+ }
 }
