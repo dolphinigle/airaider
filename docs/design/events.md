@@ -353,7 +353,7 @@ What surely follows from what the player did or the week brought: a building sta
     - **3★:** large, heavy headline, in colour, with its story; alone beside its picture, or two side by side.
     - **1★ and 2★:** small, four in a row, picture and headline only, thin type (2★ bolder), the picture in brown ink like the paper's filler; its colours come back under the pointer and when opened.
   - **The quest is a story like them, by its difficulty** (easy 1, medium 2, hard 3, nightmare 4): the place, who went, against whom, Won or Lost, who was hurt, what it paid.
-  - **At the foot plain lines:** each side quest and what it paid, and what is no small news: injured, healed, a level reached, a lesson finished. A click opens a card large.
+  - **At the foot the notices** (points 3446, 3470), what is no small news, printed as a paper prints births and marriages: small headings side by side (Side Quests, Injured, Healed, Level Up, Lessons), the names under each, no faces and no icons; a heading with nothing under it is left out. A click on a small story opens it large.
 - **The same page is the company's chronicle** (points 3447, 3464): there is no other company history. Opened at any time it shows the running year so far, and a switch turns to every past year.
 - The pictures and the working page: [concept-art.md](concept-art.md) section 5, [E-0722](../../experiments/E-0722-the-special-edition-for-v6-the-paper-of-the-year-s-first-wee/README.md).
 
