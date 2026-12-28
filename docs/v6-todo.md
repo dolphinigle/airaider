@@ -13,7 +13,6 @@ Every screen of the game is accepted. Left:
 | | What | Where it stands |
 |---|---|---|
 | A1 | **Faction homes:** the nine places shown on the Embassy's screen | in work ([E-0725](../experiments/E-0725-faction-envoys-and-leaders-for-v6-who-they-are-then-their-pi/README.md)) |
-| A2 | **The land around the fort:** the Taiga drawn again; autumn, winter and spring of the Hills, the Tundra and the new Taiga | in work ([E-0700](../experiments/E-0700-the-land-round-the-fort-for-v6-ground-background-and-weather/HOWTO.md)) |
 | A3 | **The key art:** the one big picture of the game | last of all |
 | A4 | **The game's logo:** Fort Misfits | last of all |
 | A5 | **The Steam page's pictures,** made from the key art | last of all |
@@ -26,7 +25,6 @@ Every screen of the game is accepted. Left:
 |---|---|---|---|
 | B1 | **Sprites of the mercs and thralls** | 4,951 sheets, and 510 big pictures of fighting thralls | in work ([E-0710](../experiments/E-0710-the-cast-mended-varied-work-pictures-fewer-bells-the-missing/README.md)) |
 | B2 | **Faction envoys:** a big picture and sprites each | 72, eight a faction | to do, after the homes (A1; FT-135) |
-| B3 | **The lands' seasons at full size:** the Riverlands, Jungle, Savanna and Desert are accepted as concept art; the Hills, Tundra and Taiga follow A2 | 7 lands, three seasons each | waits for the designer's word (a paid drawing; E-0700) |
 | B4 | **The company flag:** patterns and emblems to choose from | about 100 of each | to do: first the two lists (FT-143, [flag-art.md](design/flag-art.md)) |
 | B5 | **Woodcuts behind the buildings' sheets,** two a building | 100 | to do: first the table (FT-141, [woodcuts.md](design/woodcuts.md) section 2) |
 | B6 | **Newspaper pictures:** adverts, small news, large pictures for quiet weeks, each with its line of text | 200, 100 and 50 | to do: first the table (FT-147, woodcuts.md section 4) |
