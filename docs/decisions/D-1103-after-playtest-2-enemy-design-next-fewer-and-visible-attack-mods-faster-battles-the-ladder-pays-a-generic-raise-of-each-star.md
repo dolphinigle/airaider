@@ -7021,3 +7021,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3528. **Old papers: of five stars the middle one is bigger** (2026-12-28, the designer; E-0726). Verbatim: "for five stars, the middle star should be bigger".
 
 3529. **The Jarldom's flag is drawn again: the crossed axes stay, their lines get better** (2026-12-28, the designer; E-0725, on point 3524). Verbatim: "actually we should redo jarldom flag too"; "the lines are not good but the concept is good". *Claude's reading:* both lines are about the Jarldom's flag.
+
+3530. **The faction's icon is drawn alone, without a flag, and put on the flag later; five are drawn from words only, with thick lines** (2026-12-28, the designer; E-0725, on point 3529). Verbatim: "all jarldom ones bad. dont feed the old one, justask it to create new one. same with wolfkin, just ask to recreate. both shoud have thick lines so its easy to view from a distance (tell them). catkin still bad. dragon try a dragon head breathing fire. orc all kinda bad. Btw for icons, the icon is the one you should draw yea? not with the flag? later once we have the icon we can put it on the flag."

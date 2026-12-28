@@ -122,3 +122,8 @@ Two versions each for the Kingdom and the Elven Woods, Codex, $0, one try each, 
 - **Chosen (point 3524):** deer, sakura, sun and wave (`flag-*-2.png`, the left one of each). **Again in `flag-*-3`:** the howling wolf bolder, two ways; four options each for the Bazaar, the Throne (unlike the wolf's head) and the Horde. The bar is now 24 px: one big solid shape, no thin lines.
 - **The Kingdom, `home-kingdom-11.png`, is very good (point 3526).** The Woods, the Empire, the Isles and the Jarldom follow as `home-*-9`: their `-8` prompts with the Kingdom's flag wording and the chosen flag attached as a design only. The Jarldom: four or five small people, its axes painted on the sails, no flags on the ships.
 - **The Jarldom's axes too (point 3529):** the concept stays, `flag-jarldom-3` has four better drawings of it. `home-jarldom-9` still shows the old axes and is painted again after the pick.
+
+## Round 10: the icons alone (point 3530)
+
+- All of `flag-*-3` are out. **`icon-*-1.txt`: only the symbol, solid black on white** (code colours it and sets it on any cloth), no picture attached, "thick enough to recognise from a distance and at 24 pixels". Jarldom, Tribes and Throne four each, Bazaar and Horde six ideas each.
+- The deer, the sakura and the sun and wave still need their icon without the flag.
