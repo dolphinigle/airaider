@@ -1,7 +1,10 @@
 """The page of the fight moments: python3 page.py <out folder>; one tab a picture, newest version of each"""
 import os, sys, re, glob; from PIL import Image
 H = os.path.dirname(os.path.abspath(__file__)); O = sys.argv[1]; os.makedirs(O, exist_ok=True)
-T = [('crit', 'Critical hit', 'A white-hot cut. The stage drops into dusk for an instant, the enemy is thrown off its feet, and the number comes up huge.'),
+T = [('crit', 'Crit 1', 'A white-hot cut. The stage drops into dusk for an instant, the enemy is thrown off its feet, and the number comes up huge.'),
+     ('quiet', 'Crit 2, quiet', 'A slim gold cut, a small star, and the stage keeps its colours.'),
+     ('ink', 'Crit 3, woodcut', 'For a blink the world is a woodcut print, like the paper screens. Only the two fighters keep their colour.'),
+     ('slash', 'Crit 4, Persona style', 'Flat red, black and white, slanted shards, a torn strip with the attacker’s eyes, cut-out letters.'),
      ('weak', 'Weak', 'The Weak tab of the merc’s card springs up over the number, and the blast takes the element’s colour.'),
      ('resist', 'Resisted', 'Dull sparks, a small grey number, and the enemy does not move.'),
      ('break', 'An item breaks a mod', 'The coated blade shatters the enemy’s ghostly shimmer, and it stands there solid.'),
