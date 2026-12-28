@@ -1,0 +1,63 @@
+{
+"orc-man/thrall-firearm-2": {
+"id": "orc-man/thrall-firearm-2",
+"row": {
+"bodyText": "a spare, long-limbed build with neat, firm muscle, straight slim shoulders, a trim flat waist, corded forearms steady enough to hold a rifle still, long lean legs and mossy yellow-green skin"
+},
+"splash": {},
+"sprites": {
+"who": "Orc man, slim and long-limbed with lean, firm muscle, mossy yellow-green skin, mahogany bun and broad beard, short petrol-blue cape, long rifle with brass spyglass",
+"torn": "The shirt is blown open over chest and flat stomach, the cape in tatters"
+},
+"note": ""
+},
+"orc-man/thrall-tailoring-2": {
+"id": "orc-man/thrall-tailoring-2",
+"row": {
+"bodyText": "tall and athletic, with broad square shoulders, a strong neck, a firm, deep chest, a hard flat stomach and powerful, clearly cut forearms, yellow-green skin",
+"clothes": "a bulky heather-brown wool poncho hanging wide over the shoulders and flat stomach to mid-thigh, its ragged fringe uneven and its holes darned in faded moss yarn, loose undyed wool trousers, thick faded-moss felt foot wraps, only the forearms bare"
+},
+"splash": {
+"out": "a worn, bulky heather-brown wool poncho hanging closed over shoulders and flat stomach to mid-thigh, ragged fringe, moss-green darns, loose undyed wool trousers, thick faded-moss felt foot wraps, only the forearms bare"
+},
+"sprites": {
+"who": "Tall, athletic, broad-shouldered orc man with muscular forearms, yellow-green skin, a balding crown, bushy brown side whiskers, a hooked nose and a bulky fringed poncho.",
+"torn": "poncho torn to long fringe over the hard flat stomach, one trouser leg ripped away",
+"celebrate": "He dances with his broad shoulders bouncing, twirling the fringe of his poncho, laughing.",
+"attack": "He throws his whole chest forward, whipping the spindle out on its taut yarn, grinning nastily.",
+"carry": "Spindle dangling from the right hand, left hand scratching his flat stomach"
+},
+"note": ""
+},
+"orc-man/thrall-alchemy-3": {
+"id": "orc-man/thrall-alchemy-3",
+"row": {
+"bodyText": "a towering shipyard worker's build, with wide, heavy shoulders, a full, sculpted chest, a flat stomach of clear hard muscle, big rounded arms and strong, solid thighs, moss-green skin with smudges of black tar on the forearms",
+"face": "a broad, handsome adult orc face with moss-green skin, strong wide cheekbones, a thick neck, a low brow and a broad flat-bridged nose; small blunt tusks; shaggy dark brown hair pulled back in a short low tail with loose strands at the temples, thick dark stubble over the jaw and upper lip; tired amber eyes under drooping lids",
+"clothes": "a snug tar-stained faded-linen loincloth on a knotted pitch-black cord belt with nothing hanging from it, a tar-brown rag tied round his brow as a sweatband; chest, stomach, arms, legs and feet bare"
+},
+"splash": {},
+"sprites": {
+"who": "Tall, athletic orc man with broad shoulders, hard, clear muscle and a flat firm stomach, tar-smudged moss-green skin, shaggy brown hair under a brow rag, dark stubble, blunt tusks.",
+"idle": "He scratches his flat stomach, the long tar ladle hooked over his shoulder, half asleep.",
+"leisure": "He lies propped on his elbows, sailing a little bark boat over his hard stomach, faintly smiling.",
+"attack": "He slams the ladle bowl down far to the right, his whole chest and weight thrown behind it."
+},
+"note": ""
+},
+"orc-man/thrall-survival-5": {
+"id": "orc-man/thrall-survival-5",
+"row": {
+"bodyText": "slim and wiry like a hungry wolf, with tight, hard muscle over a lean chest, a flat ridged stomach, long sinewy arms and long, quick runner's legs, dark swamp-green skin",
+"clothes": "a ragged white-grey wolf-pelt collar over his shoulders, his chest and flat stomach bare, tight torn black-green wool breeches with a plain belt with nothing hanging from it, and battered dried-blood-brown hide boots strapped to the knee"
+},
+"splash": {
+"out": "a ragged white-grey wolf-pelt collar over his shoulders, bare chest and flat bare stomach, tight torn black-green wool breeches, a plain belt, battered dried-blood-brown hide boots strapped to the knee"
+},
+"sprites": {
+"who": "Orc man, slim and wiry with tight, hard muscle and long limbs, dark swamp-green skin, black braided mohawk, savage tusks, white-grey wolf-pelt collar, iron chains, toothed snare trap",
+"surprised": "He scrambles backward on all fours, chest up, eyes round, breeches in ribbons."
+},
+"note": ""
+}
+}

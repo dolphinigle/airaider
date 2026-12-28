@@ -98,7 +98,7 @@
   "personality": "fierce, competitive, proud, tireless",
   "expression": "a hard glare with a challenging, mocking sneer",
   "face": "a sharp, striking adult orc face, bright emerald skin, a lean angular jaw, a short straight nose, slanted black brows, pointed ears, polished white tusks showing in a sneer, intense scarlet eyes, jet-black hair in a short spiky ponytail with loose jagged bangs",
-  "body": "athletic",
+  "body": "muscular",
   "bodyText": "toned, hard muscle, firm shoulders, defined arms and abs, strong thighs, bright emerald skin gleaming with sweat",
   "mark": "",
   "heightCm": 178,
@@ -218,5 +218,49 @@
   "restraint": "A plain rough iron cuff on each ankle, the two separate with no chain between them.",
   "jobPiece": "a newly forged garden spade",
   "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-6",
+  "name": "Orc locksmith thrall",
+  "archetypeFamily": "joker",
+  "twist": "A wisecracking orc locksmith who built half the locks in the camp and politely pretends she cannot open them.",
+  "personality": "witty, clever, good-humoured, relaxed",
+  "expression": "an innocent smile with raised brows and laughing eyes",
+  "face": "a warm, handsome mature orc face with moss-green skin, crinkled lines at the eyes and deep dimpled laugh lines round a wide mouth; full cheeks, a short broad nose and two small neat tusks, pointed ears; thick, curly black hair greying at the temples, bundled into a messy bun on top of the head; lively golden-brown eyes",
+  "body": "mature",
+  "bodyText": "a mature woman's sturdy, busty figure, a full bust, a soft strong waist, wide hips and big capable hands, moss-green skin on the strong bare forearms",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "locksmith's work shirt, bib apron and trousers",
+  "clothes": "a faded mustard linen work shirt with an open collar and sleeves rolled above the elbow, a scratched brown hide bib apron with deep tool pockets, dozens of odd brass and iron keys hanging on rings from the apron belt, loose brown trousers rolled to mid-calf with a patched knee, and sturdy scuffed shoes",
+  "palette": [
+   [
+    "faded mustard",
+    "#c79a35"
+   ],
+   [
+    "workshop brown",
+    "#5f4431"
+   ],
+   [
+    "brass",
+    "#b8924a"
+   ]
+  ],
+  "kit": "a big brass padlock and a slim steel file",
+  "variant": "padlock and file",
+  "work": "Smithing: makes and repairs locks, hinges and keys at the forge",
+  "disposition": "Cheerful survivor",
+  "before": "A master locksmith who built locks for rich merchants",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A hinged collar of rough dark iron sits round her neck, closed at the front by one small plain padlock, with no chain.",
+  "jobPiece": "a brass padlock and a file",
+  "keepsake": "a brass magnifying eyepiece on a narrow band, pushed up on her brow"
  }
 ]

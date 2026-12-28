@@ -5,7 +5,7 @@ date: 2026-12-28
 status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: What is the cheapest way to write the 521,504 offline epithet names that still gives good names?
-verdict: "One Opus call a person, two names a line by number: 521,502 names of the 18 first epithets for 379 people, $107 at the CLI price, about 13,000 tokens a person."
+verdict: "One Opus call a person, two names a line by number: 521,502 names of the 18 first epithets for 379 people, $107 at the CLI price, about 13,000 tokens a person. The 68 newer deeds, no skill: 51,160 names, $21."
 decisions: [D-1103]       # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -47,6 +47,11 @@ What makes it cheap:
 - **Still a little worn:** "your" 48 times for the hero worshipper and the envious one (men), "love" 41 for the casanova (women).
 - The designer has seen 20 by chance and has not judged them.
 
-## Next
+## The 68 newer deeds (2026-12-29)
 
-The list was opened again after this run (D-1103 point 3328, E-0718): each new epithet needs its names, the same way, with `names.py` and only the new deeds in `DEEDS`.
+The designer: "yup go ahead. same thing, do it the cheap way". Each of these happens once a game, so there are two names a deed and person and none a skill: about 51,000 in place of 2.3 million. `more.py`, one call a person, 134 names, about 17 seconds.
+
+- **Pilot of the same six people:** the first wording gave 510 different names of 804, as people shared the deed's obvious name ("Slow Candle" five times). Now the first name is about the deed and the second about this very person doing it: 642 different, and the person shows ("Nap Guard", "Do Rest, Dears", "Nobody to Hide Behind"). About $0.05 a person, so $20 at the CLI price for all.
+- **The whole run (the designer: "go", point 3622):** all 379 people, 51,160 names, 21,493 different, none missing; 9 minutes, $20.65 at the CLI price. `final/mercs-once.json` (315 people) and `final/thralls-once.json` (64): `{"deeds": [...], "names": {"<archetype>|<m or w>": {"<working name>": "Name|Name"}}}`.
+- **Taken out and written again:** 47 names, too suggestive or out of this world; the word list is `mend.txt`, used by `more.py mend TAG`.
+- **Shared on purpose:** the first name of a deed is often the same for many people ("Weed Puller" for 375 of 379). One game shows it at most once.

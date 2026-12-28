@@ -4,7 +4,7 @@ from body_rows import *
 C=changes(); F={}
 for i,x in C.items():
     it=item(i); r=dict(R[KEY[i]]); r.update(x['row']); r['body']=CH_[i]
-    if CH_[i] in('slender','lean'): r['bulge']='none'; r['lowerGarment']='' if 'lowerGarment' in r else None
+    if CH_[i] in('slender','lean','hunk'): r['bulge']='none'; r['lowerGarment']='' if 'lowerGarment' in r else None
     r={k:v for k,v in r.items() if v is not None}; F[i]=dict(before=R[KEY[i]]['body'],body=CH_[i],row=r,splash={**(get_old(i) or {}),**(x.get('splash') or {})},sprites={**it['sprites'],**(x.get('sprites') or {})},changed={p:sorted((x.get(p) or {})) for p in('row','splash','sprites')},note=x.get('note',''))
 TS=J(ROOT+'/thick-split.json'); L={i:'plump' for i,b in TS.items() if b=='plump'}|{i:'thick' for i in('orc-woman/fire-3','westerner-woman/mining-1')}
 sc=lambda i:(lambda q:sum(map(int,q)) if all(a.isdigit() for a in q) else 0)(open(f'{ROOT}/raw/toned3/{i.replace("/","~")}.txt').readline().split()) if os.path.exists(f'{ROOT}/raw/toned3/{i.replace("/","~")}.txt') else 0
@@ -16,7 +16,7 @@ for i in NAMED: L[i]='muscular'
 for i in AT: L.setdefault(i,'toned')
 RC=r"\b(?:round|full|plump|chubby|fat|puffy|soft)(?:er|ed)?"; FX=[]
 for i,x in F.items():   # the four small faces: no round cheeks on a slim man
-    if x['body'] in('slender','lean') and x['splash'].get('faces'):
+    if x['body'] in('slender','lean','hunk') and x['splash'].get('faces'):
         o=x['splash']['faces']; m=lambda t:re.sub(r"\bjowls?\b","jaw",re.sub(r"^cheeks, ","",re.sub(RC+r" (cheeks?)\b",r"\1",re.sub(r",? ?"+RC+r"-cheeked(?= )","",re.sub(RC+r"-cheeked, ","",t,flags=re.I),flags=re.I),flags=re.I))).strip()
         n=[m(t) for t in o] if isinstance(o,list) else ({k:m(v) for k,v in o.items()} if isinstance(o,dict) else m(o))
         if n!=o: x['splash']['faces']=n; FX.append((i,o,n))

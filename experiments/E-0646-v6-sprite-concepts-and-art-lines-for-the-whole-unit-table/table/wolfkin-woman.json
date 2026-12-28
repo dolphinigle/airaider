@@ -807,15 +807,15 @@
    "blow": "drops the iron rammer onto somebody's toes"
   },
   "art": {
-   "who": "Wolfkin woman, heavy-set and broad with a round belly and thick forearms, rough iron-grey plait, broad dark-grey ears, thick tail, iron paving rammer",
-   "idle": "She leans her belly on the upright rammer, squinting along the ground with one eye, unimpressed.",
+   "who": "Wolfkin woman, rugged and hard-packed with a tight waist, flat stomach, wide sturdy hips, dense powerful thighs and firm forearms, rough iron-grey plait, broad dark-grey ears, thick tail, iron paving rammer",
+   "idle": "She leans her hip on the upright rammer, squinting along the ground with one eye, unimpressed.",
    "sad": "She sits hunched over a cracked paving stone in her lap, rubbing the crack with her thumb.",
-   "leisure": "She puffs a stubby clay pipe, one hand on her belly, ears upright, secretly blissful.",
+   "leisure": "She puffs a stubby clay pipe, one hand on her hip, ears upright, secretly blissful.",
    "rest": "She sits on her upturned rammer, tipping gravel out of one boot, grumpy and tired.",
    "talk": "She sticks one boot forward and points down past it, grumbling, eyes rolled upward.",
    "angry": "She wrings her neckerchief hard between both fists, shoulders hunched, teeth bared.",
    "surprised": "She clutches her slipping trousers with both hands, snapped braces flying up, mouth open, speechless.",
-   "torn": "both braces snapped, shirt ripped open across the belly, one trouser knee torn out",
+   "torn": "both braces snapped, shirt ripped open across the stomach, one trouser knee torn out",
    "celebrate": "She thumps her iron rammer down hard, gravel jumping round her boots, one gruff grin escaping.",
    "a": "She stands on an upturned crate, both red signal flags thrust out to her left, scowling.",
    "b": "She stands on the upturned crate, both red signal flags swung across to her right, barking crossly.",
@@ -1327,6 +1327,42 @@
    "windup": "She leans back lazily to the left, the long fork drawn far behind her in both hands.",
    "attack": "She lunges deep to the right, thrusting the two-tined fork out at full stretch, heavy-lidded.",
    "carry": "Fork across shoulders in right hand, pot hanging behind",
+   "swing": "left",
+   "grip": "both hands"
+  }
+ },
+ {
+  "id": "cooking-6",
+  "concept": {
+   "idle": "holds out one saved chocolate on her palm",
+   "sad": "stirs cold chocolate slowly, ears drooping",
+   "leisure": "models a tiny chocolate wolf cub",
+   "rest": "warms both tired hands round her cocoa pot",
+   "talk": "recommends a chocolate, finger hovering over the tray",
+   "angry": "snatches the chocolate tray away, ears back",
+   "surprised": "vanishes in bursting cocoa, dress torn, tray flying",
+   "celebrate": "tosses chocolates in the air for everyone",
+   "work": "whisks chocolate, lifting it in a long ribbon",
+   "walk": "tray balanced on one palm, whisk in apron",
+   "blow": "swings the copper pot two-handed, wincing apologetically"
+  },
+  "art": {
+   "who": "Wolfkin woman, plump and cosy, with fluffy chestnut ears and thick cream-tipped tail, wide rose hair ribbon, rose dress, cocoa-dusted apron, and copper whisk",
+   "idle": "She holds out one saved chocolate on her open palm, smiling lovingly at the viewer.",
+   "sad": "She slowly stirs a pot of cold chocolate, ears and tail drooping.",
+   "leisure": "She shapes a tiny chocolate wolf cub between her fingertips, utterly charmed by it.",
+   "rest": "She sits on a flour sack, warming both hands round her steaming cocoa pot, drowsy.",
+   "talk": "She holds out her tray, one finger hovering over the perfect chocolate, eager to help.",
+   "angry": "She snatches the chocolate tray away behind her shoulder, ears flat, hurt and frowning.",
+   "surprised": "She topples back in a burst of cocoa powder, tray flying, ears and tail bolt upright.",
+   "torn": "the dress skirt ripped up to one thigh, one sleeve torn off, the apron in tatters",
+   "celebrate": "She tosses a whole tray of chocolates into the air, tail wagging, laughing.",
+   "a": "She leans over a small copper pot, whisking the melted chocolate hard, smiling.",
+   "b": "She leans back from the small copper pot, whisk lifted high, trailing a long chocolate ribbon.",
+   "other": "",
+   "windup": "She twists away to the left, the copper pot swung back high in both hands, worried.",
+   "attack": "She swings the copper pot out to the right with both hands, wincing in apology.",
+   "carry": "Chocolate tray balanced high on the right palm",
    "swing": "left",
    "grip": "both hands"
   }
@@ -3363,8 +3399,8 @@
    "blow": "drops her whole weight belly-first onto the foe"
   },
   "art": {
-   "who": "Wolfkin woman, heavy-set and soft with broad shoulders and a round belly, deep brown skin, a low puff of black curls and a sky-blue wrestling suit.",
-   "idle": "She cradles her padded staff across her round belly in both arms, smiling kindly.",
+   "who": "Wolfkin woman, thick-thighed and wide-hipped with strong shoulders, a clear waist and a flat stomach, deep brown skin, a low puff of black curls and a sky-blue wrestling suit.",
+   "idle": "She cradles her padded staff across her waist in both arms, smiling kindly.",
    "sad": "She squeezes the burst pad of her upright staff, watching the stuffing fall out, sorrowful.",
    "leisure": "She rolls a sleepy, curled-up hedgehog gently between her big palms, enchanted.",
    "rest": "She sits with her legs spread around a huge steamed pudding, eating it happily by the handful.",
@@ -3377,7 +3413,7 @@
    "b": "She leans over and lowers the recruit backward almost to the ground on both arms, smiling softly.",
    "other": "recruit woman",
    "windup": "She rears up tall on her toes, leaning back, staff held high overhead in both hands, cheeks puffed.",
-   "attack": "She throws herself belly-first through the air to the right, staff held out ahead in both hands.",
+   "attack": "She throws herself chest-first through the air to the right, staff held out ahead in both hands.",
    "carry": "Staff under right arm, left hand on shoulder guard",
    "swing": "none",
    "grip": "both hands"
@@ -5137,8 +5173,8 @@
    "surprised": "She hugs her slipping breastplate to her chest with both arms, knees bent, brows raised.",
    "torn": "breastplate straps snapped, one banded sleeve and one thigh guard broken off",
    "celebrate": "She bangs one gauntlet against her breastplate, chin up, with a short satisfied nod.",
-   "a": "She draws her long pike back at the hip, its spike level with a small iron ring on top of a post, expressionless.",
-   "b": "She thrusts at full stretch, the spike clean through the small iron ring on its post, coldly satisfied.",
+   "a": "She draws her long pike back at the hip, its spike level with a small hanging ring, expressionless.",
+   "b": "She thrusts at full stretch, the spike clean through the small hanging ring, coldly satisfied.",
    "other": "",
    "windup": "She twists back to the left, pike drawn far behind her in one hand, eyes cold.",
    "attack": "She shoots the pike out to the right one-handed in a deep lunge, coldly focused.",
@@ -9627,11 +9663,11 @@
    "blow": "barges belly-first behind the dented breastplate"
   },
   "art": {
-   "who": "Wolfkin woman, heavy-set and strong with a round belly, grey-streaked brown hair in a messy topknot, grizzled ears and thick tail, dented steel breastplate.",
+   "who": "Wolfkin woman, solid and strong with a firm waist, wide hips and dense, powerful thighs, grey-streaked brown hair in a messy topknot, grizzled ears and thick tail, dented steel breastplate.",
    "idle": "She props the dented breastplate on her hip and flicks its wobbly rivet, scowling sourly.",
    "sad": "She sits slumped inside the big empty breastplate, sunk in up to her chin, ears drooping.",
    "leisure": "She pops a pickled egg into her mouth from the jar in her arm, almost smiling.",
-   "rest": "She snores on her back with knees drawn up, the breastplate over her belly like a shell.",
+   "rest": "She snores on her back with knees drawn up, the breastplate over her stomach like a shell.",
    "talk": "She stands holding one bent rivet up at arm's length, grumbling about it with deep disgust.",
    "angry": "She holds the breastplate up to her face and yells into it, ears flat, furious.",
    "surprised": "She ducks behind the breastplate, clutching up her torn trousers, snapped braces flying, brows shot up.",
@@ -9640,9 +9676,9 @@
    "a": "She lifts a small hammer in both chained hands above a dented breastplate on a stand, scowling.",
    "b": "She raps the small hammer against the dented breastplate on its stand, shoulders hunched, snarling sourly.",
    "other": "",
-   "windup": "She rocks back to the left on one heel, hugging the breastplate to her belly, scowling.",
-   "attack": "She barges to the right belly-first behind the breastplate, both feet off the ground, bellowing.",
-   "carry": "Breastplate hugged to the belly in both arms",
+   "windup": "She rocks back to the left on one heel, hugging the breastplate to her waist, scowling.",
+   "attack": "She barges to the right shoulder-first behind the breastplate, both feet off the ground, bellowing.",
+   "carry": "Breastplate hugged to the waist in both arms",
    "swing": "none",
    "grip": "both hands"
   }
@@ -10041,6 +10077,42 @@
    "carry": "Fish string over right shoulder, left hand on hip",
    "swing": "none",
    "grip": "both hands"
+  }
+ },
+ {
+  "id": "thrall-survival-6",
+  "concept": {
+   "idle": "dangles poached ducks proudly from her chained wrist",
+   "sad": "holds a pine twig to her nose",
+   "leisure": "whittles a duck call and quacks through it",
+   "rest": "gnaws a drumstick, flat on her back",
+   "talk": "swears innocence, ducks hidden behind her back",
+   "angry": "swings her loose chain in circles, snarling",
+   "surprised": "yanked upside down by her own snare, coat ripped",
+   "celebrate": "throws the ducks high and howls",
+   "work": "lunges from the reeds, grabbing a duck's feet",
+   "walk": "ducks slung on a stick over one shoulder",
+   "blow": "cracks her broken chain across with a backhand"
+  },
+  "art": {
+   "who": "Wolfkin woman, mature, rangy and athletic, with a wild russet mane, grizzled wolf ears and bushy tail, and a ragged moss-green coat.",
+   "idle": "She dangles two poached ducks from her chained wrist, other fist on her hip, grinning proudly.",
+   "sad": "She holds a pine twig to her nose with both hands, eyes closed, tail hanging.",
+   "leisure": "She blows hard into a little wooden duck call, whittling knife in hand, ears pricked.",
+   "rest": "She lies on her back, boots propped up on a log, happily gnawing a drumstick.",
+   "talk": "She swears innocence with one hand on her heart, two ducks hidden behind her back.",
+   "angry": "She swings the loose chain on her left wrist in circles, snarling, ears pinned back.",
+   "surprised": "She hangs upside down by one ankle from her own snare, arms flailing, grin frozen.",
+   "torn": "the coat split up the back, one coat sleeve, one trouser leg below the thigh",
+   "celebrate": "She throws two ducks high into the air and howls, head flung back.",
+   "a": "She crouches in a small clump of reeds, hands drawn back, grinning at a sitting duck.",
+   "b": "She lunges out of the reeds and grabs the flapping duck by both feet, grinning.",
+   "other": "",
+   "windup": "She twists away to the left, left arm drawn back high, the broken chain flying behind it.",
+   "attack": "She lunges right with a sweeping left backhand, the broken chain cracking out straight, fangs bared.",
+   "carry": "Ducks on a stick over right shoulder",
+   "swing": "left",
+   "grip": "left hand"
   }
  },
  {
@@ -10815,7 +10887,7 @@
    "blow": "belly-bumps the great shield, flattening them beneath it"
   },
   "art": {
-   "who": "Wolfkin woman, tall, heavy-set and soft with a round belly, deep brown skin, short black curls, huge fluffy black tail, great round oak shield",
+   "who": "Wolfkin woman, tall and steadfast with strong shoulders, a defined waist, flat stomach, full curving hips and grand thick thighs, deep brown skin, short black curls, huge fluffy black tail, great round oak shield",
    "idle": "She shelters a small lit candle behind her great round shield, smiling softly at the flame.",
    "sad": "She holds up a dark, unlit lantern towards the horizon, tail hanging low, quietly lonely.",
    "leisure": "She whittles a tiny wooden lighthouse with a small knife, holding it close, peacefully absorbed.",
@@ -10828,8 +10900,8 @@
    "a": "She holds her great oak shield low beside a crouching comrade, a roped sandbag swinging toward them, watchful.",
    "b": "She heaves the oak shield up over the crouching comrade, the sandbag thudding against it, steadfast.",
    "other": "comrade",
-   "windup": "She leans far back to the left, hugging her great shield upright against her belly, determined.",
-   "attack": "She throws her whole belly into the great shield, slamming it far to the right, fierce.",
+   "windup": "She leans far back to the left, hugging her great shield upright against her chest, determined.",
+   "attack": "She throws her whole weight into the great shield, slamming it far to the right, fierce.",
    "carry": "Mace as walking stick in right hand, shield on back",
    "swing": "left",
    "grip": "both hands"

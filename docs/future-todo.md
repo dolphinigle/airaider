@@ -1198,13 +1198,13 @@ The designer: "pls add todo to draw the woodchips too"; "for the background ones
 
 ## FT-143 — v6: the company's flag
 
-**Status:** to design, v6 · **Reported:** 2026-12-26 (D-1103 point 2812) · **Choosing it** is part of the new company: [design/new-company.md](design/new-company.md)
+**Status:** designed and drawn (D-1103 points 3623, 3624), to build in v6 · **Reported:** 2026-12-26 (D-1103 point 2812) · **Choosing it** is part of the new company: [design/new-company.md](design/new-company.md)
 
 The designer, on the middle of the building tree: "just put our FLAG there or something" / "(flag is a v6 todo)".
 
-- **Until then:** the test flag in `v6/flag/`, and how to put it on things: [design/flag-art.md](design/flag-art.md).
+- **The set and how to build it:** `v6/flag/`, [design/flag-art.md](design/flag-art.md).
 - **Where it goes first:** the middle of the building tree, standing free, no circle round it (E-0685 `prompts/page-tree-2.txt` has a plain red stand-in).
-- **Ruled (point 2902):** a background motif and an emblem, about 100 of each, chosen at the start; the rules are decided (point 2908, [design/new-company.md](design/new-company.md)). Left: the lists and the drawings.
+- **Ruled (point 2902):** a background motif and an emblem, about 100 of each, chosen at the start; the rules are decided (point 2908, [design/new-company.md](design/new-company.md)). The lists and the drawings are done (point 3623); the player also sets the emblem's size, within limits (point 3624). Left: the Godot picker and the cloth's shader.
 
 **Asked for the fort too, the same day (D-1103 point 2817).** "can you make it so it shows the company flag once we get to making it? so just make it a flagpole or something"; "and add this to v6 todo: company flag".
 
@@ -1347,7 +1347,7 @@ The designer, verbatim: "talking with a unit is for after v6 is released so just
 
 PeriTune's works from March 2026 on may go in a paid game if the files cannot be taken out directly ([terms](https://peritune.com/about/)). Godot can encrypt its package. Then the 22 works E-0489 held back and the newer *Emperor's Capital* and *Snowy Stroll* are free to add; *Relentless* is a full battle piece.
 
-**Now a must (D-1103 point 3608):** the designer picked *Relentless* (soldiers' raid), *Gilded Bazaar* (Catfolk Bazaar) and *Emperor's Capital* (the fort in spring), so the released game must be an encrypted Godot package. The catalogue marks such pieces `encrypted-game-only`.
+**Not worth encrypting for (the designer, D-1103 point 3609: "thats annoying"):** no such piece is used. Only if the released game is encrypted anyway.
 
 ## FT-156: an event when Prestige first reaches rung 6: raids may soon begin
 
@@ -1373,7 +1373,7 @@ The designer: "we are adding a new biome: Wasteland." What a land has in v6, to 
 
 ## FT-159: v6: design the epithets
 
-**Status:** designed, FINAL at 106, which are also the hard achievements (points 3328, 3371, 3376; [epithets.md](design/epithets.md), E-0718); left: the offline names of the 68 newer deeds (the first 18's 521,502 are written: E-0714 `final/`); the events are another session's (FT-150) ([E-0712](../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md)), v6 · **Reported:** 2026-12-28
+**Status:** designed, FINAL at 106, which are also the hard achievements (points 3328, 3371, 3376; [epithets.md](design/epithets.md), E-0718); all the offline names are written (E-0714 `final/`); the events are another session's (FT-150) ([E-0712](../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md)), v6 · **Reported:** 2026-12-28
 
 The designer, verbatim: "add todo for design for v6: epithets".
 

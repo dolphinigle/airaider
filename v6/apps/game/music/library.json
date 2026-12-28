@@ -208,9 +208,13 @@
       "label": "William Hector on OpenGameArt.org",
       "url": "https://opengameart.org/users/william-hector"
     },
-    "Dizzy Crow": {
-      "label": "Dizzy Crow on OpenGameArt.org",
-      "url": "https://opengameart.org/users/dizzy-crow"
+    "Jan125": {
+      "label": "Jan125 on OpenGameArt.org",
+      "url": "https://opengameart.org/users/jan125"
+    },
+    "yd": {
+      "label": "yd on OpenGameArt.org",
+      "url": "https://opengameart.org/users/yd"
     }
   },
   "hold": [
@@ -5076,6 +5080,18 @@
         "autumn"
       ],
       "source_sha256": "4b4fcefb7983ea05fd9c02911e6e774d761282665106979bc369e244e3459a3a"
+    },
+    {
+      "id": "hold-jan125-raeuber",
+      "title": "Raeuber",
+      "artist": "Jan125",
+      "license": "CC BY 4.0",
+      "source": "https://opengameart.org/content/raeuber",
+      "download": "https://opengameart.org/sites/default/files/raeuber.ogg",
+      "source_sha256": "b0fd9aa5df23ef5dda073f1704b9ea16414cea3bcc27bad969def35d94e16de7",
+      "seasons": [
+        "winter"
+      ]
     }
   ],
   "quest": [
@@ -10170,6 +10186,309 @@
         "source_sha256": "b5ead999efef394553fcce4d048edbb7a4642164df89fa507c4a0fb0705d35e1",
         "entry_seconds": 2.95
       }
+    },
+    {
+      "id": "wilderness-eldritch",
+      "terrain": "wilderness",
+      "exploration": {
+        "id": "quest-peritune-glimmering-woods",
+        "title": "Glimmering Woods",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2022/05/25/glimmering_woods/",
+        "download": "https://peritune.com/music/PerituneMaterial_Glimmering_Woods.mp3",
+        "source_sha256": "a53516ffe52719e155c42701e3cc6e8b1f4af2baabb8879af0a3608bade24bc3",
+        "seasons": [
+          "winter"
+        ]
+      },
+      "battle": {
+        "id": "raid-youfulca-dark",
+        "title": "Grotesques Writhing in the Dark",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_dark/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3375&asset=1a13675361c90a4a32193fe4fe8d38c8c5897020b237642f415c695a96949924",
+        "source_sha256": "db24621548f4e54d469af4dcf81da881fcc1c81de0f3bb70ff3ab8fd8679aa0a",
+        "archive_member": "battle-dark_loop/battle-dark_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 11.183854875283446,
+        "clip_seconds": 55.994784580498866,
+        "entry_seconds": 0.0,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】闇に蠢く異形. Selected composer-authored loop body from 11.183855s for 55.994785s; original source retained."
+      }
+    },
+    {
+      "id": "mountains-frozen-north-eldritch",
+      "terrain": "mountains-frozen-north",
+      "exploration": {
+        "id": "quest-vetur-frosti",
+        "title": "Vetur Frosti",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/vetur-frosti/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Vetur_Frosti.mp3",
+        "source_sha256": "e9c89551d2a8c0aab2746d95cd7cc113831def5d61e78784a2e2df7530e1cc66"
+      },
+      "battle": {
+        "id": "raid-youfulca-dark",
+        "title": "Grotesques Writhing in the Dark",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_dark/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3375&asset=1a13675361c90a4a32193fe4fe8d38c8c5897020b237642f415c695a96949924",
+        "source_sha256": "db24621548f4e54d469af4dcf81da881fcc1c81de0f3bb70ff3ab8fd8679aa0a",
+        "archive_member": "battle-dark_loop/battle-dark_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 11.183854875283446,
+        "clip_seconds": 55.994784580498866,
+        "entry_seconds": 0.0,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】闇に蠢く異形. Selected composer-authored loop body from 11.183855s for 55.994785s; original source retained."
+      }
+    },
+    {
+      "id": "caves-undercity-eldritch",
+      "terrain": "caves-undercity",
+      "exploration": {
+        "id": "peritune-complete-labyrinth",
+        "title": "Labyrinth",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2015/11/01/labyrinth/",
+        "download": "https://peritune.com/music/PerituneMaterial_Labyrinth.mp3",
+        "source_sha256": "ae3680982513ea701f2ca53ce0056037ac37e28d91259d9716248cb004d16d91"
+      },
+      "battle": {
+        "id": "raid-youfulca-dark",
+        "title": "Grotesques Writhing in the Dark",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_dark/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3375&asset=1a13675361c90a4a32193fe4fe8d38c8c5897020b237642f415c695a96949924",
+        "source_sha256": "db24621548f4e54d469af4dcf81da881fcc1c81de0f3bb70ff3ab8fd8679aa0a",
+        "archive_member": "battle-dark_loop/battle-dark_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 11.183854875283446,
+        "clip_seconds": 55.994784580498866,
+        "entry_seconds": 0.0,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】闇に蠢く異形. Selected composer-authored loop body from 11.183855s for 55.994785s; original source retained."
+      }
+    },
+    {
+      "id": "waterside-eldritch",
+      "terrain": "waterside",
+      "exploration": {
+        "id": "quest-land-ho",
+        "title": "Land Ho",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/land-ho/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Land_Ho.mp3",
+        "source_sha256": "f7d4c0ecaafd5328a59599710e2f572f12c53142133036b77af1116f13ac538d",
+        "seasons": [
+          "summer"
+        ]
+      },
+      "battle": {
+        "id": "raid-youfulca-dark",
+        "title": "Grotesques Writhing in the Dark",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_dark/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3375&asset=1a13675361c90a4a32193fe4fe8d38c8c5897020b237642f415c695a96949924",
+        "source_sha256": "db24621548f4e54d469af4dcf81da881fcc1c81de0f3bb70ff3ab8fd8679aa0a",
+        "archive_member": "battle-dark_loop/battle-dark_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 11.183854875283446,
+        "clip_seconds": 55.994784580498866,
+        "entry_seconds": 0.0,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】闇に蠢く異形. Selected composer-authored loop body from 11.183855s for 55.994785s; original source retained."
+      }
+    },
+    {
+      "id": "wastes-eldritch",
+      "terrain": "wastes",
+      "exploration": {
+        "id": "peritune-complete-desert",
+        "title": "Desert",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2017/07/19/desert/",
+        "download": "https://peritune.com/music/PerituneMaterial_Desert.mp3",
+        "source_sha256": "2be78b34a9f5a3ce44978d2825f524309eeb271d2caae53bc84f3960dfaa6282"
+      },
+      "battle": {
+        "id": "raid-youfulca-dark",
+        "title": "Grotesques Writhing in the Dark",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_dark/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3375&asset=1a13675361c90a4a32193fe4fe8d38c8c5897020b237642f415c695a96949924",
+        "source_sha256": "db24621548f4e54d469af4dcf81da881fcc1c81de0f3bb70ff3ab8fd8679aa0a",
+        "archive_member": "battle-dark_loop/battle-dark_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 11.183854875283446,
+        "clip_seconds": 55.994784580498866,
+        "entry_seconds": 0.0,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】闇に蠢く異形. Selected composer-authored loop body from 11.183855s for 55.994785s; original source retained."
+      }
+    },
+    {
+      "id": "ruins-eldritch",
+      "terrain": "ruins",
+      "exploration": {
+        "id": "youfulca-dungeon-mysty-valley",
+        "title": "Misty Valley",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/dungeon_mysty-valley/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2952&asset=4bf92e21208a73c5e44e505d3d9ecdbbab6d408b53dbee5672acb0ff95d038c1",
+        "source_sha256": "adb973becd69076d8e13f34b983431d7210f9a1269db96165bb3239db4ab2764",
+        "archive_member": "Mysty-Valley_loop/Mysty-Valley_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 4.783015873015873,
+        "clip_seconds": 114.29598639455783,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ダンジョン】霧隠れの谷. Selected composer-authored loop body from 4.783016s for 114.295986s; original source retained."
+      },
+      "battle": {
+        "id": "raid-youfulca-dark",
+        "title": "Grotesques Writhing in the Dark",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_dark/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3375&asset=1a13675361c90a4a32193fe4fe8d38c8c5897020b237642f415c695a96949924",
+        "source_sha256": "db24621548f4e54d469af4dcf81da881fcc1c81de0f3bb70ff3ab8fd8679aa0a",
+        "archive_member": "battle-dark_loop/battle-dark_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 11.183854875283446,
+        "clip_seconds": 55.994784580498866,
+        "entry_seconds": 0.0,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】闇に蠢く異形. Selected composer-authored loop body from 11.183855s for 55.994785s; original source retained."
+      }
+    },
+    {
+      "id": "settlement-eldritch",
+      "terrain": "settlement",
+      "exploration": {
+        "id": "quest-the-messenger",
+        "title": "The Messenger",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/the-messenger/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/The_Messenger.mp3",
+        "source_sha256": "a6526ed0c171224d940df405437929303f944342fb3da31829dcfb1d74bc130b"
+      },
+      "battle": {
+        "id": "raid-youfulca-dark",
+        "title": "Grotesques Writhing in the Dark",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_dark/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3375&asset=1a13675361c90a4a32193fe4fe8d38c8c5897020b237642f415c695a96949924",
+        "source_sha256": "db24621548f4e54d469af4dcf81da881fcc1c81de0f3bb70ff3ab8fd8679aa0a",
+        "archive_member": "battle-dark_loop/battle-dark_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 11.183854875283446,
+        "clip_seconds": 55.994784580498866,
+        "entry_seconds": 0.0,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】闇に蠢く異形. Selected composer-authored loop body from 11.183855s for 55.994785s; original source retained."
+      }
+    },
+    {
+      "id": "stronghold-eldritch",
+      "terrain": "stronghold",
+      "exploration": {
+        "id": "quest-peritune-retrorpg-castle",
+        "title": "RetroRPG Castle",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2023/05/13/retrorpg_castle/",
+        "download": "https://peritune.com/music/Peritune_RetroRPG_Castle.mp3",
+        "source_sha256": "8edec86cf912541019a1f4db20869f771eafb80526deb62ed5789515b27070a0"
+      },
+      "battle": {
+        "id": "raid-youfulca-dark",
+        "title": "Grotesques Writhing in the Dark",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_dark/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3375&asset=1a13675361c90a4a32193fe4fe8d38c8c5897020b237642f415c695a96949924",
+        "source_sha256": "db24621548f4e54d469af4dcf81da881fcc1c81de0f3bb70ff3ab8fd8679aa0a",
+        "archive_member": "battle-dark_loop/battle-dark_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 11.183854875283446,
+        "clip_seconds": 55.994784580498866,
+        "entry_seconds": 0.0,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】闇に蠢く異形. Selected composer-authored loop body from 11.183855s for 55.994785s; original source retained."
+      }
+    },
+    {
+      "id": "sanctum-eldritch",
+      "terrain": "sanctum",
+      "exploration": {
+        "id": "quest-juhani-junkala-witch-s-lair",
+        "title": "Witch's Lair",
+        "artist": "Juhani Junkala",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/jrpg-pack-3-evil",
+        "download": "https://opengameart.org/sites/default/files/JRPG%20Music%20Pack%20%233%20%5BEvil%5D%20by%20Juhani%20Junkala.zip",
+        "archive_member": "Evil4 - Witch's Lair.ogg",
+        "source_sha256": "9f01fafed371d5f5cfdc29fcd4f2df117d4cf733633f667e66c1839f45f7ac71"
+      },
+      "battle": {
+        "id": "raid-youfulca-dark",
+        "title": "Grotesques Writhing in the Dark",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_dark/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3375&asset=1a13675361c90a4a32193fe4fe8d38c8c5897020b237642f415c695a96949924",
+        "source_sha256": "db24621548f4e54d469af4dcf81da881fcc1c81de0f3bb70ff3ab8fd8679aa0a",
+        "archive_member": "battle-dark_loop/battle-dark_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 11.183854875283446,
+        "clip_seconds": 55.994784580498866,
+        "entry_seconds": 0.0,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】闇に蠢く異形. Selected composer-authored loop body from 11.183855s for 55.994785s; original source retained."
+      }
+    },
+    {
+      "id": "otherworld-eldritch",
+      "terrain": "otherworld",
+      "exploration": {
+        "id": "peritune-complete-nightmare",
+        "title": "Nightmare",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2019/01/23/nightmare/",
+        "download": "https://peritune.com/music/PerituneMaterial_Nightmare.mp3",
+        "source_sha256": "4bb0a4eae347575d248095cd9f9e56d987e24e00e68d7ffa142f7bfb4eb92316"
+      },
+      "battle": {
+        "id": "raid-youfulca-dark",
+        "title": "Grotesques Writhing in the Dark",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_dark/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3375&asset=1a13675361c90a4a32193fe4fe8d38c8c5897020b237642f415c695a96949924",
+        "source_sha256": "db24621548f4e54d469af4dcf81da881fcc1c81de0f3bb70ff3ab8fd8679aa0a",
+        "archive_member": "battle-dark_loop/battle-dark_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 11.183854875283446,
+        "clip_seconds": 55.994784580498866,
+        "entry_seconds": 0.0,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】闇に蠢く異形. Selected composer-authored loop body from 11.183855s for 55.994785s; original source retained."
+      }
     }
   ],
   "routes": {
@@ -10194,7 +10513,7 @@
     "wilderness/dragon-throne": "wilderness-10",
     "wilderness/dragons": "wilderness-09",
     "wilderness/eastern-empire": "score-jason-shaw-the-hunter",
-    "wilderness/eldritch": "wilderness-02",
+    "wilderness/eldritch": "wilderness-eldritch",
     "wilderness/elven-woods": "score-youfulca-dungeon-primal-prayer",
     "wilderness/ensorcelled-thralls": "wilderness-05",
     "wilderness/gargoyles": "wilderness-04",
@@ -10230,7 +10549,7 @@
     "mountains-frozen-north/dragon-throne": "mountains-frozen-north-03",
     "mountains-frozen-north/dragons": "mountains-frozen-north-03",
     "mountains-frozen-north/eastern-empire": "mountains-frozen-north-04",
-    "mountains-frozen-north/eldritch": "mountains-frozen-north-05",
+    "mountains-frozen-north/eldritch": "mountains-frozen-north-eldritch",
     "mountains-frozen-north/elven-woods": "mountains-frozen-north-05",
     "mountains-frozen-north/ensorcelled-thralls": "mountains-frozen-north-02",
     "mountains-frozen-north/gargoyles": "mountains-frozen-north-03",
@@ -10266,7 +10585,7 @@
     "caves-undercity/dragon-throne": "caves-undercity-08",
     "caves-undercity/dragons": "caves-undercity-03",
     "caves-undercity/eastern-empire": "score-jason-shaw-horror-epic",
-    "caves-undercity/eldritch": "caves-undercity-02",
+    "caves-undercity/eldritch": "caves-undercity-eldritch",
     "caves-undercity/elven-woods": "score-jason-shaw-pentagram",
     "caves-undercity/ensorcelled-thralls": "score-jason-shaw-intense-suspense",
     "caves-undercity/gargoyles": "caves-undercity-08",
@@ -10302,7 +10621,7 @@
     "waterside/dragon-throne": "waterside-03",
     "waterside/dragons": "waterside-03",
     "waterside/eastern-empire": "waterside-10",
-    "waterside/eldritch": "waterside-05",
+    "waterside/eldritch": "waterside-eldritch",
     "waterside/elven-woods": "waterside-08",
     "waterside/ensorcelled-thralls": "waterside-04",
     "waterside/gargoyles": "waterside-10",
@@ -10338,7 +10657,7 @@
     "wastes/dragon-throne": "wastes-04",
     "wastes/dragons": "wastes-06",
     "wastes/eastern-empire": "wastes-07",
-    "wastes/eldritch": "wastes-10",
+    "wastes/eldritch": "wastes-eldritch",
     "wastes/elven-woods": "wastes-05",
     "wastes/ensorcelled-thralls": "wastes-03",
     "wastes/gargoyles": "wastes-09",
@@ -10368,13 +10687,13 @@
     "ruins/catfolk-bazaar": "ruins-03",
     "ruins/celestials": "ruins-02",
     "ruins/constructs": "peritune-score-augury",
-    "ruins/cultists": "ruins-10",
+    "ruins/cultists": "score-youfulca-dungeon-mysty-valley",
     "ruins/demons": "ruins-10",
     "ruins/devils": "ruins-02",
     "ruins/dragon-throne": "ruins-10",
     "ruins/dragons": "ruins-05",
     "ruins/eastern-empire": "ruins-06",
-    "ruins/eldritch": "score-youfulca-dungeon-mysty-valley",
+    "ruins/eldritch": "ruins-eldritch",
     "ruins/elven-woods": "ruins-07",
     "ruins/ensorcelled-thralls": "ruins-04",
     "ruins/gargoyles": "ruins-05",
@@ -10410,7 +10729,7 @@
     "settlement/dragon-throne": "settlement-05",
     "settlement/dragons": "score-jason-shaw-fight-scene",
     "settlement/eastern-empire": "score-youfulca-town-far-east-kingdom",
-    "settlement/eldritch": "settlement-05",
+    "settlement/eldritch": "settlement-eldritch",
     "settlement/elven-woods": "settlement-09",
     "settlement/ensorcelled-thralls": "settlement-01",
     "settlement/gargoyles": "settlement-02",
@@ -10446,7 +10765,7 @@
     "stronghold/dragon-throne": "stronghold-03",
     "stronghold/dragons": "score-jason-shaw-epic-tv-theme",
     "stronghold/eastern-empire": "stronghold-02",
-    "stronghold/eldritch": "stronghold-01",
+    "stronghold/eldritch": "stronghold-eldritch",
     "stronghold/elven-woods": "stronghold-04",
     "stronghold/ensorcelled-thralls": "stronghold-02",
     "stronghold/gargoyles": "score-youfulca-stage-the-ancient-cry",
@@ -10482,7 +10801,7 @@
     "sanctum/dragon-throne": "sanctum-02",
     "sanctum/dragons": "sanctum-07",
     "sanctum/eastern-empire": "sanctum-09",
-    "sanctum/eldritch": "sanctum-08",
+    "sanctum/eldritch": "sanctum-eldritch",
     "sanctum/elven-woods": "sanctum-04",
     "sanctum/ensorcelled-thralls": "sanctum-02",
     "sanctum/gargoyles": "sanctum-04",
@@ -10514,11 +10833,11 @@
     "otherworld/constructs": "peritune-score-glass-cradle",
     "otherworld/cultists": "peritune-score-gothic-cute",
     "otherworld/demons": "otherworld-07",
-    "otherworld/devils": "otherworld-01",
+    "otherworld/devils": "peritune-score-nightmare",
     "otherworld/dragon-throne": "otherworld-07",
     "otherworld/dragons": "score-jason-shaw-long-live-death",
     "otherworld/eastern-empire": "score-jason-shaw-long-live-death",
-    "otherworld/eldritch": "peritune-score-nightmare",
+    "otherworld/eldritch": "otherworld-eldritch",
     "otherworld/elven-woods": "score-youfulca-staqge-illusion-field",
     "otherworld/ensorcelled-thralls": "score-jason-shaw-tempting-fate",
     "otherworld/gargoyles": "peritune-score-cnoc-lore",
@@ -11086,41 +11405,47 @@
       "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ボス戦】Beast From Hell. Selected composer-authored loop body from 10.284898s for 96.000816s; original source retained."
     },
     "greenskins": {
-      "id": "raid-champion-fight",
-      "title": "Champion Fight",
-      "artist": "Spring Spring",
-      "license": "CC BY 4.0",
-      "source": "https://opengameart.org/content/goblins-soundtrack",
-      "download": "https://opengameart.org/sites/default/files/champion_fight.flac",
-      "source_sha256": "44f3e6f32c40476162b91247407ef1ca1a0acd8b0232b5d9850ca19c8a3b3600",
-      "entry_seconds": 0.0,
-      "credit_note": "Produced by Julie Damsgaard/Spring Spring/Spring Enterprises @ https://spring-enterprises.neocities.org/"
-    },
-    "slavers": {
-      "id": "raid-youfulca-dark",
-      "title": "Grotesques Writhing in the Dark",
+      "id": "raid-youfulca-beast",
+      "title": "Beast From Hell",
       "artist": "YouFulca",
-      "source": "https://youfulca.com/2022/08/14/battle_dark/",
-      "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3375&asset=1a13675361c90a4a32193fe4fe8d38c8c5897020b237642f415c695a96949924",
-      "source_sha256": "db24621548f4e54d469af4dcf81da881fcc1c81de0f3bb70ff3ab8fd8679aa0a",
-      "archive_member": "battle-dark_loop/battle-dark_loop.ogg",
+      "source": "https://youfulca.com/2022/08/14/boss_beast-from-hell/",
+      "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3139&asset=2bd22b7d1da68d4f77041d07f62df3fb8a1f17f277c824cd7e24b92b1e933a61",
+      "source_sha256": "0d01c03c7bc7486ca6dc4e98b4a88a8d9f2d0e52771cf305bb09740e96406305",
+      "archive_member": "Beast-From-Hell_loop/Beast-From-Hell_loop.ogg",
       "license": "YouFulca free game-music terms",
       "license_url": "https://youfulca.com/kiyaku_jp/",
       "distribution": "game-only",
-      "source_start_seconds": 11.183854875283446,
-      "clip_seconds": 55.994784580498866,
+      "source_start_seconds": 10.284897959183674,
+      "clip_seconds": 96.00081632653061,
       "entry_seconds": 0.0,
-      "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】闇に蠢く異形. Selected composer-authored loop body from 11.183855s for 55.994785s; original source retained."
+      "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ボス戦】Beast From Hell. Selected composer-authored loop body from 10.284898s for 96.000816s; original source retained."
+    },
+    "slavers": {
+      "id": "raid-youfulca-deadly",
+      "title": "Deadly Sins",
+      "artist": "YouFulca",
+      "source": "https://youfulca.com/2022/08/14/battle_deadly-sins/",
+      "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3515&asset=545869e87bcd214d0d39f3719f052a6a7b8e18de48eb8f3feb1ae40b534d0c78",
+      "source_sha256": "19aba001da272b2a39dc7d5a412cc62b70c616a9ea32aa9573bc2df132f25a84",
+      "archive_member": "Battle-deadly_loop/Battle-deadly_loop.ogg",
+      "license": "YouFulca free game-music terms",
+      "license_url": "https://youfulca.com/kiyaku_jp/",
+      "distribution": "game-only",
+      "source_start_seconds": 11.475668934240362,
+      "clip_seconds": 79.05571428571429,
+      "entry_seconds": 0.0,
+      "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】Deadly Sins. Selected composer-authored loop body from 11.475669s for 79.055714s; original source retained."
     },
     "soldiers": {
-      "id": "raid-march-of-devils-dome",
-      "title": "The March of Devils Dome",
-      "artist": "Eldritch Grim",
-      "license": "CC0 1.0",
-      "source": "https://opengameart.org/content/the-march-of-devils-dome",
-      "download": "https://opengameart.org/sites/default/files/the_march_of_devils_dome_2.mp3",
-      "source_sha256": "fb0de8ebe5fb9db27266c6442cfdee3508134ad0a5e41428afb9bf18ce9d0361",
-      "entry_seconds": 24.3
+      "id": "quest-alexandr-zhelanov-fantasy-armies",
+      "title": "Fantasy Armies",
+      "artist": "Alexandr Zhelanov",
+      "license": "CC BY 3.0",
+      "source": "https://opengameart.org/content/fantasy-armies",
+      "download": "https://opengameart.org/sites/default/files/Fantasy%20Armies_0.mp3",
+      "source_sha256": "91d34255e8bd5e36d9e5657fa73665c3b01d9642ffb1e27dd0a915b8305d1795",
+      "entry_seconds": 0.0,
+      "credit_note": "Alexandr Zhelanov (https://soundcloud.com/alexandr-zhelanov)."
     },
     "tribesmen": {
       "id": "raid-youfulca-kannagi",
@@ -11181,14 +11506,14 @@
       "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ボス戦】紫桜の妖、千夜の夢の主. Selected composer-authored loop body from 12.019615s for 119.039728s; original source retained."
     },
     "southern-isles": {
-      "id": "raid-pirates-orchestra",
-      "title": "Pirate's Orchestra",
-      "artist": "Dizzy Crow",
+      "id": "raid-war-on-water",
+      "title": "War on Water: Chapter 3",
+      "artist": "yd",
       "license": "CC0 1.0",
-      "source": "https://opengameart.org/content/pirates-orchestra-208",
-      "download": "https://opengameart.org/sites/default/files/Pirate%27s%20Orchestra.mp3",
-      "source_sha256": "e6bd0af9ad578465e5af715d94763fcb49d05d541feb2b53971049daa97d3948",
-      "entry_seconds": 11.0
+      "source": "https://opengameart.org/content/war-on-water-tracks",
+      "download": "https://opengameart.org/sites/default/files/WoWChapter3.ogg",
+      "source_sha256": "38f6a5bc394cbde1c14826df01f7b43cc5f0c4a29a1853dd85387847ed37f7bf",
+      "entry_seconds": 3.0
     },
     "wolfkin-tribes": {
       "id": "raid-drums-in-the-deepwood",
@@ -11201,15 +11526,13 @@
       "entry_seconds": 0.0
     },
     "catfolk-bazaar": {
-      "id": "raid-arabian-princess",
-      "title": "(Cinematic) Arabian Princess",
-      "artist": "Clement Panchout",
+      "id": "peritune-complete-folk-arabian",
+      "title": "Folk Arabian",
+      "artist": "PeriTune",
       "license": "CC BY 4.0",
-      "source": "https://opengameart.org/content/cinematic-arabian-princess",
-      "download": "https://opengameart.org/sites/default/files/modern-_-eastern-_-arabian-princess-_-clement-panchout-2019.mp3",
-      "source_sha256": "4eed8b3a60c1bacbf2a7b8accb3dceaebe54367632b6b3227639562595557ace",
-      "entry_seconds": 12.7,
-      "credit_note": "http://www.clementpanchout.com/"
+      "source": "https://peritune.com/blog/2016/11/28/folk_arabian/",
+      "download": "https://peritune.com/music/PerituneMaterial_Folk_Arabian.mp3",
+      "source_sha256": "958c97661057ac0bed77df638f94d1c2e6fdd95be84695b028eba860c61e0d83"
     },
     "elven-woods": {
       "id": "raid-youfulca-rapier",
@@ -11244,16 +11567,14 @@
       "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ボス戦】魔将決戦. Selected composer-authored loop body from 5.730748s for 134.210567s; original source retained."
     },
     "orc-horde": {
-      "id": "raid-march-of-the-horde",
-      "title": "March of the Horde",
-      "artist": "William Hector",
+      "id": "raid-drums-in-the-deepwood",
+      "title": "Drums in the Deepwood",
+      "artist": "Elyvilon",
       "license": "CC BY 4.0",
-      "source": "https://opengameart.org/content/march-of-the-horde",
-      "download": "https://opengameart.org/sites/default/files/marchofthehorde.mp3",
-      "source_sha256": "e7178fe00859725dd6d2b2bd538a7540c10670809127a0b2cc06283fdaf9b63c",
-      "entry_seconds": 0.0,
-      "credit_note": "The quiet opening 12 seconds are cut.",
-      "source_start_seconds": 12.0
+      "source": "https://opengameart.org/content/dark-forest-tribal-troll-folk-shamanic-music-drums-in-the-deepwood",
+      "download": "https://opengameart.org/sites/default/files/elyvilon_-_drums_in_the_deepwood_-_09_drums_in_the_deepwood.mp3",
+      "source_sha256": "23b8e9868818d6d6f75b26fb3f7e75bfb60b15058a364a163585ce10255f8ac3",
+      "entry_seconds": 0.0
     }
   }
 }

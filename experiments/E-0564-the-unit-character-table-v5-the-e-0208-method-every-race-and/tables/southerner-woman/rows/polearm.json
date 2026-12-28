@@ -49,7 +49,7 @@
   "personality": "calm, proud, reserved, watchful, quietly loyal",
   "expression": "a level, unreadable gaze",
   "face": "a Desert face, warm brown skin, black hair in a long low braid, cool grey eyes under straight dark brows, a high-bridged nose, sharp cheekbones",
-  "body": "athletic",
+  "body": "toned",
   "bodyText": "toned, sporty muscle, firm shoulders, strong thighs, warm brown arms",
   "mark": "",
   "heightCm": 176,
@@ -151,6 +151,45 @@
   "kit": "a long broad-bladed stabbing spear and an oval cowhide shield",
   "variant": "broad stabbing spear",
   "work": "doctor: dresses wounds in the infirmary",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-5",
+  "name": "Tribal royal spear guard",
+  "archetypeFamily": "scary softie",
+  "twist": "A fearsome Tribal royal spear guard whose stare empties a road, though she secretly carries sweets for homesick recruits.",
+  "personality": "stern, vigilant, dutiful, secretly tender",
+  "expression": "a hard, piercing stare, brows drawn, lips pressed shut",
+  "face": "a Tribal face, a striking woman in her fifties with rich brown skin, stern lines between the brows and firm creases from nose to mouth, high wide cheekbones, a broad straight nose, full lips and a strong square jaw; piercing amber-brown eyes; silver hair cropped close and even all over her head; small copper ear studs",
+  "body": "mature",
+  "bodyText": "a mature woman's tall, strong, lean-muscled figure, square shoulders, defined arms, a firm waist and long powerful legs, rich brown skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "shaped leather chest guard with a wrapped war skirt",
+  "clothes": "a stiff dark tan leather chest guard covering bust and belly and buckled shut at the sides, a broad flat collar of white and copper beads over the shoulders, an ochre cloth war skirt wrapped to the knee with a white zigzag border and a slit at one side, a beaded white belt, stacked copper rings on the bare upper arms, copper shin guards and plain hide sandals",
+  "palette": [
+   [
+    "ochre",
+    "#c9822b"
+   ],
+   [
+    "copper",
+    "#a4532e"
+   ],
+   [
+    "bright white",
+    "#fbfaf5"
+   ]
+  ],
+  "kit": "a tall dark-shafted spear with a long leaf-shaped steel blade and a white horsehair collar, and a small cloth pouch of honey sweets at her belt",
+  "variant": "royal guard's leaf-bladed spear",
+  "work": "Punisher: stands stern watch over the Pillory Hall and quietly sees that everyone is fed",
   "heritage": "tribal",
   "skin": "brown",
   "dress": "southern"

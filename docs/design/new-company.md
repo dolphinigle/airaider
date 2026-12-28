@@ -85,8 +85,8 @@ Everything is filled in when it opens; one click begins (2925).
 ### Name and flag
 
 - The name is filled in from 24 ideas, dice deal another, 28 letters, changed at any time, told to the AI (1617). Built in v5.
-- Each company has its own flag and the fort flies it (2812, 2817). **It is a background motif and an emblem, about 100 of each to pick from** (2902). Code makes the waving cloth from the drawn pieces: [flag-art.md](flag-art.md).
-- **Five picks** (2908): the motif, the emblem, two colours for the cloth, one for the emblem. About 16 fixed colours that suit the game; the emblem always has a dark outline. One die for the whole flag. All of it is open from the start, does nothing but show who you are, and can be changed at any time for free.
+- Each company has its own flag and the fort flies it (2812, 2817). **It is a background motif and an emblem, 100 of each to pick from** (2902, 3623). Code makes the waving cloth from the drawn pieces: [flag-art.md](flag-art.md).
+- **Six picks** (2908, 3624): the motif, the emblem, two colours for the cloth, one for the emblem, and the emblem's size, a slider with limits (50% to 125%). 16 fixed colours that suit the game; the emblem always has a dark outline. One die for the whole flag. All of it is open from the start, does nothing but show who you are, and can be changed at any time for free.
 
 ### The scenario
 
@@ -124,7 +124,7 @@ The designer's first words (2026-11-17): "scenario can be that your setting is a
 - **Where a roll shows** (2909): one person at a time, everything at once, no covers, a filter for gender and race, its own die; the player may roll fifty times. Accepted cards to start from: the reveal's and Who stays (`opening/`), the unit's page (`merc/`).
 - **People to show:** `/mnt/work/airaider/airaider-splash-v6/keyed/<race>-<gender>/<id>.webp`; the splash is the left part of the sheet (to about 940 of 1,254 pixels), the four faces the right (E-0693 `gather.py` cuts it). Names, skills and archetypes in E-0564 `tables/`; lines in E-0684 `final/`.
 - **The world map is in the sprite style (point 3138, E-0704); it was to be a colour woodcut** (2941: "our world map style should be this colored woodchip i think"), as in 6A. **It is painted and accepted** (3208): [world-map.md](world-map.md), with the data of every land and place; **the accepted Home page stays; v6 only puts this map in it** (3216).
-- **The flag's** 100 motifs and 100 emblems: lists and drawings still to do; a few stand-ins are enough for the screen. Method: [flag-art.md](flag-art.md).
+- **The flag's** 100 motifs and 100 emblems: done and accepted (3623), in `v6/flag`: [flag-art.md](flag-art.md).
 
 ## Open
 

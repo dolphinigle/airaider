@@ -1,0 +1,89 @@
+{
+"wolfkin-man/thrall-draconic-2": {
+"id": "wolfkin-man/thrall-draconic-2",
+"row": {
+"bodyText": "tall, rangy furry build, weathered lean by years on the mountain trail, long bare arms roped with tight sinew, a spare, hard chest and a flat stomach firm as a drawn bowstring, reddish-brown fur with a tan chest, long tough climber's thighs, a bushy tail",
+"face": "a rugged, handsome, seasoned adult wolf face, reddish-brown fur with a greying muzzle and a firm furry chin, heavy dark brows, sharp copper-orange eyes with deep creases at the corners, strong white fangs; short sleek fur over his crown, no head hair",
+"clothes": "a closed cuirass of broad, fire-blackened iron hoops stacked from his chest down round his flat stomach to the waist, joined by worn brass rivets, one hoop buckled and heat-warped, with three-hooped iron plates capping both shoulders above his bare arms; fitted burnt-crimson wool breeches scorched at one thigh, a flat waistband, dark hide boots"
+},
+"splash": {
+"pose": "He climbs under a big, hollow horned dragon skull on his shoulders, smoking horn hung from its fangs, grinning roughly, eyes on the viewer.",
+"out": "a closed cuirass of broad fire-blackened iron hoops, shut over chest and flat stomach, worn brass rivets, one hoop heat-warped; three-hooped iron shoulder plates, arms bare; fitted burnt-crimson wool breeches, one thigh scorched; dark hide boots"
+},
+"sprites": {
+"who": "Wolfkin man, tall, lean and wiry with long sinewy arms, reddish-brown fur, greying muzzle, blackened iron-hoop cuirass, iron collar chained to both wrists, horned dragon skull, brass horn",
+"rest": "He snores curled up inside the dragon skull's open jaws, hands folded on his flat stomach.",
+"torn": "cuirass burst open over the chest and stomach, breeches shredded along both thighs",
+"celebrate": "He leans back and toots fat smoke rings from his brass horn, chest thrust out, one foot stomping."
+},
+"note": "The dragon skull in the splash is now \"big, hollow\" instead of \"huge\", so a lean, strong man can believably carry it; it is still large enough for the sprites where he sleeps or gets stuck in its jaws."
+},
+"wolfkin-man/thrall-animal-companion-2": {
+"id": "wolfkin-man/thrall-animal-companion-2",
+"row": {
+"bodyText": "tall, athletic showman's furry build, broad shoulders carried proudly, strong bare arms with clearly cut muscle, a wide, sculpted chest tapering to a firm, flat stomach, powerful legs, black fur with a white chest, a plush black tail",
+"clothes": "an old faded-magenta velvet stage curtain wound tight round his chest and flat stomach and tucked in at one side, its dull gold fringe running slantwise across his chest with gaps where threads are lost, his shoulders and arms bare; snug washed-indigo trousers patched at one thigh and frayed at the ankles; bare black paws"
+},
+"splash": {
+"out": "an old faded-magenta velvet stage curtain wound tight round chest and flat stomach, its patchy dull-gold fringe slanting across the chest, shoulders and arms bare; snug washed-indigo trousers, one thigh patched, ankles frayed; bare paws"
+},
+"sprites": {
+"who": "Wolfkin man, a tall, athletic, broad-shouldered black wolf with hard, clear muscle, white muzzle and slicked-back white hair, wrapped in a magenta stage curtain, with a giant golden python",
+"torn": "velvet curtain ripped off the chest and stomach, one trouser leg torn open"
+},
+"note": ""
+},
+"wolfkin-man/thrall-animal-handling-3": {
+"id": "wolfkin-man/thrall-animal-handling-3",
+"row": {
+"bodyText": "big, easygoing athletic furry build, tall and broad-shouldered from years of poling barges, solid rounded arms, a deep, firm chest, a flat stomach with strong, clear muscle, long sturdy thighs, soft grey fur with a white furry chest and belly, a thick grey plume of a tail curled over his back",
+"heightCm": 187,
+"clothes": "a rumpled short straw-coloured linen shirt with torn-off cuffs, fallen fully open over his bare chest and flat, firm stomach, and fitted dull-olive wool breeches slung low on a plain cord belt with nothing hanging from it, with bare shins and bare paws"
+},
+"splash": {
+"out": "a rumpled, dull straw-coloured short linen shirt with torn cuffs, fully open over his bare chest and flat, firm stomach, worn olive wool breeches slung low on a cord belt, bare shins and paws"
+},
+"sprites": {
+"who": "Tall, athletic, broad-shouldered wolfkin man with hard, clear muscle and a flat stomach, soft grey fur, white belly, long messy sea-green-black hair, one folded ear, open straw-coloured shirt, wooden hay fork.",
+"celebrate": "He leans back and slaps a drumroll on his firm bare stomach, laughing.",
+"attack": "He heaves the hay fork up and far to the right, as if pitching hay, chest first."
+},
+"note": "Height raised from 181 to 187 cm to suit the tall build."
+},
+"wolfkin-man/thrall-frost-1": {
+"id": "wolfkin-man/thrall-frost-1",
+"row": {
+"bodyText": "lean, wiry furry build, long springy legs made for running beside a sled, slim arms corded with tight, hard muscle, a trim chest and a flat, taut stomach, grey fur with a white furry chest and stomach, a fluffy curled grey-and-white tail",
+"clothes": "a shrunken faded-cyan ribbed wool jumper stretched tight over his chest, arms and flat stomach, with a wide folded collar, one washed-cherry stripe round each upper arm and sleeves that now end at mid-forearm, one elbow darned in cherry wool, thick snow-white wool trousers patched at both knees, worn white felt boots with cherry laces"
+},
+"splash": {
+"out": "a shrunken faded-cyan ribbed wool jumper stretched tight over chest and flat stomach, wide folded collar, a washed-cherry stripe round each upper arm, sleeves ending at mid-forearm, one elbow darned cherry; thick snow-white wool trousers, both knees patched; worn white felt boots with cherry laces",
+"look": "a grey husky with a white muzzle and brow spots, white chest and stomach, fluffy tangerine head tuft swept sideways, big bright blue eyes"
+},
+"sprites": {
+"who": "Husky wolfkin man, slim and wiry with long limbs and tight, hard muscle, grey-and-white fur, fluffy tangerine head tuft, tight faded-cyan jumper, thick white wool trousers, curled tail, long frosted sled whip",
+"surprised": "He reels back as his deep breath bursts his jumper, sled whip flying from his paw, amazed.",
+"torn": "the jumper burst open over the chest, one sleeve gone, both trouser knees ripped",
+"celebrate": "He slides on his front through fresh snow, chest up, waving his sled whip high, howling with joy."
+},
+"note": ""
+},
+"wolfkin-man/thrall-alchemy-4": {
+"id": "wolfkin-man/thrall-alchemy-4",
+"row": {
+"bodyText": "lean, sinuous furry build, glossy black fur with an ivory furry chest and stomach, long wiry black-furred arms, a narrow waist, sharply cut flat pecs over hard, finely ridged abs, long sinewy thighs with a coiled, quiet strength",
+"clothes": "a scorched venom-green brocade court doublet cut off in a high arch just under his pecs, with a deep square neckline baring his ivory chest, huge puffed shoulders slashed with faded black and long tight sleeves burned ragged at the cuffs by acid, his whole flat ivory stomach bare below it; snug faded-black wool hose fitted smooth across the front and over his thighs, a flat waistband with nothing hanging from it, one knee darned in green thread; scuffed low black court shoes",
+"clothingSubtype": "midriff window, court doublet"
+},
+"splash": {
+"out": "a scorched, faded venom-green brocade doublet cropped under the pecs, deep square neckline, huge puffed black-slashed shoulders, long acid-burned sleeves, flat stomach bare, snug faded-black hose, scuffed black court shoes",
+"look": "glossy black fur, sharp ivory mask, ivory chest and stomach, slicked-back long dark-green hair, poison-yellow eyes rimmed in black"
+},
+"sprites": {
+"who": "Wolfkin man, lean and wiry with long limbs and a hard flat stomach, glossy black fur, ivory face, slicked-back dark-green hair, huge puffed shoulders, iron collar chained to his cuffs.",
+"rest": "He snores on his back, knees drawn up, the smoking vial standing on his flat stomach.",
+"celebrate": "He throws his head back and drains his own smoking vial, chest thrust out, gloating."
+},
+"note": "Splash \"out\" also mends a typo in the original: \"venm-green\" is now \"venom-green\"."
+}
+}

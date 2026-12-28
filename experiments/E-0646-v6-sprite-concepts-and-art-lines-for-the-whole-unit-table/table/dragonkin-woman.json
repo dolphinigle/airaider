@@ -3651,21 +3651,21 @@
    "blow": "barges belly first, arms flung back"
   },
   "art": {
-   "who": "Dragonkin woman, tall, heavy and soft with a round belly, huge cream ox horns, a loose auburn braid, a very thick hazel tail and a wide night-blue apron.",
+   "who": "Dragonkin woman, tall and statuesque with a clear waist, flat stomach, generous hips and full strong thighs, huge cream ox horns, a loose auburn braid, a very thick hazel tail and a wide night-blue apron.",
    "idle": "She offers one big iron key on her open palm, smiling softly at the viewer.",
    "sad": "She bows her huge horns over a single key and strokes it with her thumb.",
    "leisure": "She sews a button eye onto a patched teddy bear in her lap, smiling tenderly.",
    "rest": "She sleeps on a tiny stool, heavy horns propped against a bedpost, keys sliding off her lap.",
    "talk": "She holds up her big key ring and counts along the keys with one finger, patiently.",
-   "angry": "She folds her heavy arms and slowly lowers her ox horns, brows heavy.",
+   "angry": "She folds her strong arms and slowly lowers her ox horns, brows heavy.",
    "surprised": "She bumps her horns on a low wooden beam and winces, one eye shut, knees buckling.",
    "torn": "The quilted vest is ripped open at one side, the dress torn up to the thigh",
-   "celebrate": "She shakes a key ring in each raised hand like tambourines, belly bouncing, laughing.",
-   "a": "She stands at a small bunk, lifting a plump pillow high in both hands, smiling softly.",
+   "celebrate": "She shakes a key ring in each raised hand like tambourines, hips swinging, laughing.",
+   "a": "She stands at a small bunk, lifting a fluffy pillow high in both hands, smiling softly.",
    "b": "She leans over the small bunk, pressing the pillow down into place with both hands, tender.",
    "other": "",
-   "windup": "She rears back to the left, belly pulled in, a key ring raised in each fist.",
-   "attack": "She barges to the right belly first, both arms with the key rings flung back behind her.",
+   "windup": "She rears back to the left, stomach pulled tight, a key ring raised in each fist.",
+   "attack": "She barges to the right chest first, both arms with the key rings flung back behind her.",
    "carry": "Tally board under left arm, keys in right",
    "swing": "none",
    "grip": "one weapon in each hand"
@@ -4027,6 +4027,42 @@
    "windup": "She leans far back to the left, the open brass inkhorn drawn high behind her, frowning sternly.",
    "attack": "She lunges far to the right, flinging ink from the brass inkhorn and stamping one foot down hard.",
    "carry": "Roll book hugged in the left arm",
+   "swing": "right",
+   "grip": "right hand"
+  }
+ },
+ {
+  "id": "lore-6",
+  "concept": {
+   "idle": "hugs her rolled chart, spyglass at one eye",
+   "sad": "wipes fogged spectacles on her comet sleeve",
+   "leisure": "knits a comet with a very long tail",
+   "rest": "sleeps beneath her star chart, slippers poking out",
+   "talk": "explains from behind her half-unrolled chart, blushing",
+   "angry": "jabs at the chart with an inky finger",
+   "surprised": "trips over the unrolling chart, robe split",
+   "celebrate": "waves her glowing tail overhead like a comet",
+   "work": "sweeps a brass compass round, drawing an orbit",
+   "walk": "chart tucked underarm, spyglass bumping her chest",
+   "blow": "swings her heavy tail, clutching her spectacles"
+  },
+  "art": {
+   "who": "Dragonkin woman, soft and pear-shaped, with copper horns, a lopsided indigo bun, round spectacles, oversized starry midnight-blue robe, and a thick indigo tail with a glowing tip",
+   "idle": "She hugs her rolled star chart and gazes up through her spyglass, lost in wonder.",
+   "sad": "She wipes her fogged spectacles on her long sleeve, head bowed, tail limp.",
+   "leisure": "She knits a woollen comet whose very long tail hangs down to her slippers, blissful.",
+   "rest": "She sleeps slumped against a stack of books, her star chart for a blanket, slippers poking out.",
+   "talk": "She peeps over her half-unrolled chart and points to a spot on it, blushing.",
+   "angry": "She holds her chart up and jabs at it with an inky finger, flustered and pouting.",
+   "surprised": "She trips over her unrolling chart, arms flailing, spectacles flying, scarlet with shock.",
+   "torn": "the robe split up one side to the thigh, one wide sleeve torn away",
+   "celebrate": "She waves her glowing tail high over her head like a comet, arms up, laughing.",
+   "a": "She leans left over a small chart table, a big brass compass swung out to the left.",
+   "b": "She leans right over the small chart table, sweeping the big brass compass round to the right.",
+   "other": "",
+   "windup": "She twists away to the left, heavy tail raised high behind her, right hand clutching her spectacles.",
+   "attack": "She swings her heavy tail out to the right at full stretch, still clutching her spectacles, eyes shut.",
+   "carry": "Rolled star chart tucked under the left arm",
    "swing": "right",
    "grip": "right hand"
   }
@@ -7143,7 +7179,7 @@
    "blow": "pushes the beam round like a lock gate"
   },
   "art": {
-   "who": "Dragonkin woman, big, heavy-set and soft with a round belly and broad shoulders, chestnut crown braid, blunt brown horns and a very thick teal tail.",
+   "who": "Dragonkin woman, tall and strong with wide hips, full thighs, a clear waist and a flat stomach, chestnut crown braid, blunt brown horns and a very thick teal tail.",
    "idle": "She holds a thick timber beam upright under one arm and offers her open hand, smiling mildly.",
    "sad": "She wipes her wet cheeks with the corner of her broad collar, shoulders sunk.",
    "leisure": "She slowly cranks a small wooden music box, head tilted, tail swaying, smiling dreamily.",
@@ -7152,7 +7188,7 @@
    "angry": "She plants the thick timber beam crosswise before her and stands like a wall, frowning firmly.",
    "surprised": "She tumbles over her timber beam, skirt and tail flying, toggles popping off, gasping softly.",
    "torn": "dress open at one shoulder, skirt split up one thigh, chest and hips covered",
-   "celebrate": "She claps her hands high above her head, round belly shaking, laughing with eyes shut.",
+   "celebrate": "She claps her hands high above her head, wide hips swaying, laughing with eyes shut.",
    "a": "She squats over a small wooden sluice in a garden ditch, both hands gripping its closed board, patient.",
    "b": "She straightens up, lifting the sluice board to her chest as water gushes through below, smiling gently.",
    "other": "",

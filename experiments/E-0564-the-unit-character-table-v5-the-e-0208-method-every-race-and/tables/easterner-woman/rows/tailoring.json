@@ -193,5 +193,44 @@
   "heritage": "korean",
   "skin": "fair",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-6",
+  "name": "Korean court embroiderer",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A flustered Korean court embroiderer who loses her needles, her tea and her spectacles, yet stitches cranes that seem to breathe.",
+  "personality": "anxious, scatterbrained, gifted, kind",
+  "expression": "a flustered, apologetic smile, brows tilted up in worry",
+  "face": "a Korean face, a delicate beauty in her early fifties with fair skin, worried lines across the forehead and fine creases around the eyes, a slim face with gentle cheekbones, a small low-bridged nose and a thin, tender mouth; soft black single-lidded eyes; dark hair in a low bun at the nape with white strands escaping all around it, thin silver spectacles pushed up and forgotten on top",
+  "body": "mature",
+  "bodyText": "a mature woman's slight, delicate figure, narrow shoulders, a small waist, gently rounded hips and fine, quick hands, fair skin",
+  "mark": "",
+  "heightCm": 158,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "court hanbok",
+  "clothes": "a short pale pink silk hanbok jacket with curved sleeves, a pearl-white collar and a long pink ribbon tied slightly crooked, a very full high-waisted mint silk skirt to the floor with loose coloured threads clinging to it, a round pearl-white pincushion strapped to one wrist and white padded socks in pink silk shoes",
+  "palette": [
+   [
+    "pale pink",
+    "#f6c9d0"
+   ],
+   [
+    "mint",
+    "#a5dcc3"
+   ],
+   [
+    "pearl",
+    "#f3f0ea"
+   ]
+  ],
+  "kit": "a long panel of pearl silk embroidered with white cranes in flight, a threaded needle and a tangle of pink and mint silk threads",
+  "variant": "crane-embroidered silk panel",
+  "work": "Tailoring: embroiders court silks and fine hangings in the tailor's workshop",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
  }
 ]

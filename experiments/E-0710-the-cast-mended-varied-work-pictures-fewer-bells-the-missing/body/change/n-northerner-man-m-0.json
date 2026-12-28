@@ -1,0 +1,206 @@
+{
+"northerner-man/animal-companion-4": {
+"id": "northerner-man/animal-companion-4",
+"row": {
+"bodyText": "slim and wiry, built by years of hauling nets: rope-tight forearms, lean corded shoulders, a flat, hard stomach and long sinewy legs, rosy fair skin under thick light red hair on the chest and belly",
+"clothes": "a blue-and-white striped linen shirt worn fully open with the sleeves rolled above the elbows, baring his hairy chest and flat, hard stomach, snug pale canvas trousers, a plain narrow leather belt with nothing hanging from it, a beak-orange knitted cap and short brown sea boots",
+"clothingSubtype": "open sailor's shirt over a bare chest and stomach"
+},
+"splash": {
+"out": "a blue-and-white striped linen shirt fully open over his hairy chest and flat, hard stomach, sleeves rolled, snug pale canvas trousers, narrow brown belt, beak-orange knitted cap, short brown sea boots"
+},
+"sprites": {
+"who": "Nordic man, slim and wiry with tight, hard muscle, full light red beard, orange knitted cap, open striped shirt and a white-tailed sea eagle.",
+"rest": "He naps on his back with knees drawn up, the eagle roosting on his flat stomach.",
+"celebrate": "He drums on his bare flat stomach, laughing loudly, while the eagle flaps above him."
+},
+"note": ""
+},
+"northerner-man/ranged-unorthodox-1": {
+"id": "northerner-man/ranged-unorthodox-1",
+"row": {
+"bodyText": "lithe and wiry as a tumbler: quick, corded arms, a lean, springy waist, tight, hard muscle over a slim frame and long, nimble legs, fair skin with a warm pink flush",
+"clothes": "layered mystic-violet fringed shawls crossed over the chest and draped from the shoulders, a close violet wrap shirt tied snugly round the lean waist with sleeves pushed up to bare wiry forearms, a wide belt of overlapping copper coins, full violet trousers gathered at the ankle, soft copper-brown slippers, a low mint turban patterned with small stars"
+},
+"splash": {},
+"sprites": {
+"who": "A Nordic man, slim and wiry with long, nimble limbs, mint turban over red-blond curls, short curly beard, violet fringed shawls and copper coin belt."
+},
+"note": ""
+},
+"northerner-man/lightning-4": {
+"id": "northerner-man/lightning-4",
+"row": {
+"bodyText": "a slight, wiry frame that seems to hum with energy: thin, strong arms, narrow shoulders with every muscle finely drawn, a flat, tight stomach and long, restless legs, fair skin",
+"face": "a Slavic face with fair skin, lean ruddy cheeks, a broad rounded nose, wide cheekbones, bushy brows, excited green eyes with laugh lines, frizzy dark blond hair tied up in a messy knot with copper pins and loose strands around the face, a short scruffy dark blond beard",
+"clothes": "a roomy knee-length grey wool scholar's coat with wide sleeves, closed down the slim front by a row of big copper buttons, a pale cyan linen neckcloth, thick elbow-length brown waxed-hide gloves, a copper-buckled belt with padded jar pouches at the hips, loose dark grey trousers, sturdy brown ankle boots"
+},
+"splash": {
+"out": "a roomy knee-length grey wool scholar's coat closed down the slim front with big copper buttons, wide sleeves, pale cyan neckcloth, elbow-length brown hide gloves, dark grey trousers, brown ankle boots",
+"look": "fair skin, lean ruddy cheeks, frizzy dark blond hair in a messy knot with copper pins, short scruffy dark blond beard, excited green eyes"
+},
+"sprites": {
+"who": "Slavic man, slight and wiry with thin, strong arms, frizzy dark blond hair knot with copper pins, grey scholar's coat, glowing glass lightning jar",
+"idle": "He cradles the glowing jar against his lean chest, tapping the glass with one finger, smiling dreamily.",
+"surprised": "He sits stuck in the ruins of his coat, holding the jar before his bare flat stomach, gasping."
+},
+"note": ""
+},
+"northerner-man/dark-3": {
+"id": "northerner-man/dark-3",
+"row": {
+"bodyText": "gaunt-waisted and whipcord tough: hard, stringy muscle drawn tight over long bones, a lean, ridged stomach, sharp collarbones and strong, veined forearms, pale skin under thick greying black chest and belly hair",
+"clothes": "heavy eclipse-purple robe with wide bronze-trimmed edges, hanging open over his bare hairy chest and lean, ridged stomach, sleeves cut off at the elbow, a broad ritual-bronze collar of overlapping scale plates, bronze forearm cuffs, a bruise-blue waist sash, loose dark purple trousers, bronze-toed sandals"
+},
+"splash": {
+"out": "a heavy eclipse-purple robe with bronze-trimmed edges, open over bare chest and lean, ridged stomach, sleeves cut at the elbow, a broad bronze scale collar, bronze forearm cuffs, dark blue sash, loose dark purple trousers, bronze-toed sandals"
+},
+"sprites": {
+"who": "Slavic man, lean and whipcord-muscled with long limbs and a flat hairy stomach, thick grey-streaked black beard, broad bronze collar, open purple robe and bowl of black flames.",
+"rest": "He dozes on his back, knees drawn up, a bowl of snow balanced on his flat stomach.",
+"surprised": "He staggers back as a black flame bursts his sash, the collar knocked down over his eyes.",
+"celebrate": "He raises the flaming bowl high in a toast, chest out, smirking with one corner of his mouth."
+},
+"note": "The sash in 'surprised' now bursts from a black flame, since the belly used to burst it."
+},
+"northerner-man/artistry-5": {
+"id": "northerner-man/artistry-5",
+"row": {
+"bodyText": "a spare, weathered build, slim-hipped and wiry: a lean, firm chest, a hard, flat stomach, long arms and sinewy forearms trained by the bellows, ruddy skin under thick dark body hair lightly touched with grey",
+"clothes": "a cropped washed-out blue minstrel's doublet laced tight just under the chest, with a low square neckline showing the chest hair and short puffed sleeves slashed with pale lager-yellow cloth, the hairy flat stomach fully bare below it, old tobacco-brown wool trousers with a wide worn leather belt, scuffed brown ankle boots",
+"clothingSubtype": "bare midriff, cropped minstrel's doublet"
+},
+"splash": {
+"pose": "He leans back against the bar with his squeezebox pulled wide open across his bare, lean stomach, giving the viewer a tired, crooked half-smile.",
+"out": "a cropped washed-out blue doublet laced under the chest, low square neckline, short puffed sleeves slashed with pale yellow, flat, lean stomach bare below, old tobacco-brown wool trousers, a wide worn leather belt, scuffed brown ankle boots",
+"look": "ruddy skin, hairy chest and stomach, tousled dark hair greying at the temples, thick salt-and-pepper stubble, tired creased grey eyes"
+},
+"sprites": {
+"who": "Slavic man, spare and wiry with a flat hairy bare stomach, tousled greying dark hair, salt-and-pepper stubble, puffed blue sleeves, and a small wooden squeezebox.",
+"idle": "He rests his closed squeezebox on one raised knee like a shelf, smiling a tired, crooked smile."
+},
+"note": ""
+},
+"northerner-man/fae-3": {
+"id": "northerner-man/fae-3",
+"row": {
+"bodyText": "tall and willowy as a winter birch, with softly sloping shoulders, a smooth flat chest and stomach, a narrow waist, long graceful legs and slim arms ending in fine, elegant hands; smooth pale skin with a cool tone"
+},
+"splash": {},
+"sprites": {
+"who": "Slavic man, tall, slim and graceful with a narrow waist, with long straight ash-silver hair past his chest, a fur-edged frost-blue kaftan and glowing pink ribbons."
+},
+"note": ""
+},
+"northerner-man/artistry-4": {
+"id": "northerner-man/artistry-4",
+"row": {
+"bodyText": "a slender, long-lined body with a dancer's poise: slim bare arms, a musician's long, fine fingers, a smooth flat chest, a supple narrow waist and very long, shapely legs, pale cool-toned skin"
+},
+"splash": {},
+"sprites": {
+"who": "Nordic man, tall and slender with slim arms, a narrow waist and long legs, ice-blond hair swept over one eye, black leather waistcoat, dark violin and slender bow."
+},
+"note": ""
+},
+"northerner-man/two-handed-graceful-1": {
+"id": "northerner-man/two-handed-graceful-1",
+"row": {
+"bodyText": "tall and princely slim, as finely drawn as his sabre: an upright, elegant back, a long neck, a smooth flat chest and stomach, a slender waist, graceful arms and long, light-stepping legs, very pale skin"
+},
+"splash": {},
+"sprites": {
+"who": "Slavic man, tall and slender with graceful slim arms and long legs, very pale, long honey-ash hair tied low, silver mail tunic, lilac sash, slender curved sabre"
+},
+"note": ""
+},
+"northerner-man/lore-1": {
+"id": "northerner-man/lore-1",
+"row": {
+"bodyText": "tall and athletic like the knights in his own books: broad, square shoulders, a firm, full chest, strong, clearly cut arms, a flat, hard stomach and powerful legs, rosy fair skin",
+"face": "a Nordic face, rosy fair skin, broad high cheekbones, flushed cheeks, a short straight nose, a thick curly mop of light blond hair, a soft short blond beard, shining blue eyes behind round brass spectacles",
+"clothes": "tight heraldic-blue quilted doublet straining over his arms and broad chest, sewn with small lemon-yellow badges of lions, towers and swords, a small white collar, blue-and-lemon striped hose, ink-brown belt and ankle boots",
+"clothingSubtype": "shirt straining over the arms and chest, knightly"
+},
+"splash": {},
+"sprites": {
+"who": "Nordic man, tall and athletic with broad shoulders and a flat, firm stomach, thick curly light blond mop, short blond beard, round brass spectacles, long goose quill",
+"rest": "He sits leaning back on one strong arm, fanning his sweaty face with the open hero book.",
+"torn": "the striped hose split down both thighs, the doublet burst open over his chest",
+"attack": "He charges chest first to the right, thrusting the long quill like a lance, roaring happily."
+},
+"note": ""
+},
+"northerner-man/fire-2": {
+"id": "northerner-man/fire-2",
+"row": {
+"bodyText": "a towering, hard-hewn warrior's build: huge square shoulders, a deep, powerful chest, a flat stomach of clear-cut muscle, mighty arms and long, iron-hard thighs; ruddy skin smudged with soot under thick orange chest and belly hair",
+"clothes": "a smoke-grey fur shoulder piece held by one wide leather strap with a carved bone buckle across a bare chest and hard, flat stomach; a short ember-brown hide breechclout on a mead-gold studded belt with nothing hanging from it, bare thighs, smoke-grey fur leg wraps and hide boots"
+},
+"splash": {
+"out": "a smoke-grey fur shoulder piece on one wide leather strap across his bare chest and hard, flat stomach, a short ember-brown hide breechclout, mead-gold studded belt, bare thighs, grey fur leg wraps, hide boots"
+},
+"sprites": {
+"who": "Nordic man, towering and athletic with huge shoulders and a flat, hard-muscled stomach, wild orange mane, two thick beard braids with bone rings, huge gold-banded drinking horn",
+"idle": "He hugs his huge smoking drinking horn against his broad chest, grinning contentedly.",
+"rest": "He lies curled on his side, scratching his flat stomach and yawning out a tiny flame.",
+"surprised": "He hiccups a big puff of black smoke, clutching his stomach, cross-eyed with shock."
+},
+"note": ""
+},
+"northerner-man/elemental-2": {
+"id": "northerner-man/elemental-2",
+"row": {
+"bodyText": "tall and strapping from chopping wood and hauling water: wide shoulders, a smooth, solid chest, strong, rounded arms, a firm, flat stomach with clear lines of muscle and sturdy athletic legs, rosy fair skin with a light trail of brown hair down the belly",
+"heightCm": 186,
+"face": "a Slavic face with rosy fair skin, firm ruddy cheeks, a broad soft nose and a wide chin with a dimple; brown cropped hair damp at the front, clean-shaven, thick straight brows, round cheerful blue eyes",
+"clothes": "a short bright green wool shoulder cape closed with a round copper clasp, broad chest and firm, flat stomach bare; a snug steam-white linen loincloth knotted at one hip; copper wrist cuffs and wooden clogs with copper studs, legs bare"
+},
+"splash": {
+"out": "a short bright green wool shoulder cape with a round copper clasp, bare chest and firm, flat stomach, a snug steam-white linen loincloth knotted at one hip, copper wrist cuffs, copper-studded wooden clogs",
+"look": "rosy fair skin, firm ruddy cheeks, cropped brown hair damp at the front, clean-shaven, dimpled chin, round blue eyes"
+},
+"sprites": {
+"who": "Slavic man, tall and strapping with wide shoulders and a firm, flat stomach, cropped brown hair, short bright green shoulder cape, round copper kettle, wooden clogs",
+"idle": "He pats his firm, flat stomach and holds his steaming kettle up high, beaming proudly.",
+"rest": "He snores sitting spread-legged, the warm kettle puffing steam in his lap, content.",
+"attack": "He drives his broad chest forward and thrusts the kettle far out to the right, roaring happily."
+},
+"note": ""
+},
+"northerner-man/animal-handling-2": {
+"id": "northerner-man/animal-handling-2",
+"row": {
+"bodyText": "a rangy, wiry hill-climber's build: long, tireless legs with hard calves, slim hips, a taut stomach and lean arms roped with muscle from milking; fair freckled skin with curly ginger-blond hair over the chest, stomach and forearms",
+"face": "a Nordic face with fair, heavily freckled skin, lean firm cheeks, a short broad nose and laugh lines; bright blue eyes under pale ginger brows; short ginger-blond curls; a full, curly ginger-blond beard, neatly rounded",
+"clothes": "a tight rust and buttermilk checked wool shirt lying close over his lean chest and flat stomach, sleeves rolled above the elbows and the hem tucked in; sturdy buttermilk cloth braces; snug meadow green wool trousers; thick buttermilk knitted socks folded over short rust-brown leather boots",
+"clothingSubtype": "shirt snug over the stomach"
+},
+"splash": {
+"out": "a tight rust and buttermilk checked wool shirt closed over lean chest and flat stomach, sleeves rolled above the elbows, buttermilk cloth braces, snug meadow-green wool trousers, thick buttermilk socks, short rust-brown leather boots"
+},
+"sprites": {
+"who": "Nordic man, rangy and wiry with long limbs and lean, hard muscle, short ginger-blond curls, full curly beard, checked shirt with braces, wooden milking pail.",
+"torn": "the checked shirt ripped open over chest and stomach, one brace snapped, a trouser leg ripped"
+},
+"note": ""
+},
+"northerner-man/polearm-2": {
+"id": "northerner-man/polearm-2",
+"row": {
+"bodyText": "a light rider's build, slim and sinewy: straight, lean shoulders, steel-hard forearms, a tight, narrow waist and long, strong horseman's legs, ruddy fair skin with a light trail of dark brown hair over the flat stomach",
+"face": "a Slavic face with ruddy fair skin, wide cheekbones, a broad, slightly upturned nose and lean cheeks; warm brown-green eyes under thick brows; a shaved head with one long dark brown scalp lock falling to the side; a thick, long dark brown moustache, chin clean-shaven",
+"clothes": "a bright steel hussar breastplate with a ridged, banded lower half tapering to his lean waist, brass-gold edging, bright steel forearm guards, a knee-length hussar crimson wool coat worn under it with a collar and cuffs of spotted gold leopard fur, crimson breeches tucked into tall spotted-gold leather riding boots"
+},
+"splash": {
+"out": "a bright steel breastplate with brass-gold edging, closed armour shut over chest and flat stomach, a knee-length crimson wool coat with spotted gold fur collar, crimson breeches, spotted-gold riding boots"
+},
+"sprites": {
+"who": "Slavic man, slim and sinewy with long legs and hard, lean muscle, shaved head with one long dark scalp lock, thick long moustache, crimson coat, striped lance",
+"rest": "He sits slumped on the ground, breastplate straps undone, long legs stretched out, sighing with relief.",
+"talk": "He spreads both arms wide to welcome an old comrade, chest forward, laughing warmly.",
+"angry": "He shoves forward chest-first, fists balled low, scarlet in the face and glaring."
+},
+"note": ""
+}
+}

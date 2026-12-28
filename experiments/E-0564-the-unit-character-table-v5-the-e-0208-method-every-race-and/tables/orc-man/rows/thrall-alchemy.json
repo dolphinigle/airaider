@@ -100,15 +100,15 @@
   "twist": "A weary orc ship's caulker who boils pine tar and pitch now and expects no better days.",
   "personality": "weary, resigned, dry, hardworking",
   "expression": "a flat, tired half-lidded look, mouth set in a weary line",
-  "face": "a round, broad, handsome adult orc face with moss-green skin, full heavy cheeks, a thick neck, a low brow and a broad flat-bridged nose; small blunt tusks; shaggy dark brown hair pulled back in a short low tail with loose strands at the temples, thick dark stubble over the jaw and upper lip; tired amber eyes under drooping lids",
-  "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, a heavy chest and thick arms and thighs, moss-green skin with smudges of black tar on the forearms",
+  "face": "a broad, handsome adult orc face with moss-green skin, strong wide cheekbones, a thick neck, a low brow and a broad flat-bridged nose; small blunt tusks; shaggy dark brown hair pulled back in a short low tail with loose strands at the temples, thick dark stubble over the jaw and upper lip; tired amber eyes under drooping lids",
+  "body": "hunk",
+  "bodyText": "a towering shipyard worker's build, with wide, heavy shoulders, a full, sculpted chest, a flat stomach of clear hard muscle, big rounded arms and strong, solid thighs, moss-green skin with smudges of black tar on the forearms",
   "mark": "",
   "heightCm": 189,
-  "bulge": "large",
+  "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a snug tar-stained faded-linen loincloth on a knotted pitch-black cord belt with nothing hanging from it, a tar-brown rag tied round his brow as a sweatband; chest, belly, arms, legs and feet bare",
+  "clothes": "a snug tar-stained faded-linen loincloth on a knotted pitch-black cord belt with nothing hanging from it, a tar-brown rag tied round his brow as a sweatband; chest, stomach, arms, legs and feet bare",
   "palette": [
    [
     "pitch black",
@@ -134,7 +134,7 @@
   "restraint": "A small blank iron tag hangs from a rough hide thong tied round his left upper arm, the thong biting into the thick muscle.",
   "jobPiece": "a long iron tar ladle",
   "keepsake": "",
-  "lowerGarment": "a snug tar-stained faded-linen loincloth"
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

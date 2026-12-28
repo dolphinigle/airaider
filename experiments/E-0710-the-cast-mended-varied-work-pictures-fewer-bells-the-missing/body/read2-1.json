@@ -1,0 +1,52 @@
+[
+{
+"id": "elf-man/smithing-5",
+"field": "sprites.surprised",
+"why": "\"apron in ribbons\", but he wears no apron in row, splash or torn; it is his open linen shirt that tears."
+},
+{
+"id": "catkin-man/thrall-alchemy-1",
+"field": "sprites.celebrate",
+"why": "\"bared white stomach\" contradicts the round-necked, shin-length gown, which covers his stomach and has no front opening."
+},
+{
+"id": "southerner-man/melee-unorthodox-3",
+"field": "sprites.sad",
+"why": "\"dead leaf button\" is garbled and reads as a withered leaf; the jerkin's buttons are leaf-shaped silver."
+},
+{
+"id": "southerner-man/melee-unorthodox-3",
+"field": "row.twist",
+"why": "\"Mediterranean gondolier type of ferryman\" is broken English; should read \"gondolier-like ferryman\" or simply \"gondolier\"."
+},
+{
+"id": "catkin-man/magic-unorthodox-1",
+"field": "row.face",
+"why": "\"mature-voiced but youthful adult lion face\" is broken wording: a face cannot be mature-voiced."
+},
+{
+"id": "dragonkin-man/thrall-ranged-unorthodox-1",
+"field": "row.clothes",
+"why": "The glass flower locket in splash.out and sprites.sad is missing from the row's clothes and kit."
+},
+{
+"id": "orc-man/thrall-animal-handling-3",
+"field": "row.clothes",
+"why": "The carved wooden cow on a neck cord, in splash.out and several sprites, is missing from the row's clothes and kit."
+},
+{
+"id": "southerner-man/thrall-melee-natural-or-beast-1",
+"field": "splash",
+"why": "Splash is empty: no pose, place, outfit or look, so the big picture is unfinished."
+},
+{
+"id": "southerner-man/thrall-melee-natural-or-beast-1",
+"field": "sprites",
+"why": "Sprites are empty: no who line or poses, so the small pictures are unfinished."
+},
+{
+"id": "westerner-man/thrall-magic-4",
+"field": "sprites.windup",
+"why": "\"Arms spread wide\" is impossible with the row's restraint: wrist manacles joined by a short chain."
+}
+]

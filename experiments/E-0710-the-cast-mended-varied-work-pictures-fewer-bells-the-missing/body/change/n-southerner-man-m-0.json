@@ -1,0 +1,206 @@
+{
+"southerner-man/animal-companion-1": {
+"id": "southerner-man/animal-companion-1",
+"row": {
+"bodyText": "quick, wiry build as nimble as his mongoose: sinewy arms with veined forearms, a trim brown chest and a tight ridged stomach, long springy thighs",
+"clothes": "tight chilli-red cotton shirt tucked in and lying close over his chest and flat stomach, sleeves pushed to the elbow, short quilted dusty-lilac vest left unbuttoned, snug mongoose-brown fitted trousers on a plain belt with nothing hanging from it, soft brown boots"
+},
+"splash": {},
+"sprites": {
+"who": "Indian man, slim wiry build with sinewy arms and tight flat stomach, messy black hair, thick black moustache, chilli-red shirt with a mongoose inside",
+"torn": "red shirt ripped open over the stomach, vest ripped at the shoulder, one trouser leg torn"
+},
+"note": ""
+},
+"southerner-man/firearm-1": {
+"id": "southerner-man/firearm-1",
+"row": {
+"bodyText": "spare, sea-hardened build, stringy tanned arms knotted with muscle from hauling contraband, a taut sun-browned chest, sharp hips and a lean washboard stomach",
+"clothes": "salt-stained faded-teal waistcoat hanging open over a bare chest and lean stomach, loose dark rum-brown canvas trousers rolled at the calf, a wide brass-buckled leather belt, rope sandals",
+"clothingSubtype": "open waistcoat over bare chest and stomach"
+},
+"splash": {
+"out": "a salt-stained faded-teal waistcoat hanging open over a bare chest and lean stomach, loose dark rum-brown canvas trousers rolled at the calf, a wide brass-buckled belt, rope sandals"
+},
+"sprites": {
+"who": "Tanned Southern island man, lean and wiry with knotted arms and a hard flat stomach, scruffy beard and short ponytail, open teal waistcoat, brass bell-mouthed blunderbuss.",
+"idle": "He rests his blunderbuss across his lean stomach and side-eyes the viewer suspiciously.",
+"talk": "He leans in chin first and jabs a long finger to the right, grumbling.",
+"attack": "He charges shoulder first to the right, thrusting the bayoneted blunderbuss out with both hands, roaring."
+},
+"note": ""
+},
+"southerner-man/elemental-1": {
+"id": "southerner-man/elemental-1",
+"row": {
+"bodyText": "tall, rangy and weathered like a wind-bent tree, long sinewy arms, a lean deep brown chest and a tight stomach with every muscle clearly drawn",
+"clothes": "a sleeveless knee-length dark brown mud-cloth coat patterned in pale silver-grey, worn open over his bare chest and tight flat stomach, parched-yellow cloth trousers wrapped tight at the shins, bare feet"
+},
+"splash": {
+"out": "a sleeveless knee-length dark brown mud-cloth coat patterned in pale silver-grey, open over his bare chest and tight flat stomach, parched-yellow trousers wrapped tight at the shins, bare feet"
+},
+"sprites": {
+"who": "Tall, rangy Tribal man with deep brown skin, long sinewy limbs, short greying locs, a thick beard, a tight bare stomach, an open patterned mud-cloth coat and a rain-stick staff"
+},
+"note": ""
+},
+"southerner-man/nature-5": {
+"id": "southerner-man/nature-5",
+"row": {
+"bodyText": "loose-limbed palm-climber's build, long brown arms and legs strung with light, tight muscle, a slim smooth chest and a narrow, rippled stomach",
+"face": "a Polynesian islander face, warm brown skin, long messy loose black curls, sleepy half-lidded brown eyes, a broad soft nose, lean cheeks, a short neat jaw",
+"clothes": "bare chest and rippled flat stomach, snug hibiscus-pink cotton knee breeches gathered at the knee with foam-mint ties, a coconut-husk fibre belt with nothing hanging from it, a foam-mint flower crown in his curls, bare feet"
+},
+"splash": {
+"out": "snug hibiscus-pink cotton knee breeches with pale mint ties at the knee, a coconut-fibre belt, a mint-coloured flower crown, bare chest and rippled flat stomach, bare feet",
+"look": "warm brown skin, long messy loose black curls, sleepy half-lidded brown eyes, lean cheeks, a short neat jaw"
+},
+"sprites": {
+"who": "Island southerner man, slim and wiry with long climber's limbs and a rippled brown stomach, long messy black curls, mint flower crown, hibiscus-pink knee breeches and woven climbing strap.",
+"sad": "He lies on his front, chin on his arms, flower crown slipped over one eye.",
+"talk": "He scratches his flat stomach and waves one floppy hand, chatting with a sleepy smile."
+},
+"note": ""
+},
+"southerner-man/frost-2": {
+"id": "southerner-man/frost-2",
+"row": {
+"bodyText": "slim, sinewy net-hauler's build, long arms with firm, stringy strength, a narrow tight chest and a trim hard waist, warm brown hands and neck",
+"clothes": "tight cold-navy quilted wool waistcoat buttoned over the flat stomach, thick iceberg-blue wool shirt close along the arms, long mustard knitted scarf wound twice, fitted navy breeches, sealskin boots"
+},
+"splash": {
+"out": "a tight cold-navy quilted waistcoat buttoned over his flat stomach, a thick iceberg-blue wool shirt with long sleeves, a long mustard knitted scarf, navy breeches, sealskin boots"
+},
+"sprites": {
+"who": "Island man, slim and sinewy with long strong arms and a trim waist, short black curls, full round beard, long mustard scarf, frosted fishing net",
+"torn": "the waistcoat ripped open over his flat stomach, one shirt sleeve ripped off, the breeches torn at the thigh"
+},
+"note": ""
+},
+"southerner-man/lightning-4": {
+"id": "southerner-man/lightning-4",
+"row": {
+"bodyText": "slender, willowy princely build, smooth light olive shoulder and flat chest, slim graceful arms, a narrow waist, long legs and fine-fingered hands"
+},
+"splash": {},
+"sprites": {
+"who": "Mediterranean man, slender and long-legged with a smooth flat chest, long swept silver hair, flowing platinum-white robe baring one shoulder, needle-thin violet lightning bolt at his fingertip."
+},
+"note": ""
+},
+"southerner-man/intimidation-7": {
+"id": "southerner-man/intimidation-7",
+"row": {
+"bodyText": "slim, reed-graceful build under the robe, a long fair smooth neck and slender forearms, softly sloping shoulders, a narrow waist under the sash and quiet, elegant hands"
+},
+"splash": {},
+"sprites": {
+"who": "Desert man, slim graceful build with a narrow waist, long straight white hair tied low, luminous gold eyes, long moon-silver robe with moss-green sash, brass lamp on a chain"
+},
+"note": ""
+},
+"southerner-man/blood-1": {
+"id": "southerner-man/blood-1",
+"row": {
+"bodyText": "tall, sleek aristocratic build, a smooth flat olive chest and stomach tapering to a very narrow waist, slim arms, long elegant legs and refined, tapering hands"
+},
+"splash": {},
+"sprites": {
+"who": "Mediterranean man, tall and slender with a narrow waist, long slick black hair with a sharp widow's peak, high-collared teal coat open over smooth bare chest, glowing crimson goblet"
+},
+"note": ""
+},
+"southerner-man/magic-unorthodox-2": {
+"id": "southerner-man/magic-unorthodox-2",
+"row": {
+"bodyText": "a tall, flower-stem slender build with gentle shoulders, slim arms and delicate wrists, a slight waist, long light legs and beautiful careful hands, fair warm-toned skin"
+},
+"splash": {},
+"sprites": {
+"who": "Indian man, tall and slender with slim arms and delicate hands, long loose dark braid threaded with pink petals, three-tiered petal-hemmed green smock, brass powder tray"
+},
+"note": ""
+},
+"southerner-man/spirit-nature-3": {
+"id": "southerner-man/spirit-nature-3",
+"row": {
+"bodyText": "tall, fresh athletic build, broad square shoulders, powerful arms and a firm full chest, crisp abs on a flat stomach, sturdy long legs, warm brown skin over chest and stomach",
+"heightCm": 186,
+"clothes": "a forest-green boiled-leather armour coat to mid-thigh, smooth and hard over his broad chest and flat stomach, buckled shut from collar to waist with six wide buff straps and brass buckles, a thick buff leather yoke with scalloped edges lying over the shoulders and upper chest, short stiff sleeves baring his forearms, buff breeches, tall brown boots"
+},
+"splash": {
+"out": "a closed forest-green boiled-leather armour coat to mid-thigh, buckled shut over chest and flat stomach with wide buff straps, a scalloped buff leather yoke, short stiff sleeves, buff breeches, tall brown boots"
+},
+"sprites": {
+"who": "Tall, athletic, broad-shouldered young Indian man with short black curls and light moustache, green leather armour coat, small glowing lilac elephant-calf spirit.",
+"torn": "the armour coat burst open over chest and stomach, one sleeve and breeches leg ripped"
+},
+"note": ""
+},
+"southerner-man/alchemy-1": {
+"id": "southerner-man/alchemy-1",
+"row": {
+"bodyText": "tall, statuesque build carved by years at the paddle, mighty olive-skinned arms and wide shoulders, a deep hard chest and a firm flat stomach with clear-cut muscle",
+"heightCm": 185,
+"clothes": "sleeveless soap-green linen shirt hanging open over the broad chest and firm flat stomach, sturdy fitted vat-black cotton trousers on a plain linen-white belt with nothing hanging from it, simple leather sandals"
+},
+"splash": {
+"out": "a sleeveless soap-green linen shirt hanging open over his chest and firm flat stomach, fitted black cotton trousers, a plain linen-white belt, simple leather sandals"
+},
+"sprites": {
+"who": "Mediterranean man, tall and athletic, wide shoulders, broad hard chest, strong arms and firm flat stomach, short tight greying curls, thick dark moustache, open sleeveless soap-green shirt."
+},
+"note": ""
+},
+"southerner-man/cooking-2": {
+"id": "southerner-man/cooking-2",
+"row": {
+"bodyText": "tall, gloriously athletic build he loves to show off, a broad sculpted brown chest, round hard shoulders, muscular arms and a flat stomach of deep-cut abs",
+"heightCm": 187,
+"clothes": "knee-length saffron silk kurta with a deep keyhole slit from the collar to the stomach baring his brown chest and the top of his hard abs, short sleeves showing his muscular forearms, a burnt-chili cotton sash wound twice at the waist with its end tucked in, fitted cardamom-green churidar trousers gathered at the ankle, tan leather sandals"
+},
+"splash": {
+"out": "a knee-length saffron silk kurta with a deep keyhole slit baring his chest and upper abs, short sleeves, a burnt-chili cotton sash, fitted cardamom-green churidar trousers, tan leather sandals"
+},
+"sprites": {
+"who": "Indian man, tall and athletic with broad shoulders, sculpted chest and hard flat abs, swept-back wavy black hair, short black beard, saffron kurta, long brass ladle, copper pot",
+"rest": "He lounges curled against a flour sack, fanning his bare abs with a limp flatbread, drowsy.",
+"surprised": "He hides his bare abs behind the copper pot, kurta hanging in ribbons, gasping and blushing.",
+"celebrate": "He shimmies with his bare chest out, whirling his sash overhead in one hand, laughing.",
+"attack": "He cracks the long brass ladle down hard to the right, his whole broad back behind it, shouting."
+},
+"note": ""
+},
+"southerner-man/melee-unorthodox-3": {
+"id": "southerner-man/melee-unorthodox-3",
+"row": {
+"bodyText": "lean, rope-tough boatman's build, long light olive arms corded from years at the rudder, square wiry shoulders, a tight chest over a hard flat stomach",
+"clothes": "close canal-navy wool jerkin with small leaf-shaped silver buttons, stretched snug across the chest and flat stomach, mist-green and cream striped sleeves, snug navy trousers, low straw-coloured leather boots",
+"clothingSubtype": "tight jerkin over the stomach"
+},
+"splash": {
+"out": "a close canal-navy wool jerkin with small silver leaf buttons, shut over chest and stomach, long mist-green and cream striped sleeves, snug navy trousers, low straw-coloured leather boots"
+},
+"sprites": {
+"who": "Mediterranean man, lean and wiry with long corded arms, recognisable by his droopy brown moustache, navy jerkin with striped sleeves and broken ship's rudder."
+},
+"note": ""
+},
+"southerner-man/polearm-3": {
+"id": "southerner-man/polearm-3",
+"row": {
+"bodyText": "lean, wiry build, slim and hard as tarred rigging, long olive arms and shoulders roped with tight muscle, a narrow waist, a spare firm chest over a flat, hard-ridged stomach, long sinewy legs",
+"clothes": "a buttoned storm-blue harbour captain's coat fitted close over the chest and flat stomach, rust-brown cuffs and collar, a broad white leather belt with a plain brass buckle, dark grey trousers, tall black boots"
+},
+"splash": {},
+"sprites": {
+"who": "Lean, wiry Mediterranean man with long roped arms and a flat hard stomach, buzzed hair, square-cut beard, buttoned storm-blue captain's coat, white belt, hooked billhook.",
+"sad": "He sits hunched over his knees, rubbing tarnish off his brass belt buckle, jaw set.",
+"surprised": "He grabs his belt with both hands, one brow jolted up, lean chest showing through his burst coat.",
+"torn": "the captain's coat burst open over chest and stomach, one sleeve ripped off, trousers split at the knee",
+"celebrate": "He leans back and slaps his broad belt with one hand, chest out, smirking grimly.",
+"attack": "He slams the billhook down far to the right, his whole wiry body behind it, teeth clenched."
+},
+"note": ""
+}
+}

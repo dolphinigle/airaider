@@ -303,7 +303,7 @@
    "blow": "trips and swings the acorn pouch full circle"
   },
   "art": {
-   "who": "Heavy-set, soft, round-bellied orc woman with mossy green skin, two messy brown braids, a patched blue bib dress, and a small bristly boar",
+   "who": "Curvy orc woman with a tidy waist, broad rounded hips and thick firm thighs, with mossy green skin, two messy brown braids, a patched blue bib dress, and a small bristly boar",
    "idle": "She hugs her acorn pouch to her chest, fretting, her small boar leaning on her shins.",
    "sad": "She wipes her nose on her checked kerchief, tearful, her small boar nuzzling her.",
    "leisure": "She sits knitting a lumpy blue sock, her small boar holding up one trotter for it.",
@@ -663,7 +663,7 @@
    "blow": "swings the squealing bag round by its pipes"
   },
   "art": {
-   "who": "Heavy-set, soft orc woman, very full bust, round belly, warm green skin, big loose ginger curls, amber tavern dress, bagpipes with raspberry tassels",
+   "who": "Orc woman with a full bust, a cinched waist, a flat stomach, broad hips and thick strong thighs, warm green skin, big loose ginger curls, amber tavern dress, bagpipes with raspberry tassels",
    "idle": "She squeezes her bagpipes under one arm, hip cocked, winking merrily at the viewer.",
    "sad": "She sits slumped over the bagpipes sagging empty in her lap, sniffling.",
    "leisure": "She lifts a tankard, delighted, wearing a thick moustache of ale foam.",
@@ -681,6 +681,42 @@
    "carry": "Bagpipes under left arm, right hand swishing skirt",
    "swing": "right",
    "grip": "both hands"
+  }
+ },
+ {
+  "id": "artistry-6",
+  "concept": {
+   "idle": "unfurls her feather fan beneath a lifted chin",
+   "sad": "sinks into her pooled satin skirts, fan drooping",
+   "leisure": "autographs a little portrait of herself",
+   "rest": "gargles honeyed water, slippers kicked off",
+   "talk": "announces another farewell, hand against her brow",
+   "angry": "snaps the feather fan shut, tusks thrust out",
+   "surprised": "bursts her bodice laces mid-note, train torn",
+   "celebrate": "gathers armfuls of thrown roses to her chest",
+   "work": "rises tiptoe, sinks into a thunderous low note",
+   "walk": "train swept over one arm, fan held high",
+   "blow": "blasts the foe with one point-blank low note"
+  },
+  "art": {
+   "who": "Orc woman, grand and very full-figured, jade-green skin, small gold-ringed tusks, a great pile of auburn curls, scarlet gown with long train, and big feather fan",
+   "idle": "She spreads her feather fan beneath her lifted chin, waiting grandly for applause.",
+   "sad": "She sinks down into her pooled skirts, head bowed, the feather fan drooping from her hand.",
+   "leisure": "She signs a little portrait of herself with a long quill, thoroughly enchanted by it.",
+   "rest": "She slumps on a stool, slippers kicked off, head thrown back, gargling from a cup.",
+   "talk": "She announces her farewell, back of one hand on her brow, the other arm flung out.",
+   "angry": "She snaps her feather fan shut and points it like a sword, tusks thrust out.",
+   "surprised": "She gasps grandly mid-song, one hand to her bursting bodice seams, fan flying away.",
+   "torn": "the bodice seams burst at the waist, the long train ripped off, the skirt split at one side",
+   "celebrate": "She hugs a huge armful of thrown roses to her chest, head back, radiant.",
+   "a": "She rises on tiptoe with her feather fan held high, drawing in an enormous breath.",
+   "b": "She sinks into a deep bend, sweeping her feather fan low, bellowing a thunderous low note.",
+   "other": "",
+   "windup": "She rears back to the left, chest swelling with breath, the closed fan raised high behind her.",
+   "attack": "She throws herself forward to the right, roaring out one note, the fan flung out ahead.",
+   "carry": "Train over the left arm, fan held high in right",
+   "swing": "none",
+   "grip": "right hand"
   }
  },
  {
@@ -1420,7 +1456,7 @@
   },
   "art": {
    "who": "Orc woman, tall and willowy, slate grey-green skin, slim tusks, waist-long iron-grey braid, cedar orange kerchief, long lake blue dress, iron hammer, marble head",
-   "idle": "She carries the marble grandmother's head on her hip, gazing calmly.",
+   "idle": "She carries the marble grandmother's head on her hip like a child, gazing calmly.",
    "sad": "She cradles the marble head and strokes its cheek with one thumb, her head bowed.",
    "leisure": "She kneels and rubs charcoal over paper laid on a small old gravestone, absorbed.",
    "rest": "She sits on a marble block, wiping stone dust from her eyes with her kerchief.",
@@ -2391,7 +2427,7 @@
    "blow": "heaves a stone block round on its water rope"
   },
   "art": {
-   "who": "Orc woman, clay grey-green skin, heavy-set and soft with a round belly and thick forearms, low dark brown bun, blunt tusks, wide red belt, blue skirt.",
+   "who": "Orc woman, clay grey-green skin, strong and womanly with a full bust, clear waist, flat stomach, wide hips, full muscled thighs and strong forearms, low dark brown bun, blunt tusks, wide red belt, blue skirt.",
    "idle": "She stands with her mallet on her shoulder, river water coiled round her arm, smiling gently.",
    "sad": "She kneels and watches water run out through her cupped hands, close to tears.",
    "leisure": "She whittles a tiny wooden house in her palm with a small knife, tenderly absorbed.",
@@ -4237,8 +4273,8 @@
    "surprised": "She grabs the big ox horns suddenly sprouting from her head, her dress bursting open, stunned.",
    "torn": "side cords snapped, hide skirt split to the hip, one forearm wrap hanging loose",
    "celebrate": "She swings a big cowbell high overhead with both hands, eyes closed, smiling blissfully.",
-   "a": "The black ox stands with a rope tied to its yoke, the rope running over a beam to a low basket with a thrall in it, calm.",
-   "b": "The black ox steps forward, and the rope lifts the basket with the clinging thrall high, calm.",
+   "a": "She stands as a horned ox beast, gripping a beam rope, a thrall crouched in its low basket, calm.",
+   "b": "She hauls the rope down to her waist, and the basket lifts the clinging thrall high, calm.",
    "other": "thrall",
    "windup": "Half turned into a great horned ox, she coils back to the left, horns low, fists drawn back.",
    "attack": "As a huge horned ox beast, she lunges far right, hooking her horns upward, fists thrust forward.",
@@ -4767,8 +4803,8 @@
    "blow": "rams her round belly forward, basket held safe"
   },
   "art": {
-   "who": "Orc woman, heavy-set and soft with a round belly, slate green skin, wide straw hat with a red band, large upcurved tusks with iron rings",
-   "idle": "She hugs her basket of strawberries against her belly with both big forearms, scowling and blushing.",
+   "who": "Orc woman, broad-hipped with full solid thighs, a clear waist and a flat stomach, slate green skin, wide straw hat with a red band, large upcurved tusks with iron rings",
+   "idle": "She hugs her basket of strawberries against her waist with both strong forearms, scowling and blushing.",
    "sad": "She pulls the wide straw hat down over her face with both hands, shoulders slumped.",
    "leisure": "She kneels over a small potted strawberry seedling, carefully tying a red ribbon round it, blushing.",
    "rest": "She sits on the ground, one wooden shoe in her hand, wiggling her stockinged toes contentedly.",
@@ -4781,7 +4817,7 @@
    "b": "She kneels leaning forward, the trowel driven deep into the soil beside the small strawberry plant, scowling.",
    "other": "",
    "windup": "She leans far back to the left on one foot, basket held up behind her, scowling.",
-   "attack": "She charges to the right, round belly thrust out first, basket held safely behind her, bellowing.",
+   "attack": "She charges to the right, one broad hip thrust out first, basket held safely behind her, bellowing.",
    "carry": "Strawberry basket on the left hip",
    "swing": "right",
    "grip": "left hand"
@@ -5127,16 +5163,16 @@
    "blow": "spins twice, clubbing with the goedendag's thick end"
   },
   "art": {
-   "who": "Big, heavy-set, soft orc woman with a round belly, light leaf-green skin, two short thick blonde pigtails, blunt tusks and a stout spiked club-spear.",
+   "who": "Very tall orc woman with a well-marked waist, flat stomach, broad hips and big springy thighs, light leaf-green skin, two short thick blonde pigtails, blunt tusks and a stout spiked club-spear.",
    "idle": "She waves hello with a high, open hand, her goedendag tucked upright under one arm, beaming.",
    "sad": "She pulls both pigtails down under her chin and stands with her toes turned in, miserable.",
-   "leisure": "She holds a fat woolly caterpillar up on one finger and whispers to it behind her hand, delighted.",
+   "leisure": "She holds a big woolly caterpillar up on one finger and whispers to it behind her hand, delighted.",
    "rest": "She sits with her legs splayed, biting into a whole cheese wheel held in both hands, blissful.",
    "talk": "She leans to the right and bleats like a sheep, curled fingers at her temples as horns.",
    "angry": "She rams her goedendag spike-first into the turf with both fists, cheeks puffed in a pout.",
    "surprised": "She rocks back on her heels, holding up a snapped vest cord, still smiling with raised brows.",
    "torn": "the vest's lower edge and one side, one leg of the breeches",
-   "celebrate": "She somersaults through the air, curled around her round belly, pigtails flying and boots up, laughing.",
+   "celebrate": "She somersaults through the air, knees tucked to her chest, pigtails flying and boots up, laughing.",
    "a": "She swings her goedendag back one-handed beside a straw wolf, waving her other hand high, beaming.",
    "b": "She whacks the straw wolf with the iron-banded head, straw bursting out, still waving, laughing merrily.",
    "other": "",
@@ -8583,7 +8619,7 @@
    "blow": "swings the club round, spinning herself along"
   },
   "art": {
-   "who": "Orc woman, heavy-set, soft and peachy-green with a round bare belly, two fluffy bubblegum-pink braids, a knotted checked shirt and a huge wooden club with padded head.",
+   "who": "Orc woman, peachy-green, with full springy thighs, round wide hips, a nipped-in waist and a bare flat stomach, two fluffy bubblegum-pink braids, a knotted checked shirt and a huge wooden club with padded head.",
    "idle": "She hugs her huge upright club, cheek squashed against its padded head, smiling dreamily at the viewer.",
    "sad": "She stands with her toes turned in, twisting the end of one braid, pouting.",
    "leisure": "She balances a toffee apple on her flexed upper arm, giggling as it wobbles.",
@@ -8691,10 +8727,10 @@
    "blow": "charges belly-first behind the heavy clay tub"
   },
   "art": {
-   "who": "Orc woman, tall, heavy and soft with a round belly and big arms, warm brown-green skin, short fluffy russet curls, terracotta poncho, wooden clay tub",
+   "who": "Orc woman, tall, long-legged and bottom-heavy with a cinched waist, flat stomach, lush wide hips, thick firm thighs and strong arms, warm brown-green skin, short fluffy russet curls, terracotta poncho, wooden clay tub",
    "idle": "She holds out her full water dipper in both hands, offering it with a shy smile.",
    "sad": "She holds her water dipper upside down and sadly watches one last drop fall from it.",
-   "leisure": "She sits cradling a fat little clay hen, shaping its tail with her thumbs, smiling fondly.",
+   "leisure": "She sits cradling a little clay hen, shaping its tail with her thumbs, smiling fondly.",
    "rest": "She sits hugging her wooden tub, fast asleep with her cheek squashed on its rim.",
    "talk": "She stirs the air with her dipper as she explains, her other hand shyly at her cheek.",
    "angry": "She punches her fist deep into a tub of wet clay, pouting, clay splashing up.",
@@ -8704,8 +8740,8 @@
    "a": "She stoops at a small woven wattle panel, both muddy palms pressed to its bottom edge, mild.",
    "b": "She straightens, both palms smearing the mud up to the wattle panel's top edge, softly content.",
    "other": "",
-   "windup": "She leans far back to the left, hugging the heavy clay tub to her belly, cheeks puffed.",
-   "attack": "She charges to the right belly-first, ramming the heavy clay tub out ahead, eyes squeezed shut.",
+   "windup": "She leans far back to the left, hugging the heavy clay tub to her waist, cheeks puffed.",
+   "attack": "She charges to the right shoulders-first, ramming the heavy clay tub out ahead, eyes squeezed shut.",
    "carry": "Clay tub on her head, dipper in the right hand",
    "swing": "right",
    "grip": "both hands"
@@ -8871,22 +8907,22 @@
    "blow": "bowls the melon underarm into someone's shins"
   },
   "art": {
-   "who": "Orc woman, heavy-set and soft with a round belly and broad hips, olive-green skin, tousled dark green hair, sleepy eyes, two short rounded tusks.",
-   "idle": "She hugs a big striped melon on her belly, swaying sleepily with a contented smile.",
+   "who": "Orc woman, wide-hipped with full strong thighs, a clear waist and a flat stomach, olive-green skin, tousled dark green hair, sleepy eyes, two short rounded tusks.",
+   "idle": "She hugs a big striped melon to her stomach, swaying sleepily with a contented smile.",
    "sad": "She sits hunched over her big melon, chin sunk on top of it, gloomy.",
    "leisure": "She sits spitting melon seeds at her own raised big toe, lazily amused.",
    "rest": "She slouches on the ground, scooping melon out of half a rind, drowsy and full.",
    "talk": "She knocks on the melon under her arm while chatting, one ear bent to it, curious.",
    "angry": "She growls through a huge bite of melon rind, shoulders hunched, thoroughly grumpy.",
    "surprised": "She lands bottom first in her bursting melon, shirt torn at the shoulder, suddenly wide awake.",
-   "torn": "the shirt in ribbons across the belly and one side, one trouser leg ripped open",
+   "torn": "the shirt in ribbons across the midriff and one side, one trouser leg ripped open",
    "celebrate": "She sways with both arms up, half a hollow melon on her head, grinning drowsily.",
    "a": "She kneels behind a big striped melon, arms stretched over it, hands on its far side, drowsy.",
    "b": "She kneels leaning back, both hands rolling the big striped melon toward her knees, drowsily content.",
    "other": "",
    "windup": "She leans back to the left, the melon swung high behind her in one hand, grumpy.",
    "attack": "She lunges low to the right, bowling the melon underarm at full stretch, grinning.",
-   "carry": "Melon on the left shoulder, right hand scratching belly",
+   "carry": "Melon on the left shoulder, right hand scratching hip",
    "swing": "none",
    "grip": "right hand"
   }
@@ -9015,8 +9051,8 @@
    "blow": "rams the jug's round belly into a stomach"
   },
   "art": {
-   "who": "Orc woman, heavy-set and soft with a round belly and broad hips, olive-green skin, sleek black chin-length hair, small tusks, big round wine jug.",
-   "idle": "She strokes the round belly of her wine jug, beckoning the viewer with half-lidded eyes.",
+   "who": "Orc woman, sultry and curvy with a clear waist, lavish hips and full thighs, olive-green skin, sleek black chin-length hair, small tusks, big round wine jug.",
+   "idle": "She strokes the curved side of her wine jug, beckoning the viewer with half-lidded eyes.",
    "sad": "She sits hunched over the wine jug, murmuring into its open mouth, lonely and downcast.",
    "leisure": "She breathes in the steam from a little cup of warm wine, eyes closed in bliss.",
    "rest": "She sits curled round the corked wine jug, hugging it with both arms and snoring happily.",
@@ -9029,7 +9065,7 @@
    "b": "She leans across the small barrel and clinks her cup against the buyer's raised cup, laughing warmly.",
    "other": "tavern buyer",
    "windup": "She twists away to the left, hugging the big wine jug back against her hip, glaring.",
-   "attack": "She lunges to the right and rams the jug's round belly forward with both arms, roaring.",
+   "attack": "She lunges to the right and rams the round jug forward with both arms, roaring.",
    "carry": "Wine jug on the left shoulder",
    "swing": "right",
    "grip": "both hands"
@@ -9717,6 +9753,42 @@
    "carry": "Spade upright before her in both hands, like a candle",
    "swing": "none",
    "grip": "both hands"
+  }
+ },
+ {
+  "id": "thrall-smithing-6",
+  "concept": {
+   "idle": "spins the open padlock round one finger, whistling",
+   "sad": "clicks a padlock open and shut, chin propped",
+   "leisure": "untangles an iron ring puzzle, chuckling",
+   "rest": "eats bread toasted on her steel file",
+   "talk": "shrugs, holding up the wrong key",
+   "angry": "snaps a padlock shut, smiling flatly",
+   "surprised": "loses her torn apron, keys raining everywhere",
+   "celebrate": "shakes her keys like a tambourine",
+   "work": "saws her file across a giant clamped key",
+   "walk": "padlock hooked on finger, file behind ear",
+   "blow": "punches with the brass padlock over her knuckles"
+  },
+  "art": {
+   "who": "Orc woman, mature, sturdy and busty, moss-green, with a messy black bun, small tusks, a hide apron hung with keys and an iron collar.",
+   "idle": "She spins the big open padlock round one finger, whistling, brows raised innocently.",
+   "sad": "She sits with chin propped on one fist, clicking the big padlock shut, gazing at nothing.",
+   "leisure": "She tugs at a tangled iron ring puzzle held up before her nose, chuckling.",
+   "rest": "She squats on her heels, contentedly biting a slice of toast off her steel file.",
+   "talk": "She shrugs broadly, holding up one bent key with an innocent smile.",
+   "angry": "She snaps the big padlock shut between both hands, with a flat, dangerous smile.",
+   "surprised": "She stumbles back, arms flung up, as her apron rips away and keys rain everywhere.",
+   "torn": "the apron ripped off its straps, one shirt sleeve, one trouser leg above the knee",
+   "celebrate": "She shakes a great ring of keys overhead like a tambourine, hips swinging, laughing.",
+   "a": "She leans back, drawing her file up across a giant key clamped in a small vise.",
+   "b": "She leans hard forward, pushing her file down across the giant key in the small vise.",
+   "other": "",
+   "windup": "She leans away to the left, right fist cocked high behind her, padlock over its knuckles.",
+   "attack": "She throws her whole weight into a long right punch, brass padlock over her knuckles, grinning.",
+   "carry": "Padlock hooked on right finger, file behind ear",
+   "swing": "left",
+   "grip": "right hand"
   }
  },
  {

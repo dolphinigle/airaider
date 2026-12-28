@@ -42,5 +42,49 @@
   "jobPiece": "a copper ladle of blue flame",
   "keepsake": "a small copper tasting cup on a cord",
   "work": "Mage: lights the tower's cold braziers with ladles of blue flame"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-fire",
+  "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fire-3",
+  "name": "Dragonkin volcano-queen thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A fallen dragonkin volcano queen who insists she despises everyone here, yet circles them in flame whenever danger comes.",
+  "personality": "imperious, prickly, fiery, secretly protective",
+  "expression": "a scornful frown with a faint, betraying blush",
+  "face": "a regal, striking mature woman's face with clear deep-bronze skin, sharp frown lines between the brows and fine creases at the eyes; high angular cheekbones, a long proud nose, dark full lips and a firm chin; ember-red hair swept back from the brow, falling straight and heavy to the hips and fading to ash-grey ends; molten-orange eyes with slit pupils; a matched pair of smooth, polished black dragon horns raked back to sharp points",
+  "body": "mature",
+  "bodyText": "a mature woman's tall, voluptuous figure, a very full bust, a clear waist, wide hips and strong soft thighs, clear deep-bronze skin; a heavy obsidian-black dragon tail covered in scales, very thick at the base, with a row of jagged plates along the top that glow orange at their roots",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "royal robe open over a low-cut bodice and slit skirt",
+  "clothes": "a torn black royal robe with wide trailing sleeves and a molten-orange lining, scorched along the hem and hanging open from the shoulders, over a firm boned bodice covered in polished obsidian plates with a low neckline, a long black silk skirt slit to mid-thigh with a frayed orange border, a tarnished gold girdle, and bare feet",
+  "palette": [
+   [
+    "obsidian black",
+    "#26232a"
+   ],
+   [
+    "molten orange",
+    "#e0662a"
+   ],
+   [
+    "tarnished gold",
+    "#c39a3f"
+   ]
+  ],
+  "kit": "a broad ring of molten orange flame that burns round her open hands",
+  "variant": "ring of flame",
+  "disposition": "Resentful",
+  "before": "A queen who ruled a volcano and its people",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad, heavy cuff of scratched gold is locked round each wrist, the two not joined and with no chain.",
+  "jobPiece": "a ring of molten flame",
+  "keepsake": "gold horn bands set with cracked fire opals",
+  "work": "Mage: keeps the tower's great furnace burning with her own flame"
  }
 ]
