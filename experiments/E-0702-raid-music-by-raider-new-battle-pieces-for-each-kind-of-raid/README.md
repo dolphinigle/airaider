@@ -5,7 +5,7 @@ date: 2026-12-27
 status: done
 type: research
 question: Which new, free-to-sell battle piece fits each kind of raider at the gates, now that PeriTune is used up?
-verdict: "The designer picked by ear: nine raiders keep their piece, four get another, two share one, Grotesques goes to the eldritch places, Raeuber to the fort in winter; ready, not yet in the game."
+verdict: "The designer picked by ear: nine raiders keep their piece, four get another, two share one, Grotesques goes to the eldritch places, Raeuber to the fort in winter."
 decisions: [D-1103]
 commit:
 ---
@@ -69,4 +69,4 @@ A raid now plays its raiders' own piece in v5 and in v6's player. The designer's
 - **Liked, in reserve:** The Howling Wolf, SAMURAI BLADE.
 - **Out for their terms (point 3609):** PeriTune's works from March 2026 on (*Relentless*, *Gilded Bazaar*, *Emperor's Capital*) may go in a paid game only if it is encrypted (https://peritune.com/about/). The designer does not want that. Bring no new piece with such terms.
 
-**READY, NOT YET IN THE GAME:** waits for the designer's word that files may go into the shared `assets` folder. Everything is built and checked: `picks.py` writes `raw/library.json`, `raw/CREDITS.txt` beside it, the three new masters (`raid-youfulca-deadly`, `raid-war-on-water`, `hold-jan125-raeuber`) in `raw/masters`. With the new catalogue in place v5's typecheck, its music tests and the catalogue tests pass. To put it in: copy the three masters to `v6/apps/game/music/audio` and push the assets repo; copy the catalogue and credits, commit, push; update [music.md](../../docs/design/music.md) and the counts in the authoring guide (788 recordings, fort 394: winter 95); once folder 1 has pulled, `git rm` the five masters that are out (`raid-arabian-princess`, `-champion-fight`, `-march-of-devils-dome`, `-march-of-the-horde`, `-pirates-orchestra`).
+**In the game since 2026-12-29** (the designer: "its fine. save and record"). Made by `picks.py` and `stage.py`: 788 recordings, 394 at the fort. Checked: every raid piece, the eldritch scores and *Raeuber* pass the loudness and entry checks, no file is missing, v5's typecheck, music tests and the catalogue tests pass. **Left:** the five masters that are out (`raid-arabian-princess`, `-champion-fight`, `-march-of-devils-dome`, `-march-of-the-horde`, `-pirates-orchestra`) stay in the assets until folder 1, the play folder, has pulled; then `git rm` them there (until then `prepare.py check` names them as extra files).
