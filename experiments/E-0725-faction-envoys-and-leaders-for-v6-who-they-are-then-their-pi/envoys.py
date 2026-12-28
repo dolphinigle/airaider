@@ -72,10 +72,8 @@ def place(k,f,cap):
     al,_,ar,_=A.crop((0,round(t+.2*h),im.width,round(t+.5*h))).getbbox(); z=TALL*804/h   # slot pixels to one of the picture's
     right=-((im.width-ar)*z+OUT*(ar-al)*z)/1156*100; top=TOP*100-t*z/804*100
     cmp+=f'<figure><button class="st pl" style="background-image:url(home-{k}.webp)" aria-label="Enlarge"><img style="height:{im.height*z/804*100:.1f}%;top:{top:.1f}%;right:{right:.1f}%" src="{web(f"{RAW}/pics/{f}.png",f+".webp",1536,90)}" alt="{cap}"></button><figcaption><b>{cap}</b></figcaption></figure>'
-for k,f,n in (('horde','envoy-horde-p1m','Orc Horde A, a savage grin'),('horde','envoy-horde-p2m','Orc Horde B, no smile')): place(k,f,n+' on the Embassy screen'); stage(k,f,n+', full body')
-new,cmp=cmp,''
-for k,f,n in (('jarldom','envoy-jarldom-i2','Northern Jarldom'),('empire','envoy-empire-h1','Eastern Empire'),('isles','envoy-isles-h1','Southern Isles'),('bazaar','envoy-bazaar-h1','Catfolk Bazaar'),('woods','envoy-woods-h1','Elven Woods'),('kingdom','envoy-kingdom-g2','The knight'),('kingdom','envoy-kingdom-w2','The lady knight'),('tribes','envoy-tribes-f8','The Wolfkin'),('throne','envoy-throne-n1','Dragon Throne'),('throne','envoy-throne-i2','Dragon Throne, the hunk’s concept')): place(k,f,n+' on the Embassy screen'); stage(k,f,n+', full body')
-PIC={'kingdom':('envoy-kingdom-g2','Accepted'),'tribes':('envoy-tribes-f8','Accepted'),**{k:(f'envoy-{k}-h1','Accepted') for k in('empire','isles','bazaar','woods')},'jarldom':('envoy-jarldom-i2','Accepted'),'throne':('envoy-throne-n1','Accepted'),'horde':('envoy-horde-p1m','New, A')}   # a picture beside its row
+for k,f,n in (('jarldom','envoy-jarldom-i2','Northern Jarldom'),('empire','envoy-empire-h1','Eastern Empire'),('isles','envoy-isles-h1','Southern Isles'),('bazaar','envoy-bazaar-h1','Catfolk Bazaar'),('woods','envoy-woods-h1','Elven Woods'),('kingdom','envoy-kingdom-g2','The knight'),('kingdom','envoy-kingdom-w2','The lady knight'),('tribes','envoy-tribes-f8','The Wolfkin'),('throne','envoy-throne-n1','Dragon Throne'),('horde','envoy-horde-p1m','Orc Horde'),('throne','envoy-throne-i2','Dragon Throne, the hunk’s concept')): place(k,f,n+' on the Embassy screen'); stage(k,f,n+', full body')
+PIC={'kingdom':('envoy-kingdom-g2','Accepted'),'tribes':('envoy-tribes-f8','Accepted'),**{k:(f'envoy-{k}-h1','Accepted') for k in('empire','isles','bazaar','woods')},'jarldom':('envoy-jarldom-i2','Accepted'),'throne':('envoy-throne-n1','Accepted'),'horde':('envoy-horde-p1m','Accepted')}   # a picture beside its row
 bold=lambda t:re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',t); ctab=''
 for k,name,bg,ink in F:
     c=CON['concepts'][k]; p=''
@@ -115,8 +113,6 @@ article{{background:var(--c);color:var(--t);padding:34px max(5vw,16px) 40px}}art
 @media(max-width:760px){{section,main{{grid-template-columns:minmax(0,1fr)}}}}
 </style></head><body>
 <header><h1>Faction envoys</h1><p>Who comes from each faction: one job and one personality for its four men and four women.</p></header>
-<header><h3>New: the orc, dangerous</h3><p>Click to enlarge.</p></header>
-<div class="pics two">{new}</div>
 <header><h3>All 36 men</h3><p>A faction’s four share the job, the message and the bearing. The men with a picture are drawn, the others are new.</p></header>
 {mtab}
 <header><h3>What each faction’s envoys share</h3><p>The women follow the same concepts afterwards.</p></header>
