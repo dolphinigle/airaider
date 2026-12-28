@@ -471,9 +471,9 @@ The designer, verbatim: "pls add todo for final game to "integerize" most things
 
 ## FT-053 — Design character names
 
-**Status:** being designed by Claude (D-1103 point 730: "names should be engine-given not ai-given") · **Reported:** 2026-11-30 (D-1103 point 729)
+**Status:** done, built in v5 ([D-1186](decisions/D-1186-names-are-dealt-by-the-engine-from-the-e-0418-lists-non-huma.md), E-0418; `v5/src/engine/names`, `data/names`); v6 builds from E-0418 `names-spec.md` and takes the same lists · **Reported:** 2026-11-30 (D-1103 point 729)
 
-The designer, verbatim: "pls add todo: character names havent been designe/worked on i think". Today a unit's name is dealt by the engine (`v5/src/engine/text/index.ts`: short fixed first-name and surname lists per people in `PEOPLE_NAMES`, a generic `FIRST` / `LAST` fallback), and the recruit call takes the dealt name as given (D-0614). Nothing has designed them: how names sound per race and people, how many there are (repeats show up fast with ~10 names a list), whether surnames, titles or nicknames are used, and whether thralls and foes are named the same way. The design is the designer's to open.
+The designer, verbatim: "pls add todo: character names havent been designe/worked on i think". Before that, a unit's name was dealt by the engine (`v5/src/engine/text/index.ts`: short fixed first-name and surname lists per people in `PEOPLE_NAMES`, a generic `FIRST` / `LAST` fallback), and the recruit call takes the dealt name as given (D-0614). Nothing has designed them: how names sound per race and people, how many there are (repeats show up fast with ~10 names a list), whether surnames, titles or nicknames are used, and whether thralls and foes are named the same way. The design is the designer's to open.
 
 ## FT-054 — Sprite lines and sizes read by Haiku, in one call
 
@@ -898,7 +898,7 @@ Since D-1103 point 1497 the Market shuts every winter on every difficulty (its T
 
 ## FT-101 — Quest flavor text far more varied
 
-**Status:** open · **Reported:** 2026-12-14
+**Status:** done: 7,740 texts by place, enemy and faction, accepted (D-1103 point 2780, E-0683); building them into v6 is FT-134; a conflict's own texts are FT-102 · **Reported:** 2026-12-14
 
 The designer, verbatim: "add todo: the quest flavor text should be way, WAY more varied".
 
@@ -926,6 +926,8 @@ The designer, verbatim: "add a todo after i put some $ into groke: experiment wi
 The designer (2026-12-16, D-1103 points 1603, 1604), verbatim: "tiers 21-30 are for the (not yet designed) late game" / "for 21-30 just igve them numbered names, e.g., Legends Tier 1, Legends Tier 2, etc." / "Have like 2-3 random options per region per prestige tier up to and including prestige 20. 21 - 30 just leave out for now and as future todo." Owed with the late game: the Core Balancing Table's rows 22-30, the Prestige each tier starts at (`P.prestige.lockedTiers` become `standings`), the foes' level table past Lv 25, and the tiers' events (21-30, 2-3 a region). Tier 21 is reachable today and has no event of its own.
 
 ## FT-105 — v6: every Prestige tier has its own image
+
+**REMOVED (2026-12-29, D-1103 point 3629), the designer:** "prestige pictures is deprecated no? remove." A tier's painting is your own fort as it stood then (D-1103 point 2394; the screens are accepted, point 2403, FT-122). What stands below is history.
 
 The designer (2026-12-16), verbatim: "add todo for v6 -> prestie tigers should have images. but v6" (Prestige tiers; not in v5). Owed in v6: one picture a tier, Unknown to Legendary and the Legends tiers, shown where the tier is (the tier-up, the Prestige screen, the ladder). The names say how famous the company is (D-1103 point 1608), so the pictures should show that fame grow.
 
