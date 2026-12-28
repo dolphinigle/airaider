@@ -77,22 +77,23 @@
  },
  {
   "id": "fire-4",
-  "plan": "Calling his little eavesdropping flames home",
+  "plan": "Flame swinging while a guard politely surrenders the keys",
   "kind": "attitude",
-  "shape": "cast",
+  "shape": "lean",
   "low": false,
   "eyes": "viewer",
-  "pose": "He beckons a stream of tiny flames home through the open window, his lamp hanging from one hand, smiling knowingly at the viewer.",
-  "place": "After closing time on a dark, rainy night, in a timber camp tavern with open shutters.",
-  "out": "a plum silk robe-coat with tiny gold vine-and-paw patterns, open to the waist over a bare chest, a dark jade sash with small brass bells, loose lamplight-gold silk trousers",
-  "kit": "a small brass filigree oil lamp on a chain",
-  "look": "warm brown skin, smooth black shoulder-length hair, kohl-lined amber eyes, a fine black moustache, small gold hoops in both ears",
+  "pose": "He leans on a locked gate, dangling his flame pendulum while a dazed guard offers him keys, his knowing smile on the viewer.",
+  "place": "On a warm night, at the lamplit sandstone gatehouse of an old Indian fort.",
+  "out": "a sleeveless dark jade silk robe-coat to the calves, open to the waist over his bare chest, gold thread rings on the shoulders, a plum sash, loose lamplight-gold silk trousers, gold upper-arm bands, curled plum slippers",
+  "kit": "a brass filigree pendulum holding a flame, tiny floating flames",
+  "look": "warm brown skin, smooth black shoulder-length hair, kohl-lined amber eyes, a fine black moustache, small gold hoop earrings",
   "faces": [
-   "a soft, knowing smile",
-   "a warm, crinkle-eyed chuckle",
-   "a sweet smile, icy eyes",
-   "a smile slipping, eyes sharp"
-  ]
+   "a knowing, heavy-lidded smile",
+   "a rich, delighted chuckle",
+   "a slow smile, smouldering stare",
+   "raised brows, moustache twitching"
+  ],
+  "ears": ""
  },
  {
   "id": "holy-1",

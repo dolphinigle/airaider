@@ -4,9 +4,9 @@
   "group": "crossbow",
   "job": "Crossbow (Ranged fighting style)",
   "id": "crossbow-1",
-  "name": "Orc gate-sergeant crossbowman",
+  "name": "Orc weary witch hunter",
   "archetypeFamily": "jaded cynic",
-  "twist": "An unimpressed orc gate sergeant who has seen every siege and reloads his crossbow anyway.",
+  "twist": "An unimpressed orc witch hunter who has seen a hundred false accusations, sighs at each new one and loads a silver bolt anyway.",
   "personality": "dry, weary, dependable, blunt",
   "expression": "bored half-lidded stare, one brow slightly raised",
   "face": "olive-green skin, a broad square face with heavy cheeks and a strong chin, thinning short grey-brown hair combed back from a high forehead, a thick well-kept grey-brown moustache between two blunt medium tusks, bored hazel eyes with laugh lines at the corners, a wide flat nose",
@@ -16,24 +16,24 @@
   "heightCm": 183,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "mail, elbow-sleeved shirt with a buckled chest flap",
-  "clothes": "a dull iron mail shirt stretched over his chest and round belly and ending at the hips, a square mail flap buckled shut across the upper chest, every edge bound in worn olive leather, thick olive leather shoulder caps, sleeves to the elbow over worn-olive quilted undersleeves, a loose maroon scarf, a broad olive leather belly belt, close brown wool hose and scuffed ankle boots",
+  "clothingSubtype": "mail shirt under an oilcloth caped coat",
+  "clothes": "a dented, sagging tall olive hat with a dull iron buckle, a dull iron mail shirt stretched over his chest and round belly to the hips, a worn-olive oilcloth long coat with a short shoulder cape hanging open over the mail, a loose maroon scarf, a broad leather belly belt, close brown wool hose and scuffed ankle boots",
   "palette": [
    [
     "worn olive",
     "#707048"
    ],
    [
-    "scarf maroon",
-    "#7a2b3a"
-   ],
-   [
     "dull iron",
     "#8b8d8c"
+   ],
+   [
+    "scarf maroon",
+    "#7a2b3a"
    ]
   ],
-  "kit": "a heavy windlass crossbow with a worn walnut stock and a two-handled crank, a plain leather quiver of thick bolts at the belt",
-  "variant": "heavy windlass crossbow",
+  "kit": "a heavy windlass crossbow with a worn walnut stock and two-handled crank, and a plain belt quiver holding thick silver bolts and wooden stakes",
+  "variant": "windlass crossbow with silver bolts",
   "work": "cooking: ladles out stew and bread to the company in the mess hall"
  },
  {

@@ -126,21 +126,25 @@
   "group": "fire",
   "job": "Fire (Magic fighting style)",
   "id": "fire-4",
-  "name": "Indian lamp-flame mage",
+  "name": "Indian flame-pendulum hypnotist",
   "archetypeFamily": "smiling schemer",
-  "twist": "A gracious Indian lamp mage whose hundred small flames listen politely at every window.",
+  "twist": "A gracious, broad-shouldered Indian hypnotist whose tiny flame swings on a brass chain while guards politely hand him their keys.",
   "personality": "gracious, charming, observant, calculating",
-  "expression": "a soft, knowing smile",
+  "expression": "a soft, knowing smile under heavy-lidded eyes",
   "face": "an Indian face, warm brown skin, almond-shaped kohl-lined amber eyes, a straight fine nose, arched brows, a fine black moustache, smooth black shoulder-length hair, small gold hoops in pierced ears",
   "body": "hunk",
-  "bodyText": "lean-shouldered hunk build, smooth warm-brown chest and toned abs",
+  "bodyText": "broad-shouldered hunk build, smooth warm-brown chest and toned abs",
   "mark": "",
   "heightCm": 178,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "open chest",
-  "clothes": "a plum silk robe-coat patterned with tiny gold vine-and-paw motifs, open to the waist over a bare chest, small brass bells on a dark jade sash, loose lamplight-gold silk trousers",
+  "clothingSubtype": "open chest, sleeveless silk robe-coat",
+  "clothes": "a sleeveless dark jade silk robe-coat reaching the calves and open to the waist over his bare chest, widening rings of gold thread embroidered across the back and shoulders, a broad secret-plum sash knotted flat at one hip, loose lamplight-gold silk trousers gathered at the ankle, gold bands on both upper arms, curled plum slippers",
   "palette": [
+   [
+    "dark jade",
+    "#0f5a4a"
+   ],
    [
     "lamplight",
     "#ffcf70"
@@ -148,14 +152,10 @@
    [
     "secret plum",
     "#6f2158"
-   ],
-   [
-    "dark jade",
-    "#0f5a4a"
    ]
   ],
-  "kit": "a small brass filigree oil lamp on a chain, its tiny flames floating loose around him",
-  "variant": "oil-lamp flames",
+  "kit": "a small brass filigree pendulum on a fine chain with one bright flame burning inside, and a few tiny flames floating near it",
+  "variant": "flame pendulum",
   "work": "Lore: barkeep at the camp tavern",
   "heritage": "indian",
   "skin": "brown",

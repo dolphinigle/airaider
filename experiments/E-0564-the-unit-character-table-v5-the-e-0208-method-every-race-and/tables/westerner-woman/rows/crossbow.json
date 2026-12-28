@@ -43,9 +43,9 @@
   "group": "crossbow",
   "job": "Crossbow (Ranged fighting style)",
   "id": "crossbow-2",
-  "name": "Roman border-guard arbalester",
+  "name": "Roman coven-siege witch hunter",
   "archetypeFamily": "tough survivor",
-  "twist": "A hard Roman border guard who survived the last siege and trusts only walls and bolts.",
+  "twist": "A hard Roman witch hunter, the only survivor of a coven's siege, who trusts nothing but her lantern, her stakes and silver bolts.",
   "personality": "hard, wary, stubborn, resourceful",
   "expression": "narrowed, watchful eyes and a set jaw",
   "face": "a Roman face with weathered fair skin, a strong high-bridged nose, a square jaw, heavy straight brows and full unsmiling lips; dark umber hair pulled back in a short rough braid with loose strands at the temples; wary grey-green eyes",
@@ -54,24 +54,24 @@
   "mark": "",
   "heightCm": 167,
   "clothingFamily": "skintight",
-  "clothingSubtype": "laced siege leathers with iron kneecaps",
-  "clothes": "scuffed dark brown hide siege leathers cut close from throat to ankle, laced up the front to a high collar with warning-red cord; dull iron kneecaps and riveted iron forearm guards; a broad iron-studded belt, a warning-red cloth band tied round one upper arm, and heavy hobnailed boots",
+  "clothingSubtype": "laced hunting leathers with a stake bandolier",
+  "clothes": "scuffed oxblood hide leathers cut close from throat to ankle and laced up the front with black cord, a soot-black buckled hat with a tall crown and a scorched brim, a bandolier of sharpened wooden stakes across the chest, riveted iron forearm guards and kneecaps, a broad iron-studded belt and heavy hobnailed boots",
   "palette": [
    [
-    "siege brown",
-    "#5b4231"
+    "oxblood",
+    "#6b1f22"
    ],
    [
-    "dull iron",
-    "#777a7c"
+    "soot black",
+    "#24211f"
    ],
    [
-    "warning red",
-    "#b93a24"
+    "lantern amber",
+    "#e8a13c"
    ]
   ],
-  "kit": "a heavy crossbow with a thick iron foot stirrup, an iron belt hook for spanning it, and a hide quiver of broad-headed bolts",
-  "variant": "heavy stirrup crossbow",
+  "kit": "a heavy crossbow with a thick iron foot stirrup, a hide quiver of broad-headed silver bolts, and a small iron lantern at the belt",
+  "variant": "stirrup crossbow with silver bolts",
   "work": "mining: breaks and hauls building stone in the quarry",
   "heritage": "roman",
   "skin": "fair",

@@ -1,0 +1,222 @@
+{
+"catkin-man/faith-4": {
+"id": "catkin-man/faith-4",
+"plan": "Bounding from the hungry god's mouth to hug you",
+"kind": "movement",
+"shape": "leap",
+"low": false,
+"eyes": "viewer",
+"pose": "He bounds forward with both arms flung wide for a hug, beaming open-mouthed, eye pendant swinging, his eyes on the viewer.",
+"place": "At night, by torchlight, before a giant carved stone mouth in a sunken temple.",
+"out": "a bright marigold hooded half-robe, wide-sleeved, cropped at the ribs, open over his bare chest, edged with embroidered golden eyes, hood down, snug aubergine wool trousers, a plain rope belt, tan sandals",
+"kit": "a golden eye pendant, a curved bronze knife, golden handlight",
+"look": "white tiger, fluffy white fur, white chest and belly, brown-black stripes, cream muzzle, pink nose, short spiky blond hair, beaming green eyes",
+"faces": [
+"a sunny, trusting half-grin",
+"a huge open-mouthed beam",
+"puffed cheeks, ears flat",
+"round eyes, ears straight up"
+],
+"ears": ""
+},
+"northerner-woman/melee-unorthodox-3": {
+"id": "northerner-woman/melee-unorthodox-3",
+"plan": "Whispering sorry to tonight's little honey cake offering",
+"kind": "quiet",
+"shape": "kneel or crouch",
+"low": true,
+"eyes": "away",
+"pose": "She kneels beside her tall candlestick, whispering sorry to a small honey cake in her hands, blushing, her eyes lowered to it.",
+"place": "By black candlelight, in a low stone cellar with eyes carved in the walls.",
+"out": "a floor-length ash-dove wool cult robe, closed to the neck, deep hood up, long wide black-lined sleeves, dark green embroidered eyes at hem and cuffs, a black waist cord, a silver many-eyed pendant, black laced ankle boots",
+"kit": "a chest-high iron candlestick, three black candles, a sheathed knife",
+"look": "brown-black hair, side-parted, in one heavy low braid to the waist, pale skin, rosy blushing cheeks, shy blue eyes, long dark lashes",
+"faces": [
+"a shy, apologetic half-smile",
+"a pink, hidden little smile",
+"a trembling, teary, brave frown",
+"a squeak behind raised shoulders"
+],
+"ears": ""
+},
+"southerner-woman/lore-1": {
+"id": "southerner-woman/lore-1",
+"plan": "Reclining on her chart as the star blinks back",
+"kind": "attitude",
+"shape": "lie",
+"low": true,
+"eyes": "viewer",
+"pose": "She reclines on her unrolled star chart, lifting her quadrant to one blinking star, her soft faraway smile turned to the viewer.",
+"place": "On a clear starry night, under the open dome of a desert observatory.",
+"out": "a long rose-dust silk robe, closed to a high collar, falling to the ankles, trailing bell sleeves, a pale-gold vine of tiny eyes down the front, a twilight-violet cowl hood, a gold girdle, an eye-in-star pendant, violet slippers",
+"kit": "a brass quadrant, a star chart, a curved silver knife",
+"look": "long black hair in a loose messy bun with stray strands, fair skin, grey eyes under long dark lashes, soft full lips",
+"faces": [
+"a dreamy, faraway gaze",
+"a hushed, starstruck smile",
+"a cool, finely pursed frown",
+"parted lips, shining eyes"
+],
+"ears": ""
+},
+"elf-man/crossbow-1": {
+"id": "elf-man/crossbow-1",
+"plan": "A courtly bow while his silver bolt flies",
+"kind": "movement",
+"shape": "draw or aim",
+"low": false,
+"eyes": "viewer",
+"pose": "He sweeps his hat into a courtly bow while firing his crossbow sideways, cool eyes and faint smile on the viewer.",
+"place": "On a misty moonlit night, at the iron gates of a witch's old manor.",
+"out": "a closed polished steel cuirass, shut over chest and belly, over a high-collared teal wool long coat, a mulberry silk cravat, brown gloves, dark teal breeches, tall brown riding boots, a tall teal steel-buckled hat in his hand",
+"kit": "an engraved walnut crossbow, a mulberry quiver of silver bolts",
+"look": "neat short silver-white hair swept straight back, light olive-tanned skin, calm grey eyes under heavy lids, dark slanted brows, a cleft chin, clean-shaven",
+"faces": [
+"a polite, watchful faint smile",
+"a warm, gracious nod",
+"a smile gone ice-cold",
+"one brow raised, composure cracked"
+],
+"ears": "pointed ears, the left ear's top half cleanly gone"
+},
+"orc-man/crossbow-1": {
+"id": "orc-man/crossbow-1",
+"plan": "Another accusation, another sigh, another silver bolt",
+"kind": "attitude",
+"shape": "sit",
+"low": true,
+"eyes": "viewer",
+"pose": "He sits slumped on an upturned washtub, winding his crossbow with a silver bolt loaded, giving the viewer a bored, half-lidded stare.",
+"place": "At smoky dusk, outside a village watermill, villagers with torches arguing and pointing behind.",
+"out": "a dented, sagging tall olive hat with a dull iron buckle, a closed iron mail shirt shut over chest and round belly, an open worn-olive caped oilcloth coat, a maroon scarf, a broad leather belt, brown wool hose, scuffed ankle boots",
+"kit": "a heavy windlass crossbow, a quiver of silver bolts and stakes",
+"look": "olive-green skin, thinning short grey-brown hair combed back, a thick grey-brown moustache between two blunt tusks, bored hazel eyes with laugh lines",
+"faces": [
+"a bored, half-lidded stare",
+"a dry smile under his moustache",
+"a slow, tusky scowl",
+"one eyelid finally lifted"
+],
+"ears": ""
+},
+"dragonkin-woman/crossbow-2": {
+"id": "dragonkin-woman/crossbow-2",
+"plan": "Pronouncing the moon's sentence, bat-winged crossbow raised",
+"kind": "attitude",
+"shape": "overhead",
+"low": false,
+"eyes": "viewer",
+"pose": "She raises her bat-winged crossbow to the moon and points at the viewer in judgement, chin high, with a lofty, knowing half-smile.",
+"place": "Under a huge full moon, in a roofless abbey of broken stone arches.",
+"out": "a moon-silver satin coat-dress, closed from high collar to knee with violet buttons, long tight sleeves, a pointed corset waist, a flaring hem lined acid-teal, a tall violet hat with a silver crescent buckle, violet gloves, pointed black ankle boots",
+"kit": "a black bat-winged crossbow, a violet case of silver bolts",
+"look": "dark purple hair, perfectly straight to the hips with a sharp centre parting, black bat-wing horns, pale skin, glowing red slit-pupilled eyes, dark plum lips",
+"faces": [
+"a lofty, chin-high half-smile",
+"a triumphant, fanged laugh",
+"blazing eyes, thunderous mouth",
+"a dropped pose, flustered pink"
+],
+"ears": ""
+},
+"westerner-woman/crossbow-2": {
+"id": "westerner-woman/crossbow-2",
+"plan": "Stake first through witch-fire, siege survivor strikes back",
+"kind": "movement",
+"shape": "thrust",
+"low": false,
+"eyes": "viewer",
+"pose": "She lunges through bursting green witch-fire, thrusting a sharpened stake, her crossbow in the other hand, jaw set, narrowed eyes on the viewer.",
+"place": "On a windy night, in a burning hill fort, witches on brooms circling above.",
+"out": "scuffed oxblood hide leathers, closed from throat to ankle, long sleeves, laced up the front with black cord, a tall soot-black buckled hat with a scorched brim, a stake bandolier, iron forearm guards and kneecaps, a studded belt, hobnailed boots",
+"kit": "a heavy crossbow, silver bolts, wooden stakes, an iron belt lantern",
+"look": "dark umber hair pulled into a short rough braid with loose temple strands, weathered fair skin, high-bridged nose, wary grey-green eyes under heavy straight brows",
+"faces": [
+"narrowed eyes, set jaw",
+"a grudging, crooked smile",
+"bared teeth, burning glare",
+"a frozen, haunted stare"
+],
+"ears": ""
+},
+"elf-man/blood-1": {
+"id": "elf-man/blood-1",
+"plan": "Whirling his ruby pendulum through a ring of swordsmen",
+"kind": "movement",
+"shape": "turn",
+"low": false,
+"eyes": "viewer",
+"pose": "He whirls among entranced swordsmen, his ruby pendulum sweeping a wide crimson ring, his gentle smile and half-hooded eyes on the viewer.",
+"place": "At blue dusk, in an ivy-grown courtyard of white stone arches.",
+"out": "a long silk-white gown-coat with a tall collar, open in one narrow line from throat to navel over bare skin, crimson spirals on cuffs and split hem, a pale gold waist clasp, tight pale gold trousers, white silk gloves, white heeled boots",
+"kit": "a teardrop ruby pendulum on a glowing crimson thread",
+"look": "blood-red hair, long and smooth to the waist, side-parted, pale fair skin, narrow gold eyes under thin arched brows",
+"faces": [
+"a gentle, closed-lip smile",
+"a soft, grateful, hooded smile",
+"a smile with frozen eyes",
+"gold eyes suddenly fully open"
+],
+"ears": "pointed ears, hair tucked behind one"
+},
+"southerner-man/fire-4": {
+"id": "southerner-man/fire-4",
+"plan": "Flame swinging while a guard politely surrenders the keys",
+"kind": "attitude",
+"shape": "lean",
+"low": false,
+"eyes": "viewer",
+"pose": "He leans on a locked gate, dangling his flame pendulum while a dazed guard offers him keys, his knowing smile on the viewer.",
+"place": "On a warm night, at the lamplit sandstone gatehouse of an old Indian fort.",
+"out": "a sleeveless dark jade silk robe-coat to the calves, open to the waist over his bare chest, gold thread rings on the shoulders, a plum sash, loose lamplight-gold silk trousers, gold upper-arm bands, curled plum slippers",
+"kit": "a brass filigree pendulum holding a flame, tiny floating flames",
+"look": "warm brown skin, smooth black shoulder-length hair, kohl-lined amber eyes, a fine black moustache, small gold hoop earrings",
+"faces": [
+"a knowing, heavy-lidded smile",
+"a rich, delighted chuckle",
+"a slow smile, smouldering stare",
+"raised brows, moustache twitching"
+],
+"ears": ""
+},
+"wolfkin-woman/blood-3": {
+"id": "wolfkin-woman/blood-3",
+"plan": "Garnet spiral turning until your heart keeps time",
+"kind": "attitude",
+"shape": "cast",
+"low": false,
+"eyes": "viewer",
+"pose": "She lifts a slowly turning garnet spiral above her palm, her other hand over her heart, smiling invitingly at the viewer through lowered lashes.",
+"place": "Late on a warm night, on a marble terrace above a lantern-lit garden.",
+"out": "a smoky-brown satin evening gown with a wide gold halter collar, a structured bodice covering her chest, a bare back, a long garnet-beaded skirt slit to mid-thigh over garnet lining, sheer smoky elbow gloves, gold heeled sandals",
+"kit": "a pulsing garnet-red spiral of light, slender gold finger rings",
+"look": "thick dark wine curls falling loose past the shoulders, dark brown wolf ears with small gold earrings, bronze skin, ruby eyes, a beauty spot below one eye",
+"faces": [
+"a slow, inviting half-smile",
+"a low, purring, fanged laugh",
+"ears back, a velvet snarl",
+"ears pricked, lips parted, blushing"
+],
+"ears": ""
+},
+"northerner-woman/dark-4": {
+"id": "northerner-woman/dark-4",
+"plan": "One yawning lantern swing puts the patrol to sleep",
+"kind": "movement",
+"shape": "side swing",
+"low": false,
+"eyes": "viewer",
+"pose": "She swings her spiral lantern in a wide arc, yawning hugely, quilt-like darkness toppling a patrol asleep, her half-closed eyes on the viewer.",
+"place": "On a snowy night, in the arched stone gateway of a sleeping castle.",
+"out": "a loose, calf-length navy wool porter's coat, buttoned shut with two rows of brass buttons, long sleeves with clay-pink cuffs, pale spirals on the pockets, a thick butter-yellow scarf, a slouching navy cap, a belt with an iron key ring, straight navy trousers, clay-pink felt shoes",
+"kit": "a round brass spiral-shaded lantern spilling yellow light",
+"look": "ash-blond hair, long and sleep-mussed to the waist, side-parted with stray locks across the brow, pale skin, half-shut grey eyes, pale lashes",
+"faces": [
+"heavy lids, small sleepy smile",
+"a cosy, eyes-shut smile",
+"a grumpy, just-woken pout",
+"one eye popped wide open"
+],
+"ears": ""
+}
+}

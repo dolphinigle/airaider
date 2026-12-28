@@ -1,0 +1,34 @@
+[
+{
+"id": "elf-man/crossbow-1",
+"where": "out",
+"work": "bows to a straw witch, then shoots it",
+"a": "He bows to a straw witch dummy, tall buckled hat held out, walnut crossbow low, smiling politely.",
+"b": "He stands upright, hat pressed to his chest, crossbow levelled one-handed at the straw witch, eyes icy.",
+"other": ""
+},
+{
+"id": "orc-man/crossbow-1",
+"where": "station",
+"work": "weighs an accused thrall against a duck",
+"a": "He presses down the duck's pan of a big balance scale, lifting the seated thrall high, deadpan.",
+"b": "He lets the duck's pan fly up, the seated thrall sinking to the ground, sighing wearily.",
+"other": "accused thrall"
+},
+{
+"id": "westerner-woman/crossbow-2",
+"where": "out",
+"work": "spans her heavy crossbow by lantern light",
+"a": "She bends low over her crossbow, boot in its iron stirrup, both hands gripping the slack string, wary.",
+"b": "She heaves upright, boot still in the stirrup, hauling the string back to its catch, teeth gritted.",
+"other": ""
+},
+{
+"id": "dragonkin-woman/crossbow-2",
+"where": "station",
+"work": "thunders a moonlit verdict at a shirking thrall",
+"a": "She holds a blank scroll before a kneeling thrall, one clawed finger raised high above her horns, solemn.",
+"b": "She holds the scroll and sweeps the finger down at the kneeling thrall, who cowers, her face thunderous.",
+"other": "kneeling thrall"
+}
+]

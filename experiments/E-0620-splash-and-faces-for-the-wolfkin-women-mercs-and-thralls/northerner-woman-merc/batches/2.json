@@ -39,22 +39,23 @@
  },
  {
   "id": "dark-4",
-  "plan": "Drowsy night porter trailing a blanket of darkness",
-  "kind": "quiet",
-  "shape": "walk",
+  "plan": "Tucking us in under a quilt of sleepy darkness",
+  "kind": "movement",
+  "shape": "throw",
   "low": false,
   "eyes": "viewer",
-  "pose": "She ambles along the corridor trailing a soft quilt of darkness over one shoulder, smiling sleepily, half-closed eyes on the viewer",
-  "place": "Past midnight, in a lamplit upstairs corridor of an old timber inn.",
-  "out": "a loose calf-length navy wool porter's coat, buttoned closed, with clay-pink turned-back cuffs, thick butter-yellow scarf, leather belt with iron key ring, straight navy trousers, soft clay-pink felt shoes",
-  "kit": "a soft, quilt-like blanket of living darkness",
-  "look": "pale skin, long oval face, sleep-mussed ash-blond hair to the waist with stray locks across the brow, heavy-lidded grey eyes",
+  "pose": "She flings a great quilt of darkness over us, spiral lantern held high, smiling sleepily, her half-closed eyes on the viewer",
+  "place": "Late on a rainy night, in an old timber inn's attic bunkroom with rows of beds.",
+  "out": "a loose, calf-length navy wool porter's coat, buttoned with two rows of brass buttons, deep cuffs turned back to clay-pink, a large pale spiral on each pocket, a thick butter-yellow scarf, a slouching navy cap, a belt with an iron key ring, straight navy trousers, clay-pink felt shoes",
+  "kit": "a round brass lantern, spiral-cut shade, butter-yellow light",
+  "look": "pale skin, long sleep-mussed ash-blond hair to the waist, parted at the side, stray locks across the brow, half-shut grey eyes, pale lashes",
   "faces": [
-   "mid-yawn, watery eyes, brows up",
-   "lips pursed in a hush, eyes smiling",
-   "eyes shut, long shush through teeth",
-   "jolted awake, hair flat one side"
-  ]
+   "heavy-lidded, nearly nodding off",
+   "a cosy, sleepy smile",
+   "a slow, disappointed frown",
+   "one eye finally wide open"
+  ],
+  "ears": ""
  },
  {
   "id": "elemental-1",
