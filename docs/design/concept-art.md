@@ -470,16 +470,18 @@ Of 1920 x 1080:
 | ![Orc Horde](../img/concept-art/factions/home-orc-horde.jpg) `factions/home-orc-horde.jpg` | Orc Horde: the war camp, its thrall market and the tusked hall, from the gate |
 | ![The marks](../img/concept-art/factions/marks.png) `factions/marks.png` | The nine marks, alone and on their colour, in the order above |
 
-### The envoys: the first two of 72
+### The envoys: the first three of 72
 
-**Accepted (D-1103 points 3612, 3621).** Eight a faction, four men and four women, of different bodies but **one personality**, since they share a voice. The 72 bodies are locked (point 3628): E-0725 `envoys.py` `BODY`, and on the [envoys' page](https://claude.ai/artifact/BF5WZJTEebRAafbCw6VKay). As hot as possible (point 3570). A faction's personality is its card in [factions.artifact.html](factions.artifact.html); its theme and clothes are in E-0725 `envoys.json`.
+**Accepted (D-1103 points 3612, 3621, 3630).** Eight a faction, four men and four women, of different bodies but **one personality**, since they share a voice. The 72 bodies are locked (point 3628): E-0725 `envoys.py` `BODY`, and on the [envoys' page](https://claude.ai/artifact/BF5WZJTEebRAafbCw6VKay). As hot as possible (point 3570). A faction's personality is its card in [factions.artifact.html](factions.artifact.html); its theme and clothes are in E-0725 `envoys.json`.
 
 | Picture | Who |
 |---|---|
 | ![The knight](../img/concept-art/factions/envoy-knight-bara.webp) `factions/envoy-knight-bara.webp` | **Western Kingdom, a knight of the court (bara).** *Personality:* gallant, dutiful, strictly by the book; proud bearing, a sharp gaze, a composed face, always polite. *Look:* fair skin, short swept-back auburn hair, green eyes, light stubble. *Clothes:* magnificent layered plate of steel and gold with the gold lion, a royal blue tabard, a cape with white fur, no helmet, a longsword in its sheath. *Message:* he is reading the King's sealed letter aloud, word for word, his eyes on the page. |
 | ![The Wolfkin](../img/concept-art/factions/envoy-wolfkin-bara.webp) `factions/envoy-wolfkin-bara.webp` | **Wolfkin Tribes, a warrior (bara).** *Personality:* a hunter and warrior, calm, hard and wary; few words, no smile, no small talk. *Look:* dark grey fur, cream muzzle and chest, amber eyes, short messy dark hair. *Clothes:* sexy: a muscle-hugging hunting harness hung with fangs, a greatsword strapped to it on his back, only a short fur loincloth, bare thighs. *Message:* he brings nothing; he says it once, face to face, and waits. |
+| ![The lady knight](../img/concept-art/factions/envoy-lady-knight-curvy.webp) `factions/envoy-lady-knight-curvy.webp` | **Western Kingdom, a lady knight (curvy; point 3630).** The knight's concept, personality and message. *Look:* fair skin, long wavy honey-brown hair swept back, sharp blue eyes, full lips. *Clothes:* the same magnificent steel and gold plate with the gold lion, closed up to a high steel collar, royal blue tabard and cape, a sheathed longsword. *Message:* reading the King's letter aloud, her eyes on the page. |
 | ![On the screen](../img/concept-art/factions/envoy-on-screen.jpg) `factions/envoy-on-screen.jpg`, ![The knight on his](../img/concept-art/factions/envoy-knight-on-screen.jpg) `factions/envoy-knight-on-screen.jpg` | Where every envoy stands: at the bottom right of his faction's home, cut at the thighs, his arm or cape a little off the edge (point 3604). |
 
+- **A faction has one concept for its men and its women** (point 3630): who the envoy is, how the message is brought and the bearing stay; body, face, hair and the cut of the clothes change. All nine: E-0725 `envoys.json`, "concepts" (proposed, point 3631).
 - **Full body, transparent,** the body a little to the left, the whole face seen. Written and drawn from scratch each time; the figure never copied from a picture.
 - **The action is his way of bringing the message** (point 3613). Who only speaks looks at us; who reads really reads: the page turned to his own eyes, his eyes on it.
 - **The expression comes from the personality,** never a stock smile.

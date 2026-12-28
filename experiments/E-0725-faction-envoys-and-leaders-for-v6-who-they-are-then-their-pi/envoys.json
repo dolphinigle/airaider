@@ -135,5 +135,71 @@
     "clothes": "A high-cut white leotard with gold trim and white stockings, polished steel on her arms and shins, a long blue cape."
    }
   ]
+ },
+ "concepts": {
+  "jarldom": {
+   "who": "The Jarl’s shieldbearer, who says it at your gate and will not come inside.",
+   "clothes": "Bare chest under a heavy white fur mantle, silver arm rings, a wide war belt, fur boots. **Showpiece: his great round war shield,** with the crossed axes.",
+   "message": "**Barking it out:** the job, the danger, the pay. One hand on the rim of his shield, the other pointing to where the trouble is.",
+   "bearing": "Blunt and proud: chin up, a hard, level stare, no smile.",
+   "bara": "Fair skin, long ash-blond hair with braids, a thick beard, ice-blue eyes."
+  },
+  "kingdom": {
+   "who": "The King’s champion, who does everything by the book.",
+   "clothes": "**Showpiece: magnificent steel and gold plate** with the gold lion; a royal blue tabard and cape, a longsword in its sheath.",
+   "message": "**Reading the King’s letter aloud,** word for word: the page turned to his own eyes, his eyes on it.",
+   "bearing": "Gallant and correct: proud bearing, a sharp gaze, a composed face.",
+   "bara": "Fair skin, short swept-back auburn hair, green eyes, light stubble.",
+   "curvy": "Fair skin, long wavy honey-brown hair swept back, sharp blue eyes, high cheekbones, full lips; the plate closed up to a high steel collar. Accepted: envoy-kingdom-w2."
+  },
+  "empire": {
+   "who": "A giant of a court scribe, with the gentlest manners in the palace.",
+   "clothes": "**Showpiece: a splendid crimson and white silk court robe** with white cherry blossoms, slipped off one huge shoulder and open over his chest. A writing brush in his sash.",
+   "message": "**Presenting the Empress’s scroll** with both hands and a small bow of the head, ready to wait as long as you need to read it.",
+   "bearing": "Polite and patient: calm, warm eyes and the smallest smile.",
+   "bara": "Light skin, long black hair in a high topknot, dark eyes, a neat goatee."
+  },
+  "isles": {
+   "who": "A pirate trade captain as big as his laugh, who never comes without a present.",
+   "clothes": "**Showpiece: a long orange-gold captain’s coat** over a tight shirt open far down his chest; tight breeches, a wide sash, gold chains, a cutlass.",
+   "message": "**Shouting his “Ahoy!”** across the yard: one arm thrown wide in welcome, a small keg of rum for you under the other.",
+   "bearing": "Loud, cheerful and generous: a big, open laugh.",
+   "bara": "Brown skin, thick wavy black hair, a short beard, a gold earring, a bold black tattoo on his chest."
+  },
+  "tribes": {
+   "who": "A hunter and warrior of the pack, who says it once and waits.",
+   "clothes": "**Showpiece: a muscle-hugging hunting harness** hung with fangs, a greatsword strapped on his back; only a short fur loincloth, bare thighs.",
+   "message": "**Saying it once, face to face,** and waiting for a yes or a no. He brings nothing.",
+   "bearing": "Calm, hard and wary: few words, no smile.",
+   "bara": "Dark grey fur, a cream muzzle and chest, amber eyes, short messy dark hair."
+  },
+  "bazaar": {
+   "who": "A fence built like a bodyguard, who knows a job that nobody else should hear about.",
+   "clothes": "**Showpiece: gold and jewels all over him,** the Bazaar’s golden key among them; a plum purple silk vest open over his bare chest, low, loose silk trousers.",
+   "message": "**Whispering it:** he leans in close with one hand beside his mouth, and crooks a finger of the other for you to come nearer.",
+   "bearing": "Sly and friendly: a wink and half a smile.",
+   "bara": "A tiger: orange fur with black stripes, a white muzzle and chest, green eyes, a gold earring."
+  },
+  "woods": {
+   "who": "An emissary as big and silent as an old tree, who speaks only in verse.",
+   "clothes": "**Showpiece: a sleeveless suit in very light green, close as a second skin,** grown over with silver leaves and branches; bare arms, a great longbow on his back.",
+   "message": "**Speaking the prophecy,** two rhymed lines, almost under his breath, one hand slowly raised as if the words were a spell.",
+   "bearing": "Quiet and mysterious: half-closed eyes that look right through you.",
+   "bara": "Sun-bronzed skin, long silver-white hair, pale green eyes, pointed ears."
+  },
+  "throne": {
+   "who": "The Hoardlord’s appraiser, who has worked out what you are worth before you speak.",
+   "clothes": "**Showpiece: a long black high-collared coat** worked in gold, open over his scaled chest; a gold eyeglass, a heavy gold belt.",
+   "message": "**Naming the terms:** he holds out the sealed contract between two claws, his other hand behind his back, and looks you over like goods.",
+   "bearing": "Exact and cold: narrowed eyes, not one feeling.",
+   "bara": "Black scales, a dull gold muzzle and chest, swept-back horns, golden eyes, a thick tail."
+  },
+  "horde": {
+   "who": "The Warchief’s slave trader, who sizes you up and shouts his price.",
+   "clothes": "**Showpiece: a huge spiked shoulder guard of iron and bone** on straps over his bare chest, with the red-striped skull; a studded belt with big iron keys, a dark green loincloth, a jagged cleaver.",
+   "message": "**Yelling “Oi!”** from his wagon: he leans forward and jabs a thick finger straight at you, the other fist on his belt.",
+   "bearing": "Crude and brutal: tusks bared, a loud, nasty grin.",
+   "bara": "Green skin, big tusks, a black mohawk, red eyes, a scar down his chest."
+  }
  }
 }
