@@ -5,7 +5,7 @@ date: 2026-12-27
 status: done
 type: research
 question: Which new, free-to-sell battle piece fits each kind of raider at the gates, now that PeriTune is used up?
-verdict: Fifteen new battle recordings, one for each kind of raider and debt-collecting faction, are in the game; unheard, with 20 alternatives to swap.
+verdict: "The designer picked by ear: nine raiders keep their piece, four get another, two share one, Grotesques goes to the eldritch places, two pieces to the fort; ready, not yet in the game."
 decisions: [D-1103]
 commit:
 ---
@@ -50,3 +50,23 @@ One recording a raider, all new to the game:
 ## Verdict
 
 A raid now plays its raiders' own piece in v5 and in v6's player. The designer's ear decides the fit.
+
+## The designer's picks by ear (2026-12-29, D-1103 point 3608)
+
+| Raider | Now plays |
+|---|---|
+| Slavers | *Deadly Sins* (YouFulca) |
+| Soldiers | *Relentless* (PeriTune, new terms) |
+| Greenskins | *Beast From Hell*, as the beasts |
+| Southern Isles | *War on Water: Chapter 3* (yd, CC0 1.0) |
+| Catfolk Bazaar | *Gilded Bazaar* (PeriTune, new terms) |
+| Orc Horde | *Drums in the Deepwood*, as the wolfkin (*Claude's pick*) |
+| The other nine | as in the table above |
+
+- **Eldritch places (all ten):** *Grotesques Writhing in the Dark* is their battle music. Two scores that only an eldritch place used go to the cultists' ruins and the devils' otherworld.
+- **The fort:** *Emperor's Capital* (PeriTune, new terms) in spring, *Raeuber* (Jan125, CC BY 4.0) in winter.
+- **Rejected, never bring back:** The March of Devils Dome, Medieval: Battle, Little War March, War: Humans March, Champion Fight, Raiders March, The Grumpy Goblin, Blood Rage, A Knight's Challenge, Pirate's Orchestra, Arabian Princess, Epic Desert Boss, Here Be Dragons, The Fire Dragon, March of the Horde; *Raeuber* as a battle piece.
+- **Liked, in reserve:** The Howling Wolf, SAMURAI BLADE.
+- **PeriTune's new terms** (read again 2026-12-29, https://peritune.com/about/): commercial games allowed; a paid work must be encrypted or the like so the files cannot be taken out directly. The catalogue marks these three `encrypted-game-only`; the released v6 must be an encrypted package (FT-155).
+
+**READY, NOT YET IN THE GAME:** waits for the designer's word that files may go into the shared `assets` folder. Everything is built and checked: `picks.py` writes `raw/library.json`, `raw/CREDITS.txt` beside it, the six new masters in `raw/masters`. With the new catalogue in place v5's typecheck, its music tests and the catalogue tests pass. To put it in: copy the six masters to `v6/apps/game/music/audio` and push the assets repo; copy the catalogue and credits, commit, push; update [music.md](../../docs/design/music.md) and the counts in the authoring guide (791 recordings, fort 395: spring 104, winter 95); once folder 1 has pulled, `git rm` the five masters that are out (`raid-arabian-princess`, `-champion-fight`, `-march-of-devils-dome`, `-march-of-the-horde`, `-pirates-orchestra`).

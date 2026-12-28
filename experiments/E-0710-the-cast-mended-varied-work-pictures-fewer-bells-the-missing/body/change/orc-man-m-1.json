@@ -1,0 +1,141 @@
+{
+"orc-man/leadership-4": {
+"id": "orc-man/leadership-4",
+"row": {
+"face": "a smooth-cheeked, handsome adult orc face with light olive skin, a broad soft nose and a dimpled chin; short, rounded, clean white tusks; soft brown eyes with laugh lines; chestnut hair in a neat parting and a full chestnut moustache curled at the tips",
+"clothes": "a buttoned old rose cavalry coat cut close to the narrow waist, with deep forest green lapels, cuffs and turned-back tails, a tidy ivory cravat, ivory gloves, roomy forest green riding breeches and brown riding boots",
+"bodyText": "a slim, upright horseman's build with elegant straight shoulders, a trim narrow waist, long shapely riding legs and light, smooth muscle, light olive skin"
+},
+"splash": {
+"out": "an old rose cavalry coat buttoned closed over the narrow waist, long sleeves, forest green lapels, cuffs and turned-back tails, a tidy ivory cravat, ivory gloves, roomy forest green breeches, brown riding boots",
+"look": "light olive skin, chestnut hair in a neat parting, a full chestnut moustache curled at the tips, soft brown eyes, smooth cheeks, short white tusks"
+},
+"sprites": {
+"who": "Orc man, slim and elegant with a trim waist and long legs, light olive skin, curled chestnut moustache, short tusks, old rose cavalry coat, round silver teapot.",
+"surprised": "He hugs the teapot out of harm's way, stumbling, as his coat bursts open over his chest.",
+"torn": "the coat burst open over the chest, its buttons flying, one sleeve and the breeches' knees ripped",
+"attack": "He barges shoulder-first to the right, off his feet, the teapot held safely high in his right hand."
+},
+"note": ""
+},
+"orc-man/smithing-5": {
+"id": "orc-man/smithing-5",
+"row": {
+"face": "a smooth, fine, good-looking orc face with grey-green skin, a rounded jaw, a wide nose, full lips and a small, neat black chin beard; medium tusks, one capped in plain silver; silver-dyed hair, short at the sides and long on top, tied back in a smooth tail, straight black brows, half-closed grey eyes, pointed ears with small mint-green stone studs",
+"clothes": "a sleeveless charcoal wrap tunic open in a deep V over the bare chest and the top of the flat stomach, edged with a cool-mint band, a wide cool-mint cloth sash around the waist, loose sand-coloured linen trousers gathered at the ankles, charcoal wrist wraps, flat sand leather sandals",
+"bodyText": "tall and willowy, with softly sloping shoulders, a sleek chest, a slender waist, long easy limbs and smooth, steady forearms ending in an artist's fine hands, smooth grey-green skin"
+},
+"splash": {
+"out": "a sleeveless charcoal wrap tunic open in a deep V over bare chest and upper stomach, cool-mint edging and wide sash, loose sand linen trousers, charcoal wrist wraps, sand leather sandals"
+},
+"sprites": {
+"who": "Tall, willowy orc man with a slender waist and long smooth limbs, grey-green skin, silver hair tied back, neat black chin beard, one silver-capped tusk",
+"torn": "The wrap tunic slit open across the flat stomach, the sash hanging in strips, one trouser leg ripped",
+"windup": "He turns smoothly to the left, the rolled-up chisel roll drawn back high over his shoulder, cold-eyed."
+},
+"note": ""
+},
+"orc-man/two-handed-graceful-1": {
+"id": "orc-man/two-handed-graceful-1",
+"row": {
+"bodyText": "tall and slim as a court dancer, with a long proud neck, a lightly sculpted chest, a very narrow waist, slender arms and long, gliding legs, smooth deep teal skin"
+},
+"splash": {},
+"sprites": {
+"who": "Orc man, tall and slender with a dancer's narrow waist and long legs, deep teal skin, long straight copper high tail, slim tusks, very long nodachi."
+},
+"note": ""
+},
+"orc-man/crafting-5": {
+"id": "orc-man/crafting-5",
+"row": {
+"face": "slate grey-green skin, a lean, striking face with a hooked nose, deep-set eyes and hard lines beside the mouth; long, slightly uneven yellowed tusks; sharp amber eyes under low black brows; black hair slick with oil and tied back in a short tail, one strand loose at the temple; a pointed black goatee",
+"clothes": "a long, loose tobacco-brown canvas work coat to the calf, stained with varnish, with big patch pockets and turned-back cuffs, worn open over a loose bone-coloured linen shirt that covers his flat stomach, wide dull violet wool trousers, scuffed dark brown boots",
+"bodyText": "lean and knotty as seasoned ash wood, with a sinewy neck, a taut, ropy back, long corded arms and strong carver's hands, slate grey-green skin"
+},
+"splash": {
+"pose": "He leans his whole weight on a new crutch to prove it holds, sneering crookedly with one brow raised, eyes on the viewer",
+"out": "a long, loose tobacco-brown canvas work coat to the calf with patch pockets and long sleeves, open over a loose bone-coloured linen shirt covering his flat stomach, wide dull violet wool trousers, scuffed dark brown boots"
+},
+"sprites": {
+"who": "Orc man, lean and wiry with long corded arms, slate grey-green skin, short oiled black tail, pointed goatee, hooked nose, long tobacco-brown work coat.",
+"torn": "the shirt burst open over his hard, flat stomach, one coat sleeve ripped off, trousers torn at the knees"
+},
+"note": ""
+},
+"orc-man/survival-2": {
+"id": "orc-man/survival-2",
+"row": {
+"face": "bright moss-green skin, broad friendly face with lean cheeks and a wide blunt nose, short thick wide-set tusks, laughing green eyes, messy red-brown tuft of hair, wide bushy red-brown sideburns, bare chin, short broad pointed ears",
+"clothes": "wide-brimmed weathered brown leather hat, a sleeveless brown hide jerkin open over his bare chest and tight stomach and ending at the waist, a thick coil of rope slung across one shoulder, bare arms with buckled leather bracers, tight marsh-orange breeches rolled above the knee, a brass-studded belt with nothing hanging from it, bare calves and feet",
+"bodyText": "a climber's wiry build, quick and springy, with hard ridged abs, tight round shoulders, long rope-strong arms and sinewy swimmer's legs, bright moss-green skin"
+},
+"splash": {
+"pose": "He dives headlong over the marsh water, net outstretched at a leaping frog, laughing with his face turned to the viewer.",
+"out": "a frog-green waxed bib top over his chest and flat stomach, broad reed-beige straps, bare arms and back, tight marsh-orange breeches rolled above the knee, a beige belt, bare feet",
+"look": "bright moss-green skin, a messy red-brown tuft of hair, wide bushy sideburns, laughing green eyes, lean cheeks, bare chin, short wide-set tusks"
+},
+"sprites": {
+"who": "Green orc man, slim and wiry with hard abs and long strong limbs, bushy red-brown sideburns, short tusks, a wide-brimmed leather hat and bare feet",
+"celebrate": "He leans back and drums on his hard, flat stomach with both hands, roaring with laughter."
+},
+"note": ""
+},
+"orc-man/alchemy-4": {
+"id": "orc-man/alchemy-4",
+"row": {
+"face": "moss-green skin, a broad good-looking face with lean cheeks, a rounded nose and a warm wide mouth, small blunt tusks, thick straight brown brows, friendly green eyes, short thick brown hair brushed forward and a full round brown beard, pointed ears",
+"bodyText": "a spare, long-limbed lamplighter's build with square, tight shoulders, a firm narrow middle, veined, hard forearms and tireless ladder-climbing legs, moss-green skin"
+},
+"splash": {
+"look": "moss-green skin, short thick brown hair brushed forward, full round brown beard, friendly green eyes, lean cheeks, rounded nose, small blunt tusks"
+},
+"sprites": {
+"who": "Orc man, lean and strong with long limbs and hard forearms, moss-green, short brown hair, full round beard, long blue work coat, yellow neckerchief",
+"leisure": "He sits folding a small paper lantern with his long fingers, careful and absorbed."
+},
+"note": ""
+},
+"orc-man/doctor-5": {
+"id": "orc-man/doctor-5",
+"row": {
+"bodyText": "big, soft and round all over, with a great warm belly that shakes when he laughs, a pillowy chest, plump arms made for hugging and cosy, heavy thighs, olive green skin flecked with drying mud"
+},
+"splash": {},
+"sprites": {
+"who": "Big, chubby orc man, soft and round with a big plump belly and soft arms, mud-flecked olive green skin, thick grey-brown beard, curved tusks, teal hip towel, short mud-brown shoulder cape."
+},
+"note": ""
+},
+"orc-man/elemental-4": {
+"id": "orc-man/elemental-4",
+"row": {
+"bodyText": "sweetly plump as a fresh honey bun, with a big soft tummy, full round cheeks, a tender, cushiony chest, chubby upper arms and gentle rounded shoulders, smooth bright grass-green skin"
+},
+"splash": {},
+"sprites": {
+"who": "Orc man, chubby and soft with a big round belly, full cheeks and plump arms, grass-green skin, short dark-brown curls, sage-green wrap tunic, wide apricot sash, three glowing orbs."
+},
+"note": ""
+},
+"orc-man/single-weapon-2": {
+"id": "orc-man/single-weapon-2",
+"row": {
+"face": "deep jade-green skin, a smooth bald head, a wide clean-shaven face with smooth high cheeks, a strong rounded nose and fine arched black brows, short thick tusks with gold caps, gold hoop earrings in pointed ears, narrow gold eyes with smile lines",
+"clothes": "a great silk-cream turban pinned with a large magenta jewel and a short peacock feather, a long peacock-blue silk robe with wide sleeves and gold-embroidered edges worn open over his bare smooth chest and flat stomach, a broad deep magenta sash, loose cream silk trousers gathered at the ankle, layered gold necklaces, broad gold bracelets and magenta slippers with curled toes",
+"bodyText": "slim and supple with a narrow, swaying waist, a smooth, lightly muscled chest, graceful arms and long dancer's legs, smooth deep jade-green skin"
+},
+"splash": {
+"out": "peacock-blue silk with a deep magenta border draped over the left shoulder, right arm and half the slim chest and flat stomach bare, wide magenta sash, loose silk-cream trousers, gold bracelets, curled magenta slippers"
+},
+"sprites": {
+"who": "Orc man, slim and graceful with a narrow waist and long legs, deep green skin, gold-capped tusks, huge cream turban with peacock feather, open peacock-blue silk robe",
+"idle": "He pats his flat stomach, scimitar resting on his shoulder, smiling warmly with narrowed eyes.",
+"talk": "He throws both arms wide in welcome, chest first, beaming like a generous host.",
+"celebrate": "He dances with rolling hips, a heaped platter of food held high above his head, laughing.",
+"windup": "He leans back behind his thrust-out hip, scimitar raised high behind his head, smiling slyly.",
+"attack": "He charges chest first and slashes the scimitar out to full reach, beaming with gold tusks."
+},
+"note": ""
+}
+}

@@ -1,0 +1,33 @@
+---
+id: E-0728
+title: The company flag for v6: patterns and emblems to pick from, first a demo
+date: 2026-12-29
+status: running           # planned | running | done | abandoned
+type: lab                 # sim | playtest | lab | judge | research
+question: How do about 100 patterns and 100 emblems become a flag the player puts together, and does it look good on the pole, as a banner and on the fort?
+verdict:                  # one line, filled in when done: the answer
+decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+commit:                   # the commit or tag of the code it ran on, if any
+---
+
+## Question
+
+FT-143, v6-todo B4. The rules are settled (D-1103 points 2902, 2908): five picks, namely the pattern, the emblem, two cloth colours and the emblem's colour, from about 16 colours. The designer: "yup do B4. pls create an artifact then demo first" (point 3606). So first a demo with a few of each; the two lists only after it.
+
+Page: https://claude.ai/artifact/UiN9uFqBUfdp8UQs9McABf (files `/mnt/work/airaider-splash/pages/company-flag`).
+
+## How it is made (Claude's, waiting for the designer)
+
+- **Patterns are code** (`flag.js`, `PATTERN`): each paints its second colour on a cloth of any shape, so one pattern fits the long flag and the tall banner, in every colour, sharp at any size, with nothing to draw. 18 in the demo.
+- **Emblems are drawn, six on a sheet** (`prompts/emblems-1.txt`, `-2`; Codex, 1536 x 1024, 47 s a sheet, free): white with pale grey shade and black lines. `cut.py` cuts them out; code gives them their colour. An emblem is at most 220 units high on the flag, so 420 pixels are plenty; 100 emblems are 17 sheets. 12 in the demo; both sheets came right the first time.
+- **The cloth** is E-0686's, live: it waves on a pole, sways from a rod, with three steps of light. 16 colours; the die only deals colours that differ enough in brightness for the emblem to stand out.
+- The demo opens on the accepted screen's flag, a white lark on blue and gold rays (`screens/start-6-flag.jpg`).
+- The page's plan of kinds: emblems 20 beasts, 14 birds and sea creatures, 12 monsters, 12 arms, 12 fort and trades, 10 plants, 8 sky and fire, 6 death and luck, 6 misfits; patterns 20 / 18 / 16 / 14 / 12 / 10 / 10 (`page.py`).
+
+## To run it
+
+`draw.sh emblems-1 1536x1024`, `cut.py emblems-1 wolf dragon lark swords skull tankard`; E-0674 `pack4.py <folder>`, `node fortbare.mjs <folder> raw/fort` (the fort without its flags, and where they go); `scene.py <page folder>`, `page.py <page folder>`; checks `node shot.mjs <page folder> raw/shots`, `look.py`.
+
+## Result so far
+
+Round 1: 61 frames a second, no errors, nothing sideways at 1440, 720 and 390 wide. Haiku names every emblem and pattern right on the flag; on the fort, where a flag is about 60 pixels wide, it finds the flags but not always the emblem. Its one complaint is the folds' hard edges, which are the accepted test flag's.

@@ -1,0 +1,109 @@
+{
+"southerner-man/frost-1": {
+"id": "southerner-man/frost-1",
+"row": {
+"bodyText": "slim, loose-limbed grace, long lazy legs and smooth slender arms, a narrow waist, light olive chest and flat belly bare under the drape"
+},
+"splash": {},
+"sprites": {
+"who": "Mediterranean man, slim and graceful with long legs, a narrow waist and a flat bare belly, tousled brown curls, sleepy eyes, short fur-lined half-cape, clay wine cup",
+"celebrate": "He slides along the ice on his belly, cup held high, laughing."
+},
+"note": ""
+},
+"southerner-man/crossbow-4": {
+"id": "southerner-man/crossbow-4",
+"row": {
+"bodyText": "tall, sleek swimmer's slimness, smooth tanned chest and a lightly toned stomach, a narrow waist over easy hips and very long legs"
+},
+"splash": {},
+"sprites": {
+"who": "Polynesian man, tall, sleek and slender with a narrow waist and very long legs, with sun-streaked swept-back hair, an open leopard-patterned shirt, a straw in his mouth and a light crossbow."
+},
+"note": ""
+},
+"southerner-man/nature-4": {
+"id": "southerner-man/nature-4",
+"row": {
+"bodyText": "lean, sun-seasoned climber's build, long sinewy olive arms, a tight olive chest and hard flat stomach, wiry legs strong from the terraces"
+},
+"splash": {},
+"sprites": {
+"who": "Mediterranean southerner man, lean and wiry with long sinewy arms and a hard flat stomach, salt-and-pepper curls, full grey-flecked beard, lemon-yellow tunic, coral-red trousers and curved pruning saw.",
+"attack": "He sweeps the leafy lemon bough forward at full reach, shoulder first, scolding loudly."
+},
+"note": ""
+},
+"southerner-man/negotiation-2": {
+"id": "southerner-man/negotiation-2",
+"row": {
+"bodyText": "plump, cosy build, soft tanned shoulders and pillowy arms, a plush chest resting on a great round belly that shakes when he laughs",
+"clothes": "a tight jalebi-orange brocade kurta to mid-thigh, buttoned up the chest with small silver-leaf buttons and pulled snug over the soft arms and round belly, a rose-syrup silk border at the collar and cuffs, slim rose-syrup trousers gathered at the ankle, silver-leaf embroidered pointed slippers"
+},
+"splash": {},
+"sprites": {
+"who": "Indian man, plump and soft-armed with full cheeks and a great round belly, a curled black moustache, a tight orange kurta and a brass tray of sweets"
+},
+"note": ""
+},
+"southerner-man/cooking-3": {
+"id": "southerner-man/cooking-3",
+"row": {
+"bodyText": "soft, honey-fed roundness, a tender full chest over a big smooth belly, plump cheeks and rounded arms, fair lightly sun-warmed skin on the bare chest and arms"
+},
+"splash": {},
+"sprites": {
+"who": "Desert man, chubby and soft with a big smooth round belly, plump cheeks and rounded arms, fair skin, smooth shoulder-length dark auburn hair, neat goatee, open rose-coloured hide vest with fur collar, long-handled brass coffee pot"
+},
+"note": ""
+},
+"southerner-man/cooking-2": {
+"id": "southerner-man/cooking-2",
+"row": {
+"bodyText": "slender, graceful dancer's build, smooth brown chest and supple slim arms, a narrow waist made for swaying, slim hips and long elegant legs",
+"clothes": "knee-length saffron silk kurta with a deep keyhole slit from the collar to the navel baring his brown chest and the top of his flat stomach, short sleeves showing his slim forearms, a burnt-chili cotton sash wound twice at the waist with its end tucked in, fitted cardamom-green churidar trousers gathered at the ankle, tan leather sandals"
+},
+"splash": {
+"out": "a knee-length saffron silk kurta with a deep keyhole slit baring his chest and upper stomach, short sleeves, a burnt-chili cotton sash, fitted cardamom-green churidar trousers, tan leather sandals"
+},
+"sprites": {
+"who": "Indian man, slender and graceful with a dancer's narrow waist and long legs, swept-back wavy black hair, short black beard, saffron kurta, long brass ladle, copper pot",
+"rest": "He lounges curled against a flour sack, fanning his bare stomach with a limp flatbread, drowsy.",
+"surprised": "He hides his stomach behind the copper pot, kurta hanging in ribbons, gasping and blushing.",
+"celebrate": "He shimmies with his flat stomach bare, whirling his sash overhead in one hand, laughing.",
+"attack": "He cracks the long brass ladle down hard to the right, his whole body behind it, shouting."
+},
+"note": ""
+},
+"southerner-man/faith-3": {
+"id": "southerner-man/faith-3",
+"row": {
+"bodyText": "slender, willowy build, smooth tanned chest and softly sloping shoulders, a narrow waist, slim gentle arms and long light legs",
+"face": "a Desert face, tanned golden skin, a long gently hooked nose, soft smooth cheeks, large trusting honey-coloured eyes under soft arched brows, soft brown curls and a short fluffy beard",
+"clothes": "flowing pale oasis-green elven robe hanging open from neck to navel, held loosely by one silver leaf clasp at the chest, long trailing sleeves, loose cream linen trousers, soft date-brown slippers"
+},
+"splash": {
+"out": "a flowing pale green robe open from neck to navel, held by one silver leaf clasp at the chest, long trailing sleeves, loose cream linen trousers, soft brown slippers",
+"look": "tanned golden skin, soft brown curls, a short fluffy beard, large honey-coloured eyes, soft arched brows, a long gently hooked nose, soft blushing cheeks"
+},
+"sprites": {
+"who": "Desert man, slender willowy build with a narrow waist and long legs, soft brown curls and short fluffy beard, a flowing pale green robe and a small silver lamp",
+"idle": "He cradles the glowing silver lamp against his flat stomach with both hands, smiling shyly down at it."
+},
+"note": ""
+},
+"southerner-man/alchemy-1": {
+"id": "southerner-man/alchemy-1",
+"row": {
+"bodyText": "lean, wiry build, slim and strong, long olive-skinned arms corded with tight, hard muscle from years at the paddle, a trim firm chest, a flat ridged stomach and long sinewy legs",
+"clothes": "sleeveless soap-green linen shirt hanging open over the trim firm chest and flat stomach, sturdy fitted vat-black cotton trousers on a plain linen-white belt with nothing hanging from it, simple leather sandals"
+},
+"splash": {
+"out": "a sleeveless soap-green linen shirt hanging open over his chest and flat stomach, fitted black cotton trousers, a plain linen-white belt, simple leather sandals"
+},
+"sprites": {
+"who": "Mediterranean man, lean and wiry, slim with long hard-muscled arms, a trim firm chest and a flat ridged stomach, short tight greying curls, thick dark moustache, open sleeveless soap-green shirt."
+},
+"note": ""
+}
+}

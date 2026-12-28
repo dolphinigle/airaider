@@ -133,3 +133,13 @@ Drawn together with the body changes, once the designer has settled the distribu
 
 - **Desert salt-mine foreman** (`southerner-man/mining-3`): three arms ("add note to redo desert saltmin foreman since he has three arms"). His sprite sheet is fine.
 - Done: **Chinese horseback archer** (`easterner-woman/bow-3`), "her arms is drawn the wrong way": drawn again on 2026-12-29 without the twist backward (`raw/pics/easterner-woman~bow-3.png`; a second version is `fix-b-…`), waits for the designer's look.
+
+## The new bodies in the table (29 December 2026): staged, waiting for the designer's look
+
+D-1103 point 3602. 233 men and 41 women change body, 20 mature women are new (12 mercs, 8 thralls); page "Body types", https://claude.ai/artifact/EEjRNJW5t2SavvbJns3kjA.
+- `body_pick.py`: code counts how many of each people, an Opus writer chooses the men whose concept suits (`body/pick.json`). `body_rows.py write|read|stale|fix`: only the body words change in row, splash and sprite lines (`body/change/`); fresh readers `body/read.json`, `read2.json`. `body_final.py` joins all into `body/final.json` (change: whole rows and lines; label: women whose word changes only). `thick_split.py`: the Thick and Plump split, varied.
+- `mature_new.py cast|rows`, `mature_art.py` (`mature_chain.sh`), `mature_read.py`: the 20 new women, `mature20/`.
+- `body_prompt.py ids.json [prefix]`: the splash prompts. The pilot taught: "a dancer's light muscle" is drawn too muscular, so Slender is "a slim, slender build: narrow shoulders, slim arms, a smooth flat chest and stomach", Lean "a thin, wiry build: narrow shoulders, thin sinewy arms, a flat chest", Mature "a mature woman of fifty, whose face shows it". Pilot pictures `raw/pics/body-*`, second versions `body2-*`.
+- `chubby_look.py`: 11 of the new Chubby men look it already and keep their picture. `body/net.json`: what must be drawn again (238 splashes, 173 sheets, and the 20 new women).
+- Open: `southerner-man/thrall-melee-natural-or-beast-1` has a row but no splash or sprite lines at all (older than this round).
+- **After the designer's yes:** write `body/final.json` and `mature20/` into the tables as `apply.py` and `newmercs.py` do, set the art gate, draw.

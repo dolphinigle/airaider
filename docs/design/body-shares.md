@@ -4,22 +4,22 @@
 
 **For any new work** (events' people, envoys, new mercs and thralls): use the **target share** column. It counts all races together; a race may lean its own way ([unit-art.md](unit-art.md) section 9) as long as the whole comes out here. Machine copy: `body-shares.json`.
 
-**The state of the character table:** not changed yet. Folder 1 (E-0710) changes the bodies there, all at once; nobody else changes a merc's or a thrall's body.
+**The state of the character table:** the changes are written and staged (`body/final.json`, `mature20/`), waiting for the designer's word. Folder 1 (E-0710) puts them in, all at once; nobody else changes a merc's or a thrall's body.
 
 ## Women
 
 | Body | Key | NIKKE | **Target share** | Mercs before | Mercs, target | Thralls before | Thralls, target |
 |---|---|---|---|---|---|---|---|
-| **Curvy** | `curvy` | 38% | **36.9%** | 669 | 669 | 480 | 480 |
-| **Slender** | `slender` | 29% | **27.1%** | 492 | 492 | 345 | 345 |
-| **Voluptuous** | `voluptuous` | 23% | **22.8%** | 413 | 413 | 299 | 299 |
+| **Curvy** | `curvy` | 38% | **36.9%** | 669 | 667 | 480 | 480 |
+| **Slender** | `slender` | 29% | **27.2%** | 492 | 492 | 345 | 345 |
+| **Voluptuous** | `voluptuous` | 23% | **22.9%** | 413 | 413 | 299 | 299 |
 | **Thick** | `thick` | 1% | **1.3%** | 42 | 24 | 32 | 19 |
-| **Plump** | `plump` | 0 | **1.0%** | 0 | 18 | 0 | 13 |
+| **Plump** | `plump` | 0 | **1.1%** | 0 | 20 | 0 | 13 |
 | **Toned** | `toned` | 8% | **8.9%** | 0 | 161 | 0 | 114 |
 | **Muscular** | `muscular` | about 0 | **1.0%** | 0 | 18 | 0 | 13 |
-| **Mature** | `mature` | not counted | **1.1%** | 0 | 20 | 0 | 0 |
+| **Mature** | `mature` | not counted | **0.7%** | 0 | 12 | 0 | 8 |
 
-Before, 179 mercs and 127 thralls were Athletic: gone, now Toned or Muscular (labels only, no new pictures). The 20 Mature mercs are new people; nobody is replaced. Who is Thick and who is Plump: `thick-split.json` in E-0710.
+Before, 179 mercs and 127 thralls were Athletic: gone, now Toned or Muscular (labels only, no new pictures). The Mature women are 20 new people, 12 mercs and 8 thralls; nobody is replaced. Who changes to what: `body/final.json` in E-0710.
 
 ## Men
 

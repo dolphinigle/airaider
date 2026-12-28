@@ -25,7 +25,7 @@ Every screen of the game is accepted. Left:
 |---|---|---|---|
 | B1 | **Sprites of the mercs and thralls** | 4,951 sheets, and 510 big pictures of fighting thralls | in work ([E-0710](../experiments/E-0710-the-cast-mended-varied-work-pictures-fewer-bells-the-missing/README.md)) |
 | B2 | **Faction envoys:** a big picture and sprites each | 72, eight a faction | to do, after the homes (A1; FT-135) |
-| B4 | **The company flag:** patterns and emblems to choose from | about 100 of each | to do: first the two lists (FT-143, [flag-art.md](design/flag-art.md)) |
+| B4 | **The company flag:** patterns and emblems to choose from | about 100 of each | in work: a demo first ([E-0728](../experiments/E-0728-the-company-flag-for-v6-patterns-and-emblems-to-pick-from-fi/README.md), FT-143) |
 | B5 | **Woodcuts behind the buildings' sheets,** two a building | 100 | to do: first the table (FT-141, [woodcuts.md](design/woodcuts.md) section 2) |
 | B6 | **Newspaper pictures:** adverts, small news, large pictures for quiet weeks, each with its line of text | 200, 100 and 50 | to do: first the table (FT-147, woodcuts.md section 4) |
 | B7 | **Decorations for the fort,** in the fort's own style | 48 or more | to do (FT-145) |
@@ -45,7 +45,7 @@ Every screen of the game is accepted. Left:
 | | What | How many | Where it stands |
 |---|---|---|---|
 | B18 | **Voices for the new personalities:** 13 of mercs, 3 of thralls, and the missing gender of three older ones | about 35 sets | to do ([archetypes.md](design/archetypes.md)) |
-| B19 | **Raid music by raider** | 15 pieces | made, waits for the designer's ear: [listen](https://claude.ai/artifact/W4nU91kL9UM3ZS7oq45TuJ) (E-0702) |
+| B19 | **Raid music by raider** | 15 raiders | picked by ear; ready to go into the game (E-0702) |
 | B20 | **Sounds of opening:** the covers flying off, and a treasure chest's find by its stars | a few | to do (FT-117, FT-085) |
 | B21 | **Sounds of the fort:** the weather, and people at work (a pick on rock, a smith's hammer) | to count | to do (FT-106, FT-066) |
 

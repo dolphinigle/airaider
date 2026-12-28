@@ -23,7 +23,7 @@ A body is what a stranger sees first, before clothes and face. Every merc and th
 | **Plump** | Soft and heavy all over: a round belly, full cheeks, soft arms. | She has a belly. It is the women's Chubby. | "a plump, soft build: a round belly, full cheeks, broad hips and soft thighs" |
 | **Toned** | Slim, firm and fit: a flat stomach with only a hint of muscle. | Most women with muscle are Toned. | "a toned build: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms" |
 | **Muscular** | Clean muscle: defined abs, visible muscle on arms and legs. Still sexy. | Never hyper-muscular. A full six-pack is always Muscular; Toned has only hints. | "a muscular build: clean, clearly visible muscle on the arms and legs, defined abs, a sexy, feminine figure" |
-| **Mature** | A woman in her late thirties to fifties, seasoned and still beautiful. | Her face shows it: lines at the eyes and mouth, or grey in the hair. Any figure. | "a mature build: a seasoned woman in her forties, fine lines at the eyes and mouth, a full womanly figure" |
+| **Mature** | A woman in her late thirties to fifties, seasoned and still beautiful. | Her face shows it: lines at the eyes and mouth, or grey in the hair. Any figure. | "a mature woman of fifty, whose face shows it: lines at the eyes, lines beside the mouth; then her own figure" |
 
 **Athletic is gone:** its women are Toned, a few Muscular. **The old Thick was described with a round belly:** that is Plump now. Thick is full thighs and wide hips with a flat stomach, as drawn on the Orc fire-burst leaper and the European ore-sledge hauler ("borderline thick which is good enough"; thicker tests were "too thick").
 
@@ -36,8 +36,8 @@ A body is what a stranger sees first, before clothes and face. Every merc and th
 | **Beefy** (`musclegut`) | A Muscular man's huge, hard arms, shoulders and chest, but with a big round belly. | Look at the arms: as big and hard as a Muscular man's. A belly with soft arms is Chubby, just fat. | "a musclegut build: huge, hard, clearly defined arms, shoulders and chest, with a big round belly" |
 | **Burly** (`bear`) | Huge and heavy: barrel chest, thick arms, soft middle, often hairy. | Broad and soft over strength; less cut than Beefy. | "a huge bear build: a broad barrel chest, thick arms, a heavy soft middle" |
 | **Chubby** | Soft and round: a big soft belly, full cheeks. | Hardly any muscle to see. | "a chubby build: a big soft belly, full cheeks, little visible muscle" |
-| **Lean** | Slim and wiry: tight muscle, long limbs. | Thin but hard. A Slender man is smoother. | "a lean build: wiry muscle, long limbs" |
-| **Slender** | Slim and graceful: long legs, narrow waist, a dancer's light muscle. | Elegant, not wiry. | "a slender build: long legs, a narrow waist, a dancer's light muscle" |
+| **Lean** | Slim and wiry: tight muscle, long limbs. | Thin but hard. A Slender man is smoother. | "a thin, wiry build: narrow shoulders, thin sinewy arms, a flat chest, long limbs" |
+| **Slender** | Slim and graceful: long legs, narrow waist, a dancer's light muscle. | Elegant, not wiry. | "a slim, slender build: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs" |
 | **Mature** | An older man, forties to fifties, solid and strong. | His face shows it: lines, grey hair or beard. | "a mature build: an older, solid, strong body" |
 
 Rules that stay in [unit-art.md](unit-art.md): the mix by race, body hair, the bulge, heights, no mature catkin or wolfkin men and very few mature dragonkin men. Women have no such limit.

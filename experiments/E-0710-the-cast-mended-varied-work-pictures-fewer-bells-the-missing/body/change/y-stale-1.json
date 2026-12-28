@@ -1,0 +1,92 @@
+{
+"northerner-man/thrall-negotiation-2": {
+"id": "northerner-man/thrall-negotiation-2",
+"row": {
+"bodyText": "tall, spare and wiry like a well-used harbour rope, with long limbs, square shoulders, a flat hard stomach and tight, corded muscle in his arms, ruddy fair skin under thick ash-brown chest and body hair"
+},
+"splash": {},
+"sprites": {
+"who": "Nordic man, tall, lean and wiry with long limbs, a thick salt-and-ash beard, shaggy hair and a long hooded seaweed-green coat."
+},
+"note": ""
+},
+"orc-man/crossbow-1": {
+"id": "orc-man/crossbow-1",
+"row": {
+"bodyText": "slim and sinewy, a seasoned hunter's frame of tight, hard muscle, with long legs, a trim waist, a firm flat chest and lean arms roped from years at the windlass, olive-green skin",
+"face": "olive-green skin, a broad square face with lean cheeks and a strong chin, thinning short grey-brown hair combed back from a high forehead, a thick well-kept grey-brown moustache between two blunt medium tusks, bored hazel eyes with laugh lines at the corners, a wide flat nose",
+"clothes": "a dented, sagging tall olive hat with a dull iron buckle, a dull iron mail shirt hanging close over his chest and flat stomach to the hips, a worn-olive oilcloth long coat with a short shoulder cape hanging open over the mail, a loose maroon scarf, a broad leather waist belt, close brown wool hose and scuffed ankle boots"
+},
+"splash": {
+"out": "a dented, sagging tall olive hat with a dull iron buckle, a closed iron mail shirt shut over chest and flat stomach, an open worn-olive caped oilcloth coat, a maroon scarf, a broad leather belt, brown wool hose, scuffed ankle boots"
+},
+"sprites": {
+"who": "Orc man, lean and sinewy with long legs, olive-green skin, thick grey-brown moustache between blunt tusks, sagging tall buckled hat, caped oilcloth coat, heavy windlass crossbow",
+"idle": "He leans on his upright crossbow and scratches his flat stomach, thoroughly bored.",
+"talk": "He counts on his long fingers, one after another, with a weary, half-lidded stare.",
+"torn": "mail shirt split open over the stomach, coat cape shredded, hose ripped at the knees",
+"celebrate": "He raises a foaming tankard and pats his flat stomach, moustache white with foam, contented."
+},
+"note": ""
+},
+"orc-man/thrall-animal-handling-3": {
+"id": "orc-man/thrall-animal-handling-3",
+"row": {
+"bodyText": "soft and round all over, with a big, cosy belly, a plump chest, wide sloping shoulders, full cheeks and soft, cuddly arms made for warm hugs, light meadow-green skin"
+},
+"splash": {},
+"sprites": {
+"who": "Orc man, chubby and soft with a big round belly and full cheeks, light meadow-green skin, straight straw-brown hair, long blue-grey smock, small carved wooden cow on a neck cord, wooden milk pail."
+},
+"note": ""
+},
+"westerner-man/thrall-magic-4": {
+"id": "westerner-man/thrall-magic-4",
+"row": {
+"bodyText": "slim and graceful as a stage dancer, with long legs, a narrow waist, a smooth, lightly muscled chest and supple, elegant arms; fair skin",
+"face": "a European face with fair skin, smooth cheeks, a strong broad nose and a firm chin; receding wavy brown hair brushed back to the collar; a long waxed moustache with drooping tips; heavy-lidded dry grey eyes with smudged black eyeliner",
+"clothes": "a faded violet carnival conjurer's coat with stale-yellow panels, buttoned snugly over the narrow waist, torn yellow star trim along the hem and cuffs, a drooping yellowed ruff lying low on the shoulders with the neck bare above it, loose dusty-black breeches, darned stockings and scuffed buckled shoes"
+},
+"splash": {
+"out": "a faded violet conjurer's coat with stale-yellow panels, buttoned snugly over his narrow waist, torn yellow star trim, a drooping yellowed ruff low on the shoulders, loose dusty-black breeches, darned stockings, scuffed buckled shoes",
+"look": "fair skin, smooth cheeks, receding wavy brown hair brushed back to the collar, a long drooping waxed moustache, heavy-lidded grey eyes with smudged black eyeliner"
+},
+"sprites": {
+"who": "European man, slender and graceful with long legs and a narrow waist, a long drooping waxed moustache, a violet and yellow conjurer's coat, a ruff and large floating brass linking rings",
+"rest": "He sleeps sitting upright, ruff pulled up over his eyes, hands folded on his flat stomach.",
+"talk": "He faces right with his fingers steepled over his narrow waist, rolling his eyes as he drawls.",
+"torn": "the coat burst open over the stomach, one sleeve gone, the breeches split",
+"attack": "He lunges chest first to the right, clashing two brass rings together at arm's length, gleeful.",
+"carry": "Hands folded at waist, brass rings floating behind"
+},
+"note": ""
+},
+"catkin-woman/two-handed-heavy-2": {
+"id": "catkin-woman/two-handed-heavy-2",
+"row": {
+"bodyText": "very tall and statuesque, with full, mighty thighs and wide hips that root her like a pillar, a clear waist, a flat, firm stomach and strong, shapely upper arms, deep brown skin, a long tawny lioness tail with a dark tuft",
+"clothes": "heavy ash-grey plate burnt black along its edges, with a wide breastplate shaped in at the waist and marked by an old blast of flame, one huge soot-stained shoulder guard, massive forearm guards and plated boots, her powerful upper arms bare, a double-strung necklace of long dragon teeth, a charred ember-orange cloak burnt ragged at the knee and a thick quilted black skirt under broad thigh plates"
+},
+"splash": {
+"out": "heavy ash-grey plate burnt black at its edges, closed over chest and flat stomach, one huge soot-stained shoulder guard, bare upper arms, massive forearm guards, dragon-tooth necklace, ragged ember-orange cloak, thick quilted black skirt, broad thigh plates, plated boots"
+},
+"sprites": {
+"who": "Catkin woman, very tall with full strong thighs, wide hips and a clear waist, brown skin, tawny mane, round lioness ears, scorched grey plate, ember-orange cloak, door-wide slab greatsword"
+},
+"note": ""
+},
+"westerner-woman/alchemy-3": {
+"id": "westerner-woman/alchemy-3",
+"row": {
+"bodyText": "sturdy and curvy, with broad, swaying hips, full, firm thighs and strong calves under a neatly drawn-in waist and a flat stomach, toned forearms from years of stirring and ruddy fair skin",
+"clothes": "a floppy soot-black pointed hat with a bent tip and a mustard band, a tight black laced bodice over a mustard linen blouse with the sleeves pushed above her strong forearms, a full plum wool skirt to the ankle with black patches, a scorched leather apron with deep pockets, striped mustard stockings and heavy buckled shoes",
+"kit": "a squat black iron cauldron of bubbling green brew with a long wooden ladle, a crooked twig broom, and a well-fed black cat"
+},
+"splash": {},
+"sprites": {
+"who": "European woman, wide-hipped and full-thighed with a clear waist and ruddy skin, a floppy black pointed hat, a bushy brown tail of hair, a patched plum skirt and striped stockings",
+"talk": "She counts prices off on her strong fingers for someone off to the right, grumbling."
+},
+"note": "The only change to the kit is one word for the cat, now \"well-fed\", so that no old body word is left in the row; it is the same cat."
+}
+}

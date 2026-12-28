@@ -1,0 +1,242 @@
+{
+"northerner-woman/two-handed-heavy-5": {
+"id": "northerner-woman/two-handed-heavy-5",
+"plan": "Retired again, tearing her axe back off the wall",
+"kind": "movement",
+"shape": "overhead",
+"low": false,
+"eyes": "viewer",
+"pose": "She tears her greataxe off the high wall pegs, roaring with laughter, her face and eyes turned to the viewer.",
+"place": "At night, in a crowded timber longhouse, before a roaring hearth.",
+"out": "a sleeveless deep blue wool tunic to mid-thigh with bronze-braided edges, a bronze-studded war belt, a shaggy white bearskin mantle on a bronze chain, knee-high brown boots with white fur tops",
+"kit": "a massive double-bitted greataxe, bronze-inlaid blades, blue-wrapped haft",
+"look": "ruddy fair skin with deep laugh lines, steel-grey hair in one very thick loose braid with bronze rings, thick grey brows, pale blue eyes",
+"faces": [
+"a merry, ready-for-it grin",
+"a huge head-back roaring laugh",
+"a red-cheeked battle bellow",
+"a dropped jaw turning delighted"
+],
+"ears": ""
+},
+"westerner-woman/dual-wield-5": {
+"id": "westerner-woman/dual-wield-5",
+"plan": "Dancing with two blades beneath her dead rivals' portraits",
+"kind": "movement",
+"shape": "turn",
+"low": false,
+"eyes": "viewer",
+"pose": "She whirls in a dance turn, rapier and dagger sweeping wide, with an amused half-smile, face and eyes on the viewer.",
+"place": "Late in the evening, in a candlelit mansion gallery lined with old portraits.",
+"out": "a close wine-red velvet doublet with tiny black buttons, slashed sleeves showing ivory silk, an open ivory lace collar, tight black breeches, black thigh boots, a black sword belt, one long black left glove",
+"kit": "a long rapier with blackened swept hilt, a matching dagger",
+"look": "fair ivory skin, wavy black hair in a loose low knot, one broad white lock curving from her temple, warm hazel eyes, wine-red lips",
+"faces": [
+"a cool, one-brow-lifted look",
+"a slow, velvety half-smile",
+"a sweet smile, deadly eyes",
+"parted lips, both brows high"
+],
+"ears": ""
+},
+"easterner-woman/unarmed-5": {
+"id": "easterner-woman/unarmed-5",
+"plan": "Toppling backward into a kick, wine safely hugged",
+"kind": "movement",
+"shape": "thrust",
+"low": false,
+"eyes": "viewer",
+"pose": "She topples backward into a high kick, hugging her wine gourd, smiling sleepily, her face and eyes on the viewer.",
+"place": "On a drizzly evening, outside a small wine shop with stacked clay jars.",
+"out": "a loose plum silk robe with very wide sleeves slipping off one shoulder, a firm cream silk bodice bound high across the bust, a wide jade-green sash, roomy cream trousers gathered at the ankles, plum cloth shoes",
+"kit": "a large polished gourd wine flask on a jade-green cord",
+"look": "light warm skin, rosy wine-flushed round cheeks, black hair in a loose slipping topknot with a jade pin, grey temple wisps, heavy-lidded dark brown eyes",
+"faces": [
+"a drowsy, half-lidded calm",
+"a rosy, sleepy, contented smile",
+"one eye open, unamused",
+"a hiccup, eyes suddenly round"
+],
+"ears": ""
+},
+"southerner-woman/firearm-5": {
+"id": "southerner-woman/firearm-5",
+"plan": "Inviting the handsomest survivor to dinner at pistol point",
+"kind": "attitude",
+"shape": "sit",
+"low": true,
+"eyes": "viewer",
+"pose": "She sits on a laid dinner table, beckoning with one smoking pistol, winking and grinning, her face and eyes on the viewer.",
+"place": "At sunset, in a wooden ship's cabin with wide stern windows.",
+"out": "a long open turquoise admiral's coat with gold-braided cuffs and lapels, a white full-sleeved blouse with deep laced neckline, a turquoise-and-gold striped sash, crossed brown pistol belts, close white breeches, gold-buckled tan sea boots",
+"kit": "two long flintlock pistols, gold-chased barrels, turquoise-inlaid grips",
+"look": "sun-browned olive skin, a thick cloud of near-black shoulder-length curls tied back with a white scarf, kohl-lined dark brown eyes, coral lips, big gold hoops, silver threads in her curls, smile lines at the eyes",
+"faces": [
+"a bold, sizing-you-up look",
+"a flushed grin, slow wink",
+"bared teeth, black brows crashing",
+"a scandalised, delighted gasp"
+],
+"ears": ""
+},
+"elf-woman/dark-5": {
+"id": "elf-woman/dark-5",
+"plan": "Tenderly welcoming a traitor back into her darkness",
+"kind": "attitude",
+"shape": "cast",
+"low": false,
+"eyes": "viewer",
+"pose": "She reaches out tenderly as black smoke hands pour from her sceptre, smiling coldly, her face and eyes on the viewer.",
+"place": "At blue dusk, in light snow, outside a palace's tall locked iron gates.",
+"out": "a close black silk court gown from throat to hip, a tall stiff collar, tarnished silver branch embroidery, a long panelled skirt lined in vivid violet, long black gloves, pointed black boots, a low broken tarnished silver crown",
+"kit": "a slim tarnished silver sceptre tipped with a dark orb",
+"look": "pale skin faintly tinted violet, raven hair falling straight to the hips with long silver bands, straight black brows, pale silver eyes, thin dark violet lips",
+"faces": [
+"a still, regal, frozen gaze",
+"a tender, chilling smile",
+"a soft smile gone, eyes icy",
+"a tiny crack in composure"
+],
+"ears": "pointed ear tips peeking out of the hair"
+},
+"orc-woman/artistry-6": {
+"id": "orc-woman/artistry-6",
+"plan": "Yet another farewell aria, and the whole army weeps",
+"kind": "movement",
+"shape": "lean",
+"low": false,
+"eyes": "viewer",
+"pose": "She arches back in full song, sweeping her feather fan wide, radiant and proud, her face and eyes on the viewer.",
+"place": "On a starry night, on a plank stage in an army camp, soldiers weeping.",
+"out": "a scarlet satin gown with off-shoulder neckline, gold-worked boned bodice, short draped sleeves, a full skirt over a dark green silk underskirt, a long laurel-embroidered train, a broad gold necklace, scarlet heeled slippers",
+"kit": "a large scarlet and dark green feather fan, gold ribs",
+"look": "bright jade-green skin, a great pile of auburn curls with one silver streak, large dark eyes, gold-painted lids, scarlet lips, small gold-ringed tusks, long gold earrings",
+"faces": [
+"chin high, awaiting applause",
+"a sweeping, radiant stage smile",
+"flared nostrils, tusks thrust out",
+"a grand, theatrical gasp"
+],
+"ears": ""
+},
+"dragonkin-woman/lore-6": {
+"id": "dragonkin-woman/lore-6",
+"plan": "Her comet has come at last, and she blushes",
+"kind": "quiet",
+"shape": "kneel or crouch",
+"low": true,
+"eyes": "away",
+"pose": "She kneels at the open window, hugging her star chart, blushing and smiling shyly up at the comet.",
+"place": "On a clear night, at a stone library's round attic window, a comet overhead.",
+"out": "an oversized midnight-blue wool robe embroidered with pale yellow stars and one long-tailed comet, wide ink-stained cuffs, a crooked copper-coloured cord belt, a crumpled pale yellow linen shift beneath, thick copper-brown woollen slippers",
+"kit": "a short copper spyglass on a neck cord, a rolled star chart",
+"look": "light brown skin, thick indigo hair threaded with grey in a messy lopsided bun, swept-back smooth copper-coloured horns, pale yellow slit-pupilled eyes, round copper spectacles",
+"faces": [
+"an absorbed, faraway squint",
+"a bashful smile, warm blush",
+"a flustered pout, fogged spectacles",
+"wide slit eyes, scarlet cheeks"
+],
+"ears": ""
+},
+"catkin-woman/roguery-6": {
+"id": "catkin-woman/roguery-6",
+"plan": "Wedged above the guards with the company's lost jewels",
+"kind": "attitude",
+"shape": "brace or block",
+"low": false,
+"eyes": "viewer",
+"pose": "She wedges herself high between two walls, dangling a stolen-back jewel pouch, grinning slyly, her face and eyes on the viewer.",
+"place": "Late at night, high in a narrow palace corridor, guards' lanterns passing below.",
+"out": "a close charcoal suede jerkin with long sleeves, laced down the front from a small open collar, matching laced leggings, a narrow pouch belt, a short emerald velvet half-cape, charcoal ankle boots, a silver sapphire choker",
+"kit": "a coil of thin silk rope with hook, an emerald pouch",
+"look": "light olive skin, sleek jaw-length ash-blonde bob tucked behind one side with silver strands, charcoal-grey cat ears tipped in silver, sapphire-blue slit-pupilled eyes",
+"faces": [
+"an innocent look, ears pricked",
+"a sly closed-lip grin",
+"narrowed eyes, ears laid flat",
+"huge pupils, ears straight up"
+],
+"ears": ""
+},
+"wolfkin-woman/cooking-6": {
+"id": "wolfkin-woman/cooking-6",
+"plan": "Whipping chocolate into flying ribbons for someone's hard day",
+"kind": "movement",
+"shape": "work with the hands",
+"low": false,
+"eyes": "viewer",
+"pose": "She whips melted chocolate so hard that ribbons fly round her copper pot, smiling lovingly, her face and eyes on the viewer.",
+"place": "On a rainy evening, in a warm stone kitchen with hanging copper pans.",
+"out": "a rose linen dress with rounded neckline, snug bodice and gathered calf-length skirt, sleeves rolled above the elbows, chocolate-brown piping, a cocoa-dusted cream half-apron, chocolate-brown stockings, rose-buckled brown clogs",
+"kit": "a copper whisk, a small copper pot, a tray of chocolates",
+"look": "golden tan skin, rosy cheeks, wavy chestnut hair greying at the temples, half gathered under a wide rose ribbon, fluffy chestnut wolf ears with cream fur, deep brown eyes",
+"faces": [
+"a gentle, listening look",
+"crinkled eyes, soft loving smile",
+"a hurt frown, ears drooping",
+"a small gasp, ears perked"
+],
+"ears": ""
+},
+"westerner-woman/alchemy-6": {
+"id": "westerner-woman/alchemy-6",
+"plan": "Reclining with her dipper, deciding what scent you deserve",
+"kind": "attitude",
+"shape": "lie",
+"low": true,
+"eyes": "viewer",
+"pose": "She reclines on a couch, drawing the glass dipper along her wrist, smiling dreamily, her face and eyes on the viewer.",
+"place": "On a hazy afternoon, in a painted Roman villa room open to lavender fields.",
+"out": "a floor-length peach silk stola in deep folds, large amethyst shoulder clasps, a draped low neckline, a rose-gold girdle hung with small coloured glass vials, a thin amethyst silk mantle from one elbow, rose-gold sandals",
+"kit": "a slender amethyst glass bottle with dipper, a petal dish",
+"look": "fair rose-toned skin, honey-blonde hair in soft centre-parted waves rolled up at the nape under a thin rose-gold band, amethyst-grey eyes, soft rose lips, fine lines at the eyes and lips",
+"faces": [
+"a delicate, judging sniff",
+"eyes half closed, dreamily pleased",
+"a wrinkled nose, curled lip",
+"lashes wide, breath caught"
+],
+"ears": ""
+},
+"southerner-woman/polearm-5": {
+"id": "southerner-woman/polearm-5",
+"plan": "The terrifying guard sternly offers you a honey sweet",
+"kind": "attitude",
+"shape": "power stance",
+"low": false,
+"eyes": "viewer",
+"pose": "She stands guard with her spear, sternly holding out one honey sweet, her face and hard stare fixed on the viewer.",
+"place": "At hot midday, on a red dirt road before a royal mud-brick gatehouse.",
+"out": "a stiff dark tan leather chest guard, closed armour shut over bust and belly, a broad white and copper bead collar, an ochre knee-length war skirt with white zigzag border, a beaded white belt, copper arm rings, copper shin guards, hide sandals",
+"kit": "a tall leaf-bladed spear with white horsehair, a sweets pouch",
+"look": "rich brown skin, silver hair cropped close and even all over, piercing amber-brown eyes, stern lines between the brows, small copper ear studs",
+"faces": [
+"a hard stare, lips pressed",
+"a tiny smile, quickly hidden",
+"a thunderous, road-emptying glare",
+"a stiff blink, caught out"
+],
+"ears": ""
+},
+"easterner-woman/tailoring-6": {
+"id": "easterner-woman/tailoring-6",
+"plan": "One great stitch, and her silk cranes fly free",
+"kind": "movement",
+"shape": "work with the hands",
+"low": false,
+"eyes": "viewer",
+"pose": "She pulls a long stitch tight, tangled in thread, as silk cranes flutter free, smiling worriedly, face and eyes on the viewer.",
+"place": "On a breezy morning, in a wooden Korean palace sewing room with open paper doors.",
+"out": "a short pale pink silk hanbok jacket closed to the pearl-white collar, curved long sleeves, a crooked pink ribbon, a very full high-waisted mint silk skirt to the floor, a pearl-white wrist pincushion, white padded socks, pink silk shoes",
+"kit": "a pearl silk crane panel, a threaded needle, tangled silk threads",
+"look": "fair skin, dark hair in a low nape bun with white strands escaping all around, thin silver spectacles forgotten on top, soft black single-lidded eyes",
+"faces": [
+"a worried, searching look",
+"a flustered, apologetic smile",
+"a trembling lip, teary scolding",
+"hands-to-cheeks panic, brows tilted"
+],
+"ears": ""
+}
+}

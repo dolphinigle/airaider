@@ -1,0 +1,126 @@
+{
+"wolfkin-man/roguery-1": {
+"id": "wolfkin-man/roguery-1",
+"row": {
+"bodyText": "slender, languid furry build, a smooth slim chest tapering to a narrow waist, long graceful legs and supple arms, softly sloping shoulders made for a slipping robe, warm brown fur with a cream furry chest and belly, a full brown tail",
+"clothes": "a wine-red silk dressing robe lined in hot pink, slipped off both shoulders and hanging open over his bare furry chest and narrow waist, a loose hot pink cord at the hips, full-length candle-cream silk lounging trousers, a thin gold chain around his neck, bare paws"
+},
+"splash": {
+"out": "a wine-red silk robe lined in hot pink, slipped off both shoulders and open over chest and narrow waist, a pink cord, long cream silk trousers, a thin gold chain"
+},
+"sprites": {
+"who": "Wolfkin man, slender and graceful with a narrow waist and long legs, warm brown fur, cream chest, wavy auburn hair, full tail, open wine-red silk robe",
+"windup": "He leans far back to the left, both hands holding his slim hips, grinning.",
+"attack": "He leaps to the right hips first, both hands still holding them, laughing out loud."
+},
+"note": ""
+},
+"wolfkin-man/elemental-1": {
+"id": "wolfkin-man/elemental-1",
+"row": {
+"bodyText": "slender, springy furry build, a juggler's light smooth muscle, long nimble arms, a neat narrow waist and long bounding legs, thick white fur with a white furry chest and belly, a big fluffy white plume of a tail curled over his back",
+"clothes": "a snug red cotton loincloth trimmed in blue and yellow bands, held by a flat gold belt with nothing hanging from it; wide gold armlets set with red and blue glass jewels, a short collar of yellow beads, blue cloth ankle wraps and bare paws; chest, flat stomach and thighs all bare"
+},
+"splash": {},
+"sprites": {
+"who": "Wolfkin man, white-furred, slender and long-legged with a narrow waist, mane streaked red, blue and gold, huge fluffy tail curled over his back, floating orbs",
+"talk": "He drums on his flat stomach with both hands, loudly announcing the next marvel.",
+"celebrate": "He dances on one foot, shaking his hips, arms high, the orbs circling him."
+},
+"note": ""
+},
+"wolfkin-man/dual-wield-3": {
+"id": "wolfkin-man/dual-wield-3",
+"row": {
+"bodyText": "slender, willowy furry build, glossy black fur with a white furry chest and belly, a smooth gently toned chest, a tiny supple dancer's waist, very long elegant legs with light muscle and a plush brushed black tail"
+},
+"splash": {},
+"sprites": {
+"who": "Wolfkin man, slender, willowy dancer's build, glossy black fur with white muzzle and chest, waist-long hair in gold rings, floating saffron silks, plush black tail."
+},
+"note": ""
+},
+"wolfkin-man/smithing-1": {
+"id": "wolfkin-man/smithing-1",
+"row": {
+"bodyText": "lean, whipcord furry build, tight muscle drawn hard by years at the anvil, a taut chest and ridged stomach, long strong arms, black-brown fur with a singed-tan chest and belly, ropy forearms flecked with small spark scars",
+"clothes": "a pair of heavy iron-blue leather smith's sleeves joined by a short yoke across the shoulders and one iron buckle at the collarbone, with forge-orange stitching, leaving his whole chest and taut stomach bare, low-slung fitted scorched-linen canvas work trousers singed at the knees, a knotted rope belt with nothing hanging from it, forge-orange cloth bands at both wrists, heavy iron-blue boots"
+},
+"splash": {
+"out": "heavy iron-blue leather smith's sleeves joined by a short shoulder yoke, his chest and taut stomach bare, low scorched-linen work trousers, a rope belt, orange wristbands and iron-blue boots"
+},
+"sprites": {
+"who": "Wolfkin man, lean and wiry with hard, tight muscle and a taut bare stomach, black-brown fur, singed-tan muzzle and chest, long low steel-streaked tail, iron-blue leather sleeves",
+"idle": "He rests his forging hammer on his lean hip, one brow raised, quietly amused."
+},
+"note": ""
+},
+"wolfkin-man/faith-4": {
+"id": "wolfkin-man/faith-4",
+"row": {
+"bodyText": "chubby, huggable furry build, soft and round as a fresh loaf, a big soft belly, a plump chest, pillowy arms and round shoulders, full cheeks; warm brown fur, pale cream furry chest and belly, a wolf's thick, full brown tail",
+"face": "a handsome adult wolf's face, full-cheeked and well proportioned, with warm brown fur, a straight pale cream muzzle, a light brown blaze between the brows, upright pointed brown ears, warm hazel-brown eyes, a friendly dark nose; fluffy chestnut-brown hair growing out of his crown fur, swept back behind the ears, with one small braid beside his cheek"
+},
+"splash": {},
+"sprites": {
+"who": "A chubby, soft-armed wolfkin man with full cheeks, warm brown fur, a big soft round cream belly, a sky-blue robe knotted at the waist, and a satchel of loaves."
+},
+"note": ""
+},
+"wolfkin-man/leadership-5": {
+"id": "wolfkin-man/leadership-5",
+"row": {
+"bodyText": "slender furry build with an easy, slouching grace, slim shoulders, a trim waist, long loose-limbed legs and smooth light muscle under the rumpled fluff, beige fur with a white furry chest and white stomach, a fluffy unbrushed tail",
+"clothes": "a faded coral hip-length steward's coat with buttermilk lining and cuffs, fastened by two buttons in the wrong holes at the chest and falling open below so the slim white-furred waist is bare, sleeves shoved up to the elbows, a buttermilk bath towel still slung round the neck like a scarf, rumpled storm-grey wool trousers on a loose drawstring, one leg tucked into a scuffed brown ankle boot and one hanging out",
+"clothingSubtype": "steward's coat half-buttoned, waist window"
+},
+"splash": {
+"pose": "He slouches against a doorframe, scratching his bare flat stomach and dangling a huge key ring, smirking wearily at the viewer.",
+"out": "a faded coral steward's coat misbuttoned at the chest and open over his slim waist, buttermilk towel round his neck, rumpled storm-grey trousers, scuffed brown ankle boots",
+"look": "warm beige fur, white muzzle, chest and flat stomach, sleepy sea-blue eyes, one flopped ear, a single fang showing, shaggy brown hair"
+},
+"sprites": {
+"who": "Beige wolfkin man, slender and long-legged with a slim bare waist, one flopped ear, shaggy brown hair, open coral coat, huge iron key ring",
+"celebrate": "He jumps to the right with his slim bare waist arched, arms flung back, laughing.",
+"b": "He lets the key drop and lowers the jangling ring to his waist, shoulders sagging, scowling wearily."
+},
+"note": ""
+},
+"wolfkin-man/firearm-2": {
+"id": "wolfkin-man/firearm-2",
+"row": {
+"bodyText": "lean, rangy furry build, long limbs strung with tight, hard muscle, a flat firm stomach, sinewy forearms hardened by the coal face and tireless walker's legs, drab brown fur with a grey furry chest and stomach, a thick shaggy brown tail",
+"clothes": "a heavy watch-brown leather watchman's coat to mid-thigh, set all over with even rows of round brass studs, buckled down the front with four straps that sit snug over his chest and flat stomach, sleeveless with short studded shoulder caps, a lantern-yellow wool shirt with sleeves rolled to the elbow beneath, a chunky muffler-green knitted scarf wound around his neck, a wide leather belt, dark brown trousers tight over sinewy thighs, scuffed ankle boots"
+},
+"splash": {
+"out": "a closed watch-brown leather coat with brass studs, four straps buckled over chest and flat stomach, lantern-yellow wool sleeves rolled up, a chunky green scarf, dark brown trousers, scuffed ankle boots"
+},
+"sprites": {
+"who": "Wolfkin man, lean, rangy build with long wiry limbs, drab brown fur, grey muzzle, one ear tipped sideways, chunky green scarf, stout brass-mouthed blunderbuss.",
+"angry": "He slowly rolls one sleeve higher up his sinewy forearm, glowering with one eye wide open.",
+"torn": "the leather coat ripped open over his flat stomach, one sleeve and both trouser knees ripped",
+"attack": "He rams the blunderbuss stock far out to the right at waist height, his whole weight behind it."
+},
+"note": ""
+},
+"wolfkin-man/spirit-nature-1": {
+"id": "wolfkin-man/spirit-nature-1",
+"row": {
+"bodyText": "lean, weathered furry build, wiry and tough as an old root, long arms and legs corded with firm muscle, a flat stomach and strong, knotty forearms, grey-brown fur with a mossy white furry chest and stomach",
+"clothes": "a heavy ankle-length cloak in overlapping old-moss-green wool layers with real moss along the shoulders and a toadstool-red lining showing at the turned-back edges, over a loose mist-lilac long-sleeved tunic that drapes over his flat stomach, a belt of braided roots, loose moss-green trousers and bark sandals"
+},
+"splash": {
+"out": "a heavy ankle-length moss-green wool cloak with a toadstool-red lining, a loose mist-lilac long-sleeved tunic over his flat stomach, a braided root belt, loose moss-green trousers, bark sandals"
+},
+"sprites": {
+"who": "Wolfkin man, old, lean and wiry with long limbs, grey-brown fur, long silver mane with oak leaves, moss-green cloak, gnarled oak staff with a scowling face",
+"angry": "He folds his arms over his lean chest and scowls nose to nose with the upright staff.",
+"surprised": "He tumbles backward onto his rump, flat stomach bared, hugging the staff, brows leaping high.",
+"torn": "the tunic ripped wide open over the flat stomach, the cloak hem in tatters, one trouser leg split",
+"celebrate": "He waltzes with the staff held close like a partner, cloak swirling, mane bouncing, laughing.",
+"b": "He rocks back slapping his thigh as the oak face shouts and its leaves stand on end, guffawing.",
+"carry": "Staff on the right shoulder, left hand patting his flat stomach"
+},
+"note": ""
+}
+}

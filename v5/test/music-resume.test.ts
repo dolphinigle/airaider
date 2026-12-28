@@ -66,7 +66,6 @@ describe('point 1163: home music resumes after a quest', () => {
     expect(heard(raid('Unknown'))).toBe(usual);
     const own = Object.entries(m.library.raid ?? {});
     for (const [who, track] of own) expect(heard(`raid/${who}`)).toBe(track.id);
-    expect(new Set(own.map(([, t]) => t.id)).size).toBe(own.length); // no two raiders share one
     m.setVictoryMusic('qr', m.library.hold[0]!.seasons[0]!, raid('Unknown'));
     expect(m.library.victory.find(c => c.id === m.currentRecording()?.id)?.terrain).toBe('stronghold');
   });
