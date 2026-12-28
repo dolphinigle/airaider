@@ -62,3 +62,12 @@ The texts are E-0683's `quest-texts.jsonl`, 700 a faction. 72 read at random, 8 
 - **Eight factions, 5,600 texts: 6 give it away.** Isles `the-rooftops` and `the-temple-under-the-town` ("my wife"), Tribes `the-great-hive` ("my bride"), Bazaar `the-fountain-of-youth` and `the-swan-lake` ("my wife"), Horde `the-cloud-monastery` ("I'm a wicked man"). Reworded (point 3495).
 - **The Kingdom's 700 are letters** from the King and many nobles, some plainly a man or a woman ("asks her aunt, a Dowager Duchess"). The knight only reads them aloud, so they fit both envoys.
 - **Event stories** (E-0553) call an envoy "he" in some and "she" in others. The designer has them made neutral (point 3495), by the event writer.
+
+## Round 2: the pilot, the Western Kingdom, waiting for the designer
+
+Page: https://claude.ai/artifact/KkZK1m6Vbti9WNJEDLwcti (slug `97d963dc-b673-49fc-9771-cb571173ba83`, version `1798466793-548d`; `page.py` -> `raw/page/`).
+
+- `prompts/home-kingdom.txt` (1536 x 1024) and `prompts/envoy-kingdom-woman.txt` (1024 x 1536, real transparency), drawn by `draw.sh <id> <WxH>` on Codex, $0, 71 and 89 s, one try each, no picture attached.
+- `mock/shot.cjs kingdom woman -60 640 760` lays both on the working Embassy (E-0673 `raw/page/embassy.html`), the envoy 760 px high.
+- Measured: the cut-out's body is solid (alpha 252 to 254), 33% of the picture see-through. Haiku: no halo, no holes, the head in open sky, the castle in sight, one style.
+- For the next prompts: the hair touches the picture's top edge and the cloak its right edge (a flat cut, hidden here by the slot's own edge); ask for more room above and beside. The home's right third has a mill, a statue and a pole; ask for less there.
