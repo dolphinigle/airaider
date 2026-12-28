@@ -1357,12 +1357,20 @@ The designer: "we are adding a new biome: Wasteland." What a land has in v6, to 
 
 ## FT-159: v6: design the epithets
 
-**Status:** the list is settled ([epithets.md](design/epithets.md), point 3280); left: how often each comes, the offline names, then the events (FT-150) ([E-0712](../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md)), v6 · **Reported:** 2026-12-28
+**Status:** the list is settled, 18 deeds ([epithets.md](design/epithets.md), points 3280, 3281); the designer picks how many offline names (521,504 or 81,106); then how often each comes, the names, the events (FT-150) ([E-0712](../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md)), v6 · **Reported:** 2026-12-28
 
 The designer, verbatim: "add todo for design for v6: epithets".
 
 - **What there is:** [mercs.md](design/mercs.md) "Epithets": the first skill at level 20, a skill at 5★, twenty years' service, 43 conditions in all. Point 2988: "we're going to add a bunch later".
 - **What hangs on the new list:** the Guild Hall's bonus counts each kind once (FT-149), and the first of each kind fires an event and is news (FT-150). So the epithets are designed before those events are written.
+
+## FT-162 — v6: the AI writes the twenty years' epithet as the unit's core epithet
+
+**Status:** to do, when v6 builds its AI epithets · **Reported:** 2026-12-28 (D-1103 point 3281)
+
+The designer, verbatim: "for this particular epithet the naming shouldnt stem from things like old etc. it should be the core epithet of the unit, so essentially their epithet is unlocked after 20 years. pls RECORD this rule also for later when v6 impl ai epitehts".
+
+- The call for this epithet is given who they are, never "twenty years" as the thing to name; the written names for the AI-off game follow the same rule ([epithets.md](design/epithets.md) "Names").
 
 ## FT-161 — Decide which AI options v6 offers
 

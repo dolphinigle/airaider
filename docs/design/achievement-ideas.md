@@ -110,3 +110,5 @@ From the first list, too common for epithets.
 | Empty Stomach | Won a Nightmare quest in their second week without food, one week before they would have left |
 | Every Bone | Has had a 5★ injury to the arm, the leg, the head, the face and the chest |
 | the Jinx | Went on five quests in a row that were all lost |
+| Never Too Late | Went on their first quest after ten years at home, a Nightmare, and won it |
+| Walk It Off | Did the best week’s work in the whole fort while carrying two injuries |

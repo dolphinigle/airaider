@@ -5,7 +5,7 @@ date: 2026-12-28
 status: done              # planned | running | done | abandoned
 type: research            # sim | playtest | lab | judge | research
 question: Which deeds earn an epithet in v6, and how rare must they be when the first of each kind fires an event?
-verdict: "Twenty deeds, nearly all one big win in spite of a handicap or one loud piece of luck; counters, relationships, work records and teaching were turned down"
+verdict: "Eighteen deeds, nearly all one big win in spite of a handicap or one loud piece of luck; counters, relationships, work records and teaching were turned down"
 decisions: [D-1103]       # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -42,6 +42,8 @@ Page: https://claude.ai/artifact/A2eDGR7ftwvQq5c3vvUZsP (slug `491cec91-bbc5-4c1
 - Fifty loans are in reach because of point 3274: a loan place that is always there.
 
 **The final list** (point 3280): three more in (the Rental, Never Good at It at 3 levels above the cap, One Good Arm), ten out. Twenty in all: [epithets.md](../../docs/design/epithets.md). Correction to round 3's page: a 4★ skill can pass level 20 too, with about four years of lessons, not only a 5★ one.
+
+**After the final list** (point 3281): Never Too Late and Walk It Off out, 18 deeds. Offline names by (epithet, gender, skill or style, archetype or disposition), two each: 521,504, about 11,300 a skill; the smaller proposal 81,106. From E-0684's run (about 747,000 dialogue lines: 1 h 46 min, $1,228 by the CLI's prices, about 41% of the week's allowance, other sessions counted) and a name at about a third of a line *(Claude's guess, not measured)*: in full about an hour, $300, 10% of a week; the smaller about 15 minutes, $50, 2%. Rewriting names that repeat is not in it, and would be the larger part of the full one (E-0478: past a few hundred a key the lists pad out with synonyms).
 
 ## Next
 
