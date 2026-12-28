@@ -87,3 +87,9 @@ Two versions each for the Kingdom and the Elven Woods, Codex, $0, one try each, 
 - **The other seven homes' art concepts** are on the page (`page.py` `L`), *Claude's*, waiting for the designer; not drawn.
 - **Envoys: four men and four women a faction, 72 in all**, different body types, faces and hair, one job and one personality a faction (`page.py` `P`, out of the faction document). The 18 concepts of round 1 are now at most two of each eight.
 - **Colours (point 3501):** every home and envoy has accents of its faction's scheme; the words for each are `page.py` `C`. Haiku on the two painted homes: the Kingdom's banners navy with gold lions, slate blue roofs; the Woods' banners green with cream emblems, white canopies and towers. So neither needs a redraw for this.
+
+## Round 5: the other seven homes (point 3503 and the one before it)
+
+- The personalities are in the faction document. A first run of seven prompts was stopped before a picture came: they were far views, and the designer asked for a part of the city.
+- **The prompts drawn, `home-*-3.txt`:** in front a street or quarter of the home seen close, above it the landmark, both out of the core map ([world-map.md](../../docs/design/world-map.md): the lands with `city`, their places' texts, and the map's picture read by Haiku). The Tribes and the Horde have no city on the map: the longhouse village, the tribes' gathering and the tusk fort; the wagon camp and the mountain of skulls.
+- The mood is pretty for five; the Dragon Throne grim and cool, the Orc Horde ferocious.
