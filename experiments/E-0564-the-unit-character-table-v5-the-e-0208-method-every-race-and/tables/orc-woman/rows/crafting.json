@@ -76,9 +76,9 @@
   "group": "crafting",
   "job": "Crafting (work skill)",
   "id": "crafting-3",
-  "name": "Orc roof-post carver",
+  "name": "Orc ancestor sculptor",
   "archetypeFamily": "stoic warrior",
-  "twist": "A quiet, steady orc who carves the great roof posts and lets her chisels speak.",
+  "twist": "A quiet orc sculptor who carves her clan's forgotten grandmothers in marble, because nobody else ever made statues of them.",
   "personality": "quiet, steady, focused, proud of her craft",
   "expression": "a calm, level gaze with closed lips",
   "face": "a striking mature adult orc woman's face with slate grey-green skin, a long oval shape, high sharp cheekbones, a long straight nose and hollow cheeks; slim upright tusks, long pointed ears, deep-set dark eyes under thin grey brows; iron-grey hair drawn smoothly back from a high forehead into one long braid down to the waist",
@@ -87,25 +87,25 @@
   "mark": "",
   "heightCm": 186,
   "clothingFamily": "skintight",
-  "clothingSubtype": "close hide coat-dress",
-  "clothes": "a lake blue soft hide coat-dress fitted close from its short standing collar to the ankle, closed down the front with cedar orange wooden toggles and split behind to the knee for walking; long tight sleeves with pale lichen stitched cuffs, a narrow cedar orange belt with a chisel loop, pale lichen close hose and flat dark boots; only the face and hands bare",
+  "clothingSubtype": "sleeveless hide sheath dress with apron",
+  "clothes": "a sleeveless lake blue soft hide dress fitted close from its short standing collar to the ankle, split behind to the knee, a narrow undyed linen apron tied flat over the front, a cedar orange kerchief bound smoothly over the top of the hair, a thin belt with one chisel loop, flat dark boots; long wiry arms bare and white with stone dust",
   "palette": [
-   [
-    "cedar orange",
-    "#c4632d"
-   ],
    [
     "lake blue",
     "#1e4a6e"
    ],
    [
-    "pale lichen",
-    "#c3cf8a"
+    "undyed linen",
+    "#d8d0bb"
+   ],
+   [
+    "cedar orange",
+    "#c4632d"
    ]
   ],
-  "kit": "a broad curved wood gouge and a short-handled carving adze with a steel blade",
-  "variant": "gouge and adze",
-  "work": "Crafting: carves roof posts and beams in the carpentry workshop"
+  "kit": "a square iron stone hammer, a toothed claw chisel, and a small marble head of an old orc woman emerging from its block",
+  "variant": "stone hammer and claw chisel",
+  "work": "Crafting: carves marble busts and memorial statues in the workshop"
  },
  {
   "kind": "merc",

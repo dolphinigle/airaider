@@ -84,9 +84,9 @@
   "group": "lore",
   "job": "Lore (work skill)",
   "id": "lore-3",
-  "name": "Chinese house genealogist",
+  "name": "Chinese tea ceremony master",
   "archetypeFamily": "smiling schemer",
-  "twist": "A pleasant Chinese genealogist who drafts family trees for ambitious houses and gently steers which heirs rise.",
+  "twist": "A pleasant Chinese tea ceremony master who seats feuding lords side by side and whisks slowly until they have to talk.",
   "personality": "pleasant, patient, calculating, discreet",
   "expression": "a smooth closed-lip smile, eyes curved to crescents",
   "face": "a Chinese face, an elegant grown man in his early thirties with fair skin, a narrow pointed chin, fine high cheekbones and a slender high-bridged nose; dark, upturned eyes curved into smiling crescents under thin arched brows; black hair tucked neatly under a soft black cap, sleek at the temples",
@@ -95,26 +95,26 @@
   "mark": "",
   "heightCm": 175,
   "bulge": "none",
-  "clothingFamily": "uniform, plain",
-  "clothingSubtype": "house clerk's gown",
-  "clothes": "a floor-length dove-grey house clerk's gown in narrow pressed pleats with a high closed collar and long straight sleeves, a long plain orchid-purple stole hanging down both sides of the front, a thin black cord belt, a soft low black cap and black cloth shoes",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "plain scholar's robe and sleeveless overrobe",
+  "clothes": "a plain, beautifully cut rice-white silk robe with a crossed collar and wide sleeves tied neatly back at the forearms with cord, under a long sleeveless moss-green overrobe falling straight and open to the ankles, a flat tea-brown cloth sash with a folded linen tea cloth tucked into it, his soft black cap and simple black cloth shoes; no ornament at all",
   "palette": [
    [
-    "dove grey",
-    "#a9adb5"
+    "moss green",
+    "#76834a"
    ],
    [
-    "orchid",
-    "#b862b0"
+    "rice white",
+    "#f2ecdc"
    ],
    [
-    "black",
-    "#26232a"
+    "tea brown",
+    "#6e4a2e"
    ]
   ],
-  "kit": "a long lineage scroll painted with a branching tree and tiny portraits, without writing, and a slim case of fine brushes",
-  "variant": "painted lineage scroll",
-  "work": "Lore: scribe, drafting and recording family trees for noble houses",
+  "kit": "a dark glazed tea bowl of bright green tea, a fine bamboo whisk and a small lidded tea caddy",
+  "variant": "tea bowl and whisk",
+  "work": "Lore: barkeep of the quiet tea room, where he prepares and serves ceremonial tea to rival guests",
   "heritage": "chinese",
   "skin": "fair",
   "dress": "eastern"

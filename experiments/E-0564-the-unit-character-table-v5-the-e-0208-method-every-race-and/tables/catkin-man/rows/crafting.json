@@ -78,9 +78,9 @@
   "group": "crafting",
   "job": "Crafting (work skill)",
   "id": "crafting-3",
-  "name": "Catkin figurehead carver",
+  "name": "Catkin marble sculptor",
   "archetypeFamily": "bad boy",
-  "twist": "A rebellious catkin wood carver who mocks his patrons and still carves them beautiful figureheads.",
+  "twist": "A rebellious catkin sculptor who mocks the nobles who pose for him and still carves them more beautiful than they deserve.",
   "personality": "rebellious, mocking, proud, talented",
   "expression": "lazy, mocking smirk",
   "face": "a grown orange tiger's face, tawny-orange fur with sharp black stripes over the brow and cheeks, a pale cream muzzle, a square jaw, rounded ears with small silver rings, heavy-lidded green eyes, bleached blond hair swept to one side over a short dark undercut, growing out of his crown fur",
@@ -90,25 +90,25 @@
   "heightCm": 183,
   "bulge": "large",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "hide breechclout with chest straps",
-  "clothes": "bare furry chest and belly under two crossed driftwood-tan leather chisel straps with silver buckles, a snug violet hide breechclout laced at both hips, bare thighs, tall driftwood-tan carving gaiters buckled in silver from ankle to knee, a violet leather wristband",
+  "clothingSubtype": "hide breechclout with chisel strap",
+  "clothes": "bare furry chest and belly under one broad slate leather strap of chisel loops running from shoulder to hip, a marble-white linen kerchief knotted loosely at the throat, a snug violet hide breechclout laced at both hips, bare thighs, slate leather gaiters from ankle to knee, violet wristbands, pale stone dust over both forearms to the elbows",
   "palette": [
    [
     "violet",
     "#6a3fa0"
    ],
    [
-    "driftwood",
-    "#b59f85"
+    "marble white",
+    "#ebe8e2"
    ],
    [
-    "silver",
-    "#c4c8cf"
+    "slate",
+    "#59616e"
    ]
   ],
-  "kit": "a round wooden carving mallet and a set of long steel carving chisels",
-  "variant": "mallet and chisels",
-  "work": "Crafting: carves figureheads, bedposts and wooden signs with pictures in the woodworking shop",
+  "kit": "a round iron-bound mallet, a steel point chisel, and a small marble nobleman's head, half out of its rough block, that fits under one arm",
+  "variant": "mallet and point chisel",
+  "work": "Crafting: carves marble busts and statues of wealthy patrons in the workshop",
   "lowerGarment": "a snug violet hide breechclout laced at both hips"
  },
  {

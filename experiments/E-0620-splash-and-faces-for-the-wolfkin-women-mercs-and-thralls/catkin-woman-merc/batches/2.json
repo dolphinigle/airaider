@@ -230,22 +230,23 @@
  },
  {
   "id": "weapon-and-shield-2",
-  "plan": "marching ahead, beating sword on lion shield",
+  "plan": "Lion-shield valkyrie charging first through the broken gate",
   "kind": "movement",
   "shape": "walk",
   "low": false,
   "eyes": "viewer",
-  "pose": "She marches ahead of her cheering soldiers, beating her sword against her lion shield, her fearless smile and bright eyes on the viewer.",
-  "place": "On a cold, bright morning, across a frosty meadow before battle.",
-  "out": "bright scarlet brigandine with golden studs, closed over chest and belly, steel plate sleeves, lion-faced shoulder guards, banner-blue split battle skirt over dark breeches, gold-buckled belt, knee guards, tall brown boots",
-  "kit": "a blue kite shield with golden lion's head, a longsword",
-  "look": "tanned skin, full layered golden mane swept back past the shoulders, bright blue slit-pupilled eyes, thick golden brows, round golden lion ears, small fangs",
+  "pose": "She charges at a full run behind her golden lion shield, spear levelled, mane flying, a bright fearless smile, eyes on the viewer.",
+  "place": "On a windy morning, in a fortress's broken stone gateway, soldiers following behind.",
+  "out": "a golden winged half-helm, closed golden scale mail shut over chest and belly, broad steel shoulder guards, a bright scarlet cloak, a scarlet split battle skirt over dark fitted breeches, a banner-blue sash, golden greaves, brown boots",
+  "kit": "a round golden lion-head shield and a broad-bladed steel spear",
+  "look": "tanned skin, bright blue eyes with slit pupils, a full golden mane of thick layered hair past her shoulders, round golden lion ears, small fangs",
   "faces": [
-   "looking you over, warm crooked smile",
-   "wet eyes, proud smile, chin firm",
-   "voice low, eyes steady, no smile",
-   "one brow up, laughing at danger"
-  ]
+   "a steady, proud gaze",
+   "a bright, small-fanged smile",
+   "a full lioness roar",
+   "blue eyes round, ears pricked"
+  ],
+  "ears": ""
  },
  {
   "id": "animal-handling-2",

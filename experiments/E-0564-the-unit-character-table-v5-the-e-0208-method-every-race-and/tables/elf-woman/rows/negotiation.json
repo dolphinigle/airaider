@@ -4,9 +4,9 @@
   "group": "negotiation",
   "job": "Negotiation (work skill)",
   "id": "negotiation-1",
-  "name": "Elf silk-dressed contract broker",
+  "name": "Elf court hairdresser",
   "archetypeFamily": "schemer",
-  "twist": "A silken elf broker who lets others talk and always leaves with the better share.",
+  "twist": "A silken elf court hairdresser who builds towering jewelled hairdos while her noble clients tell her absolutely everything.",
   "personality": "patient, observant, smooth, calculating",
   "expression": "a small knowing smile, eyes half narrowed",
   "face": "fair-skinned adult elf face with pointed ears, high cheekbones and a slim pointed chin; narrow golden eyes with long dark lashes, thin arched brows, deep rose lips; dark green hair in a smooth looped updo with two fine strands loose at the temples; small jade drop earrings",
@@ -15,25 +15,25 @@
   "mark": "",
   "heightCm": 174,
   "clothingFamily": "revealing",
-  "clothingSubtype": "high-collared dress with a cleavage window and side slit",
-  "clothes": "a close-fitted ankle-length jade green silk dress with a high black collar, a teardrop keyhole neckline edged in pale gold, short capped sleeves and one side slit to mid-thigh, pale gold willow-leaf embroidery climbing from the hem, a narrow black silk waist sash, black silk elbow gloves and black heeled slippers; her upper arms, the keyhole and one leg show",
+  "clothingSubtype": "off-shoulder court gown with a bare back",
+  "clothes": "an apricot silk court gown bare at the shoulders and upper back, with a fitted boned bodice, sheer elbow sleeves and a smooth skirt slit to mid-thigh on one side, a black satin tool belt around the hips holding combs, long pins and slim curling irons, black heeled slippers, and pearl strings and jewelled combs wound through her high looped updo",
   "palette": [
    [
-    "jade",
-    "#1f9b74"
+    "apricot silk",
+    "#f2a673"
    ],
    [
-    "black silk",
-    "#1b1b1f"
+    "black satin",
+    "#1f1b20"
    ],
    [
-    "pale gold",
-    "#ead28d"
+    "pearl",
+    "#f3ebe4"
    ]
   ],
-  "kit": "two rolled contract scrolls tied with black ribbon and a carved jade seal stamp on a gold cord",
-  "variant": "scrolls and seal",
-  "work": "Negotiation: broker who settles the company's contracts at the trading house"
+  "kit": "a tortoiseshell comb, a slim iron curling tong with a wooden handle and a velvet roll of jewelled hairpins",
+  "variant": "comb and curling tong",
+  "work": "Negotiation: dresses noble clients' hair at the trading house while coaxing out their terms and settling the company's contracts"
  },
  {
   "kind": "merc",

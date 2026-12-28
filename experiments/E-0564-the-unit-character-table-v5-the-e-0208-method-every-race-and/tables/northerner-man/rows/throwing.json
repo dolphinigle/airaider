@@ -46,10 +46,10 @@
   "group": "throwing",
   "job": "Throwing (Ranged fighting style)",
   "id": "throwing-2",
-  "name": "Nordic knife-throwing troublemaker",
+  "name": "Nordic gambling card mage",
   "archetypeFamily": "bad boy",
-  "twist": "A cheeky Nordic knife thrower who makes trouble everywhere and talks his way out again.",
-  "personality": "cheeky, bold, quick-witted, rebellious",
+  "twist": "A cheeky Nordic card mage who stakes every fight on the next card he draws and grins widest at bad ones.",
+  "personality": "cheeky, bold, quick-witted, reckless",
   "expression": "a lopsided smirk with one brow raised",
   "face": "a Nordic face with fair, cool-toned skin, a strong square jaw, sharp cheekbones and a slightly crooked nose; short spiked blue-black hair, dark stubble, narrow bright blue eyes, small silver rings in both ears",
   "body": "bara",
@@ -57,26 +57,26 @@
   "mark": "",
   "heightCm": 186,
   "bulge": "none",
-  "clothingFamily": "armored, light",
-  "clothingSubtype": "studded leather, one fur shoulder, northern dress",
-  "clothes": "a black leather armour vest thickly set with small silver studs in crossing diagonal lines, fitted tight over his chest and abs to the hips and fastened on a slant with four silver buckles, a short standing collar open at the throat, electric-blue lacing down both sides, a thick black fur pad on the left shoulder only, bare muscular arms with studded black leather bracers, fitted black wool trousers, two crossed belts with silver buckles, black knee boots with silver studs",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, gambler's velvet tailcoat",
+  "clothes": "a long emerald-green velvet gambler's tailcoat with wide turned-back cuffs stuffed with cards, worn open over his bare chest and sculpted abs, a black silk neckcloth hanging untied, a black-and-emerald diamond-patterned waist sash, fitted black trousers, a leather card case at the hip, silver rings on several fingers and polished black boots with silver buckles",
   "palette": [
+   [
+    "emerald velvet",
+    "#0f7a4a"
+   ],
    [
     "night black",
     "#15161b"
    ],
    [
-    "electric blue",
-    "#2b6bff"
-   ],
-   [
-    "silver",
-    "#bcc3c9"
+    "card-glow blue",
+    "#4aa3ff"
    ]
   ],
-  "kit": "a fan of slim silver throwing knives with blue-corded grips, more in a thigh sheath",
-  "variant": "slim throwing knives",
-  "work": "Roguery: charms and entertains the Salon's guests as a bold, teasing courtier",
+  "kit": "a fan of razor-edged throwing cards glowing electric blue, painted with simple moons, swords and crowns",
+  "variant": "glowing throwing cards",
+  "work": "Roguery: charms and entertains the Salon's guests as a bold, teasing courtier at the card table",
   "heritage": "nordic",
   "skin": "fair",
   "dress": "northern",

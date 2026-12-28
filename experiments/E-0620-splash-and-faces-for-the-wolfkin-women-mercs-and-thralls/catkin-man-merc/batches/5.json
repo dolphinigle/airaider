@@ -286,22 +286,23 @@
  },
  {
   "id": "crafting-3",
-  "plan": "Astride a figurehead, chips flying, smirking",
+  "plan": "Hammering a nobleman's marble head between his knees",
   "kind": "movement",
   "shape": "work with the hands",
   "low": true,
   "eyes": "viewer",
-  "pose": "He straddles a huge wooden figurehead, hammering his chisel into its curls in a spray of chips, smirking, eyes on the viewer.",
-  "place": "On a clear forenoon, on a shipyard slipway under a tall timber bow.",
-  "out": "two crossed driftwood-tan leather chisel straps with silver buckles over his bare chest and belly, a snug violet hide breechclout laced at the hips, tall tan leather gaiters, a violet wristband",
-  "kit": "a round wooden mallet and long steel carving chisels",
-  "look": "tawny-orange fur with sharp black stripes, pale cream muzzle, chest and belly, bleached blond side-swept hair over a dark undercut, silver ear rings, heavy-lidded green eyes",
+  "pose": "He sits gripping the marble nobleman's head between his knees, hammering the chisel, chips bursting, smirking lazily, eyes on the viewer.",
+  "place": "On a bright morning, in a nobleman's rose garden, the offended patron posing behind.",
+  "out": "a broad slate leather strap of chisel loops across his bare chest, a marble-white neckerchief, a violet hide breechclout laced at both hips, slate leather gaiters, violet wristbands",
+  "kit": "a round iron-bound mallet, steel chisel and small marble head",
+  "look": "tiger, tawny-orange fur, black stripes, cream muzzle, chest and belly, bleached blond side-swept hair over dark undercut, green eyes, silver ear rings, stone-dusted forearms",
   "faces": [
-   "a lazy, mocking smirk",
-   "a snorting, sidelong laugh",
-   "lip curled, insulted artist's sneer",
-   "ear rings swinging, mockery forgotten"
-  ]
+   "a heavy-lidded, mocking smirk",
+   "a fanged, cheeky grin",
+   "a curled lip, ears flat",
+   "wide green eyes, ears up"
+  ],
+  "ears": ""
  },
  {
   "id": "intimidation-2",

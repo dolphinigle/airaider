@@ -160,36 +160,36 @@
   "group": "athletics",
   "job": "Athletics (work skill)",
   "id": "athletics-5",
-  "name": "European yard water-hauler",
+  "name": "European yard firefighter",
   "archetypeFamily": "delinquent",
-  "twist": "A rowdy, tough European who hauls water and splits logs for the yard by her own rules.",
-  "personality": "rowdy, stubborn, tough, loyal, quick-tempered",
+  "twist": "A rowdy European firefighter who kicks in doors, ignores every order to wait and has never left anyone inside.",
+  "personality": "rowdy, stubborn, brave, loyal, quick-tempered",
   "expression": "a cocky half-smirk, chin raised",
   "face": "a European face, a grown woman's strong angular face with fair skin and light freckles across the nose and cheeks, a firm square jaw, a straight nose, high cheekbones and low straight brows; sharp blue-grey eyes under heavy lids; dark chestnut hair pulled back hard into two tight braids to the shoulder blades, a few rough strands loose at the brow",
   "body": "athletic",
   "bodyText": "toned, sporty muscle, firm shoulders, strong arms and thighs, fair freckled skin on the forearms",
   "mark": "",
   "heightCm": 174,
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "tight hooded Northern hide work tunic with fitted breeches",
-  "clothes": "a tight pine-green hide work tunic cut to mid-thigh, closed at the throat, hugging the shoulders and waist and laced up both sides with carrot-orange cord, a loose hood lined in carrot-orange wool hanging down the back, sleeves pushed to the elbow, a broad scuffed ash-grey leather belt, fitted ash-grey wool breeches and laced hide boots cuffed with grey fur; only the forearms bare",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "belted fire coat and brass helmet",
+  "clothes": "a heavy carrot-orange wool fire coat to mid-thigh, streaked with soot and singed along the hem, double-buttoned in brass and belted tight at the waist, its sleeves shoved up her freckled forearms, a polished brass helmet with a low ridge and a leather neck flap over her braids, fitted soot-black breeches, thick leather gloves tucked in the belt and tall black fur-cuffed boots",
   "palette": [
    [
     "carrot orange",
     "#e8742a"
    ],
    [
-    "pine green",
-    "#2f5d3a"
+    "soot black",
+    "#2a2828"
    ],
    [
-    "ash grey",
-    "#8a8a86"
+    "polished brass",
+    "#cfa045"
    ]
   ],
-  "kit": "a carved wooden shoulder yoke with two iron-banded oak water buckets hung from rope",
-  "variant": "shoulder yoke and buckets",
-  "work": "Athletics: hauls water and splits logs in the Work Yard",
+  "kit": "a shoulder-high wooden pole with an iron fire hook, and an iron-banded leather bucket brimming with water",
+  "variant": "fire hook and bucket",
+  "work": "Athletics: hauls water, fills the fire barrels and splits logs in the Work Yard",
   "heritage": "european",
   "skin": "fair",
   "dress": "northern"

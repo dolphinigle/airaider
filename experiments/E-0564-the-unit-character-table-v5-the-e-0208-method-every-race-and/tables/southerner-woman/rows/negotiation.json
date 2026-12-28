@@ -121,10 +121,10 @@
   "group": "negotiation",
   "job": "Negotiation (work skill)",
   "id": "negotiation-4",
-  "name": "Indian silk merchant",
+  "name": "Indian item appraiser",
   "archetypeFamily": "ojou-sama",
-  "twist": "A haughty Indian silk merchant who sells only to princes and demands proper manners.",
-  "personality": "proud, refined, demanding, elegant",
+  "twist": "A haughty Indian item appraiser who takes every fake as a personal insult and demands that it apologise to her.",
+  "personality": "proud, refined, demanding, sharp-eyed",
   "expression": "chin raised, a cool disdainful look",
   "face": "an Indian face with fair wheat-toned skin, sharply arched brows, kohl-lined dark eyes, a fine high-bridged nose and a small gold nose stud; sleek black hair pinned high in a polished knot with gold pins",
   "body": "slender",
@@ -132,25 +132,25 @@
   "mark": "",
   "heightCm": 173,
   "clothingFamily": "skintight",
-  "clothingSubtype": "knee-length qipao",
-  "clothes": "a royal-purple silk qipao cut skin-close to the knee, a gold-brocade mandarin collar, gold frog buttons across the chest, short cap sleeves and side slits to mid-thigh, sheer ivory silk stockings, gold-embroidered cloth shoes",
+  "clothingSubtype": "silk sari",
+  "clothes": "a magenta silk sari with a broad gold border, wrapped close at the hips and draped over one shoulder, a fitted gold brocade blouse with short sleeves and a narrow bare waist, spotless white silk gloves to the elbow, a round gold-rimmed loupe set over one eye on a fine chain, a slim gold belt and gold-embroidered slippers",
   "palette": [
    [
-    "royal purple",
-    "#4b2a7b"
+    "magenta brocade",
+    "#b01e6e"
+   ],
+   [
+    "glove white",
+    "#fbfaf7"
    ],
    [
     "gold",
     "#d8a838"
-   ],
-   [
-    "ivory",
-    "#f6efe1"
    ]
   ],
-  "kit": "a gilt-edged leather ledger and a heavy gold seal ring",
-  "variant": "ledger and seal",
-  "work": "Negotiation: broker selling fine silks to noble houses",
+  "kit": "a black velvet tray of glowing rings, odd amulets and one dull fake gem, and a pair of slender gold tweezers",
+  "variant": "loupe and jewel tray",
+  "work": "Negotiation: examines, values and prices enchanted rings and amulets for sellers at the trading house",
   "heritage": "indian",
   "skin": "fair",
   "dress": "eastern"

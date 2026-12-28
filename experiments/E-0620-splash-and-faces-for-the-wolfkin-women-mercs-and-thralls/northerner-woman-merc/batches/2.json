@@ -345,22 +345,23 @@
  },
  {
   "id": "lore-5",
-  "plan": "Archivist on a ladder, record already found",
-  "kind": "attitude",
-  "shape": "lean",
+  "plan": "Solving the battle as glowing beads and rods fly",
+  "kind": "movement",
+  "shape": "cast",
   "low": false,
   "eyes": "viewer",
-  "pose": "She leans out from a tall shelf ladder, coolly holding down the exact ledger we need, unreadable eyes on the viewer",
-  "place": "On a pale winter afternoon, in a vaulted stone archive with towering shelves.",
-  "out": "a close-cut charcoal-violet wool dress-coat to the knee, closed to the neck with silver buttons, long sleeves, chalk-white collar and cuffs, icy-blue piping, narrow black belt, opaque dark stockings, heeled black ankle boots",
-  "kit": "a thick plain blue ledger, a small iron seal press",
-  "look": "snow-fair skin, wide smooth cheekbones, straight ash-grey hair cut evenly at the collarbone with a side parting, frosty blue eyes, thin silver spectacles",
+  "pose": "She sweeps one hand across her great abacus, ice-blue beads flaring, light rings and ivory rods whirling outward, looking coolly at the viewer.",
+  "place": "At blue dusk, on a snowy fortress terrace above advancing enemy soldiers.",
+  "out": "a close-cut ink-navy wool dress to the calf with a chalk-white grid on the skirt, a stiff white collar and cuffs, a short navy shoulder cape with a silver compass clasp, a narrow belt, dark stockings, heeled navy ankle boots",
+  "kit": "a large dark-wood abacus with glowing beads, floating counting rods",
+  "look": "snow-fair skin, frosty blue eyes behind thin silver spectacles, straight ash-grey hair cut evenly at the collarbone, side parted",
   "faces": [
    "a cool, unreadable look",
-   "one barely lifted mouth corner",
-   "a freezing look over spectacles",
-   "a single slow blink"
-  ]
+   "a tiny, exact, satisfied nod",
+   "a frosty glare over spectacles",
+   "spectacles slipping, eyes blank"
+  ],
+  "ears": ""
  },
  {
   "id": "nature-4",

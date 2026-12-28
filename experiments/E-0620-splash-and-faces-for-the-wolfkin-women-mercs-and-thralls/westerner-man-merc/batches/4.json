@@ -249,22 +249,23 @@
  },
  {
   "id": "animal-handling-4",
-  "plan": "Pole-vaulting over a charging war boar on a bet",
+  "plan": "Smirking matador whirling his cape past the charging bull",
   "kind": "movement",
-  "shape": "leap",
+  "shape": "turn",
   "low": false,
   "eyes": "viewer",
-  "pose": "He vaults on his capture pole clean over a charging war boar, smirking lopsidedly, his face turned to the viewer, eyes on the viewer.",
-  "place": "On a hot, dusty afternoon, in a livestock yard with heavy log pens.",
-  "out": "a sleeveless closed cuirass of ochre boiled-leather bands, shut over chest and belly, a boar-tusk collar, studded leather bracers, a wide iron-plated belt, tight bramble-purple trousers, iron-capped brown boots",
-  "kit": "a stout wooden capture pole with a rope noose",
-  "look": "fair skin sunburnt across the nose, a rough dark gold mohawk with short-cropped sides, half-lidded hazel eyes, a crooked nose, a cleft chin, light stubble",
+  "pose": "He turns his back on the charging bull, his scarlet cape sweeping over its horns, chin up, smirking daringly with eyes on the viewer.",
+  "place": "On a blazing afternoon, in a round sandy bullring with packed stone stands.",
+  "out": "a tight, waist-short bramble-purple bullfighter's jacket thick with gold embroidery, open over his bare chest, a narrow black neck ribbon, a snug gold waistband, tight gold-lined bramble-purple trousers, white stockings, flat black slippers",
+  "kit": "a wide gold-lined scarlet cape and a long thin sword",
+  "look": "fair skin sunburnt across nose and cheekbones, half-lidded hazel eyes, rough dark gold mohawk with short-cropped sides, cleft chin, light dark-gold stubble",
   "faces": [
-   "a lazy, daring smirk",
-   "a crooked, winner's grin",
-   "a nose-wrinkled, bared-teeth sneer",
-   "a blinking, lost-the-bet gape"
-  ]
+   "a cocky, chin-up stare",
+   "a lopsided, winning smirk",
+   "nostrils flared like a bull",
+   "sunburnt face gone pale"
+  ],
+  "ears": ""
  },
  {
   "id": "athletics-3",

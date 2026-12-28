@@ -125,9 +125,9 @@
   "group": "negotiation",
   "job": "Negotiation (work skill)",
   "id": "negotiation-4",
-  "name": "European hide trader",
+  "name": "European used-armour dealer",
   "archetypeFamily": "scary softie",
-  "twist": "A menacing European hide trader whose glare halts every argument and whose prices favour widows.",
+  "twist": "A menacing European who sells used armour, glares at every haggler and quietly lets poor recruits pay when they come home.",
   "personality": "gruff, intimidating, fair, secretly kind",
   "expression": "a heavy, brooding glare with a firmly set mouth",
   "face": "a European face with ruddy fair skin, a broad, blunt nose, heavy brows and wide, strong cheekbones; steel-grey eyes, the left one half-closed under an old pale scar across the lid; rough black hair hanging to the shoulders; a big, thick black beard",
@@ -137,8 +137,8 @@
   "heightCm": 189,
   "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted side-fastened hide kaftan",
-  "clothes": "a close charcoal hide kaftan to the knee, shaped over the barrel chest and round belly and fastened down the right side with a long row of carved bone toggles, long fitted sleeves, a deep fox-orange fur collar, a narrow fox-orange stitched border at the cuffs and hem, close charcoal wool trousers, fur-topped dark boots",
+  "clothingSubtype": "fitted tunic with heavy leather apron",
+  "clothes": "a thick fox-orange leather apron buckled close over the barrel chest and round belly, a fitted charcoal wool tunic beneath with sleeves pushed up massive forearms, a short collar of dark fur, a wide belt hung with spare buckles and straps, one battered steel shoulder guard, close charcoal trousers, fur-topped dark boots",
   "palette": [
    [
     "charcoal",
@@ -149,13 +149,13 @@
     "#c96a2c"
    ],
    [
-    "bone",
-    "#e9dfc6"
+    "worn steel",
+    "#a9b1b8"
    ]
   ],
-  "kit": "a roped bundle of fox and deer pelts and a wooden tally stick cut with plain notches",
-  "variant": "pelts and tally stick",
-  "work": "negotiation: trades hides, furs and leather with trappers and market buyers",
+  "kit": "a dented steel breastplate with a blank price tag on a string, two old helmets and a polishing rag",
+  "variant": "second-hand breastplate and helmets",
+  "work": "negotiation: buys, mends and sells used armour to recruits at the trading post",
   "heritage": "european",
   "skin": "fair",
   "dress": "wolfkin"

@@ -286,22 +286,23 @@
  },
  {
   "id": "crafting-3",
-  "plan": "Carving the jaws of a giant wooden wolf",
+  "plan": "Hammer striking a forgotten grandmother's face out of marble",
   "kind": "movement",
   "shape": "work with the hands",
   "low": false,
   "eyes": "viewer",
-  "pose": "She hacks her adze between the open jaws of a giant wolf-headed roof post, wood chips flying, her calm, level gaze on the viewer.",
-  "place": "On a bright, cloudy afternoon, inside the open timber frame of an unfinished hall.",
-  "out": "a lake-blue soft hide coat-dress, close-fitted from its short standing collar to the ankles, closed down the front with cedar-orange wooden toggles, long tight sleeves with pale stitched cuffs, a narrow orange belt, flat dark boots",
-  "kit": "a short-handled carving adze and a broad curved gouge",
-  "look": "slate grey-green skin, iron-grey hair drawn smoothly back into one waist-long braid, deep-set dark eyes, sharp cheekbones, hollow cheeks, slim upright tusks",
+  "pose": "She strikes her claw chisel with the iron hammer, marble chips bursting from the old woman's stone face, her calm eyes on the viewer.",
+  "place": "In early morning light, in an open stone yard on a windy hill.",
+  "out": "a sleeveless lake blue hide dress, close from its standing collar to the ankle, a narrow undyed linen apron, a cedar orange kerchief over the hair, a thin belt with a chisel loop, flat dark boots",
+  "kit": "a square iron hammer, a claw chisel, a small marble head",
+  "look": "slate grey-green skin, slim upright tusks, pointed ears, deep-set dark eyes, iron-grey hair drawn back into one waist-long braid, arms white with stone dust",
   "faces": [
-   "head tilted, one eye narrowed, focused",
-   "quiet closed smile, eyes smiling",
-   "jaw grinding sideways, eyes boring in",
-   "blinking, brows uneven, lips parted"
-  ]
+   "a calm, level gaze",
+   "eyes softening, lips still closed",
+   "a cold stare, tusks set",
+   "thin brows lifted, breath held"
+  ],
+  "ears": ""
  },
  {
   "id": "intimidation-2",

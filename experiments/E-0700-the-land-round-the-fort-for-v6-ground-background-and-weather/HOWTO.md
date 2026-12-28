@@ -107,8 +107,8 @@ The link to the designer first; then the README's round, the points word for wor
 The country's accepted fort picture, `raw/pics/t-<c>f.png`: the designer, "codex gets my accepted mountains picture". The accepted Taiga was made so too (point 3144). This is for the free Codex draft. Paid calls keep to their own rows above, and say what is attached first.
 
 ## Where the countries stand
-- **Taiga, new:** draft L shown (`new-taiga-d2`): J with the lake's near shore hidden behind tree tops (points 3382, 3388); README round 59. **The old one below stays in the scene until then.**
-- **Taiga:** done, four seasons and deep ground, all full size.
+- **Taiga:** L, summer and deep ground at full size (points 3388, 3402; `paid-taiga2-*`, deep `paid-taiga-deep`), `TLplane TLstand` by `belt.py`, README round 60. Left: its autumn, winter and spring, made again from it.
+- **Old Taiga:** four seasons and deep ground, all full size; in the scene as `taigaold` until the new one has its seasons.
 - **Mountains:** done at full size, four seasons and deep ground (round 34); waiting on the designer's word. `LOW=775 HIGH=.76` for `cutsplit.py`; `mount.sh` holds every command. No lake: no `water` in `LANDS`. Summer has old snow (point 3172). The blizzard is not made yet.
 - **Plains:** summer at full size, accepted (point 3203). Spring, autumn, winter (`PNS PNA PNW`) and the deep ground (`DPU DPS DPA DPW`) are Codex drafts in the scene. Next, on the designer's go: 14 paid pictures, $1.00 (3 wholes from `pseason-*1`, 9 layers, the deep rock from `deep-plains1`, its join). Cut with `FARLOW=.37 LOW=775 HIGH=.76 TRENCH=1` (`FULL=1` paid, `FROST=1` winter), then `detint.py`.
 - **Wasteland:** summer at full size (points 3209), four layers `WHfront WHclose WHmid WHfar` from `paid-waste-*` (`FULL=1 FARLOW=.33 LOW=778 HIGH=.76 TRENCH=1`; `FLOOR=-99 detint.py`; `footcheck.py WHclose WHfront fix`). Deep ground `DWS` is a draft. Left: the seasons, if the designer wants them here, and the deep ground at full size.
@@ -159,6 +159,8 @@ For open water and plains, in place of the three moving layers. Paid layers stay
 5. `slide.py`: anything over 20 with a long contact is seen. Cliffs in terraces: near ones from the whole picture, those behind from a picture without the near ones (`back=`), and far hazy cliffs left in the ground picture.
 6. Shots at -320, 160, 320 shown to the cheap look BESIDE the painting, and the Gate view.
 
-7. **`scenecheck.py <painting> <still none:clear:0>`: any patch over 45 is something lost** (the Marsh's reed belt, round 59). A mask piece wider than half the picture belongs on the ground: take it out of the mask, then run `hole` and `lay` both with that mask.
+7. **`scenecheck.py <painting> <still none:clear:0>`: any patch over 30 is something lost** (the Marsh's reed belt, round 59). A mask piece wider than half the picture belongs on the ground: take it out of the mask, then run `hole` and `lay` both with that mask.
+
+**A lake behind a near forest whose tops hide the shore: `belt.py`** (the Taiga L, round 60).
 
 Lands of hills, woods and mountains keep the three layers.

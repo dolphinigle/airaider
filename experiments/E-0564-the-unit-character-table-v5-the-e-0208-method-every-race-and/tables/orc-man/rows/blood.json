@@ -115,9 +115,9 @@
   "group": "blood",
   "job": "Blood (Magic fighting style)",
   "id": "blood-4",
-  "name": "Orc crimson-spike battle mage",
+  "name": "Orc blood knight",
   "archetypeFamily": "ruthless pragmatist",
-  "twist": "A ruthless orc battle mage who hardens red magic into spikes and ends wars sooner.",
+  "twist": "A ruthless orc blood knight whose glowing sword drinks his enemies' strength, so he always challenges the strongest one first.",
   "personality": "ruthless, practical, blunt, steady",
   "expression": "hard, unblinking stare with a set jaw",
   "face": "a rugged, square adult orc face with dark olive-green skin, a heavy brow, a broad flat-bridged nose, large blunt ivory tusks, a wide cleft chin with no beard, deep-set hard orange eyes, black hair shaved at the sides and tied in a short knot on top",
@@ -127,24 +127,24 @@
   "heightCm": 196,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "sleeveless riveted plate",
-  "clothes": "sleeveless breastplate of overlapping riveted maroon iron plates, squared maroon shoulder plates over fully bare muscular arms, riveted iron wrist guards, broad plain brown leather belt, sturdy mud-brown trousers, maroon iron knee plates, heavy brown boots",
+  "clothingSubtype": "dark red full plate",
+  "clothes": "full plate armour of dark blood-red steel, the closed breastplate ridged down the middle and shaped to his huge chest, layered pointed shoulder plates, heavy black-edged gauntlets and thigh plates over black mail, thin channels in the steel glowing faint crimson from the sword hand up to the heart, a short torn black cape and armoured black boots; his head bare",
   "palette": [
    [
-    "riveted maroon",
-    "#5a1f2a"
+    "dark blood red",
+    "#5e1119"
    ],
    [
-    "trench brown",
-    "#665443"
+    "black iron",
+    "#1d1b1e"
    ],
    [
-    "spike red",
-    "#e0283a"
+    "glowing crimson",
+    "#ff2a3c"
    ]
   ],
-  "kit": "a cluster of long, floating spikes of hardened crimson light",
-  "variant": "hardened crimson spikes",
+  "kit": "a broad black-edged longsword whose blade glows deep crimson, wisps of red light streaming into it",
+  "variant": "strength-drinking crimson sword",
   "work": "Survival: hunts and traps game to feed the company and cures the hides"
  }
 ]

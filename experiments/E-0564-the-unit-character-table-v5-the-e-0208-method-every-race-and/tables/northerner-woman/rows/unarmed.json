@@ -121,26 +121,26 @@
   "group": "unarmed",
   "job": "Unarmed (Melee fighting style)",
   "id": "unarmed-4",
-  "name": "Nordic trickster grappler",
+  "name": "Nordic drunken master",
   "archetypeFamily": "trickster",
-  "twist": "A grinning Nordic grappler who slips out of every hold and taps opponents on the nose.",
+  "twist": "A grinning Nordic drunken master who stumbles out of every hold, taps her opponent's nose and never spills her wine.",
   "personality": "playful, sly, quick, cheeky",
-  "expression": "a mischievous grin with one brow raised",
+  "expression": "a mischievous grin with one brow raised and rosy, wine-flushed cheeks",
   "face": "a Nordic face, adult and sharply pretty, fair freckled skin, high slim cheekbones, a pointed chin, a narrow upturned nose, mischievous almond-shaped green eyes, short wavy rose-pink hair swept to one side above the jaw",
   "body": "slender",
   "bodyText": "tall and willowy, long legs, a narrow waist, light supple muscle, slim bare shoulders with freckles on fair skin",
   "mark": "",
   "heightCm": 169,
   "clothingFamily": "skintight",
-  "clothingSubtype": "two-coloured laced grappling suit",
-  "clothes": "a close-cut sleeveless grappling suit of heavy silk, candy red on one half and black on the other, laced down both sides and ending at mid-calf, a separate black collar hung with small round bells, a narrow lemon sash tied at the waist, soft black wrestling slippers; shoulders and arms bare",
+  "clothingSubtype": "close silk fighting tunic and leggings",
+  "clothes": "a sleeveless candy-red silk fighting tunic cut close to the body, with a short standing collar, a slanting row of black knotted fastenings and high side slits, close black silk leggings to mid-calf, a long lemon sash wound twice around the waist and trailing at one hip, soft black slippers; freckled shoulders and arms bare",
   "palette": [
    [
     "candy red",
     "#e83a4f"
    ],
    [
-    "black satin",
+    "black silk",
     "#1f1c24"
    ],
    [
@@ -148,8 +148,8 @@
     "#f9ea7a"
    ]
   ],
-  "kit": "padded fingerless grappling gloves in lemon-yellow leather",
-  "variant": "slippery grappling",
+  "kit": "lemon-yellow cloth hand wraps, a glossy red wine gourd on a cord, and a shallow wine cup",
+  "variant": "swaying drunken grappling",
   "work": "roguery: entertains the Salon's guests as a witty, flirting courtier",
   "heritage": "nordic",
   "skin": "fair",

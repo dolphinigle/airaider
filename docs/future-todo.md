@@ -1399,6 +1399,15 @@ The designer, verbatim: "add todo: decide what ai options to provide for v6".
 The designer: "while youre doing job, remind me later to also map every single one to an existing in-game background trait, to see if theres a particular background trait gap that we should add". Every job in the cast (the old ones and the new ones) gets one existing background trait; jobs that fit none, and traits that nobody has, go on a list with proposed new traits. Claude reminds the designer when the list of new jobs is handed over.
 
 ## FT-167 — Events for the new background Beast Handler
-**Status:** the events are accepted and in the final list, 31 pictures left to draw (https://claude.ai/artifact/9JmEAH82JZNNzEhdm3N1Zq; E-0553 README, last section; D-1103 points 3369, 3374) · **Reported:** 2026-12-28
+**Status:** the events are accepted and in the final list, all 36 pictures drawn, waiting for a look (https://claude.ai/artifact/9JmEAH82JZNNzEhdm3N1Zq; E-0553 README, last section; D-1103 points 3369, 3374) · **Reported:** 2026-12-28
 
 36 events with a merc or thrall who was a beast handler, four stories each, one picture each (the first 5 pictures as a pilot), and one line of minor news for "a merc joins". Its epithet belongs to FT-159.
+
+## FT-168 — v6: an icon for every body type
+
+**Status:** to draw, v6 · **Reported:** 2026-12-28
+
+The designer, verbatim: "ad todo to add icons for all the body types too".
+
+- **Which (12, `BODY_TYPES` in v5's `content.ts`):** Hunk, Bara, Musclegut, Bear, Chubby, Lean, Mature, Slender, Curvy, Voluptuous, Athletic, Thick. They show an emoji today (D-1212) and were not among E-0670's 902 icons. Slender is a man's and a woman's; *Claude's question:* one icon or two.
+- **How:** the accepted colour woodcuts, four to a call ([art.md](design/art.md#8-icons-and-small-art), E-0670).

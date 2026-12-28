@@ -191,22 +191,23 @@
  },
  {
   "id": "throwing-2",
-  "plan": "Sliding over a card table, knives flying",
+  "plan": "Gambler flinging his glowing hand, grinning at bad luck",
   "kind": "movement",
   "shape": "throw",
-  "low": true,
+  "low": false,
   "eyes": "viewer",
-  "pose": "He slides on one hip across a card table, flinging a fan of silver knives sideways, smirking with his eyes on the viewer",
-  "place": "Around midnight, in a smoky, low-beamed gambling cellar with overturned chairs.",
-  "out": "a fitted black leather armour vest closed over chest and belly, silver studs and slanted buckles, electric-blue side lacing, black fur left shoulder pad, studded bracers, black wool trousers, crossed belts, black knee boots",
-  "kit": "slim silver throwing knives with blue-corded grips",
-  "look": "fair cool-toned skin, short spiked blue-black hair, dark stubble, narrow bright blue eyes, slightly crooked nose, small silver rings in both ears",
+  "pose": "He flings a sweeping fan of electric blue cards across the room, velvet coat-tails flying, a cheeky, lopsided smirk aimed at the viewer.",
+  "place": "Past midnight, in a smoky brick gaming cellar with toppled card tables.",
+  "out": "a long emerald-green velvet tailcoat with wide card-stuffed cuffs, open over his bare chest, a black silk neckcloth hanging untied, a black-and-emerald diamond-patterned sash, fitted black trousers, a leather card case, silver-buckled black boots",
+  "kit": "razor-edged cards glowing electric blue with moons and crowns",
+  "look": "fair cool-toned skin, narrow bright blue eyes, short spiked blue-black hair, dark stubble, small silver rings in both ears, silver finger rings",
   "faces": [
-   "a lopsided, up-to-something smirk",
-   "a wolfish grin, tongue out",
-   "teeth bared, nose wrinkled",
-   "caught out, a guilty wince"
-  ]
+   "a poker face, eyes dancing",
+   "a lopsided, one-browed smirk",
+   "a clenched, daring grin",
+   "blue eyes wide, delighted whistle"
+  ],
+  "ears": ""
  },
  {
   "id": "two-handed-heavy-3",
