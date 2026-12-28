@@ -53,7 +53,7 @@ def small(c, lab=''):
 OK = [('Elven Woods', 'raw/pics/flag-woods-2.png'), ('Eastern Empire', 'raw/pics/flag-empire-2.png'), ('Southern Isles', 'raw/pics/flag-isles-2.png')]  # A of round 2
 CL = dict(jarldom='#9ec7dc', kingdom='#233468', empire='#af3328', isles='#f3a310', tribes='#775441', bazaar='#704063', woods='#deebc8', throne='#2c2828', horde='#1e4a2c')  # docs/design/ui-language.md, final (point 2692; the Woods very light green since E-0725 round 13, Claude's shade)
 MK = '../' + [x for x in os.listdir('..') if x.startswith('E-0670-')][0] + '/raw/cut/fac-mark-%s-full.webp'
-IC = {'throne': ['winding dragon', 'spiral', 'from above, stepped wings', 'head and neck']}  # round 14: a dragon as in an ancient mural
+IC = {'throne': ['crawling, from the side', 'curled into a ring', 'from above', 'in flight']}  # round 15: a living dragon as a flat one-colour mural sign
 def uri(i):
     i = i.crop(i.split()[3].point(lambda v: 255 if v > 40 else 0).getbbox()); q = max(i.size); m = Image.new('RGBA', (q, q)); m.paste(i, ((q - i.width) // 2, (q - i.height) // 2)); m = m.resize((320, 320), Image.LANCZOS)
     b = io.BytesIO(); m.save(b, 'WEBP', quality=92); return base64.b64encode(b.getvalue()).decode()
@@ -61,7 +61,7 @@ def tile(k, i, cap): u = uri(i); return f'<div><div class="tile" style="backgrou
 def cell(p, n): i = Image.open(p).convert('RGBA'); w, h = i.width // 2, i.height // 2; return i.crop((n % 2 * w, n // 2 * h, n % 2 * w + w, n // 2 * h + h))
 B0 = '<section><h2>Settled</h2><div class="pick">' + ''.join(tile(k, Image.open(f'raw/marks/{k}.png').convert('RGBA'), N[k]) for k in ('jarldom', 'kingdom', 'isles', 'bazaar', 'tribes', 'woods', 'horde', 'empire')) + '</div></section><section><h2>New marks to choose from, in the same style</h2><p class="c">Large, and at 48 and 24 pixels.</p>'
 for k, o in IC.items():
-    p = f'raw/pics/mark-{k}-4.png'
+    p = f'raw/pics/mark-{k}-6.png'
     if not os.path.exists(p): continue
     B0 += f'<h3>{N[k]}</h3><div class="pick">' + ''.join(tile(k, cell(p, n), f'{n + 1}. {x}') for n, x in enumerate(o)) + '</div>'
 B0 += '</section>'
