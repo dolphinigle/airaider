@@ -99,4 +99,5 @@ if __name__ == '__main__':
     import both; both.put_in()  # the Colosseum and the Guild Hall take mercs and thralls (D-1103 point 2876); after everything else
     import lands_in; lands_in.put_in()  # the lands' and the regions' 70 events, e5374 to e5443 (D-1103 points 3187, 3191)
     import tiers4_in; tiers4_in.put_in()  # the 159 tier-ups in, the old step rows and the older nickname events out (D-1103 point 3322); last
-    import outlaw; outlaw.put_in()  # Thug and Bandit are one background, Outlaw (D-1103 point 3375); after everything else
+    import beast_in; beast_in.put_in()  # the 36 events of the background Beast Handler, e5444 on (D-1103 point 3374)
+    import renames; renames.put_in()  # Thug and Bandit are Outlaw, Wanderer is Traveler (D-1103 points 3375, 3379); after everything else

@@ -1,0 +1,658 @@
+[
+[
+"sense",
+[
+{
+"id": "4d",
+"fault": "Order of events muddled: the reward seems agreed before anyone knew of the fraud",
+"serious": 2
+},
+{
+"id": "10d",
+"fault": "A pedlar carrying jars of salve would have treated his own blistered feet",
+"serious": 2
+},
+{
+"id": "12d",
+"fault": "A captive who refuses every order would welcome being ignored, not start obeying because of it",
+"serious": 3
+},
+{
+"id": "15c",
+"fault": "Guards would hardly send a thrall off to another village; unclear whether the sick ox pulls or rides the cart",
+"serious": 3
+},
+{
+"id": "16f",
+"fault": "The craftsman's trade plays no part; any merc could have fetched the saddlebags",
+"serious": 2
+},
+{
+"id": "20f",
+"fault": "{A} \"kept it all\", so the company would gain no gold",
+"serious": 3
+},
+{
+"id": "22b",
+"fault": "Bravery does not stop fire; an ordinary merc walking through a phoenix's flames would burn",
+"serious": 3
+},
+{
+"id": "24f",
+"fault": "Stacking hay needs haymaking season, which \"comes up when\" does not name",
+"serious": 3
+},
+{
+"id": "26b",
+"fault": "Unclear why a village would pay to drive out wolves it does not have; the lie is never explained",
+"serious": 3
+}
+]
+],
+[
+"sense",
+[
+{
+"id": "4d",
+"fault": "Hard to follow: wiping paint off a live panther is unlikely, and who pays the reward, and for what, is unclear",
+"serious": 3
+},
+{
+"id": "6d",
+"fault": "Starving lions would not calmly follow a stranger out, and the angry crowd appears from nowhere",
+"serious": 2
+},
+{
+"id": "12d",
+"fault": "Ignoring a captive who refuses orders gives him what he wants; obeying because of it is hard to believe",
+"serious": 2
+},
+{
+"id": "12f",
+"fault": "B only informs on the captives; being perfectly trained, or setting an example, plays no part",
+"serious": 2
+},
+{
+"id": "23d",
+"fault": "Geese raise the alarm by sight and hearing; smelling a dragonkin does not suit them",
+"serious": 2
+},
+{
+"id": "23e",
+"fault": "Hawks barely use smell, so a messenger hawk refusing to land because of dragon scent is unconvincing",
+"serious": 2
+},
+{
+"id": "23f",
+"fault": "\"He\" seems to mean the dragonkin, not the client; the loss comes from arguing, not from animals smelling dragon",
+"serious": 3
+},
+{
+"id": "24d",
+"fault": "A rooster crows when it likes and would wake A too, so \"well rested\" does not follow",
+"serious": 2
+},
+{
+"id": "24f",
+"fault": "Stacking hay needs haymaking season, which the condition does not name",
+"serious": 2
+},
+{
+"id": "25a",
+"fault": "Three thick handbooks written from evening talks is far too much for one small weekly event",
+"serious": 2
+},
+{
+"id": "26b",
+"fault": "Confusing: the village paid to remove wolves that never existed, and why it believed in them is never explained",
+"serious": 3
+},
+{
+"id": "29c",
+"fault": "An overseer's whip really hits thralls, so standing still and yawning would only earn B a lash",
+"serious": 2
+},
+{
+"id": "29f",
+"fault": "A fitted iron collar cannot be slipped over a human head the way a hound slips a leather one",
+"serious": 2
+},
+{
+"id": "32c",
+"fault": "Nobody would lay out good pots on the floor for a clumsy person's stepping practice; it feels contrived",
+"serious": 2
+}
+]
+],
+[
+"same",
+[
+{
+"ids": [
+"5b",
+"5e"
+],
+"alike": "A deflates B's boast about facing a fearsome beast",
+"serious": 4
+},
+{
+"ids": [
+"23c",
+"23f"
+],
+"alike": "Dragonkin ignores A's plea to keep away from the client's animals",
+"serious": 4
+},
+{
+"ids": [
+"23a",
+"23e"
+],
+"alike": "Animal shuns the dragonkin, and A's slow coaxing makes the squad late",
+"serious": 4
+},
+{
+"ids": [
+"32b",
+"32d"
+],
+"alike": "A calls out, startled B smashes the pots",
+"serious": 4
+},
+{
+"ids": [
+"10d",
+"25c"
+],
+"alike": "Trader's pony freed of thorn or pebble in thanks for his wares",
+"serious": 4
+},
+{
+"ids": [
+"3f",
+"7a"
+],
+"alike": "A harnesses the thrall like an ox to drag a load",
+"serious": 4
+},
+{
+"ids": [
+"9a",
+"33f"
+],
+"alike": "A charges at mercs like a beast for practice",
+"serious": 3
+},
+{
+"ids": [
+"24b",
+"24e"
+],
+"alike": "Lazy A lets borrowed animals clear the ground while resting",
+"serious": 4
+},
+{
+"ids": [
+"4a",
+"20c"
+],
+"alike": "Handler spots hidden worth; partner buys cheaply, sells to the rich",
+"serious": 3
+},
+{
+"ids": [
+"21a",
+"21b"
+],
+"alike": "A feeds the guardian beasts while B takes the relic",
+"serious": 3
+},
+{
+"ids": [
+"22a",
+"22c"
+],
+"alike": "A sees what hurts the giant beast, B removes it",
+"serious": 3
+},
+{
+"ids": [
+"18a",
+"18b"
+],
+"alike": "A sits down beside stubborn B and shares something",
+"serious": 3
+},
+{
+"ids": [
+"36a",
+"36b"
+],
+"alike": "A predicts the outlaw's path, B waits there with irons",
+"serious": 3
+},
+{
+"ids": [
+"1f",
+"30c"
+],
+"alike": "A moves troubled B's bunk to a better spot",
+"serious": 3
+},
+{
+"ids": [
+"2d",
+"12b"
+],
+"alike": "Calm thrall enters the dark first, so the frightened follow",
+"serious": 2
+},
+{
+"ids": [
+"10a",
+"4f"
+],
+"alike": "A's old animal ointment gets made in bulk by B",
+"serious": 2
+}
+]
+],
+[
+"told",
+[
+{
+"new": "1a",
+"old": "e0737-1",
+"same": "Furious merc splits the whole woodpile until the anger is gone",
+"serious": 4
+},
+{
+"new": "1e",
+"old": "e3470-4",
+"same": "Someone unmoved by a rage waits it out; the angry one calms and finishes work",
+"serious": 4
+},
+{
+"new": "2c",
+"old": "e4285-1",
+"same": "Calm thrall soothes a sleepless thrall to sleep, who then works better rested",
+"serious": 2
+},
+{
+"new": "5e",
+"old": "e1625-4",
+"same": "Proud merc's wild boar trophy exposed as a farm pig by an expert",
+"serious": 5
+},
+{
+"new": "7a",
+"old": "e4703-3",
+"same": "Cruel merc harnesses a thrall to a cart until unfit for work",
+"serious": 5
+},
+{
+"new": "8c",
+"old": "e5023-3",
+"same": "Travelling players, old friends of a merc, play for us free",
+"serious": 5
+},
+{
+"new": "9a",
+"old": "e1386-1",
+"same": "Weak merc is taught by a veteran to step aside from attackers",
+"serious": 2
+},
+{
+"new": "9e",
+"old": "e4772-3",
+"same": "On night watch, veteran teaches merc to tell a fox from a man",
+"serious": 5
+},
+{
+"new": "10c",
+"old": "e4325-3",
+"same": "Helper stirs the healer's salve all night, so much more is made",
+"serious": 3
+},
+{
+"new": "11a",
+"old": "e2771-4",
+"same": "Scarred merc tells true story of each scar and wins a keg",
+"serious": 5
+},
+{
+"new": "11e",
+"old": "e1750-4",
+"same": "Players need a monster; disfigured merc can play it without a mask",
+"serious": 4
+},
+{
+"new": "13e",
+"old": "e4546-4",
+"same": "Merc treats a wolfkin's fleas, and the cure humiliates him",
+"serious": 3
+},
+{
+"new": "15a",
+"old": "e2712-1",
+"same": "Scheming thrall stages noisy kicking distraction, then empties the meat while guards look",
+"serious": 4
+},
+{
+"new": "17a",
+"old": "e2729-4",
+"same": "Faulty cages bought cheaply; one merc sees they're sound, another repairs them",
+"serious": 5
+},
+{
+"new": "21a",
+"old": "e3614-4",
+"same": "Beast kept busy with food while others take the hoard behind it",
+"serious": 3
+},
+{
+"new": "22c",
+"old": "e2295-2",
+"same": "Troublesome sea serpent freed from what hurts it, brings up sunken gems",
+"serious": 5
+},
+{
+"new": "25a",
+"old": "e0787-2",
+"same": "Scholar questions someone about all they know and fills thick books",
+"serious": 4
+},
+{
+"new": "26c",
+"old": "e1155-3",
+"same": "Liar sells viewing of a fake tame beast, and we must repay",
+"serious": 3
+},
+{
+"new": "27e",
+"old": "e5226-2",
+"same": "Two mercs' skills help a barge stuck on a sandbank; owner pays in goods",
+"serious": 4
+},
+{
+"new": "31a",
+"old": "e2750-4",
+"same": "Hunters take a tame, marked stag for game, and it costs us",
+"serious": 2
+},
+{
+"new": "32c",
+"old": "e1151-1",
+"same": "Goods laid out on the floor; clumsy merc steps on nearly all",
+"serious": 2
+},
+{
+"new": "33a",
+"old": "e4411-2",
+"same": "Orc greets friends the rough warband way, and the mercs get hurt",
+"serious": 5
+},
+{
+"new": "36c",
+"old": "e4611-1",
+"same": "Beggar at gate betrayed by habits; former professional spots the hidden past",
+"serious": 3
+}
+]
+],
+[
+"told",
+[
+{
+"new": "1f",
+"old": "e4285-1",
+"same": "Hot-tempered sleeper slept badly, a calm merc helps, rested one works better",
+"serious": 3
+},
+{
+"new": "2d",
+"old": "e3627-3",
+"same": "Same tune hummed every time until the thrall works alone",
+"serious": 4
+},
+{
+"new": "9b",
+"old": "e0371-2",
+"same": "Merc who shut eyes in fights learns to keep them open",
+"serious": 3
+},
+{
+"new": "11b",
+"old": "e2771-1",
+"same": "Brewer wants fierce face for sign, pays scarred merc in beer",
+"serious": 5
+},
+{
+"new": "17f",
+"old": "e5226-3",
+"same": "Place wants old structure gone, engineer dismantles it, we keep the parts",
+"serious": 4
+},
+{
+"new": "25f",
+"old": "e2921-4",
+"same": "Nobody understands the marks, one knows them from old trade, goods bought cheaply",
+"serious": 4
+},
+{
+"new": "29f",
+"old": "e3806-3",
+"same": "Defiant thrall hangs opened iron collar on overseers' door, thralls less afraid",
+"serious": 4
+},
+{
+"new": "31f",
+"old": "e5084-1",
+"same": "Boar shot in woods was a farmer's animal, we must repay him",
+"serious": 5
+},
+{
+"new": "32d",
+"old": "e0103-1",
+"same": "A shout startles the carrier, who drops the whole stack of dishes",
+"serious": 3
+}
+]
+],
+[
+"told",
+[
+{
+"new": "2a",
+"old": "e1015-3",
+"same": "fearful thrall drops tools when guards come near; calm thrall's trick fixes it",
+"serious": 3
+},
+{
+"new": "10e",
+"old": "e2101-4",
+"same": "one notices useful pine resin, the former healer cooks it into salve",
+"serious": 3
+},
+{
+"new": "12e",
+"old": "e1026-4",
+"same": "captives don't understand the trainer's signals; an obedient thrall shows what each means",
+"serious": 4
+},
+{
+"new": "12e",
+"old": "e3456-3",
+"same": "captives cannot understand spoken orders; hand signs make them learn faster",
+"serious": 3
+},
+{
+"new": "16a",
+"old": "e0898-4",
+"same": "stiff old leather is worked with grease until it is good again",
+"serious": 4
+},
+{
+"new": "16a",
+"old": "e1892-2",
+"same": "former trade knowledge and rubbed-in fat turn stiff old leather soft",
+"serious": 3
+},
+{
+"new": "17c",
+"old": "e5204-3",
+"same": "former engineer repairs a client's stuck lift, paid in the client's goods",
+"serious": 3
+},
+{
+"new": "20e",
+"old": "e1466-1",
+"same": "monkey on roof with stolen goods; animal-savvy member climbs up, owner pays",
+"serious": 3
+},
+{
+"new": "20e",
+"old": "e2958-2",
+"same": "monkey sits on roof with a stolen purse; we retrieve it for payment",
+"serious": 3
+},
+{
+"new": "22a",
+"old": "e0204-1",
+"same": "spear pulled from a suffering dragon's side, and it rewards us with gems",
+"serious": 5
+},
+{
+"new": "22a",
+"old": "e0802-1",
+"same": "mercs climb a great dragon, pull out the spear, and gain a fortune",
+"serious": 4
+},
+{
+"new": "24a",
+"old": "e0356-1",
+"same": "lazy merc told to do a turning chore makes a donkey do it",
+"serious": 4
+},
+{
+"new": "26a",
+"old": "e4929-1",
+"same": "seller lies about an animal's age; honest colleague exposes it, we lose gold",
+"serious": 4
+},
+{
+"new": "26a",
+"old": "e0399-3",
+"same": "liar's false sale exposed by a colleague; we pay the buyer back double",
+"serious": 4
+},
+{
+"new": "28e",
+"old": "e0682-3",
+"same": "hidden stranger stealing from us is met with kindness and becomes a recruit",
+"serious": 3
+},
+{
+"new": "34e",
+"old": "e0116-1",
+"same": "captured noble orders someone about out of habit and is humiliated for it",
+"serious": 3
+},
+{
+"new": "35c",
+"old": "e4652-3",
+"same": "one spots a painting under dirt; the former artist cleans it, revealing fine art",
+"serious": 3
+},
+{
+"new": "36a",
+"old": "e2859-2",
+"same": "knowing that fugitives always return, they wait at the spot and catch the robber",
+"serious": 4
+}
+]
+],
+[
+"told",
+[
+{
+"new": "1d",
+"old": "e0493-4",
+"same": "rotten tooth pulled by one who knows, so the sufferer works properly again",
+"serious": 3
+},
+{
+"new": "8b",
+"old": "e4947-2",
+"same": "ex-entertainer acts out a series of animals nightly, free fun for the mercs",
+"serious": 4
+},
+{
+"new": "10b",
+"old": "e1389-4",
+"same": "old acquaintance closes his shop and lets us take the shelves' goods",
+"serious": 4
+},
+{
+"new": "10f",
+"old": "e0476-2",
+"same": "goods gone stiff, about to be thrown out, softened by an old trade trick",
+"serious": 3
+},
+{
+"new": "12b",
+"old": "e1298-2",
+"same": "perfectly trained thrall put in front, captives follow and obey",
+"serious": 3
+},
+{
+"new": "17d",
+"old": "e0463-3",
+"same": "ex-engineer builds a pulley to haul up lost goods from below",
+"serious": 3
+},
+{
+"new": "20b",
+"old": "e4067-2",
+"same": "bet at a fair on daring a lion, won with the right person",
+"serious": 3
+},
+{
+"new": "20f",
+"old": "e2686-3",
+"same": "greedy merc collects old unpaid wages with interest from a former lord",
+"serious": 4
+},
+{
+"new": "28f",
+"old": "e3254-1",
+"same": "merc stops a master beating his servant, who comes home as recruit",
+"serious": 4
+},
+{
+"new": "29d",
+"old": "e0560-3",
+"same": "thrall leads guards around the yard, is caught, thralls cheer and fear less",
+"serious": 4
+},
+{
+"new": "30b",
+"old": "e2678-2",
+"same": "sad merc is asked to feed animals, and their waiting cheers them",
+"serious": 4
+},
+{
+"new": "32b",
+"old": "e4778-3",
+"same": "clumsy merc with long load is called, turns, sweeps jars off shelf",
+"serious": 5
+},
+{
+"new": "35d",
+"old": "e4652-2",
+"same": "one describes lost figures from memory, ex-artist paints all, filling a wall",
+"serious": 4
+}
+]
+]
+]

@@ -1,0 +1,29 @@
+{
+ "id": "n0863",
+ "kind": "small",
+ "cat": "People come and go",
+ "row": "A merc joins, by what they were before",
+ "thing": "Beast Handler",
+ "star": 2,
+ "does": [],
+ "cards": [
+  {
+   "src": "beast/join",
+   "who": "{A} a man merc",
+   "title": "He Said Good Boy",
+   "text": "{A} was a beast handler before he joined us as a merc. After his first drill he patted his partner on the neck and said \"good boy\". The whole yard has been saying it ever since.",
+   "sprites": {
+    "A": "talk"
+   }
+  },
+  {
+   "src": "beast/join",
+   "who": "{A} a woman merc",
+   "title": "Her Head in a Lion's Mouth",
+   "text": "{A} was a beast handler in a travelling show, and put her head in a lion's mouth every evening. She heard that our mercs are paid better for less danger, so she has joined us.",
+   "sprites": {
+    "A": "walk"
+   }
+  }
+ ]
+}
