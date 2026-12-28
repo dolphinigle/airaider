@@ -23,13 +23,7 @@ Every screen of the game is accepted. Left:
 | | What | How many | Where it stands |
 |---|---|---|---|
 | B1 | **Sprites of the mercs and thralls** | 4,951 sheets, and 510 big pictures of fighting thralls | in work ([E-0710](../experiments/E-0710-the-cast-mended-varied-work-pictures-fewer-bells-the-missing/README.md)) |
-<<<<<<< HEAD
-| B2 | **Faction envoys:** a big picture and sprites each | 72, eight a faction | to do, after the homes (A1; FT-135) |
-| B4 | **The company flag:** patterns and emblems to choose from | about 100 of each | all made and drawn, wait for the designer's look ([E-0728](../experiments/E-0728-the-company-flag-for-v6-patterns-and-emblems-to-pick-from-fi/README.md), FT-143) |
-=======
 | B2 | **Faction envoys:** a big picture and sprites each | 72, eight a faction | in work (E-0725): 2 accepted (FT-135) |
-| B4 | **The company flag:** patterns and emblems to choose from | about 100 of each | patterns made, 12 emblems drawn, the list of the other 88 waits for the designer ([E-0728](../experiments/E-0728-the-company-flag-for-v6-patterns-and-emblems-to-pick-from-fi/README.md), FT-143) |
->>>>>>> 5553dad48 (E-0725: the knight envoy accepted; both envoys' concepts and personalities recorded (D-1103 point 3621))
 | B5 | **Woodcuts behind the buildings' sheets,** two a building | 100 | to do: first the table (FT-141, [woodcuts.md](design/woodcuts.md) section 2) |
 | B6 | **Newspaper pictures:** adverts, small news, large pictures for quiet weeks, each with its line of text | 200, 100 and 50 | to do: first the table (FT-147, woodcuts.md section 4) |
 | B7 | **Decorations for the fort,** in the fort's own style | 48 or more | to do (FT-145) |

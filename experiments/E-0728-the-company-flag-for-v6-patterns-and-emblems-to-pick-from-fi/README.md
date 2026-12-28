@@ -2,10 +2,10 @@
 id: E-0728
 title: The company flag for v6: patterns and emblems to pick from, first a demo
 date: 2026-12-29
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: How do about 100 patterns and 100 emblems become a flag the player puts together, and does it look good on the pole, as a banner and on the fort?
-verdict:                  # one line, filled in when done: the answer
+verdict: "Yes. 100 patterns by code, 100 emblems drawn six a sheet in white and coloured by code, 16 colours, a size slider 50 to 125%; accepted (D-1103 points 3623, 3624)."   # one line, filled in when done: the answer
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -63,3 +63,11 @@ The designer on the demo: it is workable, but the style should be woodcut, like 
 - All 88 right the first time and in the demo's style. Small slips left: one die shows five and not six; the sea serpent has one loop, not two; the bee is seen from the side; small pennants on the ship and the snail's castle. Hardest to know when small, by Haiku: hound, rat, comet, sea serpent.
 - Second drawings of Medusa and the goblin (`medusa-2`, `goblin-2`) are in `raw/emblems`; `swap.json` puts one in place of the first.
 - The page shows all 100 emblems and all 100 patterns, by kind. **Waiting for the designer's yes;** then: emblems and patterns into the assets repo `v6/flag` in place of the test flag, flag-art.md and concept-art.md, B4 out of the to-do.
+
+## Round 5: accepted, and the emblem's size (points 3623, 3624)
+
+"im happy. save and record", and "just make sure in game you can change its size too, e.g., make the eye larger/smaller but a limit".
+
+- **The size:** a slider, 50% to 125% of the usual size. Looked at (Haiku) at both ends with the bat, the bear and the winged eye, on the long flag and the banner: inside the cloth every time; nearest the edge are the bear's feet at 125%.
+- **Saved:** `export.mjs` then `export.py` put the set into the assets repo `v6/flag` (100 emblems, 200 pattern masks, `flags.json`; 3 MB). `overview.py` builds the pictures in `docs/img/flag/` from those files alone.
+- Home of the rules: [flag-art.md](../../docs/design/flag-art.md).

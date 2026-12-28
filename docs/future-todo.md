@@ -1198,13 +1198,13 @@ The designer: "pls add todo to draw the woodchips too"; "for the background ones
 
 ## FT-143 — v6: the company's flag
 
-**Status:** to design, v6 · **Reported:** 2026-12-26 (D-1103 point 2812) · **Choosing it** is part of the new company: [design/new-company.md](design/new-company.md)
+**Status:** designed and drawn (D-1103 points 3623, 3624), to build in v6 · **Reported:** 2026-12-26 (D-1103 point 2812) · **Choosing it** is part of the new company: [design/new-company.md](design/new-company.md)
 
 The designer, on the middle of the building tree: "just put our FLAG there or something" / "(flag is a v6 todo)".
 
-- **Until then:** the test flag in `v6/flag/`, and how to put it on things: [design/flag-art.md](design/flag-art.md).
+- **The set and how to build it:** `v6/flag/`, [design/flag-art.md](design/flag-art.md).
 - **Where it goes first:** the middle of the building tree, standing free, no circle round it (E-0685 `prompts/page-tree-2.txt` has a plain red stand-in).
-- **Ruled (point 2902):** a background motif and an emblem, about 100 of each, chosen at the start; the rules are decided (point 2908, [design/new-company.md](design/new-company.md)). Left: the lists and the drawings.
+- **Ruled (point 2902):** a background motif and an emblem, about 100 of each, chosen at the start; the rules are decided (point 2908, [design/new-company.md](design/new-company.md)). The lists and the drawings are done (point 3623); the player also sets the emblem's size, within limits (point 3624). Left: the Godot picker and the cloth's shader.
 
 **Asked for the fort too, the same day (D-1103 point 2817).** "can you make it so it shows the company flag once we get to making it? so just make it a flagpole or something"; "and add this to v6 todo: company flag".
 
