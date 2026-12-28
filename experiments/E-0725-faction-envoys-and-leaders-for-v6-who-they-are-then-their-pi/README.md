@@ -114,3 +114,8 @@ Two versions each for the Kingdom and the Elven Woods, Codex, $0, one try each, 
 - **Seven new flags, two ideas each** (`flag-*-1.txt`; A left, B right), in the factions' own colours, as embroidered cloth. The Jarldom's axes and the Kingdom's lion stay.
 - **Pilot on the Kingdom:** four or five small far flags, folded, in the scene's light; `home-kingdom-9` with the flag attached as a design only, `-10` words only.
 - **Then, for the other homes:** few and subtle flags everywhere; the Jarldom with far fewer people and its axes painted on the sails; the Horde without the odd orc at the bottom left. Apart from the flags all but the Horde look good (the Tribes were not named).
+
+## Round 9: simple flags (point 3521)
+
+- The embroidered flags (`flag-*-1`) are out: too complicated for a symbol the whole UI uses. **`flag-*-2.txt`: plain cloth, thin edge, one symbol in one flat colour,** the Kingdom's pennant attached as the measure of simplicity; the page shows each at 72 and 36 px too.
+- **Pilot 1 is great** (`home-kingdom-9`: the flag attached as a design only, four or five small far flags in the scene's light). Again as `-11`, closer to the city with its citizens seen, from a little higher.
