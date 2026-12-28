@@ -89,3 +89,56 @@ THE CHAPTERS keep their places, as cloth and leather page marks sewn to the page
 
 WORDS. Only the words that are already there, each once, spelled the same.
 '''); open('jobs.txt', 'a').write(f'{i} 1672x941 raw/ref/lay-{i}.png\n')
+# Round 7: a merc instead of a relic. A splash is 3:4, so it stands at 75% of the screen's height (530 x 706) and the right page is only as wide as it needs. Laid out here at true size, painted by the artist.
+PX = '/mnt/work/airaider/airaider-splash-v6/pics/wolfkin-man/'; IC = glob.glob('../E-0670-*')[0] + '/raw/cut/'
+def ico(n, s): im = Image.open(IC + W[n] + '.webp').convert('RGBA'); im = im.crop(im.getchannel('A').getbbox()); im.thumbnail((s, s), Image.LANCZOS); return im
+def art(n, w, h): im = Image.open(f'{PX}{n}.png').convert('RGB').crop((0, 0, 936, 1248)); return im.resize((w, h), Image.LANCZOS)
+SKL = ['Melee', 'Ranged', 'Magic', 'Spirit', 'Athletics', 'Alchemy', 'Animal Handling', 'Artistry', 'Cooking', 'Crafting', 'Doctor', 'Intimidation', 'Leadership', 'Lore', 'Mining', 'Nature', 'Negotiation', 'Roguery', 'Smithing', 'Survival', 'Tailoring']
+LOOK = ['weapon-and-shield-1', 'weapon-and-shield-2', 'weapon-and-shield-4', None, 'polearm-1', 'polearm-3', 'polearm-2', 'single-weapon-1', 'single-weapon-3', 'two-handed-graceful-4', 'two-handed-graceful-1', 'two-handed-graceful-3', 'two-handed-heavy-3', 'two-handed-heavy-2', None, 'dual-wield-4', 'single-weapon-4', 'melee-unorthodox-4', 'melee-unorthodox-1', 'weapon-and-shield-3']
+CHI = dict(zip(NAMES := ['Map', 'Enemies', 'Places', 'Curios', 'Relics', 'Events', 'Goods', 'Buildings', 'Portraits', 'Traits', 'Items'], ['o-map', 'b-colosseum', 'b-tournament-grounds', 'o-unknowns', 'relics', 'events', 'goods', 'build', 'people', 'b-armory', 'items']))
+PAP, INK = '#efdfba', '#2f2015'; SER = lambda n: ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf', n)
+def lay(i, L, Rp, cols, top):   # L, Rp: the boxes of the two pages
+    b = Image.new('RGB', (1672, 941), '#3b2416'); d = ImageDraw.Draw(b); put = lambda im, x, y: b.paste(im, (round(x - im.width / 2), round(y - im.height / 2)), im if im.mode == 'RGBA' else None)
+    for k in (12, 8, 4): d.rectangle((L[0] - k, L[1] + k, Rp[2] + k, Rp[3] + k), '#d9c394', '#8a6a3c')
+    for k, n in enumerate(NAMES):
+        on = n == 'Portraits'; f = glob.glob(f'raw/page/i/{CHI[n]}.webp'); im = Image.open(f[0]).convert('RGBA'); im.thumbnail((40, 40))
+        if top: w = (Rp[2] - L[0] - 20) / 11; x = L[0] + 10 + k * w; d.rectangle((x + 3, 6, x + w - 3, L[1] + (46 if on else 4)), '#a3241c' if on else '#cdb684', INK, 2); put(im, x + 26, 34); d.text((x + 46, 34), n, '#fff3d8' if on else INK, SER(15), 'lm')
+        else: y = 50 + k * 76; x = Rp[2] - (34 if on else 0); d.rectangle((x, y, 1664, y + 62), '#a3241c' if on else '#cdb684', INK, 2); put(im, x + 36, y + 31); d.text((x + 66, y + 31), n, '#fff3d8' if on else INK, SER(20), 'lm')
+    d.rectangle(L, PAP); d.rectangle(Rp, PAP); d.line((L[2] + 1, L[1], L[2] + 1, L[3]), '#8a6a3c', 5)
+    if top: k = 8; w = (Rp[2] - L[0] - 20) / 11; x = L[0] + 10 + k * w; d.polygon([(x + 3, L[1] - 4), (x + w - 3, L[1] - 4), (x + w - 3, L[1] + 40), (x + w / 2, L[1] + 26), (x + 3, L[1] + 40)], '#a3241c')
+    # left page: back ribbon, heading, slips, index, pictures, page turner
+    y = L[1] + 44; d.polygon([(L[0] + 14, y), (L[0] + 34, y - 20), (L[0] + 168, y - 20), (L[0] + 168, y + 20), (L[0] + 34, y + 20)], '#a3241c'); d.text((L[0] + 40, y), 'Portraits', '#fff3d8', SER(20), 'lm'); d.text((L[0] + 190, y), 'Wolfkin men', INK, SER(32), 'lm')
+    x = L[2] - 24; d.rectangle((x - 128, y - 19, x, y + 19), '#fbf2d9', INK, 2); d.text((x - 118, y), 'Newest', INK, SER(18), 'lm'); d.ellipse((x - 38, y - 18, x - 2, y + 18), '#b3241c'); d.text((x - 20, y), '12', '#fff3d8', SER(15), 'mm'); d.rectangle((x - 226, y - 19, x - 142, y + 19), '#fbf2d9', INK, 2); d.text((x - 214, y), 'Find', INK, SER(18), 'lm')
+    y0 = L[1] + 84; H = L[3] - 22 - y0; h = H / 21
+    for k, n in enumerate(SKL):
+        y = y0 + h * k
+        if not k: d.rectangle((L[0] + 14, y, L[0] + 192, y + h), '#a3241c')
+        put(ico('Skills and attributes / ' + n, 30), L[0] + 34, y + h / 2); d.text((L[0] + 56, y + h / 2), n, '#fff3d8' if not k else INK, SER(15), 'lm')
+    gx = L[0] + 206; W0 = L[2] - 24 - gx; gh = (H - 48 - 3 * 8) // 4; gw = min(round(gh * .75), (W0 - (cols - 1) * 8) // cols); gh = round(gw / .75); px = (W0 - cols * gw) // (cols - 1) if cols > 1 else 0
+    for k, n in enumerate(LOOK[:cols * 4]):
+        x, y = gx + k % cols * (gw + px), y0 + k // cols * (gh + 8)
+        if n: b.paste(art(n, gw, gh), (x, y)); d.rectangle((x, y, x + gw, y + gh), None, INK, 2)
+        else: d.rectangle((x, y, x + gw, y + gh), '#d9c597', '#8a6a3c', 2); d.text((x + gw / 2, y + gh / 2), '?', '#6b5a3c', SER(60), 'mm')
+        if n == 'two-handed-graceful-4': d.rectangle((x - 4, y - 4, x + gw + 4, y + gh + 4), None, '#d3281a', 5)
+    y = L[3] - 34; x = gx + W0 / 2; d.text((x, y), '\u25c0    1 / 3    \u25b6', INK, F(24), 'mm')
+    # right page: the splash at 75% of the screen's height, its text under it
+    c = (Rp[0] + Rp[2]) // 2; ph = 706; pw = 530; x, y = c - pw // 2, Rp[1] + 22; b.paste(art('two-handed-graceful-4', pw, ph), (x, y)); d.rectangle((x - 3, y - 3, x + pw + 3, y + ph + 3), None, INK, 4); d.text((Rp[2] - 18, Rp[1] + 16), '\u2715', '#a3241c', F(26), 'mm')
+    y += ph + 12; d.text((c, y), 'Longsword Night Commander', INK, SER(26), 'ma'); y += 38
+    for t in ('A calm wolfkin commander who leads and fights with', 'a longsword without ever raising his voice.'): d.text((c, y), t, INK, SER(17), 'ma'); y += 24
+    b.save(f'raw/ref/lay-{i}.png'); print(i, 'grid tile', gw, gh, 'right page', Rp[2] - Rp[0], 'text ends', y, 'of', Rp[3])
+lay('merc-side', (24, 14, 862, 922), (866, 14, 1456, 922), 4, False); lay('merc-top', (24, 66, 1056, 926), (1060, 66, 1648, 926), 5, True)
+for i, o, t in (('merc-side', 'book-3', 'down the outer edge of the right page, one below the other: strips of coloured cloth and leather sewn to the page edges, sticking out of the book like real bookmarks, each a different length by a finger or so. "Portraits" is the open chapter: a long red ribbon that comes from under the page.'), ('merc-top', 'book-4', 'along the top edge of both pages, side by side: strips of coloured cloth and leather tucked between the pages, sticking up out of the book like real bookmarks. "Portraits" is the open chapter: a long red ribbon that hangs down onto the page.')):
+    open(f'prompts/{i}.txt', 'w').write(f'''A finished, beautiful screen of a fantasy game for the PC, 16:9 landscape, 1672 x 941 pixels, seen straight on: a mercenary company's own journal, lying open and filling the whole picture.
+
+Attached picture 1 is the flat layout of this screen: where everything stands and how large it is. Attached picture 2 is a painting of the same journal, open at another chapter: how it looks. Paint the screen of picture 1 as the book of picture 2.
+
+THE BOOK, from picture 2: a real, thick, handmade, well travelled medieval journal lying open; old paper that curves down into the spine, the edges of many more pages stacked at the sides, a worn leather cover showing around them, dark ink, small woodcut ornaments in the empty margins, hand-drawn lettering. The spine stands where picture 1 has it: the left page is the wider one, the right page is as wide as its picture needs.
+
+THE LAYOUT, from picture 1: every part at its place and at its size, with the same pictures, icons, words and numbers. The left page has the small ribbon that leads back, the heading, two paper slips, the list of skills with "Melee" chosen, the small portraits in rows with one ringed in red ink and a "?" in the two places still missing, and the page number between two arrows.
+
+THE RIGHT PAGE. The large picture keeps exactly the size and shape it has in picture 1, three quarters of the screen's height; it is the same painting of the same wolf man, unchanged, set into the page in a thin inked frame. Its name and two lines of text stand under it.
+
+THE CHAPTERS are bookmarks {t} Each keeps its small picture and its name, written level.
+
+WORDS. Only the words and numbers of picture 1, spelled exactly so, horizontal and easy to read.
+'''); open('jobs.txt', 'a').write(f'{i} 1672x941 raw/ref/lay-{i}.png raw/pics/{o}.png\n')

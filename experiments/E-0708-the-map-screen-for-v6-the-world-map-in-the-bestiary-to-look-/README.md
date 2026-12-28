@@ -24,7 +24,14 @@ A clickable mock of the whole page, 1920 x 1080, nothing drawn anew. `mock/play/
 
 ## Result
 
-**Round 6 (point 3236): the journal as a real book, two paintings wait for the designer.** Two equal pages with the spine in the middle; left the section, right the chosen thing alone, very big, with its text under it; the chapters as page marks; no title, no resource bar (*Claude's*); Find and Newest as paper slips.
+**Round 7 (point 3237): a merc on the page, bookmarks at the right or at the top; two paintings wait for the designer.** `merc-side-2`, `merc-top-2`: Portraits, Wolfkin men, Melee.
+
+- **The picture is a splash's own shape, 3:4** (unit-art.md), at 75% of the screen's height: 530 x 706 at the side, 520 x 694 (74%) at the top. The right page is only as wide as that needs (590 of 1672), the left page is wider.
+- **The index is the 21 skills** (*Claude's*), one short column with icons; the fighting styles stand inside Melee, Ranged, Magic and Spirit. The mock's index of 43 styles follows it.
+- **The text under a picture** is the concept table's name and its one line about who this is, a stand-in.
+- **How:** `art.py` lays the page out at true size, the artist paints it. The artist shrank the splash to 66% and cropped it, so `fit.py` sets the true splash in at its size. One small portrait drawn too young was replaced there.
+
+**Round 6 (point 3236): the journal as a real book, two paintings with a relic; the right page too wide (point 3237).** Two equal pages with the spine in the middle; left the section, right the chosen thing alone, very big, with its text under it; the chapters as page marks; no title, no resource bar (*Claude's*); Find and Newest as paper slips.
 
 - `book-3`: page marks down the right side, taller pages; the crown is 57% of the page's height, 69% with its rays. `book-4`: page marks along the top, wider pages; 65% and 68%. A relic is about square, so the page's width is the limit; a tall picture (a portrait) can take the full 75%.
 - **How:** words alone gave a crown of 43% (`book-1`, `book-2`). What worked: `art.py` wipes that page, pastes the picture and the text at their true size, and the artist paints over it. Painting straight over the mock's screen (`relics-2`, round 5) lost the book.
