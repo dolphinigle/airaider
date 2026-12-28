@@ -74,10 +74,10 @@ function draw(ms){const wk=mt==1,rs=mt==-1,dull=rs&&kind=='plain',lift=wk&&kind=
   const fly0=m<stop&&big?m*.35:stop*(big?.35:0)+(m-(big?stop:0));if(kind!='pop')sparks(fly0+30,big?(wk?150:rs?60:110):lift?60:dull?9:22,back);
   const fly=m<stop&&big?m*.35:stop*(big?.35:0)+(m-(big?stop:0));clods(fly,big?26:lift?15:dull?0:7,inPop&&kind=='pop'?['#0e090b','#fffaf2']:['#6d5a4c','#8d7a68','#4c3d34'],inPop&&kind=='pop'?0:'#1c1310');
   if(brd&&!ink&&k>0)frame(m<stop?ease(m/110):k,kind=='eye');
-  const dn=PE[kind]-HIT,al=1-cl((m-dn+260)/240),z=(big?1+.42*(1-ease(m/110)):1+.3*(1-ease(m/90))),up=big||dull?0:-46*ease(m/600),sg=[''+48*(big?2:1)*(wk?2:rs?.5:1),big?'CRIT':'',big?(rs?170:205):lift?132:dull?84:104],nx=dull?990:1050,ny=(big?338:360)+(mt&&big&&where=='top'?20:0);
-  if(al>0){num(sg[0],sg[1],nx,ny+up,sg[2],{al,z,...(kind!='dusk'&&big?{col:['#ffffff','#ffffff'],rim:T.m}:kind=='dusk'?{col:['#ffffff','#ffe9a8','#f2a72c'],blot:'#b3160f'}:{col:['#ffffff','#ffffff'],rim:T.m})});if(mt&&m>70){const s=big?52:40,pz=1+.7*(1-ease((m-70)/130)),w=(q,f)=>{c.font=`900 ${f}px M,Georgia,serif`;return c.measureText(q).width},Z=sg[2],PW=w(MARK[mt][0],s)+s*1.67,wd=big?w('CRIT',Z*.4):0,nw2=w(sg[0],Z)/2;
+  const dn=PE[kind]-HIT,al=1-cl((m-dn+260)/240),z=(big?1+.42*(1-ease(m/110)):1+.3*(1-ease(m/90))),up=big||dull?0:-46*ease(m/600),sg=[''+48*(big?2:1)*(wk?2:rs?.5:1),big?'CRIT':'',big?(rs?170:205):lift?132:dull?84:104],nx=dull?990:1050,ny=(big?338:dull?312:360)+(mt&&big&&where=='top'?20:0);
+  if(al>0){num(sg[0],sg[1],nx,ny+up,sg[2],{al,z,...(kind!='dusk'&&big?{col:['#ffffff','#ffffff'],rim:T.m}:kind=='dusk'?{col:['#ffffff','#ffe9a8','#f2a72c'],blot:'#b3160f'}:{col:['#ffffff','#ffffff'],rim:T.m})});if(mt&&m>70){const s=big?52:dull?36:40,pz=1+.7*(1-ease((m-70)/130)),w=(q,f)=>{c.font=`900 ${f}px M,Georgia,serif`;return c.measureText(q).width},Z=sg[2],PW=w(MARK[mt][0],s)+s*1.67,wd=big?w('CRIT',Z*.4):0,nw2=w(sg[0],Z)/2;
    if(where=='top'){const py=-(big?Z*1.2+s*1.05:Z*.89+s*1.15);plate(nx+py*.09,ny+up+py,s,al,pz)}
-   else{const A=.4,lx=Math.max(nw2-Z*.13,wd/2+s*.12),ly=-Z*(big?.6:.66);plate(nx+lx+ly*.09+PW/2*Math.cos(A),ny+up+ly-lx*.09-PW/2*Math.sin(A),s,al,pz,-A)}}}}
+   else{const A=.38,lx=Math.max(nw2-Z*.22,wd/2+s*.62),ly=-Z*(big?.84:.92);plate(nx+lx+ly*.09+PW/2*Math.cos(A),ny+up+ly-lx*.09+PW/2*Math.sin(A),s,al,pz,A)}}}}
  const full=ms<HIT,nw=1-.22*(big?2:1)*(wk?2:rs?.5:1),w0=stop+(big?380:450),dr=cl((ms-HIT-w0)/520),ez=dr*dr*(3-2*dr);bar(FX+kb*(big?(rs?40:70):dull?0:lift?36:20),G-392,full?1:nw,'#dd3a2c',full?1:nw+(1-nw)*(1-ez),ms-HIT<90,1-.45*ez)
 }
 const run=()=>{if(hold){busy=0;return draw(HIT+150)}const m=(performance.now()-T0)/(slow?5:1);draw(m);if(m<END[kind])requestAnimationFrame(run);else busy=0};

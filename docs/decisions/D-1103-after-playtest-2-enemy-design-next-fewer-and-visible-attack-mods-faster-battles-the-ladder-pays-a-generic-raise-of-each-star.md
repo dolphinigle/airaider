@@ -6732,6 +6732,8 @@ Next: the remaining concept art (concept-art.md section 7).
 
 3392. **The designer picked 18 missing jobs** (2026-12-28; E-0710 `jobs2/picks.json`). Verbatim: "i ticked all missing. honestly, not a lot, phew. you did a good job before then". Just one: bullfighter, belly dancer, geisha, tea ceremony master, court hairdresser, blood knight, papermaker, firefighter, item appraiser, arithmetician, card mage, fake hero, saddler, man-at-arms. More: sculptor, valkyrie, drunken master, shopkeeper. The search for missing jobs is closed. Next: how many each, then the tables, then a pilot of 20.
 
+3396. **The mark slopes down to the right (2026-12-28, the designer, on point 3391).** Verbatim: "the diagonal is the wrong way lol" Live (E-0716): like a ribbon across the number's top right corner, 22 degrees.
+
 3385. **Teaching is its own menu, the teaching screen** (2026-12-28, the designer; E-0720). Opened from the Training Hall and the Exercise Yard (v5's Training Ground and Pit), designed anew because the old one is bad. Verbatim: "teaching ui should be its own menu, the teaching screen. the one from training grounds/training pit. need to be redesignd since the old one is bad."
 
 3386. **A lesson that ends is no popup: it is a part of the end of week screen** (2026-12-28, the designer; E-0720). Verbatim: "the it ends shouldnt be a popup, just part of the end of week screen".
