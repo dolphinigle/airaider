@@ -163,7 +163,7 @@
 | Needs none | Level-ups, training, goods ledger | v5's popup and tabs in the report |  | On the end-of-week screen | Report.tsx:559, 742, 761 |
 | In other work | A new blueprint | What a faction's blueprint opens |  | Comes as an event with its picture (18 in E-0553) | Report.tsx:605 |
 | Done | The paper: quiet week, company week, no events, a story opened |  | `screens/paper-1-quiet-week.jpg`, `screens/paper-2-company-week.jpg`, `screens/paper-3-no-events-week.jpg`, `screens/paper-4-news-popup.jpg` |  | Paper.tsx:38 |
-| **To do** | The paper: the special edition | The year's first week: no events, the year before in stories |  | First picture waits for the designer: the special edition of the year's first week (pt 3419, E-0722) | Paper.tsx:74 |
+| **To do** | The paper: the special edition | The year's first week: no events, the year before in stories |  | Front accepted, `screens/paper-5-special-edition.jpg` (pt 3440, E-0722); the year's page and the front with a raid wait for the designer | Paper.tsx:74 |
 | Needs none | The paper in summer | The season's mural behind the masthead | `screens/paper-3-no-events-week.jpg` | Autumn, winter and spring are drawn. No more concept art needed (pt 3308) |  |
 | Done | Conditions | What helps or harms the company now, and for how long | `screens/paper-1-quiet-week.jpg` | "This Week" on the paper has them; v5 also has a list of its own. No more concept art needed (pt 3308) | Paper.tsx:236 |
 | Done | Calendar | The year in seasons and weeks, what was and what is known to come | `screens/calendar-1-year.jpg`, `screens/calendar-2-past-week.jpg` | Accepted (pt 3415, E-0720) | Paper.tsx:267 |
