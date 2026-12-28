@@ -40,10 +40,19 @@ Page: https://claude.ai/artifact/8sc2ed97FPHdtT79cC3rNg (slug `3fc0bf03-f429-4bd
 
 **Round 2** (the designer: "demo several i think.", "also one in persona style"): five more edits of `midquest-1-fight`, 72 to 121 s each. The crit three more ways: `quiet-1` (a slim gold cut, the stage keeps its colours), `ink-1` (the world a black and cream woodcut for a blink, only the two fighters in colour, a red ink stroke), `slash-1` (flat red, black and white, slanted shards, a torn strip with Hesk's eyes, cut-out letters); `weak-1` (Maren's holy light, "80" under the green tab), `resist-1` (Tamsin's arrow, "14" under the red tab). Haiku: every word and number right, three skeletons in each, no face covered, all adults; the "cross" on the loot book is the accepted picture's sword. Weak: in `weak-1` the struck skeleton can read as attacking, not hurt. Waits for the designer's pick.
 
-**Is the woodcut possible in the game? (point 3315)** Yes, tried live on v5's own room and sprites: https://claude.ai/artifact/PgNTUoUNYBzNzXz6v4Xhq8 (slug `b7a847d6-382d-40d7-a1a4-c548c2326447`; `filter/build.py <out>`, `filter/page.html`).
+**Is the woodcut possible in the game? (point 3315)** Yes, tried live on v5's own room and sprites: https://claude.ai/artifact/PgNTUoUNYBzNzXz6v4Xhq8 (slug `b7a847d6-382d-40d7-a1a4-c548c2326447`; `woodcut/build.py <out>`, `woodcut/page.html`).
 - **A filter over the whole screen alone looks cheap** (Haiku 4 of 10: hairlines, speckle, the place lost).
 - **What works:** each place gets a print of itself ahead of time; at the crit the game fades to it. The waiting fighters turn to ink in their own shader (dark parts black, light parts paper, cut lines between), the attacker and the struck foe stay in colour, being sprites of their own; speed wedges, red stroke and number are drawn by code.
-- **The print by script** (`filter/twin.py`, 7 s a place, $0, lies exactly on the painting): 6 of 10. **By the artist** (`prompts/twin-1.txt`, one more picture a place on the subscription, about 80 s): 8 of 10; it sits within about 5 px of the painting at 1600 wide where it could be measured, the sky corner could not.
-- **How many:** 360 locations, two rooms each if v6 keeps that: about 720 prints. By script about an hour and a half of the PC.
+- **The print by script** (`woodcut/twin.py`, 7 s a place, $0, lies exactly on the painting): 6 of 10. **By the artist** (`prompts/twin-1.txt`, one more picture a place on the subscription, about 80 s): 8 of 10; it sits within about 5 px of the painting at 1600 wide where it could be measured, the sky corner could not.
+- **How many:** 360 locations, 12 rooms each in v6 (E-0676): about 4,300 prints.
 - Timing in the test: contact at 0.26 s, the print held 0.42 s, colour back over 0.25 s. `twin.py` needs OpenCV (not on this PC; a throwaway environment was used).
 - The purple trail on the axe is painted into v5's sprite; v6's have none.
+
+**The woodcut is out (point 3321):** "each place needs one woodcut copy" is not acceptable, and the filter alone looks cheap.
+
+**Crit 1 and the Persona crit, live (point 3321):** https://claude.ai/artifact/8huQdz3czv4Az4CBvBLEuG (slug `3e6604ca-aaeb-4171-afa0-c9b0a1c7ef63`; `live/build.py <out> raw/sprites`, `live/page.html`, the sprites cut by `live/cut.py`). On v6 art: The necropolis's graveyard, a northern polearm merc against a skeleton, three of the cast and two skeletons waiting; a plain hit to compare.
+- **No picture of its own for either.** Crit 1 darkens the stage and draws the cut, the burst and the lines by code. The Persona one covers the stage with code-drawn red, dots and shards; the waiting fighters are their sprites filled black, the two fighters their sprites with a white cut-out edge; the eyes are cropped from the attacker's own angry portrait (each unit has one), so each needs its eyes' place read once.
+- **The number is the same lettering in both** (the designer on the Persona one: "dont make the damage numbers like that"): Merriweather, the game's font, thick, an ink edge; gold on a red blot, or white with a red rim.
+- **Open:** a face seen from the side shows one eye (the dragonkin tried first); such units need a wider crop.
+- *Claude's* timing: contact, the blow still for 0.40 s (crit 1) or 0.52 s (Persona), a push-in of 5.5%, a shake of 0.2 s, colours back in 0.26 s; a plain hit stops for 0.09 s.
+
