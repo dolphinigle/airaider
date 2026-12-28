@@ -38,7 +38,7 @@ def standing():  # every story that stands, for the told-already lists
     for f in sorted(glob.glob(O + '*-pick.jsonl')): S += [(x['key'], x['title'], x['text']) for x in rd(f)]
     return S
 def write(name, *K):
-    F = rd('table/final/four.jsonl'); told = 'The level to reach. These stand for other epithets; never their moments again:\n' + '\n'.join(f'{k}: {t}: {x}' for k, t, x in standing()[:160])
+    F = rd('table/final/four.jsonl'); told = 'The level to reach. These stand for other epithets; never their moments again:\n' + '\n'.join(f'{k}: {t}: {x}' for k, t, x in standing()[-320:])
     told += '\n\nSmall news about somebody who has become very good, told already:\n' + '\n'.join(f"{c['title']}: {c['text']}" for e in rd('table/final/one.jsonl') if e['row'] == "A merc's skill reaches 4★" for c in e['cards'])
     for k in dict.fromkeys(x.split('|')[0] for x in K):
         if k in E.PERS or k in E.RACE: told += f'\n\nWhat the game tells already about somebody {k}, never again:\n' + '\n'.join('- ' + g for g in dict.fromkeys(e['general'] for e in F if e.get('general') and any(w.get('t') in ('personality', 'people') and w.get('is') == k for w in e['when'])))
@@ -74,4 +74,21 @@ def show(name):
     for r in picks(name):
         if r['key'] != k: k = r['key']; print('\n##', k)
         print(f"  {r['cast']} {r['title']}: {r['text']}", f'!! {f}' if (f := faults(r)) else '')
-if __name__ == '__main__': dict(write=write, read=read, choose=choose, show=show, keys=lambda: print(len(KEYS), len([k for k in KEYS if k not in DONE]), len(OWN), KEYS))[sys.argv[1]](*sys.argv[2:])
+def groups():  # the events still to write, a deed's merc and thrall side by side, ten a group
+    have = set(DONE) | {x['key'] for f in ('pt', 'pm', 'yrs') for x in rd(f'{O}{f}-pick.jsonl')}; B = {}
+    for k in KEYS:
+        if k not in have: B.setdefault(k.split('|')[0], []).append(k)
+    G, cur, kind = [], [], None
+    for b, ks in B.items():
+        t = 'skill' if b in SK else 'years' if b in E.PERS or b in E.RACE else 'own' if b in OWN else 'deed'
+        if cur and (len(cur) + len(ks) > 10 or t != kind): G.append(cur); cur = []
+        cur += ks; kind = t
+    return [(f'g{i + 1:02d}', g) for i, g in enumerate(G + [cur])]
+def every():  # all groups, four at a time, going on where it stopped
+    def one(g):
+        n, K = g
+        for step, f in ((lambda: write(n, *K), 'raw'), (lambda: read(n), 'read'), (lambda: choose(n), 'pick')):
+            if not os.path.exists(f'{O}{n}-{f}.jsonl'): step()
+    with ThreadPoolExecutor(4) as ex: list(ex.map(one, groups()))
+    print('ALL DONE', sum(len(rd(f'{O}{n}-pick.jsonl')) for n, _ in groups()))
+if __name__ == '__main__': dict(every=every, groups=lambda: [print(n, len(g), g) for n, g in groups()], write=write, read=read, choose=choose, show=show, keys=lambda: print(len(KEYS), len([k for k in KEYS if k not in DONE]), len(OWN), KEYS))[sys.argv[1]](*sys.argv[2:])
