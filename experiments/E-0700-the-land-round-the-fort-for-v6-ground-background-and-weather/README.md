@@ -379,7 +379,15 @@ All on Codex, free.
 - **The three new countries come from `fromart.py`** (boxes for them; flat orange as the empty colour where the plants are pink). **What passes at once: the true ground of the country named in the first prompt** ("the wind keeps everything low here: a springy, finger-high mat of turf ... no fern, no bush, no tall grass"): Waterside 3, 4 and Savanna 7. Without it three mending passes were needed (Savanna 2). "Short grass" alone gave 1 to 2 persons.
 - **`rocks.py` (new)** measures rocks, logs and trunks at both sides: the Savanna's rocks were 1.5 to 1.7 persons, now 0.7 to 0.9; Hills and Waterside 0.7 to 1.2; trunks 0.2 to 0.8.
 - **Shown:** Savanna A = `whole-savanna2v` (close to the picture, with a river and flowers), B = `whole-savanna7r` (after the rains); Hills A = `whole-hills2`, B = `whole-hills1b`; Waterside A = `whole-waterside3`, B = `whole-waterside4`. Plants 0.2 to 0.6 of a person by the close-up look (`Savanna B` one bush of 0.6). A cheap look finds all six the same place as their picture, 7 to 8 of 10; in the Savanna it does not see the land drop behind the Gate.
-- **Waiting on the designer:** the picks; the money for the Plains' rest, 14 pictures, $1.00.
+- **The designer:** points 3241 to 3243
+
+### Round 44: the Jungle's peaks whole; Hills A in the scene; the Savanna without its river; four new Watersides (points 3241 to 3243)
+
+- **The Jungle:** its highest peak stood at 12 units; the screen starts at 47. No other land had it (Mountains 60, Taiga 77). `skyline.py` (new) measures it. "About a third lower" sank the range to 187 and only its top 100 units showed over the trees (`whole-jungle41`, and the two paid pictures made from it: not used). "Only as much as needed", asked twice (`jungle44`, then `46`), gave 72 with the range as mighty as before. **Paid: 4 pictures, $0.29** (`paid-jungle-whole2 -far2` lost; `-whole3 -far3` in use; the layer is laid 18 units lower, peak at 90). Front and middle are still the first paid ones.
+- **Hills A, free:** layers `sp-hills-*1`, `HIfront HImid HIfar` (`FARLOW=.25`), `layin.py` for the heather the front had left out, deep ground `deep-HI2` (chalk with flints; no join needed, 2.2). A dark rim on the ridge wall was taken off.
+- **Savanna C, D = `whole-savanna9v`, `8v`:** A (`savanna2r`) with the river painted away; the front strip laid back from A by code. D still has a corner of the watering hole left of the middle.
+- **Waterside, a new concept:** only the front strip of `waterside3` attached, everything above it empty (`raw/earth/sea-ask.png`), four ideas (`whole-sea1` to `4`): islands with arches and waterfalls; a white harbour city; a crescent bay with sea stacks and pink blossom; a drowned marble city. Boulders and bushes were halved afterwards (`sea2b`, `2c`, `2d`, `3b`, `4b`). Shown as C (`sea1l`), D (`sea2d`), E (`sea3l`), F (`sea4l`). Plants 0.3 to 0.7.
+- **Waiting on the designer:** the picks; money: Hills at full size (5 pictures, $0.36), the Plains' rest (14 pictures, $1.00).
 
 ## Next, in an experiment of its own
 
