@@ -24,14 +24,14 @@ json.dump(dict(out), open('table/tiers/p1.json', 'w'), ensure_ascii=False, inden
 q = html.escape; LAND = lambda l: {'waterside': 'Coast', 'volcanic': 'Volcanic land'}.get(l, l.capitalize()); gift = lambda g: '' if not g or 'none' in g else 'Gives ' + g.replace('+ ', '').strip()
 PIC = 'raw/tiers/pics/'; from PIL import Image
 def demo():
-    s = ''; R = dict(out)
+    s = ''; R = json.load(open('table/tiers/demo.json')); CAST = {1: 'Men only', 2: 'Women only', 3: 'Men and women', 4: 'Men and women'}
     for i in ('n0266-4', 'n0010-3', 'n0241-4', 'n0250-4', 'n0022-3'):
         b, k = i.split('-'); s += f'<h2>{q(NAME[i][1])} <small>tier {k}, before it was the {q(NAME[i][0])}</small></h2><div class="two">'
         for n, r in enumerate(R[i], 1):
             f = f'{PIC}{b}t{k}-{n}.png'
             if not os.path.exists(f): print('no picture', f); continue
             m = Image.open(f).convert('RGB'); os.makedirs('raw/tiers/page/p', exist_ok=True); m.save(f'raw/tiers/page/p/{b}t{k}-{n}.jpg', 'JPEG', quality=87)
-            w = ('Only on the coast' if r['land'] == 'waterside' else 'Only in this land: ' + q(LAND(r['land']))) + (f" · {q(gift(r.get('gift')))}" if gift(r.get('gift')) else '') if 'land' in r else 'Any fort'
+            w = ('Only on the coast' if r['land'] == 'waterside' else 'Only in this land: ' + q(LAND(r['land']))) + (f" · {q(gift(r.get('gift')))}" if gift(r.get('gift')) else '') if 'land' in r else 'Any fort'; w = f"{CAST[r['v']]} · {w}"
             s += f'<section><button aria-label="Enlarge the picture"><img loading="lazy" src="p/{b}t{k}-{n}.jpg" width="{m.width}" height="{m.height}" alt="{q(r["title"])}"></button><p class="w{" only" if "land" in r else ""}">{w}</p><h3>{q(r["title"])}</h3><p>{q(r["text"])}</p></section>'
         s += '</div>'
     return s
@@ -49,8 +49,8 @@ def lands():
         s += f'<h3 class="step">{q(LAND(l))}</h3><ul>' + ''.join(f"<li><b>{q(NAME[p['id']][1])}.</b> {q(done[p['id']]['text'] if p['id'] in done else p['idea'])} <small>{q(gift(done[p['id']].get('gift') if p['id'] in done else p['gift']))}</small></li>" for p in PICK.values() if p['land'] == l) + '</ul>'
     return s
 t = open('raw/lands/page/index.html').read(); head, tail = t[:t.index('<header>')], t[t.index('</main>'):]
-head = re.sub(r'<title>.*?</title>', '<title>Building tier-up stories</title>', head); head = re.sub(r'(<meta name="claude:search" content=")[^"]*', r'\1Stories for a building growing a tier in the fantasy mercenary game Fort Misfits. The first tab shows five tier-ups complete, each with four pictures and stories: three for any fort and one for a certain land. The second has all sixty stories of the five buildings. The third lists the planned land and idea for all 159 tier-ups.', head)
+head = re.sub(r'<title>.*?</title>', '<title>Building tier-up stories</title>', head); head = re.sub(r'(<meta name="claude:search" content=")[^"]*', r'\1Stories for a building growing a tier in the fantasy mercenary game Fort Misfits. The first tab shows five tier-ups complete, each with four pictures and stories: three for any fort and one for a certain land. The second tab lists the planned land and idea for all 159 tier-ups.', head)
 head = head.replace('</style>', '.four{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px 24px}.four article{padding:12px 0}.four p{margin:0}h4{font:800 20px/1.25 Alegreya,serif;margin:2px 0 6px}.step{font-size:22px;margin:22px 0 8px}.land{background:light-dark(#fbeee0,#33231b);padding:12px 14px!important;border-radius:6px}.g{color:var(--good);font-weight:700;margin-top:6px!important}.bars p{display:grid;grid-template-columns:130px minmax(0,1fr) 34px;gap:12px;align-items:center;margin:5px 0}.bars i{display:block}.bars i b{display:block;height:18px;background:var(--band);border-radius:3px}.bars em{font-style:normal;font-weight:700}li{max-width:95ch}.two{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,430px),1fr));gap:26px 28px}.two section{display:block;padding:0;border:0}.two h3{font-size:21px;margin:2px 0 4px}.two p{margin:0}.two .w{margin-top:10px}.only{color:var(--good)!important;font-weight:700}</style>')
 os.makedirs('raw/tiers/page', exist_ok=True)
-open('raw/tiers/page/index.html', 'w').write(head + '<header><h1>Building tier-up stories</h1><p>Every time a building grows a tier: three stories for any fort, and one that comes only when the fort stands in a certain land.</p><nav role="tablist"><button role="tab" aria-selected="true" data-t="demo">20 with pictures</button><button role="tab" aria-selected="false" data-t="pilot">All 60 stories</button><button role="tab" aria-selected="false" data-t="lands">All 159 land ideas</button></nav></header><main><div id="demo">' + demo() + '</div><div id="pilot" hidden>' + pilot() + '</div><div id="lands" hidden>' + lands() + '</div>' + tail)
+open('raw/tiers/page/index.html', 'w').write(head + '<header><h1>Building tier-up stories</h1><p>Every time a building grows a tier: three stories for any fort, and one that comes only when the fort stands in a certain land.</p><nav role="tablist"><button role="tab" aria-selected="true" data-t="demo">20 with pictures</button><button role="tab" aria-selected="false" data-t="lands">All 159 land ideas</button></nav></header><main><div id="demo">' + demo() + '</div><div id="lands" hidden>' + lands() + '</div>' + tail)
 print(len(out), 'tier-ups', sum(len(r) for _, r in out), 'stories')

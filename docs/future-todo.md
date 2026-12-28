@@ -1061,6 +1061,7 @@ The designer (2026-12-25), on whether every level-up should have its own picture
 - **Levels 3 and 4:** every story is written; each building has one picture for the two (35 at level 3, 18 at level 4), so 53 more are to draw, and 21 of the drawn ones show an old room. To draw: 18 at level 3 and 35 at level 4, and the 21 again. **No longer blocked:** the rooms of tiers 1 to 4 are accepted (point 3222; assets `v6/fort/rooms`). On the Codex subscription, no money; the picture table is shown to the designer first (tables.md). Not checked: whether the drawn level-ups of level 2, and the other 32 of levels 3 and 4, still look like the accepted rooms.
 - **NEXT, after the pictures' background people are fixed (point 3263): four stories for every tier-up of tiers 2, 3 and 4.** Three generic ones without a trigger, and one tied to the fort's biome (one biome a story, the one that makes sense for the building: "maybe hunter lodge upgrade nets you a lot of fish because your biome is on the coast"); spread over the 14 lands as far as it comes naturally, never forced. Each with its own picture. There are 212 (1, 2 and 1 a building for tiers 2, 3, 4): to write 265 generic (2, 1, 2 a building) and 159 of a biome. To draw: 530, and the 21 with an old room.
   - **The same quality as the rest of the list:** prompts.md "Writing events" and tables.md first; the way of the land events (E-0553 README, last section): ideas side by side, fresh readers for sense, sameness and "told already in the whole list", hand mends; a few buildings to the designer first, then all; the picture table (`behind` included) shown before anything is drawn.
+  - **The four casts (point 3287; events.md "Four versions"):** story 1 men only, 2 women only, 3 and 4 mixed; the biome's is the fourth. **The rooms are the accepted ones** (E-0691 `layouts.txt`, never E-0648 `tiers.txt`), in the story and in the picture.
   - **To settle with the first few:** whether the biome's story gives something (the fish), as tier-ups give nothing today; how the game picks among the four when the biome fits.
 
 ## FT-129 — v6: icons drawn on paper, and a font that fits them
@@ -1358,7 +1359,7 @@ The designer: "we are adding a new biome: Wasteland." What a land has in v6, to 
 
 ## FT-159: v6: design the epithets
 
-**Status:** the list is settled, 18 deeds ([epithets.md](design/epithets.md), points 3280, 3281); final (point 3283); left: the cheapest way to write the 521,504 offline names, how often each comes, the events (FT-150) ([E-0712](../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md)), v6 · **Reported:** 2026-12-28
+**Status:** the list is settled, 18 deeds ([epithets.md](design/epithets.md), points 3280, 3281); final (point 3283); left: the 521,504 offline names (E-0714: the cheap way found, six people written, the designer looks), how often each comes, the events (FT-150) ([E-0712](../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md)), v6 · **Reported:** 2026-12-28
 
 The designer, verbatim: "add todo for design for v6: epithets".
 

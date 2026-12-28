@@ -12,9 +12,13 @@ LAND = {**{k: v for k, v in L.LOOK.items()},
  'forest': 'old oaks and beeches rising hill behind hill, a clearing with a small lake, moss and ferns, sunbeams through the leaves. Weather: rain, thunderstorm, fog, snow.'}
 NAMES = dict(waterside='on the coast', forest='in the forest', plains='on the plains', tundra='on the tundra', volcanic='in volcanic land', **{k: f'in the {k}' for k in ('wasteland', 'taiga', 'jungle', 'savanna', 'desert', 'riverlands', 'hills', 'marsh', 'mountains')})
 ONE = [json.loads(l) for l in open('table/final/one.jsonl')]; STEP = [e for e in ONE if e.get('row') == S.STEP]; BY = {b['first']: (v, b) for v, b in Z.B.items()}
-ROOM = {}
-for l in open(Z.P48 + 'tiers.txt'):
-    if m := re.match(r'([1-4]) ([^|]+) \| (.+)', l): ROOM[m[2].strip()] = m[3].strip()
+ROOM = {}; cur = None  # what stands in each building at each tier: the ACCEPTED layouts (E-0691 layouts.txt, points 3222, 3228), never the older notes of E-0648 tiers.txt
+import glob
+for f in ('layouts-below.txt', 'layouts.txt'):  # a building that only stands below has its row there
+    for l in open(glob.glob('../E-0691*/' + f)[0]):
+        if l.startswith('= '): cur = l[2:].strip()
+        elif cur in Z.B and re.match(r'[1-4] \| ', l):
+            k, space, main, walls, *more = [re.sub(r' \([A-Z ,hmb^]+\)', '', x).strip() for x in l.split(' | ')]; ROOM[Z.B[cur]['tiers'][int(k) - 1]] = f"{space}. {main.replace(' ; ', '. ')}. Walls: {walls}." + ''.join(f" Small things: {x[8:].strip()}." for x in more if x.startswith('things: '))
 GOODS = sorted({d['is'] for l in open('table/final/four.jsonl') for d in json.loads(l)['does'] if d['t'] == 'good'})
 def card(e, k):  # one tier-up: what the building is, what it becomes and what is in it now
     v, b = BY[e['thing']]; a, z = b['tiers'][k - 2], b['tiers'][k - 1]
@@ -22,6 +26,7 @@ def card(e, k):  # one tier-up: what the building is, what it becomes and what i
 RULES = '''A line of news comes when a building of our fort grows a tier, with a little story; nobody in it is named. Every player sees these in every game, so they must be varied and good.
 - The story's text names the NEW name of the building once, exactly as given ("Our Arena is a Stone Arena now", "We have a Stone Arena now"); the old name may be said too. Vary how it is said and where in the text it stands; mind plural names.
 - One small moment that could only happen at this building: what our people do or feel now that it is better. It hangs on what the building is for, who uses it, or something it has now. What it "has now" may be used and nothing else of the room.
+- The four stories of a tier-up have four casts, as every event (points 1755, 3263): 1 only men, 2 only women, 3 and 4 both (one led by a man, one by a woman); 4 is the land's. He and she follow. Where one is about a single man, another may be about a single woman, about as often.
 - Tier 2 is the plain, sturdy, proper version, when the company is still small; tier 3 is a proud one; tier 4 is rich and grand.
 - Thralls are our captive workers with a hard life, captives are prisoners: they appear only at the buildings that are theirs. Mercs are our free fighters, men and women: about half of the people in the table are women.
 - 20 to 38 words, two or three short plain sentences, ending on a fact; a title of two to five words, what happened. An everyday moment, light, that makes sense at once. No two stories of the table, and none that stands already, turn on the same thing.
