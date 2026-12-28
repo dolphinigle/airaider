@@ -1,6 +1,6 @@
 """The envoys' page (D-1103 points 3500-3502 and the 2026-12-28 body ruling): raw/envoys/index.html.
 Bodies: the race's three most common in E-0354 quotas-v4.json (out of 45), the fourth chosen so 36 men and 36 women land on the whole mix."""
-import json, base64, io, glob, os, sys
+import json, base64, io, glob, os, re
 from PIL import Image
 HERE=os.path.dirname(os.path.abspath(__file__)); RAW=os.path.realpath(os.path.join(HERE,'raw'))
 Q=json.load(open(glob.glob(HERE+'/../E-0354*/quotas-v4.json')[0]))['tables']
@@ -20,6 +20,9 @@ SWAP={('westerner','man'):('musclegut','lean'),('southerner','man'):('musclegut'
 def mark(k):
     im=Image.open(f'{RAW}/marks/{k}.png').convert('RGBA'); im.thumbnail((144,144)); b=io.BytesIO(); im.save(b,'WEBP',quality=88)
     return 'data:image/webp;base64,'+base64.b64encode(b.getvalue()).decode()
+CON=json.load(open(HERE+'/envoys.json')); DOC=open(HERE+'/../../docs/design/factions.artifact.html').read()
+def card(name):   # the job and the personality, from the factions document
+    c=DOC[DOC.index("name: '"+name+"'"):]; return [re.search(f+r": '([^']*)'",c)[1] for f in ('envoy','personality')]
 want={'man':{},'woman':{}}; got={'man':{},'woman':{}}; rows=''; BOD={}
 for k,name,race,bg,ink,m,w in F:
     cells=''
@@ -30,7 +33,7 @@ for k,name,race,bg,ink,m,w in F:
         BOD[k,g]=top+chosen
         for x in top+chosen: got[g][x]=got[g].get(x,0)+1
         cells+=f'<div class="g"><b>{"Men" if g=="man" else "Women"}</b><ul>'+''.join(f'<li>{x}</li>' for x in top)+''.join(f'<li class="f">{x}</li>' for x in chosen)+'</ul></div>'
-    rows+=f'<section style="--c:{bg};--t:{ink}"><h2><img src="{mark(k)}" alt="" width="64" height="64">{name}</h2>{cells}</section>'
+    rows+=f'<section style="--c:{bg};--t:{ink}"><h2><img src="{mark(k)}" alt="" width="64" height="64">{name}</h2><div class="job"><h4>{card(name)[0]}</h4><p>{card(name)[1]}</p><p><b>Look:</b> {CON["looks"][k]}</p></div><div class="gs">{cells}</div></section>'
 # mature women (point 3571) have no quota yet: the men's share is used, the rest scaled down
 n=sum(want['woman'].values()); m=want['man']['mature']/sum(want['man'].values()); want['woman']['mature']=n*m/(1-m)
 def bars(g):
@@ -39,7 +42,7 @@ def bars(g):
         a=want[g][x]/n*36; b=got[g].get(x,0)
         out+=f'<div class="r"><b>{x}</b><div><i style="width:{a/14*100:.1f}%"></i><span>{a:.1f} wanted</span></div><div><i class="p" style="width:{b/14*100:.1f}%"></i><span>{b} proposed</span></div></div>'
     return out
-CON=json.load(open(HERE+'/envoys.json')); con=''
+con=''
 for k,name,race,bg,ink,m,w in F:
     if k not in CON: continue
     c=CON[k]
@@ -61,7 +64,7 @@ body{{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Alegreya San
 header,main,section{{padding:26px max(5vw,16px)}}
 h1,h2,h3{{font-family:Alegreya,serif;line-height:1.1;margin:0}}h1{{font-size:clamp(32px,5vw,48px)}}h2{{font-size:26px}}h3{{font-size:26px;margin-bottom:12px}}
 p{{max-width:66ch;margin:10px 0 0}}
-section{{background:var(--c);color:var(--t);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr) minmax(0,1.4fr);gap:8px 28px;align-items:center;padding-block:14px}}
+section{{background:var(--c);color:var(--t);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr) minmax(0,1.4fr);gap:12px 32px;align-items:center;padding-block:20px}}h4{{font:700 25px/1.1 Alegreya,serif;margin:0}}.job p{{margin:6px 0 0}}.gs{{display:grid;gap:10px}}
 section h2{{display:flex;align-items:center;gap:14px}}section img{{flex:none;object-fit:contain}}
 ul{{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}}
 li{{border:1.5px solid var(--t);border-radius:6px;padding:2px 10px;font-weight:500}}li.f{{background:var(--t);color:var(--c);font-weight:700}}
@@ -72,10 +75,10 @@ article{{background:var(--c);color:var(--t);padding:34px max(5vw,16px) 40px}}art
 @media(max-width:1000px){{.four{{grid-template-columns:repeat(2,minmax(0,1fr))}}}}@media(max-width:520px){{.four{{grid-template-columns:minmax(0,1fr)}}}}
 @media(max-width:760px){{section,main{{grid-template-columns:minmax(0,1fr)}}}}
 </style></head><body>
-<header><h1>Faction envoys</h1><p>Four men and four women a faction, written before anything is drawn.</p></header>
-{con}
-<header><h3>The bodies of all nine</h3><p>The outlined bodies are the race’s most common in our unit table. The filled ones are chosen so all 72 together match the mix we want. Mature women are new and have no share yet, so theirs is the men’s.</p></header>
+<header><h1>Faction envoys</h1><p>Who comes from each faction: one job and one personality for its four men and four women. The filled bodies are the ones chosen to match the mix we want.</p></header>
 {rows}
+<header><h3>The Kingdom’s eight, a first draft</h3></header>
+{con}
 <main><div><h3>36 men</h3>{bars('man')}</div><div><h3>36 women</h3>{bars('woman')}</div></main>
 </body></html>'''
 os.makedirs(RAW+'/envoys',exist_ok=True); open(RAW+'/envoys/index.html','w').write(html); print(got,{x:round(v/sum(want['woman'].values())*36,1) for x,v in want['woman'].items()})
