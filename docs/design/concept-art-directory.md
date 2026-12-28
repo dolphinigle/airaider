@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 11 | 0 | 105 | 12 | 13 | 38 | 179 |
+| 5 | 0 | 109 | 13 | 13 | 39 | 179 |
 
 ## Starting the game
 
@@ -258,7 +258,7 @@
 |---|---|---|---|---|---|
 | Done | The journal (Bestiary) | One book with a bookmark a collection: enemies, locations, curios, relics, events, goods, buildings, characters, traits, items; what is met and what is unknown | `screens/journal-1-portraits.jpg` and 13 more | Accepted (pt 3251, E-0708): Portraits painted as the sample, the mock is the UI guide for every other page. Kept from game to game; each option opened by a Prestige building (FT-149; pt 2996) |  |
 | Done | Opening story | Why the company wants a name | `screens/start-8-opening-story.jpg` | A popup with a picture and a few lines. Accepted (pt 2954, E-0694) |  |
-| In other work | AI credit | How much is left, buying more, and using it |  | In another session (pt 3403); a first try in E-0719; FT-064, to design first |  |
+| In other work | AI credit | How much is left, buying more, and using it |  | In another session (pt 3403); FT-064, to design first |  |
 | Needs none | Loading | What stands on the screen while the game loads |  | Claude's. No more concept art needed (pt 3308) |  |
 | Later | The ending | The Prestige that ends the game |  | FT-039 |  |
 
