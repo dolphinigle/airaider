@@ -224,7 +224,7 @@ A good trigger is **visible**: the unit's card already shows it, a chip or a fac
 |---|---|
 | **Background** (28) | Soldier, Farmer, Hunter, Thief, Sailor, Laborer, Thug, Bandit, Merchant, Entertainer, Cook, Mercenary, Monk, Priest, Apprentice, Smith, Physician, Scholar, Artisan, Officer, Knight, Noble, Assassin, Witch, Wizard, Freed Thrall, Shaman, Courtier |
 | **Personality** (12 pairs, 24 traits) | Brave–Craven, Calm–Wrathful, Humble–Proud, Patient–Reckless, Gregarious–Quiet, Kind–Cruel, Stubborn–Fickle, Zealous–Cynical, Chaste–Lustful, Honest–Deceitful, Temperate–Greedy, Diligent–Lazy |
-| **Body** | 5 axes (Strong–Weak, Tough–Frail, Nimble–Clumsy, Clever–Dim, Handsome–Ugly; Beautiful and Very Handsome/Beautiful/Ugly), Tall, Short, 12 body types (Hunk, Muscular, Beefy, Burly, Chubby, Lean, Mature, Slender, Curvy, Voluptuous, Athletic, Thick), 2 marks (Sharp-eyed, Scarred) |
+| **Body** | 5 axes (Strong–Weak, Tough–Frail, Nimble–Clumsy, Clever–Dim, Handsome–Ugly; Beautiful and Very Handsome/Beautiful/Ugly), Tall, Short, 8 body types for men (Hunk, Muscular, Beefy, Burly, Chubby, Lean, Slender, Mature) and 8 for women (Curvy, Slender, Voluptuous, Thick, Plump, Toned, Muscular, Mature; [body-types.md](body-types.md)), 2 marks (Sharp-eyed, Scarred) |
 | **Mood trait** (4) | Depressive, Pessimist, Optimist, Sanguine |
 | **Race** (9) | northerner, westerner, easterner, southerner, wolfkin, catfolk, elf, dragonkin, orc |
 | **Archetype** (152) | the voice archetypes (sweetheart, gentle giant, workaholic, hot-blooded …) |
