@@ -1,0 +1,146 @@
+[
+{
+"id": "catkin-woman/single-weapon-1",
+"where": "station",
+"work": "Lights a trembling thrall's candle with a fencing lunge",
+"a": "She draws back her flame-tipped rapier while a trembling thrall holds out an unlit candle, grinning slyly.",
+"b": "She lunges and lights the wick with her rapier tip as the thrall leans away, winking.",
+"other": "thrall"
+},
+{
+"id": "catkin-woman/single-weapon-2",
+"where": "out",
+"work": "Halves a smoke bomb with one straight cut",
+"a": "She holds her short sword straight overhead above a round smoke bomb on a stump, expressionless.",
+"b": "She has cut straight down, the bomb lying in halves on the stump, indigo smoke puffing, still expressionless.",
+"other": ""
+},
+{
+"id": "catkin-woman/two-handed-heavy-2",
+"where": "station",
+"work": "Lifts a thrall seated on her slab sword",
+"a": "She holds her slab greatsword flat at knee height, a nervous thrall sitting on the blade, stone-faced.",
+"b": "She raises the flat blade to her chest, the thrall clinging on with dangling feet, still stone-faced.",
+"other": "thrall"
+},
+{
+"id": "dragonkin-man/melee-unorthodox-4",
+"where": "station",
+"work": "Out-lifts a thrall with his prison ball",
+"a": "He holds his iron ball at his hip while a thrall tugs at another on the ground, smirking.",
+"b": "He thrusts his iron ball overhead one-handed while the thrall slumps over the unmoved one, roaring proudly.",
+"other": "thrall"
+},
+{
+"id": "dragonkin-man/two-handed-heavy-1",
+"where": "out",
+"work": "Wrestles his bloodthirsty sword away from a dummy",
+"a": "He digs in his heels as his blue-burning greatsword drags his arms toward a straw dummy, teeth clenched.",
+"b": "He hauls the greatsword back upright against his chest, its blue flames shrinking before the dummy, grimly patient.",
+"other": ""
+},
+{
+"id": "dragonkin-woman/single-weapon-4",
+"where": "station",
+"work": "Gives a thrall her own taste of swamp",
+"a": "She lifts a dripping ladle of swamp mud above a thrall standing in a small tub, scowling.",
+"b": "She tips the ladle and mud slops over the cringing thrall's head in the tub, grumbling crossly.",
+"other": "thrall"
+},
+{
+"id": "easterner-man/polearm-1",
+"where": "out",
+"work": "Raises a full teacup on his spear",
+"a": "He kneels with his crimson spear held low, a full teacup balanced on its crescent blade, solemn.",
+"b": "He raises the spear high from one knee, the teacup still level on the crescent, quietly relieved.",
+"other": ""
+},
+{
+"id": "easterner-man/single-weapon-2",
+"where": "station",
+"work": "Stacks the price on a thrall's head",
+"a": "He pinches a gold coin high above the coin stack on a rigid thrall's head, coldly squinting.",
+"b": "He sets the coin atop the stack while the thrall goes cross-eyed holding still, thinly smiling.",
+"other": "thrall"
+},
+{
+"id": "easterner-man/two-handed-heavy-4",
+"where": "out",
+"work": "Splits a straw dragon head, shouting its name",
+"a": "He heaves his nine-ringed cleaver overhead before a straw dragon head on a post, bellowing boastfully.",
+"b": "He slams the cleaver down through the straw dragon head, copper rings leaping and straw flying, laughing wildly.",
+"other": ""
+},
+{
+"id": "elf-woman/dual-wield-3",
+"where": "out",
+"work": "Hooks and dehorns a wooden demon dummy",
+"a": "She hooks a wooden demon dummy's horn with her hatchet, curved sword cocked behind her shoulder, cold-eyed.",
+"b": "She sweeps the curved sword across and the wooden horn snaps free on her hatchet hook, unimpressed.",
+"other": ""
+},
+{
+"id": "northerner-man/single-weapon-2",
+"where": "out",
+"work": "Polishes a famous sword that shows off",
+"a": "He sits on a stool, hunched over his dim white sword, rubbing it with a rag, grumbling.",
+"b": "He jerks back on the stool, rag lifted, as the sword blazes white across his face, blushing.",
+"other": ""
+},
+{
+"id": "orc-woman/single-weapon-1",
+"where": "station",
+"work": "Has a thrall pump wind into her cape",
+"a": "She crouches with her golden sword low, cape drooping, while a weary thrall pulls open a bellows, eager.",
+"b": "She thrusts the shining sword skyward, cape streaming as the thrall squeezes the bellows, shouting with joy.",
+"other": "thrall"
+},
+{
+"id": "orc-woman/two-handed-graceful-3",
+"where": "out",
+"work": "Sweeps dandelion fluff loose, sparing the stem",
+"a": "She holds her misty black sword behind her shoulder, facing one white dandelion on a mound, shyly focused.",
+"b": "She sweeps the chained blade just above the dandelion, seeds drifting off its unbroken stem, softly smiling.",
+"other": ""
+},
+{
+"id": "orc-woman/weapon-and-shield-3",
+"where": "station",
+"work": "Teases a net-swinging thrall with reflected sunlight",
+"a": "She tilts her mirror shield down, and a thrall swats a butterfly net at the sunspot below, beaming.",
+"b": "She tilts the shield up, and the thrall leaps with the net at the sunspot above, laughing brightly.",
+"other": "thrall"
+},
+{
+"id": "southerner-man/dual-wield-1",
+"where": "out",
+"work": "Splits two hanging gourds while blindfolded",
+"a": "He stands blindfolded between two hanging gourds, green-edged blades crossed at his chest, head tilted, calmly listening.",
+"b": "He flings both blades outward and the two gourds split at once on their strings, perfectly serene.",
+"other": ""
+},
+{
+"id": "southerner-woman/weapon-and-shield-3",
+"where": "out",
+"work": "Trips on her scabbard, still blocks the blow",
+"a": "She wobbles with her scabbard between her ankles as a sparring partner raises a wooden club, panicked.",
+"b": "She throws up her sun-painted shield and stops the sparring partner's club dead, suddenly steady and determined.",
+"other": "sparring partner"
+},
+{
+"id": "westerner-man/polearm-1",
+"where": "station",
+"work": "Makes a thrall hop over his sweeping lance",
+"a": "He holds his azure lance out low to one side while a thrall bends his knees, barking sternly.",
+"b": "He sweeps the lance across at ankle height as the thrall hops over it, chin raised, haughty.",
+"other": "thrall"
+},
+{
+"id": "westerner-woman/two-handed-heavy-1",
+"where": "out",
+"work": "Wakes her sword's runes with one palm",
+"a": "She kneels by her upright greatsword, palm near its planted tip, only the lowest rune glowing amber, serene.",
+"b": "She slides her palm up to the crossguard, every rune blazing and amber light climbing her shoulders, resolute.",
+"other": ""
+}
+]

@@ -82,9 +82,9 @@
   "group": "alchemy",
   "job": "Alchemy (work skill)",
   "id": "alchemy-3",
-  "name": "European lye and tar boiler",
+  "name": "European black-cauldron witch",
   "archetypeFamily": "gruff grump",
-  "twist": "A grumbling European who boils lye and tar and curses every blocked pipe she repairs.",
+  "twist": "A cranky European witch who stirs her black cauldron, curses her crooked broom and grumbles at anyone wanting a potion.",
   "personality": "grumpy, blunt, practical, dependable",
   "expression": "a squinting scowl with one corner of the mouth pulled down",
   "face": "a European face, mature and handsome, with ruddy fair skin, full cheeks, a short broad nose and a firm square jaw; squinting blue eyes under heavy dark brows; dark brown hair in a short bushy tail with a rough fringe pushed aside",
@@ -92,26 +92,26 @@
   "bodyText": "heavy-set and soft, with a round belly, broad hips and thighs, strong thick forearms and ruddy fair skin",
   "mark": "",
   "heightCm": 172,
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "tight work jacket and breeches",
-  "clothes": "a tight black tarred-canvas jacket buttoned to the neck and straining at its horn buttons, sleeves pushed to the elbow, a thick brick-red leather belt, black breeches with lye-yellow and brick patches, a lye-yellow neckerchief and heavy black boots",
+  "clothingFamily": "costume",
+  "clothingSubtype": "witch, laced bodice and patched skirt with a pointed hat",
+  "clothes": "a floppy soot-black pointed hat with a bent tip and a mustard band, a tight black laced bodice straining over a mustard linen blouse with the sleeves pushed above her thick forearms, a full plum wool skirt to the ankle with black patches, a scorched leather apron with deep pockets, striped mustard stockings and heavy buckled shoes",
   "palette": [
    [
-    "tar",
-    "#2d2926"
+    "soot black",
+    "#2a2628"
    ],
    [
-    "lye yellow",
-    "#d8c56a"
+    "mustard",
+    "#d9b23c"
    ],
    [
-    "brick",
-    "#a4513b"
+    "plum",
+    "#6d2f5e"
    ]
   ],
-  "kit": "a squat copper cauldron of tar and a thick wooden stirring pole, with an iron pipe wrench in her belt",
-  "variant": "cauldron and stirring pole",
-  "work": "alchemy: boils lye for soap and tar for sealing in the alchemy workshop",
+  "kit": "a squat black iron cauldron of bubbling green brew with a long wooden ladle, a crooked twig broom, and a fat black cat",
+  "variant": "black cauldron and crooked broom",
+  "work": "Alchemy: brews potions, salves and lye soap in her cauldron in the alchemy workshop",
   "heritage": "european",
   "skin": "fair",
   "dress": "western"

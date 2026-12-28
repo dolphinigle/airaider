@@ -76,9 +76,9 @@
   "group": "dual-wield",
   "job": "Dual wield (Melee fighting style)",
   "id": "dual-wield-3",
-  "name": "Elf hatchet-and-sword fighter",
+  "name": "Elf horn-crowned demon hunter",
   "archetypeFamily": "ruthless pragmatist",
-  "twist": "A hard-eyed elf fighter who uses hatchet and short sword and never wastes a movement.",
+  "twist": "A hard, half-damned elf demon hunter who wears her victims' horns and wastes neither movement nor mercy on their kind.",
   "personality": "ruthless, practical, blunt, disciplined",
   "expression": "a flat, measuring stare with a closed mouth",
   "face": "an adult elf face with dusky brown-grey skin and pointed ears, a strong straight nose, a firm square jaw and full unsmiling lips; black hair cropped close to the neck with a short side-swept fringe; flat grey eyes under heavy straight brows",
@@ -87,24 +87,24 @@
   "mark": "",
   "heightCm": 174,
   "clothingFamily": "skintight",
-  "clothingSubtype": "plain hide bodysuit under a cropped half coat",
-  "clothes": "a plain slate bodysuit of thick matte hide, skin-close from its high neck to the ankles, with flat seams and no trim, under a cut-down dull-olive canvas half coat that ends at the ribs, with a square stand collar, the right sleeve cut away at the shoulder and the front held shut by one broad iron-red strap across the chest; a low iron-red weapon belt with two empty loops, flat slate ankle boots",
+  "clothingSubtype": "laced hide bodysuit with horn trophies",
+  "clothes": "a charcoal leather browband set with two short bone-pale demon horns, a skin-close charcoal hide bodysuit with a high neck and laced sides, a heavy left shoulder guard built from curved demon horns, a dark crimson half-skirt hanging behind from a broad belt, bone-plated forearm guards and flat, knee-high charcoal boots",
   "palette": [
    [
-    "slate",
-    "#4d545e"
+    "charcoal hide",
+    "#35343a"
    ],
    [
-    "dull olive",
-    "#7a7850"
+    "demon crimson",
+    "#8a1f3f"
    ],
    [
-    "iron red",
-    "#7f2f25"
+    "horn bone",
+    "#ddd0b0"
    ]
   ],
-  "kit": "a plain straight short sword and a one-handed hatchet with a hooked back, both with iron-red leather grips",
-  "variant": "short sword and hatchet",
+  "kit": "a short, forward-curved sword and a hook-backed hatchet, both of dark steel with demon-horn grips and dull crimson glowing edges",
+  "variant": "curved short sword and hooked hatchet",
   "work": "Smithing: grinds, rivets and repairs the company's blades in the armoury"
  },
  {

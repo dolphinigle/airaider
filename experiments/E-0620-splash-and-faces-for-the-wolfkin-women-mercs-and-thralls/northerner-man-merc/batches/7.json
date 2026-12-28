@@ -381,22 +381,23 @@
  },
  {
   "id": "smithing-2",
-  "plan": "Hugging a great bell to hush it",
-  "kind": "attitude",
-  "shape": "lean",
-  "low": false,
-  "eyes": "viewer",
-  "pose": "He hugs a great bronze bell to hush its ringing, his cheek resting against it, smiling softly, his kind eyes on the viewer",
-  "place": "At a rosy dawn, in an open stone bell tower above misty fields.",
-  "out": "an olive linen shirt closed to the neck with cream embroidery, sleeves rolled to the elbow, a bronze-brown leather apron, cream linen trousers, tall brown boots",
-  "kit": "a great polished bronze bell and small hand bells",
-  "look": "fair skin, warm pink cheeks, wide round face, broad soft nose, close-cropped dark ash hair, full round dark ash beard, gentle brown-green eyes",
+  "plan": "Huge hands coaxing one tiny lock spring",
+  "kind": "quiet",
+  "shape": "sit",
+  "low": true,
+  "eyes": "away",
+  "pose": "He sits hunched over an open iron padlock in his huge hands, delicately filing its tiny works, smiling softly, eyes on his work.",
+  "place": "On a snowy morning, by a small sunlit window in a timber locksmith's workshop.",
+  "out": "an olive linen shirt straining over his arms and round belly, sleeves rolled to the elbow, cream collar embroidery, snug iron-grey wool waistcoat buttoned across the belly, wide brown belt with iron key ring and small tool loops, iron-grey trousers, tall brown boots",
+  "kit": "an open iron padlock, a slim file, a key ring",
+  "look": "a Slavic man, fair skin, warm pink cheeks, close-cropped dark ash hair, full round dark ash beard, gentle brown-green eyes, thick straight brows",
   "faces": [
-   "lowered lashes, listening quietly",
-   "a soft, closed-mouth, rosy smile",
-   "a grave, steady frown, lips firm",
-   "a flinch, shoulders hunched up"
-  ]
+   "kind, lowered, patient eyes",
+   "round cheeks bunched, beard smiling",
+   "a sad, heavy-browed frown",
+   "pink cheeks, a small round mouth"
+  ],
+  "ears": ""
  },
  {
   "id": "tailoring-1",

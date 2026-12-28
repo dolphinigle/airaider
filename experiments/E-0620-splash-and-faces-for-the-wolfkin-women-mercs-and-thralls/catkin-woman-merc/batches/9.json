@@ -153,22 +153,23 @@
  },
  {
   "id": "single-weapon-1",
-  "plan": "One flick, three belts cut, breeches falling",
+  "plan": "Laughing rapier lunge with a flame in hand",
   "kind": "movement",
-  "shape": "side swing",
+  "shape": "thrust",
   "low": false,
   "eyes": "viewer",
-  "pose": "She slashes through three brigands' belts with one flick of her rapier, buckles flying, laughing, her face turned to the viewer, eyes on the viewer.",
-  "place": "On a sunny morning, in the cobbled yard of a coaching inn.",
-  "out": "a loose ruffle-white shirt with full sleeves, open in a deep neckline and slipping off one shoulder, a laced sea-teal waist cincher, dark teal breeches, a mustard sash, high brown cuffed boots",
-  "kit": "a slim rapier with a swept gold hilt, teal scabbard",
-  "look": "sun-tanned skin, long loose dark caramel waves, sea-green slit-pupil eyes, ginger cat ears through a wide teal hat with a mustard feather, gold hoop",
+  "pose": "She lunges with her rapier while a bright flame leaps from her other hand, laughing wide, her face turned to the viewer, eyes on the viewer.",
+  "place": "On a warm evening, in a lantern-lit inn courtyard with wooden balconies.",
+  "out": "a wide teal hat with a mustard feather, a crimson short cape, a sleeveless crimson tailcoat over a loose white ruffled shirt with full sleeves, a laced crimson waist cincher, fitted white breeches, one teal glove and high crimson boots",
+  "kit": "a slim gold-hilted rapier, a small flame and green healing light",
+  "look": "sun-tanned skin, long dark caramel hair in loose waves down her back, ginger cat ears, a gold hoop in one, sea-green slit-pupilled eyes, one small fang",
   "faces": [
-   "one eyebrow raised, amused",
-   "a wide, laughing fanged grin",
-   "a dangerous, toothy smile",
-   "a delighted, hooting gasp"
-  ]
+   "one brow up, scheming eyes",
+   "a wide, one-fanged laugh",
+   "ears flat, a sharp hiss",
+   "ears straight up, pupils huge"
+  ],
+  "ears": ""
  },
  {
   "id": "spirit-unorthodox-2",

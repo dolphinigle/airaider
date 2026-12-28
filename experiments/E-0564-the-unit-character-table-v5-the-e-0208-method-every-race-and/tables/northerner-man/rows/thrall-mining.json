@@ -152,9 +152,9 @@
   "group": "thrall-mining",
   "job": "Mining (top skill of a thrall)",
   "id": "thrall-mining-4",
-  "name": "Slavic lamp-keeper thrall",
+  "name": "Slavic quarryman thrall",
   "archetypeFamily": "innocent sweetheart",
-  "twist": "A sweet Slavic lamp keeper who lights the tunnels and cares about every miner's safety.",
+  "twist": "A sweet Slavic quarryman who checks every rope twice and cares about each worker's safety.",
   "personality": "sweet, caring, loyal, attentive",
   "expression": "a soft, open smile",
   "face": "a good-looking adult Slavic face, fair rosy skin, high wide cheekbones, a straight nose with a rounded tip, a firm clean-shaven jaw, fluffy white-blond hair in a bowl cut, round grey-blue eyes with pale lashes",
@@ -165,35 +165,35 @@
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a soft tarnished gold-grey linen tunic laced snug down the back and close over the chest and waist, short frayed sleeves, lamp-smoke-dark cloth wraps on both forearms, snug pale-wheat hose patched at the knees in dark grey, soft dark cloth shoes",
+  "clothes": "a snug, faded cornflower-blue linen shirt with the sleeves torn off at the shoulder, white with stone dust and tight over the chest and waist, a coil of thick hemp rope worn slantwise across the body, chalk-white cloth wraps round both palms, close limestone-grey breeches with doubled knees, sturdy rawhide ankle boots",
   "palette": [
    [
-    "tarnished gold-grey",
-    "#a89a6d"
+    "cornflower blue",
+    "#7893bd"
    ],
    [
-    "lamp smoke",
-    "#4f4a47"
+    "limestone",
+    "#cfcbc0"
    ],
    [
-    "pale wheat",
-    "#dccd9f"
+    "hemp",
+    "#a88a5c"
    ]
   ],
-  "kit": "an iron carrying hoop hung with four small clay oil lamps",
-  "variant": "oil-lamp hoop",
-  "work": "Mining: lights the galleries and gathers loose gems by lamplight",
+  "kit": "a heavy square-headed stone hammer and a few iron splitting wedges on a loop at the belt",
+  "variant": "stone hammer and wedges",
+  "work": "Mining: splits stone blocks with hammer and wedges and ropes them safely for hauling",
   "heritage": "slavic",
   "skin": "fair",
   "dress": "northern",
   "bodyHair": "none",
   "disposition": "Devoted",
-  "before": "A lamp keeper at a salt mine",
+  "before": "A quarryman who cut limestone for town walls",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "very light",
   "restraint": "A thin cord is tied round his left wrist with a small blank wooden tag hanging from it.",
-  "jobPiece": "oil lamps on a hoop",
+  "jobPiece": "a heavy stone hammer",
   "keepsake": ""
  },
  {

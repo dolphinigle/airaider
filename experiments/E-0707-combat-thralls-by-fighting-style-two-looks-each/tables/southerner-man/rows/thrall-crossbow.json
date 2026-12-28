@@ -4,9 +4,9 @@
   "group": "thrall-crossbow",
   "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-crossbow-2",
-  "name": "Island reef-fisherman thrall",
+  "name": "Island monster-hunter thrall",
   "archetypeFamily": "jaded cynic",
-  "twist": "Tired of hoping, an Island reef fisherman shrugs at victory and defeat and simply shoots straight.",
+  "twist": "A weary Island monster hunter who shrugs at sea serpents and glory alike and lets his huge crossbow answer.",
   "personality": "weary, cynical, dry, steady, resigned",
   "expression": "a tired, flat look with one corner of the mouth pulled down",
   "face": "a Polynesian islander face, weathered tanned skin, shoulder-length dark hair streaked with grey in a low tail, dark stubble, weary sea-green eyes with fine creases, heavy straight brows, a wide strong nose, a heavy square jaw",
@@ -17,34 +17,34 @@
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "an old sail-cream sailcloth with broad faded-blue stripes, draped from his left shoulder as a long loose gown to the shins, the right shoulder bare, one square tar-black patch at the hip, a salt-stiff frayed hem, tied at the waist with tarred black cord, bare feet",
+  "clothes": "a long ragged tunic of sail-cream sackcloth to the shins, slung from the left shoulder with the right shoulder bare, its hem frayed and salt-stiff; over the left shoulder a heavy trophy cloak of torn kelp-green sea-serpent hide, its edge hung with long ivory serpent teeth; a tarred rope belt holding three stoppered potion bottles; bare feet",
   "palette": [
    [
-    "sail cream",
-    "#d8cfb6"
+    "kelp green",
+    "#4A6350"
    ],
    [
-    "faded stripe blue",
-    "#6b8aa5"
+    "sail cream",
+    "#D8CFB6"
    ],
    [
     "tar black",
-    "#35302d"
+    "#35302D"
    ]
   ],
-  "kit": "a heavy driftwood-stocked fishing crossbow with a wooden bow and a bundle of long barbed bolts",
-  "variant": "wooden fishing crossbow",
+  "kit": "a huge, heavy monster-hunting crossbow with thick bow arms of pale sea-beast rib, and a bundle of long barbed bolts",
+  "variant": "giant rib-armed crossbow",
   "heritage": "beach",
   "skin": "tanned",
   "dress": "southern",
   "disposition": "Resigned",
-  "before": "A reef fisherman who lost his boat to debt",
+  "before": "A monster hunter who lost his ship to debt",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "heavy",
   "restraint": "A heavy riveted dark iron collar, with one chain running down from it to a rough iron cuff on his left wrist and a second chain running down to a matching cuff on his right wrist.",
-  "jobPiece": "wooden fishing crossbow",
+  "jobPiece": "huge monster-hunting crossbow",
   "keepsake": "",
-  "work": "Marksman: spears swinging wooden fish with barbed bolts, one after another, without cheering"
+  "work": "Marksman: puts one heavy bolt after another through a swinging wooden sea serpent, without cheering"
  }
 ]

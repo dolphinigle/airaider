@@ -4,9 +4,9 @@
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-1",
-  "name": "European bell-trained cell attendant",
+  "name": "European whistle-trained cell attendant",
   "archetypeFamily": "brainwashed",
-  "twist": "A calm European cell attendant, conditioned long ago, who smiles softly and obeys every bell.",
+  "twist": "A calm European cell attendant, conditioned long ago, who smiles softly and obeys every whistle.",
   "personality": "calm, obedient, soft-spoken, unshakeable",
   "expression": "a soft, empty smile and an unblinking gaze",
   "face": "a handsome European face with very fair skin, a straight narrow nose, high even cheekbones and full pale lips; honey-brown hair in a smooth centre parting, curving to the cheekbones; wide, blank light-blue eyes under level brows; clean-shaven",
@@ -32,9 +32,9 @@
     "#4a3d55"
    ]
   ],
-  "kit": "a small polished brass handbell and a brass ring of cell keys",
-  "variant": "handbell and keys",
-  "work": "Intimidation: thrall master's attendant, drilling captives to rise, eat and sleep by the bell",
+  "kit": "a polished silver whistle and a brass ring of cell keys",
+  "variant": "whistle and keys",
+  "work": "Intimidation: thrall master's attendant, drilling captives to rise, eat and sleep by the whistle",
   "heritage": "european",
   "skin": "very fair",
   "dress": "western"
@@ -165,9 +165,9 @@
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-5",
-  "name": "European impeccable prison warden",
+  "name": "European courteous inquisitor",
   "archetypeFamily": "gentleman",
-  "twist": "A perfectly polite European warden whose quiet disappointment is feared more than any threat.",
+  "twist": "A perfectly polite European inquisitor in red gloves who opens his heavy book, apologises for the hour and shows no mercy.",
   "personality": "courteous, composed, exacting, dignified",
   "expression": "a polite, faintly disappointed look with one lifted brow",
   "face": "a distinguished European face with fair skin, a long elegant nose, sharp cheekbones and fine lines beside the eyes and mouth; silver hair in smooth, elegant waves swept back from the brow, a thin silver moustache; cool, clear blue eyes",
@@ -176,25 +176,25 @@
   "mark": "",
   "heightCm": 182,
   "bulge": "none",
-  "clothingFamily": "military",
-  "clothingSubtype": "fitted officer's tailcoat",
-  "clothes": "an immaculate mulberry-black officer's tailcoat cut close at the waist, with champagne piping and slim epaulettes, a buttoned champagne silk waistcoat, a neatly folded sea-glass cravat, white gloves, straight mulberry-black trousers, mirror-polished black boots",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "inquisitor's long buttoned coat with shoulder cape",
+  "clothes": "an immaculate long black inquisitor's coat, buttoned from its stiff standing collar to the trim waist with a close row of silver buttons and falling straight to the ankles, a short black shoulder cape lined in deep red, a heavy silver chain of office with a plain round medallion, spotless blood-red leather gloves and mirror-polished black boots",
   "palette": [
    [
-    "mulberry black",
-    "#3a1d33"
+    "inquisitor black",
+    "#17161a"
    ],
    [
-    "champagne",
-    "#ead9b0"
+    "glove red",
+    "#a81c28"
    ],
    [
-    "sea glass",
-    "#8cc4b4"
+    "chain silver",
+    "#b4b8bf"
    ]
   ],
-  "kit": "a slim black walking cane with a plain rounded silver top",
-  "variant": "silver-topped cane",
+  "kit": "a heavy black leather book with iron corners, a silver clasp and a blank cover, and a slim silver-topped cane",
+  "variant": "iron-cornered book of judgement",
   "work": "Intimidation: thrall master, correcting captives with calm interviews and strict inspections",
   "heritage": "european",
   "skin": "fair",

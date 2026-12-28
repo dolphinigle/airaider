@@ -65,7 +65,7 @@
   "eyes": "viewer",
   "pose": "She rushes forward, foxglove stem levelled like a lance, as tiny fairies drag her by the sleeves, blushing bravely, eyes on the viewer.",
   "place": "On a dewy spring morning, in a flower garden between tall clipped hedges.",
-  "out": "a foxglove-pink dress with a fitted boned bodice, bare shoulders, loose cream sleeves, a bell skirt of pink petals over a cream underskirt to the knee, green leaf sash, green laced shoes",
+  "out": "a foxglove-pink dress with a fitted boned bodice, bare shoulders, loose cream sleeves, a flared skirt of pink petals over a cream underskirt to the knee, green leaf sash, green laced shoes",
   "kit": "a tall glowing foxglove stem full of tiny winged fairies",
   "look": "pale skin, warm blush, long loose honey-brown hair to the waist with small white and pink flowers, shy soft blue eyes",
   "faces": [
@@ -229,22 +229,23 @@
  },
  {
   "id": "alchemy-3",
-  "plan": "wrestling a burst pipe as tar sprays",
+  "plan": "Scowling witch stirring her cauldron as it boils over",
   "kind": "movement",
   "shape": "work with the hands",
   "low": false,
   "eyes": "viewer",
-  "pose": "She wrenches hard on a bursting pipe as steam and black tar spray out, cursing, her squinting scowl turned on the viewer.",
-  "place": "On a grey morning, in a brick boiling cellar crossed by copper pipes.",
-  "out": "a tight black tarred-canvas jacket buttoned to the neck, sleeves pushed to the elbow, thick brick-red leather belt, black breeches with yellow and brick patches, lye-yellow neckerchief, heavy black boots",
-  "kit": "an iron pipe wrench and a squat copper tar cauldron",
-  "look": "ruddy fair skin, full cheeks, dark brown hair in a short bushy tail with a rough fringe, squinting blue eyes, heavy dark brows",
+  "pose": "She heaves the long ladle round her black cauldron as green brew surges over the rim, scowling, her squinting eyes on the viewer.",
+  "place": "At night, inside a crooked timber cottage hung with dried herbs.",
+  "out": "a floppy black pointed hat with a mustard band, a black laced bodice over a mustard linen blouse, a full plum wool ankle skirt with black patches, a scorched leather apron, striped mustard stockings and buckled shoes",
+  "kit": "a black cauldron, a long ladle, a crooked broom, a fat black cat",
+  "look": "ruddy fair skin, dark brown hair in a short bushy tail with a rough fringe pushed aside, squinting blue eyes, heavy dark brows",
   "faces": [
-   "nose wrinkled at a bad smell",
-   "scowl unchanged, eyes twinkling",
-   "muttering sideways, one eye bulging",
-   "tar-spattered, blinking, lips sealed tight"
-  ]
+   "a squinting, sour scowl",
+   "a grudging, lopsided smirk",
+   "puffed red cheeks, brows crashing",
+   "jaw dropped, squint popped open"
+  ],
+  "ears": ""
  },
  {
   "id": "artistry-2",

@@ -4,9 +4,9 @@
   "group": "thrall-dark",
   "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-dark-1",
-  "name": "Catkin chimney-sweep thrall",
+  "name": "Catkin potion-witch thrall",
   "archetypeFamily": "onee-san",
-  "twist": "A mellow, teasing catkin chimney sweep who enjoys her easier life here and spoils the nervous fighters.",
+  "twist": "A mellow, teasing catkin witch with a crooked broom and a black shadow cat who spoils the nervous fighters with sweet potions.",
   "personality": "mellow, teasing, generous, contented",
   "expression": "a lazy, knowing smile with warm half-lidded eyes",
   "face": "a mature, beautiful adult face with olive skin, high cheekbones, a long, elegant nose and wide, full lips; ash-silver hair in a loose low bun with falling strands; silver cat ears with black tips; plum eyes with slit pupils under dark arched brows",
@@ -16,32 +16,32 @@
   "heightCm": 175,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a soot-streaked dove-blue sackcloth wrap blouse worn off both shoulders, its deep neckline crossed over a firm lining, with loose sleeves ragged at the elbow; a wide brick-red waist cloth; a full soot-black skirt with a torn hem, tucked up at one side to mid-thigh over a darned brick-red stocking; flat black cloth shoes",
+  "clothes": "a soft, patched pointed hat of soot-black felt with a drooping tip, worn far back so both cat ears stand clear in front of its brim; a faded plum sackcloth wrap blouse off both shoulders, its deep neckline crossed over a firm lining, with loose ragged sleeves; a honey-yellow waist cloth hung with small round potion bottles; a full, torn soot-black skirt to the ankles; flat black cloth shoes",
   "palette": [
    [
-    "dove blue",
-    "#8197a8"
+    "faded plum",
+    "#74506F"
    ],
    [
     "soot black",
-    "#29272a"
+    "#29272A"
    ],
    [
-    "brick",
-    "#9a5440"
+    "honey yellow",
+    "#C79A4A"
    ]
   ],
-  "kit": "a round, stiff-bristled chimney sweep's brush on a short wooden handle, trailing soft soot-black shadow",
-  "variant": "shadow sweep's brush",
+  "kit": "a crooked witch's broom with rough twigs trailing soft black shadow, and a slender black cat made of the same shadow",
+  "variant": "crooked shadow broom",
   "disposition": "Content in slavery",
-  "before": "A chimney sweep who worked a city's rich quarter",
+  "before": "A witch who sold sweet potions in a city",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "round chimney sweep's brush",
+  "jobPiece": "crooked witch's broom",
   "keepsake": "",
-  "work": "Mage: sweeps lingering curses out of old enchanted objects with her shadow brush"
+  "work": "Mage: sweeps lingering curses out of old enchanted objects with her crooked shadow broom"
  },
  {
   "kind": "thrall",

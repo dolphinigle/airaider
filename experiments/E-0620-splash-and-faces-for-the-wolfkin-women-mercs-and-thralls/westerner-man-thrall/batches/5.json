@@ -61,23 +61,24 @@
  },
  {
   "id": "thrall-athletics-5",
-  "plan": "Hoisted off his feet by his own timber, unimpressed",
+  "plan": "Grumbling up the ramp with the heaviest block",
   "kind": "movement",
-  "shape": "leap",
+  "shape": "haul or carry",
   "low": false,
   "eyes": "viewer",
-  "pose": "He dangles high off the ground from his hauling rope as the heavier timber drops past, his weary, sceptical face turned to the viewer",
-  "place": "On a windy grey noon, in a timber yard where captives work under guard.",
-  "out": "a thick bronze-brown blanket tunic to the knee with a deep slumped cowl, wide sleeves pushed to the elbows, dusty-cream hem patches, a dusty-cream cloth belt, baggy soot-grey trousers, cloth-wrapped feet",
-  "res": "coarse rope round both wrists with a short slack length between and a loose lead, and a knotted rawhide cord collar",
-  "kit": "a thick hemp hauling rope running over a pulley",
-  "look": "ruddy fair skin, shaggy jaw-length black hair streaked grey, heavy black-grey beard, deep-set brown-green eyes, thick brows, broad nose",
+  "pose": "He trudges up a steep timber ramp bent under a huge roped stone block, grumbling with a sceptical frown, eyes on the viewer",
+  "place": "On a hot, dusty afternoon, in a work yard below a half-built tower.",
+  "out": "a thick bronze-brown blanket tunic to the knee, white with stone dust, a slumped cowl collar, quilted sacking shoulder pads, sleeves pushed up, a chalk-coloured cloth belt under his round belly, baggy soot-grey trousers, cloth-wrapped feet",
+  "res": "coarse rope round both wrists with short slack and a loose lead, and a knotted rawhide cord collar",
+  "kit": "a huge pale stone block in a rope sling",
+  "look": "fair, ruddy skin, shaggy jaw-length black hair streaked with grey, a heavy black-grey beard, thick brows, deep-set brown-green eyes",
   "faces": [
    "tired frown, one brow raised",
-   "grudging smirk buried in beard",
-   "thick brows crashing down, growling",
-   "both brows up, mouth agape"
-  ]
+   "grunt, smile hidden in beard",
+   "red face, beard jutting, bellowing",
+   "both brows up, mouth hanging"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-cooking-5",

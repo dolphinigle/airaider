@@ -51,9 +51,9 @@
   "group": "thrall-fae",
   "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-fae-2",
-  "name": "Japanese firefly rice-farmer thrall",
+  "name": "Japanese firefly-shrine maiden thrall",
   "archetypeFamily": "dojikko / anxious klutz",
-  "twist": "A timid Japanese rice farmer who jumps at loud noises while her firefly fairies stand guard.",
+  "twist": "A clumsy Japanese shrine maiden who trips on her red skirts and drops her charms while firefly fairies stand guard.",
   "personality": "timid, clumsy, kind, hard-working",
   "expression": "a worried, wide-eyed look with a nervous half smile",
   "face": "a Japanese face, a grown woman's, light tan skin with freckles across the nose and cheeks, a soft heart shape with a defined chin, a short rounded nose and full lips, round blue-violet eyes, warm brown hair in two short uneven braids",
@@ -63,34 +63,34 @@
   "heightCm": 157,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a baggy hip-length farm tunic of rice-straw-coloured hemp, crossed high at the collar, with wide loose sleeves and large dull-olive patches, tied with a faded evening-blue cloth belt, over loose hemp trousers gathered below the knee with a frayed edge, flat straw sandals",
+  "clothes": "a sleeveless cream hemp wrap top, crossed over the bust and patched in dull olive, leaving her freckled shoulders bare, with separate wide cream sleeves tied on above the elbows by red cord, one slipping down; an overlong brick-red pleated skirt, ragged at the hem and hitched up unevenly on one side to show her calf, flat straw sandals",
   "palette": [
    [
-    "rice straw",
-    "#d9c890"
+    "hemp cream",
+    "#e0d2ac"
    ],
    [
-    "dull olive",
-    "#75743f"
+    "brick red",
+    "#a23d3a"
    ],
    [
-    "evening blue",
-    "#46587c"
+    "firefly green",
+    "#b4c94e"
    ]
   ],
-  "kit": "a round woven reed cage with a carrying loop, holding thumb-sized firefly fairies that glow yellow-green",
-  "variant": "firefly cage",
-  "work": "Priest: lights the prayer lanterns one by one with her firefly fairies",
+  "kit": "a loop of straw rope strung with folded white paper charms, guarded by four thumb-sized firefly fairies glowing yellow-green",
+  "variant": "firefly fairies, paper charms",
+  "work": "Priest: folds paper prayer charms while her firefly fairies hang them along the shrine's rafters",
   "heritage": "japanese",
   "skin": "light tan",
   "dress": "eastern",
   "disposition": "Fearful",
-  "before": "A rice farmer from a valley of fireflies",
+  "before": "A shrine maiden in a valley of fireflies",
   "clothesKind": "rags",
-  "ragsCut": "covered",
+  "ragsCut": "open",
   "restraintWeight": "light",
   "restraint": "A rough hide cuff tied with cord sits round each ankle, the two not joined.",
-  "jobPiece": "a reed cage of firefly fairies",
+  "jobPiece": "a straw rope of folded paper charms",
   "keepsake": ""
  }
 ]

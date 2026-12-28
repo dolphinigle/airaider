@@ -82,23 +82,24 @@
  },
  {
   "id": "thrall-dark-1",
-  "plan": "Giant shadow beasts leap across his dungeon cell",
+  "plan": "Theatrical wine pour behind his back, tiger prowling",
   "kind": "movement",
-  "shape": "cast",
+  "shape": "turn",
   "low": false,
   "eyes": "viewer",
-  "pose": "He sweeps both wide sleeves apart, a shadow tiger and crane leaping from his hands, smiling slyly, his eyes on the viewer.",
-  "place": "At midnight, in a bare stone dungeon cell lit by one candle.",
-  "out": "a faded, battered black-crimson stage robe to the shins, stiff high collar, large oval opening baring the chest, wide crimson-lined sleeves, left one torn, worn amber cloud embroidery, flat crimson sash with a thin bamboo puppet rod, slim black trousers, scuffed cloth boots",
-  "res": "a narrow dark iron cuff on each wrist, the two separate with no chain between them",
-  "kit": "flat shadow-play tiger and crane with cut-out patterns",
-  "look": "fair skin, black hair with crimson ends, long on one side and short on the other, dark red-brown eyes lined in black stage paint",
+  "pose": "He spins, pouring a long arc of wine behind his back into a guard's cup, shadow tiger prowling, smiling slyly, eyes on the viewer",
+  "place": "At night, in a smoky prison guardroom with rough tables and keys on hooks.",
+  "out": "a faded peacock-green brocade robe open to the waist over his bare chest and abs, wide sleeves tied back with persimmon cord, a persimmon sash with towel and brass key, a short ink-black apron, slim ink-black trousers, black cloth shoes",
+  "res": "a narrow dark iron cuff on each wrist, separate, with no chain between them",
+  "kit": "a long-spouted copper wine kettle",
+  "look": "fair skin, black hair with crimson ends, long on one side and cut short on the other, dark red-brown eyes lined in black paint",
   "faces": [
-   "one brow high, sly smile",
-   "head thrown back, dazzling stage laugh",
-   "chin raised, icy painted glare",
-   "grand gasp, painted eyes enormous"
-  ]
+   "sly smile, one brow high",
+   "dazzling stage grin, chin tossed",
+   "painted eyes flash, lip curls",
+   "grand gasp, both brows flying"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-draconic-1",
@@ -142,23 +143,24 @@
  },
  {
   "id": "thrall-fae-1",
-  "plan": "Enjoying the empty stocks' courtyard as if it were a garden",
+  "plan": "His flying sword splits the firewood while he meditates",
   "kind": "quiet",
   "shape": "sit",
   "low": true,
-  "eyes": "viewer",
-  "pose": "He sits on a mossy stone beside empty, open stocks, fairies circling his staff, smiling peacefully, his half-closed eyes on the viewer.",
-  "place": "On a misty morning, at the punishment stocks in a mossy stone courtyard.",
-  "out": "a worn moss-green wool blanket wrapped as a long gown falling to the ankles, wooden pin at the left shoulder, over a faded pine-brown hemp robe crossed closed at the chest, long wide sleeves, mushroom-beige elbow patches, flat straw sandals",
+  "eyes": "away",
+  "pose": "He sits in meditation while glowing pine spirits fly his sword through a great pile of firewood, smiling peacefully, half-closed eyes lowered",
+  "place": "On a misty spring morning, under a crooked old pine in a walled prison yard.",
+  "out": "a broad-brimmed sheer black horsehair hat tied under the chin, a long wide-sleeved undyed white hemp robe crossed at the chest, a narrow pine-green cord, pine-green elbow patches, loose white trousers, flat straw sandals",
   "res": "",
-  "kit": "a gnarled pine staff, three small glowing mushroom-capped fairies",
-  "look": "fair, finely lined skin, long silver hair in a loose low knot, short soft silver beard, calm single-lidded sage-green eyes",
+  "kit": "an old straight sword flown by three green spirits",
+  "look": "fair, finely lined skin, long silver hair in a loose low knot, a soft, short silver beard, calm single-lidded sage-green eyes",
   "faces": [
-   "half-closed eyes, faint smile",
-   "eyes shut, warm crinkled smile",
-   "eyes fully open, smile gone",
-   "one eye opens, brows lifted"
-  ]
+   "faint smile, eyes half closed",
+   "eyes shut, beard lifts gently",
+   "smile fades, sage eyes open",
+   "blinks once, then chuckles"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-faith-1",
@@ -342,23 +344,24 @@
  },
  {
   "id": "thrall-two-handed-heavy-2",
-  "plan": "Handing the overseer the mattock: your turn to dig",
-  "kind": "attitude",
-  "shape": "thrust",
+  "plan": "One swing of the shogun's club bursts a shield line",
+  "kind": "movement",
+  "shape": "side swing",
   "low": false,
-  "eyes": "viewer",
-  "pose": "He thrusts his huge mattock toward the viewer, handle first, demanding they dig too, jaw set, his hard eyes on the viewer.",
-  "place": "In grey morning drizzle, in a flooded ditch with a muddy, grinning chain gang.",
-  "out": "a worn, faded clay-red hemp work coat to the calves, sleeves rolled above the elbow, frayed hem, open over bare chest and abs, short worn-white sackcloth trousers above the knee, reed-green patch and cord, bare shins and feet",
-  "res": "a rough dark iron cuff on each wrist joined by a long heavy chain, and a plain collar of twisted rawhide cord",
-  "kit": "a huge iron mattock with a worn ash-wood haft",
-  "look": "sun-browned light tan skin, short side-parted dark bronze hair, short full beard, bright olive-green single-lidded eyes, thick straight brows",
+  "eyes": "away",
+  "pose": "He swings his huge studded club sideways through a line of bursting shields, chain whipping, jaw set, his eyes on the enemy",
+  "place": "On a windy autumn afternoon, in the hold's walled training yard, thralls cheering.",
+  "out": "a black lacquered helmet with two short gilded horns, a chipped black lacquered cuirass laced in crimson, closed armour shut over chest and belly, one great square left shoulder guard, bare arms, baggy crimson trousers, straw sandals",
+  "res": "a rough dark iron cuff on each wrist joined by a long heavy chain, and a plain twisted rawhide collar",
+  "kit": "a huge iron-studded war club, an iron fan in his belt",
+  "look": "sun-browned light tan skin, short side-parted dark bronze hair, short full dark bronze beard, bright olive-green eyes, thick straight brows",
   "faces": [
-   "level glare, jaw set",
-   "grudging smirk, chin still up",
-   "shouting, brows one hard line",
-   "scowl breaks, mouth hangs open"
-  ]
+   "hard level glare, set jaw",
+   "one-sided sneer inside the beard",
+   "bellowing order, brows crashing down",
+   "olive eyes wide, jaw still locked"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-unarmed-2",

@@ -4,9 +4,9 @@
   "group": "thrall-spirit-unorthodox",
   "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-spirit-unorthodox-2",
-  "name": "Elf crypt-keeper thrall",
+  "name": "Elf bone-hand butcher thrall",
   "archetypeFamily": "old hand",
-  "twist": "A seasoned elf crypt keeper who commands floating bone hands and guides nervous fighters with dry patience.",
+  "twist": "A seasoned elf butcher who commands a pair of floating bone hands and guides nervous fighters with dry patience.",
   "personality": "seasoned, patient, dry, composed, kindly",
   "expression": "one brow slightly raised and a knowing, closed-lipped half smile",
   "face": "an elegant, mature adult elf face with pointed ears, fair skin, sculpted cheekbones, fine lines at the eyes, a long, high-bridged nose and full muted-plum lips; knowing dark-green eyes under high steel-grey brows; steel-silver hair in a high rolled bun with loose tendrils",
@@ -15,32 +15,32 @@
   "mark": "",
   "heightCm": 176,
   "clothingFamily": "revealing",
-  "clothingSubtype": "mourning coat-dress with a chest opening",
-  "clothes": "a faded-aubergine wool mourning coat-dress with a high dusty-black lace collar, a diamond opening over the chest showing her cleavage, small bone buttons down to the hips, long fitted sleeves with worn black lace cuffs and a narrow, mended ankle-length skirt; a dusty-black waist sash; scuffed, low-heeled black ankle boots",
+  "clothingSubtype": "low-necked butcher's bodice with a slit skirt",
+  "clothes": "a worn cream blouse with a low, square neckline showing her cleavage, its sleeves rolled above the elbows, a snug oxblood wool bodice laced down the front, a heavy blue-and-cream striped butcher's apron tied at the waist, a dark oxblood ankle-length skirt slit to mid-thigh on one side, scuffed brown ankle boots",
   "palette": [
    [
-    "faded aubergine",
-    "#5a4254"
+    "oxblood",
+    "#6b2a2c"
    ],
    [
-    "dusty black",
-    "#3b383b"
+    "butcher blue",
+    "#50688f"
    ],
    [
-    "bone",
-    "#d2c8b0"
+    "worn cream",
+    "#e2d7bd"
    ]
   ],
-  "kit": "a pair of large floating skeletal hands of old bone, with a faint violet glow in the joints",
-  "variant": "floating bone hands",
+  "kit": "a pair of large floating skeletal hands of old bone with violet-glowing joints, one gripping a broad clean cleaver",
+  "variant": "floating bone hands with cleaver",
   "disposition": "Unruffled",
-  "before": "A crypt keeper for an old noble family",
+  "before": "A butcher with her own shop on a market square",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a pair of floating bone hands",
-  "keepsake": "an old iron crypt key on a dusty-black ribbon at her waist",
-  "work": "Priest: washes ancestral bones and lays them neatly in the shrine's niches"
+  "jobPiece": "floating bone hands with a cleaver",
+  "keepsake": "a well-worn whetstone in a small hide pouch at her waist",
+  "work": "Priest: carves the feast-day offerings and shares them out fairly among the worshippers"
  }
 ]

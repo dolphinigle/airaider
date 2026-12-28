@@ -4,10 +4,10 @@
   "group": "polearm",
   "job": "Polearm (Melee fighting style)",
   "id": "polearm-1",
-  "name": "Korean crescent-spear royal guard",
+  "name": "Korean royal-oath dragoon",
   "archetypeFamily": "loyal retainer",
-  "twist": "A devoted Korean royal guard who holds his crescent spear steady whatever happens around him.",
-  "personality": "devoted, steady, dutiful, brave, modest",
+  "twist": "An honourable Korean dragoon in a horned dragon helmet who leaps above the palace roofs to keep his royal oath.",
+  "personality": "honourable, devoted, steady, brave, modest",
   "expression": "calm, watchful, a soft resolve in the eyes",
   "face": "a Korean face with fair skin, a strong square jaw, a straight nose, smooth single-lidded eyes in loyal dark brown, straight black brows and full, firmly closed lips; black hair tucked under the helmet, a few short strands loose at the temples; clean-shaven",
   "body": "hunk",
@@ -16,24 +16,24 @@
   "heightCm": 184,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "long brigandine coat with a plumed helmet",
-  "clothes": "a knee-length royal crimson brigandine coat set with rows of brass studs, fitted at the chest and waist and split at the front to show its red lining, brass-edged shoulder guards, a broad navy cloth belt, fitted navy trousers, black felt boots, and a low rounded navy helmet with a brass rim and a short red plume; face fully open",
+  "clothingSubtype": "lacquered dragon-scale lamellar with a horned helmet, eastern dress",
+  "clothes": "a hip-length lamellar coat of jade-lacquered scales laced with crimson cord and drawn in at the waist by a wide brass-plated belt, round shoulder guards cast as brass dragon faces, scaled thigh guards over loose crimson trousers gathered into black felt boots, brass forearm guards, and a jade helmet with a brass dragon's brow and two short backswept horns, the face fully open",
   "palette": [
    [
-    "royal crimson",
-    "#a81c2f"
+    "jade lacquer",
+    "#1f7058"
    ],
    [
-    "brass stud",
+    "brass",
     "#d1aa4d"
    ],
    [
-    "navy",
-    "#20294d"
+    "royal crimson",
+    "#a81c2f"
    ]
   ],
-  "kit": "a moon spear with a broad crescent blade, a brass collar and a dark navy shaft",
-  "variant": "crescent moon spear",
+  "kit": "a long spear with a crescent-winged steel blade rising from a brass dragon's mouth, on a crimson lacquered shaft",
+  "variant": "dragon-mouthed crescent spear",
   "work": "Leadership: drill trainer who teaches new recruits to stand guard and march in step",
   "heritage": "korean",
   "skin": "fair",

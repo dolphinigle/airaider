@@ -45,9 +45,9 @@
   "group": "single-weapon",
   "job": "Single weapon (Melee fighting style)",
   "id": "single-weapon-2",
-  "name": "Slavic cavalry-sabre fighter",
+  "name": "Slavic reluctant chosen hero",
   "archetypeFamily": "tsundere",
-  "twist": "A prickly young Slavic sabre fighter who blushes whenever someone thanks him for help.",
+  "twist": "A reluctant Slavic hero, chosen by a famous shining sword, who grumbles about destiny and blushes whenever villagers thank him.",
   "personality": "prickly, proud, hardworking, secretly kind",
   "expression": "an annoyed frown with a blush across the cheeks",
   "face": "a Slavic face, a handsome young adult man with fair skin that flushes pink, messy auburn-red hair falling over the forehead, clean-shaven, bright green eyes under sharp angled brows, high wide cheekbones, a short straight nose and a firm chin",
@@ -57,24 +57,24 @@
   "heightCm": 179,
   "bulge": "large",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "fitted brigandine",
-  "clothes": "a short fitted gunpowder-grey brigandine jacket with rows of brass studs, closed to the throat and ending at the waist, one polished steel pauldron on the left shoulder, dusty-rose sleeves, a narrow grey belt with nothing hanging from it, tight rose-grey wool breeches, knee-high dark grey riding boots with brass buckles",
+  "clothingSubtype": "hero's half-plate with a long cape",
+  "clothes": "a polished silver breastplate closed to the throat and ending at the waist over a short forest-green arming jacket, layered silver shoulder guards and slim forearm plates, a long forest-green cape hanging behind him from a silver star clasp, a plain silver circlet half lost in his hair, a narrow belt with nothing hanging from it, tight rose-grey wool breeches and knee-high silver-plated riding boots",
   "palette": [
    [
-    "dusty rose",
-    "#cf7c8b"
+    "forest green",
+    "#1f6444"
    ],
    [
-    "gunpowder grey",
-    "#4d5058"
+    "hero's silver",
+    "#cfd8dd"
    ],
    [
-    "brass stud",
-    "#cfa94e"
+    "rose grey",
+    "#b98b92"
    ]
   ],
-  "kit": "a curved cavalry sabre with a brass knuckle guard and a rose-coloured cord on the grip",
-  "variant": "curved cavalry sabre",
+  "kit": "a famous slightly curved sword with a softly shining white blade, a silver knuckle guard and a green stone in the pommel",
+  "variant": "shining hero's sabre",
   "work": "Smithing: forges and sharpens sword blades for the company at the forge",
   "heritage": "slavic",
   "skin": "fair",

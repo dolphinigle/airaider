@@ -4,9 +4,9 @@
   "group": "thrall-weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-weapon-and-shield-1",
-  "name": "Catkin beekeeper thrall",
+  "name": "Catkin gatekeeper thrall",
   "archetypeFamily": "gentle giant",
-  "twist": "A big, patient catkin beekeeper who moves slowly, speaks softly and does whatever she is asked.",
+  "twist": "A big, patient catkin gatekeeper who holds her shield steady, speaks softly and does whatever she is asked.",
   "personality": "patient, gentle, obedient, soft-spoken",
   "expression": "a small, soft smile with lowered eyes",
   "face": "a handsome adult face with golden-brown skin, a wide forehead, a long rounded nose, full lips, soft cheeks and a gentle double curve under the chin; gentle amber eyes with slit pupils and sleepy lids; thick chestnut hair in one heavy side braid; russet cat ears with cream tufts",
@@ -16,32 +16,32 @@
   "heightCm": 179,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a honey-amber linen gown wrapped across the front and fitted close, its modest crossed neckline and short sleeves edged in wax cream, a wide smoke-brown cloth sash wound several times high round the ribs, the calf-length skirt overlapping at one side, with cream patches and a frayed hem; bare forearms, lower legs and feet",
+  "clothes": "a faded slate-blue wool gown wrapped across the front and fitted close, with a modest crossed neckline and short frayed sleeves, a wide oak-brown cloth sash wound several times high round the ribs, a big ring of old iron keys hanging from it at one hip, the calf-length skirt overlapping at one side and patched in dull brass yellow; bare forearms, lower legs and feet",
   "palette": [
    [
-    "honey amber",
-    "#d09a3e"
+    "faded slate blue",
+    "#5f7186"
    ],
    [
-    "smoke brown",
-    "#5e4a3c"
+    "oak brown",
+    "#6f5136"
    ],
    [
-    "wax cream",
-    "#efe0b8"
+    "dull brass",
+    "#a98f4e"
    ]
   ],
-  "kit": "a thick round shield of tightly coiled straw bound with cord, and a heavy long-bladed wooden honey paddle",
-  "variant": "honey paddle, straw shield",
+  "kit": "a tall oak-plank shield banded and studded with iron like a small gate, and a stout wooden cudgel",
+  "variant": "cudgel, gate-door shield",
   "disposition": "Docile",
-  "before": "A beekeeper who tended hives on a heath",
+  "before": "A gatekeeper at a quiet walled town",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "light",
   "restraint": "A wide rough-hide cuff on each wrist, tied shut with cord, the two cuffs not joined.",
-  "jobPiece": "a heavy wooden honey paddle and a coiled-straw shield",
+  "jobPiece": "a tall oak-plank shield and a wooden cudgel",
   "keepsake": "",
-  "work": "Gladiator: catches blows on her straw shield and slowly pushes her rival back"
+  "work": "Gladiator: plants her gate-like shield, takes every blow and slowly pushes her rival back"
  },
  {
   "kind": "thrall",

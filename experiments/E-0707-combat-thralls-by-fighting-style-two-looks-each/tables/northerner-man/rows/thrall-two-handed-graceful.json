@@ -4,9 +4,9 @@
   "group": "thrall-two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-two-handed-graceful-1",
-  "name": "Nordic royal sword-bearer thrall",
+  "name": "Nordic rune knight thrall",
   "archetypeFamily": "kuudere",
-  "twist": "Few words ever pass the lips of this composed Nordic swordsman, once a queen's sword-bearer.",
+  "twist": "A composed Nordic rune knight of few words whose arms and long wave-edged sword glow with his queen's old runes.",
   "personality": "composed, silent, distant, precise",
   "expression": "a cool, unreadable look with level eyes and closed lips",
   "face": "an elegant adult Nordic face with porcelain-fair skin, high sharp cheekbones, a long narrow nose and a fine firm jaw, clean-shaven; pale ice-blue eyes under slim silver brows; straight platinum hair falling smoothly to the waist",
@@ -15,9 +15,9 @@
   "mark": "",
   "heightCm": 185,
   "bulge": "none",
-  "clothingFamily": "skintight",
-  "clothingSubtype": "buttoned knee-length velvet coat",
-  "clothes": "a threadbare ice-grey velvet coat cut skintight from throat to knee, its high collar and whole front closed by one row of tiny tarnished-silver buttons, long narrow sleeves worn thin at the elbows, a short slit behind, faded navy piping along the seams, tall close-fitting dull-navy boots rubbed pale at the ankles",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "sleeveless mail with a slim breastplate",
+  "clothes": "a sleeveless coat of fine ice-grey mail, close from throat to mid-thigh with a few links torn at the hem, under a slim, engraved silver breastplate scratched dull; small layered shoulder plates; both arms bare and lined from shoulder to wrist with softly glowing aurora-green runes; a narrow navy belt, fitted dull-navy trousers, tall boots rubbed pale at the ankles",
   "palette": [
    [
     "ice grey",
@@ -28,25 +28,25 @@
     "#38445c"
    ],
    [
-    "tarnished silver",
-    "#8d8f90"
+    "aurora green",
+    "#7fe0b2"
    ]
   ],
-  "kit": "a slim two-handed sword with a long wave-edged blade, a tarnished silver crossguard and a navy cord grip",
-  "variant": "wave-bladed two-hander",
+  "kit": "a slim two-handed sword with a long wave-edged blade, a line of aurora-green runes glowing down its centre",
+  "variant": "rune-lit wave-bladed two-hander",
   "heritage": "nordic",
   "skin": "fair, porcelain",
   "dress": "northern",
   "bodyHair": "none",
   "disposition": "Cold",
-  "before": "A queen's sword-bearer in a snowbound palace",
+  "before": "A rune knight sworn to a northern queen",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
-  "restraint": "A rough dark iron cuff on each wrist, joined by a long iron chain, and a thin hammered iron collar over the coat's high collar, its front smooth and plain all the way round.",
-  "jobPiece": "wave-bladed two-handed sword",
+  "restraint": "A rough dark iron cuff on each wrist, joined by a long iron chain, and a thin hammered iron collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "rune-lit wave-bladed two-handed sword",
   "keepsake": "",
-  "work": "Gladiator: disarms one challenger after another without a word to the crowd"
+  "work": "Gladiator: disarms one challenger after another as his runes brighten, without a word"
  },
  {
   "kind": "thrall",

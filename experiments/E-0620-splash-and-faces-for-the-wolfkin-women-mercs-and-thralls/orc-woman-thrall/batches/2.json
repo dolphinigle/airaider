@@ -281,23 +281,24 @@
  },
  {
   "id": "thrall-negotiation-2",
-  "plan": "Skipping behind the wagon, bees in tow",
-  "kind": "movement",
-  "shape": "walk",
+  "plan": "A free daisy for the grimmest guard at market",
+  "kind": "attitude",
+  "shape": "work with the hands",
   "low": false,
   "eyes": "away",
-  "pose": "She skips along tethered behind the household wagon, hugging a honey jar, smiling in wonder, her eyes on the bees circling her head.",
-  "place": "On a bright spring morning, on the walled road into the company's hold.",
-  "out": "a faded honey-yellow ruffled cotton top tied in front, a short skirt of yellow and white petal panels over bee-brown bloomers, patched brown ankle boots, a brass bee charm",
-  "res": "a thin rough hide band with a blank wooden tag round her left wrist, a long cord tying it to the wagon",
-  "kit": "a glass jar of golden honey with cloth cover",
-  "look": "warm yellow-green skin, thick golden hair in two fluffy loose tails past the shoulders, wide sky-blue eyes, golden brows, two tiny rounded tusks",
+  "pose": "She tucks a daisy into a stern guard's helmet, smiling dreamily, her wondering eyes on his face.",
+  "place": "On a spring morning, beside a barred thrall wagon in a cobbled market square.",
+  "out": "a faded poppy-pink ruffled cotton top tied in a front bow, a short worn skirt of poppy-pink and pale-lilac petal panels over leaf-green bloomers, patched leaf-green ankle boots, a pressed-violet glass pendant on a cord, bare midriff",
+  "res": "a thin rough-hide band round her left wrist with one small blank wooden tag",
+  "kit": "a wicker basket of poppies, daisies and cornflowers",
+  "look": "thick golden hair in two fluffy loose tails past the shoulders, daisies in both ties, warm yellow-green skin, wide sky-blue eyes, two tiny rounded tusks",
   "faces": [
-   "wondering eyes, gaze drifting upward",
-   "wide honeyed smile, sparkling eyes",
-   "earnest frown, trembling golden brows",
-   "sky-blue eyes huge, hands-to-mouth look"
-  ]
+   "dreamy smile, eyes far off",
+   "beaming, cheeks high, tusks peeking",
+   "wobbly frown, golden brows bunched",
+   "tiny round mouth, skyward eyes"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-ranged-2",

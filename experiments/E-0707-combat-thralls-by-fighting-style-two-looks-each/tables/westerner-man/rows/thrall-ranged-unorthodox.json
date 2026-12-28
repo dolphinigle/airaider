@@ -4,47 +4,47 @@
   "group": "thrall-ranged-unorthodox",
   "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-ranged-unorthodox-2",
-  "name": "Roman fortress-artilleryman thrall",
+  "name": "Roman vampire hunter thrall",
   "archetypeFamily": "old hand",
-  "twist": "Gruff but generous, a seasoned Roman artilleryman drills the newest fighters hard and is proud when they improve.",
-  "personality": "gruff, generous, experienced, demanding",
-  "expression": "a stern one-eyed look with a hint of a proud grin",
+  "twist": "A jolly old Roman vampire hunter who smells of garlic, fires stakes from his bolt-thrower and drills beginners hard.",
+  "personality": "jolly, gruff, generous, experienced, demanding",
+  "expression": "a broad, hearty grin and one bright, sharp eye",
   "face": "a rugged Roman face with fair, weathered skin, a big aquiline nose, a wide jaw and deep lines beside the mouth; one sharp blue eye, a plain dark hide patch over the right eye; receding iron-grey hair cropped short; a grey stubble beard",
   "body": "musclegut",
   "bodyText": "stocky build of big muscles with a big round belly, a barrel chest, a thick neck and heavy forearms, fair, weathered skin",
   "mark": "eye: a plain dark hide patch over the right eye",
   "heightCm": 175,
   "bulge": "none",
-  "clothingFamily": "armored, heavy",
-  "clothingSubtype": "bronze scale shirt",
-  "clothes": "a heavy shirt of brown-bronze scales with elbow-length sleeves, sagging over his chest and round belly to the hips, a few scales missing at one shoulder, a wide dark hide belly belt, a faded-teal wool tunic showing below it to the knee with a ragged hem, ash-white cloth shin wraps, heavy strapped sandals",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "long coat over a straining shirt",
+  "clothes": "a long bottle-green wool coat with a high turned-up collar and wide cuffs, worn pale at the elbows and hanging open over a garlic-white linen shirt that strains across his chest and round belly; a thick braid of garlic bulbs slung across the chest; a broad brown hide belt with loops of small glass vials; patched brown breeches, heavy strapped boots",
   "palette": [
    [
-    "brown bronze",
-    "#7d6238"
+    "bottle green",
+    "#3f5a45"
    ],
    [
-    "faded teal",
-    "#4d8482"
+    "garlic white",
+    "#e2dbc8"
    ],
    [
-    "ash white",
-    "#cfcac0"
+    "bronze brown",
+    "#80623a"
    ]
   ],
-  "kit": "a hand-carried bronze bolt-thrower with twisted-cord springs and a wooden slider, and a case of stubby iron bolts",
-  "variant": "bronze bolt-thrower",
+  "kit": "a hand-carried bronze bolt-thrower with twisted-cord springs, loaded with a thick sharpened wooden stake, and a case of spare stakes",
+  "variant": "stake-firing bolt-thrower",
   "heritage": "roman",
   "skin": "fair",
   "dress": "western",
   "disposition": "Earnest worker",
-  "before": "An artilleryman on a frontier fortress wall",
+  "before": "A vampire hunter who trained village watchmen",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
   "restraint": "An iron fetter round each ankle is joined to the other by a short chain, and a hinged iron collar sits round his neck, its front smooth and plain all the way round.",
-  "jobPiece": "a hand-carried bronze bolt-thrower",
+  "jobPiece": "a hand-carried bronze stake-thrower",
   "keepsake": "",
-  "work": "Marksman: punches heavy bolts through thick oak boards while newer shooters watch"
+  "work": "Marksman: drives heavy stakes through thick oak boards while newer shooters watch"
  }
 ]

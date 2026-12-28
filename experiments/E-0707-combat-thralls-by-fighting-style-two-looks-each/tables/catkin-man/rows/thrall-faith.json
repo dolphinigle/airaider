@@ -49,9 +49,9 @@
   "group": "thrall-faith",
   "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-faith-2",
-  "name": "Catkin crypt-caretaker thrall",
+  "name": "Catkin monk thrall",
   "archetypeFamily": "jaded cynic",
-  "twist": "An unimpressed catkin crypt caretaker who expects no miracles but does his work properly anyway.",
+  "twist": "An unimpressed catkin monk who expects no miracles but says every prayer properly anyway.",
   "personality": "dry, unimpressed, dutiful, thorough",
   "expression": "a flat, half-lidded look with one brow slightly raised",
   "face": "a handsome adult orange tiger's face with dull copper fur and faded dark stripes, a grey-white muzzle, a straight nose, half-lidded olive eyes under level brows, rounded ears, short sleek fur over his crown, no head hair",
@@ -62,31 +62,31 @@
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a wide dust-brown sackcloth poncho-robe falling straight from the shoulders to the shins, a flat faded-wine neckband lying below the open throat, baggy dust-brown sleeves with cobweb-grey patches at the elbows, a frayed hem spotted with candle wax, soft cobweb-grey cloth shoes; only his head, throat and hands show",
+  "clothes": "a loose, ankle-length monk's habit of coarse oatmeal wool with wide hanging sleeves, a deep hood folded low behind the shoulders to leave the throat clear, a long walnut-brown panel worn over it front and back, a thick knotted rope belt, patches at both elbows, a frayed hem, plain rope sandals",
   "palette": [
    [
-    "dust brown",
-    "#8a7560"
+    "oatmeal",
+    "#c4b18f"
    ],
    [
-    "faded wine",
-    "#743c49"
+    "walnut brown",
+    "#54392a"
    ],
    [
-    "cobweb grey",
-    "#aaa69d"
+    "smoke grey",
+    "#8d9092"
    ]
   ],
-  "kit": "a small dark-wood relic casket bound in iron bands, raising a smoky grey barrier when he prays",
-  "variant": "relic casket",
+  "kit": "a small pierced iron censer on a short chain, its smoky grey incense thickening into a barrier when he prays",
+  "variant": "incense censer",
   "disposition": "Earnest worker",
-  "before": "A caretaker of forgotten relics in a crypt",
+  "before": "A monk in a poor mountain monastery",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "light",
   "restraint": "He wears a thin hammered dark iron collar, its front smooth and plain all the way round.",
-  "jobPiece": "a small iron-bound relic casket",
+  "jobPiece": "a small iron incense censer",
   "keepsake": "",
-  "work": "Priest: dusts the old relics and sets each one straight for the worshippers"
+  "work": "Priest: burns the incense and says each worshipper's prayer in full, word for word"
  }
 ]

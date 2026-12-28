@@ -49,9 +49,9 @@
   "group": "thrall-fae",
   "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-fae-2",
-  "name": "Catkin honey-gatherer thrall",
+  "name": "Catkin fairy-goatherd thrall",
   "archetypeFamily": "free spirit",
-  "twist": "Easy-hearted and calm, this catkin honey gatherer feels at home anywhere and wishes everybody well.",
+  "twist": "An easy-hearted catkin goatherd who naps in any meadow while his fairies mind the herd, and wishes everybody well.",
   "personality": "easygoing, peaceful, friendly, open-hearted",
   "expression": "a soft, contented smile with relaxed eyes",
   "face": "a good-looking adult red-brown tiger's face with soft red-brown fur, dark stripes over the brow, a cream muzzle, a pink-brown nose and clear grey eyes; loose light-brown locks growing out of his crown fur to the shoulders, two wooden beads in one lock",
@@ -62,31 +62,31 @@
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a loose sleeveless washed-amber sackcloth smock to the hips, its neck torn low over his cream furry chest, both sides open from armpit to hip and held by one faded-clover cloth tie each, showing his flanks and the curve of his belly; baggy bark-brown trousers with a clover patch on one knee, frayed at mid-calf, bare feet",
+  "clothes": "a loose sleeveless smock of shaggy cream goat-hair wool to the hips, its neck torn low over his cream furry chest, both sides open from armpit to hip and held by one faded-clover cloth tie each, showing his flanks and the curve of his belly; baggy moss-green trousers with a clover patch on one knee, frayed at mid-calf, bare feet",
   "palette": [
    [
-    "washed amber",
-    "#c99f52"
+    "goat-hair cream",
+    "#ddd2ba"
    ],
    [
-    "bark brown",
-    "#665040"
+    "dull moss",
+    "#69704a"
    ],
    [
     "faded clover",
     "#9a7f93"
    ]
   ],
-  "kit": "a round shield of glowing golden honeycomb, with three tiny fairies riding plump bees around it",
-  "variant": "honeycomb shield and bee-riding fairies",
+  "kit": "a shoulder-high wooden herding crook twined with living clover flowers; three tiny glowing meadow fairies hovering round it",
+  "variant": "flowering crook and meadow fairies",
   "disposition": "Serene",
-  "before": "A wild honey gatherer who lived in the forest",
+  "before": "A goatherd who roamed the high meadows",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "very light",
   "restraint": "He wears a single thin braided cord tied round his left ankle.",
-  "jobPiece": "a glowing honeycomb shield",
+  "jobPiece": "a wooden herding crook twined with clover",
   "keepsake": "",
-  "work": "Priest: pours honey into the offering bowls and wishes every visitor good health"
+  "work": "Priest: sets out goat's milk and meadow flowers as offerings and wishes every visitor good health"
  }
 ]

@@ -4,9 +4,9 @@
   "group": "thrall-melee-unorthodox",
   "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-melee-unorthodox-1",
-  "name": "Catkin cliff-smuggler thrall",
+  "name": "Catkin tomb-delver thrall",
   "archetypeFamily": "sly rogue",
-  "twist": "Quick-witted and good-humoured, a catkin cliff smuggler charms his guards and always lands on his feet.",
+  "twist": "A cheeky catkin treasure hunter who swings into forgotten tombs on his grappling rope and charms his way back out.",
   "personality": "quick-witted, cheerful, charming, resourceful",
   "expression": "a crooked, easy grin with one raised brow",
   "face": "a roguish, handsome adult puma face, smooth plain tan fur, a white muzzle edged in dark brown, a pink-brown nose, dark ear backs, a small plain ring in the right ear, sly sea-green eyes; tousled sandy-brown hair falling between clear ears",
@@ -17,32 +17,32 @@
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a salt-grey linen shirt torn open to the waist over his bare furry chest and abs, its sleeves shredded to the elbow, dull-yellow canvas trousers rolled to mid-calf with a tar-brown stain on one knee, a tar-brown rope belt knotted at the hip, bare paws",
+  "clothes": "a ragged, sleeveless faded-teal waistcoat hanging open over his bare furry chest and abs, a slanting strap of small pockets holding lock picks and little trap tools, dust-brown canvas trousers torn off at mid-calf with a square patch on one knee, a wide rope belt carrying a small tin lantern and a bulging little treasure sack, bare paws",
   "palette": [
    [
-    "salt grey",
-    "#a3a6a4"
+    "faded teal",
+    "#3F7F83"
    ],
    [
-    "dull yellow",
-    "#b99b4c"
+    "dust brown",
+    "#94795A"
    ],
    [
-    "tar brown",
-    "#4b3b31"
+    "old gold",
+    "#C9A03F"
    ]
   ],
-  "kit": "a three-pronged iron grappling hook on a long coiled rope, hanging at the hip",
+  "kit": "a three-pronged iron grappling hook on a long coiled rope, hanging at the hip beside a small tin lantern",
   "variant": "grappling hook",
   "disposition": "Cheerful survivor",
-  "before": "A smuggler who climbed sea cliffs by night",
+  "before": "A treasure hunter who climbed into sealed tombs",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "heavy",
-  "restraint": "Both his forearms are pushed through two round holes, side by side, in one short thick wooden plank that sits across his wrists like heavy handcuffs, his open hands sticking out beyond it, holding nothing, with a rough rawhide cord collar round his neck.",
+  "restraint": "A heavy iron cuff on each wrist, the two joined by a long, slack iron chain that lets his arms swing wide, with a rough rawhide cord collar round his neck.",
   "jobPiece": "a grappling hook on a rope",
   "keepsake": "",
-  "work": "Gladiator: hooks shields out of rivals' hands and winks at the stands"
+  "work": "Gladiator: hooks shields away from his rivals and winks at the stands"
  },
  {
   "kind": "thrall",

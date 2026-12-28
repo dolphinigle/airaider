@@ -198,9 +198,9 @@
   "group": "thrall-athletics",
   "job": "Athletics (top skill of a thrall)",
   "id": "thrall-athletics-5",
-  "name": "European bell-ringer thrall",
+  "name": "European stone hauler thrall",
   "archetypeFamily": "bishop cynic",
-  "twist": "A gruff European bell ringer who grumbles at every order and takes the heaviest ropes himself.",
+  "twist": "A gruff European stone hauler who grumbles at every order and takes the heaviest blocks himself.",
   "personality": "gruff, sarcastic, dependable, secretly kind",
   "expression": "a tired, sceptical frown, one brow raised",
   "face": "a European face with fair, ruddy skin, shaggy black hair streaked with grey falling to the jaw, a heavy black-grey beard, deep-set brown-green eyes under thick brows, a broad strong nose",
@@ -210,8 +210,8 @@
   "heightCm": 180,
   "bulge": "none",
   "clothingFamily": "",
-  "clothingSubtype": "cowled blanket tunic",
-  "clothes": "a thick bronze-brown blanket tunic falling to the knee, with a deep slumped cowl collar and wide sleeves pushed up to the elbows, dusty-cream patches at the hem, a dusty-cream cloth belt tied under the round belly, baggy soot-grey trousers, cloth-wrapped feet",
+  "clothingSubtype": "cowled blanket tunic with shoulder pads",
+  "clothes": "a thick bronze-brown blanket tunic falling to the knee, powdered with chalky stone dust, with a deep slumped cowl collar, a thick quilted sacking pad stitched over each shoulder and wide sleeves pushed up to the elbows, a chalk-coloured cloth belt tied under the round belly, baggy soot-grey trousers with padded knees, cloth-wrapped feet",
   "palette": [
    [
     "bronze brown",
@@ -222,23 +222,23 @@
     "#4a4642"
    ],
    [
-    "dusty cream",
-    "#c5b899"
+    "chalk",
+    "#d3cdbf"
    ]
   ],
-  "kit": "a coil of thick hemp hauling rope",
-  "variant": "hauling rope",
-  "work": "Athletics: hoists and drags timber by rope in the Work Yard",
+  "kit": "a large, rough-squared block of pale stone bound in a rope carrying sling",
+  "variant": "stone block in a rope sling",
+  "work": "Athletics: hauls and stacks building stone in the Work Yard",
   "heritage": "european",
   "skin": "fair",
   "dress": "western",
   "disposition": "Resigned",
-  "before": "The bell ringer of a great stone belfry",
+  "before": "A stone hauler at a great cathedral quarry",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "middle",
   "restraint": "Coarse rope bound round both wrists with a short slack length between them and a short loose lead hanging from the knot, and a knotted rawhide cord collar round his neck.",
-  "jobPiece": "a coil of thick hauling rope",
+  "jobPiece": "a squared stone block in a rope sling",
   "keepsake": ""
  }
 ]

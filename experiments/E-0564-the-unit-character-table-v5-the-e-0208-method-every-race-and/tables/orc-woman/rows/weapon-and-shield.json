@@ -76,9 +76,9 @@
   "group": "weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style)",
   "id": "weapon-and-shield-3",
-  "name": "Orc parade guard",
+  "name": "Orc bright-shield valkyrie",
   "archetypeFamily": "idol / diva",
-  "twist": "A beloved orc parade guard who fights behind a polished shield and waves to the cheering city.",
+  "twist": "A radiant orc valkyrie with a mirror-bright shield who chooses the worthy, waves to the living and adores their cheers.",
   "personality": "warm, proud, sunny, brave, loves an audience",
   "expression": "bright open smile showing small tusks, eyes sparkling",
   "face": "a lively adult orc face with deep moss-green skin, a long oval shape, a softly squared chin, deep dimples, a short straight nose and a wide generous mouth; warm brown eyes under thick copper brows; small neat lower tusks; long pointed ears with small polished silver studs; long glossy copper-red hair drawn up into a high ponytail that swings past the shoulder blades, a short swept fringe at one temple",
@@ -86,25 +86,25 @@
   "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, strong rounded shoulders and firm arms, deep moss-green skin",
   "mark": "",
   "heightCm": 177,
-  "clothingFamily": "military",
-  "clothingSubtype": "fitted parade guard coat, infantry",
-  "clothes": "a fitted parade-blue guard coat buttoned close from collar to waist with two rows of polished silver buttons, a high silver-braided collar and rose madder cuffs and lapel facings, cut short at the waist; a broad polished silver sash from one shoulder to the opposite hip, close-fitted white wool breeches, tall glossy black riding boots to the knee, white gauntlet gloves, a low blue shako with a short rose madder plume",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "white and gold valkyrie scale armour with a winged helm",
+  "clothes": "a fitted white-enamelled scale corselet edged in gold and closed to the collar, gold shoulder guards layered like feathers, a short pleated white skirt under feather-shaped gold hip plates, white leggings, tall gold greaves over white boots, white gloves with gold bracers, a rose madder half-cape behind her, and an open gold helm with two small white wings swept back at the temples",
   "palette": [
    [
-    "parade blue",
-    "#1f4fbf"
+    "valkyrie white",
+    "#f8f5ec"
    ],
    [
-    "polished silver",
-    "#d0d6dc"
+    "bright gold",
+    "#e8bb45"
    ],
    [
     "rose madder",
     "#c4416a"
    ]
   ],
-  "kit": "a mirror-polished steel heater shield with a plain rose madder rim and a painted silver rose, a straight arming sword with a silver-wire grip",
-  "variant": "heater shield and arming sword",
+  "kit": "a mirror-polished round steel shield with a gold feathered rim, and a slender gold-collared spear with a white shaft",
+  "variant": "mirror shield and winged spear",
   "work": "Artistry: sings rousing marching songs for the crowd in the camp hall"
  },
  {

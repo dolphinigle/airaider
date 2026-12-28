@@ -4,9 +4,9 @@
   "group": "thrall-fire",
   "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-fire-2",
-  "name": "Island festival-fire mage thrall",
+  "name": "Island fire-witch thrall",
   "archetypeFamily": "brat",
-  "twist": "A smug Island fire mage who teases every rival and knows the whole crowd adores her.",
+  "twist": "A smug Island witch in an enormous pointed hat who teases every rival and lights her cauldron with a snap.",
   "personality": "smug, teasing, spoiled, confident, charming",
   "expression": "a smug, lopsided smirk with one raised brow and half-lowered eyes",
   "face": "a Polynesian islander face with warm brown skin, high wide cheekbones, a soft rounded nose, full lips and a defined adult jaw; glossy copper-brown hair in big loose curls gathered in a high side ponytail, soft bangs swept across the brow; bright hazel eyes under neat arched brows",
@@ -15,35 +15,35 @@
   "mark": "",
   "heightCm": 169,
   "clothingFamily": "revealing",
-  "clothingSubtype": "a fitted festival coat with an open neckline over breeches",
-  "clothes": "a faded violet festival coat of heavy cotton, fitted to the waist and fastened with three dull ember-gold cord loops below a wide folded collar that frames her cleavage, short flared sleeves, its knee-length skirts parted from the waist over close ash-white breeches, a singed scalloped hem, bare calves and feet",
+  "clothingSubtype": "witch's dress with a cleavage window, short in front with a long train",
+  "clothes": "an enormous wide-brimmed pointed hat of charred-black felt, its tall tip folded over and its band faded ember orange, tilted above the side ponytail; a fitted ember-orange witch's dress with a laced black bodice and a cleavage window, short puffed sleeves, the skirt cut short in front over snug ash-white shorts and falling behind in a long singed, ragged train; bare legs and feet",
   "palette": [
    [
-    "faded violet",
-    "#7a6390"
+    "faded ember orange",
+    "#C4642F"
+   ],
+   [
+    "charred black",
+    "#302A2B"
    ],
    [
     "ash white",
-    "#cfc8bd"
-   ],
-   [
-    "dull ember gold",
-    "#c08a3e"
+    "#CFC8BD"
    ]
   ],
-  "kit": "a long strand of burning candlenuts threaded on a cord, each nut holding a small bright orange flame",
-  "variant": "burning candlenut strand",
-  "work": "Mage: lights the tower's spell braziers with candlenut flame and teases the slower mages",
+  "kit": "a small, round black iron cauldron with a carrying handle, brimming with bright orange flame, and little sparks at her fingertips",
+  "variant": "hand cauldron of flame",
+  "work": "Mage: lights the tower's spell braziers from her little cauldron and teases the slower mages",
   "heritage": "beach",
   "skin": "brown",
   "dress": "southern",
   "disposition": "Charmer",
-  "before": "A spoiled keeper of a volcano island's festival fires",
+  "before": "A spoiled witch who tended a volcano's fires",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
   "restraint": "A rough dark iron manacle closes round each wrist, the two joined by a short chain, and a hinged iron collar sits round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a strand of burning candlenuts",
+  "jobPiece": "a small iron cauldron of flame",
   "keepsake": ""
  }
 ]

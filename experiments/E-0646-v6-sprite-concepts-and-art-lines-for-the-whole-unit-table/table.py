@@ -152,6 +152,9 @@ def merge():
     for i, d in (J(HERE + '/mend.json') if os.path.exists(HERE + '/mend.json') else {}).items(): A[i].update(d)   # final.py
     for f in sorted(glob.glob(HERE + '/work/*.json')):   # work.py: one movement, a second person only where the job needs one
         for x in J(f): K[x['id']]['work'] = x['work']; A[x['id']].update({k: x[k] for k in ('a', 'b', 'other')})
+    Z = J(HERE + '/mended.json') if os.path.exists(HERE + '/mended.json') else {'art': {}, 'concept': {}}   # E-0710: the cast mended, over everything before it
+    for i, d in Z['art'].items(): A[i].update(d)
+    for i, d in Z['concept'].items(): K[i].update(d)
     os.makedirs(HERE + '/table', exist_ok=True)
     for t in TABLES: r = [{'id': i, 'concept': {c: K[s][c] for c in C}, **({'art': {f: A[s][f] for f in F}} if s in A else {})} for i in table(t)[0] if (s := f'{t}/{i}') in K]; json.dump(r, open(f'{HERE}/table/{t}.json', 'w'), indent=1, ensure_ascii=False); print(t, len(r), sum('art' in x for x in r))
 def state():

@@ -49,9 +49,9 @@
   "group": "thrall-animal-handling",
   "job": "Animal Handling (top skill of a thrall)",
   "id": "thrall-animal-handling-2",
-  "name": "Catkin goatherd thrall",
+  "name": "Catkin scowling goatherd thrall",
   "archetypeFamily": "scary softie",
-  "twist": "A growling catkin goatherd who looks dreadful and dotes on every newborn kid goat.",
+  "twist": "A growling catkin goatherd who looks dreadful and dotes on every goat of his herd.",
   "personality": "gruff, devoted, tender, protective",
   "expression": "a fierce glare with bared fangs, softening at the eyes",
   "face": "a dark orange tiger's face with heavy black stripes, a white muzzle with strong fangs, a heavy brow, glaring yellow eyes, the left ear nicked; no head hair, short sleek striped fur over his crown",
@@ -87,7 +87,7 @@
   "restraintWeight": "middle",
   "restraint": "Rough rope ties his two wrists together with a length of slack between them, and a thick knotted rope collar sits round his neck.",
   "jobPiece": "a wooden milk pail",
-  "keepsake": "a faded cobalt-blue goat bell ribbon tied round his upper arm",
+  "keepsake": "a goat's cobalt-blue woven collar round his upper arm",
   "lowerGarment": "snug worn black-hide breeches"
  },
  {
@@ -140,7 +140,7 @@
   "group": "thrall-animal-handling",
   "job": "Animal Handling (top skill of a thrall)",
   "id": "thrall-animal-handling-4",
-  "name": "Catkin ox-driver thrall",
+  "name": "Catkin gentle ox-team thrall",
   "archetypeFamily": "gentle giant",
   "twist": "A huge, quiet catkin ox driver who walks beside his team all day with patient care.",
   "personality": "quiet, patient, gentle, obedient, steady",
@@ -164,7 +164,7 @@
     "#77624a"
    ],
    [
-    "bell brass",
+    "ox-hair gold",
     "#a8873f"
    ]
   ],
@@ -178,7 +178,7 @@
   "restraintWeight": "middle",
   "restraint": "Rough dark iron manacles close round both thick wrists, joined by a short chain, and a riveted iron collar sits on his neck, its front smooth and plain all the way round.",
   "jobPiece": "a wooden ox goad",
-  "keepsake": "a small brass ox bell tied on a cord round his left wrist above the manacle",
+  "keepsake": "a plaited ox-hair band round his left wrist above the manacle",
   "lowerGarment": "a snug undyed hemp loincloth"
  },
  {

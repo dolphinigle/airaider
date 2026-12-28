@@ -4,9 +4,9 @@
   "group": "thrall-fire",
   "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-fire-2",
-  "name": "Roman fire-breather thrall",
+  "name": "Roman red mage thrall",
   "archetypeFamily": "showman",
-  "twist": "A flamboyant Roman fire-breather who plays to every seat in the arena and adores loud applause.",
+  "twist": "A flamboyant Roman red mage in a feathered hat who burns with one hand, heals with the other and awaits applause.",
   "personality": "flamboyant, theatrical, confident, warm, attention-loving",
   "expression": "a dazzling stage smile with one brow raised",
   "face": "a Roman face with fair skin, a high-bridged nose, strong cheekbones and a smooth, firm chin; deep-auburn hair swept back in thick waves to the nape; a thin auburn moustache with pointed ends; arched auburn brows; bright grey eyes",
@@ -16,35 +16,35 @@
   "heightCm": 180,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "cutouts, diamond chest window",
-  "clothes": "a close faded-malachite cotton tunic with a high collar and long sleeves, one large diamond-shaped opening baring the chest and abs, its tarnished-brass braid edging coming loose, the cuffs singed, tucked into full smoke-black trousers gathered at the ankles and patched at one knee, a flat brass-coloured cloth sash, soft black shoes",
+  "clothingSubtype": "open doublet with a short cape",
+  "clothes": "a wide-brimmed scarlet hat with one long, bent cream feather sweeping back; a short scarlet cape over one shoulder, singed along its edge; a faded scarlet doublet with puffed upper sleeves, unbuttoned to the waist over his bare chest and abs, its cream lining showing; a cream sash, close black breeches patched at one knee, and tall, scuffed folded-top boots",
   "palette": [
    [
-    "faded malachite",
-    "#4f8a6b"
+    "faded scarlet",
+    "#b8362f"
    ],
    [
-    "tarnished brass",
-    "#a98a42"
+    "cream",
+    "#eadfc4"
    ],
    [
     "smoke black",
     "#322f30"
    ]
   ],
-  "kit": "great rolling plumes of breathed orange fire, and a short brass torch with a burning cloth-wrapped head",
-  "variant": "breathed fire",
-  "work": "Mage: breathes long flames into the tower's brass fire bowls to charge them",
+  "kit": "bright orange fire in one palm, soft pale-green healing light in the other, and a slim sword with a swept brass hilt",
+  "variant": "paired fire and healing magic",
+  "work": "Mage: lights the tower's brass fire bowls with one hand and soothes scorched apprentices with the other",
   "heritage": "roman",
   "skin": "fair",
   "dress": "western",
   "disposition": "Dramatic",
-  "before": "A fire-breather who performed in crowded market squares",
+  "before": "A red mage who duelled before noble crowds",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
-  "restraint": "A rough dark iron manacle closes on each wrist over the sleeve, the two joined by a long slack chain, and a broad rawhide collar sits round his neck over the tunic's high collar, its front smooth and plain all the way round.",
-  "jobPiece": "a short brass torch",
+  "restraint": "A rough dark iron manacle closes on each wrist, the two joined by a long slack chain, and a broad rawhide collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a slim brass-hilted sword",
   "keepsake": ""
  }
 ]

@@ -20,22 +20,23 @@
  },
  {
   "id": "bow-2",
-  "plan": "crouched on a bough, the one shot drawn",
-  "kind": "attitude",
+  "plan": "Loosing silver arrows that curve between the trees",
+  "kind": "movement",
   "shape": "draw or aim",
-  "low": true,
+  "low": false,
   "eyes": "viewer",
-  "pose": "She crouches on a thick bough with her longbow fully drawn, perfectly still, her cool, unreadable face and eyes on the viewer",
-  "place": "At midnight, under a full moon, high in a bare old oak.",
-  "out": "matt black cloth wound close from high neck to ankles, left arm bare, closed black leather chest guard, deep blue sash, black split-toed boots",
-  "kit": "a tall black yew longbow, blue quiver, black arrows",
-  "look": "ash-brown skin, waist-long straight silver-blue hair parted in the middle, sleek black wolf ears, narrow pale silver eyes, dark rose lips",
+  "pose": "She twists at the waist, loosing a moonlight arrow that curves around the trees, hair flying, her cool face turned to the viewer, eyes on the viewer.",
+  "place": "On a clear full-moon night, in a silent wood of white birch trees.",
+  "out": "a night-black leotard of matt wrapped cloth with a high neck, moulded breastguard edged in silver crescents, long black stockings, short deep blue silver-lined shoulder cape, bare left arm, long black right glove traced with glowing silver lines, flat blue sash, soft black thigh boots",
+  "kit": "a tall black longbow strung with moonlight, glowing silver arrows",
+  "look": "ash-brown skin, waist-long straight silver-blue hair parted in the middle, tall sleek black wolf ears, narrow pale silver eyes, dark rose lips",
   "faces": [
-   "a level, unreadable gaze",
-   "eyes barely softened, lips closed",
-   "a narrow, icy silver stare",
-   "one slow blink, ears pricked"
-  ]
+   "a remote, moon-cool gaze",
+   "ears tipped, eyes gently curved",
+   "silver eyes hard, ears back",
+   "ears stiff, dark lips open"
+  ],
+  "ears": ""
  },
  {
   "id": "dark-3",

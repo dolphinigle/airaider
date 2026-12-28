@@ -6,7 +6,7 @@
   "id": "thrall-elemental-1",
   "name": "Orc road-mender thrall",
   "archetypeFamily": "earnest hard worker",
-  "twist": "Up before the bell and thankful for advice, this orc road mender improves with steady practice.",
+  "twist": "Up before the sun and thankful for advice, this orc road mender improves with steady practice.",
   "personality": "diligent, humble, eager, dependable",
   "expression": "an eager, attentive look with a small determined smile",
   "face": "a fresh, square-jawed adult orc face with tawny olive-green skin, a dusting of darker freckles, a short sturdy nose, full lips and two short, thick tusks; pointed ears; bright grey-green eyes under straight dark brows; dark brown hair in a knotted bun under a slate-blue headscarf",
@@ -40,7 +40,7 @@
   "restraintWeight": "middle",
   "restraint": "A rough iron cuff sits on each wrist, the two joined by a long chain, and a narrow hide collar is tied round her neck.",
   "jobPiece": "an iron road rammer",
-  "keepsake": "",
+  "keepsake": "a palm-sized carved milestone on a belt cord",
   "work": "Mage: packs whirling gravel into solid warding stones for the Mage Tower"
  },
  {
@@ -48,9 +48,9 @@
   "group": "thrall-elemental",
   "job": "Elemental (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-elemental-2",
-  "name": "Orc weather-recorder thrall",
+  "name": "Orc blue mage thrall",
   "archetypeFamily": "otaku / NEET",
-  "twist": "Crowds make this studious orc stammer, but talk of clouds and weather soon makes her glow.",
+  "twist": "A studious, stammering orc blue mage who bottles a toad's bubble and a serpent's breath and glows when explaining them.",
   "personality": "shy, studious, curious, gentle",
   "expression": "a shy, blushing half-smile with wide, bright eyes",
   "face": "a fine-boned adult orc face with light seafoam skin, a blush over high cheekbones, a slim, slightly arched nose, a narrow mouth and two short pointed tusks; long pointed ears; amber eyes behind round brass spectacles; messy teal hair pinned up with a wooden pin",
@@ -58,33 +58,33 @@
   "bodyText": "tall and slim, with long legs, a narrow waist, slender arms and long fingers, light seafoam skin",
   "mark": "",
   "heightCm": 174,
-  "clothingFamily": "uniform, plain",
-  "clothingSubtype": "observatory scholar's coat-dress with a cape collar",
-  "clothes": "a loose, calf-length cornflower-blue wool coat-dress with a straight front row of brass buttons, a wide cloud-grey cape collar over the shoulders, long roomy sleeves and deep pockets, over cloud-grey stockings and flat laced shoes; the blue faded at the shoulders, the cuffs smudged with ink, only her face and hands showing",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "high-collared mage's coat with a shoulder cape",
+  "clothes": "a bright azure wool mage's coat, straight and loose to the knee, with a tall turned-up collar and a short matching shoulder cape fastened by one brass clasp, both faded along the seams; azure trousers tucked into toad-green cloth boots, green fingerless gloves, a wide belt of rough hide with small corked vials and a battered sketchbook of monsters",
   "palette": [
    [
-    "cornflower",
-    "#7c98cf"
+    "azure",
+    "#2f78c4"
    ],
    [
-    "cloud grey",
-    "#c9ced6"
+    "toad green",
+    "#7d9a4a"
    ],
    [
     "brass",
     "#b5924c"
    ]
   ],
-  "kit": "three round, corked glass bottles on a brass carrying ring, holding a miniature thunderstorm, falling rain and a white cloud",
-  "variant": "bottled storms",
+  "kit": "two round glass bottles on a brass ring, one blowing big shining water bubbles, one pouring a serpent's icy green breath",
+  "variant": "bottled monster spells",
   "disposition": "Shy",
-  "before": "A weather recorder at a lonely hilltop observatory",
+  "before": "A blue mage who studied monsters in the marshes",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "glass bottles of small storms",
+  "jobPiece": "two bottles of monster spells",
   "keepsake": "",
-  "work": "Mage: bottles rain, fog and thunder for the Mage Tower's weather spells"
+  "work": "Mage: bottles the breath and bubbles of captured monsters for the tower's spell stores"
  }
 ]

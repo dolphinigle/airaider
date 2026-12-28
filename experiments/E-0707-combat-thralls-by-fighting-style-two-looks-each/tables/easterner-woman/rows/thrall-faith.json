@@ -4,9 +4,9 @@
   "group": "thrall-faith",
   "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-faith-1",
-  "name": "Korean harvest drummer thrall",
+  "name": "Korean chant-drummer cultist thrall",
   "archetypeFamily": "brainwashed",
-  "twist": "A calm, obedient Korean harvest drummer who prays in perfect time and believes every word she is given.",
+  "twist": "A blank, obedient Korean cultist who drums the forbidden chant in perfect time and believes every whispered word.",
   "personality": "calm, obedient, trusting, devout",
   "expression": "a faint, peaceful smile with a distant, unfocused gaze",
   "face": "a Korean face, sun-browned skin with freckles across the nose, an adult oval face with wide cheekbones, a small straight nose and softly full lips, wide, distant pale-amber single-lidded eyes, black-cherry hair in a short blunt bob with a straight fringe",
@@ -16,34 +16,34 @@
   "heightCm": 168,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a snug sleeveless one-piece work suit of russet sackcloth, round-necked and tied down the left side with faded sunflower cords, its close-fitting legs ending in frayed hems at the knee, a small patch on one thigh, a wide chalk-white cloth wound flat round the waist, plain hemp shoes",
+  "clothes": "a narrow, sleeveless hooded robe of chalk-white sackcloth, the deep pointed hood resting on her straight fringe, crossed flat at the chest and bound snug from ribs to hips with many turns of black cord; its slim skirt frayed at mid-calf and split at both sides to the knee; one large open eye painted in dull vermilion on the front of the hood; plain hemp shoes",
   "palette": [
    [
-    "russet",
-    "#a4553a"
-   ],
-   [
     "chalk white",
-    "#ebe7dc"
+    "#EBE7DC"
    ],
    [
-    "faded sunflower",
-    "#d8b04a"
+    "cord black",
+    "#26242A"
+   ],
+   [
+    "dull vermilion",
+    "#B5442F"
    ]
   ],
-  "kit": "a flat round hand drum painted with a plain sunflower, and a short cloth-wrapped beater",
-  "variant": "prayer hand drum",
-  "work": "Priest: leads the evening prayer with a slow, even beat on her drum",
+  "kit": "a flat round hand drum painted with one wide staring eye, a cloth-wrapped beater, and a small curved ritual knife at the waist",
+  "variant": "eye-painted chant drum",
+  "work": "Priest: leads the evening chant with a slow, even beat on her drum",
   "heritage": "korean",
   "skin": "sun-browned",
   "dress": "eastern",
   "disposition": "Brainwashed",
-  "before": "A drummer who led village harvest dances",
+  "before": "A drummer for a hidden mountain cult",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "very light",
   "restraint": "She wears one thin cord tied round her right wrist.",
-  "jobPiece": "a flat hand drum",
+  "jobPiece": "a flat hand drum painted with an eye",
   "keepsake": ""
  },
  {

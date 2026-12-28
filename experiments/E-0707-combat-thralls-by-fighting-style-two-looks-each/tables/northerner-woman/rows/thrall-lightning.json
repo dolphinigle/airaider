@@ -4,9 +4,9 @@
   "group": "thrall-lightning",
   "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-lightning-1",
-  "name": "Slavic city-mayor thrall",
+  "name": "Slavic thunder-valkyrie thrall",
   "archetypeFamily": "born leader",
-  "twist": "A steadfast Slavic city mayor who leads her fellow fighters and answers threats with rolling thunder.",
+  "twist": "A commanding Slavic valkyrie in white and gold who rallies her fellow captives and leads them into battle on rolling thunder.",
   "personality": "steadfast, commanding, fair-minded, brave",
   "expression": "a firm, level gaze with a confident closed mouth",
   "face": "a Slavic face, a grown woman's, with even fair skin, wide high cheekbones, a straight strong nose, a rounded firm chin and full lips; clear blue eyes under straight dark brows; sleek, shoulder-length deep brown hair with one silver streak",
@@ -15,35 +15,35 @@
   "mark": "",
   "heightCm": 178,
   "clothingFamily": "revealing",
-  "clothingSubtype": "one-shouldered robe of office with a side slit",
-  "clothes": "a floor-length faded purple robe of office draped from one shoulder over a fitted old-ivory bodice, the other shoulder and both arms bare, belted with a wide dull-bronze sash and slit at one side to mid-thigh; its old-ivory border is frayed and the hem torn, above worn flat bronze-brown sandals",
+  "clothingSubtype": "one-shouldered gown with a gold corselet, side slit and winged circlet",
+  "clothes": "a slim golden circlet with a small feathered wing at each temple; a floor-length ivory gown draped from one shoulder, the other shoulder and both arms bare, held by a moulded gold corselet, scratched and dulled, that closes over the bust and waist; a storm-violet sash, the skirt slit at one side to mid-thigh, its hem torn; worn gold sandals laced to the knee",
   "palette": [
    [
-    "faded purple",
-    "#6a5488"
+    "ivory white",
+    "#EFE6D0"
    ],
    [
-    "old ivory",
-    "#e2d8bf"
+    "deep gold",
+    "#B5852F"
    ],
    [
-    "dull bronze",
-    "#8f7444"
+    "storm violet",
+    "#5A4A80"
    ]
   ],
-  "kit": "a short ceremonial bronze mace with a ribbed round head, white-violet lightning crackling around it",
-  "variant": "lightning ceremonial mace",
+  "kit": "a slender golden spear, no taller than her shoulder, with white-violet lightning crackling round its long leaf-shaped head",
+  "variant": "lightning spear",
   "heritage": "slavic",
   "skin": "fair",
   "dress": "western",
   "disposition": "Captured noble",
-  "before": "A city mayor who kept the gates shut",
+  "before": "A valkyrie commander who kept a city's gates shut",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
   "restraint": "A rough dark iron cuff on each wrist, the two joined by a long iron chain, and a flat rough hide collar round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "lightning-charged bronze mace",
-  "keepsake": "a silver shoulder clasp from her old office, pinning her robe",
+  "jobPiece": "lightning-charged golden spear",
+  "keepsake": "a silver wing-shaped clasp from her old command, pinning her gown at the shoulder",
   "work": "Mage: charges the tower's copper storm jars with slow, steady bolts"
  },
  {

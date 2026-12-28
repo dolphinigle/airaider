@@ -82,8 +82,8 @@
     "#a69478"
    ]
   ],
-  "kit": "a brass auction hand bell with a worn wooden handle",
-  "variant": "auction hand bell",
+  "kit": "a heavy driftwood gavel carved like a cod's head",
+  "variant": "cod's-head auction gavel",
   "work": "Negotiation: trader, auctioning fish and camp goods at the trading post",
   "heritage": "nordic",
   "skin": "ruddy fair",
@@ -95,7 +95,7 @@
   "ragsCut": "covered",
   "restraintWeight": "light",
   "restraint": "He wears a broad flat collar of rough dark iron, its front smooth and plain all the way round.",
-  "jobPiece": "a brass auction hand bell",
+  "jobPiece": "a driftwood auction gavel",
   "keepsake": ""
  },
  {
@@ -202,9 +202,9 @@
   "group": "thrall-negotiation",
   "job": "Negotiation (top skill of a thrall)",
   "id": "thrall-negotiation-5",
-  "name": "Slavic honey-seller thrall",
+  "name": "Slavic fishmonger thrall",
   "archetypeFamily": "nice guy",
-  "twist": "A friendly Slavic honey seller who deals fairly with everyone and gladly works for his master.",
+  "twist": "A friendly Slavic fishmonger who deals fairly with everyone and gladly works for his master.",
   "personality": "friendly, honest, willing, easy-going",
   "expression": "a warm, open smile with relaxed brows",
   "face": "a Slavic face with sun-touched fair skin, a straight rounded nose, a broad square jaw, light freckles over the cheekbones and warm blue eyes; short honey-blond hair brushed up from the forehead, a neat short honey-blond beard",
@@ -214,36 +214,36 @@
   "heightCm": 187,
   "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted quilted waistcoat with knitted sleeves",
-  "clothes": "a fitted dull-amber trader's waistcoat quilted in small honeycomb shapes, washed thin and patched at one side, buttoned from waist to collarbone and taut over his huge chest, close beeswax-yellow knitted sleeves darned at the elbows and tight over the arms, close warm-grey trousers with mended knees, worn grey ankle boots",
+  "clothingSubtype": "fitted waistcoat over a tight knitted shirt",
+  "clothes": "a fitted sea-green wool waistcoat, washed thin and patched at one side, buttoned from waist to collarbone and taut over his huge chest, over a close herring-grey knitted shirt with its sleeves shoved up tight above thick forearms; a short, water-stained waxed-canvas apron, close dark-grey trousers with mended knees, tall scuffed fisherman's boots",
   "palette": [
    [
-    "dull amber",
-    "#b5813a"
+    "sea green",
+    "#4f8078"
    ],
    [
-    "warm grey",
-    "#7f7a73"
+    "herring grey",
+    "#a8b0b3"
    ],
    [
-    "beeswax",
-    "#d8bf84"
+    "waxed canvas",
+    "#c2b28c"
    ]
   ],
-  "kit": "a round stoneware crock of honey with a cloth cover tied over the top",
-  "variant": "crock of honey",
-  "work": "Negotiation: trader, selling honey and settling fair prices at the trading post",
+  "kit": "a wide, shallow wicker basket of fresh silver fish laid on wet green seaweed",
+  "variant": "basket of fresh fish",
+  "work": "Negotiation: trader, selling fresh fish and settling fair prices at the trading post",
   "heritage": "slavic",
   "skin": "fair, lightly sun-touched",
   "dress": "northern",
   "bodyHair": "none",
   "disposition": "Willing",
-  "before": "A honey seller with a village market stall",
+  "before": "A fishmonger with a stall on a cold harbour",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
   "restraint": "A rope belt is knotted round his waist over the waistcoat, with a small blank wooden tag hanging at the hip.",
-  "jobPiece": "a round stoneware crock of honey",
-  "keepsake": "a small wooden honey dipper on a cord round the neck"
+  "jobPiece": "a wide wicker basket of silver fish",
+  "keepsake": "a small carved wooden fish on a cord round the neck"
  }
 ]

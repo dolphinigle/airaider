@@ -49,9 +49,9 @@
   "group": "thrall-single-weapon",
   "job": "Single weapon (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-single-weapon-2",
-  "name": "Dragonkin sea-lord thrall",
+  "name": "Dragonkin dethroned dark-lord thrall",
   "archetypeFamily": "narcissist",
-  "twist": "A conceited dragonkin sea lord who praises his own swordsmanship and expects every captive to learn from it.",
+  "twist": "A vain, defeated dragonkin dark lord who still wears his spiked black armour and expects every captive to kneel.",
   "personality": "vain, haughty, confident, eloquent",
   "expression": "a self-satisfied half-smile under raised brows",
   "face": "a splendid adult dragon face with bright gold scales, an ivory throat, a long, broad, noble snout, a strong square chin, proud sea-green eyes; long polished horns swept back; thick wavy black hair combed back from his crown between them; smooth sides, no ears",
@@ -61,32 +61,32 @@
   "heightCm": 190,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "hooped steel cuirass, naval lord",
-  "clothes": "a closed cuirass of broad sea-green lacquered steel hoops from chest to waist, the lacquer flaked at the rims, his left arm covered in matching plates, his right arm bare, a dull-coral silk sash tied flat at the waist, fitted white breeches with salt stains, tall cracked white hide boots",
+  "clothingSubtype": "slim black lacquered plate with one spiked arm, a silk side cape and crown",
+  "clothes": "an elegant, close-fitted cuirass of black lacquered plates edged in tarnished silver, the lacquer chipped, one tall spiked shoulder plate and full spiked armour on the left arm, the right arm bare; a long royal-purple silk cape hanging from the left shoulder, torn at the hem; a slim spiked silver crown set between his horns; fitted black breeches and tall silver-tipped boots",
   "palette": [
    [
-    "sea green",
-    "#4f8577"
+    "royal purple",
+    "#5B3A86"
    ],
    [
-    "salt white",
-    "#ddd9cc"
+    "lacquer black",
+    "#1E1D27"
    ],
    [
-    "dull coral",
-    "#b8705e"
+    "tarnished silver",
+    "#A9ABB0"
    ]
   ],
-  "kit": "a one-handed backsword with a straight single-edged blade and a full steel basket hilt lined in coral cloth",
-  "variant": "basket-hilted backsword",
+  "kit": "a one-handed backsword with a straight black single-edged blade and a full basket hilt of spiked tarnished silver",
+  "variant": "black basket-hilted backsword",
   "disposition": "Captured noble",
-  "before": "A sea lord who ruled an island fleet",
+  "before": "A dark lord who ruled a chain of islands",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
   "restraint": "A dark iron cuff is locked on each wrist with a long chain hanging between the two, and a thin hammered iron collar is closed round his neck, its front smooth and plain all the way round.",
-  "jobPiece": "basket-hilted backsword",
+  "jobPiece": "black basket-hilted backsword",
   "keepsake": "",
-  "work": "Gladiator: slices the plume off a rival's helmet and bows to the applause"
+  "work": "Gladiator: slices the plume off a rival's helmet and waits for the applause"
  }
 ]

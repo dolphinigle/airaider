@@ -125,10 +125,10 @@
   "group": "lightning",
   "job": "Lightning (Magic fighting style)",
   "id": "lightning-4",
-  "name": "Chinese storm-charm forecaster",
+  "name": "Chinese talisman priest",
   "archetypeFamily": "bishop cynic",
-  "twist": "A sardonic Chinese storm forecaster whom nobody heeds until the sky breaks at his call.",
-  "personality": "sardonic, observant, blunt, secretly dutiful",
+  "twist": "A grumpy Chinese talisman priest with a peach-wood sword who warns everyone about the ghost and seals it with lightning anyway.",
+  "personality": "sardonic, grumpy, observant, blunt, secretly dutiful",
   "expression": "one brow raised, a dry half-smile",
   "face": "a Chinese face with fair skin, a long elegant jaw, sharp cheekbones, narrow scornful violet-grey eyes under slanting brows, a slim high-bridged nose and a thin wry mouth, clean-shaven; dark blue hair, loose to the collar and wet-looking, with heavy strands falling beside the eyes",
   "body": "hunk",
@@ -137,24 +137,24 @@
   "heightCm": 179,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "side cutouts",
-  "clothes": "sleeveless rain-teal wrap coat to the knee, crossed high over the chest and open down both sides from armpit to hip so the bare flanks show, held by a wide wet-slate sash with charm-yellow edging, bare arms, a slate wrist guard on each forearm, close slate trousers tucked into dark teal boots",
+  "clothingSubtype": "side-open sleeveless priest's robe",
+  "clothes": "a sleeveless deep teal priest's robe crossed high over the chest, with broad talisman-yellow borders and embroidered yellow clouds, open down both sides from armpit to hip so the bare flanks show, a wide yellow sash tucked with paper talismans, a cord of old bronze coins at the hip, wood-brown wrist guards, dark teal trousers and black cloth boots",
   "palette": [
    [
-    "rain teal",
-    "#1f5b6b"
+    "deep teal",
+    "#1a4e5c"
    ],
    [
-    "charm yellow",
-    "#ecc94f"
+    "talisman yellow",
+    "#f0c93f"
    ],
    [
-    "wet slate",
-    "#59606b"
+    "peach wood",
+    "#a8683f"
    ]
   ],
-  "kit": "a fan of yellow paper charms painted with simple ink pictures of clouds and lightning bolts, thin blue-white lightning leaping between them, and a flat slate-coloured charm case on the sash",
-  "variant": "paper-charm lightning",
+  "kit": "a carved peach-wood sword and a fan of yellow paper talismans inked with simple lightning bolts, blue-white sparks leaping between them",
+  "variant": "talisman lightning and peach-wood sword",
   "work": "Nature: reads the weather for the farm and tends its fields and crops",
   "heritage": "chinese",
   "skin": "fair",

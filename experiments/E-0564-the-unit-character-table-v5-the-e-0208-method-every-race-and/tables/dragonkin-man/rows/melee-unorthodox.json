@@ -116,9 +116,9 @@
   "group": "melee-unorthodox",
   "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
   "id": "melee-unorthodox-4",
-  "name": "Dragonkin chained-weight challenger",
+  "name": "Dragonkin ball-and-chain escaped prisoner",
   "archetypeFamily": "rival",
-  "twist": "A competitive dragonkin who fights with a chained training weight and must outlift every man present.",
+  "twist": "A tough dragonkin escaped prisoner in ragged stripes who swings his own ball and chain and challenges any jailer to lift it.",
   "personality": "competitive, proud, driven, honest",
   "expression": "a challenging smirk with a hard, direct stare",
   "face": "a sharp, handsome dragonkin face with glossy royal-blue scales and a silver muzzle underside and throat, a long, straight, noble snout with rows of blade-like teeth, a strong, jutting silver chin, thick steel-dark dragon horns, keen-edged, dead straight, raked back, short steel-dark cheek spikes, a row of short steel-dark spines down the middle of his crown, no head hair, narrow challenging red eyes",
@@ -128,24 +128,24 @@
   "heightCm": 184,
   "bulge": "large",
   "clothingFamily": "revealing",
-  "clothingSubtype": "cutouts",
-  "clothes": "a sleeveless cobalt-blue linen shirt ripped open down both sides from armpit to waist, its short hem tucked in, baring his flanks and the edges of his scaled chest, tight breech-grey wool breeches, a plain red belt with nothing hanging from it, red cloth wraps around both wrists, low grey leather boots",
+  "clothingSubtype": "ragged prison stripes, open chest",
+  "clothes": "a ragged prison shirt in broad black and dirty-white stripes, its sleeves torn off and its front ripped open over the scaled chest and abs, the short hem ending at the waist, tight matching striped wool breeches torn off below the knee, a plain rope belt with nothing hanging from it, a broken iron shackle on each wrist and bare clawed feet",
   "palette": [
    [
-    "training cobalt",
-    "#1f55d6"
+    "stripe black",
+    "#232326"
    ],
    [
-    "breech grey",
-    "#b0b4b8"
+    "dirty white",
+    "#dedbd0"
    ],
    [
-    "rival red",
-    "#b8262b"
+    "shackle iron",
+    "#70747c"
    ]
   ],
-  "kit": "a heavy round iron lifting weight with a thick ring handle, fixed to a long iron chain with a red-wrapped grip",
-  "variant": "chained lifting weight",
+  "kit": "a heavy black iron prison ball on a long chain ending in an opened ankle shackle, used as a grip",
+  "variant": "prison ball and chain",
   "work": "athletics: splits and stacks the heaviest logs at the Work Yard",
   "lowerGarment": "tight breech-grey wool breeches"
  }

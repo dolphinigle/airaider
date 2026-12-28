@@ -4,11 +4,11 @@
   "group": "thrall-blood",
   "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-blood-1",
-  "name": "Dragonkin harbour-barber thrall",
+  "name": "Dragonkin hypnotist thrall",
   "archetypeFamily": "lecher",
-  "twist": "A confident, slow-smiling dragonkin barber who says little and flirts with a long, warm look.",
+  "twist": "A slow-smiling dragonkin hypnotist with hooded eyes who spins a crimson pendulum and says only one soft word: sleep.",
   "personality": "confident, flirtatious, unhurried, warm",
-  "expression": "a slow, half-lidded smile showing one gold fang",
+  "expression": "a slow smile showing one gold fang, eyes hooded",
   "face": "a sleek, handsome adult dragon face with deep wine-red scales, a blush-cream lower jaw and throat, a long, smooth, straight snout, one gold fang and half-lidded gold eyes; polished black dragon horns laid close to the skull; smooth sides to his head, no ears; long sleek black hair tied low",
   "body": "hunk",
   "bodyText": "tall, well-cut hunk build with a full scaled chest, defined abs and a narrow waist; deep wine-red scales, a blush-cream chest and belly, a long wine-red tail ending in a black fur tuft",
@@ -16,33 +16,33 @@
   "heightCm": 186,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "open chest, off-the-shoulder silk wrap jacket",
-  "clothes": "a faded ivory silk barber's wrap jacket ending at the hips, slipped off the right shoulder and open to the waist over his bare scaled chest and abs, its wide sleeves lined in dull burgundy and frayed at the cuffs, a flat dull-burgundy silk sash, close soft-black hose worn thin at the knees, flat black cloth slippers",
+  "clothingSubtype": "open chest, satin lounging robe with a shawl collar",
+  "clothes": "a knee-length dull-burgundy satin lounging robe with a deep ivory shawl collar, hanging open to the waist over his bare scaled chest and abs, ivory spirals turning round its wide cuffs and scuffed hem, one shoulder seam split; a flat ivory silk sash, close soft-black hose worn thin at the knees, black velvet slippers",
   "palette": [
-   [
-    "faded ivory",
-    "#e3d7bc"
-   ],
    [
     "dull burgundy",
     "#743a45"
+   ],
+   [
+    "faded ivory",
+    "#e3d7bc"
    ],
    [
     "soft black",
     "#38343a"
    ]
   ],
-  "kit": "a spinning ring of slim crimson light crescents floating above his open palm",
-  "variant": "crimson light crescents",
+  "kit": "a teardrop pendulum of glowing crimson crystal on a fine black chain, sending slow red rings of light through the air",
+  "variant": "crimson crystal pendulum",
   "disposition": "Charmer",
-  "before": "A barber on a busy harbour street",
+  "before": "A hypnotist in the parlours of a harbour city",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
   "restraint": "A slim iron manacle on each wrist, the two joined by a long chain hanging low before his bare abs, and a thin hammered iron collar, its front smooth and plain all the way round.",
-  "jobPiece": "a spinning ring of crimson light crescents",
+  "jobPiece": "a crimson pendulum on a fine chain",
   "keepsake": "",
-  "work": "Mage: trims frayed magic from old enchanted cloaks with crimson light crescents"
+  "work": "Mage: soothes wild enchanted beasts to sleep with his crimson pendulum before spells are cast"
  },
  {
   "kind": "thrall",

@@ -31,7 +31,7 @@
     "#8f9cf0"
    ]
   ],
-  "kit": "her singing voice, which pours out as ribbons of golden light, with a thin halo of light close above her hair and a small brass hand chime",
+  "kit": "her singing voice, pouring out as ribbons of golden light, a thin halo above her hair, a small golden hand harp strung with light",
   "variant": "radiant song",
   "work": "artistry: sings for the evening crowd and leads the company's chorus on the stage",
   "heritage": "chinese",
@@ -121,9 +121,9 @@
   "group": "holy",
   "job": "Holy (Spirit fighting style)",
   "id": "holy-4",
-  "name": "Chinese sacred-lantern veteran",
+  "name": "Chinese army chaplain",
   "archetypeFamily": "haunted veteran",
-  "twist": "A grave Chinese veteran who prays for old comrades and still carries the army's sacred lantern.",
+  "twist": "A solemn Chinese army chaplain who prays for old comrades and shields the living with golden holy light.",
   "personality": "grave, loyal, steady, sorrowful, kind",
   "expression": "a tired, steady gaze with a faint, sad softness",
   "face": "a Chinese face, a handsome woman in her late thirties with light tan skin, a long, strong face, defined cheekbones, a high-bridged nose and faint lines under her eyes; weary golden-brown eyes beneath low, straight brows; black hair with one broad white lock falling from the forehead, the rest in a loose low tail",
@@ -132,8 +132,8 @@
   "mark": "",
   "heightCm": 169,
   "clothingFamily": "military",
-  "clothingSubtype": "long infantry campaign coat",
-  "clothes": "a long, faded-white campaign coat with worn green cuffs and turned-back skirts, fitted at the waist and buttoned over the chest, under a broad collar of overlapping bronze scales; a wide campaign-green sash, fitted dark green trousers, and scuffed brown boots with bronze scale shin guards",
+  "clothingSubtype": "long campaign coat with chaplain's stole",
+  "clothes": "a long, faded-white campaign coat with worn green cuffs, fitted at the waist and buttoned over the chest up to a high collar, a long campaign-green chaplain's stole edged in gold hanging down both sides of the front, a broad brown officer's belt with a small leather prayer-book case, fitted dark green trousers and scuffed brown marching boots",
   "palette": [
    [
     "faded white",
@@ -141,15 +141,15 @@
    ],
    [
     "campaign green",
-    "#5b6a44"
+    "#4f6340"
    ],
    [
-    "lantern gold",
+    "holy gold",
     "#f2b54a"
    ]
   ],
-  "kit": "a heavy bronze army lantern on a short chain, filled with golden holy light, and a plain soldier's short sword in a worn scabbard",
-  "variant": "bronze holy lantern",
+  "kit": "a round shield of golden holy light over one forearm, and a small, worn leather prayer book",
+  "variant": "shield of holy light",
   "work": "leadership: keeps the company's muster and settles new recruits into their squads as steward",
   "heritage": "chinese",
   "skin": "light tan",

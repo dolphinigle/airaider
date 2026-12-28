@@ -4,47 +4,47 @@
   "group": "thrall-two-handed-heavy",
   "job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-two-handed-heavy-2",
-  "name": "Korean dike-foreman thrall",
+  "name": "Japanese shogun thrall",
   "archetypeFamily": "born leader",
-  "twist": "A plain-spoken Korean dike foreman who argues with every overseer and gets quarrelling men working together.",
-  "personality": "plain-spoken, stubborn, fair, commanding",
+  "twist": "A captured Japanese shogun in a horned lacquered helmet who still outranks every overseer and makes quarrelling men march together.",
+  "personality": "commanding, stubborn, fair, plain-spoken",
   "expression": "a hard, level glare with a set jaw",
-  "face": "a Korean face with sun-browned light tan skin, broad high cheekbones, a straight blunt nose and a firm square jaw; bright olive-green single-lidded eyes under thick straight brows; short side-parted dark bronze hair and a short full beard",
+  "face": "a Japanese face with sun-browned light tan skin, broad high cheekbones, a straight blunt nose and a firm square jaw; bright olive-green single-lidded eyes under thick straight brows; short side-parted dark bronze hair and a short full beard",
   "body": "hunk",
   "bodyText": "broad shoulders, a firm muscular chest and clear abs, strong corded forearms and solid calves, sun-browned light tan skin all over",
   "mark": "",
   "heightCm": 181,
   "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a faded clay-red hemp work coat reaching the calves, its sleeves rolled above the elbow and its hem frayed, hanging open over his bare chest and abs; short worn-white sackcloth trousers ending raggedly above the knee, with one reed-green patch, tied with a reed-green cord; bare shins and bare feet",
+  "clothingFamily": "armoured, heavy",
+  "clothingSubtype": "lacquered samurai armour with a horned helmet, eastern dress",
+  "clothes": "a black lacquered helmet with two short gilded horns and a flared neck guard, his face uncovered; a chipped black lacquered cuirass of layered plates laced in crimson silk cord, closed over chest and belly, one great square shoulder guard left and the other torn off, his arms bare; hanging thigh plates with loose lacing, baggy crimson trousers, black shin guards, straw sandals",
   "palette": [
    [
-    "faded clay red",
-    "#a5604a"
+    "black lacquer",
+    "#231f22"
    ],
    [
-    "worn white",
-    "#d8d1c0"
+    "crimson",
+    "#9c2430"
    ],
    [
-    "reed green",
-    "#7c8258"
+    "old gold",
+    "#b8934a"
    ]
   ],
-  "kit": "a huge two-handed mattock with a broad, heavy iron digging blade and a thick, worn ash-wood haft",
-  "variant": "giant iron mattock",
+  "kit": "a huge two-handed iron-studded war club, and a folded iron war fan tucked into his belt",
+  "variant": "giant iron-studded war club",
   "heritage": "korean",
   "skin": "tanned",
   "dress": "eastern",
   "disposition": "Defiant",
-  "before": "A foreman who built river dikes with village crews",
-  "clothesKind": "rags",
-  "ragsCut": "open",
+  "before": "A shogun who lost his last great battle",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
   "restraintWeight": "middle",
   "restraint": "A rough dark iron cuff closes round each wrist, the two joined by a long, heavy chain with plenty of slack, and a collar of twisted rawhide cord sits round his neck, its front plain.",
-  "jobPiece": "a huge iron mattock",
+  "jobPiece": "a huge iron-studded war club",
   "keepsake": "",
-  "work": "Gladiator: breaks shield lines with his mattock and rallies the losing side"
+  "work": "Gladiator: breaks shield lines with his war club and commands the losing side to victory"
  }
 ]

@@ -66,7 +66,7 @@
   "pose": "She sinks into a deep, perfect curtsey as silver lights circle her, smiling serenely, her face lifted, blank eyes on the viewer",
   "place": "Under a full moon, in a frosty rose garden with white stone arches.",
   "out": "a long silver-blue handmaid's gown closed to the neck, long straight sleeves, skirt falling to the ankles, a plain white overapron edged in gold, a polished silver collar, white gloves, white slippers",
-  "kit": "a slim silver hand bell, a circle of fairy lights",
+  "kit": "a slim silver crescent-moon wand, a circle of fairy lights",
   "look": "pale mint-green skin, perfectly straight pale gold hair to the waist with a centre parting, blank silver eyes without pupils, small polished tusks",
   "faces": [
    "a fixed, serene, empty smile",
@@ -153,22 +153,23 @@
  },
  {
   "id": "single-weapon-1",
-  "plan": "cleaving a tossed log clean in mid-air",
-  "kind": "movement",
+  "plan": "Hero raising her shining sword to the sunrise",
+  "kind": "attitude",
   "shape": "overhead",
   "low": false,
   "eyes": "viewer",
-  "pose": "She brings her scimitar crashing down through a log in mid-air, splinters flying, grinning fiercely, face to the viewer, blazing eyes on the viewer",
-  "place": "On a frosty, sunny morning, in a work yard walled with stacked firewood.",
-  "out": "a close-fitted sleeveless sunset-orange hide jerkin with a high collar, laced tight in charcoal-brown, tight charcoal-brown hide breeches, tall boots with turquoise cuffs, a wide turquoise sash, a leather forearm guard",
-  "kit": "a broad heavy scimitar with a turquoise-wrapped grip",
-  "look": "bright jade-green skin, flame-orange hair in a spiky high ponytail with shaved sides, blazing amber eyes, slim upcurved tusks, gold ear cuffs",
+  "pose": "She raises her shining sword high overhead, golden cape streaming in the wind, grinning wide and fierce, her blazing eyes on the viewer.",
+  "place": "At sunrise, on a grassy hilltop with a far-off castle behind.",
+  "out": "a sleeveless sky-blue hide tunic with a high collar and a gold sunburst on the chest, laced at the sides, a long gold cape, tight cream breeches, a wide leather belt, gold bracers and tall blue boots",
+  "kit": "a broad curved sword shining with golden light",
+  "look": "bright jade-green skin, flame-orange hair in a spiky high ponytail to the shoulder blades, sides shaved short, amber eyes, slim tusks, pointed ears with gold cuffs",
   "faces": [
-   "a fierce, daring grin",
-   "a roaring, sharp-toothed laugh",
-   "blazing eyes, a full-throated bellow",
-   "jaw dropped, brows shot high"
-  ]
+   "bold eyes, chin held high",
+   "a wide, tusky hero's grin",
+   "blazing eyes, tusks thrust out",
+   "gaping mouth, orange brows flying"
+  ],
+  "ears": ""
  },
  {
   "id": "spirit-unorthodox-2",
@@ -191,22 +192,23 @@
  },
  {
   "id": "two-handed-graceful-3",
-  "plan": "Fencer's salute, hiding a blush behind the blade",
-  "kind": "attitude",
-  "shape": "power stance",
+  "plan": "Shy swordswoman pulled along by her black blade",
+  "kind": "movement",
+  "shape": "side swing",
   "low": false,
-  "eyes": "away",
-  "pose": "She raises her long estoc upright before her face in a perfect salute, blushing behind the slim blade, her eyes glancing shyly aside.",
-  "place": "In soft early afternoon light, in a panelled fencing hall with tall windows.",
-  "out": "a close-cut dove-grey quilted fencing doublet with a standing collar, long narrow sleeves and small dark rosewood buttons, close-fitting powder-blue hose, dark rosewood leather gloves, a slim belt, soft knee-high boots",
-  "kit": "a slim two-handed estoc with a needle point and rosewood grip",
-  "look": "pale sage-green skin with a faint blush, short silky tawny hair tucked behind both ears, large pale blue eyes with long lashes, very small tusks",
+  "eyes": "viewer",
+  "pose": "She is pulled into a wide sweeping cut by her black sword, dark mist streaming, blushing and bashful, her large blue eyes on the viewer.",
+  "place": "Under a pale moon, in a misty old graveyard with bare trees.",
+  "out": "a close dusky rose quilted doublet closed to its standing collar, one long left sleeve, a black chain wound round her bare right arm, a powder-blue throat ribbon, a long rose coat-tail, black hose, one black glove and knee-high black boots",
+  "kit": "a long black sword wreathed in mist, chained to her arm",
+  "look": "pale sage-green skin, short silky tawny hair tucked behind both ears and ending at the nape, large pale blue eyes, a faint blush, tiny tusks, pointed ears",
   "faces": [
-   "bashful, lips softly closed",
-   "a tiny, blushing smile",
-   "lips pressed tight, steady fierce eyes",
-   "scarlet cheeks, frozen stare"
-  ]
+   "lowered lashes, a faint blush",
+   "a tiny, tucked-in smile",
+   "trembling brows, tightly pressed lips",
+   "scarlet cheeks, huge pale eyes"
+  ],
+  "ears": ""
  },
  {
   "id": "unarmed-4",
@@ -294,7 +296,7 @@
   "pose": "She snaps a great white sheet out over a bed like a sail, one brow raised sternly, face and sharp eyes on the viewer",
   "place": "At early sunrise, in a long timbered infirmary ward with tall arched windows.",
   "out": "a crisp white matron's dress closed to the neck, falling below the knee, two rows of navy buttons, mint-green cuffs, wide navy belt, low white cap, white stockings, navy heeled shoes",
-  "kit": "a brass ward bell and slim navy case at her belt",
+  "kit": "a stout navy-lacquered cane and slim navy case at her belt",
   "look": "sage green skin, dark brown hair in a tight smooth chignon, sharp grey-green eyes, thin arched brows, dark rose lips, neat polished tusks",
   "faces": [
    "peering down, lips pursed, inspecting",
@@ -381,22 +383,23 @@
  },
  {
   "id": "smithing-4",
-  "plan": "cheek against a new bell, listening to it hum",
+  "plan": "Lost in one violet gem by candlelight",
   "kind": "quiet",
-  "shape": "kneel or crouch",
+  "shape": "work with the hands",
   "low": true,
   "eyes": "away",
-  "pose": "She kneels with her cheek against a great new bronze bell, tuning hammer in hand, smiling privately, eyes lowered to the humming metal",
-  "place": "At blue daybreak, in an earth-floored bell foundry with a cooling furnace.",
-  "out": "a loose soft sky linen smock-dress falling to mid-calf, gathered neck, long sleeves rolled to the elbow, a heavy bronze-brown leather apron from collarbone to knee, a red kerchief, leather cuffs, blue stockings, laced boots",
-  "kit": "a small felt-headed bronze tuning hammer, a little handbell",
-  "look": "pale grey-green skin, messy dark plum hair in a loose low tail with long uneven bangs, half-hidden soft violet eyes, slim tusks, bronze bell earrings",
+  "pose": "She sits hunched at her workbench, setting a large violet gem into a gold ring, smiling privately, her eyes down on the gem.",
+  "place": "Late at night, at a cluttered candlelit bench in a tiny attic workshop.",
+  "out": "a loose midnight-blue wool work gown to mid-calf, closed at a round gathered neck, full sleeves held by gold armbands, a fawn suede bib apron with tool pockets, a magnifying lens on a gold chain, dark wool stockings and fawn slippers",
+  "kit": "a tiny hammer, fine tweezers and a violet gemstone ring",
+  "look": "pale grey-green skin, messy dark plum hair in a loose low tail with long uneven bangs, soft violet eyes, slim pale tusks, pointed ears with gold studs",
   "faces": [
    "a shy glance under bangs",
-   "eyes closed, a blissful smile",
-   "glaring under bangs, lips pinched tight",
-   "bangs askew, violet eyes startled"
-  ]
+   "a small, private smile",
+   "a silent pout, bangs down",
+   "violet eyes peeping out, startled"
+  ],
+  "ears": ""
  },
  {
   "id": "tailoring-3",

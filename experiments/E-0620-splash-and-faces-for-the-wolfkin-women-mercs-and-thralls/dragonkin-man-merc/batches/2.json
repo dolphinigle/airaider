@@ -210,22 +210,23 @@
  },
  {
   "id": "two-handed-heavy-1",
-  "plan": "A red storm behind one huge swing",
-  "kind": "movement",
-  "shape": "side swing",
-  "low": false,
+  "plan": "Death knight brooding alone on a frozen throne",
+  "kind": "quiet",
+  "shape": "sit",
+  "low": true,
   "eyes": "viewer",
-  "pose": "He sweeps his huge cleaver-sword sideways through a storm of red light, roaring, his face turned to the viewer.",
-  "place": "Under a stormy evening sky, in a rocky pass by a broken wooden palisade.",
-  "out": "a long loose lichen-grey wool coat closed to the neck, falling to his shins, long sleeves, frost-white wool lining, rust toggles and sash, rust trousers, tall grey boots",
-  "kit": "a huge square-tipped cleaver greatsword with rust-red grip",
-  "look": "massive dark dragon horns, blade-notched, raked back, flat bony cheek plates, long viper-like wedge snout, matt blood-red scales, smoky grey throat, no hair, yellow eyes, three claw scars on snout",
+  "pose": "He sits brooding on a frozen black throne, his burning rune sword planted before him, calm and silent, his half-lidded eyes on the viewer.",
+  "place": "At midnight, in a ruined stone hall full of ice and blue light.",
+  "out": "massive closed pitch-black full plate with jagged edges, shut over chest and belly, blue flame glowing in its seams, spiked shoulder guards, clawed gauntlets, pointed greaves, a tall black collar and a torn oxblood waist cloth",
+  "kit": "a huge black greatsword with runes of blue flame",
+  "look": "a dragon with matt blood-red scales, smoky grey jaw and throat, massive notched dark dragon horns, red tail, pale yellow eyes, three claw scars across the snout",
   "faces": [
-   "eyes nearly closed, slow nose-breath",
-   "snout tipped down, soft-eyed, lips tucked",
-   "grinning too wide, pupils pinpricks",
-   "head tilted, waking, confused squint"
-  ]
+   "a calm, half-lidded silence",
+   "eyes softly closing, jaw eased",
+   "blue-lit eyes, fangs slowly bared",
+   "slit pupils thin, snout lifted"
+  ],
+  "ears": ""
  },
  {
   "id": "weapon-and-shield-2",

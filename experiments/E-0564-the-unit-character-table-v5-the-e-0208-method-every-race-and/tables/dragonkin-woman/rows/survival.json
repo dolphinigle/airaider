@@ -113,9 +113,9 @@
   "group": "survival",
   "job": "Survival (work skill)",
   "id": "survival-4",
-  "name": "Dragonkin honey hunter",
+  "name": "Dragonkin cliff forager",
   "archetypeFamily": "genki",
-  "twist": "A bright, tireless dragonkin honey hunter who climbs wild cliffs for combs and shares them with everyone.",
+  "twist": "A bright, tireless dragonkin forager who climbs wild cliffs for eggs and berries and shares them with everyone.",
   "personality": "bright, tireless, generous, fearless",
   "expression": "a big open grin with wide shining eyes",
   "face": "deep brown skin with a warm sheen on the cheekbones; a long oval adult face with high sculpted cheekbones, a broad soft nose, full lips and a strong chin; wide-set bright amber eyes with slit pupils under straight dark brows; thick black hair in many small braids gathered high on the crown, their ends falling to the nape and wrapped with thin sunflower thread; short ridged honey-amber horns rising close behind the hairline; small brass bead earrings",
@@ -124,25 +124,25 @@
   "mark": "",
   "heightCm": 171,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "crossed halter with laced knee breeches",
-  "clothes": "a sturdy lined sunflower-yellow cloth halter crossed over the bust and tied behind the neck and back, bare shoulders and midriff; deep forest-green canvas breeches fitted to the knee and laced up the outer leg with bee-brown cord, a coil of bee-brown climbing cord slung across the hips on a wide forest-green belt; bare calves and soft bee-brown hide wrap shoes",
+  "clothingSubtype": "crossed halter with knee breeches",
+  "clothes": "a sturdy lined berry-red cloth halter crossed over the bust and tied behind the neck and back, bare shoulders and midriff; moss-green canvas breeches fitted to the knee with berry stains on the thighs, a wide woven belt with small eggshell-blue cloth gathering pouches, eggshell-blue wraps around the forearms; bare calves and soft brown hide wrap shoes",
   "palette": [
    [
-    "sunflower",
-    "#f6c431"
+    "berry red",
+    "#b3264a"
    ],
    [
-    "deep forest",
-    "#23452e"
+    "moss green",
+    "#6c8a3a"
    ],
    [
-    "bee brown",
-    "#6b4423"
+    "eggshell blue",
+    "#a9d8d6"
    ]
   ],
-  "kit": "a brass beeswax smoker pot with a small bellows and a long, slim wooden-handled honey knife",
-  "variant": "smoker pot and honey knife",
-  "work": "Survival: gathers wild honeycomb and herbs, and smokes and cuts the combs for the camp's stores",
+  "kit": "a deep wicker basket of speckled eggs and wild berries, and a short wooden gathering hook",
+  "variant": "wicker basket and gathering hook",
+  "work": "Survival: gathers wild eggs, berries, mushrooms and herbs for the camp's stores",
   "wings": "long narrow honey-amber gliding wings spread wide as she leaps"
  },
  {

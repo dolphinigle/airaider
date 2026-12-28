@@ -112,35 +112,35 @@
   "group": "fire",
   "job": "Fire (Magic fighting style)",
   "id": "fire-4",
-  "name": "Elf pyromancy teacher",
+  "name": "Elf archmage of the burning books",
   "archetypeFamily": "strict disciplinarian",
-  "twist": "An exacting elf teacher of pyromancy who demands clean casting and spotless robes.",
-  "personality": "exacting, composed, stern, dedicated, fair",
+  "twist": "A proud, ageless elf archmage who has corrected five centuries of pupils and lets her burning books turn their own pages.",
+  "personality": "proud, exacting, composed, stern, fair",
   "expression": "a cool, appraising look with one raised brow",
   "face": "a refined, mature adult elf face with fair skin, pointed ears with plain bronze studs, high sculpted cheekbones, a long straight nose, firm lips in muted brick red, stern amber eyes under thin arched brows, and copper-brown hair in a polished French twist with no strand loose",
   "body": "slender",
   "bodyText": "very tall and willowy, long legs, a narrow waist, straight shoulders and light muscle, smooth fair skin",
   "mark": "",
   "heightCm": 181,
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted robe-coat",
-  "clothes": "a long brick ember wool robe-coat tailored close from shoulder to hip and falling straight to the ankle, a high stiff parchment collar, a single row of dark bronze buttons from throat to hem, tight sleeves with parchment cuffs stitched in small ember patterns, a slim dark bronze leather belt, fitted parchment gloves and polished dark brown heeled boots",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long rich archmage's robe",
+  "clothes": "a sweeping garnet velvet archmage's robe, fitted close from shoulder to hip and widening into a long trailing hem embroidered with leaf-gold flames, a tall stiff ivory collar, long hanging outer sleeves lined in ivory silk over tight gold-buttoned undersleeves, a broad ivory stole edged in gold, a jewelled gold girdle and a slim gold circlet across the brow",
   "palette": [
    [
-    "brick ember",
-    "#a8371f"
+    "garnet",
+    "#861a2c"
    ],
    [
-    "parchment",
-    "#f2e4c4"
+    "leaf gold",
+    "#ddb04a"
    ],
    [
-    "dark bronze",
-    "#5c4423"
+    "ivory",
+    "#f4ead2"
    ]
   ],
-  "kit": "a slim black iron wand with a small, steady flame at its tip",
-  "variant": "iron flame wand",
+  "kit": "a tall dark bronze staff topped with a crackling ball of fire, and two open books floating beside her, burning without being consumed",
+  "variant": "archmage's fire staff and floating books",
   "work": "Lore: copies and corrects old spell manuscripts as a scribe in the library"
  }
 ]

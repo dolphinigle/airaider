@@ -101,23 +101,24 @@
  },
  {
   "id": "thrall-crafting-1",
-  "plan": "holding still for the bee on his nose",
-  "kind": "quiet",
-  "shape": "sit",
-  "low": true,
-  "eyes": "away",
-  "pose": "He sits perfectly still among half-built beehives, his plane in his lap, smiling sleepily, his eyes on the bee resting on his nose.",
-  "place": "On a golden afternoon, in a timber workshop with a barred window.",
-  "out": "a wide straw-coloured gunny gown, closed over the chest and hanging loose to the calf, fraying elbow-length sleeves, beeswax-yellow patches, a plain bark-brown cloth belt, bare feet",
+  "plan": "Delivering the new armchair with the overseer asleep in it",
+  "kind": "attitude",
+  "shape": "haul or carry",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He carries a big new armchair in both arms, the overseer asleep in it, smiling mildly, his sleepy eyes on the viewer",
+  "place": "On a golden afternoon, in a timber workshop with barred windows and stacked boards.",
+  "out": "a wide ragged straw-coloured gunny gown hanging loose to the calf, closed over chest and belly, frayed elbow-length sleeves, one faded teal shoulder patch, a broad walnut-brown canvas apron with tool pockets and wood shavings, bare feet",
   "res": "a thin, soft hide collar round his neck, its front smooth and plain",
-  "kit": "a wooden hand plane with a worn round grip",
-  "look": "massive dark dragon horns curved back, gold tips, smooth head with no ears, long round-nosed snout, matt honey-gold scales pale-edged like honeycomb, pale yellow muzzle and belly, no hair, dark brown eyes",
+  "kit": "a carved oak armchair, a hand plane in his apron pocket",
+  "look": "a dragon with matt honey-gold honeycomb scales, pale yellow muzzle, throat, chest and belly, massive dark sabre-curved dragon horns with gold tips, honey-gold tail, soft dark brown eyes",
   "faces": [
-   "one eye shut, mild careful squint",
-   "soft pleased smile, eyes lowered",
-   "lips pressed thin, stern sidelong stare",
-   "eyes round, lips parted, frozen"
-  ]
+   "sleepy eyes, small soft smile",
+   "wide cheeks bunched, eyes shut",
+   "heavy brows sagging, quiet pout",
+   "sleepy lids popped open"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-doctor-1",

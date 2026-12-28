@@ -51,9 +51,9 @@
   "group": "thrall-dark",
   "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-dark-2",
-  "name": "Desert lamp-snuffer attendant thrall",
+  "name": "Desert palace-maid thrall",
   "archetypeFamily": "brainwashed",
-  "twist": "A gentle, blank Desert palace attendant who brings down the dark whenever her master asks for it.",
+  "twist": "A gentle, blank Desert palace maid who draws the curtains and brings down the dark whenever her master asks.",
   "personality": "obedient, placid, gentle, empty",
   "expression": "a small, still smile under empty, unfocused eyes",
   "face": "a Desert face with fair, warm-toned skin, a long straight nose, softly arched brows, smooth high cheekbones and a calm full mouth; pale sand-blonde hair parted in the centre and sleeked into a low ponytail; empty light blue eyes",
@@ -62,35 +62,35 @@
   "mark": "",
   "heightCm": 169,
   "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "a palace attendant's bell-skirted pinafore gown",
-  "clothes": "a floor-length faded aubergine wool pinafore gown, moulded from under the bust to the knees and flaring below like a bell, wide shoulder straps crossing at the back, over a worn-white high-necked blouse with fluted elbow sleeves, a dull brass flame-shaped brooch at the throat, a darned hem, flat aubergine slippers",
+  "clothingSubtype": "fitted palace maid's dress",
+  "clothes": "a faded black maid's dress moulded from the bust to the hips and falling in soft pleats to mid-calf, a high buttoned neck with a small dusty-rose ribbon, short puffed sleeves with worn white cuffs, a narrow white apron with a mended frill, a white frilled headband, darned white stockings and flat black shoes",
   "palette": [
    [
-    "faded aubergine",
-    "#57405e"
+    "faded black",
+    "#38343a"
    ],
    [
     "worn white",
-    "#d9d4cb"
+    "#e4dfd6"
    ],
    [
-    "dull brass",
-    "#a88d50"
+    "dusty rose",
+    "#b67c85"
    ]
   ],
-  "kit": "a long brass candle snuffer with a bell-shaped cap that pours out smooth black darkness",
-  "variant": "candle snuffer",
+  "kit": "a long wooden curtain pole with a brass hook, trailing a smooth sheet of black darkness like a drawn curtain",
+  "variant": "curtain pole of darkness",
   "heritage": "desert",
   "skin": "fair",
   "dress": "western",
   "disposition": "Brainwashed",
-  "before": "A palace attendant who put out the lamps nightly",
+  "before": "A palace maid who drew the curtains each evening",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a long brass candle snuffer",
+  "jobPiece": "a long brass-hooked curtain pole",
   "keepsake": "",
-  "work": "Mage: smothers runaway spell flames under calm darkness as soon as she is told"
+  "work": "Mage: smothers stray spell flames under calm darkness as soon as she is told"
  }
 ]

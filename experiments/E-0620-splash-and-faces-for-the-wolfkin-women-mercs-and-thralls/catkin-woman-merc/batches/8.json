@@ -28,7 +28,7 @@
   "pose": "She kneels beside a sleeping old soldier, drawing soft shadow from his chest into her palm, her calm eyes lifted to the viewer.",
   "place": "In the last hour of night, in a candlelit stone chapel lined with straw beds.",
   "out": "a floor-length shadow-black crepe gown with one bare shoulder, a gathered bodice, a wide dull-rose sash, loose grey-lilac gauze sleeves tied at the wrists, a side slit, flat black slippers",
-  "kit": "veils of soft shadow, a small silver bell on her sash",
+  "kit": "veils of soft shadow, a smoked-silver vial of captured pain on her sash",
   "look": "dark brown skin, long straight black hair parted in the middle and fading to silver ends, heavy-lidded lilac slit-pupilled eyes, sooty black cat ears",
   "faces": [
    "head bowed close, hearing faint breath",
@@ -101,10 +101,10 @@
   "shape": "lie",
   "low": true,
   "eyes": "viewer",
-  "pose": "She sprawls on her side atop a loaded hay cart, dangling her glowing staff bell like a toy, her dimpled grin and eyes on the viewer.",
+  "pose": "She sprawls on her side atop a loaded hay cart, dangling her glowing scallop-topped staff like a toy, her dimpled grin and eyes on the viewer.",
   "place": "On a bright spring afternoon, on a country lane between flowering hedges.",
   "out": "a loose road-sage wool pilgrim's habit closed to the neck and falling to the ankles, long wide sleeves, an open hood, warm rose trim, a sunbeam-yellow fringed sash, a rose cloth scrip, brown leather sandals",
-  "kit": "a pale ash staff with a glowing bronze bell",
+  "kit": "a pale ash staff with a glowing golden scallop",
   "look": "light tan freckled skin, a short honey-blonde bob with choppy fringe and flipped-out ends, bright blue slit-pupilled eyes, dimples, rounded golden cat ears",
   "faces": [
    "humming, gazing up, one ear flopped",
@@ -115,22 +115,23 @@
  },
  {
   "id": "magic-unorthodox-2",
-  "plan": "lifting the cup on the roll she predicted",
+  "plan": "One touch to her temple stops every blade",
   "kind": "attitude",
-  "shape": "lean",
+  "shape": "cast",
   "low": false,
   "eyes": "viewer",
-  "pose": "She leans over the bargaining table and lifts her dice cup as glowing dice rise from under it, her unreadable eyes on the viewer.",
-  "place": "Late on a rainy afternoon, in a marble-floored merchants' hall with green lamps.",
-  "out": "a close-cut table-green brocade waistcoat with ivory buttons, an ivory shirt closed to the neck, long sleeves with black garters, a black neck ribbon, a narrow black mid-calf skirt, black stockings, heeled black ankle boots",
-  "kit": "six large ivory dice glowing green, a black leather dice cup",
-  "look": "light beige skin, a sleek black chin-length bob, side-parted with one white front streak, narrow grey slit-pupilled eyes, black cat ears, ivory studs",
+  "pose": "She touches her temple, other palm raised, as a ring of thrown daggers hangs frozen around her, her unreadable eyes on the viewer.",
+  "place": "On a sunny afternoon, in a panelled trading house with a long oak table.",
+  "out": "a pearl-white wool coat-dress with high collar closed to the neck, long sleeves, small amethyst side buttons, narrow skirt falling to mid-calf with one knee-high slit, wide amethyst satin waistband, long amethyst gloves, silver circlet with violet stone, sheer black stockings, heeled black ankle boots",
+  "kit": "river stones and bent silver spoons floating in violet glow",
+  "look": "light beige skin, sleek black chin-length side-parted bob with one white front streak, black cat ears with white inner fur, narrow grey slit-pupilled eyes, ivory studs",
   "faces": [
-   "eyes lowered, watchful, lips closed",
-   "same face, ears quietly crossed",
-   "eyes lifted slowly, one ear flat",
-   "head tilted sideways, brows raised, blinking"
-  ]
+   "a level, unreadable look",
+   "one mouth corner barely lifted",
+   "grey eyes narrowed to slits",
+   "one ear twitching, brows up"
+  ],
+  "ears": ""
  },
  {
   "id": "melee-unorthodox-3",

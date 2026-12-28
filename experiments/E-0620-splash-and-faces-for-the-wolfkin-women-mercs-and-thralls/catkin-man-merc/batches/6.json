@@ -324,22 +324,23 @@
  },
  {
   "id": "leadership-5",
-  "plan": "Dangling a sealed favour over the banister",
+  "plan": "Vizier smiling beside the throne he means to take",
   "kind": "attitude",
   "shape": "lean",
   "low": false,
   "eyes": "viewer",
-  "pose": "He leans over the banister, dangling a sealed letter just out of reach, smiling smoothly with narrowed eyes on the viewer.",
-  "place": "Late in the morning, on the grand oak staircase of a nobleman's manor.",
-  "out": "a narrow black tailcoat with old-gold buttons, long sleeves, a closed lavender silk waistcoat, white high-collared shirt, black neck bow, white gloves, slim black trousers, polished black buckled shoes",
-  "kit": "a heavy gold ring and lavender-sealed folded letters",
-  "look": "pale fawn fur, fawn chest and belly, lilac-grey mask and large ears, smooth jaw-length ash-blond hair, narrow slanted blue eyes",
+  "pose": "He leans on the back of an empty throne, snake staff in hand, long gold nails stroking its edge, smiling smoothly, narrowed eyes on the viewer.",
+  "place": "At sunset, in a pillared throne room with tall arched windows.",
+  "out": "a floor-length royal violet court robe closed to the throat, wide hanging sleeves lined in viper green, a tall stiff collar, pointed gold-edged shoulders, a gold snake clasp, a broad gold sash, long gold nail guards and curled violet slippers",
+  "kit": "a gold staff topped with a green-eyed hooded snake",
+  "look": "a cat with pale fawn fur, a lilac-grey mask and ears, pale fawn chest and belly, smooth ash-blond side-parted hair to the jaw, narrow slanted blue eyes",
   "faces": [
-   "head bowed, eyes glancing up",
-   "cheeks bunched, chin tucked in thanks",
-   "sugary beam, ears flat back",
-   "lips counting silently, eyes sideways"
-  ]
+   "polite, watchful, narrowed eyes",
+   "a smooth, closed-mouth smile",
+   "smile frozen, whiskers stiff",
+   "ears back, blue eyes unmasked"
+  ],
+  "ears": ""
  },
  {
   "id": "mining-4",

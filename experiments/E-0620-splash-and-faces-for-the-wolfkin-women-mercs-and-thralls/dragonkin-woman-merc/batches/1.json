@@ -77,22 +77,23 @@
  },
  {
   "id": "faith-1",
-  "plan": "Ringing one clear bell amid the battle smoke",
-  "kind": "attitude",
-  "shape": "power stance",
-  "low": false,
+  "plan": "One silent prayer at a wayside shrine",
+  "kind": "quiet",
+  "shape": "kneel or crouch",
+  "low": true,
   "eyes": "viewer",
-  "pose": "She stands unmoved, holding out her ringing handbell as rings of pale light part the smoke, serene, her eyes on the viewer",
-  "place": "At grey dawn, in drifting smoke, on a muddy battlefield below a chapel.",
-  "out": "a long slate-violet wool habit dress closed to the neck and falling to the ankles, wide long sleeves, broad pale linen collar, yellow cord belt, short slate-violet head-cloth, flat dark shoes",
-  "kit": "a polished brass handbell with a wooden handle",
-  "look": "light brown skin, smooth silver centre-parted hair to the collarbones, tranquil grey eyes, simple curved grey horns through the head-cloth",
+  "pose": "She kneels in silent prayer with her staff held against her shoulder, soft light gathering around her, her tranquil eyes on the viewer.",
+  "place": "In soft autumn rain, beneath a small roofed stone shrine beside a country road.",
+  "out": "a long slate-violet wool travelling cloak with short shoulder cape and dusty hem, plain oatmeal wool robe closed to the neck and falling to the ankles, long sleeves, knotted rope belt, brown leather satchel, rolled blanket, short slate-violet head-cloth, thick wool stockings, sturdy walking sandals",
+  "kit": "a worn wooden pilgrim's staff with a white ribbon",
+  "look": "light brown skin, smooth silver hair, centre-parted, straight to the collarbones, simple curved grey horns through the head-cloth, tranquil grey eyes, straight silver brows",
   "faces": [
-   "eyes closed, head tilted, listening",
-   "one eye open, secretly smiling",
-   "eyes wide open, brows perfectly flat",
-   "mouth open, her silence forgotten"
-  ]
+   "serene, lips softly closed",
+   "eyes closing in quiet thanks",
+   "a grave, unblinking look",
+   "silver brows lifted, prayer broken"
+  ],
+  "ears": ""
  },
  {
   "id": "firearm-2",
@@ -310,10 +311,10 @@
   "shape": "lean",
   "low": false,
   "eyes": "viewer",
-  "pose": "She slumps against the doorpost hugging her warm tea pot, a silver bell dangling from one sleeve, mid-yawn, sleepy eyes on the viewer",
+  "pose": "She slumps against the doorpost hugging her warm tea pot, a blue glass hourglass tilting in one sleeve, mid-yawn, sleepy eyes on the viewer",
   "place": "Deep in the night, in the doorway of a candlelit infirmary with wooden cots.",
   "out": "an oversized moon-blue cable-knit wool gown closed to the neck with a huge cowl, falling to the ankles, very long sleeves, plum stocking cap with white tassel, white bed socks, plum felt slippers",
-  "kit": "a round clay tea pot and a small silver bell",
+  "kit": "a round clay tea pot and a blue glass hourglass of silver sand",
   "look": "soft brown skin, very long dark blue wavy hair half pinned up, half-closed silver eyes, thick drooping slate-blue horns beside the ears",
   "faces": [
    "heavy eyelids, a drowsy smile",

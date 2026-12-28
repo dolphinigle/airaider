@@ -85,9 +85,9 @@
   "group": "smithing",
   "job": "Smithing (work skill)",
   "id": "smithing-3",
-  "name": "Tribal gong-smith showman",
+  "name": "Tribal sun-shield smith showman",
   "archetypeFamily": "showman",
-  "twist": "A grand Tribal smith who forges gongs before a crowd and dances between hammer blows.",
+  "twist": "A grand Tribal smith who forges sun shields before a crowd and dances between hammer blows.",
   "personality": "flamboyant, joyful, confident, rhythmic, warm",
   "expression": "a wide, flashing showman's smile",
   "face": "a Tribal face, tanned brown skin, black hair in a tall ponytail tied with short red and blue feathers, flashing hazel eyes, a broad nose, strong cheekbones, gold rings in both pierced ears",
@@ -109,13 +109,13 @@
     "#1a7fd4"
    ],
    [
-    "gong gold",
+    "sun gold",
     "#e8b93f"
    ]
   ],
-  "kit": "a round-headed gong hammer and a gleaming bronze gong disc",
-  "variant": "gong hammer",
-  "work": "Smithing: casting and hammering bronze gongs at the forge",
+  "kit": "a round-headed forging hammer and a gleaming bronze sun shield",
+  "variant": "forging hammer and sun shield",
+  "work": "Smithing: casting and hammering bronze sun shields at the forge",
   "heritage": "tribal",
   "skin": "tanned",
   "dress": "southern"

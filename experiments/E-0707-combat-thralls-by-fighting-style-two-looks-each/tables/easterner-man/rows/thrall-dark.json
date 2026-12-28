@@ -4,9 +4,9 @@
   "group": "thrall-dark",
   "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-dark-1",
-  "name": "Chinese shadow-play master thrall",
+  "name": "Chinese innkeeper thrall",
   "archetypeFamily": "showman",
-  "twist": "A theatrical Chinese shadow-play master who gives the roughest crowd his very best show.",
+  "twist": "A theatrical Chinese innkeeper who pours every cup with a flourish while his shadow tiger prowls between the tables.",
   "personality": "theatrical, proud, charming, tireless",
   "expression": "a sly, inviting smile with one brow lifted high",
   "face": "a Chinese face with fair skin, high sharp cheekbones, a slim high-bridged nose, a clean pointed jaw and long dark red-brown eyes lined in black stage paint; black hair with crimson ends, falling long on one side and cut short on the other",
@@ -16,36 +16,36 @@
   "heightCm": 180,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "chest cutout, stage robe",
-  "clothes": "a faded black-crimson stage robe to the shins, closed to a stiff high collar, with a large oval opening baring the chest, faded-crimson lining in the wide sleeves, the left one torn to the elbow, worn lamp-amber cloud embroidery along the edges, a flat crimson sash, slim black trousers and scuffed cloth boots",
+  "clothingSubtype": "open chest, innkeeper's brocade robe",
+  "clothes": "a faded peacock-green brocade innkeeper's robe hanging open from the collar to the waist over his bare chest and abs, wide sleeves tied back to the elbows with persimmon cord, a persimmon sash holding a folded serving towel, a short, frayed ink-black half apron, slim ink-black trousers and scuffed black cloth shoes",
   "palette": [
    [
-    "stage black",
-    "#29262d"
+    "peacock green",
+    "#1f6a62"
    ],
    [
-    "faded crimson",
-    "#92303f"
+    "persimmon",
+    "#d2713a"
    ],
    [
-    "lamp amber",
-    "#c79345"
+    "ink black",
+    "#26262b"
    ]
   ],
-  "kit": "shadow magic: small flat shadow-play beasts, a tiger and a crane with cut-out patterns, cast from his hands",
-  "variant": "shadow-play beasts",
+  "kit": "a long-spouted copper wine kettle, and a sleek tiger of living shadow prowling at his side",
+  "variant": "shadow tiger and wine kettle",
   "heritage": "chinese",
   "skin": "fair",
   "dress": "eastern",
   "disposition": "Dramatic",
-  "before": "A shadow-play master with his own stage",
+  "before": "An innkeeper with a busy house on a trade road",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
   "restraint": "A narrow dark iron cuff sits on each wrist, the two cuffs separate with no chain between them.",
-  "jobPiece": "shadow-play beasts",
-  "keepsake": "a thin bamboo puppet rod tucked in his sash",
-  "work": "Mage: casts moving shadow beasts on a screen to show apprentices each monster"
+  "jobPiece": "long-spouted copper wine kettle",
+  "keepsake": "an old brass room key on a persimmon cord at his sash",
+  "work": "Mage: sends his shadow tiger round the tower to carry potions to the apprentices"
  },
  {
   "kind": "thrall",

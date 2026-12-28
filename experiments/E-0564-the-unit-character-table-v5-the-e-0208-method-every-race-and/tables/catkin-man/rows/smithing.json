@@ -79,9 +79,9 @@
   "group": "smithing",
   "job": "Smithing (work skill)",
   "id": "smithing-3",
-  "name": "Catkin garden-bell smith",
+  "name": "Catkin kind-hearted coppersmith",
   "archetypeFamily": "innocent sweetheart",
-  "twist": "A kind, innocent catkin who forges garden bells and gives the crooked ones away.",
+  "twist": "A kind, innocent catkin coppersmith who hammers out kitchen pots and gives the crooked ones away.",
   "personality": "kind, trusting, gentle, generous",
   "expression": "a soft, open smile with a faint blush",
   "face": "a gentle adult lion's face, pale straw fur, a cream muzzle with a rosy-brown nose, rounded ears, cheeks over a strong jaw, soft blue eyes with light lashes, a short fluffy wheat-gold mane growing from his crown down to his jaw",
@@ -92,7 +92,7 @@
   "bulge": "large",
   "clothingFamily": "revealing",
   "clothingSubtype": "open chest, sleeveless",
-  "clothes": "a sleeveless baby-green linen shirt unlaced down to the belt and tucked in, showing the bare chest and abs, a sunny yellow neckerchief, snug chestnut wool trousers, a plain chestnut belt with nothing hanging from it, short chestnut work gloves and soft brown boots",
+  "clothes": "a sleeveless baby-green linen shirt unlaced down to the belt and tucked in, showing the bare chest and abs, a cream neckerchief, broad polished copper cuffs on both forearms, snug chestnut wool trousers, a plain chestnut belt with a round copper buckle and nothing hanging from it, short chestnut work gloves and soft brown boots",
   "palette": [
    [
     "baby green",
@@ -100,16 +100,16 @@
    ],
    [
     "chestnut",
-    "#7c452b"
+    "#6b3a26"
    ],
    [
-    "sunny yellow",
-    "#fbdc6a"
+    "bright copper",
+    "#e08a55"
    ]
   ],
-  "kit": "a small hand anvil, a set of clay bell moulds and a few little brass garden bells",
-  "variant": "anvil and bell moulds",
-  "work": "Smithing: casts and tunes small bells at the forge",
+  "kit": "a round-faced wooden mallet, a small hand anvil and a shining, slightly crooked copper cooking pot",
+  "variant": "mallet and copper pot",
+  "work": "Smithing: hammers, tins and rivets copper pots, pans and kettles at the forge",
   "lowerGarment": "snug chestnut wool trousers"
  },
  {

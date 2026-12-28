@@ -153,22 +153,23 @@
  },
  {
   "id": "ranged-unorthodox-3",
-  "plan": "Airborne kick smashes a meteor hammer through targets",
+  "plan": "Leaping off a castle roof, chain sickle whirling",
   "kind": "movement",
   "shape": "leap",
   "low": false,
   "eyes": "viewer",
-  "pose": "He twists in mid-leap and kicks one gilded weight through a bursting straw target, smirking fiercely with his eyes on the viewer.",
-  "place": "On a blazing afternoon, on a grassy archery range lined with straw targets.",
-  "out": "a long flame-coral silk sash crossed over his bare chest and wound round the waist, fitted jade-black breeches, black cloth wrap boots, wide polished gold forearm cuffs",
-  "kit": "two gilded iron weights joined by coral silk cord",
-  "look": "fair skin, glossy black hair in a high spiked tail bound with a gold ring, sleek angled brows, fierce upturned dark eyes, clean-shaven",
+  "pose": "He leaps from a high roof, whirling his long chain sickle around him, smirking fiercely, his face turned to the viewer, eyes on the viewer.",
+  "place": "On a misty night, above the tiled roofs of an old Japanese castle.",
+  "out": "a tight sleeveless black ninja suit, a black mask pulled under his chin, a coral headband and waist sash, black steel-plated bracers, wrapped black trousers and split-toed boots",
+  "kit": "a chain sickle with a long chain and round weight",
+  "look": "Japanese, fair skin, glossy black hair in a high spiked tail bound with a gold ring, fierce upturned dark eyes, clean-shaven",
   "faces": [
-   "glancing sideways, checking the rival's score",
-   "tongue stuck out, one eyelid pulled",
-   "smiling congratulations through grinding teeth",
-   "counting again, finger up, lips moving"
-  ]
+   "a restless, daring stare",
+   "a fierce, winning smirk",
+   "bared teeth, burning narrowed eyes",
+   "wide eyes, smirk knocked off"
+  ],
+  "ears": ""
  },
  {
   "id": "spirit-nature-4",
@@ -180,7 +181,7 @@
   "pose": "He wrestles his bucking red ox spirit back by its blazing horns, teeth gritted, his face turned to the viewer, smouldering eyes on the viewer.",
   "place": "At smoky dusk, in a burning pine forest beside stacks of felled logs.",
   "out": "layered closed armour of ash-blue iron and dark bark, shut over chest and belly, laced with ember-peach cord, one ox-horned iron shoulder guard, bare upper arms, iron bracers, a knee-length oxblood hide skirt, a studded belt, heavy oxblood boots",
-  "kit": "a chest-high glowing red ox spirit and an iron ox bell",
+  "kit": "a chest-high glowing red ox spirit and a heavy iron ox nose-ring on a thick cord",
   "look": "light tan skin, a thick dark red-brown mane tied back with rough locks loose at the temples, thick angled brows, narrow ember-glowing red-brown eyes, no beard",
   "faces": [
    "a patient, quiet frown",
@@ -367,10 +368,10 @@
   "shape": "walk",
   "low": false,
   "eyes": "viewer",
-  "pose": "He struts along his shop counter like a stage, swinging his brass bell, a long silk train behind him, grinning hugely at the viewer.",
+  "pose": "He struts along his shop counter like a stage, twirling his brass-tipped yard measure, a long silk train behind him, grinning hugely at the viewer.",
   "place": "At mid-morning, in a crowded trading house with a high wooden gallery.",
   "out": "a cropped royal violet silk jacket with tangerine roundels, buttoned across the chest, short bell-shaped sleeves, big round bare belly, wide mint silk trousers on a tangerine cord, violet shoes with curled toes",
-  "kit": "a brass hand bell and rolled bolts of patterned silk",
+  "kit": "a long brass-tipped yard measure and rolled bolts of patterned silk",
   "look": "light tan skin, ruddy cheeks, glossy black moustache curled up at the ends, thick looped-up black braid, merry brown eyes, one bright gold fang",
   "faces": [
    "a merry, bargaining twinkle",

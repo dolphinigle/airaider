@@ -286,22 +286,23 @@
  },
  {
   "id": "crafting-3",
-  "plan": "Old soldier watches one bee rest on his hand",
-  "kind": "quiet",
-  "shape": "sit",
-  "low": true,
-  "eyes": "away",
-  "pose": "He sits beside his half-built hive, adze resting in his lap, gazing with tired gentleness at a single bee on his hand.",
-  "place": "On a still spring afternoon, on the porch of a timber workshop facing a flowering meadow.",
-  "out": "a heavy faded-madder wool cloak pinned at one shoulder with a bronze disc, loose straw-coloured long-sleeved tunic falling to the knee, smoke-grey belt and leg wraps, worn leather boots",
-  "kit": "a short-handled carpenter's adze, a half-built wooden box hive",
-  "look": "fair tired skin, rough-cropped greying brown hair, full greying brown beard, deep-set shadowed hazel eyes, strong high-bridged nose, lined forehead",
+  "plan": "Shouldering a broken farm cart, new wheel in hand",
+  "kind": "movement",
+  "shape": "haul or carry",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He heaves up a loaded farm cart with his shoulder, steadying the half-built wheel beside him, weary but gentle, his eyes on the viewer.",
+  "place": "After rain, in late afternoon sun, outside a stone workshop in a farming village.",
+  "out": "a loose straw-coloured wool tunic to the knee, sleeves pushed up his forearms, heavy smoke-grey leather apron scattered with wood shavings, faded-madder scarf pinned with a plain bronze disc, wide work belt with folded measuring cord, smoke-grey leg wraps, thick worn leather boots",
+  "kit": "a half-built wooden wheel, a two-handled drawknife",
+  "look": "a Roman man, fair tired skin, rough-cropped greying brown hair, full greying brown beard, deep-set shadowed hazel eyes, lined forehead",
   "faces": [
-   "head cocked, listening for humming",
-   "small careful smile, tired eyes crinkled",
-   "eyes lowered, lips pressed white",
-   "a flinch, one eye shut"
-  ]
+   "a tired, faraway gentleness",
+   "shadowed eyes warming slowly",
+   "brows heavy, beard clenched",
+   "a pale, remembering stare"
+  ],
+  "ears": ""
  },
  {
   "id": "intimidation-2",

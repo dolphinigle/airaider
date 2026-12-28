@@ -14,16 +14,16 @@ BUILD = {
 MISC = 'other honest jobs that a big company of mercenaries always needs somebody for, away from the usual workplace: hauling, fetching, cleaning, repairs, building, errands, the stores, the yard, the gate, the road, the animals, the laundry, the garden, the harvest, the weather'
 SY = open(HERE + '/work2.md').read().split('WHERE THEY ARE')[0]
 def pool(): return json.load(open(HERE + '/pool/work2.json')) if os.path.exists(HERE + '/pool/work2.json') else {}
-def grow(n=60, rounds=2):
-    D = pool(); J = [(f'{t} {w}', (f'{b[0][0].upper() + b[0][1:]}: {b[1]}' if w == 'station' else b[2])) for t, b in BUILD.items() for w in ('station', 'out')] + [('misc out', MISC)]; J = [j for j in J if j[0] not in D]
+def grow(n=60):
+    D = pool(); WANT = lambda k: 420 if k == 'misc out' else 240; J = [(f'{t} {w}', (f'{b[0][0].upper() + b[0][1:]}: {b[1]}' if w == 'station' else b[2])) for t, b in BUILD.items() for w in ('station', 'out')] + [('misc out', MISC)]; J = [j for j in J if len(D.get(j[0], [])) < WANT(j[0]) - 30]
     def go(z):
-        k, d = z; L = []
-        for i in range(rounds):
+        k, d = z; L = list(D.get(k, []))
+        while len(L) < WANT(k) - 30:
             def ask():
-                q = P.lastjson(P.ask(SY, f'THE WORK: {d}\n\nFill a book of ideas for the artists, for hundreds of different people, from a jolly brute to an icy lady. One idea is 5 to 14 plain words: what they do, with what, to whom, as a movement seen twice. Go far; think of every fantasy role-playing game, castle, circus, army camp and old print you know. Two ideas that would look alike count as one.' + ('\n\nALREADY IN THE BOOK:\n' + '\n'.join('- ' + x for x in L) if L else '') + f'\n\nReply with {n} new ideas, each on ONE line: {{"see": "..."}}.', effort='low', writes=False)[0], n); return [x['see'] for x in q]
+                q = P.lastjson(P.ask(SY, f'THE WORK: {d}\n\nFill a book of ideas for the artists, for hundreds of different people, from a jolly brute to an icy lady. One idea is 5 to 14 plain words: what they do, with what, to whom, as a movement seen twice. Go far; think of every fantasy role-playing game, castle, circus, army camp and old print you know. Two ideas that would look alike count as one. Nobody bleeds, whips themselves, rides or runs away; no young people or young animals.' + ('\n\nALREADY IN THE BOOK:\n' + '\n'.join('- ' + x for x in L) if L else '') + f'\n\nReply with {n} new ideas, each on ONE line: {{"see": "..."}}.', effort='low', writes=False)[0], n); return [x['see'] for x in q]
             L += P.tries(ask, k)
         return k, L
-    with cf.ThreadPoolExecutor(7) as ex:
+    with cf.ThreadPoolExecutor(8) as ex:
         for k, L in ex.map(go, J): D[k] = L; json.dump(D, open(HERE + '/pool/work2.json', 'w'), indent=1, ensure_ascii=False)
     print({k: len(v) for k, v in D.items()})
 def row(s):

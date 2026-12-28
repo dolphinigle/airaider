@@ -4,9 +4,9 @@
   "group": "thrall-polearm",
   "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-polearm-2",
-  "name": "Catkin treasury-guard thrall",
+  "name": "Catkin gate-reaper thrall",
   "archetypeFamily": "stoic warrior",
-  "twist": "Silent and patient, this huge catkin treasury guard bears captivity as calmly as his long watches.",
+  "twist": "A huge, silent catkin reaper in a black hood who waits beside the gate with his great scythe and endless patience.",
   "personality": "silent, patient, steady, dutiful",
   "expression": "a calm, unreadable look with steady eyes",
   "face": "a noble adult white tiger's face with snow-white fur and bold black stripes across the brow and cheeks, a white muzzle, a pale pink nose, a heavy square jaw and still, ice-blue eyes; short sleek fur over his crown, no head hair",
@@ -16,32 +16,32 @@
   "heightCm": 195,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "splint coat",
-  "clothes": "a knee-length armour coat of long upright dull-steel splints riveted in rows, buckled shut from collar to waist with rust-brown hide straps, several splints missing from the skirt, thick faded-indigo padded sleeves with stuffing showing at one elbow, faded-indigo trousers, heavy rust-brown hide boots",
+  "clothingSubtype": "black splint coat with a hooded cloak",
+  "clothes": "a huge, heavy black wool hood and shoulder cloak with openings for his ears, its torn edges falling to the knee; beneath it a closed coat of long black-iron splints riveted in rows over his massive chest, several missing from the skirt; big spiked iron forearm guards; a wide rust-red cloth belt, thick black trousers and iron-plated boots",
   "palette": [
+   [
+    "iron black",
+    "#26282c"
+   ],
    [
     "dull steel",
     "#858b92"
    ],
    [
-    "faded indigo",
-    "#46517a"
-   ],
-   [
-    "rust brown",
-    "#83553a"
+    "rust red",
+    "#7d3a2c"
    ]
   ],
-  "kit": "a bardiche with a long, broad, curved blade on a thick dark wooden shaft, about head height",
-  "variant": "broad-bladed bardiche",
+  "kit": "a massive great scythe with a broad, notched steel blade on a thick, iron-banded black shaft",
+  "variant": "massive broad-bladed scythe",
   "disposition": "Unruffled",
-  "before": "A night guard at a king's treasury",
+  "before": "A reaper who guarded a dead king's gate",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
   "restraint": "A dark iron manacle on each wrist, the two joined by a long hanging chain, and a broad flat iron collar, its front smooth and plain all the way round.",
-  "jobPiece": "a broad-bladed bardiche",
+  "jobPiece": "a massive great scythe",
   "keepsake": "a small old brass key on a cord",
-  "work": "Gladiator: holds the centre of the sand and waits until his challengers tire"
+  "work": "Gladiator: holds the arena gate and waits until his challengers tire"
  }
 ]

@@ -4,35 +4,35 @@
   "group": "faith",
   "job": "Faith (Spirit fighting style)",
   "id": "faith-1",
-  "name": "Wolfkin barefoot lamp-bearer",
+  "name": "Wolfkin barefoot eye-lamp cultist",
   "archetypeFamily": "zealot",
-  "twist": "A devout wolfkin pilgrim who walks barefoot and carries his holy lamp wherever he is needed.",
-  "personality": "humble, tireless, sincere, devout, generous",
+  "twist": "A fanatical wolfkin cultist who walks barefoot behind his eye-shaped lamp and whispers that the sleeper will soon awaken.",
+  "personality": "fanatical, humble, tireless, sincere, soft-spoken",
   "expression": "calm, burning gaze with a small, certain smile",
   "face": "wolf head with dusty grey fur, a clean white muzzle and white brow spots, a darker grey stripe down the bridge of the nose, tall upright ears, bright amber eyes under straight dark brows, a strong narrow jaw; short sleek fur over his crown, no head hair",
   "body": "hunk",
   "bodyText": "athletic, muscular furry build with a trim waist, defined abs and strong walker's thighs and calves; dusty grey fur, white furry chest and stomach",
   "heightCm": 184,
   "bulge": "none",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with a short wrap skirt",
-  "clothes": "a simple ochre cotton wrap skirt, knotted low on one hip and ending above the knee, with a narrow dusk-blue cloth sash; knotted scarlet prayer cords looped around his neck and crossed over his bare furry chest, more scarlet cord wound around one upper arm; dusk-blue cloth wraps on his shins, bare paws",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, hooded cultist's robe",
+  "clothes": "a long abyss-teal hooded robe with wide sleeves, hanging open to the waist over his bare furry chest and abs, the deep hood resting behind his upright ears, a border of stitched gold eyes along its edges, a bone-pale rope belt knotted low, a heavy gold eye pendant on his chest, one side slit to the thigh, bone-pale cloth wraps on his shins and bare paws",
   "palette": [
    [
-    "wrap ochre",
-    "#d99a3d"
+    "abyss teal",
+    "#17484c"
    ],
    [
-    "cord scarlet",
-    "#c23b2a"
+    "eye gold",
+    "#e2ab35"
    ],
    [
-    "soft dusk",
-    "#7c8bb0"
+    "pale bone",
+    "#d8cdb8"
    ]
   ],
-  "kit": "a small hand-sized bronze oil lamp on a short chain, its little golden prayer flame never going out, and a corked oil flask on his sash",
-  "variant": "prayer lamp",
+  "kit": "an eye-shaped bronze lamp on a short chain with a golden flame for its pupil, and a curved ritual knife in his rope belt",
+  "variant": "eye-shaped cult lamp",
   "work": "Mining: cuts coal in the deep seams and hauls it",
   "mark": ""
  },
@@ -68,7 +68,7 @@
     "#e2cf8e"
    ]
   ],
-  "kit": "a plain wooden prayer staff no taller than his shoulder, its head hung with blank white folded-paper streamers and one small brass bell",
+  "kit": "a plain wooden prayer staff no taller than his shoulder, its head hung with blank white folded-paper streamers and topped with a smooth cedar ring",
   "variant": "paper-streamer staff",
   "work": "Doctor: washes, lifts and settles the weakest patients",
   "mark": ""

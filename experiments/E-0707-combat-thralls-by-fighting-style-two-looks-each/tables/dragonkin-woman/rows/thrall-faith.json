@@ -48,9 +48,9 @@
   "group": "thrall-faith",
   "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-faith-2",
-  "name": "Dragonkin token-seller thrall",
+  "name": "Dragonkin cult-recruiter thrall",
   "archetypeFamily": "onee-san",
-  "twist": "Warm and talkative, this dragonkin token seller prays aloud, laughs often and puts nervous fighters at ease.",
+  "twist": "A too-friendly dragonkin cultist who hands out eye pendants, laughs warmly and invites every captive to tonight's little ceremony.",
   "personality": "warm, talkative, unshaken, teasing, devout",
   "expression": "a broad, easy smile with crinkled, friendly eyes",
   "face": "a broad, handsome adult face with rich mahogany skin, strong cheekbones, a wide soft nose and generous lips; smiling gold-brown eyes with slit pupils under thick curved brows; dark indigo hair in many long, thin braids gathered behind; broad ochre-gold horns sweeping back",
@@ -60,31 +60,31 @@
   "heightCm": 179,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a roomy gown of faded ochre sackcloth falling loose to the ankles, with wide sleeves turned back at the forearm and a frayed hem, under a deep shawl collar of layered washed-indigo cloth closed high across the chest; one large tin-grey patch at the knee, and plain rope sandals; only the forearms and feet show",
+  "clothes": "a roomy, floor-length ritual robe of washed-indigo sackcloth with very wide sleeves lined in faded ochre, closed to the throat, its big hood lying down behind her horns; a broad ochre cloth panel down the front painted with a column of plain open eyes; a frayed hem, one tin-grey patch at the knee, a knotted rope belt and rope sandals; only the forearms and feet show",
   "palette": [
    [
-    "faded ochre",
-    "#ae8344"
+    "washed indigo",
+    "#434B78"
    ],
    [
-    "washed indigo",
-    "#4c5475"
+    "faded ochre",
+    "#B58840"
    ],
    [
     "tin grey",
     "#969998"
    ]
   ],
-  "kit": "a shoulder-high blessed wooden walking staff, hung near the top with small blank tin pilgrim tokens",
-  "variant": "pilgrim token staff",
+  "kit": "a shoulder-high wooden staff with a curled top, hung with many small tin eye pendants, and a sheathed curved knife at the belt",
+  "variant": "eye-pendant staff",
   "disposition": "Unruffled",
-  "before": "A seller of blessed tin tokens at a temple gate",
+  "before": "A cultist who welcomed newcomers at a hidden temple",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "light",
   "restraint": "A riveted iron collar sits round her neck, one short length of chain hanging from its front.",
-  "jobPiece": "a blessed walking staff with tin tokens",
+  "jobPiece": "a wooden staff hung with eye pendants",
   "keepsake": "",
-  "work": "Priest: hands blessed tin tokens to visitors and prays aloud for each one"
+  "work": "Priest: hands blessed tin eye pendants to visitors and prays aloud for each one"
  }
 ]

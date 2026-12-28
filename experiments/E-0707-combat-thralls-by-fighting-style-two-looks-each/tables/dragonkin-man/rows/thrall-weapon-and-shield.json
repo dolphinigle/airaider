@@ -4,10 +4,10 @@
   "group": "thrall-weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-weapon-and-shield-1",
-  "name": "Dragonkin night-patrol thrall",
+  "name": "Dragonkin hedge knight thrall",
   "archetypeFamily": "nice guy",
-  "twist": "A neighbourly dragonkin watchman who looks out for everyone and is truly fond of his new household.",
-  "personality": "friendly, dependable, caring, content",
+  "twist": "A poor, honest dragonkin hedge knight in dented armour who guards everyone for free and shares his last supper.",
+  "personality": "honest, friendly, dependable, generous",
   "expression": "a warm, easy smile with kind eyes",
   "face": "a friendly, good-looking adult dragon face with matt moss-green scales and a butter-yellow jaw and throat, a medium-long, rounded, blunt snout, full strong cheeks, warm brown eyes; smooth medium grey-brown horns curving gently back; smooth sides, no ears; no head hair",
   "body": "musclegut",
@@ -15,33 +15,33 @@
   "mark": "",
   "heightCm": 186,
   "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a thick, boxy washed-blue sackcloth jacket quilted in wide upright channels, ending at the waist and closed over his chest and big belly with chunky wooden toggles, a plain round neck, pebble-grey cuffs turned back at the wrists, straw stuffing poking from one shoulder seam, loose pebble-grey trousers, flat straw sandals",
+  "clothingFamily": "armoured, heavy",
+  "clothingSubtype": "dented plate and mail with a patched surcoat",
+  "clothes": "a dented steel breastplate hammered out to fit his big round belly, mismatched shoulder plates, one round and one square, over a coat of old mail to the elbows; a sleeveless washed-blue surcoat, belted with rope, its short skirt covered in butter-yellow and brown cloth patches; plain padded trousers, one steel knee guard, worn hide boots",
   "palette": [
    [
+    "dented steel",
+    "#8f959b"
+   ],
+   [
     "washed blue",
-    "#7089a0"
+    "#6485a8"
    ],
    [
-    "pebble grey",
-    "#8e8b84"
-   ],
-   [
-    "old brass",
-    "#b08d45"
+    "butter yellow",
+    "#dcc274"
    ]
   ],
-  "kit": "a broad-bladed falchion with a plain wooden grip and a six-sided bronze shield with a dented rim",
-  "variant": "falchion, six-sided shield",
+  "kit": "a broad-bladed falchion with a notched edge and a battered triangular knight's shield with flaking plain blue paint",
+  "variant": "falchion, battered knight's shield",
   "disposition": "Devoted",
-  "before": "A city watchman who walked the night rounds",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
+  "before": "A poor wandering knight who guarded villages for free",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "broad falchion and six-sided bronze shield",
-  "keepsake": "an old brass watch whistle on a cord round his neck",
+  "jobPiece": "notched falchion and battered knight's shield",
+  "keepsake": "",
   "work": "Gladiator: guards his partner in team bouts and helps fallen opponents up"
  },
  {

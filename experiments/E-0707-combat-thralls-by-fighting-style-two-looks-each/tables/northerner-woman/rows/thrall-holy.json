@@ -51,9 +51,9 @@
   "group": "thrall-holy",
   "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-holy-2",
-  "name": "Slavic lamplighter thrall",
+  "name": "Slavic vampire-hunter thrall",
   "archetypeFamily": "chuunibyou",
-  "twist": "A theatrical Slavic lamplighter who swears grand oaths against the darkness and expects the whole arena to listen.",
+  "twist": "A theatrical Slavic vampire hunter who swears grand oaths against the night and cracks a blazing whip of holy light.",
   "personality": "theatrical, fervent, proud, brave",
   "expression": "a blazing, wide-eyed look with a grand, daring smile",
   "face": "a Slavic face, a grown woman's, with luminous fair skin, wide sculpted cheekbones, a slim straight nose, full rose lips and a defined chin; jet-black hair in a high ponytail with long loose side locks; burning pale-gold eyes under sharply arched black brows",
@@ -62,35 +62,35 @@
   "mark": "",
   "heightCm": 172,
   "clothingFamily": "revealing",
-  "clothingSubtype": "halter top with a cleavage keyhole over full-length trousers, theatrical half-cape",
-  "clothes": "a smoke-white halter blouse of firm lined cotton with a cleavage keyhole, its hem tucked into high-waisted, very wide faded-ultramarine wool trousers with lamp-gold side buttons, one missing; a tattered ultramarine half-cape with a singed hem hangs from the left shoulder; scuffed black boots; bare arms and upper back",
+  "clothingSubtype": "sleeveless long hunter's coat open over a halter blouse with a cleavage keyhole",
+  "clothes": "a long sleeveless hunter's coat of faded crimson wool, its high collar turned back and its tattered skirts reaching the calves, worn open over a fitted smoke-white halter blouse with a cleavage keyhole; high-waisted black wool breeches, a wide belt holding a row of small stoppered holy-water vials and one garlic bulb, scuffed tall black boots; bare arms and shoulders",
   "palette": [
    [
-    "faded ultramarine",
-    "#4C5E93"
-   ],
-   [
-    "lamp gold",
-    "#D5B05B"
+    "faded crimson",
+    "#8E2F3A"
    ],
    [
     "smoke white",
     "#DCDAD3"
+   ],
+   [
+    "worn black",
+    "#2A282C"
    ]
   ],
-  "kit": "a long whip of blazing white light springing from a short brass lamplighter's handle",
-  "variant": "whip of light",
+  "kit": "a long whip of blazing white light springing from a short silver-bound handle, and small glass vials of holy water",
+  "variant": "whip of holy light",
   "heritage": "slavic",
   "skin": "fair, luminous",
   "dress": "western",
   "disposition": "Dramatic",
-  "before": "A lamplighter in a great foggy city",
+  "before": "A vampire hunter who guarded a great foggy city",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
   "restraint": "A rough dark iron cuff on each wrist, the two joined by a long iron chain, and a riveted iron collar around her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a whip of white light with a brass handle",
-  "keepsake": "a small brass lamp key on a cord at her waist",
-  "work": "Priest: lights the shrine's hanging lamps with sparks of white light and grand vows"
+  "jobPiece": "a whip of white light with a silver-bound handle",
+  "keepsake": "a small silver-capped holy-water vial on a cord at her waist",
+  "work": "Priest: blesses rows of water vials at the shrine with sparks of white light and grand vows"
  }
 ]

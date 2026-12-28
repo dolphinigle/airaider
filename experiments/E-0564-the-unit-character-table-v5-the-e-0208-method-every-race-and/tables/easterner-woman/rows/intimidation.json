@@ -160,10 +160,10 @@
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-5",
-  "name": "Japanese silver-streaked gate guard",
+  "name": "Japanese silver-streaked shogun",
   "archetypeFamily": "haunted veteran",
-  "twist": "A weary Japanese gate guard whose distant stare makes even drunk soldiers lower their voices.",
-  "personality": "weary, quiet, watchful, dependable",
+  "twist": "A weary, silver-streaked Japanese shogun who has buried too many armies and quiets a whole camp by raising her war fan.",
+  "personality": "weary, quiet, watchful, commanding, dependable",
   "expression": "a distant, tired stare with a still mouth",
   "face": "a handsome Japanese face in her late thirties with fair skin, strong cheekbones, a slightly aquiline nose and faint shadows under the eyes; tired, deep-set dark eyes, straight brows and pale lips; black hair heavily streaked with early silver, loose to the shoulders and parted at one side",
   "body": "curvy",
@@ -171,25 +171,25 @@
   "mark": "",
   "heightCm": 166,
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "worn samurai half-armour",
-  "clothes": "an old samurai cuirass of rust-brown iron plates laced with faded indigo cord, with matching laced thigh guards and a single shoulder plate on the left; beneath it a washed-out indigo kimono with sleeves tied back, the collar loose at the throat, pale straw-coloured trousers gathered into cloth shin wraps, iron-backed hand guards and straw sandals",
+  "clothingSubtype": "shogun's lacquered samurai armour with war coat",
+  "clothes": "a lacquered midnight-indigo samurai helmet with two low curved gold horns and an open face, full layered armour of indigo lacquered plates laced with pale straw cord, broad square shoulder guards, a hanging skirt of laced plates, a sleeveless straw-white brocade war coat with gold edging, indigo trousers, armoured shin guards and straw sandals",
   "palette": [
    [
-    "faded indigo",
-    "#5a6687"
+    "midnight indigo",
+    "#2c3766"
    ],
    [
-    "rusted iron",
-    "#7a4b36"
+    "antique gold",
+    "#b98f3e"
    ],
    [
     "pale straw",
-    "#dcd0a8"
+    "#e6dcb8"
    ]
   ],
-  "kit": "a heavy iron-ribbed war fan with a plain pale straw face and a faded indigo tassel",
-  "variant": "iron war fan",
-  "work": "Intimidation: gate guard of the thrall house, turning back troublemakers and runaways",
+  "kit": "a heavy iron-ribbed war fan with a midnight-indigo face, a plain gold sun disc and a straw-coloured tassel",
+  "variant": "commander's iron war fan",
+  "work": "Intimidation: commands the gate of the thrall house, turning back troublemakers and escaping captives",
   "heritage": "japanese",
   "skin": "fair",
   "dress": "eastern"

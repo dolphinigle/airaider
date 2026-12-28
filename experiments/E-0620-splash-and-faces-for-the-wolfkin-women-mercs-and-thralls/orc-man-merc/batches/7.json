@@ -248,22 +248,23 @@
  },
  {
   "id": "artistry-2",
-  "plan": "Blushing juggler lunges to save falling clubs",
+  "plan": "Carving at full speed, the spoon still lopsided",
   "kind": "movement",
-  "shape": "throw",
-  "low": false,
-  "eyes": "away",
-  "pose": "He lunges to save one falling club while four more tumble above him, blushing hard with a hopeful smile, his eyes glancing shyly aside",
-  "place": "On a balmy early evening, in a galleried inn courtyard hung with lanterns and ivy.",
-  "out": "a snug hip-length tunic in sunny-yellow and violet checks, closed to the neck with a short cream collar, long sleeves with cream cuffs, narrow violet belt, close violet hose, soft yellow ankle shoes",
-  "kit": "five wooden juggling clubs banded yellow, violet and cream",
-  "look": "pale sage-green skin with blushing cheeks, floppy sandy-brown bowl cut, bright green eyes, thick straight brows, two short neat tusks, clean-shaven",
+  "shape": "work with the hands",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He sits carving a lopsided wooden spoon with a strong knife stroke, shavings flying everywhere, blushing with a hopeful smile, eyes on the viewer.",
+  "place": "On a winter evening, by the hearth of a cosy, low-beamed tavern.",
+  "out": "a snug birch-cream knitted wool shirt showing the line of his chest and arms, closed at the neck, sleeves pushed to the elbow, short russet leather apron with wood shavings in its pocket, cloth wrap on one thumb, close cornflower-blue wool trousers, soft russet ankle boots",
+  "kit": "a short carving knife, a curved gouge, a lopsided spoon",
+  "look": "pale sage green skin, floppy sandy-brown bowl cut, two short neat tusks, bright green eyes, thick straight brows, clean-shaven",
   "faces": [
-   "biting his lip, concentrating",
-   "a bashful, blushing beam",
-   "a stubborn, pink-cheeked frown",
-   "blushing to the ear tips"
-  ]
+   "bashful, hopeful, a little pink",
+   "a beaming, tusky blush",
+   "tusks jutting, stubborn pout",
+   "green cheeks scarlet, tusks apart"
+  ],
+  "ears": ""
  },
  {
   "id": "cooking-1",

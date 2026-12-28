@@ -4,9 +4,9 @@
   "group": "thrall-magic-unorthodox",
   "job": "Unorthodox (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-magic-unorthodox-2",
-  "name": "Orc clock-keeper thrall",
+  "name": "Orc time mage thrall",
   "archetypeFamily": "onee-san",
-  "twist": "Nothing ruffles this warm, unhurried orc clock keeper, who teases the anxious until they breathe easily.",
+  "twist": "A warm, unhurried orc time mage who slows the falling sand and teases the anxious, since there is always time.",
   "personality": "warm, unhurried, teasing, composed",
   "expression": "a slow, teasing smile with relaxed, half-lidded eyes",
   "face": "a beautiful mature orc face with golden-green skin, a soft heart shape, a smooth rounded nose, full rosewood-painted lips and two small, polished tusks; long pointed ears with brass drop earrings; heavy-lidded topaz eyes under arched black brows; glossy black hair in hip-length waves over one shoulder",
@@ -15,32 +15,32 @@
   "mark": "",
   "heightCm": 181,
   "clothingFamily": "revealing",
-  "clothingSubtype": "low-cut evening waistcoat with wide velvet trousers",
-  "clothes": "a sleeveless rosewood velvet evening waistcoat, firmly lined and fitted to the waist, with broad pearl satin lapels plunging low over the cleavage to three antique-brass buttons, very wide high-waisted rosewood velvet trousers sweeping the floor like a skirt, faded brass circles embroidered down the outer seams, worn pearl satin slippers; shoulders and arms bare",
+  "clothingSubtype": "off-the-shoulder mage's gown with a low neckline",
+  "clothes": "a floor-length dusk-violet velvet mage's gown, firmly lined, its wide neckline lying off both shoulders and dipping low over the cleavage, long sleeves that open at the elbow and trail, rings of tarnished brass hour marks embroidered round the full skirt, a broad sand-gold satin girdle rubbed thin at the edges, worn violet slippers",
   "palette": [
    [
-    "rosewood",
-    "#8e4a4f"
+    "dusk violet",
+    "#5d4a7d"
    ],
    [
-    "antique brass",
-    "#a8843f"
+    "sand gold",
+    "#dcbf83"
    ],
    [
-    "pearl",
-    "#e9e5dc"
+    "tarnished brass",
+    "#947339"
    ]
   ],
-  "kit": "a heavy brass clock pendulum on a long chain, its round disc trailing slow, pale-gold rings of time magic",
-  "variant": "time pendulum",
+  "kit": "a floating brass-framed hourglass as big as her head, its glowing golden sand slowed to drifting grains that circle it",
+  "variant": "floating hourglass, slowed sand",
   "disposition": "Unruffled",
-  "before": "A clock keeper in a quiet city tower",
+  "before": "A time mage in a quiet city tower",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a brass clock pendulum",
+  "jobPiece": "a floating brass hourglass",
   "keepsake": "",
-  "work": "Mage: slows unstable spells with her pendulum until the other mages can mend them"
+  "work": "Mage: slows unstable spells with her hourglass until the other mages can mend them"
  }
 ]

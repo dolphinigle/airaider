@@ -82,23 +82,24 @@
  },
  {
   "id": "thrall-dark-1",
-  "plan": "Snack in the fireplace while the shadow brush sweeps",
+  "plan": "Sweet potion for the nervous fighters before their bout",
   "kind": "attitude",
-  "shape": "sit",
-  "low": true,
+  "shape": "lean",
+  "low": false,
   "eyes": "viewer",
-  "pose": "She lounges inside a huge cold fireplace eating honey cake while her brush sweeps by itself, smiling lazily, her eyes on the viewer.",
-  "place": "Early morning, in the masters' empty feast hall, dirty plates still on the tables.",
-  "out": "a soot-streaked dove-blue sackcloth wrap blouse off both shoulders with a deep lined neckline and loose ragged sleeves, a wide brick-red waist cloth, a full soot-black skirt tucked up at one side, darned brick-red stockings, flat black cloth shoes",
+  "pose": "She leans on her crooked broom, holding out a small glowing potion with a lazy smile, her eyes on the viewer.",
+  "place": "By lamplight, in the gladiators' waiting room, with chained fighters along the benches.",
+  "out": "a patched, drooping soot-black pointed felt hat worn far back, a faded plum sackcloth off-shoulder wrap blouse with ragged sleeves, a honey-yellow waist cloth hung with potion bottles, a torn soot-black ankle-length skirt, flat black cloth shoes",
   "res": "",
-  "kit": "a honey cake; a round chimney brush trailing black shadow",
-  "look": "olive skin, ash-silver hair in a loose low bun with falling strands, silver cat ears with black tips, plum eyes with slit pupils, dark arched brows",
+  "kit": "a crooked broom, sweet potion, black shadow cat",
+  "look": "ash-silver hair in a loose low bun with falling strands, silver cat ears with black tips, olive skin, plum eyes with slit pupils",
   "faces": [
-   "lazy, half-lidded knowing smile",
-   "eyes shut, purring grin",
-   "one brow up, smile cooling",
-   "plum eyes pop fully open"
-  ]
+   "lazy half-lidded knowing smile",
+   "purring grin, ears tipped sideways",
+   "slow flat stare, ears back",
+   "eyes round, ears bolt upright"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-draconic-1",
@@ -171,7 +172,7 @@
   "place": "At blue dusk, in falling snow, on the open stone stairs of the mages' tower.",
   "out": "a knee-length soot-grey sackcloth overtunic with short wide sleeves, a deep keyhole neckline and singed ragged hem, a broad rust-coloured waist cloth, patched pale-ash trousers cropped below the knee, flat rope sandals",
   "res": "a knotted rawhide cord collar, and a rough dark iron manacle on each wrist, joined by a chain",
-  "kit": "a great iron basket of coals; a heavy bronze hand bell",
+  "kit": "a great iron basket of coals; a long iron fire hook wreathed in low flames",
   "look": "dark umber skin, deep red locs tied low at the back, upright black cat ears, ember-orange eyes with slit pupils under heavy lids, full closed lips",
   "faces": [
    "grave, level, silent gaze",
@@ -642,23 +643,24 @@
  },
  {
   "id": "thrall-spirit-unorthodox-2",
-  "plan": "Her supper bell brings ghosts to the soup queue",
-  "kind": "attitude",
-  "shape": "power stance",
+  "plan": "Beating the linen, her sheet ghosts awaiting orders",
+  "kind": "quiet",
+  "shape": "work with the hands",
   "low": false,
-  "eyes": "viewer",
-  "pose": "She stands upright ringing her raised iron bell as ghosts join the captives' soup queue, smiling serenely, her blank eyes on the viewer.",
-  "place": "On a foggy evening, in a cobbled barracks courtyard beside a steaming soup cauldron.",
-  "out": "a faded apricot wool dress falling to the ankles, with a deep square neckline, a firm fitted bodice, narrow side openings crossed with faded-rose laces, long wide bell sleeves, a dull-silver cord belt and a mended hem, worn grey felt shoes",
-  "res": "a broad iron collar round her neck, its front smooth and plain all the way round",
-  "kit": "a long-handled iron bell and two small pale wisp ghosts",
-  "look": "light honey skin, champagne-beige hair in two smooth hip-length plaits, beige cat ears, large half-lidded blank rose eyes with faint slit pupils, plump rose lips",
+  "eyes": "away",
+  "pose": "She beats wet white linen with her paddle while two sheet ghosts hover beside her, smiling softly, blank eyes gazing far away",
+  "place": "On a bright, windy morning, at the stone trough of a high-walled laundry yard.",
+  "out": "an ankle-length faded apricot wool dress with a deep square neckline, fitted bodice, faded-rose side lacing and rolled sleeves, a long linen-white apron with clothes pegs along the waistband, worn wooden clogs",
+  "res": "a broad iron collar round her neck, its front smooth and plain",
+  "kit": "a flat wooden washing paddle and wet white linen",
+  "look": "champagne-beige hair, hip-length, in two smooth plaits, beige cat ears, light honey skin, plump rose lips, large, half-lidded blank rose eyes",
   "faces": [
-   "faint smile, half-lidded blank gaze",
-   "wide glassy beam, cheeks flushed",
-   "smile fixed, brows drawn down",
-   "smile gone, eyes suddenly clear"
-  ]
+   "soft fixed smile, distant eyes",
+   "same smile, brighter glassy eyes",
+   "still smiling, cat ears flat",
+   "smile stays, ears shoot up"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-throwing-2",
@@ -702,22 +704,23 @@
  },
  {
   "id": "thrall-weapon-and-shield-1",
-  "plan": "Calmly walking a bee swarm past terrified guards",
+  "plan": "Asked to be the gate, she is the gate",
   "kind": "attitude",
-  "shape": "walk",
+  "shape": "brace or block",
   "low": false,
   "eyes": "away",
-  "pose": "She walks slowly, carrying a bee swarm hanging from her long honey paddle, smiling softly, her eyes lowered to the bees.",
-  "place": "On a warm late morning, in the thrall pens' fenced yard, guards cowering behind barrels.",
-  "out": "a worn honey-amber linen gown wrapped closely across the front, with a modest crossed neckline, short sleeves edged in wax cream, a wide smoke-brown cloth sash high round the ribs, an overlapping calf-length skirt with cream patches and a frayed hem, bare feet",
+  "pose": "She stands in for a broken gate, holding back butting goats with her tall shield, smiling softly, her eyes lowered to them.",
+  "place": "On a wet grey morning, at the goat pen beside the thralls' timber barracks.",
+  "out": "a faded slate-blue wool gown wrapped across the front with a modest crossed neckline, short frayed sleeves and a calf-length skirt patched in dull brass yellow, a wide oak-brown cloth sash, a big ring of old iron keys, bare feet",
   "res": "a wide rough-hide cuff on each wrist, tied shut with cord, the two not joined",
-  "kit": "a heavy wooden honey paddle and a round coiled-straw shield",
-  "look": "golden-brown skin, thick chestnut hair in one heavy side braid, russet cat ears with cream tufts, gentle amber slit eyes with sleepy lids, long rounded nose",
+  "kit": "a tall iron-studded oak-plank shield and a wooden cudgel",
+  "look": "thick chestnut hair in one heavy side braid, russet cat ears with cream tufts, golden-brown skin, gentle amber eyes with slit pupils and sleepy lids",
   "faces": [
-   "calm mouth, eyes lowered",
-   "warm laugh, full cheeks flushed",
-   "hurt frown, eyes finally direct",
-   "amber eyes round, ears back"
-  ]
+   "sleepy lids, small soft smile",
+   "cheeks round, ears gently drooping",
+   "lips pressed, troubled lowered brow",
+   "sleepy eyes suddenly round, tufts up"
+  ],
+  "ears": ""
  }
 ]

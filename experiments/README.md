@@ -586,4 +586,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0707](E-0707-combat-thralls-by-fighting-style-two-looks-each/) | combat thralls by fighting style, two looks each | sim | done | "Yes: 663 new combat thralls written at the length, mix and plainness of the old rows; with the 321 existing places and E-0705's 24 every style has its 2 looks. Waits for the designer's word." | 2026-12-27 |
 | [E-0708](E-0708-the-map-screen-for-v6-the-world-map-in-the-bestiary-to-look-/) | The map screen for v6: the world map in the Bestiary, to look around | lab | running |  | 2026-12-28 |
 | [E-0709](E-0709-the-increase-tier-pictures-every-building-as-a-small-island-/) | The increase-tier pictures: every building as a small island of land, tiers 1 to 4 | sim | running |  | 2026-12-27 |
+| [E-0710](E-0710-the-cast-mended-varied-work-pictures-fewer-bells-the-missing/) | the cast mended: varied work pictures, fewer bells, the missing RPG jobs | lab | running |  | 2026-12-28 |
 <!-- index:end -->

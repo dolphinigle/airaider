@@ -40,10 +40,10 @@
   "group": "two-handed-heavy",
   "job": "Two-handed heavy (Melee fighting style)",
   "id": "two-handed-heavy-2",
-  "name": "Catkin slab-greatsword ironclad",
+  "name": "Catkin scorched-iron dragon slayer",
   "archetypeFamily": "stoic warrior",
-  "twist": "A broad, unshakable catkin who carries a slab-like greatsword and lets its weight answer.",
-  "personality": "stoic, steady, patient, dependable",
+  "twist": "A silent, unshakable catkin dragon slayer in scorched armour who lets her slab of a sword and tooth necklace speak.",
+  "personality": "stoic, silent, steady, patient, dependable",
   "expression": "a calm, level gaze with closed lips",
   "face": "deep brown skin, a broad handsome adult face with high round cheekbones, a wide nose, full lips and a strong jaw; steady gold eyes under heavy lids; a thick tawny mane of hair tied back at the nape; rounded tawny lioness ears",
   "body": "thick",
@@ -51,24 +51,24 @@
   "mark": "",
   "heightCm": 180,
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "heavy plate with bare upper arms and a fur mantle",
-  "clothes": "matt blackened iron plate with a wide rounded breastplate, heavy forearm guards, broad thigh plates and plated boots, the upper arms left bare, a shaggy tawny fur mantle over the shoulders, and a deep crimson quilted skirt to the knee under the plates",
+  "clothingSubtype": "scorched heavy plate with bare upper arms and a burnt cloak",
+  "clothes": "heavy ash-grey plate burnt black along its edges, with a wide rounded breastplate marked by an old blast of flame, one huge soot-stained shoulder guard, massive forearm guards and plated boots, her powerful upper arms bare, a double-strung necklace of long dragon teeth, a charred ember-orange cloak burnt ragged at the knee and a thick quilted black skirt under broad thigh plates",
   "palette": [
    [
-    "black iron",
-    "#2e3236"
+    "ash grey",
+    "#96918a"
    ],
    [
-    "tawny",
-    "#b88a4e"
+    "scorch black",
+    "#2b2624"
    ],
    [
-    "deep crimson",
-    "#7a1420"
+    "ember orange",
+    "#bf5a22"
    ]
   ],
-  "kit": "a huge slab-like greatsword with a wide single-edged cleaver blade, a square-cut tip and a long crimson-wrapped grip",
-  "variant": "cleaver greatsword",
+  "kit": "a huge slab-like greatsword as broad as a door plank, with a square-cut tip, a fire-stained blade and a long leather-wrapped grip",
+  "variant": "dragon-slaying slab greatsword",
   "work": "Athletics: hauls and stacks the heaviest logs in the Work Yard"
  },
  {

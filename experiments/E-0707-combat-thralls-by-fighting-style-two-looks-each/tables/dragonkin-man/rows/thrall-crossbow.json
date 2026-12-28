@@ -49,10 +49,10 @@
   "group": "thrall-crossbow",
   "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-crossbow-2",
-  "name": "Dragonkin siege-loader thrall",
+  "name": "Dragonkin witch hunter thrall",
   "archetypeFamily": "blind loyalist",
-  "twist": "His master's word is law to this iron-grey dragonkin siege loader, who spans his crossbow only on command.",
-  "personality": "obedient, disciplined, steadfast, serious",
+  "twist": "An obsessed dragonkin witch hunter who follows his order's word as law and loads silver bolts at the first whisper.",
+  "personality": "obsessive, obedient, disciplined, steadfast, serious",
   "expression": "a level, unblinking stare with a firm jaw",
   "face": "a solid, handsome adult dragon head with iron-grey scales, a white throat and lower jaw, a short, square, blunt snout, a broad heavy chin, neat bony plates over the brows, thick straight grey dragon horns angled back, smooth sides to his head, no ears, unblinking red eyes; no head hair",
   "body": "bara",
@@ -60,33 +60,33 @@
   "mark": "",
   "heightCm": 191,
   "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a dull-blue tunic cut from a coarse army blanket, high-necked and square at the shoulders, belted tight at the waist with a wide brick-red cloth strip, long close sleeves stretched over his arms and frayed at the wrists, a ragged hem at the upper thigh, narrow dark-umber trousers patched at both knees, umber footwraps",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted long coat with a shoulder cape",
+  "clothes": "a tall, dented soot-black hat with a broad brim and a tarnished silver buckle, set in front of his horns; a long umber-brown wool coat buttoned tight over his massive chest and arms, with a short shoulder cape, scorched skirts and a split elbow seam; a wide hide belt holding wooden stakes; close soot-black trousers and scuffed heavy boots",
   "palette": [
    [
-    "dull blue",
-    "#586f8f"
+    "umber brown",
+    "#5a4334"
    ],
    [
-    "dark umber",
-    "#4a3b31"
+    "soot black",
+    "#2b2927"
    ],
    [
-    "brick red",
-    "#97503f"
+    "tarnished silver",
+    "#a3a6a8"
    ]
   ],
-  "kit": "a tall, heavy crossbow with three bolts side by side, and an iron spanning lever",
-  "variant": "triple-bolt crossbow",
+  "kit": "a tall, heavy crossbow with three silver-headed bolts side by side, and a small iron lantern hanging at the belt",
+  "variant": "triple silver-bolt crossbow",
   "disposition": "Blind loyalty",
-  "before": "A loader who spanned great crossbows for a siege crew",
-  "clothesKind": "rags",
-  "ragsCut": "fitted",
+  "before": "A witch hunter sworn to a strict order",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
   "restraintWeight": "very light",
   "restraint": "A thin rawhide cord is tied round his thick neck as a collar, plain and smooth all the way round.",
-  "jobPiece": "triple-bolt crossbow",
+  "jobPiece": "triple-bolt crossbow with silver bolts",
   "keepsake": "",
-  "work": "Marksman: spans his heavy crossbow by hand and looses three bolts on command"
+  "work": "Marksman: spans his heavy crossbow by hand and looses three silver bolts on command"
  }
 ]

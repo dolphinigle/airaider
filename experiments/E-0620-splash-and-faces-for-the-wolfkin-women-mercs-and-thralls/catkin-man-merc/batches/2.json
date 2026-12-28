@@ -39,22 +39,23 @@
  },
  {
   "id": "dark-4",
-  "plan": "Sweeping living night across the graveyard gate",
-  "kind": "movement",
-  "shape": "cast",
+  "plan": "Walking the wall with darkness streaming behind him",
+  "kind": "attitude",
+  "shape": "walk",
   "low": false,
   "eyes": "viewer",
-  "pose": "He sweeps his cloak of living night across the graveyard gate like a great dark wave, his calm, level eyes on the viewer.",
-  "place": "At midnight, under a full moon, at an iron graveyard gate between yew hedges.",
-  "out": "a close charcoal-green wool tunic closed to the neck with long fitted sleeves, crossed tarnished-silver chains, a wide dark belt with a red wax moon seal, green-black trousers, heavy dark boots",
-  "kit": "a cloak of smoky living night with faint pale stars inside",
-  "look": "smoky charcoal tiger fur with pale silver stripes, silver-grey muzzle and chest, no head hair, moon-pale eyes",
+  "pose": "He walks slowly toward us, his vast cloak of living darkness spreading like smoke behind him, solemn and calm, eyes on the viewer.",
+  "place": "At nightfall, under the first stars, along the top of an old stone town wall.",
+  "out": "a close midnight-blue quilted wool tunic stretched over his chest and arms, closed to the neck, long fitted sleeves, pewter crescent badge, broad black baldric, wide belt with heavy gate-key ring, dark leather bracers, fitted black trousers, tall soft black boots with dull ochre cuffs",
+  "kit": "a smoky cloak of living darkness with faint stars",
+  "look": "a black tiger, smoky charcoal fur with pale silver stripes, silver-grey muzzle, chest and belly, small rounded ears, moon-pale eyes, no head hair",
   "faces": [
-   "a still, watchful gaze",
-   "eyes softened, mouth still firm",
-   "brows low, pale eyes burning",
-   "eyes wide as moons"
-  ]
+   "solemn, moon-eyed, mouth firm",
+   "a slow, peaceful blink",
+   "a silent snarl, white fangs",
+   "ears turned, pale eyes huge"
+  ],
+  "ears": ""
  },
  {
   "id": "elemental-1",

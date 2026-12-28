@@ -41,23 +41,24 @@
  },
  {
   "id": "thrall-artistry-4",
-  "plan": "Puppet knight swoops to battle over the supper table",
+  "plan": "Painter performs his dragon tale while supper goes cold",
   "kind": "movement",
-  "shape": "turn",
+  "shape": "power stance",
   "low": false,
-  "eyes": "away",
-  "pose": "He whirls on the supper table, swooping his knight puppet through the air, grinning breathlessly, his shining eyes on the puppet.",
-  "place": "On a winter evening, in the thralls' lantern-lit supper hall, chained captives cheering over their bowls.",
-  "out": "a close faded-navy tunic with short frayed sleeves and scattered scrap-cream cloth stars, a rope crossbelt, slim dull-brown trousers with a darned knee, scrap-cream foot wraps",
+  "eyes": "viewer",
+  "pose": "He acts out a dragon fight on a supper bench, painted shield held high, brush raised, shining eyes on the viewer.",
+  "place": "At supper time, in the thralls' crowded timber eating hall with tin bowls.",
+  "out": "a close sleeveless tunic of faded paint-blue linen smeared with vermilion and yellow finger marks, a wide hide belt full of brushes, slim, spattered bare-wood-brown trousers, a vermilion rag round one bare upper arm, frayed foot wraps",
   "res": "",
-  "kit": "a small wooden knight hand puppet with painted shield",
-  "look": "fresh sea-green skin, choppy teal hair to the ears with one stubborn cowlick, shining orange eyes, thin expressive brows, neat medium tusks",
+  "kit": "a half-painted knight-and-dragon round shield and a loaded brush",
+  "look": "an orc with fresh sea-green skin, choppy teal hair to the ears with one stubborn cowlick, neat medium tusks, thin expressive brows, shining orange eyes",
   "faces": [
-   "lips parted mid-word, eyes bright",
-   "mid-speech, eyes blazing, chin nobly high",
-   "villain's sneer, one brow hooked",
-   "real tears, biting his knuckles"
-  ]
+   "bright stare, lips already moving",
+   "breathless tusky grin, cowlick bouncing",
+   "thin brows knotted, wounded artist",
+   "orange eyes blazing, awestruck gape"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-athletics-4",

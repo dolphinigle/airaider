@@ -160,9 +160,9 @@
   "group": "smithing",
   "job": "Smithing (work skill)",
   "id": "smithing-5",
-  "name": "Nordic cowbell caster",
+  "name": "Nordic iron smelter",
   "archetypeFamily": "genki",
-  "twist": "A merry Nordic who casts cowbells and rings each new one loudly for the whole camp.",
+  "twist": "A merry Nordic iron smelter who sings at the furnace and cheers loudly for every glowing pour.",
   "personality": "merry, loud, generous, tireless",
   "expression": "a wide, laughing grin with bright eyes",
   "face": "a Nordic face, a grown woman's, warm and lively, with fair skin, rosy cheeks, deep dimples, rounded high cheekbones, a slightly upturned nose and a wide full-lipped mouth; laughing bright blue eyes; bright blond hair in a fluffy halo of curls around her head, just touching the shoulders",
@@ -171,25 +171,25 @@
   "mark": "",
   "heightCm": 168,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "short side-laced smock over shorts",
-  "clothes": "a very short sleeveless alpine-green wool smock with a scorched hem, laced up both open sides with cherry-pink cord, over fitted cherry-pink wool shorts, with a broad bell-bronze leather tool belt, matching leather wristbands and sturdy bell-bronze ankle boots; arms, sides and thighs bare",
+  "clothingSubtype": "laced leather vest over shorts",
+  "clothes": "a short sleeveless soot-black leather smelter's vest with a scorched hem, laced firmly up the front and ending above the navel, over fitted cherry-pink wool shorts, a broad dark tool belt with an iron buckle, one long heavy leather glove reaching the upper arm, a molten-orange kerchief at the neck, thick leather shin guards and sturdy black boots; midriff and thighs bare",
   "palette": [
    [
-    "bell bronze",
-    "#b67b34"
+    "soot black",
+    "#2e2a2b"
    ],
    [
-    "alpine green",
-    "#2f8a57"
+    "molten orange",
+    "#ff7a1f"
    ],
    [
     "cherry pink",
     "#ec6f8f"
    ]
   ],
-  "kit": "a long-handled casting ladle and a cluster of new bronze cowbells on a leather strap",
-  "variant": "bell-casting ladle",
-  "work": "Smithing: casts cowbells, harness bells and small bronze fittings at the forge",
+  "kit": "a long-handled iron pouring ladle brimming with glowing orange metal, and a pair of heavy furnace tongs",
+  "variant": "pouring ladle and tongs",
+  "work": "Smithing: smelts ore at the furnace and pours the glowing iron into bars for the forge",
   "heritage": "nordic",
   "skin": "fair, rosy",
   "dress": "northern"

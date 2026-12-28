@@ -301,43 +301,45 @@
  },
  {
   "id": "thrall-spirit-unorthodox-2",
-  "plan": "Carving supper's bone into a flute, ancestors judging",
-  "kind": "quiet",
-  "shape": "work with the hands",
-  "low": true,
-  "eyes": "away",
-  "pose": "He sits carving a supper bone while pale green ancestor ghosts lean over his shoulders, faintly proud, eyes intent on his work.",
-  "place": "After supper, by candlelight, at a rough plank table in the thralls' mess hall.",
-  "out": "a worn sleeveless pullover of shaggy cream goat hair, closed below a ragged neckline, long tufts at its hem, leaf-brown side patch, straight leaf-brown cotton trousers cut below the knee, bare arms, shins and feet",
+  "plan": "Witch doctor waking a wall of singing masks",
+  "kind": "movement",
+  "shape": "cast",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He sweeps his bone rattle wide, green ancestor spirits streaming into the masks to sing, smiling proudly, his eyes on the viewer.",
+  "place": "At dusk, in a locked carving workshop, wooden masks covering the walls around one barred window.",
+  "out": "a long oval mask of dark polished wood carved with leaf patterns, tipped back above his forehead, a ragged sleeveless vest of shaggy cream goat hair hanging open over his bare chest, a knee-length leaf-brown cotton wrap with a torn hem, goat-hair bands below the knees, a small bone carving tool on a neck cord, bare feet",
   "res": "a single thin hide cord knotted snugly round his left wrist",
-  "kit": "a supper bone, small carving tool, finished flute beside him",
-  "look": "rich brown skin, short black twists tipped with orange ochre, thoughtful brown eyes, neat angled brows, full lips, trimmed black goatee",
+  "kit": "a long carved bone rattle trailing pale green spirits",
+  "look": "rich brown skin, chest painted with cream stripes and dots, short black twists tipped with orange ochre, brown eyes, trimmed black goatee",
   "faces": [
-   "focused eyes, lips gently pursed",
-   "quiet proud smile, chin raised",
-   "offended glare, goatee jutting",
-   "brows jump, listening hard"
-  ]
+   "focused brown eyes, lips pressed",
+   "proud smile, goatee lifted",
+   "angled brows low, solemn glare",
+   "brows high, listening, mouth open"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-two-handed-graceful-1",
-  "plan": "Bowing courteously to the lion he must fight",
+  "plan": "The sultan offers you tea in his cell",
   "kind": "attitude",
-  "shape": "power stance",
-  "low": false,
-  "eyes": "away",
-  "pose": "He bows gracefully with his long shamshir swept out behind him, giving a courteous half-smile, eyes on the puzzled chained lion before him.",
-  "place": "In clear morning light, on a grand marble-walled arena floor with raised iron grates.",
-  "out": "a long threadbare pearl-white robe to the ankles, crossed shut high on the chest, wide sleeves, broad tarnished-silver woven sash, dusty-plum wool mantle over both shoulders, soft grey cloth boots, silver signet ring on a neck cord",
+  "shape": "sit",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He sits cross-legged on heaped straw, shamshir across his lap, graciously offering a dented tin cup with a courteous half-smile, eyes on the viewer",
+  "place": "In the morning, in a bare barred cell with one sunbeam from a high window.",
+  "out": "a round pearl-white silk turban with a large emerald and white plume, an ankle-length deep-emerald silk kaftan with worn gold brocade, open over a buttoned pearl-white under-robe, a tarnished-gold sash, soft white boots, a silver ring on a neck cord",
   "res": "",
-  "kit": "a long two-handed shamshir, slender deeply curved steel blade",
-  "look": "fair light-golden skin, long straight black hair half tied back, short neat black beard, calm grey eyes, fine dark brows, high-bridged nose",
+  "kit": "a dented tin tea cup and a gilded shamshir",
+  "look": "fair skin with a light golden tone, long straight black hair half tied back, short neat black beard, calm grey eyes, fine dark brows",
   "faces": [
-   "level chin, courteous half-smile",
-   "gracious smile, eyes briefly closed",
-   "icy politeness, jaw tight",
-   "composure slips, grey eyes widen"
-  ]
+   "courteous half-smile, chin level",
+   "gracious smile, a slow nod",
+   "nostrils tight, gaze turned aside",
+   "brows lift, composure slips briefly"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-two-handed-heavy-2",
@@ -421,23 +423,24 @@
  },
  {
   "id": "thrall-crossbow-2",
-  "plan": "Shooting supper in the flooded dungeon, expecting nothing",
-  "kind": "attitude",
+  "plan": "Wearily shooting the giant wooden sea serpent, again",
+  "kind": "movement",
   "shape": "draw or aim",
-  "low": true,
-  "eyes": "viewer",
-  "pose": "He sits on the flooded steps aiming his crossbow down at a fish, his tired flat face turned to the viewer, eyes on the viewer.",
-  "place": "At grey dawn, on the stone stairs of a half-flooded dungeon with barred cells.",
-  "out": "a worn old sail-cream sailcloth gown with broad faded-blue stripes, draped from his left shoulder to the shins, right shoulder bare, tar-black hip patch, frayed hem, tarred black cord at the waist, bare feet",
-  "res": "a heavy riveted dark iron collar, two chains running down from it to a rough iron cuff on each wrist",
-  "kit": "a heavy driftwood fishing crossbow, a long barbed bolt loaded",
-  "look": "weathered tanned skin, shoulder-length dark hair streaked grey in a low tail, dark stubble, weary creased sea-green eyes",
+  "low": false,
+  "eyes": "away",
+  "pose": "He fires his huge crossbow up into the jaws of a swinging wooden sea serpent, face tired and flat, eyes on the serpent",
+  "place": "On a grey, windy afternoon, in a sandy arena hung with ship's ropes.",
+  "out": "a long ragged sail-cream sackcloth tunic to the shins, right shoulder bare, a torn kelp-green sea-serpent hide cloak edged with ivory teeth, a tarred rope belt with three potion bottles, bare feet",
+  "res": "a heavy riveted dark iron collar, with two chains running down to a rough iron cuff on each wrist",
+  "kit": "a huge crossbow with pale rib arms, barbed bolts",
+  "look": "weathered tanned skin, shoulder-length dark hair streaked with grey in a low tail, dark stubble, weary sea-green eyes, heavy straight brows",
   "faces": [
-   "eyelids drooping, head sagging sideways",
-   "eyes closed, faint private smile",
-   "jaw grinding, sour sidelong look",
-   "one eye widens, lips part"
-  ]
+   "flat stare, one mouth corner down",
+   "one-sided smile, creased tired eyes",
+   "heavy brows low, jaw set",
+   "brows up, a slow blink"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-dark-2",
@@ -581,23 +584,24 @@
  },
  {
   "id": "thrall-lightning-1",
-  "plan": "One conch note lights the masters' great chandelier",
+  "plan": "Masked and crouching, his bone rattle crackling with lightning",
   "kind": "attitude",
-  "shape": "cast",
-  "low": false,
+  "shape": "kneel or crouch",
+  "low": true,
   "eyes": "viewer",
-  "pose": "He stands perfectly straight blowing his conch, aqua lightning leaping from it to light the chandelier, his unreadable masked stare on the viewer.",
-  "place": "In the evening, in the masters' timbered feast hall, beside a long crowded table.",
-  "out": "faded thundercloud-blue cotton bands wound tight round his whole body from throat to ankles, frayed edges, one darned at the ribs, arms bare, a thin electric-aqua cord at the waist, a carved driftwood half-mask, bare feet",
-  "res": "a rough dark iron ankle iron round each ankle, with no chain between them",
-  "kit": "a large spiral conch horn crackling with aqua lightning",
-  "look": "fair skin, straight blue-black hair to the shoulders with a long fringe, pale aqua eyes behind a carved driftwood half-mask, strong bare chin",
+  "pose": "He crouches by a smoking fire, his crackling bone rattle raised beside his mask, silent, his eyes fixed on the viewer.",
+  "place": "On a stormy night, in a muddy thrall pen fenced with iron stakes.",
+  "out": "a great carved driftwood half-mask fringed with dark feathers over brow and eyes, a ragged thundercloud-blue feather collar-mantle, faded blue cotton bands wound tight from chest to hips, a knee-length dark bark-cloth wrap, shell armlets, bare arms and feet",
+  "res": "a rough dark iron ankle iron on each ankle, with no chain between them",
+  "kit": "a big bone and shell rattle crackling with aqua lightning",
+  "look": "fair skin, straight blue-black hair to the shoulders with a long fringe, pale aqua eyes behind narrow eyeholes, full still lips, strong square chin",
   "faces": [
-   "still mouth, unreadable masked stare",
-   "chin lifts, lips barely curve",
-   "lips thin, eyes frost over",
-   "eyes flicker, mouth stays shut"
-  ]
+   "still lips, stare through mask",
+   "mouth corner curling, eyes glinting",
+   "lips pressed white, eyes sparking",
+   "lips parting, eyes filling eyeholes"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-magic-unorthodox-1",
@@ -648,7 +652,7 @@
   "eyes": "viewer",
   "pose": "He sits with his soup bowl in one hand, stopping a straining novice's wooden sword with his raised goad, dry unimpressed eyes on the viewer.",
   "place": "In dusty late afternoon light, in a high-walled training yard, collared new fighters watching.",
-  "out": "a scuffed elephant-grey boiled-hide cuirass, closed armour shut over chest and belly, brass side buckles, cracked ear-shaped shoulder flaps, faded brick-red sleeves to the wrist, patched brick-red trousers, worn sandals, a small brass elephant bell at his hip",
+  "out": "a scuffed elephant-grey boiled-hide cuirass, closed armour shut over chest and belly, brass side buckles, cracked ear-shaped shoulder flaps, faded brick-red sleeves to the wrist, patched brick-red trousers, worn sandals, a small carved ivory elephant on a cord at his hip",
   "res": "",
   "kit": "a shoulder-high spiked, hooked elephant goad, a tin soup bowl",
   "look": "weathered brown skin, thick silver hair swept back, thick silver moustache, clean-shaven chin, sharp dark eyes with deep sun lines",
@@ -741,22 +745,23 @@
  },
  {
   "id": "thrall-weapon-and-shield-2",
-  "plan": "Told to halt, frozen a hair from victory",
-  "kind": "attitude",
+  "plan": "One-man shield line, still advancing after everyone collapsed",
+  "kind": "movement",
   "shape": "thrust",
   "low": false,
-  "eyes": "viewer",
-  "pose": "He freezes in mid-lunge behind his shield, sickle-sword a hair from his cowering opponent's nose, blank unblinking eyes straight on the viewer.",
-  "place": "At night, in a lamplit cellar fighting pit, a master's raised hand above the rail.",
-  "out": "a scuffed sleeveless corselet of narrow dull-steel plates laced in faded teal, closed armour shut over chest and belly, a few plates missing, over a loose sand-linen gown to the ankles with long sleeves, frayed teal neckcloth, worn sandals",
+  "eyes": "away",
+  "pose": "He lunges from behind his great round shield, driving his spear forward, his face blank, his eyes fixed straight ahead",
+  "place": "At blazing noon, on a dusty drill yard, exhausted thralls sprawled along its wall.",
+  "out": "a bronze helmet with an open face and short ragged teal horsehair crest, a scuffed moulded bronze cuirass, closed armour shut over chest and belly, linen hip strips, a short sand-linen tunic, dented shin guards, worn hide sandals",
   "res": "",
-  "kit": "a bronze sickle-sword and a round domed brass shield",
-  "look": "tanned golden-brown skin, black hair in one long tight braid, blank light brown eyes, straight heavy brows, clean-shaven square jaw",
+  "kit": "a stout thrusting spear and a great round bronze shield",
+  "look": "tanned golden-brown skin, black hair in one long tight braid, blank light brown eyes, straight heavy brows, clean-shaven",
   "faces": [
-   "vacant forward gaze, face slack",
-   "chin lifts, cheeks flush proudly",
-   "brows knotted, teeth bared, shouting",
-   "face pales, mouth trembles open"
-  ]
+   "blank unblinking stare, mouth closed",
+   "stiff chin lift, eyes shining",
+   "nostrils flared, stare unmoved",
+   "single blink, lips barely parted"
+  ],
+  "ears": ""
  }
 ]

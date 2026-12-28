@@ -153,9 +153,9 @@
   "group": "leadership",
   "job": "Leadership (work skill)",
   "id": "leadership-5",
-  "name": "Catkin court chamberlain",
+  "name": "Catkin scheming vizier",
   "archetypeFamily": "smiling schemer",
-  "twist": "A smiling catkin chamberlain who thanks everyone warmly and knows exactly who owes him favours.",
+  "twist": "A smiling catkin vizier with long nails and a snake staff who bows lowest to the ruler he plans to replace.",
   "personality": "polite, observant, calculating, charming",
   "expression": "a smooth closed-mouth smile with narrowed eyes",
   "face": "a sleek, wedge-shaped pointed cat's face with pale fawn fur and a lilac-grey mask over the muzzle and around the eyes, a slender nose and fine high cheekbones; narrow, slanted blue eyes; large lilac-grey ears; smooth ash-blond hair growing out of his crown fur, side-parted and combed neatly to the jaw behind the ears",
@@ -164,25 +164,25 @@
   "mark": "",
   "heightCm": 174,
   "bulge": "none",
-  "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "chamberlain's tailcoat",
-  "clothes": "a narrow black chamberlain's tailcoat with old-gold buttons and gold-edged lapels, worn open over a close-fitting lavender silk waistcoat, a white high-collared shirt with a small black neck bow, spotless white gloves, slim black trousers and polished black buckled shoes; fully covered and cut tight to the slim waist and long legs",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "narrow-waisted vizier's court robe",
+  "clothes": "a floor-length royal violet court robe cut narrow at the waist, with wide hanging sleeves lined in viper-green silk, a tall stiff collar standing behind the neck, sharp pointed shoulders edged in old gold, a gold snake-shaped clasp at the throat, a broad gold sash, long pointed gold nail guards on the fingers and curled violet slippers",
   "palette": [
    [
-    "black",
-    "#1d1b22"
-   ],
-   [
-    "lavender",
-    "#b9a0dc"
+    "royal violet",
+    "#4b2a78"
    ],
    [
     "old gold",
-    "#b8923c"
+    "#c0983c"
+   ],
+   [
+    "viper green",
+    "#6fbf5a"
    ]
   ],
-  "kit": "a heavy gold seal ring and a small bundle of folded letters closed with plain lavender wax",
-  "variant": "seal ring, letters",
+  "kit": "a shoulder-high gold staff topped with a hooded snake with green glass eyes, and a heavy gold seal ring",
+  "variant": "snake staff and seal ring",
   "work": "Leadership: steward, runs the household staff, appointments and guest lists in the great hall"
  }
 ]

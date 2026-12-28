@@ -4,46 +4,46 @@
   "group": "thrall-weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-weapon-and-shield-2",
-  "name": "Desert foot soldier thrall",
+  "name": "Mediterranean hoplite thrall",
   "archetypeFamily": "brainwashed",
-  "twist": "A stern, still Desert foot soldier drilled for years until obeying his master became his only thought.",
-  "personality": "obedient, stern, silent, tireless",
+  "twist": "A stern, disciplined Mediterranean hoplite in a crested bronze helmet who holds his place in line even when standing alone.",
+  "personality": "obedient, stern, disciplined, tireless",
   "expression": "a blank, unblinking stare straight ahead",
-  "face": "a Desert face, tanned golden-brown skin, black hair pulled back into one long tight braid, blank light brown eyes under straight heavy brows, a high-bridged nose, hard cheekbones, a closed firm mouth, a square clean-shaven jaw",
+  "face": "a Mediterranean face, tanned golden-brown skin, black hair pulled back into one long tight braid, blank light brown eyes under straight heavy brows, a high-bridged nose, hard cheekbones, a closed firm mouth, a square clean-shaven jaw",
   "body": "bara",
   "bodyText": "a massive tanned body, very broad shoulders, a huge sculpted chest, hard deep-cut abs, thick arms, strong veined tanned hands and powerful thighs",
   "mark": "",
   "heightCm": 186,
   "bulge": "none",
-  "clothingFamily": "armored, heavy",
-  "clothingSubtype": "sleeveless laced-plate corselet over an ankle-length linen gown, southern dress",
-  "clothes": "a scuffed sleeveless corselet of narrow upright dull-steel plates laced in tight rows with faded-teal cord, covering chest and belly to the hips and tied shut at both sides, a few plates missing, over a loose sand-linen soldier's gown to the ankles with long straight sleeves, a frayed teal neckcloth, worn hide sandals",
+  "clothingFamily": "armoured, heavy",
+  "clothingSubtype": "moulded bronze cuirass and crested helmet, southern dress",
+  "clothes": "a bronze helmet with an open face, cheek guards and a short, ragged teal horsehair crest; a scuffed bronze cuirass moulded to his huge chest and abs, closed at the sides, with a fringe of stiffened linen strips at the hips; a short sand-linen tunic beneath, his thick arms and thighs bare, dented bronze shin guards, worn hide sandals",
   "palette": [
    [
-    "dull steel",
-    "#8b9196"
+    "aged bronze",
+    "#a9763c"
+   ],
+   [
+    "sand linen",
+    "#d8c8a2"
    ],
    [
     "faded teal",
     "#3f7577"
-   ],
-   [
-    "sand linen",
-    "#cdb98f"
    ]
   ],
-  "kit": "a bronze sickle-sword with a deeply curved blade and a round domed brass shield",
-  "variant": "sickle-sword and brass shield",
+  "kit": "a stout thrusting spear with a leaf-shaped iron head and a great round bronze shield with a plain, dented face",
+  "variant": "spear and great round shield",
   "heritage": "desert",
   "skin": "tanned",
   "dress": "southern",
   "disposition": "Blind loyalty",
-  "before": "A foot soldier in a desert warlord's border garrison",
+  "before": "A front-line hoplite who defended a coastal city",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "sickle-sword and round shield",
+  "jobPiece": "thrusting spear and great round bronze shield",
   "keepsake": "",
   "work": "Gladiator: advances behind his shield on command and stops the instant he is told"
  }

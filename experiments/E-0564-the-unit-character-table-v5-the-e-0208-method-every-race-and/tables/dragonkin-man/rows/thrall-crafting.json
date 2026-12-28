@@ -4,9 +4,9 @@
   "group": "thrall-crafting",
   "job": "Crafting (top skill of a thrall)",
   "id": "thrall-crafting-1",
-  "name": "Dragonkin beehive-maker thrall",
+  "name": "Dragonkin furniture maker thrall",
   "archetypeFamily": "gentle giant",
-  "twist": "A huge, mild dragonkin beehive maker who planes every board smooth and never argues with anyone.",
+  "twist": "A huge, mild dragonkin furniture maker who planes every board smooth and never argues with anyone.",
   "personality": "mild, patient, obedient, careful",
   "expression": "a soft, sleepy-eyed small smile",
   "face": "a broad adult dragon face with matt honey-gold scales in pale-edged plates like honeycomb, a pale yellow muzzle and throat, a long heavy snout with a rounded nose, wide cheeks, smooth sides to his head, no ears, massive smooth dark dragon horns, sabre-curved back, with gold tips, soft dark brown eyes under heavy brows; no head hair: smooth scales over his crown between the horns",
@@ -17,26 +17,26 @@
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a wide straw-coloured gunny gown hanging loose to the calf, its sleeves cut off at the elbow and fraying, two beeswax-yellow patches at the chest and hem, a plain bark-brown cloth belt; thick forearms and bare scaled feet show",
+  "clothes": "a wide straw-coloured gunny gown hanging loose to the calf, its sleeves cut off at the elbow and fraying, with one faded teal patch on the shoulder; over it a broad walnut-brown canvas carpenter's apron with a row of deep tool pockets across the front, curls of pale wood shavings caught in its folds; thick forearms and bare scaled feet show",
   "palette": [
    [
     "straw",
     "#c4ac74"
    ],
    [
-    "beeswax",
-    "#b88a45"
+    "walnut",
+    "#5f4532"
    ],
    [
-    "bark",
-    "#65503d"
+    "faded teal",
+    "#5c8583"
    ]
   ],
-  "kit": "a wooden hand plane with a worn round grip",
-  "variant": "wood plane",
-  "work": "Crafting: planes boards and builds wooden boxes and beehives in the workshop",
+  "kit": "a wooden hand plane with a worn round grip; a finely turned chair leg in his apron pocket",
+  "variant": "wood plane and chair leg",
+  "work": "Crafting: planes boards and builds chairs, tables and chests in the workshop",
   "disposition": "Docile",
-  "before": "A village beehive maker who supplied the valley's beekeepers",
+  "before": "A village furniture maker known for sturdy chairs",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "very light",

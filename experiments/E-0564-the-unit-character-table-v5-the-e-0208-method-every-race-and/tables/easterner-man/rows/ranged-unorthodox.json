@@ -84,36 +84,36 @@
   "group": "ranged-unorthodox",
   "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
   "id": "ranged-unorthodox-3",
-  "name": "Chinese meteor-hammer rival",
+  "name": "Japanese chain-sickle ninja",
   "archetypeFamily": "rival",
-  "twist": "A fiercely competitive Chinese who whirls a meteor hammer and must beat one rival archer at everything.",
-  "personality": "competitive, proud, restless, fiery, honest",
+  "twist": "A driven, lean Japanese ninja in a sleeveless dark suit who whirls a chain sickle and must outdo one rival clan's best.",
+  "personality": "competitive, proud, restless, driven, honest",
   "expression": "a fierce, challenging smirk",
-  "face": "a Chinese face with fair skin, a sharp lean oval shape, high cheekbones, a narrow straight nose, thin determined lips and fierce upturned dark eyes under sleek angled brows; glossy black hair pulled into a high spiked tail bound with a gold ring, clean-shaven",
+  "face": "a Japanese face with fair skin, a sharp lean oval shape, high cheekbones, a narrow straight nose, thin determined lips and fierce upturned dark eyes under sleek angled brows; glossy black hair pulled into a high spiked tail bound with a gold ring, clean-shaven",
   "body": "lean",
   "bodyText": "a long-limbed, wiry fair-skinned chest and shoulders, sharply defined abs, a narrow waist and corded forearms",
   "mark": "",
   "heightCm": 176,
   "bulge": "none",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "crossed silk sash over a bare chest with breeches",
-  "clothes": "a long flame-coral silk sash crossed over his bare chest and wound twice round the waist with the ends tucked in at the hip, fitted jade-black cotton breeches tucked into black cloth wrap boots, wide polished gold cuffs on both forearms, a gold ring in his hair, his arms, shoulders and abs bare",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "sleeveless wrapped ninja suit",
+  "clothes": "a tight sleeveless night-black ninja suit of matt cotton, crossed at the chest and close over his abs and narrow waist, his shoulders and upper arms bare, a black cloth mask pulled down under his chin, a flame-coral headband with short tails, a coral waist sash, long black bracers with steel plates to the elbow, fitted black trousers wrapped at the shins and split-toed boots",
   "palette": [
    [
-    "jade black",
-    "#12302a"
-   ],
-   [
-    "champion gold",
-    "#f2c230"
+    "night black",
+    "#1c1e24"
    ],
    [
     "flame coral",
-    "#f06e4a"
+    "#ee6240"
+   ],
+   [
+    "blade steel",
+    "#9aa5ae"
    ]
   ],
-  "kit": "a twin-weighted meteor hammer: two round gilded iron weights joined by a long coral silk-wrapped cord",
-  "variant": "meteor hammer",
+  "kit": "a chain sickle with a short curved blade, a long steel chain and a round iron weight, with throwing stars in a belt pouch",
+  "variant": "chain sickle",
   "work": "Athletics: splits and stacks firewood in the work yard",
   "heritage": "chinese",
   "skin": "fair",

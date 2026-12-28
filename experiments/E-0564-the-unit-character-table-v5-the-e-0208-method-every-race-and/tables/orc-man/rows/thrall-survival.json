@@ -94,9 +94,9 @@
   "group": "thrall-survival",
   "job": "Survival (top skill of a thrall)",
   "id": "thrall-survival-3",
-  "name": "Orc wild-honey hunter thrall",
+  "name": "Orc poacher thrall",
   "archetypeFamily": "daddy",
-  "twist": "A jovial orc wild-honey hunter who teaches young gatherers and laughs off every hard day.",
+  "twist": "A jovial orc poacher who shows newer captives how to set a snare and laughs off every hard day.",
   "personality": "jovial, fatherly, patient, generous",
   "expression": "a broad, warm grin with crinkled eyes",
   "face": "a ruggedly handsome, broad adult orc face with sunny yellow-olive skin, big rounded tusks, full cheeks, a wide nose and laugh lines; greying chestnut curls, a bushy chestnut beard streaked with grey, merry brown eyes",
@@ -106,32 +106,32 @@
   "heightCm": 184,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "open vest, belly window",
-  "clothes": "a scuffed honey-brown hide vest hanging open over his bare chest and round belly, loose cream linen sleeves rolled to the elbow and stitched to its armholes, sturdy patched forest-green trousers and worn brown ankle boots",
+  "clothingSubtype": "open vest with a hooded shoulder cape, belly window",
+  "clothes": "a scuffed russet hide vest with deep, bulging poacher's pockets, hanging open over his bare chest and round belly, a short, ragged forest-green hood and shoulder cape pushed back off his head, bare arms with dark cloth wraps round the forearms, sturdy patched peat-brown trousers tucked into soft, muddy, quiet-soled boots",
   "palette": [
    [
-    "honey brown",
-    "#a37638"
-   ],
-   [
-    "rolled cream",
-    "#dacda9"
+    "russet hide",
+    "#96532f"
    ],
    [
     "forest green",
     "#4c6145"
+   ],
+   [
+    "peat brown",
+    "#4d4035"
    ]
   ],
-  "kit": "a smoking bark torch and a small clay honey pot with a dripping rim",
-  "variant": "torch and honey pot",
-  "work": "Survival: gathers wild honey and teaches the new gatherers",
+  "kit": "a coil of cord snares with whittled wooden pegs; a brace of plump pheasants tied at his belt",
+  "variant": "cord snares and pheasants",
+  "work": "Survival: snares game for the kitchen and teaches the new trappers",
   "disposition": "Cheerful survivor",
-  "before": "A wild-honey hunter who trained his village's gatherers",
+  "before": "A poacher who fed his village from a lord's forest",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
   "restraint": "A thin rope bracelet is knotted round his left wrist.",
-  "jobPiece": "a smoking bark torch and a small honey pot",
+  "jobPiece": "a coil of cord snares with wooden pegs",
   "keepsake": ""
  },
  {

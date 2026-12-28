@@ -4,9 +4,9 @@
   "group": "single-weapon",
   "job": "Single weapon (Melee fighting style)",
   "id": "single-weapon-1",
-  "name": "Orc scimitar duellist",
+  "name": "Orc shining-sword hero",
   "archetypeFamily": "hot-blooded",
-  "twist": "A fiery, loud orc duellist who fights with a broad scimitar and charges every challenge head-on.",
+  "twist": "A hot-blooded orc hero in a streaming cape who raises her shining sword, strikes a pose and charges every evil head-on.",
   "personality": "fiery, loud, bold, eager, big-hearted",
   "expression": "wide fierce grin, blazing eyes, brows raised in challenge",
   "face": "a sharp, heart-shaped adult orc face with bright jade-green skin, high angular cheekbones, a narrow chin, a slightly hooked nose and a wide grinning mouth; slim upcurved lower tusks; long pointed ears with gold cuffs along the rims; blazing amber eyes under straight dark-orange brows; flame-orange hair in a spiky high ponytail falling to the shoulder blades, both sides shaved short",
@@ -15,24 +15,24 @@
   "mark": "",
   "heightCm": 178,
   "clothingFamily": "skintight",
-  "clothingSubtype": "laced hide duelling jerkin, fitted breeches",
-  "clothes": "a close-fitted sleeveless sunset-orange hide duelling jerkin with a high collar, laced tight down the front and both sides with charcoal-brown cord, ending at the hip; tight charcoal-brown hide breeches tucked into tall charcoal-brown boots with turquoise turned-down cuffs; a wide turquoise sash knotted at the hip, a charcoal-brown leather guard on the sword forearm, both shoulders and arms bare",
+  "clothingSubtype": "laced hero's jerkin and fitted breeches with a long cape",
+  "clothes": "a close-fitted sleeveless sky-blue hide tunic-jerkin with a high collar and a sun-gold sunburst on the chest, laced tight at both sides and ending at the hip, a long billowing sun-gold cape fastened by two round clasps, tight cream breeches, tall blue boots with gold turned-down cuffs, a wide leather belt with a big gold buckle, gold bracers, and bare shoulders and arms",
   "palette": [
    [
-    "sunset orange",
-    "#f07a2a"
+    "sky blue",
+    "#2f86dd"
    ],
    [
-    "charcoal brown",
-    "#3a2a24"
+    "sun gold",
+    "#f7c534"
    ],
    [
-    "turquoise",
-    "#2bb7b0"
+    "cream",
+    "#f6eedb"
    ]
   ],
-  "kit": "a broad scimitar with a heavy curved blade widening toward the point, a brass crossguard and a turquoise-wrapped grip, in a charcoal-brown leather scabbard",
-  "variant": "broad scimitar",
+  "kit": "a famous broad curved sword whose polished blade shines with golden light, with a sunburst crossguard and a blue-wrapped grip",
+  "variant": "shining broad scimitar",
   "work": "Athletics: chops, splits and stacks firewood in the work yard"
  },
  {

@@ -172,22 +172,23 @@
  },
  {
   "id": "single-weapon-2",
-  "plan": "Blushing hard after being thanked",
-  "kind": "attitude",
-  "shape": "turn",
+  "plan": "Blushing hero cleaves a shadow beast in the wheat",
+  "kind": "movement",
+  "shape": "side swing",
   "low": false,
-  "eyes": "away",
-  "pose": "He turns away in a huff with arms folded round his sheathed sabre, frowning and blushing furiously, his eyes darting off to the side.",
-  "place": "On a golden afternoon, in a cobbled village square with flower boxes.",
-  "out": "a short gunpowder-grey brigandine jacket with brass studs, closed armour shut over chest and belly to the throat, one steel left pauldron, dusty-rose sleeves, tight rose-grey breeches, knee-high dark grey boots with brass buckles",
-  "kit": "a curved cavalry sabre with a rose-coloured grip cord",
-  "look": "fair skin flushed bright pink, messy auburn-red hair falling over the forehead, clean-shaven, sharp angled brows, bright green eyes",
+  "eyes": "viewer",
+  "pose": "He sweeps his shining sword in a wide white arc through a lunging shadow beast, frowning and blushing, his eyes on the viewer.",
+  "place": "In golden evening light, in a ripe wheat field beside a wooden windmill, villagers cheering behind.",
+  "out": "a polished silver breastplate closed to the throat over a short forest-green arming jacket, layered silver shoulder guards, slim forearm plates, long forest-green cape with a silver star clasp, narrow plain belt, tight rose-grey wool breeches, knee-high silver-plated boots",
+  "kit": "a slightly curved, softly shining white sword, green pommel stone",
+  "look": "fair skin flushed pink, messy auburn-red hair falling over the forehead under a plain silver circlet, clean-shaven, bright green eyes under sharp angled brows",
   "faces": [
-   "a prickly, sidelong pout",
-   "a blushing, bitten-back smile",
-   "a red-faced, snapping glare",
-   "scarlet cheeks, wide eyes"
-  ]
+   "an annoyed, sideways frown",
+   "a smile bitten back, blushing",
+   "a red-faced, shouting scowl",
+   "scarlet cheeks, mouth stammering open"
+  ],
+  "ears": ""
  },
  {
   "id": "spirit-unorthodox-3",

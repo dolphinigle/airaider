@@ -104,7 +104,7 @@
   "pose": "She leans far over the choir rail, singing ribbons of golden light and reaching to us, beaming, her eyes on the viewer.",
   "place": "On a bright festival morning, in the high stone choir gallery of a cathedral.",
   "out": "a coral silk robe dress cut close from shoulder to knee, pale yellow crossed collar, wide yellow sash, long sleeves flaring over dawn-blue linings, short side slit, blue embroidered slippers",
-  "kit": "a small brass hand chime and ribbons of golden song",
+  "kit": "a small golden hand harp and ribbons of golden song",
   "look": "fair rosy skin, large brown eyes, one dimple, light gold-brown hair in long bouncing curls tied back with yellow ribbons, a thin halo of light",
   "faces": [
    "humming, bright eyes, chin lifted",
@@ -305,22 +305,23 @@
  },
  {
   "id": "intimidation-5",
-  "plan": "Barring the snowy gate with one iron fan",
+  "plan": "Weary shogun silencing the camp with her war fan",
   "kind": "attitude",
-  "shape": "power stance",
-  "low": false,
+  "shape": "sit",
+  "low": true,
   "eyes": "viewer",
-  "pose": "She stands unmoving with snow on her shoulders, her open iron fan barring the way, staring wearily at the viewer.",
-  "place": "Before midnight, in falling snow, at the iron gate of a walled stone prison.",
-  "out": "an old rust-brown samurai cuirass, closed armour shut over chest and belly, one left shoulder plate, laced thigh guards, a faded indigo kimono, pale straw trousers in shin wraps, straw sandals",
-  "kit": "a heavy iron-ribbed war fan with a faded indigo tassel",
-  "look": "fair skin, shadowed deep-set dark eyes, slightly aquiline nose, pale lips, shoulder-length loose black hair heavily streaked with silver",
+  "pose": "She sits upright on a camp stool, raising her sun-disc war fan for silence, still and weary, her tired dark eyes on the viewer.",
+  "place": "At grey dawn, in a hilltop war camp behind tall white cloth curtains.",
+  "out": "an open-faced indigo samurai helmet with two low gold horns, closed indigo lacquered plate armour laced with straw cord over chest and belly, square shoulder guards, a hanging plate skirt, a sleeveless straw-white war coat, indigo trousers, shin guards and straw sandals",
+  "kit": "an iron-ribbed indigo war fan with a gold sun disc",
+  "look": "Japanese, late thirties, fair skin, black hair heavily streaked with silver, loose to the shoulders with a side parting, tired deep-set dark eyes, pale lips",
   "faces": [
-   "looking through you, lids sagging",
-   "slow exhale, brow finally smooth",
-   "eyes refocusing, suddenly right on you",
-   "brows crooked, puzzled by a kindness"
-  ]
+   "a distant, tired stare",
+   "a slow, worn softening",
+   "still lips, eyes like iron",
+   "a held breath, old grief waking"
+  ],
+  "ears": ""
  },
  {
   "id": "lore-2",

@@ -160,9 +160,9 @@
   "group": "artistry",
   "job": "Artistry (work skill)",
   "id": "artistry-5",
-  "name": "Roman club juggler",
+  "name": "Roman early-rising weaver",
   "archetypeFamily": "earnest hard worker",
-  "twist": "A hard-working Roman juggler who practises every morning and gives each tired audience her best.",
+  "twist": "A hard-working Roman weaver who sits at her loom before dawn and gives every plain blanket her best.",
   "personality": "diligent, cheerful, modest, reliable",
   "expression": "a bright, focused smile with encouraging eyes",
   "face": "a Roman face with warm fair skin, broad cheekbones, a softly curved strong nose, a dimpled chin and a generous mouth; amber eyes under straight dark brows; dark brown hair in two braids looped up behind the ears and tied with sea-green cord, a few short wisps at the forehead",
@@ -171,8 +171,8 @@
   "mark": "",
   "heightCm": 162,
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted long tunic over gathered trousers",
-  "clothes": "a close-fitting cotton tunic to mid-thigh in sunflower and linen vertical stripes, with a small round neckline, narrow elbow-length sleeves and short side splits, a wide sea-green sash wrapped firmly at the waist, linen trousers gathered into sea-green ankle bands, flat tan leather shoes",
+  "clothingSubtype": "fitted wool dress with woven belt",
+  "clothes": "a close-fitting sunflower wool dress to mid-calf with a square neckline and elbow-length sleeves, shaped to her waist by a broad handwoven belt in sea-green and plum diamonds, a matching patterned border at the hem, a small pair of thread shears on a ribbon at the hip, a skein of plum yarn looped over one shoulder, and flat tan leather shoes",
   "palette": [
    [
     "sunflower",
@@ -183,13 +183,13 @@
     "#2c8a78"
    ],
    [
-    "linen",
-    "#efe4cc"
+    "plum yarn",
+    "#7d3560"
    ]
   ],
-  "kit": "five wooden juggling clubs painted in sunflower and sea-green bands, with a linen carrying bag",
-  "variant": "painted juggling clubs",
-  "work": "artistry: juggles for the company's evening shows",
+  "kit": "a smooth wooden weaving shuttle wound with plum yarn, and a folded striped wool blanket",
+  "variant": "weaving shuttle",
+  "work": "artistry: weaves patterned blankets and hangings and sings at her loom for the company",
   "heritage": "roman",
   "skin": "fair",
   "dress": "southern"

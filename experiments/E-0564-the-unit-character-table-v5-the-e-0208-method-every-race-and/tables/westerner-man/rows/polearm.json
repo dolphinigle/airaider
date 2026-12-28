@@ -4,10 +4,10 @@
   "group": "polearm",
   "job": "Polearm (Melee fighting style)",
   "id": "polearm-1",
-  "name": "European lance captain",
+  "name": "European dragoon captain",
   "archetypeFamily": "born leader",
-  "twist": "A blunt European field captain, risen from the ranks, who leads every lance charge himself.",
-  "personality": "blunt, brave, commanding, fair",
+  "twist": "A proud European dragoon in dragon-shaped armour who leaps ahead of his soldiers and lands lance first.",
+  "personality": "proud, blunt, brave, commanding, fair",
   "expression": "a firm, level stare with a confident half-smile",
   "face": "a rugged European face with fair, wind-reddened skin, cropped black hair, a short black beard along a square jaw, sharp hazel eyes under straight heavy brows, a strong straight nose and a cleft chin",
   "body": "hunk",
@@ -16,25 +16,25 @@
   "heightCm": 184,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "full plate, jousting captain's plate with one great shoulder guard, western dress",
-  "clothes": "shining silver jousting full plate with dark edges, covering him from neck to foot, a deep breastplate with a steel lance rest and belly plates narrowing to the waist, one great smooth guard over the left shoulder and a smaller layered one on the right, full arm and leg plates, heavy steel gauntlets, a short pleated cloth skirt quartered in scarlet and gold yellow below the waist, a low steel collar open at the throat",
+  "clothingSubtype": "full plate, dragon-shaped dragoon armour, western dress",
+  "clothes": "azure-enamelled full plate shaped like a dragon, with overlapping scale plates down the chest and belly, silver ridges along the arms and thighs, winged pointed shoulder guards, clawed steel gauntlets and taloned greaves, a sleek helmet formed as a dragon's head with its snout visor raised clear of his face and two short swept-back fins, and a split scarlet half-cape behind him",
   "palette": [
    [
-    "shining silver",
+    "dragoon azure",
+    "#2a5db0"
+   ],
+   [
+    "bright silver",
     "#d3dae1"
    ],
    [
     "scarlet",
     "#d3222a"
-   ],
-   [
-    "gold yellow",
-    "#f0c64a"
    ]
   ],
-  "kit": "a stout war lance cut down for fighting on foot, with a scarlet shaft, a flared steel hand guard and a narrow steel point",
-  "variant": "war lance",
-  "work": "leadership: drill trainer who teaches recruits to march and hold a line in the Training Pit",
+  "kit": "a long steel war lance with a spiralled azure shaft, a flared hand guard shaped like dragon wings and a narrow point",
+  "variant": "dragoon's long lance",
+  "work": "Leadership: drill trainer who teaches recruits to march and hold a line in the Training Pit",
   "heritage": "european",
   "skin": "fair",
   "dress": "western"

@@ -1,0 +1,670 @@
+{
+"catkin-woman/thrall-spirit-unorthodox-2": {
+"kind": "thrall",
+"job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+"id": "thrall-spirit-unorthodox-2",
+"name": "Catkin launderer thrall",
+"archetypeFamily": "brainwashed",
+"twist": "A calm, smiling catkin launderer whose clean white sheets rise up as obedient ghosts whenever her masters command it.",
+"personality": "calm, obedient, gentle, empty-minded",
+"expression": "a soft, unchanging smile and a blank, distant gaze",
+"face": "a full, softly rounded adult face with light honey skin, smooth cheeks, a short straight nose and plump rose lips; large, half-lidded blank rose eyes with faint slit pupils; hip-length champagne-beige hair in two smooth plaits; beige cat ears",
+"body": "voluptuous",
+"bodyText": "tall and soft, with a very full bust, wide hips and soft strong thighs; light honey skin; a still, smooth-furred beige tail",
+"mark": "",
+"heightCm": 172,
+"clothingFamily": "revealing",
+"clothingSubtype": "long laundry dress with a square neckline and laced side openings",
+"clothes": "an ankle-length faded apricot wool dress with a deep square neckline over a firm fitted bodice, narrow openings down both sides from ribs to hip crossed with faded-rose laces, sleeves rolled and pinned above the elbows, a long linen-white washing apron with a water-stained hem and a row of wooden clothes pegs along its waistband, worn wooden clogs",
+"palette": [
+[
+"faded apricot",
+"#e8b98e"
+],
+[
+"linen white",
+"#ece8dd"
+],
+[
+"faded rose",
+"#c58e92"
+]
+],
+"kit": "a flat wooden washing paddle; two small ghosts made of clean white linen sheets floating beside her",
+"variant": "washing paddle and linen-sheet ghosts",
+"work": "Priest: washes and folds the shrine's altar cloths while her sheet ghosts hang them to dry",
+"disposition": "Brainwashed",
+"before": "A launderer at a lonely hillside wash-house",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "light",
+"restraint": "A broad iron collar sits round her neck, its front smooth and plain all the way round.",
+"jobPiece": "flat wooden washing paddle",
+"keepsake": ""
+},
+"dragonkin-woman/thrall-athletics-1": {
+"kind": "thrall",
+"job": "Athletics (top skill of a thrall)",
+"id": "thrall-athletics-1",
+"name": "Dragonkin barge hauler thrall",
+"archetypeFamily": "genki",
+"twist": "A tireless dragonkin barge hauler who loves dragging heavy boats upriver and laughs through every aching muscle.",
+"personality": "tireless, cheerful, loud, hardy toiler",
+"expression": "a wide, breathless grin with bright eyes",
+"face": "an adult woman's face with sun-bronzed skin, a strong jaw, a straight nose and a wide mouth with one small fang; sky-blue hair in a spiky high tail with loose spikes at the brow; forward-curving white horns; bright aqua eyes with slit pupils",
+"body": "athletic",
+"bodyText": "toned, sporty build with firm shoulders, defined arms, a flat muscled stomach and strong thighs; sun-bronzed skin, a faint blue scatter of scales on one shoulder, a strong sky-blue dragon tail covered in small matt scales",
+"mark": "",
+"heightCm": 177,
+"clothingFamily": "",
+"clothingSubtype": "",
+"clothes": "a flat, wide chest wrap of faded ochre cloth, frayed at the edges, under a broad padded towing strap of rope-tan canvas that runs from one shoulder to the opposite hip, and short tar-brown breeches tied at both sides with cord, their cut-off legs stained by river mud; strips of cloth bound round the palms; midriff, arms and legs bare, feet bare",
+"palette": [
+[
+"faded ochre",
+"#c2973f"
+],
+[
+"tar brown",
+"#4b3a30"
+],
+[
+"rope tan",
+"#b39b72"
+]
+],
+"kit": "a thick, wet tow rope ending in an iron hook, clipped to her broad canvas towing strap",
+"variant": "barge tow rope and towing strap",
+"work": "Athletics: hauls logs and timber across the Work Yard with her tow rope",
+"disposition": "Masochistic",
+"before": "A barge hauler who dragged grain boats upriver",
+"clothesKind": "rags",
+"ragsCut": "bare",
+"restraintWeight": "middle",
+"restraint": "A rough dark iron manacle on each wrist, the two joined by a long iron chain, and a plain iron cuff on each ankle with no chain between them.",
+"jobPiece": "a thick tow rope with an iron hook",
+"keepsake": "a tiny carved wooden boat tied to the side cord of her breeches",
+"wings": "long narrow sky-blue gliding wings stretched wide behind her"
+},
+"wolfkin-man/thrall-smithing-1": {
+"kind": "thrall",
+"job": "Smithing (top skill of a thrall)",
+"id": "thrall-smithing-1",
+"name": "Wolfkin farrier thrall",
+"archetypeFamily": "gentle giant",
+"twist": "A giant, soft-hearted wolfkin farrier who calms nervous horses with a murmur and handles hot iron with equal care.",
+"personality": "gentle, careful, obedient, kind",
+"expression": "soft closed-mouth smile, calm lowered eyes",
+"face": "a handsome adult malamute's face with black fur, a clean, strong white muzzle and a white blaze running up between the brows, a long straight nose bridge, a strong jaw, soft slate-blue eyes with pale lashes, upright black ears with one rounded tip folded forward; short sleek black fur over his crown, no head hair",
+"body": "bara",
+"bodyText": "towering bara furry build, black fur with a white furry chest and white forearms, shins and paws, very broad shoulders, heavy pecs, sculpted abs, thick arms and big careful hands, a malamute's plumed black tail curling over his back",
+"heightCm": 197,
+"bulge": "none",
+"clothingFamily": "",
+"clothingSubtype": "",
+"clothes": "a knee-length smock of heavy soot-grey wool, patched at the shoulders with burnt orange, its wide sleeves ending raggedly at the elbow and its plain round neck showing a little white fur; over it a long farrier's apron of scorched tan hide, split up the middle into two leg flaps and tied behind with cord; white forearms, shins and paws bare",
+"palette": [
+[
+"soot grey",
+"#67625e"
+],
+[
+"burnt orange",
+"#b56a3a"
+],
+[
+"scorched tan hide",
+"#a9834f"
+]
+],
+"kit": "a short farrier's hammer with a worn ash handle; two iron horseshoes hooked on his apron tie",
+"variant": "farrier's hammer and horseshoes",
+"work": "Smithing: forges horseshoes and shoes the household's horses at the forge",
+"disposition": "Docile",
+"before": "A farrier who shod horses for mountain villages",
+"clothesKind": "rags",
+"ragsCut": "covered",
+"restraintWeight": "light",
+"restraint": "A single heavy cuff of rough dark iron sits closed round his right wrist, broad and plain, with no chain on it.",
+"jobPiece": "short farrier's hammer",
+"keepsake": "",
+"mark": ""
+},
+"northerner-woman/thrall-artistry-5": {
+"kind": "thrall",
+"job": "Artistry (top skill of a thrall)",
+"id": "thrall-artistry-5",
+"name": "Nordic court embroiderer thrall",
+"archetypeFamily": "brainwashed",
+"twist": "A placid Nordic court embroiderer who smiles faintly and stitches whatever pattern she is told.",
+"personality": "placid, obedient, quiet, precise",
+"expression": "a faint, blank smile and an unfocused gaze",
+"face": "a Nordic face, an adult woman with porcelain-fair skin, smooth high cheekbones, a long straight nose, a slender jaw and pale rose lips; unfocused light blue eyes under fine pale brows; pale gold hair in a smooth pageboy cut to the collar with a straight fringe",
+"body": "slender",
+"bodyText": "tall and slim, with a long neck, narrow waist, long legs and light muscle, smooth porcelain-fair skin",
+"mark": "",
+"heightCm": 173,
+"clothingFamily": "uniform, plain",
+"clothingSubtype": "court embroiderer's gown",
+"clothes": "a long, loose, faded white court gown falling straight to the ankles, with a pale sky-blue yoke and a small round collar, full sleeves gathered into sky-blue cuffs, and wide bands of dull crimson flowers and birds embroidered down the front and round the neatly mended hem; a small round pincushion tied at one wrist; plain worn white slippers",
+"palette": [
+[
+"faded white",
+"#DEDBD3"
+],
+[
+"pale sky",
+"#A6BACB"
+],
+[
+"dull crimson thread",
+"#A1484C"
+]
+],
+"kit": "a round wooden embroidery hoop holding white linen with a half-stitched crimson bird, a needle trailing crimson thread",
+"variant": "embroidery hoop and needle",
+"work": "Artistry: embroiders bright picture cloths before the household's evening guests",
+"heritage": "nordic",
+"skin": "fair",
+"dress": "western",
+"disposition": "Brainwashed",
+"before": "An embroiderer in a northern royal court",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "very light",
+"restraint": "She wears a thin white cord tied round her left wrist.",
+"jobPiece": "a round wooden embroidery hoop",
+"keepsake": ""
+},
+"westerner-man/thrall-athletics-5": {
+"kind": "thrall",
+"job": "Athletics (top skill of a thrall)",
+"id": "thrall-athletics-5",
+"name": "European stone hauler thrall",
+"archetypeFamily": "bishop cynic",
+"twist": "A gruff European stone hauler who grumbles at every order and takes the heaviest blocks himself.",
+"personality": "gruff, sarcastic, dependable, secretly kind",
+"expression": "a tired, sceptical frown, one brow raised",
+"face": "a European face with fair, ruddy skin, shaggy black hair streaked with grey falling to the jaw, a heavy black-grey beard, deep-set brown-green eyes under thick brows, a broad strong nose",
+"body": "musclegut",
+"bodyText": "big muscles with a big round belly, a thick neck, sloping powerful shoulders, heavy forearms, broad hands, fair ruddy skin",
+"mark": "",
+"heightCm": 180,
+"bulge": "none",
+"clothingFamily": "",
+"clothingSubtype": "cowled blanket tunic with shoulder pads",
+"clothes": "a thick bronze-brown blanket tunic falling to the knee, powdered with chalky stone dust, with a deep slumped cowl collar, a thick quilted sacking pad stitched over each shoulder and wide sleeves pushed up to the elbows, a chalk-coloured cloth belt tied under the round belly, baggy soot-grey trousers with padded knees, cloth-wrapped feet",
+"palette": [
+[
+"bronze brown",
+"#7d6440"
+],
+[
+"soot",
+"#4a4642"
+],
+[
+"chalk",
+"#d3cdbf"
+]
+],
+"kit": "a large, rough-squared block of pale stone bound in a rope carrying sling",
+"variant": "stone block in a rope sling",
+"work": "Athletics: hauls and stacks building stone in the Work Yard",
+"heritage": "european",
+"skin": "fair",
+"dress": "western",
+"disposition": "Resigned",
+"before": "A stone hauler at a great cathedral quarry",
+"clothesKind": "rags",
+"ragsCut": "covered",
+"restraintWeight": "middle",
+"restraint": "Coarse rope bound round both wrists with a short slack length between them and a short loose lead hanging from the knot, and a knotted rawhide cord collar round his neck.",
+"jobPiece": "a squared stone block in a rope sling",
+"keepsake": ""
+},
+"catkin-woman/thrall-weapon-and-shield-1": {
+"kind": "thrall",
+"job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+"id": "thrall-weapon-and-shield-1",
+"name": "Catkin gatekeeper thrall",
+"archetypeFamily": "gentle giant",
+"twist": "A big, patient catkin gatekeeper who holds her shield steady, speaks softly and does whatever she is asked.",
+"personality": "patient, gentle, obedient, soft-spoken",
+"expression": "a small, soft smile with lowered eyes",
+"face": "a handsome adult face with golden-brown skin, a wide forehead, a long rounded nose, full lips, soft cheeks and a gentle double curve under the chin; gentle amber eyes with slit pupils and sleepy lids; thick chestnut hair in one heavy side braid; russet cat ears with cream tufts",
+"body": "thick",
+"bodyText": "very tall, heavy-set and soft, a round belly, broad hips and thighs, big strong arms, golden-brown skin; a thick russet tail",
+"mark": "",
+"heightCm": 179,
+"clothingFamily": "",
+"clothingSubtype": "",
+"clothes": "a faded slate-blue wool gown wrapped across the front and fitted close, with a modest crossed neckline and short frayed sleeves, a wide oak-brown cloth sash wound several times high round the ribs, a big ring of old iron keys hanging from it at one hip, the calf-length skirt overlapping at one side and patched in dull brass yellow; bare forearms, lower legs and feet",
+"palette": [
+[
+"faded slate blue",
+"#5f7186"
+],
+[
+"oak brown",
+"#6f5136"
+],
+[
+"dull brass",
+"#a98f4e"
+]
+],
+"kit": "a tall oak-plank shield banded and studded with iron like a small gate, and a stout wooden cudgel",
+"variant": "cudgel, gate-door shield",
+"disposition": "Docile",
+"before": "A gatekeeper at a quiet walled town",
+"clothesKind": "rags",
+"ragsCut": "fitted",
+"restraintWeight": "light",
+"restraint": "A wide rough-hide cuff on each wrist, tied shut with cord, the two cuffs not joined.",
+"jobPiece": "a tall oak-plank shield and a wooden cudgel",
+"keepsake": "",
+"work": "Gladiator: plants her gate-like shield, takes every blow and slowly pushes her rival back"
+},
+"wolfkin-woman/thrall-fae-1": {
+"kind": "thrall",
+"job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+"id": "thrall-fae-1",
+"name": "Wolfkin dairy worker thrall",
+"archetypeFamily": "sweetheart",
+"twist": "A tender wolfkin dairy worker who leaves out cream for her fairies and asks them to protect her beloved new household.",
+"personality": "tender, loving, patient, protective",
+"expression": "a soft, loving smile with warm, shining eyes",
+"face": "a grown woman's full, heart-shaped face with warm tan skin, soft cheeks, a short rounded nose, full lips and a light natural blush; clear green eyes; honey-brown hair in a soft, loose side braid; honey-brown wolf ears with cream inner fur",
+"body": "voluptuous",
+"bodyText": "a very full bust, wide hips and soft, strong thighs, rounded arms, warm tan skin, a round, fluffy honey-brown wolf tail",
+"mark": "",
+"heightCm": 167,
+"clothingFamily": "",
+"clothingSubtype": "",
+"clothes": "a milk-white linen kerchief tied over her hair behind the wolf ears, a high-necked milk-white blouse with full sleeves mended at the cuffs, a laced butter-yellow wool bodice faded at the seams, and a wide, gathered clover-green skirt to the ankles, patched and frayed at the hem, under a long, milk-splashed white apron; worn wooden clogs",
+"palette": [
+[
+"butter yellow",
+"#e3c56a"
+],
+[
+"clover green",
+"#7fa062"
+],
+[
+"milk white",
+"#efe8d8"
+]
+],
+"kit": "a long-handled wooden cream ladle used as a wand; a few palm-sized, milk-white glowing fairies with clear wings",
+"variant": "cream fairies, wooden ladle wand",
+"disposition": "Devoted",
+"before": "A dairy worker beside an old fairy wood",
+"clothesKind": "rags",
+"ragsCut": "covered",
+"restraintWeight": "very light",
+"restraint": "A thin braided straw cord is tied loosely round her left wrist, joined to nothing.",
+"jobPiece": "a long-handled wooden cream ladle",
+"keepsake": "a small wooden butter stamp carved with a clover leaf, hung at her apron tie",
+"work": "Priest: fills the shrine's offering bowls with fresh cream and calls her fairies to bless visitors"
+},
+"catkin-man/thrall-fae-2": {
+"kind": "thrall",
+"job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+"id": "thrall-fae-2",
+"name": "Catkin fairy-goatherd thrall",
+"archetypeFamily": "free spirit",
+"twist": "An easy-hearted catkin goatherd who naps in any meadow while his fairies mind the herd, and wishes everybody well.",
+"personality": "easygoing, peaceful, friendly, open-hearted",
+"expression": "a soft, contented smile with relaxed eyes",
+"face": "a good-looking adult red-brown tiger's face with soft red-brown fur, dark stripes over the brow, a cream muzzle, a pink-brown nose and clear grey eyes; loose light-brown locks growing out of his crown fur to the shoulders, two wooden beads in one lock",
+"body": "musclegut",
+"bodyText": "musclegut furry build, big muscles with a big round belly, heavy shoulders and thick bare arms, red-brown fur with dark stripes, cream furry chest and belly",
+"mark": "",
+"heightCm": 185,
+"bulge": "none",
+"clothingFamily": "",
+"clothingSubtype": "",
+"clothes": "a loose sleeveless smock of shaggy cream goat-hair wool to the hips, its neck torn low over his cream furry chest, both sides open from armpit to hip and held by one faded-clover cloth tie each, showing his flanks and the curve of his belly; baggy moss-green trousers with a clover patch on one knee, frayed at mid-calf, bare feet",
+"palette": [
+[
+"goat-hair cream",
+"#ddd2ba"
+],
+[
+"dull moss",
+"#69704a"
+],
+[
+"faded clover",
+"#9a7f93"
+]
+],
+"kit": "a shoulder-high wooden herding crook twined with living clover flowers; three tiny glowing meadow fairies hovering round it",
+"variant": "flowering crook and meadow fairies",
+"disposition": "Serene",
+"before": "A goatherd who roamed the high meadows",
+"clothesKind": "rags",
+"ragsCut": "open",
+"restraintWeight": "very light",
+"restraint": "He wears a single thin braided cord tied round his left ankle.",
+"jobPiece": "a wooden herding crook twined with clover",
+"keepsake": "",
+"work": "Priest: sets out goat's milk and meadow flowers as offerings and wishes every visitor good health"
+},
+"elf-woman/thrall-survival-2": {
+"kind": "thrall",
+"job": "Survival (top skill of a thrall)",
+"id": "thrall-survival-2",
+"name": "Elf herb gatherer thrall",
+"archetypeFamily": "earnest hard worker",
+"twist": "A diligent elf herb gatherer who fills her baskets from dawn and never leaves a job unfinished.",
+"personality": "diligent, honest, careful, steady",
+"expression": "a focused, earnest look with a small, satisfied smile",
+"face": "an adult elf face with pointed ears, warm golden skin, a firm jaw, a short straight nose and full, level brows; amber-blonde hair in one thick practical braid down her back, a few loose strands at the temples; clear, attentive brown eyes",
+"body": "athletic",
+"bodyText": "toned, sporty muscle, firm shoulders, strong forearms and thighs, a trim waist, warm golden skin",
+"mark": "",
+"heightCm": 174,
+"clothingFamily": "",
+"clothingSubtype": "",
+"clothes": "a faded sage-green hip-length linen tunic with a plain round neck, its long sleeves bound tight at the wrists with undyed cloth strips and its waist wrapped in a wide undyed cloth sash with sprigs of rosemary tucked into it, over close bark-brown cloth leggings with grass-stained knees and one patched thigh, bark-brown cloth foot wraps; covered from neck to ankle, the toned build showing through",
+"palette": [
+[
+"faded sage",
+"#8fa07c"
+],
+[
+"undyed linen",
+"#d9ceb4"
+],
+[
+"bark",
+"#594636"
+]
+],
+"kit": "a deep willow basket heaped with fresh green herbs and small white flowers, a little curved herb sickle hooked on its rim",
+"variant": "herb basket and small sickle",
+"work": "Survival: gathers wild herbs and roots for the kitchen and the infirmary",
+"disposition": "Earnest worker",
+"before": "A herb gatherer who supplied healers in three villages",
+"clothesKind": "rags",
+"ragsCut": "fitted",
+"restraintWeight": "very light",
+"restraint": "She wears a single thin cord tied round her left wrist, over the cloth binding.",
+"jobPiece": "a willow basket of fresh herbs",
+"keepsake": ""
+},
+"dragonkin-woman/thrall-natural-weapons-1": {
+"kind": "thrall",
+"job": "Natural weapons (Melee fighting style of a combat thrall: a gladiator)",
+"id": "thrall-natural-weapons-1",
+"name": "Dragonkin sailor thrall",
+"archetypeFamily": "free spirit",
+"twist": "A light-hearted dragonkin sailor who fills slack sails with her own howling breath and still loves open skies.",
+"personality": "light-hearted, generous, hopeful, independent",
+"expression": "a bright, open laugh with lifted brows",
+"face": "an adult dragonkin woman's finely cut face with light golden skin, high cheekbones, a slim straight nose, a pointed chin and a wide, laughing mouth; bright sky-blue eyes with slit pupils; windswept, feathered pale turquoise hair to the collar; slim white horns sweeping back",
+"body": "slender",
+"bodyText": "tall and willowy, long legs, a narrow waist and light muscle; light golden skin, a long turquoise dragon tail covered in scales, heavy at the base, with a feathery fur tuft",
+"mark": "",
+"heightCm": 170,
+"clothingFamily": "",
+"clothingSubtype": "",
+"clothes": "a one-piece playsuit cut from old sailcloth-white canvas with broad faded navy stripes, its sleeveless front rising to a wide straight neckline on two thin rope straps, the back open to the waist, a rounded cutout at each side, a knotted rope belt, its short legs cut off high and frayed; a faded marigold sailor's neckerchief; arms and legs bare, bare feet",
+"palette": [
+[
+"sailcloth white",
+"#d0cab9"
+],
+[
+"faded navy",
+"#46566f"
+],
+[
+"faded marigold",
+"#b88b45"
+]
+],
+"kit": "no weapon in hand, her own howling gale breathed from her mouth in long pale gusts",
+"variant": "gale breath",
+"disposition": "Cheerful survivor",
+"before": "A sailor on a fast merchant ship",
+"clothesKind": "rags",
+"ragsCut": "bare",
+"restraintWeight": "light",
+"restraint": "One rough dark iron cuff sits round her bare left ankle, with no chain on it.",
+"jobPiece": "her own gale breath",
+"keepsake": "a faded marigold sailor's neckerchief",
+"wings": "slim turquoise dragon wings with paler membranes, folded behind her back",
+"work": "Gladiator: blows armoured rivals off their feet with a howling breath of wind"
+},
+"easterner-man/thrall-survival-5": {
+"kind": "thrall",
+"job": "Survival (top skill of a thrall)",
+"id": "thrall-survival-5",
+"name": "Japanese charcoal burner thrall",
+"archetypeFamily": "golden himbo",
+"twist": "A cheerful, simple Japanese charcoal burner who tends smoky forest kilns and happily serves his new house.",
+"personality": "cheerful, simple, eager, warm-hearted",
+"expression": "a wide open grin, bright eyes",
+"face": "a young adult Japanese man's face with deeply sun-tanned skin, a firm jaw, a short straight nose, thick brown brows, large sparkling aqua eyes, a wide white-toothed grin, clean-shaven, short tousled brown hair streaked blond by the sun",
+"body": "hunk",
+"bodyText": "athletic hunk build, round firm chest, crisp abs, climber's shoulders and powerful thighs, deeply sun-tanned skin all over",
+"mark": "",
+"heightCm": 177,
+"bulge": "large",
+"clothingFamily": "skimpy",
+"clothingSubtype": "bare-chested with cut-off breeches and pack straps",
+"clothes": "tight sun-bleached red cotton breeches cut off raggedly at the knee, smudged with soot, with a flat waistband with nothing hanging from it; two broad woven-straw carrying straps over his bare, soot-dusted chest, holding a small wooden pack frame on his back; an ash-grey twisted cloth headband, ash-grey cloth wraps round both shins, bare arms and feet",
+"palette": [
+[
+"bleached red",
+"#bd6655"
+],
+[
+"ash grey",
+"#a9a59d"
+],
+[
+"charcoal black",
+"#33302f"
+]
+],
+"kit": "a long-handled wooden kiln rake with a scorched head; a straw-tied bundle of black charcoal on his pack frame",
+"variant": "kiln rake and charcoal bundle",
+"work": "Survival: cuts forest wood and burns it to charcoal for the household's hearths",
+"heritage": "japanese",
+"skin": "tanned, deeply sun-browned",
+"dress": "eastern",
+"disposition": "Willing",
+"before": "A charcoal burner from a mountain forest village",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "very light",
+"restraint": "A single thin rope cord is tied round one bare ankle below the shin wrap.",
+"jobPiece": "a long-handled wooden kiln rake",
+"keepsake": "a small clay bead on a neck cord",
+"lowerGarment": "tight sun-bleached red cotton climbing breeches"
+},
+"northerner-man/thrall-negotiation-5": {
+"kind": "thrall",
+"job": "Negotiation (top skill of a thrall)",
+"id": "thrall-negotiation-5",
+"name": "Slavic fishmonger thrall",
+"archetypeFamily": "nice guy",
+"twist": "A friendly Slavic fishmonger who deals fairly with everyone and gladly works for his master.",
+"personality": "friendly, honest, willing, easy-going",
+"expression": "a warm, open smile with relaxed brows",
+"face": "a Slavic face with sun-touched fair skin, a straight rounded nose, a broad square jaw, light freckles over the cheekbones and warm blue eyes; short honey-blond hair brushed up from the forehead, a neat short honey-blond beard",
+"body": "bara",
+"bodyText": "massive, broad-shouldered build with a huge chest, sculpted abs and very thick arms, sun-touched fair skin on the neck and forearms",
+"mark": "",
+"heightCm": 187,
+"bulge": "none",
+"clothingFamily": "non-revealing, body-hugging",
+"clothingSubtype": "fitted waistcoat over a tight knitted shirt",
+"clothes": "a fitted sea-green wool waistcoat, washed thin and patched at one side, buttoned from waist to collarbone and taut over his huge chest, over a close herring-grey knitted shirt with its sleeves shoved up tight above thick forearms; a short, water-stained waxed-canvas apron, close dark-grey trousers with mended knees, tall scuffed fisherman's boots",
+"palette": [
+[
+"sea green",
+"#4f8078"
+],
+[
+"herring grey",
+"#a8b0b3"
+],
+[
+"waxed canvas",
+"#c2b28c"
+]
+],
+"kit": "a wide, shallow wicker basket of fresh silver fish laid on wet green seaweed",
+"variant": "basket of fresh fish",
+"work": "Negotiation: trader, selling fresh fish and settling fair prices at the trading post",
+"heritage": "slavic",
+"skin": "fair, lightly sun-touched",
+"dress": "northern",
+"bodyHair": "none",
+"disposition": "Willing",
+"before": "A fishmonger with a stall on a cold harbour",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "very light",
+"restraint": "A rope belt is knotted round his waist over the waistcoat, with a small blank wooden tag hanging at the hip.",
+"jobPiece": "a wide wicker basket of silver fish",
+"keepsake": "a small carved wooden fish on a cord round the neck"
+},
+"orc-man/thrall-survival-3": {
+"kind": "thrall",
+"job": "Survival (top skill of a thrall)",
+"id": "thrall-survival-3",
+"name": "Orc poacher thrall",
+"archetypeFamily": "daddy",
+"twist": "A jovial orc poacher who shows newer captives how to set a snare and laughs off every hard day.",
+"personality": "jovial, fatherly, patient, generous",
+"expression": "a broad, warm grin with crinkled eyes",
+"face": "a ruggedly handsome, broad adult orc face with sunny yellow-olive skin, big rounded tusks, full cheeks, a wide nose and laugh lines; greying chestnut curls, a bushy chestnut beard streaked with grey, merry brown eyes",
+"body": "bear",
+"bodyText": "big, heavy-set build with a thick chest, a solid round belly and strong heavy arms, sunny yellow-olive skin",
+"mark": "",
+"heightCm": 184,
+"bulge": "none",
+"clothingFamily": "revealing",
+"clothingSubtype": "open vest with a hooded shoulder cape, belly window",
+"clothes": "a scuffed russet hide vest with deep, bulging poacher's pockets, hanging open over his bare chest and round belly, a short, ragged forest-green hood and shoulder cape pushed back off his head, bare arms with dark cloth wraps round the forearms, sturdy patched peat-brown trousers tucked into soft, muddy, quiet-soled boots",
+"palette": [
+[
+"russet hide",
+"#96532f"
+],
+[
+"forest green",
+"#4c6145"
+],
+[
+"peat brown",
+"#4d4035"
+]
+],
+"kit": "a coil of cord snares with whittled wooden pegs; a brace of plump pheasants tied at his belt",
+"variant": "cord snares and pheasants",
+"work": "Survival: snares game for the kitchen and teaches the new trappers",
+"disposition": "Cheerful survivor",
+"before": "A poacher who fed his village from a lord's forest",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "very light",
+"restraint": "A thin rope bracelet is knotted round his left wrist.",
+"jobPiece": "a coil of cord snares with wooden pegs",
+"keepsake": ""
+},
+"orc-woman/thrall-negotiation-2": {
+"kind": "thrall",
+"job": "Negotiation (top skill of a thrall)",
+"id": "thrall-negotiation-2",
+"name": "Orc flower-seller thrall",
+"archetypeFamily": "airhead",
+"twist": "A sweet, dreamy orc flower seller whom buyers trust because she could never cheat them.",
+"personality": "sweet, dreamy, honest, trusting, cheerful",
+"expression": "a wide, dreamy smile with bright, wondering eyes",
+"face": "a soft, pretty adult orc woman's face with warm yellow-green skin; thick golden hair in two fluffy, loose tails that fall past her shoulders, with wavy strands at the temples; wide sky-blue eyes, golden brows, high round cheekbones, a short straight nose, a generous mouth and two tiny, rounded tusks",
+"body": "curvy",
+"bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm legs, smooth warm yellow-green skin",
+"mark": "",
+"heightCm": 169,
+"clothingFamily": "skimpy",
+"clothingSubtype": "crop top with a short petal skirt",
+"clothes": "a faded poppy-pink ruffled cotton top tied in a bow at the front, and a short skirt of overlapping petal-shaped panels in poppy pink and pale lilac over leaf-green cotton bloomers; fresh daisies tucked into both hair ties, a mended ruffle, thin worn edges, patched leaf-green ankle boots; shoulders, midriff and legs bare",
+"palette": [
+[
+"faded poppy pink",
+"#d9808a"
+],
+[
+"pale lilac",
+"#c9b6d6"
+],
+[
+"leaf green",
+"#5f7d4a"
+]
+],
+"kit": "a flat, wide-handled wicker basket overflowing with poppies, daisies and cornflowers in small tied bunches",
+"variant": "flower basket",
+"work": "Negotiation: trader who sells the household's garden flowers to market buyers at an honest price",
+"disposition": "Cheerful survivor",
+"before": "A flower seller who walked the country markets",
+"clothesKind": "worn-out",
+"ragsCut": "",
+"restraintWeight": "very light",
+"restraint": "A thin band of rough hide is tied round her left wrist, with one small blank wooden tag hanging from it.",
+"jobPiece": "a wicker basket of fresh flowers",
+"keepsake": "a pressed violet in a small round glass pendant on a cord"
+},
+"dragonkin-man/thrall-crafting-1": {
+"kind": "thrall",
+"job": "Crafting (top skill of a thrall)",
+"id": "thrall-crafting-1",
+"name": "Dragonkin furniture maker thrall",
+"archetypeFamily": "gentle giant",
+"twist": "A huge, mild dragonkin furniture maker who planes every board smooth and never argues with anyone.",
+"personality": "mild, patient, obedient, careful",
+"expression": "a soft, sleepy-eyed small smile",
+"face": "a broad adult dragon face with matt honey-gold scales in pale-edged plates like honeycomb, a pale yellow muzzle and throat, a long heavy snout with a rounded nose, wide cheeks, smooth sides to his head, no ears, massive smooth dark dragon horns, sabre-curved back, with gold tips, soft dark brown eyes under heavy brows; no head hair: smooth scales over his crown between the horns",
+"body": "bara",
+"bodyText": "a towering, massively muscled scaled build, very wide shoulders, thick arms and sculpted abs, matt honey-gold scales with a pale yellow scaled chest and belly, a honey-gold tail with rounded plates on top",
+"mark": "",
+"heightCm": 199,
+"bulge": "none",
+"clothingFamily": "",
+"clothingSubtype": "",
+"clothes": "a wide straw-coloured gunny gown hanging loose to the calf, its sleeves cut off at the elbow and fraying, with one faded teal patch on the shoulder; over it a broad walnut-brown canvas carpenter's apron with a row of deep tool pockets across the front, curls of pale wood shavings caught in its folds; thick forearms and bare scaled feet show",
+"palette": [
+[
+"straw",
+"#c4ac74"
+],
+[
+"walnut",
+"#5f4532"
+],
+[
+"faded teal",
+"#5c8583"
+]
+],
+"kit": "a wooden hand plane with a worn round grip; a finely turned chair leg in his apron pocket",
+"variant": "wood plane and chair leg",
+"work": "Crafting: planes boards and builds chairs, tables and chests in the workshop",
+"disposition": "Docile",
+"before": "A village furniture maker known for sturdy chairs",
+"clothesKind": "rags",
+"ragsCut": "covered",
+"restraintWeight": "very light",
+"restraint": "He wears a thin, soft hide collar round his neck, its front smooth and plain all the way round.",
+"jobPiece": "wooden hand plane",
+"keepsake": ""
+}
+}

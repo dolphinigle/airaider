@@ -196,9 +196,9 @@
   "group": "thrall-survival",
   "job": "Survival (top skill of a thrall)",
   "id": "thrall-survival-5",
-  "name": "Japanese honey-gatherer thrall",
+  "name": "Japanese charcoal burner thrall",
   "archetypeFamily": "golden himbo",
-  "twist": "A cheerful, simple Japanese wild-honey gatherer who climbs tall trees and happily serves his new house.",
+  "twist": "A cheerful, simple Japanese charcoal burner who tends smoky forest kilns and happily serves his new house.",
   "personality": "cheerful, simple, eager, warm-hearted",
   "expression": "a wide open grin, bright eyes",
   "face": "a young adult Japanese man's face with deeply sun-tanned skin, a firm jaw, a short straight nose, thick brown brows, large sparkling aqua eyes, a wide white-toothed grin, clean-shaven, short tousled brown hair streaked blond by the sun",
@@ -208,36 +208,36 @@
   "heightCm": 177,
   "bulge": "large",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "cut-off breeches with a rope chest harness",
-  "clothes": "tight sun-bleached red cotton climbing breeches cut off raggedly at the knee, worn pale along the inner thighs, with a flat waistband with nothing hanging from it, a climber's harness of tan rope circling his bare chest below the pecs and looping over both shoulders, joined at the breastbone by a wooden ring, faded honey-amber cloth wraps round both shins, bare arms and feet",
+  "clothingSubtype": "bare-chested with cut-off breeches and pack straps",
+  "clothes": "tight sun-bleached red cotton breeches cut off raggedly at the knee, smudged with soot, with a flat waistband with nothing hanging from it; two broad woven-straw carrying straps over his bare, soot-dusted chest, holding a small wooden pack frame on his back; an ash-grey twisted cloth headband, ash-grey cloth wraps round both shins, bare arms and feet",
   "palette": [
    [
     "bleached red",
     "#bd6655"
    ],
    [
-    "rope tan",
-    "#b9a57c"
+    "ash grey",
+    "#a9a59d"
    ],
    [
-    "honey amber",
-    "#cf9a3f"
+    "charcoal black",
+    "#33302f"
    ]
   ],
-  "kit": "a small clay smoke pot for calming bees",
-  "variant": "bee smoke pot",
-  "work": "Survival: climbs for wild honeycomb and gathers honey and wax for the house",
+  "kit": "a long-handled wooden kiln rake with a scorched head; a straw-tied bundle of black charcoal on his pack frame",
+  "variant": "kiln rake and charcoal bundle",
+  "work": "Survival: cuts forest wood and burns it to charcoal for the household's hearths",
   "heritage": "japanese",
   "skin": "tanned, deeply sun-browned",
   "dress": "eastern",
   "disposition": "Willing",
-  "before": "A wild-honey gatherer from a forest village",
+  "before": "A charcoal burner from a mountain forest village",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
   "restraint": "A single thin rope cord is tied round one bare ankle below the shin wrap.",
-  "jobPiece": "a small clay smoke pot",
-  "keepsake": "an amber bead on a neck cord",
+  "jobPiece": "a long-handled wooden kiln rake",
+  "keepsake": "a small clay bead on a neck cord",
   "lowerGarment": "tight sun-bleached red cotton climbing breeches"
  }
 ]

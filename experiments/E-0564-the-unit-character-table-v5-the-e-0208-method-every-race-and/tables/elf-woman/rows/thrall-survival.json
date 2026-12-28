@@ -48,9 +48,9 @@
   "group": "thrall-survival",
   "job": "Survival (top skill of a thrall)",
   "id": "thrall-survival-2",
-  "name": "Elf wild-honey beekeeper thrall",
+  "name": "Elf herb gatherer thrall",
   "archetypeFamily": "earnest hard worker",
-  "twist": "A diligent elf beekeeper who gathers wild honey from dawn and never leaves a job unfinished.",
+  "twist": "A diligent elf herb gatherer who fills her baskets from dawn and never leaves a job unfinished.",
   "personality": "diligent, honest, careful, steady",
   "expression": "a focused, earnest look with a small, satisfied smile",
   "face": "an adult elf face with pointed ears, warm golden skin, a firm jaw, a short straight nose and full, level brows; amber-blonde hair in one thick practical braid down her back, a few loose strands at the temples; clear, attentive brown eyes",
@@ -60,31 +60,31 @@
   "heightCm": 174,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a honey-brown hip-length linen tunic with a plain round neck, its long sleeves bound tight at the wrists with wax-yellow cloth strips and its waist wrapped in a wide wax-yellow cloth sash, over close bark-brown cloth leggings patched at one thigh, with bark-brown cloth foot wraps; covered from neck to ankle, the toned build showing through the snug fit",
+  "clothes": "a faded sage-green hip-length linen tunic with a plain round neck, its long sleeves bound tight at the wrists with undyed cloth strips and its waist wrapped in a wide undyed cloth sash with sprigs of rosemary tucked into it, over close bark-brown cloth leggings with grass-stained knees and one patched thigh, bark-brown cloth foot wraps; covered from neck to ankle, the toned build showing through",
   "palette": [
    [
-    "honey brown",
-    "#a97c42"
+    "faded sage",
+    "#8fa07c"
    ],
    [
-    "wax",
-    "#d8bd7f"
+    "undyed linen",
+    "#d9ceb4"
    ],
    [
     "bark",
     "#594636"
    ]
   ],
-  "kit": "a wooden frame of golden honeycomb dripping with honey",
-  "variant": "honeycomb frame",
-  "work": "Survival: gathers wild honey and beeswax for the kitchen and the stores",
+  "kit": "a deep willow basket heaped with fresh green herbs and small white flowers, a little curved herb sickle hooked on its rim",
+  "variant": "herb basket and small sickle",
+  "work": "Survival: gathers wild herbs and roots for the kitchen and the infirmary",
   "disposition": "Earnest worker",
-  "before": "A beekeeper who supplied honey to three villages",
+  "before": "A herb gatherer who supplied healers in three villages",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "very light",
   "restraint": "She wears a single thin cord tied round her left wrist, over the cloth binding.",
-  "jobPiece": "a dripping honeycomb frame",
+  "jobPiece": "a willow basket of fresh herbs",
   "keepsake": ""
  },
  {

@@ -4,10 +4,10 @@
   "group": "thrall-lightning",
   "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-lightning-1",
-  "name": "Island storm-caller thrall",
+  "name": "Island witch doctor thrall",
   "archetypeFamily": "masked mystery",
-  "twist": "Behind his carved half-mask, an Island storm-caller obeys each signal perfectly and reveals nothing of himself.",
-  "personality": "silent, disciplined, unreadable, precise",
+  "twist": "An eerie Island witch doctor who never lifts his great carved mask and shakes crackling hexes from a bone rattle.",
+  "personality": "silent, disciplined, unreadable, eerie",
   "expression": "a still, closed mouth and an unreadable stare through the mask",
   "face": "a Polynesian islander face, fair skin, a carved driftwood half-mask over the brow and eyes, pale aqua eyes behind its narrow eyeholes, straight blue-black hair to the shoulders with a long fringe, full still lips, a strong square chin",
   "body": "hunk",
@@ -16,8 +16,8 @@
   "heightCm": 177,
   "bulge": "none",
   "clothingFamily": "skintight",
-  "clothingSubtype": "wrapped cloth",
-  "clothes": "faded thundercloud-blue cotton bands wound tight round his whole body from throat to ankles, showing every line of chest, abs and thighs, arms bare from the shoulder, band edges frayed and one darned at the ribs, a thin electric-aqua cord round the waist, a carved driftwood half-mask, bare feet",
+  "clothingSubtype": "wrapped cloth with a feather mantle",
+  "clothes": "a great driftwood mask over his brow and eyes, carved with staring rings and spreading wide round his head in a fringe of dark feathers, leaving only mouth and chin bare; a broad collar-mantle of ragged thundercloud-blue feathers; faded blue cotton bands wound tight from chest to hips; a knee-length wrap of dark woven bark cloth; shell armlets, bare muscled arms and feet",
   "palette": [
    [
     "thundercloud blue",
@@ -32,20 +32,20 @@
     "#66c2c7"
    ]
   ],
-  "kit": "a large spiral conch shell horn, bright aqua lightning crackling out of its open mouth",
-  "variant": "thunder conch",
+  "kit": "a big rattle of long bones and white shells, bright aqua lightning crackling between its pieces",
+  "variant": "lightning bone rattle",
   "heritage": "beach",
   "skin": "fair",
   "dress": "southern",
   "disposition": "Perfectly trained",
-  "before": "A storm-caller who served a secretive island temple",
+  "before": "A witch doctor of a secretive island temple",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
   "restraint": "A pair of rough dark iron ankle irons, one closed round his left ankle and one round his right ankle, no chain between them.",
-  "jobPiece": "large thunder conch",
+  "jobPiece": "large bone and shell rattle",
   "keepsake": "",
-  "work": "Mage: charges storm crystals with measured notes from his thunder conch"
+  "work": "Mage: charges storm crystals with steady shakes of his crackling rattle"
  },
  {
   "kind": "thrall",

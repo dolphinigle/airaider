@@ -52,9 +52,9 @@
   "group": "thrall-spirit-unorthodox",
   "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-spirit-unorthodox-2",
-  "name": "Tribal bone-flute maker thrall",
+  "name": "Tribal witch doctor thrall",
   "archetypeFamily": "craftsman",
-  "twist": "A proud Tribal instrument maker who polishes his flutes daily and gives the ancestors their finest voice.",
+  "twist": "A proud Tribal witch doctor who carves his own masks and bone rattles and gives the ancestors their finest voice.",
   "personality": "proud, diligent, thoughtful, precise, respectful",
   "expression": "a focused look with a faint, proud smile",
   "face": "a Tribal face, rich brown skin, short black twists tipped with orange ochre, thoughtful brown eyes, neat angled brows, high wide cheekbones, a broad soft nose, full lips, a trimmed black goatee on a firm chin",
@@ -65,7 +65,7 @@
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a sleeveless pullover of shaggy cream goat hair, closed down the front below a neckline torn ragged to the breastbone, long uneven tufts fringing its hem at the hips, a leaf-brown cotton patch sewn over one side, straight leaf-brown cotton trousers cut off ragged below the knee, bare arms, bare shins and feet",
+  "clothes": "a long oval mask of dark polished wood, finely carved with leaf patterns, tipped back above his forehead; a ragged, sleeveless vest of shaggy cream goat hair hanging open over his chest, which is painted with cream stripes and dots; a knee-length leaf-brown cotton wrap with a torn hem; goat-hair bands below the knees, bare arms and feet",
   "palette": [
    [
     "goat-hair cream",
@@ -80,19 +80,19 @@
     "#7fc2a0"
    ]
   ],
-  "kit": "a long polished bone flute carved with small leaf patterns, pale green ancestor ghosts drifting from its end",
-  "variant": "ancestor bone flute",
+  "kit": "a long bone rattle carved with small leaf patterns, pale green ancestor spirits curling out of it like smoke",
+  "variant": "carved ancestor rattle",
   "heritage": "tribal",
   "skin": "brown",
   "dress": "southern",
   "disposition": "Earnest worker",
-  "before": "An instrument maker who carved flutes for burials",
+  "before": "A witch doctor who carved his village's masks",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "very light",
   "restraint": "A single thin hide cord knotted snugly round his left wrist.",
-  "jobPiece": "carved bone flute",
+  "jobPiece": "carved bone rattle",
   "keepsake": "a small bone carving tool on a cord round his neck",
-  "work": "Priest: plays the ancestors' farewell song for grieving families on his flute"
+  "work": "Priest: shakes his carved rattle so grieving families can hear their ancestors"
  }
 ]

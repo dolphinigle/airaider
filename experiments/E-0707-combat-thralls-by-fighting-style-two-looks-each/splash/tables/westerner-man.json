@@ -182,23 +182,24 @@
  },
  {
   "id": "thrall-fire-2",
-  "plan": "Making the prison wagon his own grand parade",
-  "kind": "movement",
-  "shape": "lean",
+  "plan": "Fire and healing, a grand show for the sickroom",
+  "kind": "attitude",
+  "shape": "cast",
   "low": false,
   "eyes": "viewer",
-  "pose": "He leans far out from a rolling prison wagon, torch flung wide, breathing a long plume of orange fire, sparkling eyes on the viewer.",
-  "place": "On a sunny noon, on a barred timber wagon bringing captive fighters through a cheering town.",
-  "out": "a close faded-malachite cotton tunic with high collar and long singed-cuffed sleeves, a large diamond-shaped opening baring chest and abs, loose tarnished-brass braid edging, full smoke-black trousers gathered at the ankles and patched at one knee, a flat brass-coloured cloth sash, soft black shoes",
-  "res": "a rough dark iron manacle on each wrist over the sleeve, joined by a long slack chain, and a broad rawhide collar",
-  "kit": "a short brass torch with a burning cloth-wrapped head",
-  "look": "fair skin, deep-auburn hair swept back in thick waves to the nape, thin pointed auburn moustache, arched auburn brows, bright grey eyes, smooth chin",
+  "pose": "He flings his arms wide, fire in one palm, green healing light in the other, beaming, his eyes on the viewer.",
+  "place": "In the evening, in the gladiators' sickroom under the arena, among straw beds.",
+  "out": "a wide-brimmed scarlet hat with one long bent cream feather, a short singed scarlet cape over one shoulder, a faded scarlet doublet with puffed upper sleeves open to the waist over his bare chest, a cream sash, patched black breeches, tall scuffed folded-top boots",
+  "res": "a broad plain rawhide collar, and a rough dark iron manacle on each wrist joined by a long slack chain",
+  "kit": "orange fire, pale-green light, a brass-hilted sword at the hip",
+  "look": "fair skin, deep-auburn hair swept back in thick waves to the nape, thin auburn moustache with pointed ends, arched brows, bright grey eyes",
   "faces": [
-   "poised smile, one brow raised",
-   "dazzling grin, moustache lifted",
-   "grand scowl, nostrils flared",
-   "stage gasp, both brows soaring"
-  ]
+   "one brow raised, awaiting applause",
+   "dazzling smile, moustache tips lifting",
+   "nostrils flared, wounded star's glare",
+   "mouth a perfect stage O"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-frost-1",
@@ -282,23 +283,24 @@
  },
  {
   "id": "thrall-ranged-unorthodox-2",
-  "plan": "Tuning his bolt-thrower by ear for hushed recruits",
-  "kind": "quiet",
-  "shape": "work with the hands",
+  "plan": "Vampire hunter blasts a stake across the moonlit yard",
+  "kind": "movement",
+  "shape": "draw or aim",
   "low": false,
-  "eyes": "viewer",
-  "pose": "He plucks the bolt-thrower's cord at his ear, listening, half grinning sternly while shackled recruits hush, his blue eye on the viewer.",
-  "place": "After supper, by lamplight, in a log bunkhouse with chains along the bunks.",
-  "out": "a heavy battered shirt of brown-bronze scales, closed over chest and round belly to the hips, elbow-length sleeves, a few scales missing at one shoulder, a wide dark hide belly belt, a faded-teal wool tunic to the knee with ragged hem, ash-white cloth shin wraps, heavy strapped sandals",
-  "res": "an iron fetter round each ankle joined by a short chain, and a plain hinged iron collar round his neck",
-  "kit": "a hand-carried bronze bolt-thrower with twisted-cord springs",
-  "look": "fair weathered skin, cropped receding iron-grey hair, grey stubble beard, big aquiline nose, one sharp blue eye, plain dark hide patch over the right eye",
+  "eyes": "away",
+  "pose": "He fires his bronze stake-thrower from the hip with a hearty laugh, his one eye on the flying stake.",
+  "place": "On a clear full-moon night, in a walled thrall training yard with oak targets.",
+  "out": "a long, worn bottle-green wool coat with a high turned-up collar, open over a garlic-white linen shirt, a thick braid of garlic bulbs across the chest, a broad brown hide belt of glass vials, patched brown breeches, heavy strapped boots",
+  "res": "iron fetters round both ankles joined by a short chain, and a hinged plain iron collar round his neck",
+  "kit": "a bronze stake-thrower and a case of wooden stakes",
+  "look": "fair weathered skin, receding iron-grey hair cropped short, grey stubble beard, big aquiline nose, one sharp blue eye, a plain dark hide patch over the right eye",
   "faces": [
-   "stern one-eyed appraisal",
-   "gruff, crooked, proud grin",
-   "barking mouth, eye like steel",
-   "single eye popped, jaw slack"
-  ]
+   "one bright eye, hearty grin",
+   "head back, booming belly laugh",
+   "jaw jutting, one-eyed drillmaster scowl",
+   "blue eye popping, grin dropped"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-spirit-unorthodox-2",
@@ -422,23 +424,24 @@
  },
  {
   "id": "thrall-dark-1",
-  "plan": "Helping a guard into his cloak, lifting his keys",
-  "kind": "attitude",
-  "shape": "work with the hands",
+  "plan": "Phantom thief robbing the masters' ball in manacles",
+  "kind": "movement",
+  "shape": "turn",
   "low": false,
   "eyes": "viewer",
-  "pose": "He politely settles a cloak on a guard's shoulders while his long shadow hands lift the guard's keys, smiling pleasantly, eyes on the viewer.",
-  "place": "On a snowy winter dawn, in a plastered guardroom beside a row of barred cells.",
-  "out": "a scuffed blackberry hide jerkin, long tight sleeves, low open collar, sides laced with dull-lime cord, one soot-black elbow patch, matching laced breeches pale at the knees, soft split soot-black ankle boots",
-  "res": "a dark iron manacle on each wrist, joined by a short chain, and a thin plain rawhide collar",
-  "kit": "two long living shadow hands stretching from his fingertips",
-  "look": "fair skin, dark-brown hair with a long side-swept fringe and short back, clean-shaven, thin arched brows, narrow yellow-green eyes",
+  "pose": "He whirls with white cape flaring, fanning his cards below a sly smile as shadow hands dangle stolen jewels, eyes on the viewer",
+  "place": "Late at night, on a stone balcony above the masters' chandelier-lit ball.",
+  "out": "a low blackberry silk top hat, a white half mask over one eye, a sweeping white satin cape lined in blackberry, a blackberry velvet tailcoat, a dull-lime waistcoat, an open-necked white shirt, white breeches, tall black boots, one white glove",
+  "res": "dark iron manacles on both wrists joined by a short chain, and a thin, plain rawhide collar",
+  "kit": "a fan of blank black-edged cards, two shadow hands",
+  "look": "fair skin, dark-brown hair in a long fringe swept to one side, short at the back, thin arched brows, narrow yellow-green eyes",
   "faces": [
-   "pleasant closed smile, sidelong glance",
-   "toothy grin, one brow cocked",
-   "smile gone, upper lip curled",
-   "narrow eyes popped wide, gulping"
-  ]
+   "pleasant closed smile, narrowed eyes",
+   "dazzling smile, hat brim tilted",
+   "thin smile, one masked glare",
+   "fringe askew, visible eye round"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-draconic-1",
@@ -462,23 +465,24 @@
  },
  {
   "id": "thrall-dual-wield-1",
-  "plan": "Trapping a blushing rival's sword in his chain",
-  "kind": "attitude",
+  "plan": "Masked avenger stops an overseer's sword with his chain",
+  "kind": "movement",
   "shape": "brace or block",
   "low": false,
-  "eyes": "away",
-  "pose": "He traps a blushing rival's sword in his taut wrist chain, leaning close with a slow half-smile, eyes on the rival.",
-  "place": "On a rosy evening, in a walled practice yard, captives watching from barred windows.",
-  "out": "a faded-plum satin fencing jacket, short and fully open over bare chest and abs, stand-up collar, sleeves pushed up, a pale pink ribbon on the left forearm, tight worn-cream breeches, scuffed plum knee boots",
-  "res": "a rough iron manacle on each wrist, joined by a long chain, and a thin plain hammered iron collar",
+  "eyes": "viewer",
+  "pose": "He catches an overseer's sword on his taut wrist chain, cape flying, smiling warmly, his heavy-lidded eyes on the viewer.",
+  "place": "On a moonlit night, on the torchlit stone stairs of the thrall barracks.",
+  "out": "a black cloth eye mask, a flat wide-brimmed black hat, a loose torn-cuffed black silk shirt open to the waist, a long black cape lined in faded plum, tight worn-cream breeches with a mended knee, scuffed black knee boots, a pale pink ribbon round the left forearm",
+  "res": "a rough iron manacle on each wrist joined by a long chain, and a thin plain hammered iron collar",
   "kit": "a slim brass-hilted rapier and a matching parrying dagger",
-  "look": "fair skin, wavy auburn hair tied loosely at the nape, neat pointed auburn beard and slim moustache, heavy-lidded green eyes",
+  "look": "fair skin, wavy auburn hair tied loosely at the nape, a neat pointed auburn beard and slim moustache, playful heavy-lidded green eyes",
   "faces": [
-   "slow half-smile, lids heavy",
-   "warm laugh, cheeks flushed",
-   "smile thin, one brow sharp",
-   "lips parted, caught blushing"
-  ]
+   "slow half-smile, one brow raised",
+   "flushed roguish grin, moustache lifting",
+   "smile thin, green eyes hard",
+   "both brows above the mask"
+  ],
+  "ears": ""
  },
  {
   "id": "thrall-elemental-1",

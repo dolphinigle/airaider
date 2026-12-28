@@ -42,9 +42,9 @@
   "group": "artistry",
   "job": "Artistry (work skill)",
   "id": "artistry-2",
-  "name": "Orc novice juggler",
+  "name": "Orc novice wood carver",
   "archetypeFamily": "earnest rookie",
-  "twist": "A hopeful orc juggler who drops a few clubs, blushes and tries again at once.",
+  "twist": "A hopeful orc wood carver who spoils a few spoons, blushes and tries again at once.",
   "personality": "hopeful, hardworking, bashful, stubborn",
   "expression": "a bashful, hopeful smile with blushing cheeks",
   "face": "a young adult man's face with pale sage green skin, a strong clean-shaven jaw, a straight rounded nose, two short neat tusks, bright green eyes under thick straight brows, a floppy sandy-brown bowl cut",
@@ -54,25 +54,25 @@
   "heightCm": 179,
   "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted tunic and tight hose",
-  "clothes": "a snug hip-length tunic in sunny-yellow and violet checks that shows the line of his chest and arms, a short cream collar, cream cuffs, a narrow violet belt, close violet hose, soft yellow ankle shoes",
+  "clothingSubtype": "snug knitted shirt with short carver's apron",
+  "clothes": "a snug birch-cream knitted wool shirt that shows the line of his chest and arms, sleeves pushed up to the elbow, under a short russet leather carver's apron from chest to hip with curls of wood shavings caught in its pocket, a cloth wrap on one thumb, close cornflower-blue wool trousers and soft russet ankle boots",
   "palette": [
    [
-    "sunny yellow",
-    "#ffd23a"
+    "birch cream",
+    "#f3e3c0"
    ],
    [
-    "violet",
-    "#7247b5"
+    "russet",
+    "#b4562c"
    ],
    [
-    "cream",
-    "#fff2d8"
+    "cornflower blue",
+    "#5a86d0"
    ]
   ],
-  "kit": "five wooden juggling clubs painted in yellow, violet and cream bands",
-  "variant": "five juggling clubs",
-  "work": "artistry: juggles clubs for the tavern's guests between the songs"
+  "kit": "a short carving knife, a curved gouge and a half-finished, slightly lopsided wooden spoon",
+  "variant": "carving knife and spoon",
+  "work": "artistry: carves spoons, toys and small figures and shows his carving to the tavern's guests"
  },
  {
   "kind": "merc",

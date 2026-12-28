@@ -58,22 +58,23 @@
  },
  {
   "id": "elemental-3",
-  "plan": "Juggling fire and water in the circus ring",
+  "plan": "Whirling fire and water above her steaming pools",
   "kind": "movement",
-  "shape": "throw",
+  "shape": "turn",
   "low": false,
   "eyes": "viewer",
-  "pose": "She juggles a whirling ring of fire and water orbs, body arched, flashing a dazzling stage smile, her eyes on the viewer.",
-  "place": "At night, in the sawdust ring of a striped canvas circus tent.",
-  "out": "a fitted pearl-white choli under a fire-orange silk sari drape crossing the chest and one shoulder, bare waist, close water-blue silk trousers with gold cuffs, a gold hip belt, gold armlets, pearl-white slippers",
-  "kit": "palm-sized juggling orbs of fire and clear water",
-  "look": "golden-tanned skin, short dark auburn curls framing the cheeks, luminous blue eyes lined in kohl, coral lips, large gold hoop earrings",
+  "pose": "She spins between looping ribbons of fire and water flowing from her open palms, smiling dazzlingly, her face turned to the viewer, eyes on the viewer.",
+  "place": "In the glowing evening, in a grand marble bathhouse with columns and steaming pools.",
+  "out": "a pearl-white linen bath wrap folded firmly across the bust, tied at one side, waist bare on that side, falling to the ankles with a mid-thigh slit, water-blue silk robe off both shoulders with coral wave embroidery, coral hip sash, gold armlets, flat wooden bath sandals",
+  "kit": "a ribbon of living fire, a ribbon of steaming water",
+  "look": "a Slavic woman, golden-tanned skin, short dark auburn curls framing the cheeks, luminous blue eyes lined in dark kohl, coral lips, large gold hoop earrings",
   "faces": [
-   "eyes rolled up, a cocky half-grin",
-   "soaked fringe, sticking out steaming tongue",
-   "cheeks full of water, brows slanted",
-   "one eye open, counting, grin crooked"
-  ]
+   "a proud, sparkling half-smile",
+   "a dazzling, chin-high smile",
+   "coral lips curled, kohl eyes flashing",
+   "a grand, theatrical gasp"
+  ],
+  "ears": ""
  },
  {
   "id": "faith-4",
@@ -305,15 +306,15 @@
  },
  {
   "id": "intimidation-1",
-  "plan": "Crouching to dangle bells and start a game",
+  "plan": "Crouching to dangle dice and start a game",
   "kind": "attitude",
   "shape": "kneel or crouch",
   "low": true,
   "eyes": "viewer",
-  "pose": "She crouches and dangles a cord of brass bells toward the viewer, crop tucked behind her back, smiling slyly, eyes on the viewer.",
+  "pose": "She crouches and dangles a cord of big brass dice toward the viewer, crop tucked behind her back, smiling slyly, eyes on the viewer.",
   "place": "In the early evening, by torchlight, in a stone hall with a chequered floor.",
-  "out": "a sleeveless lime satin vest-bodice patterned with violet diamonds, laced shut up the front, a violet silk sash with brass bells, tight breeches with one ink-black and one violet leg, soft ink-black ankle boots",
-  "kit": "a violet-wrapped training crop and a cord of brass bells",
+  "out": "a sleeveless lime satin vest-bodice patterned with violet diamonds, laced shut up the front, a violet silk sash with big brass dice, tight breeches with one ink-black and one violet leg, soft ink-black ankle boots",
+  "kit": "a violet-wrapped training crop and a braided cord of big brass dice",
   "look": "fair skin, short copper-brown hair, cropped close on one side and jaw-long on the other, pointed chin, tilted amber-green eyes",
   "faces": [
    "a sly, one-browed smile",
