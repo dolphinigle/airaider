@@ -1,6 +1,6 @@
 # The backgrounds: what each person was in life
 
-**The core document for the 39 backgrounds (D-1103 point 3364). Waiting for the designer's word.** One entry for each: who they are, what the background covers, and the skills it suits. To read on a page, with everybody's name: https://claude.ai/artifact/YB4bAEhGisE3Ur1vnQgucD, tab "Backgrounds".
+**The core document for the 38 backgrounds (D-1103 point 3364). Waiting for the designer's word.** One entry for each: who they are, what the background covers, and the skills it suits. To read on a page, with everybody's name: https://claude.ai/artifact/YB4bAEhGisE3Ur1vnQgucD, tab "Backgrounds".
 
 **What it is for.** A background is one word for what a person was in life. Every merc and thrall has exactly one. It has no effect in a fight; the card can show the person's exact trade in its place (a Fighter reads "Gladiator"). Events, epithets and captive requests ask for it, so a player must be able to guess it from the person's look and title.
 
@@ -13,24 +13,24 @@
 - A god known for a trade takes the trade: a forge god is a Smith. Other gods are Nobles.
 - **No new background for a trade that one of these covers** (the designer, points 3361, 3364): guards are Soldiers, gladiators Fighters, miners Laborers, fishers and monster hunters Hunters, innkeepers Cooks, alchemists Scientists.
 
-**Who has which.** All 6,189 mercs and thralls are sorted by these rules: 5,770 are right at once, 418 pass, 1 fit none well. The list, by id: E-0710 `backgrounds/map.json`. New people get theirs from this page.
+**Who has which.** All 6,189 mercs and thralls are sorted by these rules: 5,771 are right at once, 417 pass, 1 fit none well. The list, by id: E-0710 `backgrounds/map.json`. New people get theirs from this page.
 
-**v5 still has 38:** Beast Handler is new in v6.
+**Changed from v5:** Beast Handler is new, and Thug and Bandit are one, Outlaw (point 3372). So v6 has 38 too, though not the same 38.
 
 ## How many backgrounds suit each skill
 
-All 21 skills are covered, each by at least four. A background is counted under each skill it suits.
+All 21 skills are covered, each by at least 3. A background is counted under each skill it suits.
 
 | Skill | Backgrounds | Which |
 |---|---|---|
-| Melee | 8 | Soldier, Officer, Knight, Mercenary, Fighter, Thug, Monk, Noble |
+| Melee | 8 | Soldier, Officer, Knight, Mercenary, Fighter, Outlaw, Monk, Noble |
 | Lore | 7 | Wanderer, Scholar, Scientist, Apprentice, Wizard, Priest, Official |
 | Alchemy | 6 | Assassin, Cook, Scholar, Scientist, Healer, Witch |
 | Animal Handling | 6 | Knight, Farmer, Hunter, Beast Handler, Nomad, Entertainer |
 | Athletics | 6 | Fighter, Thief, Sailor, Laborer, Freed Thrall, Entertainer |
-| Ranged | 6 | Soldier, Mercenary, Fighter, Bandit, Assassin, Hunter |
+| Ranged | 6 | Soldier, Mercenary, Fighter, Outlaw, Assassin, Hunter |
 | Spirit | 6 | Healer, Apprentice, Witch, Priest, Monk, Shaman |
-| Survival | 6 | Bandit, Hunter, Beast Handler, Nomad, Wanderer, Sailor |
+| Survival | 6 | Outlaw, Hunter, Beast Handler, Nomad, Wanderer, Sailor |
 | Leadership | 5 | Officer, Knight, Jailer, Noble, Official |
 | Negotiation | 5 | Attendant, Merchant, Noble, Official, Courtier |
 | Tailoring | 5 | Craftsman, Engineer, Tailor, Attendant, Artist |
@@ -38,32 +38,31 @@ All 21 skills are covered, each by at least four. A background is counted under 
 | Cooking | 4 | Farmer, Freed Thrall, Cook, Attendant |
 | Crafting | 4 | Craftsman, Engineer, Scientist, Artist |
 | Doctor | 4 | Scientist, Healer, Priest, Shaman |
-| Intimidation | 4 | Mercenary, Thug, Bandit, Jailer |
 | Magic | 4 | Apprentice, Wizard, Witch, Shaman |
 | Mining | 4 | Laborer, Freed Thrall, Smith, Engineer |
 | Nature | 4 | Farmer, Beast Handler, Nomad, Shaman |
 | Roguery | 4 | Thief, Assassin, Merchant, Courtier |
 | Smithing | 4 | Smith, Craftsman, Engineer, Scientist |
+| Intimidation | 3 | Mercenary, Outlaw, Jailer |
 
 ## Fighting
 
 | Background | Who they are | Covers | Suits | Mercs | Thralls |
 |---|---|---|---|---|---|
-| **Soldier** | Someone who served in the ranks, or stood guard. | foot soldiers, guards, bodyguards, gatekeepers, watchmen, army archers, scouts, gunners, deserters, beacon keepers | Melee, Ranged | 254 | 149 |
+| **Soldier** | Someone who served in the ranks, or stood guard. | foot soldiers, guards, bodyguards, gatekeepers, watchmen, bouncers, army archers, scouts, gunners, deserters, beacon keepers | Melee, Ranged | 255 | 155 |
 | **Officer** | Someone who led troops. | captains, sergeants, generals, centurions, warlords, drill masters, camp marshals, recruiters, quartermasters | Leadership, Melee | 151 | 46 |
 | **Knight** | A sworn warrior with an oath and a code, kept or broken. | knights, paladins, death knights, fallen paladins, samurai, temple knights, squires, valkyries, dragon knights, chosen heroes | Melee, Leadership, Animal Handling | 106 | 18 |
-| **Mercenary** | Someone who fought for whoever paid. | sellswords, bounty hunters, hired guards of caravans, ronin | Melee, Ranged, Intimidation | 59 | 30 |
+| **Mercenary** | Someone who fought for whoever paid. | sellswords, bounty hunters, hired guards of caravans, ronin | Melee, Ranged, Intimidation | 57 | 28 |
 | **Fighter** | Someone who fought for sport, fame or the art of it. | gladiators, pit fighters, arena champions, boxers, wrestlers, duelists, martial artists, fencing teachers, berserkers, knife and axe throwers | Melee, Athletics, Ranged | 251 | 96 |
 
 ## Outlaws
 
 | Background | Who they are | Covers | Suits | Mercs | Thralls |
 |---|---|---|---|---|---|
-| **Thug** | Someone who lived by hurting or scaring people in town. | gang enforcers, street brawlers, debt collectors, bouncers, kidnappers | Intimidation, Melee | 31 | 27 |
-| **Bandit** | Someone who robbed on the road and lived outside the law. | highwaymen, outlaws, raiders, rebels, cattle rustlers | Intimidation, Ranged, Survival | 35 | 37 |
+| **Outlaw** | Someone who lived by force, outside the law, on the road or in town. | highwaymen, bandits, raiders, rebels, cattle rustlers, gang bosses and enforcers, street brawlers, debt collectors, kidnappers | Intimidation, Melee, Ranged, Survival | 65 | 58 |
 | **Thief** | Someone who lived by quick fingers and tricks. | burglars, pickpockets, phantom thieves, smugglers, forgers, swindlers, card sharps, gamblers | Roguery, Athletics | 36 | 52 |
 | **Assassin** | Someone who killed or spied in secret. | hired killers, ninja, poisoners, spies | Roguery, Alchemy, Ranged | 34 | 8 |
-| **Jailer** | Someone who kept, broke or punished captives. | prison wardens, dungeon keepers, thrall masters, interrogators, torturers, executioners | Intimidation, Leadership | 85 | 31 |
+| **Jailer** | Someone who took, kept, broke or punished captives. | prison wardens, dungeon keepers, thrall masters, thrall takers, interrogators, torturers, executioners | Intimidation, Leadership | 87 | 34 |
 
 ## Land and sea
 
@@ -96,7 +95,7 @@ All 21 skills are covered, each by at least four. A background is counted under 
 |---|---|---|---|---|---|
 | **Scholar** | Someone who lived among books. | librarians, historians, scribes, teachers, interpreters, mapmakers, strategists, curators, collectors | Lore, Alchemy | 83 | 56 |
 | **Scientist** | Someone who tried things out to see what happens. | alchemists, potion makers, anatomists, botanists, astronomers, powder makers, mad scientists | Alchemy, Lore, Doctor, Crafting, Smithing | 27 | 24 |
-| **Healer** | Someone who mended the sick and hurt. | physicians, surgeons, nurses, apothecaries, herbalists, bonesetters, healing mages | Doctor, Alchemy, Spirit | 128 | 93 |
+| **Healer** | Someone who mended the sick and hurt. | physicians, surgeons, nurses, apothecaries, herbalists, bonesetters, healing mages | Doctor, Alchemy, Spirit | 128 | 92 |
 | **Apprentice** | Someone who was still learning. | apprentices of any trade, novice mages, students, trainees | Magic, Lore, Spirit | 32 | 12 |
 | **Wizard** | Someone who studied or mastered magic. | fire, frost and storm mages, summoners, enchanters, rune mages, illusionists, court wizards, blood mages | Magic, Lore | 162 | 65 |
 | **Witch** | Someone whose magic is dark, or comes from a bargain. | witches, warlocks, necromancers, hexers, curse makers, hypnotists | Magic, Alchemy, Spirit | 31 | 15 |

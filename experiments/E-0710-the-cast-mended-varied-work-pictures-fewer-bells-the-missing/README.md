@@ -108,3 +108,5 @@ Then `pool.py` (all finds that at most one merc has), `plan.py` (one reader a sk
 ## The core document of the backgrounds (point 3364)
 
 [docs/design/backgrounds.md](../../docs/design/backgrounds.md), made from `backgrounds/defs.txt`. `assign.py` sorted all 6,189 people by it, one reader a skill; `again.py` the weak ones once more after the rules were filled out. Well placed: 3,832 with the bare names of the 38, 5,241 with the entries, **5,770** with the fuller entries; 418 pass, 1 fits none. Result: `backgrounds/map.json` (it replaces `jobs2/background-map.json`). The lesson: a list of names alone is guessed at; one sentence and a "covers" list a name settles most of it.
+
+Thug and Bandit were made one afterwards, Outlaw (point 3372); `backgrounds/doc.py` writes the document from `defs.txt` and `map.json`.
