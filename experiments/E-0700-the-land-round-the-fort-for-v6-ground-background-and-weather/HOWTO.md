@@ -1,5 +1,7 @@
 # A country's panorama, step by step (the Taiga's way, D-1103 point 3167)
 
+**All 14 lands are finished (point 3597); the files for the game are in assets `v6/land`, the design in `docs/design/land-and-sky.md`.** After a change to a layer: `export_land.py`, `exportcheck.py`. This page is for drawing a land again.
+
 Read this whole page before a country is begun and again at every step that costs money. It is what was really run for the Taiga, the one accepted panorama (rounds 20 to 31 of README.md), with the mistakes it cost. The design rules are in `docs/design/land-and-sky.md`. Work in this folder. `<c>` is the country in small letters.
 
 **Units:** a picture is 2,332 units wide whatever its size. A floor of the fort is 84, a person 55, the Gate's opening about 80.

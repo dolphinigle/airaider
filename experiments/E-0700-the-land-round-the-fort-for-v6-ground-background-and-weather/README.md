@@ -695,6 +695,12 @@ All on Codex, free.
 - The page was full: `DFO`, `DWA`, `DJU`, `DRC` are saved there at quality 80; the full-quality files are in `raw/sky-q94`.
 - **Every land is now at full size, its four seasons and its deep ground.**
 
+### Round 81: saved for the game (point 3597)
+
+- **Assets repo `v6/land`:** 229 pictures, 272 MB, full quality, with `lands.json`; made by `export_land.py`. `exportcheck.py` puts all 56 seasons together from those files alone: like the paintings (2 to 8 steps of 255 apart by patches), no holes under the skyline but the gaps in tree crowns.
+- **The core document `docs/design/land-and-sky.md` is rewritten** for the finished lands: the table of 14, how each moves, the rules, what Godot still has to make. The old plan of twelve strips a country is out.
+- **The Gate:** the newest four (E-0691, assets `v6/fort/rooms`) have nothing painted past the threshold (alpha measured, one cheap look each). **The page's Gate view still shows an older copy of Gate 3 (`tg-gate3.webp`); next: the four new ones in it, seen with the lands.**
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

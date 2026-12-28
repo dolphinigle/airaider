@@ -29,7 +29,6 @@ Every screen of the game is accepted. Left:
 | B5 | **Woodcuts behind the buildings' sheets,** two a building | 100 | to do: first the table (FT-141, [woodcuts.md](design/woodcuts.md) section 2) |
 | B6 | **Newspaper pictures:** adverts, small news, large pictures for quiet weeks, each with its line of text | 200, 100 and 50 | to do: first the table (FT-147, woodcuts.md section 4) |
 | B7 | **Decorations for the fort,** in the fort's own style | 48 or more | to do (FT-145) |
-| B3 | **The Gate's opening clean for the land behind it:** levels 2, 4, 5 and 6 still have some road or grass painted in it | 4 pictures | to do (point 3101, E-0700) |
 | B11 | **Pictures for the epithet events** | 237 | in work, the same session as B12 ([E-0553](../experiments/E-0553-the-event-list-from-scratch-4-000-events-dealt-by-place-tone/README.md)) |
 
 ### Texts
@@ -74,7 +73,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C10 | **Words and numbers:** no decimals on the screen (9.2 bread reads 92), "command limit" for manpower, "treasure chest" for lootbox, ordinary words for fan slang such as "bara" | FT-052, FT-094, FT-081, FT-079 |
 | C11 | **Quests:** a faster and smarter success chance, a "skip battle" button, one music a quest, firearms and other shots | FT-157, FT-169, FT-111, FT-083 |
 | C12 | **Polish:** things move as they would by hand (the paper unfurls), building is animated, a build shows at once | FT-170, FT-057, FT-069 |
-| C21 | **The land round the fort in Godot:** the finished pictures moving in depth, running water, snow, rain, sandstorm, blizzard and falling ash | [land-and-sky.md](design/land-and-sky.md); every step in E-0700's [HOWTO.md](../experiments/E-0700-the-land-round-the-fort-for-v6-ground-background-and-weather/HOWTO.md) |
+| C21 | **The land round the fort in Godot:** the finished pictures (assets `v6/land`) moving in depth, running water, snow, rain, sandstorm, blizzard and falling ash | [land-and-sky.md](design/land-and-sky.md); every step in E-0700's [HOWTO.md](../experiments/E-0700-the-land-round-the-fort-for-v6-ground-background-and-weather/HOWTO.md) |
 
 ### After Early Access
 
