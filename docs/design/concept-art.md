@@ -63,6 +63,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | **Screens: the general dialog (5)**: a question in red and in gold, Load, Options, the menu; **its six carvings in three colours** | `screens/dialog-1..5-*.jpg`; `dialog-strips/*.webp` (6) | pt 3104 (pts 2567, 3097, 3098, 3100, 3102) | [E-0703](../../experiments/E-0703-the-general-dialog-for-v6-one-look-for-a-question-a-menu-sav/README.md) | [The general dialog](https://claude.ai/artifact/5W8c26qaB9Se7jRSjo2oDm): painted, and every box to click |
 | **The world map, the game's core map:** nine kingdoms, twelve great cities, 225 landmarks, no text on it | `world/world-map.jpg`, `world/world-map-full.webp` (4000 × 2250) | pt 3208 (pts 3105-3202) | [E-0704](../../experiments/E-0704-the-world-map-for-v6-the-lands-planned-from-the-360-places-p/README.md) | [The world map](https://claude.ai/artifact/MTDD6yczSxXmrzQC2Q7on5); **its home is [world-map.md](world-map.md)**, with the data |
 | **Screens: the journal with the map and all collections (1 painted sample, 13 pages of its mock as the UI guide)** | `screens/journal-1-portraits.jpg` (the look); `journal-guide/*.jpg` (the layout) | pt 3251 (pts 3215-3245) | [E-0708](../../experiments/E-0708-the-map-screen-for-v6-the-world-map-in-the-bestiary-to-look-/README.md) | [The journal](https://claude.ai/artifact/KYVw9NSgvai5SxcS8qM4qX): painted, and every page to click |
+| **Screens: the Inventory, and using an item (9 pictures of its mock as the UI guide, nothing painted)** | `inventory-guide/*.jpg` | pt 3272 (pts 3253, 3262) | [E-0711](../../experiments/E-0711-the-inventory-for-v6-a-playable-mock-of-the-page-and-of-ever/README.md) | [The Inventory](https://claude.ai/artifact/NhvY6Q4g8itnjWxUZUnokz): every item to try |
 | **Screens: the title screen (1); a new company (7) and its opening story (1)** | `screens/title.jpg`, `screens/start-1..8-*.jpg` | pt 2954 (pts 2928, 2941, 2943, 2946, 2952) | [E-0694](../../experiments/E-0694-starting-a-new-company-the-first-concept-pictures-the-artist/README.md), `prompts/*.txt` | [Starting a new company](https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX), with creating from scratch to click |
 | Art on paper: the line drawings behind the facts (always woodcuts, pt 2516; 11 early ones, 810 to draw) | `paper/*`, `paper/drawings/` | pts 2472, 2476 | E-0663; [art-on-paper.md](art-on-paper.md) | the same page |
 
@@ -587,7 +588,9 @@ Accepted (point 3251; E-0708). **The painting is the look, the mock is the layou
 
 ### The Inventory, and using an item: notes for the v6 implementor
 
-The working mock is the guide, for the page and for every moment of use: [The Inventory](https://claude.ai/artifact/NhvY6Q4g8itnjWxUZUnokz), code in [E-0711](../../experiments/E-0711-the-inventory-for-v6-a-playable-mock-of-the-page-and-of-ever/README.md) `mock/play/`. The designer: "overall they look fine. good job" (point 3262). No painting. The rules of the items: [currency.md](currency.md).
+![Using a star](../img/concept-art/inventory-guide/03-star-used.jpg)
+
+Accepted (point 3272; E-0711). The working mock is the guide, for the page and for every moment of use (nine pictures of it: `inventory-guide/`); look: the paper interface and the woodcut icons as accepted: [The Inventory](https://claude.ai/artifact/NhvY6Q4g8itnjWxUZUnokz), code in [E-0711](../../experiments/E-0711-the-inventory-for-v6-a-playable-mock-of-the-page-and-of-ever/README.md) `mock/play/`. Nothing is painted. The rules of the items: [currency.md](currency.md).
 
 - **Three columns, as on the relic page:** the stock, the item in hand, who can use it. An orb lists relics in place of people.
 - **The people are the game's usual unit picker, not one of its own** (point 3262): the same icon filters, each switching on its own, and the same one sort button; only its cards lie as rows here, with the carved strip at the left end. A row shows what this item would do for them.
@@ -598,7 +601,7 @@ The working mock is the guide, for the page and for every moment of use: [The In
   - The sides dim, the item flies into the person, the outcome plays: an injury is healed, the new half star pops in, the level bar fills; **where chance decides, all it can pick is seen and a light runs over it and stops;** a new attack is swung; a rerolled relic spins and becomes another; an exalt orb fills the free slot. They cheer, or are sad when a risky star goes down. A press skips to the end.
   - Selling asks with the general dialog, gold strips.
   - Item names in plain words ("Risky star", "Forget a skill", "Cooking book"); no answer on them yet.
-- **To draw:** icons for the reroll orb and the exalt orb (stand-ins in the mock), and one for each half star of an item (FT-151).
+- **The orbs' icons:** blue with two arrows for reroll, golden with a plus for exalt (E-0670 `orb-0-0`, `orb-0-1`), here and on the relic page's two buttons. To draw some day: an icon for each half star of an item (FT-151).
 - *In the mock only:* the stock, the odds and some training numbers; the lines above the screen (each item ready to use, luck).
 
 ### The fort's animations: notes for the v6 implementor

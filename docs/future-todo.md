@@ -1301,13 +1301,12 @@ The designer, verbatim: "add a todo: items like haling potion that have differen
 
 ## FT-152 — v6: concept art for the Bestiary and the Inventory
 
-**Status:** the Bestiary done, the Inventory in work (E-0711), v6 · **Reported:** 2026-12-27 (D-1103 point 2996)
+**Status:** done (points 3251, 3272) · **Reported:** 2026-12-27 (D-1103 point 2996)
 
 The designer, verbatim: "add a todo: concept art for bestiary and inventory"
 
 - **The Bestiary: done** (point 3251, E-0708): the journal, [concept-art.md](design/concept-art.md) "The journal with the map and all collections".
-- **The Inventory:** a playable mock of the page and of every item being used, E-0711, waits for the designer's look (point 3253). To draw: icons for the reroll orb and the exalt orb, which have none.
-- **The Inventory:** the potions, books and orbs in stock, who or what each can be used on, Sell. It was put down as needing no picture (point 2389); this changes that. With it: using an item, still to do in the [directory](design/concept-art-directory.md).
+- **The Inventory and using an item: done** (point 3272, E-0711): [concept-art.md](design/concept-art.md) "The Inventory, and using an item".
 
 ## FT-153 — v6: a gold level costs a little Prestige
 

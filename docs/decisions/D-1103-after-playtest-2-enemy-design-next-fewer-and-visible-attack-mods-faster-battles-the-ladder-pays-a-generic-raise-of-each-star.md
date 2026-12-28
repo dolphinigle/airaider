@@ -6485,3 +6485,5 @@ Next: the remaining concept art (concept-art.md section 7).
     - So a skill earns its epithet at level 21, no longer 20 (v6). An epithet must feel earned by the person.
     - *Claude's readings, asked on the page:* "personality" is the 24 personality traits, not the 165 archetypes; an epithet for a 5★ skill goes; twenty years' service stays, since nothing was said of it.
     - The rest: [achievement-ideas.md](../design/achievement-ideas.md).
+
+3272. **The Inventory is accepted: the mock is the guide, nothing is painted; the two orbs' icons are drawn** (2026-12-28, the designer, on E-0711 round 2). Verbatim: "yes you can draw the missing orb icons, and this is accepted. pls check the icon drawing guide ofc". *Claude's pick* of the two ideas drawn for each: a blue orb with two white arrows chasing each other (reroll), a golden orb with a white plus (exalt).

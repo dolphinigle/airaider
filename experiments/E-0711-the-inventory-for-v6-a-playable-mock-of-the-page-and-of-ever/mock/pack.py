@@ -19,6 +19,7 @@ I = {**{'Skills and attributes / ' + k: 'sk-' + slug(k) for k in SK}, **{'Skills
  **{'Prizes and items / ' + k: 'it-' + v for k, v in {'Healing Potion': 'heal', 'Raise a star': 'raise', 'Raise the best skill': 'best', 'Risky star raise': 'risky', 'Skill training': 'xp', 'Random skill training': 'xpr', 'Add a craft skill': 'craft', 'Add a fighting skill': 'fight', 'Risky new skill': 'newrisk', 'Trade attributes': 'attr', 'New attack': 'attack', 'Remove a skill': 'annul'}.items()},
  **{'Injuries / ' + k: 'in-' + a for a, k in dict(str='Arm', dex='Leg', int='Head', cha='Face', con='Chest').items()}, **{'What a unit is or does / ' + k: slug(k) for k in ('Merc', 'Thrall', 'Captive', 'Idle', 'On a quest', 'Hurt')}, 'Company numbers / Gold': 'gold', **{'Damage types / ' + k: 'dt-' + slug(k) for k in 'Physical Lightning Frost Dark Spirit Fire'.split()}}
 for k, n in I.items(): ico(k, n, 170 if n.startswith('it-') else 110)
+for n, c in (('it-orb', 'orb-0-0'), ('it-orx', 'orb-0-1')): im = Image.open(f'{X("0670")}raw/cut/{c}.webp').convert('RGBA'); save(im.crop(im.getchannel('A').getbbox()), n, 170)  # the two orbs, E-0670
 A = X('0663') + 'mock/play/art/'
 def one(p):
     for a, n, q in (('.webp', '', 72), ('-f.webp', '-f', 80)):
