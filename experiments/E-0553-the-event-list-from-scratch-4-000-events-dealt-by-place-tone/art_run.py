@@ -12,6 +12,7 @@ def fault(r, e):  # what the prompt cannot be built from, or breaks a rule code 
         if not all(isinstance(r[k], str) and r[k] for k in ('place', 'mood', 'hour', 'view')) or r['tone'] not in A.TONES or len(r['people']) > 3: return 'fields'
         for p in r['people']:
             if len(p) != 5 or p[1] not in A.T.RACES or p[2] not in ('man', 'woman') or (p[1] in A.ANIMAL and not p[4]): return f'person {p}'
+        if r.get('behind') not in ('nobody', 'a few', 'a crowd') or (r['behind'] == 'nobody') != (not r['others']): return 'who is behind'  # D-1103 point 3261
         mine = {p[4].lower() for p in r['people'] if p[4]}
         for o in r['others']:
             if isinstance(o, str):
