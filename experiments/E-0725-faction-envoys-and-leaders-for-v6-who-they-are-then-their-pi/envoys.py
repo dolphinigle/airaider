@@ -4,17 +4,19 @@ import json, base64, io, glob, os, sys
 from PIL import Image
 HERE=os.path.dirname(os.path.abspath(__file__)); RAW=os.path.realpath(os.path.join(HERE,'raw'))
 Q=json.load(open(glob.glob(HERE+'/../E-0354*/quotas-v4.json')[0]))['tables']
-F=[('jarldom','Northern Jarldom','northerner','#9ec7dc','#1c3452','bear','athletic'),
+for t in Q:   # point 3574: a woman's Athletic is now Muscular
+    if t.endswith('woman'): Q[t]['body']['muscular']=Q[t]['body'].pop('athletic')
+F=[('jarldom','Northern Jarldom','northerner','#9ec7dc','#1c3452','bear','muscular'),
 ('kingdom','Western Kingdom','westerner','#233468','#efe2c0','mature','curvy'),
 ('empire','Eastern Empire','easterner','#af3328','#f3dfb4','hunk','mature'),
-('isles','Southern Isles','southerner','#f3a310','#3a2410','bear','athletic'),
-('tribes','Wolfkin Tribes','wolfkin','#775441','#f0e2c4','bara','athletic'),
+('isles','Southern Isles','southerner','#f3a310','#3a2410','bear','muscular'),
+('tribes','Wolfkin Tribes','wolfkin','#775441','#f0e2c4','bara','muscular'),
 ('bazaar','Catfolk Bazaar','catkin','#704063','#f0dcb0','lean','curvy'),
 ('woods','Elven Woods','elf','#deebc8','#22461e','hunk','slender'),
 ('throne','Dragon Throne','dragonkin','#2c2828','#e8a83a','hunk','curvy'),
 ('horde','Orc Horde','orc','#1e4a2c','#e8d6aa','bara','thick')]
-# the designer, on the second proposal: two musclegut fewer, one bear and one mature more
-SWAP={('northerner','man'):('musclegut','mature'),('westerner','man'):('musclegut','bear')}
+# the designer, on the second and third proposals: where a race's third body gives way
+SWAP={('westerner','man'):('musclegut','lean'),('southerner','man'):('musclegut','mature'),('wolfkin','man'):('musclegut','bear')}
 def mark(k):
     im=Image.open(f'{RAW}/marks/{k}.png').convert('RGBA'); im.thumbnail((144,144)); b=io.BytesIO(); im.save(b,'WEBP',quality=88)
     return 'data:image/webp;base64,'+base64.b64encode(b.getvalue()).decode()
