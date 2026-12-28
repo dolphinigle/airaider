@@ -479,8 +479,8 @@ All on Codex, free.
 - **The mesa:** `plane.py lay` and then `block.py` had tied it to the cliff before it (slide 22 units, now 9). `ownfoot.py` (new) gives a cut-out its own distance; the sign is its haze: as pale as the farthest mesas. A block takes only pieces of one haze.
 - **Marsh N, paid: 4 pictures, $0.29,** none lost: `paid-marsh-whole` (attached: draft N, `new-marsh-z5`), `-front`, `-behind` (attached: the full-size whole), `-deep` (attached: `deep-marsh-mended`). `FULL=1 LOW=782 HIGH=.76 TRENCH=1 NAMES="MAfront MAclose"`; plane `sea=210,700`, `MA-plane1`, `MA-stand1` (104 cut-outs), quiet water lights `MAwater`; a hazy olive-gold sky of its own. The colossal tree touched the top of the screen (47 units), so its cut-out was made 14% smaller about its foot. Join 2.4; 61 fps.
 - **Fog on a one-ground land:** standing things now fade with their distance; before, the far tree stayed crisp and seemed to float.
-- **The new Taiga, from scratch,** attached only the bare front strip (`lip-tundra.png`): nine takes (`new-taiga-a` to `-i`). Shown: A (`-h`: panoramic 8 to 9, anime 8, plants .5 at most) and B (`-i`: panoramic 7, anime 8 to 9, plants .5). Not shown for plants over .6: `-a` to `-g`, `e` among them at 1.2 in one reading. What cured the bushes: "one smooth, even, close-mown green, and the front edge has only a thin fringe of short grass".
-- **Waiting on the designer:** A or B; then 4 paid pictures ($0.29) for summer and deep ground; the old Taiga's three other seasons fall away with it.
+- **The new Taiga, from scratch,** attached only the bare front strip (`lip-tundra.png`): nine takes (`new-taiga-a` to `-i`). Shown: H (`-h`: panoramic 8 to 9, anime 8, plants .5 at most) and I (`-i`: panoramic 7, anime 8 to 9, plants .5). Not shown for plants over .6: `-a` to `-g`, `e` among them at 1.2 in one reading. What cured the bushes: "one smooth, even, close-mown green, and the front edge has only a thin fringe of short grass".
+- **Waiting on the designer:** H or I; then 4 paid pictures ($0.29) for summer and deep ground; the old Taiga's three other seasons fall away with it.
 
 ## Next, in an experiment of its own
 

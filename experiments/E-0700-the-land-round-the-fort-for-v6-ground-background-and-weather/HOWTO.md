@@ -107,7 +107,7 @@ The link to the designer first; then the README's round, the points word for wor
 The country's accepted fort picture, `raw/pics/t-<c>f.png`: the designer, "codex gets my accepted mountains picture". The accepted Taiga was made so too (point 3144). This is for the free Codex draft. Paid calls keep to their own rows above, and say what is attached first.
 
 ## Where the countries stand
-- **Taiga, new:** drafts A and B shown (point 3350: its path must go straight down); README round 55. **The old one below stays in the scene until then.**
+- **Taiga, new:** drafts H and I shown (point 3350: its path must go straight down); README round 55. **The old one below stays in the scene until then.**
 - **Taiga:** done, four seasons and deep ground, all full size.
 - **Mountains:** done at full size, four seasons and deep ground (round 34); waiting on the designer's word. `LOW=775 HIGH=.76` for `cutsplit.py`; `mount.sh` holds every command. No lake: no `water` in `LANDS`. Summer has old snow (point 3172). The blizzard is not made yet.
 - **Plains:** summer at full size, accepted (point 3203). Spring, autumn, winter (`PNS PNA PNW`) and the deep ground (`DPU DPS DPA DPW`) are Codex drafts in the scene. Next, on the designer's go: 14 paid pictures, $1.00 (3 wholes from `pseason-*1`, 9 layers, the deep rock from `deep-plains1`, its join). Cut with `FARLOW=.37 LOW=775 HIGH=.76 TRENCH=1` (`FULL=1` paid, `FROST=1` winter), then `detint.py`.
@@ -128,7 +128,7 @@ The country's accepted fort picture, `raw/pics/t-<c>f.png`: the designer, "codex
 - **A new land is a panorama seen from high up:** say how small the largest tree below is; `panorama.py` 6 or more.
 - **A new land's prompt starts with the style line** and is checked with `stylelook.py` (anime 7 or more, grit 3 or less) before it is shown; a fault is drawn anew, not edited.
 - **A new land's draft, the quick way (round 48):** layout and accepted concept attached (`prompts/new-desert-1.txt`), then `newfront.py` (the Savanna's proven front) and `prompts/new-desert-1b.txt` (only its material changes), then one edit for tall plants (`-1c`), and water or lava taken out of the middle where there is some (`new-marsh-1c`, `new-volcanic-1c`).
-- `stills.py` makes a country's three page pictures. **A cave under the ground (points 3254, 3260):** `raw/earth/seacave-ask.png`, `prompts/seacave-A.txt`, then the paid pair (deep, cavern) and `joincave.py`; `tall: 1396` in `taiga.js`; all of it under the tenth floor.
+- `stills.py` makes a country's three page pictures. Use a letter no older picture has (`ls` the page folder first). The page may hold 256 MB: before a publish that adds a land, take away online what `index.html` and the scripts no longer name. **A cave under the ground (points 3254, 3260):** `raw/earth/seacave-ask.png`, `prompts/seacave-A.txt`, then the paid pair (deep, cavern) and `joincave.py`; `tall: 1396` in `taiga.js`; all of it under the tenth floor.
 
 ## Three moving layers behind the front (point 3248), after step 3 and after step 4
 
