@@ -64,4 +64,8 @@ def pick():
             t = c['title'] + ' ' + c['text']; m = re.search(r'\d|—|\b(child\w*|kids?|boys?|girls?|bab(y|ies)|giants?|spring|summer|autumn|winter|snow\w*|harvest)\b', t, re.I)
             for bad in filter(None, [m and m[0], c['title'].lower() in old and 'title is taken', '{A}' not in c['text'] and 'no {A}', not 18 <= len(c['text'].split()) <= 42 and f"{len(c['text'].split())} words"]): print('  !', k, c['v'], bad)
     open(O + 'new.jsonl', 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in out); print(len(out), 'events'); [print(e['id'], e['star'], e['side'], e['effect'], e['does'], [c['title'] for c in e['cards']]) for e in out]
+FIRST = 5751
+def put_in():  # the eight accepted events, after the epithets'; called by finalize.py, safe to run twice
+    p = 'table/final/four.jsonl'; L = [e for e in rd(p) if not e['src'].startswith('body/')]; assert max(e['id'] for e in L) == f'e{FIRST - 1}', max(e['id'] for e in L); N = rd(O + 'new.jsonl')
+    open(p, 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in L + [{**e, 'id': f'e{FIRST + k}'} for k, e in enumerate(N)]); print(len(N), 'new body events')
 if __name__ == '__main__': dict(write=write, read=read, show=show, pick=pick)[sys.argv[1]]()
