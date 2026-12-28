@@ -31,9 +31,9 @@ ORD={'woman':['curvy','slender','voluptuous','thick','plump','toned','muscular',
 for g in('woman','man'):
     for k in('merc','thrall'):
         w=[i for i in R if f'-{g}/' in i and ('/thrall-' in i)==(k=='thrall')]; a=collections.Counter(R[i]['body'] for i in w); n=collections.Counter(new.get(i,R[i]['body']) for i in w); 
-        if g=='man':   # the designer, 2026-12-29: "split beefy, slender, and lean so theyre all equal %"; WHO moves is not chosen yet
-            T3=['musclegut','slender','lean']; s=sum(n[x] for x in T3)
-            for q,x in enumerate(T3): n[x]=s//3+(q<s%3)
+        if g=='man':   # the designer, 2026-12-29: "beefy, burly, lean, slender should all just have equal %."; WHO moves is not chosen yet
+            T3=['musclegut','bear','lean','slender']; s=sum(n[x] for x in T3)
+            for q,x in enumerate(T3): n[x]=s//4+(q<s%4)
         cnt[g,k]=(len(w),a,n); assert sum(n.values())==len(w)
         print(g,k,len(w),{b:(a[b],n[b],round(100*n[b]/len(w),1)) for b in ORD[g] if a[b] or n[b]})
 pc=lambda x,t:f'{100*x/t:.1f}%'
@@ -93,7 +93,7 @@ A body is what a stranger sees first, before clothes and face. Every merc and th
 
 {tab('man',MO)}
 
-**Beefy, Slender and Lean men get equal shares** (the designer, 2026-12-29: "actually split beefy, slender, and lean so theyre all equal %."): mercs 129 each (from 236, 64 and 87), thralls 95, 94 and 94 (from 170, 46 and 67). So 107 mercs and 75 thralls leave Beefy. Which men is not chosen yet; they need new splashes and sheets.
+**Beefy, Burly, Lean and Slender men get equal shares** (the designer, 2026-12-29: "beefy, burly, lean, slender should all just have equal %."): 132 or 133 mercs each (from 236, 142, 87 and 64), 96 or 97 thralls each (from 170, 102, 67 and 46). So 113 mercs and 79 thralls leave Beefy and Burly for Lean and Slender. Which men is not chosen yet; they need new splashes and sheets.
 
 Rules that stay in [unit-art.md](unit-art.md): the mix by race, body hair, the bulge, heights, no mature catkin or wolfkin men and very few mature dragonkin men. Women have no such limit.
 
