@@ -3,7 +3,7 @@ People: E-0663's forty mercs and eight thralls (rolled by v5's engine), faces an
 import glob, json, os, re, shutil, sys; from PIL import Image
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); X = lambda n: glob.glob(f'../E-{n}-*')[0] + '/'; O = 'raw/page/'
 if 'code' not in sys.argv: shutil.rmtree(O, ignore_errors=True); os.makedirs(O + 'i')
-for f in ('index.html', 'style.css', 'game.js'): shutil.copy('mock/play/' + f, O + f)
+for f in ('index.html', 'style.css', 'game.js', 'paint.js'): shutil.copy('mock/play/' + f, O + f)
 if 'code' in sys.argv: sys.exit()
 W = json.load(open(X('0670') + 'where.json')); V = X('0711') + 'raw/page/i/'; slug = lambda s: s.lower().replace(' ', '-').replace("'", '').replace(',', '')
 def ico(k, n, s=88): im = Image.open(f'{X("0670")}raw/cut/{W[k]}.webp').convert('RGBA'); im = im.crop(im.getchannel('A').getbbox()); im.thumbnail((s, s), Image.LANCZOS); im.save(f'{O}i/{n}.webp', quality=84)

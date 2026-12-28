@@ -1,0 +1,35 @@
+The Roster screen of a finished, beautiful fantasy management game for the PC, 16:9 landscape, 1672 x 941 pixels, seen straight on and filling the picture. In this game the player leads a ragged company of mercs and thralls, builds their fort room by room and sends them on quests. The Roster is the screen the player opens most: everybody in the company, compared at a glance, and the one they have picked shown large.
+
+YOUR JOB. Attached picture 1 is our plain working version of this screen. Its facts are right; its looks are dull, a table with boxes. Redesign it as the game's best artist and interface designer would: more beautiful, more alive, easier to read and a joy to use. The shapes, spacing, grouping, ornament, lettering, colour, and how a level, a star, a skill, an attribute or a trait is shown are all yours to invent.
+
+WHAT STAYS
+- People as rows on the left, one under the other, so the same fact stands in the same column and is easy to compare. At least eight whole rows, large enough to read.
+- On the right the picked person, the first row, with the painting of attached picture 2 large: her face and figure whole, unchanged, nothing lying over her face.
+- Each row: face, level, name, race and gender, workplace, five attributes, every skill with its number and stars, traits as small pictures, Morale or Terror, the relic. A skill at its cap is red, and nothing else is red.
+- Over the rows, quiet: nine small filters, "48 of 48", one sort button. The bar along the top edge of picture 1 stays as it is. A cross to close.
+
+OUR INTERFACE, IN SHORT
+- Paper and ink. Facts lie on light handmade paper in dark ink, everything matte: no metal, glass, glow or glossy badges.
+- Pictures first, few words. The eye goes first to people, then to the numbers that matter; what matters less is smaller and quieter.
+- It plays like a game and never looks like a spreadsheet: things look like objects one can pick up and press.
+- Icons are little colour woodcuts: bold carved lines, a few matte inks.
+- People are painted in full colour. A person's rank is a colour: grey, green, blue, purple, gold. A narrow carved wooden strip in that colour stands beside a person's picture: laurel for mercs, chain for thralls.
+- Ornament is late medieval woodcut, free on the paper, only where there is room, never under a word or a number.
+
+THE OTHER PICTURES. Pictures 3 and 4 show eight other screens of this same game: this one belongs beside them; copy none of their layouts, people or words. Picture 5 shows, at the top, the faces of the ten people, large, and under them our icons; use these faces and icons. The names under the icons are only for you.
+
+THE PICKED PERSON. "Thessa", level "20", 5 gold stars, "Dragonkin woman", works at "Mage Tower", Morale "176". Attributes: Strength "13−5", Dexterity "8−1", Intelligence "14−1", Charisma "10−5", Constitution "13−8". Skills: Magic "20+3" with 5 gold stars, Negotiation "14−3" with 2 gold stars, Melee "14−1" with 2 gold stars, Nature "14−3" with 2 gold stars, Athletics "12−3" with 2 gold stars, Roguery "10−1" with 2 gold stars, Lore "8+1" with 2 gold stars. Traits, each a small picture with its word: "Witch", "Dim", "Temperate", "Wrathful", "Honest", "Optimist", "Dark", "Natural weapons". Her relic, and a button "Open".
+
+THE ROWS, in this order; the attributes are Strength, Dexterity, Intelligence, Charisma, Constitution:
+1. "Thessa", level "20", dragonkin woman, merc, works at "Mage Tower". Attributes 8, 7, 13, 5, 5. Skills: Magic 23 with 5 gold stars, Negotiation 11 with 2 gold stars, at its cap, Melee 13 with 2 gold stars, at its cap, Nature 11 with 2 gold stars, at its cap, Athletics 9 with 2 gold stars, Roguery 9 with 2 gold stars, Lore 9 with 2 gold stars. 8 traits. Morale 176. Hurt.
+2. "Ichie", level "14", easterner woman, thrall, works at "Brewery". Attributes 5, 8, 10, 8, 9. Skills: Roguery 13 with 2 gold stars, at its cap, Animal Handling 11 with 2 gold stars, Artistry 10 with 2 gold stars, Nature 9 with 1 gold star, Athletics 10 with 1 gold star. 8 traits. Terror 75. Hurt.
+3. "Dorot", level "13", orc man, merc, works at "Brewery". Attributes 11, 7, 10, 6, 10. Skills: Roguery 11 with 2 gold stars, Lore 12 with 2 gold stars, Spirit 9 with 2 gold stars, Cooking 9 with 1 gold star, Nature 8 with 1 gold star, Athletics 9 with 1 gold star. 3 traits. Morale 69.
+4. "Krogg", level "13", orc man, merc, works at "Guild Hall". Attributes 5, 9, 10, 7, 6. Skills: Leadership 11 with 2 gold stars, Spirit 10 with 2 gold stars, Ranged 9 with 1 gold star, Nature 7 with 1 gold star, Athletics 7 with 1 gold star. 7 traits. Morale 69. Hurt.
+5. "Chinaru", level "13", easterner woman, merc, works at "Brewery". Attributes 10, 12, 12, 8, 9. Skills: Roguery 16 with 2 gold stars, Animal Handling 10 with 2 gold stars, Artistry 8 with 2 gold stars, Nature 7 with 1 gold star, Athletics 11 with 1 gold star. 7 traits. Morale 63.
+6. "Lugga", level "13", orc woman, merc, works at "Library". Attributes 13, 6, 13, 11, 8. Skills: Lore 15 with 2 gold stars, Athletics 7 with 1 gold star, Cooking 8 with 1 gold star, Tailoring 9 with 1 gold star, Nature 6 with 1 gold star. 6 traits. Morale 64.
+7. "Kuzga", level "13", orc woman, merc, works at "Guild Hall". Attributes 9, 13, 11, 10, 8. Skills: Leadership 13 with 2 gold stars, Nature 10 with 1 gold star, Mining 8 with 1 gold star, Negotiation 11 with 1 gold star, Athletics 7 with 1 gold star. 5 traits. Morale 70.
+8. "Burkloz", level "13", orc man, thrall, works at "Guild Hall". Attributes 9, 10, 7, 11, 10. Skills: Leadership 13 with 2 gold stars, Melee 10 with 2 gold stars, Negotiation 10 with 1 gold star, Nature 8 with 1 gold star, Athletics 9 with 1 gold star. 4 traits. Terror 69.
+9. "Mardan", level "12", wolfkin man, merc, works at "Apothecary". Attributes 9, 10, 11, 11, 14. Skills: Alchemy 14 with 3 gold stars, Athletics 11 with 1 gold star, Ranged 9 with 1 gold star, Nature 10 with 1 gold star. 3 traits. Morale 61. Hurt.
+10. "Gumelar", level "12", southerner man, merc, works at "Library". Attributes 10, 13, 8, 9, 7. Skills: Lore 10 with 3 gold stars, Tailoring 11 with 2 gold stars, Athletics 7 with 2 gold stars, Crafting 12 with 1 gold star, Nature 8 with 1 gold star. 5 traits. Morale 56.
+
+WORDS. Only the names, workplaces, traits and words given here in quotes, spelled exactly so, and the numbers; a sturdy book serif, horizontal, large enough to read with ease. No headings over columns, no other writing, no scribbles that stand for text. Everybody is a grown adult with a mature face.

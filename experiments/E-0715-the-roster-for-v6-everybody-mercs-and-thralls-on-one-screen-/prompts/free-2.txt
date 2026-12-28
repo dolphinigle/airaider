@@ -1,0 +1,34 @@
+The Roster screen of a finished, beautiful fantasy management game for the PC, 16:9 landscape, 1672 x 941 pixels, seen straight on and filling the picture. In this game the player leads a ragged company of mercs and thralls, builds their fort room by room and sends them on quests. The Roster is the screen the player opens most: here they are proud of their people, compare them at a glance and find who is best at what.
+
+YOUR JOB. Invent this screen as the game's best artist and interface designer. Start from one strong idea of what the Roster is as a thing in the game's world, and let everything on it follow from that idea. The plain answer, a table whose every row is a line of small boxes, is what we have already and want to leave behind. A person's row should feel like that person: the face large, the best skill the first thing one reads, the rest calmer beside it.
+
+THE LAYOUT
+- Left, about two thirds: eight people, one under the other, each a wide low piece of its own. The same fact stands in the same place on each, so people compare easily.
+- Right, about one third: the picked person, who is the first of the eight, with the painting of attached picture 1 large, whole from head to boots, unchanged, nothing lying over it. Her facts stand under or beside it.
+- Along the top edge the game's bar, thin, as on the screens in pictures 2 and 3. Under it, small and quiet: nine round filters, "48 of 48", one button for the order, a cross to close.
+
+ON EACH PERSON: face, level, name, race and gender as small signs, workplace with its picture, five attributes, every skill as its picture with number and gold stars, traits as small pictures without words, Morale or Terror, the relic. Stars and trait pictures are large enough to count and recognise. A capped skill has its number in red; nothing else is red. Somebody hurt wears a small bandage sign.
+
+OUR INTERFACE, IN SHORT
+- Paper and ink. Facts lie on light handmade paper in dark ink, everything matte: no metal, glass, glow or glossy badges.
+- Pictures first, few words. The eye goes first to people, then to the numbers that matter; what matters less is smaller and quieter.
+- It plays like a game and never looks like a spreadsheet: things look like objects one can pick up and press.
+- Icons are little colour woodcuts: bold carved lines, a few matte inks, standing free on the paper without a box.
+- People are painted in full colour. A person's rank is a colour: grey, green, blue, purple, gold. A narrow carved wooden strip in that colour stands beside their picture: laurel for mercs, chain for thralls.
+- Ornament is late medieval woodcut, free on the paper, only where there is room, never under a word or a number.
+
+THE OTHER PICTURES. Pictures 2 and 3 show eight other screens of this same game: this one belongs beside them; copy none of their layouts, people or words. Picture 4 shows, at the top, the faces of the people, and under them our icons; use these faces and icons. The names under the icons are only for you.
+
+THE PICKED PERSON. "Thessa", level "20", 5 gold stars, "Dragonkin woman", works at "Mage Tower", Morale "176". Attributes: Strength "13−5", Dexterity "8−1", Intelligence "14−1", Charisma "10−5", Constitution "13−8". Skills: Magic "20+3" with 5 gold stars, Negotiation "14−3" with 2 gold stars, capped, Melee "14−1" with 2 gold stars, capped, Nature "14−3" with 2 gold stars, capped, Athletics "12−3" with 2 gold stars, Roguery "10−1" with 2 gold stars, Lore "8+1" with 2 gold stars. Traits, each a small picture with its word: "Witch", "Dim", "Temperate", "Wrathful", "Honest", "Optimist", "Dark", "Natural weapons". Her relic, and a button "Open".
+
+THE EIGHT, in this order; the attributes are Strength, Dexterity, Intelligence, Charisma, Constitution:
+1. "Thessa", level "20", dragonkin woman, merc, "Mage Tower", rank gold. Attributes 8, 7, 13, 5, 5. Skills: Magic 23 with 5 gold stars, Negotiation 11 with 2 gold stars, capped, Melee 13 with 2 gold stars, capped, Nature 11 with 2 gold stars, capped, Athletics 9 with 2 gold stars, Roguery 9 with 2 gold stars, Lore 9 with 2 gold stars. 8 traits. Morale 176. Hurt.
+2. "Ichie", level "14", easterner woman, thrall, "Brewery", rank green. Attributes 5, 8, 10, 8, 9. Skills: Roguery 13 with 2 gold stars, capped, Animal Handling 11 with 2 gold stars, Artistry 10 with 2 gold stars, Nature 9 with 1 gold star, Athletics 10 with 1 gold star. 8 traits. Terror 75. Hurt.
+3. "Dorot", level "13", orc man, merc, "Brewery", rank green. Attributes 11, 7, 10, 6, 10. Skills: Roguery 11 with 2 gold stars, Lore 12 with 2 gold stars, Spirit 9 with 2 gold stars, Cooking 9 with 1 gold star, Nature 8 with 1 gold star, Athletics 9 with 1 gold star. 3 traits. Morale 69.
+4. "Krogg", level "13", orc man, merc, "Guild Hall", rank green. Attributes 5, 9, 10, 7, 6. Skills: Leadership 11 with 2 gold stars, Spirit 10 with 2 gold stars, Ranged 9 with 1 gold star, Nature 7 with 1 gold star, Athletics 7 with 1 gold star. 7 traits. Morale 69. Hurt.
+5. "Chinaru", level "13", easterner woman, merc, "Brewery", rank green. Attributes 10, 12, 12, 8, 9. Skills: Roguery 16 with 2 gold stars, Animal Handling 10 with 2 gold stars, Artistry 8 with 2 gold stars, Nature 7 with 1 gold star, Athletics 11 with 1 gold star. 7 traits. Morale 63.
+6. "Lugga", level "13", orc woman, merc, "Library", rank green. Attributes 13, 6, 13, 11, 8. Skills: Lore 15 with 2 gold stars, Athletics 7 with 1 gold star, Cooking 8 with 1 gold star, Tailoring 9 with 1 gold star, Nature 6 with 1 gold star. 6 traits. Morale 64.
+7. "Kuzga", level "13", orc woman, merc, "Guild Hall", rank green. Attributes 9, 13, 11, 10, 8. Skills: Leadership 13 with 2 gold stars, Nature 10 with 1 gold star, Mining 8 with 1 gold star, Negotiation 11 with 1 gold star, Athletics 7 with 1 gold star. 5 traits. Morale 70.
+8. "Burkloz", level "13", orc man, thrall, "Guild Hall", rank green. Attributes 9, 10, 7, 11, 10. Skills: Leadership 13 with 2 gold stars, Melee 10 with 2 gold stars, Negotiation 10 with 1 gold star, Nature 8 with 1 gold star, Athletics 9 with 1 gold star. 4 traits. Terror 69.
+
+WORDS. Only the names, workplaces, traits and words given here in quotes, spelled exactly so, and the numbers; a sturdy book serif, horizontal, large enough to read with ease. No headings, no other writing, no scribbles that stand for text. Everybody is a grown adult with a mature face.
