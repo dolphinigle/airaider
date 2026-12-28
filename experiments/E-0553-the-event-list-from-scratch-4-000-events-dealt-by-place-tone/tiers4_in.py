@@ -1,5 +1,5 @@
 """The 159 tier-ups into the final list, and the old ones and the older nickname events out of it (D-1103 points 3263, 3296, 3305, 3322). put_in() is called last by finalize.py; no other id moves.
-one.jsonl: row "A building reaches tier 2, 3 or 4", id n0005t2, kind "big" (it surely comes at its moment: the must-happen queue, one a week), 1 star, four cards by cast; card 4 has `when` (its land), `chance` 0.5 (there it shows half the time, otherwise one of the other three) and `does` (its small gift).
+one.jsonl: row "A building reaches tier 2, 3 or 4", id n0005t2, kind "small" (minor news: the left column of the newspaper that week, never the week's event; point 3370), 1 star, four cards by cast; card 4 has `when` (its land), `chance` 0.5 (there it shows half the time, otherwise one of the other three) and `does` (its small gift).
 python3 tiers4_in.py pics   moves the pictures that stay to the new ids, and those of what went out aside (once)"""
 import json, os, shutil, sys
 rd = lambda f: [json.loads(l) for l in open(f)]; P = 'table/final/one.jsonl'; OUT = 'table/tiers/taken-out.jsonl'; STEP = 'A building grows a step'; ROW = 'A building reaches tier 2, 3 or 4'; B = '/mnt/work/airaider-events/'
@@ -15,7 +15,7 @@ def events():
             c = dict(v=r['v'], who=r['who'], title=r['title'], text=r['text'], sprites=old['sprites'] if old else {'all': s} if s else {})
             if 'land' in r: c.update(when=[dict(t='land', **{'is': r['land']})], chance=0.5, does=gift(r['gift']))
             cards.append(c)
-        yield dict(id=f'{b}t{k}', kind='big', cat='The fort grows', row=ROW, thing=O[b]['thing'], tier=int(k), to=N[i], star=1, does=[], cards=cards)
+        yield dict(id=f'{b}t{k}', kind='small', cat='The fort grows', row=ROW, thing=O[b]['thing'], tier=int(k), to=N[i], star=1, does=[], cards=cards)
 def put_in():
     L = rd(P); out = [e for e in L if gone(e)]
     if out: open(OUT, 'w').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in out))

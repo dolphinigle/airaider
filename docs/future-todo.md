@@ -1060,7 +1060,7 @@ One drawing for each race, gender and skill or fighting style, the same for merc
 The designer (2026-12-25), on whether every level-up should have its own picture: "yes they should. pls todo the tier 5/6, since their concepts arent done yet."
 
 - **Levels 5 and 6:** no stories and no pictures: 106 of each (53 buildings, two levels). Each level's one-line room concept is written (E-0648 `tiers.txt`), its upgrades are not (FT-072); start once they are designed. The way: E-0553 `buildings_steps2.py` and `buildings_steps2_pick.py` for the stories, `steps2_art.py` and `art_lean.py` for the picture table.
-- **Tiers 2, 3 and 4: the stories are done (point 3322):** four a tier-up, 159 events in the final list. Every event has its picture (point 3335; E-0553 README "Four stories for every tier-up"). For tiers 5 and 6 write the same way: 1★ queued, four casts, the fourth tied to a land.
+- **Tiers 2, 3 and 4: the stories are done (point 3322):** four a tier-up, 159 events in the final list. Every event has its picture (point 3335; E-0553 README "Four stories for every tier-up"). For tiers 5 and 6 write the same way: 1★ minor news (point 3370), four casts, the fourth tied to a land.
 
 ## FT-129 — v6: icons drawn on paper, and a font that fits them
 
@@ -1397,3 +1397,8 @@ The designer, verbatim: "add todo: decide what ai options to provide for v6".
 **Status:** done for today's cast: Beast Handler is the one new background (D-1103 point 3361, E-0710 `backgrounds/map.json`, docs/design/backgrounds.md); left: its icon, and the new jobs' people once the jobs are chosen · **Reported:** 2026-12-28
 
 The designer: "while youre doing job, remind me later to also map every single one to an existing in-game background trait, to see if theres a particular background trait gap that we should add". Every job in the cast (the old ones and the new ones) gets one existing background trait; jobs that fit none, and traits that nobody has, go on a list with proposed new traits. Claude reminds the designer when the list of new jobs is handed over.
+
+## FT-167 — Events for the new background Beast Handler
+**Status:** in progress (E-0553 `beast.py`; D-1103 points 3369, 3374) · **Reported:** 2026-12-28
+
+36 events with a merc or thrall who was a beast handler, four stories each, one picture each (the first 5 pictures as a pilot), and one line of minor news for "a merc joins". Its epithet belongs to FT-159.
