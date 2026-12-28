@@ -1,0 +1,9 @@
+Draw the FROST version of our game's critical hit effect.
+
+What it is for: in a 2D fantasy game, when a blow is a critical hit, one big graphic effect fills the screen for half a second behind the attacker and the enemy. The attached picture is the version we have, for a plain physical blow: black, white and grey spikes. Draw what takes the place of those spikes when the blow is frost. A player must know at a glance that this was ice, and feel at least as much force as in the attached picture.
+
+How it is used: your picture is laid over the game's background and the fighters who are waiting, and covers the whole wide screen. The attacker and the enemy are then placed on top of it, near the middle, and the blow lands a little to the right of the centre, just below half height. So the force comes from that point, the middle around it stays open, and the place behind can still be seen through gaps.
+
+Style: comic-book ink that belongs with the bold outlines of the fighters in the attached picture. Exactly three flat colours: black, white and ice blue #3FD0FF. Hard, clean edges everywhere.
+
+Draw only the effect itself: no fighters, no weapons, no scenery, no words or numbers. Wide 16:9 picture. The background is fully transparent.

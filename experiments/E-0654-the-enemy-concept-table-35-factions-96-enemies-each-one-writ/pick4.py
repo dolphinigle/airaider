@@ -1,6 +1,6 @@
 """the pilot of table 4 on three whole factions: four of each drawn, at random, every rank, none drawn before -> pilot-three/ (tables 1 to 4): PILOT=pilot-three python3 -B pick4.py, then twenty.py splashes | sheets | draw splash|sheet N"""
 import json, random, sys, twenty as T
-E = T.E; r = random.Random(2345); O = []; WANT = {'ensorcelled-thralls': ['man', 'man', 'woman', 'woman'], 'mermen': ['man', 'woman', 'monster', 'monster'], 'eldritch': ['monster'] * 4}; J = E.J; DR = J(T.HERE + '/drawn.json'); SEEN = set(DR) | {x['id'] for x in J(T.HERE + '/pilot-poses/table/concept.json')}
+E = T.E; r = random.Random(2345); O = []; WANT = {'ensorcelled-thralls': ['man', 'man', 'woman', 'woman'], 'mermen': ['man', 'woman', 'monster', 'monster'], 'eldritch': ['monster'] * 4}; J = E.J; DR = __import__('drawn').load(); SEEN = set(DR) | {x['id'] for x in J(T.HERE + '/pilot-poses/table/concept.json')}
 for i, sx in WANT.items():
     P = [T.row(i, x) for x in J(f'{T.HERE}/table/{i}.json') if f"{i}-{x['id']}" not in SEEN]
     while True:

@@ -2,7 +2,7 @@
   python3 -B again3.py write|read|across FACTION...   Rows already drawn stay."""
 import collections, concurrent.futures as cf, glob, json, os, random, sys, faction as F, remake as K
 if 'member' not in K.KEYS: K.KEYS = K.KEYS + ['member']
-DRAWN = set(F.J(f'{F.HERE}/drawn.json')); E52 = glob.glob(F.HERE + '/../E-0652-*')[0]
+DRAWN = set(__import__('drawn').load()); E52 = glob.glob(F.HERE + '/../E-0652-*')[0]
 def ideas(i):
     """what the survey of 1,694 enemies of seven games gave for this kind, in our own words"""
     o = [x['idea'] for x in F.J(f'{E52}/ideas/type-{i}.json') if isinstance(x, dict) and x.get('idea')]

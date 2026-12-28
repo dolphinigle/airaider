@@ -1,9 +1,25 @@
 [
  {
-  "id": "area-damage-wizard-elite-b",
-  "idle": {
-   "was": "She holds up two chain ends, one small blue spark hopping between them, watching with cruel patience.",
-   "why": "leave out \"spark\""
+  "id": "area-damage-wizard-normal-c",
+  "cry": {
+   "was": "She spreads both arms wide to the sky, staff in one hand, shouting in triumph.",
+   "why": "Idea lost: no red lightning crowning her, only spread arms"
+  },
+  "attack": {
+   "was": "She lunges to the right, hauling the forked staff down hard with both hands, shouting.",
+   "why": "Idea lost: no lightning hauled down, only the staff swings"
+  },
+  "debuffed": {
+   "was": "She cowers beneath her own forked staff as thin red lightning fizzles down over her, frightened.",
+   "why": "leave out \"lightning\""
+  },
+  "windup": {
+   "was": "She leans back to the left, stretching the forked staff straight up to the sky with both hands.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
   }
  }
 ]
