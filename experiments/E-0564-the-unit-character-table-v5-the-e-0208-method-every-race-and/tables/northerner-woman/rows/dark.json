@@ -121,9 +121,9 @@
   "group": "dark",
   "job": "Dark (Magic fighting style)",
   "id": "dark-4",
-  "name": "Nordic sleep-shadow night porter",
+  "name": "Nordic sleep-lantern hypnotist",
   "archetypeFamily": "lazy / laid-back",
-  "twist": "A drowsy Nordic night porter of a great inn whose soft darkness helps every guest sleep.",
+  "twist": "A drowsy Nordic hypnotist, once an inn's night porter, whose endless yawn and slowly turning spiral lantern put whole patrols to sleep.",
   "personality": "drowsy, kind, unhurried, patient",
   "expression": "half-closed eyes and a small, sleepy smile",
   "face": "a Nordic face, a woman in her late twenties with pale skin, a long oval shape, soft high cheekbones, a narrow straight nose and a wide gentle mouth; half-shut grey eyes with heavy lids and pale lashes; long sleep-mussed ash-blond hair to the waist, parted at the side, with stray locks across the brow",
@@ -133,7 +133,7 @@
   "heightCm": 176,
   "clothingFamily": "uniform, plain",
   "clothingSubtype": "inn porter's long coat",
-  "clothes": "a loose, calf-length navy wool porter's coat with a wide folded collar, two rows of plain brass buttons and deep cuffs turned back to a clay-pink lining, a thick butter-yellow scarf knotted at the neck, a leather belt with a large iron key ring, straight navy trousers, and soft clay-pink felt shoes; only the face, throat and hands show",
+  "clothes": "a loose, calf-length navy wool porter's coat slipping a little at the shoulders, with two rows of brass buttons and deep cuffs turned back to a clay-pink lining, a large pale spiral stitched on each pocket, a thick butter-yellow scarf, a soft slouching navy cap, a belt with an iron key ring, straight navy trousers and clay-pink felt shoes",
   "palette": [
    [
     "drowsy navy",
@@ -148,8 +148,8 @@
     "#c78f86"
    ]
   ],
-  "kit": "a soft, quilt-like blanket of darkness that brings sleep",
-  "variant": "sleep-bringing dark blanket",
+  "kit": "a round brass lantern with a slowly turning spiral-cut shade, spilling butter-yellow light and soft, quilt-like ribbons of sleepy darkness",
+  "variant": "spiral sleep lantern",
   "work": "leadership: serves as steward, keeping the keys and assigning the beds",
   "heritage": "nordic",
   "skin": "fair",

@@ -12,7 +12,7 @@ def people():
     for x in J(ME + '/bells.json'): D.setdefault(x['id'], dict(new='the same trade', becomes=x['who'], how='only the bell goes', instead=x['instead']))
     if ME != ROOT: [v.setdefault('note', x.get('note')) for x in J(ME + '/cast.json') if x.get('note') for v in [D[x['id']]]]
     return D
-FIRST = [x for r in ('', '/mercs', '/mercs2', '/dk', '/more') if ROOT + r != ME and os.path.exists(f'{ROOT}{r}/cast.json') for x in J(f'{ROOT}{r}/cast.json')] if ME != ROOT else []   # the rounds before this one
+FIRST = [x for r in ('', '/mercs', '/mercs2', '/dk', '/more', '/more2') if ROOT + r != ME and os.path.exists(f'{ROOT}{r}/cast.json') for x in J(f'{ROOT}{r}/cast.json')] if ME != ROOT else []   # the rounds before this one
 KEY = {k[1]: k for k in R}
 def system(kind):
     return ('You write rows of the character table of a turn-based medieval-fantasy mercenary-company game: hundreds of finished, attractive, clearly different people that players collect and love. The guide below is the table\'s own. Follow it word for word.\n\n' + row_rules + '\n\n' + sec('## 3. Who is drawn') + '\n\n' + sec('## 4. The concept') + ('\n\n' + sec('## 5. Thralls') if kind == 'thrall' else '') +

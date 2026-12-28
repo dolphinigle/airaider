@@ -433,6 +433,12 @@ All on Codex, free.
 - The Volcanic drafts have a dark sky; in the scene the land needs a sky of its own, as the Wasteland has.
 - **Waiting on the designer:** the pick for the four lands ($0.36 each at full size); as in round 48 the Riverlands' cave, Hills B, the Plains' rest, Taiga and Mountains.
 
+### Round 50: a witch marsh, a colder Tundra, Desert D without the kings, a hotter Volcanic land (points 3301 to 3303)
+
+- Free, on Codex. Shown: Marsh D (`new-marsh-g5`, a witch hut on stilts) and E (`-h5`, a sunken chapel under thorn vines), from scratch on `lip-marsh.png` with the front's material changed to black mud and roots; Tundra E (`new-tundra-g2`, from scratch) and F (`-h2`, made from D); Desert E (`new-desert-g`, D with bare rock for the kings); Volcanic E (`new-volcanic-h2`) and F (`-i4`), both made from C.
+- Mended after the first take: water or lava out of the middle, peaks and pillars cut off at the top lowered, boulders, trunks and one tall rock cluster on the near rise. "Slim trunks" had to be asked twice; bubbles had to be asked for as "fat, glossy, with clear highlights" to be seen.
+- **Waiting on the designer:** the pick for Marsh, Tundra, Volcanic, and a yes to Desert E; then $0.36 each. Marsh: `plane.py`; Volcanic and Marsh need a sky of their own in the scene.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

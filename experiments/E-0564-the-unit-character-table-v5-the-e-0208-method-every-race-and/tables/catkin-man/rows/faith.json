@@ -115,9 +115,9 @@
   "group": "faith",
   "job": "Faith (Spirit fighting style)",
   "id": "faith-4",
-  "name": "Catkin sunrise blessing-giver",
+  "name": "Catkin hungry-god cultist",
   "archetypeFamily": "golden himbo",
-  "twist": "A cheerful, simple catkin who prays loudly, believes completely and hugs away every doubt.",
+  "twist": "A beaming, simple-hearted catkin cultist who hugs every stranger, shows off his eye pendant and promises that the hungry god loves them too.",
   "personality": "cheerful, simple, trusting, affectionate, loud",
   "expression": "a huge, beaming, open-mouthed grin",
   "face": "a friendly adult white tiger's face with fluffy white fur, soft brown-black stripes on the brow and cheeks, a cream muzzle, a pink nose, a strong wide jaw, rounded ears and beaming green eyes; short, spiky blond hair growing up from his crown between the ears",
@@ -127,24 +127,24 @@
   "heightCm": 192,
   "bulge": "large",
   "clothingFamily": "revealing",
-  "clothingSubtype": "one-shouldered drape",
-  "clothes": "a sunrise-orange cloth draped over one shoulder and tucked flat into the side of the waist, leaving the other shoulder, half the chest and most of the abs bare, snug fresh-green trousers with a plain berry-pink belt with nothing hanging from it, simple tan sandals",
+  "clothingSubtype": "open chest, cropped hooded cult robe",
+  "clothes": "a bright marigold hooded half-robe with wide sleeves, cropped at the ribs and hanging open over his bare chest and abs, its hood pushed back behind his ears and its edges trimmed with a row of embroidered golden eyes, snug aubergine wool trousers, a plain rope belt with nothing hanging from it, simple tan sandals",
   "palette": [
    [
-    "sunrise orange",
-    "#ff9e3d"
+    "marigold",
+    "#f5a623"
    ],
    [
-    "fresh green",
+    "aubergine",
+    "#43204f"
+   ],
+   [
+    "eye green",
     "#5fc25a"
-   ],
-   [
-    "berry pink",
-    "#e65a94"
    ]
   ],
-  "kit": "a palm-sized golden sun pendant on a short berry-pink neck ribbon, his open hands glowing with warm blessing light",
-  "variant": "blessed hugs",
+  "kit": "a palm-sized golden eye pendant with a green glass iris, a short curved bronze ritual knife, and warm golden prayer light around his hands",
+  "variant": "eye pendant and blessed hugs",
   "work": "cooking: kneads bread and serves hot breakfasts in the mess hall",
   "lowerGarment": "snug fresh-green trousers"
  }

@@ -20,22 +20,23 @@
  },
  {
   "id": "crossbow-1",
-  "plan": "Bored sergeant cranks his crossbow as siege stones crash",
+  "plan": "Another accusation, another sigh, another silver bolt",
   "kind": "attitude",
-  "shape": "work with the hands",
-  "low": false,
+  "shape": "sit",
+  "low": true,
   "eyes": "viewer",
-  "pose": "He cranks his heavy crossbow while siege stones crash behind him, his bored, half-lidded face turned to the viewer, eyes on the viewer.",
-  "place": "On a smoky grey afternoon, on top of a battered round stone tower.",
-  "out": "a dull iron mail shirt, closed over chest and belly, with olive leather shoulder caps, olive quilted undersleeves, loose maroon scarf, broad olive belt, brown wool hose, scuffed ankle boots",
-  "kit": "a heavy walnut crossbow with a two-handled crank",
-  "look": "olive-green skin, thinning short grey-brown hair combed back, thick grey-brown moustache between blunt tusks, bored hazel eyes, wide flat nose",
+  "pose": "He sits slumped on an upturned washtub, winding his crossbow with a silver bolt loaded, giving the viewer a bored, half-lidded stare.",
+  "place": "At smoky dusk, outside a village watermill, villagers with torches arguing and pointing behind.",
+  "out": "a dented, sagging tall olive hat with a dull iron buckle, a closed iron mail shirt shut over chest and round belly, an open worn-olive caped oilcloth coat, a maroon scarf, a broad leather belt, brown wool hose, scuffed ankle boots",
+  "kit": "a heavy windlass crossbow, a quiver of silver bolts and stakes",
+  "look": "olive-green skin, thinning short grey-brown hair combed back, a thick grey-brown moustache between two blunt tusks, bored hazel eyes with laugh lines",
   "faces": [
-   "one brow up, stifling a yawn",
-   "moustache puffed, eyes smugly shut",
-   "one eye shut, aiming his glare",
-   "both eyes round, moustache blown sideways"
-  ]
+   "a bored, half-lidded stare",
+   "a dry smile under his moustache",
+   "a slow, tusky scowl",
+   "one eyelid finally lifted"
+  ],
+  "ears": ""
  },
  {
   "id": "draconic-2",

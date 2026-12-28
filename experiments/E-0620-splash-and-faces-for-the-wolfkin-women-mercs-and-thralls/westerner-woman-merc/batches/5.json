@@ -20,22 +20,23 @@
  },
  {
   "id": "crossbow-2",
-  "plan": "border guard spanning her heavy crossbow with her whole body",
+  "plan": "Stake first through witch-fire, siege survivor strikes back",
   "kind": "movement",
-  "shape": "draw or aim",
+  "shape": "thrust",
   "low": false,
   "eyes": "viewer",
-  "pose": "She heaves her heavy crossbow's string back with her whole body, jaw set, her face turned up, wary eyes on the viewer.",
-  "place": "On a grey, windy morning, on a half-built rampart above a stone quarry.",
-  "out": "close dark brown hide leathers covering her from throat to ankle, laced to a high collar with red cord, iron kneecaps and forearm guards, a studded belt, a red arm band, hobnailed boots",
-  "kit": "a heavy crossbow with an iron stirrup, a belt hook, a hide bolt quiver",
-  "look": "weathered fair skin, dark umber hair in a short rough braid with loose temple strands, wary grey-green eyes, heavy straight brows, high-bridged nose",
+  "pose": "She lunges through bursting green witch-fire, thrusting a sharpened stake, her crossbow in the other hand, jaw set, narrowed eyes on the viewer.",
+  "place": "On a windy night, in a burning hill fort, witches on brooms circling above.",
+  "out": "scuffed oxblood hide leathers, closed from throat to ankle, long sleeves, laced up the front with black cord, a tall soot-black buckled hat with a scorched brim, a stake bandolier, iron forearm guards and kneecaps, a studded belt, hobnailed boots",
+  "kit": "a heavy crossbow, silver bolts, wooden stakes, an iron belt lantern",
+  "look": "dark umber hair pulled into a short rough braid with loose temple strands, weathered fair skin, high-bridged nose, wary grey-green eyes under heavy straight brows",
   "faces": [
-   "one eye narrowed, chin behind collar",
-   "exhaling, brows unknotted, almost smiling",
-   "silent, chewing her cheek, eyes slits",
-   "brows up, suspicious of a kindness"
-  ]
+   "narrowed eyes, set jaw",
+   "a grudging, crooked smile",
+   "bared teeth, burning glare",
+   "a frozen, haunted stare"
+  ],
+  "ears": ""
  },
  {
   "id": "draconic-3",

@@ -4,9 +4,9 @@
   "group": "lore",
   "job": "Lore (work skill)",
   "id": "lore-1",
-  "name": "Desert stargazing astronomer",
+  "name": "Desert star-eye cultist",
   "archetypeFamily": "aesthete",
-  "twist": "A refined Desert astronomer who maps the stars and finds every constellation beautiful.",
+  "twist": "A refined Desert cultist who found a star that blinked back at her and now charts the lovely night it will descend.",
   "personality": "refined, dreamy, gentle, exacting",
   "expression": "a soft, faraway smile",
   "face": "A Desert face, fair skin, long black hair in a loose messy bun with stray strands, grey eyes under long dark lashes, a fine straight nose, soft full lips, delicate arched brows",
@@ -15,9 +15,13 @@
   "mark": "",
   "heightCm": 173,
   "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "high-collared gown with a cowl hood",
-  "clothes": "a long flowing twilight-violet elven gown with long close sleeves, a pale-gold leaf vine embroidered up the high collar and around the hem, a loose rose-dust silk cowl hood resting on the shoulders, soft slippers",
+  "clothingSubtype": "high-collared silk robe with a cowl hood",
+  "clothes": "a long, flowing rose-dust silk robe with a high collar and trailing bell-shaped sleeves, a wide twilight-violet cowl hood draped over her messy bun, a pale-gold leaf vine embroidered down the front whose buds open into tiny eyes, a slim gold girdle, a pale-gold pendant shaped as an eye inside a star, soft violet slippers",
   "palette": [
+   [
+    "rose dust",
+    "#cf9dab"
+   ],
    [
     "twilight violet",
     "#4a3b7a"
@@ -25,15 +29,11 @@
    [
     "pale gold",
     "#e6d08a"
-   ],
-   [
-    "rose dust",
-    "#c99aa5"
    ]
   ],
-  "kit": "a brass star-sighting quadrant and a rolled celestial chart",
-  "variant": "star quadrant",
-  "work": "Lore: curator, keeping the observatory charts",
+  "kit": "a brass star-sighting quadrant with an eye-shaped sight, a rolled celestial chart, and a slender curved silver knife",
+  "variant": "eye-sighted star quadrant",
+  "work": "Lore: curator, keeping the observatory charts and marking the path of every star",
   "heritage": "desert",
   "skin": "fair",
   "dress": "elven"

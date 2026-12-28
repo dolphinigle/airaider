@@ -4,9 +4,9 @@
   "group": "crossbow",
   "job": "Crossbow (Ranged fighting style)",
   "id": "crossbow-1",
-  "name": "Elf noble crossbow hunter",
+  "name": "Elf gentleman witch hunter",
   "archetypeFamily": "gentleman",
-  "twist": "A courteous elf crossbow hunter who bows to every rival and turns frightening when insulted.",
+  "twist": "A courteous elf witch hunter who bows, tips his tall buckled hat and turns terrifying the moment a witch lies to him.",
   "personality": "courteous, proud, composed, dangerous when crossed",
   "expression": "a polite, faint smile with cool, watchful eyes",
   "face": "light olive-tanned skin, pointed elf ears with the top half of the left ear gone in a healed, clean edge, a lean angular adult face with a sharp jaw and a firm cleft chin, clean-shaven, a straight narrow nose, dark slanted brows, calm grey eyes under heavy lids, neat short silver-white hair swept straight back from the brow, close-trimmed at the sides",
@@ -16,24 +16,24 @@
   "heightCm": 187,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "polished cuirass over a riding coat",
-  "clothes": "a mirror-polished steel cuirass shaped to the chest and buckled at the sides, worn over a hunter-teal wool riding coat with a high standing collar, long close sleeves and long split skirts falling to the knee, a short mulberry velvet cape clasped over the left shoulder with a round steel brooch, a single polished steel couter at each elbow, brown leather hunting gloves, fitted dark teal breeches and tall polished brown riding boots",
+  "clothingSubtype": "polished cuirass over a witch hunter's long coat",
+  "clothes": "a tall hunter-teal felt hat with a square steel buckle, a mirror-polished steel cuirass shaped to the chest and buckled shut at the sides over a tailored teal wool long coat with a high standing collar and split skirts to the calf, a mulberry silk cravat at the throat, brown leather gloves, fitted dark teal breeches and tall polished brown riding boots",
   "palette": [
-   [
-    "polished steel",
-    "#b8c0c8"
-   ],
    [
     "hunter teal",
     "#1f5f5a"
+   ],
+   [
+    "polished steel",
+    "#b8c0c8"
    ],
    [
     "mulberry",
     "#6e2a55"
    ]
   ],
-  "kit": "an engraved walnut hunting crossbow with a steel bow and leaf-and-stag carving on the stock, and a mulberry leather quiver of slim bolts",
-  "variant": "engraved hunting crossbow",
+  "kit": "an engraved walnut hunting crossbow with a steel bow and leaf-and-stag carving on the stock, and a mulberry leather quiver of slim silver bolts",
+  "variant": "engraved crossbow with silver bolts",
   "work": "Roguery: entertains guests as a courtier in the Salon"
  },
  {

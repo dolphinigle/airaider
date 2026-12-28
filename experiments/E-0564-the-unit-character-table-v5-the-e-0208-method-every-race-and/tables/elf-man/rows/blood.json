@@ -4,11 +4,11 @@
   "group": "blood",
   "job": "Blood (Magic fighting style)",
   "id": "blood-1",
-  "name": "Elf crimson-thread blood mage",
+  "name": "Elf ruby-pendulum hypnotist",
   "archetypeFamily": "smiling schemer",
-  "twist": "A gentle-voiced elf whose crimson threads bind his enemies while he thanks them for coming.",
+  "twist": "A gentle-voiced elf hypnotist who swings a ruby pendulum on a crimson thread and thanks his enemies for surrendering their secrets.",
   "personality": "polite, patient, calculating, soft-spoken",
-  "expression": "a gentle closed-lip smile, eyes narrowed",
+  "expression": "a gentle closed-lip smile, gold eyes half-hooded",
   "face": "a fine-boned, ageless adult elf face with pale fair skin, pointed ears, high cheekbones, a slim straight nose and a smooth narrow jaw; narrow gold eyes under thin arched brows; blood-red hair, long and smooth to the waist, parted at the side and tucked behind one ear",
   "body": "slender",
   "bodyText": "tall slender build with long legs, a narrow waist, a lightly toned chest and flat stomach, pale fair skin",
@@ -17,7 +17,7 @@
   "bulge": "none",
   "clothingFamily": "revealing",
   "clothingSubtype": "open chest, silk gown-coat",
-  "clothes": "long silk-white gown-coat with a tall collar, fitted at the waist and open in one narrow line from throat to navel over bare skin, crimson lining showing at the wide cuffs and split hem, pale gold clasp at the waist, tight pale gold trousers, white heeled boots",
+  "clothes": "a long silk-white gown-coat with a tall collar, fitted at the waist and open in one narrow line from throat to navel over bare skin, fine crimson spirals embroidered around the wide cuffs and split hem, a pale gold clasp at the waist, tight pale gold trousers, thin white silk gloves and white heeled boots",
   "palette": [
    [
     "silk white",
@@ -32,8 +32,8 @@
     "#e5ca86"
    ]
   ],
-  "kit": "a loose web of fine glowing crimson threads of blood magic",
-  "variant": "crimson binding threads",
+  "kit": "a teardrop ruby pendulum on a long glowing crimson thread of blood magic, with finer red threads drifting loose around it",
+  "variant": "ruby pendulum on a blood thread",
   "work": "Negotiation: brokers supply contracts and settles prices with visiting merchants at the trading house"
  },
  {

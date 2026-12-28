@@ -325,22 +325,23 @@
  },
  {
   "id": "lore-1",
-  "plan": "Laying out the constellations in tiny lamps",
-  "kind": "quiet",
-  "shape": "kneel or crouch",
+  "plan": "Reclining on her chart as the star blinks back",
+  "kind": "attitude",
+  "shape": "lie",
   "low": true,
   "eyes": "viewer",
-  "pose": "She kneels among tiny lamps laid out like constellations, setting down the last star, smiling dreamily up with eyes on the viewer.",
-  "place": "Deep at night, in a dark domed stone hall with a round opening to the stars.",
-  "out": "a long flowing twilight-violet gown closed to the neck and falling to the ankles, long close sleeves, a pale-gold leaf vine on the high collar and hem, a rose-dust silk cowl on the shoulders, soft slippers",
-  "kit": "a brass star quadrant and a rolled star chart beside her",
-  "look": "fair skin, long black hair in a loose messy bun with stray strands, grey eyes under long dark lashes, a fine straight nose, soft full lips",
+  "pose": "She reclines on her unrolled star chart, lifting her quadrant to one blinking star, her soft faraway smile turned to the viewer.",
+  "place": "On a clear starry night, under the open dome of a desert observatory.",
+  "out": "a long rose-dust silk robe, closed to a high collar, falling to the ankles, trailing bell sleeves, a pale-gold vine of tiny eyes down the front, a twilight-violet cowl hood, a gold girdle, an eye-in-star pendant, violet slippers",
+  "kit": "a brass quadrant, a star chart, a curved silver knife",
+  "look": "long black hair in a loose messy bun with stray strands, fair skin, grey eyes under long dark lashes, soft full lips",
   "faces": [
-   "a soft, faraway smile",
-   "shining eyes, enchanted sigh",
-   "fine brows pinched, cool cutting stare",
-   "lips parted in starstruck wonder"
-  ]
+   "a dreamy, faraway gaze",
+   "a hushed, starstruck smile",
+   "a cool, finely pursed frown",
+   "parted lips, shining eyes"
+  ],
+  "ears": ""
  },
  {
   "id": "mining-5",
