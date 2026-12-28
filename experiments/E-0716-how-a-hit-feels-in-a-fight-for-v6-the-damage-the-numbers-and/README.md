@@ -110,8 +110,8 @@ Page: https://claude.ai/artifact/8sc2ed97FPHdtT79cC3rNg (slug `3fc0bf03-f429-4bd
 
 ## Where it stands (2026-12-28)
 
-**Accepted (point 3352):** the crit, the health bar that shows what a hit took, the six damage types with their colours. For the builder: `live/page.html` (`inkBurst` the spikes, `bar` the health bar, `draw` the timing).
+**Accepted:** the crit, the health bar, the six damage types with their colours (point 3352); weak and resisted as a ribbon on the number's corner that stacks with a crit (point 3398). Rules: presentation.md "Fights"; stills `docs/img/concept-art/fight-guide/`. For the builder: `live/page.html` (`inkBurst` the spikes, `bar` the health bar, `MARK` and `plate` the ribbon, `draw` the timing).
 
-**Waiting for the designer:** weak and resisted on the live page, https://claude.ai/artifact/8huQdz3czv4Az4CBvBLEuG; and the four pictures (mod broken, envoy, Blood Moon, Dread Fog), https://claude.ai/artifact/8sc2ed97FPHdtT79cC3rNg
+**Waiting for the designer:** the four pictures (mod broken, envoy, Blood Moon, Dread Fog), https://claude.ai/artifact/8sc2ed97FPHdtT79cC3rNg. *Claude's proposal:* "Ethereal broken" gets the ribbon's look too, live, in place of its painted number.
 
 **Open for the designer:** should v6 have a condition that makes the squad stronger? Today none does.

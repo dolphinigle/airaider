@@ -6743,3 +6743,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3394. **The calendar looks fine; one must also see previous and future things; the events' pictures on it are good** (2026-12-28, the designer; E-0719, E-0720). Not yet accepted as final: the ways to look back and ahead are to be shown. Verbatim: "calendar: looks fine, but have to be able to see previous and future things. adding photo of the events is good."
 
 3395. **The year in review is designed later, on its own** (2026-12-28, the designer). E-0719's picture of it is set aside. Verbatim: "year in review needs its own thing later, we'll do that separatley"
+
+3398. **Accepted: weak and resisted hits (2026-12-28, the designer, on point 3396).** Verbatim: "looks good. save and record" A green WEAK or red RESIST ribbon across the number's top right corner, on a plain hit or a crit. Rules: presentation.md "Fights"; pictures: `docs/img/concept-art/fight-guide/`. The other pictures of point 3367 (an item breaking a mod, the envoy, Blood Moon, Dread Fog; lessons, year in review, calendar, AI credit) still wait for the designer's word.
