@@ -1,0 +1,428 @@
+[
+ [
+  {
+   "id": "dragonkin-man/melee-natural-or-beast-2",
+   "where": "out",
+   "work": "bites through the chain that once held him",
+   "a": "He clamps his fangs on a thick chain bolted to a post and leans back, grim.",
+   "b": "He wrenches his head aside and the chain bursts apart between his jaws, fiercely satisfied.",
+   "other": ""
+  },
+  {
+   "id": "westerner-woman/polearm-3",
+   "where": "out",
+   "work": "drills guarding a bandaged straw dummy from harm",
+   "a": "She stands over a bandaged straw dummy, flower-bladed glaive raised toward a hanging sandbag, calm.",
+   "b": "She sweeps the glaive down over the bandaged dummy, knocking the sandbag far aside, tenderly resolute.",
+   "other": ""
+  },
+  {
+   "id": "dragonkin-man/single-weapon-1",
+   "where": "out",
+   "work": "steals a straw king's crown with his sabre",
+   "a": "He draws his curved sabre back, eyeing the gilt crown on a straw dummy's head, hungry.",
+   "b": "He lunges and flicks the crown off the dummy's head with his sabre tip, triumphant.",
+   "other": ""
+  },
+  {
+   "id": "orc-woman/melee-unorthodox-1",
+   "where": "station",
+   "work": "executes a hooded turnip before a trembling thrall",
+   "a": "She heaves her bladed wheel high above a black-hooded turnip beside a kneeling thrall, bellowing grandly.",
+   "b": "She slams the wheel down, splitting the hooded turnip as the kneeling thrall cringes, solemnly majestic.",
+   "other": "thrall"
+  },
+  {
+   "id": "southerner-man/melee-unorthodox-4",
+   "where": "station",
+   "work": "snips a candle held by a frozen thrall",
+   "a": "He whirls his whip-sword in wide loops overhead while a stiff thrall holds out a candle, laughing.",
+   "b": "He lashes the whip-sword forward, clipping the candle's tip as the thrall squeezes his eyes shut, gleeful.",
+   "other": "thrall"
+  },
+  {
+   "id": "westerner-man/two-handed-heavy-2",
+   "where": "station",
+   "work": "bounces a thrall on a seesaw with his maul",
+   "a": "He swings his bronze maul high above a seesaw's raised end, a thrall seated opposite, beaming.",
+   "b": "He pounds the seesaw's end down and the thrall bounces up off his seat, proudly delighted.",
+   "other": "thrall"
+  },
+  {
+   "id": "dragonkin-woman/polearm-2",
+   "where": "station",
+   "work": "hooks the ankle of a bucket-balancing thrall",
+   "a": "She slides her sickle-spear's hook behind a one-legged thrall balancing a water bucket on her head, sly.",
+   "b": "She tugs the hook against the thrall's ankle, and the wobbling bucket splashes water over her, smirking.",
+   "other": "thrall"
+  },
+  {
+   "id": "easterner-man/polearm-2",
+   "where": "station",
+   "work": "hoists a thrall by the belt on his fork",
+   "a": "He crouches with his war fork's prongs hooked under a thrall's belt, cheeks puffed, straining.",
+   "b": "He heaves the fork upright and the thrall dangles kicking from the prongs by his belt, roaring merrily.",
+   "other": "thrall"
+  },
+  {
+   "id": "dragonkin-man/single-weapon-2",
+   "where": "out",
+   "work": "performs his lost order's salute before its banner",
+   "a": "He holds his nicked broad sword upright before his brow, facing a tattered banner on a pole, mournful.",
+   "b": "He sweeps the broad sword low and wide, bowing his head to the tattered banner, quietly proud.",
+   "other": ""
+  },
+  {
+   "id": "southerner-woman/dual-wield-4",
+   "where": "out",
+   "work": "scissors a melon open with twin kilijs",
+   "a": "She spreads both kilij scimitars wide around a fat green melon on a post, grinning cockily.",
+   "b": "She scissors both kilijs together through the melon, its red halves tumbling apart on the post, smug.",
+   "other": ""
+  }
+ ],
+ [
+  {
+   "id": "westerner-woman/throwing-2",
+   "where": "station",
+   "work": "pinning a shirking thrall's cap with table knives",
+   "a": "She stands gloved beside a post, silver table knife drawn back by her ear, at a capped thrall, haughty.",
+   "b": "She stands with her throwing arm stretched out, the silver knife pinning the thrall's cap to the post, smirking.",
+   "other": "thrall woman"
+  },
+  {
+   "id": "westerner-man/crossbow-3",
+   "where": "out",
+   "work": "cranking the stiff windlass of his siege crossbow",
+   "a": "He braces a boot in the huge crossbow's stirrup, both hands high on the windlass crank, grumbling.",
+   "b": "He bends low over the huge crossbow, both hands pushing the windlass crank down, red-faced and cursing.",
+   "other": ""
+  },
+  {
+   "id": "elf-woman/bow-3",
+   "where": "station",
+   "work": "harping a lullaby to the tower's giant owl",
+   "a": "She sits beside a giant perched owl, fingers touching the strings of her golden harp bow, tender.",
+   "b": "She sits with her plucking hand swept wide from the golden harp bow, the owl's eyes closing, blissful.",
+   "other": ""
+  },
+  {
+   "id": "elf-woman/crossbow-2",
+   "where": "out",
+   "work": "shooting an apple off a scarecrow's head",
+   "a": "She aims her gilded crossbow at a red apple on a scarecrow's head, one eye shut, smug.",
+   "b": "She rocks back with the gilded crossbow kicked upward, the apple bursting off the scarecrow's head, gloating.",
+   "other": ""
+  },
+  {
+   "id": "easterner-man/throwing-3",
+   "where": "out",
+   "work": "copying a general's heroic throw from his statuette",
+   "a": "He strikes a wide stance beside a small general statuette, blue-tasselled dagger raised high behind him, starry-eyed.",
+   "b": "He lunges in the same wide stance, arm flung forward, the blue-tasselled dagger stuck in a straw target, thrilled.",
+   "other": ""
+  },
+  {
+   "id": "southerner-woman/firearm-1",
+   "where": "station",
+   "work": "signalling harbour-style with flag and pistol-sword",
+   "a": "She stands at the tower rail, red signal flag held low, pistol-sword resting on her shoulder, grinning boldly.",
+   "b": "She stands at the tower rail, red signal flag swung high overhead, pistol-sword still on her shoulder, shouting merrily.",
+   "other": ""
+  },
+  {
+   "id": "easterner-woman/firearm-3",
+   "where": "out",
+   "work": "casting and counting her own lead shot",
+   "a": "She kneels by a tiny fire, tipping a ladle of molten lead into a shot mould, musket slung, wary.",
+   "b": "She kneels by the tiny fire, ladle lifted level, peering closely at the filled shot mould, sternly satisfied.",
+   "other": ""
+  },
+  {
+   "id": "easterner-man/firearm-2",
+   "where": "station",
+   "work": "beating time for a thrall's punishment squats",
+   "a": "He stands rigid, long matchlock upright in one hand, folding fan raised, before a standing thrall, stern.",
+   "b": "He stands rigid with the long matchlock upright, folding fan snapped down as the thrall squats low, unblinking.",
+   "other": "thrall man"
+  },
+  {
+   "id": "elf-man/firearm-1",
+   "where": "out",
+   "work": "blasting a wooden troll with his hand cannon",
+   "a": "He braces the bronze hand cannon at his hip, lowering a glowing match toward it, facing a wooden troll, gleeful.",
+   "b": "He leans back as the bronze hand cannon belches smoke and the wooden troll's head flies off, roaring.",
+   "other": ""
+  },
+  {
+   "id": "elf-man/throwing-2",
+   "where": "station",
+   "work": "prodding grabbing hands back down a pit grate",
+   "a": "He stands over an iron floor grate, javelin lifted in both hands above green grabbing hands, scarf flying, eager.",
+   "b": "He thrusts the javelin's blunt butt down at the grate, the green hands ducking away, scarf dropping, triumphant.",
+   "other": ""
+  }
+ ],
+ [
+  {
+   "id": "catkin-man/holy-4",
+   "where": "station",
+   "work": "Stamps saint's seals into warm candles with his mace",
+   "a": "He raises his glowing reliquary mace high over a fat wax candle on a stone block, tongue out in concentration.",
+   "b": "He presses the mace head down onto the fat candle, golden light bursting around it, beaming with devotion.",
+   "other": ""
+  },
+  {
+   "id": "northerner-man/faith-2",
+   "where": "out",
+   "work": "Dares a sulking imp into his reliquary's light",
+   "a": "He leans back holding the little glass casket shut against his chest, one finger beckoning a small imp, smirking.",
+   "b": "He thrusts the casket forward with its lid open, rose and blue light washing over the small imp, laughing kindly.",
+   "other": ""
+  },
+  {
+   "id": "easterner-man/thrall-spirit-2",
+   "where": "out",
+   "work": "Teaches his magpie spirit to snatch a letter",
+   "a": "He holds a rolled letter high on his brass-capped staff, the glowing magpie swooping toward it, grinning wide.",
+   "b": "He dips the staff low as the glowing magpie flaps up with the letter in its beak, whooping with joy.",
+   "other": ""
+  },
+  {
+   "id": "catkin-woman/faith-2",
+   "where": "station",
+   "work": "Lures a shy ghost mouse out with relic light",
+   "a": "She kneels by a cracked clay urn, holding her glowing brass box close to her chest, watching shyly.",
+   "b": "She lowers the glowing box on its chain to the urn, and a pale ghost mouse peeks out, softly smiling.",
+   "other": ""
+  },
+  {
+   "id": "catkin-woman/thrall-spirit-3",
+   "where": "station",
+   "work": "Sings the shrine's bees home into their hive",
+   "a": "She lifts her golden chime high beside a straw beehive, bees circling above it, singing with eyes closed in bliss.",
+   "b": "She sweeps the ringing chime down toward the straw hive, the bees streaming inside in a golden ribbon, singing joyfully.",
+   "other": ""
+  },
+  {
+   "id": "northerner-man/spirit-nature-4",
+   "where": "out",
+   "work": "Commands thistle vines to wrap a traveller's sprained ankle",
+   "a": "He stands over a seated traveller with one hand raised, thorny purple-flowered vines rearing up beside him, sneering.",
+   "b": "He flicks his hand down and the vines coil gently round the seated traveller's ankle, glowing purple, rolling his eyes.",
+   "other": "traveller"
+  },
+  {
+   "id": "elf-man/holy-1",
+   "where": "station",
+   "work": "Roars a clinging demon off a haunted man",
+   "a": "He rears back with a huge breath, fists clenched, facing a kneeling villager with a shadow demon on his shoulders, glaring.",
+   "b": "He lunges forward roaring golden light, and the shadow demon tears loose from the kneeling villager's shoulders, furious.",
+   "other": "villager"
+  },
+  {
+   "id": "westerner-man/faith-1",
+   "where": "out",
+   "work": "Plants his standard and raises a golden ward",
+   "a": "He lifts the bronze sunburst standard off the ground in both hands, feet planted wide, his jaw set and solemn.",
+   "b": "He drives the standard's foot down into the ground, a broad golden ward flaring up before him, sternly unshaken.",
+   "other": ""
+  },
+  {
+   "id": "wolfkin-woman/animal-companion-2",
+   "where": "station",
+   "work": "Blesses her old sheepdog with shrine holy water",
+   "a": "She dips a leafy sprig into a small bowl of holy water beside her shaggy old sheepdog, smiling tenderly.",
+   "b": "She flicks the sprig over the shaggy old sheepdog, who shakes off sparkling drops, giggling with scrunched eyes.",
+   "other": ""
+  },
+  {
+   "id": "dragonkin-man/spirit-nature-2",
+   "where": "out",
+   "work": "Digs up old bones for his crow's omens",
+   "a": "He drives his worn spade into a small dirt mound, the smoky crow spirit perched on his shoulder, scowling.",
+   "b": "He heaves the spade up, tossing old bones into the air as the smoky crow spreads its wings, smirking grimly.",
+   "other": ""
+  }
+ ],
+ [
+  {
+   "id": "dragonkin-woman/lightning-2",
+   "where": "station",
+   "work": "bottling tiny signal sparks from her copper key",
+   "a": "She holds her large copper key high above an open glass jar, blue sparks gathering, lips pressed nervously.",
+   "b": "She dips the key down into the jar, and darting blue sparks fill it with light, smiling shyly.",
+   "other": ""
+  },
+  {
+   "id": "orc-man/fire-4",
+   "where": "station",
+   "work": "firing a flame-spirit jar in his palm",
+   "a": "He cups a small glowing clay jar in his palm's white fire, pinching its lid shut, calmly focused.",
+   "b": "He lifts the lid high, and a tiny white flame spirit pops out of the jar, quietly proud.",
+   "other": ""
+  },
+  {
+   "id": "orc-man/magic-unorthodox-1",
+   "where": "station",
+   "work": "squeezing golden essence from floating brass cogwheels",
+   "a": "He grips the top of a shield-sized floating brass cog, an empty bottle waiting beneath it, chin high, smug.",
+   "b": "He hauls the cog round and down, squeezing a fat golden glowing drop into the bottle, grinning smugly.",
+   "other": ""
+  },
+  {
+   "id": "westerner-man/elemental-3",
+   "where": "out",
+   "work": "whirling two burning boulders up on the wind",
+   "a": "He crouches with arms spread low, two burning boulders circling his knees on a spiralling wind, grinning proudly.",
+   "b": "He flings both arms up, and the two burning boulders spiral high above his head, laughing fearlessly.",
+   "other": ""
+  },
+  {
+   "id": "westerner-man/thrall-magic-5",
+   "where": "out",
+   "work": "roaring a bear's head out of bonfire flame",
+   "a": "He leans back in his chains, burning branch upright in both manacled fists, chest swelling, cheeks puffed, eyes wild.",
+   "b": "He lunges forward and roars across the branch, its flame bursting out as a fiery bear's head, ferociously gleeful.",
+   "other": ""
+  },
+  {
+   "id": "southerner-woman/magic-unorthodox-1",
+   "where": "station",
+   "work": "painting a living crab onto an enchanted scroll",
+   "a": "She presses her long brush to a hanging scroll, finishing a glowing orange crab, seashell palette in hand, tongue out.",
+   "b": "She flicks the brush back, and the orange crab leaps off the scroll with claws snapping, laughing brightly.",
+   "other": ""
+  },
+  {
+   "id": "wolfkin-man/frost-2",
+   "where": "out",
+   "work": "teaching his little snow owl to fly",
+   "a": "He kneels holding his plump snow owl low in both big paws, its wings folded, snow hare watching, tender.",
+   "b": "He lifts the snow owl high overhead, its wings spread wide and shedding snowflakes, snow hare watching, beaming.",
+   "other": ""
+  },
+  {
+   "id": "easterner-woman/frost-3",
+   "where": "out",
+   "work": "snowball practice on a sparring partner frozen in place",
+   "a": "She draws back a spiked snowball while a swordswoman tugs at boots locked in ice, smirking.",
+   "b": "She hurls the spiked snowball just over the ducking swordswoman, whose boots stay locked in ice, giggling.",
+   "other": "swordswoman"
+  },
+  {
+   "id": "southerner-man/lightning-3",
+   "where": "out",
+   "work": "stabbing a small storm cloud for its lightning",
+   "a": "He holds his brass-hilted cutlass low beneath a small dark storm cloud, free hand beckoning it, sneering.",
+   "b": "He stabs the cutlass up into the cloud, and pale lilac lightning races down the blade, sneering triumphantly.",
+   "other": ""
+  },
+  {
+   "id": "easterner-man/magic-unorthodox-4",
+   "where": "station",
+   "work": "enchanting a silk mask on a wooden head",
+   "a": "He presses a glowing green silk mask over the blank face of a wooden head on the bench, smirking.",
+   "b": "He whips the mask away, and the wooden head now wears the same fierce green face, winking cheekily.",
+   "other": ""
+  }
+ ],
+ [
+  {
+   "id": "orc-woman/thrall-leadership-5",
+   "where": "station",
+   "work": "straightening a slouching recruit with her rolled chart",
+   "a": "She stands stiffly at attention, rolled duty chart drawn back low beside a slouching recruit's chin, eagerly stern.",
+   "b": "She tips the slouching recruit's chin up high with the rolled duty chart, chest puffed out, beaming proudly.",
+   "other": "slouching recruit"
+  },
+  {
+   "id": "dragonkin-man/artistry-3",
+   "where": "out",
+   "work": "dancing the company laundry clean in a tub",
+   "a": "He stamps in a wooden laundry tub, left knee high, arms flung right, tail curled up, grinning wide.",
+   "b": "He stamps in the wooden laundry tub, right knee high, arms flung left, suds flying, laughing aloud.",
+   "other": ""
+  },
+  {
+   "id": "catkin-woman/doctor-2",
+   "where": "station",
+   "work": "listening for a hidden crack in a bone",
+   "a": "She holds a long bone beside her furry ear, steel probe raised away from it, eyes narrowed, curious.",
+   "b": "She taps the long bone with the steel probe, ear swivelled flat against it, eyes wide, quietly thrilled.",
+   "other": ""
+  },
+  {
+   "id": "southerner-woman/thrall-tailoring-5",
+   "where": "station",
+   "work": "stirring the purple vat with her whole body",
+   "a": "She leans left over a purple vat, both cuffed hands gripping the dye stick beneath her collar, jealously glaring.",
+   "b": "She sways right over the purple vat, dragging the dye stick across, purple cloth swirling up, smugly devoted.",
+   "other": ""
+  },
+  {
+   "id": "orc-woman/thrall-intimidation-5",
+   "where": "station",
+   "work": "correcting a captive's sagging lantern arm",
+   "a": "She stands beside a weary captive whose outstretched arm sags with the unlit lantern, one finger pointing up, grave.",
+   "b": "She lifts the weary captive's elbow with an open palm, raising the unlit lantern level again, calm and patient.",
+   "other": "weary captive"
+  },
+  {
+   "id": "southerner-man/roguery-1",
+   "where": "station",
+   "work": "crowning a shy guest with a flower garland",
+   "a": "He stretches on tiptoe, holding a bright flower garland high above a shy guest's bowed head, smiling sweetly.",
+   "b": "He bends close and settles the bright flower garland round the shy guest's neck, eyes crinkled, warmly delighted.",
+   "other": "shy guest"
+  },
+  {
+   "id": "easterner-woman/crafting-2",
+   "where": "station",
+   "work": "testing a wooden crane with flapping wings",
+   "a": "She holds up a red wooden toy crane, its wings drooping, fingers pinching the string below, breathlessly hopeful.",
+   "b": "She yanks the string down hard and the red toy crane's wings snap up wide, mouth open, overjoyed.",
+   "other": ""
+  },
+  {
+   "id": "southerner-man/lore-3",
+   "where": "station",
+   "work": "pouring coconut wine from a showman's height",
+   "a": "He tips a carved gourd right against the wooden cup in his low hand, one eyebrow raised, playful.",
+   "b": "He sweeps the carved gourd high overhead, a long white stream falling into the wooden cup, laughing heartily.",
+   "other": ""
+  },
+  {
+   "id": "northerner-man/animal-handling-2",
+   "where": "out",
+   "work": "whitewashing a fence while a goat tugs his shirt",
+   "a": "He reaches a dripping whitewash brush high up a fence post, a goat nibbling his shirt tail, cheerful.",
+   "b": "He sweeps the whitewash brush down the fence post, the goat pulling his shirt tail taut, chuckling helplessly.",
+   "other": ""
+  },
+  {
+   "id": "southerner-man/nature-4",
+   "where": "station",
+   "work": "shaking ripe lemons down into his basket",
+   "a": "He reaches up to grip a laden lemon branch, woven basket held against his hip, gazing up fondly.",
+   "b": "He tugs the lemon branch down to his shoulder, yellow lemons tumbling into the woven basket, proud and merry.",
+   "other": ""
+  },
+  {
+   "id": "wolfkin-man/mining-3",
+   "where": "station",
+   "work": "puffing a stubborn powder fuse to life",
+   "a": "He crouches at the rock face, holding up a faintly smoking fuse cord, chest swelled, cheeks puffed, mischievous.",
+   "b": "He leans in and blows on the fuse cord, orange sparks bursting out, ears blown flat, grinning wildly.",
+   "other": ""
+  },
+  {
+   "id": "easterner-woman/thrall-survival-2",
+   "where": "out",
+   "work": "grudgingly ladling stew for a hungry recruit",
+   "a": "She bends over a small stew pot, ladle sunk deep, a hungry recruit holding out a bowl, scowling.",
+   "b": "She thrusts the heaped ladle over the hungry recruit's bowl, stew pouring, her face turned sharply away, blushing crossly.",
+   "other": "hungry recruit"
+  }
+ ]
+]

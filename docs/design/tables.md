@@ -87,6 +87,8 @@ Ask of every column: **would every row have a natural answer?** Tried and droppe
 ## Variety
 
 - **Plan the group together:** a repeat found in the plan costs one line.
+- **Count over the whole cast before anything is drawn** (pt 3238: 90% of the melee mercs had the same pillory, 331 people a bell). Checks inside a batch never see it. Count occupations, work pictures, props and poses over all rows, with percentages, and look hardest at what catches the eye: ten swordsmen are ordinary, ten bell-ringers are not.
+- **A place gets a wide description, never a list of its props** (pt 3238): a one-line brief that names the pillory gives everybody a pillory.
 - **Shares are a guide** (pt 1757: "should be close ish to that but not necessarily exact"). The right idea beats an exact count.
 - **A common thing may come back** (pt 2601: "its fine for an object to come up in more as long as no TWO of them are similar"). Ten chests are fine if they are ten different chests.
 - **Never demand that everything is unique.** v5's newest 130 places were checked only for being different, never for making sense ("The red frost lien"), and code joined prefix, thing and material into more than half of their curios ("Shieldrealm cobbler rash wheel").
