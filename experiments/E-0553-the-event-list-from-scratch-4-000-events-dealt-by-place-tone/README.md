@@ -326,7 +326,7 @@ Page: https://claude.ai/artifact/A1H4YWh59gqdZ5RGvZJ7Kj (`lands_page2.py`): the 
 
 ## Four stories for every tier-up of a building (2026-12-28; points 3263, 3322, FT-128): IN THE FINAL LIST, ALL 159 PICTURES DRAWN AND ACCEPTED
 
-Page: https://claude.ai/artifact/ESxoyc64SjLKDTVUDzyRir (`tiers4_page.py`): five buildings in full, and the land and idea of all 159 tier-ups.
+**The land stories are out since point 3399** (final list: three stories a tier-up, no gifts; the five drawn ones are in `/mnt/work/airaider-events/taken-out`). Page: https://claude.ai/artifact/ESxoyc64SjLKDTVUDzyRir (`tiers4_page.py`): five buildings in full, and the land and idea of all 159 tier-ups.
 
 - **`tiers4.py`** (Opus medium, the writing guide in every call): `lands` planned all 159 land stories in one call, three lands a tier-up, best first; `pick` kept the writer's first choice for 154 of them and the 14 lands still come out 5 (forest) to 16 (volcanic, wasteland); `generic` and `story` write more than are needed, to choose from. The rooms of tiers 1 to 4 are accepted, so a story may use what stands in the room.
 - **The pilot:** Hunter's Hut, Wash House, Quarry, Taproom, Captive Yard: 60 stories, 20 old ones, 25 new generic, 15 of a land. `tiers4_read.py` (five fresh readers: sense, alike, told already in the whole list), then Claude's choice and mends in `tiers4_page.py` -> `table/tiers/p1.json`. Lesson: a generic story names no river, wood or grass, since it must fit every land.

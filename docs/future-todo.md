@@ -1060,7 +1060,7 @@ One drawing for each race, gender and skill or fighting style, the same for merc
 The designer (2026-12-25), on whether every level-up should have its own picture: "yes they should. pls todo the tier 5/6, since their concepts arent done yet."
 
 - **Levels 5 and 6:** no stories and no pictures: 106 of each (53 buildings, two levels). Each level's one-line room concept is written (E-0648 `tiers.txt`), its upgrades are not (FT-072); start once they are designed. The way: E-0553 `buildings_steps2.py` and `buildings_steps2_pick.py` for the stories, `steps2_art.py` and `art_lean.py` for the picture table.
-- **Tiers 2, 3 and 4: the stories are done (point 3322):** four a tier-up, 159 events in the final list. Every event has its picture (point 3335; E-0553 README "Four stories for every tier-up"). For tiers 5 and 6 write the same way: 1★ minor news (point 3370), four casts, the fourth tied to a land.
+- **Tiers 2, 3 and 4: the stories are done (point 3322):** three a tier-up, 159 events in the final list (the land story is out, point 3399). Every event has its picture (point 3335; E-0553 README "Four stories for every tier-up"). For tiers 5 and 6 write the same way: 1★ minor news (point 3370), men, women, both; no land story, no gift.
 
 ## FT-129 — v6: icons drawn on paper, and a font that fits them
 
