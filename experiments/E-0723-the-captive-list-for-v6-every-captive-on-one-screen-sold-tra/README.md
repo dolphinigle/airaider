@@ -45,6 +45,10 @@ Haiku read twelve states: words whole, no overlaps; the sum of the six sales is 
 - **Attributes in every row,** in the Roster's place and colours, and in the sort menu (*Claude's*). The skill tiles are 53 px wide in place of 66, so six still fit.
 - **The rarity on the carving:** `mock/strips.py` recolours the captives' nine strips into `raw/strips/`; before, a rare strip averaged a near grey (128, 140, 138) in the row, now (80, 127, 159). The strip is 28 px wide in place of 20. The mercs' and thralls' strips in the Roster are as pale; not touched.
 
+### Round 3 (point 3455): "other than that its good"
+
+"Sell all trained" and the words under "Let go" are out. The box at the foot only shows who leaves and the sum; seven faces fit without overlapping much.
+
 ## Verdict
 
 Open.
