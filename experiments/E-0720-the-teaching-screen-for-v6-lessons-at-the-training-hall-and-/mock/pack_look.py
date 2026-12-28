@@ -1,0 +1,34 @@
+"""The look screen's mock -> raw/look/ (index.html, style.css, game.js, data.js, i/). nice python3 mock/pack_look.py [code]"""
+import glob, json, os, re, shutil, sys; from PIL import Image
+os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); X = lambda n: glob.glob(f'../E-{n}-*')[0] + '/'; O = 'raw/look/'; os.makedirs(O + 'i', exist_ok=True)
+for f in ('index.html', 'style.css', 'game.js'): shutil.copy('mock/look/' + f, O + f)
+if 'code' in sys.argv: sys.exit()
+W = json.load(open(X('0670') + 'where.json')); V = X('0715') + 'raw/page/i/'
+def ico(k, n, s=120): im = Image.open(f'{X("0670")}raw/cut/{W[k]}.webp').convert('RGBA'); im = im.crop(im.getchannel('A').getbbox()); im.thumbnail((s, s), Image.LANCZOS); im.save(f'{O}i/{n}.webp', quality=86)
+for k, n in {'Random': 'random', 'New picture': 'new-picture', 'AI painting': 'ai-painting', 'Poses and faces': 'poses', 'Paint a tile': 'brush'}.items(): ico('Buttons / ' + k, n)
+ico('Company numbers / AI credit', 'ink')
+for f in ('ground.webp', 'ws-merc-legendary.webp'): shutil.copy(V + f, O + 'i/' + ('strip.webp' if f[0] == 'w' else f))
+shutil.copy(X('0711') + 'raw/page/mw.woff2', O)
+P = json.loads((s := open(X('0663') + 'mock/play/people.js').read())[s.index('[{'):s.rindex(']') + 1]); p = next(q for q in P if q['n'] == 'Silvan'); A = X('0663') + 'raw/play-art/' + p['pid']; size = {'old': {}, 'new': {}}
+def pic(im, n): im = im.convert('RGB'); h = 1136; im.resize((round(im.width * h / im.height), h), Image.LANCZOS).save(f'{O}i/{n}.webp', quality=86)
+pic(Image.open(A + '.jpg'), 'sp-old')
+for i in range(4): shutil.copy(f'{A}-f{i + 1}.webp', f'{O}i/f-old-{i}.webp')
+S = Image.open(A + '.webp').convert('RGBA'); z = S.width / p['z'][0]
+for k, b in p['f'].items(): im = S.crop([round(v * z) for v in b]); im.save(f'{O}i/old-{k}.webp', quality=88); size['old'][k] = im.size
+R = 'raw/run/'; NEW = os.path.exists(R + 'u-attack.webp')
+if NEW:
+    pic(Image.open(R + 'panel.png'), 'sp-new')
+    for i, n in enumerate(('', '-happy', '-serious', '-shocked')): im = Image.open(f'{R}u-face{n}.webp').convert('RGBA'); im = im.crop(im.getchannel('A').getbbox()); im.save(f'{O}i/f-new-{i}.webp', quality=88)
+    for k in p['f']: im = Image.open(f"{R}u-{ {'angry': 'serious', 'surprised': 'hurt'}.get(k, k)}.webp").convert('RGBA'); im = im.crop(im.getchannel('A').getbbox()); im.save(f'{O}i/new-{k}.webp', quality=88); size['new'][k] = im.size
+def lines(a): return {('work' if k == 'a' else 'work-b' if k == 'b' else 'walk' if k == 'carry' else k): a[k].rstrip() for k in ('idle', 'carry', 'a', 'b', 'rest', 'leisure', 'talk', 'celebrate', 'sad', 'angry', 'surprised', 'torn', 'windup', 'attack', 'other')}
+old = next(x for f in glob.glob(X('0646') + 'art/wolfkin-man-merc/*.json') for x in json.load(open(f)) if x['id'] == 'wolfkin-man/roguery-4'); new = json.load(open('mock/silvan-new.json'))
+same = dict(body='A massive build, black fur frosted with silver, a dark furry chest, huge pecs, very wide shoulders, a thick neck', animal='Fox', tail="A fox's thick black brush, frosted with silver", face="A noble, handsome fox's face, black fur frosted with silver, a slender grey muzzle, large pointed ears, mulberry-violet eyes, silver streaks from their corners, short sleek fur over his crown")
+D = dict(size=size, old=dict(w={**same, **dict(concept='Grand salon host', personality='Gracious, scheming, unhurried and protective', marks='None', mood="A serene, closed-eyed smile that gives nothing away", clothes="A long, straight teal host's coat to the ankles with rose-gold buttons and braid, a high folded mulberry collar, wide mulberry cuffs, loose teal trousers, polished dark shoes, a rose-gold key brooch", carries='A thick mulberry guest book with a rose-gold clasp', colours='host teal, rose gold and mulberry', pose='He holds a velvet curtain open in welcome, his guest book tucked against his chest, his serene, crescent-eyed smile aimed at the viewer', place='Late in the evening, at the entrance to a candlelit salon with carved wooden screens', calm='A serene, closed-eyed smile', happy='A warm, knowing chuckle', angryF='A smile with cold eyes', shocked='Violet eyes slipping open'), **lines(old)}),
+  new=dict(w={**same, **dict(concept='Masquerade thief', personality='Charming, daring, vain and never in a hurry', marks='A nick in his left ear', mood='A sly, crescent-eyed smile', clothes='A wine-red velvet waistcoat with gold buttons and a gold watch chain, a loose ivory shirt with its sleeves rolled to the elbows, a black silk neckcloth, slim black trousers, tall black boots', carries='A polished black violin case with gold corners', colours='wine red, ivory and gold', pose='Dynamic action shot: he vaults over a balcony rail with the violin case swung out behind him, his sly, crescent-eyed smile aimed at the viewer', place='A clear night, high above a harbour full of lanterns', calm='A sly, half-lidded smile', happy='An open, delighted laugh', angryF='Cold eyes over a thin smile', shocked='Violet eyes wide, ears back'), **lines(new)}),
+  hex={'host teal': '#1f6f78', 'rose gold': '#d99a86', 'mulberry': '#7b2f52', 'wine red': '#7a1f2c', 'ivory': '#efe4cb', 'gold': '#d0a13a'}, pk='concept personality body animal tail face marks mood clothes carries colours pose place calm happy angryF shocked'.split(), fk='idle walk work work-b other rest leisure talk celebrate sad angry surprised torn windup attack'.split())
+# v5's longest lines (531 redraws in play): how much a line can hold, filled with plain words
+fill = 'a long coat of dark blue wool with silver buttons and a wide belt, a white shirt with a high collar, a red sash tied at the left hip, brown leather gloves with steel plates on the knuckles, tall boots laced to the knee, a heavy travelling cloak lined with grey fur, a round brooch shaped like a rising sun, '
+L = lambda n: ((fill[0].upper() + fill[1:]) + fill * 4)[:n].rsplit(' ', 1)[0].rstrip(',')
+D['long'] = {k: L(n) for k, n in dict(concept=33, personality=164, body=196, animal=22, tail=60, face=281, marks=91, mood=65, clothes=536, carries=424, pose=600, place=317, calm=109, happy=108, angryF=111, shocked=133, idle=140, walk=100, work=140, other=22, rest=140, leisure=140, talk=140, celebrate=140, sad=140, angry=140, surprised=110, torn=110, windup=140, attack=140, wish=1200).items()}; D['long']['work-b'] = L(140)
+A = json.load(open('../../v5/src/engine/data/archetypes.json'))['archetypes']; sh = json.load(open('mock/arch-shown.json')); D['arch'] = sorted({(lambda s: s[0].upper() + s[1:])(sh.get(a['name'], a['name'])) for a in A if a['gender'] in ('any', 'man')}); D['bodies'] = ['Hunk', 'Muscular', 'Beefy', 'Burly', 'Chubby', 'Lean', 'Mature', 'Slender']
+open(O + 'data.js', 'w').write('window.D=' + json.dumps(D, ensure_ascii=False)); print('new art' if NEW else 'NO new art yet', size['old']['idle'], size['new'].get('idle'), len(D['arch']))

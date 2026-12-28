@@ -6719,3 +6719,13 @@ Next: the remaining concept art (concept-art.md section 7).
 3381. **The 38 backgrounds are settled** (2026-12-28, the designer; E-0710). Verbatim: "ok the backgrounds 38 are all settled. save and record then im going to read.. through.. the job list". [backgrounds.md](../design/backgrounds.md) is final. Next: the designer ticks the 705 jobs; the new jobs' people get their background from the document.
 
 3383. **The 159 tier-up pictures are accepted; the Outlaw and Traveler events read for sense** (2026-12-28, the designer; E-0553, FT-128). Verbatim: "the tier up pictures are fine. what about events, does the wanderer event fits it? same with outlawt?" All 72 events read against the two new meanings: they fit; six stories and one general line mended (five outlaws from town say "in a street gang" or the like; the traveller who spent a found purse now has her reason). None of the pictures changes.
+
+3385. **Teaching is its own menu, the teaching screen** (2026-12-28, the designer; E-0720). Opened from the Training Hall and the Exercise Yard (v5's Training Ground and Pit), designed anew because the old one is bad. Verbatim: "teaching ui should be its own menu, the teaching screen. the one from training grounds/training pit. need to be redesignd since the old one is bad."
+
+3386. **A lesson that ends is no popup: it is a part of the end of week screen** (2026-12-28, the designer; E-0720). Verbatim: "the it ends shouldnt be a popup, just part of the end of week screen".
+
+3393. **The screen for changing a merc's look must hold everything v5's redraw has** (2026-12-28, the designer; E-0720). E-0719's drawn screen had room for a few short lines only. v5's rules stay: [unit-redraw.md](../design/unit-redraw.md). Verbatim: "is for the merc look thing, half done by another session. pls check v5, theres no way the ui fits for what we  wanted."
+
+3394. **The calendar looks fine; one must also see previous and future things; the events' pictures on it are good** (2026-12-28, the designer; E-0719, E-0720). Not yet accepted as final: the ways to look back and ahead are to be shown. Verbatim: "calendar: looks fine, but have to be able to see previous and future things. adding photo of the events is good."
+
+3395. **The year in review is designed later, on its own** (2026-12-28, the designer). E-0719's picture of it is set aside. Verbatim: "year in review needs its own thing later, we'll do that separatley"
