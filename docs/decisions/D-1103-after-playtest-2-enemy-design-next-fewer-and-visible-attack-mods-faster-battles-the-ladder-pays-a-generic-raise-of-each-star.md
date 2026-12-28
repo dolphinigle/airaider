@@ -6859,3 +6859,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3452. **The captive list shows the attributes too** (2026-12-28, the designer, on E-0723's first design). Verbatim: "need attributes too in the captive list". So every row has the five, as the Roster's. *Claude's:* the list can be sorted by them too.
 
 3453. **A unit's rarity colour is on its wood carving** (2026-12-28, the designer, on the same page). Verbatim: "also unit rarity colors should be on its wood carving". *Fact:* the captives' strips had it (point 2545), but in a narrow row the pale bars and rope covered it and it looked grey. The captives' strips are recoloured: the ground in the full colour, the wood in a tint of it, two colours for a half star (E-0723 `mock/strips.py`). Waits for the designer's look.
+
+3457. **The Wasteland's four seasons look good; the seasons of the Volcanic land, the Desert and the Jungle are drafted next** (2026-12-28, the designer; E-0700 round 66). Verbatim: "looks good imo. do volcanic, desert, and jungle next. the \"ewierd\" ones".

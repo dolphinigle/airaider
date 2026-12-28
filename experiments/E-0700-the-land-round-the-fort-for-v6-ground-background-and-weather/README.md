@@ -563,6 +563,15 @@ All on Codex, free.
 - **Winter without snow:** `dry: true` in `LANDS`: the plain fort, no Snow button, rain and storm clear up; `skies.winter`, a colder sky (Claude's choice). Left: a frosted fort.
 - `turn.mjs` takes `LAND=`. The page's other "with the fort" stills are 2,332 wide now, 21 MB less: about 243 of 256 MB.
 
+### Round 66: season drafts of the Volcanic land, the Desert and the Jungle (point 3457)
+
+- Free, 15 pictures on Codex, attached: each land's finished picture made small (`raw/earth/<land>-summer-small.png`), which stays its summer. Ideas from `lands.txt`. 0 to 1 px moved, landmarks, lava and water in place.
+- **Shown:** Volcanic: Spring A `vseason-spring4` (ember-red buds on charred trees), B `spring2` (a few ash-white blossoms), Autumn `autumn2`, Winter `winter1`. Desert: `dseason-spring1b`, `autumn1`, `winter1` (frost and ice, no snow). Jungle: `jseason-spring1`, `autumn1`, `winter1`.
+- **Turned down before showing:** Volcanic spring 1 (pink cherry blossom, read as a garden), 3 (read as frost), autumn 1 (pale ash read as frost, a tuft of .9); Desert spring 1 (flowering shrubs of 1.4, lowered in an edit). **A grim land's spring needs its own colours named and "nothing is pink, nothing is green, nothing thrives here"; pale ash reads as frost: say "dark, warm grey ash and black cinders".**
+- The Jungle's near ferns are 1.5 to 3 persons in its finished picture too (the .6 rule was made for open ground later); the seasons are no higher.
+- **`seasoncheck.py` (new):** a season's drafts against the finished picture in one go.
+- Page: about 250 of 256 MB, after the lands' Gate stills were made 2,332 wide.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.
