@@ -41,6 +41,10 @@ Jack of All Trades (six skills at level 18): 4,696 XP a skill, about 14 weeks of
 
 **Round 4, waits for the designer** (`table/new4.py`): one for each of the 14 personalities still without one.
 
+**Round 4, answered in point 3355:** Steady Hands, Even the Dog Likes Them and Only Looked at the Monster picked: 101 in all. The way for the rest: a skill check that goes against who they are, no skill twice.
+
+**Round 5, waits for the designer** (`table/new5.py`): the last 11 personalities, each with its own skill.
+
 ## Next
 
 The picks; then epithets.md, the Guild Hall's bonus (full at 10 today), the names with the AI off, and the events (FT-163).
