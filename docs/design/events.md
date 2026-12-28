@@ -347,9 +347,12 @@ What surely follows from what the player did or the week brought: a building sta
 - **It is the usual paper** (point 3425) with its week counter, week tiles, News, This Week and Coming Up; the year stands in the middle, where the week's event would, and READ MORE opens the year's own page. A merc comments on the year next to READ MORE (point 3444). The small news comes as always.
 - **A MUST still comes** (point 3434): it takes the main story's place, and the year becomes a band under it. QUEUED waits a week, RANDOM is not rolled.
 - **The year's page scrolls down through every week, with few and large things on a screen** (points 3440, 3445, 3446, 3463), **laid out like a newspaper** (points 3458, 3460): every article has its headline in print, never on its picture; what happened is the headline ("Mess Hall Built"), the story's title a lighter line under it.
-  - **The stars set the type and the room,** the week's event and the small news alike, so the size alone says what to read: 1★ thin and small, 2★ bold, 3★ heavy; 4★ very large, its picture the page's width, the story in two columns; 5★ huge capitals, its picture the whole screen, the headline on a strip of paper over its foot.
-  - **The week's event stands on top,** under 4★ a wide picture beside its story; without one, a small news story of 3★ or more. Under it the other small news as cards, two or three across, picture and headline only.
-  - **The quest is a card like them:** the place, who went, against whom, Won or Lost, who was hurt, what it paid; its headline by its difficulty.
+  - **The stars alone decide how loud a story is,** the week's event and the small news alike, so breaking news is seen while scrolling (point 3467). A week goes from the most stars down; on a tie the week's event comes first.
+    - **5★:** the picture is the whole screen, the headline in huge cream capitals on a black band from edge to edge, the story in two columns.
+    - **4★:** the black band with a very large headline, a picture as wide as the page, the story in two columns.
+    - **3★:** large, heavy headline, in colour, with its story; alone beside its picture, or two side by side.
+    - **1★ and 2★:** small, four in a row, picture and headline only, thin type (2★ bolder), the picture in brown ink like the paper's filler; its colours come back under the pointer and when opened.
+  - **The quest is a story like them, by its difficulty** (easy 1, medium 2, hard 3, nightmare 4): the place, who went, against whom, Won or Lost, who was hurt, what it paid.
   - **At the foot plain lines:** each side quest and what it paid, and what is no small news: injured, healed, a level reached, a lesson finished. A click opens a card large.
 - **The same page is the company's chronicle** (points 3447, 3464): there is no other company history. Opened at any time it shows the running year so far, and a switch turns to every past year.
 - The pictures and the working page: [concept-art.md](concept-art.md) section 5, [E-0722](../../experiments/E-0722-the-special-edition-for-v6-the-paper-of-the-year-s-first-wee/README.md).
