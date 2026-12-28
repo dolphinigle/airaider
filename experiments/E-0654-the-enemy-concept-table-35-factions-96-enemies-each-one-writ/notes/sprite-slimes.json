@@ -1,134 +1,86 @@
 [
  {
-  "id": "guardian-normal-b",
+  "id": "heavyweight-normal-d",
   "pose": "debuffed",
   "like": "",
-  "why": "spread flat on the ground, reads as defeated"
+  "why": "Lies on the ground, reads as defeated"
  },
  {
-  "id": "balanced-fighter-normal-a",
-  "pose": "debuffed",
-  "like": "",
-  "why": "melted flat under helmet, same picture as defeated"
- },
- {
-  "id": "balanced-fighter-normal-b",
+  "id": "shooter-normal-d",
   "pose": "idle",
   "like": "",
-  "why": "pogo hopping is silly, not dangerous"
+  "why": "Directs single fingers; tentative, not dangerous"
  },
  {
-  "id": "thrower-normal-a",
+  "id": "hexer-normal-c",
   "pose": "cry",
   "like": "",
-  "why": "two actions at once, and the raspberry is silly"
+  "why": "Gulp and burp: two actions, silly"
  },
  {
-  "id": "thrower-elite-a",
-  "pose": "debuffed",
-  "like": "",
-  "why": "lies on the ground like the defeated"
- },
- {
-  "id": "hexer-normal-a",
-  "pose": "blow",
-  "like": "",
-  "why": "shows the face of the one hit"
- },
- {
-  "id": "hexer-boss-b",
-  "pose": "blow",
-  "like": "",
-  "why": "needs the foes in the picture"
- },
- {
-  "id": "frontline-mage-normal-a",
+  "id": "paladin-normal-c",
   "pose": "idle",
   "like": "",
-  "why": "chasing its own tail is silly, no threat"
+  "why": "Calmly chewing sheep, at rest, no threat"
  },
  {
-  "id": "summoner-normal-a",
-  "pose": "idle",
-  "like": "",
-  "why": "rocking young to sleep, at rest, no foe"
- },
- {
-  "id": "witch-shaman-elite-a",
-  "pose": "idle",
-  "like": "",
-  "why": "invisible pole cannot be seen, scarecrow just floats"
- },
- {
-  "id": "paladin-normal-b",
-  "pose": "debuffed",
-  "like": "",
-  "why": "squashed flat under font, reads as defeated"
- },
- {
-  "id": "monk-normal-a",
-  "pose": "idle",
-  "like": "",
-  "why": "a ball of air cannot be seen"
- },
- {
-  "id": "alchemist-elite-b",
-  "pose": "idle",
-  "like": "support-mage-elite-a",
-  "why": "too like another (\"skims the broth, scowling into the pot\"): both tend their pot of liquid with a ladle"
- },
- {
-  "id": "support-mage-boss-b",
-  "pose": "idle",
-  "like": "summoner-normal-a",
-  "why": "too like another (\"rocks its slimelings to sleep inside its pod\"): small slimes sleeping inside its body"
- },
- {
-  "id": "guardian-boss-b",
-  "pose": "idle",
-  "like": "summoner-normal-a",
-  "why": "too like another (\"rocks its slimelings to sleep inside its pod\"): big slime gently sheltering its sleeping slimelings"
- },
- {
-  "id": "guardian-normal-a",
+  "id": "monk-normal-d",
   "pose": "hurt",
-  "like": "guardian-normal-a",
-  "why": "too like another (\"door splits, lime jelly bulging through cracks\"): wooden front splits, jelly pushing through the gap"
+  "like": "",
+  "why": "Splitting chest wrap suggests nakedness"
  },
  {
-  "id": "support-mage-normal-a",
-  "pose": "debuffed",
-  "like": "hexer-normal-b",
-  "why": "too like another (\"stuck fast in her own hardening syrup\"): stuck in its own hardening sticky goo"
+  "id": "rogue-normal-c",
+  "pose": "idle",
+  "like": "rogue-normal-b",
+  "why": "too like another (\"whets one stiletto spur against the other\"): both whet their small blades against each other"
  },
  {
-  "id": "area-damage-wizard-normal-b",
-  "pose": "cry",
-  "like": "heavyweight-normal-b",
-  "why": "too like another (\"drums its great fists on its belly\"): both drum on their own belly"
- },
- {
-  "id": "alchemist-elite-b",
-  "pose": "cry",
-  "like": "support-mage-elite-a",
-  "why": "too like another (\"hammers the soup pot for dinnertime\"): both bang loudly on their own pot"
- },
- {
-  "id": "area-damage-wizard-normal-a",
-  "pose": "cry",
-  "like": "artillerist-elite-a",
-  "why": "too like another (\"swells its blister till it glows yellow\"): both swell up until their blisters glow yellow"
- },
- {
-  "id": "alchemist-elite-b",
+  "id": "rogue-normal-c",
   "pose": "blow",
-  "like": "support-mage-elite-a",
-  "why": "too like another (\"sweeps the copper ladle low, scattering scalding broth\"): both fling scalding or acid liquid from a ladle"
+  "like": "rogue-normal-b",
+  "why": "too like another (\"slides low, slashing both stilettos at ankles\"): both rush in low, blades cutting at ankles"
  },
  {
-  "id": "balanced-fighter-boss-b",
-  "pose": "defeated",
-  "like": "balanced-fighter-boss-a",
-  "why": "too like another (\"king's broadsword standing upright in an amber pool\"): lone sword rising upright from a pool"
+  "id": "thrower-normal-d",
+  "pose": "cry",
+  "like": "shooter-normal-b",
+  "why": "too like another (\"bristles amber darts all over like a hedgehog\"): both bristle missiles all over like a spiny animal"
+ },
+ {
+  "id": "guardian-normal-d",
+  "pose": "cry",
+  "like": "shooter-normal-b",
+  "why": "too like another (\"bristles amber darts all over like a hedgehog\"): both bristle sharp points out of the whole body"
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "pose": "cry",
+  "like": "support-mage-elite-b",
+  "why": "too like another (\"claps all eight paddles in brisk rhythm\"): both clap all their many hands together"
+ },
+ {
+  "id": "shooter-normal-c",
+  "pose": "cry",
+  "like": "shooter-boss-a",
+  "why": "too like another (\"blows the post horn from its driver's box\"): both blow a loud brass horn call"
+ },
+ {
+  "id": "hexer-normal-d",
+  "pose": "cry",
+  "like": "summoner-elite-b",
+  "why": "too like another (\"turns every egg eye on the squad\"): both stare with every body eye at once"
+ },
+ {
+  "id": "artillerist-normal-d",
+  "pose": "hurt",
+  "like": "alchemist-boss-a",
+  "why": "too like another (\"copper boiler buckles, steam whistling from its seams\"): both shells dent in, steam hissing from seams"
+ },
+ {
+  "id": "monk-normal-d",
+  "pose": "blow",
+  "like": "witch-shaman-normal-d",
+  "why": "too like another (\"slaps one ember-red palm forward\"): both thrust one open palm straight forward"
  }
 ]

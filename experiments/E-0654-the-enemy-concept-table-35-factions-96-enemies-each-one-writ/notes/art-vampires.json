@@ -1,17 +1,76 @@
 [
  {
-  "id": "witch-shaman-boss-b",
+  "id": "sniper-normal-c",
   "attack": {
-   "was": "She lunges to the right, flinging a splash of blood from the bone ladle, the basin at her hip.",
-   "why": "19 words, not 8 to 16; say less"
+   "was": "She lunges right, thrusting the arbalest steeply downward, a heavy bolt just leaving it.",
+   "why": "arbalest points steeply down, so the bolt hits ground, not right"
   },
   "windup": {
-   "was": "She twists far to the left, the brimming bone ladle drawn back high, the basin at her hip.",
+   "was": "She leans far back to the left, heaving the arbalest upright above her shoulder, glaring right.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "single-target-wizard-normal-c",
+  "cry": {
+   "was": "She draws herself up and points the wand at her chosen victim on the right, sneering.",
+   "why": "Names a victim on the right, who may get drawn in"
+  }
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "attack": {
+   "was": "He lunges to the right and shoves the orb out at arm's length with both hands, blank-eyed.",
+   "why": "lost its idea: no dark ray shoots from the orb"
+  },
+  "windup": {
+   "was": "He twists away to the left, drawing the orb back against his ribs with both hands, jaw locked.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "guardian-normal-c",
+  "windup": {
+   "was": "She leans far back to the left behind her kite shield, morning star raised high behind her head, glaring.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "attack": {
+   "was": "She lunges to the right, smashing the morning star over her kite shield's edge at full reach, snarling.",
    "why": "goes with the other half"
   },
   "grip": {
    "was": "right hand",
    "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "rogue-normal-d",
+  "attack": {
+   "was": "She springs up and far to the right, jabbing the punch dagger out at full stretch, tail streaming behind.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "windup": {
+   "was": "She coils low to the left, close to the ground, one punch dagger drawn far back, glaring.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "one weapon in each hand",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "debuffed": {
+   "was": "He stoops and chokes, both crusted swords drooping in his fists, his heavy iron collar dragging his head down.",
+   "why": "19 words, not 8 to 16; say less"
   }
  }
 ]

@@ -1,24 +1,16 @@
 [
  {
-  "id": "animal-master-normal-b",
-  "attack": {
-   "was": "She spins to the right, thrusting out her flute as the python lunges ahead, coils cinching tight.",
-   "why": "Python lunges ahead and cinches its coils: two moments, squeezing nothing"
-  },
-  "windup": {
-   "was": "She twists far to the left, flute raised high, the huge python coiled tight around her.",
-   "why": "goes with the other half"
-  },
-  "grip": {
-   "was": "right hand",
-   "why": "goes with the other half"
+  "id": "single-target-wizard-normal-c",
+  "idle": {
+   "was": "She holds the seven-branched sword upright and touches one of its tips with a fingertip, solemn and calm.",
+   "why": "Lost its idea: nothing says the touched tip lights up."
   }
  },
  {
-  "id": "hexer-elite-b",
-  "torn": {
-   "was": "long train blown to rags, silver girdle snapped open, one hip bared, thick mist still covering bust and loins",
-   "why": "4 to 14 words; two or three big pieces, no more"
+  "id": "shooter-normal-c",
+  "defeated": {
+   "was": "He lies curled up in his sealskin coat, half covered by snow, his bow beside him.",
+   "why": "Half covered by snow needs scenery; the sprite has no ground."
   }
  }
 ]

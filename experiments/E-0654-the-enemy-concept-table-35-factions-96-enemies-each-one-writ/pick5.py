@@ -1,6 +1,6 @@
 """every splash of whole factions (point 2347), the drawn ones left out: PILOT=pilot-splash python3 -B pick5.py ID..., then twenty.py splashes | draw splash 6"""
 import json, os, sys, twenty as T
-E = T.E; J = E.J; C, S = [], []; DR = J(T.HERE + '/drawn.json'); SEEN = set(DR) | {x['id'] for d in ('pilot-poses', 'pilot-three') for x in J(f'{T.HERE}/{d}/table/concept.json')}; os.makedirs(T.W + '/logs', exist_ok=True)
+E = T.E; J = E.J; C, S = [], []; DR = __import__('drawn').load(); SEEN = set(DR) | {x['id'] for d in ('pilot-poses', 'pilot-three') for x in J(f'{T.HERE}/{d}/table/concept.json')}; os.makedirs(T.W + '/logs', exist_ok=True)
 for i in sys.argv[1:]:
     s = {x['id']: x for x in J(f'{T.HERE}/splash/{i}.json')}; n = len(C)
     for x in J(f'{T.HERE}/table/{i}.json'):

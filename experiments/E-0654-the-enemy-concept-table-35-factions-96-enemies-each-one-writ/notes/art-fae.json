@@ -1,1 +1,37 @@
-[]
+[
+ {
+  "id": "frontline-mage-normal-c",
+  "debuffed": {
+   "was": "He kneels on one knee, leaning on his planted curved sword, wings drooping, exhausted but glaring.",
+   "why": "Kneels, not on his feet; the dulled sunlight is lost"
+  }
+ },
+ {
+  "id": "support-mage-normal-c",
+  "debuffed": {
+   "was": "She kneels wrapped in her drooping moon banner like a blanket, wings sagging, weary and grim.",
+   "why": "Kneels on the ground; should still be standing or flying"
+  }
+ },
+ {
+  "id": "animal-master-normal-c",
+  "debuffed": {
+   "was": "He slumps on his heels, head hanging, while his huge billy goat nudges his drooping face.",
+   "why": "Slumped down on his heels; should still be on his feet"
+  }
+ },
+ {
+  "id": "monk-normal-c",
+  "cry": {
+   "was": "She rises on spread wings with both arms flung wide, elbows bent sharply, fiercely calm.",
+   "why": "Lost the flaring rose light; arms flung wide contradicts sharply bent elbows"
+  }
+ },
+ {
+  "id": "sniper-normal-d",
+  "torn": {
+   "was": "pink jacket split at the seams over her white bust band, hat plume snapped, breeches ripped up one hip",
+   "why": "4 to 14 words; two or three big pieces, no more"
+  }
+ }
+]
