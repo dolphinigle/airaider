@@ -82,9 +82,9 @@
   "group": "faith",
   "job": "Faith (Spirit fighting style)",
   "id": "faith-3",
-  "name": "European sun-hatted pilgrim",
+  "name": "European deep-sea cultist",
   "archetypeFamily": "airhead",
-  "twist": "A happy, muddled European pilgrim who mixes up her prayers and is answered all the same.",
+  "twist": "A happy, muddled European cultist who once mixed up her prayers, was answered by something beneath the sea and thanks it daily.",
   "personality": "happy, muddled, trusting, kind",
   "expression": "a bright open smile with slightly puzzled eyes",
   "face": "a European face with rosy fair skin, full cheeks over a soft adult jaw, a short rounded nose with a dusting of freckles and a wide smiling mouth; cheerful blue eyes with pale lashes; honey-blonde hair in one loose fluffy braid, with wispy strands escaping around the face",
@@ -93,24 +93,24 @@
   "mark": "",
   "heightCm": 162,
   "clothingFamily": "uniform, plain",
-  "clothingSubtype": "pilgrim's wrap dress",
-  "clothes": "a loose sun-yellow cotton pilgrim's wrap dress to mid-calf with wide elbow sleeves, crossed modestly at the front and tied at the side with a sky-blue sash, a short road-dust tan shoulder cape, a wide flat straw hat with a blue ribbon and flat tan leather sandals; forearms and calves show",
+  "clothingSubtype": "hooded cult robe",
+  "clothes": "a loose abyss-teal hooded cult robe to mid-calf, its deep hood resting over her honey-blonde hair with the braid falling out in front, wide elbow sleeves lined in seafoam, wavy tentacle shapes embroidered in coral around the hem, a coral rope tied at the waist, a large blue glass eye pendant in a silver shell on her chest, and flat coral sandals",
   "palette": [
    [
-    "pilgrim yellow",
-    "#f9d65c"
+    "abyss teal",
+    "#0f5a5e"
    ],
    [
-    "road dust",
-    "#cbb08a"
+    "coral",
+    "#f28a7c"
    ],
    [
-    "sky prayer",
-    "#7fb6dd"
+    "seafoam",
+    "#bfead9"
    ]
   ],
-  "kit": "a shoulder-high pale wooden pilgrim's staff hung with white seashells on blue cords, with a soft sky-blue glow among the shells",
-  "variant": "shell-hung staff",
+  "kit": "a curved ritual knife with a pearly shell handle, and a glass eye pendant shining with soft sea-green light and drifting bubbles",
+  "variant": "eye pendant, curved ritual knife",
   "work": "Cooking: kneads the bread and ladles out soup in the mess hall",
   "heritage": "european",
   "skin": "fair",

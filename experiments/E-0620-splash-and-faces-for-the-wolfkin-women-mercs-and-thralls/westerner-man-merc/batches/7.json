@@ -39,22 +39,23 @@
  },
  {
   "id": "dual-wield-1",
-  "plan": "Twisting down from the rafters with both blades out",
-  "kind": "movement",
-  "shape": "leap",
+  "plan": "Perfectly still as the demon crumbles to ash",
+  "kind": "attitude",
+  "shape": "power stance",
   "low": false,
   "eyes": "viewer",
-  "pose": "He twists through the air down from the rafters, both slim blades flashing out, his cool stare fixed on the viewer",
-  "place": "Past midnight, in a moonlit timber bell tower with great bronze bells.",
-  "out": "deep violet cloth bands wrapped close over chest, arms and waist, crossed collar, tight violet leggings, black sash, black hand wraps with silver plates, black split-toed boots",
-  "kit": "two slim straight short swords with square silver guards",
-  "look": "pale skin, short feathery black hair in wisps over the brow, grey eyes with long dark lashes, smooth black lacquered half-mask over nose, mouth and jaw",
+  "pose": "He stands utterly still with both curved blades crossed before his chest, his unreadable, blindfolded face toward the viewer, a huge demon crumbling to ash behind.",
+  "place": "Deep at night, in an abandoned palace greenhouse with moonlight falling through broken glass.",
+  "out": "a deep violet cloth blindfold, a high black cloth collar, black cloth bands wrapped close over chest and waist, bare arms with elbow-high violet wraps, tight black leggings, a violet sash hung with two curled demon horns, soft black split-toed boots",
+  "kit": "two slim, deeply curved dark steel blades with silver edges",
+  "look": "short feathery black hair in light wisps over the brow, pale fair skin, straight dark brows, eyes hidden behind a dark violet blindfold with faint silver light",
   "faces": [
-   "a still stare over the mask",
-   "eyes faintly narrowed, lashes lowered",
-   "brows level, eyes like ice",
-   "grey eyes suddenly wide"
-  ]
+   "still, unreadable, lips closed",
+   "the barest curve of the lips",
+   "silver light flaring, mouth hard",
+   "head snapped up, lips parted"
+  ],
+  "ears": ""
  },
  {
   "id": "fae-2",

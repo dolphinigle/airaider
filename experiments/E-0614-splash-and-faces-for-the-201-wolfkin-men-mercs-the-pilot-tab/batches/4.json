@@ -229,22 +229,23 @@
  },
  {
   "id": "weapon-and-shield-3",
-  "plan": "Starstruck gladiator hugs his hero's battered old helmet",
-  "kind": "attitude",
-  "shape": "lean",
+  "plan": "Finally living his very own last stand",
+  "kind": "movement",
+  "shape": "thrust",
   "low": false,
   "eyes": "viewer",
-  "pose": "He leans back on a trophy crate, hugging his hero's battered crested helmet to his cheek, smirking at the viewer with starry eyes",
-  "place": "On a quiet evening, in a lamplit museum storeroom full of crates and old arena trophies.",
-  "out": "a sleeveless imperial-purple boiled-leather cuirass sculpted with abs and edged in bronze, a bronze-tipped purple strip skirt over dark shorts, one bronze armguard, a laurel-green arm cloth, bronze shin guards, strapped sandals",
-  "kit": "a sheathed broad gladius, a small bronze laurel buckler",
-  "look": "red-tan fur, black saddle and ears, dark muzzle, tan chest, no head hair, violet eyes, green laurel circlet, bronze right-ear hoop",
+  "pose": "He lunges from behind his round shield, driving his spear forward, smirking with starry joy, his eyes on the viewer.",
+  "place": "In late golden sun, on a narrow road between red cliffs and sea.",
+  "out": "a sleeveless cream linen cuirass closed over chest and belly with Aegean-blue key-pattern border, a blue-edged linen strip skirt over dark shorts, a blue-crested dark bronze open helmet, bronze armguard, dark bronze greaves, strapped sandals",
+  "kit": "a bronze-headed spear, round blue mountain-pass shield, curved short sword",
+  "look": "a German shepherd with sleek red-tan fur, dark muzzle, one fang showing, vivid violet eyes, upright black ears, bronze hoop, laurel-green leaf circlet",
   "faces": [
-   "a borrowed, cocky smirk",
-   "a starry-eyed, fangirling grin",
-   "an insulted, bared-fang scowl",
-   "jaw dropped, eyes sparkling"
-  ]
+   "a practised hero's gaze",
+   "starstruck, ears straight up",
+   "fang bared in borrowed bravado",
+   "jaw dropped, violet eyes shining"
+  ],
+  "ears": ""
  },
  {
   "id": "animal-handling-3",

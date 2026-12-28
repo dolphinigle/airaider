@@ -82,9 +82,9 @@
   "group": "dual-wield",
   "job": "Dual wield (Melee fighting style)",
   "id": "dual-wield-3",
-  "name": "Chinese butterfly-blade duellist",
+  "name": "Chinese show-off demon hunter",
   "archetypeFamily": "brat",
-  "twist": "A spoiled Chinese duellist who flashes her twin butterfly blades and expects an audience.",
+  "twist": "A spoiled Chinese demon hunter who flaunts her glowing tattoos and horned trophies and expects even blindfolded kills to be applauded.",
   "personality": "spoiled, smug, quick-witted, fearless",
   "expression": "a smug smirk with one brow raised",
   "face": "an adult Chinese face with fair skin, a heart-shaped outline, defined cheekbones, a pointed chin and a neat high-bridged nose; cheeky brown upturned eyes lined in deep red, glossy rose lips curled at one corner; black hair in two polished braided loops behind the ears, tied with pink ribbons, with a side-swept fringe; jade drop earrings",
@@ -93,25 +93,25 @@
   "mark": "",
   "heightCm": 161,
   "clothingFamily": "skintight",
-  "clothingSubtype": "laced brocade bodice with fitted trousers",
-  "clothes": "a stiff brocade-pink sleeveless bodice woven with butterflies, its high collar and slanted front closed with mint-jade silk knots, laced tight down both sides, with bare shoulders; close-fitting deep maroon trousers embroidered with pink flowers along the outer legs, a narrow mint-jade sash, matching jade wrist cuffs and low-heeled maroon ankle boots",
+  "clothingSubtype": "laced halter bodice with fitted trousers",
+  "clothes": "a hot-pink silk blindfold pushed up on her forehead; a stiff maroon brocade halter bodice laced tight down both sides, shoulders and arms bare to show swirling mint-jade tattoos that glow; close-fitting maroon trousers with pink flowers along the outer legs, a gilded pair of demon horns on her belt, jade wrist cuffs and low-heeled pink ankle boots",
   "palette": [
    [
-    "brocade pink",
-    "#f268a8"
+    "hot pink",
+    "#f2559f"
    ],
    [
     "mint jade",
-    "#8fd9b6"
+    "#7fe0b8"
    ],
    [
     "deep maroon",
     "#4e1024"
    ]
   ],
-  "kit": "a matched pair of short, broad single-edged butterfly blades with polished brass knuckle guards and maroon-wrapped grips, with one shared maroon leather sheath",
-  "variant": "butterfly blades",
-  "work": "artistry: performs dazzling blade-juggling and ribbon dances on the tavern stage",
+  "kit": "a matched pair of broad, curved butterfly sabres with polished brass knuckle guards, pink-wrapped grips and mint-glowing edges",
+  "variant": "twin curved butterfly sabres",
+  "work": "artistry: performs dazzling blindfolded blade dances and ribbon dances on the tavern stage",
   "heritage": "chinese",
   "skin": "fair",
   "dress": "eastern"

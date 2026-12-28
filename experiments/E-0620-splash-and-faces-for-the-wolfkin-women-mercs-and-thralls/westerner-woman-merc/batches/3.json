@@ -77,22 +77,23 @@
  },
  {
   "id": "faith-3",
-  "plan": "Muddled pilgrim peeking at the wrong miracle",
+  "plan": "Happily greeting the great thing under the sea",
   "kind": "attitude",
-  "shape": "kneel or crouch",
-  "low": true,
+  "shape": "cast",
+  "low": false,
   "eyes": "viewer",
-  "pose": "She kneels in prayer hugging her glowing staff as flowers burst from its shells, giving the viewer a bright, puzzled smile",
-  "place": "On a sunny spring morning, at a small stone shrine beside a country road",
-  "out": "a loose sun-yellow cotton wrap dress to mid-calf, crossed closed at the front, with wide elbow sleeves, sky-blue sash, short tan shoulder cape, wide straw hat, tan sandals",
-  "kit": "a pale wooden staff hung with glowing white seashells",
-  "look": "rosy fair skin, freckled short nose, cheerful blue eyes, pale lashes, honey-blonde hair in one loose fluffy braid with wispy strands",
+  "pose": "She flings her arms wide in happy prayer as huge tentacles rise from the sea behind her, beaming with slightly puzzled eyes on the viewer.",
+  "place": "On a misty evening, on a black pebble beach among old leaning stones.",
+  "out": "a loose abyss-teal hooded cult robe falling to mid-calf, closed in front, wide elbow sleeves lined in seafoam, coral tentacle embroidery round the hem, a coral rope at the waist, a blue glass eye pendant in a silver shell, flat coral sandals",
+  "kit": "a curved shell-handled ritual knife, a sea-green glowing eye pendant",
+  "look": "honey-blonde hair in one loose fluffy braid falling from her hood, wispy strands round the face, rosy fair skin, freckled nose, cheerful blue eyes",
   "faces": [
-   "a sunny, faraway look",
-   "a huge, puzzled grin",
-   "a pout, forgetting why",
-   "round eyes, delighted gasp"
-  ]
+   "a sunny, slightly lost look",
+   "a wide, freckled, trusting beam",
+   "a confused frown, lip pushed out",
+   "a pleased little gasp, pale lashes wide"
+  ],
+  "ears": ""
  },
  {
   "id": "firearm-4",
@@ -230,22 +231,23 @@
  },
  {
   "id": "weapon-and-shield-3",
-  "plan": "Countess awaiting your proper introduction",
+  "plan": "Grand villainess laugh at the heroes' victory ball",
   "kind": "attitude",
   "shape": "power stance",
   "low": false,
   "eyes": "viewer",
-  "pose": "She stands grandly behind her planted mirror shield, mace resting on her shoulder, chin lifted, a cool, superior half-smile at the viewer",
-  "place": "On a bright noon, in a castle courtyard with rose vines on the walls",
-  "out": "a white breastplate with rose petal ridges, closed high over chest and belly, bare shoulders, white-and-rose gauntlets, petal hip plates, long full rose gown with white lace, white greaves",
-  "kit": "a gold flanged mace and a mirror-polished heater shield",
-  "look": "porcelain fair skin, rose-touched cheeks, haughty blue eyes, long lashes, dark gold hair in long drill ringlets, slim gold circlet",
+  "pose": "She laughs grandly behind the back of one gauntlet, rosebud mace on her shoulder, shield propped beside her, her haughty eyes on the viewer.",
+  "place": "At night, in a royal ballroom with black thorny roses bursting through the marble floor.",
+  "out": "a sculpted black-violet breastplate closed high over chest and belly, covered in raised thorns, bare shoulders, thorned gauntlets to above the elbow, petal-shaped hip plates over a vast thorn-rose silk gown split in front to mid-thigh, black greaves, heeled sabatons, a heavy violet cape with high collar",
+  "kit": "a black spiked rosebud mace, a dark mirror-polished gold-rimmed heater shield",
+  "look": "dark gold hair in long drill ringlets over both shoulders, a slim gold circlet with two short black horns; porcelain skin, rose cheeks, haughty blue eyes",
   "faces": [
-   "a cool, lifted-chin look",
-   "a gracious, superior half-smile",
-   "an icy, flared-nostril glare",
-   "a deeply affronted gasp"
-  ]
+   "chin lifted, cool half-smile",
+   "a grand laugh, cheeks rosy",
+   "an icy glare, nose upturned",
+   "scandalised, blue eyes round"
+  ],
+  "ears": ""
  },
  {
   "id": "animal-handling-3",

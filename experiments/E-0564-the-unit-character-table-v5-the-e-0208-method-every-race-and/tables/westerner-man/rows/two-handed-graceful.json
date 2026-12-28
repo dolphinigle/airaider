@@ -84,10 +84,10 @@
   "group": "two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style)",
   "id": "two-handed-graceful-3",
-  "name": "European gentleman duelling master",
+  "name": "European gentleman reaper",
   "archetypeFamily": "gentleman",
-  "twist": "A courteous European duelling master who bows to every opponent and only raises his voice once.",
-  "personality": "courteous, composed, patient, firm",
+  "twist": "A courtly old European reaper who lifts his black hood, offers his arm and lights each soul's way with a pale lantern.",
+  "personality": "courteous, composed, patient, kind",
   "expression": "polite, knowing smile with steady eyes",
   "face": "a mature European face with fair skin, a long aristocratic nose, lean cheeks and fine lines beside the eyes; sharp hazel eyes under dark grey brows; silver-grey hair combed neatly back, a closely trimmed silver beard and moustache",
   "body": "mature",
@@ -95,13 +95,13 @@
   "mark": "",
   "heightCm": 180,
   "bulge": "none",
-  "clothingFamily": "military",
-  "clothingSubtype": "fitted duelling officer's tailcoat",
-  "clothes": "tailored dark green military tailcoat with a high collar and two rows of ivory buttons, cut short in front over a fitted ivory waistcoat, old-rose silk sash around the waist, slim ivory breeches, ivory gloves, tall dark green leather boots",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded mantle over a formal tailcoat",
+  "clothes": "a long black wool mantle with a deep hood lined in old-rose silk, worn back far enough to show his face, over a tailored charcoal tailcoat with ivory buttons, a fitted ivory waistcoat and a high ivory neckcloth; slim charcoal breeches, ivory gloves and tall polished black boots",
   "palette": [
    [
-    "duelling green",
-    "#1e3b2a"
+    "mourning black",
+    "#1b1a1f"
    ],
    [
     "ivory",
@@ -112,9 +112,9 @@
     "#c98a98"
    ]
   ],
-  "kit": "a long two-handed estoc with a narrow, stiff thrusting blade, a ringed steel guard and an ivory grip",
-  "variant": "two-handed estoc",
-  "work": "lore: scribe who copies and illustrates old fencing manuals for the library",
+  "kit": "a great scythe with a long polished steel blade and an ivory-inlaid black shaft, and a small silver lantern with a pale white flame",
+  "variant": "gentleman's great scythe",
+  "work": "lore: scribe who writes the names and life stories of the departed into the library's great books",
   "heritage": "european",
   "skin": "fair",
   "dress": "western"

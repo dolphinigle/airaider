@@ -4,24 +4,24 @@
   "group": "dual-wield",
   "job": "Dual wield (Melee fighting style)",
   "id": "dual-wield-1",
-  "name": "European masked twin-blade assassin",
+  "name": "European blindfolded demon hunter",
   "archetypeFamily": "masked mystery",
-  "twist": "A masked European assassin whose two slim blades speak for him and whose name nobody knows.",
+  "twist": "A nameless European demon hunter who hides burnt-out eyes behind a blindfold and whose twin curved blades speak for him.",
   "personality": "silent, watchful, precise, secretive",
-  "expression": "cool, steady stare over the mask",
-  "face": "a European face, pale fair skin, short feathery black hair falling in light wisps over the brow, deep-set grey eyes with long dark lashes, straight dark brows, a high narrow nose bridge, sharp cheekbones, a smooth black lacquered half-mask covering the nose, mouth and jaw",
+  "expression": "still and unreadable beneath the blindfold",
+  "face": "a European face, pale fair skin, short feathery black hair falling in light wisps over the brow, his eyes always hidden behind a dark violet blindfold with faint silver light behind it, straight dark brows above it, a high narrow nose bridge, sharp cheekbones, a firm closed mouth",
   "body": "lean",
   "bodyText": "lean, wiry build with a narrow waist, defined shoulders and flat tight abs, pale fair skin",
   "mark": "",
   "heightCm": 177,
   "bulge": "none",
   "clothingFamily": "skintight",
-  "clothingSubtype": "wrapped cloth ninja garb",
-  "clothes": "deep violet cloth bands wrapped close over the chest, arms and waist with a crossed collar, tight deep violet leggings bound with black cord below the knee, a flat black sash, black fingerless hand wraps with small moon-silver plates, soft black split-toed boots; only the eyes, brow, throat and fingers show",
+  "clothingSubtype": "wrapped hunting garb with a blindfold",
+  "clothes": "a deep violet cloth blindfold tied over his eyes, faint silver light showing through the weave; a high black cloth collar; black cloth bands wrapped close over chest and waist, arms bare to the elbow-high violet wraps, tight black leggings, a violet sash hung with two curled demon horns, soft black split-toed boots",
   "palette": [
    [
     "deep violet",
-    "#3f2a63"
+    "#4a2f7a"
    ],
    [
     "lacquer black",
@@ -32,9 +32,9 @@
     "#c9cfdb"
    ]
   ],
-  "kit": "a matched pair of slim, straight short swords with square silver guards and black-corded grips",
-  "variant": "paired straight shortswords",
-  "work": "tailoring: sews fine, nearly invisible seams at the needle bench",
+  "kit": "a matched pair of slim, deeply curved short blades in dark steel with silver edges and black-corded grips",
+  "variant": "twin crescent blades",
+  "work": "tailoring: sews fine, nearly invisible seams at the needle bench by touch",
   "heritage": "european",
   "skin": "fair",
   "dress": "eastern"

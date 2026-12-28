@@ -127,10 +127,10 @@
   "group": "two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style)",
   "id": "two-handed-graceful-4",
-  "name": "Nordic estoc fencing master",
+  "name": "Nordic punctual reaper",
   "archetypeFamily": "strict perfectionist",
-  "twist": "A demanding Nordic fencing master who corrects every stance, beginning with his own.",
-  "personality": "demanding, precise, self-critical, fair",
+  "twist": "A lean, exacting Nordic reaper who keeps a list of names, corrects its spelling and never swings his scythe a minute early.",
+  "personality": "exacting, precise, self-critical, fair",
   "expression": "a sharp, assessing look, one brow raised",
   "face": "a lean Nordic face, pale skin, high cheekbones with hollow cheeks, a narrow high-bridged nose, thin arched brows, sharp blue eyes, a clean-shaven pointed chin, smooth platinum hair drawn back and tied with a yellow ribbon",
   "body": "lean",
@@ -139,12 +139,12 @@
   "heightCm": 180,
   "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted fencing doublet and hose",
-  "clothes": "black quilted fencing doublet buttoned tightly from waist to throat and moulded to his lean torso, a crisp chalk-white folded collar and cuffs, narrow sharp-yellow piping along the seams, tight grey hose showing his long legs, black leather fencing gloves, low black buckled shoes",
+  "clothingSubtype": "fitted doublet and hose with a hooded shoulder cape",
+  "clothes": "a black quilted doublet buttoned tightly from waist to throat and moulded to his lean torso, a short pointed black hood and shoulder cape lying neatly around his face, a crisp chalk-white collar and cuffs, narrow sharp-yellow piping along the seams, tight black hose showing his long legs, black leather gloves, a slim scroll case and quill at the belt, low buckled shoes",
   "palette": [
    [
-    "fencing black",
-    "#2a2a2e"
+    "reaper black",
+    "#1c1c20"
    ],
    [
     "chalk",
@@ -155,8 +155,8 @@
     "#e6d21f"
    ]
   ],
-  "kit": "a long, slim two-hand estoc sword with a stiff needle-pointed blade, steel side rings at the guard and a black wire-bound grip",
-  "variant": "two-hand estoc",
+  "kit": "a tall, slim great scythe with a narrow, perfectly straight-edged steel blade and a black wire-bound shaft",
+  "variant": "slim straight-bladed scythe",
   "work": "Tailoring: cuts and sews fitted doublets and coats at the tailor's bench",
   "heritage": "nordic",
   "skin": "pale",

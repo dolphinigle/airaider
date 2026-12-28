@@ -96,22 +96,23 @@
  },
  {
   "id": "holy-1",
-  "plan": "Sprawled in the high priest's chair, spinning his halo",
+  "plan": "Tipping his crooked halo outside the temple's shut doors",
   "kind": "attitude",
-  "shape": "sit",
-  "low": true,
+  "shape": "lean",
+  "low": false,
   "eyes": "viewer",
-  "pose": "He sprawls sideways across the high priest's chair, lazily spinning his crooked glowing halo on one finger, smirking at the viewer.",
-  "place": "In dusty afternoon light, in a small stone chapel with a carved altar.",
-  "out": "a sleeveless white priest's tunic closed at the front to a high stiff collar, sides and back torn out to bare his flanks, loose gold cords round the waist, fitted black wool trousers, scuffed black boots",
-  "kit": "a crooked halo of warm orange-gold healing light",
-  "look": "moss-green skin, black undercut slicked back, insolent gold eyes, sharp cheekbones, clean-shaven, medium tusks with a gold ring on the right one, small gold ear hoops",
+  "pose": "He leans back against the shut temple doors, tipping his cracked halo like a hat, grinning lazily, his eyes on the viewer.",
+  "place": "On a rainy night, under the stone porch of a great temple with shut bronze doors.",
+  "out": "a sleeveless soot-black temple tunic, high stiff collar, closed in front, open at sides and back, one tarnished gold shoulder plate, one matching gauntlet, a broad belt with a cracked sun buckle, black wool trousers, scuffed boots with old gold shin plates",
+  "kit": "a cracked, crooked halo of ember-orange healing light",
+  "look": "moss-green skin, black undercut hair slicked back, insolent gold eyes, medium tusks, a thin gold ring on the right one, small gold ear hoops",
   "faces": [
-   "chewing a toothpick, eyes heavenward",
-   "tongue out, nose wrinkled, eyes shut",
-   "toothpick bitten through, eyes hard",
-   "lit by own glow, blushing, gawping"
-  ]
+   "a lazy, insolent half-grin",
+   "a cocky, tusk-baring laugh",
+   "a blunt, jaw-out glare",
+   "a grin dropped, tusks parted"
+  ],
+  "ears": ""
  },
  {
   "id": "magic-unorthodox-2",

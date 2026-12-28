@@ -116,9 +116,9 @@
   "group": "two-handed-heavy",
   "job": "Two-handed heavy (Melee fighting style)",
   "id": "two-handed-heavy-4",
-  "name": "Elf warhammer knight",
+  "name": "Elf exacting rune knight",
   "archetypeFamily": "strict perfectionist",
-  "twist": "A stern elf knight who trains daily with his great warhammer and accepts no sloppy swing.",
+  "twist": "A stern elf rune knight who recuts the glowing runes on his great warhammer nightly and accepts no crooked line.",
   "personality": "stern, disciplined, exacting, honourable",
   "expression": "a level, severe stare, lips pressed thin",
   "face": "a sharply handsome adult elf face with fair, even skin, pointed ears, high cheekbones, a high-bridged nose and a clean-shaven, chiselled jaw; short dark brown hair strictly combed to one side; severe violet eyes under straight dark brows",
@@ -128,8 +128,8 @@
   "heightCm": 186,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "immaculate enamelled full plate",
-  "clothes": "spotless ivory-enamelled full plate with fine black edging, matched round pauldrons and a fluted breastplate shaped to the chest, a neat regal-purple neckcloth at the gorget, a straight knee-length pleated skirt of black mail, polished ivory greaves and gauntlets, no helmet",
+  "clothingSubtype": "immaculate enamelled full plate with engraved rune rows",
+  "clothes": "spotless ivory-enamelled full plate with fine black edging, a fluted breastplate shaped to the chest and matched round shoulder plates, small scarlet runes glowing in perfectly straight engraved rows down both arm plates and gauntlets, a neat black neckcloth at the gorget, a straight knee-length pleated skirt of black mail, polished ivory greaves, a slim case of engraving chisels at the belt, no helmet",
   "palette": [
    [
     "ivory enamel",
@@ -140,12 +140,12 @@
     "#222126"
    ],
    [
-    "regal purple",
-    "#5b2f86"
+    "rune scarlet",
+    "#e0313f"
    ]
   ],
-  "kit": "a great two-handed warhammer with a large square steel head, crisp black edges and a long purple-wrapped haft",
-  "variant": "square-headed great warhammer",
+  "kit": "a great two-handed warhammer, its large square steel head covered in crisp rows of scarlet-glowing runes, with a black-wrapped haft",
+  "variant": "rune-engraved square warhammer",
   "work": "Leadership: drills the company's recruits in formation as drill trainer"
  }
 ]

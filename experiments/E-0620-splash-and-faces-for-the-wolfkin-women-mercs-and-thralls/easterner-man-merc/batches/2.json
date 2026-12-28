@@ -116,22 +116,23 @@
  },
  {
   "id": "holy-4",
-  "plan": "Lunging with a shining sword for his queen",
-  "kind": "movement",
-  "shape": "thrust",
-  "low": false,
-  "eyes": "viewer",
-  "pose": "He lunges, driving his shining longsword forward in a trail of white-gold light, his earnest face turned to the viewer, eyes on the viewer.",
-  "place": "In late afternoon sun, in a palace throne hall of pale stone.",
-  "out": "a smooth polished gold breastplate and belly plates, closed armour shut over chest and belly, pale-sky neck ruff, full puffed violet and pale-sky striped sleeves, gold forearm guards, violet gloves, matching striped knee breeches, pale-sky hose, violet shoes",
-  "kit": "a gilded longsword shining with white-gold light",
-  "look": "fair skin, short neat dark brown hair brushed off the forehead, straight dark brows, devoted deep brown eyes, square clean-shaven jaw",
+  "plan": "Polishing the cracked sun before dawn",
+  "kind": "quiet",
+  "shape": "sit",
+  "low": true,
+  "eyes": "away",
+  "pose": "He sits polishing the cracked sun on his tarnished breastplate with a cloth, smiling sadly, his eyes lowered to the gold.",
+  "place": "In the grey hour before dawn, on the snowy wooden porch of a Korean palace guardhouse.",
+  "out": "closed full plate armour of tarnished gold, shut over chest and belly, a cracked sun disc at its centre, large rounded shoulder plates rubbed bright, heavy gauntlets and greaves, a faded violet half-cape with a frayed hem on one shoulder, ash-white quilting at the joints",
+  "kit": "a straight longsword with a dulled gilded crossguard, glowing dimly",
+  "look": "short neat dark brown hair brushed off the forehead, fair skin, clean-shaven square jaw, straight dark brows, deep brown eyes",
   "faces": [
-   "eyes front, chin tucked, barely breathing",
-   "biting back a smile, eyes front",
-   "one tear of fury, chin steady",
-   "eyes darting sideways, head unmoved"
-  ]
+   "earnest, eyes lowered",
+   "a shy, faint, sad smile",
+   "jaw tight, angry at himself",
+   "stricken, brown eyes shining"
+  ],
+  "ears": ""
  },
  {
   "id": "melee-natural-or-beast-1",

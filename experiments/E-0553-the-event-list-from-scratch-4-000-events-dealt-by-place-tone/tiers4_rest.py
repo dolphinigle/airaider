@@ -32,7 +32,7 @@ def generic(n):
         if miss: q += CARD[i] + ''.join(f"\n   STANDS ({SAYS[c]}): {r['title']}: {r['text']}" for c, r in S[i].items() if r) + '\n   MISSING: ' + ' and '.join(f'{k} with {SAYS[c]} ("cast":"{c}")' for c in miss) + '\n'
     q = told() + '''\n\nThe tier-ups that need more stories, and for which casts. They have no land and no trigger: they fit every fort, so no river, wood, sea or grass outside is named.
 - Everybody in a story is of its cast: with "only men" every single one is a man, with "only women" a woman, and the words say so (he, she, or a plain "his friend", "her sister"); "men and women" needs at least one of each, and which one does what is mixed over the table.
-- A story of one single person is as good as one of several. Over the table single men and single women come up about as often as each other.
+- A story of one single person is as good as one of several. More than half of the "only women" stories are about one single woman, and one in four of the "only men" about one single man, because the standing ones have it the other way round.
 - Women and men have the same jobs, strength, faults and jokes here: a story of only women is no more about looks, love or tidiness than one of only men.
 ''' + q + '\nWrite the missing ones. There are more than are needed, so that the best can be chosen: each turns on something else.\nOne JSON line a story, nothing else:\n{"id":"n0001-2","cast":"men","alone":false,"title":"...","text":"..."}'
     return ask(guide.text() + '\n\n---\n' + T.RULES, q, 'medium')[0]
@@ -76,6 +76,17 @@ def show(n):
             if r: print(f"  STANDS {s}{' drawn' if r['drawn'] else ''}{' MENDED' if r['mended'] else ''}{' alone' if r['alone'] else ''}: {r['title']}: {r['text']}")
         for i, r, w in I:
             if r['id'] == k: l = len(r['text'].split()); print(f"  {i[8:] if i[7].isdigit() and not i[8:9].isdigit() else i} {r.get('cast') or 'land ' + C.PICK[k]['land'] + ' ' + str(r.get('gift'))}{' alone' if r.get('alone') else ''}{'' if C.T.BY[THING[k[:5]]][1]['tiers'][int(k[-1]) - 1] in r['text'] else ' NAME MISSING'}{'' if 18 <= l <= 40 else f' {l} WORDS'}: {r['title']}: {r['text']}" + ''.join('\n       ! ' + m for m in M[i]))
+def brief(n):  # the same, short: for choosing
+    n = int(n); S = slots(); I = cand(n); M = collections.defaultdict(list)
+    for x in T.rd(f'{O}g{n}-read.jsonl'):
+        for i in x.get('ids') or [x.get('id') or x.get('new')]: M[i].append(f"{x['kind'][:2]}{x.get('serious')} {x.get('fault') or x.get('alike') or x.get('same')}" + (' ~ ' + ' '.join(j for j in x['ids'] if j != i) if 'ids' in x else ''))
+    for k, c in CARD.items():
+        if k[:5] not in GROUP[n]: continue
+        z = T.BY[THING[k[:5]]][1]['tiers'][int(k[-1]) - 1]; print(f"\n## {k} {z} | {C.PICK[k]['land']}")
+        for s, r in S.get(k, {}).items():
+            if r: print(f" = {s}{' drawn' if r['drawn'] else ''}: {r['title']}: {r['text']}")
+        for i, r, w in I:
+            if r['id'] == k: l = len(r['text'].split()); print(f" {i[7:]} {r.get('cast') or '+' + str(r.get('gift')).strip('+ ')}{'*' if r.get('alone') else ''}{'' if z in r['text'] else ' NONAME'}{'' if 18 <= l <= 40 else f' {l}W'}: {r['title']}: {r['text']}" + ''.join('  !' + m for m in M[i] if m[2] >= '3'))
 def count():
     S = slots(); n = collections.Counter(c for s in S.values() for c, r in s.items() if not r); print('missing', dict(n), sum(n.values())); print('standing', sum(bool(r) for s in S.values() for r in s.values()), 'of', sum(map(len, C.standing().values()))); print('alone', collections.Counter(c for s in S.values() for c, r in s.items() if r and r['alone']))
-if __name__ == '__main__': dict(slots=count, write=write, read=read, show=show)[sys.argv[1]](*sys.argv[2:])
+if __name__ == '__main__': dict(slots=count, write=write, read=read, show=show, brief=brief)[sys.argv[1]](*sys.argv[2:])

@@ -402,21 +402,22 @@
  },
  {
   "id": "survival-4",
-  "plan": "rat catcher unaware of the rat on his hood",
-  "kind": "attitude",
-  "shape": "walk",
+  "plan": "Swinging blade trap just misses his hat, as expected",
+  "kind": "movement",
+  "shape": "lean",
   "low": false,
   "eyes": "viewer",
-  "pose": "He trudges up the cellar steps with two caged rats, a third sitting smugly on his hood, his flat stare on the viewer",
-  "place": "Early in the evening, on the worn brick steps of a dim wine cellar.",
-  "out": "a tight knee-length oiled cellar-brown leather coat buttoned from chin to hip, a short hood lined in candle yellow, long rat-grey leather gloves, close rat-grey leg wraps, slim dark ankle boots",
-  "kit": "a wooden trap pole with wire noose, two small wire cages",
-  "look": "pale skin, lank chin-length black hair, heavy-lidded hazel eyes with faint shadows beneath, a long narrow nose, dark stubble",
+  "pose": "He sways back as a giant swinging axe blade whistles past his hat, lantern pole in hand, his flat, unimpressed eyes on the viewer.",
+  "place": "Deep underground, in a dark dungeon corridor of cracked flagstones and carved stone faces.",
+  "out": "a wide-brimmed battered brown leather hat, a tight knee-length oiled leather coat buttoned from chin to hip, a coil of hemp rope across the chest, a belt of picks and hooks, long verdigris-green gloves, brown breeches, scuffed knee boots",
+  "kit": "an iron-tipped pole with a brass lantern, a canvas treasure sack",
+  "look": "pale skin, lank black hair to the chin, dark stubble, heavy-lidded hazel eyes with faint shadows beneath",
   "faces": [
-   "nose wrinkled, peering down, mouth flat",
-   "grim nod, lips pulled down, pleased",
-   "teeth showing one side, rat-like squint",
-   "suspicious stare, nothing wrong for once"
-  ]
+   "a flat, unimpressed, one-browed look",
+   "a dry twitch of the mouth",
+   "a sour, told-you-so scowl",
+   "heavy lids finally fully open"
+  ],
+  "ears": ""
  }
 ]

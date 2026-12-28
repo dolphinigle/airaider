@@ -153,22 +153,23 @@
  },
  {
   "id": "polearm-1",
-  "plan": "Gently shoving a battering ram back out",
-  "kind": "movement",
-  "shape": "brace or block",
-  "low": false,
+  "plan": "Humming in the cabbages while raiders roll gently away",
+  "kind": "attitude",
+  "shape": "sit",
+  "low": true,
   "eyes": "viewer",
-  "pose": "He shoves a huge battering ram back out of the gateway with his halberd shaft, smiling sleepily and kindly at the viewer.",
-  "place": "On a misty morning, in the stone gateway of a castle.",
-  "out": "closed olive-green full plate from neck to foot, shut over his chest and round belly, domed shoulder plates, mitten gauntlets, wide hip plates, cream quilting at the joints, a chunky dusty-coral knitted scarf, head bare",
-  "kit": "a great halberd with a broad blunt axe blade",
-  "look": "dark smoke-grey fur with large charcoal rosettes, cream muzzle and chest, no head hair, soft hazel eyes",
+  "pose": "He sits humming in a cabbage bed, hugging his upright halberd, a coral ring of light rolling raiders away, his sleepy smile turned to the viewer.",
+  "place": "On a sunny late morning, in a cabbage field beside a low farm wall.",
+  "out": "smooth olive-green enamelled full plate closed over chest and belly, a great rounded breastplate, big domed shoulder plates, round arm plates with coral-glowing runes, mitten gauntlets, broad plated boots, warm-cream quilting at the joints, a chunky cream knitted scarf",
+  "kit": "a great broad-bladed halberd with coral-glowing runes",
+  "look": "a snow leopard with dark smoke-grey fur, large charcoal rosettes, a cream muzzle, small rounded ears, a dusky-pink nose, soft hazel eyes",
   "faces": [
-   "a drowsy, patient gaze",
-   "a small, sleepy, crinkled smile",
-   "slow, heavy frown, eyes stern",
-   "sleepy eyes suddenly round"
-  ]
+   "a drowsy, half-lidded calm",
+   "a sleepy smile, whiskers lifted",
+   "a troubled frown, ears lowered",
+   "round eyes, small ears straight up"
+  ],
+  "ears": ""
  },
  {
   "id": "single-weapon-2",
@@ -210,22 +211,23 @@
  },
  {
   "id": "two-handed-graceful-4",
-  "plan": "Polite smile inside a sweeping zweihander circle",
-  "kind": "movement",
-  "shape": "side swing",
+  "plan": "Kindly inviting you to be the first to kneel",
+  "kind": "attitude",
+  "shape": "power stance",
   "low": false,
   "eyes": "viewer",
-  "pose": "He sweeps his zweihander in a wide, level circle, coat tails flaring, smiling pleasantly at the viewer with narrowed eyes.",
-  "place": "In the late evening, in a chandelier-lit trading house hall.",
-  "out": "a long wine-red officer's coat buttoned close to the neck, cut in at the waist, wide black lapels, champagne-gold shoulder cords and buttons, a high black collar, slim black trousers, black gloves, polished black knee boots",
-  "kit": "an elegant wavy-bladed zweihander with a champagne-gold crossguard",
-  "look": "glossy black panther fur, slightly lighter charcoal muzzle, sleek dark violet hair swept to one side, narrow gold eyes",
+  "pose": "He rests one gauntlet on his planted flame-bladed sword, politely inviting the viewer to kneel, smiling pleasantly, eyes on the viewer.",
+  "place": "Under a violet storm sky, on the great stairs of a black mountain castle.",
+  "out": "slim polished black steel full plate closed to the throat with champagne-gold edging, tall spiked shoulder guards, clawed gauntlets, spiked elbows and knees, a low horned black iron crown, a floor-length black cape lined in wine-red velvet",
+  "kit": "a black flame-bladed zweihander, gold horned crossguard, dark red gem",
+  "look": "a black panther with smooth glossy black fur, charcoal muzzle, dark whiskers, narrow gold eyes, sleek dark violet hair swept to one side, neat rounded ears",
   "faces": [
-   "a pleasant, closed-mouth smile",
-   "eyes curved shut, sweetly pleased",
-   "the same smile, eyes cold",
-   "smile frozen, one ear twitching"
-  ]
+   "pleasant, unreadable gold eyes",
+   "a closed-mouth, velvety smile",
+   "still smiling, eyes gone cold",
+   "whiskers lifted, smile slipping"
+  ],
+  "ears": ""
  },
  {
   "id": "weapon-and-shield-1",

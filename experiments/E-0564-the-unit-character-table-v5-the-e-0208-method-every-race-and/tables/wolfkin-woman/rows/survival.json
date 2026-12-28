@@ -4,9 +4,9 @@
   "group": "survival",
   "job": "Survival (work skill)",
   "id": "survival-1",
-  "name": "Wolfkin truffle forager",
+  "name": "Wolfkin treasure hunter",
   "archetypeFamily": "onee-san",
-  "twist": "A comfortable, capable wolfkin who finds the best truffles and cooks half of them for her friends.",
+  "twist": "A capable, teasing wolfkin treasure hunter who sniffs out buried gold like truffles and packs lunch for the whole expedition.",
   "personality": "warm, teasing, capable, generous",
   "expression": "a warm, knowing smile with laughing eyes",
   "face": "light tan skin, a soft oval adult face with full cheeks, a rounded nose and full lips; laughing brown eyes under thick soft brows; long toffee-brown hair in a thick fishtail braid with loose strands at the temples; upright toffee wolf ears with cream inner fur",
@@ -15,25 +15,25 @@
   "mark": "",
   "heightCm": 174,
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted belted tunic dress",
-  "clothes": "a close-fitting acorn-brown suede tunic dress to the knee with long sleeves and a pine-green laced collar, a wide brown leather belt with a small pouch, a cranberry wool neckerchief, thick pine-green knitted stockings and sturdy brown ankle boots; only her face and hands are bare",
+  "clothingSubtype": "laced leather waistcoat and tight breeches, explorer",
+  "clothes": "a snug cream linen shirt with sleeves rolled to the elbow, buttoned to the collar under a close-fitting cranberry leather waistcoat laced at the front, tight fawn riding breeches that follow her hips, a wide tool belt with brush, small pick and rolled map, a cranberry kerchief tied over her hair behind the wolf ears, tall brown lace-up boots",
   "palette": [
-   [
-    "acorn",
-    "#9a6a3c"
-   ],
-   [
-    "pine",
-    "#2f5a44"
-   ],
    [
     "cranberry",
     "#a32a3e"
+   ],
+   [
+    "fawn",
+    "#c79a63"
+   ],
+   [
+    "cream linen",
+    "#f3e8cf"
    ]
   ],
-  "kit": "a short narrow-bladed truffle spade with a wooden handle and a round wicker foraging basket of dark truffles",
-  "variant": "truffle spade",
-  "work": "Survival: finds truffles and wild roots in the woods for the camp's stores"
+  "kit": "a short narrow-bladed digging spade with a wooden handle, and a lidded wicker basket holding bread, cheese and a jewelled gold goblet",
+  "variant": "digging spade, expedition basket",
+  "work": "Survival: leads foraging trips and digs up truffles and wild roots for the camp's stores"
  },
  {
   "kind": "merc",

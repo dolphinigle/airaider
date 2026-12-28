@@ -191,22 +191,23 @@
  },
  {
   "id": "two-handed-graceful-2",
-  "plan": "a lazy sabre turn sweeping up water",
-  "kind": "movement",
-  "shape": "turn",
-  "low": false,
+  "plan": "Napping on her cloud while the sabre works",
+  "kind": "attitude",
+  "shape": "lie",
+  "low": true,
   "eyes": "viewer",
-  "pose": "She whirls lazily with her giant sabre skimming up a ribbon of water, half-smiling sleepily, her face turned to the viewer, eyes on the viewer",
-  "place": "On a soft, misty morning, in flooded rice terraces on a green hillside.",
-  "out": "a loose pond-green cotton robe with lilac-grey ripples, worn open over a snug dusty-orange wrapped band top, bare midriff, baggy lilac-grey trousers, knotted orange sash, straw sandals",
-  "kit": "a giant curved sabre with a long orange-wrapped grip",
-  "look": "warm olive-green skin, long loose tousled brown waves past the shoulders, parted off-centre, half-closed gold eyes, full cheeks, short blunt tusks, copper hoops",
+  "pose": "She sprawls on her little cloud, cheek on her hand, while her giant sabre chases off wyverns, smiling sleepily at the viewer.",
+  "place": "On a bright, breezy afternoon, high above green rice terraces.",
+  "out": "loose white cotton robes with very wide sleeves and pond-green cloud hems slipping from one shoulder, a snug dusky-orange wrapped band top, baggy white trousers gathered at the ankles, a thick orange cord, large jade beads",
+  "kit": "a giant flying curved sabre, a small plump white cloud",
+  "look": "warm olive-green skin, long loose tousled brown waves parted off-centre, half-closed gold eyes, short blunt tusks, pointed ears with small copper hoops",
   "faces": [
-   "sleepy half-smile, heavy lids",
-   "slow, cosy grin, eyes shut",
-   "heavy lids, sharp glare, mouth flat",
-   "both eyes finally open"
-  ]
+   "heavy lids, half asleep",
+   "a slow, contented tusky smile",
+   "a grumpy, just-woken pout",
+   "one gold eye popping open"
+  ],
+  "ears": ""
  },
  {
   "id": "unarmed-3",

@@ -212,22 +212,23 @@
  },
  {
   "id": "two-handed-heavy-1",
-  "plan": "ripping a shield away with her axe's beard",
+  "plan": "One great axe sweep leaves a wall of frost",
   "kind": "movement",
-  "shape": "haul or carry",
+  "shape": "side swing",
   "low": false,
   "eyes": "viewer",
-  "pose": "She hooks her great axe over an enemy's shield and wrenches him off balance, her calm, unblinking face turned to the viewer.",
-  "place": "On a white winter noon, in light snow, on a frozen lake ringed by firs.",
-  "out": "a calf-length ash-grey wool greatcoat closed to the neck, long sleeves, ice-teal facings, white fur collar and cuffs, two crossed black belts, a short grey fur cap, fitted black breeches, black gauntlets, tall black boots",
-  "kit": "a broad bearded great axe with a black-iron head",
-  "look": "fair wind-pinked skin, long straight platinum-blonde hair in a low tail, side-swept fringe, ice-blue eyes, upright pale silver-grey wolf ears",
+  "pose": "She sweeps her great axe in a wide arc that throws up jagged frost, her calm face turned to the viewer, eyes on the viewer.",
+  "place": "In a blue winter twilight, in blowing snow, in a dark forest of tall frozen pines.",
+  "out": "a calf-length ash-grey wool greatcoat, double-breasted and closed to the neck, thick white fur collar, long sleeves under blackened steel shoulder and arm plates with frost-blue runes, a black steel gorget, broad black belt, black breeches, tall black boots",
+  "kit": "a broad bearded great axe with frost-blue glowing runes",
+  "look": "long straight platinum-blonde hair in a low tail, side-swept fringe, upright pale silver-grey wolf ears, fair wind-pinked skin, clear ice-blue eyes",
   "faces": [
-   "frost-nipped nose, eyes front, chin square",
-   "one long, relieved, misting breath",
-   "head lowered, eyes up, ears forward",
-   "eyes cut sideways, lips just apart"
-  ]
+   "a level, unblinking gaze",
+   "a barely curved mouth, softer eyes",
+   "an icy stare, ears flat back",
+   "one slow blink, ears pricked high"
+  ],
+  "ears": ""
  },
  {
   "id": "weapon-and-shield-2",

@@ -229,22 +229,23 @@
  },
  {
   "id": "weapon-and-shield-3",
-  "plan": "Sledding downhill into battle on her own shield",
+  "plan": "Axe rings on shield, every rune ignites, she charges",
   "kind": "movement",
-  "shape": "kneel or crouch",
-  "low": true,
+  "shape": "walk",
+  "low": false,
   "eyes": "viewer",
-  "pose": "She crouches on her round shield as it races down the snow like a sled, axe held out wide, whooping at the viewer.",
-  "place": "On a bright, frosty morning, on a steep snowy hill above a raiders' palisade.",
-  "out": "a sleeveless wildfire-orange hide one-piece laced shut in front with blue cord, a wolf-grey fur cape over one shoulder, a broad woad-blue belt, grey fur leggings gartered at mid-thigh, flat leather shoes",
-  "kit": "a one-handed bearded axe and a round blue-and-orange painted shield",
-  "look": "ruddy, freckled skin, square jaw, flame-red hair in one thick crown-to-back braid with shaved sides, fierce pale-blue eyes, blue knotwork tattoo over one bare shoulder and arm",
+  "pose": "She charges at full run, crashing her axe against her shield as fiery runes flare, grinning wildly at the viewer.",
+  "place": "At snowy dusk, on a black pebble beach, torch-bearing warriors far behind.",
+  "out": "a sleeveless woad-blue hide one-piece laced shut down the front and cut high at the hips, one heavy rune-cut iron shoulder plate, a broad iron-buckled belt, iron forearm guards, iron shin plates, grey fur boots",
+  "kit": "a bearded axe, a round woad-blue shield, flaring orange runes",
+  "look": "ruddy freckled skin, flame-red crown braid down her back, sides shaved close, pale-blue eyes, blue knotwork tattoo over one shoulder, orange runes along both arms",
   "faces": [
-   "an itching-to-go grin",
-   "a huge, roaring laugh",
-   "bared teeth, blazing eyes",
-   "jaw dropped, then thrilled"
-  ]
+   "restless, blazing eyes",
+   "a huge, toothy war grin",
+   "red-faced, roaring fury",
+   "freckled cheeks flushed, mouth agape"
+  ],
+  "ears": ""
  },
  {
   "id": "animal-handling-3",

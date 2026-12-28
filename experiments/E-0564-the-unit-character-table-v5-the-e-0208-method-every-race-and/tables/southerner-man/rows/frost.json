@@ -124,9 +124,9 @@
   "group": "frost",
   "job": "Frost (Magic fighting style)",
   "id": "frost-4",
-  "name": "Indian snow-crystal scholar",
+  "name": "Indian serpent-tongue blue mage",
   "archetypeFamily": "genius scientist",
-  "twist": "A dreamy Indian mountain scholar who speaks softly of snow as a living language.",
+  "twist": "A dreamy Indian blue mage who studies monster spells as a language and softly answers an ice serpent in its own breath.",
   "personality": "brilliant, dreamy, gentle, absent-minded",
   "expression": "distant, softly fascinated",
   "face": "an Indian face with fair skin, long black hair in a messy bun and a thin beard, distracted grey-brown eyes under fine arched brows, a long straight nose and hollow cheeks",
@@ -136,25 +136,25 @@
   "heightCm": 175,
   "bulge": "none",
   "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "layered scholar's robe",
-  "clothes": "long pashmina-lavender wool robe to the ankles, layered glacier-green shawls with saffron edging, fingerless lavender wool gloves, soft felt boots",
+  "clothingSubtype": "long buttoned scholar's coat with a shawl",
+  "clothes": "a long, narrow indigo wool scholar's coat buttoned from high collar to waist and falling to the ankles, embroidered along the front with rows of silver-blue serpent scales; a glacier-blue pashmina shawl with saffron edging looped over one shoulder; fingerless indigo gloves, a shed serpent skin tied as a belt and soft felt boots",
   "palette": [
    [
-    "pashmina lavender",
-    "#c4b2dd"
+    "deep indigo",
+    "#2e2f6e"
    ],
    [
-    "glacier green",
-    "#79b8a8"
+    "glacier blue",
+    "#a5d8ea"
    ],
    [
-    "saffron stamen",
-    "#d9571e"
+    "saffron",
+    "#e0701c"
    ]
   ],
-  "kit": "precise snow-crystal lattices and a leather-bound notebook of ink sketches",
-  "variant": "crystal lattices",
-  "work": "Lore: curator of the archive's maps and specimens",
+  "kit": "a slim, translucent ice serpent companion, a curling plume of frost breath, and a leather-bound notebook of ink monster sketches",
+  "variant": "ice serpent's breath",
+  "work": "Lore: curator of the archive's monster drawings, shed skins and specimens",
   "heritage": "indian",
   "skin": "fair",
   "dress": "southern"

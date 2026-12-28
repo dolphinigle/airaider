@@ -82,9 +82,9 @@
   "group": "weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style)",
   "id": "weapon-and-shield-3",
-  "name": "Nordic bearded-axe shieldmaiden",
+  "name": "Nordic flaring-rune shieldmaiden",
   "archetypeFamily": "hot-blooded",
-  "twist": "A blazing-hearted Nordic shieldmaiden who beats axe on shield and runs gladly at the enemy.",
+  "twist": "A blazing-hearted Nordic rune knight who beats axe on shield until every rune along her arms flares, then charges first.",
   "personality": "fiery, fearless, loud, generous",
   "expression": "fierce open grin, blazing eyes",
   "face": "a Nordic face with ruddy, freckled skin, sharp high cheekbones, a strong straight nose and a square jaw; fierce pale-blue eyes under red brows; flame-red hair in one thick braid along the crown and down her back, the sides shaved close",
@@ -93,24 +93,24 @@
   "mark": "tattoo: blue knotwork winding over her bare shoulder and arm",
   "heightCm": 174,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "high-cut hide one-piece with a fur shoulder cape",
-  "clothes": "a thick wolf-grey fur cape over one shoulder only, its strap crossing to the hip, the other shoulder and arm bare, over a sleeveless wildfire-orange hide one-piece cut high at the hips and laced down the front with woad-blue cord, a broad woad-blue belt with a square iron buckle, and close grey wolf-fur leggings gartered at mid-thigh over flat leather shoes; upper thighs and hips bare",
+  "clothingSubtype": "high-cut hide one-piece with an iron rune shoulder plate",
+  "clothes": "a sleeveless woad-blue hide one-piece cut high at the hips and laced down the front, one heavy iron shoulder plate cut with fiery runes and strapped across to the hip, the tattooed shoulder bare, wildfire-orange runes glowing along both arms down to rune-cut iron forearm guards, a broad belt with a square iron buckle, iron shin plates over grey fur boots; thighs and hips bare",
   "palette": [
    [
-    "wildfire",
-    "#f0531c"
+    "wildfire rune",
+    "#ff6a1f"
    ],
    [
     "woad",
-    "#1f5fae"
+    "#1f4f8e"
    ],
    [
-    "wolf grey",
-    "#9b9c98"
+    "iron grey",
+    "#7d8087"
    ]
   ],
-  "kit": "a one-handed bearded axe with an ash haft and a round wooden shield painted in woad-blue and orange quarters with an iron boss",
-  "variant": "bearded axe, round shield",
+  "kit": "a one-handed bearded axe and a round woad-blue shield with an iron rim, both ringed with flaring orange runes",
+  "variant": "rune-lit bearded axe, round shield",
   "work": "athletics: chops and stacks the firewood in the Work Yard",
   "heritage": "nordic",
   "skin": "ruddy",
@@ -121,35 +121,35 @@
   "group": "weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style)",
   "id": "weapon-and-shield-4",
-  "name": "Slavic sabre-and-buckler sergeant",
+  "name": "Slavic last-of-her-order paladin",
   "archetypeFamily": "haunted veteran",
-  "twist": "A weathered Slavic sergeant whose sabre and buckler still guard comrades she cannot forget.",
-  "personality": "weary, watchful, dutiful, quietly kind",
-  "expression": "tired, steady look, a faint sad smile",
+  "twist": "A weathered Slavic fallen paladin who fled one battle, lost her whole order and wears their broken sun discs on her armour.",
+  "personality": "weary, guilty, dutiful, quietly kind",
+  "expression": "a tired, steady look with a faint sad smile",
   "face": "a Slavic face, mature and handsome, with pale skin, broad cheekbones, a high-bridged nose, full lips and fine lines at the eyes; the right eye deep blue, the left clouded white; long chestnut hair streaked with grey, loosely tied back with strands falling at the temples",
   "body": "voluptuous",
   "bodyText": "a very full bust, wide hips and soft strong thighs, solid soldier's shoulders, pale skin",
   "mark": "eye: left eye clouded white",
   "heightCm": 179,
-  "clothingFamily": "military",
-  "clothingSubtype": "infantry campaign coat",
-  "clothes": "a worn umber knee-length campaign coat, fitted at the waist, with neatly mended sleeves, faded-rose cuffs and dull brass buttons, its collar open over a cream shirt unbuttoned at the throat, two crossed leather sword belts, tarnish-green wool breeches and scuffed tall boots",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "verdigris lamellar hung with broken sun discs",
+  "clothes": "a waist-length lamellar cuirass of old gilded plates gone green with verdigris, broken sun discs of different sizes strung in rows across the chest and over one shoulder, worn over a knee-length umber wool coat split at the sides, with neatly mended sleeves and faded-rose cuffs, a faded-rose scarf at the throat, dark umber breeches and scuffed tall boots",
   "palette": [
    [
     "worn umber",
-    "#6f5135"
+    "#5f4a38"
+   ],
+   [
+    "verdigris",
+    "#6f9a8a"
    ],
    [
     "faded rose",
     "#c99a9a"
-   ],
-   [
-    "tarnish green",
-    "#7f8f6a"
    ]
   ],
-  "kit": "a curved cavalry sabre with a tarnished brass guard and a small round steel buckler",
-  "variant": "cavalry sabre, buckler",
+  "kit": "a curved cavalry sabre with a tarnished gold guard and a small round buckler bossed with a dim sun",
+  "variant": "cavalry sabre, sun-bossed buckler",
   "work": "intimidation: trains new fighters in the Training Pit",
   "heritage": "slavic",
   "skin": "fair",

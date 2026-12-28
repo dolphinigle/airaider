@@ -230,22 +230,23 @@
  },
  {
   "id": "weapon-and-shield-4",
-  "plan": "Sabre salute to the comrades she lost",
-  "kind": "attitude",
-  "shape": "power stance",
+  "plan": "This time she stays, alone on the burning bridge",
+  "kind": "movement",
+  "shape": "side swing",
   "low": false,
   "eyes": "viewer",
-  "pose": "She stands straight with her sabre raised before her face in salute, buckler at her side, her tired, steady eyes on the viewer.",
-  "place": "At misty daybreak, among old stone cairns topped with rusty helmets on a moor.",
-  "out": "a worn umber knee-length campaign coat with long mended sleeves, faded-rose cuffs and brass buttons, a cream shirt open at the throat, crossed leather sword belts, tarnish-green wool breeches, scuffed tall boots",
-  "kit": "a curved cavalry sabre and a small round steel buckler",
-  "look": "pale skin, fine lines at the eyes, long chestnut hair streaked grey, loosely tied back, right eye deep blue, left eye clouded white",
+  "pose": "She slashes her curved sabre wide through a hail of arrows, buckler raised, smiling faintly and sadly, her tired eyes on the viewer.",
+  "place": "On a frosty grey morning, on a burning log bridge over an icy river.",
+  "out": "a waist-length closed cuirass of old gilded plates gone green, shut over chest and belly, hung with rows of broken sun discs, over a knee-length umber wool coat with long sleeves and faded-rose cuffs, a faded-rose scarf, dark umber breeches, scuffed tall boots",
+  "kit": "a curved sabre with tarnished gold guard, a small sun-bossed buckler",
+  "look": "long chestnut hair streaked with grey, loosely tied back, strands at the temples; pale skin; right eye deep blue, left eye clouded white",
   "faces": [
-   "eyes counting heads, mouth slightly slanted",
-   "looking down, chuckling at old memory",
-   "voice low, chin forward, eyes wet",
-   "half turned, brows lifted in hope"
-  ]
+   "a tired, steady look",
+   "a faint smile, eyes still sad",
+   "jaw set, clouded eye narrowed",
+   "pale, lips parted, remembering"
+  ],
+  "ears": ""
  },
  {
   "id": "animal-handling-4",

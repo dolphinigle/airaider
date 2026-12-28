@@ -1,0 +1,604 @@
+{
+"westerner-man/two-handed-graceful-3": {
+"kind": "merc",
+"job": "Two-handed graceful (Melee fighting style)",
+"id": "two-handed-graceful-3",
+"name": "European gentleman reaper",
+"archetypeFamily": "gentleman",
+"twist": "A courtly old European reaper who lifts his black hood, offers his arm and lights each soul's way with a pale lantern.",
+"personality": "courteous, composed, patient, kind",
+"expression": "polite, knowing smile with steady eyes",
+"face": "a mature European face with fair skin, a long aristocratic nose, lean cheeks and fine lines beside the eyes; sharp hazel eyes under dark grey brows; silver-grey hair combed neatly back, a closely trimmed silver beard and moustache",
+"body": "mature",
+"bodyText": "fit mature build, upright and trim, firm chest, squared shoulders, lean strong arms, fair skin",
+"mark": "",
+"heightCm": 180,
+"bulge": "none",
+"clothingFamily": "non-revealing, plain",
+"clothingSubtype": "hooded mantle over a formal tailcoat",
+"clothes": "a long black wool mantle with a deep hood lined in old-rose silk, worn back far enough to show his face, over a tailored charcoal tailcoat with ivory buttons, a fitted ivory waistcoat and a high ivory neckcloth; slim charcoal breeches, ivory gloves and tall polished black boots",
+"palette": [
+[
+"mourning black",
+"#1b1a1f"
+],
+[
+"ivory",
+"#f3ecd9"
+],
+[
+"old rose",
+"#c98a98"
+]
+],
+"kit": "a great scythe with a long polished steel blade and an ivory-inlaid black shaft, and a small silver lantern with a pale white flame",
+"variant": "gentleman's great scythe",
+"work": "lore: scribe who writes the names and life stories of the departed into the library's great books",
+"heritage": "european",
+"skin": "fair",
+"dress": "western"
+},
+"southerner-woman/two-handed-graceful-2": {
+"kind": "merc",
+"job": "Two-handed graceful (Melee fighting style)",
+"id": "two-handed-graceful-2",
+"name": "Island lovestruck reaper",
+"archetypeFamily": "yandere",
+"twist": "A devoted Island reaper who fell in love with a living soldier and swings her scythe at anything that might take him first.",
+"personality": "devoted, gentle, intense, jealous, watchful",
+"expression": "a sweet soft smile with a fixed, too-intent gaze",
+"face": "a Polynesian islander face, fair skin with a warm undertone, wide high cheekbones, a soft rounded nose, full rosy lips, large dark doe eyes under straight brows, long straight glossy black hair falling to the waist with heavy blunt bangs, a small pearl stud in each ear",
+"body": "curvy",
+"bodyText": "an hourglass figure, a full bust, a clear waist, round hips; fair warm-toned bare midriff and lower legs",
+"mark": "",
+"heightCm": 166,
+"clothingFamily": "revealing",
+"clothingSubtype": "hooded cropped jeogori over a bare midriff with a slit skirt",
+"clothes": "a cropped black wrapped top of fine bark cloth with long loose sleeves and a soft black hood resting over her hair, tied at the bust with a long orchid ribbon over a fitted orchid band; bare midriff; a long deep-wine wrapped island skirt printed with darker fern leaves, low on the hips and slit to mid-thigh over fitted black shorts; a string of small white shells round one ankle, bare feet",
+"palette": [
+[
+"raven black",
+"#211a26"
+],
+[
+"deep wine",
+"#6b1836"
+],
+[
+"orchid",
+"#cf8fe0"
+]
+],
+"kit": "a great scythe with a slim crescent blade, a lacquered wine shaft and orchid ribbons, and a round lantern with a pale lilac flame",
+"variant": "ribboned crescent scythe",
+"work": "Tailoring: sews and mends clothes and silks at the loom house",
+"heritage": "beach",
+"skin": "fair",
+"dress": "eastern"
+},
+"easterner-woman/polearm-2": {
+"kind": "merc",
+"job": "Polearm (Melee fighting style)",
+"id": "polearm-2",
+"name": "Japanese lullaby reaper",
+"archetypeFamily": "sweetheart",
+"twist": "A graceful Japanese reaper in a black hood who carries lost travellers' souls home by lantern light and hums them lullabies.",
+"personality": "gentle, devoted, graceful, steadfast",
+"expression": "a soft, closed-lipped smile with a steady gaze",
+"face": "a Japanese face with fair skin, a smooth oval shape, a slim high-bridged nose and small soft lips; soft dark almond eyes with long lashes under fine arched brows; glossy black hair, long and straight, parted in the centre and tied low with a white ribbon",
+"body": "slender",
+"bodyText": "tall and willowy with long legs, a narrow waist, a graceful neck and light muscle, fair skin on slim forearms",
+"mark": "",
+"heightCm": 164,
+"clothingFamily": "non-revealing, plain",
+"clothingSubtype": "hooded kimono and hakama",
+"clothes": "a black silk travelling hood draped softly over her hair and shoulders, a mist-grey kimono with a neatly crossed white collar and small white spider lilies at the sleeve hems, tucked into long pleated blue-black hakama with a flat apricot waist sash; white split-toed socks and straw sandals; covered and loose, only her face and hands showing",
+"palette": [
+[
+"night black",
+"#1d2230"
+],
+[
+"mist grey",
+"#cdd3dc"
+],
+[
+"pale apricot",
+"#ffc48f"
+]
+],
+"kit": "a long-shafted scythe with a slender curved blade and black lacquered shaft, and a white paper lantern with a pale apricot glow",
+"variant": "long-shafted lacquered scythe",
+"work": "tailoring: sews and mends the company's kimono, shirts and bedding by needle",
+"heritage": "japanese",
+"skin": "fair",
+"dress": "eastern"
+},
+"easterner-man/two-handed-graceful-3": {
+"kind": "merc",
+"job": "Two-handed graceful (Melee fighting style)",
+"id": "two-handed-graceful-3",
+"name": "Chinese flying-sabre immortal",
+"archetypeFamily": "bishop cynic",
+"twist": "A mocking Chinese sword immortal in white robes who sneers at mortal heroes and sends his flying sabre to save them.",
+"personality": "sardonic, sharp-tongued, proud, secretly caring",
+"expression": "a crooked sneer with one brow raised",
+"face": "a Chinese face, fair skin, a long angular face with sharp cheekbones, a high-bridged nose and a pointed chin, narrow sardonic brown eyes under thin slanted brows, thin lips, loose shoulder-length black hair half tied at the back with long strands framing the jaw, clean-shaven",
+"body": "lean",
+"bodyText": "lean, wiry build with tight defined muscle, fair skin, sinewy arms, a trim waist and long legs",
+"mark": "",
+"heightCm": 177,
+"bulge": "none",
+"clothingFamily": "non-revealing, plain",
+"clothingSubtype": "layered immortal's hanfu",
+"clothes": "flowing snow-white hanfu robes in three crisp layers, closed high at the throat, the wide sleeves and trailing hem fading into ink-black like brushwork; a broad smoke-plum sash wound tightly around the trim waist with a white jade ring at the hip; a small silver hairpiece holding the half-tied hair, slim white trousers and black cloth boots",
+"palette": [
+[
+"snow white",
+"#f7f8fb"
+],
+[
+"ink black",
+"#20222b"
+],
+[
+"smoke plum",
+"#7a4f86"
+]
+],
+"kit": "a willow-leaf sabre with a broad curved blade and a very long plum-corded grip, floating by itself in a thin trail of white light",
+"variant": "flying willow sabre",
+"work": "Lore: a curator who sorts, checks and repairs the old sword manuals in the library",
+"heritage": "chinese",
+"skin": "fair",
+"dress": "eastern"
+},
+"elf-man/two-handed-graceful-1": {
+"kind": "merc",
+"job": "Two-handed graceful (Melee fighting style)",
+"id": "two-handed-graceful-1",
+"name": "Elf one-stroke sword immortal",
+"archetypeFamily": "aesthete",
+"twist": "A refined elf sword immortal who spent three centuries perfecting one stroke and now lets his pearl-hilted sword dance it alone.",
+"personality": "refined, dreamy, gracious, exacting about beauty",
+"expression": "a soft, admiring half-smile under lowered lashes",
+"face": "fair, smooth skin with a cool rosy tint; pointed ears with small pearl drops; pearl-white hair, long, loose and flowing past the waist; rose-violet eyes with long pale lashes; a fine straight nose, high cheekbones and a full lower lip; an ageless adult face",
+"body": "slender",
+"bodyText": "tall and willowy, fair skin, long graceful limbs, a narrow waist, light muscle over a smooth chest and flat stomach",
+"mark": "",
+"heightCm": 184,
+"bulge": "none",
+"clothingFamily": "revealing",
+"clothingSubtype": "open chest, flowing immortal's silk robes",
+"clothes": "a floor-length pearl-white silk robe with wide drifting sleeves, open in front from collar to hem over his bare chest and stomach and lined in deep sea-jade; a sheer moon-lilac outer robe slipping from both shoulders; looped pearl cords around the narrow waist, fitted high-waisted white trousers and sea-jade slippers",
+"palette": [
+[
+"pearl white",
+"#f6f1e8"
+],
+[
+"deep sea jade",
+"#2f7f74"
+],
+[
+"moon lilac",
+"#b8abdc"
+]
+],
+"kit": "a slim curved elven greatblade with a long pearl-inlaid hilt and a sea-jade tassel, hovering and turning in the air by itself",
+"variant": "flying pearl-hilted greatblade",
+"work": "Artistry: plays the harp and dances slow court dances for the evening audience"
+},
+"easterner-woman/two-handed-graceful-2": {
+"kind": "merc",
+"job": "Two-handed graceful (Melee fighting style)",
+"id": "two-handed-graceful-2",
+"name": "Korean heavenly sword-dance immortal",
+"archetypeFamily": "idol / diva",
+"twist": "A radiant Korean sword immortal who came down from heaven for the music and dances in white silk beside her flying sword.",
+"personality": "radiant, gracious, expressive, proud of her art",
+"expression": "a dazzling open smile with bright eyes",
+"face": "a Korean face, adult and glamorous, fair skin with a rosy glow, a soft heart shape with high rounded cheeks, large bright hazel eyes with a gentle double lid, softly arched brows, a small straight nose and full rose-tinted lips; rose-brown hair in long bouncing curls, half pinned up with silver leaves",
+"body": "curvy",
+"bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth fair shoulders and graceful dancer's arms",
+"mark": "",
+"heightCm": 162,
+"clothingFamily": "revealing",
+"clothingSubtype": "bare-shouldered heavenly dance robes",
+"clothes": "a white silk dance gown with a firm bodice embroidered with silver leaves, shoulders and collarbones bare, a coral sash tied high at the waist, a skirt of light floating panels split to mid-thigh over an opaque white underskirt, long loose white sleeves fastened at the upper arms, a weightless sky-blue silk scarf drifting behind her and white ankle-laced shoes",
+"palette": [
+[
+"cloud white",
+"#fcfcff"
+],
+[
+"sunrise coral",
+"#ff7f66"
+],
+[
+"sky blue",
+"#7cc4f2"
+]
+],
+"kit": "a slender, straight two-handed sword with a silver leaf-shaped guard and long coral ribbons, flying by itself beside her",
+"variant": "flying ribboned sword",
+"work": "artistry: performs sword dances for the evening crowd on the tavern stage",
+"heritage": "korean",
+"skin": "fair",
+"dress": "elven"
+},
+"orc-woman/two-handed-graceful-2": {
+"kind": "merc",
+"job": "Two-handed graceful (Melee fighting style)",
+"id": "two-handed-graceful-2",
+"name": "Orc cloud-napping sword immortal",
+"archetypeFamily": "lazy / laid-back",
+"twist": "An unhurried orc sword immortal who naps in flowing white robes on a cloud while her enormous sabre flies out to fight.",
+"personality": "relaxed, unhurried, good-natured, confident",
+"expression": "sleepy half-smile, heavy-lidded eyes",
+"face": "a soft, round adult orc face with warm olive-green skin, full cheeks, a broad soft nose and full lips; short blunt tusks; pointed ears with small copper hoops; half-closed gold eyes under relaxed, thick brows; long, loose brown waves, a little tousled, parted off-centre and falling past the shoulders",
+"body": "voluptuous",
+"bodyText": "a tall, generous figure with a very full bust, a soft waist, wide hips and soft strong thighs, rounded powerful shoulders, warm olive-green skin",
+"mark": "",
+"heightCm": 178,
+"clothingFamily": "revealing",
+"clothingSubtype": "open immortal's robes over a band top",
+"clothes": "loose, flowing white cotton robes with very wide sleeves and pond-green cloud swirls along the hems, worn open and slipping from one shoulder over a snug dusky-orange wrapped band top that leaves the midriff bare; baggy white trousers gathered at the ankles, a thick knotted orange cord at the hips, a string of large green jade beads and bare feet",
+"palette": [
+[
+"soft white",
+"#f4f1e6"
+],
+[
+"dusky orange",
+"#d9762f"
+],
+[
+"pond green",
+"#5f9a78"
+]
+],
+"kit": "a giant curved sabre with a broad sweeping blade and orange-wrapped grip that flies by itself, and a small, plump white cloud",
+"variant": "giant flying sabre",
+"work": "nature: tends the water gardens and rice beds on the farm"
+},
+"northerner-man/elemental-4": {
+"kind": "merc",
+"job": "Elemental (Magic fighting style)",
+"id": "elemental-4",
+"name": "Slavic monster-nursing blue mage",
+"archetypeFamily": "daddy",
+"twist": "A fatherly Slavic blue mage who nurses sick monsters back to health and is taught their breath, bubbles and roars in thanks.",
+"personality": "protective, warm, steady, a little bossy",
+"expression": "a fond, reassuring smile with crinkled eyes",
+"face": "a Slavic face with ruddy skin, broad high cheekbones, a strong rounded nose and laugh lines; thick grey-brown hair swept back, a broad full beard greying at the chin, heavy brows, warm hazel-green eyes",
+"body": "bear",
+"bodyText": "big heavy-set build with a wide chest, thick arms and a solid belly, ruddy skin under thick grey-brown chest and body hair",
+"mark": "",
+"heightCm": 189,
+"bulge": "none",
+"clothingFamily": "non-revealing, plain",
+"clothingSubtype": "embroidered wool kaftan with a fur collar",
+"clothes": "a long, roomy cobalt-blue wool kaftan closed with carved horn toggles, its cuffs and hem banded in oatmeal embroidery of toads, serpents and drakes; a thick collar of shaggy oatmeal fur; a broad copper-brown hide apron-belt with deep pockets full of salve jars and herbs; blue wool trousers and heavy brown felt boots",
+"palette": [
+[
+"cobalt blue",
+"#2b4fae"
+],
+[
+"oatmeal",
+"#e6d6b4"
+],
+[
+"copper brown",
+"#9a5a30"
+]
+],
+"kit": "a plump, blue-spotted toad companion, big shining water bubbles, and a swirl of drake's fire breath and storm wind",
+"variant": "toad bubbles and drake breath",
+"work": "Nature: grows healing herbs and shelters the seedlings from frost on the farm",
+"heritage": "slavic",
+"skin": "fair, ruddy",
+"dress": "northern",
+"bodyHair": "standard"
+},
+"southerner-man/frost-4": {
+"kind": "merc",
+"job": "Frost (Magic fighting style)",
+"id": "frost-4",
+"name": "Indian serpent-tongue blue mage",
+"archetypeFamily": "genius scientist",
+"twist": "A dreamy Indian blue mage who studies monster spells as a language and softly answers an ice serpent in its own breath.",
+"personality": "brilliant, dreamy, gentle, absent-minded",
+"expression": "distant, softly fascinated",
+"face": "an Indian face with fair skin, long black hair in a messy bun and a thin beard, distracted grey-brown eyes under fine arched brows, a long straight nose and hollow cheeks",
+"body": "lean",
+"bodyText": "lean and long-limbed, wiry fair forearms",
+"mark": "",
+"heightCm": 175,
+"bulge": "none",
+"clothingFamily": "non-revealing, plain",
+"clothingSubtype": "long buttoned scholar's coat with a shawl",
+"clothes": "a long, narrow indigo wool scholar's coat buttoned from high collar to waist and falling to the ankles, embroidered along the front with rows of silver-blue serpent scales; a glacier-blue pashmina shawl with saffron edging looped over one shoulder; fingerless indigo gloves, a shed serpent skin tied as a belt and soft felt boots",
+"palette": [
+[
+"deep indigo",
+"#2e2f6e"
+],
+[
+"glacier blue",
+"#a5d8ea"
+],
+[
+"saffron",
+"#e0701c"
+]
+],
+"kit": "a slim, translucent ice serpent companion, a curling plume of frost breath, and a leather-bound notebook of ink monster sketches",
+"variant": "ice serpent's breath",
+"work": "Lore: curator of the archive's monster drawings, shed skins and specimens",
+"heritage": "indian",
+"skin": "fair",
+"dress": "southern"
+},
+"dragonkin-woman/dark-4": {
+"kind": "merc",
+"job": "Dark (Magic fighting style)",
+"id": "dark-4",
+"name": "Dragonkin toad-bubble blue mage",
+"archetypeFamily": "airhead",
+"twist": "A scatterbrained dragonkin blue mage who learned bubbles from a swamp toad and keeps forgetting which monster taught her the rest.",
+"personality": "cheerful, scatterbrained, friendly, trusting",
+"expression": "a bright, open-mouthed smile with a dreamy gaze",
+"face": "a pretty, soft-featured adult face with fair skin, rosy cheeks, a small upturned nose and glossy full lips; large, long-lashed yellow eyes with star-like glints; long, loose, bouncy midnight-blue curls with a side-swept fringe; smooth pale-cream horns curved like two crescent moons; dangling star earrings",
+"body": "curvy",
+"bodyText": "a grown woman's hourglass figure with a full bust, a clear waist, round hips and shapely legs; fair skin, a faint pink dusting of scales on one shoulder, a thick dusky-pink dragon tail covered in small glossy scales",
+"mark": "",
+"heightCm": 169,
+"clothingFamily": "skintight",
+"clothingSubtype": "strapless beaded leotard with a short mage's cape",
+"clothes": "a strapless high-cut sapphire satin leotard with a boned bodice, sweetheart neckline and round pearl beads scattered over it like bubbles, fully opaque; a short toad-green shoulder cape with a big pink bow, a sheer sapphire train falling only behind from the waist, long pink gloves and pink heeled ankle boots; legs bare",
+"palette": [
+[
+"sapphire",
+"#1f63d6"
+],
+[
+"toad green",
+"#a6cf3f"
+],
+[
+"dusky pink",
+"#e58fb8"
+]
+],
+"kit": "a fat green swamp toad companion, a drift of round teal-black shadow bubbles, and a wobbling puff of dark serpent breath",
+"variant": "swamp-toad shadow bubbles",
+"work": "Artistry: performs bubble tricks and light dances for the company's evening shows"
+},
+"easterner-woman/elemental-3": {
+"kind": "merc",
+"job": "Elemental (Magic fighting style)",
+"id": "elemental-3",
+"name": "Korean drowsy blue mage",
+"archetypeFamily": "lazy / laid-back",
+"twist": "A contented Korean blue mage who naps among monsters, wakes up knowing their spells and prefers the sleepy ones.",
+"personality": "relaxed, contented, kind, unhurried",
+"expression": "sleepy, contented smile",
+"face": "a Korean face, light tan skin, a round-cheeked heart shape with a soft low-bridged nose and full lips; relaxed grey-brown eyes under heavy smooth lids and soft straight brows; ash-brown hair in long loose waves past the shoulders, a small bone bead tied into one lock",
+"body": "curvy",
+"bodyText": "an hourglass figure, a full bust, a clear waist, round hips, soft arms and a smooth light tan back",
+"mark": "",
+"heightCm": 160,
+"clothingFamily": "revealing",
+"clothingSubtype": "open-back wrap with a fur stole and long skirt",
+"clothes": "a loose powder-blue wool wrap top crossed over the front and tied at the neck and waist, the back open to the waist, with a big fluffy stole of cream monster fur slipping off her shoulders; a long slate-blue skirt sitting low under a braided hide belt hung with bone beads and shed horn tips; soft moss-green fur-topped boots",
+"palette": [
+[
+"powder blue",
+"#9cc6e8"
+],
+[
+"slate blue",
+"#4a6487"
+],
+[
+"warm cream",
+"#f7e6cb"
+]
+],
+"kit": "a round, fluffy horned monster the size of a cat, warm curls of sleep-mist breath, rain bubbles and small floating mossy stones",
+"variant": "sleepy monster spells",
+"work": "Nature: waters the seedbeds and tends the vegetable rows on the farm",
+"heritage": "korean",
+"skin": "light tan",
+"dress": "wolfkin"
+},
+"westerner-man/dual-wield-1": {
+"kind": "merc",
+"job": "Dual wield (Melee fighting style)",
+"id": "dual-wield-1",
+"name": "European blindfolded demon hunter",
+"archetypeFamily": "masked mystery",
+"twist": "A nameless European demon hunter who hides burnt-out eyes behind a blindfold and whose twin curved blades speak for him.",
+"personality": "silent, watchful, precise, secretive",
+"expression": "still and unreadable beneath the blindfold",
+"face": "a European face, pale fair skin, short feathery black hair falling in light wisps over the brow, his eyes always hidden behind a dark violet blindfold with faint silver light behind it, straight dark brows above it, a high narrow nose bridge, sharp cheekbones, a firm closed mouth",
+"body": "lean",
+"bodyText": "lean, wiry build with a narrow waist, defined shoulders and flat tight abs, pale fair skin",
+"mark": "",
+"heightCm": 177,
+"bulge": "none",
+"clothingFamily": "skintight",
+"clothingSubtype": "wrapped hunting garb with a blindfold",
+"clothes": "a deep violet cloth blindfold tied over his eyes, faint silver light showing through the weave; a high black cloth collar; black cloth bands wrapped close over chest and waist, arms bare to the elbow-high violet wraps, tight black leggings, a violet sash hung with two curled demon horns, soft black split-toed boots",
+"palette": [
+[
+"deep violet",
+"#4a2f7a"
+],
+[
+"lacquer black",
+"#18161c"
+],
+[
+"moon silver",
+"#c9cfdb"
+]
+],
+"kit": "a matched pair of slim, deeply curved short blades in dark steel with silver edges and black-corded grips",
+"variant": "twin crescent blades",
+"work": "tailoring: sews fine, nearly invisible seams at the needle bench by touch",
+"heritage": "european",
+"skin": "fair",
+"dress": "eastern"
+},
+"dragonkin-man/dual-wield-3": {
+"kind": "merc",
+"job": "Dual wield (Melee fighting style)",
+"id": "dual-wield-3",
+"name": "Dragonkin demon-blood hunter",
+"archetypeFamily": "heartless sellsword",
+"twist": "A cold dragonkin demon hunter who drank demon blood for strength and sells each horned trophy to pay for his cure.",
+"personality": "cold, professional, unsentimental, precise",
+"expression": "blank, cool stare, faintly bored",
+"face": "adult dragon face with glossy dark wine-red scales and a grey lower jaw, a lean, angular, viper-like wedge of a snout, sharp cheek ridges, slender, keen-edged dark dragon horns rising through slits in his hood, sabre-curved like his blades, smooth sides to his head, no ears, no head hair: smooth scales over his crown, a long pale diagonal slash scar from brow to jaw, empty pale yellow eyes with slit pupils",
+"body": "hunk",
+"bodyText": "sleek, hard hunk build with square shoulders, a tight waist and sharply cut abs, glossy dark wine-red scales, a grey chest and belly, a slim wine-red tail with a sickle-shaped tip",
+"mark": "face scar: long diagonal slash from brow to jaw",
+"heightCm": 182,
+"bulge": "none",
+"clothingFamily": "armored, heavy",
+"clothingSubtype": "trophy-hung brigandine",
+"clothes": "a close-fitted, sleeveless gunmetal-black brigandine with rows of brass rivets and a high collar, one shoulder capped with a horned demon skull; bare wine-red-scaled upper arms, scarred steel forearm plates, a slim black cloth hood, a broad belt hung with priced demon horns and glowing green vials, narrow black trousers and steel-capped boots",
+"palette": [
+[
+"soot black",
+"#26272b"
+],
+[
+"demon-blood green",
+"#7be03a"
+],
+[
+"old brass",
+"#b08a3c"
+]
+],
+"kit": "a pair of heavy, forward-curving war blades with notched dark steel edges and grips carved from demon horn",
+"variant": "twin horn-gripped curved blades",
+"work": "roguery: keeps wealthy guests company at the Salon as a cool, attentive courtier"
+},
+"wolfkin-woman/dual-wield-4": {
+"kind": "merc",
+"job": "Dual wield (Melee fighting style)",
+"id": "dual-wield-4",
+"name": "Wolfkin demon-sealed hunter",
+"archetypeFamily": "dandere",
+"twist": "A soft-spoken wolfkin demon hunter with a demon sealed in her tattoos who whispers apologies to it whenever she kills its kin.",
+"personality": "shy, gentle, polite, steadfast",
+"expression": "a shy sideways glance with a faint blush",
+"face": "light brown skin, a soft oval adult face with a small rounded nose, gentle straight brows and full lips; shy plum-coloured eyes half hidden by a long fringe; thick dark brown hair in a low side tail over one shoulder; dark brown wolf ears tilted slightly back",
+"body": "curvy",
+"bodyText": "a soft hourglass figure with a full bust, a clear waist and round hips, capable farm-worked arms, light brown skin, a fluffy dark brown wolf tail",
+"mark": "",
+"heightCm": 163,
+"clothingFamily": "non-revealing, body-hugging",
+"clothingSubtype": "sleeveless knit with a fitted hide skirt",
+"clothes": "a snug sleeveless ash-grey knitted top with a high rolled neck, baring arms covered from shoulder to wrist in softly glowing ember-orange seal tattoos; a close-fitting plum-brown hide skirt to the knee, laced at one side, a wide belt with a single small demon horn, a long grey blindfold cloth knotted at the hip, plum leggings and laced boots",
+"palette": [
+[
+"ash grey",
+"#a9adb3"
+],
+[
+"plum brown",
+"#5d3a3f"
+],
+[
+"ember orange",
+"#ff8a3c"
+]
+],
+"kit": "a pair of sickle-curved hunting blades with pale wooden handles, their edges glowing faint ember-orange like her tattoos",
+"variant": "twin sickle-curved blades",
+"work": "nature: reaps, gleans and binds the grain on the farm"
+},
+"easterner-woman/dual-wield-3": {
+"kind": "merc",
+"job": "Dual wield (Melee fighting style)",
+"id": "dual-wield-3",
+"name": "Chinese show-off demon hunter",
+"archetypeFamily": "brat",
+"twist": "A spoiled Chinese demon hunter who flaunts her glowing tattoos and horned trophies and expects even blindfolded kills to be applauded.",
+"personality": "spoiled, smug, quick-witted, fearless",
+"expression": "a smug smirk with one brow raised",
+"face": "an adult Chinese face with fair skin, a heart-shaped outline, defined cheekbones, a pointed chin and a neat high-bridged nose; cheeky brown upturned eyes lined in deep red, glossy rose lips curled at one corner; black hair in two polished braided loops behind the ears, tied with pink ribbons, with a side-swept fringe; jade drop earrings",
+"body": "curvy",
+"bodyText": "fair skin, an hourglass figure, a full bust, a clear narrow waist, round hips, toned arms and legs",
+"mark": "",
+"heightCm": 161,
+"clothingFamily": "skintight",
+"clothingSubtype": "laced halter bodice with fitted trousers",
+"clothes": "a hot-pink silk blindfold pushed up on her forehead; a stiff maroon brocade halter bodice laced tight down both sides, shoulders and arms bare to show swirling mint-jade tattoos that glow; close-fitting maroon trousers with pink flowers along the outer legs, a gilded pair of demon horns on her belt, jade wrist cuffs and low-heeled pink ankle boots",
+"palette": [
+[
+"hot pink",
+"#f2559f"
+],
+[
+"mint jade",
+"#7fe0b8"
+],
+[
+"deep maroon",
+"#4e1024"
+]
+],
+"kit": "a matched pair of broad, curved butterfly sabres with polished brass knuckle guards, pink-wrapped grips and mint-glowing edges",
+"variant": "twin curved butterfly sabres",
+"work": "artistry: performs dazzling blindfolded blade dances and ribbon dances on the tavern stage",
+"heritage": "chinese",
+"skin": "fair",
+"dress": "eastern"
+},
+"westerner-man/survival-4": {
+"kind": "merc",
+"job": "Survival (work skill)",
+"id": "survival-4",
+"name": "European trap-wary dungeon delver",
+"archetypeFamily": "jaded cynic",
+"twist": "A dry European dungeon delver who taps every flagstone with his lantern pole, expects a trap and is usually right.",
+"personality": "dry, pessimistic, observant, dependable",
+"expression": "a flat, unimpressed look with one brow raised",
+"face": "a lean, sharply handsome European face with pale skin, high cheekbones, a long narrow nose and a thin wry mouth; heavy-lidded hazel eyes with faint shadows beneath; lank black hair to the chin, dark stubble along a narrow jaw",
+"body": "lean",
+"bodyText": "lean wiry build, pale skin, narrow waist, tight flat stomach, long sinewy arms and legs",
+"mark": "",
+"heightCm": 176,
+"bulge": "none",
+"clothingFamily": "skintight",
+"clothingSubtype": "tight oiled delver's coat with a wide hat",
+"clothes": "a wide-brimmed, battered brown leather hat, a tight knee-length oiled leather coat buttoned from chin to hip and fitted close to the narrow waist, a thick coil of hemp rope worn crosswise over the chest, a belt of picks, hooks and iron wedges, long verdigris-green leather gloves, close-fitting brown breeches and scuffed knee boots",
+"palette": [
+[
+"cellar brown",
+"#4e3a30"
+],
+[
+"hemp rope",
+"#cdb27c"
+],
+[
+"verdigris",
+"#4f8f7f"
+]
+],
+"kit": "a shoulder-high iron-tipped wooden pole with a small brass lantern hanging from its hook, and a half-full canvas treasure sack",
+"variant": "lantern pole and trap tools",
+"work": "Survival: gathers edible mushrooms, healing moss and cave fish from old cellars and caverns for the company's stores",
+"heritage": "european",
+"skin": "fair",
+"dress": "western"
+}
+}

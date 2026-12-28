@@ -1,0 +1,34 @@
+{"kind": "sense", "id": "n0120-2G4", "fault": "\"Her cards and her dice\" is unclear: whose are they, and what was the quarrel about?", "serious": 2}
+{"kind": "sense", "id": "n0120-2L2", "fault": "The swinging plank is not in the hall; this balance practice could happen in any yard.", "serious": 3}
+{"kind": "sense", "id": "n0120-3L1", "fault": "The manuals teach sword fighting; one would hardly tell the story of the battle outside.", "serious": 2}
+{"kind": "sense", "id": "n0183-2G4", "fault": "She drew the blueprint and built the box herself, so she could just look at her plan.", "serious": 3}
+{"kind": "sense", "id": "n0293-2L2", "fault": "Hens lay in nests, here a hen house; eggs would not roll through grass to a wall unbroken.", "serious": 4}
+{"kind": "sense", "id": "n0364-3L1", "fault": "The Stone Gate already had big timber gates to shut, so the dead could not simply wander in.", "serious": 3}
+{"kind": "sense", "id": "n0364-4L1", "fault": "Travellers would not pay a guard just for looking at a carved door; the gold feels forced.", "serious": 3}
+{"kind": "sense", "id": "n0120-2G4", "fault": "\"her cards and her dice\" does not say whose cards or dice, so the quarrel is unclear in one reading", "serious": 2}
+{"kind": "sense", "id": "n0120-2L1", "fault": "a sparring ring in a roomy hall is not as narrow as a mountain path, and flat sand has no drop to be afraid of", "serious": 3}
+{"kind": "sense", "id": "n0183-2G4", "fault": "she drew and built the secret drawer herself, so she would not forget how it opens, and she still has the blueprint", "serious": 3}
+{"kind": "sense", "id": "n0183-3G3", "fault": "nobody proud of her name carves it where it is hidden, then keeps a chest upside down so it cannot be used", "serious": 2}
+{"kind": "sense", "id": "n0293-2L2", "fault": "hens lay in nests, and eggs do not roll neatly down through grass; those that did would crack on the stone wall", "serious": 3}
+{"kind": "sense", "id": "n0026-3G3", "fault": "sisters would hardly argue for years about whose ring is heavier; the quarrel is made up to use the scales", "serious": 2}
+{"kind": "same", "ids": ["n0120-2L1", "n0120-2L2"], "alike": "Fear of a narrow mountain crossing, cured by practising on something narrow in the hall", "serious": 4}
+{"kind": "same", "ids": ["n0026-2G1", "n0293-2G2"], "alike": "Hungry merc eats something not meant for him, mistaking it for ordinary food", "serious": 4}
+{"kind": "same", "ids": ["n0364-3L1", "n0293-4L1"], "alike": "Wasteland dead troubled the nights; the new building lets everyone sleep well", "serious": 4}
+{"kind": "same", "ids": ["n0026-3L1", "n0026-3L2"], "alike": "Risky forest plant nobody dared use, until the Master Herbalist made it safe", "serious": 3}
+{"kind": "same", "ids": ["n0120-3G3", "n0120-4G4"], "alike": "Merc playfully gets stuck in the hall's showpiece and needs help getting out", "serious": 3}
+{"kind": "same", "ids": ["n0183-2L1", "n0183-4L1"], "alike": "Good local softwood, praised for its quality, is simply turned into furniture", "serious": 3}
+{"kind": "same", "ids": ["n0364-4L1", "n0293-4L2"], "alike": "Passing strangers enjoy the beautiful new place and leave some coins", "serious": 3}
+{"kind": "same", "ids": ["n0026-2G4", "n0026-4G1"], "alike": "Every container gets opened one by one, with labels as the punchline", "serious": 2}
+{"kind": "told", "new": "n0026-2G1", "old": "e3836-3", "same": "Hungry merc eats salve on bread, taking it for butter, while friend jokes", "serious": 4}
+{"kind": "told", "new": "n0026-2G3", "old": "e2892-1", "same": "Cracked, sore hands get healer's salve; merc works again without pain", "serious": 4}
+{"kind": "told", "new": "n0026-4G2", "old": "e2619-3", "same": "Mandrake root looks just like the captain, and mercs laugh at it", "serious": 5}
+{"kind": "told", "new": "n0183-4G3", "old": "n0488-1", "same": "Lightning at the workplace makes the maker's hair stand straight up", "serious": 3}
+{"kind": "told", "new": "n0293-4G2", "old": "e2817-4", "same": "Horses with decorated manes eat the decorations off each other", "serious": 4}
+{"kind": "told", "new": "n0364-2L1", "old": "e2071-2", "same": "New gate doors stay shut in a storm, sparing people the usual chore", "serious": 3}
+{"kind": "told", "new": "n0183-3L1", "old": "e2960-2", "same": "Wood that defeated everyone finally gives way to the woodshop's iron chisels", "serious": 2}
+{"kind": "told", "new": "n0120-4G2", "old": "e4977-2", "same": "Fighter afraid of hurting others holds back, then finally hits with full force", "serious": 4}
+{"kind": "told", "new": "n0183-4G4", "old": "e4456-3", "same": "Soft wood shavings from the workshop are used to stuff pillows or cushions", "serious": 3}
+{"kind": "told", "new": "n0026-3L2", "old": "n0506-3", "same": "Plant expert sorts gathered mushrooms, so everybody can eat them safely", "serious": 3}
+{"kind": "told", "new": "n0364-2L2", "old": "e4900-4", "same": "Desert caravan rests in rare shade thanks to us, and gives goods", "serious": 3}
+{"kind": "told", "new": "n0120-2G3", "old": "e2544-4", "same": "Lucky coin lost in loose stuff, found after a long, stubborn search", "serious": 3}
+{"kind": "told", "new": "n0026-2G4", "old": "e5237-4", "same": "Healer must identify a whole lot of unlabelled jars by smell", "serious": 3}

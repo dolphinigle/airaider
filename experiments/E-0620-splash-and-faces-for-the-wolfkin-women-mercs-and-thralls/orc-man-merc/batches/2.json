@@ -210,22 +210,23 @@
  },
  {
   "id": "two-handed-heavy-1",
-  "plan": "Silent captain keeps still for a little bird",
-  "kind": "quiet",
-  "shape": "sit",
-  "low": true,
+  "plan": "Ancestor runes race through the cracked earth from his sword",
+  "kind": "movement",
+  "shape": "thrust",
+  "low": false,
   "eyes": "viewer",
-  "pose": "He sits on a cut boulder, greatsword across his knees, a tiny bird perched on its blade, his calm eyes on the viewer.",
-  "place": "In soft evening light, in a grey stone quarry with old wooden cranes.",
-  "out": "closed matte dark green plate armour, shut over chest and belly, thick squared steel-edged pauldrons, bare upper arms, steel-rimmed gauntlets, muted purple waistcloth, black trousers, green greaves",
-  "kit": "a huge greatsword, thick straight blade, squared crossguard, purple-wrapped grip",
-  "look": "dark pine-green skin, long square-jawed face, black high topknot with shaved sides, straight black brows, steady amber eyes, medium tusks capped in plain steel",
+  "pose": "He rams his blazing greatsword down into the ground, violet runes racing out through the cracks, his calm, level eyes on the viewer.",
+  "place": "At stormy dusk, on a wide, cracked, dry lake bed.",
+  "out": "closed matte dark green plate armour, shut over chest and belly, thick squared shoulder plates edged in steel, large angular runes cut in each plate, bare upper arms, steel-rimmed gauntlets, a broad steel-buckled belt, a short grey wolf-hide waistcloth, black padded trousers, dark green greaves",
+  "kit": "a huge, thick, straight greatsword with blazing violet runes",
+  "look": "dark pine-green skin, black hair in a high topknot with shaved sides, amber eyes, steel-capped tusks, a column of violet-glowing runes on each upper arm",
   "faces": [
-   "chin lowered, eyes patiently half shut",
-   "one tusk peeking, gaze turned away",
-   "eyes open hard, nostrils flared",
-   "one brow up, lips parting wordlessly"
-  ]
+   "a calm, level stare",
+   "eyes softening, mouth still closed",
+   "brows low, tusks set hard",
+   "amber eyes wide, utterly silent"
+  ],
+  "ears": ""
  },
  {
   "id": "weapon-and-shield-2",
@@ -400,21 +401,22 @@
  },
  {
   "id": "survival-2",
-  "plan": "Frog catcher diving belly-first after a leaping frog",
+  "plan": "Even the skeletons are laughing at this one",
   "kind": "movement",
-  "shape": "leap",
+  "shape": "haul or carry",
   "low": false,
   "eyes": "viewer",
-  "pose": "He dives belly-first over the marsh water, net outstretched at a leaping frog, laughing with his face turned to the viewer.",
-  "place": "In the afternoon, in pouring rain, in a reedy marsh with a wooden footbridge.",
-  "out": "a frog-green waxed bib top over his chest and round belly, broad reed-beige straps, bare arms and back, tight marsh-orange breeches rolled above the knee, a beige belt, bare feet",
-  "kit": "a long-handled frog net and a lidded reed basket",
-  "look": "bright moss-green skin, a messy red-brown tuft of hair, wide bushy sideburns, laughing green eyes, round cheeks, bare chin, short wide-set tusks",
+  "pose": "He wades forward hauling his bulging treasure sack, lantern pole high, laughing at his own joke, his eyes on the viewer.",
+  "place": "By lantern light, in a flooded stone crypt with skeletons in wall niches.",
+  "out": "a wide-brimmed brown leather hat, a sleeveless brown hide jerkin open over his bare chest and round belly, a thick rope coil, buckled leather bracers, marsh-orange breeches rolled above the knee, a brass-studded belt, bare feet",
+  "kit": "a sack spilling gold, a pole with a brass lantern",
+  "look": "bright moss-green skin, round cheeks, short thick tusks, laughing green eyes, messy red-brown tuft of hair, bushy red-brown sideburns, short broad pointed ears",
   "faces": [
-   "a cheeky, about-to-joke look",
-   "a laughing grin, eyes crinkled shut",
-   "a sulky, froggy puffed pout",
-   "goggling eyes, mouth stretched wide"
-  ]
+   "a cheeky, waiting-for-it look",
+   "belly laugh, eyes crinkled shut",
+   "a mock-hurt, tusky frown",
+   "bug-eyed, sideburns bristling"
+  ],
+  "ears": ""
  }
 ]

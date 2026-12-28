@@ -96,22 +96,23 @@
  },
  {
   "id": "firearm-2",
-  "plan": "Veteran alone with her musket and memories",
-  "kind": "quiet",
-  "shape": "sit",
+  "plan": "Kneeling in the snow, musket ready for one witch",
+  "kind": "attitude",
+  "shape": "draw or aim",
   "low": true,
-  "eyes": "away",
-  "pose": "She sits on a fallen log hugging her upright musket to her shoulder, weary and silent, gazing past the viewer into the snow",
-  "place": "At grey dusk, in falling snow, by a dying campfire among bare birches.",
-  "out": "a long frayed violet infantry greatcoat, double-breasted and falling to the calves, a mud-brown cartridge belt, a loose old-yellow wool scarf, brown wool trousers, tall grey felt boots, yellow fingerless gloves, a brown fur cap",
-  "kit": "a long worn flintlock musket with a cloth-wrapped lock",
-  "look": "very pale skin, limp pale-blond hair hanging straight to the shoulders, side-parted, deep-set hollow blue eyes with faint shadows beneath",
+  "eyes": "viewer",
+  "pose": "She kneels in deep snow with her long musket levelled, lantern beside her, her tired, hollow eyes lifted from the barrel to the viewer.",
+  "place": "On a snowy night, in an abandoned village of dark log houses half buried in drifts.",
+  "out": "a long frost-white double-breasted greatcoat closed over the chest and falling to the calf, belted at the waist, a loose frostbitten-violet scarf, a tall slate felt hat with a grey-fur brim, violet fingerless gloves, slate wool trousers, tall grey felt boots",
+  "kit": "a long silver-banded flintlock musket, cartridge box, small iron lantern",
+  "look": "limp pale-blond hair, side-parted, straight to the shoulders, very pale skin, hollow blue eyes with shadows beneath, one silver musket ball on a neck cord",
   "faces": [
-   "eyes narrowed against remembered snow",
-   "eyes closed, face warming, brows loosened",
-   "one eye shut, cheek set, breath held",
-   "chin pulled in, eyes darting, lips white"
-  ]
+   "a hollow, faraway, closed-lipped gaze",
+   "a brief smile that hurts",
+   "a frozen, white-lipped, unmoving stare",
+   "sunken eyes wide, breath held"
+  ],
+  "ears": ""
  },
  {
   "id": "holy-3",

@@ -212,22 +212,23 @@
  },
  {
   "id": "two-handed-graceful-4",
-  "plan": "The perfect long lunge",
-  "kind": "movement",
-  "shape": "thrust",
-  "low": false,
+  "plan": "Early for you, so he corrects your spelling",
+  "kind": "attitude",
+  "shape": "sit",
+  "low": true,
   "eyes": "viewer",
-  "pose": "He shoots into a long, low lunge with the estoc driven out straight in both hands, his sharp, judging eyes on the viewer.",
-  "place": "In pale morning light, in a fencing hall with tall windows and worn floorboards.",
-  "out": "a black quilted fencing doublet buttoned tightly from waist to throat, long sleeves, a crisp white folded collar and cuffs, sharp-yellow piping, tight grey hose, black leather fencing gloves, low black buckled shoes",
-  "kit": "a long, slim two-hand estoc with a needle-pointed blade",
-  "look": "pale skin, smooth platinum hair drawn back and tied with a yellow ribbon, hollow cheeks, clean-shaven pointed chin, thin arched brows, sharp blue eyes",
+  "pose": "He sits waiting at a bedside, scythe against his shoulder, correcting a blank scroll with his quill, eyeing the viewer sharply.",
+  "place": "Just before midnight, in a timber bedchamber lit by one dying candle.",
+  "out": "a black quilted doublet buttoned tightly to the throat with long sleeves and sharp-yellow piping, a short pointed black hood and shoulder cape, chalk-white collar and cuffs, tight black hose, black gloves, low buckled shoes",
+  "kit": "a tall slim great scythe, a scroll and quill",
+  "look": "pale skin, hollow cheeks, clean-shaven pointed chin, smooth platinum hair tied back with a yellow ribbon, sharp blue eyes, thin arched brows",
   "faces": [
-   "a cool, measuring look",
-   "a tiny, approving nod",
-   "pinched lips, icy eyes",
-   "thin brows shot high"
-  ]
+   "a sharp, proofreading look",
+   "a small, tidy smile",
+   "pinched lips, offended sniff",
+   "horrified at his own mistake"
+  ],
+  "ears": ""
  },
  {
   "id": "weapon-and-shield-1",
