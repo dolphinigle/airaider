@@ -14,6 +14,13 @@ for k,n in(('merc',18-len(NAMED)),('thrall',13)):
     for i in sorted([i for i in AT if ('/thrall-' in i)==(k=='thrall') and i not in NAMED and i not in NOT],key=lambda i:(-sc(i),i))[:n]: L[i]='muscular'
 for i in NAMED: L[i]='muscular'
 for i in AT: L.setdefault(i,'toned')
+RC=r"\b(?:round|full|plump|chubby|fat|puffy|soft)(?:er|ed)?"; FX=[]
+for i,x in F.items():   # the four small faces: no round cheeks on a slim man
+    if x['body'] in('slender','lean') and x['splash'].get('faces'):
+        o=x['splash']['faces']; m=lambda t:re.sub(r"\bjowls?\b","jaw",re.sub(r"^cheeks, ","",re.sub(RC+r" (cheeks?)\b",r"\1",re.sub(r",? ?"+RC+r"-cheeked(?= )","",re.sub(RC+r"-cheeked, ","",t,flags=re.I),flags=re.I),flags=re.I))).strip()
+        n=[m(t) for t in o] if isinstance(o,list) else ({k:m(v) for k,v in o.items()} if isinstance(o,dict) else m(o))
+        if n!=o: x['splash']['faces']=n; FX.append((i,o,n))
+print('faces mended',len(FX)); [print('  ',i,o,'->',n) for i,o,n in FX]
 json.dump(dict(change=F,label=L),open(ME+'/final.json','w'),indent=0,ensure_ascii=False)
 new=lambda i:F[i]['body'] if i in F else L.get(i,R[KEY[i]]['body'])
 for g in('woman','man'):

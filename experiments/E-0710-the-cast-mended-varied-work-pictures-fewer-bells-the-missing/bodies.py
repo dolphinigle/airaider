@@ -19,27 +19,28 @@ WO=[('curvy','Curvy','An hourglass: full bust, clear waist, round hips. The comm
 ('plump','Plump','Soft and heavy all over: a round belly, full cheeks, soft arms.','She has a belly. It is the women\'s Chubby.','a plump, soft build: a round belly, full cheeks, broad hips and soft thighs'),
 ('toned','Toned','Slim, firm and fit: a flat stomach with only a hint of muscle.','Most women with muscle are Toned.','a toned build: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms'),
 ('muscular','Muscular','Clean muscle: defined abs, visible muscle on arms and legs. Still sexy.','Never hyper-muscular. A full six-pack is always Muscular; Toned has only hints.','a muscular build: clean, clearly visible muscle on the arms and legs, defined abs, a sexy, feminine figure'),
-('mature','Mature','A woman in her late thirties to fifties, seasoned and still beautiful.','Her face shows it: lines at the eyes and mouth, or grey in the hair. Any figure.','a mature build: a seasoned woman in her forties, fine lines at the eyes and mouth, a full womanly figure')]
+('mature','Mature','A woman in her late thirties to fifties, seasoned and still beautiful.','Her face shows it: lines at the eyes and mouth, or grey in the hair. Any figure.','a mature woman of fifty, whose face shows it: lines at the eyes, lines beside the mouth; then her own figure')]
 MO=[('hunk','Hunk','Tall and athletic: hard muscle, abs, narrow waist.','Big, but still slim at the waist.','an athletic hunk build: hard muscle, sculpted abs, strong shoulders, a narrow waist'),
 ('bara','Muscular','Towering: huge chest, thick arms and thighs, sculpted abs.','Bigger everywhere than a Hunk. Always abs, never a belly.','a towering bara build: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs'),
 ('musclegut','Beefy','A Muscular man\'s huge, hard arms, shoulders and chest, but with a big round belly.','Look at the arms: as big and hard as a Muscular man\'s. A belly with soft arms is Chubby, just fat.','a musclegut build: huge, hard, clearly defined arms, shoulders and chest, with a big round belly'),
 ('bear','Burly','Huge and heavy: barrel chest, thick arms, soft middle, often hairy.','Broad and soft over strength; less cut than Beefy.','a huge bear build: a broad barrel chest, thick arms, a heavy soft middle'),
 ('chubby','Chubby','Soft and round: a big soft belly, full cheeks.','Hardly any muscle to see.','a chubby build: a big soft belly, full cheeks, little visible muscle'),
-('lean','Lean','Slim and wiry: tight muscle, long limbs.','Thin but hard. A Slender man is smoother.','a lean build: wiry muscle, long limbs'),
-('slender','Slender','Slim and graceful: long legs, narrow waist, a dancer\'s light muscle.','Elegant, not wiry.','a slender build: long legs, a narrow waist, a dancer\'s light muscle'),
+('lean','Lean','Slim and wiry: tight muscle, long limbs.','Thin but hard. A Slender man is smoother.','a thin, wiry build: narrow shoulders, thin sinewy arms, a flat chest, long limbs'),
+('slender','Slender','Slim and graceful: long legs, narrow waist, a dancer\'s light muscle.','Elegant, not wiry.','a slim, slender build: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs'),
 ('mature','Mature','An older man, forties to fifties, solid and strong.','His face shows it: lines, grey hair or beard.','a mature build: an older, solid, strong body')]
 ORD={'woman':['curvy','slender','voluptuous','thick','plump','toned','muscular','athletic','mature'],'man':[m[0] for m in MO]}; cnt={}
+_f=json.load(open('body/final.json')); FN={**_f['label'],**{i:x['body'] for i,x in _f['change'].items()}}
 for g in('woman','man'):
     for k in('merc','thrall'):
         w=[i for i in R if f'-{g}/' in i and ('/thrall-' in i)==(k=='thrall')]; a=collections.Counter(R[i]['body'] for i in w); n=collections.Counter(new.get(i,R[i]['body']) for i in w); 
         if g=='woman':   # the designer's shares, 2026-12-29: curvy, slender, voluptuous as before; Athletic is 1% Muscular, the rest Toned; the old Thick is 1% Plump, the rest Thick; Mature are 20 new mercs. Thick and Plump: thick-split.json
-            o=round(.01*len(w)); add=20 if k=='merc' else 0   # 20 NEW mature mercs, nobody replaced ("just ADD a few instead of replacing. like add 20 spread across")
-            n=collections.Counter(curvy=a['curvy'],slender=a['slender'],voluptuous=a['voluptuous'],mature=add,muscular=o,toned=a['athletic']-o,plump=o,thick=a['thick']-o)
-        if g=='man':   # the designer, 2026-12-29: "beefy, burly, lean, slender should all just have equal %."; WHO moves is not chosen yet
+            o=round(.01*len(w)); add=12 if k=='merc' else 8   # 20 NEW mature women, nobody replaced ("just ADD a few instead of replacing. like add 20 spread across"; "mature women should be split, the percentage is for both merc/thrall")
+            n=collections.Counter(FN.get(i,R[i]['body']) for i in w); n['mature']=add   # as chosen: body/final.json
+        if g=='man':   # the designer, 2026-12-29: "beefy, burly, lean, slender should all just have equal %."; WHO moves: body/final.json
             T3=['musclegut','bear','lean','slender']; s=sum(n[x] for x in T3)
             for q,x in enumerate(T3): n[x]=s//4+(q<s%4)
             d=round(.02*len(w))-n['chubby']; n['chubby']+=d; n['hunk']-=d   # "increase chubby to 2%. take it from hunk"
-        cnt[g,k]=(len(w),a,n); N2=sum(n.values()); assert N2==len(w)+(20 if (g,k)==('woman','merc') else 0)
+        cnt[g,k]=(len(w),a,n); N2=sum(n.values()); assert N2==len(w)+({'merc':12,'thrall':8}[k] if g=='woman' else 0)
         print(g,k,len(w),{b:(a[b],n[b],round(100*n[b]/N2,1)) for b in ORD[g] if a[b] or n[b]})
 pc=lambda x,t:f'{100*x/t:.1f}%'
 MORE={}; EX=dict(woman=dict(mature=['southerner-woman/crafting-5','orc-woman/polearm-1'],toned=['orc-woman/two-handed-heavy-1','easterner-woman/bow-3'],muscular=['southerner-woman/intimidation-6','northerner-woman/nature-5'],thick=['orc-woman/fire-3','westerner-woman/mining-1']),man=dict(hunk=['wolfkin-man/two-handed-graceful-4','easterner-man/lore-2'],bara=['wolfkin-man/two-handed-heavy-5'],musclegut=['northerner-man/athletics-5','orc-man/smithing-5'],bear=['southerner-man/mining-3','northerner-man/crafting-1'])); r=random.Random(11); SK=('revealing','skimpy','skintight','body-hugging')
@@ -107,13 +108,13 @@ shares=f'''# Body shares: the locked target table
 
 **For any new work** (events' people, envoys, new mercs and thralls): use the **target share** column. It counts all races together; a race may lean its own way ([unit-art.md](unit-art.md) section 9) as long as the whole comes out here. Machine copy: `body-shares.json`.
 
-**The state of the character table:** not changed yet. Folder 1 (E-0710) changes the bodies there, all at once; nobody else changes a merc's or a thrall's body.
+**The state of the character table:** the changes are written and staged (`body/final.json`, `mature20/`), waiting for the designer's word. Folder 1 (E-0710) puts them in, all at once; nobody else changes a merc's or a thrall's body.
 
 ## Women
 
 {sh('woman',WO)}
 
-Before, 179 mercs and 127 thralls were Athletic: gone, now Toned or Muscular (labels only, no new pictures). The 20 Mature mercs are new people; nobody is replaced. Who is Thick and who is Plump: `thick-split.json` in E-0710.
+Before, 179 mercs and 127 thralls were Athletic: gone, now Toned or Muscular (labels only, no new pictures). The Mature women are 20 new people, 12 mercs and 8 thralls; nobody is replaced. Who changes to what: `body/final.json` in E-0710.
 
 ## Men
 

@@ -20,7 +20,8 @@
 "row": {
 "bodyText": "tall, slender furry build with an easy, gentle grace, softly sloping shoulders, a slim waist, long, smoothly toned legs and fine, expressive storyteller's hands, warm brown-gold fur with a cream furry chest and belly, a tufted lion tail",
 "clothes": "a mulberry quilted smoking jacket with a honey-yellow satin collar, fastened by two corded buttons at the chest only and cut away below them in a wide curve that frames his bare, flat furry stomach and runs to short rounded tails behind, honey-yellow cord loops on the cuffs, high-backed storybook-green plaid wool trousers sitting just below his navel, mulberry felt slippers",
-"clothingSubtype": "midriff window, cutaway smoking jacket"
+"clothingSubtype": "midriff window, cutaway smoking jacket",
+"face": "a youthful adult lion face with warm brown-gold fur, a cream muzzle and chin, a dark-brown nose, rounded ears, thick brows and fond amber eyes; a full chestnut mane combed back from the brow, with one small plait beside the cheek"
 },
 "splash": {
 "out": "a mulberry quilted smoking jacket with a honey-yellow satin collar, buttoned at the chest and cut away to frame his bare flat stomach, high-backed green plaid trousers, mulberry felt slippers",
@@ -48,7 +49,7 @@
 },
 "sprites": {
 "who": "Catkin man, a slender striped brown-orange cat with a willowy waist, a flat white stomach, a thick ringed tail and violet-stained hands.",
-"celebrate": "He slaps both violet hands onto his bared white stomach, covered in handprints, laughing.",
+"celebrate": "He slaps both violet hands onto his slim stomach, covered in handprints, laughing.",
 "carry": "Ink bottle cradled against his stomach, both hands"
 },
 "note": ""
@@ -98,7 +99,8 @@
 "out": "a sleeveless indigo linen work shirt hanging open over his bare chest and flat stomach, a pale wheat kerchief, snug brown wool trousers, a pale rope belt, copper wrist cuffs, worn brown boots"
 },
 "sprites": {
-"who": "Elf man, slender and graceful with a narrow waist and long legs, warm brown skin, long loose dark curls, a short full beard and a patched copper kettle."
+"who": "Elf man, slender and graceful with a narrow waist and long legs, warm brown skin, long loose dark curls, a short full beard and a patched copper kettle.",
+"surprised": "He gapes at an arrow stuck fast in his copper kettle, knees buckling, shirt in ribbons."
 },
 "note": ""
 },
@@ -150,7 +152,8 @@
 "face": "a Mediterranean face, light olive skin, tired hazel eyes under heavy lids, a long straight Roman nose, slim smooth cheeks, a droopy brown moustache, flat wavy brown hair falling to the jaw",
 "clothes": "close canal-navy wool jerkin with small leaf-shaped silver buttons, fitted snug across the chest and narrow waist, mist-green and cream striped sleeves, snug navy trousers, low straw-coloured leather boots",
 "clothingSubtype": "tight jerkin",
-"kit": "a narrow broken wooden ship's rudder blade with a rusted iron tiller fitting"
+"kit": "a narrow broken wooden ship's rudder blade with a rusted iron tiller fitting",
+"twist": "A weary Mediterranean gondolier who fights with a ship's rudder and sighs before each swing."
 },
 "splash": {
 "pose": "He swings the long narrow rudder sideways, swatting a river pirate off his boat, sighing with half-lidded eyes on the viewer",
@@ -158,7 +161,8 @@
 "look": "Mediterranean man, light olive skin, tired heavy-lidded hazel eyes, long straight Roman nose, slim smooth cheeks, droopy brown moustache, flat wavy brown jaw-length hair"
 },
 "sprites": {
-"who": "Mediterranean man, slender and long-legged with a narrow waist, recognisable by his droopy brown moustache, navy jerkin with striped sleeves and broken ship's rudder."
+"who": "Mediterranean man, slender and long-legged with a narrow waist, recognisable by his droopy brown moustache, navy jerkin with striped sleeves and broken ship's rudder.",
+"sad": "He holds a leaf-shaped silver button plucked from his jerkin, staring down at it wearily."
 },
 "note": "Rudder made narrow so a slender man can believably swing it."
 },

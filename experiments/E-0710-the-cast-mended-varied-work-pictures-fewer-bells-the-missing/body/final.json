@@ -555,13 +555,13 @@
 "expression": "a fond, crinkle-eyed smile",
 "face": "a mature-voiced but youthful adult lion face with warm brown-gold fur, a cream muzzle and chin, a dark-brown nose, rounded ears, thick brows and fond amber eyes; a full chestnut mane combed back from the brow, with one small plait beside the cheek",
 "body": "slender",
-"bodyText": "tall, slender furry build with an easy, gentle grace, softly sloping shoulders, a slim waist, long legs to sit a listener beside and long, fine storyteller's hands, warm brown-gold fur with a cream furry chest and belly, a tufted lion tail",
+"bodyText": "tall, slender furry build with an easy, gentle grace, softly sloping shoulders, a slim waist, long, smoothly toned legs and fine, expressive storyteller's hands, warm brown-gold fur with a cream furry chest and belly, a tufted lion tail",
 "mark": "",
 "heightCm": 187,
 "bulge": "none",
 "clothingFamily": "revealing",
 "clothingSubtype": "midriff window, cutaway smoking jacket",
-"clothes": "a mulberry quilted smoking jacket with a honey-yellow satin collar, fastened by two corded buttons at the chest only and cut away below them in a wide curve that frames his bare, flat furry stomach and runs to short rounded tails behind, honey-yellow cord loops on the cuffs, high-backed storybook-green plaid wool trousers sitting low on his slim hips, mulberry felt slippers",
+"clothes": "a mulberry quilted smoking jacket with a honey-yellow satin collar, fastened by two corded buttons at the chest only and cut away below them in a wide curve that frames his bare, flat furry stomach and runs to short rounded tails behind, honey-yellow cord loops on the cuffs, high-backed storybook-green plaid wool trousers sitting just below his navel, mulberry felt slippers",
 "palette": [
 [
 "cosy mulberry",
@@ -591,7 +591,7 @@
 "place": "On a snowy night, beside the big hearth of a timber travellers' inn.",
 "out": "a mulberry quilted smoking jacket with a honey-yellow satin collar, buttoned at the chest and cut away to frame his bare flat stomach, high-backed green plaid trousers, mulberry felt slippers",
 "kit": "a large pop-up book, its paper castle and dragon rising",
-"look": "warm brown-gold lion fur, cream muzzle and chin, brown-gold stomach, full combed-back chestnut mane with one small plait, fond amber eyes",
+"look": "warm brown-gold lion fur, cream muzzle and chin, cream chest and stomach, full combed-back chestnut mane with one small plait, fond amber eyes",
 "faces": [
 "a fond, crinkle-eyed smile",
 "a deep, rumbling belly laugh",
@@ -635,7 +635,7 @@
 "who"
 ]
 },
-"note": ""
+"note": "The stomach fur in the big picture is now cream, to match the body text."
 },
 "catkin-man/throwing-4": {
 "before": "musclegut",
@@ -1019,7 +1019,7 @@
 "twist": "A reluctant catkin baker who picked up two short swords to defend his street and stayed.",
 "personality": "modest, nervous, kind, dependable, brave",
 "expression": "an uneasy half-smile with raised brows and a firm jaw",
-"face": "a tabby's face with golden-brown fur and darker brown stripes on the brow and cheeks, an off-white muzzle and chin, a pink nose, cheeks, a strong blunt jaw and large nervous hazel eyes; short sleek striped fur over his crown, no head hair, and broad upright ears",
+"face": "a tabby's face with golden-brown fur and darker brown stripes on the brow and cheeks, an off-white muzzle and chin, a pink nose, smooth cheeks, a strong blunt jaw and large nervous hazel eyes; short sleek striped fur over his crown, no head hair, and broad upright ears",
 "body": "slender",
 "bodyText": "slender, light-footed furry build, slim shoulders flowing into a neat narrow waist, long nimble legs and smooth arms softly toned by years of kneading; golden-brown fur with dark tabby bars, an off-white chest and belly, a thick ringed tail",
 "mark": "",
@@ -1060,7 +1060,7 @@
 "look": "golden-brown tabby fur with darker brown stripes, off-white muzzle, chest and belly, no head hair, large hazel eyes",
 "faces": [
 "a nervous, apologetic half-smile",
-"a shy, full-cheeked glow",
+"a shy glow",
 "a trembling but set jaw",
 "ears flat, eyes like saucers"
 ]
@@ -1087,7 +1087,8 @@
 "row": [
 "bodyText",
 "clothes",
-"clothingSubtype"
+"clothingSubtype",
+"face"
 ],
 "splash": [],
 "sprites": [
@@ -2358,9 +2359,9 @@
 "twist": "A curious catkin ink maker who tests every recipe carefully and delights in new colours.",
 "personality": "curious, careful, hardworking, cheerful",
 "expression": "bright, interested eyes and a small pleased smile",
-"face": "a handsome adult orange tiger's face, brown-orange fur with curling black stripes, an ink-stained white muzzle and chin, a dark line sweeping back from each eye, keen yellow-green eyes, a brick-pink nose, cheeks, upright rounded ears, short sleek fur over his crown, no head hair",
+"face": "a handsome adult orange tiger's face, brown-orange fur with curling black stripes, an ink-stained white muzzle and chin, a dark line sweeping back from each eye, keen yellow-green eyes, a brick-pink nose, sleek striped cheeks, upright rounded ears, short sleek fur over his crown, no head hair",
 "body": "slender",
-"bodyText": "light, slender furry build, a willowy waist and flat midriff, softly toned chest and shoulders, slim forearms and nimble, delicate hands, long shapely legs, brown-orange fur with curling black stripes, a white chest and stomach, a thick ringed tail",
+"bodyText": "light, slender furry build, a willowy waist and flat midriff, softly toned chest and shoulders, slim forearms and nimble, delicate hands, long shapely legs, brown-orange fur with curling black stripes, a white chest and belly, a thick ringed tail",
 "mark": "",
 "heightCm": 181,
 "bulge": "none",
@@ -2405,10 +2406,10 @@
 "out": "a wide, worn work gown of blotched undyed linen, round-necked, falling to the shins, splashed with violet and green ink, frayed sleeves folded up and pegged above slim forearms",
 "res": "a thin rough-hide collar, plain and smooth in front, tied with cord at the back",
 "kit": "a stoppered round glass bottle of violet ink",
-"look": "brown-orange fur with curling black stripes, ink-stained white muzzle and chin, white chest and stomach, no head hair, dark-lined yellow-green eyes, violet-stained hands",
+"look": "brown-orange fur with curling black stripes, ink-stained white muzzle and chin, white chest and belly, no head hair, dark-lined yellow-green eyes, violet-stained hands",
 "faces": [
 "head tilted, whiskers forward, studying",
-"round-cheeked beam, ears high",
+"beam, ears high",
 "puffed cheeks, nose wrinkled",
 "huge pupils, delighted open mouth"
 ]
@@ -2433,10 +2434,10 @@
 "changed": {
 "row": [
 "bodyText",
-"clothes"
+"clothes",
+"face"
 ],
 "splash": [
-"look",
 "out"
 ],
 "sprites": [
@@ -2816,7 +2817,7 @@
 "dreamy, lashes half lowered",
 "glowing blush, eyes shining",
 "lashes narrowed, brows knit, lips tight",
-"round cheeks puffed, little round mouth"
+"cheeks puffed, little round mouth"
 ]
 },
 "sprites": {
@@ -3552,7 +3553,7 @@
 "look": "one pair of short green horns swept back, low green spine crest, smooth head with no ears, short broad snout, lizard-green scales with yellow spots, yellow jaw, no hair, purple eyes",
 "faces": [
 "a faraway, pondering look",
-"a fascinated, round-cheeked half-smile",
+"a fascinated half-smile",
 "a muttering, puckered frown",
 "huge eyes, delighted gape"
 ]
@@ -3736,7 +3737,7 @@
 "look": "wide leafy antlers with yellow flowers, golden sun-dapple spots, smooth head with no ears, wide short snout, bright leaf-green scales, golden throat, curly deep green mane with red blossoms, gold eyes; wings: broad leaf-green wings with sunlit golden membranes, spread in his leap",
 "faces": [
 "a sunny, proud beam",
-"a huge, round-cheeked belly laugh",
+"a huge belly laugh",
 "antlers lowered, gold eyes burning",
 "a delighted, open-mouthed gasp"
 ]
@@ -3918,7 +3919,7 @@
 "look": "short stout sharp ivory horns, smooth head with no ears, beard of short tan spines, short broad rounded snout, matt maroon scales, tan throat, no hair, crinkled amber eyes",
 "faces": [
 "a soft, crinkle-eyed smile",
-"a full-cheeked, rumbling chuckle",
+"a rumbling chuckle",
 "a stern father's frown, chin lowered",
 "chin spines bristling, eyes wide with worry"
 ]
@@ -5161,7 +5162,7 @@
 "out": "a billowing warm-cream linen shirt with full gathered sleeves, buttoned to the throat and yellowed at the cuffs, wide faded-teal knee breeches with a patched seat, darned grey wool stockings, scuffed flat brown shoes",
 "res": "a soft, narrow hide band tied round his left wrist with a plain knot",
 "kit": "a bread crust, glowing finger-tall silver fairy knights riding bright dragonflies",
-"look": "satin dusty-rose scales, cream jaw and throat, lavender eyes, shaggy plum hair over one eye, modest smooth rose-grey dragon horns, plump dusty-rose tail with a rounded tip",
+"look": "satin dusty-rose scales, cream jaw and throat, lavender eyes, shaggy plum hair over one eye, modest smooth rose-grey dragon horns, plump dusty-rose tail with a plum fur tuft",
 "faces": [
 "peeking out from plum hair",
 "tiny smile, eyes sliding aside",
@@ -5170,7 +5171,7 @@
 ]
 },
 "sprites": {
-"who": "Dragonkin man, chubby and cosy with a big soft belly, plump cheeks and soft arms, dusty-rose scales, cream throat, shaggy plum hair over one eye, small smooth horns, plump tail, billowing cream shirt, teal breeches.",
+"who": "Dragonkin man, chubby and cosy with a big soft belly, plump cheeks and soft arms, dusty-rose scales, cream throat, shaggy plum hair over one eye, small smooth horns, plump plum-tufted tail, billowing cream shirt, teal breeches.",
 "idle": "He offers a crumb to a tiny silver knight hovering on a dragonfly, smiling bashfully.",
 "sad": "He sits drooping over his bread crust while a tiny silver knight pats his snout.",
 "leisure": "He turns the pages of a thumb-sized book with a straw, enchanted.",
@@ -5190,12 +5191,14 @@
 "row": [
 "bodyText"
 ],
-"splash": [],
+"splash": [
+"look"
+],
 "sprites": [
 "who"
 ]
 },
-"note": ""
+"note": "The tail in the pictures now ends in the plum fur tuft of the body text."
 },
 "dragonkin-man/thrall-leadership-4": {
 "before": "musclegut",
@@ -5459,7 +5462,7 @@
 "out": "a straight knee-length lichen-yellow sackcloth smock loose over chest and stomach, broad round linen-grey collar, green-stained patch pockets, a pressed flower in a glass locket, baggy faded-rust trousers, worn straw sandals",
 "res": "",
 "kit": "a wooden bellows blower with brass nozzle, pouch of spiny pods",
-"look": "fern-green scales, soft pink lower jaw and throat, bright amber eyes, short smooth dragon horns angled back, thick fern-green tail with a leaf-shaped tip",
+"look": "fern-green scales, soft pink lower jaw and throat, bright amber eyes, short smooth dragon horns angled back, long fern-green tail with a low leaf-shaped crest",
 "faces": [
 "head tilted, studying you closely",
 "delighted beam, mouth mid-lecture",
@@ -5468,7 +5471,7 @@
 ]
 },
 "sprites": {
-"who": "Dragonkin man, slim and light-footed with long legs and a narrow waist, fern-green scales, pink throat, leaf-tipped tail, loose yellow smock, wooden bellows blower",
+"who": "Dragonkin man, slim and light-footed with long legs and a narrow waist, fern-green scales, pink throat, long tail with a low leaf-shaped crest, loose yellow smock, wooden bellows blower",
 "idle": "He holds a spiny seed pod up close to one eye, fascinated, bellows blower under his arm.",
 "sad": "He stands with drooping tail, gazing wistfully into the flower locket cupped in his hands.",
 "leisure": "He peers through a magnifying glass at moss growing on his own tail, utterly delighted.",
@@ -5490,6 +5493,7 @@
 "clothes"
 ],
 "splash": [
+"look",
 "out"
 ],
 "sprites": [
@@ -5499,7 +5503,7 @@
 "who"
 ]
 },
-"note": ""
+"note": "The tail in the pictures now has the low leaf-shaped crest of the body text."
 },
 "dragonkin-man/thrall-holy-1": {
 "before": "bear",
@@ -5766,7 +5770,7 @@
 "look": "matt walnut-brown scales, cream lower jaw and throat, soft blue eyes, short thick smooth dragon horns angled back, thick soft-ridged walnut-brown tail",
 "faces": [
 "sidelong glance, lower lip bitten",
-"full cheeks lift, eyes shut",
+"cheeks lift, eyes shut",
 "rounded snout wrinkled, chin firm",
 "wincing, one eye squeezed shut"
 ]
@@ -6008,13 +6012,13 @@
 "expression": "a huge open grin, gold fang flashing, brows high",
 "face": "a Chinese face with light tan skin, smooth ruddy cheeks, a broad rounded nose and a strong wide jaw; merry brown eyes with laugh lines at the corners; a glossy black moustache curled up at the ends; black hair in a thick, shining braid looped up behind his head; one bright gold fang in his grin",
 "body": "slender",
-"bodyText": "slim and showy as a stage dancer: long graceful legs, a narrow supple waist, a smooth flat stomach and light, elegant muscle in the arms and shoulders, light tan skin",
+"bodyText": "slender and showy as a stage dancer, long springy legs, a supple narrow waist with a smooth flat stomach, neat shoulders and graceful, lightly muscled arms made for grand gestures, light tan skin",
 "mark": "fang or ear: one bright gold fang",
 "heightCm": 180,
 "bulge": "none",
 "clothingFamily": "revealing",
 "clothingSubtype": "cropped buttoned jacket, bare waist",
-"clothes": "a cropped royal violet silk jacket patterned with tangerine paw-and-flower roundels, buttoned across the chest with big tangerine knots and ending at the ribs, short wide flared sleeves lined in tangerine, his narrow waist fully bare, wide mint silk trousers sitting low on the hips on a tangerine cord with small brass discs at one hip, soft violet shoes with curled toes",
+"clothes": "a cropped royal violet silk jacket patterned with tangerine paw-and-flower roundels, buttoned across the chest with big tangerine knots and ending at the ribs, short wide flared sleeves lined in tangerine, his slim, smooth waist fully bare, wide mint silk trousers sitting low on the hips on a tangerine cord with small brass discs at one hip, soft violet shoes with curled toes",
 "palette": [
 [
 "royal violet",
@@ -6043,10 +6047,10 @@
 "shape": "walk",
 "low": false,
 "eyes": "viewer",
-"pose": "He struts along his shop counter like a stage, swinging his brass bell, a long silk train behind him, grinning hugely at the viewer.",
+"pose": "He struts along his shop counter like a stage, twirling his brass-tipped yard measure, a long silk train behind him, grinning hugely at the viewer.",
 "place": "At mid-morning, in a crowded trading house with a high wooden gallery.",
 "out": "a cropped royal violet silk jacket with tangerine roundels, buttoned across the chest, short bell-shaped sleeves, slim bare waist, wide mint silk trousers on a tangerine cord, violet shoes with curled toes",
-"kit": "a brass hand bell and rolled bolts of patterned silk",
+"kit": "a long brass-tipped yard measure and rolled bolts of patterned silk",
 "look": "light tan skin, ruddy cheeks, glossy black moustache curled up at the ends, thick looped-up black braid, merry brown eyes, one bright gold fang",
 "faces": [
 "a merry, bargaining twinkle",
@@ -6056,11 +6060,11 @@
 ]
 },
 "sprites": {
-"who": "Chinese man, slender and long-legged with a narrow bare waist, curled black moustache, thick looped-up braid, cropped violet silk jacket, wide mint trousers, curled-toe shoes.",
+"who": "Chinese man, slender and long-legged with a slim bare waist, curled black moustache, thick looped-up braid, cropped violet silk jacket, wide mint trousers, curled-toe shoes.",
 "idle": "He merrily flourishes his brass-tipped yard measure up high, a bolt of silk resting on his shoulder.",
 "sad": "He sits huddled in a big wrap of silk, only his eyes and drooping moustache showing.",
 "leisure": "He kneels and ties a silk scrap round a fat toad as a cape, giggling.",
-"rest": "He snores on his back, knees drawn up, one hand on his flat stomach, his head on a silk bolt.",
+"rest": "He snores on his back, knees drawn up, one slim arm flung wide, his head on a silk bolt.",
 "talk": "He swears a grand oath, one finger on his gold fang, the other hand raised high.",
 "angry": "He stamps furiously on his own curled shoe, one foot bare, both fists in the air.",
 "surprised": "He jumps back behind an unrolling bolt of silk, gasping, his jacket burst wide open.",
@@ -7659,7 +7663,7 @@
 "twist": "A slender, gentle elf pot mender who fixes village kettles and hums softly at the anvil.",
 "personality": "gentle, patient, kind, unhurried",
 "expression": "soft, warm smile",
-"face": "warm brown skin, pointed ears half showing through his hair, a slim, smooth-cheeked face with a broad rounded nose and heavy soft brows, gentle honey eyes, long loose dark brown curls falling past his shoulders, a short full dark brown beard",
+"face": "warm brown skin, pointed ears half showing through his hair, a slim, softly oval face with a broad rounded nose and heavy soft brows, gentle honey eyes, long loose dark brown curls falling past his shoulders, a short full dark brown beard",
 "body": "slender",
 "bodyText": "slim and supple, a smooth, lightly toned chest tapering to a narrow waist, graceful arms with deft, gentle hands, long shapely legs, warm brown skin",
 "mark": "",
@@ -7702,7 +7706,7 @@
 "ears": "pointed ear tips peeking out of the curls",
 "faces": [
 "a dreamy, humming calm",
-"a full-cheeked, crinkle-eyed smile",
+"a crinkle-eyed smile",
 "slow, heavy frown, lips pressed shut",
 "puffed cheeks, big round eyes"
 ]
@@ -8807,9 +8811,9 @@
 "group": "thrall-artistry",
 "job": "Artistry (top skill of a thrall)",
 "id": "thrall-artistry-5",
-"name": "Elf hip-dancer thrall",
+"name": "Elf belly-dancer thrall",
 "archetypeFamily": "lecher",
-"twist": "A shameless elf hip dancer who flirts with every watcher and enjoys their hungry looks.",
+"twist": "A shameless elf belly dancer who flirts with every watcher and enjoys their hungry looks.",
 "personality": "shameless, flirtatious, confident, playful",
 "expression": "a heated, inviting grin with a light flush",
 "face": "a bronzed adult elf face with pointed ears pierced with small brass hoops, a strong square jaw, a full lower lip and thick, arched dark-red brows; bold violet eyes; loose dark-red waves to the shoulders",
@@ -8839,7 +8843,7 @@
 "variant": "belly dance, cymbals",
 "work": "Artistry: dances for guests and evening crowds",
 "disposition": "Charmer",
-"before": "A hip dancer at a busy harbour tavern",
+"before": "A belly dancer at a busy harbour tavern",
 "clothesKind": "worn-out",
 "ragsCut": "",
 "restraintWeight": "light",
@@ -8887,10 +8891,7 @@
 },
 "changed": {
 "row": [
-"before",
-"bodyText",
-"name",
-"twist"
+"bodyText"
 ],
 "splash": [],
 "sprites": [
@@ -8898,7 +8899,7 @@
 "who"
 ]
 },
-"note": "Name, twist and before now say 'hip dancer' only because the rule check rejects the old trade word. The trade itself is the same and the old wording fits this body, so restore those three lines if the check can allow it."
+"note": ""
 },
 "northerner-man/holy-4": {
 "before": "musclegut",
@@ -9860,7 +9861,7 @@
 "expression": "a flushed, hungry smile under heavy eyelids",
 "face": "a Slavic face with flushed fair skin, broad high cheekbones, a strong straight nose and full lips; dark brown wavy hair swept back to the nape, a thick trimmed dark beard, thick brows and heavy-lidded green eyes",
 "body": "slender",
-"bodyText": "a tall, supple dancer's build with long legs, a narrow waist, smooth graceful shoulders and a flat stomach that sways with every step; flushed fair skin under thick dark brown chest and belly hair",
+"bodyText": "a tall, supple dancer's build with long legs, smooth graceful shoulders, a flat stomach and a narrow waist above slim hips that sway with every step; flushed fair skin under thick dark brown chest and belly hair",
 "mark": "",
 "heightCm": 186,
 "bulge": "none",
@@ -11364,9 +11365,9 @@
 "twist": "A bubbly Slavic wild mage with singed hair who never knows what his spells will do and applauds every explosion.",
 "personality": "bubbly, playful, reckless, warm",
 "expression": "a big, open-mouthed laugh with bright eyes",
-"face": "a cheerful, handsome adult Slavic face with rosy fair skin, freckles across the nose, wide cheekbones, smooth cheeks, a broad upturned nose and deep dimples; laughing blue-green eyes; bouncy light-ginger curls and a short, neat ginger beard",
+"face": "a cheerful, handsome adult Slavic face with rosy fair skin, freckles across the nose, wide cheekbones, a broad upturned nose and deep dimples; laughing blue-green eyes; bouncy light-ginger curls and a short, neat ginger beard",
 "body": "slender",
-"bodyText": "a slim, springy tumbler's build, always half in the air, with a light, smooth chest, a flat stomach, a neat waist, nimble arms and long, bouncing legs, rosy freckled fair skin with light ginger hair on the chest",
+"bodyText": "a slim, springy tumbler's build, always half in the air, with a trim, lightly toned chest, a flat stomach, a neat waist, nimble arms and long, bouncing legs, rosy freckled fair skin with light ginger hair on the chest",
 "mark": "",
 "heightCm": 180,
 "bulge": "none",
@@ -11430,7 +11431,7 @@
 "idle": "He peers curiously down the smoking tip of his crooked wand, grinning.",
 "sad": "He stands slumped, holding up a drooping wand with one wilted daisy.",
 "leisure": "He toasts a sausage on a stick over his wand's sparks, beaming hungrily.",
-"rest": "He snores sitting against a cask, long legs stretched out, petals puffing from his wand.",
+"rest": "He snores sitting against a wooden cask, long legs stretched out, petals puffing from his wand.",
 "talk": "He throws both arms wide to describe a huge explosion, laughing with delight.",
 "angry": "He sulks with folded arms, pouting, while small flames burn in his curls.",
 "surprised": "He hops on one foot, gasping, patting out the smoking seat of his trousers.",
@@ -11579,7 +11580,7 @@
 "expression": "a tired, unimpressed look, heavy eyelids and a flat mouth",
 "face": "a Nordic face with wind-reddened fair skin, a broad blunt nose, a heavy brow and heavy-lidded blue-grey eyes; shaggy ash-brown hair streaked with grey, a thick heavy beard in the same salt-and-ash",
 "body": "lean",
-"bodyText": "a tall, lean, wiry build like a weathered harbour mast, slim through the waist, with square, hard shoulders, long arms roped with tight muscle, a taut, flat stomach and long, sinewy legs, ruddy fair skin under thick ash-brown chest and body hair",
+"bodyText": "tall, spare and wiry like a well-used harbour rope, with long limbs, square shoulders, a flat hard stomach and tight, corded muscle in his arms, ruddy fair skin under thick ash-brown chest and body hair",
 "mark": "",
 "heightCm": 189,
 "bulge": "none",
@@ -11623,11 +11624,11 @@
 "shape": "sit",
 "low": true,
 "eyes": "viewer",
-"pose": "He sits with his ankles locked in the wooden stocks, ringing the auction bell over a fish crate, his tired, unimpressed eyes on the viewer.",
+"pose": "He sits with his ankles locked in the wooden stocks, banging his cod's-head gavel on a fish crate, his tired, unimpressed eyes on the viewer.",
 "place": "In falling sleet on the muddy square of a timber trading post.",
 "out": "a heavy knee-length seaweed-green wool blanket coat, toggled shut with driftwood pegs, a deep hood on the shoulders, herring-grey elbow patches, loose herring-grey trousers, rag-wrapped shoes",
 "res": "a broad flat collar of rough dark iron, its front smooth and plain",
-"kit": "a brass auction hand bell with a worn wooden handle",
+"kit": "a heavy driftwood gavel carved like a cod's head",
 "look": "wind-reddened fair skin, shaggy ash-brown hair streaked with grey, a thick heavy salt-and-ash beard, heavy-lidded blue-grey eyes, a broad blunt nose",
 "faces": [
 "heavy eyelids, flat mouth",
@@ -11637,7 +11638,7 @@
 ]
 },
 "sprites": {
-"who": "Nordic man, tall, lean and wiry with long, sinewy limbs, a thick salt-and-ash beard, shaggy hair and a long hooded seaweed-green coat.",
+"who": "Nordic man, tall, lean and wiry with long limbs, a thick salt-and-ash beard, shaggy hair and a long hooded seaweed-green coat.",
 "idle": "He holds up his cod's-head gavel and taps it once on his palm, gloomily expecting nothing.",
 "sad": "He holds a dead herring up by its tail, and the two stare glumly at each other.",
 "leisure": "He sits holding out one arm, watching a small crab walk along his sleeve, faintly pleased.",
@@ -11718,9 +11719,9 @@
 "look": "pale mint-green skin, long lilac-grey curls in two thick bunches, twinkling violet eyes with laugh lines, small white tusks, clean-shaven, silver hoops in pointed ears",
 "faces": [
 "a knowing, twinkling smile",
-"full-cheeked, greedy delight",
+"greedy delight",
 "sweet smile, icy violet eyes",
-"round cheeks dropped, mouth agape"
+"cheeks dropped, mouth agape"
 ]
 },
 "sprites": {
@@ -12133,13 +12134,13 @@
 "expression": "bored half-lidded stare, one brow slightly raised",
 "face": "olive-green skin, a broad square face with lean cheeks and a strong chin, thinning short grey-brown hair combed back from a high forehead, a thick well-kept grey-brown moustache between two blunt medium tusks, bored hazel eyes with laugh lines at the corners, a wide flat nose",
 "body": "lean",
-"bodyText": "slim, wiry and tough, hard ropy forearms, a tight chest, a flat, firm stomach and long sinewy legs, olive-green skin",
+"bodyText": "slim and sinewy, a seasoned hunter's frame of tight, hard muscle, with long legs, a trim waist, a firm flat chest and lean arms roped from years at the windlass, olive-green skin",
 "mark": "",
 "heightCm": 183,
 "bulge": "none",
 "clothingFamily": "armored, heavy",
 "clothingSubtype": "mail shirt under an oilcloth caped coat",
-"clothes": "a dented, sagging tall olive hat with a dull iron buckle, a dull iron mail shirt fitted over his chest and flat stomach to the hips, a worn-olive oilcloth long coat with a short shoulder cape hanging open over the mail, a loose maroon scarf, a broad leather waist belt, close brown wool hose and scuffed ankle boots",
+"clothes": "a dented, sagging tall olive hat with a dull iron buckle, a dull iron mail shirt hanging close over his chest and flat stomach to the hips, a worn-olive oilcloth long coat with a short shoulder cape hanging open over the mail, a loose maroon scarf, a broad leather waist belt, close brown wool hose and scuffed ankle boots",
 "palette": [
 [
 "worn olive",
@@ -12160,25 +12161,26 @@
 },
 "splash": {
 "id": "crossbow-1",
-"plan": "Bored sergeant cranks his crossbow as siege stones crash",
+"plan": "Another accusation, another sigh, another silver bolt",
 "kind": "attitude",
-"shape": "work with the hands",
-"low": false,
+"shape": "sit",
+"low": true,
 "eyes": "viewer",
-"pose": "He cranks his heavy crossbow while siege stones crash behind him, his bored, half-lidded face turned to the viewer, eyes on the viewer.",
-"place": "On a smoky grey afternoon, on top of a battered round stone tower.",
-"out": "a dull iron mail shirt, closed over chest and flat stomach, with olive leather shoulder caps, olive quilted undersleeves, loose maroon scarf, broad olive belt, brown wool hose, scuffed ankle boots",
-"kit": "a heavy walnut crossbow with a two-handled crank",
-"look": "olive-green skin, thinning short grey-brown hair combed back, thick grey-brown moustache between blunt tusks, bored hazel eyes, wide flat nose",
+"pose": "He sits slumped on an upturned washtub, winding his crossbow with a silver bolt loaded, giving the viewer a bored, half-lidded stare.",
+"place": "At smoky dusk, outside a village watermill, villagers with torches arguing and pointing behind.",
+"out": "a dented, sagging tall olive hat with a dull iron buckle, a closed iron mail shirt shut over chest and flat stomach, an open worn-olive caped oilcloth coat, a maroon scarf, a broad leather belt, brown wool hose, scuffed ankle boots",
+"kit": "a heavy windlass crossbow, a quiver of silver bolts and stakes",
+"look": "olive-green skin, thinning short grey-brown hair combed back, a thick grey-brown moustache between two blunt tusks, bored hazel eyes with laugh lines",
 "faces": [
-"one brow up, stifling a yawn",
-"moustache puffed, eyes smugly shut",
-"one eye shut, aiming his glare",
-"both eyes round, moustache blown sideways"
-]
+"a bored, half-lidded stare",
+"a dry smile under his moustache",
+"a slow, tusky scowl",
+"one eyelid finally lifted"
+],
+"ears": ""
 },
 "sprites": {
-"who": "Orc man, slim and wiry with hard ropy arms and long legs, olive-green skin, thick grey-brown moustache between blunt tusks, sagging tall buckled hat, caped oilcloth coat, heavy windlass crossbow",
+"who": "Orc man, lean and sinewy with long legs, olive-green skin, thick grey-brown moustache between blunt tusks, sagging tall buckled hat, caped oilcloth coat, heavy windlass crossbow",
 "idle": "He leans on his upright crossbow and scratches his flat stomach, thoroughly bored.",
 "sad": "He pokes a finger through the hole in his battered hat and gazes at it glumly.",
 "leisure": "He whittles a wooden stake into a small duck, smiling dryly under his moustache.",
@@ -12186,7 +12188,7 @@
 "talk": "He counts on his long fingers, one after another, with a weary, half-lidded stare.",
 "angry": "He slowly crumples a letter in one raised fist, scowling over his tusks.",
 "surprised": "He grabs his slipping hose with both hands, knees knocked together, hat jumping off his head.",
-"torn": "mail shirt split open over the flat stomach, coat cape shredded, hose ripped at the knees",
+"torn": "mail shirt split open over the stomach, coat cape shredded, hose ripped at the knees",
 "celebrate": "He raises a foaming tankard and pats his flat stomach, moustache white with foam, contented.",
 "a": "He presses down the duck's pan of a big balance scale, lifting the seated thrall high, deadpan.",
 "b": "He lets the duck's pan fly up, the seated thrall sinking to the ground, sighing wearily.",
@@ -12868,13 +12870,13 @@
 "expression": "wide laughing grin, eyes crinkled",
 "face": "bright moss-green skin, broad friendly face with lean cheeks and a wide blunt nose, short thick wide-set tusks, laughing green eyes, messy red-brown tuft of hair, wide bushy red-brown sideburns, bare chin, short broad pointed ears",
 "body": "lean",
-"bodyText": "a climber's wiry build, quick and springy, with hard ridged abs, tight round shoulders, long rope-strong arms and sinewy swimmer's legs, bright moss-green skin",
+"bodyText": "lean and wiry as a cave climber, tight ropy arms, a hard flat stomach with every muscle drawn clear, a sinewy back and long, tireless wader's legs, bright moss-green skin",
 "mark": "",
 "heightCm": 183,
 "bulge": "none",
 "clothingFamily": "revealing",
 "clothingSubtype": "open hide jerkin over a bare chest, dungeon delver",
-"clothes": "wide-brimmed weathered brown leather hat, a sleeveless brown hide jerkin open over his bare chest and tight stomach and ending at the waist, a thick coil of rope slung across one shoulder, bare arms with buckled leather bracers, tight marsh-orange breeches rolled above the knee, a brass-studded belt with nothing hanging from it, bare calves and feet",
+"clothes": "wide-brimmed weathered brown leather hat, a sleeveless brown hide jerkin open over his bare chest and hard flat stomach and ending at the waist, a thick coil of rope slung across one shoulder, bare arms with buckled leather bracers, tight marsh-orange breeches rolled above the knee, a brass-studded belt with nothing hanging from it, bare calves and feet",
 "palette": [
 [
 "delver brown",
@@ -12896,25 +12898,26 @@
 },
 "splash": {
 "id": "survival-2",
-"plan": "Frog catcher diving belly-first after a leaping frog",
+"plan": "Even the skeletons are laughing at this one",
 "kind": "movement",
-"shape": "leap",
+"shape": "haul or carry",
 "low": false,
 "eyes": "viewer",
-"pose": "He dives headlong over the marsh water, net outstretched at a leaping frog, laughing with his face turned to the viewer.",
-"place": "In the afternoon, in pouring rain, in a reedy marsh with a wooden footbridge.",
-"out": "a frog-green waxed bib top over his chest and flat stomach, broad reed-beige straps, bare arms and back, tight marsh-orange breeches rolled above the knee, a beige belt, bare feet",
-"kit": "a long-handled frog net and a lidded reed basket",
-"look": "bright moss-green skin, a messy red-brown tuft of hair, wide bushy sideburns, laughing green eyes, lean cheeks, bare chin, short wide-set tusks",
+"pose": "He wades forward hauling his bulging treasure sack, lantern pole high, laughing at his own joke, his eyes on the viewer.",
+"place": "By lantern light, in a flooded stone crypt with skeletons in wall niches.",
+"out": "a wide-brimmed brown leather hat, a sleeveless brown hide jerkin open over his bare chest and hard flat stomach, a thick rope coil, buckled leather bracers, marsh-orange breeches rolled above the knee, a brass-studded belt, bare feet",
+"kit": "a sack spilling gold, a pole with a brass lantern",
+"look": "bright moss-green skin, lean cheeks, short thick tusks, laughing green eyes, messy red-brown tuft of hair, bushy red-brown sideburns, short broad pointed ears",
 "faces": [
-"a cheeky, about-to-joke look",
-"a laughing grin, eyes crinkled shut",
-"a sulky, froggy puffed pout",
-"goggling eyes, mouth stretched wide"
-]
+"a cheeky, waiting-for-it look",
+"belly laugh, eyes crinkled shut",
+"a mock-hurt, tusky frown",
+"bug-eyed, sideburns bristling"
+],
+"ears": ""
 },
 "sprites": {
-"who": "Green orc man, slim and wiry with hard abs and long strong limbs, bushy red-brown sideburns, short tusks, a wide-brimmed leather hat and bare feet",
+"who": "Green orc man, lean and wiry with tight hard muscle and long limbs, bushy red-brown sideburns, short tusks, a wide-brimmed leather hat and bare feet",
 "idle": "He carries his bulging sack over one shoulder, lantern pole held high, grinning at his own joke.",
 "sad": "He sits beside a silent skull, his hat held low in both hands, shoulders slumped.",
 "leisure": "He scribbles in a soggy little notebook, chuckling at what he has just written.",
@@ -12923,7 +12926,7 @@
 "angry": "He shakes a long bone like a scolding finger, the other fist on his hip, frowning.",
 "surprised": "He clutches his hat over his hips with both hands, knees knocked together, bug-eyed.",
 "torn": "breeches ripped down to short rags behind the hat, hide jerkin in shreds",
-"celebrate": "He leans back and drums on his hard, flat stomach with both hands, roaring with laughter.",
+"celebrate": "He leans back and drums on his hard flat stomach with both hands, roaring with laughter.",
 "a": "He stretches up on his toes, raising his long lantern pole to a skull-shaped lamp on a post, grinning.",
 "b": "He leans back on his heels, lowering the lantern pole from the now glowing skull-shaped lamp, roaring with laughter.",
 "windup": "He twists back to the left, the heavy sack hauled up high behind his shoulder, grinning.",
@@ -12938,8 +12941,7 @@
 ],
 "splash": [
 "look",
-"out",
-"pose"
+"out"
 ],
 "sprites": [
 "celebrate",
@@ -13002,7 +13004,7 @@
 "look": "moss-green skin, short thick brown hair brushed forward, full round brown beard, friendly green eyes, lean cheeks, rounded nose, small blunt tusks",
 "faces": [
 "an open, neighbourly smile",
-"a bashful, full-cheeked beam",
+"a bashful beam",
 "friendly smile gone, brows firmly lowered",
 "round eyes, beard dropping open"
 ]
@@ -13228,15 +13230,15 @@
 "twist": "A jovial, cunning orc sultan in silks and a jewelled turban who feasts his enemies while planning each scimitar stroke.",
 "personality": "jovial, shrewd, patient, charming, calculating",
 "expression": "a broad warm smile under narrowed, measuring eyes",
-"face": "deep jade-green skin, a smooth bald head, a wide clean-shaven face with smooth high cheeks, a strong rounded nose and fine arched black brows, short thick tusks with gold caps, gold hoop earrings in pointed ears, narrow gold eyes with smile lines",
+"face": "deep jade-green skin, a smooth bald head, a wide clean-shaven face with smooth cheeks, a strong rounded nose and fine arched black brows, short thick tusks with gold caps, gold hoop earrings in pointed ears, narrow gold eyes with smile lines",
 "body": "slender",
-"bodyText": "slim and supple with a narrow, swaying waist, a smooth, lightly muscled chest, graceful arms and long dancer's legs, smooth deep jade-green skin",
+"bodyText": "tall, slim and silken in every movement, a smooth, lightly sculpted chest tapering to a narrow, swaying waist, long elegant legs and graceful swordsman's arms, smooth deep jade-green skin",
 "mark": "",
 "heightCm": 181,
 "bulge": "none",
 "clothingFamily": "revealing",
 "clothingSubtype": "open chest, sultan's silk robe",
-"clothes": "a great silk-cream turban pinned with a large magenta jewel and a short peacock feather, a long peacock-blue silk robe with wide sleeves and gold-embroidered edges worn open over his bare smooth chest and flat stomach, a broad deep magenta sash, loose cream silk trousers gathered at the ankle, layered gold necklaces, broad gold bracelets and magenta slippers with curled toes",
+"clothes": "a great silk-cream turban pinned with a large magenta jewel and a short peacock feather, a long peacock-blue silk robe with wide sleeves and gold-embroidered edges worn open over his bare smooth chest and narrow waist, a broad deep magenta sash, loose cream silk trousers gathered at the ankle, layered gold necklaces, broad gold bracelets and magenta slippers with curled toes",
 "palette": [
 [
 "peacock blue",
@@ -13257,26 +13259,27 @@
 },
 "splash": {
 "id": "single-weapon-2",
-"plan": "Serving coffee on the flat of his scimitar",
+"plan": "Sultan serving us a fig on his scimitar",
 "kind": "attitude",
-"shape": "power stance",
-"low": false,
+"shape": "lie",
+"low": true,
 "eyes": "viewer",
-"pose": "He holds out his scimitar flat like a tray, one tiny steaming coffee cup balanced on the blade, smiling warmly at the viewer.",
-"place": "At hot noon, in a tiled trading house courtyard with silk awnings and a fountain.",
-"out": "peacock-blue silk with a deep magenta border draped over the left shoulder, right arm and half the slim chest and flat stomach bare, wide magenta sash, loose silk-cream trousers, gold bracelets, curled magenta slippers",
-"kit": "a broad curved scimitar, jewelled gold hilt, peacock-blue scabbard",
-"look": "deep jade-green skin, smooth bald head, narrow gold eyes with smile lines, arched black brows, gold-capped tusks, gold hoop earrings, clean-shaven",
+"pose": "He reclines on silk cushions, offering a ripe fig on the flat of his scimitar, beaming warmly, narrowed eyes on the viewer.",
+"place": "In the evening, in a lamplit palace garden pavilion, before a heaped feast.",
+"out": "a great cream silk turban with a magenta jewel and peacock feather, a long peacock-blue silk robe edged in gold, open over his bare smooth chest and narrow waist, a magenta sash, loose cream trousers, gold necklaces and bracelets, curled magenta slippers",
+"kit": "a broad curved scimitar with a jewelled gold hilt",
+"look": "deep jade-green skin, bald, clean-shaven smooth cheeks, narrow gold eyes with smile lines, short thick gold-capped tusks, gold hoops in pointed ears",
 "faces": [
-"cheeks smiling, one eye measuring",
-"eyes open at last, smile small",
-"laugh cut dead, eyes hard",
-"smile held, eyes darting, brow damp"
-]
+"a genial, calculating squint",
+"a cheek-lifting, gold-tusked beam",
+"a smile stiffening, brows dropping",
+"a rounded mouth"
+],
+"ears": ""
 },
 "sprites": {
-"who": "Orc man, slim and graceful with a narrow waist and long legs, deep green skin, gold-capped tusks, huge cream turban with peacock feather, open peacock-blue silk robe",
-"idle": "He pats his flat stomach, scimitar resting on his shoulder, smiling warmly with narrowed eyes.",
+"who": "Orc man, slender and graceful with a narrow waist and long legs, deep green skin, gold-capped tusks, huge cream turban with peacock feather, open peacock-blue silk robe",
+"idle": "He pats his smooth flat stomach, scimitar resting on his shoulder, smiling warmly with narrowed eyes.",
 "sad": "He sits with his chin on his fist, turning away from a whole roast fowl, turban slumping.",
 "leisure": "He lifts a honeyed date to his lips, little finger raised, eyes closed in bliss.",
 "rest": "He snores on his back, head on his turban, both legs up on a tall pile of cushions.",
@@ -13284,7 +13287,7 @@
 "angry": "He chops a melon in half on a small stand with his scimitar, smiling stiffly.",
 "surprised": "He clutches his unravelling turban cloth around his hips, knees together, mouth round with shock.",
 "torn": "silk robe ripped to ribbons, cream trousers torn to rags, turban unravelling",
-"celebrate": "He dances with rolling hips, a heaped platter of food held high above his head, laughing.",
+"celebrate": "He dances with swaying hips, a heaped platter of food held high above his head, laughing.",
 "a": "He holds a domed silver cover over a dish before a seated thrall clutching a spoon, beaming warmly.",
 "b": "He lifts the silver cover high, revealing one pea, and the thrall's jaw drops, chuckling slyly.",
 "other": "thrall",
@@ -13299,6 +13302,7 @@
 "face"
 ],
 "splash": [
+"look",
 "out"
 ],
 "sprites": [
@@ -13933,7 +13937,7 @@
 "bulge": "none",
 "clothingFamily": "",
 "clothingSubtype": "",
-"clothes": "fitted steam-bleached rust cotton trunks torn at the upper thigh, a broad flat vapour-grey cloth waistband with nothing hanging from it, dark brown hide wraps round the forearms, his chest, hard-cut stomach and legs bare",
+"clothes": "fitted steam-bleached rust cotton trunks torn at the upper thigh, a broad flat vapour-grey cloth waistband with nothing hanging from it, dark brown hide wraps round the forearms, his chest bare under the rawhide harness, his hard-cut stomach and legs bare",
 "lowerGarment": "",
 "palette": [
 [
@@ -13970,7 +13974,7 @@
 "eyes": "viewer",
 "pose": "He sits seething on the pool's edge, legs in water boiling from his temper, others scrambling out, teeth bared, burning eyes on the viewer.",
 "place": "In the evening, at a sunken stone bath in the gladiators' cellar, thick with steam.",
-"out": "worn, fitted dull-rust cotton trunks torn at the upper thigh, a broad flat grey cloth waistband, dark brown hide wraps round the forearms, his chest, hard-cut stomach and legs bare",
+"out": "worn, fitted dull-rust cotton trunks torn at the upper thigh, a broad flat grey cloth waistband, dark brown hide wraps round the forearms, a wide rawhide harness with iron rings across his bare chest, his hard-cut stomach and legs bare",
 "res": "a wide rawhide harness with iron rings across his chest, a riveted iron collar, and a thick iron cuff on each wrist",
 "kit": "a round copper kettle on a short chain, steaming",
 "look": "red-brown green skin flushed across the cheeks, short bristling maroon hair, rough maroon sideburns, white-hot orange eyes, thick hooked tusks",
@@ -13982,7 +13986,7 @@
 ]
 },
 "sprites": {
-"who": "Orc man, lean and whipcord-muscled with a bare, hard-cut stomach, red-brown green skin, bristling maroon hair and sideburns, hooked tusks, rawhide chest harness, steaming copper kettle.",
+"who": "Orc man, lean and whipcord-muscled with a hard-cut stomach, red-brown green skin, bristling maroon hair and sideburns, hooked tusks, rawhide harness across his bare chest, steaming copper kettle.",
 "idle": "He swings his steaming copper kettle by its short chain, glaring with a grim smirk.",
 "sad": "He sits hunched over his cold kettle, the last wisps of steam leaving his shoulders.",
 "leisure": "He holds a dumpling on a stick over the steaming kettle spout, watching it hungrily.",
@@ -14012,7 +14016,7 @@
 "who"
 ]
 },
-"note": ""
+"note": "The rawhide harness of the restraint line is now named in the clothes and the big picture too, so every line shows it over a bare chest."
 },
 "orc-man/thrall-fae-2": {
 "before": "musclegut",
@@ -14125,7 +14129,7 @@
 "expression": "a warm, easy closed-mouth smile",
 "face": "a broad, open adult orc face with light meadow-green skin, blunt friendly tusks, a strong rounded jaw, clean-shaven, and thick straight brows; straight straw-brown hair cut to the ears; soft blue eyes",
 "body": "chubby",
-"bodyText": "a big, soft, comfortable body, warm as fresh milk, with a full round belly, a cushiony chest, gently sloping shoulders, plump forearms and wide, tender hands, light meadow-green skin",
+"bodyText": "soft and round all over, with a big, cosy belly, a plump chest, wide sloping shoulders, full cheeks and soft, cuddly arms made for warm hugs, light meadow-green skin",
 "mark": "",
 "heightCm": 183,
 "bulge": "none",
@@ -14167,7 +14171,7 @@
 "eyes": "viewer",
 "pose": "He sits milking a brown cow, squirting a stream of milk to a leaping barn cat, smiling warmly, eyes on the viewer.",
 "place": "Before dawn, in a lantern-lit cow barn with thralls' straw beds and barred windows.",
-"out": "a long, faded blue-grey smock to the knees, splashed with milk, sleeves pushed to the elbows, loose barn-brown trousers, old cloth shoes stuffed with straw, a small brass cowbell on a neck cord",
+"out": "a long, faded blue-grey smock to the knees, splashed with milk, sleeves pushed to the elbows, loose barn-brown trousers, old cloth shoes stuffed with straw, a small carved wooden cow on a neck cord",
 "res": "",
 "kit": "a wooden milk pail between his knees",
 "look": "light meadow-green skin, straight straw-brown hair cut to the ears, clean-shaven strong jaw, thick straight brows, blunt tusks, soft blue eyes",
@@ -14179,7 +14183,7 @@
 ]
 },
 "sprites": {
-"who": "Orc man, soft and chubby with a big round belly, full cheeks and plump arms, light meadow-green skin, straight straw-brown hair, long blue-grey smock, small carved wooden cow on a neck cord, wooden milk pail.",
+"who": "Orc man, chubby and soft with a big round belly and full cheeks, light meadow-green skin, straight straw-brown hair, long blue-grey smock, small carved wooden cow on a neck cord, wooden milk pail.",
 "idle": "He cradles a full milk pail in both arms against his belly, smiling warmly.",
 "sad": "He lifts the hem of his long smock to dab his wet eyes, shoulders sunken.",
 "leisure": "He holds a tiny butter cow up close and shapes it with his thumbs, absorbed.",
@@ -14633,7 +14637,7 @@
 "expression": "half-lidded sleepy smile",
 "face": "a Mediterranean face with light olive skin, bed-tousled brown curls and soft stubble, heavy-lidded sleepy green eyes, a straight Roman nose, full lips and a soft rounded jaw",
 "body": "slender",
-"bodyText": "slim, loose-limbed grace, long lazy legs and smooth slender arms, a narrow waist, light olive chest and flat belly bare under the drape",
+"bodyText": "slim, loose-limbed grace, long lazy legs and smooth slender arms, a narrow waist, light olive chest and flat belly bare in the deep keyhole of his tunic",
 "mark": "",
 "heightCm": 178,
 "bulge": "none",
@@ -15374,7 +15378,7 @@
 "twist": "A weary Mediterranean gondolier type of ferryman who fights with a ship's rudder and sighs before each swing.",
 "personality": "weary, dry, sardonic, dependable, unhurried",
 "expression": "half-lidded, unimpressed look with a faint sigh",
-"face": "a Mediterranean face, light olive skin, tired hazel eyes under heavy lids, a long straight Roman nose, hollowed cheeks, a droopy brown moustache, flat wavy brown hair falling to the jaw",
+"face": "a Mediterranean face, light olive skin, tired hazel eyes under heavy lids, a long straight Roman nose, slim smooth cheeks, a droopy brown moustache, flat wavy brown hair falling to the jaw",
 "body": "slender",
 "bodyText": "slender, long-legged build, smooth light olive arms with a boatman's light muscle, gently sloping shoulders and a slim chest tapering to a narrow, supple waist",
 "mark": "",
@@ -15415,7 +15419,7 @@
 "place": "On a misty evening, on a narrow canal between old plaster houses.",
 "out": "a close canal-navy wool jerkin with small silver leaf buttons, shut over chest and narrow waist, long mist-green and cream striped sleeves, snug navy trousers, low straw-coloured leather boots",
 "kit": "a broken wooden ship's rudder with a rusted iron fitting",
-"look": "Mediterranean man, light olive skin, tired heavy-lidded hazel eyes, long straight Roman nose, hollow cheeks, droopy brown moustache, flat wavy brown jaw-length hair",
+"look": "Mediterranean man, light olive skin, tired heavy-lidded hazel eyes, long straight Roman nose, slim smooth cheeks, droopy brown moustache, flat wavy brown jaw-length hair",
 "faces": [
 "cheeks deflating in a long sigh",
 "eyes lifted to heaven, lips curling",
@@ -15446,9 +15450,11 @@
 "bodyText",
 "clothes",
 "clothingSubtype",
+"face",
 "kit"
 ],
 "splash": [
+"look",
 "out",
 "pose"
 ],
@@ -16390,7 +16396,7 @@
 "splash": [],
 "sprites": []
 },
-"note": "The splash and sprites came empty, so there was no \"who\" line to change."
+"note": "The splash and sprites came empty, so there is no \"who\" line to change; the new build stands in bodyText. Both still need to be written for him."
 },
 "southerner-man/thrall-mining-3": {
 "before": "musclegut",
@@ -18909,12 +18915,12 @@
 "expression": "a squinting scowl with one corner of the mouth pulled down",
 "face": "a European face, mature and handsome, with ruddy fair skin, full cheeks, a short broad nose and a firm square jaw; squinting blue eyes under heavy dark brows; dark brown hair in a short bushy tail with a rough fringe pushed aside",
 "body": "thick",
-"bodyText": "a bold, earthy figure with wide, rolling hips and full, sturdy thighs, a clear waist cinched above them and a flat stomach, strong forearms from stirring and ruddy fair skin",
+"bodyText": "sturdy and curvy, with broad, swaying hips, full, firm thighs and strong calves under a neatly drawn-in waist and a flat stomach, toned forearms from years of stirring and ruddy fair skin",
 "mark": "",
 "heightCm": 172,
 "clothingFamily": "costume",
 "clothingSubtype": "witch, laced bodice and patched skirt with a pointed hat",
-"clothes": "a floppy soot-black pointed hat with a bent tip and a mustard band, a tight black laced bodice drawn in at the waist over a mustard linen blouse with the sleeves pushed above her strong forearms, a full plum wool skirt to the ankle with black patches, a scorched leather apron with deep pockets, striped mustard stockings and heavy buckled shoes",
+"clothes": "a floppy soot-black pointed hat with a bent tip and a mustard band, a tight black laced bodice over a mustard linen blouse with the sleeves pushed above her strong forearms, a full plum wool skirt to the ankle with black patches, a scorched leather apron with deep pockets, striped mustard stockings and heavy buckled shoes",
 "palette": [
 [
 "soot black",
@@ -18929,7 +18935,7 @@
 "#6d2f5e"
 ]
 ],
-"kit": "a squat black iron cauldron of bubbling green brew with a long wooden ladle, a crooked twig broom, and a big black cat",
+"kit": "a squat black iron cauldron of bubbling green brew with a long wooden ladle, a crooked twig broom, and a well-fed black cat",
 "variant": "black cauldron and crooked broom",
 "work": "Alchemy: brews potions, salves and lye soap in her cauldron in the alchemy workshop",
 "heritage": "european",
@@ -18938,34 +18944,35 @@
 },
 "splash": {
 "id": "alchemy-3",
-"plan": "wrestling a burst pipe as tar sprays",
+"plan": "Scowling witch stirring her cauldron as it boils over",
 "kind": "movement",
 "shape": "work with the hands",
 "low": false,
 "eyes": "viewer",
-"pose": "She wrenches hard on a bursting pipe as steam and black tar spray out, cursing, her squinting scowl turned on the viewer.",
-"place": "On a grey morning, in a brick boiling cellar crossed by copper pipes.",
-"out": "a tight black tarred-canvas jacket buttoned to the neck, sleeves pushed to the elbow, thick brick-red leather belt, black breeches with yellow and brick patches, lye-yellow neckerchief, heavy black boots",
-"kit": "an iron pipe wrench and a squat copper tar cauldron",
-"look": "ruddy fair skin, full cheeks, dark brown hair in a short bushy tail with a rough fringe, squinting blue eyes, heavy dark brows",
+"pose": "She heaves the long ladle round her black cauldron as green brew surges over the rim, scowling, her squinting eyes on the viewer.",
+"place": "At night, inside a crooked timber cottage hung with dried herbs.",
+"out": "a floppy black pointed hat with a mustard band, a black laced bodice over a mustard linen blouse, a full plum wool ankle skirt with black patches, a scorched leather apron, striped mustard stockings and buckled shoes",
+"kit": "a black cauldron, a long ladle, a crooked broom, a fat black cat",
+"look": "ruddy fair skin, dark brown hair in a short bushy tail with a rough fringe pushed aside, squinting blue eyes, heavy dark brows",
 "faces": [
-"nose wrinkled at a bad smell",
-"scowl unchanged, eyes twinkling",
-"muttering sideways, one eye bulging",
-"tar-spattered, blinking, lips sealed tight"
-]
+"a squinting, sour scowl",
+"a grudging, lopsided smirk",
+"puffed red cheeks, brows crashing",
+"jaw dropped, squint popped open"
+],
+"ears": ""
 },
 "sprites": {
-"who": "European woman, wide-hipped and full-thighed with a clear waist, a flat stomach and ruddy skin, a floppy black pointed hat, a bushy brown tail of hair, a patched plum skirt and striped stockings",
+"who": "European woman, wide-hipped and full-thighed with a clear waist and ruddy skin, a floppy black pointed hat, a bushy brown tail of hair, a patched plum skirt and striped stockings",
 "idle": "She leans heavily on her upright long ladle, one fist on her hip, squinting sourly.",
 "sad": "She pulls the floppy hat brim down over her ears with both hands, shoulders slumped.",
 "leisure": "She pops a pickled onion into her mouth from the jar hugged under her arm, smirking.",
 "rest": "She slumps against the upright crooked broom, rubbing her aching lower back, grimacing.",
-"talk": "She counts prices off on her blunt fingers for someone off to the right, grumbling.",
+"talk": "She counts prices off on her strong fingers for someone off to the right, grumbling.",
 "angry": "She shakes the crooked broom by its neck, scolding its bristles nose to nose.",
 "surprised": "She jumps back, hugging her smoking hat against her burst bodice, eyes wide open.",
 "torn": "bodice laces burst, one blouse sleeve ripped off, skirt torn to the knee",
-"celebrate": "She dances a stomping jig, hoisting her skirt in both hands, one striped leg kicked up.",
+"celebrate": "She dances a heavy jig, hoisting her skirt in both hands, one striped leg kicked up.",
 "a": "She winds her crooked broom back over her shoulder at a tiny imp hugging a short lantern post, furious.",
 "b": "She swings the crooked broom across the short lantern post, the tiny imp tumbling off it, grimly satisfied.",
 "windup": "She winds back to the left, the crooked broom hauled high over her shoulder, scowling.",
@@ -18980,12 +18987,11 @@
 ],
 "splash": [],
 "sprites": [
-"celebrate",
 "talk",
 "who"
 ]
 },
-"note": ""
+"note": "The only change to the kit is one word for the cat, now \"well-fed\", so that no old body word is left in the row; it is the same cat."
 },
 "catkin-woman/two-handed-heavy-2": {
 "before": "thick",
@@ -19002,12 +19008,12 @@
 "expression": "a calm, level gaze with closed lips",
 "face": "deep brown skin, a broad handsome adult face with high round cheekbones, a wide nose, full lips and a strong jaw; steady gold eyes under heavy lids; a thick tawny mane of hair tied back at the nape; rounded tawny lioness ears",
 "body": "thick",
-"bodyText": "very tall and powerfully curved, thighs like temple pillars, wide steady hips under a clear waist, a flat firm stomach, strong shapely upper arms, deep brown skin, a long tawny lioness tail with a dark tuft",
+"bodyText": "very tall and statuesque, with full, mighty thighs and wide hips that root her like a pillar, a clear waist, a flat, firm stomach and strong, shapely upper arms, deep brown skin, a long tawny lioness tail with a dark tuft",
 "mark": "",
 "heightCm": 180,
 "clothingFamily": "armored, heavy",
 "clothingSubtype": "scorched heavy plate with bare upper arms and a burnt cloak",
-"clothes": "heavy ash-grey plate burnt black along its edges, with a rounded breastplate drawn in at the waist and marked by an old blast of flame, one huge soot-stained shoulder guard, massive forearm guards and plated boots, her powerful upper arms bare, a double-strung necklace of long dragon teeth, a charred ember-orange cloak burnt ragged at the knee and a thick quilted black skirt under broad thigh plates",
+"clothes": "heavy ash-grey plate burnt black along its edges, with a wide breastplate shaped in at the waist and marked by an old blast of flame, one huge soot-stained shoulder guard, massive forearm guards and plated boots, her powerful upper arms bare, a double-strung necklace of long dragon teeth, a charred ember-orange cloak burnt ragged at the knee and a thick quilted black skirt under broad thigh plates",
 "palette": [
 [
 "ash grey",
@@ -19028,25 +19034,26 @@
 },
 "splash": {
 "id": "two-handed-heavy-2",
-"plan": "her slab greatsword is a roof against hail",
-"kind": "attitude",
+"plan": "Slab sword crashing down on a dragon's horns",
+"kind": "movement",
 "shape": "overhead",
 "low": false,
 "eyes": "viewer",
-"pose": "She holds her huge greatsword flat overhead like a roof, sheltering two huddled recruits from hail, her calm eyes on the viewer.",
-"place": "In a heavy midday hailstorm, on an open mountain road with old stone markers.",
-"out": "matt black iron plate closed over chest and waist, heavy forearm guards, bare upper arms, shaggy tawny fur mantle, deep crimson quilted skirt to the knee, broad thigh plates, plated boots",
-"kit": "a huge slab-like greatsword, square-tipped, with a crimson-wrapped grip",
-"look": "deep brown skin, thick tawny mane tied back at the nape, steady gold eyes under heavy lids, full lips, rounded tawny lioness ears",
+"pose": "She brings her huge slab sword crashing down on a charging dragon's horns, shattering them, her calm face turned to the viewer, eyes on the viewer.",
+"place": "On a pale winter morning, in heavy snow, on an old stone bridge over a gorge.",
+"out": "heavy ash-grey plate burnt black at its edges, closed over chest and flat stomach, one huge soot-stained shoulder guard, bare upper arms, massive forearm guards, dragon-tooth necklace, ragged ember-orange cloak, thick quilted black skirt, broad thigh plates, plated boots",
+"kit": "a door-wide, square-tipped, fire-stained slab greatsword",
+"look": "deep brown skin, a thick tawny mane of hair tied back at the nape, rounded tawny lioness ears, steady gold eyes under heavy lids",
 "faces": [
-"a calm, level gaze",
-"a slow, warm, closed-lip smile",
-"heavy lids lowered, jaw like stone",
-"gold eyes wide, one slow blink"
-]
+"a calm, heavy-lidded gaze",
+"a slow, tiny smile",
+"jaw set, ears flat",
+"one long, slow blink"
+],
+"ears": ""
 },
 "sprites": {
-"who": "Catkin woman, very tall, with full powerful thighs, wide hips and a clear waist, brown skin, tawny mane, round lioness ears, scorched grey plate, ember-orange cloak, door-wide slab greatsword",
+"who": "Catkin woman, very tall with full strong thighs, wide hips and a clear waist, brown skin, tawny mane, round lioness ears, scorched grey plate, ember-orange cloak, door-wide slab greatsword",
 "idle": "She leans back against her upright slab sword, arms folded, gazing calmly at the viewer.",
 "sad": "She holds one tooth of her necklace between her fingers, head bowed, eyes closed.",
 "leisure": "She squats and fries an egg on the hot flat of her slab sword, watching patiently.",
@@ -19681,7 +19688,7 @@
 "expression": "a broad, warm smile with rosy cheeks",
 "face": "a Korean face, adult and open, fair skin with rosy cheeks and light freckles, a round shape with full cheeks, a small soft nose, single-lidded honest brown eyes, thick straight brows, warm brown hair in two sturdy braids pinned up over the crown with short wisps at the temples",
 "body": "thick",
-"bodyText": "compact and curvy, a neat waist above generous round hips, full sturdy thighs made for long hours at the hearth, a flat stomach, firm capable arms, fair skin flushed pink at the forearms",
+"bodyText": "strong and shapely, full, powerful thighs and wide, generous hips under a clear waist and a flat stomach, sturdy calves, firm arms toned by years of stirring and lifting, fair skin flushed pink at the forearms",
 "mark": "",
 "heightCm": 161,
 "clothingFamily": "uniform, plain",
@@ -19710,15 +19717,15 @@
 },
 "splash": {
 "id": "faith-2",
-"plan": "Swinging the great bell in hearth light",
+"plan": "Swinging the great lid-shield in hearth light",
 "kind": "movement",
 "shape": "side swing",
 "low": false,
 "eyes": "viewer",
-"pose": "She swings her heavy iron bell in a wide arc trailing warm golden light, smiling broadly, her face and eyes on the viewer",
+"pose": "She swings her heavy iron lid-shield in a wide arc trailing warm golden light, smiling broadly, her face and eyes on the viewer",
 "place": "On a snowy evening, in the stone courtyard of a mountain temple",
 "out": "a roomy knee-length blue wool smock with red woven borders, sleeves rolled to the elbow, a broad barley linen apron, a red sash, thick wool stockings, brown fur-lined boots",
-"kit": "a glowing iron hand bell, a wooden ladle in her sash",
+"kit": "a heavy iron cauldron lid-shield with a glowing rim, a wooden ladle in her sash",
 "look": "fair freckled skin, rosy round cheeks, warm brown hair in two sturdy braids pinned over the crown, honest brown eyes, thick straight brows",
 "faces": [
 "a calm, rosy, open look",
@@ -19728,7 +19735,7 @@
 ]
 },
 "sprites": {
-"who": "Korean woman, compact and curvy with a neat waist, wide hips and full sturdy thighs, with brown braids pinned over the crown, a broad linen apron and a big iron cauldron lid-shield.",
+"who": "Korean woman, wide-hipped with full, strong thighs, a clear waist and a flat stomach, with brown braids pinned over the crown, a broad linen apron and a big iron cauldron lid-shield.",
 "idle": "She sips from her ladle, her lid-shield propped on her hip, smiling warmly at the viewer.",
 "sad": "She hunches over her soup bowl, crying big tears into it, her ladle drooping.",
 "leisure": "She squats beside a small clay kimchi jar, lifting its lid for one blissful sniff.",
@@ -21785,13 +21792,13 @@
 "expression": "one eyebrow raised, a dry, crooked smirk",
 "face": "a European face with pale skin, broad cheeks, a strong hooked nose and a deep smile line beside the mouth; black hair receding to a sharp widow's peak and combed back, a neat pointed black beard; heavy-lidded green eyes under thick angled brows",
 "body": "slender",
-"bodyText": "slender, upright build like a tall candle, graceful sloping shoulders, a narrow waist, long elegant arms and long legs with a dancer's light muscle, pale skin",
+"bodyText": "slender and poised like a candle in a dark hall, a long straight back, a trim waist, fine shoulders, slim arms with a smooth hint of muscle and long, quiet-stepping legs, pale skin",
 "mark": "",
 "heightCm": 180,
 "bulge": "none",
 "clothingFamily": "skintight",
 "clothingSubtype": "tight coat-dress, elven velvet",
-"clothes": "a knee-length night-pine velvet coat-dress cut close to the chest, arms and narrow waist, a curved row of tarnished-silver buttons down one side, a high collar of overlapping tarnished-silver leaves, nightmare-violet silk piping and tight cuffs, close black hose and soft pointed boots",
+"clothes": "a knee-length night-pine velvet coat-dress cut close to the chest, arms and trim waist, a curved row of tarnished-silver buttons down one side, a high collar of overlapping tarnished-silver leaves, nightmare-violet silk piping and tight cuffs, close black hose and soft pointed boots",
 "palette": [
 [
 "night pine",
@@ -21820,10 +21827,10 @@
 "shape": "cast",
 "low": false,
 "eyes": "viewer",
-"pose": "He swings his silver bell hard, ripping a howling nightmare of violet smoke from the wall, smirking drily, eyes on the viewer.",
+"pose": "He whirls his silver ratchet hard, ripping a howling nightmare of violet smoke from the wall, smirking drily, eyes on the viewer.",
 "place": "At midnight, in the dusty stairwell of an abandoned timber manor.",
-"out": "a knee-length dark pine-green velvet coat closed to the neck, cut close over chest and narrow waist, curved row of tarnished-silver buttons, silver-leaf collar, violet piping, long tight sleeves, black hose, soft pointed boots",
-"kit": "a silver hand bell pouring out black and violet smoke",
+"out": "a knee-length dark pine-green velvet coat closed to the neck, cut close over chest and trim waist, curved row of tarnished-silver buttons, silver-leaf collar, violet piping, long tight sleeves, black hose, soft pointed boots",
+"kit": "a silver watchman's ratchet whirling out black and violet smoke",
 "look": "pale skin, black hair combed back from a sharp widow's peak, neat pointed black beard, hooked nose, heavy-lidded green eyes",
 "faces": [
 "yawning, bored, heavy-lidded eyes",
@@ -21833,10 +21840,10 @@
 ]
 },
 "sprites": {
-"who": "European man, slender and graceful with a narrow waist and long legs, black widow's peak, pointed black beard, dark green velvet coat, silver watchman's ratchet",
+"who": "European man, slender and long-legged with a trim waist, black widow's peak, pointed black beard, dark green velvet coat, silver watchman's ratchet",
 "idle": "He stifles a yawn behind his hand, bored, his silver ratchet hanging at his side and trailing smoke.",
 "sad": "He draws a frowning face in the drifting smoke with one finger, his shoulders slumped.",
-"leisure": "He dunks a fat sausage into a mustard pot resting on his flat stomach, smirking contentedly.",
+"leisure": "He dunks a fat sausage into a mustard pot balanced on his slim knee, smirking contentedly.",
 "rest": "He snores sitting up, chin on his chest, hugging his silver ratchet like a toy bear.",
 "talk": "He wiggles his raised fingers like a spooky ghost, smirking drily with one eyebrow up.",
 "angry": "He drags a cringing smoke phantom up by its ear, glaring at it with his ratchet in his fist.",
@@ -22751,7 +22758,7 @@
 "expression": "a dry, unimpressed look with one brow raised",
 "face": "a European face with fair skin, smooth cheeks, a strong broad nose and a firm chin; receding wavy brown hair brushed back to the collar; a long waxed moustache with drooping tips; heavy-lidded dry grey eyes with smudged black eyeliner",
 "body": "slender",
-"bodyText": "a slim, elegant showman's figure with a neat narrow waist, a smooth light chest, supple arms, nimble long-fingered hands and long, well-turned legs; fair skin",
+"bodyText": "slim and graceful as a stage dancer, with long legs, a narrow waist, a smooth, lightly muscled chest and supple, elegant arms; fair skin",
 "mark": "",
 "heightCm": 175,
 "bulge": "none",
@@ -22789,16 +22796,16 @@
 },
 "splash": {
 "id": "thrall-magic-4",
-"plan": "Bored conjurer lets his bells rehearse without him",
+"plan": "Bored conjurer lets his rings rehearse without him",
 "kind": "attitude",
 "shape": "sit",
 "low": true,
 "eyes": "viewer",
-"pose": "He sits slumped on an upturned bucket, chin on his fist, while his bells ring themselves above him, his dry, unimpressed eyes on the viewer.",
+"pose": "He sits slumped on an upturned bucket, chin on his fist, while his brass rings link themselves above him, his dry, unimpressed eyes on the viewer.",
 "place": "On a dull afternoon, in a timber gladiators' drill hall, chained fighters sparring behind.",
 "out": "a faded violet conjurer's coat with stale-yellow panels, buttoned snugly over his narrow waist, torn yellow star trim, a drooping yellowed ruff low on the shoulders, loose dusty-black breeches, darned stockings, scuffed buckled shoes",
 "res": "a smooth hinged iron collar on his bare neck, and iron manacles joined by a short chain",
-"kit": "small brass handbells floating in violet sparks",
+"kit": "large brass linking rings floating in violet sparks",
 "look": "fair skin, smooth cheeks, receding wavy brown hair brushed back to the collar, a long drooping waxed moustache, heavy-lidded grey eyes with smudged black eyeliner",
 "faces": [
 "weary sideways glance, one brow hooked",
@@ -22808,12 +22815,12 @@
 ]
 },
 "sprites": {
-"who": "European man, slim and elegant with a narrow waist and long legs, a long drooping waxed moustache, a violet and yellow conjurer's coat, a ruff and large floating brass linking rings",
+"who": "European man, slender and graceful with long legs and a narrow waist, a long drooping waxed moustache, a violet and yellow conjurer's coat, a ruff and large floating brass linking rings",
 "idle": "He spins a floating brass ring with one finger, chin on his other fist, utterly bored.",
 "sad": "He dabs his running eyeliner with the edge of his drooping ruff, shoulders sagging, sniffling.",
 "leisure": "He twirls the tip of his moustache, admiring himself in the back of a big spoon.",
 "rest": "He sleeps sitting upright, ruff pulled up over his eyes, hands folded on his flat stomach.",
-"talk": "He faces right with his fingers steepled over his waist, rolling his eyes as he drawls.",
+"talk": "He faces right with his fingers steepled over his narrow waist, rolling his eyes as he drawls.",
 "angry": "He crushes a brass ring flat between his palms, one brow raised, coldly furious.",
 "surprised": "He bounces on his backside, legs in the air, ruff over his nose, one eye popping wide.",
 "torn": "the coat burst open over the stomach, one sleeve gone, the breeches split",
@@ -24594,7 +24601,7 @@
 "expression": "a courteous half-smile, eyes a little too calm",
 "face": "a handsome wolf's face with silver-fawn fur, a white muzzle, a long refined snout, warm hazel eyes with dark lash lines; wavy chestnut hair growing out of his crown fur, falling between and behind his clear upright ears and tied at the nape with a teal ribbon",
 "body": "slender",
-"bodyText": "tall slender furry build, a fencer's long legs and light, springing step, a slim smooth chest tapering to a narrow waist, refined wrists and an upright, courtly bearing, silver-fawn fur with a white furry chest and a full silver-fawn tail",
+"bodyText": "tall, slender furry build with a fencer's easy grace, sleek sloping shoulders, a light, finely toned chest, a slim waist and very long, elegant legs, silver-fawn fur with a white furry chest and a full silver-fawn tail",
 "heightCm": 188,
 "bulge": "none",
 "clothingFamily": "revealing",
@@ -24621,25 +24628,26 @@
 },
 "splash": {
 "id": "single-weapon-1",
-"plan": "Courteous duellist doffs his hat in mid-lunge",
+"plan": "Masked avenger lunging down the tyrant's dinner table",
 "kind": "movement",
 "shape": "thrust",
 "low": false,
 "eyes": "viewer",
-"pose": "He lunges deep with his rapier while sweeping off his plumed hat in greeting, a courteous half-smile and calm eyes on the viewer",
-"place": "Early morning, in a formal garden with clipped hedges and gravel paths.",
-"out": "a burgundy cavalry coat buttoned close with skirts flaring to the knee, a white lace cravat and cuffs, a teal silk waist sash, snug white breeches, tall burgundy boots, a wide burgundy hat with a teal plume",
-"kit": "a slender rapier with silver basket hilt and teal knot",
-"look": "silver-fawn fur, white muzzle and cheeks, wavy chestnut hair tied at the nape with a teal ribbon, warm hazel eyes with dark lashes",
+"pose": "He lunges with his rapier along a banquet table, goblets flying and cape streaming, smiling courteously, his face and eyes on the viewer.",
+"place": "At midnight, in a tyrant's dark-panelled dining hall lit by tall silver candlesticks.",
+"out": "a black cloth eye mask, a flat wide-brimmed black hat with ear openings, a loose black silk shirt open to the waist over his furry chest, a long black cape lined in burgundy satin, a teal sash, black breeches laced in burgundy, black gloves, tall riding boots",
+"kit": "a slender silver-hilted rapier with a teal sword knot",
+"look": "wolf, silver-fawn fur, white muzzle, chest and belly, wavy chestnut hair tied at the nape with a teal ribbon, warm hazel eyes, upright ears",
 "faces": [
-"a composed, attentive look",
-"a courteous half-smile",
-"a polite, icy smile",
-"a politely startled blink"
-]
+"a gracious, too-calm look",
+"a polished dinner-guest smile",
+"courteous lips, murderous eyes",
+"ears pricked, mask-framed stare"
+],
+"ears": ""
 },
 "sprites": {
-"who": "Wolfkin man, tall, slender and long-legged with a narrow waist, silver-fawn fur, full tail, black eye mask, flat wide-brimmed black hat, long black cape lined in burgundy",
+"who": "Wolfkin man, tall, slender and long-legged with a slim waist, silver-fawn fur, full tail, black eye mask, flat wide-brimmed black hat, long black cape lined in burgundy",
 "idle": "He touches the brim of his hat in greeting, rapier hidden behind his back, smiling politely.",
 "sad": "He holds his mask in both hands and gazes into its empty eyes, ears low.",
 "leisure": "He swirls a glass of red wine under his nose, eyes closed, savouring the scent.",
@@ -26289,7 +26297,7 @@
 "easy smile, soft floppy ears",
 "belly laugh, tongue lolling",
 "puffed cheeks, hungry frown",
-"jowls dropped, brows high"
+"jaw dropped, brows high"
 ]
 },
 "sprites": {
