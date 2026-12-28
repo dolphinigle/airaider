@@ -53,4 +53,15 @@ def show():
     for x in rd(O + 'raw.jsonl'):
         print(f"\n## {x['slot']}.{x['n']} {x['star']}★ {x['side']} [{x['effect']}] {x['general']}")
         for i, c in enumerate(x['cards'], 1): v = V.get(f"{x['slot']}.{x['n']}.{i}", {}); print(f"  {i}. {v.get('sense')}/{v.get('body')}/{v.get('good')}{'' if v.get('effect', True) else ' NOEFFECT'} {c['title']}: {c['text']} <{c['sprite']}>", ('| ' + str(v.get('worse')) if v.get('worse') else ''), ('~ ' + str(v.get('like')) if v.get('like') else ''))
-if __name__ == '__main__': dict(write=write, read=read, show=show)[sys.argv[1]]()
+PICK = {'mature1': (2, 3, 6, 4, 2), 'mature2': (1, 4, 1, 2, 5), 'plump2': (1, 3, 5, 1, 2), 'toned1': (2, 4, 6, 2, 1), 'muscular2': (2, 4, 1, 6, 2), 'thick1': (3, 4, 6, 3, 1), 'slender1': (1, 3, 6, 4, 1), 'slender2': (2, 3, 5, 4, 6)}  # event, then its four stories
+MEND = {}
+def pick():
+    R = {(x['slot'], x['n']): x for x in rd(O + 'raw.jsonl')}; L = rd('table/final/four.jsonl'); DO = {}; [DO.setdefault(e['effect'], e['does']) for e in L]; old = {c['title'].lower() for f in ('four', 'one') for e in rd(f'table/final/{f}.jsonl') for c in e['cards']}; out = []
+    for k, (n, *S) in PICK.items():
+        x = R[k, n]; needs, w, sex, star, _ = SLOT[k]; C = [dict(v=v, who='{A} a ' + sex, title=c['title'], text=c['text'], sprites={'A': c['sprite']}) for v, c in enumerate((x['cards'][i - 1] for i in S), 1)]; [c.update(MEND.get(f"{k}-{c['v']}", {})) for c in C]
+        out.append(dict(id=k, src='body/' + k, kind='drawn', cat="One unit's own nature", row='Build', thing=w.capitalize(), star=star, side=x['side'], needs=needs, when=[{'t': 'body', 'u': 'A', 'is': w}], general=x['general'], effect=x['effect'], does=DO.get(x['effect']) or 'NO SUCH EFFECT', cards=C, slot=next(e.get('slot') for e in L if e['row'] == 'Build')))
+        for c in C:
+            t = c['title'] + ' ' + c['text']; m = re.search(r'\d|—|\b(child\w*|kids?|boys?|girls?|bab(y|ies)|giants?|spring|summer|autumn|winter|snow\w*|harvest)\b', t, re.I)
+            for bad in filter(None, [m and m[0], c['title'].lower() in old and 'title is taken', '{A}' not in c['text'] and 'no {A}', not 18 <= len(c['text'].split()) <= 42 and f"{len(c['text'].split())} words"]): print('  !', k, c['v'], bad)
+    open(O + 'new.jsonl', 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in out); print(len(out), 'events'); [print(e['id'], e['star'], e['side'], e['effect'], e['does'], [c['title'] for c in e['cards']]) for e in out]
+if __name__ == '__main__': dict(write=write, read=read, show=show, pick=pick)[sys.argv[1]]()
