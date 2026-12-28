@@ -69,7 +69,7 @@ D | Handlers' Hall (Broker's Hall) | Captives in training, for sale or kept | sc
 D | Training Pit | Lessons, Thrall or Merc | screens/building-12-training-pit.jpg | | Training.tsx:353
 D | Training Hall | Mercs' lessons: trainee, trainer, skill, weeks | screens/building-16-training-hall.jpg | | Training.tsx:369
 D | Teaching | Who learns what from whom: everybody with how far a lesson could take each skill, up to four lessons at once in two buildings | teaching-guide/*.jpg | Accepted (pt 3424, E-0721); the painting for the look, the playable mock for the rest: https://claude.ai/artifact/LA5hUK5ah2y5QAn9aBCT77 | Training.tsx:205
-T | The end of a lesson | A part of the end of week screen, no popup | | To do (pt 3386); a first picture on E-0720's page | Training.tsx:341
+D | The end of a lesson | A row in the week's report: every lesson, finished or still going | screens/week-2-thrall-company.jpg | Accepted (pt 3443, E-0721) | Training.tsx:341
 D | War Room | The mix of quests, Hunt for, Do not drop | screens/building-14-war-room.jpg | | Building.tsx:196, 216
 D | Embassy | Wagons of gifts, nine factions' favour, one's steps; one screen with the factions | screens/building-13-embassy.jpg, screens/building-13-embassy-faction.jpg, screens/building-13-embassy-upgrades.jpg | On paper, one screen with the factions (pt 2715) | Embassy.tsx:123
 D | Warehouse | What spoils, the relic combinator | screens/building-5-warehouse.jpg | | Building.tsx:428
@@ -130,11 +130,11 @@ N | The quest in numbers | Damage, healing, kills, the best of the squad, the ch
 D | Week plan | What needs you before the week ends, a fix button each | screens/end-week-1-busy.jpg | One screen with "End the week?" (pts 2879, 2899) | WeekPlan.tsx:91
 D | End the week? | What goes wrong this week, the quest that goes out, next week; or "All is well" | screens/end-week-1-busy.jpg, screens/end-week-2-calm.jpg | Accepted (pt 2899); playable: https://claude.ai/artifact/7RaaeK46gkiBgN6kbHAYGH | EndWeekConfirm.tsx:61
 D | End of the week | On one big paper, a company of mercs | screens/week-1-merc-company.jpg | Accepted (pts 2932, 2934) | Report.tsx:629
-D | End of the week with thralls | Terror, Control, side quests | screens/week-2-thrall-company.jpg | Accepted, on one big paper (pt 2944) | Report.tsx:718
+D | End of the week with thralls | Terror, Control, side quests, lessons | screens/week-2-thrall-company.jpg | Accepted, on one big paper (pts 2944, 3443) | Report.tsx:718
 N | Level-ups, training, goods ledger | v5's popup and tabs in the report | | On the end-of-week screen | Report.tsx:559, 742, 761
 X | A new blueprint | What a faction's blueprint opens | | Comes as an event with its picture (18 in E-0553) | Report.tsx:605
 D | The paper: quiet week, company week, no events, a story opened | | screens/paper-*.jpg | | Paper.tsx:38
-T | The paper: the special edition | The year's first week: no events, the year before in stories |  | First picture waits for the designer: the special edition of the year's first week (pt 3419, E-0722) | Paper.tsx:74
+T | The paper: the special edition | The year's first week: no events, the year before in stories |  | Front accepted, screens/paper-5-special-edition.jpg (pt 3440, E-0722); the year's page and the front with a raid wait for the designer | Paper.tsx:74
 N | The paper in summer | The season's mural behind the masthead | screens/paper-3-no-events-week.jpg | Autumn, winter and spring are drawn. No more concept art needed (pt 3308) |
 D | Conditions | What helps or harms the company now, and for how long | screens/paper-1-quiet-week.jpg | "This Week" on the paper has them; v5 also has a list of its own. No more concept art needed (pt 3308) | Paper.tsx:236
 D | Calendar | The year in seasons and weeks, what was and what is known to come | screens/calendar-*.jpg | Accepted (pt 3415, E-0720) | Paper.tsx:267
@@ -153,6 +153,7 @@ D | A merc's page | Everything about one | merc/unit-page-1-merc.jpg, merc/unit-
 D | A thrall's page | | merc/unit-page-3-thrall.jpg, merc/unit-page-4-thrall-with-everything.jpg | |
 D | A captive's page | | merc/unit-page-5-captive.jpg, merc/unit-page-6-captive-wolfkin.jpg | | Merc.tsx:455
 D | Roster | Everybody in one list, by any skill, attribute or workplace; mercs and thralls; the highlighted one large at the right | roster-guide/*.jpg | Accepted (pt 3314, E-0715); the painting for the look, the playable mock for the rest: https://claude.ai/artifact/6qdnmeSyxj86tiAszExeYQ | Roster.tsx:133
+T | Captive list | Every captive in one list, on a screen of their own beside the Roster |  | Asked for (pt 3437); the Roster is for mercs and thralls only (pt 3294) | Roster.tsx:24, Pens.tsx
 L | Relations | Family, friends, rivals, lovers, what they think of each other | | Left out of the unit page for now. Later, together as one company history (pt 2879) | Relations.tsx:41
 L | Memories | One unit's own story, entry by entry | | Later, together as one company history (pt 2879) | Chronicle.tsx:27
 L | Talk | The AI conversation: the face changes, bubbles, Say or Do; the AI off |  | After v6 is released (pt 3050, FT-154) | chat.tsx:43

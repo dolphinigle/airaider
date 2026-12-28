@@ -93,8 +93,8 @@
  },
  "easterner-woman/thrall-crossbow-1": {
   "carry": "Crossbow cradled in both arms",
-  "a": "She peeks over her pale crossbow at a straw owl, her friend holding a paper lantern close, bashful.",
-  "b": "She hunches her shoulders as the bolt sticks in the straw owl, her friend raising the lantern, shyly pleased.",
+  "a": "She holds her pale crossbow level, a small teacup balanced on its stock, her friend watching closely, bashful.",
+  "b": "She sinks into a deep crouch, the teacup still upright, her friend clapping silently, shyly pleased.",
   "other": "friend",
   "angry": "She points one long trembling sleeve straight ahead, crossbow hugged tight, glaring without a word.",
   "leisure": "She whispers secrets to a small owl perched on her long sleeve, quietly happy.",
@@ -259,9 +259,9 @@
  },
  "westerner-woman/thrall-draconic-1": {
   "celebrate": "She hides a huge grin behind both hands while her blue dragon curls proudly round her.",
-  "a": "She leans up to whisper into her sapphire dragon's ear, a pale ghost waiting before them, bashful.",
-  "b": "She shrinks back, hands over her mouth, as the dragon breathes blue light and the pale ghost bows, blushing.",
-  "other": "pale ghost",
+  "a": "She stretches a length of climbing rope wide between her hands, facing her sapphire dragon's lowered head, bashful.",
+  "b": "She loops the climbing rope over the sapphire dragon's swept-back horns, the dragon going cross-eyed, smiling shyly.",
+  "other": "",
   "rest": "She sits back to back with her blue dragon, poncho pulled over her nose, both nodding off."
  },
  "westerner-woman/thrall-draconic-2": {
@@ -325,9 +325,9 @@
  },
  "elf-man/thrall-crossbow-2": {
   "leisure": "He lets a small deer nibble leaves from his chained hands, blushing and trying not to smile.",
-  "a": "He holds the light crossbow at his waist, leaning toward a pine cone on a stump, scowling.",
-  "b": "He rocks back, crossbow still at his waist, as the stone flips the pine cone away, blushing.",
-  "other": "",
+  "a": "He hunches over a light crossbow at his waist, waxing its double string beside a grateful captive, scowling.",
+  "b": "He jerks his face away, wax lump waving, as the grateful captive pats his shoulder, blushing.",
+  "other": "grateful captive",
   "rest": "He dozes on his feet against a mossy post, ankles crossed, crossbow dangling, still frowning."
  },
  "elf-woman/thrall-fire-1": {
@@ -1880,8 +1880,8 @@
   "other": ""
  },
  "northerner-man/thrall-lightning-2": {
-  "a": "He whirls his crackling grappling hook overhead on its chain beside a thick timber post, stern.",
-  "b": "He hauls the chain taut, the hook biting the post and lightning lifting his hair, unmoved.",
+  "a": "He squats and grips the short-held chain, his three-pronged hook clamped round a boulder between his feet, stern.",
+  "b": "He straightens, the boulder hanging at his knees, blue-white lightning crackling up the chain and lifting his hair, unmoved.",
   "other": "",
   "rest": "He sits with his mail shirt spread over one outstretched leg, patiently pinching broken rings shut.",
   "talk": "He hooks the grapple over his own raised forearm, patiently showing how it grips a wall."
@@ -2043,8 +2043,8 @@
   "leisure": "She holds a small hand mirror by her chin, pretending to find no reflection, thoroughly delighted."
  },
  "catkin-woman/thrall-frost-2": {
-  "a": "She holds her folded ivory fan to her chest in both cuffed hands before a plain breastplate, composed.",
-  "b": "She sweeps the opened fan outward, and white frost ferns spread across the whole breastplate, regally satisfied.",
+  "a": "She holds her open ivory fan flat in both cuffed hands, a loose snow heap on it, composed.",
+  "b": "She lifts the fan to her chin, the snow heap risen into a tiny turreted palace, regally satisfied.",
   "other": "",
   "rest": "She leans her back against a frosted post, slowly fanning her closed eyes, weary but dignified.",
   "angry": "She opens her frosted fan before her face, only her narrowed eyes showing, icily silent."
@@ -2057,8 +2057,8 @@
   "celebrate": "She twirls the three feathers overhead, embers spiralling round her like a skirt, laughing grandly."
  },
  "elf-woman/thrall-dark-2": {
-  "a": "She pulls her starry dark orb back to her hip, facing a shadow copy of herself, glaring.",
-  "b": "She thrusts her palm out, and the orb punches through the shadow copy's chest, fiercely smug.",
+  "a": "She stretches both arms wide, the starry dark orb resting on her right palm, glaring.",
+  "b": "She dips her left shoulder, the orb rolling across her back onto her left palm, fiercely smug.",
   "other": ""
  },
  "northerner-woman/thrall-dark-1": {
@@ -2160,8 +2160,8 @@
   "leisure": "She stretches a loop of string between her own fingers and the giant crimson ones, shyly amused."
  },
  "westerner-woman/thrall-lightning-2": {
-  "a": "She bends over a tiny drawn ballista on the workbench, laying a sparking copper nail in it, cold-eyed.",
-  "b": "She flicks the trigger, and the nail streaks white-blue into a small wooden block, coldly satisfied.",
+  "a": "She holds a square copper nail well away from another gripped in a small bench clamp, cold-eyed.",
+  "b": "She brings the nail close, and white-blue lightning snaps between the two points, coldly satisfied.",
   "other": "",
   "rest": "She half-sits on a wooden crate, chipping hard army bread apart with a copper nail, coldly tired."
  },
@@ -2257,8 +2257,8 @@
   "surprised": "He swoons backward, one wrist to his brow, his big hat held over his hips.",
   "torn": "doublet in ribbons, cape burnt to rags, one breeches leg ripped to the thigh",
   "celebrate": "He sweeps a deep bow, hat held out wide, golden sparks showering over him.",
-  "a": "He thrusts his flaming palm toward a potted rose, green-glowing hand drawn back, the rose charred black, dramatic.",
-  "b": "He sweeps his green-glowing palm forward, flaming hand drawn back, the potted rose blooming red again, awaiting applause.",
+  "a": "He raises his flaming palm to his hat, its proud feather burnt to a black stub, dramatic.",
+  "b": "He sweeps his green-glowing palm over the hat, the feather springing back tall and full, awaiting applause.",
   "other": "",
   "windup": "He leans back to the left with a flourish, flaming sword drawn back high above his head.",
   "attack": "He lunges deep to the right, flaming sword thrust out at full reach, chain streaming, beaming.",
@@ -2321,8 +2321,8 @@
   "rest": "She nods off sitting up, needle still raised, while glowing thread birds draw a shawl round her."
  },
  "westerner-man/thrall-lightning-1": {
-  "a": "He leans back in his plank, the copper rod at his belt sparking beside a brass ball, sour.",
-  "b": "He juts his hip forward, and violet lightning jumps from the rod to the ball, scowling.",
+  "a": "He stands heel to toe on a low beam, his neck plank dipping left, copper rod crackling, sour.",
+  "b": "He sways and dips the plank right, violet lightning snapping off the copper rod's tip, scowling.",
   "other": "",
   "rest": "He squats low, his raised knees propping up the neck plank from below, eyes shut, sourly relieved."
  },
@@ -2367,8 +2367,8 @@
   "leisure": "She paints a little goldfish of fire into an empty glass bowl on her palm, quietly charmed."
  },
  "dragonkin-woman/thrall-dark-1": {
-  "a": "She cowers behind a half-open black umbrella, a fizzing pink flask on a stool ahead, nervous.",
-  "b": "She shoves the umbrella wide, its pouring shadow smothering the flask's pink burst, startled but brave.",
+  "a": "She sits with her open black umbrella across her lap, pushing a needle through its rim, nervous.",
+  "b": "She pulls the thread up high, and soft shadow puffs from the rim into her face, wide-eyed and startled.",
   "other": "",
   "rest": "She sits with legs stuck straight out, stockings drying on her umbrella's ribs, sighing with relief.",
   "celebrate": "She jumps with both feet into a puddle of soft shadow, umbrella held high, giggling.",
@@ -2382,8 +2382,8 @@
   "rest": "He lounges in an armchair of heaped snow, cup on his knee, eyes half shut."
  },
  "dragonkin-woman/thrall-lightning-1": {
-  "a": "She holds her open black lace fan back at her shoulder, facing a small dull silver crown, regal.",
-  "b": "She sweeps the fan forward, and white-gold lightning ripples over the crown, lighting its gems, coolly satisfied.",
+  "a": "She stands tall with a teacup balanced on her head, black lace fan folded at her chest, regal.",
+  "b": "She sinks into a curtsy, fan snapped open and forking white-gold lightning, the teacup still level, serenely proud.",
   "other": ""
  },
  "westerner-man/thrall-dark-1": {
@@ -2744,8 +2744,8 @@
   "surprised": "He staggers backward, arms flung wide, the crimson bow flickering out of his hand, shocked.",
   "torn": "hide jerkin ripped open across the chest, half-cape in shreds, one trouser leg split",
   "celebrate": "He leans back and shoots one crimson arrow straight up at the sky, laughing at last.",
-  "a": "He draws his crimson light bow to his cheek, aiming at an unlit candle on a post, intent.",
-  "b": "He opens his drawing hand, the bowstring quivering, the arrow gone past and the candle now burning, quietly weary.",
+  "a": "He half draws his empty crimson light bow, a full water cup balanced on his raised elbow, watchful.",
+  "b": "He draws the glowing string slowly to his cheek, the cup on his elbow unspilled, quietly weary.",
   "other": "",
   "windup": "He leans far back to the left, hauling the crimson bowstring past his ear, grimly focused.",
   "attack": "He lunges to the right behind the outstretched crimson bow, string hand flung back, the burning arrow flying.",
@@ -2922,9 +2922,9 @@
   "rest": "She leans back against a block of ice, pressing a cold chip to her sore shoulder, unbothered."
  },
  "dragonkin-woman/thrall-frost-2": {
-  "a": "She trails her glittering frost veil behind one shoulder as the gambler reaches for a golden goblet, velvety.",
-  "b": "She sweeps the veil forward, and the gambler stands frosted white, arm still outstretched, knowingly amused.",
-  "other": "gambler",
+  "a": "She floats her glittering frost veil over two ivory dice on her open palm, eyelids low, velvety.",
+  "b": "She whisks the veil aside, showing both dice locked inside a clear ice cube, knowingly amused.",
+  "other": "",
   "rest": "She reclines on one elbow, a fold of frost veil laid over her eyes, sighing softly.",
   "leisure": "She builds a small card house, freezing each card in place, coolly amused at her cheating."
  },
@@ -2984,21 +2984,21 @@
   "grip": "right hand"
  },
  "easterner-man/thrall-dark-2": {
-  "a": "He kneels with one palm pressed to the floor, eyes on a single falling leaf, watchful.",
-  "b": "He sweeps the palm up, and curved black shadow blades spring from the floor, splitting the leaf, grave.",
+  "a": "He kneels beside a small steaming teacup, one palm pressed flat to the floor, watchful.",
+  "b": "He raises the palm, and curved black shadow blades rise in a ring round the teacup, grave.",
   "other": ""
  },
  "orc-woman/thrall-frost-2": {
-  "a": "She rears back with cheeks puffed, frosty horn at her lips, before a bubbling purple potion pot, flushed.",
-  "b": "She leans in and blows icy mist from the horn, freezing the purple splash mid-air, roguish.",
+  "a": "She holds her frosty drinking horn level above a round glass bottle, hip cocked, winking, roguish.",
+  "b": "She tips the horn, and icy mist pours down, frosting the round bottle white, laughing heartily.",
   "other": "",
   "rest": "She sleeps sprawled on her back like a star, frosty horn on her belly, snoring cheerfully.",
   "idle": "She blows frosty mist off her horn's rim toward the viewer, hand on hip, grinning boldly.",
   "sad": "She bows her head over the small brass ice tongs cupped between her palms, quietly homesick."
  },
  "westerner-man/thrall-elemental-2": {
-  "a": "He holds the bone whistle at his chained chest, a toy sailing ship hovering limp-sailed before him, grinning.",
-  "b": "He bends and blows the whistle, and pale wind fills the toy ship's sails and tips it upward, defiantly merry.",
+  "a": "He puffs his cheeks over the bone whistle in his chained hands, sailcloth hanging limp from his shoulders, grinning.",
+  "b": "He blows hard, pale wind curling round behind him and swelling the sailcloth like a ship's sail, defiantly merry.",
   "other": ""
  },
  "catkin-woman/thrall-dark-1": {
@@ -3051,26 +3051,26 @@
   "leisure": "He squats, drawing a running antelope in the sand with a dart tip, faintly smiling."
  },
  "northerner-man/thrall-ranged-unorthodox-2": {
-  "a": "He swings the weighted net back past his shoulder while a padded jester skips before him, staring coldly.",
-  "b": "He flings both arms forward and the net drops over the flailing padded jester, face blank.",
+  "a": "He grips the gathered top of his weighted net, a padded jester bundled inside at his feet, staring coldly.",
+  "b": "He hauls the net up to his chest, the padded jester's legs kicking through the knotted cords, face blank.",
   "other": "padded jester"
  },
  "orc-man/thrall-crossbow-2": {
-  "a": "He hunches over his sturdy crossbow, aiming a blunt bolt at a knee-high toy windmill, biting his lip.",
-  "b": "He straightens and lowers the crossbow as the toy windmill's struck sails whirl round, smiling bashfully.",
+  "a": "He sits with his crossbow at his knee, wrapping fluffy wool round a blunt bolt's wooden head, careful.",
+  "b": "He bops himself on the forehead with the wool-padded bolt, one eye shut, smiling bashfully.",
   "other": "",
   "rest": "He sleeps slumped on a small millstone, an empty flour sack round his shoulders like a shawl, peaceful.",
   "celebrate": "He wheels both arms round like windmill sails, belly bouncing, laughing with rosy cheeks."
  },
  "southerner-man/thrall-throwing-2": {
-  "a": "He draws the three-bladed knife back beside his hip, facing a lantern-lit log post, eyes watchful.",
-  "b": "He sweeps his arm out flat, the three-bladed knife now stuck in the lantern-lit post, face composed.",
-  "other": ""
+  "a": "He sits oiling his three-bladed knife with a cloth, a sleeping thrall propped against his shoulder, calm.",
+  "b": "He draws the cloth slowly out along one curved blade, glancing down at the snoring sleeping thrall, quietly tender.",
+  "other": "sleeping thrall"
  },
  "orc-man/thrall-throwing-2": {
-  "a": "He cocks a curved throwing stick behind his head, facing an empty wooden throne, sneering.",
-  "b": "He whips his arm down, and the curved stick sends the throne crashing over backward, laughing.",
-  "other": "",
+  "a": "He hooks his curved throwing stick under the rim of a stiff guard's helmet, sneering.",
+  "b": "He flicks the curved stick upward, and the helmet hops off the stiff guard's bald head, laughing.",
+  "other": "stiff guard",
   "celebrate": "He clacks two curved sticks together above his head, dancing on bent knees, cackling."
  },
  "southerner-woman/thrall-crossbow-2": {
@@ -3106,9 +3106,9 @@
   "celebrate": "She stands on her hands, spinning her lasso round one raised ankle, radiant with pride."
  },
  "westerner-woman/thrall-bow-2": {
-  "a": "She draws her elm bow at a wheeled wooden boar, a frightened maid crouching behind her, worried.",
-  "b": "She looses the elm bow, arrow stuck in the wooden boar, as the frightened maid peeks out, brave.",
-  "other": "frightened maid",
+  "a": "She sits on a stool, tying a grey feather to an arrow as a goose stretches to nip it, worried.",
+  "b": "She lifts the feathered arrow out of reach and gently holds back the honking goose, tender.",
+  "other": "",
   "rest": "She has nodded off on a tree stump, a half-feathered arrow slipping from her fingers."
  },
  "elf-woman/thrall-ranged-unorthodox-2": {
@@ -3119,13 +3119,13 @@
   "leisure": "She flicks up goat knucklebones and catches them on the back of her hand, gleeful."
  },
  "northerner-woman/thrall-bow-2": {
-  "a": "She lounges against a hay bale, drawing her hazel bow at a painted wooden wolf, yawning.",
-  "b": "She sinks deeper into the hay bale, hazel bow drooping, an arrow in the wooden wolf's nose, drowsy.",
+  "a": "She sits cross-legged, hazel bow across her lap, sliding a beeswax lump up the string, yawning widely.",
+  "b": "She slumps over the hazel bow, beeswax lump slid down to the string's end, eyes shut, drowsy.",
   "other": ""
  },
  "easterner-man/thrall-ranged-unorthodox-2": {
-  "a": "He raises a cord-wound wooden top over an upturned tub where a small painted top spins, focused.",
-  "b": "He yanks the braided cord back as his iron-rimmed top knocks the painted one off the tub, chuckling.",
+  "a": "He stretches his braided cord tight, left hand high, a wooden top spinning at that end, focused.",
+  "b": "He lifts his right hand high, the wooden top whirring down the cord to his left, chuckling.",
   "other": "",
   "rest": "He sits fast asleep, tipped far over sideways like a stopped top, throwing cord trailing from his fingers.",
   "leisure": "He swings a wooden cup-and-ball toy, knees bent, catching the ball with a delighted grin."
@@ -3136,8 +3136,8 @@
   "other": ""
  },
  "dragonkin-man/thrall-bow-2": {
-  "a": "He draws the red flatbow with a burning arrow toward an unlit brazier, wooden mask on his brow, gentle.",
-  "b": "He lowers the red flatbow and touches his wooden mask as the brazier blazes up, smiling softly.",
+  "a": "He holds a pitch-wrapped arrow before his puffed cheeks, wooden mask pushed up on his brow, shy.",
+  "b": "He breathes a tiny flame, and the arrow's pitch tip flares up bright, softly smiling.",
   "other": "",
   "rest": "He sits back on his heels, kneading his sore bow shoulder, mask on one knee, peaceful.",
   "celebrate": "He shoots a burning arrow straight up overhead, leaning far back, laughing with delight."
@@ -3148,9 +3148,9 @@
   "other": ""
  },
  "dragonkin-woman/thrall-throwing-2": {
-  "a": "She holds a steel hairpin back beside her cheek, facing a towering wig on a stand, chatting brightly.",
-  "b": "She flings her arm forward, and the beaded hairpin sticks in the wig's top curl, beaming with delight.",
-  "other": "",
+  "a": "She holds up a seated friend's long twist of hair, a beaded steel hairpin raised beside it, chatting.",
+  "b": "She slides the beaded hairpin through the coiled hair, the seated friend patting it happily, beaming.",
+  "other": "seated friend",
   "rest": "She slouches on a stool, fishing forgotten hairpins out of her tangled hair one by one, yawning.",
   "sad": "She stands with half her hair pinned up and half fallen, arms limp, silent for once.",
   "idle": "She slides a long hairpin into her piled-up hair, violet roll under one arm, smiling brightly."
@@ -3163,26 +3163,26 @@
   "talk": "He holds a wetted finger up to the wind, explaining the breeze with bright-eyed excitement."
  },
  "westerner-woman/thrall-firearm-2": {
-  "a": "She levels her long horse pistol at a straw coachman dummy in a tall plumed hat, smiling sweetly.",
-  "b": "She lets the smoking pistol kick upward as the plumed hat spins off the straw coachman, slyly amused.",
+  "a": "She slides one hand inside her long coat, the other hand touching her lips, smiling sweetly.",
+  "b": "She whips her long horse pistol out upright beside her cheek, coat flaring open, slyly amused.",
   "other": "",
   "rest": "She reclines on one hip along the ground, sipping from a stolen silver flask, lazily smiling."
  },
  "easterner-man/thrall-bow-2": {
-  "a": "He draws his pellet bow at a crow pecking the bread on a sleeping gladiator's lap, coolly blank.",
-  "b": "He looses the string, and the crow flaps off squawking while the sleeping gladiator stirs, secretly relieved.",
+  "a": "He sits back to back with a sleeping gladiator, drawing his empty pellet bow upward, coolly blank.",
+  "b": "He lowers the pellet bow and tugs a blanket over the sleeping gladiator's shoulder, secretly tender.",
   "other": "sleeping gladiator"
  },
  "elf-woman/thrall-ranged-unorthodox-1": {
-  "a": "She holds a glowing green flask behind her shoulder, bowing slightly to a wooden troll, bashful.",
-  "b": "She swings her arm forward, and the flask bursts in green splashes over the troll, wincing sorrily.",
+  "a": "She blows softly down a long pipe, a tiny glowing orange glass bubble at its low end, absorbed.",
+  "b": "She lifts the pipe, cheeks puffed, the glowing bubble swollen into a round flask, bashfully delighted.",
   "other": "",
   "rest": "She sleeps sitting sidelong, cheek on her wicker flask carrier, its coloured glow on her peaceful face."
  },
  "elf-man/thrall-throwing-2": {
-  "a": "He lifts a steel-edged card beside his face while a spectator holds out a long red rose, winking.",
-  "b": "He flicks his wrist forward, and the card snips off the rose's bloom as the spectator gasps, smouldering.",
-  "other": "spectator",
+  "a": "He hides his mouth behind a wide fan of magenta cards, one eyebrow raised, teasing.",
+  "b": "He sweeps the closed fan down to his hip, one magenta card held at his lips, smouldering.",
+  "other": "",
   "rest": "He lolls sideways in an armchair, one long leg over its arm, cards slipping from his fingers, spent.",
   "leisure": "He rehearses smouldering looks into a small hand mirror, one eyebrow raised, thoroughly charmed.",
   "idle": "He trails his fanned cards slowly down his own neck, head tilted, smiling warmly at the viewer."
@@ -3195,21 +3195,21 @@
   "celebrate": "She parades with her blunderbuss upside down on her shoulder, saluting mockingly, roaring with laughter."
  },
  "elf-man/thrall-ranged-unorthodox-1": {
-  "a": "He holds his long staff sling back over his shoulder, a red apple in its cradle, wistful.",
-  "b": "He whips the staff sling forward, and the red apple drops into a wicker basket, softly smiling.",
+  "a": "He stretches his long staff sling up into a little apple tree, its cradle cupping one apple, wistful.",
+  "b": "He draws the staff sling down to his chest, the red apple resting in its cradle, softly smiling.",
   "other": "",
   "rest": "He sleeps leaning back on his stone sack, one arm raised as if picking an apple."
  },
  "dragonkin-woman/thrall-crossbow-2": {
-  "a": "She aims her flower-painted crossbow at three little wooden ducks on a shelf, tongue out, playful.",
-  "b": "She bounces back from the shot as the middle duck flips upside down, laughing merrily.",
-  "other": "",
+  "a": "She tucks her flower-painted crossbow under her chin like a fiddle, a grim guard frowning beside her, playful.",
+  "b": "She saws a blunt bolt across the crossbow's string, singing, as the grim guard bursts out laughing, merry.",
+  "other": "grim guard",
   "rest": "She sits wide-legged, crunching a big toffee apple, chain heaped in her lap, tired but grinning."
  },
  "easterner-man/thrall-crossbow-1": {
-  "a": "He crouches with his hill crossbow raised at a striped straw tiger swinging toward him on a rope, glaring.",
-  "b": "He surges up behind the crossbow as the straw tiger jerks backward, a bolt in its chest, snarling.",
-  "other": "",
+  "a": "He grips his big crossbow crosswise at his chest, a keeper hanging on to drag it down, glaring.",
+  "b": "He heaves the crossbow above his head, the keeper dangling from it with kicking feet, snarling.",
+  "other": "keeper",
   "rest": "He sits with one leg stretched out, tearing sugar cane with his teeth, spent but wary.",
   "celebrate": "He clings high on a bamboo pole by his legs, brandishing his crossbow and howling, wildly proud.",
   "surprised": "He teeters on his ringed foot, trousers ripped, jabbing his crossbow at empty air, wild-eyed."
@@ -3222,57 +3222,57 @@
   "leisure": "He weaves a small fish trap from willow twigs, peering through it with one merry eye."
  },
  "catkin-man/thrall-throwing-1": {
-  "a": "He heaves a knobbed club behind his head, facing a small barred practice gate, teeth bared.",
-  "b": "He hurls his arm down, and the club crashes through the gate in flying splinters, roaring.",
+  "a": "He heaves both knobbed clubs high above his head over a small, battered barrel, teeth bared.",
+  "b": "He slams both clubs down together, the barrel bursting into staves and bent hoops, roaring.",
   "other": "",
   "rest": "He sprawls face down over his two clubs, fists still gripping them, growling in his sleep."
  },
  "catkin-woman/thrall-bow-2": {
-  "a": "She draws a fork-headed arrow at a straw peacock showing off its tail on a perch, envious.",
-  "b": "She looses, bow arm thrust forward, and the peacock tumbles off in a burst of feathers, spitefully pleased.",
+  "a": "She holds out her slim fowling bow, a bucket of stones dragging her bow arm down, bitter.",
+  "b": "She heaves the bow arm up to shoulder height, the bucket of stones swinging from it, teeth gritted, proud.",
   "other": "",
   "leisure": "She flicks pebbles into a small clay cup, one eye narrowed, grimly determined never to miss.",
   "celebrate": "She sweeps a deep, mocking curtsey, bow held out wide, grinning with bitter triumph."
  },
  "southerner-woman/thrall-firearm-1": {
-  "a": "She holds a silver duelling pistol upright before her face, saluting a lit candle on a stand, composed.",
-  "b": "She levels the pistol with both hands close, smoke curling, the candle's flame snuffed out, proud.",
-  "other": "",
+  "a": "She pours powder into an upright silver pistol, little finger raised, a stiff guard holding a tray, composed.",
+  "b": "She lays the silver pistol on the tray with a gracious nod, the stiff guard bowing, proud.",
+  "other": "stiff guard",
   "sad": "She holds a heavy old house key to her breast in both chained hands, quietly heartbroken."
  },
  "southerner-man/thrall-firearm-2": {
-  "a": "He thrusts his four-barrelled pistol two-handed at four clay jugs on a plank, shouting, fiery.",
-  "b": "He jolts back as four flames leap from the barrels and all four jugs shatter, defiant.",
-  "other": "",
+  "a": "He thrusts his four-barrelled pistol skyward in both hands, a frightened captive crouched behind him, shouting, fiery.",
+  "b": "He rocks on bent knees as four flames roar upward, the frightened captive covering his ears, defiant.",
+  "other": "frightened captive",
   "rest": "He sits wide-kneed, scrubbing soot from his pistol's four barrels with a rag, weary but unbowed."
  },
  "westerner-man/thrall-throwing-2": {
-  "a": "He swings a lit fire pot low behind him, a shivering captive huddled by a cold brazier, reassuring.",
-  "b": "He tosses underhand, and the brazier blazes up as the shivering captive stretches out his hands, warm.",
+  "a": "He kneels stirring a small pan of soup over his lit clay fire pot beside a shivering captive, reassuring.",
+  "b": "He lifts the steaming ladle from the pan to the shivering captive's lips, smiling warmly.",
   "other": "shivering captive"
  },
  "catkin-woman/thrall-throwing-2": {
-  "a": "She pinches a slim iron spike beside her ear, squinting at a big padlock on a post, sly.",
-  "b": "She darts her hand forward, and the spike fills the keyhole as the padlock springs open, smirking.",
+  "a": "She holds a big padlock against her furry ear, easing an iron spike into its keyhole, sly.",
+  "b": "She twists the iron spike and holds out the big padlock as it springs open, smirking.",
   "other": "",
   "rest": "She dozes slumped against a locked gate, one finger still stuck in its keyhole, smiling faintly."
  },
  "wolfkin-woman/thrall-firearm-2": {
-  "a": "She aims her ornate pistol at a red paint pot hanging before a blank canvas, hip cocked, flirtatious.",
-  "b": "She tosses her hip as the pistol flashes and the pot bursts red across the canvas, winking.",
+  "a": "She holds up her ornate pistol's shiny round pommel as a mirror, dabbing red on her lips, flirtatious.",
+  "b": "She lowers the pistol to her cocked hip and blows a kiss from her red-tipped fingers, winking.",
   "other": "",
   "rest": "She kneels with both elbows on a painter's stool, nibbling the still-life grapes, sighing happily.",
   "celebrate": "She poses on tiptoe like a victory statue, holding an empty picture frame around herself, laughing."
  },
  "dragonkin-man/thrall-bow-1": {
-  "a": "He balances on one leg among reeds, black bow drawn low at a floating gourd, fangs bared.",
-  "b": "He holds the one-legged pose, bowstring loosed, the barbed arrow stuck in the bobbing gourd, snarling silently.",
+  "a": "He stands tall on one leg atop a mossy stump, black bow drawn at the sky, fangs bared.",
+  "b": "He sinks into a deep one-legged squat on the stump, black bow still drawn, snarling silently.",
   "other": "",
   "sad": "He lifts his snout in a soundless call, his bow trailing from one claw, forlorn."
  },
  "orc-woman/thrall-throwing-2": {
-  "a": "She heaves an iron wedge high behind her head before a cracked grey boulder, scowling.",
-  "b": "She whips her arm down, the wedge bites deep and the boulder falls in two halves, grumbling.",
+  "a": "She raises an iron wedge high over another wedge set in a knee-high stone, sleepily scowling.",
+  "b": "She pounds wedge onto wedge, and a crack jumps down the knee-high stone, grumbling.",
   "other": "",
   "angry": "She grinds two iron wedges together edge on edge, sparks spraying, glaring sullenly."
  },
@@ -3318,14 +3318,14 @@
   "other": ""
  },
  "catkin-man/thrall-bow-1": {
-  "a": "He twists at the waist, horse bow drawn over his shoulder at a hide shield behind him, tired-eyed.",
-  "b": "He stays twisted round, string hand flung open, an arrow quivering in the hide shield, calmly watchful.",
+  "a": "He steps through his unstrung horse bow and leans, bending it round his thigh, weary-eyed.",
+  "b": "He slides the string's loop over the bent bow's tip and eases upright, quietly content.",
   "other": "",
   "rest": "He sleeps flat on his back, head on his quiver, still gripping his bow, frowning."
  },
  "orc-man/thrall-bow-1": {
-  "a": "He leans back, teakwood bow aimed steeply up at a wooden gull atop a little mast, squinting.",
-  "b": "He lowers the bow and shades his eyes as the wooden gull tumbles off the mast, beaming warmly.",
+  "a": "He leans back and draws his broad teakwood bow straight up, a whistling arrow on the string, squinting.",
+  "b": "He holds the empty teakwood bow aside and shades his eyes, gazing straight up, beaming warmly.",
   "other": "",
   "rest": "He sleeps seated in a big coil of ship's rope, legs hanging out, one ear pricked.",
   "leisure": "He looks through the wrong end of a small brass spyglass at his own boot, chuckling."
@@ -3351,8 +3351,8 @@
   "grip": "both hands"
  },
  "catkin-woman/thrall-crossbow-2": {
-  "a": "She aims her pellet crossbow at a clay plate held out sideways by a timid captive, scowling.",
-  "b": "She rocks back with the crossbow as the plate shatters in the timid captive's hand, grumpily relieved.",
+  "a": "She holds her ash-wood crossbow butt-down above a walnut on a stump, a timid captive watching, scowling.",
+  "b": "She thumps the crossbow butt down, turning her face away as the timid captive reaches for the cracked walnut, grumpy.",
   "other": "timid captive",
   "rest": "She sleeps sitting in a big grape basket, legs and tail hanging over the rim, still scowling.",
   "celebrate": "She pumps one small fist at her hip, face turned away, tail bolt upright with secret joy."
@@ -3365,8 +3365,8 @@
   "angry": "He unstrings his bow with trembling hands, lower lip pushed out, too hurt to look up."
  },
  "elf-man/thrall-firearm-2": {
-  "a": "He aims his silver-mounted pistol two-handed at the rope of a black flag on a short mast, haughty.",
-  "b": "He raises the smoking pistol in both hands as the black flag drops down the mast, coldly triumphant.",
+  "a": "He stands on a plank tipping left across a log, silver-mounted pistol held level in both hands, haughty.",
+  "b": "He sways as the plank tips right across the log, his silver-mounted pistol still perfectly level, coldly composed.",
   "other": ""
  },
  "orc-woman/thrall-firearm-2": {
@@ -3381,19 +3381,19 @@
   "other": ""
  },
  "southerner-woman/thrall-ranged-unorthodox-2": {
-  "a": "She draws her bamboo pellet bow at a wooden duck wearing a tiny feathered hat, deadpan.",
-  "b": "She lets the string snap and a clay ball pops the hat off the duck, wryly amused.",
+  "a": "She draws her bamboo pellet bow skyward, a wooden duck sitting upright on her head, deadpan.",
+  "b": "She eases the string forward as the wooden duck slides down over one eye, wryly amused.",
   "other": ""
  },
  "westerner-man/thrall-crossbow-2": {
-  "a": "He lounges on a wine cask, crossbow on his knee, aiming at a corked bottle, drowsy.",
-  "b": "He leans back on the cask as the cork flies and wine fountains from the bottle, contented.",
+  "a": "He lounges on a cask, a cord tying his crossbow's side lever to a wine bottle's cork, drowsy.",
+  "b": "He pulls the side lever back, and the cork pops from the bottle on its cord, contented.",
   "other": ""
  },
  "elf-woman/thrall-crossbow-2": {
-  "a": "She yawns behind one hand, her slim crossbow resting backward over her shoulder, mock-sleepy.",
-  "b": "She winks as a whistling bolt leaves her shoulder and pierces a hanging gourd behind her, mischievous.",
-  "other": "",
+  "a": "She lifts a whistling bolt to her lips beside a dozing guard, crossbow under her arm, sly.",
+  "b": "She blows hard across the whistling bolt, and the guard jumps awake with flung-up hands, mischievous.",
+  "other": "guard",
   "talk": "She makes one hand quack like a duck's bill to the right, mimicking somebody, smirking."
  },
  "northerner-man/thrall-crossbow-2": {
@@ -3402,8 +3402,8 @@
   "other": ""
  },
  "easterner-woman/thrall-ranged-unorthodox-2": {
-  "a": "She twists back with the green net gathered at her shoulder, a small lantern beside her, stern.",
-  "b": "She swings her arms out and the net opens in a perfect circle over three wooden floats, exacting.",
+  "a": "She kneels by a small lantern, green net over her shoulder, face dipped in a water basin, determined.",
+  "b": "She throws her head up from the basin, wet hair flying, one finger raised in counting, stern.",
   "other": "",
   "rest": "She squats on her heels, mending a hole in her net, cord between her teeth, tired but strict."
  },
@@ -3421,8 +3421,8 @@
   "rest": "She sprawls with both boots propped up on her toppled wall gun, chained hands on her belly, happily spent."
  },
  "wolfkin-woman/thrall-bow-1": {
-  "a": "She peeks from her blanket cloak, short bow drawn at a pinecone on a log, watchful.",
-  "b": "She shrinks into her cloak up to the eyes, her arrow standing in the pinecone, bashful.",
+  "a": "She draws her empty short bow from under her blanket cloak, a robin perched on its tip, breathless.",
+  "b": "She eases the string forward, chin sinking into her cloak, the robin still perched there, shyly happy.",
   "other": "",
   "rest": "She kneels low, sipping water from a big folded leaf held in both hands, tired and quiet."
  },
@@ -3433,8 +3433,8 @@
   "talk": "She points the way with an arrow, like a hostess seating her hunting guests, gracious and commanding."
  },
  "southerner-man/thrall-ranged-unorthodox-2": {
-  "a": "He swings his curved wicker scoop far behind him, facing a tall stack of clay pots, earnest.",
-  "b": "He sweeps the scoop forward, and a stone ball smashes the stacked pots to flying pieces, hopeful.",
+  "a": "He reaches his wicker scoop high, a stone ball hanging in the air just above it, eager.",
+  "b": "He sinks into bent knees, the stone ball caught snugly in his lowered wicker scoop, beaming.",
   "other": ""
  },
  "southerner-woman/thrall-ranged-unorthodox-1": {
@@ -3448,9 +3448,9 @@
   "surprised": "She trips over her ankle chain, arms flailing, shield flying from her hand, eyes wide.",
   "torn": "The tunic's shoulder, its side down to the belt, and its short hem",
   "celebrate": "She hops high in her ankle chain, both fists pumping overhead, cheering breathlessly.",
-  "a": "She leans back behind her bronze shield, javelin cocked by her ear, facing a hanging laurel wreath, eager.",
-  "b": "She lunges over her shield, throwing arm flung forward, the javelin flying through the swinging laurel wreath, laughing.",
-  "other": "",
+  "a": "She digs in behind her bronze shield as a sweating rival rams it with a wooden shield, eager.",
+  "b": "She heaves her bronze shield forward, and the sweating rival tips back on both heels, laughing.",
+  "other": "sweating rival",
   "windup": "She crouches back to the left with chained feet together, bronze shield raised high in both hands.",
   "attack": "She flies right in a two-footed jump, slamming the shield rim forward with both hands, grinning fiercely.",
   "carry": "Javelin bundle on the right shoulder, shield on left arm",
@@ -3468,8 +3468,8 @@
   "surprised": "He braces behind his crossbow, jaw slack, as his coat bursts open and the buttons fly.",
   "torn": "the coat burst open over the chest, one sleeve ripped off, the skirts in shreds",
   "celebrate": "He presses his hat to his chest with both hands and lifts his chin, eyes glowing proudly.",
-  "a": "He leans into his tall crossbow, silver bolt levelled at a small snarling wooden werewolf, eyes burning with obsession.",
-  "b": "He rocks back as the crossbow kicks upward, the silver bolt stuck in the wooden werewolf's chest, grimly righteous.",
+  "a": "He crouches over his tall crossbow, lantern held low to the ground, peering at nothing, suspicious.",
+  "b": "He thrusts the lantern high above his horns, the tall crossbow hugged close, eyes blazing with obsession.",
   "other": "",
   "windup": "He leans back to the left, the great crossbow pulled up against his shoulder in both hands.",
   "attack": "He lunges right and fires the crossbow from the hip with both hands, coat flying back, roaring.",
@@ -3478,9 +3478,9 @@
   "grip": "both hands"
  },
  "northerner-man/thrall-ranged-unorthodox-1": {
-  "a": "He spins a wide horsehair loop at his hip, facing a small wooden bull on wheels, fierce.",
-  "b": "He jerks the rope back with both fists, the loop tight round the wooden bull's horns, defiant.",
-  "other": ""
+  "a": "He grips his taut horsehair rope at his waist, a burly guard hauling on the loop end, fierce.",
+  "b": "He throws his whole weight back, and the burly guard lurches forward off balance on the rope, defiant.",
+  "other": "burly guard"
  },
  "southerner-woman/thrall-firearm-2": {
   "a": "She lowers a cup over a lead pistol ball on a small table before a leaning bettor, charming.",
@@ -3493,16 +3493,16 @@
   "other": ""
  },
  "northerner-woman/thrall-throwing-2": {
-  "a": "She lifts a slim knife beside her ear, facing a lady against a wooden board, winking.",
-  "b": "She sweeps her arm forward, and the knife quivers in the board beside the gasping lady, smiling smoothly.",
-  "other": "lady",
+  "a": "She spreads five slim throwing knives like a lady's fan below her eyes, one eye winking, charming.",
+  "b": "She sweeps the fan of knives out to arm's length and dips in a curtsy, smiling smoothly.",
+  "other": "",
   "rest": "She reclines against the bearskin's big head like a pillow, lazily flexing her tired throwing hand.",
   "celebrate": "She works the bearskin's jaw with one hand, making the bear roar along with her laughter."
  },
  "orc-woman/thrall-crossbow-2": {
-  "a": "She aims her red-lacquered crossbow at a mooring post, a pink silk ribbon hanging from the bolt, chattering.",
-  "b": "She bounces on her toes as the bolt hits the post, pink silk streaming out behind it, delighted.",
-  "other": "",
+  "a": "She pulls a pink silk scarf left across the red crossbow on her knees, whispering to a barracks mate, gleeful.",
+  "b": "She whips the pink silk right across the red stock, the barracks mate gasping behind one hand, giggling.",
+  "other": "barracks mate",
   "rest": "She has nodded off sitting up, hair in a towering silk turban, a steamed bun in her mouth."
  },
  "catkin-man/thrall-crossbow-2": {
@@ -3511,14 +3511,14 @@
   "other": ""
  },
  "northerner-woman/thrall-bow-1": {
-  "a": "She draws her short bow downward over a water tub, where a wooden seal's head peeks out, patient.",
-  "b": "She lowers her empty bow as the wooden seal rocks with an arrow in it, water splashing, satisfied.",
+  "a": "She lifts a wooden bucket of ice water over her head, short bow on her back, steadfast.",
+  "b": "She tips the wooden bucket, ice water crashing over her head and shoulders, grimly satisfied.",
   "other": ""
  },
  "catkin-man/thrall-throwing-2": {
-  "a": "He poises a long black dart beside his whiskers, studying a straw man tied in a chair, smiling softly.",
-  "b": "He flicks his chained hands forward, and the straw man slumps with the dart in its chest, coldly amused.",
-  "other": "",
+  "a": "He raises a long black dart over a rival's spread fingers on a small table, smiling softly.",
+  "b": "He taps the dart into the wood between the fingers, the rival cringing away, coldly amused.",
+  "other": "rival",
   "rest": "He sleeps leaning back with his ankles crossed, the dart roll shading his eyes, smiling thinly.",
   "leisure": "He rests his chin on a big hourglass, watching the sand run out, softly delighted."
  },
@@ -3533,8 +3533,8 @@
   "surprised": "She clamps her hat down with both hands as maps burst from her torn jerkin.",
   "torn": "the jerkin at the midriff, one breeches leg and one shin wrap",
   "celebrate": "She tips a hatful of gold coins over her own head, laughing with delight.",
-  "a": "She sweeps her braided whipcord back overhead, eyeing the coin purse dangling from a nervous noblewoman's outstretched fingers, smiling sweetly.",
-  "b": "She snaps her arm forward, the whipcord coiling round the purse as the noblewoman gasps, grinning slyly.",
+  "a": "She lifts her braided whipcord over a toppling iron top, a noblewoman beside her clutching a coin, smiling sweetly.",
+  "b": "She flicks the whipcord down and the iron top spins upright as the noblewoman gasps, grinning slyly.",
   "other": "noblewoman",
   "windup": "She leans away to the left, whipcord hidden behind her back, smiling innocently.",
   "attack": "She lunges right and cracks the whipcord underhand to its full length, tail flung out behind.",
@@ -3543,14 +3543,14 @@
   "grip": "right hand"
  },
  "dragonkin-man/thrall-ranged-unorthodox-1": {
-  "a": "He spreads his hand-bellows wide, its brass nozzle pointed at a sheepskin stretched on a frame, curious.",
-  "b": "He claps the bellows shut, and spiny seed pods burst out and cling to the woolly sheepskin, thrilled.",
+  "a": "He spreads his hand-bellows wide, one spiny seed pod resting on the upturned brass nozzle, curious.",
+  "b": "He claps the bellows shut, and the spiny pod dances in the air above the nozzle, thrilled.",
   "other": "",
   "leisure": "He peers through a magnifying glass at moss growing on his own tail, utterly delighted."
  },
  "elf-woman/thrall-bow-2": {
-  "a": "She draws her black bow close to her chest, facing a red wooden heart holding one arrow, sweetly smiling.",
-  "b": "She leans in as her second arrow splits the first down the middle in the red heart, jealous-eyed.",
+  "a": "She slides a grey-feathered arrow's head along a whetstone, gazing at a small oval portrait, sweetly smiling.",
+  "b": "She lifts the gleaming arrowhead off the whetstone and glares sideways past the small oval portrait, jealous.",
   "other": "",
   "rest": "She dozes on her feet, roped wrists hooked over her upright bow, one jealous eye open."
  },
@@ -3569,8 +3569,8 @@
   "idle": "She yawns hugely, long rod over her shoulder, a plump fish dangling behind her, content."
  },
  "northerner-woman/thrall-crossbow-2": {
-  "a": "She hunches over her short crossbow, aiming at the bung of a small ale keg, scowling.",
-  "b": "She jerks back as the bung pops out and foaming ale arcs into a waiting mug, grudgingly proud.",
+  "a": "She sits on an ale keg, feet against her crossbow's pale limbs, both hands gripping the string, scowling.",
+  "b": "She leans far back on the keg, hauling the string to her belly, teeth gritted, stubborn.",
   "other": ""
  },
  "westerner-man/thrall-ranged-unorthodox-2": {
@@ -3600,14 +3600,14 @@
   "rest": "He squats on his haunches, propped on his upright bow, chewing dried meat, his eyes far away."
  },
  "northerner-woman/thrall-throwing-1": {
-  "a": "She swings a horseshoe back past her knee, facing a wooden horse's head on a stake, tongue out, nervous.",
-  "b": "She stumbles forward, arm flung out, as the horseshoe hooks over the wooden horse's ear, astonished.",
+  "a": "She tosses an iron horseshoe straight up above her head, one eye squeezed shut, arms wobbling, nervous.",
+  "b": "She staggers with one arm raised, the iron horseshoe hooked round her own wrist like a bracelet, astonished.",
   "other": "",
   "leisure": "She kneels, clopping two horseshoes along the ground like trotting hooves, happily lost in play."
  },
  "orc-man/thrall-bow-2": {
-  "a": "He draws his ivory bow at a thread holding a red rose above a handsome rival, slowly smiling.",
-  "b": "He lowers the bow with a wink as the cut rose falls into the handsome rival's hands, flirtatious.",
+  "a": "He cradles his ivory bow like a harp, one finger hooking the string, beside a handsome rival, winking.",
+  "b": "He plucks the string with a flourish, the handsome rival hiding a blush behind one hand, slowly smiling.",
   "other": "handsome rival",
   "rest": "He squats by a small fountain bowl, splashing his hot neck and looking up with a slow smile.",
   "celebrate": "He plucks his white bow like a harp, one hip out, happily serenading the high stands."
@@ -3619,15 +3619,15 @@
   "celebrate": "She spins on one toe, her glowing tail tip drawing a ring of sparks round her, radiant."
  },
  "dragonkin-man/thrall-crossbow-1": {
-  "a": "He balances on one leg, aiming his gilded crossbow beneath his raised knee at a red bladder balloon, smug.",
-  "b": "He flings one arm wide, still on one leg, as the balloon bursts into golden confetti, beaming.",
+  "a": "He flips his gilded crossbow up from behind his back, a red rose between his teeth, smug.",
+  "b": "He catches the gilded crossbow in front one-handed, other arm flung wide, rose still in his teeth, beaming.",
   "other": "",
   "rest": "He hangs both tired arms over the crossbow laid across his shoulders, panting, still smiling for show.",
   "celebrate": "He drops to one knee, gold-feathered bolt between his teeth, arms flung wide, dazzlingly pleased."
  },
  "easterner-woman/thrall-throwing-2": {
-  "a": "She draws back a long celadon-fletched arrow before a slim-necked bronze jar, a nervous novice beside her, encouraging.",
-  "b": "She opens her hand forward as the arrow drops into the jar's neck, the nervous novice clapping, warmly laughing.",
+  "a": "She stands behind a nervous novice, drawing back the novice's hand with a long celadon-fletched arrow, encouraging.",
+  "b": "She swings the nervous novice's arm smoothly forward, the long arrow still in their joined hands, warmly laughing.",
   "other": "nervous novice",
   "rest": "She leans back on both straight arms, a long arrow pinning up her hair, contentedly tired.",
   "idle": "She balances a long arrow upright on one fingertip, sleeve falling back, smiling confidently at the viewer.",
@@ -3666,8 +3666,8 @@
   "rest": "He sits back against a water jar, damp cloth over his tired eyes, lens in his lap, sighing."
  },
  "elf-woman/thrall-holy-2": {
-  "a": "She raises her chained hands, three spinning rings of light hovering beside a tall wax pillar, expressionless.",
-  "b": "She drops her chained hands, and the three rings slice the wax pillar into four equal pieces, ice-cold.",
+  "a": "She holds her wrist chain taut, left hand high, three spinning rings of light balanced beside it, expressionless.",
+  "b": "She raises her right hand and lowers her left, the three rings rolling down the taut chain, ice-cold.",
   "other": ""
  },
  "dragonkin-woman/thrall-fae-2": {
@@ -4074,8 +4074,8 @@
   "other": ""
  },
  "elf-man/thrall-draconic-2": {
-  "a": "He stands rigid before one tall incense stick, his dragon-head gauntlet drawn back at his hip, stern.",
-  "b": "He punches the gauntlet forward, its jaws blasting violet fire over the smoking incense tip, utterly expressionless.",
+  "a": "He stands at rigid attention, dragon-head gauntlet raised with jaws open, a small brush held ready, stern.",
+  "b": "He scrubs the small brush across the dragon-head gauntlet's steel teeth, violet smoke puffing from its jaws, solemn.",
   "other": "",
   "idle": "He stands stiffly at attention, dragon gauntlet held level, its violet fire burning steadily, stone-faced.",
   "leisure": "He toasts a chestnut in his gauntlet's violet breath, timing it by a small hourglass, perfectly serious.",
@@ -4561,8 +4561,8 @@
   "rest": "She kneels with folded arms on her boar's broad back, chin on top, tired and wry."
  },
  "elf-man/thrall-draconic-1": {
-  "a": "He stands with iron-bracered forearms lowered, his copper-green dragon facing him with fire-swollen cheeks, stone-faced.",
-  "b": "He crosses both bracers before his chest, the dragon's flame splitting harmlessly around him, utterly calm.",
+  "a": "He holds one forearm out low, his copper-green dragon gnawing happily on the thick iron bracer, stone-faced.",
+  "b": "He raises that forearm high, the copper-green dragon still clamped on, its front feet dangling, utterly calm.",
   "other": ""
  },
  "wolfkin-woman/thrall-animal-companion-1": {
@@ -4818,5 +4818,50 @@
   "windup": "He winds far back to the left, the frosted sled whip swung high behind him, grinning fiercely.",
   "attack": "He lunges far to the right, cracking the frosted sled whip at full length, howling loudly.",
   "carry": "Coiled whip over the left shoulder, right paw waving"
+ },
+ "easterner-man/thrall-blood-2": {
+  "a": "He squats wide, chained wrists low, scooping a glowing crimson wave between his open palms, grinning wildly.",
+  "b": "He heaves both palms overhead, the crimson wave curling over and crashing on his own head, roaring with laughter.",
+  "other": ""
+ },
+ "wolfkin-woman/thrall-fire-2": {
+  "a": "She balances on one leg, arms spread, leaning left, a small flame bird perched on each hand, cheerful.",
+  "b": "She wobbles far right on the same leg, both flame birds flapping hard on her hands, laughing.",
+  "other": ""
+ },
+ "northerner-man/thrall-firearm-2": {
+  "a": "He hunches forward, arms crossed, each hand on a pistol grip at his sash, one eyebrow raised, sly.",
+  "b": "He throws his chest out and both arms wide, a pistol pointing skyward in each hand, grinning warmly.",
+  "other": ""
+ },
+ "wolfkin-man/thrall-bow-2": {
+  "a": "He holds black bow and white-feathered arrow up before his eyes, an attendant kneeling beside him, coolly critical.",
+  "b": "He drops the arrow into the kneeling attendant's raised hands, bow held close, chin turned away, disdainful.",
+  "other": "attendant"
+ },
+ "wolfkin-man/thrall-crossbow-2": {
+  "a": "He bends low, one boot on a thick iron-headed bolt, tightening the rope knotted round it, careful.",
+  "b": "He straightens, boot still on the bolt, hauling its rope taut to his chest with both fists, quietly proud.",
+  "other": ""
+ },
+ "wolfkin-man/thrall-firearm-2": {
+  "a": "He sways left on a plank laid over a small log, musketoon at his shoulder, wistful.",
+  "b": "He sways right on the tipping plank, musketoon still at his shoulder, tail flung out, grinning.",
+  "other": ""
+ },
+ "wolfkin-man/thrall-ranged-unorthodox-2": {
+  "a": "He crouches, both hands holding the rocket tube upright, a pink rocket's fuse sparkling at its mouth, calculating.",
+  "b": "He stands tall, thrusting the smoking tube overhead in both hands as pink sparks rain down, triumphant.",
+  "other": ""
+ },
+ "wolfkin-man/thrall-throwing-2": {
+  "a": "He holds a low push-up, chest near the ground, the bronze discus flat on his back, strictly focused.",
+  "b": "He pushes up on straight arms, body rigid, the bronze discus still flat on his back, stern.",
+  "other": ""
+ },
+ "wolfkin-man/thrall-draconic-2": {
+  "a": "He draws a bristle brush up from the sooty brass horn clamped between his knees, squinting.",
+  "b": "He rams the brush down into the horn, red-gold sparks puffing up around his muzzle, barking a laugh.",
+  "other": ""
  }
 }

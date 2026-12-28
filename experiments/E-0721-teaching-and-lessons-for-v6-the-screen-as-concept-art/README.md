@@ -60,12 +60,19 @@ From the mock (`mock/facts.cjs` shoots it), the painted Roster, Anselm's splash 
 
 Accepted: "yes they look fine. save and record." Pictures: `docs/img/concept-art/teaching-guide/` (`mock/guide.json` shoots the mock's eight); notes: concept-art.md "The teaching screen". A first picture that began from a composition was "really not functional"; the list of what the player wants led to a mock that was right in its idea at once.
 
-## A lesson's end in the week's report (point 3386): proposal, waiting for the designer
+## Lessons in the week's report (points 3386, 3438): accepted (point 3443)
 
-*Claude's* proposal, on the accepted report of week 57: a group of its own in the right column, under the captives, with its own thin divider (an open book). A lesson is the pupil's rarity card with the teacher as a small round face at its corner, the skill's icon and "6 > 11". Only lessons that ended that week; none, no group. The pupil is not shown again among the lone skill rises. It takes 130 px, so here the forest strip leaves, as the report's own rule says. A captive's end (thrall or merc) goes in the same group; not drawn yet. Both go back to the job they had, if any (points 1472, 3428), so the row is only news.
+On the accepted report of week 57: a group of its own in the right column, under the captives, with its own thin divider (an open book). Round 1 (`week-1`) showed two finished lessons, wider: "yes looks fine", and "also indicate if their training still continue or if they finished". Round 2 (`week-2`), *Claude's* layout: all lessons, at most four, one row, each 128 px wide.
 
-`mock/week_plan.py` makes the room by code, `prompts/week-1.txt` paints the row (Codex, $0), `mock/week_merge.py week-1` puts only that row into the accepted picture. The pupils look stern, the brief said happy.
+- Every lesson: the pupil's rarity card, the teacher as a small round face at its corner, the icon of what is learned.
+- **Finished:** a green seal with a tick, "6 > 11" under the card.
+- **Still going:** an hourglass with the weeks left, a bar "9/11" (the level now, the goal).
+- A captive in training is a lesson too, so it moves here from beside the captives for sale; its bar has no number. Drawn: being won over, two weeks left.
+- No lesson, no group. A pupil is not shown again among the lone skill rises. The row takes 140 px; the forest strip leaves for it, as the report's own rule says.
+- Pupil and teacher of a finished lesson go back to the job they had, if any (points 1472, 3428), so the row is only news.
+
+`mock/week_plan2.py` makes the room and the sketch by code, `prompts/week-2.txt` paints it (Codex, $0), `mock/week_fit.py` sets the painted row into the accepted picture (it came 14 px too tall) and fills the 9/11 bar to its number. The faces keep their usual look; the brief had asked for proud smiles.
 
 ## Next
 
-The designer's word on it; then over `screens/week-2-thrall-company.jpg` with a line in concept-art.md "The end-of-week screen (2)".
+Nothing. Accepted (point 3443): "yes its good. save and record"; saved over `docs/img/concept-art/screens/week-2-thrall-company.jpg`, notes in concept-art.md "The end-of-week screen (2)".

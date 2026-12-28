@@ -22,7 +22,7 @@ for i in order:
     al += f'<h3 class="step">Tier {k}: {q(NAME[i][1])}</h3>'
     for ev, name in (('a', 'First event'), ('b', 'Second event')):
         f, s, isnew = pic(i, ev); miss += not f
-        al += f'<h4>{name}</h4><div class="ev">' + (img(f, D[s]['title']) if f else '<p class="nopic">Picture still to draw</p>') + '<div>' + ''.join(f'<p><small>{W[x[1]]}{" · in the picture" if x == s else ""}</small><br><b>{q(D[x]["title"])}.</b> {q(D[x]["text"])}</p>' for x in D if x[0] == ev) + '</div></div>'
-        if isnew and (not only or os.path.basename(f)[:-4] in only): n += 1; new += f'<section>{img(f, D[s]["title"])}<p class="w">{q(NAME[i][1])}, tier {k}</p><h3>{q(D[s]["title"])}</h3><p>{q(D[s]["text"])}</p></section>'
+        al += f'<h4>{name}</h4><div class="ev">' + (img(f, D[s]['title']) if f else '<p class="nopic">Picture still to draw</p>') + '<div>' + ''.join(f'<p><small>{W[x[1]]}{" · in the picture" if x == s else ""}</small><br><b>{q(NAME[i][1])} Built: {q(D[x]["title"])}.</b> {q(D[x]["text"])}</p>' for x in D if x[0] == ev) + '</div></div>'
+        if isnew and (not only or os.path.basename(f)[:-4] in only): n += 1; new += f'<section>{img(f, D[s]["title"])}<h3>{q(NAME[i][1])} Built: {q(D[s]["title"])}</h3><p>{q(D[s]["text"])}</p></section>'
 t = open('tiers8-shell.html').read()
 open(P + 'index.html', 'w').write(t.replace('@NEW@', f'<div class="two">{new}</div>').replace('@ALL@', al).replace('@N@', str(n))); print(n, 'new pictures on the page;', miss, 'events without a picture')
