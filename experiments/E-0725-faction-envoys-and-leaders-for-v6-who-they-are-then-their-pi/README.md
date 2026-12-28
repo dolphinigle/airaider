@@ -80,3 +80,9 @@ Two versions each for the Kingdom and the Elven Woods, Codex, $0, one try each, 
 - **A, quiet** (`home-*-3.txt`): the same block without that line; one great thing to look at, one tiny rider or boat for the scale, a bare dark foreground, the right third only mist and faint land. Haiku: the foreground simple, the Woods' right third free; the Kingdom's still has the bridge low down.
 - "Dark souls pretty" is said as scale, light, mist and two or three colours; no game's name is in a prompt.
 - The other seven homes have one sentence each on the page (`page.py` `L`), *Claude's*.
+
+## Round 4: B chosen, the other seven to read (point 3500)
+
+- **B for both homes** (`home-kingdom-2.png`, `home-woods-2.png`): the events' shared style block word for word. A is dropped.
+- **The other seven homes' art concepts** are on the page (`page.py` `L`), *Claude's*, waiting for the designer; not drawn.
+- **Envoys: four men and four women a faction, 72 in all**, different body types, faces and hair, one job and one personality a faction (`page.py` `P`, out of the faction document). The 18 concepts of round 1 are now at most two of each eight.
