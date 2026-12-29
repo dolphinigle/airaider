@@ -38,14 +38,14 @@ The designer went through every screen (E-0730 `notes.md`, each note verbatim). 
 
 Haiku read every stamp and reason right on the Roster and took them for "not available" at once.
 
-### 2. The Exercise Yard and the Training Hall as buildings; the Warehouse without its chests (wait for the designer)
+### 2. The Exercise Yard and the Training Hall as buildings; the Warehouse without its chests: accepted (point 3716)
 
 `python3 mock/pit/build.py; python3 page.py`; check: `bash ../E-0674-*/heavy.sh node mock/pit/look.cjs pit/lesson-3 training/lesson-2 warehouse/store-3`. E-0678's `hall.html`, patched. The notes: "this one should just be "who is currently training", and a big button pointing to the deicated screen"; "deprecated i think? make it like the rest then just link to the fortune". *Claude's:*
 
 - **The building's page:** its toggles as everywhere, how much faster lessons go, the two lessons now (point 3420: two at once, from the start), each with the pupil large, what they learn (Smithing 9 to 12, or "becomes a thrall"), the teacher, a bar with the weeks left. A free place says so. No choosing and no stopping here.
 - **One big green button:** "Give a lesson", or "All lessons" when both places are taken. It, a lesson and the free place all open the teaching screen.
 - The upgrade "A second trainer" is gone, as a lesson has one teacher (point 3420).
-- **The Warehouse:** the tab with the chests is gone; a big button "To Fortune: 3 chests", only while something waits.
+- **The Warehouse:** the tab with the chests is gone; a big button opens the Inventory (point 3716; it led to Fortune at first).
 
 ## Verdict
 

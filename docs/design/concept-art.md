@@ -307,7 +307,7 @@ The fort, the company's home screen, for v6 (pts 2063-2079; the designer asked f
 
 **End Week hangs under the bar at the top right (pts 2729, 2732), on this screen only:** a carved red board, 216 x 64, on two short iron chains, 26 px from the right edge, over the painting without a shade behind it; the goods column begins right under it; an opened goods list covers it. Code: `sign()` in E-0675 `mock/bar.py`, the board `sign-ew.png` by E-0673 `join5.py`, the column moved by [E-0677](../../experiments/E-0677-the-fort-screen-on-paper-concept-art-for-v6/README.md) `mock/column.py`.
 
-**The menu at the left is not complete in the pictures (pt 3713): add what is missing, each unlocked when it makes sense.** Named by the designer: the Embassy, the past newspapers, the War Room, the Market. *Claude's:* a menu that belongs to a building comes when the building stands (War Room, Market, Embassy, Contracts Office, Relics, Inventory); captives and teaching with the first captive or lesson building; **the past newspapers when the first year is over** (the designer's own); a menu not open yet has its padlock and says what opens it, as in `fort-3-starter.jpg`.
+**The menu at the left is not complete in the pictures (pt 3713): add what is missing, each unlocked when it makes sense.** Named by the designer: the Embassy, the past newspapers, the War Room, the Market. *Claude's:* a menu that belongs to a building comes when the building stands (War Room, Market, Embassy, Contracts Office, Relics, Inventory); captives and teaching with the first captive or lesson building; **the past newspapers when the first year is over** (the designer's own); **Fortune with the first ticket or lootbox** (the designer's own, pt 3717); a menu not open yet has its padlock and says what opens it, as in `fort-3-starter.jpg`.
 
 **The full goods list (pt 3713):** a press on a good shows its uses, as in v5 ("A good's popup"); the buildings before the goods are the finished v6 icons.
 
@@ -459,7 +459,7 @@ Of 1920 x 1080:
 - **One set of buttons in every menu** (pt 3713): the same shape, colours and states everywhere. The black buttons of some pictures (the unit's page, the reveals) are not to be built.
 - **One paper** (pt 3713): the same paper colour on every sheet, card and report. The pictures differ because they were painted apart.
 - **Code it properly: reusable, maintainable and EFFICIENT** (pt 3713). A thing that stands on several screens (a unit's card, a good, a button, a sheet, a list of people) is one piece used everywhere.
-- **A page leads to the screen that belongs to it** (pt 3713): where a building or a page has a dedicated screen, a clear button goes there: the Prison to the captive list, the Exercise Yard and the Training Hall to the teaching screen, the Market's building to the Market, the Warehouse to Fortune, and so on.
+- **A page leads to the screen that belongs to it** (pt 3713): where a building or a page has a dedicated screen, a clear button goes there: the Prison to the captive list, the Exercise Yard and the Training Hall to the teaching screen, the Market's building to the Market, the Warehouse to the Inventory, and so on.
 - **One unit list in the code** (pt 3714): the Roster (mercs and thralls) and the captive list are two screens, but wherever possible the list is one and the same component: the row, its columns in the same order (strip, face, name and state, attributes, skills, traits), the filter bar, the sort button, the card at the right. Only what truly differs is its own: Morale or Terror and the relic on the one, the training and the price on the other. The teaching screen uses it too.
 - **Any good's icon, anywhere, opens "A good's popup"** (pt 3713; so also in the building tree and the full goods list).
 - **The rooms inside the building pictures are not the latest ones** (pt 3713): use the finished rooms, [place-rooms.md](place-rooms.md).
@@ -831,7 +831,7 @@ Accepted (point 3424; E-0721). **The painting is the look, the clickable mock is
 - **Captives** have Make a thrall and Win over after their skills.
 - *In the mock only:* recruits' Morale and new thralls' Terror are raised; Terror's level table is partly filled in by eye.
 
-**What becomes of a lesson is told in the week's report** (pt 3443): "The end-of-week screen (2)". The buildings' own pages (`screens/building-12`, `-16`) were drawn for v5's one pupil with two trainers; they need the new rule when they are built.
+**What becomes of a lesson is told in the week's report** (pt 3443): "The end-of-week screen (2)". The buildings' own pages (`screens/building-12`, `-16`) follow the same rule (pt 3716).
 
 ### The captive list: notes for the v6 implementor
 
@@ -955,17 +955,17 @@ What the other buildings add:
 |---|---|
 | `screens/building-4-tavern.jpg`, `building-4-tavern-upgrades.jpg` | **On paper (accepted, points 2728, 2736; E-0678, https://claude.ai/artifact/QhN3CKJTHWHBNWGqUVxEfh), the pattern for the other Morale buildings.** In the frame of "The production buildings on paper". The sheet: a row a tier, a plate a drink with its switch on it: on, off, none left, for sale, locked; a press on a plate opens who drinks it. From tier IV on, when V and VI show, the plates lie flat. *In the pictures only:* the drinks of V and VI; the upgrades show the rooms where the grand islands will stand (FT-136). |
 | **All below, on paper (accepted, pt 2750; E-0678, https://claude.ai/artifact/QhN3CKJTHWHBNWGqUVxEfh)** | Standing in: most rooms are the tier I painting at tier III; the woodcuts are the end-of-week ones (FT-141); the upgrades show the carved strip where no tier pictures exist (FT-136). |
-| `screens/building-5-warehouse.jpg`, `building-5-warehouse-lootboxes.jpg` | Nobody works here, so the room runs to the bottom. What spoils and how fast, the gold lost, the Relic Combining Bench. Its second tab: the lootboxes, each with where it came from (pt 2685). |
+| `screens/building-5-warehouse.jpg` | Nobody works here, so the room runs to the bottom. What spoils and how fast, the gold lost, the Relic Combining Bench. **No list of chests any more; a big green button opens the Inventory** (pt 3716); chests wait on Fortune (pt 2956). |
 | `screens/building-6-obedience-classroom.jpg` | The Obedience Classroom (v5: Broker's Hall): only teaching, requests are the Contracts Office's (FT-125). The captives in their training order, each with how far, how many weeks and the price; train first, train then sell, or keep. A trained one is marked for sale and leaves at End week (FT-114). |
 | `screens/building-7-dormitory.jpg`, `building-7-dormitory-upgrades.jpg` | **On paper (point 2743; E-0678, https://claude.ai/artifact/QhN3CKJTHWHBNWGqUVxEfh).** The Tavern's layout with seven comforts, and a plate a tier from II for the mercs' own wishes (Own, Fine, Lavish Comforts: one good each, points 538, 959, 982) with how many have theirs; a press shows each face with its wish, dashed red when there is none. The upgrades show the rooms until the islands are drawn (FT-136). |
 | `screens/building-8-dormitory-rooms.jpg` | **On paper (point 2743).** The third tab: each merc in the room of their race and gender, their level, relic and Morale; free beds dashed. |
 | `screens/building-9-prison.jpg` | Nine thralls in their people's cells with Terror against the next level, three free; the captives in their pens below with how far trained. |
 | `screens/building-10-museum.jpg` | Prestige as a sum, its parts under it; the unique bonus, relics held, with the relics. |
 | `screens/building-11-torture-chamber.jpg` | Control from the three buildings that make it (pt 1784) against Defiance as bars, the sum, each thrall's Defiance. |
-| `screens/building-12-training-pit.jpg`, `building-12-training-pit-captive.jpg` | The Exercise Yard: one thrall learns, from two trainers at tier III; who can be taught below. Pressed, a captive offers Make a thrall or Win over, a thrall their skills, each with its trainer and weeks. |
+| `screens/building-12-training-pit.jpg` | **Only who is learning now** (pts 3713, 3716; E-0734 `mock/pit/`; to click: [Screens made better](https://claude.ai/artifact/SrWHwAdjMwgW3uqRLhw387)): the building's toggles, how much faster lessons go, the two lessons (pt 3420), each with the pupil large, what they learn ("Smithing 9 to 12", "becomes a thrall"), the teacher, a bar and the weeks left. One big green button, "Give a lesson", or "All lessons" when both places are taken; it, a lesson and a free place open the teaching screen. Nothing is chosen or stopped here. |
 | `screens/building-14-war-room.jpg` | Seven mixes, one chosen, two locked; Hunt for and Do not drop. The squad waits here until End week (pt 2221). |
 | `screens/building-15-gate.jpg` | Prestige only: the six gates, the next for sale; +10 / 20 / 30 / 40 and each step's two materials (pt 2738). |
-| `screens/building-16-training-hall.jpg` | The Exercise Yard's layout for mercs. |
+| `screens/building-16-training-hall.jpg` | The same for mercs, with one place free. |
 | `screens/building-17-infirmary.jpg`, `building-17-infirmary-bed.jpg` | The Tavern's screen with two groups of places, Doctors and Patients (pt 2746). A patient's card: the injury that heals this week large, the next small, the fee. A press on a free bed lists the injured. |
 | `screens/rooms-1..3.jpg`, `screens/cells-1..3.jpg` | Six a sheet, man then woman: 1 northerner, westerner, easterner; 2 southerner, elf, orc; 3 wolfkin, catkin, dragonkin. |
 | `screens/building-19-arsenal.jpg` | The 22 battle items, unlocked or locked, read only (pt 2993; pt 2970; E-0697). |
@@ -1010,6 +1010,7 @@ Accepted (points 2955 to 2957; E-0695). v5's Unknowns shelf and the Warehouse's 
 - **Recruits, captives, relics and treasure chests are mixed in one row** (point 2956). The five that open next are the big cards, as one opening is at most five (point 2356); the rest wait below as small cards. **"Open 5"** opens the five on the reveal screen.
 - **A card:** the covered figure (`v6/covers`) or the closed chest (`lootbox/boxes/`) on the rarity card, its stars, its leans as icon and chance, and at the foot where it comes from (point 2685): quest, building, faction, Prestige, an event. A relic and a chest have no leans. **No level** (point 2957), no word for the kind.
 - *Claude's:* the best stand first; a press on any card opens it alone; the board says how many it opens ("Open 3"); more than about six in the lower row become "+9". With nothing waiting, the woodcut alone.
+- **The menu is unlocked the first time the player receives a ticket or a lootbox** (pt 3717).
 - **Open, for the designer:** where on the fort it opens from *(proposed: its icon with the number in the left menu, and the covered strangers standing in the Gate's room)*; whether a chest still needs the Warehouse (point 2381).
 
 ### Opening an unknown: the reveal screen, who stays, the covers of mercs, captives and relics, and the foyer (28)
@@ -1200,7 +1201,7 @@ Accepted (pt 2381):
 
 | Picture | Shows |
 |---|---|
-| ![warehouse-list](../img/concept-art/lootbox/warehouse-list.jpg) `lootbox/warehouse-list.jpg` | The Warehouse's screen, Lootboxes tab: a row a box, its picture, stars, "Open" |
+| ~~`lootbox/warehouse-list.jpg`~~ | Gone (pt 3716): chests wait on Fortune |
 | ![open-1-lands](../img/concept-art/lootbox/open-1-lands.jpg) `lootbox/open-1-lands.jpg` | A 4-star box has landed in the foyer, its stars lit |
 | ![open-2-strains](../img/concept-art/lootbox/open-2-strains.jpg) `lootbox/open-2-strains.jpg` | It strains, light under the lid |
 | ![open-3-bursts](../img/concept-art/lootbox/open-3-bursts.jpg) `lootbox/open-3-bursts.jpg` | It bursts: a pillar of light, coins |

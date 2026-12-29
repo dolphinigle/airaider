@@ -7403,3 +7403,7 @@ Next: the remaining concept art (concept-art.md section 7).
 3714. **Mercs and thralls have one screen, captives another; in the code both use the same unit list wherever possible** (2026-12-29, the designer; E-0734, on a mock that had put all three on one screen). Verbatim: "no thats not what i meant. merc and thrall has one ui, captive another." / "just that the IMPL should use the same "ui" for both for the unit list" / "whenever possible". So the accepted Roster (point 3314) and captive list (point 3459) stay as they are.
 
 3715. **Accepted: the AWAY, BUSY and SOLD stamps on whoever is not here** (2026-12-29, the designer; E-0734, on point 3714). Verbatim: "looks fine". Saved in [concept-art.md](../design/concept-art.md), "The Roster" and "The captive list".
+
+3716. **Accepted: the Training Pit's and Training Hall's building pages, and the Warehouse without its list of chests; the Warehouse's button opens the Inventory** (2026-12-29, the designer; E-0734). Verbatim: "both good." / "warehouse should go tinventory not fotunre".
+
+3717. **The Fortune menu is unlocked the first time the player receives a ticket or a lootbox** (2026-12-29, the designer; for v6). Verbatim: "pls add note: fortune menu is unlocked the first time you receive a ticket or a lotobox".

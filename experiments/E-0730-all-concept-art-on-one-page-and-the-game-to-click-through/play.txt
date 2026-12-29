@@ -48,7 +48,7 @@ $1 | A person | merc--unit-page-1-merc merc--unit-page-3-thrall
 67.6,19.2,86,40.4 | Tavern | building-4-tavern
 49.2,41,66.6,56.6 | Infirmary | building-17-infirmary
 67.6,41,86,56.6 | Scriptorium | building-3-smithy | The Scriptorium has no sheet of its own; a workshop's is drawn once, for the Smithy.
-49.2,57.3,66.6,70.4 | Training Pit | building-12-training-pit building-12-training-pit-captive
+49.2,57.3,66.6,70.4 | Training Pit | building-12-training-pit
 67.6,57.3,86,70.4 | Cellar | old-papers-1-year-over | A guess of mine: the old papers are kept in the cellar, but no accepted picture opens them.
 = rooms2
 12.6,19.2,30.4,40.4 | Kitchen | building-1-farm | The Kitchen has no sheet of its own; its kind is drawn once, for the Farm.
@@ -385,29 +385,13 @@ $1 | Upgrades | | No Upgrades page is drawn for this building; the Farm, Smithy,
 #11 | A patient | merc--unit-page-1-merc
 @building-5-warehouse
 +gear
-#0 | The building before | building-17-infirmary
-#3 | The next building | building-19-arsenal
-#6 | Lootboxes | building-5-warehouse-lootboxes
-+upg #7
-#8 | Close | home
-#11+14 | A good | fort-6-goods-card
-#15+17 | Two old things become one better | relics--relic-page-1-relic-picked | A guess of mine; this place in the Warehouse has no other picture.
-#20 | An item | inventory-guide--01-page
-@building-5-warehouse-lootboxes
-+gear
-#5 | The building before | building-17-infirmary
-#6 | The next building | building-19-arsenal
-#0 | Stores | building-5-warehouse
-#3 | Close | home
-#9 | Open | lootbox--open-1-lands | Older: treasure chests wait on Fortune now and open there with the rest.
-#11 | Open | lootbox--open-1-lands | Older: treasure chests wait on Fortune now and open there with the rest.
-@lootbox--warehouse-list
-#0 | The building before | building-17-infirmary
-#1 | The next building | building-19-arsenal
-#2 | Close | home
-#3 | Stores | building-5-warehouse
-#12 | Open | lootbox--open-1-lands
-#13 | Open | lootbox--open-1-lands
+0.8,8.5,4.2,13.4 | The building before | building-17-infirmary
+40.8,8.5,43.4,13.4 | The next building | building-19-arsenal
+74,4.8,86,10 | Upgrades | | No Upgrades page is drawn for this building; the Farm, Smithy, Tavern, Dormitory and Embassy have theirs.
+96,6.3,98.6,9.9 | Close | home
+64,18,98.5,50 | A good | fort-6-goods-card
+64,58,98.5,86 | Two old relics become a new one | relics--relic-page-1-relic-picked | A guess of mine; this place in the Warehouse has no other picture.
+64,88,98.5,98 | Inventory | inventory-guide--01-page
 @building-19-arsenal
 +gear
 #0 | The building before | building-5-warehouse
@@ -443,27 +427,23 @@ $1 | Upgrades | | No Upgrades page is drawn for this building; the Farm, Smithy,
 +workers #10+11
 +free #12
 #19 | A thrall | merc--unit-page-3-thrall
-@building-12-training-pit building-12-training-pit-captive
+@building-12-training-pit
 +gear
 0.8,8.5,4.2,13.4 | The building before | building-11-torture-chamber
 40.8,8.5,43.4,13.4 | The next building | building-16-training-hall
 74,4.8,86,10 | Upgrades | | No Upgrades page is drawn for this building; the Farm, Smithy, Tavern, Dormitory and Embassy have theirs.
 96,6.3,98.6,9.9 | Close | home
-65,30,97.5,50.5 | The lesson now | teaching-guide--06-a-running-lesson
-65,54,98,88 | Who learns next | building-12-training-pit-captive teaching-guide--05-a-captive
-@building-12-training-pit-captive
-#22 | Make a thrall | captives-guide--06-becoming-a-thrall
-#24 | Win over | captives-guide--06-becoming-a-thrall
+64,28,98.5,83 | A lesson now | teaching-guide--06-a-running-lesson
+64,84,98.5,95 | All lessons | teaching-guide--01-painted
 @building-16-training-hall
 +gear
-#1 | The building before | building-12-training-pit
-#2 | The next building | building-14-war-room
-+upg #4
-#5 | Close | home
-#6+9 | An upgrade, on or off | | A switch on the spot.
-#11 | The lesson now | teaching-guide--06-a-running-lesson
-#12+15 | What is taught | teaching-guide--01-painted
-#18 | Who learns next | teaching-guide--01-painted
+0.8,8.5,4.2,13.4 | The building before | building-12-training-pit
+40.8,8.5,43.4,13.4 | The next building | building-14-war-room
+74,4.8,86,10 | Upgrades | | No Upgrades page is drawn for this building; the Farm, Smithy, Tavern, Dormitory and Embassy have theirs.
+96,6.3,98.6,9.9 | Close | home
+64,28,98.5,55 | The lesson now | teaching-guide--06-a-running-lesson
+64,56,98.5,83 | Free place | teaching-guide--01-painted
+64,84,98.5,95 | Give a lesson | teaching-guide--01-painted
 @building-14-war-room
 +gear
 #0 | The building before | building-16-training-hall
@@ -1004,13 +984,13 @@ $1 | Upgrades | | No Upgrades page is drawn for this building; the Farm, Smithy,
 @lootbox--open-5-best-find
 * | All of it | lootbox--open-6-end
 @lootbox--open-6-end
-* | Done | building-5-warehouse-lootboxes
+* | Done | opening--fortune
 @lootbox--open-7-five-star-bursts
 * | The finds | lootbox--open-8-five-star-best-find
 @lootbox--open-8-five-star-best-find
-* | Done | building-5-warehouse-lootboxes
+* | Done | opening--fortune
 @lootbox--open-9-one-star-only-gold
-* | Done | building-5-warehouse-lootboxes
+* | Done | opening--fortune
 
 @end-week-1-busy
 #0 | Close | home
@@ -1427,7 +1407,6 @@ kin mood-1-morale mood-3-morale-tier-vi
 kin mood-2-terror mood-4-terror-tier-vi
 kin paper-1-quiet-week paper-2-company-week paper-3-no-events-week paper-6-two-must-events paper-5-special-edition paper-7-special-edition-must-event
 kin building-2-farm-upgrades building-2-farm-upgrades-tier-v
-kin building-5-warehouse-lootboxes lootbox--warehouse-list
 kin lootbox--open-1-lands lootbox--open-9-one-star-only-gold
 kin journal-guide--01-portraits journal-1-portraits
 kin jobs-layer-1 drag-guide--01-fort

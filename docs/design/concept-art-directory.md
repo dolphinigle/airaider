@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 1 | 0 | 121 | 10 | 8 | 43 | 183 |
+| 1 | 0 | 120 | 10 | 8 | 43 | 182 |
 
 ## Starting the game
 
@@ -83,15 +83,14 @@
 | Needs none | Prestige in use | What holds Prestige, and undoing it |  | Undo is new in v6 (FT-130). No more concept art needed (pt 3308) | Building.tsx:311 |
 | Done | Control buildings | Control against Defiance | `screens/building-11-torture-chamber.jpg` |  | Building.tsx:505 |
 | Done | Handlers' Hall (Broker's Hall) | Captives in training, for sale or kept | `screens/building-6-obedience-classroom.jpg` | Requests move to the Contracts Office (FT-125) | Broker.tsx:52 |
-| Done | Training Pit | Lessons, Thrall or Merc | `screens/building-12-training-pit.jpg` |  | Training.tsx:353 |
-| Done | Training Hall | Mercs' lessons: trainee, trainer, skill, weeks | `screens/building-16-training-hall.jpg` |  | Training.tsx:369 |
+| Done | Training Pit | Who is learning now; a button to the teaching screen | `screens/building-12-training-pit.jpg` |  | Training.tsx:353 |
+| Done | Training Hall | The same for mercs | `screens/building-16-training-hall.jpg` |  | Training.tsx:369 |
 | Done | Teaching | Who learns what from whom: everybody with how far a lesson could take each skill, up to four lessons at once in two buildings | `teaching-guide/01-painted.jpg` and 8 more | Accepted (pt 3424, E-0721); the painting for the look, the playable mock for the rest: https://claude.ai/artifact/LA5hUK5ah2y5QAn9aBCT77 | Training.tsx:205 |
 | Done | The end of a lesson | A row in the week's report: every lesson, finished or still going | `screens/week-2-thrall-company.jpg` | Accepted (pt 3443, E-0721) | Training.tsx:341 |
 | Done | War Room | The mix of quests, Hunt for, Do not drop | `screens/building-14-war-room.jpg` |  | Building.tsx:196, 216 |
 | Done | Embassy | Wagons of gifts, nine factions' favour, one's steps; one screen with the factions | `screens/building-13-embassy.jpg`, `screens/building-13-embassy-faction.jpg`, `screens/building-13-embassy-upgrades.jpg` | On paper, one screen with the factions (pt 2715) | Embassy.tsx:123 |
 | Done | Warehouse | What spoils, the relic combinator | `screens/building-5-warehouse.jpg` |  | Building.tsx:428 |
 | Done | Woodcuts behind the buildings' sheets | Two drawings a building, faint behind the facts |  | All 53 done (pt 3688, E-0692), in the assets repo v6/building-woodcuts |  |
-| Done | Warehouse: lootboxes | The boxes waiting | `screens/building-5-warehouse-lootboxes.jpg`, `lootbox/warehouse-list.jpg` | Replaced by Fortune (point 2956) |  |
 | Done | Arsenal | The 22 battle items, unlocked or locked, who can carry each, what it takes and does | `screens/building-19-arsenal.jpg` | Read only; unlocking is on the Upgrades tab. Accepted (pt 2993, E-0697) | Building.tsx:450 |
 | Needs none | Inn and Captive Market | Whom the notices look for: a skill, a race, a gender |  | One picture for both (pt 2567). No more concept art needed (pt 3308) | Building.tsx:240, 266 |
 | Needs none | Contracts Office | Its notices and their state | `screens/quest-1-selection.jpg` | The notes stand on the quest board; the office's own room is not drawn. No more concept art needed (pt 3308) | Contracts.tsx:169 |
@@ -189,8 +188,8 @@
 | Done | A merc's page | Everything about one | `merc/unit-page-1-merc.jpg` |  | Merc.tsx:552 |
 | Done | A thrall's page |  | `merc/unit-page-3-thrall.jpg` |  |  |
 | Done | A captive's page |  | `merc/unit-page-5-captive.jpg` |  | Merc.tsx:455 |
-| Done | Roster | Everybody in one list, by any skill, attribute or workplace; mercs and thralls; the highlighted one large at the right | `roster-guide/01-painted.jpg` and 8 more | Accepted (pt 3314, E-0715); the painting for the look, the playable mock for the rest: https://claude.ai/artifact/6qdnmeSyxj86tiAszExeYQ | Roster.tsx:133 |
-| Done | Captive list | Every captive in one list: attributes, skills, traits, training and price; sold, trained first, made a thrall, won over or let go; requests at the foot | `captives-guide/01-list.jpg` and 7 more | Accepted (pt 3459, E-0723); the playable mock is the look and the guide: https://claude.ai/artifact/CEso4sh45ypq6CHB6VDpFw | Roster.tsx:24, Pens.tsx |
+| Done | Roster | Everybody in one list, by any skill, attribute or workplace; mercs and thralls; the highlighted one large at the right | `roster-guide/01-painted.jpg` and 9 more | Accepted (pt 3314, E-0715); the painting for the look, the playable mock for the rest: https://claude.ai/artifact/6qdnmeSyxj86tiAszExeYQ | Roster.tsx:133 |
+| Done | Captive list | Every captive in one list: attributes, skills, traits, training and price; sold, trained first, made a thrall, won over or let go; requests at the foot | `captives-guide/01-list.jpg` and 9 more | Accepted (pt 3459, E-0723); the playable mock is the look and the guide: https://claude.ai/artifact/CEso4sh45ypq6CHB6VDpFw | Roster.tsx:24, Pens.tsx |
 | Needs none | Relations | Family, friends, rivals, lovers, what they think of each other |  | Was part of the company history, which the year's papers replace (pt 3462); no screen of its own (pt 3484, Claude's reading) | Relations.tsx:41 |
 | Needs none | Memories | One unit's own story, entry by entry |  | The year's papers replace it (pt 3462) | Chronicle.tsx:27 |
 | Later | Talk | The AI conversation: the face changes, bubbles, Say or Do; the AI off |  | After v6 is released (pt 3050, FT-154) | chat.tsx:43 |
