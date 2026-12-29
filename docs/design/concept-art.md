@@ -508,7 +508,7 @@ Of 1920 x 1080:
 
 ### The Embassy, with the factions
 
-**Accepted (D-1103 point 2715; points 2619, 2656 to 2707):** "embassyg ood too". One screen for both, in the buildings' frame. The working screen: [the page](https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx); code [E-0673](../../experiments/E-0673-the-factions-screen-and-the-nine-factions-concept-art-for-v6/README.md) `mock/play/embassy.html` (`#<faction>`, `#ups-c-<tier>`).
+**Accepted (D-1103 point 2715; points 2619, 2656 to 2707):** "embassyg ood too". One screen for both, in the buildings' frame. The working screen: [the page](https://claude.ai/artifact/QLDQ9iLxhxn6KyRkxVKMoA); code [E-0673](../../experiments/E-0673-the-factions-screen-and-the-nine-factions-concept-art-for-v6/README.md) `mock/play/embassy.html` (`#<faction>`, `#ups-c-<tier>`).
 
 | Picture | Shows |
 |---|---|
@@ -517,10 +517,10 @@ Of 1920 x 1080:
 | ![Its upgrades](../img/concept-art/screens/building-13-embassy-upgrades.jpg) `screens/building-13-embassy-upgrades.jpg` | Upgrades at IV |
 
 - **The nine at the left are cloth pennants on one post,** each in its faction's colour with its mark, the favour on the seal, the week's change on the tag. Narrow, so the picture stays free.
-- **Press one:** only that pennant opens long, with the name, the favour, and how the change comes about: work done and decay, beside the net. **In the game it unfurls like a flag** (point 2670). The room's picture turns into that people's, with Back.
+- **Press one:** only that pennant opens long, with the name, the favour, and how the change comes about: work done and decay, beside the net. **In the game it unfurls like a flag** (point 2670). The room's picture turns into that people's home with one of its envoys at the right (point 3672; two layers in the game), with Back.
 - **Its details stand at the bottom right of the great sheet,** few and clean: the steps of favour and what each gives.
 - **The tiles are wagons of gifts,** each with its faction's round seal; press or drag to give a wagon to a faction. No Auto here (point 2670).
-- **Colours of the nine:** [ui-language.md](ui-language.md) (final, point 2692). The marks: four of point 2714, five drawn anew (point 3550); this screen's pictures still show the old five.
+- **Colours of the nine:** [ui-language.md](ui-language.md) (final, point 2692). The marks: four of point 2714, five drawn anew (point 3550); this screen shows them since point 3672.
 
 ### The building tree and a building finished: notes for the v6 implementor
 
