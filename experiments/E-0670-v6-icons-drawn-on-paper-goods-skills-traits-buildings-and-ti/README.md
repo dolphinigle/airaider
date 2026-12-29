@@ -113,7 +113,7 @@ Haiku on the pairs: easier to see on the pale board when large, about equal at 4
 
 **Drawn in full colour and accepted (D-1103 points 2709, 2714; four sheets of four, 1254 px, Codex, no cost).** `marks_full.py`: `prompts`, `cut`, `final` (the accepted ones into `raw/cut/fac-{mark,emblem}-KEY-full.webp`, 384 px, `-r` with a paper rim; `FINAL` says which drawing each faction flies; 512 px lossless `raw/marks/full-*`). `mc-0`, `mc-1`: the marks; `mc-orc`: four ideas for the orcs, one tusk picked; `mc-2`: lantern, leaf and key again, with the first emblem sheets `f-0`, `f-1` as reference pictures and their style words, since "bold and simple for a flag" had come out plainer than the first ones, and a red-lit lantern vanished on crimson. Page: `marks_full_page.py OUT`, https://claude.ai/artifact/KWH9cA1gjRZjmoqrGWcrNA. The page "Icons on paper" shows them.
 
-**Five marks replaced (2026-12-28, D-1103 point 3550):** Empire, Tribes, Woods, Throne and Horde fly E-0725's drawings (`NEW` in `marks_full.py`; `python3 marks_full.py final`); E-0673 `marks.py` copied them for the Embassy. Its concept pictures in `docs/img` still show the old five.
+**Five marks replaced (2026-12-28, D-1103 point 3550):** Empire, Tribes, Woods, Throne and Horde fly E-0725's drawings (`NEW` in `marks_full.py`; `python3 marks_full.py final`); E-0673 `marks.py` copied them for the Embassy. Its concept pictures in `docs/img` show them since point 3672.
 
 **The points icon is a gold star now (2026-12-27, D-1103 points 3088, 3090; E-0701):** `raw/cut/points-star.webp`, in `where.json` by hand (`rest.py` would put the old wooden figure back).
 
@@ -136,4 +136,4 @@ Haiku on the pairs: easier to see on the pale board when large, about equal at 4
 - **In the set (point 3590):** `where.json` holds all 150 under their group ("Items / Healing Potion 1★", "Body types / Hunk", "Moodlets / Dumped"), beside the three shared ones. `rest.py` would write `where.json` without them: do not run it. "Training for one skill" has an empty round label for that skill's icon.
 - **Raise a star is the plain star,** no arrow (sheets `m-x0`, `m-x1`).
 
-**Six gift wagons again (2026-12-29, D-1103 point 3667), waiting for the designer:** `wagons.py prompts | cut`, sheets `wg-0`, `wg-1` (Codex, first try): Empire, Tribes, Woods, Throne and Horde with their final marks, the Jarldom on snow blue instead of dark grey; `wg-1` holds spares of the Isles and the Bazaar. Named in `where.json` by hand: `rest.py` alone writes an older list (`missing.py` adds to it after).
+**Six gift wagons again (2026-12-29, D-1103 point 3667), accepted (point 3672):** `wagons.py prompts | cut`, sheets `wg-0`, `wg-1` (Codex, first try): Empire, Tribes, Woods, Throne and Horde with their final marks, the Jarldom on snow blue instead of dark grey; `wg-1` holds spares of the Isles and the Bazaar. Named in `where.json` by hand: `rest.py` alone writes an older list (`missing.py` adds to it after).

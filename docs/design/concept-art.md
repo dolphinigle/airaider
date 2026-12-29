@@ -496,7 +496,7 @@ Of 1920 x 1080:
 | ![Dragon Throne](../img/concept-art/factions/envoys-dragon-throne.jpg) `factions/envoys-dragon-throne.jpg` | **Dragon Throne: all eight envoys,** four men, then four women (accepted, point 3668). Full size: assets repo `v6/envoys` |
 | ![Orc Horde](../img/concept-art/factions/envoys-orc-horde.jpg) `factions/envoys-orc-horde.jpg` | **Orc Horde: all eight envoys,** four men, then four women (accepted, point 3668). Full size: assets repo `v6/envoys` |
 
-- **Their sprites, not drawn yet:** the full merc sheet, all 14 frames ([unit-art.md](unit-art.md)), in case we need them later; for now the game uses only **work A and work B: the envoy giving us the job**, facing left toward the squad, the way his faction brings its message, as in `screens/midquest-13-envoy-speaks.jpg` (point 3668).
+- **Their sprites, not drawn yet:** the full merc sheet, all 14 frames ([unit-art.md](unit-art.md)), in case we need them later; for now the game uses only **work A and work B: the envoy giving us the job**, speaking to the squad (drawn facing right like every sheet, mirrored in the game), the way his faction brings its message, as in `screens/midquest-13-envoy-speaks.jpg` (point 3668).
 - **A faction's four men are different people in one concept** (point 3641): the personality and roughly what they do stay; the person (another scale colour, another fur), the clothes and the pose change.
 - **A faction has two concepts, half its men and half its women each** (point 3652): Jarldom raider and chieftain; Kingdom knight and noble; Empire court and ninja (one woman a shrine maiden); Isles pirate and merchant; Wolfkin hunter and warrior in leather armour; Catfolk in a suit and thief; Elves noble and knight; Throne official and dark knight; Orcs raider and slaver. The table: E-0725 `people.py`. Within a concept (point 3630): who the envoy is, how the message is brought and the bearing stay; body, face, hair and the cut of the clothes change. All nine: E-0725 `envoys.json`, "concepts" (proposed, point 3631).
 - **Full body, transparent,** the body a little to the left, the whole face seen. Written and drawn from scratch each time; the figure never copied from a picture.
@@ -508,7 +508,7 @@ Of 1920 x 1080:
 
 ### The Embassy, with the factions
 
-**Accepted (D-1103 point 2715; points 2619, 2656 to 2707):** "embassyg ood too". One screen for both, in the buildings' frame. The working screen: [the page](https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx); code [E-0673](../../experiments/E-0673-the-factions-screen-and-the-nine-factions-concept-art-for-v6/README.md) `mock/play/embassy.html` (`#<faction>`, `#ups-c-<tier>`).
+**Accepted (D-1103 point 2715; points 2619, 2656 to 2707):** "embassyg ood too". One screen for both, in the buildings' frame. The working screen: [the page](https://claude.ai/artifact/QLDQ9iLxhxn6KyRkxVKMoA); code [E-0673](../../experiments/E-0673-the-factions-screen-and-the-nine-factions-concept-art-for-v6/README.md) `mock/play/embassy.html` (`#<faction>`, `#ups-c-<tier>`).
 
 | Picture | Shows |
 |---|---|
@@ -517,10 +517,10 @@ Of 1920 x 1080:
 | ![Its upgrades](../img/concept-art/screens/building-13-embassy-upgrades.jpg) `screens/building-13-embassy-upgrades.jpg` | Upgrades at IV |
 
 - **The nine at the left are cloth pennants on one post,** each in its faction's colour with its mark, the favour on the seal, the week's change on the tag. Narrow, so the picture stays free.
-- **Press one:** only that pennant opens long, with the name, the favour, and how the change comes about: work done and decay, beside the net. **In the game it unfurls like a flag** (point 2670). The room's picture turns into that people's, with Back.
+- **Press one:** only that pennant opens long, with the name, the favour, and how the change comes about: work done and decay, beside the net. **In the game it unfurls like a flag** (point 2670). The room's picture turns into that people's home with one of its envoys at the right (point 3672; two layers in the game), with Back.
 - **Its details stand at the bottom right of the great sheet,** few and clean: the steps of favour and what each gives.
 - **The tiles are wagons of gifts,** each with its faction's round seal; press or drag to give a wagon to a faction. No Auto here (point 2670).
-- **Colours of the nine:** [ui-language.md](ui-language.md) (final, point 2692). The marks: four of point 2714, five drawn anew (point 3550); this screen's pictures still show the old five.
+- **Colours of the nine:** [ui-language.md](ui-language.md) (final, point 2692). The marks: four of point 2714, five drawn anew (point 3550); this screen shows them since point 3672.
 
 ### The building tree and a building finished: notes for the v6 implementor
 

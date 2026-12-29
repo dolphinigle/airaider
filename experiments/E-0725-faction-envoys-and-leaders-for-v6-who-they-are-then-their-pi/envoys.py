@@ -81,6 +81,8 @@ demo=''
 for k,name,*_ in F:
     s,j=DEMO[k][:-1],int(DEMO[k][-1]); e=people.P[k][s][j-1]; i=e['pic'] or f'envoy-{k}-{s}{j}'
     demo+=f'<div><figure><button style="background-image:url(home-{k}.webp);{place(i)}" aria-label="Enlarge"><img src="{i}.webp" alt="{e["type"]}"></button></figure><p><b>{name}:</b> {e["type"]}</p></div>'
+import quest
+Q=quest.html(F,mark,lambda i:(lambda k,g:people.P[k][g[:-1]][int(g[-1])-1]['type'])(*i.split('-')))
 html=f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Faction envoys</title>
 <meta name="claude:search" content="The nine factions' envoys for a fantasy RPG: four men and four women each. Describes each envoy's look, faction by faction, and a table of which body types every faction gets, with the counts beside the wanted mix.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -108,17 +110,19 @@ article{{background:var(--c);color:var(--t);padding:34px max(5vw,16px) 40px}}art
 .four{{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}}.four p{{margin:8px 0 0}}.b{{display:inline-block;background:var(--t);color:var(--c);border-radius:6px;padding:2px 12px}}.who{{font:700 20px/1.25 Alegreya,serif}}
 @media(max-width:1000px){{.four{{grid-template-columns:repeat(2,minmax(0,1fr))}}}}@media(max-width:520px){{.four{{grid-template-columns:minmax(0,1fr)}}}}
 @media(max-width:760px){{section,main{{grid-template-columns:minmax(0,1fr)}}}}
+{quest.CSS}
 </style></head><body>
-<header><h1>Faction envoys</h1><p>Four men and four women from each faction. Each faction has two kinds of envoy, and every person is made for a different taste.</p>
-<nav>{"".join(f'<a href="#{k}" style="--c:{bg};--t:{ink}">{n}</a>' for k,n,bg,ink in F)}</nav></header>
+{Q}
+<header><h2>On the Embassy screen</h2></header>
 <main class="demo">{demo}</main>
-<header><h3>All 72</h3><div class="sw" role="group" aria-label="View"><button aria-pressed="true">Full body</button><button aria-pressed="false">On the Embassy screen</button></div>
+<header class="all"><h2>All 72</h2><nav>{"".join(f'<a href="#{k}" style="--c:{bg};--t:{ink}">{n}</a>' for k,n,bg,ink in F)}</nav><div class="sw" role="group" aria-label="View"><button aria-pressed="true">Full body</button><button aria-pressed="false">On the Embassy screen</button></div>
 </header>
 {ppl}
 <header><h3>The bodies, locked</h3></header>
 <div class="wide"><table class="bod"><thead><tr><th></th><th colspan="4" class="e">Men</th><th colspan="4" class="e">Women</th></tr></thead><tbody>{tab}</tbody></table></div>
 <main><div><h3>36 men</h3>{counts('man')}</div><div><h3>36 women</h3>{counts('woman')}</div></main>
 <dialog id="big"><div><img alt=""></div></dialog>
-<script>{{const d=document.getElementById('big'),v=d.firstChild,E=b=>b.closest('.demo')||document.body.classList.contains('emb');document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{{v.style.cssText=b.style.cssText;v.className=E(b)?'st':'';v.firstChild.src=b.firstChild.src;d.showModal()}});d.onclick=()=>d.close();const w=[...document.querySelectorAll('.sw button')];w.forEach((b,i)=>b.onclick=()=>{{document.body.classList.toggle('emb',i==1);w.forEach(x=>x.setAttribute('aria-pressed',x==b))}})}}</script>
+<script>{{const d=document.getElementById('big'),v=d.firstChild,E=b=>b.closest('.demo')||document.body.classList.contains('emb');document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{{v.style.cssText=b.style.cssText;v.className=E(b)?'st':'';v.firstChild.src=b.firstChild.src;d.showModal()}});d.onclick=()=>d.close();const w=[...document.querySelectorAll('.all .sw button')];w.forEach((b,i)=>b.onclick=()=>{{document.body.classList.toggle('emb',i==1);w.forEach(x=>x.setAttribute('aria-pressed',x==b))}})}}{quest.JS}</script>
 </body></html>'''
+for f in quest.files(): html=html.replace(f'src="{f}"','src="data:image/webp;base64,'+base64.b64encode(open(RAW+'/envoys/'+f,'rb').read()).decode()+'"')   # the demo's 62 pictures travel inside the page
 open(RAW+'/envoys/index.html','w').write(html); print({g:{x:(round(want[g][x],1),got[g].get(x,0)) for x in want[g]} for g in G}); print(len(missing),'not drawn yet',missing[:5])
