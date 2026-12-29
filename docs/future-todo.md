@@ -912,7 +912,7 @@ The quest's flavor (its card hook, the run call's intro and room lines, the stoc
 
 ## FT-102 — Quest flavor text of its own for a quest from a conflict
 
-**Status:** done for v6: a war's quests have their own 1,440 texts (E-0683, the enemy is the other faction's people); trade and cold wars and alliances need none (points 2598, 3764) · **Reported:** 2026-12-14
+**Status:** done for v6: a war's quests have their own 1,440 texts (E-0683, the enemy is the other faction's people); trade and cold wars and alliances need none, their work is contracts (points 2598, 3764, 3768) · **Reported:** 2026-12-14
 
 The designer, verbatim: "add todo: quest flavor text should also be different if the quest originates from a conflict".
 
@@ -1252,14 +1252,14 @@ The designer, verbatim: "pls add note for v6: when in shortage goods priority sh
 
 ## FT-147 — v6: many more newspaper pictures, so adverts and small news are drawn by chance
 
-**Status:** adverts and small news done, the large pictures to do · **Reported:** 2026-12-27 (D-1103 point 2895)
+**Status:** 21 adverts, 9 small news, 6 large pictures accepted; drawing up to 400, 200, 100 · **Reported:** 2026-12-27 (D-1103 point 2895)
 
 The designer: "newspaper engraving is NOT done generating, we want way more so the ads are randomly picked not the same vo erna dn over".
 
 - **What:** the paper's filler (points 2000, 2001, 2017): boxed adverts and unrelated small news, each a Newspaper Engraving with one line of text; and the large picture of a week with no events. The game picks by chance and does not repeat one until the pool is through *(Claude's)*.
-- **How many (point 3727, over 2896):** about 20 adverts and 10 small news for now, more when they are needed (E-0735, `adverts.txt`); the 200, 100 and 50 are no longer asked for.
+- **How many (point 3766, over 3727 and 2896):** 400 adverts, 200 small news, 100 large pictures.
 - **Done (point 3734):** 21 adverts and 9 small news, assets `v6/newspaper/` with `newspaper.json`. How they are drawn and shown: [woodcuts.md](design/woodcuts.md) section 4, E-0735.
-- **Left:** the large picture of a week with no events, a few of them; the accepted one is the mill on `paper-3-no-events-week.jpg`. No children, no young animals; nothing that reads as real company news.
+- **To make more:** E-0735 `HOWTO.md`.
 
 ## FT-148 — v6: a warning before building something nobody can work in
 
