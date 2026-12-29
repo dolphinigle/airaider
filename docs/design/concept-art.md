@@ -1120,7 +1120,7 @@ The covers and their pieces are ready; no reveal code exists yet (2026-12-25). W
 **1. The files**
 - **Covers and pieces:** `v6/covers` (assets repo, linked by `node tools/rec.mjs links`). Its README explains every file name; `set.json` holds the sizes.
 - **People:** the finished v6 splashes are in `/mnt/work/airaider/airaider-splash-v6/pics/<race-gender>/`, the v6 sprite sheets in `/mnt/work/airaider/airaider-splash/pages/pose10/out/` (uncut; 1,189 of the 5,482 people, then all 73 shapeshifters, E-0705) ([unit-art.md](unit-art.md) section 8, E-0646). Neither is in the assets repo yet. `v6/merc-looks` and `v6/thrall-looks` are the older tables, not these.
-- **Foyers:** `docs/img/concept-art/opening/foyer-T1.jpg` to `T6`, as painted. E-0650's `scenes.py` makes the backgrounds: T4 enlarged 1.22 from the bottom edge, T4 and T5 dimmed to 0.92 and 0.85.
+- **Foyers:** `docs/img/concept-art/opening/foyer-T1.jpg` to `T6`, as painted; what moves in them, flame by flame: [particles.md](particles.md) section 9 (point 3811). E-0650's `scenes.py` makes the backgrounds: T4 enlarged 1.22 from the bottom edge, T4 and T5 dimmed to 0.92 and 0.85.
 
 **2. Which cover**
 - A recruit: a lean of the ticket (a skill or a race; of several, one at random; none: `plain`), then standing or sitting at random. A captive the same, caged or tied. A relic: wrapped or veiled at random.

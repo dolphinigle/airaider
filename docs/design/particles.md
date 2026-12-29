@@ -40,7 +40,7 @@ Every effect the game lays over a picture or plays in a fight, in one place: the
 
 | Kind | On a picture | What moves | Plays | Light | On people | Sound |
 |---|---|---|---|---|---|---|
-| `glow` | something that is itself a light: a lantern, a lit window, a halo, a rune, a glowing plant or crystal | a steady light that breathes a little | all the while | yes | yes |  |
+| `glow` | something that is itself a light: a lantern, a lit window, a halo, a rune, a glowing plant or crystal | a light that lives: what is alive or magic swells and dims, a flame flickers, daylight stands still (`light`, section 8) | all the while | yes | yes |  |
 | `rays` | a beam of sun, moon or coloured light falling in | slanting light with dust floating in it | all the while | yes |  |  |
 | `glint` | treasure or a gem that is the point of the picture, never plain metal | a small star flashes here and there | all the while | yes | yes |  |
 | `stars` | a night sky, or little stars as magic or decoration | they twinkle | all the while | yes | yes |  |
@@ -510,15 +510,31 @@ The details:
 | `strength` | 1 faint, 2 normal, 3 bright |
 | `when` | `always` (when left out), `works` (only while somebody works there), `burst` (on the blow, touch or landing of that picture) |
 | `behind` | true when it is drawn behind the thing or person |
+| `light` | only for `glow`, how it lives (point 3811): `breathe` for what is alive or magic (egg sacs, mushrooms, crystals, runes, a heart): in about 4 seconds from dimmer than painted to brighter, neighbours one after the other, so a slow wave of light goes over the room; `flicker` for lamps, candles, hearths; `steady` for windows and daylight. Read by code from the thing's name (E-0744 `page.py` `light()`). Only the painted bright pixels dim and shine, never the wall beside them |
 | `motion` | what moves by itself: `sway` from its `pivot` (`top` or `bottom`), or `turn` with its cut-out parts, as in [decorations.md](decorations.md) |
 
 - **`motion` is only for cut-out pictures** (point 3806): decorations, curios, hair and capes; never for a painted room.
+- **What a curio gets** (point 3811): only what its text says in words that can be quoted ("hot steam shooting out"), or fire, smoke, steam, embers, lava and glow that are plainly painted and pass a strict look. What a thing could do, or does when touched, is no reason: most curios are still. (E-0744 `curio2.py`.)
 - **Curios:** the form twice, `before` and `after`, with where each skill touches it (`hits`) and what that sets off.
 - **Rooms in another season:** only what differs.
 - **Sprites:** the form for each of the 14 poses, and beside it the body's points, held things and trails as E-0737 writes them; the attack once a person: `{"way", "flies": {"what", "count", "together", "path"}, "sheds", "colour"}` in the words of section 3.
 - **A name the game does not know, or a place outside the picture,** is left out and written in the log; it never stops a picture from showing.
 
-## 9. Next
+## 9. The reveal hall, by hand
+
+*The designer (point 3811): "very, very important ... the candles, the fire should be per candle (just for this one)".* The six foyers have a data file of their own, [`hall.json`](../../experiments/E-0744-effect-marks-on-everything-but-the-mercs-20-of-each-set-show/hall/hall.json), and a worked example, `hall.js` beside it (moving on [the page](https://claude.ai/artifact/NRSyhY2L1rdV8phrH3MJLn), tab "Reveal hall"). All numbers are pixels of the 1672 x 941 picture.
+
+| What | How |
+|---|---|
+| **Each flame** (2 in tier 2, 16 in tier 3, 9 in tier 4, 18 in tier 5) | The painted flame is lifted off the wall (the wall behind it filled in from both sides) and moved by itself: it leans at the tip, grows and shrinks by about 15%, each at its own beat. Never one flame laid over a chandelier |
+| **Its light** | a small halo with each flame; the warm light on the wall round a lamp, and its shine on the polished floor of tiers 4 and 5, follow the flames of that lamp |
+| **Tier 1** | closed lanterns: the glass flickers |
+| **Moonlight** | the beams swell and fade slowly, as clouds pass; dust floats in them; the stars in the windows twinkle |
+| **Tier 6** | light runs up the runes, dimmer than painted at the lowest; the two orbs breathe, sparks circle them |
+
+Tier 4 is enlarged 1.22 from the bottom edge and tiers 4 and 5 are dimmed for the screen ([concept-art.md](concept-art.md), FT-117): the effects are laid on before that, so they are enlarged and dimmed with the picture.
+
+## 10. Next
 
 **No design is left open.** The words, the colours of the elements and what is seen for each thing are written above. What remains is work, a row each in [v6-todo.md](../v6-todo.md):
 

@@ -12,7 +12,7 @@ ash|a burnt or burning place|grey flakes sink slowly|p|a|0||#b0a59d|fall
 lava|molten rock or metal|a breathing glow, slow blobs|p|a|1|lava|#ff5a1a|blob
 heat|the air over a furnace, lava or desert|the picture behind wavers|p|a|0||#ffe3b8|waver
 # Light
-glow|something that is itself a light: a lantern, a lit window, a halo, a rune, a glowing plant or crystal|a steady light that breathes a little|sp|a|1||#ffc874|glow
+glow|something that is itself a light: a lantern, a lit window, a halo, a rune, a glowing plant or crystal|a light that lives: what is alive or magic swells and dims, a flame flickers, daylight stands still|sp|a|1||#ffc874|glow
 rays|a beam of sun, moon or coloured light falling in|slanting light with dust floating in it|p|a|1||#fff1c4|beam
 glint|treasure or a gem that is the point of the picture, never plain metal|a small star flashes here and there|sp|a|1||#fff4c2|twinkle
 stars|a night sky, or little stars as magic or decoration|they twinkle|sp|a|1||#e8ecff|twinkle

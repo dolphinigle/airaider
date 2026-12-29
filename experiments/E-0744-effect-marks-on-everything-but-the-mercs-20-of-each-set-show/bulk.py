@@ -9,12 +9,13 @@ def good(k, f):     # as keep(), but a failed answer is not written down
     r = f(); assert not r.get('failed'), k; json.dump(r, open(p + '.part', 'w')); os.replace(p + '.part', p); return r
 mark.keep = good
 def look(s, o):
-    if s == 'curio': return curio(o)
+    if s == 'curio': import curio2; return curio2.mark(o)
     return check(o, good('l-' + o['id'], lambda: ask(s, o)))
 def sides(s, o): m = o['marks']; return [('pic', m)] if s != 'curio' else [('pic', m['before']), ('pic2', m['after'])]
 def chunk(s, n, O):
     f = f'{H}/raw/bulk/{s}/{n:03}.json'
     if s == 'back': [o.update(told={'effects': [], 'sways': []}) for o in O]
+    elif s == 'curio': import curio2; curio2.say(O)
     else: words(s, O)
     with X(SL) as ex:
         for o, r in zip(O, ex.map(lambda o: look(s, o), O)): o['marks'] = r
