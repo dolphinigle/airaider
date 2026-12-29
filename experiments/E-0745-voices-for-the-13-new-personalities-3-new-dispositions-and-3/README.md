@@ -18,7 +18,8 @@ v6-todo B18. The designer, 2026-12-29, verbatim: "in the background, use do the 
 
 - **36 sets, 432 clips,** counted from `tools/pools/archetypes.json` against E-0365's four files: the 12 new personalities for both genders, the bimbo (a woman), nice girl, ice king, cool girl, Oathbound, Repentant and Seasoned for both genders, and the **berserker** for both, which never had a set (no clip in the assets either).
 - Written by one Opus writer to E-0365's and E-0494's `writer-brief.md` and `docs/design/archetypes.md`; `check.py` checks them.
-- **Price:** the full model, one call a clip, as before: $0.0299 a set (2026-11-17), $0.0286 (2026-12-06), $0.0311 (2026-12-11), from E-0365 `cost.json`. 36 sets: about $1.10, at most $1.50 with retakes. The rates in `run.mjs` were the ones of November.
+- **Price, corrected 2026-12-29:** `run.mjs` assumed $2.50 text in and $10 text out; OpenAI's page says $4 and $24 (audio out $64, right). On the real token counts of the 345 recorded sets (a set: 1,542 text in, 685 text out, 298 audio out) a set costs **$0.042**, not $0.030, so 36 sets are about $1.50 and all 381 about $16; what was logged as $10.28 for the 345 was about $14.40.
+- **Gemini 3.8 Flash TTS:** $0.50 text in, $9 audio out (25 tokens a second; OpenAI has 20), both double on 2027-01-01. The same 381 sets: about $1.60 now, $3.20 after; Batch is half. The designer, 2026-12-29: "its discounted until 31 december so i think we want to do it fast now". Designs a voice from a description (200 kept a project), takes a `style` a line, and has tags for sounds (`<grunt>`, `<gasp>`, `<sob>`, `<laugh>`, `<growl>`). The API: POST `v1beta/interactions`, voices at `v1beta/voices`.
 
 ## Result so far
 
