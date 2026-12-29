@@ -4,6 +4,8 @@ Folder 1's session redraws the other 390 men itself (E-0710, `redraw_heavy.py`).
 
 **What changes:** only the body words. Take them from [body-types.md](../../../docs/design/body-types.md), last column, and nothing else in the prompt may ask for a big belly. The designer: "with the same prompt", "just fix the belly thing".
 
+**The texts:** `held-prompts/redo-<table>~<id>.txt`, one a man, whole, with the final body words, young animals grown and chapels gone. They do not have the bulge line; the rule for it is in [unit-art.md](../../../docs/design/unit-art.md).
+
 **The count:** 79 Beefy, 56 Burly, 10 Chubby. 137 have a sprite sheet, which has to be drawn again after the splash.
 
 **Before drawing:** `men-left-to-redraw.json` has the same list with the path of every finished splash and sheet. No finished picture has been replaced. 3 of them also have a young animal or a chapel in the old text, which has to go (easterner-man/animal-handling-1, orc-man/thrall-animal-handling-2, southerner-man/thrall-spirit-4).
