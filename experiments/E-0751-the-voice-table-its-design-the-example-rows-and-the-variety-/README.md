@@ -40,7 +40,7 @@ Google's library of 2,150 ready voices (`library.py`) shows the words Google use
 
 **Twelve of Google's keywords, second listening test** (`MORE` in `qualities.py`, `run_more.sh`; tab "More words"): 24 voices, 72 clips, about $0.40. All twelve work (point 3855; voices.md section 5). The table done again: 118 of the 383 voices changed, `variety.py` finds nothing (the version before: `raw/voices-draft2.txt`).
 
-**From scratch, by keywords** (point 3857): the versions above were changed word by word; now `keywords.txt` gives each person an age, two or three heard keywords and the personality, chosen anew; `keywords.py` checks and makes the sentences. This is the version on the page.
+**From scratch, by keywords** (point 3857): the versions above were changed word by word; now `keywords.txt` gives each person an age, two or three heard keywords and the personality, chosen anew; `keywords.py` checks and makes the sentences. This is the version on the page. A fresh reader (Opus) then found 27 to cast better, mostly pairs who would sound the same; all 27 changed.
 
 ## Next
 
