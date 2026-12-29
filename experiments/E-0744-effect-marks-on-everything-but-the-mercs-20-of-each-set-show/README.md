@@ -67,7 +67,7 @@ The designer (D-1103 point 3804): "oversee particle work. specifically, marking 
 - `landplay.js`, day, night, deep underground: at night the painting is dimmed and blue, and what glows keeps its own light. By rule, not by mark (land-and-sky.md "Polish for v6"): fireflies (Marsh, Forest, Jungle), blowing sand (Desert, Savanna), northern lights (Tundra), ash and the glow pictures (Volcanic), drifting lights and 30 lit windows (Wasteland; Haiku named 48 windows).
 - **Point 3829:** two marks in 355 made no sense to the designer though the strict look had passed them: stains that "drip" and embers on a statue. `landpage.py` `wrong()` now reads the words: only water and ice drip; what is "in the air" is no spot. The Forest got falling leaves.
 
-- **The other seasons** (`landseasons.py`; the lands accepted, point 3831): each mark looked at again in the same place, 636 times. In winter 114 stay, 71 are frozen, 27 gone; the Tundra's falls all stand still. 114 places with trees in blossom added for spring. In the game's form: `v6/land/effects.json`.
+- **The other seasons** (`landseasons.py`; the lands accepted, point 3831): each mark looked at again in the same place, 636 times. In winter 114 stay, 71 are frozen, 27 gone; the Tundra's falls all stand still. 107 places with trees in blossom added for spring. In the game's form: `v6/land/effects.json`.
 
 ## The full run
 
