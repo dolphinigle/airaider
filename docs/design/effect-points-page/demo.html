@@ -8,13 +8,12 @@
 const D = {{DEMO}}, NS = 'http://www.w3.org/2000/svg', IM = {};
 const img = s => IM[s] || (IM[s] = Object.assign(new Image(), { src: s }));
 const CARDS = [
- ['jug', 'Bottles, jugs, lanterns, horns', 'the mouth of the pot, and of the cup', 'Drops run out of the spout and land in the cup. A lantern shines from here, and music comes out of a horn.'],
+ ['jug', 'Bottles, jugs, lanterns, horns', 'where the tea starts, its middle and where it lands', 'The tea runs along that curve, like the trail of a blade. A lantern shines from here, and music comes out of a horn.'],
  ['tears', 'Shut eyes', 'where the eyes are, and that they are shut', 'Tears fall from the right spot. A shut eye never glows.'],
- ['angry', 'What gets smashed when somebody is angry', 'where the axe hits the ground, and the words “stone chips”', 'Chips and dust fly up from that spot.'],
+ ['angry', 'What gets smashed when somebody is angry', 'the contact point, and the effect that fits: “stone chips”', 'Chips and dust fly up from that spot.'],
  ['suds', 'Where the work happens (you said yes)', 'where the brush scrubs, and the word “suds”', 'Suds fly off there, not off the end of the brush.'],
- ['sword', 'A sword or staff standing on the floor', 'the tip that touches the floor', 'He breathes, and the tip stays on the floor.', 'Without', 'With'],
  ['anvil', 'The thing they work at', 'the foot of the anvil, in both work pictures', 'The anvil stays put while he hammers (watch it against the red line). Of seven people I measured, five were nearly still already. So this helps some people, not all, and Haiku must mark the same spot twice: on one of the seven it did not.', 'Without', 'With'],
- ['air', 'Things flying through the air', 'nothing: the game’s own code finds the loose pieces', 'Each piece can drift by itself instead of stretching with her body.']];
+ ['air', 'Things flying through the air', 'a word and a box for each thing in the air', 'Each piece can drift by itself instead of stretching with her body.']];
 const col = { tears: ['#8fd0ff', '#dff2ff'], jug: ['#c98a3a', '#ffe0a0'], suds: ['#ffffff', '#cfe9ff'], angry: ['#9a938a', '#6d675f'] };
 const box = document.getElementById('cards'), runs = [];
 for (const [k, t, mark, does, w0, w1] of CARDS) {

@@ -22,7 +22,7 @@ One cheap look by Haiku at every picture that needs it, once, so that the game k
 | **Fort rooms, tiers 1 to 4** | 404 and 34 front pieces | the same as quest rooms; also the fire, forge, still or trough that works only while somebody works there | to do; the places for people and the decoration are known (`rooms.json`) |
 | **Fort rooms in other seasons** | about 80 | only what differs from the same room (snow, bare trees, a frozen pond) | not drawn yet (v6-todo B26) |
 | **The fort's outside** | the pieces of six tiers | chimneys, lit windows, the flag's place: known (`kit.json`). To add: roof edges for rain, snow and icicles (by code, from the outline); torches | mostly done |
-| **Decorations** | 48 or more | effect sources, what sways, its foot on the ground | not drawn yet (v6-todo B7) |
+| **Decorations** | 157 | effect sources (each has one by design, pt 3775; the concept names it, so Haiku is asked only where it is), what sways, its foot on the ground | not drawn yet (v6-todo B7); tried on nine, E-0740 `points.py` |
 | **The lands** | 14, each in layers | what glows at night, running and glinting water, falls, smoke, where birds and ships pass; swaying trees ([land-and-sky.md](land-and-sky.md) "Polish for v6") | water masks for all and one glow mask are there; few enough to do by hand with Haiku's help |
 | **The foyers of the reveal** | 6 | torches, lamps, light shafts | to do |
 | **The fort's screen at the gate, title, world map** | a handful | the same, by hand | when their final pictures stand |
@@ -42,8 +42,23 @@ One cheap look by Haiku at every picture that needs it, once, so that the game k
 - In front of or behind the body: each hand and the held thing, so that a glow or a trail is drawn on the right side.
 - Whether the weapon changes hands between wind-up and attack (seen on about 10 of 40 sheets).
 - Others in the picture (a dog, a patient): their place, so that they get their own shadow and no effect starts on them.
-- The eyes, for a glow.
+- The eyes, open or shut, for a glow and for tears.
+- One optional contact point in any picture but walking and fighting, with the effect that fits (point 3776).
+- What pours: where it starts, its middle and where it lands. Bottles, jugs, lanterns and horns: where they pour, shine or sound (point 3776).
+- Things in the air: a word and a box for each (point 3776). Wings, chains and hanging things swing as hair does.
+- How the attack is done and what flies, one word each: with [the effects by weapon](https://claude.ai/artifact/Yc45oLY33J6fromo2o8tMC) (accepted, point 3779): the weapon decides the shape, the damage type the colour and the bits. When the picture already shows the thing flying, the game's own one starts from there.
+- Not asked: a sword's tip or a staff's end on the floor; code knows the ground (point 3776).
 - Work kinds beside the 39: wood chips, stone chips, clods, splashes, flour, feathers.
+
+## The table or Haiku (point 3779)
+
+*The designer asked for the split and for it to work on characters drawn in the game; the split itself is Claude's, waiting for the designer.* **The table says what is in a picture, Haiku says where it is**, because the table is written before anything is drawn. Haiku is given the columns, and where the drawing differs, the drawing wins.
+
+- **New columns of the pose table.** For the person: the things they own (kind, and which end does the work), how they attack, what flies at the enemy. For each picture: what is held, what is struck or worked on and the effect that fits, what pours, who else is there, what is in the air.
+- **Haiku:** trails (grip, base, tip, the tip halfway through the swing), the hand that holds, the body points or "hidden", where a shot or spell leaves, what glows on the weapon, the contact point, the curve of what pours, the boxes of others and of flying things, in front or behind, the eyes open or shut (the text is wrong on about one in five), what hangs, what burns in the drawing, what stands still, what the artist changed.
+- **Code:** the cut-out, the ground, the height in the game, the full sweep, an end resting on the floor, and that each point lies on the drawing.
+- **A character drawn in the game:** the AI that writes the 14 poses fills in the same columns in the same answer; when the player edits a pose, one small text call fills them in again; then the same question to the game's own cheap vision AI and the same code. A point that is missing or makes no sense gives a plain effect at the middle of the body or weapon. *Not tried yet on such a picture.*
+- **Tried on 15 people read twice** ([E-0738](../../experiments/E-0738-the-sprite-question-second-version-left-and-right-waist-hidd/README.md) `table.py`): with the columns a held thing is found in only one reading 5% of the time, not 18%.
 
 ## Asked in the same look, whatever the set
 

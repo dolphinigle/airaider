@@ -17,7 +17,7 @@ Left:
 | A4 | **The game's logo:** Fort Misfits | last of all |
 | A5 | **The Steam page's pictures,** made from the key art | last of all |
 
-Not drawn, and nothing to draw: they follow an accepted screen (*Claude's reading*): "skip battle" (C11), the warning before building (C9), the switch for sharing art (C8), changing the flag later (the picker of the new company), the credits for music and fonts (a general dialog). A bedroom (C5) and a decoration slot (C6) get a picture once they are designed.
+Not drawn, and nothing to draw: they follow an accepted screen (*Claude's reading*): "skip battle" (C11), the warning before building (C9), the switch for sharing art (C8), changing the flag later (the picker of the new company), the credits for music and fonts (a general dialog). A bedroom (C5) gets a picture once it is designed.
 
 ## B. Content
 
@@ -32,7 +32,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | B1 | **Sprites of the mercs and thralls:** all drawn and accepted (pt 3733) but nine heavy men, whose splash is drawn once more first | 9 | to do ([late-fixes.md](../experiments/E-0710-the-cast-mended-varied-work-pictures-fewer-bells-the-missing/body/late-fixes.md)) |
 | B6 | **The newspaper's large picture for a week with no events** (21 adverts and 9 small news are done, pt 3734; more when needed) | a few | to do: only the one on the accepted page exists (FT-147) |
 >>>>>>> f19a2d1ee (v6 list: the merc and thrall sprites are drawn, nine men left (B1))
-| B7 | **Decorations for the fort,** in the fort's own style | 48 or more | to do (FT-145) |
+| B7 | **Decorations for the fort's rooms:** one for every goal and achievement (pt 3770), one slot a room, for looks only (pts 2894, 3736, 3769) | 157 | in work, folder 3: drawn like the people (pt 3771); nine samples wait for the designer, then the list ([E-0740](../experiments/E-0740-fort-decorations-for-v6-the-art-style-then-one-for-every-goa/README.md), FT-145) |
 | B25 | **A second picture for every event,** so a man and a woman lead in turn; after it one with men only | 6,081, then about 5,000 | the first in work, the second paused (pt 3693, [E-0553](../experiments/E-0553-the-event-list-from-scratch-4-000-events-dealt-by-place-tone/README.md)) |
 | B26 | **The open rooms in other seasons:** 12 rooms in all four, 49 with a winter picture beside the usual one; which is which: [place-art.md](design/place-art.md), "Seasons" | 85 new (*Claude's list*), 8 drawn | the concept-art session, folder 5: a pilot of four rooms waits for the designer's look, then the full table, then the rest (pts 3755, 3756, 3760; [E-0739](../experiments/E-0739-the-open-rooms-of-the-fort-in-other-seasons/README.md)) |
 
@@ -67,7 +67,6 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | C2 | **Prestige tiers 21 to 30:** the late game and its events | for the late game (FT-104) |
 | C3 | **More scenarios** beside the mercenary company | Early Access has one ([new-company.md](design/new-company.md)) |
 | C5 | **A bedroom of its own for each merc,** drawn from its luxury goods | to do (FT-046, FT-047) |
-| C6 | **Decoration slots inside buildings:** every room has one (pt 2894), its place is known, it is for looks only (pt 3736); what goes in | to do (FT-144) |
 | C7 | **Translation:** which languages first | to do; the game is built ready for it (FT-078) |
 | C23 | **Small questions to settle when they are built:** which drawing the page of a unit with several skills gets, leans for the Contracts Office, whether body type is a trait with an effect | FT-127, FT-020, FT-008 |
 
@@ -78,6 +77,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | | What | Notes |
 |---|---|---|
 | C8 | **The AI server,** with a switch for every use of the AI; what it makes follows our own rules for the same thing (pt 3746) | FT-064, FT-086 |
+| C39 | **Drawing a unit in play:** words, splash, sheet, cutting out, measuring, lining up | the whole procedure with its scripts: [live-pictures.md](design/live-pictures.md); the screen: concept-art.md "Character" |
 | C9 | **Every rule that changes from v5** (approved, pt 3748): 84 lines, each with its source | the core document: [v6-rules.md](design/v6-rules.md) |
 | C25 | **The balance once more,** for all of C9 | after v5's balance; [balance.md](design/balance.md) |
 | C10 | **Words and numbers:** rounded numbers on the screen, exact ones in the details, whole ones inside (pt 3744), "treasure chest" for lootbox, ordinary words on the screen for fan slang such as "bara", every building's description right | FT-052, FT-076, FT-081, FT-079, E-0730 `notes.md` |
@@ -109,7 +109,6 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C15 | **A merc's own story as a special quest** | FT-045 |
 | C16 | **A faction's quest giver opens the quest in person** | FT-098 |
 | C17 | **Faction leaders,** and the new kind of unit they need | not now, no date (FT-042) |
-| C18 | **Trophies from the hardest goals,** to put up in the fort | once the game is finished (FT-062) |
 | C19 | **Scenarios made by players with the AI** | [new-company.md](design/new-company.md) |
 | C20 | **PeriTune's newest music** | once the game's files are encrypted (FT-155) |
 | C34 | **Mercs recall their memories** in bubbles | FT-050 |

@@ -1,5 +1,5 @@
 """The page "One pass over all art": python3 build.py -> index.html, i/*.webp. Words here; points from E-0737 raw/data (read only)."""
-import json, glob, html
+import json, glob, html, os, base64
 from PIL import Image
 R = glob.glob('/mnt/work/airaider/airaider-data/experiments/E-0737-*/raw')[0]; U = 'westerner-man--thrall-smithing-2'
 d = json.load(open(glob.glob('/mnt/work/airaider/airaider-data/experiments/E-0738-*/raw/data')[0] + f'/{U}.json')); im = Image.open(f'{R}/cut/{U}.png').convert('RGBA'); F = d['frames']; cut = json.load(open(f'{R}/cut/{U}.json'))
@@ -26,6 +26,6 @@ print(U, d['flags'], {n: (F[n]['size'], F[n]['at']) for n in ('idle', 'work', 'w
 figs = ''.join((show('idle', 'Standing: the body', 'body'), show('talk', 'Talking: the body', 'body'), show('work-b', 'Work, second picture: the tool', 'tool'), show('attack', 'Attack: the weapon', 'tool')))
 T = json.load(open('words.json')); e = lambda t: html.escape(t, quote=False)
 def tab(rows, heads): return '<div class="tw"><table><thead><tr>' + ''.join(f'<th>{h}</th>' for h in heads) + '</tr></thead><tbody>' + ''.join(f'<tr{" class=n" if r[-1] == "+" else ""}>' + ''.join(f'<td>{"<b>" + e(c) + "</b>" if i == 0 else e(c)}</td>' for i, c in enumerate(r[:len(heads)])) + '</tr>' for r in rows) + '</tbody></table></div>'
-P = open('page.html').read().replace('{{IDEAS}}', open('demo.html').read().replace('{{DEMO}}', open('demo.json').read()))
+P = open('page.html').read().replace('{{SPLIT}}', open('split.html').read().replace('{{RESULT}}', open('split-result.html').read())).replace('{{IDEAS}}', open('demo.html').read().replace('{{DEMO}}', open('demo.json').read())).replace('{{WEAPONS_TAB}}', open('weapons.html').read().replace('{{WEAPONS}}', open('weapons.json').read()).replace('{{IMG}}', json.dumps({os.path.basename(f)[2:-5]: 'data:image/webp;base64,' + base64.b64encode(open(f, 'rb').read()).decode() for f in sorted(glob.glob('i/w-*.webp'))})).replace('{{TYPES}}', open('types.json').read()))
 for k, v in dict(FIGS=figs, KEY=''.join(f'<li><i>{i}</i>{n}</li>' for i, (_, n) in enumerate(NAMES, 1)), SPRITES=tab(T['sprites'], ['What is read', 'What the game does with it', 'Read by']), POSES=e(T['poses']), WHO=tab(T['who'], ['Sprites', 'How many', 'State']), ART=tab(T['art'], ['Art', 'How many', 'What is read', 'State']), KINDS=tab(T['kinds'], ['Family', 'Kinds']), CODE=tab(T['code'], ['Effect', 'What it needs'])).items(): assert '{{' + k + '}}' in P, k; P = P.replace('{{' + k + '}}', v)
 open('index.html', 'w').write(P)
