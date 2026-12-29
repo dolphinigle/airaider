@@ -71,9 +71,9 @@ The designer (D-1103 point 3804): "oversee particle work. specifically, marking 
 
 ## The full run
 
-- **Rooms:** `bulk.py fort season quest`, user unit `airaider-effect-marks`, 5 slots, log `raw/bulk.log`, answers `raw/bulk/<set>/<n>.json` (60 pictures a file, wrong marks out). About 5 minutes a file, 81 files.
+- **Rooms:** `bulk.py fort season quest`, user unit `airaider-effect-marks`, 9 slots since 23:46 (5 before), log `raw/bulk.log`, answers `raw/bulk/<set>/<n>.json` (60 pictures a file, wrong marks out). About 5 minutes a file, 81 files.
 - **Envoys, then enemies when the rooms are done:** `bulk_units.py`, user unit `airaider-unit-marks`, log `raw/units.log`, 24 a file, 195 files. Whoever has a wrong mark is read a second time.
-- Both go on after a stop; `raw/STOP-bulk` ends them; `--count` tells what is done. **Curios** (accepted, point 3814): user unit `airaider-curio-marks`, 4 slots, starts when the rooms are done, log `raw/curio.log`.
+- Both go on after a stop; `raw/STOP-bulk` ends them; `--count` tells what is done. **Curios** (accepted, point 3814): user unit `airaider-curio-marks`, 5 slots, starts when the rooms are done, log `raw/curio.log`.
 
 ## Next
 
