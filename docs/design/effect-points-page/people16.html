@@ -1,3 +1,4 @@
+<script>window.IMGP = {{PICS}};</script>
 <h2>16 people, the whole way through</h2>
 <p>The table's new columns were filled from the pose texts. Then Haiku looked at each picture once and marked the places. Nothing was put right by hand, so what looks wrong here is really wrong. The effects are quick stand-ins, and hair does not sway yet: the purple lines only show where it would. The first two were drawn inside the game, by v5's redraw. Pick one:</p>
 <div class="pick" id="pk"></div>
@@ -7,7 +8,6 @@
 {{STAGE}}
 <h3>What the table said</h3><div class="tw"><table><tbody id="ptab"></tbody></table></div>
 <script>
-window.IMGP = {{PICS}};
 window.SFX = (() => { const S = {{SOUNDS}}, B = {}; let ac, on = '', st = null; const EL = { Physical: 'physical', Fire: 'fire', Frost: 'frost', Lightning: 'storm', Dark: 'dark', Spirit: 'spirit' }, WP = {}, last = {};
  const buf = async k => { if (!B[k] && S[k]) B[k] = await Promise.all(S[k].f.map(f => ac.decodeAudioData(Uint8Array.from(atob(f), c => c.charCodeAt(0)).buffer))); return B[k] };
  const start = (k, vol, at, fade) => { const b = B[k]; if (!b || !ac) return 0; let i = Math.random() * b.length | 0; if (b.length > 1 && i === last[k]) i = (i + 1) % b.length; last[k] = i; const s = ac.createBufferSource(), g = ac.createGain(), [a, z] = S[k].p, t = Math.max(at, ac.currentTime); s.buffer = b[i]; s.playbackRate.value = fade ? 1 : a + Math.random() * (z - a); const v = S[k].v * vol, d = b[i].duration; if (fade) { g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v, t + fade); g.gain.setValueAtTime(v, t + d - fade); g.gain.linearRampToValueAtTime(0, t + d) } else g.gain.value = v; s.connect(g).connect(ac.destination); s.start(t); if (fade && st) st.src.push([s, g]); return d };
