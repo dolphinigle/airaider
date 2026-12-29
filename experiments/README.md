@@ -627,4 +627,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0748](E-0748-one-character-by-voice-directions-how-much-to-tell-gemini-an/) | One character by voice directions: how much to tell Gemini, and sounds without tags | lab | done | "A few words of direction or none, noises spelled out without tags, one way of speaking a line; Batch works at half the price" | 2026-12-29 |
 | [E-0749](E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/) | The voices of v6: which noises, and how every personality sounds | research | done | "25 kinds of noise, 50 clips a set; dialogue clips chosen by what the line does; bare directions; four sets accepted, principles in voices.md" | 2026-12-29 |
 | [E-0750](E-0750-planning-the-plan-for-v6-what-the-usual-steps-of-game-making/) | "Planning the plan for v6: what the usual steps of game making are, and which we still need after v5" | research | running |  | 2026-12-29 |
+| [E-0751](E-0751-the-voice-table-its-design-the-example-rows-and-the-variety-/) | The voice table: its design, the example rows and the variety checks | lab | running |  | 2026-12-29 |
 <!-- index:end -->
