@@ -26,6 +26,7 @@ The sheet is only drawn from a splash the player has kept: it copies that splash
 - **No bulge line in a picture drawn in play** (D-1103 point 1093).
 - **Say who anybody in the background is** (grown, bearded, unhurt), or the painter makes them up, children too. No young animals, no riding, no Christian crosses or churches: a "friar's habit" drew a cross three times, a "hooded robe" none.
 - **Sprite lines:** 8 to 16 words each, one clear moment. Work A and B, and wind-up and attack, are the two ends of **one** movement: same spot, same tool, same hand. [unit-art.md](unit-art.md) section 8.
+- **In the same answer the writer fills in what is in each picture** (point 3782): what is held, how they attack, what flies, what is worked on, what needs a particle effect, who else is there. The table says **what**, the vision model says **where** ([effect-points.md](effect-points.md) "The table or Haiku"). When the player edits a pose, one small text call fills it in again.
 - The writers' briefs and idea pools: [E-0646](../../experiments/E-0646-v6-sprite-concepts-and-art-lines-for-the-whole-unit-table/HOWTO.md) (`concept.md`, `art.md`, `pool/`); in code: `v5/src/unitart/write.ts`, `v5/server/unitart/sprites.ts`.
 
 ## 2. The splash
@@ -58,12 +59,14 @@ The sheet is only drawn from a splash the player has kept: it copies that splash
 
 ## 5. Measuring: one look by a cheap vision model
 
-**The question is being settled now** ([effect-points.md](effect-points.md); its final form goes there and into [`fxlib.py`](../../experiments/E-0737-the-sprite-pass-every-v6-sprite-sheet-cut-out-measured-and-i/fxlib.py)). What holds whatever is asked:
+**What is asked is accepted** (points 3758 to 3782, [effect-points.md](effect-points.md)); **its last wording is still being tried** (E-0738 `question.py`; then it goes into [`fxlib.py`](../../experiments/E-0737-the-sprite-pass-every-v6-sprite-sheet-cut-out-measured-and-i/fxlib.py)). What holds whatever is asked:
 
 - **One call a row of the sheet** (5, 5 and 4 pictures). Eight pictures a call was clearly worse: 25 pixels off instead of 19 on a figure of 430.
 - **One ruler over the whole picture,** numbered in the picture's own pixels, at most 1.15 megapixels so that the model does not shrink it. The answer in pixels, not in shares of a cell.
 - **Height:** only the idle, 700 pixels tall, on its own ruler: top of the skull (hair counted; not ears, horns or hat) and soles. Code compares it with the outline, with the crown point of the other call, and with talk and the walk when the idle sits or crouches. Two reads agree within 3 in 100.
-- **Tell it who this is and what each picture was meant to show** (name, gear, the sheet's lines).
+- **Tell it who this is and what each picture was meant to show** (name, gear, the sheet's lines, the writer's columns). Where the drawing differs, the drawing wins; what it leaves out and the columns know, the columns fill in.
+- **Left and right as seen in the picture,** and "hidden" is an allowed answer.
+- **A point that is missing or makes no sense** gives a plain effect at the middle of the body or weapon.
 - **Keep the answer as it came,** and make the data from it by code. Then a better rule needs no new look.
 - **Never trust a point blindly:** a point just off the figure is moved onto it, one far off is thrown away; the walk's feet come from the pixels.
 
