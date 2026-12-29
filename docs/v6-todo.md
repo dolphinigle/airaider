@@ -8,10 +8,11 @@
 
 ## A. Concept art
 
-Every screen of the game is accepted. Left:
+Left:
 
 | | What | Where it stands |
 |---|---|---|
+| A6 | **A good's popup:** what it does and its numbers, from a press on any good | mock, waits for the designer (E-0731, point 3653) |
 | A3 | **The key art:** the one big picture of the game | last of all |
 | A4 | **The game's logo:** Fort Misfits | last of all |
 | A5 | **The Steam page's pictures,** made from the key art | last of all |

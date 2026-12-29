@@ -1,0 +1,8 @@
+// Every good in the three layouts: does the box fit, does anything run over? Then a few pictures. Run through the heavy lock.
+import{chromium}from'/home/irvan/airaider/1/v5/node_modules/playwright/index.mjs'
+const D=process.cwd(),b=await chromium.launch({executablePath:'/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell',args:['--allow-file-access-from-files']}),p=await b.newPage({viewport:{width:1920,height:1180}}),err=[]
+p.on('pageerror',e=>err.push(e.message));p.on('requestfailed',r=>err.push(r.url().split('/').pop()))
+await p.goto('file://'+D+'/raw/page/index.html#a-wood');await p.waitForTimeout(800)
+const r=await p.evaluate(()=>{const out=[],hs={};for(const l of'abc'){lay=l;for(const g in G){good=g;past=['wood'];draw();const d=document.querySelector('.d'),h=d.offsetHeight;(hs[l]??=[]).push([h,g]);if(h>1010)out.push([l,g,h]);for(const e of d.querySelectorAll('b,small,h1,u,.ef,.wk,.wn,.cols>div'))if(e.scrollWidth>e.clientWidth+2&&getComputedStyle(e).display!=='inline')out.push([l,g,e.className||e.tagName,e.textContent.slice(0,30)])}}return{out:out.slice(0,60),n:out.length,top:Object.fromEntries(Object.entries(hs).map(([l,a])=>[l,a.sort((x,y)=>y[0]-x[0]).slice(0,4).concat(a.slice(-1))]))}})
+console.log(JSON.stringify(r));const S=process.argv.slice(2);for(const s of S){const[l,g]=s.split('/');await p.evaluate(([l,g])=>{lay=l;good=g.replaceAll('-',' ');past=[];draw()},[l,g]);await p.waitForTimeout(250);await p.locator('#box').screenshot({path:`raw/look/${l}-${g}.png`})}
+console.log('errors',[...new Set(err)]);await b.close()
