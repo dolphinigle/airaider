@@ -36,6 +36,8 @@ Left:
 | B12 | **Epithet events,** written again | 237 | in work ([E-0553](../experiments/E-0553-the-event-list-from-scratch-4-000-events-dealt-by-place-tone/README.md), FT-163) |
 | B16 | **Quest texts for a war, a trade war, a cold war and an alliance** | to count | to do (FT-102) |
 | B17 | **What a merc says at each curio** | every curio, by personality | parked: one line a personality serves for now (point 2881, E-0689) |
+| B22 | **Background stories for the game without AI:** a unit's bio, written beforehand | a huge number, to settle | to do (FT-172) |
+| B23 | **A name for every pair of archetypes,** for the game without AI ("Stoic himbo") | up to 13,490 | to do (FT-173) |
 
 ### Sounds
 

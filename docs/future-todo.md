@@ -1463,3 +1463,24 @@ The designer, verbatim: "btw add todo when haiku later does the sprite pass to d
 - **The question for Haiku:** when the game swaps the first picture for the second, does the body jump? If it does, how far must the second picture move, across and up or down, so the unit stays where it stood?
 - **What is saved:** one offset (x, y) for each pair, beside the anchors; the game moves the picture by it.
 - *Claude's:* what should stay put is whatever does not move in the act: the planted foot, else the hips or the seat. A real step, lunge or leap is the pose and stays. Haiku marks that one spot in both pictures and code takes the difference; first tried on about 20 sheets and shown to the designer as moving pictures.
+
+## FT-172 — v6: a huge number of background stories for the game without AI
+
+**Status:** to do, v6 content (v6-todo.md B22) · **Reported:** 2026-12-29 (D-1103 point 3689)
+
+The designer, verbatim: "btw add todo: we want for the offline version a HUGE number of background stories yea?"
+
+- **What:** the bio on a unit's page, written beforehand, so a company played without AI rarely meets the same life twice.
+- **What there is:** v5's `bios.json` (2,793) and `captive-bios.json` (2,781), about 100 for each of 28 backgrounds. They were written as examples for the AI and are one line each; ten newer backgrounds have none.
+- **To settle first:** how many, how long, and what a story hangs on (background, trade, archetype, how a captive was taken). First a few to read, in the tone the designer picks, then the bulk ([prompts.md](design/prompts.md)).
+
+## FT-173 — v6: a name for every pair of archetypes, for the game without AI
+
+**Status:** to do, v6 content (v6-todo.md B23) · **Reported:** 2026-12-29 (D-1103 point 3689)
+
+The designer, verbatim: "also add todo: for every apri of archetype we want a name too for the offline version".
+
+- **What:** with AI, a unit's one or two archetypes become a phrase of two or three words ("Stoic himbo", "Smug opportunist"; ui-ai.md rule 20). Without AI only the first archetype's name shows. So every pair gets its own ready name.
+- **How many:** 165 archetypes ([archetypes.md](design/archetypes.md)), 13 of them for one gender, make at most 13,490 pairs; pairs that can never be dealt together drop out.
+- **Where it shows:** at the bottom right of the unit's page, in quiet grey, no label (E-0732).
+- *Claude's:* a name reads as a kind of person, never as a title or an epithet. A few dozen to the designer first.
