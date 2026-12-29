@@ -24,7 +24,6 @@ Left:
 |---|---|---|---|
 | B1 | **Sprites of the mercs and thralls** | 4,951 sheets, and 510 big pictures of fighting thralls | in work ([E-0710](../experiments/E-0710-the-cast-mended-varied-work-pictures-fewer-bells-the-missing/README.md)) |
 | B2 | **Faction envoys:** a big picture and sprites each | 72, eight a faction | pictures accepted (pt 3668); all 72 sprite sheets and the nine flags drawn, in assets `v6/envoys` (E-0725, pts 3682, 3690); left: the designer's look at the full set |
-| B5 | **Woodcuts behind the buildings' sheets,** two a building | 100 | in work (E-0692): five buildings accepted (pt 3684); the table of the other 45 waits for the designer, then 90 drawings (FT-141, [woodcuts.md](design/woodcuts.md) section 2) |
 | B6 | **Newspaper pictures:** adverts, small news, large pictures for quiet weeks, each with its line of text | 200, 100 and 50 | to do: first the table (FT-147, woodcuts.md section 4) |
 | B7 | **Decorations for the fort,** in the fort's own style | 48 or more | to do (FT-145) |
 | B11 | **Pictures for the epithet events** | 237 | in work, the same session as B12 ([E-0553](../experiments/E-0553-the-event-list-from-scratch-4-000-events-dealt-by-place-tone/README.md)) |
