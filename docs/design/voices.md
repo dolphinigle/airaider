@@ -67,7 +67,7 @@ One set for every personality and disposition, him and her.
 | **Knocked out** | 1 | They fall: a short last line in words, as in Fire Emblem Awakening | Rare: every time |
 
 - **Dialogue works as in Fire Emblem Awakening** (its whole script counted, E-0749): one clip as somebody starts to speak, none for the rest. The clip is chosen by what the line does, so its words are **generic**: they must fit in front of any line of that kind.
-- **Hello, Given a job, Sent on a quest** answer the player's click and stand alone, so they are as much in character as can be.
+- **Hello, Given a job, Sent on a quest** answer the player's click, with a line of their own on the screen: in character by manner, but they too fit any line (point 3864).
 - **Attack and Hurt are noises; Attacking and Knocked out are words.** Knocked out is one clip, a last line (point 3838).
 - **Which kind a line gets** *(Claude's plan)*: the written moments get theirs once, by hand; with the AI on, the writer names the kind in the same answer as the line.
 - **Turned down:** a fight begins, a friend falls, we won, hit hard, nearly beaten, goodbye, first meeting, clicked too often, proud.
@@ -124,10 +124,11 @@ All 383 stand in [archetypes.md](archetypes.md), "Voice, him / her": **the final
 1. **From who they are.** Read the entry in archetypes.md (Who, Talks, its lines), then write.
 2. **The words carry the feeling.** An angry direction on a neutral line stays weak: make the line angrier.
 3. **Spell out what must be heard:** a stammer ("I-it's nothing!"), a halting breath ("I won't... kneel..."), a huff ("Hmph. Thanks.").
-4. **Short.** One to four words in dialogue, up to six when the player clicks.
-5. **Noises that work:** "Hah!", "Yah!", "Hyah!", "Hrah!"; "Ngh!", "Agh!", "Argh!", "Gah!", "Oof!"; "Hmm...", "Haah...", "Heh heh.". **Bad:** "Ow!", "Uhh...", "Haaah!" and every long scream.
-6. **No tags** beside a spelled noise (`<grunt> Ngh!`, `<sob>`): the sound comes twice.
-7. **Variety:** [`pool.txt`](../../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/pool.txt) has 428 everyday words and noises by kind and manner of speaking (plain, soft, rough, grand). More of one noise: another spelling, or the same request sent twice.
+4. **It must fit any text** (point 3864). The clip plays while other words stand on the screen. In Awakening one clip opens 18 different lines, some 200. So no object, no reason, no event, nobody named: "Thank you." and "...Thanks.", never "Thank you for the meal." **Test:** put it in front of three very different lines of its kind; it must fit all three. The person is in the voice and the manner ("Th-thanks...", "Yeah, thanks.", "My thanks!"), not in what is spoken of. Nervous, shy and scared are nearly bare: "Um...", "W-well...", "R-really?", "W-what?!", "Uh-oh.", "Eep!", "N-no...".
+5. **Short.** One to four words in dialogue, up to six when the player clicks.
+6. **Noises that work:** "Hah!", "Yah!", "Hyah!", "Hrah!"; "Ngh!", "Agh!", "Argh!", "Gah!", "Oof!"; "Hmm...", "Haah...", "Heh heh.". **Bad:** "Ow!", "Uhh...", "Haaah!" and every long scream.
+7. **No tags** beside a spelled noise (`<grunt> Ngh!`, `<sob>`): the sound comes twice.
+8. **Variety:** [`pool.txt`](../../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/pool.txt) has 428 everyday words and noises by kind and manner of speaking (plain, soft, rough, grand). More of one noise: another spelling, or the same request sent twice.
 
 ## 7. Writing the direction
 
