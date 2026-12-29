@@ -1,6 +1,7 @@
 """the page of the drawn enemies -> /mnt/work/airaider-splash/pages/enemy2/p (run keep.py first); ONLY=1: a small page in p10 with just the enemies of pilot-sheets"""
 import json, os, sys
 from PIL import Image
+import webp_open   # a finished picture may be WebP only
 H = os.path.dirname(os.path.abspath(__file__)); O = '/mnt/work/airaider-splash/pages/enemy2/p'; PIC = '/mnt/work/airaider-enemies-v6'; os.makedirs(O, exist_ok=True); R = json.load(open(H + '/../drawn.json'))
 NEW, NP = H + '/../pilot-poses/table/', '/mnt/work/airaider-splash/pages/enemy2-poses/out'   # the pilot of table 2: a splash, no sheet yet
 if os.path.exists(NEW + 'concept.json'):

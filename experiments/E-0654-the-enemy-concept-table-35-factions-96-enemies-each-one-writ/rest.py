@@ -13,7 +13,7 @@ for i in F:
         if x['id'] not in s: continue   # not written yet (versions c and d)
         if got(x) or (kind == 'sheet' and n not in D) or (how == 'one' and role(x['id']) in seen): continue
         seen.add(role(x['id'])); C.append(T.row(i, x)); S.append({**(D[n]['splash'] if n in D else s[x['id']]), 'id': n}); A.append({**(a[x['id']] if kind == 'sheet' else a.get(x['id'], {})), 'id': n}); o = f'{T.W}/out/splash-{n}.png'
-        if kind == 'sheet' and not os.path.exists(o): os.symlink(f'{V}/{n}.png', o)
+        if kind == 'sheet' and not os.path.exists(o): (os.symlink(f'{V}/{n}.png', o) if os.path.exists(f'{V}/{n}.png') else __import__('PIL.Image').Image.open(f'{V}/{n}.webp').save(o))   # a sheet is drawn from a PNG
 for o, f in ((C, 'concept'), (S, 'splash'), (A, 'art')): json.dump(o, open(f'{E.HERE}/table/{f}.json', 'w'), indent=1, ensure_ascii=False)
 if C:
     sys.stdout = open(os.devnull, 'w'); E.splashes() if kind == 'splash' else E.sheets(); sys.stdout = sys.__stdout__
