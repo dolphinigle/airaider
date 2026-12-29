@@ -45,6 +45,6 @@ The designer, 2026-12-29 (D-1103 point 3824): "pls propose in that artifact ALL 
 
 **The pool:** `pool.txt`, checked by `pool.py`: words and noises by kind and manner of speaking, from every text box of the Awakening script (51,545 different ones, gone through by script: openings of up to four words that several boxes share, every spelled noise, every battle shout, the retreat and level-up lines). Everyday words only. The game's fight cries are sound only, so they are not in the script.
 
-**Round 5** (`fight.py send`, `get`): the fight set with bare directions, 10 noises, two takes each.
+**Round 5** (`fight.py send`, `get`): the fight set with bare directions, 10 noises, two takes each: 20 of 20, 0.3 to 3.4 s, $0.0026. Waits for the designer's ear.
 
 After it is heard: the lines of the others.
