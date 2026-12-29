@@ -1,6 +1,6 @@
 # Relics
 
-Uses: Core, Stock, Units, Fort. Point numbers in brackets are D-1103's. `P.…` is a key of `v5/src/engine/params.ts`. "E-0660" is `experiments/E-0660-relic-subtypes-for-v6-the-table-of-concrete-things-and-four-/`.
+Uses: Core, Calendar, Stock, Units, Fort. Point numbers in brackets are D-1103's. `P.…` is a key of `v5/src/engine/params.ts`. "E-0660" is `experiments/E-0660-relic-subtypes-for-v6-the-table-of-concrete-things-and-four-/`.
 
 ## 1. In one sentence
 
@@ -28,29 +28,29 @@ All free, at once, only while planning.
 
 | Command | Refused when | Taking back |
 |---|---|---|
-| `Give` a relic to somebody | the Relic Room doesn't stand; not a merc or thrall; it lies on the combinator; they have it already | give it back |
-| `TakeOff` | nobody holds it | give it again |
-| `Sell` | it lies on the combinator | no; the dialog asks first. A held one comes off with the sale |
+| `GiveRelic` to somebody | the Relic Room doesn't stand; not a merc or thrall; it lies on the combinator; they have it already | give it back |
+| `TakeOffRelic` | nobody holds it | give it again |
+| `SellRelic` | it lies on the combinator | no; the dialog asks first. A held one comes off with the sale |
 | `PutOnCombinator` | the combinator isn't bought; held by somebody; two lie there already | `TakeOffCombinator`, until End week |
 
 - **One relic a person** (1228). Giving another sends the old one to the stock. One held by somebody else moves over.
 - It works the moment it is given (1033).
 - Before giving, the page shows the **net change** of the swap, effect by effect, by `If` (1102, 2346). *Doctor +1.0 comes, Nature +1.5 goes: "Doctor 9 +1", "Nature 6 −1.5".*
-- Orbs are used by Items' command `Use`; the check is here.
+- Orbs are used by Items' command `UseItem`; the check is here.
 - Trade `Forbid`s all of these for a relic it has set aside for a buyer.
 
 ## 4. Calls
 
 | Call | Who asks |
 |---|---|
-| `Make(change, star, value, from, dice)`: unopened | Finds, Prestige, Events |
-| `Open(change, relic)` | Finds |
-| `Remove(change, relic)` | Trade, Events |
-| `PriceOf(relic)` | Finds, Trade |
+| `MakeRelic(change, star, value, from, dice)`: unopened | Finds |
+| `OpenRelic(change, relic)` | Finds |
+| `RemoveRelic(change, relic)` | Trade |
+| `Combine(change)` | Week |
+| `PriceOf(relic)` | Trade |
 | `HolderOf`, `RelicOf(unit)` | all above |
-| `HeldThing(tag)`: a relic of a hidden tag ("a sword") | Events (2601) |
 
-**Effects** for the shared language: *gain a relic; draw a relic's effects again; add an effect to a relic.* **Conditions:** *somebody holds a relic of tag X; a relic is loose; this effect helps its holder* (Epithets asks it too).
+**Effects** for the shared language: `RerollRelic`, `ExaltRelic`. (A relic is gained through Finds' `AddCovered`.) **Conditions:** `HoldsThing` (a relic of a hidden tag, such as "a sword"; made for events, 2601, though none asks for it yet); `EffectHelpsHolder` (this effect helps the job, the skill or the fighting its holder does; Epithets asks it).
 
 ## 5. Facts
 
@@ -79,11 +79,12 @@ What relics give are bonuses with a worked-out size, on numbers of other modules
 |---|---|---|
 | one skill, all skills | `SkillLevel` | Units |
 | one attribute, all attributes | `Attribute` | Units |
-| a building | output of the holder's own work there | Work |
-| Thrifty | goods the holder uses | Work, Needs |
-| Morale | Morale, or Terror for a thrall | Needs |
+| a building | `UnitWork` of the holder, there | Work |
+| Thrifty | `Takes` | Needs |
+| Morale | `Morale`, or `Dread` for a thrall | Needs |
 | HP | `Hp` | Units |
-| Damage, Squad leader, Prodigy fighter | damage | Fight |
+| Damage; Prodigy fighter, only on who has no fighting skill | `Damage` | Fight |
+| Squad leader | `LeadsSquad` | Quests, which hands it to the fight for the others in the squad |
 
 ## 7. Worked out
 
@@ -97,7 +98,7 @@ What relics give are bonuses with a worked-out size, on numbers of other modules
 
 | Step | Before it | Dice |
 |---|---|---|
-| **Combine:** two relics on the combinator become one | the week's work | yes: purpose "combinator", the week |
+| **`Combine`:** two relics on the combinator become one | the week's work | yes: purpose "combinator", the week |
 
 Nothing on it, or one: the step does nothing. It costs no gold (1118), so nothing of it is missing in the week's forecast but the new relic itself.
 
@@ -147,7 +148,7 @@ Its Value says what it may do, its star how strongly: "value locks kinds only, n
 - **Size** = size a star × star × `RelicStrength`. *Cooking 3★ in a tier-1 Relic Room: +1.5 level; at tier 3 (1.2): +1.8.*
 - *HP 3★ at tier 1: +12%. A building 2★ at tier 2 (1.1): +13.2%.*
 - Injuries don't change it.
-- With no Relic Room nothing is given out. If it is switched off, `RelicStrength` stays 1 and holders keep theirs (v5 relics.ts `reliquaryE`).
+- With no Relic Room nothing is given out.
 
 **Price:** 10 + 22.5 × (star − 1) + Value, whole. Sells for half (`P.captives.marketCut`). *3★, Value 400: 455; sells for 228.*
 
@@ -164,7 +165,7 @@ Star, Value and holder stay. *A 3★ orb on a 3½★ relic: refused, "relic over
 
 **The combinator** (1118; D-0968, D-1237)
 
-- A tier-2 upgrade of the Warehouse. Two loose relics, free, one pair a week.
+- A tier-2 upgrade of the Warehouse, with the ability "combines relics". Two loose relics, free, one pair a week.
 - The new one: the higher star; a Value anywhere between the two, even, by whole hundredths of the way; its number of effects by the star's odds, at least one, at most what the two had together; those drawn from both, the higher star where both have one.
 - Both are used up. *3★ of Value 200 with Skill Lore 2★ and 2★ of Value 500 with Lore 1★ and HP 2★: a 3★ of Value 200 to 500, out of Lore 2★ and HP 2★.*
 - It keeps effects that its Value alone wouldn't open.
@@ -181,10 +182,7 @@ Star, Value and holder stay. *A 3★ orb on a 3½★ relic: refused, "relic over
 
 ## 12. Doesn't fit yet
 
-- **The combinator is an upgrade of the Warehouse, whose items are another module's.** No trouble: Relics adds the building ability "combines relics" and asks Fort for it.
-- **A bonus whose size hangs on the giver's star and on `RelicStrength`** must be allowed by the bonus language: a bonus with a worked-out size.
-- **Squad leader touches the others on a quest, not the holder.** The bonus needs a "whom": *the others in the holder's squad.* Quests knows the squad, so that word is Quests'.
-- **Prodigy fighter was sized when improvised damage was half.** See the question.
+Nothing. (Prodigy fighter's size: the question below.)
 
 ## 13. Questions for the designer
 

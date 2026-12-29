@@ -45,10 +45,11 @@ A field missing in the answer is read from the stand-in.
 
 | Call | Who asks |
 |---|---|
-| `Ask(change, kind, subject, dealt, standIn)` gives its number | Units, Quests, Events, Epithets, Week |
+| `Ask(change, kind, subject, dealt, standIn)` gives its number | Units, Quests, Epithets, Events, Records |
 | `Close(change, number)`: shown now, or too late | the same |
 | `TextOf(kind, subject)`: the answer, else the stand-in | all above, Views |
 | `IsOpen(kind, subject)` | Views, session |
+| `CloseOld(change)` | Week |
 
 **A module adds each of its kinds at the start:** key, the form of the answer (fields, each with its check), which switch it belongs to. Asks knows no kind by itself.
 
@@ -60,7 +61,7 @@ A field missing in the answer is read from the stand-in.
 
 **Hears:** nothing: it stands below everybody. Whoever's subject goes says `Close`.
 
-The owner hears `Answered` and does what belongs to it: Units writes the biography, Epithets the name.
+The owner hears `Answered` and does what belongs to it: Units writes the biography, Epithets the name. Quests, Events and Records only show their texts, so they ask `TextOf`. The session hears `Asked` and `RequestClosed`.
 
 ## 6. Numbers others may raise
 
@@ -75,9 +76,9 @@ None.
 
 | Step | Before it | Dice |
 |---|---|---|
-| **Old requests close:** everything not asked by a button, whose week is over | all steps that make next week | no |
+| **`CloseOld`,** the last step: everything not asked by a button, whose week is over | all steps that make next week | no |
 
-**No request throws dice, and no answer does.** A stand-in is dealt by its owner with its own dice when the request is made, answer or not, so the AI never moves anybody's luck.
+**No request throws dice, and no answer does.** A stand-in is dealt by its owner with its own dice when the request is made, answer or not, so the AI never moves anybody's luck. Where that happens in a step at home, it is an `Unseen` part of it.
 
 ## 9. Content
 
@@ -94,7 +95,7 @@ Each kind's row: key, form, switch, what is dealt. The instructions to the AI ar
 | **Thrall's words** | Units, when making a thrall is decided, and when the disposition changes | who they were, disposition with its text | way of speaking (40), greeting, lines for the six moments | the disposition's lines | What your people say |
 | **On the quest, before** | Quests, when the squad leaves | place, rooms, foes, checks, who goes and how they speak | a line before each room: who, words, face; names for the foes and the boss | written lines by archetype and moment; written foe names | Quest stories |
 | **On the quest, after** | Quests, at the same time, since the walk is worked out already | the same and what happened in each room | one or two lines after each room; one from each at the end | the same | Quest stories |
-| **Comments of the week** | Week, when the week is worked out | the week's facts; two or three speakers | what each says, with a face; at most four a week in all (2146, 2166) | the archetype's lines | What your people say |
+| **Comments of the week** | Records, when the week is worked out (`CloseWeek`) | the week's facts; two or three speakers | what each says, with a face; at most four a week in all (2146, 2166) | the archetype's lines | What your people say |
 | **An event told** | Events, when it is chosen | its plain line, its people, its outcome, a written telling as a sample | title (40), text (300), a comment with a face | the event's written title and text; the archetype's line | Quest stories |
 | **An epithet's name** | Epithets, once a week | the deed, what is also true, who they are, names worn already, two or three written names | one name of one to four words | written names (E-0714) | Names and descriptions |
 
@@ -103,7 +104,7 @@ Each kind's row: key, form, switch, what is dealt. The instructions to the AI ar
 | Kind | What is dealt | The answer | Without the AI |
 |---|---|---|---|
 | **Look, written** | who they are, body, colours, the player's own instructions | the 17 look lines, four faces, 14 poses | the player types it |
-| **One pose, read again** | the edited pose | what is held, what flies, what is worked on | the old row |
+| **One pose, read again** (`AskPose`) | the edited pose | what is held, what flies, what is worked on | the old row |
 | **Splash** | the look lines | a picture of 1024 × 1024 with four faces | none: the old picture |
 | **Sheet of figures** | the **kept** splash, the 14 poses | a picture of 1280 × 1008 | none: the old figures |
 | **Sheet, measured** (three calls, one for each row) | the cut sheet | height, points for effects, picture pairs | the numbers of a cast figure of that body *(Claude's)* |
@@ -150,7 +151,6 @@ The order is look, splash, *keep*, sheet, measure, *keep*: each asks for the nex
 
 - **The server and the game must agree on each kind's form.** *Mend:* the kinds' forms are written first, in one place both read (v6-build.md section 10), with test answers: one good, one with a bad field, one empty.
 - **A drawn picture is a file, not state.** The save names it by number; Units keeps that number. If the file is missing, the cast's look by the main skill stands in *(Claude's)*.
-- **Units, Quests and others register their kinds here, and Asks never learns what a unit is:** `Subject` is only a kind and a number.
 
 ## 13. Questions for the designer
 

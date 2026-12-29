@@ -13,7 +13,7 @@ It does not know people, weeks or recipes. Who works there and what is made is W
 | Table | Fields | Why kept |
 |---|---|---|
 | **`Place`**, by column and floor | the building on it, or none | a row = the place is open. Closed ones have no row |
-| **`Building`**, by its number | kind (key), tier, tiles bought, Auto level (0 to 2), gold levels, the week it was built | bought by the player |
+| **`Building`**, by its number | kind (key), tier, tiles bought, Auto level (0 to 2), gold levels | bought by the player |
 | **`Upgrade`**, by building and upgrade | copies bought; the number of its `SetAside` row in Stock, if it holds Prestige | the same |
 | **`Toggle`**, by building and upgrade | on or off; step; undone or not | the player's choice. An undone one keeps its row, so that buying again is free |
 | **`Decoration`**, by its number | which (key), where (a room's place, or the wall to its right, or the chest), flipped | |
@@ -30,15 +30,15 @@ All happen at once, in planning only. *Prices are in part 10.*
 
 | Command | Refused when | Costs | Taken back |
 |---|---|---|---|
-| `Open` a place | outside the fort; open already; nothing to stand on or dig from (part 10); short of gold | 10 gold × floors from the ground | `Close`, nothing back |
-| `Close` an empty place | something stands on it; it is on the ground; another place would lose its support | nothing | open it again and pay |
+| `OpenPlace` | outside the fort; open already; nothing to stand on or dig from (part 10); short of gold | 10 gold × floors from the ground | `ClosePlace`, nothing back |
+| `ClosePlace`, an empty one | something stands on it; it is on the ground; another place would lose its support | nothing | open it again and pay |
 | `Build` a kind on a place | it stands already; what it needs isn't there; the place isn't open and empty; this kind can't stand there; short of | goods, gold. No Prestige (2793) | no |
 | `AddRoom` to a Dormitory or Prison | as `Build`; tier too low for the next room | gold, some material | `Demolish`, nothing back |
 | `Demolish` a room | not a Dormitory or Prison; the only one of its kind (3737). Work forbids: fewer than 4 beds free. Captives forbids: its pens are needed | nothing | no |
-| `Move` a building to a place | the Gate, or onto the Gate; not open; the same building; one of the two can't stand there | nothing | move it back |
+| `MoveBuilding` to a place | the Gate, or onto the Gate; not open; the same building; one of the two can't stand there | nothing | move it back |
 | `RaiseTier` | highest tier; short of. Prestige asks nothing here | goods, gold; Prestige held at gatherers and workshops | no (3738) |
-| `Buy` an upgrade | all copies bought; tier too low; the one before it in its chain isn't bought (1584); its worker's place isn't open; short of. Factions forbids: blueprint missing | the same | only a toggle that holds Prestige: `Undo` |
-| `Undo` a toggle | it isn't bought; it holds no Prestige; undone already | nothing; the Prestige is free again | `Buy` again: no gold, no goods, but its Prestige must be free (3738) |
+| `BuyUpgrade` | all copies bought; tier too low; the one before it in its chain isn't bought (1584); its worker's place isn't open; short of. Factions forbids: blueprint missing | the same | only a toggle that holds Prestige: `Undo` |
+| `Undo` a toggle | it isn't bought; it holds no Prestige; undone already | nothing; the Prestige is free again | `BuyUpgrade` again: no gold, no goods, but its Prestige must be free (3738) |
 | `Switch` a toggle on or off | not bought, or undone | nothing | switch again |
 | `SetStep` of a toggle | not between its own tier and the highest supplies bought | nothing | set again |
 | `RaiseGoldLevel` | tier under 4; building without toggles; 30 bought; short of | gold; Prestige from the sixth on, at gatherers and workshops | no |
@@ -49,25 +49,25 @@ All happen at once, in planning only. *Prices are in part 10.*
 
 - **What stands in the slot already goes back to the chest** when another is put there. *(Claude's)*
 - **`BuyTiles` goes through its list in order and buys as far as the gold goes** (2165).
-- **`Build` with a warning:** Work's value `NobodyCanWorkThere` gives the skill that is missing (2963). It is no refusal.
+- **`Build` with a warning:** Work's value `NobodyCanWorkThere`, which the view shows beside it, gives the skill that is missing (2963). It is no refusal.
 - **"Buy the missing goods and build" in one press** is Trade's command, which calls `Build` afterwards.
 
 ## 4. Calls
 
 | Call | Who asks | What |
 |---|---|---|
-| `Place(change, kind, tier, place)` | NewGame, Events | builds without a price |
+| `Place(change, kind, tier, place)` | NewGame | builds without a price |
 | `Win(change, decoration)` | Records (goal, achievement), NewGame (won in earlier games, 3797) | into the chest |
 | `Has(ability)`, `BuildingsWith(ability)` | everybody | the only way to ask "does an Infirmary stand" |
 | `Tier(building)`, `HasUpgrade(building, upgrade)` | everybody | |
 | `Seats(building, job)` | Work | how many places the job has now |
 | `RunningToggles(building)` | Work, Needs | bought, not undone, switched on, with step and good, in the order of content |
 
-Conditions it adds: *a building of this kind stands, at this tier; this upgrade is bought; so many buildings stand.* Effects: *a decoration; a building's tier up, free.*
+Conditions it adds: `BuildingStands` (which kind or ability, at what tier, how many), `UpgradeIsBought`, `ToggleIsOn` (bought, not undone, switched on). Effect: `Win`, a decoration.
 
 ## 5. Facts
 
-**Tells:** `PlaceOpened`, `PlaceClosed`, `BuildingBuilt`, `RoomAdded`, `RoomDemolished(beds or cells gone)`, `BuildingMoved`, `TierRaised`, `UpgradeBought`, `ToggleUndone`, `GoldLevelRaised`, `TilesBought(building, how many)`, `AutoBought`, `DecorationWon`, `DecorationPutUp`.
+**Tells:** `PlaceOpened`, `PlaceClosed`, `BuildingBuilt` (which, where), `RoomAdded`, `RoomDemolished(beds or cells gone)`, `BuildingMoved`, `TierRaised`, `UpgradeBought` (which, what it holds), `ToggleUndone`, `GoldLevelRaised`, `TilesBought(building, how many)`, `AutoBought`, `DecorationWon`, `DecorationPutUp`.
 
 **Hears:** nothing.
 
@@ -77,11 +77,14 @@ None in v5. **Fort gives** bonuses, each a row of its content:
 
 | Gives | To the number | How much |
 |---|---|---|
-| each tier above the first | Work's `Effectiveness` of that building | +10% (`P.base.tierStepMod`). Not at Prison, Market, Gate; the Warehouse gives it to Stock's `Keeping`, the Arsenal to the goods its items need |
+| each tier above the first | Work's `Effectiveness` of that building | +10% (`P.base.tierStepMod`). Not at Prison, Market, Gate; the Warehouse gives it to Stock's `Keeping`, the Arsenal to Items' `BattleItemUpkeep`, the Reliquary to Relics' `RelicStrength` |
 | each gold level | the same | +10% (`P.base.goldBranch.pct`) |
 | the T5 upgrade | the same | +10% (`P.factions.t5Mod`) |
 | Guild Vaults, each | Stock's `Keeping` | +10% |
-| an escape lock | Events' weeks between escapes | +12 weeks each (1790) |
+| an escape lock | Events' `EscapeGap` | +12 weeks each (1790) |
+| the War Room's tier 2 | Quests' `BoardCards` | +1 |
+| *Second Offer*, *Second Request* | Trade's `RequestPlaces` | +1 each |
+| the Winter Stall | Trade's `StallOpen`, `StallPrice` | open in winter, twice the price |
 
 What a *running* toggle gives is Work's, because it depends on the goods being there.
 
@@ -159,7 +162,7 @@ Numbers worked out by hand from the code.
 
 **A toggle's upgrade pays its own good for half of the material.** (2163, tree.ts `halfIn`) Test: Fertilizing at the Farm (tier 2) is 59 gold and 3 WP: 7.89 fertilizer and 7.89 planks; it holds 10 Prestige and is switched on when bought.
 
-**Undoing a toggle.** (3738, FT-130) Test: with Fertilizing bought, 12 Prestige held and 13 in use (tier step 3, toggle 10), one is short. `Undo`: in use 3, free 9. The Farm works on without it. `Buy` again: refused, 10 needed, 9 free. With 13 held: bought, 0 gold, 0 goods. *It works while Prestige is short; that is what it is for.*
+**Undoing a toggle.** (3738, FT-130) Test: with Fertilizing bought, 12 Prestige held and 13 in use (tier step 3, toggle 10), one is short. `Undo`: in use 3, free 9. The Farm works on without it. `BuyUpgrade` again: refused, 10 needed, 9 free. With 13 held: bought, 0 gold, 0 goods. *It works while Prestige is short; that is what it is for.*
 - Not undone: tiers, goods, the Arsenal's items, gold levels, and toggles that hold no Prestige (they can be switched off).
 
 **Steps of a toggle.** (1246, 1023) A toggle runs at a step from its own tier up to the best supplies: tier 2; 3 with Fine supplies; 4 with Lavish supplies. Buying supplies raises **every** toggle of the building to the new step; a toggle bought later starts there. Test: two toggles at step 2, buy Fine supplies: both 3; set one to 2; buy Lavish: both 4.
@@ -199,10 +202,8 @@ Numbers worked out by hand from the code.
 
 ## 12. Doesn't fit yet
 
-1. **The purchase of a tile and what is painted on it lie in two modules.** Fort owns how many (a purchase), Work what they make. *Smallest mend, taken above:* Work hears `TilesBought` and paints the new ones like the last.
-2. **A toggle's step is Fort's, its effect Work's or Needs'.** Fine as long as the row says in Work's or Needs' language what it does; Fort only hands it over.
-3. **The Contracts Office needs the "Map Room", the Warehouse the "Relic Room"** in v6-rules.md: those are the tier-1 names of the War Room and the Reliquary. In content they are keys.
-4. **Every tier and yield also holds Prestige but can't be undone** (3738). A fort with fewer Prestige buildings working can stay short for good. That is the rule as given; Needs shrinks Morale for it.
+1. **The Contracts Office needs the "Map Room", the Warehouse the "Relic Room"** in v6-rules.md: those are the tier-1 names of the War Room and the Reliquary. In content they are keys.
+2. **Every tier and yield also holds Prestige but can't be undone** (3738). A fort with fewer Prestige buildings working can stay short for good. That is the rule as given; Needs shrinks Morale for it.
 
 ## 13. Questions for the designer
 

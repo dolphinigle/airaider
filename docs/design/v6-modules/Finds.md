@@ -2,6 +2,8 @@
 
 What the company has won or been given but not yet opened: recruits, captives, relics and treasure chests; and what loot is made of.
 
+Uses: Core, Calendar, Stock, Units, Fort, Work, Items, Relics, Captives.
+
 **Sources:** v5 `engine/loot/index.ts`, `loot/table.ts`, `roster/tickets.ts`, `roster/pull.ts`, `roster/finds.ts`, `roster/index.ts:680-1030`; numbers in `params.ts` `P.loot`, `P.tickets`, `P.roster`; [loot.md](../loot.md); [concept-art.md](../concept-art.md) (Fortune, Who stays); [v6-rules.md](../v6-rules.md). "(n)" is a point of D-1103. *(Claude's)* marks what I settled for the builder. Examples are worked out by hand from v5's code, not run.
 
 ## 1. In one sentence
@@ -30,7 +32,7 @@ Finds deals loot, keeps what is still covered on the Fortune page, opens it, and
 | Field | What |
 |---|---|
 | `WeeksLeft` | 3, 2, 1 |
-| `Marked` | Dismiss or Let go was pressed; they leave at End week |
+| `Marked` | turned away (the button says Dismiss for a recruit, Let go for a captive); they leave at End week |
 
 **Part `Wish`:** the recruit building's notice and the Captive Market's: one skill, one people or gender each, or none.
 
@@ -40,12 +42,12 @@ Finds deals loot, keeps what is still covered on the Fortune page, opens it, and
 
 | Command | Refused when | Costs | Back |
 |---|---|---|---|
-| `Open(ids)` | none or more than five (2356, 2956); one of them isn't there | nothing | no |
+| `OpenFinds(ids)` | none or more than five (2356, 2956); one of them isn't there | nothing | no |
 | `Hire(unit)` | they don't wait; no free bed | nothing. Going over the manpower limit only warns (D-0839) | no: they are one of us now, and leave as anybody does |
 | `Capture(unit)` | they don't wait; no free pen | nothing | no |
-| `Dismiss(unit)`, `LetGo(unit)` | they don't wait; marked already | nothing | yes, until End week |
-| `UndoDismiss(unit)` | not marked | nothing | |
-| `SetWish(building, skill / people / gender, or none)` | the upgrade for the notice isn't built | nothing | yes, by setting it again |
+| `TurnAway(unit)` | they don't wait; marked already | nothing | yes, until End week |
+| `UndoTurnAway(unit)` | not marked | nothing | |
+| `SetWish(building, skill / people / gender, or none)` | the upgrade for the notice isn't built (`UpgradeIsBought`). Factions forbids a people whose blueprint is missing | nothing | yes, by setting it again |
 
 - Recruits, captives, relics and chests can be mixed among the five. (2956)
 - **A chest needs no Warehouse.** (3845) A relic opens without a Reliquary too; only wearing it needs one.
@@ -57,11 +59,15 @@ Finds deals loot, keeps what is still covered on the Fortune page, opens it, and
 | Call | Does | Asked by |
 |---|---|---|
 | `Pull(dice, table, budget, level, difficulty, leans)` → a list of loot | Deals loot, rules 1 to 11 | Quests, Factions, Trade, Prestige, Events |
-| `Give(loot, from)` | Hands a list over: gold, goods and items to their owners at once, the rest to `Unopened` | the same |
+| `GiveLoot(loot, from)` | Hands a list over: gold, goods and items to their owners at once, the rest to `Unopened` | the same |
 | `AddCovered(kind, star, level, from, leans)` | One covered find, with or without fixed leans | Factions, Prestige, Events, Trade |
-| `StarOf(dice, work)` | The star of a unit by how much work searched for it, rule 13 | own step, Events |
+| `StarOf(dice, work)` | The star of a unit by how much work searched for it, rule 13 | own step, Factions |
 | `ValueOf(find or star)` | gold, rule 17 | Views, Trade |
-| `Settle(unit, hire or let go)` | The same as the command, from an event | Events |
+| `NewcomersCome(change)`, `WaitingLeave(change)` | part 8 | Week |
+
+**The dice behind a cover are an `Unseen` part of whatever step gives it.** So a request paid at home, or a rung of the Prestige ladder, can hand over a chest, and the forecast says "a chest" and no more.
+
+**Effect** for the shared language: `AddCovered` (recruit, captive, relic, chest). **Condition:** `WishIsSet` (a skill or a people stands on a notice; for a goal).
 
 ## 5. Facts
 
@@ -72,19 +78,21 @@ Finds deals loot, keeps what is still covered on the Fortune page, opens it, and
 | `Opened` | the finds, in the order to show them, with everything on each card (rule 21) |
 | `ChestOpened` | its contents |
 | `RareFound` | who or what, star; rule 22 |
-| `UnitHired`, `UnitCaptured`, `UnitDismissed`, `UnitLetGo`, `UnitTiredOfWaiting` | unit |
+| `UnitHired`, `UnitCaptured`, `UnitTurnedAway`, `UnitTiredOfWaiting` | unit |
 | `LootGiven` | list, from |
 
 **Hears:** nothing it must act on. Finds is always called.
 
 ## 6. Numbers others may raise
 
-| `Stat` | Basis | Limits | Who raises it today |
-|---|---|---|---|
-| `RowWeight` (whom: row of loot) | the row's weight in `P.loot` | not under 0 | War Room target ×4, ×6, ×8; Do not drop; a faction's goods ×5 |
-| `ExtraWork` at the search for units | the staff's work, rule 13 | none | the building's Effectiveness (Work) |
+No `Stat`. Two things are handed in instead:
 
-*(Claude's)* These are **times** and not plusses, and "Do not drop" aims at a chance and not at a weight (rule 6). So the caller hands them to `Pull` as a list "row, times or share", not as a `Bonus`.
+| What | Basis | Who hands it in |
+|---|---|---|
+| a loot row's weight | `P.loot`, never under 0 | Quests: the War Room's target ×4, ×6, ×8, and Do not drop. Factions: its lean ×5 |
+| the work put into the search for units, rule 13 | the building's `Output` | read from Work |
+
+*(Claude's)* The first are **times** and not plusses, and "Do not drop" aims at a chance and not at a weight (rule 6). So the caller hands them to `Pull` as a list "row, times or share", not as a `Bonus`.
 
 ## 7. Worked out
 
@@ -99,8 +107,8 @@ Finds deals loot, keeps what is still covered on the Fortune page, opens it, and
 
 | Step | What | After | Dice |
 |---|---|---|---|
-| `NewcomersCome` (next week; Week step 30) | the recruit building and the Captive Market each find at most one (1499) | the event | yes |
-| `WaitingLeave` (Week step 21) | marked ones go; the rest have one week less, and go at none left | Morale, wages | no; in the forecast |
+| `NewcomersCome` (next week) | the recruit building and the Captive Market each find at most one (1499) | the event | yes |
+| `WaitingLeave` | marked ones go; the rest have one week less, and go at none left | Morale, wages | no; in the forecast |
 
 **Dice** *(Claude's)*: purpose `find`, subject the find's id; a unit's own making uses purpose `unit`, subject the find. So opening five at once or one by one, now or next year, gives the same people.
 
@@ -114,11 +122,13 @@ Finds deals loot, keeps what is still covered on the Fortune page, opens it, and
 | Leans of a dealt unit | star, how many, how strong, how starred | `P.tickets.unitBudget` |
 | Strengths of a lean, 6 | word, chance (100, 99, 95, 80, 75, 40%) | `P.tickets.strength` |
 
-A piece of loot is one of: gold; goods (which, how much); a battle item or other inventory item; Skill XP; healing; a covered recruit, captive, relic or chest; a Mythic piece. Each is an **Effect** with its size, so chests, events and gifts share them.
+A piece of loot is one of: gold; goods (which, how much); an inventory item (books of Skill XP and healing potions are rows of their own; battle items are never loot, D-0993); a covered recruit, captive, relic or chest; a Mythic piece. Each is an **effect** with its size (`Gain`, `GiveItem`, `AddCovered`; Factions adds a row of favour with `Gain`), so chests, events and gifts share them.
 
-**Conditions of rows** (data, not code): always; the level reaches the goods' tier; the Prison stands (captives); the Reliquary stands (the orbs that change relics; the relics themselves come from week 1). (`unlock` in `P.loot.rows`)
+**Conditions of rows** (data, not code; `BuildingStands`): always; the level reaches the goods' tier; the Prison stands (captives); the Reliquary stands (the orbs that change relics; the relics themselves come from week 1). (`unlock` in `P.loot.rows`)
 
 ## 10. Rules and tests
+
+**The level** of a pull, a unit or a chest is handed in by whoever asks (they read Quests' `WorldLevel`).
 
 **A pull of loot** (`loot/index.ts:181`)
 
@@ -187,13 +197,7 @@ Inside a word, between it and its plusses, by the base chances (`P.loot.base`: C
 
 ## 12. Doesn't fit yet
 
-- **People who exist but aren't ours** (behind a cover, or waiting). *Mend:* they have the standing `Unmet` in [Units.md](Units.md), and every list, sum and bonus leaves `Unmet` out. Whether they are still covered or already waiting only Finds knows. An unopened relic the same: `Opened` in [Relics.md](Relics.md).
-- **The level of the world** is Prestige's, above. Every call hands Finds its level.
-- **Conditions of loot rows ask about buildings,** and Fort isn't in Finds' row of the module table. They are `Condition`s in the row's data, so the code needs no arrow; but whoever checks them does. *Mend:* conditions are checked by Core with all modules that registered one.
-- **A free bed is Work's, a free pen Captives'.** Both are in the table; Finds only asks.
-- **The notice needs an upgrade** (Fort): also a condition in the command's data.
-- **Favour as a piece of loot** (Factions wants it): it's an amount in Stock, so an Effect of Stock does it. Finds needn't know favour.
-- **A setting hides men or women in the pictures** (273): it changes only the drawings of curios and enemies, never who a recruit is. Nothing for Finds.
+Nothing. People who exist but aren't ours have the standing `Unmet` ([Units.md](Units.md)), and every list, sum and bonus leaves `Unmet` out; whether they are still covered or already waiting only Finds knows. An unopened relic the same: `Opened` in [Relics.md](Relics.md).
 
 ## 13. Questions for the designer
 

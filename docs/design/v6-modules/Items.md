@@ -27,8 +27,8 @@ Not here: a squad's packed battle items. They are part of the plan for a quest (
 
 | Command | Refused when | Cost | Taking back |
 |---|---|---|---|
-| `Use` an item on a target, with a choice where there is one (skill, injury) | no such item; its page isn't open; the target is refused by the table in part 10 | one of the item | no |
-| `Sell` one | no such item; its page isn't open | gives gold | no: gold at once, the general dialog asks first (315) |
+| `UseItem` on a target, with a choice where there is one (skill, injury) | no such item; its page isn't open; the target is refused by the table in part 10 | one of the item | no |
+| `SellItem` | no such item; its page isn't open | gives gold | no: gold at once, the general dialog asks first (315) |
 
 - **Its page is open:** for the two orbs the Relic Room stands; for all others the Warehouse stands (3845). Written as an ability of the building, "opens the inventory", "opens the relics".
 - Items won before that are kept.
@@ -40,24 +40,24 @@ Not here: a squad's packed battle items. They are part of the plan for a quest (
 
 | Call | Who asks |
 |---|---|
-| `Give(change, item, star, skill, count)` | Finds (loot, chests), Prestige, Events, Trade, Factions |
-| `GiveDrawn(change, order, dice)`: one item between two rarities | Prestige, the Warehouse's gift |
-| `ValueOf(item, star)`, `RarityOf(item, star)` | Finds, Trade, Prestige |
+| `GiveItem(change, item, star, skill, count)` | Finds (loot, chests), Prestige, Events |
+| `GiveDrawnItem(change, order, dice)`: one item between two rarities | Prestige, the Warehouse's gift. An `Unseen` part of the step that asks |
+| `ValueOf(item, star)`, `RarityOf(item, star)` | Finds |
 | `BattleItemsOpen`, `MayCarry(unit, item)`, `Upkeep(item, questWork)` | Quests, Fight |
 
-Effect for the shared language: *gain an item.* Conditions: *holds an item; the Inventory is open; a battle item is unlocked.*
+Effect for the shared language: `GiveItem`. Condition: none of its own; a target is checked by Units' words (`HasSkill`, `IsHurt`).
 
 ## 5. Facts
 
 **Tells:** `ItemGained`, `ItemUsed` (item, target, what came of it), `ItemSold`.
 
-**Hears:** Fort `BuildingBuilt`: the first time the one that opens the Inventory stands, it gives one Uncommon item (`P.inventory.giftTier`), once a game, from its own dice.
+**Hears:** Fort `BuildingBuilt`: the first time the one that opens the Inventory stands, it gives one Uncommon item (`P.inventory.giftTier`), once a game, from its own dice (`Unseen`: a preview of the building doesn't show which).
 
 ## 6. Numbers others may raise
 
 | `Stat` | Basis | Raised today by |
 |---|---|---|
-| `BattleItemUpkeep` | part 10 | the Arsenal's Effectiveness divides it |
+| `BattleItemUpkeep` | 100%. The goods an item takes are **divided** by it | Fort, from content: the Arsenal's tiers (+10% each above the first) |
 
 ## 7. Worked out
 
@@ -67,7 +67,7 @@ Effect for the shared language: *gain an item.* Conditions: *holds an item; the 
 
 ## 8. In the week
 
-No step. Battle items' upkeep is drawn by Work with the week's first goods, for the squad Quests names.
+No step. The goods battle items use are taken by Quests as the squad leaves (`SquadLeaves`), before anything at home uses goods; `Upkeep` says how many.
 
 ## 9. Content
 
@@ -78,7 +78,7 @@ No step. Battle items' upkeep is drawn by Work with the week's first goods, for 
 | Level by item and star | | `P.loot.itemLevel` |
 | Battle items (22) | tier, who may carry, goods, effects, what it answers, what unlocks it | `v5/src/engine/data/battleItems.ts`, numbers in `P.items` |
 
-An item's row holds a list of **effects** of the shared language and a **condition** on the target. The code knows no item by name. Which rarity gives which item is Finds' table (`P.loot.rows`).
+An item's row holds a list of **effects** of the shared language and a **condition** on the target. The effects of today's sixteen: `RaiseStar`, `LowerStar`, `AddSkill`, `ForgetSkill`, `GiveXp`, `MoveAttribute`, `Heal`, `DealAttack` (Units), `RerollRelic`, `ExaltRelic` (Relics). An effect brings its own check and its own list of targets, so Items runs an orb without knowing what a relic is. The code knows no item by name. Which rarity gives which item is Finds' table (`P.loot.rows`).
 
 ## 10. Rules and tests
 
@@ -100,8 +100,8 @@ An item's row holds a list of **effects** of the shared language and a **conditi
 | **Healing potion** | merc, thrall with an injury of its star or less | that injury goes, whole; player picks |
 | **New attack** | merc, thrall | Units deals the attack again; a style stays |
 | **Forget a skill** | merc, thrall with three skills of 1½★ or more | one at random goes, never the main one, never Nature, Athletics, Survival (3262, 3847) |
-| **Reroll orb** | relic (Relics decides) | all its effects are drawn again |
-| **Exalt orb** | relic with a free place | one more effect |
+| **Reroll orb** | relic (Relics decides) | all its effects are drawn again (`RerollRelic`) |
+| **Exalt orb** | relic with a free place | one more effect (`ExaltRelic`) |
 
 **Examples**
 
@@ -131,7 +131,7 @@ After a skill comes or goes, Units looks at the attack again: the main skill nev
 - Twenty-two, in four tiers. **Not goods and never stocked** (D-0993). The Arsenal's upgrades unlock them; the Whetstone comes with the building (788).
 - **One a person, on every quest,** also easy ones (`easySlots`). Some only for one fighting class: Melee coatings, Spirit charms, Magic wards, Ranged bombs. Who fights improvised carries only those for anyone.
 - **One Map and one Climbing rope a quest** (1072, 1583).
-- **Upkeep** = tier's share (`P.quest.itemWp`: ⅓, ⅓, 1.3, 4.2) × the quest's work a person × 10 gold ÷ number of its goods ÷ the good's worth ÷ the Arsenal's Effectiveness (1 + 0.1 a tier step), rounded **up** to a tenth, at least 0.1. *Tier 1, quest work 9, a good worth 10 gold, Arsenal at tier 3: 30 ÷ 10 ÷ 1.2 = 2.5.*
+- **Upkeep** = tier's share (`P.quest.itemWp`: ⅓, ⅓, 1.3, 4.2) × the quest's work a person × 10 gold ÷ number of its goods ÷ the good's worth ÷ `BattleItemUpkeep` (1 + 0.1 a tier step of the Arsenal), rounded **up** to a tenth, at least 0.1. *Tier 1, quest work 9, a good worth 10 gold, Arsenal at tier 3: 30 ÷ 10 ÷ 1.2 = 2.5.*
 - Refused when the stock doesn't cover it after the others' items.
 
 | Tier | Items | Effect (`P.items`) |
@@ -153,8 +153,7 @@ After a skill comes or goes, Units looks at the attack again: the main skill nev
 
 ## 12. Doesn't fit yet
 
-- **Orbs are items, but they change a relic, and Items doesn't know Relics.** *Smallest mend:* Relics adds two effects, "draw a relic's effects again" and "add an effect", with their own check and target list. Items only runs the effect in the item's row and shows its refusal.
-- **Quests must be able to say "this goes along" for the upkeep,** while Work draws it. Work asks nothing above it: Quests hands Work a list of goods to draw first.
+Nothing.
 
 ## 13. Questions for the designer
 

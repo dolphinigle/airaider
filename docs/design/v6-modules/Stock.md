@@ -38,23 +38,25 @@ None. A purchase is the command of the module that sells. Stock only checks and 
 |---|---|---|
 | `Lacks(cost)` | every command's check | what is missing: a list of (holding, needed, free). Empty: it can be paid. This is the one `Refusal` "short of" |
 | `Pay(change, cost, why)` | every command | takes gold and goods, sets the Prestige part aside as `InUse`; gives back that row's number |
-| `Gain(change, holding, amount, why)` | Work, Quests, Trade, Events | more |
+| `Gain(change, holding, amount, why)` | Work, Items, Relics, Finds, Quests, Trade, Events | more |
 | `Take(change, holding, amount, why)` | Work, Needs, Quests (battle items) | exactly this much; a mistake of the program if it isn't there |
 | `TakeUpTo(change, holding, amount, why)` | Needs, Events (raid, debt) | what there is, at most this much; says how much it got |
 | `Want(change, good, amount)` | Needs, Work | notes what would have been used if there had been enough |
 | `Owe(change, gold, why)` | Needs (wages) | the only call that takes gold below 0 |
 | `Promise(change, amounts, for whom)`, `Return(change, number)`, `Deliver(change, number)` | Trade | set goods aside; put them back; let them go for good |
 | `Release(change, number)` | Fort | the Prestige is free again |
-| `Set(change, holding, amount)` | Prestige (counted anew each week), Factions (favour), NewGame | |
+| `Set(change, holding, amount)` | Prestige (counted anew each week), Factions (favour), NewGame | Prestige may be set lower than what is in use; favour may go below 0 |
 | `Spoil(change)`, `CloseBook(change)` | Week | part 8 |
 
 **The language `Cost`** (Stock alone): a list of `pays` (gold, goods) and `holds` (Prestige). In content it is written out whole. Nothing works out a price from a tier in code, except the few that grow by a rule (a floor, a room, a tile, a gold level: Fort). *(Claude's: the balance tool writes the rows.)*
 
-**Words it adds:** effects *gain an amount*, *lose up to an amount*; conditions *holds at least*, *is in debt*, *Prestige is short*.
+**Words it adds:** effects `Gain`, `TakeUpTo`; conditions `RunsLow` (a good that runs out within 2 weeks at last week's rate) and `HasPile` (20 weeks of its use or more), both from `Book` (v5 `events/list/when.ts`).
 
 ## 5. Facts
 
 **Tells:** `Spoiled(list, gold)`, `RanOut(good)` when a good falls to 0 in the week's run, `FellInDebt`. Not every plus and minus: those are `Entry` rows. *(Claude's: a fact a payment would be thousands in a year.)*
+
+Records hears all three.
 
 **Hears:** nothing. Stock knows only Core.
 
@@ -74,16 +76,16 @@ The spoiling rate is **divided** by it: with 150% a third less spoils.
 - `Why(good)`: this week's entries in order, for the goods bar.
 - `UseOfLastWeek(good)`: the greater of `Used` and `Wanted` (1232: a short good's use stops at what was there, so its demand is what was wanted).
 
-**Not here:** "lasts 3 weeks" and "buy a week more" come from the forecast (Week, Trade, Views).
+**Not here:** "lasts 3 weeks" and "buy a week more" come from Week's forecast, in Views.
 
 ## 8. In the week
 
 | Step | Before it | Dice |
 |---|---|---|
-| **Goods spoil, then gold shrinks** (Week, step 22) | all work, needs, wages, pay, deliveries | no |
-| **The book is closed:** this week becomes the last one, a new one begins *(Claude's: in the same step, after the spoiling)* | the same | no |
+| **`Spoil`:** goods spoil, then gold shrinks | all work, needs, wages, pay, deliveries | no |
+| **`CloseBook`:** this week becomes the last one, a new one begins *(Claude's: in the same step, after the spoiling)* | the same | no |
 
-What factions send after it (step 23) is in the new week's book and doesn't spoil today.
+What factions send after it (`LanesFill`) is in the new week's book and doesn't spoil today.
 
 ## 9. Content
 
@@ -146,16 +148,14 @@ All numbers worked out by hand from the code.
 | Decimals; amounts under a billionth swept to 0 | hundredths; no sweeping |
 | Prestige in use was a list of purchases with an "efficiency" each (dimming) | rows of `SetAside`; nothing dims (1291) |
 | `repriceEntries`: old purchases priced anew when a save loads | gone |
-| Packed battle items were only checked, and drawn first at End week | the same: Quests takes them when the squad leaves (Week 1), before anything else uses goods. Not set aside before |
+| Packed battle items were only checked, and drawn first at End week | the same: Quests takes them when the squad leaves (`SquadLeaves`), before anything else uses goods. Not set aside before |
 | Selling and delivering paid at once | promised at once, paid at End week (2221) |
 | The Warehouse's name in the spoiling | any building with the bonus on `Keeping` |
 | The food group, the basic needs' ration goods, "made at", "used at" | field of the good; Needs; Work's and Fort's values |
 
 ## 12. Doesn't fit yet
 
-1. **A bonus that divides.** The languages know plus and times, the Warehouse divides (1 ÷ 1.5). *Smallest mend, taken above:* `Keeping` is a number that is raised by plain shares, and Stock divides by it.
-2. **Very small inputs.** 0.0105 of something can't be held in hundredths. *Smallest mend:* a recipe's input is written as a `Share` of the unit made; the product is rounded once a tile (Work).
-3. **Two rounding rules.** Core rounds half away from zero; spoiling rounds down to whole units. *Smallest mend:* one more function in `Rounding`, `DownToWhole`.
+Nothing.
 
 ## 13. Questions for the designer
 

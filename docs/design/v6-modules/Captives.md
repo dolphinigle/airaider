@@ -33,12 +33,12 @@ All free, only while planning.
 | `TrainFirst` | fully trained; being converted; on the run | press again |
 | `MakeThrall` with a teacher | the Exercise Yard doesn't stand or both places are taken; the teacher isn't a merc or has no Intimidation; laid up; in a lesson; no Prison; the captive is on the run or set aside for a buyer | stop the lesson |
 | `WinOver` with a teacher | the same, with Leadership; too strong for this teacher | stop the lesson: the progress is lost |
-| `ChangeTeacher` | the same | the progress stays (1514) |
 | `SendToPens` a thrall | not a thrall; no free pen | convert them again |
 
+- **Another teacher** is Training's `ChangeTeacher`, with the checks of this table; the progress stays (1514).
 - `TrainFirst` clears a `DontTrain`.
 - **No free cell or bed** does not stop a conversion from beginning; it waits at its end.
-- `LetGo` is Units'. `Sell` is Trade's.
+- `LetGo` is Units'. `SellCaptive` is Trade's.
 - Captives `Forbid`s Fort to demolish a Prison whose pens are needed.
 - `SendToPens` is on the thrall's own page. It happens at once and is free (D-0857).
 
@@ -46,15 +46,16 @@ All free, only while planning.
 
 | Call | Who asks |
 |---|---|
-| `PriceOf(unit)`, `PriceOfStar(star)` | Trade, Finds, Factions |
-| `FreePens` | Finds, Events |
-| `IsTrained(unit)`, `WeeksUntilTrained(unit)`, `WeeksIfFirst(unit)` | Trade |
+| `PriceOf(unit)`, `PriceOfStar(star)` | Trade |
+| `FreePens` | Finds |
+| `IsTrained(unit)`, `MarkOf(unit)`, `WeeksUntilTrained(unit)`, `WeeksIfFirst(unit)` | Trade |
 | `Aim(change, unit, place in the row)`, `StopAiming(change, unit)` | Trade, for a request |
 | `AddObedience(change, unit, amount)`, up or down, within the bar | Events (1685, 1686) |
+| `ConversionsGoOn(change)`, `ClassroomTrains(change)` | Week |
 
-**Taking somebody in** is Units' `Join` with the standing Captive; Finds and Events do it, and a free pen must be there.
+**Taking somebody in** is Units' `Join` with the standing Captive; Finds does it (`Capture`), and a free pen must be there.
 
-Effects for the shared language: *Obedience up or down.* Conditions: *a captive is held; a captive is fully trained.*
+Effect for the shared language: `AddObedience`. Condition: `HoldsCaptives`.
 
 ## 5. Facts
 
@@ -66,14 +67,13 @@ Effects for the shared language: *Obedience up or down.* Conditions: *a captive 
 |---|---|
 | Units `UnitJoined`, `StandingChanged` to captive | a new row, Obedience 0 |
 | Units `StandingChanged` from captive, `UnitLeft` | the row goes, and its conversion |
-| Units `StarChanged` | nothing to do: price and need are worked out anew, the work done stays |
 | Training `LessonStopped` | the conversion's row goes |
 
 ## 6. Numbers others may raise
 
 | `Stat` | Basis | Raised today by |
 |---|---|---|
-| `ConversionWork` | the teacher's work in Leadership | Work: Effectiveness of the Exercise Yard |
+| `ConversionWork` | the teacher's work in Leadership, as Work gives it (the Exercise Yard's Effectiveness is in it) | nobody directly |
 
 The training work is Work's output of the Obedience Classroom, with that building's Effectiveness and toggles.
 
@@ -91,9 +91,9 @@ The training work is Work's output of the Obedience Classroom, with that buildin
 
 | Step | Before it | Dice |
 |---|---|---|
-| 1. **Conversions go on,** and end where they can | Work's week, which gives the teacher's work. Needs comes after, since a new merc or thrall eats this week | no |
-| 2. **The classroom trains** the row | step 1: whoever was just converted takes no work | no |
-| 3. *Trade:* hands trained captives to their buyers, sells the marked ones | step 2 | |
+| 1. **`ConversionsGoOn`,** and end where they can | Work's week, which gives the teacher's work. Needs comes after, since a new merc or thrall eats this week, and a merc draws a wage | no |
+| 2. **`ClassroomTrains`** the row | step 1: whoever was just converted takes no work | no |
+| *Then Trade's `SalesDone`:* hands trained captives to their buyers, sells the marked ones | step 2 | no |
 
 So somebody who is fully trained this week can be sold this week.
 
@@ -154,15 +154,15 @@ Building abilities in Fort's table: *trains captives* (Obedience Classroom), *ho
 **When it is done**
 
 - **No room:** the lesson stays and waits, and says so. The first week there is room it happens; no further work is needed.
-- **Otherwise:** Units changes the standing; Obedience, mark and place in the row go; the lesson ends; Work gives them the bed or cell.
-- Morale or Terror begins at 0. They eat and draw their wage as [Week.md](Week.md) orders it (v5: wage from next week).
+- **Otherwise:** Units changes the standing; Obedience, mark and place in the row go; the lesson ends; Work, hearing `StandingChanged`, gives them the bed or cell.
+- Morale or Terror begins at 0. They have joined before needs and wages are worked out, so they eat, and a merc draws a wage, in this same week (v5 week/index.ts:104).
 - They keep name, look, skills with levels and XP, stars, traits. A thrall gets a disposition (Units).
 
 **A week a conversion doesn't run** (Training says why) adds nothing and loses nothing.
 
 **Back to the pens** (D-0857): free, at once, needs a pen. A captive again: Obedience 0, `Train`. Their relic goes to the stock, their cell, job and lesson are free. *A 3★ thrall sent back needs all 30 again.*
 
-**On the run:** nothing can be done with them until the quest for them is over (1080).
+**On the run** (a `Duty` *escaped* in Work, written by Events): nothing can be done with them until the quest for them is over (1080). Training, conversion, sale and letting go all ask Work's `IsAway`.
 
 ## 11. Changed from v5
 
@@ -175,10 +175,7 @@ Building abilities in Fort's table: *trains captives* (Obedience Classroom), *ho
 
 ## 12. Doesn't fit yet
 
-- **The lesson belongs to Training, what comes of it to Captives.** Fits, if Training lets a higher module add an aim (`AddAim`) with its own checks and forecast.
-- **A captive's request stands in Trade, above.** Captives can't look at it, so Trade writes who is aimed at. When a request ends, Trade must take the aim back.
-- **Beds and cells** are Work's ("who sleeps where"); Captives needs from it: is one free, and take one.
-- **"On the run"** is a `Duty` in Work, written by Events; it must stop training, conversion, sale and letting go by one check, "is away".
+Nothing.
 
 ## 13. Questions for the designer
 

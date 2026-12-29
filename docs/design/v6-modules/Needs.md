@@ -17,7 +17,7 @@ What people use up, how content (mercs) or cowed (thralls) that makes them, what
 | **`Hunger`**, by unit | weeks in a row short of food; the same of drink | counts over weeks |
 | **`Refused`**, by unit and good | a row = this unit doesn't get it | the player's ticks |
 | **`Mode`**, by side (mercs, thralls) and good | Everyone, Nobody, Custom; do newcomers get it | the player's (773) |
-| **`OwnComforts`**, by unit | one good each for tier 2, 3 and 4 | dealt once when they join, never again |
+| **`OwnComforts`**, by unit | one good each for tier 2, 3 and 4 | dealt once when they join or become a merc, never again. An `Unseen` part of the step, as a captive may be won over in a step at home |
 | **`Mood`**, by unit and kind | points, week it began, weeks it lasts (0: until it is ended) | given by the modules above |
 | **`Free`**, by need | until which week it is met for nothing | from events |
 | **`Served`**, by side and good | the week it was first served | people remark on it once (1183) |
@@ -44,18 +44,20 @@ Switching an item off for the whole fort is Fort's `Switch`. Wages have no comma
 
 | Call | Who asks | What |
 |---|---|---|
-| `Use(change)`, `CountHunger(change)`, `SetSpirits(change)`, `PayWages(change)` | Week | part 8 |
-| `GiveMood(change, unit, kind)`, or with own points and weeks; `EndMood(change, unit, kind)` | Relations, Events, Records | a new one of the same kind takes the old one's place |
+| `ForeseeSpirits(change, levels)`, `Use(change)`, `CountHunger(change)`, `SetSpirits(change)`, `PayWages(change)` | Week | part 8 |
+| `GiveMood(change, unit, kind)`, or with own points and weeks; `EndMood(change, unit, kind)` | Relations, Events | a new one of the same kind takes the old one's place. So a mood whose points move, such as Relations' "My love", is given anew each week |
 | `MeetFree(change, need, until)` | Events | |
 | `Morale(unit)`, `Terror(unit)`, `LevelCarried(unit)`, with reasons | everybody above | |
-| `ControlShare`, `Control`, `Defiance` | Views, Captives | |
-| `WageOf(unit)`, `WagesOfWeek` | Trade, Views, Finds | |
+| `ControlShare`, `Control`, `Defiance` | Views | |
+| `WageOf(unit)`, `WagesOfWeek` | Views | |
 
-Conditions it adds: *Morale (Terror) at least; is hungry; a need is met; this good is used.* Effects: *a mood; a need met free.*
+Effects it adds: `GiveMood`, `MeetFree`.
+
+Conditions: `SpiritsAre` (low: Morale or Terror holds back their level; high: see Events part 12); `NeedIs` (good: every merc got something of it; bad: somebody got nothing); `NeedIsServed` (a building serves it now); `GoodIsUsed` (this good for this need, by mercs or thralls); `GoodIsOff` (one that could be served is on Nobody); `IsRich` (gold for 20 weeks of wages or more), `IsNearlyBroke` (gold for less than one). *(Readings of v5 `events/list/when.ts`.)*
 
 ## 5. Facts
 
-**Tells:** `SpiritsSet(unit, before, now, level)`, `NeedShort(good, share covered)`, `NeedMissed(unit, need)`, `WentHungry(unit, need, weeks)`, `WarnedOfLeaving(unit, need)`, `LeftHungry(unit, need)`, `FirstServed(side, good, unit)`, `WagesPaid(amount)`.
+**Tells:** `SpiritsSet(unit, before, now, level)`, `NeedShort(good, share covered)`, `NeedMissed(unit, need)`, `WentHungry(unit, need, weeks)`, `WarnedOfLeaving(unit, need)`, `LeftHungry(unit, need)`, `FirstServed(side, good, unit)`, `WagesPaid(amount)`. Records hears them.
 
 **Hears:** `UnitJoined` and `StandingChanged` (Units): spirits 0, level 1 carried, ticks as the modes say, own comforts dealt for a merc. `UnitLeft`: clears its rows. `BuildingBuilt` needs no hearing: what is served is worked out.
 
@@ -65,9 +67,9 @@ Conditions it adds: *Morale (Terror) at least; is hungry; a need is met; this go
 |---|---|---|---|---|
 | `Morale` | a merc | what they got (part 10) | shares touch it only above 0 | relic (plus); moods; traits; missed needs (minus); Prestige: held ÷ in use while short without grace (1291) |
 | `Dread` | a thrall, before Control | what they got | | relic (plus) |
-| `Terror` | a thrall | `Dread` × the Control share | as Morale | moods (1536); Prestige as above |
+| `Terror` | a thrall | `Dread` × the Control share | as `Morale` | moods (1536); Prestige as above |
 | `TraitMood` | a merc | 0 points | | traits, the avatar (part 10) |
-| `Takes` | one unit, one need, one good | the portion | never under 0 | Thrifty relics (minus); events: a need or one item, more or less |
+| `Takes` | one unit, one need, one good | the portion | never under 0 | Thrifty relics (minus); events: a need or one item, more or less. **Then × `ByDifficulty`,** a second time, after these shares |
 | `ByDifficulty` | the fort | 100% | | NewGame: 95, 75, 50% (975; [new-company.md](../new-company.md)) |
 | `Control` | the fort | 4 × the work of the Control buildings | | none beyond Work's own numbers |
 | `Wage` | a merc | 0.29 × work at their level | never under 0 | Greedy +20%, Temperate −20% |
@@ -81,17 +83,17 @@ Conditions it adds: *Morale (Terror) at least; is hungry; a need is met; this go
 - `Page(need)`: each good, its mode, how many take it, who can't be unticked and why.
 - `Staff(need)`: points the building's worker gives each merc.
 - `NextLevelNeeds(unit)`: points missing for the next level.
-- `Expected(unit)`: Morale after this week: from Week's `Forecast`, not an own sum.
 - `UnmetShown(unit)`: missed needs, but only of buildings that stand (758).
 
 ## 8. In the week
 
-| Step (Week's number) | Before it | Dice |
+| Step | Before it | Dice |
 |---|---|---|
-| 1. **Everybody takes what they need** (11) | the buildings have made and used theirs; new thralls and mercs are in | no |
-| 2. **Hunger is counted; one may leave** (12) | step 1 | no |
-| 3. **Morale and Terror are set,** and Units is told the level they carry (14) | Prestige is counted; people have met (moods) | no |
-| 4. **Wages** (15) | all income of the week | no |
+| 0. **`ForeseeSpirits`:** what everybody will carry after this week is written into Units' `Supported` as `Next` (`Now` stays) | nothing: it is the first step of all. Week hands in the levels (its `LevelsNextWeek`) | no |
+| 1. **`Use`:** everybody takes what they need | the buildings have made and used theirs; new thralls and mercs are in | no |
+| 2. **`CountHunger`:** hunger is counted; one may leave | step 1 | no |
+| 3. **`SetSpirits`:** Morale and Terror are set, and with `SetSupported` the level they carry (`Now`) | Prestige is counted; people have met (moods) | no |
+| 4. **`PayWages`** | all income of the week | no |
 
 Moods whose weeks are over are cleared in step 3, after they were read.
 
@@ -227,15 +229,11 @@ No traits, no missed needs.
 | Unbought portions, "servings", spending levels | switched off in v5; don't copy |
 | Difficulty, thrift and events multiplied one after another | thrift and events add as shares, difficulty comes after |
 | Moods for the good or bad "week at work" (1461) | only if v6 has that small story (Events, Records) |
-| Morale previewed by an own function (`nextMorale`) | the forecast |
+| Morale previewed by an own function (`nextMorale`) | the forecast; it reaches the lessons through `ForeseeSpirits` (1088) |
 
 ## 12. Doesn't fit yet
 
-1. **Units must know the level that Morale carries, but stands below.** *Mend, also on Units' and Week's pages:* Units keeps `Supported`; step 3 writes it.
-2. **Control lies in the middle of the sum.** Bonuses know "all plusses, then all shares". *Smallest mend, taken above:* two numbers, `Dread` before and `Terror` after.
-3. **"Only above 0"** is no part of the language. *Smallest mend:* the owner of a `Stat` may name the least number its shares touch; or Needs asks for plusses and shares apart. The same for "met free", which is more than "takes nothing": hence the table `Free`.
-4. **Difficulty adds to thrift** by the language's rule: Easy (−50%) with a relic of −50% would take nothing. *Mend, as on NewGame's page:* the second number `ByDifficulty`.
-5. **Relations' "My love"** has no fixed points: they follow an opinion that changes. It is a bonus of Relations on `Morale`, not a row here. The rule from points to Morale is then Needs' function, which Relations calls.
+**"High spirits" has no measure.** 6 events ask for it, and no source says from which Morale on. *Smallest mend:* a number in `NeedNumbers`, set with the texts of those events ([Events.md](Events.md) part 12).
 
 ## 13. Questions for the designer
 

@@ -1,6 +1,6 @@
 # Training
 
-Uses: Core, Units, Fort, Work. Point numbers in brackets are D-1103's. `P.…` is a key of `v5/src/engine/params.ts`.
+Uses: Core, Calendar, Units, Fort, Work. Point numbers in brackets are D-1103's. `P.…` is a key of `v5/src/engine/params.ts`.
 
 ## 1. In one sentence
 
@@ -28,7 +28,7 @@ All free, only while planning, changed or stopped at any time without loss.
 | Command | Refused when |
 |---|---|
 | `Teach` a pupil a skill, by a teacher, to a level | see the table below |
-| `ChangeTeacher`, `ChangeTarget` | the same checks |
+| `ChangeTeacher`, `ChangeTarget` | the same checks; for a lesson of another aim, that aim's own. A conversion keeps its progress (1514) |
 | `StopLesson` | no such lesson |
 | `Teach … instead of` a running one | the same; the other lesson stops |
 
@@ -53,10 +53,11 @@ Both keep their job. Somebody away or marked to leave may be named; the lesson w
 | Call | Who asks |
 |---|---|
 | `AddAim(aim)`: a kind of lesson with its own checks, its building, its skill for the teacher, its forecast | Captives, once, at the start |
-| `Begin(change, building, pupil, teacher, aim)`, `End(change, lesson)` | Captives |
+| `BeginLesson(change, building, pupil, teacher, aim)`, `EndLesson(change, lesson)` | Captives |
 | `LessonOf(unit)`, `RunsThisWeek(lesson)`, `TeacherWork(teacher, building, skill)` | Captives, Epithets, Views |
+| `SeatLessons(change)`, `LessonsPay(change)`, `LessonsEnd(change)` | Week |
 
-Effect: none. Condition: *is in a lesson.*
+Effect: none. Condition: `IsInLesson` (as pupil or teacher).
 
 ## 5. Facts
 
@@ -90,11 +91,11 @@ Effect: none. Condition: *is in a lesson.*
 
 | Step | Before it | Dice |
 |---|---|---|
-| 1. **Who teaches this week:** each running lesson writes a `Duty` "lesson" for both in Work, and names the teacher as the building's worker | squads and loans are settled, so who is away is known | no |
-| 2. **Lessons pay:** XP to the pupils | Work has worked out the week; Needs has set next week's Morale and Terror | no |
-| 3. **Finished lessons end** | step 2 | no |
+| 1. **`SeatLessons`:** each lesson that runs this week writes a `Duty` *in a lesson* for both in Work, the teacher's with building and skill, so that Work counts them as the building's worker | the squad has left (`SquadLeaves`), loans are written: who is away is known. `Supported` holds next week's level (Needs' `ForeseeSpirits`) | no |
+| 2. **`LessonsPay`:** XP to the pupils | Work has worked out the week; Needs has set Morale and Terror | no |
+| 3. **`LessonsEnd`:** finished lessons end | step 2 | no |
 
-Captives counts its conversions between 1 and 2, right after Work's week: they need only the teacher's work, and whoever is won over eats this week already ([Week.md](Week.md)).
+Captives counts its conversions between 1 and 2 (`ConversionsGoOn`), right after Work's week: they need only the teacher's work, and whoever is won over eats this week already ([Week.md](Week.md)).
 
 ## 9. Content
 
@@ -119,7 +120,7 @@ No table of its own. The two buildings carry the ability in Fort's table. Curves
 - **XP** = 10 × the teacher's work, never more than needed to reach the goal, never multiplied by 4. Past the pupil's star cap it is cut like all XP.
 - **Goal** = the lower of target and teacher's own level.
 - *The teacher's work is 5.5, the Exercise Yard at tier 3 gives × 1.2: 6.6, so 66 XP. A pupil from 5 to 8 needs 108 − 39 = 69: two weeks, the second gives 3.*
-- **What Morale or Terror carries** is read as the higher of now and next week (1088). *Carried 6 now, 8 next week: a lesson from 6 runs.*
+- **What Morale or Terror carries** is read from Units' `Supported`, the higher of `Now` and `Next` (1088). *In planning,* the screens ask these values on the state as it is after `ForeseeSpirits`, so what they promise is what End week does. *Carried 6 now, 8 next week: a lesson from 6 runs.*
 - Both jobs stand empty that week; both go back to them by themselves (3428).
 - **It ends** at End week, when the pupil has reached the goal. No popup: a row in the week's report (3386, 3438). The report has a row for every lesson, finished or going on.
 
@@ -127,7 +128,6 @@ No table of its own. The two buildings carry the ability in Fort's table. Curves
 
 | Why |
 |---|
-| the building is switched off, or its Prestige is short |
 | teacher or pupil is on a quest or on loan |
 | teacher or pupil lies in the Infirmary |
 | the pupil's level is at what Morale or Terror carries |
@@ -146,13 +146,11 @@ A waiting lesson costs nothing: both work at their jobs that week.
 - One screen for both buildings.
 - A finished lesson is not a popup.
 - Conversions are a lesson of another kind and not a tick on this one.
+- A lesson no longer waits because Prestige is short or a building is off: nothing stops working for Prestige (1291), and no building can be switched off.
 
 ## 12. Doesn't fit yet
 
-- **A lesson needs next week's Morale, and Training doesn't use Needs.** *Smallest mend:* it reads Units' `Supported`, where Needs has written now and next.
-- **For the preview, Morale must be known before the week is played.** The screen reads Needs' forecast through the same row; it must be right whenever a need or toggle changes. *Mend:* Needs writes "next" anew after each command that touches it, or Units asks for it through a derived value Needs registers. Whoever writes Needs decides.
-- **Work decides whose week counts as a job.** Training needs from Work: "this person works in that building this week, with this skill", without a seat of their own.
-- **Conversions share the two places of the Exercise Yard,** and Captives is above Training. *Mend:* `AddAim`; Training keeps the row and the places, Captives the meaning.
+Nothing.
 
 ## 13. Questions for the designer
 

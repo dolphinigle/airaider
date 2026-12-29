@@ -2,6 +2,8 @@
 
 *On paper, before any code (E-0752). What a page holds: [README.md](README.md). Where a line and [v6-rules.md](../v6-rules.md) disagree, the rules win. "v5 `x`" means a file in `v5/src/engine`; "`P.x`" a key in its `params.ts`. A bare number is a point of D-1103.*
 
+Uses: Core, Calendar, Stock, Units, Fort, Work, Needs, Items, Finds, Quests, Factions, Epithets.
+
 ## 1. In one sentence
 
 How famous the company is, counted anew every week from the work in its Prestige buildings: it carries the production upgrades, opens the reward ladder, raises the manpower limit and sets the level of the world.
@@ -26,7 +28,9 @@ How famous the company is, counted anew every week from the work in its Prestige
 | Call | Does | Who asks |
 |---|---|---|
 | `GiveTierReward(tier)` | pays the rung that waited for its event | Events |
-| `Recount()` | rule 1, 2 and the shortfall, in one step | Week; own ear when a Prestige building or the Gate is built or raised, as the ladder must move at once *(v5 does the same)* |
+
+Effect: none. **Conditions:** `TierAtLeast` (the tier reached now; Events' "famous"), `OwnBonusAtLeast` (a building's own bonus, for goals).
+| `Recount()` | rule 1, 2 and the shortfall, in one step | Week; NewGame; own ear for `BuildingBuilt` and `TierRaised` of a Prestige building or the Gate, as the ladder must move at once *(v5 does the same)* |
 
 ## 5. Facts
 
@@ -44,14 +48,14 @@ How famous the company is, counted anew every week from the work in its Prestige
 
 | Fact | From | Collection |
 |---|---|---|
-| a foe beaten in a won fight | Quests | its kind |
+| `FightEnded`, won: each foe beaten | Quests | its kind with its archetype |
 | `QuestWon` | Quests | the place |
-| a curio met | Quests | the curio |
-| goods made for the first time | Work | the good |
+| `CurioMet` | Quests | the curio |
+| `GoodFirstMade` | Work | the good |
 | `BlueprintCame` | Factions | the blueprint |
-| a merc or thrall came, or gained a trait | Units | the trait |
+| `UnitJoined`, `StandingChanged`, `TraitChanged` of a merc or thrall | Units | the trait |
 | `ItemGained` | Items | the item with its star |
-| an epithet earned | Epithets | the epithet |
+| `EpithetEarned` | Epithets | the epithet |
 
 ## 6. Numbers others may raise
 
@@ -63,10 +67,10 @@ How famous the company is, counted anew every week from the work in its Prestige
 
 | Whose `Stat` | By how much | While |
 |---|---|---|
-| Work: the building's Effectiveness | rule 12, one bonus for each of the ten buildings | the building stands |
-| Work: the manpower limit, basis 5 | the manpower of the rungs that count, rule 6 | always |
-| Needs: a merc's Morale, a thrall's Terror above 0 | times held / in use | short, no grace |
-| Quests: the level of the world, basis 1 | the tier − 1 | always |
+| Work's `Effectiveness` of the building | rule 12, one bonus for each of the ten buildings | the building stands |
+| Work's `Manpower`, basis 5 | the manpower of the rungs that count, rule 6 | always |
+| Needs' `Morale` of a merc, `Terror` of a thrall, above 0 | times held / in use | short, no grace |
+| Quests' `WorldLevel`, basis 1 | the tier − 1 | always |
 
 ## 7. Worked out
 
@@ -85,17 +89,17 @@ How famous the company is, counted anew every week from the work in its Prestige
 
 | Step | What | After | Dice |
 |---|---|---|---|
-| `PrestigeCounted` | the grace pool may get a week; sources; held; rungs; short or not | the week's work and the captives' End week; before needs, Morale and wages | no. A home step, so the forecast shows it |
+| `Recount` | the grace pool may get a week; sources; held; rungs; short or not | the week's work and the captives' End week; before needs, Morale and wages | no. A home step, so the forecast shows it |
 
 **The order inside:** sources → held → held at home → rungs paid → grace → shortfall. So this week's gain is paid for before anybody loses Morale. (v5 `recountPrestige`)
 
-Rewards are not opened here, so nothing is thrown: a chest, a recruit, a relic goes to Fortune unopened (2356). What needs a throw of its own (a random skill for an item) is thrown from the rung's number, so it is the same whenever it is looked at.
+Rewards are not opened here, so nothing is thrown: a chest, a recruit, a relic goes to Fortune unopened (2356). What needs a throw of its own (a random skill for an item, who is behind a cover) is an `Unseen` part, thrown from the rung's number: the forecast says that a reward comes and never which skill or whom.
 
 ## 9. Content
 
 | Table | Fields | Where today |
 |---|---|---|
-| Rungs, 105 rows | Prestige, manpower, the reward (an effect) | `P.prestige.ladder`: `.rungs` for the numbers; `.rewards`, `.prizes`, `.boxes`, `.prizeBoxes` for the rewards, put together by v5 `base/ladder.ts` |
+| Rungs, 105 rows | Prestige, manpower, the reward (an effect: `AddCovered`, `GiveItem`) | `P.prestige.ladder`: `.rungs` for the numbers; `.rewards`, `.prizes`, `.boxes`, `.prizeBoxes` for the rewards, put together by v5 `base/ladder.ts` |
 | Tiers, 21 rows | name, first rung | `P.prestige.standings`; names of 22 to 30 in `.lockedTiers` |
 | Collections, 10 rows | building, what is counted, how many make it full | the rules' list; section 10, rule 12 |
 | Gate | Prestige by tier | `P.prestige.gate`; as an ability in the Gate's row |
@@ -128,6 +132,21 @@ Rewards are not opened here, so nothing is thrown: a chest, a recruit, a relic g
 | 21 | Legends Tier 1 | 100 | 4,895 | 39 | 4★ relic |
 
 From tier 9 on each also gives one rare item (*Raise a skill*, *Trade attributes*, *Reroll attack*, *Annul*, *Add a skill*). Rungs are counted from 1. **Box rungs stand between these:** a chest at 11, 83, 417, 1,680 and 5,292 Prestige, 1★ to 5★, worth 9, 68, 307, 738 and 2,853 gold; no manpower, and they are not counted in the numbers above.
+
+**Which chapter of the Journal each building opens** (FT-149; 2973 to 2995, 3224). The chapter is kept across games by the Profile; the bonus beside it starts at nothing in each game.
+
+| Building | Chapter |
+|---|---|
+| Guild Hall | Buildings |
+| Colosseum | Enemies |
+| Tournament Grounds | Places |
+| Museum | Curios and relics |
+| Library | Events |
+| Garden | Goods |
+| Salon | People |
+| Armory | Traits |
+| Port | Items |
+| Zoo | The map |
 
 ## 10. Rules and tests
 
@@ -189,12 +208,8 @@ Every worked example is worked out by hand from v5's code and numbers.
 
 ## 12. Doesn't fit yet
 
-1. **The level of the world stands at the top, those who need it below:** Quests, Finds, Factions, Trade. Mend: **a `Stat` "level of the world" in Quests, basis 1**, that Prestige raises. Factions has Quests in its row; Trade needs it there; Finds is told the level with each call.
-2. **The manpower limit** the same way: a `Stat` of Work, basis 5. **Morale and Terror** the same way in Needs. The rule "all plusses first, then all shares" gives v5's result: the shortfall is a share of the whole.
-3. **Prestige is an amount that is *set*, not added to,** and it may lie below what is set aside. Stock needs a call for it, and must not refuse it. `Prestige` alone may do that.
-4. **Prestige hears "met" facts that must exist:** a curio met (Quests), the archetype of each foe beaten (Quests), a trait seen (Units), an item gained with its star (Items). Prestige's row in the module table needs Relics and Finds no longer; it needs Fight's kinds only through Quests.
-5. **Whom the Zoo's average counts** needs Morale and Terror as of last week: Needs keeps them, as the week's work reads them too.
+Nothing. The level of the world, the manpower limit, Morale and Terror are `Stat`s of modules below, which Prestige raises (part 6); Finds is told the level with each call.
 
 ## 13. Questions for the designer
 
-1. **A week of grace comes back every 12 weeks. That was once a year; a v6 year has 16.** Proposed: once a year, in its first week.
+None. *(A week of grace comes back every 12 weeks: the designer's own number, 612. It was never tied to the year.)*

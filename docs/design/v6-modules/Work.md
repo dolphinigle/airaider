@@ -13,8 +13,8 @@ Who works where, who is away and why, who sleeps where; and what the buildings m
 | Table | Fields | Why kept |
 |---|---|---|
 | **`Seat`**, by unit | building, job | the player's choice. One job each. It stays while somebody is away |
-| **`Duty`**, by unit | why (squad, loan, lesson as teacher or pupil, escape); until which week; for a teacher: the building and the skill taught; whether toggles count them | written by the modules above. While there is a row, the seat is empty |
-| **`Bed`**, by unit | Dormitory, Prison or pen | who sleeps where. No room numbers *(Claude's: nothing hangs on them)* |
+| **`Duty`**, by unit | kind: *planned* (with a mark whether the squad is full), *on a quest*, *on a loan*, *in a lesson* (teacher or pupil), *escaped*; until which week; for a lesson its building, for the teacher also the skill taught and whether toggles count them | written by the modules above. While there is a row, the seat is empty; only *planned* leaves it filled until the squad is full |
+| **`Bed`**, by unit | Dormitory or Prison | which merc has a bed, which thrall a cell. No room numbers *(Claude's: nothing hangs on them)*. Pens are Captives' |
 | **`Paint`**, by building and tile | the recipe on this tile, or none | the player's choice, or Auto's |
 | **`Plan`**, by building and good | make until (a number, or none); only with Auto II: lower limit, priority 1 to 3 | the player's |
 | **`Never`**, by building | recipes Auto must not paint | the player's |
@@ -32,7 +32,7 @@ All happen at once and cost nothing. All can be done again another way until End
 | the same, `inPlaceOf` another | the same; the other then takes the first one's old seat if they can, else none (2853) |
 | `TakeOffJob(unit)` | no job |
 | `Paint(building, tile, recipe or none)` | no such tile; the building is on Auto; its good isn't unlocked |
-| `SetMode(building, by hand or Auto)` | Auto isn't bought |
+| `SetAuto(building, by hand or Auto)` | Auto isn't bought |
 | `MakeUntil(building, good, number or none)` | the good isn't unlocked; under 0 |
 | `AutoMay(building, recipe, yes or no)` | Auto isn't bought |
 | `LowerLimit`, `Priority` | Auto II isn't bought; under 0; not 1 to 3 |
@@ -41,31 +41,32 @@ All happen at once and cost nothing. All can be done again another way until End
 - **Somebody away can be given a job:** they begin when they are back. (v5 actions.ts:959)
 - **More people at work than the manpower allows is not refused here** (1121). End week looks at `OverManpower`.
 
-**It forbids, of modules below:** Fort's `Demolish` when fewer than 4 beds (cells) of that kind are free. Units' `Join` has no refusal: whoever takes somebody in asks `FreeBed` first.
+**It forbids, of modules below:** Fort's `Demolish` when fewer than 4 beds (cells) of that kind are free (the pens: Captives). Units' `Join` has no refusal: whoever takes somebody in asks `FreeBed` first.
 
 ## 4. Calls
 
 | Call | Who asks | What |
 |---|---|---|
-| `SetDuty(change, unit, why, until, …)`, `EndDuty(change, unit)` | Quests, Trade, Training, Events | |
-| `FreeBed(kind)`, `GiveBed(change, unit)` | Finds, Captives, Trade, Events, NewGame | bed for a merc, cell for a thrall, pen for a captive |
-| `Run(change)`, one step a building; `Learn(change)` | Week | part 8 |
+| `SetDuty(change, unit, kind, until, …)`, `EndDuty(change, unit)` | Training, Quests, Trade, Events | Quests writes *planned* with every pick and *on a quest* as the squad leaves; Trade *on a loan* when a merc is lent; Training *in a lesson*; Events *escaped* |
+| `FreeBed(kind)` | Finds, Captives, Views | is a bed (a cell) free. The bed itself is given by hearing `UnitJoined` and `StandingChanged` |
+| `Run(change)`, one step a building; `Learn(change)`; `EndDuties(change)` | Week | part 8 |
 | `WorkOf(unit, building, skill)` | Training, Captives, Views | what this person would put out there, toggles not counted |
-| `Output(building)`, `PartOf(unit)` | Needs, Prestige, Captives, Training, Finds, Trade, Items | from `Done` |
+| `Output(building)`, `PartOf(unit)` | Needs, Training, Captives, Finds, Prestige | from `Done` |
+| `EffectivenessOf(building)` | Quests, Trade, Views | as it stands now, with reasons |
 | `IsAway(unit)`, `WhyAway(unit)` | everybody above | |
-| `EverMade(good)`, `FirstMadeIn(good)` | Trade, Prestige | |
+| `EverMade(good)`, `FirstMadeIn(good)` | Trade | |
 
-Conditions it adds: *has a job, works in this building, is on a loan, in a lesson; a good was made once.* Effect: none; events raise its numbers (part 6).
+Conditions it adds: `HasJob`, `WorksIn` (a building), `IsAwayFor` (the kind of `Duty`), `CanBeMade` (a building that makes this good stands), `EffectivenessAtLeast` (of a building or a group), `ManpowerAtLeast` (the limit). Effect: none; events raise its numbers (part 6).
 
 ## 5. Facts
 
-**Tells:** `JobGiven`, `JobLeft`, `Made(building, good, amount)`, `GoodFirstMade(good, week)`, `Worked(unit, building, work)`, `ToggleStarved(building, toggle, goods)`, `TileStarved(building, good, inputs)`, `Treated(unit, injury, fee)`, `TreatmentUnpaid(unit, gold short)`, `DutyBegan`, `DutyEnded`.
+**Tells:** `JobGiven`, `JobLeft`, `TilePainted` (building, recipe), `Made(building, good, amount)`, `GoodFirstMade(good, week)`, `Worked(unit, building, work)`, `ToggleStarved(building, toggle, goods)`, `TileStarved(building, good, inputs)`, `Treated(unit, injury, fee)`, `TreatmentUnpaid(unit, gold short)`, `DutyBegan`, `DutyEnded`.
 
 **Hears:**
 
 | Fact | From | What it does |
 |---|---|---|
-| `UnitJoined` | Units | a bed, cell or pen |
+| `UnitJoined` | Units | a bed for a merc, a cell for a thrall |
 | `StandingChanged` | Units | leaves the job if the kind no longer fits; changes the bed |
 | `UnitLeft` | Units | clears seat, duty, bed |
 | `LaidUp` | Units | leaves the job; takes a free Patient bed (roster/index.ts:1526) |
@@ -78,9 +79,9 @@ Conditions it adds: *has a job, works in this building, is on a loan, in a lesso
 
 | `Stat` | Of | Basis | Limits | Raised today by |
 |---|---|---|---|---|
-| `UnitWork` | one unit in one building | 1 + 0.5 × (working level − 1), at least 1 (`P.base.wpBase`, `wpPerLevel`) | never under 0 | Diligent +10%, Lazy −10% (traits); a relic for this building; Relations: a friend at work there +1%, a rival +3%; events |
-| `Effectiveness` | one building | 100% | never under 0 | Fort: tiers, gold levels, T5; its running toggles; Prestige: a building's own bonus; events |
-| `GoodsMade` | one building | 100% | never under 0 | the land (Factions: ±10%); events |
+| `UnitWork` | one unit in one building | 1 + 0.5 × (working level − 1), at least 1 (`P.base.wpBase`, `wpPerLevel`) | never under 0 | Diligent +10%, Lazy −10% (traits); a relic for this building; Relations: a friend at work there +1%, a rival +3%; events (somebody's work) |
+| `Effectiveness` | one building | 100% | never under 0 | Fort: tiers, gold levels, T5; its running toggles; Prestige: a building's own bonus; events, at a building that makes no goods |
+| `GoodsMade` | one building that makes goods | 100% | never under 0 | the land (Factions: ±10%); events |
 | `Manpower` | the fort | 5 (`P.prestige.manpower.base`) | | Prestige: the rungs that count (it alone knows about grace); NewGame: Easy +2, Normal +1 |
 
 - **"Whoms" of a unit's work:** this unit, everybody, mercs, thralls, this building's workers. **Of a building:** this one, all of its category, all.
@@ -89,21 +90,21 @@ Conditions it adds: *has a job, works in this building, is on a loan, in a lesso
 ## 7. Worked out
 
 - `CanWork(unit, building, job)`: the reason, or none. `Candidates(building, job)`: who adds the most, best first.
-- `WithoutJob`: mercs and thralls with no seat who could work and are not away (the line on "End the week?").
+- `WithoutJob`: mercs and thralls with no seat who could work and are not away (a line on "End the week?").
 - `NobodyCanWorkThere(kind of building)`: the missing skill (part 10).
-- `Workers(building)`: the seats' people who are not away, and teachers with a `Duty` there.
+- `Workers(building)`: the seats' people who are not away (a full planned squad counts as away), and teachers with a `Duty` there.
 - `PlanOf(building)`: tile by tile: recipe, filled how far, units, by whom, or why not (winter, reached, input short, skill, nobody, nothing unlocked). The same function runs the week.
 - `Wasted(building)`: work no tile takes; `MissingTiles`: how many more tiles would take work, by building, with the gold (the "End the week?" page).
 - `AtWork`: manpower in use; `OverManpower`: how much too much.
-- `StaffWork(building)`, `EffectivenessOf(building)`, both with reasons.
+- `StaffWork(building)`, with reasons.
 
 ## 8. In the week
 
 | Step | Before it | Dice |
 |---|---|---|
-| 1. **The buildings work** (Week 4), each building a step, in the order of content: gatherers, workshops, then the rest (tree.ts:35) | the squad has left; packed battle items' goods are out; lessons have named their teachers | no |
-| 2. **What people learned at work** (Week 16) | Needs has set what Morale carries | no |
-| 3. **`Duty` rows that are over end** (Week 27) | the week has turned | no |
+| 1. **`Run`:** the buildings work, each a step, in the order of content: gatherers, workshops, then the rest (tree.ts:35) | the squad has left (`SquadLeaves`) and Quests has taken its battle items' goods; lessons have named their teachers (`SeatLessons`) | no |
+| 2. **`Learn`:** what people learned at work | Needs has set what Morale carries | no |
+| 3. **`EndDuties`:** `Duty` rows that are over end | the week has turned | no |
 
 **One building's turn** (week.ts:73):
 
@@ -118,7 +119,7 @@ Conditions it adds: *has a job, works in this building, is on a loan, in a lesso
 
 | Table | Fields | Today | Path in v6 |
 |---|---|---|---|
-| `Recipe`, 142 rows and one a faction | building, what it makes (a good, or a faction's favour), inputs a unit (shares), work a unit, the upgrade that unlocks it, rests in winter or not | `v5/src/engine/data/balance.json` (`goods.*.sources`), generated by the balance tool | `content/work/recipes` |
+| `Recipe`, 142 rows and one a faction | building, what it makes (a good, or a faction's favour), inputs a unit (shares), work a unit, the upgrade that unlocks it, when it may be made (`SeasonIs`: not in winter) | `v5/src/engine/data/balance.json` (`goods.*.sources`), generated by the balance tool | `content/work/recipes` |
 | `WorkNumbers`, 1 row | the numbers below | `P.base` | `content/work` |
 | Jobs and seats | in Fort's `Building` row: name, skill, who may (all, mercs only, thralls only), any skill level | `ledger.json` (`jobs`) | |
 | Toggles' effect | in Fort's `Upgrade` row: *more work for a good* | `ledger.json` | |
@@ -197,7 +198,7 @@ Numbers worked out by hand from the code.
 - Test: limit 5; four mercs and three thralls with seats: 5.5, half too much; End week waits. One thrall off: 5.0. A merc of the four goes on a quest: still 5.0.
 - Too many people never stops anybody from joining (D-0839).
 
-**Beds.** (manpower.ts:221; 1014) A merc needs a bed (4 a Dormitory), a thrall a cell (4 a Prison), a captive a pen (4 more a Prison). Test: one Dormitory, four mercs: `FreeBed` none.
+**Beds.** (manpower.ts:221; 1014) A merc needs a bed (4 a Dormitory), a thrall a cell (4 a Prison), a captive a pen (Captives counts those). Test: one Dormitory, four mercs: `FreeBed` none.
 
 **The job stays.** (foundations 3; 3428) Test: Ann cooks, goes on a quest: no bread this week; next week she cooks, nobody had to do anything. The same after a lesson.
 
@@ -214,17 +215,13 @@ Numbers worked out by hand from the code.
 | The Patient beds waited for an upgrade | open from the start |
 | Teachers sat in two seats a building | a lesson's `Duty` |
 | The preview had its own estimate of the toggles | the week itself, on the side |
-| Land and event were multiplied one after the other | both are shares of `GoodsMade`, added (part 12) |
+| Land and event were multiplied one after the other | both are shares of `GoodsMade`, added: land +10% and an event's +50% make 160%, in v5 165% |
 | A Morale building without people gave a basic service (`needStanding`, now 0); themes, wanted traits; room variants | gone |
 | Building names in the rules (Training Pit, Embassy, Infirmary, Control) | abilities and content rows |
 
 ## 12. Doesn't fit yet
 
-1. **Two shares that v5 multiplies.** Land +10% and an event's +50% make 165% in v5, 160% by the language's rule. *Smallest mend:* take the language's rule; the difference is small, and the why list then adds up.
-2. **The squad while it is being picked.** Work counts a full squad as away (v5), and Trade must see even a half-picked one. *Smallest mend:* Quests writes the `Duty` with every pick, with a mark "not full yet"; as long as that mark is there, the seat isn't empty.
-3. **Quests, Training and Events stand above, but Work must run with their people.** *Taken above:* they write rows; Work never asks. For the forecast their steps "who goes" must be home steps. Training's is missing in Week's list: it must stand before step 4.
-4. **`Done` and the plan are two truths.** Needs reads the week that was worked, the screens the one to come. Both are the same function, but a view must say which one it shows.
-5. **A building's order of work lies in Fort's row though only Work needs it.** Fine, as a plain number.
+1. **`Done` and the plan are two truths.** Needs reads the week that was worked, the screens the one to come. Both are the same function, but a view must say which one it shows.
 
 ## 13. Questions for the designer
 

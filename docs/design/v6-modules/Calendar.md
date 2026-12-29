@@ -25,10 +25,10 @@ None. The week turns only at End week.
 
 | Call | Who asks | What |
 |---|---|---|
-| `Turn(change)` | Week, step 27 | the next week begins |
+| `Turn(change)` | Week | the next week begins |
 | `StartAt(change, week of the year)` | NewGame | once, before week 1 |
-| Condition *it is spring / summer / autumn / winter* | content of any module | the Farm's recipes, the Market, events |
-| Condition *it is the year's first week* | Events, Records | special edition, no events (3419) |
+| Condition `SeasonIs` (spring, summer, autumn, winter) | content of any module | the Farm's recipes, the Market, events |
+| Condition `FirstWeekOfYear` | Events, Records | special edition, no events (3419) |
 
 Any module that keeps "until when" keeps a week's number and compares it with `Week`. It never counts down. *(Claude's: a number that need not be changed can't be forgotten.)*
 
@@ -59,7 +59,7 @@ All take any week, past or coming: the chronicle asks for old ones, the forecast
 
 | Step | Before it | Dice |
 |---|---|---|
-| **The week turns** (Week, step 27) | everything that belongs to the old week: spoiling, factions, epithets, the report | no |
+| **`Turn`:** the week turns | everything that belongs to the old week: spoiling, factions, epithets, the report | no |
 
 ## 9. Content
 
@@ -74,7 +74,7 @@ The length of a year is the sum of its seasons and stands nowhere else. *(Claude
 
 | What | Where its row stands |
 |---|---|
-| The Farm makes no vegetables, grain or fruit in winter; flax, flowers, smokeleaf, mandrake go on | Work: recipe, "rests in winter" |
+| The Farm makes no vegetables, grain or fruit in winter; flax, flowers, smokeleaf, mandrake go on | Work: the recipe's `SeasonIs` |
 | The Market is shut in winter without its Winter Stall; its warning | Trade |
 | Events of a season | Events |
 
@@ -114,7 +114,7 @@ So the first winter is weeks 12 to 15, the next 28 to 31. *In v5 it was 9 to 11.
 | `haltBuildings: ['Farm']` and a list of food goods in code | a condition on the recipe; no building's name here |
 | The Market's winter price and closing stand in the calendar | Trade's |
 | `winterFoodMult` (food twice as dear in winter) | gone: the Market is shut in winter (1497) |
-| `marketShutWarn` 3, "a season's length" | Trade's; see part 13 |
+| `marketShutWarn` 3, "a season's length" | Trade's |
 | An old save without a calendar gets the start from the numbers | the start always stands in the state |
 | The special edition and the week without events did not exist | they ask the condition above |
 
@@ -124,4 +124,4 @@ Nothing.
 
 ## 13. Questions for the designer
 
-None of its own. For Trade's page: v5 warns of the Market's closing 3 weeks ahead because a season had 3 weeks (`marketShutWarn`), and lets you stock up for 4 weeks (1520). *Proposed for v6:* warn 4 weeks ahead, like the top bar; the stock for 4 weeks fits the longer winter as it is.
+None of its own. When the Market warns of its closing: [Trade.md](Trade.md) part 13.

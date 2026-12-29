@@ -16,18 +16,18 @@ For every screen there is one view: a plain value put together from the modules'
 - **The view never says why somebody should do something,** it only leads there: a page has a button to the screen that belongs to it (3713).
 - **One value for a thing that stands on many screens** *(Claude's names)*: `UnitCard`, `UnitRow` (Roster, captive list, teaching, 3714), `GoodCard`, `BuildingPlate`, `LootCard`, `QuestNotice`, `RelicCard`, `EffectLine`.
 - **No Power anywhere** (2414).
-- **Not in the state:** what is open, picked, filtered, sorted; animations; what was looked at.
+- **Not in the state:** what is open, picked, filtered, sorted; animations; what was looked at. The few of these that a save keeps (the Market's tier switches, the goods bar's opened rows, the last sorting) lie on the session's `Desk`; no module reads it.
 
-*"Opens" in the last column is no command, only a way to another screen. Commands in **bold** are of modules whose page wasn't there yet when I wrote this (Work, Needs, Quests): the names there decide, the deed here is right.*
+*"Opens" in the last column is no command, only a way to another screen. All commands with their modules: [all-words.md](all-words.md).*
 
 ## On every screen
 
 | Piece | Shows | Reads | Sends |
 |---|---|---|---|
 | Top bar | week and season, next raid; Prestige tier, gold, free Prestige with the way to the next prize; manpower, Morale; Terror, captives, Control against Defiance; injured, about to leave | Calendar, Events, Prestige, Stock, Work, Needs, Units, Captives, Week (forecast) | opens |
-| A good's popup | stock, weeks it lasts, who makes and uses it, its chain | Stock, Work, Needs, Fort, Trade | `Buy`; opens |
+| A good's popup | stock, weeks it lasts, who makes and uses it, its chain | Stock, Work, Needs, Fort, Trade, Week (forecast) | `BuyGoods`; opens |
 | A unit's card | the same facts everywhere | Units, Needs, Relics, Work, Relations, Epithets | opens |
-| Dragging a unit | every place green with what they would add, or why not | Work, Needs, Trade, Quests; `If` | **assign, swap, take off**; **pick for the squad**; `Lend`; `Give` a relic |
+| Dragging a unit | every place green with what they would add, or why not | Work, Needs, Trade, Quests; `If` | `GiveJob` (also swaps), `TakeOffJob`; `Send`; `Lend`; `GiveRelic` |
 | The general dialog | a question before what can't be taken back | the command's refusal and its loss | the command asked about |
 
 ## Before the game
@@ -38,7 +38,7 @@ For every screen there is one view: a plain value put together from the modules'
 | New company, seven pages: story and difficulty; you, rolled; you, created; companions; home; name and flag; look over | NewGame (`Draft`, `PointsLeft`, `MayBegin`), Factions (the lands), Units (the people) | NewGame's: `NewCompany`, `PickScenario`, `PickDifficulty`, `Wish`, `Roll`, `ChooseWay`, `Choose`, `WriteSelf`, `PickHome`, `NameCompany`, `SetFlag`, `Begin` |
 | The opening story | NewGame (scenario, name) | |
 | Menu, Save, Load | the session, Calendar, Stock | none: the session's |
-| Options | NewGame, Units (`PeopleSettings`), Profile | `LowerDifficulty`, `NameCompany`, `SetFlag`, `SetOrientations`; all else is the Profile's |
+| Options | NewGame, Units (`PeopleSettings`), Profile | `LowerDifficulty`, `NameCompany`, `SetFlag`, `SetOrientations`, `SetShownPeople`; all else is the Profile's |
 
 ## The fort
 
@@ -48,31 +48,31 @@ For every screen there is one view: a plain value put together from the modules'
 | Goods bar | Stock, Work, Needs, Week (forecast) | opens a good |
 | The full goods list; the Goods page | Stock, Work, Needs, Fort (what is locked), Trade | opens |
 | Data view: a colour and one number a room | Work, Needs, Prestige | |
-| **Build layer** | Fort, Stock, Units (can anybody work there) | `Open`, `Close`, `Build`, `AddRoom`, `Demolish`, `Move`; Trade's `BuyMissing` (buys the goods, then builds) |
+| **Build layer** | Fort, Stock, Units (can anybody work there) | `OpenPlace`, `ClosePlace`, `Build`, `AddRoom`, `Demolish`, `MoveBuilding`; Trade's `BuyMissing` (buys the goods, then builds) |
 | Building tree | Fort, Prestige, Stock, Work (what it does) | opens Build with that building |
 | "Smithy built!" | Fort, Work, Units | opens |
 | Decorate | Fort | `PutUp`, `TakeDown`, `Flip`, `MoveStair` |
-| **Jobs layer; Jobs screen** | Work, Units, Fort, Stock, Prestige, Captives, Week (forecast); `If` | **assign, swap, take off; goods onto tiles; Auto**; `BuyTile`, `BuyTiles` |
-| Toggles layer | Work, Stock, Fort | `Switch`, `SetStep`, Fort's `Buy` |
+| **Jobs layer; Jobs screen** | Work, Units, Fort, Stock, Prestige, Captives, Week (forecast); `If` | `GiveJob`, `TakeOffJob`; `Paint`, `SetAuto`, `Priority`; `BuyTile`, `BuyTiles` |
+| Toggles layer | Work, Stock, Fort | `Switch`, `SetStep`, `BuyUpgrade` |
 
 ## A building from inside
 
-All have the room with its crew, the workers' cards and the page Upgrades. **Upgrades** reads Fort, Stock, Prestige, Work; sends Fort's `Buy`, `Undo`, `RaiseTier`, `RaiseGoldLevel`, `BuyAuto`; `BuyMissing`. **A toggle** on any of them sends `Switch`, `SetStep`.
+All have the room with its crew, the workers' cards and the page Upgrades. **Upgrades** reads Fort, Stock, Prestige, Work; sends Fort's `BuyUpgrade`, `Undo`, `RaiseTier`, `RaiseGoldLevel`, `BuyAuto`; `BuyMissing`. **A toggle** on any of them sends `Switch`, `SetStep`.
 
 | Screen | Reads besides | Sends besides |
 |---|---|---|
-| Production (tiles) | Work, Stock | **goods onto tiles, Auto**; `BuyTile`; workers |
-| Need buildings, Dormitory with its Rooms | Needs, Stock, Units, Relics | **a good on, off, for whom; what newcomers get**; workers |
-| Infirmary | Units, Work, Stock | **a bed for somebody hurt, out of it**; workers |
+| Production (tiles) | Work, Stock | `Paint`, `SetAuto`, `MakeUntil`, `AutoMay`, `LowerLimit`; `BuyTile`; workers |
+| Need buildings, Dormitory with its Rooms | Needs, Stock, Units, Relics | `Tick`, `SetMode`, `Newcomers`; workers |
+| Infirmary | Units, Work, Stock | `GiveJob` and `TakeOffJob` for its beds; workers |
 | Prestige buildings, Gate | Prestige, Relics, Items | workers |
 | Buildings of Control | Captives, Work, Needs | workers |
 | Warehouse | Stock, Relics | `PutOnCombinator`, `TakeOffCombinator`; opens Inventory |
 | Obedience Classroom | Captives, Trade | `SetMark`, `TrainFirst`; opens the captive list |
 | Prison | Captives, Units, Needs | opens the captive list |
 | Exercise Yard, Training Hall | Training, Captives, Units | `StopLesson`; opens teaching |
-| War Room | Quests, Fort | **the week's mix, Hunt for, Do not drop** |
+| War Room | Quests, Fort | `SetMix`, `Target`, `DoNotDrop` |
 | Recruit building, Captive Market building | Finds, Work | `SetWish`; workers |
-| Embassy | Factions, Work, Stock | **a wagon to a faction**; workers |
+| Embassy | Factions, Work, Stock | `Paint` (a wagon to a faction); workers |
 | Contracts Office | Trade, Work | opens the quest board; workers |
 | Arsenal, Supply Room | Items, Stock | none: read only (2970) |
 | Market's building | Trade | opens the Market |
@@ -81,16 +81,16 @@ All have the room with its crew, the workers' cards and the page Upgrades. **Upg
 
 | Screen | Reads | Sends |
 |---|---|---|
-| Market: Running short, All goods, closed, winter | Trade, Stock, Needs, Work, Calendar, Week (forecast) | `Buy` with the whole basket as one list |
+| Market: Running short, All goods, closed, winter | Trade, Stock, Needs, Work, Calendar, Week (forecast) | `BuyGoods` with the whole basket as one list ("Add all" too: the view makes the list); `StockUp` |
 
 ## Quests
 
 | Screen | Reads | Sends |
 |---|---|---|
-| **Quest board:** quests, side quests, the map | Quests, Trade, Factions, Events (threats), Finds (loot), Fort, NewGame (home) | opens; **reroll, call back**; `LetGo(request)` |
-| **Squad** with the battle items over it | Quests (chance, injury, checks), Fight (`Match`), Units, Items, Relics, Relations, Needs; `If` | **pick, take off, change seats; give a battle item; send** |
-| A side quest's drawer | Trade, Units, Captives, Stock, Relics | `Lend`, `KeepHome`, `HandOver`, `Keep`, `AimAt`, `Deliver`, `KeepGoods`, `LetGo(request)` |
-| Leaving: shout, march, on the map | Quests, Units, Asks (the line) | **call back** |
+| **Quest board:** quests, side quests, the map | Quests, Trade, Factions, Events (threats), Finds (loot), Fort, NewGame (home) | `PickQuest`, `ClearSquad` (Call back); `LetGoRequest` (reroll, 10 gold); opens |
+| **Squad** with the battle items over it | Quests (chance, injury, checks), Fight (`Match`), Units, Items, Relics, Relations, Needs; `If` | `Send`, `BringBack`, `MoveInSquad`, `ClearSquad`, `AutoSquad`; `Pack`, `Unpack` |
+| A side quest's drawer | Trade, Units, Captives, Stock, Relics | `Lend`, `KeepHome`, `HandOver`, `Keep`, `AimAt`, `Deliver`, `KeepGoods`, `LetGoRequest` |
+| Leaving: shout, march, on the map | Quests, Units, Asks (the line) | `ClearSquad` (Call back, until End Week) |
 | **Mid-quest:** rooms, fight, check, boss, somebody goes down, a check fails | the steps Week played: Quests, Fight's `Record`, Units, Asks | none: all is decided |
 | Quest complete, homecoming | the same, Finds, Epithets | |
 
@@ -98,7 +98,7 @@ All have the room with its crew, the workers' cards and the page Upgrades. **Upg
 
 | Screen | Reads | Sends |
 |---|---|---|
-| **End the week?** at most four big lines, the worst first; a squad that isn't full comes before all | Week (`EndOfWeek`), and from it Units, Work, Needs, Stock, Quests, Training, Trade, Events | the mending ones: `BuyMissing`, `Deliver`, **assign, Auto, a good off**; `EndWeek` |
+| **End the week?** at most four big lines, the worst first; a squad that isn't full comes before all | Week (`EndOfWeek`), and from it Units, Work, Needs, Stock, Quests, Training, Trade, Events | the mending ones: `BuyMissing`, `Deliver`, `Tick`, `BuyTiles`; opens the Jobs screen (people without a job); `EndWeek` |
 | **The report** | Records (`Report`), Prestige | opens |
 | A small step of Prestige; a new tier | Prestige, Units | opens |
 | **The newspaper,** and a story opened | Records (`Paper`), Events | opens the quest a story brings |
@@ -111,21 +111,21 @@ All have the room with its crew, the workers' cards and the page Upgrades. **Upg
 | Screen | Reads | Sends |
 |---|---|---|
 | Roster | Units, Needs, Work, Relics, Quests, Trade, Training | opens |
-| **A unit's page:** merc, thrall, captive; with the list of relations | Units, Needs, Relics, Work, Relations, Epithets, Captives, Trade, Fight | `Dismiss`, `LetGo`, `Stay`; `SendToPens`; `MakeThrall`, `WinOver`, `Sell(captive)`; `TakeOff`; opens |
-| **Character:** story, voice, portrait, figures | Units, Epithets, Asks (what is running, the price) | `Rename`, `SetTitle`, `SetArchetypes`, `SetDisposition`, `SetWords`, `SetVoice`, `SetBody`, `SetHeight`, `AskLook`, `AskSheet`, `AskVoice`, `KeepLook`, `DropLook`; `ShowEpithet`; Asks' `Drop` |
+| **A unit's page:** merc, thrall, captive; with the list of relations | Units, Needs, Relics, Work, Relations, Epithets, Captives, Trade, Fight | `Dismiss`, `LetGo`, `Stay`; `SendToPens`; `MakeThrall`, `WinOver`, `SellCaptive`; `TakeOffRelic`; opens |
+| **Character:** story, voice, portrait, figures | Units, Epithets, Asks (what is running, the price) | `Rename`, `SetTitle`, `SetArchetypes`, `SetDisposition`, `SetWords`, `SetVoice`, `SetBody`, `SetHeight`, `SetBackgroundShown`, `AskLook`, `AskPose`, `AskSplash`, `AskSheet`, `AskVoice`, `KeepLook`, `DropLook`; `ShowEpithet`, `ShowNewestEpithet`; Asks' `Drop` |
 | Teaching | Training, Captives, Units, Needs, Work, Week (next week's Morale) | `Teach`, `ChangeTeacher`, `ChangeTarget`, `StopLesson`; `MakeThrall`, `WinOver` |
-| Captive list | Captives, Trade, Units, Training, Events (a runaway) | `Sell(captive)`, `HandOver`, `Keep`, `AimAt`, `SetMark`, `TrainFirst`, `LetGo`, `Stay` |
-| Morale; Terror | Needs, Stock, Units, Relations, Relics, Captives, Fort | **a good on, off, for whom; what newcomers get** |
+| Captive list | Captives, Trade, Units, Training, Events (a runaway) | `SellCaptive`, `HandOver`, `Keep`, `AimAt`, `SetMark`, `TrainFirst`, `LetGo`, `Stay` |
+| Morale; Terror | Needs, Stock, Units, Relations, Relics, Captives, Fort | `Tick`, `SetMode`, `Newcomers` |
 
 ## Things and finds
 
 | Screen | Reads | Sends |
 |---|---|---|
-| Fortune | Finds | `Open` |
-| The reveal, chests too | Finds, Units, Relics, Items | `Open` was sent already; `Give` a relic |
-| Who stays | Finds, Units, Work (beds, manpower), Captives | `Hire`, `Capture`, `Dismiss`, `LetGo`, `UndoDismiss` |
-| Relics | Relics, Units, Needs; `If` | `Give`, `TakeOff`, `Sell(relic)`, Items' `Use` (orbs) |
-| Inventory, using an item | Items (`Choices`), Units, Relics | `Use`, `Sell(item)` |
+| Fortune | Finds | `OpenFinds` |
+| The reveal, chests too | Finds, Units, Relics, Items | `OpenFinds` was sent already; `GiveRelic` |
+| Who stays | Finds, Units, Work (beds, manpower), Captives | `Hire`, `Capture`, `TurnAway` (Dismiss, Let go), `UndoTurnAway` |
+| Relics | Relics, Units, Needs; `If` | `GiveRelic`, `TakeOffRelic`, `SellRelic`, Items' `UseItem` (orbs) |
+| Inventory, using an item | Items (`Choices`), Units, Relics | `UseItem`, `SellItem` |
 
 ## Prestige, goals, the player's own
 
@@ -137,14 +137,16 @@ All have the room with its crew, the workers' cards and the page Upgrades. **Upg
 | **Journal,** ten chapters and the map | Profile; Fort (which chapters are open); NewGame (home) | none: "looked at" is the Profile's |
 | AI credit | the session, Asks | none: the session's |
 
+## Rules for every screen
+
+- **Rounded numbers:** 9.2 reads 9, the details show 9.2, and an amount above zero that would round to 0 reads "<1" (3744). One function of the screens' kit does it.
+- **Achievements stay hidden until the first one is earned, in any game** (3729): the Profile knows.
+- **A quest has one piece of music from its first room to its last** (1837).
+- **AI credit:** packs of $5, $10, $20, $40 and $100, no key of the player's own (3479): [ai-credit.md](../ai-credit.md). The accepted page has three switches for the AI's uses (3476); which kinds of requests hang on which: [Asks](Asks.md).
+
 ## Doesn't fit yet
 
-- **Three choices of the player are neither game nor passing.** The Market's tier switches "are remembered from week to week, saved with the game" ([concept-art.md](../concept-art.md), "The Market"); so are the goods bar's opened rows and the last sorting *(Claude's)*. They change no rule. *Smallest mend:* the save holds, beside the state, one small "desk" of the screen's own choices; no module reads it.
-- **"Add all" and the basket** aren't commands: the view makes the list, and one `Buy` carries it. So it is paid whole or refused whole.
-- **A painting of the fort when a tier is reached** is a picture the game takes (2394). It stands beside the save, not in the state; Prestige's row only says week and tier.
-- **Some commands share a name:** `Buy` is an upgrade's (Fort) and the Market's (Trade); `LetGo` is a captive's (Units), a request's (Trade) and a stranger's (Finds); `Sell` a relic's, an item's, a captive's; `Dismiss` a merc's and a recruit's. *Smallest mend:* each says what: `LetGoCaptive`, `LetGoRequest`, `LetGoStranger`, `SellRelic` and so on.
-- **"End the week?" reads nine modules' troubles.** *Smallest mend:* each module offers its own (Units: who leaves; Work: who has no job; and so on) as worked-out values; Week's `EndOfWeek` puts them in order; a view only draws it.
-- **"Let everybody without a job work"** and "put all free tiles to use" on that page need a command each from Work.
+Nothing. **A painting of the fort when a tier is reached** is a picture the game takes (2394): it lies beside the save, not in the state; Prestige's row only says week and tier.
 
 ## Questions for the designer
 

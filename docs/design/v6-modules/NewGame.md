@@ -2,6 +2,8 @@
 
 How a company begins: the scenario, the difficulty, the first three people, their home, their name and flag.
 
+Uses: all modules above it in the foundations' table.
+
 **Sources:** [new-company.md](../new-company.md) (the core document); [v6-rules.md](../v6-rules.md) "Starting a new game"; [world-map.md](../world-map.md) and `world-map.json`; [flag-art.md](../flag-art.md); v5 `newGame` in `engine/index.ts`, `starters` in `roster/index.ts`, `difficulty.ts`, `names/company.ts`; numbers in `params.ts` `P.start`, `P.difficulty`, `P.calendar`. "(n)" is a point of D-1103. *(Claude's)* marks what I settled for the builder.
 
 ## 1. In one sentence
@@ -73,12 +75,12 @@ The player makes three people, picks a spot and a name on a few pages, and Begin
 
 ## 6. Numbers others may raise
 
-None of its own. **The difficulty raises two numbers of others:**
+None of its own. **The difficulty raises two numbers of others:** Needs' `ByDifficulty` and Work's `Manpower`.
 
 | Whose `Stat` | Hard | Normal | Easy | |
 |---|---|---|---|---|
-| Needs: goods that needs and dreads use up | × 0.95 | × 0.75 | × 0.50 | 975; `P.difficulty.needs` |
-| Work: the manpower limit | +0 | +1 | +2 | 1212; `P.difficulty.manpower`; all game long |
+| Needs' `ByDifficulty`: goods that needs and dreads use up, multiplied after all other shares | × 0.95 | × 0.75 | × 0.50 | 975; `P.difficulty.needs` |
+| Work's `Manpower`: the limit | +0 | +1 | +2 | 1212; `P.difficulty.manpower`; all game long |
 
 The Morale and Terror gained stay whole.
 
@@ -104,12 +106,12 @@ No step. Difficulty and flag may change between two weeks only.
 | 2 | Gold and goods | Stock | | |
 | 3 | The first buildings, tier 1 (`Place`) | Fort | | before the people, who need beds |
 | 4 | The home, and the nine leaders and envoys | Factions | names | |
-| 5 | The three join; you first, as the avatar, with the title | Units | no: they were rolled before | |
-| 6 | A bed for each | Work | | |
-| 7 | First statuses between the three | Relations | | silently: a first impression is no news. **No family among them** (v5 rolls kin for later people only) |
+| 5 | The three join (`Join`), "from the start"; you first, as the avatar, with the title | Units | no: they were rolled before (`Make`) | |
+| 6 | A bed for each | Work, hearing `UnitJoined` | | |
+| 7 | First statuses between the three | Relations, hearing `UnitJoined` | | silently: a first impression is no news. **No family among them** (v5 rolls kin for later people only) |
 | 8 | The steps of goals and the decorations from the Profile; "The first quest" is followed | Records, Fort | | |
-| 9 | Prestige is counted for the first time | Prestige | | v5 `recountPrestige` |
-| 10 | The first quest board, the first paper | Quests, Records | yes | as steps 36 and 39 of [Week.md](Week.md) |
+| 9 | `Recount`: Prestige is counted for the first time | Prestige | | v5 `recountPrestige` |
+| 10 | The first quest board (`DealBoard`), the first paper (`Print`) | Quests, Records | yes | as in [Week.md](Week.md) |
 | 11 | `Draft` is emptied | NewGame | | |
 
 Then the fort opens with the opening story over it.
@@ -211,9 +213,9 @@ The names of the workshops are v5's. The bonus itself is given by Factions. A pl
 
 ## 12. Doesn't fit yet
 
-- **Difficulty is a share *on top of* all others.** The language of bonuses adds all shares together: a thrifty relic's −20% and Easy's −50% would make −70%, where v5 makes 0.8 × 0.5 = −60%. *Smallest mend:* Needs has a second `Stat`, "share of difficulty", basis 100%, and multiplies with it at the end.
-- **Relations throws kin for everybody who joins.** The first three must be left out. *Smallest mend:* `UnitJoined` says where from (Units has `From`), and Relations skips "the start".
-- **Two settings change what the dice do** and so must be in the state, not only in the Profile: how common each orientation is (Units' `PeopleSettings`), and men or women switched off in pictures, as curios then don't come up (3845; Quests or Events must hold it). *Smallest mend:* a command for each; the Profile remembers the last choice for the next company. All other settings (sound, language, the switches of the AI) are only the Profile's.
+Nothing.
+
+- **Two settings change what the dice do** and so stand in the state: how common each orientation is (Units' `SetOrientations`) and men or women switched off in pictures (Quests' `SetShownPeople`; 273, 3845). The Profile remembers the last choice for the next company. All other settings (sound, language, the switches of the AI) are only the Profile's.
 - **"Before Begin" is a state without a company.** Every view must bear a state with no units and no rooms; `Draft` present means: only the pages of the start can be shown.
 
 ## 13. Questions for the designer

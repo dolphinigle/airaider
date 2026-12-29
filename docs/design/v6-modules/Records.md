@@ -2,6 +2,8 @@
 
 What the game writes down: the company's history, the week's report, the newspaper, the goals.
 
+Uses: all modules above it in the foundations' table.
+
 **Sources:** [events.md](../events.md) Part 1 "When an event comes" and Part 2 "The small news", "The year's first week"; [concept-art.md](../concept-art.md) "The end-of-week screen", the paper's screens, "The special edition", "Reading old papers", "The goals"; [goals.md](../goals.md) with its data (E-0696 `paths.py`); [decorations.md](../decorations.md); FT-149; v5 `chronicle/index.ts`, `week/index.ts` (the report), `week/notes.ts`, `week/homecoming.ts`. "(n)" is a point of D-1103. *(Claude's)* marks what I settled for the builder.
 
 ## 1. In one sentence
@@ -31,7 +33,7 @@ It listens to everything and remembers what will be told: this week in the repor
 | `Front` | the event or events of the week with their picture and text, chosen and frozen; or "none" and which filler |
 | `News` | the small news with the telling that was chosen |
 | `Comments` | who said what, on the paper and in the report |
-| `Sums` | gold by where it came from and went; Prestige, average Morale, average Terror, Control, Defiance at the week's end; made and used for each good |
+| `Sums` | gold by where it came from and went; Prestige, average Morale, average Terror, Control, Defiance at the week's end; made and used for each good; how many went hungry *(Claude's: for the goal "nobody hungry all winter")* |
 | `Quest` | place, squad, won or lost, most valuable, wounds, gold, prizes; or none |
 | `People` | for the small boxes: who was hurt, healed, reached a level, a star, learned, was lent out, became a thrall; what was sold |
 
@@ -56,7 +58,6 @@ Reading a paper or a report changes nothing in the game. "New" marks in the Jour
 
 | Call | Gives or does | Asked by |
 |---|---|---|
-| `Write(change, kind, who, …)` | one row in `History` | Events: a moment worth keeping |
 | `CloseWeek(change)` | the report, the year's sums | Week |
 | `Print(change)` | the new week's paper | Week |
 | `OpenAGoal(change)` | at most one card | Week |
@@ -77,16 +78,20 @@ The session writes `StepDone`, `GoalDone` and Epithets' `EpithetEarned` into the
 | Units `UnitJoined`, `UnitLeft` | joined, captured, left, sold, escaped | if important | | |
 | Units `StandingChanged` | became a thrall, won over | if important | MADE THRALL | |
 | Units `Wounded`, `Healed` | yes | a wound from 2★ up | wounds | wounds |
-| Units `SkillLevelRose`, `LevelRose`, `StarChanged`, `SkillAdded` | a new star | | new levels, skill rises | XP |
-| Work: work done, goods made | | | the strip of buildings | work |
-| Fort `BuildingBuilt`, a new tier | | yes | | |
-| Relations | all but a new friend or rival (3484) | good and best friends, sworn enemies, love, weddings, break-ups | | |
-| Trade | sold | side quest done | side quests, captives, gold | loan gold |
-| Finds: something rare came | yes | if important | | |
+| Units `SkillLevelRose`, `LevelRose`, `StarChanged`, `SkillAdded` | a new star | | new levels, skill rises | |
+| Units `XpGained` | | | | XP |
+| Work `Worked`, `Made` | | | the strip of buildings | work |
+| Fort `BuildingBuilt`, `TierRaised` | | yes | | |
+| Relations `StatusChanged`, `FellInLove`, `MadeUp`, `GotEngaged`, `GotMarried`, `InTrouble`, `BrokeUp`, `Divorced`, `KinFound`, `KinInChains` | all but a new friend or rival (3484) | good and best friends, sworn enemies, love, weddings, break-ups | | |
+| Trade `GoodsDelivered`, `LoanWorked`, `CaptiveHandedOver`, `CaptiveSold`, `RelicHandedOver` | sold | side quest done | side quests, captives, gold | loan gold |
+| Finds `RareFound` | yes | if important | | |
 | Epithets `EpithetEarned` | yes | only when not the first (3305) | | |
 | Prestige `RungReached`, `TierLost`, `TierRegained` | | the two last | next prize | |
-| Events: an event came | yes | it is the front | | |
-| Stock, Needs | | | gold by source, Morale, goods running out | |
+| Events `EventCame` | yes | it is the front | | |
+| Factions `WorkStopped`, `WorkBack`, `InDebtAgain`, `DebtSettled`; `GiftCame`, `UnitCame` without an event | | yes (Factions rules 25 to 27) | | |
+| Events `RaidWarned` | | yes, in the raid's last week (1711) | | |
+| Training `LessonGiven`, `LessonFinished` | | | learned | |
+| Stock `Spoiled`, `RanOut`, `FellInDebt`; Needs `SpiritsSet`, `NeedShort`, `NeedMissed`, `WentHungry`, `WarnedOfLeaving`, `LeftHungry`, `FirstServed`, `WagesPaid` | | | gold by source, Morale, goods running out | |
 
 ## 6. Numbers others may raise
 
@@ -100,7 +105,7 @@ None.
 | `Awards(year)` | Part 10 |
 | `GoalsNow` | Unlocked, followed, each step done or not. A step is a **condition**; one that can be seen as things stand is worked out, one that is a deed is in `Steps` |
 | `Graph` | the last ten rows of `Weeks` (2157) |
-| `RunningOut` | From Week's forecast and Stock: goods empty within 3 weeks (`P.food.lowWeeks`), and why |
+| `RunningOut` | Goods empty within 3 weeks (`P.food.lowWeeks`) at the rate of the week that ended, from Stock's `Book`, and why |
 | `ComingUp` | the next five weeks: what is known already: a season, a lesson's end, a request's last week, a raid's, a wedding |
 
 ## 8. In the week
@@ -108,7 +113,7 @@ None.
 | Step | What | Must come before it | Dice |
 |---|---|---|---|
 | `CloseWeek` | `Weeks` row, year's sums, who comments the report | everything of the old week | yes: who speaks |
-| `Print` | front, small news, comments; in the year's first week the special edition | the new week's event, quests and requests | yes: which telling, which filler |
+| `Print` | front, small news, comments; in the year's first week (`FirstWeekOfYear`) the special edition | the new week's event, quests and requests | yes: which telling, which filler |
 | `OpenAGoal` | the first waiting card opens, if any; it joins the five if there is room | | no |
 
 None of them is a home step.
@@ -126,7 +131,7 @@ None of them is a home step.
 | Goals | id, name, one plain line, family, opened by which goals or moment, opens its card when, in order or not, hard or not, steps (text, explanation, **condition**, where its button leads), picture | E-0696 `paths.py` (51 goals, 171 steps), E-0701 `mock/play/go.js` for the buttons |
 | Decorations | which goal or achievement gives it | assets `v6/decorations/decorations.json`, field `from`: 157 |
 
-*(Claude's)* **The steps' conditions need these words from the modules:** a quest won (difficulty, for whom, with which items, nobody hurt, a raid, a runaway); a check passed; a building, tier, upgrade, toggle, gold level or tile bought; somebody assigned to a room of a kind; efficiency reached; a need served or a good switched off; a level reached by a merc or thrall; manpower; a favour, a gift; a thing opened, given, sold, combined. Each is a condition its own module adds; none is written here.
+*(Claude's)* **The steps' conditions need these words from the modules:** a quest won (difficulty, for whom, with which items, nobody hurt, a raid, a runaway); a check passed; a building, tier, upgrade, toggle, gold level or tile bought; somebody assigned to a room of a kind; efficiency reached; a need served or a good switched off; a level reached by a merc or thrall; manpower; a favour, a gift; a thing opened, given, sold, combined. What can be seen as things stand is a word of its module (`SquadIsPlanned`, `BuildingStands`, `UpgradeIsBought`, `WishIsSet`, `ToggleIsOn`, `WorksIn`, `EffectivenessAtLeast`, `ManpowerAtLeast`, `NeedIsServed`, `GoodIsOff`, `LevelAtLeast`, `TierAtLeast`, `OwnBonusAtLeast`); a deed is Core's `Told` with the fact and its fields. The 171 steps need these: `QuestEnded`, `CheckDone`, `FightEnded`; `PlaceOpened`, `RoomAdded`, `BuildingBuilt`, `BuildingMoved`, `TierRaised`, `UpgradeBought`, `GoldLevelRaised`, `TilesBought`, `AutoBought`; `JobGiven`, `TilePainted`, `Made`, `Treated`; `ItemUsed`; `RelicGained`, `RelicGiven`, `RelicChanged`, `RelicsCombined`; `Opened`, `ChestOpened`, `UnitHired`, `UnitCaptured`; `LessonGiven`, `CaptiveTrained`, `ThrallMade`; `GoodsBought` and the side quests' facts; `StepReached`, `GiftCame`, `UnitCame`, `BlueprintCame`; `UnitCaughtAgain`. None is written here.
 
 ## 10. Rules and tests
 
@@ -190,11 +195,11 @@ None of them is a home step.
 
 ## 12. Doesn't fit yet
 
-- **What stays across games is outside the state.** The steps already done and the decorations already won must be in the state, or the same commands would give another game. *Smallest mend:* the command that starts a company carries them ([NewGame.md](NewGame.md)); from then on the game only tells facts, and the session adds them to the Profile. A goal finished in another company meanwhile isn't noticed here.
-- **The Journal is not a view of the game** but of the Profile: collections of all games, "new" marks, points, achievements. *Smallest mend:* it has no command and no module; `CollectionGrew` (Prestige) and the like are facts the session writes down, and the Journal's screen reads the Profile. Only one thing comes from the game: which chapters are open, by the buildings that stand.
-- **Prestige counts "ever met in this game", the Profile "ever met".** Two counts, never one (FT-149); both hear the same facts.
+- **A goal's step may ask for "enough food before the winter".** No source says how much is enough. To be set with the goal's text.
 - **The week's tiny story of one worker (1461)** gives a mood, so it isn't Records'. If it stays, it belongs to Events. See part 13.
+
+**What stays across games is outside the state.** The steps already done and the decorations already won come in with the command that starts a company ([NewGame.md](NewGame.md)); from then on the game only tells facts, and the session adds them to the Profile. A goal finished in another company meanwhile isn't noticed here. **The Journal is a view of the Profile,** not of the game: collections of all games, "new" marks, points, achievements. Only which chapters are open comes from the game, by the buildings that stand. Prestige counts "ever met in this game", the Profile "ever met": two counts, never one (FT-149).
 
 ## 13. Questions for the designer
 
-1. **Does the week's tiny story stay?** In v5 one worker a week "found a quicker way to work" or "hurt a thumb", and has 1 Morale more or less next week. v6's report and paper have no place for it. *Proposed:* it goes; the thousands of events do this better.
+None. *(The week's tiny story goes: "i think just remove … nobody seems to read those", 1889.)*

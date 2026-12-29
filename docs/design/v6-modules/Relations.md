@@ -2,6 +2,8 @@
 
 Who feels what for whom, who is family, and the moods that come of it.
 
+Uses: Core, Calendar, Units, Work, Needs.
+
 **Sources:** v5 `engine/relations/index.ts`, `kin.ts`, `moodlets.ts`, numbers in `params.ts` `P.relations` and `P.moodlets`; D-1103 points 431 to 450, 491, 492, 1426, 1536; [v6-rules.md](../v6-rules.md); [events.md](../events.md). "(n)" is a point of D-1103. *(Claude's)* marks what I settled for the builder.
 
 ## 1. In one sentence
@@ -50,15 +52,15 @@ None. The player steers it by whom they put together: on a quest or in a buildin
 
 | Call | Gives or does | Asked by |
 |---|---|---|
-| `Week(change)` | The weekly step, part 8 | Week |
+| `PeopleMeet(change)` | The weekly step, part 8 | Week |
 | `Between(a, b)` | Status, romance, opinion, chemistry with its reasons, family word, last meeting | Views, Events, Quests |
 | `Phrase(a, b)` | One short phrase ("father of Bera, good friend"), part 10 | Views, the AI's letters |
 | `Of(unit)` | The list for the unit's page, strongest first | Views |
 | `Partner(unit)` | Their lover, fiancé(e) or spouse in the company | Events |
 | `HasFriendAmong(unit, others)`, `HasRivalAmong(unit, others)` | yes or no | Quests, for a squad that is only being tried |
-| `Meet(change, a, b, good, where)` | One meeting, from outside: an event's | Events |
-| `Condition`: "a and b are friends / rivals / a couple / family" | true or false | Events and other content |
-| `Effect`: "a and b have a good / bad meeting" | calls `Meet` | Events and other content |
+| `BecomeTied(change, a, b, friends / rivals / lovers)` | What an event says of two people; how: part 13 | Events |
+| Condition `AreTied` (friends, best friends, rivals, sworn enemies, lovers, engaged, married, exes, siblings, parent and child) | true or false; finds the pairs | Events |
+| Effect `BecomeTied` | the call above | Events |
 
 ## 5. Facts
 
@@ -78,6 +80,7 @@ None. The player steers it by whom they put together: on a quest or in a buildin
 
 | Fact of | Does |
 |---|---|
+| Units `UnitJoined` (from "the start": the first three) | Sets the first statuses, silently. No kin |
 | Units `UnitJoined` (a merc hired) | Rolls kin, then sets the first statuses, silently |
 | Units `UnitJoined` (a captive kept) | Rolls kin only. A captive has no pairs |
 | Units `StandingChanged` (captive to merc) | Sets the first statuses |
@@ -92,12 +95,12 @@ None of its own. Relations **gives** two bonuses (442, slight on purpose; `P.rel
 | To | With a friend or their partner there | With a rival there |
 |---|---|---|
 | Damage on a quest | +1% | +3% |
-| Effectiveness of the worker in a building | +1% | +3% |
+| The work of who works with them in a building (Work's `UnitWork`) | +1% | +3% |
 
 Each kind counts once, however many friends are there. Both together make +4%.
 
 - **At work** Relations gives the bonus to the worker (`Whom` = that unit), reading the seats in Work.
-- **On a quest** Quests asks `HasFriendAmong` and `HasRivalAmong` for the squad it is trying and hands the result to the fight. See part 12 for why not as a bonus.
+- **On a quest** Quests asks `HasFriendAmong` and `HasRivalAmong` for the squad it is trying and hands the result to the fight as data (`SquadFactors`). It is no bonus, since the success chance tries squads nobody has picked.
 
 ## 7. Worked out
 
@@ -111,7 +114,7 @@ Each kind counts once, however many friends are there. Both together make +4%.
 
 ## 8. In the week
 
-One step, after hunger and before Morale is set. **It throws dice, so the forecast leaves it out.** In this order:
+One step, `PeopleMeet`, after hunger and before Morale is set. **It throws dice, so the forecast leaves it out.** In this order:
 
 1. Meetings older than 24 weeks go.
 2. **The quest's squad:** each two of them meet once, whatever the quest (437). Work's `Duty` says who was on it.
@@ -228,7 +231,7 @@ A status is lost only 10 beyond its threshold; then the highest one below it tha
 |---|---|---|---|
 | With a friend | 2 | 1 | Somebody on their quest or in their building is a friend or partner |
 | Beside a rival | fixed −1 Morale | 1 | The same with a rival (516) |
-| My love | opinion ÷ 10, at most ±10 | while it lasts | Has a partner here |
+| My love | opinion ÷ 10, at most ±10 | 1, given anew each week | Has a partner here |
 | Fell in love | 10 | 6 | Both |
 | Got married | 20 | 24 | Both |
 | At the wedding | 3 | 4 | All other mercs |
@@ -260,9 +263,9 @@ Thralls have them too; for them they count as Terror (1536). A mood of a kind re
 
 ## 12. Doesn't fit yet
 
-- **The damage bonus on a quest can't be a plain `Bonus`.** It hangs on who else is in the squad, and the success chance tries squads that nobody has picked; there is no `Duty` for them. *Smallest mend:* Quests asks Relations (it may) and adds the line itself. The number's "why" list then has one line that Quests wrote.
-- **The names of relatives outside** come from Units (`DealName`), so that no name is ever used twice. Nothing to mend; the call stands on Units' page.
+- **"They become friends"** (203 events, `BecomeTied`). A status is worked out from the opinion, and the opinion from meetings, so nothing here can make two people friends at a stroke. See the question.
 
 ## 13. Questions for the designer
 
-None.
+1. **An event says two people become friends, rivals or lovers. For how long?** *Proposed:* at once, and then like everybody else: the event counts as as many good (or bad) meetings as are still missing to the first step, friend (+20) or rival (−20), and these fade over 24 weeks. Lovers become a couple on the spot, with the opinion that goes with it.
+2. **Can one feel more than the other?** v5 keeps one number for two people, so both always feel the same. In RimWorld, the model for the list of who likes whom (3845), each has their own. *Proposed:* one number, as now: simpler, and friends, rivals and lovers are always mutual.

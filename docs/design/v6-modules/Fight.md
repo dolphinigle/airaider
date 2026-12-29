@@ -2,6 +2,8 @@
 
 One battle between a squad of up to three and up to three foes.
 
+Uses: Core, Units, Items.
+
 **Sources:** v5 `engine/fight/sim.ts`, `index.ts`, `foes.ts`, `edge.ts`, `steps.ts`, `abilities.ts`; numbers in `params.ts` `P.fight`, `P.foes`, `P.items`; [combat.md](../combat.md), [damage-types.md](../damage-types.md), [enemy-types.md](../enemy-types.md), [v6-build.md](../v6-build.md) section 5; [v6-rules.md](../v6-rules.md). "(n)" is a point of D-1103, "R99" a rule of [balance.md](../balance.md). *(Claude's)* marks what I settled for the builder. All examples are worked out by hand from v5's code, not run.
 
 ## 1. In one sentence
@@ -30,7 +32,7 @@ What goes in and out is plain data:
 
 **`Foe`** (kept by Quests from the day the card is dealt): kind, archetype, version (normal, elite, boss), ability, mods, starred mods with their stars, max HP and hit, timer in milliseconds, name, which of its drawn versions, what share of damage it takes (Resistant).
 
-**`Bout`** (the frame): the fighters in order, the foes in order, the difficulty, the counter mod and elite mod or none, the squad's damage factor and the foes' HP factor (from Quests), what has been spent already this quest, and how luck is taken (part 10, rule 40).
+**`Bout`** (the frame): the fighters in order, the foes in order, the difficulty, the counter mod and elite mod or none, each fighter's damage factors with their reasons (Quests' `SquadFactors`: friend, rival, squad leader, the odd quest's answer, a Strengthen or Weaken before it) and the foes' HP factor (Quests' `FoeHp`), what has been spent already this quest, and how luck is taken (part 10, rule 40).
 
 **`Record`** (out): won, wiped out or stalled; length; the list of blows; each fighter's HP, down or not, item spent; damage dealt, taken and healed by each. The screens play it, the report and the epithets read it. It is a fact, so the state keeps none of it beyond what Quests writes down.
 
@@ -42,7 +44,7 @@ None. The player picks squad, order and items before; that belongs to Quests.
 
 | Call | Does | Asked by |
 |---|---|---|
-| `Fighter(unit, item, hp)` | Builds one fighter from Units and Items | Quests, Views |
+| `Fighter(unit, item, hp)` | Builds one fighter from Units and Items. It looks at no `Duty` and no picked squad, so it serves a squad that is only being tried | Quests, Views |
 | `DealFoes(dice, kind, level, difficulty, place in the quest)` | A fight's foes, by rules 26 to 34 | Quests, when it deals a card |
 | `Run(bout)` → `Record` | The battle | Quests |
 | `Average(bout, foe strength)` → won or not, HP left | The same battle without luck, for the success chance | Quests |
@@ -74,13 +76,13 @@ The moments v5 picks out for the player (a sweep, a save, a last blow, somebody 
 
 | `Stat` | Basis | Limits | Who raises it today |
 |---|---|---|---|
-| `Damage` (whom: unit) | rule 3 | none | relic Damage; Tall +5%, Short −5% (`P.fight.traits`); Whetstone +15%; an event's word on the squad (Quests hands it in) |
+| `Damage` (whom: unit) | rule 3 | none | relic Damage, relic Prodigy fighter (only who has no fighting skill); Tall +5%, Short −5% (`P.fight.traits`); Whetstone +15% |
 | `Cooldown` (whom: unit) | rule 4 | none | Tall +5% |
 | `Crit` (whom: unit) | 5% (`P.fight.critChance`) | 0 to 100% | Sharp-eyed +5%, Keen +10% |
 
-Max HP is a `Stat` of Units (50 a WP, Constitution +1% a point from 10); a Padded jack adds 15% to it for the quest.
+Max HP is a `Stat` of Units, `Hp` (50 a WP, Constitution +1% a point from 10); a Padded jack adds 15% to it for the quest.
 
-*(Claude's)* **Multiplied in one after another, not summed as a `Stat`:** ability and mods, front or back place, no fighting skill, the odd quest's answer, the friend and rival bonus. v5 multiplies all of them, and the balance rests on it. Relic Damage and Tall also multiply each other in v5: with +20% and +5% v5 has ×1.26, a `Stat` ×1.25. Small enough to let go; said here so nobody hunts for it.
+*(Claude's)* **Multiplied in one after another, not summed as a `Stat`:** ability and mods, front or back place, no fighting skill, and what Quests hands in (the odd quest's answer, friend, rival, squad leader). v5 multiplies all of them, and the balance rests on it. Relic Damage and Tall also multiply each other in v5: with +20% and +5% v5 has ×1.26, a `Stat` ×1.25. Small enough to let go; said here so nobody hunts for it.
 
 ## 7. Worked out
 
@@ -92,7 +94,7 @@ Max HP is a `Stat` of Units (50 a WP, Constitution +1% a point from 10); a Padde
 
 ## 8. In the week
 
-No step of its own. Quests runs it inside its walk (Week, step 2). **Dice:** purpose `fight`, subject the quest, the room and the fighter or foe. Two throws only: the first moment of each foe, and a critical hit for each act of whoever has a chance of one. Subject and count make the dice, so one more act of Ann's never changes Bera's luck.
+No step of its own. Quests runs it inside its walk (`RoomPlayed`). **Dice:** purpose `fight`, subject the quest, the room and the fighter or foe. Two throws only: the first moment of each foe, and a critical hit for each act of whoever has a chance of one. For the success chance Quests hands in test dice instead. Subject and count make the dice, so one more act of Ann's never changes Bera's luck.
 
 ## 9. Content
 
@@ -223,9 +225,6 @@ The item that answers also gives the squad × 1.8225 damage. (`t4Gain`) Only its
 
 ## 12. Doesn't fit yet
 
-- **The friend and rival bonus and an event's word on the squad** are above Fight. *Mend:* they come in the `Bout` as one factor from Quests. Fight adds the line to its list of reasons, but doesn't know where it came from.
-- **A relic's Damage** is above Fight too. As a `Bonus` on `Damage` it fits.
-- **`Fighter` for a squad only being tried** must not look at a duty or the picked squad; everything it needs is handed in.
 - **The balance's numbers for foes** suppose items by difficulty and relics by level (`P.foes.eLevels`). They are plain content. When the balancer changes an item or relic, these must follow; a test should hold the two together.
 
 ## 13. Questions for the designer

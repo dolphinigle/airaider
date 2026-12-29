@@ -2,6 +2,8 @@
 
 *On paper, before any code (E-0752). What a page holds: [README.md](README.md). Where a line and [v6-rules.md](../v6-rules.md) disagree, the rules win. "v5 `x`" means a file in `v5/src/engine`; "`P.x`" a key in its `params.ts`. A bare number is a point of D-1103. Amounts are written in plain units here and stored in hundredths.*
 
+Uses: Core, Calendar, Stock, Units, Fort, Work, Finds, Quests.
+
 ## 1. In one sentence
 
 Nine peoples around the fort like us or don't: their favour brings quests, requests, gifts, units and blueprints, their wars bring work, and the map says where they and the fort lie.
@@ -29,8 +31,8 @@ Nine peoples around the fort like us or don't: their favour brings quests, reque
 |---|---|
 | sets an Embassy tile to a faction, how far to make it, who works there | Work (favour is what the tile makes) |
 | takes a faction's quest, fills its request | Quests, Trade |
-| buys a T5 upgrade | Fort. Factions forbids it: "The blueprint is missing" |
-| ticks a people on the Inn's or the Captive Market's notice | the module that owns the notice. Factions forbids it: "Their blueprint is missing" |
+| buys a T5 upgrade | Fort (`BuyUpgrade`). Factions forbids it: "The blueprint is missing" |
+| ticks a people on the Inn's or the Captive Market's notice | Finds (`SetWish`). Factions forbids it: "Their blueprint is missing" |
 
 Picking the fort's place belongs to NewGame; it calls `Settle`, which refuses a place in a city or at sea.
 
@@ -38,16 +40,21 @@ Picking the fort's place belongs to NewGame; it calls `Settle`, which refuses a 
 
 | Call | Does | Who asks |
 |---|---|---|
-| `Settle(place)` | sets the home. Once | NewGame |
+| `Settle(place)` | sets the home, and names the leaders and envoys (Units' `DealName`). Once | NewGame |
 | `AddFavour(faction, amount, why)` | adds or takes favour. Does nothing before the Embassy stands | Events, own steps |
 | `RollDeal(slot, places, kinds)` → a deal or none | "does a faction bring this?": section 10, rules 14 to 17 | own step for quests; Trade for requests |
 | `OpeningDeals(slot, kinds)` | the works a conflict brings for sure in its first week | the same |
 | `Stamp(deal, id, value, isQuest)` | writes the row in `Deals`: envoy, answer, favour to pay | the same |
 | `Pay(id)` | pays a deal's favour. Once | Trade; own ear for a won quest |
-| `Give(first)` | hands out the reward that waits, or marks "may raid us", or guarantees their quest this week | Events |
-| `Begin(relation)`, `End(relation)` | the war starts, is over | Events |
-| `Pull(faction, worth, difficulty, level, isDeal)` | a loot pull from the faction's own table | own gifts, Trade |
+| `GiveFirst(faction, kind)` | hands out the reward that waits, or marks "may raid us", or guarantees their quest this week | Events |
+| `BeginRelation(relation)`, `EndRelation(relation)` | the war starts, is over | Events |
+| `Pull(faction, worth, difficulty, level, isDeal)` | a loot pull from the faction's own table | own gifts, Trade. It hands Finds' `Pull` the rows, weights and gold chance |
 | `RollAnswer(faction)` | the skill or people an odd quest asks for | Events, for collectors |
+| `FavourDecays`, `LanesFill`, `RelationsMove`, `StandingChecked`, `QuestsWished` (change) | part 8 | Week |
+
+**Effects** for the shared language: `AddFavour`, `GiveFirst`, `BeginRelation`, `EndRelation`.
+
+**Conditions:** `LandIs` (the fort's land kind), `CountryIs` (whose country it stands in), `LikesUs` (how a faction feels about us; its steps: part 13), `MayCollect` (a debt that brings collectors), `InRelation` (`f` and `g`, which shape), `RelationIsBrewing`, `SendsFirstEnvoy` (the faction of the people that most mercs are of).
 
 ## 5. Facts
 
@@ -61,16 +68,17 @@ Picking the fort's place belongs to NewGame; it calls `Settle`, which refuses a 
 | `InDebtAgain`, `DebtSettled` | favour fell to −10 or below again, is above it again |
 | `RelationBrews`, `RelationDue`, `RelationOver`, `RelationBegan`, `RelationEnded` | the relation, the winner |
 
-**Hears from below:** `BuildingBuilt` (the Embassy: factions open), `QuestWon` (pays the deal), `QuestGone` (drops the row), `WeekBegan`.
+**Hears from below:** `BuildingBuilt` (the Embassy: factions open), `QuestWon` (pays the deal), `QuestGone` (drops the row). Everything else happens in its steps.
 
 ## 6. Numbers others may raise
 
 | `Stat` | Basis | Limits | Who raises it today |
 |---|---|---|---|
-| `FavourMade` | is Work's ordinary output of an Embassy tile: 2 favour a WP | none | the building's Effectiveness, as at any workshop |
 | `DealOdds` (whom: quests, requests) | rule 14 | 0 to 100% | nobody; a relation adds its own chance beside it |
 
-**What Factions raises in others:** the land's bonus and malus are two rows on Work's output, whom = the building (rule 2).
+The favour an Embassy tile makes is Work's ordinary output (2 favour a WP), raised by that building's Effectiveness as at any workshop.
+
+**What Factions raises in others:** the land's bonus and malus are two rows on Work's `GoodsMade`, whom = the building (rule 2).
 
 ## 7. Worked out
 
@@ -93,7 +101,7 @@ Picking the fort's place belongs to NewGame; it calls `Settle`, which refuses a 
 | `LanesFill` | rules 7 to 12 | `FavourDecays` | yes, when a reward is started or given |
 | `RelationsMove` | those whose last week this was are over; the due ones are told; a new one may brew | `LanesFill` | yes |
 | `StandingChecked` | new steps, 10, −10 | all of the above | no |
-| `QuestsWished` (next week, before Quests deals its board) | asks `RollDeal` for each card to be dealt and hands Quests a wish for it | Events has opened the week | yes |
+| `QuestsWished` (next week, before Quests deals its board) | asks Quests which cards will be dealt (`CardsToDeal`), `RollDeal` for each, and hands Quests a wish for it (`Wish`): leaned skills, enemies wanted or not, own loot table, pay × 1.2, the odd rule, all as plain data | Events has opened the week | yes |
 
 ## 9. Content
 
@@ -166,10 +174,10 @@ Every worked example is worked out by hand from v5's code and numbers.
 | Trade | Trade war | Trade alliance | requests for goods, for a relic |
 | Intelligence | Cold war | Spy alliance | loans, captives bought |
 
-16. **In a conflict's first week one of its works comes for sure.** If the Contracts Office can't bring it (not built, or not that kind), it comes as one more quest card of the week's first difficulty. (1333, 1444)
+16. **In a conflict's first week one of its works comes for sure.** If the Contracts Office can't bring it (not built, or not that kind), it comes as one more quest card of the week's first difficulty (Quests' `AddCard`), at the level of the week's quests (`WorldLevel`). (1333, 1444)
 17. **The first board with an Embassy has a faction's quest for sure;** from one that brings work, else from the one that likes us most. **So has the week of a faction's `quests` event.** (1410, 1657) One card can be both.
 18. **A faction's quest leans to its people:** the skills its checks ask for weigh 5 times as much, its loot comes from its own table. **Fought against:** in a War the other side's people; else never its own. (402, 429, D-1219; v5 `quest/board.ts:432`)
-19. **30% of faction quests are odd:** the whole squad does 0.6 of its damage, and whoever has the answer much more: 5 times for a skill, 4 times for a people. The answer is one of the 17 skills that don't fight, or the faction's own people; its favourites weigh 5. Pays 20% more; each check asks for that skill with 75%. (402, 1117, 1122, 1521, 1588) *Test:* the right skill: 0.6 × 5 = 3.0 times. **These two numbers must come down** when a merc without a fighting skill loses a third instead of half (3334): to be set at the balancing.
+19. **30% of faction quests are odd:** the whole squad does 0.6 of its damage, and whoever has the answer much more: 3.75 times for a skill (it was 5; brought down as the rule asks, 3334, [balancer-todo.md](../../balancer-todo.md)), 4 times for a people. The answer is one of the 17 skills that don't fight, or the faction's own people; its favourites weigh 5. Pays 20% more; each check asks for that skill with 75%. (402, 1117, 1122, 1521, 1588) *Test:* a merc without a fighting skill who has the right skill: 0.6 × 3.75 × ⅔ = 1.5 times.
 20. **A won faction quest pays favour on top:** 10% of its worth in gold, 30% if odd; a request 10% of its bonus. A point is 5 gold. Rounded to a tenth. In a conflict 1.5 times that, and the same 1.0 times off the other side; in an alliance half of it to each of the two. (402, 489) *Test:* a quest worth 400 gold: 40 gold = 8.0 favour. Odd: 24.0. In a War: +12.0 and −8.0. **A lost one pays nothing and costs nothing.** (v5 `quest/run.ts:353`)
 21. **The envoy is a man or a woman, at even odds** *(even odds: Claude's)*, settled when the card is dealt. Two for each faction; either may come. (3495) They speak when the quest starts and one merc answers (3712): Quests plays it, from this row.
 
@@ -198,12 +206,8 @@ Every worked example is worked out by hand from v5's code and numbers.
 
 ## 12. Doesn't fit yet
 
-1. **Quests is below Factions, but its cards are made with a faction's wishes.** Mend: Quests has `CardsToDeal(week)` and takes a **wish** for a card, all plain data: leaned skills, wanted or unwanted enemy kinds, own loot table, pay times 1.2, the odd rule. Quests never knows the word faction. The odd rule is two rows of bonus in Fight.
-2. **Finds must take a loot table from above** (rows, weights, gold chance, "a unit of these peoples"), and an extra row that pays an amount in Stock (favour).
-3. **The blueprint for a people** is asked for by the notice, which stands below. Mend: a reason against, by `Forbid`; nothing new.
-4. **The level of quests** (rule 16's extra card) comes from Prestige, which is above: see [Prestige.md](Prestige.md) section 12.
-5. **The 342 stories of the Prestige tiers know the fort's country by a compass ninth** (`NW`, `NO` ...). Each ninth names one faction (NW Wolfkin, NO Jarldom, NE Elves, WE Kingdom, CE Dragons, EA Empire, SW Orcs, SO Isles, SE Bazaar), so the check of the content turns it into the country. Nothing else needs the ninth.
+**The 342 stories of the Prestige tiers know the fort's country by a compass ninth** (`NW`, `NO` ...). Each ninth names one faction (NW Wolfkin, NO Jarldom, NE Elves, WE Kingdom, CE Dragons, EA Empire, SW Orcs, SO Isles, SE Bazaar), so the check of the content turns it into the country. Nothing else needs the ninth.
 
 ## 13. Questions for the designer
 
-1. **What should "friendly", "trusts us" and "honours us" mean in favour?** 90 events ask for it and no number is written. Proposed, after the words of the first-time events: hates us at −10 or below; cold from −10 to 10; friendly from 10; trusts us from 80; honours us from 640.
+1. **What should "hates us", "cold", "friendly", "trusts us" and "honours us" mean in favour?** 90 events ask for it and no number is written. Proposed, after the notes the events were written by: hates us at −10 or below; cold below 0; friendly from 10; trusts us from 80; honours us from 1,000.

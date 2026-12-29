@@ -28,17 +28,18 @@ A mercenary, a captive and a thrall are **one kind** with a `Standing`. Their jo
 | `Look` | key of a look in the cast, or number of a drawn one | kept for good (D-0911) |
 | `Voice` | key of a voice set, or number of a made one | |
 | `Joined` | week | |
+| `LevelRoseIn` | the week their level last rose | events ask for it (`JustLevelledUp`) |
 | `From` | a `Line`: where they come from | 2685 |
 
 **Table `Skill`,** by unit and skill: `Star` (in half stars, 2 to 10), `Level` (whole), `Xp` (hundredths, towards the next level).
 
 **Table `Injury`:** unit, kind (arm, leg, head, face, chest), star in half stars, which of its four names, the week. Its number gives the age.
 
-**Table `Attack`,** by unit: skill, star it was dealt at, style, element, move, mods, passive, weapon's name, attack's name, improvised or not. One a person; captives have none until they are won over or enthralled.
+**Table `Attack`,** by unit: skill, star it was dealt at, style, element, move, mods, passive, weapon's name, attack's name, improvised or not. One a person; captives have none until they are won over or enthralled: dealt then, by `ChangeStanding`, as an `Unseen` part of the step.
 
 **Table `Words`,** by unit: biography, a few words on who they are, way of speaking, own instructions for pictures, the 17 look lines and four faces, 14 poses, three colours, and the lines for each moment. Each entry carries **who wrote it:** `Written` (ours), `AI`, `Player`. *The player's own are never overwritten.*
 
-**Table `Supported`,** by unit: the level their Morale or Terror carries now, and the one it will carry next week. Needs writes it by a call (part 12). No row, no limit: captives have none.
+**Table `Supported`,** by unit: `Now`, the level their Morale or Terror carries, and `Next`, the one it will carry after this week. Needs, which stands above, writes both through `SetSupported`; Units only reads them for skills, HP and XP. No row, no limit: captives have none.
 
 **Table `Leaving`:** unit, way (dismissed, let go). Taken back until End week.
 
@@ -54,8 +55,8 @@ All are free. All but `Dismiss` and `LetGo` happen at once.
 
 | Command | Refused when | Taking back |
 |---|---|---|
-| `Dismiss` a merc or thrall | it is the avatar (904); already leaving. Work, Quests and Trade may `Forbid` it | until End week (2197) |
-| `LetGo` a captive | not a captive; already leaving; Trade has set them aside for a buyer | until End week |
+| `Dismiss` a merc or thrall | it is the avatar (904); already leaving. Trade forbids it while they are lent out | until End week (2197) |
+| `LetGo` a captive | not a captive; already leaving; on the run. Trade forbids it while they are set aside for a buyer | until End week |
 | `Stay` | not leaving | |
 | `Rename` | empty; over 24 letters | rename again |
 | `SetTitle`, `SetBody`, `SetHeight`, `SetBackgroundShown` | captive; over its length | set again |
@@ -64,7 +65,7 @@ All are free. All but `Dismiss` and `LetGo` happen at once.
 | `SetWords` | captive; over its length | set again; clear gives the written ones back |
 | `SetVoice` | captive | set again |
 | `KeepLook`, `DropLook` | no drawn look waits | no: the old picture stays only if it was the cast's |
-| `AskLook`, `AskSplash`, `AskSheet`, `AskVoice` | captive; one is already running for them; `AskSheet`: no kept splash. *Credit and connection are the session's to check* | `Drop` in Asks |
+| `AskLook`, `AskPose`, `AskSplash`, `AskSheet`, `AskVoice` | captive; one is already running for them; `AskSheet`: no kept splash. *Credit and connection are the session's to check* | `Drop` in Asks |
 | `SetOrientations` | | set again |
 
 - Lengths: biography 1,200, instructions 1,200, a look line 600, splash pose 1,200, way of speaking 200, background and shown-as 40, weapon or attack name 32, a line 200, four lines a moment (D-1216; concept-art.md "Character").
@@ -78,24 +79,27 @@ All are free. All but `Dismiss` and `LetGo` happen at once.
 
 | Call | Who asks | What |
 |---|---|---|
-| `Make(change, order, dice)` | Finds, NewGame, Quests, Events | a new person, `Unmet`, from an order: standing, star promises, leans, race, gender, family |
+| `Make(change, order, dice)` | Finds, NewGame | a new person, `Unmet`, from an order: standing, star promises, leans, race, gender, family |
 | `MakeFrom(change, list)` | NewGame | one built from points |
-| `Join(change, unit, standing)` | Finds, Trade, Events, NewGame | met and taken in |
+| `Join(change, unit, standing)` | Finds, NewGame | met and taken in |
 | `ChangeStanding(change, unit, standing)` | Captives | captive to thrall or merc, thrall to captive |
-| `Leave(change, unit, cause)` | Needs (hunger, thirst), Captives (sold), Events (escaped), Finds (sent away) | gone at once |
+| `Leave(change, unit, cause)` | Needs (hunger, thirst), Trade (sold, handed over), Events (escaped), Finds (turned away) | gone at once. For somebody still `Unmet` the row just goes: no `UnitLeft`, as they never were one of us |
 | `GiveXp(change, unit, skill, xp, source)` | Work, Training, Quests, Items, Events, Trade (loans) | part 10 |
-| `Wound(change, unit, injury)` | Quests, Events | one injury |
-| `Heal(change, injury)` | Work (Infirmary), Items, Events | whole, or some stars less |
+| `Wound(change, unit, injury)` | Quests | one injury |
+| `Heal(change, injury)` | Work (Infirmary), Items | whole, or some stars less |
 | `SetSupported(change, unit, now, next)` | Needs | |
-| `RaiseStar`, `LowerStar`, `AddSkill`, `ForgetSkill`, `MoveAttribute`, `DealAttack` | Items, Events | the owner of the items decides who may |
-| `AddTrait`, `DropTrait` | Events | takes the opposite away first |
+| `LeaversGo(change)`, `TakeOverDrawn(change)` | Week | part 8 |
+| `RaiseStar`, `LowerStar`, `AddSkill`, `ForgetSkill`, `MoveAttribute`, `DealAttack` | Items | the owner of the items decides who may |
+| `AddTrait`, `DropTrait` | `SetHeight` here (Tall, Short); no module above today | takes the opposite away first |
 | `DealName(change, race, gender, family)` | Factions (envoys, leaders), Relations (kin) | from the same used list |
 
-Effects it adds to the shared language: *a wound, a healing, skill experience, a star up, a trait, an attribute up or down, somebody leaves.* Conditions: *has the skill at a star, has the trait, is of a race, gender, background or archetype, is hurt, is a merc or a thrall.*
+**Effects** it adds to the shared language: `Wound`, `Heal`, `GiveXp`, `RaiseStar`, `LowerStar`, `AddSkill`, `ForgetSkill`, `MoveAttribute`, `DealAttack`.
+
+**Conditions:** `StandingIs` (merc, thrall, captive); `HasSkill` (which or any, star, level, how many of them); `HasTrait` (body, personality, mood, mark); `HasBackground`; `HasDisposition`; `IsOfPeople` (race); `HasStars` (a skill of so many stars); `HasMasteredSkill` (at its star's cap); `IsHurt`; `JustLevelledUp`; `LevelAtLeast`; `IsNew` (here under 4 weeks); `HereForWeeks`; `OnlyOneOfTheirPeople`; `PeopleHere` (how many of a standing or a people live here). *(Readings of v5 `events/list/when.ts`.)*
 
 ## 5. Facts
 
-**Tells:** `UnitJoined` (standing, from where; "the start" for the first three), `UnitLeft` (cause), `StandingChanged` (from, to), `LeavingSet`, `LeavingTakenBack`, `SkillLevelRose`, `LevelRose`, `SkillAdded`, `SkillForgotten`, `StarChanged`, `Wounded`, `LaidUp`, `Healed`, `AttackDealt`, `TraitChanged`, `ArchetypesChanged`, `LookChanged`, `Renamed`.
+**Tells:** `UnitJoined` (standing, from where; "the start" for the first three), `UnitLeft` (cause), `StandingChanged` (from, to), `LeavingSet`, `LeavingTakenBack`, `XpGained` (skill, how much, from what), `SkillLevelRose`, `LevelRose`, `SkillAdded`, `SkillForgotten`, `StarChanged`, `Wounded`, `LaidUp`, `Healed`, `AttackDealt`, `TraitChanged`, `ArchetypesChanged`, `LookChanged`, `Renamed`.
 
 **Hears:** Asks `Answered` for the kinds it registered: the recruit's card, the attack's names, the thrall's words, the look, the splash, the sheet, the voice.
 
@@ -109,9 +113,9 @@ Effects it adds to the shared language: *a wound, a healing, skill experience, a
 | `BornAttribute` | the rolled number | none | race (±1), body and personality traits (±1, Very ±2) |
 | `SkillLevel` | the lower of own level and `Supported` | never under 0 | Relics (one skill, all skills), then the shares of part 10 |
 | `Hp` | part 10 | | Relics; class steps; battle items (Fight) |
-| `SkillXp` | the XP a week of work or a quest gives | | none in v5 but the ×4 of part 10; toggles go through Work |
+| `SkillXp` | the XP a week of work or a quest gives | | nobody; the ×4 of part 10 is a rule of its own |
 
-Traits also give bonuses to numbers above Units. They are plain bonus rows on the trait: output (Work), wage and Morale (Needs), quest gold and damage (Quests, Fight).
+Traits also give bonuses to numbers above Units. They are plain bonus rows on the trait: `UnitWork` (Work), `Wage` and `TraitMood` (Needs), `QuestGold` (Quests), `Damage`, `Cooldown` and `Crit` (Fight).
 
 ## 7. Worked out
 
@@ -127,8 +131,8 @@ Traits also give bonuses to numbers above Units. They are plain bonus rows on th
 
 | Step | Before it | Dice |
 |---|---|---|
-| **Those leaving go** (`Leaving` rows, by number) | the week's work, wages and food: they still count this week *(Claude's, from "at End week")* | no |
-| **Drawn and made things land** | | no |
+| **`LeaversGo`:** those leaving go (`Leaving` rows, by number) | the week's work, wages and food: they still count this week *(Claude's, from "at End week")* | no |
+| **`TakeOverDrawn`:** what was drawn and made lands | | no |
 
 Everything else happens when a module above calls. HP is not kept: everybody starts a quest whole (v5 roster/index.ts, HP full at week start).
 
@@ -252,11 +256,9 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 
 ## 12. Doesn't fit yet
 
-- **The level Morale carries is known only by Needs, above Units, but skill, HP and XP hang on it.** *Smallest mend:* the table `Supported`, which Needs writes through `SetSupported` whenever Morale or Terror is set. Needs also writes next week's, for lessons.
 - **A person carries a chosen body and height, and the look shows one.** Dealt apart they contradict each other. *Smallest mend:* the look's row holds body, height and background; see part 13.
 - **Which looks an archetype likes** exists only for v5's 152 and 30. *Mend:* the table is made again for 165 and 34 (content work).
-- **Quarters goods a person asks for** were rolled with the person. They are Needs' matter: Needs rolls them on `UnitJoined`.
 
 ## 13. Questions for the designer
 
-1. **Does a person's body, height and background come from their picture?** The picture already shows a baker with a big belly. *Proposed: yes for body and height always. For the background: among the looks for their main skill, the one whose background fits their skills best; the 10% who fit none stay.*
+None. *(Settled: height is set for each look (D-1212), and everybody drawn has a background (3381). Claude's: the body comes from the look too, since the picture shows it. The background decides among the looks for the main skill: the one that fits their skills best; the 10% who fit none stay, 1628. Where a faction or a request asked for a background, that comes first and the look follows.)*

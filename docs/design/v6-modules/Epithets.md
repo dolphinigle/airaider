@@ -2,6 +2,8 @@
 
 Rare nicknames, each earned by one deed.
 
+Uses: Core, Calendar, Asks, Units, Work, Items, Relics, Training, Captives, Quests, Trade.
+
 **Sources:** [epithets.md](../epithets.md) (the core document: the 106, their deeds, the names); [v6-rules.md](../v6-rules.md); FT-149, FT-150, FT-162. **v5's code (`names/epithets.ts`) is no source here:** v6 replaces all of it (3371). "(n)" is a point of D-1103. *(Claude's)* marks what I settled for the builder.
 
 ## 1. In one sentence
@@ -21,6 +23,7 @@ It notes the deeds people do as they do them, and once a week, when the week end
 | `ItemsOfChange` | items given to them that change who they are | for good |
 | `BestStarOnArrival` | the stars of their best skill when they came | for good |
 | `HealedWounds` | places of 5★ wounds healed since their last quest | the end of their next quest |
+| `FirstKill` | the week they first struck down a foe; no epithet's, but events ask for it | for good |
 
 **Table `Earned`, by unit:** a list of (epithet, week, name). **`Picked`:** the one the player chose, or nothing.
 
@@ -46,7 +49,8 @@ The AI's name comes in as every AI answer does (Asks), not as a command of this 
 | `All(unit)` | All of theirs, with name, deed and week | Views |
 | `KindsEarned` | How many different ones in this game | Prestige (Guild Hall, full at 10) |
 | `FirstOf(epithet)` | Who and when | Views (achievements), Records |
-| `Condition`: "somebody has the epithet x" | true or false | Content |
+| Condition `HasEpithet` (which; the first of its kind) | true or false | Events |
+| Condition `FirstKillJustNow` | `FirstKill` was in the week that ended | Events |
 
 ## 5. Facts
 
@@ -60,12 +64,13 @@ The AI's name comes in as every AI answer does (Asks), not as a command of this 
 
 | Fact of | For |
 |---|---|
-| Quests `QuestEnded` with its whole record (part 12) | nearly all deeds of a moment; `Quests`, `QuestWeeksInARow`, `HealedWounds` |
-| Quests `CheckDone` (unit, skill, chance, passed, prize) | the deeds with a skill check |
+| Quests `QuestEnded` with its summary of each fight | nearly all deeds of a moment; `Quests`, `QuestWeeksInARow`, `HealedWounds`, `FirstKill` |
+| Quests `CheckDone` (unit, skill, chance, passed, difficulty, prize) | the deeds with a skill check |
 | Trade `LoanWorked` | `Loans` |
-| Captives `WonOver` (captive, by whom) | Count to Ten |
+| Captives `CaptiveWonOver` (captive, teacher) | Count to Ten |
 | Items `ItemUsed` (unit, item) | `ItemsOfChange`: the item's row says whether it changes who somebody is |
 | Units `Healed` | `HealedWounds` |
+| Asks `Answered` | the AI's name takes the written one's place |
 | Units `UnitJoined`, `StandingChanged`, `UnitLeft` | the rows |
 
 ## 6. Numbers others may raise
@@ -78,7 +83,7 @@ None. Epithets give no bonus; the Guild Hall reads the count.
 
 ## 8. In the week
 
-**One step, near the end** ([Week.md](Week.md) step 28), after learning, loans, leaving. Those who left this week earn nothing. **Dice:** yes, to pick one of the written names. So the forecast leaves it out.
+**One step, `Check`, near the end** ([Week.md](Week.md)), after learning, loans, leaving. Those who left this week earn nothing. **Dice:** yes, to pick one of the written names. So the forecast leaves it out.
 
 1. For everybody and every epithet they could still have: is the deed done? (From `Done`, or from how they stand now.)
 2. *(Claude's)* **the Show-Off comes last,** and counts what was earned in this same check.
@@ -98,7 +103,7 @@ None. Epithets give no bonus; the Guild Hall reads the count.
 | `For` | mercs, thralls or both |
 | `Once` | yes, or several people |
 | `Deed` | the text the player reads, and "what is also true" for the AI |
-| `When` | a **condition** in the shared language, over the person, their `Deeds`, or a quest's record |
+| `When` | a **condition** in the shared language: over the person (Units' words), a deed (Core's `Told` with the fields of `QuestEnded` or `CheckDone`), what they hold (Relics' `EffectHelpsHolder`), or a count in `Deeds` |
 | `Moment` | yes: tested when the fact comes; no: tested at the check |
 | `NameBy` | which list of written names: by skill (the first 18), or not (the 68 others) |
 | `Group` | the achievements' page: Quests 16, Skills 28, Against their nature 18, Backgrounds 38, Life at the fort 6 |
@@ -162,10 +167,7 @@ All of it: 106 rare deeds in place of 43 simple ones; checked for everybody in o
 
 ## 12. Doesn't fit yet
 
-- **It needs `Asks`,** which its row in the foundations' table doesn't name. *Mend:* add it to "Uses".
-- **It needs a fight's record in detail** (who struck down whom, health before each blow, the order of falls, poison). Fight gives a record of blows, but it holds no state and Epithets doesn't use it. *Mend:* Quests' fact `QuestEnded` carries, for each fight, a small summary: for each person enemies struck down, HP left, fell as which; for the boss the last blow's owner, kind (blow or poison) and the health before it; and for the quest who carried which wounds and which battle items at its start.
-- **"Useful to them"** (Made for Them) is no question any page answers in full: a mod is useful "when it helps the job, the skill or the fighting they do". *Mend:* Relics gives the condition "this mod helps its holder", which it needs for its own screen as well.
-- **Achievements live outside the game** (`Profile`). The module only tells its fact; the session writes the Profile. Nothing comes back into a running game.
+Nothing. **Achievements live outside the game** (`Profile`): the module only tells its fact, the session writes the Profile, and nothing comes back into a running game.
 
 ## 13. Questions for the designer
 
