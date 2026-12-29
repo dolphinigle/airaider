@@ -25,7 +25,7 @@ Read in v5: `quest/dialogue.ts` (every stock table), `week/notes.ts`, `events/po
 - Speed: 100 kept lines take 28.3 s and about 3,100 tokens written, four calls at once (E-0680's trials): about 51,000 lines an hour, if the subscription's limit allows.
 - Point 2769's list missed: relationships by name (15), needs by name, the enemies, the lands, answers to hiring, sending away, lessons and loans, and that thralls comment too.
 
-## The envoys (2026-12-29, point 3721)
+## The envoys (2026-12-29, points 3721, 3722: accepted)
 
 Nine moments more, "envoy" in `lines.txt` and `moments.txt`: a merc of the squad answers the envoy at a quest's start (E-0725 step 4). Mercs only, three a set: **8,505 lines, in `final/`; no older line changed** (checked against the commit before). $48 by the CLI's prices, about 35 minutes, 14 calls at once.
 - One call wrote all nine envoys for one voice and gender, so a writer saw its whole set. 11,344 lines came back first, then 2,696 for the gaps; Sonnet read every line kept and failed 6.8% (voice 1.9, the same thought 1.6, sense 1.0, moment 0.8); planted wrong lines seen: 1,012 of 1,052. Three lines are Claude's own.
