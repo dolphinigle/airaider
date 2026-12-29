@@ -1492,5 +1492,5 @@ The designer, verbatim: "also add todo: for every apri of archetype we want a na
 The designer, verbatim: "add todo after this: the envoy dialogue at quest start should be different than quest text. its the envoy DIRECTLY speaking, so shorter".
 
 - **What:** on the quest screen before the first stop the envoy speaks in the bubble ([concept-art.md](design/concept-art.md), "The envoy speaks"). Until these lines are written the bubble shows the quest's own text (E-0683), which is written for the quest board. The envoy stands before the squad and talks to them, so it is a new line, and shorter.
-- **How many:** to settle: at the most one for each of the 6300 faction texts in E-0683, so that what he says fits the quest just taken.
-- *Claude's:* it keeps to the quest's story, in the faction's voice, and fits the two "work" pictures (he points, reads, hands over, names a price). A few to the designer first, then the bulk ([prompts.md](design/prompts.md)).
+- **How many (settled, point 3701):** one for every quest text, "short and like a normal quest dialgoue thing. for example, "The undead are weak to fire" etc." That is 6,300 faction texts; the 1,440 from ordinary people have no envoy: to ask.
+- *Claude's:* **a hint must be true** (the enemy's Weak and Resist, [enemy-types.md](design/enemy-types.md)); it keeps to the quest's story, in the faction's voice, and fits the two "work" pictures (he points, reads, hands over, names a price). A few to the designer first, then the bulk ([prompts.md](design/prompts.md)).

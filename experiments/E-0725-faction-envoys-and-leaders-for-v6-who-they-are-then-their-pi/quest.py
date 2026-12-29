@@ -7,15 +7,12 @@ def ids(k): return [f'{k}-{s}{n}' for s in('man','woman') for n in(1,2,3,4)]
 PLACE='the-snowed-in-inn'; TITLE,SUB='Drive the Dead from the Mountain Inn','The Snowed-in Inn'
 W,H=1672,941; X,GROUND=1085,829   # where his feet stand
 ORDER=[('work-a','Gives the job, start'),('work-b','Gives the job, end'),('talk','Talk'),('idle','Idle'),('walk-a','Walk'),('walk-b','Walk'),('windup','Wind-up'),('attack','Attack'),('sad','Sad'),('leisure','Leisure'),('rest','Rest'),('surprised','Surprised'),('angry','Angry'),('celebrate','Celebrate')]
-def text():
-    r=next(x for x in map(json.loads,open(glob.glob(ME+'/../E-0683-*/quest-texts.jsonl')[0])) if x['id']==PLACE); return {k:min(r[k],key=len) for k in ('jarldom','kingdom','empire','isles')}   # the accepted texts of this place
 def plate():
     """the drawn plate only where something was taken out; every other pixel is the accepted screen's"""
     a=Image.open(RAW+'/in/quest-screen.png').convert('RGB'); b=Image.open(RAW+'/pics/quest-plate2.png').convert('RGB'); m=Image.new('L',a.size,0); d=ImageDraw.Draw(m)
     for q in ((420,-20,1165,64),(-20,-20,185,170),(630,130,1300,370),(845,325,1330,831),(1290,86,1700,831),(1296,74,1346,95)): d.rectangle(q,fill=255)
     m=m.filter(ImageFilter.GaussianBlur(3)); Image.composite(b,a,m).save(OUT+'/quest-plate.webp',quality=92)
-def text(k):
-    r=next(x for x in map(json.loads,open(glob.glob(ME+'/../E-0683-*/quest-texts.jsonl')[0])) if x['id']==PLACE); return min(r[k],key=len).replace(' / ','<br>')   # the accepted texts of this place
+def text(k): return json.load(open(ME+'/lines.json'))[PLACE][k].replace(' / ','<br>')   # what the envoy says himself (FT-174); the quest's own text stays on the quest board
 def atlas(i,D):
     """the fourteen cut pictures on one transparent sheet -> their boxes [x,y,w,h,feet]"""
     B={}; y=0; W0=0
