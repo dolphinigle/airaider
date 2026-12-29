@@ -1,0 +1,50 @@
+{
+"little-water-wheel": {
+"kind": "turn",
+"amount": -360,
+"seconds": 12,
+"x": 0.5439,
+"y": 0.4922,
+"w": 0.5496,
+"h": 0.5052,
+"part": "little-water-wheel--part",
+"still": "little-water-wheel--still",
+"front": "little-water-wheel--front"
+},
+"golden-pendulum-clock": {
+"kind": "swing",
+"amount": 5,
+"seconds": 2.4,
+"pivot": "top",
+"x": 0.5024,
+"y": 0.679,
+"w": 0.2783,
+"h": 0.2914,
+"part": "golden-pendulum-clock--part",
+"still": "golden-pendulum-clock--still"
+},
+"golden-sunrise": {
+"kind": "turn",
+"amount": 360,
+"seconds": 40,
+"x": 0.5043,
+"y": 0.2894,
+"w": 1.026,
+"h": 0.5837,
+"part": "golden-sunrise--part",
+"still": "golden-sunrise--still",
+"behind": true
+},
+"wheel-of-fortune": {
+"kind": "turn",
+"amount": 360,
+"seconds": 14,
+"x": 0.5041,
+"y": 0.4715,
+"w": 0.6942,
+"h": 0.6146,
+"part": "wheel-of-fortune--part",
+"still": "wheel-of-fortune--still",
+"front": "wheel-of-fortune--front"
+}
+}

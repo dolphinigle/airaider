@@ -54,6 +54,8 @@ The designer: "like the people is best. but thats an idiotic looking decoration"
 
 **Round 8: all of them** (point 3790). `table.py sheets` from `list.txt` and `game.txt` (names, effects, motion): 15 sheets, seven of the pictures twice. `linecheck.py` on all: eleven sheets were 4.5 to 6 px outside, thicker than the chosen 3 to 3.5. The words changed to "solid near-black outlines, slim and even, only a little thicker around the outer silhouette" and those sheets were drawn again (3 to 4 px; sheet 12 came out at 2 and was drawn a third time with "thickest around the outer silhouette": 4). `finish.py look`: Haiku compares each picture with its words. Left as they are: the campfire's pot hangs from two poles that show, the juggler has four balls, the balloon stands on a pedestal; their texts were made to fit. `pick2.py`: the second try only for the water wheel. `finish.py points`, `fx.py`, `tabs.py`, `export.py`: the game's files (assets `v6/decorations`). `page8.py`: the page, all 157 moving, from those files. `marks.py`: Haiku's marks, not used to choose (it saw the grey ground as a fault). Checked in the browser: all pictures load, no errors, no sideways scroll at 390 px; stills read by Haiku, the movement itself seen by nobody yet.
 
+**Round 9: accepted, with changes** (point 3794). The page had turned a circle cut out of the finished picture; the water wheel's circle also held falling water, a post and a second rim. Now drawn in parts, nine a sheet: `wheel1`, `wheel2` (wheels, suns' rays), `stand1` (stands with room for a wheel), `sun1` (stem too short), `sun2`, `clock1`, `spot1` (nine spotlights; number 9). `layers.py` puts them together at measured middles. The Wheel of Fortune's true circle, by its edges: middle (183, 193.3), 3.5 px off what Haiku had read; `fortune()` takes its painted face and its pointer out of the accepted drawing. The other 19: a soft bend in a shader in place of box cuts (Haiku saw seams on 9 of them). Flip and beam in `page8.py`.
+
 **Learned:** Codex now and then paints a faint backdrop on a transparent sheet (3 of 12): `cut.py` shows it as "see-through" under 0.4; draw again.
 
 ## Verdict
@@ -62,4 +64,4 @@ Drawn like the people with a slimmer outline (3 to 4 px at the size seen), nine 
 
 ## Next
 
-The designer looks at the page; redraws by name, if any (decorations.md, "Drawing one again").
+Nothing; the game is built from [decorations.md](../../docs/design/decorations.md).
