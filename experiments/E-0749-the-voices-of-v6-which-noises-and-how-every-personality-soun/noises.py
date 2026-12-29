@@ -27,10 +27,10 @@ N = [
   ('Sent on a quest', 0, 'Put into a squad, or lent to a client', 'Very often: every time', 3, [('Me? Well, obviously.', 'haughty, pleased'), ('W-whatever!', 'flustered'), ("Don't slow me down.", 'cocky, brisk')]),
  ]),
  ('Fights', 'Heard over and over, so the common ones get three clips.', [
-  ('Attack', 0, 'Their own blow', 'Constantly: 3 blows in 10', 3, [('Hah!', 'attacking an enemy with her sword, a short, fierce battle shout'), ('Yah!', 'attacking an enemy with her sword, a short, fierce battle shout'), ('Haaah!', 'attacking an enemy with her sword, a short, fierce battle shout')]),
-  ('A big blow', 1, 'Their big move, with their picture across the screen', 'Often: every time', 2, [('Take this!', 'attacking an enemy with all her strength, a long, fierce battle cry'), ('HAAAH!', 'attacking an enemy with all her strength, a long, fierce battle cry')]),
-  ('Hurt', 0, 'A blow lands on them', 'Constantly: half of the blows', 3, [('Ngh!', "hit by an enemy's sword in a battle, a short, sharp grunt of pain"), ('Agh!', "hit by an enemy's sword in a battle, a short, sharp grunt of pain"), ('Tch!', "hit by an enemy's sword in a battle, a short, sharp grunt of pain")]),
-  ('Knocked out', 1, 'They fall: a short last line in words, as in Fire Emblem Awakening', 'Rare: every time', 2, [("This isn't... over...", 'a fighter struck down in battle, weak, forcing out her last words as she falls'), ('Not... like this...', 'a fighter struck down in battle, weak, forcing out her last words as she falls')]),
+  ('Attack', 0, 'Their own blow', 'Constantly: 3 blows in 10', 3, [('Hah!', 'attacking an enemy'), ('Yah!', 'attacking an enemy'), ('Hyah!', 'attacking an enemy')]),
+  ('Attacking', 1, 'Words: their big move, with their picture across the screen; and in a dialogue, as they go for somebody', 'Often: every big move', 2, [('Take this!', 'attacking an enemy'), ('Here I come!', 'attacking an enemy')]),
+  ('Hurt', 0, 'A blow lands on them', 'Constantly: half of the blows', 3, [('Ngh!', 'hit by an enemy'), ('Agh!', 'hit by an enemy'), ('Gah!', 'hit by an enemy')]),
+  ('Knocked out', 1, 'They fall: a short last line in words, as in Fire Emblem Awakening', 'Rare: every time', 2, [("This isn't... over...", 'struck down by an enemy'), ('Not... like this...', 'struck down by an enemy')]),
  ]),
 ]
 C = [r for g in N for r in g[2] if r[1] < 2]; CLIPS = sum(r[4] for r in C); KINDS = len(C)
