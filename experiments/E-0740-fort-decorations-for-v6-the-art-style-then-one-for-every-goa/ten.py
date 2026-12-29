@@ -1,0 +1,4 @@
+"""Round 3: all ten on one sheet, so that each is drawn about as small as the people are ("too sharp").  python3 ten.py ; ./draw.sh ten"""
+import styles, round2 as Q
+L = [r[3] for r in Q.ROOM]+[r[1] for r in Q.ANY]
+open('prompts/ten.txt', 'w').write("Ten decorations for the rooms of a fantasy game's fort, on one sheet. Landscape, 1536 x 1024 pixels: two rows of five, each alone in the middle of its own cell with clear empty space around it, none touching another.\n\n"+'\n'.join(f'{i+1}. {t}' for i, t in enumerate(L))+"\n\nEach is beautiful and well made, something people would love to have in their own room. Each is seen straight on, whole, resting on its own base, taller than it is wide, all the same height: about three quarters of its row.\n\nStyle: "+styles.S['a'][1]+'\n\nNo shadows on the ground. No people. No text, letters or numbers. The background is fully transparent.\n')

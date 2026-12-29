@@ -19,9 +19,9 @@ Three kinds, all Newspaper Engraving ([woodcuts.md](../../docs/design/woodcuts.m
 5. **The art gate:** `art-table.json` and `large/art-table.json` name the point of D-1103 with the designer's words for this batch.
 6. **Draw** one or two sheets of each kind, look, then the rest: `bash bulk.sh sheet5 news2 large-sheet4 ...` (four at a time, skips what is drawn).
 7. **Cut:** `python3 make.py cut` → `raw/ink/<id>.webp`; `python3 large.py finish [id ...]` → `raw/large/<id>.webp`, with the thin frame. FAULT = a drawing touches its cell's edge.
-8. **Measure:** `python3 large_measure.py raw/large/*.webp`: strong 14 to 18, bare 44 to 54 (the mill: 15 and 44). Adverts and news: mean about 190 of 255 at 190 px wide.
+8. **Measure:** `python3 large_measure.py raw/large/*.webp`: strong 14 to 18, bare 35 to 56 (the mill: 15 and 44). `python3 small_measure.py`: adverts and news against the accepted ones; it names those far outside.
 9. **Look** (Haiku agents, on contact sheets with the ids): `python3 contact.py`. The right thing, whole, no words, no malformed bodies, everybody grown. A picture that fails is left out (`tables/bad.txt`, id and reason) or its row goes on a new sheet.
-10. **The page:** `python3 page.py OUT; python3 large_tab.py OUT`, link in the README.
+10. **The page:** `python3 page.py OUT`, then `node look.mjs OUT`; link in the README.
 11. **When accepted:** `python3 export.py` puts them all in the assets `v6/newspaper/` with `newspaper.json`; commit and push there.
 
 The mill, the first large picture, is cut from the accepted page `raw/large/accepted-page.png` (E-0615 `FPEn2.png`; in Google Drive, `docs/archive.md`).

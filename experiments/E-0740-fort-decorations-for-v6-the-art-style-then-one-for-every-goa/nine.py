@@ -1,0 +1,4 @@
+"""Round 3: nine on one square sheet, 3 x 3, so that each is drawn about as small as the people are (point 3774).  python3 nine.py ; SIZE="Square 1:1, 1024x1024" ./draw.sh nine"""
+import styles, round2 as Q
+L = ([r[3] for r in Q.ROOM]+[r[1] for r in Q.ANY])[:9]
+open('prompts/nine.txt', 'w').write("Nine decorations for the rooms of a fantasy game's fort, on one sheet. Square, 1024 x 1024 pixels: three rows of three, each alone in the middle of its own cell with clear empty space around it, none touching another.\n\n"+'\n'.join(f'{i+1}. {t}' for i, t in enumerate(L))+"\n\nEach is beautiful and well made, something people would love to have in their own room. Each is seen straight on, whole, resting on its own base, taller than it is wide, all the same height: about four fifths of its cell.\n\nStyle: "+styles.S['a'][1]+'\n\nNo shadows on the ground. No people. No text, letters or numbers. The background is fully transparent.\n')
