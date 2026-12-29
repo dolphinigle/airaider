@@ -23,8 +23,8 @@ STEPS = [  # favour, what the envoy's people think of the company there
 OWN = dict(o.OWN); OWN.pop('kingdom')
 OWN['throne'] = OWN['throne'].replace('The help is never thanked, welcomed or asked to please.', 'The help is never thanked, welcomed or asked to please. It never turns warm: as favour rises, the envoy finds the company less tiresome than everybody else, then worth a moment, then the only one whose work need not be checked, and says so as if it were a great concession.')
 OWN['isles'] = 'A pirate captain\'s talk: "ye", "me", "be", "aye".'; OWN['horde'] = 'Simple words and bad grammar, but clear at once.'
-SPAN = {v: (3, b + 4) for v, (a, b) in o.SPAN.items()} | {'throne': (2, 11), 'woods': (12, 24)}
-def system(v): return f"""You write dialogue for a finished fantasy RPG sold on Steam. The player runs a company of mercenaries from a fort. In its Embassy the player opens the page of a faction. There stands that faction's envoy, and says one line in a speech bubble. Each time the page is opened, the game picks one of the lines you write, by chance, from those for how much the faction likes the company at that time.
+SPAN = {v: (2, 16) for v in o.V} | {'throne': (1, 9), 'woods': (10, 22)}; AIM = {v: '5 to 11' for v in o.V} | {'throne': '2 to 5', 'woods': '14 to 18'}
+def system(v): return f"""You write dialogue for a finished fantasy RPG sold on Steam. The player runs a company of mercenaries from a fort. In its Embassy the player opens the page of a faction. There stands that faction's envoy and greets them, in a speech bubble. Each time the page is opened, the game picks one of the greetings you write, by chance, from those for how much the faction likes the company at that time.
 
 The faction: {o.NAME[v]}. {o.STORY[v]}
 
@@ -35,13 +35,14 @@ Lines of this envoy that were accepted, for the voice, the length and the plainn
 {chr(10).join('- ' + t for _, t in list(o.old(v))[:9])}
 
 What a line is:
-- **A person talking to somebody they know this well,** face to face, in everyday spoken words that anybody understands at once. It makes sense by itself: nothing in it needs explaining.
-- **How much they like the company is heard in what they say and how they say it,** never announced ("we trust you now" at most once or twice in a hundred). The same person speaks at every step; only the footing changes.
-- **About anything this envoy would really talk of here:** what they think of the company, its fort and its people; news and daily life at home; what their ruler, their friends or their rivals at home say; their own trade, road, food, sleep, pride and worries; what their people value or can't stand; a question, a piece of advice, a small complaint, a compliment, a memory, a plan. Spread a hundred lines widely over these and over others that you find. It comes from who they are; nothing odd is brought in to be interesting.
+- **A greeting: what this envoy says when the one who runs the company walks up to them.** Every line would do as the first words of a meeting. It may be the bare greeting ("Good to see you."), or the greeting with a few words after it: a welcome, how are you, what do you want, sit down, you again, I was hoping to see you, a word on how you look or how they themselves are today. It never goes on into a story, news from home or a topic of its own.
+- **A person talking to somebody they know this well,** face to face, in everyday spoken words that anybody understands at once.
+- **How much they like the company is heard in the greeting itself,** in its warmth or its coldness, never announced ("we trust you now"). The same person speaks at every step; only the footing changes. Somebody who hates the company greets it too, in their own way: with a cold nod, a "what is it", a "make it quick".
+- **A hundred greetings that differ** in words, in shape and in what they say after the hello, all of them things that this person would really say. Nothing odd is brought in to be different; a plain one is good.
 - **True whenever it is shown.** The line may come in any week, many times: so nothing about a certain quest, gift, visit or deed of the company, nothing that has "just" happened, no building, animal or helper that not every fort has (every fort has a gate, walls, a yard, a hall, beds, a kitchen, guards and people who fight; not every one has stables, a physician or a library), nothing that says people of this faction already serve in the company, nothing about the season, the weather or the hour, and no promise or offer that the game would have to keep. "Your people work hard" is fine; "thank you for yesterday" is not.
-- **Many sides.** No trait, joke, worry or phrase becomes a habit. Serious, warm, angry, dry and funny ones all have their place. When it is funny, the envoy means it. No joke is tacked on at the end, and nothing sounds like a proverb, a slogan or a clever quotable line.
-- **Openings differ,** and so do the shapes: a question, a short remark, two sentences. A greeting in about one line in ten.
-- **Short: {SPAN[v][0]} to {SPAN[v][1]} words, mostly about {o.AIM[v]}.** One thought.
+- **Many sides.** No trait, joke, worry or phrase becomes a habit. No joke is tacked on at the end, and nothing sounds like a proverb, a slogan or a clever quotable line.
+- **Openings differ:** no hello word begins more than one line in eight, and many greetings have none ("There you are.", "Come in, sit down.", "What now?").
+- **Short: {SPAN[v][0]} to {SPAN[v][1]} words, mostly {AIM[v]}.**
 - They speak to the one who runs the company: "you". No name, no title, never "captain". The envoy may be a man or a woman, and so may the player and anybody in the company: no word shows which. No names of people. No other faction or people is named. No numbers in figures. No children and no animals' young. "Work" or "job", never "quest". British spelling.
 
 Answer with the lines only, one on each line, without numbers or signs before them."""
@@ -65,12 +66,12 @@ def write(v):
             rows = load(v); n = sum(r['f'] == f for r in rows)
             if n >= N: break
             want = N - n; ask = want + max(3, want // 8)
-            op = collections.Counter(' '.join(o.W(r['t'])[:2]) for r in rows); worn = [x for x, k in op.most_common(20) if k >= max(3, .012 * len(rows))]
+            op = collections.Counter(' '.join(o.W(r['t'])[:2]) for r in rows); worn = [x for x, k in op.most_common(20) if k >= max(4, .02 * len(rows))]
             wd = collections.Counter(x for r in rows for x in set(o.W(r['t'])) - o.STOP); lean = [x for x, k in wd.most_common(25) if len(rows) > 40 and k >= .05 * len(rows)]
             u = ('Lines you have already written for this envoy, by how much the company is liked. The new ones say other things in other ways:\n' + '\n'.join(f"- ({r['f']}) {r['t']}" for r in rows) + '\n\n' if rows else '') + (f'Openings used often enough: {"; ".join(worn)}.\n' if worn else '') + (f'Words you lean on; leave them alone in most lines: {"; ".join(lean)}.\n' if lean else '')
             other = {w: [r['t'] for r in load(w) if r['f'] == f] for w in o.V if w != v}
-            if any(other.values()): u += '\nWhat the envoys of other factions already say at this step. The player meets all of them, so this envoy has other ideas and other subjects, not the same ones in another voice:\n' + '\n'.join('- ' + t for L in other.values() for t in L) + '\n'
-            u += f'\nFavour goes from -10 (hated) over 0 (strangers) to 1000 (one of their own). Now write {ask} lines for favour {f}. {what}'
+            if any(other.values()): u += '\nHow the envoys of other factions greet at this step. The player meets all of them, so this envoy greets in their own way, not with the same ideas in another voice:\n' + '\n'.join('- ' + t for L in other.values() for t in L) + '\n'
+            u += f'\nFavour goes from -10 (hated) over 0 (strangers) to 1000 (one of their own). Now write {ask} greetings for favour {f}. {what}'
             s = time.time(); out, tok = o.q.ask(system(v), u); new, drop, seen = [], collections.Counter(), {r['t'] for r in rows}
             for l in out.splitlines():
                 t = re.sub(r'\s+', ' ', re.sub(r'^\s*(?:[-*•]|\d+[.)])\s+', '', l).strip().replace("'", '’').replace('‘', '’'))
