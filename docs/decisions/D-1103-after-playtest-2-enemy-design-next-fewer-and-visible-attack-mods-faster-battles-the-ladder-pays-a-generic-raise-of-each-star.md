@@ -7482,4 +7482,8 @@ Next: the remaining concept art (concept-art.md section 7).
 
 3754. **The sprite pass pauses until the list of effect points is ruled on; the captive's ankle cuff is for the reveal screen only** (2026-12-29, the designer, on point 3752). Verbatim: "ok tell the other session to pause until we rule on this i think" / "the captive ankle cuffs is ONLY FOR THE REVEAL SCREEN". So the cuff is no question of the one pass. *Claude's reading:* its place is needed only in the pictures that the reveal shows (angry, then talking), and belongs to building that screen (FT-117).
 
+3755. **The open rooms get a winter picture, right after the newspaper** (2026-12-29, the designer; v6-todo B26). Verbatim: "add todo after we finish newspaper: making all the rooms that have "open part" (upstairs only and groundf loor), eg farm, watchtower on upstairs, to have WINTER counterpart. also includes some underground ones like Port and those that maek sense". So this session draws them, not the designer's other arrangement of point 3724. Two or four seasons: point 3756.
+
+3756. **Claude decides which open rooms have four seasons and which only the usual one and winter** (2026-12-29, the designer, correcting point 3755; v6-todo B26). Verbatim: "actually they should have all four seasons counterpart i think, or rather, you decide which one needs 4 season which ones only need 2".
+
 3757. **The list of the one pass is read by the designer on a page** (2026-12-29, the designer, on point 3752). Verbatim: "pls put this in an artifact including all the things we need to generate as far as we know for the sprites, the points etc." The page: https://claude.ai/artifact/Yc45oLY33J6fromo2o8tMC, waiting for them; source `docs/design/effect-points-page/`.
