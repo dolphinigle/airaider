@@ -22,7 +22,7 @@ One cheap look by Haiku at every picture that needs it, once, so that the game k
 | **Fort rooms, tiers 1 to 4** | 404 and 34 front pieces | the same as quest rooms; also the fire, forge, still or trough that works only while somebody works there | to do; the places for people and the decoration are known (`rooms.json`) |
 | **Fort rooms in other seasons** | 85 | only what differs from the same room (snow, bare trees, a frozen pond) | to do; drawn, `seasons` in `rooms.json` (E-0739) |
 | **The fort's outside** | the pieces of six tiers | chimneys, lit windows, the flag's place: known (`kit.json`). To add: roof edges for rain, snow and icicles (by code, from the outline); torches | mostly done |
-| **Decorations** | 157 | effect sources (each has one by design, pt 3775; the concept names it, so Haiku is asked only where it is), what sways, its foot on the ground | not drawn yet (v6-todo B7); tried on nine, E-0740 `points.py` |
+| **Decorations** | 157 | effect sources (each has one by design, pt 3775; the concept names it, so Haiku is asked only where it is), what sways, its foot on the ground | **done** (`v6/decorations/decorations.json`; [decorations.md](decorations.md)) |
 | **The lands** | 14, each in layers | what glows at night, running and glinting water, falls, smoke, where birds and ships pass; swaying trees ([land-and-sky.md](land-and-sky.md) "Polish for v6") | water masks for all and one glow mask are there; few enough to do by hand with Haiku's help |
 | **The foyers of the reveal** | 6 | torches, lamps, light shafts | to do |
 | **The fort's screen at the gate, title, world map** | a handful | the same, by hand | when their final pictures stand |

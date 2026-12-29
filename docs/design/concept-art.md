@@ -595,9 +595,9 @@ Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7)
 - **Demolishing is rare: only a Dormitory or a Prison, from the second one on, and nothing comes back** (pts 2721, 3737; FT-139). Such a building pressed, or an empty place, has a small demolish button beside the question at the top right, asked once more in red. A building leaves its empty foundation; that can go when nothing stands on it. No animation is needed; one is welcome in v6, without concept art. The painting does not show the button.
 - **Decorate hides the people only**; each room wears its building's icon at its top left, no name (pt 2794).
 - **The chest holds many** (pt 2833; v5 has 48, there can be far more): two rows of 17 a page, an arrow for the next, tabs by kind (*the kinds are Claude's*: `DK` in `game.js`). A kind with fewer than ten shows them large with their names. The picked one's name stands at the panel's right end.
-- **Decorations stand in the rooms, one slot each, no longer on the walkways** (pt 3769): the picture and the playable version are older than this. The rings below show the rooms' free slots.
+- **Decorations stand in the rooms, one slot each, and in front of the walls between rooms, one each** (pts 3769, 3785), no longer anywhere along the walkways: the picture and the playable version are older than this. The rings below show the free slots of both kinds; with a wide decoration in hand only the rooms'. Everything about them: [decorations.md](decorations.md).
 - **Rings of light show the free places**, only while a decoration is in hand. Press one that stands to pick it up again. The painting shows the bust already on its place, in a bright glow: in the game the picked piece is named at the panel's right end, and the rings are calmer.
-- **Decorations are drawn in the fort's style, which is the sprites'** (pt 2833). The 48 in the playable version are v5's, placeholders (FT-145).
+- **Decorations are drawn in the fort's style, which is the sprites'** (pt 2833). The 48 in the playable version are v5's; the 157 real ones are in the assets repo `v6/decorations`.
 
 ### The Jobs screen: notes for the v6 implementor
 

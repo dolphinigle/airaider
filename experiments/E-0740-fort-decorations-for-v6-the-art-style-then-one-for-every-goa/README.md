@@ -2,10 +2,10 @@
 id: E-0740
 title: "Fort decorations for v6: the art style, then one for every goal and achievement"
 date: 2026-12-29
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Which art style do the fort's decorations get, and what are the 157 of them?
-verdict:                  # one line, filled in when done: the answer
+verdict: "Like the people, with a slimmer outline, nine a sheet, each with an effect; 157 drawn, assets v6/decorations"
 decisions: [D-1103]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -52,14 +52,14 @@ The designer: "like the people is best. but thats an idiotic looking decoration"
 
 **Round 7: the list, the wall, the 21 in the chosen line** (point 3786). The line: `ink1`'s words (outline 3 to 3.5 px, inside 2.0). `ink2`, `ink3`: the other 12 of the 21 (the star globe is still in the first, thin line: redraw it). `list.txt` the 136 concepts, `list_check.py` checks every name against goals.md and epithets.md. `day1`: nine everyday things, lamps mostly. `wall7.py` the wall demo's pictures at the fort's own sizes (E-0674 page4.html); `page7.py read`, `page7.py` the page with three tabs. Order from back to front: rooms, wall, walkway, decoration, its effect, people walking, rail.
 
+**Round 8: all of them** (point 3790). `table.py sheets` from `list.txt` and `game.txt` (names, effects, motion): 15 sheets, seven of the pictures twice. `linecheck.py` on all: eleven sheets were 4.5 to 6 px outside, thicker than the chosen 3 to 3.5. The words changed to "solid near-black outlines, slim and even, only a little thicker around the outer silhouette" and those sheets were drawn again (3 to 4 px; sheet 12 came out at 2 and was drawn a third time with "thickest around the outer silhouette": 4). `finish.py look`: Haiku compares each picture with its words. Left as they are: the campfire's pot hangs from two poles that show, the juggler has four balls, the balloon stands on a pedestal; their texts were made to fit. `pick2.py`: the second try only for the water wheel. `finish.py points`, `fx.py`, `tabs.py`, `export.py`: the game's files (assets `v6/decorations`). `page8.py`: the page, all 157 moving, from those files. `marks.py`: Haiku's marks, not used to choose (it saw the grey ground as a fault). Checked in the browser: all pictures load, no errors, no sideways scroll at 390 px; stills read by Haiku, the movement itself seen by nobody yet.
+
 **Learned:** Codex now and then paints a faint backdrop on a transparent sheet (3 of 12): `cut.py` shows it as "see-through" under 0.4; draw again.
 
 ## Verdict
 
-The style: like the people. The kind of things: waits for the designer.
+Drawn like the people with a slimmer outline (3 to 4 px at the size seen), nine a sheet, each with a moving effect. All 157 are in the assets repo `v6/decorations`; everything the implementor needs is in [decorations.md](../../docs/design/decorations.md).
 
 ## Next
 
-**Now:** `list.txt`, the 136 concepts, and the wall demo (point 3786) wait for the designer. After the yes: 15 sheets with the star globe, then the effects' places, then the export.
-
-The list of 157, one plain sentence each: the 21 skill rewards first, each for its skill's room; nothing drawn before the list is read. Each row names its effect.
+The designer looks at the page; redraws by name, if any (decorations.md, "Drawing one again").
