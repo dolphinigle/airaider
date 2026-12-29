@@ -20,7 +20,11 @@ def is_mag(rgb):
 
 def cyan_of(rgb):
     r, g, b = (rgb[..., i].astype(int) for i in range(3))
-    return (g > 170) & (b > 170) & (r < 120)
+    cy = (g > 170) & (b > 170) & (r < 120)
+    # only the layout's lines: long and straight. Pale blue eyes, gems and sashes are cyan too and were cut out of the figure (D-1103 point 3695)
+    n = 61; u = cy.astype(np.uint8); run = np.zeros_like(u)
+    for ax in (0, 1): run |= ndimage.maximum_filter1d(ndimage.minimum_filter1d(u, n, axis=ax, mode='constant'), n, axis=ax, mode='constant')
+    return cy & (ndimage.maximum_filter(run, 9) > 0)
 
 
 def key2(rgb, tol=TOL):
