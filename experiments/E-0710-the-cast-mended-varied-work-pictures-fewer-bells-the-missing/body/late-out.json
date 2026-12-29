@@ -96,7 +96,8 @@
     "grip": "right hand"
    }
   },
-  "now": "southerner-man/weapon-and-shield-5"
+  "now": "southerner-man/weapon-and-shield-5",
+  "merged": "E-0627"
  },
  "dragonkin-man/thrall-nature-5": {
   "person": {
@@ -201,7 +202,8 @@
     "grip": "both hands"
    }
   },
-  "now": "dragonkin-man/thrall-nature-6"
+  "now": "dragonkin-man/thrall-nature-6",
+  "merged": "E-0627"
  },
  "catkin-man/thrall-animal-handling-2": {
   "person": {
@@ -306,7 +308,8 @@
     "grip": "both hands"
    }
   },
-  "now": "catkin-man/thrall-animal-handling-6"
+  "now": "catkin-man/thrall-animal-handling-6",
+  "merged": "E-0627"
  },
  "easterner-man/animal-handling-1": {
   "person": {
@@ -405,7 +408,8 @@
     "grip": "both hands"
    }
   },
-  "now": "easterner-man/animal-handling-6"
+  "now": "easterner-man/animal-handling-6",
+  "merged": "E-0627"
  },
  "southerner-man/thrall-spirit-4": {
   "person": {
@@ -513,7 +517,8 @@
     "grip": "right hand"
    }
   },
-  "now": "southerner-man/thrall-spirit-6"
+  "now": "southerner-man/thrall-spirit-6",
+  "merged": "E-0627"
  },
  "northerner-man/throwing-4": {
   "person": {
@@ -613,7 +618,8 @@
     "grip": "right hand"
    }
   },
-  "now": "northerner-man/throwing-5"
+  "now": "northerner-man/throwing-5",
+  "merged": "E-0627"
  },
  "westerner-man/thrall-melee-1": {
   "person": {
@@ -721,7 +727,8 @@
     "grip": "right hand"
    }
   },
-  "now": "westerner-man/thrall-melee-6"
+  "now": "westerner-man/thrall-melee-6",
+  "merged": "E-0627"
  },
  "dragonkin-man/thrall-doctor-2": {
   "person": {
@@ -826,6 +833,108 @@
     "grip": "right hand"
    }
   },
-  "now": "dragonkin-man/thrall-doctor-6"
+  "now": "dragonkin-man/thrall-doctor-6",
+  "merged": "E-0627"
+ },
+ "northerner-man/weapon-and-shield-2": {
+  "person": {
+   "kind": "merc",
+   "group": "weapon-and-shield",
+   "job": "Weapon and shield (Melee fighting style)",
+   "id": "weapon-and-shield-2",
+   "name": "Nordic sea raider",
+   "archetypeFamily": "wild barbarian",
+   "twist": "A rowdy Nordic sea raider who leads the war songs and fights at the front with mace and shield.",
+   "personality": "rowdy, fearless, hearty, proud",
+   "expression": "wide, toothy battle grin, eyes alight",
+   "face": "a Nordic face with ruddy, wind-reddened skin, full cheeks, a broad strong nose and a heavy brow; bright blue eyes ringed with smeared blue war paint; long, loose, wavy ash-brown hair to the shoulder blades, thick brows and a long ash-brown beard forked into two bone-ringed points",
+   "body": "bear",
+   "bodyText": "big, burly bear build with massive shoulders, a thick chest, a wide, firm, solid middle and heavy thighs, ruddy skin under thick ash-brown chest and belly hair, hairy forearms and legs, two broad smears of blue war paint over the chest",
+   "mark": "",
+   "heightCm": 186,
+   "bulge": "large",
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "studded leather, sleeveless raider's jerkin, wolfkin dress",
+   "clothes": "a sleeveless jerkin of thick tan leather set with large round iron studs, buckled shut down the front with three wide straps over his broad chest and belly and ending at the waist, a bold war-paint-blue zigzag painted across the chest, a grey-brown wolf-fur collar with a string of carved bone beads, big arms bare above wolf-fur bracers, low-slung tan raw-hide trunks laced at both sides, a narrow plain hide belt with nothing hanging from it, bare legs and low grey-brown wolf-fur boots",
+   "lowerGarment": "low-slung tan raw-hide trunks laced at both sides",
+   "palette": [
+    [
+     "raw hide",
+     "#c08a55"
+    ],
+    [
+     "blue war paint",
+     "#2a4fb8"
+    ],
+    [
+     "wolf pelt",
+     "#8e8375"
+    ]
+   ],
+   "kit": "a heavy mace with a knobbed whalebone head on a hide-wrapped haft and an oval shield of stretched raw hide rimmed with wolf fur",
+   "variant": "bone mace, hide shield",
+   "work": "Intimidation: trains new fighters in the Training Pit and toughens them with his roar",
+   "heritage": "nordic",
+   "skin": "ruddy fair",
+   "dress": "wolfkin",
+   "bodyHair": "standard"
+  },
+  "splash": {
+   "id": "weapon-and-shield-2",
+   "plan": "Sea raider pounds out the war song",
+   "kind": "movement",
+   "shape": "power stance",
+   "low": false,
+   "eyes": "viewer",
+   "pose": "He bellows a war song and slams his mace against his shield, spray bursting round him, eyes alight on the viewer.",
+   "place": "On a bright windy morning, on the prow of a longship in rough seas.",
+   "out": "a closed sleeveless tan leather jerkin with iron studs, three wide straps and a blue zigzag, a wolf-fur collar, bone beads, wolf-fur bracers, laced tan hide trunks, bare legs, low wolf-fur boots",
+   "kit": "a whalebone-headed mace and an oval raw-hide shield rimmed with fur",
+   "look": "ruddy wind-reddened skin, long loose wavy ash-brown hair, long forked beard with bone rings, bright blue eyes ringed with smeared blue war paint",
+   "faces": [
+    "a cocky, gap-lipped smirk",
+    "a huge, toothy battle grin",
+    "a spit-flying war roar",
+    "a jaw-dropped, delighted whoop"
+   ]
+  },
+  "sprites": {
+   "id": "weapon-and-shield-2",
+   "concept": {
+    "idle": "shoulders the whalebone mace, chest out, winking",
+    "sad": "sits in his upturned shield like a boat",
+    "leisure": "skims flat stones, tongue between his teeth",
+    "rest": "snores face down, shield on back like turtle",
+    "talk": "rows an invisible oar while telling his tale",
+    "angry": "gnaws the fur off his shield's rim",
+    "surprised": "tumbles heels over head, jerkin burst, still whooping",
+    "celebrate": "bellows the chorus, conducting with his mace",
+    "work": "Conducting a thrall's war song with his mace",
+    "walk": "mace swinging in right hand, shield on left",
+    "blow": "leaps, whalebone mace crashing down over shield rim"
+   },
+   "art": {
+    "who": "Nordic man, big burly bear build with a round belly, long loose ash-brown hair, long forked beard, blue war paint, whalebone mace and oval fur-rimmed shield",
+    "idle": "He leans out over his shield's rim like a ship's figurehead, mace held back, grinning boldly.",
+    "sad": "He sits hunched in his upturned shield like a tiny boat, chin on his fists, gloomy.",
+    "leisure": "He scratches a tiny longship into a walrus tusk with a knife point, humming proudly.",
+    "rest": "He sits with legs flung wide, tipping seawater and a small crab from his boot, weary.",
+    "talk": "He stands rowing an invisible oar with both fists, telling his tale to the right, delighted.",
+    "angry": "He grips his shield in both hands and gnaws the fur off its rim, furious.",
+    "surprised": "He tumbles heels over head in mid-air, mace flying loose, whooping with wide-eyed delight.",
+    "torn": "the leather jerkin burst open down the front, its straps snapped, the wolf-fur collar ripped",
+    "celebrate": "He bellows a song with his head thrown back, conducting with his mace held high.",
+    "a": "He lifts his whalebone mace high like a conductor's baton, a thrall sucking in a huge breath, eager.",
+    "b": "He swings the mace down to the beat, the thrall bawling with arms flung wide, singing heartily.",
+    "other": "thrall",
+    "windup": "He crouches coiled to the left behind his shield, the mace drawn back high, grinning wildly.",
+    "attack": "He leaps far to the right, crashing the mace down over his shield's rim, roaring.",
+    "carry": "Mace low in the right hand, shield on the left arm",
+    "swing": "right",
+    "grip": "right hand"
+   }
+  },
+  "now": "northerner-man/weapon-and-shield-5",
+  "merged": "E-0627"
  }
 }
