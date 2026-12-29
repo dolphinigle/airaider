@@ -7426,6 +7426,8 @@ Next: the remaining concept art (concept-art.md section 7).
 
 3726. **Everything in the game is WebP** (2026-12-29, the designer, asked whether the enemy splashes may be WebP too). Verbatim: "yes everything should be in webp for the game"; "to make it smaller". Quality 95 at full size, as E-0450 measured. Next: the 4,608 enemy splashes once their originals are in Drive; the unit splashes when their last sprite sheets are drawn; the sprite sheets when they are keyed.
 
+3733. **The last sprite sheets are accepted** (2026-12-29, the designer, shown 20 by chance from the day's sheets, 12 heavy men and 8 others: "yup exclelnet"). Every merc and thrall now has a sheet. The same leg forward in both walking pictures (7 of 40 looked at) and a weapon held differently between wind-up and blow (about 10 of 40) stay as they are. Left: nine heavy men whose splash is drawn once more (E-0710 `body/late-fixes.md`), then the sprite pass (FT-171).
+
 3728. **The Achievement page's mock looks good; the point stands on each card, not in a sentence** (2026-12-29, the designer; E-0736, on point 3723). Verbatim: "yup looks good. instead of telling "each gives 1 point", just put the 1 point in the card or somthing." So every card has the star with a 1, golden once earned and grey before, and the sentence is gone. The page is painted next, as offered.
 
 3729. **The achievements are hidden until the first one is earned** (2026-12-29, the designer; E-0736). Verbatim: "also achievements should be hidden until you unlock ANY achivement". *Claude's reading:* the whole Achievements tab; until then the Goals menu does not show it. Achievements count for good, so once there it stays in every later game. With the first one, all 106 can be read, since the player works towards them.
@@ -7435,6 +7437,12 @@ Next: the remaining concept art (concept-art.md section 7).
 3730. **The painted Achievement page is accepted** (2026-12-29, the designer; E-0736). Asked whether it is final: "yes the paintings look good." It is saved as `screens/goals-6-achievements.jpg`; the other four groups follow the clickable mock, with no more paintings.
 
 3731. **Epithets are checked only when the week ends** (2026-12-29, the designer; E-0736). Verbatim: "btw plsa dd rule that epithets should all be checked at the 'end of week' screen only, for efficiency." *Claude's reading:* one check a week for everybody, when End Week is pressed, its results ready for the screen after it; never during the week, a quest or a change of relic. What happens only for a moment (a check passed at 1%, a boss beaten with 1 HP left) leaves a mark when it happens, and the check reads the marks. What a person has or is (a relic, a skill's level) counts as it stands at that moment. The achievement counts from then too.
+
+3732. **The adverts' style and font are accepted; a small news item is a whole scene that fills its frame, as the accepted "Bridge Toll Up Again"** (2026-12-29, the designer; E-0735, on the three samples of point 3727). Verbatim: "small news still look differnet thatn the aerlier one style? small nes is uslaly the full screen thing yea not just image at center?" / "pls check how that intiial adversts were done" / "the ads is good".
+
+3734. **Accepted: the 21 adverts and 9 small news of the newspaper, with their lines and their font** (2026-12-29, the designer; E-0735, on point 3732). Verbatim: "yes they match now, very good.  save and record." In the assets repo `v6/newspaper/`; how the game shows them: [woodcuts.md](../design/woodcuts.md) section 4.
+
+3735. **The sprite pass runs on everyone** (2026-12-29, the designer, asked whether to start with a trial of 20: "do all"). E-0737: cut out, height, effect points, and the pairs lined up so nobody jumps (FT-171), 6,212 mercs and thralls, then 4,608 enemies. The nine men's splashes stay with the other session.
 
 3736. **A decoration inside a building is for looks only; the Farm rests all winter, as now** (2026-12-29, the designer; E-0736). Verbatim: "decoration is looks only. (2) yes farm rule doesnt change." So no food for all 4 winter weeks.
 

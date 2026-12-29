@@ -2,7 +2,7 @@
 
 **The one place for how a game begins** (D-1103 point 2898): the scenario, the difficulty, character creation (the avatar), the companions, the home on the map, the name and the flag. It replaces the Scenarios and Avatar page (in git before 2026-12-27: `docs/design/scenarios-avatar.artifact.html`) and the notes that were spread over future-todo, the blueprint and other pages; they point here. The numbered points are D-1103's, with the designer's exact words; the older decisions stay as records.
 
-**Status: the system is ACCEPTED (2026-12-27, point 2925), every part of it.** Only one scenario for now. **Its screens and the opening story are accepted too** (2954): "The concept art" below. Page with a playable try-out: https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX (E-0693 `page/`; the try-out is a rough form for the rules, not a screen).
+**Status: the system is ACCEPTED (2026-12-27, point 2925), every part of it.** Only one scenario for now. **Its screens and the opening story are accepted too** (2954): "The concept art" below. **The points, with every price, and the clickable interface: https://claude.ai/artifact/KFYd1jCCZnsdijm5xHRWz2** (E-0693 `points/`; it takes the prices from `page/roll.js`). The older page of the whole start (E-0693 `page/`) can no longer be opened.
 
 ## The start, in order
 
@@ -60,7 +60,7 @@ Everything is filled in when it opens; one click begins (2925).
 - **Who you are is free:** gender, race (with its small plus and minus), voice (one of 165, E-0684), background, fighting style, move, name and title. **The face is only a picture and no part of this system** (2914).
 - **What you can do costs points:** skills, attributes and traits, one pool, at the prices above.
 - Points not spent are lost; below zero the game can't begin.
-- **At most three traits of character, three of body, one mood.** Three of body is new and holds for every unit in v6 (2914; until now two); in rolls as rare as now, 0 to 3 at 70, 25, 4, 1% (Claude's numbers). The most one can get back is 56 points.
+- **At most three traits of character, three of body, one mood.** Three of body is new and holds for every unit in v6 (2914; until now two); in rolls as rare as now, 0 to 3 at 70, 25, 4, 1% (Claude's numbers). The most one can get back is 66 points (56 with one attribute kept at 10).
 - **Goals raise only these points, never the rolls.** For comparison: a roll of yours is worth about 58 (middle), the best of 20 rolls about 100 (E-0693).
 - **Your last self is offered again** in the next game: voice, name and title, the points to spend anew.
 
