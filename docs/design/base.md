@@ -136,6 +136,7 @@ The designer: "add song of syx style of resource "decay", including gold (inflat
 
 ## Calendar (D-0426, built)
 
+- **v6: a season lasts 4 weeks, a year 16** (D-1103 point 2001); how long winter stops the food then is the balance's to settle. v5:
 - **A year of 12 weeks in four seasons** (Spring, Summer, Autumn, Winter, 3 weeks each); game week 1 is the year's week 2, so the first winter is weeks 9 to 11, then weeks 21 to 23 and so on (Claude's proposal in D-0426; numbers in params `P.calendar`, the balancer's). A save keeps its calendar (`s.calendar.startAt`); an old save gets it from its week.
 - **v6: the year's first week has no events;** its paper is a special edition about the year before (D-1103 point 3419, [events.md](events.md)).
 - **In winter the Farm grows no food** (D-1103 point 1097, the designer: "winter should only block farm food. should not affect like pasture etc. too much micro otherwise"; it was the Farm, the Pasture and the Hunter's Lodge): the Farm makes none of its food goods; its flax takes the work, the Pasture and the Hunter's Lodge go on, and the Kitchen still cooks from stock (Claude's reading of "food production may be halted"). Food does not spoil, so stockpiling is the answer, and the Market's food costs ×2 in a winter week.

@@ -15,6 +15,7 @@ header p{color:var(--dim);max-width:75ch;margin:6px 0}
 .row{background:var(--panel);border-radius:10px;padding:12px;margin:0 0 18px}
 .row h2{font-size:18px;margin:0 0 8px}
 .row h2 span{color:var(--dim);font-weight:400;font-size:14px}
+.tag.ok{background:#7fb069}
 .tag{display:inline-block;background:var(--acc);color:#1b1714;border-radius:4px;padding:1px 7px;font-size:13px;margin-left:6px}
 .pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
 figure{margin:0}
@@ -28,8 +29,8 @@ dialog::backdrop{background:#000c}
 </head>
 <body>
 <header>
-<h1>Heavy men with the bulge: the first 20 redraws</h1>
-<p>Old picture on the left, new on the right. The new prompt is the old one with the new body words, plus the bulge line right after the trousers. Nothing old is replaced until you accept.</p>
+<h1>Heavy men with the bulge: all 167 redraws</h1>
+<p>Old picture on the left, new on the right. The new prompt is the old one with the new body words, plus the bulge line right after the trousers. Nothing old is replaced until you accept. The first 20 are accepted; the wolfkin debt collector (three arms) is drawn again, after them; all the rest are drawn.</p>
 <p><span class="tag">holds something at the waist</span> marks the 3 men whose pose was left as it was, to see whether it hides the front. <span class="tag">line missing before</span> marks men whose old picture was drawn without the bulge line.</p>
 </header>
 <main id="list"><p>Loading…</p></main>
@@ -40,7 +41,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const big=document.getElementById('big'),bi=document.getElementById('bigimg');
 fetch('rows.json').then(r=>r.json()).then(rows=>{
   document.getElementById('list').innerHTML=rows.map(r=>`<section class="row">
-<h2>${r.n}. ${esc(r.name)} <span>${esc(r.id)} · ${esc(r.body)}</span>${r.held?'<span class="tag">holds something at the waist</span>':''}${r.had?'':'<span class="tag">line missing before</span>'}</h2>
+<h2>${r.n}. ${esc(r.name)} <span>${esc(r.id)} · ${esc(r.body)}</span>${r.held?'<span class="tag">holds something at the waist</span>':''}${r.had?'':'<span class="tag">line missing before</span>'}${r.first&&r.id!=='wolfkin-man/intimidation-3'?'<span class="tag ok">accepted</span>':''}</h2>
 <div class="pair"><figure><figcaption>Old</figcaption><img loading="lazy" src="img/old-${esc(r.k)}.webp" alt="old"></figure>
 <figure><figcaption>New</figcaption>${r.new?`<img loading="lazy" src="img/new-${esc(r.k)}.webp" alt="new">`:'<div class="wait">still drawing</div>'}</figure></div></section>`).join('');
 });

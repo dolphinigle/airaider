@@ -1003,13 +1003,13 @@ The designer (2026-12-25), verbatim: "ok make sure everything is written down et
 
 ## FT-118 — v6: build the lootbox: the list in the Warehouse and the opening
 
-**Status:** open, v6; the boxes' art, the motion and the sounds are done, most items' own pictures are not · **Reported:** 2026-12-25 (D-1103 points 2356, 2366, 2372, 2373, 2379, 2381)
+**Status:** open, v6; the boxes' art, the motion, the sounds and every item's picture (E-0670, E-0660) are done · **Reported:** 2026-12-25 (D-1103 points 2356, 2366, 2372, 2373, 2379, 2381)
 
 The designer (2026-12-25), verbatim: "and since you already drew the chests etc, pls also put it in notice so the implementor knows what to do". **Changed 2026-12-27 (points 2949, 2956): it waits on the page Fortune and opens there with recruits, captives and relics, up to five together.** Before: a won box waits on the Warehouse's Lootboxes tab until the player opens it, one at a time; it opens in the fort's foyer and its finds come up on cards. **Start at [concept-art.md, "The lootbox: notes for the v6 implementor"](design/concept-art.md#the-lootbox-notes-for-the-v6-implementor-ft-118):** the rules, the files, the steps with their times and sounds. Art: `docs/img/concept-art/lootbox/boxes/`.
 
 ## FT-119 — v6: loot on cards on every screen
 
-**Status:** open, v6; needs most items' own pictures · **Reported:** 2026-12-25 (D-1103 points 2383, 2384, 2386)
+**Status:** open, v6; every item's picture is drawn (E-0670, E-0660) · **Reported:** 2026-12-25 (D-1103 points 2383, 2384, 2386)
 
 The designer (2026-12-25), verbatim: "small cards looks best for quest board, and making it consistent rhroughout. yea cards are generally best i think." Every reward is a loot card with its rarity's band: small on the quest screens, large when it is won. **Start at [concept-art.md, "Loot on cards everywhere"](design/concept-art.md#loot-on-cards-everywhere-notes-for-the-v6-implementor-ft-119).** The opened lootbox is FT-118.
 
@@ -1122,7 +1122,7 @@ The designer, verbatim: "the TUTORIAL or first weeks' hints will be in the form 
 - **Families, each a tree of small paths like "The first quest"; a finished path pays points and opens more, so the player is not overwhelmed** (point 2964).
 - Families so far (points 2972, 2982, 2986): Quests, Side quests, Prestige, **Morale** (never "Needs"), **Manpower** (never "People"), Production (*Claude's*, was Farmland and Industry), Buildings, **Efficiency** (toggles, point 3011), Gold and the Market, **Fortune** (opening chests and the rest, point 3005), **Relics**, **Items**, Captives, Thralls, Factions. One goal teaches the Prestige buildings' unique bonus.
 - **A tutorial first, achievements second; never tedious; no step names which building or good to pick, so nobody is forced into one order** (point 3013); no step that is done by itself, like serving a need (point 3026); no step needs a building that no step before it told the player to build (point 3044), nor an upgrade no step told them to buy (point 3051). Morale's later paths end in plain levels: 7, then 10, 15, 20 (point 3028).
-- **51 paths of 2 to 5 steps (one of 7, one of 9), and goals ARE the achievements** (points 2991, 2992): no second list. **Every path pays the same** (point 2998); *Claude's:* 3 points, so any 20 reach 100 and all 51 reach 193. The list: E-0696 `paths.py`.
+- **51 paths of 2 to 5 steps (one of 7, one of 9)** (point 2991); the 106 achievements are a page of their own, 1 creation point each (point 3723). **Every path pays the same** (point 2998); *Claude's:* 3 points, so any 20 reach 100 and all 51 reach 193. The list: E-0696 `paths.py`.
 - **Some paths go in any order,** like "Well prepared" (point 3001); their card says so. The others are numbered.
 - **"A great name" follows "A name for yourself": reach rung 21, 22, 23, 24, 25** (points 3010, 3015); it can be finished once those rungs exist (FT-104).
 - **Every step TEACHES something the player needs to play** (point 3010); opening a screen, like the Bestiary, is never a step.
@@ -1245,7 +1245,7 @@ The designer, verbatim: "pls add note for v6: when in shortage goods priority sh
 The designer: "newspaper engraving is NOT done generating, we want way more so the ads are randomly picked not the same vo erna dn over".
 
 - **What:** the paper's filler (points 2000, 2001, 2017): boxed adverts and unrelated small news, each a Newspaper Engraving with one line of text; and the large picture of a week with no events. The game picks by chance and does not repeat one until the pool is through *(Claude's)*.
-- **How many (point 2896):** about 200 adverts, 100 small news, 50 large pictures.
+- **How many (point 3720, over 2896):** about ten adverts for now, more when they are needed (E-0735, `adverts.txt`); the 200, 100 and 50 are no longer asked for.
 - **Style:** Newspaper Engraving ([woodcuts.md](design/woodcuts.md), section 4); the sample is `docs/img/concept-art/paper/style-newspaper-engraving.jpg`, the words are in E-0615 `prompts/FPE.txt`.
 - **First:** a table, one plain sentence a picture with its line of text (docs/design/tables.md); then size, why and price to the designer; one picture; then the rest. No children, no young animals; nothing that reads as real company news.
 
@@ -1485,12 +1485,11 @@ The designer, verbatim: "also add todo: for every apri of archetype we want a na
 - **Where it shows:** at the bottom right of the unit's page, in quiet grey, no label (E-0732).
 - *Claude's:* a name reads as a kind of person, never as a title or an epithet. A few dozen to the designer first.
 
-## FT-174 — v6: what a faction's envoy says at the quest's start
+## FT-174 — v6: what a faction's envoy says at the quest's start, and the merc's answer
 
-**Status:** next, a pilot first (point 3700); v6 content (v6-todo.md B24) · **Reported:** 2026-12-29 (D-1103 point 3696)
+**Status:** the envoys' personalities, 36 lines and the reply bubble accepted (point 3712); the 8,505 merc replies written and accepted (point 3722); next, the envoys' own 6,300 lines; v6 content (v6-todo.md B24) · **Reported:** 2026-12-29 (D-1103 point 3696)
 
-The designer, verbatim: "add todo after this: the envoy dialogue at quest start should be different than quest text. its the envoy DIRECTLY speaking, so shorter".
+The designer, verbatim: "add todo after this: the envoy dialogue at quest start should be different than quest text. its the envoy DIRECTLY speaking, so shorter". "the ultimate goal is, for every quest text, we have the corresponding "opening dialogue". it should be short and like a normal quest dialgoue thing. for example, "The undead are weak to fire" etc." (point 3701) "when talking it should be the envoy personality showing" (point 3702) "the texts should reflect that the company is taking up on their offer, as context. in game, the merc will reply too, if ai is on ai will also write both the envoy and the reply dialogue. with no ai, the merc should have a dialogue for replying to them, e.g., several options per combination of (archetype, gender, faction) maybe?" (point 3704) "ahve one writer writes MOST of it instead of one per writer, to make them varied" (point 3712)
 
-- **What:** on the quest screen before the first stop the envoy speaks in the bubble ([concept-art.md](design/concept-art.md), "The envoy speaks"). Until these lines are written the bubble shows the quest's own text (E-0683), which is written for the quest board. The envoy stands before the squad and talks to them, so it is a new line, and shorter.
-- **How many:** to settle: at the most one for each of the 6300 faction texts in E-0683, so that what he says fits the quest just taken.
-- *Claude's:* it keeps to the quest's story, in the faction's voice, and fits the two "work" pictures (he points, reads, hands over, names a price). A few to the designer first, then the bulk ([prompts.md](design/prompts.md)).
+- **The rules, the accepted lines, how many and how to write them:** [E-0725 README](../experiments/E-0725-faction-envoys-and-leaders-for-v6-who-they-are-then-their-pi/README.md) step 4. **The personalities:** [factions.artifact.html](design/factions.artifact.html). **The scene:** [concept-art.md](design/concept-art.md), "The envoy speaks".
+- **To build in v6:** the envoy speaks, then a merc of the squad answers, before the first stop. AI on: one call writes both, from the quest's text, the envoy's personality and the merc's archetype entry.

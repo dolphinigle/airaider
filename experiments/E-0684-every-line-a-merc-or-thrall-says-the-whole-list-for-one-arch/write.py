@@ -172,6 +172,7 @@ def parts(v, groups, skills=None):
     """the calls of one voice, in order"""
     out = []
     for g in groups:
+        if g != 'own' and not L.moments(g, v): continue  # a thrall never answers an envoy
         if g == 'own':
             sx = L.genders(v); sk = [x for x in list(L.S['main'][1]) + [y for y in L.S['job'][1] if y not in L.S['main'][1]] if not skills or x in skills]; k = L.own_keys(v, skills); size = int(opt("--size", 12))
             out += [[x for x in k if x.split('/')[1] in sk[i:i + size] and L.sex(x) == y] for j, i in enumerate(range(0, len(sk), size)) for y in (sx if j % 2 == 0 else sx[::-1])]

@@ -15,7 +15,7 @@ FAM=[
 ('r','Relics','A relic makes the one who holds it stronger. Everybody can hold one.'),
 ('x','Items','An item is used up on somebody: it heals a wound, teaches a skill, or adds a star.'),
 ('c','Captives','People caught on quests. Train them and sell them, make them thralls, or win them over as mercs.'),
-('t','Thralls','Thralls work without a wage and take half the manpower of a merc. But they must be kept under control.'),
+('t','Thralls','Thralls take half the manpower of a merc, get no wage and use fewer goods. But without enough Control they lose Terror and work badly.'),
 ('f','Factions','Nine factions live around you. The more one of them likes you, the more they give: quests, gifts, and people of their own.')]
 # id, name, opened by, hard, in order, steps (text, what its card explains)
 PATHS=[
@@ -101,5 +101,5 @@ TOP={'q1': 'The big weekly adventure.', 'q2': '', 'q3': 'Medium quests are harde
 'r1': 'Relics make their holder stronger. Every unit can hold one.', 'r2': '', 'r3': 'Value unlocks rarer bonuses. Stars make bonuses more likely to have high stars.',
 'x1': 'Items have variable effects. Use them from the Items menu.',
 'c1': 'Captives are your prisoners. Each needs a pen.', 'c2': 'Only trained captives can be sold.', 'c3': 'Some clients want a captive with a certain skill, and pay more.',
-'t1': 'Thralls get no wage and take half the manpower of a merc.', 't3': 'Every thrall has Defiance, which grows with their level. If it is higher than your Control, Terror falls.', 't6': 'More thralls mean more Defiance, so you need more Control.', 't2': 'Terror is needed for thralls to level up, similar to how Morale is needed by mercs to level up.', 't4': '', 't5': '',
+'t1': 'Thralls take half the manpower of a merc, get no wage and use fewer goods. But they need Control to work well.', 't3': 'Every thrall has Defiance, which grows with their level. If it is higher than your Control, Terror falls.', 't6': 'More thralls mean more Defiance, so you need more Control.', 't2': 'Terror is needed for thralls to level up, similar to how Morale is needed by mercs to level up.', 't4': '', 't5': '',
 'f1': 'The Envoy’s Office increases a faction’s favor. Favor naturally falls over time: the higher it is, the faster it falls.', 'f2': 'Quests for a faction also pay favor. In a conflict you may lose favor with the other side.', 'f3': 'Factions send blueprints, recruits and gifts, as long as you maintain their favor.', 'f4': '', 'f5': '',}

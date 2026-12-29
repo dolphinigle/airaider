@@ -4,7 +4,7 @@ Word for word, from the Play view (https://claude.ai/artifact/JWW6FVG2rYAKdxsoAT
 
 **Order the designer set:** the unit's page with bio and archetype FIRST (E-0732, https://claude.ai/artifact/8Gs9xYAsEzvZqsUeD9EevV), shown and picked; then the rest.
 
-**State:** the unit's page is shown, waiting for the designer's pick. Nothing else below is done yet.
+**State:** accepted and saved: the unit's page (D-1103 point 3698), the Market, the fort's goods bar, Morale and Terror (point 3711). The Training Pit's and Hall's building pages and the Warehouse (point 3716). **Everything below that is only a note is written into the design pages (point 3713).** The mocks, all accepted: the AWAY stamp (accepted, point 3715; mercs and thralls keep one screen, captives another, the code shares the list: point 3714), the reveal screens (accepted, point 3719: the black see-through cards stay, only the texts changed). The early quest board with bare planks above the wide map: accepted (point 3718).
 
 > Your companions (start-4-companions): just add note to implementor: "we ride togehter" should be "found the company". no need redo. 
 > The fort in the middle of the game (fort-1-busy): pls note some of the left menu is missing, add as necessary. for example: embassy, past newspaper. they should be unlocked as appropritae, for example, past newspaper unlocked when you finish your first year.
