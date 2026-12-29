@@ -44,5 +44,5 @@ The whole procedure, for v6's live pictures: [live-pictures.md](../../docs/desig
 
 1. When the cutting ends: `lines.py`, `lost.py`, `gaps.py` over all, and the bad ones again.
 2. When the read ends: `final.py build`; the pairs over all; read once more what failed.
-3. The enemies: their own columns first, their own layout (four over three), no pair but wind-up and attack.
+3. The enemies and envoys are read by folder 4 (E-0744 `bulk_units.py`, 30 December 2026): not here. When that session says its run has ended, this one packs the enemies' sheets as WebP with one data file each, **from its cut-outs** (E-0744 `raw/units/cut`, 8 clear pixels added on every side), never cut again, or the points do not fit.
 4. The set: the cut sheets as WebP with one data file each; then the magenta PNGs to Drive (`docs/archive.md`).
