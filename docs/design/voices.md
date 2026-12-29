@@ -95,7 +95,11 @@ One set for every personality and disposition, him and her.
 | **The same thing** | slow and unhurried |
 | *Not heard, guessed to work* | personalities (cheerful, brooding), robotic |
 
-**Google's own voices, as a source of ideas** (all 2,150 read, E-0751 `library.py`). 30 studio voices and 2,120 more, nearly all office, radio and teaching voices: none is a fantasy character, none is acted. They are put together from a few parts: an age, **a job** (radio host, librarian, grandparent, tour guide, comedian), a place, **a situation** ("comforting someone who is stressed", "sitting next to you on the bus", "in an Oscar-winning film") and one of 57 ways of speaking ("light, airy, and precise"; "textured, resonant, and soothing"; "slightly dry humor"; "a touch of natural vocal fry at phrase ends"; "soft breathy onsets"). *Claude's ideas, not tested:* a job of our world in the description ("an innkeeper", "a stern judge") and a situation.
+**Google's own keywords** (every description of its 2,150 ready voices read, E-0751 `library.py`; they are office, radio and teaching voices, none a fantasy character). *Not heard yet, except those in the table above:*
+
+- **Sound:** textured, resonant, rich, full-voiced, velvety, smooth, polished, mellow, soft, soft-edged, light, airy, breathy, bright, crisp, clear, cool, warm, deep, husky, gravelly, vocal fry.
+- **Pace and energy:** fast-paced, energetic, high-energy, excitable, lively, animated, vibrant, upbeat, breezy, unhurried, laid-back, relaxed, easy-going, measured, steady, even.
+- **Manner:** confident, commanding, authoritative, firm, direct, no-nonsense, serious, grounded, hard-hitting, precise, articulate, mature, passionate, eager, curious, enthusiastic, cheerful, colorful, fun, witty, dry humor, casual, friendly, gentle, mild, polite, patient, hearty, soothing, comforting, reassuring, reflective, intimate, soft-spoken, inviting.
 
 **Our rules:**
 
