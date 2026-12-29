@@ -47,6 +47,12 @@ if (qualities.O/'measure.json').exists():
     (O/'words.json').write_text(json.dumps({k: mp3(k) for k in K if old_(k)}))
     new.insert(1, new.pop(next(i for i, t in enumerate(new) if t['id'] == 'voices'))); new.insert(2, dict(id='words', name='Which words work', lead='Gemini makes a voice from a sentence; this tests which words it plays. Every voice is "A man (woman) in his (her) thirties with a ... voice", with only the word changed. Start with Plain. The last six are whole characters with their own lines.', cols=[], n=3, rows=qtab.rows(secs)))
     if 'textured-man_1' in K: (O/'more.json').write_text(json.dumps({k: mp3(k) for k in K if new_(k)})); new.insert(2, dict(id='more', name='More words', lead='Twelve of the keywords Google uses for its own voices, not heard before. As in the last test: only the word changes, and Plain is the same person without it.', cols=[], n=3, rows=qtab.rows(secs, True)))
+import demo
+K = {k: demo.O/'clips'/f'{k}.wav' for k in demo.J}
+if all(f.exists() for f in K.values()):  # ten of the new voices to hear
+    for k, f in K.items(): a, r = check.pcm(f); C[k] = (*check.trim(a, r), r)
+    top = max(C[k][1] for k in K); (O/'demo.json').write_text(json.dumps({k: mp3(k) for k in K}))
+    new.insert(0, dict(id='demo', name='Ten voices', lead='Ten of the 383 new voices, four lines each. Under each name is the sentence Gemini made the voice from. First takes, nothing picked.', cols=[], n=4, rows=demo.rows(secs)))
 h = old[:m.start(1)]+json.dumps(new+D, ensure_ascii=False).replace('</', '<\\/')+old[m.end(1):]
 h = h.replace('<title>Voices by direction</title>', '<title>The voices of v6</title>').replace('<h1>Voices by direction</h1><p>Under each button is the exact direction the clip was given. First takes, nothing picked.</p>', '<h1>The voices of v6</h1><p>What they say and when, how each of them sounds, and the test clips so far.</p>')
 h = h.replace('</style>', '''table{border-collapse:collapse;width:100%}th{text-align:left;font-weight:500;color:var(--dim);font-size:15px}td,th{padding:9px 16px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}td>b{font-size:18px}td small{display:block;color:var(--dim);font-size:15px}.new{font-weight:700;font-size:14px;color:var(--hot);margin-left:7px}td q{display:block;font-weight:700;quotes:none}td q small{font-weight:400;display:inline;margin-left:6px}

@@ -42,6 +42,8 @@ Google's library of 2,150 ready voices (`library.py`) shows the words Google use
 
 **From scratch, by keywords** (point 3857): the versions above were changed word by word; now `keywords.txt` gives each person an age, two or three heard keywords and the personality, chosen anew; `keywords.py` checks and makes the sentences. This is the version on the page. A fresh reader (Opus) then found 27 to cast better, mostly pairs who would sound the same; all 27 changed.
 
+**Ten to hear** (2026-12-30, the designer: "ok demo a few first.", "by demo i mean 3-4 voicelines each / demo like 10"): `demo.py`, ten voices far apart, five him and five her, four lines each; all 40 clips made, none refused, about $0.16. Tab "Ten voices"; waits for the designer's ears. "Robotic" is heard here for the first time (thrall: Brainwashed, her).
+
 ## Next
 
 The designer looks over the voices -> copied into archetypes.md (`python3 voices.py write`); hear a few; then the texts.
