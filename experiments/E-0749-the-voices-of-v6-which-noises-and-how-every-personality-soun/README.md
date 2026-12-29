@@ -16,10 +16,23 @@ The designer, 2026-12-29 (D-1103 point 3824): "pls propose in that artifact ALL 
 
 ## Setup
 
-- `noises.py`: 19 kinds of noise, 36 clips a set (today 9 kinds, 12 clips), with where, how often and the tsundere as an example. "Where" and "how often" of the existing ones are read from v5 (`v5/src/web/voice.ts`, `screens/Run.tsx`, `quest/beats.ts`) and [sound.md](../../docs/design/sound.md); of the new ones they are *Claude's* proposal.
+- `noises.py`: the kinds of noise, with where, how often and the tsundere as an example. "Where" and "how often" of today's come from v5 (`v5/src/web/voice.ts`, `screens/Run.tsx`, `quest/beats.ts`) and [sound.md](../../docs/design/sound.md); of the new ones they are *Claude's* proposal.
+- `awakening.py`: counts the voice calls in Fire Emblem Awakening's script (a decoded copy, github.com/AyraHikari/FireEmblemAwakening-Indonesia; not kept here).
 - `voices.txt`: how each of the 199 personalities and dispositions sounds, him and her, 383 voices, written by one writer side by side from their entries in [archetypes.md](../../docs/design/archetypes.md). `python3 voices.py` checks (every name, the genders, no two the same); `python3 voices.py write` puts them into that document and `tools/pools/archetypes.json`.
 - `python3 page.py`: the page, with the clips of [E-0748](../E-0748-one-character-by-voice-directions-how-much-to-tell-gemini-an/README.md) after the tables. https://claude.ai/artifact/FcBcK6gW4qDBqBZcP5Ddnz (slug `764982d8-44c0-4651-bff7-a79801268a1b`; send only `index.html`).
 
 ## Result
 
-Waits for the designer. Then: one character recorded in full, heard, and only after that the lines of the others.
+**How Fire Emblem Awakening does it** (its whole script, 42,117 times that somebody starts to speak):
+
+- **94% of them play one clip, as the person starts;** 2% play two; the following boxes of the same person are silent.
+- **40 characters have about 31 dialogue clips each** (22 to 51), apart from their fight clips. The 10 most used make 71% of all plays.
+- **The writer picks a clip for each line by hand.** A clip goes with one face only 63% of the time: what it follows is what the line does (asking, calling out, a laugh, annoyed, "what?!", hesitating, sad, proud).
+- **Faces shown:** plain 39%, smiling 21%, pained 21%, angry 12%, cool 6%. Our set had nothing for the pained fifth.
+- **Its weak point:** a review calls it hit-or-miss, for the clip does not always fit the text (Nintendo Life, 2013). So ours say as little as possible.
+
+**Round 1** (point 3824): 19 kinds, 36 clips. The designer took out the start of a fight, a friend falls, we won, hit hard and nearly beaten; kept a big blow and knocked out (point 3826).
+
+**Round 2:** 26 kinds, 49 clips: 18 for dialogue (29 clips), 4 answers to a click, 4 in fights; three more ideas (first meeting, goodbye, clicked too often). The voices have texture instead of accents. Waits for the designer. *Claude's plan for choosing the clip:* each of the 313 written moments gets its kind once, by hand; with the AI on, the writer names the kind in the same answer as the line.
+
+After it: one character recorded in full, heard, and only then the lines of the others.
