@@ -26,7 +26,7 @@ To draw one again: change its row, delete `raw/pics/<id>.png`, then 2 (`make.py`
 
 ## Result
 
-**All 85 drawn and in the game's files** (the pilot of eight accepted and the rest ordered, point 3767; the designer has not looked at the other 77 yet): 12 rooms in spring, autumn and winter, 49 in winter. Page, every room beside its usual picture: https://claude.ai/artifact/Y5MT2Qh72QcqbSZLsvVYJm.
+**All 85 drawn and in the game's files** (accepted, point 3788; the pilot of eight, point 3767): 12 rooms in spring, autumn and winter, 49 in winter. Page, every room beside its usual picture: https://claude.ai/artifact/Y5MT2Qh72QcqbSZLsvVYJm.
 
 - **Everything stays in place:** 0 or 1 pixel moved in all 85, at 1774 x 887. No picture of the 77 had to be drawn again; four of the pilot were.
 - **What the row does not name stays summer:** full fruit crates in spring, white flowers in the pots under the snow. So a viewer lists plants, stored food and water in the usual picture first, and a fresh reader holds each row against that list. The reader found about 45 rows to mend: flowers in pots, baskets of apples in the snow, tables without snow, snow under a roof.
