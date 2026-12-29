@@ -75,5 +75,5 @@ The designer (D-1103 point 3804): "oversee particle work. specifically, marking 
 
 ## Next
 
-- The lands: the designer's word on the three mended ones; then what winter freezes.
+- The lands are accepted (point 3831); `landseasons.py` looks at every mark again in winter, spring and autumn.
 - When a set is finished: 20 by chance shown, then all marks into the one data form with `light` (v6-todo B35).
