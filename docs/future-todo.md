@@ -1525,3 +1525,8 @@ The designer, 2026-12-29 (D-1103 point 3812): "(add todo to add this voice gener
 - **What it is:** where the player remakes a unit's look and lines, also a new voice: described in words or taken from the unit's personality, then its clips recorded. Paid from the AI credit.
 - **The price** *(Claude's arithmetic, at Gemini's prices from January 2027 and ai-credit.md's rate)*: a voice about 7 credits, its 12 clips about 4, so about 11 for a whole new voice; a line said again about a third of a credit.
 - **To design:** hearing the voice before keeping it, and going back to the old one. **To settle before the build:** Google keeps 200 made voices a project, so a player's voice is made, recorded and let go; and the limits of requests a day for all players together.
+
+## FT-177: Versions and version numbers for Steam (the designer, 2026-12-29)
+
+- **The designer:** "add todo for steam ensure we ahve versioning and version numbers".
+- *Claude's reading:* every build has its own number, shown in the game and named in crash reports; every save says which version made it, and an older save still opens after an update. How saves are kept: D-1230, "Saving, updates and release checks". In the core list: [v6-todo.md](v6-todo.md) C44.
