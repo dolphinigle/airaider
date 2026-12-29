@@ -23,4 +23,9 @@ Every sheet gets one look, so the question must be complete before the bulk read
 
 ## Result
 
-Open.
+- **Three people through the new question:** 9 calls, all answered; a work spot with sparks for the smith, a throw spot for both throwers. Not judged for place yet.
+- **The pose texts, read (29 December 2026):** [the report](pose-read-report.md): eight additions, nine wordings that go wrong, four things to drop. The additions are proposed to the designer; the wordings and drops are Claude's to apply.
+
+## Next
+
+The designer picks from the additions; then the question is finished and the 30 of `pilot.json` are read once.
