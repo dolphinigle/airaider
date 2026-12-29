@@ -1238,7 +1238,7 @@ The designer, verbatim: "btw add note for building later when we do the building
 
 **Status:** drawn, E-0740; to build in v6 · **Reported:** 2026-12-26
 
-**All 157 are drawn and described (points 3769 to 3786, 3790): [decorations.md](design/decorations.md).** Open, the designer's: does a new company start with the decorations won in earlier ones? What follows is the older plan.
+**All 157 are drawn and described (points 3769 to 3786, 3790): [decorations.md](design/decorations.md).** Those won in earlier games are kept in every new company (3797). What follows is the older plan.
 
 The designer (D-1103 point 2833): "i suggest it should b ethe same with the fort (which is the same with sprites) so it all blends?" The accepted Decorate screen (E-0685) shows v5's 48 pictures as placeholders. The list: `v5/src/engine/data/decor.ts`; the style: [scene-art.md](design/scene-art.md#quest-curios), the sprites' own line, on transparency. The list can grow far beyond 48. Concept and art concept tables first (points 2831, 2832), size and price proposed before drawing. Near it: trophies from achievements (FT-062), decoration slots in buildings (FT-144). The menu's Relics icon is missing too (E-0670 has none; the mock uses a pot).
 
