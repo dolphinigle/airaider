@@ -35,4 +35,6 @@ The designer, 2026-12-29 (D-1103 point 3824): "pls propose in that artifact ALL 
 
 **Round 2:** 26 kinds, 49 clips: 18 for dialogue (29 clips), 4 answers to a click, 4 in fights; three more ideas (first meeting, goodbye, clicked too often). The voices have texture instead of accents. Waits for the designer. *Claude's plan for choosing the clip:* each of the 313 written moments gets its kind once, by hand; with the AI on, the writer names the kind in the same answer as the line.
 
+**Round 3** (point 3828): goodbye, first meeting, clicked too often and Proud out, "Leave it to me" in, Given a gift merged into Thankful: 25 kinds, 50 clips; "the rest looks fine". Price, from what 60 batch clips cost ($0.00024 each) and $0.0149 a voice: 383 voices $5.7 and 19,150 clips $4.7, about $10.4 before 1 January 2027 and twice that after. `record.py` records one whole set (the tsundere first).
+
 After it: one character recorded in full, heard, and only then the lines of the others.

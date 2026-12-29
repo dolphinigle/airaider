@@ -6,8 +6,21 @@ old = (E8/'raw/page/index.html').read_text(); m = re.search(r'const D=(\[.*?\]),
 for t in D: t['name'] = 'Test: '+t['name'].replace('Tsundere: ', 'tsundere, ')
 F = collections.OrderedDict()
 for k, (a, b) in voices.V.items(): F.setdefault(voices.DOC[k]['family'], []).append([k.replace('thrall: ', ''), voices.DOC[k]['who'].split('. ')[0].rstrip('.')+'.', a, b])
-new = [dict(id='noises', name='The noises', kind='noises', lead=f"{noises.KINDS} kinds, {noises.CLIPS} clips for each personality and disposition, him and her. Out, as you said: a fight begins, a friend falls, we won, hit hard, nearly beaten. The dialogue part now works as in Fire Emblem Awakening. I counted its script: 40 characters with about 31 dialogue clips each, and 94 of 100 times somebody starts to speak, one of them plays.", groups=noises.N),
+new = [dict(id='noises', name='The noises', kind='noises', lead=f"{noises.KINDS} kinds, {noises.CLIPS} clips for each personality and disposition, him and her. In a dialogue one clip plays as somebody starts to speak, as in Fire Emblem Awakening.", groups=noises.N),
  dict(id='voices', name='The voices', kind='voices', lead=f'How each of them sounds: {sum(bool(x) for p in voices.V.values() for x in p)} voices. Texture instead of accents (raspy, husky, breathy, nasal); only the outsider and the country soul keep an accent. These are the exact words Gemini gets to make the voice.', groups=list(F.items()))]
+import record, check, base64, subprocess
+C = {}
+for k in record.J:
+    if (record.O/f'{k}.wav').exists(): a, r = check.pcm(record.O/f'{k}.wav'); C[k] = (*check.trim(a, r), r)
+if C:
+    top = max(m for _, m, _ in C.values())
+    def mp3(k):
+        a, m, r = C[k]; g = 28000/top*(1 if m > .3*top else min(2, .3*top/max(m, 1))); pcm = check.array.array('h', (max(-32768, min(32767, int(v*g))) for v in a)).tobytes()
+        return base64.b64encode(subprocess.run(['ffmpeg', '-loglevel', 'error', '-f', 's16le', '-ar', str(r), '-ac', '1', '-i', '-', '-b:a', '80k', '-f', 'mp3', '-'], input=pcm, capture_output=True, check=True).stdout).decode()
+    (O/'full.json').write_text(json.dumps({k: mp3(k) for k in C}))
+    key = lambda n, i: f"{n.lower().replace(' ', '-')}-{i+1}"; secs = lambda k: round(len(C[k][0])/C[k][2], 1) if k in C and C[k][1] > 300 else 0
+    new.append(dict(id='full', name='Hear the tsundere', lead='Her whole set with these noises, first takes, nothing picked.', cols=[], n=4, rows=[dict(name=g[0], c=[dict(id=key(r[0], i), label=r[0], text=x[0], dir=x[1], s=secs(key(r[0], i))) for r in g[2] for i, x in enumerate(r[5])]) for g in noises.N]))
+    print({k: secs(k) for k in C if not .25 < secs(k) < 2.5})
 h = old[:m.start(1)]+json.dumps(new+D, ensure_ascii=False).replace('</', '<\\/')+old[m.end(1):]
 h = h.replace('<title>Voices by direction</title>', '<title>The voices of v6</title>').replace('<h1>Voices by direction</h1><p>Under each button is the exact direction the clip was given. First takes, nothing picked.</p>', '<h1>The voices of v6</h1><p>What they say and when, how each of them sounds, and the test clips so far.</p>')
 h = h.replace('</style>', '''table{border-collapse:collapse;width:100%}th{text-align:left;font-weight:500;color:var(--dim);font-size:15px}td,th{padding:9px 16px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}td>b{font-size:18px}td small{display:block;color:var(--dim);font-size:15px}.new{font-weight:700;font-size:14px;color:var(--hot);margin-left:7px}td q{display:block;font-weight:700;quotes:none}td q small{font-weight:400;display:inline;margin-left:6px}

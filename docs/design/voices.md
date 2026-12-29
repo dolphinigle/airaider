@@ -4,7 +4,7 @@
 
 ## What there is
 
-- **Proposed, not accepted (point 3824):** 26 kinds of noise, 49 clips a set, and how all 383 sound: E-0749, https://claude.ai/artifact/FcBcK6gW4qDBqBZcP5Ddnz.
+- **The noises (point 3828):** 25 kinds, 50 clips a set: `noises.py` in E-0749. **Proposed, not accepted:** how all 383 sound: E-0749, https://claude.ai/artifact/FcBcK6gW4qDBqBZcP5Ddnz.
 - **A set for every personality and gender,** the thralls' dispositions too: about 381. The clips of a set today: job, quest and thanks (two takes each), base, happy, angry, surprised, hurt, attack. More situations come once the way of asking is settled (E-0747 README has a menu).
 - **A voice is made from a description,** never picked from a stock list, and kept by its id. Google keeps 200 a project, each for a year after its last use, so a set is recorded soon after its voice is made.
 - **A voice for one merc, made in the game** (D-0781's second use) is Gemini too *(Claude's reading)*.
