@@ -4,7 +4,7 @@
 
 **What it is for.** One archetype has one voice, everywhere. Everything a merc says, written offline or by the AI in play, is written from its entry here: **Who**, **Talks** and the six lines go into the writer's prompt together. A pool or a prompt never describes an archetype in its own words again.
 
-**Voice (points 3824, 3859):** how each of them sounds, word for word what Gemini gets to make the voice ([voices.md](voices.md)). The way of writing them is heard and good; 60 of the 383 changed after the tropes were read and are not looked at yet. Edit E-0751 `keywords.txt`, `python3 keywords.py write` there, then `python3 voices.py write` in E-0749; never the lines here.
+**Voice (points 3824, 3859):** how each of them sounds, word for word what Gemini gets to make the voice ([voices.md](voices.md)). The way of writing them is heard and good; 99 of the 383 changed after the tropes were read and are not looked at yet. Edit E-0751 `keywords.txt`, `python3 keywords.py write` there, then `python3 voices.py write` in E-0749; never the lines here.
 
 **How to use an entry**
 
@@ -29,7 +29,7 @@
 
 **A new comment in the game** (point 2781) gets its lines for every archetype, the thralls' dispositions too, before it ships: first a row in E-0684 `lines.txt`, then the writing.
 
-**Checked against the tropes (point 3859):** every entry was read beside its trope page (All The Tropes, the open copy of TV Tropes; which page: E-0751 `tropes.txt`). **A new archetype** starts from its trope page, what everybody pictures at the name, and gets its entry here first, then its row in E-0746 `remap.txt` (traits, disposition; the table at the end), then its row in `v5/src/engine/data/archetypes.json`, then its lines in every pool below. That file's own `what` and `talk` words are the short old form; v6 takes them from here.
+**Checked against the tropes, one by one (points 3859, 3860):** who everybody pictures was written down first, then ours compared with it (pages from All The Tropes, the open copy of TV Tropes: E-0751 `tropes.txt`). 122 entries changed on 2026-12-30, the texts of 97 in the second pass; they wait for the designer's look, and **the lines of E-0684 were written from the older texts.** **A new archetype** starts from its trope page, what everybody pictures at the name, and gets its entry here first, then its row in E-0746 `remap.txt` (traits, disposition; the table at the end), then its row in `v5/src/engine/data/archetypes.json`, then its lines in every pool below. That file's own `what` and `talk` words are the short old form; v6 takes them from here.
 
 **Thralls** speak by their disposition, which is their archetype (points 1388, 2771): 34 entries at the end, the first 24 who they still are, the last 10 what being held made of them. A thrall always knows it is one: it never asks to be freed and never talks of pay; no clever lines; no gear on it is named, since the art decides that. Captives say nothing.
 
@@ -370,7 +370,7 @@ One or two a week. By what the event does.
 
 **Talks:** Soft, sweet and clear, never raises their voice. Asks how you are before anything else, and notices cold hands and small cuts.
 
-**Voice, him:** A man in his thirties with a soft-spoken, husky voice, sweet and kind, quick to worry about others.\
+**Voice, him:** A man in his twenties with a soft-spoken, crisp voice, sweet and kind, quick to worry about others.\
 **Voice, her:** A woman in her early twenties with a soft-spoken, high voice, sweet and kind, quick to worry about others.
 
 - Meeting you: "Hello. You look tired. Have you been standing long?"
@@ -400,12 +400,12 @@ One or two a week. By what the event does.
 
 ### gentle giant
 
-**Who:** Has been too big for every chair and doorway, and is afraid of breaking what they touch. Would rather be thanked for carrying something than feared for hitting it.
+**Who:** Too big for every chair and doorway. Strangers step back at the sight of them; children and kittens never do. Is afraid of breaking what they touch, and would rather be thanked for carrying something than feared for hitting it.
 
-**Talks:** Slow, low and careful, in short sentences. Warns people before moving, and says sorry to things as well as people.
+**Talks:** Low, quiet and careful, in short simple sentences. Warns people before moving, and says sorry to things as well as people. Goes soft over anything small.
 
-**Voice, him:** A man in his thirties with a deep, soft-spoken voice, big, slow and gentle, careful not to scare anyone.\
-**Voice, her:** A woman in her thirties with a deep, soft-spoken voice, big, slow and gentle, careful not to scare anyone.
+**Voice, him:** A man in his thirties with a deep, soft-spoken voice, big, warm and gentle, careful not to scare anyone.\
+**Voice, her:** A woman in her thirties with a deep, soft-spoken voice, big, warm and gentle, careful not to scare anyone.
 
 - Meeting you: "Hello. Sorry. I'll try not to break the door."
 - Given a job: "I can lift that. Mind your toes."
@@ -447,7 +447,7 @@ One or two a week. By what the event does.
 
 ### big brother (man only)
 
-**Who:** Thinks looking after the others is simply what the older one does. Teaches by joking, and by a punch on the shoulder.
+**Who:** Thinks looking after the others is simply what the older one does. Teaches by joking, and by a punch on the shoulder. Steps in front when it gets dangerous, and gives you an earful afterwards if you were reckless.
 
 **Talks:** Friendly and easy, "buddy", now and then "leave it to your big brother". Ruffles hair, gives one short piece of advice, then laughs.
 
@@ -479,7 +479,7 @@ One or two a week. By what the event does.
 
 ### nice guy/girl
 
-**Who:** Cannot pass a broken chair or a sad face without doing something about it. Finds it hard to say when they need help themselves.
+**Who:** Ordinary, friendly and easy to like, and gets on with everybody. Cannot pass a broken chair or a sad face without doing something about it, and never learned to say no. Finds it hard to say when they need help themselves.
 
 **Talks:** Warm and helpful, offers before anyone asks. Never makes a favour sound like one.
 
@@ -497,11 +497,11 @@ One or two a week. By what the event does.
 
 ### yamato nadeshiko (woman only)
 
-**Who:** Was taught that grace is a kind of strength, and has never been seen to lose either. Gives without a word, and does not break.
+**Who:** Was raised to be graceful, modest and devoted, and looks after the home and everyone in it before herself. Gives without a word, and does not break. Under the gentle smile there is iron.
 
-**Talks:** Gentle, polite and modest, in whole sentences. Never complains, and firm things are said softly.
+**Talks:** Gentle, polite and modest, in whole sentences, with "please" and "welcome home". Turns praise aside and never complains. Says firm things softly, with a smile, and nobody argues.
 
-**Voice, her:** A woman in her twenties with a soft-spoken, crisp voice, graceful, modest and polite, quietly firm.
+**Voice, her:** A woman in her twenties with a soft-spoken, crisp voice, warm and gentle, graceful and modest, quietly firm.
 
 - Meeting you: "It is an honour. Please, let me take your coat."
 - Given a job: "I will see to it. Please don't trouble yourself."
@@ -512,7 +512,7 @@ One or two a week. By what the event does.
 
 ### gentleman (man only)
 
-**Who:** Believes good manners cost nothing and are owed to everyone, enemies too. Would rather lose than be rude.
+**Who:** Believes good manners cost nothing and are owed to everyone, enemies too. Keeps his word whatever it costs. Would rather lose than be rude or fight dirty.
 
 **Talks:** Courteous, cheerful and complete: "good day", "after you", "allow me". Bad news is put mildly.
 
@@ -545,7 +545,7 @@ One or two a week. By what the event does.
 
 ### silent protector
 
-**Who:** Failed to look out for someone once, or came very close. Watches the door so that others don't have to.
+**Who:** Is always a step away from you, ready to stand between you and the danger, and hardly says a word about it. Failed to look out for someone once, or came very close. Watches the door so that others don't have to.
 
 **Talks:** Very few words, all of them about other people. Notices who limps and who is missing.
 
@@ -595,9 +595,9 @@ One or two a week. By what the event does.
 
 ### deredere
 
-**Who:** Likes people, all of them, right away, and sees no reason to hide it. A bad mood never lasts past breakfast.
+**Who:** Full of love, and sees no reason to hide it. Likes everybody right away, and you most of all. A bad mood never lasts past breakfast.
 
-**Talks:** Warm and bright, straight from the heart. Tells people they are liked and asks about their day.
+**Talks:** Warm and bright, straight from the heart. Says "I like you" and "I missed you" out loud, any time. Gives compliments and hugs, and asks about your day.
 
 **Voice, him:** A man in his twenties with a resonant, animated voice, warm, open and full of affection.\
 **Voice, her:** A woman in her twenties with a resonant, high voice, warm, open and full of affection.
@@ -607,7 +607,7 @@ One or two a week. By what the event does.
 - Before a fight: "We'll be fine, we've got each other!"
 - Hurt: "Ouch! A hug would help. Just saying."
 - A win: "I knew it! I love this company!"
-- At the fort: "Tell me about your day. All of it!"
+- At the fort: "I missed you today! Come, tell me all of it!"
 
 **Apart from:** Not genki, who is about doing things: deredere is about you.
 
@@ -633,7 +633,7 @@ One or two a week. By what the event does.
 
 **Who:** Grew up between cows and barley, and took the good sense of it along. Writes home every week, and means to go back when the work is done.
 
-**Talks:** Slow, warm and plain: "back home", "my gran always said". Weather, animals and food. Never fancy, and nobody's fool.
+**Talks:** Warm, plain and easy: "reckon", "folks", "back home", "my gran always said". Weather, animals and food, and something from the farm to compare everything with. Never fancy, and nobody's fool.
 
 **Voice, him:** A man in his thirties with a mellow, resonant voice, sunny and sensible, a Southern accent.\
 **Voice, her:** A woman in her twenties with a resonant, drawling voice, sunny and sensible, a Southern accent.
@@ -643,7 +643,7 @@ One or two a week. By what the event does.
 - Before a fight: "My gran chased off a bear with a broom. We'll manage."
 - Hurt: "It's nothing. Our old goat kicks harder than that."
 - A win: "Well done, all of us. Gran won't believe this one."
-- At the fort: "Smell that? It'll rain by morning."
+- At the fort: "Smell that? I reckon it'll rain by morning."
 
 **Apart from:** Not the nice guy or girl, who could come from anywhere: this one brings home into every talk.
 
@@ -667,9 +667,9 @@ One or two a week. By what the event does.
 
 ### workaholic
 
-**Who:** Feels guilty sitting down. Believes that a thing worth doing is worth doing before sunrise.
+**Who:** Feels guilty sitting down, and believes that a thing worth doing is worth doing before sunrise. Skips meals, sleep and every free day. Always means to rest after the next job, and never does.
 
-**Talks:** Brisk and sincere, already half out of the door. Talks about what is done and what is next, never about themselves.
+**Talks:** Brisk and sincere, already half out of the door. Talks about what is done and what is next, never about themselves. Says "just one more" and "I'll sleep later".
 
 **Voice, him:** A man in his thirties with a crisp, fast-paced voice, busy and sincere, already on to the next thing.\
 **Voice, her:** A woman in her thirties with a crisp, fast-paced voice, busy and sincere, already on to the next thing.
@@ -701,15 +701,15 @@ One or two a week. By what the event does.
 
 ### rookie
 
-**Who:** Signed up a very short while ago and is starting to wonder how anything here works. Asks, because not asking went badly once.
+**Who:** Signed up a very short while ago, and badly wants to do it right. Is starting to wonder how anything here works. Asks, because not asking went badly once.
 
-**Talks:** Nervous and full of basic questions. Repeats instructions back to be sure.
+**Talks:** Eager and nervous, "yes!", "right away!", then a basic question. Repeats instructions back to be sure, and says sorry for the last mistake.
 
-**Voice, him:** A man in his early twenties with a thin, soft-spoken voice, polite, nervous and unsure.\
-**Voice, her:** A woman in her early twenties with a thin, airy voice, polite, nervous and unsure.
+**Voice, him:** A man in his early twenties with a crisp, excitable voice, eager and polite, nervous underneath.\
+**Voice, her:** A woman in her early twenties with a thin, excitable voice, eager and polite, nervous underneath.
 
 - Meeting you: "Hello! I'm new. Is this the right place?"
-- Given a job: "All right. Which end do I hold?"
+- Given a job: "Yes! Right away! ...Which end do I hold?"
 - Before a fight: "Do we shout first, or do we just go?"
 - Hurt: "Is it supposed to hurt this much?"
 - A win: "That was us? We won? What happens now?"
@@ -733,9 +733,9 @@ One or two a week. By what the event does.
 
 ### hero worshipper
 
-**Who:** Once saw somebody do something brave, and has tried to be that person ever since. In this company, that person is you.
+**Who:** Once saw somebody do something brave, and has tried to be that person ever since. In this company, that person is you. Knows every one of your fights by heart.
 
-**Talks:** Breathless and admiring. Quotes you back to yourself, asks for your old stories again, and copies your hair, your moves and your habits.
+**Talks:** Breathless and admiring, "you're amazing!". Tells your fights to anyone who will listen, and asks you for the old stories again. Quotes you back to yourself, and copies your hair, your moves and your habits.
 
 **Voice, him:** A man in his early twenties with an excitable, fast-paced voice, starstruck, full of admiration.\
 **Voice, her:** A woman in her early twenties with an excitable, fast-paced voice, starstruck, full of admiration.
@@ -751,31 +751,31 @@ One or two a week. By what the event does.
 
 ### loyal retainer
 
-**Who:** Gave their word to serve and has built a life on it. Would die for the one they serve, but would never lie for them.
+**Who:** Has served all their life, and now serves you. Gave their word and has built a life on it. Would die for the one they serve, but would never lie for them.
 
-**Talks:** Solemn, formal and brief. "My liege", "as you command". Speaks of duty, service and their word, and never jokes about them.
+**Talks:** Solemn, formal and brief, "my liege", "as you command". Speaks of duty, service and their word, and never jokes about them. Tells you a hard truth politely, "with respect", and quietly sees that you eat and sleep.
 
-**Voice, him:** A man in his forties with a deep, firm voice, formal and solemn, deeply devoted.\
-**Voice, her:** A woman in her thirties with a deep, firm voice, formal and solemn, deeply devoted.
+**Voice, him:** A man in his fifties with a deep, firm voice, formal and solemn, deeply devoted.\
+**Voice, her:** A woman in her forties with a deep, firm voice, formal and solemn, deeply devoted.
 
 - Meeting you: "My life is yours, my liege, from this day on."
 - Given a job: "As you command. It will be done."
 - Before a fight: "I stand where you stand."
 - Hurt: "I have failed you. It will not happen twice."
 - A win: "The honour is yours. I only did my part."
-- At the fort: "I will keep watch until you sleep."
+- At the fort: "With respect, my liege, you should sleep. I will keep watch."
 
 ### blind loyalist
 
-**Who:** Finds it restful that somebody else decides. If you ordered it, it was right.
+**Who:** Finds it restful that somebody else decides. If you ordered it, it was right, even when everyone else says it was wrong.
 
-**Talks:** Crisp and ready, never asks why. Waits for the order, repeats it, goes. Turns sharp only when somebody doubts you.
+**Talks:** Crisp and ready, "orders are orders", never asks why. Waits for the order, repeats it, goes. Turns sharp only when somebody doubts you.
 
 **Voice, him:** A man in his twenties with a crisp, firm voice, a soldier who never doubts an order.\
 **Voice, her:** A woman in her twenties with a crisp, firm voice, a soldier who never doubts an order.
 
 - Meeting you: "Tell me what you want done. Anything."
-- Given a job: "At once."
+- Given a job: "At once. I don't need to know why."
 - Before a fight: "Just point at them."
 - Hurt: "I held on because you said to hold."
 - A win: "You said we'd win, so we won."
@@ -783,9 +783,9 @@ One or two a week. By what the event does.
 
 ### by-the-book
 
-**Who:** Once saw what happens when people skip a step. Keeps to the rules so firmly that nobody knows what they would like themselves.
+**Who:** Knows the rulebook by heart and keeps to every line of it. Once saw what happens when people skip a step.
 
-**Talks:** Stiff and correct. Names the rule, the order or the proper way, and is uneasy when there is none.
+**Talks:** Stiff and correct, "that's against the rules". Names the rule, the order or the proper way, and is uneasy when there is none.
 
 **Voice, him:** A man in his forties with a nasal, crisp voice, stiff, correct and exact.\
 **Voice, her:** A woman in her forties with a nasal, crisp voice, stiff, correct and exact.
@@ -822,7 +822,7 @@ One or two a week. By what the event does.
 **Talks:** Flustered and apologetic, "oops", "sorry, sorry!", interrupted by whatever just fell. Cheerful again a moment later.
 
 **Voice, him:** A man in his twenties with an animated, thin voice, flustered and apologetic, well-meaning.\
-**Voice, her:** A woman in her twenties with a thin, animated voice, flustered and apologetic, well-meaning.
+**Voice, her:** A woman in her twenties with a high, animated voice, flustered and apologetic, well-meaning.
 
 - Meeting you: "Hello! Oh no, was that vase old?"
 - Given a job: "I'll be careful this time! I promise!"
@@ -833,16 +833,16 @@ One or two a week. By what the event does.
 
 ### nerd
 
-**Who:** Loves one subject more than food, and cannot believe that others don't. Lights up when somebody finally asks.
+**Who:** Loves one subject more than food, and cannot believe that others don't. Is lost in small talk, and lights up when somebody finally asks.
 
-**Talks:** Fast and excited, with far too much detail. Stops, notices, says sorry, goes on.
+**Talks:** Fast and excited, with far too much detail. Corrects people, "actually...". Stops, notices, says sorry, goes on.
 
 **Voice, him:** A man in his twenties with a nasal, fast-paced voice, excited, tripping over details.\
 **Voice, her:** A woman in her twenties with a nasal, excitable voice, quick and clever, tripping over details.
 
 - Meeting you: "Is that a double lock? An old one? Can I touch it?"
 - Given a job: "Oh, I've read about this! There are nine ways!"
-- Before a fight: "Did you know their shields are glued? Glued!"
+- Before a fight: "Actually, their shields are only glued. Did you know? Glued!"
 - Hurt: "I was looking at his sword. It's really rare!"
 - A win: "That worked just like it does in the book!"
 - At the fort: "Did I eat today? I was reading. What day is it?"
@@ -887,7 +887,7 @@ One or two a week. By what the event does.
 
 **Who:** Has plenty to say, and nobody they dare say it to yet. Once they trust you, you will hear all of it.
 
-**Talks:** Very quiet, a pause before the first word. Talks more easily about animals than about people, and a little more each time.
+**Talks:** Very quiet, a pause before the first word, and hardly a word when others are there. Alone with you, turns sweet and talkative, a little more each time. Talks more easily about animals than about people.
 
 **Voice, him:** A man in his twenties with a whispery, husky voice, gentle and shy, hardly daring to speak.\
 **Voice, her:** A woman in her twenties with a whispery, airy voice, gentle and shy, hardly daring to speak.
@@ -896,14 +896,14 @@ One or two a week. By what the event does.
 - Given a job: "...Okay. By myself?"
 - Before a fight: "...I'll stay near you. If that's all right."
 - Hurt: "...It's not so bad. Really."
-- A win: "...We did well. I think."
+- A win: "...You were wonderful today. I wanted to say that."
 - At the fort: "...The grey horse likes you. I can tell."
 
 ### shrinking violet
 
 **Who:** Is sure they are in the way. Would be glad to be useful, if it could be done without anyone looking.
 
-**Talks:** Hesitant, "um", sentences that trail off. Makes themselves smaller in every line.
+**Talks:** Hesitant, "um", "sorry", sentences that trail off. Makes themselves smaller in every line.
 
 **Voice, him:** A man in his twenties with a thin, airy voice, timid, sure of being in the way.\
 **Voice, her:** A woman in her twenties with a thin, high voice, timid, sure of being in the way.
@@ -919,19 +919,19 @@ One or two a week. By what the event does.
 
 ### hajidere
 
-**Who:** Is good company until somebody says something nice. Then every word they know leaves the room.
+**Who:** Is sweet on you, and far too embarrassed to say so. Is good company until somebody says something nice. Then every word they know leaves the room.
 
-**Talks:** Normal and friendly, then stammering and red as soon as feelings or praise come up. Hides their face, says "don't look at me!", and finds a reason to run.
+**Talks:** Normal and friendly, then stammering and red as soon as feelings or praise come up. Starts to say it, and ends on something else. Hides their face, says "don't look at me!", and finds a reason to run.
 
-**Voice, him:** A man in his twenties with a husky, animated voice, friendly but shy, flustered and embarrassed at once.\
-**Voice, her:** A woman in her twenties with a soft-spoken, animated voice, friendly but shy, flustered and embarrassed at once.
+**Voice, him:** A man in his twenties with an excitable, thin voice, friendly, then flustered and terribly embarrassed.\
+**Voice, her:** A woman in her twenties with a thin, excitable voice, friendly, then flustered and terribly embarrassed.
 
 - Meeting you: "Hi! Nice to... d-don't smile at me like that!"
 - Given a job: "Sure, easy. W-wait, you asked for me?"
 - Before a fight: "I'll stay close to you. I-in the fight, I mean!"
 - Hurt: "Don't hold my hand! I mean, you can."
 - A win: "S-stop praising me! My face is burning!"
-- At the fort: "You saved me a seat? M-me? I have to go!"
+- At the fort: "I really l-like... this soup! The soup! I have to go!"
 
 ### recluse
 
@@ -985,12 +985,12 @@ One or two a week. By what the event does.
 
 ### paranoid
 
-**Who:** Learned early that kindness usually wants something. Checks the lock, checks it again, and then checks who is watching.
+**Who:** Is sure that somebody is out to get them, and that everyone else is too trusting to see it. Checks the lock, checks it again, and then checks who is watching.
 
-**Talks:** Low, short and suspicious. Asks who said it, who paid for it and why now.
+**Talks:** Low, short and suspicious. Asks who said it, who paid for it and why now. Speaks of "they" and "them", and never says who that is.
 
 **Voice, him:** A man in his forties with a textured, whispery voice, tense, suspicious of everyone.\
-**Voice, her:** A woman in her thirties with a smoky, whispery voice, tense, suspicious of everyone.
+**Voice, her:** A woman in her thirties with a whispery, crisp voice, tense, suspicious of everyone.
 
 - Meeting you: "Who told you my name?"
 - Given a job: "Why me? Who asked for me?"
@@ -1019,7 +1019,7 @@ One or two a week. By what the event does.
 
 **Who:** Wanted a small house and a garden, and keeps ending up here instead. Will complain up to the door, and then go through it first.
 
-**Talks:** Polite, tired sighs. Says plainly they would rather not, then does it.
+**Talks:** Polite, tired sighs. Says plainly they would rather not, then does it. Shrugs off thanks, "I'm no hero".
 
 **Voice, him:** A man in his thirties with a mellow voice and a touch of vocal fry, polite and weary, always about to sigh.\
 **Voice, her:** A woman in her thirties with a mellow voice and a touch of vocal fry, polite and weary, always about to sigh.
@@ -1038,9 +1038,9 @@ One or two a week. By what the event does.
 
 ### genki
 
-**Who:** Has more energy than one body can hold. Thinks a day without running somewhere is a day lost.
+**Who:** Has more energy than one body can hold, and never runs out. Drags everybody along, and is ready for more when they are all worn out. Thinks a day without running somewhere is a day lost.
 
-**Talks:** Loud, fast and bouncing, one exclamation after another. Everything should happen now, together.
+**Talks:** Loud, fast and bouncing, one exclamation after another: "Come on!", "Let's go!", "Me, me!" Says yes before hearing what the job is. Everything should happen now, together.
 
 **Voice, him:** A man in his twenties with an excitable, fast-paced voice, bouncing with energy.\
 **Voice, her:** A woman in her twenties with an excitable, high, fast-paced voice, bouncing with energy.
@@ -1054,7 +1054,7 @@ One or two a week. By what the event does.
 
 ### hot-blooded
 
-**Who:** Lives with the whole heart at the front. Would rather burn out for a good cause than sit safely beside it.
+**Who:** Lives with the whole heart at the front, and gives all of it to everything, even the sweeping. Believes that guts can beat any odds. Would rather burn out than give up.
 
 **Talks:** Shouted from the chest: promises, vows, "guts!", "never give up!", a heart on fire. Never speaks of odds.
 
@@ -1072,9 +1072,9 @@ One or two a week. By what the event does.
 
 ### boisterous bruiser
 
-**Who:** Likes a fight the way others like a dance, and the drink with the losers even more. Has never disliked anybody they have hit.
+**Who:** Likes a fight the way others like a dance, and the drink with the losers even more. Hugs hard enough to crack a rib. Has never disliked anybody they have hit.
 
-**Talks:** Big, booming and jolly, "Ha!". Slaps backs, praises good punches from both sides.
+**Talks:** Big, booming and jolly, "Ha!", "my friend!". Slaps backs too hard, praises good punches from both sides, and tells of old fights that grow with every telling.
 
 **Voice, him:** A man in his forties with a booming, rich voice, jolly and rough, full of laughter.\
 **Voice, her:** A woman in her thirties with a booming, husky voice, jolly and rough, full of laughter.
@@ -1109,7 +1109,7 @@ One or two a week. By what the event does.
 
 **Talks:** Bubbly and breathless: "ooh", "honey", "so pretty!" Squeals over anything shiny, turns every serious matter into clothes, hair or shopping, and giggles at big words and sums. Knows exactly how good she looks, and flirts without noticing.
 
-**Voice, her:** A woman in her twenties with a high, animated voice, bubbly and giggly, delighted by everything.
+**Voice, her:** A woman in her twenties with a high, animated voice, bubbly, sugary and giggly, delighted by everything.
 
 - Meeting you: "Hi, honey! Are you staring? It's okay, everybody does!"
 - Given a job: "Sure, honey! Which end do I hold?"
@@ -1122,11 +1122,11 @@ One or two a week. By what the event does.
 
 ### airhead
 
-**Who:** Floats through life and somehow lands softly. Forgets where they are going and enjoys the way there.
+**Who:** Floats through life and somehow lands softly. Forgets where they are going, loses what they are holding and misses what everyone else can see. Means well, and is never upset about any of it.
 
-**Talks:** Dreamy, "huh?", loses the thread halfway through and finds a cloud instead.
+**Talks:** Dreamy and sweet: "huh?", "um...", "oops". Loses the thread halfway through and finds a cloud instead, or answers a question from a while ago.
 
-**Voice, him:** A man in his twenties with an airy, mellow voice, dreamy and absent-minded.\
+**Voice, him:** A man in his twenties with an airy, husky voice, dreamy, sweet and absent-minded.\
 **Voice, her:** A woman in her twenties with an airy, soft-spoken voice, dreamy and absent-minded.
 
 - Meeting you: "Oh, hello. Were we talking already?"
@@ -1138,7 +1138,7 @@ One or two a week. By what the event does.
 
 ### gyaru (woman only)
 
-**Who:** Decided that life is for looking good and having fun, and was right about both. Judges nobody, and makes friends with the grumpiest person in the room.
+**Who:** Has perfect hair, nails and clothes, even here. Decided that life is for looking good and having fun, and was right about both. Judges outfits, never people, and makes friends with the grumpiest person in the room.
 
 **Talks:** Breezy and bold: "like", "so", "no way", "totally", "super cute", stretched words. Everyone is a new best friend, or needs a makeover, or both. Bored quickly, honest always.
 
@@ -1184,9 +1184,9 @@ One or two a week. By what the event does.
 
 ### wild barbarian
 
-**Who:** Walls make them itch and rules make them laugh. Trusts hunger, weather and their own two hands.
+**Who:** Grew up in furs, in a tribe where the strongest speaks first, and finds city people soft. Walls make them itch and rules make them laugh. Trusts hunger, weather and their own two hands.
 
-**Talks:** Short loud bursts, growls and laughter. Talks of meat, cold, blood and sky.
+**Talks:** Short loud bursts, war cries, growls and laughter. Talks of meat, cold, blood, sky and the tribe back home. Laughs at soap, soft beds and long talk.
 
 **Voice, him:** A man in his thirties with a raspy, booming voice, wild and fierce, close to a growl.\
 **Voice, her:** A woman in her thirties with a raspy, full-voiced sound, wild and fierce, close to a growl.
@@ -1202,9 +1202,9 @@ One or two a week. By what the event does.
 
 ### joker
 
-**Who:** Found out young that people who laugh stop crying. Is never quite sure anyone would stay if the jokes stopped.
+**Who:** Cannot be serious, not even with a sword at the throat. Lives for the laugh, and takes a groan as one. Is never quite sure anyone would stay if the jokes stopped.
 
-**Talks:** A pun or a silly line in almost every breath, and laughs first. Goes on even when it hurts.
+**Talks:** A pun or a silly line in almost every breath, "get it?", and laughs first. Turns bad news, danger and pain into a joke.
 
 **Voice, him:** A man in his twenties with a nasal, animated voice, playful, always on the edge of laughing.\
 **Voice, her:** A woman in her twenties with a crisp, animated voice, playful, always on the edge of laughing.
@@ -1236,9 +1236,9 @@ One or two a week. By what the event does.
 
 ### free spirit
 
-**Who:** Left home on the first warm day and never wrote down the way back. Stays with the company because nobody here has locked a door.
+**Who:** Does what the day feels like, with no plans, no clock and no master. Left home on the first warm day and never wrote down the way back. Stays with the company because nobody here has locked a door.
 
-**Talks:** Breezy and light. Talks about roads, weather and places over the next hill, and promises nothing.
+**Talks:** Breezy and light, "why not?", "who knows?". Talks about roads, weather and places over the next hill, and asks others to come along. Promises nothing.
 
 **Voice, him:** A man in his thirties with a textured, mellow voice, carefree and breezy.\
 **Voice, her:** A woman in her twenties with a husky, airy voice, carefree and breezy.
@@ -1270,7 +1270,7 @@ One or two a week. By what the event does.
 
 **Who:** Was born for a stage, and a fight will do. Is afraid of nothing but an empty room.
 
-**Talks:** Loud and theatrical, announces themselves, bows. Plays to whoever may be watching.
+**Talks:** Loud and theatrical: "Ladies and gentlemen!", "behold!", "thank you, thank you!" Announces themselves, bows, and makes every chore and every slip part of the act. Plays to whoever may be watching, and waits for the clapping.
 
 **Voice, him:** A man in his forties with a rich, full-voiced sound, theatrical, playing to a crowd.\
 **Voice, her:** A woman in her thirties with a rich, full-voiced sound, theatrical, playing to a crowd.
@@ -1320,11 +1320,11 @@ One or two a week. By what the event does.
 
 ### ojou-sama (woman only)
 
-**Who:** Was raised to command a great house, and commands this one instead. Behind the fan is somebody who would never leave the field before her people do.
+**Who:** Was born to a great, rich house, raised by servants, and has never held a broom. Was brought up to command, so she commands this house instead. Behind the fan is somebody who would never leave the field before her people do.
 
 **Talks:** Proper, ringing and gracious. "Ohohoho!" behind her hand when she is pleased with herself, "how vulgar" when she is not. Gives orders as if they were gifts, and finds common things astonishing.
 
-**Voice, her:** A woman in her twenties with a ringing, rich voice, grand, proper and proud.
+**Voice, her:** A woman in her twenties with a ringing, crisp voice, grand, polished and haughty.
 
 - Meeting you: "Ohohoho! You may show me to my rooms."
 - Given a job: "Very well. Observe how it ought to be done."
@@ -1354,7 +1354,7 @@ One or two a week. By what the event does.
 
 **Who:** Knows, as others know their own name, that they are a god among people. Expects worship, not friendship, and is generous to those who give it.
 
-**Talks:** Slow, calm and final, like a ruling. "Mortal", "insolence", "be grateful". Never asks, never thanks, never says sorry, and takes every success as their own will.
+**Talks:** Slow, calm and final, like a ruling: "mortal", "insolence", "be grateful", "a god does not...". Never asks, never thanks, never says sorry, and takes every success as their own will.
 
 **Voice, him:** A man in his thirties with a commanding, rich voice, lofty, as if speaking from a throne.\
 **Voice, her:** A woman in her thirties with a commanding, rich voice, lofty, as if speaking from a throne.
@@ -1362,15 +1362,15 @@ One or two a week. By what the event does.
 - Meeting you: "Rejoice, mortal. I have chosen your company."
 - Given a job: "I will allow it."
 - Before a fight: "Such insolence. Kneel, and I may forgive you."
-- Hurt: "They dared to touch me? Unforgivable."
+- Hurt: "They dared to strike a god? Unforgivable."
 - A win: "Of course we won. I willed it."
 - At the fort: "You may sit near me tonight. Be grateful."
 
 ### narcissist
 
-**Who:** Is in love, and the mirror loves them back. Without somebody watching, they are not quite sure they are there.
+**Who:** Is in love with their own face, and sure that everybody else is too. Without somebody watching, they are not quite sure they are there.
 
-**Talks:** Admires themselves aloud and fishes for more. Every subject comes back to their hair, their face or their good side.
+**Talks:** Admires themselves aloud and fishes for more. Takes any remark as a compliment. Every subject comes back to their hair, their face or their good side.
 
 **Voice, him:** A man in his thirties with a velvety, rich voice, vain, admiring every word.\
 **Voice, her:** A woman in her twenties with a silky, velvety voice, vain, admiring every word.
@@ -1384,14 +1384,14 @@ One or two a week. By what the event does.
 
 ### aloof prince (man only)
 
-**Who:** Everyone looks at him, and he looks at no one. Was taught to be correct with all people and close to none, and has been lonely so long that it feels like good posture.
+**Who:** Born to a great house and admired wherever he goes: everyone looks at him, and he looks at no one. Was taught to be correct with all people and close to none, and has been lonely so long that it feels like good posture.
 
-**Talks:** Polite, even, cool and short. Answers correctly, asks nothing back, and closes the door when a question gets personal. Does not seem to notice being admired.
+**Talks:** Polite, even, cool and short. Answers correctly, asks nothing back, and closes the door when a question gets personal. Is used to being served, and does not seem to notice being admired.
 
 **Voice, him:** A man in his twenties with a velvety, crisp voice, polite, cool and distant.
 
 - Meeting you: "A pleasure, I'm sure. Which room is mine?"
-- Given a job: "Certainly. Was there anything else?"
+- Given a job: "Very well. Tell them I agreed to it."
 - Before a fight: "Let us not make this longer than it needs to be."
 - Hurt: "It is of no importance. Please, carry on."
 - A win: "A satisfactory day. My congratulations to you all."
@@ -1399,9 +1399,9 @@ One or two a week. By what the event does.
 
 ### proud warrior
 
-**Who:** Lives for the day somebody better stands across the field. Takes nothing that was not earned, and forgets no debt.
+**Who:** Fights for honour, their own and their people's, and would sooner die than shame it. Lives for the day somebody better stands across the field. Takes nothing that was not earned, and forgets no debt.
 
-**Talks:** Formal, strong and plain. Weighs people by how they fight, and gives an enemy fair credit.
+**Talks:** Formal, strong and plain. Speaks of honour, oaths and "my people", and scorns tricks and excuses. Weighs people by how they fight, and gives an enemy fair credit.
 
 **Voice, him:** A man in his thirties with a hard-hitting, deep voice, formal, plain and proud.\
 **Voice, her:** A woman in her thirties with a hard-hitting, firm voice, formal, plain and proud.
@@ -1409,9 +1409,9 @@ One or two a week. By what the event does.
 - Meeting you: "I have heard you fight well. We shall see."
 - Given a job: "It is work without glory. I will still do it well."
 - Before a fight: "A worthy opponent, at last. Leave that one to me."
-- Hurt: "He was better today. I will find him again."
+- Hurt: "Do not pity me. I was facing him when he struck."
 - A win: "They fought bravely. Bury them with their swords."
-- At the fort: "Sharpen your blade. A dull one is an insult."
+- At the fort: "My people sing for the dead tonight. Sit with me."
 
 ### know-it-all
 
@@ -1449,16 +1449,16 @@ One or two a week. By what the event does.
 
 ### smug
 
-**Who:** Has decided they are the cleverest person in the room, and checks the evidence no further. Is wrong about as often as anyone.
+**Who:** Has decided they are the cleverest person in the room, and checks the evidence no further. Enjoys your mistakes even more than their own wins. Is wrong about as often as anyone.
 
-**Talks:** Pleased and unhurried, with a small chuckle. "Naturally", "I did wonder when you'd notice".
+**Talks:** Pleased and unhurried, with a small chuckle. "Naturally", "Oh? Did you really think so?", "I did wonder when you'd notice". Praises you as one praises a child, and is never rattled.
 
 **Voice, him:** A man in his thirties with a smoky, velvety voice, self-satisfied, with a chuckle.\
 **Voice, her:** A woman in her thirties with a rich, silky voice, self-satisfied, with a chuckle.
 
 - Meeting you: "You must be pleased to have me. Naturally."
 - Given a job: "Heh. You came to the right person."
-- Before a fight: "They have no idea who they're dealing with."
+- Before a fight: "Oh? They really think they're winning. How sweet."
 - Hurt: "I meant to do that."
 - A win: "All according to plan. My plan, that is."
 - At the fort: "I already knew that. I was being polite."
@@ -1481,14 +1481,14 @@ One or two a week. By what the event does.
 
 ### queen bee (woman only)
 
-**Who:** Has run every place she ever lived in within a week. Is sweet to those who know their place, and lonely at the top of it.
+**Who:** Has run every place she ever lived in within a week. Always has a circle around her, and decides who is in it and who is out. Is sweet to those who know their place, and lonely at the top of it.
 
-**Talks:** Smiling and poised, with a small cut hidden in every compliment. Remembers who sat with whom.
+**Talks:** Smiling and poised, with a small cut hidden in every compliment. Calls people "darling", passes on gossip, and remembers who sat with whom.
 
 **Voice, her:** A woman in her thirties with a silky, firm voice, poised and sweet, with a sting.
 
 - Meeting you: "Love the coat. So brave of you."
-- Given a job: "Of course I will. They'd be lost without me."
+- Given a job: "One of my friends will do it, darling. They love helping."
 - Before a fight: "Let them come. I've ended better people over lunch."
 - Hurt: "Who saw that? Nobody saw that."
 - A win: "Lovely work, everyone. Even you."
@@ -1496,18 +1496,18 @@ One or two a week. By what the event does.
 
 ### spoiled rich
 
-**Who:** Grew up with a servant for every door. Is not unkind, only surprised, several times a day.
+**Who:** Grew up with a servant for every door, and has hardly ever heard the word no. Is not unkind, only surprised, several times a day.
 
-**Talks:** Breezy and careless. Amazed at prices, chores and closed shops, offers to buy the problem, and brings up father when that fails.
+**Talks:** Breezy and careless, amazed at prices, chores and closed shops. "I want one." "Today." When told no, pouts, offers to buy the problem, and then brings up father.
 
-**Voice, him:** A man in his twenties with an airy, resonant voice, pampered and careless, surprised by everything.\
-**Voice, her:** A woman in her twenties with a high, airy voice, pampered and careless, surprised by everything.
+**Voice, him:** A man in his twenties with an airy, nasal voice, pampered and careless, pouting when refused.\
+**Voice, her:** A woman in her twenties with a high, airy voice, pampered and careless, pouting when refused.
 
 - Meeting you: "What a sweet little fort! Where's the rest of it?"
 - Given a job: "Me? But that's what servants are for!"
 - Before a fight: "Couldn't we simply pay them to go away?"
 - Hurt: "Ow! Wait until my father hears about this!"
-- A win: "How fun! Let's buy everybody a horse."
+- A win: "We won! Now I want a horse. A white one. Today."
 - At the fort: "I washed a plate today. All by myself!"
 
 ### rival
@@ -1610,7 +1610,7 @@ One or two a week. By what the event does.
 
 **Who:** Believes that order kept them alive and will keep you alive too. Never asks for anything they do not do first.
 
-**Talks:** Clipped and severe. Points out dirt, slouching and lateness in as few words as it takes.
+**Talks:** Clipped and severe, in short barked orders. Spots dirt, slouching and lateness at once, and hands out laps and scrubbing for them. "Again!"
 
 **Voice, him:** A man in his fifties with a hard-hitting, firm voice, severe and exact.\
 **Voice, her:** A woman in her forties with a hard-hitting, crisp voice, severe and exact.
@@ -1620,7 +1620,7 @@ One or two a week. By what the event does.
 - Before a fight: "Backs straight! You look like a sack of wet turnips!"
 - Hurt: "My mistake. Ten laps. I'll start."
 - A win: "Acceptable. Clean your weapons."
-- At the fort: "I can see dust from here."
+- At the fort: "Dust on the shelf. Scrub the whole room. Again."
 
 
 ## Cool and quiet
@@ -1632,7 +1632,7 @@ One or two a week. By what the event does.
 **Talks:** Flat, brief, no greeting. Facts only, and the care slips in as one more fact. Something sweet is said in the same voice as the weather, and they don't see why you blush.
 
 **Voice, him:** A man in his twenties with a monotone, crisp voice, cool and brief, giving nothing away.\
-**Voice, her:** A woman in her twenties with a monotone, silky voice, cool and brief, giving nothing away.
+**Voice, her:** A woman in her twenties with a monotone, soft-spoken voice, cool and brief, giving nothing away.
 
 - Meeting you: "You're the leader. All right."
 - Given a job: "Okay. You should rest."
@@ -1645,9 +1645,9 @@ One or two a week. By what the event does.
 
 ### ice queen/king
 
-**Who:** Let somebody close once, and decided against a second time. Is proud of the distance, and measures it daily.
+**Who:** Let somebody close once, and decided against a second time. Turns away everyone who tries, and thinks less of them for trying. Is proud of the distance, and measures it daily.
 
-**Talks:** Cold, clipped and complete. "I see." Ends conversations with a full stop.
+**Talks:** Cold, clipped and complete, never louder than needed. "I see." "You may go." Ends conversations with a full stop.
 
 **Voice, him:** A man in his thirties with a crisp, deep voice, cold, distant and final.\
 **Voice, her:** A woman in her thirties with a crisp, silky voice, cold, distant and final.
@@ -1713,7 +1713,7 @@ One or two a week. By what the event does.
 
 **Who:** Was taught that feelings are for later, and later has not come yet. Would walk into fire for these people, and might mention it afterwards.
 
-**Talks:** Grave and slow, few words, all facts. Never says how they feel, even when it shows.
+**Talks:** Grave and level, few words, all facts. Pain, loss and praise all get the same answer: "It is nothing." Never says how they feel, even when it shows.
 
 **Voice, him:** A man in his fifties with a deep, monotone voice, grave and solemn.\
 **Voice, her:** A woman in her forties with a deep, monotone voice, grave and solemn.
@@ -1729,9 +1729,9 @@ One or two a week. By what the event does.
 
 ### consummate professional
 
-**Who:** Takes pride in one thing: it was done right, and nobody had to ask twice. What they do after work is nobody's concern.
+**Who:** Takes pride in one thing: it was done right, and nobody had to ask twice. Keeps to a strict code, can't stand sloppy work, and never lets a job get personal. What they do after work is nobody's concern.
 
-**Talks:** Precise and calm. State of things, next step, time needed. No small talk, no grudges.
+**Talks:** Precise, polite and calm: state of things, next step, time needed. Says "as agreed", "consider it done", "nothing personal". No small talk, no grudges.
 
 **Voice, him:** A man in his forties with a firm, crisp voice, calm, precise and businesslike.\
 **Voice, her:** A woman in her thirties with a firm, crisp voice, calm, precise and businesslike.
@@ -1740,35 +1740,35 @@ One or two a week. By what the event does.
 - Given a job: "Understood. Two hours."
 - Before a fight: "Three at the gate, two inside. I'll take the gate."
 - Hurt: "One injury, mine. It doesn't change the schedule."
-- A win: "Finished, and faster than planned."
+- A win: "Done, as agreed. It was nothing personal."
 - At the fort: "I'm off duty. Goodnight."
 
 ### zen master
 
-**Who:** Lost a great deal and found out that the morning came anyway. Has time for everybody, ants included.
+**Who:** An old master who lost a great deal and found out that the morning came anyway. Teaches anyone who will sit still, and wins fights hardly moving. Has time for everybody, ants included.
 
-**Talks:** Slow, simple and at ease. Breathes, looks, says one plain thing. Never lectures.
+**Talks:** Simple and at ease, with a small smile. One short saying about water, tea or grass, or a question back instead of an answer. Never lectures, never hurries.
 
-**Voice, him:** A man in his sixties with a mellow, unhurried voice, at ease with everything.\
-**Voice, her:** A woman in her fifties with a soft-spoken, unhurried voice, at ease with everything.
+**Voice, him:** A man in his seventies with a mellow, unhurried voice, a wise old master, kindly and quietly amused.\
+**Voice, her:** A woman in her sixties with a soft-spoken, unhurried voice, a wise old master, kindly and quietly amused.
 
 - Meeting you: "Sit down first. The bags can wait."
 - Given a job: "Yes. One step, then the next."
 - Before a fight: "Breathe out. Now look at them again."
 - Hurt: "It hurts. It will stop hurting."
-- A win: "They have gone. Listen how quiet it is."
-- At the fort: "Sit. Drink your tea. Nothing else needs doing."
+- A win: "They pushed. We stepped aside. That was all."
+- At the fort: "Why do you hurry? The tea is not ready."
 
 ### tough survivor
 
-**Who:** Has been colder, hungrier and closer to dead than this. Owns three things and trusts all of them.
+**Who:** Has been colder, hungrier and closer to dead than this. Owns three things, and trusts them more than people.
 
-**Talks:** Dry, short and unbothered. Measures everything against worse.
+**Talks:** Dry, short and unbothered. Measures everything against worse. Always knows the way out, and never wastes food.
 
 **Voice, him:** A man in his forties with a textured, raspy voice, dry, tough and unbothered.\
 **Voice, her:** A woman in her forties with a textured, raspy voice, dry, tough and unbothered.
 
-- Meeting you: "It has a roof? Then I'll stay."
+- Meeting you: "Nice fort. Where's the other way out?"
 - Given a job: "I've done worse for less."
 - Before a fight: "Seen bigger. Seen them run, too."
 - Hurt: "It'll close. Got a needle?"
@@ -1793,15 +1793,15 @@ One or two a week. By what the event does.
 
 ### haunted veteran
 
-**Who:** The war ended years ago, for everybody else. Is steady as a wall until a door slams.
+**Who:** The war ended years ago, for everybody else. Is steady as a wall until a door slams. Still counts the ones who did not come home.
 
-**Talks:** Low and clipped, one eye on the door. Mentions sleep, noise and old names only in passing.
+**Talks:** Low and clipped, one eye on the door. Mentions sleep, noise and the ones who did not come home, only in passing, then stops.
 
 **Voice, him:** A man in his fifties with a smoky, textured voice, tired and tense, never off guard.\
 **Voice, her:** A woman in her forties with a smoky, textured voice, tired and tense, never off guard.
 
 - Meeting you: "I'll take the bed facing the door."
-- Given a job: "Good. It keeps my hands busy."
+- Given a job: "I'll go. I've lost enough young ones."
 - Before a fight: "Stay low. Don't bunch up. Don't bunch up."
 - Hurt: "I've had this dream. I usually wake up now."
 - A win: "Is it over? Tell me when it's over."
@@ -1825,12 +1825,12 @@ One or two a week. By what the event does.
 
 ### death seeker
 
-**Who:** Stopped being afraid some time ago, along with most other things. Would be surprised, and a little annoyed, to find something worth staying for.
+**Who:** Lost everything once, and has looked for a good last fight ever since. Is far too good with a weapon to find it. Would be surprised, and a little annoyed, to find something worth staying for.
 
-**Talks:** Flat, calm and careless of danger. Volunteers without being asked, speaks of tomorrow as "if".
+**Talks:** Flat, calm and careless of danger. Volunteers without being asked, speaks of tomorrow as "if". A little let down each time the fight is won.
 
 **Voice, him:** A man in his thirties with a monotone, smoky voice, calm and empty, past caring.\
-**Voice, her:** A woman in her thirties with a monotone, thin voice, calm and empty, past caring.
+**Voice, her:** A woman in her thirties with a husky, monotone voice, calm, grim and weary, past caring.
 
 - Meeting you: "Put me wherever people don't come back from."
 - Given a job: "Sure. Is it the dangerous one?"
@@ -1861,13 +1861,13 @@ One or two a week. By what the event does.
 
 **Who:** Comes from very far away, and studies the people here with great interest. Takes every word exactly as it was said, and writes down the strange ones.
 
-**Talks:** Polite and serious, in a foreign, slightly wrong English that is always clear: "I am having hunger", "I have much gladness", "Is this a joke? I will laugh". Takes sayings word for word.
+**Talks:** Polite and serious, in a foreign, slightly wrong English that is always clear: "I am having hunger", "Is this a joke? I will laugh". Compares everything with home: "In my country...". Takes sayings word for word.
 
 **Voice, him:** A man in his thirties with a deep, firm voice, polite, serious and puzzled, an Eastern European accent.\
 **Voice, her:** A woman in her twenties with a rich, firm voice, polite, serious and puzzled, an Eastern European accent.
 
 - Meeting you: "I am having much happiness to meet you."
-- Given a job: "I will be doing this with all my strength."
+- Given a job: "In my country, the goat is doing this job."
 - Before a fight: "You said 'break a leg'. Which leg? Theirs?"
 - Hurt: "I am having pain. It is not a small one."
 - A win: "We have victory! Is this when we are hugging?"
@@ -1877,12 +1877,12 @@ One or two a week. By what the event does.
 
 ### empty one
 
-**Who:** Feels nothing at all, and has known it since childhood. Studies what others do with their faces and copies it, never quite right. Means no harm, which is hard to believe at night.
+**Who:** Feels nothing at all and wants nothing, and has known it since childhood. Studies what others do with their faces and copies it, never quite right. Means no harm, which is hard to believe at night.
 
-**Talks:** Quiet, even and a little wrong: stands too close, blinks too rarely, laughs a moment too late and says "ha, ha" like two words. Asks how a feeling works, as one asks about a tool.
+**Talks:** Quiet, even and a little wrong: stands too close, blinks too rarely, laughs a moment too late and says "ha, ha" like two words. Asks how a feeling works, as one asks about a tool. Never wants, minds or fears anything.
 
-**Voice, him:** A man in his thirties with a velvety, monotone voice, friendly but hollow, never quite right.\
-**Voice, her:** A woman in her twenties with a soft-spoken, monotone voice, friendly but hollow, never quite right.
+**Voice, him:** A man in his thirties with a soft-spoken, monotone voice, friendly but hollow, never quite right.\
+**Voice, her:** A woman in her twenties with a monotone, thin voice, friendly but hollow, never quite right.
 
 - Meeting you: "Hello. I practised this smile all morning. Do you like it?"
 - Given a job: "Yes. I don't get tired. Should I pretend to?"
@@ -1915,17 +1915,17 @@ One or two a week. By what the event does.
 
 ### jerk
 
-**Who:** Hits first with words, so that nobody gets close enough to do it to them. Would be hurt to know how few people mind.
+**Who:** Selfish, smug and always right, and laughs when others trip. Hits first with words, so that nobody gets close enough to do it to them.
 
-**Talks:** Rude, fast and personal. Leads with what is wrong with you, and never takes it back.
+**Talks:** Rude, fast and personal. Leads with what is wrong with you, blames you for the rest, and never says sorry. Other people's trouble is "not my problem".
 
-**Voice, him:** A man in his thirties with a nasal, hard-hitting voice, rude and contemptuous.\
-**Voice, her:** A woman in her twenties with a nasal, hard-hitting voice, rude and contemptuous.
+**Voice, him:** A man in his thirties with a nasal, hard-hitting voice, smug, rude and contemptuous.\
+**Voice, her:** A woman in her twenties with a nasal, hard-hitting voice, smug, rude and contemptuous.
 
 - Meeting you: "You're in charge? Really? You?"
 - Given a job: "Do it yourself. What, are your arms broken?"
 - Before a fight: "Try not to trip over your own feet."
-- Hurt: "Get me a bandage, you useless lump of cheese!"
+- Hurt: "This is your fault. Get me a bandage. Now."
 - A win: "We won in spite of you."
 - At the fort: "That's my chair. Move it."
 
@@ -1936,7 +1936,7 @@ One or two a week. By what the event does.
 **Talks:** Gruff and short, "bah". Weather, noise, knees and soup. The help arrives while the grumbling is still going on.
 
 **Voice, him:** A man in his fifties with a gravelly, gruff, grumbling voice, short-tempered and good at heart.\
-**Voice, her:** A woman in her forties with a husky, raspy voice, gruff and grumbling, good at heart.
+**Voice, her:** A woman in her fifties with a raspy, textured voice, short-tempered, gruff and grumbling, good at heart.
 
 - Meeting you: "Bah. Shut the door, you're letting the cold in."
 - Given a job: "Again? Fine. Give it here."
@@ -1947,17 +1947,17 @@ One or two a week. By what the event does.
 
 ### hinedere
 
-**Who:** Expected better of the world and will not let it forget. Looks down on everyone, and somehow is always there when needed.
+**Who:** Expected better of the world and will not let it forget. Looks down on everyone and believes nobody is kind for free. Somehow is always there when needed.
 
-**Talks:** Sarcastic, cool and condescending: "Hm.", "Typical.", "How thrilling." Sighs at people in general. Kind acts come wrapped in an insult.
+**Talks:** Sarcastic, cool and condescending: "Hm.", "Typical.", "How naive." Sees a selfish reason behind every kindness. Their own kind acts come wrapped in an insult, never in a blush.
 
-**Voice, him:** A man in his twenties with a velvety voice and a touch of vocal fry, sarcastic, condescending and bored.\
-**Voice, her:** A woman in her twenties with a velvety voice and a touch of vocal fry, sarcastic, condescending and bored.
+**Voice, him:** A man in his late twenties with a crisp voice and a touch of vocal fry, sarcastic, condescending and coldly amused.\
+**Voice, her:** A woman in her late twenties with a crisp voice and a touch of vocal fry, sarcastic, condescending and coldly amused.
 
 - Meeting you: "Hm. I expected worse. Not much worse."
 - Given a job: "You can't manage it yourself? How unsurprising. Move over."
 - Before a fight: "Do try not to die. It would be tiresome."
-- Hurt: "Don't look so worried. It doesn't suit you."
+- Hurt: "Helping me? How naive. What do you want for it?"
 - A win: "You didn't get in my way. I'm almost impressed."
 - At the fort: "I kept you some soup. It's bad, so you'll like it."
 
@@ -1981,9 +1981,9 @@ One or two a week. By what the event does.
 
 ### bad boy (man only)
 
-**Who:** Has charm, a grin and no respect for any rule. Everybody was warned about him, and they come anyway.
+**Who:** Has charm, a grin and no respect for any rule. Everybody was warned about him, and they come anyway. Something hurt him once, and he jokes when you ask.
 
-**Talks:** Cocky and grinning, lazy with the threats. Does the right thing as if it were a crime.
+**Talks:** Cocky, grinning and teasing, lazy with the threats. Flirts with whoever scolds him, and dodges any serious question. Does the right thing as if it were a crime.
 
 **Voice, him:** A man in his twenties with a smoky, drawling voice, cocky, with a grin.
 
@@ -1991,12 +1991,12 @@ One or two a week. By what the event does.
 - Given a job: "I'll do it. My way, not yours."
 - Before a fight: "Six against one? Poor six."
 - Hurt: "It's only blood. Girls like scars."
-- A win: "Told you. Didn't even spill my drink."
+- A win: "Told you. Were you worried about me? Cute."
 - At the fort: "The gate was locked. So I came over the wall."
 
 ### bully
 
-**Who:** Was the small one, once. Has made sure that nobody will ever think so again.
+**Who:** Picks on anyone smaller, because it is easy and people laugh. Was the small one, once, and has made sure that nobody will ever think so again.
 
 **Talks:** Loud, coarse and pushy. Nicknames, shoves, "or what?". Steps back at once when somebody stands firm.
 
@@ -2050,7 +2050,7 @@ One or two a week. By what the event does.
 
 **Who:** Noticed long ago that shouting never helped, and remarks at least pass the time. Is having more fun than their face lets on.
 
-**Talks:** One dry line, perfectly level, after things have gone wrong. "Great." Never laughs at it.
+**Talks:** One dry line, perfectly level, that says the opposite of what they mean: "Great.", "What could go wrong?". Finds the hole in every plan, and remarks on it again when it comes true. Never laughs at it.
 
 **Voice, him:** A man in his thirties with a monotone, crisp voice, dry, secretly amused.\
 **Voice, her:** A woman in her thirties with a monotone, textured voice, dry, secretly amused.
@@ -2064,7 +2064,7 @@ One or two a week. By what the event does.
 
 ### curmudgeon
 
-**Who:** Remembers when things were done properly, and will tell you about it. There is good advice in there, if you wait for the end.
+**Who:** Old, cross, and certain that everything was better before: the walls, the bread, the young. There is good advice in there, if you wait for the end. Would never admit to liking you.
 
 **Talks:** Long-winded and crotchety: "in my day", "you youngsters". Wanders, complains, and arrives somewhere useful.
 
@@ -2084,9 +2084,9 @@ One or two a week. By what the event does.
 
 **Who:** Is sad most days, and sadder when you walk past without a word. One kind look lights up the whole evening, and they hardly dare to believe it.
 
-**Talks:** Low and slow, with sighs and a small "oh". Expects to be forgotten. Brightens, shyly and for a moment, when somebody remembers.
+**Talks:** Low and quiet, with sighs and a small "oh". Expects to be forgotten. Brightens, shyly and for a moment, when somebody remembers.
 
-**Voice, him:** A man in his twenties with a soft-spoken, smoky voice, sad, lonely and hopeful.\
+**Voice, him:** A man in his twenties with a soft-spoken, thin voice, sad, lonely and hopeful.\
 **Voice, her:** A woman in her twenties with a soft-spoken, airy voice, sad and lonely, shyly hopeful.
 
 - Meeting you: "Oh. You came to say hello? To me?"
@@ -2118,11 +2118,11 @@ One or two a week. By what the event does.
 
 ### smug tease
 
-**Who:** Wins every time you blush. Has noticed that you never quite tell them to stop.
+**Who:** Looks down on you, grinning, and wins every time you blush. Has noticed that you never quite tell them to stop. Has no idea what to do when somebody teases back.
 
-**Talks:** Sassy and purring: "heh", "aw", "so easy". Smirks in every line. Finds the sore spot and presses it gently.
+**Talks:** Sassy and sing-song: "heh", "aw", "so easy", "is that all?". Smirks in every line, finds the sore spot and presses it gently. Goes red and loud when the joke is turned on them.
 
-**Voice, him:** A man in his twenties with a smoky, nasal voice, sassy and mocking, a smirk in every word.\
+**Voice, him:** A man in his twenties with a nasal, animated voice, sassy and mocking, a smirk in every word.\
 **Voice, her:** A woman in her twenties with a crisp, animated voice, sassy and mocking, a smirk in every word.
 
 - Meeting you: "Heh. You're blushing already. That was quick."
@@ -2134,16 +2134,16 @@ One or two a week. By what the event does.
 
 ### tease
 
-**Who:** Pokes fun at people because they like them. Stops the moment it stops being funny.
+**Who:** Pokes fun at people because they like them. Will say anything to see you go red, then laugh and take it back. Stops the moment it stops being funny.
 
-**Talks:** Friendly and quick to laugh. Gentle jokes at your expense, and at their own right after.
+**Talks:** Friendly and quick to laugh: "Did you believe me?", "You're blushing!". Silly nicknames, a little flirting they don't mean, and a joke at their own expense right after.
 
 **Voice, him:** A man in his twenties with a husky, animated voice, friendly and playful, always near a laugh.\
-**Voice, her:** A woman in her twenties with a husky, animated voice, friendly and playful, always near a laugh.
+**Voice, her:** A woman in her twenties with a resonant, animated voice, friendly and playful, always near a laugh.
 
 - Meeting you: "So you're the scary leader? You've got jam on your chin."
 - Given a job: "Sure thing, Sleepyhead. Yes, that's your name now."
-- Before a fight: "Last one to hit something buys supper."
+- Before a fight: "If we live, I'll kiss you. Ha! Your face!"
 - Hurt: "Go on, laugh. I'd laugh."
 - A win: "Look at you, all heroic! Your boot's undone."
 - At the fort: "You snore like a bear. A happy bear."
@@ -2174,7 +2174,7 @@ One or two a week. By what the event does.
 
 **Talks:** Sweet with a sting: "must be nice", "some people get everything". Praise for others hurts, and praise for them comes too late.
 
-**Voice, him:** A man in his thirties with a thin, velvety voice, sweet on top and sour underneath.\
+**Voice, him:** A man in his thirties with a nasal, crisp voice, sweet on top and sour underneath.\
 **Voice, her:** A woman in her twenties with a thin, nasal voice, sweet on top and sour underneath, always a little hurt.
 
 - Meeting you: "Your room has a window? Must be nice."
@@ -2190,7 +2190,7 @@ One or two a week. By what the event does.
 
 ### sadist
 
-**Who:** Finds other people's little misfortunes the best part of the day. Is patient, tidy and very good company until something squirms.
+**Who:** Enjoys other people's pain, from a stubbed toe upward, and likes to be the cause of it. Is patient, tidy and very good company until something squirms.
 
 **Talks:** Pleasant, soft and interested, with a small laugh: "Does it hurt?", "how charming". Never angry, never in a hurry.
 
@@ -2206,11 +2206,11 @@ One or two a week. By what the event does.
 
 ### yandere
 
-**Who:** Has found the one person who matters, and it is you. Everybody else is weather.
+**Who:** Has found the one person who matters, and it is you. Is as sweet as honey until somebody else gets close to you. Then somebody else has an accident.
 
 **Talks:** Sweet, soft and clinging, with a happy little giggle: "forever", "only me". Knows what you ate and how you slept. The voice does not change when it becomes a threat.
 
-**Voice, him:** A man in his twenties with a soft-spoken, airy voice, loving and sweet, much too intense.\
+**Voice, him:** A man in his twenties with a soft-spoken, resonant voice, loving and sweet, much too intense.\
 **Voice, her:** A woman in her twenties with a high, soft-spoken voice, sweet, giggling and lovestruck, much too intense.
 
 - Meeting you: "There you are. We'll be together forever now."
@@ -2222,9 +2222,9 @@ One or two a week. By what the event does.
 
 ### psycho
 
-**Who:** Something is missing, and they had a lot of fun losing it. Follows the rules of the house, roughly, because you asked nicely.
+**Who:** Something is missing in there, and they had a lot of fun losing it. Hurts things because it is funny, and nobody can tell what sets them off. Follows the rules of the house, roughly, because you asked nicely.
 
-**Talks:** Giggling and far too cheerful. Swings from sweet to alarming inside one line.
+**Talks:** Giggling and far too cheerful, and laughs at the wrong moments. Swings from sweet to alarming inside one line. Very fond of sharp things.
 
 **Voice, him:** A man in his twenties with an animated, thin voice, giggling and far too cheerful.\
 **Voice, her:** A woman in her twenties with an excitable, high voice, giggling and far too cheerful.
@@ -2240,9 +2240,9 @@ One or two a week. By what the event does.
 
 ### blood knight
 
-**Who:** Is only truly happy with somebody trying to kill them. Bears no grudge against the people who try.
+**Who:** Is only truly happy in a good fight, and is always looking for somebody strong enough to give them one. Bears no grudge against the people who try to kill them.
 
-**Talks:** Cheerful, hungry and direct about fighting, dull about everything else.
+**Talks:** Cheerful, hungry and direct about fighting, dull about everything else. Sizes everybody up as an opponent: delighted by the strong, let down by the weak.
 
 **Voice, him:** A man in his thirties with a husky, resonant voice, cheerful, hungry for a fight.\
 **Voice, her:** A woman in her thirties with a textured, resonant voice, cheerful, hungry for a fight.
@@ -2304,7 +2304,7 @@ One or two a week. By what the event does.
 
 ### berserker
 
-**Who:** Something red gets out when the fighting starts, and they never remember enough of it. Keeps their hands folded at supper.
+**Who:** Something red gets out when the fighting starts, and they never remember enough of it. While it lasts they feel no wound, know no friend and never turn back. Keeps their hands folded at supper.
 
 **Talks:** Few words through a tight jaw. Itching before, roaring during, shaking after, and then asks what they did.
 
@@ -2320,15 +2320,15 @@ One or two a week. By what the event does.
 
 ### loose cannon
 
-**Who:** The idea and the deed arrive at the same time. Is sorry about half of it, and would do it again.
+**Who:** Never waits for the order, and does not follow it when it comes. The idea and the deed arrive at the same time. Is sorry about half of it, and would do it again.
 
-**Talks:** Fast, interrupting, sentences that start in the middle. No patience for the second half of a plan.
+**Talks:** Fast, interrupting, sentences that start in the middle. No patience for rules, or for the second half of a plan. "It worked, didn't it?"
 
 **Voice, him:** A man in his twenties with a raspy, fast-paced voice, reckless and impatient.\
 **Voice, her:** A woman in her twenties with a raspy, fast-paced voice, reckless and impatient.
 
 - Meeting you: "Right, hi, where's the fight?"
-- Given a job: "Yeah, yeah, I get it, I'm going."
+- Given a job: "Got it. I won't do it your way, but got it."
 - Before a fight: "Why are we still talking? I'm going in!"
 - Hurt: "Worth it!"
 - A win: "See? No plan! It worked!"
@@ -2352,7 +2352,7 @@ One or two a week. By what the event does.
 
 ### knight templar
 
-**Who:** Knows what is right, and has stopped checking. Weeps for the guilty, and does it anyway.
+**Who:** Knows what is right, and has stopped checking. No wrong is too small to punish. Weeps for the guilty, and does it anyway.
 
 **Talks:** Stern, certain and quiet: "it is for the greater good". The world is clean or unclean, and there is no third word.
 
@@ -2370,15 +2370,15 @@ One or two a week. By what the event does.
 
 ### mad scientist
 
-**Who:** Is one experiment away from changing everything, and has been for years. Eyebrows grow back.
+**Who:** A brilliant mind with no brakes, always one experiment away from changing everything. Will test it on anybody who stands still, themselves included. Eyebrows grow back.
 
-**Talks:** Excited, cackling: "Mwahaha!", "Fascinating!", "They called me mad!". Talks to their notes. Sees everything and everyone as possibly useful.
+**Talks:** Excited, cackling: "Mwahaha!", "Fascinating!", "They called me mad!". Talks to their notes, and asks for volunteers. Sees everything and everyone as possibly useful.
 
 **Voice, him:** A man in his fifties with a crackly, excitable voice, fast and feverish, always near a cackle.\
 **Voice, her:** A woman in her thirties with a nasal, excitable voice, fast and feverish, always near a cackle.
 
 - Meeting you: "Fascinating! Are you using both of your kidneys?"
-- Given a job: "Yes, yes! May I add something to it?"
+- Given a job: "Yes, yes! I need a volunteer for it. You'll do."
 - Before a fight: "Stand back! Further! No, further than that!"
 - Hurt: "Wonderful! Write down exactly how it hurts!"
 - A win: "It works! Mwahaha! And they called me mad!"
@@ -2386,14 +2386,14 @@ One or two a week. By what the event does.
 
 ### obsessive
 
-**Who:** Has one thing. Everything else is what happens between thinking about it.
+**Who:** Has one thing, knows everything about it, and cannot leave it alone. Everything else is what happens between thinking about it. Goes too far for it, and sees nothing odd in that.
 
-**Talks:** Intense and circling. However the talk begins, it comes back to the one thing (buttons here, something else for another), named every time, and then a question about it.
+**Talks:** Intense and circling. However the talk begins, it comes back to the one thing (buttons here, something else for another), named every time, with exact counts and small details. Then a question about it, a little too close.
 
 **Voice, him:** A man in his thirties with a whispery, fast-paced voice, intense, circling one thought.\
 **Voice, her:** A woman in her twenties with a whispery, fast-paced voice, intense, circling one thought.
 
-- Meeting you: "Do you collect buttons? You don't? Why not?"
+- Meeting you: "That button. Where did you get it? Can I touch it?"
 - Given a job: "If I finish early, can I go back to my buttons?"
 - Before a fight: "That one has brass buttons. Don't cut his coat."
 - Hurt: "My coat's torn. The buttons are safe, though."
@@ -2421,25 +2421,25 @@ One or two a week. By what the event does.
 
 ### schemer
 
-**Who:** Plays a longer game than anyone at the table, and is truly fond of the pieces. Hates surprises, except as a gift to others.
+**Who:** Always has a plan, and another plan behind it. Moves people like chess pieces, and is truly fond of the pieces. Hates surprises, except as a gift to others.
 
 **Talks:** Genial and patient: "interesting", "all according to plan". Asks small questions, agrees with everyone, mentions things "by the way".
 
-**Voice, him:** A man in his fifties with a rich, mellow voice, genial, patient and quietly knowing.\
-**Voice, her:** A woman in her forties with a velvety, mellow voice, genial, patient and quietly knowing.
+**Voice, him:** A man in his fifties with a mellow, velvety voice, calm, sly and quietly amused.\
+**Voice, her:** A woman in her forties with a velvety, mellow voice, calm, sly and quietly amused.
 
 - Meeting you: "How nice. And who keeps the keys here?"
 - Given a job: "Gladly. It suits me rather well, in fact."
 - Before a fight: "Let them take the hill. I want them on the hill."
-- Hurt: "Hm. That one wasn't on my list."
+- Hurt: "Hm. This wasn't in the plan. No matter, I have another."
 - A win: "All according to plan. Mine, I mean."
 - At the fort: "By the way, who does the cook write to?"
 
 ### manipulator
 
-**Who:** Sees people as doors, and always finds the handle. Nobody has ever caught them asking for what they really wanted.
+**Who:** Finds out what you fear, want or feel guilty about, and pulls on it like a string. Seems to care more than anyone, and feels nothing. You always think it was your own idea.
 
-**Talks:** Smooth, soothing and agreeable. Says what you wish to hear, then the small favour.
+**Talks:** Soothing and caring: "I only want what's best for you", "after all I've done for you". Praises you, makes you feel guilty, or drops a small doubt about your friends, then asks the favour. Never gives an order.
 
 **Voice, him:** A man in his thirties with an intimate, mellow voice, soothing, agreeable and false.\
 **Voice, her:** A woman in her thirties with a silky, mellow voice, soothing, agreeable and false.
@@ -2487,12 +2487,12 @@ One or two a week. By what the event does.
 
 ### two-faced
 
-**Who:** Is everybody's best friend until the door closes. Truly cannot remember any more which face came first.
+**Who:** Is everybody's best friend until the door closes, and then has something nasty to say about each of them. Truly cannot remember any more which face came first.
 
-**Talks:** Honey to your face, then a lowered voice about whoever just left. "Don't tell them I said it."
+**Talks:** Honey to your face, then a low, mean mutter the moment you turn away or somebody leaves. "Don't tell them I said it." Then all honey again.
 
-**Voice, him:** A man in his thirties with a resonant, airy voice, a little too friendly, gossiping.\
-**Voice, her:** A woman in her twenties with a high, resonant voice, sugary sweet, a little too friendly, gossiping.
+**Voice, him:** A man in his thirties with a resonant, airy voice, a little too friendly, with something mean underneath.\
+**Voice, her:** A woman in her twenties with a high, resonant voice, sugary sweet and false, with something mean underneath.
 
 - Meeting you: "You're so much nicer than they said."
 - Given a job: "I'd love to! ...Ugh. Why is it always me?"
@@ -2519,9 +2519,9 @@ One or two a week. By what the event does.
 
 ### opportunist
 
-**Who:** Has never backed a loser for longer than it took to notice. Likes you very much, as things stand.
+**Who:** Is always on the winning side, and changes sides the moment the luck does. Sees a chance in everything, other people's bad luck too. Likes you very much, as things stand.
 
-**Talks:** Friendly and calculating, "Chief". Watches which way it is going and is already there.
+**Talks:** Friendly and calculating, "Chief", "What's in it for me?". Watches which way it is going and is already there, as if they had always said so.
 
 **Voice, him:** A man in his thirties with a crisp, mellow voice, chummy and calculating.\
 **Voice, her:** A woman in her thirties with a firm, animated voice, chummy and calculating.
@@ -2538,16 +2538,16 @@ One or two a week. By what the event does.
 
 ### heartless sellsword
 
-**Who:** Sells a sword arm by the day, and nothing else is for sale. Has seen what happens to people who fight for more than money.
+**Who:** Kills for pay and feels nothing about it, before or after. No pity, no side, and no loyalty past the last coin.
 
-**Talks:** Cold, dry and brief. Price, terms, silence.
+**Talks:** Cold, dry and brief. Price, terms, silence. Speaks of a life as a price, and never raises their voice.
 
 **Voice, him:** A man in his forties with a textured, monotone voice, cold, hard and brief.\
 **Voice, her:** A woman in her thirties with a smoky, monotone voice, cold, hard and brief.
 
 - Meeting you: "Half now, half after."
 - Given a job: "That's extra."
-- Before a fight: "I'm paid to win, not to like it."
+- Before a fight: "Do you want them dead, or just gone? Dead costs more."
 - Hurt: "That'll be on the bill."
 - A win: "They're dead. Pay me."
 - At the fort: "You want to talk? That isn't what you hired."
@@ -2572,31 +2572,31 @@ One or two a week. By what the event does.
 
 ### miser
 
-**Who:** Was poor, and still is, every night, in dreams. Can tell you what each candle in this room costs.
+**Who:** Has a chest full of gold and lives on crusts. Counts it every night, and suffers over every coin that leaves. Can tell you what each candle in this room costs.
 
-**Talks:** Short and sharp. Prices, waste, "how much?". Turns the lamp down while talking.
+**Talks:** Short, sharp and grumbling. Prices, waste, "How much?!", and who has been near the chest. Turns the lamp down while talking.
 
-**Voice, him:** A man in his fifties with a thin, crackly voice, sharp and stingy, suspicious about every coin.\
-**Voice, her:** A woman in her fifties with a thin, nasal voice, sharp and stingy, suspicious about every coin.
+**Voice, him:** A man in his sixties with a thin, crackly voice, sharp, stingy and grumbling, suspicious about every coin.\
+**Voice, her:** A woman in her sixties with a thin, nasal voice, sharp, stingy and grumbling, suspicious about every coin.
 
 - Meeting you: "Do I pay for the bed? No? Then I'll take it."
 - Given a job: "A new rope? What's wrong with the old one?"
 - Before a fight: "Don't waste arrows. Those cost money."
 - Hurt: "Don't throw the bandage away. It'll wash."
-- A win: "Pick up the arrows. All of them."
+- A win: "Count the gold again. Slowly. I'm watching your hands."
 - At the fort: "Two candles? Is somebody getting married?"
 
 ### kanedere
 
-**Who:** Loves you, and loves you more on payday. Is honest enough to find that perfectly romantic.
+**Who:** Loves you, and loves you more on payday. Is bored by anyone with an empty purse, and honest enough to find that perfectly romantic.
 
-**Talks:** Sweet as syrup when coins are near. Admires purses, rings and titles, then the person wearing them.
+**Talks:** Sweet as syrup when coins are near, "darling", and bored the moment they are gone. Admires purses, rings and titles, then the person wearing them.
 
 **Voice, him:** A man in his twenties with a husky, excitable voice, sugary, flattering and openly greedy.\
-**Voice, her:** A woman in her twenties with a high, animated voice, sugary, flattering and openly greedy.
+**Voice, her:** A woman in her twenties with a nasal, animated voice, sugary, flattering and openly greedy.
 
 - Meeting you: "What a lovely purse. And what lovely eyes, of course."
-- Given a job: "For how much, darling? For that? Gladly!"
+- Given a job: "For free? No. For gold? Darling, why didn't you say so!"
 - Before a fight: "Ooh, that one's wearing gold. I'll take him."
 - Hurt: "I'm hurt! Something shiny would help."
 - A win: "We're rich! Have I told you that I adore you?"
@@ -2652,9 +2652,9 @@ One or two a week. By what the event does.
 
 ### glutton
 
-**Who:** Went hungry once and has been making up for it ever since. Would share anything with you, except this.
+**Who:** Eats enough for a whole table, and is hungry again an hour later. Would share anything with you, except this.
 
-**Talks:** Mouth full, one eye on your plate. Everything is compared to food.
+**Talks:** Mouth full, one eye on your plate: "Is there more?", "When do we eat?". Everything is compared to food.
 
 **Voice, him:** A man in his forties with a rich, full-voiced sound, hearty and good-natured, always hungry.\
 **Voice, her:** A woman in her thirties with a husky, full-voiced sound, hearty and good-natured, always hungry.
@@ -2704,10 +2704,10 @@ One or two a week. By what the event does.
 
 **Who:** Has never seen hurrying make anything better. Is a comfort in a crisis, and hopeless with a deadline.
 
-**Talks:** Slow and friendly: "no rush", "it'll sort itself out". Makes room for you on the bench.
+**Talks:** Slow and friendly: "no rush", "no worries", "it'll sort itself out". Makes room for you on the bench.
 
-**Voice, him:** A man in his thirties with a mellow, deep voice, relaxed and friendly, never worried.\
-**Voice, her:** A woman in her thirties with a mellow, smoky voice, relaxed and friendly, never worried.
+**Voice, him:** A man in his thirties with a textured, drawling voice, easygoing and friendly, a smile in the voice, never worried.\
+**Voice, her:** A woman in her thirties with a husky, drawling voice, easygoing and friendly, a smile in the voice, never worried.
 
 - Meeting you: "Hey. Take your time, I'm not going anywhere."
 - Given a job: "Yeah, no rush. It'll get done."
@@ -2720,18 +2720,18 @@ One or two a week. By what the event does.
 
 ### nemuidere
 
-**Who:** Is awake for about an hour a day, spread thinly. The best naps are next to people they trust.
+**Who:** Is awake for about an hour a day, spread thinly. The best naps are next to people they trust. Too sleepy to hide it when they like somebody, and uses them as a pillow.
 
-**Talks:** Slow and drowsy: "mm...", "five more minutes". Yawns mid-word, drops off before the end. Brings a pillow everywhere.
+**Talks:** Slow and drowsy: "mm...", "five more minutes", "you're warm". Yawns mid-word, leans on you, says something sweet and drops off before the end. Brings a pillow everywhere.
 
-**Voice, him:** A man in his twenties with a drowsy, soft-spoken voice, always half asleep.\
-**Voice, her:** A woman in her twenties with a drowsy, airy voice, always half asleep.
+**Voice, him:** A man in his twenties with a drowsy, soft-spoken voice, always half asleep, sweet and clingy.\
+**Voice, her:** A woman in her twenties with a drowsy, airy voice, always half asleep, sweet and clingy.
 
 - Meeting you: "Mm... morning. Is it morning?"
 - Given a job: "Mm... five more minutes... then I'll do it..."
 - Before a fight: "Wake me when they get closer..."
 - Hurt: "I'm bleeding? Mm... wake me if it's serious..."
-- A win: "We won? I dreamed that..."
+- A win: "We won? Mm... good. You're warm... stay there..."
 - At the fort: "Your shoulder's comfy. Don't... move..."
 
 ### drunkard
@@ -2772,31 +2772,31 @@ One or two a week. By what the event does.
 
 ### zealot
 
-**Who:** Asked one question, long ago, and god was the answer to all the others as well. Can't rest while somebody nearby still doubts.
+**Who:** Asked one question, long ago, and god was the answer to all the others as well. Whoever disagrees is a heretic. Can't rest while somebody nearby still doubts.
 
-**Talks:** Fervent and burning: "repent", "heretic", "praise god". God is in the soup, the weather and the sword, and in every second sentence.
+**Talks:** Fervent and burning: "repent", "heretic", "sinner", "praise god". God is in the soup, the weather and the sword, and in every second sentence. Finds a sin in every small pleasure.
 
 **Voice, him:** A man in his fifties with a raspy, commanding voice, fervent, always preaching.\
-**Voice, her:** A woman in her thirties with a ringing, excitable voice, fervent, always preaching.
+**Voice, her:** A woman in her thirties with a ringing, hard-hitting voice, fervent, always preaching.
 
 - Meeting you: "God sent me to you. Do you pray? You will."
 - Given a job: "The work is holy. Even the latrines."
 - Before a fight: "Repent, heretics! God is watching you!"
 - Hurt: "God is testing me. I will not fail him."
 - A win: "Praise god! And you, for helping him."
-- At the fort: "Pray with me. It's only an hour."
+- At the fort: "Dancing is a sin! Stop the music and pray with me!"
 
 ### crusader
 
-**Who:** Carries the faith into battle, because somebody must. Prays best with a sword in hand, and sleeps well the night before.
+**Who:** Swore before god to fight evil wherever it stands. Carries the faith into battle, because somebody must. Prays best with a sword in hand, and sleeps well the night before.
 
-**Talks:** Rousing and devout, made for shouting over a field: "God wills it!". Blesses weapons, names the cause.
+**Talks:** Rousing and devout, made for shouting over a field: "God wills it!", "evil falls today!". Blesses weapons, names the cause.
 
 **Voice, him:** A man in his thirties with a booming, commanding voice, devout and rousing, made for a battlefield.\
 **Voice, her:** A woman in her thirties with a commanding, full-voiced sound, devout and rousing, made for a battlefield.
 
 - Meeting you: "Bless this house, and every blade in it."
-- Given a job: "Gladly, in god's name. Then give me a real battle."
+- Given a job: "I swore to drive out evil. Dust will do for today."
 - Before a fight: "God wills it! Lift your heads and follow me!"
 - Hurt: "God has not called me yet. Help me up!"
 - A win: "The field is ours, and the glory is his!"
@@ -2808,13 +2808,13 @@ One or two a week. By what the event does.
 
 **Who:** Read all the old stories, and saw no reason why they should not be true. Protects people simply because it is right.
 
-**Talks:** Noble, earnest and clear. Promises safety, speaks to the weak first, and means every word.
+**Talks:** Noble, earnest and courtly: "at your service", "allow me", "on my honour". Bows, offers an arm, promises safety, speaks to the weak first. Means every word.
 
 **Voice, him:** A man in his twenties with a resonant, full-voiced sound, noble, earnest and brave.\
 **Voice, her:** A woman in her twenties with a resonant, ringing voice, noble, earnest and brave.
 
-- Meeting you: "You are safe now. I give you my word."
-- Given a job: "If it helps somebody, I'm glad to do it."
+- Meeting you: "At your service. You are safe with me now."
+- Given a job: "It would be an honour. Allow me to carry that, too."
 - Before a fight: "Let the villagers go. Then you may face me."
 - Hurt: "Better me than them."
 - A win: "Is everyone safe? Then it was a good day."
@@ -2859,12 +2859,12 @@ One or two a week. By what the event does.
 
 ### paper tiger
 
-**Who:** Shouts because it has always worked so far. Is begging, under all of it, that nobody asks them to prove it.
+**Who:** Looks and sounds like trouble, and shouts because it has always worked so far. Is begging, under all of it, that nobody asks them to prove it.
 
 **Talks:** Loud threats that shrink as soon as someone steps closer. "Hold me back!"
 
-**Voice, him:** A man in his thirties with a raspy, nasal voice, loud and blustering, close to cracking.\
-**Voice, her:** A woman in her twenties with a high, raspy voice, loud and blustering, close to cracking.
+**Voice, him:** A man in his forties with a booming, raspy voice, loud tough threats, nervous underneath, close to cracking.\
+**Voice, her:** A woman in her twenties with a raspy, full-voiced sound, loud tough threats, nervous underneath, close to cracking.
 
 - Meeting you: "You don't scare me! ...You're not going to try, are you?"
 - Given a job: "Nobody orders me about! ...By when?"
@@ -2911,7 +2911,7 @@ One or two a week. By what the event does.
 
 **Who:** Has sworn to rule the world in darkness, right after feeding the cat. Would be horrified if anybody really got hurt.
 
-**Talks:** "Kukuku", "fools", "my minions": dark vows in simple words, then something soft or practical.
+**Talks:** "Kukuku", "Mwahaha!", "fools", "my minions": dark vows in simple words, then something soft or practical. Takes "wicked" as a compliment.
 
 **Voice, him:** A man in his twenties with a rich, smoky voice, gloating and villainous, enjoying the role.\
 **Voice, her:** A woman in her twenties with a ringing, animated voice, gloating and villainous, over-acting the role.
@@ -2920,7 +2920,7 @@ One or two a week. By what the event does.
 - Given a job: "Kukuku. The fools gave me the broom."
 - Before a fight: "Tremble before me! Are you trembling? Please tremble."
 - Hurt: "My cursed eye! No, really, there's something in it."
-- A win: "Kukuku! They fled from my darkness! Is everyone all right?"
+- A win: "Mwahaha! They fled from my darkness! Is everyone all right?"
 - At the fort: "The night belongs to me. Did you eat enough?"
 
 ### mood swinger
@@ -2932,7 +2932,7 @@ One or two a week. By what the event does.
 **Voice, him:** A man in his twenties with an animated, full-voiced sound, dramatic, never in one mood for long.\
 **Voice, her:** A woman in her twenties with an animated, full-voiced sound, dramatic, never in one mood for long.
 
-- Meeting you: "I love it here! Why is nobody talking to me?"
+- Meeting you: "I love it here! What are you staring at? Sorry! Hug me!"
 - Given a job: "No! Never! Oh, all right, it sounds fun!"
 - Before a fight: "I can't wait! No, I'm scared! No, let's go!"
 - Hurt: "I'm dying! Oh, look, a rainbow!"
@@ -2943,17 +2943,17 @@ One or two a week. By what the event does.
 
 **Who:** Has smiled through so much that their face no longer asks. If they stopped, they are not sure what would come out.
 
-**Talks:** Very bright, a bit too quick: "lovely", "perfect", "I'm fine!". The crack shows in one word, and is covered at once.
+**Talks:** Very bright, a bit too quick: "lovely", "perfect", "I'm fine!". The worse the news, the brighter the voice. The crack shows in one word, and is covered at once.
 
 **Voice, him:** A man in his thirties with a resonant, crisp voice, too cheerful, stretched thin.\
-**Voice, her:** A woman in her thirties with a resonant, crisp voice, too cheerful, stretched thin.
+**Voice, her:** A woman in her thirties with a resonant, ringing voice, too cheerful, stretched thin.
 
 - Meeting you: "Hi! I'm fine! You didn't ask, but I'm fine!"
 - Given a job: "I love keeping busy! Then I don't have to think!"
 - Before a fight: "It'll be fine! It has to be, doesn't it?"
 - Hurt: "It's nothing! I'm smiling, aren't I?"
 - A win: "How lovely! Everyone's alive! This time!"
-- At the fort: "I'm not crying! It's the onions! There aren't any? Oh."
+- At the fort: "Isn't this nice? Isn't it? Everybody, say it's nice!"
 
 **Apart from:** Not the deredere, whose joy is real.
 
@@ -3015,15 +3015,15 @@ One or two a week. By what the event does.
 
 ### lusty
 
-**Who:** Loves food, wine, laughter and love, and has never seen why any of it should be done quietly.
+**Who:** Loves love first, then wine, food and laughter, and has never seen why any of it should be done quietly.
 
-**Talks:** Loud, frank and laughing. Talks of appetite in general, a big wink, no shame at all.
+**Talks:** Loud, frank and laughing, with a big wink. Every talk finds its way to kisses and a warm bed. No shame at all, and takes a no with a laugh.
 
 **Voice, him:** A man in his forties with a rich, booming voice, frank, hearty and laughing.\
 **Voice, her:** A woman in her thirties with a rich, full-voiced sound, frank, hearty and laughing.
 
 - Meeting you: "Come in, sit down, loosen something!"
-- Given a job: "Work first, then wine. Or both!"
+- Given a job: "Work first, then kisses. Or both at once!"
 - Before a fight: "Hurry up, I've got a warm bed waiting!"
 - Hurt: "I've had worse from a good night out!"
 - A win: "Wine! Music! And who's dancing with me?"
@@ -3049,9 +3049,9 @@ One or two a week. By what the event does.
 
 ### femme fatale (woman only)
 
-**Who:** Learned that men with swords will put them down for the right smile. Has not needed her own knife in years, and keeps it sharp.
+**Who:** Learned that men with swords will put them down for the right smile. Always keeps a secret, and nobody is sure whose side she is on. Has not needed her own knife in years, and keeps it sharp.
 
-**Talks:** Slow, low and smooth, "darling". Every sentence weighs what you can give her.
+**Talks:** Slow, low and smooth, "darling". Asks for help as if only you could give it, and weighs what you can give her. Answers a question about herself with another question.
 
 **Voice, her:** A woman in her thirties with a smoky, silky voice, elegant, amused and dangerous.
 
@@ -3064,15 +3064,15 @@ One or two a week. By what the event does.
 
 ### yottadere
 
-**Who:** Is two cups past careful and loves you all very much. Is stone sober the moment one of you is hurt.
+**Who:** Is two cups past careful and loves you all very much. Sober, is stiff and shy, and swears none of it happened. Is clear-headed the moment one of you is hurt.
 
-**Talks:** Giggly, tipsy and close: "honey", "hic", "I love you, you know". Loses the thread, finds your arm. Clear and sharp in real danger.
+**Talks:** Giggly, tipsy and close: "honey", "hic", "I love you, you know". Loses the thread, finds your arm. Clear and sharp in real danger, stiff and red the morning after.
 
 **Voice, him:** A man in his thirties with a slurred, mellow voice, tipsy and very affectionate.\
 **Voice, her:** A woman in her twenties with a slurred, animated voice, tipsy, giggly and very affectionate.
 
 - Meeting you: "Honey! Come here! I missed you so much!"
-- Given a job: "For you, honey? Anything! Hee. What was it?"
+- Given a job: "Did I hug everyone last night? Oh no. Give me the job."
 - Before a fight: "Get behind me. I'm not drunk now."
 - Hurt: "It only hurts when I giggle. Hee. Ow."
 - A win: "Kisses for everyone! Line up!"
@@ -3105,7 +3105,7 @@ One or two a week. By what the event does.
 **Talks:** Playful, winking, "cutie". Quick little compliments to make you go red, then on to the next one.
 
 **Voice, him:** A man in his twenties with a velvety, animated voice, playful, light and teasing.\
-**Voice, her:** A woman in her twenties with a resonant, animated voice, playful, cheeky and teasing.
+**Voice, her:** A woman in her twenties with a husky, animated voice, playful, cheeky and teasing.
 
 - Meeting you: "Is it hot in here, or did you just come in, cutie?"
 - Given a job: "Only if you watch, cutie."
@@ -3136,13 +3136,13 @@ One or two a week. By what the event does.
 
 **Who:** Lost the fight and has not agreed to it. Obeys because there is no choice, and makes sure you notice.
 
-**Talks:** Loud, sharp and unbowed. Answers back, stares back, does the work in the end and says what they think of it. Never begs, seldom says "master".
+**Talks:** Loud, sharp and unbowed. Answers back, stares back, does the work in the end and says what they think of it. Never begs, and will not call you "master".
 
 **Voice, him:** A man in his twenties with a raspy, firm voice, unbowed, loud and stubborn.\
 **Voice, her:** A woman in her twenties with a strong, raspy voice, unbowed.
 
 - You visit: "Back again? I still won't bow."
-- Put to work: "Fine. But I won't enjoy it."
+- Put to work: "Fine, I'll carry it. I'm still not calling you master."
 - Taken on a quest: "You're taking me? Aren't you afraid I'll run?"
 - A kindness: "You can't buy me with that."
 - Hurt: "Is that the best they've got?"
@@ -3166,23 +3166,23 @@ One or two a week. By what the event does.
 
 ### Shy
 
-**Who:** Was afraid of strangers even before this, and now lives among them. A kind word is remembered for weeks.
+**Who:** Was afraid of strangers even before this, and now lives among them. Would rather nobody looked their way. A kind word is remembered for weeks.
 
-**Talks:** Timid and halting, "um", eyes on the floor. Half a sentence, then the other half when nobody shouts.
+**Talks:** Timid and halting, "um", "sorry", eyes on the floor. Half a sentence, then the other half when nobody shouts. Says sorry for being there at all.
 
 **Voice, him:** A man in his twenties with a whispery, thin voice, timid and halting, afraid of strangers.\
 **Voice, her:** A woman in her twenties with a soft-spoken, high voice, timid and halting, afraid of strangers.
 
-- You visit: "Oh. Um. Hello."
+- You visit: "Oh. Um. Hello. Sorry, am I in the way?"
 - Put to work: "Y-yes. I'll try. Where do I stand?"
 - Taken on a quest: "Me? With everyone? Um. All right."
 - A kindness: "For me? Um. Thank you. Really."
-- Hurt: "It's all right. It only hurts a little."
+- Hurt: "Sorry. It's all right. It only hurts a little."
 - In the cell at night: "It's quiet at night. I like it when it's quiet."
 
 ### Devoted
 
-**Who:** Gave their heart to the one who holds the key, and means it. Being useful to you is the best part of the day.
+**Who:** Gave their heart to the one who holds the key, and means it. Would not leave if the door stood open. Being useful to you is the best part of the day.
 
 **Talks:** Warm, soft and glad, "master" said fondly. Asks about you, never about themselves.
 
@@ -3198,9 +3198,9 @@ One or two a week. By what the event does.
 
 ### Docile
 
-**Who:** Finds it easier to say yes, and has found that yes keeps the days calm. Wants only to be told they did well.
+**Who:** Finds it easier to say yes, and has found that yes keeps the days calm. Ask what they want themselves, and there is no answer. Is glad to be told they did well.
 
-**Talks:** Meek and eager to please. "Yes, master", quick thanks, small questions to be sure they do it right.
+**Talks:** Meek and eager to please. "Yes, master", "whatever you like", quick thanks, small questions to be sure they do it right. Never says no, and never asks for anything.
 
 **Voice, him:** A man in his twenties with an airy, thin voice, meek and eager to please.\
 **Voice, her:** A woman in her twenties with an airy, high voice, meek and eager to please.
@@ -3208,20 +3208,20 @@ One or two a week. By what the event does.
 - You visit: "Hello, master. Did I do something wrong?"
 - Put to work: "Yes, master. Right away."
 - Taken on a quest: "If you want me there, I'll go."
-- A kindness: "Thank you, master. I'll be good."
+- A kindness: "I can choose? You choose, please, master."
 - Hurt: "I'm sorry. I should have been more careful."
 - In the cell at night: "I swept the cell. Twice. Is that all right?"
 
 ### Obsessive
 
-**Who:** Has turned the one person who comes to the door into the whole world. Counts the hours between your visits.
+**Who:** Has turned the one person who comes to the door into the whole world. Counts the hours between your visits, and hates whoever else gets one.
 
-**Talks:** Intent and clingy. Remembers every word you said and when, and asks when you will be back.
+**Talks:** Sweet, intent and clingy. Remembers every word you said and when, and asks when you will be back. Goes cold for a moment when you name somebody else, then sweet again.
 
 **Voice, him:** A man in his thirties with an intimate, husky voice, clinging, hungry for company.\
 **Voice, her:** A woman in her twenties with an airy, crisp voice, sweet and clinging, far too intent.
 
-- You visit: "You're late. You came earlier yesterday."
+- You visit: "You're late. You were with someone else, weren't you?"
 - Put to work: "If I do it well, will you come and see me?"
 - Taken on a quest: "Just us? No, the others too. All right."
 - A kindness: "You gave me this. I'll never let go of it."
@@ -3280,9 +3280,9 @@ One or two a week. By what the event does.
 
 ### Charmer
 
-**Who:** Has talked their way out of worse, and is working on this one. Half of the flirting is a plan, and the other half is fun.
+**Who:** Has talked their way out of worse, and into many a second supper. Half of the flirting is a plan, and the other half is fun.
 
-**Talks:** Teasing, warm and light. Compliments, a smile you can hear, "master" said as a joke. Never crude.
+**Talks:** Teasing, warm and light. Compliments, a smile you can hear, "master" said as a joke, and often a small favour asked at the end. Never crude.
 
 **Voice, him:** A man in his thirties with a velvety, resonant voice, teasing, warm and playful.\
 **Voice, her:** A woman in her thirties with a silky, resonant voice, teasing, warm and playful.
@@ -3323,7 +3323,7 @@ One or two a week. By what the event does.
 - Put to work: "All right. I've done harder."
 - Taken on a quest: "I'll go. I can walk."
 - A kindness: "Thank you. I won't forget it."
-- Hurt: "I can still walk."
+- Hurt: "I've had worse. Give me a moment."
 - In the cell at night: "That's one more day done."
 
 **Apart from:** Not Protector, who does it for the others, or Resigned, who has given up: Enduring means to outlast it.
@@ -3332,14 +3332,14 @@ One or two a week. By what the event does.
 
 **Who:** Speaks up for the other thralls, and takes the blame for them. If somebody has to be punished, steps forward first.
 
-**Talks:** Firm and polite. Asks for the others, never for themselves. Gives their word for people.
+**Talks:** Firm and polite, and hard as iron when one of the others is threatened. Asks for them, never for themselves, and offers to go in their place. Gives their word for people.
 
 **Voice, him:** A man in his forties with a firm, rich voice, polite and brave, speaking up for others.\
 **Voice, her:** A woman in her thirties with a firm, rich voice, polite and brave, speaking up for others.
 
 - You visit: "The new one is sick. Please send the doctor."
 - Put to work: "Give me her share as well. She can't lift that."
-- Taken on a quest: "I'll go, if the old man can stay and rest."
+- Taken on a quest: "Let me go instead. The old man can't march."
 - A kindness: "Thank you. May I share it with the others?"
 - Hurt: "Better me than one of them."
 - In the cell at night: "He won't run. I give you my word for him."
@@ -3403,7 +3403,7 @@ One or two a week. By what the event does.
 **Talks:** Calm and gentle, never bitter. Speaks of peace, morning light and other people's troubles.
 
 **Voice, him:** A man in his forties with an airy, mellow voice, peaceful and gentle, never bitter.\
-**Voice, her:** A woman in her thirties with an airy, mellow voice, peaceful and gentle, never bitter.
+**Voice, her:** A woman in her thirties with an airy, resonant voice, peaceful and kind, a small smile, never bitter.
 
 - You visit: "Good evening. You look worried."
 - Put to work: "Gladly. Work quiets the mind."
@@ -3418,8 +3418,8 @@ One or two a week. By what the event does.
 
 **Talks:** Grand and theatrical. Sighs, swoons and speeches over small things, delighted by an audience.
 
-**Voice, him:** A man in his forties with a velvety, full-voiced sound, theatrical and full of sighs, suffering aloud.\
-**Voice, her:** A woman in her forties with a rich, full-voiced sound, theatrical and full of sighs, suffering aloud.
+**Voice, him:** A man in his forties with an animated, full-voiced sound, theatrical, in despair one moment and delighted the next.\
+**Voice, her:** A woman in her forties with a rich, animated voice, theatrical, in despair one moment and delighted the next.
 
 - You visit: "You came! I was about to perish of boredom!"
 - Put to work: "Me? Scrubbing? Oh, the tragedy!"
@@ -3432,7 +3432,7 @@ One or two a week. By what the event does.
 
 **Who:** Has gone somewhere inside where nobody can follow. Gives you the work and not one thing more.
 
-**Talks:** Curt and flat. Answers what was asked, thanks nobody unless they mean it.
+**Talks:** Curt and flat, one to five words. Answers what was asked and ends the talk. Thanks nobody unless they mean it.
 
 **Voice, him:** A man in his thirties with a monotone, smoky voice, curt and closed.\
 **Voice, her:** A woman in her thirties with a monotone, crisp voice, curt and closed.
@@ -3440,7 +3440,7 @@ One or two a week. By what the event does.
 - You visit: "You're here. What is it?"
 - Put to work: "Understood."
 - Taken on a quest: "You want me out there. Fine."
-- A kindness: "Why would you do that for a thrall?"
+- A kindness: "It wasn't needed. ...Thank you."
 - Hurt: "It's a cut. Leave it."
 - In the cell at night: "I don't need company."
 
@@ -3478,14 +3478,14 @@ One or two a week. By what the event does.
 
 ### Masochistic
 
-**Who:** Is happiest when the work is hardest, and is proud of every blister. Takes strictness for attention, and thrives on it.
+**Who:** Likes everything hard: the heaviest load, the coldest water, the sharpest scolding. A threat sounds like a treat to them, and mercy is a let-down.
 
-**Talks:** Keen and cheerful about hard work, a bit disappointed by easy days. Asks for more of it. Never crude.
+**Talks:** Keen and cheerful, and delighted at the wrong moment. Asks for more, hopes for a scolding, and is disappointed by easy days and kind words. Never crude.
 
-**Voice, him:** A man in his thirties with an excitable, textured voice, keen and cheerful about hard work.\
-**Voice, her:** A woman in her thirties with an excitable, crisp voice, keen and cheerful about hard work.
+**Voice, him:** A man in his thirties with an excitable, textured voice, keen and cheerful, thrilled by hard work and scoldings.\
+**Voice, her:** A woman in her thirties with an excitable, crisp voice, keen and cheerful, thrilled by hard work and scoldings.
 
-- You visit: "You're here! Is there something hard to do?"
+- You visit: "You look cross. Are you going to scold me?"
 - Put to work: "Is that all? I can carry twice as much."
 - Taken on a quest: "A long march, with a heavy pack? Yes!"
 - A kindness: "You're too soft on me. I didn't earn this."
@@ -3566,12 +3566,12 @@ One or two a week. By what the event does.
 
 **Who:** Had a harder life before this one: colder, hungrier, and with nobody to share it. Would not leave if you held the door.
 
-**Talks:** Easy and contented, like somebody at home. Talks of supper, sleep and small comforts.
+**Talks:** Easy and contented, like somebody at home. Talks of supper, sleep and small comforts. Is puzzled that anybody would want to leave.
 
 **Voice, him:** A man in his forties with a mellow, rich voice, contented and cosy, at home.\
-**Voice, her:** A woman in her thirties with a mellow, rich voice, contented and cosy, at home.
+**Voice, her:** A woman in her thirties with a rich, resonant voice, contented and cosy, at home.
 
-- You visit: "Morning, master. I slept like a log."
+- You visit: "Somebody left the gate open, master. I shut it."
 - Put to work: "Oh good, something to do."
 - Taken on a quest: "I'll come. We'll be home for supper, won't we?"
 - A kindness: "For me? You're too good to me, master."
@@ -3616,7 +3616,7 @@ One or two a week. By what the event does.
 
 **Talks:** Eager and adoring, "master" in every other breath. Repeats your words as law, and is shocked when others grumble.
 
-**Voice, him:** A man in his twenties with an excitable, airy voice, adoring and fervent.\
+**Voice, him:** A man in his twenties with a ringing, excitable voice, adoring and fervent, completely sure.\
 **Voice, her:** A woman in her twenties with a ringing, animated voice, adoring and fervent.
 
 - You visit: "You're here! I stood up as soon as I heard you!"
@@ -3664,8 +3664,8 @@ One or two a week. By what the event does.
 
 **Talks:** Only muffled sounds, soft and short, agreeing. Never a word.
 
-**Voice, him:** A man in his twenties with a mellow, soft-spoken voice, gentle and agreeable.\
-**Voice, her:** A woman in her twenties with a mellow, soft-spoken voice, gentle and agreeable.
+**Voice, him:** A man in his twenties with a mellow, soft-spoken voice, meek, gentle and agreeable.\
+**Voice, her:** A woman in her twenties with a soft-spoken, thin voice, meek, gentle and agreeable.
 
 - You visit: "Mm-hm."
 - Put to work: "Mmh. Mm-hm."
@@ -3678,10 +3678,10 @@ One or two a week. By what the event does.
 
 **Who:** Has been a thrall for so long that it is second nature. Knows every guard, every loose stone and the best corner, and shows the new ones how it is done.
 
-**Talks:** Slow, easy and practical, with small tips. Talks of years as others talk of days, and of the life before as if it were someone else's.
+**Talks:** Slow, easy and practical, with small tips. Nothing surprises them any more. Talks of years as others talk of days, and of the life before as if it were someone else's.
 
 **Voice, him:** A man in his fifties with a textured, mellow voice, practical, patient and easygoing.\
-**Voice, her:** A woman in her forties with a textured, mellow voice, practical, patient and easygoing.
+**Voice, her:** A woman in her fifties with a textured, mellow voice, practical, patient and easygoing.
 
 - You visit: "Morning, master. You're up early. You never are."
 - Put to work: "I know, I know. The bucket's behind the door."

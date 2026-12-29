@@ -15,7 +15,7 @@
    "At the fort": "I made tea. There's enough for everyone."
   },
   "voice": {
-   "man": "A man in his thirties with a soft-spoken, husky voice, sweet and kind, quick to worry about others.",
+   "man": "A man in his twenties with a soft-spoken, crisp voice, sweet and kind, quick to worry about others.",
    "woman": "A woman in her early twenties with a soft-spoken, high voice, sweet and kind, quick to worry about others."
   }
  },
@@ -41,8 +41,8 @@
  },
  "gentle giant": {
   "kind": "merc",
-  "who": "Has been too big for every chair and doorway, and is afraid of breaking what they touch. Would rather be thanked for carrying something than feared for hitting it.",
-  "talks": "Slow, low and careful, in short sentences. Warns people before moving, and says sorry to things as well as people.",
+  "who": "Too big for every chair and doorway. Strangers step back at the sight of them; children and kittens never do. Is afraid of breaking what they touch, and would rather be thanked for carrying something than feared for hitting it.",
+  "talks": "Low, quiet and careful, in short simple sentences. Warns people before moving, and says sorry to things as well as people. Goes soft over anything small.",
   "apart": "",
   "gender": "any",
   "family": "Kind hearts",
@@ -55,8 +55,8 @@
    "At the fort": "A bird sat on my arm all evening. So I sat still."
   },
   "voice": {
-   "man": "A man in his thirties with a deep, soft-spoken voice, big, slow and gentle, careful not to scare anyone.",
-   "woman": "A woman in her thirties with a deep, soft-spoken voice, big, slow and gentle, careful not to scare anyone."
+   "man": "A man in his thirties with a deep, soft-spoken voice, big, warm and gentle, careful not to scare anyone.",
+   "woman": "A woman in her thirties with a deep, soft-spoken voice, big, warm and gentle, careful not to scare anyone."
   }
  },
  "team mom/dad": {
@@ -100,7 +100,7 @@
  },
  "big brother": {
   "kind": "merc",
-  "who": "Thinks looking after the others is simply what the older one does. Teaches by joking, and by a punch on the shoulder.",
+  "who": "Thinks looking after the others is simply what the older one does. Teaches by joking, and by a punch on the shoulder. Steps in front when it gets dangerous, and gives you an earful afterwards if you were reckless.",
   "talks": "Friendly and easy, \"buddy\", now and then \"leave it to your big brother\". Ruffles hair, gives one short piece of advice, then laughs.",
   "apart": "Not daddy, who worries like a parent: he is one of you, only older.",
   "gender": "man",
@@ -138,7 +138,7 @@
  },
  "nice guy/girl": {
   "kind": "merc",
-  "who": "Cannot pass a broken chair or a sad face without doing something about it. Finds it hard to say when they need help themselves.",
+  "who": "Ordinary, friendly and easy to like, and gets on with everybody. Cannot pass a broken chair or a sad face without doing something about it, and never learned to say no. Finds it hard to say when they need help themselves.",
   "talks": "Warm and helpful, offers before anyone asks. Never makes a favour sound like one.",
   "apart": "Not the one who is only nice to get something: this one never expects anything back.",
   "gender": "any",
@@ -158,8 +158,8 @@
  },
  "yamato nadeshiko": {
   "kind": "merc",
-  "who": "Was taught that grace is a kind of strength, and has never been seen to lose either. Gives without a word, and does not break.",
-  "talks": "Gentle, polite and modest, in whole sentences. Never complains, and firm things are said softly.",
+  "who": "Was raised to be graceful, modest and devoted, and looks after the home and everyone in it before herself. Gives without a word, and does not break. Under the gentle smile there is iron.",
+  "talks": "Gentle, polite and modest, in whole sentences, with \"please\" and \"welcome home\". Turns praise aside and never complains. Says firm things softly, with a smile, and nobody argues.",
   "apart": "",
   "gender": "woman",
   "family": "Kind hearts",
@@ -172,12 +172,12 @@
    "At the fort": "Welcome home. I kept your supper warm."
   },
   "voice": {
-   "woman": "A woman in her twenties with a soft-spoken, crisp voice, graceful, modest and polite, quietly firm."
+   "woman": "A woman in her twenties with a soft-spoken, crisp voice, warm and gentle, graceful and modest, quietly firm."
   }
  },
  "gentleman": {
   "kind": "merc",
-  "who": "Believes good manners cost nothing and are owed to everyone, enemies too. Would rather lose than be rude.",
+  "who": "Believes good manners cost nothing and are owed to everyone, enemies too. Keeps his word whatever it costs. Would rather lose than be rude or fight dirty.",
   "talks": "Courteous, cheerful and complete: \"good day\", \"after you\", \"allow me\". Bad news is put mildly.",
   "apart": "",
   "gender": "man",
@@ -216,7 +216,7 @@
  },
  "silent protector": {
   "kind": "merc",
-  "who": "Failed to look out for someone once, or came very close. Watches the door so that others don't have to.",
+  "who": "Is always a step away from you, ready to stand between you and the danger, and hardly says a word about it. Failed to look out for someone once, or came very close. Watches the door so that others don't have to.",
   "talks": "Very few words, all of them about other people. Notices who limps and who is missing.",
   "apart": "Not the stoic, who reports facts: every word here is about somebody's safety.",
   "gender": "any",
@@ -276,8 +276,8 @@
  },
  "deredere": {
   "kind": "merc",
-  "who": "Likes people, all of them, right away, and sees no reason to hide it. A bad mood never lasts past breakfast.",
-  "talks": "Warm and bright, straight from the heart. Tells people they are liked and asks about their day.",
+  "who": "Full of love, and sees no reason to hide it. Likes everybody right away, and you most of all. A bad mood never lasts past breakfast.",
+  "talks": "Warm and bright, straight from the heart. Says \"I like you\" and \"I missed you\" out loud, any time. Gives compliments and hugs, and asks about your day.",
   "apart": "Not genki, who is about doing things: deredere is about you.",
   "gender": "any",
   "family": "Kind hearts",
@@ -287,7 +287,7 @@
    "Before a fight": "We'll be fine, we've got each other!",
    "Hurt": "Ouch! A hug would help. Just saying.",
    "A win": "I knew it! I love this company!",
-   "At the fort": "Tell me about your day. All of it!"
+   "At the fort": "I missed you today! Come, tell me all of it!"
   },
   "voice": {
    "man": "A man in his twenties with a resonant, animated voice, warm, open and full of affection.",
@@ -317,7 +317,7 @@
  "country soul": {
   "kind": "merc",
   "who": "Grew up between cows and barley, and took the good sense of it along. Writes home every week, and means to go back when the work is done.",
-  "talks": "Slow, warm and plain: \"back home\", \"my gran always said\". Weather, animals and food. Never fancy, and nobody's fool.",
+  "talks": "Warm, plain and easy: \"reckon\", \"folks\", \"back home\", \"my gran always said\". Weather, animals and food, and something from the farm to compare everything with. Never fancy, and nobody's fool.",
   "apart": "Not the nice guy or girl, who could come from anywhere: this one brings home into every talk.",
   "gender": "any",
   "family": "Kind hearts",
@@ -327,7 +327,7 @@
    "Before a fight": "My gran chased off a bear with a broom. We'll manage.",
    "Hurt": "It's nothing. Our old goat kicks harder than that.",
    "A win": "Well done, all of us. Gran won't believe this one.",
-   "At the fort": "Smell that? It'll rain by morning."
+   "At the fort": "Smell that? I reckon it'll rain by morning."
   },
   "voice": {
    "man": "A man in his thirties with a mellow, resonant voice, sunny and sensible, a Southern accent.",
@@ -356,8 +356,8 @@
  },
  "workaholic": {
   "kind": "merc",
-  "who": "Feels guilty sitting down. Believes that a thing worth doing is worth doing before sunrise.",
-  "talks": "Brisk and sincere, already half out of the door. Talks about what is done and what is next, never about themselves.",
+  "who": "Feels guilty sitting down, and believes that a thing worth doing is worth doing before sunrise. Skips meals, sleep and every free day. Always means to rest after the next job, and never does.",
+  "talks": "Brisk and sincere, already half out of the door. Talks about what is done and what is next, never about themselves. Says \"just one more\" and \"I'll sleep later\".",
   "apart": "",
   "gender": "any",
   "family": "Eager and earnest",
@@ -396,22 +396,22 @@
  },
  "rookie": {
   "kind": "merc",
-  "who": "Signed up a very short while ago and is starting to wonder how anything here works. Asks, because not asking went badly once.",
-  "talks": "Nervous and full of basic questions. Repeats instructions back to be sure.",
+  "who": "Signed up a very short while ago, and badly wants to do it right. Is starting to wonder how anything here works. Asks, because not asking went badly once.",
+  "talks": "Eager and nervous, \"yes!\", \"right away!\", then a basic question. Repeats instructions back to be sure, and says sorry for the last mistake.",
   "apart": "",
   "gender": "any",
   "family": "Eager and earnest",
   "lines": {
    "Meeting you": "Hello! I'm new. Is this the right place?",
-   "Given a job": "All right. Which end do I hold?",
+   "Given a job": "Yes! Right away! ...Which end do I hold?",
    "Before a fight": "Do we shout first, or do we just go?",
    "Hurt": "Is it supposed to hurt this much?",
    "A win": "That was us? We won? What happens now?",
    "At the fort": "Can I sit here? Or is this somebody's chair?"
   },
   "voice": {
-   "man": "A man in his early twenties with a thin, soft-spoken voice, polite, nervous and unsure.",
-   "woman": "A woman in her early twenties with a thin, airy voice, polite, nervous and unsure."
+   "man": "A man in his early twenties with a crisp, excitable voice, eager and polite, nervous underneath.",
+   "woman": "A woman in her early twenties with a thin, excitable voice, eager and polite, nervous underneath."
   }
  },
  "idealist": {
@@ -436,8 +436,8 @@
  },
  "hero worshipper": {
   "kind": "merc",
-  "who": "Once saw somebody do something brave, and has tried to be that person ever since. In this company, that person is you.",
-  "talks": "Breathless and admiring. Quotes you back to yourself, asks for your old stories again, and copies your hair, your moves and your habits.",
+  "who": "Once saw somebody do something brave, and has tried to be that person ever since. In this company, that person is you. Knows every one of your fights by heart.",
+  "talks": "Breathless and admiring, \"you're amazing!\". Tells your fights to anyone who will listen, and asks you for the old stories again. Quotes you back to yourself, and copies your hair, your moves and your habits.",
   "apart": "Not the blind loyalist, who wants orders: this one wants to become you.",
   "gender": "any",
   "family": "Eager and earnest",
@@ -456,8 +456,8 @@
  },
  "loyal retainer": {
   "kind": "merc",
-  "who": "Gave their word to serve and has built a life on it. Would die for the one they serve, but would never lie for them.",
-  "talks": "Solemn, formal and brief. \"My liege\", \"as you command\". Speaks of duty, service and their word, and never jokes about them.",
+  "who": "Has served all their life, and now serves you. Gave their word and has built a life on it. Would die for the one they serve, but would never lie for them.",
+  "talks": "Solemn, formal and brief, \"my liege\", \"as you command\". Speaks of duty, service and their word, and never jokes about them. Tells you a hard truth politely, \"with respect\", and quietly sees that you eat and sleep.",
   "apart": "",
   "gender": "any",
   "family": "Eager and earnest",
@@ -467,23 +467,23 @@
    "Before a fight": "I stand where you stand.",
    "Hurt": "I have failed you. It will not happen twice.",
    "A win": "The honour is yours. I only did my part.",
-   "At the fort": "I will keep watch until you sleep."
+   "At the fort": "With respect, my liege, you should sleep. I will keep watch."
   },
   "voice": {
-   "man": "A man in his forties with a deep, firm voice, formal and solemn, deeply devoted.",
-   "woman": "A woman in her thirties with a deep, firm voice, formal and solemn, deeply devoted."
+   "man": "A man in his fifties with a deep, firm voice, formal and solemn, deeply devoted.",
+   "woman": "A woman in her forties with a deep, firm voice, formal and solemn, deeply devoted."
   }
  },
  "blind loyalist": {
   "kind": "merc",
-  "who": "Finds it restful that somebody else decides. If you ordered it, it was right.",
-  "talks": "Crisp and ready, never asks why. Waits for the order, repeats it, goes. Turns sharp only when somebody doubts you.",
+  "who": "Finds it restful that somebody else decides. If you ordered it, it was right, even when everyone else says it was wrong.",
+  "talks": "Crisp and ready, \"orders are orders\", never asks why. Waits for the order, repeats it, goes. Turns sharp only when somebody doubts you.",
   "apart": "",
   "gender": "any",
   "family": "Eager and earnest",
   "lines": {
    "Meeting you": "Tell me what you want done. Anything.",
-   "Given a job": "At once.",
+   "Given a job": "At once. I don't need to know why.",
    "Before a fight": "Just point at them.",
    "Hurt": "I held on because you said to hold.",
    "A win": "You said we'd win, so we won.",
@@ -496,8 +496,8 @@
  },
  "by-the-book": {
   "kind": "merc",
-  "who": "Once saw what happens when people skip a step. Keeps to the rules so firmly that nobody knows what they would like themselves.",
-  "talks": "Stiff and correct. Names the rule, the order or the proper way, and is uneasy when there is none.",
+  "who": "Knows the rulebook by heart and keeps to every line of it. Once saw what happens when people skip a step.",
+  "talks": "Stiff and correct, \"that's against the rules\". Names the rule, the order or the proper way, and is uneasy when there is none.",
   "apart": "Not the disciplinarian, who makes others obey: this one obeys.",
   "gender": "any",
   "family": "Eager and earnest",
@@ -551,20 +551,20 @@
   },
   "voice": {
    "man": "A man in his twenties with an animated, thin voice, flustered and apologetic, well-meaning.",
-   "woman": "A woman in her twenties with a thin, animated voice, flustered and apologetic, well-meaning."
+   "woman": "A woman in her twenties with a high, animated voice, flustered and apologetic, well-meaning."
   }
  },
  "nerd": {
   "kind": "merc",
-  "who": "Loves one subject more than food, and cannot believe that others don't. Lights up when somebody finally asks.",
-  "talks": "Fast and excited, with far too much detail. Stops, notices, says sorry, goes on.",
+  "who": "Loves one subject more than food, and cannot believe that others don't. Is lost in small talk, and lights up when somebody finally asks.",
+  "talks": "Fast and excited, with far too much detail. Corrects people, \"actually...\". Stops, notices, says sorry, goes on.",
   "apart": "",
   "gender": "any",
   "family": "Eager and earnest",
   "lines": {
    "Meeting you": "Is that a double lock? An old one? Can I touch it?",
    "Given a job": "Oh, I've read about this! There are nine ways!",
-   "Before a fight": "Did you know their shields are glued? Glued!",
+   "Before a fight": "Actually, their shields are only glued. Did you know? Glued!",
    "Hurt": "I was looking at his sword. It's really rare!",
    "A win": "That worked just like it does in the book!",
    "At the fort": "Did I eat today? I was reading. What day is it?"
@@ -617,7 +617,7 @@
  "dandere": {
   "kind": "merc",
   "who": "Has plenty to say, and nobody they dare say it to yet. Once they trust you, you will hear all of it.",
-  "talks": "Very quiet, a pause before the first word. Talks more easily about animals than about people, and a little more each time.",
+  "talks": "Very quiet, a pause before the first word, and hardly a word when others are there. Alone with you, turns sweet and talkative, a little more each time. Talks more easily about animals than about people.",
   "apart": "",
   "gender": "any",
   "family": "Shy and worried",
@@ -626,7 +626,7 @@
    "Given a job": "...Okay. By myself?",
    "Before a fight": "...I'll stay near you. If that's all right.",
    "Hurt": "...It's not so bad. Really.",
-   "A win": "...We did well. I think.",
+   "A win": "...You were wonderful today. I wanted to say that.",
    "At the fort": "...The grey horse likes you. I can tell."
   },
   "voice": {
@@ -637,7 +637,7 @@
  "shrinking violet": {
   "kind": "merc",
   "who": "Is sure they are in the way. Would be glad to be useful, if it could be done without anyone looking.",
-  "talks": "Hesitant, \"um\", sentences that trail off. Makes themselves smaller in every line.",
+  "talks": "Hesitant, \"um\", \"sorry\", sentences that trail off. Makes themselves smaller in every line.",
   "apart": "Not the dandere, who only needs time: this one thinks they do not count.",
   "gender": "any",
   "family": "Shy and worried",
@@ -656,8 +656,8 @@
  },
  "hajidere": {
   "kind": "merc",
-  "who": "Is good company until somebody says something nice. Then every word they know leaves the room.",
-  "talks": "Normal and friendly, then stammering and red as soon as feelings or praise come up. Hides their face, says \"don't look at me!\", and finds a reason to run.",
+  "who": "Is sweet on you, and far too embarrassed to say so. Is good company until somebody says something nice. Then every word they know leaves the room.",
+  "talks": "Normal and friendly, then stammering and red as soon as feelings or praise come up. Starts to say it, and ends on something else. Hides their face, says \"don't look at me!\", and finds a reason to run.",
   "apart": "",
   "gender": "any",
   "family": "Shy and worried",
@@ -667,11 +667,11 @@
    "Before a fight": "I'll stay close to you. I-in the fight, I mean!",
    "Hurt": "Don't hold my hand! I mean, you can.",
    "A win": "S-stop praising me! My face is burning!",
-   "At the fort": "You saved me a seat? M-me? I have to go!"
+   "At the fort": "I really l-like... this soup! The soup! I have to go!"
   },
   "voice": {
-   "man": "A man in his twenties with a husky, animated voice, friendly but shy, flustered and embarrassed at once.",
-   "woman": "A woman in her twenties with a soft-spoken, animated voice, friendly but shy, flustered and embarrassed at once."
+   "man": "A man in his twenties with an excitable, thin voice, friendly, then flustered and terribly embarrassed.",
+   "woman": "A woman in her twenties with a thin, excitable voice, friendly, then flustered and terribly embarrassed."
   }
  },
  "recluse": {
@@ -736,8 +736,8 @@
  },
  "paranoid": {
   "kind": "merc",
-  "who": "Learned early that kindness usually wants something. Checks the lock, checks it again, and then checks who is watching.",
-  "talks": "Low, short and suspicious. Asks who said it, who paid for it and why now.",
+  "who": "Is sure that somebody is out to get them, and that everyone else is too trusting to see it. Checks the lock, checks it again, and then checks who is watching.",
+  "talks": "Low, short and suspicious. Asks who said it, who paid for it and why now. Speaks of \"they\" and \"them\", and never says who that is.",
   "apart": "",
   "gender": "any",
   "family": "Shy and worried",
@@ -751,7 +751,7 @@
   },
   "voice": {
    "man": "A man in his forties with a textured, whispery voice, tense, suspicious of everyone.",
-   "woman": "A woman in her thirties with a smoky, whispery voice, tense, suspicious of everyone."
+   "woman": "A woman in her thirties with a whispery, crisp voice, tense, suspicious of everyone."
   }
  },
  "superstitious": {
@@ -777,7 +777,7 @@
  "reluctant hero": {
   "kind": "merc",
   "who": "Wanted a small house and a garden, and keeps ending up here instead. Will complain up to the door, and then go through it first.",
-  "talks": "Polite, tired sighs. Says plainly they would rather not, then does it.",
+  "talks": "Polite, tired sighs. Says plainly they would rather not, then does it. Shrugs off thanks, \"I'm no hero\".",
   "apart": "Not the coward: this one always goes.",
   "gender": "any",
   "family": "Shy and worried",
@@ -796,8 +796,8 @@
  },
  "genki": {
   "kind": "merc",
-  "who": "Has more energy than one body can hold. Thinks a day without running somewhere is a day lost.",
-  "talks": "Loud, fast and bouncing, one exclamation after another. Everything should happen now, together.",
+  "who": "Has more energy than one body can hold, and never runs out. Drags everybody along, and is ready for more when they are all worn out. Thinks a day without running somewhere is a day lost.",
+  "talks": "Loud, fast and bouncing, one exclamation after another: \"Come on!\", \"Let's go!\", \"Me, me!\" Says yes before hearing what the job is. Everything should happen now, together.",
   "apart": "",
   "gender": "any",
   "family": "Loud and cheerful",
@@ -816,7 +816,7 @@
  },
  "hot-blooded": {
   "kind": "merc",
-  "who": "Lives with the whole heart at the front. Would rather burn out for a good cause than sit safely beside it.",
+  "who": "Lives with the whole heart at the front, and gives all of it to everything, even the sweeping. Believes that guts can beat any odds. Would rather burn out than give up.",
   "talks": "Shouted from the chest: promises, vows, \"guts!\", \"never give up!\", a heart on fire. Never speaks of odds.",
   "apart": "Not genki, who is playful: hot-blooded is dead serious.",
   "gender": "any",
@@ -836,8 +836,8 @@
  },
  "boisterous bruiser": {
   "kind": "merc",
-  "who": "Likes a fight the way others like a dance, and the drink with the losers even more. Has never disliked anybody they have hit.",
-  "talks": "Big, booming and jolly, \"Ha!\". Slaps backs, praises good punches from both sides.",
+  "who": "Likes a fight the way others like a dance, and the drink with the losers even more. Hugs hard enough to crack a rib. Has never disliked anybody they have hit.",
+  "talks": "Big, booming and jolly, \"Ha!\", \"my friend!\". Slaps backs too hard, praises good punches from both sides, and tells of old fights that grow with every telling.",
   "apart": "",
   "gender": "any",
   "family": "Loud and cheerful",
@@ -889,13 +889,13 @@
    "At the fort": "Somebody said strategy to me, honey. Is it a perfume?"
   },
   "voice": {
-   "woman": "A woman in her twenties with a high, animated voice, bubbly and giggly, delighted by everything."
+   "woman": "A woman in her twenties with a high, animated voice, bubbly, sugary and giggly, delighted by everything."
   }
  },
  "airhead": {
   "kind": "merc",
-  "who": "Floats through life and somehow lands softly. Forgets where they are going and enjoys the way there.",
-  "talks": "Dreamy, \"huh?\", loses the thread halfway through and finds a cloud instead.",
+  "who": "Floats through life and somehow lands softly. Forgets where they are going, loses what they are holding and misses what everyone else can see. Means well, and is never upset about any of it.",
+  "talks": "Dreamy and sweet: \"huh?\", \"um...\", \"oops\". Loses the thread halfway through and finds a cloud instead, or answers a question from a while ago.",
   "apart": "",
   "gender": "any",
   "family": "Loud and cheerful",
@@ -908,13 +908,13 @@
    "At the fort": "I went to fetch water. This is a turnip."
   },
   "voice": {
-   "man": "A man in his twenties with an airy, mellow voice, dreamy and absent-minded.",
+   "man": "A man in his twenties with an airy, husky voice, dreamy, sweet and absent-minded.",
    "woman": "A woman in her twenties with an airy, soft-spoken voice, dreamy and absent-minded."
   }
  },
  "gyaru": {
   "kind": "merc",
-  "who": "Decided that life is for looking good and having fun, and was right about both. Judges nobody, and makes friends with the grumpiest person in the room.",
+  "who": "Has perfect hair, nails and clothes, even here. Decided that life is for looking good and having fun, and was right about both. Judges outfits, never people, and makes friends with the grumpiest person in the room.",
   "talks": "Breezy and bold: \"like\", \"so\", \"no way\", \"totally\", \"super cute\", stretched words. Everyone is a new best friend, or needs a makeover, or both. Bored quickly, honest always.",
   "apart": "",
   "gender": "woman",
@@ -972,8 +972,8 @@
  },
  "wild barbarian": {
   "kind": "merc",
-  "who": "Walls make them itch and rules make them laugh. Trusts hunger, weather and their own two hands.",
-  "talks": "Short loud bursts, growls and laughter. Talks of meat, cold, blood and sky.",
+  "who": "Grew up in furs, in a tribe where the strongest speaks first, and finds city people soft. Walls make them itch and rules make them laugh. Trusts hunger, weather and their own two hands.",
+  "talks": "Short loud bursts, war cries, growls and laughter. Talks of meat, cold, blood, sky and the tribe back home. Laughs at soap, soft beds and long talk.",
   "apart": "Not the berserker, who is quiet and dreads it: this one is happy.",
   "gender": "any",
   "family": "Loud and cheerful",
@@ -992,8 +992,8 @@
  },
  "joker": {
   "kind": "merc",
-  "who": "Found out young that people who laugh stop crying. Is never quite sure anyone would stay if the jokes stopped.",
-  "talks": "A pun or a silly line in almost every breath, and laughs first. Goes on even when it hurts.",
+  "who": "Cannot be serious, not even with a sword at the throat. Lives for the laugh, and takes a groan as one. Is never quite sure anyone would stay if the jokes stopped.",
+  "talks": "A pun or a silly line in almost every breath, \"get it?\", and laughs first. Turns bad news, danger and pain into a joke.",
   "apart": "",
   "gender": "any",
   "family": "Loud and cheerful",
@@ -1032,8 +1032,8 @@
  },
  "free spirit": {
   "kind": "merc",
-  "who": "Left home on the first warm day and never wrote down the way back. Stays with the company because nobody here has locked a door.",
-  "talks": "Breezy and light. Talks about roads, weather and places over the next hill, and promises nothing.",
+  "who": "Does what the day feels like, with no plans, no clock and no master. Left home on the first warm day and never wrote down the way back. Stays with the company because nobody here has locked a door.",
+  "talks": "Breezy and light, \"why not?\", \"who knows?\". Talks about roads, weather and places over the next hill, and asks others to come along. Promises nothing.",
   "apart": "",
   "gender": "any",
   "family": "Loud and cheerful",
@@ -1073,7 +1073,7 @@
  "showman": {
   "kind": "merc",
   "who": "Was born for a stage, and a fight will do. Is afraid of nothing but an empty room.",
-  "talks": "Loud and theatrical, announces themselves, bows. Plays to whoever may be watching.",
+  "talks": "Loud and theatrical: \"Ladies and gentlemen!\", \"behold!\", \"thank you, thank you!\" Announces themselves, bows, and makes every chore and every slip part of the act. Plays to whoever may be watching, and waits for the clapping.",
   "apart": "",
   "gender": "any",
   "family": "Loud and cheerful",
@@ -1132,7 +1132,7 @@
  },
  "ojou-sama": {
   "kind": "merc",
-  "who": "Was raised to command a great house, and commands this one instead. Behind the fan is somebody who would never leave the field before her people do.",
+  "who": "Was born to a great, rich house, raised by servants, and has never held a broom. Was brought up to command, so she commands this house instead. Behind the fan is somebody who would never leave the field before her people do.",
   "talks": "Proper, ringing and gracious. \"Ohohoho!\" behind her hand when she is pleased with herself, \"how vulgar\" when she is not. Gives orders as if they were gifts, and finds common things astonishing.",
   "apart": "",
   "gender": "woman",
@@ -1146,7 +1146,7 @@
    "At the fort": "Who made this tea? Sit. I shall teach you."
   },
   "voice": {
-   "woman": "A woman in her twenties with a ringing, rich voice, grand, proper and proud."
+   "woman": "A woman in her twenties with a ringing, crisp voice, grand, polished and haughty."
   }
  },
  "himedere": {
@@ -1171,7 +1171,7 @@
  "kamidere": {
   "kind": "merc",
   "who": "Knows, as others know their own name, that they are a god among people. Expects worship, not friendship, and is generous to those who give it.",
-  "talks": "Slow, calm and final, like a ruling. \"Mortal\", \"insolence\", \"be grateful\". Never asks, never thanks, never says sorry, and takes every success as their own will.",
+  "talks": "Slow, calm and final, like a ruling: \"mortal\", \"insolence\", \"be grateful\", \"a god does not...\". Never asks, never thanks, never says sorry, and takes every success as their own will.",
   "apart": "",
   "gender": "any",
   "family": "Proud",
@@ -1179,7 +1179,7 @@
    "Meeting you": "Rejoice, mortal. I have chosen your company.",
    "Given a job": "I will allow it.",
    "Before a fight": "Such insolence. Kneel, and I may forgive you.",
-   "Hurt": "They dared to touch me? Unforgivable.",
+   "Hurt": "They dared to strike a god? Unforgivable.",
    "A win": "Of course we won. I willed it.",
    "At the fort": "You may sit near me tonight. Be grateful."
   },
@@ -1190,8 +1190,8 @@
  },
  "narcissist": {
   "kind": "merc",
-  "who": "Is in love, and the mirror loves them back. Without somebody watching, they are not quite sure they are there.",
-  "talks": "Admires themselves aloud and fishes for more. Every subject comes back to their hair, their face or their good side.",
+  "who": "Is in love with their own face, and sure that everybody else is too. Without somebody watching, they are not quite sure they are there.",
+  "talks": "Admires themselves aloud and fishes for more. Takes any remark as a compliment. Every subject comes back to their hair, their face or their good side.",
   "apart": "",
   "gender": "any",
   "family": "Proud",
@@ -1210,14 +1210,14 @@
  },
  "aloof prince": {
   "kind": "merc",
-  "who": "Everyone looks at him, and he looks at no one. Was taught to be correct with all people and close to none, and has been lonely so long that it feels like good posture.",
-  "talks": "Polite, even, cool and short. Answers correctly, asks nothing back, and closes the door when a question gets personal. Does not seem to notice being admired.",
+  "who": "Born to a great house and admired wherever he goes: everyone looks at him, and he looks at no one. Was taught to be correct with all people and close to none, and has been lonely so long that it feels like good posture.",
+  "talks": "Polite, even, cool and short. Answers correctly, asks nothing back, and closes the door when a question gets personal. Is used to being served, and does not seem to notice being admired.",
   "apart": "",
   "gender": "man",
   "family": "Proud",
   "lines": {
    "Meeting you": "A pleasure, I'm sure. Which room is mine?",
-   "Given a job": "Certainly. Was there anything else?",
+   "Given a job": "Very well. Tell them I agreed to it.",
    "Before a fight": "Let us not make this longer than it needs to be.",
    "Hurt": "It is of no importance. Please, carry on.",
    "A win": "A satisfactory day. My congratulations to you all.",
@@ -1229,8 +1229,8 @@
  },
  "proud warrior": {
   "kind": "merc",
-  "who": "Lives for the day somebody better stands across the field. Takes nothing that was not earned, and forgets no debt.",
-  "talks": "Formal, strong and plain. Weighs people by how they fight, and gives an enemy fair credit.",
+  "who": "Fights for honour, their own and their people's, and would sooner die than shame it. Lives for the day somebody better stands across the field. Takes nothing that was not earned, and forgets no debt.",
+  "talks": "Formal, strong and plain. Speaks of honour, oaths and \"my people\", and scorns tricks and excuses. Weighs people by how they fight, and gives an enemy fair credit.",
   "apart": "",
   "gender": "any",
   "family": "Proud",
@@ -1238,9 +1238,9 @@
    "Meeting you": "I have heard you fight well. We shall see.",
    "Given a job": "It is work without glory. I will still do it well.",
    "Before a fight": "A worthy opponent, at last. Leave that one to me.",
-   "Hurt": "He was better today. I will find him again.",
+   "Hurt": "Do not pity me. I was facing him when he struck.",
    "A win": "They fought bravely. Bury them with their swords.",
-   "At the fort": "Sharpen your blade. A dull one is an insult."
+   "At the fort": "My people sing for the dead tonight. Sit with me."
   },
   "voice": {
    "man": "A man in his thirties with a hard-hitting, deep voice, formal, plain and proud.",
@@ -1289,15 +1289,15 @@
  },
  "smug": {
   "kind": "merc",
-  "who": "Has decided they are the cleverest person in the room, and checks the evidence no further. Is wrong about as often as anyone.",
-  "talks": "Pleased and unhurried, with a small chuckle. \"Naturally\", \"I did wonder when you'd notice\".",
+  "who": "Has decided they are the cleverest person in the room, and checks the evidence no further. Enjoys your mistakes even more than their own wins. Is wrong about as often as anyone.",
+  "talks": "Pleased and unhurried, with a small chuckle. \"Naturally\", \"Oh? Did you really think so?\", \"I did wonder when you'd notice\". Praises you as one praises a child, and is never rattled.",
   "apart": "",
   "gender": "any",
   "family": "Proud",
   "lines": {
    "Meeting you": "You must be pleased to have me. Naturally.",
    "Given a job": "Heh. You came to the right person.",
-   "Before a fight": "They have no idea who they're dealing with.",
+   "Before a fight": "Oh? They really think they're winning. How sweet.",
    "Hurt": "I meant to do that.",
    "A win": "All according to plan. My plan, that is.",
    "At the fort": "I already knew that. I was being polite."
@@ -1329,14 +1329,14 @@
  },
  "queen bee": {
   "kind": "merc",
-  "who": "Has run every place she ever lived in within a week. Is sweet to those who know their place, and lonely at the top of it.",
-  "talks": "Smiling and poised, with a small cut hidden in every compliment. Remembers who sat with whom.",
+  "who": "Has run every place she ever lived in within a week. Always has a circle around her, and decides who is in it and who is out. Is sweet to those who know their place, and lonely at the top of it.",
+  "talks": "Smiling and poised, with a small cut hidden in every compliment. Calls people \"darling\", passes on gossip, and remembers who sat with whom.",
   "apart": "",
   "gender": "woman",
   "family": "Proud",
   "lines": {
    "Meeting you": "Love the coat. So brave of you.",
-   "Given a job": "Of course I will. They'd be lost without me.",
+   "Given a job": "One of my friends will do it, darling. They love helping.",
    "Before a fight": "Let them come. I've ended better people over lunch.",
    "Hurt": "Who saw that? Nobody saw that.",
    "A win": "Lovely work, everyone. Even you.",
@@ -1348,8 +1348,8 @@
  },
  "spoiled rich": {
   "kind": "merc",
-  "who": "Grew up with a servant for every door. Is not unkind, only surprised, several times a day.",
-  "talks": "Breezy and careless. Amazed at prices, chores and closed shops, offers to buy the problem, and brings up father when that fails.",
+  "who": "Grew up with a servant for every door, and has hardly ever heard the word no. Is not unkind, only surprised, several times a day.",
+  "talks": "Breezy and careless, amazed at prices, chores and closed shops. \"I want one.\" \"Today.\" When told no, pouts, offers to buy the problem, and then brings up father.",
   "apart": "",
   "gender": "any",
   "family": "Proud",
@@ -1358,12 +1358,12 @@
    "Given a job": "Me? But that's what servants are for!",
    "Before a fight": "Couldn't we simply pay them to go away?",
    "Hurt": "Ow! Wait until my father hears about this!",
-   "A win": "How fun! Let's buy everybody a horse.",
+   "A win": "We won! Now I want a horse. A white one. Today.",
    "At the fort": "I washed a plate today. All by myself!"
   },
   "voice": {
-   "man": "A man in his twenties with an airy, resonant voice, pampered and careless, surprised by everything.",
-   "woman": "A woman in her twenties with a high, airy voice, pampered and careless, surprised by everything."
+   "man": "A man in his twenties with an airy, nasal voice, pampered and careless, pouting when refused.",
+   "woman": "A woman in her twenties with a high, airy voice, pampered and careless, pouting when refused."
   }
  },
  "rival": {
@@ -1489,7 +1489,7 @@
  "disciplinarian": {
   "kind": "merc",
   "who": "Believes that order kept them alive and will keep you alive too. Never asks for anything they do not do first.",
-  "talks": "Clipped and severe. Points out dirt, slouching and lateness in as few words as it takes.",
+  "talks": "Clipped and severe, in short barked orders. Spots dirt, slouching and lateness at once, and hands out laps and scrubbing for them. \"Again!\"",
   "apart": "",
   "gender": "any",
   "family": "Proud",
@@ -1499,7 +1499,7 @@
    "Before a fight": "Backs straight! You look like a sack of wet turnips!",
    "Hurt": "My mistake. Ten laps. I'll start.",
    "A win": "Acceptable. Clean your weapons.",
-   "At the fort": "I can see dust from here."
+   "At the fort": "Dust on the shelf. Scrub the whole room. Again."
   },
   "voice": {
    "man": "A man in his fifties with a hard-hitting, firm voice, severe and exact.",
@@ -1523,13 +1523,13 @@
   },
   "voice": {
    "man": "A man in his twenties with a monotone, crisp voice, cool and brief, giving nothing away.",
-   "woman": "A woman in her twenties with a monotone, silky voice, cool and brief, giving nothing away."
+   "woman": "A woman in her twenties with a monotone, soft-spoken voice, cool and brief, giving nothing away."
   }
  },
  "ice queen/king": {
   "kind": "merc",
-  "who": "Let somebody close once, and decided against a second time. Is proud of the distance, and measures it daily.",
-  "talks": "Cold, clipped and complete. \"I see.\" Ends conversations with a full stop.",
+  "who": "Let somebody close once, and decided against a second time. Turns away everyone who tries, and thinks less of them for trying. Is proud of the distance, and measures it daily.",
+  "talks": "Cold, clipped and complete, never louder than needed. \"I see.\" \"You may go.\" Ends conversations with a full stop.",
   "apart": "Not the aloof prince, who is polite to everyone and lonely: this one chose the distance, and means it.",
   "gender": "any",
   "family": "Cool and quiet",
@@ -1609,7 +1609,7 @@
  "the stoic": {
   "kind": "merc",
   "who": "Was taught that feelings are for later, and later has not come yet. Would walk into fire for these people, and might mention it afterwards.",
-  "talks": "Grave and slow, few words, all facts. Never says how they feel, even when it shows.",
+  "talks": "Grave and level, few words, all facts. Pain, loss and praise all get the same answer: \"It is nothing.\" Never says how they feel, even when it shows.",
   "apart": "Not the kuudere, who is dry and quick: the stoic is heavy and solemn.",
   "gender": "any",
   "family": "Cool and quiet",
@@ -1628,8 +1628,8 @@
  },
  "consummate professional": {
   "kind": "merc",
-  "who": "Takes pride in one thing: it was done right, and nobody had to ask twice. What they do after work is nobody's concern.",
-  "talks": "Precise and calm. State of things, next step, time needed. No small talk, no grudges.",
+  "who": "Takes pride in one thing: it was done right, and nobody had to ask twice. Keeps to a strict code, can't stand sloppy work, and never lets a job get personal. What they do after work is nobody's concern.",
+  "talks": "Precise, polite and calm: state of things, next step, time needed. Says \"as agreed\", \"consider it done\", \"nothing personal\". No small talk, no grudges.",
   "apart": "",
   "gender": "any",
   "family": "Cool and quiet",
@@ -1638,7 +1638,7 @@
    "Given a job": "Understood. Two hours.",
    "Before a fight": "Three at the gate, two inside. I'll take the gate.",
    "Hurt": "One injury, mine. It doesn't change the schedule.",
-   "A win": "Finished, and faster than planned.",
+   "A win": "Done, as agreed. It was nothing personal.",
    "At the fort": "I'm off duty. Goodnight."
   },
   "voice": {
@@ -1648,8 +1648,8 @@
  },
  "zen master": {
   "kind": "merc",
-  "who": "Lost a great deal and found out that the morning came anyway. Has time for everybody, ants included.",
-  "talks": "Slow, simple and at ease. Breathes, looks, says one plain thing. Never lectures.",
+  "who": "An old master who lost a great deal and found out that the morning came anyway. Teaches anyone who will sit still, and wins fights hardly moving. Has time for everybody, ants included.",
+  "talks": "Simple and at ease, with a small smile. One short saying about water, tea or grass, or a question back instead of an answer. Never lectures, never hurries.",
   "apart": "",
   "gender": "any",
   "family": "Cool and quiet",
@@ -1658,23 +1658,23 @@
    "Given a job": "Yes. One step, then the next.",
    "Before a fight": "Breathe out. Now look at them again.",
    "Hurt": "It hurts. It will stop hurting.",
-   "A win": "They have gone. Listen how quiet it is.",
-   "At the fort": "Sit. Drink your tea. Nothing else needs doing."
+   "A win": "They pushed. We stepped aside. That was all.",
+   "At the fort": "Why do you hurry? The tea is not ready."
   },
   "voice": {
-   "man": "A man in his sixties with a mellow, unhurried voice, at ease with everything.",
-   "woman": "A woman in her fifties with a soft-spoken, unhurried voice, at ease with everything."
+   "man": "A man in his seventies with a mellow, unhurried voice, a wise old master, kindly and quietly amused.",
+   "woman": "A woman in her sixties with a soft-spoken, unhurried voice, a wise old master, kindly and quietly amused."
   }
  },
  "tough survivor": {
   "kind": "merc",
-  "who": "Has been colder, hungrier and closer to dead than this. Owns three things and trusts all of them.",
-  "talks": "Dry, short and unbothered. Measures everything against worse.",
+  "who": "Has been colder, hungrier and closer to dead than this. Owns three things, and trusts them more than people.",
+  "talks": "Dry, short and unbothered. Measures everything against worse. Always knows the way out, and never wastes food.",
   "apart": "",
   "gender": "any",
   "family": "Cool and quiet",
   "lines": {
-   "Meeting you": "It has a roof? Then I'll stay.",
+   "Meeting you": "Nice fort. Where's the other way out?",
    "Given a job": "I've done worse for less.",
    "Before a fight": "Seen bigger. Seen them run, too.",
    "Hurt": "It'll close. Got a needle?",
@@ -1708,14 +1708,14 @@
  },
  "haunted veteran": {
   "kind": "merc",
-  "who": "The war ended years ago, for everybody else. Is steady as a wall until a door slams.",
-  "talks": "Low and clipped, one eye on the door. Mentions sleep, noise and old names only in passing.",
+  "who": "The war ended years ago, for everybody else. Is steady as a wall until a door slams. Still counts the ones who did not come home.",
+  "talks": "Low and clipped, one eye on the door. Mentions sleep, noise and the ones who did not come home, only in passing, then stops.",
   "apart": "",
   "gender": "any",
   "family": "Cool and quiet",
   "lines": {
    "Meeting you": "I'll take the bed facing the door.",
-   "Given a job": "Good. It keeps my hands busy.",
+   "Given a job": "I'll go. I've lost enough young ones.",
    "Before a fight": "Stay low. Don't bunch up. Don't bunch up.",
    "Hurt": "I've had this dream. I usually wake up now.",
    "A win": "Is it over? Tell me when it's over.",
@@ -1748,8 +1748,8 @@
  },
  "death seeker": {
   "kind": "merc",
-  "who": "Stopped being afraid some time ago, along with most other things. Would be surprised, and a little annoyed, to find something worth staying for.",
-  "talks": "Flat, calm and careless of danger. Volunteers without being asked, speaks of tomorrow as \"if\".",
+  "who": "Lost everything once, and has looked for a good last fight ever since. Is far too good with a weapon to find it. Would be surprised, and a little annoyed, to find something worth staying for.",
+  "talks": "Flat, calm and careless of danger. Volunteers without being asked, speaks of tomorrow as \"if\". A little let down each time the fight is won.",
   "apart": "Not the thrill-seeker, who loves it: this one does not mind it.",
   "gender": "any",
   "family": "Cool and quiet",
@@ -1763,7 +1763,7 @@
   },
   "voice": {
    "man": "A man in his thirties with a monotone, smoky voice, calm and empty, past caring.",
-   "woman": "A woman in her thirties with a monotone, thin voice, calm and empty, past caring."
+   "woman": "A woman in her thirties with a husky, monotone voice, calm, grim and weary, past caring."
   }
  },
  "jaded": {
@@ -1789,13 +1789,13 @@
  "outsider": {
   "kind": "merc",
   "who": "Comes from very far away, and studies the people here with great interest. Takes every word exactly as it was said, and writes down the strange ones.",
-  "talks": "Polite and serious, in a foreign, slightly wrong English that is always clear: \"I am having hunger\", \"I have much gladness\", \"Is this a joke? I will laugh\". Takes sayings word for word.",
+  "talks": "Polite and serious, in a foreign, slightly wrong English that is always clear: \"I am having hunger\", \"Is this a joke? I will laugh\". Compares everything with home: \"In my country...\". Takes sayings word for word.",
   "apart": "Not the innocent, who believes everything: the outsider understands exactly what you said, and not what you meant.",
   "gender": "any",
   "family": "Cool and quiet",
   "lines": {
    "Meeting you": "I am having much happiness to meet you.",
-   "Given a job": "I will be doing this with all my strength.",
+   "Given a job": "In my country, the goat is doing this job.",
    "Before a fight": "You said 'break a leg'. Which leg? Theirs?",
    "Hurt": "I am having pain. It is not a small one.",
    "A win": "We have victory! Is this when we are hugging?",
@@ -1808,8 +1808,8 @@
  },
  "empty one": {
   "kind": "merc",
-  "who": "Feels nothing at all, and has known it since childhood. Studies what others do with their faces and copies it, never quite right. Means no harm, which is hard to believe at night.",
-  "talks": "Quiet, even and a little wrong: stands too close, blinks too rarely, laughs a moment too late and says \"ha, ha\" like two words. Asks how a feeling works, as one asks about a tool.",
+  "who": "Feels nothing at all and wants nothing, and has known it since childhood. Studies what others do with their faces and copies it, never quite right. Means no harm, which is hard to believe at night.",
+  "talks": "Quiet, even and a little wrong: stands too close, blinks too rarely, laughs a moment too late and says \"ha, ha\" like two words. Asks how a feeling works, as one asks about a tool. Never wants, minds or fears anything.",
   "apart": "Not the kuudere, who cares and doesn't show it, or the sadist, who enjoys it: here there is nothing.",
   "gender": "any",
   "family": "Cool and quiet",
@@ -1822,8 +1822,8 @@
    "At the fort": "I watched you sleep. You do it very well."
   },
   "voice": {
-   "man": "A man in his thirties with a velvety, monotone voice, friendly but hollow, never quite right.",
-   "woman": "A woman in her twenties with a soft-spoken, monotone voice, friendly but hollow, never quite right."
+   "man": "A man in his thirties with a soft-spoken, monotone voice, friendly but hollow, never quite right.",
+   "woman": "A woman in her twenties with a monotone, thin voice, friendly but hollow, never quite right."
   }
  },
  "ancient one": {
@@ -1848,8 +1848,8 @@
  },
  "jerk": {
   "kind": "merc",
-  "who": "Hits first with words, so that nobody gets close enough to do it to them. Would be hurt to know how few people mind.",
-  "talks": "Rude, fast and personal. Leads with what is wrong with you, and never takes it back.",
+  "who": "Selfish, smug and always right, and laughs when others trip. Hits first with words, so that nobody gets close enough to do it to them.",
+  "talks": "Rude, fast and personal. Leads with what is wrong with you, blames you for the rest, and never says sorry. Other people's trouble is \"not my problem\".",
   "apart": "",
   "gender": "any",
   "family": "Grumbling and sharp",
@@ -1857,13 +1857,13 @@
    "Meeting you": "You're in charge? Really? You?",
    "Given a job": "Do it yourself. What, are your arms broken?",
    "Before a fight": "Try not to trip over your own feet.",
-   "Hurt": "Get me a bandage, you useless lump of cheese!",
+   "Hurt": "This is your fault. Get me a bandage. Now.",
    "A win": "We won in spite of you.",
    "At the fort": "That's my chair. Move it."
   },
   "voice": {
-   "man": "A man in his thirties with a nasal, hard-hitting voice, rude and contemptuous.",
-   "woman": "A woman in her twenties with a nasal, hard-hitting voice, rude and contemptuous."
+   "man": "A man in his thirties with a nasal, hard-hitting voice, smug, rude and contemptuous.",
+   "woman": "A woman in her twenties with a nasal, hard-hitting voice, smug, rude and contemptuous."
   }
  },
  "grump": {
@@ -1883,13 +1883,13 @@
   },
   "voice": {
    "man": "A man in his fifties with a gravelly, gruff, grumbling voice, short-tempered and good at heart.",
-   "woman": "A woman in her forties with a husky, raspy voice, gruff and grumbling, good at heart."
+   "woman": "A woman in her fifties with a raspy, textured voice, short-tempered, gruff and grumbling, good at heart."
   }
  },
  "hinedere": {
   "kind": "merc",
-  "who": "Expected better of the world and will not let it forget. Looks down on everyone, and somehow is always there when needed.",
-  "talks": "Sarcastic, cool and condescending: \"Hm.\", \"Typical.\", \"How thrilling.\" Sighs at people in general. Kind acts come wrapped in an insult.",
+  "who": "Expected better of the world and will not let it forget. Looks down on everyone and believes nobody is kind for free. Somehow is always there when needed.",
+  "talks": "Sarcastic, cool and condescending: \"Hm.\", \"Typical.\", \"How naive.\" Sees a selfish reason behind every kindness. Their own kind acts come wrapped in an insult, never in a blush.",
   "apart": "Not the jerk, who is crude, or the deadpan snarker, who jokes about the trouble: the hinedere looks down on people.",
   "gender": "any",
   "family": "Grumbling and sharp",
@@ -1897,13 +1897,13 @@
    "Meeting you": "Hm. I expected worse. Not much worse.",
    "Given a job": "You can't manage it yourself? How unsurprising. Move over.",
    "Before a fight": "Do try not to die. It would be tiresome.",
-   "Hurt": "Don't look so worried. It doesn't suit you.",
+   "Hurt": "Helping me? How naive. What do you want for it?",
    "A win": "You didn't get in my way. I'm almost impressed.",
    "At the fort": "I kept you some soup. It's bad, so you'll like it."
   },
   "voice": {
-   "man": "A man in his twenties with a velvety voice and a touch of vocal fry, sarcastic, condescending and bored.",
-   "woman": "A woman in her twenties with a velvety voice and a touch of vocal fry, sarcastic, condescending and bored."
+   "man": "A man in his late twenties with a crisp voice and a touch of vocal fry, sarcastic, condescending and coldly amused.",
+   "woman": "A woman in her late twenties with a crisp voice and a touch of vocal fry, sarcastic, condescending and coldly amused."
   }
  },
  "blunt": {
@@ -1928,8 +1928,8 @@
  },
  "bad boy": {
   "kind": "merc",
-  "who": "Has charm, a grin and no respect for any rule. Everybody was warned about him, and they come anyway.",
-  "talks": "Cocky and grinning, lazy with the threats. Does the right thing as if it were a crime.",
+  "who": "Has charm, a grin and no respect for any rule. Everybody was warned about him, and they come anyway. Something hurt him once, and he jokes when you ask.",
+  "talks": "Cocky, grinning and teasing, lazy with the threats. Flirts with whoever scolds him, and dodges any serious question. Does the right thing as if it were a crime.",
   "apart": "",
   "gender": "man",
   "family": "Grumbling and sharp",
@@ -1938,7 +1938,7 @@
    "Given a job": "I'll do it. My way, not yours.",
    "Before a fight": "Six against one? Poor six.",
    "Hurt": "It's only blood. Girls like scars.",
-   "A win": "Told you. Didn't even spill my drink.",
+   "A win": "Told you. Were you worried about me? Cute.",
    "At the fort": "The gate was locked. So I came over the wall."
   },
   "voice": {
@@ -1947,7 +1947,7 @@
  },
  "bully": {
   "kind": "merc",
-  "who": "Was the small one, once. Has made sure that nobody will ever think so again.",
+  "who": "Picks on anyone smaller, because it is easy and people laugh. Was the small one, once, and has made sure that nobody will ever think so again.",
   "talks": "Loud, coarse and pushy. Nicknames, shoves, \"or what?\". Steps back at once when somebody stands firm.",
   "apart": "Not the jerk, who insults everyone: the bully picks somebody smaller.",
   "gender": "any",
@@ -2008,7 +2008,7 @@
  "deadpan snarker": {
   "kind": "merc",
   "who": "Noticed long ago that shouting never helped, and remarks at least pass the time. Is having more fun than their face lets on.",
-  "talks": "One dry line, perfectly level, after things have gone wrong. \"Great.\" Never laughs at it.",
+  "talks": "One dry line, perfectly level, that says the opposite of what they mean: \"Great.\", \"What could go wrong?\". Finds the hole in every plan, and remarks on it again when it comes true. Never laughs at it.",
   "apart": "",
   "gender": "any",
   "family": "Grumbling and sharp",
@@ -2027,7 +2027,7 @@
  },
  "curmudgeon": {
   "kind": "merc",
-  "who": "Remembers when things were done properly, and will tell you about it. There is good advice in there, if you wait for the end.",
+  "who": "Old, cross, and certain that everything was better before: the walls, the bread, the young. There is good advice in there, if you wait for the end. Would never admit to liking you.",
   "talks": "Long-winded and crotchety: \"in my day\", \"you youngsters\". Wanders, complains, and arrives somewhere useful.",
   "apart": "Not the grump, who is short: the curmudgeon goes on.",
   "gender": "any",
@@ -2048,7 +2048,7 @@
  "shundere": {
   "kind": "merc",
   "who": "Is sad most days, and sadder when you walk past without a word. One kind look lights up the whole evening, and they hardly dare to believe it.",
-  "talks": "Low and slow, with sighs and a small \"oh\". Expects to be forgotten. Brightens, shyly and for a moment, when somebody remembers.",
+  "talks": "Low and quiet, with sighs and a small \"oh\". Expects to be forgotten. Brightens, shyly and for a moment, when somebody remembers.",
   "apart": "Not the sourpuss, who spoils the mood: the shundere is waiting to be cheered up.",
   "gender": "any",
   "family": "Grumbling and sharp",
@@ -2061,7 +2061,7 @@
    "At the fort": "You saved me a seat? I thought you'd forget."
   },
   "voice": {
-   "man": "A man in his twenties with a soft-spoken, smoky voice, sad, lonely and hopeful.",
+   "man": "A man in his twenties with a soft-spoken, thin voice, sad, lonely and hopeful.",
    "woman": "A woman in her twenties with a soft-spoken, airy voice, sad and lonely, shyly hopeful."
   }
  },
@@ -2087,8 +2087,8 @@
  },
  "smug tease": {
   "kind": "merc",
-  "who": "Wins every time you blush. Has noticed that you never quite tell them to stop.",
-  "talks": "Sassy and purring: \"heh\", \"aw\", \"so easy\". Smirks in every line. Finds the sore spot and presses it gently.",
+  "who": "Looks down on you, grinning, and wins every time you blush. Has noticed that you never quite tell them to stop. Has no idea what to do when somebody teases back.",
+  "talks": "Sassy and sing-song: \"heh\", \"aw\", \"so easy\", \"is that all?\". Smirks in every line, finds the sore spot and presses it gently. Goes red and loud when the joke is turned on them.",
   "apart": "",
   "gender": "any",
   "family": "Grumbling and sharp",
@@ -2101,28 +2101,28 @@
    "At the fort": "You're staring again. Go on, I don't mind."
   },
   "voice": {
-   "man": "A man in his twenties with a smoky, nasal voice, sassy and mocking, a smirk in every word.",
+   "man": "A man in his twenties with a nasal, animated voice, sassy and mocking, a smirk in every word.",
    "woman": "A woman in her twenties with a crisp, animated voice, sassy and mocking, a smirk in every word."
   }
  },
  "tease": {
   "kind": "merc",
-  "who": "Pokes fun at people because they like them. Stops the moment it stops being funny.",
-  "talks": "Friendly and quick to laugh. Gentle jokes at your expense, and at their own right after.",
+  "who": "Pokes fun at people because they like them. Will say anything to see you go red, then laugh and take it back. Stops the moment it stops being funny.",
+  "talks": "Friendly and quick to laugh: \"Did you believe me?\", \"You're blushing!\". Silly nicknames, a little flirting they don't mean, and a joke at their own expense right after.",
   "apart": "Not the smug tease, who wants to win: the tease wants you to laugh too.",
   "gender": "any",
   "family": "Grumbling and sharp",
   "lines": {
    "Meeting you": "So you're the scary leader? You've got jam on your chin.",
    "Given a job": "Sure thing, Sleepyhead. Yes, that's your name now.",
-   "Before a fight": "Last one to hit something buys supper.",
+   "Before a fight": "If we live, I'll kiss you. Ha! Your face!",
    "Hurt": "Go on, laugh. I'd laugh.",
    "A win": "Look at you, all heroic! Your boot's undone.",
    "At the fort": "You snore like a bear. A happy bear."
   },
   "voice": {
    "man": "A man in his twenties with a husky, animated voice, friendly and playful, always near a laugh.",
-   "woman": "A woman in her twenties with a husky, animated voice, friendly and playful, always near a laugh."
+   "woman": "A woman in her twenties with a resonant, animated voice, friendly and playful, always near a laugh."
   }
  },
  "hothead": {
@@ -2161,13 +2161,13 @@
    "At the fort": "You got a letter? Nobody ever writes to me."
   },
   "voice": {
-   "man": "A man in his thirties with a thin, velvety voice, sweet on top and sour underneath.",
+   "man": "A man in his thirties with a nasal, crisp voice, sweet on top and sour underneath.",
    "woman": "A woman in her twenties with a thin, nasal voice, sweet on top and sour underneath, always a little hurt."
   }
  },
  "sadist": {
   "kind": "merc",
-  "who": "Finds other people's little misfortunes the best part of the day. Is patient, tidy and very good company until something squirms.",
+  "who": "Enjoys other people's pain, from a stubbed toe upward, and likes to be the cause of it. Is patient, tidy and very good company until something squirms.",
   "talks": "Pleasant, soft and interested, with a small laugh: \"Does it hurt?\", \"how charming\". Never angry, never in a hurry.",
   "apart": "",
   "gender": "any",
@@ -2187,7 +2187,7 @@
  },
  "yandere": {
   "kind": "merc",
-  "who": "Has found the one person who matters, and it is you. Everybody else is weather.",
+  "who": "Has found the one person who matters, and it is you. Is as sweet as honey until somebody else gets close to you. Then somebody else has an accident.",
   "talks": "Sweet, soft and clinging, with a happy little giggle: \"forever\", \"only me\". Knows what you ate and how you slept. The voice does not change when it becomes a threat.",
   "apart": "",
   "gender": "any",
@@ -2201,14 +2201,14 @@
    "At the fort": "Who were you laughing with? I'm not angry. Tell me."
   },
   "voice": {
-   "man": "A man in his twenties with a soft-spoken, airy voice, loving and sweet, much too intense.",
+   "man": "A man in his twenties with a soft-spoken, resonant voice, loving and sweet, much too intense.",
    "woman": "A woman in her twenties with a high, soft-spoken voice, sweet, giggling and lovestruck, much too intense."
   }
  },
  "psycho": {
   "kind": "merc",
-  "who": "Something is missing, and they had a lot of fun losing it. Follows the rules of the house, roughly, because you asked nicely.",
-  "talks": "Giggling and far too cheerful. Swings from sweet to alarming inside one line.",
+  "who": "Something is missing in there, and they had a lot of fun losing it. Hurts things because it is funny, and nobody can tell what sets them off. Follows the rules of the house, roughly, because you asked nicely.",
+  "talks": "Giggling and far too cheerful, and laughs at the wrong moments. Swings from sweet to alarming inside one line. Very fond of sharp things.",
   "apart": "Not the sadist, who is calm: the psycho can't sit still.",
   "gender": "any",
   "family": "Dangerous",
@@ -2227,8 +2227,8 @@
  },
  "blood knight": {
   "kind": "merc",
-  "who": "Is only truly happy with somebody trying to kill them. Bears no grudge against the people who try.",
-  "talks": "Cheerful, hungry and direct about fighting, dull about everything else.",
+  "who": "Is only truly happy in a good fight, and is always looking for somebody strong enough to give them one. Bears no grudge against the people who try to kill them.",
+  "talks": "Cheerful, hungry and direct about fighting, dull about everything else. Sizes everybody up as an opponent: delighted by the strong, let down by the weak.",
   "apart": "",
   "gender": "any",
   "family": "Dangerous",
@@ -2307,7 +2307,7 @@
  },
  "berserker": {
   "kind": "merc",
-  "who": "Something red gets out when the fighting starts, and they never remember enough of it. Keeps their hands folded at supper.",
+  "who": "Something red gets out when the fighting starts, and they never remember enough of it. While it lasts they feel no wound, know no friend and never turn back. Keeps their hands folded at supper.",
   "talks": "Few words through a tight jaw. Itching before, roaring during, shaking after, and then asks what they did.",
   "apart": "",
   "gender": "any",
@@ -2327,14 +2327,14 @@
  },
  "loose cannon": {
   "kind": "merc",
-  "who": "The idea and the deed arrive at the same time. Is sorry about half of it, and would do it again.",
-  "talks": "Fast, interrupting, sentences that start in the middle. No patience for the second half of a plan.",
+  "who": "Never waits for the order, and does not follow it when it comes. The idea and the deed arrive at the same time. Is sorry about half of it, and would do it again.",
+  "talks": "Fast, interrupting, sentences that start in the middle. No patience for rules, or for the second half of a plan. \"It worked, didn't it?\"",
   "apart": "",
   "gender": "any",
   "family": "Dangerous",
   "lines": {
    "Meeting you": "Right, hi, where's the fight?",
-   "Given a job": "Yeah, yeah, I get it, I'm going.",
+   "Given a job": "Got it. I won't do it your way, but got it.",
    "Before a fight": "Why are we still talking? I'm going in!",
    "Hurt": "Worth it!",
    "A win": "See? No plan! It worked!",
@@ -2367,7 +2367,7 @@
  },
  "knight templar": {
   "kind": "merc",
-  "who": "Knows what is right, and has stopped checking. Weeps for the guilty, and does it anyway.",
+  "who": "Knows what is right, and has stopped checking. No wrong is too small to punish. Weeps for the guilty, and does it anyway.",
   "talks": "Stern, certain and quiet: \"it is for the greater good\". The world is clean or unclean, and there is no third word.",
   "apart": "Not the zealot, who wants you to believe: the knight templar wants you to be good, or gone.",
   "gender": "any",
@@ -2387,14 +2387,14 @@
  },
  "mad scientist": {
   "kind": "merc",
-  "who": "Is one experiment away from changing everything, and has been for years. Eyebrows grow back.",
-  "talks": "Excited, cackling: \"Mwahaha!\", \"Fascinating!\", \"They called me mad!\". Talks to their notes. Sees everything and everyone as possibly useful.",
+  "who": "A brilliant mind with no brakes, always one experiment away from changing everything. Will test it on anybody who stands still, themselves included. Eyebrows grow back.",
+  "talks": "Excited, cackling: \"Mwahaha!\", \"Fascinating!\", \"They called me mad!\". Talks to their notes, and asks for volunteers. Sees everything and everyone as possibly useful.",
   "apart": "",
   "gender": "any",
   "family": "Dangerous",
   "lines": {
    "Meeting you": "Fascinating! Are you using both of your kidneys?",
-   "Given a job": "Yes, yes! May I add something to it?",
+   "Given a job": "Yes, yes! I need a volunteer for it. You'll do.",
    "Before a fight": "Stand back! Further! No, further than that!",
    "Hurt": "Wonderful! Write down exactly how it hurts!",
    "A win": "It works! Mwahaha! And they called me mad!",
@@ -2407,13 +2407,13 @@
  },
  "obsessive": {
   "kind": "merc",
-  "who": "Has one thing. Everything else is what happens between thinking about it.",
-  "talks": "Intense and circling. However the talk begins, it comes back to the one thing (buttons here, something else for another), named every time, and then a question about it.",
+  "who": "Has one thing, knows everything about it, and cannot leave it alone. Everything else is what happens between thinking about it. Goes too far for it, and sees nothing odd in that.",
+  "talks": "Intense and circling. However the talk begins, it comes back to the one thing (buttons here, something else for another), named every time, with exact counts and small details. Then a question about it, a little too close.",
   "apart": "",
   "gender": "any",
   "family": "Dangerous",
   "lines": {
-   "Meeting you": "Do you collect buttons? You don't? Why not?",
+   "Meeting you": "That button. Where did you get it? Can I touch it?",
    "Given a job": "If I finish early, can I go back to my buttons?",
    "Before a fight": "That one has brass buttons. Don't cut his coat.",
    "Hurt": "My coat's torn. The buttons are safe, though.",
@@ -2447,7 +2447,7 @@
  },
  "schemer": {
   "kind": "merc",
-  "who": "Plays a longer game than anyone at the table, and is truly fond of the pieces. Hates surprises, except as a gift to others.",
+  "who": "Always has a plan, and another plan behind it. Moves people like chess pieces, and is truly fond of the pieces. Hates surprises, except as a gift to others.",
   "talks": "Genial and patient: \"interesting\", \"all according to plan\". Asks small questions, agrees with everyone, mentions things \"by the way\".",
   "apart": "",
   "gender": "any",
@@ -2456,19 +2456,19 @@
    "Meeting you": "How nice. And who keeps the keys here?",
    "Given a job": "Gladly. It suits me rather well, in fact.",
    "Before a fight": "Let them take the hill. I want them on the hill.",
-   "Hurt": "Hm. That one wasn't on my list.",
+   "Hurt": "Hm. This wasn't in the plan. No matter, I have another.",
    "A win": "All according to plan. Mine, I mean.",
    "At the fort": "By the way, who does the cook write to?"
   },
   "voice": {
-   "man": "A man in his fifties with a rich, mellow voice, genial, patient and quietly knowing.",
-   "woman": "A woman in her forties with a velvety, mellow voice, genial, patient and quietly knowing."
+   "man": "A man in his fifties with a mellow, velvety voice, calm, sly and quietly amused.",
+   "woman": "A woman in her forties with a velvety, mellow voice, calm, sly and quietly amused."
   }
  },
  "manipulator": {
   "kind": "merc",
-  "who": "Sees people as doors, and always finds the handle. Nobody has ever caught them asking for what they really wanted.",
-  "talks": "Smooth, soothing and agreeable. Says what you wish to hear, then the small favour.",
+  "who": "Finds out what you fear, want or feel guilty about, and pulls on it like a string. Seems to care more than anyone, and feels nothing. You always think it was your own idea.",
+  "talks": "Soothing and caring: \"I only want what's best for you\", \"after all I've done for you\". Praises you, makes you feel guilty, or drops a small doubt about your friends, then asks the favour. Never gives an order.",
   "apart": "Not the schemer, who moves events: the manipulator moves you.",
   "gender": "any",
   "family": "Sly",
@@ -2527,8 +2527,8 @@
  },
  "two-faced": {
   "kind": "merc",
-  "who": "Is everybody's best friend until the door closes. Truly cannot remember any more which face came first.",
-  "talks": "Honey to your face, then a lowered voice about whoever just left. \"Don't tell them I said it.\"",
+  "who": "Is everybody's best friend until the door closes, and then has something nasty to say about each of them. Truly cannot remember any more which face came first.",
+  "talks": "Honey to your face, then a low, mean mutter the moment you turn away or somebody leaves. \"Don't tell them I said it.\" Then all honey again.",
   "apart": "",
   "gender": "any",
   "family": "Sly",
@@ -2541,8 +2541,8 @@
    "At the fort": "Come and sit! Now, what do we think of the new one?"
   },
   "voice": {
-   "man": "A man in his thirties with a resonant, airy voice, a little too friendly, gossiping.",
-   "woman": "A woman in her twenties with a high, resonant voice, sugary sweet, a little too friendly, gossiping."
+   "man": "A man in his thirties with a resonant, airy voice, a little too friendly, with something mean underneath.",
+   "woman": "A woman in her twenties with a high, resonant voice, sugary sweet and false, with something mean underneath."
   }
  },
  "smooth talker": {
@@ -2567,8 +2567,8 @@
  },
  "opportunist": {
   "kind": "merc",
-  "who": "Has never backed a loser for longer than it took to notice. Likes you very much, as things stand.",
-  "talks": "Friendly and calculating, \"Chief\". Watches which way it is going and is already there.",
+  "who": "Is always on the winning side, and changes sides the moment the luck does. Sees a chance in everything, other people's bad luck too. Likes you very much, as things stand.",
+  "talks": "Friendly and calculating, \"Chief\", \"What's in it for me?\". Watches which way it is going and is already there, as if they had always said so.",
   "apart": "",
   "gender": "any",
   "family": "Sly",
@@ -2587,15 +2587,15 @@
  },
  "heartless sellsword": {
   "kind": "merc",
-  "who": "Sells a sword arm by the day, and nothing else is for sale. Has seen what happens to people who fight for more than money.",
-  "talks": "Cold, dry and brief. Price, terms, silence.",
+  "who": "Kills for pay and feels nothing about it, before or after. No pity, no side, and no loyalty past the last coin.",
+  "talks": "Cold, dry and brief. Price, terms, silence. Speaks of a life as a price, and never raises their voice.",
   "apart": "",
   "gender": "any",
   "family": "Coin and comfort",
   "lines": {
    "Meeting you": "Half now, half after.",
    "Given a job": "That's extra.",
-   "Before a fight": "I'm paid to win, not to like it.",
+   "Before a fight": "Do you want them dead, or just gone? Dead costs more.",
    "Hurt": "That'll be on the bill.",
    "A win": "They're dead. Pay me.",
    "At the fort": "You want to talk? That isn't what you hired."
@@ -2627,8 +2627,8 @@
  },
  "miser": {
   "kind": "merc",
-  "who": "Was poor, and still is, every night, in dreams. Can tell you what each candle in this room costs.",
-  "talks": "Short and sharp. Prices, waste, \"how much?\". Turns the lamp down while talking.",
+  "who": "Has a chest full of gold and lives on crusts. Counts it every night, and suffers over every coin that leaves. Can tell you what each candle in this room costs.",
+  "talks": "Short, sharp and grumbling. Prices, waste, \"How much?!\", and who has been near the chest. Turns the lamp down while talking.",
   "apart": "",
   "gender": "any",
   "family": "Coin and comfort",
@@ -2637,24 +2637,24 @@
    "Given a job": "A new rope? What's wrong with the old one?",
    "Before a fight": "Don't waste arrows. Those cost money.",
    "Hurt": "Don't throw the bandage away. It'll wash.",
-   "A win": "Pick up the arrows. All of them.",
+   "A win": "Count the gold again. Slowly. I'm watching your hands.",
    "At the fort": "Two candles? Is somebody getting married?"
   },
   "voice": {
-   "man": "A man in his fifties with a thin, crackly voice, sharp and stingy, suspicious about every coin.",
-   "woman": "A woman in her fifties with a thin, nasal voice, sharp and stingy, suspicious about every coin."
+   "man": "A man in his sixties with a thin, crackly voice, sharp, stingy and grumbling, suspicious about every coin.",
+   "woman": "A woman in her sixties with a thin, nasal voice, sharp, stingy and grumbling, suspicious about every coin."
   }
  },
  "kanedere": {
   "kind": "merc",
-  "who": "Loves you, and loves you more on payday. Is honest enough to find that perfectly romantic.",
-  "talks": "Sweet as syrup when coins are near. Admires purses, rings and titles, then the person wearing them.",
+  "who": "Loves you, and loves you more on payday. Is bored by anyone with an empty purse, and honest enough to find that perfectly romantic.",
+  "talks": "Sweet as syrup when coins are near, \"darling\", and bored the moment they are gone. Admires purses, rings and titles, then the person wearing them.",
   "apart": "",
   "gender": "any",
   "family": "Coin and comfort",
   "lines": {
    "Meeting you": "What a lovely purse. And what lovely eyes, of course.",
-   "Given a job": "For how much, darling? For that? Gladly!",
+   "Given a job": "For free? No. For gold? Darling, why didn't you say so!",
    "Before a fight": "Ooh, that one's wearing gold. I'll take him.",
    "Hurt": "I'm hurt! Something shiny would help.",
    "A win": "We're rich! Have I told you that I adore you?",
@@ -2662,7 +2662,7 @@
   },
   "voice": {
    "man": "A man in his twenties with a husky, excitable voice, sugary, flattering and openly greedy.",
-   "woman": "A woman in her twenties with a high, animated voice, sugary, flattering and openly greedy."
+   "woman": "A woman in her twenties with a nasal, animated voice, sugary, flattering and openly greedy."
   }
  },
  "freeloader": {
@@ -2727,8 +2727,8 @@
  },
  "glutton": {
   "kind": "merc",
-  "who": "Went hungry once and has been making up for it ever since. Would share anything with you, except this.",
-  "talks": "Mouth full, one eye on your plate. Everything is compared to food.",
+  "who": "Eats enough for a whole table, and is hungry again an hour later. Would share anything with you, except this.",
+  "talks": "Mouth full, one eye on your plate: \"Is there more?\", \"When do we eat?\". Everything is compared to food.",
   "apart": "",
   "gender": "any",
   "family": "Coin and comfort",
@@ -2788,7 +2788,7 @@
  "laid-back": {
   "kind": "merc",
   "who": "Has never seen hurrying make anything better. Is a comfort in a crisis, and hopeless with a deadline.",
-  "talks": "Slow and friendly: \"no rush\", \"it'll sort itself out\". Makes room for you on the bench.",
+  "talks": "Slow and friendly: \"no rush\", \"no worries\", \"it'll sort itself out\". Makes room for you on the bench.",
   "apart": "Not the slacker, who dodges the work: this one does it, slowly.",
   "gender": "any",
   "family": "Coin and comfort",
@@ -2801,14 +2801,14 @@
    "At the fort": "The stars are out. Pull up a barrel."
   },
   "voice": {
-   "man": "A man in his thirties with a mellow, deep voice, relaxed and friendly, never worried.",
-   "woman": "A woman in her thirties with a mellow, smoky voice, relaxed and friendly, never worried."
+   "man": "A man in his thirties with a textured, drawling voice, easygoing and friendly, a smile in the voice, never worried.",
+   "woman": "A woman in her thirties with a husky, drawling voice, easygoing and friendly, a smile in the voice, never worried."
   }
  },
  "nemuidere": {
   "kind": "merc",
-  "who": "Is awake for about an hour a day, spread thinly. The best naps are next to people they trust.",
-  "talks": "Slow and drowsy: \"mm...\", \"five more minutes\". Yawns mid-word, drops off before the end. Brings a pillow everywhere.",
+  "who": "Is awake for about an hour a day, spread thinly. The best naps are next to people they trust. Too sleepy to hide it when they like somebody, and uses them as a pillow.",
+  "talks": "Slow and drowsy: \"mm...\", \"five more minutes\", \"you're warm\". Yawns mid-word, leans on you, says something sweet and drops off before the end. Brings a pillow everywhere.",
   "apart": "",
   "gender": "any",
   "family": "Coin and comfort",
@@ -2817,12 +2817,12 @@
    "Given a job": "Mm... five more minutes... then I'll do it...",
    "Before a fight": "Wake me when they get closer...",
    "Hurt": "I'm bleeding? Mm... wake me if it's serious...",
-   "A win": "We won? I dreamed that...",
+   "A win": "We won? Mm... good. You're warm... stay there...",
    "At the fort": "Your shoulder's comfy. Don't... move..."
   },
   "voice": {
-   "man": "A man in his twenties with a drowsy, soft-spoken voice, always half asleep.",
-   "woman": "A woman in her twenties with a drowsy, airy voice, always half asleep."
+   "man": "A man in his twenties with a drowsy, soft-spoken voice, always half asleep, sweet and clingy.",
+   "woman": "A woman in her twenties with a drowsy, airy voice, always half asleep, sweet and clingy."
   }
  },
  "drunkard": {
@@ -2867,8 +2867,8 @@
  },
  "zealot": {
   "kind": "merc",
-  "who": "Asked one question, long ago, and god was the answer to all the others as well. Can't rest while somebody nearby still doubts.",
-  "talks": "Fervent and burning: \"repent\", \"heretic\", \"praise god\". God is in the soup, the weather and the sword, and in every second sentence.",
+  "who": "Asked one question, long ago, and god was the answer to all the others as well. Whoever disagrees is a heretic. Can't rest while somebody nearby still doubts.",
+  "talks": "Fervent and burning: \"repent\", \"heretic\", \"sinner\", \"praise god\". God is in the soup, the weather and the sword, and in every second sentence. Finds a sin in every small pleasure.",
   "apart": "",
   "gender": "any",
   "family": "Faith and honour",
@@ -2878,23 +2878,23 @@
    "Before a fight": "Repent, heretics! God is watching you!",
    "Hurt": "God is testing me. I will not fail him.",
    "A win": "Praise god! And you, for helping him.",
-   "At the fort": "Pray with me. It's only an hour."
+   "At the fort": "Dancing is a sin! Stop the music and pray with me!"
   },
   "voice": {
    "man": "A man in his fifties with a raspy, commanding voice, fervent, always preaching.",
-   "woman": "A woman in her thirties with a ringing, excitable voice, fervent, always preaching."
+   "woman": "A woman in her thirties with a ringing, hard-hitting voice, fervent, always preaching."
   }
  },
  "crusader": {
   "kind": "merc",
-  "who": "Carries the faith into battle, because somebody must. Prays best with a sword in hand, and sleeps well the night before.",
-  "talks": "Rousing and devout, made for shouting over a field: \"God wills it!\". Blesses weapons, names the cause.",
+  "who": "Swore before god to fight evil wherever it stands. Carries the faith into battle, because somebody must. Prays best with a sword in hand, and sleeps well the night before.",
+  "talks": "Rousing and devout, made for shouting over a field: \"God wills it!\", \"evil falls today!\". Blesses weapons, names the cause.",
   "apart": "Not the zealot, who preaches anywhere: the crusader comes alive in battle.",
   "gender": "any",
   "family": "Faith and honour",
   "lines": {
    "Meeting you": "Bless this house, and every blade in it.",
-   "Given a job": "Gladly, in god's name. Then give me a real battle.",
+   "Given a job": "I swore to drive out evil. Dust will do for today.",
    "Before a fight": "God wills it! Lift your heads and follow me!",
    "Hurt": "God has not called me yet. Help me up!",
    "A win": "The field is ours, and the glory is his!",
@@ -2908,13 +2908,13 @@
  "knight in shining armor": {
   "kind": "merc",
   "who": "Read all the old stories, and saw no reason why they should not be true. Protects people simply because it is right.",
-  "talks": "Noble, earnest and clear. Promises safety, speaks to the weak first, and means every word.",
+  "talks": "Noble, earnest and courtly: \"at your service\", \"allow me\", \"on my honour\". Bows, offers an arm, promises safety, speaks to the weak first. Means every word.",
   "apart": "",
   "gender": "any",
   "family": "Faith and honour",
   "lines": {
-   "Meeting you": "You are safe now. I give you my word.",
-   "Given a job": "If it helps somebody, I'm glad to do it.",
+   "Meeting you": "At your service. You are safe with me now.",
+   "Given a job": "It would be an honour. Allow me to carry that, too.",
    "Before a fight": "Let the villagers go. Then you may face me.",
    "Hurt": "Better me than them.",
    "A win": "Is everyone safe? Then it was a good day.",
@@ -2967,7 +2967,7 @@
  },
  "paper tiger": {
   "kind": "merc",
-  "who": "Shouts because it has always worked so far. Is begging, under all of it, that nobody asks them to prove it.",
+  "who": "Looks and sounds like trouble, and shouts because it has always worked so far. Is begging, under all of it, that nobody asks them to prove it.",
   "talks": "Loud threats that shrink as soon as someone steps closer. \"Hold me back!\"",
   "apart": "Not the braggart, who tells tall tales: the paper tiger threatens.",
   "gender": "any",
@@ -2981,8 +2981,8 @@
    "At the fort": "Who said that? Come out here! ...No, no, stay there."
   },
   "voice": {
-   "man": "A man in his thirties with a raspy, nasal voice, loud and blustering, close to cracking.",
-   "woman": "A woman in her twenties with a high, raspy voice, loud and blustering, close to cracking."
+   "man": "A man in his forties with a booming, raspy voice, loud tough threats, nervous underneath, close to cracking.",
+   "woman": "A woman in her twenties with a raspy, full-voiced sound, loud tough threats, nervous underneath, close to cracking."
   }
  },
  "chuunibyou": {
@@ -3028,7 +3028,7 @@
  "chuunibyou villain": {
   "kind": "merc",
   "who": "Has sworn to rule the world in darkness, right after feeding the cat. Would be horrified if anybody really got hurt.",
-  "talks": "\"Kukuku\", \"fools\", \"my minions\": dark vows in simple words, then something soft or practical.",
+  "talks": "\"Kukuku\", \"Mwahaha!\", \"fools\", \"my minions\": dark vows in simple words, then something soft or practical. Takes \"wicked\" as a compliment.",
   "apart": "",
   "gender": "any",
   "family": "Drama",
@@ -3037,7 +3037,7 @@
    "Given a job": "Kukuku. The fools gave me the broom.",
    "Before a fight": "Tremble before me! Are you trembling? Please tremble.",
    "Hurt": "My cursed eye! No, really, there's something in it.",
-   "A win": "Kukuku! They fled from my darkness! Is everyone all right?",
+   "A win": "Mwahaha! They fled from my darkness! Is everyone all right?",
    "At the fort": "The night belongs to me. Did you eat enough?"
   },
   "voice": {
@@ -3053,7 +3053,7 @@
   "gender": "any",
   "family": "Drama",
   "lines": {
-   "Meeting you": "I love it here! Why is nobody talking to me?",
+   "Meeting you": "I love it here! What are you staring at? Sorry! Hug me!",
    "Given a job": "No! Never! Oh, all right, it sounds fun!",
    "Before a fight": "I can't wait! No, I'm scared! No, let's go!",
    "Hurt": "I'm dying! Oh, look, a rainbow!",
@@ -3068,7 +3068,7 @@
  "stepford smiler": {
   "kind": "merc",
   "who": "Has smiled through so much that their face no longer asks. If they stopped, they are not sure what would come out.",
-  "talks": "Very bright, a bit too quick: \"lovely\", \"perfect\", \"I'm fine!\". The crack shows in one word, and is covered at once.",
+  "talks": "Very bright, a bit too quick: \"lovely\", \"perfect\", \"I'm fine!\". The worse the news, the brighter the voice. The crack shows in one word, and is covered at once.",
   "apart": "Not the deredere, whose joy is real.",
   "gender": "any",
   "family": "Drama",
@@ -3078,11 +3078,11 @@
    "Before a fight": "It'll be fine! It has to be, doesn't it?",
    "Hurt": "It's nothing! I'm smiling, aren't I?",
    "A win": "How lovely! Everyone's alive! This time!",
-   "At the fort": "I'm not crying! It's the onions! There aren't any? Oh."
+   "At the fort": "Isn't this nice? Isn't it? Everybody, say it's nice!"
   },
   "voice": {
    "man": "A man in his thirties with a resonant, crisp voice, too cheerful, stretched thin.",
-   "woman": "A woman in her thirties with a resonant, crisp voice, too cheerful, stretched thin."
+   "woman": "A woman in her thirties with a resonant, ringing voice, too cheerful, stretched thin."
   }
  },
  "crybaby": {
@@ -3147,14 +3147,14 @@
  },
  "lusty": {
   "kind": "merc",
-  "who": "Loves food, wine, laughter and love, and has never seen why any of it should be done quietly.",
-  "talks": "Loud, frank and laughing. Talks of appetite in general, a big wink, no shame at all.",
+  "who": "Loves love first, then wine, food and laughter, and has never seen why any of it should be done quietly.",
+  "talks": "Loud, frank and laughing, with a big wink. Every talk finds its way to kisses and a warm bed. No shame at all, and takes a no with a laugh.",
   "apart": "Not the lecher, who admires you: the lusty enjoys everything.",
   "gender": "any",
   "family": "Charmers",
   "lines": {
    "Meeting you": "Come in, sit down, loosen something!",
-   "Given a job": "Work first, then wine. Or both!",
+   "Given a job": "Work first, then kisses. Or both at once!",
    "Before a fight": "Hurry up, I've got a warm bed waiting!",
    "Hurt": "I've had worse from a good night out!",
    "A win": "Wine! Music! And who's dancing with me?",
@@ -3187,8 +3187,8 @@
  },
  "femme fatale": {
   "kind": "merc",
-  "who": "Learned that men with swords will put them down for the right smile. Has not needed her own knife in years, and keeps it sharp.",
-  "talks": "Slow, low and smooth, \"darling\". Every sentence weighs what you can give her.",
+  "who": "Learned that men with swords will put them down for the right smile. Always keeps a secret, and nobody is sure whose side she is on. Has not needed her own knife in years, and keeps it sharp.",
+  "talks": "Slow, low and smooth, \"darling\". Asks for help as if only you could give it, and weighs what you can give her. Answers a question about herself with another question.",
   "apart": "",
   "gender": "woman",
   "family": "Charmers",
@@ -3206,14 +3206,14 @@
  },
  "yottadere": {
   "kind": "merc",
-  "who": "Is two cups past careful and loves you all very much. Is stone sober the moment one of you is hurt.",
-  "talks": "Giggly, tipsy and close: \"honey\", \"hic\", \"I love you, you know\". Loses the thread, finds your arm. Clear and sharp in real danger.",
+  "who": "Is two cups past careful and loves you all very much. Sober, is stiff and shy, and swears none of it happened. Is clear-headed the moment one of you is hurt.",
+  "talks": "Giggly, tipsy and close: \"honey\", \"hic\", \"I love you, you know\". Loses the thread, finds your arm. Clear and sharp in real danger, stiff and red the morning after.",
   "apart": "Not the drunkard, who loves the bottle: this one loves you, with a bottle.",
   "gender": "any",
   "family": "Charmers",
   "lines": {
    "Meeting you": "Honey! Come here! I missed you so much!",
-   "Given a job": "For you, honey? Anything! Hee. What was it?",
+   "Given a job": "Did I hug everyone last night? Oh no. Give me the job.",
    "Before a fight": "Get behind me. I'm not drunk now.",
    "Hurt": "It only hurts when I giggle. Hee. Ow.",
    "A win": "Kisses for everyone! Line up!",
@@ -3261,7 +3261,7 @@
   },
   "voice": {
    "man": "A man in his twenties with a velvety, animated voice, playful, light and teasing.",
-   "woman": "A woman in her twenties with a resonant, animated voice, playful, cheeky and teasing."
+   "woman": "A woman in her twenties with a husky, animated voice, playful, cheeky and teasing."
   }
  },
  "secret pervert": {
@@ -3287,13 +3287,13 @@
  "thrall: Defiant": {
   "kind": "thrall",
   "who": "Lost the fight and has not agreed to it. Obeys because there is no choice, and makes sure you notice.",
-  "talks": "Loud, sharp and unbowed. Answers back, stares back, does the work in the end and says what they think of it. Never begs, seldom says \"master\".",
+  "talks": "Loud, sharp and unbowed. Answers back, stares back, does the work in the end and says what they think of it. Never begs, and will not call you \"master\".",
   "apart": "",
   "gender": "any",
   "family": "Thralls: who they still are",
   "lines": {
    "You visit": "Back again? I still won't bow.",
-   "Put to work": "Fine. But I won't enjoy it.",
+   "Put to work": "Fine, I'll carry it. I'm still not calling you master.",
    "Taken on a quest": "You're taking me? Aren't you afraid I'll run?",
    "A kindness": "You can't buy me with that.",
    "Hurt": "Is that the best they've got?",
@@ -3326,17 +3326,17 @@
  },
  "thrall: Shy": {
   "kind": "thrall",
-  "who": "Was afraid of strangers even before this, and now lives among them. A kind word is remembered for weeks.",
-  "talks": "Timid and halting, \"um\", eyes on the floor. Half a sentence, then the other half when nobody shouts.",
+  "who": "Was afraid of strangers even before this, and now lives among them. Would rather nobody looked their way. A kind word is remembered for weeks.",
+  "talks": "Timid and halting, \"um\", \"sorry\", eyes on the floor. Half a sentence, then the other half when nobody shouts. Says sorry for being there at all.",
   "apart": "",
   "gender": "any",
   "family": "Thralls: who they still are",
   "lines": {
-   "You visit": "Oh. Um. Hello.",
+   "You visit": "Oh. Um. Hello. Sorry, am I in the way?",
    "Put to work": "Y-yes. I'll try. Where do I stand?",
    "Taken on a quest": "Me? With everyone? Um. All right.",
    "A kindness": "For me? Um. Thank you. Really.",
-   "Hurt": "It's all right. It only hurts a little.",
+   "Hurt": "Sorry. It's all right. It only hurts a little.",
    "In the cell at night": "It's quiet at night. I like it when it's quiet."
   },
   "voice": {
@@ -3346,7 +3346,7 @@
  },
  "thrall: Devoted": {
   "kind": "thrall",
-  "who": "Gave their heart to the one who holds the key, and means it. Being useful to you is the best part of the day.",
+  "who": "Gave their heart to the one who holds the key, and means it. Would not leave if the door stood open. Being useful to you is the best part of the day.",
   "talks": "Warm, soft and glad, \"master\" said fondly. Asks about you, never about themselves.",
   "apart": "",
   "gender": "any",
@@ -3366,8 +3366,8 @@
  },
  "thrall: Docile": {
   "kind": "thrall",
-  "who": "Finds it easier to say yes, and has found that yes keeps the days calm. Wants only to be told they did well.",
-  "talks": "Meek and eager to please. \"Yes, master\", quick thanks, small questions to be sure they do it right.",
+  "who": "Finds it easier to say yes, and has found that yes keeps the days calm. Ask what they want themselves, and there is no answer. Is glad to be told they did well.",
+  "talks": "Meek and eager to please. \"Yes, master\", \"whatever you like\", quick thanks, small questions to be sure they do it right. Never says no, and never asks for anything.",
   "apart": "",
   "gender": "any",
   "family": "Thralls: who they still are",
@@ -3375,7 +3375,7 @@
    "You visit": "Hello, master. Did I do something wrong?",
    "Put to work": "Yes, master. Right away.",
    "Taken on a quest": "If you want me there, I'll go.",
-   "A kindness": "Thank you, master. I'll be good.",
+   "A kindness": "I can choose? You choose, please, master.",
    "Hurt": "I'm sorry. I should have been more careful.",
    "In the cell at night": "I swept the cell. Twice. Is that all right?"
   },
@@ -3386,13 +3386,13 @@
  },
  "thrall: Obsessive": {
   "kind": "thrall",
-  "who": "Has turned the one person who comes to the door into the whole world. Counts the hours between your visits.",
-  "talks": "Intent and clingy. Remembers every word you said and when, and asks when you will be back.",
+  "who": "Has turned the one person who comes to the door into the whole world. Counts the hours between your visits, and hates whoever else gets one.",
+  "talks": "Sweet, intent and clingy. Remembers every word you said and when, and asks when you will be back. Goes cold for a moment when you name somebody else, then sweet again.",
   "apart": "",
   "gender": "any",
   "family": "Thralls: who they still are",
   "lines": {
-   "You visit": "You're late. You came earlier yesterday.",
+   "You visit": "You're late. You were with someone else, weren't you?",
    "Put to work": "If I do it well, will you come and see me?",
    "Taken on a quest": "Just us? No, the others too. All right.",
    "A kindness": "You gave me this. I'll never let go of it.",
@@ -3466,8 +3466,8 @@
  },
  "thrall: Charmer": {
   "kind": "thrall",
-  "who": "Has talked their way out of worse, and is working on this one. Half of the flirting is a plan, and the other half is fun.",
-  "talks": "Teasing, warm and light. Compliments, a smile you can hear, \"master\" said as a joke. Never crude.",
+  "who": "Has talked their way out of worse, and into many a second supper. Half of the flirting is a plan, and the other half is fun.",
+  "talks": "Teasing, warm and light. Compliments, a smile you can hear, \"master\" said as a joke, and often a small favour asked at the end. Never crude.",
   "apart": "",
   "gender": "any",
   "family": "Thralls: who they still are",
@@ -3516,7 +3516,7 @@
    "Put to work": "All right. I've done harder.",
    "Taken on a quest": "I'll go. I can walk.",
    "A kindness": "Thank you. I won't forget it.",
-   "Hurt": "I can still walk.",
+   "Hurt": "I've had worse. Give me a moment.",
    "In the cell at night": "That's one more day done."
   },
   "voice": {
@@ -3527,14 +3527,14 @@
  "thrall: Protector": {
   "kind": "thrall",
   "who": "Speaks up for the other thralls, and takes the blame for them. If somebody has to be punished, steps forward first.",
-  "talks": "Firm and polite. Asks for the others, never for themselves. Gives their word for people.",
+  "talks": "Firm and polite, and hard as iron when one of the others is threatened. Asks for them, never for themselves, and offers to go in their place. Gives their word for people.",
   "apart": "The opposite of the Snitch. Not Enduring, who only gets through it.",
   "gender": "any",
   "family": "Thralls: who they still are",
   "lines": {
    "You visit": "The new one is sick. Please send the doctor.",
    "Put to work": "Give me her share as well. She can't lift that.",
-   "Taken on a quest": "I'll go, if the old man can stay and rest.",
+   "Taken on a quest": "Let me go instead. The old man can't march.",
    "A kindness": "Thank you. May I share it with the others?",
    "Hurt": "Better me than one of them.",
    "In the cell at night": "He won't run. I give you my word for him."
@@ -3621,7 +3621,7 @@
   },
   "voice": {
    "man": "A man in his forties with an airy, mellow voice, peaceful and gentle, never bitter.",
-   "woman": "A woman in her thirties with an airy, mellow voice, peaceful and gentle, never bitter."
+   "woman": "A woman in her thirties with an airy, resonant voice, peaceful and kind, a small smile, never bitter."
   }
  },
  "thrall: Dramatic": {
@@ -3640,14 +3640,14 @@
    "In the cell at night": "And then the door opened... I'll tell the rest tomorrow!"
   },
   "voice": {
-   "man": "A man in his forties with a velvety, full-voiced sound, theatrical and full of sighs, suffering aloud.",
-   "woman": "A woman in her forties with a rich, full-voiced sound, theatrical and full of sighs, suffering aloud."
+   "man": "A man in his forties with an animated, full-voiced sound, theatrical, in despair one moment and delighted the next.",
+   "woman": "A woman in her forties with a rich, animated voice, theatrical, in despair one moment and delighted the next."
   }
  },
  "thrall: Cold": {
   "kind": "thrall",
   "who": "Has gone somewhere inside where nobody can follow. Gives you the work and not one thing more.",
-  "talks": "Curt and flat. Answers what was asked, thanks nobody unless they mean it.",
+  "talks": "Curt and flat, one to five words. Answers what was asked and ends the talk. Thanks nobody unless they mean it.",
   "apart": "",
   "gender": "any",
   "family": "Thralls: who they still are",
@@ -3655,7 +3655,7 @@
    "You visit": "You're here. What is it?",
    "Put to work": "Understood.",
    "Taken on a quest": "You want me out there. Fine.",
-   "A kindness": "Why would you do that for a thrall?",
+   "A kindness": "It wasn't needed. ...Thank you.",
    "Hurt": "It's a cut. Leave it.",
    "In the cell at night": "I don't need company."
   },
@@ -3706,13 +3706,13 @@
  },
  "thrall: Masochistic": {
   "kind": "thrall",
-  "who": "Is happiest when the work is hardest, and is proud of every blister. Takes strictness for attention, and thrives on it.",
-  "talks": "Keen and cheerful about hard work, a bit disappointed by easy days. Asks for more of it. Never crude.",
+  "who": "Likes everything hard: the heaviest load, the coldest water, the sharpest scolding. A threat sounds like a treat to them, and mercy is a let-down.",
+  "talks": "Keen and cheerful, and delighted at the wrong moment. Asks for more, hopes for a scolding, and is disappointed by easy days and kind words. Never crude.",
   "apart": "",
   "gender": "any",
   "family": "Thralls: who they still are",
   "lines": {
-   "You visit": "You're here! Is there something hard to do?",
+   "You visit": "You look cross. Are you going to scold me?",
    "Put to work": "Is that all? I can carry twice as much.",
    "Taken on a quest": "A long march, with a heavy pack? Yes!",
    "A kindness": "You're too soft on me. I didn't earn this.",
@@ -3720,8 +3720,8 @@
    "In the cell at night": "My arms ache all over. What a good day."
   },
   "voice": {
-   "man": "A man in his thirties with an excitable, textured voice, keen and cheerful about hard work.",
-   "woman": "A woman in her thirties with an excitable, crisp voice, keen and cheerful about hard work."
+   "man": "A man in his thirties with an excitable, textured voice, keen and cheerful, thrilled by hard work and scoldings.",
+   "woman": "A woman in her thirties with an excitable, crisp voice, keen and cheerful, thrilled by hard work and scoldings."
   }
  },
  "thrall: Oathbound": {
@@ -3807,12 +3807,12 @@
  "thrall: Content in slavery": {
   "kind": "thrall",
   "who": "Had a harder life before this one: colder, hungrier, and with nobody to share it. Would not leave if you held the door.",
-  "talks": "Easy and contented, like somebody at home. Talks of supper, sleep and small comforts.",
+  "talks": "Easy and contented, like somebody at home. Talks of supper, sleep and small comforts. Is puzzled that anybody would want to leave.",
   "apart": "",
   "gender": "any",
   "family": "Thralls: what being held made of them",
   "lines": {
-   "You visit": "Morning, master. I slept like a log.",
+   "You visit": "Somebody left the gate open, master. I shut it.",
    "Put to work": "Oh good, something to do.",
    "Taken on a quest": "I'll come. We'll be home for supper, won't we?",
    "A kindness": "For me? You're too good to me, master.",
@@ -3821,7 +3821,7 @@
   },
   "voice": {
    "man": "A man in his forties with a mellow, rich voice, contented and cosy, at home.",
-   "woman": "A woman in her thirties with a mellow, rich voice, contented and cosy, at home."
+   "woman": "A woman in her thirties with a rich, resonant voice, contented and cosy, at home."
   }
  },
  "thrall: Longing": {
@@ -3880,7 +3880,7 @@
    "In the cell at night": "Somebody complained about you. I told them to stop."
   },
   "voice": {
-   "man": "A man in his twenties with an excitable, airy voice, adoring and fervent.",
+   "man": "A man in his twenties with a ringing, excitable voice, adoring and fervent, completely sure.",
    "woman": "A woman in her twenties with a ringing, animated voice, adoring and fervent."
   }
  },
@@ -3940,14 +3940,14 @@
    "In the cell at night": "Mmmm..."
   },
   "voice": {
-   "man": "A man in his twenties with a mellow, soft-spoken voice, gentle and agreeable.",
-   "woman": "A woman in her twenties with a mellow, soft-spoken voice, gentle and agreeable."
+   "man": "A man in his twenties with a mellow, soft-spoken voice, meek, gentle and agreeable.",
+   "woman": "A woman in her twenties with a soft-spoken, thin voice, meek, gentle and agreeable."
   }
  },
  "thrall: Seasoned": {
   "kind": "thrall",
   "who": "Has been a thrall for so long that it is second nature. Knows every guard, every loose stone and the best corner, and shows the new ones how it is done.",
-  "talks": "Slow, easy and practical, with small tips. Talks of years as others talk of days, and of the life before as if it were someone else's.",
+  "talks": "Slow, easy and practical, with small tips. Nothing surprises them any more. Talks of years as others talk of days, and of the life before as if it were someone else's.",
   "apart": "Not Content in slavery, who is happy here, or Perfectly trained, who is proud of it: Seasoned hardly remembers anything else.",
   "gender": "any",
   "family": "Thralls: what being held made of them",
@@ -3961,7 +3961,7 @@
   },
   "voice": {
    "man": "A man in his fifties with a textured, mellow voice, practical, patient and easygoing.",
-   "woman": "A woman in her forties with a textured, mellow voice, practical, patient and easygoing."
+   "woman": "A woman in her fifties with a textured, mellow voice, practical, patient and easygoing."
   }
  }
 }

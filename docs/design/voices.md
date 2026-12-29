@@ -112,12 +112,12 @@ One set for every personality and disposition, him and her.
 3. **Keywords:** two or three from the table above, no others without a listening test. **An accent only where it makes sense:** the outsider, the country soul (point 3826).
 4. **Natural, never exaggerated** (point 3824). Gemini takes "low" for very deep. The old descriptions were pushed because OpenAI needed it.
 5. **Careful with slow voices** (point 3846: "dont want to be anoying"): heard hundreds of times, they tire. "Unhurried" and "drawling" only where the person is made of it (the zen master, the slacker).
-6. **The heart of the trope first** (point 3859): what everybody pictures at its name. Read its trope page before writing (E-0751 `tropes.txt`, `tropes.py`). Dumb muscle is *lumbering*, not merely deep; a sweetheart is a sweet young woman, not a big sister.
+6. **The heart of the trope first** (point 3859): what everybody pictures at its name. Read its trope page (E-0751 `tropes.txt`, `tropes.py`) and write down who, how they talk and how they sound **before** looking at what we have; at most 20 at a time. Dumb muscle is *lumbering*, not merely deep; a sweetheart is a sweet young woman, not a big sister.
 7. **The words must be understood** (point 3859): breathy blurs them, so only where the person is made of it.
 8. **Who they always are, not a mood.** A crybaby has a tender voice; she sobs only when scared.
 9. **No child-like words:** they are refused.
 
-All 383 stand in [archetypes.md](archetypes.md), "Voice, him / her": **the final ones are copied there** (from E-0751 `keywords.txt`; then E-0749 `python3 voices.py write`; point 3846). **Four are accepted, eight more heard and good (point 3859); 60 changed after the tropes were read wait for the designer.** E-0751 `variety.py` finds voices that are too alike.
+All 383 stand in [archetypes.md](archetypes.md), "Voice, him / her": **the final ones are copied there** (from E-0751 `keywords.txt`; then E-0749 `python3 voices.py write`; point 3846). **Four are accepted, eight more heard and good (point 3859); 99 changed after the tropes were read (points 3859, 3860) wait for the designer.** E-0751 `variety.py` finds voices that are too alike.
 
 ## 6. Writing the words
 
