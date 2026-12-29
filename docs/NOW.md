@@ -15,7 +15,7 @@ Each folder's live work is in `docs/now/<folder>.md` (`~/airaider/<n>`), printed
 
 ## Waiting on the designer
 
-- **v6, step 2: the core** (E-0750, https://claude.ai/artifact/KhmRM6VULTD9xCxFKe4P1n): the word to begin.
+- **v6:** no code before the plan is whole and the designer says go (point 3856; [design/v6-build.md](design/v6-build.md) section 14, https://claude.ai/artifact/KhmRM6VULTD9xCxFKe4P1n).
 
 ## Branches and worktrees
 

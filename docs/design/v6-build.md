@@ -205,7 +205,7 @@ A rule that matters is a check. Texts are forgotten, by people and by AIs.
 
 | | Step | What is in it | Done when |
 |---|---|---|---|
-| 1 | **The foundations** *(done, 2026-12-30)* | The design of the modules, classes and shared languages: [v6-foundations.md](v6-foundations.md), proved by a sketch | What a fresh architect found is mended and tested |
+| 1 | **The foundations and the plan** *(the foundations are done; the plan is section 14)* | The design of the modules, classes and shared languages: [v6-foundations.md](v6-foundations.md), proved by a sketch | Everything in section 14 stands, and the designer says go (3856) |
 | 2 | **The core** | `Core`, the content check, the session, saving, the text game, the picture loader, the pieces of the screens, the forbidden names, the lag test | A made-up small module runs through all of it, from content to screen to save |
 | 3 | **The fort and its people** | Calendar, Stock, Units, Fort, Work, Items, Relics, Needs; their screens; the full fort | Weeks run at home; the full fort has no lag |
 | 4 | **Life in it** | Training, Captives, Relations | The same, with these |
@@ -231,3 +231,17 @@ A rule that matters is a check. Texts are forgotten, by people and by AIs.
 | Sessions build the same thing twice, or against each other | One owner a system; the borders are enforced by the build |
 | Old and new rules get mixed up | v6-rules.md wins; each of its lines has a test that names it |
 | The AI server isn't ready for the release | It begins in step 3; the game is whole without it, for testing |
+
+## 14. What is planned before the first code
+
+**No code of the game before this list is done and the designer says go** (3856). *The list is Claude's.*
+
+| | Plan | It answers | Where |
+|---|---|---|---|
+| 1 | **Every module on paper** | what it owns, its commands, facts, raised numbers, steps, content and tests; which question about the game is still open | [v6-modules](v6-modules/README.md), E-0752 |
+| 2 | **The week and the numbers** | the exact order of a week; every number others may raise, and who raises it | |
+| 3 | **The content** | the form of every table, where today's data lie, what is missing | |
+| 4 | **The screens** | what each accepted screen reads and sends; the pieces they share | |
+| 5 | **Pictures, sound, effects** | names, packs, what is loaded when, how big the game gets | |
+| 6 | **The AI server** | the form of each request, credit, what happens when it is late or off | |
+| 7 | **The work** | the tasks in their order, each small enough for one session, each with its proof | |

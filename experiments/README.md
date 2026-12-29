@@ -628,4 +628,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0749](E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/) | The voices of v6: which noises, and how every personality sounds | research | done | "25 kinds of noise, 50 clips a set; dialogue clips chosen by what the line does; bare directions; four sets accepted, principles in voices.md" | 2026-12-29 |
 | [E-0750](E-0750-planning-the-plan-for-v6-what-the-usual-steps-of-game-making/) | "Planning the plan for v6: what the usual steps of game making are, and which we still need after v5" | research | done | "No vertical slice: v6 is built whole, system by system, by what builds on what, and its first step is the design of the foundations, which a sketch has proved" | 2026-12-29 |
 | [E-0751](E-0751-the-voice-table-its-design-the-example-rows-and-the-variety-/) | The voice table: its design, the example rows and the variety checks | lab | running |  | 2026-12-29 |
+| [E-0752](E-0752-every-module-of-v6-on-paper-before-any-code/) | Every module of v6 on paper before any code | research | running |  | 2026-12-30 |
 <!-- index:end -->
