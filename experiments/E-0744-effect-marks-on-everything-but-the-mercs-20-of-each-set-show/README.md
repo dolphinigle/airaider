@@ -73,6 +73,7 @@ The designer (D-1103 point 3804): "oversee particle work. specifically, marking 
 
 - **Rooms:** `bulk.py fort season quest`, user unit `airaider-effect-marks`, 9 slots since 23:46 (5 before), log `raw/bulk.log`, answers `raw/bulk/<set>/<n>.json` (60 pictures a file, wrong marks out). About 5 minutes a file, 81 files.
 - **Envoys, then enemies when the rooms are done:** `bulk_units.py`, user unit `airaider-unit-marks`, log `raw/units.log`, 24 a file, 195 files. Whoever has a wrong mark is read a second time.
+- **The enemies' cut** is folder 1's mended cutter (E-0737 `cutter.py`, called by `units.py` with four over three): 48 sheets by chance, checked by code (`cutcheck.py`): no line left, no ground left, no pose missing; E-0725's own cutter left ground in 1 of the 48. The 23 enemies and 72 envoys cut before it are clean.
 - **Who does what** (30 December; the designer: "up to u. u are responsible for particles"): the enemies and envoys are read here, folder 1 (E-0737) reads the mercs and thralls and does not read the enemies again; it packs the enemies' sheets from these cuts (`raw/units/cut/`, kept, about 7 GB) and points.
 - Both go on after a stop; `raw/STOP-bulk` ends them; `--count` tells what is done. **Curios** (accepted, point 3814): user unit `airaider-curio-marks`, 5 slots, starts when the rooms are done, log `raw/curio.log`.
 

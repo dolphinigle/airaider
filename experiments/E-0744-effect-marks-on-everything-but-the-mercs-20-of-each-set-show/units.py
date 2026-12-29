@@ -6,11 +6,18 @@ U0 = H0 + '/raw/units'; [os.makedirs(f'{U0}/{d}', exist_ok=True) for d in ('raw'
 for m in (read, pairs): m.RAW, m.DATA, m.OVER = U0 + '/raw', U0 + '/data', U0 + '/over'
 columns.OUT = U0 + '/columns'; r1 = lambda p: [round(float(v), 1) for v in p]
 EPOSE = [['idle', 'hurt', 'debuffed', 'cry'], ['windup', 'attack', 'defeated']]; ALIAS = {'work-a': 'work', 'walk-a': 'walk'}
+_CUT = {}
+def cutter():
+    """folder 1's cutter (E-0737 cutter.py: the painter's border round a sheet, ground left in a gap, a missing line) for the enemies' two rows, four over three"""
+    if not _CUT:
+        import types; Y = glob.glob(W + 'experiments/E-0737-*')[0]; s = open(Y + '/cutter.py').read()
+        for a, b in [('len(rows) != 3', 'len(rows) != 2'), ('round(H * k / 3) + (3 if k else 0), round(H * (k + 1) / 3) - (3 if k < 2 else 0)) for k in range(3)', 'round(H * k / 2) + (3 if k else 0), round(H * (k + 1) / 2) - (3 if k < 1 else 0)) for k in range(2)'), ('if n < 2 else H', 'if n < 1 else H')]: assert s.count(a) == 1, 'E-0737 cutter.py has changed: ' + a; s = s.replace(a, b)
+        m = types.ModuleType('enemycutter'); m.__file__ = Y + '/cutter.py'; exec(compile(s, 'enemycutter', 'exec'), m.__dict__); m.POSE = EPOSE; m.SHARE = [[1, 1, 1, 1], [1, 1.35, 1.35]]; _CUT['f'] = m.frames
+    return _CUT['f']
 def cut_enemy(u):
-    """E-0725 cutsheets.py cut() (the mended cutter: a figure over its line stays whole, dark plum cloth is kept) on the enemies' four over three"""
-    import magenta_key as mk; from PIL import Image as I
-    if not os.path.exists(f'{U0}/cut/{u}-defeated.png'):
-        s = open(V + '/cutsheets.py').read(); a = s.index('def runs('); b = s.index("if __name__"); ns = dict(np=np, Image=I, mk=mk, os=os, POSE=EPOSE); src = s[a:b].replace("f'raw/pics/sheet-{i}.png'", f"'{SHEET}{u}.png'").replace("f'raw/sprites/{i}-{p}.png'", f"'{U0}/cut/{u}-'+p+'.png'").replace('len(rows)==3', 'len(rows)==2').replace('if n<2 else H', 'if n<1 else H'); exec(src, ns); ns['cut'](u)
+    if os.path.exists(f'{U0}/cut/{u}-defeated.png'): return
+    o, size, note = cutter()(f'{SHEET}{u}.png'); assert len(o) == 7, (u, note); [f['im'].save(f'{U0}/cut/{u}-{p}.png') for p, f in o.items() if p != 'defeated']; o['defeated']['im'].save(f'{U0}/cut/{u}-defeated.png')
+    if note or any(f['edge'] for f in o.values()): open(f'{U0}/cut-notes.txt', 'a').write(f"{u} | {'; '.join(note)} | at the sheet's edge: {[p for p, f in o.items() if f['edge']]}\n")
 def load(u):
     F = {p: f'{U0}/cut/{u}-{p}.png' for R in EPOSE for p in R} if SET == 'enemy' else {ALIAS.get(p, p): f'{V}/raw/sprites/{u}-{p}.png' for p in ['idle', 'sad', 'leisure', 'rest', 'surprised', 'angry', 'talk', 'celebrate', 'work-a', 'work-b', 'walk-a', 'walk-b', 'windup', 'attack']}
     o = {}
