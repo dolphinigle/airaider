@@ -42,6 +42,10 @@ g2 = {}
 for g in ('genki--woman', 'hothead--man'): group('sounds', [(stem(j), W(j)) for j in J if j[0] == 'sounds' and j[1] == g])
 T = [j[2] for j in J if j[0] == 'sounds' and j[1] == 'genki--woman']; at = {(j[1], j[2]): stem(j) for j in J if j[0] == 'sounds'}
 D.append(dict(id='sounds', name='Sounds', lead='Grunts, cries and laughs without words.', groups=ways+[dict(name='More sounds, by tag only', who='', cols=['Genki', 'Hothead'], rows=[dict(text=t.capitalize(), note='', c=[cell('sounds', at[(g, t)]) for g in ('genki--woman', 'hothead--man')]) for t in T])]))
+for t in D:  # what is not recorded yet stays off the page
+    for g in t['groups']: g['rows'] = [r for r in g['rows'] if any(r['c'][g['cols'][0] == 'openai':])]
+    t['groups'] = [g for g in t['groups'] if g['rows']]
+D = [t for t in D if t['groups']]
 if __name__ == '__main__':
     (O/'index.html').write_text((pilot.H/'page.html').read_text().replace('/*DATA*/', json.dumps(D, ensure_ascii=False).replace('</', '<\\/')))
     with cf.ThreadPoolExecutor(3) as ex:
