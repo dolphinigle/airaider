@@ -8,6 +8,7 @@ page = (here/'page/page.js').read_text().split('\n'); keep = [l for l in page if
 js = (raw/'make.js').read_text()
 def sub(a, b):
     global js; assert js.count(a) == 1, a; js = js.replace(a, b)
+sub('(at ? 2.6 : 3.500)', '(at ? 1.55 : 3.500)') # 93 coins must fit
 sub('window.MK = {', "window.MK = { fx, budget: b => { has = b; document.querySelectorAll('[data-has]').forEach(x => x.setAttribute('aria-pressed', +x.dataset.has === b)) },")
 i = js.index("const per = L > 60"); j = js.index(".join('')", i) + 9 # the tray of coins, for up to 299
 js = js[:i] + "const [per, dx, dy, cz] = L > 200 ? [31, 10.4, 15.5, 24] : L > 100 ? [24, 13.4, 17, 27] : L > 60 ? [20, 15.5, 17, 30] : [10, 31, 38, 46]; Q('.left').innerHTML = Array.from({ length: Math.max(0, L) }, (_, i) => `<i class=\"c\" style=\"width:${cz}px;height:${cz}px;left:${8 + i % per * dx}px;top:${7 + Math.floor(i / per) * dy}px\"></i>`).join('')" + js[j:]

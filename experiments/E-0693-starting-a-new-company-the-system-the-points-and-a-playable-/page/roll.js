@@ -1,6 +1,6 @@
 // The points (D-1103 points 907-910, reworked after 2914) and today's roll (v5 roster newMerc), small enough for the page. Node reads it too (../worth.mjs).
 const STARS = [1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5], SPRICE = { 1.5: 4, 2: 5, 2.5: 7, 3: 10, 3.5: 14, 4: 19, 4.5: 26, 5: 36 };
-const APRICE = { 5: -10, 6: -8, 7: -6, 8: -4, 9: -2, 10: 0, 11: 4, 12: 10, 13: 19, 14: 33, 15: 55 }, ATTRS = ['STR', 'DEX', 'INT', 'CHA', 'CON'];
+const APRICE = { 5: -10, 6: -8, 7: -6, 8: -4, 9: -2, 10: 0, 11: 3, 12: 9, 13: 21, 14: 45, 15: 93 }, ATTRS = ['STR', 'DEX', 'INT', 'CHA', 'CON'];
 const FIGHT = ['Melee', 'Ranged', 'Magic', 'Spirit'], COMMON = ['Nature', 'Athletics', 'Survival'];
 const WORK = [...COMMON, 'Cooking', 'Crafting', 'Tailoring', 'Mining', 'Negotiation', 'Intimidation', 'Artistry', 'Leadership', 'Lore', 'Smithing', 'Roguery', 'Animal Handling', 'Doctor', 'Alchemy'];
 const MIN = { Artistry: 2, Leadership: 2, Lore: 2, Smithing: 2, Roguery: 2, 'Animal Handling': 2, Doctor: 2, Magic: 2, Spirit: 2, Alchemy: 3 }, minStar = k => MIN[k] || 1.5;
