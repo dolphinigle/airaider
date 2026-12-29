@@ -2,10 +2,10 @@
 id: E-0746
 title: Which traits lead to the 13 new personalities, and the disposition each has as a thrall
 date: 2026-12-29
-status: running
+status: done
 type: lab
 question: Which traits should lead to each of the 13 new personalities, what is each as a thrall, and how often does each of the 165 then come up?
-verdict:
+verdict: Accepted (point 3830). 165 archetypes with two to four traits, 17 to 30 archetypes a trait, 13 pairs of traits left empty on purpose; each archetype has its disposition as a thrall, 34 dispositions.
 decisions: [D-1103]
 commit:
 ---
@@ -37,12 +37,12 @@ v6-todo B30. The designer, 2026-12-29, verbatim: "ok propose the new personaliti
 - *Lesson:* one pass by one mind, from the "Who" texts, gave traits from one small act in the text (idealist Kind) and missed the plain ones (boisterous bruiser Wrathful). Rating everyone against every trait found both.
 
 - **The sixth time, and the thralls (point 3827).** The designer: sadist under Calm, "did you just dumb everything there?" Yes: Calm had become the fourth trait for anybody not loud. Cut to 21; a strict reader went over every trait with 22 or more, and a trait left where the three raters had been lukewarm too. 16 to 29 a trait now, two traits matched in 77% of cases, three in 98%.
-- **The empty pairs:** 56, each with the closest archetype in `pairs.txt`, shown as a table on "By trait". A proposal; with the 43 that fit taken in, 13 pairs stay empty, two traits match in 93%. To take them in: put each row's traits into `remap.txt`, then build.
+- **The empty pairs:** 56, each with the closest archetype in `pairs.txt`, shown as a table on "By trait". The 43 that fit are in (point 3830); 13 pairs stay empty on purpose, two traits match in 93%.
 - **The thralls checked the same way:** three Opus readers, 165 people against 30 dispositions, blind. All three gave the accepted one for 119, two of three for 26. A fresh reader settled the close ones. 14 changed, in `thrall-check.txt`.
 
 ## Next
 
-**The thrall side was ACCEPTED (D-1103 point 3817); 14 of it changed in the check the designer asked for (point 3827) and wait. The traits, done again, wait too (points 3818, 3823, 3827), and so does the table of empty pairs.** The data for the game: `docs/design/archetypes-data.json`; the table: the end of `docs/design/archetypes.md`; both are made by `build.py`. What is left is v6-todo B37: lines, voices and looks of the new and changed dispositions.
+**ALL ACCEPTED (D-1103 point 3830).** The data for the game: `docs/design/archetypes-data.json`; the table: the end of `docs/design/archetypes.md`; both are made by `build.py`. What is left is v6-todo B37: lines, voices and looks of the new and changed dispositions.
 
 **To change something:** edit `remap.txt`, `NEW` or `dispositions.json`, then `python3 build.py && python3 page.py` (about 15 seconds; it stops on a wrong name or a clash with its own trait, and prints "short hands", which must be 0). Update the page with publish_files, slug `e8dede77-602b-4b91-9833-a6dee1393d08`, the file by its real path `/mnt/work/airaider/airaider-data/experiments/E-0746-which-traits-lead-to-the-13-new-personalities-and-the-dispos/raw/page/index.html`; live version from get_artifact.
 

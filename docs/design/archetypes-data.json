@@ -364,7 +364,8 @@
    "races": [],
    "traits": [
     "Calm",
-    "Quiet"
+    "Quiet",
+    "Zealous"
    ],
    "clashes": [
     "Cynical",
@@ -449,7 +450,9 @@
    "races": [],
    "traits": [
     "Proud",
-    "Zealous"
+    "Zealous",
+    "Deceitful",
+    "Stubborn"
    ],
    "clashes": [
     "Cynical",
@@ -699,7 +702,8 @@
    "races": [],
    "traits": [
     "Cynical",
-    "Calm"
+    "Calm",
+    "Gregarious"
    ],
    "clashes": [
     "Zealous"
@@ -768,7 +772,8 @@
    "traits": [
     "Diligent",
     "Stubborn",
-    "Temperate"
+    "Temperate",
+    "Wrathful"
    ],
    "clashes": [
     "Lazy",
@@ -855,7 +860,8 @@
    "traits": [
     "Calm",
     "Quiet",
-    "Deceitful"
+    "Deceitful",
+    "Chaste"
    ],
    "clashes": [
     "Wrathful",
@@ -908,7 +914,8 @@
    "traits": [
     "Deceitful",
     "Craven",
-    "Greedy"
+    "Greedy",
+    "Humble"
    ],
    "clashes": [
     "Proud",
@@ -924,7 +931,9 @@
    "races": [],
    "traits": [
     "Greedy",
-    "Gregarious"
+    "Gregarious",
+    "Zealous",
+    "Lazy"
    ],
    "clashes": [
     "Temperate"
@@ -940,7 +949,8 @@
    "traits": [
     "Fickle",
     "Reckless",
-    "Lazy"
+    "Lazy",
+    "Temperate"
    ],
    "clashes": [
     "Stubborn"
@@ -1140,7 +1150,8 @@
    "traits": [
     "Greedy",
     "Cynical",
-    "Cruel"
+    "Cruel",
+    "Quiet"
    ],
    "clashes": [
     "Zealous",
@@ -1351,7 +1362,8 @@
    "traits": [
     "Cynical",
     "Calm",
-    "Lazy"
+    "Lazy",
+    "Honest"
    ],
    "clashes": [
     "Zealous"
@@ -1367,7 +1379,8 @@
    "traits": [
     "Cruel",
     "Wrathful",
-    "Cynical"
+    "Cynical",
+    "Honest"
    ],
    "clashes": [
     "Deceitful"
@@ -1398,7 +1411,8 @@
    "traits": [
     "Proud",
     "Greedy",
-    "Lazy"
+    "Lazy",
+    "Chaste"
    ],
    "clashes": [
     "Humble",
@@ -1432,7 +1446,8 @@
    "traits": [
     "Zealous",
     "Lustful",
-    "Reckless"
+    "Reckless",
+    "Stubborn"
    ],
    "clashes": [
     "Cynical"
@@ -1653,8 +1668,8 @@
    "traits": [
     "Deceitful",
     "Cruel",
-    "Cynical",
-    "Patient"
+    "Patient",
+    "Temperate"
    ],
    "clashes": [
     "Honest",
@@ -1670,7 +1685,8 @@
    "races": [],
    "traits": [
     "Lustful",
-    "Humble"
+    "Humble",
+    "Diligent"
    ],
    "clashes": [
     "Craven",
@@ -1687,7 +1703,8 @@
    "traits": [
     "Diligent",
     "Calm",
-    "Greedy"
+    "Greedy",
+    "Fickle"
    ],
    "clashes": [
     "Zealous"
@@ -1735,7 +1752,8 @@
    "races": [],
    "traits": [
     "Quiet",
-    "Deceitful"
+    "Deceitful",
+    "Fickle"
    ],
    "clashes": [
     "Gregarious",
@@ -1803,7 +1821,8 @@
    "races": [],
    "traits": [
     "Craven",
-    "Cynical"
+    "Cynical",
+    "Humble"
    ],
    "clashes": [
     "Calm",
@@ -1839,7 +1858,8 @@
    "traits": [
     "Zealous",
     "Stubborn",
-    "Quiet"
+    "Quiet",
+    "Patient"
    ],
    "clashes": [
     "Fickle",
@@ -1872,7 +1892,8 @@
    "traits": [
     "Patient",
     "Diligent",
-    "Calm"
+    "Calm",
+    "Stubborn"
    ],
    "clashes": [
     "Reckless",
@@ -1956,7 +1977,8 @@
    "races": [],
    "traits": [
     "Craven",
-    "Cynical"
+    "Cynical",
+    "Temperate"
    ],
    "clashes": [
     "Gregarious"
@@ -1989,7 +2011,9 @@
    "races": [],
    "traits": [
     "Diligent",
-    "Stubborn"
+    "Stubborn",
+    "Proud",
+    "Patient"
    ],
    "clashes": [
     "Lazy",
@@ -2041,7 +2065,8 @@
    "traits": [
     "Proud",
     "Cruel",
-    "Gregarious"
+    "Gregarious",
+    "Lazy"
    ],
    "clashes": [
     "Humble",
@@ -2090,7 +2115,7 @@
     "Brave",
     "Humble",
     "Kind",
-    "Temperate"
+    "Lazy"
    ],
    "clashes": [
     "Reckless",
@@ -2124,7 +2149,8 @@
    "traits": [
     "Deceitful",
     "Greedy",
-    "Reckless"
+    "Reckless",
+    "Brave"
    ],
    "clashes": [
     "Cruel"
@@ -2155,7 +2181,8 @@
    "traits": [
     "Cynical",
     "Cruel",
-    "Calm"
+    "Calm",
+    "Diligent"
    ],
    "clashes": [
     "Kind",
@@ -2221,7 +2248,8 @@
    "traits": [
     "Deceitful",
     "Patient",
-    "Cynical"
+    "Cynical",
+    "Diligent"
    ],
    "clashes": [
     "Honest",
@@ -2237,7 +2265,9 @@
    "races": [],
    "traits": [
     "Lustful",
-    "Deceitful"
+    "Deceitful",
+    "Craven",
+    "Quiet"
    ],
    "clashes": [
     "Chaste"
@@ -2419,7 +2449,8 @@
    "traits": [
     "Kind",
     "Brave",
-    "Cynical"
+    "Cynical",
+    "Deceitful"
    ],
    "clashes": [
     "Cruel"
@@ -2485,7 +2516,8 @@
    "races": [],
    "traits": [
     "Deceitful",
-    "Patient"
+    "Patient",
+    "Craven"
    ],
    "clashes": [
     "Wrathful",
@@ -2537,7 +2569,8 @@
    "traits": [
     "Kind",
     "Diligent",
-    "Gregarious"
+    "Gregarious",
+    "Stubborn"
    ],
    "clashes": [
     "Cruel",
@@ -2691,7 +2724,7 @@
    "races": [],
    "traits": [
     "Deceitful",
-    "Gregarious",
+    "Fickle",
     "Cruel",
     "Craven"
    ],
@@ -2709,8 +2742,8 @@
    "traits": [
     "Wrathful",
     "Stubborn",
-    "Cruel",
-    "Patient"
+    "Patient",
+    "Quiet"
    ],
    "clashes": [
     "Kind",
