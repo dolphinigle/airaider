@@ -2,7 +2,7 @@
 
 **The one place for how a game begins** (D-1103 point 2898): the scenario, the difficulty, character creation (the avatar), the companions, the home on the map, the name and the flag. It replaces the Scenarios and Avatar page (in git before 2026-12-27: `docs/design/scenarios-avatar.artifact.html`) and the notes that were spread over future-todo, the blueprint and other pages; they point here. The numbered points are D-1103's, with the designer's exact words; the older decisions stay as records.
 
-**Status: the system is ACCEPTED (2026-12-27, point 2925), every part of it.** Only one scenario for now. **Its screens and the opening story are accepted too** (2954): "The concept art" below. **The points, with every price, and the clickable interface: https://claude.ai/artifact/KFYd1jCCZnsdijm5xHRWz2** (E-0693 `points/`; it takes the prices from `page/roll.js`). The older page of the whole start (E-0693 `page/`) can no longer be opened.
+**Status: the system is ACCEPTED (2026-12-27, point 2925), every part of it.** Only one scenario for now. **Its screens and the opening story are accepted too** (2954): "The concept art" below. **The prices were reworked and accepted on 2026-12-29 (3750, 3751).** **The points, with every price, and the clickable interface: https://claude.ai/artifact/KFYd1jCCZnsdijm5xHRWz2** (E-0693 `points/`; it takes the prices from `page/roll.js`). The older page of the whole start (E-0693 `page/`) can no longer be opened.
 
 ## The start, in order
 
@@ -29,7 +29,7 @@ Everything is filled in when it opens; one click begins (2925).
 - **One starter is the player's own merc** (D-0167, D-0969), first in the roster. A merc under the same rules as any other, no stats of its own.
 - **Two ways to make it, one or the other** (904, 2902). **Roll:** free re-rolls of the whole merc, as in RimWorld. **Create from scratch:** a budget to spend. "you cannot roll then edit". Either way the name and the looks are free (904; Claude's reading: also after a roll, since they change no stats).
 - **The budget** (907, 2920): exactly **40** points at the start; **100 is the target,** reached with the goals; **193** with every goal ([goals.md](goals.md); it was to be about 160, 2923, 2992), **299** with every achievement too (3723, 3741); one pool.
-  - **Even at the start a 5★ skill must be possible, with the rest bad** (2914): it costs 36 of the 40. Prices must follow a pattern, and a body or mood trait costs in proportion to what it does (2914). The prices are the designer's (907 to 909 as reworked in 2914, 2917, 2918, 2919); only the character traits' 5 is carried over:
+  - **Even at the start a 5★ skill must be possible, with the rest bad** (2914): it costs 36 of the 40. Prices must follow a pattern, and a body or mood trait costs in proportion to what it does (2914). The prices are the designer's (907 to 909 as reworked in 2914, 2917, 2918, 2919, 3750, 3751); only the character traits' 5 is carried over:
 
   | | Price |
   |---|---|
