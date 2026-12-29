@@ -5,7 +5,7 @@
 ## 1. In short
 
 - **Model:** Gemini 3.8 Flash TTS, `gemini-3.8-flash-tts`. Not OpenAI, not Gemini 3.1 (section 2).
-- **Three texts make a clip:** the **description** of the voice (once a person), the **words**, the **direction** (often none).
+- **Three texts make a clip:** the **description** of the voice (once a person), the **words**, the **direction** (at least the word of its kind).
 - **The personality goes into the description, the feeling into the words, and the direction stays as short as it can be.**
 - **50 clips a set, 25 kinds of noise, 383 sets:** about $8 for everything until 31 December 2026, twice that after.
 - **Always through Batch.** One set first, heard by the designer, then many.
@@ -134,13 +134,14 @@ All 383 stand in [archetypes.md](archetypes.md), "Voice, him / her": **the final
 
 | Line | Direction |
 |---|---|
-| The words say it all: "Shut the door.", "How thoughtful." | **none** |
+| The words say it all: "Boring.", "Much obliged!" | **the word of its kind** (point 3868), added by code: *annoyed*, *thankful*, *pleased*, *worried*, *asking*, *thinking*, *agreeing*, *refusing*, *greeting*, *given a job*, *setting off* (the whole list: E-0751 `oneword.py`) |
 | A feeling the words leave open: "Fine.", "What?!" | one to four words: *grudging*, *shocked*, *touched, hiding it* |
 | A bare noise or a sigh | what it is: *thinking*, *a weary sigh*, *laughing* |
 | Attack, Attacking | *attacking an enemy* |
 | Hurt | *hit by an enemy* |
 | Knocked out | *struck down by an enemy* |
 
+- **Never bare** (point 3868): Gemini does not know that a line is an annoyed one unless it is told.
 - **As few words as possible** (point 3834). Google's guide: "most requests need no style instruction at all", and extra words make the voice drift; a long scream with a long direction came out as another person.
 - **A noise needs to know what is happening** (point 3833), and no more. Never "a cry of effort", never "short, sharp".
 - **One way of speaking for the whole line.** Laughing all through it works; "the end breaks up into sobs" is not played.
@@ -204,7 +205,7 @@ POST models/gemini-3.8-flash-tts:batchGenerateContent     (one request a clip)
    {"prebuiltVoiceConfig": {"voiceName": "voice_..."}}}}}
 ```
 
-Leave `speechMetadata` out where there is no direction. Whole code: E-0747 [`gem.py`](../../experiments/E-0747-gemini-voices-against-openai-s-and-how-far-they-can-be-pushe/gem.py), E-0749 [`gbatch.py`](../../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/gbatch.py), [`sets.py`](../../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/sets.py). Google's guide: https://ai.google.dev/gemini-api/docs/speech-generation
+Whole code: E-0747 [`gem.py`](../../experiments/E-0747-gemini-voices-against-openai-s-and-how-far-they-can-be-pushe/gem.py), E-0749 [`gbatch.py`](../../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/gbatch.py), [`sets.py`](../../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/sets.py). Google's guide: https://ai.google.dev/gemini-api/docs/speech-generation
 
 ## 10. Still open
 

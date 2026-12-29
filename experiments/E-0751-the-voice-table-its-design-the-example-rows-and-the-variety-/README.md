@@ -54,6 +54,8 @@ Google's library of 2,150 ready voices (`library.py`) shows the words Google use
 
 **Four full sets** (point 3867): `full.txt` (paper tiger him, smug tease her, thrall Fearful her) and the Cheerful survivor, him, from `table.txt`; `full.py voices | send | get`; 200 of 200 clips, $0.030 and one new voice ($0.015), a tab each, first on the page. Long ones: the survivor's sigh (4.5 s), the tease's laugh (3.9 s). Waits for the designer's ear.
 
+**Never bare** (point 3868): `oneword.py` records the bare lines of the four sets again with the word of their kind; 108 clips, and the two long ones asked for again (the tease's laugh, the survivor's sigh); the four tabs play the new ones ("ok redo all four with this").
+
 ## Next
 
 The designer looks over the voices -> copied into archetypes.md (`python3 voices.py write`); hear a few; then the texts.
