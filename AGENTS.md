@@ -2,7 +2,7 @@
 
 Shared working rules for coding agents in this repo. `CLAUDE.md` points here so Claude Code follows the same rules. **New here? Read `docs/NOW.md`, `docs/vision.md`, and `docs/README.md`.**
 
-> **v6 is the production game.** Write v6 from scratch for the Steam release, starting with the mid-game vertical slice. The prototype shortcuts below apply to v5 work. See the [v6 architecture decision](docs/decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md).
+> **v6 is the production game.** Write v6 from scratch for the Steam release, system by system, with no vertical slice (D-1103 point 3842): [how v6 is built](docs/design/v6-build.md). The prototype shortcuts below apply to v5 work. See the [v6 architecture decision](docs/decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md).
 
 > **v6 soundtrack work:** [music authoring and playback guide](v6/tools/music/README.md) (catalog, licensing, mastering, adding terrain or named-site music, export check).
 

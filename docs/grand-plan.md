@@ -18,7 +18,7 @@
 |---|---|---|---|
 | 1 | **Prototype v4** (now) | Play, rule, tune. v4 stays the testbed for every rule decided in phase 2. | The designer's fun verdict on v4's core (hand-played fights, checks, the week loop, squad building). |
 | 2 | **Design refinement** | Close the decision backlog below, in order. Prototype a rule in v4 whenever play can answer it faster than talk. | Every system in design/ is ruled; every number is tagged *frozen* or *tune in production*; every open item has an owner (the readiness checklist, below). |
-| 3 | **Pre-production** | Pick the production stack, settle the art direction and the real name, and build a vertical slice: one week loop at final quality, with the AI server stub. | The slice plays end to end on the production stack; art direction approved; name trademark-checked. |
+| 3 | **Pre-production** | Pick the production stack, settle the art direction and the real name, and plan the build ([design/v6-build.md](design/v6-build.md)). No vertical slice (D-1103 point 3842). | The plan is approved; art direction approved; name trademark-checked. |
 | 4 | **Production to Early Access** | Content to the EA scope, the AI server and token store, Steam setup, outside playtests, the Coming Soon page, a demo for Next Fest. | The EA build passes outside playtests and Steam's build review; the store page has had wishlists for months. |
 | 5 | **Early Access** | Launch, patch, add content on a public rhythm, keep saves working. | The 1.0 scope is met. |
 | 6 | **1.0** | Leave Early Access. | |
