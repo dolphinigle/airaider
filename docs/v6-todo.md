@@ -12,7 +12,6 @@ Left:
 
 | | What | Where it stands |
 |---|---|---|
-| A7 | **The Achievement page:** the 106 epithets, each "have a mercenary or thrall with this epithet", 1 creation point each | mock first, then painted (pt 3723) |
 | A3 | **The key art:** the one big picture of the game | last of all |
 | A4 | **The game's logo:** Fort Misfits | last of all |
 | A5 | **The Steam page's pictures,** made from the key art | last of all |
@@ -26,7 +25,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | | What | How many | Where it stands |
 |---|---|---|---|
 | B1 | **Sprites of the mercs and thralls** | mercs and fighting thralls drawn; about 1,360 sheets of working thralls left | in work ([E-0710](../experiments/E-0710-the-cast-mended-varied-work-pictures-fewer-bells-the-missing/README.md)) |
-| B6 | **Newspaper pictures:** adverts, small news, large pictures for quiet weeks, each with its line of text | about 10 adverts for now, more when needed (pt 3720) | drawn; waits for the designer ([E-0735](../experiments/E-0735-newspaper-adverts-for-v6-the-first-ten/README.md)) |
+| B6 | **Newspaper pictures:** adverts, small news, large pictures for quiet weeks, each with its line of text | about 20 adverts and 10 news for now (pt 3727) | three samples wait for the designer ([E-0735](../experiments/E-0735-newspaper-adverts-for-v6-the-first-ten/README.md)) |
 | B7 | **Decorations for the fort,** in the fort's own style | 48 or more | to do (FT-145) |
 | B25 | **A second picture for every event,** so a man and a woman lead in turn; after it one with men only | 6,081, then about 5,000 | the first in work, the second paused (pt 3693, [E-0553](../experiments/E-0553-the-event-list-from-scratch-4-000-events-dealt-by-place-tone/README.md)) |
 | B26 | **The open rooms in other seasons:** Farm, Pasture, Garden and Captive Yard in all four, the other rooms with a large open back in winter | about 80 (*Claude's count* from `rooms.json`) | the designer arranges it: none drawn (pts 2253, 2258, 3724; [place-art.md](design/place-art.md)) |
@@ -70,6 +69,8 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | C23 | **Small questions to settle when they are built:** which drawing the page of a unit with several skills gets, leans for the Contracts Office, whether body type is a trait with an effect | FT-127, FT-020, FT-008 |
 
 ### To build
+
+**Every rule of C9 and C24 in one list:** [v6 rules to check](https://claude.ai/artifact/1JX3CyAxH4KSPqvpXU3KhN), waiting for the designer; after their yes it goes into the implementor's notes (pt 3724, E-0736).
 
 The game itself, from the accepted screens and rules. The designer's notes that no screen shows:
 

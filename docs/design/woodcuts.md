@@ -13,7 +13,7 @@ Read this before asking for, drawing or placing any woodcut in v6. It names the 
 | **Vivid Woodcut, sepia** | Plain decoration: empty space on a sheet, a quiet week, the end of a short list; separators on a report (the end of the week) | The same drawing in one light brown ink | Drawn when a screen needs one |
 | **Background Woodcut** | Faint, behind the facts, on a few pages only: a unit's page, a building's page | The merc card's fine airy line drawing with long curving plants | Units: [art-on-paper.md](art-on-paper.md). **Buildings: done, all 53 (point 3688)** |
 | **Wood Carving** | The narrow strip beside a picture or at a row's left end | Cream ornament cut from a coloured ground: [wood-carvings.md](wood-carvings.md) | Nothing: 53 buildings, mercs, thralls, captives and relics are done |
-| **Newspaper Engraving** | The newspaper only | Thin even pen lines, a full scene in a frame | The first ten adverts: E-0735, FT-147 |
+| **Newspaper Engraving** | The newspaper only | Thin even pen lines, a full scene in a frame | 20 adverts and 10 news: E-0735, FT-147 |
 
 **Choosing, in order:** Is it the newspaper? Engraving. Does it stand behind words and numbers? Background Woodcut, and only on the pages named above; everywhere else the paper behind facts is clean. Does it separate or show something the player reads? Vivid, colour. Does it only fill a gap? Vivid, sepia. Does it stand beside a picture as a narrow strip? Wood Carving.
 
@@ -109,7 +109,7 @@ An animal with the thing of the unit's skill, in the unit's three colours, plant
 **Only in the newspaper** ("that style you used is exclusively for newspaper"). ![Newspaper Engraving](../img/concept-art/paper/style-newspaper-engraving.jpg)
 
 - **Lines** thin and even, drawn with a pen; **shade** by fine parallel lines over every surface, the sky too; one dark brown; a full scene in a thin frame.
-- **About ten adverts for now, more when they are needed** (point 3720; 200, 100 and 50 were asked for in point 2896). The table, the prompt, the drawing and the ink: [E-0735](../../experiments/E-0735-newspaper-adverts-for-v6-the-first-ten/README.md); a new one is one line in its `adverts.txt`. An advert stands free on the paper; small news and the large picture fill their frame. The game prints the words.
+- **About 20 adverts and 10 small news for now, more when they are needed** (point 3727). They are drawn far simpler than the sample above, nine to a sheet, and only fill spare space at the right: **the News column holds the small events only, in full colour.** The table, the prompt, the drawing and the ink: [E-0735](../../experiments/E-0735-newspaper-adverts-for-v6-the-first-ten/README.md); a new one is one line in its `adverts.txt`. The game prints the words.
 
 ## 5. Wood Carving
 

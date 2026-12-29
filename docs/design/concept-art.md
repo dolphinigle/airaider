@@ -282,6 +282,18 @@ Accepted (point 3090; E-0701). The words, the order and the rules are in [goals.
 - **Every goal has its own drawing** (point 3088), in one hand with the page: `goals/<id>-<name>.webp`, on white, to be multiplied onto the paper. The round seals show the subject's icon, so two goals of one subject look the same there (point 3093).
 - *In the pictures only:* which goals are on the list and how far each is.
 
+### The achievements (1): notes for the v6 implementor
+
+![The Achievement page](../img/concept-art/screens/goals-6-achievements.jpg)
+
+Accepted (point 3730; E-0736). The painting is the Quests group; the other four look the same and follow the [clickable mock](https://claude.ai/artifact/BGEdRiHbyHk6NBVmmNsNS7) (code in E-0736 `mock/`). The list and its rules: [epithets.md](epithets.md).
+
+- **The second tab of the Goals menu, hidden until the first achievement is earned** (points 3723, 3729); from then on it is there in every later game.
+- **One line says what they all are,** "Have a mercenary or a thrall earn the epithet"; the 1 point stands on each card, as a star with a 1 (point 3728).
+- *Claude's, in the accepted mock:* five groups with their counts (Quests 16, Skills 28, Against their nature 18, Backgrounds 38, Life at the fort 6), 18 cards a page with arrows, no scrolling. Not earned: a grey icon, the name and the deed. Earned: the picture of that epithet's own event, a gold star. A press opens it large, with who earned it first, in which company and when.
+- **An epithet is checked only when the week ends** (point 3731), so the achievement counts from then.
+- *In the picture only:* what is earned.
+
 ### The fort screen (6)
 
 **The top bar is the paper one of every screen ("The top bar", below); everything else stays see-through over the painted fort (point 2722):** "make the TOP BAR paper. the rest should remain as before". Accepted (point 2723: "look good."). The pictures are the ones before with only the bar changed (E-0677 `mock/bar.cjs`).
