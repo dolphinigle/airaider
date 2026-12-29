@@ -2,6 +2,8 @@
 import json, os, shutil, sys, tabs, epic, table as A, fx, effects5 as F, list_check as LC; from PIL import Image
 OUT='/mnt/work/airaider/assets/v6/decorations/'; ROOM={'Smithing':['Smithy','Armory'],'Cooking':['Kitchen','Mess Hall'],'Lore':['Library','Scriptorium'],'Nature':['Garden','Farm']}
 W,H=420,505; WALL=250
+# a beam of light: from x, y (share of the picture), angle in degrees (0 = right, -90 = up), length (share of the picture's height), width at the lens and at the end (shares of the length)
+BEAM={'spotlight':{'x':.6,'y':.232,'angle':-20,'length':1.2,'from':.19,'to':.6,'color':'#fff0c0'}}
 def size(w,h,mw,mh): k=min(mw/w,mh/h); return [round(w*k),round(h*k)]
 def foot(im):   # the middle of what touches the ground, share of the width
     a=im.getchannel('A').crop((0,round(im.height*.96),im.width,im.height)).point(lambda v:255 if v>90 else 0).getbbox(); return round((a[0]+a[2])/2/im.width,3) if a else .5
@@ -20,7 +22,14 @@ def main():
     for l in sk:
         s=l[0]; k,v=next((k,v) for k,v in epic.L.items() if v[0]==s) if s!='Lore' else ('globe',(s,'','Star globe','')); i=A.slug(v[2]); im=Image.open(f'raw/all/{i}.webp'); slim=im.width*H/im.height<=275
         eff=F.one(k,P7['t-'+k]) if k!='globe' else F.one('globe',[{**q,'name':'ball'} for q in P['star-globe']]); add(i,v[2],'achievement','Master of a skill: '+s,(epic.L[k][3] if k!='globe' else 'A globe of dark blue glass with golden stars shining inside it.').replace("'",'’'),slim,False,eff,[],rooms[s])
-    assert len(o)==157,len(o); extra=[f for f in os.listdir(OUT) if f.endswith('.webp') and f[:-5] not in o]; assert not extra,extra
+    LY=json.load(open('layers.json')); lay=[]
+    for i,m in LY.items():   # the moving part is a drawing of its own
+        o[i]['motion']=[m]
+        for k in('part','still','front'):
+            if k in m: shutil.copy(f'raw/all/{m[k]}.webp',f'{OUT}{m[k]}.webp'); lay.append(m[k])
+    b=BEAM['spotlight']; o['spotlight']['beam']=b
+    assert len(o)==157,len(o); extra=[f for f in os.listdir(OUT) if f.endswith('.webp') and f[:-5] not in o and f[:-5] not in lay]
+    for f in extra: print('gone from the list, removed',f); os.remove(OUT+f)
     open(OUT+'decorations.json','w').write('{\n'+',\n'.join(json.dumps(k)+': '+json.dumps(v,ensure_ascii=False,separators=(',',':')) for k,v in o.items())+'\n}\n')
     import collections; print(len(o),collections.Counter((d['from']['kind'],d['copies']) for d in o.values()),'wall',sum('wall' in d['places'] for d in o.values()),'moving part',sum(bool(d['motion']) for d in o.values()),'no effect',[k for k,d in o.items() if not d['effects']],round(sum(os.path.getsize(f'{OUT}{k}.webp') for k in o)/1e6,1),'MB')
 if __name__=='__main__': main()

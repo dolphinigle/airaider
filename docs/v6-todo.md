@@ -12,10 +12,10 @@ Left:
 
 | | What | Where it stands |
 |---|---|---|
-| A8 | **The Goods page:** a page of its own for all goods | to conceptualize, next after the rules (pt 3747); there are the goods bar, the list that opens from it and a good's popup |
-| A3 | **The key art:** the one big picture of the game | last of all |
-| A4 | **The game's logo:** Fort Misfits | last of all |
-| A5 | **The Steam page's pictures,** made from the key art | last of all |
+| A8 | **The Goods page:** a page of its own for all goods | three layouts wait for the designer (E-0742; pt 3747): https://claude.ai/artifact/CpbumEhtNkUQdZ7mR8VxAD; there are the goods bar, the list that opens from it and a good's popup |
+| A3 | **The key art:** the one big picture of the game | once the game is playable (pt 3792) |
+| A4 | **The game's logo:** Fort Misfits | once the game is playable (pt 3792) |
+| A5 | **The Steam page's pictures,** made from the key art | once the game is playable (pt 3792) |
 
 Not drawn, and nothing to draw: they follow an accepted screen (*Claude's reading*): "skip battle" (C11), the warning before building (C9), the switch for sharing art (C8), changing the flag later (the picker of the new company), the credits for music and fonts (a general dialog). A bedroom (C5) gets a picture once it is designed.
 
@@ -34,7 +34,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 |---|---|---|---|
 | B17 | **What a merc says at each curio** | every curio, by personality | parked: one line a personality serves for now (point 2881, E-0689) |
 | B22 | **Background stories for the game without AI:** a unit's bio, written beforehand | a huge number, to settle | to do (FT-172) |
-| B23 | **A name for every pair of archetypes,** for the game without AI ("Stoic himbo") | up to 13,490 | to do (FT-173) |
+| B23 | **A name for every pair of archetypes,** for the game without AI ("Stoic himbo") | up to 26,980, since A × B is not B × A (pt 3793) | written, waits for the designer (FT-173, E-0743) |
 
 ### Sounds
 
@@ -83,7 +83,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C40 | **Loading the pictures: is a loading screen needed or not?** The game has a huge set of pictures (tens of thousands, many GB), but only a few are on the screen at a time, and all will be WebP, so the files are small (pt 3789) | the implementor finds out by measuring. *Claude's:* WebP is small on the disk only: opened, a room of 1774 × 887 takes about 6 MB of memory, and opening it takes time, so measure that. Load only what the open screen shows, fetch the likely next ones in the background (the next room, the squad's sprites, the week's paper), let go of the rest; a loading screen only where that still makes the player wait |
 | C22 | **The right icon for every workplace,** on every screen; the concept pictures often show a wrong one | concept-art.md "For every screen" (pt 3703) |
 | C21 | **The land round the fort in Godot:** the finished pictures (assets `v6/land`) moving in depth, running water, snow, rain, sandstorm, blizzard and falling ash, lights in the cities at night, ships and birds; and the Gate view for the squad's return | [land-and-sky.md](design/land-and-sky.md) (pts 3086, 3406); every step in E-0700's [HOWTO.md](../experiments/E-0700-the-land-round-the-fort-for-v6-ground-background-and-weather/HOWTO.md) |
-| C41 | **Decorations in the fort:** 157, won by goals and achievements; a slot in every room and in front of every wall between two rooms (the wall turns plain), unlimited copies of some, a moving effect on each | drawn, with their data in the assets repo `v6/decorations`; everything to know: [decorations.md](design/decorations.md) (pts 3785, 3790) |
+| C41 | **Decorations in the fort:** 157, won by goals and achievements; a slot in every room and in front of every wall between two rooms (the wall turns plain), unlimited copies of some, flipped left/right by the player, a moving effect on each | drawn, with their data in the assets repo `v6/decorations`; everything to know: [decorations.md](design/decorations.md) (pts 3785, 3790) |
 
 ### To release
 
