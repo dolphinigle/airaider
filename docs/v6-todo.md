@@ -36,7 +36,7 @@ Left:
 | B17 | **What a merc says at each curio** | every curio, by personality | parked: one line a personality serves for now (point 2881, E-0689) |
 | B22 | **Background stories for the game without AI:** a unit's bio, written beforehand | a huge number, to settle | to do (FT-172) |
 | B23 | **A name for every pair of archetypes,** for the game without AI ("Stoic himbo") | up to 13,490 | to do (FT-173) |
-| B24 | **What a faction's envoy says at the quest's start:** he speaks to the squad himself, so shorter than the quest's text | 6,300, one a quest text | a pilot of nine waits for the designer (E-0725 `lines.json`, FT-174, pt 3701) |
+| B24 | **What a faction's envoy says at the quest's start:** he speaks to the squad himself, so shorter than the quest's text | 6,300, one a quest text, and 8,505 merc replies | a pilot of nine waits for the designer (E-0725 `lines.json`, FT-174, pt 3701) |
 
 ### Sounds
 
