@@ -14,6 +14,7 @@ for v in D:
 json.dump(D, open(P + 'lines.json', 'w'), ensure_ascii=False, indent=0)
 def pic(a, b, w):
     if not os.path.exists(P + 'img/' + b): i = Image.open(a); i.resize((w, round(i.height * w / i.width)), Image.LANCZOS).save(P + 'img/' + b, quality=84)
+for k in ('box', 'bubble'): Image.open(H + f'/raw/pics/embassy-{k}.png').convert('RGB').save(P + f'img/screen-{k}.webp', quality=92)
 for v in e.o.V:
     pic(R + '/docs/img/concept-art/factions/home-' + e.o.NAME[v].lower().replace(' ', '-') + '.jpg', f'home-{v}.webp', 1400)
     for k in ('man', 'woman'): pic(f'/mnt/work/airaider/assets/v6/envoys/{v}-{k}1.webp', f'{v}-{k[0]}.webp', 640)
