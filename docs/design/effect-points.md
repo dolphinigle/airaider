@@ -14,9 +14,9 @@ One cheap look by Haiku at every picture that needs it, once, so that the game k
 
 | Set | How many | What is asked | State |
 |---|---|---|---|
-| **Sprites of mercs and thralls** | 6,212 sheets of 14 pictures | height; body points (head, mouth, neck, chest, hands, belt, ground, crown, shoulders, feet); held things (grip, tip, where the blow swings, where it glows); its own effect sources; what hangs and swings (hair, cape, tail); what stands still beside the person; **how far the second picture of a pair moves so nobody jumps** (work, wind-up and attack; FT-171) | **pause asked for by the designer (29 December) until this list is ruled on;** 130 sheets read, and 922 in the earlier test ([E-0737](../../experiments/E-0737-the-sprite-pass-every-v6-sprite-sheet-cut-out-measured-and-i/README.md)); its pilot of 20 is accepted |
+| **Sprites of mercs and thralls** | 6,212 sheets of 14 pictures | height; body points (head, mouth, neck, chest, hands, belt, ground, crown, shoulders, feet); held things (grip, tip, where the blow swings, where it glows); its own effect sources; what hangs and swings (hair, cape, tail); what stands still beside the person; **how far the second picture of a pair moves so nobody jumps** (work, wind-up and attack; FT-171) | **accepted and running (29 December, point 3787)**: columns by folder 4 (E-0738 `columns.py`), read by folder 1 (`final.py`); its first 130 sheets, and 922 in the earlier test, are read again ([E-0737](../../experiments/E-0737-the-sprite-pass-every-v6-sprite-sheet-cut-out-measured-and-i/README.md)); its pilot of 20 is accepted |
 | **Enemy sprites** | 4,608 sheets | as the mercs, for their own layout; the only pair is wind-up and attack | next in E-0737 |
-| **Envoy sprites** | 153 pictures | as the mercs; the pair is the two of giving the job | in no pass yet |
+| **Envoy sprites** | 72 sheets of 14 pictures | as the mercs; the pair is the two of giving the job | in no pass yet |
 | **Quest curios** | 4,680, before and after | effect sources; where each skill touches it; the ground for its shadow | **done** (E-0676 `points.json`); the "breath" and "glint" above to be checked |
 | **Quest rooms** | 4,320 | effect sources; lamps and fires that light the room; shafts of light; water; where the sky or the outside shows, so weather falls there and nowhere else; plants, cloth and chains that sway; what can crumble or drip overhead | to do |
 | **Fort rooms, tiers 1 to 4** | 404 and 34 front pieces | the same as quest rooms; also the fire, forge, still or trough that works only while somebody works there | to do; the places for people and the decoration are known (`rooms.json`) |
@@ -32,6 +32,11 @@ One cheap look by Haiku at every picture that needs it, once, so that the game k
 **No pass:** splashes of units and enemies, event and newspaper pictures, goals, woodcuts, icons, relics, chests, the pictures of a tier's rise, paper drawings. They are printed or painted things, or the game lays its glow round the whole outline by code. The covers of unknown recruits have their own motions ([concept-art.md](concept-art.md) FT-117).
 
 **Later, when drawn:** rooms of tiers 5 and 6 (v6-todo C1), the nine men whose splash is drawn again.
+
+**Everything but the sprites, on one page for the designer (point 3787; Claude's draft, waiting):** [What else needs effects](https://claude.ai/artifact/WgrYCm2c75AzUqHUaoV1A7) (source `effect-points-page/needs/`).
+
+- *New table columns first, filled from the concepts, then the look:* quest rooms (31% of 4,320 concepts name something that moves), fort rooms (always on, or only while somebody works), curios (before, after, what each skill sets off; this also cleans the marks, which have "breath" on 4,820 effects and "glint" on 1,315 over 9,360 pictures). Envoys (72 sheets of 14 pictures): the mercs' columns. Decorations have theirs (what moves).
+- *Only a table, no picture to mark:* 22 battle items, the states in a fight, the 12 quest mods, footsteps by the room's ground, weather, building and digging, moments on the screen. One table, then a moving demo, as with the weapons.
 
 ## Added to the sprites (point 3758)
 
