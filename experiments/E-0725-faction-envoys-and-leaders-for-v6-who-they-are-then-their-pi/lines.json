@@ -1,0 +1,79 @@
+{
+ "the-snowed-in-inn": {
+  "jarldom": "Good, you came. Zombies took our inn. Our people sleep in the snow until they’re gone.",
+  "kingdom": "You honour us by coming. The dead are weak to spirit. The Baroness wishes you a safe return.",
+  "empire": "How kind of you to accept. The bath is, perhaps, a little full of zombies.",
+  "isles": "Ahoy, I knew ye’d come! Me crew be down in the cellar. Bring ’em all back to me, aye?",
+  "tribes": "You came. Good. Zombies do not feel frost. Use spirit. We get the sleds after.",
+  "bazaar": "A deal, then. You clear the inn, the guards go back to their beer, and business is good again.",
+  "woods": "You came, and we thank you. The dead wait inside. / Be gentle. We knew them before they had died.",
+  "throne": "Ah. The help. There are dead people in our inn. Remove them.",
+  "horde": "Ha! Knew you’d take it! Only inn what serves orcs, that. Smash them zombies, and we drink together!"
+ },
+ "the-cathedral-spires": {
+  "jarldom": "We brought back what our grandfathers stole. The gargoyles don’t care. Bring something heavy.",
+  "kingdom": "The Queen’s birthday is near, and no bell will ring. We are grateful to have you with us.",
+  "empire": "You are very kind to come. Our glassmakers have been under the altar for some time now.",
+  "isles": "Ye made it! The bride be stuck up there with the gargoyles. Hurry, the food’s gettin’ cold!",
+  "tribes": "The priest was good to us. Our warrior must lie in peace. Break the stones.",
+  "bazaar": "No tricks this time, my friends. People sleep by that wall. Break every one of them for me.",
+  "woods": "She will say she is fine. She is not. Climb with care. / The stones are awake, and our archer’s up there.",
+  "throne": "Gargoyles. How tiresome. See to it.",
+  "horde": "Warchief wants that bell! Stone beasts say no. You lot say yes, with hammers!",
+  "_text": {
+   "jarldom": 0,
+   "kingdom": 0,
+   "empire": 0,
+   "isles": 0,
+   "tribes": 1,
+   "bazaar": 1,
+   "woods": 1,
+   "throne": 0,
+   "horde": 0
+  }
+ },
+ "the-empty-village": {
+  "jarldom": "Nice beds in there. Don’t lie down. Look under them first, then swing.",
+  "kingdom": "His Majesty still waits for his dinner, and for his hosts. The kingdom is glad of your help.",
+  "empire": "Thank you for coming. He has not touched his dinner, you know. He says he will wait for them.",
+  "isles": "If a butcher offers ye a pie in there, friends, don’t eat it! Mud, it be! Now go get ’em!",
+  "tribes": "The dogs still wait. Find their people. Use steel, not prayers.",
+  "bazaar": "My burglars went in for spoons, and now the fairies have them. Embarrassing. Let’s keep this between us.",
+  "woods": "They’ve asked us to cards, and we dare not say no. / Please win us this game with a sword and a bow.",
+  "throne": "Fairies. Out. That will be all.",
+  "horde": "Don’t play no games with ’em! I got no boots! Just hit ’em, and get my ox back!",
+  "_text": {
+   "jarldom": 1,
+   "kingdom": 1,
+   "empire": 1,
+   "isles": 1,
+   "tribes": 1,
+   "bazaar": 0,
+   "woods": 1,
+   "throne": 0,
+   "horde": 1
+  }
+ },
+ "the-old-museum": {
+  "jarldom": "Our wounded are still in there. They can’t run. You can. Go.",
+  "kingdom": "The Viscount is most grateful. Should you find his bust, he asks that you carry it with care.",
+  "empire": "So good of you to come. If you should see a sign about a goat, please do not read it.",
+  "isles": "Don’t laugh, friends! It be about a wet sock and a marble king. Me crew be still in there!",
+  "tribes": "That statue killed wolves when it was a man. It wants more. Break it.",
+  "bazaar": "My friends are too shy to go back in there. Break the statues, and they’ll find their courage again.",
+  "woods": "Our queen lies in glass there, for strangers to see. / Go, break the stone heroes, and she can go free.",
+  "throne": "A statue touched me. Remove them all.",
+  "horde": "That’s Warchief’s grandad in there, in a glass box! Nobody laughs at grandad! Go get him!",
+  "_text": {
+   "jarldom": 0,
+   "kingdom": 0,
+   "empire": 0,
+   "isles": 1,
+   "tribes": 0,
+   "bazaar": 1,
+   "woods": 0,
+   "throne": 0,
+   "horde": 0
+  }
+ }
+}

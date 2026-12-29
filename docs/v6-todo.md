@@ -36,7 +36,7 @@ Left:
 | B17 | **What a merc says at each curio** | every curio, by personality | parked: one line a personality serves for now (point 2881, E-0689) |
 | B22 | **Background stories for the game without AI:** a unit's bio, written beforehand | a huge number, to settle | to do (FT-172) |
 | B23 | **A name for every pair of archetypes,** for the game without AI ("Stoic himbo") | up to 13,490 | to do (FT-173) |
-| B24 | **What a faction's envoy says at the quest's start:** he speaks to the squad himself, so shorter than the quest's text | up to 6,300 | next: a pilot of nine (E-0725, FT-174, pt 3700) |
+| B24 | **What a faction's envoy says at the quest's start:** he speaks to the squad himself, so shorter than the quest's text | 6,300, one a quest text, and 8,505 merc replies | 36 envoy lines accepted; next, design the replies, then write both (E-0725 step 4, FT-174, pt 3712) |
 
 ### Sounds
 
@@ -68,6 +68,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C10 | **Words and numbers:** no decimals on the screen (9.2 bread reads 92), "command limit" for manpower, "treasure chest" for lootbox, ordinary words for fan slang such as "bara" | FT-052, FT-094, FT-081, FT-079 |
 | C11 | **Quests:** a faster and smarter success chance, a "skip battle" button, one music a quest, firearms and other shots | FT-157, FT-169, FT-111, FT-083 |
 | C12 | **Polish:** things move as they would by hand (the paper unfurls), building is animated, a build shows at once | FT-170, FT-057, FT-069 |
+| C22 | **The right icon for every workplace,** on every screen; the concept pictures often show a wrong one | concept-art.md "For every screen" (pt 3703) |
 | C21 | **The land round the fort in Godot:** the finished pictures (assets `v6/land`) moving in depth, running water, snow, rain, sandstorm, blizzard and falling ash; and the Gate view for the squad's return | [land-and-sky.md](design/land-and-sky.md); every step in E-0700's [HOWTO.md](../experiments/E-0700-the-land-round-the-fort-for-v6-ground-background-and-weather/HOWTO.md) |
 
 ### After Early Access

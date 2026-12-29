@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 1 | 0 | 121 | 10 | 8 | 43 | 183 |
+| 1 | 0 | 120 | 10 | 8 | 43 | 182 |
 
 ## Starting the game
 
@@ -24,9 +24,9 @@
 |---|---|---|---|---|---|
 | Done | Top bar | Date and next event, gold, Prestige, Morale, manpower, Terror, Control, captives, warnings, End Week | `screens/top-bar.jpg` | Accepted (pt 2715) | shell.tsx:270 |
 | Done | Menus | Icons down the left, the word slides out; locked ones with a padlock and why | `screens/fort-3-starter.jpg` |  | Hold.tsx:340 |
-| Done | Goods column | Every good in stock with the week's change and what runs short | `screens/fort-1-busy.jpg` |  | shell.tsx:403 |
+| Done | Goods bar | A row a building with the week's change; what is out or short always shows | `screens/fort-7-goods-bar.jpg`, `screens/fort-8-goods-bar-late.jpg` |  | shell.tsx:403 |
 | Done | Full goods list | All 122 goods by the building that makes them, on paper | `screens/fort-2-goods-expanded.jpg` | v5's Stock screen and goods table are in it | shell.tsx:499, Stock.tsx:68 |
-| Done | A good's popup | Its flavor text, the week as a sum, everything it does, what is not bought yet in grey | `good-guide/*.jpg` | Accepted (pt 3663, E-0731) | goodcard.tsx:71 |
+| Done | A good's popup | Its flavor text, the week as a sum, everything it does, what is not bought yet in grey | `good-guide/01-not-bought-yet.jpg` and 4 more | Accepted (pt 3663, E-0731) | goodcard.tsx:71 |
 | Done | Unit tray | Cards along the bottom, filters, one sort, one or two rows | `screens/fort-1-busy.jpg`, `screens/fort-4-one-row.jpg` |  | tray/Tray.tsx:161 |
 | Done | Dragging a unit | The person in the hand, swinging; the places that fit lit, the best one gold, a refusal with its reason; the landing | `drag-guide/01-fort.jpg` and 6 more | Accepted (pt 3286, E-0713); playable: https://claude.ai/artifact/EQ1r8Bji5pzbbfsJBkVULj | tray/drag.tsx:191 |
 | Needs none | Toasts | Small notes in the corner: gold, a good, an injury, a level, a rare find, an error |  | No concept art (pt 3284) | kit/toast.tsx:75 |
@@ -83,15 +83,14 @@
 | Needs none | Prestige in use | What holds Prestige, and undoing it |  | Undo is new in v6 (FT-130). No more concept art needed (pt 3308) | Building.tsx:311 |
 | Done | Control buildings | Control against Defiance | `screens/building-11-torture-chamber.jpg` |  | Building.tsx:505 |
 | Done | Handlers' Hall (Broker's Hall) | Captives in training, for sale or kept | `screens/building-6-obedience-classroom.jpg` | Requests move to the Contracts Office (FT-125) | Broker.tsx:52 |
-| Done | Training Pit | Lessons, Thrall or Merc | `screens/building-12-training-pit.jpg` |  | Training.tsx:353 |
-| Done | Training Hall | Mercs' lessons: trainee, trainer, skill, weeks | `screens/building-16-training-hall.jpg` |  | Training.tsx:369 |
+| Done | Training Pit | Who is learning now; a button to the teaching screen | `screens/building-12-training-pit.jpg` |  | Training.tsx:353 |
+| Done | Training Hall | The same for mercs | `screens/building-16-training-hall.jpg` |  | Training.tsx:369 |
 | Done | Teaching | Who learns what from whom: everybody with how far a lesson could take each skill, up to four lessons at once in two buildings | `teaching-guide/01-painted.jpg` and 8 more | Accepted (pt 3424, E-0721); the painting for the look, the playable mock for the rest: https://claude.ai/artifact/LA5hUK5ah2y5QAn9aBCT77 | Training.tsx:205 |
 | Done | The end of a lesson | A row in the week's report: every lesson, finished or still going | `screens/week-2-thrall-company.jpg` | Accepted (pt 3443, E-0721) | Training.tsx:341 |
 | Done | War Room | The mix of quests, Hunt for, Do not drop | `screens/building-14-war-room.jpg` |  | Building.tsx:196, 216 |
 | Done | Embassy | Wagons of gifts, nine factions' favour, one's steps; one screen with the factions | `screens/building-13-embassy.jpg`, `screens/building-13-embassy-faction.jpg`, `screens/building-13-embassy-upgrades.jpg` | On paper, one screen with the factions (pt 2715) | Embassy.tsx:123 |
 | Done | Warehouse | What spoils, the relic combinator | `screens/building-5-warehouse.jpg` |  | Building.tsx:428 |
 | Done | Woodcuts behind the buildings' sheets | Two drawings a building, faint behind the facts |  | All 53 done (pt 3688, E-0692), in the assets repo v6/building-woodcuts |  |
-| Done | Warehouse: lootboxes | The boxes waiting | `screens/building-5-warehouse-lootboxes.jpg`, `lootbox/warehouse-list.jpg` | Replaced by Fortune (point 2956) |  |
 | Done | Arsenal | The 22 battle items, unlocked or locked, who can carry each, what it takes and does | `screens/building-19-arsenal.jpg` | Read only; unlocking is on the Upgrades tab. Accepted (pt 2993, E-0697) | Building.tsx:450 |
 | Needs none | Inn and Captive Market | Whom the notices look for: a skill, a race, a gender |  | One picture for both (pt 2567). No more concept art needed (pt 3308) | Building.tsx:240, 266 |
 | Needs none | Contracts Office | Its notices and their state | `screens/quest-1-selection.jpg` | The notes stand on the quest board; the office's own room is not drawn. No more concept art needed (pt 3308) | Contracts.tsx:169 |
@@ -186,11 +185,11 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| Done | A merc's page | Everything about one | `merc/unit-page-1-merc.jpg`, `merc/unit-page-2-merc-with-everything.jpg` |  | Merc.tsx:552 |
-| Done | A thrall's page |  | `merc/unit-page-3-thrall.jpg`, `merc/unit-page-4-thrall-with-everything.jpg` |  |  |
-| Done | A captive's page |  | `merc/unit-page-5-captive.jpg`, `merc/unit-page-6-captive-wolfkin.jpg` |  | Merc.tsx:455 |
-| Done | Roster | Everybody in one list, by any skill, attribute or workplace; mercs and thralls; the highlighted one large at the right | `roster-guide/01-painted.jpg` and 8 more | Accepted (pt 3314, E-0715); the painting for the look, the playable mock for the rest: https://claude.ai/artifact/6qdnmeSyxj86tiAszExeYQ | Roster.tsx:133 |
-| Done | Captive list | Every captive in one list: attributes, skills, traits, training and price; sold, trained first, made a thrall, won over or let go; requests at the foot | `captives-guide/01-list.jpg` and 7 more | Accepted (pt 3459, E-0723); the playable mock is the look and the guide: https://claude.ai/artifact/CEso4sh45ypq6CHB6VDpFw | Roster.tsx:24, Pens.tsx |
+| Done | A merc's page | Everything about one | `merc/unit-page-1-merc.jpg` |  | Merc.tsx:552 |
+| Done | A thrall's page |  | `merc/unit-page-3-thrall.jpg` |  |  |
+| Done | A captive's page |  | `merc/unit-page-5-captive.jpg` |  | Merc.tsx:455 |
+| Done | Roster | Everybody in one list, by any skill, attribute or workplace; mercs and thralls; the highlighted one large at the right | `roster-guide/01-painted.jpg` and 9 more | Accepted (pt 3314, E-0715); the painting for the look, the playable mock for the rest: https://claude.ai/artifact/6qdnmeSyxj86tiAszExeYQ | Roster.tsx:133 |
+| Done | Captive list | Every captive in one list: attributes, skills, traits, training and price; sold, trained first, made a thrall, won over or let go; requests at the foot | `captives-guide/01-list.jpg` and 9 more | Accepted (pt 3459, E-0723); the playable mock is the look and the guide: https://claude.ai/artifact/CEso4sh45ypq6CHB6VDpFw | Roster.tsx:24, Pens.tsx |
 | Needs none | Relations | Family, friends, rivals, lovers, what they think of each other |  | Was part of the company history, which the year's papers replace (pt 3462); no screen of its own (pt 3484, Claude's reading) | Relations.tsx:41 |
 | Needs none | Memories | One unit's own story, entry by entry |  | The year's papers replace it (pt 3462) | Chronicle.tsx:27 |
 | Later | Talk | The AI conversation: the face changes, bubbles, Say or Do; the AI off |  | After v6 is released (pt 3050, FT-154) | chat.tsx:43 |
@@ -227,7 +226,7 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| Done | Market | A menu of its own: what is short this week, all goods, the basket | `screens/market-1-short.jpg`, `screens/market-2-basket.jpg`, `screens/market-3-all-goods.jpg`, `screens/market-4-tier-iii.jpg` | Accepted (pt 2762) | Market.tsx:204 |
+| Done | Market | A menu of its own: what is running short, all goods, both by tier, the basket | `screens/market-1-short.jpg`, `screens/market-2-basket.jpg`, `screens/market-3-all-goods.jpg`, `screens/market-4-tier-iii.jpg` | Accepted (pt 3711) | Market.tsx:204 |
 | Done | Market, winter and closing | Closed, closing soon (stock up), winter prices | `screens/market-5-closing.jpg`, `screens/market-6-closed.jpg`, `screens/market-7-winter-stall.jpg` |  | Market.tsx:204 |
 | Needs none | Market not built | Its shop sign |  | No more concept art needed (pt 3308) | Market.tsx:188 |
 
@@ -262,7 +261,7 @@
 |---|---|---|---|---|---|
 | Done | The journal (Bestiary) | One book with a bookmark a collection: enemies, locations, curios, relics, events, goods, buildings, characters, traits, items; what is met and what is unknown | `screens/journal-1-portraits.jpg` and 13 more | Accepted (pt 3251, E-0708): Portraits painted as the sample, the mock is the UI guide for every other page. Kept from game to game; each option opened by a Prestige building (FT-149; pt 2996) |  |
 | Done | Opening story | Why the company wants a name | `screens/start-8-opening-story.jpg` | A popup with a picture and a few lines. Accepted (pt 2954, E-0694) |  |
-| Done | AI credit | How much is left, the prices, every use, buying and returning a pack, running out | `ai-credit-guide/01-on-the-bar.jpg` and 10 more | Accepted (pt 3476, E-0724), a clickable mock, no painting: https://claude.ai/artifact/Fuu3yXZCVkXKYG4NBG2big |  |
+| Done | AI credit | How much is left, the prices, every use, buying and returning a pack, running out | `ai-credit-guide/01-on-the-bar.jpg` and 10 more | Accepted (pt 3476, E-0724), a clickable mock, no painting: https://claude.ai/artifact/NxosByDH3MqXz8xj6c2gmG |  |
 | Needs none | Loading | What stands on the screen while the game loads |  | Claude's. No more concept art needed (pt 3308) |  |
 | Later | The ending | The Prestige that ends the game |  | FT-039 |  |
 

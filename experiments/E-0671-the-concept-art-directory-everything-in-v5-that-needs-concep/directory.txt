@@ -13,7 +13,7 @@ D | The goals' drawings | A woodcut for each of the 51 goals, and the points sta
 ## The frame round every screen
 D | Top bar | Date and next event, gold, Prestige, Morale, manpower, Terror, Control, captives, warnings, End Week | screens/top-bar.jpg | Accepted (pt 2715) | shell.tsx:270
 D | Menus | Icons down the left, the word slides out; locked ones with a padlock and why | screens/fort-3-starter.jpg | | Hold.tsx:340
-D | Goods column | Every good in stock with the week's change and what runs short | screens/fort-1-busy.jpg | | shell.tsx:403
+D | Goods bar | A row a building with the week's change; what is out or short always shows | screens/fort-7-goods-bar.jpg, screens/fort-8-goods-bar-late.jpg | | shell.tsx:403
 D | Full goods list | All 122 goods by the building that makes them, on paper | screens/fort-2-goods-expanded.jpg | v5's Stock screen and goods table are in it | shell.tsx:499, Stock.tsx:68
 D | A good's popup | Its flavor text, the week as a sum, everything it does, what is not bought yet in grey | good-guide/*.jpg | Accepted (pt 3663, E-0731) | goodcard.tsx:71
 D | Unit tray | Cards along the bottom, filters, one sort, one or two rows | screens/fort-1-busy.jpg, screens/fort-4-one-row.jpg | | tray/Tray.tsx:161
@@ -66,15 +66,14 @@ D | Prestige buildings | The sum, the unique bonus | screens/building-10-museum.
 N | Prestige in use | What holds Prestige, and undoing it |  | Undo is new in v6 (FT-130). No more concept art needed (pt 3308) | Building.tsx:311
 D | Control buildings | Control against Defiance | screens/building-11-torture-chamber.jpg | | Building.tsx:505
 D | Handlers' Hall (Broker's Hall) | Captives in training, for sale or kept | screens/building-6-obedience-classroom.jpg | Requests move to the Contracts Office (FT-125) | Broker.tsx:52
-D | Training Pit | Lessons, Thrall or Merc | screens/building-12-training-pit.jpg | | Training.tsx:353
-D | Training Hall | Mercs' lessons: trainee, trainer, skill, weeks | screens/building-16-training-hall.jpg | | Training.tsx:369
+D | Training Pit | Who is learning now; a button to the teaching screen | screens/building-12-training-pit.jpg | | Training.tsx:353
+D | Training Hall | The same for mercs | screens/building-16-training-hall.jpg | | Training.tsx:369
 D | Teaching | Who learns what from whom: everybody with how far a lesson could take each skill, up to four lessons at once in two buildings | teaching-guide/*.jpg | Accepted (pt 3424, E-0721); the painting for the look, the playable mock for the rest: https://claude.ai/artifact/LA5hUK5ah2y5QAn9aBCT77 | Training.tsx:205
 D | The end of a lesson | A row in the week's report: every lesson, finished or still going | screens/week-2-thrall-company.jpg | Accepted (pt 3443, E-0721) | Training.tsx:341
 D | War Room | The mix of quests, Hunt for, Do not drop | screens/building-14-war-room.jpg | | Building.tsx:196, 216
 D | Embassy | Wagons of gifts, nine factions' favour, one's steps; one screen with the factions | screens/building-13-embassy.jpg, screens/building-13-embassy-faction.jpg, screens/building-13-embassy-upgrades.jpg | On paper, one screen with the factions (pt 2715) | Embassy.tsx:123
 D | Warehouse | What spoils, the relic combinator | screens/building-5-warehouse.jpg | | Building.tsx:428
 D | Woodcuts behind the buildings' sheets | Two drawings a building, faint behind the facts |  | All 53 done (pt 3688, E-0692), in the assets repo v6/building-woodcuts |
-D | Warehouse: lootboxes | The boxes waiting | screens/building-5-warehouse-lootboxes.jpg, lootbox/warehouse-list.jpg | Replaced by Fortune (point 2956) |
 D | Arsenal | The 22 battle items, unlocked or locked, who can carry each, what it takes and does | screens/building-19-arsenal.jpg | Read only; unlocking is on the Upgrades tab. Accepted (pt 2993, E-0697) | Building.tsx:450
 N | Inn and Captive Market | Whom the notices look for: a skill, a race, a gender |  | One picture for both (pt 2567). No more concept art needed (pt 3308) | Building.tsx:240, 266
 N | Contracts Office | Its notices and their state | screens/quest-1-selection.jpg | The notes stand on the quest board; the office's own room is not drawn. No more concept art needed (pt 3308) | Contracts.tsx:169
@@ -151,9 +150,9 @@ D | The AI paints the fort | A romantic oil | prestige/ai-painting-romantic-oil.
 L | Papers past tier 20 | The ten Legends tiers of the late game | | Waits for the late game (FT-104) | params.ts:605
 
 ## Mercs, thralls and captives
-D | A merc's page | Everything about one | merc/unit-page-1-merc.jpg, merc/unit-page-2-merc-with-everything.jpg | | Merc.tsx:552
-D | A thrall's page | | merc/unit-page-3-thrall.jpg, merc/unit-page-4-thrall-with-everything.jpg | |
-D | A captive's page | | merc/unit-page-5-captive.jpg, merc/unit-page-6-captive-wolfkin.jpg | | Merc.tsx:455
+D | A merc's page | Everything about one | merc/unit-page-1-merc.jpg | | Merc.tsx:552
+D | A thrall's page | | merc/unit-page-3-thrall.jpg | |
+D | A captive's page | | merc/unit-page-5-captive.jpg | | Merc.tsx:455
 D | Roster | Everybody in one list, by any skill, attribute or workplace; mercs and thralls; the highlighted one large at the right | roster-guide/*.jpg | Accepted (pt 3314, E-0715); the painting for the look, the playable mock for the rest: https://claude.ai/artifact/6qdnmeSyxj86tiAszExeYQ | Roster.tsx:133
 D | Captive list | Every captive in one list: attributes, skills, traits, training and price; sold, trained first, made a thrall, won over or let go; requests at the foot | captives-guide/*.jpg | Accepted (pt 3459, E-0723); the playable mock is the look and the guide: https://claude.ai/artifact/CEso4sh45ypq6CHB6VDpFw | Roster.tsx:24, Pens.tsx
 N | Relations | Family, friends, rivals, lovers, what they think of each other | | Was part of the company history, which the year's papers replace (pt 3462); no screen of its own (pt 3484, Claude's reading) | Relations.tsx:41
@@ -183,7 +182,7 @@ D | An orb on a relic | The slots spin, a bonus changes | inventory-guide/07-rel
 D | A prize from anywhere | One card over the screen | loot/any-other-prize.jpg | | RewardPopup.tsx:47
 
 ## Market
-D | Market | A menu of its own: what is short this week, all goods, the basket | screens/market-1-short.jpg, screens/market-2-basket.jpg, screens/market-3-all-goods.jpg, screens/market-4-tier-iii.jpg | Accepted (pt 2762) | Market.tsx:204
+D | Market | A menu of its own: what is running short, all goods, both by tier, the basket | screens/market-1-short.jpg, screens/market-2-basket.jpg, screens/market-3-all-goods.jpg, screens/market-4-tier-iii.jpg | Accepted (pt 3711) | Market.tsx:204
 D | Market, winter and closing | Closed, closing soon (stock up), winter prices | screens/market-5-closing.jpg, screens/market-6-closed.jpg, screens/market-7-winter-stall.jpg | | Market.tsx:204
 N | Market not built | Its shop sign |  | No more concept art needed (pt 3308) | Market.tsx:188
 
@@ -209,7 +208,7 @@ L | Feelings behind a face | Fire for anger, clouds for a dream |  | FT-116, wit
 ## Not in v5, but v6 needs them
 D | The journal (Bestiary) | One book with a bookmark a collection: enemies, locations, curios, relics, events, goods, buildings, characters, traits, items; what is met and what is unknown | screens/journal-1-portraits.jpg, journal-guide/*.jpg | Accepted (pt 3251, E-0708): Portraits painted as the sample, the mock is the UI guide for every other page. Kept from game to game; each option opened by a Prestige building (FT-149; pt 2996) |
 D | Opening story | Why the company wants a name | screens/start-8-opening-story.jpg | A popup with a picture and a few lines. Accepted (pt 2954, E-0694) | 
-D | AI credit | How much is left, the prices, every use, buying and returning a pack, running out | ai-credit-guide/*.jpg | Accepted (pt 3476, E-0724), a clickable mock, no painting: https://claude.ai/artifact/Fuu3yXZCVkXKYG4NBG2big |
+D | AI credit | How much is left, the prices, every use, buying and returning a pack, running out | ai-credit-guide/*.jpg | Accepted (pt 3476, E-0724), a clickable mock, no painting: https://claude.ai/artifact/NxosByDH3MqXz8xj6c2gmG |
 N | Loading | What stands on the screen while the game loads |  | Claude's. No more concept art needed (pt 3308) |
 L | The ending | The Prestige that ends the game | | FT-039 |
 

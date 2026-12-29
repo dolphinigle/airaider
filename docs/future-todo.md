@@ -1485,12 +1485,11 @@ The designer, verbatim: "also add todo: for every apri of archetype we want a na
 - **Where it shows:** at the bottom right of the unit's page, in quiet grey, no label (E-0732).
 - *Claude's:* a name reads as a kind of person, never as a title or an epithet. A few dozen to the designer first.
 
-## FT-174 — v6: what a faction's envoy says at the quest's start
+## FT-174 — v6: what a faction's envoy says at the quest's start, and the merc's answer
 
-**Status:** next, a pilot first (point 3700); v6 content (v6-todo.md B24) · **Reported:** 2026-12-29 (D-1103 point 3696)
+**Status:** the envoys' personalities, 36 lines and the reply bubble accepted (point 3712); next, the merc replies designed, then both written in bulk; v6 content (v6-todo.md B24) · **Reported:** 2026-12-29 (D-1103 point 3696)
 
-The designer, verbatim: "add todo after this: the envoy dialogue at quest start should be different than quest text. its the envoy DIRECTLY speaking, so shorter".
+The designer, verbatim: "add todo after this: the envoy dialogue at quest start should be different than quest text. its the envoy DIRECTLY speaking, so shorter". "the ultimate goal is, for every quest text, we have the corresponding "opening dialogue". it should be short and like a normal quest dialgoue thing. for example, "The undead are weak to fire" etc." (point 3701) "when talking it should be the envoy personality showing" (point 3702) "the texts should reflect that the company is taking up on their offer, as context. in game, the merc will reply too, if ai is on ai will also write both the envoy and the reply dialogue. with no ai, the merc should have a dialogue for replying to them, e.g., several options per combination of (archetype, gender, faction) maybe?" (point 3704) "ahve one writer writes MOST of it instead of one per writer, to make them varied" (point 3712)
 
-- **What:** on the quest screen before the first stop the envoy speaks in the bubble ([concept-art.md](design/concept-art.md), "The envoy speaks"). Until these lines are written the bubble shows the quest's own text (E-0683), which is written for the quest board. The envoy stands before the squad and talks to them, so it is a new line, and shorter.
-- **How many:** to settle: at the most one for each of the 6300 faction texts in E-0683, so that what he says fits the quest just taken.
-- *Claude's:* it keeps to the quest's story, in the faction's voice, and fits the two "work" pictures (he points, reads, hands over, names a price). A few to the designer first, then the bulk ([prompts.md](design/prompts.md)).
+- **The rules, the accepted lines, how many and how to write them:** [E-0725 README](../experiments/E-0725-faction-envoys-and-leaders-for-v6-who-they-are-then-their-pi/README.md) step 4. **The personalities:** [factions.artifact.html](design/factions.artifact.html). **The scene:** [concept-art.md](design/concept-art.md), "The envoy speaks".
+- **To build in v6:** the envoy speaks, then a merc of the squad answers, before the first stop. AI on: one call writes both, from the quest's text, the envoy's personality and the merc's archetype entry.

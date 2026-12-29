@@ -2,7 +2,7 @@
 // box: l,t,r,b in percent, or #n (n+m) = the n-th thing Haiku read on that picture (show.py), or * = press anywhere
 // targets: screen ids parted by spaces take turns; home = the last fort; back = the screen before; "me" is not needed. No target = the remark says what is not drawn.
 // "= name" starts a macro, used with "+name arg".
-homes fort-1-busy fort-3-starter fort-4-one-row goals-1-fort
+homes fort-7-goods-bar fort-1-busy fort-3-starter fort-4-one-row goals-1-fort fort-8-goods-bar-late
 grow end-week-2-calm fort-1-busy
 grow end-week-1-busy fort-1-busy
 
@@ -42,13 +42,13 @@ grow end-week-1-busy fort-1-busy
 = end
 87.5,6.6,98.4,12.4 | End Week | end-week-1-busy end-week-2-calm
 = people $1
-$1 | A person | merc--unit-page-1-merc merc--unit-page-3-thrall merc--unit-page-2-merc-with-everything merc--unit-page-4-thrall-with-everything
+$1 | A person | merc--unit-page-1-merc merc--unit-page-3-thrall
 = rooms3
 49.2,19.2,66.6,40.4 | Dormitory | building-7-dormitory
 67.6,19.2,86,40.4 | Tavern | building-4-tavern
 49.2,41,66.6,56.6 | Infirmary | building-17-infirmary
 67.6,41,86,56.6 | Scriptorium | building-3-smithy | The Scriptorium has no sheet of its own; a workshop's is drawn once, for the Smithy.
-49.2,57.3,66.6,70.4 | Training Pit | building-12-training-pit building-12-training-pit-captive
+49.2,57.3,66.6,70.4 | Training Pit | building-12-training-pit
 67.6,57.3,86,70.4 | Cellar | old-papers-1-year-over | A guess of mine: the old papers are kept in the cellar, but no accepted picture opens them.
 = rooms2
 12.6,19.2,30.4,40.4 | Kitchen | building-1-farm | The Kitchen has no sheet of its own; its kind is drawn once, for the Farm.
@@ -71,10 +71,10 @@ $1 | A person | merc--unit-page-1-merc merc--unit-page-3-thrall merc--unit-page-
 +end
 +rooms2
 +rooms3
-88.7,13.5,99.8,82 | All goods | fort-2-goods-expanded
+88.7,13.5,99.8,82 | The goods bar | fort-7-goods-bar | This picture shows the older bar.
 
 @title
-#0+1 | Continue | fort-1-busy
+#0+1 | Continue | fort-7-goods-bar
 #2 | New company | start-1-story
 #3 | Load | dialog-3-load
 70,69.5,97,81.5 | Options | dialog-4-options
@@ -109,6 +109,17 @@ $1 | A person | merc--unit-page-1-merc merc--unit-page-3-thrall merc--unit-page-
 
 @fort-1-busy
 +fortA
+4.8,70,10.4,79 | Show the people in one row | fort-4-one-row
+4.8,79.5,10.4,99.5 | Sort and choose people | | Only changes the row of people; nothing more is drawn.
++people 11.9,74.8,86,99.8
+@fort-7-goods-bar fort-8-goods-bar-late
++bar
++menuA
++layers
++end
++rooms2
++rooms3
+88.5,13.5,99.9,94 | A building's goods | fort-2-goods-expanded fort-8-goods-bar-late | A press opens its goods in the bar; not a picture of its own. The full list opens from Goods at the left.
 4.8,70,10.4,79 | Show the people in one row | fort-4-one-row
 4.8,79.5,10.4,99.5 | Sort and choose people | | Only changes the row of people; nothing more is drawn.
 +people 11.9,74.8,86,99.8
@@ -363,7 +374,7 @@ $1 | Upgrades | | No Upgrades page is drawn for this building; the Farm, Smithy,
 +upg #3
 #4 | Close | home
 +workers #8
-#9 | A patient | merc--unit-page-2-merc-with-everything
+#9 | A patient | merc--unit-page-1-merc
 27,83,42,99 | A free bed | building-17-infirmary-bed
 68,18.8,98.5,98.5 | A medicine: on or off | | A switch on the spot.
 @building-17-infirmary-bed
@@ -371,32 +382,16 @@ $1 | Upgrades | | No Upgrades page is drawn for this building; the Farm, Smithy,
 #4 | The building before | building-7-dormitory
 #5 | The next building | building-5-warehouse
 #8 | Put them to bed | building-17-infirmary
-#11 | A patient | merc--unit-page-2-merc-with-everything
+#11 | A patient | merc--unit-page-1-merc
 @building-5-warehouse
 +gear
-#0 | The building before | building-17-infirmary
-#3 | The next building | building-19-arsenal
-#6 | Lootboxes | building-5-warehouse-lootboxes
-+upg #7
-#8 | Close | home
-#11+14 | A good | fort-6-goods-card
-#15+17 | Two old things become one better | relics--relic-page-1-relic-picked | A guess of mine; this place in the Warehouse has no other picture.
-#20 | An item | inventory-guide--01-page
-@building-5-warehouse-lootboxes
-+gear
-#5 | The building before | building-17-infirmary
-#6 | The next building | building-19-arsenal
-#0 | Stores | building-5-warehouse
-#3 | Close | home
-#9 | Open | lootbox--open-1-lands | Older: treasure chests wait on Fortune now and open there with the rest.
-#11 | Open | lootbox--open-1-lands | Older: treasure chests wait on Fortune now and open there with the rest.
-@lootbox--warehouse-list
-#0 | The building before | building-17-infirmary
-#1 | The next building | building-19-arsenal
-#2 | Close | home
-#3 | Stores | building-5-warehouse
-#12 | Open | lootbox--open-1-lands
-#13 | Open | lootbox--open-1-lands
+0.8,8.5,4.2,13.4 | The building before | building-17-infirmary
+40.8,8.5,43.4,13.4 | The next building | building-19-arsenal
+74,4.8,86,10 | Upgrades | | No Upgrades page is drawn for this building; the Farm, Smithy, Tavern, Dormitory and Embassy have theirs.
+96,6.3,98.6,9.9 | Close | home
+64,18,98.5,50 | A good | fort-6-goods-card
+64,58,98.5,86 | Two old relics become a new one | relics--relic-page-1-relic-picked | A guess of mine; this place in the Warehouse has no other picture.
+64,88,98.5,98 | Inventory | inventory-guide--01-page
 @building-19-arsenal
 +gear
 #0 | The building before | building-5-warehouse
@@ -410,8 +405,8 @@ $1 | Upgrades | | No Upgrades page is drawn for this building; the Farm, Smithy,
 #1 | The next building | building-6-obedience-classroom
 +upg #4
 #5 | Close | home
-#9 | A captive in a cell | merc--unit-page-5-captive merc--unit-page-6-captive-wolfkin
-#12 | A captive waiting | merc--unit-page-5-captive merc--unit-page-6-captive-wolfkin
+#9 | A captive in a cell | merc--unit-page-5-captive
+#12 | A captive waiting | merc--unit-page-5-captive
 @building-6-obedience-classroom
 +gear
 #4 | The building before | building-9-prison
@@ -432,27 +427,23 @@ $1 | Upgrades | | No Upgrades page is drawn for this building; the Farm, Smithy,
 +workers #10+11
 +free #12
 #19 | A thrall | merc--unit-page-3-thrall
-@building-12-training-pit building-12-training-pit-captive
+@building-12-training-pit
 +gear
 0.8,8.5,4.2,13.4 | The building before | building-11-torture-chamber
 40.8,8.5,43.4,13.4 | The next building | building-16-training-hall
 74,4.8,86,10 | Upgrades | | No Upgrades page is drawn for this building; the Farm, Smithy, Tavern, Dormitory and Embassy have theirs.
 96,6.3,98.6,9.9 | Close | home
-65,30,97.5,50.5 | The lesson now | teaching-guide--06-a-running-lesson
-65,54,98,88 | Who learns next | building-12-training-pit-captive teaching-guide--05-a-captive
-@building-12-training-pit-captive
-#22 | Make a thrall | captives-guide--06-becoming-a-thrall
-#24 | Win over | captives-guide--06-becoming-a-thrall
+64,28,98.5,83 | A lesson now | teaching-guide--06-a-running-lesson
+64,84,98.5,95 | All lessons | teaching-guide--01-painted
 @building-16-training-hall
 +gear
-#1 | The building before | building-12-training-pit
-#2 | The next building | building-14-war-room
-+upg #4
-#5 | Close | home
-#6+9 | An upgrade, on or off | | A switch on the spot.
-#11 | The lesson now | teaching-guide--06-a-running-lesson
-#12+15 | What is taught | teaching-guide--01-painted
-#18 | Who learns next | teaching-guide--01-painted
+0.8,8.5,4.2,13.4 | The building before | building-12-training-pit
+40.8,8.5,43.4,13.4 | The next building | building-14-war-room
+74,4.8,86,10 | Upgrades | | No Upgrades page is drawn for this building; the Farm, Smithy, Tavern, Dormitory and Embassy have theirs.
+96,6.3,98.6,9.9 | Close | home
+64,28,98.5,55 | The lesson now | teaching-guide--06-a-running-lesson
+64,56,98.5,83 | Free place | teaching-guide--01-painted
+64,84,98.5,95 | Give a lesson | teaching-guide--01-painted
 @building-14-war-room
 +gear
 #0 | The building before | building-16-training-hall
@@ -631,7 +622,7 @@ $1 | Upgrades | | No Upgrades page is drawn for this building; the Farm, Smithy,
 63.6,4.8,67.4,10.2 | Sort | captives-guide--05-sort-menu
 @captives-guide--01-list
 +capfoot
-2,10.5,58.5,86 | A captive | merc--unit-page-5-captive merc--unit-page-6-captive-wolfkin
+2,10.5,58.5,86 | A captive | merc--unit-page-5-captive
 #9 | Catch him | captives-guide--07-a-runaway
 #10+11 | Sell | captives-guide--04-sell-when-trained
 #13+14 | A request | captives-guide--03-a-request
@@ -643,7 +634,7 @@ $1 | Upgrades | | No Upgrades page is drawn for this building; the Farm, Smithy,
 1.8,4.8,21.4,10.2 | Choose by a skill | | As on the Roster.
 @captives-guide--02-leaving captives-guide--03-a-request captives-guide--04-sell-when-trained captives-guide--05-sort-menu captives-guide--06-becoming-a-thrall
 +capfoot
-2,10,58.5,86 | A captive | merc--unit-page-5-captive merc--unit-page-6-captive-wolfkin
+2,10,58.5,86 | A captive | merc--unit-page-5-captive
 59,10,67.2,86.5 | Sell | captives-guide--04-sell-when-trained
 1.5,89.5,35,99.4 | A request | captives-guide--03-a-request
 71,81.8,84,90 | Sell | captives-guide--02-leaving
@@ -657,7 +648,7 @@ $1 | Upgrades | | No Upgrades page is drawn for this building; the Farm, Smithy,
 #24 | To the quest | quest-1-selection
 59.2,20,67.2,86.5 | Sell | captives-guide--04-sell-when-trained
 #22+23 | A request | captives-guide--03-a-request
-2,10,58.5,86 | A captive | merc--unit-page-5-captive merc--unit-page-6-captive-wolfkin
+2,10,58.5,86 | A captive | merc--unit-page-5-captive
 
 @captives-guide--08-no-classroom
 +capfoot
@@ -701,59 +692,37 @@ $1 | Upgrades | | No Upgrades page is drawn for this building; the Farm, Smithy,
 1,1.6,4.6,8.4 | Back | back
 48,2.8,72.4,13.4 | An attribute and its skills | | Shows the skills of another attribute below: only one is drawn.
 = strip
-3,90.8,97.6,99.6 | Somebody else | merc--unit-page-1-merc merc--unit-page-2-merc-with-everything merc--unit-page-3-thrall merc--unit-page-4-thrall-with-everything
+3,90.8,97.6,99.6 | Somebody else | merc--unit-page-1-merc merc--unit-page-3-thrall
 @merc--unit-page-1-merc
 +unit
 +strip
-#4 | The first icon | | No picture says what this icon opens.
+#4 | Train | teaching-guide--01-painted
 #5 | Talk | | Talking with a unit comes after v6 is released.
 #6 | Character | character-guide--01-story
-#11 | A free place for a relic | relics--relic-page-2-person-picked
-#14 | Where they work | building-4-tavern | The Salon has no sheet of its own; its kind is drawn once, for the Tavern.
-@merc--unit-page-2-merc-with-everything
-+unit
-+strip
-#1 | The first icon | | No picture says what this icon opens.
-#2 | Talk | | Talking with a unit comes after v6 is released.
-#3 | Character | character-guide--01-story
-#10 | The relic | relics--relic-page-2-person-picked
-#11+13 | The injuries | building-17-infirmary
-#14 | Where they work | building-10-museum | The Mage Tower has no sheet of its own.
-#15 | The epithet | character-guide--05-story-edit
+#19 | Change the bio | character-guide--05-story-edit
+#15 | A free place for a relic | relics--relic-page-2-person-picked
+#18 | Where they work | building-4-tavern | The Salon has no sheet of its own; its kind is drawn once, for the Tavern.
+73.6,11.6,98.4,21.4 | Morale | mood-1-morale
 @merc--unit-page-3-thrall
 +unit
 +strip
-#1 | The first icon | | No picture says what this icon opens.
-#2 | The second icon | | No picture says what this icon opens.
-#3 | Talk | | Talking with a unit comes after v6 is released.
-#4 | Character | character-guide--11-thrall-story
-#15 | A free place for a relic | relics--relic-page-2-person-picked
-#17 | Where they work | building-10-museum | The Shrine has no sheet of its own.
-#14 | Terror | mood-2-terror
-@merc--unit-page-4-thrall-with-everything
-+unit
-+strip
-#6 | The first icon | | No picture says what this icon opens.
-#7 | The second icon | | No picture says what this icon opens.
-#8 | Talk | | Talking with a unit comes after v6 is released.
-#9 | Character | character-guide--11-thrall-story
-#22+27 | Terror | mood-2-terror
-#28 | The relic | relics--relic-page-2-person-picked
-#30+32 | The injuries | building-17-infirmary
-@merc--unit-page-5-captive merc--unit-page-6-captive-wolfkin
-+unit
-+strip
-88,2.6,91.4,8.8 | Let go | | The question before letting somebody go is not drawn; it would look like the red dialog.
-91.6,2.6,94.8,8.8 | Talk | | Talking with a unit comes after v6 is released.
-95,2.6,98.4,8.8 | Character | character-guide--11-thrall-story
+#4 | Train | teaching-guide--01-painted
+#5 | Back to the pens | captives-guide--01-list
+91.5,2.8,95,9.1 | Talk | | Talking with a unit comes after v6 is released.
+95.2,2.8,98.6,9.1 | Character | character-guide--11-thrall-story
+73.6,9.6,98.4,19.2 | Terror | mood-2-terror
+#11 | The relic | relics--relic-page-2-person-picked
+#12+14 | The injuries | building-17-infirmary
 @merc--unit-page-5-captive
-#12 | Make a thrall | captives-guide--06-becoming-a-thrall
-#13 | Win over | captives-guide--06-becoming-a-thrall
-#10 | Where they are | captives-guide--01-list
-@merc--unit-page-6-captive-wolfkin
++unit
++strip
+#4 | Let go | | The question before letting somebody go is not drawn; it would look like the red dialog.
+#5 | Talk | | Talking with a unit comes after v6 is released.
+#6 | Character | character-guide--11-thrall-story
+#10 | Who wants to have them | quest-6-side-quest
 #11 | Make a thrall | captives-guide--06-becoming-a-thrall
 #12 | Win over | captives-guide--06-becoming-a-thrall
-#7 | Where they are | captives-guide--01-list
+73.6,22.8,85.4,30.4 | Where they are trained | building-6-obedience-classroom
 = char $1
 96.6,1.4,99.6,6.6 | Close | $1
 = chartabs
@@ -1015,13 +984,13 @@ $1 | Upgrades | | No Upgrades page is drawn for this building; the Farm, Smithy,
 @lootbox--open-5-best-find
 * | All of it | lootbox--open-6-end
 @lootbox--open-6-end
-* | Done | building-5-warehouse-lootboxes
+* | Done | opening--fortune
 @lootbox--open-7-five-star-bursts
 * | The finds | lootbox--open-8-five-star-best-find
 @lootbox--open-8-five-star-best-find
-* | Done | building-5-warehouse-lootboxes
+* | Done | opening--fortune
 @lootbox--open-9-one-star-only-gold
-* | Done | building-5-warehouse-lootboxes
+* | Done | opening--fortune
 
 @end-week-1-busy
 #0 | Close | home
@@ -1110,7 +1079,7 @@ $1 | A week of the year | old-papers-2-running-year | A guess of mine: no accept
 #10 | The quest | quest-1-selection
 #13 | The quest | quest-1-selection
 0.8,33.5,23.4,98.5 | A piece of news | paper-4-news-popup
-@paper-7-special-edition-must-event special-edition-guide--8-front-with-a-raid
+@paper-7-special-edition-must-event
 74.6,89.6,98.8,98.4 | To the Hold | home
 1.6,15.6,98.4,27 | The year's weeks | old-papers-2-running-year | A guess of mine: no accepted picture says how the old papers open.
 25.6,91,40.4,98.6 | READ MORE | special-edition-guide--1-top
@@ -1153,50 +1122,45 @@ $1 | A week of the year | old-papers-2-running-year | A guess of mine: no accept
 
 = market
 +gear
-96.6,7,99,10.4 | Close | home
-1.4,5.7,22.8,12.4 | Short this week | market-1-short
-22.9,5.7,36.8,12.4 | All goods | market-3-all-goods
+96.3,6.5,98.9,11.1 | Close | home
+1.5,5.9,21.7,12 | Running short | market-1-short
+22.1,5.9,35.5,12 | All goods | market-3-all-goods
+79.5,5.9,88.4,11.7 | The Market's building | building-18-market
 @market-1-short
 +market
-#2+5 | A tier, on or off | market-8-tiers-off
-#6 | Add all | market-2-basket
-#7 | The Market's building | building-18-market
-#12 | A good | market-2-basket
+37.8,5.9,61.3,12 | A tier, on or off | market-8-tiers-off
+61.8,5.6,74.9,12.3 | Add all | market-2-basket
+1.5,15,74.9,95.6 | A good | market-2-basket
 @market-2-basket
 +market
-#4+7 | A tier, on or off | market-8-tiers-off
-#11 | A good | | One more of it in the basket: the same screen.
-#17 | A line of the basket | | Its number is set on the spot.
-#18 | Buy for 2,779 | home
-#12 | The Market's building | building-18-market
-61.6,5.6,75,12.2 | All added | | All of it is in the basket: the same screen.
-79.2,13.3,99.1,19.2 | One line of it | | More, less or none, set on the spot.
+37.8,5.9,61.3,12 | A tier, on or off | market-8-tiers-off
+61.8,5.6,74.9,12.3 | All added | | All of it is in the basket: the same screen.
+1.5,15,74.9,95.6 | A good | | More, less or none, set on the spot.
+79.5,20.2,98.9,80.7 | A good in the basket | | Shows its line on top: the same screen.
+79.5,13.3,98.9,19.1 | One line of it | | More, less or none, set on the spot.
+79.5,85,98.9,93.7 | Buy | home
 @market-3-all-goods
 +market
-#2+4 | A tier, on or off | market-8-tiers-off
-#5 | Add all | market-2-basket
-#9 | The Market's building | building-18-market
-1,14.5,75.5,94 | A good | market-2-basket
+1.5,14.6,74.9,21.1 | A tier | | Shows that tier's goods: the same screen.
+1.5,22.6,74.9,97.5 | A good | market-2-basket
 @market-4-tier-iii
 +market
-#13 | A good | | One more of it in the basket: the same screen.
-#17 | Buy for 443 | home
-#6+8 | The Market's building | building-18-market
+43.8,5.9,61.3,12 | A tier, on or off | | The same as in the late game.
+1.5,15,74.9,49.8 | A good | | More, less or none, set on the spot.
+79.5,13.3,98.9,61.3 | A line of the basket | | More, less or none, set on the spot.
+79.5,85,98.9,93.7 | Buy | home
 @market-5-closing
 +market
-#7 | Add all | market-4-tier-iii
-#10 | A good | market-4-tier-iii
-#16 | Four weeks' stock | market-4-tier-iii
-#14 | The Market's building | building-18-market
+61.8,5.6,74.9,12.3 | Add all | market-4-tier-iii
+1.5,15,74.9,49.8 | A good | market-4-tier-iii
+79.5,19.3,98.9,25 | Four weeks' stock | market-4-tier-iii
 @market-6-closed
 +market
-#2+4 | The Market's building | building-18-market
 @market-7-winter-stall market-8-tiers-off
 +market
-61.8,5.7,75.3,12.4 | Add all | market-2-basket
-37.5,5.7,61.5,12.4 | A tier, on or off | market-1-short
-1,14.5,75.4,97 | A good | market-2-basket
-79.6,5.7,88.4,12.4 | The Market's building | building-18-market
+61.8,5.6,74.9,12.3 | Add all | market-2-basket
+37.5,5.9,61.3,12 | A tier, on or off | market-1-short
+1.5,15,74.9,95.6 | A good | market-2-basket
 
 = presttabs
 94.6,1.6,98.6,8.4 | Close | home
@@ -1438,12 +1402,11 @@ kin market-1-short market-2-basket market-3-all-goods market-8-tiers-off market-
 kin roster-guide--01-painted roster-guide--02-mock-by-level roster-guide--08-six-people
 kin captives-guide--01-list captives-guide--08-no-classroom
 kin teaching-guide--01-painted teaching-guide--02-mock teaching-guide--08-one-building teaching-guide--09-few-people
-kin merc--unit-page-1-merc merc--unit-page-2-merc-with-everything merc--unit-page-3-thrall merc--unit-page-4-thrall-with-everything merc--unit-page-5-captive merc--unit-page-6-captive-wolfkin
+kin merc--unit-page-1-merc merc--unit-page-3-thrall merc--unit-page-5-captive
 kin mood-1-morale mood-3-morale-tier-vi
 kin mood-2-terror mood-4-terror-tier-vi
-kin paper-1-quiet-week paper-2-company-week paper-3-no-events-week paper-6-two-must-events paper-5-special-edition paper-7-special-edition-must-event special-edition-guide--8-front-with-a-raid
+kin paper-1-quiet-week paper-2-company-week paper-3-no-events-week paper-6-two-must-events paper-5-special-edition paper-7-special-edition-must-event
 kin building-2-farm-upgrades building-2-farm-upgrades-tier-v
-kin building-5-warehouse-lootboxes lootbox--warehouse-list
 kin lootbox--open-1-lands lootbox--open-9-one-star-only-gold
 kin journal-guide--01-portraits journal-1-portraits
 kin jobs-layer-1 drag-guide--01-fort

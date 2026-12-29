@@ -18,7 +18,7 @@ The designer (D-1103 points 3466, 3471): AI credit on a new artifact, design fir
 
 - A clickable mock in the accepted general dialog (E-0703: its style sheet, the magpie strips), over the accepted fort. `python3 mock/assets.py [code]` -> `raw/out/`; it also makes room for the gems on the accepted top bar (the same things, closer together).
 - `node mock/shot.cjs raw/out raw/shots mock/steps.json` (through E-0674 `heavy.sh`): eleven states, measured for overflow, read by Haiku.
-- Page: https://claude.ai/artifact/Fuu3yXZCVkXKYG4NBG2big (slug `78c2b1ed-23b0-4ec8-ba15-7d3b8a387e51`).
+- Page: https://claude.ai/artifact/NxosByDH3MqXz8xj6c2gmG (slug `b1dab374-6f13-4f21-b527-f982de5c6afb`; made anew 2026-12-29, the first one belongs to the old account).
 
 ## The design (*Claude's*, to be judged)
 
@@ -33,3 +33,5 @@ The designer (D-1103 points 3466, 3471): AI credit on a new artifact, design fir
 ## Result
 
 **Round 1 accepted (point 3476):** "yes something like that good ... no need to draw just use as is". Pictures: `docs/img/concept-art/ai-credit-guide/`. Haiku: every word whole, nothing overlaps. Mended after its first read: boxes stood on top of each other with two close buttons; "Read, Read again, Made" became OpenAI's words.
+
+**After it (2026-12-29, point 3699):** the line about returning a pack is off the buying screen (terms and conditions only; the Return button stays), and "its own words and pictures" is "its own words", as a picture is only ever painted at a press. The gems are still to be drawn as a woodcut. Five pictures of the guide taken again.

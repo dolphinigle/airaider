@@ -11,7 +11,7 @@ say = lambda *a: print(time.strftime('%d %H:%M'), *a, flush=True); load = lambda
 def save(f, x): open(f + '.tmp', 'w').write(json.dumps(x, indent=1)); os.replace(f + '.tmp', f)
 def finish(i):
     with shrink:
-        m = Image.open(f'{PNG}/{i}.png'); m.load(); w = f'{B}pics/{i}.webp'; m.save(w + '.part', 'WEBP', quality=95, method=4); assert Image.open(w + '.part').size == m.size; os.replace(w + '.part', w); shutil.copy2(f'{P}/{i}.txt', f'{B}prompts/{i}.txt')
+        m = Image.open(f'{PNG}/{i}.png'); m.load(); w = f'{B}pics/{i}.webp'; m.save(w + '.part', 'WEBP', quality=95, method=4); assert Image.open(w + '.part').size == m.size; assert m.size == (1536, 1024) and os.path.getsize(w + '.part') > 200000, f'another picture? {m.size} {os.path.getsize(w + ".part")}'; os.replace(w + '.part', w); shutil.copy2(f'{P}/{i}.txt', f'{B}prompts/{i}.txt')
     with lock:
         D = load(F); D[i] = SET; save(F, D); n[0] += 1
         if n[0] % 50 == 0: say(n[0], 'drawn now,', len(D), 'in the set')

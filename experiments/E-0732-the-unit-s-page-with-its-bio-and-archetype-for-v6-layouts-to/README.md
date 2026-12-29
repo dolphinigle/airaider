@@ -2,11 +2,11 @@
 id: E-0732
 title: The unit's page with its bio and archetype, for v6: layouts to pick from
 date: 2026-12-29
-status: running           # planned | running | done | abandoned
+status: done
 type: lab                 # sim | playtest | lab | judge | research
 question: Where do the bio and the archetype go on a unit's page, so that nothing now on it is lost?
-verdict:                  # one line, filled in when done: the answer
-decisions: [D-1103]       # points 3666, 3679, 3683, 3689, 3691, 3692, 3697
+verdict: "At the foot of the paper, as quiet flavor text: bio, archetype at the bottom right. The page is painted anew in woodcut with carved bars, for a merc, a thrall and a captive; accepted (point 3698)."
+decisions: [D-1103]       # points 3666, 3679, 3683, 3689, 3691, 3692, 3697, 3698, 3699
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -35,3 +35,11 @@ In all three: a pencil changes the bio (v5, point 1047; not a captive's), and th
 ## Verdict
 
 **A is picked** (D-1103 point 3679); its bio looked weird, in the facts' own font and ink. Round 2, same page: only A, the bio as flavor text (Merriweather, regular, `#5c5c5c`, no glow, at most 900 px wide), upright (`a`) or italic (`ai`). All 56 people measured again: 0 remarks in both. Round 3 (point 3683): the archetype is flavor too, not a title, and both go to the bottom of the paper, under the facts; a full page cuts the bio to two lines, a click opens it. 0 remarks on all 56. The designer: "the artifact hangs": it fetched 32 MB before showing anything, with no word on it, and lost clicks made meanwhile. `page.py` now sends the shared pictures and one person first (about 6 MB), says Loading, and fetches the others when shown or quietly after; `shot.cjs` checks it over a 10 Mbit/s line (first person after 5.5 s). Round 4 (point 3689): the bio at the foot of the paper, the archetype at its bottom right without a label. **Bio and archetype: "looks fine now" (point 3691).** Round 5: the workplace is an icon alone; the XP and Morale block as a woodcut, four designs on one sheet (`prompts/block-1.txt`, `draw.sh`, Codex, no API cost; picture `raw/pics/block-1.png`). **The bars: A or C, for every progress bar in the game, depending on the screen (point 3692).** Round 6: the finished v6 icons on the working page (`mock/icons.py` reads E-0670's `where.json`), then the whole page redesigned by the painter with its layout kept (`prompts/page-1.txt`, attached: the working page and the sheet of bars; Codex, no API cost; `raw/pics/page-1.png`). Haiku: every word, number and icon right; the balloon in capitals, the Straight sign drawn differently. **"way cleaner and better" (point 3697);** the workplace icon bigger and without a box. Round 7: `page-1b` (the merc, mended), `thrall-1b` (Ichie; first draw had plain bars), `captive-1` (Ruzga), each drawn from its working page (`mock/shot1.cjs NAME`) with the merc's painting for the look; Codex, no API cost; Haiku: words, numbers and icons right. Waits for the word to save. B and C stay in `mock/build.py` (hash `b`, `c`).
+
+**Accepted (point 3698):** "looks good! ... pls save this as the concept art instead." `page-1b`, `thrall-1b` and `captive-1` are `docs/img/concept-art/merc/unit-page-1/3/5`; the older six are gone.
+
+**The same bars on four other screens (point 3699):** `prompts/bar-*.txt`, the accepted picture and the sheet of bars attached, 125 to 152 s each on Codex: both week reports, Morale, Terror (`raw/pics/bar-*.png`). Haiku, each half beside its original: no word or number differs, every bar as full as before. Still plain: the slim bars under the lessons of week 57 and the "80%" of Control on the Terror screen. Shown on E-0733's page.
+
+**Point 3703:** the two week reports keep their old pictures; Terror's bar under the tug of war is carved too (`bar-mood-2b`, only that strip laid into `bar-mood-2`).
+
+**Accepted (point 3711):** Morale (`bar-mood-1`) and Terror (`bar-mood-2c`) are `screens/mood-1-morale.jpg` and `mood-2-terror.jpg`.
