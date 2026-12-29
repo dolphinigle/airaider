@@ -50,6 +50,8 @@ The designer: "like the people is best. but thats an idiotic looking decoration"
 
 `lines6.py`, `page6.py`: the page. Haiku can't judge line weight: it called most of them thinner than the workers' lines, the heaviest too.
 
+**Round 7: the list, the wall, the 21 in the chosen line** (point 3786). The line: `ink1`'s words (outline 3 to 3.5 px, inside 2.0). `ink2`, `ink3`: the other 12 of the 21 (the star globe is still in the first, thin line: redraw it). `list.txt` the 136 concepts, `list_check.py` checks every name against goals.md and epithets.md. `day1`: nine everyday things, lamps mostly. `wall7.py` the wall demo's pictures at the fort's own sizes (E-0674 page4.html); `page7.py read`, `page7.py` the page with three tabs. Order from back to front: rooms, wall, walkway, decoration, its effect, people walking, rail.
+
 **Learned:** Codex now and then paints a faint backdrop on a transparent sheet (3 of 12): `cut.py` shows it as "see-through" under 0.4; draw again.
 
 ## Verdict
@@ -58,6 +60,6 @@ The style: like the people. The kind of things: waits for the designer.
 
 ## Next
 
-**Now:** the weight of the lines (point 3784) waits for the designer; then the 21 in that line; then the everyday things from goals, the slot at every wall, unlimited copies (point 3785).
+**Now:** `list.txt`, the 136 concepts, and the wall demo (point 3786) wait for the designer. After the yes: 15 sheets with the star globe, then the effects' places, then the export.
 
 The list of 157, one plain sentence each: the 21 skill rewards first, each for its skill's room; nothing drawn before the list is read. Each row names its effect.
