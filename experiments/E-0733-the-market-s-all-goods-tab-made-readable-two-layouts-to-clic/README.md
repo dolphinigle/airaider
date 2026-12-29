@@ -29,6 +29,8 @@ Nothing cut or over the edge in either, from tier I to all six tiers and in wint
 
 **Claude's pick: A,** the way v5's Market is walked through already.
 
+**Round 2 (point 3703): divided by tier it is, "have x need y" is too wordy, the "+16" beside the gold goes, "Short this week" is not good either.** One card for a good on both tabs: picture, name, "2/12" with the 2 in red when short, the bare number when nothing uses it. "Short this week" has a block a tier with that tier's switch at its head (moved off the crowded top row), and a button with the gold alone; "Add all" stands on that tab only. A press on a card under "All goods" puts the good in the basket. Long names are set smaller, never cut. Measured: 31, 60 and 75 short at once, six tiers, winter, closed, a full basket: nothing cut or overlapping. Haiku read "2/12" as have and need on every screen, unasked. Layout A is out of the mock (in git, first commit).
+
 ## Verdict
 
 Waits for the designer.

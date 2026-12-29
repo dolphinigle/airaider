@@ -437,6 +437,10 @@ Of 1920 x 1080:
 - **Tiles and Auto have no concept art of their own** (pt 2872). To build them on this sheet, with v5's rules (`Tiles.tsx`): **painting** (pt 2484): the goods this building can make are the brushes; pick one, then press or drag over tiles; one brush clears a tile. **A tile to buy** stands after the last one with its price; when the work needs more tiles, that many ghost tiles show (pt 1153). **Winter**: a halted tile carries the snow mark. **Auto**: locked until the building's own upgrade is bought (pt 1224); then a check on each good, and with the second upgrade its lower limit and priority (pt 1222). *Claude's reading, from v5 and the points named: nothing here was drawn or shown.*
 - *In the pictures only:* the picture of the room is tier I's, as no other is painted; stocks and prices are one example; the price of V and VI.
 
+### For every screen: notes for the v6 implementor
+
+- **Every workplace shows its building's own finished icon** (point 3703: "the workplace icons should all be fixed"): the v6 set, E-0670 `where.json`, group "Buildings", on every screen that names a workplace (the unit's page, the Roster, Jobs, the reports ...). The pictures here often show an old, a wrong or a made-up one, also for buildings that share a sign: the unit's page has the Captive Classroom's sign for the Broker's Hall, which has none of its own yet.
+
 ### The top bar, on every screen
 
 **Accepted (D-1103 points 2715, 2732; points 2656 to 2729):** "ok the top bar looks good now". Above an ordinary week, below a busy one:
