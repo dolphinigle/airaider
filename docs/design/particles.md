@@ -140,11 +140,12 @@ Every effect the game lays over a picture or plays in a fight, in one place: the
 | Quest rooms | which effects | each effect's place, size, colour, strength; up to four things that sway |
 | Fort rooms | which effects; which run only while somebody works | the same as quest rooms; in other seasons only what differs |
 | Curios | which effects before and after; what each skill sets off | only pictures where the table names one that is not marked yet; marks the table does not know are dropped |
-| Decorations | which effects (already in their list) | their place |
+| Decorations | done: drawn and marked by v5's names ([decorations.md](decorations.md), point 3790) | nothing more; the old names are read by the table below |
 | Backgrounds of the reveal, title, world map | nothing | as quest rooms |
 | The fort's outside | nothing | torches; chimneys, windows and the flag are known, roof edges are code |
 | Lands | what lives there ([land-and-sky.md](land-and-sky.md) "Polish for v6") | painted masks |
 
+- **Old names.** Curios and decorations were marked with v5's 39 kinds. The game reads them by `old` in `particles.json`: motes = rays, window and fungi = glow, haze = heat, water = ripples, rime = frost, fumes = poison, swarm = flies, debris = grit, flock = birds, arcs = lightning, hex = curse; the other 27 kept their names.
 - **Where rain and snow fall is not asked** (the designer: "id ont think its necessary? its already magenta right so itll just be in panorama?"). In the fort the openings are cut out and the weather is the panorama's. In a quest room the table's `cover` decides: outdoors it falls over the whole room, indoors not at all, half covered only behind the people (*Claude's*).
 - **The question for rooms and things:** `LOOK` in E-0741 `places.py`, with a grid of percents over the picture. Tried on 8 rooms: about 5 of 48 places wrong, a few lamps missed. To add before the big read: up to 14 places instead of 8, and code that checks a light is brighter than what is round it.
 

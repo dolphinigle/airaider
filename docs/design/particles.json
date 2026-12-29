@@ -756,6 +756,20 @@
    "demo": "drip"
   }
  ],
+ "old": {
+  "motes": "rays",
+  "window": "glow",
+  "fungi": "glow",
+  "haze": "heat",
+  "water": "ripples",
+  "rime": "frost",
+  "fumes": "poison",
+  "swarm": "flies",
+  "debris": "grit",
+  "flock": "birds",
+  "arcs": "lightning",
+  "hex": "curse"
+ },
  "weather": [
   {
    "name": "Rain",

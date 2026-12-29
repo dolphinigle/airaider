@@ -149,7 +149,8 @@ A stamp or a signature|the paper|ink dots|stamp
 A couple is formed|between the two|hearts, once|heal
 Somebody leaves or dies|their card|petals sink, once|fail
 A raid is coming|the edge of the screen|smoke and embers from the side it comes from|thunder''')
-json.dump(dict(note='The one list of effects of v6 (docs/design/particles.md). kinds: what an AI may name on a picture; the rest is played by the game at places it knows.',kinds=O,weather=W,states=S,traits=M,items=I,footsteps=F,building=B,moments=U),open('docs/design/particles.json','w'),ensure_ascii=False,indent=1)
+OLD=dict(motes='rays',window='glow',fungi='glow',haze='heat',water='ripples',rime='frost',fumes='poison',swarm='flies',debris='grit',flock='birds',arcs='lightning',hex='curse')     # v5's names, on the curios and decorations read before
+json.dump(dict(note='The one list of effects of v6 (docs/design/particles.md). kinds: what an AI may name on a picture; the rest is played by the game at places it knows.',kinds=O,old=OLD,weather=W,states=S,traits=M,items=I,footsteps=F,building=B,moments=U),open('docs/design/particles.json','w'),ensure_ascii=False,indent=1)
 import collections; print(len(O),collections.Counter(k['family'] for k in O),'sprites',sum(k['sprites'] for k in O),'places',sum(k['places'] for k in O),[len(x) for x in (W,S,M,I,F,B,U)])
 R=lambda H,L:'| '+' | '.join(H)+' |\n|'+'---|'*len(H)+'\n'+'\n'.join('| '+' | '.join(str(c) for c in r)+' |' for r in L)+'\n'
 def put(t,k,s): a,b=f'<!-- {k} -->\n',f'<!-- /{k} -->'; i,j=t.index(a)+len(a),t.index(b); return t[:i]+s+t[j:]

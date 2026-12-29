@@ -19,7 +19,7 @@ CHECK = [
  ['<b>Quest rooms</b>', 'Which effects', 'Each effect’s place, size, colour and strength; what hangs and sways'],
  ['<b>Fort rooms</b>', 'Which effects, and which only while somebody works', 'The same as quest rooms. In other seasons: only what differs'],
  ['<b>Curios</b>', 'Which effects before and after; what each skill sets off', 'Nothing more, only the places the new table finds missing'],
- ['<b>Decorations</b>', 'Which effects (already written)', 'Their place'],
+ ['<b>Decorations</b>', 'Done', 'Done: all 157 are drawn and marked'],
  ['<b>Reveal backgrounds, title, world map</b>', 'Nothing', 'The same as quest rooms'],
  ['<b>The fort’s outside</b>', 'Nothing', 'Torches only'],
  ['<b>Lands</b>', 'What lives there (a first list exists)', 'Painted masks instead of places']]
