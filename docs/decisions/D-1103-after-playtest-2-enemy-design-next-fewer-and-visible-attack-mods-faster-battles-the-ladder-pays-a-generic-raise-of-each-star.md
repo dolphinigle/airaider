@@ -7548,4 +7548,4 @@ Next: the remaining concept art (concept-art.md section 7).
 
 3788. **All 85 rooms in other seasons are accepted** (2026-12-29, the designer; E-0739). Verbatim: "looks fine." / "no need to redraw", to the page with all of them and two redraws asked about: the usual Tournament Grounds, tier 1 (the woman with the mug may look young) and the usual Pasture, tiers 1 to 3 (what may be a kid, a lamb and a calf) stay as they are.
 
-3789. **For the v6 implementor: a huge set of pictures; find out whether loading screens are needed** (2026-12-29, the designer; v6-todo C40). Verbatim: "add note for v6 implementor that we have a huge image asset, so will have to figure out loading screens if its necessary or no" / "only few is displayed at a time though".
+3789. **For the v6 implementor: a huge set of pictures; find out whether loading screens are needed** (2026-12-29, the designer; v6-todo C40). Verbatim: "add note for v6 implementor that we have a huge image asset, so will have to figure out loading screens if its necessary or no" / "only few is displayed at a time though" / "and theyre all wil be in webp so small".
