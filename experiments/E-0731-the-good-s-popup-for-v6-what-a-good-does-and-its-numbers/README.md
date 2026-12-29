@@ -33,6 +33,8 @@ Round 3 (point 3658): information only. No switches, no Buy button; what is not 
 
 Round 4 (point 3660): the flavor texts of round 2 were "terrible"; all 121 are now one short line with a basic fact, after the designer's own line for flowers.
 
+Round 5 (point 3661): the concepts written again as what each good covers in general, for the AI; the flavor texts stay as round 4 made them.
+
 ## Verdict
 
 Open.
