@@ -2,7 +2,7 @@
 
 Read this before asking for, drawing or placing any woodcut in v6. It names the kinds, says where each goes and gives the words for the painter. All of it is settled by the designer (D-1103 points 2885 to 2899) but for lines marked *Claude's*. Samples side by side: [Woodcut styles](https://claude.ai/artifact/Ws4jHruuqTpQtdtw7MKkS1) ([E-0692](../../experiments/E-0692-woodcut-and-wood-carving-styles-for-v6-the-core-kinds-named-/README.md)).
 
-**Are you here to draw the production buildings' backgrounds (FT-141)?** Section 2 is the whole job, step by step. **The newspaper's pictures (FT-147)?** Section 4.
+**The buildings' backgrounds are drawn (FT-141, section 2).** **The newspaper's pictures (FT-147)?** Section 4.
 
 ## Which one
 
@@ -11,7 +11,7 @@ Read this before asking for, drawing or placing any woodcut in v6. It names the 
 | **Vivid Woodcut, colour** | Decoration that serves as interface: dividers on a page that is a map or a game board (the research tree), the tug of war on Terror | A late Gothic book woodcut, hand-coloured | Drawn when a screen needs one |
 | ~~World map~~ | Not a woodcut any more: the world map is in the sprite style (point 3138, E-0704) | | |
 | **Vivid Woodcut, sepia** | Plain decoration: empty space on a sheet, a quiet week, the end of a short list; separators on a report (the end of the week) | The same drawing in one light brown ink | Drawn when a screen needs one |
-| **Background Woodcut** | Faint, behind the facts, on a few pages only: a unit's page, a building's page | The merc card's fine airy line drawing with long curving plants | Units: [art-on-paper.md](art-on-paper.md). **Buildings: all 53, FT-141** |
+| **Background Woodcut** | Faint, behind the facts, on a few pages only: a unit's page, a building's page | The merc card's fine airy line drawing with long curving plants | Units: [art-on-paper.md](art-on-paper.md). **Buildings: done, all 53 (point 3688)** |
 | **Wood Carving** | The narrow strip beside a picture or at a row's left end | Cream ornament cut from a coloured ground: [wood-carvings.md](wood-carvings.md) | Nothing: 53 buildings, mercs, thralls, captives and relics are done |
 | **Newspaper Engraving** | The newspaper only | Thin even pen lines, a full scene in a frame | About 350 pictures, FT-147 |
 
@@ -76,6 +76,7 @@ All of it is in `experiments/E-0692-woodcut-and-wood-carving-styles-for-v6-the-c
    - The same things for no two buildings; the upper left ones are not a second copy of the lower right ones.
    - The plants belong to the trade: hops for the Brewery, flax for the Tailor.
    - Thrall buildings: tools and iron only, nobody hurt.
+   - Never drawn right: a plow, a straw hat, tin mugs, a round stone table (a birdbath), a loop of rope (a noose). Not the same tool or container as another building's; three things a drawing, four at most.
    - Inks: green where things grow or cook, red for fire and discipline, blue for books, magic and water, brown for the rest *(Claude's)*.
 2. **The table is read and approved before anything is drawn** (tables.md "Before anything is drawn"; points 2831, 2836). `python3 buildings/make.py table` counts it and writes `buildings/table.json`. A fresh Opus reader reads all rows side by side. Then the designer sees the table on an artifact page, with the counts and a few rows as samples in chat. Their yes goes into D-1103 as a point, and into `art-table.json` as `"reader": "who, when, what was mended"` and `"approved": {"point": N, "words": "their own words"}`. **`draw.sh` stops without it.** Only the three samples are free to draw now.
 3. `python3 buildings/make.py prompts` writes both prompts of each building.
@@ -85,7 +86,7 @@ All of it is in `experiments/E-0692-woodcut-and-wood-carving-styles-for-v6-the-c
 7. **A Haiku agent looks** at the drawings (what floats, melts together or makes no sense; any person, animal or letter) and at the shown sheets (are all numbers easy to read). Never Opus.
 8. **Where they go:** the accepted `raw/ink/<key>-br.webp` and `-tl.webp` to `/mnt/work/airaider/assets/v6/building-woodcuts/` (commit and push there), with a line `v6/building-woodcuts` both in `tools/assets.txt` and in `.gitignore`. Then FT-141 is updated.
 
-**All 53 are to be drawn: 100 drawings are left,** as Smithy, Kitchen and Library stand. The Farm, Smithy and Embassy have an older single drawing with plants on every side (E-0675 `wc-*.png`, E-0673); they get the two like the others. The accepted screens keep their pictures *(Claude's)*.
+**DONE (points 3684, 3688): all 53, 106 drawings, in the assets repo `v6/building-woodcuts/<key>-br.webp` and `-tl.webp`; look: https://claude.ai/artifact/81rgo7f276DeYKhQmsjAsT.** The steps above are for a new building or a redraw. The Farm, Smithy and Embassy have an older single drawing with plants on every side (E-0675 `wc-*.png`, E-0673); they get the two like the others. The accepted screens keep their pictures *(Claude's)*.
 
 ### On the screen
 

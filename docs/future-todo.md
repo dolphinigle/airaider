@@ -1194,7 +1194,7 @@ The designer, verbatim: "add note for v6: allow demolishing foundation as long a
 
 ## FT-141 — v6: two background woodcuts for each building's sheet
 
-**Status:** ready to start with the table, by another session, not the concept-art one · **Reported:** 2026-12-26 (D-1103 points 2750, 2892, 2895, 2899)
+**Status:** done 2026-12-29 (points 3684, 3688): 106 drawings in the assets repo, `v6/building-woodcuts` · **Reported:** 2026-12-26 (D-1103 points 2750, 2892, 2895, 2899)
 
 The designer: "pls add todo to draw the woodchips too"; "for the background ones, we want the style to mimic the one we use for merc cards"; "for building background go with two."
 
