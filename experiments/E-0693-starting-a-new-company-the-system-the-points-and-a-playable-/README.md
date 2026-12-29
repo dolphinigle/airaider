@@ -36,7 +36,7 @@ The designer ruled two ways to make the avatar: free re-rolls, or 30 points to s
 
 **The points page (29 December):** https://claude.ai/artifact/KFYd1jCCZnsdijm5xHRWz2, made by `python3 points/build.py OUT`, checked by `node points/look.mjs OUT SHOTS`: the prices from `page/roll.js`, totals of 40, 100, 193 and 299, and the clickable interface of E-0694. All five attributes at 5 with the worst traits give back 66, not 56.
 
-**Attribute steps 3, 6, 12, 24, 48 (point 3750):** 11 to 15 cost 3, 9, 21, 45, 93 in all. Rolls by the new prices: yours 57 in the middle, the best of 20 rolls 104; a recruit 40.
+**Attribute steps 3, 6, 12, 24, 48 (point 3750):** 11 to 15 cost 3, 9, 21, 45, 93 in all. Rolls by the new prices: yours 57 in the middle, the best of 20 rolls 104; a recruit 40. Then the good body and mood traits at 8 and 20 (point 3751); the rolls stay about the same.
 
 ## Verdict
 

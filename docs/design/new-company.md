@@ -36,9 +36,9 @@ Everything is filled in when it opens; one click begins (2925).
   | A skill at 1½★ to 5★ | **4, 5, 7, 10, 14, 19, 26, 36** in all: each half star 1, 2, 3, 4, 5, 7, 10 more (the designer's steps, 2917). 1★ in the three common skills is free |
   | An attribute at 11 to 15 | **3, 9, 21, 45, 93** in all: each step 3, 6, 12, 24, 48 more, twice the one before, as rare as they are in rolls (3750). 10 is free |
   | An attribute at 9 to 5 | gives 2, 4, 6, 8, 10 (ruled 909) |
-  | Body: Strong, Tough, Nimble, Clever, Good-looking / their opposites | **7** / gives **3** (one attribute point; 2918) |
-  | Body: Very good-looking / Very ugly | **18** / gives **5** (two points) |
-  | Mood: Sanguine, Optimist, Pessimist, Depressive | **18, 7**, gives **3**, gives **5** (Morale +2, +1, −1, −2) |
+  | Body: Strong, Tough, Nimble, Clever, Good-looking / their opposites | **8** / gives **3** (one attribute point; 3751, 2918) |
+  | Body: Very good-looking / Very ugly | **20** / gives **5** (two points; 3751) |
+  | Mood: Sanguine, Optimist, Pessimist, Depressive | **20, 8**, gives **3**, gives **5** (Morale +2, +1, −1, −2; 3751) |
   | Character (Brave, Lazy and so on) | 5: one attribute up, another down; free, they would be the cheapest strength in the game |
 
   - Points given back are **not capped**: "uncapped, lets KISS" (910).
@@ -61,7 +61,7 @@ Everything is filled in when it opens; one click begins (2925).
 - **What you can do costs points:** skills, attributes and traits, one pool, at the prices above.
 - Points not spent are lost; below zero the game can't begin.
 - **At most three traits of character, three of body, one mood.** Three of body is new and holds for every unit in v6 (2914; until now two); in rolls as rare as now, 0 to 3 at 70, 25, 4, 1% (Claude's numbers). The most one can get back is 66 points (56 with one attribute kept at 10).
-- **Goals raise only these points, never the rolls.** For comparison: a roll of yours is worth about 57 (middle), the best of 20 rolls about 104 (E-0693).
+- **Goals raise only these points, never the rolls.** For comparison: a roll of yours is worth about 57 (middle), the best of 20 rolls about 105 (E-0693).
 - **Your last self is offered again** in the next game: voice, name and title, the points to spend anew.
 
 ### The companions

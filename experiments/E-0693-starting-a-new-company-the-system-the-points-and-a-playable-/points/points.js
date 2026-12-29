@@ -10,8 +10,8 @@ $('#pbody').innerHTML = T(['Strong', 'Tough', 'Nimble', 'Clever', 'Good-looking'
 $('#pchar').innerHTML = PAIRS.map(p => `<tr>${p.map(t => `<td><b>${t}</b><br>${MK.fx(t).replace('<br>', ', ')}</td>`).join('')}</tr>`).join('')
 const A = (o = {}) => ({ STR: 10, DEX: 10, INT: 10, CHA: 10, CON: 10, ...o }), EX = [
   [40, 'the start', { skills: { Melee: 5 }, attrs: A({ STR: 11 }), traits: [] }],
-  [100, 'the target', { skills: { Melee: 5, Leadership: 4, Survival: 3, Cooking: 1.5 }, attrs: A({ STR: 13, CON: 11 }), traits: ['Strong'] }],
-  [193, 'every goal', { skills: { Melee: 5, Leadership: 5, Smithing: 5, Survival: 4 }, attrs: A({ STR: 14, CON: 11 }), traits: ['Sanguine'] }],
-  [299, 'every goal and achievement', { skills: { Melee: 5, Leadership: 5, Smithing: 5, Doctor: 5, Cooking: 5 }, attrs: A({ STR: 15 }), traits: ['Sanguine', 'Strong'] }]]
+  [100, 'the target', { skills: { Melee: 5, Leadership: 4, Survival: 3 }, attrs: A({ STR: 13, DEX: 11, CON: 11 }), traits: ['Strong'] }],
+  [193, 'every goal', { skills: { Melee: 5, Leadership: 5, Smithing: 5, Survival: 3.5 }, attrs: A({ STR: 14, DEX: 11, CON: 11 }), traits: ['Sanguine'] }],
+  [299, 'every goal and achievement', { skills: { Melee: 5, Leadership: 5, Smithing: 5, Doctor: 5, Cooking: 4.5 }, attrs: A({ STR: 15, CON: 11 }), traits: ['Sanguine', 'Strong', 'Brave'] }]]
 $('#pex').replaceChildren(...EX.map(([b, w, m]) => { const e = el(`<div class="ex"><div class="n">${b}</div><div><b>${w[0].toUpperCase() + w.slice(1)}</b><p>${Object.entries(m.skills).map(([k, s]) => k + ' ' + stT(s)).join(', ')}. ${ATTRS.filter(a => m.attrs[a] !== 10).map(a => a + ' ' + m.attrs[a]).join(', ')}.${m.traits.length ? ' ' + m.traits.join(', ') + '.' : ''} <span class="so">${worth(m)} spent</span></p></div><button class="big">Open it</button></div>`); e.querySelector('button').onclick = () => { MK.budget(b); MK.set(x => { x.skills = { ...m.skills }; x.attrs = { ...m.attrs }; x.traits = [...m.traits] }); show(1); scrollTo(0, 0) }; return e }))
 document.querySelectorAll('[data-has]').forEach(b => b.addEventListener('click', () => MK.paint())) }
