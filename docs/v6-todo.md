@@ -13,9 +13,9 @@ Left:
 | | What | Where it stands |
 |---|---|---|
 | A8 | **The Goods page:** a page of its own for all goods | to conceptualize, next after the rules (pt 3747); there are the goods bar, the list that opens from it and a good's popup |
-| A3 | **The key art:** the one big picture of the game | last of all |
-| A4 | **The game's logo:** Fort Misfits | last of all |
-| A5 | **The Steam page's pictures,** made from the key art | last of all |
+| A3 | **The key art:** the one big picture of the game | once the game is playable (pt 3792) |
+| A4 | **The game's logo:** Fort Misfits | once the game is playable (pt 3792) |
+| A5 | **The Steam page's pictures,** made from the key art | once the game is playable (pt 3792) |
 
 Not drawn, and nothing to draw: they follow an accepted screen (*Claude's reading*): "skip battle" (C11), the warning before building (C9), the switch for sharing art (C8), changing the flag later (the picker of the new company), the credits for music and fonts (a general dialog). A bedroom (C5) gets a picture once it is designed.
 

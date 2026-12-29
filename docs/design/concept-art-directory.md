@@ -271,6 +271,6 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| Later | Key art | The one big picture of the game; also behind the title screen |  | Last of all |  |
-| Later | The game's name as a logo | Fort Misfits |  | Last of all |  |
-| Later | Steam page pictures | The shop's banners and icons in their fixed sizes |  | Last of all, from the key art |  |
+| Later | Key art | The one big picture of the game; also behind the title screen |  | Once the game is playable |  |
+| Later | The game's name as a logo | Fort Misfits |  | Once the game is playable |  |
+| Later | Steam page pictures | The shop's banners and icons in their fixed sizes |  | Once the game is playable, from the key art |  |
