@@ -7956,42 +7956,6 @@
   }
  },
  {
-  "id": "thrall-doctor-2",
-  "concept": {
-   "idle": "presents his bandage roll, heels together, awaiting orders",
-   "sad": "strokes his faded red armband, head bowed",
-   "leisure": "rereads his general's old letter, lips moving",
-   "rest": "sleeps sitting up, fist still on heart",
-   "talk": "salutes mid-report, bandage roll pinned under chin",
-   "angry": "stamps to attention, fists shaking at his seams",
-   "surprised": "shields his burst trousers with one tiny bandage square",
-   "celebrate": "tosses the bandage roll high like a streamer",
-   "work": "winds a bandage round a seated soldier's head",
-   "walk": "bandage roll under left arm, right arm swinging",
-   "blow": "about-turns sharply, thick tail slamming into their ribs"
-  },
-  "art": {
-   "who": "Dragonkin man, big heavy bear build with a round belly, glossy bronze scales, cream chest, short stout horns, blunt snout, thick smooth tail",
-   "idle": "He stands with heels together, holding out his bandage roll on both palms, eager to help.",
-   "sad": "He strokes the faded red armband on his arm, head bowed, quietly grieving.",
-   "leisure": "He reads a worn old letter held close to his snout, smiling fondly.",
-   "rest": "He sleeps sitting up with his legs crossed, fist on his heart, smiling peacefully.",
-   "talk": "He salutes smartly to the right, speaking earnestly, a bandage roll pinned under his chin.",
-   "angry": "He winds a bandage tightly round his own snout to hold back angry words, eyes blazing.",
-   "surprised": "He clutches one tiny square of bandage over his burst trousers, knees together, blushing in shock.",
-   "torn": "the trousers burst open along both thighs, the smock in shreds, hips covered",
-   "celebrate": "He tosses his bandage roll high, the long strip streaming down around him, beaming proudly.",
-   "a": "He bends over a soldier on a stool, pressing a bandage roll to his wrapped brow, earnest.",
-   "b": "He stands tall, pulling the bandage out long above the soldier's head, which tilts along, proud.",
-   "other": "soldier",
-   "windup": "He twists away to the left on one foot, thick tail drawn back high, frowning earnestly.",
-   "attack": "He spins round and slams his thick tail out to the right, his whole weight behind it.",
-   "carry": "Bandage roll tucked under the left arm",
-   "swing": "right",
-   "grip": "right hand"
-  }
- },
- {
   "id": "thrall-doctor-3",
   "concept": {
    "idle": "clicks his forceps open beside an unmoved face",
@@ -8096,6 +8060,42 @@
    "attack": "He lunges to the right, driving one flat palm out at full reach, back straight, face blank.",
    "carry": "Full medicine cup level in the right hand",
    "swing": "none",
+   "grip": "right hand"
+  }
+ },
+ {
+  "id": "thrall-doctor-6",
+  "concept": {
+   "idle": "presents his bandage roll, heels together, awaiting orders",
+   "sad": "strokes his plain dark-olive arm band, head bowed",
+   "leisure": "rereads his general's old letter, lips moving",
+   "rest": "sleeps sitting up, fist still on heart",
+   "talk": "salutes mid-report, bandage roll pinned under chin",
+   "angry": "stamps to attention, fists shaking at his seams",
+   "surprised": "shields his burst trousers with one tiny bandage square",
+   "celebrate": "tosses the bandage roll high like a streamer",
+   "work": "winds a bandage round a seated soldier's head",
+   "walk": "bandage roll under left arm, right arm swinging",
+   "blow": "about-turns sharply, thick tail slamming into their ribs"
+  },
+  "art": {
+   "who": "Dragonkin man, big heavy bear build with a round belly, glossy bronze scales, cream chest, short stout horns, blunt snout, thick smooth tail",
+   "idle": "He stands with heels together, holding out his bandage roll on both palms, eager to help.",
+   "sad": "He strokes the plain dark-olive arm band on his arm, head bowed, quietly grieving.",
+   "leisure": "He reads a worn old letter held close to his snout, smiling fondly.",
+   "rest": "He sleeps sitting up with his legs crossed, fist on his heart, smiling peacefully.",
+   "talk": "He salutes smartly to the right, speaking earnestly, a bandage roll pinned under his chin.",
+   "angry": "He winds a bandage tightly round his own snout to hold back angry words, eyes blazing.",
+   "surprised": "He clutches one tiny square of bandage over his burst trousers, knees together, blushing in shock.",
+   "torn": "the trousers burst open along both thighs, the smock in shreds, hips covered",
+   "celebrate": "He tosses his bandage roll high, the long strip streaming down around him, beaming proudly.",
+   "a": "He bends over a soldier on a stool, pressing a bandage roll to his wrapped brow, earnest.",
+   "b": "He stands tall, pulling the bandage out long above the soldier's head, which tilts along, proud.",
+   "other": "soldier",
+   "windup": "He twists away to the left on one foot, thick tail drawn back high, frowning earnestly.",
+   "attack": "He spins round and slams his thick tail out to the right, his whole weight behind it.",
+   "carry": "Bandage roll tucked under the left arm",
+   "swing": "right",
    "grip": "right hand"
   }
  },
@@ -9504,7 +9504,7 @@
   }
  },
  {
-  "id": "thrall-nature-5",
+  "id": "thrall-nature-6",
   "concept": {
    "idle": "cradles the huge date bunch like a baby",
    "sad": "hugs the date bunch, long snout buried in it",

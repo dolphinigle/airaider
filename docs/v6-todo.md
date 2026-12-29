@@ -12,7 +12,7 @@ Left:
 
 | | What | Where it stands |
 |---|---|---|
-| A8 | **The Goods page:** a page of its own for all goods | three layouts wait for the designer (E-0742; pt 3747): https://claude.ai/artifact/CpbumEhtNkUQdZ7mR8VxAD; there are the goods bar, the list that opens from it and a good's popup |
+| A8 | **The Goods page:** a page of its own for all goods | one filterable list by building, and the chain in the popup, wait for the designer (E-0742; pt 3798): https://claude.ai/artifact/CpbumEhtNkUQdZ7mR8VxAD; there are the goods bar, the list that opens from it and a good's popup |
 | A3 | **The key art:** the one big picture of the game | once the game is playable (pt 3792) |
 | A4 | **The game's logo:** Fort Misfits | once the game is playable (pt 3792) |
 | A5 | **The Steam page's pictures,** made from the key art | once the game is playable (pt 3792) |
@@ -25,7 +25,6 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B1 | **Sprites of the mercs and thralls:** all drawn and accepted (pt 3733) but nine heavy men, whose splash is drawn once more first | 9 | to do ([late-fixes.md](../experiments/E-0710-the-cast-mended-varied-work-pictures-fewer-bells-the-missing/body/late-fixes.md)) |
 | B25 | **A second picture for every event,** so a man and a woman lead in turn; after it one with men only | 6,081, then about 5,000 | the first in work, the second paused (pt 3693, [E-0553](../experiments/E-0553-the-event-list-from-scratch-4-000-events-dealt-by-place-tone/README.md)) |
 
 ### Texts
@@ -34,19 +33,18 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 |---|---|---|---|
 | B17 | **What a merc says at each curio** | every curio, by personality | parked: one line a personality serves for now (point 2881, E-0689) |
 | B22 | **Background stories for the game without AI:** a unit's bio, written beforehand | a huge number, to settle | to do (FT-172) |
-| B23 | **A name for every pair of archetypes,** for the game without AI ("Stoic himbo") | up to 26,980, since A × B is not B × A (pt 3793) | written, waits for the designer (FT-173, E-0743) |
 
 ### Sounds
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B18 | **Voices for the new personalities:** 13 of mercs, 3 of thralls, and the missing gender of three older ones | about 35 sets | to do ([archetypes.md](design/archetypes.md)) |
+| B18 | **Voices for the new personalities:** 13 of mercs, 3 of thralls, the missing gender of three older ones, and the berserker | 36 sets | the lines are written; waits for the designer: which voice model (a trial is proposed), then recording ([E-0745](../experiments/E-0745-voices-for-the-13-new-personalities-3-new-dispositions-and-3/README.md)) |
 
 ### Data
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B30 | **The 13 new personalities and 3 dispositions in the rules:** the traits that deal them, a temperament for their art | 16 | to do ([archetypes.md](design/archetypes.md), "For v6 they also need") |
+| B30 | **The 13 new personalities and 3 dispositions in the rules:** the traits that deal them, a temperament for their art | 16 | proposed, waits for the designer: https://claude.ai/artifact/Vkqgr1d93cpp2iF79Cz24X ([E-0746](../experiments/E-0746-which-traits-lead-to-the-13-new-personalities-and-the-dispos/README.md)) |
 | B32 | **Effect marks on the unit pictures:** where effects, trails and shots start | 6,212 merc and thrall sheets, 4,608 enemies, 72 envoys | *in work*: mercs and thralls (E-0738, folder 1's E-0737); then the enemies, then the envoys; [effect-points.md](design/effect-points.md) |
 | B33 | **Effect marks on the places:** the table says which, one look says where | 4,320 quest rooms, 438 fort rooms and front pieces, 85 in other seasons, 6 foyers of the reveal, title and world map, the last of the 14 lands | rooms and foyers: full run on since 29 December (E-0744 `bulk.py`, point 3807); title, world map and lands to do |
 | B34 | **The curios' effects by the table:** what moves before and after, what each skill sets off; clears the false "breath" and "glint" marks | 4,680 | full run on, after the rooms (E-0744) |

@@ -147,55 +147,6 @@
   "kind": "thrall",
   "group": "thrall-spirit",
   "job": "Spirit (top skill of a combat thrall: a gladiator)",
-  "id": "thrall-spirit-4",
-  "name": "Tribal ox-spirit herdsman thrall",
-  "archetypeFamily": "nice guy",
-  "twist": "A friendly Tribal herdsman whose ox spirit guards the others and who is content to serve.",
-  "personality": "friendly, kind, steady, content, protective",
-  "expression": "a warm crinkle-eyed smile",
-  "face": "a Tribal face: deep brown skin, short tight black curls, a full rounded black beard, kind dark eyes, a broad nose, wide high cheekbones",
-  "body": "bear",
-  "bodyText": "big burly bear build, broad deep-brown chest and shoulders, thick arms, a wide, firm, solid middle",
-  "mark": "",
-  "heightCm": 184,
-  "bulge": "large",
-  "clothingFamily": "",
-  "clothingSubtype": "rags: wound cloth trunks",
-  "clothes": "short ochre-stained cloth trunks wound tight at the hips and frayed at the legs, a worn strip of plain hide tied as an armband on one upper arm, bare chest, belly, legs and feet",
-  "palette": [
-   [
-    "plain hide",
-    "#8a6a4c"
-   ],
-   [
-    "ash",
-    "#8d8a84"
-   ],
-   [
-    "ochre",
-    "#b5894a"
-   ]
-  ],
-  "kit": "a carved ox-horn cup in one hand, a sturdy ochre-glowing ox spirit the size of a calf standing beside him",
-  "variant": "ox spirit",
-  "work": "Animal Handling: keeper, bottle-feeds a baby wyvern curled in the straw at the zoo",
-  "heritage": "tribal",
-  "skin": "brown",
-  "dress": "southern",
-  "disposition": "Content in slavery",
-  "before": "A cattle herder for his clan's grazing lands",
-  "clothesKind": "rags",
-  "ragsCut": "bare",
-  "restraintWeight": "very light",
-  "restraint": "A thin rawhide cord collar tied snug round his thick neck, its front smooth and plain all the way round.",
-  "jobPiece": "carved ox-horn cup",
-  "keepsake": "",
-  "lowerGarment": "short ochre-stained cloth trunks wound tight at the hips"
- },
- {
-  "kind": "thrall",
-  "group": "thrall-spirit",
-  "job": "Spirit (top skill of a combat thrall: a gladiator)",
   "id": "thrall-spirit-5",
   "name": "Indian headman's-bodyguard thrall",
   "archetypeFamily": "blind loyalist",
@@ -239,5 +190,54 @@
   "restraint": "His wrists roped together with rough rope, and a rawhide cord collar tied round his neck, its front smooth and plain all the way round.",
   "jobPiece": "carved elephant-head staff",
   "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-6",
+  "name": "Tribal ox-spirit herdsman thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly Tribal herdsman whose ox spirit guards the others and who is content to serve.",
+  "personality": "friendly, kind, steady, content, protective",
+  "expression": "a warm crinkle-eyed smile",
+  "face": "a Tribal face: deep brown skin, short tight black curls, a full rounded black beard, kind dark eyes, a broad nose, wide high cheekbones",
+  "body": "bear",
+  "bodyText": "big burly bear build, broad deep-brown chest and shoulders, thick arms, a wide, firm, solid middle",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "rags: wound cloth trunks",
+  "clothes": "short ochre-stained cloth trunks wound tight at the hips and frayed at the legs, a worn strip of plain hide tied as an armband on one upper arm, bare chest, belly, legs and feet",
+  "palette": [
+   [
+    "plain hide",
+    "#8a6a4c"
+   ],
+   [
+    "ash",
+    "#8d8a84"
+   ],
+   [
+    "ochre",
+    "#b5894a"
+   ]
+  ],
+  "kit": "a carved ox-horn cup in one hand, a sturdy ochre-glowing ox spirit the size of a calf standing beside him",
+  "variant": "ox spirit",
+  "work": "Animal Handling: keeper, bottle-feeds a baby wyvern curled in the straw at the zoo",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Content in slavery",
+  "before": "A cattle herder for his clan's grazing lands",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide cord collar tied snug round his thick neck, its front smooth and plain all the way round.",
+  "jobPiece": "carved ox-horn cup",
+  "keepsake": "",
+  "lowerGarment": "short ochre-stained cloth trunks wound tight at the hips"
  }
 ]

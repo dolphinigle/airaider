@@ -9792,42 +9792,6 @@
   }
  },
  {
-  "id": "thrall-spirit-4",
-  "concept": {
-   "idle": "leans an elbow on his ox, horn cup ready",
-   "sad": "strokes an old cowbell, keeping its clapper still",
-   "leisure": "polishes his ox's horns with a buttered rag",
-   "rest": "eats porridge from the pot, ox licking the spoon",
-   "talk": "pats his belly, beckoning someone to sit",
-   "angry": "paws the dirt barefoot, head lowered beside ox",
-   "surprised": "clings round his ox's neck, trunks ripped ragged",
-   "celebrate": "stamps a herdsman's leaping dance, belly bouncing",
-   "work": "pours milk from his horn over the shrine stone",
-   "walk": "one hand on the ox's back, cup at his hip",
-   "blow": "slams his great belly forward, ox shoving behind"
-  },
-  "art": {
-   "who": "Tribal man, big burly bear build, round belly, deep brown skin, short black curls, full rounded beard, carved horn cup, small ochre-glowing ox spirit.",
-   "idle": "He leans an elbow on his little ox's back, horn cup in hand, smiling contentedly.",
-   "sad": "He sits stroking an old cowbell, holding its clapper still, his little ox leaning against him.",
-   "leisure": "He polishes his little ox's horns with a rag, humming happily while it closes its eyes.",
-   "rest": "He sits cross-legged, hugging a porridge pot, chuckling as his little ox licks his spoon.",
-   "talk": "He pats his round belly and beckons warmly to the right, inviting somebody to sit down.",
-   "angry": "He paws the dirt with one bare foot, head lowered beside his little ox, both glaring.",
-   "surprised": "He clings with both arms round his little ox's neck, wide-eyed, his trunks ripped ragged.",
-   "torn": "the trunks ripped ragged up both thighs, the hide armband torn and dangling",
-   "celebrate": "He leaps high with both knees tucked up, belly bouncing, arms flung wide, laughing.",
-   "a": "He stands holding his full horn cup upright above a small shrine stone, smiling warmly.",
-   "b": "He leans forward and tips the horn cup, pouring milk over the small shrine stone, smiling warmly.",
-   "other": "",
-   "windup": "He leans far back to the left, horn cup raised high, his little ox bracing behind him.",
-   "attack": "He slams his belly forward to the right, cup thrust out, his little ox shoving from behind.",
-   "carry": "Horn cup at right hip, left hand on ox",
-   "swing": "none",
-   "grip": "right hand"
-  }
- },
- {
   "id": "thrall-spirit-5",
   "concept": {
    "idle": "stands guard, roped hands stacked on elephant staff",
@@ -9861,6 +9825,42 @@
    "carry": "Staff upright in both roped hands",
    "swing": "none",
    "grip": "both hands"
+  }
+ },
+ {
+  "id": "thrall-spirit-6",
+  "concept": {
+   "idle": "leans an elbow on his ox, horn cup ready",
+   "sad": "strokes an old cowbell, keeping its clapper still",
+   "leisure": "polishes his ox's horns with a buttered rag",
+   "rest": "eats porridge from the pot, ox licking the spoon",
+   "talk": "pats his belly, beckoning someone to sit",
+   "angry": "paws the dirt barefoot, head lowered beside ox",
+   "surprised": "clings round his ox's neck, trunks ripped ragged",
+   "celebrate": "stamps a herdsman's leaping dance, belly bouncing",
+   "work": "pours milk from his horn over the shrine stone",
+   "walk": "one hand on the ox's back, cup at his hip",
+   "blow": "slams his great belly forward, ox shoving behind"
+  },
+  "art": {
+   "who": "Tribal man, big burly bear build, round belly, deep brown skin, short black curls, full rounded beard, carved horn cup, big-horned ochre-glowing ox spirit.",
+   "idle": "He leans an elbow on his horned ox's back, horn cup in hand, smiling contentedly.",
+   "sad": "He sits stroking an old cowbell, holding its clapper still, his horned ox leaning against him.",
+   "leisure": "He polishes his horned ox's horns with a rag, humming happily while it closes its eyes.",
+   "rest": "He sits cross-legged, hugging a porridge pot, chuckling as his horned ox licks his spoon.",
+   "talk": "He pats his round belly and beckons warmly to the right, inviting somebody to sit down.",
+   "angry": "He paws the dirt with one bare foot, head lowered beside his horned ox, both glaring.",
+   "surprised": "He clings with both arms round his horned ox's neck, wide-eyed, his trunks ripped ragged.",
+   "torn": "the trunks ripped ragged up both thighs, the hide armband torn and dangling",
+   "celebrate": "He leaps high with both knees tucked up, belly bouncing, arms flung wide, laughing.",
+   "a": "He stands holding his full horn cup upright above a small shrine stone, smiling warmly.",
+   "b": "He leans forward and tips the horn cup, pouring milk over the small shrine stone, smiling warmly.",
+   "other": "",
+   "windup": "He leans far back to the left, horn cup raised high, his horned ox bracing behind him.",
+   "attack": "He slams his belly forward to the right, cup thrust out, his horned ox shoving from behind.",
+   "carry": "Horn cup at right hip, left hand on ox",
+   "swing": "none",
+   "grip": "right hand"
   }
  },
  {
@@ -10872,42 +10872,6 @@
   }
  },
  {
-  "id": "weapon-and-shield-3",
-  "concept": {
-   "idle": "pats his big belly, leaning on his tall shield",
-   "sad": "strokes a young warrior's outgrown bead bracelet",
-   "leisure": "whistles through a grass blade between his thumbs",
-   "rest": "naps under his tall hide shield, toes poking out",
-   "talk": "tugs his greying beard, confessing a youthful blunder",
-   "angry": "plants fists on hips, foot tapping sternly",
-   "surprised": "ducks with arms over head, breeches seams splitting",
-   "celebrate": "belly-laughs, slapping his thigh with tears flowing",
-   "work": "teaching a recruit the stamping war dance",
-   "walk": "spear on right shoulder, shield on left arm",
-   "blow": "jabs the short spear around the shield's edge"
-  },
-  "art": {
-   "who": "Tribal African man, heavy bear build with a wide, firm, solid middle, greying beard, mauve cow-tail ruff collar and tall sky-blue-striped hide shield",
-   "idle": "He leans on his tall upright hide shield and pats his belly, smiling warmly.",
-   "sad": "He bows his head over a tiny bead bracelet in his palm, stroking it with wet eyes.",
-   "leisure": "He plucks a little thumb piano held against his chest, swaying, eyes closed, smiling.",
-   "rest": "He sits hauling one bare foot up over his belly to find a thorn, chuckling.",
-   "talk": "He tugs his greying beard and leans to the right, sheepishly confessing with a grin.",
-   "angry": "He stands with fists on his hips, tapping one bare foot, scolding like a stern father.",
-   "surprised": "He ducks with both arms over his head, knees knocking, his breeches bursting at the seams.",
-   "torn": "the breeches split along both thighs, the ruff collar torn and hanging off one shoulder",
-   "celebrate": "He throws his head back in a belly laugh, slapping his thigh, happy tears flowing.",
-   "a": "He lifts one knee high, spear and hide shield flung wide, a recruit copying him, laughing.",
-   "b": "He stamps down, clapping the spear shaft against his hide shield, the recruit stamping too, beaming proudly.",
-   "other": "recruit",
-   "windup": "He crouches back to the left behind his tall shield, short spear drawn back high, grinning fiercely.",
-   "attack": "He lunges to the right and thrusts the short spear far out past his shield's edge, roaring.",
-   "carry": "Spear on right shoulder, shield on left arm",
-   "swing": "none",
-   "grip": "right hand"
-  }
- },
- {
   "id": "weapon-and-shield-4",
   "concept": {
    "idle": "hugs his turtle-shell shield to his chest",
@@ -10940,6 +10904,42 @@
    "attack": "He swings the wooden club far out to the right, stumbling after it, eyes squeezed shut.",
    "carry": "Shell on his back, club low in right hand",
    "swing": "left",
+   "grip": "right hand"
+  }
+ },
+ {
+  "id": "weapon-and-shield-5",
+  "concept": {
+   "idle": "pats his big belly, leaning on his tall shield",
+   "sad": "strokes a young warrior's outgrown bead bracelet",
+   "leisure": "whistles through a grass blade between his thumbs",
+   "rest": "naps under his tall hide shield, toes poking out",
+   "talk": "tugs his greying beard, confessing a youthful blunder",
+   "angry": "plants fists on hips, foot tapping sternly",
+   "surprised": "ducks with arms over head, breeches seams splitting",
+   "celebrate": "belly-laughs, slapping his thigh with tears flowing",
+   "work": "teaching a recruit the stamping war dance",
+   "walk": "spear on right shoulder, shield on left arm",
+   "blow": "jabs the short spear around the shield's edge"
+  },
+  "art": {
+   "who": "Tribal African man, heavy bear build with a wide, firm, solid middle, greying beard, mauve cow-tail ruff collar and tall sky-blue-striped hide shield",
+   "idle": "He leans on his tall upright hide shield and pats his belly, smiling warmly.",
+   "sad": "He bows his head over a tiny bead bracelet in his palm, stroking it with wet eyes.",
+   "leisure": "He plucks a little thumb piano held against his chest, swaying, eyes closed, smiling.",
+   "rest": "He sits hauling one bare foot up over his belly to find a thorn, chuckling.",
+   "talk": "He tugs his greying beard and leans to the right, sheepishly confessing with a grin.",
+   "angry": "He stands with fists on his hips, tapping one bare foot, scolding like a stern father.",
+   "surprised": "He ducks with both arms over his head, knees knocking, his breeches bursting at the seams.",
+   "torn": "the breeches split along both thighs, the ruff collar torn and hanging off one shoulder",
+   "celebrate": "He throws his head back in a belly laugh, slapping his thigh, happy tears flowing.",
+   "a": "He lifts one knee high, spear and hide shield flung wide, a recruit copying him, laughing.",
+   "b": "He stamps down, clapping the spear shaft against his hide shield, the recruit stamping too, beaming proudly.",
+   "other": "recruit",
+   "windup": "He crouches back to the left behind his tall shield, short spear drawn back high, grinning fiercely.",
+   "attack": "He lunges to the right and thrusts the short spear far out past his shield's edge, roaring.",
+   "carry": "Spear on right shoulder, shield on left arm",
+   "swing": "none",
    "grip": "right hand"
   }
  }

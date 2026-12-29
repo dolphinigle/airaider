@@ -44,7 +44,7 @@ The designer (D-1103 point 3804): "oversee particle work. specifically, marking 
 | Envoys, 20 | 55 | 37 / 11 / 7 | "glint" on things that merely shine; two drips of a handed-over job |
 
 - **The second look must ask the right thing.** On rooms and curios: is it painted there? On people most effects are not painted, the game adds them (sleep, sweat, dust, a curse): the same question threw out 67 of 139, good ones too. `unitcheck.py` asks for the right *spot* instead.
-- The attack plays on the accepted fight stage. Haiku on the stills: 18 of 20 enemies fine, all 20 envoys but one where the sweep crosses the fighter.
+- The attack plays on the accepted fight stage. Haiku on the stills: 18 of 20 enemies and 18 of 20 envoys fine (a sweep that crosses the fighter, a blow that falls short).
 - Enemies have no height in their table; 180 cm is used for all here.
 
 ## The full run

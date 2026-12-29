@@ -83,47 +83,6 @@
   "kind": "merc",
   "group": "weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style)",
-  "id": "weapon-and-shield-3",
-  "name": "Tribal hide-shield father",
-  "archetypeFamily": "daddy",
-  "twist": "A fatherly Tribal shield bearer who keeps young warriors behind his tall hide shield and laughs warmly.",
-  "personality": "warm, protective, jovial, patient, proud",
-  "expression": "broad warm laugh, crinkled eyes",
-  "face": "a Tribal face, deep brown skin, a broad nose, high round cheekbones, laugh lines, warm dark brown eyes, short black hair under a woven headring, a full greying beard",
-  "body": "bear",
-  "bodyText": "heavy bear build, broad shoulders, thick arms, a wide, firm, solid middle, deep brown skin over chest and back",
-  "mark": "",
-  "heightCm": 183,
-  "bulge": "large",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "tufted collar with bare chest and breeches",
-  "clothes": "a thick ruff collar of mauve cow-tail tufts around the neck, bare broad chest and belly, snug knee-length ox-hide breeches with plains-sky beaded lacing down the side seams, a plain hide belt with nothing hanging from it, mauve tufted calf bands, bare feet",
-  "lowerGarment": "snug knee-length ox-hide breeches",
-  "palette": [
-   [
-    "ox hide brown",
-    "#8c4a2a"
-   ],
-   [
-    "plains sky",
-    "#5aa7d6"
-   ],
-   [
-    "tuft mauve",
-    "#c9a2bb"
-   ]
-  ],
-  "kit": "a short broad-bladed stabbing spear and a tall oval ox-hide shield with a sky-blue painted stripe",
-  "variant": "stabbing spear, tall hide shield",
-  "work": "Cooking: runs the mess hall's great stew pots and feeds the whole company",
-  "heritage": "tribal",
-  "skin": "brown",
-  "dress": "southern"
- },
- {
-  "kind": "merc",
-  "group": "weapon-and-shield",
-  "job": "Weapon and shield (Melee fighting style)",
   "id": "weapon-and-shield-4",
   "name": "Island turtle-shell shield bearer",
   "archetypeFamily": "innocent sweetheart",
@@ -159,5 +118,46 @@
   "heritage": "beach",
   "skin": "tanned",
   "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-5",
+  "name": "Tribal hide-shield father",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly Tribal shield bearer who keeps young warriors behind his tall hide shield and laughs warmly.",
+  "personality": "warm, protective, jovial, patient, proud",
+  "expression": "broad warm laugh, crinkled eyes",
+  "face": "a Tribal face, deep brown skin, a broad nose, high round cheekbones, laugh lines, warm dark brown eyes, short black hair under a woven headring, a full greying beard",
+  "body": "bear",
+  "bodyText": "heavy bear build, broad shoulders, thick arms, a wide, firm, solid middle, deep brown skin over chest and back",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "tufted collar with bare chest and breeches",
+  "clothes": "a thick ruff collar of mauve cow-tail tufts around the neck, bare broad chest and belly, snug knee-length ox-hide breeches with plains-sky beaded lacing down the side seams, a plain hide belt with nothing hanging from it, mauve tufted calf bands, bare feet",
+  "lowerGarment": "snug knee-length ox-hide breeches",
+  "palette": [
+   [
+    "ox hide brown",
+    "#8c4a2a"
+   ],
+   [
+    "plains sky",
+    "#5aa7d6"
+   ],
+   [
+    "tuft mauve",
+    "#c9a2bb"
+   ]
+  ],
+  "kit": "a short broad-bladed stabbing spear and a tall oval ox-hide shield with a sky-blue painted stripe",
+  "variant": "stabbing spear, tall hide shield",
+  "work": "Cooking: runs the mess hall's great stew pots and feeds the whole company",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
  }
 ]

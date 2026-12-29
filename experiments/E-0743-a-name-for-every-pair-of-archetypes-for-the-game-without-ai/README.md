@@ -2,10 +2,10 @@
 id: E-0743
 title: A name for every pair of archetypes, for the game without AI
 date: 2026-12-29
-status: running           # planned | running | done | abandoned
+status: done           # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Can one short table, a line per archetype, name every pair of archetypes well enough for the game without AI?
-verdict:                  # one line, filled in when done: the answer
+verdict: "Yes: one line an archetype (a describing word, a noun) names all 26,952 ordered pairs; 32 exceptions by hand. Accepted (point 3801)."
 decisions: [D-1103]       # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -40,8 +40,4 @@ Choices in the table, Claude's, for the designer to rule on:
 
 ## Verdict
 
-Not ruled yet: a few dozen go to the designer first.
-
-## Next
-
-After the ruling: the words changed in `table.txt`, then `names.json` into v6 (FT-173).
+Accepted by the designer (point 3801): "just accept them". `names.json` is what the game takes.

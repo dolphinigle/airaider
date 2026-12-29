@@ -49,52 +49,6 @@
   "kind": "thrall",
   "group": "thrall-doctor",
   "job": "Doctor (top skill of a thrall)",
-  "id": "thrall-doctor-2",
-  "name": "Dragonkin army-medic thrall",
-  "archetypeFamily": "blind loyalist",
-  "twist": "A faithful dragonkin army medic who served one general for years and obeys his master without question.",
-  "personality": "faithful, obedient, steady, earnest, gentle-handed",
-  "expression": "an earnest, attentive gaze with a small ready nod, waiting for the next order",
-  "face": "an adult dragon's face with deep glossy bronze scales and a cream lower jaw and throat, a short, broad, blunt snout, heavy rounded cheeks, a thick soft jaw, a short row of rounded spikes along the chin, short, stout, softly polished bronze dragon horns raked back, smooth sides to his head, no ears, warm earnest amber eyes with slit pupils; no head hair: smooth bronze scales over his crown between the horns",
-  "body": "bear",
-  "bodyText": "big heavy bear build, broad thick shoulders, strong heavy arms, a full rounded chest over a wide, firm, solid middle, thick sturdy thighs; deep glossy bronze scales all over, a cream scaled chest and belly, a thick smooth bronze tail",
-  "mark": "",
-  "heightCm": 188,
-  "bulge": "large",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a torn sleeveless field-hospital smock in faded army grey, slit open down the chest from collar to hem to show his cream scaled chest and the top of his belly, its ragged hem ending at the waist, bandage-linen stitching along the frayed armholes, snug patched army-grey wool trousers with bandage-linen patches at both knees, a plain rope belt with nothing hanging from it, bare clawed feet",
-  "palette": [
-   [
-    "faded army grey",
-    "#7c7f78"
-   ],
-   [
-    "bandage linen",
-    "#cfc6ae"
-   ],
-   [
-    "faded red",
-    "#9a4a3e"
-   ]
-  ],
-  "kit": "a thick roll of clean linen bandages",
-  "variant": "linen bandage roll",
-  "work": "Doctor: dresses and binds wounds in the infirmary",
-  "disposition": "Blind loyalty",
-  "before": "An army medic who served one general for years",
-  "clothesKind": "rags",
-  "ragsCut": "open",
-  "restraintWeight": "very light",
-  "restraint": "A thin braided rawhide cord collar sits snug round his thick neck, its front smooth and plain all the way round.",
-  "jobPiece": "a roll of linen bandages",
-  "keepsake": "a faded red general's armband tied round his left upper arm",
-  "lowerGarment": "snug patched army-grey wool trousers"
- },
- {
-  "kind": "thrall",
-  "group": "thrall-doctor",
-  "job": "Doctor (top skill of a thrall)",
   "id": "thrall-doctor-3",
   "name": "Dragonkin ship's-surgeon thrall",
   "archetypeFamily": "ruthless pragmatist",
@@ -226,5 +180,51 @@
   "restraint": "none",
   "jobPiece": "a small pewter medicine cup",
   "keepsake": "a pewter-framed sandglass at his belt for timing pulses"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-6",
+  "name": "Dragonkin army-medic thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "A faithful dragonkin army medic who served one general for years and obeys his master without question.",
+  "personality": "faithful, obedient, steady, earnest, gentle-handed",
+  "expression": "an earnest, attentive gaze with a small ready nod, waiting for the next order",
+  "face": "an adult dragon's face with deep glossy bronze scales and a cream lower jaw and throat, a short, broad, blunt snout, heavy rounded cheeks, a thick soft jaw, a short row of rounded spikes along the chin, short, stout, softly polished bronze dragon horns raked back, smooth sides to his head, no ears, warm earnest amber eyes with slit pupils; no head hair: smooth bronze scales over his crown between the horns",
+  "body": "bear",
+  "bodyText": "big heavy bear build, broad thick shoulders, strong heavy arms, a full rounded chest over a wide, firm, solid middle, thick sturdy thighs; deep glossy bronze scales all over, a cream scaled chest and belly, a thick smooth bronze tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn sleeveless field-hospital smock in faded army grey, slit open down the chest from collar to hem to show his cream scaled chest and the top of his belly, its ragged hem ending at the waist, bandage-linen stitching along the frayed armholes, snug patched army-grey wool trousers with bandage-linen patches at both knees, a plain rope belt with nothing hanging from it, bare clawed feet",
+  "palette": [
+   [
+    "faded army grey",
+    "#7c7f78"
+   ],
+   [
+    "bandage linen",
+    "#cfc6ae"
+   ],
+   [
+    "faded red",
+    "#9a4a3e"
+   ]
+  ],
+  "kit": "a thick roll of clean linen bandages",
+  "variant": "linen bandage roll",
+  "work": "Doctor: dresses and binds wounds in the infirmary",
+  "disposition": "Blind loyalty",
+  "before": "An army medic who served one general for years",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A thin braided rawhide cord collar sits snug round his thick neck, its front smooth and plain all the way round.",
+  "jobPiece": "a roll of linen bandages",
+  "keepsake": "a faded red general's armband tied round his left upper arm",
+  "lowerGarment": "snug patched army-grey wool trousers"
  }
 ]

@@ -1491,14 +1491,14 @@ The designer, verbatim: "btw add todo: we want for the offline version a HUGE nu
 
 ## FT-173 — v6: a name for every pair of archetypes, for the game without AI
 
-**Status:** to do, v6 content (v6-todo.md B23) · **Reported:** 2026-12-29 (D-1103 point 3689)
+**Status:** done, accepted (D-1103 point 3801, E-0743) · **Reported:** 2026-12-29 (D-1103 point 3689)
 
 The designer, verbatim: "also add todo: for every apri of archetype we want a name too for the offline version".
 
 - **What:** with AI, a unit's one or two archetypes become a phrase of two or three words ("Stoic himbo", "Smug opportunist"; ui-ai.md rule 20). Without AI only the first archetype's name shows. So every pair gets its own ready name.
 - **How many:** 165 archetypes ([archetypes.md](design/archetypes.md)), 13 of them for one gender, make at most 13,490 pairs; pairs that can never be dealt together drop out.
 - **Where it shows:** at the bottom right of the unit's page, in quiet grey, no label (E-0732).
-- **The order matters (point 3793):** A × B is another person than B × A; the front archetype is the dominant one. So every pair has two names, about 27,000 in all. In work: E-0743, one describing word and one noun an archetype, put together by a script.
+- **The order matters (point 3793):** A × B is another person than B × A; the front archetype is the dominant one. So every pair has two names, about 27,000 in all. Done: E-0743 `names.json`.
 - *Claude's:* a name reads as a kind of person, never as a title or an epithet. A few dozen to the designer first.
 
 ## FT-174 — v6: what a faction's envoy says at the quest's start, and the merc's answer
@@ -1510,3 +1510,10 @@ The designer, verbatim: "add todo after this: the envoy dialogue at quest start 
 - **The rules, the accepted lines, how many and how to write them:** [E-0725 README](../experiments/E-0725-faction-envoys-and-leaders-for-v6-who-they-are-then-their-pi/README.md) step 4. **The personalities:** [factions.artifact.html](design/factions.artifact.html). **The scene:** [concept-art.md](design/concept-art.md), "The envoy speaks".
 - **The lines:** the envoys' in E-0725 `openings.jsonl` (by place, in the order of its quest texts), the mercs' in E-0684 `final/`.
 - **To build in v6:** the envoy speaks, then a merc of the squad answers, before the first stop. A quest of ordinary people has no envoy and no such scene (point 3761). AI on: one call writes both, from the quest's text, the envoy's personality and the merc's archetype entry.
+
+## FT-175: Music made by Google's Lyria, maybe later
+
+The designer (2026-12-29), verbatim: "also it seems lyria is pretty cheap and decent for generating music?"; then "just add it, but it seems the music quality is not great actually, kinda random noises mixed in".
+
+- **Not now.** The game's music is chosen and stays; this is for a gap no licensed piece fills. Listen again when a better Lyria comes.
+- The models our Gemini key lists today: `lyria-3.5`, `lyria-4`, and two previews of `lyria-3`. Not tried, and the price and the terms for a sold game not checked. The other ways to make music with AI: [E-0377](../experiments/E-0377-ai-music-for-the-game-options-survey/README.md).
