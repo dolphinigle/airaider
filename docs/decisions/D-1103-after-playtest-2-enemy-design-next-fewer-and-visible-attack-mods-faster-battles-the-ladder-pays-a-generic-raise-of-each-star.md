@@ -7601,3 +7601,7 @@ Next: the remaining concept art (concept-art.md section 7).
 3815. **Google's Batch only for the final sounds, not for experiments** (2026-12-29, the designer). Verbatim: "dont use it for the experiment use it later when we want to generate the final sounds". Core document: [voices.md](../design/voices.md).
 
 3816. **Batch for the voice experiments too** (2026-12-29, the designer, on hearing that 88 clips took about five minutes; replaces point 3815). Verbatim: "ok wait its fine then just use batch" "its fast" "it hoguth its going to take hours".
+
+3820. **The new thrall dispositions in the events: about four new events each, not nine** (2026-12-29, the designer). Asked: "pls check there are changes to thrall dispositions. some get added few renamed. pls propse what events needs to be redone or just minor renames / or make new". To the proposal of 49 new events: "no too many. just have like 4" "per disposition". So Snitch, Oathbound, Repentant and Seasoned have four each (three normal, one small news); Still in charge keeps its four old ones and gets none. The rest of the proposal is done as it stood: the 9 events of Willing are Content in slavery's, 24 of Captured noble's 28 are for a thrall whose background is Noble, 4 are Still in charge's, "Who Dropped the Crate" is the Protector's; no picture is drawn again (E-0553 `dispositions.py`, `dispo_new.py`).
+
+3821. **Protector has nine events** (2026-12-29, the designer). Verbatim: "protector can have 9" "its a common one". One old, seven new normal ones and one small news.

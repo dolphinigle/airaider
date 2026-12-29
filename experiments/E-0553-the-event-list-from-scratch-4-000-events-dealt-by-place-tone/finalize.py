@@ -106,6 +106,7 @@ if __name__ == '__main__':
     import first_sale; first_sale.put_in()  # the first 5★ captive sold through a request, n0887 (D-1103 point 3509)
     import epithets_in; epithets_in.put_in()  # the 271 epithet events, e5480 on, and their four small news, n0888 on (D-1103 points 3491, 3498, 3522)
     import body_new; body_new.put_in()  # the eight new body type events, e5751 on
+    import dispositions; dispositions.put_in()  # Willing and Captured noble are out, Still in charge and Protector are in (D-1103 point 3820)
     import slots; slots.put_in()  # when each comes: must, queued, random, minor (D-1103 point 3433); last
     import envoys; envoys.put_in()  # an envoy is they, a man or a woman (D-1103 point 3497)
     import body_events; body_events.put_in()  # the women's new body types: Toned, Muscular, Plump, Thick (D-1103 points 3574, 3587)
