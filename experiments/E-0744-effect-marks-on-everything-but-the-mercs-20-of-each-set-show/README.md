@@ -49,7 +49,7 @@ The designer (D-1103 point 3804): "oversee particle work. specifically, marking 
 
 ## Second round (point 3811)
 
-- **A glow lives.** Lamps flicker, daylight stands, everything alive or magic swells and dims. A dark and a bright cloud laid over it made smudges on the wall beside; now only the painted bright pixels in the box dim and shine.
+- **A glow lives.** Lamps flicker, daylight stands, everything alive or magic swells and dims, each at its own beat (point 3814; first all at one speed, which looked patterned). A dark and a bright cloud laid over it made smudges on the wall beside; now only the painted bright pixels in the box dim and shine.
 - **Curios: why they were forced.** The AI was asked what *could* move, and guessed ("snapping steel jaws": sparks); old marks were kept whenever a light was painted. `curio2.py`: the text must say it, with the words quoted (code looks them up, and that they name the fire, water, light); an unnamed old mark stays only for fire, smoke, steam, embers, lava, glow, and only if a strict look calls it natural. **17 of 60 have something now** (30 before), 26 of 60 a burst at some skill (48 before).
 - **The reveal hall, by hand** (`hall/`): asked on the whole picture, Haiku gave one box a chandelier; asked on pieces enlarged five times, it found every flame twice at the same spot, 45 flames. `flames2.py` checks each in close-up; `data.py` sizes and groups; `hall.js` plays it (6 to 22 ms a frame at full size without a graphics card).
 - **The ghost with three arms:** Haiku said "two arms" for all eight pictures on the small cut-outs; enlarged and told that a third had been seen, it found the hand behind the staff in "weakened". So an arm count needs an enlarged picture. Drawn again (E-0654 `again4.py`), the old sheet is `raw/ghost-old.png`.
@@ -58,10 +58,9 @@ The designer (D-1103 point 3804): "oversee particle work. specifically, marking 
 
 - **Rooms:** `bulk.py fort season quest`, user unit `airaider-effect-marks`, 5 slots, log `raw/bulk.log`, answers `raw/bulk/<set>/<n>.json` (60 pictures a file, wrong marks out). About 5 minutes a file, 81 files.
 - **Envoys, then enemies when the rooms are done:** `bulk_units.py`, user unit `airaider-unit-marks`, log `raw/units.log`, 24 a file, 195 files. Whoever has a wrong mark is read a second time.
-- Both go on after a stop; `raw/STOP-bulk` ends them; `--count` tells what is done. **Curios wait** for the designer (`bulk.py curio`, already on the strict rule).
+- Both go on after a stop; `raw/STOP-bulk` ends them; `--count` tells what is done. **Curios** (accepted, point 3814): user unit `airaider-curio-marks`, 4 slots, starts when the rooms are done, log `raw/curio.log`.
 
 ## Next
 
-- The designer's word on the 20 new curios, the reveal hall and the ghost.
 - Title, world map and the last of the lands, by hand with Haiku's help.
 - When a set is finished: 20 by chance shown, then all marks into the one data form with `light` (v6-todo B35).

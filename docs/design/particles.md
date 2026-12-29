@@ -510,7 +510,8 @@ The details:
 | `strength` | 1 faint, 2 normal, 3 bright |
 | `when` | `always` (when left out), `works` (only while somebody works there), `burst` (on the blow, touch or landing of that picture) |
 | `behind` | true when it is drawn behind the thing or person |
-| `light` | only for `glow`, how it lives (point 3811): `breathe` for what is alive or magic (egg sacs, mushrooms, crystals, runes, a heart): in about 4 seconds from dimmer than painted to brighter, neighbours one after the other, so a slow wave of light goes over the room; `flicker` for lamps, candles, hearths; `steady` for windows and daylight. Read by code from the thing's name (E-0744 `page.py` `light()`). Only the painted bright pixels dim and shine, never the wall beside them |
+| `light` | only for `glow`, how it lives (point 3811): `breathe` for what is alive or magic (egg sacs, mushrooms, crystals, runes, a heart): from dimmer than painted to brighter, **each at its own beat, so that no pattern shows** (point 3814: `seconds`, below); `flicker` for lamps, candles, hearths; `steady` for windows and daylight. Read by code from the thing's name (E-0744 `page.py` `light()`). Only the painted bright pixels dim and shine, never the wall beside them |
+| `seconds` | how long one swell of a breathing glow lasts, set for each glow by itself; left out, the game draws one between 2.6 and 7.2, a start of its own, and a second, slower swell (1.5 to 2.5 times as long, about a quarter as strong) over it, always the same for the same glow (point 3814) |
 | `motion` | what moves by itself: `sway` from its `pivot` (`top` or `bottom`), or `turn` with its cut-out parts, as in [decorations.md](decorations.md) |
 
 - **`motion` is only for cut-out pictures** (point 3806): decorations, curios, hair and capes; never for a painted room.
