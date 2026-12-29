@@ -16,6 +16,16 @@ def build(land, pics):
         else: L.paste(im, (0, 0))
         full[k] = L; C.alpha_composite(L); a = np.asarray(L)[..., 3] > 128; [A.__setitem__(q, A[q] | a) for q in A]; A[k] = np.zeros(a.shape, bool)
     return C, A
+def wrong(land, e):
+    """faults the designer or the names showed: a stain, moss or slime that 'drips' (only water and ice do); embers marked on one spot (they are in the air of the whole land, a rule)"""
+    s = str(e.get('on')).lower(); return e['kind'] == 'drips' and not re.search(r'water|\bice|icicle|spring|wet', s) or e['kind'] in ('embers', 'smoke') and 'air' in s
+def glows(land, pics, gl):
+    """the glow pictures laid together: what stands before a glowing thing hides its light too"""
+    v = J[land]; O = Image.new('RGB', (3840, 1663))
+    for k in [k for k in ORDER if isinstance(pics.get(k), str)]:
+        im = Image.open(LD + pics[k]).convert('RGBA'); g = Image.open(LD + gl[k]).convert('RGBA') if isinstance(gl.get(k), str) else Image.new('RGBA', im.size); P1 = [(im, g, 0, 0)] if k != 'cutouts' else [(im.crop((x, y, x + w, y + h)), g.crop((x, y, x + w, y + h)), round(ux * U), round(uy * U)) for x, y, w, h, ux, uy, foot, sl in sorted(v['cutouts'], key=lambda c: c[6])]
+        for a, b, x, y in P1: O.paste((0, 0, 0), (x, y), a.split()[3]); t = Image.new('RGB', b.size); t.paste(b, (0, 0), b if b.split()[3].getextrema()[0] < 250 else None); q = O.crop((x, y, x + b.width, y + b.height)); O.paste(Image.fromarray(np.maximum(np.asarray(q), np.asarray(t))), (x, y))
+    return O
 def place(land, lay, e, size):
     """a mark on a layer's picture -> pixels of the canvas; on the sheet of cut-outs by the cut-out it sits in"""
     x, y, w, h = e['x'] * size[0], e['y'] * size[1], e['w'] * size[0], e['h'] * size[1]
@@ -38,7 +48,7 @@ def windows(C):
         raise err
     with X(4) as ex: O = sum(ex.map(one, [(x, 100, x + 1000, 1000) for x in (0, 947, 1893, 2840)]), [])
     json.dump(O, open(f, 'w')); return O
-NAME = {'waterside': 'Waterside', 'riverlands': 'Riverlands'}; EX = {'marsh': ['fireflies', 'mistlow'], 'forest': ['fireflies'], 'jungle': ['fireflies'], 'desert': ['sand'], 'savanna': ['sand'], 'tundra': ['aurora'], 'wasteland': ['lights'], 'volcanic': ['ash']}
+NAME = {'waterside': 'Waterside', 'riverlands': 'Riverlands'}; EX = {'marsh': ['fireflies', 'mistlow'], 'forest': ['fireflies', 'leaves'], 'jungle': ['fireflies'], 'desert': ['sand'], 'savanna': ['sand'], 'tundra': ['aurora'], 'wasteland': ['lights'], 'volcanic': ['ash']}
 SKIP = {'birds', 'shadow', 'glint', 'grit', 'dust', 'rays', 'stars'}
 def one(land, M):
     v = J[land]; pics = v['seasons']['summer']; C, A = build(land, pics); r = random.Random(land); y0, y1 = round(TOP * U), round(BOT * U); E = []; W2 = []; a = np.asarray(C); drop = 0
@@ -62,11 +72,11 @@ def one(land, M):
     al = C.crop((0, y0, 3840, y1)).resize((W // 4, day.height // 4)).split()[3]; o['top'] = [int(np.argmax(c > 120)) * 4 if (c > 120).any() else day.height for c in np.asarray(al).T[::4]]     # where the sky ends, for the northern lights and stars
     if land == 'wasteland': o['win'] = [[*f(*q).values()] for q in windows(C)]
     if isinstance(pics.get('glow'), dict):
-        G = build(land, pics['glow'])[0]; b = Image.new('RGB', G.size); b.paste(G, (0, 0), G); o['lava'] = b64(b.crop((0, y0, 3840, y1)).resize(day.size, Image.LANCZOS), 78)
+        o['lava'] = b64(glows(land, pics, pics['glow']).crop((0, y0, 3840, y1)).resize(day.size, Image.LANCZOS), 78)
     D = [e for e in M.get(land, {}).get('deep', []) if e['kind'] not in SKIP - {'glint'}]
     if D: d = Image.open(LD + v['deep']['summer']).convert('RGB'); d = d.resize((1000, round(d.height * 1000 / d.width)), Image.LANCZOS); o['deep'] = dict(src=b64(d, 80), w=d.width, h=d.height, E=[{k: e[k] for k in ('kind', 'color', 'strength', 'on', 'x', 'y', 'w', 'h') if e.get(k) is not None} for e in D])
     print(land, 'marks', len(E), 'hidden', drop, 'water', len(o['water']), 'win', len(o.get('win', [])), 'deep', len(D), {k: sum(e['kind'] == k for e in E) for k in {e['kind'] for e in E}}, flush=True); return o
 if __name__ == '__main__':
-    M = json.load(open(H + '/raw/lands.json')); L = sys.argv[1:] or list(J); from concurrent.futures import ProcessPoolExecutor as PX
+    M = {l: {k: [e for e in E if not wrong(l, e)] for k, E in v.items()} for l, v in json.load(open(H + '/raw/lands.json')).items()}; json.dump(M, open(H + '/raw/lands-ok.json', 'w'), indent=1); L = sys.argv[1:] or list(J); from concurrent.futures import ProcessPoolExecutor as PX
     with PX(3) as ex: O = list(ex.map(one, L, [M] * len(L)))
     open(P + '/land.js', 'w').write('(window.SETS=window.SETS||{}).land=' + json.dumps(O, ensure_ascii=False)); print(os.path.getsize(P + '/land.js') // 1000, 'KB')
