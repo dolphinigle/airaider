@@ -5,7 +5,8 @@ KEY = {k.lower().replace(' ', '-'): k for k in WORD}; kind = lambda k: KEY[k.spl
 J = {k+'-word': (w, t, WORD[kind(k)]) for k, (w, t, d) in full.J.items() if not d}
 LONG = ['full-smug-tease-w_laughing-1', 'full-cheerful-survivor-m_sighing-1']   # 3.9 and 4.5 s the first time: asked for again, same words
 J2 = {k+'-word': full.J[k] for k in LONG}; ALL = J | J2
-now = lambda k: k+'-word' if k+'-word' in ALL else k                          # the clip a full set plays now
+USE = False                                                                     # bare is better (point 3870)
+now = lambda k: k+'-word' if USE and k+'-word' in ALL else k                          # the clip a full set plays now
 F = lambda w: O/f'word-batch-{full.vid(w)}.json'
 if __name__ == '__main__':
     import gbatch, concurrent.futures as cf; c = sys.argv[1:]; print(len(J), 'clips', [sum(x[0] == w for x in J.values()) for w in full.W])
