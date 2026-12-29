@@ -2,11 +2,11 @@
 id: E-0748
 title: One character by voice directions: how much to tell Gemini, and sounds without tags
 date: 2026-12-29
-status: running           # planned | running | done | abandoned
+status: done
 type: lab                 # sim | playtest | lab | judge | research
 question: How should a line be directed so that Gemini acts it, and how does one get a sound without words?
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: "A few words of direction or none, noises spelled out without tags, one way of speaking a line; Batch works at half the price"
+decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 

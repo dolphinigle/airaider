@@ -36,3 +36,5 @@ Pictures, sounds and packs of finished work, moved off this machine (D-1103 poin
 | `v5-merc-originals` | Uncut originals of the first merc production (E-0508, archived by E-0529); 3,209 files, 8.6 GB. In Drive | the first art archive (E-0508) | see `v5-unit-production` |
 | `v5-thrall-originals` | Uncut originals of the first thrall production (E-0530); 1,936 files, 5.2 GB. In Drive | the first art archive (E-0530) | see `v5-unit-production` |
 | `originals-6aa4156f` | A small early trial of the same originals; 16 files, 0.0 GB. In Drive | the first art archive (E-0529) | see `v5-unit-production` |
+| `v6-events-men-png-1` to `-8` | The original PNGs of the men-only event pictures drawn on 29 December (E-0553). In Drive | `airaider-events/pics` | the PNGs are gone; the set stays as WebP |
+| `v6-events-mixed-png-1` to `-9` (a last one follows) | The original PNGs of the 6,081 other mixed event pictures (E-0553). In Drive | `airaider-events/pics` | the PNGs are gone; the set stays as WebP |

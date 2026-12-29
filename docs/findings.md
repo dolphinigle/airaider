@@ -11,6 +11,8 @@ Rules:
 ## Works
 
 - **Gemini 3.8 Flash TTS acts our merc lines far better than OpenAI's realtime voice.** A voice made from a two-sentence description with the personality in it; stammers and very fast speech work; 3.1 is more expressive, 3.8 more consistent. (E-0747, E-0292)
+- **Direct a text-to-speech voice with as few words as possible: put the personality in the voice, the feeling in the line.** No direction for most lines, "hit by an enemy" for a noise; long directions made shouts weird and one sound like another person. Settled in six short rounds of one character, then three more. The 36 sets written for the older model (E-0745) were dropped unrecorded. (E-0748, E-0749)
+- **For how a loved game does something, look for its script file, not for articles about it.** Six searches brought opinions; a fan's text dump of Fire Emblem Awakening, counted by code, gave the rule: a clip as somebody starts to speak, in 94 of 100 cases, about 31 a character. (E-0749)
 - **A list too full to read: divide it, say what the group shares once at its head, and turn each sentence into a number and a mark.** 113 goods with a price on every tile became one tier at a time; "have 2, need 12" became "2/12" with OUT or SHORT on the corner, and was read right without a legend. (E-0733)
 - **To give a finished screen a new look, attach it whole and one sheet with the new part, and name each piece that changes.** Working screen to painting and new bars on four other screens came out in one or two tries with every word and number kept. (E-0732)
 - **An edit that changes only words still redraws the picture beside them.** A quarter of the picked woodcut's pixels moved; joining the new words into the old picture kept it exact. (E-0694)

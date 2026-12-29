@@ -37,7 +37,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B18 | **Voices:** every set recorded anew with Gemini 3.8 (point 3810), with 36 new ones: 13 personalities of mercs, 3 of thralls, the missing gender of three older ones, the berserker | about 381 sets | how to direct a line is on trial with one character ([E-0748](../experiments/E-0748-one-character-by-voice-directions-how-much-to-tell-gemini-an/README.md)); then the lines of all sets are made to fit and recorded; [voices.md](design/voices.md) |
+| B18 | **Voices:** every set recorded anew with Gemini 3.8 (point 3810): the lines of all 383 sets written from scratch from archetypes.md, 50 clips each, then recorded, best before the price doubles on 1 January 2027 | 383 sets, 19,150 clips, about $8 | rules, kinds of noise and the way of asking accepted on four sets ([voices.md](design/voices.md), [E-0749](../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/README.md)) (point 3839) |
 | B36 | **Enemy noises made with Gemini too:** battle cries, threats, hurt and death cries of orcs, goblins, demons and beasts | to settle | an idea of the designer (pt 3811), after B18; today's cries are library sounds ([sound.md](design/sound.md)) |
 
 ### Data
@@ -103,6 +103,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C31 | **Steam:** the account and its papers, the page's text, the trailer, a demo, the questions on AI and age | [grand-plan.md](grand-plan.md), "Phase 4 checklist" |
 | C32 | **Terms and a privacy policy,** for the accounts and the AI credit | the same |
 | C33 | **Other people play it** before it is sold | the same |
+| C44 | **Versions and version numbers, in place before the first build goes on Steam** | the designer, FT-177. *Claude's reading:* every build has its own number, shown in the game and named in every crash report; every save says which version made it, and an older save still opens after an update ([D-1230](decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md), "Saving, updates and release checks") |
 
 ### After Early Access
 
