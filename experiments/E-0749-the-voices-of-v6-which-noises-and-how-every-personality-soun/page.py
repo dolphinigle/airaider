@@ -51,9 +51,11 @@ import demo
 K = {k: demo.O/'clips'/f'{k}.wav' for k in demo.J}
 if all(f.exists() for f in K.values()):  # ten of the new voices to hear
     for k, f in K.items(): a, r = check.pcm(f); C[k] = (*check.trim(a, r), r)
-    top = max(C[k][1] for k in K); (O/'demo.json').write_text(json.dumps({k: mp3(k) for k in K}))
+    top = max(C[k][1] for k in K); (O/'demo.json').write_text(json.dumps({k: mp3(k) for k in K if demo.J[k][0] not in demo.M3}))
     new.insert(0, dict(id='demo', name='Ten voices', lead='Ten of the 383 new voices, four lines each; dumb muscle and sweetheart have a second try, first in the list. Under each name is the sentence Gemini made the voice from. First takes, nothing picked.', cols=[], n=4, rows=demo.rows(secs)))
 import changes; new.insert(1, changes.TAB)
+if 'demo' in [t['id'] for t in new]:
+    (O/'demo3.json').write_text(json.dumps({k: mp3(k) for k in demo.J if demo.J[k][0] in demo.M3})); new.insert(0, dict(id='demo3', name='Ten more voices', lead='Ten more, most of them changed by the tropes check, four lines each. Under each name is the sentence Gemini made the voice from. First takes, nothing picked.', cols=[], n=4, rows=demo.rows(secs, True)))
 h = old[:m.start(1)]+json.dumps(new+D, ensure_ascii=False).replace('</', '<\\/')+old[m.end(1):]
 h = h.replace('<title>Voices by direction</title>', '<title>The voices of v6</title>').replace('<h1>Voices by direction</h1><p>Under each button is the exact direction the clip was given. First takes, nothing picked.</p>', '<h1>The voices of v6</h1><p>What they say and when, how each of them sounds, and the test clips so far.</p>')
 h = h.replace('</style>', '''table{border-collapse:collapse;width:100%}th{text-align:left;font-weight:500;color:var(--dim);font-size:15px}td,th{padding:9px 16px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}td>b{font-size:18px}td small{display:block;color:var(--dim);font-size:15px}.new{font-weight:700;font-size:14px;color:var(--hot);margin-left:7px}td q{display:block;font-weight:700;quotes:none}td q small{font-weight:400;display:inline;margin-left:6px}
