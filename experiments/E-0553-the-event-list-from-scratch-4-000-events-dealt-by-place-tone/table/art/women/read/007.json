@@ -1,0 +1,163 @@
+{
+ "ids": [
+  "e4390-2",
+  "e4391-2",
+  "e4392-2",
+  "e4393-2",
+  "e4396-2",
+  "e4402-2",
+  "e4408-2",
+  "e4421-2",
+  "e4424-2",
+  "e4430-2",
+  "e4432-2",
+  "e4437-2",
+  "e4444-2",
+  "e4450-2",
+  "e4451-2",
+  "e4455-2",
+  "e4462-2",
+  "e4464-2",
+  "e4468-2",
+  "e4481-2",
+  "e4490-2",
+  "e4493-2",
+  "e4498-2",
+  "e4503-2",
+  "e4526-2",
+  "e4528-2",
+  "e4530-2",
+  "e4533-2",
+  "e4537-2",
+  "e4539-2",
+  "e4542-2",
+  "e4564-2",
+  "e4567-2",
+  "e4570-2",
+  "e4572-2",
+  "e4581-2",
+  "e4598-2",
+  "e4602-2",
+  "e4607-2",
+  "e4608-2",
+  "e4613-2",
+  "e4617-2",
+  "e4619-2",
+  "e4622-2",
+  "e4623-2",
+  "e4630-2",
+  "e4634-2",
+  "e4643-2",
+  "e4646-2",
+  "e4648-2",
+  "e4656-2",
+  "e4669-2",
+  "e4671-2",
+  "e4676-2",
+  "e4691-2",
+  "e4709-2",
+  "e4716-2",
+  "e4717-2",
+  "e4719-2",
+  "e4721-2",
+  "e4723-2",
+  "e4724-2",
+  "e4729-2",
+  "e4733-2",
+  "e4744-2",
+  "e4745-2",
+  "e4749-2",
+  "e4756-2",
+  "e4758-2",
+  "e4761-2",
+  "e4765-2",
+  "e4766-2",
+  "e4779-2",
+  "e4783-2",
+  "e4788-2",
+  "e4796-2",
+  "e4813-2",
+  "e4815-2",
+  "e4822-2",
+  "e4828-2",
+  "e4835-2",
+  "e4837-2",
+  "e4840-2",
+  "e4841-2",
+  "e4844-2",
+  "e4848-2",
+  "e4849-2",
+  "e4855-2",
+  "e4858-2",
+  "e4860-2",
+  "e4867-2",
+  "e4869-2",
+  "e4870-2",
+  "e4878-2",
+  "e4890-2",
+  "e4891-2",
+  "e4892-2",
+  "e4896-2",
+  "e4899-2",
+  "e4903-2"
+ ],
+ "faults": [
+  {
+   "id": "e4432-2",
+   "fault": "The story is about a demon taught in our Obedience Classroom until it knelt, but the plan shows the auction hall's courtyard and a towering dragon, and the demon is missing from people.",
+   "set": {
+    "place": "a stone obedience classroom with a big desk and chalkboard",
+    "view": "wide, the demon kneeling before the desk",
+    "people": [
+     [
+      "Thyra, the handler",
+      "northerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the kneeling demon",
+      "dragonkin",
+      "woman",
+      "curvy",
+      "long black hair, great curved black demon horns and a heavy dark red tail with smooth scales"
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e4493-2",
+   "fault": "The story happens in our own Arena at the fort, but the place is the Colosseum's arena.",
+   "set": {
+    "place": "our fort's arena, sandy ring and full wooden stands beneath coloured awnings"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4779-2",
+   "fault": "The story turns on the merman, but he is missing from people, and as a man he cannot be shown; the plan does not say that he is out of sight, so it is unclear who gives the necklaces.",
+   "set": {
+    "view": "low, at the water's surface, ripples where the merman has just dived",
+    "people": [
+     [
+      "the merc with the knife and the cut net",
+      "orc",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the merc lifting a bag of necklaces out of the water",
+      "southerner",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

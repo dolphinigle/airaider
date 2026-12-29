@@ -1,0 +1,174 @@
+{
+ "ids": [
+  "e0001-2",
+  "e0012-2",
+  "e0016-2",
+  "e0035-2",
+  "e0047-2",
+  "e0054-2",
+  "e0057-2",
+  "e0061-2",
+  "e0087-2",
+  "e0093-2",
+  "e0097-2",
+  "e0114-2",
+  "e0116-2",
+  "e0124-2",
+  "e0140-2",
+  "e0147-2",
+  "e0153-2",
+  "e0157-2",
+  "e0160-2",
+  "e0167-2",
+  "e0174-2",
+  "e0184-2",
+  "e0186-2",
+  "e0187-2",
+  "e0189-2",
+  "e0191-2",
+  "e0192-2",
+  "e0193-2",
+  "e0200-2",
+  "e0203-2",
+  "e0206-2",
+  "e0213-2",
+  "e0218-2",
+  "e0222-2",
+  "e0231-2",
+  "e0244-2",
+  "e0245-2",
+  "e0246-2",
+  "e0247-2",
+  "e0248-2",
+  "e0250-2",
+  "e0252-2",
+  "e0254-2",
+  "e0258-2",
+  "e0261-2",
+  "e0262-2",
+  "e0263-2",
+  "e0269-2",
+  "e0275-2",
+  "e0278-2",
+  "e0279-2",
+  "e0282-2",
+  "e0285-2",
+  "e0292-2",
+  "e0300-2",
+  "e0303-2",
+  "e0305-2",
+  "e0308-2",
+  "e0312-2",
+  "e0317-2",
+  "e0322-2",
+  "e0331-2",
+  "e0334-2",
+  "e0341-2",
+  "e0347-2",
+  "e0357-2",
+  "e0361-2",
+  "e0369-2",
+  "e0371-2",
+  "e0373-2",
+  "e0379-2",
+  "e0383-2",
+  "e0384-2",
+  "e0385-2",
+  "e0401-2",
+  "e0407-2",
+  "e0411-2",
+  "e0420-2",
+  "e0422-2",
+  "e0435-2",
+  "e0437-2",
+  "e0441-2",
+  "e0444-2",
+  "e0454-2",
+  "e0455-2",
+  "e0464-2",
+  "e0470-2",
+  "e0474-2",
+  "e0476-2",
+  "e0490-2",
+  "e0497-2",
+  "e0504-2",
+  "e0510-2",
+  "e0511-2",
+  "e0515-2",
+  "e0521-2",
+  "e0542-2",
+  "e0545-2",
+  "e0554-2",
+  "e0556-2"
+ ],
+ "faults": [
+  {
+   "id": "e0147-2",
+   "fault": "The story turns on the spy caught reading the captain's letters, and the view is over her shoulder, but she is not in people and nobody is behind.",
+   "set": {
+    "people": [
+     [
+      "Nyra, the catfolk merc",
+      "catfolk",
+      "woman",
+      "slender",
+      "cat, short black hair"
+     ],
+     [
+      "the spy reading the captain's letters",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "Runa, the wolfkin merc",
+      "wolfkin",
+      "woman",
+      "curvy",
+      "wolf, short grey hair"
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e0407-2",
+   "fault": "The place is called a zoo, but the story happens at the fort's Beast Pens, where every cage has sprung open.",
+   "set": {
+    "place": "the fort's beast pens at the edge of deep forest, every cage door open"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0521-2",
+   "fault": "The trader who buys the secrets through the fence is missing from people, so Maud has nobody to sell them to.",
+   "set": {
+    "people": [
+     [
+      "Maud, the scheming thrall",
+      "westerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the trader on the other side of the fence",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "Sarkha, the loyal thrall",
+      "dragonkin",
+      "woman",
+      "slender",
+      "long black hair, dark horns and a heavy midnight blue dragon tail covered in smooth scales"
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

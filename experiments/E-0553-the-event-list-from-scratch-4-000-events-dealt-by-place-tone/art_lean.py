@@ -3,7 +3,7 @@ python3 art_lean.py pick NAME N SEED  -> table/art/NAME-in.json (N events at ran
 python3 art_lean.py first NAME A B     -> the same from rows A to B of the first run's list (table/art/first.json)
 python3 art_lean.py write NAME        -> table/art/NAME.jsonl   (Opus medium, the whole table at once)
 python3 art_lean.py count NAME ; python3 art_lean.py prompts NAME PREFIX ID.. -> prompts/PREFIX-ID.txt"""
-import collections, json, os, random, re, sys, time
+import collections, hashlib, json, os, random, re, sys, time
 from llm import ask, lines
 import art_table as T
 AP = T.AP; load = T.load; D = T.T
@@ -105,10 +105,12 @@ def who_is(t, names):  # "{A}, the merc Mateo" -> "the merc Mateo"; "{A}, the me
     m = re.search(r'\{([AB])\}[,:]? *', t)
     if not m: return t
     n = names.get(m[1], ''); rest = t.replace(m[0], '').strip(' ,'); return rest if n in rest and rest else f'{n}, {rest}'.strip(' ,')
-def thralls(r, e):  # a thrall is seen to be one: without this two of two pilot pictures showed free people (2026-12-30)
-    T = [p[0].split(',')[0] for p in r['people'] if re.search(r'\bthrall\b', p[0]) or any(n and n in p[0] and re.search(r'\{%s\} is a thrall\b|\{%s\} is an? [^;.]*\bthrall\b' % (u, u), e['why']) for u, n in r['names'].items())]
-    room = ' The others behind them are thralls too, with the same collars.' if T and re.search("thralls'|where the thralls", r['place']) and r.get('behind') != 'nobody' else ''
-    return f"{' and '.join(T)} {'are thralls and wear' if len(T) > 1 else 'is a thrall and wears'} a plain iron collar around the neck and poor, worn, patched work clothes.{room} " if T else ''
+TIED = ['no collar or chain at all', 'a rough cord round one wrist, and no collar', 'a rawhide cord collar', 'a thin hammered iron ring around the neck', 'a broad flat iron collar', 'a plain iron collar', 'iron cuffs on both wrists', 'an iron collar and iron cuffs']  # they vary, some none, some light, few heavy (D-1103 points 1704, 1893; unit-art.md "Restraints")
+def thralls(r, e):  # who is a thrall: poor, worn clothes on every one, the restraint dealt by the picture's id (2026-12-30: two of two pilot pictures showed well-dressed free people)
+    T = [p[0].split(',')[0] for p in r['people'] if re.search(r'\bthrall\b', p[0]) or any(n and n in p[0] and re.search(r'\{%s\} is a thrall\b|\{%s\} is an? [^;.]*\bthrall\b' % (u, u), e['why']) for u, n in r['names'].items())]; h = int(hashlib.md5(r['id'].encode()).hexdigest(), 16)
+    room = ' The others behind them are thralls too, dressed as poorly.' if T and re.search("thralls'|where the thralls", r['place']) and r.get('behind') != 'nobody' else ''
+    said = re.search(r'collar|shackle|manacle|chain|cuff|stock|pillory|gagged', ' '.join([e['text'], e['why']] + [p[0] for p in r['people']]))  # the story says it itself
+    return ' '.join(f"{t} is a thrall, in poor, worn, patched work clothes" + ('.' if said else f", with {TIED[(h + 3 * k) % len(TIED)]}.") for k, t in enumerate(T)) + room + ' ' if T else ''
 def prompts(name, pre, ids, path='prompts/{pre}-{id}.txt'):
     S = {e['id']: e for e in json.load(open(D + name + '-in.json'))}
     import buildings; [e.update(title=buildings.show(e['title']), text=buildings.show(e['text'])) for e in S.values()]  # {arena} -> Arena

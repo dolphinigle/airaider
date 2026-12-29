@@ -1,0 +1,161 @@
+{
+ "ids": [
+  "e1188-2",
+  "e1203-2",
+  "e1205-2",
+  "e1207-2",
+  "e1211-2",
+  "e1219-2",
+  "e1232-2",
+  "e1235-2",
+  "e1237-2",
+  "e1239-2",
+  "e1244-2",
+  "e1245-2",
+  "e1249-2",
+  "e1250-2",
+  "e1252-2",
+  "e1258-2",
+  "e1259-2",
+  "e1260-2",
+  "e1269-2",
+  "e1286-2",
+  "e1290-2",
+  "e1291-2",
+  "e1293-2",
+  "e1299-2",
+  "e1314-2",
+  "e1317-2",
+  "e1320-2",
+  "e1322-2",
+  "e1334-2",
+  "e1335-2",
+  "e1342-2",
+  "e1347-2",
+  "e1350-2",
+  "e1355-2",
+  "e1384-2",
+  "e1399-2",
+  "e1405-2",
+  "e1414-2",
+  "e1415-2",
+  "e1421-2",
+  "e1427-2",
+  "e1430-2",
+  "e1436-2",
+  "e1441-2",
+  "e1442-2",
+  "e1451-2",
+  "e1459-2",
+  "e1465-2",
+  "e1466-2",
+  "e1479-2",
+  "e1482-2",
+  "e1497-2",
+  "e1500-2",
+  "e1505-2",
+  "e1507-2",
+  "e1511-2",
+  "e1513-2",
+  "e1523-2",
+  "e1532-2",
+  "e1534-2",
+  "e1536-2",
+  "e1540-2",
+  "e1560-2",
+  "e1561-2",
+  "e1563-2",
+  "e1576-2",
+  "e1586-2",
+  "e1587-2",
+  "e1606-2",
+  "e1608-2",
+  "e1612-2",
+  "e1616-2",
+  "e1622-2",
+  "e1624-2",
+  "e1633-2",
+  "e1638-2",
+  "e1651-2",
+  "e1652-2",
+  "e1658-2",
+  "e1663-2",
+  "e1680-2",
+  "e1686-2",
+  "e1688-2",
+  "e1692-2",
+  "e1705-2",
+  "e1709-2",
+  "e1712-2",
+  "e1717-2",
+  "e1728-2",
+  "e1740-2",
+  "e1742-2",
+  "e1759-2",
+  "e1766-2",
+  "e1776-2",
+  "e1789-2",
+  "e1795-2",
+  "e1797-2",
+  "e1804-2",
+  "e1809-2",
+  "e1812-2"
+ ],
+ "faults": [
+  {
+   "id": "e1259-2",
+   "fault": "The story turns on the thralls keeping close to the guards, but no guard is in the plan; the thralls only cling to each other.",
+   "set": {
+    "people": [
+     [
+      "a frightened thrall, pressed against the guard",
+      "westerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the thrall clinging to the guard's arm",
+      "elf",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the guard with a spear, peering into the fog",
+      "northerner",
+      "woman",
+      "toned",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1513-2",
+   "fault": "The plan still holds the old name: a zoo path and a zoo keeper, but the story is set in our Beast Pens.",
+   "set": {
+    "place": "a path between the fort's beast pens, beside a climbing tree",
+    "people": [
+     [
+      "Mirri, the keeper of the Beast Pens",
+      "catfolk",
+      "woman",
+      "slender",
+      "cat, messy grey hair"
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1686-2",
+   "fault": "The view is from the old thrall's own seat, so she, the heart of the story and first in the people, could not be seen.",
+   "set": {
+    "view": "medium, from across the table, the old thrall and the guard both in full sight"
+   },
+   "serious": 3
+  }
+ ]
+}
