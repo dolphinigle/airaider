@@ -24,7 +24,7 @@ hint = lambda v, p, i: ELEM[LOC[p]['enemies'][0]][0] != 'none' and random.Random
 AIM = {v: round(sum(q.words(t) for _, t in old(v)) / 4) for v in V}; SPAN = {v: (5, min(22, AIM[v] + 4)) for v in V} | {'throne': (2, 10)}; AIM['throne'] = 6; SPAN['woods'] = (12, 22)  # as long as the accepted ones: a writer fills whatever it is given
 STOP = set("the a an and or but of to in on at for from with by it its it’s is are was were be been am has have had do does did not don’t can’t won’t can will would that this them they their there you your ye we our us i me my he him his she her if so all one no what when who as up out than then just more they’re he’s that’s those’s em ’em go get".split())
 FRIEND = re.compile(r"\bmy friends\b|\bfriends\b", re.I)
-OWN = {'woods': 'Every line is two short rhymed lines, written "line one / line two", in an even beat that reads well aloud, with a true rhyme, in plain words and natural word order.',
+OWN = {'woods': 'Every line is two short rhymed lines, written "line one / line two", in an even beat that reads well aloud, with a full, true rhyme (gale / whale, stone / alone; never a near one such as scolds us / fuss, clear / there), in plain words and natural word order.',
  'throne': 'The envoy uses as few words as possible: often three to six, never more than ten. Haughty in many ways: bored, impatient, offended, dismissive, faintly disgusted, already thinking of something else. The help is never thanked, welcomed or asked to please. Never cruel, never a joke, and never the word "perfect".',
  'isles': 'A pirate captain\'s talk, spelled as in the accepted lines.', 'horde': 'Simple words and bad grammar, as in the accepted lines, but clear at once.', 'kingdom': 'The quest text is a letter from the King or a noble. The envoy is a knight of the court and speaks as themself, about them.'}
 def system(v):
@@ -105,7 +105,7 @@ Dry humour, pride and odd worries that come from who the envoy is are wanted. Mo
 Answer with JSON lines only, one for each FAILED line: {{"n": number, "fault": "sense|fit|repeat|hint|offer|voice|person|english", "why": "up to 15 words"}}. If none failed, answer {{"n": 0}}."""
 def reader(v, size=50):
     done = {r['t'] for r in load(v, 'read-{}.jsonl')}; R = [r for r in load(v) if not r.get('old') and r['t'] not in done]; random.Random('r' + v + str(len(done))).shuffle(R); parts = [R[a:a+size] for a in range(0, len(R), size)]
-    s = RS.format(name=NAME[v], who=WHO[v], own=OWN.get(v, ''), ex=' | '.join(t for _, t in old(v)), verse='; or its two lines do not rhyme, or stumble when read aloud' if v == 'woods' else '')
+    s = RS.format(name=NAME[v], who=WHO[v], own=OWN.get(v, ''), ex=' | '.join(t for _, t in old(v)), verse='; or its two lines do not rhyme fully: say the last words aloud, and from the last stressed vowel on they must sound the same (gale / whale is right; scolds us / fuss, clear / there, home / alone are faults); or a line stumbles when read aloud, or its words are bent out of their order for the rhyme' if v == 'woods' else '')
     def one(part):
         g = random.Random(part[0]['t']); trap = g.sample(range(len(part)), min(2, len(part) // 6)); show = [r['t'] for r in part]
         for k in trap: show[k] = g.choice([r['t'] for r in load(v) if LOC[r['p']]['enemies'] != LOC[part[k]['p']]['enemies']])  # a line of another quest: must be seen
@@ -133,6 +133,16 @@ if __name__ == '__main__':
                 with open(O + v + '.tmp', 'w') as h: h.writelines(json.dumps(r, ensure_ascii=False) + '\n' for r in R if r not in out)
                 os.replace(O + v + '.tmp', O + v + '.jsonl')
             print(v, len(out), 'put out')
+    if c == 'run':  # everything for these factions: write, read, put out, write again, until nothing fails
+        for v in vs:
+            for k in range(6):
+                write(v, 0); _, one, parts = reader(v)
+                if not parts: break
+                with ThreadPoolExecutor(3) as ex: tot = sum(ex.map(one, parts), collections.Counter())
+                print(time.strftime('%H:%M:%S'), v, 'READ', k + 1, dict(tot), flush=True); g = {r['t']: f"reader, {r['fault']}: {r['why']}" for r in load(v, 'read-{}.jsonl') if r['fault']}; R = load(v); out = [r for r in R if r['t'] in g and not r.get('old')]; put('dropped.jsonl', *[dict(v=v, p=r['p'], i=r['i'], t=r['t'], why=g[r['t']]) for r in out])
+                with open(O + v + '.tmp', 'w') as h: h.writelines(json.dumps(r, ensure_ascii=False) + '\n' for r in R if r not in out)
+                os.replace(O + v + '.tmp', O + v + '.jsonl')
+            print(time.strftime('%H:%M:%S'), v, 'DONE', len(load(v)), flush=True)
     if c == 'check':
         for v in vs:
             R = load(v); n = len(R); L = [q.words(r['t']) for r in R]; P = lambda c, m=5: '; '.join(f'"{x}" {k * 100 / n:.1f}%' for x, k in c.most_common(m)); need = len(jobs(v)); two = collections.Counter(x for r in R for w in [W(r['t'])] for x in {' '.join(w[k:k+3]) for k in range(len(w) - 2)}); wd = collections.Counter(x for r in R for x in set(W(r['t'])) if len(x) > 4)

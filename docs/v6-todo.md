@@ -39,7 +39,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | B17 | **What a merc says at each curio** | every curio, by personality | parked: one line a personality serves for now (point 2881, E-0689) |
 | B22 | **Background stories for the game without AI:** a unit's bio, written beforehand | a huge number, to settle | to do (FT-172) |
 | B23 | **A name for every pair of archetypes,** for the game without AI ("Stoic himbo") | up to 13,490 | to do (FT-173) |
-| B24 | **What a faction's envoy says at the quest's start:** he speaks to the squad himself, so shorter than the quest's text | 6,300, one a quest text | The 8,505 replies are done (pt 3722); 36 envoy lines accepted, next the other 6,264 (E-0725 step 4, FT-174). Open: how the 1,440 quests of ordinary people start, who have no envoy |
+| B24 | **What a faction's envoy says at the quest's start:** he speaks to the squad himself, so shorter than the quest's text | 6,300, one a quest text | The 8,505 replies are done (pt 3722); the envoys' 6,300 lines are written, waiting for the designer (pt 3759; E-0725 step 4, FT-174). Open: how the 1,440 quests of ordinary people start, who have no envoy |
 | B29 | **Five quest texts** still name the old leaf letter and fang token | 5 | to do (pt 3600, E-0725) |
 
 ### Sounds
