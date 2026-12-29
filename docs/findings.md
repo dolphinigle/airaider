@@ -10,6 +10,7 @@ Rules:
 
 ## Works
 
+- **A list too full to read: divide it, say what the group shares once at its head, and turn each sentence into a number and a mark.** 113 goods with a price on every tile became one tier at a time; "have 2, need 12" became "2/12" with OUT or SHORT on the corner, and was read right without a legend. (E-0733)
 - **To give a finished screen a new look, attach it whole and one sheet with the new part, and name each piece that changes.** Working screen to painting and new bars on four other screens came out in one or two tries with every word and number kept. (E-0732)
 - **An edit that changes only words still redraws the picture beside them.** A quarter of the picked woodcut's pixels moved; joining the new words into the old picture kept it exact. (E-0694)
 - **A very large set of spoken lines: Opus thinking at medium effort, about 80 to 100 lines a call, one spare a moment, a cold Sonnet reader, code for near-copies and shared jokes.** 534,360 lines of 195 voices, 95.6% passed their first reading, about $0.0024 a line with the reading. Written without thinking, the designer noticed the lines were weaker, and a blind judge agreed. A shared idea needs a limit that loosens for the last gaps, and what the reader failed may never be put back. (E-0684)

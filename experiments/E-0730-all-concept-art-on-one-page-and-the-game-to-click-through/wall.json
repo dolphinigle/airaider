@@ -120,6 +120,20 @@
 "h": 1080
 },
 {
+"id": "fort-7-goods-bar",
+"src": "concept-art/screens/fort-7-goods-bar.jpg",
+"cap": "The goods bar: what is out and short",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "fort-8-goods-bar-late",
+"src": "concept-art/screens/fort-8-goods-bar-late.jpg",
+"cap": "The goods bar late in the game",
+"w": 1920,
+"h": 1080
+},
+{
 "id": "fort-4-one-row",
 "src": "concept-art/screens/fort-4-one-row.jpg",
 "cap": "One row of people",
@@ -1701,15 +1715,15 @@
 "id": "mood-1-morale",
 "src": "concept-art/screens/mood-1-morale.jpg",
 "cap": "Morale",
-"w": 1920,
-"h": 1080
+"w": 1672,
+"h": 941
 },
 {
 "id": "mood-2-terror",
 "src": "concept-art/screens/mood-2-terror.jpg",
 "cap": "Terror",
-"w": 1920,
-"h": 1080
+"w": 1672,
+"h": 941
 },
 {
 "id": "mood-3-morale-tier-vi",
@@ -1878,7 +1892,7 @@
 {
 "id": "market-1-short",
 "src": "concept-art/screens/market-1-short.jpg",
-"cap": "What is short this week",
+"cap": "What is running short",
 "w": 1920,
 "h": 1080
 },
@@ -1899,14 +1913,14 @@
 {
 "id": "market-3-all-goods",
 "src": "concept-art/screens/market-3-all-goods.jpg",
-"cap": "All goods",
+"cap": "All goods, by tier",
 "w": 1920,
 "h": 1080
 },
 {
 "id": "market-4-tier-iii",
 "src": "concept-art/screens/market-4-tier-iii.jpg",
-"cap": "Few goods short",
+"cap": "Few goods short, in the basket",
 "w": 1920,
 "h": 1080
 },

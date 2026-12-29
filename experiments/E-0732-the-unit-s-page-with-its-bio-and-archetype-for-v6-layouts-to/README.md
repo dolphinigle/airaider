@@ -41,3 +41,5 @@ In all three: a pencil changes the bio (v5, point 1047; not a captive's), and th
 **The same bars on four other screens (point 3699):** `prompts/bar-*.txt`, the accepted picture and the sheet of bars attached, 125 to 152 s each on Codex: both week reports, Morale, Terror (`raw/pics/bar-*.png`). Haiku, each half beside its original: no word or number differs, every bar as full as before. Still plain: the slim bars under the lessons of week 57 and the "80%" of Control on the Terror screen. Shown on E-0733's page.
 
 **Point 3703:** the two week reports keep their old pictures; Terror's bar under the tug of war is carved too (`bar-mood-2b`, only that strip laid into `bar-mood-2`).
+
+**Accepted (point 3711):** Morale (`bar-mood-1`) and Terror (`bar-mood-2c`) are `screens/mood-1-morale.jpg` and `mood-2-terror.jpg`.

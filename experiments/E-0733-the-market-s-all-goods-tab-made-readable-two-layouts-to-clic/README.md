@@ -2,10 +2,10 @@
 id: E-0733
 title: "The Market's All goods tab made readable: two layouts to click"
 date: 2026-12-29
-status: running
+status: done
 type: lab
 question: How does the Market show every good for sale so that each can be read at a glance?
-verdict:                  # one line, filled in when done: the answer
+verdict: "Divided by tier, the price once at the head, one card a good with its name and 2/12 and v5's marks for out and short; the fort's goods bar has the same marks. Accepted."
 decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -39,4 +39,4 @@ Nothing cut or over the edge in either, from tier I to all six tiers and in wint
 
 ## Verdict
 
-Waits for the designer.
+**Accepted (point 3711): "yup all good".** `node mock/save.cjs` took the pictures: `screens/market-1..8`, `fort-7-goods-bar`, `fort-8-goods-bar-late`. The rules: concept-art.md "The Market" and "The fort screen". A good's card says its state with a number and a mark, never a sentence; what is the same for a whole group (the price) is said once at its head.
