@@ -41,8 +41,8 @@ What made v5 hard to work with, and its answer here:
 | `Rules` | All modules together, and the four calls: `Start`, `Get` a view, `Choices`, `Apply`; with `If` for previews |
 | `Seq<T>`, `Index<TKey, TValue>` | A list that equals another when its rows do; a table sorted by something, for picking from |
 | `Id<T>`, `Key<T>` | Points at a thing in the game; at a row of content. A unit's id can't be used as a room's |
-| `Amount`, `Share`, `Rounding` | Whole numbers: hundredths, and hundred-thousandths. Rounding stands in one place |
-| `Dice` | Thrown from the game's seed, a purpose, a subject and a count. The state keeps no dice, so no system can disturb another's. The count comes from the state (the week, the third reroll) |
+| `Amount`, `Share`, `Rounding` | Whole numbers: hundredths, and hundred-thousandths. Rounding stands in one place: half away from zero, and by name the two exceptions, down to a whole (what spoils) and up to a tenth (a battle item's goods) |
+| `Dice` | Thrown from the game's seed, a purpose, a subject and a count. The state keeps no dice, so no system can disturb another's. The count comes from the state (the week, the third reroll). **Test dice** are a second kind, for the success chance only (below) |
 | `Line` | A text's key and what goes into it |
 | `Save` | Writes and reads any state. No module writes code for saving; it only names its kinds of facts and effects |
 
@@ -52,7 +52,11 @@ What made v5 hard to work with, and its answer here:
 - **Checking and doing are two functions of one command.** `Choices` and `Apply` use the same check, so a button never promises what the game then refuses. A higher module may add a reason against a lower one's command (`Forbid`): Work forbids demolishing a Dormitory somebody sleeps in.
 - **A step is the smallest whole thing.** When it is over, the modules hear its facts in their order, and only then does the next one begin. So whoever takes something away does it in a step of its own, and each room of a quest is one. Whoever hears a fact can't begin a step. Facts without end stop with an error.
 - **A derived value is a pure function.** It carries nothing out, keeps nothing aside, and never needs itself (this is refused at once, with its name). A derived list is a `Seq`.
-- **A preview (`If`) happens on the side:** its values are kept apart from the real ones. **It has no dice,** or it would show the future. So what the player may see before the week ends must be made of steps without dice: `Week` keeps the steps at home as a list, and End week and the forecast run the same one.
+- **A preview (`If`) happens on the side:** its values are kept apart from the real ones. **It has no dice,** or it would show the future. So what the player may see before the week ends must be made of steps without dice. `Week` keeps **one** list; each step has two marks, *throws dice* and *at home*. End week runs them all, the forecast in the same order only those at home.
+- **A small part of a step may throw although the step itself doesn't** (`Unseen`): the person behind a new cover is made, a new merc's own comforts are dealt, the Warehouse's first item is drawn. The part is marked as such; a preview and the forecast pass over it. Nothing they show may hang on it: never an amount, a level, or whether somebody stays. *(Newer than the sketch, so to be tried with the core.)*
+- **The success chance has test dice:** purpose, quest, squad and the number of the run. Only a value that is asked for beside the game (an `Ask`, section 6) is given them, never a preview, the forecast or a command. The same question always gets the same answer, and nothing it throws is ever a throw of the real game.
+- **A command may carry another one with it** (`BuyMissing` buys the goods and then builds). Both are checked together; both happen or neither.
+- **A command's name belongs to one module only,** also a fact's, a `Stat`'s, an effect's and a condition's. All of them: [all-words.md](v6-modules/all-words.md).
 - **Rows are read before what hangs on them.** A value that reads a room first and its workers after stays right when the room is gone.
 - **Nothing from outside comes in but a command:** the player's, or an answer of the AI. So a game can be played again from its seed and its commands.
 - **A search of a whole table is a derived `Index`** (jobs by room), never a loop inside a view. **Many rows change at once** (`All`), not one by one.
@@ -73,19 +77,19 @@ Each may use the ones above it in this table, and only those named in its projec
 | **Fort** | tiles, rooms, tiers, toggles, decorations | Stock |
 | **Work** | jobs, **who is away this week and why** (`Duty`), who sleeps where, manpower, recipes, what is made | Calendar, Stock, Units, Fort |
 | **Items** | the inventory, battle items | Stock, Units, Fort |
-| **Relics** | relics, who holds them, the combinator | Stock, Units, Fort |
+| **Relics** | relics, who holds them, the combinator | Calendar, Stock, Units, Fort |
 | **Needs** | needs, dreads, Morale, Terror, wages, hunger | Calendar, Stock, Units, Fort, Work |
-| **Training** | lessons | Units, Fort, Work |
+| **Training** | lessons | Calendar, Units, Fort, Work |
 | **Captives** | Obedience, converting, their price | Stock, Units, Fort, Work, Training |
 | **Relations** | who feels what for whom, families, moods from it | Calendar, Units, Work, Needs |
 | **Fight** | a fight from its start to its end. Holds no state: fighters and foes in, a record of blows out | Units, Items |
-| **Finds** | unopened recruits, captives, relics and chests; opening them; loot | Stock, Units, Work, Items, Relics, Captives |
-| **Quests** | places, the board, the squad, the walk, checks, the success chance | Calendar, Stock, Units, Fort, Work, Items, Relations, Fight, Finds |
-| **Factions** | the map, standing, wars and pacts, blueprints | Calendar, Stock, Units, Fort, Finds, Quests |
-| **Trade** | the Market, contracts, loans | Calendar, Stock, Units, Fort, Work, Captives, Relics, Finds, Factions |
-| **Epithets** | deeds as they happen, epithets once a week | Calendar, Units, Work, Items, Relics, Training, Captives, Quests, Trade |
-| **Prestige** | how it is earned, the ten buildings' own bonuses | Stock, Units, Fort, Work, Needs, Items, Relics, Finds, Quests, Factions, Epithets |
-| **Events** | which event comes, its choices, raids, escapes | all above |
+| **Finds** | unopened recruits, captives, relics and chests; opening them; loot | Calendar, Stock, Units, Fort, Work, Items, Relics, Captives |
+| **Quests** | places, the board, the squad, the walk, checks, the success chance, the level of the world | Calendar, Stock, Asks, Units, Fort, Work, Items, Relations, Fight, Finds |
+| **Factions** | the map, standing, wars and pacts, blueprints | Calendar, Stock, Units, Fort, Work, Finds, Quests |
+| **Trade** | the Market, contracts, loans | Calendar, Stock, Units, Fort, Work, Relics, Captives, Finds, Quests, Factions |
+| **Epithets** | deeds as they happen, epithets once a week | Calendar, Asks, Units, Work, Items, Relics, Training, Captives, Quests, Trade |
+| **Prestige** | how it is earned, the ten buildings' own bonuses | Calendar, Stock, Units, Fort, Work, Needs, Items, Finds, Quests, Factions, Epithets |
+| **Events** | which event comes and what it does, raids, escapes | all above |
 | **Records** | chronicle, goals, Journal, the report, the newspaper. It listens; it gives nothing but a goal's decoration | all above |
 | **Week** | the order of a week, written as a list | all above |
 | **NewGame** | scenario, difficulty, the first company | all above |
@@ -93,11 +97,11 @@ Each may use the ones above it in this table, and only those named in its projec
 
 **A unit is spread over its systems.** `Units` keeps what everybody has. The job stands in Work, Morale in Needs, Obedience in Captives, love in Relations, each in a table by the unit's id. When somebody leaves, Units tells `UnitLeft`, and each system clears its own row. A mercenary, a captive and a thrall are one kind with a `Standing`, never three classes.
 
-**Prestige and favour are amounts like gold.** A toggle that uses Prestige sets it aside; undoing it gives it back. So Fort need not know how Prestige is earned.
+**Prestige and favour are amounts like gold.** A toggle that uses Prestige sets it aside; undoing it gives it back. What is set aside may be more than what is held: Prestige is counted anew each week and can fall. So Fort need not know how Prestige is earned.
 
 **The week is one command.** `EndWeek` plays the quest to its end, then the week, then deals the next one, all at once in the background. The screens go on showing the old state and play the facts one after another; at the end they move to the new state. A save made meanwhile holds the state before End week, the commands since, and how far the player has watched. So watching, skipping and loading in the middle of a quest are the same thing seen at another speed.
 
-**The job stays when somebody is away.** The squad, a loan, a lesson and an escape each write a `Duty` in Work; the seat stands empty for that week, and afterwards the unit is back at its job.
+**The job stays when somebody is away.** The squad, a loan, a lesson and an escape each write a `Duty` in Work; the seat stands empty for that week, and afterwards the unit is back at its job. A squad still being picked has one too, of the kind *planned*, so that Work and Trade know of it without knowing Quests.
 
 ## 4. The shared languages
 
@@ -112,8 +116,13 @@ Each has its core in `Core`, a few words in each module, and is written in conte
 | **Line** | a text and what goes into it | `work.full` | content |
 
 - **A number that others may raise is a `Stat`.** Its owner says which "whoms" mean a subject (a room: all rooms, and each unit working in it), and asks `Raise(stat, subject, basis)` and gets the number and its reasons. The "why" list on the screen is that list; nobody writes it twice.
-- **All plusses first, then all shares together, rounded once.** Where a rule says otherwise, it is another stat.
+- **All plusses first, then all shares together, rounded once.** Where a rule says otherwise, it is another stat (the difficulty's share of what needs take). The owner may say from which number on shares count (Morale: only above 0), and may divide by its stat (spoiling by `Keeping`).
+- **A bonus may have a size that is worked out** (a relic's, by its star and the Relic Room), and a condition.
+- **What hangs on a squad that is only being tried is no bonus:** friend, rival, squad leader and the odd quest's answer. Quests works them out and hands them to Fight as data.
 - **Events, curios, goals, quest rewards and gifts all use the same effects and conditions.** A new kind of gift is one new effect, and all of them can use it.
+- **An effect has the name of the call it makes** (`GiveItem`, `AddCard`). **Conditions are checked by Core through the registry:** each module adds its words there, so a low module's content may use a higher module's word without knowing it (a loot row in Finds, a mix in Quests).
+- **What a condition speaks about is a small cast sheet:** two people `A` and `B`, two factions `f` and `g`. A condition checks who stands there or finds everybody who could. Curios, items and goals use it with a single `A`.
+- **Core has one word of its own, `Told`:** a fact of this kind was told, and its fields fit ("a quest was won, hard, nobody hurt"). Epithets and goals ask for deeds with it, so no module needs a word for each deed.
 
 ## 5. Content
 
@@ -126,7 +135,7 @@ Each has its core in `Core`, a few words in each module, and is written in conte
 
 | Part | Classes | Rule |
 |---|---|---|
-| `session` | `GameSession`: the state now, one command after another, saving. `Ask`: slow answers (the success chance, End week) are worked out beside the game on a reader of their own. The last answer stands until the new one is there; a change that has nothing to do with it does not make it start again. `Profile`: what stays across games, a file of its own | Knows no Godot |
+| `session` | `GameSession`: the state now, one command after another, saving. `Ask`: slow answers (the success chance, End week) are worked out beside the game on a reader of their own. The last answer stands until the new one is there; a change that has nothing to do with it does not make it start again. `Profile`: what stays across games, a file of its own. `Desk`: the screens' own choices that a save keeps (which tab, filters, sorting); it lies beside the state, and no module reads it | Knows no Godot |
 | `apps/cli` | reads a command, prints a view | Uses the session only |
 | `apps/game` | `Screen<TView>`: gets a view, draws it, and is called again only when that view is another. `Kit`: the pieces of paper, buttons, cards. `Pictures`: the loader. `Playback`: plays facts (a quest, a fight, the week) | A screen reads its view and sends commands. It works nothing out |
 | `services/ai` | the server | Knows only the forms of the requests |

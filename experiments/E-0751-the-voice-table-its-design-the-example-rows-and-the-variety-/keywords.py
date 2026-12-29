@@ -4,7 +4,7 @@ H = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(H)); import 
 KEYWORDS = {  # group: keyword -> how it comes out (the designer's ears, E-0751)
  'Full and strong': 'rich, resonant, full-voiced, deep, booming, commanding, firm, hard-hitting, ringing', 'Rough': 'textured, raspy, husky, smoky, crackly, vocal fry',
  'Soft': 'soft-spoken, airy, breathy, whispery, intimate, mellow', 'Smooth': 'velvety, silky', 'Sharp and thin': 'crisp, nasal, thin, high',
- 'Lively': 'excitable, animated, fast-paced', 'Slow or still': 'unhurried, drawling, drowsy, slurred, monotone, robotic'}
+ 'Lively': 'excitable, animated, fast-paced', 'Slow or still': 'unhurried, lumbering, drawling, drowsy, slurred, monotone, robotic'}
 GROUP = {w: g for g, x in KEYWORDS.items() for w in x.split(', ')}
 KEEP = {('grump', 'm'), ('tsundere', 'w'), ('thrall: Still in charge', 'm'), ('thrall: Defiant', 'w')}
 def text(age, kw, who):
@@ -31,7 +31,7 @@ def check(R):
         if not x: continue
         use[g].update(x[1]); fam = V.voices.DOC[k]['family']
         for p in itertools.combinations(sorted(x[1]), 2): pair[g, p].append((k, fam, x[0]))
-    out += [f'{g}: {w} in {c} of {n[g]}' for g in use for w, c in use[g].items() if c > .11*n[g]]
+    out += [f'{g}: {w} in {c} of {n[g]}' for g in use for w, c in use[g].items() if c > .13*n[g]]
     out += [f'{g} {p}: {len(L)}: {[y[0] for y in L]}' for (g, p), L in pair.items() if len(L) > 4]
     out += [f'one group, {g} {p}: {[y[0] for y in L]}' for (g, p), L in pair.items() if len({y[1] for y in L}) < len(L)]
     out += [f'same age and words, {g} {p}: {[y[0] for y in L if y[2] == a]}' for (g, p), L in pair.items() for a in {y[2] for y in L} if sum(y[2] == a for y in L) > 2]

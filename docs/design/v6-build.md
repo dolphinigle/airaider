@@ -239,8 +239,8 @@ A rule that matters is a check. Texts are forgotten, by people and by AIs.
 
 | | Plan | It answers | Where |
 |---|---|---|---|
-| 1 | **Every module on paper** | what it owns, its commands, facts, raised numbers, steps, content and tests; which question about the game is still open | [v6-modules](v6-modules/README.md), E-0752 |
-| 2 | **The week and the numbers** | the exact order of a week; every number others may raise, and who raises it | |
+| 1 | **Every module on paper** *(done 2026-12-30, but for the designer's answers)* | what it owns, its commands, facts, raised numbers, steps, content and tests; which question about the game is still open | [v6-modules](v6-modules/README.md), E-0752 |
+| 2 | **The week and the numbers** *(done with it)* | the exact order of a week; every number others may raise, and who raises it; every command, fact, effect and condition | [all-words.md](v6-modules/all-words.md) |
 | 3 | **The content** | the form of every table, where today's data lie, what is missing | |
 | 4 | **The screens** | what each accepted screen reads and sends; the pieces they share | |
 | 5 | **Pictures, sound, effects** | names, packs, what is loaded when, how big the game gets | |

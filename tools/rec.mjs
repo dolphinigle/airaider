@@ -241,9 +241,10 @@ const INDEXES = [
 ];
 
 // A page's title is its H1; its summary is the first plain paragraph line after it.
+// A folder with a README of its own is one row: its README leads to its pages.
 function pages(rel) {
   const dir = path.join(ROOT, rel);
-  const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e =>
+  const walk = d => d !== dir && fs.existsSync(path.join(d, 'README.md')) ? [path.join(d, 'README.md')] : fs.readdirSync(d, { withFileTypes: true }).flatMap(e =>
     e.isDirectory() ? walk(path.join(d, e.name)) : e.name.endsWith('.md') && e.name !== 'README.md' ? [path.join(d, e.name)] : []);
   const rows = walk(dir).sort().map(f => {
     const lines = fs.readFileSync(f, 'utf8').split('\n');
@@ -251,7 +252,9 @@ function pages(rel) {
     const summary = lines.slice(lines.findIndex(l => l.startsWith('# ')) + 1)
       .find(l => l.trim() && !/^(#|\||```|---|<!--)/.test(l)) || '';
     const link = path.relative(dir, f);
-    return `| [${cell(title)}](${link}) | ${cell(summary.replace(/^>\s*/, '').slice(0, 160))} |`;
+    // a link in the page's own words is read from this table's folder
+    const from = summary.replace(/^>\s*/, '').slice(0, 160).replace(/\]\((?!https?:|#|\/)([^)]+)\)/g, (_, to) => `](${path.join(path.dirname(link), to)})`);
+    return `| [${cell(title)}](${link}) | ${cell(from)} |`;
   });
   return rows.length ? ['| Page | Summary |', '|---|---|', ...rows].join('\n') : '_None yet._';
 }
