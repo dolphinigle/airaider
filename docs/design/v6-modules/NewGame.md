@@ -1,0 +1,221 @@
+# NewGame
+
+How a company begins: the scenario, the difficulty, the first three people, their home, their name and flag.
+
+**Sources:** [new-company.md](../new-company.md) (the core document); [v6-rules.md](../v6-rules.md) "Starting a new game"; [world-map.md](../world-map.md) and `world-map.json`; [flag-art.md](../flag-art.md); v5 `newGame` in `engine/index.ts`, `starters` in `roster/index.ts`, `difficulty.ts`, `names/company.ts`; numbers in `params.ts` `P.start`, `P.difficulty`, `P.calendar`. "(n)" is a point of D-1103. *(Claude's)* marks what I settled for the builder.
+
+## 1. In one sentence
+
+The player makes three people, picks a spot and a name on a few pages, and Begin turns that into the first day of a company.
+
+## 2. Owns
+
+**Part `Company`,** for the whole game.
+
+| Field | What |
+|---|---|
+| `Scenario` | key |
+| `Difficulty` | Hard, Normal, Easy |
+| `Name` | up to 28 characters |
+| `Flag` | motif, two cloth colours, emblem, emblem's colour, its size |
+
+**Part `Draft`,** only from "New company" to Begin. *(Claude's)* It is a part of the state like any other, so rolling is a command, can be played again from the seed, and the text game can do it too.
+
+| Field | What |
+|---|---|
+| `Way` | rolled or created |
+| `Rolled` | you, first companion, second companion: each a person not yet met |
+| `Rolls` | for each of the three, how often rolled: the count of the dice |
+| `Wishes` | for each: gender and race, or any |
+| `Creation` | the choices of the created self: gender, race, voice, background, fighting style, move, name, title, skills with stars, attributes, traits |
+| `Budget` | the points this player has (from the Profile, below) |
+| `Home` | the place picked |
+
+**What the Profile brings,** put into the state by the first command: points, steps of goals done, epithets ever earned, decorations won, the last created self, the settings that change rules.
+
+## 3. Commands
+
+**Before the company exists**
+
+| Command | Refused when | Taken back |
+|---|---|---|
+| `NewCompany(seed, from the Profile)` | | leave the pages |
+| `PickScenario`, `PickDifficulty` | | pick again |
+| `Wish(person, gender, race)` | | again |
+| `Roll(person)` | you are being created | no: who is rolled away is gone |
+| `WriteSelf(name, title, looks, voice)` | empty name | again |
+| `ChooseWay(rolled or created)` | | the other way; what was made there stays until Begin |
+| `Choose(one thing of the creation)` | under the skill's lowest star; a fourth trait of character or of body; a second mood; two opposite traits | choose again |
+| `PickHome(place)` | in a city, at sea | pick again |
+| `NameCompany`, `SetFlag` | empty name | again |
+| `Begin` | created and points below 0. Nothing else can be missing: everything is filled in when the pages open (2925) | no |
+
+**In the company, any time, free**
+
+| Command | Refused when |
+|---|---|
+| `NameCompany(name)` | nothing left after cleaning |
+| `SetFlag(…)` | size under 50% or over 125% |
+| `LowerDifficulty(to)` | it isn't lower than now. Never up again (906) |
+
+## 4. Calls
+
+| Call | Gives | Asked by |
+|---|---|---|
+| `CompanyName`, `Flag`, `Difficulty`, `Scenario` | the values | Views, the AI's letters |
+
+*(Claude's)* Records and Events stand below and can't ask for the company's name; a text that needs it has a place for it, which the view fills.
+
+## 5. Facts
+
+**Tells:** `CompanyBegan`, `DifficultyLowered(to)`, `CompanyRenamed`, `FlagChanged`.
+**Hears:** nothing.
+
+## 6. Numbers others may raise
+
+None of its own. **The difficulty raises two numbers of others:**
+
+| Whose `Stat` | Hard | Normal | Easy | |
+|---|---|---|---|---|
+| Needs: goods that needs and dreads use up | × 0.95 | × 0.75 | × 0.50 | 975; `P.difficulty.needs` |
+| Work: the manpower limit | +0 | +1 | +2 | 1212; `P.difficulty.manpower`; all game long |
+
+The Morale and Terror gained stay whole.
+
+## 7. Worked out
+
+| Value | How |
+|---|---|
+| `PointsLeft` | `Budget` − all prices + what is given back |
+| `MayBegin` | with a reason if not |
+| `HomeFacts(place)` | land, its plus and minus, whose country |
+
+**The budget is the Profile's:** 40 + 3 × goals done + 1 × epithets ever earned; 299 at most (2920, 2998, 3723).
+
+## 8. In the week
+
+No step. Difficulty and flag may change between two weeks only.
+
+**What Begin does, in this order.** Each line is a step.
+
+| # | Step | Module | Dice | Why here |
+|---|---|---|---|---|
+| 1 | Year 1, spring, week 2 | Calendar | | `P.calendar.startAt`; everything after it knows the week |
+| 2 | Gold and goods | Stock | | |
+| 3 | The first buildings, tier 1 (`Place`) | Fort | | before the people, who need beds |
+| 4 | The home, and the nine leaders and envoys | Factions | names | |
+| 5 | The three join; you first, as the avatar, with the title | Units | no: they were rolled before | |
+| 6 | A bed for each | Work | | |
+| 7 | First statuses between the three | Relations | | silently: a first impression is no news. **No family among them** (v5 rolls kin for later people only) |
+| 8 | The steps of goals and the decorations from the Profile; "The first quest" is followed | Records, Fort | | |
+| 9 | Prestige is counted for the first time | Prestige | | v5 `recountPrestige` |
+| 10 | The first quest board, the first paper | Quests, Records | yes | as steps 36 and 39 of [Week.md](Week.md) |
+| 11 | `Draft` is emptied | NewGame | | |
+
+Then the fort opens with the opening story over it.
+
+*(Claude's)* **The first week has a paper** with a filler as its front: old papers have a slot for it (only week 1 of the first year is empty). It is not opened by itself; the story is.
+
+## 9. Content
+
+| Table | Fields | Today |
+|---|---|---|
+| Scenarios | name, picture, opening story (one text), title of the avatar, first buildings, gold, goods, number of companions, what each companion's ticket promises, which map, and lists of swaps | one row: the mercenary company; the numbers in `P.start` |
+| Prices | below | new-company.md; E-0693 `page/roll.js` |
+| Lands | plus and minus | `world-map.json`, field `fort` |
+| Places | 360, with land and country; city or not | `world-map.json` |
+| Names | 24 ideas | `names/company.ts` |
+| Flags | 100 motifs, 100 emblems, 16 colours | assets `v6/flag` |
+
+**The start of the mercenary company** (`P.start`): 200 gold; 35 vegetables, 25 water, 30 wood, 10 clay; Gate, Dormitory, Work Yard, War Room; two companions.
+
+**What a scenario may change** stands in full in new-company.md, "The scenario". It swaps things of equal worth and sets no number of balance (904). *(Claude's)* A scenario is a list of rows that take the place of the base's rows, nothing else; the check of the content then runs over the result.
+
+**Prices**
+
+| | |
+|---|---|
+| A skill at 1½, 2, 2½, 3, 3½, 4, 4½, 5★ | 4, 5, 7, 10, 14, 19, 26, 36 in all. 1★ in the three common skills (Nature, Athletics, Survival) is free |
+| Lowest star of a skill | Magic, Spirit and seven others 2★, Alchemy 3★ |
+| An attribute at 11 to 15 | 3, 9, 21, 45, 93 in all; 10 is free |
+| An attribute at 9 to 5 | gives 2, 4, 6, 8, 10 |
+| Strong, Tough, Nimble, Clever, Good-looking | 8 each; their opposites give 3 |
+| Very good-looking / Very ugly | 20 / gives 5 |
+| Sanguine, Optimist, Pessimist, Depressive | 20, 8, gives 3, gives 5 |
+| a trait of character | 5 |
+
+## 10. Rules and tests
+
+**Points** (2914, 2917, 3750, 3751)
+
+> *Test:* a new player, 40: one 5★ skill 36, one 1½★ skill 4: 0 left, Begin works.
+> *Test:* the same and Strong (8): −8, Begin refuses. An attribute at 6 gives 8: 0, it works.
+> *Test:* the most one can get back: five attributes at 5 (50), two weak body traits (6) and Very ugly (5), Depressive (5): 66.
+> Points not spent are lost. They never better a roll.
+
+**A roll of you** (2909, 2912): an ordinary recruit's ticket that promises one skill of 4★ or more, any skill. **A companion's:** plain, but the first promises Cooking, the second Leadership, at any star. Gender and race as wished, always. Everything the AI would pick for a recruit, the game picks (2902). No limit, no price.
+
+> *Test:* wish "woman, elf", roll 200 times: 200 elf women, each with a 4★ skill or better.
+> *Test:* the same seed and the same presses: the same people.
+
+**The AI is asked for nothing before Begin** (2902). Afterwards it may add words, and never changes what the player saw.
+
+**The avatar** (904, 906, 911): +2 Morale for good, no wage, can't be dismissed, never leaves for hunger or thirst. The rule is an ability of the trait, read by Needs and Units; NewGame only gives the trait. **Title:** "Captain", or the player's own.
+
+**The home** (451, 3180, 3181)
+
+| Land | +10% | −10% |
+|---|---|---|
+| Plains | | |
+| Forest | Hunter's Lodge | Mine |
+| Jungle | Farm | Pasture |
+| Riverlands | Farm | Hunter's Lodge |
+| Savanna | Hunter's Lodge | Work Yard |
+| Hills | Pasture | Farm |
+| Mountains | Mine | Pasture |
+| Coast | Work Yard | Hunter's Lodge |
+| Marsh | Work Yard | Farm |
+| Snowy pine forest | Hunter's Lodge | Farm |
+| Snow and ice | Pasture | Farm |
+| Desert | Work Yard | Farm |
+| Volcanic | Mine | Farm |
+| Wasteland | Mine | Farm |
+
+The names of the workshops are v5's. The bonus itself is given by Factions. A place is picked already when the map opens. It is final. It decides which events of land and country can come.
+
+> *Test:* pick a place in the bazaar city: refused. In the Wasteland outside the closed city: Mine +10%, Farm −10%.
+
+**Difficulty**
+
+> *Test:* the needs would use 20 bread a week: Hard 19, Normal 15, Easy 10; the Morale is the same in all three.
+> *Test:* the manpower limit is 5 at the start on Hard, 7 on Easy. Lowered from Hard to Easy in week 30: +2 from then on.
+
+**The company's name:** 28 characters; line breaks and signs of markup are taken out; empty after that: refused (v5 `cleanCompany`).
+
+> *Test:* "  The  Iron \n Larks " becomes "The Iron Larks".
+
+**Decorations and steps of earlier games are there from the first day** (3797, 2987).
+
+**The last self is offered again:** voice, name and title, the points to spend anew (2925).
+
+## 11. Changed from v5
+
+| v5 | v6 | |
+|---|---|---|
+| One popup: difficulty and name | Seven pages | 2925, 2941 |
+| Three starters dealt; the first with a 4★ fighting skill | You roll or make yourself, and roll the others; no fighting skill is forced | 2912 |
+| Starters get their skill for Cooking and Leadership added afterwards | Their tickets promise it | 2912 |
+| The land by chance | Picked | 2908 |
+| No flag | Flag | 2902 |
+| Goals, points, decorations: none | From the Profile | |
+
+## 12. Doesn't fit yet
+
+- **Difficulty is a share *on top of* all others.** The language of bonuses adds all shares together: a thrifty relic's −20% and Easy's −50% would make −70%, where v5 makes 0.8 × 0.5 = −60%. *Smallest mend:* Needs has a second `Stat`, "share of difficulty", basis 100%, and multiplies with it at the end.
+- **Relations throws kin for everybody who joins.** The first three must be left out. *Smallest mend:* `UnitJoined` says where from (Units has `From`), and Relations skips "the start".
+- **Two settings change what the dice do** and so must be in the state, not only in the Profile: how common each orientation is (Units' `PeopleSettings`), and men or women switched off in pictures, as curios then don't come up (3845; Quests or Events must hold it). *Smallest mend:* a command for each; the Profile remembers the last choice for the next company. All other settings (sound, language, the switches of the AI) are only the Profile's.
+- **"Before Begin" is a state without a company.** Every view must bear a state with no units and no rooms; `Draft` present means: only the pages of the start can be shown.
+
+## 13. Questions for the designer
+
+None. *(For the record: new-company.md writes 100% for Hard and "nothing else changes"; the newer words on both, 975 and 1212, are 95% and manpower +1 and +2, as in v5. Those stand here.)*

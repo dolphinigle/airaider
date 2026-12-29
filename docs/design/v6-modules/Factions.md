@@ -1,0 +1,209 @@
+# Factions
+
+*On paper, before any code (E-0752). What a page holds: [README.md](README.md). Where a line and [v6-rules.md](../v6-rules.md) disagree, the rules win. "v5 `x`" means a file in `v5/src/engine`; "`P.x`" a key in its `params.ts`. A bare number is a point of D-1103. Amounts are written in plain units here and stored in hundredths.*
+
+## 1. In one sentence
+
+Nine peoples around the fort like us or don't: their favour brings quests, requests, gifts, units and blueprints, their wars bring work, and the map says where they and the fort lie.
+
+## 2. Owns
+
+| Part or table | Fields | Why it is kept |
+|---|---|---|
+| `Home` (part) | the place the fort stands at (`Key<Place>`) | chosen once by the player. Land, country and bonus follow from it |
+| `Standing` (by faction) | highest step ever reached; which band it is in (in debt, no work, work); whether it may raid us | first times and "again" can't be worked out from today's favour |
+| `Lanes` (by faction and lane: gift, unit) | begun or not; the reward in work: step, needed, filled, kind, star; the saved rewards, each the same | they fill over many weeks |
+| `Firsts` (by faction and kind) | the first time was told; the reward that waits for its event, or none | the reward must wait (3435) and must not be lost |
+| `Blueprints` (set of `Key<Blueprint>`) | the week it came | kept for good; the Salon counts them |
+| `Relations` (by id) | the two factions, kind, stance, length in weeks, state (brewing, about to start, running, about to end), first and last running week, winner | a war lasts for weeks |
+| `Deals` (by quest or request id) | faction, envoy (man or woman), the relation it comes from, favour to pay by faction, the answer it needs or none | settled when the card is dealt, paid when it is won |
+| `Opening` (part) | the week the Embassy's first quest was dealt; the faction whose first quest is due | once a game (1410, 1657) |
+
+**Not here:** the favour itself. It is an amount in Stock, one for each faction, and may go below 0. How many tiles make it is Work's.
+
+## 3. Commands
+
+**None of its own.** The player acts on factions through others:
+
+| The player does | Whose command |
+|---|---|
+| sets an Embassy tile to a faction, how far to make it, who works there | Work (favour is what the tile makes) |
+| takes a faction's quest, fills its request | Quests, Trade |
+| buys a T5 upgrade | Fort. Factions forbids it: "The blueprint is missing" |
+| ticks a people on the Inn's or the Captive Market's notice | the module that owns the notice. Factions forbids it: "Their blueprint is missing" |
+
+Picking the fort's place belongs to NewGame; it calls `Settle`, which refuses a place in a city or at sea.
+
+## 4. Calls
+
+| Call | Does | Who asks |
+|---|---|---|
+| `Settle(place)` | sets the home. Once | NewGame |
+| `AddFavour(faction, amount, why)` | adds or takes favour. Does nothing before the Embassy stands | Events, own steps |
+| `RollDeal(slot, places, kinds)` → a deal or none | "does a faction bring this?": section 10, rules 14 to 17 | own step for quests; Trade for requests |
+| `OpeningDeals(slot, kinds)` | the works a conflict brings for sure in its first week | the same |
+| `Stamp(deal, id, value, isQuest)` | writes the row in `Deals`: envoy, answer, favour to pay | the same |
+| `Pay(id)` | pays a deal's favour. Once | Trade; own ear for a won quest |
+| `Give(first)` | hands out the reward that waits, or marks "may raid us", or guarantees their quest this week | Events |
+| `Begin(relation)`, `End(relation)` | the war starts, is over | Events |
+| `Pull(faction, worth, difficulty, level, isDeal)` | a loot pull from the faction's own table | own gifts, Trade |
+| `RollAnswer(faction)` | the skill or people an odd quest asks for | Events, for collectors |
+
+## 5. Facts
+
+| Tells | With |
+|---|---|
+| `FavourMoved` | faction, by how much, why |
+| `StepReached` | faction, step, only a new highest one |
+| `FirstReady` | faction, kind: `quests`, `race`, `t5`, `recruit20/80/320/1000`, `gift40/160/640`, `mayraid` |
+| `GiftCame`, `UnitCame`, `BlueprintCame` | faction, what, and whether an event brought it |
+| `WorkStopped`, `WorkBack` | favour fell under 10, is back |
+| `InDebtAgain`, `DebtSettled` | favour fell to −10 or below again, is above it again |
+| `RelationBrews`, `RelationDue`, `RelationOver`, `RelationBegan`, `RelationEnded` | the relation, the winner |
+
+**Hears from below:** `BuildingBuilt` (the Embassy: factions open), `QuestWon` (pays the deal), `QuestGone` (drops the row), `WeekBegan`.
+
+## 6. Numbers others may raise
+
+| `Stat` | Basis | Limits | Who raises it today |
+|---|---|---|---|
+| `FavourMade` | is Work's ordinary output of an Embassy tile: 2 favour a WP | none | the building's Effectiveness, as at any workshop |
+| `DealOdds` (whom: quests, requests) | rule 14 | 0 to 100% | nobody; a relation adds its own chance beside it |
+
+**What Factions raises in others:** the land's bonus and malus are two rows on Work's output, whom = the building (rule 2).
+
+## 7. Worked out
+
+| Value | Of |
+|---|---|
+| `Open` | the Embassy stands |
+| `Favour(f)`, `Step(f)`, `NextStep(f)`, `Decay(f)`, `NextWeek(f)` | favour as it is and after this week's Embassy work and decay. No dice, so the forecast shows it |
+| `GiftRate(f)`, `WeeksToGift(f)` | rule 9 |
+| `Land`, `Country`, `Ninth`, `LandBonus` | from `Home` and the map |
+| `Weight(f)`, `QuestOdds`, `RequestOdds` | rule 14 |
+| `Running`, `RelationOf(f)`, `Tie(unit, faction)` | own people, in conflict with, or none |
+| `Origin(unit)` | the faction a unit comes from: that of its people, or none in 20% of cases (`P.factions.factionless`). Thrown from the unit's id, so never kept |
+| `Lies(place)` | which country and land; done or not is not shown on the map (3224) |
+
+## 8. In the week
+
+| Step | What | After | Dice |
+|---|---|---|---|
+| `FavourDecays` | rule 6, for each faction | the week's work, contracts paid | no; also in the forecast |
+| `LanesFill` | rules 7 to 12 | `FavourDecays` | yes, when a reward is started or given |
+| `RelationsMove` | those whose last week this was are over; the due ones are told; a new one may brew | `LanesFill` | yes |
+| `StandingChecked` | new steps, 10, −10 | all of the above | no |
+| `QuestsWished` (next week, before Quests deals its board) | asks `RollDeal` for each card to be dealt and hands Quests a wish for it | Events has opened the week | yes |
+
+## 9. Content
+
+| Table | Fields | Where today |
+|---|---|---|
+| Factions, 9 rows | people, name, home, leader's title, envoy's title and way of speaking, colours, banner, loot lean, 1 to 3 skills, 2 traits, backgrounds, fighting styles, goods (by their buildings), its enemy kind, its T5 building | v5 `data/factions.ts` |
+| Steps | favour, what each starts | `P.factions.ladder`, `.value`, `.free` |
+| Decay curve | favour, decay | `P.factions.decayCurve` |
+| Own loot rows | two rows, below | `P.factions.lootRows` |
+| Relation kinds, 6 rows | kind, stance, name, what work it brings, favour shares | v5 `factions/relations.ts`, `P.factionDeals.stance` |
+| The map | 9 kingdoms, 44 lands (land kind, city or not, bonus), 360 places (country, land or none, point, outline) | [world-map.json](../world-map.json) |
+| Land kinds, 14 rows | which building +10%, which −10% | the field `fort` there; `P.worldMap` |
+| Blueprints, 18 rows | faction, people's search or T5 building | from the Factions rows |
+
+| Faction | People | Loot lean | Skills | Traits | Backgrounds | Goods of | T5 building |
+|---|---|---|---|---|---|---|---|
+| Northern Jarldom | Northerner | recruits | Melee, Leadership, Animal Handling | Tough, Brave | Soldier, Officer, Sailor | Pasture | Training Ground |
+| Western Kingdom | Westerner | gold | Negotiation, Tailoring | Gregarious, Honest | Merchant, Noble, Knight | Tailor | Tailor |
+| Eastern Empire | Easterner | items | Alchemy, Doctor, Magic | Clever, Calm | Healer, Wizard, Monk | Alchemy Lab, Apothecary, Mage Tower | Alchemy Lab |
+| Southern Isles | Southerner | goods | Cooking, Crafting | Diligent, Kind | Farmer, Cook, Craftsman | Kitchen, Workshop | Kitchen |
+| Wolfkin Tribes | Wolfkin | none | Survival, Athletics | Nimble, Patient | **Outlaw**, Freed Thrall, Witch | Hunter's Lodge, Work Yard | Hunter's Lodge |
+| Catfolk Bazaar | Catfolk | chests | Roguery, Artistry | Deceitful, Handsome | Thief, Entertainer, Assassin | Brewery, Atelier | Salon |
+| Elven Woods | Elf | Skill XP items | Nature, Lore, Ranged | Sharp-eyed, Quiet | Scholar, Shaman, Hunter | Farm, Scriptorium | Library |
+| Dragon Throne | Dragonkin | relics | Smithing, Spirit | Proud, Greedy | Smith, Priest, Apprentice | Smithy, Shrine | Smithy |
+| Orc Horde | Orc | captives | Intimidation, Mining | Scarred, Wrathful | **Outlaw**, Mercenary, Laborer | Mine | Mine |
+
+*Outlaw* stands where v5 has Bandit and Thug (3361, 3372). "No faction" is what everybody else is; it is not a row.
+
+## 10. Rules and tests
+
+Every worked example is worked out by hand from v5's code and numbers.
+
+**The map**
+
+1. **The fort can't stand in a city, nor at sea.** 12 of the 44 lands are cities, 12 places have no land. (3180; world-map.md) *Test:* `Settle` on a place of a city land is refused; on "The robbers' woods" (`id` 0, land `spider-woods`) it is taken, and `Country` is the Elven Woods.
+2. **The land gives one building +10% and one −10% on the goods it makes; Plains neither.** (`P.worldMap.bonus`, `.penalty`; Wasteland 3181) *Test:* on a Wasteland the Mine's 20.00 stone are 22.00, the Farm's 20.00 grain 18.00.
+3. **How far a place is never matters.** (v5 `world/map.ts`) The map is only to look at (3224).
+
+**Favour**
+
+4. **Factions open when the Embassy stands.** Before that no favour moves, nothing is rolled, no faction is an enemy's or a quest's. (349, D-0799, 1579) *Test:* `AddFavour(+10)` without an Embassy: still 0, no fact.
+5. **A point of favour is worth half a WP.** An Embassy tile makes 2 favour a WP. At most half of the factions' number work there: 4. (377, 352; `P.factions.favourWp`, `.workerShare`) *Test:* 3.00 WP on Elven tiles: +6.00.
+6. **Above 20, favour decays every week, by a curve; at 20 or less it doesn't, and decay never takes it below 20.** Straight lines between 20 → 1, 40 → 1 (just under it), 40 → 19, 160 → 38, 640 → 81, 1,000 → 100, and 100 above that. (1239, 1248, 1252; `decayCurve`) *Test:* favour 100: 19 + 60/120 × 19 = 28.50, so 71.50 is left. Favour 20.40: 0.40 is lost, not 1. Favour −6: stays −6.
+7. **A debt never mends by itself.** Only favour made or won brings it back. (380)
+
+**What favour brings** (`P.factions`)
+
+| Step | Starts |
+|---|---|
+| 10 | their quests and requests |
+| 20 / 80 / 320 / 1,000 | the unit lane: every 12 weeks somebody of their people, or a blueprint |
+| 40 / 160 / 640 | the gift lane: loot, at medium / hard / nightmare odds and Lv 11 / 16 / 21 |
+
+8. **Two lanes run side by side; a higher step replaces the lower one in its lane.** A reward in work is finished first when favour climbs. When favour falls below its step it is saved, and goes on when favour is back; the highest saved one first. What is left over goes into the next. (375, 382; v5 `factions/index.ts` `advance`) *Test:* at 85 favour a unit is 5 of 12 weeks done for step 80; favour falls to 60: it is saved, and a step-20 reward begins; back at 80: the saved one goes on at 6.
+9. **The gift lane fills by what the decay is worth, less the unit lane's share.** A week: decay × 0.5 WP − share, never below 0; the share is 0.385 / 0.9 / 1.87 / 3.85 by unit step. The favour is read after this week's decay. (1239) *Test:* favour 71.50: decay 23.99, worth 12.00 WP, less 0.385 = 11.61 WP this week.
+10. **A gift is 8 weeks of its step's WP, 10% more or less by dice:** 9 / 18.27 / 38.5 WP a week. Its loot is worth 10 gold a WP. (382, 384; `value`, `valueWeeks`, `P.loot.variance`) *Test:* step 40: 9 × 8 = 72 WP on average, 720 gold of loot. At 11.61 a week and a first gift half full (rule 12) it comes in the 4th week.
+11. **What the unit lane brings is settled when it is started, and hidden.** While the people's search blueprint is missing: 90% that. Else at step 1,000, while the T5 blueprint is missing: 90% that. Else a unit. Its star is the best of n throws of the Inn's table, at least 2★; n = the step's favour × 0.5 × 1.2 = 12 / 48 / 192 / 600. (399, 1572 to 1577) A blueprint that waits for its event counts as sent.
+    **Recruit or captive is settled when it is given:** 2 to 1; 5 to 1 for a recruit lean, 2 to 5 for a captive lean; always a recruit while no Prison stands. It is of their people for sure, leans to their traits and backgrounds, Lv 6 / 11 / 16 / 21. (428, 429; v5 `unitKind`, `deliverReward`)
+12. **The first reward of each lane starts half full.** (1299; `headStart`) *Test:* the first unit comes after 6 weeks at 20 or more, the next after 12.
+13. **A blueprint is for good.** A people's: the Inn's and the Captive Market's notices can ask for that people. A building's: its T5 upgrade may be bought at tier 4. (1306, 368, 981)
+
+**Quests and requests from factions**
+
+14. **Each quest card, and each request, first rolls whether a faction brings it.** A faction weighs 0 below 10 favour, 1 from 10, and 1 more at 40, 160 and 640. The chance is 1/4 for a card and 1/9 for a request, times the sum of the weights over 4, at most 1. Which faction: by weight. (402, 405, 408, 1556; `P.factionDeals`) *Test:* one faction at 12: 1/4 × 1/4 = 6.25% a card. Three at 12, 45 and 200: weights 1 + 2 + 3 = 6, so the full 25%, and the last one is asked half of the time.
+15. **A running relation adds its own work:** half a deal a week, spread over the places of its kind, from one of its two sides at random. A conflict's sides bring work whatever our favour, an alliance's only from 10. (388 to 391, 1344) *Test:* a War and 4 cards: each card has 12.5% more.
+
+| | Conflict | Alliance | Brings |
+|---|---|---|---|
+| Military | War | Military alliance | quests |
+| Trade | Trade war | Trade alliance | requests for goods, for a relic |
+| Intelligence | Cold war | Spy alliance | loans, captives bought |
+
+16. **In a conflict's first week one of its works comes for sure.** If the Contracts Office can't bring it (not built, or not that kind), it comes as one more quest card of the week's first difficulty. (1333, 1444)
+17. **The first board with an Embassy has a faction's quest for sure;** from one that brings work, else from the one that likes us most. **So has the week of a faction's `quests` event.** (1410, 1657) One card can be both.
+18. **A faction's quest leans to its people:** the skills its checks ask for weigh 5 times as much, its loot comes from its own table. **Fought against:** in a War the other side's people; else never its own. (402, 429, D-1219; v5 `quest/board.ts:432`)
+19. **30% of faction quests are odd:** the whole squad does 0.6 of its damage, and whoever has the answer much more: 5 times for a skill, 4 times for a people. The answer is one of the 17 skills that don't fight, or the faction's own people; its favourites weigh 5. Pays 20% more; each check asks for that skill with 75%. (402, 1117, 1122, 1521, 1588) *Test:* the right skill: 0.6 × 5 = 3.0 times. **These two numbers must come down** when a merc without a fighting skill loses a third instead of half (3334): to be set at the balancing.
+20. **A won faction quest pays favour on top:** 10% of its worth in gold, 30% if odd; a request 10% of its bonus. A point is 5 gold. Rounded to a tenth. In a conflict 1.5 times that, and the same 1.0 times off the other side; in an alliance half of it to each of the two. (402, 489) *Test:* a quest worth 400 gold: 40 gold = 8.0 favour. Odd: 24.0. In a War: +12.0 and −8.0. **A lost one pays nothing and costs nothing.** (v5 `quest/run.ts:353`)
+21. **The envoy is a man or a woman, at even odds** *(even odds: Claude's)*, settled when the card is dealt. Two for each faction; either may come. (3495) They speak when the quest starts and one merc answers (3712): Quests plays it, from this row.
+
+**The faction's loot table:** the general one; its lean's rows weigh 5 times as much, at least 5; two rows of its own, *Raise a skill* (13) and *Skill XP* (20), always for one of its skills; for a deal also a row *Favour* (1). With a gold lean the chance g becomes 5g / (1 + 4g). (397, 399, 429, 2454) *Test:* medium 40% → 2.0 / 2.6 = 76.9%.
+
+**Between factions** (`P.factionDeals.relation`)
+
+22. **While fewer than two brew or run, 1 in 24 a week that a new one brews:** two factions that are in none, a kind and a stance, all at even odds, 8 to 12 weeks long. (387 to 393)
+23. **It starts 3 weeks after the next week begins, and not before its event was shown.** (3433, 3435) Its weeks count from then *(Claude's)*. *Test:* rolled at the end of week 20: due in week 24. If two others wait before it, it starts in week 26 and a length of 10 runs to week 35.
+24. **A conflict's winner is thrown at the end and changes nothing.** (v5 `relations.ts`) The work goes on until the end's event is shown *(Claude's, so that paper and board agree)*.
+
+**First times** (1657, 3433, 3435)
+
+25. **These wait for their event and come with it:** favour 10 (their quest that week), each of the two blueprints, the first recruit of each unit step, the first gift of each gift step: ten a faction. Everything after the first, and every captive, comes at once and is small news.
+26. **Favour at −10 or below: they may raid us.** The first time is an event, and only after it can collectors come *(Claude's reading of 3435)*; later times are small news. Collectors are Events'. (488, 490, 900; `debtLine`)
+27. **Told once when it happens, each time:** favour falls under 10 after it was there; is back at 10; is above −10 again. A step lost and won back is not told. (v5 `standingWeek`)
+
+## 11. Changed from v5
+
+- v5's own map, its cells and its nine regions made of thirds: gone. The new map's 9 countries take their place.
+- Quests have one enemy kind for each place, so "their enemy" now chooses among places, not kinds.
+- Brewing, start and end waited for nothing in v5; only first gifts did.
+- One envoy a faction, with a name: now two, a man and a woman.
+- A stock sentence on every request: gone (2598).
+- Chests in gifts wait in Fortune instead of opening (2356).
+
+## 12. Doesn't fit yet
+
+1. **Quests is below Factions, but its cards are made with a faction's wishes.** Mend: Quests has `CardsToDeal(week)` and takes a **wish** for a card, all plain data: leaned skills, wanted or unwanted enemy kinds, own loot table, pay times 1.2, the odd rule. Quests never knows the word faction. The odd rule is two rows of bonus in Fight.
+2. **Finds must take a loot table from above** (rows, weights, gold chance, "a unit of these peoples"), and an extra row that pays an amount in Stock (favour).
+3. **The blueprint for a people** is asked for by the notice, which stands below. Mend: a reason against, by `Forbid`; nothing new.
+4. **The level of quests** (rule 16's extra card) comes from Prestige, which is above: see [Prestige.md](Prestige.md) section 12.
+5. **The 342 stories of the Prestige tiers know the fort's country by a compass ninth** (`NW`, `NO` ...). Each ninth names one faction (NW Wolfkin, NO Jarldom, NE Elves, WE Kingdom, CE Dragons, EA Empire, SW Orcs, SO Isles, SE Bazaar), so the check of the content turns it into the country. Nothing else needs the ninth.
+
+## 13. Questions for the designer
+
+1. **What should "friendly", "trusts us" and "honours us" mean in favour?** 90 events ask for it and no number is written. Proposed, after the words of the first-time events: hates us at −10 or below; cold from −10 to 10; friendly from 10; trusts us from 80; honours us from 640.

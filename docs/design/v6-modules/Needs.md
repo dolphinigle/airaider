@@ -1,0 +1,242 @@
+# Needs
+
+Uses: Core, Calendar, Stock, Units, Fort, Work. "(n)" is a point of D-1103. `P.…` is a key of `v5/src/engine/params.ts`; files without a path are in `v5/src/engine/base/`. *(Claude's)* marks what I settled for the builder.
+
+## 1. In one sentence
+
+What people use up, how content (mercs) or cowed (thralls) that makes them, what level they can show for it, what they are paid, and when a merc leaves because food or drink was short.
+
+**Mercs** have seven needs and get **Morale**. **Thralls** have three and get **Terror**. A captive has neither.
+
+## 2. Owns
+
+| Table | Fields | Why kept |
+|---|---|---|
+| **`Spirits`**, by unit | Morale or Terror, hundredths; the level it carries | set once a week. This week's work and fights live on last week's |
+| **`Got`**, by unit and need | points of each item, points of the staff, met or not | the "why" list between two weeks |
+| **`Hunger`**, by unit | weeks in a row short of food; the same of drink | counts over weeks |
+| **`Refused`**, by unit and good | a row = this unit doesn't get it | the player's ticks |
+| **`Mode`**, by side (mercs, thralls) and good | Everyone, Nobody, Custom; do newcomers get it | the player's (773) |
+| **`OwnComforts`**, by unit | one good each for tier 2, 3 and 4 | dealt once when they join, never again |
+| **`Mood`**, by unit and kind | points, week it began, weeks it lasts (0: until it is ended) | given by the modules above |
+| **`Free`**, by need | until which week it is met for nothing | from events |
+| **`Served`**, by side and good | the week it was first served | people remark on it once (1183) |
+
+## 3. Commands
+
+All at once, free, and to be set again another way.
+
+| Command | Refused when |
+|---|---|
+| `Tick(unit, good, on or off)` | off, and it is that merc's **last eaten good of a basic need** ("a basic need stays on") |
+| `SetMode(side, good, mode)` | the good isn't on this need's page now |
+| `Newcomers(side, good, get it or not)` | the good isn't on Custom |
+
+Switching an item off for the whole fort is Fort's `Switch`. Wages have no command.
+
+**How ticks and modes go together** (week.ts:386-455, actions.ts:986):
+- **Everyone** ticks all of that side. **Nobody** unticks all but those whose last eaten good it is; as soon as one of them gets another, it goes off for them too.
+- One tick against the mode turns it to **Custom,** and newcomers stay as they were under it.
+- Newcomers take each good as the mode says, and never lose their last eaten good.
+- Mercs and thralls are apart, even for the same good.
+
+## 4. Calls
+
+| Call | Who asks | What |
+|---|---|---|
+| `Use(change)`, `CountHunger(change)`, `SetSpirits(change)`, `PayWages(change)` | Week | part 8 |
+| `GiveMood(change, unit, kind)`, or with own points and weeks; `EndMood(change, unit, kind)` | Relations, Events, Records | a new one of the same kind takes the old one's place |
+| `MeetFree(change, need, until)` | Events | |
+| `Morale(unit)`, `Terror(unit)`, `LevelCarried(unit)`, with reasons | everybody above | |
+| `ControlShare`, `Control`, `Defiance` | Views, Captives | |
+| `WageOf(unit)`, `WagesOfWeek` | Trade, Views, Finds | |
+
+Conditions it adds: *Morale (Terror) at least; is hungry; a need is met; this good is used.* Effects: *a mood; a need met free.*
+
+## 5. Facts
+
+**Tells:** `SpiritsSet(unit, before, now, level)`, `NeedShort(good, share covered)`, `NeedMissed(unit, need)`, `WentHungry(unit, need, weeks)`, `WarnedOfLeaving(unit, need)`, `LeftHungry(unit, need)`, `FirstServed(side, good, unit)`, `WagesPaid(amount)`.
+
+**Hears:** `UnitJoined` and `StandingChanged` (Units): spirits 0, level 1 carried, ticks as the modes say, own comforts dealt for a merc. `UnitLeft`: clears its rows. `BuildingBuilt` needs no hearing: what is served is worked out.
+
+## 6. Numbers others may raise
+
+| `Stat` | Of | Basis | Limits | Raised today by |
+|---|---|---|---|---|
+| `Morale` | a merc | what they got (part 10) | shares touch it only above 0 | relic (plus); moods; traits; missed needs (minus); Prestige: held ÷ in use while short without grace (1291) |
+| `Dread` | a thrall, before Control | what they got | | relic (plus) |
+| `Terror` | a thrall | `Dread` × the Control share | as Morale | moods (1536); Prestige as above |
+| `TraitMood` | a merc | 0 points | | traits, the avatar (part 10) |
+| `Takes` | one unit, one need, one good | the portion | never under 0 | Thrifty relics (minus); events: a need or one item, more or less |
+| `ByDifficulty` | the fort | 100% | | NewGame: 95, 75, 50% (975; [new-company.md](../new-company.md)) |
+| `Control` | the fort | 4 × the work of the Control buildings | | none beyond Work's own numbers |
+| `Wage` | a merc | 0.29 × work at their level | never under 0 | Greedy +20%, Temperate −20% |
+
+**"Whoms":** this unit, its side, everybody; for `Takes` also the need and the good.
+
+## 7. Worked out
+
+- `ItemsServed(need)`: what the building offers now: its first item always, the others when bought and switched on.
+- `PortionsWanted(good)`, `Cover(good)`: with the stock as it is, for warnings before the week ends.
+- `Page(need)`: each good, its mode, how many take it, who can't be unticked and why.
+- `Staff(need)`: points the building's worker gives each merc.
+- `NextLevelNeeds(unit)`: points missing for the next level.
+- `Expected(unit)`: Morale after this week: from Week's `Forecast`, not an own sum.
+- `UnmetShown(unit)`: missed needs, but only of buildings that stand (758).
+
+## 8. In the week
+
+| Step (Week's number) | Before it | Dice |
+|---|---|---|
+| 1. **Everybody takes what they need** (11) | the buildings have made and used theirs; new thralls and mercs are in | no |
+| 2. **Hunger is counted; one may leave** (12) | step 1 | no |
+| 3. **Morale and Terror are set,** and Units is told the level they carry (14) | Prestige is counted; people have met (moods) | no |
+| 4. **Wages** (15) | all income of the week | no |
+
+Moods whose weeks are over are cleared in step 3, after they were read.
+
+## 9. Content
+
+| Table | Fields | Today | Path in v6 |
+|---|---|---|---|
+| `Need`, 10 rows | name, side, basic or not, can it make mercs leave, points when missed, ration from the first week or once the building stands | `P.morale`, `stock.ts` | `content/needs/needs` |
+| `NeedItem` | need, tier, name ("Hot bath"), good, the upgrade that brings it or none | `ledger.json` (`needs`, `dreads`) | `content/needs/items` |
+| `Comforts` | tier, goods of the pool | `ledger.json` (`quarters.pools`) | the same folder |
+| `MoodKind` | name, points, weeks; or a fixed Morale | `P.moodlets.kinds` | the same folder |
+| `NeedNumbers`, 1 row, and by level | portions, points a WP, the two level tables, Defiance, hunger, wage | `P.morale`, `P.captives`, `P.food`, `P.roster.wagePerW` | the same folder |
+
+**Mercs' needs.** Items of one tier are apart by commas; the first of tier 1 comes with the building, every other is bought.
+
+| Need, building | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
+|---|---|---|---|---|
+| **Food,** Mess Hall | vegetables, fruit | meal, meat | bread, jerky, preserved food | sweets, feast, roast |
+| **Drink,** Tavern | water, milk | juice, grog | beer, wine, mead | liqueur, mulled wine, frost essence |
+| **Hygiene,** Bathhouse | wood, salt | parchment, lye | soap, incense, wool | fragrance, lotions, fire essence |
+| **Clothing,** Laundry | linen, hats | basic clothes, boots | cloak, gloves, buckles | fine clothes, fine boots, jewelry |
+| **Medicine,** Infirmary | herbs, bandages | salve, candles | potion, moonshine, holy water | medicines, spirit essence, elixir |
+| Entertainment, Common Room | smokeleaf, games | art, pipeweed | sweet resin, books, figurines | opium, fine art, tomes |
+| Quarters, Dormitory | hides, planks | furniture | cushions, velvet | luxury furniture, armour |
+
+The five in bold are **basic.** Quarters has besides, from tier 2, each merc's own comfort.
+
+**Thralls' needs:** Food (Thrall Mess), Discipline (Discipline Yard), Wellbeing (Captive Yard): 2, 4, 4 and 4 items a tier. The two of tier 1 come with the building: vegetables and water; wood and flax; herbs and rags. The rest: `ledger.json`, `dreads`.
+
+## 10. Rules and tests
+
+Numbers worked out by hand from the code.
+
+### What they use up
+
+**Every item somebody gets is one portion a week,** whatever else they get. (tree.ts `itemWp`; D-0927) A merc's: goods worth 0.19 WP (`P.morale.levelWp`), so 1.00 of any good. A thrall's: 0.246 WP (`dreadLevelWp`), 1.29. The same at every tier.
+
+**Before a need's building stands, there are rations:** its first goods, a portion each, no points. (week.ts:375; D-0451; stock.ts:14)
+- Mercs: Food, Drink and Hygiene from the first week (vegetables, water, wood); Clothing and Medicine only once the building stands (so never as a ration); Entertainment and Quarters none.
+- Thralls: Food and Discipline from the first week, Wellbeing once the Captive Yard stands.
+
+**A building serves from the day it is built, also with nobody working in it.** (D-0495) Its worker adds points on top.
+
+**All goods are asked for together, then shared.** (week.ts:529) Is there less than all want, everybody gets the same part. Test: five mercs, 3 vegetables: 60% each, nothing left.
+- Food and Drink: a good of which there is nothing is left out as long as the merc has another eaten one in stock. *Else one missing good would make them hungry.*
+- Quarters: a good of which there is nothing is left out silently (531, 540).
+- The other needs: it stays in, with 0.
+- Stock's sum of a good is rounded once, not once a person. *(Claude's)*
+
+**Toggles and recipes came first; needs take what is left.** (2866, step order)
+
+**How much smaller the portion is:** `Takes` × `ByDifficulty`, rounded once. The points stay whole. Test: Normal (75%), a relic with Thrifty 10%, vegetables: 1.00 × 0.90 × 0.75 = 0.68 taken, 1.90 points.
+
+**Met free** (event): all items the fort owns count, also those switched off, and nothing is taken. (week.ts `baskets`) Test: Food free, bread bought but none in stock: bread's points are given.
+
+**Thralls use goods only at the Control share;** rations whole. (1433, 1478) Test: share 80%: 1.29 × 0.8 = 1.04 of each good.
+
+### Morale
+
+**Points of an item: 10 a WP.** A merc's item gives 1.90 at every tier. (tree.ts:106) A part covered gives that part: 60% of it: 1.14.
+
+**Points of the staff:** the building's output × 10 ÷ (mercs + 0.79 × thralls), at least ÷ 1. (wp.ts:171; `P.morale.thrallWeight`) Only for a merc who got something of that need.
+
+**Missed needs:** Food or Drink −1.90, Hygiene or Clothing −0.95 (`P.morale.unmetPenalty`), when they got none of its goods; a ration counts as got. (497, D-0546) Clothing counts from the first week, but is shown only once the Laundry stands (758). Medicine, Entertainment, Quarters: nothing.
+
+**Traits** give a share of what the next level needs: points × 5% (`traitMorale`, `traitShare`; the last level takes its own). Depressive −2; Diligent, Pessimist −1; Lazy, Optimist +1; Sanguine +2; the avatar +2. Test: Optimist at level 5: 1 × 0.05 × 15 = +0.75.
+
+**Moods** (relations/moodlets.ts): points × 1% × what their own level needs, rounded to whole, at least 1 either way; they fade evenly over their weeks. A few have a fixed Morale. Test: level 5 needs 12. "Got married", 20 points for 24 weeks: 20 × 0.01 × 12 = 2.4: +2. After 12 weeks 10 points: 1.2: +1. After 24: gone. Beside a rival: always −1 (516).
+
+**The level it carries** (`P.morale.forLevel`):
+
+| Level | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Morale | 3 | 6 | 9 | 12 | 15 | 19 | 25 | 31 | 38 | 45 |
+
+| Level | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 and more |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Morale | 52 | 59 | 66 | 74 | 84 | 96 | 111 | 130 | 150 | 172 |
+
+Never under 1. Skills above it work at it, and don't grow (Units). The unit's own level and wage stay.
+
+> **The whole sum. Test:** five mercs of level 5, no thralls, all needs' tier-1 buildings but the Laundry. The Mess Hall is tier 2 with vegetables and fruit and one server, working level 4.
+> Server: 1 + 0.5 × 3 = 2.50; × 110% = 2.75; × 10 ÷ 5 = 5.50 each.
+> Food 1.90 + 1.90 + 5.50 = 9.30. Drink 1.90. Hygiene 1.90. Clothing missed −0.95. Together **12.15:** carries level 5.
+> *(No Infirmary, Common Room; the Dormitory has no hides.)*
+> With Prestige 75% covered and no grace: 12.15 × 0.75 = 9.11: level 4. Next week they work at 4.
+> Without vegetables, fruit, water and wood: −1.90 − 1.90 − 0.95 − 0.95 = −5.70; the Prestige share doesn't touch it. Level 1.
+
+**It counts from the next week on.** (week order) Somebody new has 0, and works at level 1 until their first End week. (roster/index.ts:630)
+
+### Terror
+
+**The same with three differences.** (week.ts:687; 1328, 1269)
+1. Points: an item gives 10 × 0.246 ÷ 0.79 = **3.11**. The staff of the mercs' need buildings serves thralls too: each thrall gets the sum of the staff points a merc gets in all of them, with no condition.
+2. That, with the relic's part, is multiplied by the **Control share;** moods come after it.
+3. The level: its own table (`terrorForLevel`), each row ÷ 0.79: level 2: 3.80; 3: 7.59; 4: 11.39; 5: 15.19; 6: 20.25; 21: 175.95.
+
+No traits, no missed needs.
+
+**Control share = Control ÷ Defiance, at most 100%;** without thralls 100%. (manpower.ts:151) Control: 4 (`P.captives.controlPerWp`) × the week's output of all Control buildings. Defiance: by each thrall's own level, not the one they work at (`P.captives.defiance`: level 1: 1.00, 5: 3.18, 6: 3.85, 10: 7.70, 21: 38.50).
+
+> Test: one torturer, working level 6: 3.50, tier 1: Control 14.00. Four thralls of level 6: 4 × 3.85 = 15.40. Share 90.91%.
+> All three buildings with their first two goods, no staff in the fort: 6 × 3.11 = 18.66; × 0.9091 = **16.96:** level 5.
+> The torturer goes on a quest: Control 0, share 0, Terror 0, level 1; and the thralls use no goods that week.
+
+### Hunger
+
+**Short = less than a fifth of what they would eat.** (`P.food.fedShare` 0.2; hunger.ts, week.ts `fedShare`) The average cover of the eaten goods in the basket, for Food and for Drink apart; what wears out doesn't count. A good week sets that count back to 0.
+
+**Three weeks in a row, and they leave** (`leaveAt` 3); one merc a week at most (`leavePerWeek` 1): the longest count of either, then the lowest level, then the first by number. The week before, the game warns. Never the avatar (906); thralls never leave.
+
+> Test: five mercs, only vegetables, 0.90 there: 18% each: short. With 1.00: 20%: fed.
+> Vegetables cover 30%, fruit 5%: 17.5%: short. *Untick the fruit: 30%: fed.*
+> Short in weeks 10, 11, 12: at the end of 12 one of level 3 leaves, their level-4 friend, just as hungry, at the end of 13 if it is still short.
+
+### Wages
+
+**0.29 × work at their own level, in whole gold.** (roster/index.ts:186) Level 1: 0.29: 0. Level 5: 3.00: 0.87: 1. Level 21: 11.00: 3.19: 3; Greedy 3.83: 4; Temperate 2.55: 3. Thralls, captives and the avatar: none (904). Paid also while away. Into debt if need be; nobody leaves over it (D-0298).
+
+### Ticks
+
+> Test: vegetables and fruit served. Fruit on Nobody: all off. Untick Ann's vegetables: refused, her last eaten good of Food. Tick fruit for Ann: fruit is Custom now, newcomers don't get it. Now her vegetables can go.
+> Bob joins: vegetables yes, fruit no.
+> The last switched-on item goes off (Fort `Switch`): the first good is given all the same (week.ts `hasAccess`).
+
+## 11. Changed from v5
+
+| v5 | v6 |
+|---|---|
+| Morale, needs, hunger, moods, own comforts as fields of the unit | tables here |
+| The need's building known by its name | the ability *serves this need* |
+| The AI chose the own comforts when somebody was hired | dealt from the pool, one a tier *(Claude's: v5's way without the AI)* |
+| Unbought portions, "servings", spending levels | switched off in v5; don't copy |
+| Difficulty, thrift and events multiplied one after another | thrift and events add as shares, difficulty comes after |
+| Moods for the good or bad "week at work" (1461) | only if v6 has that small story (Events, Records) |
+| Morale previewed by an own function (`nextMorale`) | the forecast |
+
+## 12. Doesn't fit yet
+
+1. **Units must know the level that Morale carries, but stands below.** *Mend, also on Units' and Week's pages:* Units keeps `Supported`; step 3 writes it.
+2. **Control lies in the middle of the sum.** Bonuses know "all plusses, then all shares". *Smallest mend, taken above:* two numbers, `Dread` before and `Terror` after.
+3. **"Only above 0"** is no part of the language. *Smallest mend:* the owner of a `Stat` may name the least number its shares touch; or Needs asks for plusses and shares apart. The same for "met free", which is more than "takes nothing": hence the table `Free`.
+4. **Difficulty adds to thrift** by the language's rule: Easy (−50%) with a relic of −50% would take nothing. *Mend, as on NewGame's page:* the second number `ByDifficulty`.
+5. **Relations' "My love"** has no fixed points: they follow an opinion that changes. It is a bonus of Relations on `Morale`, not a row here. The rule from points to Morale is then Needs' function, which Relations calls.
+
+## 13. Questions for the designer
+
+None.
