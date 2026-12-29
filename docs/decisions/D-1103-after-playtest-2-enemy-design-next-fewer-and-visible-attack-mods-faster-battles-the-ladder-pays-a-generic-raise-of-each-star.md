@@ -7469,3 +7469,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3747. **A dedicated Goods page is missing and gets concept art after the rules** (2026-12-29, the designer; E-0736). Verbatim: "also we are missing a dedicated GOODS page, need to conceptualize after this." What exists: the goods bar on the fort, the full goods list that opens from it (point 2504) and a good's popup (point 3663). v6-todo A8.
 
 3748. **The rules that v6 changes are approved and stand in the implementor's notes** (2026-12-29, the designer; E-0736, on point 3724). Verbatim: "ok go ahead and put them int hte notes." All 84, with the gaps Claude filled, are in [v6-rules.md](../design/v6-rules.md), the core document; the page they were read on is only a copy.
+
+3749. **The success chance shown before a quest may be a rule of thumb; it need not be the best answer** (2026-12-29, the designer, on point 3740). Verbatim: "for the quest and fights, the success change can be heuristic, doesnt have to be optimal". *Claude's reading:* both the squad picked for the number and the chance itself may be estimates, as long as they are quick.

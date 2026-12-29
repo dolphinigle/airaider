@@ -1378,6 +1378,7 @@ The designer, verbatim: "add todo for v6 that the auto calculation for the quest
 - **No lag comes first.** The budgets and rules are [D-1268](decisions/D-1268-v6-has-no-perceptible-lag-a-responsiveness-budget-and-the-en.md)'s: worked out off the interface thread, a first answer at once and then refined, only what changed worked out again, dropped when the squad changes. Choosing a squad and packing an item go into its performance gate, on the late-game save.
 - **What v5 does:** a quest card with no squad chosen shows the chance of the squad Auto-pick would send, which is the units with the most Power, whatever the quest asks for (`quest/index.ts` autoSquad). The chance itself plays the fights out up to 64 times and reads every skill check as passed (`fight/index.ts` playOut). Those test fights are what lagged (points 1570 and 2209).
 - **Smarter (*Claude's reading*, to settle when v6's quests are designed):** the squad behind the number is chosen for this quest: its checks, its foes and their mods, battle items, who is hurt; and the chance counts the checks. Auto-pick sends that same squad, so the card and the button agree.
+- **A heuristic is fine (point 3749):** "doesnt have to be optimal".
 - **Cheap (*Claude's idea*):** a quick score per unit and quest narrows the roster to a few squads, and only those are played out.
 
 ## FT-158: the Wasteland, the 14th land (D-1103 point 3182)
