@@ -620,4 +620,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0741](E-0741-the-effects-of-v6-one-list-of-kinds-and-what-is-asked-on-roo/) | "The effects of v6: one list of kinds, and what is asked on rooms, curios and things" | research | done | The final list, accepted (59 kinds for pictures; 14 ways, 29 flying things and 6 paths for attacks); on 2,416 fresh texts one kind was missing and was added; Haiku picks what flies the same twice on 9 of 10. | 2026-12-29 |
 | [E-0742](E-0742-the-goods-page-for-v6-every-good-its-week-and-its-chain/) | The Goods page for v6: every good, its week and its chain | playtest | running |  | 2026-12-29 |
 | [E-0743](E-0743-a-name-for-every-pair-of-archetypes-for-the-game-without-ai/) | A name for every pair of archetypes, for the game without AI | lab | running |  | 2026-12-29 |
+| [E-0744](E-0744-effect-marks-on-everything-but-the-mercs-20-of-each-set-show/) | Effect marks on everything but the mercs: 20 of each set, shown moving, before any bulk | lab | running |  | 2026-12-29 |
 <!-- index:end -->

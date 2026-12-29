@@ -15,16 +15,16 @@ One cheap look by Haiku at every picture that needs it, once, so that the game k
 | Set | How many | What is asked | State |
 |---|---|---|---|
 | **Sprites of mercs and thralls** | 6,212 sheets of 14 pictures | height; body points (head, mouth, neck, chest, hands, belt, ground, crown, shoulders, feet); held things (grip, tip, where the blow swings, where it glows); its own effect sources; what hangs and swings (hair, cape, tail); what stands still beside the person; **how far the second picture of a pair moves so nobody jumps** (work, wind-up and attack; FT-171) | **accepted and running with the final list (points 3787, 3796, [particles.md](particles.md))**: columns by folder 4 (E-0738 `columns.py`), read by folder 1 (`final.py`); its first 130 sheets, and 922 in the earlier test, are read again ([E-0737](../../experiments/E-0737-the-sprite-pass-every-v6-sprite-sheet-cut-out-measured-and-i/README.md)); its pilot of 20 is accepted |
-| **Enemy sprites** | 4,608 sheets | as the mercs, for their own layout; the only pair is wind-up and attack | next in E-0737 |
-| **Envoy sprites** | 72 sheets of 14 pictures | as the mercs; the pair is the two of giving the job | in no pass yet |
-| **Quest curios** | 4,680, before and after | effect sources; where each skill touches it; the ground for its shadow | **done** (E-0676 `points.json`); the "breath" and "glint" above to be checked |
-| **Quest rooms** | 4,320 | effect sources; what hangs and sways (the exact question: [particles.md](particles.md) section 4; no mark for weather, point 3791) | to do |
-| **Fort rooms, tiers 1 to 4** | 404 and 34 front pieces | the same as quest rooms; also the fire, forge, still or trough that works only while somebody works there | to do; the places for people and the decoration are known (`rooms.json`) |
-| **Fort rooms in other seasons** | 85 | only what differs from the same room (snow, bare trees, a frozen pond) | to do; drawn, `seasons` in `rooms.json` (E-0739) |
+| **Enemy sprites** | 4,608 sheets | as the mercs, for their own layout; the only pair is wind-up and attack | 20 shown (E-0744 `units.py`), waits for the designer |
+| **Envoy sprites** | 72 sheets of 14 pictures | as the mercs; the pair is the two of giving the job | 20 shown (E-0744 `units.py`), waits for the designer |
+| **Quest curios** | 4,680, before and after | effect sources; where each skill touches it; the ground for its shadow | places done (E-0676 `points.json`); the kinds by the table: accepted, full run on (E-0744) |
+| **Quest rooms** | 4,320 | effect sources (the exact question: [particles.md](particles.md) section 4; no mark for weather, point 3791; nothing sways in a painted room, point 3806) | accepted (point 3807), full run on: E-0744 `bulk.py` |
+| **Fort rooms, tiers 1 to 4** | 404 and 34 front pieces | the same as quest rooms; also the fire, forge, still or trough that works only while somebody works there | accepted, full run on (E-0744); the places for people and the decoration are known (`rooms.json`) |
+| **Fort rooms in other seasons** | 85 | only what differs from the same room (snow, bare trees, a frozen pond) | accepted, full run on (E-0744); `seasons` in `rooms.json` (E-0739) |
 | **The fort's outside** | the pieces of six tiers | chimneys, lit windows, the flag's place: known (`kit.json`). To add: roof edges for rain, snow and icicles (by code, from the outline); torches | mostly done |
 | **Decorations** | 157 | effect sources (each has one by design, pt 3775; the concept names it, so Haiku is asked only where it is), what sways, its foot on the ground | **done** (`v6/decorations/decorations.json`; [decorations.md](decorations.md)) |
 | **The lands** | 14, each in layers | what glows at night, running and glinting water, falls, smoke, where birds and ships pass; swaying trees ([land-and-sky.md](land-and-sky.md) "Polish for v6") | water masks for all and one glow mask are there; few enough to do by hand with Haiku's help |
-| **The foyers of the reveal** | 6 | torches, lamps, light shafts | to do |
+| **The foyers of the reveal** | 6 | torches, lamps, light shafts | accepted, full run on (E-0744) |
 | **The fort's screen at the gate, title, world map** | a handful | the same, by hand | when their final pictures stand |
 
 **Not part of it:** the captive's ankle cuff. It is worn on the reveal screen only (point 3754) and is placed when that screen is built ([concept-art.md](concept-art.md) FT-117).

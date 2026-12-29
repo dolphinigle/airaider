@@ -1,0 +1,58 @@
+---
+id: E-0744
+title: Effect marks on everything but the mercs: 20 of each set, shown moving, before any bulk
+date: 2026-12-29
+status: running
+type: lab
+question: Does one method (the table says what, one look says where, code and a second look check) mark every other set of pictures well enough for a bulk run?
+verdict:                  # one line, filled in when done: the answer
+decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+commit:                   # the commit or tag of the code it ran on, if any
+---
+
+## Question
+
+The designer (D-1103 point 3804): "oversee particle work. specifically, marking everything else like curios etc. do that, then for each demo 20 first". The words are final ([particles.md](../../docs/design/particles.md)); here every set but the mercs is tried on 20 pictures by chance and shown moving before its bulk run.
+
+## Setup
+
+- `mark.py quest|fort|season|curio|back [N] [SEED]` (seed 17): the words from the texts, ten a call (`words`); one look at the picture under a grid of percents (`ask`, up to 14 places as a box and a starting spot, up to 4 things that sway); then code (`check`): only kinds of the list, nothing that merely bursts, nothing on empty ground, a light must be bright, nothing twice. Answers stay in `raw/a/`.
+- Curios are marked already (E-0676): what is plainly painted (`SURE`: flame, embers, smoke, steam, drips, water) stays, everything else only when the table names it; a new look only for a picture that lacks what the table names. New for them: what comes off when each skill is used.
+- `verify.py <sets>`: every mark cut out close up, twelve a call: yes, near or no. `apply.py` drops the no.
+- `units.py enemy|envoy`: the mercs' own question and columns (E-0738), with the enemies' seven pictures; the sheets cut by E-0725's cutter. Nothing in E-0738 is changed.
+- `page.py` with `play.js`, `units.js`, `unitjs.py`: [Effects on our pictures](https://claude.ai/artifact/NRSyhY2L1rdV8phrH3MJLn), nothing put right by hand. Haiku did all looking.
+
+## Result
+
+| Set | Pictures | Marks | Right / near / wrong on the close-up |
+|---|---|---|---|
+| Quest rooms | 20 | 142, and 62 that sway | 128 / 9 / 5; sway 58 / 4 / 0 |
+| Fort rooms | 20 and 5 of a season | 136, and 75 that sway | 127 / 3 / 6; sway 75 / 0 / 0 |
+| Curios | 60, before and after | 78 | 60 / 10 / 8 |
+| Reveal hall | 6 | 49, and 22 that sway | 46 / 1 / 2; sway 21 / 1 / 0 |
+
+- The look finds far more than the text says: lamps, braziers and windows no concept mentions.
+- **Half of the curios have nothing that moves** (30 of 60), as it should be; v5's marks had "breath" on nearly all. On 48 of 60 something comes off at some skill.
+
+- **Nothing sways in a painted room** (point 3806): the wall behind bends too. Taken out of the question and the page; the counts above are from before.
+
+- **Enemies and envoys: the mercs' question works as it is** (`units.py`); only the list of pictures differs. All 40 were read, no picture failed.
+
+| Set | Effects | Right / near / wrong spot | What the wrong ones are |
+|---|---|---|---|
+| Enemies, 20 | 84 | 55 / 12 / 17 | 15 of the 17 sit on two mages and a monk: one glow or flame, put wrong in every picture of that enemy |
+| Envoys, 20 | 55 | 37 / 11 / 7 | "glint" on things that merely shine; two drips of a handed-over job |
+
+- **The second look must ask the right thing.** On rooms and curios: is it painted there? On people most effects are not painted, the game adds them (sleep, sweat, dust, a curse): the same question threw out 67 of 139, good ones too. `unitcheck.py` asks for the right *spot* instead.
+- The attack plays on the accepted fight stage. Haiku on the stills: 18 of 20 enemies fine, all 20 envoys but one where the sweep crosses the fighter.
+- Enemies have no height in their table; 180 cm is used for all here.
+
+## The full run
+
+`bulk.py fort season back quest curio`, user unit `airaider-effect-marks`, 5 slots, log `raw/bulk.log`, answers `raw/bulk/<set>/<n>.json` (60 pictures a file, wrong marks already out). It goes on after a stop; `raw/STOP-bulk` ends it; `--count` tells what is done. The first 60 fort rooms: 362 marks, 11 out, just under 5 minutes.
+
+## Next
+
+- The designer looks at the enemies and envoys on the page; their full run only after that.
+- Title, world map and the last of the lands, by hand with Haiku's help.
+- When a set is finished: 20 by chance shown, then all marks into the one data form (v6-todo B35).

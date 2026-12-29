@@ -309,7 +309,7 @@ All 29 abilities of the game, for mercs and enemies alike.
 | Mercs and thralls | held, struck, poured, others, in the air, heard; which effects; the attack (section 3) | [effect-points.md](effect-points.md): body, hands, ends of weapons, trails, eyes, what hangs, each effect's place |
 | Envoys | the same (the designer: "envoys only the sprite i think and its just a merc sprite so use the same rule") | the same, on the sprite only |
 | Enemies | the same | the same, for their own layout |
-| Quest rooms | which effects | each effect's place, size, colour, strength; up to four things that sway |
+| Quest rooms | which effects | each effect's place, size, colour, strength. Nothing sways: the wall behind it would bend too (point 3806) |
 | Fort rooms | which effects; which run only while somebody works | the same as quest rooms; in other seasons only what differs |
 | Curios | which effects before and after; what each skill sets off | only pictures where the table names one that is not marked yet; marks the table does not know are dropped |
 | Decorations | done: drawn and marked by v5's names ([decorations.md](decorations.md), point 3790) | nothing more; the old names are read by the table below |
@@ -512,6 +512,7 @@ The details:
 | `behind` | true when it is drawn behind the thing or person |
 | `motion` | what moves by itself: `sway` from its `pivot` (`top` or `bottom`), or `turn` with its cut-out parts, as in [decorations.md](decorations.md) |
 
+- **`motion` is only for cut-out pictures** (point 3806): decorations, curios, hair and capes; never for a painted room.
 - **Curios:** the form twice, `before` and `after`, with where each skill touches it (`hits`) and what that sets off.
 - **Rooms in another season:** only what differs.
 - **Sprites:** the form for each of the 14 poses, and beside it the body's points, held things and trails as E-0737 writes them; the attack once a person: `{"way", "flies": {"what", "count", "together", "path"}, "sheds", "colour"}` in the words of section 3.
