@@ -103,17 +103,19 @@ One set for every personality and disposition, him and her.
 - **Pace and energy:** fast-paced, energetic, high-energy, excitable, lively, animated, vibrant, upbeat, breezy, unhurried, laid-back, relaxed, easy-going, measured, steady, even.
 - **Manner:** confident, commanding, authoritative, firm, direct, no-nonsense, serious, grounded, hard-hitting, precise, articulate, mature, passionate, eager, curious, enthusiastic, cheerful, colorful, fun, witty, dry humor, casual, friendly, gentle, mild, polite, patient, hearty, soothing, comforting, reassuring, reflective, intimate, soft-spoken, inviting.
 
+**How a voice is written** (point 3857): first the list of keywords, then for each person, from scratch: **an age, two or three keywords from the list, the personality.** E-0751 `keywords.txt` holds one row a person (`age / keywords / personality`); `keywords.py` knows the keywords, refuses all others, and makes the sentence: "A man in his thirties with a soft-spoken, husky voice, tender and kind, quick to worry about others." `python3 keywords.py write` puts them into E-0749 `voices.txt`. *Claude's limits:* a keyword in about 1 in 10 voices of a gender at most, the same pair in at most 4 and never twice in one group.
+
 **Our rules:**
 
 1. **One sentence:** an adult age, the gender, the texture of the voice, the personality.
 2. **The personality belongs in it:** it "works super well" (the designer).
-3. **Texture:** one or two words from the table above, no others without a test. **An accent only where it makes sense:** the outsider, the country soul (point 3826).
+3. **Keywords:** two or three from the table above, no others without a listening test. **An accent only where it makes sense:** the outsider, the country soul (point 3826).
 4. **Natural, never exaggerated** (point 3824). Gemini takes "low" for very deep. The old descriptions were pushed because OpenAI needed it.
 5. **Careful with slow voices** (point 3846: "dont want to be anoying"): heard hundreds of times, they tire. "Unhurried" and "drawling" only where the person is made of it (the zen master, the slacker).
 6. **Who they always are, not a mood.** A crybaby has a tender voice; she sobs only when scared.
 7. **No child-like words:** they are refused.
 
-All 383 stand in [archetypes.md](archetypes.md), "Voice, him / her": **the final ones are copied there** (E-0749 `voices.txt`, `python3 voices.py write`; point 3846). **Four are heard and accepted; the others were written again with the words that work and wait for the designer.** E-0751 `variety.py` finds voices that are too alike.
+All 383 stand in [archetypes.md](archetypes.md), "Voice, him / her": **the final ones are copied there** (from E-0751 `keywords.txt`; then E-0749 `python3 voices.py write`; point 3846). **Four are heard and accepted; the others were written again with the words that work and wait for the designer.** E-0751 `variety.py` finds voices that are too alike.
 
 ## 6. Writing the words
 
