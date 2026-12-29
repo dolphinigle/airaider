@@ -44,7 +44,7 @@ A body is what a stranger sees first, before clothes and face. Every merc and th
 
 **The men's bellies toned down (the designer, 29 December 2026):** "the beefy ones look kinda fat. just tone down their belly. burly needs more "tone" on their bellies a bit more. and bigger arms/legs. chubby do the same treatment with plump, make them slightly less but overall theyre good." The clothes and the action follow: no line says "over his big belly".
 
-**The painter's words name the archetype first** (the designer, 29 December 2026: "i think for most you want to say its archetype name to help the image ai"; for Burly: "do say its bear archetype"), then the parts of the body. The names are Claude's except bear, bishounen, bara and musclegut. They count for new pictures; nothing is redrawn for them.
+**The painter's words name the archetype first** (the designer, 29 December 2026: "i think for most you want to say its archetype name to help the image ai"; for Burly: "do say its bear archetype"), then the parts of the body. The names are Claude's except bear, bishounen, bara and musclegut. They count for new pictures. The finished Beefy, Burly and Chubby men are redrawn with them (D-1103 point 3669); no other body is.
 
 Rules that stay in [unit-art.md](unit-art.md): the mix by race, body hair, the bulge, heights, no mature catkin or wolfkin men and very few mature dragonkin men. Women have no such limit.
 

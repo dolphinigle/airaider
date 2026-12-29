@@ -17,6 +17,7 @@ S=load('sp7',W7+'/splash.py'); S.H=ME; os.makedirs(ME+'/raw/lines',exist_ok=True
 hide=lambda x:{k:v.replace('leather','hide') if isinstance(v,str) else v for k,v in x.items()}
 def soft(t):   # Plump and the heavy men (29 December 2026): the clothes and the action never point at a big belly
     for x,y in ((r'\bover (?:his |her |the )?(?:bare )?chest and (?:big |round |great |soft |heavy |broad )*belly',r'over the chest'),(r'\bbare chest(?:,)? and (?:big |round |great |soft |heavy |broad )+belly','bare chest'),(r'\b(?:big|round|great|huge|soft|heavy|broad|bouncing|full) (?:mustard )?belly plate','waist plate'),(r'belly plate','waist plate'),(r'\bbelly shaking','shoulders shaking'),(r'\b(his|her) (?:(?:big|round|great|huge|soft|heavy|broad|bouncing|full|wide|solid|bare),? ?)+(?:belly|paunch|gut)\b',r'\1 waist')): t=re.sub(x,y,t)
+    t=re.sub(r'\b(?:big|huge|great|large|massive|heavy),? ((?:[a-z]+ )?belly)\b',r'\1',t)   # whatever is left: 'his big muddy belly'
     return t
 for i in ids:
     K='thrall' if '/thrall-' in i else 'merc'; row=dict(F[i]['row'] if i in F else MN[i] if i in MN else BR.R[BR.KEY[i]],id=i); ln=hide(F[i]['splash'] if i in F else MS[i] if i in MS else BR.get_old(i)); ln={**ln,'id':i,'res':ln.get('res',''),'ears':ln.get('ears','')}
