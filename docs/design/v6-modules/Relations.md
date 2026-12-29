@@ -251,6 +251,13 @@ Thralls have them too; for them they count as Terror (1536). A mood of a kind re
 
 **The list on the unit's page** (3845, model RimWorld's social list): partner first, then family, then by strength of the opinion. People with no tie and an opinion within ±4 are only counted ("and 9 colleagues").
 
+**An event makes two people friends, rivals or lovers** (203 events, `BecomeTied`; 3863):
+
+- **It may come only when they are at least halfway:** friends from opinion 10 (the step is 20), rivals from −10 (the step is −20), lovers from 20 (the step is good friends, 40), and only two who may fall for each other and have no partner. Two who already are what the event would make them don't fit.
+- **Then the opinion jumps to the step.** *(Claude's: what was missing is written down as one meeting of that size and fades over 24 weeks like the others, so they stay friends only if they go on getting along.)* Lovers become a couple at once.
+
+> *Example:* two at 12 become friends: a meeting worth +8, opinion 20. Two at 9: the event isn't for them.
+
 ## 11. Changed from v5
 
 | v5 | v6 | |
@@ -263,9 +270,8 @@ Thralls have them too; for them they count as Terror (1536). A mood of a kind re
 
 ## 12. Doesn't fit yet
 
-- **"They become friends"** (203 events, `BecomeTied`). A status is worked out from the opinion, and the opinion from meetings, so nothing here can make two people friends at a stroke. See the question.
+Nothing.
 
 ## 13. Questions for the designer
 
-1. **An event says two people become friends, rivals or lovers. For how long?** *Proposed:* at once, and then like everybody else: the event counts as as many good (or bad) meetings as are still missing to the first step, friend (+20) or rival (−20), and these fade over 24 weeks. Lovers become a couple on the spot, with the opinion that goes with it.
-2. **Can one feel more than the other?** v5 keeps one number for two people, so both always feel the same. In RimWorld, the model for the list of who likes whom (3845), each has their own. *Proposed:* one number, as now: simpler, and friends, rivals and lovers are always mutual.
+None. *(Settled, 3863: one opinion for two people, the same both ways.)*

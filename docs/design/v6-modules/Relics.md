@@ -125,7 +125,7 @@ Nothing on it, or one: the step does nothing. It costs no gold (1118), so nothin
 | 4★ | All skills | +0.3 level | all |
 | 4★ | All attributes | +0.3 | all |
 | 4★ | Squad leader | the others in the squad +2% damage | mercs |
-| 4★ | Prodigy fighter | +16% improvised damage | mercs without a fighting skill |
+| 4★ | Prodigy fighter | +10% improvised damage (3863; it was 16%), so +40% at 4★ and +50% at 5★, which is a real fighter's damage: ⅔ × 1.5 | mercs without a fighting skill |
 
 ## 10. Rules and tests
 
@@ -182,8 +182,8 @@ Star, Value and holder stay. *A 3★ orb on a 3½★ relic: refused, "relic over
 
 ## 12. Doesn't fit yet
 
-Nothing. (Prodigy fighter's size: the question below.)
+Nothing.
 
 ## 13. Questions for the designer
 
-1. **"Prodigy fighter" was made when fighting without a fighting skill did half the damage; now it does two thirds.** With a 5★ one, such a merc would hit for 1.2 times a real fighter, and 1.36 with the best Relic Room. *Proposed: +10% a star, so a 5★ one makes them exactly as strong as a real fighter, a little stronger with a better Relic Room.*
+None.

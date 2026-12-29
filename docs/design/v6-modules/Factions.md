@@ -210,4 +210,20 @@ Every worked example is worked out by hand from v5's code and numbers.
 
 ## 13. Questions for the designer
 
-1. **What should "hates us", "cold", "friendly", "trusts us" and "honours us" mean in favour?** 90 events ask for it and no number is written. Proposed, after the notes the events were written by: hates us at −10 or below; cold below 0; friendly from 10; trusts us from 80; honours us from 1,000.
+1. **The names of the steps of favour.** 10 *Acknowledged* and 20 *Trusted* are the designer's ("maybe", 3863), the others Claude's proposal:
+
+| Favour | Name | The events' word (90 events) |
+|---|---|---|
+| −10 or less | Hostile | hates us |
+| below 0 | Cold | cold |
+| 0 | Stranger | |
+| 10 | Acknowledged | friendly |
+| 20 | Trusted | trusts us |
+| 40 | Befriended | |
+| 80 | Allied | |
+| 160 | Honored | honours us |
+| 320 | Cherished | |
+| 640 | Exalted | |
+| 1,000 | Kindred | |
+
+An event's word holds from its step upward.
