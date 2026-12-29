@@ -10,6 +10,8 @@
     "act": "Points to where the trouble is, with a cold, hard stare.",
     "pic": "envoy-jarldom-i2",
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Raider",
     "id": "envoy-jarldom-i2"
    },
@@ -22,6 +24,8 @@
     "act": "He has just knocked his two axes together for silence and holds one of them pointed at the viewer’s left, naming the job, with a hard, challenging look and one corner of his mouth raised.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Raider",
     "id": "envoy-jarldom-man2"
    },
@@ -34,6 +38,8 @@
     "act": "He leans with one forearm on his standing hammer and points down to the left with a thick finger: there, that is the job. A level, commanding stare.",
     "pic": null,
     "new": 1,
+    "bear": "",
+    "hold": "",
     "two": "Chieftain",
     "id": "envoy-jarldom-man3"
    },
@@ -46,6 +52,8 @@
     "act": "He jerks his thumb to the left, toward the mountains, and says what waits there, gruff and calm.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Chieftain",
     "id": "envoy-jarldom-man4"
    }
@@ -60,6 +68,8 @@
     "act": "She points to the left, to where the trouble is, her other hand on the haft of her standing axe, her stare hard and proud.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Raider",
     "id": "envoy-jarldom-woman1"
    },
@@ -72,6 +82,8 @@
     "act": "One hand holds the haft of her standing axe. With her other hand she turns up her palm to the left: that is the job, take it. A cool, confident look under lowered lashes.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Chieftain",
     "id": "envoy-jarldom-woman2"
    },
@@ -84,6 +96,8 @@
     "act": "She lowers the tip of her spear to the left, at the place she means, her chin high, her face like ice.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Chieftain",
     "id": "envoy-jarldom-woman3"
    },
@@ -96,6 +110,8 @@
     "act": "She has one axe over her shoulder and jabs the other to the left, naming the job, blunt and unimpressed.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Raider",
     "id": "envoy-jarldom-woman4"
    }
@@ -112,6 +128,8 @@
     "act": "He holds the open letter up high to the left at the end of his raised arm, like a herald before a crowd, his head lifted to it, his other hand on his hip under the cape. We see the back of the parchment, with the King's red wax seal hanging from its lower edge. {His} eyelids are lowered: both {his} eyes look at the lines on the page, not at the viewer. {His} lips are softly parted.",
     "pic": null,
     "new": 1,
+    "bear": "",
+    "hold": "",
     "two": "Noble",
     "id": "envoy-kingdom-man1"
    },
@@ -124,6 +142,8 @@
     "act": "Reads the letter aloud, one hand at his sword.",
     "pic": "envoy-kingdom-g2",
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Knight",
     "id": "envoy-kingdom-g2"
    },
@@ -136,6 +156,8 @@
     "act": "He holds the open letter close, just under his chin at the left, his head tilted over it, and one gloved fingertip of his other hand follows the line he is reading. We see the back of the parchment, with the King's red wax seal hanging from its lower edge. {His} eyelids are lowered: both {his} eyes look at the lines on the page, not at the viewer. {His} lips are softly parted.",
     "pic": null,
     "new": 1,
+    "bear": "",
+    "hold": "",
     "two": "Noble",
     "id": "envoy-kingdom-man3"
    },
@@ -143,11 +165,13 @@
     "body": "mature",
     "type": "Silver fox",
     "who": "The commander of the royal guard, more handsome every year.",
-    "look": "fair skin, black hair gone silver at the temples, a short, neat grey beard, steel-grey eyes, fine lines on a handsome face of fifty",
+    "look": "fair skin, black hair gone silver at the temples, a short, neat grey beard, piercing steel-grey eyes under straight brows, fine lines on a handsome face of fifty",
     "clothes": "magnificent dark, blued steel plate armour with gold lions, closed to the throat, under a long dark blue officer’s greatcoat with gold epaulettes that hangs from his shoulders; a cavalry sabre",
-    "act": "He holds a long letter stretched open between his two hands, the upper edge in one hand and the lower edge in the other, well out in front of him at the left, and reads it at arm’s length, straight as a commander before his troops. We see the back of the parchment, with the King's red wax seal hanging from its lower edge. {His} eyelids are lowered: both {his} eyes look at the lines on the page, not at the viewer. {His} lips are softly parted.",
+    "act": "He has finished reading and says nothing. He holds the King’s letter, an open parchment with a red wax seal, lowered at the left in front of his chest, and gazes intently over it, straight at the viewer, weighing and judging them: the stern, stoic face of a guardian, his mouth closed, his jaw set.",
     "pic": null,
-    "new": 1,
+    "new": 3,
+    "bear": "{He} is the King's envoy and the guardian of his gate, strictly by the book: a proud, upright bearing, unmoved as stone.",
+    "hold": "{his} whole face clearly visible, both eyes on the viewer",
     "two": "Knight",
     "id": "envoy-kingdom-man4"
    }
@@ -162,6 +186,8 @@
     "act": "Reads the letter aloud, her eyes on the page.",
     "pic": "envoy-kingdom-w2",
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Knight",
     "id": "envoy-kingdom-w2"
    },
@@ -174,6 +200,8 @@
     "act": "She stands at ease with her weight on one leg, one arm folded behind her back. Her other arm is relaxed and lowered: she holds the open letter down low at the left, at the height of her belt, and glances down at it with her head bent, cool and exact. We see the back of the parchment, with the King's red wax seal hanging from its lower edge. {His} eyelids are lowered: both {his} eyes look at the lines on the page, not at the viewer. {His} lips are softly parted.",
     "pic": null,
     "new": 1,
+    "bear": "",
+    "hold": "",
     "two": "Noble",
     "id": "envoy-kingdom-woman2"
    },
@@ -186,6 +214,8 @@
     "act": "She holds the open letter up at the left between two fingers of one gloved hand, daintily, close before her face, the back of her other hand at her cheek, a proud little smile. We see the back of the parchment, with the King's red wax seal hanging from its lower edge. {His} eyelids are lowered: both {his} eyes look at the lines on the page, not at the viewer. {His} lips are softly parted.",
     "pic": null,
     "new": 1,
+    "bear": "",
+    "hold": "",
     "two": "Noble",
     "id": "envoy-kingdom-woman3"
    },
@@ -193,11 +223,13 @@
     "body": "mature",
     "type": "Royal guardian",
     "who": "The Queen’s own bodyguard for thirty years.",
-    "look": "fair skin, a dark gold crown braid with threads of silver, hazel eyes",
+    "look": "fair skin, a crown braid of dark gold hair gone half silver, hazel eyes; her handsome, weathered face is that of a woman of sixty: clear lines at the corners of her eyes, on her forehead and beside her mouth, stronger cheekbones",
     "clothes": "a magnificent suit of white-enamelled and gold plate, closed to the throat, a long blue cape; a great two-handed sword",
     "act": "Her great sword stands point down before her, at the right, her forearm resting on its crossguard. With both hands she holds the open letter spread wide above the pommel, turned a little to the left, her head bowed over it, grave and calm. We see the back of the parchment, with the King's red wax seal hanging from its lower edge. {His} eyelids are lowered: both {his} eyes look at the lines on the page, not at the viewer. {His} lips are softly parted.",
     "pic": null,
-    "new": 1,
+    "new": 3,
+    "bear": "",
+    "hold": "",
     "two": "Knight",
     "id": "envoy-kingdom-woman4"
    }
@@ -214,6 +246,8 @@
     "act": "He unties the red cord of a scroll that he holds out to the left, his eyes on the viewer, with the faintest courteous smile.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Court",
     "id": "envoy-empire-man1"
    },
@@ -222,10 +256,12 @@
     "type": "Gentle giant ninja",
     "who": "The biggest ninja in the empire, and nobody ever hears him.",
     "look": "light skin, long black hair in a topknot, warm dark eyes, a neat goatee, a kind, handsome face",
-    "clothes": "the coolest ninja outfit you can design, black and crimson: a tight, sleeveless wrapped jacket open low over his massive chest, his thick arms bare, black forearm guards, a long crimson scarf, a wide white sash with cherry blossoms, black trousers bound at the shins, split-toed boots; a huge ninja sword on his back",
-    "act": "He holds a small sealed scroll out to the left on both big open palms, with a little bow of the head and a gentle smile.",
+    "clothes": "the coolest sleeveless ninja armour you can design, black and dark crimson: a tight, high-collared, sleeveless ninja top that covers his chest and stomach completely, closed to the throat, with lacquered plates over it, a wide crimson rope belt, his massive, muscular arms bare from the shoulder down to black forearm guards, white cherry blossoms on one hip cloth, black trousers bound at the shins, split-toed boots; a huge ninja sword on his back",
+    "act": "He holds a small sealed scroll out to the left on his big open palm, his bare arm bent, his other fist against his chest in a polite salute, with a little bow of the head and a gentle smile.",
     "pic": null,
-    "new": 1,
+    "new": 3,
+    "bear": "",
+    "hold": "",
     "two": "Ninja",
     "id": "envoy-empire-man2"
    },
@@ -238,18 +274,22 @@
     "act": "He bows lightly and holds out an open palm with a sealed scroll on it to the left, his other hand behind his back, cool and courteous.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Court",
     "id": "envoy-empire-man3"
    },
    {
     "body": "hunk",
-    "type": "Scarred rogue ninja",
-    "who": "He has come back from places that no longer exist.",
-    "look": "dark brown skin, short, wild white hair, sharp golden eyes, a long scar across his nose and one cheek, scars on his chest and arms, a rakish, handsome face",
-    "clothes": "the coolest ninja gear you can design, dark grey and crimson: a short hooded jacket hanging open over his bare, scarred, sculpted chest, black hand wraps, crossed straps with throwing knives, a black mask pulled down under his chin, tight black trousers, split-toed boots; two short curved blades at the back of his belt",
-    "act": "He crouches a little, as if he had just landed without a sound, and holds a scroll out to the left between two fingers, with a cool, crooked half-smile and one eyebrow raised.",
+    "type": "Laid-back master ninja",
+    "who": "The strongest ninja alive, and he was late because he stopped for sweets.",
+    "look": "dark brown skin, a thick shock of silver-white hair standing up to one side, a scar down through one eyebrow and cheek, dazzling, luminous ice-blue eyes with white lashes, half-lidded and lazy, a very handsome face",
+    "clothes": "the coolest elite ninja outfit you can design: a close, high-collared black ninja suit that hugs his athletic body, a thin black mask over his mouth and nose, a dark cloth headband pushed up crooked on his forehead, a long, open dark crimson coat with white cherry blossoms along the hem, fingerless gloves with steel plates, a belt with pouches, split-toed boots; one short straight sword at the back of his waist",
+    "act": "He slouches at his ease, one hand in his pocket, and holds a scroll up to the left between two fingers as if it weighed nothing, his head tilted, his eyes smiling above the mask: utterly relaxed, playful, and certain that nobody here could ever touch him.",
     "pic": null,
-    "new": 1,
+    "new": 3,
+    "bear": "{He} is a master ninja of the Empress and her envoy: he appears without a sound, polite in a lazy, teasing way.",
+    "hold": "",
     "two": "Ninja",
     "id": "envoy-empire-man4"
    }
@@ -264,6 +304,8 @@
     "act": "She presents a rolled scroll to the left with both hands and a graceful bow of the head, gentle and patient.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Court",
     "id": "envoy-empire-woman1"
    },
@@ -276,6 +318,8 @@
     "act": "She holds a sealed scroll out to the left with one hand, a closed ledger under her other arm, cool, correct and without a smile.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Court",
     "id": "envoy-empire-woman2"
    },
@@ -288,6 +332,8 @@
     "act": "She holds a scroll tied with a red ribbon out to the left between two fingers, her other hand raised before her lips in a ninja’s hand sign, polite, patient and very sure of the answer.",
     "pic": null,
     "new": 1,
+    "bear": "",
+    "hold": "",
     "two": "Ninja",
     "id": "envoy-empire-woman3"
    },
@@ -300,6 +346,8 @@
     "act": "She offers a rolled scroll to the left with both hands, with a warm, patient, dimpled smile.",
     "pic": null,
     "new": 1,
+    "bear": "",
+    "hold": "",
     "two": "Shrine_maiden",
     "id": "envoy-empire-woman4"
    }
@@ -312,10 +360,12 @@
     "type": "Merchant prince",
     "who": "He could buy the harbour, and is thinking about it.",
     "look": "olive skin, shoulder-length, glossy dark brown hair, amber eyes, a short, perfectly trimmed beard, a charming, handsome face",
-    "clothes": "the richest merchant’s dress you can design: a long, sleeveless coat of orange-gold silk with teal embroidery over a tight white silk shirt open low on his sculpted chest, a wide teal sash, close trousers, golden rings, soft boots; a jewelled curved dagger at his sash",
-    "act": "He holds a small open casket of pearls out to the left on one hand, his other hand laid on his chest, with a slight bow and a smooth, winning smile.",
+    "clothes": "the richest merchant prince’s clothes you can design, layer on layer: a long, sleeved orange-gold brocade doublet that hugs the muscles of his chest and arms, buttoned with pearls, a teal velvet half-cape with a golden chain, a heavy gold chain of office, a wide silk sash with fat purses, close-fitting dark teal trousers, fine polished boots, a teal velvet hat with a long white feather, jewelled rings; a jewelled walking cane",
+    "act": "He holds a small open casket of pearls out to the left on one hand, his other hand on his cane, with a slight bow and a smooth, winning smile.",
     "pic": null,
-    "new": 1,
+    "new": 3,
+    "bear": "",
+    "hold": "",
     "two": "Merchant",
     "id": "envoy-isles-man1"
    },
@@ -324,10 +374,12 @@
     "type": "Big-hearted trader",
     "who": "He gives the first one away and sells you the other ninety-nine.",
     "look": "brown skin, a shaved head, a thick black beard with gold beads, warm dark eyes, a broad, handsome face",
-    "clothes": "the finest silk trader’s dress you can design: a tight, sleeveless orange-gold brocade waistcoat open over his massive chest, his thick arms bare with broad gold bracelets, a wide striped teal sash, loose white silk trousers, curled slippers, a big rolled silk carpet carried on one shoulder",
-    "act": "He holds out a heavy, open pouch of glittering gems to the left, his bare arm bent, and chuckles warmly with one eyebrow raised, as if the deal were already done.",
+    "clothes": "the richest master trader’s clothes you can design, layer on layer: a tight teal silk shirt, buttoned shut from the waist up to its high collar, with long sleeves, stretched over his massive chest and arms, over it a long, sleeveless orange-gold brocade coat with a broad embroidered collar, held at his waist by a wide jewelled belt with purses, scales and keys, heavy gold chains, rings on his fingers, close-fitting white trousers, tall soft boots with golden toes",
+    "act": "He holds out a heavy, open pouch of glittering gems to the left, his arm bent, his other thumb hooked in his jewelled belt, and chuckles warmly with one eyebrow raised, as if the deal were already done.",
     "pic": null,
-    "new": 1,
+    "new": 3,
+    "bear": "",
+    "hold": "",
     "two": "Merchant",
     "id": "envoy-isles-man2"
    },
@@ -340,6 +392,8 @@
     "act": "He raises a brimming golden goblet to the left and roars his greeting with a wide, roguish grin.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Pirate",
     "id": "envoy-isles-man3"
    },
@@ -352,6 +406,8 @@
     "act": "He holds a great platter of grilled fish and fruit out to the left and calls the viewer to dinner, beaming.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Pirate",
     "id": "envoy-isles-man4"
    }
@@ -360,12 +416,14 @@
    {
     "body": "curvy",
     "type": "Bright merchant",
-    "who": "Nobody has ever left her stall with empty hands.",
-    "look": "sun-kissed tan skin, honey-brown hair in a big loose bun with golden pins, sparkling hazel eyes, freckles on her nose",
-    "clothes": "the prettiest silk merchant’s dress you can design: a tight orange-gold wrap dress, low at the neck and slit to the thigh, a sheer teal shawl over her arms, golden bracelets and anklets, a belt with little scales, coins and silk ribbons, sandals",
+    "who": "Nobody has ever left her counter with empty hands.",
+    "look": "sun-kissed tan skin, honey-brown hair in a big loose bun with golden pins and pearls, sparkling hazel eyes, freckles on her nose",
+    "clothes": "the richest lady merchant’s clothes you can design, layer on layer: a fitted orange-gold brocade gown that hugs her figure, low at the neck, with puffed teal silk sleeves, a teal velvet bodice laced with gold, a full skirt draped up over one hip to show a white silk underskirt, a wide belt with fat purses, a little pair of scales and an account book on a chain, a heavy gold and pearl necklace, jewelled rings, heeled boots",
     "act": "She holds up a long string of pearls to the left, draped over her fingers for the viewer to try on, bright-eyed and eager, with a sunny smile.",
     "pic": null,
-    "new": 1,
+    "new": 3,
+    "bear": "",
+    "hold": "",
     "two": "Merchant",
     "id": "envoy-isles-woman1"
    },
@@ -378,6 +436,8 @@
     "act": "She raises a golden goblet to the left, one hand on her hip, and toasts the viewer with a bold, delighted laugh.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Pirate",
     "id": "envoy-isles-woman2"
    },
@@ -390,6 +450,8 @@
     "act": "She holds out a cut pineapple full of fruit to the left with a swing of her hips, singing out her greeting with a bright, open smile.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Merchant",
     "id": "envoy-isles-woman3"
    },
@@ -402,6 +464,8 @@
     "act": "She holds a bottle of rum out to the left by its neck, her present, her weight on one hip, with a cocky, crooked grin.",
     "pic": null,
     "new": 1,
+    "bear": "",
+    "hold": "",
     "two": "Pirate",
     "id": "envoy-isles-woman4"
    }
@@ -418,6 +482,8 @@
     "act": "Has said it, one hand on his strap, and waits.",
     "pic": "envoy-tribes-f8",
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Hunter",
     "id": "envoy-tribes-f8"
    },
@@ -430,6 +496,8 @@
     "act": "He has said it, and waits with folded arms, looking at the viewer from the corner of his eyes, cold and distrustful.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Hunter",
     "id": "envoy-tribes-man2"
    },
@@ -438,10 +506,12 @@
     "type": "Gentle giant warrior",
     "who": "The shield of the winter camp.",
     "look": "shaggy brown fur, a cream muzzle and chest, warm golden eyes, a thick mane",
-    "clothes": "the coolest heavy leather armour you can design: a thick, studded dark brown leather breastplate that covers his chest and belly, shoulder guards of layered leather and bone, bare furry upper arms, leather forearm guards, a leather battle skirt with fur, bare thighs, bare clawed feet; a huge club set with tusks",
+    "clothes": "the coolest heavy leather armour you can design, covered in straps: a thick dark brown leather cuirass that covers his chest and waist, held by dozens of crossing leather straps and belts with iron buckles, layered leather shoulder guards strapped on with more belts, bare furry upper arms with buckled straps round them, long buckled forearm guards, three wide belts one over the other with pouches, dark leather trousers with rows of straps down the thighs, massive fur-lined leather boots, buckled up to the knee; a huge club set with tusks",
     "act": "He leans on his standing club and holds his other big hand out to the left, palm up, waiting for a yes or a no, grave, calm and steady.",
     "pic": null,
-    "new": 1,
+    "new": 3,
+    "bear": "",
+    "hold": "",
     "two": "Warrior",
     "id": "envoy-tribes-man3"
    },
@@ -450,10 +520,12 @@
     "type": "Noble alpha warrior",
     "who": "The white wolf, whom the whole pack follows into battle.",
     "look": "snow-white fur, a pale grey mask, piercing ice-blue eyes, long white hair tied back with a leather cord",
-    "clothes": "the most magnificent leather armour you can design: a close, black leather cuirass with silver wolf heads that covers his massive chest, one great shoulder guard, his thick furry arms bare, a white fur cape, black leather forearm guards, a short leather battle skirt, bare thighs, bare clawed feet; two great bone-handled axes on his back",
+    "clothes": "the coolest black leather armour you can design, covered in straps: a close black leather cuirass that covers his massive chest, crossed and wrapped by dozens of narrow belts with silver buckles, one great shoulder guard with a silver wolf’s head, strapped across his chest, his thick furry arms bare with black straps wound round them, buckled gauntlets, belts slung low at different angles over his hips, black leather trousers strapped tight at the thighs, a torn white fur cape, tall black leather boots with buckles all the way up; two great bone-handled axes on his back",
     "act": "He holds his open hand out to the left to seal it, his head high, proud, silent and unblinking.",
     "pic": null,
-    "new": 1,
+    "new": 3,
+    "bear": "",
+    "hold": "",
     "two": "Warrior",
     "id": "envoy-tribes-man4"
    }
@@ -468,6 +540,8 @@
     "act": "She has said it, one hand on the strap of her harness, and waits, calm, hard and wary, her mouth shut.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Hunter",
     "id": "envoy-tribes-woman1"
    },
@@ -476,10 +550,12 @@
     "type": "Kuudere spear-warrior",
     "who": "She has never once raised her voice.",
     "look": "pale skin, long, straight silver-white hair, white wolf ears, a white tail, pale blue eyes",
-    "clothes": "the coolest light leather armour you can design: a close white and grey studded leather cuirass laced shut up to a fur collar, one leather shoulder guard, long leather gloves, a short leather battle skirt, bare thighs, thigh-high leather boots with fur; a long bone spear",
+    "clothes": "the coolest light leather armour you can design, covered in straps: a close white and charcoal leather cuirass up to a high collar, laced and belted with dozens of thin straps and silver buckles, crossed belts over her hips, a strapped leather shoulder guard with white fur, long gloves wound with straps, a short split leather battle skirt, buckled straps round her thighs, tall charcoal leather boots over the knee with buckles all the way up; a long bone spear",
     "act": "She has said it, and waits, leaning on her spear with one hand, the other open at the left, her face quiet and unreadable.",
     "pic": null,
-    "new": 1,
+    "new": 3,
+    "bear": "",
+    "hold": "",
     "two": "Warrior",
     "id": "envoy-tribes-woman2"
    },
@@ -492,6 +568,8 @@
     "act": "She holds one hand out to the left, palm up: yes, or no? A calm, heavy, knowing look.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Hunter",
     "id": "envoy-tribes-woman3"
    },
@@ -500,10 +578,12 @@
     "type": "Wild claw-fighter",
     "who": "The pack’s fastest claws.",
     "look": "tan skin, short, choppy red-brown hair, red-brown wolf ears and tail, green eyes",
-    "clothes": "close dark red-brown leather armour: a sleeveless, studded leather breastplate that covers her chest and belly, buckled at the sides, spiked leather shoulder guards, her toned arms bare, torn hide shorts with leather plates over them, one fur leg guard, laced boots; a pair of great iron claws on her hands",
+    "clothes": "the coolest fighter’s leather armour you can design, covered in straps: a close, sleeveless dark red-brown leather cuirass that covers her chest and stomach, wrapped by dozens of crossing belts with brass buckles, spiked leather shoulder guards strapped on, her toned arms bare with straps wound round them, belts slung crosswise over her hips, tight leather trousers with one leg full of buckled straps, heavy leather boots, buckled up to the knee; a pair of great iron claws on her hands",
     "act": "She has said it, and waits in a loose fighter’s stance, one clawed hand half raised to the left, her mouth closed, her stare calm and hard.",
     "pic": null,
-    "new": 1,
+    "new": 3,
+    "bear": "",
+    "hold": "",
     "two": "Warrior",
     "id": "envoy-tribes-woman4"
    }
@@ -520,6 +600,8 @@
     "act": "He lays a finger to his lips, to the left, and leans in, with a smooth, knowing half-smile.",
     "pic": "envoy-bazaar-man1b",
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Suit",
     "id": "envoy-bazaar-man1b"
    },
@@ -532,6 +614,8 @@
     "act": "Grins and crooks a finger: come closer.",
     "pic": "envoy-bazaar-h2",
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Suit",
     "id": "envoy-bazaar-h2"
    },
@@ -544,6 +628,8 @@
     "act": "He tosses a fat stolen purse in his raised hand, to the left, and nods the viewer closer with a dazzling, cheeky grin.",
     "pic": null,
     "new": 1,
+    "bear": "",
+    "hold": "",
     "two": "Thief",
     "id": "envoy-bazaar-man3"
    },
@@ -556,6 +642,8 @@
     "act": "He dangles a stolen golden key on a chain from one raised finger, to the left, just out of the viewer’s reach, with a sly, playful smile.",
     "pic": null,
     "new": 1,
+    "bear": "",
+    "hold": "",
     "two": "Thief",
     "id": "envoy-bazaar-man4"
    }
@@ -570,6 +658,8 @@
     "act": "She leans forward and crooks one finger at the viewer, to the left, with a wide, teasing grin that dares them to come closer.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Suit",
     "id": "envoy-bazaar-woman1"
    },
@@ -582,6 +672,8 @@
     "act": "She holds a folded note up to the left between two fingers and winks over it, with a sly, playful half-smile.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Thief",
     "id": "envoy-bazaar-woman2"
    },
@@ -594,6 +686,8 @@
     "act": "She lays one gloved finger to her lips, to the left, her other hand on her cane, with a slow, knowing smile.",
     "pic": null,
     "new": 1,
+    "bear": "",
+    "hold": "",
     "two": "Suit",
     "id": "envoy-bazaar-woman3"
    },
@@ -606,6 +700,8 @@
     "act": "She holds up a stolen necklace to the left on one crooked finger, a small sack of loot over her other shoulder, one hip out, with a cheeky, inviting grin.",
     "pic": null,
     "new": 1,
+    "bear": "",
+    "hold": "",
     "two": "Thief",
     "id": "envoy-bazaar-woman4"
    }
@@ -615,13 +711,15 @@
   "man": [
    {
     "body": "hunk",
-    "type": "Elven prince",
-    "who": "The youngest of the old kings’ sons, four hundred years old.",
-    "look": "fair skin, long, straight golden hair, high cheekbones, a crown of thin silver branches",
-    "clothes": "the most beautiful elven court dress you can design: a long, sleeveless coat of very light green silk with silver leaves, close to his sculpted body and open at the throat, his strong arms bare with silver bracers, a long white cloak that trails behind him; a slender silver sword",
-    "act": "His hand is laid on his heart, his head tilted a little as if he listened to the words himself.",
+    "type": "Moonlit fae prince",
+    "who": "He has not left the woods in three hundred years. People come to him.",
+    "look": "fair skin, very long, wavy, midnight-black hair with silver leaves in it, dazzling emerald eyes, a crown of slender silver antlers, a dangerously beautiful face",
+    "clothes": "the most enchanting robes of a fae prince you can design: a sleeveless robe of very light green silk and black, worked with silver moons and leaves, close at his waist and open low over his sculpted chest, one strong shoulder bare, silver chains across it, black trousers, tall boots, a long, sheer cloak like moth wings; a slender staff of black wood with a silver crescent",
+    "act": "He holds his open hand out to the left, palm up, small lights like fireflies rising from it, his head tilted, as if he invited the viewer into the deep woods and knew they would come.",
     "pic": null,
-    "new": 1,
+    "new": 3,
+    "bear": "{He} is the envoy of the woods, quiet and mysterious as a forest spirit, who speaks only in verse. {He} is in the middle of speaking a prophecy, almost under {his} breath, {his} lips a little parted, {his} wide open, gorgeous eyes shining and fixed on the viewer: the most beautiful eyes you can design, large and jewel-bright, with long lashes.",
+    "hold": "{his} whole face clearly visible, both eyes on the viewer",
     "two": "Noble",
     "id": "envoy-woods-man1"
    },
@@ -630,10 +728,12 @@
     "type": "Elven knight",
     "who": "A knight as big and silent as an old tree.",
     "look": "sun-bronzed skin, long silver-white hair, a strong, noble face",
-    "clothes": "the most beautiful elven knight’s armour you can design: silver and light green plates like leaves on his chest, shoulders, forearms and legs, his massive upper arms bare, a leaf-green cape; a great elven two-handed sword, long and curved",
+    "clothes": "the most beautiful elven knight’s armour you can design: silver and light green plates like leaves over his whole chest, stomach and shoulders, his massive upper arms bare, silver forearm guards, thick green trousers under full, closed leg armour from hip to toe, a long green split tabard with a silver tree, a leaf-green cape; a great elven two-handed sword, long and curved",
     "act": "One hand is raised to the left, his thick bare arm bent, two fingers lifted as if the words were a spell, his other hand on his standing sword.",
     "pic": null,
-    "new": 1,
+    "new": 3,
+    "bear": "",
+    "hold": "",
     "two": "Knight",
     "id": "envoy-woods-man2"
    },
@@ -646,6 +746,8 @@
     "act": "One hand is raised to the left, open, as if he let the words fly away.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Noble",
     "id": "envoy-woods-man3"
    },
@@ -658,6 +760,8 @@
     "act": "One finger is lifted to the left, as if the wind were telling him the words.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Knight",
     "id": "envoy-woods-man4"
    }
@@ -667,11 +771,13 @@
     "body": "slender",
     "type": "Elven knight maiden",
     "who": "She swore her oath to the great tree itself.",
-    "look": "moon-pale skin, very long silver hair in one loose braid, long lashes, a silver circlet with small wings",
-    "clothes": "the most beautiful elven knight’s armour you can design for her: slim silver plates like petals and leaves over a close white and light green dress, her shoulders bare, silver gauntlets, a long split skirt, silver leg armour, a sheer white cape; a slender silver lance with green ribbons",
+    "look": "moon-pale skin, very long silver hair in one loose braid, luminous violet eyes with long lashes, a silver circlet with small wings",
+    "clothes": "the most beautiful elven knight’s armour you can design for her: slim silver plates like petals and leaves, closed over her chest and stomach up to a silver collar, silver gauntlets, full silver leg armour over white leggings from hip to toe, a long white and light green tabard, a sheer white cape; a slender silver lance with green ribbons",
     "act": "One hand is raised to the left, open, as if she let the words fly away, her other hand on her standing lance.",
     "pic": null,
-    "new": 1,
+    "new": 3,
+    "bear": "{He} is the envoy of the woods, quiet and mysterious as a forest spirit, who speaks only in verse. {He} is in the middle of speaking a prophecy, almost under {his} breath, {his} lips a little parted, {his} wide open, gorgeous eyes shining and fixed on the viewer: the most beautiful eyes you can design, large and jewel-bright, with long lashes.",
+    "hold": "{his} whole face clearly visible, both eyes on the viewer",
     "two": "Knight",
     "id": "envoy-woods-woman1"
    },
@@ -684,6 +790,8 @@
     "act": "Both her hands are folded over her heart, her head tilted a little.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Noble",
     "id": "envoy-woods-woman2"
    },
@@ -696,6 +804,8 @@
     "act": "One hand is stretched out to the left, palm down, as if she blessed the viewer, her sceptre in her other hand.",
     "pic": null,
     "new": 1,
+    "bear": "",
+    "hold": "",
     "two": "Noble",
     "id": "envoy-woods-woman3"
    },
@@ -708,6 +818,8 @@
     "act": "One hand is lifted to the left, two fingers raised, as if she felt the wind for the words.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Knight",
     "id": "envoy-woods-woman4"
    }
@@ -724,6 +836,8 @@
     "act": "He holds a folded contract with a red wax seal out to the left between two claws, his other hand on the pommel of his standing sword.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Official",
     "id": "envoy-throne-man1"
    },
@@ -736,6 +850,8 @@
     "act": "Holds up the sealed contract between two claws.",
     "pic": "envoy-throne-n1",
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Dark_knight",
     "id": "envoy-throne-n1"
    },
@@ -748,6 +864,8 @@
     "act": "He holds a folded contract with a red wax seal up to the left between two claws, his other hand on his standing hammer.",
     "pic": null,
     "new": 1,
+    "bear": "",
+    "hold": "",
     "two": "Dark_knight",
     "id": "envoy-throne-man3"
    },
@@ -760,6 +878,8 @@
     "act": "He lets a long contract with a red wax seal fall open to the left from one raised claw, its back to us, his other hand on his halberd.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Official",
     "id": "envoy-throne-man4"
    }
@@ -774,6 +894,8 @@
     "act": "She holds a folded contract with a red wax seal out to the left between two fingers, her other hand on her sword, her chin raised.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Official",
     "id": "envoy-throne-woman1"
    },
@@ -786,6 +908,8 @@
     "act": "She holds a rolled contract with a red wax seal out to the left in her clawed gauntlet, her other hand on her standing axe.",
     "pic": null,
     "new": 1,
+    "bear": "",
+    "hold": "",
     "two": "Dark_knight",
     "id": "envoy-throne-woman2"
    },
@@ -798,6 +922,8 @@
     "act": "She lets a long contract with a red wax seal fall open to the left from one raised hand, its back to us, without a flicker of feeling.",
     "pic": null,
     "new": 1,
+    "bear": "",
+    "hold": "",
     "two": "Dark_knight",
     "id": "envoy-throne-woman3"
    },
@@ -810,6 +936,8 @@
     "act": "She offers a sealed contract to the left, held on the flat of her jewelled dagger, her other hand on her hip, one cold eyebrow raised.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Official",
     "id": "envoy-throne-woman4"
    }
@@ -826,6 +954,8 @@
     "act": "Slams his fist on his chest, his offer a threat.",
     "pic": "envoy-horde-p1m",
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Raider",
     "id": "envoy-horde-p1m"
    },
@@ -838,6 +968,8 @@
     "act": "He holds up a big ring of iron keys to the left, looks down at the viewer from under heavy lids and names his price like a threat, with a cold, dangerous half-smile.",
     "pic": null,
     "new": 1,
+    "bear": "",
+    "hold": "",
     "two": "Slaver",
     "id": "envoy-horde-man2"
    },
@@ -850,6 +982,8 @@
     "act": "He carries the club on his shoulder and holds his other hand out to the left, palm up, for the gold, growling, with a cold stare.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Slaver",
     "id": "envoy-horde-man3"
    },
@@ -862,6 +996,8 @@
     "act": "He clenches one enormous raised fist to the left, his arm swelling, his other hand on his standing axe, silent and deadly, his jaw set.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Raider",
     "id": "envoy-horde-man4"
    }
@@ -876,6 +1012,8 @@
     "act": "She carries the cleaver on her shoulder and slams her fist against her chest, to the left, with a savage, fanged grin.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Raider",
     "id": "envoy-horde-woman1"
    },
@@ -888,6 +1026,8 @@
     "act": "She holds her hand out to the left, palm up, for the gold, her mace over her shoulder, with a slow, dangerous smile.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Slaver",
     "id": "envoy-horde-woman2"
    },
@@ -900,6 +1040,8 @@
     "act": "She points one knife to the left, at the viewer’s purse, the other held low, with a cold, flat stare.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Slaver",
     "id": "envoy-horde-woman3"
    },
@@ -912,6 +1054,8 @@
     "act": "She raises one clenched fist to the left, her arm swelling, her other hand on her standing axe, with a fierce, dangerous stare.",
     "pic": null,
     "new": 0,
+    "bear": "",
+    "hold": "",
     "two": "Raider",
     "id": "envoy-horde-woman4"
    }
