@@ -1,7 +1,7 @@
 # The voice table. One entry a person: ## name | man or woman, the voice (what Gemini makes the voice from), then a row a kind of noise.
 # A row: kind | words [direction] / words [direction]. No direction where the words say it all. The fights' directions are added by code.
 ## sweetheart | man
-Voice | A man in his thirties with a soft-spoken, husky voice, tender and kind, quick to worry about others.
+Voice | A man in his thirties with a soft-spoken, husky voice, sweet and kind, quick to worry about others.
 Telling | Here's the thing. / Well, friend... / I was thinking...
 Asking | What's wrong? / Hm? [kindly]
 Thinking | Hmm... [thinking] / Let's have a look.
@@ -28,7 +28,7 @@ Attacking | I'm sorry! / Not my friends!
 Hurt | Ngh! / Argh! / Oof!
 Knocked out | It's all right... I forgive you...
 ## sweetheart | woman
-Voice | A woman in her twenties with a soft-spoken, breathy voice, tender and kind, quick to worry about others.
+Voice | A woman in her early twenties with a soft-spoken, high voice, sweet and kind, quick to worry about others.
 Telling | You know... / Listen, dear. / Well, now...
 Asking | Are you all right? / Hm? [gently curious]
 Thinking | Hmm... [thinking] / Let me see...

@@ -58,4 +58,4 @@ if __name__ == '__main__':
     o, A = between(S); print('between sets:', *(o or ['ok']), sep='\n  '); print('most alike:', *[(k, a, b, sorted(x)) for k, a, b, x in A[:5]], sep='\n  ')
     print('voices of these sets:', *(voice({w: m['Voice'] for w, m in new.items()}) or ['ok']), sep='\n  ')
     d = [d for w in new for k, L in new[w].items() if k != 'Voice' and k not in FIGHT | {'Attacking', 'Knocked out'} for _, d in L]; print('no direction:', f'{sum(not x for x in d)} of {len(d)} dialogue clips')
-    full = {(p, g): s for p, (h, r) in voices.V.items() for g, s in (('man', h), ('woman', r)) if s}; x = voice(full); print(f'the draft of all {len(full)} voices: {len(x)} findings', *x, sep='\n  ')
+    import keywords; x = keywords.check(keywords.read())[0]; print(f'all {sum(bool(y) for p in voices.V.values() for y in p)} voices: {len(x)} findings', *x, sep='\n  ')   # by keywords since point 3857: pairs, not the first word

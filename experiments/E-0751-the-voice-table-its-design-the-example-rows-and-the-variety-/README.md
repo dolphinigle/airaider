@@ -44,6 +44,8 @@ Google's library of 2,150 ready voices (`library.py`) shows the words Google use
 
 **Ten to hear** (2026-12-30, the designer: "ok demo a few first.", "by demo i mean 3-4 voicelines each / demo like 10"): `demo.py`, ten voices far apart, five him and five her, four lines each; all 40 clips made, none refused, about $0.16. Tab "Ten voices"; waits for the designer's ears. "Robotic" is heard here for the first time (thrall: Brainwashed, her).
 
+**The ears on the ten, and the tropes** (2026-12-30, point 3859): eight good; dumb muscle must be *lumbering*, sweetheart sounded like a big sister and breathy blurred her words. Both made again (tab "Ten voices", first three rows). Then all 199 entries read beside their trope pages by five readers (Opus): `tropes.txt` (which page), `tropes.py` (fetches from All The Tropes; tvtropes.org answers 403), `raw/tropes/brief.md`. **60 voices in 45 entries changed** (`changes.py`, tab "What changed"), mostly young women given breathy, silky, velvety or intimate, which sound like a grown-up seductress. Who and Talks changed in two entries only (dumb muscle, sweetheart). No reader found an example line that no longer fits.
+
 ## Next
 
 The designer looks over the voices -> copied into archetypes.md (`python3 voices.py write`); hear a few; then the texts.

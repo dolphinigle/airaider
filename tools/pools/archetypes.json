@@ -2,7 +2,7 @@
  "sweetheart": {
   "kind": "merc",
   "who": "Believes everyone is worth being kind to, and forgives almost anything. Turns stubborn the moment somebody they care for is in danger.",
-  "talks": "Soft and unhurried, never raises their voice. Asks how you are before anything else, and notices cold hands and small cuts.",
+  "talks": "Soft, sweet and clear, never raises their voice. Asks how you are before anything else, and notices cold hands and small cuts.",
   "apart": "",
   "gender": "any",
   "family": "Kind hearts",
@@ -15,8 +15,8 @@
    "At the fort": "I made tea. There's enough for everyone."
   },
   "voice": {
-   "man": "A man in his thirties with a soft, warm voice, unhurried and kind.",
-   "woman": "A woman in her twenties with a soft, warm voice, unhurried and kind."
+   "man": "A man in his thirties with a soft-spoken, husky voice, sweet and kind, quick to worry about others.",
+   "woman": "A woman in her early twenties with a soft-spoken, high voice, sweet and kind, quick to worry about others."
   }
  },
  "innocent": {
@@ -35,8 +35,8 @@
    "At the fort": "Someone told me the moon is made of cheese. Is it?"
   },
   "voice": {
-   "man": "A man in his early twenties with a clear, open voice, trusting and easily delighted.",
-   "woman": "A woman in her early twenties with a light, clear voice, trusting and easily delighted."
+   "man": "A man in his early twenties with an airy, animated voice, trusting, easily delighted by everything.",
+   "woman": "A woman in her early twenties with an airy, high voice, trusting, easily delighted by everything."
   }
  },
  "gentle giant": {
@@ -55,8 +55,8 @@
    "At the fort": "A bird sat on my arm all evening. So I sat still."
   },
   "voice": {
-   "man": "A man in his thirties with a low, soft voice, slow and careful, a little shy.",
-   "woman": "A woman in her thirties with a low, warm voice, slow and careful, a little shy."
+   "man": "A man in his thirties with a deep, soft-spoken voice, big, slow and gentle, careful not to scare anyone.",
+   "woman": "A woman in her thirties with a deep, soft-spoken voice, big, slow and gentle, careful not to scare anyone."
   }
  },
  "team mom/dad": {
@@ -75,8 +75,8 @@
    "At the fort": "Bed, the lot of you. I won't say it twice."
   },
   "voice": {
-   "man": "A man in his forties with a husky, warm, fatherly voice, a little stern, always fussing.",
-   "woman": "A woman in her forties with a full, warm, motherly voice, a little stern, always fussing."
+   "man": "A man in his forties with a rich, husky voice, fatherly and fussing, a little stern.",
+   "woman": "A woman in her forties with a rich, firm voice, motherly and fussing, a little stern."
   }
  },
  "onee-san": {
@@ -95,7 +95,7 @@
    "At the fort": "Tired? You can rest your head on my lap."
   },
   "voice": {
-   "woman": "A woman in her late twenties with a smooth, mellow voice, slow and amused, gently teasing."
+   "woman": "A woman in her late twenties with a velvety, mellow voice, amused and gently teasing."
   }
  },
  "big brother": {
@@ -114,7 +114,7 @@
    "At the fort": "Arm wrestle? Loser does the dishes."
   },
   "voice": {
-   "man": "A man in his late twenties with a slightly raspy, friendly, easy voice, a smile in it, relaxed."
+   "man": "A man in his late twenties with a textured, resonant voice, easygoing and friendly, always joking."
   }
  },
  "daddy": {
@@ -133,7 +133,7 @@
    "At the fort": "It's late, kiddo. Put the lamp out and sleep."
   },
   "voice": {
-   "man": "A man in his forties with a deep, warm voice, calm and sure, fatherly."
+   "man": "A man in his forties with a deep, rich voice, calm and fatherly, sure and protective."
   }
  },
  "nice guy/girl": {
@@ -152,8 +152,8 @@
    "At the fort": "You two, stop fighting. You're both a bit right."
   },
   "voice": {
-   "man": "A man in his twenties with a clear, pleasant, friendly voice, warm and helpful.",
-   "woman": "A woman in her twenties with a mellow, pleasant, friendly voice, warm and helpful."
+   "man": "A man in his twenties with a resonant, soft-spoken voice, friendly, helpful and sincere.",
+   "woman": "A woman in her twenties with a resonant, soft-spoken voice, friendly, helpful and sincere."
   }
  },
  "yamato nadeshiko": {
@@ -172,7 +172,7 @@
    "At the fort": "Welcome home. I kept your supper warm."
   },
   "voice": {
-   "woman": "A woman in her twenties with a silvery, gentle, graceful voice, soft and polite, quietly firm."
+   "woman": "A woman in her twenties with a soft-spoken, crisp voice, graceful, modest and polite, quietly firm."
   }
  },
  "gentleman": {
@@ -191,7 +191,7 @@
    "At the fort": "After you, please. I insist."
   },
   "voice": {
-   "man": "A man in his forties with a polished, cheerful voice, courteous."
+   "man": "A man in his forties with a rich, crisp voice, courteous and cheerful, with perfect manners."
   }
  },
  "saint": {
@@ -210,8 +210,8 @@
    "At the fort": "I gave my blanket away. They looked so cold."
   },
   "voice": {
-   "man": "A man in his fifties with a soft, weathered, calm, kind voice, unhurried and at peace.",
-   "woman": "A woman in her thirties with a soft, calm, gentle voice, unhurried and at peace."
+   "man": "A man in his fifties with a soft-spoken, textured voice, kind, humble and at peace.",
+   "woman": "A woman in her thirties with a soft-spoken, airy voice, kind, humble and at peace."
   }
  },
  "silent protector": {
@@ -230,8 +230,8 @@
    "At the fort": "Go to sleep. I'm awake."
   },
   "voice": {
-   "man": "A man in his thirties with a low, quiet voice, sparing with words, watchful.",
-   "woman": "A woman in her thirties with a low, quiet voice, sparing with words, watchful."
+   "man": "A man in his thirties with a textured, firm voice, watchful, sparing with words.",
+   "woman": "A woman in her thirties with a smoky, firm voice, watchful, sparing with words."
   }
  },
  "the reliable one": {
@@ -250,8 +250,8 @@
    "At the fort": "I locked the gate and fed the horses."
   },
   "voice": {
-   "man": "A man in his thirties with a low, level voice, plain and steady.",
-   "woman": "A woman in her thirties with a low, level voice, plain and steady."
+   "man": "A man in his thirties with a firm, deep voice, level-headed, plain and practical.",
+   "woman": "A woman in her thirties with a firm, husky voice, level-headed, plain and practical."
   }
  },
  "scary softie": {
@@ -270,8 +270,8 @@
    "At the fort": "It's not my kitten. It just sleeps on me."
   },
   "voice": {
-   "man": "A man in his forties with a rough, gravelly voice, gruff, with something soft under it.",
-   "woman": "A woman in her thirties with a husky, gruff voice, with something soft under it."
+   "man": "A man in his forties with a raspy, deep voice, gruff, secretly soft-hearted.",
+   "woman": "A woman in her thirties with a textured, husky voice, gruff, secretly soft-hearted."
   }
  },
  "deredere": {
@@ -290,8 +290,8 @@
    "At the fort": "Tell me about your day. All of it!"
   },
   "voice": {
-   "man": "A man in his twenties with a bright, warm voice, open and full of affection.",
-   "woman": "A woman in her twenties with a bright, sweet voice, open and full of affection."
+   "man": "A man in his twenties with a resonant, animated voice, warm, open and full of affection.",
+   "woman": "A woman in her twenties with a resonant, high voice, warm, open and full of affection."
   }
  },
  "inudere": {
@@ -310,8 +310,8 @@
    "At the fort": "I waited by the gate until you came back."
   },
   "voice": {
-   "man": "A man in his early twenties with an eager, light voice, quick and hopeful, always wanting praise.",
-   "woman": "A woman in her early twenties with an eager, sweet voice, quick and hopeful, always wanting praise."
+   "man": "A man in his early twenties with an excitable, resonant voice, eager to please, always hoping for praise.",
+   "woman": "A woman in her early twenties with an excitable, high voice, eager to please, always hoping for praise."
   }
  },
  "country soul": {
@@ -330,8 +330,8 @@
    "At the fort": "Smell that? It'll rain by morning."
   },
   "voice": {
-   "man": "A man in his thirties with a warm, easy voice, sunny and sensible, a Southern accent.",
-   "woman": "A woman in her twenties with a warm, easy voice, sunny and sensible, a Southern accent."
+   "man": "A man in his thirties with a mellow, resonant voice, sunny and sensible, a Southern accent.",
+   "woman": "A woman in her twenties with a resonant, drawling voice, sunny and sensible, a Southern accent."
   }
  },
  "beast friend": {
@@ -350,8 +350,8 @@
    "At the fort": "There's a fox in my bed. She was cold."
   },
   "voice": {
-   "man": "A man in his twenties with a soft, slightly husky, gentle, happy voice, as if talking to a dog he loves.",
-   "woman": "A woman in her twenties with a soft, breathy, gentle, happy voice, as if talking to a dog she loves."
+   "man": "A man in his twenties with a husky, airy voice, gentle and happy, as if talking to a dog.",
+   "woman": "A woman in her twenties with an airy, animated voice, gentle and happy, as if talking to a dog."
   }
  },
  "workaholic": {
@@ -370,8 +370,8 @@
    "At the fort": "I can't sleep with the shelf half finished."
   },
   "voice": {
-   "man": "A man in his thirties with a crisp, brisk, sincere voice, busy, always on to the next thing.",
-   "woman": "A woman in her thirties with a crisp, brisk voice, busy, always on to the next thing."
+   "man": "A man in his thirties with a crisp, fast-paced voice, busy and sincere, already on to the next thing.",
+   "woman": "A woman in her thirties with a crisp, fast-paced voice, busy and sincere, already on to the next thing."
   }
  },
  "earnest rookie": {
@@ -390,8 +390,8 @@
    "At the fort": "Will you show me that move one more time?"
   },
   "voice": {
-   "man": "A man in his early twenties with a slightly cracking, strong young voice, eager and determined, a little too loud.",
-   "woman": "A woman in her early twenties with a ringing young voice, eager and determined, a little too loud."
+   "man": "A man in his early twenties with an excitable, full-voiced sound, eager and determined, a little too loud.",
+   "woman": "A woman in her early twenties with a high, full-voiced sound, eager and determined, a little too loud."
   }
  },
  "rookie": {
@@ -410,8 +410,8 @@
    "At the fort": "Can I sit here? Or is this somebody's chair?"
   },
   "voice": {
-   "man": "A man in his early twenties with a thin, young, unsure voice, polite and nervous.",
-   "woman": "A woman in her early twenties with a thin, unsure voice, polite and nervous."
+   "man": "A man in his early twenties with a thin, soft-spoken voice, polite, nervous and unsure.",
+   "woman": "A woman in her early twenties with a thin, airy voice, polite, nervous and unsure."
   }
  },
  "idealist": {
@@ -430,8 +430,8 @@
    "At the fort": "What if every village had its own school?"
   },
   "voice": {
-   "man": "A man in his twenties with a bright, hopeful voice, sincere, easily carried away.",
-   "woman": "A woman in her twenties with a clear, hopeful voice, sincere, easily carried away."
+   "man": "A man in his twenties with a resonant, crisp voice, hopeful and sincere, easily carried away.",
+   "woman": "A woman in her twenties with a resonant, airy voice, hopeful and sincere, easily carried away."
   }
  },
  "hero worshipper": {
@@ -450,8 +450,8 @@
    "At the fort": "I cut my hair like yours. Do you like it?"
   },
   "voice": {
-   "man": "A man in his early twenties with a light, breathless, excited voice, full of admiration.",
-   "woman": "A woman in her early twenties with a high, breathless, excited voice, full of admiration."
+   "man": "A man in his early twenties with an excitable, fast-paced voice, starstruck, full of admiration.",
+   "woman": "A woman in her early twenties with an excitable, fast-paced voice, starstruck, full of admiration."
   }
  },
  "loyal retainer": {
@@ -470,8 +470,8 @@
    "At the fort": "I will keep watch until you sleep."
   },
   "voice": {
-   "man": "A man in his forties with a deep, grave, formal voice, measured and devoted.",
-   "woman": "A woman in her thirties with a low, composed, formal voice, measured and devoted."
+   "man": "A man in his forties with a deep, firm voice, formal and solemn, deeply devoted.",
+   "woman": "A woman in her thirties with a deep, firm voice, formal and solemn, deeply devoted."
   }
  },
  "blind loyalist": {
@@ -490,8 +490,8 @@
    "At the fort": "You haven't given me an order since lunch."
   },
   "voice": {
-   "man": "A man in his twenties with a crisp, ready voice, a soldier who never doubts an order.",
-   "woman": "A woman in her twenties with a crisp, ready voice, a soldier who never doubts an order."
+   "man": "A man in his twenties with a crisp, firm voice, a soldier who never doubts an order.",
+   "woman": "A woman in her twenties with a crisp, firm voice, a soldier who never doubts an order."
   }
  },
  "by-the-book": {
@@ -510,8 +510,8 @@
    "At the fort": "Lamps go out at ten. It's on the board."
   },
   "voice": {
-   "man": "A man in his forties with a nasal, correct voice, stiff and exact.",
-   "woman": "A woman in her thirties with a crisp, correct voice, stiff and exact."
+   "man": "A man in his forties with a nasal, crisp voice, stiff, correct and exact.",
+   "woman": "A woman in her forties with a nasal, crisp voice, stiff, correct and exact."
   }
  },
  "doormat": {
@@ -530,8 +530,8 @@
    "At the fort": "I'm washing everyone's socks tonight. No, it's fine."
   },
   "voice": {
-   "man": "A man in his twenties with a mild, soft voice, quick to agree, apologetic.",
-   "woman": "A woman in her twenties with a small, soft voice, quick to agree, apologetic."
+   "man": "A man in his twenties with a soft-spoken, airy voice, apologetic, quick to agree.",
+   "woman": "A woman in her twenties with a soft-spoken, thin voice, apologetic, quick to agree."
   }
  },
  "klutz": {
@@ -550,8 +550,8 @@
    "At the fort": "Don't come in! There's soup on the floor."
   },
   "voice": {
-   "man": "A man in his twenties with a light, flustered voice, well-meaning, always a little out of breath.",
-   "woman": "A woman in her twenties with a bright, flustered voice, well-meaning, always a little out of breath."
+   "man": "A man in his twenties with an animated, thin voice, flustered and apologetic, well-meaning.",
+   "woman": "A woman in her twenties with a thin, animated voice, flustered and apologetic, well-meaning."
   }
  },
  "nerd": {
@@ -570,8 +570,8 @@
    "At the fort": "Did I eat today? I was reading. What day is it?"
   },
   "voice": {
-   "man": "A man in his twenties with a slightly nasal voice, fast and excited, tripping over details.",
-   "woman": "A woman in her twenties with a light, slightly nasal voice, fast and excited, tripping over details."
+   "man": "A man in his twenties with a nasal, fast-paced voice, excited, tripping over details.",
+   "woman": "A woman in her twenties with a nasal, excitable voice, quick and clever, tripping over details."
   }
  },
  "brainwashed": {
@@ -590,8 +590,8 @@
    "At the fort": "I like...the rain. Is that...allowed?"
   },
   "voice": {
-   "man": "A man in his thirties with a smooth, pleasant, empty voice, flat and slow.",
-   "woman": "A woman in her twenties with an airy, pleasant, empty voice, flat and slow."
+   "man": "A man in his thirties with a monotone, airy voice, pleasant and empty.",
+   "woman": "A woman in her twenties with a monotone, airy voice, pleasant and empty."
   }
  },
  "reformed villain": {
@@ -610,8 +610,8 @@
    "At the fort": "I helped an old lady today. She only screamed a little."
   },
   "voice": {
-   "man": "A man in his forties with a dark, rich voice, trying hard to sound friendly.",
-   "woman": "A woman in her thirties with a dark, silky voice, trying hard to sound friendly."
+   "man": "A man in his forties with a smoky, rich voice, a former villain trying hard to sound nice.",
+   "woman": "A woman in her thirties with a smoky, animated voice, a former villain trying hard to sound nice."
   }
  },
  "dandere": {
@@ -630,8 +630,8 @@
    "At the fort": "...The grey horse likes you. I can tell."
   },
   "voice": {
-   "man": "A man in his twenties with a very quiet, breathy, gentle voice, shy, slow to begin.",
-   "woman": "A woman in her twenties with a very quiet, breathy, sweet voice, shy, slow to begin."
+   "man": "A man in his twenties with a whispery, husky voice, gentle and shy, hardly daring to speak.",
+   "woman": "A woman in her twenties with a whispery, airy voice, gentle and shy, hardly daring to speak."
   }
  },
  "shrinking violet": {
@@ -650,8 +650,8 @@
    "At the fort": "Um, I ate in the kitchen. The table looked full..."
   },
   "voice": {
-   "man": "A man in his twenties with a thin, soft voice, hesitant, trailing off.",
-   "woman": "A woman in her twenties with a tiny, breathy voice, hesitant, trailing off."
+   "man": "A man in his twenties with a thin, airy voice, timid, sure of being in the way.",
+   "woman": "A woman in her twenties with a thin, high voice, timid, sure of being in the way."
   }
  },
  "hajidere": {
@@ -670,8 +670,8 @@
    "At the fort": "You saved me a seat? M-me? I have to go!"
   },
   "voice": {
-   "man": "A man in his twenties with a light, friendly, ordinary voice that gets flustered easily.",
-   "woman": "A woman in her twenties with a light, friendly voice that gets flustered easily."
+   "man": "A man in his twenties with a husky, animated voice, friendly but shy, flustered and embarrassed at once.",
+   "woman": "A woman in her twenties with a soft-spoken, animated voice, friendly but shy, flustered and embarrassed at once."
   }
  },
  "recluse": {
@@ -690,8 +690,8 @@
    "At the fort": "I left some soup at your door. Don't mention it."
   },
   "voice": {
-   "man": "A man in his thirties with a low, mumbling voice, awkward and dry.",
-   "woman": "A woman in her thirties with a low, mumbling voice, awkward and soft."
+   "man": "A man in his thirties with a husky, monotone voice, awkward, out of practice with people.",
+   "woman": "A woman in her thirties with a soft-spoken, smoky voice, awkward, out of practice with people."
   }
  },
  "coward": {
@@ -710,8 +710,8 @@
    "At the fort": "I counted the steps from my bed to the gate."
   },
   "voice": {
-   "man": "A man in his thirties with a thin, quick voice, nervous and pleading.",
-   "woman": "A woman in her twenties with a high, quick voice, nervous and pleading."
+   "man": "A man in his thirties with a nasal, thin voice, nervous and pleading.",
+   "woman": "A woman in her twenties with a nasal, high voice, nervous and pleading."
   }
  },
  "nervous wreck": {
@@ -730,8 +730,8 @@
    "At the fort": "I can't sleep. The roof is making that sound again."
   },
   "voice": {
-   "man": "A man in his thirties with a tight, jumpy voice, hurried and anxious.",
-   "woman": "A woman in her thirties with a tight, jumpy voice, hurried and anxious."
+   "man": "A man in his thirties with a thin, fast-paced voice, jumpy and anxious.",
+   "woman": "A woman in her thirties with a high, fast-paced voice, jumpy and anxious."
   }
  },
  "paranoid": {
@@ -750,8 +750,8 @@
    "At the fort": "Who moved my cup?"
   },
   "voice": {
-   "man": "A man in his forties with a low, dry voice, hushed and suspicious.",
-   "woman": "A woman in her thirties with a low, sharp voice, hushed and suspicious."
+   "man": "A man in his forties with a textured, whispery voice, tense, suspicious of everyone.",
+   "woman": "A woman in her thirties with a smoky, whispery voice, tense, suspicious of everyone."
   }
  },
  "superstitious": {
@@ -770,8 +770,8 @@
    "At the fort": "Don't whistle indoors. You'll whistle up a storm."
   },
   "voice": {
-   "man": "A man in his fifties with a worn, worried voice, well-meaning and confiding.",
-   "woman": "A woman in her forties with a husky, worried voice, well-meaning and confiding."
+   "man": "A man in his fifties with a crackly, soft-spoken voice, worried, well-meaning and confiding.",
+   "woman": "A woman in her forties with a textured, soft-spoken voice, worried, well-meaning and confiding."
   }
  },
  "reluctant hero": {
@@ -790,8 +790,8 @@
    "At the fort": "One quiet evening. That's all I ask for."
   },
   "voice": {
-   "man": "A man in his thirties with a slightly hoarse, mild voice, polite and long-suffering.",
-   "woman": "A woman in her thirties with a low, mild voice, polite and long-suffering."
+   "man": "A man in his thirties with a mellow voice and a touch of vocal fry, polite and weary, always about to sigh.",
+   "woman": "A woman in her thirties with a mellow voice and a touch of vocal fry, polite and weary, always about to sigh."
   }
  },
  "genki": {
@@ -810,8 +810,8 @@
    "At the fort": "Who's still awake? Let's race on the stairs!"
   },
   "voice": {
-   "man": "A man in his twenties with a clear, loud, sunny voice, fast and bouncing with energy.",
-   "woman": "A woman in her twenties with a high, sunny voice, fast and bouncing with energy."
+   "man": "A man in his twenties with an excitable, fast-paced voice, bouncing with energy.",
+   "woman": "A woman in her twenties with an excitable, high, fast-paced voice, bouncing with energy."
   }
  },
  "hot-blooded": {
@@ -830,8 +830,8 @@
    "At the fort": "How can you sleep? My heart is still on fire!"
   },
   "voice": {
-   "man": "A man in his twenties with a hoarse, strong, passionate voice, loud and fearless.",
-   "woman": "A woman in her twenties with a throaty, strong, passionate voice, loud and fearless."
+   "man": "A man in his twenties with a raspy, full-voiced sound, burning with spirit, always near shouting.",
+   "woman": "A woman in her twenties with a ringing, full-voiced sound, burning with spirit, always near shouting."
   }
  },
  "boisterous bruiser": {
@@ -850,8 +850,8 @@
    "At the fort": "Come on, one round! Nobody uses chairs this time!"
   },
   "voice": {
-   "man": "A man in his forties with a big, jolly voice, hearty and loud.",
-   "woman": "A woman in her thirties with a big, jolly voice, hearty and loud."
+   "man": "A man in his forties with a booming, rich voice, jolly and rough, full of laughter.",
+   "woman": "A woman in her thirties with a booming, husky voice, jolly and rough, full of laughter."
   }
  },
  "himbo": {
@@ -870,7 +870,7 @@
    "At the fort": "You looked sad, so I brought you a pie."
   },
   "voice": {
-   "man": "A man in his twenties with a big, sunny voice, simple and friendly, a surfer's ease."
+   "man": "A man in his twenties with a deep, resonant voice, sunny, simple and good-hearted."
   }
  },
  "bimbo": {
@@ -889,7 +889,7 @@
    "At the fort": "Somebody said strategy to me, honey. Is it a perfume?"
   },
   "voice": {
-   "woman": "A woman in her twenties with a bubbly, breathy voice, sweet and excitable."
+   "woman": "A woman in her twenties with a high, animated voice, bubbly and giggly, delighted by everything."
   }
  },
  "airhead": {
@@ -908,8 +908,8 @@
    "At the fort": "I went to fetch water. This is a turnip."
   },
   "voice": {
-   "man": "A man in his twenties with a dreamy, slow voice, always a little puzzled.",
-   "woman": "A woman in her twenties with a dreamy, airy voice, always a little puzzled."
+   "man": "A man in his twenties with an airy, mellow voice, dreamy and absent-minded.",
+   "woman": "A woman in her twenties with an airy, soft-spoken voice, dreamy and absent-minded."
   }
  },
  "gyaru": {
@@ -928,7 +928,7 @@
    "At the fort": "Sit down, I'm doing your eyes. You'll look amazing."
   },
   "voice": {
-   "woman": "A woman in her twenties with a bright, breezy voice, stretching her words, fashionable and friendly."
+   "woman": "A woman in her twenties with a high voice and a touch of vocal fry, breezy and bold, stretching her words."
   }
  },
  "tomboy": {
@@ -947,13 +947,13 @@
    "At the fort": "Me, in a dress? Don't you dare laugh."
   },
   "voice": {
-   "woman": "A woman in her twenties with a raspy, boyish, sporty voice, blunt and cheerful."
+   "woman": "A woman in her twenties with a textured, crisp voice, sporty, blunt and cheerful."
   }
  },
  "dumb muscle": {
   "kind": "merc",
-  "who": "Has met few problems that did not give way when pushed. Is a little proud of that, and happy to push for you.",
-  "talks": "Two to five short words, plain as a brick. Offers to lift or break it.",
+  "who": "Big, strong and slow to think: a thought takes a while to arrive. Has met few problems that did not give way when pushed, is a little proud of that, and happy to push for you.",
+  "talks": "Slow and heavy, two to five short words, plain as a brick. Needs a moment to work a thing out, then says it as if it settles the matter. Offers to lift or break it.",
   "apart": "",
   "gender": "any",
   "family": "Loud and cheerful",
@@ -966,8 +966,8 @@
    "At the fort": "Door was stuck. Now there's no door."
   },
   "voice": {
-   "man": "A man in his thirties with a thick, slow voice, plain and good-natured.",
-   "woman": "A woman in her thirties with a husky, slow voice, plain and good-natured."
+   "man": "A man in his thirties with a deep, lumbering voice, simple, proud and good-natured.",
+   "woman": "A woman in her thirties with a husky, lumbering voice, simple, proud and good-natured."
   }
  },
  "wild barbarian": {
@@ -986,8 +986,8 @@
    "At the fort": "What's the little shovel for? Soup?"
   },
   "voice": {
-   "man": "A man in his thirties with a raspy, loud voice, wild and full of laughter.",
-   "woman": "A woman in her twenties with a raspy, loud voice, wild and full of laughter."
+   "man": "A man in his thirties with a raspy, booming voice, wild and fierce, close to a growl.",
+   "woman": "A woman in her thirties with a raspy, full-voiced sound, wild and fierce, close to a growl."
   }
  },
  "joker": {
@@ -1006,8 +1006,8 @@
    "At the fort": "Why did the chicken join us? No, wait, listen."
   },
   "voice": {
-   "man": "A man in his thirties with a scratchy, lively, elastic voice, always about to laugh.",
-   "woman": "A woman in her twenties with a raspy, lively voice, always about to laugh."
+   "man": "A man in his twenties with a nasal, animated voice, playful, always on the edge of laughing.",
+   "woman": "A woman in her twenties with a crisp, animated voice, playful, always on the edge of laughing."
   }
  },
  "cloudcuckoolander": {
@@ -1026,8 +1026,8 @@
    "At the fort": "I've named all the stairs. Don't step on the shy one."
   },
   "voice": {
-   "man": "A man in his thirties with a light, cheerful voice, sure of himself and somewhere else entirely.",
-   "woman": "A woman in her twenties with a light, sing-song voice, sure of herself and somewhere else entirely."
+   "man": "A man in his thirties with an airy, animated voice, cheerful, sure of himself and a little odd.",
+   "woman": "A woman in her twenties with an airy, resonant voice, cheerful, sure of herself and a little odd."
   }
  },
  "free spirit": {
@@ -1046,8 +1046,8 @@
    "At the fort": "I'm sleeping outside tonight. Look at that sky."
   },
   "voice": {
-   "man": "A man in his thirties with a light, easy voice, carefree, a traveller's warmth.",
-   "woman": "A woman in her twenties with a light, airy voice, carefree and warm."
+   "man": "A man in his thirties with a textured, mellow voice, carefree and breezy.",
+   "woman": "A woman in her twenties with a husky, airy voice, carefree and breezy."
   }
  },
  "thrill-seeker": {
@@ -1066,8 +1066,8 @@
    "At the fort": "Bet you've never climbed the tower at night."
   },
   "voice": {
-   "man": "A man in his twenties with a bright, slightly hoarse voice, restless.",
-   "woman": "A woman in her twenties with a bright, slightly raspy voice, restless."
+   "man": "A man in his twenties with an excitable, crisp voice, daring and restless.",
+   "woman": "A woman in her twenties with an excitable, husky voice, daring and restless."
   }
  },
  "showman": {
@@ -1086,8 +1086,8 @@
    "At the fort": "Who wants to see me juggle knives? Real ones!"
   },
   "voice": {
-   "man": "A man in his forties with a rich stage voice, grand and playful, a ringmaster.",
-   "woman": "A woman in her thirties with a rich stage voice, grand and playful, a ringmaster."
+   "man": "A man in his forties with a rich, full-voiced sound, theatrical, playing to a crowd.",
+   "woman": "A woman in her thirties with a rich, full-voiced sound, theatrical, playing to a crowd."
   }
  },
  "chatterbox": {
@@ -1106,8 +1106,8 @@
    "At the fort": "Are you asleep? No? Good! So, where was I?"
   },
   "voice": {
-   "man": "A man in his twenties with a light, friendly voice, talking very fast without a pause.",
-   "woman": "A woman in her twenties with a light, friendly voice, talking very fast without a pause."
+   "man": "A man in his twenties with an animated, fast-paced voice, friendly, never stopping for breath.",
+   "woman": "A woman in her thirties with an animated, fast-paced voice, friendly, never stopping for breath."
   }
  },
  "tsundere": {
@@ -1126,7 +1126,7 @@
    "At the fort": "It's not like I cooked it for you. Just eat it!"
   },
   "voice": {
-   "man": "A man in his twenties with a sharp, proud voice, clipped, quick to take offence and quick to fluster.",
+   "man": "A man in his twenties with a crisp, firm voice, prickly and proud, easily flustered.",
    "woman": "A woman in her twenties with a bright, sharp-edged voice, clipped, haughty and quick to take offence."
   }
  },
@@ -1146,7 +1146,7 @@
    "At the fort": "Who made this tea? Sit. I shall teach you."
   },
   "voice": {
-   "woman": "A woman in her twenties with a ringing, elegant voice, haughty and gracious."
+   "woman": "A woman in her twenties with a ringing, rich voice, grand, proper and proud."
   }
  },
  "himedere": {
@@ -1165,7 +1165,7 @@
    "At the fort": "My pillow is too flat. Bring me yours."
   },
   "voice": {
-   "woman": "A woman in her early twenties with a clear, imperious voice, spoiled and demanding."
+   "woman": "A woman in her twenties with a high, crisp voice, haughty, spoiled and demanding, quick to whine."
   }
  },
  "kamidere": {
@@ -1184,8 +1184,8 @@
    "At the fort": "You may sit near me tonight. Be grateful."
   },
   "voice": {
-   "man": "A man in his thirties with a slow, majestic voice, calm and final.",
-   "woman": "A woman in her thirties with a slow, majestic voice, calm and final."
+   "man": "A man in his thirties with a commanding, rich voice, lofty, as if speaking from a throne.",
+   "woman": "A woman in her thirties with a commanding, rich voice, lofty, as if speaking from a throne."
   }
  },
  "narcissist": {
@@ -1204,8 +1204,8 @@
    "At the fort": "Where's my mirror? I've missed me."
   },
   "voice": {
-   "man": "A man in his twenties with a silky, self-satisfied voice, in love with its own sound.",
-   "woman": "A woman in her twenties with a silky, self-satisfied voice, in love with its own sound."
+   "man": "A man in his thirties with a velvety, rich voice, vain, admiring every word.",
+   "woman": "A woman in her twenties with a silky, velvety voice, vain, admiring every word."
   }
  },
  "aloof prince": {
@@ -1224,7 +1224,7 @@
    "At the fort": "I would rather read alone. Thank you for asking."
   },
   "voice": {
-   "man": "A man in his twenties with a cool, smooth voice, polite and distant."
+   "man": "A man in his twenties with a velvety, crisp voice, polite, cool and distant."
   }
  },
  "proud warrior": {
@@ -1243,8 +1243,8 @@
    "At the fort": "Sharpen your blade. A dull one is an insult."
   },
   "voice": {
-   "man": "A man in his thirties with a strong, resonant voice, formal and plain.",
-   "woman": "A woman in her thirties with a strong, low voice, formal and plain."
+   "man": "A man in his thirties with a hard-hitting, deep voice, formal, plain and proud.",
+   "woman": "A woman in her thirties with a hard-hitting, firm voice, formal, plain and proud."
   }
  },
  "know-it-all": {
@@ -1263,8 +1263,8 @@
    "At the fort": "Actually, that's not a star. It's a planet."
   },
   "voice": {
-   "man": "A man in his thirties with a crisp, nasal voice, lecturing and pleased.",
-   "woman": "A woman in her twenties with a crisp, bright voice, lecturing and pleased."
+   "man": "A man in his thirties with a nasal, firm voice, smug and precise, always correcting.",
+   "woman": "A woman in her twenties with a nasal, crisp voice, smug and precise, always correcting."
   }
  },
  "genius": {
@@ -1283,8 +1283,8 @@
    "At the fort": "I solved your lock. It took longer than I'd like."
   },
   "voice": {
-   "man": "A man in his thirties with a quick, sharp voice, clipped and impatient.",
-   "woman": "A woman in her twenties with a quick, sharp voice, clipped and impatient."
+   "man": "A man in his twenties with a crisp, fast-paced voice, brilliant, clipped and impatient.",
+   "woman": "A woman in her thirties with a textured, fast-paced voice, brilliant, clipped and impatient."
   }
  },
  "smug": {
@@ -1303,8 +1303,8 @@
    "At the fort": "I already knew that. I was being polite."
   },
   "voice": {
-   "man": "A man in his thirties with a smooth, unhurried voice, very pleased with himself.",
-   "woman": "A woman in her thirties with a smooth, unhurried voice, very pleased with herself."
+   "man": "A man in his thirties with a smoky, velvety voice, self-satisfied, with a chuckle.",
+   "woman": "A woman in her thirties with a rich, silky voice, self-satisfied, with a chuckle."
   }
  },
  "snob": {
@@ -1323,8 +1323,8 @@
    "At the fort": "We had a cook, once. I'd rather not talk about it."
   },
   "voice": {
-   "man": "A man in his fifties with a thin, refined voice, cool and disdainful.",
-   "woman": "A woman in her forties with a thin, refined voice, cool and disdainful."
+   "man": "A man in his fifties with a nasal, thin voice, cool and disdainful.",
+   "woman": "A woman in her forties with a nasal, velvety voice, cool and disdainful."
   }
  },
  "queen bee": {
@@ -1343,7 +1343,7 @@
    "At the fort": "You can sit here. She can't."
   },
   "voice": {
-   "woman": "A woman in her twenties with a polished, sweet voice with an edge to it, poised, used to being obeyed."
+   "woman": "A woman in her thirties with a silky, firm voice, poised and sweet, with a sting."
   }
  },
  "spoiled rich": {
@@ -1362,8 +1362,8 @@
    "At the fort": "I washed a plate today. All by myself!"
   },
   "voice": {
-   "man": "A man in his twenties with a smooth, careless, drawling voice, cheerful and pampered.",
-   "woman": "A woman in her twenties with a bright, breezy voice, cheerful and pampered."
+   "man": "A man in his twenties with an airy, resonant voice, pampered and careless, surprised by everything.",
+   "woman": "A woman in her twenties with a high, airy voice, pampered and careless, surprised by everything."
   }
  },
  "rival": {
@@ -1382,8 +1382,8 @@
    "At the fort": "Still awake? Then so am I."
   },
   "voice": {
-   "man": "A man in his twenties with a cocky, sharp voice, competitive and quick.",
-   "woman": "A woman in her twenties with a cocky, slightly raspy voice, competitive and quick."
+   "man": "A man in his twenties with a raspy, crisp voice, cocky and competitive, eager to win.",
+   "woman": "A woman in her twenties with a raspy, animated voice, cocky and competitive, eager to win."
   }
  },
  "born leader": {
@@ -1402,8 +1402,8 @@
    "At the fort": "Go to bed. I'll take your watch."
   },
   "voice": {
-   "man": "A man in his forties with a deep, strong, steady voice, calm and sure, easy to follow.",
-   "woman": "A woman in her thirties with a full, steady voice, calm and sure, easy to follow."
+   "man": "A man in his forties with a commanding, resonant voice, sure, steady and caring.",
+   "woman": "A woman in her forties with a commanding, husky voice, sure, steady and caring."
   }
  },
  "ambitious": {
@@ -1422,8 +1422,8 @@
    "At the fort": "I've been thinking about your job. Only thinking."
   },
   "voice": {
-   "man": "A man in his thirties with a smooth, keen voice, pleasant and driven.",
-   "woman": "A woman in her thirties with a smooth, keen voice, pleasant and driven."
+   "man": "A man in his thirties with a velvety, firm voice, polished, pleasant and hungry.",
+   "woman": "A woman in her thirties with a crisp, rich voice, polished, pleasant and hungry."
   }
  },
  "aesthete": {
@@ -1442,8 +1442,8 @@
    "At the fort": "Move the candle a little. There. Now it's a room."
   },
   "voice": {
-   "man": "A man in his thirties with a light, cultured voice, fussy and easily enraptured.",
-   "woman": "A woman in her thirties with a velvety, cultured voice, fussy and easily enraptured."
+   "man": "A man in his forties with an airy, velvety voice, refined and fussy, easily enraptured.",
+   "woman": "A woman in her forties with an airy, rich voice, refined and fussy, easily enraptured."
   }
  },
  "perfectionist": {
@@ -1462,8 +1462,8 @@
    "At the fort": "I've folded this shirt four times. It's still wrong."
   },
   "voice": {
-   "man": "A man in his forties with a nasal, precise voice, critical, never quite satisfied.",
-   "woman": "A woman in her thirties with a sharp, precise voice, critical, never quite satisfied."
+   "man": "A man in his thirties with a crisp, thin voice, critical, never quite satisfied.",
+   "woman": "A woman in her thirties with a crisp, thin voice, critical, never quite satisfied."
   }
  },
  "control freak": {
@@ -1482,8 +1482,8 @@
    "At the fort": "Who touched the spoons?"
   },
   "voice": {
-   "man": "A man in his thirties with a tight, quick voice, bossy and exact.",
-   "woman": "A woman in her thirties with a tight, quick voice, bossy and exact."
+   "man": "A man in his forties with a firm, fast-paced voice, bossy and detailed.",
+   "woman": "A woman in her forties with a firm, fast-paced voice, bossy and detailed."
   }
  },
  "disciplinarian": {
@@ -1502,8 +1502,8 @@
    "At the fort": "I can see dust from here."
   },
   "voice": {
-   "man": "A man in his fifties with a hard, clipped voice, severe, a drill sergeant off duty.",
-   "woman": "A woman in her forties with a hard, clipped voice, severe, a strict governess."
+   "man": "A man in his fifties with a hard-hitting, firm voice, severe and exact.",
+   "woman": "A woman in her forties with a hard-hitting, crisp voice, severe and exact."
   }
  },
  "kuudere": {
@@ -1522,8 +1522,8 @@
    "At the fort": "Your fire was out. I lit it."
   },
   "voice": {
-   "man": "A man in his twenties with a low, cool, even voice, quiet and brief.",
-   "woman": "A woman in her twenties with a low, cool, even voice, quiet and brief."
+   "man": "A man in his twenties with a monotone, crisp voice, cool and brief, giving nothing away.",
+   "woman": "A woman in her twenties with a monotone, silky voice, cool and brief, giving nothing away."
   }
  },
  "ice queen/king": {
@@ -1542,8 +1542,8 @@
    "At the fort": "The chair is taken. All of them are."
   },
   "voice": {
-   "man": "A man in his thirties with a cold, clear voice, precise and distant.",
-   "woman": "A woman in her thirties with a cold, clear voice, precise and distant."
+   "man": "A man in his thirties with a crisp, deep voice, cold, distant and final.",
+   "woman": "A woman in her thirties with a crisp, silky voice, cold, distant and final."
   }
  },
  "lone wolf": {
@@ -1562,8 +1562,8 @@
    "At the fort": "I'm not joining in. I'm only sitting here."
   },
   "voice": {
-   "man": "A man in his thirties with a low, rough-edged voice, short and guarded.",
-   "woman": "A woman in her twenties with a low, husky voice, short and guarded."
+   "man": "A man in his thirties with a raspy, smoky voice, guarded and wary.",
+   "woman": "A woman in her twenties with a raspy, husky voice, guarded and wary."
   }
  },
  "mysterious": {
@@ -1582,8 +1582,8 @@
    "At the fort": "My real name? That's a secret."
   },
   "voice": {
-   "man": "A man in his thirties with a soft, dark voice, amused, as if keeping a secret.",
-   "woman": "A woman in her thirties with a soft, smoky voice, amused, as if keeping a secret."
+   "man": "A man in his thirties with an intimate, smoky voice, amused, keeping a secret.",
+   "woman": "A woman in her thirties with an intimate, smoky voice, amused, keeping a secret."
   }
  },
  "cool guy/girl": {
@@ -1602,8 +1602,8 @@
    "At the fort": "They're staring again. I only ate an apple."
   },
   "voice": {
-   "man": "A man in his twenties with a relaxed, low voice, effortless and unimpressed.",
-   "woman": "A woman in her twenties with a relaxed, slightly husky voice, effortless and unimpressed."
+   "man": "A man in his twenties with a smoky voice and a touch of vocal fry, relaxed, effortless and faintly amused.",
+   "woman": "A woman in her twenties with a husky voice and a touch of vocal fry, relaxed, effortless and faintly amused."
   }
  },
  "the stoic": {
@@ -1622,8 +1622,8 @@
    "At the fort": "It is snowing."
   },
   "voice": {
-   "man": "A man in his forties with a deep, grave voice, slow and even.",
-   "woman": "A woman in her thirties with a low, grave voice, slow and even."
+   "man": "A man in his fifties with a deep, monotone voice, grave and solemn.",
+   "woman": "A woman in her forties with a deep, monotone voice, grave and solemn."
   }
  },
  "consummate professional": {
@@ -1642,8 +1642,8 @@
    "At the fort": "I'm off duty. Goodnight."
   },
   "voice": {
-   "man": "A man in his forties with a smooth, calm, exact voice, businesslike and courteous.",
-   "woman": "A woman in her thirties with a smooth, calm, exact voice, businesslike and courteous."
+   "man": "A man in his forties with a firm, crisp voice, calm, precise and businesslike.",
+   "woman": "A woman in her thirties with a firm, crisp voice, calm, precise and businesslike."
   }
  },
  "zen master": {
@@ -1662,8 +1662,8 @@
    "At the fort": "Sit. Drink your tea. Nothing else needs doing."
   },
   "voice": {
-   "man": "A man in his sixties with a soft, weathered voice, slow and at ease.",
-   "woman": "A woman in her fifties with a soft, mellow voice, slow and at ease."
+   "man": "A man in his sixties with a mellow, unhurried voice, at ease with everything.",
+   "woman": "A woman in her fifties with a soft-spoken, unhurried voice, at ease with everything."
   }
  },
  "tough survivor": {
@@ -1682,8 +1682,8 @@
    "At the fort": "You're throwing out that bread? Give it here."
   },
   "voice": {
-   "man": "A man in his forties with a dry, sandy voice, unbothered.",
-   "woman": "A woman in her forties with a dry, raspy voice, unbothered."
+   "man": "A man in his forties with a textured, raspy voice, dry, tough and unbothered.",
+   "woman": "A woman in her forties with a textured, raspy voice, dry, tough and unbothered."
   }
  },
  "old hand": {
@@ -1702,8 +1702,8 @@
    "At the fort": "Oil your straps tonight, not in the morning."
   },
   "voice": {
-   "man": "A man in his sixties with a gravelly, old voice, dry and patient.",
-   "woman": "A woman in her fifties with a raspy, warm voice, dry and patient."
+   "man": "A man in his sixties with a crackly, deep voice, dry, patient and gruffly kind.",
+   "woman": "A woman in her fifties with a textured, husky voice, dry, patient and gruffly kind."
   }
  },
  "haunted veteran": {
@@ -1722,8 +1722,8 @@
    "At the fort": "It was only a pot. I know. I know it was."
   },
   "voice": {
-   "man": "A man in his fifties with a low, hoarse voice, clipped and tired.",
-   "woman": "A woman in her forties with a low, hoarse voice, clipped and tired."
+   "man": "A man in his fifties with a smoky, textured voice, tired and tense, never off guard.",
+   "woman": "A woman in her forties with a smoky, textured voice, tired and tense, never off guard."
   }
  },
  "penitent": {
@@ -1742,8 +1742,8 @@
    "At the fort": "You're kinder to me than you should be."
   },
   "voice": {
-   "man": "A man in his forties with a hoarse, quiet, heavy voice, humble and earnest.",
-   "woman": "A woman in her thirties with a low, quiet, heavy voice, humble and earnest."
+   "man": "A man in his forties with a soft-spoken, deep voice, heavy-hearted, earnest and humble.",
+   "woman": "A woman in her thirties with a soft-spoken, husky voice, heavy-hearted, earnest and humble."
   }
  },
  "death seeker": {
@@ -1762,8 +1762,8 @@
    "At the fort": "Somebody saved me a plate. I don't know why."
   },
   "voice": {
-   "man": "A man in his thirties with a flat, calm voice, indifferent to danger.",
-   "woman": "A woman in her twenties with a flat, calm voice, indifferent to danger."
+   "man": "A man in his thirties with a monotone, smoky voice, calm and empty, past caring.",
+   "woman": "A woman in her thirties with a monotone, thin voice, calm and empty, past caring."
   }
  },
  "jaded": {
@@ -1782,8 +1782,8 @@
    "At the fort": "They're singing that song again."
   },
   "voice": {
-   "man": "A man in his forties with a tired, dry voice, slow and unimpressed.",
-   "woman": "A woman in her thirties with a tired, husky voice, slow and unimpressed."
+   "man": "A man in his forties with a monotone voice and a touch of vocal fry, tired, bored by everything.",
+   "woman": "A woman in her thirties with a monotone voice and a touch of vocal fry, tired, bored by everything."
   }
  },
  "outsider": {
@@ -1802,8 +1802,8 @@
    "At the fort": "You said it rains cats. I looked. There are no cats."
   },
   "voice": {
-   "man": "A man in his twenties with a low, serious, polite voice, choosing each word with care, an Eastern European accent.",
-   "woman": "A woman in her twenties with a clear, serious, polite voice, choosing each word with care, an Eastern European accent."
+   "man": "A man in his thirties with a deep, firm voice, polite, serious and puzzled, an Eastern European accent.",
+   "woman": "A woman in her twenties with a rich, firm voice, polite, serious and puzzled, an Eastern European accent."
   }
  },
  "empty one": {
@@ -1822,8 +1822,8 @@
    "At the fort": "I watched you sleep. You do it very well."
   },
   "voice": {
-   "man": "A man in his thirties with a smooth, pleasant, even voice, friendly in form and hollow underneath.",
-   "woman": "A woman in her twenties with a clear, pleasant, even voice, friendly in form and hollow underneath."
+   "man": "A man in his thirties with a velvety, monotone voice, friendly but hollow, never quite right.",
+   "woman": "A woman in her twenties with a soft-spoken, monotone voice, friendly but hollow, never quite right."
   }
  },
  "ancient one": {
@@ -1842,8 +1842,8 @@
    "At the fort": "A short nap, I thought. Is it still the same king?"
   },
   "voice": {
-   "man": "A man in his sixties with a mild, silvery voice, unhurried and faintly amused.",
-   "woman": "A woman in her fifties with a mild, silvery voice, unhurried and faintly amused."
+   "man": "A man in his forties with a velvety, unhurried voice, mild, fond and old-fashioned.",
+   "woman": "A woman in her forties with a velvety, unhurried voice, mild, fond and old-fashioned."
   }
  },
  "jerk": {
@@ -1862,8 +1862,8 @@
    "At the fort": "That's my chair. Move it."
   },
   "voice": {
-   "man": "A man in his thirties with a harsh, nasal voice, rude and impatient.",
-   "woman": "A woman in her thirties with a harsh, scratchy voice, rude and impatient."
+   "man": "A man in his thirties with a nasal, hard-hitting voice, rude and contemptuous.",
+   "woman": "A woman in her twenties with a nasal, hard-hitting voice, rude and contemptuous."
   }
  },
  "grump": {
@@ -1883,7 +1883,7 @@
   },
   "voice": {
    "man": "A man in his fifties with a gravelly, gruff, grumbling voice, short-tempered and good at heart.",
-   "woman": "A woman in her fifties with a hoarse, gruff voice, short-tempered and good at heart."
+   "woman": "A woman in her forties with a husky, raspy voice, gruff and grumbling, good at heart."
   }
  },
  "hinedere": {
@@ -1902,8 +1902,8 @@
    "At the fort": "I kept you some soup. It's bad, so you'll like it."
   },
   "voice": {
-   "man": "A man in his twenties with a silky, cool, sarcastic voice, bored and superior.",
-   "woman": "A woman in her twenties with a low, cool, sarcastic voice, bored and superior."
+   "man": "A man in his twenties with a velvety voice and a touch of vocal fry, sarcastic, condescending and bored.",
+   "woman": "A woman in her twenties with a velvety voice and a touch of vocal fry, sarcastic, condescending and bored."
   }
  },
  "blunt": {
@@ -1922,8 +1922,8 @@
    "At the fort": "The stew is awful. I'll have more, I'm hungry."
   },
   "voice": {
-   "man": "A man in his thirties with a low, plain, direct voice, matter-of-fact.",
-   "woman": "A woman in her twenties with a clear, plain, direct voice, matter-of-fact."
+   "man": "A man in his thirties with a firm, textured voice, plain and direct, without malice.",
+   "woman": "A woman in her thirties with a firm, textured voice, plain and direct, without malice."
   }
  },
  "bad boy": {
@@ -1942,7 +1942,7 @@
    "At the fort": "The gate was locked. So I came over the wall."
   },
   "voice": {
-   "man": "A man in his twenties with a lazy, raspy voice, cocky, a grin in it."
+   "man": "A man in his twenties with a smoky, drawling voice, cocky, with a grin."
   }
  },
  "bully": {
@@ -1961,8 +1961,8 @@
    "At the fort": "That your pudding? Not any more."
   },
   "voice": {
-   "man": "A man in his twenties with a hoarse, loud voice, pushy.",
-   "woman": "A woman in her twenties with a coarse, loud voice, pushy."
+   "man": "A man in his thirties with a hard-hitting, booming voice, loud, coarse and pushy.",
+   "woman": "A woman in her twenties with a hard-hitting, raspy voice, loud, coarse and pushy."
   }
  },
  "sourpuss": {
@@ -1981,8 +1981,8 @@
    "At the fort": "The cake's dry."
   },
   "voice": {
-   "man": "A man in his fifties with a sour, nasal voice, flat and displeased.",
-   "woman": "A woman in her forties with a sour, thin voice, flat and displeased."
+   "man": "A man in his fifties with a nasal, monotone voice, sour and joyless.",
+   "woman": "A woman in her forties with a nasal, monotone voice, sour and joyless."
   }
  },
  "cynic": {
@@ -2001,8 +2001,8 @@
    "At the fort": "I swore an oath once. Look where that got me."
   },
   "voice": {
-   "man": "A man in his forties with a dry, weary voice, doubtful of everything.",
-   "woman": "A woman in her forties with a dry, smoky voice, doubtful of everything."
+   "man": "A man in his forties with a smoky voice and a touch of vocal fry, dry, doubtful and worn.",
+   "woman": "A woman in her forties with a smoky, firm voice, dry, doubtful and worn."
   }
  },
  "deadpan snarker": {
@@ -2021,8 +2021,8 @@
    "At the fort": "The soup moved. I'm sure it's fine."
   },
   "voice": {
-   "man": "A man in his thirties with a flat, dry voice, perfectly level, secretly entertained.",
-   "woman": "A woman in her twenties with a flat, dry voice, perfectly level, secretly entertained."
+   "man": "A man in his thirties with a monotone, crisp voice, dry, secretly amused.",
+   "woman": "A woman in her thirties with a monotone, textured voice, dry, secretly amused."
   }
  },
  "curmudgeon": {
@@ -2041,8 +2041,8 @@
    "At the fort": "You youngsters can't even build a proper fire. Move over."
   },
   "voice": {
-   "man": "A man in his sixties with a creaky old voice, crotchety and long-winded.",
-   "woman": "A woman in her sixties with a creaky old voice, crotchety and long-winded."
+   "man": "A man in his seventies with a crackly, thin voice, crotchety and long-winded, warm underneath.",
+   "woman": "A woman in her sixties with a crackly, nasal voice, crotchety and long-winded, warm underneath."
   }
  },
  "shundere": {
@@ -2061,8 +2061,8 @@
    "At the fort": "You saved me a seat? I thought you'd forget."
   },
   "voice": {
-   "man": "A man in his twenties with a soft, low voice, wistful and lonely, hoping to be noticed.",
-   "woman": "A woman in her twenties with a soft, low voice, wistful and lonely, hoping to be noticed."
+   "man": "A man in his twenties with a soft-spoken, smoky voice, sad, lonely and hopeful.",
+   "woman": "A woman in her twenties with a soft-spoken, airy voice, sad and lonely, shyly hopeful."
   }
  },
  "delinquent": {
@@ -2081,8 +2081,8 @@
    "At the fort": "The cat followed me. Shut up. It was hungry."
   },
   "voice": {
-   "man": "A man in his twenties with a raspy, slouching voice, ready for a fight.",
-   "woman": "A woman in her twenties with a raspy, slouching voice, ready for a fight."
+   "man": "A man in his twenties with a raspy, drawling voice, rough and defensive, ready to pick a fight.",
+   "woman": "A woman in her twenties with a raspy voice and a touch of vocal fry, rough and defensive, ready to pick a fight."
   }
  },
  "smug tease": {
@@ -2101,8 +2101,8 @@
    "At the fort": "You're staring again. Go on, I don't mind."
   },
   "voice": {
-   "man": "A man in his twenties with a low, purring voice, sly and playful.",
-   "woman": "A woman in her twenties with a sweet, purring voice, sly and playful."
+   "man": "A man in his twenties with a smoky, nasal voice, sassy and mocking, a smirk in every word.",
+   "woman": "A woman in her twenties with a crisp, animated voice, sassy and mocking, a smirk in every word."
   }
  },
  "tease": {
@@ -2121,8 +2121,8 @@
    "At the fort": "You snore like a bear. A happy bear."
   },
   "voice": {
-   "man": "A man in his twenties with a light, laughing voice, friendly and mischievous.",
-   "woman": "A woman in her twenties with a light, laughing voice, friendly and mischievous."
+   "man": "A man in his twenties with a husky, animated voice, friendly and playful, always near a laugh.",
+   "woman": "A woman in her twenties with a husky, animated voice, friendly and playful, always near a laugh."
   }
  },
  "hothead": {
@@ -2141,8 +2141,8 @@
    "At the fort": "Who ate my bread?! I'm not shouting! This is my voice!"
   },
   "voice": {
-   "man": "A man in his twenties with a raspy, forward voice, quick, always half indignant.",
-   "woman": "A woman in her twenties with a scratchy, forward voice, quick, always half indignant."
+   "man": "A man in his twenties with a hard-hitting, excitable voice, hot-tempered, always about to explode.",
+   "woman": "A woman in her twenties with an excitable, full-voiced sound, hot-tempered, always about to explode."
   }
  },
  "envious one": {
@@ -2161,8 +2161,8 @@
    "At the fort": "You got a letter? Nobody ever writes to me."
   },
   "voice": {
-   "man": "A man in his thirties with a sweet, slightly pinched voice, polite with a sting.",
-   "woman": "A woman in her twenties with a sweet, slightly pinched voice, polite with a sting."
+   "man": "A man in his thirties with a thin, velvety voice, sweet on top and sour underneath.",
+   "woman": "A woman in her twenties with a thin, nasal voice, sweet on top and sour underneath, always a little hurt."
   }
  },
  "sadist": {
@@ -2181,8 +2181,8 @@
    "At the fort": "You stubbed your toe? Does it hurt? Where, exactly?"
   },
   "voice": {
-   "man": "A man in his thirties with a soft, pleasant voice, patient and quietly delighted.",
-   "woman": "A woman in her thirties with a soft, pleasant voice, patient and quietly delighted."
+   "man": "A man in his thirties with a velvety, soft-spoken voice, pleasant and amused, enjoying this too much.",
+   "woman": "A woman in her thirties with a silky, soft-spoken voice, pleasant and amused, enjoying this too much."
   }
  },
  "yandere": {
@@ -2201,8 +2201,8 @@
    "At the fort": "Who were you laughing with? I'm not angry. Tell me."
   },
   "voice": {
-   "man": "A man in his twenties with a soft, sweet voice, tender and a little too devoted.",
-   "woman": "A woman in her twenties with a soft, sweet voice, tender and a little too devoted."
+   "man": "A man in his twenties with a soft-spoken, airy voice, loving and sweet, much too intense.",
+   "woman": "A woman in her twenties with a high, soft-spoken voice, sweet, giggling and lovestruck, much too intense."
   }
  },
  "psycho": {
@@ -2221,8 +2221,8 @@
    "At the fort": "I'm not doing anything. Why does everyone ask that?"
   },
   "voice": {
-   "man": "A man in his twenties with a light, sing-song voice, far too cheerful.",
-   "woman": "A woman in her twenties with a light, sing-song voice, far too cheerful."
+   "man": "A man in his twenties with an animated, thin voice, giggling and far too cheerful.",
+   "woman": "A woman in her twenties with an excitable, high voice, giggling and far too cheerful."
   }
  },
  "blood knight": {
@@ -2241,8 +2241,8 @@
    "At the fort": "It's so peaceful. I can't stand it."
   },
   "voice": {
-   "man": "A man in his thirties with a rough, hungry voice, cheerful at the thought of a fight.",
-   "woman": "A woman in her thirties with a husky, hungry voice, cheerful at the thought of a fight."
+   "man": "A man in his thirties with a husky, resonant voice, cheerful, hungry for a fight.",
+   "woman": "A woman in her thirties with a textured, resonant voice, cheerful, hungry for a fight."
   }
  },
  "masochist": {
@@ -2261,8 +2261,8 @@
    "At the fort": "The bed's too soft. I'm sleeping on the floor."
   },
   "voice": {
-   "man": "A man in his thirties with a slightly husky, pleasant, cheery voice, a little too pleased.",
-   "woman": "A woman in her twenties with a breathy, pleasant, cheery voice, a little too pleased."
+   "man": "A man in his thirties with an excitable, nasal voice, cheerful, strangely pleased by hard knocks.",
+   "woman": "A woman in her twenties with an excitable, resonant voice, cheerful, strangely pleased by hard knocks."
   }
  },
  "affably evil": {
@@ -2281,8 +2281,8 @@
    "At the fort": "Do have the last piece. I'd hate to see it wasted."
   },
   "voice": {
-   "man": "A man in his fifties with a warm, velvety voice, courteous and kind in tone.",
-   "woman": "A woman in her forties with a warm, velvety voice, courteous and kind in tone."
+   "man": "A man in his fifties with a rich, resonant voice, warm and courteous, quietly chilling.",
+   "woman": "A woman in her forties with a rich, velvety voice, warm and courteous, quietly chilling."
   }
  },
  "vengeful": {
@@ -2301,8 +2301,8 @@
    "At the fort": "I say their names every night. Then I sleep."
   },
   "voice": {
-   "man": "A man in his thirties with a quiet, hard voice, cold and patient.",
-   "woman": "A woman in her thirties with a quiet, hard voice, cold and patient."
+   "man": "A man in his thirties with a raspy, soft-spoken voice, quiet, bitter and hard.",
+   "woman": "A woman in her thirties with a raspy, soft-spoken voice, quiet, bitter and hard."
   }
  },
  "berserker": {
@@ -2321,8 +2321,8 @@
    "At the fort": "I'm all right. Just talk. About anything."
   },
   "voice": {
-   "man": "A man in his thirties with a raspy, tight voice, few words, holding something back.",
-   "woman": "A woman in her twenties with a husky, tight voice, few words, holding something back."
+   "man": "A man in his thirties with a deep, raspy voice, tense, holding something back.",
+   "woman": "A woman in her thirties with a husky, raspy voice, tense, holding something back."
   }
  },
  "loose cannon": {
@@ -2341,8 +2341,8 @@
    "At the fort": "So I pulled the lever. Don't look at me like that."
   },
   "voice": {
-   "man": "A man in his thirties with a raspy, fast, reckless voice, impatient.",
-   "woman": "A woman in her twenties with a raspy, fast, reckless voice, impatient."
+   "man": "A man in his twenties with a raspy, fast-paced voice, reckless and impatient.",
+   "woman": "A woman in her twenties with a raspy, fast-paced voice, reckless and impatient."
   }
  },
  "ruthless pragmatist": {
@@ -2361,8 +2361,8 @@
    "At the fort": "We can't feed everyone this winter. Choose."
   },
   "voice": {
-   "man": "A man in his forties with a flat, businesslike voice, cool and final.",
-   "woman": "A woman in her forties with a flat, businesslike voice, cool and final."
+   "man": "A man in his forties with a monotone, firm voice, cold, practical and businesslike.",
+   "woman": "A woman in her forties with a monotone, crisp voice, cold, practical and businesslike."
   }
  },
  "knight templar": {
@@ -2381,8 +2381,8 @@
    "At the fort": "I heard what you said at supper. I forgive you, this time."
   },
   "voice": {
-   "man": "A man in his forties with a deep, stern, quiet voice, utterly certain.",
-   "woman": "A woman in her thirties with a low, stern, quiet voice, utterly certain."
+   "man": "A man in his forties with a commanding, deep voice, stern and certain, quietly sorrowful.",
+   "woman": "A woman in her thirties with a commanding, firm voice, stern and certain, quietly sorrowful."
   }
  },
  "mad scientist": {
@@ -2401,8 +2401,8 @@
    "At the fort": "Don't drink that one. Or that one. Did you drink it?"
   },
   "voice": {
-   "man": "A man in his fifties with a scratchy, excited voice, a little unhinged.",
-   "woman": "A woman in her forties with a high, quick, excited voice, a little unhinged."
+   "man": "A man in his fifties with a crackly, excitable voice, fast and feverish, always near a cackle.",
+   "woman": "A woman in her thirties with a nasal, excitable voice, fast and feverish, always near a cackle."
   }
  },
  "obsessive": {
@@ -2421,8 +2421,8 @@
    "At the fort": "I counted them again. There's still one missing."
   },
   "voice": {
-   "man": "A man in his thirties with an intense, low voice, eager and circling.",
-   "woman": "A woman in her twenties with an intense, soft voice, eager and circling."
+   "man": "A man in his thirties with a whispery, fast-paced voice, intense, circling one thought.",
+   "woman": "A woman in her twenties with a whispery, fast-paced voice, intense, circling one thought."
   }
  },
  "trickster": {
@@ -2441,8 +2441,8 @@
    "At the fort": "Did you sleep well? No frogs?"
   },
   "voice": {
-   "man": "A man in his twenties with a reedy, quick, playful voice, sly and innocent at once.",
-   "woman": "A woman in her twenties with a light, quick, playful voice, sly and innocent at once."
+   "man": "A man in his twenties with a nasal, excitable voice, mischievous, holding back a giggle.",
+   "woman": "A woman in her twenties with an airy, animated voice, mischievous, holding back a giggle."
   }
  },
  "schemer": {
@@ -2461,8 +2461,8 @@
    "At the fort": "By the way, who does the cook write to?"
   },
   "voice": {
-   "man": "A man in his fifties with a smooth, genial voice, patient and thoughtful.",
-   "woman": "A woman in her forties with a smooth, genial voice, patient and thoughtful."
+   "man": "A man in his fifties with a rich, mellow voice, genial, patient and quietly knowing.",
+   "woman": "A woman in her forties with a velvety, mellow voice, genial, patient and quietly knowing."
   }
  },
  "manipulator": {
@@ -2481,8 +2481,8 @@
    "At the fort": "She said that about you? I'm sure she meant well."
   },
   "voice": {
-   "man": "A man in his thirties with a soothing, silky voice, sympathetic and agreeable.",
-   "woman": "A woman in her thirties with a soothing, silky voice, sympathetic and agreeable."
+   "man": "A man in his thirties with an intimate, mellow voice, soothing, agreeable and false.",
+   "woman": "A woman in her thirties with a silky, mellow voice, soothing, agreeable and false."
   }
  },
  "rogue": {
@@ -2501,8 +2501,8 @@
    "At the fort": "Here's your purse. You really should tie it better."
   },
   "voice": {
-   "man": "A man in his thirties with a slightly raspy, easy, charming voice, half a grin in it.",
-   "woman": "A woman in her twenties with a husky, easy, charming voice, half a grin in it."
+   "man": "A man in his thirties with a textured, smoky voice, charming and roguish, with a grin.",
+   "woman": "A woman in her twenties with a husky, smoky voice, charming and roguish, with a grin."
   }
  },
  "flatterer": {
@@ -2521,8 +2521,8 @@
    "At the fort": "You're right, it is too cold. No? Quite warm, yes."
   },
   "voice": {
-   "man": "A man in his forties with an oily, eager voice, humble and admiring.",
-   "woman": "A woman in her thirties with a sugary, eager voice, humble and admiring."
+   "man": "A man in his forties with a nasal, mellow voice, fawning and oily, quick to agree.",
+   "woman": "A woman in her thirties with a high, nasal voice, fawning and oily, quick to agree."
   }
  },
  "two-faced": {
@@ -2541,8 +2541,8 @@
    "At the fort": "Come and sit! Now, what do we think of the new one?"
   },
   "voice": {
-   "man": "A man in his thirties with a honeyed voice, friendly on top, gossiping underneath.",
-   "woman": "A woman in her thirties with a honeyed voice, friendly on top, gossiping underneath."
+   "man": "A man in his thirties with a resonant, airy voice, a little too friendly, gossiping.",
+   "woman": "A woman in her twenties with a high, resonant voice, sugary sweet, a little too friendly, gossiping."
   }
  },
  "smooth talker": {
@@ -2561,8 +2561,8 @@
    "At the fort": "I came home late, and the guard apologised to me."
   },
   "voice": {
-   "man": "A man in his thirties with a warm, flowing voice, friendly and persuasive.",
-   "woman": "A woman in her thirties with a warm, flowing voice, friendly and persuasive."
+   "man": "A man in his forties with a rich, velvety voice, friendly, flowing and persuasive.",
+   "woman": "A woman in her thirties with a rich, velvety voice, friendly, flowing and persuasive."
   }
  },
  "opportunist": {
@@ -2581,8 +2581,8 @@
    "At the fort": "The old captain's leaving? Who gets the big room?"
   },
   "voice": {
-   "man": "A man in his forties with a raspy, quick, friendly voice, a street trader's charm.",
-   "woman": "A woman in her thirties with a bright, quick, friendly voice, a street trader's charm."
+   "man": "A man in his thirties with a crisp, mellow voice, chummy and calculating.",
+   "woman": "A woman in her thirties with a firm, animated voice, chummy and calculating."
   }
  },
  "heartless sellsword": {
@@ -2601,8 +2601,8 @@
    "At the fort": "You want to talk? That isn't what you hired."
   },
   "voice": {
-   "man": "A man in his forties with a cold, dry voice, brief.",
-   "woman": "A woman in her thirties with a cold, dry voice, brief."
+   "man": "A man in his forties with a textured, monotone voice, cold, hard and brief.",
+   "woman": "A woman in her thirties with a smoky, monotone voice, cold, hard and brief."
   }
  },
  "mercenary professional": {
@@ -2621,8 +2621,8 @@
    "At the fort": "I drank with that captain once. Decent man."
   },
   "voice": {
-   "man": "A man in his forties with a deep, easy, solid voice, fair and businesslike.",
-   "woman": "A woman in her forties with a throaty, easy voice, fair and businesslike."
+   "man": "A man in his forties with a resonant, textured voice, fair, easygoing and businesslike.",
+   "woman": "A woman in her thirties with a resonant, husky voice, fair, easygoing and businesslike."
   }
  },
  "miser": {
@@ -2641,8 +2641,8 @@
    "At the fort": "Two candles? Is somebody getting married?"
   },
   "voice": {
-   "man": "A man in his sixties with a thin, scratchy voice, sharp and stingy.",
-   "woman": "A woman in her fifties with a thin, scratchy voice, sharp and stingy."
+   "man": "A man in his fifties with a thin, crackly voice, sharp and stingy, suspicious about every coin.",
+   "woman": "A woman in her fifties with a thin, nasal voice, sharp and stingy, suspicious about every coin."
   }
  },
  "kanedere": {
@@ -2661,8 +2661,8 @@
    "At the fort": "Money can't buy love. But have we tried?"
   },
   "voice": {
-   "man": "A man in his twenties with a sweet, coaxing voice, charmed by money.",
-   "woman": "A woman in her twenties with a sweet, coaxing voice, charmed by money."
+   "man": "A man in his twenties with a husky, excitable voice, sugary, flattering and openly greedy.",
+   "woman": "A woman in her twenties with a high, animated voice, sugary, flattering and openly greedy."
   }
  },
  "freeloader": {
@@ -2681,8 +2681,8 @@
    "At the fort": "I borrowed your blanket. And your room, a bit."
   },
   "voice": {
-   "man": "A man in his thirties with a scratchy, lazy, cheerful voice, likeable and shameless.",
-   "woman": "A woman in her twenties with a husky, lazy, cheerful voice, likeable and shameless."
+   "man": "A man in his thirties with a mellow, animated voice, cheerful and shameless, always asking a favour.",
+   "woman": "A woman in her twenties with a mellow, animated voice, cheerful and shameless, always asking a favour."
   }
  },
  "gambler": {
@@ -2701,8 +2701,8 @@
    "At the fort": "Which raindrop gets to the bottom first? A copper says left."
   },
   "voice": {
-   "man": "A man in his thirties with a quick, raspy voice, daring, a grin in it.",
-   "woman": "A woman in her thirties with a quick, raspy voice, daring, a grin in it."
+   "man": "A man in his thirties with a raspy, animated voice, daring and restless, with a grin.",
+   "woman": "A woman in her thirties with a textured, animated voice, daring and restless, with a grin."
   }
  },
  "spendthrift": {
@@ -2721,8 +2721,8 @@
    "At the fort": "I bought everyone spoons! Don't ask what it cost."
   },
   "voice": {
-   "man": "A man in his thirties with a chatty, delighted voice, generous and careless.",
-   "woman": "A woman in her twenties with a chatty, delighted voice, generous and careless."
+   "man": "A man in his twenties with an animated, airy voice, chatty, delighted and careless.",
+   "woman": "A woman in her thirties with an animated, ringing voice, chatty, delighted and careless."
   }
  },
  "glutton": {
@@ -2741,8 +2741,8 @@
    "At the fort": "Something woke me up. It was the ham."
   },
   "voice": {
-   "man": "A man in his thirties with a round, hearty voice, content, always thinking of food.",
-   "woman": "A woman in her twenties with a round, hearty voice, content, always thinking of food."
+   "man": "A man in his forties with a rich, full-voiced sound, hearty and good-natured, always hungry.",
+   "woman": "A woman in her thirties with a husky, full-voiced sound, hearty and good-natured, always hungry."
   }
  },
  "foodie": {
@@ -2761,8 +2761,8 @@
    "At the fort": "Mmm! Is that thyme? Don't talk. Let me taste."
   },
   "voice": {
-   "man": "A man in his forties with a rich, savouring voice, warm and knowing.",
-   "woman": "A woman in her thirties with a rich, savouring voice, warm and knowing."
+   "man": "A man in his thirties with a rich, mellow voice, delighted, savouring every word.",
+   "woman": "A woman in her twenties with a rich, animated voice, delighted, savouring every word."
   }
  },
  "slacker": {
@@ -2781,8 +2781,8 @@
    "At the fort": "I'm not asleep. I'm guarding this chair."
   },
   "voice": {
-   "man": "A man in his twenties with a low, lazy, drawling voice, half a yawn in it.",
-   "woman": "A woman in her twenties with a husky, lazy, drawling voice, half a yawn in it."
+   "man": "A man in his twenties with a drawling voice and a touch of vocal fry, lazy, always about to yawn.",
+   "woman": "A woman in her twenties with a drawling, airy voice, lazy, always about to yawn."
   }
  },
  "laid-back": {
@@ -2801,8 +2801,8 @@
    "At the fort": "The stars are out. Pull up a barrel."
   },
   "voice": {
-   "man": "A man in his forties with a slow, friendly drawl, never in a hurry.",
-   "woman": "A woman in her thirties with a slow, friendly drawl, never in a hurry."
+   "man": "A man in his thirties with a mellow, deep voice, relaxed and friendly, never worried.",
+   "woman": "A woman in her thirties with a mellow, smoky voice, relaxed and friendly, never worried."
   }
  },
  "nemuidere": {
@@ -2821,8 +2821,8 @@
    "At the fort": "Your shoulder's comfy. Don't... move..."
   },
   "voice": {
-   "man": "A man in his twenties with a soft, drowsy voice, slow, nearly asleep.",
-   "woman": "A woman in her twenties with a soft, drowsy voice, slow, nearly asleep."
+   "man": "A man in his twenties with a drowsy, soft-spoken voice, always half asleep.",
+   "woman": "A woman in her twenties with a drowsy, airy voice, always half asleep."
   }
  },
  "drunkard": {
@@ -2841,8 +2841,8 @@
    "At the fort": "One more. The last one was only practice."
   },
   "voice": {
-   "man": "A man in his fifties with a hoarse, merry, slightly slurred voice, wandering.",
-   "woman": "A woman in her forties with a husky, merry, slightly slurred voice, wandering."
+   "man": "A man in his forties with a slurred, raspy voice, merry, always a little drunk.",
+   "woman": "A woman in her thirties with a slurred, husky voice, merry, always a little drunk."
   }
  },
  "soft-hearted sellsword": {
@@ -2861,8 +2861,8 @@
    "At the fort": "I didn't give them my pay. I lost it. Near their house."
   },
   "voice": {
-   "man": "A man in his forties with a gravelly, gruff, businesslike voice that cannot hide a warm heart.",
-   "woman": "A woman in her thirties with a raspy, gruff, businesslike voice that cannot hide a warm heart."
+   "man": "A man in his forties with a raspy, firm voice, gruff and businesslike, secretly generous.",
+   "woman": "A woman in her thirties with a textured, firm voice, gruff and businesslike, secretly generous."
   }
  },
  "zealot": {
@@ -2881,8 +2881,8 @@
    "At the fort": "Pray with me. It's only an hour."
   },
   "voice": {
-   "man": "A man in his forties with a hoarse, burning, fervent voice, a preacher.",
-   "woman": "A woman in her thirties with a throaty, burning, fervent voice, a preacher."
+   "man": "A man in his fifties with a raspy, commanding voice, fervent, always preaching.",
+   "woman": "A woman in her thirties with a ringing, excitable voice, fervent, always preaching."
   }
  },
  "crusader": {
@@ -2901,8 +2901,8 @@
    "At the fort": "I've blessed your sword. And your soup spoon."
   },
   "voice": {
-   "man": "A man in his thirties with a ringing, devout voice, made to carry over a field.",
-   "woman": "A woman in her thirties with a ringing, devout voice, made to carry over a field."
+   "man": "A man in his thirties with a booming, commanding voice, devout and rousing, made for a battlefield.",
+   "woman": "A woman in her thirties with a commanding, full-voiced sound, devout and rousing, made for a battlefield."
   }
  },
  "knight in shining armor": {
@@ -2921,8 +2921,8 @@
    "At the fort": "A child gave me a flower today. I've kept it."
   },
   "voice": {
-   "man": "A man in his twenties with a clear, noble voice, earnest and brave.",
-   "woman": "A woman in her twenties with a clear, noble voice, earnest and brave."
+   "man": "A man in his twenties with a resonant, full-voiced sound, noble, earnest and brave.",
+   "woman": "A woman in her twenties with a resonant, ringing voice, noble, earnest and brave."
   }
  },
  "honor-bound": {
@@ -2941,8 +2941,8 @@
    "At the fort": "You said \"tomorrow\". It is tomorrow."
   },
   "voice": {
-   "man": "A man in his forties with a deep, stiff, formal voice, grave and sincere.",
-   "woman": "A woman in her thirties with a clear, stiff, formal voice, grave and sincere."
+   "man": "A man in his fifties with a deep, textured voice, formal and stiff, weighing every word.",
+   "woman": "A woman in her forties with a firm, textured voice, formal and stiff, weighing every word."
   }
  },
  "braggart": {
@@ -2961,8 +2961,8 @@
    "At the fort": "So I looked the dragon right in the eye..."
   },
   "voice": {
-   "man": "A man in his forties with a round, loud, boastful voice, hearty and showy.",
-   "woman": "A woman in her thirties with a brassy, loud, boastful voice, hearty and showy."
+   "man": "A man in his forties with a booming, animated voice, boastful, always exaggerating.",
+   "woman": "A woman in her thirties with a booming, ringing voice, boastful, always exaggerating."
   }
  },
  "paper tiger": {
@@ -2981,8 +2981,8 @@
    "At the fort": "Who said that? Come out here! ...No, no, stay there."
   },
   "voice": {
-   "man": "A man in his thirties with a hoarse, loud, blustering voice, a little shaky at the edges.",
-   "woman": "A woman in her twenties with a shrill, loud, blustering voice, a little shaky at the edges."
+   "man": "A man in his thirties with a raspy, nasal voice, loud and blustering, close to cracking.",
+   "woman": "A woman in her twenties with a high, raspy voice, loud and blustering, close to cracking."
   }
  },
  "chuunibyou": {
@@ -3001,8 +3001,8 @@
    "At the fort": "The darkness calls me. Goodnight, everyone."
   },
   "voice": {
-   "man": "A man in his twenties with a husky, hushed, dramatic voice, pretending to a dark secret.",
-   "woman": "A woman in her twenties with a low, hushed, dramatic voice, pretending to a dark secret."
+   "man": "A man in his twenties with a deep, animated voice, theatrical, putting on a dark and mysterious voice.",
+   "woman": "A woman in her twenties with a husky, animated voice, theatrical, putting on a dark and mysterious voice."
   }
  },
  "chuunibyou hero": {
@@ -3021,8 +3021,8 @@
    "At the fort": "One day they'll tell of this night. Pass the peas."
   },
   "voice": {
-   "man": "A man in his twenties with a ringing, loud, heroic voice, posing and sincere.",
-   "woman": "A woman in her twenties with a ringing, loud, heroic voice, posing and sincere."
+   "man": "A man in his twenties with a ringing, full-voiced sound, heroic and posing, completely serious.",
+   "woman": "A woman in her twenties with a high, commanding voice, heroic and posing, completely serious."
   }
  },
  "chuunibyou villain": {
@@ -3041,8 +3041,8 @@
    "At the fort": "The night belongs to me. Did you eat enough?"
   },
   "voice": {
-   "man": "A man in his twenties with a theatrical, dark voice, a hammy stage villain who enjoys every word.",
-   "woman": "A woman in her twenties with a theatrical, dark voice, a hammy stage villain who enjoys every word."
+   "man": "A man in his twenties with a rich, smoky voice, gloating and villainous, enjoying the role.",
+   "woman": "A woman in her twenties with a ringing, animated voice, gloating and villainous, over-acting the role."
   }
  },
  "mood swinger": {
@@ -3061,8 +3061,8 @@
    "At the fort": "Nobody saved me a seat. Oh! You did! I love you all!"
   },
   "voice": {
-   "man": "A man in his twenties with a clear, expressive, changeable voice, everything at full height.",
-   "woman": "A woman in her twenties with a bright, expressive, changeable voice, everything at full height."
+   "man": "A man in his twenties with an animated, full-voiced sound, dramatic, never in one mood for long.",
+   "woman": "A woman in her twenties with an animated, full-voiced sound, dramatic, never in one mood for long."
   }
  },
  "stepford smiler": {
@@ -3081,8 +3081,8 @@
    "At the fort": "I'm not crying! It's the onions! There aren't any? Oh."
   },
   "voice": {
-   "man": "A man in his thirties with a very bright, neat voice, a smile held a bit too long.",
-   "woman": "A woman in her thirties with a very bright, neat voice, a smile held a bit too long."
+   "man": "A man in his thirties with a resonant, crisp voice, too cheerful, stretched thin.",
+   "woman": "A woman in her thirties with a resonant, crisp voice, too cheerful, stretched thin."
   }
  },
  "crybaby": {
@@ -3101,8 +3101,8 @@
    "At the fort": "The soup is so good! *sniff* Who made this?"
   },
   "voice": {
-   "man": "A man in his twenties with a light, tender voice, warm and easily moved.",
-   "woman": "A woman in her twenties with a light, tender voice, warm and easily moved."
+   "man": "A man in his twenties with a thin, nasal voice, tender, voice always a little wobbly, easily moved to tears.",
+   "woman": "A woman in her twenties with a high, thin voice, tender, voice always a little wobbly, easily moved to tears."
   }
  },
  "bard": {
@@ -3121,8 +3121,8 @@
    "At the fort": "Listen to this one! It's about you. Mostly."
   },
   "voice": {
-   "man": "A man in his twenties with a light, musical voice, quick and poetic.",
-   "woman": "A woman in her twenties with a light, musical voice, quick and poetic."
+   "man": "A man in his thirties with a rich, animated voice, lilting, quick and charming.",
+   "woman": "A woman in her twenties with a ringing, airy voice, lilting, quick and charming."
   }
  },
  "lecher": {
@@ -3141,8 +3141,8 @@
    "At the fort": "I got slapped again. It was worth it."
   },
   "voice": {
-   "man": "A man in his forties with a jolly, raspy voice, eager and obvious.",
-   "woman": "A woman in her thirties with a jolly, husky voice, eager and obvious."
+   "man": "A man in his forties with a nasal, excitable voice, eager and hopelessly obvious.",
+   "woman": "A woman in her thirties with a smoky, excitable voice, eager and hopelessly obvious."
   }
  },
  "lusty": {
@@ -3161,8 +3161,8 @@
    "At the fort": "Life's short. Pass the cheese and come closer."
   },
   "voice": {
-   "man": "A man in his thirties with a rich, laughing voice, frank and hearty.",
-   "woman": "A woman in her thirties with a rich, laughing voice, frank and hearty."
+   "man": "A man in his forties with a rich, booming voice, frank, hearty and laughing.",
+   "woman": "A woman in her thirties with a rich, full-voiced sound, frank, hearty and laughing."
   }
  },
  "casanova": {
@@ -3181,8 +3181,8 @@
    "At the fort": "I'll never forget tonight. What was your name again?"
   },
   "voice": {
-   "man": "A man in his thirties with a smooth, warm voice, confident and romantic.",
-   "woman": "A woman in her thirties with a smooth, warm voice, confident and romantic."
+   "man": "A man in his thirties with an intimate, velvety voice, romantic and very sure of himself.",
+   "woman": "A woman in her thirties with an intimate, velvety voice, romantic and very sure of herself."
   }
  },
  "femme fatale": {
@@ -3201,7 +3201,7 @@
    "At the fort": "My third husband loved this wine, darling. Poor man."
   },
   "voice": {
-   "woman": "A woman in her thirties with a low, smoky voice, slow and smooth."
+   "woman": "A woman in her thirties with a smoky, silky voice, elegant, amused and dangerous."
   }
  },
  "yottadere": {
@@ -3220,8 +3220,8 @@
    "At the fort": "I love you, honey. Hic. Did I say that already?"
   },
   "voice": {
-   "man": "A man in his thirties with a husky, warm, tipsy voice, giggly and affectionate.",
-   "woman": "A woman in her thirties with a husky, warm, tipsy voice, giggly and affectionate."
+   "man": "A man in his thirties with a slurred, mellow voice, tipsy and very affectionate.",
+   "woman": "A woman in her twenties with a slurred, animated voice, tipsy, giggly and very affectionate."
   }
  },
  "kekkondere": {
@@ -3240,8 +3240,8 @@
    "At the fort": "How many children do you want? No reason."
   },
   "voice": {
-   "man": "A man in his twenties with a breathy, dreamy, eager voice, hopelessly romantic.",
-   "woman": "A woman in her twenties with a breathy, dreamy, eager voice, hopelessly romantic."
+   "man": "A man in his twenties with a resonant, animated voice, dreamy, eager and romantic.",
+   "woman": "A woman in her twenties with an airy, excitable voice, dreamy, eager and romantic."
   }
  },
  "shameless flirt": {
@@ -3260,8 +3260,8 @@
    "At the fort": "Careful, cutie. Smile like that and I'll fall for you."
   },
   "voice": {
-   "man": "A man in his twenties with a playful, bright voice, a wink in it.",
-   "woman": "A woman in her twenties with a playful, bright voice, a wink in it."
+   "man": "A man in his twenties with a velvety, animated voice, playful, light and teasing.",
+   "woman": "A woman in her twenties with a resonant, animated voice, playful, cheeky and teasing."
   }
  },
  "secret pervert": {
@@ -3280,8 +3280,8 @@
    "At the fort": "This book? It's about gardening! Don't open it!"
   },
   "voice": {
-   "man": "A man in his thirties with a crisp, prim, correct voice, easily embarrassed.",
-   "woman": "A woman in her thirties with a crisp, prim, correct voice, easily embarrassed."
+   "man": "A man in his thirties with a crisp, nasal voice, prim and proper, very easily flustered.",
+   "woman": "A woman in her thirties with a crisp, high voice, prim and proper, very easily flustered."
   }
  },
  "thrall: Defiant": {
@@ -3300,7 +3300,7 @@
    "In the cell at night": "You can lock the door. I still don't like you."
   },
   "voice": {
-   "man": "A man in his twenties with a strong, raspy voice, unbowed.",
+   "man": "A man in his twenties with a raspy, firm voice, unbowed, loud and stubborn.",
    "woman": "A woman in her twenties with a strong, raspy voice, unbowed."
   }
  },
@@ -3320,8 +3320,8 @@
    "In the cell at night": "I hear everything at night. You talk in your sleep."
   },
   "voice": {
-   "man": "A man in his forties with a soft, slow voice, polite, with a threat behind it.",
-   "woman": "A woman in her thirties with a soft, slow voice, polite, with a threat behind it."
+   "man": "A man in his forties with a deep, velvety voice, polite and calm, with a threat underneath.",
+   "woman": "A woman in her thirties with a silky, whispery voice, polite and calm, with a threat underneath."
   }
  },
  "thrall: Shy": {
@@ -3340,8 +3340,8 @@
    "In the cell at night": "It's quiet at night. I like it when it's quiet."
   },
   "voice": {
-   "man": "A man in his twenties with a breathy, small, gentle voice, timid and halting.",
-   "woman": "A woman in her twenties with a breathy, small, gentle voice, timid and halting."
+   "man": "A man in his twenties with a whispery, thin voice, timid and halting, afraid of strangers.",
+   "woman": "A woman in her twenties with a soft-spoken, high voice, timid and halting, afraid of strangers."
   }
  },
  "thrall: Devoted": {
@@ -3360,8 +3360,8 @@
    "In the cell at night": "I saved you the warm blanket, master."
   },
   "voice": {
-   "man": "A man in his thirties with a warm, soft voice, glad to serve.",
-   "woman": "A woman in her twenties with a warm, soft voice, glad to serve."
+   "man": "A man in his thirties with a mellow, soft-spoken voice, warm, glad and devoted.",
+   "woman": "A woman in her twenties with a soft-spoken, resonant voice, warm, glad and devoted."
   }
  },
  "thrall: Docile": {
@@ -3380,8 +3380,8 @@
    "In the cell at night": "I swept the cell. Twice. Is that all right?"
   },
   "voice": {
-   "man": "A man in his twenties with a thin, meek, mild voice, eager to please.",
-   "woman": "A woman in her twenties with a light, meek voice, eager to please."
+   "man": "A man in his twenties with an airy, thin voice, meek and eager to please.",
+   "woman": "A woman in her twenties with an airy, high voice, meek and eager to please."
   }
  },
  "thrall: Obsessive": {
@@ -3400,8 +3400,8 @@
    "In the cell at night": "I know your footsteps. I listen for them."
   },
   "voice": {
-   "man": "A man in his thirties with a husky, intent, hushed voice, clinging.",
-   "woman": "A woman in her twenties with a breathy, intent, hushed voice, clinging."
+   "man": "A man in his thirties with an intimate, husky voice, clinging, hungry for company.",
+   "woman": "A woman in her twenties with an airy, crisp voice, sweet and clinging, far too intent."
   }
  },
  "thrall: Still in charge": {
@@ -3421,7 +3421,7 @@
   },
   "voice": {
    "man": "A man in his forties with a rich, grand, easy voice, used to giving orders.",
-   "woman": "A woman in her thirties with a rich, grand, easy voice, used to giving orders."
+   "woman": "A woman in her forties with a commanding, ringing voice, grand and at ease, used to giving orders."
   }
  },
  "thrall: Unruffled": {
@@ -3440,8 +3440,8 @@
    "In the cell at night": "It's not so bad in here. The straw's dry."
   },
   "voice": {
-   "man": "A man in his thirties with a slightly raspy, relaxed, easy voice, a shrug in it.",
-   "woman": "A woman in her thirties with a low, relaxed, easy voice, a shrug in it."
+   "man": "A man in his thirties with a smoky, mellow voice, easygoing, as if on holiday.",
+   "woman": "A woman in her thirties with a husky, mellow voice, easygoing, as if on holiday."
   }
  },
  "thrall: Cheerful survivor": {
@@ -3460,8 +3460,8 @@
    "In the cell at night": "There's a mouse in here. We share the bread."
   },
   "voice": {
-   "man": "A man in his thirties with a bright, chatty voice, stubbornly cheerful.",
-   "woman": "A woman in her twenties with a bright, chatty voice, stubbornly cheerful."
+   "man": "A man in his thirties with a resonant, animated voice, chatty, stubbornly cheerful.",
+   "woman": "A woman in her twenties with a resonant, excitable voice, chatty, stubbornly cheerful."
   }
  },
  "thrall: Charmer": {
@@ -3480,8 +3480,8 @@
    "In the cell at night": "It gets lonely in here. Stay and talk a while."
   },
   "voice": {
-   "man": "A man in his twenties with a smooth, warm, teasing voice, light and charming.",
-   "woman": "A woman in her twenties with a honeyed, warm, teasing voice, light and charming."
+   "man": "A man in his thirties with a velvety, resonant voice, teasing, warm and playful.",
+   "woman": "A woman in her thirties with a silky, resonant voice, teasing, warm and playful."
   }
  },
  "thrall: Schemer": {
@@ -3500,8 +3500,8 @@
    "In the cell at night": "The guard changes late tonight. Is he ill?"
   },
   "voice": {
-   "man": "A man in his forties with a smooth, probing voice, helpful and watchful.",
-   "woman": "A woman in her thirties with a smooth, probing voice, helpful and watchful."
+   "man": "A man in his forties with a rich, soft-spoken voice, helpful, probing and watchful.",
+   "woman": "A woman in her thirties with a crisp, silky voice, helpful, probing and watchful."
   }
  },
  "thrall: Enduring": {
@@ -3520,8 +3520,8 @@
    "In the cell at night": "That's one more day done."
   },
   "voice": {
-   "man": "A man in his forties with a weathered, steady, plain voice, patient.",
-   "woman": "A woman in her thirties with a low, steady, plain voice, patient."
+   "man": "A man in his forties with a textured, firm voice, plain and steady, tired but unbroken.",
+   "woman": "A woman in her forties with a husky, firm voice, plain and steady, tired but unbroken."
   }
  },
  "thrall: Protector": {
@@ -3540,8 +3540,8 @@
    "In the cell at night": "He won't run. I give you my word for him."
   },
   "voice": {
-   "man": "A man in his thirties with a low, firm, polite voice, protective and brave.",
-   "woman": "A woman in her thirties with a clear, firm, polite voice, protective and brave."
+   "man": "A man in his forties with a firm, rich voice, polite and brave, speaking up for others.",
+   "woman": "A woman in her thirties with a firm, rich voice, polite and brave, speaking up for others."
   }
  },
  "thrall: Snitch": {
@@ -3560,8 +3560,8 @@
    "In the cell at night": "He's going to run. You didn't hear it from me."
   },
   "voice": {
-   "man": "A man in his thirties with a low, quick voice, whispery and ingratiating.",
-   "woman": "A woman in her twenties with a low, quick voice, whispery and ingratiating."
+   "man": "A man in his thirties with a nasal, whispery voice, quick and sneaky.",
+   "woman": "A woman in her twenties with a nasal, whispery voice, quick and sneaky."
   }
  },
  "thrall: Resigned": {
@@ -3580,8 +3580,8 @@
    "In the cell at night": "Another day done. There'll be one tomorrow."
   },
   "voice": {
-   "man": "A man in his forties with a dry, tired voice, flat, without anger.",
-   "woman": "A woman in her thirties with a dry, tired voice, flat, without anger."
+   "man": "A man in his fifties with a monotone, soft-spoken voice, tired, past hoping.",
+   "woman": "A woman in her forties with a monotone, smoky voice, tired, past hoping."
   }
  },
  "thrall: Earnest worker": {
@@ -3600,8 +3600,8 @@
    "In the cell at night": "I thought of a better way to stack the wood."
   },
   "voice": {
-   "man": "A man in his thirties with a clear, earnest, dutiful voice, sincere.",
-   "woman": "A woman in her thirties with a clear, earnest, dutiful voice, sincere."
+   "man": "A man in his twenties with a crisp, resonant voice, dutiful, sincere and busy.",
+   "woman": "A woman in her twenties with a crisp, resonant voice, dutiful, sincere and busy."
   }
  },
  "thrall: Serene": {
@@ -3620,8 +3620,8 @@
    "In the cell at night": "I can see one star from here. It's enough."
   },
   "voice": {
-   "man": "A man in his fifties with a soft, weathered, calm, gentle voice, at peace.",
-   "woman": "A woman in her thirties with a soft, calm, gentle voice, at peace."
+   "man": "A man in his forties with an airy, mellow voice, peaceful and gentle, never bitter.",
+   "woman": "A woman in her thirties with an airy, mellow voice, peaceful and gentle, never bitter."
   }
  },
  "thrall: Dramatic": {
@@ -3640,8 +3640,8 @@
    "In the cell at night": "And then the door opened... I'll tell the rest tomorrow!"
   },
   "voice": {
-   "man": "A man in his thirties with a resonant, grand, theatrical voice, full of sighs and flourishes.",
-   "woman": "A woman in her thirties with a throaty, grand, theatrical voice, full of sighs and flourishes."
+   "man": "A man in his forties with a velvety, full-voiced sound, theatrical and full of sighs, suffering aloud.",
+   "woman": "A woman in her forties with a rich, full-voiced sound, theatrical and full of sighs, suffering aloud."
   }
  },
  "thrall: Cold": {
@@ -3660,8 +3660,8 @@
    "In the cell at night": "I don't need company."
   },
   "voice": {
-   "man": "A man in his thirties with a flat, cool voice, curt.",
-   "woman": "A woman in her thirties with a flat, cool voice, curt."
+   "man": "A man in his thirties with a monotone, smoky voice, curt and closed.",
+   "woman": "A woman in her thirties with a monotone, crisp voice, curt and closed."
   }
  },
  "thrall: Fearful": {
@@ -3680,8 +3680,8 @@
    "In the cell at night": "Who's there? Is somebody there?"
   },
   "voice": {
-   "man": "A man in his twenties with a thin, nervous voice, quick and apologetic.",
-   "woman": "A woman in her twenties with a thin, nervous voice, quick and apologetic."
+   "man": "A man in his twenties with a thin, fast-paced voice, frightened and apologetic.",
+   "woman": "A woman in her twenties with a thin, fast-paced voice, frightened and apologetic."
   }
  },
  "thrall: Resentful": {
@@ -3700,8 +3700,8 @@
    "In the cell at night": "You sleep in a bed. I think about that a lot."
   },
   "voice": {
-   "man": "A man in his thirties with a bitter, raspy voice, short.",
-   "woman": "A woman in her thirties with a bitter, husky voice, short."
+   "man": "A man in his thirties with a raspy voice and a touch of vocal fry, bitter, always holding a grudge.",
+   "woman": "A woman in her thirties with a raspy, smoky voice, bitter, always holding a grudge."
   }
  },
  "thrall: Masochistic": {
@@ -3720,8 +3720,8 @@
    "In the cell at night": "My arms ache all over. What a good day."
   },
   "voice": {
-   "man": "A man in his thirties with a slightly husky, keen, cheerful voice, a little too pleased.",
-   "woman": "A woman in her twenties with a bright, keen, cheerful voice, a little too pleased."
+   "man": "A man in his thirties with an excitable, textured voice, keen and cheerful about hard work.",
+   "woman": "A woman in her thirties with an excitable, crisp voice, keen and cheerful about hard work."
   }
  },
  "thrall: Oathbound": {
@@ -3740,8 +3740,8 @@
    "In the cell at night": "The door need not be locked. I gave my word."
   },
   "voice": {
-   "man": "A man in his forties with a deep, formal voice, dignified and brief.",
-   "woman": "A woman in her thirties with a clear, formal voice, dignified and brief."
+   "man": "A man in his fifties with a deep, firm voice, formal, proud and honest.",
+   "woman": "A woman in her thirties with a deep, firm voice, formal, proud and honest."
   }
  },
  "thrall: Repentant": {
@@ -3760,8 +3760,8 @@
    "In the cell at night": "You can leave the door open. I still owe this."
   },
   "voice": {
-   "man": "A man in his forties with a low, plain voice, humble and at peace with it.",
-   "woman": "A woman in her thirties with a low, plain voice, humble and at peace with it."
+   "man": "A man in his fifties with a smoky, soft-spoken voice, humble and plain, at peace.",
+   "woman": "A woman in her forties with a soft-spoken, smoky voice, humble and plain, at peace."
   }
  },
  "thrall: Broken will": {
@@ -3780,8 +3780,8 @@
    "In the cell at night": "D-dark..."
   },
   "voice": {
-   "man": "A man in his thirties with a faint, hollow voice, barely above a breath.",
-   "woman": "A woman in her twenties with a faint, hollow voice, barely above a breath."
+   "man": "A man in his thirties with a whispery, monotone voice, worn out, hardly able to speak.",
+   "woman": "A woman in her twenties with a whispery, monotone voice, worn out, hardly able to speak."
   }
  },
  "thrall: Perfectly trained": {
@@ -3800,8 +3800,8 @@
    "In the cell at night": "Your boots are clean, master. So are the spare ones."
   },
   "voice": {
-   "man": "A man in his forties with a crisp, formal voice, a perfect butler.",
-   "woman": "A woman in her thirties with a crisp, formal voice, a perfect head maid."
+   "man": "A man in his thirties with a crisp, velvety voice, formal, exact and proud.",
+   "woman": "A woman in her twenties with a crisp, soft-spoken voice, formal, exact and proud."
   }
  },
  "thrall: Content in slavery": {
@@ -3820,8 +3820,8 @@
    "In the cell at night": "Warm soup, dry straw. What more would I want?"
   },
   "voice": {
-   "man": "A man in his forties with a round, easy, contented voice, homely and warm.",
-   "woman": "A woman in her thirties with a mellow, easy, contented voice, homely and warm."
+   "man": "A man in his forties with a mellow, rich voice, contented and cosy, at home.",
+   "woman": "A woman in her thirties with a mellow, rich voice, contented and cosy, at home."
   }
  },
  "thrall: Longing": {
@@ -3840,8 +3840,8 @@
    "In the cell at night": "It's my boy's birthday today. I hope they baked for him."
   },
   "voice": {
-   "man": "A man in his thirties with a husky, quiet, wistful voice, far away in thought.",
-   "woman": "A woman in her twenties with a soft, quiet, wistful voice, far away in thought."
+   "man": "A man in his thirties with an airy, soft-spoken voice, wistful and homesick.",
+   "woman": "A woman in her thirties with an airy, soft-spoken voice, wistful and homesick."
   }
  },
  "thrall: Brainwashed": {
@@ -3860,8 +3860,8 @@
    "In the cell at night": "Sleep...ing. Is that...right?"
   },
   "voice": {
-   "man": "A man in his twenties with a flat, pleasant voice, slow and halting.",
-   "woman": "A woman in her twenties with a flat, pleasant voice, slow and halting."
+   "man": "A man in his thirties with a robotic, monotone voice, pleasant and empty, happy to serve.",
+   "woman": "A woman in her twenties with a robotic, monotone voice, pleasant and empty, happy to serve."
   }
  },
  "thrall: Blind loyalty": {
@@ -3880,8 +3880,8 @@
    "In the cell at night": "Somebody complained about you. I told them to stop."
   },
   "voice": {
-   "man": "A man in his twenties with a light, adoring, eager voice, breathless with faith.",
-   "woman": "A woman in her twenties with a high, adoring, eager voice, breathless with faith."
+   "man": "A man in his twenties with an excitable, airy voice, adoring and fervent.",
+   "woman": "A woman in her twenties with a ringing, animated voice, adoring and fervent."
   }
  },
  "thrall: Violent": {
@@ -3900,8 +3900,8 @@
    "In the cell at night": "Somebody's snoring. I'll make them stop."
   },
   "voice": {
-   "man": "A man in his thirties with a hoarse, growling voice, sudden.",
-   "woman": "A woman in her twenties with a raspy, growling voice, sudden."
+   "man": "A man in his thirties with a hard-hitting, raspy voice, harsh and sudden, close to a growl.",
+   "woman": "A woman in her twenties with a hard-hitting, textured voice, harsh and sudden, close to a growl."
   }
  },
  "thrall: Gagged defiant": {
@@ -3920,8 +3920,8 @@
    "In the cell at night": "Mmmmph! Mmmmmph!"
   },
   "voice": {
-   "man": "A man in his twenties with a rough, strong, stubborn voice.",
-   "woman": "A woman in her twenties with a throaty, strong, stubborn voice."
+   "man": "A man in his twenties with a raspy, full-voiced sound, angry and stubborn.",
+   "woman": "A woman in her twenties with a raspy, full-voiced sound, angry and stubborn."
   }
  },
  "thrall: Gagged obedient": {
@@ -3940,8 +3940,8 @@
    "In the cell at night": "Mmmm..."
   },
   "voice": {
-   "man": "A man in his twenties with a soft, mild voice.",
-   "woman": "A woman in her twenties with a soft, mild voice."
+   "man": "A man in his twenties with a mellow, soft-spoken voice, gentle and agreeable.",
+   "woman": "A woman in her twenties with a mellow, soft-spoken voice, gentle and agreeable."
   }
  },
  "thrall: Seasoned": {
@@ -3960,8 +3960,8 @@
    "In the cell at night": "I tell the new ones: take the corner, it's dry."
   },
   "voice": {
-   "man": "A man in his fifties with a slow, gravelly voice, practical and wise.",
-   "woman": "A woman in her forties with a slow, husky voice, practical and wise."
+   "man": "A man in his fifties with a textured, mellow voice, practical, patient and easygoing.",
+   "woman": "A woman in her forties with a textured, mellow voice, practical, patient and easygoing."
   }
  }
 }
