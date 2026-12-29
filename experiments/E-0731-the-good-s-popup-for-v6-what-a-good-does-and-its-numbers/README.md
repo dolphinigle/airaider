@@ -29,6 +29,8 @@ Round 1: https://claude.ai/artifact/EXhuc9FJegHpeyQ9E2k7Fj (`python3 mock/pack.p
 
 Round 2 (point 3655): one popup. The flavor text under the name; "This week" adds up in one column (made, each use, the sum); "What it does" lists every use v5 has by kind, the locked ones with the tier they open at; a switch on each open use changes the sum. The words of all 121 goods are in `docs/design/goods.txt` (one writer, one pass; a fresh reader named 20 faults, all mended); `mock/doc.py` writes `docs/design/goods.md` from them, and the page shows them at `#words`. All 121 popups fit (tallest 918 of 1,080). The three layouts of round 1 are in git (`git log -- mock/play`).
 
+Round 3 (point 3658): information only. No switches, no Buy button; what is not bought yet is a grey dashed card, what the company has a cream one. In the example Firewood and Lye are not bought.
+
 ## Verdict
 
 Open.
