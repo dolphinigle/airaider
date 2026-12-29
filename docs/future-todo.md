@@ -912,7 +912,7 @@ The quest's flavor (its card hook, the run call's intro and room lines, the stoc
 
 ## FT-102 — Quest flavor text of its own for a quest from a conflict
 
-**Status:** open · **Reported:** 2026-12-14
+**Status:** done for v6: a war's quests have their own 1,440 texts (E-0683, the enemy is the other faction's people); trade and cold wars and alliances need none (points 2598, 3764) · **Reported:** 2026-12-14
 
 The designer, verbatim: "add todo: quest flavor text should also be different if the quest originates from a conflict".
 
@@ -1500,9 +1500,10 @@ The designer, verbatim: "also add todo: for every apri of archetype we want a na
 
 ## FT-174 — v6: what a faction's envoy says at the quest's start, and the merc's answer
 
-**Status:** the envoys' personalities, 36 lines and the reply bubble accepted (point 3712); the 8,505 merc replies written and accepted (point 3722); next, the envoys' own 6,300 lines; v6 content (v6-todo.md B24) · **Reported:** 2026-12-29 (D-1103 point 3696)
+**Status:** the envoys' personalities, 36 lines and the reply bubble accepted (point 3712); the 8,505 merc replies written and accepted (point 3722); the envoys' own 6,300 lines written and accepted (points 3759, 3761); left: to build it in v6 (v6-todo.md C11) · **Reported:** 2026-12-29 (D-1103 point 3696)
 
 The designer, verbatim: "add todo after this: the envoy dialogue at quest start should be different than quest text. its the envoy DIRECTLY speaking, so shorter". "the ultimate goal is, for every quest text, we have the corresponding "opening dialogue". it should be short and like a normal quest dialgoue thing. for example, "The undead are weak to fire" etc." (point 3701) "when talking it should be the envoy personality showing" (point 3702) "the texts should reflect that the company is taking up on their offer, as context. in game, the merc will reply too, if ai is on ai will also write both the envoy and the reply dialogue. with no ai, the merc should have a dialogue for replying to them, e.g., several options per combination of (archetype, gender, faction) maybe?" (point 3704) "ahve one writer writes MOST of it instead of one per writer, to make them varied" (point 3712)
 
 - **The rules, the accepted lines, how many and how to write them:** [E-0725 README](../experiments/E-0725-faction-envoys-and-leaders-for-v6-who-they-are-then-their-pi/README.md) step 4. **The personalities:** [factions.artifact.html](design/factions.artifact.html). **The scene:** [concept-art.md](design/concept-art.md), "The envoy speaks".
-- **To build in v6:** the envoy speaks, then a merc of the squad answers, before the first stop. AI on: one call writes both, from the quest's text, the envoy's personality and the merc's archetype entry.
+- **The lines:** the envoys' in E-0725 `openings.jsonl` (by place, in the order of its quest texts), the mercs' in E-0684 `final/`.
+- **To build in v6:** the envoy speaks, then a merc of the squad answers, before the first stop. A quest of ordinary people has no envoy and no such scene (point 3761). AI on: one call writes both, from the quest's text, the envoy's personality and the merc's archetype entry.

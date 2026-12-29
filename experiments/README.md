@@ -614,4 +614,6 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0735](E-0735-newspaper-adverts-for-v6-the-first-ten/) | Newspaper adverts for v6, the first ten | lab | done | Tiny, few strong lines, drawn nine to a sheet; an advert stands free, a small news fills its frame; Old Standard Bold; 21 adverts and 9 news accepted (point 3734) | 2026-12-29 |
 | [E-0736](E-0736-the-achievement-page-for-v6-the-106-epithets-one-creation-po/) | The Achievement page for v6: the 106 epithets, one creation point each | lab | done | The painted Achievement page is accepted, and the 84 rules v6 changes are approved and stand in docs/design/v6-rules.md | 2026-12-29 |
 | [E-0737](E-0737-the-sprite-pass-every-v6-sprite-sheet-cut-out-measured-and-i/) | "The sprite pass: every v6 sprite sheet cut out, measured and its picture pairs lined up" | lab | running |  | 2026-12-29 |
+| [E-0738](E-0738-the-sprite-question-second-version-left-and-right-waist-hidd/) | "The sprite question, second version: left and right, waist, hidden points, work contact, throw and spell starts, others, eyes" | lab | running |  | 2026-12-29 |
+| [E-0739](E-0739-the-open-rooms-of-the-fort-in-other-seasons/) | The open rooms of the fort in other seasons | lab | running |  | 2026-12-29 |
 <!-- index:end -->

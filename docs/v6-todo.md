@@ -29,18 +29,15 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | B6 | **The newspaper's large picture for a week with no events** (21 adverts and 9 small news are done, pt 3734; more when needed) | a few | to do: only the one on the accepted page exists (FT-147) |
 | B7 | **Decorations for the fort,** in the fort's own style | 48 or more | to do (FT-145) |
 | B25 | **A second picture for every event,** so a man and a woman lead in turn; after it one with men only | 6,081, then about 5,000 | the first in work, the second paused (pt 3693, [E-0553](../experiments/E-0553-the-event-list-from-scratch-4-000-events-dealt-by-place-tone/README.md)) |
-| B26 | **The open rooms in other seasons. Next, right after the newspaper (B6):** 14 rooms in all four seasons, 34 with a winter picture beside the usual one, the Port's among them; which is which: [place-art.md](design/place-art.md), "Seasons" | 76 new (*Claude's list*) | to do by the concept-art session, folder 5; one room first (pts 3755, 3756; before them pts 2253, 2258, 3724) |
+| B26 | **The open rooms in other seasons:** 12 rooms in all four, 49 with a winter picture beside the usual one; which is which: [place-art.md](design/place-art.md), "Seasons" | 85 new (*Claude's list*), 8 drawn | the concept-art session, folder 5: a pilot of four rooms waits for the designer's look, then the full table, then the rest (pts 3755, 3756, 3760; [E-0739](../experiments/E-0739-the-open-rooms-of-the-fort-in-other-seasons/README.md)) |
 
 ### Texts
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B16 | **Quest texts for a trade war, a cold war and an alliance** | 5 a pair of factions and kind: 720 without the alliance; whether a war needs more than its general ones is to settle | to do (FT-102, pts 2579, 2580) |
 | B17 | **What a merc says at each curio** | every curio, by personality | parked: one line a personality serves for now (point 2881, E-0689) |
 | B22 | **Background stories for the game without AI:** a unit's bio, written beforehand | a huge number, to settle | to do (FT-172) |
 | B23 | **A name for every pair of archetypes,** for the game without AI ("Stoic himbo") | up to 13,490 | to do (FT-173) |
-| B24 | **What a faction's envoy says at the quest's start:** he speaks to the squad himself, so shorter than the quest's text | 6,300, one a quest text | The 8,505 replies are done (pt 3722); 36 envoy lines accepted, next the other 6,264 (E-0725 step 4, FT-174). Open: how the 1,440 quests of ordinary people start, who have no envoy |
-| B29 | **Five quest texts** still name the old leaf letter and fang token | 5 | to do (pt 3600, E-0725) |
 
 ### Sounds
 
@@ -79,7 +76,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C9 | **Every rule that changes from v5** (approved, pt 3748): 84 lines, each with its source | the core document: [v6-rules.md](design/v6-rules.md) |
 | C25 | **The balance once more,** for all of C9 | after v5's balance; [balance.md](design/balance.md) |
 | C10 | **Words and numbers:** rounded numbers on the screen, exact ones in the details, whole ones inside (pt 3744), "treasure chest" for lootbox, ordinary words on the screen for fan slang such as "bara", every building's description right | FT-052, FT-076, FT-081, FT-079, E-0730 `notes.md` |
-| C11 | **Quests:** a faster and smarter success chance, "Skip battle" beside "Skip quest", one music a quest, firearms and other shots | FT-157, FT-169, FT-111, FT-083 |
+| C11 | **Quests:** a faster and smarter success chance, "Skip battle" beside "Skip quest", one music a quest, firearms and other shots, the envoy's opening scene | FT-157, FT-169, FT-111, FT-083, FT-174 |
 | C12 | **Polish:** things move as they would by hand (the paper unfurls), building is animated, a build shows at once | FT-170, FT-057, FT-069 |
 | C26 | **Sound in the fort and at the openings:** louder the nearer the camera, the week's weather heard, the reveal's sounds by star | all made, never heard in play; [sound.md](design/sound.md), FT-066, FT-085, FT-106 |
 | C27 | **Settings of our own:** men or women can be switched off in the game's pictures, credits for music and fonts | FT-034 (it also wants two versions of every curio), FT-129 |

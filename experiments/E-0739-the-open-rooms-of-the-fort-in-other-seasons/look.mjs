@@ -1,0 +1,6 @@
+// node look.mjs OUT SHOTS: errors, missing files, overflow at 1400 and 390, the season switch
+import { createRequire } from 'module'; const { chromium } = createRequire('/mnt/work/airaider/1/v5/package.json')('playwright')
+const [, , out, shots] = process.argv, b = await chromium.launch({ args: ['--allow-file-access-from-files'], executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' })
+for (const w of [1400, 390]) { const p = await b.newPage({ viewport: { width: w, height: 850 } }); p.setDefaultTimeout(5000); p.on('pageerror', e => console.log('ERROR', e.message)); p.on('requestfailed', r => console.log('MISSING', r.url())); await p.goto('file://' + out + '/index.html'); await p.waitForTimeout(500)
+  console.log(w, 'overflow', await p.evaluate(() => document.documentElement.scrollWidth - innerWidth), 'pictures', await p.evaluate(() => [...document.images].filter(i => i.naturalWidth).length)); await p.click('.g button'); await p.click('dialog [data-x=winter]'); await p.waitForTimeout(200); console.log(await p.getAttribute('dialog img', 'src'), await p.evaluate(() => { const r = document.querySelector('dialog').getBoundingClientRect(); return [r.top, innerHeight - r.bottom].map(Math.round) })); await p.screenshot({ path: `${shots}/seasons-${w}.png` }) }
+await b.close()
