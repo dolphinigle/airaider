@@ -1533,5 +1533,5 @@ The designer, 2026-12-29 (D-1103 point 3812): "(add todo to add this voice gener
 
 ## FT-178: Envoys speak when their faction page opens (the designer, 2026-12-30)
 
-- **The designer:** "add todo: envoys should have 5-6 lines too randomly chosen when you open their faction page".
-- *Claude's reading:* written lines, one shown at random each time the page opens, in the envoy's bubble of the accepted Embassy screen (E-0753, D-1103 point 3878). To settle: 5 to 6 lines for each faction's envoys, him and her (18 sets, about 108 lines), or for each of the 72 envoys (about 430). Their voices are B39. In the core list: [v6-todo.md](v6-todo.md) B41.
+- **The designer:** "add todo: envoys should have 5-6 lines too randomly chosen when you open their faction page"; then: "actually 10 lines: 5 when under 10, 5 when 10 or over".
+- *Claude's reading:* "10" is the faction's favour: five cool lines below 10, five warm ones from 10 on. Written lines, one of the five shown at random each time the page opens, in the envoy's bubble of the accepted Embassy screen (E-0753, D-1103 point 3878). To settle: ten lines for each faction's envoys, him and her (18 sets, 180 lines), or for each of the 72 envoys (720). Their voices are B39. In the core list: [v6-todo.md](v6-todo.md) B41.
