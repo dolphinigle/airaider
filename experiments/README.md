@@ -616,4 +616,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0737](E-0737-the-sprite-pass-every-v6-sprite-sheet-cut-out-measured-and-i/) | "The sprite pass: every v6 sprite sheet cut out, measured and its picture pairs lined up" | lab | running |  | 2026-12-29 |
 | [E-0738](E-0738-the-sprite-question-second-version-left-and-right-waist-hidd/) | "The sprite question, second version: left and right, waist, hidden points, work contact, throw and spell starts, others, eyes" | lab | running |  | 2026-12-29 |
 | [E-0739](E-0739-the-open-rooms-of-the-fort-in-other-seasons/) | The open rooms of the fort in other seasons | lab | running |  | 2026-12-29 |
+| [E-0740](E-0740-fort-decorations-for-v6-the-art-style-then-one-for-every-goa/) | "Fort decorations for v6: the art style, then one for every goal and achievement" | lab | running |  | 2026-12-29 |
 <!-- index:end -->
