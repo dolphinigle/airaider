@@ -1,0 +1,667 @@
+[
+ {
+  "id": "country-soul--woman",
+  "voice": "sage",
+  "direction": "a country soul adult woman, the farmhand far from home: a strong Southern accent, warm, sunny and sensible, homely good cheer in every word, fond of folks and nobody's fool",
+  "style": [
+   "southern"
+  ],
+  "job": [
+   "Can do.",
+   "Sleeves up!"
+  ],
+  "quest": [
+   "Reckon so.",
+   "I'll write home."
+  ],
+  "thanks": [
+   "Oh, my!",
+   "How neighbourly!"
+  ],
+  "sounds": {
+   "base": "Mm-hm?",
+   "happy": "Hee-hee.",
+   "angry": "Humph!",
+   "surprised": "Oh-ho!",
+   "hurt": "Ouch!",
+   "attack": "Hee-yup!"
+  },
+  "cues": [
+   "cheerful and practical, a nod on 'CAN'",
+   "sunny and willing, up on 'SLEEVES'",
+   "easy and sensible, a nod on 'RECKON'",
+   "sunny, already thinking what to tell them, warm on 'WRITE'",
+   "a delighted lift on 'oh', a hand to the heart",
+   "sincere and fond, a wide smile on 'NEIGHBOURLY'",
+   "two friendly hums with the lips closed, the second rising; over the garden gate",
+   "two merry little laughs through a wide smile",
+   "a huff through the nose, hands on hips; she has seen worse mules",
+   "two open notes hopping up; pleasantly amazed",
+   "a clipped open cry, then done with it; no nonsense",
+   "a sung working call on two notes, the second pushed hard"
+  ]
+ },
+ {
+  "id": "beast-friend--woman",
+  "voice": "sage",
+  "direction": "a beast friend adult woman, the one with an animal always at her heels: sweet, tender and happy, cooing to her dog first and to people second, melting at anything with paws",
+  "style": [
+   "sweet"
+  ],
+  "job": [
+   "Puppies allowed?",
+   "Okay! Come, girl!"
+  ],
+  "quest": [
+   "Ooh, foxes?",
+   "Walkies!"
+  ],
+  "thanks": [
+   "Aww! Thanks!",
+   "Puppy approves!"
+  ],
+  "sounds": {
+   "base": "Hm-mm?",
+   "happy": "Eheehee!",
+   "angry": "Rrrf!",
+   "surprised": "Ohh!",
+   "hurt": "Ow! Aww.",
+   "attack": "Hiyup!"
+  },
+  "cues": [
+   "sweet and hopeful, rising on 'ALLOWED'",
+   "a happy okay to you, then calling her dog along",
+   "excited wonder, rising on 'FOXES'",
+   "singing it to the dog on two happy notes",
+   "melting on 'aww', then tender and sincere",
+   "proud and delighted, as if giving the highest praise",
+   "a coaxing hum with the lips closed, dipping then rising; come closer",
+   "a ticklish giggle running upward, mouth open; licked on the nose",
+   "a small rolled growl ending in a puff; a protective little bark",
+   "a long open 'oh' melting downward; something adorable",
+   "a sharp open yelp, then a forgiving coo",
+   "a light rider's call to a horse, hopping up at the end"
+  ]
+ },
+ {
+  "id": "reformed-villain--woman",
+  "voice": "marin",
+  "direction": "a reformed villain adult woman with an elegant British accent: a rich, wicked voice now earnestly practising goodness, cheerful and eager, tripping over kind words like a new language, proud when they work",
+  "style": [
+   "uk"
+  ],
+  "job": [
+   "Cheating allowed?",
+   "I'm behaving!"
+  ],
+  "quest": [
+   "No looting. Promise!",
+   "Good deeds!"
+  ],
+  "thanks": [
+   "Not stolen?",
+   "How... nice!"
+  ],
+  "sounds": {
+   "base": "Hmmm?",
+   "happy": "Muha... hehe!",
+   "angry": "Tch-ahem!",
+   "surprised": "Ooh-hoo?",
+   "hurt": "Agh! Hmph.",
+   "attack": "Hyah-ha!"
+  },
+  "cues": [
+   "honestly asking for the rules, innocent on 'ALLOWED'",
+   "eager and proud, stressing 'BEHAVING' like a vow",
+   "reciting the rule from memory, then beaming on 'promise'",
+   "relishing 'DEEDS' the way she once relished mischief",
+   "amazed at the difference, rising on 'STOLEN'",
+   "searching for the kind word, then triumphant to have found it",
+   "a slinky hum with the lips closed, curling up, then friendly",
+   "a wicked laugh starting grandly, swapped for a sweet giggle",
+   "an angry click of the tongue, hidden under a polite cough",
+   "two open notes sliding up with wicked interest",
+   "an outraged open cry, then a dignified puff through the nose",
+   "a grand shove of breath ending in one gleeful laugh"
+  ]
+ },
+ {
+  "id": "chatterbox--woman",
+  "voice": "coral",
+  "direction": "a chatterbox adult woman, the lovable gossip who never stops: lively and warm, words bubbling over each other with no gap, always halfway into the next thing she must tell you",
+  "style": [],
+  "job": [
+   "Lovely! Also...",
+   "Guess what?"
+  ],
+  "quest": [
+   "Wonderful! So...",
+   "We'll chat!"
+  ],
+  "thanks": [
+   "Everyone! Look!",
+   "Thanks! And, and..."
+  ],
+  "sounds": {
+   "base": "Mm! Mm-hm?",
+   "happy": "Hahaha-hee!",
+   "angry": "Uh-uh-uh!",
+   "surprised": "Ooh-ooh!",
+   "hurt": "Ow! Ooh! Ow!",
+   "attack": "Hya-hya!"
+  },
+  "cues": [
+   "pleased, then hooking you on 'ALSO', much more to come",
+   "bursting with news, rising on 'WHAT'",
+   "settling in happily, launching a story on 'SO'",
+   "thrilled, as if that were the whole point, stressing 'CHAT'",
+   "excited, calling the whole room over, rising on 'LOOK'",
+   "gushing, tripping over the next thought on 'AND'",
+   "a hum, then two more hopping up, lips closed; dying to begin",
+   "an open laugh that spills over into a high giggle",
+   "three short scolding notes in the throat; wait, she is not finished",
+   "two rising 'ooh's through round lips; juicy news",
+   "three little cries, each on a new note; a whole story of pain",
+   "two lively shouts of effort, one tumbling after the other"
+  ]
+ },
+ {
+  "id": "hothead--woman",
+  "voice": "sage",
+  "direction": "a hothead adult woman, a small firecracker of a temper: touchy and fiery, exploding over nothing on a single word, then instantly sunny and normal again, puzzled why everyone stares",
+  "style": [],
+  "job": [
+   "I'm GOING!",
+   "I'm CALM!"
+  ],
+  "quest": [
+   "WHAT?! ...Okay.",
+   "Who laughed?!"
+  ],
+  "thanks": [
+   "What?! ...Aww.",
+   "I'm SMILING!"
+  ],
+  "sounds": {
+   "base": "Hah?",
+   "happy": "Hmph! Hehe.",
+   "angry": "GYAAH!",
+   "surprised": "HUH?!",
+   "hurt": "YOWCH!",
+   "attack": "TYAAH!"
+  },
+  "cues": [
+   "a fiery shout on 'GOING', though nobody rushed her",
+   "insulted, exploding on 'CALM', clearly not calm",
+   "outraged on 'WHAT', then perfectly cheerful on 'okay'",
+   "whirling round, accusing everyone, up on 'LAUGHED'",
+   "ready to be insulted, then melting completely on 'aww'",
+   "shouted through gritted teeth, truly happy, stressing 'SMILING'",
+   "a touchy open breath tipping up; and what do you want?",
+   "a cross puff through the nose, then a sunny giggle",
+   "a frustrated open shriek of temper going up like a firework",
+   "an indignant open bark, the pitch leaping up",
+   "a loud cross yell, furious at whatever she bumped into",
+   "a fierce shout from the belly, exploding on the first sound"
+  ]
+ },
+ {
+  "id": "envious-one--woman",
+  "voice": "coral",
+  "direction": "an envious adult woman, always eyeing what somebody else has: a sugar-sweet voice with a sting at the end, polite smile, tiny wounded sighs, every compliment turning sour before it ends",
+  "style": [
+   "sweet"
+  ],
+  "job": [
+   "Lucky them.",
+   "Others resting?"
+  ],
+  "quest": [
+   "Last pick?",
+   "Me? Now?"
+  ],
+  "thanks": [
+   "Everyone got one?",
+   "Just this?"
+  ],
+  "sounds": {
+   "base": "Mm-hmm?",
+   "happy": "Hm-hm. Hah.",
+   "angry": "Nnnh!",
+   "surprised": "Oh! Hm.",
+   "hurt": "Aah! Hmph!",
+   "attack": "Hyah! Hm."
+  },
+  "cues": [
+   "sugar on 'lucky', a sour little drop on 'THEM'",
+   "sweetly pointed, an accusing lift on 'RESTING'",
+   "a wounded question with a poisonously sweet smile",
+   "pretending surprise, a sting on 'NOW'",
+   "sweet and suspicious, a hurt lift on 'EVERYONE'",
+   "hopeful at first, sinking into polite disappointment",
+   "two sweet hums with the lips closed, prying; whose is that?",
+   "two polite hums of laughter, then one dry, sour breath",
+   "a whine squeezed through a clenched smile; so unfair",
+   "a delighted open 'oh', then a sour closed-lip hum",
+   "an open cry looking for sympathy, then a huff when none comes",
+   "a spiteful open shout, then a satisfied little hum"
+  ]
+ },
+ {
+  "id": "soft-hearted-sellsword--woman",
+  "voice": "coral",
+  "direction": "a soft-hearted sellsword adult woman with a strong Scottish accent and a raspy voice: brisk and tough about her fee, then crumbling into kindness in the same breath, prickly when thanked",
+  "style": [
+   "scottish",
+   "raspy"
+  ],
+  "job": [
+   "Double pay! ...Nah.",
+   "Money's money."
+  ],
+  "quest": [
+   "I charge! ...Usually.",
+   "Ach. Fine."
+  ],
+  "thanks": [
+   "Stop smiling!",
+   "Not touched!"
+  ],
+  "sounds": {
+   "base": "Hrm-hm?",
+   "happy": "Hah! Ahem.",
+   "angry": "Ach!",
+   "surprised": "Oh? Hrm.",
+   "hurt": "Agh. Pah!",
+   "attack": "Hyahh!"
+  },
+  "cues": [
+   "a tough demand on 'DOUBLE', then waving it away kindly",
+   "brisk and firm, a wobble of doubt at the end",
+   "businesslike on 'CHARGE', then sheepish on 'usually'",
+   "a stern groan, then her heart gives in on 'fine'",
+   "cross and flustered, caught being pleased",
+   "gruff denial with a catch in the voice on 'TOUCHED'",
+   "a brisk rough hum tipping up; what is the job?",
+   "one warm rough laugh, then clearing her throat to look tough",
+   "a rough open 'ach' from the back of the throat; annoyed",
+   "a warm open 'oh', then a stern little grumble to cover it",
+   "a rough open grunt, then blowing it off through the lips",
+   "a seasoned, raspy shove of breath from the belly"
+  ]
+ },
+ {
+  "id": "outsider--woman",
+  "voice": "coral",
+  "direction": "an outsider adult woman from a very far land: a strong Russian accent, courteous and serious, stepping carefully through a foreign language, delighted when a phrase works, curious about every custom",
+  "style": [
+   "russian"
+  ],
+  "job": [
+   "Is agreed.",
+   "Strongly, yes!"
+  ],
+  "quest": [
+   "I go!",
+   "I have excitement!"
+  ],
+  "thanks": [
+   "Big joy!",
+   "We hug now?"
+  ],
+  "sounds": {
+   "base": "Hm-hm.",
+   "happy": "Ha! Ha! Ha!",
+   "angry": "Pff!",
+   "surprised": "Oh-oh?",
+   "hurt": "Ai!",
+   "attack": "Hey-hah!"
+  },
+  "cues": [
+   "courteous and exact, a solemn nod on 'AGREED'",
+   "an earnest vow, fist to the chest on 'STRONGLY'",
+   "firm and willing, proud of the short sentence",
+   "announced seriously, then glowing on 'EXCITEMENT'",
+   "solemn announcement, real warmth breaking through on 'JOY'",
+   "serious polite question about the custom, rising on 'NOW'",
+   "two careful hums with the lips closed, level; taking notes on you",
+   "three separate open laughs, each placed with care; learning the custom",
+   "a proud puff from the lips; this is not done at home",
+   "two open notes, low then high; a curious new custom",
+   "a high open cry, short; honest, with no shame",
+   "a two-part working shout from far away, strong on the second"
+  ]
+ },
+ {
+  "id": "empty-one--woman",
+  "voice": "sage",
+  "direction": "an eerie, empty adult woman who feels nothing: a pleasant, perfectly even, deadpan voice, polite as a hostess, wearing each feeling like a borrowed dress, slightly wrong, never menacing",
+  "style": [
+   "deadpan"
+  ],
+  "job": [
+   "Okay. Nodding.",
+   "Should I sigh?"
+  ],
+  "quest": [
+   "Yay. Convincing?",
+   "I'm cheering."
+  ],
+  "thanks": [
+   "Happy. Probably.",
+   "A feeling! ...No."
+  ],
+  "sounds": {
+   "base": "Mm.",
+   "happy": "Heh. Heh.",
+   "angry": "Hmph.",
+   "surprised": "Ah.",
+   "hurt": "Ouch.",
+   "attack": "Hup."
+  },
+  "cues": [
+   "agreeable and flat, describing the nod instead of doing it",
+   "polite, honestly asking which feeling is right",
+   "a flat 'yay' on one note, then checking politely",
+   "one level note, a pleasant report, no cheer in it",
+   "a pleasant report, slightly uncertain on 'PROBABLY'",
+   "mild interest on 'FEELING', then a flat, untroubled 'no'",
+   "one flat hum with the lips closed, a little too long; staring",
+   "two identical puffs of laughter, a pause between, no smile",
+   "a huff copied neatly from somebody else, no feeling in it",
+   "a level open 'ah', no jump in pitch; surprise as a formality",
+   "the sound spoken evenly, one note, as if reading it",
+   "a tidy little puff of breath, the lips popping, no strain"
+  ]
+ },
+ {
+  "id": "ancient-one--woman",
+  "voice": "coral",
+  "direction": "an ancient one, an adult woman who has lived for centuries: a deep, warm voice with a gentle British accent, dreamy and affectionate, losing track of decades, finding everyone here dear and brief",
+  "style": [
+   "uk",
+   "deep-warm"
+  ],
+  "job": [
+   "Already, dear?",
+   "This decade? Fine."
+  ],
+  "quest": [
+   "Which century?",
+   "Out again?"
+  ],
+  "thanks": [
+   "Your grandmother's smile!",
+   "Sweet people."
+  ],
+  "sounds": {
+   "base": "Mmm?",
+   "happy": "Hoo-hoo.",
+   "angry": "Tsk-tsk.",
+   "surprised": "Oh, oh?",
+   "hurt": "Ahh. Hm.",
+   "attack": "Haaa!"
+  },
+  "cues": [
+   "amused surprise, fond on 'DEAR'",
+   "perfectly serious about 'DECADE', then graciously agreeing",
+   "dreamy and honestly unsure, rising on 'CENTURY'",
+   "fond and teasing, as if she only just got back",
+   "sudden delighted recognition, tender on 'SMILE'",
+   "affectionate, a touch wistful on 'PEOPLE'",
+   "a warm hum with the lips closed, waking from a memory",
+   "two round, warm laughs through round lips; tenderly amused",
+   "two gentle clicks of the tongue; she has scolded kings",
+   "two warm open notes, the second higher; now that is new",
+   "a mild open breath, then a thoughtful hum; it will pass",
+   "one smooth, full breath sweeping out; done ten thousand times"
+  ]
+ },
+ {
+  "id": "crybaby--woman",
+  "voice": "sage",
+  "direction": "a crybaby adult woman, tears for everything and mostly happy ones: a wobbling, hiccuping voice, brave beginnings that break into a big comic wail, then a sniffle and straight on again",
+  "style": [],
+  "job": [
+   "Waaah! Okay!",
+   "I-I'll try!"
+  ],
+  "quest": [
+   "Not goodbye!",
+   "Chosen! Uwaaah!"
+  ],
+  "thanks": [
+   "For me?! Waaah!",
+   "Happy tears!"
+  ],
+  "sounds": {
+   "base": "Hng... hm?",
+   "happy": "Hehe... hic!",
+   "angry": "Mmmuu!",
+   "surprised": "Wah-ah?!",
+   "hurt": "Ow! Waaah!",
+   "attack": "Eiyaaah!"
+  },
+  "cues": [
+   "a comic wail first, then a brave, sniffly okay",
+   "a sobbing stammer, then determined through the tears",
+   "pleading and wobbly, breaking on 'GOODBYE'",
+   "a proud squeak on 'CHOSEN', then dissolving into happy tears",
+   "overwhelmed, a trembling question that bursts into a wail",
+   "laughing and crying together, insisting on 'HAPPY'",
+   "a sniffly catch in the nose, then a wobbly rising hum",
+   "a watery giggle broken by one hiccup",
+   "a long pouting hum through pushed-out closed lips, trembling",
+   "two trembling open notes jumping up; about to cry already",
+   "a sharp yelp, a gulp, then an open comic wail",
+   "a wobbling battle cry, tearful and determined, rising high"
+  ]
+ },
+ {
+  "id": "bard--woman",
+  "voice": "marin",
+  "direction": "a bard adult woman, the witty songstress: playful, melodic and quick-witted, half singing half teasing, turning each moment into a line of her ballad, thrilled by a good story",
+  "style": [],
+  "job": [
+   "Ooh, lyrics!",
+   "Tra-la! Sure!"
+  ],
+  "quest": [
+   "Song time!",
+   "Quest, best, rest!"
+  ],
+  "thanks": [
+   "Worth singing!",
+   "Encore!"
+  ],
+  "sounds": {
+   "base": "La-la?",
+   "happy": "Tra-la-la!",
+   "angry": "Blegh!",
+   "surprised": "Ohoho?",
+   "hurt": "Ah! La-ah!",
+   "attack": "Hey-hey!"
+  },
+  "cues": [
+   "a spark of inspiration, singing up on 'LYRICS'",
+   "two sung notes, then a merry, easy yes",
+   "announcing it to an audience, a flourish on 'SONG'",
+   "tapping out the rhymes musically, pleased with each one",
+   "inspired and touched, a sung lift on 'SINGING'",
+   "playful and delighted, calling it out like an audience",
+   "two sung notes with a light tongue, the second rising; listening",
+   "three merry sung notes skipping upward, a smile throughout",
+   "a comic open sound of disgust, tongue out; what a dreadful tune",
+   "an open laugh curling up into a question; tell her everything",
+   "an open cry, turned at once into a proud sung note, theatrical",
+   "two rhythmic shouts of effort, as if beating time"
+  ]
+ },
+ {
+  "id": "berserker--woman",
+  "voice": "marin",
+  "direction": "a berserker adult woman, a tightly wound woman holding a storm inside: a tense raspy voice, short words pressed through a tight jaw, forcing herself calm, shy and kind beneath it",
+  "style": [
+   "raspy"
+  ],
+  "job": [
+   "Busy hands. Good.",
+   "Yes. Breathing."
+  ],
+  "quest": [
+   "I'll try. Promise.",
+   "Holding steady."
+  ],
+  "thanks": [
+   "That's... kind.",
+   "Not scared?"
+  ],
+  "sounds": {
+   "base": "Hrr?",
+   "happy": "Hff... heh.",
+   "angry": "Hrrrgh!",
+   "surprised": "Hrh?!",
+   "hurt": "Grrah!",
+   "attack": "HRAAAH!"
+  },
+  "cues": [
+   "tense, then relieved, breathing out on 'GOOD'",
+   "short and honest, reminding herself on 'BREATHING'",
+   "strained on 'try', then earnest and sincere",
+   "an effort of will, jaw tight, reassuring on 'STEADY'",
+   "a stiff pause of surprise, then a shy, rough warmth",
+   "honest wonder, wary and touched on 'SCARED'",
+   "a low rolled hum behind the teeth, rising; braced and wary",
+   "a shaky breath let out through the teeth, then a small relieved laugh",
+   "a rolled growl building in the throat, jaw locked; fighting it down",
+   "a rough breath pulled in, spinning round, teeth bared",
+   "a growl that breaks open, more furious than pained",
+   "a wild open roar from deep in the belly; the storm is out"
+  ]
+ },
+ {
+  "id": "bimbo--woman",
+  "voice": "coral",
+  "direction": "a bimbo adult woman, the gorgeous sweet airhead who adores everything: bubbly, giggly and generous, squealing over pretty things, cheerfully puzzled by anything serious, warm to absolutely everybody",
+  "style": [
+   "giggly",
+   "sweet"
+  ],
+  "job": [
+   "Okay, honey!",
+   "Ooh, how?"
+  ],
+  "quest": [
+   "Outfit time!",
+   "Shopping?!"
+  ],
+  "thanks": [
+   "Eee! Pretty!",
+   "Honey, you shouldn't!"
+  ],
+  "sounds": {
+   "base": "Eeh-hm?",
+   "happy": "Teeheehee!",
+   "angry": "Mmph!",
+   "surprised": "Eeee!",
+   "hurt": "Owie!",
+   "attack": "Hii-yah!"
+  },
+  "cues": [
+   "a bubbly, giggly yes, sweet on 'HONEY'",
+   "delighted and completely lost, rising on 'HOW'",
+   "an excited squeal on 'OUTFIT'",
+   "sweet and hopeful, squeaking up at the end",
+   "a tiny happy squeal, then melting on 'PRETTY'",
+   "touched and giggly, fanning herself on 'SHOULDN'T'",
+   "a sunny little squeak sliding into a curious closed-lip hum",
+   "a bubbly giggle in three puffs, a hand before the mouth",
+   "a cute pout, breath puffed behind closed lips; cannot stay cross",
+   "a happy high squeal through a wide smile; something sparkles",
+   "a pouting open yelp, sliding down; more offended than hurt",
+   "a cheery squeak swinging up into a shout, eyes shut"
+  ]
+ },
+ {
+  "id": "nice-guy--woman",
+  "voice": "marin",
+  "direction": "a nice girl adult woman, everyone's favourite neighbour: friendly, warm and ready to help before anyone asks, an easy smile in the voice, making every favour sound like nothing at all",
+  "style": [],
+  "job": [
+   "Glad to help!",
+   "Let me!"
+  ],
+  "quest": [
+   "Count me in!",
+   "Coming!"
+  ],
+  "thanks": [
+   "You didn't!",
+   "So thoughtful!"
+  ],
+  "sounds": {
+   "base": "Mm-hm!",
+   "happy": "Ahaha.",
+   "angry": "Hmm...",
+   "surprised": "Oh, ah!",
+   "hurt": "Ooh. Ow.",
+   "attack": "Hup-la!"
+  },
+  "cues": [
+   "friendly and sincere, a smile on 'GLAD'",
+   "warm and willing, already reaching for it",
+   "cheerful and ready, stressing 'IN'",
+   "warm and willing, a cheerful two-note call",
+   "happily astonished, warm on 'DIDN'T'",
+   "truly touched, glowing on 'THOUGHTFUL'",
+   "two friendly hums with the lips closed, the second higher; all attention",
+   "an easy open laugh in three warm puffs",
+   "a troubled hum through closed lips, sinking; kind even when cross",
+   "two open notes, startled then pleased",
+   "a rounded wince, then a small apologetic 'ow'",
+   "a cheerful two-step push of breath, like lifting your bags"
+  ]
+ },
+ {
+  "id": "cool-guy--woman",
+  "voice": "marin",
+  "direction": "a cool girl adult woman: a strong Australian accent, effortless, relaxed and dry, a shrug in every word, never impressed, never trying, half a smile she does not explain",
+  "style": [
+   "australian"
+  ],
+  "job": [
+   "Yeah, alright.",
+   "Easy enough."
+  ],
+  "quest": [
+   "Sounds fun.",
+   "Eh. Why not."
+  ],
+  "thanks": [
+   "Huh. Neat.",
+   "Cheers."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Heh-hm.",
+   "angry": "Pff.",
+   "surprised": "Huh?",
+   "hurt": "Tss.",
+   "attack": "Hah."
+  },
+  "cues": [
+   "relaxed and dry, a shrug on 'ALRIGHT'",
+   "casual, as if it were already done",
+   "unbothered, the hint of a smile on 'FUN'",
+   "a careless shrug, then dry agreement",
+   "a flicker of real interest, then casual again",
+   "one easy word, a small nod with it",
+   "a relaxed hum with the lips closed, falling; hey",
+   "one amused puff through the nose, then a short closed-lip hum",
+   "an unbothered puff of air through the lips; not worth it",
+   "a mild open 'huh' tipping up; one eyebrow, nothing more",
+   "a short hiss of breath through the teeth; shaking it off",
+   "one smooth breath out, no strain; made to look easy"
+  ]
+ }
+]

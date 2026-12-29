@@ -226,5 +226,51 @@
   "jobPiece": "a heavy bunch of dates",
   "keepsake": "",
   "lowerGarment": "snug date-brown wool trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-6",
+  "name": "Dragonkin date-farmer thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, gentle dragonkin date farmer who carries whole harvests and does whatever he is asked.",
+  "personality": "gentle, obedient, patient, kind",
+  "expression": "a mild, soft-eyed look with a small smile",
+  "face": "a wide, strong-jawed adult dragon head with matt sand-gold scales and a buttery yellow muzzle and throat, a huge, long snout, square like a crocodile's, a broad, heavy, squared chin, a heavy, gentle brow, soft hazel eyes, massive sand-brown dragon horns, sabre-curved back and scaled over the base, smooth sides to his head, no ears; no head hair: smooth scales over his crown",
+  "body": "musclegut",
+  "bodyText": "enormous musclegut build, big muscles with a round belly, massive arms and shoulders, tree-trunk legs; matt sand-gold scales all over, buttery yellow scaled chest and belly, a thick sand-gold tail ridged like a crocodile's",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "one wide length of sand-coloured sackcloth knotted in a thick bunch on the left shoulder and crossing the chest in a deep, sagging harvest fold to the right ribs, edged with a frayed band of dusty-green palm cloth, the right shoulder, both arms and the big round belly bare, snug date-brown wool trousers worn low under the belly and frayed at the ankles, a plain rope belt with nothing hanging from it, bare clawed feet",
+  "palette": [
+   [
+    "sand",
+    "#c2a878"
+   ],
+   [
+    "date brown",
+    "#6a4530"
+   ],
+   [
+    "dusty green",
+    "#7a8460"
+   ]
+  ],
+  "kit": "a huge, heavy bunch of ripe brown dates on its cut stem",
+  "variant": "bunch of dates",
+  "work": "Nature: harvests and carries dates from the farm's palms",
+  "disposition": "Docile",
+  "before": "A date farmer at a small desert oasis",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A single soft cord is tied round his left wrist.",
+  "jobPiece": "a heavy bunch of dates",
+  "keepsake": "",
+  "lowerGarment": "snug date-brown wool trousers"
  }
 ]

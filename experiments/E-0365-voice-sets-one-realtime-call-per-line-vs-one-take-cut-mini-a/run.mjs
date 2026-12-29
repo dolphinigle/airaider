@@ -15,8 +15,8 @@ const OLD = !!process.env.OLD, SETS = (OLD ? ['sets-men.json', 'sets-women.json'
   : ['sets-men.json', 'sets-women.json', 'thralls-men.json', 'thralls-women.json'].map(f => path.join(here, f))).flatMap(f => JSON.parse(fs.readFileSync(f, 'utf8')));
 const KEYS = ['job-1', 'job-2', 'quest-1', 'quest-2', 'thanks-1', 'thanks-2', 'base', 'happy', 'angry', 'surprised', 'hurt', 'attack'];
 const MODEL = process.env.RT_MODEL || 'gpt-realtime-2.1-mini';
-// $ per 1M, the same rates E-0293 used (the full model's text rates assumed from gpt-audio-1.5)
-const RATE = 24000, PRICE = MODEL === 'gpt-realtime-2.1' ? { textIn: 2.5, textOut: 10, audioOut: 64 } : { textIn: 0.6, textOut: 2.4, audioOut: 20 };
+// $ per 1M, the same rates E-0293 used (the full model's from OpenAI's price page, 2026-12-29; cost.json up to then used 2.5 and 10, about 30% too low: E-0745)
+const RATE = 24000, PRICE = MODEL === 'gpt-realtime-2.1' ? { textIn: 4, textOut: 24, audioOut: 64 } : { textIn: 0.6, textOut: 2.4, audioOut: 20 };
 const items = s => [...s.job, ...s.quest, ...s.thanks, ...['base', 'happy', 'angry', 'surprised', 'hurt', 'attack'].map(k => s.sounds[k])];
 // E-0494 (D-1103 points 1383, 1384): the gagged dispositions' twelve items are all muffles (the designer: "their \"voices\" are just muffles"),
 // read from the engine's GAGGED; each is acted as a sound, and its check is a transcript with no vowel (a word is a re-roll), not word for word.

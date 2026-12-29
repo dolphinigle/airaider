@@ -6,7 +6,7 @@ The one page for merc, thrall and enemy art (enemies since pt 2276: "they should
 
 Sources in brackets: D-records, D-1103 points ("pt"), experiments (E-). *Claude's* marks a reading or number the designer has not ruled on.
 
-**Status (2026-12-22): the concept table is final** (pts 1949, 1951; on 2026-12-29 the bodies were set to the locked shares and 20 mature women added, pt 3619): 5,482 looks, 18 crocodiles (pts 2367, 2371) one merc from play (pt 2862), three blood knights (pt 3414), the werewolf and the 24 Beast form thralls (pt 3145) and the 663 combat thralls by fighting style (pt 3142) added since: 6,212 now with the 20 mature women, mercs and thralls, in E-0564 `tables/<race>-<gender>/rows/*.json`, those 663 in [E-0707](../../experiments/E-0707-combat-thralls-by-fighting-style-two-looks-each/README.md) under the same paths; every look is readable at claude.ai/artifact/EJSAbCG9azD3oMp97vBnQM, tab "Final table". It grows as the designer playtests: add a look by section 12. The mix in section 9 is approved (pt 1748), armour raised since (pt 1928).
+**Status (2026-12-22): the concept table is final** (pts 1949, 1951; on 2026-12-29 the bodies were set to the locked shares and 20 mature women added, pt 3619; nine heavy men added, pt 3802): 5,482 looks, 18 crocodiles (pts 2367, 2371) one merc from play (pt 2862), three blood knights (pt 3414), the werewolf and the 24 Beast form thralls (pt 3145) and the 663 combat thralls by fighting style (pt 3142) added since: 6,212 now with the 20 mature women, mercs and thralls, in E-0564 `tables/<race>-<gender>/rows/*.json`, those 663 in [E-0707](../../experiments/E-0707-combat-thralls-by-fighting-style-two-looks-each/README.md) under the same paths; every look is readable at claude.ai/artifact/EJSAbCG9azD3oMp97vBnQM, tab "Final table". It grows as the designer playtests: add a look by section 12. The mix in section 9 is approved (pt 1748), armour raised since (pt 1928).
 
 - **The splashes are written, mercs and thralls, all 18 tables** (5,482 looks; pts 1953 to 2050; section 6). The wolfkin men (E-0614, E-0619) and the elf women (E-0620) are approved; the others are approved too (pt 2060), except the dragonkin men, whose new heads wait for a look (E-0625). Then the sprite sheet.
 - **After it:** the faces, the sprite sheet, then the in-game art rules derived from the table (pt 1753). `work` is written again after the camp building concept art (pt 1847).
@@ -693,6 +693,8 @@ The designer is revisiting every restriction (pt 1692: "we want to revisit ALL r
 | Masochistic never aroused | D-0861 |
 
 ## 12. Adding entries (pt 1719)
+
+**The set is done: ADD ONLY (pt 3802).** The designer: "from now since theyre done its going to be ADD ONLY, no longer replace". No finished merc or thrall is drawn over, swapped or taken out. A better or mended picture comes in as a new look with the next free number in its group, with its own rows, splash and sprites; taking one out is only on the designer's word.
 
 The designer, verbatim: "in particular add instruction if someone wants to add new entries". Every addition keeps the table varied: it is dealt and checked like the rest, never written in by hand around the deal.
 

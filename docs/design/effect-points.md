@@ -31,7 +31,7 @@ One cheap look by Haiku at every picture that needs it, once, so that the game k
 
 **No pass:** splashes of units and enemies, event and newspaper pictures, goals, woodcuts, icons, relics, chests, the pictures of a tier's rise, paper drawings. They are printed or painted things, or the game lays its glow round the whole outline by code. The covers of unknown recruits have their own motions ([concept-art.md](concept-art.md) FT-117).
 
-**Later, when drawn:** rooms of tiers 5 and 6 (v6-todo C1), the nine men whose splash is drawn again.
+**Later, when drawn:** rooms of tiers 5 and 6 (v6-todo C1), and any merc or thrall added later (point 3802).
 
 **Everything but the sprites, on one page for the designer (points 3787, 3796: accepted):** [What else needs effects](https://claude.ai/artifact/WgrYCm2c75AzUqHUaoV1A7) (source `effect-points-page/needs/`).
 

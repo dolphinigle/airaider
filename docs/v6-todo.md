@@ -25,7 +25,6 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B1 | **Sprites of the mercs and thralls:** all drawn and accepted (pt 3733) but nine heavy men, whose splash is drawn once more first | 9 | to do ([late-fixes.md](../experiments/E-0710-the-cast-mended-varied-work-pictures-fewer-bells-the-missing/body/late-fixes.md)) |
 | B25 | **A second picture for every event,** so a man and a woman lead in turn; after it one with men only | 6,081, then about 5,000 | the first in work, the second paused (pt 3693, [E-0553](../experiments/E-0553-the-event-list-from-scratch-4-000-events-dealt-by-place-tone/README.md)) |
 
 ### Texts
@@ -39,7 +38,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B18 | **Voices for the new personalities:** 13 of mercs, 3 of thralls, the missing gender of three older ones, and the berserker | 36 sets | the lines are being written; recording (about $1.10) waits for the designer ([E-0745](../experiments/E-0745-voices-for-the-13-new-personalities-3-new-dispositions-and-3/README.md)) |
+| B18 | **Voices for the new personalities:** 13 of mercs, 3 of thralls, the missing gender of three older ones, and the berserker | 36 sets | the lines are written; waits for the designer: which voice model (a trial is proposed), then recording ([E-0745](../experiments/E-0745-voices-for-the-13-new-personalities-3-new-dispositions-and-3/README.md)) |
 
 ### Data
 

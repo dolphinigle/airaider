@@ -1,0 +1,130 @@
+[
+ {
+  "id": "thrall-oathbound--man",
+  "temperament": "Oathbound",
+  "voice": "ash",
+  "direction": "an oathbound thrall adult man, a defeated warrior keeping his promise: grave, formal and upright, few firm words, proud but never boastful, honest respect for the one who won",
+  "style": [],
+  "job": [
+   "You won fairly.",
+   "As sworn."
+  ],
+  "quest": [
+   "I serve.",
+   "My word holds."
+  ],
+  "thanks": [
+   "You're fair.",
+   "Honourably done."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Hah.",
+   "angry": "Hrn!",
+   "surprised": "Hoh?",
+   "hurt": "Ghh!",
+   "attack": "Hrraa!"
+  },
+  "cues": [
+   "grave and honest, respect on 'FAIRLY'",
+   "firm and formal, weight on 'SWORN'",
+   "plain and resolute, back straight",
+   "solemn and certain, weight on 'WORD'",
+   "grave, sincerely moved on 'FAIR'",
+   "a warrior's respect, formal and warm",
+   "one firm hum with the lips closed, level; standing to attention",
+   "one short, honest laugh from the chest, respectful",
+   "a stern puff through the nose with a low growl under it",
+   "a grave open 'hoh' lifting a little; impressed",
+   "a grunt trapped behind clenched teeth; asking for no pity",
+   "a trained warrior's shout, breath driven from the belly"
+  ]
+ },
+ {
+  "id": "thrall-repentant--man",
+  "temperament": "Repentant",
+  "voice": "echo",
+  "direction": "a repentant thrall adult man at peace with his price: a deep, warm voice, humble and plain, sincere remorse without self-pity, glad to give something back, turning every kindness aside",
+  "style": [
+   "deep-warm"
+  ],
+  "job": [
+   "Only fair.",
+   "I owe this."
+  ],
+  "quest": [
+   "Making amends.",
+   "Rightly so."
+  ],
+  "thanks": [
+   "Not for me.",
+   "Undeserved."
+  ],
+  "sounds": {
+   "base": "Mm.",
+   "happy": "Hm-hm.",
+   "angry": "Hnn.",
+   "surprised": "Ah?",
+   "hurt": "Nngh.",
+   "attack": "Hrup!"
+  },
+  "cues": [
+   "plain and at peace, accepting it on 'FAIR'",
+   "humble and sincere, weight on 'OWE'",
+   "earnest and hopeful, warm on 'AMENDS'",
+   "humble and certain, a small nod",
+   "gently turning it away, moved all the same",
+   "kind but firm, honest and humble",
+   "a low humble hum with the lips closed, level; ready to listen",
+   "two small warm hums, lips closed; surprised to be glad",
+   "a heavy hum through the nose, sinking; angry only at himself",
+   "a small open 'ah' lifting; he did not expect that",
+   "a short grunt through closed lips; accepting it",
+   "a sturdy grunt popping open, putting his whole back into it"
+  ]
+ },
+ {
+  "id": "thrall-seasoned--man",
+  "temperament": "Seasoned",
+  "voice": "cedar",
+  "direction": "a seasoned thrall adult man who has seen it all here: a strong Australian accent and a raspy voice, easy, practical and dry, so used to this life that nothing is news",
+  "style": [
+   "australian",
+   "raspy"
+  ],
+  "job": [
+   "The usual.",
+   "Know it backwards."
+  ],
+  "quest": [
+   "Out? Been years.",
+   "Still can."
+  ],
+  "thanks": [
+   "That's new.",
+   "Kind, that."
+  ],
+  "sounds": {
+   "base": "Mm-hm.",
+   "happy": "Heh-heh.",
+   "angry": "Tsk.",
+   "surprised": "Huh!",
+   "hurt": "Oof.",
+   "attack": "Hup."
+  },
+  "cues": [
+   "easy and dry, a shrug on 'USUAL'",
+   "practical and sure, dry on 'BACKWARDS'",
+   "mild surprise on 'out', then a dry chuckle in the voice",
+   "dry and calmly confident, stressing 'STILL'",
+   "honestly surprised, amused on 'NEW'",
+   "plain and sincere, a rough warmth",
+   "two easy hums with the lips closed, down then up; morning again",
+   "two dry, rough chuckles through the nose",
+   "one lazy click of the tongue on the teeth; the usual nonsense",
+   "a short amused puff of an open 'huh'; that never happens here",
+   "a tired puff through rounded lips; the usual ache",
+   "an economical grunt, lips popping open, no effort wasted"
+  ]
+ }
+]

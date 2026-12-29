@@ -199,5 +199,46 @@
   "heritage": "korean",
   "skin": "fair",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-6",
+  "name": "Chinese boar keeper",
+  "archetypeFamily": "scary softie",
+  "twist": "A frightening Chinese boar keeper who growls at visitors and sings to his piglets.",
+  "personality": "gruff, protective, tender, stubborn",
+  "expression": "a heavy-browed glare, jaw set",
+  "face": "a Chinese face with light tan skin, a broad flat-bridged nose, heavy cheekbones and thick slanting black brows; glaring dark brown single-lidded eyes; black hair pulled back in one thick braid, a heavy black beard braided at the chin with a bone bead",
+  "body": "musclegut",
+  "bodyText": "huge shoulders and thick arms, big muscles with a round belly, light tan skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "laced vest straining over the belly",
+  "clothes": "tight boar-brown hide vest trimmed with dark bristly fur, laced with purple cord over the round belly and ending at the waist, bone buttons at the collar, close turnip-purple wool sleeves straining over the arms, plain hide belt with nothing hanging from it, fitted oat-gold wool breeches, fur-topped brown boots",
+  "palette": [
+   [
+    "boar brown",
+    "#54382a"
+   ],
+   [
+    "turnip purple",
+    "#9a4a96"
+   ],
+   [
+    "oat gold",
+    "#e0b860"
+   ]
+  ],
+  "kit": "a small wooden feed trough and a stiff bristle brush",
+  "variant": "boar trough and brush",
+  "work": "Animal Handling: feeds, brushes and beds down the boars and piglets in the livestock pens",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "wolfkin",
+  "lowerGarment": "fitted oat-gold wool breeches"
  }
 ]

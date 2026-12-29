@@ -10404,6 +10404,42 @@
   }
  },
  {
+  "id": "throwing-5",
+  "concept": {
+   "idle": "hugs his firepot basket, patting the lid cloth",
+   "sad": "kneads his own cap of curls like dough",
+   "leisure": "pipes icing onto a little honey cake",
+   "rest": "dozes against warm oven bricks, dough on nose",
+   "talk": "offers a warm bun while explaining, brows worried",
+   "angry": "shakes a rolling pin, cheeks puffed crimson",
+   "surprised": "juggles a sizzling firepot, jacket and trousers in tatters",
+   "celebrate": "tosses flour overhead like snow, belly bouncing",
+   "work": "leans out to check everyone is safe",
+   "walk": "basket on left elbow, right hand shielding the fuses",
+   "blow": "lobs a lit firepot underarm, face turned away"
+  },
+  "art": {
+   "who": "Slavic man, big and muscular with a round belly, thick curly golden-brown hair, rosy clean-shaven cheeks and a bread basket of round clay firepots.",
+   "idle": "He hugs his basket of firepots against his belly, patting its lid cloth with a fond, worried smile.",
+   "sad": "He sits hunched over, kneading his own curls with both hands like dough, lips trembling.",
+   "leisure": "He bends close over a little honey cake, piping icing onto it with blissful care.",
+   "rest": "He dozes curled up against a small warm brick oven, a blob of dough on his nose.",
+   "talk": "He offers a warm bun with one hand, the other on his heart, explaining with worried brows.",
+   "angry": "He shakes a rolling pin overhead, stamping one foot, cheeks puffed crimson.",
+   "surprised": "He juggles a sizzling firepot between his hands, hopping on one leg, gasping in panic.",
+   "torn": "The quilted jacket hangs in tatters and both trouser legs are ripped open to the thigh.",
+   "celebrate": "He tosses flour overhead with both hands like snow, jumping, belly bouncing, beaming.",
+   "a": "He stands upright behind a low stone parapet, hugging a clay firepot, one hand on his cheek, worried.",
+   "b": "He leans far over the low stone parapet, still hugging the firepot, hand shading his eyes, worried.",
+   "other": "",
+   "windup": "He leans far back to the left, a lit firepot swung high behind him, hugging his basket nervously.",
+   "attack": "He lunges right and lobs the firepot underarm at full stretch, face turned away, eyes squeezed shut.",
+   "carry": "Basket on the left elbow, right hand shielding the fuses",
+   "swing": "none",
+   "grip": "right hand"
+  }
+ },
+ {
   "id": "two-handed-graceful-1",
   "concept": {
    "idle": "rests curved sabre along his raised forearm",
@@ -10976,6 +11012,42 @@
    "attack": "He lunges deep to the right, sword arm perfectly straight, shield flung back behind him, shouting bravely.",
    "carry": "Sword upright at the right shoulder, shield high on the left arm",
    "swing": "none",
+   "grip": "right hand"
+  }
+ },
+ {
+  "id": "weapon-and-shield-5",
+  "concept": {
+   "idle": "shoulders the whalebone mace, chest out, winking",
+   "sad": "sits in his upturned shield like a boat",
+   "leisure": "skims flat stones, tongue between his teeth",
+   "rest": "snores face down, shield on back like turtle",
+   "talk": "rows an invisible oar while telling his tale",
+   "angry": "gnaws the fur off his shield's rim",
+   "surprised": "tumbles heels over head, jerkin burst, still whooping",
+   "celebrate": "bellows the chorus, conducting with his mace",
+   "work": "Conducting a thrall's war song with his mace",
+   "walk": "mace swinging in right hand, shield on left",
+   "blow": "leaps, whalebone mace crashing down over shield rim"
+  },
+  "art": {
+   "who": "Nordic man, big burly bear build with a round belly, long loose ash-brown hair, long forked beard, blue war paint, whalebone mace and oval fur-rimmed shield",
+   "idle": "He leans out over his shield's rim like a ship's figurehead, mace held back, grinning boldly.",
+   "sad": "He sits hunched in his upturned shield like a tiny boat, chin on his fists, gloomy.",
+   "leisure": "He scratches a tiny longship into a walrus tusk with a knife point, humming proudly.",
+   "rest": "He sits with legs flung wide, tipping seawater and a small crab from his boot, weary.",
+   "talk": "He stands rowing an invisible oar with both fists, telling his tale to the right, delighted.",
+   "angry": "He grips his shield in both hands and gnaws the fur off its rim, furious.",
+   "surprised": "He tumbles heels over head in mid-air, mace flying loose, whooping with wide-eyed delight.",
+   "torn": "the leather jerkin burst open down the front, its straps snapped, the wolf-fur collar ripped",
+   "celebrate": "He bellows a song with his head thrown back, conducting with his mace held high.",
+   "a": "He lifts his whalebone mace high like a conductor's baton, a thrall sucking in a huge breath, eager.",
+   "b": "He swings the mace down to the beat, the thrall bawling with arms flung wide, singing heartily.",
+   "other": "thrall",
+   "windup": "He crouches coiled to the left behind his shield, the mace drawn back high, grinning wildly.",
+   "attack": "He leaps far to the right, crashing the mace down over his shield's rim, roaring.",
+   "carry": "Mace low in the right hand, shield on the left arm",
+   "swing": "right",
    "grip": "right hand"
   }
  }

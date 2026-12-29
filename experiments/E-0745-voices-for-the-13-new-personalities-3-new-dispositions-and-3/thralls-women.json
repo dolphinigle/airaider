@@ -1,0 +1,128 @@
+[
+ {
+  "id": "thrall-oathbound--woman",
+  "temperament": "Oathbound",
+  "voice": "sage",
+  "direction": "an oathbound thrall adult woman, a defeated knight who keeps her word: clear, formal and steady, chin up, few exact words, no complaint and no pleading, sincere respect for a fair winner",
+  "style": [],
+  "job": [
+   "I lost. Understood.",
+   "I promised."
+  ],
+  "quest": [
+   "My oath stands.",
+   "Standing ready."
+  ],
+  "thanks": [
+   "You're honourable.",
+   "I'm grateful."
+  ],
+  "sounds": {
+   "base": "Hmm.",
+   "happy": "Hm. Hah.",
+   "angry": "Hmf!",
+   "surprised": "Oh?",
+   "hurt": "Kgh!",
+   "attack": "Haaah!"
+  },
+  "cues": [
+   "honest and unashamed, firm on 'LOST'",
+   "formal and certain, a promise stated plainly",
+   "clear and proud, weight on 'OATH'",
+   "upright and willing, a knight reporting",
+   "measured and sincere, respect on 'HONOURABLE'",
+   "formal, with real warmth held inside it",
+   "one clear hum with the lips closed, level; a small formal bow",
+   "a restrained hum, then one honest breath of a laugh",
+   "a stern puff through the nose, lips pressed; self-control",
+   "a clear open 'oh', lifting slightly; sincere surprise",
+   "a grunt locked behind closed teeth; no pity wanted",
+   "a clean, disciplined shout, breath driven from the belly"
+  ]
+ },
+ {
+  "id": "thrall-repentant--woman",
+  "temperament": "Repentant",
+  "voice": "coral",
+  "direction": "a repentant thrall adult woman who believes she is paying a fair price: gentle, humble and plain-spoken, remorse settled into peace, grateful for hard work, kindly declining anything good for herself",
+  "style": [],
+  "job": [
+   "I deserve this.",
+   "For penance."
+  ],
+  "quest": [
+   "Let me repay.",
+   "I should."
+  ],
+  "thanks": [
+   "I couldn't.",
+   "Someone else?"
+  ],
+  "sounds": {
+   "base": "Mm?",
+   "happy": "Heh. Hm.",
+   "angry": "Nnn.",
+   "surprised": "Ah, ah?",
+   "hurt": "Nnh.",
+   "attack": "Hahh."
+  },
+  "cues": [
+   "accepting and at peace, no self-pity on 'DESERVE'",
+   "calm and humble, weight on 'PENANCE'",
+   "earnest, a hopeful lift on 'REPAY'",
+   "humble and sure, a steady nod on 'SHOULD'",
+   "honestly touched, refusing kindly on 'COULDN'T'",
+   "gentle, passing the kindness on, rising on 'ELSE'",
+   "a humble hum with the lips closed, rising slightly; how can she help?",
+   "one small surprised breath of a laugh, then a modest hum",
+   "a low sorrowful hum behind closed lips; cross with herself alone",
+   "two small open notes, unsure, the second higher; for her?",
+   "a brief grunt through closed lips; she takes it as fair",
+   "a firm breath out, giving all her strength to it"
+  ]
+ },
+ {
+  "id": "thrall-seasoned--woman",
+  "temperament": "Seasoned",
+  "voice": "marin",
+  "direction": "a seasoned thrall adult woman, the veteran of the cells: a strong Australian accent and a raspy voice, wry, easygoing and practical, at home in the routine, surprised by nothing except kindness",
+  "style": [
+   "australian",
+   "raspy"
+  ],
+  "job": [
+   "Blindfolded, easy.",
+   "Nothing new."
+  ],
+  "quest": [
+   "Huh. Outside.",
+   "Long time."
+  ],
+  "thanks": [
+   "Nobody does that.",
+   "Ta. Really."
+  ],
+  "sounds": {
+   "base": "Mm. Mm-hm.",
+   "happy": "Hah-hah.",
+   "angry": "Ugh.",
+   "surprised": "Huh-hoh!",
+   "hurt": "Oof. Heh.",
+   "attack": "Hff!"
+  },
+  "cues": [
+   "wry and relaxed, a grin on 'EASY'",
+   "dry and practical, a small shrug",
+   "an amused 'huh', then a little wistful on 'OUTSIDE'",
+   "wry and thoughtful, counting back on 'LONG'",
+   "plain surprise, rough warmth on 'NOBODY'",
+   "a casual thanks, then honest on 'REALLY'",
+   "a lazy hum, then two more, lips closed; oh, it is you",
+   "two rough open laughs from the chest; she has heard that one",
+   "a weary open groan, short; this again",
+   "an amused open sound tipping upward; now she has seen everything",
+   "a tired puff through round lips, then a wry chuckle",
+   "a practised push of breath through the teeth, nothing wasted"
+  ]
+ }
+]
