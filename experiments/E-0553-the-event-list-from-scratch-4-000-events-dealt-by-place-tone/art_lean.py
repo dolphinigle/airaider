@@ -105,13 +105,17 @@ def who_is(t, names):  # "{A}, the merc Mateo" -> "the merc Mateo"; "{A}, the me
     m = re.search(r'\{([AB])\}[,:]? *', t)
     if not m: return t
     n = names.get(m[1], ''); rest = t.replace(m[0], '').strip(' ,'); return rest if n in rest and rest else f'{n}, {rest}'.strip(' ,')
+def thralls(r, e):  # a thrall is seen to be one: without this two of two pilot pictures showed free people (2026-12-30)
+    T = [p[0].split(',')[0] for p in r['people'] if re.search(r'\bthrall\b', p[0]) or any(n and n in p[0] and re.search(r'\{%s\} is a thrall\b|\{%s\} is an? [^;.]*\bthrall\b' % (u, u), e['why']) for u, n in r['names'].items())]
+    room = ' The others behind them are thralls too, with the same collars.' if T and re.search("thralls'|where the thralls", r['place']) and r.get('behind') != 'nobody' else ''
+    return f"{' and '.join(T)} {'are thralls and wear' if len(T) > 1 else 'is a thrall and wears'} a plain iron collar around the neck and poor, worn, patched work clothes.{room} " if T else ''
 def prompts(name, pre, ids, path='prompts/{pre}-{id}.txt'):
     S = {e['id']: e for e in json.load(open(D + name + '-in.json'))}
     import buildings; [e.update(title=buildings.show(e['title']), text=buildings.show(e['text'])) for e in S.values()]  # {arena} -> Arena
     for r in load(D + name + '.jsonl'):
         if r['id'] not in ids: continue
         e = S[r['id']]; sex = {1: 'men', 2: 'women'}.get(e['v'], 'men and women'); r['people'] = [[who_is(p[0], r['names']), *p[1:]] for p in r['people']]; look = lambda p: beast(p[1], p[2], p[4]) if p[1] in ANIMAL else 'an orc %s with green skin' % p[2] if p[1] == 'orc' else AP.SEEN[p[1]].format(g=p[2])
-        who = 'The people: ' + '; '.join(f'{p[0]}: {look(p)}, {body(p)}' for p in r['people']) + '. ' + TONES[r['tone']] + PEOPLE.format(sex=sex, others=others(r, sex)) if r['people'] else 'No people in the picture.'
+        who = 'The people: ' + '; '.join(f'{p[0]}: {look(p)}, {body(p)}' for p in r['people']) + '. ' + thralls(r, e) + TONES[r['tone']] + PEOPLE.format(sex=sex, others=others(r, sex)) if r['people'] else 'No people in the picture.'
         open(path.format(pre=pre, id=r['id']), 'w').write('\n\n'.join([AP.FRAME, AP.text(dict(title=re.sub(r'\{([AB])\}', lambda m: r['names'].get(m[1], m[0]), e['title']), text=e['text'], names=r['names'])), f"The place: {r['place']}.", who + ' ' + AP.look(r), AP.STYLE]) + '\n')
 if __name__ == '__main__':
     a = sys.argv; {'fours': lambda: fours(a[2], int(a[3]), int(a[4])), 'first': lambda: first(a[2], int(a[3]), int(a[4])), 'pick': lambda: pick(a[2], int(a[3]), int(a[4])), 'write': lambda: write(a[2]), 'count': lambda: count(a[2]), 'prompts': lambda: prompts(a[2], a[3], a[4:])}[a[1]]()

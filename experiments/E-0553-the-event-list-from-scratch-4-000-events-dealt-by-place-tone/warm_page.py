@@ -1,0 +1,16 @@
+"""The pilot page of the heartwarming events: python3 warm_page.py -> raw/warm/page/index.html, one file (table/warm/pilot.jsonl, raw/warm/pics)"""
+import base64, html, io, json, os
+from PIL import Image
+O = 'raw/warm/page/'; os.makedirs(O, exist_ok=True); e = html.escape; rd = lambda f: [json.loads(l) for l in open(f)]; P = {r['id']: r for r in rd('table/art/warm1.jsonl')}; NAMES = {'A a man': 'Tomas', 'A a woman': 'Ingrid', 'B a man': 'Pavel', 'B a woman': 'Maren'}
+def pic(i): m = Image.open(f'raw/warm/pics/{i}.png').convert('RGB'); m.thumbnail((1100, 733)); b = io.BytesIO(); m.save(b, 'JPEG', quality=84); return 'data:image/jpeg;base64,' + base64.b64encode(b.getvalue()).decode()
+def fill(t, c, n=None):
+    for u in 'AB': t = t.replace('{%s}' % u, (n or {}).get(u) or next((v for k, v in NAMES.items() if '{%s}' % k[0] + k[1:] in c['who']), u))
+    return e(t)
+def say(t): return e(t.replace('{A} is the parent of {B}, both mercs', 'a merc and their grown child, also a merc').replace('{A} is ', '').replace('{B} is ', '').replace('{A} and {B}', 'the two').replace('{A}', 'the first one').replace('{B}', 'the thrall'))
+def block(x):
+    k = next(k for k in range(1, 5) if os.path.exists(f"raw/warm/pics/{x['id']}-{k}.png")); i = f"{x['id']}-{k}"; c = x['cards'][k - 1]; WHO = {1: 'men', 2: 'women', 3: 'man × woman', 4: 'woman × man'}
+    rest = ''.join(f"<li><b>{e(q['title'])}.</b> {fill(q['text'], q)}</li>" for q in x['cards'] if q['v'] != k)
+    return f"""<section><p class="w">{x['star']}★ · {x['side']} · {say(x['needs'])} · <b>{say(x['effect'])}</b></p><div class="two"><figure><button><img src="{pic(i)}" width="1100" height="733" alt="{e(c['title'])}"></button></figure><div><p class="lead"><b>{e(c['title'])}.</b> {fill(c['text'], c, P[i]['names'])}</p><p class="w">The other three stories</p><ul>{rest}</ul></div></div></section>"""
+s = open('both_page.py').read(); css = s[s.index('<style>') + 7:s.index('</style>')].replace('display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:20px 30px;', '') + '.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:20px 30px}figure{margin:0}figcaption{margin-top:8px}body>h2,.s{max-width:1400px;margin:0 auto;padding:34px 20px 0;font-size:30px}.s{padding-top:4px;font-size:16px}section{padding:20px}section ul{margin-top:6px}.lead{font-size:19px;margin:0 0 18px}section .w{margin-bottom:8px}'.replace('h3{font-size:16px;margin:18px 0 6px}', 'h3{font-size:19px;margin:16px 0 4px}h4{font-size:15px;margin:18px 0 6px}'); js = s[s.index('<dialog>'):s.index('</html>') + 7]
+open(O + 'index.html', 'w').write('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Heartwarming Events Pilot</title><meta name="claude:search" content="Nine pilot events of a fantasy mercenary game in the new heartwarming mood, each with its picture and its four stories."><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap"><style>' + css + '</style></head><body><header><h1>Heartwarming events, the pilot</h1><p>Nine events, four stories each, one picture each. Click a picture to see it large.</p></header>' + ''.join(map(block, rd('table/warm/pilot.jsonl'))) + js)
+print(os.path.getsize(O + 'index.html') // 1024, 'KB')
