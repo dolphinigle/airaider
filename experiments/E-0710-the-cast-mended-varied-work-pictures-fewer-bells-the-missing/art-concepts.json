@@ -3295,11 +3295,6 @@
   "artConcept": "He leaps at his fleeing keepers with the snare trap raised, his chest chain yanked taut from a post, snarling, eyes on them. On a frosty morning, outside a timber trapper's shed, by neat stacks of clean pale furs."
  },
  {
-  "id": "westerner-woman~thrall-cooking-1",
-  "concept": "A motherly European coaching-inn cook who roasts generous suppers and is happy with her big kitchen.",
-  "artConcept": "She whirls the loaded roasting pan out of a sneaking guard's reach, dimples deep in a teasing smile, eyes on the viewer. At suppertime, in a smoky cellar kitchen, with thralls waiting at long tables with bowls."
- },
- {
   "id": "catkin-woman~crafting-1",
   "concept": "A big, soft-spoken catkin who builds sturdy chairs and tests that each one is comfortable.",
   "artConcept": "She sinks back into her newly finished armchair, mallet resting on her lap, smiling with slow contentment, her soft eyes on the viewer In warm evening light, in a chair maker's workshop deep in wood shavings."
@@ -3333,21 +3328,6 @@
   "id": "westerner-woman~faith-1",
   "concept": "A big, soft-voiced European almoner who carries a heavy relic chest and shelters anyone frightened.",
   "artConcept": "She kneels with one arm around her glowing relic chest, holding out an open hand, smiling with deep dimples, eyes on the viewer. On a snowy night, under the stone porch of a village chapel."
- },
- {
-  "id": "orc-man~thrall-melee-3",
-  "concept": "A thunderous orc tundra raider who swings a double-bladed axe and bellows at the stands.",
-  "artConcept": "He whips his head up from an icy trough, wet braids flinging water in a great arc, bellowing through a threatening grin, eyes on the viewer. On a snowy morning, at a frozen stone trough outside the gladiators' barred barracks."
- },
- {
-  "id": "easterner-man~weapon-and-shield-2",
-  "concept": "A big, patient Korean who shelters his whole squad behind a tall wooden shield.",
-  "artConcept": "He heaves his tall shield flat above his head like a roof, hailstones bursting off it, smiling warmly with his eyes on the viewer. On a dark afternoon, in a violent hailstorm, on a rutted track through flat heathland."
- },
- {
-  "id": "southerner-man~thrall-melee-unorthodox-1",
-  "concept": "A fearsome Island net hauler who glares at everybody and secretly saves scraps for the arena cats.",
-  "artConcept": "He carries his stone weight on one shoulder, a cat riding it, more cats trotting behind, his deep glare on the viewer. At first light, in a narrow stone passage lined with the fighters' barred pens."
  },
  {
   "id": "catkin-man~thrall-artistry-1",
@@ -3395,16 +3375,6 @@
   "artConcept": "She pours a full tankard of the masters' ale straight onto the floor, scowling in disgust, her face turned to the viewer, eyes on the viewer. By candlelight, in a vaulted stone ale cellar behind a locked iron grille."
  },
  {
-  "id": "dragonkin-man~negotiation-5",
-  "concept": "A large, soft-voiced dragonkin who trades in tea and lets worried customers take their time.",
-  "artConcept": "He sits beside his tea chest, cradling one tiny cup in both huge hands, steam curling round his whiskers, smiling patiently at the viewer. On a rainy afternoon, on the covered wooden porch of a hillside tea farm."
- },
- {
-  "id": "orc-man~thrall-animal-handling-3",
-  "concept": "A kindly orc dairyman who milks his cows before dawn and likes his peaceful barn.",
-  "artConcept": "He stands hugging the neck of a big brown cow, his cheek against hers, a grey barn cat on his shoulder, smiling warmly, eyes on the viewer. Before dawn, in a lantern-lit cow barn with thralls' straw beds and barred windows."
- },
- {
   "id": "southerner-man~ranged-unorthodox-2",
   "concept": "A round, joking Island islander who slings coconuts with a long cloth and laughs often.",
   "artConcept": "He whips his long cloth sling round and lets a coconut fly, belly shaking with laughter, his cheeky face and eyes on the viewer. In sunny mid-afternoon, with a light breeze, on a rope bridge over a jungle stream."
@@ -3418,5 +3388,35 @@
   "id": "orc-woman~thrall-blood-2",
   "concept": "A slow-spoken, bashful orc porter who handles everyone carefully and quietly shields weaker captives from bullies.",
   "artConcept": "She lifts both palms as her great crimson hands carry a kicking bully through the air, her blushing smile turned to the viewer. In the evening, in a crowded timber barracks where ragged captives watch from straw bunks."
+ },
+ {
+  "id": "orc-man~thrall-melee-3",
+  "concept": "A thunderous orc tundra raider who swings a double-bladed axe and bellows at the stands.",
+  "artConcept": "He whips his head up from an icy trough, wet braids flinging water in a great arc, bellowing through a threatening grin, eyes on the viewer. On a snowy morning, at a frozen stone trough outside the gladiators' barred barracks."
+ },
+ {
+  "id": "easterner-man~weapon-and-shield-2",
+  "concept": "A big, patient Korean who shelters his whole squad behind a tall wooden shield.",
+  "artConcept": "He heaves his tall shield flat above his head like a roof, hailstones bursting off it, smiling warmly with his eyes on the viewer. On a dark afternoon, in a violent hailstorm, on a rutted track through flat heathland."
+ },
+ {
+  "id": "dragonkin-man~negotiation-5",
+  "concept": "A large, soft-voiced dragonkin who trades in tea and lets worried customers take their time.",
+  "artConcept": "He sits beside his tea chest, cradling one tiny cup in both huge hands, steam curling round his whiskers, smiling patiently at the viewer. On a rainy afternoon, on the covered wooden porch of a hillside tea farm."
+ },
+ {
+  "id": "southerner-man~thrall-melee-unorthodox-1",
+  "concept": "A fearsome Island net hauler who glares at everybody and secretly saves scraps for the arena cats.",
+  "artConcept": "He carries his stone weight on one shoulder, a cat riding it, more cats trotting behind, his deep glare on the viewer. At first light, in a narrow stone passage lined with the fighters' barred pens."
+ },
+ {
+  "id": "orc-man~thrall-animal-handling-3",
+  "concept": "A kindly orc dairyman who milks his cows before dawn and likes his peaceful barn.",
+  "artConcept": "He stands hugging the neck of a big brown cow, his cheek against hers, a grey barn cat on his shoulder, smiling warmly, eyes on the viewer. Before dawn, in a lantern-lit cow barn with thralls' straw beds and barred windows."
+ },
+ {
+  "id": "westerner-woman~thrall-cooking-1",
+  "concept": "A motherly European coaching-inn cook who roasts generous suppers and is happy with her big kitchen.",
+  "artConcept": "She whirls the loaded roasting pan out of a sneaking guard's reach, dimples deep in a teasing smile, eyes on the viewer. At suppertime, in a smoky cellar kitchen, with thralls waiting at long tables with bowls."
  }
 ]

@@ -7,7 +7,11 @@ with contextlib.redirect_stdout(io.StringIO()):
     _o=sys.argv; sys.argv=['x','none']; import body_rows as BR; sys.argv=_o
 MN=json.load(open(ME_+'/mature20/rows/new.json')); MS={i:x for f in sorted(glob.glob(ME_+'/mature20/splash/*.json')) for i,x in J(f).items()}
 PL=json.load(open(ME_+'/body/plump.json'))   # Plump = the chubby innkeeper (29 December 2026): the new body words
-BODY={'plump':"a chubby build, like a cheerful innkeeper's: full round cheeks, soft plump arms, a full bust, a thick soft waist, wide hips, full thighs, little visible muscle",'thick':'a thick build: full strong thighs, wide hips, a clear waist, a flat stomach','mature':'a mature build','slender':'a slender bishounen build: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs','lean':'a thin, wiry build: narrow shoulders, thin sinewy arms, a flat chest, long limbs','chubby':'a chubby build: full round cheeks, soft thick arms, a plump chest, a thick soft waist, a soft, gently rounded belly, soft full thighs, no visible muscle','musclegut':'a huge, very broad beefy build: huge, hard, clearly defined arms, shoulders and chest, massive muscular thighs, a thick, heavy, solid waist with a slight, firm belly','bear':'a huge burly build: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle'}
+def words():   # the painter's words of every body, from the core document itself: {fem: {key: words}}
+    t=open(ME_+'/../../docs/design/body-types.md').read(); w,m=t.split('\n## Men')[0],t.split('\n## Men')[1]; KEY_={'muscular':'bara','beefy':'musclegut','burly':'bear'}; o={}
+    for fem,x in((True,w),(False,m)): o[fem]={(n.lower() if fem else KEY_.get(n.lower(),n.lower())):q for n,q in re.findall(r'^\| \*\*(\w+)\*\*.*\| "([^"|]+)" \|$',x,re.M)}; assert len(o[fem])==8,o[fem].keys()
+    return o
+BODY=words()
 import contextlib,io
 S=load('sp7',W7+'/splash.py'); S.H=ME; os.makedirs(ME+'/raw/lines',exist_ok=True); MODS={}; bad=[]
 hide=lambda x:{k:v.replace('leather','hide') if isinstance(v,str) else v for k,v in x.items()}
@@ -22,9 +26,9 @@ for i in ids:
     def mod(t):
         if (t,K) not in MODS: old=sys.argv; sys.argv=['write.py',t,K]; MODS[t,K]=load('w_'+t.replace('-','_')+K,glob.glob(LIB+'/E-0620-*/write.py')[0]); sys.argv=old
         return MODS[t,K]
-    S.mod=mod; m=mod(i.split('/')[0]); fem='-woman/' in i; m.M.BODY.update({k:v for k,v in BODY.items() if (k in('thick','mature','plump'))==fem})
+    S.mod=mod; m=mod(i.split('/')[0]); fem='-woman/' in i; m.M.BODY.update(BODY[fem])
     if fem and row['body']=='mature':   # any figure: her own words
-        fig=re.sub(r"^a mature woman's ",'',row['bodyText'].split(', fair')[0]); m.M.BODY['mature']='a mature woman of fifty, whose face shows it: lines at the eyes, lines beside the mouth; a '+', '.join(fig.split(', ')[:4])
+        fig=re.sub(r"^a mature woman's ",'',row['bodyText'].split(', fair')[0]); m.M.BODY['mature']='a mature woman of fifty, the mature lady archetype, whose face shows it: lines at the eyes, lines beside the mouth; a '+', '.join(fig.split(', ')[:4])
     S.ROW={i:row}; S.PICK=[i]; S.OUT=ME+'/raw/lines/one.json'; json.dump([ln],open(S.OUT,'w'),ensure_ascii=False)
     try:
         with contextlib.redirect_stdout(io.StringIO()): S.prompts()
