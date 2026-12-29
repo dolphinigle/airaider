@@ -1455,7 +1455,7 @@ The designer, verbatim: "add note for v6: polish. for example, newspaper should 
 
 ## FT-171 — v6: the sprite pass also reads each pair's offset, so a unit never jumps
 
-**Status:** to do, v6, with the sprite sheets' one vision read (height, effect anchors) · **Reported:** 2026-12-29
+**Status:** running since 2026-12-29 (E-0737, 20 units shown moving) · **Reported:** 2026-12-29
 
 The designer, verbatim: "btw add todo when haiku later does the sprite pass to do particles etc, it should also check if the work sprites are misaligned and should be offsetted so the unit doesnt teleport"; "(same for attack / windup)" (D-1103 point 3686).
 
