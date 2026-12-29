@@ -1,5 +1,6 @@
 """All envoys and enemies (D-1103 point 3811: "enemies are good", "the rest are fine"): units.py's reading, unitcheck.py's second look; whoever has a wrong mark is read once more and keeps, for each picture and effect, the mark that passes.
-  SET=envoy|enemy python3 -B bulk_units.py [--count]    -> raw/bulk/<set>/<n>.json, 24 a file; goes on after a stop; raw/STOP-bulk ends it"""
+  SET=envoy|enemy python3 -B bulk_units.py [--count]    -> raw/bulk/<set>/<n>.json, 24 a file; goes on after a stop; raw/STOP-bulk ends it
+  The cut-out pictures stay in raw/units/cut/<id>-<pose>.png: the points are pixels of these, with 8 clear pixels added on every side (units.py load())."""
 import os, sys, time, json, glob, random; SET = os.environ['SET']; H = os.path.dirname(os.path.abspath(__file__)); os.environ['UPICS'] = f'{H}/raw/upics/effect-marks'; os.makedirs(os.environ['UPICS'] + '/i', exist_ok=True)
 import units as Un, unitcheck as Ck; from concurrent.futures import ThreadPoolExecutor as X; Un.PG = f'{H}/raw/upics'; N, SL = 24, int(os.environ.get('SLOTS', '5')); read = Un.read
 def everyone():
@@ -35,7 +36,7 @@ def chunk(n, L):
                 m = next((x for x in new if x['kind'] == e['kind'] and x not in keep), None); keep += [m] if m else []; won += bool(m)
             f['fx'] = keep
         o['read'] = o['k'] in {u['k'] for u in bad} and 2 or 1
-    f = f'{H}/raw/bulk/{SET}/{n:03}.json'; json.dump(O, open(f + '.part', 'w'), ensure_ascii=False); os.replace(f + '.part', f); [os.remove(p) for u in L for p in glob.glob(f"{os.environ['UPICS']}/i/{u}-*") + (glob.glob(f'{Un.U0}/cut/{u}-*') if SET == 'enemy' else [])]
+    f = f'{H}/raw/bulk/{SET}/{n:03}.json'; json.dump(O, open(f + '.part', 'w'), ensure_ascii=False); os.replace(f + '.part', f); [os.remove(p) for u in L for p in glob.glob(f"{os.environ['UPICS']}/i/{u}-*")]
     return len(O), sum(len(f['fx']) for o in O for f in o['f'].values()), no, won, [u for u in L if u not in {o['k'] for o in O}]
 if __name__ == '__main__':
     U = everyone(); Un.SET = SET; Un.setup(); random.seed(17); U = sorted(U); random.shuffle(U); os.makedirs(f'{H}/raw/bulk/{SET}', exist_ok=True); C = [U[i:i + N] for i in range(0, len(U), N)]; left = [n for n in range(len(C)) if not os.path.exists(f'{H}/raw/bulk/{SET}/{n:03}.json')]; print(SET, len(U), 'units,', len(C) - len(left), 'of', len(C), 'files done', flush=True); fails = 0
