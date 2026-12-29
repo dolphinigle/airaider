@@ -7635,3 +7635,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3831. **The lands' effects are accepted** (2026-12-29, the designer, on the page with the three lands of point 3829 mended). Verbatim: "all good."
 
 3833. **Fight noises need the fight in their direction; knocked out is words** (2026-12-29, the designer, on the tsundere's 50 clips, E-0749). Verbatim: "the hah is bad. i think you probably want to explicitly say its attacking or something."; "the fights one are ing eneral the grunts bad"; "probably because you did not give context"; "ow is extremely bad"; "uhh also bad, the knocked out should be a words or sentences"; "like in fire emblem m awakening". *Claude's reading:* a short last line in the character's own words, two of them ("This isn't... over...").
+
+3835. **The 24 events of the new thrall dispositions and their pictures are accepted** (2026-12-29, the designer, on https://claude.ai/artifact/6mMkp7Vb89qwvLjWJWUttk). Asked whether they are good: "yes. wait the women-men is done?" The 43 pictures are in the final set. The second question (whether the men-only and women-only pictures go on) is not answered by it.
