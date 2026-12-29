@@ -34,6 +34,8 @@ The designer ruled two ways to make the avatar: free re-rolls, or 30 points to s
 
 **Round 3 (points 2912, 2914).** No forced combat skill: 40% of your rolls have none, and in 1 start of 10 none of the three has one. With the final prices (points 2914 to 2920: 5★ 36, a start of 40) a founder's middle is 58, the best of 20 rolls 100, a recruit's middle 42. The most points back on day one: 56, since a bad trait gives half (point 2918).
 
+**The points page (29 December):** https://claude.ai/artifact/KFYd1jCCZnsdijm5xHRWz2, made by `python3 points/build.py OUT`, checked by `node points/look.mjs OUT SHOTS`: the prices from `page/roll.js`, totals of 40, 100, 193 and 299, and the clickable interface of E-0694. All five attributes at 5 with the worst traits give back 66, not 56.
+
 ## Verdict
 
 The system is accepted (D-1103 point 2925): docs/design/new-company.md. A roll and a creation are not worth the same, and need not be: rolling is luck, creating is one exact person, and finished goals close the gap.
