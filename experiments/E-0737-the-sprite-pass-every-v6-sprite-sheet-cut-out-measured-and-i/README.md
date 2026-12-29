@@ -28,14 +28,15 @@ E-0658's tested reader (its prompt, one Haiku call a row of the sheet, answers k
 
 **The pilot, 20 units (`pilot.json`: 10 mercs, 8 thralls, 2 shapeshifters):** 60 calls, no error, 14 pictures each; height from the idle on 15, from talk and the walk on 5. Of the 40 pairs 35 were found in the pixels (28 at Haiku's mark, 7 by the soles), 4 `read`, 1 `belt`. The ground came out level within 1 to 3% though the search is not told to. Laid on the body's middle instead, the planted foot slid 20 to 60% of the height in most attacks. Page: https://claude.ai/artifact/L2tAWzweApKSLLFnY6rnCZ (`page/demo.py`). **Accepted** (29 December 2026, the designer: "they look great, good job.").
 
-## Paused
+## The read of everybody
 
-**The read is paused (29 December 2026, 16:33)** until the designer rules on the full list of what it asks ([effect-points.md](../../docs/design/effect-points.md); through folder 4's session: "ok tell the other session to pause until we rule on this i think"). Read so far: 130 sheets, and the 922 of E-0658. The cutting alone goes on. Whatever was read before stands on the old cut: read all of it again. *Claude's* gaps in the question, sent to that session: where the tool meets the work; a box round a second figure; held thing and hands in front of or behind the body; a thing that changes hands in the attack pair. After the ruling: change the question in `fxlib.py`, read what is read already again for the new part, then `SLOTS=12 ./go.sh`.
+**Running since 18:46 on 29 December 2026** (D-1103 point 3787: the designer accepted the 16-person demo and had the read resumed). The question, the table's columns and the reader are [E-0738](../E-0738-the-sprite-question-second-version-left-and-right-waist-hidd/README.md)'s (`final.py`), on this folder's cut-outs: `SLOTS=8 ./go.sh`; answers `raw/raw2/`, data `raw/data2/`, log `raw/read2.log`. Everybody is read anew: the 130 of the first question (`raw/raw`) and the 922 of E-0658 no longer count. This folder's `fxlib.py`, `read.py` and `pairs.py` are the pilot's; for the final answers use E-0738's (`import final, pairs`: the paths are then right).
 
 The whole procedure, for v6's live pictures: [live-pictures.md](../../docs/design/live-pictures.md).
 
 ## Next
 
-1. The bulk read; then the 922 pair calls; `read.py build`; `pairs.py` over all; read once more what failed (E-0658 `mend.py`).
-2. The enemies: their own layout (four over three), no pair but wind-up and attack.
-3. The set: the cut sheets as WebP with one data file each; then the magenta PNGs to Drive (`docs/archive.md`).
+1. When the cutting ends: `lines.py`, `lost.py`, `gaps.py` over all, and the bad ones again.
+2. When the read ends: `final.py build`; the pairs over all; read once more what failed.
+3. The enemies: their own columns first, their own layout (four over three), no pair but wind-up and attack.
+4. The set: the cut sheets as WebP with one data file each; then the magenta PNGs to Drive (`docs/archive.md`).
