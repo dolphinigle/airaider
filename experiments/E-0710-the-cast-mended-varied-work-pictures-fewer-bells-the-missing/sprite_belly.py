@@ -17,7 +17,7 @@ S=[(r'pot hugged on her belly','pot hugged against her front'),(r'hugging it to 
 def woman(v):
     for a,b in S: v=re.sub(a,b,v)
     return v[:1].upper()+v[1:] if v[:1].islower() and not v.startswith(('the ','one ','jacket','tunic','waist','belly')) else v
-def man(v): return re.sub(r'\bbig belly\b','belly',re.sub(r'\b(?:big|huge|great|vast),? (?:(firm|hard),? )?round(,? (?:firm|hard|\w+))? belly\b',lambda m:' '.join(z for z in(m[1],'round'+(m[2] or ''),'belly') if z),v)).replace('round paunch','round belly')
+def man(v): v=re.sub(r'\b(?:big|huge) ((?:armoured|hard|bare scarred|wet)? ?)belly',r'\1belly',v).replace('a hard belly','a hard round belly').replace('a bare scarred belly','a round, bare, scarred belly'); return re.sub(r'\bbig belly\b','belly',re.sub(r'\b(?:big|huge|great|vast),? (?:(firm|hard),? )?round(,? (?:firm|hard|\w+))? belly\b',lambda m:' '.join(z for z in(m[1],'round'+(m[2] or ''),'belly') if z),v)).replace('round paunch','round belly')
 if sys.argv and os.environ.get('FIX'):
     n=collections.Counter(); C=collections.defaultdict(dict)
     for L,fn in((a,woman),(b,man)):
