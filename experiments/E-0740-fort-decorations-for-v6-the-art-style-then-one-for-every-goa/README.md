@@ -43,6 +43,6 @@ The style: like the people. The kind of things: waits for the designer.
 
 ## Next
 
-**Now:** `skills.txt`, the 21 skill rewards (point 3777), waits for the designer.
+**Now:** `skills.txt`, the 21 skill rewards, legendary things (points 3777, 3778), waits for the designer.
 
 The list of 157, one plain sentence each: the 21 skill rewards first, each for its skill's room; nothing drawn before the list is read. Each row names its effect.
