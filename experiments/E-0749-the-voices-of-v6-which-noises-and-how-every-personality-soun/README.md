@@ -39,6 +39,12 @@ The designer, 2026-12-29 (D-1103 point 3824): "pls propose in that artifact ALL 
 
 **The tsundere in full** (`record.py`, tab "Hear the tsundere"): 50 of 50 clips, $0.0065, about 6 minutes in the batch; none silent, 0.3 to 2.6 seconds each. A second Gemini wrote down the words: right in nearly all, but it is no judge of noises. To listen to: "But..." (0.3 s, heard as music) and "N-no..." (heard as laughing). Waits for the designer's ear.
 
-**Heard** (point 3833): the fight noises are bad, "probably because you did not give context"; "Ow!" extremely bad; knocked out must be words. **Round 4** (`attack.py send`, `get`): the fight noises again with what is happening in the direction, two ways each, 26 clips, on the tab "Fight noises again". 26 of 26 made, none silent; the first long battle cry runs 5.8 s, too long for a blow. Waits for the designer's ear.
+**Heard** (point 3833): the fight noises are bad, "probably because you did not give context"; "Ow!" extremely bad; knocked out must be words. **Round 4** (`attack.py send`, `get`): the fight noises again with what is happening in the direction, two ways each, 26 clips, on the tab "Fight noises again". 26 of 26 made, none silent; the first long battle cry runs 5.8 s, too long for a blow. **Heard** (point 3834): "mostly workable"; "Haaah!" bad and "HAAAH!" like another person; "short, sharp" makes a grunt weird; the big blow must be words.
+
+**Google's guide, read again** (ai.google.dev, speech generation, 2026-12-29): "Test plain TTS first ... most requests need no style instruction at all"; a direction is a short tweak ("casual, friendly"), the same short words reused; "extra prompt text increases drift"; the feeling is written into the line; shorter turns rather than stronger directions.
+
+**The pool:** `pool.txt`, checked by `pool.py`: words and noises by kind and manner of speaking, from every text box of the Awakening script (51,545 different ones, gone through by script: openings of up to four words that several boxes share, every spelled noise, every battle shout, the retreat and level-up lines). Everyday words only. The game's fight cries are sound only, so they are not in the script.
+
+**Round 5** (`fight.py send`, `get`): the fight set with bare directions, 10 noises, two takes each.
 
 After it is heard: the lines of the others.
