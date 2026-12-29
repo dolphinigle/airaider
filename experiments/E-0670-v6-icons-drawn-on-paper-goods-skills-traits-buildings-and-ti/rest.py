@@ -58,6 +58,7 @@ PLAIN = {n: f'b-{i % 14:02}-{i // 14}' for i, n in enumerate(p.BLD)}  # every bu
 PLAIN |= {'Laundry': 'r-pal-0', 'Captive Classroom': 'r-pal-1'}
 for n in p.BLD: W['Buildings', n] = 'on-' + n.lower().replace(' ', '-').replace("'", '')  # on its family's sign (signs.py)
 for n in T['Faction marks']: W['Factions', n] = 'fac-emblem-' + n.lower().replace(' ', '-') + '-full'  # on the final cloth colours (points 2692, 2707)
+for i, n in enumerate('Empire Tribes Woods Throne Horde Jarldom'.split()): W['Embassy, empty and winter tiles', 'Embassy wagons: ' + n] = f'wg-{i // 4}-{i % 4}'  # the final marks and colours (wagons.py, point 3667)
 if __name__ == '__main__':
     for s, m, b in S:
         if not os.path.exists(f'raw/pics/{s}.png'): open(f'prompts/{s}.txt', 'w').write(m([T[g][n] for g, n in b]))
