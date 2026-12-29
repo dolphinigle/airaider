@@ -2,6 +2,8 @@
 
 The production game uses a Godot 4 .NET desktop host. The [architecture decision](../docs/decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) defines the host, simulation and content layout.
 
+**The rules of the game:** [v6-rules.md](../docs/design/v6-rules.md) has every rule that differs from v5; the rest works as in v5 ([the design pages](../docs/design/README.md)). How each screen looks and works: [concept-art.md](../docs/design/concept-art.md). What is left: [v6-todo.md](../docs/v6-todo.md).
+
 The [music guide](tools/music/README.md) covers the offline soundtrack, adding recordings and running the exported Godot playback check. The [music director](apps/game/music/music_director.tscn) is the desktop component to instance when the production hold and quest scenes are assembled.
 
 The [sound design](../docs/design/sound.md) says what plays when in the interface, the quests and the fights. The [sound guide](tools/sound/README.md) covers its data and files in `apps/game/sound`; the player itself is still to be written.

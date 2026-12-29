@@ -7467,3 +7467,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3746. **What the AI makes in the game follows the rules by which we make the same thing** (2026-12-29, the designer; E-0736). Verbatim: "add a new ruling: when designing AI generated stuffs, do check how we do it and mimic the rules/etc as close as possible. for exmaple when designing ai for making poses, check how we do poses and make it as close as possible."
 
 3747. **A dedicated Goods page is missing and gets concept art after the rules** (2026-12-29, the designer; E-0736). Verbatim: "also we are missing a dedicated GOODS page, need to conceptualize after this." What exists: the goods bar on the fort, the full goods list that opens from it (point 2504) and a good's popup (point 3663). v6-todo A8.
+
+3748. **The rules that v6 changes are approved and stand in the implementor's notes** (2026-12-29, the designer; E-0736, on point 3724). Verbatim: "ok go ahead and put them int hte notes." All 84, with the gaps Claude filled, are in [v6-rules.md](../design/v6-rules.md), the core document; the page they were read on is only a copy.

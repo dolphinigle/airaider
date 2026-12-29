@@ -414,6 +414,7 @@ Rules:
 - **Start a screen from why the player opens it, written as a short list, before any picture.** A handsome painting of one pupil and one teacher was "really not functional": it had no way to choose who learns. Five plain wants (a skill needed, somebody behind, an empty place, the cost, what runs now) gave a mock whose idea was accepted at once; after that only its frame had to match a sister screen, done fastest by building on that screen's own style sheet. (E-0721)
 - **A new list in an accepted look: list what the old version can do and what the player comes for, then a clickable mock with the accepted screen's own code.** The captive list was accepted in three rounds without a painting; the changes were a missing fact in the rows, a colour too faint at the size shown, and two things too many. (E-0723)
 - **A screen about money starts with how the money works.** The first AI credit pictures were drawn before the rules and were parked; with the price, what Steam allows and what a use costs settled first, the screens were accepted in one round. (E-0724)
+- **Rules spread over many notes are best read by the designer as one list.** Each beside what v5 does, with Claude's own gaps marked: one reading of 80 lines corrected about ten that had stood in the notes for days or weeks (E-0736)
 
 ## Doesn't work
 

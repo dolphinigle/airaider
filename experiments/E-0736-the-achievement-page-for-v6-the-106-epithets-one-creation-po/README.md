@@ -2,10 +2,10 @@
 id: E-0736
 title: The Achievement page for v6: the 106 epithets, one creation point each
 date: 2026-12-29
-status: running           # planned | running | done | abandoned
+status: done           # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: How do the 106 achievements look on one page, and are the v6 rules listed beside it right?
-verdict:
+verdict: The painted Achievement page is accepted, and the 84 rules v6 changes are approved and stand in docs/design/v6-rules.md
 decisions: []
 commit:
 ---
@@ -17,7 +17,7 @@ The designer (D-1103 point 3723): the epithets become an Achievement page, 1 cre
 ## Setup
 
 - **The Achievement page, to click:** https://claude.ai/artifact/BGEdRiHbyHk6NBVmmNsNS7. `mock/build.py` (names and deeds from `docs/design/epithets.md`, the look of the Goals menu from E-0701, icons from E-0670, the epithet events' own pictures from E-0553), then `mock/pack.py` for the page online. Checks: `look.mjs` (what is cut, pictures of each page), `web.mjs` (the packed page).
-- **The rules page:** https://claude.ai/artifact/1JX3CyAxH4KSPqvpXU3KhN, source `rules/index.html` (also in `airaider-splash/pages/v6-rules/`). read by the designer on 29 December; the corrections (points 3736 to 3746) are in it, marked "Changed". Not in the implementor's notes until the designer says yes.
+- **The rules page:** https://claude.ai/artifact/1JX3CyAxH4KSPqvpXU3KhN, source `rules/index.html` (also in `airaider-splash/pages/v6-rules/`). read by the designer on 29 December; the corrections (points 3736 to 3746) are in it, marked "Changed". **Approved (point 3748) and now in [v6-rules.md](../../docs/design/v6-rules.md), the truth; the page is a copy.**
 
 ## Result
 
@@ -34,4 +34,4 @@ The designer (D-1103 point 3723): the epithets become an Achievement page, 1 cre
 
 ## Next
 
-The designer's word on the rules page; then the rules go into the implementor's notes.
+The Goods page (point 3747), in its own experiment.

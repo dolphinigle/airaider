@@ -71,16 +71,13 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 ### To build
 
-**Every rule of C9 and C24 in one list:** [v6 rules to check](https://claude.ai/artifact/1JX3CyAxH4KSPqvpXU3KhN), waiting for the designer; after their yes it goes into the implementor's notes (pt 3724, E-0736).
-
 The game itself, from the accepted screens and rules. The designer's notes that no screen shows:
 
 | | What | Notes |
 |---|---|---|
 | C8 | **The AI server,** with a switch for every use of the AI; what it makes follows our own rules for the same thing (pt 3746) | FT-064, FT-086 |
-| C9 | **Rules that change from v5:** people leave and sales happen at End week, no Power number, undo a toggle bought with Prestige, demolish a second Dormitory or Prison, toggles take goods before needs, a warning before a building nobody can work in, all requests from the Contracts Office, the Bestiaries and new bonuses for eight Prestige buildings | FT-113, FT-114, FT-123, FT-130, FT-139, FT-146, FT-148, FT-125, FT-149 |
-| C24 | **More rules that change:** a season lasts 4 weeks, so a year 16; the year's first week has no events; two lessons at once in each training building, one pupil and one teacher each; the Contracts Office always has one request for goods and one for a loan; relics by their 66 effects, never by the AI; only real quests have texts; the first epithet of a kind brings an event and is news, later ones are small news; an improvised attack loses a third, not half | pts 2001, 3419, 3420, 3274, 2595; FT-134, FT-150; pt 3334 |
-| C25 | **The balance once more,** for all of C9 and C24 | after v5's balance; [balance.md](design/balance.md) |
+| C9 | **Every rule that changes from v5** (approved, pt 3748): 84 lines, each with its source | the core document: [v6-rules.md](design/v6-rules.md) |
+| C25 | **The balance once more,** for all of C9 | after v5's balance; [balance.md](design/balance.md) |
 | C10 | **Words and numbers:** rounded numbers on the screen, exact ones in the details, whole ones inside (pt 3744), "treasure chest" for lootbox, ordinary words on the screen for fan slang such as "bara", every building's description right | FT-052, FT-076, FT-081, FT-079, E-0730 `notes.md` |
 | C11 | **Quests:** a faster and smarter success chance, "Skip battle" beside "Skip quest", one music a quest, firearms and other shots | FT-157, FT-169, FT-111, FT-083 |
 | C12 | **Polish:** things move as they would by hand (the paper unfurls), building is animated, a build shows at once | FT-170, FT-057, FT-069 |
