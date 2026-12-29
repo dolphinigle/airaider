@@ -17,7 +17,7 @@ The designer (D-1103 point 3723): the epithets become an Achievement page, 1 cre
 ## Setup
 
 - **The Achievement page, to click:** https://claude.ai/artifact/BGEdRiHbyHk6NBVmmNsNS7. `mock/build.py` (names and deeds from `docs/design/epithets.md`, the look of the Goals menu from E-0701, icons from E-0670, the epithet events' own pictures from E-0553), then `mock/pack.py` for the page online. Checks: `look.mjs` (what is cut, pictures of each page), `web.mjs` (the packed page).
-- **The rules page:** https://claude.ai/artifact/1JX3CyAxH4KSPqvpXU3KhN, source `rules/index.html` (also in `airaider-splash/pages/v6-rules/`). 78 rules in 11 groups, 17 of them with a gap filled by Claude, three questions. Not in the implementor's notes until the designer says yes.
+- **The rules page:** https://claude.ai/artifact/1JX3CyAxH4KSPqvpXU3KhN, source `rules/index.html` (also in `airaider-splash/pages/v6-rules/`). 80 rules in 11 groups, 18 of them with a gap filled by Claude, three questions. Not in the implementor's notes until the designer says yes.
 
 ## Result
 
@@ -30,8 +30,8 @@ The designer (D-1103 point 3723): the epithets become an Achievement page, 1 cre
 
 **The designer (points 3728, 3729):** "looks good", with the point on each card in place of a sentence, and the whole tab hidden until the first achievement is earned. Both are in the mock.
 
-**The painting:** `prompts/page-1.txt`, `draw.sh page-1 1672x941 raw/ref/plan.png raw/ref/goals.png` (the mock's Quests page as the plan, the accepted Goals menu for the look; Codex, $0, 97 seconds). Haiku read all 16 cards: every word as in the plan, earned and not earned easy to tell apart. It is the first button on the mock's page and waits for the designer.
+**The painting:** `prompts/page-1.txt`, `draw.sh page-1 1672x941 raw/ref/plan.png raw/ref/goals.png` (the mock's Quests page as the plan, the accepted Goals menu for the look; Codex, $0, 97 seconds). Haiku read all 16 cards: every word as in the plan, earned and not earned easy to tell apart. It is the first button on the mock's page. **Accepted (point 3730):** `docs/img/concept-art/screens/goals-6-achievements.jpg`, notes in [concept-art.md](../../docs/design/concept-art.md) "The achievements".
 
 ## Next
 
-The designer's word on the painting and on the rules page; then the rules go into the implementor's notes.
+The designer's word on the rules page; then the rules go into the implementor's notes.

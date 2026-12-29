@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 0 | 0 | 125 | 6 | 8 | 43 | 182 |
+| 0 | 0 | 126 | 6 | 8 | 43 | 183 |
 
 ## Starting the game
 
@@ -16,6 +16,7 @@
 | Done | Save, load and settings | Slots and autosaves; company name, AI, sound, credits, difficulty | `screens/dialog-3-load.jpg`, `screens/dialog-4-options.jpg` | They use the general dialog (pt 2567) | SaveSlots.tsx:16, shell.tsx:304 |
 | Done | Goals at the top right | Up to five active goals as seals, the step to do now under them; a card the game brings up when it is needed (pt 3014) | `screens/goals-1-fort.jpg`, `screens/goals-2-card.jpg` | Accepted (pt 3090, E-0701, FT-132); in place of v5's hint strip | common.tsx:70 |
 | Done | The Goals menu, and a goal finished | Your list at the side, the open goals beside it, scrolling; the celebration with the points for character creation | `screens/goals-3-menu.jpg`, `screens/goals-4-finished.jpg` | Accepted (pt 3090, E-0701) |  |
+| Done | The Achievement page | The 106 epithets, a point for each, in five groups; the second tab of the Goals menu, hidden until the first is earned | `screens/goals-6-achievements.jpg` | Accepted (pt 3730, E-0736); the clickable mock shows the other groups |  |
 | Done | The goals' drawings | A woodcut for each of the 51 goals, and the points star | `screens/goals-5-drawings.jpg` | Accepted (pt 3090, E-0701); each alone in goals/ |  |
 
 ## The frame round every screen

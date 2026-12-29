@@ -157,6 +157,8 @@ Mercs and thralls both; Never Again only mercs, as a freed thrall is a merc. All
 
 ## For the builder
 
+- **Checked once a week, when the week ends, and at no other time (point 3731, for efficiency).** All epithets, everybody, in one go for the screen after End Week. *Claude's reading:* a deed of a moment (a check passed at 1%, a win with 1 HP left) leaves a mark on the person when it happens and the check reads the marks; what a person has or is (a relic, a skill's level) counts as it stands then. The name, the event and the achievement follow from this check.
+
 - **Which name shows** (point 3304): the latest epithet earned, until the player picks another they have. *Claude's reading:* a picked name stays when a new one is earned.
 - **No two people in the company wear the same name:** a written name already in use is skipped.
 - **The AI's call gets:** the deed and "What is also true"; merc or thrall; gender; archetype or disposition with its Who and Talks ([archetypes.md](archetypes.md)); persona and bio; the skill or fighting style; the names already worn; two or three written names for the same person and deed as examples. It gives back one name of one to four plain words, said between the first and last name. For twenty years, the core rule under Names, and the call never mentions the years.
