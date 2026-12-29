@@ -1,8 +1,10 @@
 # Particles: the core document
 
+**In one line: a picture gets kinds from section 2; an attack gets a way, what flies, a path and what comes off it from section 3; the element, the ability and who is hit the game knows itself.**
+
 Every effect the game lays over a picture or plays in a fight, in one place: the list, what is asked of each kind of art, how the effects play, and how they sound. Asked for by the designer ("you definitely need a core particles document for this", D-1103 point 3791).
 
-**State: a proposal, waiting for the designer (29 December 2026).** Everything moving: [Every effect in the game](https://claude.ai/artifact/WgrYCm2c75AzUqHUaoV1A7). Until the list is accepted no picture is read for effects: the read of the merc and thrall sprites (E-0737, E-0738) is paused, since the list is part of its question.
+**State: a proposal, second round, waiting for the designer (29 December 2026).** The first round left the attacks out; the designer: "we want this to be the final set of particle effects to be added that youll use to ask haiku/yoursel fto classify / which obviously includes attacks? / which reminds me attacks can have elements" (point 3795). Everything moving: [Every effect in the game](https://claude.ai/artifact/WgrYCm2c75AzUqHUaoV1A7). Until the list is accepted no picture is read for effects: the read of the merc and thrall sprites (E-0737, E-0738) is paused, since the list is part of its question.
 
 **Where the rest is:** which art gets its look and how far it is: [effect-points.md](effect-points.md). The columns of the sprites' table: [sprite-columns.md](sprite-columns.md). Weapon trails and what flies: effect-points.md and [presentation.md](presentation.md) "Effects". The six damage colours: [damage-types.md](damage-types.md). How a hit becomes a timed beat (trails, projectiles, impacts, attachments): [unit-effects-system](unit-effects-system.artifact.html), still right for v6. v5's stand-ins: `v5/src/web/stage/particles.js`.
 
@@ -28,7 +30,7 @@ Every effect the game lays over a picture or plays in a fight, in one place: the
 | `flame` | a torch, candle, campfire, anything on fire | flickering tongues and a warm light | all the while | yes | yes | `room-fire` |
 | `embers` | glowing coals, a stirred fire, a forge | small glowing bits rise and go out | both | yes | yes | `room-fire` |
 | `sparks` | metal on metal or stone, a grindstone | bright bits fly and die at once | both | yes | yes |  |
-| `smoke` | a pipe, incense, a fire just out, something smouldering | a slow plume that spreads | all the while |  | yes |  |
+| `smoke` | a pipe, incense, a fire just out, a gun just fired | a slow plume that spreads | all the while |  | yes |  |
 | `steam` | hot food or drink, a kettle, a hot bath | white puffs, quick and soon gone | all the while |  | yes | `room-steam` |
 | `ash` | a burnt or burning place | grey flakes sink slowly | all the while |  |  |  |
 | `lava` | molten rock or metal | a breathing glow, slow blobs | all the while | yes |  | `room-lava` |
@@ -91,8 +93,9 @@ Every effect the game lays over a picture or plays in a fight, in one place: the
 | `stone chips` | a pick or chisel on rock | chips fly off | burst |  | yes |  |
 | `grit` | a cracked ceiling, a leaning wall, a loose rock heap | a little falls now and then | all the while |  |  |  |
 | `shards` | glass, pottery or ice that breaks | sharp bits fly and fall | burst |  | yes |  |
-| `threads` | cloth, yarn, lace or rope being cut, torn or shaken | short ends float down | burst |  | yes |  |
-| `paper` | loose pages, cards, confetti, ribbons | sheets turn over as they fall | both |  | yes |  |
+| `scraps` | armour, chain, a buckle, scales, horn, bone, wax or stuffing that breaks off | small hard pieces fly and drop | burst |  | yes |  |
+| `threads` | cloth, yarn, lace, ribbon or rope being cut or torn | short ends float down | burst |  | yes |  |
+| `paper` | loose pages, cards, confetti | sheets turn over as they fall | both |  | yes |  |
 | `coins` | coins tossed, poured or counted | they spin, fall and bounce | burst |  | yes |  |
 | `crumbs` | food being eaten, cut or thrown | bits drop | burst |  | yes |  |
 
@@ -100,7 +103,7 @@ Every effect the game lays over a picture or plays in a fight, in one place: the
 
 | Kind | On a picture | What moves | Plays | Light | On people | Sound |
 |---|---|---|---|---|---|---|
-| `magic` | a spell, a blessing, an enchanted thing | sparkles in the colour of the magic | both | yes | yes |  |
+| `magic` | a spell, a blessing, a charm at work | sparkles in the colour of the magic | both | yes | yes |  |
 | `lightning` | storm magic, a charged coil | small arcs jump | both | yes | yes | `room-arcs` |
 | `wisps` | a ghost, a soul, a will-o'-the-wisp | pale lights swim about | all the while | yes | yes |  |
 | `shadow` | living darkness, a rift, a dark altar | dark smoke seeps out | all the while |  | yes |  |
@@ -121,20 +124,189 @@ Every effect the game lays over a picture or plays in a fight, in one place: the
 
 | Kind | On a picture | What moves | Plays | Light | On people | Sound |
 |---|---|---|---|---|---|---|
-| `poison` | poison, acid, a foul smell, a toxic vat | sick green vapour curls | all the while |  | yes |  |
+| `poison` | poison, acid, a foul smell, rot | sick green vapour curls | all the while |  | yes |  |
 | `blood` | a fresh wound, a butcher's hook | slow dark drops | all the while |  | yes |  |
 
 <!-- /kinds -->
 
-*Left out:* explosions and hits (made by the game, section 4), portals and cobwebs (too rare in the texts), blushes and anger marks (the artist draws faces).
+*Left out:* portals and cobwebs (too rare in the texts), blushes and anger marks (the artist draws faces).
 
-**How it was made (E-0741):** v5's 39 kinds and the 37 of the sprites merged; words counted in 93,489 texts (sprites, rooms, curios, fort rooms, decorations); 1,000 texts by chance read by Haiku with no list shown, to see what it names by itself (new from that: threads, shards, straw, seeds); the lists of Minecraft, Terraria and Darkest Dungeon 2 (new: stars, butterflies, hearts, dizzy). RimWorld's and Stardew's own lists could not be read. Tried on 32 people and 19 rooms and curios: nothing fell outside it.
+**How it was made (E-0741):** v5's 39 kinds and the 37 of the sprites merged; words counted in 93,489 texts (sprites, rooms, curios, fort rooms, decorations); 1,000 texts by chance read by Haiku with no list shown, to see what it names by itself (new from that: threads, shards, straw, seeds); the lists of Minecraft, Terraria and Darkest Dungeon 2 (new: stars, butterflies, hearts, dizzy). RimWorld's and Stardew's own lists could not be read. **The last check, 1,200 fresh texts, enemies among them for the first time:** 21 words fell outside, most of them hard bits of armour, horn, bone and wax that break off: new, `scraps`. The rest hang and sway, or fly in an attack.
 
-## 3. What is asked of each kind of art
+## 3. Attacks
+
+Every merc, thrall and enemy has one attack, drawn as a wind-up and an attack. **Asked of the table:** the way, what flies (how many, together or one by one, the path, its own colour), and what comes off it. **Asked of Haiku:** the places (where the weapon is held, its end, where a shot leaves). **Never asked:** the element.
+
+### How it is done
+
+<!-- ways -->
+
+| Word | What it covers | What is seen |
+|---|---|---|
+| `swing` | a blade, axe, club, tail or any held thing swept round | a sweep behind it |
+| `thrust` | a spear, rapier, horn or anything pushed point first | a thin straight streak, a ring where it goes in |
+| `slam` | brought down hard on the enemy or the ground, a stamp, a body dropped on them | a thick sweep, cracks and dust |
+| `lash` | a whip, chain, rope, flail or tongue that stays in the hand | a curling line, a crack at the tip |
+| `push` | a shield, a wall or something big shoved | a flat wave of air |
+| `strike` | a fist, foot, knee, head or the whole body | a short smear, a round burst of air |
+| `claw` | claws or nails | four thin scratches |
+| `bite` | teeth, a beak, jaws | two rows closing |
+| `shoot` | a bow, crossbow, gun, sling, cannon or blowpipe | a flash or a ring at the weapon |
+| `throw` | anything let go of by hand or flung out of a vessel | the open hand |
+| `cast` | magic sent out by a hand, a staff, a book, a look | it gathers first, then goes |
+| `breathe` | out of the mouth or a nozzle: flame, water, spit, gas | it pours out |
+| `sound` | a voice, a horn, a bell, an instrument is the weapon | rings go out |
+| `creature` | an animal, a spirit or a servant does it | a streak behind the creature |
+
+<!-- /ways -->
+
+### What flies at the enemy
+
+Nothing, when a weapon, the body or something still held strikes them.
+
+<!-- flies -->
+
+| Word | What it covers | What is seen |
+|---|---|---|
+| `arrow` | an arrow, a dart | a thin line you can follow |
+| `bolt` | a crossbow bolt, a harpoon, a hook | too fast to follow |
+| `bullet` | a shot of lead, a cannonball | a bright streak |
+| `knife` | a throwing knife, a scalpel | it spins |
+| `star` | a throwing star | it spins |
+| `axe` | an axe, hammer or club that is thrown | it tumbles |
+| `spear` | a spear, javelin, trident, lance of magic | a long streak |
+| `disc` | a ring, hoop, boomerang, plate, wheel | it whirls |
+| `stone` | a rock, a brick, any hard lump, ice too | it tumbles |
+| `card` | a card, a page, a paper charm | it flutters straight |
+| `bottle` | a flask, a jar, an egg: it breaks and what is in it splashes | it tumbles, then breaks |
+| `bomb` | it explodes | it tumbles with a fuse, then a blast |
+| `net` | a net, a web | it opens in the air |
+| `thing` | any other object: a pan, a fruit, a shoe, a lantern, coins | it tumbles |
+| `ball` | a ball of magic, fire or snow | a glowing ball with a tail |
+| `shards` | needles, thorns, splinters, seeds, many small sharp bits | a fan of thin splinters |
+| `beam` | a ray of light, a straight line of magic that holds | it reaches out and holds |
+| `stream` | a jet that keeps coming: flame, water, wind, gas | it widens towards the enemy |
+| `lightning` | a bolt of lightning | a zigzag, there at once |
+| `wave` | a wall of water, flame, earth, shadow or wind that rolls on; a flying cut of a blade | a crescent that grows |
+| `ring` | sound or force that spreads: a shout, a note, a palm in the air, a ring of light | rings that widen |
+| `splash` | one throw of a liquid, mud or ink | a lump that breaks into drops |
+| `cloud` | powder, gas, smoke, darkness, a swarm, petals or leaves in a whirl | it rolls over and stays a moment |
+| `whip` | a rope, ribbon, vine, chain or thread of magic or liquid | a curling line |
+| `hand` | a fist, a claw or jaws made of magic | it grows and closes |
+| `creature` | a spirit or an animal that rushes at them | it runs or flies at them with a streak behind |
+| `pillar` | light, flame or water that stands over the enemy | a column from sky to ground |
+| `spikes` | roots, ice, stone, bones or blades that come out of the ground | they burst up one after another |
+| `mark` | a rune, a curse, a hex that simply appears on the enemy | it is drawn on them and flares |
+
+<!-- /flies -->
+
+### How it gets there
+
+<!-- paths -->
+
+| Word | What it covers |
+|---|---|
+| `straight` | the usual way |
+| `arc` | lobbed, thrown high |
+| `ground` | along the ground |
+| `above` | down from the sky onto the enemy |
+| `below` | up out of the ground under the enemy |
+| `there` | simply there, no way between |
+
+<!-- /paths -->
+
+### What comes off it, and its own colour
+
+- **What comes off it:** one kind of section 2, because of what the thing is made of: a burning axe `embers`, a wave of rose petals `petals`, a flung jug of wine `drips`. Nothing for plain steel, wood and stone.
+- **Its own colour:** only when it is made of something that has one (red pepper, black ink, tea). Plain magic and plain steel have none.
+
+### The element, over all of it
+
+The element comes from the fighter ([damage-types.md](damage-types.md): Physical for Melee and Ranged, one of four for Magic, Spirit for Spirit) or from the Element mod on the weapon. **Any element goes with any way and anything that flies.** The thing keeps its own colour; the element colours the edge, the bits and the burst. Plain magic is wholly in the element's colour.
+
+<!-- elements -->
+
+| Element | Wind-up | Trail | Burst | After | Bits (kinds of section 2) | Sound |
+|---|---|---|---|---|---|---|
+| **Physical** | nothing | steel-white, sheds nothing | white sparks and a ring; dust from a heavy blow | the victim's own bits (below) | `sparks`, `dust` | `land-<weapon>` |
+| **Fire** | the weapon smoulders, a flame grows in the hand | a flame edge that sheds embers | a flare and flying embers | a scorch that smokes | `embers`, `flame` | `land-spell-fire` |
+| **Frost** | cold air sinks from it, rime creeps along | a pale edge that sheds snow and glitter | ice shards and a cold puff | rime on the victim, then gone | `frost`, `snow`, `shards` | `land-spell-frost` |
+| **Lightning** | small arcs jump along it | a jagged edge that sheds arcs | arcs crawl over the victim | a last crackle | `lightning`, `sparks` | `land-spell-storm` |
+| **Dark** | dark smoke gathers inward | a purple edge that leaves smoke | smoke drawn inward, then thrown out | a dark wisp rises | `shadow`, `curse` | `land-spell-dark` |
+| **Spirit** | light gathers, a ring on the ground | a gold edge that leaves sparkles | a gold flash and a column of light | sparkles settle | `magic`, `glint` | `land-spell-spirit` |
+
+<!-- /elements -->
+
+### Who is hit
+
+<!-- bodies -->
+
+| Made of | Who | Bits | What is seen | Sound |
+|---|---|---|---|---|
+| **Flesh** | all people and animals: mercs and most enemies | `blood` | a few small drops, never a spray | `body-flesh` |
+| **Dead flesh** | Zombies, Vampires | `blood` | the same, dark and slow | `body-flesh` |
+| **Bone** | Skeletons | `dust`, `wood chips` | pale chips and dust | `body-bone` |
+| **Stone or clay** | Gargoyles, Golems of stone and clay | `stone chips`, `dust` | chips and grit | `body-stone` |
+| **Metal** | Constructs, iron Golems, plate armour | `sparks` | sparks, a clang | `body-metal` |
+| **Shell** | Insects, crabs and turtles | `shards`, `drips` | bits of shell, a pale drop | `body-shell` |
+| **Plant** | Plants, wooden totems | `leaves`, `wood chips` | leaves and splinters | `body-plant` |
+| **Slime** | Slimes, much of the Eldritch | `splash`, `drips` | a splat in the body's own colour | `body-slime` |
+| **Mist or light** | Ghosts, Spirits | `wisps` | pale wisps tear off, nothing falls | `body-spirit` |
+
+<!-- /bodies -->
+
+### What each ability adds
+
+All 29 abilities of the game, for mercs and enemies alike.
+
+<!-- abilities -->
+
+| Ability | Where | What is seen | Sound |
+|---|---|---|---|
+| **Attack** | one enemy | the attack as the table says |  |
+| **Heavy Attack, Slow Cleave** | one enemy, or two | a longer wind-up, everything half as big again, the screen shakes a little |  |
+| **Quick Attack** | one enemy | a short wind-up, everything smaller and thinner |  |
+| **Cleave, Double Attack** | the first two enemies | a sweep goes through both; a shot, a throw or a spell goes out twice |  |
+| **Area Attack, Slow Area Attack** | every enemy | a sweep that grows across all; one flying thing each; a ball bursts once over all; a beam sweeps; lightning jumps on; a stamp runs along the ground |  |
+| **Stun, Area Stun** | whoever is hit | a white ring knocks outward, dizzy stars | `debuff-stun` |
+| **Weaken, Area Weaken** | whoever is hit | the dull violet haze sinks down | `debuff-weaken` |
+| **Mark** | one enemy | the red mark is stamped over the head | `debuff-mark` |
+| **Harm over time (DoT, Pure DoT, Slow Pure DoT, Area DoT)** | whoever is hit | a light hit; then the element's bits keep coming off the victim for 3 seconds | `debuff-poison` |
+| **Guard, Shield Wall, Brace** | the user | the pale shield of light rises after the blow; Shield Wall's is bigger, Brace's only flashes | `ward` |
+| **Spikes** | the user | a ring of thorns flashes when struck |  |
+| **Self Heal, Heal** | the user, or the most hurt ally | green-gold sparkles; to an ally a thread of light runs first | `heal` |
+| **Ward** | the ally in front | a thread of light, then the shield | `ward` |
+| **Rally** | the other allies | rings from the user; gold streaks rise on each | `buff` |
+| **Inspire, Empower** | the other allies, or one | a thread of light to each, gold streaks rise | `buff` |
+| **Execute** | one enemy | the more hurt the victim, the bigger the burst |  |
+| **Berserk** | the user | red steam from the head, more with every wound |  |
+
+<!-- /abilities -->
+
+### What each mod adds
+
+<!-- mods -->
+
+| Mod | Where | What is seen | Sound |
+|---|---|---|---|
+| **Element (Fire, Frost, Lightning, Dark)** | the weapon's working end, all the time | the element smoulders on it; the trail and the burst take its colour |  |
+| **Poisonous** | the weapon's working end | green drips; harm over time on the victim | `debuff-poison` |
+| **Leeching** | from the victim to the user | red drops fly back |  |
+| **Stunning, Weakening, Strengthening** | as the ability of that name | the same, smaller |  |
+| **Guarded** | the user | the shield flashes after the blow | `ward` |
+| **Berserking, Executioner** | as Berserk and Execute | the same, smaller |  |
+| **Potent, Heavy, Quick, Keen, Slow Start, Lumbering** | the attack itself | only its size and speed; nothing extra |  |
+| **The passive ones (Strong, Tough and the like)** | the unit | nothing |  |
+
+<!-- /mods -->
+
+**How the attack words were made and checked (E-0741 `final_check.py`, E-0738 `attackwords.py`):** 960 attacks by chance in Haiku's own words: more than a quarter of what flew had no good word in the first list of 19 (magic ropes, clouds, splashes, nets, everyday things thrown), and nothing said how it got there. The new list on 1,216 fresh attacks, all 95 styles and 480 enemies: **no word outside it.** Read twice: the way the same on 86%, what flies on 91%, the path on 87% (most of the rest: nothing flies, so no path), what comes off on 82%.
+
+## 4. What is asked of each kind of art
 
 | Art | The table says | The look marks |
 |---|---|---|
-| Mercs and thralls | held, struck, thrown, poured, others, in the air, heard; which effects | [effect-points.md](effect-points.md): body, hands, ends of weapons, trails, eyes, what hangs, each effect's place |
+| Mercs and thralls | held, struck, poured, others, in the air, heard; which effects; the attack (section 3) | [effect-points.md](effect-points.md): body, hands, ends of weapons, trails, eyes, what hangs, each effect's place |
 | Envoys | the same (the designer: "envoys only the sprite i think and its just a merc sprite so use the same rule") | the same, on the sprite only |
 | Enemies | the same | the same, for their own layout |
 | Quest rooms | which effects | each effect's place, size, colour, strength; up to four things that sway |
@@ -149,7 +321,7 @@ Every effect the game lays over a picture or plays in a fight, in one place: the
 - **Where rain and snow fall is not asked** (the designer: "id ont think its necessary? its already magenta right so itll just be in panorama?"). In the fort the openings are cut out and the weather is the panorama's. In a quest room the table's `cover` decides: outdoors it falls over the whole room, indoors not at all, half covered only behind the people (*Claude's*).
 - **The question for rooms and things:** `LOOK` in E-0741 `places.py`, with a grid of percents over the picture. Tried on 8 rooms: about 5 of 48 places wrong, a few lamps missed. To add before the big read: up to 14 places instead of 8, and code that checks a light is brighter than what is round it.
 
-## 4. What the game plays by itself
+## 5. What the game plays by itself
 
 No picture is looked at for these; the places are known. *The looks are Claude's; the designer sees them moving before they are final.*
 
@@ -290,21 +462,21 @@ No picture is looked at for these; the places are known. *The looks are Claude's
 
 <!-- /moments -->
 
-## 5. Sound
+## 6. Sound
 
 - **A fort room is heard only when the camera is close to it, or while its building's menu is open** (the designer: "sound effects in particular should work like in rimworld, its only when you zoom in there or opening their production buildings"). From afar only the land and the weather. Details: [sound.md](sound.md) "The fort".
 - **A room's own sound comes from its effects** (the Sound column above): at most one, the first of lava, fire, water, steam, bubbles, drips, swarm, arcs, as on the quests. The people working there sound by their own word, each blow, there and back, or all the while.
 - An effect with no sound in the list is silent.
 
-## 6. In Godot
+## 7. In Godot
 
 - One particle scene for each kind, taking a box, a colour and a strength; textured GPU particles, bloom, as E-0397 (point 195). An effect lies on its own picture's layer, under whatever stands in front (point 241).
 - **Settings** (*Claude's*): effects full, half or off; half also halves the numbers. The states of a fight stay readable with effects off, by their pills.
 - **Limits** (*Claude's*, to be measured): only what is on the screen runs; from afar the fort keeps its lights and smoke and drops the rest.
 
-## 7. Next
+## 8. Next
 
-1. The designer accepts the list and section 3.
+1. The designer accepts sections 2 to 4.
 2. The sprites' columns and the read start again (E-0738, folder 1), with the new list.
 3. Columns, then the look, for quest rooms and fort rooms; then curios.
-4. Section 4 as a moving demo, with the weapons' effects.
+4. Section 5 as a moving demo, with the weapons' effects.

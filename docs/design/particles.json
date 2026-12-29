@@ -43,7 +43,7 @@
   {
    "name": "smoke",
    "family": "Fire and heat",
-   "hint": "a pipe, incense, a fire just out, something smouldering",
+   "hint": "a pipe, incense, a fire just out, a gun just fired",
    "seen": "a slow plume that spreads",
    "sprites": true,
    "places": true,
@@ -535,9 +535,22 @@
    "demo": "bounce"
   },
   {
+   "name": "scraps",
+   "family": "Dust and bits",
+   "hint": "armour, chain, a buckle, scales, horn, bone, wax or stuffing that breaks off",
+   "seen": "small hard pieces fly and drop",
+   "sprites": true,
+   "places": true,
+   "plays": "burst",
+   "light": false,
+   "sound": "",
+   "color": "#a7a39a",
+   "demo": "bounce"
+  },
+  {
    "name": "threads",
    "family": "Dust and bits",
-   "hint": "cloth, yarn, lace or rope being cut, torn or shaken",
+   "hint": "cloth, yarn, lace, ribbon or rope being cut or torn",
    "seen": "short ends float down",
    "sprites": true,
    "places": true,
@@ -550,7 +563,7 @@
   {
    "name": "paper",
    "family": "Dust and bits",
-   "hint": "loose pages, cards, confetti, ribbons",
+   "hint": "loose pages, cards, confetti",
    "seen": "sheets turn over as they fall",
    "sprites": true,
    "places": true,
@@ -589,7 +602,7 @@
   {
    "name": "magic",
    "family": "Magic",
-   "hint": "a spell, a blessing, an enchanted thing",
+   "hint": "a spell, a blessing, a charm at work",
    "seen": "sparkles in the colour of the magic",
    "sprites": true,
    "places": true,
@@ -732,7 +745,7 @@
   {
    "name": "poison",
    "family": "Danger",
-   "hint": "poison, acid, a foul smell, a toxic vat",
+   "hint": "poison, acid, a foul smell, rot",
    "seen": "sick green vapour curls",
    "sprites": true,
    "places": true,
@@ -769,6 +782,594 @@
   "flock": "birds",
   "arcs": "lightning",
   "hex": "curse"
+ },
+ "attacks": {
+  "ways": [
+   {
+    "name": "swing",
+    "hint": "a blade, axe, club, tail or any held thing swept round",
+    "seen": "a sweep behind it"
+   },
+   {
+    "name": "thrust",
+    "hint": "a spear, rapier, horn or anything pushed point first",
+    "seen": "a thin straight streak, a ring where it goes in"
+   },
+   {
+    "name": "slam",
+    "hint": "brought down hard on the enemy or the ground, a stamp, a body dropped on them",
+    "seen": "a thick sweep, cracks and dust"
+   },
+   {
+    "name": "lash",
+    "hint": "a whip, chain, rope, flail or tongue that stays in the hand",
+    "seen": "a curling line, a crack at the tip"
+   },
+   {
+    "name": "push",
+    "hint": "a shield, a wall or something big shoved",
+    "seen": "a flat wave of air"
+   },
+   {
+    "name": "strike",
+    "hint": "a fist, foot, knee, head or the whole body",
+    "seen": "a short smear, a round burst of air"
+   },
+   {
+    "name": "claw",
+    "hint": "claws or nails",
+    "seen": "four thin scratches"
+   },
+   {
+    "name": "bite",
+    "hint": "teeth, a beak, jaws",
+    "seen": "two rows closing"
+   },
+   {
+    "name": "shoot",
+    "hint": "a bow, crossbow, gun, sling, cannon or blowpipe",
+    "seen": "a flash or a ring at the weapon"
+   },
+   {
+    "name": "throw",
+    "hint": "anything let go of by hand or flung out of a vessel",
+    "seen": "the open hand"
+   },
+   {
+    "name": "cast",
+    "hint": "magic sent out by a hand, a staff, a book, a look",
+    "seen": "it gathers first, then goes"
+   },
+   {
+    "name": "breathe",
+    "hint": "out of the mouth or a nozzle: flame, water, spit, gas",
+    "seen": "it pours out"
+   },
+   {
+    "name": "sound",
+    "hint": "a voice, a horn, a bell, an instrument is the weapon",
+    "seen": "rings go out"
+   },
+   {
+    "name": "creature",
+    "hint": "an animal, a spirit or a servant does it",
+    "seen": "a streak behind the creature"
+   }
+  ],
+  "flies": [
+   {
+    "name": "arrow",
+    "hint": "an arrow, a dart",
+    "seen": "a thin line you can follow"
+   },
+   {
+    "name": "bolt",
+    "hint": "a crossbow bolt, a harpoon, a hook",
+    "seen": "too fast to follow"
+   },
+   {
+    "name": "bullet",
+    "hint": "a shot of lead, a cannonball",
+    "seen": "a bright streak"
+   },
+   {
+    "name": "knife",
+    "hint": "a throwing knife, a scalpel",
+    "seen": "it spins"
+   },
+   {
+    "name": "star",
+    "hint": "a throwing star",
+    "seen": "it spins"
+   },
+   {
+    "name": "axe",
+    "hint": "an axe, hammer or club that is thrown",
+    "seen": "it tumbles"
+   },
+   {
+    "name": "spear",
+    "hint": "a spear, javelin, trident, lance of magic",
+    "seen": "a long streak"
+   },
+   {
+    "name": "disc",
+    "hint": "a ring, hoop, boomerang, plate, wheel",
+    "seen": "it whirls"
+   },
+   {
+    "name": "stone",
+    "hint": "a rock, a brick, any hard lump, ice too",
+    "seen": "it tumbles"
+   },
+   {
+    "name": "card",
+    "hint": "a card, a page, a paper charm",
+    "seen": "it flutters straight"
+   },
+   {
+    "name": "bottle",
+    "hint": "a flask, a jar, an egg: it breaks and what is in it splashes",
+    "seen": "it tumbles, then breaks"
+   },
+   {
+    "name": "bomb",
+    "hint": "it explodes",
+    "seen": "it tumbles with a fuse, then a blast"
+   },
+   {
+    "name": "net",
+    "hint": "a net, a web",
+    "seen": "it opens in the air"
+   },
+   {
+    "name": "thing",
+    "hint": "any other object: a pan, a fruit, a shoe, a lantern, coins",
+    "seen": "it tumbles"
+   },
+   {
+    "name": "ball",
+    "hint": "a ball of magic, fire or snow",
+    "seen": "a glowing ball with a tail"
+   },
+   {
+    "name": "shards",
+    "hint": "needles, thorns, splinters, seeds, many small sharp bits",
+    "seen": "a fan of thin splinters"
+   },
+   {
+    "name": "beam",
+    "hint": "a ray of light, a straight line of magic that holds",
+    "seen": "it reaches out and holds"
+   },
+   {
+    "name": "stream",
+    "hint": "a jet that keeps coming: flame, water, wind, gas",
+    "seen": "it widens towards the enemy"
+   },
+   {
+    "name": "lightning",
+    "hint": "a bolt of lightning",
+    "seen": "a zigzag, there at once"
+   },
+   {
+    "name": "wave",
+    "hint": "a wall of water, flame, earth, shadow or wind that rolls on; a flying cut of a blade",
+    "seen": "a crescent that grows"
+   },
+   {
+    "name": "ring",
+    "hint": "sound or force that spreads: a shout, a note, a palm in the air, a ring of light",
+    "seen": "rings that widen"
+   },
+   {
+    "name": "splash",
+    "hint": "one throw of a liquid, mud or ink",
+    "seen": "a lump that breaks into drops"
+   },
+   {
+    "name": "cloud",
+    "hint": "powder, gas, smoke, darkness, a swarm, petals or leaves in a whirl",
+    "seen": "it rolls over and stays a moment"
+   },
+   {
+    "name": "whip",
+    "hint": "a rope, ribbon, vine, chain or thread of magic or liquid",
+    "seen": "a curling line"
+   },
+   {
+    "name": "hand",
+    "hint": "a fist, a claw or jaws made of magic",
+    "seen": "it grows and closes"
+   },
+   {
+    "name": "creature",
+    "hint": "a spirit or an animal that rushes at them",
+    "seen": "it runs or flies at them with a streak behind"
+   },
+   {
+    "name": "pillar",
+    "hint": "light, flame or water that stands over the enemy",
+    "seen": "a column from sky to ground"
+   },
+   {
+    "name": "spikes",
+    "hint": "roots, ice, stone, bones or blades that come out of the ground",
+    "seen": "they burst up one after another"
+   },
+   {
+    "name": "mark",
+    "hint": "a rune, a curse, a hex that simply appears on the enemy",
+    "seen": "it is drawn on them and flares"
+   }
+  ],
+  "paths": [
+   {
+    "name": "straight",
+    "hint": "the usual way",
+    "seen": ""
+   },
+   {
+    "name": "arc",
+    "hint": "lobbed, thrown high",
+    "seen": ""
+   },
+   {
+    "name": "ground",
+    "hint": "along the ground",
+    "seen": ""
+   },
+   {
+    "name": "above",
+    "hint": "down from the sky onto the enemy",
+    "seen": ""
+   },
+   {
+    "name": "below",
+    "hint": "up out of the ground under the enemy",
+    "seen": ""
+   },
+   {
+    "name": "there",
+    "hint": "simply there, no way between",
+    "seen": ""
+   }
+  ],
+  "elements": [
+   {
+    "name": "Physical",
+    "main": "#b3b1ac",
+    "light": "#ffffff",
+    "deep": "#5d5a55",
+    "bits": [
+     "sparks",
+     "dust"
+    ],
+    "charge": "nothing",
+    "trail": "steel-white, sheds nothing",
+    "burst": "white sparks and a ring; dust from a heavy blow",
+    "after": "the victim's own bits (below)",
+    "sound": "land-<weapon>"
+   },
+   {
+    "name": "Fire",
+    "main": "#f5431a",
+    "light": "#ffc46b",
+    "deep": "#9c1d06",
+    "bits": [
+     "embers",
+     "flame"
+    ],
+    "charge": "the weapon smoulders, a flame grows in the hand",
+    "trail": "a flame edge that sheds embers",
+    "burst": "a flare and flying embers",
+    "after": "a scorch that smokes",
+    "sound": "land-spell-fire"
+   },
+   {
+    "name": "Frost",
+    "main": "#3fd0ff",
+    "light": "#e9fbff",
+    "deep": "#117aad",
+    "bits": [
+     "frost",
+     "snow",
+     "shards"
+    ],
+    "charge": "cold air sinks from it, rime creeps along",
+    "trail": "a pale edge that sheds snow and glitter",
+    "burst": "ice shards and a cold puff",
+    "after": "rime on the victim, then gone",
+    "sound": "land-spell-frost"
+   },
+   {
+    "name": "Lightning",
+    "main": "#2450f5",
+    "light": "#a9bcff",
+    "deep": "#1730a0",
+    "bits": [
+     "lightning",
+     "sparks"
+    ],
+    "charge": "small arcs jump along it",
+    "trail": "a jagged edge that sheds arcs",
+    "burst": "arcs crawl over the victim",
+    "after": "a last crackle",
+    "sound": "land-spell-storm"
+   },
+   {
+    "name": "Dark",
+    "main": "#a02ac8",
+    "light": "#d9a0ff",
+    "deep": "#4a0f63",
+    "bits": [
+     "shadow",
+     "curse"
+    ],
+    "charge": "dark smoke gathers inward",
+    "trail": "a purple edge that leaves smoke",
+    "burst": "smoke drawn inward, then thrown out",
+    "after": "a dark wisp rises",
+    "sound": "land-spell-dark"
+   },
+   {
+    "name": "Spirit",
+    "main": "#ffc93a",
+    "light": "#fff3c2",
+    "deep": "#b07a10",
+    "bits": [
+     "magic",
+     "glint"
+    ],
+    "charge": "light gathers, a ring on the ground",
+    "trail": "a gold edge that leaves sparkles",
+    "burst": "a gold flash and a column of light",
+    "after": "sparkles settle",
+    "sound": "land-spell-spirit"
+   }
+  ],
+  "bodies": [
+   {
+    "name": "Flesh",
+    "who": "all people and animals: mercs and most enemies",
+    "bits": [
+     "blood"
+    ],
+    "seen": "a few small drops, never a spray",
+    "sound": "body-flesh"
+   },
+   {
+    "name": "Dead flesh",
+    "who": "Zombies, Vampires",
+    "bits": [
+     "blood"
+    ],
+    "seen": "the same, dark and slow",
+    "sound": "body-flesh"
+   },
+   {
+    "name": "Bone",
+    "who": "Skeletons",
+    "bits": [
+     "dust",
+     "wood chips"
+    ],
+    "seen": "pale chips and dust",
+    "sound": "body-bone"
+   },
+   {
+    "name": "Stone or clay",
+    "who": "Gargoyles, Golems of stone and clay",
+    "bits": [
+     "stone chips",
+     "dust"
+    ],
+    "seen": "chips and grit",
+    "sound": "body-stone"
+   },
+   {
+    "name": "Metal",
+    "who": "Constructs, iron Golems, plate armour",
+    "bits": [
+     "sparks"
+    ],
+    "seen": "sparks, a clang",
+    "sound": "body-metal"
+   },
+   {
+    "name": "Shell",
+    "who": "Insects, crabs and turtles",
+    "bits": [
+     "shards",
+     "drips"
+    ],
+    "seen": "bits of shell, a pale drop",
+    "sound": "body-shell"
+   },
+   {
+    "name": "Plant",
+    "who": "Plants, wooden totems",
+    "bits": [
+     "leaves",
+     "wood chips"
+    ],
+    "seen": "leaves and splinters",
+    "sound": "body-plant"
+   },
+   {
+    "name": "Slime",
+    "who": "Slimes, much of the Eldritch",
+    "bits": [
+     "splash",
+     "drips"
+    ],
+    "seen": "a splat in the body's own colour",
+    "sound": "body-slime"
+   },
+   {
+    "name": "Mist or light",
+    "who": "Ghosts, Spirits",
+    "bits": [
+     "wisps"
+    ],
+    "seen": "pale wisps tear off, nothing falls",
+    "sound": "body-spirit"
+   }
+  ],
+  "abilities": [
+   {
+    "name": "Attack",
+    "where": "one enemy",
+    "seen": "the attack as the table says",
+    "sound": ""
+   },
+   {
+    "name": "Heavy Attack, Slow Cleave",
+    "where": "one enemy, or two",
+    "seen": "a longer wind-up, everything half as big again, the screen shakes a little",
+    "sound": ""
+   },
+   {
+    "name": "Quick Attack",
+    "where": "one enemy",
+    "seen": "a short wind-up, everything smaller and thinner",
+    "sound": ""
+   },
+   {
+    "name": "Cleave, Double Attack",
+    "where": "the first two enemies",
+    "seen": "a sweep goes through both; a shot, a throw or a spell goes out twice",
+    "sound": ""
+   },
+   {
+    "name": "Area Attack, Slow Area Attack",
+    "where": "every enemy",
+    "seen": "a sweep that grows across all; one flying thing each; a ball bursts once over all; a beam sweeps; lightning jumps on; a stamp runs along the ground",
+    "sound": ""
+   },
+   {
+    "name": "Stun, Area Stun",
+    "where": "whoever is hit",
+    "seen": "a white ring knocks outward, dizzy stars",
+    "sound": "debuff-stun"
+   },
+   {
+    "name": "Weaken, Area Weaken",
+    "where": "whoever is hit",
+    "seen": "the dull violet haze sinks down",
+    "sound": "debuff-weaken"
+   },
+   {
+    "name": "Mark",
+    "where": "one enemy",
+    "seen": "the red mark is stamped over the head",
+    "sound": "debuff-mark"
+   },
+   {
+    "name": "Harm over time (DoT, Pure DoT, Slow Pure DoT, Area DoT)",
+    "where": "whoever is hit",
+    "seen": "a light hit; then the element's bits keep coming off the victim for 3 seconds",
+    "sound": "debuff-poison"
+   },
+   {
+    "name": "Guard, Shield Wall, Brace",
+    "where": "the user",
+    "seen": "the pale shield of light rises after the blow; Shield Wall's is bigger, Brace's only flashes",
+    "sound": "ward"
+   },
+   {
+    "name": "Spikes",
+    "where": "the user",
+    "seen": "a ring of thorns flashes when struck",
+    "sound": ""
+   },
+   {
+    "name": "Self Heal, Heal",
+    "where": "the user, or the most hurt ally",
+    "seen": "green-gold sparkles; to an ally a thread of light runs first",
+    "sound": "heal"
+   },
+   {
+    "name": "Ward",
+    "where": "the ally in front",
+    "seen": "a thread of light, then the shield",
+    "sound": "ward"
+   },
+   {
+    "name": "Rally",
+    "where": "the other allies",
+    "seen": "rings from the user; gold streaks rise on each",
+    "sound": "buff"
+   },
+   {
+    "name": "Inspire, Empower",
+    "where": "the other allies, or one",
+    "seen": "a thread of light to each, gold streaks rise",
+    "sound": "buff"
+   },
+   {
+    "name": "Execute",
+    "where": "one enemy",
+    "seen": "the more hurt the victim, the bigger the burst",
+    "sound": ""
+   },
+   {
+    "name": "Berserk",
+    "where": "the user",
+    "seen": "red steam from the head, more with every wound",
+    "sound": ""
+   }
+  ],
+  "mods": [
+   {
+    "name": "Element (Fire, Frost, Lightning, Dark)",
+    "where": "the weapon's working end, all the time",
+    "seen": "the element smoulders on it; the trail and the burst take its colour",
+    "sound": ""
+   },
+   {
+    "name": "Poisonous",
+    "where": "the weapon's working end",
+    "seen": "green drips; harm over time on the victim",
+    "sound": "debuff-poison"
+   },
+   {
+    "name": "Leeching",
+    "where": "from the victim to the user",
+    "seen": "red drops fly back",
+    "sound": ""
+   },
+   {
+    "name": "Stunning, Weakening, Strengthening",
+    "where": "as the ability of that name",
+    "seen": "the same, smaller",
+    "sound": ""
+   },
+   {
+    "name": "Guarded",
+    "where": "the user",
+    "seen": "the shield flashes after the blow",
+    "sound": "ward"
+   },
+   {
+    "name": "Berserking, Executioner",
+    "where": "as Berserk and Execute",
+    "seen": "the same, smaller",
+    "sound": ""
+   },
+   {
+    "name": "Potent, Heavy, Quick, Keen, Slow Start, Lumbering",
+    "where": "the attack itself",
+    "seen": "only its size and speed; nothing extra",
+    "sound": ""
+   },
+   {
+    "name": "The passive ones (Strong, Tough and the like)",
+    "where": "the unit",
+    "seen": "nothing",
+    "sound": ""
+   }
+  ]
  },
  "weather": [
   {

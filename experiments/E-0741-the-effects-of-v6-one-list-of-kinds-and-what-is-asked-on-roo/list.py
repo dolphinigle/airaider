@@ -6,7 +6,7 @@ K='''
 flame|a torch, candle, campfire, anything on fire|flickering tongues and a warm light|sp|a|1|fire|#ff9a3c|flame
 embers|glowing coals, a stirred fire, a forge|small glowing bits rise and go out|sp|ab|1|fire|#ff6a2a|rise
 sparks|metal on metal or stone, a grindstone|bright bits fly and die at once|sp|ab|1||#ffd27a|burst
-smoke|a pipe, incense, a fire just out, something smouldering|a slow plume that spreads|sp|a|0||#9b9b9b|plume
+smoke|a pipe, incense, a fire just out, a gun just fired|a slow plume that spreads|sp|a|0||#9b9b9b|plume
 steam|hot food or drink, a kettle, a hot bath|white puffs, quick and soon gone|sp|a|0|steam|#eef2f5|plume
 ash|a burnt or burning place|grey flakes sink slowly|p|a|0||#b0a59d|fall
 lava|molten rock or metal|a breathing glow, slow blobs|p|a|1|lava|#ff5a1a|blob
@@ -49,12 +49,13 @@ wood chips|an axe, saw, plane or knife on wood|chips and curls fly off|sp|b|0||#
 stone chips|a pick or chisel on rock|chips fly off|sp|b|0||#9a958c|bounce
 grit|a cracked ceiling, a leaning wall, a loose rock heap|a little falls now and then|p|a|0||#8a7f72|drip
 shards|glass, pottery or ice that breaks|sharp bits fly and fall|sp|b|0||#cfe9f2|bounce
-threads|cloth, yarn, lace or rope being cut, torn or shaken|short ends float down|sp|b|0||#c86a7a|fall
-paper|loose pages, cards, confetti, ribbons|sheets turn over as they fall|sp|ab|0||#f6efdc|fall
+scraps|armour, chain, a buckle, scales, horn, bone, wax or stuffing that breaks off|small hard pieces fly and drop|sp|b|0||#a7a39a|bounce
+threads|cloth, yarn, lace, ribbon or rope being cut or torn|short ends float down|sp|b|0||#c86a7a|fall
+paper|loose pages, cards, confetti|sheets turn over as they fall|sp|ab|0||#f6efdc|fall
 coins|coins tossed, poured or counted|they spin, fall and bounce|sp|b|0||#f2c14a|bounce
 crumbs|food being eaten, cut or thrown|bits drop|sp|b|0||#b98549|bounce
 # Magic
-magic|a spell, a blessing, an enchanted thing|sparkles in the colour of the magic|sp|ab|1||#8fd3ff|rise
+magic|a spell, a blessing, a charm at work|sparkles in the colour of the magic|sp|ab|1||#8fd3ff|rise
 lightning|storm magic, a charged coil|small arcs jump|sp|ab|1|arcs|#5b83ff|arc
 wisps|a ghost, a soul, a will-o'-the-wisp|pale lights swim about|sp|a|1||#c8f0ff|wander
 shadow|living darkness, a rift, a dark altar|dark smoke seeps out|sp|a|0||#4b2a66|plume
@@ -67,14 +68,106 @@ dizzy|somebody dizzy or knocked silly|little stars circle the head|sp|a|0||#ffe2
 tears|somebody crying|drops run and fall|sp|a|0||#a9dcff|drip
 sweat|heavy work, great heat, fear|a drop or two fly off|sp|a|0||#cfeeff|burst
 # Danger
-poison|poison, acid, a foul smell, a toxic vat|sick green vapour curls|sp|a|0||#a9cf5a|plume
+poison|poison, acid, a foul smell, rot|sick green vapour curls|sp|a|0||#a9cf5a|plume
 blood|a fresh wound, a butcher's hook|slow dark drops|sp|a|0||#8a1016|drip
 '''
+T=lambda s:[dict(zip(('name','where','seen','sound'),r.split('|'))) for r in s.strip().split('\n')]
+# ---- attacks: how it is done, what crosses to the enemy, how it gets there
+V=lambda s:[dict(zip(('name','hint','seen'),r.split('|'))) for r in s.strip().split('\n')]
+WAY=V('''swing|a blade, axe, club, tail or any held thing swept round|a sweep behind it
+thrust|a spear, rapier, horn or anything pushed point first|a thin straight streak, a ring where it goes in
+slam|brought down hard on the enemy or the ground, a stamp, a body dropped on them|a thick sweep, cracks and dust
+lash|a whip, chain, rope, flail or tongue that stays in the hand|a curling line, a crack at the tip
+push|a shield, a wall or something big shoved|a flat wave of air
+strike|a fist, foot, knee, head or the whole body|a short smear, a round burst of air
+claw|claws or nails|four thin scratches
+bite|teeth, a beak, jaws|two rows closing
+shoot|a bow, crossbow, gun, sling, cannon or blowpipe|a flash or a ring at the weapon
+throw|anything let go of by hand or flung out of a vessel|the open hand
+cast|magic sent out by a hand, a staff, a book, a look|it gathers first, then goes
+breathe|out of the mouth or a nozzle: flame, water, spit, gas|it pours out
+sound|a voice, a horn, a bell, an instrument is the weapon|rings go out
+creature|an animal, a spirit or a servant does it|a streak behind the creature''')
+FLY=V('''arrow|an arrow, a dart|a thin line you can follow
+bolt|a crossbow bolt, a harpoon, a hook|too fast to follow
+bullet|a shot of lead, a cannonball|a bright streak
+knife|a throwing knife, a scalpel|it spins
+star|a throwing star|it spins
+axe|an axe, hammer or club that is thrown|it tumbles
+spear|a spear, javelin, trident, lance of magic|a long streak
+disc|a ring, hoop, boomerang, plate, wheel|it whirls
+stone|a rock, a brick, any hard lump, ice too|it tumbles
+card|a card, a page, a paper charm|it flutters straight
+bottle|a flask, a jar, an egg: it breaks and what is in it splashes|it tumbles, then breaks
+bomb|it explodes|it tumbles with a fuse, then a blast
+net|a net, a web|it opens in the air
+thing|any other object: a pan, a fruit, a shoe, a lantern, coins|it tumbles
+ball|a ball of magic, fire or snow|a glowing ball with a tail
+shards|needles, thorns, splinters, seeds, many small sharp bits|a fan of thin splinters
+beam|a ray of light, a straight line of magic that holds|it reaches out and holds
+stream|a jet that keeps coming: flame, water, wind, gas|it widens towards the enemy
+lightning|a bolt of lightning|a zigzag, there at once
+wave|a wall of water, flame, earth, shadow or wind that rolls on; a flying cut of a blade|a crescent that grows
+ring|sound or force that spreads: a shout, a note, a palm in the air, a ring of light|rings that widen
+splash|one throw of a liquid, mud or ink|a lump that breaks into drops
+cloud|powder, gas, smoke, darkness, a swarm, petals or leaves in a whirl|it rolls over and stays a moment
+whip|a rope, ribbon, vine, chain or thread of magic or liquid|a curling line
+hand|a fist, a claw or jaws made of magic|it grows and closes
+creature|a spirit or an animal that rushes at them|it runs or flies at them with a streak behind
+pillar|light, flame or water that stands over the enemy|a column from sky to ground
+spikes|roots, ice, stone, bones or blades that come out of the ground|they burst up one after another
+mark|a rune, a curse, a hex that simply appears on the enemy|it is drawn on them and flares''')
+PATH=V('''straight|the usual way|
+arc|lobbed, thrown high|
+ground|along the ground|
+above|down from the sky onto the enemy|
+below|up out of the ground under the enemy|
+there|simply there, no way between|''')
+# ---- what the game knows by itself about an attack: the element, how it lands, what the ability does. `bits` are kinds of the one list.
+EL=[dict(name=n,main=m,light=l,deep=d,bits=b.split(','),charge=c,trail=tr,burst=bu,after=af,sound=so) for n,m,l,d,b,c,tr,bu,af,so in (r.split('|') for r in '''Physical|#b3b1ac|#ffffff|#5d5a55|sparks,dust|nothing|steel-white, sheds nothing|white sparks and a ring; dust from a heavy blow|the victim's own bits (below)|land-<weapon>
+Fire|#f5431a|#ffc46b|#9c1d06|embers,flame|the weapon smoulders, a flame grows in the hand|a flame edge that sheds embers|a flare and flying embers|a scorch that smokes|land-spell-fire
+Frost|#3fd0ff|#e9fbff|#117aad|frost,snow,shards|cold air sinks from it, rime creeps along|a pale edge that sheds snow and glitter|ice shards and a cold puff|rime on the victim, then gone|land-spell-frost
+Lightning|#2450f5|#a9bcff|#1730a0|lightning,sparks|small arcs jump along it|a jagged edge that sheds arcs|arcs crawl over the victim|a last crackle|land-spell-storm
+Dark|#a02ac8|#d9a0ff|#4a0f63|shadow,curse|dark smoke gathers inward|a purple edge that leaves smoke|smoke drawn inward, then thrown out|a dark wisp rises|land-spell-dark
+Spirit|#ffc93a|#fff3c2|#b07a10|magic,glint|light gathers, a ring on the ground|a gold edge that leaves sparkles|a gold flash and a column of light|sparkles settle|land-spell-spirit'''.split('\n'))]
+BO=[dict(name=n,who=w,bits=b.split(',') if b else [],seen=s,sound=so) for n,w,b,s,so in (r.split('|') for r in '''Flesh|all people and animals: mercs and most enemies|blood|a few small drops, never a spray|body-flesh
+Dead flesh|Zombies, Vampires|blood|the same, dark and slow|body-flesh
+Bone|Skeletons|dust,wood chips|pale chips and dust|body-bone
+Stone or clay|Gargoyles, Golems of stone and clay|stone chips,dust|chips and grit|body-stone
+Metal|Constructs, iron Golems, plate armour|sparks|sparks, a clang|body-metal
+Shell|Insects, crabs and turtles|shards,drips|bits of shell, a pale drop|body-shell
+Plant|Plants, wooden totems|leaves,wood chips|leaves and splinters|body-plant
+Slime|Slimes, much of the Eldritch|splash,drips|a splat in the body's own colour|body-slime
+Mist or light|Ghosts, Spirits|wisps|pale wisps tear off, nothing falls|body-spirit'''.split('\n'))]
+AB=T('''Attack|one enemy|the attack as the table says|
+Heavy Attack, Slow Cleave|one enemy, or two|a longer wind-up, everything half as big again, the screen shakes a little|
+Quick Attack|one enemy|a short wind-up, everything smaller and thinner|
+Cleave, Double Attack|the first two enemies|a sweep goes through both; a shot, a throw or a spell goes out twice|
+Area Attack, Slow Area Attack|every enemy|a sweep that grows across all; one flying thing each; a ball bursts once over all; a beam sweeps; lightning jumps on; a stamp runs along the ground|
+Stun, Area Stun|whoever is hit|a white ring knocks outward, dizzy stars|debuff-stun
+Weaken, Area Weaken|whoever is hit|the dull violet haze sinks down|debuff-weaken
+Mark|one enemy|the red mark is stamped over the head|debuff-mark
+Harm over time (DoT, Pure DoT, Slow Pure DoT, Area DoT)|whoever is hit|a light hit; then the element's bits keep coming off the victim for 3 seconds|debuff-poison
+Guard, Shield Wall, Brace|the user|the pale shield of light rises after the blow; Shield Wall's is bigger, Brace's only flashes|ward
+Spikes|the user|a ring of thorns flashes when struck|
+Self Heal, Heal|the user, or the most hurt ally|green-gold sparkles; to an ally a thread of light runs first|heal
+Ward|the ally in front|a thread of light, then the shield|ward
+Rally|the other allies|rings from the user; gold streaks rise on each|buff
+Inspire, Empower|the other allies, or one|a thread of light to each, gold streaks rise|buff
+Execute|one enemy|the more hurt the victim, the bigger the burst|
+Berserk|the user|red steam from the head, more with every wound|''')
+MO=T('''Element (Fire, Frost, Lightning, Dark)|the weapon's working end, all the time|the element smoulders on it; the trail and the burst take its colour|
+Poisonous|the weapon's working end|green drips; harm over time on the victim|debuff-poison
+Leeching|from the victim to the user|red drops fly back|
+Stunning, Weakening, Strengthening|as the ability of that name|the same, smaller|
+Guarded|the user|the shield flashes after the blow|ward
+Berserking, Executioner|as Berserk and Execute|the same, smaller|
+Potent, Heavy, Quick, Keen, Slow Start, Lumbering|the attack itself|only its size and speed; nothing extra|
+The passive ones (Strong, Tough and the like)|the unit|nothing|''')
 O=[];fam=''
 for l in K.strip().split('\n'):
     if l[0]=='#': fam=l[2:]; continue
     n,h,m,on,pl,li,so,co,mo=l.split('|'); O.append(dict(name=n,family=fam,hint=h,seen=m,sprites='s' in on,places='p' in on,plays={'a':'all the while','b':'burst','ab':'both'}[pl],light=li=='1',sound='room-'+so if so else '',color=co,demo=mo))
-T=lambda s:[dict(zip(('name','where','seen','sound'),r.split('|'))) for r in s.strip().split('\n')]
 W=T('''Rain|outdoors and roofs|slanting streaks, splashes, drips from the edges|wx:rain
 Downpour|outdoors and roofs|thick streaks, puddles jump, a grey light|wx:downpour
 Thunderstorm|outdoors and roofs|a downpour with lightning far off|wx:storm
@@ -150,12 +243,16 @@ A couple is formed|between the two|hearts, once|heal
 Somebody leaves or dies|their card|petals sink, once|fail
 A raid is coming|the edge of the screen|smoke and embers from the side it comes from|thunder''')
 OLD=dict(motes='rays',window='glow',fungi='glow',haze='heat',water='ripples',rime='frost',fumes='poison',swarm='flies',debris='grit',flock='birds',arcs='lightning',hex='curse')     # v5's names, on the curios and decorations read before
-json.dump(dict(note='The one list of effects of v6 (docs/design/particles.md). kinds: what an AI may name on a picture; the rest is played by the game at places it knows.',kinds=O,old=OLD,weather=W,states=S,traits=M,items=I,footsteps=F,building=B,moments=U),open('docs/design/particles.json','w'),ensure_ascii=False,indent=1)
+json.dump(dict(note='The one list of effects of v6 (docs/design/particles.md). kinds: what an AI may name on a picture; the rest is played by the game at places it knows.',kinds=O,old=OLD,attacks=dict(ways=WAY,flies=FLY,paths=PATH,elements=EL,bodies=BO,abilities=AB,mods=MO),weather=W,states=S,traits=M,items=I,footsteps=F,building=B,moments=U),open('docs/design/particles.json','w'),ensure_ascii=False,indent=1)
 import collections; print(len(O),collections.Counter(k['family'] for k in O),'sprites',sum(k['sprites'] for k in O),'places',sum(k['places'] for k in O),[len(x) for x in (W,S,M,I,F,B,U)])
 R=lambda H,L:'| '+' | '.join(H)+' |\n|'+'---|'*len(H)+'\n'+'\n'.join('| '+' | '.join(str(c) for c in r)+' |' for r in L)+'\n'
 def put(t,k,s): a,b=f'<!-- {k} -->\n',f'<!-- /{k} -->'; i,j=t.index(a)+len(a),t.index(b); return t[:i]+s+t[j:]
 M_='docs/design/particles.md'; t=open(M_).read(); q=''
 for f in dict.fromkeys(k['family'] for k in O): q+=f'\n**{f}**\n\n'+R(['Kind','On a picture','What moves','Plays','Light','On people','Sound'],[[f"`{k['name']}`",k['hint'],k['seen'],k['plays'],'yes' if k['light'] else '','yes' if k['sprites'] else '',f"`{k['sound']}`" if k['sound'] else ''] for k in O if k['family']==f])
 t=put(t,'kinds',q+'\n')
-for k,n in (('states','What happens'),('traits','Trait'),('items','Item'),('weather','Weather'),('footsteps','Ground'),('building','What'),('moments','Moment')): t=put(t,k,'\n'+R([n,'Where','What is seen','Sound'],[[f"**{r['name']}**",r['where'],r['seen'],f"`{r['sound']}`" if r['sound'] else ''] for r in dict(states=S,traits=M,items=I,weather=W,footsteps=F,building=B,moments=U)[k]])+'\n')
+A3=lambda k: R(['Word','What it covers','What is seen'],[[f"`{r['name']}`",r['hint'],r['seen']] for r in dict(ways=WAY,flies=FLY)[k]])
+t=put(t,'ways','\n'+A3('ways')+'\n'); t=put(t,'flies','\n'+A3('flies')+'\n'); t=put(t,'paths','\n'+R(['Word','What it covers'],[[f"`{r['name']}`",r['hint']] for r in PATH])+'\n')
+t=put(t,'elements','\n'+R(['Element','Wind-up','Trail','Burst','After','Bits (kinds of section 2)','Sound'],[[f"**{r['name']}**",r['charge'],r['trail'],r['burst'],r['after'],', '.join(f'`{b}`' for b in r['bits']),f"`{r['sound']}`"] for r in EL])+'\n')
+t=put(t,'bodies','\n'+R(['Made of','Who','Bits','What is seen','Sound'],[[f"**{r['name']}**",r['who'],', '.join(f'`{b}`' for b in r['bits']),r['seen'],f"`{r['sound']}`"] for r in BO])+'\n')
+for k,n in (('abilities','Ability'),('mods','Mod'),('states','What happens'),('traits','Trait'),('items','Item'),('weather','Weather'),('footsteps','Ground'),('building','What'),('moments','Moment')): t=put(t,k,'\n'+R([n,'Where','What is seen','Sound'],[[f"**{r['name']}**",r['where'],r['seen'],f"`{r['sound']}`" if r['sound'] else ''] for r in dict(abilities=AB,mods=MO,states=S,traits=M,items=I,weather=W,footsteps=F,building=B,moments=U)[k]])+'\n')
 open(M_,'w').write(t)

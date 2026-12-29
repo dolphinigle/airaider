@@ -25,8 +25,7 @@ SWING = """- In the cell {b} every blade, haft, point, flexible, unarmed, natura
 """
 CONTACT = """- "contact": the spot where something is struck, crushed, stamped on or worked on in the cell: where the tool, the hand or the liquid touches what is worked on (the hot iron under the hammer, the notch in the log, the dough under the palms): {{"at": [x, y], "flies": the effect that fits there, what would fly up or drip, one of: {flies}; or "other: " and one word}}. null when there is no such spot, as in most calm cells and with a raised hammer.
 """
-HOW = 'swing, thrust, slam (down onto the ground), lash (a whip or chain), push (a shield), strike (a fist, foot, horn or the body), claw, bite, shoot, throw, cast, breathe, creature (an animal or a spirit does it)'
-FLIES = 'arrow, bolt, bullet, knife, star, axe, spear, disc, stone, bomb, bottle, card, ball (of magic), shards, stream (of flame, water, breath), beam, lightning, wave, creature'
+_A = _j.load(open(_o.path.dirname(_o.path.abspath(__file__)) + '/../../docs/design/particles.json'))['attacks']; HOW, FLIES = (', '.join(f"{r['name']} ({r['hint']})" for r in _A[g]) for g in ('ways', 'flies'))     # the one list: E-0741 list.py
 SHOT = """- In the cell attack also "attack": how it is done, one word of: {how}.
 - In the cell attack also "leaves": each spot where something leaves the character through the air in this attack, up to four, each {{"at": [x, y], "what": one word of: {fly}; or "other: " and one word}}. "at" is the front of the bow or gun, the open hand that has just thrown, the hand, staff tip or mouth that the magic or breath comes out of: not the thing already flying, but the place it left. The enemy stands to the RIGHT of the character, so it is on the front side, close to what flies. [] for an attack that hits with a weapon or the body.
 """

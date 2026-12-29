@@ -25,8 +25,9 @@ The game draws, moves and repeats these itself. Painted in as well, they would h
 | Column | What goes in | Example, the archer |
 |---|---|---|
 | things | each thing they ever hold or strike with, up to 6: its name, its kind, the end that does the work. Two alike are two: "left club", "right club" | longbow, launcher, string |
-| attack | what really strikes: swing, thrust, slam, lash, push, strike, claw, bite, shoot, throw, cast, breathe, creature | shoot |
-| flies | what goes through the air at the enemy, how many, and whether at once or one after the other; empty when nothing leaves | arrow, 3, at once |
+| attack | what really strikes: swing, thrust, slam, lash, push, strike, claw, bite, shoot, throw, cast, breathe, sound, creature | shoot |
+| flies | what goes through the air at the enemy, how many, whether at once or one after the other, how it gets there (straight, in an arc, along the ground, from above, from below, simply there), and its own colour when it is made of something that has one; empty when nothing leaves | arrow, 3, at once, straight |
+| sheds | the one small thing that comes off the weapon or off what flies, because of what it is made of; empty for plain steel and wood. **The element is never written: the game knows it** | |
 | weapon sound | what is heard when it strikes | bow |
 
 - Magic that leaves the hand is "cast"; magic that stays on a held weapon is that weapon's swing or thrust.
@@ -52,7 +53,7 @@ The game draws, moves and repeats these itself. Painted in as well, they would h
 
 ## Part 3. The lists, the wording and the tools
 
-- **The exact words an AI gets:** [`columns.md`](../../experiments/E-0738-the-sprite-question-second-version-left-and-right-waist-hidd/columns.md); the lists (kinds, attacks, flying things, the 48 effects a person can have ([particles.md](particles.md)), weapon sounds, sounds), the answer's form and the code that checks every word: `columns.py` beside it. A word is added there and nowhere else.
+- **The exact words an AI gets:** [`columns.md`](../../experiments/E-0738-the-sprite-question-second-version-left-and-right-waist-hidd/columns.md); the lists (kinds, attacks, flying things, the 49 effects a person can have ([particles.md](particles.md)), weapon sounds, sounds), the answer's form and the code that checks every word: `columns.py` beside it. A word is added there and nowhere else.
 - **In the game:** the writer of the poses gets these rules with its own and answers both at once; when the player edits a pose, `columns.md` alone goes to the text model with the changed lines.
 - **Drawn already:** no sheet is drawn again for this. The archer's three arrows were lifted off her sheet by code (`lift.py`; it takes only pieces that touch nothing).
 - **How it did:** 32 people taken by chance, one Haiku call each (about 1,300 words in): all complete, every word on a list but 4 names of held things.
