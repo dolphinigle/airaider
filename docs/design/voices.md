@@ -130,7 +130,7 @@ All 383 stand in [archetypes.md](archetypes.md), "Voice, him / her": **the final
 6. **Noises that work:** "Hah!", "Yah!", "Hyah!", "Hrah!"; "Ngh!", "Agh!", "Argh!", "Gah!", "Oof!"; "Hmm...", "Haah...", "Heh heh.". **Bad:** "Ow!", "Uhh...", "Haaah!" and every long scream.
 7. **No tags** beside a spelled noise (`<grunt> Ngh!`, `<sob>`): the sound comes twice.
 8. **Two or three sounds of their own, the rest plain:** what keeps Awakening's 45 people apart ("Oy!", "Nya ha!", "Fascinating."). How they laugh, say yes and start a sentence differs most; the last line is the most personal.
-9. **Never a thing, a reason or a little story, in the click answers too:** "Fingers crossed, everyone.", not "I've put salt in your pockets."; "Do I have to?", not "My leg hurts." An Asking clip starts any question: not a question of its own, not a reply ("Says who?"). A joke in Hello tires.
+9. **Never a thing, a reason or a little story, in the click answers too:** "Fingers crossed, everyone.", not "I've put salt in your pockets."; "Do I have to?", not "My leg hurts." An Asking clip leads into any question ("Quick question.", "I have to ask."): not a question of its own ("Are you all right?"), not a reply ("Says who?"). A joke in Hello tires.
 10. **Variety:** [`pool.txt`](../../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/pool.txt) has 428 everyday words and noises by kind and manner of speaking (plain, soft, rough, grand). More of one noise: another spelling, or the same request sent twice.
 
 ## 7. Writing the direction

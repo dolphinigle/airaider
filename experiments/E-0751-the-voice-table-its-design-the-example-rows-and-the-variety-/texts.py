@@ -5,7 +5,7 @@ def who(p): return (lambda s: s[0].upper()+s[1:])(p.replace('thrall: ', ''))+(' 
 row = lambda w: [[[t, d] if d else [t] for t, d in S[w][k]] for k in K] if w in S else None
 G = {}
 for p, d in V.voices.DOC.items(): G.setdefault(d['family'], []).append([who(p), d['who'], d['talks'], row((p, 'man')), row((p, 'woman')), *[x or '' for x in V.voices.V[p]]])
-TAB = dict(id='texts', name='All texts', kind='texts', lead=f'The words of all {len(S)} sets, 50 clips each. Pick a person to read their whole set, or a noise to see what everybody says for it. The small words beside a line are the direction; most lines have none. A cheap reader who saw the sets without their names picked the right person at the first try for 369 of 379.', noises=K, groups=list(G.items()))
+TAB = dict(id='texts', name='All texts', kind='texts', lead=f'The words of all {len(S)} sets, 50 clips each. Pick a person to read their whole set, or a noise to see what everybody says for it. The small words beside a line are the direction; most lines have none.', noises=K, groups=list(G.items()))
 JS = r"""
 const TX={w:'',n:'Hello'},tc=L=>L?L.map(x=>`<q>${e(x[0])}${x[1]?`<small>${e(x[1])}</small>`:''}</q>`).join(''):'';
 function texts(t){const P=t.groups.flatMap(g=>g[1]),r=P.find(p=>p[0]===TX.w),T=(h,b)=>`<table class="d"><thead><tr><th>${h}</th><th>Him</th><th>Her</th></tr></thead><tbody>${b}</tbody></table>`,R=(a,x,y)=>`<tr><td><b>${e(a)}</b></td><td data-l="Him">${x}</td><td data-l="Her">${y}</td></tr>`;

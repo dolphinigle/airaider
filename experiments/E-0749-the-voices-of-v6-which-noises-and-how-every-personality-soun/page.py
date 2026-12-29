@@ -19,7 +19,10 @@ if C:
     def mp3(k):
         a, m, r = C[k]; g = 28000/top*(1 if m > .3*top else min(2, .3*top/max(m, 1))); pcm = check.array.array('h', (max(-32768, min(32767, int(v*g))) for v in a)).tobytes()
         return base64.b64encode(subprocess.run(['ffmpeg', '-loglevel', 'error', '-f', 's16le', '-ar', str(r), '-ac', '1', '-i', '-', '-b:a', '80k', '-f', 'mp3', '-'], input=pcm, capture_output=True, check=True).stdout).decode()
-    (O/'full.json').write_text(json.dumps({k: mp3(k) for k in C}))
+    from concurrent.futures import ThreadPoolExecutor
+    def mp3s(K):
+        with ThreadPoolExecutor(3) as ex: return dict(zip(K, ex.map(mp3, K)))
+    (O/'full.json').write_text(json.dumps(mp3s([k for k in C])))
     key = lambda n, i: f"{n.lower().replace(' ', '-')}-{i+1}"; secs = lambda k: round(len(C[k][0])/C[k][2], 1) if k in C and C[k][1] > 300 else 0
     new.append(dict(id='full', name='Hear the tsundere', lead='Her noises outside of fights, first takes, nothing picked. The fight noises have their own tab.', cols=[], n=4, rows=[dict(name=g[0], c=[dict(id=key(r[0], i), label=r[0], text=x[0], dir=x[1], s=secs(key(r[0], i))) for r in g[2] for i, x in enumerate(r[5])]) for g in noises.N[:2]]))
     import fight
@@ -27,14 +30,14 @@ if C:
         for k in fight.J: a, r = check.pcm(fight.O/f'{k}.wav'); C[k] = (*check.trim(a, r), r)
         top = max(m for _, m, _ in C.values())
         new.append(dict(id='fight', name='Fight noises', lead='Bare directions now: "attacking an enemy", "hit by an enemy". The same words asked for twice, to hear how much two takes differ.', cols=[], n=4, rows=[dict(name=r[0], c=[dict(id=k, label=f'Take {t}', text=x[0], dir=x[1], s=secs(k)) for i, x in enumerate(r[5]) for t in (1, 2) for k in [f"s-{r[0].lower().replace(' ', '-')}-{i+1}-{t}"]]) for r in fight.G[2]]))
-        (O/'fight.json').write_text(json.dumps({k: mp3(k) for k in fight.J}))
+        (O/'fight.json').write_text(json.dumps(mp3s([k for k in fight.J])))
 import sets
 for w, L in sets.S.items():  # a tab for each recorded set
     n = sets.slug(w); K = {k: sets.O/'clips'/f'{k}.wav' for k in sets.J if k.startswith(n+'_')}
     if not all(f.exists() for f in K.values()): continue
     for k, f in K.items(): a, r = check.pcm(f); C[k] = (*check.trim(a, r), r)
     top = max(C[k][1] for k in K)
-    (O/f'{n}.json').write_text(json.dumps({k: mp3(k) for k in K}))
+    (O/f'{n}.json').write_text(json.dumps(mp3s([k for k in K])))
     name = w[0].replace('thrall: ', ''); name = name[0].upper()+name[1:]
     new.append(dict(id=n, name=name, lead=f"{'A thrall' if 'thrall' in w[0] else 'A merc'}, {'him' if w[1] == 'man' else 'her'}. The voice was asked for with: \"{voices.V[w[0]][w[1] == 'woman']}\" First takes, nothing picked.", cols=[], n=4, rows=[dict(name=g[0], c=[dict(id=k, label=r[0], text=x[0], dir=x[1] or 'No direction.', s=secs(k)) for r in g[2] for i, x in enumerate(L[r[0]]) for k in [f"{n}_{r[0].lower().replace(' ', '-')}-{i+1}"]]) for g in noises.N]))
 import pool
@@ -44,30 +47,36 @@ if (qualities.O/'measure.json').exists():
     K = {k: qualities.O/'clips'/f'{k}.wav' for k in qualities.J}; K = {k: f for k, f in K.items() if f.exists()}
     for k, f in K.items(): a, r = check.pcm(f); C[k] = (*check.trim(a, r), r)
     top = max(C[k][1] for k in K); new_ = lambda k: qualities.V[qualities.J[k][0]][0] in ('Plain', *qualities.MORE); old_ = lambda k: qualities.V[qualities.J[k][0]][0] not in qualities.MORE
-    (O/'words.json').write_text(json.dumps({k: mp3(k) for k in K if old_(k)}))
+    (O/'words.json').write_text(json.dumps(mp3s([k for k in K if old_(k)])))
     new.insert(1, new.pop(next(i for i, t in enumerate(new) if t['id'] == 'voices'))); new.insert(2, dict(id='words', name='Which words work', lead='Gemini makes a voice from a sentence; this tests which words it plays. Every voice is "A man (woman) in his (her) thirties with a ... voice", with only the word changed. Start with Plain. The last six are whole characters with their own lines.', cols=[], n=3, rows=qtab.rows(secs)))
-    if 'textured-man_1' in K: (O/'more.json').write_text(json.dumps({k: mp3(k) for k in K if new_(k)})); new.insert(2, dict(id='more', name='More words', lead='Twelve of the keywords Google uses for its own voices, not heard before. As in the last test: only the word changes, and Plain is the same person without it.', cols=[], n=3, rows=qtab.rows(secs, True)))
+    if 'textured-man_1' in K: (O/'more.json').write_text(json.dumps(mp3s([k for k in K if new_(k)]))); new.insert(2, dict(id='more', name='More words', lead='Twelve of the keywords Google uses for its own voices, not heard before. As in the last test: only the word changes, and Plain is the same person without it.', cols=[], n=3, rows=qtab.rows(secs, True)))
 import demo
 K = {k: demo.O/'clips'/f'{k}.wav' for k in demo.J}
 if all(f.exists() for f in K.values()):  # ten of the new voices to hear
     for k, f in K.items(): a, r = check.pcm(f); C[k] = (*check.trim(a, r), r)
-    top = max(C[k][1] for k in K); (O/'demo.json').write_text(json.dumps({k: mp3(k) for k in K if demo.J[k][0] not in demo.M3}))
+    top = max(C[k][1] for k in K); (O/'demo.json').write_text(json.dumps(mp3s([k for k in K if demo.J[k][0] not in demo.M3])))
     new.insert(0, dict(id='demo', name='Ten voices', lead='Ten of the 383 new voices, four lines each; dumb muscle and sweetheart have a second try, first in the list. Under each name is the sentence Gemini made the voice from. First takes, nothing picked.', cols=[], n=4, rows=demo.rows(secs)))
 import changes; new.insert(1, changes.TAB)
 if 'demo' in [t['id'] for t in new]:
-    (O/'demo3.json').write_text(json.dumps({k: mp3(k) for k in demo.J if demo.J[k][0] in demo.M3})); new.insert(0, dict(id='demo3', name='Ten more voices', lead='Ten more, most of them changed by the tropes check, four lines each. Under each name is the sentence Gemini made the voice from. First takes, nothing picked.', cols=[], n=4, rows=demo.rows(secs, True)))
+    (O/'demo3.json').write_text(json.dumps(mp3s([k for k in demo.J if demo.J[k][0] in demo.M3]))); new.insert(0, dict(id='demo3', name='Ten more voices', lead='Ten more, most of them changed by the tropes check, four lines each. Under each name is the sentence Gemini made the voice from. First takes, nothing picked.', cols=[], n=4, rows=demo.rows(secs, True)))
 import quips
 if all((demo.O/'clips'/f'{k}.wav').exists() for k in quips.J):
     K = {k: demo.O/'clips'/f'{k}.wav' for k in quips.J}
     for k, f in K.items(): a, r = check.pcm(f); C[k] = (*check.trim(a, r), r)
-    top = max(C[k][1] for k in K); (O/'quips.json').write_text(json.dumps({k: mp3(k) for k in K}))
+    top = max(C[k][1] for k in K); (O/'quips.json').write_text(json.dumps(mp3s([k for k in K])))
     new.insert(0, dict(id='quips', name='Quips', lead='The nervous, shy, scared, sad and thankful quips, written again so that they fit in front of any text: no meal, no reason, nobody named. Eight voices you know. First takes, nothing picked.', cols=[], n=4, rows=quips.rows(secs)))
 import full, oneword
 if all((demo.O/'clips'/f'{k}.wav').exists() for k in (*full.J, *oneword.ALL)):
     for n, (i, t) in enumerate(full.tabs(noises, oneword.now, lambda k: (oneword.ALL.get(k+'-word', full.J[k]) if oneword.USE else full.J[k])[2] or 'No direction.')):
         K = {k: demo.O/'clips'/f'{k}.wav' for k in map(oneword.now, full.J) if k.startswith(i+'_')}
         for k, f in K.items(): a, r = check.pcm(f); C[k] = (*check.trim(a, r), r)
-        top = max(C[k][1] for k in K); (O/f'{i}.json').write_text(json.dumps({k: mp3(k) for k in K})); new.insert(n, t | dict(rows=[r | dict(c=[c | dict(s=secs(c['id'])) for c in r['c']]) for r in t['rows']]))
+        top = max(C[k][1] for k in K); (O/f'{i}.json').write_text(json.dumps(mp3s([k for k in K]))); new.insert(n, t | dict(rows=[r | dict(c=[c | dict(s=secs(c['id'])) for c in r['c']]) for r in t['rows']]))
+import full2
+if all((demo.O/'clips'/f'{k}.wav').exists() for k in full2.J):
+    for n, (i, t) in enumerate(full2.tabs(noises)):
+        K = {k: demo.O/'clips'/f'{k}.wav' for k in full2.J if k.startswith(i+'_')}
+        for k, f in K.items(): a, r = check.pcm(f); C[k] = (*check.trim(a, r), r)
+        top = max(C[k][1] for k in K); (O/f'{i}.json').write_text(json.dumps(mp3s(list(K)))); new.insert(n, t | dict(rows=[r | dict(c=[c | dict(s=secs(c['id'])) for c in r['c']]) for r in t['rows']]))
 import texts; new.insert(0, texts.TAB)
 h = old[:m.start(1)]+json.dumps(new+D, ensure_ascii=False).replace('</', '<\\/')+old[m.end(1):]
 h = h.replace('<title>Voices by direction</title>', '<title>The voices of v6</title>').replace('<h1>Voices by direction</h1><p>Under each button is the exact direction the clip was given. First takes, nothing picked.</p>', '<h1>The voices of v6</h1><p>What they say and when, how each of them sounds, and the test clips so far.</p>')

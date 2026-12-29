@@ -3,21 +3,21 @@
 ## sweetheart | man
 Voice | A man in his twenties with a soft-spoken, crisp voice, sweet and kind, quick to worry about others.
 Telling | You see... / Well... / I was thinking...
-Asking | What's wrong? / Hm? [kindly]
+Asking | I do wonder, dear... / Hm? [kindly]
 Thinking | Hmm... [thinking] / Let's see...
 Agreeing | Sure. / Of course.
 Leave it to me | I've got this. / Let me help.
 Refusing | No. Sorry. [gentle but firm]
 Calling out | Hey there. / There you are.
-Pleased | That's great! / Good. [warm]
+Pleased | That's great! / That's cheered me up.
 Laughing | Ha ha! [laughing warmly]
 Thankful | Thank you. / Oh, thanks! / You're too kind.
 Flustered | Oh, w-well... [bashful] / M-me? [bashful]
 Annoyed | Come on, now. / Hey... [mildly annoyed]
 Angry | That's enough! [angry]
 Surprised | Oh! [surprised] / Really?
-Worried | Oh dear... [worried] / Easy, now.
-Sighing | Haah... [a tired sigh]
+Worried | Oh dear... [worried] / I can't help fretting.
+Sighing | Haah... [a soft, caring sigh]
 Sad | Ah... [sad, quiet]
 Scared | S-stay close! [frightened]
 Hello | Hello there. / How are you? / Good to see you.
@@ -30,11 +30,11 @@ Knocked out | It's all right... I'm fine...
 ## sweetheart | woman
 Voice | A woman in her early twenties with a soft-spoken, high voice, sweet and kind, quick to worry about others.
 Telling | You know... / Um, listen... / Well, now...
-Asking | Are you all right? / Hm? [gently curious]
+Asking | Only if you like... / Hm? [gently curious]
 Thinking | Hmm... [thinking] / Let me see...
 Agreeing | Gladly! / Okay!
 Leave it to me | I can help! / I'll do my best!
-Refusing | N-no, I'm sorry. [gentle but firm]
+Refusing | I won't, dear. [gentle but firm]
 Calling out | Hello! [warm] / There you are!
 Pleased | That's lovely! / I'm so glad!
 Laughing | Hee hee! [laughing softly]
@@ -48,7 +48,7 @@ Sighing | Haah... [a tired sigh]
 Sad | Oh... [sad]
 Scared | N-no... [frightened]
 Hello | Hi! How are you? / Come in, come in! / I'm happy you're here.
-Given a job | Happy to help! / I don't mind at all. / I'll get started!
+Given a job | Happy to help! / I don't mind at all. / Oh, of course, dear!
 Sent on a quest | I'll keep them safe. / Wish me luck! / Let's stay together.
 Attack | Hah! / Yah! / Hyah!
 Attacking | Forgive me! / Stay behind me!
@@ -84,13 +84,13 @@ Knocked out | It is... nothing...
 ## the stoic | woman
 Voice | A woman in her forties with a deep, monotone voice, grave and solemn.
 Telling | Listen. / The facts are these. / Understand this.
-Asking | Is that so? / And then?
-Thinking | Hmm... [thinking] / Wait.
+Asking | I would know. / Answer simply.
+Thinking | Hmm... [thinking] / It needs care.
 Agreeing | As you say. / That will do.
 Leave it to me | This is my task. / Leave it with me.
 Refusing | I will not.
 Calling out | A word. / You there.
-Pleased | This is good. / As it should be.
+Pleased | I am content. / As it should be.
 Laughing | Hm, hm. [a quiet laugh]
 Thankful | Thank you. [level] / You have my thanks. / That was kind.
 Flustered | I... see. [embarrassed, hiding it] / That is... unnecessary. [embarrassed]
@@ -100,10 +100,10 @@ Surprised | Oh. [surprised] / I did not expect this.
 Worried | Be careful. / I do not like this.
 Sighing | Haah... [a slow, heavy sigh]
 Sad | It is nothing. [sad, quiet]
-Scared | Back. Get back! [frightened]
+Scared | I am... afraid.
 Hello | Yes? / You came. / What do you need?
 Given a job | This will be done. / Very well. / Consider it done.
-Sent on a quest | Then we go. / Lead on. / It is time.
+Sent on a quest | Then we go. / It will be done. / It is time.
 Attack | Hah! / Yah! / Hyah!
 Attacking | You will fall! / No further!
 Hurt | Ngh! / Agh! / Gah!
@@ -138,27 +138,27 @@ Knocked out | Worth... the trip...
 ## thrall: Cheerful survivor | woman
 Voice | A woman in her twenties with a resonant, excitable voice, chatty, stubbornly cheerful.
 Telling | Guess what! / So, so... / You'll like this!
-Asking | Ooh, what's that? / Really, truly?
+Asking | Ooh, what's that? / I'm terribly nosy!
 Thinking | Hmm... [thinking] / Let me think, let me think.
 Agreeing | Okey-dokey! / You got it!
 Leave it to me | Me, me! I'll do it! / This looks fun!
 Refusing | Nope, nope, nope!
 Calling out | Hi, hi! / Over here!
 Pleased | Yay! / That's the spirit!
-Laughing | Ha ha ha! [laughing]
+Laughing | Ha ha ha! [laughing brightly]
 Thankful | Thank you, thank you! / Aww, thanks! / That's so nice!
 Flustered | Oh, s-stop it! [flustered] / W-who, me? [flustered]
 Annoyed | Aw, come on! / That's no fun.
 Angry | That's not funny! [angry]
 Surprised | Whoa! / No! Really?! [astonished]
-Worried | Uh-oh. [worried] / It'll be fine... right? [worried]
+Worried | Uh-oh. / It'll be fine... right?
 Sighing | Phew... [tired, still smiling]
 Sad | I'm fine... really... [holding back tears]
 Scared | Eep! [frightened]
-Hello | You came to see me! / Hello, hello! / Is it morning already?
+Hello | You came to see me! / Hello, hello! / Ooh, company!
 Given a job | Yes! I was so bored! / I'll sing while I work! / Ooh, let's go!
-Sent on a quest | Outside! Finally! / This'll be fun! / I'll race you!
+Sent on a quest | Outside! Finally! / This'll be fun! / I'll bring back good stories!
 Attack | Hah! / Yah! / Hyah!
 Attacking | Surprise! / Coming through!
 Hurt | Ngh! / Agh! / Gah!
-Knocked out | Just... a little nap...
+Knocked out | Oops... well, I tried...
