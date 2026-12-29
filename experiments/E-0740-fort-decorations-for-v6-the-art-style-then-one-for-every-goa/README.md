@@ -35,6 +35,8 @@ The designer: "like the people is best. but thats an idiotic looking decoration"
 
 **Round 4, the same page: every decoration with an effect** (point 3775: "looks good. but i think for decorations you want all of them to have particle effects so they satand out more. think of lamps, etc"). `glow.py`: a flame knight (Smithing), a copper tea urn (Cooking), a star globe (Lore), a rose arch with lanterns (Nature), a lion candle tree (Leadership); a stained-glass lantern, a cherry tree, a marble fountain, a crystal cluster. `points.py`: Haiku reads each place on a grid (`points.json`), all right at the first look; `effects.py`: the sources for v5's particle system, played live by `page.py`. Those effects are v5's stand-ins, the real ones come with Godot. Light adds to the picture on its own canvas; petals, water and steam lie on another, or they come out grey.
 
+**Round 5: the 21 legendary skill rewards, each in its own room** (points 3777, 3778, 3780): `skills.txt` the concepts, `epic.py` the painter's words, three sheets of nine (the third with second tries of seven), all clean at the first go. `points5.py`: files by key, Haiku reads the places (`points5.json`) and marks each drawing (`raw/look5.txt`: 5 to 9 for true to the words, 7 to 9 for beautiful). `scene.py`: 21 rooms; `effects5.py`, `page5.py`: the page, on the same address. Where the drawing left the words: the flying ship sits on its stand, the titan holds the sun overhead, the axe stands head up, the staff touches its foot. After the first look the effects of the ship, crown, scales and bow were made stronger, the sword's weaker; that recheck was still queued when this was written.
+
 **Learned:** Codex now and then paints a faint backdrop on a transparent sheet (3 of 12): `cut.py` shows it as "see-through" under 0.4; draw again.
 
 ## Verdict
@@ -43,6 +45,6 @@ The style: like the people. The kind of things: waits for the designer.
 
 ## Next
 
-**Now:** `skills.txt`, the 21 skill rewards, legendary things (points 3777, 3778), waits for the designer.
+**Now:** the 21 legendary skill rewards (point 3780) wait for the designer.
 
 The list of 157, one plain sentence each: the 21 skill rewards first, each for its skill's room; nothing drawn before the list is read. Each row names its effect.

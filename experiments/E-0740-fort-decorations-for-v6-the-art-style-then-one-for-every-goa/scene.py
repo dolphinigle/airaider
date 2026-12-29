@@ -3,7 +3,8 @@ Places and sizes: rooms.json (assets v6/fort/rooms); workers: E-0691 from_row.ow
 import sys, glob, json, os, pathlib; H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, glob.glob(H+'/../E-0691-*')[0])
 import one_room as O, from_row as F, cast as C; from PIL import Image
 A = '/mnt/work/airaider/assets/v6'; R = json.load(open(A+'/fort/rooms/rooms.json')); W, HH = 1440, 720; Z = 1774/1536
-ROOMS = ['smithy-t2', 'library-t3', 'farm-t2', 'guild-hall-t4', 'kitchen-t2-below']
+import epic
+ROOMS = ['library-t3']+[v[1] for v in epic.L.values()]
 def land():   # the forest in summer, its strips one over the other
     im = Image.new('RGBA', (W, HH), '#9fd0ee')
     for s in ('far', 'middle', 'close', 'front'):
@@ -16,9 +17,10 @@ def scene(s, n=3):
         q, px = C.sprite(*u); z = .9*h*7.2/(190*px); q = q.convert('RGBA').resize((round(q.width*z), round(q.height*z)), Image.LANCZOS); v = q.width/14.4; x = v/2+.5 if x <= 11 else 99.5-v/2 if x >= 88 else x
         q = q.transpose(Image.FLIP_LEFT_RIGHT) if l else q; (back if y < dy else top).alpha_composite(q, (max(0, round(x*14.4-q.width/2)), max(0, round(y*7.2-q.height))))
     return back, top, r
+def one(a):
+    s, o = a; b, t, r = scene(s); b.convert('RGB').save(o/f'{s}.webp', quality=88); t.save(o/f'{s}-top.webp', quality=88); return s, {'name': r['name'], 'building': r['building'], 'deco': r['decoration']}
 if __name__ == '__main__':
-    o = pathlib.Path(sys.argv[1]); o.mkdir(parents=True, exist_ok=True); J = {}
-    for s in ROOMS:
-        b, t, r = scene(s); b.convert('RGB').save(o/f'{s}.webp', quality=92); t.save(o/f'{s}-top.webp', quality=92); J[s] = {'name': r['name'], 'deco': r['decoration']}
-        b.alpha_composite(t); b.convert('RGB').save(f'/tmp/claude-1000/s/986768924743/scratchpad/{s}-check.jpg', quality=88)
-    json.dump(J, open(o/'scenes.json', 'w')); print(J)
+    from concurrent.futures import ProcessPoolExecutor as X; os.nice(10)
+    o = pathlib.Path(sys.argv[1]); o.mkdir(parents=True, exist_ok=True)
+    with X(3) as p: J = dict(p.map(one, [(s, o) for s in ROOMS]))
+    json.dump(J, open(o/'scenes.json', 'w')); print(len(J), 'rooms', {k: v['deco'] for k, v in J.items() if v['deco'] != [29, 78, 90, 0]})

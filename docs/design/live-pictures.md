@@ -35,7 +35,7 @@ The sheet is only drawn from a splash the player has kept: it copies that splash
 
 ## 3. The sheet
 
-- One opaque 1280 × 1008 picture. **Two input pictures, in this order:** the empty layout (cyan lines and stand-in figures: v5's `t-v6-layout2.png`), then the splash's painted panel without the faces. The whole prompt of the same woman: [here](../../experiments/E-0710-the-cast-mended-varied-work-pictures-fewer-bells-the-missing/prompts/sheet-westerner-woman~alchemy-6.txt); it is the same for everybody but the character line and the fourteen numbered lines.
+- One opaque 1280 × 1008 picture. **Two input pictures, in this order:** the empty layout (cyan lines and stand-in figures: v5's `t-v6-layout2.png`), then the splash's painted panel without the faces. The whole prompt of the same woman: `prompts/sheet-westerner-woman~alchemy-6.txt` of E-0710 (its sheet prompts are not in git); it is the same for everybody but the character line and the fourteen numbered lines.
 - Rows: idle, sad, leisure, rest, surprised | angry, talk, celebrate, work A, work B | walk A, walk B, wind-up, attack (the wide cell).
 - **The ground is always flat magenta (#FF00FF) and its line is the last of the prompt.** Never another colour, never asked for as transparent (the designer, 29 December: "magenta always work").
 - **The size that comes back is not the size asked for** (often 1413 × 1113). Work in shares of the picture, never in fixed pixels.
