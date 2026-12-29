@@ -11,8 +11,8 @@ def call(path, body=None, method=None, tries=5):
             m = e.read().decode()[:600].replace(KEY, '***')
             if e.code in (429, 500, 503) and n < tries-1: time.sleep(4*2**n); continue
             raise RuntimeError(f'{e.code} {m}')
-def design(name, gender, text):
-    return call('voices', dict(store=True, voice=dict(model=MODEL, type='prompted', display_name=name, gender=gender, language_code='en-US', prompted=dict(input=text))))
+def design(name, gender, text, tries=5):
+    return call('voices', tries=tries, body=dict(store=True, voice=dict(model=MODEL, type='prompted', display_name=name, gender=gender, language_code='en-US', prompted=dict(input=text))))
 def say(voice, text, style=''):
     c = dict(type='text', text=text)
     if style: c['annotations'] = [dict(type='speech_metadata', style=style)]

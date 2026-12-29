@@ -36,8 +36,8 @@ def apply():
         q.write_text('\n'.join(T)+'\n'); f.rename(f.with_name(f'{n}-mend-done.txt')); print(n, ok, 'mended', bad, 'not found')
 def everywhere():
     """the readers by kind: raw/rules/*-mend.txt go into whatever file holds the set; sets the designer heard are only listed"""
-    HEARD = {w for w in V.read(V.E9/'sets.txt')} | set(V.read(H/'full.txt')) | {('thrall: Cheerful survivor', 'man')}
-    FS = [H/'table.txt', *sorted((H/'sets').glob('*.txt'))]; T = {f: f.read_text().splitlines() for f in FS}; ok = 0
+    HEARD = {w for w in V.read(V.E9/'sets.txt')} | set(V.read(H/'full.txt')) | {('thrall: Cheerful survivor', 'man')} if not sys.argv[2:] else set()   # `everywhere heard`: those too (the designer, 2026-12-30)
+    FS = [V.E9/'sets.txt', H/'full.txt', H/'table.txt', *sorted((H/'sets').glob('*.txt'))]; T = {f: f.read_text().splitlines() for f in FS}; ok = 0
     for f in sorted((H/'raw/rules').glob('final-mend.txt')):
         for l in f.read_text().splitlines():
             x = [y.strip() for y in l.split(' | ')]

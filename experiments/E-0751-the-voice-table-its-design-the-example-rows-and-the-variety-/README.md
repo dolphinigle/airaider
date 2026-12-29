@@ -72,6 +72,12 @@ Not checked: how any of the new sets sounds. Page: tab "All texts" (`texts.py`).
 
 **Four more sets heard** (`full2.py`): himbo him, yandere her, thrall Menacing him, thrall Broken will her; 200 clips, $0.03 and three voices $0.05. A machine that wrote down 160 of them: the words are right in all but a few ("I'll... come..." of Broken will is heard as "how come"). Long: the himbo's first Hurt 2.5 s, Menacing's hum 3.7 s.
 
+## The recording (point 3885)
+
+`bulk.py run` (unit `airaider-voices`, started with `raw/voices/go.sh`, goes on after a stop; log `raw/voices/run.log`; `bulk.py report`): makes a voice, sends its 50 clips by Batch, five sets a batch, checks length and silence, has Gemini Flash write down the words of the set's clips in one numbered call ($0.0024 a set), asks again for a bad clip at most twice. Clips: `raw/voices/<who>/<kind>-<n>.wav`, `voice.wav` is Google's sample. The voices heard and 511 takes of them are kept. The page's tab "Hear everybody": `hear.py`, then E-0749 `page.py`, then `raw/page/index.html` and the changed `raw/page/h/*.json`.
+
+**Google's limit on making voices:** after about 135 on 29 December (Pacific time) nearly every call was refused (429, "exceeded your current quota"), one got through every few minutes; clips by Batch went on. Probably a daily number that starts again at midnight Pacific (15:00 here). Voices made from a description cannot be made without storing them (only cloned ones can), so the 200 a project hold.
+
 ## Next
 
-The designer hears the four -> all recorded by Batch (about $8 until 31 December 2026, then $16).
+The rest of the voices, as Google lets them -> the page -> the designer hears -> the clips into the assets repo.
