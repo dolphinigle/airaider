@@ -44,6 +44,7 @@ PAIRS = [('Brave', 'Craven'), ('Calm', 'Wrathful'), ('Humble', 'Proud'), ('Patie
 T = [t for p in PAIRS for t in p]; assert set(T) == set(v5['byTrait'])
 opp = {a: b for p in PAIRS for a, b in (p, p[::-1])}
 for n, a in A.items():
+    assert 2 <= len(a['traits']) <= 4, n
     for t in a['traits']: assert opp[t] not in a['traits'], n
 pool = {t: [n for n in A if t in A[n]['traits']] for t in T}
 def two(tr, g, race):  # the archetypes that carry at least two of these traits: a merc's first one comes from here
@@ -112,9 +113,9 @@ t = t[:t.index(mark)].rstrip('\n') if mark in t else t.rstrip('\n')
 own = lambda a: f" ({a['gender']} only)" if a['gender'] != 'any' else ' (elf and dragonkin only)' if a['races'] else ''
 t += '\n\n'+mark+"""
 
-**The thrall side is accepted, 2026-12-29 (D-1103 points 3813, @P@). The traits were done again after it (points 3818, 3823, 3827) and wait for the designer, and so do the 14 thralls changed in a last check (E-0746 `thrall-check.txt`).** Made by E-0746 `build.py` from its `remap.txt`: change that file, never this table. The same as data for the game: [archetypes-data.json](archetypes-data.json).
+**The thrall side is accepted, 2026-12-29 (D-1103 points 3813, @P@). The traits, done again, and 14 thralls changed in a last check are accepted too (points 3818 to 3830).** Made by E-0746 `build.py` from its `remap.txt`: change that file, never this table. The same as data for the game: [archetypes-data.json](archetypes-data.json).
 
-- **The traits** are the first things you would say about the person, two to four each. They decide who can get an archetype: the game tries to find a first archetype that matches two of a merc's traits; when none does, it deals one that matches one. It never goes to a merc with a trait under "Never with", or with the opposite of one of its own traits.
+- **The traits** are the first things you would say about the person, two to four each, never more; each trait leads to 16 to 30 archetypes. They decide who can get an archetype: the game tries to find a first archetype that matches two of a merc's traits; when none does, it deals one that matches one. It never goes to a merc with a trait under "Never with", or with the opposite of one of its own traits.
 - **As a thrall:** what being locked up does to this person, never how they talk. That is how a new archetype gets its disposition too.
 - **Four dispositions come only when the player picks them:** Perfectly trained, Gagged defiant, Gagged obedient, Seasoned.
 
