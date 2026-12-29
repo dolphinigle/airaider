@@ -81,6 +81,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **Only real quests have texts. A request shows only who asks and what.** *v5: Requests have a sentence too.* (2598)
 - **Every step of favour has a name: Acknowledged at 10, Trusted at 20; from 40 on each faction has its own names** *v5: Only the number.* (3863, 3865, 3869)
 - **On a faction’s page its envoy greets you, with a line picked at random from about 100 for that faction and step of favour.** (3865, 3869)
+- **When you open a faction, its home shows first, then the envoy comes in, then the words pop out.** (3872)
 
 ## Quests and fights
 
