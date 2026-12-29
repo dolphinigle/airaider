@@ -26,7 +26,7 @@
 | Done | Menus | Icons down the left, the word slides out; locked ones with a padlock and why | `screens/fort-3-starter.jpg` |  | Hold.tsx:340 |
 | Done | Goods column | Every good in stock with the week's change and what runs short | `screens/fort-1-busy.jpg` |  | shell.tsx:403 |
 | Done | Full goods list | All 122 goods by the building that makes them, on paper | `screens/fort-2-goods-expanded.jpg` | v5's Stock screen and goods table are in it | shell.tsx:499, Stock.tsx:68 |
-| Done | A good's card | Stock, weeks left, who makes it and who uses it | `screens/fort-6-goods-card.jpg` |  | goodcard.tsx:71 |
+| Done | A good's popup | Its flavor text, the week as a sum, everything it does, what is not bought yet in grey | `good-guide/*.jpg` | Accepted (pt 3663, E-0731) | goodcard.tsx:71 |
 | Done | Unit tray | Cards along the bottom, filters, one sort, one or two rows | `screens/fort-1-busy.jpg`, `screens/fort-4-one-row.jpg` |  | tray/Tray.tsx:161 |
 | Done | Dragging a unit | The person in the hand, swinging; the places that fit lit, the best one gold, a refusal with its reason; the landing | `drag-guide/01-fort.jpg` and 6 more | Accepted (pt 3286, E-0713); playable: https://claude.ai/artifact/EQ1r8Bji5pzbbfsJBkVULj | tray/drag.tsx:191 |
 | Needs none | Toasts | Small notes in the corner: gold, a good, an injury, a level, a rare find, an error |  | No concept art (pt 3284) | kit/toast.tsx:75 |

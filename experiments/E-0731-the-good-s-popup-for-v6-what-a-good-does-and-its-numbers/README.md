@@ -2,10 +2,10 @@
 id: E-0731
 title: The good's popup for v6: what a good does and its numbers
 date: 2026-12-29
-status: running           # planned | running | done | abandoned
+status: done
 type: playtest               # sim | playtest | lab | judge | research
 question: What should the popup look like that a good opens, so that a player sees at once what the good does and how it stands?
-verdict:                  # one line, filled in when done: the answer
+verdict: "One paper popup that only informs: the week as a sum in one column, every use by kind, what is not bought yet in grey, one line of flavor. Accepted as a clickable mock, with goods.md (point 3663)."
 decisions: [D-1103] # point 3653;            # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -35,6 +35,8 @@ Round 4 (point 3660): the flavor texts of round 2 were "terrible"; all 121 are n
 
 Round 5 (point 3661): the concepts written again as what each good covers in general, for the AI; the flavor texts stay as round 4 made them.
 
+Round 6 (point 3663): the flavor text in dark grey, a general rule now.
+
 ## Verdict
 
-Open.
+Accepted (point 3663): "yes good [...] otherwiselooks good, save and record". The mock is the guide; its pictures are in `docs/img/concept-art/good-guide/`.
