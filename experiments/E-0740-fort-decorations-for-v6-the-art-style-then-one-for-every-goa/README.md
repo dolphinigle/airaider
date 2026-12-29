@@ -31,7 +31,9 @@ The designer: "like the people is best. but thats an idiotic looking decoration"
 
 **Round 2, the same page:** `round2.py`, two sheets of five in the accepted style. For their own rooms: a suit of armor (Smithing, Smithy), a spice cabinet (Cooking, Cookhouse), a great globe (Lore, Reading Room), a rose trellis (Nature, Farm), a marble lion (Leadership, Guild Hall). For any room: lemon tree, golden harp, stained-glass lantern, parrot cage, silk screen. Haiku: all whole, on the floor, fitting their rooms; the silk screen is the least at home in the cave kitchen.
 
-**Learned:** Codex now and then paints a faint backdrop on a transparent sheet (2 of 9): `cut.py` shows it as "see-through" under 0.4; draw again.
+**Round 3, the same page: nine a sheet, 3 x 3** (point 3774: "theyre actually too sharp i think"; "try 3x3?"). `nine.py`, `SIZE="Square 1:1, 1024x1024" ./draw.sh nine` (comes back 1254 x 1254), `cut9.py nine`. The silk screen is left out. The hardest edges as shown in a room 505 px high (99th percentile of the steps between pixels): people 86 to 114, five a sheet 114 to 155, nine a sheet 89 to 121. Two rows of five (`ten.py`) came back with a backdrop and was not used.
+
+**Learned:** Codex now and then paints a faint backdrop on a transparent sheet (3 of 11): `cut.py` shows it as "see-through" under 0.4; draw again.
 
 ## Verdict
 
