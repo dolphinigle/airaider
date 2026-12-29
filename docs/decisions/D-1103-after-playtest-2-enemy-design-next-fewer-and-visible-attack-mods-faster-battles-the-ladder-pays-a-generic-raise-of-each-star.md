@@ -7487,3 +7487,7 @@ Next: the remaining concept art (concept-art.md section 7).
 3756. **Claude decides which open rooms have four seasons and which only the usual one and winter** (2026-12-29, the designer, correcting point 3755; v6-todo B26). Verbatim: "actually they should have all four seasons counterpart i think, or rather, you decide which one needs 4 season which ones only need 2".
 
 3757. **The list of the one pass is read by the designer on a page** (2026-12-29, the designer, on point 3752). Verbatim: "pls put this in an artifact including all the things we need to generate as far as we know for the sprites, the points etc." The page: https://claude.ai/artifact/Yc45oLY33J6fromo2o8tMC, waiting for them; source `docs/design/effect-points-page/`.
+
+3760. **The open rooms' seasons start now, with a pilot of four rooms** (2026-12-29, the designer; v6-todo B26, E-0739). Verbatim: "newspaper is long. lets get these done too. go ahead and draw them i think but pilot some first, like 2 for all fours and 2 for dual season". So the seasons no longer wait for the newspaper; two rooms in all four seasons and two in winter are drawn and looked at before the rest.
+
+3762. **The large pictures for a newspaper week with no events are drawn now** (2026-12-29, the designer; v6-todo B6, E-0735). Verbatim: "in the background go ahead and write the large piecutre for week without event (as subagent)". *Claude's:* six to start with, the accepted mill and five new places; shown on the adverts' page, tab "Large pictures"; not accepted yet.
