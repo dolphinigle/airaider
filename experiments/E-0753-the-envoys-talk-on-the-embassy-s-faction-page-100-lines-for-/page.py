@@ -14,7 +14,9 @@ for v in D:
 json.dump(D, open(P + 'lines.json', 'w'), ensure_ascii=False, indent=0)
 def pic(a, b, w):
     if not os.path.exists(P + 'img/' + b): i = Image.open(a); i.resize((w, round(i.height * w / i.width)), Image.LANCZOS).save(P + 'img/' + b, quality=84)
-for k in ('rank-sheet', 'rank-flag'): Image.open(H + f'/raw/pics/{k}.png').convert('RGB').save(P + f'img/{k}.webp', quality=93)
+for k in ('letters', 'frieze', 'shield', 'plank', 'seal', 'free'):
+    if not os.path.exists(H + f'/raw/pics/head-{k}.png'): print('no', k); continue
+    im = Image.open(H + f'/raw/pics/head-{k}.png').convert('RGB'); im.save(P + f'img/head-{k}.webp', quality=93); im.crop((1000, 62, 1662, 742)).save(P + f'img/crop-{k}.webp', quality=93)
 for v in e.o.V:
     pic(R + '/docs/img/concept-art/factions/home-' + e.o.NAME[v].lower().replace(' ', '-') + '.jpg', f'home-{v}.webp', 1400)
     for k in ('man', 'woman'): pic(f'/mnt/work/airaider/assets/v6/envoys/{v}-{k}1.webp', f'{v}-{k[0]}.webp', 640)
