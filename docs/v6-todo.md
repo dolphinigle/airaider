@@ -12,8 +12,7 @@ Left:
 
 | | What | Where it stands |
 |---|---|---|
-| A6 | **One set of buttons for every menu,** none black: at rest, under the mouse, pressed, not possible, and the red one for what is lost for good | the look is accepted on the unit's page (cream paper, carved brown edge, woodcut icon) and the rule is made (pt 3713); no sheet of the whole set, and other pictures show other buttons |
-| A7 | **The list of the 106 epithets,** which are the hard achievements: which are earned, which not yet | waits for the designer: does it get a page (*Claude's proposal:* a chapter of the journal)? Asked before, not answered (pt 3484) |
+| A7 | **The Achievement page:** the 106 epithets, each "have a mercenary or thrall with this epithet", 1 creation point each | mock first, then painted (pt 3723) |
 | A3 | **The key art:** the one big picture of the game | last of all |
 | A4 | **The game's logo:** Fort Misfits | last of all |
 | A5 | **The Steam page's pictures,** made from the key art | last of all |
@@ -29,11 +28,8 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | B1 | **Sprites of the mercs and thralls** | mercs and fighting thralls drawn; about 1,360 sheets of working thralls left | in work ([E-0710](../experiments/E-0710-the-cast-mended-varied-work-pictures-fewer-bells-the-missing/README.md)) |
 | B6 | **Newspaper pictures:** adverts, small news, large pictures for quiet weeks, each with its line of text | 200, 100 and 50 | to do: first the table (FT-147, woodcuts.md section 4) |
 | B7 | **Decorations for the fort,** in the fort's own style | 48 or more | to do (FT-145) |
-| B11 | **Pictures for the epithet events** | 237 | all drawn; wait for the designer's look ([E-0553](../experiments/E-0553-the-event-list-from-scratch-4-000-events-dealt-by-place-tone/README.md)) |
 | B25 | **A second picture for every event,** so a man and a woman lead in turn; after it one with men only | 6,081, then about 5,000 | the first in work, the second paused (pt 3693, [E-0553](../experiments/E-0553-the-event-list-from-scratch-4-000-events-dealt-by-place-tone/README.md)) |
-| B26 | **The open rooms in other seasons:** Farm, Pasture, Garden and Captive Yard in all four, the other rooms with a large open back in winter | about 80 (*Claude's count* from `rooms.json`) | to do: none drawn (pts 2253, 2258; [place-art.md](design/place-art.md)) |
-| B27 | **Small things the screens lack:** the AI credit's gems as a woodcut, the digits 0 to 9 of the week's title, the drape, pickaxe and raw hole of the building animations, the bolder carved strips for mercs and thralls (captives have theirs) | about 35 | to do (pt 3699; [concept-art.md](design/concept-art.md): "Open" and "To draw") |
-| B28 | **The interface's own pieces,** cut out for the game: paper, buttons, bars, frames, stamps, plates, the wooden board, the woodcuts between things. The accepted screens are whole paintings | to count | to do, after A6 |
+| B26 | **The open rooms in other seasons:** Farm, Pasture, Garden and Captive Yard in all four, the other rooms with a large open back in winter | about 80 (*Claude's count* from `rooms.json`) | the designer arranges it: none drawn (pts 2253, 2258, 3724; [place-art.md](design/place-art.md)) |
 
 ### Texts
 
@@ -89,6 +85,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C26 | **Sound in the fort and at the openings:** louder the nearer the camera, the week's weather heard, the reveal's sounds by star | all made, never heard in play; [sound.md](design/sound.md), FT-066, FT-085, FT-106 |
 | C27 | **Settings of our own:** men or women can be switched off in the game's pictures, credits for music and fonts | FT-034 (it also wants two versions of every curio), FT-129 |
 | C28 | **All finished art into the game's files:** icons, big pictures, enemies, quest rooms and curios, events, goals, chests, the map lie in their own folders | [archive.md](archive.md); icons FT-129 |
+| C37 | **Drawn on Codex by the implementor when needed:** the interface's own pieces (one set of buttons for every menu, none black: at rest, under the mouse, pressed, not possible, red; paper, bars, frames, stamps, plates, boards) and the small drawings (the AI credit's gems as a woodcut, the digits 0 to 9 of the week's title, the drape, pickaxe and raw hole, the bolder carved strips for mercs and thralls) | pts 3713, 3724, 3699; the look: the unit's page, [concept-art.md](design/concept-art.md) |
 | C29 | **How it is built:** nothing ever lags, one code for mercs and thralls, one unit list, every screen in the text game too | [D-1268](decisions/D-1268-v6-has-no-perceptible-lag-a-responsiveness-budget-and-the-en.md), [D-1230](decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md), [grand-plan.md](grand-plan.md) |
 | C22 | **The right icon for every workplace,** on every screen; the concept pictures often show a wrong one | concept-art.md "For every screen" (pt 3703) |
 | C21 | **The land round the fort in Godot:** the finished pictures (assets `v6/land`) moving in depth, running water, snow, rain, sandstorm, blizzard and falling ash, lights in the cities at night, ships and birds; and the Gate view for the squad's return | [land-and-sky.md](design/land-and-sky.md) (pts 3086, 3406); every step in E-0700's [HOWTO.md](../experiments/E-0700-the-land-round-the-fort-for-v6-ground-background-and-weather/HOWTO.md) |
