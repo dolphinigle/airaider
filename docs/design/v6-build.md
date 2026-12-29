@@ -4,7 +4,7 @@
 
 **Status: a draft** (2026-12-29, E-0750). The structure is Claude's; the four rulings under it are the designer's:
 
-- **From scratch, no code of v5 is carried over** (3842). v5 shows what a rule does; its formulas are followed, never its way of working them out.
+- **From scratch, no code of v5 is carried over** (3842). v5 stands still since 2026-12-29 (3844, tag `v5-final`) and shows what a rule does; its formulas are followed, never its way of working them out.
 - **v5's key problem was lag** (3842). When two ways are open, the one that can't lag wins.
 - **No vertical slice** (3842): the whole game is built, system by system.
 - **The AI is in on release day** (3842), so its server is built beside the game, not after it.

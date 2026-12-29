@@ -11,7 +11,7 @@ Shared working rules for coding agents in this repo. `CLAUDE.md` points here so 
 > **v5 PROTOTYPE: build the core game only (designer, 2026-11-10: "rmb we are PROTOTYPING so we want the core game"; "u seem to forget that often").** Before adding anything ask: is it the core loop (base, quests, Prestige, Morale, the opening and the pressure to keep playing)? If not, cut it or leave it. Prefer changing one number to adding a rule, a rule to adding a system, and deleting to either. No polish, no chores for the player, no systems for later, no migrations, no new screens for edge cases. The smallest change that works; fun first. Agents: put this at the top of every v5 brief.
 
 ## Project status
-- **airaider prototype v5:** a turn-based RimWorld with Song of Syx balancing and autobattler combat (D-0290, D-0289). The build is done and tagged `v5-playable`. The designer plays it and brings feedback; the agent balances and implements what the playtests ask for.
+- **airaider prototype v5:** a turn-based RimWorld with Song of Syx balancing and autobattler combat (D-0290, D-0289). The build is done and tagged `v5-playable`. **Work on it has stopped (2026-12-29, D-1103 point 3844):** no features, balance or fixes; it is what v6 is compared with.
 - Start every session with `node tools/rec.mjs session` (prints `docs/NOW.md` and the findings ledger), then read `docs/vision.md` if the area is new to you.
 - **Accepted decisions are law** (`docs/decisions/`). `docs/design/` is the living spec built from them, and code follows design/. If a case isn't covered, write a *proposed* decision for the designer; design rulings stay with the designer.
 
