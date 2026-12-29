@@ -12,7 +12,7 @@ Left:
 
 | | What | Where it stands |
 |---|---|---|
-| A7 | **The Achievement page:** the 106 epithets, each "have a mercenary or thrall with this epithet", 1 creation point each | the [mock](https://claude.ai/artifact/BGEdRiHbyHk6NBVmmNsNS7) is good (pts 3728, 3729); the painting is in work (pt 3723, E-0736) |
+| A7 | **The Achievement page:** the 106 epithets, each "have a mercenary or thrall with this epithet", 1 creation point each | the [mock](https://claude.ai/artifact/BGEdRiHbyHk6NBVmmNsNS7) is good (pts 3728, 3729); the painting, on the same page, waits for the designer (pt 3723, E-0736) |
 | A3 | **The key art:** the one big picture of the game | last of all |
 | A4 | **The game's logo:** Fort Misfits | last of all |
 | A5 | **The Steam page's pictures,** made from the key art | last of all |

@@ -30,7 +30,7 @@ The designer (D-1103 point 3723): the epithets become an Achievement page, 1 cre
 
 **The designer (points 3728, 3729):** "looks good", with the point on each card in place of a sentence, and the whole tab hidden until the first achievement is earned. Both are in the mock.
 
-**The painting:** `prompts/page-1.txt`, `draw.sh page-1 1672x941 raw/ref/plan.png raw/ref/goals.png` (the mock's Quests page as the plan, the accepted Goals menu for the look; Codex, $0).
+**The painting:** `prompts/page-1.txt`, `draw.sh page-1 1672x941 raw/ref/plan.png raw/ref/goals.png` (the mock's Quests page as the plan, the accepted Goals menu for the look; Codex, $0, 97 seconds). Haiku read all 16 cards: every word as in the plan, earned and not earned easy to tell apart. It is the first button on the mock's page and waits for the designer.
 
 ## Next
 
