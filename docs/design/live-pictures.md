@@ -50,12 +50,13 @@ The sheet is only drawn from a splash the player has kept: it copies that splash
 1. **A border the painter drew round the whole sheet** goes: only rows and columns at the very edge that are foreign colour nearly end to end, so feet on the bottom edge stay.
 2. **The key,** once over the whole sheet: the ground's real colour is measured, never assumed; what is joined to the edge goes, then enclosed gaps (between arm and body); the rim is un-mixed toward the dark outline.
 3. **Put back what is plainly not ground:** every pixel far from the ground's colour and 3 or more from it stays as drawn. Without this the key eats dark plum and violet cloth: up to 10,500 pixels on one sheet, 191 with it (point 3695).
+   Then flat areas of exactly the ground's colour are cleared once more: a gap that touches drawn pink is taken by the key for one drawn thing and kept (1 sheet in 136).
 4. **Cyan is removed only where the layout's lines run,** the whole strip between two cells: pale blue eyes are cyan too.
 5. **Cells by the lines as drawn,** not where the layout had them. A line that cannot be found: the layout's shares are used and it is noted.
 6. **A piece that reaches over a line goes whole to the person it is joined to,** so no axe is cut in two.
 7. **The 14 pictures are packed on one clear sheet,** each with its box, and its place on the drawn sheet (`at`), which keeps them all at one scale.
 
-**Two checks by code after it,** both quick: [`lines.py`](../../experiments/E-0737-the-sprite-pass-every-v6-sprite-sheet-cut-out-measured-and-i/lines.py) (long thin leftovers of the lines) and [`lost.py`](../../experiments/E-0737-the-sprite-pass-every-v6-sprite-sheet-cut-out-measured-and-i/lost.py) (what was taken out of the figures). *For v6 (Claude's): 8 seconds of Python is too slow for a player's machine to feel idle; carry it over to C# on a second thread, and compare with the Python on the sheets of `pilot.json` pixel by pixel.*
+**Three checks by code after it,** all quick: [`lines.py`](../../experiments/E-0737-the-sprite-pass-every-v6-sprite-sheet-cut-out-measured-and-i/lines.py) (long thin leftovers of the lines) and [`lost.py`](../../experiments/E-0737-the-sprite-pass-every-v6-sprite-sheet-cut-out-measured-and-i/lost.py) (what was taken out of the figures) and [`gaps.py`](../../experiments/E-0737-the-sprite-pass-every-v6-sprite-sheet-cut-out-measured-and-i/gaps.py) (ground left in a gap). A vision model does not see these reliably: it called such a gap "drawn art". *For v6 (Claude's): 8 seconds of Python is too slow for a player's machine to feel idle; carry it over to C# on a second thread, and compare with the Python on the sheets of `pilot.json` pixel by pixel.*
 
 ## 5. Measuring: one look by a cheap vision model
 

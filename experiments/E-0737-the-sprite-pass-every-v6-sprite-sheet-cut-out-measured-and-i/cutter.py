@@ -28,6 +28,8 @@ def frames(path):
             N.append((p, x0, x1, a, b)); Z[y0:y1, ((X[k - 1][1] + x0) // 2 if k else 0):((x1 + X[k + 1][0]) // 2 if k + 1 < len(X) else W)] = len(N)
             if k: L0[a:b, X[k - 1][1] - 7:x0 + 7] = True
     cy = (cy | (f[..., 1] > 150) & (f[..., 2] > 190) & (f[..., 0] < 150)) & L0; back = np.sqrt(((f - K) ** 2).sum(2)) < 130; solid = nd.distance_transform_edt(~(back | cy)) >= 3; A[solid, :3] = im[solid]; A[solid, 3] = 255; A[cy] = 0
+    d = np.sqrt(((f - K) ** 2).sum(2)); g, k = nd.label((d < 30) & (A[..., 3] > 128)); z = np.bincount(g.ravel(), minlength=k + 1) >= 25; z[0] = False   # a gap beside drawn pink: the key takes both for one drawn thing and keeps them; flat ground colour always goes
+    if z.any(): A[nd.binary_dilation(z[g], iterations=2) & (d < 90)] = 0
     lines = nd.binary_dilation(cy, iterations=4) & ~nd.binary_erosion(nd.binary_dilation(A[..., 3] > 200) & ~nd.binary_dilation(cy), iterations=5); A[lines] = 0
     L, m = nd.label(A[..., 3] > 60, np.ones((3, 3))); T = np.bincount(L.ravel() * (len(N) + 1) + Z.ravel(), minlength=(m + 1) * (len(N) + 1)).reshape(m + 1, -1); T[0] = 0; own = np.where((T.max(1) >= .85 * np.maximum(T.sum(1), 1))[L], T.argmax(1)[L], Z); own[L == 0] = 0
     ln = np.zeros((H, W), bool)
