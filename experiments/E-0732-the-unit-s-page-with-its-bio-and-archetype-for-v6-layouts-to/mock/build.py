@@ -38,5 +38,20 @@ sub("const [H, sy] = decodeURIComponent(location.hash.slice(1)).split(','); if (
 sub("if (e.data?.pat) { PAT = e.data.pat; show(cur); }", "if (e.data?.pat) { PAT = e.data.pat; show(cur); } if (e.data?.lay) { setLay(e.data.lay); STORY = false; const i = PEOPLE.findIndex(p => p.n.startsWith(e.data.who)); show(i < 0 ? cur : i); }")
 for a, b in (("<span class=\"chip\">${im(`bd-${slug(p.work)}.webp`)}${p.work}</span>", "<span class=\"chip ico\" title=\"${p.work}\" aria-label=\"Works at the ${p.work}\">${im(`bd-${slug(p.work)}.webp`)}</span>"), ("<span class=\"chip\">${im('bd-brokers-hall.webp')}Broker's Hall</span>", "<span class=\"chip ico\" title=\"Broker's Hall\" aria-label=\"At the Broker's Hall\">${im('bd-brokers-hall.webp')}</span>")): sub(a, b)
 sub('</style></head>', '.chip.ico{padding:0 6px}.chip.ico img{width:38px;height:38px}</style></head>')
+# the finished v6 icons (icons.py) in place of v5's and of the drawn signs
+sub('<script src="others.js"></script>', '<script src="others.js"></script><script src="icons.js"></script>')
+sub("const BIO = ", """const vi = (k, c = '') => `<img class="vi ${c}" src="${V6[k]}" alt="">`; for (const k of ['star', 'smile', 'chain', 'coin', 'heart', 'band', 'glass', 'scroll', 'talk', 'train', 'brush', 'door', 'cell']) I[k] = vi(k);
+const ML = { 'at-the-wedding': 'at-the-wedding', 'got-married': 'at-the-wedding', 'my-love': 'fell-in-love', 'good-riddance': 'good-riddance', 'a-friend-is-gone': 'a-friend-is-gone' }, mood = (n, v) => vi(ML[slug(n)] ? 'ml-' + ML[slug(n)] : v < 0 ? 'bad' : 'good'), limb = n => vi('inj-' + (/Wrist|Elbow|Arm/.test(n) ? 'arm' : /Ankle|Calf|Hamstring|Leg/.test(n) ? 'leg' : /Rib|Lung|Muscle/.test(n) ? 'chest' : /Face|Tooth/.test(n) ? 'face' : 'head'));
+const BIO = """)
+sub("FACE(v < 0 ? '#e8806f' : '#9bd98a', v > 0)}</i>", "mood(n, v)}</i>")
+sub("k === 'control' ? I.chain", "k === 'control' ? vi('control')")
+sub("${I.heart.replace('#e5483b', '#f08ab5')}", "${vi(p.ori.toLowerCase())}")
+sub("I.smile.replace('<svg', '<svg width=\"30\"')", "I.smile"); sub("${I.coin}${p.wage}", "${vi('wage')}${p.wage}"); sub("${I.coin}${p.fee.", "${vi('fee')}${p.fee.")
+sub('<div class="pr">${I.coin}', '<div class="pr">${vi(\'price\')}'); sub('<div class="up">${I.chain}<div class="b ob">', '<div class="up">${vi(\'obey\')}<div class="b ob">')
+sub('<span class="chip bad">${I.band}', '<span class="chip bad">${limb(n)}')
+i = s.index('<div class="tg">'); j = s.index('</div>', i); s = s[:i] + s[i:j].replace('im(`tr-', 'im(`rim-tr-') + s[j:]
+s = re.sub(r"\[\['thrall', KI\('thrall'\), 'Make a thrall'(.*?)\['merc', KI\('merc'\)", r"[['thrall', vi('mk-thrall', 'km'), 'Make a thrall'\1['merc', vi('win', 'km')", s, 1)
+sub('const PEN = \'<button class="pen" aria-label="Change the bio" title="Change the bio">', 'const PEN = () => \'<button class="pen" aria-label="Change the bio" title="Change the bio">\' + vi(\'edit\') + \'</button>\'; const PEN0 = \'<button>'); sub("p.kind === 'captive' ? '' : PEN,", "p.kind === 'captive' ? '' : PEN(),")
+sub('</style></head>', """.vi{width:32px;height:32px;object-fit:contain;flex:none;vertical-align:-7px;filter:none}.fe .vi{width:24px;height:24px}.cap .vi{width:22px;height:22px}.rb .vi{width:44px;height:44px}.up>.vi{width:46px;height:46px}.ls i .vi{width:36px;height:36px}.pr .vi{width:58px;height:58px}.wt>.vi{grid-row:1/3;width:52px;height:52px}.pen .vi{width:30px;height:30px}#g .tg img,#g .chip img{width:36px;height:36px}#g .chip.ico img{width:42px;height:42px}.vi.km{filter:none}</style></head>""")
 s = s.replace("<title>A mercenary's page</title>", '<title>The unit page with its bio</title>')
 open(H + '/unit.html', 'w').write(s)
