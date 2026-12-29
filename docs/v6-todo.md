@@ -12,7 +12,7 @@ Left:
 
 | | What | Where it stands |
 |---|---|---|
-| A7 | **The Achievement page:** the 106 epithets, each "have a mercenary or thrall with this epithet", 1 creation point each | mock first, then painted (pt 3723) |
+| A7 | **The Achievement page:** the 106 epithets, each "have a mercenary or thrall with this epithet", 1 creation point each | a mock [waits for the designer](https://claude.ai/artifact/BGEdRiHbyHk6NBVmmNsNS7), then painted (pt 3723, E-0736) |
 | A3 | **The key art:** the one big picture of the game | last of all |
 | A4 | **The game's logo:** Fort Misfits | last of all |
 | A5 | **The Steam page's pictures,** made from the key art | last of all |
@@ -70,6 +70,8 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | C23 | **Small questions to settle when they are built:** which drawing the page of a unit with several skills gets, leans for the Contracts Office, whether body type is a trait with an effect | FT-127, FT-020, FT-008 |
 
 ### To build
+
+**Every rule of C9 and C24 in one list:** [v6 rules to check](https://claude.ai/artifact/1JX3CyAxH4KSPqvpXU3KhN), waiting for the designer; after their yes it goes into the implementor's notes (pt 3724, E-0736).
 
 The game itself, from the accepted screens and rules. The designer's notes that no screen shows:
 

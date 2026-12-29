@@ -1,0 +1,33 @@
+---
+id: E-0736
+title: The Achievement page for v6: the 106 epithets, one creation point each
+date: 2026-12-29
+status: running           # planned | running | done | abandoned
+type: lab                 # sim | playtest | lab | judge | research
+question: How do the 106 achievements look on one page, and are the v6 rules listed beside it right?
+verdict:
+decisions: []
+commit:
+---
+
+## Question
+
+The designer (D-1103 point 3723): the epithets become an Achievement page, 1 creation point each. And (point 3724) every rule v6 changes is read on a page first, before the implementor's notes.
+
+## Setup
+
+- **The Achievement page, to click:** https://claude.ai/artifact/BGEdRiHbyHk6NBVmmNsNS7. `mock/build.py` (names and deeds from `docs/design/epithets.md`, the look of the Goals menu from E-0701, icons from E-0670, the epithet events' own pictures from E-0553), then `mock/pack.py` for the page online. Checks: `look.mjs` (what is cut, pictures of each page), `web.mjs` (the packed page).
+- **The rules page:** https://claude.ai/artifact/1JX3CyAxH4KSPqvpXU3KhN, source `rules/index.html` (also in `airaider-splash/pages/v6-rules/`). 78 rules in 11 groups, 17 of them with a gap filled by Claude, three questions. Not in the implementor's notes until the designer says yes.
+
+## Result
+
+*Claude's, waiting for the designer:*
+
+- It is the second tab of the Goals menu, on the same paper. Five groups: Quests 16, Skills 28, Against their nature 18, Backgrounds 38, Life at the fort 6. 18 on a page, nothing scrolls.
+- Not earned: a pale icon and the deed, which is always shown, since the player works towards it. Earned: the picture of the epithet's own event, in colour. Pressed: the picture large and who earned it first, in which company.
+- The epithets' working names serve as the achievements' names; the name a unit really gets differs from game to game. Twenty years is called "Twenty Years".
+- *In the mock only:* who earned what, and when.
+
+## Next
+
+The designer's word on both pages; then the Achievement page is painted (one picture), and the rules go into the implementor's notes.

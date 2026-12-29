@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>v6 rules to check</title>
+<meta name="claude:search" content="Every rule that changes from the v5 prototype to v6 of the fantasy company management game Fort Misfits, grouped by subject, each beside what v5 does now, with the gaps that Claude filled marked. A checklist to read and correct before it goes into the implementor's notes. Plain list with a search box and a filter for open questions; also called the v6 rule changes or design to-do.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf6,#1b1a17);--ink:light-dark(#201d18,#efeadd);--dim:light-dark(#5f594d,#b3ab9a);--line:light-dark(#d9d3c3,#3d3931);--head:light-dark(#7a1f1b,#5c1916);--mark:light-dark(#fff0b8,#4a3d10);--link:light-dark(#7a1f1b,#f0a79f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Merriweather,Georgia,serif;overflow-x:clip}
+.in{max-width:1080px;margin:0 auto;padding:0 18px}
+header{background:var(--head);color:#fff;padding:36px 0 28px}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.1;margin:0 0 12px;font-weight:900}
+header p{margin:0;max-width:66ch}
+.bar{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+.bar .in{display:flex;gap:10px;align-items:center;padding-block:10px;flex-wrap:wrap}
+.bar input[type=search]{flex:1 1 200px;font:inherit;padding:9px 12px;border:1px solid var(--dim);border-radius:6px;background:transparent;color:inherit;min-height:44px}
+.bar label{display:flex;gap:8px;align-items:center;min-height:44px}.bar input[type=checkbox]{width:20px;height:20px;accent-color:#7a1f1b}
+#n{color:var(--dim);font-size:14px}
+nav{display:flex;gap:16px;overflow-x:auto;padding:14px 0 0}nav a{flex:none;color:var(--link)}
+h2{font-size:25px;line-height:1.2;margin:42px 0 6px;scroll-margin-top:80px}
+.r{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:4px 28px;padding:13px 0;border-top:1px solid var(--line)}
+.r p{margin:0}.r .v{color:var(--dim);font-size:15px}
+.r .m{grid-column:1;font-size:15px;background:var(--mark);padding:5px 10px;border-radius:4px;justify-self:start}
+.r small{color:var(--dim);font-size:13px;white-space:nowrap}
+.q{padding:14px 0;border-top:1px solid var(--line)}.q p{margin:0 0 4px}.q .v{color:var(--dim)}
+section[hidden],.r[hidden]{display:none}
+footer{margin:48px 0 40px;color:var(--dim);font-size:14px}
+@media(max-width:640px){.r{grid-template-columns:minmax(0,1fr)}.bar{position:static}}
+</style></head><body>
+<header><div class="in"><h1>Every rule v6 changes</h1>
+<p>Read it once and tell me what is wrong. Nothing here is in the implementor's notes yet: it goes in after your yes. Yellow lines are gaps I filled myself, so look at those first.</p></div></header>
+<div class="bar"><div class="in"><input type="search" id="s" placeholder="Search the rules" aria-label="Search the rules"><label><input type="checkbox" id="y"> Only yellow</label><span id="n"></span></div></div>
+<main class="in"><nav id="nav"></nav>
+<section id="ask"><h2>Three questions for you</h2>
+<div class="q"><p><b>1. Does a decoration inside a building do anything, or is it only for looks?</b></p><p class="v">Every room has one slot. If you don't mind either way, I'll write "only for looks".</p></div>
+<div class="q"><p><b>2. Winter gets longer too: 4 weeks. Does the Farm still make no food for all of it?</b></p><p class="v">In v5 it stops for 3 weeks in 12. The same share of the year would be 4 in 16, so I'll write "yes, all 4".</p></div>
+<div class="q"><p><b>3. If a building is demolished, does the player get anything back?</b></p><p class="v">I'll write "no, but any Prestige its upgrades held comes back", so that nobody demolishes for profit and nobody gets stuck.</p></div>
+</section><div id="out"></div>
+<footer>Numbers after a rule are the points where you said it (D-1103) or the note it stands in (FT). Rules about how a screen looks are not here: they stand with the accepted concept art.</footer></main>
+<script>{
+// [rule, what v5 does, source, gap filled by Claude]
+const S=[
+['The year and the week',[
+['A season lasts 4 weeks, so a year has 16.','3 weeks and 12.','2001'],
+['The first week of the year has no events. Its newspaper is a special edition about the year before.','A week like any other.','3419','Only what can’t wait still comes then, such as a raid. Everything else waits a week.'],
+['Each week shows one kind of event, in this order: first what must happen now (a raid, a debt collector, an escape), else the next one waiting in line, else a random one.','A raid waits for a free week.','3433'],
+['v6 has its own list of more than 6,000 events. None of v5’s come along.','About 2,200 others.','2308'],
+['What a waiting event brings comes with it, never before: the recruit, the relic, the war.','','3435'],
+['Dismissing a merc or letting a captive go happens at End week.','They are gone at once.','2197','Until then the player can take it back, and they keep their bed or cell, their job and their relic.'],
+['Selling a captive, handing over a captive for a request and delivering goods happen at End week.','Paid at once.','2221','The goods are set aside at once, the gold comes at End week, and the player can take it back until then.'],
+['The “End the week?” page can buy all missing production tiles in one press.','Tiles are bought one by one.','2165'],
+['Which events can come also depends on where the fort stands: the land, and whose country it is.','','2908, 3187'],
+]],
+['Mercs, thralls and captives',[
+['There is no Power number anywhere.','Shown on cards, in lists and in sorting.','2414','Where fighters need an order, they stand by the level of the skill they fight with.'],
+['A unit can have up to three body traits.','Two.','2914','Chances for 0, 1, 2 or 3: 70, 25, 4 and 1%.'],
+['A lesson is one pupil and one teacher. Two lessons run at once in the Training Hall and two in the Exercise Yard, so four at most.','One pupil with two teachers.','3420, 3423','All four places are open from the start, at no tier.'],
+['A merc with no fighting skill loses a third of the damage, no longer half. The bonus of the odd quest mods comes down to match.','Half.','3334'],
+['There are 106 epithets, each earned by one rare deed. They replace v5’s.','43 simple ones: level 20 in a skill, a 5★ skill, twenty years.','3371, 3376'],
+['The first epithet of each kind in a game brings an event, with no reward. Later ones of that kind are small news.','','2989, 3322'],
+['A unit shows its newest epithet, and the player can pick another.','Shows the first.','3304'],
+['There are 38 backgrounds: Beast Handler is new, Outlaw replaces Thug and Bandit, and Wanderer is now Traveler.','38, with the old ones.','3361, 3372, 3378'],
+['Mercs have 13 new personalities and thralls 3.','','2774','The traits that lead to each of them still have to be chosen. I’ll do it from their descriptions.'],
+['The game’s settings choose how common each sexual orientation is.','Fixed.','436'],
+]],
+['Buildings and Prestige',[
+['No building costs Prestige to build. That Prestige moves into its upgrades.','','2793'],
+['All Prestige buildings and the Market can be built from the start. The Warehouse needs the Relic Room, the Contracts Office needs the Map Room.','Some of them wait for another building first.','2798'],
+['Anything bought with Prestige can be undone, except a tier and the unlocking of a good. The Prestige comes back, the gold and goods don’t, and buying it again is free.','Nothing can be undone.','2533'],
+['An empty foundation, an empty dug room and a building can be demolished.','Nothing can.','2721, 2855','It asks twice. A place that holds up another can’t go first.'],
+['The game warns before a building is built that nobody in the company can work in. It doesn’t forbid it.','No warning.','2963'],
+['When a good runs short, building toggles take it before people’s needs.','Already so.','2866','Food is no exception, and recipes don’t change: buildings work one after another, as now.'],
+['Buildings have six tiers. What tiers 5 and 6 do is designed later.','Four.','2303, 981'],
+['Every room has one slot for a decoration.','None.','2894'],
+['The first Fortune ticket or treasure chest opens the Fortune menu.','','3717'],
+['An unopened recruit, captive or relic says where it comes from.','Only on the shelf.','2685'],
+]],
+['What each Prestige building’s own bonus counts',[
+['Guild Hall: the different epithets earned in this game.','Something else, as in every row here.','2988','The bonus is full at 10 of the 106, since most games will see only a few.'],
+['Colosseum: the kinds of enemy beaten.','','2973'],
+['Tournament Grounds: the different places where a quest was completed.','','2973'],
+['Museum: the different curios met.','','2977'],
+['Garden: the kinds of goods ever made.','The kinds made this week.','2979'],
+['Salon: the blueprints received from factions.','Favour.','2994'],
+['Armory: the different traits met on your own mercs and thralls.','Skills with a 5★ holder.','2994'],
+['Port: the different items gained, each rarity counted by itself.','Gold earned.','2995'],
+['Library and Zoo stay as they are. Every bonus still ends at +30%.','','2979, 2994'],
+['Each of these ten opens a chapter of the Journal: buildings, enemies, places, curios and relics, goods, people, traits, items, events, the map. What the Journal collects is kept across all games; the bonuses start again in each.','No Journal.','2973 to 2979, 3224'],
+]],
+['Contracts and trade',[
+['The Contracts Office gives out every request, those for captives too. None for captives comes before the Obedience Classroom stands.','Captive requests come from the Broker’s Hall.','2437'],
+['Once the office has two requests, one is always for goods and one is always for a loan.','Each is random.','3274'],
+['Only real quests have texts. A request shows only who asks and what.','Requests have a sentence too.','2598'],
+]],
+['Quests and fights',[
+['There are 360 places, each with its own rooms, curios and one kind of enemy.','Also 360, about half of them other places, with several kinds of enemy each.','2703'],
+['There are 36 kinds of enemy. The Fae take the place of Unknown: they resist Spirit and are weak to Physical. Elven Woods resist Frost and are weak to Fire. Greenskins have no weakness, and raid the fort.','Unknown is a kind, and five kinds raid.','2697, 2701'],
+['The success chance shown before a quest is worked out for the squad that fits that quest, and it counts the skill checks.','The strongest squad by Power, all checks passed.','3125','“Auto” sends that same squad, so the card and the button agree.'],
+['“Skip battle” skips only the battle being watched.','Skip jumps to the end of the quest.','3507','Both stay: one for the battle, one for the quest.'],
+['A faction’s envoy speaks to the squad when its quest starts, and one merc answers.','','3712, 3722','The quests that ordinary people give have no envoy, so they start without this.'],
+]],
+['Relics, chests and items',[
+['Relics have 66 possible effects.','Another list.','2573'],
+['A relic can help a building only if that building has toggles, and not the Exercise Yard.','Any of 42 buildings.','2562, 2564'],
+['Damage, HP, Morale and Thrifty are as likely on a relic as its other strong effects.','They are rarer.','2561'],
+['Every relic is written beforehand, never by the AI. A rerolled relic turns into a different thing.','The AI writes them.','2595'],
+['At most five unopened recruits, captives or relics are opened at once.','Ten.','2356'],
+['A won treasure chest waits until the player opens it, one at a time. That needs the Warehouse.','Opens at once.','2356, 2366, 2381'],
+['“Forget a skill” works only on somebody with three skills or more.','On anybody.','3262'],
+]],
+['Starting a new game',[
+['The player picks a difficulty, makes their own merc, rolls two companions, picks the fort’s place, a name and a flag.','The player picks the difficulty; the starters and the land are dealt.','2925'],
+['Your own merc is either rolled as often as you like, or made from scratch with points. Never both.','','2902'],
+['You start with 40 points. Each of the 51 goals adds 3 and each of the 106 achievements adds 1, for every later game.','','2920, 2998, 3723','So the most is 299. The target of 100 stays. Goals alone gave 193.'],
+['An achievement is “have a mercenary or thrall with this epithet”, and it counts once for good.','','3723','It doesn’t matter whether a merc or a thrall earned it.'],
+['The goals teach the game. There is no other tutorial, and no tutorial events.','A short strip of hints.','2566, 3186'],
+['The fort can’t stand inside a city. There is a 14th land, the Wasteland: Mine +10%, Farm −10%.','13 lands.','3180, 3181'],
+]],
+['The AI',[
+['The game is whole without the AI: everything the AI would write also exists written beforehand.','It plays without the AI, on short stock lines.','893, 2769'],
+['The AI is paid with AI credit, bought in packs of $5, $10, $20, $40 and $100. The player can’t use a key of their own.','','3479'],
+['Each use of the AI has its own switch in the settings.','','FT-086'],
+['A player can let others use the pictures they had made. It is off until they turn it on.','','FT-095'],
+['The AI can paint your fort for a Prestige tier. Until then a screenshot hangs there.','','2394'],
+['The AI never writes or draws anything explicit, whatever the player types.','','1332'],
+]],
+['Words, numbers and settings',[
+['The player never sees a decimal: 9.2 bread reads 92. The save holds whole numbers too.','Decimals.','650, 1091, 1112','Everything is times 10. What still isn’t whole is rounded.'],
+['Manpower is called command limit, and a lootbox is a treasure chest.','','FT-094, FT-081'],
+['Fan words such as “bara” or “tsundere” get ordinary names.','Done for personalities and bodies.','1108'],
+['Buildings use the new names, one for each tier.','Old names.','2431'],
+['A setting turns men or women off in the game’s pictures.','','273','It covers enemies and curios. Your own mercs stay as they are.'],
+['The game is ready for translation. No text is part of a picture.','','1106, 2804'],
+['Nothing the player does may lag.','Buying tiles and placing workers lag.','1326, 2209'],
+]],
+['Already in v5, and staying',[
+['A production building’s gold levels cost a little Prestige from the sixth on, 30 levels at most.','The same.','3061'],
+['A Nightmare quest is never under level 20.','The same.','3339'],
+['The Market is shut in winter, unless its Winter Stall is bought.','The same.','1497'],
+['A quest has one piece of music from start to end.','The same.','1837'],
+['After a lesson, pupil and teacher go back to the job they had.','The same.','3428'],
+]],
+];
+const e=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;'),id=t=>t.toLowerCase().replace(/[^a-z]+/g,'-');
+const out=document.getElementById('out');
+out.innerHTML=S.map(([h,R])=>`<section id="${id(h)}"><h2>${e(h)}</h2>${R.map(([r,v,p,g])=>`<div class="r"${g?' data-g':''}><p>${e(r)} <small>${e(p)}</small></p><p class="v">${v?'v5: '+e(v):''}</p>${g?`<p class="m">${e(g)}</p>`:''}</div>`).join('')}</section>`).join('');
+document.getElementById('nav').innerHTML=S.map(([h])=>`<a href="#${id(h)}">${e(h)}</a>`).join('');
+const s=document.getElementById('s'),y=document.getElementById('y'),ask=document.getElementById('ask');
+const f=()=>{const q=s.value.trim().toLowerCase();let n=0;for(const x of out.children){let k=0;for(const r of x.querySelectorAll('.r')){const ok=(!y.checked||'g' in r.dataset)&&r.textContent.toLowerCase().includes(q);r.hidden=!ok;k+=ok}x.hidden=!k;n+=k}ask.hidden=!!q;document.getElementById('n').textContent=n+' rules'};
+s.oninput=y.onchange=f;f();
+}</script></body></html>
