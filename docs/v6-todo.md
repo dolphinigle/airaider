@@ -48,7 +48,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | B32 | **Effect marks on the unit pictures:** where effects, trails and shots start | 6,212 merc and thrall sheets, 4,608 enemies, 72 envoys | *in work*: mercs and thralls (E-0738, folder 1's E-0737); envoys and enemies: full run on since 29 December (E-0744 `bulk_units.py`, point 3811); [effect-points.md](design/effect-points.md) |
 | B33 | **Effect marks on the places:** the table says which, one look says where | 4,320 quest rooms, 438 fort rooms and front pieces, 85 in other seasons, 6 foyers of the reveal, the last of the 14 lands | rooms: full run on since 29 December (E-0744 `bulk.py`, point 3811); the fort rooms are finished; the foyers done by hand; the lands marked and accepted (point 3831); world map and title get none (point 3822) |
 | B34 | **The curios' effects by the table:** what moves before and after, what each skill sets off; clears the false "breath" and "glint" marks | 4,680 | strict rule accepted (point 3814), full run queued behind the rooms (E-0744 `bulk.py curio`) |
-| B35 | **All marks in one data form,** old names turned into the new ones | every set above, and the 157 decorations | the form is written: [particles.md](design/particles.md) section 8; the converter is E-0744 `export.py`: fort rooms done (`v6/fort/rooms/effects.json`), the others when each set is finished |
+| B35 | **All marks in one data form,** old names turned into the new ones | every set above, and the 157 decorations | the form is written: [particles.md](design/particles.md) section 8; the converter is E-0744 `export.py`: fort rooms and lands done (`v6/fort/rooms/effects.json`, `v6/land/effects.json`), the others when each set is finished |
 
 ## C. Future work
 
