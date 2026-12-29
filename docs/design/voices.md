@@ -32,7 +32,7 @@ It makes a voice from a written description, takes a short direction with each l
 
 Measured on 23 voices and about 250 short clips. Google's rates now: $0.50 a million tokens of text in, $9 a million of sound out; Batch is half. A clip asked for alone costs twice the Batch price.
 
-**Limits** (the account's first paid tier): 10 single calls a minute and **100 a day**, so clips go through Batch, which has limits of its own and brought back 50 clips in 2 to 8 minutes (Google promises a day). Making a voice is always a single call: 383 voices may take **four days** at 100 a day *(not tested: whether voices count against the same 100)*. Google keeps 200 voices a project, each for a year after its last use, so a set is recorded soon after its voice is made.
+**Limits** (the account's first paid tier): 10 single calls a minute and **100 a day**, so clips go through Batch, which has limits of its own and brought back 50 clips in 2 to 8 minutes (Google promises a day). Making a voice is always a single call: 383 voices may take **four days** at 100 a day *(on 29 December 44 were made in five minutes after other calls that day, so the 100 may not count for voices)*. Google keeps 200 voices a project, each for a year after its last use, so a set is recorded soon after its voice is made.
 
 ## 4. What a set holds
 
@@ -82,19 +82,32 @@ One set for every personality and disposition, him and her.
 
 - **What never changes goes into the description:** age, gender, timbre, texture, accent, the usual manner of speaking. The feeling of a moment goes into the direction.
 - **One or two sentences, specific and short.** Long or contradictory ones give a worse, less even voice. Its examples: "A crisp, energetic sports announcer in her 30s with a slight Midwestern accent"; "A warm, thoughtful astronomer in his late 60s with a gentle British accent, speaking with quiet wonder."
-- **It gives no list of words for a voice.** Its own library of 2,150 ready voices is the nearest thing (E-0751 `library.py`): *clear, warm, resonant, light, airy, crisp, cool, textured, bright, deep, velvety, unhurried, dry, fast-paced* are used often; *husky, gravelly, breathy* a few times; *raspy, hoarse, nasal, silky, throaty, smoky, thin* never. Which of them Gemini plays: the listening test of E-0751.
+- **It gives no list of words for a voice:** anything can be written, and only listening shows what Gemini plays.
+
+**Which words work** (the designer's ears on 44 voices, 132 clips, E-0751; point 3850):
+
+| | Words |
+|---|---|
+| **Work** | breathy, raspy (best on men, fine on women), husky, nasal, velvety, smoky, airy, crisp, deep, thin, booming, whispery ("very well"), high, monotone, lazy and drawling, fast, unhurried; silky **for women** |
+| **Work best: a whole character** | "ara, ara" (velvety, mellow, amused, gently teasing), the noble lady's "Ohohoho!" ("stupid well"), sleepy and tipsy ("amazing"), old and crackly ("stupid well") |
+| **Only half** | sing-song; a gagged "Mmph!" |
+| **Do not work** | hoarse, gravelly, throaty; mumbling (better as a direction) |
+| **The same thing** | slow and unhurried |
+| *Not heard, guessed to work* | personalities (cheerful, brooding), robotic |
+
+**Google's own voices, as a source of ideas** (all 2,150 read, E-0751 `library.py`). 30 studio voices and 2,120 more, nearly all office, radio and teaching voices: none is a fantasy character, none is acted. They are put together from a few parts: an age, **a job** (radio host, librarian, grandparent, tour guide, comedian), a place, **a situation** ("comforting someone who is stressed", "sitting next to you on the bus", "in an Oscar-winning film") and one of 57 ways of speaking ("light, airy, and precise"; "textured, resonant, and soothing"; "slightly dry humor"; "a touch of natural vocal fry at phrase ends"; "soft breathy onsets"). *Claude's ideas, not tested:* a job of our world in the description ("an innkeeper", "a stern judge") and a situation.
 
 **Our rules:**
 
 1. **One sentence:** an adult age, the gender, the texture of the voice, the personality.
 2. **The personality belongs in it:** it "works super well" (the designer).
-3. **Texture:** raspy, husky, hoarse, gravelly, breathy, nasal, silky, throaty *(being tested)*. **An accent only where it makes sense:** the outsider, the country soul (point 3826).
+3. **Texture:** one or two words from the table above, no others without a test. **An accent only where it makes sense:** the outsider, the country soul (point 3826).
 4. **Natural, never exaggerated** (point 3824). Gemini takes "low" for very deep. The old descriptions were pushed because OpenAI needed it.
-5. **Careful with "slow"** (point 3846: "dont want to be anoying"). A slow voice is heard hundreds of times. Fast and very fast work well.
+5. **Careful with slow voices** (point 3846: "dont want to be anoying"): heard hundreds of times, they tire. "Unhurried" and "drawling" only where the person is made of it (the zen master, the slacker).
 6. **Who they always are, not a mood.** A crybaby has a tender voice; she sobs only when scared.
 7. **No child-like words:** they are refused.
 
-All 383 stand in [archetypes.md](archetypes.md), "Voice, him / her": **the final ones are copied there** (E-0749 `voices.txt`, `python3 voices.py write`; point 3846). **Four are heard and accepted; the others are a draft.**
+All 383 stand in [archetypes.md](archetypes.md), "Voice, him / her": **the final ones are copied there** (E-0749 `voices.txt`, `python3 voices.py write`; point 3846). **Four are heard and accepted; the others were written again with the words that work and wait for the designer.** E-0751 `variety.py` finds voices that are too alike.
 
 ## 6. Writing the words
 

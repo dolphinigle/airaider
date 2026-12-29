@@ -34,6 +34,10 @@ Point 3843: design the table (the character voice first, then all the texts) and
 
 Google's library of 2,150 ready voices (`library.py`) shows the words Google uses itself: voices.md section 5.
 
+**The designer's verdicts on the words:** voices.md section 5. **Then all 383 voices written with the words that work** (E-0749 `voices.txt`; the first draft in `raw/voices-draft1.txt`): `variety.py` found 45 faults in the old draft, none in the new one; a fresh reader (Opus) set each beside Who and Talks and found 31, 29 of them mended (the crybaby stays tender: she sobs only when scared). Shown in the tab "The voices", waiting.
+
+**Google's 2,150 ready voices read** (point 3851): only 71 different phrases among 2,120 of them; the ideas are in voices.md section 5.
+
 ## Next
 
-The designer says which words work -> voices.md section 5; then pass 1. Not tried yet: a gagged thrall's muffled "Mmph!" (4 sets).
+The designer looks over the voices -> copied into archetypes.md (`python3 voices.py write`); hear a few; then the texts.
