@@ -2,11 +2,11 @@
 id: E-0745
 title: Voices for the 13 new personalities, 3 new dispositions and 3 missing genders
 date: 2026-12-29
-status: running
+status: abandoned
 type: lab
 question: Can the 36 voice sets v6 still lacks be written and recorded the E-0365 way, and at what price?
-verdict:
-decisions: []
+verdict: "36 sets written the OpenAI way, never recorded: Gemini replaced it and every set is written from scratch (point 3837)"
+decisions: [D-1103]
 commit:
 ---
 

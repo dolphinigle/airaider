@@ -25,6 +25,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | | What | How many | Where it stands |
 |---|---|---|---|
 | B25 | **A second picture for every event,** so a man and a woman lead in turn; after it one with men only | 6,081, then about 5,000 | the first in work, the second paused (pt 3693, [E-0553](../experiments/E-0553-the-event-list-from-scratch-4-000-events-dealt-by-place-tone/README.md)) |
+| B38 | **The other sex of every recruit and captive curio:** each place has one of either kind, drawn as a man or as a woman only | 721 curios, before and after, about 361 sheets of two; then their effect marks (B34) | to do: a few to look at first (pt 3845, FT-034; [E-0676](../experiments/E-0676-quest-locations-and-curios-for-v6-the-tables-the-art-styles-/README.md)) |
 
 ### Texts
 
@@ -37,7 +38,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B18 | **Voices:** every set recorded anew with Gemini 3.8 (point 3810), with 36 new ones: 13 personalities of mercs, 3 of thralls, the missing gender of three older ones, the berserker | about 381 sets | how to direct a line is on trial with one character ([E-0748](../experiments/E-0748-one-character-by-voice-directions-how-much-to-tell-gemini-an/README.md)); then the lines of all sets are made to fit and recorded; [voices.md](design/voices.md) |
+| B18 | **Voices:** every set recorded anew with Gemini 3.8 (point 3810): the lines of all 383 sets written from scratch from archetypes.md, 50 clips each, then recorded, best before the price doubles on 1 January 2027 | 383 sets, 19,150 clips, about $8 | rules, kinds of noise and the way of asking accepted on four sets ([voices.md](design/voices.md), [E-0749](../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/README.md)) (point 3839) |
 | B36 | **Enemy noises made with Gemini too:** battle cries, threats, hurt and death cries of orcs, goblins, demons and beasts | to settle | an idea of the designer (pt 3811), after B18; today's cries are library sounds ([sound.md](design/sound.md)) |
 
 ### Data
@@ -45,7 +46,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | | What | How many | Where it stands |
 |---|---|---|---|
 | B37 | **Two new dispositions, Protector and Snitch, and two with a new text, Enduring and Still in charge** (pts 3813, 3817): their lines for the game without AI, both genders, in E-0684's way (the old lines of Enduring and Captured noble go); their voices, with B18's; and a look in every thrall group, from the pictures there are, for these four and Oathbound, Repentant, Seasoned (*Claude's:* nothing new to draw) | about 10,800 lines; 8 voice sets; 7 dispositions in 306 groups | to do; the texts are in [archetypes.md](design/archetypes.md), faces in [archetypes-data.json](design/archetypes-data.json) |
-| B32 | **Effect marks on the unit pictures:** where effects, trails and shots start | 6,212 merc and thrall sheets, 4,608 enemies, 72 envoys | *in work*: mercs and thralls (E-0738, folder 1's E-0737); envoys and enemies: full run on since 29 December (E-0744 `bulk_units.py`, point 3811); [effect-points.md](design/effect-points.md) |
+| B32 | **Effect marks on the unit pictures:** where effects, trails and shots start | 6,212 merc and thrall sheets, 4,608 enemies, 72 envoys | *in work*: mercs and thralls (E-0738, folder 1's E-0737); envoys done, enemies queued behind the quest rooms (folder 4, E-0744 `bulk_units.py`, point 3811; folder 1 packs them); [effect-points.md](design/effect-points.md) |
 | B33 | **Effect marks on the places:** the table says which, one look says where | 4,320 quest rooms, 438 fort rooms and front pieces, 85 in other seasons, 6 foyers of the reveal, the last of the 14 lands | rooms: full run on since 29 December (E-0744 `bulk.py`, point 3811); the fort rooms are finished; the foyers done by hand; the lands marked and accepted (point 3831); world map and title get none (point 3822) |
 | B34 | **The curios' effects by the table:** what moves before and after, what each skill sets off; clears the false "breath" and "glint" marks | 4,680 | strict rule accepted (point 3814), full run queued behind the rooms (E-0744 `bulk.py curio`) |
 | B35 | **All marks in one data form,** old names turned into the new ones | every set above, and the 157 decorations | the form is written: [particles.md](design/particles.md) section 8; the converter is E-0744 `export.py`: fort rooms and lands done (`v6/fort/rooms/effects.json`, `v6/land/effects.json`), the others when each set is finished |
@@ -59,6 +60,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | C1 | **Tiers 5 and 6 of the buildings:** what they do, their rooms, their 106 level-up events | for the release or after (FT-072, FT-128) |
 | C2 | **Prestige tiers 21 to 30:** the late game and its events | for the late game (FT-104) |
 | C3 | **More scenarios** beside the mercenary company | Early Access has one ([new-company.md](design/new-company.md)) |
+| C45 | **Who likes whom:** a part or a popup of the unit’s page, after RimWorld’s social list | to design with that page (pt 3845) |
 | C5 | **A bedroom of its own for each merc,** drawn from its luxury goods | to do (FT-046, FT-047) |
 | C7 | **Translation:** which languages first | to do; the game is built ready for it (FT-078) |
 | C23 | **Small questions to settle when they are built:** which drawing the page of a unit with several skills gets, leans for the Contracts Office, whether body type is a trait with an effect | FT-127, FT-020, FT-008 |
@@ -67,10 +69,9 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 **For the implementor: start with the architecture, not with a screen or an effect** (the designer, pt 3800). *The steps are Claude's, from the records they name.*
 
-1. **Read:** [D-1230](decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) (what runs where, the folders, saving, the first milestone), [D-1268](decisions/D-1268-v6-has-no-perceptible-lag-a-responsiveness-budget-and-the-en.md) (nothing ever lags), [v6-rules.md](design/v6-rules.md) (the rules), [concept-art.md](design/concept-art.md) (the screens).
-2. **Write the architecture down before the code:** the parts and what each may know, the form of every data file (pictures, places, effects, sounds, texts, balance), how pictures are loaded and let go (C40), how a screen is built from shared pieces. Then look for what is missing or does not fit together, and ask the designer only what changes the game.
-3. **Build D-1230's first milestone:** one whole week, from the fort to the report, in the game and in the text version, with final art and few contents. Its four checks decide whether to go on.
-4. **Then the rows below, one system at a time.** The effects (C42) are one system like the others: [particles.md](design/particles.md) section 7.
+1. **Read [v6-build.md](design/v6-build.md)** (approved, pt 3848): the parts, how nothing lags, the data, the checks, the order of the seven steps. It rests on [D-1230](decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) and [D-1268](decisions/D-1268-v6-has-no-perceptible-lag-a-responsiveness-budget-and-the-en.md). Then [v6-rules.md](design/v6-rules.md) (the rules) and [concept-art.md](design/concept-art.md) (the screens).
+2. **Build the base first** (its step 1), with the biggest possible fort and its lag test. **No vertical slice** (the designer, pt 3842).
+3. **Then the rows below, one system at a time,** in its order; the AI server beside them, since the AI is in on release day (pt 3842). The effects (C42) are one system like the others: [particles.md](design/particles.md) section 7.
 
 The game itself, from the accepted screens and rules. The designer's notes that no screen shows:
 
@@ -78,13 +79,13 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 |---|---|---|
 | C8 | **The AI server,** with a switch for every use of the AI; what it makes follows our own rules for the same thing (pt 3746) | FT-064, FT-086 |
 | C39 | **Drawing a unit in play:** words, splash, sheet, cutting out, measuring, lining up | the whole procedure with its scripts: [live-pictures.md](design/live-pictures.md); the screen: concept-art.md "Character" |
-| C9 | **Every rule that changes from v5** (approved, pt 3748): 84 lines, each with its source | the core document: [v6-rules.md](design/v6-rules.md) |
-| C25 | **The balance once more,** for all of C9 | after v5's balance; [balance.md](design/balance.md) |
+| C9 | **Every rule that changes from v5** (approved, pt 3748), each with its source | the core document: [v6-rules.md](design/v6-rules.md) |
+| C25 | **The balance once more,** for all of C9 | once every rule is in (v6-build.md, step 7); [balance.md](design/balance.md), [balancer-todo.md](balancer-todo.md) and the open questions on [v5's last board](archive/v5-last-board.md) |
 | C10 | **Words and numbers:** rounded numbers on the screen, exact ones in the details, whole ones inside (pt 3744), "treasure chest" for lootbox, ordinary words on the screen for fan slang such as "bara", every building's description right | FT-052, FT-076, FT-081, FT-079, E-0730 `notes.md` |
 | C11 | **Quests:** a faster and smarter success chance, "Skip battle" beside "Skip quest", one music a quest, firearms and other shots, the envoy's opening scene | FT-157, FT-169, FT-111, FT-083, FT-174 |
 | C12 | **Polish:** things move as they would by hand (the paper unfurls), building is animated, a build shows at once | FT-170, FT-057, FT-069 |
 | C26 | **Sound in the fort and at the openings:** louder the nearer the camera, the week's weather heard, the reveal's sounds by star | all made, never heard in play; [sound.md](design/sound.md), FT-066, FT-085, FT-106 |
-| C27 | **Settings of our own:** men or women can be switched off in the game's pictures, credits for music and fonts | FT-034 (it also wants two versions of every curio), FT-129 |
+| C27 | **Settings of our own:** men or women can be switched off in the game's pictures, credits for music and fonts | FT-034 (the second versions: B38), FT-129 |
 | C28 | **All finished art into the game's files:** icons, big pictures, enemies, quest rooms and curios, events, goals, chests, the map lie in their own folders | [archive.md](archive.md); icons FT-129 |
 | C37 | **Drawn on Codex by the implementor when needed:** the interface's own pieces (one set of buttons for every menu, none black: at rest, under the mouse, pressed, not possible, red; paper, bars, frames, stamps, plates, boards) and the small drawings (the AI credit's gems as a woodcut, the digits 0 to 9 of the week's title, the drape, pickaxe and raw hole, the bolder carved strips for mercs and thralls) | pts 3713, 3724, 3699; the look: the unit's page, [concept-art.md](design/concept-art.md) |
 | C29 | **How it is built:** nothing ever lags, one code for mercs and thralls, one unit list, every screen in the text game too | [D-1268](decisions/D-1268-v6-has-no-perceptible-lag-a-responsiveness-budget-and-the-en.md), [D-1230](decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md), [grand-plan.md](grand-plan.md) |
@@ -103,6 +104,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C31 | **Steam:** the account and its papers, the page's text, the trailer, a demo, the questions on AI and age | [grand-plan.md](grand-plan.md), "Phase 4 checklist" |
 | C32 | **Terms and a privacy policy,** for the accounts and the AI credit | the same |
 | C33 | **Other people play it** before it is sold | the same |
+| C44 | **Versions and version numbers, in place before the first build goes on Steam** | the designer, FT-177. *Claude's reading:* every build has its own number, shown in the game and named in every crash report; every save says which version made it, and an older save still opens after an update ([D-1230](decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md), "Saving, updates and release checks") |
 
 ### After Early Access
 

@@ -773,7 +773,7 @@ Accepted (point 3494; E-0722). The front is a painting (`screens/paper-5-special
 
 Accepted (point 3540; E-0726). The cellar under the fort where the company's papers are stored; no windows (point 3512).
 
-- **One year on one screen:** twelve slots, a week each, three rows of four; the year on top with an arrow to each side. A press on a paper opens that week's paper as it was.
+- **One year on one screen:** sixteen slots, a week each, four rows of four, a season to a row (the picture still shows the twelve weeks of v5’s year); the year on top with an arrow to each side. A press on a paper opens that week's paper as it was.
 - **It opens when the first year is over** (pt 3713), from the menu at the left of the fort.
 - **Week 1 is a paper too** (point 3512): the special edition that came out that week, about the year before, with its READ MORE.
 - **The Year in Review at the left** opens the end of year report, the year's own page. It hangs there only once the year is over (point 3523).
@@ -1043,7 +1043,7 @@ Accepted (points 2955 to 2957; E-0695). v5's Unknowns shelf and the Warehouse's 
 - **A card:** the covered figure (`v6/covers`) or the closed chest (`lootbox/boxes/`) on the rarity card, its stars, its leans as icon and chance, and at the foot where it comes from (point 2685): quest, building, faction, Prestige, an event. A relic and a chest have no leans. **No level** (point 2957), no word for the kind.
 - *Claude's:* the best stand first; a press on any card opens it alone; the board says how many it opens ("Open 3"); more than about six in the lower row become "+9". With nothing waiting, the woodcut alone.
 - **The menu is unlocked the first time the player receives a ticket or a lootbox** (pt 3717).
-- **Open, for the designer:** where on the fort it opens from *(proposed: its icon with the number in the left menu, and the covered strangers standing in the Gate's room)*; whether a chest still needs the Warehouse (point 2381).
+- **Open, for the designer:** where on the fort it opens from *(proposed: its icon with the number in the left menu, and the covered strangers standing in the Gate's room)*; a chest needs no Warehouse (point 3845).
 
 ### Opening an unknown: the reveal screen, who stays, the covers of mercs, captives and relics, and the foyer (28)
 
@@ -1089,14 +1089,14 @@ Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295;
 
 **Who stays is on paper, final (pts 2496, 2505, 2549; FT-131):** the left side and the facts of [a unit's own page](#a-units-own-page-notes-for-the-v6-implementor-ft-124), and the list on a sheet of its own with its own filters: a wood carving at each row's left end, the kind's painted shield at the right. Working mock: [On paper](https://claude.ai/artifact/L4we8vZU3cTgYLPssDck28), tab "Who stays"; code `mock/play/stays.html` in [E-0669](../../experiments/E-0669-the-paper-theme-for-v6-who-stays-the-end-of-the-week-the-goo/README.md) (`#captive`, `#marked`, `#full`). What it shows is settled below; where the two differ in looks, this paper version holds.
 
-**Who stays, the page after it (pts 2319, 2321, 2323, 2325, 2329, 2332):** where the player hires, dismisses, captures and lets go. The reveal has no button to it any more (pt 2362); where it is opened from is settled with the interface.
+**Who stays, the page after it (pts 2319, 2321, 2323, 2325, 2329, 2332):** where the player hires, dismisses, captures and lets go. The reveal has no button to it any more (pt 2362); it opens from a button in Fortune while somebody waits, and Fortune's icon carries their number (pt 3847).
 - **Only the newcomers,** recruits and captives together in one list, built for very many of them; the player's own people and rooms are not on it, only the count of beds and pens.
 - **The big card shows what v5's just-met card shows:** the greeting, level, name, stars, weeks left, race, gender, every trait by name, every skill, the attack, the five attributes. **The main skill and the attribute it works from are lit in gold.**
 - **The list compares at a glance,** a row a person as in v5's Roster: face, name, large stars, race, gender, weeks left, every skill with its stars (the main one lit), the lit attribute's number.
 - **A recruit: Hire or Dismiss. A captive: Capture or Let go.** Marked apart everywhere: crossed swords on gold, cuffs on steel blue (a band on the row, a named plate under the picture, the filter buttons). The rarity's colour is the frame of the face and of the picture.
 - **Dismiss and Let go only mark;** they leave when the week ends. The row greys with a red tag, a red band crosses the picture, the button becomes Undo.
 - *Claude's:* sorted by stars; filters by stars, kind, skill and "Leaving"; all shown can be marked at once; Hire and Capture happen at once.
-- **Open:** whether a captive speaks (v5 keeps it silent, D-0613; the pictures give it a line, also in the accepted reveal).
+- **A captive says one line** when revealed (pt 3847).
 
 **The rules, for every merc cover:**
 - **Which cover:** one per skill lean and one per race lean, and a plain one; a ticket with several leans wears one of them at random (pt 2228). Two variations each: one standing and one sitting, in different cloaks (pt 2316); 1 and 2 stars share (pt 2228). Captives come in the same four star versions (pt 2316). Always a cloak with some features of the trade: heavy gear with a hood, a coat with a mask, wrapped cloth and wondrous mantles were tried and dropped (pt 2318, E-0655). The narrow trim along the hem is the star's colour: grey, green, blue, purple, gold.
@@ -1368,7 +1368,7 @@ Accepted as working screens (D-1103 point 2403): open [the page](https://claude.
 - **The interface's accent** is the most colourful of the unit's three colours; stars, Morale's teal and MAX's red are the same for everybody.
 - **Measure** after a change: words against the ground right behind them at least 5 to 1 (`mock/contrast.cjs`, `tags.cjs`), nothing overlaps for all people (`look.cjs`, `over.cjs`).
 
-**Not settled:** relations and memories (the designer: the main screen first), the redraw screen, whether a captive speaks. *In the mock only:* attack numbers are scaled roughly, a captive's Obedience and client are made up, most buttons do nothing.
+**Not settled:** relations and memories (the designer: the main screen first), the redraw screen. *In the mock only:* attack numbers are scaled roughly, a captive's Obedience and client are made up, most buttons do nothing.
 
 ### The rarity look (2)
 

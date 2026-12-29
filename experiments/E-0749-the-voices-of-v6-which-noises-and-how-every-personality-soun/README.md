@@ -2,11 +2,11 @@
 id: E-0749
 title: The voices of v6: which noises, and how every personality sounds
 date: 2026-12-29
-status: running           # planned | running | done | abandoned
+status: done
 type: research                 # sim | playtest | lab | judge | research
 question: Which noises does every personality get, where and how often do they play, and how does each of them sound?
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: "25 kinds of noise, 50 clips a set; dialogue clips chosen by what the line does; bare directions; four sets accepted, principles in voices.md"
+decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -45,6 +45,10 @@ The designer, 2026-12-29 (D-1103 point 3824): "pls propose in that artifact ALL 
 
 **The pool:** `pool.txt`, checked by `pool.py`: words and noises by kind and manner of speaking, from every text box of the Awakening script (51,545 different ones, gone through by script: openings of up to four words that several boxes share, every spelled noise, every battle shout, the retreat and level-up lines). Everyday words only. The game's fight cries are sound only, so they are not in the script.
 
-**Round 5** (`fight.py send`, `get`): the fight set with bare directions, 10 noises, two takes each: 20 of 20, 0.3 to 3.4 s, $0.0026. Waits for the designer's ear.
+**Round 5** (`fight.py send`, `get`): the fight set with bare directions, 10 noises, two takes each: 20 of 20, 0.3 to 3.4 s, $0.0026. "Yes much, much better. ok this is good" (point 3837).
 
-After it is heard: the lines of the others.
+**Round 6** (`sets.txt`; `sets.py voices`, `send`, `get`): three whole sets by the settled rules, written from their entries: the grump (him), Still in charge (him), Defiant (her); 153 clips, voices made from `voices.txt` as they stand. A tab each on the page. All 153 made, $0.0191 for the sound (about $0.006 a set), none silent, 0.2 to 3.2 s; the words heard are right in nearly all. To listen to: the grump's "Oy." (heard as "Hi") and "Oh. It's you." (garbled for the second Gemini), Defiant's "Listen.". "ok all sounds good!" (point 3839).
+
+Knocked out is one clip (point 3838): 50 a set.
+
+**The principles, the model, the prices and the four accepted sets: [voices.md](../../docs/design/voices.md).** Next, as work of its own (v6-todo B18): the other 379 sets, from scratch.

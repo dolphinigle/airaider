@@ -298,7 +298,7 @@ Also later, the designer, verbatim: "colour blind support is overcoding, later".
 
 ## FT-034 — Two versions of every sprite and curio, labelled for a settings toggle
 
-**Status:** production, not v5 (D-1103 point 273) · **Reported:** 2026-11-24
+**Status:** enemies have both; the recruit and captive curios get their second version (point 3845, v6-todo B38); production, not v5 (D-1103 point 273) · **Reported:** 2026-11-24
 
 The designer, verbatim: "i think for real version we want male/female versions for EVERYTHING that has gender (including curios, monsters, etc). for v5 its fine to just have one", then: "pls write: for production we want TWO versions of each. if its genderless (eg spiders) then just two versions distinct. if its gendered (eg bandit) then one male one female. for v5 no need though. and this is the same for curios too, eg captive curios. and should be labeled so it can be toggled on/off in settings too."
 
@@ -795,7 +795,7 @@ Every event (events.md: the random events, milestones, the calendar's, threats a
 
 ## FT-090 — Remove the Infirmary's Patient Beds upgrade
 
-**Status:** open · **Reported:** 2026-12-09
+**Status:** done for v6: it is out (D-1103 point 3845, [design/v6-rules.md](design/v6-rules.md)) · **Reported:** 2026-12-09
 
 The designer, verbatim: “pls add todo to remove the patient beds upgrade -- verya nnoying”.
 
@@ -1525,3 +1525,8 @@ The designer, 2026-12-29 (D-1103 point 3812): "(add todo to add this voice gener
 - **What it is:** where the player remakes a unit's look and lines, also a new voice: described in words or taken from the unit's personality, then its clips recorded. Paid from the AI credit.
 - **The price** *(Claude's arithmetic, at Gemini's prices from January 2027 and ai-credit.md's rate)*: a voice about 7 credits, its 12 clips about 4, so about 11 for a whole new voice; a line said again about a third of a credit.
 - **To design:** hearing the voice before keeping it, and going back to the old one. **To settle before the build:** Google keeps 200 made voices a project, so a player's voice is made, recorded and let go; and the limits of requests a day for all players together.
+
+## FT-177: Versions and version numbers for Steam (the designer, 2026-12-29)
+
+- **The designer:** "add todo for steam ensure we ahve versioning and version numbers".
+- *Claude's reading:* every build has its own number, shown in the game and named in crash reports; every save says which version made it, and an older save still opens after an update. How saves are kept: D-1230, "Saving, updates and release checks". In the core list: [v6-todo.md](v6-todo.md) C44.

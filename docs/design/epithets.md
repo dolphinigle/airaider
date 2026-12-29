@@ -51,7 +51,7 @@ An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the des
 | Jack of All Trades | Reached level 18 in six different skills | Needs six skills whose stars allow level 18. | once |
 | the Hard Way | Struck down a Nightmare boss without the battle item that is made against it | Every Nightmare boss is Undying, Ironclad, Frenzied or Herculean, and one battle item softens each. | once |
 | the Show-Off | A humble person earned three other epithets | Humble. Everybody knows them by now, and they never asked for it. | once |
-| Never Sat Down | A lazy person went on a quest every single week for a whole year | Lazy. 12 weeks in a row, so they were never too hurt to go. | once |
+| Never Sat Down | A lazy person went on a quest every single week for a whole year | Lazy. 16 weeks in a row (a year of v6), so they were never too hurt to go. | once |
 | Nothing Left to Learn | Every skill they have has reached its natural cap, and at least one of them is level 20 or higher | A 5★ skill has no cap; it counts once it is level 20. | once |
 | the Wrong Talent | Reached level 20 in a skill with fewer stars than their best one, before their best one got there | The best one is the skill with the most stars. It is still below level 20. | once |
 | All Theory | A brave person reached level 20 in Melee without ever having gone on a quest | Brave. All of it from lessons and practice at home. | once |

@@ -62,7 +62,6 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 **Healing wounds**: unlocked the first time somebody comes home hurt; any order. Appears: the first time somebody comes home hurt.
 "Injured units have decreased attributes."
 - Build the Infirmary. *Build the Mess Hall, Taproom and Wash House first.*
-- Buy the Patient Beds in the Infirmary
 - Heal an injury in the Infirmary
 - Heal an injury with a healing potion
 
@@ -193,7 +192,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 - Get a merc to level 4
 
 **The first winter**: unlocked when your first autumn begins; in order. Appears: when your first autumn begins.
-"Winter comes after autumn and lasts three weeks. The Farm grows no food then, and the Market is closed. Food does not spoil, so fill your stores in autumn."
+"Winter comes after autumn and lasts four weeks. The Farm grows no food then, and the Market is closed. Food does not spoil, so fill your stores in autumn."
 1. Store enough food before winter
 1. Get through winter with nobody hungry
 
@@ -286,6 +285,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 **The first items**: after Introduction to Fame; any order. Appears: when you get your first item.
 "Items have variable effects. Use them from the Items menu."
+- Build the Relic Room
 - Build the Warehouse
 - Use an item on somebody
 

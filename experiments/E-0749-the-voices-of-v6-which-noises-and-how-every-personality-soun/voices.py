@@ -3,7 +3,7 @@ import json, re, sys, pathlib, collections
 H = pathlib.Path(__file__).resolve().parent; R = H.parents[1]; DOC = json.loads((R/'tools/pools/archetypes.json').read_text())
 def full(s, sex):
     if not s: return ''
-    a, t = s.split(': ', 1); w = {'e': 'early ', 'l': 'late ', 'm': 'mid-'}.get(a[0], ''); n = {'20': 'twenties', '30': 'thirties', '40': 'forties', '50': 'fifties', '60': 'sixties'}[a[-2:]]
+    a, t = s.split(': ', 1); w = {'e': 'early ', 'l': 'late ', 'm': 'mid-'}.get(a[0], ''); n = {'20': 'twenties', '30': 'thirties', '40': 'forties', '50': 'fifties', '60': 'sixties', '70': 'seventies'}[a[-2:]]
     return f"A {'man in his' if sex == 'm' else 'woman in her'} {w}{n} {t}."
 V = collections.OrderedDict()
 for l in (H/'voices.txt').read_text().splitlines():

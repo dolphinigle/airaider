@@ -1,200 +1,200 @@
-# name | him | her.  "30: with ..." becomes "A man in his thirties with ...". This is word for word what Gemini gets.
-sweetheart | 30: with a soft, warm voice, unhurried and kind | 20: with a soft, warm voice, unhurried and kind
+# name | him | her.  "30: with ..." becomes "A man in his thirties with ...". This is word for word what Gemini gets. Only words that worked (docs/design/voices.md section 5).
+sweetheart | 30: with a soft, slightly husky voice, tender and kind | 20: with a soft, breathy voice, tender and kind
 innocent | e20: with a clear, open voice, trusting and easily delighted | e20: with a light, clear voice, trusting and easily delighted
-gentle giant | 30: with a low, soft voice, slow and careful, a little shy | 30: with a low, warm voice, slow and careful, a little shy
-team mom/dad | 40: with a husky, warm, fatherly voice, a little stern, always fussing | 40: with a full, warm, motherly voice, a little stern, always fussing
-onee-san | | l20: with a smooth, mellow voice, slow and amused, gently teasing
-big brother | l20: with a slightly raspy, friendly, easy voice, a smile in it, relaxed | 
-daddy | 40: with a deep, warm voice, calm and sure, fatherly |
-nice guy/girl | 20: with a clear, pleasant, friendly voice, warm and helpful | 20: with a mellow, pleasant, friendly voice, warm and helpful
-yamato nadeshiko |  | 20: with a silvery, gentle, graceful voice, soft and polite, quietly firm
-gentleman | 40: with a polished, cheerful voice, courteous |
-saint | 50: with a soft, weathered, calm, kind voice, unhurried and at peace | 30: with a soft, calm, gentle voice, unhurried and at peace
-silent protector | 30: with a low, quiet voice, sparing with words, watchful | 30: with a low, quiet voice, sparing with words, watchful
-the reliable one | 30: with a low, level voice, plain and steady | 30: with a low, level voice, plain and steady
-scary softie | 40: with a rough, gravelly voice, gruff, with something soft under it | 30: with a husky, gruff voice, with something soft under it
+gentle giant | 30: with a deep, soft voice, careful and a little shy | 30: with a deep, soft voice, careful and a little shy
+team mom/dad | 40: with a warm, husky voice, fatherly, a little stern, always fussing | 40: with a warm, full voice, motherly, a little stern, always fussing
+onee-san | | l20: with a velvety, mellow voice, amused and gently teasing
+big brother | l20: with a slightly raspy, easy voice, friendly, a smile in it |
+daddy | 40: with a deep, warm voice, calm, fatherly and sure |
+nice guy/girl | 20: with a clear, warm voice, friendly and helpful | 20: with a mellow, warm voice, friendly and helpful
+yamato nadeshiko | | 20: with a silky, gentle voice, graceful and polite, quietly firm
+gentleman | 40: with a crisp, polished voice, cheerful and courteous |
+saint | 50: with a soft, weathered voice, kind and at peace | 30: with an airy, gentle voice, kind and at peace
+silent protector | 30: with a smoky, quiet voice, sparing with words, watchful | 30: with a cool, quiet voice, sparing with words, watchful
+the reliable one | 30: with a plain, level voice, steady and practical | 30: with a plain, level voice, steady and practical
+scary softie | 40: with a rough, raspy voice, gruff, with something soft under it | 30: with a raspy, gruff voice, with something soft under it
 deredere | 20: with a bright, warm voice, open and full of affection | 20: with a bright, sweet voice, open and full of affection
-inudere | e20: with an eager, light voice, quick and hopeful, always wanting praise | e20: with an eager, sweet voice, quick and hopeful, always wanting praise
+inudere | e20: with a light, eager voice, quick and hopeful, always wanting praise | e20: with a high, eager voice, quick and hopeful, always wanting praise
 country soul | 30: with a warm, easy voice, sunny and sensible, a Southern accent | 20: with a warm, easy voice, sunny and sensible, a Southern accent
-beast friend | 20: with a soft, slightly husky, gentle, happy voice, as if talking to a dog he loves | 20: with a soft, breathy, gentle, happy voice, as if talking to a dog she loves
-workaholic | 30: with a crisp, brisk, sincere voice, busy, always on to the next thing | 30: with a crisp, brisk voice, busy, always on to the next thing
-earnest rookie | e20: with a slightly cracking, strong young voice, eager and determined, a little too loud | e20: with a ringing young voice, eager and determined, a little too loud
-rookie | e20: with a thin, young, unsure voice, polite and nervous | e20: with a thin, unsure voice, polite and nervous
+beast friend | 20: with a soft, happy voice, gentle, as if talking to a dog he loves | 20: with an airy, happy voice, gentle, as if talking to a dog she loves
+workaholic | 30: with a crisp, brisk voice, sincere, always on to the next thing | 30: with a bright, brisk voice, sincere, always on to the next thing
+earnest rookie | e20: with a strong, slightly cracking voice, eager and determined, a little too loud | e20: with a high, clear voice, eager and determined, a little too loud
+rookie | e20: with a thin, unsure voice, polite and nervous | e20: with a light, unsure voice, polite and nervous
 idealist | 20: with a bright, hopeful voice, sincere, easily carried away | 20: with a clear, hopeful voice, sincere, easily carried away
-hero worshipper | e20: with a light, breathless, excited voice, full of admiration | e20: with a high, breathless, excited voice, full of admiration
-loyal retainer | 40: with a deep, grave, formal voice, measured and devoted | 30: with a low, composed, formal voice, measured and devoted
+hero worshipper | e20: with a light, breathless voice, excited and full of admiration | e20: with an airy, breathless voice, excited and full of admiration
+loyal retainer | 40: with a deep, formal voice, grave and devoted | 30: with a velvety, formal voice, composed and devoted
 blind loyalist | 20: with a crisp, ready voice, a soldier who never doubts an order | 20: with a crisp, ready voice, a soldier who never doubts an order
-by-the-book | 40: with a nasal, correct voice, stiff and exact | 30: with a crisp, correct voice, stiff and exact
-doormat | 20: with a mild, soft voice, quick to agree, apologetic | 20: with a small, soft voice, quick to agree, apologetic
-klutz | 20: with a light, flustered voice, well-meaning, always a little out of breath | 20: with a bright, flustered voice, well-meaning, always a little out of breath
-nerd | 20: with a slightly nasal voice, fast and excited, tripping over details | 20: with a light, slightly nasal voice, fast and excited, tripping over details
-brainwashed | 30: with a smooth, pleasant, empty voice, flat and slow | 20: with an airy, pleasant, empty voice, flat and slow
-reformed villain | 40: with a dark, rich voice, trying hard to sound friendly | 30: with a dark, silky voice, trying hard to sound friendly
-dandere | 20: with a very quiet, breathy, gentle voice, shy, slow to begin | 20: with a very quiet, breathy, sweet voice, shy, slow to begin
-shrinking violet | 20: with a thin, soft voice, hesitant, trailing off | 20: with a tiny, breathy voice, hesitant, trailing off
-hajidere | 20: with a light, friendly, ordinary voice that gets flustered easily | 20: with a light, friendly voice that gets flustered easily
-recluse | 30: with a low, mumbling voice, awkward and dry | 30: with a low, mumbling voice, awkward and soft
-coward | 30: with a thin, quick voice, nervous and pleading | 20: with a high, quick voice, nervous and pleading
-nervous wreck | 30: with a tight, jumpy voice, hurried and anxious | 30: with a tight, jumpy voice, hurried and anxious
-paranoid | 40: with a low, dry voice, hushed and suspicious | 30: with a low, sharp voice, hushed and suspicious
-superstitious | 50: with a worn, worried voice, well-meaning and confiding | 40: with a husky, worried voice, well-meaning and confiding
-reluctant hero | 30: with a slightly hoarse, mild voice, polite and long-suffering | 30: with a low, mild voice, polite and long-suffering
-genki | 20: with a clear, loud, sunny voice, fast and bouncing with energy | 20: with a high, sunny voice, fast and bouncing with energy
-hot-blooded | 20: with a hoarse, strong, passionate voice, loud and fearless | 20: with a throaty, strong, passionate voice, loud and fearless
-boisterous bruiser | 40: with a big, jolly voice, hearty and loud | 30: with a big, jolly voice, hearty and loud
-himbo | 20: with a big, sunny voice, simple and friendly, a surfer's ease |
-bimbo | | 20: with a bubbly, breathy voice, sweet and excitable
-airhead | 20: with a dreamy, slow voice, always a little puzzled | 20: with a dreamy, airy voice, always a little puzzled
-gyaru | | 20: with a bright, breezy voice, stretching her words, fashionable and friendly
-tomboy |  | 20: with a raspy, boyish, sporty voice, blunt and cheerful
-dumb muscle | 30: with a thick, slow voice, plain and good-natured | 30: with a husky, slow voice, plain and good-natured
-wild barbarian | 30: with a raspy, loud voice, wild and full of laughter | 20: with a raspy, loud voice, wild and full of laughter
-joker | 30: with a scratchy, lively, elastic voice, always about to laugh | 20: with a raspy, lively voice, always about to laugh
-cloudcuckoolander | 30: with a light, cheerful voice, sure of himself and somewhere else entirely | 20: with a light, sing-song voice, sure of herself and somewhere else entirely
-free spirit | 30: with a light, easy voice, carefree, a traveller's warmth | 20: with a light, airy voice, carefree and warm
-thrill-seeker | 20: with a bright, slightly hoarse voice, restless | 20: with a bright, slightly raspy voice, restless
-showman | 40: with a rich stage voice, grand and playful, a ringmaster | 30: with a rich stage voice, grand and playful, a ringmaster
-chatterbox | 20: with a light, friendly voice, talking very fast without a pause | 20: with a light, friendly voice, talking very fast without a pause
+by-the-book | 40: with a nasal, correct voice, stiff and exact | 40: with a crisp, correct voice, stiff and exact
+doormat | 20: with a mellow, mild voice, quick to agree, apologetic | 20: with a thin, mild voice, quick to agree, apologetic
+klutz | 20: with a thin, flustered voice, well-meaning, always out of breath | 20: with a quick, flustered voice, well-meaning, always out of breath
+nerd | 20: with a nasal, fast voice, excited, tripping over details | 20: with a slightly nasal, fast voice, excited, tripping over details
+brainwashed | 30: with a flat, monotone voice, pleasant and empty | 20: with an airy, monotone voice, pleasant and empty
+reformed villain | 40: with a smoky, dark voice, trying hard to sound friendly | 30: with a silky, dark voice, trying hard to sound friendly
+dandere | 20: with a whispery, gentle voice, shy, hardly daring to speak | 20: with a whispery, sweet voice, shy, hardly daring to speak
+shrinking violet | 20: with a thin, soft voice, hesitant, trailing off | 20: with a breathy, faint voice, hesitant, trailing off
+hajidere | 20: with a light, friendly voice that gets flustered easily | 20: with a mellow, friendly voice that gets flustered easily
+recluse | 30: with a dry, quiet voice, awkward, out of practice with people | 30: with a husky, quiet voice, awkward, out of practice with people
+coward | 30: with a thin, quick voice, nervous and pleading | 20: with a nasal, quick voice, nervous and pleading
+nervous wreck | 30: with a tight, fast voice, jumpy and anxious | 30: with a high, fast voice, jumpy and anxious, tumbling over her words
+paranoid | 40: with a raspy, hushed voice, sharp and suspicious | 30: with a smoky, hushed voice, sharp and suspicious
+superstitious | 50: with a weathered, worried voice, well-meaning and confiding | 40: with a warm, worried voice, well-meaning and confiding
+reluctant hero | 30: with a mellow, tired voice, polite, always about to sigh | 30: with a mellow, tired voice, polite, always about to sigh
+genki | 20: with a bright, fast voice, bouncing with energy | 20: with a high, fast voice, bouncing with energy
+hot-blooded | 20: with a strong, raspy voice, burning with spirit, always near shouting | 20: with a ringing, strong voice, burning with spirit, always near shouting
+boisterous bruiser | 40: with a booming, jolly voice, full of laughter | 30: with a big, husky voice, jolly, full of laughter
+himbo | 20: with a deep, sunny voice, simple, loud and cheerful |
+bimbo | | 20: with a breathy, bubbly voice, giggly and delighted by everything
+airhead | 20: with an airy, dreamy voice, sweet and absent-minded | 20: with an airy, dreamy voice, sweet and absent-minded
+gyaru |  | 20: with a bright, breezy voice, bold and chatty, stretching her words
+tomboy | | 20: with a raspy, sporty voice, blunt and cheerful
+dumb muscle | 30: with a deep, thick voice, simple and proud | 30: with a deep, thick voice, simple and proud
+wild barbarian | 30: with a raspy, wild voice, loud, close to a growl or a laugh | 30: with a raspy, wild voice, loud, close to a growl or a laugh
+joker | 20: with a nasal, springy voice, always on the edge of laughing | 20: with a quick, springy voice, always on the edge of laughing
+cloudcuckoolander | 30: with a light, cheerful voice, full of wonder, somewhere else entirely | 20: with a light, cheerful voice, full of wonder, somewhere else entirely
+free spirit | 30: with a breezy, warm voice, carefree, always about to leave | 20: with a breezy, clear voice, carefree, always about to leave
+thrill-seeker | 20: with a crisp, restless voice, daring and excited | 20: with a husky, restless voice, daring and excited
+showman | 40: with a rich, ringing voice, theatrical, playing to a crowd | 30: with a rich, ringing voice, theatrical, playing to a crowd
+chatterbox | 20: with a light, very fast voice, friendly, never stopping for breath | 30: with a bright, very fast voice, friendly, never stopping for breath
 tsundere | 20: with a sharp, proud voice, clipped, quick to take offence and quick to fluster | 20: with a bright, sharp-edged voice, clipped, haughty and quick to take offence
-ojou-sama | | 20: with a ringing, elegant voice, haughty and gracious
-himedere | | e20: with a clear, imperious voice, spoiled and demanding
-kamidere | 30: with a slow, majestic voice, calm and final | 30: with a slow, majestic voice, calm and final
-narcissist | 20: with a silky, self-satisfied voice, in love with its own sound | 20: with a silky, self-satisfied voice, in love with its own sound
-aloof prince | 20: with a cool, smooth voice, polite and distant |
-proud warrior | 30: with a strong, resonant voice, formal and plain | 30: with a strong, low voice, formal and plain
-know-it-all | 30: with a crisp, nasal voice, lecturing and pleased | 20: with a crisp, bright voice, lecturing and pleased
-genius | 30: with a quick, sharp voice, clipped and impatient | 20: with a quick, sharp voice, clipped and impatient
-smug | 30: with a smooth, unhurried voice, very pleased with himself | 30: with a smooth, unhurried voice, very pleased with herself
-snob | 50: with a thin, refined voice, cool and disdainful | 40: with a thin, refined voice, cool and disdainful
-queen bee | | 20: with a polished, sweet voice with an edge to it, poised, used to being obeyed
-spoiled rich | 20: with a smooth, careless, drawling voice, cheerful and pampered | 20: with a bright, breezy voice, cheerful and pampered
-rival | 20: with a cocky, sharp voice, competitive and quick | 20: with a cocky, slightly raspy voice, competitive and quick
-born leader | 40: with a deep, strong, steady voice, calm and sure, easy to follow | 30: with a full, steady voice, calm and sure, easy to follow
-ambitious | 30: with a smooth, keen voice, pleasant and driven | 30: with a smooth, keen voice, pleasant and driven
-aesthete | 30: with a light, cultured voice, fussy and easily enraptured | 30: with a velvety, cultured voice, fussy and easily enraptured
-perfectionist | 40: with a nasal, precise voice, critical, never quite satisfied | 30: with a sharp, precise voice, critical, never quite satisfied
-control freak | 30: with a tight, quick voice, bossy and exact | 30: with a tight, quick voice, bossy and exact
-disciplinarian | 50: with a hard, clipped voice, severe, a drill sergeant off duty | 40: with a hard, clipped voice, severe, a strict governess
-kuudere | 20: with a low, cool, even voice, quiet and brief | 20: with a low, cool, even voice, quiet and brief
-ice queen/king | 30: with a cold, clear voice, precise and distant | 30: with a cold, clear voice, precise and distant
-lone wolf | 30: with a low, rough-edged voice, short and guarded | 20: with a low, husky voice, short and guarded
-mysterious | 30: with a soft, dark voice, amused, as if keeping a secret | 30: with a soft, smoky voice, amused, as if keeping a secret
-cool guy/girl | 20: with a relaxed, low voice, effortless and unimpressed | 20: with a relaxed, slightly husky voice, effortless and unimpressed
-the stoic | 40: with a deep, grave voice, slow and even | 30: with a low, grave voice, slow and even
-consummate professional | 40: with a smooth, calm, exact voice, businesslike and courteous | 30: with a smooth, calm, exact voice, businesslike and courteous
-zen master | 60: with a soft, weathered voice, slow and at ease | 50: with a soft, mellow voice, slow and at ease
-tough survivor | 40: with a dry, sandy voice, unbothered | 40: with a dry, raspy voice, unbothered
-old hand | 60: with a gravelly, old voice, dry and patient | 50: with a raspy, warm voice, dry and patient
-haunted veteran | 50: with a low, hoarse voice, clipped and tired | 40: with a low, hoarse voice, clipped and tired
-penitent | 40: with a hoarse, quiet, heavy voice, humble and earnest | 30: with a low, quiet, heavy voice, humble and earnest
-death seeker | 30: with a flat, calm voice, indifferent to danger | 20: with a flat, calm voice, indifferent to danger
-jaded | 40: with a tired, dry voice, slow and unimpressed | 30: with a tired, husky voice, slow and unimpressed
-outsider | 20: with a low, serious, polite voice, choosing each word with care, an Eastern European accent | 20: with a clear, serious, polite voice, choosing each word with care, an Eastern European accent
-empty one | 30: with a smooth, pleasant, even voice, friendly in form and hollow underneath | 20: with a clear, pleasant, even voice, friendly in form and hollow underneath
-ancient one | 60: with a mild, silvery voice, unhurried and faintly amused | 50: with a mild, silvery voice, unhurried and faintly amused
-jerk | 30: with a harsh, nasal voice, rude and impatient | 30: with a harsh, scratchy voice, rude and impatient
-grump | 50: with a gravelly, gruff, grumbling voice, short-tempered and good at heart | 50: with a hoarse, gruff voice, short-tempered and good at heart
-hinedere | 20: with a silky, cool, sarcastic voice, bored and superior | 20: with a low, cool, sarcastic voice, bored and superior
-blunt | 30: with a low, plain, direct voice, matter-of-fact | 20: with a clear, plain, direct voice, matter-of-fact
-bad boy | 20: with a lazy, raspy voice, cocky, a grin in it | 
-bully | 20: with a hoarse, loud voice, pushy | 20: with a coarse, loud voice, pushy
-sourpuss | 50: with a sour, nasal voice, flat and displeased | 40: with a sour, thin voice, flat and displeased
-cynic | 40: with a dry, weary voice, doubtful of everything | 40: with a dry, smoky voice, doubtful of everything
-deadpan snarker | 30: with a flat, dry voice, perfectly level, secretly entertained | 20: with a flat, dry voice, perfectly level, secretly entertained
-curmudgeon | 60: with a creaky old voice, crotchety and long-winded | 60: with a creaky old voice, crotchety and long-winded
-shundere | 20: with a soft, low voice, wistful and lonely, hoping to be noticed | 20: with a soft, low voice, wistful and lonely, hoping to be noticed
-delinquent | 20: with a raspy, slouching voice, ready for a fight | 20: with a raspy, slouching voice, ready for a fight
-smug tease | 20: with a low, purring voice, sly and playful | 20: with a sweet, purring voice, sly and playful
-tease | 20: with a light, laughing voice, friendly and mischievous | 20: with a light, laughing voice, friendly and mischievous
-hothead | 20: with a raspy, forward voice, quick, always half indignant | 20: with a scratchy, forward voice, quick, always half indignant
-envious one | 30: with a sweet, slightly pinched voice, polite with a sting | 20: with a sweet, slightly pinched voice, polite with a sting
-sadist | 30: with a soft, pleasant voice, patient and quietly delighted | 30: with a soft, pleasant voice, patient and quietly delighted
-yandere | 20: with a soft, sweet voice, tender and a little too devoted | 20: with a soft, sweet voice, tender and a little too devoted
-psycho | 20: with a light, sing-song voice, far too cheerful | 20: with a light, sing-song voice, far too cheerful
-blood knight | 30: with a rough, hungry voice, cheerful at the thought of a fight | 30: with a husky, hungry voice, cheerful at the thought of a fight
-masochist | 30: with a slightly husky, pleasant, cheery voice, a little too pleased | 20: with a breathy, pleasant, cheery voice, a little too pleased
-affably evil | 50: with a warm, velvety voice, courteous and kind in tone | 40: with a warm, velvety voice, courteous and kind in tone
-vengeful | 30: with a quiet, hard voice, cold and patient | 30: with a quiet, hard voice, cold and patient
-berserker | 30: with a raspy, tight voice, few words, holding something back | 20: with a husky, tight voice, few words, holding something back
-loose cannon | 30: with a raspy, fast, reckless voice, impatient | 20: with a raspy, fast, reckless voice, impatient
-ruthless pragmatist | 40: with a flat, businesslike voice, cool and final | 40: with a flat, businesslike voice, cool and final
-knight templar | 40: with a deep, stern, quiet voice, utterly certain | 30: with a low, stern, quiet voice, utterly certain
-mad scientist | 50: with a scratchy, excited voice, a little unhinged | 40: with a high, quick, excited voice, a little unhinged
-obsessive | 30: with an intense, low voice, eager and circling | 20: with an intense, soft voice, eager and circling
-trickster | 20: with a reedy, quick, playful voice, sly and innocent at once | 20: with a light, quick, playful voice, sly and innocent at once
-schemer | 50: with a smooth, genial voice, patient and thoughtful | 40: with a smooth, genial voice, patient and thoughtful
-manipulator | 30: with a soothing, silky voice, sympathetic and agreeable | 30: with a soothing, silky voice, sympathetic and agreeable
-rogue | 30: with a slightly raspy, easy, charming voice, half a grin in it | 20: with a husky, easy, charming voice, half a grin in it
-flatterer | 40: with an oily, eager voice, humble and admiring | 30: with a sugary, eager voice, humble and admiring
-two-faced | 30: with a honeyed voice, friendly on top, gossiping underneath | 30: with a honeyed voice, friendly on top, gossiping underneath
-smooth talker | 30: with a warm, flowing voice, friendly and persuasive | 30: with a warm, flowing voice, friendly and persuasive
-opportunist | 40: with a raspy, quick, friendly voice, a street trader's charm | 30: with a bright, quick, friendly voice, a street trader's charm
-heartless sellsword | 40: with a cold, dry voice, brief | 30: with a cold, dry voice, brief
-mercenary professional | 40: with a deep, easy, solid voice, fair and businesslike | 40: with a throaty, easy voice, fair and businesslike
-miser | 60: with a thin, scratchy voice, sharp and stingy | 50: with a thin, scratchy voice, sharp and stingy
-kanedere | 20: with a sweet, coaxing voice, charmed by money | 20: with a sweet, coaxing voice, charmed by money
-freeloader | 30: with a scratchy, lazy, cheerful voice, likeable and shameless | 20: with a husky, lazy, cheerful voice, likeable and shameless
-gambler | 30: with a quick, raspy voice, daring, a grin in it | 30: with a quick, raspy voice, daring, a grin in it
-spendthrift | 30: with a chatty, delighted voice, generous and careless | 20: with a chatty, delighted voice, generous and careless
-glutton | 30: with a round, hearty voice, content, always thinking of food | 20: with a round, hearty voice, content, always thinking of food
-foodie | 40: with a rich, savouring voice, warm and knowing | 30: with a rich, savouring voice, warm and knowing
-slacker | 20: with a low, lazy, drawling voice, half a yawn in it | 20: with a husky, lazy, drawling voice, half a yawn in it
-laid-back | 40: with a slow, friendly drawl, never in a hurry | 30: with a slow, friendly drawl, never in a hurry
-nemuidere | 20: with a soft, drowsy voice, slow, nearly asleep | 20: with a soft, drowsy voice, slow, nearly asleep
-drunkard | 50: with a hoarse, merry, slightly slurred voice, wandering | 40: with a husky, merry, slightly slurred voice, wandering
-soft-hearted sellsword | 40: with a gravelly, gruff, businesslike voice that cannot hide a warm heart | 30: with a raspy, gruff, businesslike voice that cannot hide a warm heart
-zealot | 40: with a hoarse, burning, fervent voice, a preacher | 30: with a throaty, burning, fervent voice, a preacher
-crusader | 30: with a ringing, devout voice, made to carry over a field | 30: with a ringing, devout voice, made to carry over a field
+ojou-sama | | 20: with a clear, ringing voice, grand, proper and proud
+himedere | | 20: with a high, haughty voice, spoiled and demanding
+kamidere | 30: with a resonant, lofty voice, calm, as if giving a ruling | 30: with a resonant, lofty voice, calm, as if giving a ruling
+narcissist | 30: with a velvety, vain voice, in love with its own sound | 20: with a silky, vain voice, in love with its own sound
+aloof prince | 20: with a smooth, cool voice, polite and distant |
+proud warrior | 30: with a strong, formal voice, plain and proud | 30: with a strong, formal voice, plain and proud
+know-it-all | 30: with a nasal, precise voice, always explaining | 20: with a nasal, precise voice, always explaining
+genius | 20: with a dry, clipped voice, quick and impatient | 30: with a dry, clipped voice, quick and impatient
+smug | 30: with a smoky, pleased voice, self-satisfied, a chuckle in it | 30: with a velvety, pleased voice, self-satisfied, a chuckle in it
+snob | 50: with a thin, nasal voice, cool and disdainful | 40: with a thin, nasal voice, cool and disdainful
+queen bee | | 30: with a silky, poised voice, sweet with a sting
+spoiled rich | 20: with a bright, careless voice, breezy and surprised by everything | 20: with an airy, careless voice, breezy and surprised by everything
+rival | 20: with a raspy, cocky voice, sharp and eager to win | 20: with a raspy, cocky voice, sharp and eager to win
+born leader | 40: with a deep, steady voice, sure and caring | 40: with a husky, steady voice, sure and caring
+ambitious | 30: with a smooth, polished voice, pleasant and hungry | 30: with a crisp, polished voice, pleasant and hungry
+aesthete | 40: with an airy, refined voice, fussy and easily enraptured | 40: with an airy, refined voice, fussy and easily enraptured
+perfectionist | 30: with a tight, exact voice, critical, always a little dissatisfied | 30: with a tight, exact voice, critical, always a little dissatisfied
+control freak | 40: with a crisp, fast voice, bossy and detailed | 40: with a crisp, fast voice, bossy and detailed
+disciplinarian | 50: with a deep, clipped voice, severe and exact | 40: with a deep, clipped voice, severe and exact
+kuudere | 20: with a flat, cool voice, brief and calm, giving nothing away | 20: with a flat, cool voice, brief and calm, giving nothing away
+ice queen/king | 30: with a cold, crisp voice, distant and final | 30: with a cold, clear voice, distant and final
+lone wolf | 30: with a raspy, guarded voice, short and wary | 20: with a husky, guarded voice, short and wary
+mysterious | 30: with a velvety, hushed voice, amused, keeping a secret | 30: with a velvety, hushed voice, amused, keeping a secret
+cool guy/girl | 20: with a smooth, relaxed voice, effortless and a little amused | 20: with a smoky, relaxed voice, effortless and a little amused
+the stoic | 50: with a deep, grave voice, solemn and even | 40: with a deep, grave voice, solemn and even
+consummate professional | 40: with a crisp, calm voice, precise and businesslike | 30: with a crisp, calm voice, precise and businesslike
+zen master | 60: with a mellow, unhurried voice, at ease with everything | 50: with a mellow, unhurried voice, at ease with everything
+tough survivor | 40: with a dry, weathered voice, tough and unbothered | 40: with a dry, raspy voice, tough and unbothered
+old hand | 60: with a crackly, dry voice, patient and gruffly kind | 50: with a husky, dry voice, patient and gruffly kind
+haunted veteran | 50: with a smoky, strained voice, quiet and tired, never off guard | 40: with a smoky, strained voice, quiet and tired, never off guard
+penitent | 40: with a quiet, heavy voice, earnest and sorry | 30: with a quiet, heavy voice, earnest and sorry
+death seeker | 30: with a flat, hollow voice, calm and past caring | 30: with a flat, hollow voice, calm and past caring
+jaded | 40: with a tired, monotone voice, bored by everything | 30: with a tired, monotone voice, bored by everything
+outsider | 30: with a deep, serious voice, polite and puzzled, an Eastern European accent | 20: with a deep, serious voice, polite and puzzled, an Eastern European accent
+empty one | 30: with a smooth, even voice, friendly but hollow, the feeling never quite right | 20: with an airy, even voice, friendly but hollow, the feeling never quite right
+ancient one | 40: with a velvety, old-fashioned voice, mild and fond, as if remembering | 40: with a velvety, old-fashioned voice, mild and fond, as if remembering
+jerk | 30: with a nasal, rude voice, fast and contemptuous | 20: with a sharp, rude voice, fast and contemptuous
+grump | 50: with a gravelly, gruff, grumbling voice, short-tempered and good at heart | 40: with a husky, gruff, grumbling voice, short-tempered and good at heart
+hinedere | 20: with a cool, sarcastic voice, condescending and bored | 20: with a cool, sarcastic voice, condescending and bored
+blunt | 30: with a strong, plain voice, direct, without malice | 30: with a clear, plain voice, direct, without malice
+bad boy | 20: with a smoky, lazy voice, cocky, with a grin in it |
+bully | 30: with a rough, loud voice, coarse and pushy | 20: with a harsh, loud voice, coarse and pushy
+sourpuss | 50: with a thin, flat voice, sour and joyless | 40: with a nasal, flat voice, sour and joyless
+cynic | 40: with a dry, smoky voice, doubtful and worn | 40: with a dry, smoky voice, doubtful and worn
+deadpan snarker | 30: with a dry, monotone voice, perfectly serious, quietly amused | 30: with a dry, monotone voice, perfectly serious, quietly amused
+curmudgeon | 70: with a thin, crackly voice, crotchety and warm underneath | 60: with a thin, crackly voice, crotchety and warm underneath
+shundere | 20: with a mellow, sad voice, lonely and hopeful | 20: with a soft, sad voice, lonely and hopeful
+delinquent | 20: with a rough, drawling voice, tough and defensive, ready to pick a fight | 20: with a rough, drawling voice, tough and defensive, ready to pick a fight
+smug tease | 20: with a velvety, purring voice, sassy and sure of himself | 20: with a silky, purring voice, sassy and sure of herself
+tease | 20: with a warm, laughing voice, friendly and playful | 20: with a light, laughing voice, friendly and playful
+hothead | 20: with a strong, hot-tempered voice, loud, always about to explode | 20: with a high, hot-tempered voice, loud, always about to explode
+envious one | 30: with a thin, sweet voice, sour underneath | 20: with a thin, sweet voice, sour underneath
+sadist | 30: with a velvety, pleasant voice, softly amused, enjoying himself too much | 30: with a silky, pleasant voice, softly amused, enjoying herself too much
+yandere | 20: with a soft, loving voice, sweet and much too intense | 20: with a breathy, loving voice, sweet and much too intense
+psycho | 20: with a light, giggling voice, far too cheerful, never still | 20: with a high, giggling voice, far too cheerful, never still
+blood knight | 30: with a husky, hungry voice, cheerful, longing for a fight | 30: with a husky, hungry voice, cheerful, longing for a fight
+masochist | 30: with a light, eager voice, cheerful, a little too pleased by hard knocks | 20: with a light, eager voice, cheerful, a little too pleased by hard knocks
+affably evil | 50: with a warm, rich voice, courteous, sincere and chilling | 40: with a warm, rich voice, courteous, sincere and chilling
+vengeful | 30: with a raspy, bitter voice, quiet and hard | 30: with a smoky, bitter voice, quiet and hard
+berserker | 30: with a deep, strained voice, holding something back | 30: with a raspy, strained voice, holding something back
+loose cannon | 20: with a raspy, very fast voice, reckless and impatient | 20: with a sharp, very fast voice, reckless and impatient
+ruthless pragmatist | 40: with a flat, businesslike voice, cold and practical | 40: with a crisp, businesslike voice, cold and practical
+knight templar | 40: with a deep, stern voice, certain and quietly sorrowful | 30: with a deep, stern voice, certain and quietly sorrowful
+mad scientist | 50: with a crackly, excited voice, fast, always near a cackle | 30: with a nasal, excited voice, fast, always near a cackle
+obsessive | 30: with a tight, intense voice, circling one thought | 20: with a hushed, intense voice, circling one thought
+trickster | 20: with a nasal, playful voice, quick and sly | 20: with a nasal, playful voice, sly, falsely innocent, holding back a giggle
+schemer | 50: with a smooth, genial voice, patient, always a step ahead | 40: with a velvety, genial voice, patient, always a step ahead
+manipulator | 30: with a smooth, soothing voice, agreeable and false | 30: with a silky, soothing voice, agreeable and false
+rogue | 30: with a smoky, charming voice, roguish, with a grin in it | 20: with a husky, charming voice, roguish, with a grin in it
+flatterer | 40: with a thin, oily voice, fawning and quick to agree | 30: with a high, sugary voice, fawning and quick to agree
+two-faced | 30: with a bright, honeyed voice, a little too friendly, gossiping | 20: with a bright, honeyed voice, a little too friendly, gossiping
+smooth talker | 40: with a velvety, flowing voice, friendly and persuasive | 30: with a mellow, flowing voice, friendly and persuasive
+opportunist | 30: with a light, quick voice, chummy and calculating | 30: with a crisp, quick voice, chummy and calculating
+heartless sellsword | 40: with a cold, dry voice, hard and brief | 30: with a smoky, cold voice, hard and brief
+mercenary professional | 40: with a deep, easy voice, fair and businesslike | 30: with a husky, easy voice, fair and businesslike
+miser | 50: with a thin, dry voice, sharp and stingy, suspicious about every coin | 50: with a thin, sharp voice, stingy, suspicious about every coin
+kanedere | 20: with a smooth, sugary voice, adoring, flattering and openly greedy | 20: with a silky, sugary voice, adoring, flattering and openly greedy
+freeloader | 30: with a warm, lazy voice, cheerful and shameless | 20: with a mellow, easygoing voice, cheerful and shameless
+gambler | 30: with a raspy, quick voice, daring, with a grin in it | 30: with a raspy, quick voice, daring, with a grin in it
+spendthrift | 20: with a bright, chatty voice, delighted and careless | 30: with a bright, chatty voice, delighted and careless
+glutton | 40: with a husky, hearty voice, good-natured, greedy for the next bite | 30: with a warm, hearty voice, good-natured, greedy for the next bite
+foodie | 30: with a rich, dreamy voice, savouring every word | 20: with a velvety, dreamy voice, savouring every word
+slacker | 20: with a lazy, drawling voice, always about to yawn | 20: with a lazy, drawling voice, always about to yawn
+laid-back | 30: with a mellow, easy voice, relaxed and friendly | 30: with a mellow, easy voice, relaxed and friendly
+nemuidere | 20: with a soft, drowsy voice, always half asleep | 20: with a soft, drowsy voice, always half asleep
+drunkard | 40: with a merry, slurred voice, always a little drunk | 30: with a merry, slurred voice, always a little drunk
+soft-hearted sellsword | 40: with a dry, gruff voice, businesslike, kinder than he wants to sound | 30: with a dry, gruff voice, businesslike, kinder than she wants to sound
+zealot | 50: with a raspy, burning voice, fervent, always preaching | 30: with a ringing, burning voice, fervent, always preaching
+crusader | 30: with a booming, devout voice, rousing, made for a battlefield | 30: with a strong, devout voice, rousing, made for a battlefield
 knight in shining armor | 20: with a clear, noble voice, earnest and brave | 20: with a clear, noble voice, earnest and brave
-honor-bound | 40: with a deep, stiff, formal voice, grave and sincere | 30: with a clear, stiff, formal voice, grave and sincere
-braggart | 40: with a round, loud, boastful voice, hearty and showy | 30: with a brassy, loud, boastful voice, hearty and showy
-paper tiger | 30: with a hoarse, loud, blustering voice, a little shaky at the edges | 20: with a shrill, loud, blustering voice, a little shaky at the edges
-chuunibyou | 20: with a husky, hushed, dramatic voice, pretending to a dark secret | 20: with a low, hushed, dramatic voice, pretending to a dark secret
-chuunibyou hero | 20: with a ringing, loud, heroic voice, posing and sincere | 20: with a ringing, loud, heroic voice, posing and sincere
-chuunibyou villain | 20: with a theatrical, dark voice, a hammy stage villain who enjoys every word | 20: with a theatrical, dark voice, a hammy stage villain who enjoys every word
-mood swinger | 20: with a clear, expressive, changeable voice, everything at full height | 20: with a bright, expressive, changeable voice, everything at full height
-stepford smiler | 30: with a very bright, neat voice, a smile held a bit too long | 30: with a very bright, neat voice, a smile held a bit too long
+honor-bound | 50: with a weathered, formal voice, stiff and solemn, weighing every word | 40: with a weathered, formal voice, stiff and solemn, weighing every word
+braggart | 40: with a strong, nasal voice, boastful and full of himself, always exaggerating | 30: with a ringing, boastful voice, jolly and full of herself
+paper tiger | 30: with a rough, loud voice, blustering, close to cracking | 20: with a high, loud voice, blustering, close to cracking
+chuunibyou | 20: with a dark, hushed voice, dramatic, enjoying every word | 20: with a husky, hushed voice, dramatic, enjoying every word
+chuunibyou hero | 20: with a ringing, heroic voice, posing and completely serious | 20: with a ringing, heroic voice, posing and completely serious
+chuunibyou villain | 20: with a smoky, villainous voice, gloating and very pleased with himself | 20: with a velvety, villainous voice, gloating and very pleased with herself
+mood swinger | 20: with a bright, unsteady voice, never in one mood for long | 20: with a lively, unsteady voice, never in one mood for long
+stepford smiler | 30: with a smooth, bright voice, too cheerful, stretched thin | 30: with a high, bright voice, too cheerful, stretched thin
 crybaby | 20: with a light, tender voice, warm and easily moved | 20: with a light, tender voice, warm and easily moved
-bard | 20: with a light, musical voice, quick and poetic | 20: with a light, musical voice, quick and poetic
-lecher | 40: with a jolly, raspy voice, eager and obvious | 30: with a jolly, husky voice, eager and obvious
-lusty | 30: with a rich, laughing voice, frank and hearty | 30: with a rich, laughing voice, frank and hearty
-casanova | 30: with a smooth, warm voice, confident and romantic | 30: with a smooth, warm voice, confident and romantic
-femme fatale | | 30: with a low, smoky voice, slow and smooth
-yottadere | 30: with a husky, warm, tipsy voice, giggly and affectionate | 30: with a husky, warm, tipsy voice, giggly and affectionate
-kekkondere | 20: with a breathy, dreamy, eager voice, hopelessly romantic | 20: with a breathy, dreamy, eager voice, hopelessly romantic
-shameless flirt | 20: with a playful, bright voice, a wink in it | 20: with a playful, bright voice, a wink in it
-secret pervert | 30: with a crisp, prim, correct voice, easily embarrassed | 30: with a crisp, prim, correct voice, easily embarrassed
-thrall: Defiant | 20: with a strong, raspy voice, unbowed | 20: with a strong, raspy voice, unbowed
-thrall: Menacing | 40: with a soft, slow voice, polite, with a threat behind it | 30: with a soft, slow voice, polite, with a threat behind it
-thrall: Shy | 20: with a breathy, small, gentle voice, timid and halting | 20: with a breathy, small, gentle voice, timid and halting
-thrall: Devoted | 30: with a warm, soft voice, glad to serve | 20: with a warm, soft voice, glad to serve
-thrall: Docile | 20: with a thin, meek, mild voice, eager to please | 20: with a light, meek voice, eager to please
-thrall: Obsessive | 30: with a husky, intent, hushed voice, clinging | 20: with a breathy, intent, hushed voice, clinging
-thrall: Still in charge | 40: with a rich, grand, easy voice, used to giving orders | 30: with a rich, grand, easy voice, used to giving orders
-thrall: Unruffled | 30: with a slightly raspy, relaxed, easy voice, a shrug in it | 30: with a low, relaxed, easy voice, a shrug in it
-thrall: Cheerful survivor | 30: with a bright, chatty voice, stubbornly cheerful | 20: with a bright, chatty voice, stubbornly cheerful
-thrall: Charmer | 20: with a smooth, warm, teasing voice, light and charming | 20: with a honeyed, warm, teasing voice, light and charming
+bard | 30: with a clear, lilting voice, quick and charming | 20: with a clear, lilting voice, quick and charming
+lecher | 40: with a nasal, eager voice, excitable and hopelessly obvious | 30: with a husky, eager voice, excitable and hopelessly obvious
+lusty | 40: with a rich, laughing voice, frank and hearty | 30: with a rich, laughing voice, frank and hearty
+casanova | 30: with a velvety, confident voice, romantic and sure of himself | 30: with a velvety, confident voice, romantic and sure of herself
+femme fatale | | 30: with a smoky, elegant voice, amused and dangerous
+yottadere | 30: with a warm, slurred voice, tipsy and affectionate | 20: with a warm, slurred voice, tipsy, giggly and affectionate
+kekkondere | 20: with a breathy, dreamy voice, eager and romantic | 20: with an airy, dreamy voice, eager and romantic
+shameless flirt | 20: with a smooth, playful voice, teasing and light | 20: with a bright, playful voice, teasing and light
+secret pervert | 30: with a crisp, prim voice, proper and easily flustered | 30: with a crisp, prim voice, proper and easily flustered
+thrall: Defiant | 20: with a raspy, stubborn voice, loud and unbowed | 20: with a strong, raspy voice, unbowed
+thrall: Menacing | 40: with a velvety, polite voice, quiet, with a threat under it | 30: with a silky, polite voice, quiet, with a threat under it
+thrall: Shy | 20: with a soft, husky voice, timid and halting, afraid of strangers | 20: with a soft, faint voice, timid and halting, afraid of strangers
+thrall: Devoted | 30: with a warm, soft voice, glad and devoted | 20: with a warm, soft voice, glad and devoted
+thrall: Docile | 20: with a light, meek voice, eager to please | 20: with a light, meek voice, eager to please
+thrall: Obsessive | 30: with a husky, clinging voice, intent and hungry for company | 20: with a breathy, clinging voice, intent and hungry for company
+thrall: Still in charge | 40: with a rich, grand, easy voice, used to giving orders | 40: with a ringing, grand voice, at ease, used to giving orders
+thrall: Unruffled | 30: with a smoky, relaxed voice, easygoing, as if on holiday | 30: with a husky, relaxed voice, easygoing, as if on holiday
+thrall: Cheerful survivor | 30: with a raspy, sunny voice, chatty, stubbornly cheerful | 20: with a bright, sunny voice, chatty, stubbornly cheerful
+thrall: Charmer | 30: with a light, warm voice, teasing and playful, a smile in every word | 30: with a light, warm voice, teasing and playful, a smile in every word
 thrall: Schemer | 40: with a smooth, probing voice, helpful and watchful | 30: with a smooth, probing voice, helpful and watchful
-thrall: Enduring | 40: with a weathered, steady, plain voice, patient | 30: with a low, steady, plain voice, patient
-thrall: Protector | 30: with a low, firm, polite voice, protective and brave | 30: with a clear, firm, polite voice, protective and brave
-thrall: Snitch | 30: with a low, quick voice, whispery and ingratiating | 20: with a low, quick voice, whispery and ingratiating
-thrall: Resigned | 40: with a dry, tired voice, flat, without anger | 30: with a dry, tired voice, flat, without anger
-thrall: Earnest worker | 30: with a clear, earnest, dutiful voice, sincere | 30: with a clear, earnest, dutiful voice, sincere
-thrall: Serene | 50: with a soft, weathered, calm, gentle voice, at peace | 30: with a soft, calm, gentle voice, at peace
-thrall: Dramatic | 30: with a resonant, grand, theatrical voice, full of sighs and flourishes | 30: with a throaty, grand, theatrical voice, full of sighs and flourishes
-thrall: Cold | 30: with a flat, cool voice, curt | 30: with a flat, cool voice, curt
-thrall: Fearful | 20: with a thin, nervous voice, quick and apologetic | 20: with a thin, nervous voice, quick and apologetic
-thrall: Resentful | 30: with a bitter, raspy voice, short | 30: with a bitter, husky voice, short
-thrall: Masochistic | 30: with a slightly husky, keen, cheerful voice, a little too pleased | 20: with a bright, keen, cheerful voice, a little too pleased
-thrall: Oathbound | 40: with a deep, formal voice, dignified and brief | 30: with a clear, formal voice, dignified and brief
-thrall: Repentant | 40: with a low, plain voice, humble and at peace with it | 30: with a low, plain voice, humble and at peace with it
-thrall: Broken will | 30: with a faint, hollow voice, barely above a breath | 20: with a faint, hollow voice, barely above a breath
-thrall: Perfectly trained | 40: with a crisp, formal voice, a perfect butler | 30: with a crisp, formal voice, a perfect head maid
-thrall: Content in slavery | 40: with a round, easy, contented voice, homely and warm | 30: with a mellow, easy, contented voice, homely and warm
-thrall: Longing | 30: with a husky, quiet, wistful voice, far away in thought | 20: with a soft, quiet, wistful voice, far away in thought
-thrall: Brainwashed | 20: with a flat, pleasant voice, slow and halting | 20: with a flat, pleasant voice, slow and halting
-thrall: Blind loyalty | 20: with a light, adoring, eager voice, breathless with faith | 20: with a high, adoring, eager voice, breathless with faith
-thrall: Violent | 30: with a hoarse, growling voice, sudden | 20: with a raspy, growling voice, sudden
-thrall: Gagged defiant | 20: with a rough, strong, stubborn voice | 20: with a throaty, strong, stubborn voice
-thrall: Gagged obedient | 20: with a soft, mild voice | 20: with a soft, mild voice
-thrall: Seasoned | 50: with a slow, gravelly voice, practical and wise | 40: with a slow, husky voice, practical and wise
+thrall: Enduring | 40: with a husky, steady voice, tired and unbroken | 40: with a husky, steady voice, tired and unbroken
+thrall: Protector | 40: with a strong, clear voice, firm and polite, speaking up for others | 30: with a clear, firm voice, caring and polite
+thrall: Snitch | 30: with a nasal, hushed voice, quick and sneaky | 20: with a nasal, hushed voice, quick and sneaky
+thrall: Resigned | 50: with a dry, flat voice, tired, past hoping | 40: with a dry, flat voice, tired, past hoping
+thrall: Earnest worker | 20: with a clear, dutiful voice, sincere and busy | 20: with a clear, dutiful voice, sincere and busy
+thrall: Serene | 40: with an airy, mellow voice, peaceful and gentle, never bitter | 30: with an airy, peaceful voice, gentle, never bitter
+thrall: Dramatic | 40: with a resonant, theatrical voice, full of sighs, loving an audience | 30: with a rich, theatrical voice, full of sighs, loving an audience
+thrall: Cold | 30: with a flat, husky voice, curt and closed, answering only what was asked | 30: with a flat, dry voice, curt and closed, answering only what was asked
+thrall: Fearful | 20: with a thin, shaky voice, frightened, hurried and apologetic, expecting to be scolded | 20: with a thin, shaky voice, frightened, hurried and apologetic, expecting to be scolded
+thrall: Resentful | 30: with a dark, bitter voice, short, always holding a grudge | 30: with a raspy, bitter voice, short, always holding a grudge
+thrall: Masochistic | 30: with a bright, keen voice, cheerful about hard work | 30: with a bright, keen voice, cheerful about hard work
+thrall: Oathbound | 50: with a resonant, formal voice, proud and honest | 30: with a resonant, formal voice, grave and honest, asking for no pity
+thrall: Repentant | 50: with a quiet, plain voice, humble and at peace with it | 40: with a quiet, plain voice, humble and at peace with it
+thrall: Broken will | 30: with a faint, breathy voice, worn out | 20: with a faint, breathy voice, worn out
+thrall: Perfectly trained | 30: with a crisp, formal voice, exact and proud | 20: with a crisp, formal voice, exact and proud
+thrall: Content in slavery | 40: with a mellow, warm voice, contented, at home | 30: with a mellow, warm voice, contented, at home
+thrall: Longing | 30: with a soft, wistful voice, far away and homesick | 30: with a soft, wistful voice, far away and homesick
+thrall: Brainwashed | 30: with a flat, robotic voice, pleasant and empty | 20: with a flat, robotic voice, pleasant and empty
+thrall: Blind loyalty | 20: with a light, adoring voice, eager and fervent | 20: with a high, adoring voice, eager and fervent
+thrall: Violent | 30: with a rough, harsh voice, close to a growl | 20: with a rough, harsh voice, close to a growl
+thrall: Gagged defiant | 20: with a strong, stubborn voice, angry and loud | 20: with a strong, stubborn voice, angry and loud
+thrall: Gagged obedient | 20: with a soft, gentle voice, agreeable | 20: with a soft, gentle voice, agreeable
+thrall: Seasoned | 50: with a weathered, easy voice, practical and patient | 40: with a weathered, easy voice, practical and patient
