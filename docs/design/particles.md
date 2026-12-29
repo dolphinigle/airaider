@@ -4,7 +4,7 @@
 
 Every effect the game lays over a picture or plays in a fight, in one place: the list, what is asked of each kind of art, how the effects play, and how they sound. Asked for by the designer ("you definitely need a core particles document for this", D-1103 point 3791).
 
-**State: a proposal, second round, waiting for the designer (29 December 2026).** The first round left the attacks out; the designer: "we want this to be the final set of particle effects to be added that youll use to ask haiku/yoursel fto classify / which obviously includes attacks? / which reminds me attacks can have elements" (point 3795). Everything moving: [Every effect in the game](https://claude.ai/artifact/WgrYCm2c75AzUqHUaoV1A7). Until the list is accepted no picture is read for effects: the read of the merc and thrall sprites (E-0737, E-0738) is paused, since the list is part of its question.
+**State: the list is final (accepted 29 December 2026, point 3796: "ok looks great!").** Sections 2 to 4 rule every table and every look. Section 5's looks are Claude's, to be seen moving. The designer on what it had to be: "the final set of particle effects to be added that youll use to ask haiku/yoursel fto classify / which obviously includes attacks? / which reminds me attacks can have elements" (point 3795). Everything moving: [Every effect in the game](https://claude.ai/artifact/WgrYCm2c75AzUqHUaoV1A7).
 
 **Where the rest is:** which art gets its look and how far it is: [effect-points.md](effect-points.md). The columns of the sprites' table: [sprite-columns.md](sprite-columns.md). Weapon trails and what flies: effect-points.md and [presentation.md](presentation.md) "Effects". The six damage colours: [damage-types.md](damage-types.md). How a hit becomes a timed beat (trails, projectiles, impacts, attachments): [unit-effects-system](unit-effects-system.artifact.html), still right for v6. v5's stand-ins: `v5/src/web/stage/particles.js`.
 
@@ -319,7 +319,7 @@ All 29 abilities of the game, for mercs and enemies alike.
 
 - **Old names.** Curios and decorations were marked with v5's 39 kinds. The game reads them by `old` in `particles.json`: motes = rays, window and fungi = glow, haze = heat, water = ripples, rime = frost, fumes = poison, swarm = flies, debris = grit, flock = birds, arcs = lightning, hex = curse; the other 27 kept their names.
 - **Where rain and snow fall is not asked** (the designer: "id ont think its necessary? its already magenta right so itll just be in panorama?"). In the fort the openings are cut out and the weather is the panorama's. In a quest room the table's `cover` decides: outdoors it falls over the whole room, indoors not at all, half covered only behind the people (*Claude's*).
-- **The question for rooms and things:** `LOOK` in E-0741 `places.py`, with a grid of percents over the picture. Tried on 8 rooms: about 5 of 48 places wrong, a few lamps missed. To add before the big read: up to 14 places instead of 8, and code that checks a light is brighter than what is round it.
+- **The question for rooms and things:** `LOOK` in E-0741 `places.py`, with a grid of percents over the picture. **Every look asks for a place as a box (left, top, right, bottom) and the spot inside it where the effect starts:** asked as a point with a width and a height, 13 of 43 boxes on the sprites came back wrong, the point read as a corner (folder 1, E-0737). Tried again so on 19 pictures: all 76 whole. Tried on 8 rooms: about 5 of 48 places wrong, a few lamps missed. To add before the big read: up to 14 places instead of 8, and code that checks a light is brighter than what is round it.
 
 ## 5. What the game plays by itself
 
@@ -474,9 +474,42 @@ No picture is looked at for these; the places are known. *The looks are Claude's
 - **Settings** (*Claude's*): effects full, half or off; half also halves the numbers. The states of a fight stay readable with effects off, by their pills.
 - **Limits** (*Claude's*, to be measured): only what is on the screen runs; from afar the fort keeps its lights and smoke and drops the rest.
 
-## 8. Next
+## 8. The data the game reads
 
-1. The designer accepts sections 2 to 4.
-2. The sprites' columns and the read start again (E-0738, folder 1), with the new list.
-3. Columns, then the look, for quest rooms and fort rooms; then curios.
-4. Section 5 as a moving demo, with the weapons' effects.
+*Claude's.* One form for every picture, whatever the set. The sets were read in forms of their own (sprites in pixels, curios with `sources`, decorations with `type`); each is turned into this one when it is finished, and the game knows only this one.
+
+```json
+{
+  "effects": [
+    {"kind": "embers", "x": 0.41, "y": 0.62, "w": 0.12, "h": 0.08,
+     "start": [0.41, 0.66], "color": "#ff8a3c", "strength": 2,
+     "when": "works", "behind": false}
+  ],
+  "motion": [
+    {"kind": "sway", "x": 0.5, "y": 0.21, "w": 0.2, "h": 0.39, "pivot": "top", "seconds": 3.4, "amount": 2.5}
+  ]
+}
+```
+
+| Field | Meaning |
+|---|---|
+| `kind` | a name from `particles.json`; the old names are changed when the file is made, so the game never meets them |
+| `x`, `y`, `w`, `h` | the middle of the place and its size, 0 to 1 of the picture's own width and height (of that one pose on a sprite) |
+| `start` | the spot inside the place where it begins; the middle when left out |
+| `color` | hex, from the picture; left out for an effect that has its own (tears, hearts, sleep) |
+| `strength` | 1 faint, 2 normal, 3 bright |
+| `when` | `always` (when left out), `works` (only while somebody works there), `burst` (on the blow, touch or landing of that picture) |
+| `behind` | true when it is drawn behind the thing or person |
+| `motion` | what moves by itself: `sway` from its `pivot` (`top` or `bottom`), or `turn` with its cut-out parts, as in [decorations.md](decorations.md) |
+
+- **Curios:** the form twice, `before` and `after`, with where each skill touches it (`hits`) and what that sets off.
+- **Rooms in another season:** only what differs.
+- **Sprites:** the form for each of the 14 poses, and beside it the body's points, held things and trails as E-0737 writes them; the attack once a person: `{"way", "flies": {"what", "count", "together", "path"}, "sheds", "colour"}` in the words of section 3.
+- **A name the game does not know, or a place outside the picture,** is left out and written in the log; it never stops a picture from showing.
+
+## 9. Next
+
+**No design is left open.** The words, the colours of the elements and what is seen for each thing are written above. What remains is work, a row each in [v6-todo.md](../v6-todo.md):
+
+1. **B32, B33, B34:** the marks on the pictures. **B35:** all of them in the form of section 8.
+2. **C42:** the effects built in Godot. The designer sees one fight and one room moving first: whether it is pretty, too much or too little can only be judged moving. The page's effects are stand-ins; the accepted ones are written down here with their numbers (how many, how long, how big).

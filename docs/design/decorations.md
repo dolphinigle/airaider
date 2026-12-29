@@ -12,6 +12,7 @@
 - **In front of a wall, the wall turns into the tier's plain wall** while something stands there, and gets its own look back when the slot is empty again. (3785)
 - **People on the walkway pass in front of a wall's decoration.** (3785)
 - **Some have unlimited copies** (`copies: "unlimited"`, 33 of them): once won, the player can put up as many as they like. All others are one of a kind: put it somewhere else and it leaves its old place. (3785)
+- **They are won for good: every new company has all decorations won in earlier games from its first day.** (3797)
 - **The player can flip a decoration left/right.** (3794)
 - **Every decoration has a moving effect,** so that it stands out. (3775)
 - Decorate hides the people and shows the free slots as rings of light: [the Decorate screen](concept-art.md#the-build-layer-and-decorate-notes-for-the-v6-implementor).
@@ -22,8 +23,6 @@
 - Raids and fights in the fort show no decorations ([scene-art.md](scene-art.md): a fight shows only the room's own layers).
 - `tab` is the tab of the Decorate chest it lies in: Lights, Fire and warmth, Plants, Water, Statues, Furniture, Treasures and wonders.
 - `suits` on the 21 skill rewards names the rooms they were made for. They may stand anywhere; the chest can show them first when such a room is picked.
-
-**Open, the designer's:** does a new company start with the decorations won in earlier ones?
 
 ## One line of `decorations.json`
 
@@ -86,6 +85,8 @@ Every place in it (`x`, `y`, `w`, `h`) is a share of the picture's width and hei
 
 Parts that would need drawings of their own, such as the music box's dancers, the chess pieces, the brass planets, the fish or the songbirds, stand still for now: only light plays on them.
 
+**The Little Water Wheel needs moving water in the real game** (3797): a stream running from the trough's open end down onto the wheel's paddles, drops where it hits, and the basin's water moving. The three effects in its line (`flow`, `spray`, `water`) mark the places; the page's stand-ins are not enough.
+
 ## The spotlight's beam
 
 `beam`, on the Spotlight only: where it starts (`x`, `y`), `angle` in degrees (0 = to the right, -90 = straight up), `length` as a share of the picture's height, its width at the lens and at the far end (`from`, `to`, shares of the length) and its colour. It is light, soft at the edges and fading to nothing, over the room and the people in it.
@@ -114,7 +115,7 @@ Written by E-0740 `doctable.py` from `decorations.json`; change it there. The na
 
 | Won by | Decoration | What it is | Copies | Where |
 |---|---|---|---|---|
-| The first quest | Iron Lantern | A standing iron lantern with a warm candle in it. | unlimited | room, wall |
+| The first quest | Standing Torch | A burning torch on a tall wooden post. | unlimited | room, wall |
 | Well prepared | Traveler’s Coat Stand | A wooden coat stand with travelling cloaks and a lit lantern on its hooks. | unlimited | room, wall |
 | Three together | Three Candles | Three tall white candles on an iron stand. | unlimited | room, wall |
 | Hard quests | Weapon Rack | A rack of polished swords, spears and a bright shield. | unlimited | room |
@@ -131,7 +132,7 @@ Written by E-0740 `doctable.py` from `decorations.json`; change it there. The na
 | A great name | Stained-Glass Arch | A stained-glass window in its own stone arch, sunlight falling through it. | one | room |
 | Introduction to Production | Orange Tree | A small orange tree full of fruit, in a wooden tub. | unlimited | room, wall |
 | Better goods | Golden Tapestry | A rich red and gold tapestry on a standing frame. | unlimited | room |
-| Introduction to Building | Standing Torch | A burning torch on a tall wooden post. | unlimited | room, wall |
+| Introduction to Building | Iron Lantern | A standing iron lantern with a warm candle in it. | unlimited | room, wall |
 | The first upgrades | Green Tiled Stove | A big stove of glazed green tiles, a fire behind its little door. | unlimited | room |
 | Higher tiers | Crystal Candelabra | A tall golden candelabra hung with crystal drops. | unlimited | room, wall |
 | Introduction to Efficiency | Little Water Wheel | A little wooden water wheel turning over a stone basin. | one | room |

@@ -56,6 +56,8 @@ The designer: "like the people is best. but thats an idiotic looking decoration"
 
 **Round 9: accepted, with changes** (point 3794). The page had turned a circle cut out of the finished picture; the water wheel's circle also held falling water, a post and a second rim. Now drawn in parts, nine a sheet: `wheel1`, `wheel2` (wheels, suns' rays), `stand1` (stands with room for a wheel), `sun1` (stem too short), `sun2`, `clock1`, `spot1` (nine spotlights; number 9). `layers.py` puts them together at measured middles. The Wheel of Fortune's true circle, by its edges: middle (183, 193.3), 3.5 px off what Haiku had read; `fortune()` takes its painted face and its pointer out of the accepted drawing. The other 19: a soft bend in a shader in place of box cuts (Haiku saw seams on 9 of them). Flip and beam in `page8.py`.
 
+**Accepted** (point 3797); the Standing Torch and the Iron Lantern have changed places.
+
 **Learned:** Codex now and then paints a faint backdrop on a transparent sheet (3 of 12): `cut.py` shows it as "see-through" under 0.4; draw again.
 
 ## Verdict

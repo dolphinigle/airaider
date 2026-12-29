@@ -28,7 +28,7 @@ Answer with only JSON: {{"1": {{"always": ["glow"], "works": []}}, "2": ...}}, e
 LOOK = """A painted picture of a fantasy game: {what}, "{name}". It was ordered as: {text}
 A grid lies over it. The numbers along the top (0 to 100, left to right) and along the left side (0 to 100, top to bottom) are percent of the picture. The game lays moving effects over it. The text above calls for: {told}. The drawing decides: leave out what is not drawn, add what is.
 Give:
-- "effects": up to 8, the clearest first: whatever would keep moving, shining, drifting, dripping or falling by itself. Each {{"kind": one of the list, "x", "y": the centre of the place it comes from, "w", "h": its size, "color": a hex code, "strength": 1 faint, 2 normal, 3 bright}}. One entry for each lamp or fire; one entry for a whole row of small candles or a whole pool.{works} Nothing for things that merely look pretty or polished. [] when none.
+- "effects": up to 8, the clearest first: whatever would keep moving, shining, drifting, dripping or falling by itself. Each {{"kind": one of the list, "box": [left, top, right, bottom] round the whole place it comes from, "at": [x, y] the spot inside the box where it starts, "color": a hex code, "strength": 1 faint, 2 normal, 3 bright}}. One entry for each lamp or fire; one entry for a whole row of small candles or a whole pool.{works} Nothing for things that merely look pretty or polished. [] when none.
 - "sways": up to 4 hanging things that would swing or stir (a chain, a cloth, a hanging lamp, a vine): {{"what", "x", "y": where it hangs from, "x2", "y2": its lower end}}. [] when none.
 The list:
 {l}
@@ -38,10 +38,14 @@ def grid(o, n):
     for q in range(11):
         x, y = 50 + im.width * q / 10, 30 + im.height * q / 10; c = '#00e5ff' if q % 5 else '#ff00d4'; d.line([(x, 30), (x, 30 + im.height)], fill=c); d.line([(50, y), (50 + im.width, y)], fill=c); d.text((x - 8, 6), str(q * 10), fill='white', font=F); d.text((6, y - 10), str(q * 10), fill='white', font=F)
     p = f'{H}/raw/g-{n}.png'; g.save(p); return p
+def place(r):
+    """box + at -> x, y (always the middle of the box), w, h, and start: "x, y, w, h" was read as a corner by some (folder 1, E-0737)"""
+    for q in r['effects']: a, b, c, d = map(float, q.pop('box')); a, c = sorted((a, c)); b, d = sorted((b, d)); q.update(x=(a + c) / 2, y=(b + d) / 2, w=c - a, h=d - b, start=q.pop('at', None) or [(a + c) / 2, (b + d) / 2])
+    return r
 def look(z):
     n, o = z; t = o['told']; told = ', '.join(t['always'] + [w + ' (while somebody works)' for w in t['works']]) or 'nothing'
     for _ in range(3):
-        try: a = read_haiku([grid(o, n)], LOOK.format(what=o['kind'], name=o['name'], text=o['text'], told=told, l=LIST, works=' Add "works": true to those that run only while somebody works there.' if o['kind'] == 'fort room' else ''), 'You read places on a grid exactly.'); return json.loads(re.search(r'\{.*\}', a, re.S)[0])
+        try: a = read_haiku([grid(o, n)], LOOK.format(what=o['kind'], name=o['name'], text=o['text'], told=told, l=LIST, works=' Add "works": true to those that run only while somebody works there.' if o['kind'] == 'fort room' else ''), 'You read places on a grid exactly.'); return place(json.loads(re.search(r'\{.*\}', a, re.S)[0]))
         except Exception as e: err = e
     print('ERR', o['name'], repr(err)[:200]); return {'effects': [], 'sways': []}
 if __name__ == '__main__':
