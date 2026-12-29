@@ -315,7 +315,7 @@ The quest's watched screen with its interface, for v6, accepted as the final con
 | `screens/midquest-10-check-fails-injury.jpg` | A check fails and the merc who tried is hurt (pt 3045): notes below. |
 | `screens/midquest-11-quest-complete.jpg` | The quest is won (pt 3045): notes below. |
 | `screens/midquest-12-item-breaks-a-mod.jpg` | A battle item breaks an enemy's mod (pt 3403): notes below. |
-| `screens/midquest-13-envoy-speaks.jpg` | A faction quest's start: its envoy speaks (pt 3403): notes below. |
+| `screens/midquest-13-envoy-speaks.jpg`, and `-kingdom`, `-empire`, `-isles` | A faction quest's start: its envoy speaks (pt 3403; the envoys' own sprites and no horse, pt 3677): notes below. |
 | `screens/midquest-14-blood-moon.jpg` | A quest under a condition: Blood Moon (pt 3403): notes below. |
 | `screens/midquest-15-dread-fog.jpg` | The same: Dread Fog (pt 3403): notes below. |
 
@@ -333,7 +333,7 @@ The quest's watched screen with its interface, for v6, accepted as the final con
 **The fight moments (12 to 15), notes for the v6 implementor** (accepted, pt 3403; E-0716; the choices are *Claude's*).
 
 - **An item breaks a mod:** foes with Ethereal are pale and see-through. The coated blade leaves a trail in the coating's colour (Soulbane: turquoise); the struck foe is solid again, its ghost skin flying off like glass, the others stay ghostly. The mod's icon breaks in two over it with "Ethereal broken"; on the merc's card the item is ringed in gold. Every other coating the same way: the mod's own look bursts off the foe, its icon breaks, its name with "broken".
-- **The envoy speaks:** before the first stop (0/8), squad left, envoy right with banner and horse, in the accepted bubble with his name on a small ribbon in the faction's colour. The faction's emblem hangs at the top left in place of the mods. Nothing fought yet: kills, damage and loot at 0.
+- **The envoy speaks:** before the first stop (0/8), squad left, envoy right with the faction's banner planted beside them, no horse (pt 3677), in the accepted bubble with the name on a small ribbon in the faction's colour. The envoy is the sprite sheet's work A and work B, mirrored; the banner is a layer of its own, one a faction (E-0725 `prompts/banner-*.txt`; Jarldom, Kingdom, Empire and Isles drawn). The faction's emblem hangs at the top left in place of the mods. Nothing fought yet: kills, damage and loot at 0.
 - **A condition (Blood Moon, Dread Fog):** a cloth banner in its colour names it with what it changes for the foes or the squad and for the rewards; afterwards only its round badge stays, third at the top left. **Blood Moon:** a huge red moon and a red rim of light, the foes' eyes red with embers; the stage keeps its own colours. **Dread Fog:** the fog drains the squad as the quest starts, every bar to half, the lost half yellow and draining; faces in the fog; the squad cold and bent.
 - *In the pictures only:* the amounts, the names, the quests.
 
