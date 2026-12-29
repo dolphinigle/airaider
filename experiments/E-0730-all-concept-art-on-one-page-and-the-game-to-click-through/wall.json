@@ -436,13 +436,6 @@
 "h": 1080
 },
 {
-"id": "building-12-training-pit-captive",
-"src": "concept-art/screens/building-12-training-pit-captive.jpg",
-"cap": "Training Pit, a captive",
-"w": 1920,
-"h": 1080
-},
-{
 "id": "building-16-training-hall",
 "src": "concept-art/screens/building-16-training-hall.jpg",
 "cap": "Training Hall",
@@ -467,13 +460,6 @@
 "id": "building-5-warehouse",
 "src": "concept-art/screens/building-5-warehouse.jpg",
 "cap": "Warehouse",
-"w": 1920,
-"h": 1080
-},
-{
-"id": "building-5-warehouse-lootboxes",
-"src": "concept-art/screens/building-5-warehouse-lootboxes.jpg",
-"cap": "Warehouse, chests (now on Fortune)",
 "w": 1920,
 "h": 1080
 },
@@ -747,6 +733,13 @@
 "h": 941
 },
 {
+"id": "roster-guide--10-away-and-busy",
+"src": "concept-art/roster-guide/10-away-and-busy.jpg",
+"cap": "Roster: away and busy",
+"w": 1920,
+"h": 1080
+},
+{
 "id": "captives-guide--01-list",
 "src": "concept-art/captives-guide/01-list.jpg",
 "cap": "Captives: list",
@@ -782,9 +775,9 @@
 "h": 1080
 },
 {
-"id": "captives-guide--06-becoming-a-thrall",
-"src": "concept-art/captives-guide/06-becoming-a-thrall.jpg",
-"cap": "Captives: becoming a thrall",
+"id": "captives-guide--06-being-won-over",
+"src": "concept-art/captives-guide/06-being-won-over.jpg",
+"cap": "Captives: being won over",
 "w": 1920,
 "h": 1080
 },
@@ -799,6 +792,13 @@
 "id": "captives-guide--08-no-classroom",
 "src": "concept-art/captives-guide/08-no-classroom.jpg",
 "cap": "Captives: no classroom",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "captives-guide--09-sold-stamped",
+"src": "concept-art/captives-guide/09-sold-stamped.jpg",
+"cap": "Captives: sold stamped",
 "w": 1920,
 "h": 1080
 },
@@ -1493,13 +1493,6 @@
 "id": "opening--stays-4-no-bed-free",
 "src": "concept-art/opening/stays-4-no-bed-free.jpg",
 "cap": "Who stays: no bed free",
-"w": 1920,
-"h": 1080
-},
-{
-"id": "lootbox--warehouse-list",
-"src": "concept-art/lootbox/warehouse-list.jpg",
-"cap": "The chests waiting (now on Fortune)",
 "w": 1920,
 "h": 1080
 },

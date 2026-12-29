@@ -7409,3 +7409,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3717. **The Fortune menu is unlocked the first time the player receives a ticket or a lootbox** (2026-12-29, the designer; for v6). Verbatim: "pls add note: fortune menu is unlocked the first time you receive a ticket or a lotobox".
 
 3718. **Accepted: the early quest board, with the wide map in its corner and bare planks above it until the Contracts Office is built; the world map is landscape** (2026-12-29, the designer; E-0734, on point 3713's note on the map). Verbatim: "quest board is good now. yes i mean our world map is landscape now, not portrait".
+
+3719. **Accepted: the reveal with its black see-through cards kept and only the texts changed: every skill has its own row of stars** (2026-12-29, the designer; E-0734). Verbatim: "no the balck semit ransparent cardds is better, we want that. i just want to change the texts." / "yes good."
