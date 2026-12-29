@@ -37,9 +37,10 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **A thrall’s first archetype decides its disposition: what being locked up does to that person.** The player can still change it. Perfectly trained, Gagged defiant, Gagged obedient and Seasoned come only that way. *v5: Another table; all ten dispositions made by captivity, but Brainwashed, came only by the player.* (3813, 3817)
 - **New dispositions: Protector (speaks up for the other thralls, takes the blame), Snitch (tells on them), Oathbound, Repentant, Seasoned. Captured noble is now Still in charge: acts as if you were the thrall. Willing is out.** (2776, 2777, 3813)
 - **A setting chooses how common each sexual orientation is, in plain steps such as Default, More and Lots. The player never types a percentage.** The steps: None, Fewer, Default, More and Lots, for each orientation. *v5: Fixed.* (436, 3739) A change counts only for people who come later. (3847)
-- **The player can see who likes whom, on the unit’s page or in a popup of it: friends, rivals, lovers, family, and how each feels about the other. The model is RimWorld’s social list.** *v5: Nowhere in one place.* (3845)
+- **The player can see who likes whom, on the unit’s page or in a popup of it: friends, rivals, lovers, family, and how they feel about each other: one opinion, the same both ways (3863). The model is RimWorld’s social list.** *v5: Nowhere in one place.* (3845)
 - **A captive says one line when revealed.** *v5: Captives are silent.* (3847)
 - **A merc has one or two archetypes, and their order matters: the first one is the dominant one.** So A × B is another person than B × A, with another name. The first gives the voice and the lines *(Claude’s reading)*. *v5: The AI picks the one that leads the voice; the order means nothing.* (3793)
+- **An event makes two people friends, rivals or lovers only when they are at least halfway there; then they are it at once.** *v5: Any two.* (3863)
 
 ## Buildings and Prestige
 
@@ -78,6 +79,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **The Contracts Office gives out every request, those for captives too. None for captives comes before the Obedience Classroom stands.** *v5: Captive requests come from the Broker’s Hall.* (2437)
 - **Once the office has two requests, one is always for goods and one is always for a loan.** *v5: Each is random.* (3274)
 - **Only real quests have texts. A request shows only who asks and what.** *v5: Requests have a sentence too.* (2598)
+- **Every step of favour has a name: Acknowledged at 10, Trusted at 20, and so on** *(the names are not final)*. *v5: Only the number.* (3863)
 
 ## Quests and fights
 
@@ -96,6 +98,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **At most five unopened recruits, captives, relics or treasure chests are opened at once.** *v5: Ten.* (2356, 2956)
 - **A won treasure chest waits in Fortune until the player opens it, alone or with others.** *v5: Opens at once.* (2356, 2956) It needs no building; the Inventory needs the Warehouse. (3845)
 - **“Forget a skill” works only on somebody with three skills of 1½★ or more. Nature, Athletics and Survival can never be forgotten.** *v5: On anybody.* (3262, 3847)
+- **The relic “Prodigy fighter” gives +10% damage a star to those without a fighting skill, so a 5★ one makes them as good as a real fighter.** (2573, 3863)
 
 ## Starting a new game
 
