@@ -42,6 +42,11 @@ Every sheet gets one look, so the question must be complete before the bulk read
 
 - **Sound (point 3783).** `sounds.py`: one text call a person gives a word for each picture (16 people, `raw/sounds`). Its work word is the one E-0729 had given on 10 of the 14 cast; the demo plays E-0729's. The demo plays the real v6 files with the three ways (each blow, there and back, all the while).
 
+- **Accepted (point 3787).** The 16 read twice with the last wording (tags `-d`, `-db`; `agree.py 16`): body points 2.5% of the height apart (median), over a tenth on 3%; weapon ends over a tenth on 14% (was 17 to 22%); a held thing in one read only 10%; contact in one read only 11 of 43.
+- **The columns, final** (`columns.md` the rules an AI gets, `columns.py` the lists and checks; rules page `docs/design/sprite-columns.md`): three rounds on 32 people taken by chance (`raw/columns-trial1`, `-trial2`, `raw/columns`). Round 1 gave "work-b" as the thing struck, round 2 "work" as a sound on 8; round 3: all complete, 4 names of held things off the list.
+- **Loose things in front of the attack picture** (360 people by chance, code): 5 of 19 who shoot or throw, 38 of 183 with magic, 4 of 158 others. Haiku boxes them ("air"), so the game need not send a second one.
+- **`final.py`**, the whole read as one command, tried on 4: 14 pictures each. Answers in E-0737 `raw/raw2`, data in `raw/data2`.
+
 ## Next
 
-The designer's word on the 16 people; whether the new words steady the ends of bows, guns and whips; then the finished question goes over the 30 once more and to folder 1's session for the bulk read.
+The fill runs (systemd user unit `airaider-sprite-columns`, log `raw/columns.log`, `raw/STOP-columns` ends it); then `columns.py export`. The read is folder 1's: `SLOTS=8 python3 -u -B final.py bulk`.

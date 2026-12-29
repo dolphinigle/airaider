@@ -1,8 +1,10 @@
 """how well two reads of the same people agree: python3 -B agree.py  ('' and -b: the pose sentences only; -t and -tb: with the table's fields)"""
 from read import *; import sys
-U = [u for u in PILOT[::2] if all(os.path.exists(f'{RAW}/{u}-{k}{t}.json') for k in range(3) for t in ('-t', '-tb'))]; print(len(U), 'people')
+TAGS = (('-d', '-db'),) if '16' in sys.argv else (('', '-b'), ('-t', '-tb'))
+if '16' in sys.argv: from demo16 import ALL, load
+U = [u for u in (ALL if '16' in sys.argv else PILOT[::2]) if all(os.path.exists(f'{RAW}/{u}-{k}{t}.json') for k in range(3) for t in TAGS[-1])]; print(len(U), 'people')
 ends = lambda f, s: next((i for i in f['items'] if i['slot'] == s and i['ok']), None)
-for ta, tb in (('', '-b'), ('-t', '-tb')):
+for ta, tb in TAGS:
     pts = []; tip = []; one = [0, 0]; con = [0, 0]; cd = []; st = [0, 0]; sh = [0, 0]; hands = []
     for u in U:
         fr = load(u)[0]; A, B = build(u, ta, fr), build(u, tb, fr); H = A['height']['px_per_cm'] * A['height']['height_cm']; far = lambda p, q: float(np.hypot(*np.subtract(p, q))) / H
@@ -21,4 +23,4 @@ for ta, tb in (('', '-b'), ('-t', '-tb')):
             if a['stream'] or b['stream']: st[1] += 1; st[0] += not (a['stream'] and b['stream'])
     m = lambda v: f'n {len(v)}, median {np.median(v):.3f}, over a tenth {np.mean(np.array(v) > .1) * 100:.0f}%' if v else '-'
     T = [t[0] for t in tip]; print(f'== {ta or "sentences"}: body {m(pts)} | hands {m(hands)} | far end {m(T)} | item in one read only {one} | same shape {sh} | contact in one read only {con}, {m(cd)} | stream in one only {st}')
-    if ta == '-t': [print('   ', *t) for t in sorted(tip, reverse=True)[:16] if t[0] > .1]
+    if ta in ('-t', '-d'): [print('   ', *t) for t in sorted(tip, reverse=True)[:16] if t[0] > .1]

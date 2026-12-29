@@ -579,6 +579,7 @@ The four face lines are written with the poses, after the character table, from 
   - rest, work, leisure compact; no lying flat ("sleeping with one arm above one leg folded is doable", D-0568);
   - side-on facing right; feet named in every pose; raised hands at head height or below in narrow cells; carried items touch the body (E-0206);
   - solo: no second person, ghost or "the foe" (write "to the right"; E-0206);
+  - **what leaves the character in the attack is not drawn** (arrows, bolts, thrown things, spells): the game sends it; what else the drawing leaves out, and the columns the writer fills in: [sprite-columns.md](sprite-columns.md) (point 3787);
   - rest, angry and leisure are held, never alternated, and differ per unit, not everyone arms crossed (D-0566, D-0567);
   - work A and B: the same work and tool at the two ends of its motion, clearly moved (E-0213);
   - one small object at most in leisure and rest cells; the game places furniture. Work cells get the building's props: the in-game generator since D-1276 (the designer 2026-12-20, a hotfix: mid-job in the trade's building, its props at full size, e.g. an anvil or a water trough for smithing, a sand heap, a chopping stump or a large crate for athletics; each prop named in A and B, on the ground or held, inside the cell); the E-0564 table's `work` lines, "sitting on a table working", after the concept art (pt 1847);
