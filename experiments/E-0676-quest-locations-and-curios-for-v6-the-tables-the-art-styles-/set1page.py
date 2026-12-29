@@ -1,11 +1,12 @@
 """E-0676: the first set on the page. set1page.py webp  -> raw/round3/s/<id>.webp (only what is new); packs -> raw/round3/set1-<nn>.json, one an enemy: a JSON list, a place a line {q, n, c, p: [[kind, name, words, src] x 4]}; html() is the section, set1page.js its script (build6.py)"""
+from pic import PIC
 import base64, html, json, os, runpy, sys, set1, stage, yaml
 from PIL import Image
 from concurrent.futures import ProcessPoolExecutor
 H = os.path.dirname(os.path.abspath(__file__)); O = H + '/raw/round3/s'; EN = [(l['name'], l['enemy']) for l in json.load(open(H + '/locations.json'))]
 CO = {l['name']: l['concept'] for l in json.load(open(H + '/locations.json'))}
 def webp(i):
-    f, o = f'{H}/raw/pics/{i}.png', f'{O}/{i}.webp'
+    f, o = PIC(f'{H}/raw/pics/{i}.png'), f'{O}/{i}.webp'
     if os.path.exists(o) and os.path.getmtime(o) > os.path.getmtime(f): return 0
     im = Image.open(f).convert('RGBA'); im.thumbnail((1000, 1000)); b = stage.sky(*im.size).convert('RGBA') if '-r' in i else Image.new('RGBA', im.size, (214, 220, 218, 255)); b.alpha_composite(im); b.convert('RGB').save(o, quality=74); return 1
 def packs():

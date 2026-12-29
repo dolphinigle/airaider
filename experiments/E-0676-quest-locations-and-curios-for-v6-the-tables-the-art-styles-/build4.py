@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """E-0676: locations.json, classics.txt and concepts.py -> raw/round3/index.html (the style of guide/index.html)."""
+from pic import PIC
 import itertools, os, re, sys
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H); import concepts as C
 css = re.search(r'<style>(.*?)</style>', open(H + '/guide/index.html').read(), re.S)[1]
@@ -45,9 +46,9 @@ from stage import sky
 PD = H + '/raw/round3/pilot'; os.makedirs(PD, exist_ok=True)
 for i in '123':
     for z in 'ab': Image.open(f'{H}/raw/play/pilot-{i}-{z}.jpg').save(f'{PD}/scene-{i}{z}.webp', quality=88)
-    p = Image.open(f'{H}/raw/pics/caves-r{i}.png').convert('RGBA'); g = sky(*p.size).convert('RGBA'); g.alpha_composite(p); g.convert('RGB').save(f'{PD}/room-{i}.webp', quality=88)
+    p = Image.open(PIC(f'{H}/raw/pics/caves-r{i}.png')).convert('RGBA'); g = sky(*p.size).convert('RGBA'); g.alpha_composite(p); g.convert('RGB').save(f'{PD}/room-{i}.webp', quality=88)
 for n, f in (('man', 'caves-c1-1'), ('chest', 'caves-c1-2'), ('web', 'caves-w1-1')):
-    for z in 'ab': Image.open(f'{H}/raw/cuts/{f}{z}.png').save(f'{PD}/{n}-{z}.webp', quality=90)
+    for z in 'ab': Image.open(PIC(f'{H}/raw/cuts/{f}{z}.png')).save(f'{PD}/{n}-{z}.webp', quality=90)
 def pic(f, alt, cap=''): w, h = Image.open(f'{PD}/{f}.webp').size; return f'<figure><button class="pb" aria-label="Enlarge: {alt}"><img src="pilot/{f}.webp" width="{w}" height="{h}" alt="{alt}" loading="lazy"></button>' + (f'<figcaption>{cap}</figcaption>' if cap else '') + '</figure>'
 def pair(a, b, c=''): return f'<div class="pair {c}">{a}{b}</div>'
 _ = [('Man in a cocoon', 'Webbed entrance', 'A seamstress frees him with Tailoring, in her Work pose', 'He is free'), ('Webbed treasure chest', 'Cocoon hall', 'A smith chops it open with Melee, in his Attack pose', 'The chest is open'), ('Wall of web', 'Egg chamber', 'An orc hacks through with Melee, in his Attack pose', 'The way is open')]
@@ -58,9 +59,9 @@ css += '''
 figure{margin:0;min-width:0}figcaption{font-size:16px;color:var(--mute);margin-top:6px}.pb{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}.pb img{display:block;width:100%;height:auto;border-radius:6px}.pb:focus-visible{outline:3px solid var(--hot);outline-offset:3px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:10px 0 24px}.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:12px 0 26px}.cur{grid-template-columns:repeat(2,minmax(0,380px))}.cur .pb{background:#8d97a0;border-radius:6px;padding:14px}.cur .pb img{height:220px;object-fit:contain}h4{margin:18px 0 0;font-size:19px}@media(max-width:700px){.pair,.trio,.cur{grid-template-columns:1fr}}#demo,#demo2{display:block;width:100%;height:auto;border-radius:8px;background:#1b2022;margin-top:12px}.dm{position:static}#big{border:0;padding:0;background:#8d97a0;max-width:96vw;max-height:94vh}#big::backdrop{background:#000c}#big img{display:block;max-width:96vw;max-height:94vh;cursor:zoom-out}'''
 import demo2_data
 for i in '123':
-    p = Image.open(f'{H}/raw/pics/fest-r{i}.png').convert('RGBA'); g = sky(*p.size).convert('RGBA'); g.alpha_composite(p); g.convert('RGB').save(f'{PD}/fest-room-{i}.webp', quality=88)
+    p = Image.open(PIC(f'{H}/raw/pics/fest-r{i}.png')).convert('RGBA'); g = sky(*p.size).convert('RGBA'); g.alpha_composite(p); g.convert('RGB').save(f'{PD}/fest-room-{i}.webp', quality=88)
 for n, f in (('wrestler', 'fest-c1-1'), ('shaman', 'fest-c1-2'), ('stag', 'fest-w1-1')):
-    for z in 'ab': Image.open(f'{H}/raw/cuts/{f}{z}.png').save(f'{PD}/{n}-{z}.webp', quality=90)
+    for z in 'ab': Image.open(PIC(f'{H}/raw/cuts/{f}{z}.png')).save(f'{PD}/{n}-{z}.webp', quality=90)
 D2 = demo2_data.data(PD)
 v = '<h3>In motion, with sound</h3><p>Pick one. The mercs are real ones from the v6 sprite sheets, each with the skill they use here. The words are only samples: in the game the AI writes them.</p><canvas id="demo2" width="1600" height="900" role="img" aria-label="A merc talks to a curio, with speech, particles and voices"></canvas><div class="fil dm" role="group" aria-label="Play">' + ''.join(f'<button data-demo2="{k}" aria-pressed="false">{t}</button>' for k, t in (('pay', 'Negotiation with the wrestler'), ('lead', 'Leadership with the wrestler'), ('stop', 'Intimidation of the shaman'), ('stag', 'Animal Handling with the stag'))) + '<button id="demo2-mute" aria-pressed="false">Mute</button></div>'
 v += T(['When', 'What plays', 'Where'], plain([['<b>Talk</b>: Negotiation, Leadership, Animal Handling', 'The Talk pose, a speech bubble, the merc\'s own recorded voice, and soft golden waves', 'From the merc\'s mouth to the curio\'s face'], ['<b>Angry</b>: Intimidation', 'The Angry pose, a shout in the merc\'s own voice, jagged red waves and a small shake. The curio flinches and sweats', 'The same'], ['<b>Once it is done</b>', 'The person answers in a bubble with their own voice; an animal makes its own sound. Gold stars if won over, flying lights or petals if that fits the curio', 'The curio\'s face'], ['<b>All the time</b>', 'What the picture and its sentence show: the lights that the shaman calls, the glow in the stag', 'Points Haiku finds']]))

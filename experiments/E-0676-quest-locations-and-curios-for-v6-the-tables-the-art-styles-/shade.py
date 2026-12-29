@@ -1,8 +1,9 @@
 """E-0676: is a curio's shadow really there, just in front of what touches the ground? Measured, not looked at (Haiku cannot see faint shadows): the scene against the empty room, 4 to 12 pixels below the curio's foot. shade.py <curio id> .. ; the mercs' own shadow darkens the ground to about 0.65"""
+from pic import PIC
 import sys, numpy as np, stills as S
 from PIL import Image
 def room(id):
-    q, d = S.CUR[id]; r = next(r for r in d['rooms'] if r['name'] == S.CAST[id][0]); b = S.sky(S.W, S.H).convert('RGBA'); b.alpha_composite(Image.open(f"raw/pics/{r['picture']}.png").convert('RGBA').resize((S.W, S.H), Image.LANCZOS)); return np.asarray(b.convert('L')).astype(float)
+    q, d = S.CUR[id]; r = next(r for r in d['rooms'] if r['name'] == S.CAST[id][0]); b = S.sky(S.W, S.H).convert('RGBA'); b.alpha_composite(Image.open(PIC(f"raw/pics/{r['picture']}.png")).convert('RGBA').resize((S.W, S.H), Image.LANCZOS)); return np.asarray(b.convert('L')).astype(float)
 def go(id):
     bg = room(id); a, b, left, far, dy = S.layout(id); out = []
     for z, c in (('a', a), ('b', b)):

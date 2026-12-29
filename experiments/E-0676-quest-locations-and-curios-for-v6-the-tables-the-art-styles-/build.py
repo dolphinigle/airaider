@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """E-0676: stages, pictures and the page into raw/page/ (index.html + img/*.webp). build.py [stages]"""
+from pic import PIC
 import json, os, sys
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
@@ -35,10 +36,10 @@ if __name__ == '__main__':
     with ThreadPoolExecutor(3) as ex:
         [stage.cut(s) for v in SH.values() for s, _ in v]
         list(ex.map(st, [(p, n, s) for p, v in S.items() for n, s in enumerate(v)]))
-        J = [(f'raw/play/{f}', f[:-4], 1500, 84) for f in os.listdir('raw/play') if '-s' in f] + [(f'raw/pics/{s}.png', s, 1100, 86) for v in SH.values() for s, _ in v]
+        J = [(f'raw/play/{f}', f[:-4], 1500, 84) for f in os.listdir('raw/play') if '-s' in f] + [(PIC(f'raw/pics/{s}.png'), s, 1100, 86) for v in SH.values() for s, _ in v]
         J += [(CA + Q + f + '.jpg', os.path.basename(f), 1500, 80) for g in A for f, *_ in g[2]]
         list(ex.map(webp, J))
-    b = stage.sky(1600, 853).convert('RGBA'); r = Image.open('raw/pics/necropolis-r2.png').convert('RGBA').resize((1600, 853), Image.LANCZOS); b.alpha_composite(r); b.convert('RGB').save(O + 'necropolis-r2.webp', quality=84)
+    b = stage.sky(1600, 853).convert('RGBA'); r = Image.open(PIC('raw/pics/necropolis-r2.png')).convert('RGBA').resize((1600, 853), Image.LANCZOS); b.alpha_composite(r); b.convert('RGB').save(O + 'necropolis-r2.webp', quality=84)
     P = [dict(p, stages=[dict(a=f"{p['id']}-s{n}a", b=f"{p['id']}-s{n}b" if s[1] else '', t=s[5], c=s[6] + '.') for n, s in enumerate(S[p['id']])], sheets=SH[p['id']]) for p in PLACES]
     import table
     D = dict(places=P, lands=table.LANDS, enemies=table.ENEMIES, changes=table.CHANGES, ideas=table.IDEAS, art=[(t, d, [(os.path.basename(f), b, c) for f, b, c in g]) for t, d, g in A], prompts=open('prompts/necropolis-r2.txt').read() + '\n\n\n' + '- ' * 20 + '\n\n\n' + open('prompts/kilns-c4.txt').read(),

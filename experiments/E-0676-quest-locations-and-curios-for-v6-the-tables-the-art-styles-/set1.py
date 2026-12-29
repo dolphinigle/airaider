@@ -6,6 +6,7 @@ set1.py draw N [q017 ..]   draws what is not drawn yet, N at once; stops when th
 set1.py watch SECONDS  Haiku looks at what is drawn and not looked at yet; report: its remarks
 SET=2 before any of these: the rest (rest.json, by rest.py): SET=2 python3 set1.py draw 10
 set1.py mend N q017-w13 ..  draws faulty ones again (the old picture goes to raw/pics/first/)"""
+from pic import PIC
 import glob, json, os, re, runpy, subprocess, sys, threading, time, yaml
 from concurrent.futures import ThreadPoolExecutor
 PK = json.load(open('first.json')); FILE = {re.search(r'^location: (.*)$', open(f).read(3000), re.M)[1].strip('"\''): os.path.basename(f)[:-5] for f in glob.glob('final/*.yaml')}; LOC = {q: FILE[o['location']] for q, o in PK.items()}
@@ -29,7 +30,7 @@ def prompts():
     import artprompt as AP; J = []
     for q in PK: w = first(q) if SET == '1' else rest(q); o = AP.make(LOC[q], q, list(w.values())); assert set(o) == set(w), (q, set(o) ^ set(w)); J += list(w)
     json.dump(J, open(f'raw/set{SET}-ids.json', 'w')); print(len(J), 'prompts')
-J = lambda: json.load(open(f'raw/set{SET}-ids.json')); has = lambda i: os.path.exists(f'raw/pics/{i}.png')
+J = lambda: json.load(open(f'raw/set{SET}-ids.json')); has = lambda i: os.path.exists(PIC(f'raw/pics/{i}.png'))
 def draw(n, qs):
     todo = [i for i in J() if not has(i) and (not qs or i[:4] in qs or i in qs)]; bad = [0]; lock = threading.Lock(); t0 = time.time(); print(len(todo), 'to draw', flush=True)
     def go(i):
@@ -39,7 +40,7 @@ def draw(n, qs):
     with ThreadPoolExecutor(n) as ex: list(ex.map(go, todo))
     print('STOPPED: three in a row brought nothing (the limit?)' if bad[0] >= 3 else 'done', '| still missing', sum(not has(i) for i in J()))
 def watch(sec):
-    import pilotlook as PL, watch as W; PL.LOC |= LOC; P = 'raw/play/check/state.json'; S = json.load(open(P)) if os.path.exists(P) else {}; end = time.time() + sec; mt = lambda i: os.path.getmtime(f'raw/pics/{i}.png')
+    import pilotlook as PL, watch as W; PL.LOC |= LOC; P = 'raw/play/check/state.json'; S = json.load(open(P)) if os.path.exists(P) else {}; end = time.time() + sec; mt = lambda i: os.path.getmtime(PIC(f'raw/pics/{i}.png'))
     def go(i):
         if time.time() > end: return
         try: v, f = W.look(i, PL.rows(i)), W.FL.go(i) if '-r' in i else ''
@@ -52,7 +53,7 @@ def watch(sec):
     json.dump(S, open(P, 'w')); print(len(T), 'were waiting,', len(S), 'looked at of', sum(map(has, J())), 'drawn')
 def clear(i):   # a curio sheet must be mostly transparent; a painted background looks fine to Haiku
     from PIL import Image
-    im = Image.open(f'raw/pics/{i}.png')
+    im = Image.open(PIC(f'raw/pics/{i}.png'))
     if '-r' in i: return True
     if im.mode != 'RGBA': return False
     h = im.getchannel('A').reduce(4).histogram(); return h[0] / sum(h) > .1
@@ -60,8 +61,9 @@ def mend(n, I):   # the old picture to raw/pics/first/, its prompt built anew, d
     import artprompt as AP; os.makedirs('raw/pics/first', exist_ok=True)
     for i in I:
         k = 1
-        while os.path.exists(f'raw/pics/first/{i}-{k}.png'): k += 1
-        if has(i): os.rename(f'raw/pics/{i}.png', f'raw/pics/first/{i}-{k}.png')
+        while os.path.exists(PIC(f'raw/pics/first/{i}-{k}.png')): k += 1
+        for e in ('png', 'webp'):   # both: the finished set is WebP, a newer drawing PNG
+            if os.path.exists(f'raw/pics/{i}.{e}'): os.rename(f'raw/pics/{i}.{e}', f'raw/pics/first/{i}-{k}.{e}')
         AP.make(LOC[i[:4]], i[:4], [set1_name(i)])
     draw(n, I); print('no clear background:', [i for i in I if has(i) and not clear(i)])
 set1_name = lambda i: ids(i[:4])[i]

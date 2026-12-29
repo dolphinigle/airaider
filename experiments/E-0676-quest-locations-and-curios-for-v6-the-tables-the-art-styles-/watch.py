@@ -1,4 +1,5 @@
 """E-0676: the checks of a drawing run, for what is drawn and not checked yet: look (beside its row), floor (rooms), then a list of what Haiku calls wrong. watch.py [seconds, default 90] ; raw/play/check/state.json keeps what is done; watch.py report"""
+from pic import PIC
 import json, os, re, sys, time, glob, first as X, check_pics as K, floor as FL, stage
 from look import ask
 from concurrent.futures import ThreadPoolExecutor
@@ -22,7 +23,7 @@ E something is cut off by the edge of the sheet, or there are readable letters
 F it stands on a drawn piece of ground, paving or a plinth that is not described
 Think shortly, look at each picture once more before you call a fault. Last line: OK, or FAULT, the letter and what, in one sentence."""
 def look(s, d):
-    f = f'raw/play/check/{s}.jpg'; im = K.Image.open(f'raw/pics/{s}.png').convert('RGBA')
+    f = f'raw/play/check/{s}.jpg'; im = K.Image.open(PIC(f'raw/pics/{s}.png')).convert('RGBA')
     if '-r' in s: r = next(r for r in d['rooms'] if r['picture'] == s); b = stage.sky(*im.size).convert('RGBA'); b.alpha_composite(im); b.convert('RGB').save(f, quality=88); q = ROOM.format(**r)
     else:
         Q = [q for q in d['curios'] if X.sheet_of(q['picture']) == s]; K.wide(s) if '-w' in s else stage.cut(s); K.grey(im).save(f, quality=90)
@@ -34,13 +35,13 @@ def go(s):
     if time.time() > END: return
     try: _, d, T = X.rows(s[:4]); e = dict(rooms=[x for x in d['rooms'] if x.get('picture')], curios=[q for q in d['curios'] if q.get('picture')]); v = look(s, e); f = FL.go(s) if '-r' in s else ''
     except Exception as x: v, f = f'ERROR {x!r}', ''
-    return s, dict(look=v, floor=f, when=os.path.getmtime(f'raw/pics/{s}.png'))
+    return s, dict(look=v, floor=f, when=os.path.getmtime(PIC(f'raw/pics/{s}.png')))
 if __name__ == '__main__':
     if sys.argv[1:] == ['report']:
         R = {s: v for s, v in S.items() if v['look'] != 'OK' or 'FAIL' in v['floor']}; print(len(S), 'looked at,', len(R), 'with a remark')
         for s in sorted(R): print(s, R[s]['look'][:330], '| FLOOR ' + R[s]['floor'][:120] if 'FAIL' in R[s]['floor'] else '')
         sys.exit()
-    END = time.time() + float((sys.argv[1:] or [90])[0]); J = [s for s in sorted(os.path.basename(f)[:-4] for f in glob.glob('raw/pics/q*-*.png')) if s not in S or S[s]['when'] < os.path.getmtime(f'raw/pics/{s}.png')]; J = [s for s in J if time.time() - os.path.getmtime(f'raw/pics/{s}.png') > 5]
+    END = time.time() + float((sys.argv[1:] or [90])[0]); J = [s for s in sorted(os.path.basename(f)[:-4] for f in glob.glob('raw/pics/q*-*.png')) if s not in S or S[s]['when'] < os.path.getmtime(PIC(f'raw/pics/{s}.png'))]; J = [s for s in J if time.time() - os.path.getmtime(PIC(f'raw/pics/{s}.png')) > 5]
     with ThreadPoolExecutor(10) as ex:
         for r in ex.map(go, J):
             if r: S[r[0]] = r[1]
