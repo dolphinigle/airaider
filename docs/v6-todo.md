@@ -38,13 +38,13 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B18 | **Voices for the new personalities:** 13 of mercs, 3 of thralls, and the missing gender of three older ones | about 35 sets | to do ([archetypes.md](design/archetypes.md)) |
+| B18 | **Voices for the new personalities:** 13 of mercs, 3 of thralls, the missing gender of three older ones, and the berserker | 36 sets | the lines are written; waits for the designer: which voice model (a trial is proposed), then recording ([E-0745](../experiments/E-0745-voices-for-the-13-new-personalities-3-new-dispositions-and-3/README.md)) |
 
 ### Data
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B30 | **The 13 new personalities and 3 dispositions in the rules:** the traits that deal them, a temperament for their art | 16 | to do ([archetypes.md](design/archetypes.md), "For v6 they also need") |
+| B30 | **The 13 new personalities and 3 dispositions in the rules:** the traits that deal them, a temperament for their art | 16 | proposed, waits for the designer: https://claude.ai/artifact/Vkqgr1d93cpp2iF79Cz24X ([E-0746](../experiments/E-0746-which-traits-lead-to-the-13-new-personalities-and-the-dispos/README.md)) |
 | B32 | **Effect marks on the unit pictures:** where effects, trails and shots start | 6,212 merc and thrall sheets, 4,608 enemies, 72 envoys | *in work*: mercs and thralls (E-0738, folder 1's E-0737); then the enemies, then the envoys; [effect-points.md](design/effect-points.md) |
 | B33 | **Effect marks on the places:** the table says which, one look says where | 4,320 quest rooms, 438 fort rooms and front pieces, 85 in other seasons, 6 foyers of the reveal, title and world map, the last of the 14 lands | to do, after B32; the question is ready (E-0741 `places.py`) |
 | B34 | **The curios' effects by the table:** what moves before and after, what each skill sets off; clears the false "breath" and "glint" marks | 4,680 | to do (marked already, E-0676) |
