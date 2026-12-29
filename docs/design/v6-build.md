@@ -2,12 +2,13 @@
 
 **How the code of v6 is put together, and in what order it is built.** From scratch, in another engine than v5 (the designer, D-1103 point 3842). What the game does stands in [v6-rules.md](v6-rules.md) and the design pages; how it looks in [concept-art.md](concept-art.md); what is left in [v6-todo.md](../v6-todo.md).
 
-**Status: approved by the designer (2026-12-30, 3848)**, but for the order of section 12, which waits for a yes (E-0750). The structure is Claude's; the rulings under it are the designer's:
+**Status: approved by the designer** (2026-12-30, 3848; the order of section 12: 3849, E-0750). The structure is Claude's; the rulings under it are the designer's:
 
 - **From scratch, no code of v5 is carried over** (3842). v5 stands still since 2026-12-29 (3844, tag `v5-final`) and shows what a rule does; its formulas are followed, never its way of working them out.
 - **v5's key problem was lag** (3842). When two ways are open, the one that can't lag wins.
 - **No vertical slice** (3842): the whole game is built, system by system.
 - **No lag comes from a solid structure** (3848), not from repairs afterwards.
+- **Foundations first; clean code, reuse and easy maintenance decide** (3849), not when something can be played. Which modules and classes there are: **[v6-foundations.md](v6-foundations.md).**
 - **The AI is in on release day** (3842), so its server is built beside the game, not after it.
 
 It fills in [D-1230](../decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) (what runs where) and [D-1268](../decisions/D-1268-v6-has-no-perceptible-lag-a-responsiveness-budget-and-the-en.md) (nothing lags).
@@ -35,7 +36,7 @@ On the weakest computer we promise, in **the full fort** (below):
 
 ### The full fort
 
-A save made by a script, as big as the rules allow: every building at its last tier, all tiles bought, every place for mercs and thralls taken, all relations between them, ten years of weeks in the chronicle. **It exists before the first screen does.** A script plays on it with every change: drag a unit over all rooms, buy a tile, pack a battle item, open every screen, end a week. **A change that breaks a limit does not go in.**
+A save made by a script, as big as the rules allow: every building at its last tier, all tiles bought, every place for mercs and thralls taken, all relations between them, ten years of weeks in the chronicle. **It grows with each system and exists before that system's screens do.** A script plays on it with every change: drag a unit over all rooms, buy a tile, pack a battle item, open every screen, end a week. **A change that breaks a limit does not go in.**
 
 A middling fort is no proof. v5 was fast for its first weeks too.
 
@@ -44,23 +45,14 @@ A middling fort is no proof. v5 was fast for its first weeks too.
 | Part | What it does | What it may know |
 |---|---|---|
 | `packages/simulation` | The rules: state, commands, the week, the fight. Plain C# | Nothing but the content it is given. No Godot, no clock, no files, no network |
-| `packages/session` | One open game: puts commands in order, saves, prepares the next week, hands requests to the AI | The simulation |
+| `packages/session` | One open game: puts commands in order, saves, works out slow answers beside the game, hands requests to the AI | The simulation |
 | `apps/game` | What the player sees and hears. Godot 4 .NET | Session and views. Never changes the state itself |
 | `apps/cli` | The same game as text, for tests and for an AI to play | The same as the game |
 | `content` | Every table of the game, as data (section 6) | |
 | `tools` | Turn tables and pictures into game files, and check them | |
 | `services/ai`, `packages/contracts`, `packages/generation` | The AI server, the form of every request, our recipes for pictures and texts | Never the state of a game, only what a request brings |
 
-**No knots.** In v5, 54 of the 135 files of the rules depend on each other in one ring: none of them can be understood, changed or made faster alone. In v6 the systems stand in one order, and each may only ask those before it:
-
-1. content, numbers, dice
-2. units, goods, items, relics
-3. buildings, jobs, needs, lessons, captives
-4. fights, quests, loot
-5. Prestige, Market, contracts, factions, relations, events
-6. the week, which calls them all in turn; goals, epithets, chronicle, newspaper, which only read what happened
-
-A system that needs something from a later one does not call it: it writes down what happened, and the later one reads it. **A ring does not build.** Before a system is written, its border comes first: what it owns, what it can be asked, what it reports. **After every step of section 12 a fresh reader looks at the whole structure,** before the next step starts.
+**No knots.** In v5, 54 of the 135 files of the rules depend on each other in one ring: none of them can be understood, changed or made faster alone. In v6 every system is a module of its own, the modules stand in one order, and each may only use those below it. **A ring does not build.** The modules, their order and what each owns: [v6-foundations.md](v6-foundations.md) section 3. **After every step of section 12 a fresh reader looks at the whole structure,** before the next step starts.
 
 **The build enforces this,** not a text: the simulation is a project without a reference to Godot, so a wrong use does not compile.
 
@@ -68,12 +60,11 @@ A system that needs something from a later one does not call it: it writes down 
 
 ## 3. The state
 
-**The state is never changed in place. A command makes a new state that shares everything it did not touch.** One choice, and five of v5's troubles are gone:
+**The state is never changed in place. A command makes a new state that shares everything it did not touch.** One choice, and four of v5's troubles are gone:
 
 - **No copies.** Trying something out costs only what it changes.
 - **Work in the background is safe.** It holds the state it began with; nobody can change it under its hands.
 - **What changed is seen at once.** A part that is still the same object has not changed, so its numbers and its piece of the screen stay.
-- **Taking back is free:** until End Week the player can take back a dismissal, a sale, a delivery.
 - **Saving never stops the game.** It writes the state it was given while play goes on.
 
 Inside one fight or one week's sums the code may change its own working copies freely, as long as nobody outside sees them. That keeps the heavy loops fast.
@@ -146,26 +137,26 @@ As written: [particles.md](particles.md) section 7 (one player for all effects),
 
 ## 8. The systems
 
-Each owns its part of the state, its tables, its commands, its views and its tests. The pages are in this folder; v5's folders in `v5/src/engine/`.
+Where each system's rules stand, and in which step it is built. The modules they become: [v6-foundations.md](v6-foundations.md) section 3. The pages are in this folder; v5's folders in `v5/src/engine/`.
 
 | System | Pages | In v5 | Step |
 |---|---|---|---|
-| Week, calendar, End Week | loop, base | `week`, `calendar.ts` | 2 |
-| Buildings, tiles, goods, needs, Morale and Terror | base, goods, place-rooms | `base`, `stock.ts` | 2 |
-| Quests: board, squad, chance, the walk, checks | quests, places | `quest` | 3 |
-| Fights | combat, enemy-types, damage-types, particles | `fight` | 3 |
-| Loot, Fortune, items | loot, currency | `loot`, `inventory`, `roster/tickets.ts` | 3, 4 |
-| Units: mercs and thralls, one kind | mercs, archetypes, backgrounds, body-types | `roster`, `names` | 2, 4 |
+| Week, calendar, End Week | loop, base | `week`, `calendar.ts` | 3 to 6 |
+| Buildings, tiles, goods, needs, Morale and Terror | base, goods, place-rooms | `base`, `stock.ts` | 3 |
+| Quests: board, squad, chance, the walk, checks | quests, places | `quest` | 5 |
+| Fights | combat, enemy-types, damage-types, particles | `fight` | 5 |
+| Loot, Fortune, items | loot, currency | `loot`, `inventory`, `roster/tickets.ts` | 3, 5 |
+| Units: mercs and thralls, one kind | mercs, archetypes, backgrounds, body-types | `roster`, `names` | 3 |
 | Captives | captives | `roster/captives.ts`, `contracts/broker.ts` | 4 |
 | Lessons | training | `base/training.ts` | 4 |
-| Relics | relics | `roster/relics.ts` | 4 |
+| Relics | relics | `roster/relics.ts` | 3 |
 | Relations | v6-rules, v5's code | `relations`, `chronicle` | 4 |
-| Epithets, achievements | epithets | `names/epithets.ts` | 4 |
-| Prestige, the ten own bonuses, the Journal | prestige | `base/ladder.ts`, `base/tree.ts` | 5 |
-| Contracts, Market | requests, base | `contracts`, `base/stall.ts` | 5 |
-| Factions, world map | world-map | `factions`, `world` | 5 |
-| Events, raids, newspaper | events | `events`, `week/notes.ts` | 5 |
-| New company, difficulty, goals | new-company, goals | `difficulty.ts` | 6 |
+| Epithets, achievements | epithets | `names/epithets.ts` | 6 |
+| Prestige, the ten own bonuses, the Journal | prestige | `base/ladder.ts`, `base/tree.ts` | 6 |
+| Contracts, Market | requests, base | `contracts`, `base/stall.ts` | 6 |
+| Factions, world map | world-map | `factions`, `world` | 6 |
+| Events, raids, newspaper | events | `events`, `week/notes.ts` | 6 |
+| New company, difficulty, goals | new-company, goals | `difficulty.ts` | 7 |
 | Decorations | decorations | none | 7 |
 | AI requests, credit, drawing | ai-credit, live-pictures, prompts, preload | `text/ai.ts`, `v5/src/ai` | beside |
 
@@ -203,39 +194,40 @@ Each owns its part of the state, its tables, its commands, its views and its tes
 | **The full fort** | no limit of section 1 is broken | every change |
 | **Content** | section 6 | every change |
 | **Look** | screens beside their accepted pictures (cheap vision model) | when a screen changes |
-| **Play** | the designer | after each step of section 12 |
+| **Play** | Claude, in the text game and on the screens | after each step from 3 on |
+| | the designer | after step 6 |
 
 A rule that matters is a check. Texts are forgotten, by people and by AIs.
 
 ## 12. The order
 
-Each step ends in something the designer can play.
+**By what builds on what** (the designer, 3849). Nothing is moved forward so that it can be played sooner. Claude plays after each step from 3 on; the designer plays from the end of step 6.
 
 | | Step | What is in it | Done when |
 |---|---|---|---|
-| 1 | **The base** | The parts, state, content, saving, the text game, the loader, the pieces of the screens, the full fort and its lag test | The full fort stands on the screen; dragging people about is instant; quit, load, go on |
-| 2 | **A week at home** | Buildings, tiles, jobs, goods, toggles, needs, Morale, End Week, the report | Weeks can be played at home |
-| 3 | **Quests** | The board, the squad, the chance, the walk, checks, fights, effects, coming home, loot | A squad goes out and brings something back |
-| 4 | **People** | Recruits, Fortune, relics, items, training, thralls and captives, relations, epithets | A company grows and changes |
-| 5 | **The world** | Prestige, the Market, contracts, factions, the map, events, the paper, raids | All of v5, with v6's rules |
-| 6 | **Beginning and goals** | Title, new company, goals, achievements, Journal, options | A stranger can start alone |
-| 7 | **Finishing** | The balance pass, weather and seasons, decorations, polish, all content in | Testers play |
+| 1 | **The foundations** *(done, 2026-12-30)* | The design of the modules, classes and shared languages: [v6-foundations.md](v6-foundations.md), proved by a sketch | What a fresh architect found is mended and tested |
+| 2 | **The core** | `Core`, the content check, the session, saving, the text game, the picture loader, the pieces of the screens, the forbidden names, the lag test | A made-up small module runs through all of it, from content to screen to save |
+| 3 | **The fort and its people** | Calendar, Stock, Units, Fort, Work, Items, Relics, Needs; their screens; the full fort | Weeks run at home; the full fort has no lag |
+| 4 | **Life in it** | Training, Captives, Relations | The same, with these |
+| 5 | **Quests** | Fight, Finds, Quests; the walk, fights with their effects, Fortune | A squad goes out and brings something back |
+| 6 | **The world** | Factions, Trade, Epithets, Prestige, Events, Records; the map, the paper, raids | All of v5, with v6's rules. **The designer plays** |
+| 7 | **Beginning and finishing** | Title, new company, goals' screens, Journal, options; balance, weather, decorations, polish, all content in | Testers play |
 
 **Beside it:**
 
-- **The AI server,** from step 2 on, by a session of its own; it joins the game in steps 3 to 5, credit and drawing in step 6.
-- **Steam:** account and papers early, since they take weeks and the credit can't be tested without them. The page, the pictures and the trailer from step 5 on.
+- **The AI server,** from step 3 on, by a session of its own; it joins the game in steps 5 and 6, credit and drawing in step 7.
+- **Steam:** account and papers early, since they take weeks and the credit can't be tested without them. The page, the pictures and the trailer from step 6 on.
 
-**How the sessions share the work:** step 1 is one session's. After it, a session takes a whole system: its rules, its text version, its screens, its tests. Nobody changes another's system; they ask for a new call. A system is finished when the checks of section 11 pass, not before.
+**How the sessions share the work:** steps 1 and 2 are one session's. After them, a session takes a whole module: its rules, its text version, its screens, its tests. Nobody changes another's system; they ask for a new call. A system is finished when the checks of section 11 pass, not before.
 
 ## 13. What could go wrong
 
 | Danger | How we find out early |
 |---|---|
-| The new screens lag after all | The full fort, in step 1 |
-| Opening pictures makes the game stutter | The loader is measured in step 1 with a real quest and a real fort |
+| The new screens lag after all | The lag test, from step 2; the full fort in step 3 |
+| Opening pictures makes the game stutter | The loader is measured in step 2 with the real pictures of a quest and a fort |
 | The game gets too big to download | Its size is counted with every build |
-| Godot's screens can't look like the accepted pictures | The hardest one is built first in step 1: the fort with its paper sheets |
+| Godot's screens can't look like the accepted pictures | The hardest one is tried first, in step 2: the fort with its paper sheets |
 | Sessions build the same thing twice, or against each other | One owner a system; the borders are enforced by the build |
 | Old and new rules get mixed up | v6-rules.md wins; each of its lines has a test that names it |
-| The AI server isn't ready for the release | It begins in step 2; the game is whole without it, for testing |
+| The AI server isn't ready for the release | It begins in step 3; the game is whole without it, for testing |
