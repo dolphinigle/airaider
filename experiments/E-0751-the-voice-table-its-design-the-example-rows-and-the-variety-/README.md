@@ -52,6 +52,8 @@ Google's library of 2,150 ready voices (`library.py`) shows the words Google use
 
 **Quips that fit any text** (point 3864): the ten more voices are "very good"; the nervous and thankful lines were too specific. `awakening_quips.py` (the script counted again: one clip in front of 18 different lines, median); the rule is in voices.md section 6. `quips.py`: Thankful, Flustered, Worried, Scared, Sad, Surprised on eight voices already made, 64 of 64 clips, $0.0075, 0.2 to 2.4 s; tab "Quips". Shortest: the crybaby's "But..." (0.2 s). `table.txt`: the three example personalities written again the same way (73 rows).
 
+**Four full sets** (point 3867): `full.txt` (paper tiger him, smug tease her, thrall Fearful her) and the Cheerful survivor, him, from `table.txt`; `full.py voices | send | get`; 200 of 200 clips, $0.030 and one new voice ($0.015), a tab each, first on the page. Long ones: the survivor's sigh (4.5 s), the tease's laugh (3.9 s). Waits for the designer's ear.
+
 ## Next
 
 The designer looks over the voices -> copied into archetypes.md (`python3 voices.py write`); hear a few; then the texts.

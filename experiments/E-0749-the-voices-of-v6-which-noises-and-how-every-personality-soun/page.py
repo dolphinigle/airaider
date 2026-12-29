@@ -62,6 +62,12 @@ if all((demo.O/'clips'/f'{k}.wav').exists() for k in quips.J):
     for k, f in K.items(): a, r = check.pcm(f); C[k] = (*check.trim(a, r), r)
     top = max(C[k][1] for k in K); (O/'quips.json').write_text(json.dumps({k: mp3(k) for k in K}))
     new.insert(0, dict(id='quips', name='Quips', lead='The nervous, shy, scared, sad and thankful quips, written again so that they fit in front of any text: no meal, no reason, nobody named. Eight voices you know. First takes, nothing picked.', cols=[], n=4, rows=quips.rows(secs)))
+import full
+if all((demo.O/'clips'/f'{k}.wav').exists() for k in full.J):
+    for n, (i, t) in enumerate(full.tabs(secs, noises)):
+        K = {k: demo.O/'clips'/f'{k}.wav' for k in full.J if k.startswith(i+'_')}
+        for k, f in K.items(): a, r = check.pcm(f); C[k] = (*check.trim(a, r), r)
+        top = max(C[k][1] for k in K); (O/f'{i}.json').write_text(json.dumps({k: mp3(k) for k in K})); new.insert(n, t | dict(rows=[r | dict(c=[c | dict(s=secs(c['id'])) for c in r['c']]) for r in t['rows']]))
 h = old[:m.start(1)]+json.dumps(new+D, ensure_ascii=False).replace('</', '<\\/')+old[m.end(1):]
 h = h.replace('<title>Voices by direction</title>', '<title>The voices of v6</title>').replace('<h1>Voices by direction</h1><p>Under each button is the exact direction the clip was given. First takes, nothing picked.</p>', '<h1>The voices of v6</h1><p>What they say and when, how each of them sounds, and the test clips so far.</p>')
 h = h.replace('</style>', '''table{border-collapse:collapse;width:100%}th{text-align:left;font-weight:500;color:var(--dim);font-size:15px}td,th{padding:9px 16px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}td>b{font-size:18px}td small{display:block;color:var(--dim);font-size:15px}.new{font-weight:700;font-size:14px;color:var(--hot);margin-left:7px}td q{display:block;font-weight:700;quotes:none}td q small{font-weight:400;display:inline;margin-left:6px}
