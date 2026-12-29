@@ -1,0 +1,153 @@
+{
+ "ids": [
+  "e1208-3",
+  "e1209-3",
+  "e1210-4",
+  "e1211-3",
+  "e1212-3",
+  "e1213-3",
+  "e1214-3",
+  "e1215-4",
+  "e1216-3",
+  "e1217-3",
+  "e1218-4",
+  "e1219-4",
+  "e1220-4",
+  "e1221-4",
+  "e1222-3",
+  "e1223-3",
+  "e1224-4",
+  "e1225-3",
+  "e1226-4",
+  "e1227-3",
+  "e1228-3",
+  "e1229-3",
+  "e1230-4",
+  "e1231-4",
+  "e1232-4",
+  "e1233-3",
+  "e1234-4",
+  "e1235-3",
+  "e1236-4",
+  "e1237-4",
+  "e1238-4",
+  "e1239-3",
+  "e1240-3",
+  "e1241-3",
+  "e1242-3",
+  "e1243-4",
+  "e1244-4",
+  "e1245-3",
+  "e1246-4",
+  "e1247-3",
+  "e1248-3",
+  "e1249-4",
+  "e1250-4",
+  "e1251-3",
+  "e1252-4",
+  "e1253-3",
+  "e1254-4",
+  "e1255-3",
+  "e1256-3",
+  "e1257-4",
+  "e1258-3",
+  "e1259-3",
+  "e1260-3",
+  "e1261-3",
+  "e1262-4",
+  "e1263-3",
+  "e1264-3",
+  "e1265-4",
+  "e1266-4",
+  "e1267-4",
+  "e1268-4",
+  "e1269-3",
+  "e1270-4",
+  "e1271-3",
+  "e1272-4",
+  "e1273-3",
+  "e1274-4",
+  "e1275-4",
+  "e1276-3",
+  "e1277-4",
+  "e1278-4",
+  "e1279-4",
+  "e1280-4",
+  "e1281-4",
+  "e1282-4",
+  "e1283-3",
+  "e1284-4",
+  "e1285-3",
+  "e1286-3",
+  "e1287-3",
+  "e1288-3",
+  "e1289-4",
+  "e1290-3",
+  "e1291-3",
+  "e1292-3",
+  "e1293-3",
+  "e1294-3",
+  "e1295-4",
+  "e1296-4",
+  "e1297-3",
+  "e1298-3",
+  "e1299-3",
+  "e1300-3",
+  "e1301-4",
+  "e1302-3",
+  "e1303-3",
+  "e1304-4",
+  "e1305-4",
+  "e1306-3",
+  "e1307-3"
+ ],
+ "faults": [
+  {
+   "id": "e1212-3",
+   "fault": "The spirit queen, who asks him to dance and whom the story turns on, is missing from people, though the view says both are in profile.",
+   "set": {
+    "people": [
+     [
+      "Aerendil, the proud merc",
+      "elf",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "the queen of the spirits, holding out her hand to him",
+      "spirit",
+      "woman",
+      "slender",
+      "pale, glowing and translucent, long flowing silver hair, an ancient crown"
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e1249-4",
+   "fault": "The village came to our fight night as guests and drank from our cellar, so the ring is at our fort, not on the village green.",
+   "set": {
+    "place": "an open-air fight ring in the fort yard"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1275-4",
+   "fault": "Seen from behind, the fleeing cult would be running towards the mercs and the dead horror instead of away from them.",
+   "set": {
+    "view": "wide, the cult fleeing towards us, the mercs on the dead horror behind them"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1307-3",
+   "fault": "The place still has the old name Port; the story calls it the Dock, and the old wreck he rebuilds is not named in the place.",
+   "set": {
+    "place": "a beach near the Dock, with an old wreck being rebuilt"
+   },
+   "serious": 2
+  }
+ ]
+}

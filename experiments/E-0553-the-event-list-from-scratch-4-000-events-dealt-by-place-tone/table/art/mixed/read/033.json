@@ -1,0 +1,213 @@
+{
+ "ids": [
+  "e3315-4",
+  "e3316-3",
+  "e3317-4",
+  "e3318-4",
+  "e3319-4",
+  "e3320-4",
+  "e3321-4",
+  "e3322-3",
+  "e3323-4",
+  "e3324-4",
+  "e3325-4",
+  "e3326-4",
+  "e3327-4",
+  "e3328-4",
+  "e3329-3",
+  "e3330-4",
+  "e3331-3",
+  "e3332-4",
+  "e3333-3",
+  "e3334-4",
+  "e3335-3",
+  "e3336-3",
+  "e3337-3",
+  "e3338-3",
+  "e3339-3",
+  "e3340-4",
+  "e3341-3",
+  "e3342-3",
+  "e3343-3",
+  "e3344-4",
+  "e3345-4",
+  "e3346-4",
+  "e3347-3",
+  "e3348-3",
+  "e3349-3",
+  "e3350-4",
+  "e3351-4",
+  "e3352-3",
+  "e3353-4",
+  "e3354-3",
+  "e3355-4",
+  "e3356-4",
+  "e3357-3",
+  "e3358-3",
+  "e3359-3",
+  "e3360-3",
+  "e3361-3",
+  "e3362-3",
+  "e3363-4",
+  "e3364-4",
+  "e3365-4",
+  "e3366-3",
+  "e3367-3",
+  "e3368-4",
+  "e3369-3",
+  "e3370-3",
+  "e3371-3",
+  "e3372-3",
+  "e3373-4",
+  "e3374-4",
+  "e3375-3",
+  "e3377-3",
+  "e3378-3",
+  "e3379-4",
+  "e3380-4",
+  "e3381-4",
+  "e3382-3",
+  "e3383-4",
+  "e3384-3",
+  "e3385-3",
+  "e3386-3",
+  "e3387-4",
+  "e3388-4",
+  "e3389-4",
+  "e3390-4",
+  "e3391-3",
+  "e3392-4",
+  "e3393-3",
+  "e3394-3",
+  "e3395-3",
+  "e3396-3",
+  "e3397-3",
+  "e3398-4",
+  "e3399-4",
+  "e3400-3",
+  "e3401-3",
+  "e3402-4",
+  "e3403-3",
+  "e3404-3",
+  "e3405-3",
+  "e3406-3",
+  "e3407-3",
+  "e3408-4",
+  "e3409-3",
+  "e3410-4",
+  "e3411-3",
+  "e3412-4",
+  "e3413-4",
+  "e3414-4",
+  "e3415-3"
+ ],
+ "faults": [
+  {
+   "id": "e3320-4",
+   "fault": "The guards with whips, whose arrival stops the revolt, are missing from people.",
+   "set": {
+    "people": [
+     [
+      "a thrall",
+      "northerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "a thrall",
+      "elf",
+      "man",
+      "slender",
+      ""
+     ],
+     [
+      "the guard with a whip",
+      "westerner",
+      "man",
+      "bara",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e3356-4",
+   "fault": "The angry priest whom Eirlys calms is missing from people, so her part of the story cannot be seen.",
+   "set": {
+    "people": [
+     [
+      "Eirlys, the former priest",
+      "catfolk",
+      "woman",
+      "curvy",
+      "snow leopard, long pale grey hair"
+     ],
+     [
+      "Borzag, the former farmer leading the cows out",
+      "orc",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "the angry village priest",
+      "northerner",
+      "man",
+      "chubby",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e3367-3",
+   "fault": "The butcher, who brings the two mercs along to get his money, is missing from people, and nobody is behind. The customer is still seen from the back through the view.",
+   "set": {
+    "people": [
+     [
+      "Varkesh, the former prize fighter",
+      "dragonkin",
+      "man",
+      "bara",
+      "crocodile, burnt orange scales, a cream belly, a thick tail with dark brown bands"
+     ],
+     [
+      "Mogra, the orc merc",
+      "orc",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the butcher asking for his money",
+      "westerner",
+      "man",
+      "chubby",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e3389-4",
+   "fault": "The visitor is still leaving while the merc is already at the holes, but the story says they were noticed only after he had left.",
+   "set": {
+    "people": [
+     [
+      "the merc discovering the empty holes",
+      "dragonkin",
+      "woman",
+      "curvy",
+      "short teal hair, silver dragon horns and a heavy teal dragon tail, scaled, with silver spikes down the top"
+     ]
+    ],
+    "mood": "dismayed"
+   },
+   "serious": 3
+  }
+ ]
+}

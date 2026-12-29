@@ -1,0 +1,189 @@
+{
+ "ids": [
+  "e1709-4",
+  "e1710-4",
+  "e1711-4",
+  "e1712-4",
+  "e1713-3",
+  "e1714-3",
+  "e1715-4",
+  "e1716-3",
+  "e1717-4",
+  "e1718-4",
+  "e1719-3",
+  "e1720-3",
+  "e1721-4",
+  "e1722-4",
+  "e1723-3",
+  "e1724-4",
+  "e1725-3",
+  "e1726-3",
+  "e1727-3",
+  "e1728-3",
+  "e1729-3",
+  "e1730-4",
+  "e1731-3",
+  "e1732-4",
+  "e1733-4",
+  "e1734-4",
+  "e1735-3",
+  "e1736-3",
+  "e1737-4",
+  "e1738-3",
+  "e1739-3",
+  "e1740-4",
+  "e1741-4",
+  "e1742-4",
+  "e1743-4",
+  "e1744-4",
+  "e1745-3",
+  "e1746-3",
+  "e1747-3",
+  "e1748-3",
+  "e1749-4",
+  "e1750-4",
+  "e1751-4",
+  "e1752-3",
+  "e1753-4",
+  "e1754-3",
+  "e1755-3",
+  "e1756-4",
+  "e1757-4",
+  "e1758-3",
+  "e1759-4",
+  "e1760-3",
+  "e1761-3",
+  "e1762-4",
+  "e1763-4",
+  "e1764-4",
+  "e1765-4",
+  "e1766-3",
+  "e1767-4",
+  "e1768-4",
+  "e1769-3",
+  "e1770-3",
+  "e1771-3",
+  "e1772-4",
+  "e1773-4",
+  "e1774-3",
+  "e1775-3",
+  "e1776-3",
+  "e1777-4",
+  "e1778-3",
+  "e1779-3",
+  "e1780-3",
+  "e1781-3",
+  "e1782-3",
+  "e1783-3",
+  "e1784-3",
+  "e1785-4",
+  "e1786-3",
+  "e1787-4",
+  "e1788-4",
+  "e1789-4",
+  "e1790-3",
+  "e1791-4",
+  "e1792-4",
+  "e1793-3",
+  "e1794-4",
+  "e1795-4",
+  "e1796-4",
+  "e1797-3",
+  "e1798-4",
+  "e1799-3",
+  "e1800-3",
+  "e1801-3",
+  "e1802-3",
+  "e1803-3",
+  "e1804-3",
+  "e1805-3",
+  "e1806-4",
+  "e1807-3",
+  "e1808-4"
+ ],
+ "faults": [
+  {
+   "id": "e1717-4",
+   "fault": "The bridge keeper who asks for the toll is missing from people, so nobody shows why she throws the purse",
+   "set": {
+    "people": [
+     [
+      "Greta, the loyal thrall, throwing the purse",
+      "wolfkin",
+      "woman",
+      "curvy",
+      "German shepherd, brown ponytail"
+     ],
+     [
+      "the bridge keeper asking for his toll",
+      "westerner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e1743-4",
+   "fault": "The bully who is punched is missing from people, though the story and the view turn on him",
+   "set": {
+    "people": [
+     [
+      "Ragna, the former prize fighter",
+      "wolfkin",
+      "woman",
+      "toned",
+      "wolf, cropped grey hair"
+     ],
+     [
+      "Daichi, the gregarious one",
+      "easterner",
+      "man",
+      "chubby",
+      ""
+     ],
+     [
+      "the bully, knocked flying",
+      "northerner",
+      "man",
+      "musclegut",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e1758-3",
+   "fault": "The innocent guest whom Grushak hits is missing from people, so the blow has no victim",
+   "set": {
+    "people": [
+     [
+      "Grushak, the former outlaw",
+      "orc",
+      "man",
+      "bara",
+      ""
+     ],
+     [
+      "Ilvane, the deceitful merc",
+      "elf",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the innocent guest being hit",
+      "westerner",
+      "man",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}
