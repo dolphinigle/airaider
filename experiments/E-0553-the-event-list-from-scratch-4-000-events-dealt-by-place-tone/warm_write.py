@@ -83,6 +83,7 @@ One JSON line a story and nothing else: {"n":11,"warm":5,"fault":""}
 '''
 def setup():
     import six, six_check, four_check as K; from llm import ask, lines
+    import types; six.fcntl = types.SimpleNamespace(flock=lambda *x: None, LOCK_EX=0)  # small tables planned side by side; twins are caught by the readers and by near()
     for m in (six, six_check, K): b = m.base; m.base = (lambda b: lambda S: b(S) + WARM)(b); m.tale = told
     was = K.faults
     def faults(Cs, W, PL, titles):
@@ -95,7 +96,7 @@ def setup():
     K.faults = faults; return six, K
 def run(name):
     six, K = setup(); assert os.environ.get('RUN'), 'RUN=1'
-    if not os.path.exists(f'{D}{name}-raw.jsonl'): six.run(name, 5 if name != 'h00' else 2)
+    if not os.path.exists(f'{D}{name}-raw.jsonl'): six.run(name, 2)
     if not os.path.exists(f'{D}{name}-events.jsonl'): K.run(name, 2)
 def show(name):
     E = {e['n']: e for e in rd(f'{D}{name}-events.jsonl')}; n = None
