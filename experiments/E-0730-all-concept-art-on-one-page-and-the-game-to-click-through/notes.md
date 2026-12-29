@@ -4,7 +4,7 @@ Word for word, from the Play view (https://claude.ai/artifact/JWW6FVG2rYAKdxsoAT
 
 **Order the designer set:** the unit's page with bio and archetype FIRST (E-0732, https://claude.ai/artifact/8Gs9xYAsEzvZqsUeD9EevV), shown and picked; then the rest.
 
-**State:** the unit's page is accepted and saved (D-1103 point 3698). Then the designer looked over the other screens (point 3699); notes and AI credit are done; carved bars on four screens and two layouts of the Market's "All goods" are shown (E-0733), waiting. After that the rest below, none of it done yet.
+**State:** the unit's page is accepted and saved (D-1103 point 3698). Then the designer looked over the other screens (point 3699); notes and AI credit are done; the week reports keep their old look (point 3703); Morale and Terror with carved bars and the Market divided by tier are shown (E-0733, round 2), waiting. After that the rest below, none of it done yet.
 
 > Your companions (start-4-companions): just add note to implementor: "we ride togehter" should be "found the company". no need redo. 
 > The fort in the middle of the game (fort-1-busy): pls note some of the left menu is missing, add as necessary. for example: embassy, past newspaper. they should be unlocked as appropritae, for example, past newspaper unlocked when you finish your first year.
