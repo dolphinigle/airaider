@@ -476,7 +476,8 @@ No picture is looked at for these; the places are known. *The looks are Claude's
 
 ## 8. Next
 
-1. Running: the sprites' columns (E-0738) and the read (folder 1), with the final list.
-2. The enemies' columns and read, the same way.
-3. Columns, then the look, for quest rooms and fort rooms; then curios.
-4. Section 5 as a moving demo, with the weapons' effects.
+**What a v6 implementor can use now:** the words, the rules, `particles.json`, the marks of the curios and the decorations. **What is still missing before this can be built without guessing:**
+
+1. **The looks, seen moving by the designer:** each kind of section 2, and all of section 5. The page's effects are stand-ins. Then the accepted looks are written down with their numbers (how many, how long, how big).
+2. **One description of the data file** a picture comes with (kind, place, size, colour, strength, in front or behind, when it plays), the same for sprites, rooms, curios and decorations. Today each set has its own form.
+3. **The marks themselves:** the sprites' columns (running, E-0738) and read (folder 1); then the enemies, the envoys, the quest rooms and the fort rooms, columns first; the curios' table; the reveal's backgrounds; the last of the lands.

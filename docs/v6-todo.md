@@ -47,7 +47,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | | What | How many | Where it stands |
 |---|---|---|---|
 | B30 | **The 13 new personalities and 3 dispositions in the rules:** the traits that deal them, a temperament for their art | 16 | to do ([archetypes.md](design/archetypes.md), "For v6 they also need") |
-| B32 | **MAJOR: the particle system for Godot, and one Haiku pass over all art that needs effect points:** sprites (with height, no jumping between two pictures, loose parts), rooms, curios, the fort, the lands | about 20,000 pictures and sheets in 12 sets | after the Goods page (A8); the full list, a draft for the designer: [effect-points.md](design/effect-points.md) (pt 3752). The sprites' part is to pause until the designer has ruled on the list, the curios are done |
+| B32 | **MAJOR: the particle system for Godot, and one Haiku pass over all art that needs effect points:** sprites (with height, no jumping between two pictures, loose parts), rooms, curios, the fort, the lands | about 20,000 pictures and sheets in 12 sets | the list of effects is final (pt 3796), the sprites are being read, the curios and decorations are marked. Left: the looks seen moving, one data format, the other sets: [particles.md](design/particles.md) section 8, [effect-points.md](design/effect-points.md) |
 
 ## C. Future work
 
