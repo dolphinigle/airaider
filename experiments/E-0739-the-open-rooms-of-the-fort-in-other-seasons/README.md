@@ -27,7 +27,7 @@ Pilot: Orchard Farm (tier 2) and Captive Yard 2 in four seasons, Watchtower 3 an
 
 - **Everything stays in place:** 0 or 1 pixel moved in all eight, at 1774 x 887.
 - **What the row does not name stays summer:** full fruit crates in spring, white flowers in the pots under the snow. Four pictures drawn again with these named. For every row: look for stored fruit, pots and flowers in the usual picture first.
-- **Blossom and twigs leave shaded pink specks** in the small gaps; `cut.py` takes them off.
+- **Blossom and twigs leave shaded pink specks** in the small gaps, and loose grey flecks in the sky. `cut.py` has its own cut for spring and winter: the share of magenta in a pixel is how see-through it is, and flecks that hang loose go. Measured after it: no pinkish pixel in the branches, one connected piece. Autumn keeps the usual cut, since the grapes are purple.
 
 ## Verdict
 
