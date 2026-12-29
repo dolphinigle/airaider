@@ -31,3 +31,6 @@ The two-corner version, asked for by the designer, is the standard (point 2899: 
 ## Next
 
 FT-141 (50 building backgrounds) and FT-147 (350 newspaper pictures): each a table first. E-0690 goes on.
+
+**The buildings' woodcuts, five as a demo (2026-12-29, point 3680), waiting for the designer:** Farm, Tavern, Prison, Museum, War Room, each behind the facts of its own accepted screen: https://claude.ai/artifact/81rgo7f276DeYKhQmsjAsT (slug `38ce973d-6624-4727-9aec-2eafe69ba0a2`; `node buildings/own.mjs`, `python3 demo_page.py OUT`). Ten drawings, 1536 x 1024, Codex, no money, 70 to 200 seconds each. Haiku: every word on the screens easy to read. Drawn again (first tries in `raw/pics/first`): a plow built wrong (now a wheelbarrow), a straw hat like coiled rope (a watering can), tin mugs like little buckets (clay mugs), shackles like handcuffs (wide cuffs on a long chain), a round stone table like a birdbath (a wooden one on four legs). The War Room's first prompt (little flags stuck in a miniature land, a war horn) was refused by the tool as a possible policy breach; a simpler description went through.
+

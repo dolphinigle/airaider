@@ -7328,3 +7328,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3677. **The envoys' sprites and the quest scene with the speech bubble are good; no horse, only the envoy and the flag** (2026-12-29, the designer; E-0725, on point 3674; changes point 3403's picture). Verbatim: "looks good. remove the horse, i think just them and the flag is good" The four pictures without the horse are the concept art now (`screens/midquest-13-envoy-speaks*.jpg`).
 
 3678. **The quest board's picture keeps the old faction marks, with a note** (2026-12-29, the designer). Asked whether to redraw the Woods' leaf and the Wolfkin's fang on its cards, verbatim: "just put notes on them, its fine." The note stands beside the picture in concept-art.md and in the directory.
+
+3680. **The buildings' background woodcuts start: five as a demo first** (2026-12-29, the designer; FT-141, E-0692). Verbatim: "yes go ahead and do the woodcuts behind building. create 5 and demo first". *Claude's pick of the five:* Farm, Tavern, Prison, Museum, War Room, one from each family whose own accepted screen exists; the workshops have the samples Smithy, Kitchen and Library.
