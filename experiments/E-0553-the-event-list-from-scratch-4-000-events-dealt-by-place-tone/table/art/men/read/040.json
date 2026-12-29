@@ -1,0 +1,172 @@
+[
+ {
+  "id": "e4097-1",
+  "fault": "The innkeeper, whom the story and its title turn on, is nowhere in the plan.",
+  "set": {
+   "view": "from behind the bar, past the innkeeper's shoulder",
+   "people": [
+    [
+     "Caelir, the former officer",
+     "elf",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "Bramba, the chatty merc",
+     "catfolk",
+     "man",
+     "bear",
+     "orange tiger"
+    ],
+    [
+     "the innkeeper, listening closely",
+     "westerner",
+     "man",
+     "musclegut",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e4112-1",
+  "fault": "The captive demon captain and the demons who pay for him are missing; only mercs are planned, so there is no other side to bargain with.",
+  "set": {
+   "view": "wide, our mercs with the bound captain on one side, the demons with a cart of glowing fire essence on the other",
+   "others": [
+    "demon"
+   ],
+   "people": [
+    [
+     "one of our mercs",
+     "northerner",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "another of our mercs",
+     "southerner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "the captured demon captain, bound",
+     "demon",
+     "man",
+     "bara",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e4156-1",
+  "fault": "The plan still uses the old name: it shows a zoo and a zoo keeper, but the story is set in our fort's Beast Pens.",
+  "set": {
+   "place": "a path between the fort's beast pens, one barred gate standing open",
+   "people": [
+    [
+     "Sorrek, the keeper of the Beast Pens",
+     "dragonkin",
+     "man",
+     "bara",
+     "green dragon, tail ridged like a crocodile's"
+    ]
+   ]
+  },
+  "serious": 2
+ },
+ {
+  "id": "e4166-1",
+  "fault": "The thief whom Grumak watches is missing: only Grumak is planned, with nobody behind.",
+  "set": {
+   "view": "wide, he sits in front, the thief at the washing line behind him",
+   "people": [
+    [
+     "Grumak, the thrall",
+     "orc",
+     "man",
+     "chubby",
+     ""
+    ],
+    [
+     "the thief pulling sheets off the line",
+     "westerner",
+     "man",
+     "lean",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e4192-1",
+  "fault": "\"Under palms of cloth\" cannot be drawn clearly and would put fake palm trees at a plain roadside.",
+  "set": {
+   "place": "a cooking fire beside a country road, under a simple cloth awning"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e4196-1",
+  "fault": "The merc's dance partner, the devil lady, is missing from the plan, and she cannot be shown because everybody in the pictures is a man; the friends' theft by the window can be shown without her.",
+  "set": {
+   "place": "a moonlit canal below the tall open window of a palace",
+   "view": "from the water, looking up at the chest on its rope",
+   "mood": "sneaky, tense",
+   "behind": "nobody",
+   "others": [],
+   "people": [
+    [
+     "the friend at the window, lowering the sealed chest on a rope",
+     "wolfkin",
+     "man",
+     "bara",
+     "black wolf"
+    ],
+    [
+     "the friend in the boat, reaching up for the chest",
+     "elf",
+     "man",
+     "hunk",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e4197-1",
+  "fault": "The plan shows a dance party with garlands and lanterns, but in the story our men carry the harvest sacks into the Warehouse ahead of the rain.",
+  "set": {
+   "place": "a big warehouse with its doors wide open, filling up with grain sacks",
+   "view": "wide, from inside toward the open doors",
+   "hour": "afternoon, dark storm clouds outside",
+   "mood": "urgent, helpful",
+   "behind": "a few",
+   "people": [
+    [
+     "our merc carrying a sack on each shoulder",
+     "orc",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "our merc at the door, taking a sack from a cart",
+     "southerner",
+     "man",
+     "bara",
+     ""
+    ]
+   ]
+  },
+  "serious": 5
+ }
+]

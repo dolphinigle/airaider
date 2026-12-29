@@ -1,0 +1,75 @@
+[
+ {
+  "id": "e2148-1",
+  "fault": "The trader who is talked into selling his melons is missing from the plan.",
+  "set": {
+   "people": [
+    [
+     "Malik, the melon expert",
+     "southerner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "Wulfric, the former merchant",
+     "wolfkin",
+     "man",
+     "musclegut",
+     "grey wolf"
+    ],
+    [
+     "the worried melon trader",
+     "easterner",
+     "man",
+     "mature",
+     ""
+    ]
+   ]
+  },
+  "serious": 2
+ },
+ {
+  "id": "e2160-1",
+  "fault": "The greenskins are missing: nobody in front or behind is one, neither the shouting chargers nor the small thieves at the saddlebags.",
+  "set": {
+   "view": "from behind, by the saddlebags, greenskins charging beyond",
+   "others": [
+    "orc"
+   ],
+   "people": [
+    [
+     "a merc with raised shield",
+     "catfolk",
+     "man",
+     "bara",
+     "white tiger"
+    ],
+    [
+     "a merc shouting back",
+     "easterner",
+     "man",
+     "musclegut",
+     ""
+    ],
+    [
+     "a small greenskin emptying a saddlebag",
+     "orc",
+     "man",
+     "lean",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e2174-1",
+  "fault": "The dragon that tears off the roof and takes the gems is nowhere in the plan.",
+  "set": {
+   "place": "a fort yard, a huge dragon clawing gems out of the roofless storeroom",
+   "view": "wide, from the opposite roof, the dragon towering over the yard"
+  },
+  "serious": 3
+ }
+]

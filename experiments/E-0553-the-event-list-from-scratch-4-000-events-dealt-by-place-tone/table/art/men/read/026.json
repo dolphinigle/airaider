@@ -1,0 +1,30 @@
+[
+ {
+  "id": "e2704-1",
+  "fault": "The place is a broker's hall, but the story happens in our Obedience Classroom.",
+  "set": {
+   "place": "a stone obedience classroom with benches and iron rings"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e2714-1",
+  "fault": "The king's whole army walks out of the tomb and the view shows it behind Leopold, but the plan puts nobody behind.",
+  "set": {
+   "behind": "a crowd",
+   "others": [
+    "northerner",
+    "westerner"
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e2731-1",
+  "fault": "The place is a mine entrance, but the story is set at our Quarry.",
+  "set": {
+   "place": "the entrance of an open stone quarry high on a mountainside, stepped walls of cut rock, a wide valley below"
+  },
+  "serious": 3
+ }
+]

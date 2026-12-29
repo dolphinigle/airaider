@@ -1,0 +1,112 @@
+[
+ {
+  "id": "e0317-1",
+  "fault": "The place still uses the old name 'embassy'; the story's building is the Envoy's Office.",
+  "set": {
+   "place": "a drill yard beside a new envoy's office"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e0355-1",
+  "fault": "The place is the Broker's Hall, but the story happens in the Obedience Classroom.",
+  "set": {
+   "place": "a bare training room in the Obedience Classroom"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e0365-1",
+  "fault": "The place is the end of a mine tunnel, all underground, but the story's wall is at the end of our Quarry, with the old tunnel behind it.",
+  "set": {
+   "place": "a broken rock wall at the end of an open stone quarry, an old tunnel behind it",
+   "view": "from inside the old tunnel, looking out into the quarry",
+   "hour": "forenoon, daylight from the quarry, lamplight in the tunnel"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e0381-1",
+  "fault": "Idris is called a priest and Knut a bandit, but in the story both are mercs now and were those things only in the past.",
+  "set": {
+   "people": [
+    [
+     "Idris, the former priest",
+     "southerner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "Knut, the former outlaw",
+     "northerner",
+     "man",
+     "bear",
+     ""
+    ]
+   ]
+  },
+  "serious": 2
+ },
+ {
+  "id": "e0390-1",
+  "fault": "The grog seller, whom Korrak stands behind, is missing, and the customer who owes the money is only hinted at in the view.",
+  "set": {
+   "view": "from inside the house, past the customer, the seller at the door and Korrak looming behind him",
+   "people": [
+    [
+     "Korrak, the former outlaw",
+     "dragonkin",
+     "man",
+     "musclegut",
+     "crocodile, ochre scales with brown bands, an off-white belly, a stout ridged tail"
+    ],
+    [
+     "the grog seller",
+     "northerner",
+     "man",
+     "chubby",
+     ""
+    ],
+    [
+     "the customer who owes money",
+     "westerner",
+     "man",
+     "lean",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e0405-1",
+  "fault": "The glover is missing: Faelar helps him sew in his own workshop, but the plan has only the two mercs and nobody behind.",
+  "set": {
+   "people": [
+    [
+     "Faelar, the former tailor",
+     "elf",
+     "man",
+     "slender",
+     ""
+    ],
+    [
+     "Tarek, the former hunter",
+     "catfolk",
+     "man",
+     "lean",
+     "orange tiger"
+    ],
+    [
+     "the glover",
+     "westerner",
+     "man",
+     "mature",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ }
+]

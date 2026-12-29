@@ -1,0 +1,69 @@
+[
+ {
+  "id": "e3492-1",
+  "fault": "The story turns on other orcs leading our animals away behind the guards' backs, but the people behind are only westerners and dragonkin, so the thieves are missing or of the wrong people.",
+  "set": {
+   "view": "wrestlers near, guards watching them, orcs leading animals away far behind",
+   "others": [
+    "westerner",
+    "orc",
+    [
+     "dragonkin",
+     "red, purple, white"
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e3501-1",
+  "fault": "The mage is stuck to a magic circle on the floor, but the plan puts the sigils round the room and fills the frame with the wall, so he would look stuck to the wall.",
+  "set": {
+   "place": "a round tower room with a glowing magic circle inked on the floor",
+   "view": "high, looking down at his feet stuck in the circle"
+  },
+  "serious": 4
+ },
+ {
+  "id": "e3508-1",
+  "fault": "The squad sneaks past angels weakened by the cloud, but no angel is anywhere in the plan, so the mercs would just be walking through an empty temple.",
+  "set": {
+   "view": "wide, from the dome above, mercs passing the weakened angel",
+   "people": [
+    [
+     "the merc strolling past",
+     "southerner",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "the merc tiptoeing behind",
+     "dragonkin",
+     "man",
+     "hunk",
+     "green dragon, heavy tail ridged like a crocodile's"
+    ],
+    [
+     "a weakened angel with drooping white wings, slumped on the temple steps",
+     "westerner",
+     "man",
+     "hunk",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e3564-1",
+  "fault": "The view runs down a line that the story says is made of women, but everybody in the pictures is a man: the crowd would either be women or contradict the story.",
+  "set": {
+   "place": "inside the fort, behind the closed wooden gate",
+   "view": "medium, Caelion with his back pressed against the gate, Rajko grinning beside him",
+   "behind": "nobody",
+   "others": []
+  },
+  "serious": 4
+ }
+]

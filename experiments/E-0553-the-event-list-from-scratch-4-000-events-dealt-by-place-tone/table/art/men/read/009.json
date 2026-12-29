@@ -1,0 +1,151 @@
+[
+ {
+  "id": "e0930-1",
+  "fault": "The guard who asks who stopped working, and to whom Grumak takes the blame, is missing from the plan.",
+  "set": {
+   "people": [
+    [
+     "Grumak, the kind thrall",
+     "orc",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "Edmund, the homesick thrall",
+     "westerner",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "the angry guard",
+     "northerner",
+     "man",
+     "bear",
+     ""
+    ]
+   ]
+  },
+  "serious": 2
+ },
+ {
+  "id": "e0937-1",
+  "fault": "The trader Caelas whispers to is missing, so the whisper has nobody to hear it.",
+  "set": {
+   "people": [
+    [
+     "Caelas, the scheming thrall",
+     "elf",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "the worried linen trader",
+     "southerner",
+     "man",
+     "chubby",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e0939-1",
+  "fault": "The story is about the trainer at our Training Hall, but the plan shows an outdoor ring on grass.",
+  "set": {
+   "place": "a timber training hall with a fenced practice ring",
+   "hour": "late afternoon, sun through high windows"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e0968-1",
+  "fault": "The view over the painter's shoulder would show the bride, a woman, on the canvas or posing, and the potter who ordered the picture is missing.",
+  "set": {
+   "view": "from behind the easel, only the back of the canvas seen",
+   "mood": "tender, delighted",
+   "people": [
+    [
+     "Aldous, the former merchant",
+     "westerner",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "Ithilon, the thrall artist",
+     "elf",
+     "man",
+     "slender",
+     ""
+    ],
+    [
+     "the potter, delighted by the finished picture",
+     "southerner",
+     "man",
+     "hunk",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e0975-1",
+  "fault": "Three old shipmates come to visit, but the plan names only two, and the men behind blur the count.",
+  "set": {
+   "behind": "nobody",
+   "others": [],
+   "people": [
+    [
+     "Idris, the merc",
+     "southerner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "an old shipmate",
+     "dragonkin",
+     "man",
+     "bear",
+     "teal dragon, tail with fins"
+    ],
+    [
+     "an old shipmate",
+     "orc",
+     "man",
+     "mature",
+     ""
+    ],
+    [
+     "an old shipmate",
+     "westerner",
+     "man",
+     "bara",
+     ""
+    ]
+   ]
+  },
+  "serious": 2
+ },
+ {
+  "id": "e1021-1",
+  "fault": "Borzug frees the deer on his own at night, but the plan puts Ragnulf, who trapped them, at the pen with him.",
+  "set": {
+   "people": [
+    [
+     "Borzug, the kind merc opening the pen for the deer",
+     "orc",
+     "man",
+     "hunk",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ }
+]

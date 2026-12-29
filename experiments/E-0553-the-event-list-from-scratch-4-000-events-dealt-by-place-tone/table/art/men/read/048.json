@@ -1,0 +1,140 @@
+[
+ {
+  "id": "e4910-1",
+  "fault": "The traitor who draws his knife is missing; only Isvarr and the sleepers are planned, so there is nobody for him to stop.",
+  "set": {
+   "people": [
+    [
+     "Isvarr, a merc",
+     "dragonkin",
+     "man",
+     "bara",
+     "white dragon, tail with an ice tip"
+    ],
+    [
+     "the traitor with a drawn knife",
+     "westerner",
+     "man",
+     "lean",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e4912-1",
+  "fault": "The bet is that no human could dance until sunrise, but the merc who wins it is a dragonkin, not a human.",
+  "set": {
+   "people": [
+    [
+     "our dancing merc",
+     "southerner",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "the fae lord, with dragonfly wings",
+     "elf",
+     "man",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e4943-1",
+  "fault": "The angels the squad fights are missing; a merc dodges a sword that nobody is swinging.",
+  "set": {
+   "people": [
+    [
+     "the merc with the bucket",
+     "wolfkin",
+     "man",
+     "bara",
+     "black wolf"
+    ],
+    [
+     "the merc dodging a sword",
+     "elf",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "the angel swinging the sword, with white feathered wings",
+     "elf",
+     "man",
+     "hunk",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e4952-1",
+  "fault": "The rune is under the fort's own doorstep, but the place is the front steps of a small museum.",
+  "set": {
+   "place": "the dug-up front doorstep of our fort"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e4997-1",
+  "fault": "The story has barmaids being kissed, which would put women in the picture, and no man is planned for the kiss.",
+  "set": {
+   "people": [
+    [
+     "Vharos, the lustful merc",
+     "dragonkin",
+     "man",
+     "hunk",
+     "red dragon, tail with a spade tip"
+    ],
+    [
+     "the barman giving a kiss for a sweet",
+     "southerner",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "Daichi, the former cook",
+     "easterner",
+     "man",
+     "bara",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e5001-1",
+  "fault": "Torvald locked the door and is inside, but the plan puts him in front with Brannoc, who should be locked out alone in the rain.",
+  "set": {
+   "people": [
+    [
+     "Brannoc, the former wanderer",
+     "wolfkin",
+     "man",
+     "hunk",
+     "brown wolf"
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e5004-1",
+  "fault": "The story has all our many thralls in the wood, but only a few people are planned behind.",
+  "set": {
+   "behind": "a crowd"
+  },
+  "serious": 3
+ }
+]

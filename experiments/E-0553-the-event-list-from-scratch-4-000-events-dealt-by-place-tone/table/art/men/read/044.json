@@ -1,0 +1,88 @@
+[
+ {
+  "id": "e4512-1",
+  "fault": "The story turns on two rich ladies outbidding each other. They cannot be shown, as everybody in the pictures is a man, so the parlour shows either nobody bidding or the wrong buyers. Show the hunter bringing the fox home to the former merchant instead.",
+  "set": {
+   "place": "the fort yard just inside the gate",
+   "view": "medium, white fox fur held up between them",
+   "hour": "mid morning, clear sun",
+   "behind": "nobody",
+   "others": []
+  },
+  "serious": 3
+ },
+ {
+  "id": "e4547-1",
+  "fault": "The captain is inside, about to lead the mercs out, when the doors close in his face. Seen from the road, the closed doors would hide him and the mercs.",
+  "set": {
+   "place": "the fort gateway, seen from the yard inside",
+   "view": "side on, the captain nose to nose with the closed doors"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e4557-1",
+  "fault": "The wheel was changed on the blueprint before anybody cut the wood, but the plan shows a half-built wheel and looks through its spokes.",
+  "set": {
+   "place": "a woodshop with a big drawing table and stacks of uncut planks",
+   "view": "across the table, wheel blueprint in front"
+  },
+  "serious": 4
+ },
+ {
+  "id": "e4572-1",
+  "fault": "The story is about trade with the Western Kingdom and a merchant bringing hats from there, but the merchant is a catfolk lion and no westerner is in the picture.",
+  "set": {
+   "people": [
+    [
+     "the hat merchant",
+     "westerner",
+     "man",
+     "chubby",
+     ""
+    ],
+    [
+     "a merc lifting the cart",
+     "orc",
+     "man",
+     "bara",
+     ""
+    ]
+   ]
+  },
+  "serious": 2
+ },
+ {
+  "id": "e4578-1",
+  "fault": "The story happens in our Obedience Classroom, where the captive drags his desk to the door, but the plan shows a broker's hall with a platform and no desk.",
+  "set": {
+   "place": "the doorway of a classroom with rows of heavy wooden desks",
+   "view": "medium, the captive and the desk chained to him in front",
+   "hour": "forenoon, sun through tall windows",
+   "people": [
+    [
+     "the quarry owner",
+     "elf",
+     "man",
+     "slender",
+     ""
+    ],
+    [
+     "the strong captive dragging his desk",
+     "northerner",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "our guard",
+     "westerner",
+     "man",
+     "hunk",
+     ""
+    ]
+   ]
+  },
+  "serious": 5
+ }
+]

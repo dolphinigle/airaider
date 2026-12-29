@@ -1,0 +1,118 @@
+[
+ {
+  "id": "e1852-1",
+  "fault": "The guard who lifts the whip and is made to laugh is not in the plan, though the story turns on him.",
+  "set": {
+   "people": [
+    [
+     "Raxor, the defiant thrall",
+     "dragonkin",
+     "man",
+     "bara",
+     "red dragon, tail with a spade tip"
+    ],
+    [
+     "Karim, the charming thrall",
+     "southerner",
+     "man",
+     "slender",
+     ""
+    ],
+    [
+     "the laughing guard, whip lowered",
+     "northerner",
+     "man",
+     "hunk",
+     ""
+    ]
+   ],
+   "view": "medium, all three men, whip lowered"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e1859-1",
+  "fault": "The iron trader they bargain with is missing, so the half-price offer is made to nobody.",
+  "set": {
+   "people": [
+    [
+     "Wulfric, the former smith",
+     "wolfkin",
+     "man",
+     "musclegut",
+     "brown wolf"
+    ],
+    [
+     "Faelor, the thrall",
+     "elf",
+     "man",
+     "slender",
+     ""
+    ],
+    [
+     "the iron trader",
+     "westerner",
+     "man",
+     "chubby",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e1871-1",
+  "fault": "The perfume seller they bargain with is missing, so nobody is selling to them.",
+  "set": {
+   "people": [
+    [
+     "Shirkan, the catfolk merc",
+     "catfolk",
+     "man",
+     "hunk",
+     "orange tiger"
+    ],
+    [
+     "Yusuf, the former merchant",
+     "southerner",
+     "man",
+     "bear",
+     ""
+    ],
+    [
+     "the perfume seller with his bottles",
+     "easterner",
+     "man",
+     "mature",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e1916-1",
+  "fault": "The story is set in the star fort, but the place is a palisaded army camp.",
+  "set": {
+   "place": "the yard of a star-shaped stone fort on an open plain, by the powder store"
+  },
+  "serious": 4
+ },
+ {
+  "id": "e1927-1",
+  "fault": "The place is called our Museum, but the story is set in our Exhibit Room.",
+  "set": {
+   "place": "our Exhibit Room, a round gallery with a window and an old golden mask on a stand"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e1936-1",
+  "fault": "The story is set in our Quarry, but the place and hour show an underground mine tunnel.",
+  "set": {
+   "place": "a stone quarry with high cut rock walls",
+   "hour": "late afternoon, low sun"
+  },
+  "serious": 3
+ }
+]

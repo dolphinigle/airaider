@@ -1,0 +1,89 @@
+[
+ {
+  "id": "e4750-1",
+  "fault": "The story has a whole dead army lying down before the guards, but the plan puts only a few men behind.",
+  "set": {
+   "behind": "a crowd"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e4773-1",
+  "fault": "The plan still calls him a zoo keeper, but in the story he is the keeper of the fort's Beast Pens.",
+  "set": {
+   "place": "a roomy lion den with rocks and straw in the fort's Beast Pens",
+   "people": [
+    [
+     "Eskil, the keeper of the Beast Pens",
+     "northerner",
+     "man",
+     "hunk",
+     ""
+    ]
+   ]
+  },
+  "serious": 1
+ },
+ {
+  "id": "e4774-1",
+  "fault": "The plan sets the scene in an inn, but the story takes place in the fort's Hostel.",
+  "set": {
+   "place": "the busy whitewashed common room of the fort's Hostel, with a stone floor"
+  },
+  "serious": 1
+ },
+ {
+  "id": "e4790-1",
+  "fault": "The plan still uses the old name, the Inn, but the story takes place in the Hostel.",
+  "set": {
+   "place": "the Hostel's hearth corner"
+  },
+  "serious": 1
+ },
+ {
+  "id": "e4793-1",
+  "fault": "The toll keeper, whose question to the honest merc is the heart of the story, is missing from the plan.",
+  "set": {
+   "people": [
+    [
+     "Azurion, the honest merc",
+     "dragonkin",
+     "man",
+     "bara",
+     "blue dragon, tail with fins"
+    ],
+    [
+     "Renshu, the former official",
+     "easterner",
+     "man",
+     "slender",
+     ""
+    ],
+    [
+     "the toll keeper questioning Azurion",
+     "westerner",
+     "man",
+     "mature",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e4802-1",
+  "fault": "The plan sets the scene at an embassy, but the story takes place at the fort's Envoy's Office.",
+  "set": {
+   "place": "a garden pavilion at the fort's Envoy's Office"
+  },
+  "serious": 1
+ },
+ {
+  "id": "e4803-1",
+  "fault": "The story takes place in the Whipping Yard, but the plan shows an indoor timber hall.",
+  "set": {
+   "place": "a walled, open-air whipping yard with a row of pillories"
+  },
+  "serious": 2
+ }
+]

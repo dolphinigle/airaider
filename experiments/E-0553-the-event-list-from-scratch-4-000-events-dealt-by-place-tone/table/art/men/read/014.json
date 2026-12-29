@@ -1,0 +1,43 @@
+[
+ {
+  "id": "e1446-1",
+  "fault": "The dragon who buys the castle is nowhere in the plan; only Jun and a few orcs and dragonkin are there, so the sale has no buyer.",
+  "set": {
+   "view": "very wide, from below the crag, the huge dragon perched on the ruined castle above Jun"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e1506-1",
+  "fault": "The stranger who challenged the knight and knocked him off his horse is missing, so the joust has no opponent.",
+  "set": {
+   "view": "from the side, mid-fall, the stranger riding past with his lance",
+   "people": [
+    [
+     "Sir Vharok, the former knight",
+     "dragonkin",
+     "man",
+     "hunk",
+     "black dragon, tail with spikes along the top"
+    ],
+    [
+     "the stranger on horseback with a lance",
+     "westerner",
+     "man",
+     "bara",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e1521-1",
+  "fault": "The plan has pouring rain, but in the story a burst water barrel washed the fertilizer away.",
+  "set": {
+   "hour": "noon, bright sun, dry sky",
+   "view": "waist up, drenched, the burst water barrel and flooded beds behind him"
+  },
+  "serious": 4
+ }
+]

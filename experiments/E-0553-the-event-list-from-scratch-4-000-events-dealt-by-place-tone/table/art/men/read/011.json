@@ -1,0 +1,34 @@
+[
+ {
+  "id": "e1187-1",
+  "fault": "The place still has the old name Embassy where the story says Envoy's Office, and a merc holds up a tent that is not in the story, where the mercs lend dry clothes.",
+  "set": {
+   "place": "the front steps of the unfinished Envoy's Office",
+   "people": [
+    [
+     "the envoy",
+     "easterner",
+     "man",
+     "slender",
+     ""
+    ],
+    [
+     "a merc holding out dry clothes",
+     "dragonkin",
+     "man",
+     "bara",
+     "blue dragon, tail with fins"
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e1200-1",
+  "fault": "The story has exactly four guards around the candle, but three in front plus a few behind makes more than four.",
+  "set": {
+   "behind": "one"
+  },
+  "serious": 2
+ }
+]

@@ -1,0 +1,60 @@
+[
+ {
+  "id": "e1636-1",
+  "fault": "The place holds an old name: the story has the Mage's Study, not a Mage Tower.",
+  "set": {
+   "place": "the yard below the Mage's Study, its window glowing blue"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e1644-1",
+  "fault": "The story happens in the Sewing Room, but the place is a wash room with nothing of sewing in it.",
+  "set": {
+   "place": "a sewing room with cloth, work tables and one big soap tub"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e1657-1",
+  "fault": "The plan shows a broker's hall with two buyers, but the story is a lesson in the Obedience Classroom; the rude captive and the baron are missing.",
+  "set": {
+   "place": "the fort's Obedience Classroom with benches and a lectern",
+   "view": "medium, from the side, captive between handler and baron",
+   "mood": "stern, comic",
+   "people": [
+    [
+     "Celeborn, the handler",
+     "elf",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "the rude captive repeating his line",
+     "southerner",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "the delighted baron",
+     "dragonkin",
+     "man",
+     "musclegut",
+     "teal dragon, tail with fins"
+    ]
+   ]
+  },
+  "serious": 5
+ },
+ {
+  "id": "e1703-1",
+  "fault": "The story happens in the Training Hall, but the place is a grassy training ground outdoors.",
+  "set": {
+   "place": "an indoor training hall with a wooden floor and straw dummies",
+   "hour": "fresh morning, sun through high windows"
+  },
+  "serious": 3
+ }
+]

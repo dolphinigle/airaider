@@ -1,0 +1,86 @@
+[
+ {
+  "id": "e4247-1",
+  "fault": "The story turns on a duel with the warbands' leader, but he is not in the plan; the champion stands alone with no opponent.",
+  "set": {
+   "view": "wide, the two fighters inside a ring of warbands",
+   "people": [
+    [
+     "Gorrath, the champion",
+     "orc",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "the warbands' leader, fighting him",
+     "orc",
+     "man",
+     "hunk",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e4282-1",
+  "fault": "The horse's seller, to whom the slow merc gives the game away, is missing from the plan.",
+  "set": {
+   "people": [
+    [
+     "Durgo, the slow merc",
+     "orc",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "Jiahao, the former merchant",
+     "easterner",
+     "man",
+     "bear",
+     ""
+    ],
+    [
+     "the horse seller",
+     "westerner",
+     "man",
+     "hunk",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e4285-1",
+  "fault": "The story's title says \"She\", but the serene thrall is a man in the text and the plan. The plan is right; the title should be \"He Talked Softly to Him\".",
+  "set": {},
+  "serious": 3
+ },
+ {
+  "id": "e4287-1",
+  "fault": "The burglar whom the thrall follows with his lamp is missing from the plan, so the joke is lost.",
+  "set": {
+   "view": "long, down the dark gallery, burglar in front of the lamp",
+   "people": [
+    [
+     "Sylas, the perfectly trained thrall, holding the lamp",
+     "elf",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "the burglar he is lighting the way for",
+     "westerner",
+     "man",
+     "lean",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ }
+]

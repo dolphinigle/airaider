@@ -1,0 +1,62 @@
+[
+ {
+  "id": "e0132-1",
+  "fault": "The story is about the bandages in the Supply Room, but the place is an arsenal hall with racks of swords.",
+  "set": {
+   "place": "a supply room with shelves of rolled bandages",
+   "view": "close on hands wrapping hilts in bandages",
+   "hour": "morning, soft window light"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e0134-1",
+  "fault": "The story happens at the wall of the Quarry, but the plan shows an underground mine gallery.",
+  "set": {
+   "place": "an open stone quarry, black coal showing in a crumbled rock wall",
+   "view": "medium, along the quarry wall",
+   "hour": "late morning, sunlight and dust"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e0166-1",
+  "fault": "The hoist stands at the Quarry, but the plan shows an underground mine shaft.",
+  "set": {
+   "place": "a deep open quarry with a tall timber hoist",
+   "view": "from the quarry floor, looking up at the hoist",
+   "hour": "midday, dusty sunlight"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e0208-1",
+  "fault": "The robber, whom the story turns on, is missing: only the two mercs are in the plan and nobody is behind.",
+  "set": {
+   "people": [
+    [
+     "Grumak, the former jailer, with irons",
+     "orc",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "Silas, the former thief",
+     "catfolk",
+     "man",
+     "hunk",
+     "black panther"
+    ],
+    [
+     "the robber climbing out of the window",
+     "westerner",
+     "man",
+     "lean",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ }
+]

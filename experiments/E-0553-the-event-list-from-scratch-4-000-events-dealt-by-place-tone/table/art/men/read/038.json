@@ -1,0 +1,92 @@
+[
+ {
+  "id": "e3903-1",
+  "fault": "The title says \"She Smoked Them Out\", but the smoker is Azhkar, a man, and the plan rightly shows a man. The plan needs no change; the title should read \"He Smoked Them Out\".",
+  "set": {},
+  "serious": 2
+ },
+ {
+  "id": "e3931-1",
+  "fault": "The story has Rashid giving silk to women, but the plan shows him flirting before a crowd that can only be men, which contradicts it. Show the moment after, when Jun comes back and the silk is gone.",
+  "set": {
+   "place": "an empty cloth stall in a quiet corner of a town market",
+   "view": "medium, across the bare stall, both faces",
+   "mood": "sheepish, appalled",
+   "behind": "nobody",
+   "others": []
+  },
+  "serious": 3
+ },
+ {
+  "id": "e3941-1",
+  "fault": "The story happens behind the stable, where the dung lay and was dug out, but the plan shows a vegetable field.",
+  "set": {
+   "place": "the yard behind a fort stable, with a wooden fence and loaded, covered dung carts"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e3958-1",
+  "fault": "The iron trader, whose need to sell before nightfall drives the story, is missing, so Edmund would be taken for the seller.",
+  "set": {
+   "people": [
+    [
+     "Thalion, the patient merc, sitting beside the cart",
+     "elf",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "the iron trader, giving in at his cart",
+     "easterner",
+     "man",
+     "bear",
+     ""
+    ],
+    [
+     "Edmund, the former merchant, looking on",
+     "westerner",
+     "man",
+     "mature",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e3973-1",
+  "fault": "The orcs of the camp have run after their animals and left the pens unguarded, but the plan puts orcs behind the mercs, where they look like the camp's own people standing by.",
+  "set": {
+   "others": [
+    "northerner",
+    "southerner"
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e3987-1",
+  "fault": "The man who wins with the broken sword is a thrall in the story, but the plan calls him a merc and leaves out the chain on his weapon.",
+  "set": {
+   "people": [
+    [
+     "the thrall with the broken sword, its stump still on a chain",
+     "southerner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "his beaten opponent",
+     "dragonkin",
+     "man",
+     "bara",
+     "purple dragon, tail with a blade tip"
+    ]
+   ]
+  },
+  "serious": 3
+ }
+]

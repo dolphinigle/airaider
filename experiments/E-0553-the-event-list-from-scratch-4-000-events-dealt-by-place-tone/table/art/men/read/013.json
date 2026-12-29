@@ -1,0 +1,19 @@
+[
+ {
+  "id": "e1363-1",
+  "fault": "The story has the hare in the middle of our Training Hall, but the plan shows an open training ground with dew, so the picture would be outdoors.",
+  "set": {
+   "place": "the fort's timber training hall, wide doors open",
+   "hour": "fresh morning, low sun through the open doors"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e1387-1",
+  "fault": "The sleepers are the night watch, who are on duty before dawn and sleep by day, so the hour contradicts the story.",
+  "set": {
+   "hour": "forenoon, shutters closed, thin lines of sun, one shaded candle"
+  },
+  "serious": 3
+ }
+]

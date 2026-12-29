@@ -1,0 +1,80 @@
+[
+ {
+  "id": "e3232-1",
+  "fault": "The story turns on the theft in the yard, but the plan has only the laughing mercs: neither the guest nor any of the friends unloading the wagon is there. The guest is a woman in the story and cannot be shown, so the thief at the wagon has to carry it.",
+  "set": {
+   "view": "from the dark yard, thief and wagon in front, the laughing mercs seen through the lit window",
+   "people": [
+    [
+     "a thief lifting a weapon crate off the wagon",
+     "westerner",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "a laughing merc",
+     "northerner",
+     "man",
+     "musclegut",
+     ""
+    ],
+    [
+     "a merc with a raised mug",
+     "wolfkin",
+     "man",
+     "hunk",
+     "golden wolf"
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e3243-1",
+  "fault": "The story has the barrel in the Taproom, but the plan puts it in a brick cellar under the tavern.",
+  "set": {
+   "place": "a tavern taproom with a huge beer barrel behind the bar",
+   "hour": "afternoon, light from the windows"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e3254-1",
+  "fault": "The innkeeper, who beat the servant and loses the duel, is missing, so the knight has nobody to fight.",
+  "set": {
+   "view": "from beside the servant, the duel in the middle of the road",
+   "people": [
+    [
+     "Alaric, the former knight, winning the duel",
+     "elf",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "the cruel innkeeper, losing the duel",
+     "northerner",
+     "man",
+     "musclegut",
+     ""
+    ],
+    [
+     "Sasha, the kind merc, beside the servant",
+     "catfolk",
+     "man",
+     "hunk",
+     "white tiger"
+    ],
+    [
+     "the servant",
+     "westerner",
+     "man",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ }
+]

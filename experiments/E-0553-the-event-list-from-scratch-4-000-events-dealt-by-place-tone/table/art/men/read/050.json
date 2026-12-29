@@ -1,0 +1,79 @@
+[
+ {
+  "id": "e5115-1",
+  "fault": "The story has two spies sitting in the tree, but the plan shows only one.",
+  "set": {
+   "people": [
+    [
+     "the elven spy, writing in the tree",
+     "elf",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "the second spy, on the branch beside him",
+     "elf",
+     "man",
+     "slender",
+     ""
+    ],
+    [
+     "a merc staring back from the gate",
+     "orc",
+     "man",
+     "hunk",
+     ""
+    ]
+   ]
+  },
+  "serious": 2
+ },
+ {
+  "id": "e5119-1",
+  "fault": "A merc is chasing off a siren in front, and a siren would be drawn as a woman.",
+  "set": {
+   "people": [
+    [
+     "a merc with a barrel",
+     "southerner",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "a merc with wax in his ears, waving an oar in triumph",
+     "catfolk",
+     "man",
+     "hunk",
+     "white tiger"
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e5120-1",
+  "fault": "The painted board is in the window, so a view from inside through that window hides the painting the story turns on.",
+  "set": {
+   "view": "from the street, the painted board in the window between them"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e5172-1",
+  "fault": "The view puts a ghost bride, a woman, in the middle of the picture.",
+  "set": {
+   "view": "medium, the ring on the grave in the middle, only a fading pale glow above it"
+  },
+  "serious": 4
+ },
+ {
+  "id": "e5176-1",
+  "fault": "The place still has the old name Atelier; the story calls it the Studio.",
+  "set": {
+   "place": "the front room of our Studio"
+  },
+  "serious": 2
+ }
+]

@@ -1,0 +1,28 @@
+[
+ {
+  "id": "e3621-1",
+  "fault": "The plan belongs to another story: it shows a brokers' office with two sellers quarrelling, while the story has the handler in the Obedience Classroom telling a captured bandit to draw his old camp on the blackboard. The bandit, the blackboard and the classroom are all missing.",
+  "set": {
+   "place": "a plain classroom with a big blackboard and wooden benches",
+   "view": "medium, the chalk drawing of the camp between the two",
+   "mood": "obedient, intent",
+   "people": [
+    [
+     "Corvin, the handler",
+     "wolfkin",
+     "man",
+     "bara",
+     "black wolf"
+    ],
+    [
+     "the captured bandit drawing with chalk",
+     "southerner",
+     "man",
+     "bear",
+     ""
+    ]
+   ]
+  },
+  "serious": 5
+ }
+]

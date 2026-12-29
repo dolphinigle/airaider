@@ -1,0 +1,63 @@
+[
+ {
+  "id": "e5228-1",
+  "fault": "The story is about a yeast jar left by the oven, its lid pushed off by the risen yeast. The plan shows a brewer tipping hot loaves into a vat, and no jar.",
+  "set": {
+   "view": "close on the overflowing yeast jar beside the oven",
+   "people": [
+    [
+     "a brewer lifting the overflowing yeast jar",
+     "dragonkin",
+     "man",
+     "musclegut",
+     "red dragon, tail with a flame tip"
+    ],
+    [
+     "a brewer holding the fallen lid",
+     "northerner",
+     "man",
+     "chubby",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e5231-1",
+  "fault": "The story is set in the Training Hall, but the plan shows an open-air arena in the yard.",
+  "set": {
+   "place": "a large timbered training hall with a sanded floor and weapon racks",
+   "view": "from the edge of the floor, among the watchers",
+   "hour": "hot afternoon, sun through high windows"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e5260-1",
+  "fault": "The furious god of the forest, on whom the story turns, is nowhere in the plan.",
+  "set": {
+   "place": "a field before the fort's gate at the forest edge, a pit half full of hides",
+   "view": "from the pit, looking up, the huge antlered male forest god towering behind Ulfar"
+  },
+  "serious": 4
+ },
+ {
+  "id": "e5297-1",
+  "fault": "The story is set in our fort's Sewing Room, but the plan shows a tailor's shop with displays.",
+  "set": {
+   "place": "a fort sewing room with worktables, cloth rolls, fine clothes on stands and a tall mirror"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e5303-1",
+  "fault": "The story is set in the Quarry, but the plan shows the timbered entrance of a mine.",
+  "set": {
+   "place": "a deep open stone quarry with cut rock walls and a ramp leading up",
+   "view": "from the top of the ramp, everyone running up towards us",
+   "hour": "cloudy midday, dull daylight, murky air in the pit"
+  },
+  "serious": 4
+ }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "id": "e3329-1",
+  "fault": "The golem the story turns on is nowhere in the plan, so the picture may show only two mercs at a broken wall.",
+  "set": {
+   "view": "from inside the storeroom, pottery near, the golem's fist in the broken wall"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e3370-1",
+  "fault": "The place is called a zoo, but the story happens at the gate of the fort's Beast Pens.",
+  "set": {
+   "place": "the front gate of the fort's Beast Pens"
+  },
+  "serious": 3
+ }
+]

@@ -1,0 +1,55 @@
+[
+ {
+  "id": "e5059-1",
+  "fault": "The title says \"She\" for the former witch, but the plan rightly shows Jabari as a man. The plan needs no change; the title should read \"The Root He Showed Him\".",
+  "set": {},
+  "serious": 2
+ },
+ {
+  "id": "e5090-1",
+  "fault": "The place is called the Colosseum, an old name; the story is set in our Arena.",
+  "set": {
+   "place": "the Arena's sand by the beast gate"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e5095-1",
+  "fault": "The sick hermit, whom the story turns on, is missing: the view is at his bedside, but only the two mercs are planned.",
+  "set": {
+   "people": [
+    [
+     "Jun, the former healer",
+     "easterner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "Tashi, the former wanderer",
+     "catfolk",
+     "man",
+     "lean",
+     "snow leopard"
+    ],
+    [
+     "the sick old hermit in the bed",
+     "westerner",
+     "man",
+     "mature",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e5107-1",
+  "fault": "The plan shows a sand fighting arena and breaking blades, but the story is an archery contest at our Archery Range where both bows break.",
+  "set": {
+   "place": "an archery range with a far-off target and packed stands",
+   "view": "close on both bows snapping in the middle"
+  },
+  "serious": 5
+ }
+]

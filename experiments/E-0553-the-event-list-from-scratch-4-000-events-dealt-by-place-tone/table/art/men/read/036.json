@@ -1,0 +1,99 @@
+[
+ {
+  "id": "e3704-1",
+  "fault": "The story turns on the duchess dancing with Lucan, but she is not in the plan, and as a woman she cannot be shown. The dance lesson on the way can be drawn with the two men alone.",
+  "set": {
+   "place": "a grassy roadside clearing, a duchess's palace with lit windows far off",
+   "view": "full figures, Ilarion leading Lucan in a dance step",
+   "hour": "early evening, golden afterglow",
+   "mood": "playful, elegant",
+   "behind": "nobody",
+   "others": []
+  },
+  "serious": 4
+ },
+ {
+  "id": "e3723-1",
+  "fault": "The huge troll stuck on the stairs, on whom the whole story turns, is missing from the people.",
+  "set": {
+   "people": [
+    [
+     "the huge troll stuck on the well's stairs, far bigger than the men, a rope around him",
+     "orc",
+     "man",
+     "musclegut",
+     ""
+    ],
+    [
+     "the merc driving the horses",
+     "wolfkin",
+     "man",
+     "hunk",
+     "brown wolf"
+    ],
+    [
+     "the merc on the rope",
+     "southerner",
+     "man",
+     "bara",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e3736-1",
+  "fault": "The place is called the Watchtower, but the story is set at the Guard Post.",
+  "set": {
+   "place": "the top of the Guard Post over open country"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e3736-1",
+  "fault": "Torvald looks north while the theft happens in the south, at his back. Seen from behind him, the theft lies in front of his eyes.",
+  "set": {
+   "view": "from the front, he stares past us, theft far below behind his back"
+  },
+  "serious": 4
+ },
+ {
+  "id": "e3741-1",
+  "fault": "Two foreign guests whisper together in the story, but only one is among the people in front.",
+  "set": {
+   "people": [
+    [
+     "Idris, the envoy",
+     "southerner",
+     "man",
+     "chubby",
+     ""
+    ],
+    [
+     "a foreign guest",
+     "westerner",
+     "man",
+     "bear",
+     ""
+    ],
+    [
+     "the second foreign guest, whispering",
+     "northerner",
+     "man",
+     "hunk",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e3746-1",
+  "fault": "The place shows grassy burial mounds and fallen stones, not the termite city of the story.",
+  "set": {
+   "place": "a camp among the towering earthen mounds of the termite city"
+  },
+  "serious": 4
+ }
+]

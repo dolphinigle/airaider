@@ -1,0 +1,59 @@
+[
+ {
+  "id": "e0620-1",
+  "fault": "The risen dead, whom the whole story turns on, are nowhere in the plan; it shows only mercs among gravestones.",
+  "set": {
+   "view": "low, between the gravestones, skeletal dead men sinking back into their open graves"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e0663-1",
+  "fault": "The story turns on a widow, who is a woman and cannot be shown, and the plan does not say which moment to draw, so the picture shows either a woman or a charmer with nobody to charm. The return with the order works without her.",
+  "set": {
+   "place": "a rich town street corner with flower boxes",
+   "view": "medium, Elarion back with a written order and a purse of gold, Bastian grinning at him",
+   "mood": "charming, triumphant"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e0670-1",
+  "fault": "The thief's friend who flees over the roofs and is caught is missing from the plan, so Kenji has nobody to catch.",
+  "set": {
+   "people": [
+    [
+     "Thalion, the sharp-eyed merc, in the street",
+     "elf",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "Kenji, the nimble merc, on the roof",
+     "easterner",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "the thief's friend with the purse, caught by Kenji on the roof",
+     "westerner",
+     "man",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e0677-1",
+  "fault": "The story is set in the Mage's Study, but the plan shows a cellar laboratory with copper kettles, which looks like an alchemy lab or a brewery.",
+  "set": {
+   "place": "a mage's study with tall bookshelves, spell scrolls and a desk of potion flasks",
+   "view": "front, across the desk, through the rising steam"
+  },
+  "serious": 2
+ }
+]

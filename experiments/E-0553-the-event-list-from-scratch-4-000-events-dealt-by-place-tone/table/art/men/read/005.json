@@ -1,0 +1,87 @@
+[
+ {
+  "id": "e0521-1",
+  "fault": "The captain, who catches the schemer at the end of the tunnel, is missing from the plan.",
+  "set": {
+   "people": [
+    [
+     "Renwick, the scheming thrall",
+     "wolfkin",
+     "man",
+     "slender",
+     "red fox"
+    ],
+    [
+     "our captain, waiting at the tunnel mouth",
+     "dragonkin",
+     "man",
+     "bara",
+     "black dragon, tail with plates along the top"
+    ],
+    [
+     "Halvard, the loyal thrall",
+     "northerner",
+     "man",
+     "bara",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e0522-1",
+  "fault": "The skeletons with their jewelry, whom the squad fights, are nowhere in the plan.",
+  "set": {
+   "view": "low, in the thick of it, skeletons with rings and necklaces attacking"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e0549-1",
+  "fault": "The story happens in the Whipping Yard, but the plan shows an indoor stone hall with windows.",
+  "set": {
+   "place": "an open whipping yard with pillories, stone walls around it",
+   "hour": "afternoon, sunlight over the walls"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e0588-1",
+  "fault": "The court painter, whom Idris beats in the contest, is missing, so Percival looks like the rival at the second easel.",
+  "set": {
+   "people": [
+    [
+     "Idris, the former artist",
+     "southerner",
+     "man",
+     "slender",
+     ""
+    ],
+    [
+     "the court painter, the rival at the second easel",
+     "elf",
+     "man",
+     "mature",
+     ""
+    ],
+    [
+     "Percival, the merc born noble, watching",
+     "westerner",
+     "man",
+     "hunk",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e0593-1",
+  "fault": "The mercs lose our rope in our own well, but the plan puts the well in a village square.",
+  "set": {
+   "place": "a deep well in our fort's yard"
+  },
+  "serious": 2
+ }
+]
