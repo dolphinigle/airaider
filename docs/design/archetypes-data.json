@@ -90,8 +90,7 @@
    "races": [],
    "traits": [
     "Fickle",
-    "Lazy",
-    "Calm"
+    "Lazy"
    ],
    "clashes": [
     "Deceitful"
@@ -161,7 +160,6 @@
    "traits": [
     "Lustful",
     "Reckless",
-    "Proud",
     "Fickle"
    ],
    "clashes": [
@@ -184,8 +182,8 @@
    "clashes": [
     "Quiet"
    ],
-   "disposition": "Cheerful survivor",
-   "why": "Sings about everything while it happens, and prison is happening"
+   "disposition": "Dramatic",
+   "why": "Sings their own captivity, loudly and in verse"
   },
   {
    "name": "beast friend",
@@ -356,8 +354,8 @@
     "Humble",
     "Quiet"
    ],
-   "disposition": "Dramatic",
-   "why": "Their capture grows grander every time they tell it"
+   "disposition": "Snitch",
+   "why": "Was always behind the wagon, and now somebody else can take the blame"
   },
   {
    "name": "brainwashed",
@@ -366,9 +364,7 @@
    "races": [],
    "traits": [
     "Calm",
-    "Quiet",
-    "Humble",
-    "Zealous"
+    "Quiet"
    ],
    "clashes": [
     "Cynical",
@@ -438,7 +434,6 @@
    "races": [],
    "traits": [
     "Gregarious",
-    "Honest",
     "Fickle"
    ],
    "clashes": [
@@ -504,7 +499,6 @@
    "races": [],
    "traits": [
     "Fickle",
-    "Calm",
     "Honest"
    ],
    "clashes": [
@@ -555,7 +549,6 @@
    "races": [],
    "traits": [
     "Calm",
-    "Brave",
     "Quiet"
    ],
    "clashes": [
@@ -590,7 +583,7 @@
    "races": [],
    "traits": [
     "Craven",
-    "Humble"
+    "Lazy"
    ],
    "clashes": [
     "Brave"
@@ -646,8 +639,8 @@
    "clashes": [
     "Fickle"
    ],
-   "disposition": "Defiant",
-   "why": "Tells the guards every day how badly this prison is run"
+   "disposition": "Resentful",
+   "why": "Everything is done wrong here, and it is your doing"
   },
   {
    "name": "cynic",
@@ -689,7 +682,6 @@
    "races": [],
    "traits": [
     "Quiet",
-    "Humble",
     "Craven",
     "Chaste"
    ],
@@ -707,8 +699,7 @@
    "races": [],
    "traits": [
     "Cynical",
-    "Calm",
-    "Honest"
+    "Calm"
    ],
    "clashes": [
     "Zealous"
@@ -725,7 +716,7 @@
     "Reckless",
     "Brave",
     "Quiet",
-    "Calm"
+    "Cynical"
    ],
    "clashes": [
     "Craven"
@@ -829,8 +820,7 @@
    "traits": [
     "Reckless",
     "Brave",
-    "Honest",
-    "Stubborn"
+    "Honest"
    ],
    "clashes": [
     "Deceitful",
@@ -882,7 +872,6 @@
    "races": [],
    "traits": [
     "Greedy",
-    "Cynical",
     "Cruel",
     "Wrathful"
    ],
@@ -919,8 +908,7 @@
    "traits": [
     "Deceitful",
     "Craven",
-    "Greedy",
-    "Gregarious"
+    "Greedy"
    ],
    "clashes": [
     "Proud",
@@ -936,7 +924,7 @@
    "races": [],
    "traits": [
     "Greedy",
-    "Zealous"
+    "Gregarious"
    ],
    "clashes": [
     "Temperate"
@@ -1001,7 +989,6 @@
    "races": [],
    "traits": [
     "Proud",
-    "Calm",
     "Lazy"
    ],
    "clashes": [],
@@ -1015,9 +1002,7 @@
    "races": [],
    "traits": [
     "Gregarious",
-    "Reckless",
-    "Honest",
-    "Fickle"
+    "Reckless"
    ],
    "clashes": [
     "Quiet",
@@ -1155,8 +1140,7 @@
    "traits": [
     "Greedy",
     "Cynical",
-    "Cruel",
-    "Quiet"
+    "Cruel"
    ],
    "clashes": [
     "Zealous",
@@ -1179,8 +1163,8 @@
     "Cynical",
     "Proud"
    ],
-   "disposition": "Blind loyalty",
-   "why": "You are the hero they copy, so you must be right"
+   "disposition": "Devoted",
+   "why": "Their hero holds the key, and being useful to them was always the dream"
   },
   {
    "name": "himbo",
@@ -1330,7 +1314,6 @@
    "traits": [
     "Honest",
     "Chaste",
-    "Humble",
     "Kind"
    ],
    "clashes": [
@@ -1384,8 +1367,7 @@
    "traits": [
     "Cruel",
     "Wrathful",
-    "Cynical",
-    "Honest"
+    "Cynical"
    ],
    "clashes": [
     "Deceitful"
@@ -1450,8 +1432,7 @@
    "traits": [
     "Zealous",
     "Lustful",
-    "Reckless",
-    "Stubborn"
+    "Reckless"
    ],
    "clashes": [
     "Cynical"
@@ -1520,14 +1501,13 @@
    "races": [],
    "traits": [
     "Proud",
-    "Stubborn",
-    "Honest"
+    "Stubborn"
    ],
    "clashes": [
     "Humble"
    ],
-   "disposition": "Defiant",
-   "why": "Obeys the order, then explains what was wrong with it"
+   "disposition": "Still in charge",
+   "why": "Corrects the guards, and waits for them to do it properly"
   },
   {
    "name": "kuudere",
@@ -1537,7 +1517,6 @@
    "traits": [
     "Calm",
     "Quiet",
-    "Kind",
     "Patient"
    ],
    "clashes": [
@@ -1545,8 +1524,8 @@
     "Fickle",
     "Wrathful"
    ],
-   "disposition": "Enduring",
-   "why": "Feels all of it, and sees no use in saying so"
+   "disposition": "Cold",
+   "why": "Showed nothing before, and shows you even less now"
   },
   {
    "name": "laid-back",
@@ -1589,8 +1568,7 @@
    "traits": [
     "Quiet",
     "Stubborn",
-    "Cynical",
-    "Brave"
+    "Cynical"
    ],
    "clashes": [
     "Gregarious"
@@ -1647,8 +1625,8 @@
     "Chaste",
     "Quiet"
    ],
-   "disposition": "Cheerful survivor",
-   "why": "Loves life too loudly for a wall to quiet it"
+   "disposition": "Charmer",
+   "why": "Loves love, and the guards are people too"
   },
   {
    "name": "mad scientist",
@@ -1664,8 +1642,8 @@
    "clashes": [
     "Lazy"
    ],
-   "disposition": "Dramatic",
-   "why": "\"They called me mad!\" And now they have chained the genius"
+   "disposition": "Schemer",
+   "why": "Is building something from spoons, and it is not for eating"
   },
   {
    "name": "manipulator",
@@ -1692,8 +1670,7 @@
    "races": [],
    "traits": [
     "Lustful",
-    "Reckless",
-    "Diligent"
+    "Humble"
    ],
    "clashes": [
     "Craven",
@@ -1742,8 +1719,7 @@
    "races": [],
    "traits": [
     "Fickle",
-    "Wrathful",
-    "Reckless"
+    "Wrathful"
    ],
    "clashes": [
     "Calm",
@@ -1759,8 +1735,7 @@
    "races": [],
    "traits": [
     "Quiet",
-    "Deceitful",
-    "Calm"
+    "Deceitful"
    ],
    "clashes": [
     "Gregarious",
@@ -1828,8 +1803,7 @@
    "races": [],
    "traits": [
     "Craven",
-    "Cynical",
-    "Humble"
+    "Cynical"
    ],
    "clashes": [
     "Calm",
@@ -1847,7 +1821,6 @@
    "traits": [
     "Kind",
     "Humble",
-    "Diligent",
     "Patient"
    ],
    "clashes": [
@@ -1866,8 +1839,7 @@
    "traits": [
     "Zealous",
     "Stubborn",
-    "Quiet",
-    "Diligent"
+    "Quiet"
    ],
    "clashes": [
     "Fickle",
@@ -1900,15 +1872,14 @@
    "traits": [
     "Patient",
     "Diligent",
-    "Calm",
-    "Temperate"
+    "Calm"
    ],
    "clashes": [
     "Reckless",
     "Fickle"
    ],
-   "disposition": "Protector",
-   "why": "Grumbles at the young captives, and counts them twice"
+   "disposition": "Enduring",
+   "why": "Has outlived worse than this, and will outlive this"
   },
   {
    "name": "onee-san",
@@ -1958,8 +1929,8 @@
    "clashes": [
     "Deceitful"
    ],
-   "disposition": "Unruffled",
-   "why": "Finds prison one more strange custom to write down"
+   "disposition": "Longing",
+   "why": "Home was very far away already, and now nobody is taking them back"
   },
   {
    "name": "paper tiger",
@@ -1969,7 +1940,6 @@
    "traits": [
     "Craven",
     "Deceitful",
-    "Proud",
     "Wrathful"
    ],
    "clashes": [
@@ -1986,8 +1956,7 @@
    "races": [],
    "traits": [
     "Craven",
-    "Cynical",
-    "Quiet"
+    "Cynical"
    ],
    "clashes": [
     "Gregarious"
@@ -2020,9 +1989,7 @@
    "races": [],
    "traits": [
     "Diligent",
-    "Stubborn",
-    "Proud",
-    "Patient"
+    "Stubborn"
    ],
    "clashes": [
     "Lazy",
@@ -2106,8 +2073,7 @@
    "races": [],
    "traits": [
     "Diligent",
-    "Humble",
-    "Zealous"
+    "Humble"
    ],
    "clashes": [
     "Cynical"
@@ -2158,8 +2124,7 @@
    "traits": [
     "Deceitful",
     "Greedy",
-    "Reckless",
-    "Brave"
+    "Reckless"
    ],
    "clashes": [
     "Cruel"
@@ -2174,14 +2139,13 @@
    "races": [],
    "traits": [
     "Humble",
-    "Honest",
     "Craven"
    ],
    "clashes": [
     "Cynical"
    ],
-   "disposition": "Docile",
-   "why": "Does not know how anything works here, so does what they are told"
+   "disposition": "Fearful",
+   "why": "Was new to all of it, and then this happened"
   },
   {
    "name": "ruthless pragmatist",
@@ -2191,8 +2155,7 @@
    "traits": [
     "Cynical",
     "Cruel",
-    "Calm",
-    "Diligent"
+    "Calm"
    ],
    "clashes": [
     "Kind",
@@ -2209,7 +2172,6 @@
    "traits": [
     "Cruel",
     "Patient",
-    "Calm",
     "Lustful"
    ],
    "clashes": [
@@ -2259,8 +2221,7 @@
    "traits": [
     "Deceitful",
     "Patient",
-    "Calm",
-    "Diligent"
+    "Cynical"
    ],
    "clashes": [
     "Honest",
@@ -2276,8 +2237,7 @@
    "races": [],
    "traits": [
     "Lustful",
-    "Deceitful",
-    "Quiet"
+    "Deceitful"
    ],
    "clashes": [
     "Chaste"
@@ -2309,8 +2269,7 @@
    "races": [],
    "traits": [
     "Gregarious",
-    "Proud",
-    "Brave"
+    "Proud"
    ],
    "clashes": [
     "Quiet",
@@ -2379,8 +2338,7 @@
    "races": [],
    "traits": [
     "Lazy",
-    "Deceitful",
-    "Calm"
+    "Deceitful"
    ],
    "clashes": [
     "Diligent",
@@ -2396,8 +2354,7 @@
    "races": [],
    "traits": [
     "Deceitful",
-    "Gregarious",
-    "Calm"
+    "Gregarious"
    ],
    "clashes": [
     "Quiet",
@@ -2419,8 +2376,8 @@
     "Humble",
     "Honest"
    ],
-   "disposition": "Schemer",
-   "why": "Sure they are cleverer than every guard, so plots an escape"
+   "disposition": "Still in charge",
+   "why": "The cleverest person in the room can hardly be the thrall"
   },
   {
    "name": "smug tease",
@@ -2429,8 +2386,7 @@
    "races": [],
    "traits": [
     "Proud",
-    "Lustful",
-    "Gregarious"
+    "Lustful"
    ],
    "clashes": [
     "Humble",
@@ -2529,8 +2485,7 @@
    "races": [],
    "traits": [
     "Deceitful",
-    "Patient",
-    "Calm"
+    "Patient"
    ],
    "clashes": [
     "Wrathful",
@@ -2582,8 +2537,7 @@
    "traits": [
     "Kind",
     "Diligent",
-    "Gregarious",
-    "Stubborn"
+    "Gregarious"
    ],
    "clashes": [
     "Cruel",
@@ -2604,8 +2558,8 @@
    "clashes": [
     "Quiet"
    ],
-   "disposition": "Cheerful survivor",
-   "why": "Likes people, so keeps everyone laughing, guards too"
+   "disposition": "Charmer",
+   "why": "Teases the guards until they smile, half for a plan and half for fun"
   },
   {
    "name": "the reliable one",
@@ -2615,7 +2569,7 @@
    "traits": [
     "Calm",
     "Diligent",
-    "Patient",
+    "Honest",
     "Humble"
    ],
    "clashes": [
@@ -2670,7 +2624,6 @@
    "traits": [
     "Brave",
     "Reckless",
-    "Gregarious",
     "Chaste"
    ],
    "clashes": [
@@ -2688,8 +2641,7 @@
    "traits": [
     "Stubborn",
     "Brave",
-    "Temperate",
-    "Calm"
+    "Temperate"
    ],
    "clashes": [
     "Craven"
@@ -2757,8 +2709,8 @@
    "traits": [
     "Wrathful",
     "Stubborn",
-    "Patient",
-    "Quiet"
+    "Cruel",
+    "Patient"
    ],
    "clashes": [
     "Kind",
@@ -2782,8 +2734,8 @@
     "Calm",
     "Craven"
    ],
-   "disposition": "Violent",
-   "why": "Walls make them itch until they hit something"
+   "disposition": "Defiant",
+   "why": "Walls make them itch and rules make them laugh, yours too"
   },
   {
    "name": "workaholic",
@@ -2792,7 +2744,6 @@
    "races": [],
    "traits": [
     "Diligent",
-    "Stubborn",
     "Temperate",
     "Zealous"
    ],

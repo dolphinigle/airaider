@@ -112,7 +112,7 @@ t = t[:t.index(mark)].rstrip('\n') if mark in t else t.rstrip('\n')
 own = lambda a: f" ({a['gender']} only)" if a['gender'] != 'any' else ' (elf and dragonkin only)' if a['races'] else ''
 t += '\n\n'+mark+"""
 
-**The thrall side is accepted, 2026-12-29 (D-1103 points 3813, @P@). The traits were done again after it (points 3818, 3823) and wait for the designer.** Made by E-0746 `build.py` from its `remap.txt`: change that file, never this table. The same as data for the game: [archetypes-data.json](archetypes-data.json).
+**The thrall side is accepted, 2026-12-29 (D-1103 points 3813, @P@). The traits were done again after it (points 3818, 3823, 3827) and wait for the designer, and so do the 14 thralls changed in a last check (E-0746 `thrall-check.txt`).** Made by E-0746 `build.py` from its `remap.txt`: change that file, never this table. The same as data for the game: [archetypes-data.json](archetypes-data.json).
 
 - **The traits** are the first things you would say about the person, two to four each. They decide who can get an archetype: the game tries to find a first archetype that matches two of a merc's traits; when none does, it deals one that matches one. It never goes to a merc with a trait under "Never with", or with the opposite of one of its own traits.
 - **As a thrall:** what being locked up does to this person, never how they talk. That is how a new archetype gets its disposition too.

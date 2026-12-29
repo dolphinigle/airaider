@@ -22,7 +22,7 @@
    "family": "Proud",
    "who": "Believes the only real crime is ugliness. Would forgive a murder if the room had been lit well.",
    "races": [],
-   "per1000": 2.0
+   "per1000": 2.4
   },
   {
    "name": "affably evil",
@@ -48,14 +48,13 @@
    "family": "Dangerous",
    "who": "Holds the door for you, remembers your birthday, and has buried people for less than bad service. Sees no contradiction.",
    "races": [],
-   "per1000": 5.5
+   "per1000": 8.3
   },
   {
    "name": "airhead",
    "traits": [
     "Fickle",
-    "Lazy",
-    "Calm"
+    "Lazy"
    ],
    "clashes": [
     "Deceitful"
@@ -73,7 +72,7 @@
    "family": "Loud and cheerful",
    "who": "Floats through life and somehow lands softly. Forgets where they are going and enjoys the way there.",
    "races": [],
-   "per1000": 6.0
+   "per1000": 3.4
   },
   {
    "name": "aloof prince",
@@ -100,7 +99,7 @@
    "family": "Proud",
    "who": "Everyone looks at him, and he looks at no one. Was taught to be correct with all people and close to none, and has been lonely so long that it feels like good posture.",
    "races": [],
-   "per1000": 4.5
+   "per1000": 4.9
   },
   {
    "name": "ambitious",
@@ -127,7 +126,7 @@
    "family": "Proud",
    "who": "Was nobody once, and has sworn never to be that again. Counts every handshake as a step.",
    "races": [],
-   "per1000": 4.7
+   "per1000": 5.6
   },
   {
    "name": "ancient one",
@@ -156,14 +155,13 @@
     "elf",
     "dragonkin"
    ],
-   "per1000": 0.4
+   "per1000": 0.5
   },
   {
    "name": "bad boy",
    "traits": [
     "Lustful",
     "Reckless",
-    "Proud",
     "Fickle"
    ],
    "clashes": [
@@ -183,7 +181,7 @@
    "family": "Grumbling and sharp",
    "who": "Has charm, a grin and no respect for any rule. Everybody was warned about him, and they come anyway.",
    "races": [],
-   "per1000": 4.3
+   "per1000": 2.6
   },
   {
    "name": "bard",
@@ -195,7 +193,7 @@
    "clashes": [
     "Quiet"
    ],
-   "thrall": "Cheerful survivor",
+   "thrall": "Dramatic",
    "new": true,
    "why": "Sings to everyone, and improves the truth",
    "before": [
@@ -203,12 +201,12 @@
     "Deceitful"
    ],
    "was": "",
-   "move": "Sings about everything while it happens, and prison is happening",
+   "move": "Sings their own captivity, loudly and in verse",
    "gender": "any",
    "family": "Drama",
    "who": "Turns everything into a song while it is still happening. Truth is welcome in it, as long as it rhymes.",
    "races": [],
-   "per1000": 4.4
+   "per1000": 4.8
   },
   {
    "name": "beast friend",
@@ -233,7 +231,7 @@
    "family": "Kind hearts",
    "who": "Never met an animal they didn't like, or one that didn't come along home. Understands horses at once, and people after a while.",
    "races": [],
-   "per1000": 4.2
+   "per1000": 5.4
   },
   {
    "name": "berserker",
@@ -261,7 +259,7 @@
    "family": "Dangerous",
    "who": "Something red gets out when the fighting starts, and they never remember enough of it. Keeps their hands folded at supper.",
    "races": [],
-   "per1000": 8.3
+   "per1000": 8.5
   },
   {
    "name": "big brother",
@@ -288,7 +286,7 @@
    "family": "Kind hearts",
    "who": "Thinks looking after the others is simply what the older one does. Teaches by joking, and by a punch on the shoulder.",
    "races": [],
-   "per1000": 1.9
+   "per1000": 2.2
   },
   {
    "name": "bimbo",
@@ -316,7 +314,7 @@
    "family": "Loud and cheerful",
    "who": "Gorgeous, sexy and dressed to be looked at, with nothing at all going on upstairs. Lives for pretty things, compliments and fun, wants everybody to have some too, and is far too sweet for anyone to mind.",
    "races": [],
-   "per1000": 5.4
+   "per1000": 5.3
   },
   {
    "name": "blind loyalist",
@@ -343,7 +341,7 @@
    "family": "Eager and earnest",
    "who": "Finds it restful that somebody else decides. If you ordered it, it was right.",
    "races": [],
-   "per1000": 3.3
+   "per1000": 4.6
   },
   {
    "name": "blood knight",
@@ -369,7 +367,7 @@
    "family": "Dangerous",
    "who": "Is only truly happy with somebody trying to kill them. Bears no grudge against the people who try.",
    "races": [],
-   "per1000": 2.8
+   "per1000": 3.1
   },
   {
    "name": "blunt",
@@ -394,7 +392,7 @@
    "family": "Grumbling and sharp",
    "who": "Thinks lies are a waste of everybody's time, polite ones above all. Means no harm, and is honestly puzzled by tears.",
    "races": [],
-   "per1000": 1.4
+   "per1000": 2.0
   },
   {
    "name": "boisterous bruiser",
@@ -421,7 +419,7 @@
    "family": "Loud and cheerful",
    "who": "Likes a fight the way others like a dance, and the drink with the losers even more. Has never disliked anybody they have hit.",
    "races": [],
-   "per1000": 7.1
+   "per1000": 8.5
   },
   {
    "name": "born leader",
@@ -448,7 +446,7 @@
    "family": "Proud",
    "who": "Has never asked to be in charge, and has never been in a room where they were not. Carries everyone's worries under their own coat.",
    "races": [],
-   "per1000": 3.5
+   "per1000": 6.6
   },
   {
    "name": "braggart",
@@ -462,7 +460,7 @@
     "Humble",
     "Quiet"
    ],
-   "thrall": "Dramatic",
+   "thrall": "Snitch",
    "new": false,
    "why": "",
    "before": [
@@ -470,21 +468,19 @@
     "Proud",
     "Deceitful"
    ],
-   "was": "",
-   "move": "Their capture grows grander every time they tell it",
+   "was": "Dramatic",
+   "move": "Was always behind the wagon, and now somebody else can take the blame",
    "gender": "any",
    "family": "Drama",
    "who": "Tells the story so well that they were nearly there. Is somewhere behind the wagon when it happens again.",
    "races": [],
-   "per1000": 9.3
+   "per1000": 12.7
   },
   {
    "name": "brainwashed",
    "traits": [
     "Calm",
-    "Quiet",
-    "Humble",
-    "Zealous"
+    "Quiet"
    ],
    "clashes": [
     "Cynical",
@@ -504,7 +500,7 @@
    "family": "Eager and earnest",
    "who": "Somebody took their will apart long ago and left a smile in its place. Now and then something of their own looks out, and they do not know what to do with it.",
    "races": [],
-   "per1000": 8.3
+   "per1000": 2.2
   },
   {
    "name": "bully",
@@ -530,7 +526,7 @@
    "family": "Grumbling and sharp",
    "who": "Was the small one, once. Has made sure that nobody will ever think so again.",
    "races": [],
-   "per1000": 6.2
+   "per1000": 6.4
   },
   {
    "name": "by-the-book",
@@ -558,7 +554,7 @@
    "family": "Eager and earnest",
    "who": "Once saw what happens when people skip a step. Keeps to the rules so firmly that nobody knows what they would like themselves.",
    "races": [],
-   "per1000": 6.1
+   "per1000": 7.3
   },
   {
    "name": "casanova",
@@ -586,13 +582,12 @@
    "family": "Charmers",
    "who": "Means every word for as long as it takes to say it. Has a letter from every town and an answer to none.",
    "races": [],
-   "per1000": 8.2
+   "per1000": 8.7
   },
   {
    "name": "chatterbox",
    "traits": [
     "Gregarious",
-    "Honest",
     "Fickle"
    ],
    "clashes": [
@@ -611,7 +606,7 @@
    "family": "Loud and cheerful",
    "who": "Cannot leave a silence alone. Means to say one thing, and has said nine before remembering what it was.",
    "races": [],
-   "per1000": 4.7
+   "per1000": 2.7
   },
   {
    "name": "chuunibyou",
@@ -636,7 +631,7 @@
    "family": "Drama",
    "who": "Is quite sure that a dark power sleeps in their left arm. It has not woken yet, but the bandage looks good.",
    "races": [],
-   "per1000": 2.0
+   "per1000": 2.4
   },
   {
    "name": "chuunibyou hero",
@@ -663,7 +658,7 @@
    "family": "Drama",
    "who": "Is the chosen one, and is only waiting for somebody to notice. Would truly throw themselves in front of a dragon.",
    "races": [],
-   "per1000": 7.4
+   "per1000": 9.3
   },
   {
    "name": "chuunibyou villain",
@@ -688,13 +683,12 @@
    "family": "Drama",
    "who": "Has sworn to rule the world in darkness, right after feeding the cat. Would be horrified if anybody really got hurt.",
    "races": [],
-   "per1000": 2.0
+   "per1000": 2.4
   },
   {
    "name": "cloudcuckoolander",
    "traits": [
     "Fickle",
-    "Calm",
     "Honest"
    ],
    "clashes": [
@@ -713,7 +707,7 @@
    "family": "Loud and cheerful",
    "who": "Lives next door to the world the rest of us use. About once a week says something that solves everything.",
    "races": [],
-   "per1000": 6.3
+   "per1000": 5.2
   },
   {
    "name": "consummate professional",
@@ -740,7 +734,7 @@
    "family": "Cool and quiet",
    "who": "Takes pride in one thing: it was done right, and nobody had to ask twice. What they do after work is nobody's concern.",
    "races": [],
-   "per1000": 7.9
+   "per1000": 11.0
   },
   {
    "name": "control freak",
@@ -766,13 +760,12 @@
    "family": "Proud",
    "who": "Once let somebody else handle it, and has not slept well since. Is kind, as long as everything stays in its place.",
    "races": [],
-   "per1000": 3.3
+   "per1000": 4.1
   },
   {
    "name": "cool guy/girl",
    "traits": [
     "Calm",
-    "Brave",
     "Quiet"
    ],
    "clashes": [
@@ -792,7 +785,7 @@
    "family": "Cool and quiet",
    "who": "Makes everything look easy, and shrugs when people stare. Never tries to be cool, which is why it works.",
    "races": [],
-   "per1000": 3.1
+   "per1000": 2.2
   },
   {
    "name": "country soul",
@@ -820,13 +813,13 @@
    "family": "Kind hearts",
    "who": "Grew up between cows and barley, and took the good sense of it along. Writes home every week, and means to go back when the work is done.",
    "races": [],
-   "per1000": 6.9
+   "per1000": 8.0
   },
   {
    "name": "coward",
    "traits": [
     "Craven",
-    "Humble"
+    "Lazy"
    ],
    "clashes": [
     "Brave"
@@ -844,7 +837,7 @@
    "family": "Shy and worried",
    "who": "Knows exactly what a sword can do, and wants no part of it. Has stayed alive this long by always knowing where the door is.",
    "races": [],
-   "per1000": 2.5
+   "per1000": 5.1
   },
   {
    "name": "crusader",
@@ -871,7 +864,7 @@
    "family": "Faith and honour",
    "who": "Carries the faith into battle, because somebody must. Prays best with a sword in hand, and sleeps well the night before.",
    "races": [],
-   "per1000": 9.8
+   "per1000": 10.3
   },
   {
    "name": "crybaby",
@@ -896,7 +889,7 @@
    "family": "Drama",
    "who": "Has tears for everything: goodbyes, puppies, a really good soup. Cries through the whole fight, and is still standing at the end of it.",
    "races": [],
-   "per1000": 3.2
+   "per1000": 4.5
   },
   {
    "name": "curmudgeon",
@@ -909,7 +902,7 @@
    "clashes": [
     "Fickle"
    ],
-   "thrall": "Defiant",
+   "thrall": "Resentful",
    "new": false,
    "why": "",
    "before": [
@@ -917,12 +910,12 @@
     "Stubborn"
    ],
    "was": "Resigned",
-   "move": "Tells the guards every day how badly this prison is run",
+   "move": "Everything is done wrong here, and it is your doing",
    "gender": "any",
    "family": "Grumbling and sharp",
    "who": "Remembers when things were done properly, and will tell you about it. There is good advice in there, if you wait for the end.",
    "races": [],
-   "per1000": 7.0
+   "per1000": 9.8
   },
   {
    "name": "cynic",
@@ -946,7 +939,7 @@
    "family": "Grumbling and sharp",
    "who": "Believed in something once and will not tell you what it was. Has expected the worst ever since, and been right enough to keep going.",
    "races": [],
-   "per1000": 1.8
+   "per1000": 1.9
   },
   {
    "name": "daddy",
@@ -974,13 +967,12 @@
    "family": "Kind hearts",
    "who": "Older, broad and calm, the one everybody feels safe behind. Raised children once, or wishes he had, and now has a company of them. Is strict about rest and food, proud of every one of you, and has not noticed that people look at him.",
    "races": [],
-   "per1000": 3.2
+   "per1000": 4.0
   },
   {
    "name": "dandere",
    "traits": [
     "Quiet",
-    "Humble",
     "Craven",
     "Chaste"
    ],
@@ -1002,14 +994,13 @@
    "family": "Shy and worried",
    "who": "Has plenty to say, and nobody they dare say it to yet. Once they trust you, you will hear all of it.",
    "races": [],
-   "per1000": 7.6
+   "per1000": 5.6
   },
   {
    "name": "deadpan snarker",
    "traits": [
     "Cynical",
-    "Calm",
-    "Honest"
+    "Calm"
    ],
    "clashes": [
     "Zealous"
@@ -1027,7 +1018,7 @@
    "family": "Grumbling and sharp",
    "who": "Noticed long ago that shouting never helped, and remarks at least pass the time. Is having more fun than their face lets on.",
    "races": [],
-   "per1000": 5.1
+   "per1000": 2.6
   },
   {
    "name": "death seeker",
@@ -1035,7 +1026,7 @@
     "Reckless",
     "Brave",
     "Quiet",
-    "Calm"
+    "Cynical"
    ],
    "clashes": [
     "Craven"
@@ -1053,7 +1044,7 @@
    "family": "Cool and quiet",
    "who": "Stopped being afraid some time ago, along with most other things. Would be surprised, and a little annoyed, to find something worth staying for.",
    "races": [],
-   "per1000": 8.7
+   "per1000": 10.7
   },
   {
    "name": "delinquent",
@@ -1080,7 +1071,7 @@
    "family": "Grumbling and sharp",
    "who": "Was told they were no good so often that they made it a job. Would fight ten people for their gang, and this is the gang. Feeds stray cats when nobody is looking.",
    "races": [],
-   "per1000": 10.3
+   "per1000": 10.5
   },
   {
    "name": "deredere",
@@ -1106,7 +1097,7 @@
    "family": "Kind hearts",
    "who": "Likes people, all of them, right away, and sees no reason to hide it. A bad mood never lasts past breakfast.",
    "races": [],
-   "per1000": 3.6
+   "per1000": 4.3
   },
   {
    "name": "disciplinarian",
@@ -1133,7 +1124,7 @@
    "family": "Proud",
    "who": "Believes that order kept them alive and will keep you alive too. Never asks for anything they do not do first.",
    "races": [],
-   "per1000": 3.4
+   "per1000": 4.2
   },
   {
    "name": "doormat",
@@ -1160,7 +1151,7 @@
    "family": "Eager and earnest",
    "who": "Is afraid that people will leave if they ever say no. Has three people's chores to do tonight.",
    "races": [],
-   "per1000": 10.5
+   "per1000": 11.7
   },
   {
    "name": "drunkard",
@@ -1184,15 +1175,14 @@
    "family": "Coin and comfort",
    "who": "Is good company until the bottle is empty, and better company until the next one. Never drinks alone if you are anywhere near.",
    "races": [],
-   "per1000": 5.3
+   "per1000": 5.4
   },
   {
    "name": "dumb muscle",
    "traits": [
     "Reckless",
     "Brave",
-    "Honest",
-    "Stubborn"
+    "Honest"
    ],
    "clashes": [
     "Deceitful",
@@ -1211,7 +1201,7 @@
    "family": "Loud and cheerful",
    "who": "Has met few problems that did not give way when pushed. Is a little proud of that, and happy to push for you.",
    "races": [],
-   "per1000": 5.7
+   "per1000": 4.1
   },
   {
    "name": "earnest rookie",
@@ -1238,7 +1228,7 @@
    "family": "Eager and earnest",
    "who": "Knows they are the greenest one here, and means to change that by trying harder than anyone. Gets up every time they are knocked down.",
    "races": [],
-   "per1000": 7.5
+   "per1000": 8.8
   },
   {
    "name": "empty one",
@@ -1266,13 +1256,12 @@
    "family": "Cool and quiet",
    "who": "Feels nothing at all, and has known it since childhood. Studies what others do with their faces and copies it, never quite right. Means no harm, which is hard to believe at night.",
    "races": [],
-   "per1000": 3.8
+   "per1000": 7.2
   },
   {
    "name": "envious one",
    "traits": [
     "Greedy",
-    "Cynical",
     "Cruel",
     "Wrathful"
    ],
@@ -1294,7 +1283,7 @@
    "family": "Grumbling and sharp",
    "who": "Counts what the others got. Has plenty, and it goes sour the moment somebody else has the same.",
    "races": [],
-   "per1000": 9.3
+   "per1000": 6.9
   },
   {
    "name": "femme fatale",
@@ -1320,15 +1309,14 @@
    "family": "Charmers",
    "who": "Learned that men with swords will put them down for the right smile. Has not needed her own knife in years, and keeps it sharp.",
    "races": [],
-   "per1000": 5.0
+   "per1000": 5.1
   },
   {
    "name": "flatterer",
    "traits": [
     "Deceitful",
     "Craven",
-    "Greedy",
-    "Gregarious"
+    "Greedy"
    ],
    "clashes": [
     "Proud",
@@ -1347,13 +1335,13 @@
    "family": "Sly",
    "who": "Learned that big people like to hear they are big, and has eaten well ever since. Is terrified of the day someone asks for their own opinion.",
    "races": [],
-   "per1000": 10.1
+   "per1000": 7.7
   },
   {
    "name": "foodie",
    "traits": [
     "Greedy",
-    "Zealous"
+    "Gregarious"
    ],
    "clashes": [
     "Temperate"
@@ -1371,7 +1359,7 @@
    "family": "Coin and comfort",
    "who": "Remembers every good meal, and plans the next one during this one. Would walk three days for the right soup.",
    "races": [],
-   "per1000": 4.2
+   "per1000": 2.3
   },
   {
    "name": "free spirit",
@@ -1396,7 +1384,7 @@
    "family": "Loud and cheerful",
    "who": "Left home on the first warm day and never wrote down the way back. Stays with the company because nobody here has locked a door.",
    "races": [],
-   "per1000": 5.5
+   "per1000": 5.7
   },
   {
    "name": "freeloader",
@@ -1420,7 +1408,7 @@
    "family": "Coin and comfort",
    "who": "Has not paid for a meal in years, and has made friends at every one. Truly believes it all evens out.",
    "races": [],
-   "per1000": 5.3
+   "per1000": 5.5
   },
   {
    "name": "gambler",
@@ -1446,13 +1434,12 @@
    "family": "Coin and comfort",
    "who": "Feels most alive while the coin is in the air. Has won three houses and slept in none of them.",
    "races": [],
-   "per1000": 9.2
+   "per1000": 9.6
   },
   {
    "name": "genius",
    "traits": [
     "Proud",
-    "Calm",
     "Lazy"
    ],
    "clashes": [],
@@ -1469,15 +1456,13 @@
    "family": "Proud",
    "who": "Saw the answer a while ago and is waiting for the rest of us. Secretly hopes that one day somebody will keep up.",
    "races": [],
-   "per1000": 5.0
+   "per1000": 2.7
   },
   {
    "name": "genki",
    "traits": [
     "Gregarious",
-    "Reckless",
-    "Honest",
-    "Fickle"
+    "Reckless"
    ],
    "clashes": [
     "Quiet",
@@ -1498,7 +1483,7 @@
    "family": "Loud and cheerful",
    "who": "Has more energy than one body can hold. Thinks a day without running somewhere is a day lost.",
    "races": [],
-   "per1000": 6.5
+   "per1000": 1.8
   },
   {
    "name": "gentle giant",
@@ -1526,7 +1511,7 @@
    "family": "Kind hearts",
    "who": "Has been too big for every chair and doorway, and is afraid of breaking what they touch. Would rather be thanked for carrying something than feared for hitting it.",
    "races": [],
-   "per1000": 6.5
+   "per1000": 8.8
   },
   {
    "name": "gentleman",
@@ -1552,7 +1537,7 @@
    "family": "Kind hearts",
    "who": "Believes good manners cost nothing and are owed to everyone, enemies too. Would rather lose than be rude.",
    "races": [],
-   "per1000": 3.9
+   "per1000": 4.0
   },
   {
    "name": "glutton",
@@ -1603,7 +1588,7 @@
    "family": "Grumbling and sharp",
    "who": "Complains about everything, so that nobody notices how much they do. Has never once let anyone down, and hates it being mentioned.",
    "races": [],
-   "per1000": 8.3
+   "per1000": 10.6
   },
   {
    "name": "gyaru",
@@ -1632,7 +1617,7 @@
    "family": "Loud and cheerful",
    "who": "Decided that life is for looking good and having fun, and was right about both. Judges nobody, and makes friends with the grumpiest person in the room.",
    "races": [],
-   "per1000": 4.5
+   "per1000": 4.8
   },
   {
    "name": "hajidere",
@@ -1658,7 +1643,7 @@
    "family": "Shy and worried",
    "who": "Is good company until somebody says something nice. Then every word they know leaves the room.",
    "races": [],
-   "per1000": 5.3
+   "per1000": 6.0
   },
   {
    "name": "haunted veteran",
@@ -1684,15 +1669,14 @@
    "family": "Cool and quiet",
    "who": "The war ended years ago, for everybody else. Is steady as a wall until a door slams.",
    "races": [],
-   "per1000": 3.7
+   "per1000": 4.7
   },
   {
    "name": "heartless sellsword",
    "traits": [
     "Greedy",
     "Cynical",
-    "Cruel",
-    "Quiet"
+    "Cruel"
    ],
    "clashes": [
     "Zealous",
@@ -1712,7 +1696,7 @@
    "family": "Coin and comfort",
    "who": "Sells a sword arm by the day, and nothing else is for sale. Has seen what happens to people who fight for more than money.",
    "races": [],
-   "per1000": 11.1
+   "per1000": 5.9
   },
   {
    "name": "hero worshipper",
@@ -1725,7 +1709,7 @@
     "Cynical",
     "Proud"
    ],
-   "thrall": "Blind loyalty",
+   "thrall": "Devoted",
    "new": false,
    "why": "",
    "before": [
@@ -1733,13 +1717,13 @@
     "Gregarious",
     "Zealous"
    ],
-   "was": "Devoted",
-   "move": "You are the hero they copy, so you must be right",
+   "was": "",
+   "move": "Their hero holds the key, and being useful to them was always the dream",
    "gender": "any",
    "family": "Eager and earnest",
    "who": "Once saw somebody do something brave, and has tried to be that person ever since. In this company, that person is you.",
    "races": [],
-   "per1000": 4.3
+   "per1000": 5.4
   },
   {
    "name": "himbo",
@@ -1767,7 +1751,7 @@
    "family": "Loud and cheerful",
    "who": "Big, gorgeous and happy, with nothing at all going on upstairs and no worry about it. Loves to help, and has usually started before he hears what with. If you are his friend, you are his friend for good.",
    "races": [],
-   "per1000": 3.8
+   "per1000": 4.4
   },
   {
    "name": "himedere",
@@ -1794,7 +1778,7 @@
    "family": "Proud",
    "who": "Is a princess, whatever anybody's papers say, and expects to be treated as one. Goes red and quiet when somebody is kind to her without being told to.",
    "races": [],
-   "per1000": 4.5
+   "per1000": 4.8
   },
   {
    "name": "hinedere",
@@ -1819,7 +1803,7 @@
    "family": "Grumbling and sharp",
    "who": "Expected better of the world and will not let it forget. Looks down on everyone, and somehow is always there when needed.",
    "races": [],
-   "per1000": 2.7
+   "per1000": 2.6
   },
   {
    "name": "honor-bound",
@@ -1846,7 +1830,7 @@
    "family": "Faith and honour",
    "who": "Gave their word on something, years ago, and has never been free since, or wanted to be. Would hang for a promise made to a goat.",
    "races": [],
-   "per1000": 3.0
+   "per1000": 4.2
   },
   {
    "name": "hot-blooded",
@@ -1873,7 +1857,7 @@
    "family": "Loud and cheerful",
    "who": "Lives with the whole heart at the front. Would rather burn out for a good cause than sit safely beside it.",
    "races": [],
-   "per1000": 6.0
+   "per1000": 6.5
   },
   {
    "name": "hothead",
@@ -1899,7 +1883,7 @@
    "family": "Grumbling and sharp",
    "who": "Has a very short fuse and one sore spot, and people keep finding it. Is over it a minute later, and wonders why everyone went quiet.",
    "races": [],
-   "per1000": 4.0
+   "per1000": 5.0
   },
   {
    "name": "ice queen/king",
@@ -1927,7 +1911,7 @@
    "family": "Cool and quiet",
    "who": "Let somebody close once, and decided against a second time. Is proud of the distance, and measures it daily.",
    "races": [],
-   "per1000": 10.5
+   "per1000": 11.2
   },
   {
    "name": "idealist",
@@ -1954,14 +1938,13 @@
    "family": "Eager and earnest",
    "who": "Is sure that people are good and the world can be mended, and has been wrong often without ever minding. Would share their last bread with a bandit.",
    "races": [],
-   "per1000": 4.9
+   "per1000": 5.9
   },
   {
    "name": "innocent",
    "traits": [
     "Honest",
     "Chaste",
-    "Humble",
     "Kind"
    ],
    "clashes": [
@@ -1983,7 +1966,7 @@
    "family": "Kind hearts",
    "who": "Sees the best in everybody because nobody has taught them otherwise yet. Is fooled easily and never holds it against anyone.",
    "races": [],
-   "per1000": 7.4
+   "per1000": 5.5
   },
   {
    "name": "inudere",
@@ -2010,7 +1993,7 @@
    "family": "Kind hearts",
    "who": "Has the heart of a puppy: picks one person and follows them from room to room. Has never wanted anything so much as to hear \"well done\" and get a pat on the head.",
    "races": [],
-   "per1000": 11.4
+   "per1000": 12.4
   },
   {
    "name": "jaded",
@@ -2035,15 +2018,14 @@
    "family": "Cool and quiet",
    "who": "Has heard every promise, seen every wonder, and slept through a few of them. Goes on out of habit, and the habit is stronger than they think.",
    "races": [],
-   "per1000": 6.5
+   "per1000": 7.4
   },
   {
    "name": "jerk",
    "traits": [
     "Cruel",
     "Wrathful",
-    "Cynical",
-    "Honest"
+    "Cynical"
    ],
    "clashes": [
     "Deceitful"
@@ -2061,7 +2043,7 @@
    "family": "Grumbling and sharp",
    "who": "Hits first with words, so that nobody gets close enough to do it to them. Would be hurt to know how few people mind.",
    "races": [],
-   "per1000": 9.5
+   "per1000": 4.9
   },
   {
    "name": "joker",
@@ -2085,7 +2067,7 @@
    "family": "Loud and cheerful",
    "who": "Found out young that people who laugh stop crying. Is never quite sure anyone would stay if the jokes stopped.",
    "races": [],
-   "per1000": 1.7
+   "per1000": 1.9
   },
   {
    "name": "kamidere",
@@ -2111,7 +2093,7 @@
    "family": "Proud",
    "who": "Knows, as others know their own name, that they are a god among people. Expects worship, not friendship, and is generous to those who give it.",
    "races": [],
-   "per1000": 4.5
+   "per1000": 4.8
   },
   {
    "name": "kanedere",
@@ -2136,15 +2118,14 @@
    "family": "Coin and comfort",
    "who": "Loves you, and loves you more on payday. Is honest enough to find that perfectly romantic.",
    "races": [],
-   "per1000": 7.8
+   "per1000": 8.7
   },
   {
    "name": "kekkondere",
    "traits": [
     "Zealous",
     "Lustful",
-    "Reckless",
-    "Stubborn"
+    "Reckless"
    ],
    "clashes": [
     "Cynical"
@@ -2161,7 +2142,7 @@
    "family": "Charmers",
    "who": "Has picked the names of the children, and you have only just said good morning. Will be a wonderful wife or husband to somebody who runs slowly.",
    "races": [],
-   "per1000": 9.5
+   "per1000": 6.1
   },
   {
    "name": "klutz",
@@ -2187,7 +2168,7 @@
    "family": "Eager and earnest",
    "who": "Tries twice as hard as anyone, and trips over it. Has a bruise for every good intention.",
    "races": [],
-   "per1000": 5.7
+   "per1000": 6.6
   },
   {
    "name": "knight in shining armor",
@@ -2215,7 +2196,7 @@
    "family": "Faith and honour",
    "who": "Read all the old stories, and saw no reason why they should not be true. Protects people simply because it is right.",
    "races": [],
-   "per1000": 7.9
+   "per1000": 8.4
   },
   {
    "name": "knight templar",
@@ -2242,38 +2223,36 @@
    "family": "Dangerous",
    "who": "Knows what is right, and has stopped checking. Weeps for the guilty, and does it anyway.",
    "races": [],
-   "per1000": 9.7
+   "per1000": 10.1
   },
   {
    "name": "know-it-all",
    "traits": [
     "Proud",
-    "Stubborn",
-    "Honest"
+    "Stubborn"
    ],
    "clashes": [
     "Humble"
    ],
-   "thrall": "Defiant",
+   "thrall": "Still in charge",
    "new": false,
    "why": "",
    "before": [
     "Stubborn"
    ],
    "was": "Earnest worker",
-   "move": "Obeys the order, then explains what was wrong with it",
+   "move": "Corrects the guards, and waits for them to do it properly",
    "gender": "any",
    "family": "Proud",
    "who": "Cannot hear a mistake and leave it there. Has been right often enough to be unbearable about it.",
    "races": [],
-   "per1000": 3.8
+   "per1000": 1.9
   },
   {
    "name": "kuudere",
    "traits": [
     "Calm",
     "Quiet",
-    "Kind",
     "Patient"
    ],
    "clashes": [
@@ -2281,20 +2260,20 @@
     "Fickle",
     "Wrathful"
    ],
-   "thrall": "Enduring",
+   "thrall": "Cold",
    "new": false,
    "why": "",
    "before": [
     "Calm",
     "Quiet"
    ],
-   "was": "Cold",
-   "move": "Feels all of it, and sees no use in saying so",
+   "was": "",
+   "move": "Showed nothing before, and shows you even less now",
    "gender": "any",
    "family": "Cool and quiet",
    "who": "Feels as much as anyone and sees no use in announcing it. You will find your boots dried and nobody will say who did it.",
    "races": [],
-   "per1000": 5.9
+   "per1000": 4.6
   },
   {
    "name": "laid-back",
@@ -2323,7 +2302,7 @@
    "family": "Coin and comfort",
    "who": "Has never seen hurrying make anything better. Is a comfort in a crisis, and hopeless with a deadline.",
    "races": [],
-   "per1000": 11.3
+   "per1000": 13.0
   },
   {
    "name": "lecher",
@@ -2347,15 +2326,14 @@
    "family": "Charmers",
    "who": "Can't help looking, and gets caught every time. Has been slapped in every town, and thinks it was worth it.",
    "races": [],
-   "per1000": 2.2
+   "per1000": 2.7
   },
   {
    "name": "lone wolf",
    "traits": [
     "Quiet",
     "Stubborn",
-    "Cynical",
-    "Brave"
+    "Cynical"
    ],
    "clashes": [
     "Gregarious"
@@ -2374,7 +2352,7 @@
    "family": "Cool and quiet",
    "who": "Has done well enough without others, and says so a little too often. Comes back to this fire every night all the same.",
    "races": [],
-   "per1000": 6.4
+   "per1000": 4.8
   },
   {
    "name": "loose cannon",
@@ -2400,7 +2378,7 @@
    "family": "Dangerous",
    "who": "The idea and the deed arrive at the same time. Is sorry about half of it, and would do it again.",
    "races": [],
-   "per1000": 4.4
+   "per1000": 4.7
   },
   {
    "name": "loyal retainer",
@@ -2427,7 +2405,7 @@
    "family": "Eager and earnest",
    "who": "Gave their word to serve and has built a life on it. Would die for the one they serve, but would never lie for them.",
    "races": [],
-   "per1000": 6.2
+   "per1000": 7.1
   },
   {
    "name": "lusty",
@@ -2440,20 +2418,20 @@
     "Chaste",
     "Quiet"
    ],
-   "thrall": "Cheerful survivor",
+   "thrall": "Charmer",
    "new": false,
    "why": "",
    "before": [
     "Lustful",
     "Honest"
    ],
-   "was": "Charmer",
-   "move": "Loves life too loudly for a wall to quiet it",
+   "was": "",
+   "move": "Loves love, and the guards are people too",
    "gender": "any",
    "family": "Charmers",
    "who": "Loves food, wine, laughter and love, and has never seen why any of it should be done quietly.",
    "races": [],
-   "per1000": 4.4
+   "per1000": 4.7
   },
   {
    "name": "mad scientist",
@@ -2466,7 +2444,7 @@
    "clashes": [
     "Lazy"
    ],
-   "thrall": "Dramatic",
+   "thrall": "Schemer",
    "new": false,
    "why": "",
    "before": [
@@ -2475,12 +2453,12 @@
     "Diligent"
    ],
    "was": "Earnest worker",
-   "move": "\"They called me mad!\" And now they have chained the genius",
+   "move": "Is building something from spoons, and it is not for eating",
    "gender": "any",
    "family": "Dangerous",
    "who": "Is one experiment away from changing everything, and has been for years. Eyebrows grow back.",
    "races": [],
-   "per1000": 6.1
+   "per1000": 9.5
   },
   {
    "name": "manipulator",
@@ -2508,14 +2486,13 @@
    "family": "Sly",
    "who": "Sees people as doors, and always finds the handle. Nobody has ever caught them asking for what they really wanted.",
    "races": [],
-   "per1000": 10.4
+   "per1000": 9.7
   },
   {
    "name": "masochist",
    "traits": [
     "Lustful",
-    "Reckless",
-    "Diligent"
+    "Humble"
    ],
    "clashes": [
     "Craven",
@@ -2534,7 +2511,7 @@
    "family": "Dangerous",
    "who": "Has made friends with pain, and it is the most loyal one they have. Asks for the rough work and glows after it.",
    "races": [],
-   "per1000": 5.8
+   "per1000": 4.5
   },
   {
    "name": "mercenary professional",
@@ -2560,7 +2537,7 @@
    "family": "Coin and comfort",
    "who": "Works for whoever signs, and does it properly. Holds no grudge against yesterday's enemy, who may be hiring.",
    "races": [],
-   "per1000": 6.1
+   "per1000": 7.4
   },
   {
    "name": "miser",
@@ -2587,14 +2564,13 @@
    "family": "Coin and comfort",
    "who": "Was poor, and still is, every night, in dreams. Can tell you what each candle in this room costs.",
    "races": [],
-   "per1000": 10.9
+   "per1000": 11.4
   },
   {
    "name": "mood swinger",
    "traits": [
     "Fickle",
-    "Wrathful",
-    "Reckless"
+    "Wrathful"
    ],
    "clashes": [
     "Calm",
@@ -2614,14 +2590,13 @@
    "family": "Drama",
    "who": "Feels everything at full height, one after another. An hour with them is a whole week.",
    "races": [],
-   "per1000": 4.4
+   "per1000": 3.1
   },
   {
    "name": "mysterious",
    "traits": [
     "Quiet",
-    "Deceitful",
-    "Calm"
+    "Deceitful"
    ],
    "clashes": [
     "Gregarious",
@@ -2641,7 +2616,7 @@
    "family": "Cool and quiet",
    "who": "Has had several names and enjoys being wondered about. Does know more than they say, though less than you think.",
    "races": [],
-   "per1000": 3.9
+   "per1000": 3.5
   },
   {
    "name": "narcissist",
@@ -2665,7 +2640,7 @@
    "family": "Proud",
    "who": "Is in love, and the mirror loves them back. Without somebody watching, they are not quite sure they are there.",
    "races": [],
-   "per1000": 4.8
+   "per1000": 5.7
   },
   {
    "name": "nemuidere",
@@ -2692,7 +2667,7 @@
    "family": "Coin and comfort",
    "who": "Is awake for about an hour a day, spread thinly. The best naps are next to people they trust.",
    "races": [],
-   "per1000": 5.7
+   "per1000": 7.2
   },
   {
    "name": "nerd",
@@ -2719,14 +2694,13 @@
    "family": "Eager and earnest",
    "who": "Loves one subject more than food, and cannot believe that others don't. Lights up when somebody finally asks.",
    "races": [],
-   "per1000": 9.0
+   "per1000": 12.0
   },
   {
    "name": "nervous wreck",
    "traits": [
     "Craven",
-    "Cynical",
-    "Humble"
+    "Cynical"
    ],
    "clashes": [
     "Calm",
@@ -2746,14 +2720,13 @@
    "family": "Shy and worried",
    "who": "Has been waiting for the worst since childhood. It has come true just often enough.",
    "races": [],
-   "per1000": 6.8
+   "per1000": 3.1
   },
   {
    "name": "nice guy/girl",
    "traits": [
     "Kind",
     "Humble",
-    "Diligent",
     "Patient"
    ],
    "clashes": [
@@ -2774,15 +2747,14 @@
    "family": "Kind hearts",
    "who": "Cannot pass a broken chair or a sad face without doing something about it. Finds it hard to say when they need help themselves.",
    "races": [],
-   "per1000": 6.1
+   "per1000": 4.4
   },
   {
    "name": "obsessive",
    "traits": [
     "Zealous",
     "Stubborn",
-    "Quiet",
-    "Diligent"
+    "Quiet"
    ],
    "clashes": [
     "Fickle",
@@ -2800,7 +2772,7 @@
    "family": "Dangerous",
    "who": "Has one thing. Everything else is what happens between thinking about it.",
    "races": [],
-   "per1000": 6.4
+   "per1000": 5.5
   },
   {
    "name": "ojou-sama",
@@ -2826,34 +2798,33 @@
    "family": "Proud",
    "who": "Was raised to command a great house, and commands this one instead. Behind the fan is somebody who would never leave the field before her people do.",
    "races": [],
-   "per1000": 2.5
+   "per1000": 2.8
   },
   {
    "name": "old hand",
    "traits": [
     "Patient",
     "Diligent",
-    "Calm",
-    "Temperate"
+    "Calm"
    ],
    "clashes": [
     "Reckless",
     "Fickle"
    ],
-   "thrall": "Protector",
+   "thrall": "Enduring",
    "new": false,
    "why": "",
    "before": [
     "Calm",
     "Patient"
    ],
-   "was": "Enduring",
-   "move": "Grumbles at the young captives, and counts them twice",
+   "was": "",
+   "move": "Has outlived worse than this, and will outlive this",
    "gender": "any",
    "family": "Cool and quiet",
    "who": "Has outlived most of the people who taught them, and pays it back by teaching you. Grumbles about the young ones and counts them twice.",
    "races": [],
-   "per1000": 5.7
+   "per1000": 6.2
   },
   {
    "name": "onee-san",
@@ -2880,7 +2851,7 @@
    "family": "Kind hearts",
    "who": "The big sister of every place she has lived in, grown-up, unhurried and a little too aware of her charm. Loves to make the young ones blush, spoils them afterwards, and quietly makes sure nothing happens to them.",
    "races": [],
-   "per1000": 3.7
+   "per1000": 5.0
   },
   {
    "name": "opportunist",
@@ -2907,7 +2878,7 @@
    "family": "Sly",
    "who": "Has never backed a loser for longer than it took to notice. Likes you very much, as things stand.",
    "races": [],
-   "per1000": 11.5
+   "per1000": 11.8
   },
   {
    "name": "outsider",
@@ -2918,7 +2889,7 @@
    "clashes": [
     "Deceitful"
    ],
-   "thrall": "Unruffled",
+   "thrall": "Longing",
    "new": true,
    "why": "Means every word, and works with all their strength",
    "before": [
@@ -2926,19 +2897,18 @@
     "Diligent"
    ],
    "was": "",
-   "move": "Finds prison one more strange custom to write down",
+   "move": "Home was very far away already, and now nobody is taking them back",
    "gender": "any",
    "family": "Cool and quiet",
    "who": "Comes from very far away, and studies the people here with great interest. Takes every word exactly as it was said, and writes down the strange ones.",
    "races": [],
-   "per1000": 3.5
+   "per1000": 4.1
   },
   {
    "name": "paper tiger",
    "traits": [
     "Craven",
     "Deceitful",
-    "Proud",
     "Wrathful"
    ],
    "clashes": [
@@ -2957,14 +2927,13 @@
    "family": "Drama",
    "who": "Shouts because it has always worked so far. Is begging, under all of it, that nobody asks them to prove it.",
    "races": [],
-   "per1000": 12.3
+   "per1000": 8.4
   },
   {
    "name": "paranoid",
    "traits": [
     "Craven",
-    "Cynical",
-    "Quiet"
+    "Cynical"
    ],
    "clashes": [
     "Gregarious"
@@ -2983,7 +2952,7 @@
    "family": "Shy and worried",
    "who": "Learned early that kindness usually wants something. Checks the lock, checks it again, and then checks who is watching.",
    "races": [],
-   "per1000": 5.4
+   "per1000": 3.3
   },
   {
    "name": "penitent",
@@ -3011,15 +2980,13 @@
    "family": "Cool and quiet",
    "who": "Did something once that cannot be put back. Is paying for it a day at a time and has not asked what is still owed.",
    "races": [],
-   "per1000": 6.8
+   "per1000": 7.8
   },
   {
    "name": "perfectionist",
    "traits": [
     "Diligent",
-    "Stubborn",
-    "Proud",
-    "Patient"
+    "Stubborn"
    ],
    "clashes": [
     "Lazy",
@@ -3038,7 +3005,7 @@
    "family": "Proud",
    "who": "Can only see the part that is wrong. Is hardest of all on their own work, and hides that.",
    "races": [],
-   "per1000": 7.8
+   "per1000": 1.7
   },
   {
    "name": "proud warrior",
@@ -3063,7 +3030,7 @@
    "family": "Proud",
    "who": "Lives for the day somebody better stands across the field. Takes nothing that was not earned, and forgets no debt.",
    "races": [],
-   "per1000": 4.1
+   "per1000": 6.2
   },
   {
    "name": "psycho",
@@ -3090,7 +3057,7 @@
    "family": "Dangerous",
    "who": "Something is missing, and they had a lot of fun losing it. Follows the rules of the house, roughly, because you asked nicely.",
    "races": [],
-   "per1000": 10.0
+   "per1000": 10.6
   },
   {
    "name": "queen bee",
@@ -3116,7 +3083,7 @@
    "family": "Proud",
    "who": "Has run every place she ever lived in within a week. Is sweet to those who know their place, and lonely at the top of it.",
    "races": [],
-   "per1000": 2.4
+   "per1000": 2.7
   },
   {
    "name": "recluse",
@@ -3142,14 +3109,13 @@
    "family": "Shy and worried",
    "who": "Is happiest behind a closed door with something to do. Likes the company better than they let on, from a distance.",
    "races": [],
-   "per1000": 4.6
+   "per1000": 5.0
   },
   {
    "name": "reformed villain",
    "traits": [
     "Diligent",
-    "Humble",
-    "Zealous"
+    "Humble"
    ],
    "clashes": [
     "Cynical"
@@ -3168,7 +3134,7 @@
    "family": "Eager and earnest",
    "who": "Used to be one of the bad ones, and really was good at it. Is learning to be good like a foreign language, and is proud of every new word.",
    "races": [],
-   "per1000": 3.6
+   "per1000": 2.0
   },
   {
    "name": "reluctant hero",
@@ -3196,7 +3162,7 @@
    "family": "Shy and worried",
    "who": "Wanted a small house and a garden, and keeps ending up here instead. Will complain up to the door, and then go through it first.",
    "races": [],
-   "per1000": 7.8
+   "per1000": 8.2
   },
   {
    "name": "rival",
@@ -3223,15 +3189,14 @@
    "family": "Proud",
    "who": "Needs one person to beat, and you were standing nearest. Would be lost if you ever stopped trying.",
    "races": [],
-   "per1000": 3.0
+   "per1000": 4.2
   },
   {
    "name": "rogue",
    "traits": [
     "Deceitful",
     "Greedy",
-    "Reckless",
-    "Brave"
+    "Reckless"
    ],
    "clashes": [
     "Cruel"
@@ -3249,19 +3214,18 @@
    "family": "Sly",
    "who": "Has light fingers and a heavier conscience than they admit. Steals from those who will not miss it, and gives it back if they do.",
    "races": [],
-   "per1000": 11.5
+   "per1000": 7.0
   },
   {
    "name": "rookie",
    "traits": [
     "Humble",
-    "Honest",
     "Craven"
    ],
    "clashes": [
     "Cynical"
    ],
-   "thrall": "Docile",
+   "thrall": "Fearful",
    "new": false,
    "why": "",
    "before": [
@@ -3269,20 +3233,19 @@
     "Humble"
    ],
    "was": "Earnest worker",
-   "move": "Does not know how anything works here, so does what they are told",
+   "move": "Was new to all of it, and then this happened",
    "gender": "any",
    "family": "Eager and earnest",
    "who": "Signed up a very short while ago and is starting to wonder how anything here works. Asks, because not asking went badly once.",
    "races": [],
-   "per1000": 5.4
+   "per1000": 2.8
   },
   {
    "name": "ruthless pragmatist",
    "traits": [
     "Cynical",
     "Cruel",
-    "Calm",
-    "Diligent"
+    "Calm"
    ],
    "clashes": [
     "Kind",
@@ -3302,14 +3265,13 @@
    "family": "Dangerous",
    "who": "Learned that good intentions bury people as well as bad ones do. Does what works, and sleeps soundly.",
    "races": [],
-   "per1000": 9.5
+   "per1000": 5.9
   },
   {
    "name": "sadist",
    "traits": [
     "Cruel",
     "Patient",
-    "Calm",
     "Lustful"
    ],
    "clashes": [
@@ -3328,7 +3290,7 @@
    "family": "Dangerous",
    "who": "Finds other people's little misfortunes the best part of the day. Is patient, tidy and very good company until something squirms.",
    "races": [],
-   "per1000": 11.0
+   "per1000": 7.6
   },
   {
    "name": "saint",
@@ -3356,7 +3318,7 @@
    "family": "Kind hearts",
    "who": "Has found peace in their faith and wants nothing for themselves. Forgives before anyone asks, gives away whatever they own, and has to be told to eat and rest.",
    "races": [],
-   "per1000": 7.8
+   "per1000": 8.5
   },
   {
    "name": "scary softie",
@@ -3380,15 +3342,14 @@
    "family": "Kind hearts",
    "who": "Has a face that empties streets, and does not mean anything by it. Has a soft spot for anything small, and would sooner lose a tooth than have the company find out.",
    "races": [],
-   "per1000": 2.0
+   "per1000": 2.6
   },
   {
    "name": "schemer",
    "traits": [
     "Deceitful",
     "Patient",
-    "Calm",
-    "Diligent"
+    "Cynical"
    ],
    "clashes": [
     "Honest",
@@ -3406,14 +3367,13 @@
    "family": "Sly",
    "who": "Plays a longer game than anyone at the table, and is truly fond of the pieces. Hates surprises, except as a gift to others.",
    "races": [],
-   "per1000": 8.5
+   "per1000": 5.9
   },
   {
    "name": "secret pervert",
    "traits": [
     "Lustful",
-    "Deceitful",
-    "Quiet"
+    "Deceitful"
    ],
    "clashes": [
     "Chaste"
@@ -3431,7 +3391,7 @@
    "family": "Charmers",
    "who": "Is the most proper person in the company, as anybody will tell you. Has read a certain book eleven times.",
    "races": [],
-   "per1000": 7.2
+   "per1000": 3.2
   },
   {
    "name": "shameless flirt",
@@ -3456,14 +3416,13 @@
    "family": "Charmers",
    "who": "Flirts as other people whistle. Has never meant any harm by it, and would panic if you said yes.",
    "races": [],
-   "per1000": 4.7
+   "per1000": 5.1
   },
   {
    "name": "showman",
    "traits": [
     "Gregarious",
-    "Proud",
-    "Brave"
+    "Proud"
    ],
    "clashes": [
     "Quiet",
@@ -3481,7 +3440,7 @@
    "family": "Loud and cheerful",
    "who": "Was born for a stage, and a fight will do. Is afraid of nothing but an empty room.",
    "races": [],
-   "per1000": 4.2
+   "per1000": 2.4
   },
   {
    "name": "shrinking violet",
@@ -3509,7 +3468,7 @@
    "family": "Shy and worried",
    "who": "Is sure they are in the way. Would be glad to be useful, if it could be done without anyone looking.",
    "races": [],
-   "per1000": 7.2
+   "per1000": 8.7
   },
   {
    "name": "shundere",
@@ -3536,7 +3495,7 @@
    "family": "Grumbling and sharp",
    "who": "Is sad most days, and sadder when you walk past without a word. One kind look lights up the whole evening, and they hardly dare to believe it.",
    "races": [],
-   "per1000": 4.4
+   "per1000": 5.9
   },
   {
    "name": "silent protector",
@@ -3562,14 +3521,13 @@
    "family": "Kind hearts",
    "who": "Failed to look out for someone once, or came very close. Watches the door so that others don't have to.",
    "races": [],
-   "per1000": 8.5
+   "per1000": 10.3
   },
   {
    "name": "slacker",
    "traits": [
     "Lazy",
-    "Deceitful",
-    "Calm"
+    "Deceitful"
    ],
    "clashes": [
     "Diligent",
@@ -3588,14 +3546,13 @@
    "family": "Coin and comfort",
    "who": "Has turned doing very little into a craft. Works hard only at finding who else could do it.",
    "races": [],
-   "per1000": 6.3
+   "per1000": 4.9
   },
   {
    "name": "smooth talker",
    "traits": [
     "Deceitful",
-    "Gregarious",
-    "Calm"
+    "Gregarious"
    ],
    "clashes": [
     "Quiet",
@@ -3613,7 +3570,7 @@
    "family": "Sly",
    "who": "Could talk a guard out of his boots, and be thanked for it. Believes there is no trouble that the right words can't get you out of.",
    "races": [],
-   "per1000": 4.5
+   "per1000": 2.4
   },
   {
    "name": "smug",
@@ -3625,27 +3582,26 @@
     "Humble",
     "Honest"
    ],
-   "thrall": "Schemer",
+   "thrall": "Still in charge",
    "new": false,
    "why": "",
    "before": [
     "Craven",
     "Proud"
    ],
-   "was": "",
-   "move": "Sure they are cleverer than every guard, so plots an escape",
+   "was": "Schemer",
+   "move": "The cleverest person in the room can hardly be the thrall",
    "gender": "any",
    "family": "Proud",
    "who": "Has decided they are the cleverest person in the room, and checks the evidence no further. Is wrong about as often as anyone.",
    "races": [],
-   "per1000": 1.5
+   "per1000": 1.9
   },
   {
    "name": "smug tease",
    "traits": [
     "Proud",
-    "Lustful",
-    "Gregarious"
+    "Lustful"
    ],
    "clashes": [
     "Humble",
@@ -3665,7 +3621,7 @@
    "family": "Grumbling and sharp",
    "who": "Wins every time you blush. Has noticed that you never quite tell them to stop.",
    "races": [],
-   "per1000": 4.2
+   "per1000": 2.9
   },
   {
    "name": "snob",
@@ -3691,7 +3647,7 @@
    "family": "Proud",
    "who": "Can tell your grandfather's trade from how you hold a spoon. Is afraid that somebody will ask about their own.",
    "races": [],
-   "per1000": 3.0
+   "per1000": 3.4
   },
   {
    "name": "soft-hearted sellsword",
@@ -3743,7 +3699,7 @@
    "family": "Grumbling and sharp",
    "who": "Has never been at a party that was not too loud, too long or too late. Would be lost if anything were ever just right.",
    "races": [],
-   "per1000": 5.8
+   "per1000": 6.2
   },
   {
    "name": "spendthrift",
@@ -3768,7 +3724,7 @@
    "family": "Coin and comfort",
    "who": "Money burns a hole, and they enjoy the warmth. Is generous to everybody until about the third of the month.",
    "races": [],
-   "per1000": 3.5
+   "per1000": 4.1
   },
   {
    "name": "spoiled rich",
@@ -3795,14 +3751,13 @@
    "family": "Proud",
    "who": "Grew up with a servant for every door. Is not unkind, only surprised, several times a day.",
    "races": [],
-   "per1000": 9.8
+   "per1000": 10.8
   },
   {
    "name": "stepford smiler",
    "traits": [
     "Deceitful",
-    "Patient",
-    "Calm"
+    "Patient"
    ],
    "clashes": [
     "Wrathful",
@@ -3821,7 +3776,7 @@
    "family": "Drama",
    "who": "Has smiled through so much that their face no longer asks. If they stopped, they are not sure what would come out.",
    "races": [],
-   "per1000": 4.4
+   "per1000": 3.4
   },
   {
    "name": "superstitious",
@@ -3845,7 +3800,7 @@
    "family": "Shy and worried",
    "who": "Is sure that the world gives warnings and that nobody else is reading them. Carries four charms, one of them for the others.",
    "races": [],
-   "per1000": 7.8
+   "per1000": 8.8
   },
   {
    "name": "sweetheart",
@@ -3874,15 +3829,14 @@
    "family": "Kind hearts",
    "who": "Believes everyone is worth being kind to, and forgives almost anything. Turns stubborn the moment somebody they care for is in danger.",
    "races": [],
-   "per1000": 9.6
+   "per1000": 11.1
   },
   {
    "name": "team mom/dad",
    "traits": [
     "Kind",
     "Diligent",
-    "Gregarious",
-    "Stubborn"
+    "Gregarious"
    ],
    "clashes": [
     "Cruel",
@@ -3902,7 +3856,7 @@
    "family": "Kind hearts",
    "who": "Decided long ago that this company is their family, and that family eats properly. Scolds because they lie awake until everybody is back.",
    "races": [],
-   "per1000": 9.6
+   "per1000": 6.6
   },
   {
    "name": "tease",
@@ -3913,7 +3867,7 @@
    "clashes": [
     "Quiet"
    ],
-   "thrall": "Cheerful survivor",
+   "thrall": "Charmer",
    "new": false,
    "why": "",
    "before": [
@@ -3921,19 +3875,19 @@
     "Fickle"
    ],
    "was": "Unruffled",
-   "move": "Likes people, so keeps everyone laughing, guards too",
+   "move": "Teases the guards until they smile, half for a plan and half for fun",
    "gender": "any",
    "family": "Grumbling and sharp",
    "who": "Pokes fun at people because they like them. Stops the moment it stops being funny.",
    "races": [],
-   "per1000": 1.8
+   "per1000": 2.0
   },
   {
    "name": "the reliable one",
    "traits": [
     "Calm",
     "Diligent",
-    "Patient",
+    "Honest",
     "Humble"
    ],
    "clashes": [
@@ -3954,7 +3908,7 @@
    "family": "Kind hearts",
    "who": "Has never seen the point of panicking while there is work to do. Everyone leans on them, and they have stopped noticing.",
    "races": [],
-   "per1000": 5.5
+   "per1000": 8.9
   },
   {
    "name": "the stoic",
@@ -3983,7 +3937,7 @@
    "family": "Cool and quiet",
    "who": "Was taught that feelings are for later, and later has not come yet. Would walk into fire for these people, and might mention it afterwards.",
    "races": [],
-   "per1000": 7.6
+   "per1000": 9.1
   },
   {
    "name": "thrill-seeker",
@@ -4008,14 +3962,13 @@
    "family": "Loud and cheerful",
    "who": "Only feels properly awake one step from the edge. Has been told to be careful in nine languages.",
    "races": [],
-   "per1000": 5.2
+   "per1000": 5.9
   },
   {
    "name": "tomboy",
    "traits": [
     "Brave",
     "Reckless",
-    "Gregarious",
     "Chaste"
    ],
    "clashes": [
@@ -4035,15 +3988,14 @@
    "family": "Loud and cheerful",
    "who": "Grew up outrunning all the boys, and never saw a reason to stop. Would rather have a bruise than a compliment, and has no idea what to do with a dress or with being called pretty.",
    "races": [],
-   "per1000": 4.8
+   "per1000": 2.8
   },
   {
    "name": "tough survivor",
    "traits": [
     "Stubborn",
     "Brave",
-    "Temperate",
-    "Calm"
+    "Temperate"
    ],
    "clashes": [
     "Craven"
@@ -4061,7 +4013,7 @@
    "family": "Cool and quiet",
    "who": "Has been colder, hungrier and closer to dead than this. Owns three things and trusts all of them.",
    "races": [],
-   "per1000": 8.3
+   "per1000": 5.3
   },
   {
    "name": "trickster",
@@ -4087,7 +4039,7 @@
    "family": "Sly",
    "who": "Thinks a day without a prank is a day wasted. Has never fooled anyone in a way they could not laugh about by winter.",
    "races": [],
-   "per1000": 8.1
+   "per1000": 8.9
   },
   {
    "name": "tsundere",
@@ -4115,7 +4067,7 @@
    "family": "Proud",
    "who": "Cares more than is comfortable and would rather be thought rude than soft. Every kindness comes with a denial attached.",
    "races": [],
-   "per1000": 11.5
+   "per1000": 14.3
   },
   {
    "name": "two-faced",
@@ -4141,15 +4093,15 @@
    "family": "Sly",
    "who": "Is everybody's best friend until the door closes. Truly cannot remember any more which face came first.",
    "races": [],
-   "per1000": 10.0
+   "per1000": 10.8
   },
   {
    "name": "vengeful",
    "traits": [
     "Wrathful",
     "Stubborn",
-    "Patient",
-    "Quiet"
+    "Cruel",
+    "Patient"
    ],
    "clashes": [
     "Kind",
@@ -4168,7 +4120,7 @@
    "family": "Dangerous",
    "who": "Somebody took everything from them once, and walked away. They have a short list of names, and no plans for after it.",
    "races": [],
-   "per1000": 10.8
+   "per1000": 11.2
   },
   {
    "name": "wild barbarian",
@@ -4182,7 +4134,7 @@
     "Calm",
     "Craven"
    ],
-   "thrall": "Violent",
+   "thrall": "Defiant",
    "new": false,
    "why": "",
    "before": [
@@ -4190,18 +4142,17 @@
     "Lustful"
    ],
    "was": "Menacing",
-   "move": "Walls make them itch until they hit something",
+   "move": "Walls make them itch and rules make them laugh, yours too",
    "gender": "any",
    "family": "Loud and cheerful",
    "who": "Walls make them itch and rules make them laugh. Trusts hunger, weather and their own two hands.",
    "races": [],
-   "per1000": 8.2
+   "per1000": 8.9
   },
   {
    "name": "workaholic",
    "traits": [
     "Diligent",
-    "Stubborn",
     "Temperate",
     "Zealous"
    ],
@@ -4223,7 +4174,7 @@
    "family": "Eager and earnest",
    "who": "Feels guilty sitting down. Believes that a thing worth doing is worth doing before sunrise.",
    "races": [],
-   "per1000": 7.4
+   "per1000": 7.0
   },
   {
    "name": "yamato nadeshiko",
@@ -4252,7 +4203,7 @@
    "family": "Kind hearts",
    "who": "Was taught that grace is a kind of strength, and has never been seen to lose either. Gives without a word, and does not break.",
    "races": [],
-   "per1000": 4.4
+   "per1000": 5.2
   },
   {
    "name": "yandere",
@@ -4279,7 +4230,7 @@
    "family": "Dangerous",
    "who": "Has found the one person who matters, and it is you. Everybody else is weather.",
    "races": [],
-   "per1000": 9.9
+   "per1000": 10.5
   },
   {
    "name": "yottadere",
@@ -4304,7 +4255,7 @@
    "family": "Charmers",
    "who": "Is two cups past careful and loves you all very much. Is stone sober the moment one of you is hurt.",
    "races": [],
-   "per1000": 4.7
+   "per1000": 5.0
   },
   {
    "name": "zealot",
@@ -4332,7 +4283,7 @@
    "family": "Faith and honour",
    "who": "Asked one question, long ago, and god was the answer to all the others as well. Can't rest while somebody nearby still doubts.",
    "races": [],
-   "per1000": 9.7
+   "per1000": 10.1
   },
   {
    "name": "zen master",
@@ -4361,7 +4312,7 @@
    "family": "Cool and quiet",
    "who": "Lost a great deal and found out that the morning came anyway. Has time for everybody, ants included.",
    "races": [],
-   "per1000": 7.0
+   "per1000": 9.1
   }
  ],
  "fit": {
@@ -4381,20 +4332,28 @@
   },
   "now": {
    "2": [
-    16,
-    28,
-    15,
-    41
+    23,
+    29,
+    13,
+    35
    ],
    "3": [
-    1,
-    3,
-    8,
-    87
+    2,
+    5,
+    11,
+    81
    ]
   }
  },
  "none": [
+  [
+   "Brave",
+   "Deceitful"
+  ],
+  [
+   "Brave",
+   "Greedy"
+  ],
   [
    "Craven",
    "Calm"
@@ -4420,12 +4379,28 @@
    "Temperate"
   ],
   [
-   "Craven",
-   "Lazy"
+   "Calm",
+   "Reckless"
+  ],
+  [
+   "Calm",
+   "Stubborn"
+  ],
+  [
+   "Calm",
+   "Fickle"
+  ],
+  [
+   "Calm",
+   "Zealous"
   ],
   [
    "Wrathful",
    "Humble"
+  ],
+  [
+   "Wrathful",
+   "Quiet"
   ],
   [
    "Wrathful",
@@ -4441,7 +4416,7 @@
   ],
   [
    "Humble",
-   "Lustful"
+   "Cynical"
   ],
   [
    "Humble",
@@ -4454,6 +4429,10 @@
   [
    "Humble",
    "Lazy"
+  ],
+  [
+   "Proud",
+   "Patient"
   ],
   [
    "Patient",
@@ -4465,15 +4444,19 @@
   ],
   [
    "Reckless",
-   "Cynical"
-  ],
-  [
-   "Reckless",
    "Temperate"
   ],
   [
    "Gregarious",
+   "Stubborn"
+  ],
+  [
+   "Gregarious",
    "Cynical"
+  ],
+  [
+   "Gregarious",
+   "Chaste"
   ],
   [
    "Gregarious",
@@ -4481,7 +4464,19 @@
   ],
   [
    "Quiet",
+   "Cruel"
+  ],
+  [
+   "Quiet",
    "Fickle"
+  ],
+  [
+   "Quiet",
+   "Lustful"
+  ],
+  [
+   "Quiet",
+   "Greedy"
   ],
   [
    "Kind",
@@ -4493,11 +4488,23 @@
   ],
   [
    "Cruel",
+   "Honest"
+  ],
+  [
+   "Cruel",
    "Temperate"
   ],
   [
    "Cruel",
+   "Diligent"
+  ],
+  [
+   "Cruel",
    "Lazy"
+  ],
+  [
+   "Stubborn",
+   "Lustful"
   ],
   [
    "Stubborn",
@@ -4525,6 +4532,10 @@
   ],
   [
    "Zealous",
+   "Greedy"
+  ],
+  [
+   "Zealous",
    "Lazy"
   ],
   [
@@ -4544,12 +4555,20 @@
    "Temperate"
   ],
   [
+   "Lustful",
+   "Diligent"
+  ],
+  [
    "Honest",
    "Lazy"
   ],
   [
    "Deceitful",
    "Temperate"
+  ],
+  [
+   "Deceitful",
+   "Diligent"
   ]
  ],
  "pairs": [
