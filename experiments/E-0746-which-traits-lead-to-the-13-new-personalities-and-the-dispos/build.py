@@ -1,6 +1,6 @@
-"""The proposal for v6-todo B30: which traits lead to the new personalities, and what each is as a thrall. Reads v5's archetypes.json
+"""v6-todo B30, accepted: which traits lead to the new personalities, and what each is as a thrall. Reads v5's archetypes.json
 (152) and tools/pools/archetypes.json (the core document's 165 + 32), adds the 13 rows below, puts remap.txt over all of them, checks every deal, counts how often each
-personality comes, and writes data.json (the page) and archetypes-v6.json (the game's file, the same form as v5's).
+personality comes, and writes data.json (the page), docs/design/archetypes-data.json (the game's data) and the table at the end of docs/design/archetypes.md.
   python3 build.py"""
 import json, multiprocessing, random, collections, itertools, pathlib, re
 H = pathlib.Path(__file__).resolve().parent; R = H.parents[1]
@@ -32,8 +32,8 @@ for a in v5['archetypes']:
 for n, (t, c, d, w) in NEW.items(): A[n] = dict(name=n, traits=t, clashes=c, thrall=d, new=True, why=w)
 assert set(A) == set(MAP), set(A) ^ set(MAP)
 for n, (t, d, w) in MAP.items():
-    a = A[n]; a.update(before=a['traits'], was=a['thrall'] if a['thrall'] != d and not a['new'] else '', traits=t, thrall=d, move=w)
-    assert bool(w) == (bool(a['was']) or (a['new'] and bool(w))), n
+    a = A[n]; a.update(before=a['traits'], was=a['thrall'] if a['thrall'] != d and (a['thrall'], d) != ('Captured noble', 'Still in charge') and not a['new'] else '', traits=t, thrall=d, move=w)
+    assert w, n
 mercs = {k: v for k, v in DOC.items() if v['kind'] == 'merc'}; disp = [k[8:] for k, v in DOC.items() if v['kind'] == 'thrall']
 assert set(A) == set(mercs), set(A) ^ set(mercs)
 for n, a in A.items():
@@ -101,6 +101,27 @@ fit = dict(before=fits('before'), now=fits('traits')); print('fit two traits: 0,
 none = [p for p in itertools.combinations(T, 2) if opp[p[0]] != p[1] and not any(set(p) <= set(a['traits']) for a in A.values())]; print('pairs nobody has', len(none), none)
 rows = sorted(A.values(), key=lambda a: a['name'])
 (H/'data.json').write_text(json.dumps(dict(rows=rows, fit=fit, pairs=PAIRS, disp=disp, dwho={d: DOC['thrall: '+d]['who'] for d in disp}), ensure_ascii=False, indent=1))
+# the accepted result: the game's data for v6, and the table at the end of the core document
+PICK = ['Perfectly trained', 'Gagged defiant', 'Gagged obedient', 'Seasoned']; art = json.loads((H/'dispositions.json').read_text())
+(R/'docs/design/archetypes-data.json').write_text(json.dumps(dict(
+    _note='v6: made by E-0746 build.py; the texts are archetypes.md. A merc rolls its traits; its first archetype matches two of them when one does, else one; never one with a clash or the opposite of an own trait. The first archetype gives the disposition as a thrall.',
+    pairs=PAIRS, archetypes=[dict(name=a['name'], who=a['who'], gender=a['gender'], races=a['races'], traits=a['traits'], clashes=a['clashes'], disposition=a['thrall'], why=a['move']) for a in rows],
+    dispositions=[dict(name=d, who=DOC['thrall: '+d]['who'], onlyWhenPicked=d in PICK, **({'art': {k: v for k, v in (art.get(d) or art['_'+d]).items() if k != 'how'}} if d in art or '_'+d in art else {})) for d in disp]), ensure_ascii=False, indent=1)+'\n')
+D = R/'docs/design/archetypes.md'; t = D.read_text(); mark = '## The traits of each, and what each is as a thrall'
+t = t[:t.index(mark)].rstrip('\n') if mark in t else t.rstrip('\n')
+own = lambda a: f" ({a['gender']} only)" if a['gender'] != 'any' else ' (elf and dragonkin only)' if a['races'] else ''
+t += '\n\n'+mark+"""
+
+**The thrall side is accepted, 2026-12-29 (D-1103 points 3813, @P@). The traits were done again after it (point 3818) and wait for the designer.** Made by E-0746 `build.py` from its `remap.txt`: change that file, never this table. The same as data for the game: [archetypes-data.json](archetypes-data.json).
+
+- **The traits** are the first things you would say about the person, two to four each. They decide who can get an archetype: a merc's first archetype matches two of their traits when one does, else one. It never goes to a merc with a trait under "Never with", or with the opposite of one of its own traits.
+- **As a thrall:** what being locked up does to this person, never how they talk. That is how a new archetype gets its disposition too.
+- **Four dispositions come only when the player picks them:** Perfectly trained, Gagged defiant, Gagged obedient, Seasoned.
+
+| Archetype | Traits | Never with | As a thrall | Why |
+|---|---|---|---|---|
+""".replace('@P@', '3817')+'\n'.join(f"| {a['name']}{own(a)} | {', '.join(a['traits'])} | {', '.join(a['clashes'])} | {a['thrall']} | {a['move']} |" for a in rows)+'\n'
+D.write_text(t)
 print('sets', sets, 'short hands', len(short), list(short.items())[:5])
 print('traits a personality', sorted(collections.Counter(len(a['traits']) for a in rows).items()), 'mean', sum(len(a['traits']) for a in rows)/len(rows))
 print('pool', {t: f"{len([x for x in pool[t] if not A[x]['new']])}->{len(pool[t])}" for t in T})

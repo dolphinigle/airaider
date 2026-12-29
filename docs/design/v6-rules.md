@@ -31,7 +31,11 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **The first epithet of each kind in a game brings an event, with no reward. Later ones of that kind are small news.** (2989, 3322)
 - **A unit shows its newest epithet, and the player can pick another.** *v5: Shows the first.* (3304)
 - **There are 38 backgrounds: Beast Handler is new, Outlaw replaces Thug and Bandit, and Wanderer is now Traveler.** *v5: 38, with the old ones.* (3361, 3372, 3378)
-- **Mercs have 13 new personalities and thralls 3.** The traits that lead to each of them still have to be chosen, from their descriptions (v6-todo B30). (2774)
+- **There are 165 archetypes for mercs (13 new) and 34 dispositions for thralls.** Each archetype has two to four traits: the table at the end of [archetypes.md](archetypes.md). *v5: 152 and 30; many archetypes had one trait.* (2774, 3813, 3817)
+- **A merc’s first archetype matches at least two of their traits.** When none does, or the merc has one trait, one is enough. *v5: One is always enough.* (3817)
+- **An archetype never goes to a merc with the opposite of one of its traits** *(Claude’s)*. A Lazy merc is never a workaholic. *v5: Only the few clashes written for each.* (3817)
+- **A thrall’s first archetype decides its disposition: what being locked up does to that person.** The player can still change it. Perfectly trained, Gagged defiant, Gagged obedient and Seasoned come only that way. *v5: Another table; all ten dispositions made by captivity, but Brainwashed, came only by the player.* (3813, 3817)
+- **New dispositions: Protector (speaks up for the other thralls, takes the blame), Snitch (tells on them), Oathbound, Repentant, Seasoned. Captured noble is now Still in charge: acts as if you were the thrall. Willing is out.** (2776, 2777, 3813)
 - **A setting chooses how common each sexual orientation is, in plain steps such as Default, More and Lots. The player never types a percentage.** The steps: None, Fewer, Default, More and Lots, for each orientation. *v5: Fixed.* (436, 3739)
 - **A merc has one or two archetypes, and their order matters: the first one is the dominant one.** So A × B is another person than B × A, with another name. The first gives the voice and the lines *(Claude’s reading)*. *v5: The AI picks the one that leads the voice; the order means nothing.* (3793)
 

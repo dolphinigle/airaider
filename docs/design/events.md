@@ -228,7 +228,7 @@ A good trigger is **visible**: the unit's card already shows it, a chip or a fac
 | **Mood trait** (4) | Depressive, Pessimist, Optimist, Sanguine |
 | **Race** (9) | northerner, westerner, easterner, southerner, wolfkin, catfolk, elf, dragonkin, orc |
 | **Archetype** (152) | the voice archetypes (sweetheart, gentle giant, workaholic, hot-blooded …) |
-| **A thrall's disposition** | 21 temperaments (Defiant, Docile, Earnest worker, Fearful, Resentful, Schemer, Shy, Serene, Menacing, Masochistic …) and 10 captivity dispositions (Broken will, Perfectly trained, Content in slavery, Longing, Brainwashed, Willing, Blind loyalty, Violent, Gagged defiant, Gagged obedient) |
+| **A thrall's disposition** | 21 temperaments (Defiant, Docile, Earnest worker, Fearful, Resentful, Schemer, Shy, Serene, Menacing, Masochistic …) and 10 captivity dispositions (Broken will, Perfectly trained, Content in slavery, Longing, Brainwashed, Willing, Blind loyalty, Violent, Gagged defiant, Gagged obedient); **v6 has 34,** with Protector, Snitch, Oathbound, Repentant and Seasoned, Captured noble as Still in charge, no Willing: [archetypes.md](archetypes.md) |
 | **Level, stars, a skill's level** | "a 5★ smith", "the newest Lv 1", a skill at its cap |
 | **Morale or Terror state** | high, held at its cap, a need unmet, a moodlet held (Raided, Homesick) |
 | **Time in the company** | a newcomer (under 4 weeks), N weeks in, a year in (today's "A year with the company"), the only one of its race 12+ weeks in (Homesick today) |

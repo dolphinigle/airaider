@@ -10,16 +10,19 @@
 
 ## How to ask
 
-1. **The description says who:** one or two short sentences with age (adult), gender, accent, sound of the voice, pace, and the personality. The personality in it "works super well" (the designer). No passing mood. No child-like words: they are refused.
-2. **The direction says how this line is spoken.** It goes into `style`. Crying, laughing, a grunt or a whisper is **a direction, never a tag in the line** (the designer: "in general the <sob> thing should be voice direction not that"). A tag beside a spelled sound is heard twice: `<grunt> Ngh!` gives a grunt, then "ngh".
-3. **The line is what a person really says.** Spelled noises such as "Wah" and "Eh" are read out as words and sound odd. A stammer works very well: "I-it's nothing!", "W-whatever!".
-4. **The words carry the feeling:** an angry direction on a neutral line stays weak.
-5. **What it can also do** (heard and liked): very fast speech, an orc's threat and war cry.
+*(Points 3810 and 3819; tried with the tsundere, E-0748.)*
 
-How long a direction should be, and how to get a sound without words, is on trial with one character: [E-0748](../../experiments/E-0748-one-character-by-voice-directions-how-much-to-tell-gemini-an/README.md).
+1. **The description says who:** one or two short sentences with age (adult), gender, accent, sound of the voice, pace, and the personality. The personality in it "works super well" (the designer). No passing mood. No child-like words: they are refused.
+2. **The direction says how this line is spoken,** in `style`: a few words ("smug, teasing") are the surest; one sentence on how it sounds gives the most expression. Both are good. What is happening to them (the story behind the line) is not needed.
+3. **One way of speaking for the whole line.** Laughing all through it, or a huff before the first word, is followed. A change on the way ("the end breaks up into sobs") is not played.
+4. **A sound is a spelled noise with its direction:** "Ngh!" with "a sharp grunt of pain", "Haah..." with "a long, weary sigh". No tags such as `<grunt>` or `<sob>`: beside a spelled noise the sound comes twice. Without a direction a noise is read out as a word.
+5. **What must be heard stands in the line:** a stammer is spelled out ("I-it's nothing!", "W-whatever!"); a direction does not add words or noises.
+6. **The words carry the feeling:** an angry direction on a neutral line stays weak.
+7. **It can also do** very fast speech, an orc's threat and war cry.
 
 ## Making them
 
-- **Price:** about $0.004 a set until 31 December 2026, then double; a voice about $0.008. All sets with their voices: under $10 at either price.
+- **Price:** measured on 20 voices and 196 clips: making a voice $0.015; a set of 12 clips $0.008 one by one, $0.003 to $0.004 through Batch. All 381 sets with their voices: about $7 until 31 December 2026, double after. Only clips go through Batch, a voice is made by a call of its own.
 - **Pace:** the account's first paid tier allows 10 clips a minute and **100 a day** for each model, so 4,600 clips cannot be made one by one. Google's Batch has limits of its own, costs half, and answers within a day at the latest; it takes made voices and directions (E-0748 `batch.py`).
+- **Batch for everything, experiments too** (the designer, point 3816): 88 clips came back in about five minutes, though Google promises only a day.
 - **Every clip is checked:** length, silence, and the words heard ([E-0747](../../experiments/E-0747-gemini-voices-against-openai-s-and-how-far-they-can-be-pushe/README.md) `check.py`). One volume for a character, so a whisper stays quiet.

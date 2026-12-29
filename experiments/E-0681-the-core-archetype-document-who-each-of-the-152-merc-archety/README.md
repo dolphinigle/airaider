@@ -20,7 +20,7 @@ Written by Claude by hand, side by side (152 at first), in the form of the facti
 
 ## Result
 
-Page: https://claude.ai/artifact/86ATKrdkMsoN2FRHMSFRfz (slug `39688400-6680-47a6-a51b-672d99c2b575`). ACCEPTED (point 2777).
+Page: https://claude.ai/artifact/PvJS1JXBoYX2AGp798bQkK (slug `b99a366f-b0ef-4100-8996-65544dbf49cc`, remade 2026-12-29 with the 34 dispositions of point 3813). ACCEPTED (point 2777).
 
 **The check (point 2771):** two Opus readers, half each, on three things: what a fan expects at once, a wrong reading, lines that are odd or unclear alone. 102 of 152 entries changed. Misread were shundere, lecher, vengeful, smooth talker, foodie, zealot, kamidere, himedere, saint and aloof prince; missing were mostly signature words ("Ara, ara"). `apply.py review.md` puts a reader's file in. A third reader looks for archetypes that are missing. **Lesson:** a voice written from its description alone comes out sensible and loses the catchwords and the classic scene; ask first what a fan expects at once.
 
