@@ -1531,7 +1531,7 @@ The designer, 2026-12-29 (D-1103 point 3812): "(add todo to add this voice gener
 - **The designer:** "add todo for steam ensure we ahve versioning and version numbers".
 - *Claude's reading:* every build has its own number, shown in the game and named in crash reports; every save says which version made it, and an older save still opens after an update. How saves are kept: D-1230, "Saving, updates and release checks". In the core list: [v6-todo.md](v6-todo.md) C44.
 
-## FT-178: Envoys speak when their faction page opens (the designer, 2026-12-30)
+## FT-178: Voice clips for the envoys on their faction page (the designer, 2026-12-30)
 
 - **The designer:** "add todo: envoys should have 5-6 lines too randomly chosen when you open their faction page"; then: "actually 10 lines: 5 when under 10, 5 when 10 or over".
-- *Claude's reading:* "10" is the faction's favour: five cool lines below 10, five warm ones from 10 on. Written lines, one of the five shown at random each time the page opens, in the envoy's bubble of the accepted Embassy screen (E-0753, D-1103 point 3878). To settle: ten lines for each faction's envoys, him and her (18 sets, 180 lines), or for each of the 72 envoys (720). Their voices are B39. In the core list: [v6-todo.md](v6-todo.md) B41.
+- *Claude's reading:* voice clips, as a merc's Hello: the written greetings are there already (about 100 for each faction and step of favour, points 3865, 3869), and one of the clips plays over whichever is shown. "10" is the faction's favour, where it becomes Acknowledged: five cool clips below it, five warm ones from 10 on. Ten clips for each of the 18 envoy voices (nine factions, him and her) are 180. The words fit any greeting, as every clip does ([voices.md](design/voices.md)). In the core list: [v6-todo.md](v6-todo.md) B39.

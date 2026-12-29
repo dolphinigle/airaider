@@ -33,7 +33,6 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 |---|---|---|---|
 | B17 | **What a merc says at each curio** | every curio, by personality | parked: one line a personality serves for now (point 2881, E-0689) |
 | B22 | **Background stories for the game without AI:** a unit's bio, written beforehand | a huge number, to settle | to do (FT-172) |
-| B41 | **What the envoys say when you open their faction's page:** ten lines each, five for favour under 10 and five for 10 or over, one picked at random (FT-178) | 180 lines by faction and sex, or 720 for all 72 envoys | to do; their voices are B39 |
 
 ### Sounds
 
@@ -41,7 +40,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 |---|---|---|---|
 | B18 | **Voices:** every set recorded anew with Gemini 3.8 (point 3810): the lines of all 383 sets written from scratch from archetypes.md, 50 clips each, then recorded, best before the price doubles on 1 January 2027 | 383 sets, 19,150 clips, about $8 | rules, kinds of noise and the way of asking accepted on four sets ([voices.md](design/voices.md), [E-0749](../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/README.md)) (point 3839) |
 | B36 | **Enemy noises made with Gemini too:** battle cries, threats, hurt and death cries of orcs, goblins, demons and beasts | to settle | an idea of the designer (pt 3811), after B18; today's cries are library sounds ([sound.md](design/sound.md)) |
-| B39 | **The clip for every written line** (Haiku reads each once), **voices for the envoys, and what a captive says when uncovered** (pt 3847) | about 402,000 lines; 18 voices; about 200 lines | proposed with where every clip plays, [E-0754](../experiments/E-0754-where-every-voice-clip-of-v6-plays-and-whether-haiku-must-ch/README.md), https://claude.ai/artifact/JzhwVgJ5YqH6fAQAX7Kns2; waits for the designer |
+| B39 | **The clip for every written line** (Haiku reads each once), **voices for the envoys (ten clips each for their faction page: five for favour under 10, five for 10 or over; FT-178), and what a captive says when uncovered** (pt 3847) | about 402,000 lines; 18 voices; about 200 lines | proposed with where every clip plays, [E-0754](../experiments/E-0754-where-every-voice-clip-of-v6-plays-and-whether-haiku-must-ch/README.md), https://claude.ai/artifact/JzhwVgJ5YqH6fAQAX7Kns2; waits for the designer |
 | B40 | **Sound words for the new quest places:** footsteps, each curio's sounds, and a fitting voice for each person at a curio; today's words are for v5's places | 4,320 rooms, 4,680 curios, 1,457 of them people | to do by Haiku, found in E-0754 ([sound.md](design/sound.md) "Where the words come from") |
 
 ### Data
