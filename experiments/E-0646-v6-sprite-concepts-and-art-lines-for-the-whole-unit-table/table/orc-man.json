@@ -15,7 +15,7 @@
    "blow": "bonks down hard with the spoon, two-handed"
   },
   "art": {
-   "who": "Orc man, ancient, wide heavy bear build with a big belly, dark moss-green, enormous frizzy white mane and beard, thick ivory tusks",
+   "who": "Orc man, ancient, wide heavy bear build with a wide, firm, solid middle, dark moss-green, enormous frizzy white mane and beard, thick ivory tusks",
    "idle": "He holds out his long wooden spoon to offer a sip, twinkling with fun.",
    "sad": "He stands hunched with bowed head, trailing his long spoon through the dust, forlorn.",
    "leisure": "He croons merrily to a fat little bog frog sitting on his raised palm.",
@@ -519,8 +519,8 @@
    "blow": "roars a shockwave straight through the drum hide"
   },
   "art": {
-   "who": "Orc man, massive and bear-built with a big solid belly, moss-green skin, huge black beaded mane, white tribal tattoos, large upright tusks.",
-   "idle": "He drums on his big belly with one palm, drum on his hip, grinning happily.",
+   "who": "Orc man, massive and bear-built with a wide, firm, solid middle, moss-green skin, huge black beaded mane, white tribal tattoos, large upright tusks.",
+   "idle": "He drums on his belly with one palm, drum on his hip, grinning happily.",
    "sad": "He stands slumped, one hand over his tattooed heart, mouth open, drum hanging low.",
    "leisure": "He sits cross-legged, threading a bone bead into his beard, squinting with great care.",
    "rest": "He sleeps slumped inside his huge mane, the drum resting on his belly, snoring contentedly.",
@@ -1959,9 +1959,9 @@
    "blow": "smacks the broad paddle round with his hips"
   },
   "art": {
-   "who": "Big, chubby orc man, soft and round with a big plump belly and soft arms, mud-flecked olive green skin, thick grey-brown beard, curved tusks, teal hip towel, short mud-brown shoulder cape.",
+   "who": "Big, chubby orc man, soft and round with a gently rounded belly and soft arms, mud-flecked olive green skin, thick grey-brown beard, curved tusks, teal hip towel, short mud-brown shoulder cape.",
    "idle": "He holds out a big dripping scoop of mud on his paddle, grinning warmly at the viewer.",
-   "sad": "He sits slumped, drawing a frowning face in the mud on his big belly with one finger.",
+   "sad": "He sits slumped, drawing a frowning face in the mud on his belly with one finger.",
    "leisure": "He blows a tune through his muddy cupped hands, cheeks puffed out, eyes twinkling.",
    "rest": "He dozes sitting against his bucket, mud on his closed eyelids, hugging his paddle and smiling.",
    "talk": "He chuckles and waves one big muddy hand at someone on the right, the other on his belly.",
@@ -1972,7 +1972,7 @@
    "a": "He bends to a bucket beside a small woven-stick wall, scooping up mud with his broad paddle, cheerful.",
    "b": "He straightens and slaps the loaded paddle flat against the small woven-stick wall, mud spreading, jolly.",
    "other": "",
-   "windup": "He twists his big belly to the left, the broad paddle drawn back high in both hands, grinning.",
+   "windup": "He twists his belly to the left, the broad paddle drawn back high in both hands, grinning.",
    "attack": "He swings his hips round and smacks the broad paddle out to the right at full reach, laughing.",
    "carry": "Paddle on right shoulder, mud bucket in left hand",
    "swing": "left",
@@ -2391,7 +2391,7 @@
    "blow": "belly-bumps the stone orb forward like a cannonball"
   },
   "art": {
-   "who": "Orc man, chubby and soft with a big round belly, full cheeks and plump arms, grass-green skin, short dark-brown curls, sage-green wrap tunic, wide apricot sash, three glowing orbs.",
+   "who": "Orc man, chubby and soft with a gently rounded belly, full cheeks and plump arms, grass-green skin, short dark-brown curls, sage-green wrap tunic, wide apricot sash, three glowing orbs.",
    "idle": "He cuddles his three glowing orbs against his round belly with both arms, smiling softly at the viewer.",
    "sad": "He sits hugging the stone orb tightly, cheek pressed to it, tearful, the other two glowing faintly beside him.",
    "leisure": "He sits cross-legged, toasting a honey bun on a stick over the floating fire orb, happily hungry.",
@@ -2715,13 +2715,13 @@
    "blow": "belly-bumps forward behind a roaring palm flame"
   },
   "art": {
-   "who": "Orc man, round and soft with a big belly, olive-green skin, bald crown, short grey-brown beard, small tusks, green shawl, long iron spit fork.",
+   "who": "Orc man, round and soft with a gently rounded belly, olive-green skin, bald crown, short grey-brown beard, small tusks, green shawl, long iron spit fork.",
    "idle": "He holds out a sizzling boar rib on his long spit fork, smiling warmly.",
    "sad": "He droops over a small heap of cold ashes, poking it with his spit fork.",
    "leisure": "He toasts a chestnut over his flaming thumb, watching it with hungry delight.",
-   "rest": "He sleeps sitting up, hugging his big belly, a gnawed bone in one hand.",
+   "rest": "He sleeps sitting up, hugging his belly, a gnawed bone in one hand.",
    "talk": "He beckons somebody closer with a big wave, patting his round belly and laughing.",
-   "angry": "He puffs out his huge belly and snorts twin jets of flame from his nostrils, furious.",
+   "angry": "He puffs out his belly and snorts twin jets of flame from his nostrils, furious.",
    "surprised": "He shrinks behind a roast platter far too small for his belly, jaw dropped in dismay.",
    "torn": "the green shawl hangs in shreds, the red hip wrap is ripped up one thigh",
    "celebrate": "He leans back and tosses flaming sausages into his wide open mouth, overjoyed.",
@@ -2729,7 +2729,7 @@
    "b": "He lowers the boar over his palm, the flames leaping round its crackling skin, blissful sniff.",
    "other": "",
    "windup": "He leans far back to the left, belly pulled in, his open right palm drawn behind him.",
-   "attack": "He bumps his big belly forward and thrusts his open right palm far out, roaring merrily.",
+   "attack": "He bumps his belly forward and thrusts his open right palm far out, roaring merrily.",
    "carry": "Spit fork with dangling sausages on the right shoulder",
    "swing": "left",
    "grip": "right hand"
@@ -4803,7 +4803,7 @@
    "blow": "shoves with the wooden rake, eyes squeezed shut"
   },
   "art": {
-   "who": "Orc man, jade green, big, wide and heavy with a soft belly, fluffy honey-blond chin-length waves, small tusks, open pale pink wrap shirt",
+   "who": "Orc man, jade green, big, wide and a wide, firm, solid middle, fluffy honey-blond chin-length waves, small tusks, open pale pink wrap shirt",
    "idle": "He cradles a potted pink water lily like a treasure, the rake in his elbow, smiling softly.",
    "sad": "He sobs into his wide sleeve, shoulders hunched, a wilted water lily dangling from his other hand.",
    "leisure": "He sits and ties a dainty chain of lily petals round his raised ankle, giggling.",
@@ -5235,8 +5235,8 @@
    "blow": "bowls a cannonball low, back leg swept across"
   },
   "art": {
-   "who": "Orc man, big heavy bear build with a large round bare belly, light green skin, bouncy ginger curls, huge curly ginger beard, cherry-red checked shirt.",
-   "idle": "He rests a cannonball on top of his big round belly and pats it, grinning proudly.",
+   "who": "Orc man, big heavy bear build with a wide, firm, solid middle, light green skin, bouncy ginger curls, huge curly ginger beard, cherry-red checked shirt.",
+   "idle": "He rests a cannonball on top of his round belly and pats it, grinning proudly.",
    "sad": "He hugs a cannonball tightly under his chin, shoulders slumped, his lower lip wobbling.",
    "leisure": "He sits knitting a small woolly hat for the cannonball in his lap, tongue out happily.",
    "rest": "He flops belly down over a rope net full of cannonballs, tongue out, worn out and happy.",
@@ -5415,7 +5415,7 @@
    "blow": "spins in and slams his broad hip sideways"
   },
   "art": {
-   "who": "Orc man, soft and round with a big plush belly, full cheeks and soft arms, light olive-green skin, wavy dark blond hair, short beard, small tusks, tight tangerine waistcoat.",
+   "who": "Orc man, soft and round with a gently rounded belly, full cheeks and soft arms, light olive-green skin, wavy dark blond hair, short beard, small tusks, tight tangerine waistcoat.",
    "idle": "He bows slightly with one open hand held out, inviting a dance, grinning warmly.",
    "sad": "He holds an invisible dance partner in his arms, chin sunk low, eyes closed, lonely.",
    "leisure": "He puffs his cheeks and blows his handkerchief up into the air, playful and delighted.",
@@ -5811,7 +5811,7 @@
    "blow": "belly-bumps forward as the boar charges alongside"
   },
   "art": {
-   "who": "Huge, bear-built orc man with a heavy round belly, dark pine-green skin, white spiral tattoos, long root-tangled black braids and full beard.",
+   "who": "Huge, bear-built orc man with a wide, firm, solid middle, dark pine-green skin, white spiral tattoos, long root-tangled black braids and full beard.",
    "idle": "He sits astride his glowing boar, nose raised, calmly scenting the wind.",
    "sad": "He stands with bowed head, letting his root wrap slide off his drooping shoulders.",
    "leisure": "He kneels and scratches his upturned boar's belly with a pinecone, quietly content.",
@@ -6711,7 +6711,7 @@
    "blow": "headbutts like a stubborn cow, pail hugged tight"
   },
   "art": {
-   "who": "Orc man, chubby and soft with a big round belly and full cheeks, light meadow-green skin, straight straw-brown hair, long blue-grey smock, small carved wooden cow on a neck cord, wooden milk pail.",
+   "who": "Orc man, chubby and soft with a gently rounded belly and full cheeks, light meadow-green skin, straight straw-brown hair, long blue-grey smock, small carved wooden cow on a neck cord, wooden milk pail.",
    "idle": "He cradles a full milk pail in both arms against his belly, smiling warmly.",
    "sad": "He lifts the hem of his long smock to dab his wet eyes, shoulders sunken.",
    "leisure": "He holds a tiny butter cow up close and shapes it with his thumbs, absorbed.",
@@ -6891,7 +6891,7 @@
    "blow": "volleys a wooden ball off his bare foot"
   },
   "art": {
-   "who": "Burly orc man with a heavy soft belly and olive-yellow skin, frizzy auburn hair and round beard, baggy patchwork bib trousers, three wooden juggling balls.",
+   "who": "Burly orc man with a wide, firm, solid middle and olive-yellow skin, frizzy auburn hair and round beard, baggy patchwork bib trousers, three wooden juggling balls.",
    "idle": "He lounges on one elbow and juggles three wooden balls with his free hand, grinning.",
    "sad": "He tucks the worn red ball into his bib pocket and pats it, smiling bravely.",
    "leisure": "He crouches and coaxes a little mouse to balance on a rolling wooden ball, delighted.",
@@ -6900,7 +6900,7 @@
    "angry": "He stands with a wooden ball stuffed in his mouth, fists on his hips, fuming.",
    "surprised": "He hops on one foot, holding up his burst patchwork trousers with both hands, cross-eyed.",
    "torn": "the patchwork trousers burst at the seams, the bib hanging down, one leg torn off",
-   "celebrate": "He thrusts out his big belly and bounces a ball sky-high off it, arms wide, laughing.",
+   "celebrate": "He thrusts out his belly and bounces a ball sky-high off it, arms wide, laughing.",
    "a": "He reaches up to a red apple on a small tree, a wicker basket on his back, grinning.",
    "b": "He flicks the red apple backward over his shoulder, and it drops toward the wicker basket, winking merrily.",
    "other": "",
@@ -7611,7 +7611,7 @@
    "blow": "slaps a sopping towel across the face"
   },
   "art": {
-   "who": "Orc man, big and heavy with a round belly, flushed olive-green skin, bald head, bristling full black beard, open brick-brown robe, iron collar, chained ankles.",
+   "who": "Orc man, big, with a wide, firm, solid middle, flushed olive-green skin, bald head, bristling full black beard, open brick-brown robe, iron collar, chained ankles.",
    "idle": "He props a steaming wooden pail on his round belly, scowling wearily at the viewer.",
    "sad": "He sits on an upturned pail, both fists buried in his beard, staring at the floor.",
    "leisure": "He scrubs an old copper coin with a tiny toothbrush, squinting at it, secretly pleased.",
@@ -9017,7 +9017,7 @@
   "art": {
    "who": "Orc man, big and round with a soft belly, warm olive-green skin, short black curls, round black beard, open saffron-stained jacket, cinnamon-red sash.",
    "idle": "He sniffs a roll of cinnamon bark like a fine cigar, his eyes closed in bliss.",
-   "sad": "He hugs his big belly with both arms, an unchewed cinnamon stick drooping from his lips.",
+   "sad": "He hugs his belly with both arms, an unchewed cinnamon stick drooping from his lips.",
    "leisure": "He grates nutmeg over a tiny custard tart on his palm, licking his lips.",
    "rest": "He sits leaning back on his hands, cooling both feet in a bowl of flour, sighing happily.",
    "talk": "He leans forward on his toes and kisses his bunched fingertips, praising the taste with delight.",
@@ -9749,7 +9749,7 @@
    "b": "He raises the straw lantern to the bough, and the golden bee spirits stream inside, smiling tenderly.",
    "other": "",
    "windup": "He leans far back to the left, belly sucked in, both hands raising the hive behind his head.",
-   "attack": "He bumps his great belly far out to the right, hive held high behind him, bees bursting out.",
+   "attack": "He bumps his belly far out to the right, hive held high behind him, bees bursting out.",
    "carry": "Straw hive tucked under the left arm",
    "swing": "right",
    "grip": "both hands"
