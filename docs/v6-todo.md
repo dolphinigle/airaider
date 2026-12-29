@@ -12,7 +12,7 @@ Left:
 
 | | What | Where it stands |
 |---|---|---|
-| A8 | **The Goods page:** a page of its own for all goods | to conceptualize, next after the rules (pt 3747); there are the goods bar, the list that opens from it and a good's popup |
+| A8 | **The Goods page:** a page of its own for all goods | in work in folder 5 (E-0742; pt 3747); there are the goods bar, the list that opens from it and a good's popup |
 | A3 | **The key art:** the one big picture of the game | once the game is playable (pt 3792) |
 | A4 | **The game's logo:** Fort Misfits | once the game is playable (pt 3792) |
 | A5 | **The Steam page's pictures,** made from the key art | once the game is playable (pt 3792) |
@@ -34,7 +34,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 |---|---|---|---|
 | B17 | **What a merc says at each curio** | every curio, by personality | parked: one line a personality serves for now (point 2881, E-0689) |
 | B22 | **Background stories for the game without AI:** a unit's bio, written beforehand | a huge number, to settle | to do (FT-172) |
-| B23 | **A name for every pair of archetypes,** for the game without AI ("Stoic himbo") | up to 13,490 | to do (FT-173) |
+| B23 | **A name for every pair of archetypes,** for the game without AI ("Stoic himbo") | up to 26,980, since A × B is not B × A (pt 3793) | in work (FT-173, E-0743) |
 
 ### Sounds
 

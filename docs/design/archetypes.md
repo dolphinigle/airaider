@@ -13,6 +13,8 @@
 - An archetype "man only", "woman only" or "elf and dragonkin only" is given to no one else. All others can be a man or a woman, and **every line in the game is split by gender** (point 2801): one set written for him, one for her. The six examples below fit both.
 - A skill or a fighting style changes what a merc talks **about** (a cook speaks of pots, an archer of the wind), never **how** they talk.
 
+**Two archetypes: the first one is the dominant one (point 3793).** A merc has one or two archetypes, in an order that matters: A × B is another person than B × A. The front one is dominant, and stands first in the name too: a "Stoic himbo" is above all stoic. *Claude's reading:* the dominant one gives the voice, every line and the picture; the second only colours the name, the bio and what the AI writes. Always store and show them in that order. *In v5 the AI picks the archetype that leads the voice apart from the order; in v6 it is simply the first.*
+
 **The rules for every line:** plain words a real person would say aloud, short, understood by someone who sees that one line alone; no names, no numbers from the game, no game words; safe for work. The full rules: [prompts.md](prompts.md) Parts 1 to 3.
 
 **Thirteen archetypes and three dispositions are new (points 2774, 2776, 2810) and not in v5:** bimbo, country soul, beast friend, reformed villain, chatterbox, hothead, envious one, soft-hearted sellsword, outsider, empty one, ancient one, crybaby, bard; Oathbound, Repentant, Seasoned. For v6 they also need the traits that deal them, a temperament for their art, and a voice set for each gender.

@@ -1498,6 +1498,7 @@ The designer, verbatim: "also add todo: for every apri of archetype we want a na
 - **What:** with AI, a unit's one or two archetypes become a phrase of two or three words ("Stoic himbo", "Smug opportunist"; ui-ai.md rule 20). Without AI only the first archetype's name shows. So every pair gets its own ready name.
 - **How many:** 165 archetypes ([archetypes.md](design/archetypes.md)), 13 of them for one gender, make at most 13,490 pairs; pairs that can never be dealt together drop out.
 - **Where it shows:** at the bottom right of the unit's page, in quiet grey, no label (E-0732).
+- **The order matters (point 3793):** A × B is another person than B × A; the front archetype is the dominant one. So every pair has two names, about 27,000 in all. In work: E-0743, one describing word and one noun an archetype, put together by a script.
 - *Claude's:* a name reads as a kind of person, never as a title or an epithet. A few dozen to the designer first.
 
 ## FT-174 — v6: what a faction's envoy says at the quest's start, and the merc's answer

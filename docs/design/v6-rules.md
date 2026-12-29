@@ -33,6 +33,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **There are 38 backgrounds: Beast Handler is new, Outlaw replaces Thug and Bandit, and Wanderer is now Traveler.** *v5: 38, with the old ones.* (3361, 3372, 3378)
 - **Mercs have 13 new personalities and thralls 3.** The traits that lead to each of them still have to be chosen, from their descriptions (v6-todo B30). (2774)
 - **A setting chooses how common each sexual orientation is, in plain steps such as Default, More and Lots. The player never types a percentage.** The steps: None, Fewer, Default, More and Lots, for each orientation. *v5: Fixed.* (436, 3739)
+- **A merc has one or two archetypes, and their order matters: the first one is the dominant one.** So A × B is another person than B × A, with another name. The first gives the voice and the lines *(Claude’s reading)*. *v5: The AI picks the one that leads the voice; the order means nothing.* (3793)
 
 ## Buildings and Prestige
 
