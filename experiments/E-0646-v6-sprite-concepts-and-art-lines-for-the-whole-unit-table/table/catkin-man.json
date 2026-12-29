@@ -6840,6 +6840,42 @@
   }
  },
  {
+  "id": "thrall-animal-handling-6",
+  "concept": {
+   "idle": "glares while cradling his milk pail like a newborn",
+   "sad": "sits with the milk pail over his head",
+   "leisure": "lets a kid goat chew his cheek ruffs",
+   "rest": "gulps milk from the pail, white moustache dripping",
+   "talk": "rocks an invisible newborn in his tied arms",
+   "angry": "gnaws the pail's rim, snarling",
+   "surprised": "topples onto his rump, coat ripped, milk splashing his face",
+   "celebrate": "skips sideways like a kid goat, heels kicking",
+   "work": "milks a small goat with both roped hands",
+   "walk": "pail swinging from the rope between his wrists",
+   "blow": "swings the pail two-handed up under a chin"
+  },
+  "art": {
+   "who": "Catkin man, huge heavy bear build with a round belly, dark orange tiger fur with bold black stripes, scruffy cheek ruffs, nicked left ear, shaggy open coat.",
+   "idle": "He cradles his milk pail in both arms like a precious treasure, glaring at the viewer.",
+   "sad": "He sits slumped on the ground with the milk pail upside down over his head.",
+   "leisure": "He pats a small round goat cheese into shape between his palms, scowling tenderly at it.",
+   "rest": "He snores on a low milking stool, forehead resting on the upturned pail in his lap.",
+   "talk": "He holds a flat palm at knee height, showing somebody how tall, scowling with fatherly pride.",
+   "angry": "He gnaws the rim of his milk pail, gripping it in both hands, snarling.",
+   "surprised": "He topples back onto his rump, legs in the air, milk from the pail splashing his face.",
+   "torn": "the shaggy coat ripped off one shoulder, the breeches torn open along one thigh",
+   "celebrate": "He skips sideways like a goat, both heels kicked up in the air, grinning with fangs.",
+   "a": "He kneels beside a small horned goat, both roped hands reaching up to its udder over a wooden pail, scowling fondly.",
+   "b": "He kneels beside the small horned goat, both roped hands pulled down, milk squirting into the wooden pail, scowling fondly.",
+   "other": "",
+   "windup": "He crouches and coils to the left, the pail drawn back high behind him in both hands, snarling.",
+   "attack": "He swings the pail up to the right with both hands at chin height, lunging and roaring.",
+   "carry": "Pail hanging from the rope between both wrists",
+   "swing": "none",
+   "grip": "both hands"
+  }
+ },
+ {
   "id": "thrall-artistry-1",
   "concept": {
    "idle": "bounces the juggling pin off his belly",

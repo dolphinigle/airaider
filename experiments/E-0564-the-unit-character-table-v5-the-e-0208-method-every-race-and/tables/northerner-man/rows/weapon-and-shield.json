@@ -163,5 +163,47 @@
   "skin": "fair",
   "dress": "western",
   "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-5",
+  "name": "Nordic sea raider",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A rowdy Nordic sea raider who leads the war songs and fights at the front with mace and shield.",
+  "personality": "rowdy, fearless, hearty, proud",
+  "expression": "wide, toothy battle grin, eyes alight",
+  "face": "a Nordic face with ruddy, wind-reddened skin, full cheeks, a broad strong nose and a heavy brow; bright blue eyes ringed with smeared blue war paint; long, loose, wavy ash-brown hair to the shoulder blades, thick brows and a long ash-brown beard forked into two bone-ringed points",
+  "body": "bear",
+  "bodyText": "big, burly bear build with massive shoulders, a thick chest, a wide, firm, solid middle and heavy thighs, ruddy skin under thick ash-brown chest and belly hair, hairy forearms and legs, two broad smears of blue war paint over the chest",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "studded leather, sleeveless raider's jerkin, wolfkin dress",
+  "clothes": "a sleeveless jerkin of thick tan leather set with large round iron studs, buckled shut down the front with three wide straps over his broad chest and belly and ending at the waist, a bold war-paint-blue zigzag painted across the chest, a grey-brown wolf-fur collar with a string of carved bone beads, big arms bare above wolf-fur bracers, low-slung tan raw-hide trunks laced at both sides, a narrow plain hide belt with nothing hanging from it, bare legs and low grey-brown wolf-fur boots",
+  "lowerGarment": "low-slung tan raw-hide trunks laced at both sides",
+  "palette": [
+   [
+    "raw hide",
+    "#c08a55"
+   ],
+   [
+    "blue war paint",
+    "#2a4fb8"
+   ],
+   [
+    "wolf pelt",
+    "#8e8375"
+   ]
+  ],
+  "kit": "a heavy mace with a knobbed whalebone head on a hide-wrapped haft and an oval shield of stretched raw hide rimmed with wolf fur",
+  "variant": "bone mace, hide shield",
+  "work": "Intimidation: trains new fighters in the Training Pit and toughens them with his roar",
+  "heritage": "nordic",
+  "skin": "ruddy fair",
+  "dress": "wolfkin",
+  "bodyHair": "standard"
  }
 ]
