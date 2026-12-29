@@ -16,12 +16,12 @@ The adverts and the unrelated small news of the v6 newspaper (FT-147): which dra
 
 ## Setup
 
-Run from this folder. `adverts.txt` is the table, nine rows to a sheet: key, the printed line, one simple thing, `news` or nothing.
+Run from this folder. `adverts.txt` is the table, at most nine rows to a sheet: key, the printed line, what is drawn, `news` or nothing (`unused`: on a sheet, not in the game).
 
 1. `python3 make.py table`, then `prompts`.
 2. `bash draw.sh sheet1 ...`: Codex, no money, about 70 s a sheet; the art gate first (`art-table.json`: a pilot, at most 30).
 3. `python3 make.py cut`: `raw/ink/<key>.webp`, the paper's brown on a clear ground, about 430 x 270.
-4. `python3 page.py OUT key key key`, `node look.mjs OUT`: the page and its pictures. Haiku looks.
+4. `python3 page.py OUT`, `node look.mjs OUT`: the page and its pictures. Haiku looks.
 
 The lettering: `fonts/OldStandard-Bold.ttf` (Old Standard TT Bold, SIL OFL, licence beside it; Latin, Russian, Vietnamese), brown `#73512f`.
 
@@ -34,11 +34,13 @@ Page: https://claude.ai/artifact/XrYVU7oUpWdCqTad8pDkPt.
 - **Printed small, thin lines go pale:** the ink is strengthened in `cut` until it is near the accepted ones (mean 181 of 255 there; 203 before, about 193 after).
 - **The font:** of five old printing faces and Merriweather (shown too light by mistake), Haiku found Old Standard Bold closest to the accepted words.
 - A brown sample makes the painter copy the brown; a sample's subject is copied too.
+- **Small news is a whole scene to the edges of its frame,** twice as wide as high (point 3732). The accepted bridge was drawn as "a tiny engraving-style picture" inside a painting of the whole page (E-0615 `prompts/FPE.txt`), 370 px wide, hence so simple. The same words, nine to a 2:1 sheet, with that bridge as the sample (`style-news.png`), measure like it. "Strong dark outlines", right for the adverts, came out too heavy here: "thin clean outlines". The painter ignores a shape asked for inside a sheet, so the sheet itself is 2:1.
+- Ducks in a "long row" are drawn as ducklings: "five big grown ducks".
 
 ## Verdict
 
-Three samples wait for the designer: Hot Baths, the goat, the cow.
+The adverts' style and font are accepted (point 3732). 21 adverts and 9 small news are drawn and checked; the news and the whole set wait for the designer's look.
 
 ## Next
 
-After the yes: the table filled to about 20 adverts and 10 news, drawn, the files to the assets repo with their lines, and FT-147, woodcuts.md section 4, `paper-3` in concept-art.md and v6-todo B6 brought up to date.
+After the yes: the files to the assets repo with their lines, and FT-147, woodcuts.md section 4, `paper-3` in concept-art.md and v6-todo B6 brought up to date.

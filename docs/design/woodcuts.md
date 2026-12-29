@@ -109,7 +109,7 @@ An animal with the thing of the unit's skill, in the unit's three colours, plant
 **Only in the newspaper** ("that style you used is exclusively for newspaper"). ![Newspaper Engraving](../img/concept-art/paper/style-newspaper-engraving.jpg)
 
 - **Lines** thin and even, drawn with a pen; **shade** by fine parallel lines over every surface, the sky too; one dark brown; a full scene in a thin frame.
-- **About 20 adverts and 10 small news for now, more when they are needed** (point 3727). They are drawn far simpler than the sample above, nine to a sheet, and only fill spare space at the right: **the News column holds the small events only, in full colour.** The table, the prompt, the drawing and the ink: [E-0735](../../experiments/E-0735-newspaper-adverts-for-v6-the-first-ten/README.md); a new one is one line in its `adverts.txt`. The game prints the words.
+- **About 20 adverts and 10 small news for now, more when they are needed** (point 3727). They are drawn far simpler than the sample above, nine to a sheet: an advert is one thing standing free on the paper, a small news item a whole scene that fills its frame, twice as wide as high (point 3732). They only fill spare space at the right: **the News column holds the small events only, in full colour.** The table, the prompt, the drawing and the ink: [E-0735](../../experiments/E-0735-newspaper-adverts-for-v6-the-first-ten/README.md); a new one is one line in its `adverts.txt`. The game prints the words.
 
 ## 5. Wood Carving
 
