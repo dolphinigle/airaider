@@ -26,7 +26,7 @@ The designer went through every screen (E-0730 `notes.md`, each note verbatim). 
 
 ## Result
 
-### 1. The Roster and the captive list, with stamps (waits for the designer)
+### 1. The Roster and the captive list, with stamps: accepted (point 3715, "looks fine")
 
 **Round 1, one screen for mercs, thralls and captives with tabs: wrong reading, removed** (point 3714: "merc and thrall has one ui, captive another"; only the code shares the unit list). In git at the commit "E-0734: mercs, thralls and captives on one people screen".
 
@@ -37,6 +37,15 @@ The designer went through every screen (E-0730 `notes.md`, each note verbatim). 
 - *Stand-ins:* who is on loan, in a lesson or gone.
 
 Haiku read every stamp and reason right on the Roster and took them for "not available" at once.
+
+### 2. The Exercise Yard and the Training Hall as buildings; the Warehouse without its chests (wait for the designer)
+
+`python3 mock/pit/build.py; python3 page.py`; check: `bash ../E-0674-*/heavy.sh node mock/pit/look.cjs pit/lesson-3 training/lesson-2 warehouse/store-3`. E-0678's `hall.html`, patched. The notes: "this one should just be "who is currently training", and a big button pointing to the deicated screen"; "deprecated i think? make it like the rest then just link to the fortune". *Claude's:*
+
+- **The building's page:** its toggles as everywhere, how much faster lessons go, the two lessons now (point 3420: two at once, from the start), each with the pupil large, what they learn (Smithing 9 to 12, or "becomes a thrall"), the teacher, a bar with the weeks left. A free place says so. No choosing and no stopping here.
+- **One big green button:** "Give a lesson", or "All lessons" when both places are taken. It, a lesson and the free place all open the teaching screen.
+- The upgrade "A second trainer" is gone, as a lesson has one teacher (point 3420).
+- **The Warehouse:** the tab with the chests is gone; a big button "To Fortune: 3 chests", only while something waits.
 
 ## Verdict
 
