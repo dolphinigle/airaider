@@ -1,0 +1,3 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The quest board, early and later</title><style>*{margin:0}html,body{height:100%;background:#0d0a08;overflow:hidden}img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;cursor:pointer}</style></head><body><img id="b" alt="The quest board"><script>
+const b=document.querySelector('#b');let k=location.hash==='#later'?1:0;const show=()=>b.src=['board-early.jpg','board-later.jpg'][k];b.onclick=()=>{k=1-k;show()};show();
+</script></body></html>
