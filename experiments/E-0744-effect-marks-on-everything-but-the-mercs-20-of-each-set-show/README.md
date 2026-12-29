@@ -60,6 +60,12 @@ The designer (D-1103 point 3804): "oversee particle work. specifically, marking 
 - **12 mercs and thralls (accepted, point 3825)** from the first 388 of folder 1's read (`mercs.py`, read only; the enemies' second look: 46 yes, 11 near, 9 out of 66).
 - **World map and title: tried and refused** (`worldmap.py`, `title.py`, kept as a record only): paper-style art never gets effects (point 3822). Lesson: ask whether a picture's STYLE wants effects before marking it.
 
+## The lands (29 December, night)
+
+- `lands.py`: every layer in summer and the deep ground in 437 pieces, 369 marks, 14 put out by the strict look. Pieces of 1,150 pixels are enough; 700 would have cost twice the looks.
+- `landpage.py` lays each land together at rest and turns the marks into the page's data: a mark on the sheet of cut-outs goes where that cut-out stands; what a nearer layer hides is left out; a river becomes glints on its own bluish pixels, never the stand-in for falling water.
+- `landplay.js`, day, night, deep underground: at night the painting is dimmed and blue, and what glows keeps its own light. By rule, not by mark (land-and-sky.md "Polish for v6"): fireflies (Marsh, Forest, Jungle), blowing sand (Desert, Savanna), northern lights (Tundra), ash and the glow pictures (Volcanic), drifting lights and 30 lit windows (Wasteland; Haiku named 48 windows).
+
 ## The full run
 
 - **Rooms:** `bulk.py fort season quest`, user unit `airaider-effect-marks`, 5 slots, log `raw/bulk.log`, answers `raw/bulk/<set>/<n>.json` (60 pictures a file, wrong marks out). About 5 minutes a file, 81 files.
@@ -68,5 +74,5 @@ The designer (D-1103 point 3804): "oversee particle work. specifically, marking 
 
 ## Next
 
-- **Lands:** `lands.py` running (user unit `airaider-land-marks`, log `raw/lands.log`, result `raw/lands.json`): each layer in summer and the deep ground, in pieces. Then a moving demo, and what only shows at night or in winter.
+- The designer's word on the lands. Then: what winter freezes, and the lights of the dead city as a layer's own mask.
 - When a set is finished: 20 by chance shown, then all marks into the one data form with `light` (v6-todo B35).

@@ -49,6 +49,7 @@ def one(land, M):
         for e in L:
             p = place(land, lay, e, size)
             if not p or e['kind'] in SKIP: continue
+            if isinstance(pics.get('glow'), dict) and e['kind'] in ('lava', 'glow'): continue     # its glow pictures do it, pixel by pixel
             x, y, w, h = p; b = [max(0, round(x - w / 2)), max(0, round(y - h / 2)), min(3840, round(x + w / 2) + 1), min(1663, round(y + h / 2) + 1)]
             if not (0 < x < 3840 and y0 < y < y1 - 20) or b[2] <= b[0] or b[3] <= b[1] or A[lay][b[1]:b[3], b[0]:b[2]].mean() > .55: drop += 1; continue
             if RIVER(e): W2 += wet(a, b, 60, r); continue
