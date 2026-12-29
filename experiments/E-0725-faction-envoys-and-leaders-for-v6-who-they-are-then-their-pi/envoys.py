@@ -71,8 +71,9 @@ for k,name,bg,ink in F:
             i=e['pic'] or f'envoy-{k}-{s}{j}'; src=f'{RAW}/pics/{i}.png'
             if not os.path.exists(src): missing.append(i); pic='<figure><div class="no">Not drawn yet</div></figure>'
             else: pic=f'<figure><button style="background-image:url(home-{k}.webp);{place(i)}" aria-label="Enlarge"><img src="{web(src,i+".webp",1536,90)}" alt="{e["type"]}" loading="lazy"></button></figure>'
-            act=e['act'].replace(people.READ,'Reads the letter aloud.'); act=people.g(act,s)
-            ppl+=f'<div>{pic}<p class="ty">{e["type"]}</p><p><b>{nm(e["body"])}</b>{", accepted" if e["pic"] else ""}</p><p>{e["who"]}</p><details><summary>Look and pose</summary><p>{plain(e["look"])}</p><p>{plain(e["clothes"])}</p><p>{act}</p></details></div>'
+            act=e['act'].replace(people.SEAL,'').replace(people.EYES,''); act=people.g(act,s)
+            tag='<b class="nw">New</b>' if e['new'] else ''
+            ppl+=f'<div class="{"new1" if e["new"] else "old1"}">{pic}<p class="ty">{e["type"]} {tag}</p><p><b>{e["two"].replace("_"," ").capitalize()}</b>, {nm(e["body"]).lower()}</p><p>{e["who"]}</p><details><summary>Look and pose</summary><p>{plain(e["look"])}</p><p>{plain(e["clothes"])}</p><p>{act}</p></details></div>'
         ppl+='</div>'
     ppl+='</article>'
 html=f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Faction envoys</title>
@@ -94,7 +95,7 @@ table{{border-collapse:collapse;font-size:17px}}thead th{{font:700 20px/1.2 Aleg
 main{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}}
 figure{{margin:0}}figure button{{display:block;position:relative;width:100%;aspect-ratio:2/3;padding:0;border:0;border-radius:8px;overflow:hidden;background-size:cover;background-position:center;cursor:zoom-in}}figure img{{display:block;width:100%;height:100%;object-fit:contain}}.no{{aspect-ratio:2/3;display:grid;place-items:center;border:2px dashed;border-radius:8px}}
 .emb .four{{grid-template-columns:repeat(2,minmax(0,1fr))}}.emb figure button,.st{{aspect-ratio:1156/804}}.emb figure img,.st img{{position:absolute;width:auto!important;max-width:none!important;height:var(--h)!important;top:var(--y);right:var(--x)}}.emb .no{{aspect-ratio:1156/804}}
-.ty{{font:700 23px/1.15 Alegreya,serif}}summary{{cursor:pointer;margin-top:8px;padding:4px 0}}.sh{{font-size:20px}}
+.ty{{font:700 23px/1.15 Alegreya,serif}}summary{{cursor:pointer;margin-top:8px;padding:4px 0}}.sh{{font-size:20px}}.nw{{background:var(--t);color:var(--c);font:700 15px/1 "Alegreya Sans",sans-serif;padding:4px 9px;border-radius:5px;vertical-align:3px}}.on{{display:inline-flex;gap:9px;align-items:center;margin:18px 0 0 18px;font-weight:700;cursor:pointer}}.on input{{width:20px;height:20px}}.only .old1{{display:none}}
 .sw{{display:inline-flex;margin-top:18px;border:2px solid var(--p);border-radius:8px;overflow:hidden}}.sw button{{font:inherit;font-weight:700;border:0;background:none;color:var(--ink);padding:10px 18px;cursor:pointer}}.sw [aria-pressed=true]{{background:var(--p);color:var(--on)}}
 nav{{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}}nav a{{background:var(--c);color:var(--t);border-radius:6px;padding:7px 13px;text-decoration:none;font-weight:700}}
 dialog{{border:0;padding:0;background:none;max-width:100vw;max-height:100vh}}dialog::backdrop{{background:rgba(20,14,10,.8)}}dialog div{{position:relative;background-size:cover;background-position:center;border-radius:8px;overflow:hidden}}dialog div.st{{width:min(96vw,136vh)}}dialog img{{display:block;max-width:96vw;height:96vh;object-fit:contain}}
@@ -103,14 +104,15 @@ article{{background:var(--c);color:var(--t);padding:34px max(5vw,16px) 40px}}art
 @media(max-width:1000px){{.four{{grid-template-columns:repeat(2,minmax(0,1fr))}}}}@media(max-width:520px){{.four{{grid-template-columns:minmax(0,1fr)}}}}
 @media(max-width:760px){{section,main{{grid-template-columns:minmax(0,1fr)}}}}
 </style></head><body>
-<header><h1>Faction envoys</h1><p>Four men and four women from each faction. They share the job and the personality; each is made for a different taste, after the archetypes players like most.</p>
+<header><h1>Faction envoys</h1><p>Four men and four women from each faction. Each faction has two kinds of envoy, and every person is made for a different taste.</p>
 <div class="sw" role="group" aria-label="View"><button aria-pressed="true">Full body</button><button aria-pressed="false">On the Embassy screen</button></div>
+<label class="on"><input type="checkbox" id="only"> Only the {sum(e["new"] for k in people.P for s in people.P[k] for e in people.P[k][s])} new ones</label>
 <nav>{"".join(f'<a href="#{k}" style="--c:{bg};--t:{ink}">{n}</a>' for k,n,bg,ink in F)}</nav></header>
 {ppl}
 <header><h3>The bodies, locked</h3></header>
 <div class="wide"><table class="bod"><thead><tr><th></th><th colspan="4" class="e">Men</th><th colspan="4" class="e">Women</th></tr></thead><tbody>{tab}</tbody></table></div>
 <main><div><h3>36 men</h3>{counts('man')}</div><div><h3>36 women</h3>{counts('woman')}</div></main>
 <dialog id="big"><div><img alt=""></div></dialog>
-<script>{{const d=document.getElementById('big'),v=d.firstChild,E=()=>document.body.classList.contains('emb');document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{{v.style.cssText=b.style.cssText;v.className=E()?'st':'';v.firstChild.src=b.firstChild.src;d.showModal()}});d.onclick=()=>d.close();const w=[...document.querySelectorAll('.sw button')];w.forEach((b,i)=>b.onclick=()=>{{document.body.classList.toggle('emb',i==1);w.forEach(x=>x.setAttribute('aria-pressed',x==b))}})}}</script>
+<script>{{const d=document.getElementById('big'),v=d.firstChild,E=()=>document.body.classList.contains('emb');document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{{v.style.cssText=b.style.cssText;v.className=E()?'st':'';v.firstChild.src=b.firstChild.src;d.showModal()}});d.onclick=()=>d.close();document.getElementById('only').onchange=e=>document.body.classList.toggle('only',e.target.checked);const w=[...document.querySelectorAll('.sw button')];w.forEach((b,i)=>b.onclick=()=>{{document.body.classList.toggle('emb',i==1);w.forEach(x=>x.setAttribute('aria-pressed',x==b))}})}}</script>
 </body></html>'''
 open(RAW+'/envoys/index.html','w').write(html); print({g:{x:(round(want[g][x],1),got[g].get(x,0)) for x in want[g]} for g in G}); print(len(missing),'not drawn yet',missing[:5])
