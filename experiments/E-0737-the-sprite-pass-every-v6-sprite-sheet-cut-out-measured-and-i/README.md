@@ -27,6 +27,10 @@ E-0658's tested reader (its prompt, one Haiku call a row of the sheet, answers k
 
 **The pilot, 20 units (`pilot.json`: 10 mercs, 8 thralls, 2 shapeshifters):** 60 calls, no error, 14 pictures each; height from the idle on 15, from talk and the walk on 5. Of the 40 pairs 35 were found in the pixels (28 at Haiku's mark, 7 by the soles), 4 `read`, 1 `belt`. The ground came out level within 1 to 3% though the search is not told to. Laid on the body's middle instead, the planted foot slid 20 to 60% of the height in most attacks. Page: https://claude.ai/artifact/L2tAWzweApKSLLFnY6rnCZ (`page/demo.py`). **Accepted** (29 December 2026, the designer: "they look great, good job.").
 
+## Paused
+
+**The read is paused (29 December 2026, 16:33)** until the designer rules on the full list of what it asks ([effect-points.md](../../docs/design/effect-points.md); through folder 4's session: "ok tell the other session to pause until we rule on this i think"). Read so far: 130 sheets, and the 922 of E-0658. The cutting alone goes on (systemd user unit `airaider-sprite-cut`: `cuts.py 2`). *Claude's* gaps in the question, sent to that session: where the tool meets the work; a box round a second figure; held thing and hands in front of or behind the body; a thing that changes hands in the attack pair. After the ruling: change the question in `fxlib.py`, read what is read already again for the new part, then `SLOTS=12 ./go.sh`.
+
 ## Next
 
 1. The bulk read; then the 922 pair calls; `read.py build`; `pairs.py` over all; read once more what failed (E-0658 `mend.py`).
