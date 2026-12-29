@@ -1,5 +1,5 @@
 # What the game needs for each of the 136: from | name | parts and their effects (part*=every one of them; part=kind:colour+kind) | motion of a part (kind part) or - | painter's words where they differ from list.txt
-The first quest | Iron Lantern | candle flame=candle | -
+The first quest | Standing Torch | fire=fire:#ff8a26 | -
 Well prepared | Traveler's Coat Stand | lantern=lamp:#ffb545 | -
 Three together | Three Candles | candle flame*=candle | -
 Hard quests | Weapon Rack | shield=shine:#ffffff; spear and sword blades=shine:#dfeeff | -
@@ -16,7 +16,7 @@ A name for yourself | Bronze Hero | sword=shine:#ffe6b0; statue=shine:#ffd9a0 | 
 A great name | Stained-Glass Arch | glass window=rays:#ffe6a0+glow:#ffd070 | -
 Introduction to Production | Orange Tree | crown of leaves=leaves:#8fd04a+shine:#ffd9a0 | -
 Better goods | Golden Tapestry | tapestry=shine:#ffd76a | sway tapestry | A rich red and gold tapestry with a leaf pattern, hanging in a tall carved standing frame.
-Introduction to Building | Standing Torch | fire=fire:#ff8a26 | -
+Introduction to Building | Iron Lantern | candle flame=candle | -
 The first upgrades | Green Tiled Stove | fire behind the door=fire:#ff8a26; top of the stove=smoke:#b8b0a8 | -
 Higher tiers | Crystal Candelabra | candle flame*=candle; crystal drops=shine:#ffffff | -
 Introduction to Efficiency | Little Water Wheel | falling water=fall:#dff4ff; water in the basin=pool:#ffffff | turn wheel
