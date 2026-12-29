@@ -224,6 +224,7 @@ A rule that matters is a check. Texts are forgotten, by people and by AIs.
 
 | Danger | How we find out early |
 |---|---|
+| It can't be played on the designer's other PC (they asked, 2026-12-30; v5 has `npm run gui:lan`) | Tried in step 2, with the first thing that draws. A Godot game in C# does not run in a browser, so there is no link to open: a small starter on the other PC fetches the newest build from this one over the home network, only what changed, and runs it there; the AI goes through this PC *(Claude's)*. Whether that PC runs Windows or Linux is still to ask |
 | The new screens lag after all | The lag test, from step 2; the full fort in step 3 |
 | Opening pictures makes the game stutter | The loader is measured in step 2 with the real pictures of a quest and a fort |
 | The game gets too big to download | Its size is counted with every build |
