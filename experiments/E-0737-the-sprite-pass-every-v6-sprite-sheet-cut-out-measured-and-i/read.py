@@ -3,7 +3,7 @@ FX/raw, turned into data by code (build), so a better rule never needs a new rea
   python3 -B read.py pilot|bulk                resumable; FX/STOP ends it; no call starts after END_AT
   python3 -B read.py build [names]             FX/raw -> FX/data/<sheet>.json, FX/points.json (all), FX/failed.json
   python3 -B read.py overlay names             FX/overlay/<sheet>.jpg"""
-import glob, queue, random, threading; from fxlib import *; from cuts import load
+import glob, queue, random, threading; from fxlib import *; from cutter import load, make
 G = [NM[:5], NM[5:10], NM[10:]]; RAW, DATA, OVER = FX + '/raw', FX + '/data', FX + '/overlay'; [os.makedirs(d, exist_ok=True) for d in (RAW, DATA, OVER)]
 ART = {'work': 'a', 'work-b': 'b'}; EXTRA = ['crown', 'shoulderF', 'shoulderB', 'footR', 'footL']; CORE = {'crown': .06, 'head': .24, 'neck': .42, 'chest': .5, 'belt': .68}   # E-0634 endtoend.py: where they are on a standing chibi
 UP = {'idle', 'talk', 'walk', 'walk-b', 'windup'}; _T = {}; SLOTS = threading.Semaphore(int(os.environ.get('SLOTS', 6)))     # never more than 3 calls at once; two more threads make the next pictures ready
