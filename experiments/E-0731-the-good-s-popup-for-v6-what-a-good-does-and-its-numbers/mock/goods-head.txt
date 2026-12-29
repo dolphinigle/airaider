@@ -1,0 +1,26 @@
+# Goods: the core document
+
+**Every good of the game: what it is, and the words the player reads about it.** Asked for by the designer (D-1103 point 3655: "pls create a core goods document with its concept and flavor text"). 121 goods, made at 16 buildings, tiers I to IV. *All concepts and flavor texts here are Claude's, waiting for the designer.*
+
+- **Edit the words in [goods.txt](goods.txt), never here:** this page is written from it by `python3 mock/doc.py`, run in [E-0731](../../experiments/E-0731-the-good-s-popup-for-v6-what-a-good-does-and-its-numbers/README.md). Tier, recipes and uses come from v5's goods (`v5/src/engine/data/ledger.json`, `battleItems.ts`).
+- **Pictures:** the icons are E-0670's, all accepted ([concept-art.md](concept-art.md)). Ideas for goods of tier V: [t5-goods.md](t5-goods.md).
+- **Where the player sees it:** the good's popup (E-0731): name, flavor text, the week's sum, every use.
+
+## The words
+
+- **Concept:** one plain sentence that says what the thing is. Whoever draws it, names it or writes about it starts there. It is not shown in the game.
+- **Flavor text:** one or two short, plain sentences, 13 to 26 words, about how people in the fort live with the thing: who makes it, who steals it, what goes wrong. It is shown under the good's name.
+- It makes sense at once, fits any company at any time, and names nobody. No numbers in figures, no rules and no advice: what a good does stands beside it as data.
+- A new good gets a line in goods.txt when it gets its recipe. The rules of good writing: [prompts.md](prompts.md), Part 1.
+
+## What a good can do
+
+| Kind | What the player gets |
+|---|---|
+| **Need** | A merc who gets it has more Morale, a thrall more Terror. Each stands in one building (the Mess Hall's food, the Tavern's drinks) |
+| **Toggle** | A building that uses it up each week works better: more Effectiveness while it is on |
+| **Quest** | The Arsenal makes a battle item of it, taken along on a quest |
+| **Made into** | Another good takes it |
+| **Building** | New rooms and higher tiers are built with it: at I wood, stone, clay and hides; at II planks, bricks, iron and furniture; at III also steel, glassware, rugs and velvet; at IV machinery, hardwood and luxury furniture as well |
+
+## The goods

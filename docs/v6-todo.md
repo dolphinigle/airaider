@@ -8,10 +8,11 @@
 
 ## A. Concept art
 
-Every screen of the game is accepted. Left:
+Left:
 
 | | What | Where it stands |
 |---|---|---|
+| A6 | **A good's popup:** what it does and its numbers, from a press on any good | mock, waits for the designer (E-0731, point 3655); its words: [goods.md](design/goods.md) |
 | A3 | **The key art:** the one big picture of the game | last of all |
 | A4 | **The game's logo:** Fort Misfits | last of all |
 | A5 | **The Steam page's pictures,** made from the key art | last of all |
@@ -23,7 +24,7 @@ Every screen of the game is accepted. Left:
 | | What | How many | Where it stands |
 |---|---|---|---|
 | B1 | **Sprites of the mercs and thralls** | 4,951 sheets, and 510 big pictures of fighting thralls | in work ([E-0710](../experiments/E-0710-the-cast-mended-varied-work-pictures-fewer-bells-the-missing/README.md)) |
-| B2 | **Faction envoys:** a big picture and sprites each | 72, eight a faction | all 72 drawn (E-0725), 11 accepted (FT-135) |
+| B2 | **Faction envoys:** a big picture and sprites each | 72, eight a faction | all 72 drawn (E-0725); 58 good, 14 wait for the designer (FT-135) |
 | B5 | **Woodcuts behind the buildings' sheets,** two a building | 100 | to do: first the table (FT-141, [woodcuts.md](design/woodcuts.md) section 2) |
 | B6 | **Newspaper pictures:** adverts, small news, large pictures for quiet weeks, each with its line of text | 200, 100 and 50 | to do: first the table (FT-147, woodcuts.md section 4) |
 | B7 | **Decorations for the fort,** in the fort's own style | 48 or more | to do (FT-145) |
