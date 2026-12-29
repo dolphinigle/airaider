@@ -33,7 +33,9 @@ The designer: "like the people is best. but thats an idiotic looking decoration"
 
 **Round 3, the same page: nine a sheet, 3 x 3** (point 3774: "theyre actually too sharp i think"; "try 3x3?"). `nine.py`, `SIZE="Square 1:1, 1024x1024" ./draw.sh nine` (comes back 1254 x 1254), `cut9.py nine`. The silk screen is left out. The hardest edges as shown in a room 505 px high (99th percentile of the steps between pixels): people 86 to 114, five a sheet 114 to 155, nine a sheet 89 to 121. Two rows of five (`ten.py`) came back with a backdrop and was not used.
 
-**Learned:** Codex now and then paints a faint backdrop on a transparent sheet (3 of 11): `cut.py` shows it as "see-through" under 0.4; draw again.
+**Round 4, the same page: every decoration with an effect** (point 3775: "looks good. but i think for decorations you want all of them to have particle effects so they satand out more. think of lamps, etc"). `glow.py`: a flame knight (Smithing), a copper tea urn (Cooking), a star globe (Lore), a rose arch with lanterns (Nature), a lion candle tree (Leadership); a stained-glass lantern, a cherry tree, a marble fountain, a crystal cluster. `points.py`: Haiku reads each place on a grid (`points.json`), all right at the first look; `effects.py`: the sources for v5's particle system, played live by `page.py`. Those effects are v5's stand-ins, the real ones come with Godot. Light adds to the picture on its own canvas; petals, water and steam lie on another, or they come out grey.
+
+**Learned:** Codex now and then paints a faint backdrop on a transparent sheet (3 of 12): `cut.py` shows it as "see-through" under 0.4; draw again.
 
 ## Verdict
 
@@ -41,4 +43,4 @@ The style: like the people. The kind of things: waits for the designer.
 
 ## Next
 
-The list of 157, one plain sentence each: the 21 skill rewards first, each for its skill's room; nothing drawn before the list is read.
+The list of 157, one plain sentence each: the 21 skill rewards first, each for its skill's room; nothing drawn before the list is read. Each row names its effect.
