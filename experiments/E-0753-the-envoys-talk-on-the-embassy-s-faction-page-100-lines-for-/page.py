@@ -18,7 +18,7 @@ FR = {}  # the woodcuts behind the step's name: where the middle is open, in par
 for v in e.o.V:
     if not os.path.exists(H + f'/raw/pics/frieze-{v}.png'): print('no woodcut', v); continue
     im, a, b, h = fo.cut(v); FR[v] = dict(a=round(a, 3), b=round(b, 3), h=round(float(h), 3), r=round(im.width / im.height, 3), ink=fo.INK[v]); im.resize((1320, round(1320 * im.height / im.width)), Image.LANCZOS).save(P + f'img/wood-{v}.webp', quality=92)
-if os.path.exists(H + '/raw/pics/on-jarldom-1.png'): Image.open(H + '/raw/pics/on-jarldom-1.png').convert('RGB').resize((1672, 941), Image.LANCZOS).save(P + 'img/on-jarldom.webp', quality=93)
+if os.path.exists(H + '/raw/pics/embassy-accepted.png'): Image.open(H + '/raw/pics/embassy-accepted.png').convert('RGB').save(P + 'img/on-jarldom.webp', quality=93)
 open(P + 'index.html', 'w').write(open(H + '/page.html').read().replace('/*F*/', json.dumps(F, ensure_ascii=False)).replace('/*W*/', json.dumps(FR)))
 for v in e.o.V:
     pic(R + '/docs/img/concept-art/factions/home-' + e.o.NAME[v].lower().replace(' ', '-') + '.jpg', f'home-{v}.webp', 1400)

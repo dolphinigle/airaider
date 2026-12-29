@@ -556,12 +556,13 @@ Of 1920 x 1080:
 | Picture | Shows |
 |---|---|
 | ![The Embassy](../img/concept-art/screens/building-13-embassy.jpg) `screens/building-13-embassy.jpg` | The Embassy's own picture, the nine as small pennants |
-| ![A faction](../img/concept-art/screens/building-13-embassy-faction.jpg) `screens/building-13-embassy-faction.jpg` | A faction pressed: its people's picture, its pennant long, its facts at the sheet's foot |
+| ![A faction](../img/concept-art/screens/building-13-embassy-faction.jpg) `screens/building-13-embassy-faction.jpg` | A faction pressed: its people's home with the envoy greeting, its pennant long, the step's name on its woodcut, its facts below (new picture 2026-12-30, point 3878) |
 | ![Its upgrades](../img/concept-art/screens/building-13-embassy-upgrades.jpg) `screens/building-13-embassy-upgrades.jpg` | Upgrades at IV |
 
 - **The nine at the left are cloth pennants on one post,** each in its faction's colour with its mark, the favour on the seal, the week's change on the tag. Narrow, so the picture stays free.
 - **Press one:** only that pennant opens long, with the name, the favour, and how the change comes about: work done and decay, beside the net. **In the game it unfurls like a flag** (point 2670). The room's picture turns into that people's home with one of its envoys at the right (point 3672; two layers in the game), with Back.
-- **The envoy greets in a bubble beside the head,** without a name on it (point 3871), one of about 100 lines for this faction and step of favour (E-0753); the step's name stands under the favour on the sheet ("Shipmate"). The picture above is older than this; the new one waits for the designer's word: https://claude.ai/artifact/4xwUhSMf944jHETDXucHo7
+- **The envoy greets in a bubble beside the head,** without a name on it (point 3871), one of about 100 lines for this faction and step of favour (E-0753).
+- **The name of the step stands big on the sheet, as the heading of the faction's part** (points 3873 to 3878): "Shipmate", live text in the open middle of a coloured woodcut across the whole sheet, one woodcut a faction. The nine: assets `v6/faction-woodcuts/`, how: [woodcuts.md](woodcuts.md) section 1; to see with every name: https://claude.ai/artifact/4xwUhSMf944jHETDXucHo7
 - **It is animated** (point 3872): press a flag and first the home shows, then the envoy comes in, then the bubble pops out. *Claude's:* the home fades in (0.45 s), the envoy steps in from the right (0.6 s), the bubble grows out of the mouth (0.3 s); a click finishes it at once. Another faction pressed: the same again. Playable: the same page, tab Greetings.
 - **Its details stand at the bottom right of the great sheet,** few and clean: the steps of favour and what each gives.
 - **The tiles are wagons of gifts,** each with its faction's round seal; press or drag to give a wagon to a faction. No Auto here (point 2670).

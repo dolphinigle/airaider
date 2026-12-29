@@ -63,10 +63,10 @@ const el=(t,x,p)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;
 function say(){const R=(L[F[f].id]||{})[SK()]||[];let t=R[Math.floor(Math.random()*R.length)];if(R.length>1)while(t==last)t=R[Math.floor(Math.random()*R.length)];last=t;
  const b=$('say');b.textContent='';if(!t)return b.textContent='These lines are still being written.';t.split(' / ').forEach((x,i)=>{i&&b.append(document.createElement('br'));b.append(x)})}
 const W=/*W*/;let ws=6;
-function fit(){document.querySelectorAll('.wood span').forEach(e=>{let z=Math.floor(e.clientHeight*.9);do e.style.fontSize=z--+'px';while(z>9&&(e.scrollWidth>e.clientWidth||e.scrollHeight>e.clientHeight||e.firstChild.offsetWidth>e.clientWidth))})}
+function fit(){document.querySelectorAll('.wood span').forEach(e=>{let z=Math.floor(Math.min(e.clientHeight*.9,e.parentNode.clientWidth*.085));do e.style.fontSize=z--+'px';while(z>9&&(e.scrollWidth>e.clientWidth||e.scrollHeight>e.clientHeight||e.firstChild.offsetWidth>e.clientWidth))})}
 function wood(){const st=$('wst');st.textContent='';steps(0).forEach(([v],i)=>{const b=el('button',null,st);el('b',lab(v),b);b.id='w'+i;b.setAttribute('aria-pressed',i==ws);b.onclick=()=>{ws=i;wood();$('w'+i).focus({preventScroll:true})}});
  $('woods').textContent='';F.forEach((x,i)=>{const w=W[x.id];if(!w)return;const d=el('div',null,$('woods'));el('h3',x.name,d);const p=el('div',null,el('div',null,d));p.parentNode.className='wood';const m=el('img',null,p);m.src='img/wood-'+x.id+'.webp';m.alt='';m.style.aspectRatio=w.r;
- const t=el('span',null,p);el('i',steps(i)[ws][1],t).style.fontStyle='normal';t.style.cssText=`left:${w.a*100+1}%;width:${(w.b-w.a)*100-2}%;top:2%;height:${w.h*100-3}%;color:${w.ink}`});fit()}
+ const t=el('span',null,p);el('i',steps(i)[ws][1],t).style.fontStyle='normal';t.style.cssText=`left:${w.a*100+2}%;width:${(w.b-w.a)*100-4}%;top:2%;height:${w.h*100-3}%;color:${w.ink}`});fit()}
 addEventListener('resize',()=>$('screen').hidden||fit());document.fonts.ready.then(fit);
 const SK=()=>steps(f)[s][0];
 function face(){pic=Math.floor(Math.random()*2);$('who').src='img/'+F[f].id+(pic?'-w':'-m')+'.webp'}
