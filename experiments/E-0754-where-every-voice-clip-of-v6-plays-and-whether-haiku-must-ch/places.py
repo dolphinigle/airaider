@@ -17,8 +17,7 @@ P = [
   r('A relic or a battle item', 'Thankful', 'own:relic'),
   r('An item works: a new star, a level, an injury healed', 'Pleased', '', 1),
   r('A risky star goes down', 'Sad', '', 1)]),
- ('Somebody talks to themselves', 'screens/fort-4-one-row.jpg', [
-  r('A bubble in a room, now and then', LINE, 'own:remark', 1, 'Heard only when you are zoomed in close to them, like the work sounds.')])]),
+]),
 ('New people', [
  ('You uncover them', 'opening/reveal-5-five-star-recruit.jpg', [
   r('A recruit greets you on the big card', LINE, 'own:greet', 1, 'Never the Hello clips: 1 in 7 of those already knows you (“You again?!”).'),
@@ -37,7 +36,7 @@ P = [
  ('The shout', 'screens/quest-7-shout.jpg', [
   r('The first in the squad shouts as they march', LINE, "out/The leader's shout | The front one, as they march", 0, 'The crowd’s cheer after it stays.')]),
  ('The envoy sees them off', 'screens/midquest-13-envoy-speaks.jpg', [
-  r('The envoy speaks', LINE, 'envoy', 1, 'Envoys have no voice yet.'),
+  r('The envoy speaks', None, '', 0, 'Envoys are heard only on their faction’s page.'),
   r('One of the squad answers', LINE, 'envoy/Jarldom envoy | Short and honest')])]),
 ('On the quest', [
  ('Talking on the way', 'screens/midquest-7-merc-speaks.jpg', [
@@ -63,10 +62,10 @@ P = [
  ('The week’s report', 'screens/week-1-merc-company.jpg', [
   r('Up to four people comment', None, 'week/I went up a level', 1, 'Silent as it opens; press a face to hear them.')]),
  ('The paper', 'screens/paper-1-quiet-week.jpg', [
-  r('Comments under the news, and in the special edition', None, 'paper/A wedding', 1, 'The same: print is silent; press a face to hear them.')]),
+  r('A comment under the news, and in the special edition', None, 'paper/A wedding', 1, 'By the line too, when you press the face: print stays silent by itself.')]),
  ('A new Prestige tier', 'prestige/tier-1.jpg', [
   r('Five to eight people in the hall', LINE, 'prestige/Tier 10 | Popular', 1, 'The first three are heard, one after the other. Press the others.')]),
  ('The Embassy', 'screens/building-13-embassy-faction.jpg', [
-  r('The envoy greets you as the bubble pops out', LINE, 'envoy', 1, 'Envoys have no voice yet.')])])]
-RULES = ['One voice at a time. The next one waits, or is dropped if it would come late.', 'One clip as somebody starts to speak, none for the rest of the line.', 'Never the same take twice in a row.', 'With the AI on, the writer names the clip together with the line. Lines the player types: a question gets Asking, all others Telling.']
+  r('The envoy greets you as the bubble pops out', LINE, 'envoy', 0, 'A voice of their own, a man’s and a woman’s for each faction: still to make.')])])]
+RULES = ['One voice at a time. The next one waits, or is dropped if it would come late.', 'One clip as somebody starts to speak, none for the rest of the line.', 'Never the same take twice in a row.', 'By the line: Haiku gives every written line its expression beforehand, and that picks the clip, the face and the pose. When the AI writes a line in the game, it gives the expression with it.', 'Lines the player types: a question gets Asking, all others Telling.']
 NONE = 'No voice at all: a fight begins, a friend falls, the fight is won (you turned these down). New: selling somebody, sending somebody away, End week, the calendar, goals and menus.'

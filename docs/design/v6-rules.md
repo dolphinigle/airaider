@@ -80,7 +80,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **Once the office has two requests, one is always for goods and one is always for a loan.** *v5: Each is random.* (3274)
 - **Only real quests have texts. A request shows only who asks and what.** *v5: Requests have a sentence too.* (2598)
 - **Every step of favour has a name: Acknowledged at 10, Trusted at 20; from 40 on each faction has its own names** *v5: Only the number.* (3863, 3865, 3869)
-- **On a faction’s page its envoy greets you, with a line picked at random from about 100 for that faction and step of favour.** (3865, 3869)
+- **On a faction’s page its envoy greets you, with a line picked at random from about 100 for that faction and step of favour.** (3865, 3869) This greeting is heard, in a voice of the envoy's own; their other words are not. (3881)
 - **When you open a faction, its home shows first, then the envoy comes in, then the words pop out.** (3872)
 - **The name of your standing ("Shipmate") stands big on the sheet, on the faction's own coloured woodcut.** (3873, 3875, 3878)
 
@@ -117,6 +117,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 
 - **The game is whole without the AI: everything the AI would write also exists written beforehand.** *v5: It plays without the AI, on short stock lines.* (893, 2769)
 - **The AI is paid with AI credit, bought in packs of $5, $10, $20, $40 and $100. The player can’t use a key of their own.** (3479)
+- **Every spoken line has an expression, which picks the short sound the speaker makes (and the face and the pose, *Claude's*). Lines written beforehand got theirs from Haiku; when the AI writes a line in the game, it gives the expression with it.** *v5: The face picks the sound.* (3879)
 - **Each use of the AI has its own switch in the settings.** (FT-086)
 - **After Early Access: a player can let others use the pictures they had made. It is off until they turn it on.** (FT-095, 3742)
 - **After Early Access: the AI can paint your fort for a Prestige tier. Until then a screenshot hangs there.** (2394, 3742)

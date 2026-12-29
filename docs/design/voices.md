@@ -69,7 +69,8 @@ One set for every personality and disposition, him and her.
 - **Dialogue works as in Fire Emblem Awakening** (its whole script counted, E-0749): one clip as somebody starts to speak, none for the rest. The clip is chosen by what the line does, so its words are **generic**: they must fit in front of any line of that kind.
 - **Hello, Given a job, Sent on a quest** answer the player's click, with a line of their own on the screen: in character by manner, but they too fit any line (point 3864).
 - **Attack and Hurt are noises; Attacking and Knocked out are words.** Knocked out is one clip, a last line (point 3838).
-- **Which kind a line gets** *(Claude's plan)*: the written moments get theirs once, by hand; with the AI on, the writer names the kind in the same answer as the line.
+- **Which kind a line gets** (point 3879): always by the line itself. Haiku reads every written line once ([E-0754](../../experiments/E-0754-where-every-voice-clip-of-v6-plays-and-whether-haiku-must-ch/README.md), `final/`); with the AI on, the writer names the kind in the same answer as the line. Where every clip plays: https://claude.ai/artifact/JzhwVgJ5YqH6fAQAX7Kns2 *(proposed)*.
+- **A new recruit's greeting never takes a Hello clip:** 1 in 7 of those knows the player already ("You again?!"); it goes by its line *(Claude's)*.
 - **Turned down:** a fight begins, a friend falls, we won, hit hard, nearly beaten, goodbye, first meeting, clicked too often, proud.
 
 ## 5. Writing the description

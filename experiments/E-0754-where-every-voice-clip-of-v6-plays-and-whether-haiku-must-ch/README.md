@@ -2,11 +2,11 @@
 id: E-0754
 title: Where every voice clip of v6 plays, and whether Haiku must choose the clip for the written lines
 date: 2026-12-30
-status: done
+status: running
 type: lab
 question: Where in v6 does each of the 25 kinds of voice clip play, and must an AI choose the clip for every written line?
-verdict: "19 places proposed; yes, Haiku reads each of 402,000 lines once: 2.7% plainly wrong, against 27% with one kind a place"
-decisions: []
+verdict:
+decisions: [D-1103]
 commit:
 ---
 
@@ -47,4 +47,4 @@ Haiku should read every written line once. The places wait for the designer.
 
 ## Next
 
-On the designer's word: the rules into sound.md and voices.md, then the run (`trial.py`'s prompt, one archetype a call).
+**The run (points 3879 to 3881), `expr.py`:** 341,964 lines (the everyday remark is out; the three dispositions whose lines are written again wait for B37), up to 100 lines of one personality a call, told who they are and how they talk. First two personalities, 3,760 lines: 7 of 600 plainly wrong (1.2%), $0.10, 74 s at twelve at once. `run` goes on after a stop; `judge N`, `final` (-> `final/<archetype>.json`, in the order of E-0684 `final/`). Then the envoys' greetings, their 18 voices, the captives' line.
