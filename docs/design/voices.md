@@ -76,14 +76,25 @@ One set for every personality and disposition, him and her.
 
 > A man in his fifties with a gravelly, gruff, grumbling voice, short-tempered and good at heart.
 
+**Read first, every time a voice is added:** Google's guide, [Voice design](https://ai.google.dev/gemini-api/docs/voice-design), and the person's entry in [archetypes.md](archetypes.md) (Who, Talks, Apart from), so that the voice fits (point 3846).
+
+**What Google's guide says** (read 2026-12-29):
+
+- **What never changes goes into the description:** age, gender, timbre, texture, accent, the usual manner of speaking. The feeling of a moment goes into the direction.
+- **One or two sentences, specific and short.** Long or contradictory ones give a worse, less even voice. Its examples: "A crisp, energetic sports announcer in her 30s with a slight Midwestern accent"; "A warm, thoughtful astronomer in his late 60s with a gentle British accent, speaking with quiet wonder."
+- **It gives no list of words for a voice.** Its own library of 2,150 ready voices is the nearest thing (E-0751 `library.py`): *clear, warm, resonant, light, airy, crisp, cool, textured, bright, deep, velvety, unhurried, dry, fast-paced* are used often; *husky, gravelly, breathy* a few times; *raspy, hoarse, nasal, silky, throaty, smoky, thin* never. Which of them Gemini plays: the listening test of E-0751.
+
+**Our rules:**
+
 1. **One sentence:** an adult age, the gender, the texture of the voice, the personality.
 2. **The personality belongs in it:** it "works super well" (the designer).
-3. **Texture:** raspy, husky, hoarse, gravelly, breathy, nasal, silky, throaty. **An accent only where it makes sense:** the outsider, the country soul (point 3826).
+3. **Texture:** raspy, husky, hoarse, gravelly, breathy, nasal, silky, throaty *(being tested)*. **An accent only where it makes sense:** the outsider, the country soul (point 3826).
 4. **Natural, never exaggerated** (point 3824). Gemini takes "low" for very deep. The old descriptions were pushed because OpenAI needed it.
-5. **Who they always are, not a mood.** A crybaby has a tender voice; she sobs only when scared.
-6. **No child-like words:** they are refused.
+5. **Careful with "slow"** (point 3846: "dont want to be anoying"). A slow voice is heard hundreds of times. Fast and very fast work well.
+6. **Who they always are, not a mood.** A crybaby has a tender voice; she sobs only when scared.
+7. **No child-like words:** they are refused.
 
-All 383 stand in [archetypes.md](archetypes.md), "Voice, him / her", written in E-0749 `voices.txt`. **Four are heard and accepted; the others are a draft.**
+All 383 stand in [archetypes.md](archetypes.md), "Voice, him / her": **the final ones are copied there** (E-0749 `voices.txt`, `python3 voices.py write`; point 3846). **Four are heard and accepted; the others are a draft.**
 
 ## 6. Writing the words
 

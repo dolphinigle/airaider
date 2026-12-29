@@ -28,6 +28,12 @@ Point 3843: design the table (the character voice first, then all the texts) and
 - **The draft voices are too alike:** 45 findings, such as 15 women in their thirties with a "low" voice. They are written again in pass 1.
 - **Guess who, round 1:** 7 of 10 right. Wrong: the sweetheart him (scarves and supper belong to the team dad) and both stoics (duty lines any professional would say). Those three written again.
 
+**Guess who, round 2:** 7 of 10 again. The sweetheart him now right; her taken for the team mom, the stoic her for a kuudere (both right as second pick), the stoic him for a penitent. Proposed: the right one among the first two picks.
+
+**Which words for a voice does Gemini play?** (point 3846; `qualities.py`, `measure.py`, `qtab.py`; tab "Which words work".) 44 voices, three lines each: the plain person, 12 textures for him and her, 12 ways of speaking, 6 whole characters. None refused; 44 voices in five minutes (about ten a minute) on a day that had already made others, so voices do not seem to share the clips' 100 a day; 132 clips by Batch for $0.024, the voices about $0.66. Measured against the plain voice (one voice a word, so chance plays in): nasal, raspy, crisp, booming, high clearly change something; hoarse, husky on him hardly anything. **Waits for the designer's ears.**
+
+Google's library of 2,150 ready voices (`library.py`) shows the words Google uses itself: voices.md section 5.
+
 ## Next
 
-The designer's answer; then pass 1. Not tried yet: a gagged thrall's muffled "Mmph!" (4 sets).
+The designer says which words work -> voices.md section 5; then pass 1. Not tried yet: a gagged thrall's muffled "Mmph!" (4 sets).
