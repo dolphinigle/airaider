@@ -38,6 +38,8 @@ Google's library of 2,150 ready voices (`library.py`) shows the words Google use
 
 **Google's 2,150 ready voices read** (point 3851): only 71 different phrases among 2,120 of them; the ideas are in voices.md section 5.
 
+**Twelve of Google's keywords, second listening test** (`MORE` in `qualities.py`, `run_more.sh`; tab "More words"): 24 voices, 72 clips, about $0.40; waits for the designer.
+
 ## Next
 
 The designer looks over the voices -> copied into archetypes.md (`python3 voices.py write`); hear a few; then the texts.
