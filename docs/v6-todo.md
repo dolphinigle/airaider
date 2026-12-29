@@ -12,7 +12,7 @@ Left:
 
 | | What | Where it stands |
 |---|---|---|
-| A8 | **The Goods page:** a page of its own for all goods | three layouts wait for the designer (E-0742; pt 3747): https://claude.ai/artifact/CpbumEhtNkUQdZ7mR8VxAD; there are the goods bar, the list that opens from it and a good's popup |
+| A8 | **The Goods page:** a page of its own for all goods | one filterable list by building, and the chain in the popup, wait for the designer (E-0742; pt 3798): https://claude.ai/artifact/CpbumEhtNkUQdZ7mR8VxAD; there are the goods bar, the list that opens from it and a good's popup |
 | A3 | **The key art:** the one big picture of the game | once the game is playable (pt 3792) |
 | A4 | **The game's logo:** Fort Misfits | once the game is playable (pt 3792) |
 | A5 | **The Steam page's pictures,** made from the key art | once the game is playable (pt 3792) |
@@ -34,7 +34,6 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 |---|---|---|---|
 | B17 | **What a merc says at each curio** | every curio, by personality | parked: one line a personality serves for now (point 2881, E-0689) |
 | B22 | **Background stories for the game without AI:** a unit's bio, written beforehand | a huge number, to settle | to do (FT-172) |
-| B23 | **A name for every pair of archetypes,** for the game without AI ("Stoic himbo") | up to 26,980, since A × B is not B × A (pt 3793) | written, waits for the designer (FT-173, E-0743) |
 
 ### Sounds
 
