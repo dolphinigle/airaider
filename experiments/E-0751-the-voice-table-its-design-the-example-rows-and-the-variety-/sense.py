@@ -34,4 +34,26 @@ def apply():
             ok += hit; bad += not hit
             if not hit: print('  not found:', l)
         q.write_text('\n'.join(T)+'\n'); f.rename(f.with_name(f'{n}-mend-done.txt')); print(n, ok, 'mended', bad, 'not found')
-if __name__ == '__main__': {'deal': deal, 'apply': apply}[sys.argv[1]]()
+def everywhere():
+    """the readers by kind: raw/rules/*-mend.txt go into whatever file holds the set; sets the designer heard are only listed"""
+    HEARD = {w for w in V.read(V.E9/'sets.txt')} | set(V.read(H/'full.txt')) | {('thrall: Cheerful survivor', 'man')}
+    FS = [H/'table.txt', *sorted((H/'sets').glob('*.txt'))]; T = {f: f.read_text().splitlines() for f in FS}; ok = 0
+    for f in sorted((H/'raw/rules').glob('final-mend.txt')):
+        for l in f.read_text().splitlines():
+            x = [y.strip() for y in l.split(' | ')]
+            if len(x) < 5 or l[0] == '#': continue
+            p, g, k, old, new = x[:5]; hit = False
+            if (p, g) in HEARD: print('  heard by the designer, not changed:', l); continue
+            for t in T.values():
+                cur = None
+                for i, r in enumerate(t):
+                    if r.startswith('## '): cur = tuple(r[3:].split(' | '))
+                    elif cur == (p, g) and r.startswith(k+' | '):
+                        c = r.split(' | ', 1)[1].split(' / ')
+                        if old in c: c[c.index(old)] = new; t[i] = k+' | '+' / '.join(c); hit = True
+            ok += hit
+            if not hit: print('  not found:', f.stem, l)
+        f.rename(f.with_name(f.stem+'-done.txt'))
+    for f, t in T.items(): f.write_text('\n'.join(t)+'\n')
+    print(ok, 'mended')
+if __name__ == '__main__': {'deal': deal, 'apply': apply, 'everywhere': everywhere}[sys.argv[1]]()

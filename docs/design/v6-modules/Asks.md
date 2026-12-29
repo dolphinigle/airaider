@@ -53,6 +53,8 @@ A field missing in the answer is read from the stand-in.
 
 **A module adds each of its kinds at the start:** key, the form of the answer (fields, each with its check), which switch it belongs to. Asks knows no kind by itself.
 
+**Every spoken line in an answer brings its expression with it** (3879): one of the 19 kinds of clip a line can have ([voices.md](../voices.md) section 4), in place of "a face" in the table below; it gives the clip, the face and the pose *(one word for all three: Claude's)*.
+
 **Checks a field can have,** shared by all: at most so many letters or words; at least so many; one of the dealt ones; several of the dealt ones, all different; a name in Latin letters; no digits; a face, one of four; a speaker among those present; a picture's or sound's file number.
 
 ## 5. Facts

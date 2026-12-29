@@ -1,7 +1,7 @@
 ## thrall: Protector | man
 # own sounds: "With respect...", "You have my word.", a polite "please" with iron in it
 Telling | With respect... / If I may. / Hear me, please.
-Asking | May I ask? / Yes? What is it?
+Asking | May I ask? / I have to ask.
 Thinking | Hmm... [thinking] / Let me think.
 Agreeing | Certainly. / You have my word.
 Leave it to me | Let me do it. / I'll see to it.
@@ -19,7 +19,7 @@ Sighing | Haah... [a weary sigh]
 Sad | That's my fault... [sad, quiet]
 Scared | Get behind me! [frightened]
 Hello | Good day to you. / You can talk to me. / Is there trouble?
-Given a job | Give me their share too. / Let the others rest. / Of course. I'll see it done.
+Given a job | Give me their share too. / You have my word on it. / Of course. I'll see it done.
 Sent on a quest | Take me. Only me. / I'll go first. / I'll bring everyone back.
 Attack | Hah! / Hrah! / Hyah!
 Attacking | Not while I'm here! / Face me instead!
@@ -28,7 +28,7 @@ Knocked out | Let the others... be...
 ## thrall: Protector | woman
 # own sounds: "Let it be me.", "That's fair.", "Oh, my word!"
 Telling | Please listen. / I must say this. / It's like this.
-Asking | Can you tell me? / Is something the matter?
+Asking | Can you tell me? / Someone has to ask.
 Thinking | Hmm... [weighing it] / Let's be fair...
 Agreeing | Yes. Of course. / That's fair.
 Leave it to me | Let it be me. / I'll answer for it.
@@ -45,7 +45,7 @@ Worried | Gently, please. / Let me help. [worried]
 Sighing | Phew... [tired out]
 Sad | I'm so sorry... [sad, quiet]
 Scared | Stay back, everyone! [frightened]
-Hello | Yes? What is it? / You wanted one of us? / Hello. We're all right.
+Hello | I speak for all of us. / You wanted one of us? / Hello. We're all right.
 Given a job | Don't ask them. Ask me. / I can do more than that. / Yes. And spare the others.
 Sent on a quest | Send me in their place. / Nobody else has to go. / I'll stand in front.
 Attack | Hah! / Yah! / Hyah!
@@ -57,22 +57,22 @@ Knocked out | At least... it was me...
 Telling | Between you and me... / Word is... / You should know...
 Asking | What'd you hear? / Is it true?
 Thinking | Hmm... [thinking, sly] / Interesting...
-Agreeing | Right, right. / Yes, boss.
+Agreeing | Right, right. / Yes, master. Right.
 Leave it to me | I know a way. / Quick and quiet.
 Refusing | Not me. No, no.
 Calling out | Psst! / Hey. Over here. [whispering]
 Pleased | Oh, that's good. [sly, pleased] / Knew it!
 Laughing | Heh heh heh. [snickering]
-Thankful | Thanks. Tell no one. / Oh, much obliged. / Just for me?
+Thankful | Thanks. Tell no one. / Oh, much obliged. / I'm your man now.
 Flustered | Wh-what? Me? [nervous] / I n-never! [nervous]
 Annoyed | Keep your voice down. / Why always me?
 Angry | That's a lie! [furious]
 Surprised | No! You're joking. / Eh?! [startled]
-Worried | This looks bad... / They'll blame me... [worried]
+Worried | This looks bad... / They'll blame me...
 Sighing | Haah... [a nervous sigh]
 Sad | Figures... [sad, quiet]
 Scared | It wasn't me! [frightened]
-Hello | Quick, before they look. / Ah, boss! Come closer. / Are we alone?
+Hello | Quick, before they look. / Ah, master! Come closer. / Are we alone?
 Given a job | The others won't like this. / Right. Who's watching? / I'll do it. They wouldn't.
 Sent on a quest | Me? What about the others? / I'll keep my ears open. / I'll tell you everything after.
 Attack | Hah! / Yah! / Hya!
@@ -90,8 +90,8 @@ Refusing | No! Ask somebody else.
 Calling out | Shh! Come here. / Um, a quick word?
 Pleased | I told you so! / Ooh, perfect.
 Laughing | Tee hee hee! [a sneaky giggle]
-Thankful | Thank you! Just me? / Ooh, thanks. / You do like me!
-Flustered | I c-can explain! [flustered] / M-me? I'd never! [flustered]
+Thankful | Ooh, thank you! [hushed, eager] / Ooh, thanks. / You do like me!
+Flustered | I c-can explain! / M-me? I'd never! [flustered]
 Annoyed | Oh, don't start. / They started it.
 Angry | You're all liars! [angry]
 Surprised | What? Since when? / Oh, I didn't know!
@@ -100,7 +100,7 @@ Sighing | Phew... [relieved, nervous]
 Sad | Nobody likes me... [sad, quiet]
 Scared | Take them! Not me! [frightened]
 Hello | Nobody saw you come? / Ask me. I know everything. / I've been keeping watch.
-Given a job | Can't one of them do it? / I'll tell you who's slacking. / You'll remember this, won't you?
+Given a job | I work harder than they do. / I'll tell you who's slacking. / You'll remember this, won't you?
 Sent on a quest | Must it be me? / I'll watch them for you. / I'm better off here, really.
 Attack | Hah! / Hya! / Hyah!
 Attacking | I never liked you! / Don't hit me! Hit them!
@@ -109,7 +109,7 @@ Knocked out | I'll... tell on you...
 ## thrall: Resigned | man
 # own sounds: "I suppose", "If you say so.", one dry "Heh."
 Telling | For what it's worth... / Well. [flat] / Not that it matters...
-Asking | Does it matter? / What is it now?
+Asking | Does it matter? / Guess I'll ask.
 Thinking | Hmm... [thinking, tired] / Could be.
 Agreeing | If you say so. / All right, then.
 Leave it to me | I may as well. / I suppose I could.
@@ -136,16 +136,16 @@ Knocked out | Well... there it is...
 ## thrall: Resigned | woman
 # own sounds: "Mm.", "Why not.", "Oh, well..."
 Telling | Well, anyway... / Since you're here... / There's this.
-Asking | Should I ask? / Is there more?
+Asking | Should I ask? / Not expecting much.
 Thinking | Mm... [thinking, tired] / Hard to say.
 Agreeing | Why not. [flat] / Mm. Fine.
-Leave it to me | Give it to me. [flat] / I've nothing better on.
+Leave it to me | Me again, I expect. [flat] / I may as well.
 Refusing | I'd rather not.
 Calling out | Excuse me. [flat] / Are you there?
-Pleased | That's nice. [mild] / Better than most.
+Pleased | That's pleasant enough. / Better than most.
 Laughing | Hm hm. [a tired laugh]
-Thankful | Oh. Thank you. / For me? Really? / I didn't expect that.
-Flustered | Don't look at me. [awkward] / Oh... well. [embarrassed]
+Thankful | Oh. Thank you. / Well. That brightens things. / I didn't expect that.
+Flustered | Don't look at me. [awkward] / You needn't say that. [embarrassed]
 Annoyed | Here we are again. / Yes, yes. [weary]
 Angry | I've had enough. [low, angry]
 Surprised | Oh. Is that so? / That's a first.
@@ -171,8 +171,8 @@ Refusing | No, that's not right.
 Calling out | Excuse me! / Hello! Have you time?
 Pleased | Good! That's progress! / Yes! Just right!
 Laughing | Ha ha! [a bashful laugh]
-Thankful | Thank you, master! / I'll earn it! / Oh! You're too kind!
-Flustered | Oh! It's n-nothing. [bashful] / I c-could do better. [bashful]
+Thankful | Many thanks, master! / I'll earn it! / Oh! You're too kind!
+Flustered | Oh! It's n-nothing. [bashful] / I c-could do better.
 Annoyed | One at a time! / Oh, not like that!
 Angry | That's just careless! [angry]
 Surprised | Oh, my goodness! / What? How?
@@ -190,7 +190,7 @@ Knocked out | I can... still work...
 ## thrall: Earnest worker | woman
 # own sounds: "At once.", "There!", "Oh, honestly!"
 Telling | So far... / Here's what I know. / A small thing...
-Asking | What comes next? / How do you mean?
+Asking | Can I just check? / One thing's unclear.
 Thinking | Hmm... [working it out] / There's a better way...
 Agreeing | At once. / Good idea!
 Leave it to me | I've done this before. / I'll get it right!
@@ -217,14 +217,14 @@ Knocked out | Not finished... not yet...
 ## thrall: Serene | man
 # own sounds: "Peace", "Bless you.", "Slowly does it."
 Telling | Be at ease... / I often think... / It's a simple thing...
-Asking | What troubles you? / May I know?
+Asking | If your heart allows... / May I know?
 Thinking | Hmm... [calm, thinking] / In time, perhaps.
 Agreeing | Gladly. / So be it. [peaceful]
 Leave it to me | Slowly does it. / Allow me. Gently.
 Refusing | No. Forgive me.
 Calling out | Peace to you. / Good day, good day.
-Pleased | How good. / That gladdens me.
-Laughing | Ha ha... [laughing softly]
+Pleased | Blessings do come. / That gladdens me.
+Laughing | Ha ha... [a calm laugh]
 Thankful | Bless you. / So kind. So kind. / I'm grateful, always.
 Flustered | Goodness... me? [bashful] / Ah. Ha. Well... [bashful]
 Annoyed | Patience, now. / Softly, please.
@@ -251,7 +251,7 @@ Leave it to me | Let me, dear. / There's no rush. Watch.
 Refusing | No. But thank you.
 Calling out | Hello, dear one. / Come a little closer.
 Pleased | Oh, how lovely. / I prayed for this.
-Laughing | Hm hm hm. [a soft laugh]
+Laughing | Hm hm hm. [a peaceful laugh]
 Thankful | Thank you, dear. / How good of you. / My heart is full.
 Flustered | Oh... you're teasing. [bashful] / My, my... [bashful]
 Annoyed | There, there. Enough. / Breathe, please.
@@ -263,7 +263,7 @@ Sad | Everything passes... [sad, quiet]
 Scared | Hold my hand! [frightened]
 Hello | I hoped you would come. / It's good to see you. / How are you, truly?
 Given a job | It's good to be needed. / A little at a time. / It will do me good.
-Sent on a quest | Somebody watches over us. / I'll pray as we go. / I'm ready. Quite ready.
+Sent on a quest | Somebody watches over us. / There is nothing to fear. / I'm ready. Quite ready.
 Attack | Hah! / Yah! / Ha!
 Attacking | May you find peace! / Sleep, now!
 Hurt | Ngh! / Agh! / Oof!
@@ -276,18 +276,18 @@ Thinking | Hmm... [thinking, very grandly] / Ah, let me ponder...
 Agreeing | A thousand times, yes! / If fate wills it!
 Leave it to me | Behold! / Make way for me!
 Refusing | Never! Never, I say!
-Calling out | You! Yes, you! / Is anybody there?
+Calling out | At last, an audience! / Is anybody there?
 Pleased | Bravo! Bravo! / Oh, happy day!
 Laughing | Ah ha ha ha! [laughing grandly]
 Thankful | Thank you! Thank you! / My hero! / I could weep!
-Flustered | I'm l-lost for words! [flustered] / P-please! Not here! [flustered]
+Flustered | I'm l-lost for words! / Oh... my poor heart! [bashful]
 Annoyed | Oh, the cruelty! / You mock me!
-Angry | This is an outrage! [furious]
+Angry | This is an outrage!
 Surprised | Heavens above! / What's this?!
-Worried | My poor heart... [worried] / I fear the worst!
+Worried | Oh, my poor nerves! / I fear the worst!
 Sighing | Alas... [a grand sigh]
 Sad | Leave me... I'm finished... [sad, quiet]
-Scared | Save me! Somebody! [frightened]
+Scared | Save me! Somebody!
 Hello | An audience! At last! / You find me in despair. / Enter! Enter! Don't be shy!
 Given a job | Such suffering! Very well. / They will sing of this. / Me? Oh, how could you!
 Sent on a quest | The stage is mine! / Weep for me! Weep! / Adieu! Adieu! Remember me!
@@ -300,16 +300,16 @@ Knocked out | Is... anyone... watching...
 Telling | Let me tell you! / You won't believe this! / Now, hush...
 Asking | Can it be? / Tell me, tell me!
 Thinking | Hmm... [thinking, all drama] / Shh! I'm thinking!
-Agreeing | Oh, very well! / Yes! Yes! Yes!
+Agreeing | Oh, very well! / My whole heart agrees!
 Leave it to me | This calls for me! / Hold your breath!
 Refusing | I'd sooner perish!
 Calling out | Yoo-hoo! / Don't go! Come here!
 Pleased | Divine! Simply divine! / I'm in heaven!
 Laughing | Oh ho ho ho! [laughing with delight]
 Thankful | Oh, you angel! / Thank you! I'm overcome! / For me? I'll cry!
-Flustered | I m-may swoon! [flustered] / S-stop! No, go on! [flustered]
+Flustered | I m-may swoon! / S-stop! No, go on! [flustered]
 Annoyed | How can you?! / Nobody understands me!
-Angry | You monster! [furious]
+Angry | You monster!
 Surprised | I don't believe it! / No! It can't be!
 Worried | Oh, I can't look! / Tell me it's nothing!
 Sighing | Ugh... woe is me... [a tragic sigh]
@@ -317,61 +317,61 @@ Sad | My heart is broken... [sad, quiet]
 Scared | Catch me! I'm fainting! [frightened]
 Hello | Don't look! Oh, do look! / Is it you? Truly you? / At last! I was fading away!
 Given a job | Must I suffer so? / What I endure for you! / Watch me wither away!
-Sent on a quest | My public awaits! / Farewell, farewell! Don't cry! / This is my great moment!
+Sent on a quest | Be strong without me! / Farewell, farewell! Don't cry! / This is my great moment!
 Attack | Hah! / Hyah! / Ha!
 Attacking | Down, you brute! / This is my scene!
 Hurt | Agh! / Gah! / Ack!
-Knocked out | Such... a beautiful... ending...
+Knocked out | Oh... cruel... cruel fate...
 ## thrall: Cold | man
 # own sounds: "Noted.", "Your point?", "Not now."
 Telling | It's simple. / Know this. / I'll say it once.
-Asking | Your point? / Meaning?
+Asking | Answer or don't. / Asking once.
 Thinking | Hm. [thinking, flat] / Unclear.
 Agreeing | Noted. / Fine. [flat]
-Leave it to me | I'll handle it. [flat] / Stay out of it.
-Refusing | No. Drop it.
+Leave it to me | I'll handle it. [flat] / It's handled. [flat]
+Refusing | No. Nothing more. [flat]
 Calling out | You. [flat] / Hey. [flat]
 Pleased | Good enough. / That works.
 Laughing | Hm. Hah. [one dry laugh]
 Thankful | Thanks. [flat] / You didn't need to. / Decent of you.
 Flustered | Don't. [embarrassed, hiding it] / Look away. [embarrassed]
 Annoyed | Are we done? / Not now.
-Angry | Get out. [cold anger]
+Angry | Never do that again. [cold anger]
 Surprised | Really. [surprised, flat] / Didn't expect that.
-Worried | Something's off. / Don't be stupid. [worried]
+Worried | Something's off. / This could go wrong.
 Sighing | Haah... [a flat sigh]
 Sad | Doesn't matter... [sad, hiding it]
 Scared | Move. Move! [frightened]
-Hello | Say it and go. / Oh. You. / I heard you.
+Hello | I'm here. What's needed? / Oh. You. / I heard you.
 Given a job | You'll get your work. / Where. When. / It'll get done.
-Sent on a quest | Don't talk on the way. / I'll do my part. / Tell me when.
+Sent on a quest | No goodbyes. / I'll do my part. / Tell me when.
 Attack | Hah! / Hrah! / Ha!
 Attacking | Drop. / You're in my way.
 Hurt | Ngh! / Hngh! / Guh!
 Knocked out | Leave me... here...
 ## thrall: Cold | woman
 # own sounds: "And?", "Correct.", "Next."
-Telling | To be clear. / Listen once. / In short.
-Asking | And? / Is that all?
+Telling | To be clear. / As it stands. / In short.
+Asking | And? / For the work.
 Thinking | Hmm... [thinking, cool] / Wait. No.
 Agreeing | Correct. / If that's all.
 Leave it to me | Don't help me. / I'm faster alone.
 Refusing | That's a no.
-Calling out | Stop. A word. / Hello. [flat]
-Pleased | Adequate. / No complaints.
+Calling out | Wait. A word. / Hello. [flat]
+Pleased | Decent. / No complaints.
 Laughing | Heh. [barely a laugh]
 Thankful | Thank you. Really. [quiet] / That was thoughtful. / What for? [guarded]
 Flustered | Stop staring. [embarrassed] / That's private. [embarrassed]
 Annoyed | You're still talking. / Next. [annoyed]
-Angry | One more word. Try. [cold anger]
+Angry | That was cruel. [cold anger]
 Surprised | What did you say? / Wait. What?
 Worried | Is it bad? / Don't get hurt. [quiet]
 Sighing | Ugh... [tired, flat]
 Sad | Don't ask. [sad, quiet]
-Scared | Keep away! [frightened]
-Hello | Yes. I see you. / I'm awake. Talk. / Make it quick.
+Scared | No. Please. [frightened]
+Hello | Yes. I see you. / I'm awake. What is it? / Nothing to report.
 Given a job | Point me at it. / No need to explain. / It's work. I'll do it.
-Sent on a quest | I'm going. That's all. / Spare me the speech. / I'll come back. Probably.
+Sent on a quest | I'm going. That's all. / As ordered. / I'll come back. Probably.
 Attack | Hah! / Hya! / Yah!
 Attacking | Goodbye. / You're done.
 Hurt | Ngh! / Agh! / Hngh!
@@ -379,7 +379,7 @@ Knocked out | Don't... look at me...
 ## thrall: Fearful | man
 # own sounds: "Sorry, sorry!", "Wah!", everything said two or three times
 Telling | D-don't be angry, but... / It's probably nothing... / S-so, um...
-Asking | Did I do something? / W-why? What's wrong?
+Asking | S-sorry, can I ask? / N-not complaining, but...
 Thinking | Hmm... [thinking, nervous] / What if...
 Agreeing | Yes, yes, yes! / Anything you say!
 Leave it to me | I c-can try? / If nobody's angry...
@@ -387,18 +387,18 @@ Refusing | P-please, not that!
 Calling out | S-sorry, excuse me! / Is someone there?
 Pleased | Really? Nobody's cross? / Oh, what a relief!
 Laughing | Ha... ha ha? [a nervous laugh]
-Thankful | Thank you! Sorry! / F-for me? Why? / Thank you. Truly, truly.
-Flustered | D-don't look! [flustered] / I d-didn't mean... [flustered]
+Thankful | Thank you! Sorry! / F-for me? Why? / Oh! Thank you! Phew!
+Flustered | D-don't look! / I d-didn't mean...
 Annoyed | Not so loud... / Could you... not? [timid]
 Angry | L-leave me alone! [angry, voice shaking]
 Surprised | Wah! [startled] / Who?! What?!
 Worried | Something's wrong... / Oh dear, oh dear...
 Sighing | Haah... [a shaky breath]
 Sad | I'm no use... [sad, quiet]
-Scared | H-help! Help! [terrified]
+Scared | H-help! Help!
 Hello | Wh-what did I do? / I was being good! / S-sorry! I mean, hello!
-Given a job | Yes! Don't be angry! / I'm hurrying, I'm hurrying! / What if I get it wrong?
-Sent on a quest | Are you sure? Me? / Is it f-far? Is it dangerous? / I'll hide behind somebody.
+Given a job | Yes! Don't be angry! / I'm hurrying, I'm hurrying! / I'll do it! I'll do it!
+Sent on a quest | P-please, let it be quick. / Is it f-far? Is it dangerous? / I'll hide behind somebody.
 Attack | Yah! / Hah! / Hya!
 Attacking | Sorry, sorry, sorry! / I'm not looking!
 Hurt | Agh! / Ack! / Gah!
@@ -406,26 +406,26 @@ Knocked out | I knew... this would happen...
 ## thrall: Resentful | man
 # own sounds: "Typical.", "Hah.", "I'm counting, you know."
 Telling | Funny, isn't it? / Let me remind you... / You'd know...
-Asking | Tell me something. / Well? Say it.
+Asking | Tell me something. / Not that you'd answer.
 Thinking | Hmph... [brooding] / I wonder why...
 Agreeing | What choice is there? / Yes. Naturally. [bitter]
 Leave it to me | I'll do it. Again. / Since nobody else will.
 Refusing | Not for you.
-Calling out | You. Look at me. / Hey. Remember me?
+Calling out | Me again. [bitter] / Hey. Remember me?
 Pleased | Hah. About time. / For once, good.
 Laughing | Heh heh... [a bitter laugh]
 Thankful | Thanks. I'm still angry. / You owed me that. / Hm. Kind, for you.
-Flustered | D-don't mock me. [flustered] / Stop looking at me! [flustered]
+Flustered | D-don't mock me. / Stop looking at me! [flustered]
 Annoyed | Typical. / I'm counting, you know.
-Angry | I'll never forgive this! [furious]
+Angry | I'll never forgive this!
 Surprised | What? You? / Well, damn.
-Worried | This'll cost us. / Not again... [worried]
+Worried | This'll cost us. / Not again...
 Sighing | Haah... [a bitter sigh]
 Sad | One more thing gone... [sad, quiet]
 Scared | Keep back! Keep back! [frightened]
 Hello | What do you want now? / Enjoying yourself? / I haven't forgotten.
 Given a job | Add it to the list. / Yes, yes. You just watch. / I hope you're proud.
-Sent on a quest | And you stay here, naturally. / You'd like it if I fell. / Better out there than with you.
+Sent on a quest | And you stay here, naturally. / Of course you picked me. / Better out there than with you.
 Attack | Hrah! / Graah! / Hah!
 Attacking | This is for everything! / Somebody has to pay!
 Hurt | Argh! / Ngh! / Urgh!
@@ -433,18 +433,18 @@ Knocked out | I'll remember... this...
 ## thrall: Resentful | woman
 # own sounds: "Must be nice...", "Oh, lovely." gone sour, a joyless "Ha!"
 Telling | Must be nice... / Since you never ask... / I'll say this much.
-Asking | Proud of yourself? / May I even ask?
+Asking | You never say... / May I even ask?
 Thinking | Hmm... [bitter, thinking] / Let me guess.
 Agreeing | Don't I always? / Whatever pleases you. [bitter]
 Leave it to me | You'd only ruin it. / I've managed worse.
 Refusing | Haven't you taken enough?
-Calling out | Oh, it's you. / Don't walk away.
-Pleased | Finally. Something good. / I'll allow that.
+Calling out | Oh, it's you. / Too busy for me?
+Pleased | Finally. Something good. / Good. I needed that.
 Laughing | Ha! Ha ha. [laughing without joy]
-Thankful | Hmph. If you insist. / A bit late. / I won't forget that.
+Thankful | Hmph. I needed that. / Fine. Thank you. [bitter] / Still. Thank you.
 Flustered | Wh-why say that? [flustered] / That's n-not funny. [flustered]
 Annoyed | Oh, lovely. [sour] / You never learn.
-Angry | Damn you! [furious]
+Angry | Damn you!
 Surprised | You're serious? / Since when?
 Worried | It's always something... / I don't trust this.
 Sighing | Ugh... [worn out, bitter]
@@ -460,14 +460,14 @@ Knocked out | Are you... happy now...
 ## thrall: Masochistic | man
 # own sounds: "Yes, please!", "Ooh, marvellous!", let down by kindness
 Telling | It gets better! / The best part is... / I must tell you!
-Asking | Am I in trouble? [hopeful] / Is it difficult? [hopeful]
+Asking | Am I in trouble? [hopeful] / Be harsh, please!
 Thinking | Hmm... [thinking, hopeful] / Could be tougher...
 Agreeing | Absolutely! Absolutely! / Gladly! Twice over!
 Leave it to me | I like a challenge! / No help needed! None!
 Refusing | No! Too easy!
 Calling out | Hello! I'm over here! / Ahoy there!
-Pleased | Marvellous! Simply marvellous! / That's the spirit!
-Laughing | Ha ha ha! [laughing heartily]
+Pleased | Marvellous! Simply marvellous! / That perks me up!
+Laughing | Ha ha ha! [laughing, thoroughly pleased]
 Thankful | You're spoiling me! / Thank you! But why? / Oh... how nice. [a little disappointed]
 Flustered | K-kind words? For me? [flustered] / Oh! W-well! [flustered]
 Annoyed | Oh, come on! / Call that a scolding?
@@ -487,25 +487,25 @@ Knocked out | That was... a good one...
 ## thrall: Masochistic | woman
 # own sounds: "Ooh, go on then!", "Again, again!", "Boo.", a thrilled giggle
 Telling | Now, don't laugh... / Here's the fun part! / Honestly?
-Asking | Is there a catch? [hopeful] / How bad is it? [hopeful]
+Asking | Is there a catch? [hopeful] / Don't soften it, please!
 Thinking | Hmm... [thinking, keen] / Sounds a bit easy...
 Agreeing | Yes! Straight away! / Right you are!
 Leave it to me | Me! Pick me! / I'll manage! Stand back!
 Refusing | No, that's cheating!
 Calling out | Yes, you! Hello! / Oi! Over here!
-Pleased | Oh, that's wonderful! / Ha! Now we're talking!
-Laughing | Hee hee hee! [giggling]
+Pleased | Oh, that's wonderful! / Ha! Couldn't be happier!
+Laughing | Hee hee hee! [giggling, thrilled]
 Thankful | Oh. Thank you. [a little let down] / You're too soft! / For nothing? Thank you!
-Flustered | P-praise? For me? [flustered] / Oh, s-stop being nice! [flustered]
+Flustered | D-don't be so nice! [flustered] / Oh, s-stop being nice! [flustered]
 Annoyed | That's not even difficult. / Boo. How dull.
 Angry | Now that's just cruel! [angry]
 Surprised | Whoa! What was that?! / What? Well, I never!
-Worried | That's not fun anymore... [worried] / Oh, be careful!
+Worried | That's not fun anymore... / Oh, be careful!
 Sighing | Phew... [tired]
 Sad | It's not the same... [sad, quiet]
 Scared | Run! Run for it! [frightened]
 Hello | Good! I'm far too rested! / Did I earn a scolding? / Hello! Anything nobody else wants?
-Given a job | Don't you dare help me! / Till I drop? Wonderful! / The worst one's mine!
+Given a job | And scold me if I'm slow! / Till I drop? Wonderful! / The worst one's mine!
 Sent on a quest | I hope it's miserable! / No shortcuts! Promise me! / It sounds dreadful! Let's go!
 Attack | Hah! / Hyah! / Yah!
 Attacking | Now we're getting somewhere! / Is that your best?
@@ -514,7 +514,7 @@ Knocked out | Oh, well hit... well hit...
 ## thrall: Oathbound | man
 # own sounds: "I gave my word.", "On my life!", a deep "Ho ho."
 Telling | I will speak plainly. / Hear me. / In truth...
-Asking | What is your will? / Is it so?
+Asking | I ask with respect. / Is it so?
 Thinking | Hmm... [grave, thinking] / Let me weigh this.
 Agreeing | I gave my word. / It shall be so.
 Leave it to me | This falls to me. / I will not fail.
@@ -525,7 +525,7 @@ Laughing | Ho ho. [a deep laugh]
 Thankful | You honour me. / My thanks to you. / This will be repaid.
 Flustered | You... praise me? [embarrassed, stiff] / N-no. Not at all. [embarrassed]
 Annoyed | That is beneath you. / Am I a jester?
-Angry | You insult me! [angry]
+Angry | You insult me!
 Surprised | On my life! / Can this be?
 Worried | This troubles me. / Stay on guard.
 Sighing | Haah... [a deep sigh]
@@ -533,7 +533,7 @@ Sad | Then I have failed... [sad, quiet]
 Scared | Everyone, fall back! [frightened]
 Hello | I stand where I promised. / You called. I answer. / My oath still holds.
 Given a job | A promise is a promise. / There is no shame in it. / It will be done with honour.
-Sent on a quest | My strength is yours. / I will not turn back. / Lead on. I am ready.
+Sent on a quest | My strength is yours. / I will not turn back. / I will do my duty.
 Attack | Hah! / Hraah! / Ho!
 Attacking | Face me with honour! / Yield!
 Hurt | Ngh! / Guh! / Argh!
@@ -541,24 +541,24 @@ Knocked out | Beaten fairly... once more...
 ## thrall: Oathbound | woman
 # own sounds: "I swear it.", "Well met.", "By my blade!"
 Telling | Upon my oath... / I will not lie. / This much is true.
-Asking | What say you? / Is that the truth?
+Asking | What say you? / Answer as you will.
 Thinking | Hm. [weighing it] / What is right here?
 Agreeing | I swear it. / Fairly said.
 Leave it to me | My oath on it. / Let me prove it.
 Refusing | No. I will not.
-Calling out | Well met. / Come. Stand with me.
+Calling out | Well met. / I ask to speak.
 Pleased | Good. I am glad. / That does you credit.
 Laughing | Ha! Ha ha! [a proud laugh]
 Thankful | Accepted, with thanks. / You are fair. / I shall not forget.
 Flustered | I... have no answer. [embarrassed] / Th-that is too much. [embarrassed, stiff]
-Annoyed | Have some dignity. / Do not mock me.
-Angry | You have no honour! [angry]
+Annoyed | I will bear it. / I expected better.
+Angry | You have no honour!
 Surprised | What is this?! / By my blade!
-Worried | We must be wary. / Forgive me. [worried]
+Worried | We must be wary. / Forgive me.
 Sighing | Haah... [weary, holding firm]
 Sad | So it is lost... [sad, quiet]
 Scared | Stand! Stand fast! [frightened]
-Hello | You won. Speak. / You have my full attention. / Nothing has changed. I serve.
+Hello | You won. I am here. / You have my full attention. / Nothing has changed. I serve.
 Given a job | Honest work. Good. / Nothing by halves. / As the oath demands.
 Sent on a quest | Where you send me, I go. / We will hold. / You may count on me.
 Attack | Hah! / Hrah! / Hyah!
@@ -574,13 +574,13 @@ Agreeing | It's only fair. / Yes, master.
 Leave it to me | Let me make amends. / I owe you that.
 Refusing | No. Never again.
 Calling out | Pardon me. / If you have time...
-Pleased | That's good to see. / I'm glad for you.
+Pleased | That's good to see. / That lifts my heart.
 Laughing | Heh... [a low, gentle laugh]
 Thankful | Not for me, surely? / Thank you. Others first. / Kinder than I deserve.
-Flustered | No, no. Not me. [bashful] / Don't th-thank me. [embarrassed]
+Flustered | No, no. Not me. [bashful] / Don't th-thank me.
 Annoyed | I deserved that. / Let it be, please.
 Angry | That's wrong! Stop! [angry]
-Surprised | Can that be right? / Well, now... [surprised]
+Surprised | Can that be right? / Surely not... [surprised]
 Worried | I've seen this before. / Don't risk it. [worried]
 Sighing | Haah... [a heavy sigh]
 Sad | I can't undo it... [sad, quiet]
@@ -603,8 +603,8 @@ Refusing | I've done enough harm.
 Calling out | Forgive me, hello. / Am I disturbing you?
 Pleased | Some good, at last. / You did right.
 Laughing | Ha ha... [laughing, almost shy]
-Thankful | I don't deserve this. / After everything? Thank you. / You really shouldn't.
-Flustered | Please, d-don't praise me. [embarrassed] / Good? M-me? [embarrassed]
+Thankful | I don't deserve this. / After everything? Thank you. / That gives me hope.
+Flustered | Please, d-don't praise me. / If you only knew... [embarrassed]
 Annoyed | I've earned that, too. / Be kinder, please.
 Angry | No more harm! [angry]
 Surprised | Oh! Even now? / I never thought...

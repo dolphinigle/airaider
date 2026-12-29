@@ -66,6 +66,12 @@ Google's library of 2,150 ready voices (`library.py`) shows the words Google use
 
 Not checked: how any of the new sets sounds. Page: tab "All texts" (`texts.py`).
 
+**All rules checked** (2026-12-30; `rules.py`, brief `raw/rules/brief.md`). By code: 54 directions and pauses mended (two ways of speaking in one clip; "is...fine" without a space). Then eight fresh readers: seven took a few kinds of noise each across all sets, one read the 68 thrall sets. They wrote 3,361 changes, most of them only for variety, and a sample showed that variety had made lines worse ("What a gentle hand." for "How kind."). So every new wording, but for the thrall reader's and those for safety, was judged against the old one by six judges who did not know which was which (`judge.py`): **the old line won 2,184 of 3,023.** 1,120 changes went in (`sense.py everywhere`), about 35 overruled by hand. What was really broken: *Asking* clips that were a reply or a question of their own (about 230), thralls who ordered the leader about or talked like a hired merc, quest answers as if the leader came along, about 25 lines that could be heard as sexual. Left as they are: 53 changes proposed for sets the designer has heard (listed by `sense.py everywhere`, `raw/rules/final-mend-done.txt`).
+
+**Guess who once more** on the changed texts, by three Haiku readers (five groups each): 365 of 379 at the first pick, 372 among the first two.
+
+**Four more sets heard** (`full2.py`): himbo him, yandere her, thrall Menacing him, thrall Broken will her; 200 clips, $0.03 and three voices $0.05. A machine that wrote down 160 of them: the words are right in all but a few ("I'll... come..." of Broken will is heard as "how come"). Long: the himbo's first Hurt 2.5 s, Menacing's hum 3.7 s.
+
 ## Next
 
-The designer reads over the texts -> a few sets heard -> all recorded by Batch (about $8 until 31 December 2026, then $16).
+The designer hears the four -> all recorded by Batch (about $8 until 31 December 2026, then $16).

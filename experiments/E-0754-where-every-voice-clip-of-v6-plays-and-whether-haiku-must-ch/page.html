@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Where the voices play</title>
+<meta name="claude:search" content="A plan for the game Fort Misfits: every place where a merc, thrall or envoy makes a recorded sound, shown on the game's own screens. Pick one of four voices and press play to hear each place. Other tabs show what a small AI test found about choosing clips for written lines, and a list of all 25 kinds of clip. Also known as voice triggers, bark list, sound map.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#efe9dc,#1d1813);--ink:light-dark(#23201b,#f2ead9);--mut:light-dark(#5c5549,#c3b69c);--card:light-dark(#fbfaf7,#2a231b);--line:light-dark(#cfc6b4,#4a3f33);--red:light-dark(#9c2f1f,#e07a62);--btn:light-dark(#2a221a,#e8c25a);--bi:light-dark(#fff9eb,#231c12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 'Alegreya Sans',system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:auto;padding:0 16px}
+header{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center;padding-block:16px 6px}
+h1,h2,h3{font-family:Alegreya,Georgia,serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}h1{font-size:34px}h2{font-size:30px;margin:36px 0 12px}h3{font-size:23px}
+p{margin:0}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-height:44px}
+button:focus-visible{outline:3px solid #c98a1b;outline-offset:2px}
+.tabs button{padding:0 14px;font-weight:700;color:var(--mut);border-bottom:3px solid transparent}.tabs [aria-pressed=true]{color:var(--ink);border-color:currentColor}
+.who{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.who .w{display:flex;flex-wrap:wrap;gap:6px;padding-block:8px;align-items:center}
+.who button{border:1px solid var(--line);background:var(--card);border-radius:6px;padding:2px 14px;line-height:1.1;text-align:left}.who button b{display:block}.who button span{font-size:14px;color:var(--mut)}
+.who [aria-pressed=true]{background:var(--btn);color:var(--bi);border-color:var(--btn)}.who [aria-pressed=true] span{color:inherit}
+.place{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;margin-bottom:16px}
+.place>button{padding:0;cursor:zoom-in;background:#17110c;display:block}.place>button img{display:block;width:100%;height:auto}
+.place{align-items:center}.place>button{align-self:stretch;display:flex;align-items:center}.body{padding:16px 20px 8px}
+.row{display:grid;grid-template-columns:172px minmax(0,1fr);gap:4px 14px;padding:10px 0;border-top:1px solid var(--line);align-items:center}.body h3+.row{margin-top:10px}
+.play{background:var(--btn);color:var(--bi);border-radius:6px;font-weight:700;padding:4px 12px;line-height:1.15;width:100%;text-align:left}.play::before{content:"▶ ";font-size:13px}.play small{display:block;font-weight:400;font-size:14px}
+.play.on{outline:3px solid #c98a1b}.off{color:var(--mut);font-weight:700;padding:4px 12px;border:1px dashed var(--line);border-radius:6px;min-height:44px;display:flex;align-items:center}
+.row b.t{font-weight:700}.ex{color:var(--ink);font-family:Alegreya,Georgia,serif;font-size:18px}.note{color:var(--mut);font-size:16px}
+.new{color:var(--red);font-weight:700;font-size:15px;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-left:6px;white-space:nowrap}
+ul{margin:8px 0 0;padding-left:20px}li{margin:5px 0}
+.lead{font-size:20px;max-width:46em}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px 40px;margin-top:16px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;margin:14px 0}.bar i{grid-column:1/-1;display:block;height:22px;background:var(--line);border-radius:3px;overflow:hidden}.bar i::before{content:"";display:block;height:100%;width:var(--v);background:var(--c,var(--btn))}.bar b{font-size:20px;font-variant-numeric:tabular-nums}
+.big{font:700 44px/1 Alegreya,Georgia,serif;display:block}
+.scroll{overflow-x:auto;margin:14px 0}table{border-collapse:collapse;width:100%;background:var(--card)}th,td{padding:10px 12px;text-align:left;border:1px solid var(--line);line-height:1.3;vertical-align:top}td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+#big{max-width:none;max-height:none;width:100vw;height:100vh;border:0;padding:0;background:#17110c}#big button{width:100%;height:100%;padding:0;cursor:zoom-out}#big img{width:100%;height:100%;object-fit:contain}
+[hidden]{display:none!important}main{padding-bottom:56px}
+@media(max-width:800px){.place{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}.who button span{display:none}.who button{padding:2px 10px}h1{font-size:28px}}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:block;border:1px solid var(--line);border-width:0 0 1px;padding:10px}.stack td{display:block;border:0;padding:2px 0}}
+</style></head><body>
+<div class="w"><header><h1>Where the voices play</h1><nav class="tabs"><button id="t-play">Where they play</button><button id="t-haiku">Haiku work</button><button id="t-clips">The 25 kinds</button></nav></header></div>
+<div class="who"><div class="w" id="who"></div></div>
+<main id="play"><div class="w">
+<p class="lead" style="margin-top:18px">Choose a voice above and press ▶. <b>By the line</b> means the clip follows what that one line says, so it changes with every line. <span class="new" style="margin:0">New</span> is my proposal; the rest was settled before.</p>
+<div id="groups"></div>
+<h2>Everywhere</h2><ul id="rules"></ul><p style="margin-top:12px" id="none"></p></div></main>
+<main id="haiku" hidden><div class="w">
+<h2>Haiku gives every written line its expression</h2>
+<p class="lead">The place alone can’t tell. After a win a grump complains and a sweetheart cheers. I tried three ways on 600 real lines, and Opus, not told which way was which, marked every clip a player would notice as wrong.</p>
+<div class="two"><div>
+<div class="bar" style="--v:2.7%"><span>Haiku reads the line</span><b>3 in 100 wrong</b><i></i></div>
+<div class="bar" style="--v:3.8%;--c:var(--mut)"><span>Always a plain Telling clip</span><b>4 in 100 wrong</b><i></i></div>
+<div class="bar" style="--v:27%;--c:var(--red)"><span>One clip for each place</span><b>27 in 100 wrong</b><i></i></div>
+<p class="note">Always Telling is rarely wrong, but then you hear the same three clips on every line, and most of the recorded feelings would never play.</p></div>
+<div><span class="big">342,000 lines</span><p>of the mercs and thralls. Answers to a click always have their own kind, so they aren’t read. In work.</p>
+<span class="big" style="margin-top:18px">1 in 100 wrong</span><p>on 600 more lines, now that Haiku is told who is speaking.</p></div></div>
+<p style="margin-top:14px">The expression also gives the face and the pose under the bubble: Laughing smiles, Worried looks worried.</p>
+<h2>What else is missing</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>What</th><th>How many</th><th>Who does it</th></tr></thead><tbody>
+<tr><td><b>Voices for the envoys.</b> Only their greeting on the faction page is heard</td><td>18 voices, ten clips each: five for favour under 10, five from 10 on</td><td>Opus writes, Gemini records, about $0.30 (double from 1 January)</td></tr>
+<tr><td><b>What a captive says</b> when uncovered</td><td>about 200 lines</td><td>Opus</td></tr>
+<tr><td><b>A voice for each person at a curio,</b> one of ours that suits them</td><td>1,457 people</td><td>Haiku</td></tr>
+<tr><td><b>Sounds of the new quest places</b> (not voices; I found it on the way). The words that choose footsteps and curio sounds still belong to v5’s places</td><td>4,320 rooms, 4,680 curios</td><td>Haiku</td></tr>
+</tbody></table></div>
+<p>Not needed for Haiku: lines the AI writes while you play. That writer names the clip itself.</p></div></main>
+<main id="clips" hidden><div class="w"><h2>Every kind has a place</h2><p class="lead">The last column: of 100 written lines, how many got this kind from Haiku in the trial.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Kind</th><th>Always here</th><th>In written lines</th></tr></thead><tbody id="ct"></tbody></table></div></div></main>
+<dialog id="big"><button aria-label="Close"><img alt=""></button></dialog>
+<script>
+{
+const D=/*DATA*/,$=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const A=new Audio(),C={},last={};let who='grump',on=null;
+const load=w=>C[w]??=fetch(w+'.json').then(r=>r.json());
+const play=async(k,b)=>{const c=(await load(who))[k];if(!c)return;let i=Math.floor(Math.random()*c.length);if(c.length>1&&i===last[who+k])i=(i+1)%c.length;last[who+k]=i;
+ on?.classList.remove('on');on=b;b.classList.add('on');const s=b.querySelector('small');if(s)s.textContent='“'+c[i][0]+'”';A.src='data:audio/mpeg;base64,'+c[i][1];A.onended=()=>b.classList.remove('on');A.play().catch(()=>{})};
+const btn=(k,l)=>`<button class="play" data-k="${e(k)}">${e(l||k)}<small>press to hear</small></button>`;
+const W=()=>D.who.find(x=>x.id===who);
+function row(r){const x=r.ex&&r.ex[who],gone=r.ex&&!x;let left,ex='';
+ if(r.sp==='envoy')left='<span class="off">Voice still to make</span>';
+ else if(gone)left='<span class="off">Thralls: nothing</span>';
+ else if(r.kind===null)left='<span class="off">Silent</span>';
+ else if(r.kind==='line')left=x?btn(x[1],'By the line: '+x[1]):'<span class="off">By the line</span>';
+ else if(r.kind==='Any')left=btn('Laughing','Any kind');
+ else left=btn(r.kind);
+ if(x)ex=`<div class="ex">“${e(x[0])}”</div>`;
+ if(r.kind===null&&x)left=btn(x[1],'When pressed: '+x[1]);
+ return `<div class="row"><div>${left}</div><div><b class="t">${e(r.when)}</b>${r.new?'<span class="new">New</span>':''}${ex}${r.note?`<div class="note">${e(r.note)}</div>`:''}</div></div>`}
+const draw=()=>{$('who').innerHTML=D.who.map(w=>`<button data-w="${w.id}" aria-pressed="${w.id===who}"><b>${e(w.name)}</b><span>${e(w.what)}</span></button>`).join('');
+ $('groups').innerHTML=D.places.map(g=>`<h2>${e(g.name)}</h2>`+g.places.map(p=>`<section class="place"><button data-img="${p.img}" aria-label="Show ${e(p.name)} large"><img src="${p.img}" alt="The screen: ${e(p.name)}" loading="lazy"></button><div class="body"><h3>${e(p.name)}</h3>${p.rows.map(row).join('')}</div></section>`).join('')).join('');
+ $('ct').innerHTML=D.clips.map(c=>`<tr><td style="min-width:190px">${btn(c.k,c.k+' ('+c.n+')')}</td><td>${c.use.length?c.use.map(e).join('<br>'):'Only written lines'}</td><td class="n">${c.share===null?'never in lines':c.share+' of 100 lines'}</td></tr>`).join('')};
+$('rules').innerHTML=D.rules.map(r=>`<li>${e(r)}</li>`).join('');$('none').textContent=D.none;
+const T=['play','haiku','clips'],tab=t=>{T.forEach(x=>{$(x).hidden=x!==t;$('t-'+x).setAttribute('aria-pressed',x===t)});document.querySelector('.who').hidden=t==='haiku'};
+T.forEach(t=>$('t-'+t).onclick=()=>{location.hash=t;tab(t);scrollTo(0,0)});
+document.addEventListener('click',v=>{const b=v.target.closest('button');if(!b)return;if(b.dataset.w){who=b.dataset.w;const y=scrollY;draw();scrollTo(0,y);load(who)}else if(b.dataset.k)play(b.dataset.k,b);else if(b.dataset.img){$('big').querySelector('img').src=b.dataset.img;$('big').showModal()}else if(b.closest('#big'))$('big').close()});
+draw();tab(T.includes(location.hash.slice(1))?location.hash.slice(1):'play');load(who);
+}
+</script></body></html>

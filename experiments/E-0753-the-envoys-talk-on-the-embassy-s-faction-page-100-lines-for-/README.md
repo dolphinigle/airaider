@@ -2,10 +2,10 @@
 id: E-0753
 title: The envoys talk on the Embassy's faction page: 100 lines for each faction and step of favour
 date: 2026-12-30
-status: running
+status: done
 type: lab
 question: What does each faction's envoy say when its page is opened, at each of the eleven steps of favour?
-verdict:
+verdict: "9,900 greetings, 100 a faction and step, each read once; the Embassy screen with bubble and woodcuts accepted (point 3878)"
 decisions: [D-1103]
 commit:
 ---
@@ -25,7 +25,7 @@ Point 3865: about 100 lines for each faction and step, one picked at random when
 
 - **Trial** (`raw/pilot`, 270 lines: Hostile, 20, 1,000; 10 each): the nine voices are plainly different, and the step is heard. **Fault: the writers did not see each other,** and at 1,000 most envoys had the same ideas ("my mother asks if you eat well", "a chair at the ruler's table", "you tell my family if I die"). Mended: each writer also sees what the others have at that step, and the factions start at different steps, so no two write the same one at the same time.
 - **Point 3869: only greetings.** The first full run (8,900 lines of small talk, `raw/talk`) was stopped; the brief asks for greetings now. Trial `raw/pilot2`: right.
-- **The full set:** in work (`raw/lines`, `raw/write.log`; `python3 embassy.py write` goes on after a stop).
+- **The full set: done, 2026-12-30:** `lines.json`, 9,900 lines, 100 a faction and step, the file the game takes (`raw/lines` holds a few spares). Every line was read once by a fresh reader; the failed ones were written again, three rounds; the last few hundred replacements were read too, but the very last ones only by code. `check.py`: no step short, no line twice in a faction, 22 short ones at two or three factions. *The writing is left to Claude (point 3869); the designer has seen samples only.*
 
 - **The page:** https://claude.ai/artifact/4xwUhSMf944jHETDXucHo7 (slug `201ae574-46f8-49bf-9373-49002e46792a`; `page.html`, `page.py` build `raw/page`): the names of the steps, and every line in front of the faction's home. To bring it up to date: run `page.py`, send `lines.json` and `index.html`.
 
@@ -38,4 +38,4 @@ Point 3865: about 100 lines for each faction and step, one picked at random when
 
 ## Next
 
-A reader without context over a part of it, the repeated ideas counted across factions; samples to the designer; then `lines.json` for the game.
+A clip for each line, once the envoys have voices: [E-0754](../E-0754-where-every-voice-clip-of-v6-plays-and-whether-haiku-must-ch/README.md).

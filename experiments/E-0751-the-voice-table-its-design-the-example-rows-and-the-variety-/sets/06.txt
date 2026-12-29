@@ -1,12 +1,12 @@
 ## tsundere | man
 # own sounds: "idiot", "Tsk.", "As if!", a kindness taken back at once
 Telling | Look, you... / I'll say this once. / Not that it matters...
-Asking | Huh? What? / Well? Out with it.
+Asking | Don't get ideas, but... / Well? Out with it.
 Thinking | Hmm... [thinking] / Don't rush me.
 Agreeing | I guess so. [grudging] / Just this once.
 Leave it to me | You're hopeless. Let me. / Just watch, all right?
 Refusing | As if!
-Calling out | Oy, idiot. / You. Yes, you.
+Calling out | Oy, idiot. / H-hey. Look here.
 Pleased | G-good. I guess. / That wasn't terrible. [hiding a smile]
 Laughing | Pfft... ha ha! [trying not to laugh]
 Thankful | Th-thanks, idiot. / Wh-who asked you? [embarrassed] / You didn't have to. [embarrassed, quiet]
@@ -17,7 +17,7 @@ Surprised | Wha...?! [startled] / Seriously?!
 Worried | You're okay... right? / S-sorry, all right?
 Sighing | Haah... [an annoyed sigh]
 Sad | Who cares... [hurt, quiet]
-Scared | G-get back! [frightened]
+Scared | I-idiot, run! [frightened]
 Hello | I wasn't waiting for you. / Took you long enough. / Oh... it's just you.
 Given a job | Only because you asked. / Don't get the wrong idea! / I was bored anyway.
 Sent on a quest | Don't you go missing me. / I'm not worried. You are. / Fine. Let's go, idiot.
@@ -28,26 +28,26 @@ Knocked out | Stop looking... so worried...
 ## ojou-sama | woman
 # own sounds: "Ohohoho!", "How vulgar.", "dear", "My, my..."
 Telling | My, my... / Now then, dear. / Do listen closely.
-Asking | Do tell. / Pardon?
+Asking | Do tell. / Enlighten me, dear.
 Thinking | Hmm... [thinking] / How very curious.
 Agreeing | But of course! / You have my blessing.
 Leave it to me | Stand aside, dear. / Allow a lady.
 Refusing | Certainly not!
-Calling out | Yoo-hoo! / You may approach.
+Calling out | Ohohoho! You there! / My, my... hello, dear.
 Pleased | Simply marvelous! / I expected no less.
 Laughing | Ohohoho! [laughing grandly]
-Thankful | How very gracious. / I accept, with pleasure. / My! For me?
-Flustered | M-my word! [flustered] / H-how forward! [flustered]
+Thankful | How very gracious. / I accept, with pleasure. / My! How splendid!
+Flustered | M-my word! [flustered] / H-how forward!
 Annoyed | How vulgar. / Honestly, now. [scolding]
 Angry | You forget yourself! [furious]
 Surprised | Good gracious! / My stars!
 Worried | Are you quite well? / Oh, do be careful.
 Sighing | Haah... [a dainty sigh]
 Sad | We shall carry on. [sad, quiet]
-Scared | B-behind me, all of you! [frightened]
+Scared | B-behind me, everyone! [frightened]
 Hello | Ah! There you are, dear. / You may greet me now. / How good of you to visit.
 Given a job | I shall do it beautifully. / A novelty! I accept. / Everyone, follow my example.
-Sent on a quest | Heads high, everyone! / I shall lead, of course. / Nobody falls behind. Nobody.
+Sent on a quest | Heads high, everyone! / I shall lead, of course. / I expect a splendid farewell!
 Attack | Hah! / Hyah! / Ha!
 Attacking | Mind your manners! / Bow to your betters!
 Hurt | Ngh! / Agh! / Oof!
@@ -61,7 +61,7 @@ Agreeing | Hmph. Granted. / Since you asked nicely.
 Leave it to me | Watch me! Watch me! / Make way!
 Refusing | Don't want to!
 Calling out | Servant! / Over here! Hurry!
-Pleased | Finally! / I like that!
+Pleased | Finally! / Fit for a princess!
 Laughing | Hee hee hee! [a gleeful laugh]
 Thankful | It's about time. / F-for me? Really? [shy, very quiet] / You may be proud.
 Flustered | O-oh... [shy, very quiet] / I-I'm not blushing!
@@ -69,9 +69,9 @@ Annoyed | You're so mean! / Hmph! Unfair!
 Angry | Apologize! Right now! [furious]
 Surprised | Eh?! [shocked] / That's not allowed!
 Worried | Somebody do something... / Y-you're not cross, right?
-Sighing | Haah... [a sulky sigh]
+Sighing | Haah... [a huffy sigh]
 Sad | It's not fair... [sad, quiet]
-Scared | Protect me! Protect me! [frightened]
+Scared | Protect me! Protect me!
 Hello | You're late, servant! / Did you miss your princess? / Bow first. Then talk.
 Given a job | Me? But I'm a princess! / You'll praise me after, right? / Can't somebody else? [whining]
 Sent on a quest | Everyone, wait for me! / Fine, but you owe me. / Hmph! I'll show them!
@@ -93,7 +93,7 @@ Laughing | Hm hm hm. [a slow, lofty laugh]
 Thankful | I accept. Be glad. / You have done well. / You may feel honoured.
 Flustered | You... dare? [embarrassed, hiding it] / Gods do not blush. [flustered]
 Annoyed | Tiresome. / You try my patience.
-Angry | Insolence! [furious]
+Angry | Insolence!
 Surprised | Impossible. [astonished, quiet] / What is this? [astonished]
 Worried | This displeases me. [uneasy] / Stay near me, mortal. [uneasy]
 Sighing | Haah... [a long, bored sigh]
@@ -118,7 +118,7 @@ Calling out | You there. Approach. / Turn to me.
 Pleased | Praise me. / This is worthy.
 Laughing | Ha... ha ha. [a slow, amused laugh]
 Thankful | Consider yourself blessed. / You please me. / Your devotion is noted.
-Flustered | S-such boldness. [flustered] / Avert your eyes! [flustered]
+Flustered | S-such boldness. / Avert your eyes! [flustered]
 Annoyed | You bore me. / How small of you.
 Angry | Beg forgiveness. Now. [cold fury]
 Surprised | Oh? [surprised] / This is new.
@@ -127,7 +127,7 @@ Sighing | Haah... [a weary sigh]
 Sad | It means nothing. [sad, quiet]
 Scared | Do not come near! [frightened]
 Hello | Draw near, little one. / Ah, my favourite mortal. / I knew you would come.
-Given a job | A small miracle, then. / Watch, and be amazed. / You were wise to ask.
+Given a job | A small miracle, then. / Be grateful. I rarely bother. / You were wise to ask.
 Sent on a quest | Walk behind me, little one. / I shall not be long. / It is as good as done.
 Attack | Hah! / Hyah! / Ha!
 Attacking | Worship me! / Perish, mortal!
@@ -143,9 +143,9 @@ Leave it to me | Watch the master. / Stand back and admire.
 Refusing | Not with this face.
 Calling out | Over here, lucky you. / You've noticed me.
 Pleased | Gorgeous! / Wonderful, like me!
-Laughing | Ah ha ha! [laughing, delighted]
+Laughing | Ah ha ha! [a vain laugh]
 Thankful | I deserve this. / You have wonderful taste. / Thanks. I'm worth it.
-Flustered | Y-you mean it? [suddenly shy] / N-no, keep looking. [flustered]
+Flustered | Y-you mean it? [shy] / N-no, keep looking. [flustered]
 Annoyed | Mind the hair! / That's unflattering.
 Angry | How dare you! [furious]
 Surprised | My word! / Who, me?!
@@ -172,11 +172,11 @@ Calling out | Eyes up, darling. / Look who's here. Me!
 Pleased | Stunning! / I know, I know.
 Laughing | Hm hm hm! [a pleased, silky laugh]
 Thankful | Thank you, darling. / Oh, you adore me. / You know me well.
-Flustered | O-oh... really? [suddenly shy] / D-don't look yet!
+Flustered | O-oh... really? [shy] / D-don't look yet!
 Annoyed | Jealous? / Ugh, how ugly.
 Angry | You'll regret that! [furious]
 Surprised | No! Truly? / Goodness me!
-Worried | You still like me? [anxious] / Oh, this isn't pretty.
+Worried | You still like me? / Oh, this isn't pretty.
 Sighing | Haah... [a bored sigh]
 Sad | Don't look at me... [sad, quiet]
 Scared | N-no! Keep away! [frightened]
@@ -211,7 +211,7 @@ Hello | Good day. Is it urgent? / You wished to see me? / You may stay, I suppos
 Given a job | I shall see to it. / As you prefer. / If that is your wish.
 Sent on a quest | Let us be done quickly. / Kindly do not wait for me. / Shall we? I am prepared.
 Attack | Ha! / Hah! / Hyah!
-Attacking | You are in my way! / With your permission!
+Attacking | Kindly step back! / With your permission!
 Hurt | Ngh! / Hngh! / Urk!
 Knocked out | Please... think nothing of it...
 ## proud warrior | man
@@ -228,13 +228,13 @@ Laughing | Ha! Ha ha! [a deep, proud laugh]
 Thankful | You honour me. / I will repay this. / My thanks, friend.
 Flustered | I... have no words. [embarrassed] / Th-that is enough! [flustered]
 Annoyed | This is beneath me. / Do not mock me.
-Angry | You shame yourself! [furious]
+Angry | You shame yourself!
 Surprised | By my ancestors! / What?! How?
 Worried | This troubles me. / Forgive me. [ashamed]
 Sighing | Haah... [a heavy sigh]
 Sad | Such a loss... [sad, quiet]
 Scared | N-no... not like this! [frightened]
-Hello | Well met, leader. / Ready, as always. Speak. / You look strong today.
+Hello | Well met, leader. / Ready, as always. Speak. / I greet you with honour.
 Given a job | I will do it well. / My oath on it. / No work shames me.
 Sent on a quest | We will make you proud. / The harder, the better. / At last! A true test.
 Attack | Hrah! / Raah! / Hah!
@@ -244,7 +244,7 @@ Knocked out | You fought... well...
 ## proud warrior | woman
 # own sounds: "Ho, there!", "I swear it.", "Pah!", everything earned
 Telling | Mark my words. / Plainly, then. / Hear me out.
-Asking | How so? / Tell me no lies.
+Asking | I'd hear it straight. / Tell me no lies.
 Thinking | Hm. [weighing it] / Is it right, though?
 Agreeing | I swear it. / That is fair.
 Leave it to me | Stand aside and watch. / Let me face it.
@@ -267,11 +267,11 @@ Sent on a quest | I was born for this. / Let them test me. / We come back proud.
 Attack | Hyah! / Hraah! / Hah!
 Attacking | Show me your strength! / I yield to no one!
 Hurt | Ngh! / Agh! / Urgh!
-Knocked out | Remember... I stood...
+Knocked out | I'll stand... again...
 ## know-it-all | man
 # own sounds: "Actually...", "Ahem!", "Correct.", "As I said."
 Telling | Actually... / Strictly speaking... / To be precise...
-Asking | Now, think carefully. / Are you quite sure?
+Asking | Now, think carefully. / Without looking it up...
 Thinking | Hmm... [thinking] / If I recall correctly...
 Agreeing | Correct. / Quite right.
 Leave it to me | Allow me to demonstrate. / There's a proper way.
@@ -281,15 +281,15 @@ Pleased | Exactly as I said! / Full marks!
 Laughing | Heh! Heh heh. [a smug, nasal laugh]
 Thankful | Most considerate, actually. / Thanks are in order. / Ah. Very good. Thanks.
 Flustered | I-I knew that! / W-well, yes, quite... [flustered]
-Annoyed | As I said. Twice. / Must I repeat myself?
+Annoyed | As I said. Twice. / Do keep up.
 Angry | You never listen! [furious]
 Surprised | That can't be right! / What? Since when?
-Worried | Let me check again. [nervous] / I may have misspoken. [sorry]
+Worried | Actually... no. Wait. [nervous] / I may have misspoken.
 Sighing | Haah... [a patient, weary sigh]
-Sad | As I feared... [sad, quiet]
+Sad | Actually... never mind. [sad, quiet]
 Scared | Th-this is most irregular! [frightened]
 Hello | Actually, I was expecting you. / Ah. You need my advice. / Ask me anything.
-Given a job | There's a method to it. / I'll show everyone how. / It will be done correctly.
+Given a job | There's a method to it. / I'll show everyone how. / Actually, I know this one.
 Sent on a quest | Let me explain on the way. / I've read all about this. / By the book, please.
 Attack | Hah! / Hya! / Ha!
 Attacking | Allow me to correct you! / Point proven!
@@ -310,9 +310,9 @@ Thankful | Very sensible of you. / Right answer! Thanks. / Thank you. Well done.
 Flustered | Th-that doesn't count! / I-I was testing you!
 Annoyed | Everyone knows that. / Ugh. Not quite.
 Angry | Will you just listen?! [furious]
-Surprised | Wait. I'm wrong?! / That's not possible!
-Worried | Are we sure, though? / Oh. My mistake... [sorry, quiet]
-Sighing | Haah... [a weary sigh]
+Surprised | Wait. I'm wrong?! / Actually... oh. Really?
+Worried | Are we sure, though? / Oh. My mistake... [quiet]
+Sighing | Haah... [an exasperated, patient sigh]
 Sad | I don't know why... [sad, quiet]
 Scared | N-no, that's wrong! [frightened]
 Hello | You look confused. / I was right, by the way. / Have a minute? I'll explain.
@@ -343,7 +343,7 @@ Sighing | Haah... [an impatient sigh]
 Sad | I should've seen it... [sad, quiet]
 Scared | No, no, think! Think! [frightened]
 Hello | Talk fast. I'm listening. / I know why you're here. / Good. You'll understand this.
-Given a job | Easy. What else? / Give me half the time. / Done before you know it.
+Given a job | Easy. What else? / Give me half the time. / Obviously. I'll do it myself.
 Sent on a quest | Planned it already. / Ready. Why aren't we moving? / Three steps ahead, as always.
 Attack | Hah! / Hya! / Yah!
 Attacking | Saw that coming! / Too predictable!
@@ -356,12 +356,12 @@ Asking | Help me think. / What am I missing?
 Thinking | Hm, hm, hm... [thinking quickly] / No. Yes. Maybe.
 Agreeing | Clearly. / Sure. Moving on.
 Leave it to me | Give me a minute. / I see the answer.
-Refusing | No. Bad idea.
+Refusing | Illogical. No.
 Calling out | Quick, over here. / Are you following?
 Pleased | Oh, that's clever! / At last, some sense!
 Laughing | Heh. Heh heh. [a quick, dry laugh]
 Thankful | Good thinking. Thanks. / Oh! Thank you. Really. / Hm! You surprised me.
-Flustered | W-where was I? [flustered] / I... can't explain it. [flustered]
+Flustered | My mind's gone blank! / I... can't explain it. [flustered]
 Annoyed | Must I slow down? / We've done this already.
 Angry | Use your head! [furious]
 Surprised | Wait. Say again? / Well, that's unexpected.
@@ -378,7 +378,7 @@ Hurt | Ngh! / Agh! / Urgh!
 Knocked out | Ah... so that's... the flaw...
 ## smug | man
 # own sounds: "Naturally.", a "Heh." before the words, "I knew that."
-Telling | As I suspected... / Between us... / It's rather simple.
+Telling | As I suspected... / I happen to know... / It's rather simple.
 Asking | Oh? [amused] / Care to guess?
 Thinking | Hmm... [thinking, amused] / I already know. Almost.
 Agreeing | Naturally. / You're right, for once.
@@ -390,13 +390,13 @@ Laughing | Heh heh heh. [a smug chuckle]
 Thankful | Heh. Smart of you. / You do learn. / Thank you. Good instinct.
 Flustered | I meant that! [flustered] / Ahem. Moving along. [embarrassed]
 Annoyed | How adorable. / Try again, hm?
-Angry | Say that again! [furious]
+Angry | You understand nothing! [furious]
 Surprised | Oh? That's... new. / I... knew that. [caught off guard]
 Worried | That wasn't the plan. [nervous] / No harm done... surely?
-Sighing | Haah... [a bored sigh]
+Sighing | Haah... [a superior sigh]
 Sad | So I was wrong... [sad, quiet]
 Scared | Th-this isn't funny! [frightened]
-Hello | You're lucky I'm in. / Couldn't manage alone, hm? / You found me. Well done.
+Hello | You're lucky I'm in. / Couldn't manage alone, hm? / Good. You remembered the way.
 Given a job | I wondered when you'd ask. / A fine choice, naturally. / Who else could do it?
 Sent on a quest | I've already won, you know. / Relax. You have me. / Do try to look impressed.
 Attack | Hah! / Hyah! / Ho!
@@ -411,7 +411,7 @@ Thinking | Mmm... [thinking, smiling] / Now, isn't that interesting?
 Agreeing | Mm-hm. [yes, pleased] / I thought you'd agree.
 Leave it to me | Poor thing. Let me. / This is my game.
 Refusing | Aw... no. [sweetly mocking]
-Calling out | Guess who. / Look here, sweetie.
+Calling out | Did you miss me? / Look here, sweetie.
 Pleased | Was there any doubt? / Look at me go.
 Laughing | Ha... oh, dear. Ha ha! [chuckling]
 Thankful | Why, thank you. / I knew you would. / Well, I've earned it.
@@ -419,7 +419,7 @@ Flustered | Oh, h-hush. [flustered] / N-not funny. [embarrassed]
 Annoyed | Bless you for trying. / Are we done?
 Angry | Not one more word! [furious]
 Surprised | Oh! Well, well. / Now that's a surprise.
-Worried | It's fine. Isn't it? [worried] / Hm. That's not ideal.
+Worried | It's fine. Isn't it? / Hm. That's not ideal.
 Sighing | Haah... [an amused, tired sigh]
 Sad | Not so clever now... [sad, quiet]
 Scared | Y-you first! [frightened]
