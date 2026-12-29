@@ -7322,3 +7322,5 @@ Next: the remaining concept art (concept-art.md section 7).
    *Claude's choices:* these four; the envoys' names (Halvard is the picture's; Rosalind, Kaito, Marisol); the quest's title; the speech is E-0683's accepted text for "The snowed-in inn".
 
 3675. **The Embassy's three rooms with flags as real cloth are accepted** (2026-12-29, the designer; E-0691, on point 3672). Verbatim: "looks fine honestly", on the two ways of each room and Claude's offer of another round. *Claude's picks, since no letter was named:* Embassy 4 and 4 below version B (from words only), High Envoy's Office 3 below version A (the bare marks attached as an idea). In the assets repo, `v6/fort/rooms`.
+
+3678. **The quest board's picture keeps the old faction marks, with a note** (2026-12-29, the designer). Asked whether to redraw the Woods' leaf and the Wolfkin's fang on its cards, verbatim: "just put notes on them, its fine." The note stands beside the picture in concept-art.md and in the directory.

@@ -103,7 +103,7 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| Done | Quest board | The week's quests as notices, side quests, the map | `screens/quest-1-selection.jpg` |  | Board.tsx:593 |
+| Done | Quest board | The week's quests as notices, side quests, the map | `screens/quest-1-selection.jpg` | Its cards still show the old Woods and Wolfkin marks; use `factions/marks.png` (pt 3678) | Board.tsx:593 |
 | Done | Early board | Three quests | `screens/quest-3-early-board.jpg` |  |  |
 | Done | A week of complications | Conditions, a faction's wish, conflicts, threats | `screens/quest-4-complications.jpg` |  | Board.tsx:140 |
 | Needs none | A week with no quest | The empty board |  | No more concept art needed (pt 3308) | Map.tsx:154 |
