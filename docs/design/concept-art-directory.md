@@ -189,7 +189,7 @@
 | Done | A thrall's page |  | `merc/unit-page-3-thrall.jpg` |  |  |
 | Done | A captive's page |  | `merc/unit-page-5-captive.jpg` |  | Merc.tsx:455 |
 | Done | Roster | Everybody in one list, by any skill, attribute or workplace; mercs and thralls; the highlighted one large at the right | `roster-guide/01-painted.jpg` and 9 more | Accepted (pt 3314, E-0715); the painting for the look, the playable mock for the rest: https://claude.ai/artifact/6qdnmeSyxj86tiAszExeYQ | Roster.tsx:133 |
-| Done | Captive list | Every captive in one list: attributes, skills, traits, training and price; sold, trained first, made a thrall, won over or let go; requests at the foot | `captives-guide/01-list.jpg` and 9 more | Accepted (pt 3459, E-0723); the playable mock is the look and the guide: https://claude.ai/artifact/CEso4sh45ypq6CHB6VDpFw | Roster.tsx:24, Pens.tsx |
+| Done | Captive list | Every captive in one list: attributes, skills, traits, training and price; sold, trained first, made a thrall, won over or let go; requests at the foot | `captives-guide/01-list.jpg` and 8 more | Accepted (pt 3459, E-0723); the playable mock is the look and the guide: https://claude.ai/artifact/CEso4sh45ypq6CHB6VDpFw | Roster.tsx:24, Pens.tsx |
 | Needs none | Relations | Family, friends, rivals, lovers, what they think of each other |  | Was part of the company history, which the year's papers replace (pt 3462); no screen of its own (pt 3484, Claude's reading) | Relations.tsx:41 |
 | Needs none | Memories | One unit's own story, entry by entry |  | The year's papers replace it (pt 3462) | Chronicle.tsx:27 |
 | Later | Talk | The AI conversation: the face changes, bubbles, Say or Do; the AI off |  | After v6 is released (pt 3050, FT-154) | chat.tsx:43 |
