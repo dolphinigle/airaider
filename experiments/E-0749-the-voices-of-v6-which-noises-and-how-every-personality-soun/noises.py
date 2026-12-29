@@ -27,10 +27,10 @@ N = [
   ('Sent on a quest', 0, 'Put into a squad, or lent to a client', 'Very often: every time', 3, [('Me? Well, obviously.', 'haughty, pleased'), ('W-whatever!', 'flustered'), ("Don't slow me down.", 'cocky, brisk')]),
  ]),
  ('Fights', 'Heard over and over, so the common ones get three clips.', [
-  ('Attack', 0, 'Their own blow', 'Constantly: 3 blows in 10', 3, [('Hah!', 'a short, sharp cry of effort'), ('Yah!', 'a quick, fierce cry of effort'), ('Haaah!', 'a cry of effort with all her strength')]),
-  ('A big blow', 1, 'Their big move, with their picture across the screen', 'Often: every time', 2, [('Take this!', 'a fierce shout at full strength'), ('HAAAH!', 'a long battle cry at full strength')]),
-  ('Hurt', 0, 'A blow lands on them', 'Constantly: half of the blows', 3, [('Ngh!', 'a sharp grunt of pain'), ('Ow!', 'a yelp through her teeth'), ('Tch!', 'an annoyed hiss of pain')]),
-  ('Knocked out', 1, 'They fall', 'Rare: every time', 1, [('Uhh...', 'a weak groan, fading')]),
+  ('Attack', 0, 'Their own blow', 'Constantly: 3 blows in 10', 3, [('Hah!', 'attacking an enemy with her sword, a short, fierce battle shout'), ('Yah!', 'attacking an enemy with her sword, a short, fierce battle shout'), ('Haaah!', 'attacking an enemy with her sword, a short, fierce battle shout')]),
+  ('A big blow', 1, 'Their big move, with their picture across the screen', 'Often: every time', 2, [('Take this!', 'attacking an enemy with all her strength, a long, fierce battle cry'), ('HAAAH!', 'attacking an enemy with all her strength, a long, fierce battle cry')]),
+  ('Hurt', 0, 'A blow lands on them', 'Constantly: half of the blows', 3, [('Ngh!', "hit by an enemy's sword in a battle, a short, sharp grunt of pain"), ('Agh!', "hit by an enemy's sword in a battle, a short, sharp grunt of pain"), ('Tch!', "hit by an enemy's sword in a battle, a short, sharp grunt of pain")]),
+  ('Knocked out', 1, 'They fall: a short last line in words, as in Fire Emblem Awakening', 'Rare: every time', 2, [("This isn't... over...", 'a fighter struck down in battle, weak, forcing out her last words as she falls'), ('Not... like this...', 'a fighter struck down in battle, weak, forcing out her last words as she falls')]),
  ]),
 ]
 C = [r for g in N for r in g[2] if r[1] < 2]; CLIPS = sum(r[4] for r in C); KINDS = len(C)

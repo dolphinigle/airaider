@@ -19,8 +19,19 @@ if C:
         return base64.b64encode(subprocess.run(['ffmpeg', '-loglevel', 'error', '-f', 's16le', '-ar', str(r), '-ac', '1', '-i', '-', '-b:a', '80k', '-f', 'mp3', '-'], input=pcm, capture_output=True, check=True).stdout).decode()
     (O/'full.json').write_text(json.dumps({k: mp3(k) for k in C}))
     key = lambda n, i: f"{n.lower().replace(' ', '-')}-{i+1}"; secs = lambda k: round(len(C[k][0])/C[k][2], 1) if k in C and C[k][1] > 300 else 0
-    new.append(dict(id='full', name='Hear the tsundere', lead='Her whole set with these noises, first takes, nothing picked.', cols=[], n=4, rows=[dict(name=g[0], c=[dict(id=key(r[0], i), label=r[0], text=x[0], dir=x[1], s=secs(key(r[0], i))) for r in g[2] for i, x in enumerate(r[5])]) for g in noises.N]))
-    print({k: secs(k) for k in C if not .25 < secs(k) < 2.5})
+    new.append(dict(id='full', name='Hear the tsundere', lead='Her noises outside of fights, first takes, nothing picked. The fight noises have their own tab.', cols=[], n=4, rows=[dict(name=g[0], c=[dict(id=key(r[0], i), label=r[0], text=x[0], dir=x[1], s=secs(key(r[0], i))) for r in g[2] for i, x in enumerate(r[5])]) for g in noises.N[:2]]))
+    import attack
+    was = {'attack-1': 'a short, sharp cry of effort', 'attack-2': 'a quick, fierce cry of effort', 'attack-3': 'a cry of effort with all her strength', 'a-big-blow-1': 'a fierce shout at full strength', 'a-big-blow-2': 'a long battle cry at full strength', 'hurt-1': 'a sharp grunt of pain', 'hurt-3': 'an annoyed hiss of pain'}
+    if all((attack.O/f'{k}.wav').exists() for k in attack.J):
+        for k in attack.J: a, r = check.pcm(attack.O/f'{k}.wav'); C[f'f{k}'] = (*check.trim(a, r), r)
+        top = max(m for _, m, _ in C.values()); W = {}
+        for k, (t, d) in attack.J.items(): W.setdefault(t, []).append(dict(id=f'f{k}', text=t, dir=d, s=secs(f'f{k}')))
+        kind = lambda t: 'Knocked out: a last line in words' if '...' in t else 'A big blow' if t in ('Take this!', 'HAAAH!') else 'Hurt' if t in ('Ngh!', 'Agh!', 'Gah!', 'Tch!') else 'Attack'
+        R = collections.OrderedDict((n, []) for n in ('Attack', 'A big blow', 'Hurt', 'Knocked out: a last line in words'))
+        for t, L in W.items():
+            o = attack.OLD.get(t); R[kind(t)] += [dict(x, label=n) for x, n in zip(L, ('New, 1', 'New, 2'))]+[dict(id=o, label='Before', text=t, dir=was[o], s=secs(o)) if o else dict(id='', label='Before', text=t, dir='A new noise.', s=0)]
+        new.append(dict(id='fight', name='Fight noises again', lead='Now the direction says what is happening: she attacks, she is hit, she falls. Two ways of saying it, beside the clip from before.', cols=[], n=3, rows=[dict(name=n, c=c) for n, c in R.items()]))
+        (O/'fight.json').write_text(json.dumps({x['id']: mp3(x['id']) for c in R.values() for x in c if x['id']}))
 h = old[:m.start(1)]+json.dumps(new+D, ensure_ascii=False).replace('</', '<\\/')+old[m.end(1):]
 h = h.replace('<title>Voices by direction</title>', '<title>The voices of v6</title>').replace('<h1>Voices by direction</h1><p>Under each button is the exact direction the clip was given. First takes, nothing picked.</p>', '<h1>The voices of v6</h1><p>What they say and when, how each of them sounds, and the test clips so far.</p>')
 h = h.replace('</style>', '''table{border-collapse:collapse;width:100%}th{text-align:left;font-weight:500;color:var(--dim);font-size:15px}td,th{padding:9px 16px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}td>b{font-size:18px}td small{display:block;color:var(--dim);font-size:15px}.new{font-weight:700;font-size:14px;color:var(--hot);margin-left:7px}td q{display:block;font-weight:700;quotes:none}td q small{font-weight:400;display:inline;margin-left:6px}
