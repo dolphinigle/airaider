@@ -28,6 +28,10 @@ The designer (D-1103 point 3723): the epithets become an Achievement page, 1 cre
 - The epithets' working names serve as the achievements' names; the name a unit really gets differs from game to game. Twenty years is called "Twenty Years".
 - *In the mock only:* who earned what, and when.
 
+**The designer (points 3728, 3729):** "looks good", with the point on each card in place of a sentence, and the whole tab hidden until the first achievement is earned. Both are in the mock.
+
+**The painting:** `prompts/page-1.txt`, `draw.sh page-1 1672x941 raw/ref/plan.png raw/ref/goals.png` (the mock's Quests page as the plan, the accepted Goals menu for the look; Codex, $0).
+
 ## Next
 
-The designer's word on both pages; then the Achievement page is painted (one picture), and the rules go into the implementor's notes.
+The designer's word on the painting and on the rules page; then the rules go into the implementor's notes.
