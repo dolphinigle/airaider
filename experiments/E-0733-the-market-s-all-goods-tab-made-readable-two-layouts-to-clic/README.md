@@ -35,6 +35,8 @@ Nothing cut or over the edge in either, from tier I to all six tiers and in wint
 
 **The fort's goods bar** (`mock/fort.html`, `node mock/fort.cjs 3 4 3:6 4:6`; the fort behind it is the accepted picture, its painted bar blurred away): a row a building with its stock and the week's change; a closed building still shows its goods that are out (red, crossed circle) or short (yellow triangle); a press opens it in its place, a hover says the name and the numbers. *Claude's:* in the late game (31 at once) those goods shrink to pictures with their mark, and a press opens the building's goods beside the bar, so it never scrolls. Measured: nothing cut, 868 of 1,080 px used in week 14, 1,012 late. Haiku read every number and mark right on both.
 
+**Round 4 (point 3708).** Late game: the goods in trouble stand on the bar without a box, only their mark; all goods on the bar are the finished icons with the thin paper rim (E-0670 `ID-r.webp`), as dark ones sank into it. The tier buttons carry the same marks as the goods with their number (crossed circle, triangle). The tiers' switches are back in the top row, so the cards under "Running short" have the whole width. The bar's near-black ground is the demo's only: in the game it is the accepted see-through shade over the fort. Measured again: nothing cut on ten views.
+
 ## Verdict
 
 Waits for the designer.
