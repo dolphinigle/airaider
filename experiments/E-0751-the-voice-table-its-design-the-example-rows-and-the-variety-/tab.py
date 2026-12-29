@@ -12,11 +12,11 @@ CHECKS = [('Voices', 'Two alike in one group', 'Never the same age and the same 
  ('Voices', 'Two that sound alike', 'Pitch, speed and brightness are measured; the closest pairs are listened to and made again if needed', 'Code, then ears'),
  ('Inside a set', 'Words said twice', 'Never. At most 5 clips open with the same word', 'Code'),
  ('Between sets', 'Their own lines: Hello, Given a job, Sent on a quest, Knocked out', 'The same line in at most 4 of the 383 sets, never twice in one group, never both him and her', 'Code'),
- ('Between sets', 'Everyday words: "Listen.", "Fine."', 'In at most 1 in 10 sets. Free: bare sounds ("Hmm...", "Oh!", "What?!") and the grunts of a fight', 'Code'),
- ('Between sets', 'Two sets alike', 'At most 6 lines the same', 'Code'),
+ ('Between sets', 'Everyday words: "Listen.", "Thank you."', 'In at most 1 in 4 sets. Free: bare sounds ("Hmm...", "Oh!", "What?!") and the grunts of a fight', 'Code'),
+ ('Between sets', 'Two sets alike', 'At most 12 lines the same', 'Code'),
  ('Between sets', 'The same idea in other words', 'One kind of noise read across all sets at once, such as all 1,149 Hellos', 'A reader'),
  ('Personality', 'Guess who', 'A reader gets a set without its name and picks who it is from the group. Picked wrong: the set is written again', 'A reader'),
- ('Sense', 'Does it fit', 'Each dialogue clip is put in front of three real lines of its kind, and must fit all three', 'A reader')]
+ ('Sense', 'Fits any text', 'Each clip is put in front of three very different lines of its kind, and must fit all three. No object, no reason, nobody named', 'A reader')]
 def body():
     h = '<h2>How it is filled</h2>'+table('d s', ['Step', 'What is written', 'What you see'], STEPS)
     h += '<h2>1. The voices</h2><p class="lead">Six examples, new ones.</p>'+table('d', ['Who', 'Him', 'Her'], [[f'<b>{e(name(p))}</b>', e(T[p, 'man']['Voice']), e(T[p, 'woman']['Voice'])] for p in P])

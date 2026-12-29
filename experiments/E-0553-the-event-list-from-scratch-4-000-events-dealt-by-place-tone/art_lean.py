@@ -106,11 +106,11 @@ def who_is(t, names):  # "{A}, the merc Mateo" -> "the merc Mateo"; "{A}, the me
     if not m: return t
     n = names.get(m[1], ''); rest = t.replace(m[0], '').strip(' ,'); return rest if n in rest and rest else f'{n}, {rest}'.strip(' ,')
 TIED = ['no collar or chain at all', 'a rough cord round one wrist, and no collar', 'a rawhide cord collar', 'a thin hammered iron ring around the neck', 'a broad flat iron collar', 'a plain iron collar', 'iron cuffs on both wrists', 'an iron collar and iron cuffs']  # they vary, some none, some light, few heavy (D-1103 points 1704, 1893; unit-art.md "Restraints")
-def thralls(r, e):  # who is a thrall: poor, worn clothes on every one, the restraint dealt by the picture's id (2026-12-30: two of two pilot pictures showed well-dressed free people)
+def thralls(r, e):  # who is a thrall, the restraint dealt by the picture's id; their clothes are free (the designer, 2026-12-30: point 3866)
     T = [p[0].split(',')[0] for p in r['people'] if re.search(r'\bthrall\b', p[0]) or any(n and n in p[0] and re.search(r'\{%s\} is a thrall\b|\{%s\} is an? [^;.]*\bthrall\b' % (u, u), e['why']) for u, n in r['names'].items())]; h = int(hashlib.md5(r['id'].encode()).hexdigest(), 16)
-    room = ' The others behind them are thralls too, dressed as poorly.' if T and re.search("thralls'|where the thralls", r['place']) and r.get('behind') != 'nobody' else ''
+    room = ' The others behind them are thralls too.' if T and re.search("thralls'|where the thralls", r['place']) and r.get('behind') != 'nobody' else ''
     said = re.search(r'collar|shackle|manacle|chain|cuff|stock|pillory|gagged', ' '.join([e['text'], e['why']] + [p[0] for p in r['people']]))  # the story says it itself
-    return ' '.join(f"{t} is a thrall, in poor, worn, patched work clothes" + ('.' if said else f", with {TIED[(h + 3 * k) % len(TIED)]}.") for k, t in enumerate(T)) + room + ' ' if T else ''
+    return ' '.join(f"{t} is a thrall, dressed as in the life before or for the work of today" + ('.' if said else f", with {TIED[(h + 3 * k) % len(TIED)]}.") for k, t in enumerate(T)) + room + ' ' if T else ''
 def prompts(name, pre, ids, path='prompts/{pre}-{id}.txt'):
     S = {e['id']: e for e in json.load(open(D + name + '-in.json'))}
     import buildings; [e.update(title=buildings.show(e['title']), text=buildings.show(e['text'])) for e in S.values()]  # {arena} -> Arena
