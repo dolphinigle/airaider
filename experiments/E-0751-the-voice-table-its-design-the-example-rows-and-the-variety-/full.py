@@ -7,7 +7,7 @@ vid = lambda w: demo.sl(w[0], 'm' if w[1] == 'man' else 'w'); say = lambda w: VO
 J = {f"full-{vid(w)}_{k.lower().replace(' ', '-')}-{i+1}": (w, t, d or ACT.get(k, '')) for w in W for k in V.KINDS for i, (t, d) in enumerate(S[w][k])}
 def tabs(noises, now, D2):
     # now: which clip plays; D2: its direction
-    for w in W: yield f'full-{vid(w)}', dict(id=f'full-{vid(w)}', name=w[0].replace('thrall: ', '').capitalize()+(', him' if w[1] == 'man' else ', her'), lead=f"{'A thrall' if 'thrall' in w[0] else 'A merc'}, the whole set of 50. In a dialogue the clip plays while other words stand on the screen, so it fits any text. Every clip is told what it is. The voice: \"{say(w)}\" First takes, nothing picked.", cols=[], n=4, rows=[dict(name=g[0], c=[dict(id=now(k), label=r[0], text=J[k][1], dir=D2(k), s=0) for r in g[2] for i in range(r[4]) for k in [f"full-{vid(w)}_{r[0].lower().replace(' ', '-')}-{i+1}"]]) for g in noises.N])
+    for w in W: yield f'full-{vid(w)}', dict(id=f'full-{vid(w)}', name=w[0].replace('thrall: ', '').capitalize()+(', him' if w[1] == 'man' else ', her'), lead=f"{'A thrall' if 'thrall' in w[0] else 'A merc'}, the whole set of 50. In a dialogue the clip plays while other words stand on the screen, so it fits any text. The voice: \"{say(w)}\" First takes, nothing picked.", cols=[], n=4, rows=[dict(name=g[0], c=[dict(id=now(k), label=r[0], text=J[k][1], dir=D2(k), s=0) for r in g[2] for i in range(r[4]) for k in [f"full-{vid(w)}_{r[0].lower().replace(' ', '-')}-{i+1}"]]) for g in noises.N])
 if __name__ == '__main__':
     import gem, gbatch, concurrent.futures as cf; c = sys.argv[1:]
     print(len(J), 'clips', [(vid(w), sum(x[0] == w for x in J.values()), D.get(vid(w))) for w in W])

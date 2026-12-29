@@ -56,6 +56,8 @@ Google's library of 2,150 ready voices (`library.py`) shows the words Google use
 
 **Never bare** (point 3868): `oneword.py` records the bare lines of the four sets again with the word of their kind; 108 clips, and the two long ones asked for again (the tease's laugh, the survivor's sigh); the four tabs play the new ones ("ok redo all four with this").
 
+**Bare is better** (point 3870): heard both ways, the designer takes the first recording: "ok fine u win, previuos one is better". `oneword.USE = False`: the four tabs play the clips of `full.py` again. The told clips stay in `raw/demo/clips` (`*-word.wav`).
+
 ## Next
 
 The designer looks over the voices -> copied into archetypes.md (`python3 voices.py write`); hear a few; then the texts.
