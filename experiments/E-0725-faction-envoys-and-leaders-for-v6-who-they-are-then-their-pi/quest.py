@@ -12,7 +12,7 @@ def text():
 def plate():
     """the drawn plate only where something was taken out; every other pixel is the accepted screen's"""
     a=Image.open(RAW+'/in/quest-screen.png').convert('RGB'); b=Image.open(RAW+'/pics/quest-plate2.png').convert('RGB'); m=Image.new('L',a.size,0); d=ImageDraw.Draw(m)
-    for q in ((420,-20,1165,64),(-20,-20,185,170),(630,130,1300,370),(845,325,1330,831),(1290,86,1700,831)): d.rectangle(q,fill=255)
+    for q in ((420,-20,1165,64),(-20,-20,185,170),(630,130,1300,370),(845,325,1330,831),(1290,86,1700,831),(1296,74,1346,95)): d.rectangle(q,fill=255)
     m=m.filter(ImageFilter.GaussianBlur(3)); Image.composite(b,a,m).save(OUT+'/quest-plate.webp',quality=92)
 def text(k):
     r=next(x for x in map(json.loads,open(glob.glob(ME+'/../E-0683-*/quest-texts.jsonl')[0])) if x['id']==PLACE); return min(r[k],key=len).replace(' / ','<br>')   # the accepted texts of this place

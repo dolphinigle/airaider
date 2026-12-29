@@ -7344,6 +7344,8 @@ Next: the remaining concept art (concept-art.md section 7).
 
 3686. **The sprite pass also checks that a unit does not jump between the two pictures of a pair** (2026-12-29, the designer; FT-171). Verbatim: "btw add todo when haiku later does the sprite pass to do particles etc, it should also check if the work sprites are misaligned and should be offsetted so the unit doesnt teleport"; "(same for attack / windup)". A to-do for the one vision read of the sprite sheets.
 
+3694. **Whoever needs the bulge goes on the list for another session, the rest are folder 1's** (2026-12-29, the designer; E-0710). Verbatim: "can you indicate which ones need bulges?"; "the ones that doesnt need bulge you should do". By the table's own `bulge: large`: 167 of the 535 heavy men, all on the list; folder 1 redraws the other 368. Counted on the way: 632 of 3,114 men (20%) have it, on the target of D-0838 (a third of the Muscular, Beefy, Burly and Chubby men, a few Hunks). Magenta stays the only sprite background: the designer asked for a choice of cyan or magenta and took it back ("ignore this rule").
+
 3684. **The five demo buildings' background woodcuts are accepted; all the others follow** (2026-12-29, the designer; FT-141, E-0692). Verbatim: "looks fine. go ahead and do everything." Farm, Tavern, Prison, Museum and War Room, at the strengths of woodcuts.md. *Claude's reading:* the plan as told, the table of the other 45 first, shown before it is drawn.
 
 3688. **The table of the buildings' background woodcuts is accepted; the 90 are drawn** (2026-12-29, the designer; FT-141, E-0692). Verbatim: "its fine. go ahead", on the table of the other 45 buildings (page "Building woodcuts", first tab).
