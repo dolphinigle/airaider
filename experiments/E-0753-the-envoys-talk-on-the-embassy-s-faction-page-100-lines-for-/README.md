@@ -26,6 +26,8 @@ Point 3865: about 100 lines for each faction and step, one picked at random when
 - **Trial** (`raw/pilot`, 270 lines: Hostile, 20, 1,000; 10 each): the nine voices are plainly different, and the step is heard. **Fault: the writers did not see each other,** and at 1,000 most envoys had the same ideas ("my mother asks if you eat well", "a chair at the ruler's table", "you tell my family if I die"). Mended: each writer also sees what the others have at that step, and the factions start at different steps, so no two write the same one at the same time.
 - **The full set:** in work (`raw/lines`, `raw/write.log`; `python3 embassy.py write` goes on after a stop).
 
+- **The page:** https://claude.ai/artifact/4xwUhSMf944jHETDXucHo7 (slug `201ae574-46f8-49bf-9373-49002e46792a`; `page.html`, `page.py` build `raw/page`): the names of the steps, and every line in front of the faction's home. To bring it up to date: run `page.py`, send `lines.json` and `index.html`.
+
 ## Next
 
 A reader without context over a part of it, the repeated ideas counted across factions; samples to the designer; then `lines.json` for the game.
