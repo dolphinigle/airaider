@@ -1,0 +1,213 @@
+{
+ "ids": [
+  "e4722-3",
+  "e4723-3",
+  "e4724-3",
+  "e4725-4",
+  "e4726-3",
+  "e4727-4",
+  "e4728-4",
+  "e4729-3",
+  "e4730-3",
+  "e4731-4",
+  "e4732-4",
+  "e4733-3",
+  "e4734-4",
+  "e4735-4",
+  "e4736-3",
+  "e4737-3",
+  "e4738-3",
+  "e4739-3",
+  "e4740-4",
+  "e4741-3",
+  "e4742-4",
+  "e4743-3",
+  "e4744-3",
+  "e4745-3",
+  "e4746-4",
+  "e4747-4",
+  "e4748-3",
+  "e4749-4",
+  "e4750-4",
+  "e4751-4",
+  "e4752-3",
+  "e4753-4",
+  "e4754-3",
+  "e4755-4",
+  "e4756-3",
+  "e4757-3",
+  "e4758-4",
+  "e4759-3",
+  "e4760-4",
+  "e4761-4",
+  "e4762-4",
+  "e4763-3",
+  "e4764-4",
+  "e4765-3",
+  "e4766-4",
+  "e4767-3",
+  "e4768-3",
+  "e4769-3",
+  "e4770-4",
+  "e4771-3",
+  "e4772-3",
+  "e4773-3",
+  "e4774-3",
+  "e4775-4",
+  "e4776-3",
+  "e4777-4",
+  "e4778-3",
+  "e4779-3",
+  "e4780-4",
+  "e4781-4",
+  "e4782-3",
+  "e4783-4",
+  "e4784-3",
+  "e4785-3",
+  "e4786-3",
+  "e4787-4",
+  "e4788-3",
+  "e4789-4",
+  "e4790-3",
+  "e4791-3",
+  "e4792-4",
+  "e4793-3",
+  "e4794-4",
+  "e4795-3",
+  "e4796-4",
+  "e4797-3",
+  "e4799-4",
+  "e4800-4",
+  "e4801-3",
+  "e4802-3",
+  "e4803-3",
+  "e4804-3",
+  "e4805-3",
+  "e4806-3",
+  "e4807-4",
+  "e4808-3",
+  "e4809-3",
+  "e4810-3",
+  "e4811-3",
+  "e4812-4",
+  "e4813-4",
+  "e4814-3",
+  "e4815-4",
+  "e4816-3",
+  "e4817-3",
+  "e4818-3",
+  "e4819-3",
+  "e4820-3",
+  "e4821-3",
+  "e4822-4"
+ ],
+ "faults": [
+  {
+   "id": "e4742-4",
+   "fault": "The cast puts a woman in the lead and the story does not say otherwise, but the only person in front is a man.",
+   "set": {
+    "people": [
+     [
+      "the lone thrall",
+      "southerner",
+      "woman",
+      "toned",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4753-4",
+   "fault": "The cast puts a woman in the lead, but both people in front are men; the story only makes the boatman a man, so the merc should be a woman.",
+   "set": {
+    "people": [
+     [
+      "a merc on the rope",
+      "westerner",
+      "woman",
+      "toned",
+      ""
+     ],
+     [
+      "the boatman",
+      "easterner",
+      "man",
+      "bara",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4779-3",
+   "fault": "The story turns on the mermen offering treasure for the helmets, but no merman is in the plan.",
+   "set": {
+    "people": [
+     [
+      "a merman offering sunken rings and bracelets",
+      "merman",
+      "man",
+      "lean",
+      "long fish tail, bare chest"
+     ],
+     [
+      "a merc holding out a shiny helmet",
+      "wolfkin",
+      "man",
+      "hunk",
+      "husky"
+     ],
+     [
+      "a merc holding out a shiny helmet",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e4796-4",
+   "fault": "The thralls have dropped the roof, but the place is a pavilion that still has its roof on.",
+   "set": {
+    "place": "an enchanted garden with a carved oak roof lying dropped on the grass"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4821-3",
+   "fault": "Three smiths strike in turn around one anvil, but only two are in front.",
+   "set": {
+    "people": [
+     [
+      "a smith",
+      "orc",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "a smith",
+      "dragonkin",
+      "woman",
+      "toned",
+      "short orange hair, black dragon horns and a thick black dragon tail, scaled, orange sparks and flame at the tip"
+     ],
+     [
+      "a smith",
+      "catfolk",
+      "man",
+      "bara",
+      "golden tiger"
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

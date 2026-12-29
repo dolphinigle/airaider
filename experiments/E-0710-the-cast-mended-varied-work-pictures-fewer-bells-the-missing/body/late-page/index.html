@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Heavy men, bulge redraw: first 20</title>
+<meta name="claude:search" content="A before and after gallery of twenty game character splash pictures: each row sets the finished picture beside its redraw. Click a picture to see it full size in a dialog.">
+<style>
+:root{color-scheme:dark;--bg:#1b1714;--panel:#26201b;--ink:#f1e9df;--dim:#b8a999;--acc:#e0a33a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header,main{max-width:1500px;margin:auto;padding:16px}
+h1{font-size:34px;line-height:1.1;margin:8px 0}
+header p{color:var(--dim);max-width:75ch;margin:6px 0}
+.row{background:var(--panel);border-radius:10px;padding:12px;margin:0 0 18px}
+.row h2{font-size:18px;margin:0 0 8px}
+.row h2 span{color:var(--dim);font-weight:400;font-size:14px}
+.tag{display:inline-block;background:var(--acc);color:#1b1714;border-radius:4px;padding:1px 7px;font-size:13px;margin-left:6px}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+figure{margin:0}
+figcaption{color:var(--dim);font-size:14px;margin-bottom:4px}
+img{width:100%;display:block;border-radius:6px;cursor:zoom-in}
+.wait{aspect-ratio:1;display:grid;place-items:center;background:#000;color:var(--dim);border-radius:6px}
+dialog{padding:0;border:0;background:#000;max-width:98vw;max-height:98vh}
+dialog img{max-width:98vw;max-height:98vh;width:auto;cursor:zoom-out}
+dialog::backdrop{background:#000c}
+</style>
+</head>
+<body>
+<header>
+<h1>Heavy men with the bulge: the first 20 redraws</h1>
+<p>Old picture on the left, new on the right. The new prompt is the old one with the new body words, plus the bulge line right after the trousers. Nothing old is replaced until you accept.</p>
+<p><span class="tag">holds something at the waist</span> marks the 3 men whose pose was left as it was, to see whether it hides the front. <span class="tag">line missing before</span> marks men whose old picture was drawn without the bulge line.</p>
+</header>
+<main id="list"><p>Loading…</p></main>
+<dialog id="big"><img id="bigimg" alt=""></dialog>
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const big=document.getElementById('big'),bi=document.getElementById('bigimg');
+fetch('rows.json').then(r=>r.json()).then(rows=>{
+  document.getElementById('list').innerHTML=rows.map(r=>`<section class="row">
+<h2>${r.n}. ${esc(r.name)} <span>${esc(r.id)} · ${esc(r.body)}</span>${r.held?'<span class="tag">holds something at the waist</span>':''}${r.had?'':'<span class="tag">line missing before</span>'}</h2>
+<div class="pair"><figure><figcaption>Old</figcaption><img loading="lazy" src="img/old-${esc(r.k)}.webp" alt="old"></figure>
+<figure><figcaption>New</figcaption>${r.new?`<img loading="lazy" src="img/new-${esc(r.k)}.webp" alt="new">`:'<div class="wait">still drawing</div>'}</figure></div></section>`).join('');
+});
+document.addEventListener('click',e=>{
+  if(e.target.matches('main img')){bi.src=e.target.src;big.showModal()}
+  else if(e.target.closest('dialog'))big.close();
+});
+}
+</script>
+</body>
+</html>

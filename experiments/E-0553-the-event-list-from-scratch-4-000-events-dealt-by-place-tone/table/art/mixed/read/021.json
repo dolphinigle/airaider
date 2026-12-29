@@ -1,0 +1,185 @@
+{
+ "ids": [
+  "e2110-3",
+  "e2111-3",
+  "e2112-4",
+  "e2113-3",
+  "e2114-3",
+  "e2115-3",
+  "e2116-4",
+  "e2117-4",
+  "e2118-3",
+  "e2119-4",
+  "e2120-3",
+  "e2121-3",
+  "e2122-3",
+  "e2123-4",
+  "e2124-3",
+  "e2125-4",
+  "e2126-4",
+  "e2127-4",
+  "e2128-3",
+  "e2129-4",
+  "e2130-3",
+  "e2131-4",
+  "e2132-4",
+  "e2133-3",
+  "e2134-4",
+  "e2135-4",
+  "e2137-3",
+  "e2138-3",
+  "e2139-3",
+  "e2140-3",
+  "e2141-3",
+  "e2142-3",
+  "e2143-3",
+  "e2144-3",
+  "e2145-3",
+  "e2146-3",
+  "e2147-4",
+  "e2148-3",
+  "e2149-4",
+  "e2150-3",
+  "e2151-3",
+  "e2152-4",
+  "e2153-4",
+  "e2154-4",
+  "e2155-4",
+  "e2156-4",
+  "e2157-3",
+  "e2158-4",
+  "e2159-4",
+  "e2160-4",
+  "e2161-4",
+  "e2162-3",
+  "e2163-4",
+  "e2164-4",
+  "e2165-3",
+  "e2166-3",
+  "e2167-3",
+  "e2168-3",
+  "e2169-3",
+  "e2170-4",
+  "e2171-4",
+  "e2172-3",
+  "e2173-4",
+  "e2174-4",
+  "e2175-3",
+  "e2176-3",
+  "e2177-4",
+  "e2178-4",
+  "e2179-3",
+  "e2180-4",
+  "e2181-3",
+  "e2182-3",
+  "e2183-4",
+  "e2184-4",
+  "e2185-4",
+  "e2186-3",
+  "e2187-4",
+  "e2188-4",
+  "e2189-3",
+  "e2190-4",
+  "e2191-4",
+  "e2192-4",
+  "e2193-3",
+  "e2194-4",
+  "e2195-4",
+  "e2196-3",
+  "e2197-3",
+  "e2198-4",
+  "e2199-3",
+  "e2200-3",
+  "e2201-3",
+  "e2202-3",
+  "e2203-4",
+  "e2204-3",
+  "e2205-4",
+  "e2206-3",
+  "e2207-4",
+  "e2208-3",
+  "e2209-3",
+  "e2210-3"
+ ],
+ "faults": [
+  {
+   "id": "e2144-3",
+   "fault": "The story is set in our Supply Room, but the place is an arsenal full of weapon racks.",
+   "set": {
+    "place": "our supply room, shelves of crates, sacks and barrels around a big map table"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2148-3",
+   "fault": "The fruit seller, who takes the bet and loses it, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Joaquim, the southerner merc",
+      "southerner",
+      "man",
+      "bara",
+      ""
+     ],
+     [
+      "Elowen, the former merchant",
+      "elf",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the losing fruit seller",
+      "easterner",
+      "man",
+      "chubby",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2160-4",
+   "fault": "The greenskins who hold the farmer and take the jerky are nowhere in the plan; the camp shows only southerners and westerners.",
+   "set": {
+    "people": [
+     [
+      "the bargaining merc",
+      "elf",
+      "woman",
+      "toned",
+      ""
+     ],
+     [
+      "the tied-up farmer",
+      "dragonkin",
+      "man",
+      "chubby",
+      "brown dragon, tail with plates along the top"
+     ],
+     [
+      "the greenskin chief taking the jerky",
+      "orc",
+      "man",
+      "musclegut",
+      ""
+     ]
+    ],
+    "others": [
+     "orc"
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e2196-3",
+   "fault": "The contest is at our own Archery Range, but the place is a tournament arena with stands.",
+   "set": {
+    "place": "our fort's archery range, straw targets at the far end and a low rail for onlookers"
+   },
+   "serious": 3
+  }
+ ]
+}

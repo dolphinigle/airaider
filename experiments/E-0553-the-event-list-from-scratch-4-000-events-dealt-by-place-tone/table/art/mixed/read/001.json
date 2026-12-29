@@ -1,0 +1,208 @@
+{
+ "ids": [
+  "e0103-4",
+  "e0104-3",
+  "e0105-3",
+  "e0106-3",
+  "e0107-4",
+  "e0108-3",
+  "e0109-4",
+  "e0110-3",
+  "e0111-4",
+  "e0112-3",
+  "e0113-4",
+  "e0114-3",
+  "e0115-4",
+  "e0116-4",
+  "e0117-4",
+  "e0118-3",
+  "e0119-4",
+  "e0120-3",
+  "e0121-4",
+  "e0122-4",
+  "e0123-3",
+  "e0124-4",
+  "e0125-4",
+  "e0126-3",
+  "e0127-3",
+  "e0128-4",
+  "e0129-3",
+  "e0130-3",
+  "e0131-4",
+  "e0132-3",
+  "e0133-3",
+  "e0134-4",
+  "e0135-3",
+  "e0136-4",
+  "e0137-3",
+  "e0138-3",
+  "e0139-3",
+  "e0140-3",
+  "e0141-3",
+  "e0142-4",
+  "e0143-4",
+  "e0144-4",
+  "e0145-3",
+  "e0146-3",
+  "e0147-3",
+  "e0148-3",
+  "e0149-4",
+  "e0150-3",
+  "e0151-4",
+  "e0152-4",
+  "e0153-3",
+  "e0154-4",
+  "e0155-4",
+  "e0156-4",
+  "e0157-4",
+  "e0158-4",
+  "e0159-4",
+  "e0160-4",
+  "e0161-3",
+  "e0162-3",
+  "e0163-3",
+  "e0164-4",
+  "e0165-3",
+  "e0166-3",
+  "e0167-4",
+  "e0168-3",
+  "e0169-3",
+  "e0170-3",
+  "e0171-4",
+  "e0172-4",
+  "e0173-4",
+  "e0174-3",
+  "e0175-4",
+  "e0176-4",
+  "e0177-3",
+  "e0178-3",
+  "e0179-3",
+  "e0180-3",
+  "e0181-4",
+  "e0182-4",
+  "e0183-3",
+  "e0184-4",
+  "e0185-3",
+  "e0186-3",
+  "e0187-4",
+  "e0188-3",
+  "e0189-4",
+  "e0190-4",
+  "e0191-4",
+  "e0192-4",
+  "e0193-4",
+  "e0194-3",
+  "e0195-3",
+  "e0196-3",
+  "e0197-4",
+  "e0198-3",
+  "e0199-3",
+  "e0200-3",
+  "e0201-4",
+  "e0202-4"
+ ],
+ "faults": [
+  {
+   "id": "e0105-3",
+   "fault": "The story's building is the Envoy's Office, but place and view still use the old name Embassy.",
+   "set": {
+    "place": "the walled yard of our new Envoy's Office",
+    "view": "from an upstairs window of the Envoy's Office"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e0132-3",
+   "fault": "The story happens in our Supply Room, with its open window and bandage shelf, but the place is an arsenal corridor.",
+   "set": {
+    "place": "a supply room with bandages on a shelf and one tall open window"
+   },
+   "serious": 4
+  },
+  {
+   "id": "e0134-4",
+   "fault": "The story is set in our Quarry, but the plan shows an underground coal chamber.",
+   "set": {
+    "place": "an open quarry with a black coal face and cart rails",
+    "hour": "late afternoon, low sun"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0146-3",
+   "fault": "The story is set at our Archery Range, but the place is a tournament field with stands.",
+   "set": {
+    "place": "our fort's archery range with a row of straw targets"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0147-3",
+   "fault": "The poisoner servant who flees over the roofs is missing, so the chase has nobody to chase.",
+   "set": {
+    "people": [
+     [
+      "Onyx, the silent chaser",
+      "catfolk",
+      "man",
+      "hunk",
+      "black tiger"
+     ],
+     [
+      "the fleeing servant, the poisoner",
+      "westerner",
+      "man",
+      "lean",
+      ""
+     ],
+     [
+      "Skadi, the merc who smelled it",
+      "wolfkin",
+      "woman",
+      "slender",
+      "white wolf, long white hair"
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e0166-3",
+   "fault": "The story is set at our Quarry with its hoist, but the place is a mine entrance.",
+   "set": {
+    "place": "an open stone quarry on a hillside, beside a big ore hoist"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0177-3",
+   "fault": "The enemy leader who slips away is missing, and with only two mercs on stage they seem to fight each other.",
+   "set": {
+    "people": [
+     [
+      "a merc in mid-swing",
+      "wolfkin",
+      "man",
+      "bara",
+      "red wolf"
+     ],
+     [
+      "a merc parrying",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the enemy leader slipping off the stage into the audience",
+      "northerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

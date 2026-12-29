@@ -1,0 +1,261 @@
+{
+ "ids": [
+  "e4119-3",
+  "e4120-4",
+  "e4121-4",
+  "e4122-4",
+  "e4123-3",
+  "e4124-3",
+  "e4125-3",
+  "e4126-4",
+  "e4127-4",
+  "e4128-4",
+  "e4129-4",
+  "e4130-3",
+  "e4131-4",
+  "e4132-4",
+  "e4133-4",
+  "e4134-3",
+  "e4135-3",
+  "e4136-3",
+  "e4137-4",
+  "e4138-4",
+  "e4139-3",
+  "e4140-3",
+  "e4141-3",
+  "e4142-3",
+  "e4143-4",
+  "e4144-4",
+  "e4145-3",
+  "e4146-3",
+  "e4147-3",
+  "e4148-3",
+  "e4149-3",
+  "e4150-4",
+  "e4151-3",
+  "e4152-3",
+  "e4153-3",
+  "e4154-4",
+  "e4155-4",
+  "e4156-4",
+  "e4157-4",
+  "e4158-3",
+  "e4159-3",
+  "e4160-4",
+  "e4161-3",
+  "e4162-4",
+  "e4163-3",
+  "e4164-4",
+  "e4165-3",
+  "e4166-3",
+  "e4167-4",
+  "e4168-4",
+  "e4169-4",
+  "e4170-3",
+  "e4171-3",
+  "e4172-3",
+  "e4173-4",
+  "e4174-3",
+  "e4175-3",
+  "e4176-4",
+  "e4177-3",
+  "e4178-3",
+  "e4179-4",
+  "e4180-3",
+  "e4181-4",
+  "e4182-3",
+  "e4183-3",
+  "e4184-3",
+  "e4185-4",
+  "e4186-3",
+  "e4187-3",
+  "e4188-4",
+  "e4189-4",
+  "e4190-4",
+  "e4191-4",
+  "e4192-4",
+  "e4193-3",
+  "e4194-4",
+  "e4195-3",
+  "e4196-4",
+  "e4197-4",
+  "e4198-4",
+  "e4199-3",
+  "e4200-3",
+  "e4201-3",
+  "e4202-4",
+  "e4203-3",
+  "e4204-3",
+  "e4205-3",
+  "e4206-4",
+  "e4207-3",
+  "e4208-3",
+  "e4209-4",
+  "e4210-3",
+  "e4211-3",
+  "e4212-4",
+  "e4213-3",
+  "e4214-3",
+  "e4215-3",
+  "e4216-4",
+  "e4217-3",
+  "e4218-4"
+ ],
+ "faults": [
+  {
+   "id": "e4130-3",
+   "fault": "The cast puts a man in the lead and the story does not say otherwise, but the guard, the only person in front, is a woman.",
+   "set": {
+    "people": [
+     [
+      "the guard, throwing down his badge",
+      "northerner",
+      "man",
+      "hunk",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4140-3",
+   "fault": "The knight comes from the King of the Western Kingdom, but he is a wolfkin, so he looks sent by another people.",
+   "set": {
+    "people": [
+     [
+      "the polite knight",
+      "westerner",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "our merc at the chest",
+      "elf",
+      "woman",
+      "voluptuous",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e4150-4",
+   "fault": "The cast puts a woman in the lead and the story does not say otherwise, but both people in front are men.",
+   "set": {
+    "people": [
+     [
+      "a thrall stuffing her shoe",
+      "northerner",
+      "woman",
+      "toned",
+      ""
+     ],
+     [
+      "a thrall resting beside her",
+      "southerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4155-4",
+   "fault": "The story is inside the Training Hall with every light put out, but the plan shows a flooded, muddy ground outdoors in a daytime drizzle.",
+   "set": {
+    "place": "a large indoor training hall with all its lamps put out",
+    "view": "medium, fighters as dim shapes around her",
+    "hour": "evening, dark hall, faint moonlight through a high window",
+    "mood": "tense, listening",
+    "people": [
+     [
+      "Marisol, the trainer",
+      "dragonkin",
+      "woman",
+      "curvy",
+      "teal hair, dark dragon horns and a heavy teal dragon tail with dark plates and scales"
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e4156-4",
+   "fault": "The plan still calls the place a zoo and Hana a zoo keeper, but the story is about our Beast Pens and their keeper.",
+   "set": {
+    "place": "an open path between the fort's fenced beast pens",
+    "people": [
+     [
+      "Hana, the keeper of the Beast Pens",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4158-3",
+   "fault": "The story says that Zahir stayed in his bunk, but the view has him standing in the stable doorway.",
+   "set": {
+    "place": "a tidy stable aisle with fresh straw, an open door to a bunk room at the far end",
+    "view": "her close, him far off lying in his bunk through the open door"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4189-4",
+   "fault": "The abbot, who gets the horse and pays for it with candles, is missing from the people.",
+   "set": {
+    "people": [
+     [
+      "Suna, the former nomad, leading a gentle horse",
+      "wolfkin",
+      "woman",
+      "slender",
+      "wolf, long dark brown hair"
+     ],
+     [
+      "Anselm, the former monk",
+      "westerner",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "the old abbot",
+      "northerner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4204-3",
+   "fault": "Aldric rode out to the tower and searched there without Nerissa, who only told him the lie, but the plan puts her at the tower with him.",
+   "set": {
+    "mood": "forlorn, comic",
+    "people": [
+     [
+      "Aldric, the former knight",
+      "westerner",
+      "man",
+      "bara",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

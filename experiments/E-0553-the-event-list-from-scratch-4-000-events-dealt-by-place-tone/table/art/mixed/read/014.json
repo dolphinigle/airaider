@@ -1,0 +1,312 @@
+{
+ "ids": [
+  "e1408-4",
+  "e1409-3",
+  "e1410-4",
+  "e1411-3",
+  "e1412-4",
+  "e1413-3",
+  "e1414-3",
+  "e1415-4",
+  "e1416-4",
+  "e1417-3",
+  "e1418-4",
+  "e1419-3",
+  "e1420-3",
+  "e1421-3",
+  "e1422-4",
+  "e1423-3",
+  "e1424-4",
+  "e1425-4",
+  "e1426-4",
+  "e1427-4",
+  "e1428-4",
+  "e1429-3",
+  "e1430-3",
+  "e1431-3",
+  "e1432-3",
+  "e1433-3",
+  "e1434-3",
+  "e1435-4",
+  "e1436-4",
+  "e1437-4",
+  "e1438-4",
+  "e1439-4",
+  "e1440-3",
+  "e1441-3",
+  "e1442-3",
+  "e1443-4",
+  "e1444-4",
+  "e1445-3",
+  "e1446-4",
+  "e1447-4",
+  "e1448-3",
+  "e1449-4",
+  "e1450-3",
+  "e1451-4",
+  "e1452-4",
+  "e1453-3",
+  "e1454-3",
+  "e1455-3",
+  "e1456-3",
+  "e1457-3",
+  "e1458-3",
+  "e1459-4",
+  "e1460-3",
+  "e1461-3",
+  "e1462-4",
+  "e1463-3",
+  "e1464-4",
+  "e1465-3",
+  "e1466-4",
+  "e1467-3",
+  "e1468-3",
+  "e1469-4",
+  "e1470-4",
+  "e1471-3",
+  "e1472-3",
+  "e1473-4",
+  "e1474-3",
+  "e1475-3",
+  "e1476-4",
+  "e1477-3",
+  "e1478-3",
+  "e1479-4",
+  "e1480-3",
+  "e1481-4",
+  "e1482-3",
+  "e1483-4",
+  "e1484-3",
+  "e1485-3",
+  "e1486-4",
+  "e1487-4",
+  "e1488-4",
+  "e1489-4",
+  "e1490-4",
+  "e1491-3",
+  "e1492-4",
+  "e1493-4",
+  "e1494-3",
+  "e1495-3",
+  "e1496-4",
+  "e1497-4",
+  "e1498-3",
+  "e1499-4",
+  "e1500-4",
+  "e1501-3",
+  "e1502-4",
+  "e1503-3",
+  "e1504-4",
+  "e1505-4",
+  "e1506-3",
+  "e1507-3"
+ ],
+ "faults": [
+  {
+   "id": "e1409-3",
+   "fault": "The story is set in the Training Hall, but the plan shows an outdoor training ground under open sky.",
+   "set": {
+    "place": "a large timber training hall, its floor strewn with straw and costumes",
+    "hour": "sunny afternoon, light through high windows"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1413-3",
+   "fault": "The trapped miner, whom the whole rescue is about, is missing from the people.",
+   "set": {
+    "people": [
+     [
+      "Bao, the short merc, crawling in",
+      "easterner",
+      "man",
+      "lean",
+      ""
+     ],
+     [
+      "Hilde, the strong merc, holding up the beam",
+      "wolfkin",
+      "woman",
+      "toned",
+      "wolf, cropped brown hair"
+     ],
+     [
+      "the trapped miner",
+      "southerner",
+      "man",
+      "hunk",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1432-3",
+   "fault": "No vampire is in the plan, so it looks like an ordinary ball.",
+   "set": {
+    "people": [
+     [
+      "a merc in a ball gown",
+      "easterner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "a merc in borrowed finery",
+      "southerner",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "a vampire host, deathly pale with fangs",
+      "westerner",
+      "man",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e1433-3",
+   "fault": "The story has two robbers talking to each other, but the plan has only one.",
+   "set": {
+    "people": [
+     [
+      "Pip, the very short merc",
+      "catfolk",
+      "man",
+      "lean",
+      "orange house cat"
+     ],
+     [
+      "the whispering robber",
+      "northerner",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "the second robber, listening",
+      "southerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e1436-4",
+   "fault": "The baker, who recognizes the thief and shouts for the guards, is missing from the people.",
+   "set": {
+    "people": [
+     [
+      "Ignar, the kind merc, paying",
+      "dragonkin",
+      "man",
+      "chubby",
+      "red dragon, smooth tail"
+     ],
+     [
+      "Aeris, the former thief",
+      "elf",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the angry baker",
+      "southerner",
+      "man",
+      "bear",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1449-4",
+   "fault": "The story is at our Archery Range, but the plan shows the stands of a tournament ground.",
+   "set": {
+    "place": "the fort's archery range with straw targets"
+   },
+   "serious": 4
+  },
+  {
+   "id": "e1461-3",
+   "fault": "The story is in our own Sewing Room, but the plan shows a tailor's shop open to a street.",
+   "set": {
+    "place": "a tidy sewing room inside the fort, with a long cutting table"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1471-3",
+   "fault": "The swindler, whose boxes are being swapped, is missing from the people.",
+   "set": {
+    "people": [
+     [
+      "Halvard, once a wizard",
+      "northerner",
+      "man",
+      "mature",
+      ""
+     ],
+     [
+      "Leilani, once a thief, swapping the boxes",
+      "southerner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the swindler, looking away",
+      "easterner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1481-4",
+   "fault": "The flax seller, whom she shames into giving twice as much, is missing from the people.",
+   "set": {
+    "people": [
+     [
+      "Ingrid, once a merchant",
+      "northerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "Tarn, the farmer thrall, holding rotten stalks",
+      "catfolk",
+      "man",
+      "bara",
+      "blue-grey tiger"
+     ],
+     [
+      "the shamed flax seller",
+      "easterner",
+      "man",
+      "chubby",
+      ""
+     ]
+    ],
+    "view": "from beside the cart, all three in view"
+   },
+   "serious": 2
+  }
+ ]
+}

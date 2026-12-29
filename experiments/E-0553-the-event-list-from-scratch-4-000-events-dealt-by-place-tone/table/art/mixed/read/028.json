@@ -1,0 +1,247 @@
+{
+ "ids": [
+  "e2813-3",
+  "e2814-3",
+  "e2815-4",
+  "e2816-4",
+  "e2817-3",
+  "e2818-3",
+  "e2819-4",
+  "e2820-3",
+  "e2821-4",
+  "e2822-3",
+  "e2823-3",
+  "e2824-4",
+  "e2825-4",
+  "e2826-4",
+  "e2827-4",
+  "e2828-3",
+  "e2829-4",
+  "e2830-4",
+  "e2831-3",
+  "e2832-3",
+  "e2833-4",
+  "e2834-4",
+  "e2835-3",
+  "e2836-4",
+  "e2837-3",
+  "e2838-3",
+  "e2839-3",
+  "e2840-4",
+  "e2841-3",
+  "e2842-4",
+  "e2843-4",
+  "e2844-4",
+  "e2845-4",
+  "e2846-4",
+  "e2847-4",
+  "e2848-3",
+  "e2849-4",
+  "e2850-4",
+  "e2851-4",
+  "e2852-4",
+  "e2853-4",
+  "e2854-4",
+  "e2855-3",
+  "e2856-3",
+  "e2857-4",
+  "e2858-3",
+  "e2859-4",
+  "e2860-4",
+  "e2861-4",
+  "e2862-3",
+  "e2863-3",
+  "e2864-4",
+  "e2865-3",
+  "e2866-4",
+  "e2867-3",
+  "e2868-4",
+  "e2869-4",
+  "e2870-4",
+  "e2871-4",
+  "e2872-3",
+  "e2873-3",
+  "e2875-4",
+  "e2876-4",
+  "e2877-3",
+  "e2878-3",
+  "e2879-3",
+  "e2880-3",
+  "e2881-4",
+  "e2882-4",
+  "e2883-3",
+  "e2884-3",
+  "e2885-3",
+  "e2886-3",
+  "e2887-3",
+  "e2888-4",
+  "e2889-4",
+  "e2890-4",
+  "e2891-4",
+  "e2892-4",
+  "e2893-3",
+  "e2894-3",
+  "e2895-4",
+  "e2896-4",
+  "e2897-3",
+  "e2898-3",
+  "e2899-4",
+  "e2900-4",
+  "e2901-4",
+  "e2902-4",
+  "e2903-4",
+  "e2904-4",
+  "e2905-4",
+  "e2906-4",
+  "e2907-3",
+  "e2908-4",
+  "e2909-4",
+  "e2910-3",
+  "e2911-4",
+  "e2912-4",
+  "e2913-4"
+ ],
+ "faults": [
+  {
+   "id": "e2844-4",
+   "fault": "Kade should be asleep behind the door while Sylwen nails it shut, but the plan puts him in the corridor with her.",
+   "set": {
+    "people": [
+     [
+      "Sylwen, the merc, nailing planks across her rival's door",
+      "elf",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2859-4",
+   "fault": "Kofi trails the spy alone to the master of the spies, but the plan shows Astrid in the garden and leaves out both the spy and the master.",
+   "set": {
+    "people": [
+     [
+      "Kofi, the nimble merc, watching from the wall",
+      "southerner",
+      "man",
+      "lean",
+      ""
+     ],
+     [
+      "the escaped spy, reporting",
+      "westerner",
+      "man",
+      "slender",
+      ""
+     ],
+     [
+      "the master of the spies",
+      "elf",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e2873-3",
+   "fault": "The place still has the old name War Room; the story is set in the Map Room, and the map with its pins is missing.",
+   "set": {
+    "place": "a timbered Map Room with a big map full of pins on the table"
+   },
+   "serious": 1
+  },
+  {
+   "id": "e2890-4",
+   "fault": "The place is still tied to the old tournament grounds; the story is at our own Archery Range.",
+   "set": {
+    "place": "the fort's archery range with a thick oak post"
+   },
+   "serious": 1
+  },
+  {
+   "id": "e2894-3",
+   "fault": "Death, the silent stranger the whole story turns on, is missing from the people.",
+   "set": {
+    "people": [
+     [
+      "Barnaby, the merc",
+      "wolfkin",
+      "man",
+      "bear",
+      "Saint Bernard"
+     ],
+     [
+      "Death, the silent stranger, laughing",
+      "westerner",
+      "man",
+      "lean",
+      "deathly pale, black hooded robe"
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e2899-4",
+   "fault": "The place is tournament grounds, but the story happens at our Archery Range.",
+   "set": {
+    "place": "the fort's archery range with a straw target and benches for visitors"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e2905-4",
+   "fault": "The plan sets the scene in a zoo with a zookeeper, but the story is in our fort's Beast Pens with their keeper.",
+   "set": {
+    "place": "a straw-floored pen in the fort's beast pens",
+    "people": [
+     [
+      "Zuleika, the keeper of the beast pens",
+      "southerner",
+      "woman",
+      "toned",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e2908-4",
+   "fault": "The two quarrelling thralls whose fight is the whole show are missing; only the trainer and the crowd are planned.",
+   "set": {
+    "people": [
+     [
+      "Ayame, the trainer",
+      "easterner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "a thrall fighting his rival",
+      "orc",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "the rival thrall fighting back",
+      "northerner",
+      "man",
+      "bara",
+      ""
+     ]
+    ],
+    "view": "from behind her, the two fighters in the pit, the crowd beyond"
+   },
+   "serious": 4
+  }
+ ]
+}

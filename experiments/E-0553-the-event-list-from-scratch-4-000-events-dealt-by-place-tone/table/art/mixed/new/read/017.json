@@ -1,0 +1,59 @@
+{
+ "ids": [
+  "n0124t4b-3",
+  "n0128t2-4",
+  "n0128t2b-3",
+  "n0128t3-3",
+  "n0128t3b-3",
+  "n0128t4-3",
+  "n0128t4b-3",
+  "n0138t2-4",
+  "n0138t2b-3",
+  "n0138t3-4",
+  "n0138t3b-3",
+  "n0138t4-3",
+  "n0138t4b-3",
+  "n0145t2-4",
+  "n0145t2b-3",
+  "n0145t3-4",
+  "n0145t3b-3",
+  "n0145t4-4",
+  "n0145t4b-3",
+  "n0151t2-4",
+  "n0151t2b-3",
+  "n0151t3-4",
+  "n0151t3b-3",
+  "n0151t4-4",
+  "n0151t4b-3",
+  "n0152t2-4",
+  "n0152t2b-3",
+  "n0152t3-3",
+  "n0152t3b-3",
+  "n0152t4-4"
+ ],
+ "faults": [
+  {
+   "id": "n0128t2-4",
+   "fault": "The woman is a thrall, but the plan gives her no iron collar.",
+   "set": {
+    "people": [
+     [
+      "the thrall with the scrubbing brush, age 34, in plain clothes and an iron collar",
+      "orc",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the jailer with the bread, age 46",
+      "westerner",
+      "man",
+      "musclegut",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  }
+ ]
+}

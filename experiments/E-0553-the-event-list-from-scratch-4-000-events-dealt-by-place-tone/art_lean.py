@@ -20,6 +20,8 @@ def doc_words():  # {sex: {body: the painter's words}} from docs/design/body-typ
             if m: out.setdefault(g, {})[{'Beefy': 'musclegut', 'Burly': 'bear'}.get(m[1]) or m[2] or m[1].lower()] = m[3]
     assert all(set(out[g]) == set(T.BUILDS[g]) for g in out), out; return out
 WORDS = doc_words()
+OWN = 'her figure: ' + WORDS['woman']['curvy'].partition(': ')[2]  # the document's "then her own figure" is an instruction, never a painter's word: hourglass unless the row's table names another
+WORDS['woman']['mature'] = WORDS['woman']['mature'].replace('then her own figure', OWN); assert OWN in WORDS['woman']['mature']
 BODY = {'bara': WORDS['man']['bara'] + ', a huge bull neck', 'musclegut': WORDS['man']['musclegut'] + ', a huge bull neck'}  # a true crocodile: the document's words and his neck
 def body(p):  # only the game's own body types (docs/design/body-shares.json); an old plan with another word stops here (D-1103 point 3591)
     if len(p) > 4 and p[4].startswith(CROC) and p[3] in BODY: return BODY[p[3]]

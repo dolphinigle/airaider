@@ -42,11 +42,15 @@ def check(k):
         v = dict(size=im.size, ink=round(m.mean(), 3), far=round(far.sum() / t, 3), side=round(side.sum() / t, 3), colour=round(col, 1))
         bad = [n for n, x in (('size', abs(w / h - 1.5) > .03), ('ink', not .02 < m.mean() < .22), ('far corner not empty', v['far'] > .04), ('runs to the other side', v['side'] > .07), ('not black and white', col > 3)) if x]; o.append(f"{s} {v}" + (' FAULT: ' + ', '.join(bad) if bad else ''))
     print(k, *o, sep='\n  ')
+SP = {}
+def spots(sh): # which of the three inks lies where: the same for every drawing of a size, so worked out once
+    if sh not in SP: rn = np.random.RandomState(4); n = np.stack([nd.gaussian_filter(rn.randn(*sh), 70) for _ in range(3)]); n /= n.std((1, 2), keepdims=True); SP[sh] = n.argmax(0)
+    return SP[sh]
 def ink(k): # E-0675 mock/parts.py woodcut(), without its fixed size
     os.makedirs('raw/ink', exist_ok=True)
     if not all(os.path.exists(f'raw/pics/wb-{k}-{s}.png') for s in ('br', 'tl')): return print('not drawn yet', k)
     for s in ('br', 'tl'):
-        d = np.asarray(Image.open(f'raw/pics/wb-{k}-{s}.png').convert('L')).astype(float); rn = np.random.RandomState(4); n = np.stack([nd.gaussian_filter(rn.randn(*d.shape), 70) for _ in range(3)]); n /= n.std((1, 2), keepdims=True); C = np.array(INK[T[k][3]])[n.argmax(0)]; Image.fromarray(np.dstack([C, 255 - d]).astype('u1'), 'RGBA').save(f'raw/ink/{k}-{s}.webp', quality=86)
+        d = np.asarray(Image.open(f'raw/pics/wb-{k}-{s}.png').convert('L')).astype(float); C = np.array(INK[T[k][3]])[spots(d.shape)]; Image.fromarray(np.dstack([C, 255 - d]).astype('u1'), 'RGBA').save(f'raw/ink/{k}-{s}.webp', quality=86)
     print('ink', k)
 KEYS = 'gate library colosseum salon tournament museum garden zoo guildhall armory port farm pasture hunter workyard mine workshop tailor smithy alchemy apothecary kitchen brewery shrine magetower scriptorium atelier messhall tavern bathhouse laundry infirmary commonroom dormitory prison torture pillory watchtower thrallmess discipline captiveyard captivemarket broker warroom training trainingpit market contracts warehouse embassy arsenal inn reliquary'.split() # E-0678 carvings.py NAMES
 def table():

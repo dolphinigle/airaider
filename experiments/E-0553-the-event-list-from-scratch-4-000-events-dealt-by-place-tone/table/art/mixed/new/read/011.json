@@ -1,0 +1,66 @@
+{
+ "ids": [
+  "e5421-4",
+  "e5422-3",
+  "e5423-4",
+  "e5424-4",
+  "e5425-4",
+  "e5426-3",
+  "e5427-3",
+  "e5428-3",
+  "e5429-3",
+  "e5430-4",
+  "e5431-3",
+  "e5432-4",
+  "e5433-3",
+  "e5434-3",
+  "e5435-4",
+  "e5436-3",
+  "e5437-3",
+  "e5438-4",
+  "e5439-3",
+  "e5440-3",
+  "e5441-3",
+  "e5442-3",
+  "e5443-4",
+  "e5444-3",
+  "e5445-3",
+  "e5446-3",
+  "e5447-4",
+  "e5448-3",
+  "e5449-3",
+  "e5450-3"
+ ],
+ "faults": [
+  {
+   "id": "e5441-3",
+   "fault": "The catfolk seer, who spreads the tale, sells the charms and hands over the box, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "a merc with a box of charms, 34",
+      "dragonkin",
+      "man",
+      "hunk",
+      "gold dragon, long eastern tail with a fur tuft"
+     ],
+     [
+      "the catfolk seer selling charms, 45",
+      "catfolk",
+      "woman",
+      "mature",
+      "grey tabby house cat, long silver hair"
+     ],
+     [
+      "a caravan driver wearing a charm, 32",
+      "southerner",
+      "woman",
+      "voluptuous",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  }
+ ]
+}

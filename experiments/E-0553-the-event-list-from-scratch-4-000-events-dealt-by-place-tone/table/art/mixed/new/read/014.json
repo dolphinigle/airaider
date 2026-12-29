@@ -1,0 +1,77 @@
+{
+ "ids": [
+  "n0005t2-4",
+  "n0005t2b-3",
+  "n0005t3-4",
+  "n0005t3b-3",
+  "n0005t4-4",
+  "n0005t4b-3",
+  "n0010t2-4",
+  "n0010t2b-3",
+  "n0010t3-4",
+  "n0010t3b-4",
+  "n0010t4-4",
+  "n0010t4b-3",
+  "n0022t2-4",
+  "n0022t2b-3",
+  "n0022t3-3",
+  "n0022t3b-3",
+  "n0022t4-3",
+  "n0022t4b-3",
+  "n0026t2-4",
+  "n0026t2b-3",
+  "n0026t3-4",
+  "n0026t3b-3",
+  "n0026t4-4",
+  "n0026t4b-3",
+  "n0034t2-3",
+  "n0034t2b-3",
+  "n0034t3-4",
+  "n0034t3b-3",
+  "n0034t4-3",
+  "n0887-4"
+ ],
+ "faults": [
+  {
+   "id": "n0005t2-4",
+   "fault": "The rose arch, the big thing of the Flower Garden, is left out of the place though the story plays there.",
+   "set": {
+    "place": "a brown stone garden terrace inside the fort, warm yellow walls half grown over with roses, climbing roses on the pillars and timber frames, a rose arch thick with red and pink roses at the back, a compost heap right behind the two"
+   },
+   "serious": 2
+  },
+  {
+   "id": "n0010t4b-3",
+   "fault": "The fountain stands in the middle of a giant pool, so it cannot be reached from the edge, and with the fountain between them the Attendant in dry work clothes would have to stand in the water.",
+   "set": {
+    "place": "a dazzling white brick spa hall, lapis blue tiled walls with gold trim, a giant pool of steaming turquoise water with a golden fountain splashing in its middle, the pool's dry edge in front, the wide arch to the terrace behind",
+    "view": "medium, from the pool's edge, her in front on one side, him at the gold fountain beyond",
+    "people": [
+     [
+      "the merc, standing waist-deep in the pool with one hand on the golden fountain, looking back caught, in a towel, aged 31",
+      "westerner",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "the Attendant, standing on the dry edge of the pool and holding out a brush to him, in dry work clothes, aged 33",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "long white hair, pale gold dragon horns and a thick, heavy teal dragon tail covered in smooth scales"
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "n0034t2b-3",
+   "fault": "The place has a big apple tree in front, but the Orchard Farm has only small fruit trees, growing along the back.",
+   "set": {
+    "place": "a sunny orchard on soft brown dirt, small trees full of red apples, yellow pears and purple plums along the back, rows of cabbages and tall sunflowers on the left, a low wall of stacked brown field stones behind the trees"
+   },
+   "serious": 2
+  }
+ ]
+}

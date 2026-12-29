@@ -1,0 +1,171 @@
+{
+ "ids": [
+  "e1608-3",
+  "e1609-4",
+  "e1610-3",
+  "e1611-4",
+  "e1612-4",
+  "e1613-3",
+  "e1614-3",
+  "e1615-3",
+  "e1616-3",
+  "e1617-3",
+  "e1618-4",
+  "e1619-3",
+  "e1620-3",
+  "e1621-3",
+  "e1622-3",
+  "e1623-3",
+  "e1624-3",
+  "e1625-3",
+  "e1626-4",
+  "e1627-3",
+  "e1628-4",
+  "e1629-3",
+  "e1630-4",
+  "e1631-3",
+  "e1632-4",
+  "e1633-3",
+  "e1634-3",
+  "e1635-3",
+  "e1636-3",
+  "e1637-4",
+  "e1638-3",
+  "e1639-3",
+  "e1640-3",
+  "e1641-3",
+  "e1642-3",
+  "e1643-3",
+  "e1644-4",
+  "e1645-3",
+  "e1646-3",
+  "e1647-3",
+  "e1648-3",
+  "e1649-4",
+  "e1650-3",
+  "e1651-3",
+  "e1652-3",
+  "e1653-4",
+  "e1654-4",
+  "e1655-4",
+  "e1656-4",
+  "e1657-3",
+  "e1658-4",
+  "e1659-4",
+  "e1660-3",
+  "e1661-4",
+  "e1662-4",
+  "e1663-3",
+  "e1664-3",
+  "e1665-3",
+  "e1666-3",
+  "e1667-3",
+  "e1668-4",
+  "e1669-3",
+  "e1670-3",
+  "e1671-4",
+  "e1672-3",
+  "e1673-3",
+  "e1674-3",
+  "e1675-3",
+  "e1676-4",
+  "e1677-3",
+  "e1678-4",
+  "e1679-3",
+  "e1680-4",
+  "e1681-3",
+  "e1682-3",
+  "e1683-3",
+  "e1684-3",
+  "e1685-4",
+  "e1686-4",
+  "e1687-3",
+  "e1688-4",
+  "e1689-4",
+  "e1690-4",
+  "e1691-4",
+  "e1692-3",
+  "e1693-3",
+  "e1694-3",
+  "e1695-3",
+  "e1696-4",
+  "e1697-3",
+  "e1699-4",
+  "e1700-3",
+  "e1701-4",
+  "e1702-3",
+  "e1703-4",
+  "e1704-3",
+  "e1705-3",
+  "e1706-4",
+  "e1707-4",
+  "e1708-3"
+ ],
+ "faults": [
+  {
+   "id": "e1632-4",
+   "fault": "The cast puts a woman in the lead, but the plan makes \"the merc in the lead\" a man",
+   "set": {
+    "people": [
+     [
+      "the merc in the lead",
+      "elf",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the merc behind her",
+      "dragonkin",
+      "man",
+      "hunk",
+      "black dragon, tail with a blade tip"
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e1636-3",
+   "fault": "The story is set in the Mage's Study, but the plan's place is the Mage Tower, an old name",
+   "set": {
+    "place": "a round stair inside the Mage's Study"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e1657-3",
+   "fault": "The story turns on the pupil still waiting beside the open gate, but the plan shows an office with a fireplace and the pupil is missing",
+   "set": {
+    "place": "the open gate of the fort, an empty road beyond",
+    "view": "medium, the pupil beside the open gate in front",
+    "hour": "dusk, soft last light",
+    "mood": "calm, quietly proud",
+    "people": [
+     [
+      "the obedient pupil, waiting beside the gate",
+      "elf",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "Leontes, the handler",
+      "catfolk",
+      "man",
+      "bara",
+      "lion"
+     ],
+     [
+      "the pleased merchant",
+      "easterner",
+      "man",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 5
+  }
+ ]
+}

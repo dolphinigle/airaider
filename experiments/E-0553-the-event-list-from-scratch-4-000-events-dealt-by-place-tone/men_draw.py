@@ -1,18 +1,19 @@
 """Draws the men-only pictures (D-1103 point 3646) on the Codex subscription, through the art gate: nohup nice python3 men_draw.py LANES [MAX] >> raw/men/draw.log
 Order: raw/men/first.txt (a random sample to look at), then the rest by chance. Each picture: PNG to /home/irvan/airaider-events-png (for Google Drive), WebP (quality 95) to the final set, marked "men" in drawn.json.
+SET=mixed python3 men_draw.py LANES: the other mixed pictures (mixed.py), the same way from raw/mixed/, marked "mixed", PNGs to /home/irvan/airaider-events-png-mixed.
 Finished ones are skipped: the same line goes on after a stop, and picks up prompts added meanwhile. Starts nothing new at 90% of the Codex week, under 5 GB on /mnt/work or 20 GB on /home, or while raw/men/STOP exists. A usage limit waits 15 minutes; a refusal goes to raw/men/failed.json."""
 import json, os, random, re, shutil, subprocess, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
-R = 'raw/men/'; P = os.path.abspath(R + 'prompts'); PNG = '/home/irvan/airaider-events-png'; B = '/mnt/work/airaider-events/'; STOP, FAIL, F = R + 'STOP', R + 'failed.json', 'table/art/drawn.json'
+SET = os.environ.get('SET', 'men'); R = f'raw/{SET}/'; P = os.path.abspath(R + 'prompts'); PNG = '/home/irvan/airaider-events-png' + ('' if SET == 'men' else '-' + SET); B = '/mnt/work/airaider-events/'; STOP, FAIL, F = R + 'STOP', R + 'failed.json', 'table/art/drawn.json'
 LIMIT = re.compile(r'usage limit|rate.?limit|too many requests', re.I); lock = threading.Lock(); shrink = threading.Semaphore(2); wait = [0]; n = [0]; out = [0]
 say = lambda *a: print(time.strftime('%d %H:%M'), *a, flush=True); load = lambda f: json.load(open(f)) if os.path.exists(f) else {}
 def save(f, x): open(f + '.tmp', 'w').write(json.dumps(x, indent=1)); os.replace(f + '.tmp', f)
 def finish(i):
     with shrink:
-        m = Image.open(f'{PNG}/{i}.png'); m.load(); w = f'{B}pics/{i}.webp'; m.save(w + '.part', 'WEBP', quality=95, method=4); assert Image.open(w + '.part').size == m.size; os.replace(w + '.part', w); shutil.copy2(f'{P}/{i}.txt', f'{B}prompts/{i}.txt')
+        m = Image.open(f'{PNG}/{i}.png'); m.load(); w = f'{B}pics/{i}.webp'; m.save(w + '.part', 'WEBP', quality=95, method=4); assert Image.open(w + '.part').size == m.size; assert m.size == (1536, 1024) and os.path.getsize(w + '.part') > 200000, f'another picture? {m.size} {os.path.getsize(w + ".part")}'; os.replace(w + '.part', w); shutil.copy2(f'{P}/{i}.txt', f'{B}prompts/{i}.txt')
     with lock:
-        D = load(F); D[i] = 'men'; save(F, D); n[0] += 1
+        D = load(F); D[i] = SET; save(F, D); n[0] += 1
         if n[0] % 50 == 0: say(n[0], 'drawn now,', len(D), 'in the set')
 def one(i):
     if out[0] >= MAX: return

@@ -1,0 +1,164 @@
+{
+ "ids": [
+  "e2914-3",
+  "e2915-3",
+  "e2916-4",
+  "e2917-4",
+  "e2918-3",
+  "e2919-3",
+  "e2920-3",
+  "e2921-4",
+  "e2922-3",
+  "e2923-4",
+  "e2924-4",
+  "e2925-3",
+  "e2926-4",
+  "e2927-3",
+  "e2928-4",
+  "e2929-3",
+  "e2930-4",
+  "e2931-3",
+  "e2932-3",
+  "e2933-3",
+  "e2934-3",
+  "e2935-4",
+  "e2936-4",
+  "e2937-3",
+  "e2938-3",
+  "e2939-3",
+  "e2940-4",
+  "e2941-3",
+  "e2942-4",
+  "e2943-3",
+  "e2945-4",
+  "e2946-3",
+  "e2947-3",
+  "e2948-4",
+  "e2949-4",
+  "e2950-4",
+  "e2951-4",
+  "e2952-3",
+  "e2953-3",
+  "e2954-3",
+  "e2955-3",
+  "e2956-3",
+  "e2957-4",
+  "e2958-3",
+  "e2959-3",
+  "e2960-4",
+  "e2961-4",
+  "e2962-3",
+  "e2963-4",
+  "e2964-3",
+  "e2965-4",
+  "e2966-4",
+  "e2967-3",
+  "e2968-4",
+  "e2969-4",
+  "e2970-3",
+  "e2971-3",
+  "e2972-4",
+  "e2973-3",
+  "e2974-3",
+  "e2975-4",
+  "e2976-4",
+  "e2977-3",
+  "e2978-3",
+  "e2979-4",
+  "e2980-3",
+  "e2981-3",
+  "e2982-3",
+  "e2983-4",
+  "e2984-4",
+  "e2985-4",
+  "e2986-3",
+  "e2987-3",
+  "e2988-4",
+  "e2989-3",
+  "e2990-3",
+  "e2991-3",
+  "e2992-3",
+  "e2993-4",
+  "e2994-4",
+  "e2995-4",
+  "e2996-4",
+  "e2997-4",
+  "e2998-3",
+  "e2999-4",
+  "e3000-3",
+  "e3001-4",
+  "e3002-4",
+  "e3003-4",
+  "e3004-4",
+  "e3005-3",
+  "e3006-4",
+  "e3007-3",
+  "e3008-4",
+  "e3009-3",
+  "e3010-4",
+  "e3011-3",
+  "e3012-4",
+  "e3013-3",
+  "e3014-4"
+ ],
+ "faults": [
+  {
+   "id": "e2920-3",
+   "fault": "The only person in front is a woman, but the cast asks for a man in the lead and the story does not say otherwise.",
+   "set": {
+    "people": [
+     [
+      "the winning merc on his camel",
+      "northerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e2974-3",
+   "fault": "The view shows grinning others behind him, but the plan has nobody behind and no others, so the painter gets two opposite orders.",
+   "set": {
+    "view": "close, the waterfall behind him"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e2982-3",
+   "fault": "The story says the bear tamer shows \"his\" bear, and the cast has a man in the lead, but the plan has a woman. The place is a village square, while the show is beside our own Market and the villagers travel to it.",
+   "set": {
+    "place": "an open square beside the fort's market",
+    "people": [
+     [
+      "the bear tamer",
+      "easterner",
+      "man",
+      "hunk",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e3011-3",
+   "fault": "The traveller is the only person in front and is a woman, also in the view, but the cast asks for a man in the lead and the story does not say otherwise.",
+   "set": {
+    "view": "close on his face, in profile",
+    "people": [
+     [
+      "the traveller",
+      "northerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  }
+ ]
+}

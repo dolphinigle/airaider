@@ -1,0 +1,189 @@
+{
+ "ids": [
+  "n0250t4b-4",
+  "n0253t2-3",
+  "n0253t2b-3",
+  "n0253t3-4",
+  "n0253t3b-3",
+  "n0253t4-4",
+  "n0253t4b-3",
+  "n0254t2-4",
+  "n0254t2b-3",
+  "n0254t3-4",
+  "n0254t3b-3",
+  "n0254t4-4",
+  "n0254t4b-3",
+  "n0263t2-4",
+  "n0263t2b-3",
+  "n0263t3-4",
+  "n0263t3b-3",
+  "n0263t4-4",
+  "n0263t4b-3",
+  "n0266t2-4",
+  "n0266t2b-3",
+  "n0266t3-4",
+  "n0266t3b-3",
+  "n0266t4-4",
+  "n0266t4b-3",
+  "n0271t2-4",
+  "n0271t2b-3",
+  "n0271t3-4",
+  "n0271t3b-3",
+  "n0271t4-4"
+ ],
+ "faults": [
+  {
+   "id": "n0263t2-4",
+   "fault": "Both people are thralls, but the plan gives neither an iron collar.",
+   "set": {
+    "people": [
+     [
+      "the proud thrall, thirty-two",
+      "elf",
+      "woman",
+      "slender",
+      "iron collar round her neck"
+     ],
+     [
+      "the big fainting thrall, thirty-four",
+      "orc",
+      "man",
+      "bara",
+      "iron collar round his neck"
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "n0263t2b-3",
+   "fault": "The singing man is a thrall, but the plan gives him no iron collar.",
+   "set": {
+    "people": [
+     [
+      "the hoarse thrall, thirty",
+      "southerner",
+      "man",
+      "hunk",
+      "iron collar round his neck"
+     ],
+     [
+      "the guard, thirty-five",
+      "dragonkin",
+      "woman",
+      "curvy",
+      "short white hair, silver dragon horns and a heavy white dragon tail covered in scales, with small spikes along the top"
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "n0263t3-4",
+   "fault": "All three people are thralls, but the plan gives none of them an iron collar.",
+   "set": {
+    "people": [
+     [
+      "the thrall pushing the stone, twenty-nine",
+      "southerner",
+      "woman",
+      "toned",
+      "iron collar round her neck"
+     ],
+     [
+      "a thrall catching his breath, thirty-three",
+      "wolfkin",
+      "man",
+      "bara",
+      "brown wolf, iron collar round his neck"
+     ],
+     [
+      "another baffled thrall, forty",
+      "northerner",
+      "man",
+      "bear",
+      "iron collar round his neck"
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "n0263t3b-3",
+   "fault": "The man in the cage is a thrall, but the plan gives him no iron collar.",
+   "set": {
+    "people": [
+     [
+      "the thrall in the cage, thirty-one",
+      "catfolk",
+      "man",
+      "hunk",
+      "orange tiger, iron collar round his neck"
+     ],
+     [
+      "the cook with the roast, thirty-four",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "n0263t4-4",
+   "fault": "The shouting woman is a thrall, but the plan gives her no iron collar.",
+   "set": {
+    "people": [
+     [
+      "the shouting thrall, thirty-three",
+      "westerner",
+      "woman",
+      "curvy",
+      "iron collar round her neck"
+     ],
+     [
+      "the new guard, twenty-eight",
+      "dragonkin",
+      "man",
+      "bara",
+      "teal dragon, tail with fins along the top"
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "n0263t4-4",
+   "fault": "The story plays in the Punishment Grounds, but the place leaves out their big thing, the giant walking wheel on the right.",
+   "set": {
+    "place": "a high white brick balcony with a railing, far above the land, dark plum walls with gold trim, a small stand holding the branding iron in front, a bronze gong hanging on the left, a walking wheel of dark hardwood twice as tall as a man on the right"
+   },
+   "serious": 2
+  },
+  {
+   "id": "n0263t4b-3",
+   "fault": "The man with the stone is a thrall, but the plan gives him no iron collar.",
+   "set": {
+    "people": [
+     [
+      "the thrall with the stone, thirty",
+      "easterner",
+      "man",
+      "hunk",
+      "iron collar round his neck"
+     ],
+     [
+      "the cook, thirty-six",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "braided purple hair, black dragon horns and a thick purple dragon tail covered in scales, with bony plates along the top"
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

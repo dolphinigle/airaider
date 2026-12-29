@@ -1,0 +1,74 @@
+{
+ "ids": [
+  "e0992-3",
+  "e5367-3",
+  "e5368-3",
+  "e5369-3",
+  "e5370-4",
+  "e5371-3",
+  "e5372-3",
+  "e5373-3",
+  "e5374-3",
+  "e5375-3",
+  "e5376-4",
+  "e5377-3",
+  "e5378-3",
+  "e5379-3",
+  "e5380-4",
+  "e5381-4",
+  "e5382-3",
+  "e5383-4",
+  "e5384-3",
+  "e5385-3",
+  "e5386-4",
+  "e5387-3",
+  "e5388-3",
+  "e5389-3",
+  "e5390-4",
+  "e5750-3",
+  "n0888-4",
+  "n0889-4",
+  "n0890-4",
+  "n0891-4"
+ ],
+ "faults": [
+  {
+   "id": "e0992-3",
+   "fault": "The rats are inside among the food and the door stands open, but the story says the thick walls and the tight door kept them out and they left hungry.",
+   "set": {
+    "place": "outside a new stone warehouse with thick walls, its heavy door shut tight",
+    "view": "from the ground, past the hungry rats slinking away, up to the two at the door",
+    "hour": "early morning, pale light"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e5367-3",
+   "fault": "The fight is in our own Arena, which is an indoor hall with stone stands, but the plan shows an arena under the open sky.",
+   "set": {
+    "place": "the company's indoor arena, a ring of clean sand with stone stands around it",
+    "hour": "late afternoon, golden sun through the high windows"
+   },
+   "serious": 4
+  },
+  {
+   "id": "e5368-3",
+   "fault": "He sings in our own Arena, which is an indoor stone hall, but the plan shows a small wooden arena under an open sky.",
+   "set": {
+    "place": "the company's indoor arena, a ring of clean sand, the front row of the stone stands close by",
+    "view": "from behind the singer, facing the front row of the stands",
+    "hour": "early evening, pink light in the high windows, first torches"
+   },
+   "serious": 4
+  },
+  {
+   "id": "e5370-4",
+   "fault": "The story tests the swords in the Arena, which is an indoor sand ring, but the plan shows an open-air side court.",
+   "set": {
+    "place": "the company's indoor arena, a wooden post and two sword racks on the sand, stone stands behind",
+    "hour": "early afternoon, bright soft light through the high windows"
+   },
+   "serious": 3
+  }
+ ]
+}

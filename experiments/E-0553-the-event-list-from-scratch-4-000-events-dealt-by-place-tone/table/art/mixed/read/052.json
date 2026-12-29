@@ -1,0 +1,175 @@
+{
+ "ids": [
+  "e5224-4",
+  "e5225-3",
+  "e5226-4",
+  "e5227-3",
+  "e5228-4",
+  "e5229-4",
+  "e5230-3",
+  "e5231-3",
+  "e5232-3",
+  "e5233-3",
+  "e5234-4",
+  "e5235-3",
+  "e5236-4",
+  "e5237-3",
+  "e5238-3",
+  "e5239-3",
+  "e5240-4",
+  "e5241-3",
+  "e5242-3",
+  "e5243-3",
+  "e5244-3",
+  "e5245-3",
+  "e5246-4",
+  "e5247-4",
+  "e5248-4",
+  "e5249-4",
+  "e5250-3",
+  "e5251-4",
+  "e5252-4",
+  "e5253-4",
+  "e5254-3",
+  "e5255-4",
+  "e5256-4",
+  "e5257-4",
+  "e5258-3",
+  "e5259-3",
+  "e5260-4",
+  "e5261-4",
+  "e5262-4",
+  "e5263-3",
+  "e5264-3",
+  "e5265-3",
+  "e5266-4",
+  "e5267-4",
+  "e5268-4",
+  "e5269-3",
+  "e5270-4",
+  "e5271-4",
+  "e5272-3",
+  "e5273-3",
+  "e5274-4",
+  "e5275-4",
+  "e5277-4",
+  "e5278-4",
+  "e5279-3",
+  "e5280-3",
+  "e5281-3",
+  "e5282-3",
+  "e5283-3",
+  "e5284-3",
+  "e5285-3",
+  "e5286-3",
+  "e5287-4",
+  "e5288-3",
+  "e5289-3",
+  "e5290-3",
+  "e5291-4",
+  "e5292-4",
+  "e5293-3",
+  "e5294-3",
+  "e5295-3",
+  "e5296-4",
+  "e5297-4",
+  "e5298-3",
+  "e5299-4",
+  "e5300-3",
+  "e5301-3",
+  "e5302-4",
+  "e5303-4",
+  "e5304-4",
+  "e5305-4",
+  "e5306-3",
+  "e5307-4",
+  "e5308-3",
+  "e5309-3",
+  "e5310-3",
+  "e5311-3",
+  "e5312-3",
+  "e5313-4",
+  "e5314-3",
+  "e5315-4",
+  "e5316-4",
+  "e5317-3",
+  "e5318-4",
+  "e5319-3",
+  "e5320-3",
+  "e5321-4",
+  "e5322-4",
+  "e5323-4",
+  "e5324-3"
+ ],
+ "faults": [
+  {
+   "id": "e5233-3",
+   "fault": "The carter, whom the deal is with and who catches the boots, is missing: he is not in people and nobody is behind.",
+   "set": {
+    "people": [
+     [
+      "Renzo, the thieving thrall, throwing boots over the wall",
+      "wolfkin",
+      "man",
+      "hunk",
+      "red fox"
+     ],
+     [
+      "Virelle, the scheming thrall",
+      "dragonkin",
+      "woman",
+      "slender",
+      "long dark green hair, ivory dragon horns and a heavy dark green dragon tail with sleek, snake-smooth scales"
+     ],
+     [
+      "the carter, catching boots outside the wall",
+      "westerner",
+      "man",
+      "mature",
+      ""
+     ]
+    ],
+    "view": "from the top of the wall, thralls inside, carter outside"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e5281-3",
+   "fault": "The story happens at our own Archery Range, where the elves are guests, but the place is a tournament lawn with elven pavilions.",
+   "set": {
+    "place": "our fort's archery range with straw targets"
+   },
+   "serious": 4
+  },
+  {
+   "id": "e5302-4",
+   "fault": "The forger, who is caught at the inn and becomes our captive, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Ilyrana, the sharp-eyed merc",
+      "elf",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "Vorrak, the menacing thrall, blocking the door",
+      "dragonkin",
+      "man",
+      "musclegut",
+      "crocodile, blackish olive scales, a sickly yellow throat, a massive jagged ridged tail"
+     ],
+     [
+      "the caught forger",
+      "westerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

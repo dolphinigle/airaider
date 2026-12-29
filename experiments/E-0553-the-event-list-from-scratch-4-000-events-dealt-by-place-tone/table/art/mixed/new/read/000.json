@@ -1,0 +1,44 @@
+{
+ "ids": [
+  "e5480-3",
+  "e5481-4",
+  "e5482-3",
+  "e5483-3",
+  "e5484-4",
+  "e5485-4",
+  "e5486-3",
+  "e5487-3",
+  "e5488-3",
+  "e5489-4",
+  "e5490-4",
+  "e5491-3",
+  "e5492-3",
+  "e5493-4",
+  "e5494-4",
+  "e5495-3",
+  "e5496-3",
+  "e5497-4",
+  "e5498-4",
+  "e5499-3",
+  "e5500-3",
+  "e5501-3",
+  "e5502-4",
+  "e5503-4",
+  "e5504-4",
+  "e5505-3",
+  "e5506-4",
+  "e5507-4",
+  "e5508-3",
+  "e5509-3"
+ ],
+ "faults": [
+  {
+   "id": "e5497-4",
+   "fault": "The story says all the thralls ate with her, but the crowd behind is not marked as thralls, so they may be drawn without iron collars and look like mercs.",
+   "set": {
+    "behind": "a crowd, all of them thralls in plain worn clothes and iron collars, eating at the tables"
+   },
+   "serious": 2
+  }
+ ]
+}

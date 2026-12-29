@@ -1,6 +1,6 @@
 # AI credit: what players pay for the AI, and how
 
-**The one place for the player's side of AI credit** (D-1103 point 3466). The server's side: D-1227 and [the AI server page](ai-server.artifact.html) (FT-064). Screens: [E-0724](../../experiments/E-0724-ai-credit-for-v6-how-much-is-left-what-it-costs-buying-and-r/README.md), accepted (point 3476): concept-art.md "AI credit", [the mock](https://claude.ai/artifact/Fuu3yXZCVkXKYG4NBG2big).
+**The one place for the player's side of AI credit** (D-1103 point 3466). The server's side: D-1227 and [the AI server page](ai-server.artifact.html) (FT-064). Screens: [E-0724](../../experiments/E-0724-ai-credit-for-v6-how-much-is-left-what-it-costs-buying-and-r/README.md), accepted (point 3476): concept-art.md "AI credit", [the mock](https://claude.ai/artifact/NxosByDH3MqXz8xj6c2gmG).
 
 ## Settled (the designer)
 
@@ -8,7 +8,7 @@
 - **Charged by what the call really used, never a flat fee** (point 871), **as a price per million tokens, like OpenAI's own price list** (point 3466).
 - Sold on Steam only at first; $10 buys about $4 of our spend at the provider (D-1217), so our price is 2.5 times the provider's.
 - Each bought copy brings $2 of our spend, the same as $5 at the shop (points 896, 897).
-- Never expires; a failed or refused call is free; no spend cap; the balance is always on screen, each call's charge in the AI log (D-1227). **An unused pack can be returned within 14 days, nothing else** (point 3471, amends D-1227).
+- Never expires; a failed or refused call is free; no spend cap; the balance is always on screen, each call's charge in the AI log (D-1227). **An unused pack can be returned within 14 days, nothing else** (point 3471, amends D-1227); that is written in the terms and conditions, not on the buying screen (point 3699).
 - The game plays fully offline; out of credit it offers to go on offline or to buy more (point 893). A switch for each use of the AI (FT-086).
 
 ## The price list (point 3471)

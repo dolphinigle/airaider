@@ -1,0 +1,148 @@
+{
+ "ids": [
+  "e5325-4",
+  "e5326-4",
+  "e5327-3",
+  "e5328-3",
+  "e5329-4",
+  "e5330-3",
+  "e5331-3",
+  "e5332-4",
+  "e5333-3",
+  "e5334-4",
+  "e5335-4",
+  "e5336-3",
+  "e5337-3",
+  "e5338-4",
+  "e5339-3",
+  "e5340-4",
+  "e5341-4",
+  "e5342-4",
+  "e5343-3",
+  "e5344-4",
+  "e5345-4",
+  "e5346-4",
+  "e5347-4",
+  "e5348-4",
+  "e5349-4",
+  "e5350-3",
+  "e5351-3",
+  "e5352-3",
+  "e5353-3",
+  "e5354-3",
+  "e5355-4",
+  "e5356-3",
+  "e5357-4",
+  "e5358-3",
+  "e5359-3",
+  "e5360-4",
+  "e5361-4",
+  "e5362-4",
+  "e5363-3",
+  "e5364-3",
+  "e5365-4",
+  "e5366-3"
+ ],
+ "faults": [
+  {
+   "id": "e5326-4",
+   "fault": "Nala slams the heavy door from inside, so a view from the yard on his face hides her behind it, and the hand caught in the door is unclear.",
+   "set": {
+    "view": "side-on at the door's edge, his hand caught in the gap, her pushing from inside, him outside in the yard"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e5332-4",
+   "fault": "The place is called a zoo yard, but the story is set in the fort's Beast Pens with their Iron Enclosures.",
+   "set": {
+    "place": "the fort's Beast Pens, with a pile of broken iron cages"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e5338-4",
+   "fault": "The story turns on us showing the builder every lock, but only the builder is in people; the one showing him is missing, and so is the woman in the lead.",
+   "set": {
+    "people": [
+     [
+      "the merc showing the lock",
+      "southerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the Kingdom's builder",
+      "westerner",
+      "man",
+      "bear",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e5358-3",
+   "fault": "The goblins who nail the saws and sickles to their wagon are missing from people, and nothing in the plan shows the spiked wagon.",
+   "set": {
+    "people": [
+     [
+      "the toolmaker",
+      "easterner",
+      "man",
+      "bara",
+      ""
+     ],
+     [
+      "a merc come for the order",
+      "catfolk",
+      "woman",
+      "curvy",
+      "cat, long black hair"
+     ],
+     [
+      "a goblin nailing saws to the wagon, much smaller than the others",
+      "orc",
+      "man",
+      "slender",
+      ""
+     ]
+    ],
+    "view": "from the workshop, onto the road and the goblins' wagon spiked with saws and sickles"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e5360-4",
+   "fault": "The ogre who wins the eating contest is missing from people; only a stuffed orc and the butcher are shown.",
+   "set": {
+    "people": [
+     [
+      "the winning ogre, much bigger than the others",
+      "orc",
+      "man",
+      "musclegut",
+      ""
+     ],
+     [
+      "the stuffed orc raider",
+      "orc",
+      "man",
+      "musclegut",
+      ""
+     ],
+     [
+      "the angry butcher",
+      "northerner",
+      "woman",
+      "voluptuous",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  }
+ ]
+}

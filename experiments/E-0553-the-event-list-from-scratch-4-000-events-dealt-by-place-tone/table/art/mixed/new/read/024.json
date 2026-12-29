@@ -1,0 +1,42 @@
+{
+ "ids": [
+  "n0384t4b-3",
+  "n0386t2-4",
+  "n0386t2b-3",
+  "n0386t3-4",
+  "n0386t3b-3",
+  "n0386t4-4",
+  "n0386t4b-3",
+  "n0530t2-4",
+  "n0530t2b-3",
+  "n0530t3-4",
+  "n0530t3b-3",
+  "n0530t4-4",
+  "n0530t4b-3",
+  "n0592t2-4",
+  "n0592t2b-3",
+  "n0592t3-4",
+  "n0592t3b-3",
+  "n0592t4-4",
+  "n0592t4b-3"
+ ],
+ "faults": [
+  {
+   "id": "n0384t4b-3",
+   "fault": "The hall's big thing, the carved bed bay with snow-white curtains and a golden cover, is left out, so the Hospital shows no bed at all.",
+   "set": {
+    "place": "a calm white brick hall, gentle blue walls with gold trim, tall windows over pots of healing herbs, a carved bed bay like a little house with snow-white curtains and a golden cover at the back on the right, a tall glass case of green healing plants at the back on the left, a silver basin on a stand in front"
+   },
+   "serious": 2
+  },
+  {
+   "id": "n0386t4-4",
+   "fault": "The merc has already walked out of the shop when the trader buys her cloak, but the plan looks in from the doorway and sets the sale inside the shop.",
+   "set": {
+    "place": "the fort passage just outside the open door of an elegant white brick shop, through the door dusty rose walls with gold trim and a big bay window with a long rail of finished gowns in ruby, gold and sapphire",
+    "view": "medium, from the passage, the two in front of the open shop door"
+   },
+   "serious": 3
+  }
+ ]
+}

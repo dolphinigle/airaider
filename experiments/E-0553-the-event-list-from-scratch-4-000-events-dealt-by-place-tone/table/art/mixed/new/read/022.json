@@ -1,0 +1,66 @@
+{
+ "ids": [
+  "n0306t4b-3",
+  "n0313t2-4",
+  "n0313t2b-3",
+  "n0313t3-4",
+  "n0313t3b-3",
+  "n0313t4-4",
+  "n0313t4b-3",
+  "n0314t2-4",
+  "n0314t2b-3",
+  "n0314t3-4",
+  "n0314t3b-3",
+  "n0314t4-4",
+  "n0314t4b-3",
+  "n0339t2-4",
+  "n0339t2b-3",
+  "n0339t3-4",
+  "n0339t3b-3",
+  "n0339t4-4",
+  "n0339t4b-3",
+  "n0340t2-4",
+  "n0340t2b-3",
+  "n0340t3-3",
+  "n0340t3b-3",
+  "n0340t4-4",
+  "n0340t4b-3",
+  "n0342t2-4",
+  "n0342t2b-3",
+  "n0342t3-4",
+  "n0342t3b-3",
+  "n0342t4-4"
+ ],
+ "faults": [
+  {
+   "id": "n0314t4b-3",
+   "fault": "The neighbour is the one he told the joke to, and she passed it on down the table. Here she whispers it back to him herself, so the joke never seems to have gone round.",
+   "set": {
+    "people": [
+     [
+      "the merc hearing his own joke come back, bursting into laughter, aged 31",
+      "catfolk",
+      "man",
+      "hunk",
+      "black panther"
+     ],
+     [
+      "the neighbour he first told it to, on his one side, giggling behind her hand, aged 33",
+      "elf",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the merc on his other side, whispering the joke in his ear, aged 35",
+      "northerner",
+      "man",
+      "bara",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  }
+ ]
+}

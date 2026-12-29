@@ -1,0 +1,225 @@
+{
+ "ids": [
+  "e0504-4",
+  "e0505-4",
+  "e0506-4",
+  "e0507-3",
+  "e0508-4",
+  "e0509-3",
+  "e0510-3",
+  "e0511-3",
+  "e0512-4",
+  "e0513-4",
+  "e0514-3",
+  "e0515-3",
+  "e0516-3",
+  "e0517-3",
+  "e0518-4",
+  "e0519-4",
+  "e0520-3",
+  "e0521-3",
+  "e0522-4",
+  "e0523-3",
+  "e0524-3",
+  "e0525-3",
+  "e0526-3",
+  "e0527-4",
+  "e0528-3",
+  "e0529-3",
+  "e0530-4",
+  "e0531-4",
+  "e0532-3",
+  "e0533-3",
+  "e0534-3",
+  "e0535-4",
+  "e0536-3",
+  "e0537-4",
+  "e0538-3",
+  "e0539-3",
+  "e0540-3",
+  "e0541-3",
+  "e0542-3",
+  "e0543-3",
+  "e0544-4",
+  "e0545-3",
+  "e0546-3",
+  "e0547-4",
+  "e0548-3",
+  "e0549-4",
+  "e0550-4",
+  "e0551-4",
+  "e0552-3",
+  "e0553-4",
+  "e0554-4",
+  "e0555-3",
+  "e0556-3",
+  "e0557-4",
+  "e0558-3",
+  "e0559-3",
+  "e0560-4",
+  "e0561-4",
+  "e0562-4",
+  "e0563-4",
+  "e0564-3",
+  "e0565-3",
+  "e0567-4",
+  "e0568-4",
+  "e0569-3",
+  "e0570-3",
+  "e0571-3",
+  "e0572-4",
+  "e0573-3",
+  "e0574-3",
+  "e0575-3",
+  "e0576-4",
+  "e0577-4",
+  "e0578-4",
+  "e0579-3",
+  "e0580-4",
+  "e0581-3",
+  "e0582-3",
+  "e0583-4",
+  "e0584-4",
+  "e0585-3",
+  "e0586-3",
+  "e0587-3",
+  "e0588-4",
+  "e0589-3",
+  "e0590-4",
+  "e0591-4",
+  "e0592-3",
+  "e0593-4",
+  "e0594-4",
+  "e0595-4",
+  "e0596-4",
+  "e0597-4",
+  "e0598-4",
+  "e0599-3",
+  "e0600-4",
+  "e0601-4",
+  "e0602-3",
+  "e0603-4",
+  "e0604-3"
+ ],
+ "faults": [
+  {
+   "id": "e0504-4",
+   "fault": "The army blocking the road is the point of the story, but the plan shows only a halted cart and a few people behind.",
+   "set": {
+    "place": "a hedged country lane blocked by a marching army, a food cart halted behind it",
+    "view": "from the cart, over the food, to the army ahead",
+    "behind": "a crowd"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e0506-4",
+   "fault": "The god of the hunt, whom the story turns on, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "a guard at the gate",
+      "westerner",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "a merc roused from sleep",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "loose blonde hair, golden dragon horns and a long heavy eastern dragon tail, gold scales, fluffy blonde fur tuft"
+     ],
+     [
+      "the god of the hunt, riding across the sky with his hounds",
+      "elf",
+      "man",
+      "bara",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0536-3",
+   "fault": "The god of fire, who hammers side by side with Takeshi, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Takeshi, the former smith",
+      "easterner",
+      "man",
+      "musclegut",
+      ""
+     ],
+     [
+      "the god of fire, hammering at the second anvil",
+      "dragonkin",
+      "man",
+      "bara",
+      "red dragon, tail with a flame at the tip"
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e0543-3",
+   "fault": "The story is in the pump hall of the great dam, but the place is a mill floor.",
+   "set": {
+    "place": "the pump hall of a great dam, with gears, water channels and broken clockwork guards"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0549-4",
+   "fault": "The story is at the Whipping Yard, but the place is an indoor pillory hall.",
+   "set": {
+    "place": "a desk at the gate of an open whipping yard with wooden posts",
+    "hour": "noon, bright sun"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0552-3",
+   "fault": "The cast puts a man in the lead and the story does not say otherwise, but the miller's helper, the only person in front, is a woman.",
+   "set": {
+    "people": [
+     [
+      "the miller's helper",
+      "orc",
+      "man",
+      "hunk",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e0603-4",
+   "fault": "The demon prince, whom the story turns on, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Elowen, the beautiful merc",
+      "elf",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the demon prince, courting her",
+      "dragonkin",
+      "man",
+      "hunk",
+      "black dragon, smooth tail"
+     ]
+    ]
+   },
+   "serious": 4
+  }
+ ]
+}
