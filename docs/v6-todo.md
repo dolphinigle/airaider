@@ -25,11 +25,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-<<<<<<< HEAD
-| B1 | **Sprites of the mercs and thralls** | mercs and fighting thralls drawn; about 1,360 sheets of working thralls left | in work ([E-0710](../experiments/E-0710-the-cast-mended-varied-work-pictures-fewer-bells-the-missing/README.md)) |
-=======
 | B1 | **Sprites of the mercs and thralls:** all drawn and accepted (pt 3733) but nine heavy men, whose splash is drawn once more first | 9 | to do ([late-fixes.md](../experiments/E-0710-the-cast-mended-varied-work-pictures-fewer-bells-the-missing/body/late-fixes.md)) |
->>>>>>> f19a2d1ee (v6 list: the merc and thrall sprites are drawn, nine men left (B1))
 | B7 | **Decorations for the fort's rooms:** one for every goal and achievement (pt 3770), one slot a room, for looks only (pts 2894, 3736, 3769) | 157 | in work, folder 3: drawn like the people (pt 3771); nine samples wait for the designer, then the list ([E-0740](../experiments/E-0740-fort-decorations-for-v6-the-art-style-then-one-for-every-goa/README.md), FT-145) |
 | B25 | **A second picture for every event,** so a man and a woman lead in turn; after it one with men only | 6,081, then about 5,000 | the first in work, the second paused (pt 3693, [E-0553](../experiments/E-0553-the-event-list-from-scratch-4-000-events-dealt-by-place-tone/README.md)) |
 
