@@ -8,7 +8,9 @@ def cells(R,n): return [q for q in zip([0]+[r[1] for r in R],[r[0] for r in R]+[
 def cut(i):
     """a figure that reaches over its cell's line is taken whole: every connected piece goes to the cell that holds most of it"""
     from scipy import ndimage as nd
-    im=np.asarray(Image.open(f'raw/pics/sheet-{i}.png').convert('RGB')); cy=mk.cyan_of(im); H,W=cy.shape; A=np.array(mk.key_sheet(im)[0]); A[cy]=0; o={}
+    im=np.asarray(Image.open(f'raw/pics/sheet-{i}.png').convert('RGB')); cy=mk.cyan_of(im); H,W=cy.shape; A=np.array(mk.key_sheet(im)[0]); o={}
+    f=im.astype(np.float32); K=np.median(f[2:12].reshape(-1,3)[::7],0) if np.abs(np.median(f[2:12].reshape(-1,3)[::7],0)-(255,0,255)).sum()<90 else np.array((255,0,255),np.float32)
+    back=np.sqrt(((f-K)**2).sum(2))<130; solid=nd.distance_transform_edt(~(back|cy))>=3; A[solid,:3]=im[solid]; A[solid,3]=255; A[cy]=0   # what is plainly not the background stays as drawn: the key takes dark plum cloth for shaded magenta (D-1103 point 3695)
     rows=cells(runs(cy.mean(1)>.5),H); assert len(rows)==3,(i,rows); Z=np.zeros((H,W),np.int32); N=[]
     for n,((a,b),P) in enumerate(zip(rows,POSE)):
         C=cells(runs(cy[a+6:b-6].mean(0)>.6),W); assert len(C)==len(P),(i,P[0],C)
