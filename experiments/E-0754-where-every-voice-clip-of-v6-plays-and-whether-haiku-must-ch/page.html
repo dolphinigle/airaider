@@ -50,12 +50,12 @@ ul{margin:8px 0 0;padding-left:20px}li{margin:5px 0}
 <div class="bar" style="--v:3.8%;--c:var(--mut)"><span>Always a plain Telling clip</span><b>4 in 100 wrong</b><i></i></div>
 <div class="bar" style="--v:27%;--c:var(--red)"><span>One clip for each place</span><b>27 in 100 wrong</b><i></i></div>
 <p class="note">Always Telling is rarely wrong, but then you hear the same three clips on every line, and most of the recorded feelings would never play.</p></div>
-<div><span class="big">352,000 lines</span><p>342,000 of the mercs and thralls, 10,000 greetings of the envoys. In work.</p>
+<div><span class="big">342,000 lines</span><p>of the mercs and thralls. Answers to a click always have their own kind, so they aren’t read. In work.</p>
 <span class="big" style="margin-top:18px">1 in 100 wrong</span><p>on 600 more lines, now that Haiku is told who is speaking.</p></div></div>
 <p style="margin-top:14px">The expression also gives the face and the pose under the bubble: Laughing smiles, Worried looks worried.</p>
 <h2>What else is missing</h2>
 <div class="scroll"><table class="stack"><thead><tr><th>What</th><th>How many</th><th>Who does it</th></tr></thead><tbody>
-<tr><td><b>Voices for the envoys.</b> Only their greeting on the faction page is heard</td><td>18: a man and a woman for each faction</td><td>Opus writes, Gemini records, about $0.40 (double from 1 January)</td></tr>
+<tr><td><b>Voices for the envoys.</b> Only their greeting on the faction page is heard</td><td>18 voices, ten clips each: five for favour under 10, five from 10 on</td><td>Opus writes, Gemini records, about $0.30 (double from 1 January)</td></tr>
 <tr><td><b>What a captive says</b> when uncovered</td><td>about 200 lines</td><td>Opus</td></tr>
 <tr><td><b>A voice for each person at a curio,</b> one of ours that suits them</td><td>1,457 people</td><td>Haiku</td></tr>
 <tr><td><b>Sounds of the new quest places</b> (not voices; I found it on the way). The words that choose footsteps and curio sounds still belong to v5’s places</td><td>4,320 rooms, 4,680 curios</td><td>Haiku</td></tr>
@@ -74,7 +74,7 @@ const play=async(k,b)=>{const c=(await load(who))[k];if(!c)return;let i=Math.flo
 const btn=(k,l)=>`<button class="play" data-k="${e(k)}">${e(l||k)}<small>press to hear</small></button>`;
 const W=()=>D.who.find(x=>x.id===who);
 function row(r){const x=r.ex&&r.ex[who],gone=r.ex&&!x;let left,ex='';
- if(r.sp==='envoy')left='<span class="off">By the line, voice to make</span>';
+ if(r.sp==='envoy')left='<span class="off">Voice still to make</span>';
  else if(gone)left='<span class="off">Thralls: nothing</span>';
  else if(r.kind===null)left='<span class="off">Silent</span>';
  else if(r.kind==='line')left=x?btn(x[1],'By the line: '+x[1]):'<span class="off">By the line</span>';

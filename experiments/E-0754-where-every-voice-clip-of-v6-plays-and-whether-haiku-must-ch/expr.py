@@ -1,5 +1,5 @@
 """Haiku reads every written line once and gives it its expression: one of the 19 kinds of trial.py (the clip that plays; the face and the pose follow from it).
-python3 expr.py run [--lanes 16] [--voices "a;b"] | envoys | left | final | judge N
+python3 expr.py run [--lanes 16] [--voices "a;b"] | left | final | judge N
 raw/expr/<file>.jsonl: [key, sex, number, kind] a line, resumes. final/<archetype>.json: {moment: {man: [kind, ...], woman: [...]}} in the order of E-0684 final/."""
 import json, sys, re, time, random, threading, collections, pathlib
 from concurrent.futures import ThreadPoolExecutor
@@ -22,8 +22,6 @@ def items(f):
         if not m.startswith(FIXED): I += [('lines', m, s, i, t) for s, l in x.items() for i, t in enumerate(l)]
     for k, x in d['own'].items(): I += [('own', f'{k}/{m}', s, i, t) for s, ms in x.items() for m, l in ms.items() if m.startswith(OWN) for i, t in enumerate(l)]
     return v, I
-def envoys():
-    P = {}; F = json.loads((next(H.parent.glob('E-0753*')) / 'lines.json').read_text()); return F
 def have(p): return {tuple(json.loads(l)[:3]): json.loads(l)[3] for l in p.read_text().splitlines()} if p.exists() else {}
 lock = threading.Lock(); stat = collections.Counter(); usd = [0.0]; t0 = time.time()
 def call(p, who, part):

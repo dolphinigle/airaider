@@ -47,4 +47,4 @@ Haiku should read every written line once. The places wait for the designer.
 
 ## Next
 
-**The run (points 3879 to 3881), `expr.py`:** 341,964 lines (the everyday remark is out; the three dispositions whose lines are written again wait for B37), up to 100 lines of one personality a call, told who they are and how they talk. First two personalities, 3,760 lines: 7 of 600 plainly wrong (1.2%), $0.10, 74 s at twelve at once. `run` goes on after a stop; `judge N`, `final` (-> `final/<archetype>.json`, in the order of E-0684 `final/`). Then the envoys' greetings, their 18 voices, the captives' line.
+**The run (points 3879 to 3881), `expr.py`:** 341,964 lines (the everyday remark is out; the three dispositions whose lines are written again wait for B37), up to 100 lines of one personality a call, told who they are and how they talk. First two personalities, 3,760 lines: 7 of 600 plainly wrong (1.2%), $0.10, 74 s at twelve at once. `run` goes on after a stop; `judge N`, `final` (-> `final/<archetype>.json`, in the order of E-0684 `final/`). The envoys' greetings are not read: their ten clips go by favour (point 3881, FT-178). Then the 18 voices, the captives' line.

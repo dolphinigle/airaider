@@ -66,6 +66,6 @@ P = [
  ('A new Prestige tier', 'prestige/tier-1.jpg', [
   r('Five to eight people in the hall', LINE, 'prestige/Tier 10 | Popular', 1, 'The first three are heard, one after the other. Press the others.')]),
  ('The Embassy', 'screens/building-13-embassy-faction.jpg', [
-  r('The envoy greets you as the bubble pops out', LINE, 'envoy', 0, 'A voice of their own, a man’s and a woman’s for each faction: still to make.')])])]
+  r('The envoy greets you as the bubble pops out', 'Any', 'envoy', 0, 'One of ten clips of their own: five while favour is under 10, five from 10 on.')])])]
 RULES = ['One voice at a time. The next one waits, or is dropped if it would come late.', 'One clip as somebody starts to speak, none for the rest of the line.', 'Never the same take twice in a row.', 'By the line: Haiku gives every written line its expression beforehand, and that picks the clip, the face and the pose. When the AI writes a line in the game, it gives the expression with it.', 'Lines the player types: a question gets Asking, all others Telling.']
 NONE = 'No voice at all: a fight begins, a friend falls, the fight is won (you turned these down). New: selling somebody, sending somebody away, End week, the calendar, goals and menus.'
