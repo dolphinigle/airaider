@@ -19,7 +19,7 @@ WO=[('curvy','Curvy','An hourglass: full bust, clear waist, round hips. The comm
 ('slender','Slender','Tall and willowy: long legs, narrow waist, slim arms.','No big curves and no clear muscle.','a tall, willowy build: long legs, a narrow waist, light muscle'),
 ('voluptuous','Voluptuous','A very full bust first, with wide hips and a soft waist.','The bust is what you notice. In Thick it is the legs.','a voluptuous build: a very full bust, wide hips, soft strong thighs'),
 ('thick','Thick','Full, strong thighs and wide hips, with a flat stomach.','A little heavier in the legs than Curvy, never huge. No belly.','a thick build: full strong thighs, wide hips, a clear waist, a flat stomach'),
-('plump','Plump','Soft and heavy all over: a round belly, full cheeks, soft arms.','She has a belly. It is the women\'s Chubby.','a plump, soft build: a round belly, full cheeks, broad hips and soft thighs'),
+('plump','Plump','A chubby woman, like a friendly innkeeper: evenly soft all over, full cheeks, soft arms, a thick waist.','The softness is spread evenly from bust to hips. Moderate, never very fat, and never a round belly that stands out: she must not look pregnant.','a chubby woman\'s build: pleasantly soft all over, full cheeks, soft round arms, a full bust, a thick soft waist flowing evenly into broad hips and full thighs'),
 ('toned','Toned','Slim, firm and fit: a flat stomach with only a hint of muscle.','Most women with muscle are Toned.','a toned build: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms'),
 ('muscular','Muscular','Clean muscle: defined abs, visible muscle on arms and legs. Still sexy.','Never hyper-muscular. A full six-pack is always Muscular; Toned has only hints.','a muscular build: clean, clearly visible muscle on the arms and legs, defined abs, a sexy, feminine figure'),
 ('mature','Mature','A woman in her late thirties to fifties, seasoned and still beautiful.','Her face shows it: lines at the eyes and mouth, or grey in the hair. Any figure.','a mature woman of fifty, whose face shows it: lines at the eyes, lines beside the mouth; then her own figure')]
@@ -83,7 +83,7 @@ A body is what a stranger sees first, before clothes and face. Every merc and th
 
 - Go by the picture: what is the first thing you notice?
 - **Mature goes first.** If the face clearly shows age, the body is Mature, whatever the figure.
-- Then a belly: Plump for a woman; Beefy, Burly or Chubby for a man.
+- Then softness: a woman who is chubby all over is Plump; a man with a belly is Beefy, Burly or Chubby.
 - Then clear muscle: for a woman, defined abs and visible muscle on arms and legs are Muscular, only a hint of muscle is Toned. Then what is largest: the bust is Voluptuous, the thighs are Thick.
 - Everybody is a grown adult and attractive in every body. No body is a joke.
 
@@ -91,7 +91,7 @@ A body is what a stranger sees first, before clothes and face. Every merc and th
 
 {tab('woman',WO)}
 
-**Athletic is gone:** its women are Toned, a few Muscular. **The old Thick was described with a round belly:** that is Plump now. Thick is full thighs and wide hips with a flat stomach, as drawn on the Orc fire-burst leaper and the European ore-sledge hauler ("borderline thick which is good enough"; thicker tests were "too thick").
+**Athletic is gone:** its women are Toned, a few Muscular. **The old Thick was described with a soft, heavier body:** that is Plump now. Thick is full thighs and wide hips with a flat stomach, as drawn on the Orc fire-burst leaper and the European ore-sledge hauler ("borderline thick which is good enough"; thicker tests were "too thick").
 
 ## Men
 
