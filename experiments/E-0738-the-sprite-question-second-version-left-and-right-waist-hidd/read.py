@@ -4,6 +4,7 @@ FX/raw, turned into data by code (build), so a better rule never needs a new rea
   python3 -B read.py build [names]             FX/raw -> FX/data/<sheet>.json, FX/points.json (all), FX/failed.json
   python3 -B read.py overlay names             FX/overlay/<sheet>.jpg"""
 import glob, queue, random, threading; from fxlib import *; from cuts import load
+F.END.update(vessel='emit', flat='tip'); F.SWINGERS.add('flat')
 G = [NM[:5], NM[5:10], NM[10:]]; RAW, DATA, OVER = FX + '/raw', FX + '/data', FX + '/overlay'; [os.makedirs(d, exist_ok=True) for d in (RAW, DATA, OVER)]
 ART = {'work': 'a', 'work-b': 'b'}; EXTRA = ['crown', 'shoulderF', 'shoulderB', 'footR', 'footL']; CORE = {'crown': .06, 'head': .24, 'neck': .42, 'chest': .5, 'belt': .68}   # E-0634 endtoend.py: where they are on a standing chibi
 UP = {'idle', 'talk', 'walk', 'walk-b', 'windup'}; _T = {}; SLOTS = threading.Semaphore(int(os.environ.get('SLOTS', 6)))     # never more than 3 calls at once; two more threads make the next pictures ready
@@ -81,7 +82,7 @@ def frame(n, c, fr, at, flags, tmp):
             if p: P[k] = p
     fx = {'points': {k: [P[k][0] / W, P[k][1] / H] for k in F.BODY if k in P}, 'items': [], 'sources': []}; ih = []
     for it in [i for i in c.get('items') or [] if isinstance(i, dict)][:2]:
-        q = {'slot': 'off' if fx['items'] and fx['items'][0]['slot'] == 'main' else 'main', 'shape': it.get('shape')} if it.get('slot') not in ('main', 'off') or any(i['slot'] == it['slot'] for i in fx['items']) else {'slot': it['slot'], 'shape': it.get('shape')}; mine = {'hand': it.get('hand') if it.get('hand') in ('L', 'R', 'both') else None}
+        q = {'slot': 'off' if fx['items'] and fx['items'][0]['slot'] == 'main' else 'main', 'shape': it.get('shape')} if it.get('slot') not in ('main', 'off') or any(i['slot'] == it['slot'] for i in fx['items']) else {'slot': it['slot'], 'shape': it.get('shape')}; mine = {'hand': it.get('hand') if it.get('hand') in ('L', 'R', 'both', 'body', 'none') else None, 'rests': put(it.get('rests'), 'rests', .1)}; how.pop('rests', None)
         for k in ('grip', 'base', 'tip', 'head', 'emit', 'face', 'rim', 'strike', 'swing'):
             v = it.get(k)
             if not num(v): continue
@@ -104,7 +105,7 @@ def frame(n, c, fr, at, flags, tmp):
         e = F.END[q['shape']]
         if m.get(e) == 'failed': m[e] = 'moved' if any(x.startswith(f'{n}: {q["shape"]} {e} pulled') for x in fl) else 'failed'
         if q.get('baseFrom') == 'code': m['base'] = 'code'
-        q['hand'] = m.pop('hand', None); q['from'] = m
+        q['hand'] = m.pop('hand', None); w = m.pop('rests', None); w and q.update(rests=w); q['from'] = m
     Q = f['points']
     top, h = bx[1], bx[3] - bx[1]
     # a head read under its own crown's place, a belt above the neck, on a standing figure: the wrong thing was read
@@ -134,7 +135,7 @@ def frame(n, c, fr, at, flags, tmp):
         if A and B: lo.append({'name': str(l.get('name'))[:40], 'root': A, 'end': B, 'from': 'moved' if 'moved' in w else 'read'})
     many = lambda v, name, reach=.06: [z for z in (put(p, name, reach) for p in (v if isinstance(v, list) else [])[:2]) if z]
     ct = c.get('contact') if isinstance(c.get('contact'), dict) else None; cp = put(ct.get('at'), 'contact', .1) if ct else None; w = how.pop('contact', None); f['contact'] = {'at': cp, 'flies': str(ct.get('flies') or 'nothing')[:40], 'from': w} if cp else None
-    f['eyes'] = many(c.get('eyes'), 'eyes', .03); f['leaves'] = many(c.get('leaves'), 'leaves', .1); [how.pop(k, None) for k in ('eyes', 'leaves')]; f['behind'] = [z for z in c.get('behind') or [] if z in ('handL', 'handR', 'main', 'off')]; f['others'] = []; f['guess'] = guess
+    E = [e for e in c.get('eyes') or [] if isinstance(e, list) and len(e) in (2, 3)]; f['eyes'] = many([e[:2] for e in E if len(e) == 2], 'eyes', .03); f['shut'] = many([e[:2] for e in E if len(e) == 3], 'eyes', .03); f['leaves'] = many(c.get('leaves'), 'leaves', .1); [how.pop(k, None) for k in ('eyes', 'leaves')]; f['behind'] = [z for z in c.get('behind') or [] if z in ('handL', 'handR', 'main', 'off')]; f['others'] = []; f['guess'] = guess
     for o in [i for i in c.get('others') or [] if isinstance(i, dict) and num(i.get('box'), 4)][:4]:
         B = [(o['box'][i] - (x0, y0)[i % 2]) / s for i in range(4)]; B = [min(max(B[i], 0), (W, H)[i % 2]) for i in range(4)]
         if B[2] - B[0] > 6 and B[3] - B[1] > 6: f['others'].append({'what': str(o.get('what'))[:30], 'box': B})
@@ -166,6 +167,7 @@ def build(u, tag='', fr=None):
             r = json.load(open(p)); cost += r['meta'].get('usd') or 0; C = {c.get('cell'): c for c in r['answer'].get('cells') or [] if isinstance(c, dict)}
             if k == 0: h, z = r['answer'], r.get('ruler') or 1
             else: same[('', 'work', 'windup')[k]] = r['answer'].get('sameHand')
+            if k == 1 and isinstance(t := r['answer'].get('thing'), dict) and num(t.get('work')) and num(t.get('work-b')): same['thing'] = {'name': str(t.get('name'))[:30], **{n: [(t[n][i] - r['at'][n][i]) / r['at'][n][2] for i in (0, 1)] for n in ('work', 'work-b')}}
             if r['answer'].get('wrong'): wrong.append(str(r['answer']['wrong'])[:160])
             for n in g:
                 if n not in C: miss.append(n); continue
@@ -210,6 +212,8 @@ def overlay(u, out=None, only=None, z=2.0):
             for s in f['sources']: x, y = s['x'] * im.width, s['y'] * im.height; d.rectangle([(x - s['w'] * im.width / 2) * z, (y - s['h'] * im.height / 2) * z, (x + s['w'] * im.width / 2) * z, (y + s['h'] * im.height / 2) * z], outline=(255, 90, 255), width=2); d.text((x * z, y * z), s['type'], fill=(255, 150, 255), font=fo, stroke_width=2, stroke_fill=(0, 0, 0))
             for l in f['loose']: d.line([xy(l['root']), xy(l['end'])], fill=(190, 120, 255), width=3); dot(l['end'], (190, 120, 255), l['name'], 4)
             for p in f['still']: dot(p, (160, 160, 160), '', 4)
+            for e in f['shut']: dot(e, (90, 160, 255), 'shut', 4)
+            for i in f['items']: i.get('rests') and dot(i['rests'], (255, 255, 0), 'RESTS', 7)
             for e in f['eyes']: dot(e, (255, 255, 255), '', 3)
             for o in f['others']: d.rectangle([v * z for v in o['box']], outline=(255, 60, 60), width=2); d.text((o['box'][0] * z + 3, o['box'][1] * z + 2), o['what'], fill=(255, 90, 90), font=fo, stroke_width=2, stroke_fill=(0, 0, 0))
             if f['contact']: dot(f['contact']['at'], (255, 120, 0), 'WORK: ' + f['contact']['flies'], 8)
