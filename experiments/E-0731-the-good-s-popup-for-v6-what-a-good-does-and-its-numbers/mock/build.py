@@ -29,27 +29,22 @@ for l in V['materialLines'].values():
 GONE={'Library','Colosseum','Salon','Hunter\'s Lodge','Training Pit','Training Ground','Discipline Yard','Thrall Mess','Captive Yard','Mess Hall','Tavern','Bathhouse','Laundry','Infirmary','Common Room','Dormitory','Arsenal'}|{b['b'] for b in L if not b['late']}
 item_t={'Map':2,'Healing draught':2,'Smelling salts':2,'Climbing rope':1,'Whetstone':1,'Padded jack':1,'Turn undead scroll':4,'Coating: Melting':4,'Chilling elixir':4,'Blinding smoke':4}
 ld=json.load(open(R+'v5/src/engine/data/ledger.json')); nt={(n,r['label']):r['tier'] for k in('needs','dreads') for n,rr in ld[k].items() for r in rr}
+TXT={l.split(' | ')[0]:l.rstrip('\n').split(' | ')[1:] for l in open(R+'docs/design/goods.txt') if not l.startswith('#')}
 O={}
 for g,x in G.items():
     st=ST[g]; rnd=random.Random(g); U=[]
     for kind,label,b,need in x['users']:
-        if kind=='recipe': u=dict(k='make',g=label,b=b,off=bool(ST[label]['lock']))
+        if kind=='recipe': u=dict(k='make',g=label,b=b,t=G[label]['tier'],off=bool(ST[label]['lock']))
         elif kind=='need':
-            thr=b in('Thrall Mess','Discipline Yard','Captive Yard'); t=nt.get((need.replace('Thrall',''),label),1); u=dict(k='thrall' if thr else 'merc',l=label,b=b,off=b not in GONE or t>3 or (t==3 and rnd.random()<.4))
-        elif kind=='toggle': tg=next(t for t in x['tog'] if t['l']==label and t['b']==b); u=dict(k='tog',l=label,b=b,p=tg['pct'],off=b not in GONE or tg['t']>3)
-        else: u=dict(k='item',l=label,b=b,e=ITEM[label],off=item_t.get(label,3)>2)
-        u['n']=0; U.append(u)
-    lock=bool(st['lock']); stock=0 if lock else st['st']; made=0 if lock else st['made']; used=0 if lock else st['used']
-    act=[u for u in U if not u['off'] and u['k']!='item']; act.sort(key=lambda u:({'merc':0,'thrall':1,'tog':2,'make':3}[u['k']]))
-    if not act: used=0
-    n=min(len(act),max(1,min(4,used//3))) if used else 0
-    if n:
-        w=[rnd.uniform(.6,1.4) for _ in range(n)]; q=[max(1,int(used*k/sum(w))) for k in w]; q[0]+=used-sum(q)
-        for u,k in zip(act,q): u['n']=k
-    h=[stock]
-    for _ in range(7): h.append(max(0,h[-1]-(made-used)+rnd.randint(-6,7)))
-    mk=x['makers'][0]
-    O[g]=dict(t=x['tier'],b=mk[0],inp=mk[2],st=stock,made=made,used=used,lock=int(lock),h=h[::-1],U=U,bt=sorted(TB.get(g,[])),gold=[0,4,6,8,10][x['tier']])
+            thr=b in('Thrall Mess','Discipline Yard','Captive Yard'); t=nt.get((need.replace('Thrall',''),label),1); u=dict(k='thrall' if thr else 'merc',l=label,b=b,t=t,off=b not in GONE or t>3 or (t==3 and rnd.random()<.35))
+        elif kind=='toggle': tg=next(t for t in x['tog'] if t['l']==label and t['b']==b); u=dict(k='tog',l=label,b=b,p=tg['pct'],t=tg['t'],off=b not in GONE or tg['t']>3 or (tg['t']==3 and rnd.random()<.5))
+        else: u=dict(k='item',l=label,b=b,e=ITEM[label],t=item_t.get(label,3),off=item_t.get(label,3)>2)
+        u['n']=rnd.randint(3,6); u['on']=0; U.append(u)
+    lock=bool(st['lock']); act=[] if lock else [u for u in U if not u['off'] and u['k']!='item']
+    for u in act: u['on']=int(u['k'] in('merc','thrall') or (u['k']=='tog' and rnd.random()<.6))
+    for u in rnd.sample([u for u in act if u['k']=='make'],min(3,sum(u['k']=='make' for u in act))): u['on']=1
+    used=sum(u['n'] for u in U if u['on']); mk=x['makers'][0]
+    O[g]=dict(t=x['tier'],b=mk[0],inp=mk[2],st=0 if lock else st['st'],made=0 if lock else max(2,used+max(-6,min(9,st['made']-st['used']))),lock=int(lock),nb=int(mk[0] not in GONE),U=U,bt=sorted(TB.get(g,[])),gold=[0,4,6,8,10][x['tier']],f=TXT[g][1],c=TXT[g][0])
 json.dump(O,open('raw/page/data.tmp','w')); open('raw/page/data.js','w').write('window.G='+json.dumps(O,separators=(',',':'),ensure_ascii=False)+';window.ORDER='+json.dumps([[b['b'],[x['n'].lower() for x in b['L'] if x['n'].lower() in O]] for b in L],ensure_ascii=False)); os.remove('raw/page/data.tmp')
 src=glob.glob(R+'experiments/E-0703*/raw/page')[0]; shutil.copy(src+'/mw.woff2','raw/page/'); shutil.copy(src+'/i/ground.webp','raw/page/i/')
 if not os.path.exists('raw/page/i/fort.webp'): Image.open(R+'docs/img/concept-art/screens/fort-2-goods-expanded.jpg').convert('RGB').resize((1920,1080)).save('raw/page/i/fort.webp',quality=82)
