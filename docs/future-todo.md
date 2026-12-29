@@ -1252,14 +1252,14 @@ The designer, verbatim: "pls add note for v6: when in shortage goods priority sh
 
 ## FT-147 — v6: many more newspaper pictures, so adverts and small news are drawn by chance
 
-**Status:** adverts and small news done, the large pictures to do · **Reported:** 2026-12-27 (D-1103 point 2895)
+**Status:** 21 adverts, 9 small news, 6 large pictures accepted; drawing up to 400, 200, 100 · **Reported:** 2026-12-27 (D-1103 point 2895)
 
 The designer: "newspaper engraving is NOT done generating, we want way more so the ads are randomly picked not the same vo erna dn over".
 
 - **What:** the paper's filler (points 2000, 2001, 2017): boxed adverts and unrelated small news, each a Newspaper Engraving with one line of text; and the large picture of a week with no events. The game picks by chance and does not repeat one until the pool is through *(Claude's)*.
-- **How many (point 3727, over 2896):** about 20 adverts and 10 small news for now, more when they are needed (E-0735, `adverts.txt`); the 200, 100 and 50 are no longer asked for.
+- **How many (point 3766, over 3727 and 2896):** 400 adverts, 200 small news, 100 large pictures.
 - **Done (point 3734):** 21 adverts and 9 small news, assets `v6/newspaper/` with `newspaper.json`. How they are drawn and shown: [woodcuts.md](design/woodcuts.md) section 4, E-0735.
-- **Left:** the large picture of a week with no events, a few of them; the accepted one is the mill on `paper-3-no-events-week.jpg`. No children, no young animals; nothing that reads as real company news.
+- **To make more:** E-0735 `HOWTO.md`.
 
 ## FT-148 — v6: a warning before building something nobody can work in
 

@@ -43,4 +43,4 @@ Accepted (point 3734): "yes they match now, very good." 21 adverts and 9 small n
 
 ## Next
 
-More when they are needed: new lines in `adverts.txt`, steps 1 to 3, then copy `raw/ink` and the lines to `v6/newspaper/`. The large picture of a week with no events has no file for the game yet (FT-147).
+**The large pictures: six accepted (points 3762, 3765),** four to a sheet, in the assets as kind `large`. **Now: 400 adverts, 200 small news, 100 large (point 3766)**: tables in `tables/`, then drawn. How to make more, step by step: [HOWTO.md](HOWTO.md).

@@ -9,6 +9,10 @@ import large_measure as M
 T = {r[0]: r[1:] for r in ([c.strip() for c in l.split('|')] for l in open('large.txt') if l.strip() and l[0] != '#')}
 SHEETS = dict(sheet1=['lighthouse', 'mules', 'oasis', 'giant'], sheet2=['cabin', 'lighthouse', 'oasis', 'giant'], sheet3=['cabin', 'giant', 'lighthouse', 'mules'])
 PICK = dict(mules='sheet1', giant='sheet3', cabin='sheet3', lighthouse='sheet3', oasis='sheet2')
+n = None
+for l in open('large.txt'): # the sheets after the third stand in large.txt itself: ## sheet4
+    if l.startswith('## '): n = l[3:].strip(); SHEETS[n] = []
+    elif n and l.strip() and l[0] != '#': SHEETS[n].append(l.split('|')[0].strip()); PICK[SHEETS[n][-1]] = n
 INK, SIZE = (0x3c, 0x1e, 0x08), (1536, 1024) # make.py's brown, measured on the accepted pages
 # the words the accepted mill was painted with (E-0615 prompts/FPE.txt, FPEx.txt)
 def prompt(ks): return f'''A sheet of {len(ks)} engraving-style pictures from an old printed newspaper, 1536 x 1024 pixels, landscape 3:2: two across and two down, all the same size, each 740 x 490 pixels, with plain white gutters between them. The main thing in each is whole, with sky above it.
@@ -17,9 +21,9 @@ def prompt(ks): return f'''A sheet of {len(ks)} engraving-style pictures from an
 
 Each picture is a whole calm scene that fills its rectangle edge to edge, out to four straight sides, the sky too.
 
-Style: drawn by hand like an old newspaper illustration, in black ink on plain white, shaded with parallel lines only and no cross-hatching. Every surface is shaded, the whole sky too: lines close together in the shadows and open in the light. Leaves and bushes are soft stipple dots. A little under half of each picture stays white paper. All are drawn by one hand.
+Style: drawn by hand like an old newspaper illustration, in black ink on plain white, shaded with parallel lines only and no cross-hatching. Every surface is shaded, the whole sky too: lines close together in the shadows and open in the light. Leaves and bushes are soft stipple dots. A little under half of each picture stays white paper. All are drawn by one hand. Everybody drawn is a grown person.
 
-The attached picture shows this hand, at the size and with the pen each of the four is drawn with. Take only that from it: no mill, no river and no ducks.
+The attached picture shows this hand, at the size and with the pen each of the four is drawn with. Take only that from it, not its mill or its ducks.
 
 No words, letters or numbers anywhere.'''
 def mill(): return Image.open('raw/large/accepted-page.png').convert('L').crop((437, 288, 1217, 808))
@@ -39,7 +43,7 @@ if __name__ == '__main__':
     if what == 'sample':
         a = np.asarray(mill().resize((768, 512), Image.LANCZOS)).astype(float); p, i = np.percentile(a, 90), np.percentile(a, 2); Image.fromarray((np.clip((a - i) / (p - i), 0, 1) * 255).astype('u1')).save('style-large-sheet.png')
     if what == 'prompts':
-        for s, ks in SHEETS.items(): open(f'prompts/large-{s}.txt', 'w').write(prompt(ks)) if s == 'sheet3' else None # sheets 1 and 2 were drawn from the table's earlier words
+        for s, ks in SHEETS.items(): None if __import__('os').path.exists(f'prompts/large-{s}.txt') else open(f'prompts/large-{s}.txt', 'w').write(prompt(ks)) # a sheet that has its words keeps them
         json.dump([dict(id=f'large-{k}', concept=T[k][0], artConcept=T[k][1]) for k in T], open('large/table.json', 'w'), indent=1)
     if what == 'finish':
         for k in rest or T: finish(k)
