@@ -72,7 +72,7 @@ def say31(v, text, style):  # 3.1: no made voices, the direction stands before t
     if 'content' not in c or 'parts' not in c['content']: raise RuntimeError('empty '+str(c.get('finishReason')))
     return pcm_wav(b''.join(base64.b64decode(p['inlineData']['data']) for p in c['content']['parts'] if 'inlineData' in p)), r['usageMetadata']
 if __name__ == '__main__':
-    SLOW = '--slow' in sys.argv; T0 = time.time(); lock = threading.Lock(); VF = O/'voices.json'; ids = json.loads(VF.read_text()) if VF.exists() else {}
+    SLOW = '--slow' in sys.argv; nxt = {'38': 0, '31': 0}; done = set(); T0 = time.time(); lock = threading.Lock(); VF = O/'voices.json'; ids = json.loads(VF.read_text()) if VF.exists() else {}
     def log(**k):
         with lock, open(O/'cost.jsonl', 'a') as f: f.write(json.dumps(k)+'\n')
     def mk(n):
@@ -81,8 +81,10 @@ if __name__ == '__main__':
         log(k='voice', n=n, usd=(u['total_input_tokens']*.5+(u['total_output_tokens']+u['total_thought_tokens'])*9)/1e6)
     def one(j):
         p = path(j)
-        if p.exists() or time.time()-T0 > (7200 if SLOW else 240): return
-        if SLOW: time.sleep(20.5)
+        if p.exists() or time.time()-T0 > (7200 if SLOW else 240) or j[3] in done: return
+        if SLOW:
+            with lock: at = nxt[j[3]] = max(time.time(), nxt[j[3]]+6.4)
+            time.sleep(max(0, at-time.time()))
         if j[3] == '38':
             if j[4] not in ids: return
             r = gem.say(ids[j[4]], j[5], j[6]); u = r['usage']; b = gem.wav(r); usd = (u['total_input_tokens']*.5+u['total_output_tokens']*9)/1e6
@@ -92,11 +94,14 @@ if __name__ == '__main__':
         with cf.ThreadPoolExecutor(w) as ex:
             fu = {ex.submit(f, x): x for x in L}
             for q in cf.as_completed(fu):
+                if q.exception() and 'per day' in str(q.exception()).lower().replace('perday', 'per day'): done.add(fu[q][3])
                 if q.exception(): print('FAILED', str(fu[q])[:120], '|', ' '.join(str(q.exception()).split())[:220], flush=True)
     run(mk, [n for n in V if n not in ids], 5)
     parts = [a for a in sys.argv[1:] if a[0] != '-']; L = [j for j in J if not parts or j[0] in parts]
-    if SLOW: first = ['tsundere--woman', 'gentle-giant--man', 'hothead--man', 'crybaby--woman']; L.sort(key=lambda j: (j[0] != 'sets' or j[1] not in first, j[0] not in ('stretch', 'carry')))  # the free tier: 3 a minute
-    a = threading.Thread(target=run, args=(one, [j for j in L if j[3] == '38'], 1 if SLOW else 8)); b = threading.Thread(target=run, args=(one, [j for j in L if j[3] == '31'], 1 if SLOW else 5)); a.start(); b.start(); a.join(); b.join()
+    if SLOW:  # tier 1: 10 a minute a model; the most telling clips first, should the day run out
+        first = ['tsundere--woman', 'gentle-giant--man', 'hothead--man', 'crybaby--woman']; rank = ['stretch', 'carry', 'ways', 'sets', 'sentences', 'same', 'sounds']
+        L.sort(key=lambda j: -1 if j[0] == 'sets' and j[1] in first else rank.index(j[0]))
+    a = threading.Thread(target=run, args=(one, [j for j in L if j[3] == '38'], 3 if SLOW else 8)); b = threading.Thread(target=run, args=(one, [j for j in L if j[3] == '31'], 3 if SLOW else 5)); a.start(); b.start(); a.join(); b.join()
     c = [json.loads(l) for l in open(O/'cost.jsonl')]
     for k in ('voice', '38', '31'): x = [y['usd'] for y in c if y['k'] == k]; print(k, len(x), round(sum(x), 4))
     print('clips', len(J), 'made', sum(path(j).exists() for j in J), round(time.time()-T0), 's')
