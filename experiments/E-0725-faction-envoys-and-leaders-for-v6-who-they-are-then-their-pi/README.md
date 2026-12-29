@@ -201,4 +201,4 @@ Two versions each for the Kingdom and the Elven Woods, Codex, $0, one try each, 
    - **The 1,440 texts from ordinary people** have no envoy, so no opening scene (*Claude's reading* of point 3761).
    - The page: `quest.py` (`text`, `more`, the bubbles), then `python3 envoys.py`; send only `index.html`.
 
-**Asked, not answered:** rewording five quest texts of E-0683 that still name a leaf letter or a fang token (point 3600).
+**Done (point 3764):** the five quest texts of E-0683 that named a leaf letter or a fang token are reworded.
