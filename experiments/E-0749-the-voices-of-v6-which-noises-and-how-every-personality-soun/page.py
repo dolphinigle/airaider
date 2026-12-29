@@ -62,10 +62,10 @@ if all((demo.O/'clips'/f'{k}.wav').exists() for k in quips.J):
     for k, f in K.items(): a, r = check.pcm(f); C[k] = (*check.trim(a, r), r)
     top = max(C[k][1] for k in K); (O/'quips.json').write_text(json.dumps({k: mp3(k) for k in K}))
     new.insert(0, dict(id='quips', name='Quips', lead='The nervous, shy, scared, sad and thankful quips, written again so that they fit in front of any text: no meal, no reason, nobody named. Eight voices you know. First takes, nothing picked.', cols=[], n=4, rows=quips.rows(secs)))
-import full
-if all((demo.O/'clips'/f'{k}.wav').exists() for k in full.J):
-    for n, (i, t) in enumerate(full.tabs(secs, noises)):
-        K = {k: demo.O/'clips'/f'{k}.wav' for k in full.J if k.startswith(i+'_')}
+import full, oneword
+if all((demo.O/'clips'/f'{k}.wav').exists() for k in (*full.J, *oneword.ALL)):
+    for n, (i, t) in enumerate(full.tabs(noises, oneword.now, lambda k: oneword.ALL.get(k+'-word', full.J[k])[2])):
+        K = {k: demo.O/'clips'/f'{k}.wav' for k in map(oneword.now, full.J) if k.startswith(i+'_')}
         for k, f in K.items(): a, r = check.pcm(f); C[k] = (*check.trim(a, r), r)
         top = max(C[k][1] for k in K); (O/f'{i}.json').write_text(json.dumps({k: mp3(k) for k in K})); new.insert(n, t | dict(rows=[r | dict(c=[c | dict(s=secs(c['id'])) for c in r['c']]) for r in t['rows']]))
 h = old[:m.start(1)]+json.dumps(new+D, ensure_ascii=False).replace('</', '<\\/')+old[m.end(1):]
