@@ -20,17 +20,18 @@ def soft(t):   # Plump and the heavy men (29 December 2026): the clothes and the
     t=re.sub(r'\b(?:big|huge|great|large|massive|heavy),? ((?:[a-z]+ )?belly)\b',r'\1',t)   # whatever is left: 'his big muddy belly'
     return t
 for i in ids:
+    if i not in F and i not in MS and not BR.get_old(i): bad.append((i,'NO LINE')); continue
     K='thrall' if '/thrall-' in i else 'merc'; row=dict(F[i]['row'] if i in F else MN[i] if i in MN else BR.R[BR.KEY[i]],id=i); ln=hide(F[i]['splash'] if i in F else MS[i] if i in MS else BR.get_old(i)); ln={**ln,'id':i,'res':ln.get('res',''),'ears':ln.get('ears','')}
     if i in PL: row['body'],row['bodyText']='plump',PL[i]
     row['name']=row['name'].replace('black-leather','black-clad')
-    if i.startswith('wolfkin-man/') and not re.search(r"adult ([\w ]*?)(?:'s)? (?:face|head)",row['face']): a=re.search(r'\b((?:[a-z]+ )?(?:wolf|husky|fox|dog|hound|jackal|coyote))\b',row['face']).group(1); row['face']=f"adult {a} head, "+row['face']
+    if i.startswith('wolfkin-man/') and not re.search(r"adult ([\w ]*?)(?:'s)? (?:face|head)",row['face']): a=re.search(r'\b((?:[a-z]+ )?(?:wolf|husky|fox|dog|hound|jackal|coyote))\b',row['face']); a=a.group(1) if a else 'wolf'; row['face']=f"adult {a} head, "+row['face']
     def mod(t):
         if (t,K) not in MODS: old=sys.argv; sys.argv=['write.py',t,K]; MODS[t,K]=load('w_'+t.replace('-','_')+K,glob.glob(LIB+'/E-0620-*/write.py')[0]); sys.argv=old
         return MODS[t,K]
     S.mod=mod; m=mod(i.split('/')[0]); fem='-woman/' in i; m.M.BODY.update(BODY[fem])
     if fem and row['body']=='mature':   # any figure: her own words
         fig=re.sub(r"^a mature woman's ",'',row['bodyText'].split(', fair')[0]); m.M.BODY['mature']='a mature woman of fifty, the mature lady archetype, whose face shows it: lines at the eyes, lines beside the mouth; a '+', '.join(fig.split(', ')[:4])
-    S.ROW={i:row}; S.PICK=[i]; S.OUT=ME+'/raw/lines/one.json'; json.dump([ln],open(S.OUT,'w'),ensure_ascii=False)
+    S.ROW={i:row}; S.PICK=[i]; S.OUT=ME+'/raw/lines/one-'+str(os.getpid())+'.json'; json.dump([ln],open(S.OUT,'w'),ensure_ascii=False)
     try:
         with contextlib.redirect_stdout(io.StringIO()): S.prompts()
         f=f"{ME}/prompts/{i.replace('/','~')}.txt"; p=open(f).read(); p=soft(p) if row['body'] in('plump','musclegut','bear','chubby') else p; open(f"{ME}/prompts/{PRE}{i.replace('/','~')}.txt",'w').write(re.sub(r'(a furry anthro) (?:striking|handsome|rugged|noble|broad) ',r'\1 ',p)); os.remove(f) if not os.popen(f"git -C {ME} ls-files prompts/{os.path.basename(f)}").read().strip() else os.system(f"git -C {ME} checkout -q -- prompts/{os.path.basename(f)}")
