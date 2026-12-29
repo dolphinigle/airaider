@@ -75,6 +75,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | **Screens: reading old papers (2)**: a year that is over, a year still running | `screens/old-papers-1-year-over.jpg`, `old-papers-2-running-year.jpg` | pt 3540 (pts 3504 to 3533) | [E-0726](../../experiments/E-0726-the-newspaper-list-page-for-v6-where-old-papers-are-found-an/README.md), `prompts/` | [The last screens](https://claude.ai/artifact/CwrTd3mJZh6bN8vhW5fDmH#old-papers), tab Reading old papers |
 | **Screens: the captive list (8 pictures of its mock, the UI guide; no painting)** | `captives-guide/*.jpg` | pt 3459 (pts 3437, 3448, 3452, 3453, 3455) | [E-0723](../../experiments/E-0723-the-captive-list-for-v6-every-captive-on-one-screen-sold-tra/README.md) | [The captive list](https://claude.ai/artifact/CEso4sh45ypq6CHB6VDpFw): the mock |
 | **Screens: AI credit (11 pictures of its mock, the UI guide; no painting)** | `ai-credit-guide/*.jpg` | pt 3476 (pts 3466, 3471) | [E-0724](../../experiments/E-0724-ai-credit-for-v6-how-much-is-left-what-it-costs-buying-and-r/README.md) | [AI credit](https://claude.ai/artifact/Fuu3yXZCVkXKYG4NBG2big): the mock |
+| **Screens: a good's popup (5 pictures of its mock, the UI guide)** | `good-guide/*.jpg` | pt 3663 (pts 3653, 3655, 3658, 3660, 3661) | [E-0731](../../experiments/E-0731-the-good-s-popup-for-v6-what-a-good-does-and-its-numbers/README.md) | [A good's popup](https://claude.ai/artifact/EXhuc9FJegHpeyQ9E2k7Fj): the mock, all 121 goods, and the list of concepts and flavor texts |
 | **Screens: the title screen (1); a new company (7) and its opening story (1)** | `screens/title.jpg`, `screens/start-1..8-*.jpg` | pt 2954 (pts 2928, 2941, 2943, 2946, 2952) | [E-0694](../../experiments/E-0694-starting-a-new-company-the-first-concept-pictures-the-artist/README.md), `prompts/*.txt` | [Starting a new company](https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX), with creating from scratch to click |
 | Art on paper: the line drawings behind the facts (always woodcuts, pt 2516; 11 early ones, 810 to draw) | `paper/*`, `paper/drawings/` | pts 2472, 2476 | E-0663; [art-on-paper.md](art-on-paper.md) | the same page |
 | **Screens: leaving on a quest (3)**: the shout, the march, the squad on the map | `screens/quest-7-shout.jpg`, `quest-8-march.jpg`, `quest-9-on-the-map.jpg` | pt 3324 (pt 3308) | [E-0717](../../experiments/E-0717-leaving-on-a-quest-for-v6-the-shout-the-march-off-and-the-sq/README.md) | [Leaving on a quest](https://claude.ai/artifact/P9Ayc9z2wXVKkkmANByJQL) |
@@ -290,7 +291,7 @@ The fort, the company's home screen, for v6 (pts 2063-2079; the designer asked f
 | `screens/fort-1-busy.jpg` | Week 14, autumn, the mixed company at T3: the full top bar, the icon menus, the layer switch, the goods column with two groups open, two rows of 27 cards sorted by Nature, in the rarity look (pt 2107). |
 | `screens/fort-4-one-row.jpg` | The same with the tray in one row of fifteen cards (pts 2084, 2107), the fort showing down to it. |
 | `screens/fort-2-goods-expanded.jpg` | **The full goods list on paper (accepted, pt 2504; it replaces the solid panel).** The list opens over the right part of the fort as a sheet of plain paper (pt 2536: a drawing clashes with the greyed-out goods), with a little storehouse woodcut behind the top row only (pt 2543). All 122 goods stand by the building that makes them, three columns, the building's picture before its goods: stock large, the week's change under it (green or red), an hourglass with the weeks left on what runs short, red dashes on what is out, a lock on what is not unlocked. At the top left what is out or short, soonest first; at the top right the eye that hides or shows the locked goods. |
-| `screens/fort-6-goods-card.jpg` | The same with a good pressed: its small paper card (stock, weeks left, the building that makes it with its number, each building that uses it with its number). Working mock and notes: E-0669 `mock/play/goods.html`. |
+| `screens/fort-6-goods-card.jpg` | The same with a good pressed: its small paper card (stock, weeks left, the building that makes it with its number, each building that uses it with its number). Working mock and notes: E-0669 `mock/play/goods.html`. **Replaced by "A good's popup" below (pt 3663).** |
 | `screens/fort-3-starter.jpg` | Week 2, spring, the T1 timber fort: the Gate and the Work Yard on the ground, the Dormitory and the War Room above, open plots; four mercs, five goods; five menus open, seven locked (Items hovered: "build a Warehouse"); the top bar only the date and next event, gold, prestige, morale, manpower. |
 | `screens/fort-5-data-view.jpg` | The data view (pt 2217, E-0649), one button away from the pretty view, as in Civilization: the painted fort stays bright, each room filled with one see-through colour for how well it runs (green, amber, red, grey), its name and one big number with its key icon; a row of five buttons over the fort picks what is shown (work, lit; happiness, gold, prestige, injuries). The numbers are examples. Open: it shows no workers, so where the Jobs and Toggles layers go. |
 
@@ -812,6 +813,20 @@ Accepted (point 3459; E-0723). **The [clickable mock](https://claude.ai/artifact
 - **Before the classroom stands** prices are shown but cannot be pressed, and nobody asks for captives.
 - Sending a thrall back to the pens is done from the thrall's own page, not here.
 - *In the mock only:* eight of the sixteen captives, the classroom's 12 work a week, the teachers, both requests.
+
+### A good's popup: notes for the v6 implementor
+
+![A good's popup](../img/concept-art/good-guide/01-not-bought-yet.jpg)
+
+Accepted (point 3663; E-0731). **The [clickable mock](https://claude.ai/artifact/EXhuc9FJegHpeyQ9E2k7Fj) is both the look and how it works** (five pictures of it: `good-guide/`; code in [E-0731](../../experiments/E-0731-the-good-s-popup-for-v6-what-a-good-does-and-its-numbers/README.md) `mock/play/`). Any good pressed anywhere opens it, in place of the small card of `screens/fort-6-goods-card.jpg`. The facts are v5's (`v5/src/web/goodcard.tsx`, `goodInfo`); the words are in [goods.md](goods.md).
+
+- **It only informs** (pt 3658): nothing in it to switch, buy or change. A good pressed in it opens that good's popup.
+- **Head:** the picture, the name with the tier's banner, the flavor text in dark grey (pt 3663), the stock.
+- **This week, at the left, is one sum in one column** (pt 3655): where it is made with +, each use with −, a line, the week's result. The weeks left only when they are few; the market's price as a line of text *(Claude's)*.
+- **What it does, at the right: every use, also the ones still to come** (pt 3655), by kind: Needs, Toggles, Taken along on a quest, Made into, Building.
+- **Not bought yet has another colour** (pt 3658): grey card, dashed edge, a lock and the tier it opens at; what the company has is cream with a firm edge. "Not built" beside a building that does not stand yet, and the crossed circle on a bought use that is switched off, are *Claude's*.
+- *Claude's, accepted with the mock:* the frame is the general dialog's paper between two strips of the building that makes the good, in the colour of the good's tier.
+- *In the mock only:* the week's numbers and what the company has bought.
 
 ### AI credit: notes for the v6 implementor
 

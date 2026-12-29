@@ -12,6 +12,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Raider",
     "id": "envoy-jarldom-i2"
    },
@@ -26,6 +29,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Raider",
     "id": "envoy-jarldom-man2"
    },
@@ -40,6 +46,9 @@
     "new": 1,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Chieftain",
     "id": "envoy-jarldom-man3"
    },
@@ -54,6 +63,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Chieftain",
     "id": "envoy-jarldom-man4"
    }
@@ -70,6 +82,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Raider",
     "id": "envoy-jarldom-woman1"
    },
@@ -84,6 +99,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Chieftain",
     "id": "envoy-jarldom-woman2"
    },
@@ -98,6 +116,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Chieftain",
     "id": "envoy-jarldom-woman3"
    },
@@ -112,6 +133,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Raider",
     "id": "envoy-jarldom-woman4"
    }
@@ -130,6 +154,9 @@
     "new": 1,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Noble",
     "id": "envoy-kingdom-man1"
    },
@@ -144,6 +171,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Knight",
     "id": "envoy-kingdom-g2"
    },
@@ -158,6 +188,9 @@
     "new": 1,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Noble",
     "id": "envoy-kingdom-man3"
    },
@@ -172,6 +205,9 @@
     "new": 3,
     "bear": "{He} is the King's envoy and the guardian of his gate, strictly by the book: a proud, upright bearing, unmoved as stone.",
     "hold": "{his} whole face clearly visible, both eyes on the viewer",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Knight",
     "id": "envoy-kingdom-man4"
    }
@@ -188,6 +224,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Knight",
     "id": "envoy-kingdom-w2"
    },
@@ -202,20 +241,35 @@
     "new": 1,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Noble",
     "id": "envoy-kingdom-woman2"
    },
    {
-    "body": "voluptuous",
+    "body": "curvy",
     "type": "Ojou-sama",
     "who": "A duke’s daughter who was born to give orders.",
     "look": "fair skin, bright golden-blonde hair in big, perfect spiral drill ringlets at both sides of her face and down her back, a large blue ribbon in it, emerald eyes, pink lips, a proud chin",
-    "clothes": "the grandest court gown you can design, white and gold with royal blue ribbons and rows of frills, a wide bell skirt, long sleeves, its bodice one solid piece that covers her fully from the waist up to a high lace collar at her throat, white gloves",
+    "clothes": "the grandest court gown you can design, white and gold with royal blue ribbons and rows of frills, a wide bell skirt that falls straight down from her hips to the floor all round and hides her feet completely, long sleeves, its bodice one solid piece that covers her fully up to a high lace collar at her throat, white gloves",
     "act": "She holds the open letter up at the left between two fingers of one gloved hand, daintily, close before her face, the back of her other hand at her cheek, a proud little smile. We see the back of the parchment, with the King's red wax seal hanging from its lower edge. {His} eyelids are lowered: both {his} eyes look at the lines on the page, not at the viewer. {His} lips are softly parted.",
     "pic": null,
-    "new": 1,
+    "new": 6,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [
+     [
+      "whole figure from head to feet",
+      "whole figure from her hair to the hem of her gown on the floor, standing upright, her head, waist and skirt in one natural line"
+     ],
+     [
+      "Her eyelids are lowered: both her eyes look at the lines on the page, not at the viewer",
+      "Her eyelids are half lowered and both her green eyes are turned to the side, to the letter in her hand, reading it; she does not look at the viewer"
+     ]
+    ],
     "two": "Noble",
     "id": "envoy-kingdom-woman3"
    },
@@ -230,6 +284,9 @@
     "new": 3,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Knight",
     "id": "envoy-kingdom-woman4"
    }
@@ -248,6 +305,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Court",
     "id": "envoy-empire-man1"
    },
@@ -262,6 +322,9 @@
     "new": 3,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Ninja",
     "id": "envoy-empire-man2"
    },
@@ -276,6 +339,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Court",
     "id": "envoy-empire-man3"
    },
@@ -290,6 +356,9 @@
     "new": 3,
     "bear": "{He} is a master ninja of the Empress and her envoy: he appears without a sound, polite in a lazy, teasing way.",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Ninja",
     "id": "envoy-empire-man4"
    }
@@ -306,6 +375,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Court",
     "id": "envoy-empire-woman1"
    },
@@ -320,6 +392,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Court",
     "id": "envoy-empire-woman2"
    },
@@ -334,6 +409,9 @@
     "new": 1,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Ninja",
     "id": "envoy-empire-woman3"
    },
@@ -348,6 +426,9 @@
     "new": 1,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Shrine_maiden",
     "id": "envoy-empire-woman4"
    }
@@ -366,6 +447,9 @@
     "new": 3,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Merchant",
     "id": "envoy-isles-man1"
    },
@@ -374,12 +458,15 @@
     "type": "Big-hearted trader",
     "who": "He gives the first one away and sells you the other ninety-nine.",
     "look": "brown skin, a shaved head, a thick black beard with gold beads, warm dark eyes, a broad, handsome face",
-    "clothes": "the richest master trader’s clothes you can design, layer on layer: a tight teal silk shirt, buttoned shut from the waist up to its high collar, with long sleeves, stretched over his massive chest and arms, over it a long, sleeveless orange-gold brocade coat with a broad embroidered collar, held at his waist by a wide jewelled belt with purses, scales and keys, heavy gold chains, rings on his fingers, close-fitting white trousers, tall soft boots with golden toes",
+    "clothes": "the clothes of a real, very rich trader, simple and well cut, only very tight on so big a man: a plain teal linen shirt, buttoned shut, its long sleeves and chest stretched tight over his muscles with natural folds pulling at the buttons, an orange-gold brocade waistcoat buttoned over it, a broad leather belt with a purse and a ring of keys, plain cream trousers, sturdy brown leather boots, one gold chain, two rings",
     "act": "He holds out a heavy, open pouch of glittering gems to the left, his arm bent, his other thumb hooked in his jewelled belt, and chuckles warmly with one eyebrow raised, as if the deal were already done.",
     "pic": null,
-    "new": 3,
+    "new": 4,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Merchant",
     "id": "envoy-isles-man2"
    },
@@ -394,6 +481,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Pirate",
     "id": "envoy-isles-man3"
    },
@@ -408,6 +498,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Pirate",
     "id": "envoy-isles-man4"
    }
@@ -424,6 +517,9 @@
     "new": 3,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Merchant",
     "id": "envoy-isles-woman1"
    },
@@ -438,6 +534,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Pirate",
     "id": "envoy-isles-woman2"
    },
@@ -452,6 +551,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Merchant",
     "id": "envoy-isles-woman3"
    },
@@ -466,6 +568,9 @@
     "new": 1,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Pirate",
     "id": "envoy-isles-woman4"
    }
@@ -484,6 +589,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Hunter",
     "id": "envoy-tribes-f8"
    },
@@ -498,6 +606,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Hunter",
     "id": "envoy-tribes-man2"
    },
@@ -506,12 +617,15 @@
     "type": "Gentle giant warrior",
     "who": "The shield of the winter camp.",
     "look": "shaggy brown fur, a cream muzzle and chest, warm golden eyes, a thick mane",
-    "clothes": "the coolest heavy leather armour you can design, covered in straps: a thick dark brown leather cuirass that covers his chest and waist, held by dozens of crossing leather straps and belts with iron buckles, layered leather shoulder guards strapped on with more belts, bare furry upper arms with buckled straps round them, long buckled forearm guards, three wide belts one over the other with pouches, dark leather trousers with rows of straps down the thighs, massive fur-lined leather boots, buckled up to the knee; a huge club set with tusks",
+    "clothes": "practical leather armour of a fantasy adventurer, sturdy and well made: a hardened dark brown leather breastplate over a thick, padded green-grey tunic, simple layered leather shoulder guards, laced leather forearm guards, a skirt of broad leather strips to the knee, one wide belt with a pouch and a hunting knife, thick wool trousers, plain, heavy leather boots with fur at the top; a big wooden club with an iron-bound head",
     "act": "He leans on his standing club and holds his other big hand out to the left, palm up, waiting for a yes or a no, grave, calm and steady.",
     "pic": null,
-    "new": 3,
+    "new": 5,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "On his breastplate is the sign of his tribe, a howling wolf's head, primitive tribal art made by his own people: hacked into the thick leather with a knife in a few deep, uneven, jagged cuts, with old white clay left in the grooves, cracked and mostly worn away, crossed by scratches and claw marks. No clean outline anywhere.",
+    "swap": [],
     "two": "Warrior",
     "id": "envoy-tribes-man3"
    },
@@ -520,12 +634,15 @@
     "type": "Noble alpha warrior",
     "who": "The white wolf, whom the whole pack follows into battle.",
     "look": "snow-white fur, a pale grey mask, piercing ice-blue eyes, long white hair tied back with a leather cord",
-    "clothes": "the coolest black leather armour you can design, covered in straps: a close black leather cuirass that covers his massive chest, crossed and wrapped by dozens of narrow belts with silver buckles, one great shoulder guard with a silver wolf’s head, strapped across his chest, his thick furry arms bare with black straps wound round them, buckled gauntlets, belts slung low at different angles over his hips, black leather trousers strapped tight at the thighs, a torn white fur cape, tall black leather boots with buckles all the way up; two great bone-handled axes on his back",
+    "clothes": "cool black leather armour, sleek and practical: a close black leather cuirass that covers his massive chest, buckled at the sides, one great shoulder guard with a silver wolf’s head, held by a single broad strap across his chest, his thick furry arms bare, black leather forearm guards, one wide belt with a silver buckle, plain close black leather trousers, a torn white fur cape, tall, smooth black leather boots with one buckle at the ankle; two great bone-handled axes on his back",
     "act": "He holds his open hand out to the left to seal it, his head high, proud, silent and unblinking.",
     "pic": null,
-    "new": 3,
+    "new": 4,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Warrior",
     "id": "envoy-tribes-man4"
    }
@@ -542,6 +659,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Hunter",
     "id": "envoy-tribes-woman1"
    },
@@ -550,12 +670,15 @@
     "type": "Kuudere spear-warrior",
     "who": "She has never once raised her voice.",
     "look": "pale skin, long, straight silver-white hair, white wolf ears, a white tail, pale blue eyes",
-    "clothes": "the coolest light leather armour you can design, covered in straps: a close white and charcoal leather cuirass up to a high collar, laced and belted with dozens of thin straps and silver buckles, crossed belts over her hips, a strapped leather shoulder guard with white fur, long gloves wound with straps, a short split leather battle skirt, buckled straps round her thighs, tall charcoal leather boots over the knee with buckles all the way up; a long bone spear",
+    "clothes": "cool light leather armour, sleek and practical: a close white and charcoal leather cuirass with a high collar, laced down the front, one leather shoulder guard with white fur, held by a single strap, long plain charcoal gloves, one belt with a small pouch, a short split leather battle skirt, tall, smooth charcoal leather boots over the knee, with fur at the top; a long bone spear",
     "act": "She has said it, and waits, leaning on her spear with one hand, the other open at the left, her face quiet and unreadable.",
     "pic": null,
-    "new": 3,
+    "new": 4,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Warrior",
     "id": "envoy-tribes-woman2"
    },
@@ -570,6 +693,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Hunter",
     "id": "envoy-tribes-woman3"
    },
@@ -578,12 +704,15 @@
     "type": "Wild claw-fighter",
     "who": "The pack’s fastest claws.",
     "look": "tan skin, short, choppy red-brown hair, red-brown wolf ears and tail, green eyes",
-    "clothes": "the coolest fighter’s leather armour you can design, covered in straps: a close, sleeveless dark red-brown leather cuirass that covers her chest and stomach, wrapped by dozens of crossing belts with brass buckles, spiked leather shoulder guards strapped on, her toned arms bare with straps wound round them, belts slung crosswise over her hips, tight leather trousers with one leg full of buckled straps, heavy leather boots, buckled up to the knee; a pair of great iron claws on her hands",
+    "clothes": "cool fighter’s leather armour, light and practical: a close, sleeveless dark red-brown leather cuirass that covers her chest and stomach, buckled at one side, one spiked leather shoulder guard held by a single strap, her toned arms bare, one belt slung low on her hips, plain, tight leather trousers with a knee guard, sturdy, smooth leather boots to the knee with fur at the top; a pair of great iron claws strapped to her hands",
     "act": "She has said it, and waits in a loose fighter’s stance, one clawed hand half raised to the left, her mouth closed, her stare calm and hard.",
     "pic": null,
-    "new": 3,
+    "new": 6,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "Everything {he} wears is plain leather, fur and iron, without any emblem or picture on it.",
+    "swap": [],
     "two": "Warrior",
     "id": "envoy-tribes-woman4"
    }
@@ -602,6 +731,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Suit",
     "id": "envoy-bazaar-man1b"
    },
@@ -616,6 +748,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Suit",
     "id": "envoy-bazaar-h2"
    },
@@ -630,6 +765,9 @@
     "new": 1,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Thief",
     "id": "envoy-bazaar-man3"
    },
@@ -644,6 +782,9 @@
     "new": 1,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Thief",
     "id": "envoy-bazaar-man4"
    }
@@ -660,6 +801,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Suit",
     "id": "envoy-bazaar-woman1"
    },
@@ -674,6 +818,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Thief",
     "id": "envoy-bazaar-woman2"
    },
@@ -688,6 +835,9 @@
     "new": 1,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Suit",
     "id": "envoy-bazaar-woman3"
    },
@@ -702,6 +852,9 @@
     "new": 1,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Thief",
     "id": "envoy-bazaar-woman4"
    }
@@ -720,6 +873,9 @@
     "new": 3,
     "bear": "{He} is the envoy of the woods, quiet and mysterious as a forest spirit, who speaks only in verse. {He} is in the middle of speaking a prophecy, almost under {his} breath, {his} lips a little parted, {his} wide open, gorgeous eyes shining and fixed on the viewer: the most beautiful eyes you can design, large and jewel-bright, with long lashes.",
     "hold": "{his} whole face clearly visible, both eyes on the viewer",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Noble",
     "id": "envoy-woods-man1"
    },
@@ -734,6 +890,9 @@
     "new": 3,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Knight",
     "id": "envoy-woods-man2"
    },
@@ -748,6 +907,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Noble",
     "id": "envoy-woods-man3"
    },
@@ -762,6 +924,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Knight",
     "id": "envoy-woods-man4"
    }
@@ -778,6 +943,9 @@
     "new": 3,
     "bear": "{He} is the envoy of the woods, quiet and mysterious as a forest spirit, who speaks only in verse. {He} is in the middle of speaking a prophecy, almost under {his} breath, {his} lips a little parted, {his} wide open, gorgeous eyes shining and fixed on the viewer: the most beautiful eyes you can design, large and jewel-bright, with long lashes.",
     "hold": "{his} whole face clearly visible, both eyes on the viewer",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Knight",
     "id": "envoy-woods-woman1"
    },
@@ -792,6 +960,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Noble",
     "id": "envoy-woods-woman2"
    },
@@ -806,6 +977,9 @@
     "new": 1,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Noble",
     "id": "envoy-woods-woman3"
    },
@@ -820,6 +994,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Knight",
     "id": "envoy-woods-woman4"
    }
@@ -838,6 +1015,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Official",
     "id": "envoy-throne-man1"
    },
@@ -852,6 +1032,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Dark_knight",
     "id": "envoy-throne-n1"
    },
@@ -866,6 +1049,9 @@
     "new": 1,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Dark_knight",
     "id": "envoy-throne-man3"
    },
@@ -880,6 +1066,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Official",
     "id": "envoy-throne-man4"
    }
@@ -896,6 +1085,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Official",
     "id": "envoy-throne-woman1"
    },
@@ -910,6 +1102,9 @@
     "new": 1,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Dark_knight",
     "id": "envoy-throne-woman2"
    },
@@ -924,6 +1119,9 @@
     "new": 1,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Dark_knight",
     "id": "envoy-throne-woman3"
    },
@@ -938,6 +1136,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Official",
     "id": "envoy-throne-woman4"
    }
@@ -956,6 +1157,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Raider",
     "id": "envoy-horde-p1m"
    },
@@ -970,6 +1174,9 @@
     "new": 1,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Slaver",
     "id": "envoy-horde-man2"
    },
@@ -984,6 +1191,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Slaver",
     "id": "envoy-horde-man3"
    },
@@ -998,6 +1208,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Raider",
     "id": "envoy-horde-man4"
    }
@@ -1014,6 +1227,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Raider",
     "id": "envoy-horde-woman1"
    },
@@ -1028,6 +1244,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Slaver",
     "id": "envoy-horde-woman2"
    },
@@ -1042,6 +1261,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Slaver",
     "id": "envoy-horde-woman3"
    },
@@ -1056,6 +1278,9 @@
     "new": 0,
     "bear": "",
     "hold": "",
+    "build": "",
+    "mark": "",
+    "swap": [],
     "two": "Raider",
     "id": "envoy-horde-woman4"
    }

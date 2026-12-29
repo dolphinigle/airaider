@@ -1,6 +1,6 @@
 # Goods: the core document
 
-**Every good of the game: what it is, and the words the player reads about it.** Asked for by the designer (D-1103 point 3655: "pls create a core goods document with its concept and flavor text"). 121 goods, made at 16 buildings, tiers I to IV. *All concepts and flavor texts here are Claude's, waiting for the designer.*
+**Every good of the game: what it covers, for the AI and the designer, and the words the player reads about it.** Asked for by the designer (D-1103 point 3655: "pls create a core goods document with its concept and flavor text"). 121 goods, made at 16 buildings, tiers I to IV. **Accepted, all concepts and flavor texts (point 3663).**
 
 - **Edit the words in [goods.txt](goods.txt), never here:** this page is written from it by `python3 mock/doc.py`, run in [E-0731](../../experiments/E-0731-the-good-s-popup-for-v6-what-a-good-does-and-its-numbers/README.md). Tier, recipes and uses come from v5's goods (`v5/src/engine/data/ledger.json`, `battleItems.ts`).
 - **Pictures:** the icons are E-0670's, all accepted ([concept-art.md](concept-art.md)). Ideas for goods of tier V: [t5-goods.md](t5-goods.md).
@@ -8,10 +8,11 @@
 
 ## The words
 
-- **Concept:** one plain sentence that says what the thing is. Whoever draws it, names it or writes about it starts there. It is not shown in the game.
-- **Flavor text:** one or two short, plain sentences, 13 to 26 words, about how people in the fort live with the thing: who makes it, who steals it, what goes wrong. It is shown under the good's name.
-- It makes sense at once, fits any company at any time, and names nobody. No numbers in figures, no rules and no advice: what a good does stands beside it as data.
-- A new good gets a line in goods.txt when it gets its recipe. The rules of good writing: [prompts.md](prompts.md), Part 1.
+- **Concept and flavor text are two different things** (D-1103 point 3661). The concept is for whoever makes the game, the AI above all; the flavor text is for the player.
+- **Concept:** what the good covers in general, so that an AI writer or artist knows its whole range and can invent new scenarios with it. The designer's own example: woodenware "covers most utensils, dishes, tools, etc made of wood". It names many kinds of the thing, what they are for, and where the border to a neighbouring good is. It is never shown in the game.
+- **Flavor text:** one short line, 4 to 10 words, that says a basic fact: what the good is, looks like or is for. No story, no joke, no people of the fort. The designer's own example sets the tone (D-1103 point 3660): flowers, "A veritable mix of colorful flowers". No full stop. It is shown under the good's name in dark grey, quieter than the facts (point 3663).
+- No numbers in figures, no rules and no advice: what a good does stands beside it as data.
+- A new good gets a line in goods.txt when it gets its recipe.
 
 ## What a good can do
 

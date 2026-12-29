@@ -2,6 +2,8 @@
 
 **The core document for bodies: the men's 8 and the women's 8, one definition each (E-0710, D-1103 points 3575 to 3584 and after). How many of each: the locked target table, [body-shares.md](body-shares.md).** Pages that name a body (unit-art.md, the art tables, the icons, the game's `BODY_LOOK`) follow this one.
 
+**The words are final (the designer, 29 December 2026). For any picture of a person, any session: copy the last column whole, word for word,** after the face and before the clothes. The name alone is not enough ("a plump build" came out curvy or muscular, "a bear build" lean). Then keep the rest of the prompt from pulling the other way: no "big belly" in the clothes, the pose or a sprite sheet's line about the person ("a sash round his big belly" draws one as surely as the body words do). `body_prompt.py` in E-0710 reads this table.
+
 A body is what a stranger sees first, before clothes and face. Every merc and thrall has exactly one. It has no effect in a fight; it is a trait on the card, and events may ask for it.
 
 **How to choose one**

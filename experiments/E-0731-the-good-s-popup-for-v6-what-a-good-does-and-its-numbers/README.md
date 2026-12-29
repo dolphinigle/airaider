@@ -2,10 +2,10 @@
 id: E-0731
 title: The good's popup for v6: what a good does and its numbers
 date: 2026-12-29
-status: running           # planned | running | done | abandoned
+status: done
 type: playtest               # sim | playtest | lab | judge | research
 question: What should the popup look like that a good opens, so that a player sees at once what the good does and how it stands?
-verdict:                  # one line, filled in when done: the answer
+verdict: "One paper popup that only informs: the week as a sum in one column, every use by kind, what is not bought yet in grey, one line of flavor. Accepted as a clickable mock, with goods.md (point 3663)."
 decisions: [D-1103] # point 3653;            # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -29,6 +29,14 @@ Round 1: https://claude.ai/artifact/EXhuc9FJegHpeyQ9E2k7Fj (`python3 mock/pack.p
 
 Round 2 (point 3655): one popup. The flavor text under the name; "This week" adds up in one column (made, each use, the sum); "What it does" lists every use v5 has by kind, the locked ones with the tier they open at; a switch on each open use changes the sum. The words of all 121 goods are in `docs/design/goods.txt` (one writer, one pass; a fresh reader named 20 faults, all mended); `mock/doc.py` writes `docs/design/goods.md` from them, and the page shows them at `#words`. All 121 popups fit (tallest 918 of 1,080). The three layouts of round 1 are in git (`git log -- mock/play`).
 
+Round 3 (point 3658): information only. No switches, no Buy button; what is not bought yet is a grey dashed card, what the company has a cream one. In the example Firewood and Lye are not bought.
+
+Round 4 (point 3660): the flavor texts of round 2 were "terrible"; all 121 are now one short line with a basic fact, after the designer's own line for flowers.
+
+Round 5 (point 3661): the concepts written again as what each good covers in general, for the AI; the flavor texts stay as round 4 made them.
+
+Round 6 (point 3663): the flavor text in dark grey, a general rule now.
+
 ## Verdict
 
-Open.
+Accepted (point 3663): "yes good [...] otherwiselooks good, save and record". The mock is the guide; its pictures are in `docs/img/concept-art/good-guide/`.
