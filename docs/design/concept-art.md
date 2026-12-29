@@ -78,7 +78,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | **Screens: AI credit (11 pictures of its mock, the UI guide; no painting)** | `ai-credit-guide/*.jpg` | pt 3476 (pts 3466, 3471) | [E-0724](../../experiments/E-0724-ai-credit-for-v6-how-much-is-left-what-it-costs-buying-and-r/README.md) | [AI credit](https://claude.ai/artifact/NxosByDH3MqXz8xj6c2gmG): the mock |
 | **Screens: a good's popup (5 pictures of its mock, the UI guide)** | `good-guide/*.jpg` | pt 3663 (pts 3653, 3655, 3658, 3660, 3661) | [E-0731](../../experiments/E-0731-the-good-s-popup-for-v6-what-a-good-does-and-its-numbers/README.md) | [A good's popup](https://claude.ai/artifact/EXhuc9FJegHpeyQ9E2k7Fj): the mock, all 121 goods, and the list of concepts and flavor texts |
 | **Screens: the title screen (1); a new company (7) and its opening story (1)** | `screens/title.jpg`, `screens/start-1..8-*.jpg` | pt 2954 (pts 2928, 2941, 2943, 2946, 2952) | [E-0694](../../experiments/E-0694-starting-a-new-company-the-first-concept-pictures-the-artist/README.md), `prompts/*.txt` | [Starting a new company](https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX), with creating from scratch to click |
-| Art on paper: the line drawings behind the facts (always woodcuts, pt 2516; 11 early ones, 810 to draw) | `paper/*`, `paper/drawings/` | pts 2472, 2476 | E-0663; [art-on-paper.md](art-on-paper.md) | the same page |
+| Art on paper: the line drawings behind the facts (always woodcuts, pt 2516; all 810 drawn; the 11 early ones are deprecated) | `paper/*`, `paper/drawings/` | pts 2472, 2476 | E-0663; [art-on-paper.md](art-on-paper.md) | the same page |
 | **Screens: leaving on a quest (3)**: the shout, the march, the squad on the map | `screens/quest-7-shout.jpg`, `quest-8-march.jpg`, `quest-9-on-the-map.jpg` | pt 3324 (pt 3308) | [E-0717](../../experiments/E-0717-leaving-on-a-quest-for-v6-the-shout-the-march-off-and-the-sq/README.md) | [Leaving on a quest](https://claude.ai/artifact/P9Ayc9z2wXVKkkmANByJQL) |
 
 The Hold pictures are also on the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page, one tab per set.
@@ -217,7 +217,7 @@ Final concept pictures of two screens, drawn as the finished game would show the
 
 | File | Shows |
 |---|---|
-| `screens/paper-1-quiet-week.jpg` | (Its unit faces redone in the rarity look, pt 2112.) The paper in a quiet week: the masthead (the company name and Paper over an autumn mural, the edition line at its right), twelve week tiles in four-week seasons with badges, minor news as picture tiles in one column, one of them with a merc's comment in a row under it (face and speech bubble; at most two of the news a week, pt 2162), a small lead with the merc's comment, This Week, Coming Up (1w-5w), To the Hold; the spare space at the right filled with the paper's own engraved adverts and unrelated news, their words pale. |
+| `screens/paper-1-quiet-week.jpg` | (Its unit faces redone in the rarity look, pt 2112.) The paper in a quiet week: the masthead (the company name and Paper over an autumn mural, the edition line at its right), twelve week tiles in four-week seasons with badges, minor news as picture tiles in one column, one of them with a merc's comment in a row under it (face and speech bubble; at most two of the news a week, pt 2162), a small lead with the merc's comment, This Week, Coming Up (1w-5w), To the Hold (**to be the button of the special edition**, `screens/paper-5-special-edition.jpg`, on every paper, pt 3713); the spare space at the right filled with the paper's own engraved adverts and unrelated news, their words pale. |
 | `screens/paper-2-company-week.jpg` | (Its unit faces redone in the rarity look, pt 2112.) A week about the company, in winter: the lead's cast as outlined sprites standing on its picture in the poses the story picks (two brawlers and a thrall kitchen hand), the minor news with their casts, two of them commented on (the most, pt 2162; the lead keeps its own comment), the column scrolling; no filler, the page is full. |
 | `screens/paper-3-no-events-week.jpg` | A week with no events, in spring: the same layout, the lead an unrelated brown-ink picture with no title or comment and grey bars for its text (pt 2025), filler in the empty news column. |
 | `screens/paper-4-news-popup.jpg` | (Its unit faces redone in the rarity look, pt 2112.) What a click on a minor news story opens: its picture large with the title over it and its cast as sprites, the story line, the mercs' faces, names and chips, the comment its tile has in the paper, Close. |
@@ -272,11 +272,12 @@ Accepted (point 3024; E-0698). The working mock says what each press does: "Try 
 
 Accepted (point 3090; E-0701). The words, the order and the rules are in [goals.md](goals.md), made from E-0696 `paths.py`. What each press does: the working mock on [The goals on screen](https://claude.ai/artifact/5d5bYCfiw9egtYtvByG2Fv), code in E-0701 `mock/play/`; where each step's button leads: `mock/play/go.js`.
 
-- **On the fort** (points 3069, 3074, 3077, 3082): a row of solid seals at the top right, up to five, under it only the active goal's step to do now, in white with a soft black glow on the letters themselves; no panel, no box. The mouse on a seal makes that goal the active one and shows all its steps, as the painting does; when it leaves, only the step to do now stays.
+- **On the fort** (points 3069, 3074, 3077, 3082): a row of solid seals at the top right, up to five, under it only the active goal's step to do now, in white with a soft black glow on the letters themselves; no panel, no box. **A press on a seal shows or hides that goal's step to do now; the mouse on it shows ALL its steps** (pt 3713, in place of the older way in the painting and the mock).
 - **One card everywhere** (point 3069): the same when it opens by itself, from the fort and from the menu; no text of its own for the occasion. The goal's drawing, its line, the steps, the points as star and number.
 - **A green button on every step** leads to the right place (point 3069): "Build any Morale building" opens the build menu at Morale.
 - **The menu, "Goals"** (points 3074, 3077): the player's list of up to five at the side, the other open cards whole beside it, scrolling. Finished goals are gone, goals not open yet are not shown. *Claude's:* the small flag puts a card on the list or takes it off.
 - **A goal finished** (points 3069, 3074): a popup with a garland, celebrating people and falling paper, the points, and the goals it opens, each with "Put on list".
+  - **A goal it opens that has a line of its own shows that line here too** (pt 3713: "otherwise player have no idea what they do"). Not in the picture yet.
 - **The points icon is a gold star** (point 3088). *Claude's:* eight points and a red middle, so it is not taken for the stars of rarity. Experience keeps its laurel.
 - **Every goal has its own drawing** (point 3088), in one hand with the page: `goals/<id>-<name>.webp`, on white, to be multiplied onto the paper. The round seals show the subject's icon, so two goals of one subject look the same there (point 3093).
 - *In the pictures only:* which goals are on the list and how far each is.
@@ -305,6 +306,10 @@ The fort, the company's home screen, for v6 (pts 2063-2079; the designer asked f
 - *In the pictures only:* the near-black ground and the blurred painting under it. In the game the bar is the see-through shade over the fort (pt 3708).
 
 **End Week hangs under the bar at the top right (pts 2729, 2732), on this screen only:** a carved red board, 216 x 64, on two short iron chains, 26 px from the right edge, over the painting without a shade behind it; the goods column begins right under it; an opened goods list covers it. Code: `sign()` in E-0675 `mock/bar.py`, the board `sign-ew.png` by E-0673 `join5.py`, the column moved by [E-0677](../../experiments/E-0677-the-fort-screen-on-paper-concept-art-for-v6/README.md) `mock/column.py`.
+
+**The menu at the left is not complete in the pictures (pt 3713): add what is missing, each unlocked when it makes sense.** Named by the designer: the Embassy, the past newspapers, the War Room, the Market. *Claude's:* a menu that belongs to a building comes when the building stands (War Room, Market, Embassy, Contracts Office, Relics, Inventory); captives and teaching with the first captive or lesson building; **the past newspapers when the first year is over** (the designer's own); a menu not open yet has its padlock and says what opens it, as in `fort-3-starter.jpg`.
+
+**The full goods list (pt 3713):** a press on a good shows its uses, as in v5 ("A good's popup"); the buildings before the goods are the finished v6 icons.
 
 ### The mid-quest screen (15)
 
@@ -450,6 +455,13 @@ Of 1920 x 1080:
 ### For every screen: notes for the v6 implementor
 
 - **Every workplace shows its building's own finished icon** (point 3703: "the workplace icons should all be fixed"): the v6 set, E-0670 `where.json`, group "Buildings", on every screen that names a workplace (the unit's page, the Roster, Jobs, the reports ...). The pictures here often show an old, a wrong or a made-up one, also for buildings that share a sign: the unit's page has the Captive Classroom's sign for the Broker's Hall, which has none of its own yet.
+- **The pictures are concept art, not a fixed direction** (pt 3713): "for ALL concept arts, take them as concept arts not fixed direction". They show the look and what is on a screen; where two of them disagree, one rule holds for the whole game, not each picture's own.
+- **One set of buttons in every menu** (pt 3713): the same shape, colours and states everywhere. The black buttons of some pictures (the unit's page, the reveals) are not to be built.
+- **One paper** (pt 3713): the same paper colour on every sheet, card and report. The pictures differ because they were painted apart.
+- **Code it properly: reusable, maintainable and EFFICIENT** (pt 3713). A thing that stands on several screens (a unit's card, a good, a button, a sheet, a list of people) is one piece used everywhere.
+- **A page leads to the screen that belongs to it** (pt 3713): where a building or a page has a dedicated screen, a clear button goes there: the Prison to the captive list, the Exercise Yard and the Training Hall to the teaching screen, the Market's building to the Market, the Warehouse to Fortune, and so on.
+- **Any good's icon, anywhere, opens "A good's popup"** (pt 3713; so also in the building tree and the full goods list).
+- **The rooms inside the building pictures are not the latest ones** (pt 3713): use the finished rooms, [place-rooms.md](place-rooms.md).
 
 ### The top bar, on every screen
 
@@ -546,6 +558,7 @@ Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7)
 
 - **The sign's colour is its state** (pt 2818): built = full colour with its tier in a round seal (big Roman numeral, the tier's colour); can be built = sepia, pale like an old photograph; locked behind another building = greyscale with a padlock. A building the player can have several of (Dormitory, Prison) is in colour once one stands. The game tints one picture; no other marks, no legend (pt 2813).
 - **The picked sign** lies on a small raised paper card and its panel is open at the right; it is no fourth state.
+- **The panel says correctly what the building does** (pt 3713): the words come from the game's own rules, checked building by building, not from the painting. The goods in it can be pressed.
 - **Vivid woodcuts fill the blank paper and divide the families** (pts 2799, 2808): signs, names and lines stand on clean paper, never on a picture; no boxes or tinted panels.
 - **A line never runs through a building it does not belong to** (pt 2802; `mock/lines.mjs` checks it).
 - **The middle is the company's flag**, standing free, no circle (pt 2812); the red one is a stand-in (FT-143).
@@ -623,7 +636,7 @@ Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7)
 | ![The story and how hard](../img/concept-art/screens/start-1-story.jpg) `screens/start-1-story.jpg` | The story and how hard |
 | ![You](../img/concept-art/screens/start-2-roll.jpg) `screens/start-2-roll.jpg` | You: roll |
 | ![You](../img/concept-art/screens/start-3-create.jpg) `screens/start-3-create.jpg` | You: create from scratch. The idea only: its interface is the clickable mock |
-| ![The companions](../img/concept-art/screens/start-4-companions.jpg) `screens/start-4-companions.jpg` | The companions, with every fact |
+| ![The companions](../img/concept-art/screens/start-4-companions.jpg) `screens/start-4-companions.jpg` | The companions, with every fact. The button "We ride together" is to read **"Found the company"** (pt 3713); the picture stays |
 | ![Home on the map](../img/concept-art/screens/start-5-home.jpg) `screens/start-5-home.jpg` | Home on the map. The map in the picture is a stand-in: v6 puts the real [world map](world-map.md) there (point 3216) |
 | ![Name and flag](../img/concept-art/screens/start-6-flag.jpg) `screens/start-6-flag.jpg` | Name and flag |
 | ![Look it over and begin](../img/concept-art/screens/start-7-begin.jpg) `screens/start-7-begin.jpg` | Look it over and begin: no dice, a ribbon marks your avatar |
@@ -712,7 +725,7 @@ Accepted (point 3272; E-0711). The working mock is the guide, for the page and f
 Accepted (point 3324; E-0717; [page](https://claude.ai/artifact/P9Ayc9z2wXVKkkmANByJQL)). The order is v5's (D-1117, D-1150; point 182); the rest is *Claude's*, shown and accepted.
 
 1. **The shout** (`quest-7-shout.jpg`): on Send, the tabs, seats, bar and unit list slide away and the scene fills the screen; only the quest's notice stays. The merc of seat 1 shouts a short line in a bubble, everybody in the Celebrate frame.
-2. **The march** (`quest-8-march.jpg`): they walk out at the right edge, the leader first, each at a different point of the step, footprints behind them; the last one looks back and waves. Then the notice is stamped SENT.
+2. **The march** (`quest-8-march.jpg`; **in the small window of the quest's own menu, not a page of its own**, pt 3713): they walk out at the right edge, the leader first, each at a different point of the step, footprints behind them; the last one looks back and waves. Then the notice is stamped SENT.
 3. **On the map** (`quest-9-on-the-map.jpg`): back on the quest board. The squad's own sprites walk the golden route from the fort to the quest's point, the leader first, on the real world map ([world-map.md](world-map.md)), which is a little darker so that they stand out. The sent notice carries the stamp, the others fade a little.
 
 - **"Call Back"** stands in place of "Choose Squad" on the sent notice until the week ends; the squad really leaves at End Week.
@@ -743,6 +756,7 @@ Accepted (point 3494; E-0722). The front is a painting (`screens/paper-5-special
 Accepted (point 3540; E-0726). The cellar under the fort where the company's papers are stored; no windows (point 3512).
 
 - **One year on one screen:** twelve slots, a week each, three rows of four; the year on top with an arrow to each side. A press on a paper opens that week's paper as it was.
+- **It opens when the first year is over** (pt 3713), from the menu at the left of the fort.
 - **Week 1 is a paper too** (point 3512): the special edition that came out that week, about the year before, with its READ MORE.
 - **The Year in Review at the left** opens the end of year report, the year's own page. It hangs there only once the year is over (point 3523).
 - **While the year runs** its place is an empty wooden board with the fort at sunrise carved into it, no frame or rim (points 3527, 3533, 3540); nothing there can be pressed. The slots of the weeks to come are empty, and the arrow to a later year is faded.
@@ -756,7 +770,7 @@ Accepted (point 3540; E-0726). The cellar under the fort where the company's pap
 
 ![A past week opened](../img/concept-art/screens/calendar-2-past-week.jpg)
 
-Accepted (point 3415; E-0720): "very rarely used so its good enough", so build it simply.
+Accepted (point 3415; E-0720): "very rarely used so its good enough", so build it simply. **Simpler still (pt 3713): the old papers above take its place for reading past weeks.** *Claude's reading:* only the year's page stays, coming weeks with what is known; a press on a past week opens that week's paper, and the card of a past week (`calendar-2-past-week.jpg`) is not built.
 
 - One year on one screen, four painted season bands. **Past weeks show their event's picture** (pt 3394); coming weeks show what is already known as an icon with a few words: a lesson ends, a side quest is due.
 - *Claude's:* the arrows beside "Year One" turn to other years. A press on a past week opens it as a card: its main event large, up to two smaller ones, arrows to the week before and after.
@@ -834,6 +848,7 @@ Accepted (point 3459; E-0723). **The [clickable mock](https://claude.ai/artifact
 - **Skills show stars only,** since a captive's skills are at level 1; a level belongs there when one is higher (a thrall sent back).
 - **Along the foot:** the requests (skill and star, race or trait, pay, weeks left, who goes; a faint face with "?" is somebody who could); a press puts those who fit on top and fades the others. Beside them who leaves when the week ends, and the gold.
 - **The right card:** attributes, traits by name, the training with Train first and No training, then Sell, Let go, Make a thrall, Win over, with the weeks and the teacher the game takes; when both lessons of the Exercise Yard are taken it says so. Another teacher is chosen on the teaching screen.
+- **"Make a thrall" leads to the teaching screen** (pt 3713), the captive and that lesson already chosen. Without an Exercise Yard it says that one must be built first, with a button to the build menu.
 - **A runaway stands on top** with "Catch him" and the weeks left in place of the price; it opens the quest. The card opens on the first captive who is not running.
 - **Order on opening:** runaway, trained by price, then by who is ready next. The pens stand in the bar, red when full.
 - **Before the classroom stands** prices are shown but cannot be pressed, and nobody asks for captives.
@@ -1278,7 +1293,7 @@ Accepted as working screens (D-1103 point 2403): open [the page](https://claude.
 - **Left:** the Prestige held and the week's change, which buildings earn it and how much, how much is in use and by which buildings, how much is free (pt 2391).
 - **Right:** one row a tier, scrolled up and down as in v5 (pts 2391, 2393): its painting, its name and level, its steps with their prizes on small loot cards. It opens at the tier held; future prizes are all seen; past tiers come with "Earlier", a pill leads back.
 - **The painting is the player's own fort** as it stood when the tier was reached, a picture the game takes at that moment (pt 2394); a click opens it large with its week. **A tier not reached is fully draped** (`pieces/cloth.webp` over `pieces/frame.webp`; pt 2393).
-- **"AI paint"** on an opened painting: FT-120, a romantic oil (pt 2403); "Screenshot" brings the game's picture back.
+- **"AI paint"** on an opened painting is still to be built (pt 3713): FT-120, a romantic oil (pt 2403); "Screenshot" brings the game's picture back.
 
 **A small step:** a small popup over the screen the player is on, its prize on a loot card, manpower as a number that goes up (pts 2391, 2393). **It is a printed sheet, one for each of the twenty Prestige tiers (pts 2507, 2509, 2550):** `prestige/papers/NN-NAME.webp` (2048 square, ready to use; the plain middle two thirds hold the facts), poor grey twigs for Unknown to gold phoenixes for Legendary. Code: E-0669 `mock/play/step.html` (`#1` to `#20`, `#all`). Tiers past 20 have no paper yet.
 

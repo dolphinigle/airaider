@@ -11,7 +11,8 @@ def sheet(k,out):
     if k=='boxes': fs=sorted(f for f in glob.glob(A+'lootbox/boxes/box-*.webp')); w,h,c=190,190,10
     if k=='strips': fs=sorted(glob.glob(A+'building-strips/*.webp')); w,h,c=230,150,9
     if k=='unit-strips': fs=sorted(glob.glob(A+'merc/strips/*-*.webp')); w,h,c=90,190,14
-    if k=='drawings': fs=sorted(glob.glob(A+'paper/drawings/*.webp')); w,h,c=330,330,4
+    if k=='drawings': fs=[f for d in sorted(glob.glob('/mnt/work/airaider/assets/v6/paper-drawings/*')) for f in (d+'/two-handed-heavy.webp',d+'/artistry.webp')]; w,h,c=330,330,6
+    if k=='icons': E6=glob.glob(H+'/../E-0670-*')[0]; W=json.load(open(E6+'/where.json')); Q={}; [Q.setdefault(a.split(' / ')[0],[]).append(b) for a,b in W.items()]; fs=[f'{E6}/raw/cut/{b}.webp' for g in('Goods','Buildings','Skills and attributes','Fighting styles','Needs','Damage types','Battle items','Company numbers') for b in Q[g][:22]]; w,h,c=96,96,20
     g=8; n=-(-len(fs)//c); S=Image.new('RGB',(c*(w+g)+g,n*(h+g)+g),(243,232,207))
     for i,f in enumerate(fs):
         m=Image.open(f).convert('RGBA'); m.thumbnail((w,h),Image.LANCZOS); S.paste(m,(g+i%c*(w+g)+(w-m.width)//2,g+i//c*(h+g)+(h-m.height)//2),m)
