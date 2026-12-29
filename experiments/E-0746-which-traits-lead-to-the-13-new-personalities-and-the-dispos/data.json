@@ -18,7 +18,7 @@
     "Temperate"
    ],
    "was": "",
-   "move": "",
+   "move": "If they must suffer in an ugly cell, it will be beautiful",
    "gender": "any",
    "family": "Proud",
    "who": "Believes the only real crime is ugliness. Would forgive a murder if the room had been lit well.",
@@ -44,7 +44,7 @@
     "Gregarious"
    ],
    "was": "",
-   "move": "",
+   "move": "Perfectly polite to guards they mean to bury later",
    "gender": "any",
    "family": "Dangerous",
    "who": "Holds the door for you, remembers your birthday, and has buried people for less than bad service. Sees no contradiction.",
@@ -61,15 +61,15 @@
    "clashes": [
     "Deceitful"
    ],
-   "thrall": "Cheerful survivor",
+   "thrall": "Unruffled",
    "new": false,
    "why": "",
    "before": [
     "Fickle",
     "Lazy"
    ],
-   "was": "",
-   "move": "",
+   "was": "Cheerful survivor",
+   "move": "Keeps forgetting that this is a prison",
    "gender": "any",
    "family": "Loud and cheerful",
    "who": "Floats through life and somehow lands softly. Forgets where they are going and enjoys the way there.",
@@ -95,7 +95,7 @@
     "Quiet"
    ],
    "was": "Captured noble",
-   "move": "Polite and short, and lets nobody close",
+   "move": "Was close to nobody before, and now even less",
    "gender": "man",
    "family": "Proud",
    "who": "Everyone looks at him, and he looks at no one. Was taught to be correct with all people and close to none, and has been lonely so long that it feels like good posture.",
@@ -122,7 +122,7 @@
     "Diligent"
    ],
    "was": "",
-   "move": "",
+   "move": "Swore never to be nobody again, so plans the climb out",
    "gender": "any",
    "family": "Proud",
    "who": "Was nobody once, and has sworn never to be that again. Counts every handshake as a step.",
@@ -149,7 +149,7 @@
     "Lazy"
    ],
    "was": "",
-   "move": "",
+   "move": "A few years in a cell is an afternoon to them",
    "gender": "any",
    "family": "Cool and quiet",
    "who": "Has lived for centuries, and loses track of them. Grows fond of people who are gone so soon, and never quite gets used to it.",
@@ -178,7 +178,7 @@
     "Lustful"
    ],
    "was": "",
-   "move": "",
+   "move": "Never respected a rule, and will not start with these",
    "gender": "man",
    "family": "Grumbling and sharp",
    "who": "Has charm, a grin and no respect for any rule. Everybody was warned about him, and they come anyway.",
@@ -194,7 +194,7 @@
    "clashes": [
     "Quiet"
    ],
-   "thrall": "Dramatic",
+   "thrall": "Cheerful survivor",
    "new": true,
    "why": "Sings to everyone, and improves the truth",
    "before": [
@@ -202,7 +202,7 @@
     "Deceitful"
    ],
    "was": "",
-   "move": "",
+   "move": "Sings about everything while it happens, and prison is happening",
    "gender": "any",
    "family": "Drama",
    "who": "Turns everything into a song while it is still happening. Truth is welcome in it, as long as it rhymes.",
@@ -219,7 +219,7 @@
    "clashes": [
     "Cruel"
    ],
-   "thrall": "Serene",
+   "thrall": "Longing",
    "new": true,
    "why": "Gentle, and easier with animals than with people",
    "before": [
@@ -227,7 +227,7 @@
     "Quiet"
    ],
    "was": "",
-   "move": "",
+   "move": "Misses the horses and the open fields more than any person",
    "gender": "any",
    "family": "Kind hearts",
    "who": "Never met an animal they didn't like, or one that didn't come along home. Understands horses at once, and people after a while.",
@@ -255,7 +255,7 @@
     "Reckless"
    ],
    "was": "Menacing",
-   "move": "\"Don't come up behind me. Ever.\"",
+   "move": "The red thing gets out, and walls do not calm it",
    "gender": "any",
    "family": "Dangerous",
    "who": "Something red gets out when the fighting starts, and they never remember enough of it. Keeps their hands folded at supper.",
@@ -274,15 +274,15 @@
     "Deceitful",
     "Cruel"
    ],
-   "thrall": "Enduring",
+   "thrall": "Protector",
    "new": false,
    "why": "",
    "before": [
     "Brave",
     "Gregarious"
    ],
-   "was": "",
-   "move": "",
+   "was": "Enduring",
+   "move": "The older one looks after the others, in the cells too",
    "gender": "man",
    "family": "Kind hearts",
    "who": "Thinks looking after the others is simply what the older one does. Teaches by joking, and by a punch on the shoulder.",
@@ -301,7 +301,7 @@
     "Cynical",
     "Chaste"
    ],
-   "thrall": "Cheerful survivor",
+   "thrall": "Docile",
    "new": true,
    "why": "Loves people, and flirts without noticing",
    "before": [
@@ -309,7 +309,7 @@
     "Lustful"
    ],
    "was": "",
-   "move": "Bubbly, and adores everything",
+   "move": "Too sweet to fight, and one compliment makes the day",
    "gender": "woman",
    "family": "Loud and cheerful",
    "who": "Gorgeous, sexy and dressed to be looked at, with nothing at all going on upstairs. Lives for pretty things, compliments and fun, wants everybody to have some too, and is far too sweet for anyone to mind.",
@@ -336,7 +336,7 @@
     "Diligent"
    ],
    "was": "Devoted",
-   "move": "\"If you ordered it, it was right.\"",
+   "move": "Finds it restful that somebody else decides, so you are right",
    "gender": "any",
    "family": "Eager and earnest",
    "who": "Finds it restful that somebody else decides. If you ordered it, it was right.",
@@ -362,7 +362,7 @@
     "Reckless"
    ],
    "was": "Menacing",
-   "move": "Only happy in a fight, so starts one",
+   "move": "Needs a fight to be happy, so starts them",
    "gender": "any",
    "family": "Dangerous",
    "who": "Is only truly happy with somebody trying to kill them. Bears no grudge against the people who try.",
@@ -388,7 +388,7 @@
     "Honest"
    ],
    "was": "Resentful",
-   "move": "Means no harm, but says to your face what they think",
+   "move": "Tells you to your face that this is wrong",
    "gender": "any",
    "family": "Grumbling and sharp",
    "who": "Thinks lies are a waste of everybody's time, polite ones above all. Means no harm, and is honestly puzzled by tears.",
@@ -406,15 +406,15 @@
     "Quiet",
     "Craven"
    ],
-   "thrall": "Cheerful survivor",
+   "thrall": "Defiant",
    "new": false,
    "why": "",
    "before": [
     "Brave",
     "Greedy"
    ],
-   "was": "Defiant",
-   "move": "Never disliked anybody they fought: loud and jolly, in a cell too",
+   "was": "",
+   "move": "Loves a good fight, and you just gave them one every day",
    "gender": "any",
    "family": "Loud and cheerful",
    "who": "Likes a fight the way others like a dance, and the drink with the losers even more. Has never disliked anybody they have hit.",
@@ -432,7 +432,7 @@
     "Craven",
     "Lazy"
    ],
-   "thrall": "Enduring",
+   "thrall": "Protector",
    "new": false,
    "why": "",
    "before": [
@@ -441,7 +441,7 @@
     "Honest"
    ],
    "was": "Defiant",
-   "move": "Carries everyone's worries, so looks after the other cells",
+   "move": "Carries the worries of everyone in the cells",
    "gender": "any",
    "family": "Proud",
    "who": "Has never asked to be in charge, and has never been in a room where they were not. Carries everyone's worries under their own coat.",
@@ -468,7 +468,7 @@
     "Deceitful"
    ],
    "was": "",
-   "move": "",
+   "move": "Their capture grows grander every time they tell it",
    "gender": "any",
    "family": "Drama",
    "who": "Tells the story so well that they were nearly there. Is somewhere behind the wagon when it happens again.",
@@ -495,7 +495,7 @@
     "Diligent"
    ],
    "was": "",
-   "move": "",
+   "move": "The will was gone and the smile fixed before the capture",
    "gender": "any",
    "family": "Eager and earnest",
    "who": "Somebody took their will apart long ago and left a smile in its place. Now and then something of their own looks out, and they do not know what to do with it.",
@@ -521,7 +521,7 @@
     "Cruel"
    ],
    "was": "Resentful",
-   "move": "Picks on the smaller thralls: the others sit on the far side",
+   "move": "Made small again, and hits so nobody dares think it",
    "gender": "any",
    "family": "Grumbling and sharp",
    "who": "Was the small one, once. Has made sure that nobody will ever think so again.",
@@ -548,7 +548,7 @@
     "Diligent"
    ],
    "was": "",
-   "move": "",
+   "move": "Follows the rules given, and these are the rules now",
    "gender": "any",
    "family": "Eager and earnest",
    "who": "Once saw what happens when people skip a step. Keeps to the rules so firmly that nobody knows what they would like themselves.",
@@ -575,7 +575,7 @@
     "Deceitful"
    ],
    "was": "",
-   "move": "",
+   "move": "One more town, one more heart, and this one has keys",
    "gender": "any",
    "family": "Charmers",
    "who": "Means every word for as long as it takes to say it. Has a letter from every town and an answer to none.",
@@ -600,7 +600,7 @@
     "Fickle"
    ],
    "was": "",
-   "move": "",
+   "move": "Fills the silent cell with talk",
    "gender": "any",
    "family": "Loud and cheerful",
    "who": "Cannot leave a silence alone. Means to say one thing, and has said nine before remembering what it was.",
@@ -625,7 +625,7 @@
     "Zealous"
    ],
    "was": "",
-   "move": "",
+   "move": "The dark power is sealed in a dungeon, exactly as foretold",
    "gender": "any",
    "family": "Drama",
    "who": "Is quite sure that a dark power sleeps in their left arm. It has not woken yet, but the bandage looks good.",
@@ -651,7 +651,7 @@
     "Zealous"
    ],
    "was": "",
-   "move": "",
+   "move": "Every chosen one is imprisoned before the great battle",
    "gender": "any",
    "family": "Drama",
    "who": "Is the chosen one, and is only waiting for somebody to notice. Would truly throw themselves in front of a dragon.",
@@ -677,7 +677,7 @@
     "Cruel"
    ],
    "was": "",
-   "move": "",
+   "move": "The dark lord in chains is their best role yet",
    "gender": "any",
    "family": "Drama",
    "who": "Has sworn to rule the world in darkness, right after feeding the cat. Would be horrified if anybody really got hurt.",
@@ -694,15 +694,15 @@
    "clashes": [
     "Cynical"
    ],
-   "thrall": "Cheerful survivor",
+   "thrall": "Unruffled",
    "new": false,
    "why": "",
    "before": [
     "Quiet",
     "Fickle"
    ],
-   "was": "",
-   "move": "",
+   "was": "Cheerful survivor",
+   "move": "Lives next door to the world, so the cell hardly reaches them",
    "gender": "any",
    "family": "Loud and cheerful",
    "who": "Lives next door to the world the rest of us use. About once a week says something that solves everything.",
@@ -728,7 +728,7 @@
     "Diligent"
    ],
    "was": "",
-   "move": "",
+   "move": "Doing it right without being asked is their one pride",
    "gender": "any",
    "family": "Cool and quiet",
    "who": "Takes pride in one thing: it was done right, and nobody had to ask twice. What they do after work is nobody's concern.",
@@ -746,15 +746,15 @@
     "Lazy",
     "Humble"
    ],
-   "thrall": "Earnest worker",
+   "thrall": "Still in charge",
    "new": false,
    "why": "",
    "before": [
     "Cruel",
     "Diligent"
    ],
-   "was": "",
-   "move": "",
+   "was": "Earnest worker",
+   "move": "Cannot let others handle it, so tells the guards how to guard",
    "gender": "any",
    "family": "Proud",
    "who": "Once let somebody else handle it, and has not slept well since. Is kind, as long as everything stays in its place.",
@@ -780,7 +780,7 @@
     "Calm"
    ],
    "was": "",
-   "move": "",
+   "move": "Shrugs at chains as at everything else",
    "gender": "any",
    "family": "Cool and quiet",
    "who": "Makes everything look easy, and shrugs when people stare. Never tries to be cool, which is why it works.",
@@ -807,7 +807,7 @@
     "Temperate"
    ],
    "was": "",
-   "move": "Writes home every week",
+   "move": "Writes home every week, and always meant to go back",
    "gender": "any",
    "family": "Kind hearts",
    "who": "Grew up between cows and barley, and took the good sense of it along. Writes home every week, and means to go back when the work is done.",
@@ -824,15 +824,15 @@
    "clashes": [
     "Brave"
    ],
-   "thrall": "Fearful",
+   "thrall": "Snitch",
    "new": false,
    "why": "",
    "before": [
     "Craven",
     "Lazy"
    ],
-   "was": "",
-   "move": "",
+   "was": "Fearful",
+   "move": "Tells on anybody, as long as nobody hurts them",
    "gender": "any",
    "family": "Shy and worried",
    "who": "Knows exactly what a sword can do, and wants no part of it. Has stayed alive this long by always knowing where the door is.",
@@ -858,7 +858,7 @@
     "Zealous"
    ],
    "was": "",
-   "move": "",
+   "move": "The holy fight is not over because they were taken",
    "gender": "any",
    "family": "Faith and honour",
    "who": "Carries the faith into battle, because somebody must. Prays best with a sword in hand, and sleeps well the night before.",
@@ -884,7 +884,7 @@
     "Honest"
    ],
    "was": "",
-   "move": "Cries out loud at everything, happy or sad",
+   "move": "Cries aloud at everything, so certainly at this",
    "gender": "any",
    "family": "Drama",
    "who": "Has tears for everything: goodbyes, puppies, a really good soup. Cries through the whole fight, and is still standing at the end of it.",
@@ -909,7 +909,7 @@
     "Stubborn"
    ],
    "was": "Resigned",
-   "move": "Does the work, and tells you all that is wrong with it",
+   "move": "Tells the guards every day how badly this prison is run",
    "gender": "any",
    "family": "Grumbling and sharp",
    "who": "Remembers when things were done properly, and will tell you about it. There is good advice in there, if you wait for the end.",
@@ -933,7 +933,7 @@
     "Honest"
    ],
    "was": "",
-   "move": "",
+   "move": "Always expected the worst, and here it is",
    "gender": "any",
    "family": "Grumbling and sharp",
    "who": "Believed in something once and will not tell you what it was. Has expected the worst ever since, and been right enough to keep going.",
@@ -951,7 +951,7 @@
     "Fickle",
     "Craven"
    ],
-   "thrall": "Enduring",
+   "thrall": "Protector",
    "new": false,
    "why": "",
    "before": [
@@ -959,8 +959,8 @@
     "Stubborn",
     "Temperate"
    ],
-   "was": "",
-   "move": "",
+   "was": "Enduring",
+   "move": "Has the whole cell to feed, scold and keep safe",
    "gender": "man",
    "family": "Kind hearts",
    "who": "Older, broad and calm, the one everybody feels safe behind. Raised children once, or wishes he had, and now has a company of them. Is strict about rest and food, proud of every one of you, and has not noticed that people look at him.",
@@ -987,7 +987,7 @@
     "Quiet"
    ],
    "was": "",
-   "move": "",
+   "move": "Has much to say, and only strangers around to hear it",
    "gender": "any",
    "family": "Shy and worried",
    "who": "Has plenty to say, and nobody they dare say it to yet. Once they trust you, you will hear all of it.",
@@ -1012,7 +1012,7 @@
     "Cynical"
    ],
    "was": "Resigned",
-   "move": "Has more fun than their face lets on: not without hope",
+   "move": "Shouting never helped, so makes a dry remark and carries on",
    "gender": "any",
    "family": "Grumbling and sharp",
    "who": "Noticed long ago that shouting never helped, and remarks at least pass the time. Is having more fun than their face lets on.",
@@ -1037,7 +1037,7 @@
     "Cynical"
    ],
    "was": "",
-   "move": "",
+   "move": "Stopped hoping and fearing long before the cell",
    "gender": "any",
    "family": "Cool and quiet",
    "who": "Stopped being afraid some time ago, along with most other things. Would be surprised, and a little annoyed, to find something worth staying for.",
@@ -1063,7 +1063,7 @@
     "Kind"
    ],
    "was": "",
-   "move": "",
+   "move": "Was always told they were no good, and never bowed to anyone yet",
    "gender": "any",
    "family": "Grumbling and sharp",
    "who": "Was told they were no good so often that they made it a job. Would fight ten people for their gang, and this is the gang. Feeds stray cats when nobody is looking.",
@@ -1082,14 +1082,14 @@
     "Cynical",
     "Quiet"
    ],
-   "thrall": "Devoted",
+   "thrall": "Cheerful survivor",
    "new": false,
    "why": "",
    "before": [
     "Kind"
    ],
-   "was": "",
-   "move": "",
+   "was": "Devoted",
+   "move": "Likes everyone here already, and is happy again by breakfast",
    "gender": "any",
    "family": "Kind hearts",
    "who": "Likes people, all of them, right away, and sees no reason to hide it. A bad mood never lasts past breakfast.",
@@ -1107,7 +1107,7 @@
     "Lazy",
     "Fickle"
    ],
-   "thrall": "Earnest worker",
+   "thrall": "Enduring",
    "new": false,
    "why": "",
    "before": [
@@ -1115,8 +1115,8 @@
     "Chaste",
     "Diligent"
    ],
-   "was": "",
-   "move": "",
+   "was": "Earnest worker",
+   "move": "Order kept them alive before, and will do it again",
    "gender": "any",
    "family": "Proud",
    "who": "Believes that order kept them alive and will keep you alive too. Never asks for anything they do not do first.",
@@ -1142,7 +1142,7 @@
     "Fickle"
    ],
    "was": "",
-   "move": "",
+   "move": "Never dared say no when free, and dares less now",
    "gender": "any",
    "family": "Eager and earnest",
    "who": "Is afraid that people will leave if they ever say no. Has three people's chores to do tonight.",
@@ -1158,14 +1158,14 @@
    "clashes": [
     "Temperate"
    ],
-   "thrall": "Cheerful survivor",
+   "thrall": "Longing",
    "new": false,
    "why": "",
    "before": [
     "Greedy"
    ],
-   "was": "",
-   "move": "",
+   "was": "Cheerful survivor",
+   "move": "The tavern and the friends are on the other side of the wall",
    "gender": "any",
    "family": "Coin and comfort",
    "who": "Is good company until the bottle is empty, and better company until the next one. Never drinks alone if you are anywhere near.",
@@ -1191,7 +1191,7 @@
     "Honest"
    ],
    "was": "",
-   "move": "",
+   "move": "Happy to push whatever you point at",
    "gender": "any",
    "family": "Loud and cheerful",
    "who": "Has met few problems that did not give way when pushed. Is a little proud of that, and happy to push for you.",
@@ -1217,7 +1217,7 @@
     "Diligent"
    ],
    "was": "",
-   "move": "",
+   "move": "Being knocked down only makes them try harder",
    "gender": "any",
    "family": "Eager and earnest",
    "who": "Knows they are the greenest one here, and means to change that by trying harder than anyone. Gets up every time they are knocked down.",
@@ -1245,7 +1245,7 @@
     "Chaste"
    ],
    "was": "",
-   "move": "",
+   "move": "Felt nothing before, and feels nothing about this",
    "gender": "any",
    "family": "Cool and quiet",
    "who": "Feels nothing at all, and has known it since childhood. Studies what others do with their faces and copies it, never quite right. Means no harm, which is hard to believe at night.",
@@ -1272,7 +1272,7 @@
     "Cynical"
    ],
    "was": "",
-   "move": "",
+   "move": "Others are free, and that is the worst thing to count",
    "gender": "any",
    "family": "Grumbling and sharp",
    "who": "Counts what the others got. Has plenty, and it goes sour the moment somebody else has the same.",
@@ -1297,7 +1297,7 @@
     "Deceitful"
    ],
    "was": "",
-   "move": "",
+   "move": "One smile has always made armed men put down their swords",
    "gender": "woman",
    "family": "Charmers",
    "who": "Learned that men with swords will put them down for the right smile. Has not needed her own knife in years, and keeps it sharp.",
@@ -1316,15 +1316,15 @@
     "Proud",
     "Honest"
    ],
-   "thrall": "Schemer",
+   "thrall": "Snitch",
    "new": false,
    "why": "",
    "before": [
     "Craven",
     "Humble"
    ],
-   "was": "",
-   "move": "",
+   "was": "Schemer",
+   "move": "Has always eaten well by pleasing whoever is biggest",
    "gender": "any",
    "family": "Sly",
    "who": "Learned that big people like to hear they are big, and has eaten well ever since. Is terrified of the day someone asks for their own opinion.",
@@ -1341,15 +1341,15 @@
    "clashes": [
     "Temperate"
    ],
-   "thrall": "Cheerful survivor",
+   "thrall": "Longing",
    "new": false,
    "why": "",
    "before": [
     "Kind",
     "Greedy"
    ],
-   "was": "",
-   "move": "",
+   "was": "Cheerful survivor",
+   "move": "Eats gruel, and dreams of a soup three days away",
    "gender": "any",
    "family": "Coin and comfort",
    "who": "Remembers every good meal, and plans the next one during this one. Would walk three days for the right soup.",
@@ -1373,7 +1373,7 @@
     "Fickle"
    ],
    "was": "Cheerful survivor",
-   "move": "Stayed because no door was locked. Now one is",
+   "move": "Stayed only where no door was locked. This one is",
    "gender": "any",
    "family": "Loud and cheerful",
    "who": "Left home on the first warm day and never wrote down the way back. Stays with the company because nobody here has locked a door.",
@@ -1397,7 +1397,7 @@
     "Lazy"
    ],
    "was": "Cheerful survivor",
-   "move": "A bed and three meals, and nobody asks for money",
+   "move": "A free bed and free meals, just as before",
    "gender": "any",
    "family": "Coin and comfort",
    "who": "Has not paid for a meal in years, and has made friends at every one. Truly believes it all evens out.",
@@ -1414,14 +1414,14 @@
     "Patient",
     "Temperate"
    ],
-   "thrall": "Cheerful survivor",
+   "thrall": "Unruffled",
    "new": false,
    "why": "",
    "before": [
     "Greedy"
    ],
    "was": "Schemer",
-   "move": "Bets on raindrops in the cell too",
+   "move": "Has lost everything before, and the coin will turn again",
    "gender": "any",
    "family": "Coin and comfort",
    "who": "Feels most alive while the coin is in the air. Has won three houses and slept in none of them.",
@@ -1436,15 +1436,15 @@
     "Diligent"
    ],
    "clashes": [],
-   "thrall": "Earnest worker",
+   "thrall": "Schemer",
    "new": false,
    "why": "",
    "before": [
     "Proud",
     "Cynical"
    ],
-   "was": "",
-   "move": "",
+   "was": "Earnest worker",
+   "move": "Already sees the way out, and waits for the moment",
    "gender": "any",
    "family": "Proud",
    "who": "Saw the answer a while ago and is waiting for the rest of us. Secretly hopes that one day somebody will keep up.",
@@ -1472,7 +1472,7 @@
     "Diligent"
    ],
    "was": "",
-   "move": "",
+   "move": "Too much life to sit and mope: runs laps in the yard",
    "gender": "any",
    "family": "Loud and cheerful",
    "who": "Has more energy than one body can hold. Thinks a day without running somewhere is a day lost.",
@@ -1499,7 +1499,7 @@
     "Kind"
    ],
    "was": "",
-   "move": "",
+   "move": "Too afraid of hurting someone to fight, so carries things",
    "gender": "any",
    "family": "Kind hearts",
    "who": "Has been too big for every chair and doorway, and is afraid of breaking what they touch. Would rather be thanked for carrying something than feared for hitting it.",
@@ -1524,7 +1524,7 @@
     "Temperate"
    ],
    "was": "Captured noble",
-   "move": "Loses with good manners, and keeps their word",
+   "move": "Loses with grace, and keeps his word even to enemies",
    "gender": "man",
    "family": "Kind hearts",
    "who": "Believes good manners cost nothing and are owed to everyone, enemies too. Would rather lose than be rude.",
@@ -1549,7 +1549,7 @@
     "Lazy"
    ],
    "was": "Cheerful survivor",
-   "move": "Went hungry once. Here there is soup every day",
+   "move": "Went hungry once, and here somebody brings food every day",
    "gender": "any",
    "family": "Coin and comfort",
    "who": "Went hungry once and has been making up for it ever since. Would share anything with you, except this.",
@@ -1567,7 +1567,7 @@
     "Fickle",
     "Deceitful"
    ],
-   "thrall": "Defiant",
+   "thrall": "Earnest worker",
    "new": false,
    "why": "",
    "before": [
@@ -1575,7 +1575,7 @@
     "Honest"
    ],
    "was": "Resentful",
-   "move": "\"Again? Fine. Give it here.\"",
+   "move": "Grumbles all day, and has never once let the work slip",
    "gender": "any",
    "family": "Grumbling and sharp",
    "who": "Complains about everything, so that nobody notices how much they do. Has never once let anyone down, and hates it being mentioned.",
@@ -1604,7 +1604,7 @@
     "Greedy"
    ],
    "was": "",
-   "move": "",
+   "move": "Decided that life is for fun, and befriends the grumpiest guard",
    "gender": "woman",
    "family": "Loud and cheerful",
    "who": "Decided that life is for looking good and having fun, and was right about both. Judges nobody, and makes friends with the grumpiest person in the room.",
@@ -1630,7 +1630,7 @@
     "Chaste"
    ],
    "was": "",
-   "move": "",
+   "move": "A single kind word from the guard leaves them speechless",
    "gender": "any",
    "family": "Shy and worried",
    "who": "Is good company until somebody says something nice. Then every word they know leaves the room.",
@@ -1656,7 +1656,7 @@
     "Cynical"
    ],
    "was": "Enduring",
-   "move": "Fought, and it cost too much. The cell door slams every night",
+   "move": "Already worn out by one war, and here doors slam all day",
    "gender": "any",
    "family": "Cool and quiet",
    "who": "The war ended years ago, for everybody else. Is steady as a wall until a door slams.",
@@ -1683,7 +1683,7 @@
     "Greedy"
    ],
    "was": "Resigned",
-   "move": "Gives you the work and not one thing more",
+   "move": "You get the sword arm, and nothing else is for sale",
    "gender": "any",
    "family": "Coin and comfort",
    "who": "Sells a sword arm by the day, and nothing else is for sale. Has seen what happens to people who fight for more than money.",
@@ -1710,7 +1710,7 @@
     "Zealous"
    ],
    "was": "Devoted",
-   "move": "You are the hero, so you are right",
+   "move": "You are the hero they copy, so you must be right",
    "gender": "any",
    "family": "Eager and earnest",
    "who": "Once saw somebody do something brave, and has tried to be that person ever since. In this company, that person is you.",
@@ -1729,15 +1729,15 @@
     "Cruel",
     "Cynical"
    ],
-   "thrall": "Cheerful survivor",
+   "thrall": "Docile",
    "new": false,
    "why": "",
    "before": [
     "Kind",
     "Honest"
    ],
-   "was": "Docile",
-   "move": "Sunny and loud, and never worries",
+   "was": "",
+   "move": "Loves to help, never worries, and does it for a \"thank you\"",
    "gender": "man",
    "family": "Loud and cheerful",
    "who": "Big, gorgeous and happy, with nothing at all going on upstairs and no worry about it. Loves to help, and has usually started before he hears what with. If you are his friend, you are his friend for good.",
@@ -1755,7 +1755,7 @@
     "Humble",
     "Diligent"
    ],
-   "thrall": "Captured noble",
+   "thrall": "Still in charge",
    "new": false,
    "why": "",
    "before": [
@@ -1763,7 +1763,7 @@
     "Lazy"
    ],
    "was": "",
-   "move": "",
+   "move": "Is a princess whatever anyone says, and the guards are her court",
    "gender": "woman",
    "family": "Proud",
    "who": "Is a princess, whatever anybody's papers say, and expects to be treated as one. Goes red and quiet when somebody is kind to her without being told to.",
@@ -1789,7 +1789,7 @@
     "Cynical"
    ],
    "was": "",
-   "move": "",
+   "move": "Always expected better of people, and you proved them wrong",
    "gender": "any",
    "family": "Grumbling and sharp",
    "who": "Expected better of the world and will not let it forget. Looks down on everyone, and somehow is always there when needed.",
@@ -1816,7 +1816,7 @@
     "Honest"
    ],
    "was": "Enduring",
-   "move": "Would hang for a promise",
+   "move": "Would hang for a promise to a goat, so keeps this one",
    "gender": "any",
    "family": "Faith and honour",
    "who": "Gave their word on something, years ago, and has never been free since, or wanted to be. Would hang for a promise made to a goat.",
@@ -1842,7 +1842,7 @@
     "Wrathful"
    ],
    "was": "",
-   "move": "",
+   "move": "Would sooner burn out than accept a cage",
    "gender": "any",
    "family": "Loud and cheerful",
    "who": "Lives with the whole heart at the front. Would rather burn out for a good cause than sit safely beside it.",
@@ -1860,7 +1860,7 @@
     "Calm",
     "Patient"
    ],
-   "thrall": "Defiant",
+   "thrall": "Violent",
    "new": true,
    "why": "A short fuse, and pride is the sore spot",
    "before": [
@@ -1868,7 +1868,7 @@
     "Proud"
    ],
    "was": "",
-   "move": "",
+   "move": "Short fuse, and being locked up presses the sore spot daily",
    "gender": "any",
    "family": "Grumbling and sharp",
    "who": "Has a very short fuse and one sore spot, and people keep finding it. Is over it a minute later, and wonders why everyone went quiet.",
@@ -1896,7 +1896,7 @@
     "Chaste"
    ],
    "was": "",
-   "move": "",
+   "move": "Kept everyone at a distance, and now goes further inside",
    "gender": "any",
    "family": "Cool and quiet",
    "who": "Let somebody close once, and decided against a second time. Is proud of the distance, and measures it daily.",
@@ -1914,7 +1914,7 @@
     "Cynical",
     "Cruel"
    ],
-   "thrall": "Cheerful survivor",
+   "thrall": "Serene",
    "new": false,
    "why": "",
    "before": [
@@ -1922,8 +1922,8 @@
     "Zealous",
     "Honest"
    ],
-   "was": "",
-   "move": "",
+   "was": "Cheerful survivor",
+   "move": "Still sure that people are good, the guards too",
    "gender": "any",
    "family": "Eager and earnest",
    "who": "Is sure that people are good and the world can be mended, and has been wrong often without ever minding. Would share their last bread with a bandit.",
@@ -1951,7 +1951,7 @@
     "Honest"
    ],
    "was": "",
-   "move": "",
+   "move": "Sees the best in you, and does as told",
    "gender": "any",
    "family": "Kind hearts",
    "who": "Sees the best in everybody because nobody has taught them otherwise yet. Is fooled easily and never holds it against anyone.",
@@ -1970,14 +1970,14 @@
     "Deceitful",
     "Quiet"
    ],
-   "thrall": "Blind loyalty",
+   "thrall": "Devoted",
    "new": false,
    "why": "",
    "before": [
     "Honest"
    ],
    "was": "Masochistic",
-   "move": "A puppy: one person, followed everywhere",
+   "move": "Picks one person to follow, and wants a \"well done\"",
    "gender": "any",
    "family": "Kind hearts",
    "who": "Has the heart of a puppy: picks one person and follows them from room to room. Has never wanted anything so much as to hear \"well done\" and get a pat on the head.",
@@ -2002,7 +2002,7 @@
     "Temperate"
    ],
    "was": "",
-   "move": "",
+   "move": "Has heard every promise, and goes on only from habit",
    "gender": "any",
    "family": "Cool and quiet",
    "who": "Has heard every promise, seen every wonder, and slept through a few of them. Goes on out of habit, and the habit is stronger than they think.",
@@ -2027,7 +2027,7 @@
     "Cynical"
    ],
    "was": "",
-   "move": "",
+   "move": "Hurts first with words, now more than ever",
    "gender": "any",
    "family": "Grumbling and sharp",
    "who": "Hits first with words, so that nobody gets close enough to do it to them. Would be hurt to know how few people mind.",
@@ -2052,7 +2052,7 @@
     "Fickle"
    ],
    "was": "",
-   "move": "",
+   "move": "Learned young that people who laugh stop crying",
    "gender": "any",
    "family": "Loud and cheerful",
    "who": "Found out young that people who laugh stop crying. Is never quite sure anyone would stay if the jokes stopped.",
@@ -2070,7 +2070,7 @@
     "Humble",
     "Craven"
    ],
-   "thrall": "Captured noble",
+   "thrall": "Still in charge",
    "new": false,
    "why": "",
    "before": [
@@ -2078,7 +2078,7 @@
     "Zealous"
    ],
    "was": "",
-   "move": "",
+   "move": "A god does not stop being served because of a cell",
    "gender": "any",
    "family": "Proud",
    "who": "Knows, as others know their own name, that they are a god among people. Expects worship, not friendship, and is generous to those who give it.",
@@ -2103,7 +2103,7 @@
     "Lustful"
    ],
    "was": "",
-   "move": "",
+   "move": "You hold the purse, so you are worth sweet words",
    "gender": "any",
    "family": "Coin and comfort",
    "who": "Loves you, and loves you more on payday. Is honest enough to find that perfectly romantic.",
@@ -2127,7 +2127,7 @@
     "Zealous"
    ],
    "was": "",
-   "move": "",
+   "move": "The one with the key is clearly the one to marry",
    "gender": "any",
    "family": "Charmers",
    "who": "Has picked the names of the children, and you have only just said good morning. Will be a wonderful wife or husband to somebody who runs slowly.",
@@ -2153,7 +2153,7 @@
     "Diligent"
    ],
    "was": "Cheerful survivor",
-   "move": "Tries twice as hard as anyone",
+   "move": "Tries twice as hard, and is ashamed of every spill",
    "gender": "any",
    "family": "Eager and earnest",
    "who": "Tries twice as hard as anyone, and trips over it. Has a bruise for every good intention.",
@@ -2172,7 +2172,7 @@
     "Deceitful",
     "Cruel"
    ],
-   "thrall": "Oathbound",
+   "thrall": "Protector",
    "new": false,
    "why": "",
    "before": [
@@ -2180,7 +2180,7 @@
     "Chaste"
    ],
    "was": "Defiant",
-   "move": "Lost a fair fight, as in the old stories, and keeps their word",
+   "move": "There are weak people in the cells, and protecting them is right",
    "gender": "any",
    "family": "Faith and honour",
    "who": "Read all the old stories, and saw no reason why they should not be true. Protects people simply because it is right.",
@@ -2198,15 +2198,15 @@
     "Cynical",
     "Fickle"
    ],
-   "thrall": "Menacing",
+   "thrall": "Defiant",
    "new": false,
    "why": "",
    "before": [
     "Cruel",
     "Zealous"
    ],
-   "was": "",
-   "move": "",
+   "was": "Menacing",
+   "move": "Knows they are right, so you must be wrong",
    "gender": "any",
    "family": "Dangerous",
    "who": "Knows what is right, and has stopped checking. Weeps for the guilty, and does it anyway.",
@@ -2223,14 +2223,14 @@
    "clashes": [
     "Humble"
    ],
-   "thrall": "Earnest worker",
+   "thrall": "Defiant",
    "new": false,
    "why": "",
    "before": [
     "Stubborn"
    ],
-   "was": "",
-   "move": "",
+   "was": "Earnest worker",
+   "move": "Obeys the order, then explains what was wrong with it",
    "gender": "any",
    "family": "Proud",
    "who": "Cannot hear a mistake and leave it there. Has been right often enough to be unbearable about it.",
@@ -2249,15 +2249,15 @@
     "Fickle",
     "Wrathful"
    ],
-   "thrall": "Cold",
+   "thrall": "Enduring",
    "new": false,
    "why": "",
    "before": [
     "Calm",
     "Quiet"
    ],
-   "was": "",
-   "move": "",
+   "was": "Cold",
+   "move": "Feels all of it, and sees no use in saying so",
    "gender": "any",
    "family": "Cool and quiet",
    "who": "Feels as much as anyone and sees no use in announcing it. You will find your boots dried and nobody will say who did it.",
@@ -2285,7 +2285,7 @@
     "Lazy"
    ],
    "was": "",
-   "move": "",
+   "move": "Never saw that worrying makes anything better",
    "gender": "any",
    "family": "Coin and comfort",
    "who": "Has never seen hurrying make anything better. Is a comfort in a crisis, and hopeless with a deadline.",
@@ -2310,7 +2310,7 @@
     "Lazy"
    ],
    "was": "",
-   "move": "",
+   "move": "Still looks, still tries, and thinks it is worth the trouble",
    "gender": "any",
    "family": "Charmers",
    "who": "Can't help looking, and gets caught every time. Has been slapped in every town, and thinks it was worth it.",
@@ -2336,7 +2336,7 @@
     "Cynical"
    ],
    "was": "",
-   "move": "",
+   "move": "Says they need nobody, and shuts everyone out",
    "gender": "any",
    "family": "Cool and quiet",
    "who": "Has done well enough without others, and says so a little too often. Comes back to this fire every night all the same.",
@@ -2362,7 +2362,7 @@
     "Reckless"
    ],
    "was": "Menacing",
-   "move": "Acts first and thinks after",
+   "move": "The blow lands before the thought does",
    "gender": "any",
    "family": "Dangerous",
    "who": "The idea and the deed arrive at the same time. Is sorry about half of it, and would do it again.",
@@ -2388,7 +2388,7 @@
     "Zealous"
    ],
    "was": "Devoted",
-   "move": "Gave their word to serve, and built a life on it",
+   "move": "A life built on a given word keeps this one too",
    "gender": "any",
    "family": "Eager and earnest",
    "who": "Gave their word to serve and has built a life on it. Would die for the one they serve, but would never lie for them.",
@@ -2406,15 +2406,15 @@
     "Chaste",
     "Quiet"
    ],
-   "thrall": "Charmer",
+   "thrall": "Cheerful survivor",
    "new": false,
    "why": "",
    "before": [
     "Lustful",
     "Honest"
    ],
-   "was": "",
-   "move": "",
+   "was": "Charmer",
+   "move": "Loves life too loudly for a wall to quiet it",
    "gender": "any",
    "family": "Charmers",
    "who": "Loves food, wine, laughter and love, and has never seen why any of it should be done quietly.",
@@ -2440,7 +2440,7 @@
     "Diligent"
    ],
    "was": "Earnest worker",
-   "move": "\"They called me mad!\"",
+   "move": "\"They called me mad!\" And now they have chained the genius",
    "gender": "any",
    "family": "Dangerous",
    "who": "Is one experiment away from changing everything, and has been for years. Eyebrows grow back.",
@@ -2467,7 +2467,7 @@
     "Deceitful"
    ],
    "was": "",
-   "move": "",
+   "move": "Every guard is a door, and every door has a handle",
    "gender": "any",
    "family": "Sly",
    "who": "Sees people as doors, and always finds the handle. Nobody has ever caught them asking for what they really wanted.",
@@ -2493,7 +2493,7 @@
     "Lustful"
    ],
    "was": "",
-   "move": "",
+   "move": "Asks for the rough work, and glows after it",
    "gender": "any",
    "family": "Dangerous",
    "who": "Has made friends with pain, and it is the most loyal one they have. Asks for the rough work and glows after it.",
@@ -2520,7 +2520,7 @@
     "Greedy"
    ],
    "was": "Resigned",
-   "move": "\"Nothing personal\": holds no grudge for being caught",
+   "move": "Part of the trade: no grudge, and you may be hiring",
    "gender": "any",
    "family": "Coin and comfort",
    "who": "Works for whoever signs, and does it properly. Holds no grudge against yesterday's enemy, who may be hiring.",
@@ -2546,7 +2546,7 @@
     "Greedy"
    ],
    "was": "Resigned",
-   "move": "Can name every coin that was taken",
+   "move": "Knows to the last candle what was taken, and by whom",
    "gender": "any",
    "family": "Coin and comfort",
    "who": "Was poor, and still is, every night, in dreams. Can tell you what each candle in this room costs.",
@@ -2573,7 +2573,7 @@
     "Lustful"
    ],
    "was": "",
-   "move": "",
+   "move": "Feels it at full height, a different way each hour",
    "gender": "any",
    "family": "Drama",
    "who": "Feels everything at full height, one after another. An hour with them is a whole week.",
@@ -2600,7 +2600,7 @@
     "Deceitful"
    ],
    "was": "Cold",
-   "move": "Answers a question with a smaller question",
+   "move": "Keeps a secret, and lets you wonder what they are planning",
    "gender": "any",
    "family": "Cool and quiet",
    "who": "Has had several names and enjoys being wondered about. Does know more than they say, though less than you think.",
@@ -2617,14 +2617,14 @@
    "clashes": [
     "Humble"
    ],
-   "thrall": "Captured noble",
+   "thrall": "Dramatic",
    "new": false,
    "why": "",
    "before": [
     "Lustful"
    ],
-   "was": "",
-   "move": "",
+   "was": "Captured noble",
+   "move": "Needs somebody watching, so gives the guards a show",
    "gender": "any",
    "family": "Proud",
    "who": "Is in love, and the mirror loves them back. Without somebody watching, they are not quite sure they are there.",
@@ -2651,7 +2651,7 @@
     "Lazy"
    ],
    "was": "",
-   "move": "",
+   "move": "A cell is a quiet place to sleep",
    "gender": "any",
    "family": "Coin and comfort",
    "who": "Is awake for about an hour a day, spread thinly. The best naps are next to people they trust.",
@@ -2669,7 +2669,7 @@
     "Cynical",
     "Proud"
    ],
-   "thrall": "Cheerful survivor",
+   "thrall": "Longing",
    "new": false,
    "why": "",
    "before": [
@@ -2677,7 +2677,7 @@
     "Zealous"
    ],
    "was": "Earnest worker",
-   "move": "Loves the subject, not the work: happy when somebody asks",
+   "move": "The body is here, the mind is with the books they had to leave",
    "gender": "any",
    "family": "Eager and earnest",
    "who": "Loves one subject more than food, and cannot believe that others don't. Lights up when somebody finally asks.",
@@ -2703,7 +2703,7 @@
     "Fickle"
    ],
    "was": "",
-   "move": "",
+   "move": "Waited all their life for the worst, and it came",
    "gender": "any",
    "family": "Shy and worried",
    "who": "Has been waiting for the worst since childhood. It has come true just often enough.",
@@ -2722,7 +2722,7 @@
     "Deceitful",
     "Greedy"
    ],
-   "thrall": "Enduring",
+   "thrall": "Protector",
    "new": false,
    "why": "",
    "before": [
@@ -2730,7 +2730,7 @@
     "Diligent"
    ],
    "was": "Devoted",
-   "move": "Cannot pass a sad face, so helps the others in the cells",
+   "move": "Cannot pass a sad face, and the cells are full of them",
    "gender": "any",
    "family": "Kind hearts",
    "who": "Cannot pass a broken chair or a sad face without doing something about it. Finds it hard to say when they need help themselves.",
@@ -2755,7 +2755,7 @@
     "Diligent"
    ],
    "was": "",
-   "move": "",
+   "move": "Needs one thing to think about, and here it is you",
    "gender": "any",
    "family": "Dangerous",
    "who": "Has one thing. Everything else is what happens between thinking about it.",
@@ -2772,7 +2772,7 @@
    "clashes": [
     "Humble"
    ],
-   "thrall": "Captured noble",
+   "thrall": "Still in charge",
    "new": false,
    "why": "",
    "before": [
@@ -2781,7 +2781,7 @@
     "Greedy"
    ],
    "was": "",
-   "move": "",
+   "move": "Raised to command a great house, and commands this cell",
    "gender": "woman",
    "family": "Proud",
    "who": "Was raised to command a great house, and commands this one instead. Behind the fan is somebody who would never leave the field before her people do.",
@@ -2799,15 +2799,15 @@
     "Reckless",
     "Fickle"
    ],
-   "thrall": "Enduring",
+   "thrall": "Protector",
    "new": false,
    "why": "",
    "before": [
     "Calm",
     "Patient"
    ],
-   "was": "",
-   "move": "",
+   "was": "Enduring",
+   "move": "Grumbles at the young captives, and counts them twice",
    "gender": "any",
    "family": "Cool and quiet",
    "who": "Has outlived most of the people who taught them, and pays it back by teaching you. Grumbles about the young ones and counts them twice.",
@@ -2825,15 +2825,15 @@
     "Craven",
     "Fickle"
    ],
-   "thrall": "Unruffled",
+   "thrall": "Protector",
    "new": false,
    "why": "",
    "before": [
     "Calm",
     "Lustful"
    ],
-   "was": "",
-   "move": "",
+   "was": "Unruffled",
+   "move": "Big sister of every place she lives in, this one too",
    "gender": "woman",
    "family": "Kind hearts",
    "who": "The big sister of every place she has lived in, grown-up, unhurried and a little too aware of her charm. Loves to make the young ones blush, spoils them afterwards, and quietly makes sure nothing happens to them.",
@@ -2851,15 +2851,15 @@
     "Stubborn",
     "Zealous"
    ],
-   "thrall": "Schemer",
+   "thrall": "Snitch",
    "new": false,
    "why": "",
    "before": [
     "Craven",
     "Fickle"
    ],
-   "was": "",
-   "move": "",
+   "was": "Schemer",
+   "move": "You are the winning side now",
    "gender": "any",
    "family": "Sly",
    "who": "Has never backed a loser for longer than it took to notice. Likes you very much, as things stand.",
@@ -2876,7 +2876,7 @@
    "clashes": [
     "Deceitful"
    ],
-   "thrall": "Earnest worker",
+   "thrall": "Unruffled",
    "new": true,
    "why": "Means every word, and works with all their strength",
    "before": [
@@ -2884,7 +2884,7 @@
     "Diligent"
    ],
    "was": "",
-   "move": "",
+   "move": "Finds prison one more strange custom to write down",
    "gender": "any",
    "family": "Cool and quiet",
    "who": "Comes from very far away, and studies the people here with great interest. Takes every word exactly as it was said, and writes down the strange ones.",
@@ -2909,7 +2909,7 @@
     "Wrathful"
    ],
    "was": "",
-   "move": "",
+   "move": "Someone called the bluff, and only the fear is left",
    "gender": "any",
    "family": "Drama",
    "who": "Shouts because it has always worked so far. Is begging, under all of it, that nobody asks them to prove it.",
@@ -2935,7 +2935,7 @@
     "Cynical"
    ],
    "was": "",
-   "move": "",
+   "move": "Always knew kindness wanted something, and sees it everywhere now",
    "gender": "any",
    "family": "Shy and worried",
    "who": "Learned early that kindness usually wants something. Checks the lock, checks it again, and then checks who is watching.",
@@ -2962,7 +2962,7 @@
     "Honest"
    ],
    "was": "Resigned",
-   "move": "Believes they have it coming",
+   "move": "Already paying for an old wrong: the cell is part of it",
    "gender": "any",
    "family": "Cool and quiet",
    "who": "Did something once that cannot be put back. Is paying for it a day at a time and has not asked what is still owed.",
@@ -2988,7 +2988,7 @@
     "Patient"
    ],
    "was": "",
-   "move": "",
+   "move": "Even forced work must be done without a fault",
    "gender": "any",
    "family": "Proud",
    "who": "Can only see the part that is wrong. Is hardest of all on their own work, and hides that.",
@@ -3013,7 +3013,7 @@
     "Brave"
    ],
    "was": "Defiant",
-   "move": "Respects whoever beat them fairly",
+   "move": "Beaten fairly by someone better, and forgets no debt",
    "gender": "any",
    "family": "Proud",
    "who": "Lives for the day somebody better stands across the field. Takes nothing that was not earned, and forgets no debt.",
@@ -3031,15 +3031,15 @@
     "Calm",
     "Kind"
    ],
-   "thrall": "Violent",
+   "thrall": "Menacing",
    "new": false,
    "why": "",
    "before": [
     "Reckless",
     "Cruel"
    ],
-   "was": "Menacing",
-   "move": "Giggles, can't sit still, and bites",
+   "was": "",
+   "move": "Behaves only because you asked nicely, and everyone feels it",
    "gender": "any",
    "family": "Dangerous",
    "who": "Something is missing, and they had a lot of fun losing it. Follows the rules of the house, roughly, because you asked nicely.",
@@ -3057,7 +3057,7 @@
     "Humble",
     "Quiet"
    ],
-   "thrall": "Captured noble",
+   "thrall": "Still in charge",
    "new": false,
    "why": "",
    "before": [
@@ -3065,7 +3065,7 @@
     "Deceitful"
    ],
    "was": "",
-   "move": "",
+   "move": "Runs every place within a week: the guards already fetch her tea",
    "gender": "woman",
    "family": "Proud",
    "who": "Has run every place she ever lived in within a week. Is sweet to those who know their place, and lonely at the top of it.",
@@ -3091,7 +3091,7 @@
     "Temperate"
    ],
    "was": "",
-   "move": "",
+   "move": "Wanted a closed door, and got a cell full of strangers",
    "gender": "any",
    "family": "Shy and worried",
    "who": "Is happiest behind a closed door with something to do. Likes the company better than they let on, from a distance.",
@@ -3117,7 +3117,7 @@
     "Zealous"
    ],
    "was": "",
-   "move": "",
+   "move": "Really was bad once, and sees this as part of paying",
    "gender": "any",
    "family": "Eager and earnest",
    "who": "Used to be one of the bad ones, and really was good at it. Is learning to be good like a foreign language, and is proud of every new word.",
@@ -3171,7 +3171,7 @@
     "Stubborn"
    ],
    "was": "",
-   "move": "",
+   "move": "Lost to you once, and wants the next round",
    "gender": "any",
    "family": "Proud",
    "who": "Needs one person to beat, and you were standing nearest. Would be lost if you ever stopped trying.",
@@ -3196,7 +3196,7 @@
     "Greedy"
    ],
    "was": "",
-   "move": "",
+   "move": "A lifetime of studying locks and guards",
    "gender": "any",
    "family": "Sly",
    "who": "Has light fingers and a heavier conscience than they admit. Steals from those who will not miss it, and gives it back if they do.",
@@ -3221,7 +3221,7 @@
     "Humble"
    ],
    "was": "Earnest worker",
-   "move": "New to everything: asks small questions to get it right",
+   "move": "Does not know how anything works here, so does what they are told",
    "gender": "any",
    "family": "Eager and earnest",
    "who": "Signed up a very short while ago and is starting to wonder how anything here works. Asks, because not asking went badly once.",
@@ -3239,7 +3239,7 @@
     "Kind",
     "Zealous"
    ],
-   "thrall": "Cold",
+   "thrall": "Schemer",
    "new": false,
    "why": "",
    "before": [
@@ -3247,8 +3247,8 @@
     "Cynical",
     "Deceitful"
    ],
-   "was": "",
-   "move": "",
+   "was": "Cold",
+   "move": "Does what works, and being polite works until a door opens",
    "gender": "any",
    "family": "Dangerous",
    "who": "Learned that good intentions bury people as well as bad ones do. Does what works, and sleeps soundly.",
@@ -3273,7 +3273,7 @@
     "Cruel"
    ],
    "was": "",
-   "move": "",
+   "move": "Patient and tidy, waiting for the day you squirm",
    "gender": "any",
    "family": "Dangerous",
    "who": "Finds other people's little misfortunes the best part of the day. Is patient, tidy and very good company until something squirms.",
@@ -3301,7 +3301,7 @@
     "Chaste"
    ],
    "was": "",
-   "move": "",
+   "move": "Wants nothing, and has already forgiven you",
    "gender": "any",
    "family": "Kind hearts",
    "who": "Has found peace in their faith and wants nothing for themselves. Forgives before anyone asks, gives away whatever they own, and has to be told to eat and rest.",
@@ -3318,7 +3318,7 @@
    "clashes": [
     "Cruel"
    ],
-   "thrall": "Enduring",
+   "thrall": "Protector",
    "new": false,
    "why": "",
    "before": [
@@ -3326,7 +3326,7 @@
     "Kind"
    ],
    "was": "Menacing",
-   "move": "Only looks scary: sits up with whoever is crying",
+   "move": "Scares the guards, and gives the blanket to the smallest one",
    "gender": "any",
    "family": "Kind hearts",
    "who": "Has a face that empties streets, and does not mean anything by it. Has a soft spot for anything small, and would sooner lose a tooth than have the company find out.",
@@ -3351,7 +3351,7 @@
     "Patient"
    ],
    "was": "",
-   "move": "",
+   "move": "Being caught is only one move in a long game",
    "gender": "any",
    "family": "Sly",
    "who": "Plays a longer game than anyone at the table, and is truly fond of the pieces. Hates surprises, except as a gift to others.",
@@ -3368,7 +3368,7 @@
    "clashes": [
     "Chaste"
    ],
-   "thrall": "Shy",
+   "thrall": "Masochistic",
    "new": false,
    "why": "",
    "before": [
@@ -3376,7 +3376,7 @@
     "Deceitful"
    ],
    "was": "Charmer",
-   "move": "Prim and blushing: never flirts openly",
+   "move": "Being held captive is in that book they read eleven times",
    "gender": "any",
    "family": "Charmers",
    "who": "Is the most proper person in the company, as anybody will tell you. Has read a certain book eleven times.",
@@ -3401,7 +3401,7 @@
     "Gregarious"
    ],
    "was": "",
-   "move": "",
+   "move": "Flirts as others whistle, and guards are people too",
    "gender": "any",
    "family": "Charmers",
    "who": "Flirts as other people whistle. Has never meant any harm by it, and would panic if you said yes.",
@@ -3426,7 +3426,7 @@
     "Proud"
    ],
    "was": "",
-   "move": "",
+   "move": "Fears only an empty room, so makes the cell a stage",
    "gender": "any",
    "family": "Loud and cheerful",
    "who": "Was born for a stage, and a fight will do. Is afraid of nothing but an empty room.",
@@ -3453,7 +3453,7 @@
     "Humble"
    ],
    "was": "",
-   "move": "",
+   "move": "Felt in the way before, and now is among strangers",
    "gender": "any",
    "family": "Shy and worried",
    "who": "Is sure they are in the way. Would be glad to be useful, if it could be done without anyone looking.",
@@ -3471,7 +3471,7 @@
     "Gregarious",
     "Reckless"
    ],
-   "thrall": "Shy",
+   "thrall": "Obsessive",
    "new": false,
    "why": "",
    "before": [
@@ -3480,7 +3480,7 @@
     "Lazy"
    ],
    "was": "Resentful",
-   "move": "One kind word lights up the whole evening",
+   "move": "One kind look lights up the day, so waits for your visit",
    "gender": "any",
    "family": "Grumbling and sharp",
    "who": "Is sad most days, and sadder when you walk past without a word. One kind look lights up the whole evening, and they hardly dare to believe it.",
@@ -3498,15 +3498,15 @@
    "clashes": [
     "Craven"
    ],
-   "thrall": "Enduring",
+   "thrall": "Protector",
    "new": false,
    "why": "",
    "before": [
     "Quiet",
     "Kind"
    ],
-   "was": "",
-   "move": "",
+   "was": "Enduring",
+   "move": "Failed someone once, so watches over everyone here",
    "gender": "any",
    "family": "Kind hearts",
    "who": "Failed to look out for someone once, or came very close. Watches the door so that others don't have to.",
@@ -3532,7 +3532,7 @@
     "Lazy"
    ],
    "was": "",
-   "move": "",
+   "move": "Lying about while others do the guarding suits them fine",
    "gender": "any",
    "family": "Coin and comfort",
    "who": "Has turned doing very little into a craft. Works hard only at finding who else could do it.",
@@ -3557,7 +3557,7 @@
     "Gregarious"
    ],
    "was": "",
-   "move": "",
+   "move": "Believes the right words will open this door too",
    "gender": "any",
    "family": "Sly",
    "who": "Could talk a guard out of his boots, and be thanked for it. Believes there is no trouble that the right words can't get you out of.",
@@ -3575,15 +3575,15 @@
     "Humble",
     "Honest"
    ],
-   "thrall": "Unruffled",
+   "thrall": "Schemer",
    "new": false,
    "why": "",
    "before": [
     "Craven",
     "Proud"
    ],
-   "was": "Schemer",
-   "move": "Pleased with themselves, wherever they are",
+   "was": "",
+   "move": "Sure they are cleverer than every guard, so plots an escape",
    "gender": "any",
    "family": "Proud",
    "who": "Has decided they are the cleverest person in the room, and checks the evidence no further. Is wrong about as often as anyone.",
@@ -3610,7 +3610,7 @@
     "Gregarious"
    ],
    "was": "",
-   "move": "",
+   "move": "Still wins every time a guard blushes",
    "gender": "any",
    "family": "Grumbling and sharp",
    "who": "Wins every time you blush. Has noticed that you never quite tell them to stop.",
@@ -3628,7 +3628,7 @@
     "Humble",
     "Kind"
    ],
-   "thrall": "Captured noble",
+   "thrall": "Still in charge",
    "new": false,
    "why": "",
    "before": [
@@ -3637,7 +3637,7 @@
     "Greedy"
    ],
    "was": "",
-   "move": "",
+   "move": "Sends the soup back, and asks who your parents were",
    "gender": "any",
    "family": "Proud",
    "who": "Can tell your grandfather's trade from how you hold a spoon. Is afraid that somebody will ask about their own.",
@@ -3654,7 +3654,7 @@
    "clashes": [
     "Cruel"
    ],
-   "thrall": "Enduring",
+   "thrall": "Protector",
    "new": true,
    "why": "Has seen enough to trust nobody, and helps them anyway",
    "before": [
@@ -3663,7 +3663,7 @@
     "Cynical"
    ],
    "was": "",
-   "move": "",
+   "move": "Says they don't care, then gives the hungry their bread",
    "gender": "any",
    "family": "Coin and comfort",
    "who": "Will tell you it is only about the money. Has never once managed to take it from somebody who needed it.",
@@ -3689,7 +3689,7 @@
     "Temperate"
    ],
    "was": "",
-   "move": "",
+   "move": "Nothing was ever right, and now there is someone to blame",
    "gender": "any",
    "family": "Grumbling and sharp",
    "who": "Has never been at a party that was not too loud, too long or too late. Would be lost if anything were ever just right.",
@@ -3707,14 +3707,14 @@
     "Temperate",
     "Patient"
    ],
-   "thrall": "Cheerful survivor",
+   "thrall": "Unruffled",
    "new": false,
    "why": "",
    "before": [
     "Reckless"
    ],
-   "was": "",
-   "move": "",
+   "was": "Cheerful survivor",
+   "move": "Is used to having nothing by the end of the month",
    "gender": "any",
    "family": "Coin and comfort",
    "who": "Money burns a hole, and they enjoy the warmth. Is generous to everybody until about the third of the month.",
@@ -3732,7 +3732,7 @@
     "Humble",
     "Temperate"
    ],
-   "thrall": "Captured noble",
+   "thrall": "Still in charge",
    "new": false,
    "why": "",
    "before": [
@@ -3740,7 +3740,7 @@
     "Lazy"
    ],
    "was": "",
-   "move": "",
+   "move": "Still waits for a servant to open the door",
    "gender": "any",
    "family": "Proud",
    "who": "Grew up with a servant for every door. Is not unkind, only surprised, several times a day.",
@@ -3766,7 +3766,7 @@
     "Deceitful"
    ],
    "was": "",
-   "move": "",
+   "move": "Has always smiled through it, and dares not stop now",
    "gender": "any",
    "family": "Drama",
    "who": "Has smiled through so much that their face no longer asks. If they stopped, they are not sure what would come out.",
@@ -3790,7 +3790,7 @@
     "Craven"
    ],
    "was": "Serene",
-   "move": "Sees a bad sign in everything",
+   "move": "Every creak is a bad sign, and the last one came true",
    "gender": "any",
    "family": "Shy and worried",
    "who": "Is sure that the world gives warnings and that nobody else is reading them. Carries four charms, one of them for the others.",
@@ -3809,7 +3809,7 @@
     "Wrathful",
     "Deceitful"
    ],
-   "thrall": "Devoted",
+   "thrall": "Protector",
    "new": false,
    "why": "",
    "before": [
@@ -3817,8 +3817,8 @@
     "Patient",
     "Kind"
    ],
-   "was": "",
-   "move": "",
+   "was": "Devoted",
+   "move": "Kind to all, and stubborn when the others are in danger",
    "gender": "any",
    "family": "Kind hearts",
    "who": "Believes everyone is worth being kind to, and forgives almost anything. Turns stubborn the moment somebody they care for is in danger.",
@@ -3836,7 +3836,7 @@
     "Cruel",
     "Lazy"
    ],
-   "thrall": "Enduring",
+   "thrall": "Protector",
    "new": false,
    "why": "",
    "before": [
@@ -3844,8 +3844,8 @@
     "Kind",
     "Diligent"
    ],
-   "was": "",
-   "move": "",
+   "was": "Enduring",
+   "move": "Whoever shares the cell is family, and family eats",
    "gender": "any",
    "family": "Kind hearts",
    "who": "Decided long ago that this company is their family, and that family eats properly. Scolds because they lie awake until everybody is back.",
@@ -3862,7 +3862,7 @@
    "clashes": [
     "Quiet"
    ],
-   "thrall": "Charmer",
+   "thrall": "Cheerful survivor",
    "new": false,
    "why": "",
    "before": [
@@ -3870,7 +3870,7 @@
     "Fickle"
    ],
    "was": "Unruffled",
-   "move": "Teasing, warm and light",
+   "move": "Likes people, so keeps everyone laughing, guards too",
    "gender": "any",
    "family": "Grumbling and sharp",
    "who": "Pokes fun at people because they like them. Stops the moment it stops being funny.",
@@ -3898,7 +3898,7 @@
     "Temperate"
    ],
    "was": "",
-   "move": "",
+   "move": "Never saw the point of panic, and does not now",
    "gender": "any",
    "family": "Kind hearts",
    "who": "Has never seen the point of panicking while there is work to do. Everyone leans on them, and they have stopped noticing.",
@@ -3926,7 +3926,7 @@
     "Chaste"
    ],
    "was": "",
-   "move": "",
+   "move": "Feelings are for later. First, live through this",
    "gender": "any",
    "family": "Cool and quiet",
    "who": "Was taught that feelings are for later, and later has not come yet. Would walk into fire for these people, and might mention it afterwards.",
@@ -3944,14 +3944,14 @@
     "Craven",
     "Lazy"
    ],
-   "thrall": "Cheerful survivor",
+   "thrall": "Defiant",
    "new": false,
    "why": "",
    "before": [
     "Reckless"
    ],
-   "was": "",
-   "move": "",
+   "was": "Cheerful survivor",
+   "move": "Safe walls are the worst fate, so keeps trying to run",
    "gender": "any",
    "family": "Loud and cheerful",
    "who": "Only feels properly awake one step from the edge. Has been told to be careful in nine languages.",
@@ -3977,7 +3977,7 @@
     "Stubborn"
    ],
    "was": "",
-   "move": "",
+   "move": "Nobody ever outran her, and a lock won't stop her",
    "gender": "woman",
    "family": "Loud and cheerful",
    "who": "Grew up outrunning all the boys, and never saw a reason to stop. Would rather have a bruise than a compliment, and has no idea what to do with a dress or with being called pretty.",
@@ -4002,7 +4002,7 @@
     "Temperate"
    ],
    "was": "",
-   "move": "",
+   "move": "Has been colder and hungrier than this, and lived",
    "gender": "any",
    "family": "Cool and quiet",
    "who": "Has been colder, hungrier and closer to dead than this. Owns three things and trusts all of them.",
@@ -4019,15 +4019,15 @@
    "clashes": [
     "Honest"
    ],
-   "thrall": "Schemer",
+   "thrall": "Cheerful survivor",
    "new": false,
    "why": "",
    "before": [
     "Fickle",
     "Deceitful"
    ],
-   "was": "",
-   "move": "",
+   "was": "Schemer",
+   "move": "A day without a prank is wasted, prison days too",
    "gender": "any",
    "family": "Sly",
    "who": "Thinks a day without a prank is a day wasted. Has never fooled anyone in a way they could not laugh about by winter.",
@@ -4054,7 +4054,7 @@
     "Kind"
    ],
    "was": "",
-   "move": "",
+   "move": "Would rather look rude than admit they like you",
    "gender": "any",
    "family": "Proud",
    "who": "Cares more than is comfortable and would rather be thought rude than soft. Every kindness comes with a denial attached.",
@@ -4071,15 +4071,15 @@
    "clashes": [
     "Honest"
    ],
-   "thrall": "Schemer",
+   "thrall": "Snitch",
    "new": false,
    "why": "",
    "before": [
     "Cruel",
     "Deceitful"
    ],
-   "was": "",
-   "move": "",
+   "was": "Schemer",
+   "move": "Best friend of the whole cell, until you visit",
    "gender": "any",
    "family": "Sly",
    "who": "Is everybody's best friend until the door closes. Truly cannot remember any more which face came first.",
@@ -4105,7 +4105,7 @@
     "Patient"
    ],
    "was": "Menacing",
-   "move": "Remembers every face, and who took what",
+   "move": "Has a list of names, and yours is on it now",
    "gender": "any",
    "family": "Dangerous",
    "who": "Somebody took everything from them once, and walked away. They have a short list of names, and no plans for after it.",
@@ -4131,7 +4131,7 @@
     "Lustful"
    ],
    "was": "Menacing",
-   "move": "Walls make them itch: growls and lashes out",
+   "move": "Walls make them itch until they hit something",
    "gender": "any",
    "family": "Loud and cheerful",
    "who": "Walls make them itch and rules make them laugh. Trusts hunger, weather and their own two hands.",
@@ -4158,7 +4158,7 @@
     "Diligent"
    ],
    "was": "",
-   "move": "",
+   "move": "Felt guilty sitting down before, and an idle cell is worse",
    "gender": "any",
    "family": "Eager and earnest",
    "who": "Feels guilty sitting down. Believes that a thing worth doing is worth doing before sunrise.",
@@ -4177,7 +4177,7 @@
     "Reckless",
     "Wrathful"
    ],
-   "thrall": "Devoted",
+   "thrall": "Enduring",
    "new": false,
    "why": "",
    "before": [
@@ -4185,8 +4185,8 @@
     "Chaste",
     "Temperate"
    ],
-   "was": "",
-   "move": "",
+   "was": "Devoted",
+   "move": "Never complains, and does not break",
    "gender": "woman",
    "family": "Kind hearts",
    "who": "Was taught that grace is a kind of strength, and has never been seen to lose either. Gives without a word, and does not break.",
@@ -4212,7 +4212,7 @@
     "Lustful"
    ],
    "was": "",
-   "move": "",
+   "move": "Only one person matters, and that person comes to the door",
    "gender": "any",
    "family": "Dangerous",
    "who": "Has found the one person who matters, and it is you. Everybody else is weather.",
@@ -4230,14 +4230,14 @@
     "Temperate",
     "Chaste"
    ],
-   "thrall": "Devoted",
+   "thrall": "Protector",
    "new": false,
    "why": "",
    "before": [
     "Lazy"
    ],
    "was": "Charmer",
-   "move": "Loves you all, and says so every time",
+   "move": "Loves everyone in the cells, and is wide awake when one is hurt",
    "gender": "any",
    "family": "Charmers",
    "who": "Is two cups past careful and loves you all very much. Is stone sober the moment one of you is hurt.",
@@ -4255,7 +4255,7 @@
     "Cynical",
     "Fickle"
    ],
-   "thrall": "Defiant",
+   "thrall": "Serene",
    "new": false,
    "why": "",
    "before": [
@@ -4263,8 +4263,8 @@
     "Zealous",
     "Chaste"
    ],
-   "was": "Serene",
-   "move": "Shouts prayers through the bars: burning, not calm",
+   "was": "",
+   "move": "God is in the cell too, with new doubters to save",
    "gender": "any",
    "family": "Faith and honour",
    "who": "Asked one question, long ago, and god was the answer to all the others as well. Can't rest while somebody nearby still doubts.",
@@ -4293,7 +4293,7 @@
     "Temperate"
    ],
    "was": "",
-   "move": "",
+   "move": "Lost everything before, and learned the morning still comes",
    "gender": "any",
    "family": "Cool and quiet",
    "who": "Lost a great deal and found out that the morning came anyway. Has time for everybody, ants included.",
@@ -4388,12 +4388,14 @@
   "Devoted",
   "Docile",
   "Obsessive",
-  "Captured noble",
+  "Still in charge",
   "Unruffled",
   "Cheerful survivor",
   "Charmer",
   "Schemer",
   "Enduring",
+  "Protector",
+  "Snitch",
   "Resigned",
   "Earnest worker",
   "Serene",
@@ -4422,12 +4424,14 @@
   "Devoted": "Gave their heart to the one who holds the key, and means it. Being useful to you is the best part of the day.",
   "Docile": "Finds it easier to say yes, and has found that yes keeps the days calm. Wants only to be told they did well.",
   "Obsessive": "Has turned the one person who comes to the door into the whole world. Counts the hours between your visits.",
-  "Captured noble": "Was waited on until the day they were taken, and has not noticed that it stopped. The pride is the last thing they own.",
+  "Still in charge": "Does not act like a thrall at all. Acts as if you were the thrall: gives the orders, and is surprised when nobody runs.",
   "Unruffled": "Shrugged when they were caught, and has been shrugging since. Sleeps better here than most of the guards.",
   "Cheerful survivor": "Decided on the first night that crying would not open the door, so they may as well sing. Some nights it takes more work than others.",
   "Charmer": "Has talked their way out of worse, and is working on this one. Half of the flirting is a plan, and the other half is fun.",
   "Schemer": "Is counting: guards, doors, days, favours. Has never once been rude to you, and you should wonder why.",
-  "Enduring": "Has decided to live through this, one day at a time. Looks after the others in the cells without being asked.",
+  "Enduring": "Has decided to live through this, one day at a time. Asks for nothing, and does not break.",
+  "Protector": "Speaks up for the other thralls, and takes the blame for them. If somebody has to be punished, steps forward first.",
+  "Snitch": "Tells on the other thralls, and lets them take the blame. Hopes to be treated better for it. The cells go quiet when they walk by.",
   "Resigned": "Used up the last of the hope some time ago, and finds it quieter without. Expects nothing, so nothing disappoints.",
   "Earnest worker": "Has lost everything but being good at the job, so they hold on to that. Is ashamed of idle hands, even here.",
   "Serene": "Believes a cell can hold a body and nothing more. Prays for the ones on both sides of the door.",

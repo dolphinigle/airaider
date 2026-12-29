@@ -1,6 +1,6 @@
 # The archetypes: who every merc is and how they talk
 
-**The core document for every merc's voice (D-1103 point 2766). ACCEPTED 2026-12-26 (point 2777).** One entry for each of the 165 archetypes of the mercs and the 32 dispositions of the thralls: who they are, how they talk, and what they say at six moments. To read on a page: https://claude.ai/artifact/86ATKrdkMsoN2FRHMSFRfz (slug `39688400-6680-47a6-a51b-672d99c2b575`; made by E-0681 `page.py`).
+**The core document for every merc's voice (D-1103 point 2766). ACCEPTED 2026-12-26 (point 2777).** One entry for each of the 165 archetypes of the mercs and the 34 dispositions of the thralls: who they are, how they talk, and what they say at six moments. To read on a page: https://claude.ai/artifact/PvJS1JXBoYX2AGp798bQkK (slug `b99a366f-b0ef-4100-8996-65544dbf49cc`; made by E-0681 `page.py`).
 
 **What it is for.** One archetype has one voice, everywhere. Everything a merc says, written offline or by the AI in play, is written from its entry here: **Who**, **Talks** and the six lines go into the writer's prompt together. A pool or a prompt never describes an archetype in its own words again.
 
@@ -23,11 +23,13 @@
 
 **Willing is out** (point 2777, the same person as Content in slavery); v5 still has it.
 
+**Changed on 2026-12-29 (point 3813):** Protector and Snitch are new, opposites of each other; Enduring is now only the one who gets through it (Protector took the caring half); Captured noble is **Still in charge** (*the name is Claude's, waiting for the designer*). Their lines in E-0684 `final/` (`thrall-enduring`, `thrall-captured-noble`) are still the old ones, and Protector and Snitch have none yet; the same for voices and looks. Which archetype becomes which disposition: E-0746 `remap.txt`, a proposal.
+
 **A new comment in the game** (point 2781) gets its lines for every archetype, the thralls' dispositions too, before it ships: first a row in E-0684 `lines.txt`, then the writing.
 
 **A new archetype** gets its entry here first, then its row in `v5/src/engine/data/archetypes.json`, then its lines in every pool below. That file's own `what` and `talk` words are the short old form; v6 takes them from here.
 
-**Thralls** speak by their disposition, which is their archetype (points 1388, 2771): 32 entries at the end, the first 22 who they still are, the last 10 what being held made of them. A thrall always knows it is one: it never asks to be freed and never talks of pay; no clever lines; no gear on it is named, since the art decides that. Captives say nothing.
+**Thralls** speak by their disposition, which is their archetype (points 1388, 2771): 34 entries at the end, the first 24 who they still are, the last 10 what being held made of them. A thrall always knows it is one: it never asks to be freed and never talks of pay; no clever lines; no gear on it is named, since the art decides that. Captives say nothing.
 
 ## The writing to-do: every line, for each archetype (D-1103 points 2769, 2778, 2781, 2783, 2801, 2875, 2881, 2893)
 
@@ -2726,18 +2728,20 @@ One or two a week. By what the event does.
 - Hurt: "You came to look after me. You did."
 - In the cell at night: "I know your footsteps. I listen for them."
 
-### Captured noble
+### Still in charge
 
-**Who:** Was waited on until the day they were taken, and has not noticed that it stopped. The pride is the last thing they own.
+**Who:** Does not act like a thrall at all. Acts as if you were the thrall: gives the orders, and is surprised when nobody runs.
 
-**Talks:** Haughty and offended. Complains of the soup, the straw and your manners, then does the work badly and with great dignity.
+**Talks:** Grand and at ease. Orders, small corrections, a wave of the hand. Never says "master", never begs, never thinks of it as a prison.
 
-- You visit: "You took your time."
-- Put to work: "You expect me to do this? With these hands?"
-- Taken on a quest: "In this weather? On foot?"
-- A kindness: "At last. Somebody here has manners."
-- Hurt: "Do be careful! That is my good arm."
-- In the cell at night: "I had forty rooms. Now I have a bucket."
+- You visit: "There you are. You're late with my tea."
+- Put to work: "I don't sweep. You may do it. I'll watch."
+- Taken on a quest: "A trip? Very well. You carry the bags."
+- A kindness: "Not bad. You're learning."
+- Hurt: "Fetch my doctor. And a better pillow."
+- In the cell at night: "I'll have breakfast at nine. Don't be late again."
+
+**Apart from:** Not Defiant, who knows they lost and is angry: Still in charge has not noticed.
 
 ### Unruffled
 
@@ -2793,16 +2797,48 @@ One or two a week. By what the event does.
 
 ### Enduring
 
-**Who:** Has decided to live through this, one day at a time. Looks after the others in the cells without being asked.
+**Who:** Has decided to live through this, one day at a time. Asks for nothing, and does not break.
 
-**Talks:** Steady, plain and uncomplaining. Says what is so, asks for nothing.
+**Talks:** Steady, plain and uncomplaining. Says what is so, in few words.
 
-- You visit: "Evening. I'm all right. The others are cold, though."
+- You visit: "Evening. Still here."
 - Put to work: "All right. I've done harder."
-- Taken on a quest: "I'll go. Somebody should watch over the others."
+- Taken on a quest: "I'll go. I can walk."
 - A kindness: "Thank you. I won't forget it."
-- Hurt: "I can still walk. Help the other one first."
-- In the cell at night: "The new one was crying. I sat up with them."
+- Hurt: "I can still walk."
+- In the cell at night: "That's one more day done."
+
+**Apart from:** Not Protector, who does it for the others, or Resigned, who has given up: Enduring means to outlast it.
+
+### Protector
+
+**Who:** Speaks up for the other thralls, and takes the blame for them. If somebody has to be punished, steps forward first.
+
+**Talks:** Firm and polite. Asks for the others, never for themselves. Gives their word for people.
+
+- You visit: "The new one is sick. Please send the doctor."
+- Put to work: "Give me her share as well. She can't lift that."
+- Taken on a quest: "I'll go, if the old man can stay and rest."
+- A kindness: "Thank you. May I share it with the others?"
+- Hurt: "Better me than one of them."
+- In the cell at night: "He won't run. I give you my word for him."
+
+**Apart from:** The opposite of the Snitch. Not Enduring, who only gets through it.
+
+### Snitch
+
+**Who:** Tells on the other thralls, and lets them take the blame. Hopes to be treated better for it. The cells go quiet when they walk by.
+
+**Talks:** Low and quick, with a look over the shoulder. Always has a name for you.
+
+- You visit: "The new one isn't sick. She's only pretending."
+- Put to work: "Give it to her. She did nothing all day."
+- Taken on a quest: "Take the old man. I'm more use here, I hear things."
+- A kindness: "Thank you! I won't tell the others I got it."
+- Hurt: "Why me? It was his fault!"
+- In the cell at night: "He's going to run. You didn't hear it from me."
+
+**Apart from:** The opposite of the Protector. Not the Schemer, who works in secret for themselves: the Snitch works for you.
 
 ### Resigned
 
@@ -2921,7 +2957,7 @@ One or two a week. By what the event does.
 - Hurt: "I have had worse. Do not pity me."
 - In the cell at night: "The door need not be locked. I gave my word."
 
-**Apart from:** Not Captured noble, who complains, or Enduring, who is gentle: Oathbound keeps a promise.
+**Apart from:** Not Still in charge, who gives orders, or Enduring, who promised nothing: Oathbound keeps a promise.
 
 ### Repentant
 

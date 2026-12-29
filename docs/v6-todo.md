@@ -43,7 +43,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B30 | **The 13 new personalities and 3 dispositions in the rules:** the traits that deal them, a temperament for their art | 16 | proposed, waits for the designer: https://claude.ai/artifact/Vkqgr1d93cpp2iF79Cz24X ([E-0746](../experiments/E-0746-which-traits-lead-to-the-13-new-personalities-and-the-dispos/README.md)) |
+| B30 | **The archetypes in the rules:** the traits that deal all 165, and what each is as a thrall; then lines, voices and faces for Protector and Snitch, and new ones for Enduring and Still in charge (pt 3813) | 165; 4 | proposed, waits for the designer: https://claude.ai/artifact/Vkqgr1d93cpp2iF79Cz24X ([E-0746](../experiments/E-0746-which-traits-lead-to-the-13-new-personalities-and-the-dispos/README.md)) |
 | B32 | **Effect marks on the unit pictures:** where effects, trails and shots start | 6,212 merc and thrall sheets, 4,608 enemies, 72 envoys | *in work*: mercs and thralls (E-0738, folder 1's E-0737); then the enemies, then the envoys; [effect-points.md](design/effect-points.md) |
 | B33 | **Effect marks on the places:** the table says which, one look says where | 4,320 quest rooms, 438 fort rooms and front pieces, 85 in other seasons, 6 foyers of the reveal, title and world map, the last of the 14 lands | rooms and foyers: full run on since 29 December (E-0744 `bulk.py`, point 3807); title, world map and lands to do |
 | B34 | **The curios' effects by the table:** what moves before and after, what each skill sets off; clears the false "breath" and "glint" marks | 4,680 | full run on, after the rooms (E-0744) |

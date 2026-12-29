@@ -32,8 +32,8 @@ for a in v5['archetypes']:
 for n, (t, c, d, w) in NEW.items(): A[n] = dict(name=n, traits=t, clashes=c, thrall=d, new=True, why=w)
 assert set(A) == set(MAP), set(A) ^ set(MAP)
 for n, (t, d, w) in MAP.items():
-    a = A[n]; a.update(before=a['traits'], was=a['thrall'] if a['thrall'] != d and not a['new'] else '', traits=t, thrall=d, move=w)
-    assert bool(w) == (bool(a['was']) or (a['new'] and bool(w))), n
+    a = A[n]; a.update(before=a['traits'], was=a['thrall'] if a['thrall'] != d and (a['thrall'], d) != ('Captured noble', 'Still in charge') and not a['new'] else '', traits=t, thrall=d, move=w)
+    assert w, n
 mercs = {k: v for k, v in DOC.items() if v['kind'] == 'merc'}; disp = [k[8:] for k, v in DOC.items() if v['kind'] == 'thrall']
 assert set(A) == set(mercs), set(A) ^ set(mercs)
 for n, a in A.items():

@@ -2735,20 +2735,20 @@
    "In the cell at night": "I know your footsteps. I listen for them."
   }
  },
- "thrall: Captured noble": {
+ "thrall: Still in charge": {
   "kind": "thrall",
-  "who": "Was waited on until the day they were taken, and has not noticed that it stopped. The pride is the last thing they own.",
-  "talks": "Haughty and offended. Complains of the soup, the straw and your manners, then does the work badly and with great dignity.",
-  "apart": "",
+  "who": "Does not act like a thrall at all. Acts as if you were the thrall: gives the orders, and is surprised when nobody runs.",
+  "talks": "Grand and at ease. Orders, small corrections, a wave of the hand. Never says \"master\", never begs, never thinks of it as a prison.",
+  "apart": "Not Defiant, who knows they lost and is angry: Still in charge has not noticed.",
   "gender": "any",
   "family": "Thralls: who they still are",
   "lines": {
-   "You visit": "You took your time.",
-   "Put to work": "You expect me to do this? With these hands?",
-   "Taken on a quest": "In this weather? On foot?",
-   "A kindness": "At last. Somebody here has manners.",
-   "Hurt": "Do be careful! That is my good arm.",
-   "In the cell at night": "I had forty rooms. Now I have a bucket."
+   "You visit": "There you are. You're late with my tea.",
+   "Put to work": "I don't sweep. You may do it. I'll watch.",
+   "Taken on a quest": "A trip? Very well. You carry the bags.",
+   "A kindness": "Not bad. You're learning.",
+   "Hurt": "Fetch my doctor. And a better pillow.",
+   "In the cell at night": "I'll have breakfast at nine. Don't be late again."
   }
  },
  "thrall: Unruffled": {
@@ -2817,18 +2817,50 @@
  },
  "thrall: Enduring": {
   "kind": "thrall",
-  "who": "Has decided to live through this, one day at a time. Looks after the others in the cells without being asked.",
-  "talks": "Steady, plain and uncomplaining. Says what is so, asks for nothing.",
-  "apart": "",
+  "who": "Has decided to live through this, one day at a time. Asks for nothing, and does not break.",
+  "talks": "Steady, plain and uncomplaining. Says what is so, in few words.",
+  "apart": "Not Protector, who does it for the others, or Resigned, who has given up: Enduring means to outlast it.",
   "gender": "any",
   "family": "Thralls: who they still are",
   "lines": {
-   "You visit": "Evening. I'm all right. The others are cold, though.",
+   "You visit": "Evening. Still here.",
    "Put to work": "All right. I've done harder.",
-   "Taken on a quest": "I'll go. Somebody should watch over the others.",
+   "Taken on a quest": "I'll go. I can walk.",
    "A kindness": "Thank you. I won't forget it.",
-   "Hurt": "I can still walk. Help the other one first.",
-   "In the cell at night": "The new one was crying. I sat up with them."
+   "Hurt": "I can still walk.",
+   "In the cell at night": "That's one more day done."
+  }
+ },
+ "thrall: Protector": {
+  "kind": "thrall",
+  "who": "Speaks up for the other thralls, and takes the blame for them. If somebody has to be punished, steps forward first.",
+  "talks": "Firm and polite. Asks for the others, never for themselves. Gives their word for people.",
+  "apart": "The opposite of the Snitch. Not Enduring, who only gets through it.",
+  "gender": "any",
+  "family": "Thralls: who they still are",
+  "lines": {
+   "You visit": "The new one is sick. Please send the doctor.",
+   "Put to work": "Give me her share as well. She can't lift that.",
+   "Taken on a quest": "I'll go, if the old man can stay and rest.",
+   "A kindness": "Thank you. May I share it with the others?",
+   "Hurt": "Better me than one of them.",
+   "In the cell at night": "He won't run. I give you my word for him."
+  }
+ },
+ "thrall: Snitch": {
+  "kind": "thrall",
+  "who": "Tells on the other thralls, and lets them take the blame. Hopes to be treated better for it. The cells go quiet when they walk by.",
+  "talks": "Low and quick, with a look over the shoulder. Always has a name for you.",
+  "apart": "The opposite of the Protector. Not the Schemer, who works in secret for themselves: the Snitch works for you.",
+  "gender": "any",
+  "family": "Thralls: who they still are",
+  "lines": {
+   "You visit": "The new one isn't sick. She's only pretending.",
+   "Put to work": "Give it to her. She did nothing all day.",
+   "Taken on a quest": "Take the old man. I'm more use here, I hear things.",
+   "A kindness": "Thank you! I won't tell the others I got it.",
+   "Hurt": "Why me? It was his fault!",
+   "In the cell at night": "He's going to run. You didn't hear it from me."
   }
  },
  "thrall: Resigned": {
@@ -2963,7 +2995,7 @@
   "kind": "thrall",
   "who": "Lost a fair fight, gave their word, and keeps it. Has lost the freedom and not the honour, and stands straight at work.",
   "talks": "Few, formal words: \"I gave my word\", \"I lost\". Never begs, never complains, wants no pity. Respects whoever beat them fairly.",
-  "apart": "Not Captured noble, who complains, or Enduring, who is gentle: Oathbound keeps a promise.",
+  "apart": "Not Still in charge, who gives orders, or Enduring, who promised nothing: Oathbound keeps a promise.",
   "gender": "any",
   "family": "Thralls: who they still are",
   "lines": {
