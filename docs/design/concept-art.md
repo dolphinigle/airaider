@@ -460,6 +460,7 @@ Of 1920 x 1080:
 - **One paper** (pt 3713): the same paper colour on every sheet, card and report. The pictures differ because they were painted apart.
 - **Code it properly: reusable, maintainable and EFFICIENT** (pt 3713). A thing that stands on several screens (a unit's card, a good, a button, a sheet, a list of people) is one piece used everywhere.
 - **A page leads to the screen that belongs to it** (pt 3713): where a building or a page has a dedicated screen, a clear button goes there: the Prison to the captive list, the Exercise Yard and the Training Hall to the teaching screen, the Market's building to the Market, the Warehouse to Fortune, and so on.
+- **One unit list in the code** (pt 3714): the Roster (mercs and thralls) and the captive list are two screens, but wherever possible the list is one and the same component: the row, its columns in the same order (strip, face, name and state, attributes, skills, traits), the filter bar, the sort button, the card at the right. Only what truly differs is its own: Morale or Terror and the relic on the one, the training and the price on the other. The teaching screen uses it too.
 - **Any good's icon, anywhere, opens "A good's popup"** (pt 3713; so also in the building tree and the full goods list).
 - **The rooms inside the building pictures are not the latest ones** (pt 3713): use the finished rooms, [place-rooms.md](place-rooms.md).
 

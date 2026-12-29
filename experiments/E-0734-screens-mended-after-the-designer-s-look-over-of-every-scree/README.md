@@ -14,7 +14,7 @@ commit:
 
 The designer went through every screen (E-0730 `notes.md`, each note verbatim). What was only a note is in the design pages (point 3713). The rest needs a new look, a mock each, shown before anything is painted:
 
-1. The people screens (mercs, thralls, captives) in one UI, and one way to show somebody who is not available: the newspaper's stamp on the face.
+1. The Roster and the captive list: one way to show somebody who is not available: the newspaper's stamp on the face.
 2. The Exercise Yard's building page: only who is training now, and a big button to the teaching screen.
 3. The reveal screens in the look of all other screens.
 4. The Warehouse's chests: like the rest, then a link to Fortune.
@@ -26,17 +26,17 @@ The designer went through every screen (E-0730 `notes.md`, each note verbatim). 
 
 ## Result
 
-### 1. People (waits for the designer)
+### 1. The Roster and the captive list, with stamps (waits for the designer)
 
-`mock/people/`: `python3 mock/people/pack.py; python3 page.py`; check: `bash ../E-0674-*/heavy.sh node mock/shot.cjs mock/play raw/look mock/people/steps.json`. All of it *Claude's*, from the note "all the poeple screen, ie thrall captive merc should have the same ui so players are not confused":
+**Round 1, one screen for mercs, thralls and captives with tabs: wrong reading, removed** (point 3714: "merc and thrall has one ui, captive another"; only the code shares the unit list). In git at the commit "E-0734: mercs, thralls and captives on one people screen".
 
-- **One screen in place of the Roster and the captive list**, with four tabs: Everybody, Mercs, Thralls, Captives.
-- **Every fact in the same column for everybody:** strip, face, name with race and gender, state, attributes, traits, skills. The bar under the name is experience, for a captive the training. Only the last column differs: Morale or Terror with the relic, or the captive's price as the button.
-- **The right card** has the same parts at the same height; a captive's buttons are Sell, Let go, Make a thrall, Win over, the last two leading to the teaching screen (point 3713).
-- **Who is not here is stamped over the greyed face,** in the newspaper's red ink (E-0726's stamp C: the word between two lines, a little tilted, worn): AWAY (on a quest, on loan, ran away), BUSY (in a lesson, being won over), SOLD (leaves this week). The reason and the weeks stand under the name. One filter shows them all.
+**Round 2: the two accepted screens, patched.** `python3 mock/lists/build.py; python3 page.py`; check: `bash ../E-0674-*/heavy.sh node mock/lists/shot.cjs mock/play raw/look mock/lists/steps.json`. *Claude's:*
+
+- **Who is not here is stamped over the greyed face,** in the newspaper's red ink (E-0726's stamp C: the word between two lines, a little tilted, worn; `mock/lists/stamp.css`), and large on the picture at the right: AWAY (on a quest, on loan, ran away), BUSY (in a lesson, being won over), SOLD (leaves this week). The reason and the weeks stand under the name. The filter "On a quest" became "Away or busy".
+- **Captives: Make a thrall and Win over lead to the teaching screen** (point 3713).
 - *Stand-ins:* who is on loan, in a lesson or gone.
 
-Haiku read the stamps and the reasons right on every row and took them for "not available" at once.
+Haiku read every stamp and reason right on the Roster and took them for "not available" at once.
 
 ## Verdict
 
