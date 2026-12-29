@@ -30,6 +30,7 @@ Point 3865: about 100 lines for each faction and step, one picked at random when
 - **The page:** https://claude.ai/artifact/4xwUhSMf944jHETDXucHo7 (slug `201ae574-46f8-49bf-9373-49002e46792a`; `page.html`, `page.py` build `raw/page`): the names of the steps, and every line in front of the faction's home. To bring it up to date: run `page.py`, send `lines.json` and `index.html`.
 
 - **The screen:** `prompts/embassy-box.txt`, `embassy-bubble.txt`, `draw.sh`: Codex, 1672 x 941, given the accepted screen and the envoy's bubble on the quest screen. The bubble is picked (point 3871), without the ribbon: `embassy-bubble-2.txt`; `merge.py` sets the room and the ribbon "Shipmate" into the accepted screen, so that all else stays as it was.
+- **The step's name, big** (point 3873): `prompts/rank-sheet.txt` (a banner across the sheet), `rank-flag.txt` (the open flag), painted on `embassy-final.png`.
 - **The page plays the opening** (point 3872): home, envoy, bubble; measured in the browser in that order, 1.4 s in all.
 - **Every line is read once** by a fresh reader (`embassy.py read`, `raw/read.log`); a failed one is written again.
 
