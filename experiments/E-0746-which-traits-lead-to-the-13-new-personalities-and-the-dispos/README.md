@@ -30,4 +30,16 @@ v6-todo B30. The designer, 2026-12-29, verbatim: "ok propose the new personaliti
 
 ## Next
 
-Waits for the designer. When accepted: the rows into the v6 rules' data, `archetypes.md` line "For v6 they also need", `unit-art.md` (dispositions), v6-todo B30 out.
+**Handed to folder 5 on 2026-12-29** (the designer: "pls hand over the perosnslity thing to /5/, ill continue there").
+
+**Waits for the designer, nothing answered yet:**
+
+1. Are the traits of the 13, and what each is as a thrall, good? (`NEW` in `build.py`: traits, clashes, disposition, why.)
+2. Do the four older ones move? Honor-bound, proud warrior, knight in shining armor to Oathbound; penitent to Repentant (`MOVE`).
+3. Shall the 23 personalities with only one trait get a second, so that they come up more? *Claude's advice:* yes, the list shown first. They are 3 in 1,000 mercs against 8 for those with three; himbo has two, and is rare for being men only.
+
+**To change something:** edit `NEW`, `MOVE` or `dispositions.json`, then `python3 build.py && python3 page.py` (about 5 seconds; it stops on a wrong name or a clash with its own trait, and prints "short hands", which must be 0). Update the page with publish_files, slug `e8dede77-602b-4b91-9833-a6dee1393d08`, the file by its real path `/mnt/work/airaider/airaider-data/experiments/E-0746-which-traits-lead-to-the-13-new-personalities-and-the-dispos/raw/page/index.html`; live version `1798554770-190e`.
+
+**When accepted:** a point in D-1103; the game's data for v6 (165 rows in the form of v5's `archetypes.json`, plus `races` for the ancient one and the three dispositions; v5 itself stays as it is); the line "For v6 they also need" in `archetypes.md`; the dispositions in `unit-art.md` (32, Willing out); v6-todo B30 out; a lesson in `findings.md`.
+
+**Not part of it:** the voices (B18, E-0745, E-0747) stay with folder 3. The 36 voice sets are already written for these names, so a renamed personality needs a word to folder 3.
