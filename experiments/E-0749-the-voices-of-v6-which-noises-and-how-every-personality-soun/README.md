@@ -47,6 +47,6 @@ The designer, 2026-12-29 (D-1103 point 3824): "pls propose in that artifact ALL 
 
 **Round 5** (`fight.py send`, `get`): the fight set with bare directions, 10 noises, two takes each: 20 of 20, 0.3 to 3.4 s, $0.0026. "Yes much, much better. ok this is good" (point 3837).
 
-**Round 6** (`sets.txt`; `sets.py voices`, `send`, `get`): three whole sets by the settled rules, written from their entries: the grump (him), Still in charge (him), Defiant (her); 153 clips, voices made from `voices.txt` as they stand. A tab each on the page.
+**Round 6** (`sets.txt`; `sets.py voices`, `send`, `get`): three whole sets by the settled rules, written from their entries: the grump (him), Still in charge (him), Defiant (her); 153 clips, voices made from `voices.txt` as they stand. A tab each on the page. All 153 made, $0.0191 for the sound (about $0.006 a set), none silent, 0.2 to 3.2 s; the words heard are right in nearly all. To listen to: the grump's "Oy." (heard as "Hi") and "Oh. It's you." (garbled for the second Gemini), Defiant's "Listen.". Waits for the designer's ear.
 
 After it is heard: the principles are final, then the lines of all the others.
