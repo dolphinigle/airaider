@@ -6,9 +6,9 @@ HERE=os.path.dirname(os.path.abspath(__file__)); RAW=os.path.realpath(os.path.jo
 F=[('jarldom','Northern Jarldom','#9ec7dc','#1c3452'),('kingdom','Western Kingdom','#233468','#efe2c0'),('empire','Eastern Empire','#af3328','#f3dfb4'),
 ('isles','Southern Isles','#f3a310','#3a2410'),('tribes','Wolfkin Tribes','#775441','#f0e2c4'),('bazaar','Catfolk Bazaar','#704063','#f0dcb0'),
 ('woods','Elven Woods','#deebc8','#22461e'),('throne','Dragon Throne','#2c2828','#e8a83a'),('horde','Orc Horde','#1e4a2c','#e8d6aa')]
-# LOCKED, point 3628
+# LOCKED, point 3628; the ojou-sama Curvy since point 3662
 BODY={'jarldom':('bara hunk musclegut bear','curvy voluptuous slender toned'),
-'kingdom':('hunk bara slender mature','curvy slender voluptuous mature'),
+'kingdom':('hunk bara slender mature','curvy slender curvy mature'),
 'empire':('hunk bara lean hunk','curvy slender voluptuous plump'),
 'isles':('hunk bara mature bear','curvy voluptuous slender toned'),
 'tribes':('bara hunk bear bara','curvy slender voluptuous toned'),
