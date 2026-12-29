@@ -1,0 +1,117 @@
+[
+ {
+  "id": "e2769-1",
+  "fault": "The place says a drowned village, but the story is at the cursed fishing village, which stands above the water with a muddy quay.",
+  "set": {
+   "place": "a rotten fish quay in a cursed fishing village"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e2778-1",
+  "fault": "The story turns on there being very many thralls, but only a few are shown behind.",
+  "set": {
+   "behind": "a crowd"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e2801-1",
+  "fault": "The client who takes Ellisar for the leader and bows to him is missing from the people in front.",
+  "set": {
+   "people": [
+    [
+     "Ellisar, the proud merc",
+     "elf",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "Wulfric, the former attendant",
+     "wolfkin",
+     "man",
+     "slender",
+     "black wolf"
+    ],
+    [
+     "the client, bowing to Ellisar",
+     "westerner",
+     "man",
+     "mature",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e2816-1",
+  "fault": "The merchant pressing his thumb on the scales is missing from the people in front, though the story turns on him.",
+  "set": {
+   "people": [
+    [
+     "a wolfkin hunter",
+     "wolfkin",
+     "man",
+     "musclegut",
+     "white wolf"
+    ],
+    [
+     "a merc speaking up",
+     "southerner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "the merchant with his thumb on the scales",
+     "westerner",
+     "man",
+     "chubby",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e2857-1",
+  "fault": "The place is an underground coal mine, but the story is about blasting in our Quarry, and the hour is underground too.",
+  "set": {
+   "place": "an open stone quarry, coal showing in its blasted far corner",
+   "hour": "midday, sunlight through drifting dust"
+  },
+  "serious": 4
+ },
+ {
+  "id": "e2859-1",
+  "fault": "The fleeing murderer is missing, with nobody else on the roofs, so Jinrai chases no one.",
+  "set": {
+   "people": [
+    [
+     "Skarn, the former jailer",
+     "wolfkin",
+     "man",
+     "musclegut",
+     "black wolf"
+    ],
+    [
+     "Jinrai, the nimble merc",
+     "easterner",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "the fleeing murderer",
+     "westerner",
+     "man",
+     "hunk",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ }
+]

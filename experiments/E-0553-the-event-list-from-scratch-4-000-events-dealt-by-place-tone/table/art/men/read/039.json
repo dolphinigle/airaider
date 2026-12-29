@@ -1,0 +1,49 @@
+[
+ {
+  "id": "e4028-1",
+  "fault": "The duke, whose poisoned cup the story turns on, is not in the plan.",
+  "set": {
+   "people": [
+    [
+     "Sorrel, the former assassin",
+     "catfolk",
+     "man",
+     "hunk",
+     "black panther"
+    ],
+    [
+     "Lucien, the merc of noble birth",
+     "westerner",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "the duke, cup in hand",
+     "westerner",
+     "man",
+     "mature",
+     ""
+    ]
+   ]
+  },
+  "serious": 2
+ },
+ {
+  "id": "e4029-1",
+  "fault": "The story happens in the kitchen, but the place is a bakery room.",
+  "set": {
+   "place": "a fort kitchen with a long bread table and an open yard door"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e4088-1",
+  "fault": "The place is the closed mess hall door, but the view is from inside that doorway, so the door cannot be seen and the two do not fit in one picture.",
+  "set": {
+   "place": "the yard before a plain mess hall, its door closed",
+   "view": "from the side, them rushing past the closed door"
+  },
+  "serious": 2
+ }
+]

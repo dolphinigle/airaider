@@ -1,0 +1,102 @@
+[
+ {
+  "id": "e1537-1",
+  "fault": "The story turns on four thralls now carrying the log, but only three are planned at it.",
+  "set": {
+   "people": [
+    [
+     "the first thrall",
+     "southerner",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "the second thrall",
+     "northerner",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "the third thrall",
+     "elf",
+     "man",
+     "slender",
+     ""
+    ],
+    [
+     "the fourth thrall",
+     "westerner",
+     "man",
+     "lean",
+     ""
+    ]
+   ]
+  },
+  "serious": 2
+ },
+ {
+  "id": "e1559-1",
+  "fault": "The king of the dead, whom the story turns on, is missing from the plan; only two mercs are in front.",
+  "set": {
+   "people": [
+    [
+     "the king of the dead, a pale crowned ghost",
+     "northerner",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "the merc holding the gate open",
+     "easterner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "the merc beside him",
+     "catfolk",
+     "man",
+     "bara",
+     "white tiger"
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e1565-1",
+  "fault": "The old couple who are moving and give the furniture away are missing from the plan; only mercs are named in front.",
+  "set": {
+   "others": [
+    "orc"
+   ],
+   "people": [
+    [
+     "one of our mercs",
+     "dragonkin",
+     "man",
+     "musclegut",
+     "gold dragon, tail with plates along the top"
+    ],
+    [
+     "one of the old couple, a grey-haired man",
+     "northerner",
+     "man",
+     "mature",
+     ""
+    ],
+    [
+     "his old husband, a white-haired man",
+     "westerner",
+     "man",
+     "mature",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ }
+]

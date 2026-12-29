@@ -1,0 +1,74 @@
+[
+ {
+  "id": "e2359-1",
+  "fault": "The story is set at the goblin cliff, but the plan puts the log wall in a narrow rocky pass.",
+  "set": {
+   "place": "a goblin log stockade on a high cliff, straw-stuffed coats standing before its front wall"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e2379-1",
+  "fault": "The priest in the too-short robe, on whom the whole story turns, is missing from the plan, and the view from the altar leaves him out.",
+  "set": {
+   "view": "from the side, priest at the altar, men facing him",
+   "people": [
+    [
+     "the priest in a robe ending at his knees",
+     "westerner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "the biggest merc",
+     "orc",
+     "man",
+     "bara",
+     ""
+    ]
+   ]
+  },
+  "serious": 5
+ },
+ {
+  "id": "e2382-1",
+  "fault": "The plan holds an old name: the story is in the Wash House, not a Bathhouse.",
+  "set": {
+   "place": "a tiled back room of our Wash House"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e2389-1",
+  "fault": "The story shows archers resting at the Archery Range, but the plan has jousters at tournament grounds.",
+  "set": {
+   "place": "an archery range with straw targets, a rail fence and coloured flags",
+   "people": [
+    [
+     "a resting archer, bow beside him",
+     "elf",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "an archer beside him, bow at his side",
+     "westerner",
+     "man",
+     "hunk",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e2410-1",
+  "fault": "The plan holds an old name: the story is in the Thrall Exercise Yard, not a Training Pit.",
+  "set": {
+   "place": "the Thrall Exercise Yard, an open yard with weapon racks around it"
+  },
+  "serious": 3
+ }
+]

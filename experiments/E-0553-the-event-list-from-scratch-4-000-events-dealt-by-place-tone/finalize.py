@@ -109,4 +109,5 @@ if __name__ == '__main__':
     import slots; slots.put_in()  # when each comes: must, queued, random, minor (D-1103 point 3433); last
     import envoys; envoys.put_in()  # an envoy is they, a man or a woman (D-1103 point 3497)
     import body_events; body_events.put_in()  # the women's new body types: Toned, Muscular, Plump, Thick (D-1103 points 3574, 3587)
+    import titles; titles.put_in()  # a men-only story never says She in its title, a women-only one never He
     import heads; heads.put_in()  # the fixed words before a minor event's title (D-1103 point 3439); last

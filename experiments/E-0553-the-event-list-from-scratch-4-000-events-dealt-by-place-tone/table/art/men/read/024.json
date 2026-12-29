@@ -1,0 +1,38 @@
+[
+ {
+  "id": "e2495-1",
+  "fault": "The story is at our Quarry, but the plan puts it deep underground in a mine by lantern light.",
+  "set": {
+   "place": "an open-air stone quarry with a tall rock face",
+   "hour": "clear forenoon, sunlit stone dust"
+  },
+  "serious": 4
+ },
+ {
+  "id": "e2496-1",
+  "fault": "The gateway is seen from the cell block, behind him, but the view is from ahead of him, so the two camera positions clash and he may seem to walk back in.",
+  "set": {
+   "place": "the fort's open gateway, the yard and cell block behind him",
+   "view": "from outside the gate, his hooded face towards us"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e2529-1",
+  "fault": "The story is in the Training Hall, but the plan shows an outdoor training ground under a blazing sun.",
+  "set": {
+   "place": "a large indoor training hall with straw dummies",
+   "hour": "noon, bright sun through high windows"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e2552-1",
+  "fault": "The story has the thieves chained up in the Whipping Yard, but the plan shows an indoor stone hall and pillories instead of chains.",
+  "set": {
+   "place": "an open walled yard, two thieves chained to posts side by side",
+   "hour": "morning, bright sun over the wall"
+  },
+  "serious": 4
+ }
+]

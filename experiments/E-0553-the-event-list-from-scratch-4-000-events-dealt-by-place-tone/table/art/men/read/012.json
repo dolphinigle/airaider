@@ -1,0 +1,79 @@
+[
+ {
+  "id": "e1267-1",
+  "fault": "The visitor in Matteo's bunk, whom the story turns on, is missing: only Eirik and Matteo are in front, and nobody is behind.",
+  "set": {
+   "people": [
+    [
+     "Eirik, the chaste merc",
+     "northerner",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "Matteo, the lustful merc",
+     "southerner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "Matteo's visitor, in the bunk with him",
+     "westerner",
+     "man",
+     "lean",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e1279-1",
+  "fault": "The insulting captain, at whom Skarn throws the table, is missing from the plan.",
+  "set": {
+   "people": [
+    [
+     "Kenzo, the reckless merc, in the captain's chair",
+     "easterner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "Skarn, the wrathful merc, throwing the table",
+     "dragonkin",
+     "man",
+     "bara",
+     "red dragon, tail with plates along the top"
+    ],
+    [
+     "the insulting captain, ducking the table",
+     "westerner",
+     "man",
+     "mature",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e1322-1",
+  "fault": "The place is called the Inn, but the story is set in our Hostel.",
+  "set": {
+   "place": "the Hostel's low common room with a card table"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e1327-1",
+  "fault": "The place is a grand indoor hall, but the story has the king in the pillory in our Whipping Yard.",
+  "set": {
+   "place": "an open-air whipping yard in the fort, with a pillory on a raised wooden platform",
+   "hour": "noon, bright sun, banners flying"
+  },
+  "serious": 4
+ }
+]

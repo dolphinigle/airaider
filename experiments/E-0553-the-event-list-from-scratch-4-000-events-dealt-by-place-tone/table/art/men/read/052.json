@@ -1,0 +1,65 @@
+[
+ {
+  "id": "e5316-1",
+  "fault": "The two kings who fall ill are missing; only the cook is planned.",
+  "set": {
+   "people": [
+    [
+     "Gunnar, the cook",
+     "northerner",
+     "man",
+     "bear",
+     ""
+    ],
+    [
+     "the first king, crowned, clutching his belly",
+     "westerner",
+     "man",
+     "mature",
+     ""
+    ],
+    [
+     "the second king, crowned, sick over his plate",
+     "easterner",
+     "man",
+     "chubby",
+     ""
+    ]
+   ],
+   "view": "medium, across the oyster platter, cook between the two kings"
+  },
+  "serious": 4
+ },
+ {
+  "id": "e5324-1",
+  "fault": "The giant bear spirit the story turns on is nowhere in the plan.",
+  "set": {
+   "view": "from inside the cave, the giant bear spirit looming at the entrance, following the honey in"
+  },
+  "serious": 4
+ },
+ {
+  "id": "e5330-1",
+  "fault": "The merman who drags the whole squad is nowhere in the plan.",
+  "set": {
+   "view": "wide, from the water, the strong merman in front swimming out to sea with the rope, the squad pulling on the shore"
+  },
+  "serious": 4
+ },
+ {
+  "id": "e5332-1",
+  "fault": "The place is a zoo, but the story is in the Beast Pens of our fort.",
+  "set": {
+   "place": "the fort's beast pens, beside a bear's iron cage with bent bars"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e5339-1",
+  "fault": "The angry ghost the priest fights is nowhere in the plan.",
+  "set": {
+   "view": "low, the angry male ghost facing the priest, jars flying past"
+  },
+  "serious": 4
+ }
+]

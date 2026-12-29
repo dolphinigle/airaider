@@ -1,0 +1,63 @@
+[
+ {
+  "id": "e1759-1",
+  "fault": "The sea witches he is fooling are missing: nobody is behind, so he shouts into an empty temple.",
+  "set": {
+   "view": "from behind him, high up, the frightened sea witches far below",
+   "behind": "a few",
+   "others": [
+    "easterner",
+    "elf"
+   ]
+  },
+  "serious": 2
+ },
+ {
+  "id": "e1767-1",
+  "fault": "The story is set at our Whipping Yard, but the place is an indoor timber hall.",
+  "set": {
+   "place": "an open whipping yard with a row of pillories"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e1790-1",
+  "fault": "The stolen horse is ours and runs straight home to us, but the place is a tribal camp of hide tents.",
+  "set": {
+   "place": "the open gate of our fort"
+  },
+  "serious": 4
+ },
+ {
+  "id": "e1824-1",
+  "fault": "The place is a trading hall with a counter, not the Obedience Classroom; the tamed captive is missing, and the mine owner is called a buyer.",
+  "set": {
+   "place": "a plain classroom with benches, a heap of heavy chains on the floor",
+   "view": "medium, the chains in front, the three men behind them",
+   "people": [
+    [
+     "Dober, the handler",
+     "wolfkin",
+     "man",
+     "bara",
+     "Doberman"
+    ],
+    [
+     "the mine owner",
+     "westerner",
+     "man",
+     "mature",
+     ""
+    ],
+    [
+     "the tamed captive, free of chains",
+     "northerner",
+     "man",
+     "hunk",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ }
+]

@@ -1,0 +1,27 @@
+[
+ {
+  "id": "e0869-1",
+  "fault": "The story's building is the Whipping Yard, an open yard, but the plan puts it inside a stone hall.",
+  "set": {
+   "place": "a walled stone yard lined with pillories",
+   "hour": "midday, hard sunlight"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e0881-1",
+  "fault": "The place is the outside front of the house, but the view is from inside the room, so the two cannot be drawn as one clear picture.",
+  "set": {
+   "place": "a room in the new envoy's office, at its wide open window"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e0914-1",
+  "fault": "The story happens at our own Archery Range, but the plan shows a fairground shooting lane.",
+  "set": {
+   "place": "the fort's archery range with straw targets and a coin bowl"
+  },
+  "serious": 3
+ }
+]

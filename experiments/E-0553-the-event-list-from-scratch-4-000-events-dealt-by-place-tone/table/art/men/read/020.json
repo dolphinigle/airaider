@@ -1,0 +1,57 @@
+[
+ {
+  "id": "e2109-1",
+  "fault": "The story is in the Whipping Yard, but the plan shows an indoor stone hall with high windows.",
+  "set": {
+   "place": "an open stone-walled yard lined with whipping posts and pillories",
+   "hour": "dull daylight, overcast sky"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e2112-1",
+  "fault": "The guard whom Thalorin keeps talking is missing: only the two thralls are in the plan, and nobody is behind.",
+  "set": {
+   "people": [
+    [
+     "Thalorin, the talking thrall",
+     "elf",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "Zuberi, the thrall at the well",
+     "catfolk",
+     "man",
+     "hunk",
+     "leopard"
+    ],
+    [
+     "the distracted guard, his back to the well",
+     "northerner",
+     "man",
+     "bara",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e2120-1",
+  "fault": "The ancient dragon the story turns on is nowhere in the plan, so the merc may be painted alone in the cavern.",
+  "set": {
+   "view": "very wide, he sits tiny and awake opposite the huge sleeping dragon"
+  },
+  "serious": 4
+ },
+ {
+  "id": "e2144-1",
+  "fault": "The story is in the Supply Room, but the plan still calls the place an arsenal.",
+  "set": {
+   "place": "a fort supply room with shelves, crates and barrels, and a big whetstone wheel"
+  },
+  "serious": 2
+ }
+]

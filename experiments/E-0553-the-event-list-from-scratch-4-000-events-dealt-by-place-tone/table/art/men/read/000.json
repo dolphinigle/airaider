@@ -1,0 +1,72 @@
+[
+ {
+  "id": "e0013-1",
+  "fault": "The story has the squad walking just ahead of the zombies, but the view puts the zombies far behind.",
+  "set": {
+   "view": "from the front, zombies shuffling close behind"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e0016-1",
+  "fault": "The stranger followed the patrol all the way home, so the river cannot be right below the fort's hill.",
+  "set": {
+   "place": "the bank of a flooded river in open wild country"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e0026-1",
+  "fault": "The one who touches the trainer and wins the supper is a hungry thrall, but the plan calls him a merc.",
+  "set": {
+   "people": [
+    [
+     "Kasimir, the trainer",
+     "catfolk",
+     "man",
+     "hunk",
+     "golden tiger"
+    ],
+    [
+     "the hungry thrall",
+     "southerner",
+     "man",
+     "lean",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e0088-1",
+  "fault": "The captive who is to tell the dragon stories is missing, though the story turns on him.",
+  "set": {
+   "people": [
+    [
+     "Leif, the trafficker",
+     "northerner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "the captive telling the dragon a story",
+     "easterner",
+     "man",
+     "lean",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e0105-1",
+  "fault": "The place uses the old name Embassy, but the story calls the building the Envoy's Office.",
+  "set": {
+   "place": "a sandy sparring ring before the new Envoy's Office"
+  },
+  "serious": 2
+ }
+]

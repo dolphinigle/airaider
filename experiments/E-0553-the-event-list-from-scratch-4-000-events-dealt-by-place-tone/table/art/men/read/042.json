@@ -1,0 +1,65 @@
+[
+ {
+  "id": "e4346-1",
+  "fault": "The one thrown in the mud is called a merc, but in the story he is a thrall.",
+  "set": {
+   "people": [
+    [
+     "Drazhan, the trainer",
+     "dragonkin",
+     "man",
+     "bara",
+     "black dragon, tail with spikes along the top"
+    ],
+    [
+     "the thrall who came last",
+     "westerner",
+     "man",
+     "bear",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e4348-1",
+  "fault": "The story is in the Whipping Yard, with the pillory torn out of the ground, but the plan shows an indoor stone hall with windows.",
+  "set": {
+   "place": "an open whipping yard of bare earth with old wooden pillories",
+   "hour": "grey forenoon, overcast sky"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e4370-1",
+  "fault": "The prowler they chase down is missing: only the two friends are in the plan and nobody is behind.",
+  "set": {
+   "view": "running straight at us, prowler just ahead of them",
+   "people": [
+    [
+     "Durg, on night watch",
+     "orc",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "Anselm, his best friend",
+     "catfolk",
+     "man",
+     "hunk",
+     "snow leopard"
+    ],
+    [
+     "the fleeing prowler",
+     "westerner",
+     "man",
+     "lean",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ }
+]

@@ -1,0 +1,71 @@
+[
+ {
+  "id": "e4408-1",
+  "fault": "The dragon who bargains for the cows is nowhere in the plan, and neither is the heap of jewelry.",
+  "set": {
+   "view": "wide, from behind the three cows, Rajan facing a huge dragon across the stone wall, a heap of jewelry between them"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e4432-1",
+  "fault": "The story happens at our Obedience Classroom, but the plan shows a holding room behind an auction hall.",
+  "set": {
+   "place": "the fort's Obedience Classroom, a plain schoolroom with benches"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e4465-1",
+  "fault": "The story has them wrestle at the Training Hall, but the plan shows a muddy training ground outdoors.",
+  "set": {
+   "place": "the Training Hall, a big timbered hall with a sand floor",
+   "hour": "overcast morning, grey light through high windows"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e4466-1",
+  "fault": "The axes come from the Supply Room, but the plan still names an armoury.",
+  "set": {
+   "place": "a wood yard behind the fort's Supply Room"
+  },
+  "serious": 1
+ },
+ {
+  "id": "e4467-1",
+  "fault": "The demon lord who breaks free is missing; the plan has only a red glow.",
+  "set": {
+   "view": "from far below, looking up past the two treasure hunters at the giant demon lord rising from the broken seals"
+  },
+  "serious": 4
+ },
+ {
+  "id": "e4477-1",
+  "fault": "The ghosts take the coats at the door of the ballroom, but the plan shows an entrance hall with a staircase and does not mention the ghosts.",
+  "set": {
+   "place": "a grand haunted ballroom, just inside its tall open doors",
+   "view": "wide, from the dance floor, pale ghosts taking the fur coats at the doors",
+   "hour": "evening, snow falling outside the tall windows"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e4483-1",
+  "fault": "Roderick trains the mercs at the Training Hall, but the plan still shows the old outdoor training ground.",
+  "set": {
+   "place": "the Training Hall, by a wall with a nailed-up list"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e4485-1",
+  "fault": "The barrel slips while it is carried around the altar in the Shrine, but the plan shows the steps outside.",
+  "set": {
+   "place": "inside the Shrine, on the stone floor around the altar",
+   "view": "low, from the floor in front of the altar, the barrel bursting",
+   "hour": "noon, sunbeams through high windows"
+  },
+  "serious": 4
+ }
+]

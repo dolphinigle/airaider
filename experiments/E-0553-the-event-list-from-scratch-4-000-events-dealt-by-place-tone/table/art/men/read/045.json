@@ -1,0 +1,65 @@
+[
+ {
+  "id": "e4613-1",
+  "fault": "The story's contest is at our own Archery Range, but the place is a tournament field with stands.",
+  "set": {
+   "place": "the fort's own archery range, packed with onlookers along the ropes"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e4651-1",
+  "fault": "The plan shows a sale: a showing room, a buyer and a thrall. In the story a merchant had his own captive taught at our Obedience Classroom, and comes back angry for his gold.",
+  "set": {
+   "place": "the fort's obedience classroom with rows of benches",
+   "people": [
+    [
+     "Caelir, the handler, handing back a purse",
+     "elf",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "the angry merchant",
+     "easterner",
+     "man",
+     "chubby",
+     ""
+    ],
+    [
+     "the merchant's well-mannered captive",
+     "orc",
+     "man",
+     "hunk",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e4670-1",
+  "fault": "Senge must stand guard alone, but the officer is planned in front with him.",
+  "set": {
+   "view": "wide, Senge alone by one small torch, the officer tiny in the distance",
+   "people": [
+    [
+     "Senge, the frightened merc, alone on guard",
+     "catfolk",
+     "man",
+     "lean",
+     "blue-grey tiger"
+    ],
+    [
+     "Drakmar, the former officer, far off, walking away",
+     "dragonkin",
+     "man",
+     "bara",
+     "black dragon, tail with a blade tip"
+    ]
+   ]
+  },
+  "serious": 3
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "id": "e4827-1",
+  "fault": "The demons the squad is fighting are nowhere in the plan; the people behind are only fellow mercs, so the blade is wetted with no enemy in sight.",
+  "set": {
+   "view": "low, close on the wet blade, snarling male demons closing in behind"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e4841-1",
+  "fault": "The pixies who attack on the flying rugs are missing from the plan, and the place is only \"the air\", so the mercs with the net and the rug have nothing to stand on.",
+  "set": {
+   "place": "a rocky ledge among the fairy chimneys, tall pointed rocks all around",
+   "view": "from slightly above, small male pixies on flying rugs swooping at the mercs"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e4845-1",
+  "fault": "The story happens at the Archery Range, but the plan shows a jousting lane; the ladies' box also brings women into the picture.",
+  "set": {
+   "place": "an archery range with straw targets, arrows stuck in the grass all around them",
+   "view": "from beside the untouched target, the bowing knight in front and the crowd behind him"
+  },
+  "serious": 5
+ },
+ {
+  "id": "e4901-1",
+  "fault": "The view shows the coats being carried off behind, and in the story shieldmaidens do that, so women would be in the picture.",
+  "set": {
+   "view": "at water level, bare coat pegs and a trail of footprints in the snow behind",
+   "mood": "blissful, then dismayed"
+  },
+  "serious": 4
+ }
+]

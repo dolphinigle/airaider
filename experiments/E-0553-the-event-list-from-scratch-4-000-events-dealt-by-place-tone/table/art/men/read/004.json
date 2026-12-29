@@ -1,0 +1,71 @@
+[
+ {
+  "id": "e0416-1",
+  "fault": "The clerk, the culprit the story turns on, is missing from the plan, so the accusation has no target.",
+  "set": {
+   "people": [
+    [
+     "Samir, the former thief at the strongbox, pointing at the clerk",
+     "southerner",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "Aldous, the former official with a quill",
+     "westerner",
+     "man",
+     "bear",
+     ""
+    ],
+    [
+     "the merchant's guilty clerk",
+     "westerner",
+     "man",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e0455-1",
+  "fault": "The black cat that makes everybody afraid of him is not in the plan, and the view asks for only empty space around him.",
+  "set": {
+   "view": "wide, a black cat at his feet, otherwise empty space around him"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e0478-1",
+  "fault": "The stone construct that the squad fights and pushes off the cliff is missing from the plan.",
+  "set": {
+   "view": "from the side, the squad pushing the stone construct over the cliff edge",
+   "people": [
+    [
+     "the squad leader, pushing the construct",
+     "northerner",
+     "man",
+     "bear",
+     ""
+    ],
+    [
+     "a merc with a broken sword",
+     "southerner",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "the last construct, a huge living statue of solid grey stone",
+     "westerner",
+     "man",
+     "bara",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ }
+]

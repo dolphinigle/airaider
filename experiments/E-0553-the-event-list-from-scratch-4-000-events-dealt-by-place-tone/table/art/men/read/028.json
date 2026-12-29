@@ -1,0 +1,60 @@
+[
+ {
+  "id": "e2873-1",
+  "fault": "The place is called a War Room, but the story happens in the Map Room, with a map to stick the pin in.",
+  "set": {
+   "place": "a round tower Map Room with a great map spread on the table"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e2889-1",
+  "fault": "The view wants guards blurred behind, and the story turns on a traitor among them, but the plan puts nobody behind.",
+  "set": {
+   "behind": "a few",
+   "others": [
+    "southerner"
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e2890-1",
+  "fault": "The place is the tournament grounds, but the story happens at our own Archery Range.",
+  "set": {
+   "place": "the target line of the fort's Archery Range, old shields set up as targets"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e2908-1",
+  "fault": "The trainer is wrestling a merc, but in the story he makes the thralls wrestle each other while the company watches. The yard should also have a leaking roof, not be an open pit.",
+  "set": {
+   "place": "a roofed exercise yard turned to deep mud, rain dripping through the leaky roof",
+   "people": [
+    [
+     "Rajan, the trainer, giving orders",
+     "catfolk",
+     "man",
+     "bara",
+     "golden tiger"
+    ],
+    [
+     "a thrall wrestling in the mud",
+     "easterner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "the thrall he is wrestling",
+     "westerner",
+     "man",
+     "bara",
+     ""
+    ]
+   ]
+  },
+  "serious": 5
+ }
+]
