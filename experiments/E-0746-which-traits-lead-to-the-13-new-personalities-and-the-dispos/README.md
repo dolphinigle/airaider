@@ -33,9 +33,12 @@ v6-todo B30. The designer, 2026-12-29, verbatim: "ok propose the new personaliti
 - *Claude's:* an archetype never goes to a merc with the opposite of one of its traits.
 - The traits were checked against the texts by a fresh Opus reader in the second round.
 
+- **The traits a fifth time (point 3823).** Three Opus readers each rated all 165 against all 24 traits (nods at once / fits), one of them trait by trait. The list is built from the three scores; Claude chose by hand only for the small traits and the empty pairs. A fourth, fresh reader then read it by trait and named 13 that did not make sense, all taken out. Now 16 to 32 archetypes a trait; 225 of 264 pairs of traits have one (190 before); two traits matched in 84% of cases, three in 99%. The 39 empty pairs are on the page's "By trait" tab.
+- *Lesson:* one pass by one mind, from the "Who" texts, gave traits from one small act in the text (idealist Kind) and missed the plain ones (boisterous bruiser Wrathful). Rating everyone against every trait found both.
+
 ## Next
 
-**The thrall side is ACCEPTED (D-1103 point 3817). The traits, done again, wait for the designer (point 3818).** The data for the game: `docs/design/archetypes-data.json`; the table: the end of `docs/design/archetypes.md`; both are made by `build.py`. What is left is v6-todo B37: lines, voices and looks of the new and changed dispositions.
+**The thrall side is ACCEPTED (D-1103 point 3817). The traits, done again, wait for the designer (points 3818, 3823).** The data for the game: `docs/design/archetypes-data.json`; the table: the end of `docs/design/archetypes.md`; both are made by `build.py`. What is left is v6-todo B37: lines, voices and looks of the new and changed dispositions.
 
 **To change something:** edit `remap.txt`, `NEW` or `dispositions.json`, then `python3 build.py && python3 page.py` (about 15 seconds; it stops on a wrong name or a clash with its own trait, and prints "short hands", which must be 0). Update the page with publish_files, slug `e8dede77-602b-4b91-9833-a6dee1393d08`, the file by its real path `/mnt/work/airaider/airaider-data/experiments/E-0746-which-traits-lead-to-the-13-new-personalities-and-the-dispos/raw/page/index.html`; live version from get_artifact.
 

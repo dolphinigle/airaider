@@ -3110,176 +3110,176 @@ One or two a week. By what the event does.
 
 ## The traits of each, and what each is as a thrall
 
-**The thrall side is accepted, 2026-12-29 (D-1103 points 3813, 3817). The traits were done again after it (point 3818) and wait for the designer.** Made by E-0746 `build.py` from its `remap.txt`: change that file, never this table. The same as data for the game: [archetypes-data.json](archetypes-data.json).
+**The thrall side is accepted, 2026-12-29 (D-1103 points 3813, 3817). The traits were done again after it (points 3818, 3823) and wait for the designer.** Made by E-0746 `build.py` from its `remap.txt`: change that file, never this table. The same as data for the game: [archetypes-data.json](archetypes-data.json).
 
-- **The traits** are the first things you would say about the person, two to four each. They decide who can get an archetype: a merc's first archetype matches two of their traits when one does, else one. It never goes to a merc with a trait under "Never with", or with the opposite of one of its own traits.
+- **The traits** are the first things you would say about the person, two to four each. They decide who can get an archetype: the game tries to find a first archetype that matches two of a merc's traits; when none does, it deals one that matches one. It never goes to a merc with a trait under "Never with", or with the opposite of one of its own traits.
 - **As a thrall:** what being locked up does to this person, never how they talk. That is how a new archetype gets its disposition too.
 - **Four dispositions come only when the player picks them:** Perfectly trained, Gagged defiant, Gagged obedient, Seasoned.
 
 | Archetype | Traits | Never with | As a thrall | Why |
 |---|---|---|---|---|
 | aesthete | Proud, Zealous | Humble | Dramatic | If they must suffer in an ugly cell, it will be beautiful |
-| affably evil | Calm, Gregarious, Cruel | Kind, Wrathful | Menacing | Perfectly polite to guards they mean to bury later |
-| airhead | Fickle, Lazy | Deceitful | Unruffled | Keeps forgetting that this is a prison |
-| aloof prince (man only) | Quiet, Proud, Chaste | Humble, Gregarious | Cold | Was close to nobody before, and now even less |
-| ambitious | Deceitful, Greedy, Diligent | Lazy, Humble | Schemer | Swore never to be nobody again, so plans the climb out |
-| ancient one (elf and dragonkin only) | Calm, Patient, Lazy | Wrathful, Reckless | Unruffled | A few years in a cell is an afternoon to them |
-| bad boy (man only) | Reckless, Lustful | Humble, Craven | Defiant | Never respected a rule, and will not start with these |
-| bard | Gregarious, Deceitful | Quiet | Cheerful survivor | Sings about everything while it happens, and prison is happening |
+| affably evil | Cruel, Calm, Gregarious | Kind, Wrathful | Menacing | Perfectly polite to guards they mean to bury later |
+| airhead | Fickle, Lazy, Calm | Deceitful | Unruffled | Keeps forgetting that this is a prison |
+| aloof prince (man only) | Proud, Quiet, Chaste, Temperate | Humble, Gregarious | Cold | Was close to nobody before, and now even less |
+| ambitious | Greedy, Diligent, Proud | Lazy, Humble | Schemer | Swore never to be nobody again, so plans the climb out |
+| ancient one (elf and dragonkin only) | Patient, Calm | Wrathful, Reckless | Unruffled | A few years in a cell is an afternoon to them |
+| bad boy (man only) | Lustful, Reckless, Proud, Fickle | Humble, Craven | Defiant | Never respected a rule, and will not start with these |
+| bard | Gregarious, Deceitful, Lustful | Quiet | Cheerful survivor | Sings about everything while it happens, and prison is happening |
 | beast friend | Kind, Quiet, Patient | Cruel | Longing | Misses the horses and the open fields more than any person |
-| berserker | Brave, Wrathful, Reckless | Calm, Craven | Violent | The red thing gets out, and walls do not calm it |
-| big brother (man only) | Brave, Gregarious, Kind | Craven, Deceitful, Cruel | Protector | The older one looks after the others, in the cells too |
-| bimbo (woman only) | Gregarious, Lustful, Kind | Cruel, Cynical, Chaste | Docile | Too sweet to fight, and one compliment makes the day |
-| blind loyalist | Zealous, Diligent, Humble | Cynical, Fickle | Blind loyalty | Finds it restful that somebody else decides, so you are right |
-| blood knight | Brave, Reckless, Cruel | Craven | Violent | Needs a fight to be happy, so starts them |
+| berserker | Wrathful, Reckless, Brave, Cruel | Calm, Craven | Violent | The red thing gets out, and walls do not calm it |
+| big brother (man only) | Kind, Brave, Gregarious | Craven, Deceitful, Cruel | Protector | The older one looks after the others, in the cells too |
+| bimbo (woman only) | Lustful, Gregarious, Kind, Lazy | Cruel, Cynical, Chaste | Docile | Too sweet to fight, and one compliment makes the day |
+| blind loyalist | Zealous, Humble, Diligent | Cynical, Fickle | Blind loyalty | Finds it restful that somebody else decides, so you are right |
+| blood knight | Brave, Reckless, Wrathful | Craven | Violent | Needs a fight to be happy, so starts them |
 | blunt | Honest, Stubborn | Deceitful | Defiant | Tells you to your face that this is wrong |
-| boisterous bruiser | Brave, Gregarious, Reckless | Quiet, Craven | Defiant | Loves a good fight, and you just gave them one every day |
-| born leader | Brave, Gregarious, Honest | Craven, Lazy | Protector | Carries the worries of everyone in the cells |
-| braggart | Craven, Proud, Deceitful | Humble, Quiet | Dramatic | Their capture grows grander every time they tell it |
-| brainwashed | Calm, Zealous, Diligent | Cynical, Wrathful | Brainwashed | The will was gone and the smile fixed before the capture |
-| bully | Wrathful, Cruel, Craven | Kind, Humble | Violent | Made small again, and hits so nobody dares think it |
-| by-the-book | Diligent, Humble, Temperate | Fickle, Reckless, Deceitful | Docile | Follows the rules given, and these are the rules now |
-| casanova | Fickle, Lustful, Deceitful | Chaste, Quiet | Charmer | One more town, one more heart, and this one has keys |
-| chatterbox | Gregarious, Fickle, Honest | Quiet | Cheerful survivor | Fills the silent cell with talk |
+| boisterous bruiser | Wrathful, Gregarious, Brave, Reckless | Quiet, Craven | Defiant | Loves a good fight, and you just gave them one every day |
+| born leader | Brave, Calm, Diligent | Craven, Lazy | Protector | Carries the worries of everyone in the cells |
+| braggart | Proud, Deceitful, Craven, Gregarious | Humble, Quiet | Dramatic | Their capture grows grander every time they tell it |
+| brainwashed | Calm, Quiet, Humble, Zealous | Cynical, Wrathful | Brainwashed | The will was gone and the smile fixed before the capture |
+| bully | Cruel, Wrathful, Craven | Kind, Humble | Violent | Made small again, and hits so nobody dares think it |
+| by-the-book | Diligent, Stubborn, Temperate, Honest | Fickle, Reckless, Deceitful | Docile | Follows the rules given, and these are the rules now |
+| casanova | Lustful, Fickle, Gregarious, Deceitful | Chaste, Quiet | Charmer | One more town, one more heart, and this one has keys |
+| chatterbox | Gregarious, Honest, Fickle | Quiet | Cheerful survivor | Fills the silent cell with talk |
 | chuunibyou | Proud, Zealous | Cynical, Humble | Dramatic | The dark power is sealed in a dungeon, exactly as foretold |
-| chuunibyou hero | Brave, Zealous, Proud | Cynical, Craven | Dramatic | Every chosen one is imprisoned before the great battle |
-| chuunibyou villain | Proud, Zealous, Deceitful | Cynical, Humble | Dramatic | The dark lord in chains is their best role yet |
-| cloudcuckoolander | Fickle, Calm | Cynical | Unruffled | Lives next door to the world, so the cell hardly reaches them |
-| consummate professional | Temperate, Diligent, Quiet | Reckless, Lazy | Earnest worker | Doing it right without being asked is their one pride |
-| control freak | Wrathful, Stubborn, Diligent | Lazy, Humble | Still in charge | Cannot let others handle it, so tells the guards how to guard |
-| cool guy/girl | Brave, Calm, Humble | Craven, Wrathful | Unruffled | Shrugs at chains as at everything else |
-| country soul | Humble, Patient, Temperate | Proud, Cruel | Longing | Writes home every week, and always meant to go back |
-| coward | Craven, Lazy | Brave | Snitch | Tells on anybody, as long as nobody hurts them |
-| crusader | Brave, Zealous, Chaste | Craven, Cynical | Defiant | The holy fight is not over because they were taken |
+| chuunibyou hero | Zealous, Brave, Reckless, Proud | Cynical, Craven | Dramatic | Every chosen one is imprisoned before the great battle |
+| chuunibyou villain | Zealous, Proud | Cynical, Humble | Dramatic | The dark lord in chains is their best role yet |
+| cloudcuckoolander | Fickle, Calm, Honest | Cynical | Unruffled | Lives next door to the world, so the cell hardly reaches them |
+| consummate professional | Diligent, Calm, Temperate, Proud | Reckless, Lazy | Earnest worker | Doing it right without being asked is their one pride |
+| control freak | Stubborn, Diligent, Temperate | Lazy, Humble | Still in charge | Cannot let others handle it, so tells the guards how to guard |
+| cool guy/girl | Calm, Brave, Quiet | Craven, Wrathful | Unruffled | Shrugs at chains as at everything else |
+| country soul | Honest, Diligent, Humble, Temperate | Proud, Cruel | Longing | Writes home every week, and always meant to go back |
+| coward | Craven, Humble | Brave | Snitch | Tells on anybody, as long as nobody hurts them |
+| crusader | Zealous, Brave, Chaste, Wrathful | Craven, Cynical | Defiant | The holy fight is not over because they were taken |
 | crybaby | Craven, Honest | Calm, Cruel | Dramatic | Cries aloud at everything, so certainly at this |
-| curmudgeon | Wrathful, Stubborn, Cynical | Fickle | Defiant | Tells the guards every day how badly this prison is run |
-| cynic | Cynical, Honest | Zealous | Resigned | Always expected the worst, and here it is |
-| daddy (man only) | Patient, Kind, Temperate | Fickle, Craven | Protector | Has the whole cell to feed, scold and keep safe |
-| dandere | Craven, Humble, Quiet | Gregarious, Proud | Shy | Has much to say, and only strangers around to hear it |
-| deadpan snarker | Calm, Cynical | Zealous | Unruffled | Shouting never helped, so makes a dry remark and carries on |
-| death seeker | Reckless, Cynical, Brave | Craven | Resigned | Stopped hoping and fearing long before the cell |
-| delinquent | Wrathful, Kind, Reckless | Calm, Craven | Defiant | Was always told they were no good, and never bowed to anyone yet |
+| curmudgeon | Cynical, Stubborn, Wrathful, Honest | Fickle | Defiant | Tells the guards every day how badly this prison is run |
+| cynic | Cynical, Stubborn | Zealous | Resigned | Always expected the worst, and here it is |
+| daddy (man only) | Calm, Kind, Patient, Temperate | Fickle, Craven | Protector | Has the whole cell to feed, scold and keep safe |
+| dandere | Quiet, Humble, Craven, Chaste | Gregarious, Proud | Shy | Has much to say, and only strangers around to hear it |
+| deadpan snarker | Cynical, Calm, Honest | Zealous | Unruffled | Shouting never helped, so makes a dry remark and carries on |
+| death seeker | Reckless, Brave, Quiet, Calm | Craven | Resigned | Stopped hoping and fearing long before the cell |
+| delinquent | Wrathful, Reckless, Brave, Lazy | Calm, Craven | Defiant | Was always told they were no good, and never bowed to anyone yet |
 | deredere | Kind, Gregarious, Honest | Cruel, Cynical, Quiet | Cheerful survivor | Likes everyone here already, and is happy again by breakfast |
-| disciplinarian | Stubborn, Chaste, Temperate, Diligent | Lazy, Fickle | Enduring | Order kept them alive before, and will do it again |
-| doormat | Craven, Humble, Kind | Proud, Stubborn, Cruel | Docile | Never dared say no when free, and dares less now |
-| drunkard | Greedy, Gregarious, Lazy | Temperate | Longing | The tavern and the friends are on the other side of the wall |
-| dumb muscle | Brave, Honest | Deceitful, Patient | Docile | Happy to push whatever you point at |
-| earnest rookie | Humble, Diligent, Brave | Lazy, Cynical | Earnest worker | Being knocked down only makes them try harder |
-| empty one | Calm, Quiet, Chaste | Wrathful, Kind, Zealous | Cold | Felt nothing before, and feels nothing about this |
-| envious one | Greedy, Deceitful, Cynical | Kind, Humble | Resentful | Others are free, and that is the worst thing to count |
-| femme fatale (woman only) | Deceitful, Lustful, Cruel | Chaste, Honest | Charmer | One smile has always made armed men put down their swords |
-| flatterer | Craven, Deceitful, Greedy | Proud, Honest | Snitch | Has always eaten well by pleasing whoever is biggest |
-| foodie | Greedy, Patient | Temperate | Longing | Eats gruel, and dreams of a soup three days away |
-| free spirit | Reckless, Fickle | Stubborn | Longing | Stayed only where no door was locked. This one is |
-| freeloader | Lazy, Gregarious, Greedy | Diligent | Content in slavery | A free bed and free meals, just as before |
-| gambler | Greedy, Reckless | Patient, Temperate | Unruffled | Has lost everything before, and the coin will turn again |
-| genius | Proud, Honest |  | Schemer | Already sees the way out, and waits for the moment |
-| genki | Reckless, Gregarious, Diligent | Quiet, Calm, Lazy | Cheerful survivor | Too much life to sit and mope: runs laps in the yard |
-| gentle giant | Calm, Patient, Kind | Cruel, Wrathful | Docile | Too afraid of hurting someone to fight, so carries things |
-| gentleman (man only) | Chaste, Temperate, Honest | Reckless | Oathbound | Loses with grace, and keeps his word even to enemies |
+| disciplinarian | Diligent, Stubborn, Temperate | Lazy, Fickle | Enduring | Order kept them alive before, and will do it again |
+| doormat | Humble, Kind, Craven, Diligent | Proud, Stubborn, Cruel | Docile | Never dared say no when free, and dares less now |
+| drunkard | Gregarious, Greedy, Lazy | Temperate | Longing | The tavern and the friends are on the other side of the wall |
+| dumb muscle | Reckless, Brave, Honest, Stubborn | Deceitful, Patient | Docile | Happy to push whatever you point at |
+| earnest rookie | Diligent, Humble, Brave, Stubborn | Lazy, Cynical | Earnest worker | Being knocked down only makes them try harder |
+| empty one | Calm, Quiet, Deceitful | Wrathful, Kind, Zealous | Cold | Felt nothing before, and feels nothing about this |
+| envious one | Greedy, Cynical, Cruel, Wrathful | Kind, Humble | Resentful | Others are free, and that is the worst thing to count |
+| femme fatale (woman only) | Deceitful, Lustful, Cynical, Cruel | Chaste, Honest | Charmer | One smile has always made armed men put down their swords |
+| flatterer | Deceitful, Craven, Greedy, Gregarious | Proud, Honest | Snitch | Has always eaten well by pleasing whoever is biggest |
+| foodie | Greedy, Zealous | Temperate | Longing | Eats gruel, and dreams of a soup three days away |
+| free spirit | Fickle, Reckless, Lazy | Stubborn | Longing | Stayed only where no door was locked. This one is |
+| freeloader | Lazy, Greedy, Gregarious | Diligent | Content in slavery | A free bed and free meals, just as before |
+| gambler | Reckless, Greedy, Lazy, Fickle | Patient, Temperate | Unruffled | Has lost everything before, and the coin will turn again |
+| genius | Proud, Calm, Lazy |  | Schemer | Already sees the way out, and waits for the moment |
+| genki | Gregarious, Reckless, Honest, Fickle | Quiet, Calm, Lazy | Cheerful survivor | Too much life to sit and mope: runs laps in the yard |
+| gentle giant | Kind, Humble, Calm, Patient | Cruel, Wrathful | Docile | Too afraid of hurting someone to fight, so carries things |
+| gentleman (man only) | Kind, Temperate, Honest, Chaste | Reckless | Oathbound | Loses with grace, and keeps his word even to enemies |
 | glutton | Greedy, Lazy | Temperate, Chaste | Content in slavery | Went hungry once, and here somebody brings food every day |
-| grump | Wrathful, Honest, Diligent | Fickle, Deceitful | Earnest worker | Grumbles all day, and has never once let the work slip |
-| gyaru (woman only) | Gregarious, Fickle, Lustful | Quiet, Chaste | Cheerful survivor | Decided that life is for fun, and befriends the grumpiest guard |
+| grump | Cynical, Stubborn, Wrathful, Diligent | Fickle, Deceitful | Earnest worker | Grumbles all day, and has never once let the work slip |
+| gyaru (woman only) | Gregarious, Lustful, Kind, Fickle | Quiet, Chaste | Cheerful survivor | Decided that life is for fun, and befriends the grumpiest guard |
 | hajidere | Humble, Chaste, Craven | Lustful, Proud | Shy | A single kind word from the guard leaves them speechless |
-| haunted veteran | Brave, Quiet, Cynical | Fickle | Broken will | Already worn out by one war, and here doors slam all day |
-| heartless sellsword | Cruel, Cynical, Greedy | Zealous, Kind | Cold | You get the sword arm, and nothing else is for sale |
-| hero worshipper | Humble, Zealous | Cynical, Proud | Blind loyalty | You are the hero they copy, so you must be right |
-| himbo (man only) | Kind, Honest, Reckless | Deceitful, Cruel, Cynical | Docile | Loves to help, never worries, and does it for a "thank you" |
-| himedere (woman only) | Proud, Lazy, Fickle | Humble, Diligent | Still in charge | Is a princess whatever anyone says, and the guards are her court |
-| hinedere | Proud, Cynical | Humble, Zealous | Resentful | Always expected better of people, and you proved them wrong |
-| honor-bound | Stubborn, Chaste, Honest | Deceitful, Fickle | Oathbound | Would hang for a promise to a goat, so keeps this one |
-| hot-blooded | Brave, Wrathful, Zealous | Craven, Calm | Defiant | Would sooner burn out than accept a cage |
-| hothead | Wrathful, Proud, Reckless | Calm, Patient | Violent | Short fuse, and being locked up presses the sore spot daily |
-| ice queen/king | Proud, Cruel, Chaste | Gregarious, Reckless | Cold | Kept everyone at a distance, and now goes further inside |
-| idealist | Zealous, Honest | Cynical, Cruel | Serene | Still sure that people are good, the guards too |
-| innocent | Humble, Chaste, Honest | Cynical, Deceitful, Cruel | Docile | Sees the best in you, and does as told |
-| inudere | Honest, Zealous, Humble | Cynical, Deceitful, Quiet | Devoted | Picks one person to follow, and wants a "well done" |
-| jaded | Calm, Cynical, Lazy | Zealous | Resigned | Has heard every promise, and goes on only from habit |
-| jerk | Wrathful, Cynical, Cruel | Deceitful | Resentful | Hurts first with words, now more than ever |
-| joker | Gregarious, Fickle | Quiet | Cheerful survivor | Learned young that people who laugh stop crying |
-| kamidere | Proud, Zealous, Lazy | Humble, Craven | Still in charge | A god does not stop being served because of a cell |
-| kanedere | Lustful, Greedy, Honest | Temperate, Humble | Charmer | You hold the purse, so you are worth sweet words |
-| kekkondere | Zealous, Reckless | Cynical | Devoted | The one with the key is clearly the one to marry |
-| klutz | Reckless, Diligent, Humble | Calm, Proud | Earnest worker | Tries twice as hard, and is ashamed of every spill |
-| knight in shining armor | Brave, Chaste, Kind | Craven, Deceitful, Cruel | Protector | There are weak people in the cells, and protecting them is right |
-| knight templar | Cruel, Zealous, Chaste, Stubborn | Cynical, Fickle | Defiant | Knows they are right, so you must be wrong |
-| know-it-all | Stubborn, Proud, Honest | Humble | Defiant | Obeys the order, then explains what was wrong with it |
-| kuudere | Calm, Quiet, Kind | Gregarious, Fickle, Wrathful | Enduring | Feels all of it, and sees no use in saying so |
-| laid-back | Calm, Patient, Lazy | Wrathful, Zealous | Unruffled | Never saw that worrying makes anything better |
-| lecher | Lustful, Reckless, Stubborn | Chaste | Charmer | Still looks, still tries, and thinks it is worth the trouble |
-| lone wolf | Quiet, Stubborn, Cynical | Gregarious | Cold | Says they need nobody, and shuts everyone out |
+| haunted veteran | Quiet, Brave, Cynical | Fickle | Broken will | Already worn out by one war, and here doors slam all day |
+| heartless sellsword | Greedy, Cynical, Cruel, Quiet | Zealous, Kind | Cold | You get the sword arm, and nothing else is for sale |
+| hero worshipper | Zealous, Humble, Brave | Cynical, Proud | Blind loyalty | You are the hero they copy, so you must be right |
+| himbo (man only) | Kind, Honest, Gregarious, Reckless | Deceitful, Cruel, Cynical | Docile | Loves to help, never worries, and does it for a "thank you" |
+| himedere (woman only) | Proud, Greedy, Stubborn, Lazy | Humble, Diligent | Still in charge | Is a princess whatever anyone says, and the guards are her court |
+| hinedere | Cynical, Proud | Humble, Zealous | Resentful | Always expected better of people, and you proved them wrong |
+| honor-bound | Honest, Stubborn, Brave | Deceitful, Fickle | Oathbound | Would hang for a promise to a goat, so keeps this one |
+| hot-blooded | Zealous, Brave, Reckless, Wrathful | Craven, Calm | Defiant | Would sooner burn out than accept a cage |
+| hothead | Wrathful, Reckless, Honest | Calm, Patient | Violent | Short fuse, and being locked up presses the sore spot daily |
+| ice queen/king | Proud, Quiet, Chaste, Cynical | Gregarious, Reckless | Cold | Kept everyone at a distance, and now goes further inside |
+| idealist | Zealous, Honest, Stubborn | Cynical, Cruel | Serene | Still sure that people are good, the guards too |
+| innocent | Honest, Chaste, Humble, Kind | Cynical, Deceitful, Cruel | Docile | Sees the best in you, and does as told |
+| inudere | Kind, Gregarious, Zealous, Humble | Cynical, Deceitful, Quiet | Devoted | Picks one person to follow, and wants a "well done" |
+| jaded | Cynical, Calm, Lazy | Zealous | Resigned | Has heard every promise, and goes on only from habit |
+| jerk | Cruel, Wrathful, Cynical, Honest | Deceitful | Resentful | Hurts first with words, now more than ever |
+| joker | Gregarious, Reckless | Quiet | Cheerful survivor | Learned young that people who laugh stop crying |
+| kamidere | Proud, Greedy, Lazy | Humble, Craven | Still in charge | A god does not stop being served because of a cell |
+| kanedere | Greedy, Lustful, Honest | Temperate, Humble | Charmer | You hold the purse, so you are worth sweet words |
+| kekkondere | Zealous, Lustful, Reckless, Stubborn | Cynical | Devoted | The one with the key is clearly the one to marry |
+| klutz | Diligent, Reckless, Humble | Calm, Proud | Earnest worker | Tries twice as hard, and is ashamed of every spill |
+| knight in shining armor | Brave, Kind, Honest, Chaste | Craven, Deceitful, Cruel | Protector | There are weak people in the cells, and protecting them is right |
+| knight templar | Zealous, Stubborn, Cruel, Chaste | Cynical, Fickle | Defiant | Knows they are right, so you must be wrong |
+| know-it-all | Proud, Stubborn, Honest | Humble | Defiant | Obeys the order, then explains what was wrong with it |
+| kuudere | Calm, Quiet, Kind, Patient | Gregarious, Fickle, Wrathful | Enduring | Feels all of it, and sees no use in saying so |
+| laid-back | Calm, Lazy, Patient, Temperate | Wrathful, Zealous | Unruffled | Never saw that worrying makes anything better |
+| lecher | Lustful, Reckless | Chaste | Charmer | Still looks, still tries, and thinks it is worth the trouble |
+| lone wolf | Quiet, Stubborn, Cynical, Brave | Gregarious | Cold | Says they need nobody, and shuts everyone out |
 | loose cannon | Reckless, Wrathful, Fickle | Patient, Calm | Violent | The blow lands before the thought does |
-| loyal retainer | Stubborn, Zealous, Honest | Fickle, Deceitful | Oathbound | A life built on a given word keeps this one too |
-| lusty | Lustful, Honest, Gregarious | Chaste, Quiet | Cheerful survivor | Loves life too loudly for a wall to quiet it |
-| mad scientist | Reckless, Zealous, Diligent | Lazy | Dramatic | "They called me mad!" And now they have chained the genius |
-| manipulator | Calm, Patient, Cruel, Deceitful | Honest, Reckless | Schemer | Every guard is a door, and every door has a handle |
-| masochist | Reckless, Lustful, Diligent | Craven, Chaste | Masochistic | Asks for the rough work, and glows after it |
-| mercenary professional | Honest, Greedy, Calm | Zealous | Unruffled | Part of the trade: no grudge, and you may be hiring |
-| miser | Greedy, Stubborn, Cynical | Reckless | Resentful | Knows to the last candle what was taken, and by whom |
-| mood swinger | Wrathful, Fickle | Calm, Patient | Dramatic | Feels it at full height, a different way each hour |
-| mysterious | Patient, Quiet, Deceitful | Gregarious, Reckless | Schemer | Keeps a secret, and lets you wonder what they are planning |
-| narcissist | Proud, Lustful, Gregarious | Humble | Dramatic | Needs somebody watching, so gives the guards a show |
-| nemuidere | Quiet, Lazy, Calm | Reckless, Diligent, Wrathful | Unruffled | A cell is a quiet place to sleep |
-| nerd | Zealous, Diligent | Cynical, Proud | Longing | The body is here, the mind is with the books they had to leave |
-| nervous wreck | Craven, Fickle | Calm, Reckless, Brave | Fearful | Waited all their life for the worst, and it came |
-| nice guy/girl | Kind, Humble, Diligent | Cruel, Deceitful, Greedy | Protector | Cannot pass a sad face, and the cells are full of them |
-| obsessive | Diligent, Stubborn, Zealous | Fickle, Lazy | Obsessive | Needs one thing to think about, and here it is you |
-| ojou-sama (woman only) | Brave, Proud, Stubborn | Humble | Still in charge | Raised to command a great house, and commands this cell |
-| old hand | Calm, Patient, Diligent | Reckless, Fickle | Protector | Grumbles at the young captives, and counts them twice |
-| onee-san (woman only) | Calm, Lustful, Kind | Craven, Fickle | Protector | Big sister of every place she lives in, this one too |
-| opportunist | Fickle, Greedy, Craven | Stubborn, Zealous | Snitch | You are the winning side now |
-| outsider | Honest, Diligent, Patient | Deceitful | Unruffled | Finds prison one more strange custom to write down |
-| paper tiger | Wrathful, Craven, Deceitful | Calm, Brave | Fearful | Someone called the bluff, and only the fear is left |
-| paranoid | Craven, Cynical | Gregarious | Fearful | Always knew kindness wanted something, and sees it everywhere now |
-| penitent | Humble, Quiet, Temperate | Proud, Cruel | Repentant | Already paying for an old wrong: the cell is part of it |
-| perfectionist | Proud, Patient, Diligent | Lazy, Reckless | Earnest worker | Even forced work must be done without a fault |
-| proud warrior | Brave, Proud, Honest | Craven, Deceitful | Oathbound | Beaten fairly by someone better, and forgets no debt |
-| psycho | Reckless, Cruel, Fickle | Calm, Kind | Menacing | Behaves only because you asked nicely, and everyone feels it |
-| queen bee (woman only) | Gregarious, Proud, Cruel | Humble, Quiet | Still in charge | Runs every place within a week: the guards already fetch her tea |
-| recluse | Quiet, Temperate | Gregarious | Shy | Wanted a closed door, and got a cell full of strangers |
-| reformed villain | Zealous, Diligent | Cynical | Repentant | Really was bad once, and sees this as part of paying |
-| reluctant hero | Brave, Humble, Lazy | Reckless, Cruel | Longing | Only ever wanted a small house and a garden |
+| loyal retainer | Honest, Diligent, Humble, Brave | Fickle, Deceitful | Oathbound | A life built on a given word keeps this one too |
+| lusty | Lustful, Gregarious, Greedy | Chaste, Quiet | Cheerful survivor | Loves life too loudly for a wall to quiet it |
+| mad scientist | Reckless, Zealous, Diligent, Stubborn | Lazy | Dramatic | "They called me mad!" And now they have chained the genius |
+| manipulator | Deceitful, Cruel, Cynical, Patient | Honest, Reckless | Schemer | Every guard is a door, and every door has a handle |
+| masochist | Lustful, Reckless, Diligent | Craven, Chaste | Masochistic | Asks for the rough work, and glows after it |
+| mercenary professional | Diligent, Calm, Greedy | Zealous | Unruffled | Part of the trade: no grudge, and you may be hiring |
+| miser | Greedy, Cynical, Stubborn, Patient | Reckless | Resentful | Knows to the last candle what was taken, and by whom |
+| mood swinger | Fickle, Wrathful, Reckless | Calm, Patient | Dramatic | Feels it at full height, a different way each hour |
+| mysterious | Quiet, Deceitful, Calm | Gregarious, Reckless | Schemer | Keeps a secret, and lets you wonder what they are planning |
+| narcissist | Proud, Lustful, Greedy | Humble | Dramatic | Needs somebody watching, so gives the guards a show |
+| nemuidere | Lazy, Calm, Quiet | Reckless, Diligent, Wrathful | Unruffled | A cell is a quiet place to sleep |
+| nerd | Zealous, Diligent, Chaste, Quiet | Cynical, Proud | Longing | The body is here, the mind is with the books they had to leave |
+| nervous wreck | Craven, Cynical, Humble | Calm, Reckless, Brave | Fearful | Waited all their life for the worst, and it came |
+| nice guy/girl | Kind, Humble, Diligent, Patient | Cruel, Deceitful, Greedy | Protector | Cannot pass a sad face, and the cells are full of them |
+| obsessive | Zealous, Stubborn, Quiet, Diligent | Fickle, Lazy | Obsessive | Needs one thing to think about, and here it is you |
+| ojou-sama (woman only) | Proud, Brave, Chaste | Humble | Still in charge | Raised to command a great house, and commands this cell |
+| old hand | Patient, Diligent, Calm, Temperate | Reckless, Fickle | Protector | Grumbles at the young captives, and counts them twice |
+| onee-san (woman only) | Kind, Lustful, Calm, Patient | Craven, Fickle | Protector | Big sister of every place she lives in, this one too |
+| opportunist | Fickle, Deceitful, Greedy, Cynical | Stubborn, Zealous | Snitch | You are the winning side now |
+| outsider | Honest, Quiet | Deceitful | Unruffled | Finds prison one more strange custom to write down |
+| paper tiger | Craven, Deceitful, Proud, Wrathful | Calm, Brave | Fearful | Someone called the bluff, and only the fear is left |
+| paranoid | Craven, Cynical, Quiet | Gregarious | Fearful | Always knew kindness wanted something, and sees it everywhere now |
+| penitent | Humble, Temperate, Quiet, Chaste | Proud, Cruel | Repentant | Already paying for an old wrong: the cell is part of it |
+| perfectionist | Diligent, Stubborn, Proud, Patient | Lazy, Reckless | Earnest worker | Even forced work must be done without a fault |
+| proud warrior | Proud, Brave, Honest | Craven, Deceitful | Oathbound | Beaten fairly by someone better, and forgets no debt |
+| psycho | Cruel, Reckless, Wrathful, Fickle | Calm, Kind | Menacing | Behaves only because you asked nicely, and everyone feels it |
+| queen bee (woman only) | Proud, Cruel, Gregarious | Humble, Quiet | Still in charge | Runs every place within a week: the guards already fetch her tea |
+| recluse | Quiet, Chaste, Temperate | Gregarious | Shy | Wanted a closed door, and got a cell full of strangers |
+| reformed villain | Diligent, Humble, Zealous | Cynical | Repentant | Really was bad once, and sees this as part of paying |
+| reluctant hero | Brave, Humble, Kind, Temperate | Reckless, Cruel | Longing | Only ever wanted a small house and a garden |
 | rival | Proud, Stubborn, Diligent | Humble, Lazy | Defiant | Lost to you once, and wants the next round |
-| rogue | Deceitful, Greedy, Kind | Cruel | Schemer | A lifetime of studying locks and guards |
-| rookie | Craven, Humble, Honest | Cynical | Docile | Does not know how anything works here, so does what they are told |
-| ruthless pragmatist | Calm, Cynical, Cruel | Kind, Zealous | Schemer | Does what works, and being polite works until a door opens |
-| sadist | Patient, Cruel, Calm | Kind | Menacing | Patient and tidy, waiting for the day you squirm |
-| saint | Kind, Chaste, Temperate | Cruel, Wrathful | Serene | Wants nothing, and has already forgiven you |
-| scary softie | Wrathful, Kind, Quiet | Cruel | Protector | Scares the guards, and gives the blanket to the smallest one |
-| schemer | Patient, Deceitful | Honest, Reckless | Schemer | Being caught is only one move in a long game |
+| rogue | Deceitful, Greedy, Reckless, Brave | Cruel | Schemer | A lifetime of studying locks and guards |
+| rookie | Humble, Honest, Craven | Cynical | Docile | Does not know how anything works here, so does what they are told |
+| ruthless pragmatist | Cynical, Cruel, Calm, Diligent | Kind, Zealous | Schemer | Does what works, and being polite works until a door opens |
+| sadist | Cruel, Patient, Calm, Lustful | Kind | Menacing | Patient and tidy, waiting for the day you squirm |
+| saint | Kind, Humble, Temperate, Chaste | Cruel, Wrathful | Serene | Wants nothing, and has already forgiven you |
+| scary softie | Kind, Quiet | Cruel | Protector | Scares the guards, and gives the blanket to the smallest one |
+| schemer | Deceitful, Patient, Calm, Diligent | Honest, Reckless | Schemer | Being caught is only one move in a long game |
 | secret pervert | Lustful, Deceitful, Quiet | Chaste | Masochistic | Being held captive is in that book they read eleven times |
-| shameless flirt | Gregarious, Lustful | Chaste, Quiet | Charmer | Flirts as others whistle, and guards are people too |
-| showman | Proud, Gregarious, Brave | Quiet, Humble | Dramatic | Fears only an empty room, so makes the cell a stage |
-| shrinking violet | Craven, Humble, Quiet | Proud, Gregarious, Reckless | Shy | Felt in the way before, and now is among strangers |
-| shundere | Humble, Quiet, Cynical | Gregarious, Reckless | Obsessive | One kind look lights up the day, so waits for your visit |
-| silent protector | Quiet, Kind, Brave, Patient | Craven | Protector | Failed someone once, so watches over everyone here |
-| slacker | Lazy, Deceitful | Diligent, Zealous | Unruffled | Lying about while others do the guarding suits them fine |
-| smooth talker | Gregarious, Deceitful, Calm | Quiet, Honest | Charmer | Believes the right words will open this door too |
-| smug | Proud, Lazy, Stubborn | Humble, Honest | Schemer | Sure they are cleverer than every guard, so plots an escape |
-| smug tease | Proud, Lustful, Calm | Humble, Quiet | Charmer | Still wins every time a guard blushes |
-| snob | Proud, Cruel, Deceitful | Humble, Kind | Still in charge | Sends the soup back, and asks who your parents were |
+| shameless flirt | Lustful, Gregarious, Fickle | Chaste, Quiet | Charmer | Flirts as others whistle, and guards are people too |
+| showman | Gregarious, Proud, Brave | Quiet, Humble | Dramatic | Fears only an empty room, so makes the cell a stage |
+| shrinking violet | Quiet, Humble, Craven, Chaste | Proud, Gregarious, Reckless | Shy | Felt in the way before, and now is among strangers |
+| shundere | Quiet, Humble, Craven | Gregarious, Reckless | Obsessive | One kind look lights up the day, so waits for your visit |
+| silent protector | Quiet, Brave, Patient, Kind | Craven | Protector | Failed someone once, so watches over everyone here |
+| slacker | Lazy, Deceitful, Calm | Diligent, Zealous | Unruffled | Lying about while others do the guarding suits them fine |
+| smooth talker | Deceitful, Gregarious, Calm | Quiet, Honest | Charmer | Believes the right words will open this door too |
+| smug | Proud, Stubborn | Humble, Honest | Schemer | Sure they are cleverer than every guard, so plots an escape |
+| smug tease | Proud, Lustful, Gregarious | Humble, Quiet | Charmer | Still wins every time a guard blushes |
+| snob | Proud, Cruel | Humble, Kind | Still in charge | Sends the soup back, and asks who your parents were |
 | soft-hearted sellsword | Kind, Brave, Cynical | Cruel | Protector | Says they don't care, then gives the hungry their bread |
-| sourpuss | Stubborn, Cynical, Temperate | Gregarious | Resentful | Nothing was ever right, and now there is someone to blame |
+| sourpuss | Cynical, Stubborn, Temperate | Gregarious | Resentful | Nothing was ever right, and now there is someone to blame |
 | spendthrift | Reckless, Gregarious, Fickle | Temperate, Patient | Unruffled | Is used to having nothing by the end of the month |
-| spoiled rich | Greedy, Lazy, Proud | Humble, Temperate | Still in charge | Still waits for a servant to open the door |
-| stepford smiler | Gregarious, Deceitful | Wrathful, Honest | Cheerful survivor | Has always smiled through it, and dares not stop now |
-| superstitious | Craven, Zealous | Cynical | Fearful | Every creak is a bad sign, and the last one came true |
-| sweetheart | Kind, Patient, Stubborn | Cruel, Wrathful, Deceitful | Protector | Kind to all, and stubborn when the others are in danger |
-| team mom/dad | Gregarious, Kind, Diligent | Cruel, Lazy | Protector | Whoever shares the cell is family, and family eats |
-| tease | Gregarious, Fickle | Quiet | Cheerful survivor | Likes people, so keeps everyone laughing, guards too |
-| the reliable one | Calm, Honest, Diligent | Fickle, Reckless, Lazy | Enduring | Never saw the point of panic, and does not now |
-| the stoic | Calm, Quiet, Temperate | Fickle, Wrathful, Gregarious | Enduring | Feelings are for later. First, live through this |
-| thrill-seeker | Reckless, Brave | Craven, Lazy | Defiant | Safe walls are the worst fate, so keeps trying to run |
-| tomboy (woman only) | Brave, Stubborn, Reckless | Craven, Deceitful | Defiant | Nobody ever outran her, and a lock won't stop her |
-| tough survivor | Brave, Temperate, Stubborn | Craven | Enduring | Has been colder and hungrier than this, and lived |
-| trickster | Fickle, Deceitful, Gregarious | Honest | Cheerful survivor | A day without a prank is wasted, prison days too |
-| tsundere | Wrathful, Proud, Kind | Humble, Calm | Defiant | Would rather look rude than admit they like you |
-| two-faced | Cruel, Deceitful, Gregarious | Honest | Snitch | Best friend of the whole cell, until you visit |
-| vengeful | Wrathful, Patient, Cruel | Kind, Fickle | Resentful | Has a list of names, and yours is on it now |
-| wild barbarian | Brave, Reckless, Lustful | Calm, Craven | Violent | Walls make them itch until they hit something |
-| workaholic | Diligent, Temperate, Humble | Lazy | Earnest worker | Felt guilty sitting down before, and an idle cell is worse |
-| yamato nadeshiko (woman only) | Humble, Chaste, Temperate | Lustful, Reckless, Wrathful | Enduring | Never complains, and does not break |
-| yandere | Zealous, Lustful, Cruel | Fickle, Cynical | Obsessive | Only one person matters, and that person comes to the door |
-| yottadere | Kind, Greedy, Lustful | Temperate, Chaste | Protector | Loves everyone in the cells, and is wide awake when one is hurt |
-| zealot | Stubborn, Zealous, Chaste | Cynical, Fickle | Serene | God is in the cell too, with new doubters to save |
-| zen master | Calm, Patient, Temperate, Chaste | Wrathful, Reckless, Greedy | Serene | Lost everything before, and learned the morning still comes |
+| spoiled rich | Proud, Lazy, Greedy, Fickle | Humble, Temperate | Still in charge | Still waits for a servant to open the door |
+| stepford smiler | Deceitful, Patient, Calm | Wrathful, Honest | Cheerful survivor | Has always smiled through it, and dares not stop now |
+| superstitious | Craven, Zealous, Stubborn | Cynical | Fearful | Every creak is a bad sign, and the last one came true |
+| sweetheart | Kind, Patient, Gregarious, Honest | Cruel, Wrathful, Deceitful | Protector | Kind to all, and stubborn when the others are in danger |
+| team mom/dad | Kind, Diligent, Gregarious, Stubborn | Cruel, Lazy | Protector | Whoever shares the cell is family, and family eats |
+| tease | Gregarious, Lustful | Quiet | Cheerful survivor | Likes people, so keeps everyone laughing, guards too |
+| the reliable one | Calm, Diligent, Patient, Humble | Fickle, Reckless, Lazy | Enduring | Never saw the point of panic, and does not now |
+| the stoic | Calm, Quiet, Temperate, Chaste | Fickle, Wrathful, Gregarious | Enduring | Feelings are for later. First, live through this |
+| thrill-seeker | Reckless, Brave, Fickle | Craven, Lazy | Defiant | Safe walls are the worst fate, so keeps trying to run |
+| tomboy (woman only) | Brave, Reckless, Gregarious, Chaste | Craven, Deceitful | Defiant | Nobody ever outran her, and a lock won't stop her |
+| tough survivor | Stubborn, Brave, Temperate, Calm | Craven | Enduring | Has been colder and hungrier than this, and lived |
+| trickster | Deceitful, Gregarious, Reckless, Fickle | Honest | Cheerful survivor | A day without a prank is wasted, prison days too |
+| tsundere | Proud, Stubborn, Wrathful, Kind | Humble, Calm | Defiant | Would rather look rude than admit they like you |
+| two-faced | Deceitful, Gregarious, Cruel, Craven | Honest | Snitch | Best friend of the whole cell, until you visit |
+| vengeful | Wrathful, Stubborn, Patient, Quiet | Kind, Fickle | Resentful | Has a list of names, and yours is on it now |
+| wild barbarian | Reckless, Brave, Wrathful, Lustful | Calm, Craven | Violent | Walls make them itch until they hit something |
+| workaholic | Diligent, Stubborn, Temperate, Zealous | Lazy | Earnest worker | Felt guilty sitting down before, and an idle cell is worse |
+| yamato nadeshiko (woman only) | Patient, Chaste, Humble, Temperate | Lustful, Reckless, Wrathful | Enduring | Never complains, and does not break |
+| yandere | Zealous, Cruel, Wrathful, Lustful | Fickle, Cynical | Obsessive | Only one person matters, and that person comes to the door |
+| yottadere | Gregarious, Kind, Lustful | Temperate, Chaste | Protector | Loves everyone in the cells, and is wide awake when one is hurt |
+| zealot | Zealous, Stubborn, Chaste, Cruel | Cynical, Fickle | Serene | God is in the cell too, with new doubters to save |
+| zen master | Calm, Patient, Temperate, Humble | Wrathful, Reckless, Greedy | Serene | Lost everything before, and learned the morning still comes |
