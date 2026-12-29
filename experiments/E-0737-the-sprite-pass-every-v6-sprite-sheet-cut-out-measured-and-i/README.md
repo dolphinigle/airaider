@@ -25,7 +25,7 @@ E-0658's tested reader (its prompt, one Haiku call a row of the sheet, answers k
 
 ## Result
 
-**The pilot, 20 units (`pilot.json`: 10 mercs, 8 thralls, 2 shapeshifters):** 60 calls, no error, 14 pictures each; height from the idle on 15, from talk and the walk on 5. Of the 40 pairs 35 were found in the pixels (28 at Haiku's mark, 7 by the soles), 4 `read`, 1 `belt`. The ground came out level within 1 to 3% though the search is not told to. Laid on the body's middle instead, the planted foot slid 20 to 60% of the height in most attacks. Page: https://claude.ai/artifact/L2tAWzweApKSLLFnY6rnCZ (`page/demo.py`).
+**The pilot, 20 units (`pilot.json`: 10 mercs, 8 thralls, 2 shapeshifters):** 60 calls, no error, 14 pictures each; height from the idle on 15, from talk and the walk on 5. Of the 40 pairs 35 were found in the pixels (28 at Haiku's mark, 7 by the soles), 4 `read`, 1 `belt`. The ground came out level within 1 to 3% though the search is not told to. Laid on the body's middle instead, the planted foot slid 20 to 60% of the height in most attacks. Page: https://claude.ai/artifact/L2tAWzweApKSLLFnY6rnCZ (`page/demo.py`). **Accepted** (29 December 2026, the designer: "they look great, good job.").
 
 ## Next
 
