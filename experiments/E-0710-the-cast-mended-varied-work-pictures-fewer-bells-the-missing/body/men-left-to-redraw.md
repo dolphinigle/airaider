@@ -179,3 +179,10 @@
 | 165 | `westerner-man/thrall-melee-unorthodox-2` | European cheese-maker thrall | Chubby | needed | yes | no |
 | 166 | `wolfkin-man/thrall-nature-5` | Wolfkin pumpkin grower thrall | Chubby | needed | yes | no |
 | 167 | `wolfkin-man/thrall-negotiation-5` | Wolfkin tonic-hawker thrall | Chubby | needed | yes | yes |
+
+## The redraw (folder 5, 29 December 2026)
+
+- **The line** (the designer's OK, 29 December): unit-art.md's fixed phrase, word for word, right after the lower garment's name in the "He wears" sentence (`body/late_line.py`; it lands on a real lower garment in all 167). The old texts sometimes put it after the wrong noun ("over his round belly whose crotch area bulges"). Splash only; the sheets are drawn after, without it.
+- **Poses unchanged:** 8 hold something at the belly, waist or lap; 3 of them are in the first 20 to see whether that hides the front.
+- **Drawing:** `prompts/late-<table>~<id>.txt`, `body/late_run.sh LIST` (6 at a time, Codex only, stops at 90% of the week; `body/codexleft.py`). Pictures in `raw/pics/late-*.png`; no old picture is moved until the designer accepts.
+- **First 20** (`body/demo20.txt`, by chance: 3 held poses, then 8 Beefy, 6 Burly, 3 Chubby, at most 3 a race): drawn, shown on a before/after page (https://claude.ai/artifact/3FYGa3ZmYEmEbV5d4BUd4v; Codex at 28% of the week before), waiting for the designer's OK.
