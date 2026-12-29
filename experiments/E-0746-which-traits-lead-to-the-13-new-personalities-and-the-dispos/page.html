@@ -1,0 +1,77 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Personalities and traits</title>
+<meta name="claude:search" content="A reference for a fantasy colony game: which traits lead to each of the 165 merc personalities, who clashes with what, and what each becomes as a thrall. Shows the 13 new ones first, then a searchable list of all, a view by trait, a view by thrall disposition, and counts of how common each one is.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700;800&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17191c);--ink:light-dark(#1c1d20,#ecebe6);--dim:light-dark(#5b5e66,#a9abb0);--line:light-dark(#d9dade,#363a40);--top:#234a42;--say:light-dark(#e6efeb,#24332f);--bar:light-dark(#2f6b5e,#6fb3a3);--hot:light-dark(#9c2f1e,#f09a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--top);color:#fff;padding:26px max(4vw,16px) 22px}
+h1{font:800 clamp(32px,5vw,46px)/1.05 Alegreya,Georgia,serif;margin:0 0 8px}header p{margin:0;max-width:70ch;color:#dbe8e3}
+.key{display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:18px}.key b{font:800 34px/1 Alegreya,serif;display:block}.key span{color:#dbe8e3;font-size:15px}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(4vw,16px);display:flex;gap:6px;flex-wrap:wrap}
+nav a{font-weight:700;min-height:44px;padding:9px 14px;border:1px solid var(--line);border-radius:6px;color:var(--ink);text-decoration:none}nav a[aria-current]{background:var(--top);color:#fff;border-color:var(--top)}
+main{padding:8px max(4vw,16px) 70px;max-width:1320px;margin:auto}
+h2{font:800 28px/1.1 Alegreya,Georgia,serif;margin:30px 0 6px}h2+p{margin:0 0 12px;max-width:74ch;color:var(--dim)}
+table{border-collapse:collapse;width:100%}th{text-align:left;font-weight:500;color:var(--dim);font-size:15px;padding:8px 14px 8px 0;border-bottom:1px solid var(--line)}td{vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid var(--line)}
+td:first-child b{font:700 19px/1.2 Alegreya,serif}td:first-child b::first-letter{text-transform:uppercase}small{color:var(--dim);font-size:15px;display:block}
+.t{display:inline-block;background:var(--say);border-radius:5px;padding:1px 8px;margin:0 4px 4px 0;white-space:nowrap}.c{color:var(--hot)}
+.new{background:var(--top);color:#fff;font-size:13px;font-weight:700;border-radius:10px;padding:1px 8px;margin-left:6px;vertical-align:2px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}input,select{font:16px "Alegreya Sans",sans-serif;height:44px;padding:0 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}input{flex:1 1 200px}select{flex:0 1 210px}
+:focus-visible{outline:3px solid var(--hot);outline-offset:1px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 40px;border-top:1px solid var(--line);padding:14px 0}
+h3{font:700 21px/1.2 Alegreya,serif;margin:0;display:flex;justify-content:space-between;gap:10px}.pair p,.d p{margin:6px 0 0;color:var(--dim)}.pair p i,.d p i{font-style:normal;color:var(--ink);font-weight:700}
+.b{height:9px;background:var(--say);border-radius:5px;margin-top:6px}.b i{display:block;height:100%;background:var(--bar);border-radius:5px}
+.d{border-top:1px solid var(--line);padding:13px 0;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:4px 34px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}.r{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) 44px;gap:12px;align-items:center;padding:5px 0}.r .b{margin:0}.r span:last-child{text-align:right;font-weight:700}.r span:first-child::first-letter{text-transform:uppercase}
+[hidden]{display:none!important}
+@media(max-width:760px){.two,.d{grid-template-columns:minmax(0,1fr)}.pair{gap:4px 18px}nav a{padding:9px 10px;font-size:16px}.r{grid-template-columns:minmax(0,130px) minmax(0,1fr) 40px}
+.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0 3px 7.5em}.stack td:first-child{padding-left:0}.stack td:not(:first-child)::before{content:attr(data-l);float:left;width:7em;margin-left:-7.5em;color:var(--dim)}.stack td:empty{display:none}}
+</style></head><body>
+<header><h1>Personalities and traits</h1><p>A merc rolls one to three traits. The traits offer six personalities, and the merc gets one or two of them. A clashing trait blocks a personality.</p>
+<div class="key" id="key"></div></header>
+<nav aria-label="Parts"><a href="#new">New</a><a href="#all">All 165</a><a href="#traits">By trait</a><a href="#thralls">As thralls</a><a href="#numbers">Numbers</a></nav>
+<main>
+<section id="p-new"><h2>The 13 new personalities</h2><p>A proposal: nothing is in the game's rules yet.</p><table class="stack"><thead><tr><th>Personality</th><th>Traits that lead to it</th><th>Why</th><th>Blocked by</th><th>As a thrall</th><th>Of 1,000 mercs</th></tr></thead><tbody id="new-rows"></tbody></table>
+<h2>The 3 new thrall dispositions</h2><p>Four older personalities move, so that Oathbound and Repentant happen in play.</p><table class="stack"><thead><tr><th>Disposition</th><th>Who becomes it</th><th>Face at rest</th><th>Held by</th></tr></thead><tbody id="disp-rows"></tbody></table></section>
+<section id="p-all" hidden><h2>All 165 personalities</h2><p>"Of 1,000 mercs" is how many have it first, if each of the six offered is as likely as the others.</p><div class="tools"><input id="find" type="search" placeholder="Find a name or a word" aria-label="Find a name or a word"><select id="trait" aria-label="Trait"><option value="">Any trait</option></select><select id="family" aria-label="Family"><option value="">Any family</option></select><select id="sort" aria-label="Order"><option value="family">By family</option><option value="name">By name</option><option value="many">Most traits first</option><option value="often">Most common first</option><option value="rare">Rarest first</option></select></div><p id="count" aria-live="polite"></p>
+<table class="stack"><thead><tr><th>Personality</th><th>Traits</th><th>Blocked by</th><th>As a thrall</th><th>Of 1,000 mercs</th></tr></thead><tbody id="all-rows"></tbody></table></section>
+<section id="p-traits" hidden><h2>Personalities by trait</h2><p>The two ends of a pair stand side by side; a merc never has both. New personalities are in bold.</p><div id="pairs"></div></section>
+<section id="p-thralls" hidden><h2>What each personality is as a thrall</h2><p>New personalities, and those that move, are in bold.</p><div id="disps"></div></section>
+<section id="p-numbers" hidden><div class="two"><div><h2>Traits per personality</h2><p>How many traits can lead to it.</p><div id="n-count"></div></div><div><h2>How common that makes it</h2><p>Average number of 1,000 mercs that have it first.</p><div id="n-odds"></div></div>
+<div><h2>The rarest ten</h2><p>Of 1,000 mercs.</p><div id="n-rare"></div></div><div><h2>The most common ten</h2><p>Of 1,000 mercs.</p><div id="n-often"></div></div>
+<div><h2>By thrall disposition</h2><p>Personalities that become it.</p><div id="n-disp"></div></div><div><h2>By trait</h2><p>Personalities each trait leads to.</p><div id="n-trait"></div></div>
+<div><h2>By family</h2><p>Personalities in each.</p><div id="n-family"></div></div><div><h2>By gender</h2><p>Who can have it.</p><div id="n-gender"></div></div></div></section>
+</main>
+<script>{
+const D=/*DATA*/,X=/*DISP*/;
+const $=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const R=D.rows,N=R.filter(a=>a.new),T=D.pairs.flat(),chips=l=>l.map(t=>`<span class="t">${e(t)}</span>`).join(''),f1=n=>n.toFixed(1);
+const only=a=>a.gender==='man'?'men only':a.gender==='woman'?'women only':a.races.length?'elves and dragonkin only':'';
+const name=(a,tag)=>`<b>${e(a.name)}</b>${tag&&a.new?'<span class="new">new</span>':''}`;
+const nm=a=>a.new||a.was?`<i>${e(a.name)}</i>`:e(a.name),byName=(a,b)=>a.name.localeCompare(b.name);
+const label=()=>document.querySelectorAll('.stack').forEach(t=>{const h=[...t.tHead.rows[0].cells].map(c=>c.textContent);for(const r of t.tBodies[0].rows)[...r.cells].forEach((c,i)=>c.dataset.l=h[i])});
+const avg=R.reduce((s,a)=>s+a.traits.length,0)/R.length;
+$('key').innerHTML=[[R.length,'personalities, 13 of them new'],[T.length,'traits, in 12 pairs'],[f1(avg),'traits lead to a personality, on average'],[D.disp.length,'thrall dispositions, 3 of them new']].map(k=>`<div><b>${k[0]}</b><span>${k[1]}</span></div>`).join('');
+$('new-rows').innerHTML=[...N].sort(byName).map(a=>`<tr><td>${name(a)}<small>${only(a)}</small></td><td>${chips(a.traits)}</td><td>${e(a.why)}</td><td class="c">${e(a.clashes.join(', '))}</td><td>${e(a.thrall)}</td><td>${f1(a.per1000)}</td></tr>`).join('');
+const held=r=>{const w={none:'nothing',light:'a collar or cuffs',middle:'chained wrists',heavy:'heavy chains'};return Object.entries(r).filter(x=>x[1]).map(x=>`${x[1]}% ${w[x[0]]}`).join(', ')};
+$('disp-rows').innerHTML=Object.entries(X).filter(x=>x[0][0]!=='_').map(([d,x])=>{const l=R.filter(a=>a.thrall===d);return`<tr><td><b>${e(d)}</b><small>${e(x.gloss)}</small></td><td>${l.length?l.map(a=>e(a.name)+(a.was?` (was ${e(a.was)})`:' (new)')).join(', '):e(x.how)}</td><td>${e(x.faces.neutral)}</td><td>${held(x.restraints)}</td></tr>`}).join('');
+for(const t of[...T].sort())$('trait').add(new Option(t));for(const f of[...new Set(R.map(a=>a.family))].sort())$('family').add(new Option(f));
+const S={family:(a,b)=>a.family.localeCompare(b.family)||byName(a,b),name:byName,many:(a,b)=>b.traits.length-a.traits.length||byName(a,b),often:(a,b)=>b.per1000-a.per1000,rare:(a,b)=>a.per1000-b.per1000};
+function list(){const q=$('find').value.trim().toLowerCase(),t=$('trait').value,f=$('family').value,l=R.filter(a=>(!t||a.traits.includes(t))&&(!f||a.family===f)&&(!q||[a.name,a.who,a.thrall,a.family,...a.traits].join(' ').toLowerCase().includes(q))).sort(S[$('sort').value]);
+ $('count').textContent=l.length===R.length?'':l.length+' of '+R.length;$('all-rows').innerHTML=l.map(a=>`<tr><td>${name(a,1)}<small>${e(a.family)}${only(a)?', '+only(a):''}</small></td><td>${chips(a.traits)}</td><td class="c">${e(a.clashes.join(', '))}</td><td>${e(a.thrall)}${a.was?`<small>was ${e(a.was)}</small>`:''}</td><td>${f1(a.per1000)}</td></tr>`).join('');label()}
+for(const i of['find','trait','family','sort'])$(i).addEventListener('input',list);
+const by=t=>R.filter(a=>a.traits.includes(t)).sort(byName),most=Math.max(...T.map(t=>by(t).length)),bar=(n,m)=>`<div class="b"><i style="width:${n/m*100}%"></i></div>`;
+$('pairs').innerHTML=D.pairs.map(p=>`<div class="pair">${p.map(t=>{const l=by(t);return`<div><h3><span>${e(t)}</span><span>${l.length}</span></h3>${bar(l.length,most)}<p>${l.map(nm).join(', ')}</p></div>`}).join('')}</div>`).join('');
+const dc=D.disp.map(d=>[d,R.filter(a=>a.thrall===d).sort(byName)]).sort((a,b)=>b[1].length-a[1].length);
+$('disps').innerHTML=dc.map(([d,l])=>`<div class="d"><div><h3><span>${e(d)}</span><span>${l.length||''}</span></h3><p>${e(D.dwho[d])}</p></div><p>${l.length?l.map(nm).join(', '):'Only when the player picks it.'}</p></div>`).join('');
+const bars=(i,l,d=0)=>{const m=Math.max(...l.map(x=>x[1]));$(i).innerHTML=l.map(x=>`<div class="r"><span>${e(x[0])}</span>${bar(x[1],m)}<span>${d?f1(x[1]):x[1]}</span></div>`).join('')};
+const g=k=>R.filter(a=>a.traits.length===k),w=k=>k+(k>1?' traits':' trait'),K=[1,2,3,4];
+bars('n-count',K.map(k=>[w(k),g(k).length]));bars('n-odds',K.map(k=>[w(k),g(k).reduce((s,a)=>s+a.per1000,0)/g(k).length]),1);
+bars('n-rare',[...R].sort(S.rare).slice(0,10).map(a=>[a.name,a.per1000]),1);bars('n-often',[...R].sort(S.often).slice(0,10).map(a=>[a.name,a.per1000]),1);
+bars('n-family',[...new Set(R.map(a=>a.family))].map(f=>[f,R.filter(a=>a.family===f).length]).sort((a,b)=>b[1]-a[1]));
+bars('n-disp',dc.filter(x=>x[1].length).map(x=>[x[0],x[1].length]));bars('n-trait',T.map(t=>[t,by(t).length]).sort((a,b)=>b[1]-a[1]));
+bars('n-gender',[['Men and women',R.filter(a=>a.gender==='any').length],['Women only',R.filter(a=>a.gender==='woman').length],['Men only',R.filter(a=>a.gender==='man').length]]);
+function show(){const h=location.hash.slice(1),P=['new','all','traits','thralls','numbers'],v=P.includes(h)?h:'new';for(const p of P)$('p-'+p).hidden=p!==v;document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))}
+addEventListener('hashchange',()=>{show();scrollTo(0,0)});list();show()}</script></body></html>
