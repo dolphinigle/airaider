@@ -26,6 +26,9 @@ Every sheet gets one look, so the question must be complete before the bulk read
 - **Three people through the new question:** 9 calls, all answered; a work spot with sparks for the smith, a throw spot for both throwers. Not judged for place yet.
 - **The pose texts, read (29 December 2026):** [the report](pose-read-report.md): eight additions, nine wordings that go wrong, four things to drop. The additions are proposed to the designer; the wordings and drops are Claude's to apply.
 
+- **Twelve people through the question with the additions** (`ex.py`, 36 calls, all answered): a sword's end on the floor, a jug's mouth, shut eyes, stone chips where an axe butt hits, suds under a brush, all marked. Weak: the foot of the thing worked at was not the same spot in both pictures on 1 of 7 (the melon, then the block), and it slid by 2% of the height or less on 5 of 7 already. The three before are in `raw/v2` (first wording).
+- Shown to the designer as moving pictures: the first tab of [One pass over all art](https://claude.ai/artifact/Yc45oLY33J6fromo2o8tMC) (source `docs/design/effect-points-page/`).
+
 ## Next
 
 The designer picks from the additions; then the question is finished and the 30 of `pilot.json` are read once.

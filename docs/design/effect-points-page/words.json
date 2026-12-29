@@ -23,12 +23,12 @@
 ],
 [
 "Body points",
-"Hits land on the chest, a bubble points at the mouth, stars circle the head when stunned, spells leave the hand, breath shows in the cold.",
+"Hits land on the chest, a bubble points at the mouth, stars circle the head when stunned, spells leave the hand, breath shows in the cold. A point that is covered is noted as hidden, and nothing is put there.",
 "Haiku"
 ],
 [
 "Points for breathing",
-"Shoulders, belt, feet and the top of the head let one picture breathe softly without its feet moving.",
+"Shoulders, waist, feet and the top of the head let one picture breathe softly without its feet moving.",
 "Haiku"
 ],
 [
@@ -48,7 +48,7 @@
 ],
 [
 "Where a shot or spell leaves",
-"Arrows, bullets, flasks and spells start at the right place.",
+"Arrows, bullets, thrown knives, spells and breath start at the right place: the bow, the open hand, the staff or the mouth.",
 "Haiku"
 ],
 [
@@ -74,31 +74,62 @@
 [
 "Where the work happens, and what flies off it",
 "Sparks from the anvil, chips from the tree, splashes from the tub, flour from the dough. Today the game would guess this from the tool's tip, which is wrong for work done by hand.",
-"Haiku",
-"+"
+"Haiku"
 ],
 [
 "In front of or behind the body",
 "Whether each hand and the thing it holds is in front or behind, so that a glow or a trail is drawn on the right side of the person.",
-"Haiku",
-"+"
+"Haiku"
 ],
 [
 "The weapon changing hands",
 "On some sheets the weapon seems to be in the other hand when the blow lands. A yes or no keeps the trail from going wrong.",
-"Haiku",
-"+"
+"Haiku"
 ],
 [
 "Others in the picture",
 "A dog beside its handler, or a patient: gets its own shadow, does not breathe along with the person, and no effect starts on it by mistake.",
-"Haiku",
-"+"
+"Haiku"
 ],
 [
 "The eyes",
 "For a glow in the eyes of a frenzied boss, a ghost or somebody under a spell.",
+"Haiku"
+],
+[
+"Bottles, jugs, lanterns, horns",
+"Where they pour, shine or sound. Trays, books and baskets get a kind of their own too.",
 "Haiku",
+"+"
+],
+[
+"Shut eyes",
+"Tears at the right spot; a shut eye never glows.",
+"Haiku",
+"+"
+],
+[
+"What is smashed when angry",
+"Chips and dust from that spot.",
+"Haiku",
+"+"
+],
+[
+"A sword or staff on the floor",
+"Its tip stays on the floor while the person breathes.",
+"Haiku",
+"+"
+],
+[
+"The thing they work at",
+"An anvil or a pot stays put between the two work pictures.",
+"Haiku",
+"+"
+],
+[
+"Things in the air",
+"They drift by themselves instead of stretching with the body.",
+"Code",
 "+"
 ]
 ],
@@ -206,8 +237,7 @@
 ],
 [
 "Work (new)",
-"Wood chips, stone chips, clods of earth, splashes, flour, feathers. Sparks, steam and dust are there already.",
-"+"
+"Wood chips, stone chips, clods of earth, splashes, flour, feathers. Sparks, steam and dust are there already."
 ],
 [
 "Weather (10), laid over the whole scene",
