@@ -1144,7 +1144,7 @@ The designer (2026-12-26), verbatim: "we are going to remoev (pls note this) tho
 
 ## FT-135 — v6: draw the 72 envoys, and the nine faction homes
 
-**Status:** the homes and all 72 envoy pictures are accepted (point 3668); **the sprites are drawn too** (assets `v6/envoys/sprites`, `sprites.json`, `flags`; points 3682, 3690), waiting for the designer's look at the full set: the full merc sheet, all 14 frames ([unit-art.md](design/unit-art.md)), in case we need them later; for now the game uses only **work A and work B: the envoy giving us the job**, speaking to the squad (drawn facing right like every sheet, mirrored in the game), the way his faction brings its message, as in `screens/midquest-13-envoy-speaks.jpg` (point 3668). Four men and four women a faction, different bodies, one personality (D-1103 points 3484, 3493, 3500, [E-0725](../experiments/E-0725-faction-envoys-and-leaders-for-v6-who-they-are-then-their-pi/README.md)) · **Reported:** 2026-12-26 (D-1103 point 2602)
+**Status:** done: the homes, all 72 envoy pictures (point 3668), their sprites, the full merc sheet of 14 pictures, and the nine flags (point 3700), in assets `v6/envoys`; the look and the rules: [concept-art.md](design/concept-art.md), the envoys. What they say at the quest's start: FT-174 · **Reported:** 2026-12-26 (D-1103 point 2602)
 
 The designer (2026-12-26), verbatim: "envoy is basically just the envoy splash and sprites, correct? in that case, we want two for each faction, one male one female". Each faction's envoy (title, race, look and voice in `v5/src/engine/data/factions.ts`: a shieldbearer, a knight of the court, a court scribe, a trade captain, a warrior, a fence, an emissary, an appraiser, a slave trader) as a man and as a woman, a splash and sprites by [unit-art.md](design/unit-art.md). The scene: `quest/snow-wastes/snow-wastes-1-faction-envoy.jpg`. The nine homes (one line each: `v5/src/engine/data/worldmap.json` landmarks) are places for the world map and the quests that events open, drawn as any place.
 
@@ -1487,7 +1487,7 @@ The designer, verbatim: "also add todo: for every apri of archetype we want a na
 
 ## FT-174 — v6: what a faction's envoy says at the quest's start
 
-**Status:** to do, v6 content (v6-todo.md B24) · **Reported:** 2026-12-29 (D-1103 point 3696)
+**Status:** next, a pilot first (point 3700); v6 content (v6-todo.md B24) · **Reported:** 2026-12-29 (D-1103 point 3696)
 
 The designer, verbatim: "add todo after this: the envoy dialogue at quest start should be different than quest text. its the envoy DIRECTLY speaking, so shorter".
 
