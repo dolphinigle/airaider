@@ -2,10 +2,10 @@
 id: E-0754
 title: Where every voice clip of v6 plays, and whether Haiku must choose the clip for the written lines
 date: 2026-12-30
-status: running
+status: done
 type: lab
 question: Where in v6 does each of the 25 kinds of voice clip play, and must an AI choose the clip for every written line?
-verdict:
+verdict: "every one of 347,424 written lines has its expression, read by Haiku: 18 of 1,200 plainly wrong; where each clip plays stands in places.py"
 decisions: [D-1103]
 commit:
 ---
@@ -47,4 +47,4 @@ Haiku should read every written line once. The places wait for the designer.
 
 ## Next
 
-**The run (points 3879 to 3881), `expr.py`:** 341,964 lines (the everyday remark is out; the three dispositions whose lines are written again wait for B37), up to 100 lines of one personality a call, told who they are and how they talk. First two personalities, 3,760 lines: 7 of 600 plainly wrong (1.2%), $0.10, 74 s at twelve at once. `run` goes on after a stop; `judge N`, `final` (-> `final/<archetype>.json`, in the order of E-0684 `final/`). The envoys' greetings are not read: their ten clips go by favour (point 3881, FT-178). Then the 18 voices, the captives' line.
+**The run (points 3879 to 3881), `expr.py`:** 341,964 lines (the everyday remark is out; the three dispositions whose lines are written again wait for B37), up to 100 lines of one personality a call, told who they are and how they talk. First two personalities, 3,760 lines: 7 of 600 plainly wrong (1.2%), $0.10, 74 s at twelve at once. **Done, 2026-12-30:** all 347,424 lines (the two gagged thralls too) in 66 minutes at sixteen at once, about $8.70 by the CLI's prices, on the subscription; none without an answer. Opus over 1,200 at random: 18 plainly wrong (1.5%). Commonest: Asking 20%, Telling 14%, Worried 10%; the rarest, Thankful, 1%. `run` goes on after a stop; `judge N`, `final` (-> `final/<archetype>.json`, in the order of E-0684 `final/`). The envoys' greetings are not read: their ten clips go by favour (point 3881, FT-178). Then the 18 voices, the captives' line.

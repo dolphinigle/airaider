@@ -149,7 +149,7 @@ Making a person throws dice under their own purpose and number, so it is the sam
 | Archetypes (165) | who, gender, races, traits, clashes, disposition | `docs/design/archetypes-data.json` |
 | Dispositions (34) | who, only when picked | the same file |
 | Pair names | two archetypes in order, name for man or woman | `experiments/E-0743…/names.json` (26,952) |
-| Archetype lines | moment, skill or style, gender, lines | `experiments/E-0684…/final/` |
+| Archetype lines, each with its expression (3879) | moment, skill or style, gender, lines; the expressions in the same order | `experiments/E-0684…/final/`; `experiments/E-0754…/final/` |
 | Looks (6,212) | race, gender, group, pictures, background, body type, height | cast tables E-0564; backgrounds `experiments/E-0710…/backgrounds/map.json` |
 | Voices (383) | clips by kind of noise | `docs/design/voices.md`, E-0751 |
 | Names | by people, given and family; five made races by parts | `v5/src/engine/data/names/` |

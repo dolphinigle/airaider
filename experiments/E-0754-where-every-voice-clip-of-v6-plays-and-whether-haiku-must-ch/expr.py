@@ -45,7 +45,7 @@ def jobs():
     J = []; only = opt('--voices')
     for f in sorted(FIN.glob('*.json')):
         v, I = items(f)
-        if not I or 'gagged' in v.lower() or (only and v not in only.split(';')): continue
+        if not I or (only and v not in only.split(';')): continue
         p = R / f.name.replace('.json', '.jsonl'); H_ = have(p); T = [(f'{a}/{m}', s, i, t, m.split(' | ')[0].replace('/', ': ', 1).replace('Torv', 'a friend')) for a, m, s, i, t in I if (f'{a}/{m}', s, i) not in H_]
         who = f"The speaker: {v.replace('thrall: ', 'a thrall, ')}. " + DOC.get(re.sub(r'[^a-z]', '', v.replace('thrall: ', '').lower()), ''); T.sort(key=lambda x: (x[1], x[0], x[2]))
         J += [(p, who, T[n:n + 100]) for n in range(0, len(T), 100)]
