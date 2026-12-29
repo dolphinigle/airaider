@@ -6,7 +6,7 @@ status: running
 type: lab
 question: Which traits should lead to each of the 13 new personalities, what is each as a thrall, and how often does each of the 165 then come up?
 verdict:
-decisions: []
+decisions: [D-1103]
 commit:
 ---
 
@@ -28,21 +28,15 @@ v6-todo B30. The designer, 2026-12-29, verbatim: "ok propose the new personaliti
 
 - **Third round (point 3813).** The second list matched how people talk to how a disposition talks, so every jolly one became a Cheerful survivor; the designer: "a lot doesnt make sense". Now each is asked: this person is locked up, what do they become? Two Opus readers sorted all 165 from the "Who" texts alone, without seeing the list; they agreed on 139. Where they differed, or the designer had spoken (boisterous bruiser Defiant, against both readers), Claude chose. Snitch, and Captured noble as the one who acts like the master, came after the readers and are placed by Claude.
 - 72 older archetypes get another disposition than in v5. `remap.txt` has a reason for all 165.
-- A merc's first archetype can match two traits: mercs with two traits 56% before, 78% now; with three 90% and 97%. The rest are mixes no archetype has (Chaste and Deceitful). All 4,096 hands of six still fill.
+- A merc's first archetype can match two traits: mercs with two traits 56% before, 71% now; with three 90% and 97%. The rest are mixes no archetype has (Chaste and Deceitful). All 4,096 hands of six still fill.
+- **The traits a fourth time (point 3818):** only what you would say first about the person. 15 to 25 archetypes a trait, before 12 to 38.
 - *Claude's:* an archetype never goes to a merc with the opposite of one of its traits.
 - The traits were checked against the texts by a fresh Opus reader in the second round.
 
 ## Next
 
-**In folder 5 since 2026-12-29. Nothing is accepted yet; waits for the designer:**
-
-1. Does the new list make sense? (page, "As thralls") Is "Still in charge" the right name?
-2. A merc whose two traits fit no archetype: is one matching trait enough (as the page says), or does the game roll the traits again until a pair fits? *Claude's advice:* roll again.
+**The thrall side is ACCEPTED (D-1103 point 3817). The traits, done again, wait for the designer (point 3818).** The data for the game: `docs/design/archetypes-data.json`; the table: the end of `docs/design/archetypes.md`; both are made by `build.py`. What is left is v6-todo B37: lines, voices and looks of the new and changed dispositions.
 
 **To change something:** edit `remap.txt`, `NEW` or `dispositions.json`, then `python3 build.py && python3 page.py` (about 15 seconds; it stops on a wrong name or a clash with its own trait, and prints "short hands", which must be 0). Update the page with publish_files, slug `e8dede77-602b-4b91-9833-a6dee1393d08`, the file by its real path `/mnt/work/airaider/airaider-data/experiments/E-0746-which-traits-lead-to-the-13-new-personalities-and-the-dispos/raw/page/index.html`; live version from get_artifact.
-
-**When accepted:** a point in D-1103; the game's data for v6 (165 rows in the form of v5's `archetypes.json`, plus `races` for the ancient one and the three dispositions; v5 itself stays as it is); the line "For v6 they also need" in `archetypes.md`; the dispositions in `unit-art.md` (34, Willing out); v6-todo B30 out; a lesson in `findings.md`.
-
-**After it:** the lines of Protector and Snitch (E-0684, both genders), and those of Enduring and Still in charge written again; their voices (folder 3) and faces.
 
 **Not part of it:** the voices (B18, E-0745, E-0747) stay with folder 3. The 36 voice sets are already written for these names, so a renamed personality needs a word to folder 3.

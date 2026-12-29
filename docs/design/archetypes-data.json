@@ -1,0 +1,3076 @@
+{
+ "_note": "v6: made by E-0746 build.py; the texts are archetypes.md. A merc rolls its traits; its first archetype matches two of them when one does, else one; never one with a clash or the opposite of an own trait. The first archetype gives the disposition as a thrall.",
+ "pairs": [
+  [
+   "Brave",
+   "Craven"
+  ],
+  [
+   "Calm",
+   "Wrathful"
+  ],
+  [
+   "Humble",
+   "Proud"
+  ],
+  [
+   "Patient",
+   "Reckless"
+  ],
+  [
+   "Gregarious",
+   "Quiet"
+  ],
+  [
+   "Kind",
+   "Cruel"
+  ],
+  [
+   "Stubborn",
+   "Fickle"
+  ],
+  [
+   "Zealous",
+   "Cynical"
+  ],
+  [
+   "Chaste",
+   "Lustful"
+  ],
+  [
+   "Honest",
+   "Deceitful"
+  ],
+  [
+   "Temperate",
+   "Greedy"
+  ],
+  [
+   "Diligent",
+   "Lazy"
+  ]
+ ],
+ "archetypes": [
+  {
+   "name": "aesthete",
+   "who": "Believes the only real crime is ugliness. Would forgive a murder if the room had been lit well.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Proud",
+    "Zealous"
+   ],
+   "clashes": [
+    "Humble"
+   ],
+   "disposition": "Dramatic",
+   "why": "If they must suffer in an ugly cell, it will be beautiful"
+  },
+  {
+   "name": "affably evil",
+   "who": "Holds the door for you, remembers your birthday, and has buried people for less than bad service. Sees no contradiction.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Calm",
+    "Gregarious",
+    "Cruel"
+   ],
+   "clashes": [
+    "Kind",
+    "Wrathful"
+   ],
+   "disposition": "Menacing",
+   "why": "Perfectly polite to guards they mean to bury later"
+  },
+  {
+   "name": "airhead",
+   "who": "Floats through life and somehow lands softly. Forgets where they are going and enjoys the way there.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Fickle",
+    "Lazy"
+   ],
+   "clashes": [
+    "Deceitful"
+   ],
+   "disposition": "Unruffled",
+   "why": "Keeps forgetting that this is a prison"
+  },
+  {
+   "name": "aloof prince",
+   "who": "Everyone looks at him, and he looks at no one. Was taught to be correct with all people and close to none, and has been lonely so long that it feels like good posture.",
+   "gender": "man",
+   "races": [],
+   "traits": [
+    "Quiet",
+    "Proud",
+    "Chaste"
+   ],
+   "clashes": [
+    "Humble",
+    "Gregarious"
+   ],
+   "disposition": "Cold",
+   "why": "Was close to nobody before, and now even less"
+  },
+  {
+   "name": "ambitious",
+   "who": "Was nobody once, and has sworn never to be that again. Counts every handshake as a step.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Deceitful",
+    "Greedy",
+    "Diligent"
+   ],
+   "clashes": [
+    "Lazy",
+    "Humble"
+   ],
+   "disposition": "Schemer",
+   "why": "Swore never to be nobody again, so plans the climb out"
+  },
+  {
+   "name": "ancient one",
+   "who": "Has lived for centuries, and loses track of them. Grows fond of people who are gone so soon, and never quite gets used to it.",
+   "gender": "any",
+   "races": [
+    "elf",
+    "dragonkin"
+   ],
+   "traits": [
+    "Calm",
+    "Patient",
+    "Lazy"
+   ],
+   "clashes": [
+    "Wrathful",
+    "Reckless"
+   ],
+   "disposition": "Unruffled",
+   "why": "A few years in a cell is an afternoon to them"
+  },
+  {
+   "name": "bad boy",
+   "who": "Has charm, a grin and no respect for any rule. Everybody was warned about him, and they come anyway.",
+   "gender": "man",
+   "races": [],
+   "traits": [
+    "Reckless",
+    "Lustful"
+   ],
+   "clashes": [
+    "Humble",
+    "Craven"
+   ],
+   "disposition": "Defiant",
+   "why": "Never respected a rule, and will not start with these"
+  },
+  {
+   "name": "bard",
+   "who": "Turns everything into a song while it is still happening. Truth is welcome in it, as long as it rhymes.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Gregarious",
+    "Deceitful"
+   ],
+   "clashes": [
+    "Quiet"
+   ],
+   "disposition": "Cheerful survivor",
+   "why": "Sings about everything while it happens, and prison is happening"
+  },
+  {
+   "name": "beast friend",
+   "who": "Never met an animal they didn't like, or one that didn't come along home. Understands horses at once, and people after a while.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Kind",
+    "Quiet",
+    "Patient"
+   ],
+   "clashes": [
+    "Cruel"
+   ],
+   "disposition": "Longing",
+   "why": "Misses the horses and the open fields more than any person"
+  },
+  {
+   "name": "berserker",
+   "who": "Something red gets out when the fighting starts, and they never remember enough of it. Keeps their hands folded at supper.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Brave",
+    "Wrathful",
+    "Reckless"
+   ],
+   "clashes": [
+    "Calm",
+    "Craven"
+   ],
+   "disposition": "Violent",
+   "why": "The red thing gets out, and walls do not calm it"
+  },
+  {
+   "name": "big brother",
+   "who": "Thinks looking after the others is simply what the older one does. Teaches by joking, and by a punch on the shoulder.",
+   "gender": "man",
+   "races": [],
+   "traits": [
+    "Brave",
+    "Gregarious",
+    "Kind"
+   ],
+   "clashes": [
+    "Craven",
+    "Deceitful",
+    "Cruel"
+   ],
+   "disposition": "Protector",
+   "why": "The older one looks after the others, in the cells too"
+  },
+  {
+   "name": "bimbo",
+   "who": "Gorgeous, sexy and dressed to be looked at, with nothing at all going on upstairs. Lives for pretty things, compliments and fun, wants everybody to have some too, and is far too sweet for anyone to mind.",
+   "gender": "woman",
+   "races": [],
+   "traits": [
+    "Gregarious",
+    "Lustful",
+    "Kind"
+   ],
+   "clashes": [
+    "Cruel",
+    "Cynical",
+    "Chaste"
+   ],
+   "disposition": "Docile",
+   "why": "Too sweet to fight, and one compliment makes the day"
+  },
+  {
+   "name": "blind loyalist",
+   "who": "Finds it restful that somebody else decides. If you ordered it, it was right.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Zealous",
+    "Diligent",
+    "Humble"
+   ],
+   "clashes": [
+    "Cynical",
+    "Fickle"
+   ],
+   "disposition": "Blind loyalty",
+   "why": "Finds it restful that somebody else decides, so you are right"
+  },
+  {
+   "name": "blood knight",
+   "who": "Is only truly happy with somebody trying to kill them. Bears no grudge against the people who try.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Brave",
+    "Reckless",
+    "Cruel"
+   ],
+   "clashes": [
+    "Craven"
+   ],
+   "disposition": "Violent",
+   "why": "Needs a fight to be happy, so starts them"
+  },
+  {
+   "name": "blunt",
+   "who": "Thinks lies are a waste of everybody's time, polite ones above all. Means no harm, and is honestly puzzled by tears.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Honest",
+    "Stubborn"
+   ],
+   "clashes": [
+    "Deceitful"
+   ],
+   "disposition": "Defiant",
+   "why": "Tells you to your face that this is wrong"
+  },
+  {
+   "name": "boisterous bruiser",
+   "who": "Likes a fight the way others like a dance, and the drink with the losers even more. Has never disliked anybody they have hit.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Brave",
+    "Gregarious",
+    "Reckless"
+   ],
+   "clashes": [
+    "Quiet",
+    "Craven"
+   ],
+   "disposition": "Defiant",
+   "why": "Loves a good fight, and you just gave them one every day"
+  },
+  {
+   "name": "born leader",
+   "who": "Has never asked to be in charge, and has never been in a room where they were not. Carries everyone's worries under their own coat.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Brave",
+    "Gregarious",
+    "Honest"
+   ],
+   "clashes": [
+    "Craven",
+    "Lazy"
+   ],
+   "disposition": "Protector",
+   "why": "Carries the worries of everyone in the cells"
+  },
+  {
+   "name": "braggart",
+   "who": "Tells the story so well that they were nearly there. Is somewhere behind the wagon when it happens again.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Craven",
+    "Proud",
+    "Deceitful"
+   ],
+   "clashes": [
+    "Humble",
+    "Quiet"
+   ],
+   "disposition": "Dramatic",
+   "why": "Their capture grows grander every time they tell it"
+  },
+  {
+   "name": "brainwashed",
+   "who": "Somebody took their will apart long ago and left a smile in its place. Now and then something of their own looks out, and they do not know what to do with it.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Calm",
+    "Zealous",
+    "Diligent"
+   ],
+   "clashes": [
+    "Cynical",
+    "Wrathful"
+   ],
+   "disposition": "Brainwashed",
+   "why": "The will was gone and the smile fixed before the capture"
+  },
+  {
+   "name": "bully",
+   "who": "Was the small one, once. Has made sure that nobody will ever think so again.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Wrathful",
+    "Cruel",
+    "Craven"
+   ],
+   "clashes": [
+    "Kind",
+    "Humble"
+   ],
+   "disposition": "Violent",
+   "why": "Made small again, and hits so nobody dares think it"
+  },
+  {
+   "name": "by-the-book",
+   "who": "Once saw what happens when people skip a step. Keeps to the rules so firmly that nobody knows what they would like themselves.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Diligent",
+    "Humble",
+    "Temperate"
+   ],
+   "clashes": [
+    "Fickle",
+    "Reckless",
+    "Deceitful"
+   ],
+   "disposition": "Docile",
+   "why": "Follows the rules given, and these are the rules now"
+  },
+  {
+   "name": "casanova",
+   "who": "Means every word for as long as it takes to say it. Has a letter from every town and an answer to none.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Fickle",
+    "Lustful",
+    "Deceitful"
+   ],
+   "clashes": [
+    "Chaste",
+    "Quiet"
+   ],
+   "disposition": "Charmer",
+   "why": "One more town, one more heart, and this one has keys"
+  },
+  {
+   "name": "chatterbox",
+   "who": "Cannot leave a silence alone. Means to say one thing, and has said nine before remembering what it was.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Gregarious",
+    "Fickle",
+    "Honest"
+   ],
+   "clashes": [
+    "Quiet"
+   ],
+   "disposition": "Cheerful survivor",
+   "why": "Fills the silent cell with talk"
+  },
+  {
+   "name": "chuunibyou",
+   "who": "Is quite sure that a dark power sleeps in their left arm. It has not woken yet, but the bandage looks good.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Proud",
+    "Zealous"
+   ],
+   "clashes": [
+    "Cynical",
+    "Humble"
+   ],
+   "disposition": "Dramatic",
+   "why": "The dark power is sealed in a dungeon, exactly as foretold"
+  },
+  {
+   "name": "chuunibyou hero",
+   "who": "Is the chosen one, and is only waiting for somebody to notice. Would truly throw themselves in front of a dragon.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Brave",
+    "Zealous",
+    "Proud"
+   ],
+   "clashes": [
+    "Cynical",
+    "Craven"
+   ],
+   "disposition": "Dramatic",
+   "why": "Every chosen one is imprisoned before the great battle"
+  },
+  {
+   "name": "chuunibyou villain",
+   "who": "Has sworn to rule the world in darkness, right after feeding the cat. Would be horrified if anybody really got hurt.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Proud",
+    "Zealous",
+    "Deceitful"
+   ],
+   "clashes": [
+    "Cynical",
+    "Humble"
+   ],
+   "disposition": "Dramatic",
+   "why": "The dark lord in chains is their best role yet"
+  },
+  {
+   "name": "cloudcuckoolander",
+   "who": "Lives next door to the world the rest of us use. About once a week says something that solves everything.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Fickle",
+    "Calm"
+   ],
+   "clashes": [
+    "Cynical"
+   ],
+   "disposition": "Unruffled",
+   "why": "Lives next door to the world, so the cell hardly reaches them"
+  },
+  {
+   "name": "consummate professional",
+   "who": "Takes pride in one thing: it was done right, and nobody had to ask twice. What they do after work is nobody's concern.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Temperate",
+    "Diligent",
+    "Quiet"
+   ],
+   "clashes": [
+    "Reckless",
+    "Lazy"
+   ],
+   "disposition": "Earnest worker",
+   "why": "Doing it right without being asked is their one pride"
+  },
+  {
+   "name": "control freak",
+   "who": "Once let somebody else handle it, and has not slept well since. Is kind, as long as everything stays in its place.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Wrathful",
+    "Stubborn",
+    "Diligent"
+   ],
+   "clashes": [
+    "Lazy",
+    "Humble"
+   ],
+   "disposition": "Still in charge",
+   "why": "Cannot let others handle it, so tells the guards how to guard"
+  },
+  {
+   "name": "cool guy/girl",
+   "who": "Makes everything look easy, and shrugs when people stare. Never tries to be cool, which is why it works.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Brave",
+    "Calm",
+    "Humble"
+   ],
+   "clashes": [
+    "Craven",
+    "Wrathful"
+   ],
+   "disposition": "Unruffled",
+   "why": "Shrugs at chains as at everything else"
+  },
+  {
+   "name": "country soul",
+   "who": "Grew up between cows and barley, and took the good sense of it along. Writes home every week, and means to go back when the work is done.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Humble",
+    "Patient",
+    "Temperate"
+   ],
+   "clashes": [
+    "Proud",
+    "Cruel"
+   ],
+   "disposition": "Longing",
+   "why": "Writes home every week, and always meant to go back"
+  },
+  {
+   "name": "coward",
+   "who": "Knows exactly what a sword can do, and wants no part of it. Has stayed alive this long by always knowing where the door is.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Craven",
+    "Lazy"
+   ],
+   "clashes": [
+    "Brave"
+   ],
+   "disposition": "Snitch",
+   "why": "Tells on anybody, as long as nobody hurts them"
+  },
+  {
+   "name": "crusader",
+   "who": "Carries the faith into battle, because somebody must. Prays best with a sword in hand, and sleeps well the night before.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Brave",
+    "Zealous",
+    "Chaste"
+   ],
+   "clashes": [
+    "Craven",
+    "Cynical"
+   ],
+   "disposition": "Defiant",
+   "why": "The holy fight is not over because they were taken"
+  },
+  {
+   "name": "crybaby",
+   "who": "Has tears for everything: goodbyes, puppies, a really good soup. Cries through the whole fight, and is still standing at the end of it.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Craven",
+    "Honest"
+   ],
+   "clashes": [
+    "Calm",
+    "Cruel"
+   ],
+   "disposition": "Dramatic",
+   "why": "Cries aloud at everything, so certainly at this"
+  },
+  {
+   "name": "curmudgeon",
+   "who": "Remembers when things were done properly, and will tell you about it. There is good advice in there, if you wait for the end.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Wrathful",
+    "Stubborn",
+    "Cynical"
+   ],
+   "clashes": [
+    "Fickle"
+   ],
+   "disposition": "Defiant",
+   "why": "Tells the guards every day how badly this prison is run"
+  },
+  {
+   "name": "cynic",
+   "who": "Believed in something once and will not tell you what it was. Has expected the worst ever since, and been right enough to keep going.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Cynical",
+    "Honest"
+   ],
+   "clashes": [
+    "Zealous"
+   ],
+   "disposition": "Resigned",
+   "why": "Always expected the worst, and here it is"
+  },
+  {
+   "name": "daddy",
+   "who": "Older, broad and calm, the one everybody feels safe behind. Raised children once, or wishes he had, and now has a company of them. Is strict about rest and food, proud of every one of you, and has not noticed that people look at him.",
+   "gender": "man",
+   "races": [],
+   "traits": [
+    "Patient",
+    "Kind",
+    "Temperate"
+   ],
+   "clashes": [
+    "Fickle",
+    "Craven"
+   ],
+   "disposition": "Protector",
+   "why": "Has the whole cell to feed, scold and keep safe"
+  },
+  {
+   "name": "dandere",
+   "who": "Has plenty to say, and nobody they dare say it to yet. Once they trust you, you will hear all of it.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Craven",
+    "Humble",
+    "Quiet"
+   ],
+   "clashes": [
+    "Gregarious",
+    "Proud"
+   ],
+   "disposition": "Shy",
+   "why": "Has much to say, and only strangers around to hear it"
+  },
+  {
+   "name": "deadpan snarker",
+   "who": "Noticed long ago that shouting never helped, and remarks at least pass the time. Is having more fun than their face lets on.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Calm",
+    "Cynical"
+   ],
+   "clashes": [
+    "Zealous"
+   ],
+   "disposition": "Unruffled",
+   "why": "Shouting never helped, so makes a dry remark and carries on"
+  },
+  {
+   "name": "death seeker",
+   "who": "Stopped being afraid some time ago, along with most other things. Would be surprised, and a little annoyed, to find something worth staying for.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Reckless",
+    "Cynical",
+    "Brave"
+   ],
+   "clashes": [
+    "Craven"
+   ],
+   "disposition": "Resigned",
+   "why": "Stopped hoping and fearing long before the cell"
+  },
+  {
+   "name": "delinquent",
+   "who": "Was told they were no good so often that they made it a job. Would fight ten people for their gang, and this is the gang. Feeds stray cats when nobody is looking.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Wrathful",
+    "Kind",
+    "Reckless"
+   ],
+   "clashes": [
+    "Calm",
+    "Craven"
+   ],
+   "disposition": "Defiant",
+   "why": "Was always told they were no good, and never bowed to anyone yet"
+  },
+  {
+   "name": "deredere",
+   "who": "Likes people, all of them, right away, and sees no reason to hide it. A bad mood never lasts past breakfast.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Kind",
+    "Gregarious",
+    "Honest"
+   ],
+   "clashes": [
+    "Cruel",
+    "Cynical",
+    "Quiet"
+   ],
+   "disposition": "Cheerful survivor",
+   "why": "Likes everyone here already, and is happy again by breakfast"
+  },
+  {
+   "name": "disciplinarian",
+   "who": "Believes that order kept them alive and will keep you alive too. Never asks for anything they do not do first.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Stubborn",
+    "Chaste",
+    "Temperate",
+    "Diligent"
+   ],
+   "clashes": [
+    "Lazy",
+    "Fickle"
+   ],
+   "disposition": "Enduring",
+   "why": "Order kept them alive before, and will do it again"
+  },
+  {
+   "name": "doormat",
+   "who": "Is afraid that people will leave if they ever say no. Has three people's chores to do tonight.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Craven",
+    "Humble",
+    "Kind"
+   ],
+   "clashes": [
+    "Proud",
+    "Stubborn",
+    "Cruel"
+   ],
+   "disposition": "Docile",
+   "why": "Never dared say no when free, and dares less now"
+  },
+  {
+   "name": "drunkard",
+   "who": "Is good company until the bottle is empty, and better company until the next one. Never drinks alone if you are anywhere near.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Greedy",
+    "Gregarious",
+    "Lazy"
+   ],
+   "clashes": [
+    "Temperate"
+   ],
+   "disposition": "Longing",
+   "why": "The tavern and the friends are on the other side of the wall"
+  },
+  {
+   "name": "dumb muscle",
+   "who": "Has met few problems that did not give way when pushed. Is a little proud of that, and happy to push for you.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Brave",
+    "Honest"
+   ],
+   "clashes": [
+    "Deceitful",
+    "Patient"
+   ],
+   "disposition": "Docile",
+   "why": "Happy to push whatever you point at"
+  },
+  {
+   "name": "earnest rookie",
+   "who": "Knows they are the greenest one here, and means to change that by trying harder than anyone. Gets up every time they are knocked down.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Humble",
+    "Diligent",
+    "Brave"
+   ],
+   "clashes": [
+    "Lazy",
+    "Cynical"
+   ],
+   "disposition": "Earnest worker",
+   "why": "Being knocked down only makes them try harder"
+  },
+  {
+   "name": "empty one",
+   "who": "Feels nothing at all, and has known it since childhood. Studies what others do with their faces and copies it, never quite right. Means no harm, which is hard to believe at night.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Calm",
+    "Quiet",
+    "Chaste"
+   ],
+   "clashes": [
+    "Wrathful",
+    "Kind",
+    "Zealous"
+   ],
+   "disposition": "Cold",
+   "why": "Felt nothing before, and feels nothing about this"
+  },
+  {
+   "name": "envious one",
+   "who": "Counts what the others got. Has plenty, and it goes sour the moment somebody else has the same.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Greedy",
+    "Deceitful",
+    "Cynical"
+   ],
+   "clashes": [
+    "Kind",
+    "Humble"
+   ],
+   "disposition": "Resentful",
+   "why": "Others are free, and that is the worst thing to count"
+  },
+  {
+   "name": "femme fatale",
+   "who": "Learned that men with swords will put them down for the right smile. Has not needed her own knife in years, and keeps it sharp.",
+   "gender": "woman",
+   "races": [],
+   "traits": [
+    "Deceitful",
+    "Lustful",
+    "Cruel"
+   ],
+   "clashes": [
+    "Chaste",
+    "Honest"
+   ],
+   "disposition": "Charmer",
+   "why": "One smile has always made armed men put down their swords"
+  },
+  {
+   "name": "flatterer",
+   "who": "Learned that big people like to hear they are big, and has eaten well ever since. Is terrified of the day someone asks for their own opinion.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Craven",
+    "Deceitful",
+    "Greedy"
+   ],
+   "clashes": [
+    "Proud",
+    "Honest"
+   ],
+   "disposition": "Snitch",
+   "why": "Has always eaten well by pleasing whoever is biggest"
+  },
+  {
+   "name": "foodie",
+   "who": "Remembers every good meal, and plans the next one during this one. Would walk three days for the right soup.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Greedy",
+    "Patient"
+   ],
+   "clashes": [
+    "Temperate"
+   ],
+   "disposition": "Longing",
+   "why": "Eats gruel, and dreams of a soup three days away"
+  },
+  {
+   "name": "free spirit",
+   "who": "Left home on the first warm day and never wrote down the way back. Stays with the company because nobody here has locked a door.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Reckless",
+    "Fickle"
+   ],
+   "clashes": [
+    "Stubborn"
+   ],
+   "disposition": "Longing",
+   "why": "Stayed only where no door was locked. This one is"
+  },
+  {
+   "name": "freeloader",
+   "who": "Has not paid for a meal in years, and has made friends at every one. Truly believes it all evens out.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Lazy",
+    "Gregarious",
+    "Greedy"
+   ],
+   "clashes": [
+    "Diligent"
+   ],
+   "disposition": "Content in slavery",
+   "why": "A free bed and free meals, just as before"
+  },
+  {
+   "name": "gambler",
+   "who": "Feels most alive while the coin is in the air. Has won three houses and slept in none of them.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Greedy",
+    "Reckless"
+   ],
+   "clashes": [
+    "Patient",
+    "Temperate"
+   ],
+   "disposition": "Unruffled",
+   "why": "Has lost everything before, and the coin will turn again"
+  },
+  {
+   "name": "genius",
+   "who": "Saw the answer a while ago and is waiting for the rest of us. Secretly hopes that one day somebody will keep up.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Proud",
+    "Honest"
+   ],
+   "clashes": [],
+   "disposition": "Schemer",
+   "why": "Already sees the way out, and waits for the moment"
+  },
+  {
+   "name": "genki",
+   "who": "Has more energy than one body can hold. Thinks a day without running somewhere is a day lost.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Reckless",
+    "Gregarious",
+    "Diligent"
+   ],
+   "clashes": [
+    "Quiet",
+    "Calm",
+    "Lazy"
+   ],
+   "disposition": "Cheerful survivor",
+   "why": "Too much life to sit and mope: runs laps in the yard"
+  },
+  {
+   "name": "gentle giant",
+   "who": "Has been too big for every chair and doorway, and is afraid of breaking what they touch. Would rather be thanked for carrying something than feared for hitting it.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Calm",
+    "Patient",
+    "Kind"
+   ],
+   "clashes": [
+    "Cruel",
+    "Wrathful"
+   ],
+   "disposition": "Docile",
+   "why": "Too afraid of hurting someone to fight, so carries things"
+  },
+  {
+   "name": "gentleman",
+   "who": "Believes good manners cost nothing and are owed to everyone, enemies too. Would rather lose than be rude.",
+   "gender": "man",
+   "races": [],
+   "traits": [
+    "Chaste",
+    "Temperate",
+    "Honest"
+   ],
+   "clashes": [
+    "Reckless"
+   ],
+   "disposition": "Oathbound",
+   "why": "Loses with grace, and keeps his word even to enemies"
+  },
+  {
+   "name": "glutton",
+   "who": "Went hungry once and has been making up for it ever since. Would share anything with you, except this.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Greedy",
+    "Lazy"
+   ],
+   "clashes": [
+    "Temperate",
+    "Chaste"
+   ],
+   "disposition": "Content in slavery",
+   "why": "Went hungry once, and here somebody brings food every day"
+  },
+  {
+   "name": "grump",
+   "who": "Complains about everything, so that nobody notices how much they do. Has never once let anyone down, and hates it being mentioned.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Wrathful",
+    "Honest",
+    "Diligent"
+   ],
+   "clashes": [
+    "Fickle",
+    "Deceitful"
+   ],
+   "disposition": "Earnest worker",
+   "why": "Grumbles all day, and has never once let the work slip"
+  },
+  {
+   "name": "gyaru",
+   "who": "Decided that life is for looking good and having fun, and was right about both. Judges nobody, and makes friends with the grumpiest person in the room.",
+   "gender": "woman",
+   "races": [],
+   "traits": [
+    "Gregarious",
+    "Fickle",
+    "Lustful"
+   ],
+   "clashes": [
+    "Quiet",
+    "Chaste"
+   ],
+   "disposition": "Cheerful survivor",
+   "why": "Decided that life is for fun, and befriends the grumpiest guard"
+  },
+  {
+   "name": "hajidere",
+   "who": "Is good company until somebody says something nice. Then every word they know leaves the room.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Humble",
+    "Chaste",
+    "Craven"
+   ],
+   "clashes": [
+    "Lustful",
+    "Proud"
+   ],
+   "disposition": "Shy",
+   "why": "A single kind word from the guard leaves them speechless"
+  },
+  {
+   "name": "haunted veteran",
+   "who": "The war ended years ago, for everybody else. Is steady as a wall until a door slams.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Brave",
+    "Quiet",
+    "Cynical"
+   ],
+   "clashes": [
+    "Fickle"
+   ],
+   "disposition": "Broken will",
+   "why": "Already worn out by one war, and here doors slam all day"
+  },
+  {
+   "name": "heartless sellsword",
+   "who": "Sells a sword arm by the day, and nothing else is for sale. Has seen what happens to people who fight for more than money.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Cruel",
+    "Cynical",
+    "Greedy"
+   ],
+   "clashes": [
+    "Zealous",
+    "Kind"
+   ],
+   "disposition": "Cold",
+   "why": "You get the sword arm, and nothing else is for sale"
+  },
+  {
+   "name": "hero worshipper",
+   "who": "Once saw somebody do something brave, and has tried to be that person ever since. In this company, that person is you.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Humble",
+    "Zealous"
+   ],
+   "clashes": [
+    "Cynical",
+    "Proud"
+   ],
+   "disposition": "Blind loyalty",
+   "why": "You are the hero they copy, so you must be right"
+  },
+  {
+   "name": "himbo",
+   "who": "Big, gorgeous and happy, with nothing at all going on upstairs and no worry about it. Loves to help, and has usually started before he hears what with. If you are his friend, you are his friend for good.",
+   "gender": "man",
+   "races": [],
+   "traits": [
+    "Kind",
+    "Honest",
+    "Reckless"
+   ],
+   "clashes": [
+    "Deceitful",
+    "Cruel",
+    "Cynical"
+   ],
+   "disposition": "Docile",
+   "why": "Loves to help, never worries, and does it for a \"thank you\""
+  },
+  {
+   "name": "himedere",
+   "who": "Is a princess, whatever anybody's papers say, and expects to be treated as one. Goes red and quiet when somebody is kind to her without being told to.",
+   "gender": "woman",
+   "races": [],
+   "traits": [
+    "Proud",
+    "Lazy",
+    "Fickle"
+   ],
+   "clashes": [
+    "Humble",
+    "Diligent"
+   ],
+   "disposition": "Still in charge",
+   "why": "Is a princess whatever anyone says, and the guards are her court"
+  },
+  {
+   "name": "hinedere",
+   "who": "Expected better of the world and will not let it forget. Looks down on everyone, and somehow is always there when needed.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Proud",
+    "Cynical"
+   ],
+   "clashes": [
+    "Humble",
+    "Zealous"
+   ],
+   "disposition": "Resentful",
+   "why": "Always expected better of people, and you proved them wrong"
+  },
+  {
+   "name": "honor-bound",
+   "who": "Gave their word on something, years ago, and has never been free since, or wanted to be. Would hang for a promise made to a goat.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Stubborn",
+    "Chaste",
+    "Honest"
+   ],
+   "clashes": [
+    "Deceitful",
+    "Fickle"
+   ],
+   "disposition": "Oathbound",
+   "why": "Would hang for a promise to a goat, so keeps this one"
+  },
+  {
+   "name": "hot-blooded",
+   "who": "Lives with the whole heart at the front. Would rather burn out for a good cause than sit safely beside it.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Brave",
+    "Wrathful",
+    "Zealous"
+   ],
+   "clashes": [
+    "Craven",
+    "Calm"
+   ],
+   "disposition": "Defiant",
+   "why": "Would sooner burn out than accept a cage"
+  },
+  {
+   "name": "hothead",
+   "who": "Has a very short fuse and one sore spot, and people keep finding it. Is over it a minute later, and wonders why everyone went quiet.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Wrathful",
+    "Proud",
+    "Reckless"
+   ],
+   "clashes": [
+    "Calm",
+    "Patient"
+   ],
+   "disposition": "Violent",
+   "why": "Short fuse, and being locked up presses the sore spot daily"
+  },
+  {
+   "name": "ice queen/king",
+   "who": "Let somebody close once, and decided against a second time. Is proud of the distance, and measures it daily.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Proud",
+    "Cruel",
+    "Chaste"
+   ],
+   "clashes": [
+    "Gregarious",
+    "Reckless"
+   ],
+   "disposition": "Cold",
+   "why": "Kept everyone at a distance, and now goes further inside"
+  },
+  {
+   "name": "idealist",
+   "who": "Is sure that people are good and the world can be mended, and has been wrong often without ever minding. Would share their last bread with a bandit.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Zealous",
+    "Honest"
+   ],
+   "clashes": [
+    "Cynical",
+    "Cruel"
+   ],
+   "disposition": "Serene",
+   "why": "Still sure that people are good, the guards too"
+  },
+  {
+   "name": "innocent",
+   "who": "Sees the best in everybody because nobody has taught them otherwise yet. Is fooled easily and never holds it against anyone.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Humble",
+    "Chaste",
+    "Honest"
+   ],
+   "clashes": [
+    "Cynical",
+    "Deceitful",
+    "Cruel"
+   ],
+   "disposition": "Docile",
+   "why": "Sees the best in you, and does as told"
+  },
+  {
+   "name": "inudere",
+   "who": "Has the heart of a puppy: picks one person and follows them from room to room. Has never wanted anything so much as to hear \"well done\" and get a pat on the head.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Honest",
+    "Zealous",
+    "Humble"
+   ],
+   "clashes": [
+    "Cynical",
+    "Deceitful",
+    "Quiet"
+   ],
+   "disposition": "Devoted",
+   "why": "Picks one person to follow, and wants a \"well done\""
+  },
+  {
+   "name": "jaded",
+   "who": "Has heard every promise, seen every wonder, and slept through a few of them. Goes on out of habit, and the habit is stronger than they think.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Calm",
+    "Cynical",
+    "Lazy"
+   ],
+   "clashes": [
+    "Zealous"
+   ],
+   "disposition": "Resigned",
+   "why": "Has heard every promise, and goes on only from habit"
+  },
+  {
+   "name": "jerk",
+   "who": "Hits first with words, so that nobody gets close enough to do it to them. Would be hurt to know how few people mind.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Wrathful",
+    "Cynical",
+    "Cruel"
+   ],
+   "clashes": [
+    "Deceitful"
+   ],
+   "disposition": "Resentful",
+   "why": "Hurts first with words, now more than ever"
+  },
+  {
+   "name": "joker",
+   "who": "Found out young that people who laugh stop crying. Is never quite sure anyone would stay if the jokes stopped.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Gregarious",
+    "Fickle"
+   ],
+   "clashes": [
+    "Quiet"
+   ],
+   "disposition": "Cheerful survivor",
+   "why": "Learned young that people who laugh stop crying"
+  },
+  {
+   "name": "kamidere",
+   "who": "Knows, as others know their own name, that they are a god among people. Expects worship, not friendship, and is generous to those who give it.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Proud",
+    "Zealous",
+    "Lazy"
+   ],
+   "clashes": [
+    "Humble",
+    "Craven"
+   ],
+   "disposition": "Still in charge",
+   "why": "A god does not stop being served because of a cell"
+  },
+  {
+   "name": "kanedere",
+   "who": "Loves you, and loves you more on payday. Is honest enough to find that perfectly romantic.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Lustful",
+    "Greedy",
+    "Honest"
+   ],
+   "clashes": [
+    "Temperate",
+    "Humble"
+   ],
+   "disposition": "Charmer",
+   "why": "You hold the purse, so you are worth sweet words"
+  },
+  {
+   "name": "kekkondere",
+   "who": "Has picked the names of the children, and you have only just said good morning. Will be a wonderful wife or husband to somebody who runs slowly.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Zealous",
+    "Reckless"
+   ],
+   "clashes": [
+    "Cynical"
+   ],
+   "disposition": "Devoted",
+   "why": "The one with the key is clearly the one to marry"
+  },
+  {
+   "name": "klutz",
+   "who": "Tries twice as hard as anyone, and trips over it. Has a bruise for every good intention.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Reckless",
+    "Diligent",
+    "Humble"
+   ],
+   "clashes": [
+    "Calm",
+    "Proud"
+   ],
+   "disposition": "Earnest worker",
+   "why": "Tries twice as hard, and is ashamed of every spill"
+  },
+  {
+   "name": "knight in shining armor",
+   "who": "Read all the old stories, and saw no reason why they should not be true. Protects people simply because it is right.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Brave",
+    "Chaste",
+    "Kind"
+   ],
+   "clashes": [
+    "Craven",
+    "Deceitful",
+    "Cruel"
+   ],
+   "disposition": "Protector",
+   "why": "There are weak people in the cells, and protecting them is right"
+  },
+  {
+   "name": "knight templar",
+   "who": "Knows what is right, and has stopped checking. Weeps for the guilty, and does it anyway.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Cruel",
+    "Zealous",
+    "Chaste",
+    "Stubborn"
+   ],
+   "clashes": [
+    "Cynical",
+    "Fickle"
+   ],
+   "disposition": "Defiant",
+   "why": "Knows they are right, so you must be wrong"
+  },
+  {
+   "name": "know-it-all",
+   "who": "Cannot hear a mistake and leave it there. Has been right often enough to be unbearable about it.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Stubborn",
+    "Proud",
+    "Honest"
+   ],
+   "clashes": [
+    "Humble"
+   ],
+   "disposition": "Defiant",
+   "why": "Obeys the order, then explains what was wrong with it"
+  },
+  {
+   "name": "kuudere",
+   "who": "Feels as much as anyone and sees no use in announcing it. You will find your boots dried and nobody will say who did it.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Calm",
+    "Quiet",
+    "Kind"
+   ],
+   "clashes": [
+    "Gregarious",
+    "Fickle",
+    "Wrathful"
+   ],
+   "disposition": "Enduring",
+   "why": "Feels all of it, and sees no use in saying so"
+  },
+  {
+   "name": "laid-back",
+   "who": "Has never seen hurrying make anything better. Is a comfort in a crisis, and hopeless with a deadline.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Calm",
+    "Patient",
+    "Lazy"
+   ],
+   "clashes": [
+    "Wrathful",
+    "Zealous"
+   ],
+   "disposition": "Unruffled",
+   "why": "Never saw that worrying makes anything better"
+  },
+  {
+   "name": "lecher",
+   "who": "Can't help looking, and gets caught every time. Has been slapped in every town, and thinks it was worth it.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Lustful",
+    "Reckless",
+    "Stubborn"
+   ],
+   "clashes": [
+    "Chaste"
+   ],
+   "disposition": "Charmer",
+   "why": "Still looks, still tries, and thinks it is worth the trouble"
+  },
+  {
+   "name": "lone wolf",
+   "who": "Has done well enough without others, and says so a little too often. Comes back to this fire every night all the same.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Quiet",
+    "Stubborn",
+    "Cynical"
+   ],
+   "clashes": [
+    "Gregarious"
+   ],
+   "disposition": "Cold",
+   "why": "Says they need nobody, and shuts everyone out"
+  },
+  {
+   "name": "loose cannon",
+   "who": "The idea and the deed arrive at the same time. Is sorry about half of it, and would do it again.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Reckless",
+    "Wrathful",
+    "Fickle"
+   ],
+   "clashes": [
+    "Patient",
+    "Calm"
+   ],
+   "disposition": "Violent",
+   "why": "The blow lands before the thought does"
+  },
+  {
+   "name": "loyal retainer",
+   "who": "Gave their word to serve and has built a life on it. Would die for the one they serve, but would never lie for them.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Stubborn",
+    "Zealous",
+    "Honest"
+   ],
+   "clashes": [
+    "Fickle",
+    "Deceitful"
+   ],
+   "disposition": "Oathbound",
+   "why": "A life built on a given word keeps this one too"
+  },
+  {
+   "name": "lusty",
+   "who": "Loves food, wine, laughter and love, and has never seen why any of it should be done quietly.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Lustful",
+    "Honest",
+    "Gregarious"
+   ],
+   "clashes": [
+    "Chaste",
+    "Quiet"
+   ],
+   "disposition": "Cheerful survivor",
+   "why": "Loves life too loudly for a wall to quiet it"
+  },
+  {
+   "name": "mad scientist",
+   "who": "Is one experiment away from changing everything, and has been for years. Eyebrows grow back.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Reckless",
+    "Zealous",
+    "Diligent"
+   ],
+   "clashes": [
+    "Lazy"
+   ],
+   "disposition": "Dramatic",
+   "why": "\"They called me mad!\" And now they have chained the genius"
+  },
+  {
+   "name": "manipulator",
+   "who": "Sees people as doors, and always finds the handle. Nobody has ever caught them asking for what they really wanted.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Calm",
+    "Patient",
+    "Cruel",
+    "Deceitful"
+   ],
+   "clashes": [
+    "Honest",
+    "Reckless"
+   ],
+   "disposition": "Schemer",
+   "why": "Every guard is a door, and every door has a handle"
+  },
+  {
+   "name": "masochist",
+   "who": "Has made friends with pain, and it is the most loyal one they have. Asks for the rough work and glows after it.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Reckless",
+    "Lustful",
+    "Diligent"
+   ],
+   "clashes": [
+    "Craven",
+    "Chaste"
+   ],
+   "disposition": "Masochistic",
+   "why": "Asks for the rough work, and glows after it"
+  },
+  {
+   "name": "mercenary professional",
+   "who": "Works for whoever signs, and does it properly. Holds no grudge against yesterday's enemy, who may be hiring.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Honest",
+    "Greedy",
+    "Calm"
+   ],
+   "clashes": [
+    "Zealous"
+   ],
+   "disposition": "Unruffled",
+   "why": "Part of the trade: no grudge, and you may be hiring"
+  },
+  {
+   "name": "miser",
+   "who": "Was poor, and still is, every night, in dreams. Can tell you what each candle in this room costs.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Greedy",
+    "Stubborn",
+    "Cynical"
+   ],
+   "clashes": [
+    "Reckless"
+   ],
+   "disposition": "Resentful",
+   "why": "Knows to the last candle what was taken, and by whom"
+  },
+  {
+   "name": "mood swinger",
+   "who": "Feels everything at full height, one after another. An hour with them is a whole week.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Wrathful",
+    "Fickle"
+   ],
+   "clashes": [
+    "Calm",
+    "Patient"
+   ],
+   "disposition": "Dramatic",
+   "why": "Feels it at full height, a different way each hour"
+  },
+  {
+   "name": "mysterious",
+   "who": "Has had several names and enjoys being wondered about. Does know more than they say, though less than you think.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Patient",
+    "Quiet",
+    "Deceitful"
+   ],
+   "clashes": [
+    "Gregarious",
+    "Reckless"
+   ],
+   "disposition": "Schemer",
+   "why": "Keeps a secret, and lets you wonder what they are planning"
+  },
+  {
+   "name": "narcissist",
+   "who": "Is in love, and the mirror loves them back. Without somebody watching, they are not quite sure they are there.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Proud",
+    "Lustful",
+    "Gregarious"
+   ],
+   "clashes": [
+    "Humble"
+   ],
+   "disposition": "Dramatic",
+   "why": "Needs somebody watching, so gives the guards a show"
+  },
+  {
+   "name": "nemuidere",
+   "who": "Is awake for about an hour a day, spread thinly. The best naps are next to people they trust.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Quiet",
+    "Lazy",
+    "Calm"
+   ],
+   "clashes": [
+    "Reckless",
+    "Diligent",
+    "Wrathful"
+   ],
+   "disposition": "Unruffled",
+   "why": "A cell is a quiet place to sleep"
+  },
+  {
+   "name": "nerd",
+   "who": "Loves one subject more than food, and cannot believe that others don't. Lights up when somebody finally asks.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Zealous",
+    "Diligent"
+   ],
+   "clashes": [
+    "Cynical",
+    "Proud"
+   ],
+   "disposition": "Longing",
+   "why": "The body is here, the mind is with the books they had to leave"
+  },
+  {
+   "name": "nervous wreck",
+   "who": "Has been waiting for the worst since childhood. It has come true just often enough.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Craven",
+    "Fickle"
+   ],
+   "clashes": [
+    "Calm",
+    "Reckless",
+    "Brave"
+   ],
+   "disposition": "Fearful",
+   "why": "Waited all their life for the worst, and it came"
+  },
+  {
+   "name": "nice guy/girl",
+   "who": "Cannot pass a broken chair or a sad face without doing something about it. Finds it hard to say when they need help themselves.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Kind",
+    "Humble",
+    "Diligent"
+   ],
+   "clashes": [
+    "Cruel",
+    "Deceitful",
+    "Greedy"
+   ],
+   "disposition": "Protector",
+   "why": "Cannot pass a sad face, and the cells are full of them"
+  },
+  {
+   "name": "obsessive",
+   "who": "Has one thing. Everything else is what happens between thinking about it.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Diligent",
+    "Stubborn",
+    "Zealous"
+   ],
+   "clashes": [
+    "Fickle",
+    "Lazy"
+   ],
+   "disposition": "Obsessive",
+   "why": "Needs one thing to think about, and here it is you"
+  },
+  {
+   "name": "ojou-sama",
+   "who": "Was raised to command a great house, and commands this one instead. Behind the fan is somebody who would never leave the field before her people do.",
+   "gender": "woman",
+   "races": [],
+   "traits": [
+    "Brave",
+    "Proud",
+    "Stubborn"
+   ],
+   "clashes": [
+    "Humble"
+   ],
+   "disposition": "Still in charge",
+   "why": "Raised to command a great house, and commands this cell"
+  },
+  {
+   "name": "old hand",
+   "who": "Has outlived most of the people who taught them, and pays it back by teaching you. Grumbles about the young ones and counts them twice.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Calm",
+    "Patient",
+    "Diligent"
+   ],
+   "clashes": [
+    "Reckless",
+    "Fickle"
+   ],
+   "disposition": "Protector",
+   "why": "Grumbles at the young captives, and counts them twice"
+  },
+  {
+   "name": "onee-san",
+   "who": "The big sister of every place she has lived in, grown-up, unhurried and a little too aware of her charm. Loves to make the young ones blush, spoils them afterwards, and quietly makes sure nothing happens to them.",
+   "gender": "woman",
+   "races": [],
+   "traits": [
+    "Calm",
+    "Lustful",
+    "Kind"
+   ],
+   "clashes": [
+    "Craven",
+    "Fickle"
+   ],
+   "disposition": "Protector",
+   "why": "Big sister of every place she lives in, this one too"
+  },
+  {
+   "name": "opportunist",
+   "who": "Has never backed a loser for longer than it took to notice. Likes you very much, as things stand.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Fickle",
+    "Greedy",
+    "Craven"
+   ],
+   "clashes": [
+    "Stubborn",
+    "Zealous"
+   ],
+   "disposition": "Snitch",
+   "why": "You are the winning side now"
+  },
+  {
+   "name": "outsider",
+   "who": "Comes from very far away, and studies the people here with great interest. Takes every word exactly as it was said, and writes down the strange ones.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Honest",
+    "Diligent",
+    "Patient"
+   ],
+   "clashes": [
+    "Deceitful"
+   ],
+   "disposition": "Unruffled",
+   "why": "Finds prison one more strange custom to write down"
+  },
+  {
+   "name": "paper tiger",
+   "who": "Shouts because it has always worked so far. Is begging, under all of it, that nobody asks them to prove it.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Wrathful",
+    "Craven",
+    "Deceitful"
+   ],
+   "clashes": [
+    "Calm",
+    "Brave"
+   ],
+   "disposition": "Fearful",
+   "why": "Someone called the bluff, and only the fear is left"
+  },
+  {
+   "name": "paranoid",
+   "who": "Learned early that kindness usually wants something. Checks the lock, checks it again, and then checks who is watching.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Craven",
+    "Cynical"
+   ],
+   "clashes": [
+    "Gregarious"
+   ],
+   "disposition": "Fearful",
+   "why": "Always knew kindness wanted something, and sees it everywhere now"
+  },
+  {
+   "name": "penitent",
+   "who": "Did something once that cannot be put back. Is paying for it a day at a time and has not asked what is still owed.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Humble",
+    "Quiet",
+    "Temperate"
+   ],
+   "clashes": [
+    "Proud",
+    "Cruel"
+   ],
+   "disposition": "Repentant",
+   "why": "Already paying for an old wrong: the cell is part of it"
+  },
+  {
+   "name": "perfectionist",
+   "who": "Can only see the part that is wrong. Is hardest of all on their own work, and hides that.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Proud",
+    "Patient",
+    "Diligent"
+   ],
+   "clashes": [
+    "Lazy",
+    "Reckless"
+   ],
+   "disposition": "Earnest worker",
+   "why": "Even forced work must be done without a fault"
+  },
+  {
+   "name": "proud warrior",
+   "who": "Lives for the day somebody better stands across the field. Takes nothing that was not earned, and forgets no debt.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Brave",
+    "Proud",
+    "Honest"
+   ],
+   "clashes": [
+    "Craven",
+    "Deceitful"
+   ],
+   "disposition": "Oathbound",
+   "why": "Beaten fairly by someone better, and forgets no debt"
+  },
+  {
+   "name": "psycho",
+   "who": "Something is missing, and they had a lot of fun losing it. Follows the rules of the house, roughly, because you asked nicely.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Reckless",
+    "Cruel",
+    "Fickle"
+   ],
+   "clashes": [
+    "Calm",
+    "Kind"
+   ],
+   "disposition": "Menacing",
+   "why": "Behaves only because you asked nicely, and everyone feels it"
+  },
+  {
+   "name": "queen bee",
+   "who": "Has run every place she ever lived in within a week. Is sweet to those who know their place, and lonely at the top of it.",
+   "gender": "woman",
+   "races": [],
+   "traits": [
+    "Gregarious",
+    "Proud",
+    "Cruel"
+   ],
+   "clashes": [
+    "Humble",
+    "Quiet"
+   ],
+   "disposition": "Still in charge",
+   "why": "Runs every place within a week: the guards already fetch her tea"
+  },
+  {
+   "name": "recluse",
+   "who": "Is happiest behind a closed door with something to do. Likes the company better than they let on, from a distance.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Quiet",
+    "Temperate"
+   ],
+   "clashes": [
+    "Gregarious"
+   ],
+   "disposition": "Shy",
+   "why": "Wanted a closed door, and got a cell full of strangers"
+  },
+  {
+   "name": "reformed villain",
+   "who": "Used to be one of the bad ones, and really was good at it. Is learning to be good like a foreign language, and is proud of every new word.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Zealous",
+    "Diligent"
+   ],
+   "clashes": [
+    "Cynical"
+   ],
+   "disposition": "Repentant",
+   "why": "Really was bad once, and sees this as part of paying"
+  },
+  {
+   "name": "reluctant hero",
+   "who": "Wanted a small house and a garden, and keeps ending up here instead. Will complain up to the door, and then go through it first.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Brave",
+    "Humble",
+    "Lazy"
+   ],
+   "clashes": [
+    "Reckless",
+    "Cruel"
+   ],
+   "disposition": "Longing",
+   "why": "Only ever wanted a small house and a garden"
+  },
+  {
+   "name": "rival",
+   "who": "Needs one person to beat, and you were standing nearest. Would be lost if you ever stopped trying.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Proud",
+    "Stubborn",
+    "Diligent"
+   ],
+   "clashes": [
+    "Humble",
+    "Lazy"
+   ],
+   "disposition": "Defiant",
+   "why": "Lost to you once, and wants the next round"
+  },
+  {
+   "name": "rogue",
+   "who": "Has light fingers and a heavier conscience than they admit. Steals from those who will not miss it, and gives it back if they do.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Deceitful",
+    "Greedy",
+    "Kind"
+   ],
+   "clashes": [
+    "Cruel"
+   ],
+   "disposition": "Schemer",
+   "why": "A lifetime of studying locks and guards"
+  },
+  {
+   "name": "rookie",
+   "who": "Signed up a very short while ago and is starting to wonder how anything here works. Asks, because not asking went badly once.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Craven",
+    "Humble",
+    "Honest"
+   ],
+   "clashes": [
+    "Cynical"
+   ],
+   "disposition": "Docile",
+   "why": "Does not know how anything works here, so does what they are told"
+  },
+  {
+   "name": "ruthless pragmatist",
+   "who": "Learned that good intentions bury people as well as bad ones do. Does what works, and sleeps soundly.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Calm",
+    "Cynical",
+    "Cruel"
+   ],
+   "clashes": [
+    "Kind",
+    "Zealous"
+   ],
+   "disposition": "Schemer",
+   "why": "Does what works, and being polite works until a door opens"
+  },
+  {
+   "name": "sadist",
+   "who": "Finds other people's little misfortunes the best part of the day. Is patient, tidy and very good company until something squirms.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Patient",
+    "Cruel",
+    "Calm"
+   ],
+   "clashes": [
+    "Kind"
+   ],
+   "disposition": "Menacing",
+   "why": "Patient and tidy, waiting for the day you squirm"
+  },
+  {
+   "name": "saint",
+   "who": "Has found peace in their faith and wants nothing for themselves. Forgives before anyone asks, gives away whatever they own, and has to be told to eat and rest.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Kind",
+    "Chaste",
+    "Temperate"
+   ],
+   "clashes": [
+    "Cruel",
+    "Wrathful"
+   ],
+   "disposition": "Serene",
+   "why": "Wants nothing, and has already forgiven you"
+  },
+  {
+   "name": "scary softie",
+   "who": "Has a face that empties streets, and does not mean anything by it. Has a soft spot for anything small, and would sooner lose a tooth than have the company find out.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Wrathful",
+    "Kind",
+    "Quiet"
+   ],
+   "clashes": [
+    "Cruel"
+   ],
+   "disposition": "Protector",
+   "why": "Scares the guards, and gives the blanket to the smallest one"
+  },
+  {
+   "name": "schemer",
+   "who": "Plays a longer game than anyone at the table, and is truly fond of the pieces. Hates surprises, except as a gift to others.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Patient",
+    "Deceitful"
+   ],
+   "clashes": [
+    "Honest",
+    "Reckless"
+   ],
+   "disposition": "Schemer",
+   "why": "Being caught is only one move in a long game"
+  },
+  {
+   "name": "secret pervert",
+   "who": "Is the most proper person in the company, as anybody will tell you. Has read a certain book eleven times.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Lustful",
+    "Deceitful",
+    "Quiet"
+   ],
+   "clashes": [
+    "Chaste"
+   ],
+   "disposition": "Masochistic",
+   "why": "Being held captive is in that book they read eleven times"
+  },
+  {
+   "name": "shameless flirt",
+   "who": "Flirts as other people whistle. Has never meant any harm by it, and would panic if you said yes.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Gregarious",
+    "Lustful"
+   ],
+   "clashes": [
+    "Chaste",
+    "Quiet"
+   ],
+   "disposition": "Charmer",
+   "why": "Flirts as others whistle, and guards are people too"
+  },
+  {
+   "name": "showman",
+   "who": "Was born for a stage, and a fight will do. Is afraid of nothing but an empty room.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Proud",
+    "Gregarious",
+    "Brave"
+   ],
+   "clashes": [
+    "Quiet",
+    "Humble"
+   ],
+   "disposition": "Dramatic",
+   "why": "Fears only an empty room, so makes the cell a stage"
+  },
+  {
+   "name": "shrinking violet",
+   "who": "Is sure they are in the way. Would be glad to be useful, if it could be done without anyone looking.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Craven",
+    "Humble",
+    "Quiet"
+   ],
+   "clashes": [
+    "Proud",
+    "Gregarious",
+    "Reckless"
+   ],
+   "disposition": "Shy",
+   "why": "Felt in the way before, and now is among strangers"
+  },
+  {
+   "name": "shundere",
+   "who": "Is sad most days, and sadder when you walk past without a word. One kind look lights up the whole evening, and they hardly dare to believe it.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Humble",
+    "Quiet",
+    "Cynical"
+   ],
+   "clashes": [
+    "Gregarious",
+    "Reckless"
+   ],
+   "disposition": "Obsessive",
+   "why": "One kind look lights up the day, so waits for your visit"
+  },
+  {
+   "name": "silent protector",
+   "who": "Failed to look out for someone once, or came very close. Watches the door so that others don't have to.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Quiet",
+    "Kind",
+    "Brave",
+    "Patient"
+   ],
+   "clashes": [
+    "Craven"
+   ],
+   "disposition": "Protector",
+   "why": "Failed someone once, so watches over everyone here"
+  },
+  {
+   "name": "slacker",
+   "who": "Has turned doing very little into a craft. Works hard only at finding who else could do it.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Lazy",
+    "Deceitful"
+   ],
+   "clashes": [
+    "Diligent",
+    "Zealous"
+   ],
+   "disposition": "Unruffled",
+   "why": "Lying about while others do the guarding suits them fine"
+  },
+  {
+   "name": "smooth talker",
+   "who": "Could talk a guard out of his boots, and be thanked for it. Believes there is no trouble that the right words can't get you out of.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Gregarious",
+    "Deceitful",
+    "Calm"
+   ],
+   "clashes": [
+    "Quiet",
+    "Honest"
+   ],
+   "disposition": "Charmer",
+   "why": "Believes the right words will open this door too"
+  },
+  {
+   "name": "smug",
+   "who": "Has decided they are the cleverest person in the room, and checks the evidence no further. Is wrong about as often as anyone.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Proud",
+    "Lazy",
+    "Stubborn"
+   ],
+   "clashes": [
+    "Humble",
+    "Honest"
+   ],
+   "disposition": "Schemer",
+   "why": "Sure they are cleverer than every guard, so plots an escape"
+  },
+  {
+   "name": "smug tease",
+   "who": "Wins every time you blush. Has noticed that you never quite tell them to stop.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Proud",
+    "Lustful",
+    "Calm"
+   ],
+   "clashes": [
+    "Humble",
+    "Quiet"
+   ],
+   "disposition": "Charmer",
+   "why": "Still wins every time a guard blushes"
+  },
+  {
+   "name": "snob",
+   "who": "Can tell your grandfather's trade from how you hold a spoon. Is afraid that somebody will ask about their own.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Proud",
+    "Cruel",
+    "Deceitful"
+   ],
+   "clashes": [
+    "Humble",
+    "Kind"
+   ],
+   "disposition": "Still in charge",
+   "why": "Sends the soup back, and asks who your parents were"
+  },
+  {
+   "name": "soft-hearted sellsword",
+   "who": "Will tell you it is only about the money. Has never once managed to take it from somebody who needed it.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Kind",
+    "Brave",
+    "Cynical"
+   ],
+   "clashes": [
+    "Cruel"
+   ],
+   "disposition": "Protector",
+   "why": "Says they don't care, then gives the hungry their bread"
+  },
+  {
+   "name": "sourpuss",
+   "who": "Has never been at a party that was not too loud, too long or too late. Would be lost if anything were ever just right.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Stubborn",
+    "Cynical",
+    "Temperate"
+   ],
+   "clashes": [
+    "Gregarious"
+   ],
+   "disposition": "Resentful",
+   "why": "Nothing was ever right, and now there is someone to blame"
+  },
+  {
+   "name": "spendthrift",
+   "who": "Money burns a hole, and they enjoy the warmth. Is generous to everybody until about the third of the month.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Reckless",
+    "Gregarious",
+    "Fickle"
+   ],
+   "clashes": [
+    "Temperate",
+    "Patient"
+   ],
+   "disposition": "Unruffled",
+   "why": "Is used to having nothing by the end of the month"
+  },
+  {
+   "name": "spoiled rich",
+   "who": "Grew up with a servant for every door. Is not unkind, only surprised, several times a day.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Greedy",
+    "Lazy",
+    "Proud"
+   ],
+   "clashes": [
+    "Humble",
+    "Temperate"
+   ],
+   "disposition": "Still in charge",
+   "why": "Still waits for a servant to open the door"
+  },
+  {
+   "name": "stepford smiler",
+   "who": "Has smiled through so much that their face no longer asks. If they stopped, they are not sure what would come out.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Gregarious",
+    "Deceitful"
+   ],
+   "clashes": [
+    "Wrathful",
+    "Honest"
+   ],
+   "disposition": "Cheerful survivor",
+   "why": "Has always smiled through it, and dares not stop now"
+  },
+  {
+   "name": "superstitious",
+   "who": "Is sure that the world gives warnings and that nobody else is reading them. Carries four charms, one of them for the others.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Craven",
+    "Zealous"
+   ],
+   "clashes": [
+    "Cynical"
+   ],
+   "disposition": "Fearful",
+   "why": "Every creak is a bad sign, and the last one came true"
+  },
+  {
+   "name": "sweetheart",
+   "who": "Believes everyone is worth being kind to, and forgives almost anything. Turns stubborn the moment somebody they care for is in danger.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Kind",
+    "Patient",
+    "Stubborn"
+   ],
+   "clashes": [
+    "Cruel",
+    "Wrathful",
+    "Deceitful"
+   ],
+   "disposition": "Protector",
+   "why": "Kind to all, and stubborn when the others are in danger"
+  },
+  {
+   "name": "team mom/dad",
+   "who": "Decided long ago that this company is their family, and that family eats properly. Scolds because they lie awake until everybody is back.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Gregarious",
+    "Kind",
+    "Diligent"
+   ],
+   "clashes": [
+    "Cruel",
+    "Lazy"
+   ],
+   "disposition": "Protector",
+   "why": "Whoever shares the cell is family, and family eats"
+  },
+  {
+   "name": "tease",
+   "who": "Pokes fun at people because they like them. Stops the moment it stops being funny.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Gregarious",
+    "Fickle"
+   ],
+   "clashes": [
+    "Quiet"
+   ],
+   "disposition": "Cheerful survivor",
+   "why": "Likes people, so keeps everyone laughing, guards too"
+  },
+  {
+   "name": "the reliable one",
+   "who": "Has never seen the point of panicking while there is work to do. Everyone leans on them, and they have stopped noticing.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Calm",
+    "Honest",
+    "Diligent"
+   ],
+   "clashes": [
+    "Fickle",
+    "Reckless",
+    "Lazy"
+   ],
+   "disposition": "Enduring",
+   "why": "Never saw the point of panic, and does not now"
+  },
+  {
+   "name": "the stoic",
+   "who": "Was taught that feelings are for later, and later has not come yet. Would walk into fire for these people, and might mention it afterwards.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Calm",
+    "Quiet",
+    "Temperate"
+   ],
+   "clashes": [
+    "Fickle",
+    "Wrathful",
+    "Gregarious"
+   ],
+   "disposition": "Enduring",
+   "why": "Feelings are for later. First, live through this"
+  },
+  {
+   "name": "thrill-seeker",
+   "who": "Only feels properly awake one step from the edge. Has been told to be careful in nine languages.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Reckless",
+    "Brave"
+   ],
+   "clashes": [
+    "Craven",
+    "Lazy"
+   ],
+   "disposition": "Defiant",
+   "why": "Safe walls are the worst fate, so keeps trying to run"
+  },
+  {
+   "name": "tomboy",
+   "who": "Grew up outrunning all the boys, and never saw a reason to stop. Would rather have a bruise than a compliment, and has no idea what to do with a dress or with being called pretty.",
+   "gender": "woman",
+   "races": [],
+   "traits": [
+    "Brave",
+    "Stubborn",
+    "Reckless"
+   ],
+   "clashes": [
+    "Craven",
+    "Deceitful"
+   ],
+   "disposition": "Defiant",
+   "why": "Nobody ever outran her, and a lock won't stop her"
+  },
+  {
+   "name": "tough survivor",
+   "who": "Has been colder, hungrier and closer to dead than this. Owns three things and trusts all of them.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Brave",
+    "Temperate",
+    "Stubborn"
+   ],
+   "clashes": [
+    "Craven"
+   ],
+   "disposition": "Enduring",
+   "why": "Has been colder and hungrier than this, and lived"
+  },
+  {
+   "name": "trickster",
+   "who": "Thinks a day without a prank is a day wasted. Has never fooled anyone in a way they could not laugh about by winter.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Fickle",
+    "Deceitful",
+    "Gregarious"
+   ],
+   "clashes": [
+    "Honest"
+   ],
+   "disposition": "Cheerful survivor",
+   "why": "A day without a prank is wasted, prison days too"
+  },
+  {
+   "name": "tsundere",
+   "who": "Cares more than is comfortable and would rather be thought rude than soft. Every kindness comes with a denial attached.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Wrathful",
+    "Proud",
+    "Kind"
+   ],
+   "clashes": [
+    "Humble",
+    "Calm"
+   ],
+   "disposition": "Defiant",
+   "why": "Would rather look rude than admit they like you"
+  },
+  {
+   "name": "two-faced",
+   "who": "Is everybody's best friend until the door closes. Truly cannot remember any more which face came first.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Cruel",
+    "Deceitful",
+    "Gregarious"
+   ],
+   "clashes": [
+    "Honest"
+   ],
+   "disposition": "Snitch",
+   "why": "Best friend of the whole cell, until you visit"
+  },
+  {
+   "name": "vengeful",
+   "who": "Somebody took everything from them once, and walked away. They have a short list of names, and no plans for after it.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Wrathful",
+    "Patient",
+    "Cruel"
+   ],
+   "clashes": [
+    "Kind",
+    "Fickle"
+   ],
+   "disposition": "Resentful",
+   "why": "Has a list of names, and yours is on it now"
+  },
+  {
+   "name": "wild barbarian",
+   "who": "Walls make them itch and rules make them laugh. Trusts hunger, weather and their own two hands.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Brave",
+    "Reckless",
+    "Lustful"
+   ],
+   "clashes": [
+    "Calm",
+    "Craven"
+   ],
+   "disposition": "Violent",
+   "why": "Walls make them itch until they hit something"
+  },
+  {
+   "name": "workaholic",
+   "who": "Feels guilty sitting down. Believes that a thing worth doing is worth doing before sunrise.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Diligent",
+    "Temperate",
+    "Humble"
+   ],
+   "clashes": [
+    "Lazy"
+   ],
+   "disposition": "Earnest worker",
+   "why": "Felt guilty sitting down before, and an idle cell is worse"
+  },
+  {
+   "name": "yamato nadeshiko",
+   "who": "Was taught that grace is a kind of strength, and has never been seen to lose either. Gives without a word, and does not break.",
+   "gender": "woman",
+   "races": [],
+   "traits": [
+    "Humble",
+    "Chaste",
+    "Temperate"
+   ],
+   "clashes": [
+    "Lustful",
+    "Reckless",
+    "Wrathful"
+   ],
+   "disposition": "Enduring",
+   "why": "Never complains, and does not break"
+  },
+  {
+   "name": "yandere",
+   "who": "Has found the one person who matters, and it is you. Everybody else is weather.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Zealous",
+    "Lustful",
+    "Cruel"
+   ],
+   "clashes": [
+    "Fickle",
+    "Cynical"
+   ],
+   "disposition": "Obsessive",
+   "why": "Only one person matters, and that person comes to the door"
+  },
+  {
+   "name": "yottadere",
+   "who": "Is two cups past careful and loves you all very much. Is stone sober the moment one of you is hurt.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Kind",
+    "Greedy",
+    "Lustful"
+   ],
+   "clashes": [
+    "Temperate",
+    "Chaste"
+   ],
+   "disposition": "Protector",
+   "why": "Loves everyone in the cells, and is wide awake when one is hurt"
+  },
+  {
+   "name": "zealot",
+   "who": "Asked one question, long ago, and god was the answer to all the others as well. Can't rest while somebody nearby still doubts.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Stubborn",
+    "Zealous",
+    "Chaste"
+   ],
+   "clashes": [
+    "Cynical",
+    "Fickle"
+   ],
+   "disposition": "Serene",
+   "why": "God is in the cell too, with new doubters to save"
+  },
+  {
+   "name": "zen master",
+   "who": "Lost a great deal and found out that the morning came anyway. Has time for everybody, ants included.",
+   "gender": "any",
+   "races": [],
+   "traits": [
+    "Calm",
+    "Patient",
+    "Temperate",
+    "Chaste"
+   ],
+   "clashes": [
+    "Wrathful",
+    "Reckless",
+    "Greedy"
+   ],
+   "disposition": "Serene",
+   "why": "Lost everything before, and learned the morning still comes"
+  }
+ ],
+ "dispositions": [
+  {
+   "name": "Defiant",
+   "who": "Lost the fight and has not agreed to it. Obeys because there is no choice, and makes sure you notice.",
+   "onlyWhenPicked": false
+  },
+  {
+   "name": "Menacing",
+   "who": "Is waiting, and is not in a hurry. Behaves perfectly, which is what worries the guards.",
+   "onlyWhenPicked": false
+  },
+  {
+   "name": "Shy",
+   "who": "Was afraid of strangers even before this, and now lives among them. A kind word is remembered for weeks.",
+   "onlyWhenPicked": false
+  },
+  {
+   "name": "Devoted",
+   "who": "Gave their heart to the one who holds the key, and means it. Being useful to you is the best part of the day.",
+   "onlyWhenPicked": false
+  },
+  {
+   "name": "Docile",
+   "who": "Finds it easier to say yes, and has found that yes keeps the days calm. Wants only to be told they did well.",
+   "onlyWhenPicked": false
+  },
+  {
+   "name": "Obsessive",
+   "who": "Has turned the one person who comes to the door into the whole world. Counts the hours between your visits.",
+   "onlyWhenPicked": false
+  },
+  {
+   "name": "Still in charge",
+   "who": "Does not act like a thrall at all. Acts as if you were the thrall: gives the orders, and is surprised when nobody runs.",
+   "onlyWhenPicked": false,
+   "art": {
+    "gloss": "acts as if the leader were the thrall: gives orders, treats the cell as a guest room",
+    "tone": "grand, at ease",
+    "restraints": {
+     "none": 20,
+     "light": 50,
+     "middle": 30,
+     "heavy": 0
+    },
+    "faces": {
+     "splash": "a grand, expectant look down the nose, one hand held out to be served",
+     "neutral": "a calm, superior look, the chin raised",
+     "happy": "a gracious nod with a small smile",
+     "serious": "a displeased look, one brow up",
+     "shocked": "affronted: the eyes wide, the mouth open"
+    }
+   }
+  },
+  {
+   "name": "Unruffled",
+   "who": "Shrugged when they were caught, and has been shrugging since. Sleeps better here than most of the guards.",
+   "onlyWhenPicked": false
+  },
+  {
+   "name": "Cheerful survivor",
+   "who": "Decided on the first night that crying would not open the door, so they may as well sing. Some nights it takes more work than others.",
+   "onlyWhenPicked": false
+  },
+  {
+   "name": "Charmer",
+   "who": "Has talked their way out of worse, and is working on this one. Half of the flirting is a plan, and the other half is fun.",
+   "onlyWhenPicked": false
+  },
+  {
+   "name": "Schemer",
+   "who": "Is counting: guards, doors, days, favours. Has never once been rude to you, and you should wonder why.",
+   "onlyWhenPicked": false
+  },
+  {
+   "name": "Enduring",
+   "who": "Has decided to live through this, one day at a time. Asks for nothing, and does not break.",
+   "onlyWhenPicked": false
+  },
+  {
+   "name": "Protector",
+   "who": "Speaks up for the other thralls, and takes the blame for them. If somebody has to be punished, steps forward first.",
+   "onlyWhenPicked": false,
+   "art": {
+    "gloss": "speaks up for the other thralls and takes the blame for them; stands in front",
+    "tone": "firm, polite",
+    "restraints": {
+     "none": 20,
+     "light": 50,
+     "middle": 20,
+     "heavy": 10
+    },
+    "faces": {
+     "splash": "a steady, warm look, the shoulders squared",
+     "neutral": "a calm, watchful look",
+     "happy": "a warm, tired smile",
+     "serious": "a firm stare, the jaw set",
+     "shocked": "alarm: the eyes wide, already stepping forward"
+    }
+   }
+  },
+  {
+   "name": "Snitch",
+   "who": "Tells on the other thralls, and lets them take the blame. Hopes to be treated better for it. The cells go quiet when they walk by.",
+   "onlyWhenPicked": false,
+   "art": {
+    "gloss": "tells on the other thralls and hopes to be treated better for it; looks over the shoulder",
+    "tone": "low, quick, eager",
+    "restraints": {
+     "none": 50,
+     "light": 40,
+     "middle": 10,
+     "heavy": 0
+    },
+    "faces": {
+     "splash": "a sly sideways look, one hand by the mouth",
+     "neutral": "an eager look, the eyes to the side",
+     "happy": "a small, pleased, sneaky smile",
+     "serious": "a pointing, accusing frown",
+     "shocked": "caught: the eyes wide, a sweat drop"
+    }
+   }
+  },
+  {
+   "name": "Resigned",
+   "who": "Used up the last of the hope some time ago, and finds it quieter without. Expects nothing, so nothing disappoints.",
+   "onlyWhenPicked": false
+  },
+  {
+   "name": "Earnest worker",
+   "who": "Has lost everything but being good at the job, so they hold on to that. Is ashamed of idle hands, even here.",
+   "onlyWhenPicked": false
+  },
+  {
+   "name": "Serene",
+   "who": "Believes a cell can hold a body and nothing more. Prays for the ones on both sides of the door.",
+   "onlyWhenPicked": false
+  },
+  {
+   "name": "Dramatic",
+   "who": "Will not suffer in silence when it can be done aloud and beautifully. Would be hurt if you did not stay for the end.",
+   "onlyWhenPicked": false
+  },
+  {
+   "name": "Cold",
+   "who": "Has gone somewhere inside where nobody can follow. Gives you the work and not one thing more.",
+   "onlyWhenPicked": false
+  },
+  {
+   "name": "Fearful",
+   "who": "Flinches first and listens after. Is sure that every kindness is the start of something bad.",
+   "onlyWhenPicked": false
+  },
+  {
+   "name": "Resentful",
+   "who": "Knows exactly who took what from them, and says so with every look. Does the work as if each stroke were aimed at you.",
+   "onlyWhenPicked": false
+  },
+  {
+   "name": "Masochistic",
+   "who": "Is happiest when the work is hardest, and is proud of every blister. Takes strictness for attention, and thrives on it.",
+   "onlyWhenPicked": false
+  },
+  {
+   "name": "Oathbound",
+   "who": "Lost a fair fight, gave their word, and keeps it. Has lost the freedom and not the honour, and stands straight at work.",
+   "onlyWhenPicked": false,
+   "art": {
+    "gloss": "lost a fair fight and gave their word; stands straight, keeps it",
+    "tone": "formal, few words",
+    "restraints": {
+     "none": 50,
+     "light": 40,
+     "middle": 10,
+     "heavy": 0
+    },
+    "faces": {
+     "splash": "a grave, steady look, the head held high",
+     "neutral": "a grave, steady look, the chin level",
+     "happy": "a small, respectful smile",
+     "serious": "a hard, resolved stare",
+     "shocked": "the eyes wide for a moment, the back still straight"
+    }
+   }
+  },
+  {
+   "name": "Repentant",
+   "who": "Did something terrible once, as a free person, and believes that being a thrall is the right price for it. Would not leave if the door stood open: it isn't paid off yet.",
+   "onlyWhenPicked": false,
+   "art": {
+    "gloss": "believes that being a thrall is the right price for what they did",
+    "tone": "low, plain, at peace",
+    "restraints": {
+     "none": 20,
+     "light": 40,
+     "middle": 30,
+     "heavy": 10
+    },
+    "faces": {
+     "splash": "a quiet, sorry look, the eyes lowered",
+     "neutral": "a quiet, sober look, the eyes lowered",
+     "happy": "a faint smile, as if not allowed",
+     "serious": "a grave frown, the jaw set",
+     "shocked": "the eyes wide, then turned away"
+    }
+   }
+  },
+  {
+   "name": "Broken will",
+   "who": "There was a person here who fought, and it cost too much. Now even small words are heavy.",
+   "onlyWhenPicked": false
+  },
+  {
+   "name": "Perfectly trained",
+   "who": "Has been drilled until there is no wrong step left, and takes real pride in it. A late cup of tea would shame them for a week.",
+   "onlyWhenPicked": true
+  },
+  {
+   "name": "Content in slavery",
+   "who": "Had a harder life before this one: colder, hungrier, and with nobody to share it. Would not leave if you held the door.",
+   "onlyWhenPicked": false
+  },
+  {
+   "name": "Longing",
+   "who": "Is here in body and at home in every other way. Never complains, only looks out of the window for a long time.",
+   "onlyWhenPicked": false
+  },
+  {
+   "name": "Brainwashed",
+   "who": "The mind was wiped clean and a smile was put on it. Serves gladly, and could not tell you why.",
+   "onlyWhenPicked": false
+  },
+  {
+   "name": "Blind loyalty",
+   "who": "You are right. If you were wrong, you would still be right.",
+   "onlyWhenPicked": false
+  },
+  {
+   "name": "Violent",
+   "who": "Hits first, bites second and thinks some time after that. Even the other thralls sit on the far side.",
+   "onlyWhenPicked": false
+  },
+  {
+   "name": "Gagged defiant",
+   "who": "Had a great deal to say, and said it, which is why they no longer can. The eyes finish every sentence.",
+   "onlyWhenPicked": true
+  },
+  {
+   "name": "Gagged obedient",
+   "who": "Is not allowed to speak, and does not try to. Nods a great deal, and is easier to understand than most.",
+   "onlyWhenPicked": true
+  },
+  {
+   "name": "Seasoned",
+   "who": "Has been a thrall for so long that it is second nature. Knows every guard, every loose stone and the best corner, and shows the new ones how it is done.",
+   "onlyWhenPicked": true,
+   "art": {
+    "gloss": "a thrall for so long that it is second nature",
+    "tone": "slow, easy, practical",
+    "restraints": {
+     "none": 50,
+     "light": 40,
+     "middle": 10,
+     "heavy": 0
+    },
+    "faces": {
+     "splash": "an easy, knowing half-smile",
+     "neutral": "an easy, unhurried look",
+     "happy": "a slow, crinkled grin",
+     "serious": "a level look, one brow raised",
+     "shocked": "a mild blink, the brows up"
+    }
+   }
+  }
+ ]
+}
