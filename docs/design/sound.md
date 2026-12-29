@@ -88,7 +88,12 @@ Both are muffled (below) while the camera is so close, or so deep underground, t
 **People at work** sound as their second work picture comes on, the moment of the stroke. Everybody has one word for it in `work.json` (by the id in the unit tables): 37 words such as `hammer`, `saw`, `pour`, `write`, played as `work-<word>`. `quiet` (talking, teaching, petting an animal) plays nothing.
 
 - **Only who is on the screen is heard, and closer is louder** (the designer, FT-066: "like in rimowrld"): full volume at the closest view, silent when the whole fort shows, in between by how tall a person is on the screen. Left on the screen is left in the ear.
-- **Now and then, not every stroke:** one in three, by chance. At most four at once, the nearest to the middle of the screen first.
+- **How a word plays** (the designer, point 3783: "smithing is sound efect every tap. pouring water is probably just consistent"; which word goes where is Claude's):
+  - **On each blow,** as the second work picture comes on, every time: hammer, chop, pick, dig, nail, thump, heave, spar, blade, bow, gun, whip, drum, bell, dishes, coins, snip, slice, glass, chain, splash, magic, holy.
+  - **There and back,** on every change of picture: saw, scrub, scrape, grind, crank, stir, cloth, paper, leaves, write.
+  - **All the while,** one running sound that fades in and out with the work: pour, fire, strings, horn. *Their files are short takes of about a second; v6 needs real loops for these four.*
+- At most four people at once, the nearest to the middle of the screen first.
+- **The calm pictures sound too** (*Claude's*): the pose table's sound column gives each a word from the same list, or quiet, and it plays by the same three ways, on each blow once as the picture comes on. Eight more words need a voice and have no file yet: snore, sob, laugh, sing, eat, drink, growl, sigh.
 - **A new look made in play** brings its word with its work pictures, from the same list, as its attack sound does (below). Without one: `work-cloth`.
 
 **Building** ([the four animations](concept-art.md#the-forts-animations-notes-for-the-v6-implementor)); these take the place of v5's three knocks. `level-up` ends each, as now.

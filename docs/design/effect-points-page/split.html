@@ -1,0 +1,41 @@
+<h2>Who tells the game what</h2>
+<p>One rule: <b>the table says what is in a picture, Haiku says where it is.</b> The table is written before anything is drawn, so it can never know a place.</p>
+<h2>From the table</h2>
+<p>These become proper columns beside the 14 pose texts. Today they are hidden inside the sentences.</p>
+<div class="tw"><table><thead><tr><th>Column</th><th>For example</th><th>What the game does with it</th></tr></thead><tbody>
+<tr><td><b>Things they own</b></td><td>War pick: an axe or hammer kind, its spiked head does the work</td><td>Picks the kind of trail, and which end it comes from</td></tr>
+<tr><td><b>How they attack</b></td><td>Slam</td><td>Picks the shape of the effect</td></tr>
+<tr><td><b>What flies at the enemy</b></td><td>Nothing, an arrow, four stars, a snowball</td><td>Picks what the game sends flying</td></tr>
+<tr><td><b>What is held</b>, for each picture</td><td>Sad: an empty boot</td><td>No glow or trail on a boot</td></tr>
+<tr><td><b>What is struck or worked on, and the effect</b></td><td>Work, second picture: ore, stone chips</td><td>Chips fly, at the place Haiku marks</td></tr>
+<tr><td><b>What needs a particle effect</b></td><td>Rest: sleep. Leisure: music from a flute</td><td>More than a third of the pose texts have something like this</td></tr>
+<tr><td><b>What is heard</b></td><td>Smithing: hammer. Milking: pour. Reading: quiet</td><td>The word also says how it plays: on each blow (hammer), there and back (saw), or all the while (pouring, a fire, a flute)</td></tr>
+<tr><td><b>What pours</b></td><td>Leisure: water</td><td>Its colour and drops</td></tr>
+<tr><td><b>Who else is there</b></td><td>A reindeer, two ghosts</td><td>They get their own shadow and do not breathe with the person</td></tr>
+<tr><td><b>What is in the air</b></td><td>Tossed coins</td><td>They drift by themselves</td></tr>
+</tbody></table></div>
+<p>Already in the table today: race, sex, height, fighting style and damage type.</p>
+<h2>From Haiku</h2>
+<p>Haiku gets those columns together with the picture, and answers with places.</p>
+<div class="tw"><table><thead><tr><th>What it marks</th><th>Used for</th></tr></thead><tbody>
+<tr><td><b>The body</b>: 13 points, or “hidden”</td><td>Hits, bubbles, stars, breath, breathing</td></tr>
+<tr><td><b>Trails</b>: where each weapon is held, where its blade or head begins, its tip, and the tip halfway through the swing</td><td>The sweep behind it</td></tr>
+<tr><td><b>Which hand holds it</b>, and whether it changes hands</td><td>No trail jumping across the body</td></tr>
+<tr><td><b>Where a shot, a spell or a breath leaves</b></td><td>The arrow, ball or flame starts there</td></tr>
+<tr><td><b>What glows on the weapon</b></td><td>A fire axe smoulders on its head only</td></tr>
+<tr><td><b>Where something is struck</b></td><td>Chips, sparks, dust</td></tr>
+<tr><td><b>The curve of what pours</b>: start, middle, end</td><td>Running tea or water</td></tr>
+<tr><td><b>Where the others and the flying things are</b></td><td>A box round each</td></tr>
+<tr><td><b>In front or behind the body</b></td><td>A glow on the right side of the person</td></tr>
+<tr><td><b>The eyes</b>, open or shut</td><td>Glow and tears. The drawing often differs from the text here, so the table is no use</td></tr>
+<tr><td><b>What hangs</b>: hair, cape, tail, wing, chain</td><td>It swings</td></tr>
+<tr><td><b>What needs a particle effect</b>: anything that would keep moving, shining, drifting or falling by itself</td><td>37 kinds, from flames, steam and tears to music notes, petals and coins. If none fits, Haiku writes its own word</td></tr>
+<tr><td><b>What stands still</b>: the planted foot, the anvil, the stool</td><td>Nobody jumps between two pictures</td></tr>
+<tr><td><b>What the drawing changed</b></td><td>If the artist left something out or added something, the picture wins</td></tr>
+</tbody></table></div>
+<h2>By code, without asking anybody</h2>
+<p>The cut-out, the ground line, the true height from the table, the full shape of a sweep, a sword tip resting on the floor, and a check that every point lies on the drawing.</p>
+<h2>Pictures the player has drawn in the game</h2>
+<p>These have no table of ours, but the same steps should work. This is the design; it has not been tried on such a picture yet.</p>
+<ol><li>The AI already writes the 14 poses before anything is drawn. It fills in the same columns in that same answer, so there is no extra call.</li><li>If the player edits a pose, one small text call fills the columns in again.</li><li>The picture is drawn and cut out.</li><li>The same question goes to the game’s own cheap AI that looks at pictures.</li><li>The same code checks the answer.</li><li>If a point is missing or makes no sense, the game uses a plain effect in the middle of the body or weapon instead of a wrong one. So an effect never breaks a picture.</li></ol>
+{{RESULT}}

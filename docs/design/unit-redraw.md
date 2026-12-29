@@ -15,6 +15,8 @@ The build handover for v5's regenerate button (D-1215): what a unit stores, what
 
 **Start gate: open (2026-12-02).** Every pose source follows D-1103 point 864 (attack and wind-up effects at most a short burst at the hand or weapon; point 865): the E-0206 writer rules, examples and `prompt-final.mjs` attack wording, E-0429 `write.py` and `pose-archetypes.json`, and the stored lines of the E-0354 merc table (479 attack lines rewritten), the E-0359 thrall table (261) and the E-0213 pose chart. Enemy pose lines are not yet fixed (section 8).
 
+**For v6: [live-pictures.md](live-pictures.md)** is the whole procedure as the final set was made (cutting, measuring and lining up are newer there).
+
 ## 1. Scope (D-1215)
 
 - **v5:** Redraw the splash and faces together. Keep the result, then redraw sprites from that splash in a separate step (D-1103 pts 1242, 1802). Art already in the game stays until a unit is regenerated (FT-063); a unit never regenerated keeps today's shared sheet by race, gender and top skill (`artKey`).
