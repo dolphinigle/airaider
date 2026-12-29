@@ -72,8 +72,8 @@ for k,name,bg,ink in F:
             if not os.path.exists(src): missing.append(i); pic='<figure><div class="no">Not drawn yet</div></figure>'
             else: pic=f'<figure><button style="background-image:url(home-{k}.webp);{place(i)}" aria-label="Enlarge"><img src="{web(src,i+".webp",1536,90)}" alt="{e["type"]}" loading="lazy"></button></figure>'
             act=e['act'].replace(people.SEAL,'').replace(people.EYES,''); act=people.g(act,s)
-            tag='<b class="nw">New</b>' if e['new'] else ''
-            ppl+=f'<div class="{"new1" if e["new"] else "old1"}">{pic}<p class="ty">{e["type"]} {tag}</p><p><b>{e["two"].replace("_"," ").capitalize()}</b>, {nm(e["body"]).lower()}</p><p>{e["who"]}</p><details><summary>Look and pose</summary><p>{plain(e["look"])}</p><p>{plain(e["clothes"])}</p><p>{act}</p></details></div>'
+            tag='<b class="nw">New</b>' if e['new']==people.ROUND else ''
+            ppl+=f'<div class="{"new1" if e["new"]==people.ROUND else "old1"}">{pic}<p class="ty">{e["type"]} {tag}</p><p><b>{e["two"].replace("_"," ").capitalize()}</b>, {nm(e["body"]).lower()}</p><p>{e["who"]}</p><details><summary>Look and pose</summary><p>{plain(e["look"])}</p><p>{plain(e["clothes"])}</p><p>{act}</p></details></div>'
         ppl+='</div>'
     ppl+='</article>'
 html=f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Faction envoys</title>
@@ -106,7 +106,7 @@ article{{background:var(--c);color:var(--t);padding:34px max(5vw,16px) 40px}}art
 </style></head><body>
 <header><h1>Faction envoys</h1><p>Four men and four women from each faction. Each faction has two kinds of envoy, and every person is made for a different taste.</p>
 <div class="sw" role="group" aria-label="View"><button aria-pressed="true">Full body</button><button aria-pressed="false">On the Embassy screen</button></div>
-<label class="on"><input type="checkbox" id="only"> Only the {sum(e["new"] for k in people.P for s in people.P[k] for e in people.P[k][s])} new ones</label>
+<label class="on"><input type="checkbox" id="only"> Only the {sum(e["new"]==people.ROUND for k in people.P for s in people.P[k] for e in people.P[k][s])} new ones</label>
 <nav>{"".join(f'<a href="#{k}" style="--c:{bg};--t:{ink}">{n}</a>' for k,n,bg,ink in F)}</nav></header>
 {ppl}
 <header><h3>The bodies, locked</h3></header>
