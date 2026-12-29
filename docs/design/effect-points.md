@@ -25,9 +25,9 @@ One cheap look by Haiku at every picture that needs it, once, so that the game k
 | **Decorations** | 157 | effect sources (each has one by design, pt 3775; the concept names it, so Haiku is asked only where it is), what sways, its foot on the ground | **done** (`v6/decorations/decorations.json`; [decorations.md](decorations.md)) |
 | **The lands** | 14, each in layers | what glows at night, running and glinting water, falls, smoke, where birds and ships pass; swaying trees ([land-and-sky.md](land-and-sky.md) "Polish for v6") | water masks for all and one glow mask are there; few enough to do by hand with Haiku's help |
 | **The foyers of the reveal** | 6 | every flame by itself, lamps, moonbeams, runes | **done by hand** (E-0744 `hall/`, [particles.md](particles.md) section 9, points 3811, 3814): accepted |
-| **The world map** | 1, with 225 landmarks | what lives seen from high above: smoke, fires, falls, lava, lamps, surf; glints on the sea, shadows of clouds | marked from the landmarks' texts, 447 marks (E-0744 `worldmap.py`), shown, waits for the designer |
-| **The title screen** | 1 | fires, candles, lamps, bottles, the smith's sparks | marked on the accepted painting (E-0744 `title.py`), shown, waits for the designer; again when the key art is drawn |
 | **The fort's screen at the gate** | a handful | the same, by hand | when the final pictures stand |
+
+**Never any effects** on art that looks drawn on paper: the world map, the title screen, woodcuts, the journal's and guides' drawings (point 3822).
 
 **Not part of it:** the captive's ankle cuff. It is worn on the reveal screen only (point 3754) and is placed when that screen is built ([concept-art.md](concept-art.md) FT-117).
 

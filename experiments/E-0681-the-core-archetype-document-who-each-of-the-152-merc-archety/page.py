@@ -8,10 +8,11 @@ for l in t.splitlines():
         m=re.match(r'### (.+?)(?: \((.+) only\))?$',l); cur=dict(n=m[1],g=m[2] or '',s=[]); G[-1][1].append(cur)
     elif cur is not None:
         if m:=re.match(r'\*\*(Who|Talks|Apart from):\*\* (.+)',l): cur[{'Who':'w','Talks':'t','Apart from':'a'}[m[1]]]=m[2]
+        elif m:=re.match(r'\*\*Voice, (him|her):\*\* (.+?)\\?$',l): cur.setdefault('v',{})[{'him':'man','her':'woman'}[m[1]]]=m[2]
         elif m:=re.match(r'- ([^:]+): "(.+)"$',l): cur['s'].append([m[1],m[2]])
 G=[g for g in G if g[1]]
 n=sum(len(g[1]) for g in G); assert n==199 and all(len(a['s'])==6 and a['w'] and a['t'] for g in G for a in g[1]),n
-(R/'tools/pools/archetypes.json').write_text(json.dumps({('thrall: ' if g[0].startswith('Thralls') else '')+a['n']:dict(kind='thrall' if g[0].startswith('Thralls') else 'merc',who=a['w'],talks=a['t'],apart=a.get('a',''),gender=a['g'] or 'any',family=g[0],lines=dict(a['s'])) for g in G for a in g[1]},ensure_ascii=False,indent=1))
+(R/'tools/pools/archetypes.json').write_text(json.dumps({('thrall: ' if g[0].startswith('Thralls') else '')+a['n']:dict(kind='thrall' if g[0].startswith('Thralls') else 'merc',who=a['w'],talks=a['t'],apart=a.get('a',''),gender=a['g'] or 'any',family=g[0],lines=dict(a['s']),voice=a.get('v',{})) for g in G for a in g[1]},ensure_ascii=False,indent=1))
 # the third button: the newest ones, for the designer's look (points 2774, 2776)
 NEW={'country soul','beast friend','reformed villain','chatterbox','hothead','envious one','soft-hearted sellsword','outsider','empty one','ancient one','crybaby','bard','bimbo','Oathbound','Repentant','Seasoned','Protector','Snitch'}
 for g in G:
