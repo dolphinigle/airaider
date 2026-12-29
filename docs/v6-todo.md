@@ -23,7 +23,7 @@ Left:
 | | What | How many | Where it stands |
 |---|---|---|---|
 | B1 | **Sprites of the mercs and thralls** | 4,951 sheets, and 510 big pictures of fighting thralls | in work ([E-0710](../experiments/E-0710-the-cast-mended-varied-work-pictures-fewer-bells-the-missing/README.md)) |
-| B6 | **Newspaper pictures:** adverts, small news, large pictures for quiet weeks, each with its line of text | 200, 100 and 50 | to do: first the table (FT-147, woodcuts.md section 4) |
+| B6 | **Newspaper pictures:** adverts, small news, large pictures for quiet weeks, each with its line of text | about 10 adverts for now, more when needed (pt 3720) | drawn; waits for the designer ([E-0735](../experiments/E-0735-newspaper-adverts-for-v6-the-first-ten/README.md)) |
 | B7 | **Decorations for the fort,** in the fort's own style | 48 or more | to do (FT-145) |
 | B11 | **Pictures for the epithet events** | 237 | in work, the same session as B12 ([E-0553](../experiments/E-0553-the-event-list-from-scratch-4-000-events-dealt-by-place-tone/README.md)) |
 
