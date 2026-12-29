@@ -622,4 +622,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0743](E-0743-a-name-for-every-pair-of-archetypes-for-the-game-without-ai/) | A name for every pair of archetypes, for the game without AI | lab | done | "Yes: one line an archetype (a describing word, a noun) names all 26,952 ordered pairs; 32 exceptions by hand. Accepted (point 3801)." | 2026-12-29 |
 | [E-0745](E-0745-voices-for-the-13-new-personalities-3-new-dispositions-and-3/) | Voices for the 13 new personalities, 3 new dispositions and 3 missing genders | lab | running |  | 2026-12-29 |
 | [E-0746](E-0746-which-traits-lead-to-the-13-new-personalities-and-the-dispos/) | Which traits lead to the 13 new personalities, and the disposition each has as a thrall | lab | running |  | 2026-12-29 |
+| [E-0747](E-0747-gemini-voices-against-openai-s-and-how-far-they-can-be-pushe/) | Gemini voices against OpenAI's, and how far they can be pushed | lab | running |  | 2026-12-29 |
 <!-- index:end -->

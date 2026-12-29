@@ -1510,3 +1510,10 @@ The designer, verbatim: "add todo after this: the envoy dialogue at quest start 
 - **The rules, the accepted lines, how many and how to write them:** [E-0725 README](../experiments/E-0725-faction-envoys-and-leaders-for-v6-who-they-are-then-their-pi/README.md) step 4. **The personalities:** [factions.artifact.html](design/factions.artifact.html). **The scene:** [concept-art.md](design/concept-art.md), "The envoy speaks".
 - **The lines:** the envoys' in E-0725 `openings.jsonl` (by place, in the order of its quest texts), the mercs' in E-0684 `final/`.
 - **To build in v6:** the envoy speaks, then a merc of the squad answers, before the first stop. A quest of ordinary people has no envoy and no such scene (point 3761). AI on: one call writes both, from the quest's text, the envoy's personality and the merc's archetype entry.
+
+## FT-175: Music made by Google's Lyria, maybe later
+
+The designer (2026-12-29), verbatim: "also it seems lyria is pretty cheap and decent for generating music?"; then "just add it, but it seems the music quality is not great actually, kinda random noises mixed in".
+
+- **Not now.** The game's music is chosen and stays; this is for a gap no licensed piece fills. Listen again when a better Lyria comes.
+- The models our Gemini key lists today: `lyria-3.5`, `lyria-4`, and two previews of `lyria-3`. Not tried, and the price and the terms for a sold game not checked. The other ways to make music with AI: [E-0377](../experiments/E-0377-ai-music-for-the-game-options-survey/README.md).
