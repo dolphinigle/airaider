@@ -30,7 +30,7 @@ E-0658's tested reader (its prompt, one Haiku call a row of the sheet, answers k
 
 ## The read of everybody
 
-**Running since 21:28 on 29 December 2026 on the final list of effects** ([particles.md](../../docs/design/particles.md), accepted that evening through folder 4's session: "ok looks great!"). It had run from 18:46 to 18:56 with the older words and was paused for the list; those 52 people are read again, their old answers are in `raw/raw2-old-words`, `raw/data2-old-words`. `raw/STOP-read` stops it; wait until the unit has ended before taking that file away.
+**Running since 21:23 on 29 December 2026 on the final list of effects** ([particles.md](../../docs/design/particles.md), accepted that evening through folder 4's session: "ok looks great!"). It had run from 18:46 to 18:56 with the older words and was paused for the list; those 52 people are read again, their old answers are in `raw/raw2-old-words`, `raw/data2-old-words`. `raw/STOP-read` stops it; wait until the unit has ended before taking that file away.
 
 **The place of an effect is asked as a box and a starting spot** (Claude's mending, the same evening): "at where it starts" with a width and height was answered as the box's corner for most large effects and as its middle for many small ones, which no code can tell apart. On ten people Haiku found 30 of 43 boxes right before and 45 of 48 after (six of those it marked wrong for not knowing the staff sputters flowers; Claude's count). Answers with the old form: `raw/raw2-corner-boxes`.
 
