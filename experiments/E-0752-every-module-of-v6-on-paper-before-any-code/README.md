@@ -2,10 +2,10 @@
 id: E-0752
 title: Every module of v6 on paper before any code
 date: 2026-12-30
-status: running
+status: done
 type: research
 question: Does every rule of the game have one place in the 25 modules, and what about the game is still undecided?
-verdict:
+verdict: "yes: 25 modules on 24 pages, every name with one owner; the seven open questions answered (point 3863)"
 decisions: []
 commit:
 ---
