@@ -152,7 +152,7 @@ Every Claude call runs through the local `claude` CLI on the subscription login 
 | Later: the zero-context read of every rendered prompt | Opus at low (pt 1720) |
 | Drawing: splash, then the sheet with the splash as reference | the Codex subscription, `codex exec -m gpt-6.2-sol` driving its image tool (the image model behind it is not ours to pick; pt 1689) |
 | Picture checks (size, separator, crop, face alpha, sprite key) | code |
-| The vision read (sheet height, effect anchors, egregious mistakes) | Haiku when Claude runs it, Luna when the designer runs Codex; never Opus, Sonnet or the session itself (pts 807, 1691) |
+| The vision read (sheet height, effect anchors, the offset of the work and attack pairs, egregious mistakes) | Haiku when Claude runs it, Luna when the designer runs Codex; never Opus, Sonnet or the session itself (pts 807, 1691) |
 | Re-rolls on the final set | Claude proposes, the designer picks |
 
 ### One table, start to finish (the runbook; pts 1749, 1757, 1769, 1771, 1774)
@@ -655,7 +655,7 @@ Shares in % of a gender's looks, to one decimal. **Source:** E-0564 `distributio
 
 - **Who runs each step:** [section 2](#who-runs-each-step-pt-1720).
 - **Codex subscription:** one fresh `codex exec` call per image, the prompt file passed word for word (E-0553 `draw.sh` pattern; pt 1689). Splash first, then the sheet with the splash as reference.
-- **Checks** (pts 1692, 1701): code first (size, separator position, panel crop, opacity to the edges, keyed share, edge touches). A vision read only when a function needs it: the sheet's height and particle-effect anchors. Egregious mistakes piggyback on that one read (an extra arm, a missing hand, broken anatomy, real clipping, a visible genital; D-1251, D-1266). No read for quality alone, so no splash or face read. Haiku when Claude runs it, Luna when the designer runs Codex (pt 1691).
+- **Checks** (pts 1692, 1701): code first (size, separator position, panel crop, opacity to the edges, keyed share, edge touches). A vision read only when a function needs it: the sheet's height and particle-effect anchors. The same read finds how far the second picture of a pair (work; wind-up and attack) must be moved so the unit does not jump (FT-171, pt 3686). Egregious mistakes piggyback on that one read (an extra arm, a missing hand, broken anatomy, real clipping, a visible genital; D-1251, D-1266). No read for quality alone, so no splash or face read. Haiku when Claude runs it, Luna when the designer runs Codex (pt 1691).
 - **No re-rolls on a placeholder run**; on the final set Claude proposes re-rolls and the designer picks (memory).
 - **Refusals** are held, never reworded around the filter (D-1259); "slave", stacked sultry cues, and a gag plus chains together have drawn refusals (pts 245, 314, 1599).
 - **Install** only passing art; keep native sources, prompts and receipts; archive originals (D-1269).
