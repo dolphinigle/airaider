@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><title>What the envoys say</title>
 <meta name="claude:search" content="The Embassy screen of the game Fort Misfits with its envoy speaking, and the greetings of nine fantasy factions. Pick a faction and how much it likes you, and its envoy says a random line in front of a painted view of their home. A second tab lists the names of every trust level for each faction. Also known as faction reputation levels, envoy dialogue browser.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Alegreya+Sans:wght@400;500;700&family=Merriweather:wght@900&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#efe9dc,#1d1813);--ink:light-dark(#23201b,#f2ead9);--mut:light-dark(#5c5549,#c3b69c);--card:light-dark(#fbfaf7,#2a231b);--line:light-dark(#cfc6b4,#4a3f33)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -36,12 +36,16 @@ th,td{padding:12px;text-align:left;border:1px solid var(--line);line-height:1.2}
 .scene.in .home{animation:home .45s ease-out both}.scene.in .who{animation:who .6s .45s cubic-bezier(.2,.8,.3,1) both}.scene.in .bub,.scene .bub.pop{animation:pop .32s 1.05s cubic-bezier(.3,1.6,.5,1) both;transform-origin:100% 60px}.scene .bub.pop{animation-delay:0s}
 @keyframes home{from{opacity:0;transform:scale(1.05)}}@keyframes who{from{opacity:0;transform:translateX(38%)}}@keyframes pop{from{opacity:0;transform:scale(.3)}}
 @media(max-width:760px){.scene.in .bub,.scene .bub.pop{transform-origin:68% 100%}}@media(prefers-reduced-motion:reduce){.scene *{animation:none!important}}
-.six{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:8px 24px}.six h3{margin:0}.six .pic{margin:8px 0 24px}
+.woods{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:20px 28px;margin:20px 0 36px}.woods h3{margin:0 0 6px;font:700 20px Alegreya,Georgia,serif}
+.wood{position:relative;background:#f7dbb9;padding:12px 10px;border:1px solid var(--line);overflow:hidden}.wood>div{position:relative}.wood img{display:block;width:100%;mix-blend-mode:multiply}
+.wood span{position:absolute;display:flex;align-items:center;justify-content:center;text-align:center;text-wrap:balance;font-family:Merriweather,Georgia,serif;font-weight:900;line-height:1.08}
+#wst{margin-top:12px;border-top:1px solid var(--line)}#wst [aria-pressed=true]{background:light-dark(#23201b,#e8c25a);color:light-dark(#fff,#23201b)}
 [hidden]{display:none!important}
 @media(max-width:760px){.fac{grid-template-columns:repeat(3,minmax(0,1fr))}.fac button{border-radius:4px}.scene{height:560px}.scene .who{right:-12%;height:74%}.bub{top:16px;left:16px;width:calc(100% - 32px);font-size:20px}.bub::after{right:28%;top:100%;border:8px solid transparent;border-top:14px solid #493a29}.again{left:16px}.st{grid-template-columns:repeat(3,minmax(0,1fr))}.st button{border-bottom:1px solid var(--line)}.all{columns:1}table{font-size:14px;min-width:860px}}
 </style></head><body>
 <div class="w"><header><h1>What the envoys say</h1><nav class="tabs"><button id="t-screen">The screen</button><button id="t-talk">Greetings</button><button id="t-names">Names of trust</button></nav></header></div>
-<main id="screen" hidden><div class="w"><h2>Six looks for the big name</h2><p class="sub">Press one to see it on the whole screen.</p><div class="six"><div><h3>1. Letters only</h3><button class="pic" data-big="img/head-letters.webp"><img src="img/crop-letters.webp" alt="The paper sheet of the Northern Jarldom with Shipmate as its heading: Letters only"></button></div><div><h3>2. Woodcut scene</h3><button class="pic" data-big="img/head-frieze.webp"><img src="img/crop-frieze.webp" alt="The paper sheet of the Northern Jarldom with Shipmate as its heading: Woodcut scene"></button></div><div><h3>3. Shield</h3><button class="pic" data-big="img/head-shield.webp"><img src="img/crop-shield.webp" alt="The paper sheet of the Northern Jarldom with Shipmate as its heading: Shield"></button></div><div><h3>4. Ship’s nameplate</h3><button class="pic" data-big="img/head-plank.webp"><img src="img/crop-plank.webp" alt="The paper sheet of the Northern Jarldom with Shipmate as its heading: Ship’s nameplate"></button></div><div><h3>5. Sealed paper</h3><button class="pic" data-big="img/head-seal.webp"><img src="img/crop-seal.webp" alt="The paper sheet of the Northern Jarldom with Shipmate as its heading: Sealed paper"></button></div><div><h3>6. Codex’s own idea</h3><button class="pic" data-big="img/head-free.webp"><img src="img/crop-free.webp" alt="The paper sheet of the Northern Jarldom with Shipmate as its heading: Codex’s own idea"></button></div></div></div>
+<main id="screen" hidden><div class="w"><h2>One woodcut for each faction</h2><p class="sub">The game writes the name. Press a number to see the name at that favour.</p><div class="st" id="wst"></div><div class="woods" id="woods"></div>
+<h2>On the screen</h2><p class="sub">Press the picture to see it large.</p><button class="pic"><img src="img/on-jarldom.webp" alt="The Embassy with the Northern Jarldom open; on the paper at the right Shipmate stands large between two longships"></button></div>
 <dialog id="big"><button aria-label="Close"><img alt=""></button></dialog></main>
 <main id="talk"><div class="w"><div class="fac" id="fac"></div>
 <div class="scene" id="scene"><img class="home" id="home" alt=""><img class="who" id="who" alt="The envoy"><div class="bub" id="bub" aria-live="polite"><b id="rank"></b><span id="say">Loading the lines…</span></div><button class="again" id="again">Another line</button></div>
@@ -58,6 +62,12 @@ const steps=k=>[...SHARED,...UP.map((u,i)=>[u,F[k].up[i]])];
 const el=(t,x,p)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;p&&p.append(e);return e};
 function say(){const R=(L[F[f].id]||{})[SK()]||[];let t=R[Math.floor(Math.random()*R.length)];if(R.length>1)while(t==last)t=R[Math.floor(Math.random()*R.length)];last=t;
  const b=$('say');b.textContent='';if(!t)return b.textContent='These lines are still being written.';t.split(' / ').forEach((x,i)=>{i&&b.append(document.createElement('br'));b.append(x)})}
+const W=/*W*/;let ws=6;
+function fit(){document.querySelectorAll('.wood span').forEach(e=>{let z=Math.floor(e.clientHeight*.9);do e.style.fontSize=z--+'px';while(z>9&&(e.scrollWidth>e.clientWidth||e.scrollHeight>e.clientHeight||e.firstChild.offsetWidth>e.clientWidth))})}
+function wood(){const st=$('wst');st.textContent='';steps(0).forEach(([v],i)=>{const b=el('button',null,st);el('b',lab(v),b);b.id='w'+i;b.setAttribute('aria-pressed',i==ws);b.onclick=()=>{ws=i;wood();$('w'+i).focus({preventScroll:true})}});
+ $('woods').textContent='';F.forEach((x,i)=>{const w=W[x.id];if(!w)return;const d=el('div',null,$('woods'));el('h3',x.name,d);const p=el('div',null,el('div',null,d));p.parentNode.className='wood';const m=el('img',null,p);m.src='img/wood-'+x.id+'.webp';m.alt='';m.style.aspectRatio=w.r;
+ const t=el('span',null,p);el('i',steps(i)[ws][1],t).style.fontStyle='normal';t.style.cssText=`left:${w.a*100+1}%;width:${(w.b-w.a)*100-2}%;top:2%;height:${w.h*100-3}%;color:${w.ink}`});fit()}
+addEventListener('resize',()=>$('screen').hidden||fit());document.fonts.ready.then(fit);
 const SK=()=>steps(f)[s][0];
 function face(){pic=Math.floor(Math.random()*2);$('who').src='img/'+F[f].id+(pic?'-w':'-m')+'.webp'}
 function draw(){const x=F[f];document.querySelectorAll('#fac button').forEach((b,i)=>b.setAttribute('aria-pressed',i==f));$('home').src='img/home-'+x.id+'.webp';
@@ -69,7 +79,7 @@ F.forEach((x,i)=>{const b=el('button',x.name,$('fac'));b.style.setProperty('--c'
 $('again').onclick=()=>{say();pop()};
 el('th','',$('hd'));[...SHARED.slice(3).map(x=>x[0]),...UP].forEach(u=>el('th',lab(u),$('hd')));
 F.forEach((x,i)=>{const r=el('tr',null,$('tb')),h=el('th',x.name,r);h.style.setProperty('--c',x.c);h.style.setProperty('--k',x.k);['Acknowledged','Trusted',...x.up].forEach(n=>el('td',n,r))});
-function tab(t){for(const k of['screen','talk','names']){$(k).hidden=k!=t;$('t-'+k).setAttribute('aria-pressed',k==t)}}
+function tab(t){setTimeout(()=>t=='screen'&&wood());for(const k of['screen','talk','names']){$(k).hidden=k!=t;$('t-'+k).setAttribute('aria-pressed',k==t)}}
 $('t-screen').onclick=()=>{tab('screen');history.replaceState(null,'','#screen')};document.querySelectorAll('.pic').forEach(b=>b.onclick=()=>{$('big').querySelector('img').src=b.dataset.big||b.firstChild.src;$('big').showModal()});$('big').onclick=()=>$('big').close();
 $('t-talk').onclick=()=>{tab('talk');enter();history.replaceState(null,'','#'+F[f].id)};$('t-names').onclick=()=>{tab('names');history.replaceState(null,'','#names')};
 function route(){const h=location.hash.slice(1),i=F.findIndex(x=>x.id==h);if(i>=0){f=i;face();draw();enter()}tab(h=='names'?h:i>=0?'talk':'screen')}

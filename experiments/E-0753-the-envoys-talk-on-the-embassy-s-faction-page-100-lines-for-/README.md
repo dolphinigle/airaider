@@ -31,6 +31,7 @@ Point 3865: about 100 lines for each faction and step, one picked at random when
 
 - **The screen:** `prompts/embassy-box.txt`, `embassy-bubble.txt`, `draw.sh`: Codex, 1672 x 941, given the accepted screen and the envoy's bubble on the quest screen. The bubble is picked (point 3871), without the ribbon: `embassy-bubble-2.txt`; `merge.py` sets the room and the ribbon "Shipmate" into the accepted screen, so that all else stays as it was.
 - **The step's name, big** (point 3873): `prompts/rank-sheet.txt` (a banner across the sheet), `rank-flag.txt` (the open flag), painted on `embassy-final.png`. The sheet is picked, the banner is not (point 3874): six other designs, `prompts/head-*.txt`, painted on `rank-sheet.png`.
+- **A coloured woodcut behind the name, one a faction** (points 3875, 3876): scenes `friezes.txt` from the factions' core page, prompts `friezes.py`, drawing `friezes.sh <key ...>` (through the art gate; the Jarldom's is an edit of the picked heading), the name set on it as live text `frieze_on.py`; the empty middle is measured by code (`cut`), about 40% of the width, 243 px of 658: "Shipmate" 52 px high letters, a long name on two lines 43 px.
 - **The page plays the opening** (point 3872): home, envoy, bubble; measured in the browser in that order, 1.4 s in all.
 - **Every line is read once** by a fresh reader (`embassy.py read`, `raw/read.log`); a failed one is written again.
 

@@ -15,4 +15,4 @@ t0=$(date +%s)
 timeout -k 30 900 codex exec -C "$work" -c project_doc_max_bytes=0 --ignore-user-config --ignore-rules --skip-git-repo-check --ephemeral --enable code_mode --enable image_generation -m gpt-6.2-sol \
   -c 'model_reasoning_effort="low"' -c 'forced_login_method="chatgpt"' -c 'model_provider="openai"' \
   -s danger-full-access "${img[@]}" -- "$brief" < /dev/null > "raw/logs/$id.out" 2> "raw/logs/$id.err"
-echo "$id $(( $(date +%s) - t0 ))s $(python3 -c "from PIL import Image;print(Image.open('raw/pics/$id.png').size)" 2>/dev/null || { echo 'NO IMAGE'; tail -3 "raw/logs/$id.out" "raw/logs/$id.err"; })"
+echo "$id $(( $(date +%s) - t0 ))s $(python3 -c "from PIL import Image;print(Image.open('raw/pics/$id.png').size)" 2>/dev/null || { echo 'NO IMAGE'; tail -n 3 "raw/logs/$id.out" "raw/logs/$id.err"; })"
