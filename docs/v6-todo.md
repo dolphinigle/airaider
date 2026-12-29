@@ -46,7 +46,10 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | | What | How many | Where it stands |
 |---|---|---|---|
 | B30 | **The 13 new personalities and 3 dispositions in the rules:** the traits that deal them, a temperament for their art | 16 | to do ([archetypes.md](design/archetypes.md), "For v6 they also need") |
-| B32 | **MAJOR: the particle system for Godot, and one Haiku pass over all art that needs effect points:** sprites (with height, no jumping between two pictures, loose parts), rooms, curios, the fort, the lands | about 20,000 pictures and sheets in 12 sets | the list of effects is final (pt 3796), the sprites are being read, the curios and decorations are marked. Left: the looks seen moving, one data format, the other sets: [particles.md](design/particles.md) section 8, [effect-points.md](design/effect-points.md) |
+| B32 | **Effect marks on the unit pictures:** where effects, trails and shots start | 6,212 merc and thrall sheets, 4,608 enemies, 72 envoys | *in work*: mercs and thralls (E-0738, folder 1's E-0737); then the enemies, then the envoys; [effect-points.md](design/effect-points.md) |
+| B33 | **Effect marks on the places:** the table says which, one look says where | 4,320 quest rooms, 438 fort rooms and front pieces, 85 in other seasons, 6 foyers of the reveal, title and world map, the last of the 14 lands | to do, after B32; the question is ready (E-0741 `places.py`) |
+| B34 | **The curios' effects by the table:** what moves before and after, what each skill sets off; clears the false "breath" and "glint" marks | 4,680 | to do (marked already, E-0676) |
+| B35 | **All marks in one data form,** old names turned into the new ones | every set above, and the 157 decorations | the form is written: [particles.md](design/particles.md) section 8; the converter when a set is finished |
 
 ## C. Future work
 
@@ -62,6 +65,13 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | C23 | **Small questions to settle when they are built:** which drawing the page of a unit with several skills gets, leans for the Contracts Office, whether body type is a trait with an effect | FT-127, FT-020, FT-008 |
 
 ### To build
+
+**For the implementor: start with the architecture, not with a screen or an effect** (the designer, pt 3800). *The steps are Claude's, from the records they name.*
+
+1. **Read:** [D-1230](decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) (what runs where, the folders, saving, the first milestone), [D-1268](decisions/D-1268-v6-has-no-perceptible-lag-a-responsiveness-budget-and-the-en.md) (nothing ever lags), [v6-rules.md](design/v6-rules.md) (the rules), [concept-art.md](design/concept-art.md) (the screens).
+2. **Write the architecture down before the code:** the parts and what each may know, the form of every data file (pictures, places, effects, sounds, texts, balance), how pictures are loaded and let go (C40), how a screen is built from shared pieces. Then look for what is missing or does not fit together, and ask the designer only what changes the game.
+3. **Build D-1230's first milestone:** one whole week, from the fort to the report, in the game and in the text version, with final art and few contents. Its four checks decide whether to go on.
+4. **Then the rows below, one system at a time.** The effects (C42) are one system like the others: [particles.md](design/particles.md) section 7.
 
 The game itself, from the accepted screens and rules. The designer's notes that no screen shows:
 
@@ -83,6 +93,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C22 | **The right icon for every workplace,** on every screen; the concept pictures often show a wrong one | concept-art.md "For every screen" (pt 3703) |
 | C21 | **The land round the fort in Godot:** the finished pictures (assets `v6/land`) moving in depth, running water, snow, rain, sandstorm, blizzard and falling ash, lights in the cities at night, ships and birds; and the Gate view for the squad's return | [land-and-sky.md](design/land-and-sky.md) (pts 3086, 3406); every step in E-0700's [HOWTO.md](../experiments/E-0700-the-land-round-the-fort-for-v6-ground-background-and-weather/HOWTO.md) |
 | C41 | **Decorations in the fort:** 157, won by goals and achievements; a slot in every room and in front of every wall between two rooms (the wall turns plain), unlimited copies of some, flipped left/right by the player, a moving effect on each | drawn, with their data in the assets repo `v6/decorations`; everything to know: [decorations.md](design/decorations.md) (pts 3785, 3790, 3797); the water wheel needs real moving water |
+| C42 | **The effects in Godot:** 59 kinds, the attacks with their elements, abilities, mods, enemy traits, battle items, weather, footsteps, building, moments | the list is final (pt 3796) and every look is described in words: [particles.md](design/particles.md) sections 2, 3, 5 and 7. One fight and one room first, moving, for the designer's eye; then the rest |
 
 ### To release
 

@@ -1,12 +1,12 @@
 # The one pass over all art: effect points for Godot (what is read, on which pictures)
 
-One cheap look by Haiku at every picture that needs it, once, so that the game knows where effects, lights and movement start (D-1103 point 3752). *The list is Claude's draft; it waits for the designer on [One pass over all art](https://claude.ai/artifact/Yc45oLY33J6fromo2o8tMC) (point 3757; source `effect-points-page/`).*
+One cheap look by Haiku at every picture that needs it, once, so that the game knows where effects, lights and movement start (D-1103 point 3752). Seen by the designer on [One pass over all art](https://claude.ai/artifact/Yc45oLY33J6fromo2o8tMC) (point 3757; source `effect-points-page/`).
 
 **The rule: a set gets its pass only when its pictures are final and its questions are complete.** Everything the game will ever want to know about a picture goes into the same look. Answers are kept as Haiku gave them, and code turns them into data, so a better rule needs no new look (E-0658). A picture drawn again gets its look again.
 
 ## Before the pass starts
 
-1. **The list of effect kinds is closed first: [particles.md](particles.md) (59 kinds and the attacks, final, point 3796).** v5's 39 kinds and 10 weathers stand in `v5/src/web/stage/particles.js`. A kind added later would mean a second look at everything. To do: hold it against the rooms, curios, lands and buildings of v6, and add what is missing.
+1. **The list of effect kinds is closed first: [particles.md](particles.md) (59 kinds and the attacks, final, point 3796).** v5's 39 kinds and 10 weathers stand in `v5/src/web/stage/particles.js`. A kind added later would mean a second look at everything. Held against sprites, rooms, curios, fort rooms and decorations (E-0741).
 2. **What each kind looks like in Godot** is made and shown to the designer (below). The look can still change after the pass; the kinds and points cannot.
 3. **A pilot of about 20 a set, drawn onto the pictures and moving,** before each bulk run. Known to check: Haiku gave 2,557 of 4,680 curios a "breath" and 1,212 a "glint", which looks like far too many; code can drop them without a new look.
 
@@ -33,7 +33,7 @@ One cheap look by Haiku at every picture that needs it, once, so that the game k
 
 **Later, when drawn:** rooms of tiers 5 and 6 (v6-todo C1), the nine men whose splash is drawn again.
 
-**Everything but the sprites, on one page for the designer (point 3787; Claude's draft, waiting):** [What else needs effects](https://claude.ai/artifact/WgrYCm2c75AzUqHUaoV1A7) (source `effect-points-page/needs/`).
+**Everything but the sprites, on one page for the designer (points 3787, 3796: accepted):** [What else needs effects](https://claude.ai/artifact/WgrYCm2c75AzUqHUaoV1A7) (source `effect-points-page/needs/`).
 
 - *New table columns first, filled from the concepts, then the look:* quest rooms (31% of 4,320 concepts name something that moves), fort rooms (always on, or only while somebody works), curios (before, after, what each skill sets off; this also cleans the marks, which have "breath" on 4,820 effects and "glint" on 1,315 over 9,360 pictures). Envoys (72 sheets of 14 pictures): the mercs' columns. Decorations have theirs (what moves).
 - *Only a table, no picture to mark:* 22 battle items, the states in a fight, the 12 quest mods, footsteps by the room's ground, weather, building and digging, moments on the screen. One table, then a moving demo, as with the weapons.
