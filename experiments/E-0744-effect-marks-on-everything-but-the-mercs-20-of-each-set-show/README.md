@@ -65,6 +65,7 @@ The designer (D-1103 point 3804): "oversee particle work. specifically, marking 
 - `lands.py`: every layer in summer and the deep ground in 437 pieces, 369 marks, 14 put out by the strict look. Pieces of 1,150 pixels are enough; 700 would have cost twice the looks.
 - `landpage.py` lays each land together at rest and turns the marks into the page's data: a mark on the sheet of cut-outs goes where that cut-out stands; what a nearer layer hides is left out; a river becomes glints on its own bluish pixels, never the stand-in for falling water.
 - `landplay.js`, day, night, deep underground: at night the painting is dimmed and blue, and what glows keeps its own light. By rule, not by mark (land-and-sky.md "Polish for v6"): fireflies (Marsh, Forest, Jungle), blowing sand (Desert, Savanna), northern lights (Tundra), ash and the glow pictures (Volcanic), drifting lights and 30 lit windows (Wasteland; Haiku named 48 windows).
+- **Point 3829:** two marks in 355 made no sense to the designer though the strict look had passed them: stains that "drip" and embers on a statue. `landpage.py` `wrong()` now reads the words: only water and ice drip; what is "in the air" is no spot. The Forest got falling leaves.
 
 ## The full run
 
@@ -74,5 +75,5 @@ The designer (D-1103 point 3804): "oversee particle work. specifically, marking 
 
 ## Next
 
-- The designer's word on the lands. Then: what winter freezes, and the lights of the dead city as a layer's own mask.
+- The lands: the designer's word on the three mended ones; then what winter freezes.
 - When a set is finished: 20 by chance shown, then all marks into the one data form with `light` (v6-todo B35).
