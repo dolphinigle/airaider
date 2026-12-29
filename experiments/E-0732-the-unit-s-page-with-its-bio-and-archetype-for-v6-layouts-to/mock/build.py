@@ -1,5 +1,5 @@
 """merc.html of E-0663 with a bio and an archetype, in three layouts -> unit.html. Usage: build.py
-The hash: #Silvan,2,a  person, strength of the paper, layout: a = the bio opens the paper, b = a Story page behind a second tab, c = the bio on the picture and the traits on the paper; ",story" after b opens its Story."""
+The hash: #Silvan,2,a  person, strength of the paper, layout: a = the bio opens the paper, b = a Story page behind a second tab, c = the bio on the picture and the traits on the paper; ai = a with the bio in italics; ",story" after b opens its Story."""
 import glob, json, os, re
 H = os.path.dirname(os.path.abspath(__file__)); s = open(glob.glob(H + '/../../E-0663*/mock/play/merc.html')[0]).read()
 B = {n: [a, b] for n, a, b in (l.strip().split('|') for l in open(H + '/story.txt') if l.strip())}
@@ -14,11 +14,14 @@ sub('</style></head>', '''/* E-0732: the bio and the archetype */
 .tabs{display:flex;gap:10px}.tabs button{height:54px;padding:0 26px;border:2px solid #8a6a3c;border-radius:10px;font-size:28px;font-weight:700;color:#2f2015}.tabs button[aria-selected=true]{background:var(--a);border-color:var(--a);color:#fffaf0;text-shadow:none!important}
 #story{position:absolute;left:912px;width:976px;top:112px;bottom:118px;display:grid;grid-template-columns:474px 468px;gap:0 34px;align-content:start}#story h3{font-size:28px;font-weight:800;color:var(--a);margin-bottom:10px}#story .bio{font-size:28px;line-height:1.32;margin-top:12px}#story .fr2{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px}#story .fr2 div{display:flex;align-items:center;gap:12px;font-size:23px;line-height:1.05}#story .fr2 img{width:78px;height:78px;border-radius:11px;border:3px solid #8a6a3c;object-fit:cover;object-position:50% 20%}#story .fr2 b{display:block}#story .me{display:grid;grid-template-columns:auto 1fr;gap:9px 16px;font-size:24px;line-height:1.15}#story .me i{font-style:normal;font-weight:800;color:#4f4232;white-space:nowrap}#story .ln{margin:24px 0 20px}
 #id .ar1{font-size:32px;color:#f3cf7c;margin-top:6px;white-space:normal}#id .bio{margin-top:14px;text-shadow:0 1px 2px #000,0 0 5px #000,0 0 10px #000}#id .pen:hover{background:#0008}
+/* flavour text (ui-language.md section 4, point 3663): dark grey, regular weight, no glow, in v6's own font, apart from the facts */
+@font-face{font-family:Mw;src:url(mw.woff2);font-weight:300 900}@font-face{font-family:Mw;src:url(mwi.woff2);font-weight:300 900;font-style:italic}
+#top.top-a .ar1{font:700 28px/1.1 Mw,Georgia,serif;color:#2f2015}#g #top.top-a .bio{font:400 21px/1.45 Mw,Georgia,serif;letter-spacing:0;color:#5c5c5c;text-shadow:none!important;max-width:900px;margin-top:0}#g.it #top.top-a .bio{font-style:italic}#top.top-a .hr{min-height:54px}
 #top .tg{flex:1;margin:0;width:auto!important}#g #top .tg span{color:#2f2015;border-color:#8a6a3c}#g #top.top-c .hr{align-items:flex-start}
 </style></head>''')
 sub('const show = i => {', 'const BIO = ' + json.dumps(B, ensure_ascii=False) + ''';
 const PEN = '<button class="pen" aria-label="Change the bio" title="Change the bio"><svg viewBox="0 0 24 24"><path d="M4 20l1-5L16 4l4 4L9 19z" fill="#e8b46a" stroke="#4d2a10" stroke-width="1.600" stroke-linejoin="round"/></svg></button>';
-let LAY = 'a', STORY = false; const up1 = t => t.replace(/(^|\\s)(?!and\\b|of\\b|in\\b)[a-z]/g, c => c.toUpperCase()), node = (t, a, h) => Object.assign(document.createElement(t), a, { innerHTML: h });
+let LAY = 'a', STORY = false; const setLay = l => { LAY = l[0]; g.classList.toggle('it', l[1] === 'i'); }; const up1 = t => t.replace(/(^|\\s)(?!and\\b|of\\b|in\\b)[a-z]/g, c => c.toUpperCase()), node = (t, a, h) => Object.assign(document.createElement(t), a, { innerHTML: h });
 // where the bio and the archetype go; the two columns of facts start below whatever stands on top, and grow tighter only when they must
 const lay = p => { const [ar, bio] = BIO[p.n], A = up1(ar), c1 = $('#c1'), c2 = $('#c2'), bt = $('#c2 .bt'), ed = p.kind === 'captive' ? '' : PEN, hd = $('#id .hd > div:last-child'), tg = $('.tg'), top = node('div', { id: 'top', className: 'top-' + LAY }, '<div class="hr"></div>'), hr = top.firstChild; g.insertBefore(top, c1);
   if (LAY === 'a') { hr.append(node('div', { className: 'ar1' }, A), bt); top.append(node('p', { className: 'bio' }, bio + ed)); }
@@ -31,7 +34,7 @@ const show = i => {''')
 sub("  const h = $('#id h1'); const lf =", "  lay(p); const h = $('#id h1'); const lf =")
 sub("$('.tg').style.width = Math.min(620, lf - 40) + 'px';", "for (const e of document.querySelectorAll('#id .tg, #id .bio')) e.style.width = Math.min(620, lf - 40) + 'px';")
 sub("[...document.querySelectorAll('#c1 *, #c2 *')]", "[...document.querySelectorAll('#c1 *, #c2 *, #top *, #story *')]")
-sub("const [H, sy] = decodeURIComponent(location.hash.slice(1)).split(','); if (sy) PAT = sy;", "const [H, sy, ly, st] = decodeURIComponent(location.hash.slice(1)).split(','); if (sy) PAT = sy; if (ly) LAY = ly; STORY = st === 'story';")
-sub("if (e.data?.pat) { PAT = e.data.pat; show(cur); }", "if (e.data?.pat) { PAT = e.data.pat; show(cur); } if (e.data?.lay) { LAY = e.data.lay; STORY = false; const i = PEOPLE.findIndex(p => p.n.startsWith(e.data.who)); show(i < 0 ? cur : i); }")
+sub("const [H, sy] = decodeURIComponent(location.hash.slice(1)).split(','); if (sy) PAT = sy;", "const [H, sy, ly, st] = decodeURIComponent(location.hash.slice(1)).split(','); if (sy) PAT = sy; if (ly) setLay(ly); STORY = st === 'story';")
+sub("if (e.data?.pat) { PAT = e.data.pat; show(cur); }", "if (e.data?.pat) { PAT = e.data.pat; show(cur); } if (e.data?.lay) { setLay(e.data.lay); STORY = false; const i = PEOPLE.findIndex(p => p.n.startsWith(e.data.who)); show(i < 0 ? cur : i); }")
 s = s.replace("<title>A mercenary's page</title>", '<title>The unit page with its bio</title>')
 open(H + '/unit.html', 'w').write(s)

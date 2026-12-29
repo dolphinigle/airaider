@@ -83,7 +83,7 @@ D | Infirmary's patients | Who lies in a bed, who treats them, the fee | screens
 D | Market | The building's own room and its upgrades | screens/building-18-market.jpg | The goods: see Market below | Market.tsx:204
 
 ## Before a quest
-D | Quest board | The week's quests as notices, side quests, the map | screens/quest-1-selection.jpg | | Board.tsx:593
+D | Quest board | The week's quests as notices, side quests, the map | screens/quest-1-selection.jpg | Its cards still show the old Woods and Wolfkin marks; use `factions/marks.png` (pt 3678) | Board.tsx:593
 D | Early board | Three quests | screens/quest-3-early-board.jpg | |
 D | A week of complications | Conditions, a faction's wish, conflicts, threats | screens/quest-4-complications.jpg | | Board.tsx:140
 N | A week with no quest | The empty board |  | No more concept art needed (pt 3308) | Map.tsx:154

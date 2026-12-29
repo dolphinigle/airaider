@@ -6,7 +6,7 @@ status: running           # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Where do the bio and the archetype go on a unit's page, so that nothing now on it is lost?
 verdict:                  # one line, filled in when done: the answer
-decisions: [D-1103]       # point 3666
+decisions: [D-1103]       # points 3666, 3679
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -34,4 +34,4 @@ In all three: a pencil changes the bio (v5, point 1047; not a captive's), and th
 
 ## Verdict
 
-Waits for the designer's pick.
+**A is picked** (D-1103 point 3679); its bio looked weird, in the facts' own font and ink. Round 2, same page: only A, the bio as flavor text (Merriweather, regular, `#5c5c5c`, no glow, at most 900 px wide), upright (`a`) or italic (`ai`). All 56 people measured again: 0 remarks in both. Waits for the designer's look. B and C stay in `mock/build.py` (hash `b`, `c`).
