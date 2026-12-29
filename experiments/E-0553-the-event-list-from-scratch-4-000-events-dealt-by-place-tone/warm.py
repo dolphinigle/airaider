@@ -34,4 +34,15 @@ def count(n=0):
         print('   by star', {s: f"{sum(T.get(i) == 2 for i, e, *_ in L if e.get('star') == s)}/{sum(e.get('star') == s for _, e, *_ in L)}" for s in (1, 2, 3, 4, 5)})
     random.seed(9)
     for t in (2, 1): [print(t, i, (p or {}).get('tone'), '|', (p or {}).get('mood'), '|', c['title'] + ':', c['text']) for i, e, c, p in random.sample([x for x in S if T.get(x[0]) == t], n)]
-if __name__ == '__main__': tag() if sys.argv[1] == 'tag' else tag(drawn(), 'drawn-') if sys.argv[1] == 'tagdrawn' else count(int((sys.argv + ['0'])[2]))
+def report():
+    """shares by star, in stories, drawn and not; then the 1★ events by how many of their stories are heartwarming, and by row"""
+    T = tags(); D = [x for x in drawn() if x[1]['id'][0] == 'e']; S = [x for x in stories() if x[1]['id'][0] == 'e']; seen = set(json.load(open(O + 'ids.json'))) | set(json.load(open(O + 'drawn-ids.json'))); assert all(x[0] in seen for x in D + S)
+    def line(n, L): t = [T.get(x[0], 0) for x in L]; print(f"{n:34} {len(L):6} stories | heartwarming {t.count(2):5} {t.count(2) / max(1, len(L)):6.1%} | could be {t.count(1):5} {t.count(1) / max(1, len(L)):6.1%}")
+    for name, L in (('drawn: mixed', [x for x in D if x[2]['v'] in (3, 4)]), ('drawn: men or women only', [x for x in D if x[2]['v'] in (1, 2)]), ('not drawn: men only', [x for x in S if x[2]['v'] == 1]), ('not drawn: women only', [x for x in S if x[2]['v'] == 2])):
+        line(name, L); [line(f'   {s}★', [x for x in L if x[1]['star'] == s]) for s in (1, 2, 3, 4, 5)]
+    E = collections.defaultdict(dict); [E[x[1]['id']].update({x[2]['v']: T.get(x[0], 0)}) for x in D + S]; ev = {e['id']: e for _, e, *_ in D + S}
+    for s in (1, 2, 3, 4, 5):
+        L = [v for i, v in E.items() if ev[i]['star'] == s]; print(f"{s}★ {len(L)} events: at least two of four stories heartwarming {sum(list(v.values()).count(2) >= 2 for v in L)}, at least one {sum(2 in v.values() for v in L)}, one that could be {sum(max(v.values()) == 1 for v in L)}; the good ones {sum(ev[i]['side'] == 'good' for i in E if ev[i]['star'] == s)}")
+    R = collections.defaultdict(list); [R[ev[i]['row']].append(2 in v.values()) for i, v in E.items() if ev[i]['star'] == 1]; [print(f'   1★ {len(L):5} {sum(L) / len(L):5.0%} {r}') for r, L in sorted(R.items(), key=lambda x: -len(x[1]))[:22]]
+    n = [x for x in drawn() if x[1]['id'][0] != 'e']; line('news and fame, drawn', n)
+if __name__ == '__main__': report() if sys.argv[1] == 'report' else tag() if sys.argv[1] == 'tag' else tag(drawn(), 'drawn-') if sys.argv[1] == 'tagdrawn' else count(int((sys.argv + ['0'])[2]))
