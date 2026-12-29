@@ -6,7 +6,7 @@ status: running           # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Where do the bio and the archetype go on a unit's page, so that nothing now on it is lost?
 verdict:                  # one line, filled in when done: the answer
-decisions: [D-1103]       # points 3666, 3679, 3683, 3689
+decisions: [D-1103]       # points 3666, 3679, 3683, 3689, 3691
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -34,4 +34,4 @@ In all three: a pencil changes the bio (v5, point 1047; not a captive's), and th
 
 ## Verdict
 
-**A is picked** (D-1103 point 3679); its bio looked weird, in the facts' own font and ink. Round 2, same page: only A, the bio as flavor text (Merriweather, regular, `#5c5c5c`, no glow, at most 900 px wide), upright (`a`) or italic (`ai`). All 56 people measured again: 0 remarks in both. Round 3 (point 3683): the archetype is flavor too, not a title, and both go to the bottom of the paper, under the facts; a full page cuts the bio to two lines, a click opens it. 0 remarks on all 56. The designer: "the artifact hangs": it fetched 32 MB before showing anything, with no word on it, and lost clicks made meanwhile. `page.py` now sends the shared pictures and one person first (about 6 MB), says Loading, and fetches the others when shown or quietly after; `shot.cjs` checks it over a 10 Mbit/s line (first person after 5.5 s). Round 4 (point 3689): the bio at the foot of the paper, the archetype at its bottom right without a label. Waits for the designer's look. B and C stay in `mock/build.py` (hash `b`, `c`).
+**A is picked** (D-1103 point 3679); its bio looked weird, in the facts' own font and ink. Round 2, same page: only A, the bio as flavor text (Merriweather, regular, `#5c5c5c`, no glow, at most 900 px wide), upright (`a`) or italic (`ai`). All 56 people measured again: 0 remarks in both. Round 3 (point 3683): the archetype is flavor too, not a title, and both go to the bottom of the paper, under the facts; a full page cuts the bio to two lines, a click opens it. 0 remarks on all 56. The designer: "the artifact hangs": it fetched 32 MB before showing anything, with no word on it, and lost clicks made meanwhile. `page.py` now sends the shared pictures and one person first (about 6 MB), says Loading, and fetches the others when shown or quietly after; `shot.cjs` checks it over a 10 Mbit/s line (first person after 5.5 s). Round 4 (point 3689): the bio at the foot of the paper, the archetype at its bottom right without a label. **Bio and archetype: "looks fine now" (point 3691).** Round 5: the workplace is an icon alone; the XP and Morale block as a woodcut, four designs on one sheet (`prompts/block-1.txt`, `draw.sh`, Codex, no API cost; picture `raw/pics/block-1.png`). Waits for the pick. B and C stay in `mock/build.py` (hash `b`, `c`).

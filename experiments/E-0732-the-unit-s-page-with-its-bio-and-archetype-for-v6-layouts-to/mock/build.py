@@ -36,5 +36,7 @@ sub("$('.tg').style.width = Math.min(620, lf - 40) + 'px';", "for (const e of do
 sub("[...document.querySelectorAll('#c1 *, #c2 *')]", "[...document.querySelectorAll('#c1 *, #c2 *, #top *, #story *')]")
 sub("const [H, sy] = decodeURIComponent(location.hash.slice(1)).split(','); if (sy) PAT = sy;", "const [H, sy, ly, st] = decodeURIComponent(location.hash.slice(1)).split(','); if (sy) PAT = sy; if (ly) setLay(ly); STORY = st === 'story';")
 sub("if (e.data?.pat) { PAT = e.data.pat; show(cur); }", "if (e.data?.pat) { PAT = e.data.pat; show(cur); } if (e.data?.lay) { setLay(e.data.lay); STORY = false; const i = PEOPLE.findIndex(p => p.n.startsWith(e.data.who)); show(i < 0 ? cur : i); }")
+for a, b in (("<span class=\"chip\">${im(`bd-${slug(p.work)}.webp`)}${p.work}</span>", "<span class=\"chip ico\" title=\"${p.work}\" aria-label=\"Works at the ${p.work}\">${im(`bd-${slug(p.work)}.webp`)}</span>"), ("<span class=\"chip\">${im('bd-brokers-hall.webp')}Broker's Hall</span>", "<span class=\"chip ico\" title=\"Broker's Hall\" aria-label=\"At the Broker's Hall\">${im('bd-brokers-hall.webp')}</span>")): sub(a, b)
+sub('</style></head>', '.chip.ico{padding:0 6px}.chip.ico img{width:38px;height:38px}</style></head>')
 s = s.replace("<title>A mercenary's page</title>", '<title>The unit page with its bio</title>')
 open(H + '/unit.html', 'w').write(s)
