@@ -1,0 +1,2229 @@
+{
+"iron-lantern": [
+{
+"name": "candle flame",
+"x": 50,
+"y": 33,
+"w": 12,
+"h": 8
+}
+],
+"travelers-coat-stand": [
+{
+"name": "lantern",
+"x": 89,
+"y": 33,
+"w": 21,
+"h": 19
+}
+],
+"three-candles": [
+{
+"name": "candle flame",
+"x": 15.5,
+"y": 15.8,
+"w": 9.5,
+"h": 8
+},
+{
+"name": "candle flame",
+"x": 49.5,
+"y": 5.6,
+"w": 12,
+"h": 8.8
+},
+{
+"name": "candle flame",
+"x": 83.3,
+"y": 15.8,
+"w": 10.5,
+"h": 8
+}
+],
+"weapon-rack": [
+{
+"name": "shield",
+"x": 69.6,
+"y": 61.7,
+"w": 37,
+"h": 47.7
+},
+{
+"name": "spear and sword blades",
+"x": 43.5,
+"y": 43,
+"w": 51,
+"h": 85.5
+}
+],
+"burning-black-armor": [
+{
+"name": "blue fire in the helmet",
+"x": 51,
+"y": 11,
+"w": 64,
+"h": 18
+}
+],
+"pot-of-lavender": [
+{
+"name": "flowers",
+"x": 52,
+"y": 21,
+"w": 93,
+"h": 38
+}
+],
+"suit-of-armor": [
+{
+"name": "breastplate",
+"x": 58,
+"y": 32,
+"w": 24,
+"h": 17
+},
+{
+"name": "helmet",
+"x": 59,
+"y": 15,
+"w": 23,
+"h": 15
+}
+],
+"clipped-deer-bush": [
+{
+"name": "deer",
+"x": 45,
+"y": 35,
+"w": 88,
+"h": 69
+}
+],
+"brass-oil-lamp": [
+{
+"name": "flame",
+"x": 10,
+"y": 6,
+"w": 16,
+"h": 12
+}
+],
+"porcelain-cabinet": [
+{
+"name": "glass doors",
+"x": 50,
+"y": 46,
+"w": 76,
+"h": 67
+}
+],
+"peacock-feather-vase": [
+{
+"name": "feathers",
+"x": 50,
+"y": 21,
+"w": 96,
+"h": 39
+},
+{
+"name": "vase",
+"x": 49,
+"y": 70,
+"w": 52,
+"h": 59
+}
+],
+"company-banner": [
+{
+"name": "crossbar",
+"x": 50,
+"y": 16,
+"w": 99,
+"h": 6
+}
+],
+"flower-column": [
+{
+"name": "flowers",
+"x": 50,
+"y": 21,
+"w": 98,
+"h": 42
+}
+],
+"bronze-hero": [
+{
+"name": "sword",
+"x": 20.5,
+"y": 17.5,
+"w": 21,
+"h": 29
+},
+{
+"name": "statue",
+"x": 51.5,
+"y": 51.5,
+"w": 92,
+"h": 97
+}
+],
+"stained-glass-arch": [
+{
+"name": "glass window",
+"x": 49.5,
+"y": 51.5,
+"w": 59,
+"h": 79
+}
+],
+"orange-tree": [
+{
+"name": "crown of leaves",
+"x": 50,
+"y": 29,
+"w": 99,
+"h": 57
+}
+],
+"golden-tapestry": [
+{
+"name": "tapestry",
+"x": 50.5,
+"y": 48.5,
+"w": 61,
+"h": 65
+}
+],
+"standing-torch": [
+{
+"name": "fire",
+"x": 50,
+"y": 14,
+"w": 92,
+"h": 28
+}
+],
+"green-tiled-stove": [
+{
+"name": "fire behind the door",
+"x": 50,
+"y": 71,
+"w": 32,
+"h": 20
+},
+{
+"name": "top of the stove",
+"x": 50,
+"y": 11,
+"w": 70,
+"h": 22
+}
+],
+"crystal-candelabra": [
+{
+"name": "candle flame",
+"x": 10.6,
+"y": 17,
+"w": 8,
+"h": 6
+},
+{
+"name": "candle flame",
+"x": 27.6,
+"y": 12.3,
+"w": 8,
+"h": 6.5
+},
+{
+"name": "candle flame",
+"x": 49.6,
+"y": 3.8,
+"w": 9,
+"h": 7.5
+},
+{
+"name": "candle flame",
+"x": 71.6,
+"y": 12.3,
+"w": 8,
+"h": 6.5
+},
+{
+"name": "candle flame",
+"x": 89.8,
+"y": 17,
+"w": 8,
+"h": 6
+},
+{
+"name": "crystal drops",
+"x": 50,
+"y": 48.8,
+"w": 90.8,
+"h": 22.5
+}
+],
+"little-water-wheel": [
+{
+"name": "falling water",
+"x": 41.5,
+"y": 41.5,
+"w": 41,
+"h": 65
+},
+{
+"name": "water in the basin",
+"x": 51,
+"y": 70.5,
+"w": 74,
+"h": 9
+},
+{
+"name": "wheel",
+"x": 49,
+"y": 46,
+"w": 62,
+"h": 52
+}
+],
+"copper-tea-urn": [
+{
+"name": "lid",
+"x": 50,
+"y": 18,
+"w": 45,
+"h": 14
+},
+{
+"name": "urn",
+"x": 49,
+"y": 35,
+"w": 78,
+"h": 48
+}
+],
+"golden-beehive": [
+{
+"name": "hive",
+"x": 50,
+"y": 34,
+"w": 68,
+"h": 54
+}
+],
+"vase-of-sunflowers": [
+{
+"name": "sunflowers",
+"x": 51.5,
+"y": 30,
+"w": 91,
+"h": 54
+}
+],
+"iron-winter-stove": [
+{
+"name": "glowing fire",
+"x": 47,
+"y": 62,
+"w": 52,
+"h": 20
+},
+{
+"name": "kettle spout",
+"x": 76,
+"y": 26,
+"w": 13,
+"h": 10
+}
+],
+"reading-chair": [
+{
+"name": "lamp",
+"x": 86,
+"y": 40,
+"w": 28,
+"h": 36
+}
+],
+"crane-screen": [
+{
+"name": "screen panels",
+"x": 50,
+"y": 50,
+"w": 99.6,
+"h": 99.4
+}
+],
+"barrel-table": [
+{
+"name": "candle flame",
+"x": 50,
+"y": 4,
+"w": 8,
+"h": 8
+}
+],
+"brass-telescope": [
+{
+"name": "front lens",
+"x": 9,
+"y": 9,
+"w": 10,
+"h": 15
+}
+],
+"great-drinking-horn": [
+{
+"name": "foam",
+"x": 30.5,
+"y": 22,
+"w": 59,
+"h": 44
+},
+{
+"name": "silver stand",
+"x": 49.5,
+"y": 76,
+"w": 75,
+"h": 48
+}
+],
+"mosaic-lamps": [
+{
+"name": "hanging lamp",
+"x": 19.0,
+"y": 39.3,
+"w": 37.3,
+"h": 44.5
+},
+{
+"name": "hanging lamp",
+"x": 50.5,
+"y": 59.2,
+"w": 38.6,
+"h": 21.3
+},
+{
+"name": "hanging lamp",
+"x": 81.5,
+"y": 40.5,
+"w": 36.0,
+"h": 45.0
+}
+],
+"wheel-of-fortune": [
+{
+"name": "candle flame",
+"x": 7,
+"y": 59,
+"w": 5.5,
+"h": 8.5
+},
+{
+"name": "candle flame",
+"x": 93,
+"y": 59,
+"w": 5.5,
+"h": 8.5
+},
+{
+"name": "wheel",
+"x": 50,
+"y": 48,
+"w": 82,
+"h": 67
+}
+],
+"five-floating-stars": [
+{
+"name": "star",
+"x": 49,
+"y": 8.4,
+"w": 41.5,
+"h": 16.2
+},
+{
+"name": "star",
+"x": 49,
+"y": 24.1,
+"w": 41.5,
+"h": 16.2
+},
+{
+"name": "star",
+"x": 49.8,
+"y": 39.8,
+"w": 40.8,
+"h": 16.5
+},
+{
+"name": "star",
+"x": 49.8,
+"y": 55.8,
+"w": 40.4,
+"h": 16.5
+},
+{
+"name": "star",
+"x": 49.8,
+"y": 72,
+"w": 40.4,
+"h": 16.4
+}
+],
+"ancient-urn": [
+{
+"name": "mouth of the urn",
+"x": 50,
+"y": 7,
+"w": 63,
+"h": 13
+}
+],
+"three-orbs": [
+{
+"name": "red orb",
+"x": 21.1,
+"y": 48.9,
+"w": 37.4,
+"h": 27.7
+},
+{
+"name": "blue orb",
+"x": 50.1,
+"y": 25.6,
+"w": 42.2,
+"h": 31.2
+},
+{
+"name": "gold orb",
+"x": 79.2,
+"y": 48.9,
+"w": 37.6,
+"h": 27.8
+}
+],
+"jeweled-egg": [
+{
+"name": "light inside the egg",
+"x": 50,
+"y": 40,
+"w": 56,
+"h": 30
+},
+{
+"name": "jewels",
+"x": 50,
+"y": 53,
+"w": 96,
+"h": 90
+}
+],
+"potion-shelf": [
+{
+"name": "potion bottle",
+"x": 26.3,
+"y": 31,
+"w": 20.9,
+"h": 18
+},
+{
+"name": "potion bottle",
+"x": 44.2,
+"y": 33.5,
+"w": 12,
+"h": 13.4
+},
+{
+"name": "potion bottle",
+"x": 56.7,
+"y": 30.8,
+"w": 12,
+"h": 18.5
+},
+{
+"name": "potion bottle",
+"x": 68.6,
+"y": 32,
+"w": 10,
+"h": 16
+},
+{
+"name": "potion bottle",
+"x": 80.3,
+"y": 31.8,
+"w": 11.6,
+"h": 16.5
+},
+{
+"name": "potion bottle",
+"x": 20.4,
+"y": 53.7,
+"w": 10.5,
+"h": 14.7
+},
+{
+"name": "potion bottle",
+"x": 33,
+"y": 52.8,
+"w": 13.7,
+"h": 16.5
+},
+{
+"name": "potion bottle",
+"x": 48.5,
+"y": 52.6,
+"w": 13.7,
+"h": 16.8
+},
+{
+"name": "potion bottle",
+"x": 63.5,
+"y": 53.5,
+"w": 13.7,
+"h": 15
+},
+{
+"name": "potion bottle",
+"x": 79.3,
+"y": 52.5,
+"w": 15.9,
+"h": 17
+},
+{
+"name": "potion bottle",
+"x": 22,
+"y": 72.8,
+"w": 15.3,
+"h": 16.7
+},
+{
+"name": "potion bottle",
+"x": 37,
+"y": 72.8,
+"w": 13.3,
+"h": 16.7
+},
+{
+"name": "potion bottle",
+"x": 50.2,
+"y": 75.3,
+"w": 9.9,
+"h": 11.7
+},
+{
+"name": "potion bottle",
+"x": 60.5,
+"y": 73,
+"w": 10.8,
+"h": 16.4
+},
+{
+"name": "potion bottle",
+"x": 72.4,
+"y": 73.1,
+"w": 11.8,
+"h": 16.2
+},
+{
+"name": "potion bottle",
+"x": 83.4,
+"y": 73.5,
+"w": 7.9,
+"h": 15.4
+},
+{
+"name": "middle shelf",
+"x": 50,
+"y": 62,
+"w": 76,
+"h": 3
+}
+],
+"fire-basket": [
+{
+"name": "fire",
+"x": 50,
+"y": 38,
+"w": 70,
+"h": 69
+}
+],
+"bright-parrot": [
+{
+"name": "parrot",
+"x": 47,
+"y": 40.5,
+"w": 86,
+"h": 81
+}
+],
+"red-silk-lamp": [
+{
+"name": "silk shade",
+"x": 50,
+"y": 22,
+"w": 98,
+"h": 44
+}
+],
+"black-thorn-lamp": [
+{
+"name": "red glass",
+"x": 50,
+"y": 27,
+"w": 60,
+"h": 24
+}
+],
+"red-hourglass": [
+{
+"name": "upper sand",
+"x": 50,
+"y": 41,
+"w": 54,
+"h": 20
+},
+{
+"name": "lower sand",
+"x": 50,
+"y": 78,
+"w": 58,
+"h": 14
+}
+],
+"iron-hound": [
+{
+"name": "lantern",
+"x": 85,
+"y": 34,
+"w": 29,
+"h": 32
+}
+],
+"black-roses": [
+{
+"name": "roses",
+"x": 50,
+"y": 28,
+"w": 99,
+"h": 55
+}
+],
+"serpent-fire-bowl": [
+{
+"name": "green fire",
+"x": 51,
+"y": 19,
+"w": 62,
+"h": 36
+}
+],
+"bronze-bull": [
+{
+"name": "fire at the nostrils",
+"x": 50,
+"y": 41,
+"w": 27,
+"h": 11
+},
+{
+"name": "back of the bull",
+"x": 50,
+"y": 45,
+"w": 60,
+"h": 30
+}
+],
+"bunch-of-red-roses": [
+{
+"name": "roses",
+"x": 49.5,
+"y": 23.5,
+"w": 97,
+"h": 47
+}
+],
+"nine-flags": [
+{
+"name": "flags",
+"x": 50,
+"y": 35,
+"w": 89,
+"h": 66
+}
+],
+"painted-elephant": [
+{
+"name": "lantern",
+"x": 61,
+"y": 16,
+"w": 35,
+"h": 31
+}
+],
+"tea-table": [
+{
+"name": "teapot",
+"x": 74,
+"y": 30,
+"w": 44,
+"h": 35
+}
+],
+"nine-colored-flower": [
+{
+"name": "petal",
+"x": 30,
+"y": 19,
+"w": 29,
+"h": 21
+},
+{
+"name": "petal",
+"x": 51,
+"y": 14,
+"w": 24,
+"h": 28
+},
+{
+"name": "petal",
+"x": 70,
+"y": 19,
+"w": 29,
+"h": 21
+},
+{
+"name": "petal",
+"x": 80,
+"y": 32,
+"w": 40,
+"h": 17
+},
+{
+"name": "petal",
+"x": 75,
+"y": 45,
+"w": 33,
+"h": 17
+},
+{
+"name": "petal",
+"x": 61,
+"y": 52,
+"w": 21,
+"h": 24
+},
+{
+"name": "petal",
+"x": 40,
+"y": 52,
+"w": 21,
+"h": 24
+},
+{
+"name": "petal",
+"x": 26,
+"y": 45,
+"w": 34,
+"h": 17
+},
+{
+"name": "petal",
+"x": 20,
+"y": 32,
+"w": 40,
+"h": 18
+},
+{
+"name": "middle of the flower",
+"x": 50,
+"y": 34,
+"w": 20,
+"h": 15
+}
+],
+"bronze-cannon": [
+{
+"name": "glowing fuse",
+"x": 86,
+"y": 14,
+"w": 18,
+"h": 18
+},
+{
+"name": "barrel",
+"x": 49,
+"y": 27,
+"w": 96,
+"h": 53
+}
+],
+"glass-dragon-lamp": [
+{
+"name": "flame",
+"x": 47,
+"y": 57,
+"w": 38,
+"h": 26
+},
+{
+"name": "dragon",
+"x": 50,
+"y": 44,
+"w": 98,
+"h": 87
+}
+],
+"bandits-treasure": [
+{
+"name": "gold and jewels",
+"x": 51.5,
+"y": 64.5,
+"w": 93,
+"h": 71
+}
+],
+"endless-campfire": [
+{
+"name": "fire",
+"x": 50.5,
+"y": 79,
+"w": 43,
+"h": 22
+},
+{
+"name": "pot",
+"x": 50.5,
+"y": 58,
+"w": 39,
+"h": 36
+}
+],
+"golden-cat": [
+{
+"name": "left eye",
+"x": 37,
+"y": 18,
+"w": 14,
+"h": 8
+},
+{
+"name": "right eye",
+"x": 63,
+"y": 18,
+"w": 14,
+"h": 8
+},
+{
+"name": "body",
+"x": 50,
+"y": 42,
+"w": 90,
+"h": 83
+}
+],
+"giant-jungle-flower": [
+{
+"name": "flower",
+"x": 50,
+"y": 25.5,
+"w": 99,
+"h": 50
+}
+],
+"moon-wolf": [
+{
+"name": "silver moon",
+"x": 55,
+"y": 17,
+"w": 50,
+"h": 34
+}
+],
+"honey-bear": [
+{
+"name": "honeycomb",
+"x": 66,
+"y": 42.5,
+"w": 42,
+"h": 35
+}
+],
+"giant-pearl-shell": [
+{
+"name": "pearl",
+"x": 50.3,
+"y": 47,
+"w": 28.3,
+"h": 22
+},
+{
+"name": "falling water",
+"x": 48.2,
+"y": 77.5,
+"w": 46,
+"h": 37
+}
+],
+"kings-throne": [
+{
+"name": "golden back of the throne",
+"x": 50,
+"y": 37,
+"w": 62,
+"h": 75
+},
+{
+"name": "seat",
+"x": 50,
+"y": 73,
+"w": 58,
+"h": 14
+}
+],
+"free-golden-bird": [
+{
+"name": "bird",
+"x": 70,
+"y": 25,
+"w": 58,
+"h": 49
+}
+],
+"little-volcano": [
+{
+"name": "mouth of the volcano",
+"x": 51,
+"y": 8,
+"w": 20,
+"h": 12
+},
+{
+"name": "lava stream",
+"x": 42.5,
+"y": 20.5,
+"w": 11,
+"h": 21
+},
+{
+"name": "lava stream",
+"x": 33,
+"y": 43,
+"w": 30,
+"h": 34
+},
+{
+"name": "lava stream",
+"x": 35.5,
+"y": 59.5,
+"w": 5,
+"h": 19
+},
+{
+"name": "lava stream",
+"x": 51,
+"y": 47,
+"w": 10,
+"h": 44
+},
+{
+"name": "lava stream",
+"x": 67.5,
+"y": 36,
+"w": 25,
+"h": 48
+},
+{
+"name": "lava stream",
+"x": 64.5,
+"y": 49.5,
+"w": 19,
+"h": 39
+}
+],
+"brass-planets": [
+{
+"name": "golden sun",
+"x": 50,
+"y": 32,
+"w": 44,
+"h": 37
+},
+{
+"name": "planets",
+"x": 51,
+"y": 34,
+"w": 96,
+"h": 51
+}
+],
+"butterfly-tree": [
+{
+"name": "butterflies",
+"x": 50,
+"y": 31,
+"w": 99,
+"h": 61
+}
+],
+"slime-bowl": [
+{
+"name": "green slime",
+"x": 51.4,
+"y": 40,
+"w": 83.7,
+"h": 46
+}
+],
+"vampire-candelabra": [
+{
+"name": "candle flame",
+"x": 14.8,
+"y": 24.2,
+"w": 5.8,
+"h": 8.0
+},
+{
+"name": "candle flame",
+"x": 31.1,
+"y": 15.7,
+"w": 5.7,
+"h": 8.3
+},
+{
+"name": "candle flame",
+"x": 50.2,
+"y": 5.0,
+"w": 6.3,
+"h": 10.0
+},
+{
+"name": "candle flame",
+"x": 69.1,
+"y": 15.7,
+"w": 5.7,
+"h": 8.3
+},
+{
+"name": "candle flame",
+"x": 85.2,
+"y": 24.2,
+"w": 5.8,
+"h": 8.0
+},
+{
+"name": "roses",
+"x": 47.9,
+"y": 66.6,
+"w": 41.0,
+"h": 22.3
+}
+],
+"devils-fire-bowl": [
+{
+"name": "fire",
+"x": 52,
+"y": 9,
+"w": 56,
+"h": 16
+}
+],
+"great-violet-eye": [
+{
+"name": "eye",
+"x": 50,
+"y": 23.6,
+"w": 79.3,
+"h": 46.7
+}
+],
+"haunted-well": [
+{
+"name": "mouth of the well",
+"x": 51,
+"y": 61,
+"w": 50,
+"h": 12
+}
+],
+"mossy-willow": [
+{
+"name": "hanging branches",
+"x": 48.5,
+"y": 39.5,
+"w": 87,
+"h": 63
+},
+{
+"name": "tub",
+"x": 50,
+"y": 83,
+"w": 79,
+"h": 32
+}
+],
+"golems-hand": [
+{
+"name": "floating light",
+"x": 53.5,
+"y": 14.5,
+"w": 41,
+"h": 29
+},
+{
+"name": "stone hand",
+"x": 51,
+"y": 44,
+"w": 97,
+"h": 68
+}
+],
+"swinging-crystal": [
+{
+"name": "crystal",
+"x": 50,
+"y": 57.5,
+"w": 30,
+"h": 41
+}
+],
+"pumpkin-tower": [
+{
+"name": "glowing face",
+"x": 49.6,
+"y": 24,
+"w": 26,
+"h": 12
+},
+{
+"name": "glowing face",
+"x": 49.6,
+"y": 47,
+"w": 37,
+"h": 15
+},
+{
+"name": "glowing face",
+"x": 49.6,
+"y": 71.5,
+"w": 40,
+"h": 17
+}
+],
+"marble-angel": [
+{
+"name": "left wing",
+"x": 19.5,
+"y": 38.3,
+"w": 33.4,
+"h": 75.5
+},
+{
+"name": "right wing",
+"x": 81.6,
+"y": 38.3,
+"w": 36.2,
+"h": 75.5
+}
+],
+"demons-perfume": [
+{
+"name": "stopper",
+"x": 50,
+"y": 12,
+"w": 37,
+"h": 24
+},
+{
+"name": "bottle",
+"x": 50,
+"y": 49,
+"w": 98,
+"h": 98
+}
+],
+"totem-pole": [
+{
+"name": "totem pole",
+"x": 50,
+"y": 50,
+"w": 98,
+"h": 100
+}
+],
+"dream-catcher": [
+{
+"name": "beads and web",
+"x": 50,
+"y": 32,
+"w": 50,
+"h": 41
+},
+{
+"name": "hanging feathers",
+"x": 50,
+"y": 76,
+"w": 70,
+"h": 48
+}
+],
+"dragon-lanterns": [
+{
+"name": "red lantern",
+"x": 16,
+"y": 40,
+"w": 31,
+"h": 20
+},
+{
+"name": "red lantern",
+"x": 61,
+"y": 50,
+"w": 30,
+"h": 17
+},
+{
+"name": "red lantern",
+"x": 83,
+"y": 35,
+"w": 33,
+"h": 20
+}
+],
+"lantern-palm": [
+{
+"name": "lantern",
+"x": 17,
+"y": 47,
+"w": 13,
+"h": 38
+},
+{
+"name": "lantern",
+"x": 27,
+"y": 48,
+"w": 4,
+"h": 27
+},
+{
+"name": "lantern",
+"x": 36.5,
+"y": 48,
+"w": 13,
+"h": 25
+},
+{
+"name": "lantern",
+"x": 62,
+"y": 44,
+"w": 13,
+"h": 40
+},
+{
+"name": "lantern",
+"x": 70.5,
+"y": 37,
+"w": 13,
+"h": 35
+},
+{
+"name": "lantern",
+"x": 84,
+"y": 44,
+"w": 11,
+"h": 40
+}
+],
+"gargoyle-fountain": [
+{
+"name": "falling water",
+"x": 50,
+"y": 46,
+"w": 8,
+"h": 32
+},
+{
+"name": "water in the basin",
+"x": 52,
+"y": 62,
+"w": 57,
+"h": 7
+}
+],
+"elven-light-tree": [
+{
+"name": "shining leaves",
+"x": 51.5,
+"y": 26.5,
+"w": 93,
+"h": 49
+}
+],
+"goblin-war-drum": [
+{
+"name": "torch flame",
+"x": 50,
+"y": 4.5,
+"w": 9,
+"h": 9.5
+},
+{
+"name": "torch flame",
+"x": 18,
+"y": 11.7,
+"w": 8.3,
+"h": 9.5
+},
+{
+"name": "torch flame",
+"x": 82,
+"y": 11.7,
+"w": 8.3,
+"h": 9.5
+},
+{
+"name": "torch flame",
+"x": 4.8,
+"y": 31.5,
+"w": 8.3,
+"h": 9
+},
+{
+"name": "torch flame",
+"x": 95.2,
+"y": 32.2,
+"w": 8.3,
+"h": 8.5
+},
+{
+"name": "torch flame",
+"x": 6,
+"y": 53.2,
+"w": 8.3,
+"h": 8.5
+},
+{
+"name": "torch flame",
+"x": 93.8,
+"y": 53.7,
+"w": 8.3,
+"h": 8
+}
+],
+"orc-war-banner": [
+{
+"name": "torch flame",
+"x": 16,
+"y": 49,
+"w": 10,
+"h": 12.5
+},
+{
+"name": "torch flame",
+"x": 83,
+"y": 49,
+"w": 10,
+"h": 12.5
+},
+{
+"name": "red banner",
+"x": 50,
+"y": 52,
+"w": 46,
+"h": 71.5
+}
+],
+"longship-prow": [
+{
+"name": "lantern",
+"x": 88,
+"y": 39,
+"w": 21,
+"h": 23
+}
+],
+"fairy-mushrooms": [
+{
+"name": "glowing mushroom caps",
+"x": 48.5,
+"y": 36,
+"w": 92.5,
+"h": 70.5
+}
+],
+"hooded-figure": [
+{
+"name": "violet flame",
+"x": 50,
+"y": 31,
+"w": 21,
+"h": 21
+}
+],
+"bone-candle-stand": [
+{
+"name": "green candle flame",
+"x": 50.5,
+"y": 4,
+"w": 5,
+"h": 7
+},
+{
+"name": "green candle flame",
+"x": 30,
+"y": 13,
+"w": 6.4,
+"h": 6.5
+},
+{
+"name": "green candle flame",
+"x": 70.2,
+"y": 13.8,
+"w": 6.4,
+"h": 6.5
+},
+{
+"name": "green candle flame",
+"x": 10.7,
+"y": 26,
+"w": 6.4,
+"h": 7
+},
+{
+"name": "green candle flame",
+"x": 89.6,
+"y": 26.5,
+"w": 6.4,
+"h": 6.8
+},
+{
+"name": "green candle flame",
+"x": 26.8,
+"y": 41.5,
+"w": 5.6,
+"h": 7
+},
+{
+"name": "green candle flame",
+"x": 73.4,
+"y": 42,
+"w": 5.6,
+"h": 7
+}
+],
+"painted-tent": [
+{
+"name": "glowing door of the tent",
+"x": 51,
+"y": 70,
+"w": 34,
+"h": 36
+}
+],
+"golden-rider": [
+{
+"name": "rider and horse",
+"x": 49,
+"y": 40,
+"w": 98,
+"h": 80
+}
+],
+"sword-on-a-hair": [
+{
+"name": "sword",
+"x": 50.5,
+"y": 56,
+"w": 29,
+"h": 59
+}
+],
+"bottled-storm": [
+{
+"name": "storm inside the bottle",
+"x": 50,
+"y": 58,
+"w": 82,
+"h": 58
+}
+],
+"sword-in-the-roses": [
+{
+"name": "roses",
+"x": 50,
+"y": 52.5,
+"w": 90,
+"h": 79
+},
+{
+"name": "sword",
+"x": 49,
+"y": 48,
+"w": 46,
+"h": 92
+}
+],
+"glass-serpent-cup": [
+{
+"name": "fangs",
+"x": 75,
+"y": 17,
+"w": 13,
+"h": 7
+},
+{
+"name": "cup",
+"x": 57,
+"y": 65,
+"w": 84,
+"h": 64
+},
+{
+"name": "snake",
+"x": 43,
+"y": 45,
+"w": 85,
+"h": 90
+}
+],
+"silver-torch-arm": [
+{
+"name": "fire",
+"x": 55,
+"y": 9,
+"w": 58,
+"h": 18
+},
+{
+"name": "silver arm",
+"x": 39,
+"y": 57,
+"w": 60,
+"h": 67
+}
+],
+"golden-sunrise": [
+{
+"name": "golden sun",
+"x": 50,
+"y": 27.5,
+"w": 100,
+"h": 55
+}
+],
+"marble-chess-table": [
+{
+"name": "chess pieces",
+"x": 50,
+"y": 21,
+"w": 85,
+"h": 42
+}
+],
+"emerald-clover": [
+{
+"name": "clover",
+"x": 50,
+"y": 31,
+"w": 98,
+"h": 61
+}
+],
+"pot-of-gold": [
+{
+"name": "rainbow",
+"x": 51,
+"y": 20,
+"w": 58,
+"h": 40
+},
+{
+"name": "gold in the pot",
+"x": 50,
+"y": 43,
+"w": 58,
+"h": 20
+}
+],
+"golden-seamed-vase": [
+{
+"name": "golden cracks",
+"x": 52,
+"y": 42,
+"w": 84,
+"h": 78
+}
+],
+"mountain-pine": [
+{
+"name": "rock",
+"x": 47.5,
+"y": 80.5,
+"w": 85,
+"h": 39
+},
+{
+"name": "pine",
+"x": 48,
+"y": 36,
+"w": 84,
+"h": 72
+}
+],
+"moonflower": [
+{
+"name": "flower",
+"x": 49.5,
+"y": 20.5,
+"w": 81,
+"h": 39
+}
+],
+"rainbow-prism": [
+{
+"name": "prism",
+"x": 50.4,
+"y": 20.8,
+"w": 28.4,
+"h": 40.5
+},
+{
+"name": "rainbow light",
+"x": 83,
+"y": 20.2,
+"w": 33,
+"h": 14.5
+}
+],
+"company-fireplace": [
+{
+"name": "fire",
+"x": 50,
+"y": 75,
+"w": 38,
+"h": 34
+},
+{
+"name": "golden rod",
+"x": 50,
+"y": 3.5,
+"w": 88,
+"h": 6
+}
+],
+"lonely-portal": [
+{
+"name": "blue light in the gate",
+"x": 50,
+"y": 57,
+"w": 52,
+"h": 73
+}
+],
+"golden-organ": [
+{
+"name": "golden pipes",
+"x": 50,
+"y": 32,
+"w": 84,
+"h": 49
+}
+],
+"little-lighthouse": [
+{
+"name": "light at the top",
+"x": 50,
+"y": 23.5,
+"w": 34,
+"h": 13
+}
+],
+"marble-unicorn": [
+{
+"name": "horn",
+"x": 88.5,
+"y": 7.5,
+"w": 23,
+"h": 15
+}
+],
+"feathered-mask": [
+{
+"name": "golden mask",
+"x": 51.7,
+"y": 49,
+"w": 55.5,
+"h": 26.5
+},
+{
+"name": "feathers",
+"x": 50,
+"y": 29.7,
+"w": 99.3,
+"h": 58.5
+}
+],
+"horn-of-plenty": [
+{
+"name": "mouth of the horn",
+"x": 50,
+"y": 48,
+"w": 44,
+"h": 46
+}
+],
+"giant-candle": [
+{
+"name": "flame",
+"x": 51,
+"y": 5,
+"w": 13,
+"h": 11
+},
+{
+"name": "dripping wax",
+"x": 50,
+"y": 49,
+"w": 83,
+"h": 78
+}
+],
+"winged-boots": [
+{
+"name": "boots with wings",
+"x": 50.5,
+"y": 33,
+"w": 99,
+"h": 66
+}
+],
+"patchwork-balloon": [
+{
+"name": "small fire",
+"x": 50,
+"y": 51,
+"w": 18,
+"h": 10
+},
+{
+"name": "balloon",
+"x": 49,
+"y": 25,
+"w": 98,
+"h": 50
+}
+],
+"silver-juggler": [
+{
+"name": "colored ball",
+"x": 22.3,
+"y": 4.5,
+"w": 13.6,
+"h": 8.2
+},
+{
+"name": "colored ball",
+"x": 9.8,
+"y": 14.2,
+"w": 14.1,
+"h": 8.5
+},
+{
+"name": "colored ball",
+"x": 79.2,
+"y": 4.5,
+"w": 14.3,
+"h": 8.5
+},
+{
+"name": "colored ball",
+"x": 91.3,
+"y": 14.2,
+"w": 13.9,
+"h": 8.5
+}
+],
+"snowy-mountain": [
+{
+"name": "clouds at the peak",
+"x": 57,
+"y": 18.5,
+"w": 70,
+"h": 19
+}
+],
+"candle-peacock": [
+{
+"name": "candle flame",
+"x": 50,
+"y": 2,
+"w": 2.5,
+"h": 4
+},
+{
+"name": "candle flame",
+"x": 35.3,
+"y": 6.7,
+"w": 2.5,
+"h": 5.5
+},
+{
+"name": "candle flame",
+"x": 64.6,
+"y": 6.7,
+"w": 2.5,
+"h": 5.5
+},
+{
+"name": "candle flame",
+"x": 23,
+"y": 12,
+"w": 2.5,
+"h": 6
+},
+{
+"name": "candle flame",
+"x": 76.5,
+"y": 12,
+"w": 2.5,
+"h": 6
+},
+{
+"name": "candle flame",
+"x": 13.4,
+"y": 20.5,
+"w": 2.5,
+"h": 6
+},
+{
+"name": "candle flame",
+"x": 86.2,
+"y": 20.5,
+"w": 2.5,
+"h": 6
+},
+{
+"name": "candle flame",
+"x": 5.2,
+"y": 32.5,
+"w": 2.5,
+"h": 6
+},
+{
+"name": "candle flame",
+"x": 94.1,
+"y": 32.5,
+"w": 2.5,
+"h": 6
+},
+{
+"name": "candle flame",
+"x": 10.9,
+"y": 46.5,
+"w": 2.5,
+"h": 5
+},
+{
+"name": "candle flame",
+"x": 87.4,
+"y": 46.5,
+"w": 2.5,
+"h": 5
+},
+{
+"name": "candle flame",
+"x": 19.6,
+"y": 56,
+"w": 2.5,
+"h": 5
+},
+{
+"name": "candle flame",
+"x": 81.1,
+"y": 56,
+"w": 2.5,
+"h": 5
+},
+{
+"name": "body",
+"x": 50.5,
+"y": 55,
+"w": 25,
+"h": 56
+}
+],
+"rocking-chair": [
+{
+"name": "furs on the chair",
+"x": 53.5,
+"y": 44,
+"w": 67,
+"h": 58
+}
+],
+"silver-owl": [
+{
+"name": "left eye",
+"x": 47.8,
+"y": 10.3,
+"w": 7,
+"h": 3.5
+},
+{
+"name": "right eye",
+"x": 61.4,
+"y": 10.3,
+"w": 7.5,
+"h": 4
+},
+{
+"name": "owl",
+"x": 44.2,
+"y": 26.4,
+"w": 58.9,
+"h": 52.2
+}
+],
+"blue-rose": [
+{
+"name": "blue rose",
+"x": 52,
+"y": 40,
+"w": 51,
+"h": 24
+}
+],
+"glass-sword": [
+{
+"name": "sword",
+"x": 50,
+"y": 40,
+"w": 60,
+"h": 80
+}
+],
+"amber-tiger": [
+{
+"name": "tiger",
+"x": 45,
+"y": 42,
+"w": 87,
+"h": 82
+}
+],
+"goblet-tower": [
+{
+"name": "running wine",
+"x": 49.5,
+"y": 31,
+"w": 55,
+"h": 58
+},
+{
+"name": "top goblet",
+"x": 50,
+"y": 15,
+"w": 32,
+"h": 30
+}
+],
+"three-gem-necklace": [
+{
+"name": "red gem",
+"x": 24,
+"y": 46,
+"w": 23,
+"h": 26
+},
+{
+"name": "blue gem",
+"x": 50,
+"y": 55,
+"w": 30,
+"h": 38
+},
+{
+"name": "green gem",
+"x": 76,
+"y": 46,
+"w": 23,
+"h": 25
+}
+],
+"golden-comet": [
+{
+"name": "head of the comet",
+"x": 28.5,
+"y": 30.5,
+"w": 17,
+"h": 15
+},
+{
+"name": "tail",
+"x": 60,
+"y": 19,
+"w": 80,
+"h": 38
+}
+],
+"balanced-stones": [
+{
+"name": "trickling water",
+"x": 50.5,
+"y": 44,
+"w": 39,
+"h": 68
+}
+],
+"songbird-tree": [
+{
+"name": "blossoms",
+"x": 50,
+"y": 35,
+"w": 86,
+"h": 66
+}
+],
+"glass-swans": [
+{
+"name": "flame",
+"x": 50,
+"y": 46,
+"w": 13,
+"h": 34
+},
+{
+"name": "swans",
+"x": 50,
+"y": 40,
+"w": 99,
+"h": 80
+}
+],
+"lightning-machine": [
+{
+"name": "gap between the copper balls",
+"x": 50,
+"y": 11.5,
+"w": 50,
+"h": 17
+}
+],
+"silver-music-box": [
+{
+"name": "silver dancers",
+"x": 50.5,
+"y": 45,
+"w": 89,
+"h": 32
+}
+],
+"golden-key": [
+{
+"name": "jewels in the handle",
+"x": 49.5,
+"y": 25,
+"w": 73,
+"h": 40
+},
+{
+"name": "key",
+"x": 50.5,
+"y": 50,
+"w": 87,
+"h": 100
+}
+],
+"brass-fox": [
+{
+"name": "lantern",
+"x": 87,
+"y": 50.5,
+"w": 22,
+"h": 31
+}
+],
+"floating-island": [
+{
+"name": "waterfall",
+"x": 49,
+"y": 53,
+"w": 11,
+"h": 38
+},
+{
+"name": "stone bowl",
+"x": 50,
+"y": 83,
+"w": 99,
+"h": 33
+}
+],
+"pile-of-trunks": [
+{
+"name": "lantern",
+"x": 50,
+"y": 14,
+"w": 28,
+"h": 27
+}
+],
+"red-fish-bowl": [
+{
+"name": "water in the bowl",
+"x": 47,
+"y": 40,
+"w": 80,
+"h": 52
+}
+],
+"golden-sedan-chair": [
+{
+"name": "lamp",
+"x": 9.6,
+"y": 32,
+"w": 13,
+"h": 16.5
+},
+{
+"name": "lamp",
+"x": 20.7,
+"y": 37,
+"w": 8.8,
+"h": 14
+},
+{
+"name": "lamp",
+"x": 79.6,
+"y": 37,
+"w": 8.4,
+"h": 14
+},
+{
+"name": "lamp",
+"x": 89,
+"y": 31.5,
+"w": 13,
+"h": 17
+}
+],
+"stone-knight": [
+{
+"name": "small flame",
+"x": 51,
+"y": 79,
+"w": 19,
+"h": 16
+}
+],
+"star-globe": [
+{
+"name": "glass ball",
+"x": 50,
+"y": 30,
+"w": 91,
+"h": 60
+}
+]
+}

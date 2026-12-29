@@ -1236,9 +1236,9 @@ The designer, verbatim: "btw add note for building later when we do the building
 
 ## FT-145 — v6: decorations for the rooms, one for every goal and achievement
 
-**Status:** in work, E-0740 · **Reported:** 2026-12-26
+**Status:** drawn, E-0740; to build in v6 · **Reported:** 2026-12-26
 
-**Now (points 3769, 3770):** made from scratch, 157, one a goal or achievement, standing in the rooms' slots and not on the walkways; in the people's style (point 3771), things a player would love in their room, a skill's reward made for that skill's room (point 3772), each with a particle effect (point 3775). What follows is the older plan.
+**All 157 are drawn and described (points 3769 to 3786, 3790): [decorations.md](design/decorations.md).** Open, the designer's: does a new company start with the decorations won in earlier ones? What follows is the older plan.
 
 The designer (D-1103 point 2833): "i suggest it should b ethe same with the fort (which is the same with sprites) so it all blends?" The accepted Decorate screen (E-0685) shows v5's 48 pictures as placeholders. The list: `v5/src/engine/data/decor.ts`; the style: [scene-art.md](design/scene-art.md#quest-curios), the sprites' own line, on transparency. The list can grow far beyond 48. Concept and art concept tables first (points 2831, 2832), size and price proposed before drawing. Near it: trophies from achievements (FT-062), decoration slots in buildings (FT-144). The menu's Relics icon is missing too (E-0670 has none; the mock uses a pot).
 
