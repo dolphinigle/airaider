@@ -1530,3 +1530,8 @@ The designer, 2026-12-29 (D-1103 point 3812): "(add todo to add this voice gener
 
 - **The designer:** "add todo for steam ensure we ahve versioning and version numbers".
 - *Claude's reading:* every build has its own number, shown in the game and named in crash reports; every save says which version made it, and an older save still opens after an update. How saves are kept: D-1230, "Saving, updates and release checks". In the core list: [v6-todo.md](v6-todo.md) C44.
+
+## FT-178: Envoys speak when their faction page opens (the designer, 2026-12-30)
+
+- **The designer:** "add todo: envoys should have 5-6 lines too randomly chosen when you open their faction page".
+- *Claude's reading:* written lines, one shown at random each time the page opens, in the envoy's bubble of the accepted Embassy screen (E-0753, D-1103 point 3878). To settle: 5 to 6 lines for each faction's envoys, him and her (18 sets, about 108 lines), or for each of the 72 envoys (about 430). Their voices are B39. In the core list: [v6-todo.md](v6-todo.md) B41.

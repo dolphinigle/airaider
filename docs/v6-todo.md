@@ -33,6 +33,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 |---|---|---|---|
 | B17 | **What a merc says at each curio** | every curio, by personality | parked: one line a personality serves for now (point 2881, E-0689) |
 | B22 | **Background stories for the game without AI:** a unit's bio, written beforehand | a huge number, to settle | to do (FT-172) |
+| B41 | **What the envoys say when you open their faction's page:** 5 to 6 lines each, one picked at random (FT-178) | about 108 lines by faction and sex, or about 430 for all 72 envoys | to do; their voices are B39 |
 
 ### Sounds
 
