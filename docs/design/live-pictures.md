@@ -26,7 +26,7 @@ The sheet is only drawn from a splash the player has kept: it copies that splash
 - **No bulge line in a picture drawn in play** (D-1103 point 1093).
 - **Say who anybody in the background is** (grown, bearded, unhurt), or the painter makes them up, children too. No young animals, no riding, no Christian crosses or churches: a "friar's habit" drew a cross three times, a "hooded robe" none.
 - **Sprite lines:** 8 to 16 words each, one clear moment. Work A and B, and wind-up and attack, are the two ends of **one** movement: same spot, same tool, same hand. [unit-art.md](unit-art.md) section 8.
-- **In the same answer the writer fills in what is in each picture** (point 3782): what is held, how they attack, what flies, what is worked on, what needs a particle effect, who else is there. The table says **what**, the vision model says **where** ([effect-points.md](effect-points.md) "The table or Haiku"). When the player edits a pose, one small text call fills it in again.
+- **In the same answer the writer fills in what is in each picture, by the rules of [sprite-columns.md](sprite-columns.md)**, which also say what the drawing leaves out (arrows in flight, trails, sparks) (points 3782, 3787): what is held, how they attack, what flies, what is worked on, what needs a particle effect, who else is there. The table says **what**, the vision model says **where** ([effect-points.md](effect-points.md) "The table or Haiku"). When the player edits a pose, one small text call fills it in again.
 - The writers' briefs and idea pools: [E-0646](../../experiments/E-0646-v6-sprite-concepts-and-art-lines-for-the-whole-unit-table/HOWTO.md) (`concept.md`, `art.md`, `pool/`); in code: `v5/src/unitart/write.ts`, `v5/server/unitart/sprites.ts`.
 
 ## 2. The splash
