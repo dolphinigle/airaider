@@ -23,3 +23,10 @@ One character, the tsundere woman of E-0747, Gemini 3.8, 88 clips; no tags in th
 - **Her twelve clips** by direction only, nothing spelled out, two takes.
 
 `trial.py` holds the texts; `batch.py send`, then `batch.py get` makes them through Google's Batch (the day's 100 single calls were used up); `page.py` builds the page and writes down what is heard.
+
+## Result
+
+Page, waits for the designer: https://claude.ai/artifact/FcBcK6gW4qDBqBZcP5Ddnz (slug `764982d8-44c0-4651-bff7-a79801268a1b`).
+
+- **Batch works for this:** 88 of 88 clips in about five minutes, made voice and directions kept, $0.02 for the sound.
+- What a second Gemini wrote down on hearing them (it is no judge of acting): the line kept its words in all 32 directed lines but for small sounds; "how it sounds" brings the most laughs, sighs and stammers, "what is happening" fewer; a noise spelled out was heard as a word three times of eight ("God!" for "Ngh!", "Yeah" for "Haaah!"); sobs are often written down as laughter, on the pilot's crybaby too.
