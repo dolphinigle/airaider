@@ -100,7 +100,7 @@ def fits(key):
 fit = dict(before=fits('before'), now=fits('traits')); print('fit two traits: 0, 1, 2, 3+ archetypes, %', fit)
 none = [p for p in itertools.combinations(T, 2) if opp[p[0]] != p[1] and not any(set(p) <= set(a['traits']) for a in A.values())]; print('pairs nobody has', len(none), none)
 rows = sorted(A.values(), key=lambda a: a['name'])
-(H/'data.json').write_text(json.dumps(dict(rows=rows, fit=fit, pairs=PAIRS, disp=disp, dwho={d: DOC['thrall: '+d]['who'] for d in disp}), ensure_ascii=False, indent=1))
+(H/'data.json').write_text(json.dumps(dict(rows=rows, fit=fit, none=none, pairs=PAIRS, disp=disp, dwho={d: DOC['thrall: '+d]['who'] for d in disp}), ensure_ascii=False, indent=1))
 # the accepted result: the game's data for v6, and the table at the end of the core document
 PICK = ['Perfectly trained', 'Gagged defiant', 'Gagged obedient', 'Seasoned']; art = json.loads((H/'dispositions.json').read_text())
 (R/'docs/design/archetypes-data.json').write_text(json.dumps(dict(
@@ -112,9 +112,9 @@ t = t[:t.index(mark)].rstrip('\n') if mark in t else t.rstrip('\n')
 own = lambda a: f" ({a['gender']} only)" if a['gender'] != 'any' else ' (elf and dragonkin only)' if a['races'] else ''
 t += '\n\n'+mark+"""
 
-**The thrall side is accepted, 2026-12-29 (D-1103 points 3813, @P@). The traits were done again after it (point 3818) and wait for the designer.** Made by E-0746 `build.py` from its `remap.txt`: change that file, never this table. The same as data for the game: [archetypes-data.json](archetypes-data.json).
+**The thrall side is accepted, 2026-12-29 (D-1103 points 3813, @P@). The traits were done again after it (points 3818, 3823) and wait for the designer.** Made by E-0746 `build.py` from its `remap.txt`: change that file, never this table. The same as data for the game: [archetypes-data.json](archetypes-data.json).
 
-- **The traits** are the first things you would say about the person, two to four each. They decide who can get an archetype: a merc's first archetype matches two of their traits when one does, else one. It never goes to a merc with a trait under "Never with", or with the opposite of one of its own traits.
+- **The traits** are the first things you would say about the person, two to four each. They decide who can get an archetype: the game tries to find a first archetype that matches two of a merc's traits; when none does, it deals one that matches one. It never goes to a merc with a trait under "Never with", or with the opposite of one of its own traits.
 - **As a thrall:** what being locked up does to this person, never how they talk. That is how a new archetype gets its disposition too.
 - **Four dispositions come only when the player picks them:** Perfectly trained, Gagged defiant, Gagged obedient, Seasoned.
 

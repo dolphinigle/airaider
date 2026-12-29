@@ -625,4 +625,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0746](E-0746-which-traits-lead-to-the-13-new-personalities-and-the-dispos/) | Which traits lead to the 13 new personalities, and the disposition each has as a thrall | lab | running |  | 2026-12-29 |
 | [E-0747](E-0747-gemini-voices-against-openai-s-and-how-far-they-can-be-pushe/) | Gemini voices against OpenAI's, and how far they can be pushed | lab | done | "Far better than OpenAI to the designer's ear; 3.8 chosen over the more expressive 3.1 for being consistent; spelled noises and tag plus spelling fail" | 2026-12-29 |
 | [E-0748](E-0748-one-character-by-voice-directions-how-much-to-tell-gemini-an/) | One character by voice directions: how much to tell Gemini, and sounds without tags | lab | running |  | 2026-12-29 |
+| [E-0749](E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/) | The voices of v6: which noises, and how every personality sounds | research | running |  | 2026-12-29 |
 <!-- index:end -->
