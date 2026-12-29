@@ -1,0 +1,831 @@
+{
+ "southerner-man/weapon-and-shield-3": {
+  "person": {
+   "kind": "merc",
+   "group": "weapon-and-shield",
+   "job": "Weapon and shield (Melee fighting style)",
+   "id": "weapon-and-shield-3",
+   "name": "Tribal hide-shield father",
+   "archetypeFamily": "daddy",
+   "twist": "A fatherly Tribal shield bearer who keeps young warriors behind his tall hide shield and laughs warmly.",
+   "personality": "warm, protective, jovial, patient, proud",
+   "expression": "broad warm laugh, crinkled eyes",
+   "face": "a Tribal face, deep brown skin, a broad nose, high round cheekbones, laugh lines, warm dark brown eyes, short black hair under a woven headring, a full greying beard",
+   "body": "bear",
+   "bodyText": "heavy bear build, broad shoulders, thick arms, a wide, firm, solid middle, deep brown skin over chest and back",
+   "mark": "",
+   "heightCm": 183,
+   "bulge": "large",
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "tufted collar with bare chest and breeches",
+   "clothes": "a thick ruff collar of mauve cow-tail tufts around the neck, bare broad chest and belly, snug knee-length ox-hide breeches with plains-sky beaded lacing down the side seams, a plain hide belt with nothing hanging from it, mauve tufted calf bands, bare feet",
+   "lowerGarment": "snug knee-length ox-hide breeches",
+   "palette": [
+    [
+     "ox hide brown",
+     "#8c4a2a"
+    ],
+    [
+     "plains sky",
+     "#5aa7d6"
+    ],
+    [
+     "tuft mauve",
+     "#c9a2bb"
+    ]
+   ],
+   "kit": "a short broad-bladed stabbing spear and a tall oval ox-hide shield with a sky-blue painted stripe",
+   "variant": "stabbing spear, tall hide shield",
+   "work": "Cooking: runs the mess hall's great stew pots and feeds the whole company",
+   "heritage": "tribal",
+   "skin": "brown",
+   "dress": "southern"
+  },
+  "splash": {
+   "id": "weapon-and-shield-3",
+   "plan": "Spear darting past his shield, youngsters safe behind",
+   "kind": "movement",
+   "shape": "thrust",
+   "low": false,
+   "eyes": "viewer",
+   "pose": "He stabs his short spear out past his tall shield, two nervous warriors sheltering behind him, laughing warmly, eyes on the viewer.",
+   "place": "In warm late afternoon, in drifting dust, by a thorn-fenced cattle yard of round huts.",
+   "out": "a thick ruff collar of mauve cow-tail tufts, snug knee-length ox-hide breeches with sky-blue beaded side lacing, a plain hide belt, mauve tufted calf bands, bare chest and belly, bare feet",
+   "kit": "a short stabbing spear and tall sky-blue-striped ox-hide shield",
+   "look": "deep brown skin, short black hair under a woven headring, a full greying beard, warm dark brown eyes, laugh lines, high round cheekbones",
+   "faces": [
+    "glancing back over his shoulder, smiling",
+    "chest-puffed grin, proud wet eyes",
+    "lips tight, one brow scolding",
+    "ducking, eyes squeezed, teeth showing"
+   ]
+  },
+  "sprites": {
+   "id": "weapon-and-shield-3",
+   "concept": {
+    "idle": "pats his big belly, leaning on his tall shield",
+    "sad": "strokes a young warrior's outgrown bead bracelet",
+    "leisure": "whistles through a grass blade between his thumbs",
+    "rest": "naps under his tall hide shield, toes poking out",
+    "talk": "tugs his greying beard, confessing a youthful blunder",
+    "angry": "plants fists on hips, foot tapping sternly",
+    "surprised": "ducks with arms over head, breeches seams splitting",
+    "celebrate": "belly-laughs, slapping his thigh with tears flowing",
+    "work": "teaching a recruit the stamping war dance",
+    "walk": "spear on right shoulder, shield on left arm",
+    "blow": "jabs the short spear around the shield's edge"
+   },
+   "art": {
+    "who": "Tribal African man, heavy bear build with a wide, firm, solid middle, greying beard, mauve cow-tail ruff collar and tall sky-blue-striped hide shield",
+    "idle": "He leans on his tall upright hide shield and pats his belly, smiling warmly.",
+    "sad": "He bows his head over a tiny bead bracelet in his palm, stroking it with wet eyes.",
+    "leisure": "He plucks a little thumb piano held against his chest, swaying, eyes closed, smiling.",
+    "rest": "He sits hauling one bare foot up over his belly to find a thorn, chuckling.",
+    "talk": "He tugs his greying beard and leans to the right, sheepishly confessing with a grin.",
+    "angry": "He stands with fists on his hips, tapping one bare foot, scolding like a stern father.",
+    "surprised": "He ducks with both arms over his head, knees knocking, his breeches bursting at the seams.",
+    "torn": "the breeches split along both thighs, the ruff collar torn and hanging off one shoulder",
+    "celebrate": "He throws his head back in a belly laugh, slapping his thigh, happy tears flowing.",
+    "a": "He lifts one knee high, spear and hide shield flung wide, a recruit copying him, laughing.",
+    "b": "He stamps down, clapping the spear shaft against his hide shield, the recruit stamping too, beaming proudly.",
+    "other": "recruit",
+    "windup": "He crouches back to the left behind his tall shield, short spear drawn back high, grinning fiercely.",
+    "attack": "He lunges to the right and thrusts the short spear far out past his shield's edge, roaring.",
+    "carry": "Spear on right shoulder, shield on left arm",
+    "swing": "none",
+    "grip": "right hand"
+   }
+  },
+  "now": "southerner-man/weapon-and-shield-5"
+ },
+ "dragonkin-man/thrall-nature-5": {
+  "person": {
+   "kind": "thrall",
+   "group": "thrall-nature",
+   "job": "Nature (top skill of a thrall)",
+   "id": "thrall-nature-5",
+   "name": "Dragonkin date-farmer thrall",
+   "archetypeFamily": "gentle giant",
+   "twist": "A huge, gentle dragonkin date farmer who carries whole harvests and does whatever he is asked.",
+   "personality": "gentle, obedient, patient, kind",
+   "expression": "a mild, soft-eyed look with a small smile",
+   "face": "a wide, strong-jawed adult dragon head with matt sand-gold scales and a buttery yellow muzzle and throat, a huge, long snout, square like a crocodile's, a broad, heavy, squared chin, a heavy, gentle brow, soft hazel eyes, massive sand-brown dragon horns, sabre-curved back and scaled over the base, smooth sides to his head, no ears; no head hair: smooth scales over his crown",
+   "body": "musclegut",
+   "bodyText": "enormous musclegut build, big muscles with a round belly, massive arms and shoulders, tree-trunk legs; matt sand-gold scales all over, buttery yellow scaled chest and belly, a thick sand-gold tail ridged like a crocodile's",
+   "mark": "",
+   "heightCm": 199,
+   "bulge": "large",
+   "clothingFamily": "",
+   "clothingSubtype": "",
+   "clothes": "one wide length of sand-coloured sackcloth knotted in a thick bunch on the left shoulder and crossing the chest in a deep, sagging harvest fold to the right ribs, edged with a frayed band of dusty-green palm cloth, the right shoulder, both arms and the big round belly bare, snug date-brown wool trousers worn low under the belly and frayed at the ankles, a plain rope belt with nothing hanging from it, bare clawed feet",
+   "palette": [
+    [
+     "sand",
+     "#c2a878"
+    ],
+    [
+     "date brown",
+     "#6a4530"
+    ],
+    [
+     "dusty green",
+     "#7a8460"
+    ]
+   ],
+   "kit": "a huge, heavy bunch of ripe brown dates on its cut stem",
+   "variant": "bunch of dates",
+   "work": "Nature: harvests and carries dates from the farm's palms",
+   "disposition": "Docile",
+   "before": "A date farmer at a small desert oasis",
+   "clothesKind": "rags",
+   "ragsCut": "open",
+   "restraintWeight": "very light",
+   "restraint": "A single soft cord is tied round his left wrist.",
+   "jobPiece": "a heavy bunch of dates",
+   "keepsake": "",
+   "lowerGarment": "snug date-brown wool trousers"
+  },
+  "splash": {
+   "id": "thrall-nature-5",
+   "plan": "carrying the dates and a sleeping workmate home",
+   "kind": "movement",
+   "shape": "haul or carry",
+   "low": false,
+   "eyes": "viewer",
+   "pose": "He carries a huge date bunch on one shoulder and a sleeping fellow thrall on the other, smiling mildly, eyes on the viewer",
+   "place": "In hot dusty dusk, on a palm grove path, a mounted guard riding behind.",
+   "out": "a wide sand-coloured sackcloth knotted on the left shoulder, sagging across the chest, frayed dusty-green edge, bare arms and belly, snug date-brown wool trousers, a plain rope belt, bare feet",
+   "res": "a single soft cord tied round the left wrist",
+   "kit": "a huge bunch of ripe brown dates",
+   "look": "massive sand-brown dragon horns curved back, smooth head with no ears, huge long square crocodile-like snout, matt sand-gold scales, buttery yellow muzzle, throat, chest and belly, no hair, hazel eyes",
+   "faces": [
+    "placid eyes, soft closed mouth",
+    "gentle grin, eyes softly crinkled",
+    "chewing very slowly, brows sunk",
+    "eyes round, lips shut, neck stretched"
+   ]
+  },
+  "sprites": {
+   "id": "thrall-nature-5",
+   "concept": {
+    "idle": "cradles the huge date bunch like a baby",
+    "sad": "hugs the date bunch, long snout buried in it",
+    "leisure": "lets a small lizard bask on his snout",
+    "rest": "sleeps face down, date bunch for a pillow",
+    "talk": "stoops low to speak, fingers twisting his wrist cord",
+    "angry": "squashes a fistful of dates, eyes lowered",
+    "surprised": "gulps a date whole, sackcloth torn loose",
+    "celebrate": "lifts a fellow thrall onto his shoulders",
+    "work": "bending a pear branch down for the picker",
+    "walk": "date bunch on right shoulder, left hand waving",
+    "blow": "swings the whole date bunch like a flail"
+   },
+   "art": {
+    "who": "Enormous, big-bellied, massively muscled dragonkin man with sand-gold scales, a long square crocodile-like snout, heavy curved-back horns and a thick ridged tail.",
+    "idle": "He cradles the huge date bunch in both arms, rocking it gently and smiling down at it.",
+    "sad": "He hugs the huge date bunch, his long snout buried in it, shoulders sagging.",
+    "leisure": "He stands very still, smiling cross-eyed at a small lizard basking on his long snout.",
+    "rest": "He sleeps sitting propped against his own thick tail, a palm frond shading his snout, peaceful.",
+    "talk": "He stoops low toward the right to speak, shyly twisting the cord on his wrist.",
+    "angry": "He squashes a fistful of dates until they ooze, head bowed, eyes lowered, jaw tight.",
+    "surprised": "He gulps down a whole date, eyes round, hands at his throat, his sackcloth torn loose.",
+    "torn": "the sackcloth torn off the shoulder and hanging in rags, one trouser leg ripped to the thigh",
+    "celebrate": "He hoists the huge date bunch up onto his shoulders with both hands, laughing with joy.",
+    "a": "He stretches up to grip a high pear branch, the fruit picker reaching in vain beside him, patient.",
+    "b": "He bends the pear branch down to his chest, the fruit picker happily plucking a pear, gently smiling.",
+    "other": "fruit picker",
+    "windup": "He twists far to the left, the huge date bunch swung back high in both hands, wincing.",
+    "attack": "He swings the huge date bunch out to the right at full reach, eyes squeezed shut.",
+    "carry": "Huge date bunch on the right shoulder",
+    "swing": "left",
+    "grip": "both hands"
+   }
+  },
+  "now": "dragonkin-man/thrall-nature-6"
+ },
+ "catkin-man/thrall-animal-handling-2": {
+  "person": {
+   "kind": "thrall",
+   "group": "thrall-animal-handling",
+   "job": "Animal Handling (top skill of a thrall)",
+   "id": "thrall-animal-handling-2",
+   "name": "Catkin scowling goatherd thrall",
+   "archetypeFamily": "scary softie",
+   "twist": "A growling catkin goatherd who looks dreadful and dotes on every goat of his herd.",
+   "personality": "gruff, devoted, tender, protective",
+   "expression": "a fierce glare with bared fangs, softening at the eyes",
+   "face": "a dark orange tiger's face with heavy black stripes, a white muzzle with strong fangs, a heavy brow, glaring yellow eyes, the left ear nicked; no head hair, short sleek striped fur over his crown",
+   "body": "bear",
+   "bodyText": "bear furry build, huge and heavy with massive shoulders, thick arms and a wide, firm, solid middle, dark orange fur with bold black stripes, a white furry chest and belly, a thick striped tail",
+   "mark": "",
+   "heightCm": 194,
+   "bulge": "large",
+   "clothingFamily": "revealing",
+   "clothingSubtype": "open chest",
+   "clothes": "a shaggy sleeveless dun herder's coat, matted and patched at the shoulders, cut to the waist and hanging wide open over his bare chest and belly; snug worn black-hide breeches, scuffed at the knees; scuffed dun ankle boots",
+   "palette": [
+    [
+     "shaggy dun",
+     "#96815f"
+    ],
+    [
+     "worn black hide",
+     "#3d3732"
+    ],
+    [
+     "faded cobalt",
+     "#4d648f"
+    ]
+   ],
+   "kit": "a wooden milk pail with a rope handle",
+   "variant": "milk pail",
+   "work": "Animal Handling: milks the goats and nurses the newborn ones in the barn",
+   "disposition": "Devoted",
+   "before": "A mountain goatherd with his own herd",
+   "clothesKind": "worn-out",
+   "ragsCut": "",
+   "restraintWeight": "middle",
+   "restraint": "Rough rope ties his two wrists together with a length of slack between them, and a thick knotted rope collar sits round his neck.",
+   "jobPiece": "a wooden milk pail",
+   "keepsake": "a goat's cobalt-blue woven collar round his upper arm",
+   "lowerGarment": "snug worn black-hide breeches"
+  },
+  "splash": {
+   "id": "thrall-animal-handling-2",
+   "plan": "Butting heads with a tiny newborn goat, growling",
+   "kind": "movement",
+   "shape": "kneel or crouch",
+   "low": true,
+   "eyes": "away",
+   "pose": "He crouches on all fours, playfully butting foreheads with a tiny newborn goat, fangs bared in a mock growl, soft eyes on it.",
+   "place": "On a frosty morning, in a stone goat barn with a barred door.",
+   "out": "a shaggy sleeveless dun herder's coat, matted and patched, cut to the waist, wide open over bare chest and belly; snug worn black-hide breeches; scuffed dun ankle boots; a faded cobalt-blue ribbon round his upper arm",
+   "res": "a thick knotted rope collar, and rough rope tying his two wrists together with a length of slack",
+   "kit": "a wooden milk pail with a rope handle beside him",
+   "look": "dark orange tiger fur with heavy black stripes, muzzle, chest and belly, short sleek crown fur, scruffy cheek ruffs, glaring yellow eyes, a nicked left ear",
+   "faces": [
+    "heavy-browed glare, one fang showing",
+    "fangs bared, eyes melting soft",
+    "full snarl, both fangs bared",
+    "jaw dropped, nicked ear upright"
+   ]
+  },
+  "sprites": {
+   "id": "thrall-animal-handling-2",
+   "concept": {
+    "idle": "glares while cradling his milk pail like a newborn",
+    "sad": "sits with the milk pail over his head",
+    "leisure": "lets a kid goat chew his cheek ruffs",
+    "rest": "gulps milk from the pail, white moustache dripping",
+    "talk": "rocks an invisible newborn in his tied arms",
+    "angry": "gnaws the pail's rim, snarling",
+    "surprised": "topples onto his rump, coat ripped, milk splashing his face",
+    "celebrate": "skips sideways like a kid goat, heels kicking",
+    "work": "milks a small goat with both roped hands",
+    "walk": "pail swinging from the rope between his wrists",
+    "blow": "swings the pail two-handed up under a chin"
+   },
+   "art": {
+    "who": "Catkin man, huge heavy bear build with a round belly, dark orange tiger fur with bold black stripes, scruffy cheek ruffs, nicked left ear, shaggy open coat.",
+    "idle": "He cradles his milk pail in both arms like a precious treasure, glaring at the viewer.",
+    "sad": "He sits slumped on the ground with the milk pail upside down over his head.",
+    "leisure": "He pats a small round goat cheese into shape between his palms, scowling tenderly at it.",
+    "rest": "He snores on a low milking stool, forehead resting on the upturned pail in his lap.",
+    "talk": "He holds a flat palm at knee height, showing somebody how tall, scowling with fatherly pride.",
+    "angry": "He gnaws the rim of his milk pail, gripping it in both hands, snarling.",
+    "surprised": "He topples back onto his rump, legs in the air, milk from the pail splashing his face.",
+    "torn": "the shaggy coat ripped off one shoulder, the breeches torn open along one thigh",
+    "celebrate": "He skips sideways like a goat, both heels kicked up in the air, grinning with fangs.",
+    "a": "He kneels beside a small goat, both roped hands reaching up to its udder over a wooden pail, scowling fondly.",
+    "b": "He kneels beside the small goat, both roped hands pulled down, milk squirting into the wooden pail, scowling fondly.",
+    "other": "",
+    "windup": "He crouches and coils to the left, the pail drawn back high behind him in both hands, snarling.",
+    "attack": "He swings the pail up to the right with both hands at chin height, lunging and roaring.",
+    "carry": "Pail hanging from the rope between both wrists",
+    "swing": "none",
+    "grip": "both hands"
+   }
+  },
+  "now": "catkin-man/thrall-animal-handling-6"
+ },
+ "easterner-man/animal-handling-1": {
+  "person": {
+   "kind": "merc",
+   "group": "animal-handling",
+   "job": "Animal Handling (work skill)",
+   "id": "animal-handling-1",
+   "name": "Chinese boar keeper",
+   "archetypeFamily": "scary softie",
+   "twist": "A frightening Chinese boar keeper who growls at visitors and sings to his piglets.",
+   "personality": "gruff, protective, tender, stubborn",
+   "expression": "a heavy-browed glare, jaw set",
+   "face": "a Chinese face with light tan skin, a broad flat-bridged nose, heavy cheekbones and thick slanting black brows; glaring dark brown single-lidded eyes; black hair pulled back in one thick braid, a heavy black beard braided at the chin with a bone bead",
+   "body": "musclegut",
+   "bodyText": "huge shoulders and thick arms, big muscles with a round belly, light tan skin",
+   "mark": "",
+   "heightCm": 183,
+   "bulge": "large",
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "laced vest straining over the belly",
+   "clothes": "tight boar-brown hide vest trimmed with dark bristly fur, laced with purple cord over the round belly and ending at the waist, bone buttons at the collar, close turnip-purple wool sleeves straining over the arms, plain hide belt with nothing hanging from it, fitted oat-gold wool breeches, fur-topped brown boots",
+   "palette": [
+    [
+     "boar brown",
+     "#54382a"
+    ],
+    [
+     "turnip purple",
+     "#9a4a96"
+    ],
+    [
+     "oat gold",
+     "#e0b860"
+    ]
+   ],
+   "kit": "a small wooden feed trough and a stiff bristle brush",
+   "variant": "boar trough and brush",
+   "work": "Animal Handling: feeds, brushes and beds down the boars and piglets in the livestock pens",
+   "heritage": "chinese",
+   "skin": "light tan",
+   "dress": "wolfkin",
+   "lowerGarment": "fitted oat-gold wool breeches"
+  },
+  "splash": {
+   "id": "animal-handling-1",
+   "plan": "Fearsome boar keeper caught singing to a piglet",
+   "kind": "quiet",
+   "shape": "sit",
+   "low": true,
+   "eyes": "viewer",
+   "pose": "He sits brushing a sleepy piglet in his lap, singing softly, caught mid-song and glaring at the viewer",
+   "place": "In the evening, by lantern light, in a straw-filled timber pig barn.",
+   "out": "a tight boar-brown hide vest with bristly fur trim, laced shut with purple cord over the round belly, close long turnip-purple wool sleeves, plain hide belt, oat-gold wool breeches, fur-topped brown boots",
+   "kit": "a stiff bristle brush, a small trough and a piglet",
+   "look": "light tan skin, black hair in one thick braid, heavy black beard braided with a bone bead, glaring dark brown eyes",
+   "faces": [
+    "a heavy-browed, grumpy glare",
+    "a melting, misty-eyed smile",
+    "flared nostrils, growling teeth",
+    "a red-faced, caught-singing gape"
+   ]
+  },
+  "sprites": {
+   "id": "animal-handling-1",
+   "concept": {
+    "idle": "cradles a sleeping piglet, glaring over its ears",
+    "sad": "buries his beard in the piglet's back",
+    "leisure": "knits a tiny purple sock for a trotter",
+    "rest": "snores on his side, piglets lined against his belly",
+    "talk": "growls on, covering the piglet's ears",
+    "angry": "snaps the bristle brush in half, beard bristling",
+    "surprised": "curls round the piglet, hide vest bursting open",
+    "celebrate": "tosses the squealing piglet up, arms wide to catch",
+    "work": "scrubs a stout boar's back with long strokes",
+    "walk": "trough on one shoulder, piglet under other arm",
+    "blow": "charges bent low, ramming like a boar"
+   },
+   "art": {
+    "who": "Chinese man, huge shoulders and a round belly, one thick black braid, heavy braided beard, bristly fur-trimmed hide vest, purple sleeves.",
+    "idle": "He holds a stout little old sow under one arm, brush in fist, glowering at the viewer.",
+    "sad": "He hugs his empty feed trough upright against his chest, lips trembling in his beard.",
+    "leisure": "He ties a purple ribbon round his grown boar's curly tail, tenderly careful.",
+    "rest": "He slouches against his resting old boar, wearily eating dumplings from the feed trough with chopsticks.",
+    "talk": "He pushes his own nose up into a snout with one thumb, gruffly explaining to the right.",
+    "angry": "He snaps the bristle brush in half with both hands, teeth bared and beard bristling.",
+    "surprised": "He sits jammed bottom-first in his feed trough, boots in the air, jacket torn, utterly startled.",
+    "torn": "hide vest burst open over the belly, one purple sleeve ripped off, breeches torn at the knee",
+    "celebrate": "He struts behind his old boar, holding its curly tail daintily between two fingers, bellowing a song.",
+    "a": "He kneels behind a small stout boar, bristle brush pushed far forward to its shoulders, scowling fondly.",
+    "b": "He kneels behind the small stout boar, bristle brush dragged back to its rump, elbow high, scowling fondly.",
+    "other": "",
+    "windup": "He rears back to the left, the small trough pulled against his chest, snorting like a boar.",
+    "attack": "He charges bent low like a boar, ramming the trough far forward with both hands, roaring.",
+    "carry": "Trough on right shoulder, pig under left arm",
+    "swing": "none",
+    "grip": "both hands"
+   }
+  },
+  "now": "easterner-man/animal-handling-6"
+ },
+ "southerner-man/thrall-spirit-4": {
+  "person": {
+   "kind": "thrall",
+   "group": "thrall-spirit",
+   "job": "Spirit (top skill of a combat thrall: a gladiator)",
+   "id": "thrall-spirit-4",
+   "name": "Tribal ox-spirit herdsman thrall",
+   "archetypeFamily": "nice guy",
+   "twist": "A friendly Tribal herdsman whose ox spirit guards the others and who is content to serve.",
+   "personality": "friendly, kind, steady, content, protective",
+   "expression": "a warm crinkle-eyed smile",
+   "face": "a Tribal face: deep brown skin, short tight black curls, a full rounded black beard, kind dark eyes, a broad nose, wide high cheekbones",
+   "body": "bear",
+   "bodyText": "big burly bear build, broad deep-brown chest and shoulders, thick arms, a wide, firm, solid middle",
+   "mark": "",
+   "heightCm": 184,
+   "bulge": "large",
+   "clothingFamily": "",
+   "clothingSubtype": "rags: wound cloth trunks",
+   "clothes": "short ochre-stained cloth trunks wound tight at the hips and frayed at the legs, a worn strip of plain hide tied as an armband on one upper arm, bare chest, belly, legs and feet",
+   "palette": [
+    [
+     "plain hide",
+     "#8a6a4c"
+    ],
+    [
+     "ash",
+     "#8d8a84"
+    ],
+    [
+     "ochre",
+     "#b5894a"
+    ]
+   ],
+   "kit": "a carved ox-horn cup in one hand, a sturdy ochre-glowing ox spirit the size of a calf standing beside him",
+   "variant": "ox spirit",
+   "work": "Animal Handling: keeper, bottle-feeds a baby wyvern curled in the straw at the zoo",
+   "heritage": "tribal",
+   "skin": "brown",
+   "dress": "southern",
+   "disposition": "Content in slavery",
+   "before": "A cattle herder for his clan's grazing lands",
+   "clothesKind": "rags",
+   "ragsCut": "bare",
+   "restraintWeight": "very light",
+   "restraint": "A thin rawhide cord collar tied snug round his thick neck, its front smooth and plain all the way round.",
+   "jobPiece": "carved ox-horn cup",
+   "keepsake": "",
+   "lowerGarment": "short ochre-stained cloth trunks wound tight at the hips"
+  },
+  "splash": {
+   "id": "thrall-spirit-4",
+   "plan": "Keeping his drink away from a begging ox spirit",
+   "kind": "movement",
+   "shape": "overhead",
+   "low": false,
+   "eyes": "viewer",
+   "pose": "He sways back laughing, holding his horn cup high as his calf-sized ox spirit rears against his belly, his crinkled eyes on the viewer.",
+   "place": "On a warm night, in the gladiators' barred sleeping quarters, fighters laughing on their straw bunks.",
+   "out": "short worn ochre-stained cloth trunks wound tight at the hips and frayed at the legs, a plain hide strip tied round one upper arm, bare chest, belly, legs and feet",
+   "res": "a thin, smooth rawhide cord collar tied snug round his thick neck",
+   "kit": "a carved ox-horn cup, a sturdy ochre-glowing ox spirit",
+   "look": "deep brown skin, short tight black curls, full rounded black beard, kind dark eyes, wide high cheekbones",
+   "faces": [
+    "drowsy eyes, easy contented smile",
+    "crinkled eyes, cheeks round, belly laugh",
+    "puffed cheeks, slow worried frown",
+    "round eyes, mouth agape, brows up"
+   ]
+  },
+  "sprites": {
+   "id": "thrall-spirit-4",
+   "concept": {
+    "idle": "leans an elbow on his ox, horn cup ready",
+    "sad": "strokes an old cowbell, keeping its clapper still",
+    "leisure": "polishes his ox's horns with a buttered rag",
+    "rest": "eats porridge from the pot, ox licking the spoon",
+    "talk": "pats his belly, beckoning someone to sit",
+    "angry": "paws the dirt barefoot, head lowered beside ox",
+    "surprised": "clings round his ox's neck, trunks ripped ragged",
+    "celebrate": "stamps a herdsman's leaping dance, belly bouncing",
+    "work": "pours milk from his horn over the shrine stone",
+    "walk": "one hand on the ox's back, cup at his hip",
+    "blow": "slams his great belly forward, ox shoving behind"
+   },
+   "art": {
+    "who": "Tribal man, big burly bear build, round belly, deep brown skin, short black curls, full rounded beard, carved horn cup, small ochre-glowing ox spirit.",
+    "idle": "He leans an elbow on his little ox's back, horn cup in hand, smiling contentedly.",
+    "sad": "He sits stroking an old cowbell, holding its clapper still, his little ox leaning against him.",
+    "leisure": "He polishes his little ox's horns with a rag, humming happily while it closes its eyes.",
+    "rest": "He sits cross-legged, hugging a porridge pot, chuckling as his little ox licks his spoon.",
+    "talk": "He pats his round belly and beckons warmly to the right, inviting somebody to sit down.",
+    "angry": "He paws the dirt with one bare foot, head lowered beside his little ox, both glaring.",
+    "surprised": "He clings with both arms round his little ox's neck, wide-eyed, his trunks ripped ragged.",
+    "torn": "the trunks ripped ragged up both thighs, the hide armband torn and dangling",
+    "celebrate": "He leaps high with both knees tucked up, belly bouncing, arms flung wide, laughing.",
+    "a": "He stands holding his full horn cup upright above a small shrine stone, smiling warmly.",
+    "b": "He leans forward and tips the horn cup, pouring milk over the small shrine stone, smiling warmly.",
+    "other": "",
+    "windup": "He leans far back to the left, horn cup raised high, his little ox bracing behind him.",
+    "attack": "He slams his belly forward to the right, cup thrust out, his little ox shoving from behind.",
+    "carry": "Horn cup at right hip, left hand on ox",
+    "swing": "none",
+    "grip": "right hand"
+   }
+  },
+  "now": "southerner-man/thrall-spirit-6"
+ },
+ "northerner-man/throwing-4": {
+  "person": {
+   "kind": "merc",
+   "group": "throwing",
+   "job": "Throwing (Ranged fighting style)",
+   "id": "throwing-4",
+   "name": "Slavic firepot baker",
+   "archetypeFamily": "innocent sweetheart",
+   "twist": "A sweet Slavic market baker who throws clay firepots and worries about everyone's safety.",
+   "personality": "sweet, caring, cheerful, easily worried",
+   "expression": "a warm, blushing smile with slightly worried brows",
+   "face": "a grown Slavic man's face with rosy fair skin, broad cheekbones, a soft rounded nose and a wide, strong jaw; thick curly golden-brown hair, clean-shaven flushed cheeks, round blue eyes",
+   "body": "musclegut",
+   "bodyText": "big muscles with a round belly, rosy fair skin, a heavy chest with a light dusting of golden-brown hair and a soft trail down the belly, thick baker's forearms",
+   "mark": "",
+   "heightCm": 177,
+   "bulge": "large",
+   "clothingFamily": "revealing",
+   "clothingSubtype": "cutouts, one-sided padded jacket",
+   "clothes": "a waist-short raspberry padded throwing jacket quilted in fat diamonds, with one long sleeve and a soft rolled collar, its other side cut away from shoulder to waist to bare one arm, half the chest and half the round belly, custard-yellow piping along the slanted edge and two big clay-brown buttons at the collar, snug cream wool trousers, a plain clay-brown leather belt with nothing hanging from it, clay-brown ankle boots",
+   "palette": [
+    [
+     "raspberry",
+     "#c72d62"
+    ],
+    [
+     "custard",
+     "#fbe3a0"
+    ],
+    [
+     "oven clay",
+     "#a5613f"
+    ]
+   ],
+   "kit": "round clay firepots with cloth fuses, the spare ones in a padded bread basket",
+   "variant": "clay firepots",
+   "work": "Cooking: bakes the morning bread and sweet buns in the kitchen for the mess hall",
+   "heritage": "slavic",
+   "skin": "rosy fair",
+   "dress": "northern",
+   "bodyHair": "light",
+   "lowerGarment": "snug cream wool trousers"
+  },
+  "splash": {
+   "id": "throwing-4",
+   "plan": "Hurling a firepot while guarding the buns",
+   "kind": "movement",
+   "shape": "throw",
+   "low": false,
+   "eyes": "viewer",
+   "pose": "He hurls a burning clay firepot, hugging his bread basket safely close, blushing with a worried smile, eyes on the viewer.",
+   "place": "At dusk, in a town market street behind overturned wooden stalls.",
+   "out": "a waist-short raspberry quilted jacket with one long sleeve, cut away to bare one arm, half his chest and belly, custard-yellow piping, snug cream trousers, clay-brown belt and ankle boots",
+   "kit": "round clay firepots with cloth fuses in a bread basket",
+   "look": "rosy fair skin, thick curly golden-brown hair, round blue eyes, flushed clean-shaven cheeks, soft rounded nose, wide strong jaw",
+   "faces": [
+    "a gentle, fretful smile",
+    "a glowing, bashful beam",
+    "cheeks puffed, brows pinched, cross eyes",
+    "a pale gasp, brows tented anxiously"
+   ]
+  },
+  "sprites": {
+   "id": "throwing-4",
+   "concept": {
+    "idle": "hugs his firepot basket, patting the lid cloth",
+    "sad": "kneads his own cap of curls like dough",
+    "leisure": "pipes icing onto a little honey cake",
+    "rest": "dozes against warm oven bricks, dough on nose",
+    "talk": "offers a warm bun while explaining, brows worried",
+    "angry": "shakes a rolling pin, cheeks puffed crimson",
+    "surprised": "juggles a sizzling firepot, jacket and trousers in tatters",
+    "celebrate": "tosses flour overhead like snow, belly bouncing",
+    "work": "leans out to check everyone is safe",
+    "walk": "basket on left elbow, right hand shielding the fuses",
+    "blow": "lobs a lit firepot underarm, face turned away"
+   },
+   "art": {
+    "who": "Slavic man, big and muscular with a round belly, thick curly golden-brown hair, rosy clean-shaven cheeks and a bread basket of round clay firepots.",
+    "idle": "He hugs his basket of firepots against his belly, patting its lid cloth with a fond, worried smile.",
+    "sad": "He sits hunched over, kneading his own curls with both hands like dough, lips trembling.",
+    "leisure": "He bends close over a little honey cake, piping icing onto it with blissful care.",
+    "rest": "He dozes curled up against a small warm brick oven, a blob of dough on his nose.",
+    "talk": "He offers a warm bun with one hand, the other on his heart, explaining with worried brows.",
+    "angry": "He shakes a rolling pin overhead, stamping one foot, cheeks puffed crimson.",
+    "surprised": "He juggles a sizzling firepot between his hands, hopping on one leg, gasping in panic.",
+    "torn": "The quilted jacket hangs in tatters and both trouser legs are ripped open to the thigh.",
+    "celebrate": "He tosses flour overhead with both hands like snow, jumping, belly bouncing, beaming.",
+    "a": "He stands upright behind a low stone parapet, hugging a clay firepot, one hand on his cheek, worried.",
+    "b": "He leans far over the low stone parapet, still hugging the firepot, hand shading his eyes, worried.",
+    "other": "",
+    "windup": "He leans far back to the left, a lit firepot swung high behind him, hugging his basket nervously.",
+    "attack": "He lunges right and lobs the firepot underarm at full stretch, face turned away, eyes squeezed shut.",
+    "carry": "Basket on the left elbow, right hand shielding the fuses",
+    "swing": "none",
+    "grip": "right hand"
+   }
+  },
+  "now": "northerner-man/throwing-5"
+ },
+ "westerner-man/thrall-melee-1": {
+  "person": {
+   "kind": "thrall",
+   "group": "thrall-melee",
+   "job": "Melee (top skill of a combat thrall: a gladiator)",
+   "id": "thrall-melee-1",
+   "name": "European fallen-knight thrall",
+   "archetypeFamily": "bishop cynic",
+   "twist": "A bitter European knight who despises his old lords and shields weaker fighters with his morningstar.",
+   "personality": "bitter, proud, sharp-tongued, protective",
+   "expression": "a scornful sidelong glare, mouth set hard",
+   "face": "a European face, fair skin with a ruddy nose, greying dark red hair brushed back to the collar, a coarse dark red beard with grey at the chin, heavy brows, a broad strong nose, deep-set scornful blue eyes",
+   "body": "musclegut",
+   "bodyText": "big muscles with a round belly, thick arms and heavy shoulders, fair skin reddened at the neck and forearms",
+   "mark": "",
+   "heightCm": 182,
+   "bulge": "large",
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, fallen knight's quartered plate, western dress",
+   "clothes": "a fallen knight's battered full plate in dented steel, its deep breastplate and rounded belly plate painted in four large quarters, two dull crimson and two bare steel, the paint scraped and flaking, buckled shut at the sides with faded tan hide straps, a large round shoulder plate on the left and the right one gone to show a crimson padded sleeve, plated arms with both gauntlets missing, steel plates strapped round the thighs, knees and shins over tight grey padded breeches with nothing over the front, dented steel shoes",
+   "palette": [
+    [
+     "dented steel",
+     "#8c8f91"
+    ],
+    [
+     "dull crimson",
+     "#7f3b3e"
+    ],
+    [
+     "faded tan",
+     "#a08863"
+    ]
+   ],
+   "kit": "a spiked iron morningstar on a thick tan-wrapped wooden shaft",
+   "variant": "spiked morningstar",
+   "work": "Smithing: quartermaster, scours rust from an old helmet with sand and a rag",
+   "heritage": "european",
+   "skin": "fair",
+   "dress": "western",
+   "disposition": "Resentful",
+   "before": "A sworn knight betrayed by his own lords",
+   "clothesKind": "worn-out",
+   "ragsCut": "",
+   "restraintWeight": "middle",
+   "restraint": "A rough dark iron cuff on each wrist, the two joined by a long slack chain, and a rough iron collar round his neck, its front plain all the way round.",
+   "jobPiece": "a spiked morningstar",
+   "keepsake": "",
+   "lowerGarment": "tight grey padded breeches"
+  },
+  "splash": {
+   "id": "thrall-melee-1",
+   "plan": "Smashing the lords' golden victory cup flat",
+   "kind": "movement",
+   "shape": "overhead",
+   "low": false,
+   "eyes": "viewer",
+   "pose": "He smashes his morningstar down on the lords' golden victory cup, wrist chain whipping, his scornful face turned to the viewer, eyes on the viewer.",
+   "place": "On a bright windy afternoon, on petal-strewn arena sand below a balcony of outraged nobles.",
+   "out": "battered dented full plate armour shut over chest and belly, painted in flaking crimson and bare steel quarters, one large left shoulder plate, a crimson padded right sleeve, plated legs over grey padded breeches, steel shoes",
+   "res": "a rough plain iron collar, and a rough dark iron cuff on each wrist, joined by a long slack chain",
+   "kit": "a spiked iron morningstar on a thick tan-wrapped wooden shaft",
+   "look": "fair skin, ruddy broad nose, greying dark red hair brushed back to the collar, coarse dark red beard with grey at the chin, heavy brows, deep-set blue eyes",
+   "faces": [
+    "sidelong glare, mouth set hard",
+    "grudging crooked smirk in beard",
+    "nose wrinkled, teeth bared, brows crushed",
+    "scorn dropped, blue eyes bare"
+   ]
+  },
+  "sprites": {
+   "id": "thrall-melee-1",
+   "concept": {
+    "idle": "shoulders his morningstar, sheltering arm held out low",
+    "sad": "scrapes crimson paint flakes off his breastplate",
+    "leisure": "cracks walnuts in his armour's elbow joint",
+    "rest": "scratches deep under his breastplate with a twig",
+    "talk": "jerks his bearded chin aside, spreading one gauntlet",
+    "angry": "spits aside, turning his armoured shoulder coldly",
+    "surprised": "clutches falling breastplate to his bare round belly",
+    "celebrate": "drums a feast march on his belly plate",
+    "work": "hammers a gladiator's raised shield with his morningstar",
+    "walk": "morningstar low in right hand, chain looped left",
+    "blow": "swats morningstar backhand from behind his shoulder plate"
+   },
+   "art": {
+    "who": "European man, a fallen knight, big muscles and a round belly, dark red beard, one large left shoulder plate, spiked morningstar, long wrist chain",
+    "idle": "He shoulders his morningstar and holds his other arm out low, sheltering someone behind him, scornful.",
+    "sad": "He stands with bowed head, bitterly scraping crimson paint flakes off his breastplate with a thumbnail.",
+    "leisure": "He cracks a walnut in the bent elbow of his armour, smirking grudgingly, more walnuts in his palm.",
+    "rest": "He sits slumped on the ground, scratching deep under his breastplate with a long twig, blissfully relieved.",
+    "talk": "He jerks his bearded chin aside in scorn and spreads one open hand, morningstar hanging low.",
+    "angry": "He turns his big armoured shoulder coldly to the right and spits aside, nose wrinkled.",
+    "surprised": "He stumbles back, clutching his falling breastplate against his bare round belly, blue eyes wide.",
+    "torn": "breastplate straps snapped, crimson right sleeve ripped open, padded breeches torn at one thigh",
+    "celebrate": "He leans back and drums a feast march on his belly plate with both fists, singing.",
+    "a": "He stands with the morningstar raised high overhead, facing a gladiator braced behind a round shield, scowling bitterly.",
+    "b": "He swings the morningstar down onto the round shield, the gladiator buckling behind it, scowling bitterly.",
+    "other": "shielded gladiator",
+    "windup": "He coils behind his large shoulder plate, morningstar drawn back high to the left, glaring over it.",
+    "attack": "He swats the morningstar backhand far out to the right, chain whipping behind, teeth bared.",
+    "carry": "Morningstar held low in the right hand, chain looped over the left",
+    "swing": "left",
+    "grip": "right hand"
+   }
+  },
+  "now": "westerner-man/thrall-melee-6"
+ },
+ "dragonkin-man/thrall-doctor-2": {
+  "person": {
+   "kind": "thrall",
+   "group": "thrall-doctor",
+   "job": "Doctor (top skill of a thrall)",
+   "id": "thrall-doctor-2",
+   "name": "Dragonkin army-medic thrall",
+   "archetypeFamily": "blind loyalist",
+   "twist": "A faithful dragonkin army medic who served one general for years and obeys his master without question.",
+   "personality": "faithful, obedient, steady, earnest, gentle-handed",
+   "expression": "an earnest, attentive gaze with a small ready nod, waiting for the next order",
+   "face": "an adult dragon's face with deep glossy bronze scales and a cream lower jaw and throat, a short, broad, blunt snout, heavy rounded cheeks, a thick soft jaw, a short row of rounded spikes along the chin, short, stout, softly polished bronze dragon horns raked back, smooth sides to his head, no ears, warm earnest amber eyes with slit pupils; no head hair: smooth bronze scales over his crown between the horns",
+   "body": "bear",
+   "bodyText": "big heavy bear build, broad thick shoulders, strong heavy arms, a full rounded chest over a wide, firm, solid middle, thick sturdy thighs; deep glossy bronze scales all over, a cream scaled chest and belly, a thick smooth bronze tail",
+   "mark": "",
+   "heightCm": 188,
+   "bulge": "large",
+   "clothingFamily": "",
+   "clothingSubtype": "",
+   "clothes": "a torn sleeveless field-hospital smock in faded army grey, slit open down the chest from collar to hem to show his cream scaled chest and the top of his belly, its ragged hem ending at the waist, bandage-linen stitching along the frayed armholes, snug patched army-grey wool trousers with bandage-linen patches at both knees, a plain rope belt with nothing hanging from it, bare clawed feet",
+   "palette": [
+    [
+     "faded army grey",
+     "#7c7f78"
+    ],
+    [
+     "bandage linen",
+     "#cfc6ae"
+    ],
+    [
+     "faded red",
+     "#9a4a3e"
+    ]
+   ],
+   "kit": "a thick roll of clean linen bandages",
+   "variant": "linen bandage roll",
+   "work": "Doctor: dresses and binds wounds in the infirmary",
+   "disposition": "Blind loyalty",
+   "before": "An army medic who served one general for years",
+   "clothesKind": "rags",
+   "ragsCut": "open",
+   "restraintWeight": "very light",
+   "restraint": "A thin braided rawhide cord collar sits snug round his thick neck, its front smooth and plain all the way round.",
+   "jobPiece": "a roll of linen bandages",
+   "keepsake": "a faded red general's armband tied round his left upper arm",
+   "lowerGarment": "snug patched army-grey wool trousers"
+  },
+  "splash": {
+   "id": "thrall-doctor-2",
+   "plan": "snapping to attention, bandage rolling away",
+   "kind": "attitude",
+   "shape": "power stance",
+   "low": false,
+   "eyes": "viewer",
+   "pose": "He snaps to attention with a fist on his heart, a bandage roll unrolling away from his other hand, eager eyes on the viewer.",
+   "place": "At noon, in a whitewashed cellar infirmary with straw beds for the thralls.",
+   "out": "a torn sleeveless faded-grey smock slit open down the chest, ragged hem at the waist, snug patched army-grey trousers, a rope belt, a faded red armband on his left upper arm, bare clawed feet",
+   "res": "a thin, plain braided rawhide cord collar, snug round his thick neck",
+   "kit": "a thick roll of clean linen bandages, coming undone",
+   "look": "short stout bronze dragon horns raked back, rounded chin spikes, smooth head with no ears, short broad blunt snout, glossy bronze scales, cream jaw, throat and belly, no hair, amber eyes",
+   "faces": [
+    "earnest gaze, ready little nod",
+    "round cheeks lifted, proud beam",
+    "worried scowl, chin spikes tucked",
+    "amber eyes huge, jaw dropped"
+   ]
+  },
+  "sprites": {
+   "id": "thrall-doctor-2",
+   "concept": {
+    "idle": "presents his bandage roll, heels together, awaiting orders",
+    "sad": "strokes his faded red armband, head bowed",
+    "leisure": "rereads his general's old letter, lips moving",
+    "rest": "sleeps sitting up, fist still on heart",
+    "talk": "salutes mid-report, bandage roll pinned under chin",
+    "angry": "stamps to attention, fists shaking at his seams",
+    "surprised": "shields his burst trousers with one tiny bandage square",
+    "celebrate": "tosses the bandage roll high like a streamer",
+    "work": "winds a bandage round a seated soldier's head",
+    "walk": "bandage roll under left arm, right arm swinging",
+    "blow": "about-turns sharply, thick tail slamming into their ribs"
+   },
+   "art": {
+    "who": "Dragonkin man, big heavy bear build with a round belly, glossy bronze scales, cream chest, short stout horns, blunt snout, thick smooth tail",
+    "idle": "He stands with heels together, holding out his bandage roll on both palms, eager to help.",
+    "sad": "He strokes the faded red armband on his arm, head bowed, quietly grieving.",
+    "leisure": "He reads a worn old letter held close to his snout, smiling fondly.",
+    "rest": "He sleeps sitting up with his legs crossed, fist on his heart, smiling peacefully.",
+    "talk": "He salutes smartly to the right, speaking earnestly, a bandage roll pinned under his chin.",
+    "angry": "He winds a bandage tightly round his own snout to hold back angry words, eyes blazing.",
+    "surprised": "He clutches one tiny square of bandage over his burst trousers, knees together, blushing in shock.",
+    "torn": "the trousers burst open along both thighs, the smock in shreds, hips covered",
+    "celebrate": "He tosses his bandage roll high, the long strip streaming down around him, beaming proudly.",
+    "a": "He bends over a soldier on a stool, pressing a bandage roll to his wrapped brow, earnest.",
+    "b": "He stands tall, pulling the bandage out long above the soldier's head, which tilts along, proud.",
+    "other": "soldier",
+    "windup": "He twists away to the left on one foot, thick tail drawn back high, frowning earnestly.",
+    "attack": "He spins round and slams his thick tail out to the right, his whole weight behind it.",
+    "carry": "Bandage roll tucked under the left arm",
+    "swing": "right",
+    "grip": "right hand"
+   }
+  },
+  "now": "dragonkin-man/thrall-doctor-6"
+ }
+}

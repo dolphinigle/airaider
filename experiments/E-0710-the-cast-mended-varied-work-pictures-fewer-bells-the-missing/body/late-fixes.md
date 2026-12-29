@@ -1,6 +1,6 @@
 # 9 of the 167 to draw once more
 
-**DONE, 29 December 2026, by ADDING (D-1103 point 3802): the nine below stay as they are,** and nine corrected ones came in beside them: `body/late-add.json` (new id: the man he is made from), `late_add.py` (texts), `late_rows.py` (rows in E-0564, E-0620, E-0646). They are drawn from `held-prompts`, so without the bulge line; their rows say none. The medic needed two draws: "army medic" and a red armband give a red cross.
+**DONE, 29 December 2026, by ADDING (D-1103 point 3802): nine corrected ones came in as looks of their own,** and then the faulty ones went out (point 3805; `late_out.py`, `late-out.json`), all but `northerner-man/weapon-and-shield-2`, whose faulty file was never in place: `body/late-add.json` (new id: the man he is made from), `late_add.py` (texts), `late_rows.py` (rows in E-0564, E-0620, E-0646). They are drawn from `held-prompts`, so without the bulge line; their rows say none. The medic needed two draws: "army medic" and a red armband give a red cross.
 
 Haiku looked at all 167 new splashes (29 December 2026, `late_look.py`): 158 are fine and in place. These 9 have a real fault. In `prompts/late-<table>~<id>.txt` put the new words in the place of the old, move the old `raw/pics/late-<table>~<id>.png` to `raw/old-body/`, and draw again. Folder 1's session then puts them in place (`late_install.py`) and draws every sprite sheet; do not draw the sheets.
 
