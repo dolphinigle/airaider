@@ -7324,3 +7324,5 @@ Next: the remaining concept art (concept-art.md section 7).
    *Claude's choices:* these four; the envoys' names (Halvard is the picture's; Rosalind, Kaito, Marisol); the quest's title; the speech is E-0683's accepted text for "The snowed-in inn".
 
 3675. **The Embassy's three rooms with flags as real cloth are accepted** (2026-12-29, the designer; E-0691, on point 3672). Verbatim: "looks fine honestly", on the two ways of each room and Claude's offer of another round. *Claude's picks, since no letter was named:* Embassy 4 and 4 below version B (from words only), High Envoy's Office 3 below version A (the bare marks attached as an idea). In the assets repo, `v6/fort/rooms`.
+
+3677. **The envoys' sprites and the quest scene with the speech bubble are good; no horse, only the envoy and the flag** (2026-12-29, the designer; E-0725, on point 3674; changes point 3403's picture). Verbatim: "looks good. remove the horse, i think just them and the flag is good" The four pictures without the horse are the concept art now (`screens/midquest-13-envoy-speaks*.jpg`).
