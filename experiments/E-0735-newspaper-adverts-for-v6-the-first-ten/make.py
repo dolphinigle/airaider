@@ -1,46 +1,48 @@
-"""The newspaper's adverts (FT-147, woodcuts.md section 4). Run from this folder.
-make.py table        table.json for the art gate, and the counts
-make.py prompts      prompts/<key>.txt
-make.py check [key]  FAULT for a wrong shape, a colour or a picture that is not black on white
-make.py ink [key]    raw/ink/<key>.webp: the drawing in the paper's brown on a clear ground"""
+"""The newspaper's adverts (FT-147, woodcuts.md section 4), nine to a sheet (the designer: "generate several per prompt"). Run from this folder.
+make.py table     table.json for the art gate
+make.py prompts   prompts/sheet<N>.txt
+make.py cut       every sheet cut into raw/ink/<key>.webp: the drawing in the paper's brown on a clear ground; FAULT where a drawing touches its cell's edge"""
 import json, os, sys
 import numpy as np
-from PIL import Image, ImageFilter
-T = {r[0]: r[1:] for r in ([c.strip() for c in l.split('|')] for l in open('adverts.txt') if l.strip() and l[0] != '#')}
-def size(k): return (1536, 768) if kind(k) == 'news' else (1536, 1024)
-def kind(k): return T[k][2] if len(T[k]) > 2 else 'advert'
+from PIL import Image
+T, SHEETS = {}, {}
+for l in open('adverts.txt'):
+    if l.startswith('## '): SHEETS[l[3:].strip()] = S = []
+    elif l.strip() and l[0] != '#': r = [c.strip() for c in l.split('|')]; T[r[0]] = r[1:]; S.append(r[0])
+kind = lambda k: T[k][2] if len(T[k]) > 2 else 'advert'
+K = [k for k in T if kind(k) != 'unused']
 INK = (0x3c, 0x1e, 0x08) # the brown of the accepted pages, measured on paper-1 and paper-3
-STYLE = "Style: a newspaper engraving in black ink on plain white. Thin, even pen lines, the outlines as thin as the rest; shade made only of fine parallel lines, never crossed. The attached picture shows this hand: take its lines and shading from it, nothing else."
-WHAT = dict(advert='A small picture for an advertisement', news='A small picture for a news item', big='A large picture')
-def prompt(k):
-    n, (w, h) = kind(k), size(k)
-    small = '' if n == 'big' else ' Simple enough to know at once when printed as small as a playing card.'
-    ground = 'The subject is large and fills most of the picture. It stands free on the white paper, with clear space on every side: no frame and no sky. No people.' if n == 'advert' else 'The scene fills the picture to every edge, its sky too drawn in fine parallel lines. No frame.' + ('' if n == 'big' else ' No people.')
-    return f"""{WHAT[n]} in an old printed newspaper, {w} x {h} pixels, landscape {'2:1' if n == 'news' else '3:2'}.
+LIST = lambda ks: '\n'.join(f'{i + 1}. {T[k][1][0].upper()}{T[k][1][1:]}.' for i, k in enumerate(ks))
+def prompt(ks): return news(ks) if kind(ks[0]) == 'news' else f'''A sheet of {len(ks)} tiny pictures cut from the pages of an old printed newspaper, 1536 x 1024 pixels: three across and three down, each a small landscape picture in the middle of its own equal cell, with wide empty white between them and no dividing lines.{' The bottom row stays empty.' if len(ks) == 6 else ''}
 
-{T[k][1]}
+{LIST(ks)}
 
-{STYLE}{small}
+Style: tiny newspaper engravings in black ink on plain white, simply drawn. Strong dark outlines, a few short parallel lines on the shaded side, and more than half of each picture left as bare paper. Fur, leather, stone, wood and thatch are only hinted at with two or three strokes. A few strokes of ground under each thing and a few loose slanting lines behind it, fading out into the paper. All are drawn by one hand at one size. The attached strip shows this hand and how little is drawn; take only that from it.
 
-{ground} No words, letters or numbers anywhere."""
+No frames. No people. No words, letters or numbers anywhere.'''
+# the news: the words the accepted bridge was drawn with (E-0615 prompts/FPE.txt: "a tiny engraving-style picture", "small and plain, shaded with parallel lines only and no cross-hatching", "filling its frame edge to edge"), at nearly its size
+def news(ks): return f'''A sheet of {len(ks)} tiny engraving-style pictures from the news column of an old printed newspaper, 1536 x 768 pixels, landscape 2:1: three across and three down, all the same size, each a wide low rectangle twice as wide as high, with plain white gutters between them.
+
+{LIST(ks)}
+
+Each picture is a whole little scene that fills its rectangle edge to edge, out to four straight sides: the ground in front, the thing itself large and whole in the middle, a simple background, and an open sky of a few parallel lines above it.
+
+Style: drawn in the paper's own engraving style, in black ink on plain white, small and plain, shaded with parallel lines only and no cross-hatching. Thin clean outlines, simple shapes, and about half of each picture left as bare paper, water and trees too. All are drawn by one hand. The attached picture shows this hand and how much is drawn; take only that from it.
+
+No people. No words, letters or numbers anywhere.'''
 if __name__ == '__main__':
-    what, keys = sys.argv[1], sys.argv[2:] or list(T)
-    if what == 'table':
-        json.dump([dict(id=k, concept=T[k][0] or 'The large picture of a week with no events', artConcept=T[k][1], kind=kind(k)) for k in T], open('table.json', 'w'), indent=1); print(len(T), 'rows', {k: len(T[k][1].split()) for k in T})
-    for k in keys:
-        f = f'raw/pics/{k}.png'
-        if what == 'prompts': open(f'prompts/{k}.txt', 'w').write(prompt(k))
-        elif what in ('check', 'ink') and not os.path.exists(f): print('not drawn yet', k)
-        elif what == 'check':
-            im = Image.open(f).convert('RGB'); a = np.asarray(im).astype(int); g = a.mean(2); m = int(min(im.size) * .01)
-            edge = np.concatenate([g[:m].ravel(), g[-m:].ravel(), g[:, :m].ravel(), g[:, -m:].ravel()]); bad = []
-            if abs(im.width / im.height - size(k)[0] / size(k)[1]) > .02: bad.append('shape')
-            if (a.max(2) - a.min(2)).mean() > 4: bad.append('colour')
-            if kind(k) == 'advert' and (edge < 200).mean() > .01: bad.append('ink at the edge')
-            if not .04 < (g < 128).mean() < (.4 if kind(k) == 'advert' else .6): bad.append('too empty or too dark')
-            print('FAULT' if bad else 'ok', k, im.size, f'ink {(g < 128).mean():.0%}', *bad)
-        elif what == 'ink':
-            d = Image.open(f).convert('L') # printed as small as 230 px wide, thin lines go pale: an advert's are made one step thicker, a full scene's stronger (measured beside the accepted page's own drawings)
-            if kind(k) == 'advert': d = d.filter(ImageFilter.MinFilter(3))
-            a = 1 - np.asarray(d.resize((1024, round(1024 * d.height / d.width)), Image.BOX)) / 255; a = a if kind(k) == 'advert' else 1 - (1 - a) ** 1.6
-            Image.fromarray(np.dstack([np.full(a.shape + (3,), INK, 'u1'), a * 255]).astype('u1'), 'RGBA').save(f'raw/ink/{k}.webp', quality=86)
+    if sys.argv[1] == 'table': json.dump([dict(id=k, concept=T[k][0], artConcept=T[k][1]) for k in K], open('table.json', 'w'), indent=1); print(len(K), 'rows', {n: sum(kind(k) == n for k in K) for n in ('advert', 'news')})
+    for n, ks in SHEETS.items():
+        f = f'raw/pics/{n}.png'
+        if sys.argv[1] == 'prompts': open(f'prompts/{n}.txt', 'w').write(prompt(ks))
+        elif sys.argv[1] == 'cut' and not os.path.exists(f): print('not drawn yet', n)
+        elif sys.argv[1] == 'cut':
+            d = 255 - np.asarray(Image.open(f).convert('L')).astype(int); d[d < 12] = 0; H, W = d.shape; w = W // 3; full = np.flatnonzero((d > 60).any(1)); rows = np.split(full, np.flatnonzero(np.diff(full) > 14) + 1); print(n, (W, H), len(rows), 'rows') # rows are found, not reckoned
+            for i, k in enumerate(ks):
+                if kind(k) == 'unused': continue
+                R = rows[i // 3]; c = np.pad(d[R[0]:R[-1] + 1, i % 3 * w:(i % 3 + 1) * w], ((8, 8), (0, 0))); e = max((c[:, :4] > 60).mean(), (c[:, -4:] > 60).mean()); g = 6
+                if kind(k) == 'news': R, C = (c > 60).mean(1) > .1, (c > 60).mean(0) > .1; y, x = np.where(R)[0], np.where(C)[0]; g = -4 # a full scene: its own rectangle, cut a hair inside its edge
+                else: y, x = np.where(c > 60)
+                t, b, l, r = max(y.min() - g, 0), y.max() + g + 1, max(x.min() - g, 0), x.max() + g + 1
+                c = c[t:b, l:r]; p = 2 if kind(k) == 'advert' else 1.3; c = 255 * (1 - (1 - c / 255) ** p) # printed 190 px wide it is then about as dark as the accepted ones (mean 181 of 255; 203 without)
+                Image.fromarray(np.dstack([np.full(c.shape + (3,), INK, 'u1'), c]).astype('u1'), 'RGBA').save(f'raw/ink/{k}.webp', quality=90); print('FAULT at the edge' if e else 'ok', k, c.shape[::-1], f'ink {(c > 127).mean():.0%}')

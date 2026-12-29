@@ -1,6 +1,6 @@
 # Epithets (v6): the core document
 
-**FINAL (2026-12-28, D-1103 points 3371, 3376): 106 epithets, which are also the achievements ("have a merc get the xxx epithet", point 3328): they get a page of their own and give 1 creation point each (point 3723).** 86 deeds in the tables below; "Master of a skill" counts as 21, one a skill (the designer: "yes separte, since they have separate events"). To look at: https://claude.ai/artifact/CM8Rj57DeyKxCC9gM7qUzH. How the list came about: [E-0712](../../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md) (the first 18), [E-0718](../../experiments/E-0718-a-hundred-epithets-for-v6-the-hard-achievements-what-exists-/README.md). v5 keeps its own ([mercs.md](mercs.md) "Epithets").
+**FINAL (2026-12-28, D-1103 points 3371, 3376): 106 epithets, which are also the achievements ("have a merc get the xxx epithet", point 3328): they get a page of their own and give 1 creation point each (point 3723), hidden until the first one is earned (point 3729).** 86 deeds in the tables below; "Master of a skill" counts as 21, one a skill (the designer: "yes separte, since they have separate events"). To look at: https://claude.ai/artifact/CM8Rj57DeyKxCC9gM7qUzH. How the list came about: [E-0712](../../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md) (the first 18), [E-0718](../../experiments/E-0718-a-hundred-epithets-for-v6-the-hard-achievements-what-exists-/README.md). v5 keeps its own ([mercs.md](mercs.md) "Epithets").
 
 18 of the 24 personalities have one, by skill check no skill twice (point 3355); Patient, Gregarious, Fickle, Chaste, Greedy and Diligent stay without (point 3360). Each of the 38 backgrounds has one, against its own enemy type.
 
@@ -156,6 +156,8 @@ Mercs and thralls both; Never Again only mercs, as a freed thrall is a merc. All
 - *Claude's, unopposed by the designer:* the Guild Hall's bonus is full at 10 epithets (set when there were 18; to be set again for 106).
 
 ## For the builder
+
+- **Checked once a week, when the week ends, and at no other time (point 3731, for efficiency).** All epithets, everybody, in one go for the screen after End Week. *Claude's reading:* a deed of a moment (a check passed at 1%, a win with 1 HP left) leaves a mark on the person when it happens and the check reads the marks; what a person has or is (a relic, a skill's level) counts as it stands then. The name, the event and the achievement follow from this check.
 
 - **Which name shows** (point 3304): the latest epithet earned, until the player picks another they have. *Claude's reading:* a picked name stays when a new one is earned.
 - **No two people in the company wear the same name:** a written name already in use is skipped.

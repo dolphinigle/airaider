@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 0 | 0 | 125 | 6 | 8 | 43 | 182 |
+| 1 | 0 | 126 | 6 | 8 | 43 | 184 |
 
 ## Starting the game
 
@@ -16,6 +16,7 @@
 | Done | Save, load and settings | Slots and autosaves; company name, AI, sound, credits, difficulty | `screens/dialog-3-load.jpg`, `screens/dialog-4-options.jpg` | They use the general dialog (pt 2567) | SaveSlots.tsx:16, shell.tsx:304 |
 | Done | Goals at the top right | Up to five active goals as seals, the step to do now under them; a card the game brings up when it is needed (pt 3014) | `screens/goals-1-fort.jpg`, `screens/goals-2-card.jpg` | Accepted (pt 3090, E-0701, FT-132); in place of v5's hint strip | common.tsx:70 |
 | Done | The Goals menu, and a goal finished | Your list at the side, the open goals beside it, scrolling; the celebration with the points for character creation | `screens/goals-3-menu.jpg`, `screens/goals-4-finished.jpg` | Accepted (pt 3090, E-0701) |  |
+| Done | The Achievement page | The 106 epithets, a point for each, in five groups; the second tab of the Goals menu, hidden until the first is earned | `screens/goals-6-achievements.jpg` | Accepted (pt 3730, E-0736); the clickable mock shows the other groups |  |
 | Done | The goals' drawings | A woodcut for each of the 51 goals, and the points star | `screens/goals-5-drawings.jpg` | Accepted (pt 3090, E-0701); each alone in goals/ |  |
 
 ## The frame round every screen
@@ -25,6 +26,7 @@
 | Done | Top bar | Date and next event, gold, Prestige, Morale, manpower, Terror, Control, captives, warnings, End Week | `screens/top-bar.jpg` | Accepted (pt 2715) | shell.tsx:270 |
 | Done | Menus | Icons down the left, the word slides out; locked ones with a padlock and why | `screens/fort-3-starter.jpg` |  | Hold.tsx:340 |
 | Done | Goods bar | A row a building with the week's change; what is out or short always shows | `screens/fort-7-goods-bar.jpg`, `screens/fort-8-goods-bar-late.jpg` |  | shell.tsx:403 |
+| **To do** | The Goods page | A page of its own for all goods |  | To conceptualize after the rules (pt 3747) |  |
 | Done | Full goods list | All 122 goods by the building that makes them, on paper | `screens/fort-2-goods-expanded.jpg` | v5's Stock screen and goods table are in it | shell.tsx:499, Stock.tsx:68 |
 | Done | A good's popup | Its flavor text, the week as a sum, everything it does, what is not bought yet in grey | `good-guide/01-not-bought-yet.jpg` and 4 more | Accepted (pt 3663, E-0731) | goodcard.tsx:71 |
 | Done | Unit tray | Cards along the bottom, filters, one sort, one or two rows | `screens/fort-1-busy.jpg`, `screens/fort-4-one-row.jpg` |  | tray/Tray.tsx:161 |

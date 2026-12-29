@@ -1,0 +1,58 @@
+# The one pass over all art: effect points for Godot (what is read, on which pictures)
+
+One cheap look by Haiku at every picture that needs it, once, so that the game knows where effects, lights and movement start (D-1103 point 3752). *The list is Claude's draft; it waits for the designer on [One pass over all art](https://claude.ai/artifact/Yc45oLY33J6fromo2o8tMC) (point 3757; source `effect-points-page/`).*
+
+**The rule: a set gets its pass only when its pictures are final and its questions are complete.** Everything the game will ever want to know about a picture goes into the same look. Answers are kept as Haiku gave them, and code turns them into data, so a better rule needs no new look (E-0658). A picture drawn again gets its look again.
+
+## Before the pass starts
+
+1. **The list of effect kinds is closed first.** 39 kinds and 10 weathers stand in `v5/src/web/stage/particles.js`. A kind added later would mean a second look at everything. To do: hold it against the rooms, curios, lands and buildings of v6, and add what is missing.
+2. **What each kind looks like in Godot** is made and shown to the designer (below). The look can still change after the pass; the kinds and points cannot.
+3. **A pilot of about 20 a set, drawn onto the pictures and moving,** before each bulk run. Known to check: Haiku gave 2,557 of 4,680 curios a "breath" and 1,212 a "glint", which looks like far too many; code can drop them without a new look.
+
+## The sets
+
+| Set | How many | What is asked | State |
+|---|---|---|---|
+| **Sprites of mercs and thralls** | 6,212 sheets of 14 pictures | height; body points (head, mouth, neck, chest, hands, belt, ground, crown, shoulders, feet); held things (grip, tip, where the blow swings, where it glows); its own effect sources; what hangs and swings (hair, cape, tail); what stands still beside the person; **how far the second picture of a pair moves so nobody jumps** (work, wind-up and attack; FT-171) | **pause asked for by the designer (29 December) until this list is ruled on;** 130 sheets read, and 922 in the earlier test ([E-0737](../../experiments/E-0737-the-sprite-pass-every-v6-sprite-sheet-cut-out-measured-and-i/README.md)); its pilot of 20 is accepted |
+| **Enemy sprites** | 4,608 sheets | as the mercs, for their own layout; the only pair is wind-up and attack | next in E-0737 |
+| **Envoy sprites** | 153 pictures | as the mercs; the pair is the two of giving the job | in no pass yet |
+| **Quest curios** | 4,680, before and after | effect sources; where each skill touches it; the ground for its shadow | **done** (E-0676 `points.json`); the "breath" and "glint" above to be checked |
+| **Quest rooms** | 4,320 | effect sources; lamps and fires that light the room; shafts of light; water; where the sky or the outside shows, so weather falls there and nowhere else; plants, cloth and chains that sway; what can crumble or drip overhead | to do |
+| **Fort rooms, tiers 1 to 4** | 404 and 34 front pieces | the same as quest rooms; also the fire, forge, still or trough that works only while somebody works there | to do; the places for people and the decoration are known (`rooms.json`) |
+| **Fort rooms in other seasons** | about 80 | only what differs from the same room (snow, bare trees, a frozen pond) | not drawn yet (v6-todo B26) |
+| **The fort's outside** | the pieces of six tiers | chimneys, lit windows, the flag's place: known (`kit.json`). To add: roof edges for rain, snow and icicles (by code, from the outline); torches | mostly done |
+| **Decorations** | 48 or more | effect sources, what sways, its foot on the ground | not drawn yet (v6-todo B7) |
+| **The lands** | 14, each in layers | what glows at night, running and glinting water, falls, smoke, where birds and ships pass; swaying trees ([land-and-sky.md](land-and-sky.md) "Polish for v6") | water masks for all and one glow mask are there; few enough to do by hand with Haiku's help |
+| **The foyers of the reveal** | 6 | torches, lamps, light shafts | to do |
+| **The fort's screen at the gate, title, world map** | a handful | the same, by hand | when their final pictures stand |
+
+**Not part of it:** the captive's ankle cuff. It is worn on the reveal screen only (point 3754) and is placed when that screen is built ([concept-art.md](concept-art.md) FT-117).
+
+**No pass:** splashes of units and enemies, event and newspaper pictures, goals, woodcuts, icons, relics, chests, the pictures of a tier's rise, paper drawings. They are printed or painted things, or the game lays its glow round the whole outline by code. The covers of unknown recruits have their own motions ([concept-art.md](concept-art.md) FT-117).
+
+**Later, when drawn:** rooms of tiers 5 and 6 (v6-todo C1), the nine men whose splash is drawn again.
+
+## Added to the sprites (point 3758)
+
+*Accepted by the designer. The words of the question: [E-0738](../../experiments/E-0738-the-sprite-question-second-version-left-and-right-waist-hidd/README.md). Points are named left and right as seen in the picture, the belt is the waist, and "hidden" is an answer, so nothing is placed where it can't be seen. The sheets read before this are read again.*
+
+- Where something leaves the person through the air: a thrown knife, an arrow, a spell, a breath. Two held things each have their own trail.
+- Where the work happens (the anvil, the log, the dough), and what flies off it. Today only the tool's own end is asked.
+- In front of or behind the body: each hand and the held thing, so that a glow or a trail is drawn on the right side.
+- Whether the weapon changes hands between wind-up and attack (seen on about 10 of 40 sheets).
+- Others in the picture (a dog, a patient): their place, so that they get their own shadow and no effect starts on them.
+- The eyes, for a glow.
+- Work kinds beside the 39: wood chips, stone chips, clods, splashes, flour, feathers.
+
+## Asked in the same look, whatever the set
+
+- **Is something plainly wrong** (a third arm, a cut edge)? Only as a remark; never a look for this alone (art.md).
+- **Sound comes free:** the kind of an effect says what is heard (a fire crackles, water drips; [sound.md](sound.md)), so nothing extra is asked.
+- **What code finds alone is not asked:** outlines, the soles on the ground, shadows under a standing person, empty borders.
+
+## Who decides what about the effects (point 3753)
+
+*Claude's proposal:*
+- **Claude, without asking:** which kinds there are, where they start, how many, their colours from the picture, when they play, the graphics settings, the speed. Start: E-0397's quality, which the designer has seen, and the element and weapon rules in [presentation.md](presentation.md) "Effects".
+- **The designer's eye, twice:** (1) a page or a small Godot scene where every kind moves on our real pictures, with one fight: do they fit the drawn style, are they too much or too little; (2) the first finished room, fort and fight in the game. Haiku and Claude can check that an effect starts at the right place, not whether it looks good in motion.

@@ -2,7 +2,7 @@
 
 **The one place for how a game begins** (D-1103 point 2898): the scenario, the difficulty, character creation (the avatar), the companions, the home on the map, the name and the flag. It replaces the Scenarios and Avatar page (in git before 2026-12-27: `docs/design/scenarios-avatar.artifact.html`) and the notes that were spread over future-todo, the blueprint and other pages; they point here. The numbered points are D-1103's, with the designer's exact words; the older decisions stay as records.
 
-**Status: the system is ACCEPTED (2026-12-27, point 2925), every part of it.** Only one scenario for now. **Its screens and the opening story are accepted too** (2954): "The concept art" below. Page with a playable try-out: https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX (E-0693 `page/`; the try-out is a rough form for the rules, not a screen).
+**Status: the system is ACCEPTED (2026-12-27, point 2925), every part of it.** Only one scenario for now. **Its screens and the opening story are accepted too** (2954): "The concept art" below. **The prices were reworked and accepted on 2026-12-29 (3750, 3751).** **The points, with every price, and the clickable interface: https://claude.ai/artifact/KFYd1jCCZnsdijm5xHRWz2** (E-0693 `points/`; it takes the prices from `page/roll.js`). The older page of the whole start (E-0693 `page/`) can no longer be opened.
 
 ## The start, in order
 
@@ -28,17 +28,17 @@ Everything is filled in when it opens; one click begins (2925).
 
 - **One starter is the player's own merc** (D-0167, D-0969), first in the roster. A merc under the same rules as any other, no stats of its own.
 - **Two ways to make it, one or the other** (904, 2902). **Roll:** free re-rolls of the whole merc, as in RimWorld. **Create from scratch:** a budget to spend. "you cannot roll then edit". Either way the name and the looks are free (904; Claude's reading: also after a roll, since they change no stats).
-- **The budget** (907, 2920): exactly **40** points at the start; **100 is the target,** reached with the goals; **193** with every goal ([goals.md](goals.md); it was to be about 160, 2923, 2992), **299** with every achievement too (3723); one pool.
-  - **Even at the start a 5★ skill must be possible, with the rest bad** (2914): it costs 36 of the 40. Prices must follow a pattern, and a body or mood trait costs in proportion to what it does (2914). The prices are the designer's (907 to 909 as reworked in 2914, 2917, 2918, 2919); only the character traits' 5 is carried over:
+- **The budget** (907, 2920): exactly **40** points at the start; **100 is the target,** reached with the goals; **193** with every goal ([goals.md](goals.md); it was to be about 160, 2923, 2992), **299** with every achievement too (3723, 3741); one pool.
+  - **Even at the start a 5★ skill must be possible, with the rest bad** (2914): it costs 36 of the 40. Prices must follow a pattern, and a body or mood trait costs in proportion to what it does (2914). The prices are the designer's (907 to 909 as reworked in 2914, 2917, 2918, 2919, 3750, 3751); only the character traits' 5 is carried over:
 
   | | Price |
   |---|---|
   | A skill at 1½★ to 5★ | **4, 5, 7, 10, 14, 19, 26, 36** in all: each half star 1, 2, 3, 4, 5, 7, 10 more (the designer's steps, 2917). 1★ in the three common skills is free |
-  | An attribute at 11 to 15 | **4, 10, 19, 33, 55** in all: each step 4, 6, 9, 14, 22 more. 10 is free |
+  | An attribute at 11 to 15 | **3, 9, 21, 45, 93** in all: each step 3, 6, 12, 24, 48 more, twice the one before, as rare as they are in rolls (3750). 10 is free |
   | An attribute at 9 to 5 | gives 2, 4, 6, 8, 10 (ruled 909) |
-  | Body: Strong, Tough, Nimble, Clever, Good-looking / their opposites | **7** / gives **3** (one attribute point; 2918) |
-  | Body: Very good-looking / Very ugly | **18** / gives **5** (two points) |
-  | Mood: Sanguine, Optimist, Pessimist, Depressive | **18, 7**, gives **3**, gives **5** (Morale +2, +1, −1, −2) |
+  | Body: Strong, Tough, Nimble, Clever, Good-looking / their opposites | **8** / gives **3** (one attribute point; 3751, 2918) |
+  | Body: Very good-looking / Very ugly | **20** / gives **5** (two points; 3751) |
+  | Mood: Sanguine, Optimist, Pessimist, Depressive | **20, 8**, gives **3**, gives **5** (Morale +2, +1, −1, −2; 3751) |
   | Character (Brave, Lazy and so on) | 5: one attribute up, another down; free, they would be the cheapest strength in the game |
 
   - Points given back are **not capped**: "uncapped, lets KISS" (910).
@@ -60,8 +60,8 @@ Everything is filled in when it opens; one click begins (2925).
 - **Who you are is free:** gender, race (with its small plus and minus), voice (one of 165, E-0684), background, fighting style, move, name and title. **The face is only a picture and no part of this system** (2914).
 - **What you can do costs points:** skills, attributes and traits, one pool, at the prices above.
 - Points not spent are lost; below zero the game can't begin.
-- **At most three traits of character, three of body, one mood.** Three of body is new and holds for every unit in v6 (2914; until now two); in rolls as rare as now, 0 to 3 at 70, 25, 4, 1% (Claude's numbers). The most one can get back is 56 points.
-- **Goals raise only these points, never the rolls.** For comparison: a roll of yours is worth about 58 (middle), the best of 20 rolls about 100 (E-0693).
+- **At most three traits of character, three of body, one mood.** Three of body is new and holds for every unit in v6 (2914; until now two); in rolls as rare as now, 0 to 3 at 70, 25, 4, 1% (Claude's numbers). The most one can get back is 66 points (56 with one attribute kept at 10).
+- **Goals raise only these points, never the rolls.** For comparison: a roll of yours is worth about 57 (middle), the best of 20 rolls about 105 (E-0693).
 - **Your last self is offered again** in the next game: voice, name and title, the points to spend anew.
 
 ### The companions

@@ -1,6 +1,7 @@
 """The painted book: the attached boards (raw/ref/) and the prompts, in E-0694's way: the artist gets the feel of our screens and what the page is for; layout and idea are its own.
 python3 art.py -> raw/ref/*.jpg, prompts/*.txt, jobs.txt (id, size, attached pictures); then ./draw.sh <a line of jobs.txt>"""
 import glob, json, os; from PIL import Image, ImageDraw, ImageFont
+import webp_open   # a finished picture may be WebP only
 os.chdir(os.path.dirname(os.path.abspath(__file__))); C = '../../docs/img/concept-art/'; S = '/mnt/work/airaider/airaider-enemies-v6/splash/'; F = lambda n: ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', n)
 b = Image.new('RGB', (1680, 946), 'white')
 for i, f in enumerate(['screens/goals-3-menu', 'screens/build-2-building-tree', 'screens/start-1-story', 'merc/unit-page-1-merc']): b.paste(Image.open(C + f + '.jpg').convert('RGB').resize((836, 470), Image.LANCZOS), (i % 2 * 844, i // 2 * 476))

@@ -1,15 +1,45 @@
-# The paper's filler: key | the line printed under it | the art concept (docs/design/tables.md) | news (a small unrelated news item) or big (the large picture of a week with no events); nothing: an advert
-baths | Hot Baths at the Goose | A big round wooden bathtub full of hot water, steam curling up from it, a towel over its rim and a scrubbing brush.
-boots | Boots Mended While You Wait | A pair of tall leather boots on a cobbler's bench, one with its toe patched, beside a small hammer.
-eels | Fresh Eels Daily | A wooden pail full of eels, one of them sliding out over the rim.
-hornpolish | Horn Polish for Dragonkin | A long curved dragon horn, smooth and glossy, on a small stand beside an open jar of polish and a soft cloth.
-lovepotion | Love Potions. No Refunds. | A round corked glass bottle with a heart-shaped bubble inside, a ribbon round its neck, and a single rose.
-ghostroom | Room to Let. Ghost Included. | A small old bedroom with a wooden bed and a candle on a stool, and a kindly ghost like a floating bed sheet above it, its folds shaded in thin lines, with two small dark eyes.
-treasuremap | Treasure Map, Slightly Burned | An old map with a dotted path across an island, one corner burned away, held flat by a candle and a gold coin.
-teeth | Teeth Pulled, Quick and Cheap | A big iron pair of pliers holding one very large tooth.
-goat | Lost: One Goat. Bites. | A real old billy goat with a long beard and curled horns, standing side on, half of a straw basket hanging from its mouth.
-fortunes | Fortunes Told. Good Ones Only. | A crystal ball on a tasselled cushion, a bright star shining inside it.
-# These three are on the accepted pages already (concept-art.md, paper-1 and paper-3), drawn again as pictures of their own
-bridge | Bridge Toll Up Again | An old stone bridge over a small river, with a little stone toll house at its near end. | news
-turnip | Giant Turnip Wins Fair | A round smooth turnip as big as a barrel, with a big prize ribbon pinned to it, on a farmer's wooden cart in a village square hung with bunting. | news
-mill |  | An old stone watermill on a river bank, water spilling off its big wooden wheel. A miller in his fifties, in an apron, leans in the doorway, and ducks swim on the water. | big
+# The paper's adverts and small unrelated news: key | the line printed under it | what is drawn: ONE simple thing for an advert, one plain scene for the news (docs/design/tables.md) | news, unused, or nothing for an advert. Nine to a sheet, in this order
+## sheet1
+baths | Hot Baths at the Goose | a round wooden bathtub with steam curling up from it
+goat | Lost: One Goat. Bites. | an old goat with a long beard, standing, holding a boot in its teeth
+old-cow |  | a cow standing on the thatched roof of a small cottage | unused
+boots | Boots Mended While You Wait | a pair of plain tall pull-on boots
+eels | Fresh Eels Daily | a wooden pail with three eels looking over its rim
+old-bridge |  | an old stone bridge with a little toll house at one end | unused
+lovepotion | Love Potions. No Refunds. | a round corked bottle with a heart on it
+teeth | Teeth Pulled, Quick and Cheap | a pair of iron pliers holding one big tooth
+old-turnip |  | a turnip as big as a barrel on a wooden cart | unused
+## sheet2
+fortunes | Fortunes Told. Good Ones Only. | a crystal ball on a cushion with tassels
+hornpolish | Horn Polish for Dragonkin | a big curved horn beside an open jar and a cloth
+ghostroom | Room to Let. Ghost Included. | a small bed with a bedsheet ghost floating above it
+old-treasuremap |  | an unrolled map with a dotted path on it, one corner burned away | unused
+wigs | Wigs Made to Order | a big curly wig on a wooden stand
+cat | Found: One Cat. Rude. | a fat cat sitting with its back turned, looking over its shoulder
+old-swords |  | a sword lying across a round grindstone in its wooden stand | unused
+old-chairs |  | a very wide, heavy wooden armchair with thick legs | unused
+old-hats |  | a wide-brimmed hat with two curved horns sticking out through it | unused
+## sheet3
+pies | Meat Pies. Don't Ask. | a big round pie with steam rising from a hole in its crust
+brooms | Brooms. Not the Flying Kind. | a broom of twigs leaning on a barrel
+lute | Lute for Sale. Please. | a lute with one broken string curling off it
+honey | Honey from Happy Bees | a round straw beehive with a few bees around it
+coffins | Coffins, Nearly New | an open wooden coffin with a pillow in it
+mousetraps | Better Mousetraps | a wooden box trap with a piece of cheese in it, a mouse sitting on top
+## sheet4
+treasuremap | Treasure Map, Slightly Burned | an unrolled map with a dotted path to a small island, one corner burned black and still smoking
+chairs | Chairs That Hold an Orc | a very wide, plain wooden armchair with thick legs
+swords | Swords Sharpened on Saturdays | a sword held against the edge of a round grindstone in its wooden stand
+hats | Hats for Horned Heads | a wide-brimmed hat with two holes in it, a curved horn coming out of each
+spare-1 |  | a plain wooden bucket | unused
+spare-2 |  | a pair of plain shoes | unused
+## news1
+bridge | Bridge Toll Up Again | an old stone bridge over a river, with a little toll house at one end | news
+turnip | Giant Turnip Wins Fair | a turnip as big as a barrel on a wooden cart in a village square | news
+cow | Cow Found on Roof | a cow standing on the thatched roof of a cottage, a village lane beside it | news
+ducks | Ducks Block Market Road | five big grown ducks walking in a row across a road, a farm cart waiting behind them | news
+windmill | Storm Breaks Windmill | a windmill on a hill, one of its sails broken off and lying in the grass | news
+scarecrow | Scarecrow Elected Mayor | a scarecrow with a mayor's big chain round its neck, standing in a village square | news
+oak | Lightning Splits Old Oak | a huge leafless oak split down the middle, standing alone in an open meadow | news
+whale | Whale Visits Harbour | a whale's back and tail rising from calm water between two small fishing boats, a pier behind | news
+cheese | Runaway Cheese Breaks Fence | a cheese as big as a cartwheel rolling down a hill through a broken wooden fence | news

@@ -78,6 +78,8 @@ Sources: partner.steamgames.com docs on the Content Survey, Early Access, the ap
 
 ## Decided so far toward the release
 
+**Every rule in which v6 differs from v5: [design/v6-rules.md](design/v6-rules.md)** (D-1103 point 3748).
+
 - **D-0247:** the shipped game sends every AI call through our server; players buy AI tokens.
 - **D-0248:** a token pack sells at about twice its provider cost ($6 buys $3 of calls).
 - **D-0124, D-0209:** `gpt-6-luna` for text; play-time images on a cheap model.

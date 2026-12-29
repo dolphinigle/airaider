@@ -1,0 +1,125 @@
+# The rules of v6: what changes from v5 (the core document for the implementor)
+
+Every rule in which v6 differs from the v5 prototype, read and approved by the designer (2026-12-29, D-1103 points 3724, 3748). Where another page still says v5's rule, this page wins for v6.
+
+- **What stands here:** how the game works. How a screen looks and what a press does stands with its accepted picture in [concept-art.md](concept-art.md). What is not here works as in v5: the other pages of this folder.
+- **Reading a line:** the rule in bold; then what belongs to it; what v5 does today; the points of D-1103 (a bare number) or the notes of [future-todo.md](../future-todo.md) (FT) it comes from. The designer's own words are there.
+- **What is still to build:** [v6-todo.md](../v6-todo.md), part C. **No number here is balanced for v6 yet** (its row C25).
+- **A new rule from the designer is written in here,** in its group, in the same commit as its point.
+
+## The year and the week
+
+- **A season lasts 4 weeks, so a year has 16.** *v5: 3 weeks and 12.* (2001)
+- **The Farm makes no food in winter, so for all 4 weeks of it.** *v5: The same, for 3 weeks.* (3736)
+- **The first week of the year has no events. Its newspaper is a special edition about the year before.** Only what can’t wait still comes then, such as a raid. Everything else waits a week. *v5: A week like any other.* (3419)
+- **Each week shows one kind of event, in this order: first what must happen now (a raid, a debt collector, an escape), else the next one waiting in line, else a random one.** *v5: A raid waits for a free week.* (3433)
+- **v6 has its own list of more than 6,000 events. None of v5’s come along.** *v5: About 2,200 others.* (2308)
+- **What a waiting event brings comes with it, never before: the recruit, the relic, the war.** (3435)
+- **Dismissing a merc or letting a captive go happens at End week.** Until then the player can take it back, and they keep their bed or cell, their job and their relic. *v5: They are gone at once.* (2197)
+- **Selling a captive, handing over a captive for a request and delivering goods happen at End week.** The goods are set aside at once, the gold comes at End week, and the player can take it back until then. *v5: Paid at once.* (2221)
+- **The “End the week?” page can buy all missing production tiles in one press.** *v5: Tiles are bought one by one.* (2165)
+- **Which events can come also depends on where the fort stands: the land, and whose country it is.** (2908, 3187)
+
+## Mercs, thralls and captives
+
+- **There is no Power number anywhere.** Where fighters need an order, they stand by the level of the skill they fight with. *v5: Shown on cards, in lists and in sorting.* (2414)
+- **A unit can have up to three body traits.** Chances for 0, 1, 2 or 3: 70, 25, 4 and 1%. *v5: Two.* (2914)
+- **A lesson is one pupil and one teacher. Two lessons run at once in the Training Hall and two in the Exercise Yard, so four at most.** All four places are open from the start, at no tier. *v5: One pupil with two teachers.* (3420, 3423)
+- **A merc with no fighting skill loses a third of the damage, no longer half. The bonus of the odd quest mods comes down to match.** *v5: Half.* (3334)
+- **There are 106 epithets, each earned by one rare deed. They replace v5’s.** *v5: 43 simple ones: level 20 in a skill, a 5★ skill, twenty years.* (3371, 3376)
+- **Epithets are checked once a week, when the week ends, and at no other time.** A deed of a moment, such as passing a 1% check, is marked when it happens. A relic or a skill level counts as it stands when the week ends. (3731)
+- **The first epithet of each kind in a game brings an event, with no reward. Later ones of that kind are small news.** (2989, 3322)
+- **A unit shows its newest epithet, and the player can pick another.** *v5: Shows the first.* (3304)
+- **There are 38 backgrounds: Beast Handler is new, Outlaw replaces Thug and Bandit, and Wanderer is now Traveler.** *v5: 38, with the old ones.* (3361, 3372, 3378)
+- **Mercs have 13 new personalities and thralls 3.** The traits that lead to each of them still have to be chosen, from their descriptions (v6-todo B30). (2774)
+- **A setting chooses how common each sexual orientation is, in plain steps such as Default, More and Lots. The player never types a percentage.** The steps: None, Fewer, Default, More and Lots, for each orientation. *v5: Fixed.* (436, 3739)
+
+## Buildings and Prestige
+
+- **No building costs Prestige to build. That Prestige moves into its upgrades.** (2793)
+- **All Prestige buildings and the Market can be built from the start. The Warehouse needs the Relic Room, the Contracts Office needs the Map Room.** *v5: Some of them wait for another building first.* (2798)
+- **A toggle bought with Prestige can be undone. The Prestige comes back, the gold and goods don’t, and buying it again is free. Nothing else can be undone.** So these stay for good: tiers, goods, battle item supplies and the gold levels that cost Prestige. *v5: Nothing can be undone.* (2533, 3738)
+- **Only a Dormitory or a Prison can be demolished, and only while another one of the same kind stands. Nothing comes back. It is there so that nobody gets stuck.** *v5: The same, but the last Prison can go too.* (2841, 3737)
+- **An empty foundation and an empty dug room can be removed.** Nothing comes back here either. *v5: No.* (2721)
+- **The game warns before a building is built that nobody in the company can work in. It doesn’t forbid it.** *v5: No warning.* (2963)
+- **When a good runs short, building toggles take it before people’s needs.** Food is no exception, and recipes don’t change: buildings work one after another, as now. *v5: Already so.* (2866)
+- **Buildings have six tiers. What tiers 5 and 6 do is designed later.** *v5: Four.* (2303, 981)
+- **Every room has one slot for a decoration. It is only for looks.** *v5: None.* (2894, 3736)
+- **The first Fortune ticket or treasure chest opens the Fortune menu.** (3717)
+- **An unopened recruit, captive or relic says where it comes from.** *v5: Only on the shelf.* (2685)
+
+## What each Prestige building’s own bonus counts
+
+- **Guild Hall: the different epithets earned in this game.** The bonus is full at 10 of the 106, since most games will see only a few. *v5: Something else, as in every row here.* (2988)
+- **Colosseum: the kinds of enemy beaten.** (2973)
+- **Tournament Grounds: the different places where a quest was completed.** (2973)
+- **Museum: the different curios met.** (2977)
+- **Garden: the kinds of goods ever made.** *v5: The kinds made this week.* (2979)
+- **Salon: the blueprints received from factions.** *v5: Favour.* (2994)
+- **Armory: the different traits met on your own mercs and thralls.** *v5: Skills with a 5★ holder.* (2994)
+- **Port: the different items gained, each rarity counted by itself.** *v5: Gold earned.* (2995)
+- **Library and Zoo stay as they are. Every bonus still ends at +30%.** (2979, 2994)
+- **Each of these ten opens a chapter of the Journal: buildings, enemies, places, curios and relics, goods, people, traits, items, events, the map. What the Journal collects is kept across all games; the bonuses start again in each.** *v5: No Journal.* (2973 to 2979, 3224)
+
+## Contracts and trade
+
+- **The Contracts Office gives out every request, those for captives too. None for captives comes before the Obedience Classroom stands.** *v5: Captive requests come from the Broker’s Hall.* (2437)
+- **Once the office has two requests, one is always for goods and one is always for a loan.** *v5: Each is random.* (3274)
+- **Only real quests have texts. A request shows only who asks and what.** *v5: Requests have a sentence too.* (2598)
+
+## Quests and fights
+
+- **There are 360 places, each with its own rooms, curios and one kind of enemy.** *v5: Also 360, about half of them other places, with several kinds of enemy each.* (2703)
+- **There are 36 kinds of enemy. The Fae take the place of Unknown: they resist Spirit and are weak to Physical. Elven Woods resist Frost and are weak to Fire. Greenskins have no weakness, and raid the fort.** *v5: Unknown is a kind, and five kinds raid.* (2697, 2701)
+- **The success chance shown before a quest is worked out for the squad that fits that quest, and it counts the skill checks. It must be cheap to work out and never cause lag.** An estimate is enough: neither the squad nor the number has to be the best possible. “Auto” sends that same squad, so the card and the button agree. *v5: The strongest squad by Power, all checks passed. It lags.* (3125, 3740, 3749)
+- **There are two buttons: “Skip battle” skips the battle being watched, “Skip quest” goes to the end of the quest.** *v5: Only the second.* (3507, 3740)
+- **A faction’s envoy speaks to the squad when its quest starts, and one merc answers.** The quests that ordinary people give have no envoy, so they start without this. (3712, 3722)
+
+## Relics, chests and items
+
+- **Relics have 66 possible effects.** *v5: Another list.* (2573)
+- **A relic can help a building only if that building has toggles, and not the Exercise Yard.** *v5: Any of 42 buildings.* (2562, 2564)
+- **Damage, HP, Morale and Thrifty are as likely on a relic as its other strong effects.** *v5: They are rarer.* (2561)
+- **Every relic is written beforehand, never by the AI. A rerolled relic turns into a different thing.** *v5: The AI writes them.* (2595)
+- **At most five unopened recruits, captives or relics are opened at once.** *v5: Ten.* (2356)
+- **A won treasure chest waits until the player opens it, one at a time. That needs the Warehouse.** *v5: Opens at once.* (2356, 2366, 2381)
+- **“Forget a skill” works only on somebody with three skills or more.** *v5: On anybody.* (3262)
+
+## Starting a new game
+
+- **The player picks a difficulty, makes their own merc, rolls two companions, picks the fort’s place, a name and a flag.** *v5: The player picks the difficulty; the starters and the land are dealt.* (2925)
+- **Your own merc is either rolled as often as you like, or made from scratch with points. Never both.** (2902)
+- **You start with 40 points. Each of the 51 goals adds 3 and each of the 106 achievements adds 1, for every later game. The most is 299.** The target of 100 stays. (2920, 2998, 3723, 3741)
+- **An achievement is “have a mercenary or thrall with this epithet”, and it counts once for good.** It doesn’t matter whether a merc or a thrall earned it. (3723)
+- **The Achievements stay hidden until the first one is earned, in any game.** (3729)
+- **The goals teach the game. There is no other tutorial, and no tutorial events.** *v5: A short strip of hints.* (2566, 3186)
+- **The fort can’t stand inside a city. There is a 14th land, the Wasteland: Mine +10%, Farm −10%.** *v5: 13 lands.* (3180, 3181)
+
+## The AI
+
+- **The game is whole without the AI: everything the AI would write also exists written beforehand.** *v5: It plays without the AI, on short stock lines.* (893, 2769)
+- **The AI is paid with AI credit, bought in packs of $5, $10, $20, $40 and $100. The player can’t use a key of their own.** (3479)
+- **Each use of the AI has its own switch in the settings.** (FT-086)
+- **After Early Access: a player can let others use the pictures they had made. It is off until they turn it on.** (FT-095, 3742)
+- **After Early Access: the AI can paint your fort for a Prestige tier. Until then a screenshot hangs there.** (2394, 3742)
+- **The AI never makes anything explicit. Sexy, hot and suggestive are fine. For pictures we trust OpenAI’s own filter and add no check of ours.** For texts, the AI’s instructions say it, as in v5. (1332, 1346, 3743)
+- **Whenever something the AI makes in the game is designed, look first at how we make that thing ourselves, and copy those rules as closely as possible. For example, the AI’s poses follow our own rules for poses.** (3746)
+
+## Words, numbers and settings
+
+- **Most screens show rounded numbers: 9.2 bread reads 9. The details show the exact number, for example when wood is pressed. The game still counts in tenths.** An amount above zero that would round to 0 reads “<1”, so it doesn’t look like nothing. *v5: Decimals everywhere.* (3744)
+- **Inside, every number is stored times 10 or times 100, so the game only ever adds and multiplies whole numbers.** *v5: Decimals.* (1112, 3744)
+- **A lootbox is called a treasure chest. Manpower keeps its name.** (FT-081, 3745)
+- **Fan words such as “bara” or “tsundere” get ordinary names on the screen only. What we send to the AI can still use them.** *v5: Done for personalities and bodies.* (1108, 3745)
+- **Buildings use the new names, one for each tier.** *v5: Old names.* (2431)
+- **A setting turns men or women off in the game’s pictures.** It covers enemies and curios. Your own mercs stay as they are. (273)
+- **The game is ready for translation. No text is part of a picture.** (1106, 2804)
+- **Nothing the player does may lag. This is one of v6’s main principles.** *v5: Buying tiles and placing workers lag.* (1326, 2209, 3740)
+
+## Already in v5, and staying
+
+- **A production building’s gold levels cost a little Prestige from the sixth on, 30 levels at most.** *v5: The same.* (3061)
+- **A Nightmare quest is never under level 20.** *v5: The same.* (3339)
+- **The Market is shut in winter, unless its Winter Stall is bought.** *v5: The same.* (1497)
+- **A quest has one piece of music from start to end.** *v5: The same.* (1837)
+- **After a lesson, pupil and teacher go back to the job they had.** *v5: The same.* (3428)

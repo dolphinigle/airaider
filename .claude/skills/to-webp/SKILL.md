@@ -9,9 +9,11 @@ description: Convert finished PNG pictures to WebP (quality 95, full size, exact
 
 **The format: WebP, quality 95, the same pixel size, transparency exact.** E-0450 measured it (a blind read could not tell it from the original); on our finals it is about a fifth of the PNG. Never shrink the picture (Steam game).
 
+**Everything the game uses ends as WebP** (the designer, 2026-12-29, D-1103 point 3726: "yes everything should be in webp for the game", "to make it smaller"). So a set that stays PNG today is only waiting for its last draw.
+
 **Only finished sets** (the designer, 2026-12-26: "only convert the ones that are finished ... the ones in progress should not be converted and archived").
 
-**Stays PNG:** pictures still to be cut, keyed, edited or attached to a draw (WebP is for the end of the line; so `airaider-splash-v6/pics` and `airaider-enemies-v6` stay, the sprite sheets are drawn from them); sprite sheets on magenta (the tool leaves them: WebP smears the key colour); sets that are still being drawn.
+**Stays PNG for now:** pictures still to be cut, keyed, edited or attached to a draw (WebP is for the end of the line; so `airaider-splash-v6/pics` stays until every sprite sheet is drawn from it); sprite sheets on magenta (the tool leaves them: WebP smears the key colour); sets that are still being drawn.
 
 ## The steps
 

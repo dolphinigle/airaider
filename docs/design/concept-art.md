@@ -217,9 +217,9 @@ Final concept pictures of two screens, drawn as the finished game would show the
 
 | File | Shows |
 |---|---|
-| `screens/paper-1-quiet-week.jpg` | (Its unit faces redone in the rarity look, pt 2112.) The paper in a quiet week: the masthead (the company name and Paper over an autumn mural, the edition line at its right), twelve week tiles in four-week seasons with badges, minor news as picture tiles in one column, one of them with a merc's comment in a row under it (face and speech bubble; at most two of the news a week, pt 2162), a small lead with the merc's comment, This Week, Coming Up (1w-5w), To the Hold (**to be the button of the special edition**, `screens/paper-5-special-edition.jpg`, on every paper, pt 3713); the spare space at the right filled with the paper's own engraved adverts and unrelated news, their words pale. |
+| `screens/paper-1-quiet-week.jpg` | (Its unit faces redone in the rarity look, pt 2112.) The paper in a quiet week: the masthead (the company name and Paper over an autumn mural, the edition line at its right), twelve week tiles in four-week seasons with badges, minor news as picture tiles in one column, one of them with a merc's comment in a row under it (face and speech bubble; at most two of the news a week, pt 2162), a small lead with the merc's comment, This Week, Coming Up (1w-5w), To the Hold (**to be the button of the special edition**, `screens/paper-5-special-edition.jpg`, on every paper, pt 3713); the spare space at the right filled with the paper's own engraved adverts and unrelated news, their words pale: **21 adverts and 9 news are drawn for the game** (pt 3734, [woodcuts.md](woodcuts.md) section 4). |
 | `screens/paper-2-company-week.jpg` | (Its unit faces redone in the rarity look, pt 2112.) A week about the company, in winter: the lead's cast as outlined sprites standing on its picture in the poses the story picks (two brawlers and a thrall kitchen hand), the minor news with their casts, two of them commented on (the most, pt 2162; the lead keeps its own comment), the column scrolling; no filler, the page is full. |
-| `screens/paper-3-no-events-week.jpg` | A week with no events, in spring: the same layout, the lead an unrelated brown-ink picture with no title or comment and grey bars for its text (pt 2025), filler in the empty news column. |
+| `screens/paper-3-no-events-week.jpg` | A week with no events, in spring: the same layout, the lead an unrelated brown-ink picture with no title or comment and grey bars for its text (pt 2025). The News column holds small events only, as on every paper (pt 3727; its tiles are taken from `paper-2`). |
 | `screens/paper-4-news-popup.jpg` | (Its unit faces redone in the rarity look, pt 2112.) What a click on a minor news story opens: its picture large with the title over it and its cast as sprites, the story line, the mercs' faces, names and chips, the comment its tile has in the paper, Close. |
 | `screens/paper-5-special-edition.jpg` | **The special edition, the paper of the year's first week** (accepted, pt 3440; pts 3419, 3425, 3429; E-0722). The usual paper; only its middle is the year before: a headline printed on the paper, the year's greatest thing large, four people of the year (the painting's titles and numbers are older than the final eight awards, pt 3549: the first four that are given stand here), the best thing of each season, and at the foot a merc's comment on the year beside READ MORE (pt 3444, drawn after the front was accepted). **READ MORE and TO THE HOLD are blocks of black printer's ink with a pointing hand; no plaques on the paper, on any week's** (pt 3429). The figures stand a little outside the pictures (pt 3441), unlike in these paintings. The whole edition is accepted (pt 3494): notes in "The special edition" below. |
 | `screens/paper-6-two-must-events.jpg` | **A usual paper with two MUST events, each stamped BREAKING** (accepted, points 3506, 3511, 3519; E-0726). Every MUST event has three stars, so the two stand side by side in equal columns: picture with its title and stars, one line, the Quest chip, a comment. **The stamp is on every MUST story, also when it is alone:** always the word BREAKING, big old wooden type between two lines, red ink, tilted about ten degrees, worn and fading so that the picture shows through, over the picture's lower right corner, off faces and titles. It is one drawing the game lays over the picture. |
@@ -282,6 +282,18 @@ Accepted (point 3090; E-0701). The words, the order and the rules are in [goals.
 - **Every goal has its own drawing** (point 3088), in one hand with the page: `goals/<id>-<name>.webp`, on white, to be multiplied onto the paper. The round seals show the subject's icon, so two goals of one subject look the same there (point 3093).
 - *In the pictures only:* which goals are on the list and how far each is.
 
+### The achievements (1): notes for the v6 implementor
+
+![The Achievement page](../img/concept-art/screens/goals-6-achievements.jpg)
+
+Accepted (point 3730; E-0736). The painting is the Quests group; the other four look the same and follow the [clickable mock](https://claude.ai/artifact/BGEdRiHbyHk6NBVmmNsNS7) (code in E-0736 `mock/`). The list and its rules: [epithets.md](epithets.md).
+
+- **The second tab of the Goals menu, hidden until the first achievement is earned** (points 3723, 3729); from then on it is there in every later game.
+- **One line says what they all are,** "Have a mercenary or a thrall earn the epithet"; the 1 point stands on each card, as a star with a 1 (point 3728).
+- *Claude's, in the accepted mock:* five groups with their counts (Quests 16, Skills 28, Against their nature 18, Backgrounds 38, Life at the fort 6), 18 cards a page with arrows, no scrolling. Not earned: a grey icon, the name and the deed. Earned: the picture of that epithet's own event, a gold star. A press opens it large, with who earned it first, in which company and when.
+- **An epithet is checked only when the week ends** (point 3731), so the achievement counts from then.
+- *In the picture only:* what is earned.
+
 ### The fort screen (6)
 
 **The top bar is the paper one of every screen ("The top bar", below); everything else stays see-through over the painted fort (point 2722):** "make the TOP BAR paper. the rest should remain as before". Accepted (point 2723: "look good."). The pictures are the ones before with only the bar changed (E-0677 `mock/bar.cjs`).
@@ -333,7 +345,7 @@ The quest's watched screen with its interface, for v6, accepted as the final con
 | `screens/midquest-14-blood-moon.jpg` | A quest under a condition: Blood Moon (pt 3403): notes below. |
 | `screens/midquest-15-dread-fog.jpg` | The same: Dread Fog (pt 3403): notes below. |
 
-**To add in v6: a "skip battle" button that skips only the battle being watched; the quest plays on** (pt 3507, FT-169; not in the pictures yet).
+**To add in v6: a "Skip battle" button that skips only the battle being watched; the quest plays on. "Skip quest" goes to its end; both exist** (pts 3507, 3740, FT-169; not in the pictures yet).
 
 **The quest moments (8 to 11), notes for the v6 implementor** (accepted, pt 3045; E-0699; the choices are *Claude's*). The screen, its places and its sizes are pictures 1 and 2's; only what is named here changes.
 
@@ -580,7 +592,7 @@ Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7)
 - **The shelf** holds one family at a time, the building meant to be built first at the left (pt 2795); no hint lines.
 - **A warning when nobody can work in it** (pt 2963, FT-148): before a building with a Job is built and nobody in the company may take that Job, the game says so and names the missing skill; not drawn.
 - **A room is moved** by pressing it, then a green one; the drape falls over both (pt 2828).
-- **Demolishing is rare** (pts 2721, 2855; FT-139): a building pressed, or an empty place, has a small demolish button beside the question at the top right, asked once more in red. A building leaves its empty foundation; that can go when nothing stands on it. *The Gate and the last Dormitory stay (Claude's).* No animation is needed; one is welcome in v6, without concept art. The painting does not show the button.
+- **Demolishing is rare: only a Dormitory or a Prison, from the second one on, and nothing comes back** (pts 2721, 3737; FT-139). Such a building pressed, or an empty place, has a small demolish button beside the question at the top right, asked once more in red. A building leaves its empty foundation; that can go when nothing stands on it. No animation is needed; one is welcome in v6, without concept art. The painting does not show the button.
 - **Decorate hides the people only**; each room wears its building's icon at its top left, no name (pt 2794).
 - **The chest holds many** (pt 2833; v5 has 48, there can be far more): two rows of 17 a page, an arrow for the next, tabs by kind (*the kinds are Claude's*: `DK` in `game.js`). A kind with fewer than ten shows them large with their names. The picked one's name stands at the panel's right end.
 - **Rings of light on the walkways show the free places**, only while a decoration is in hand. Press one that stands to pick it up again. The painting shows the bust already on its place, in a bright glow: in the game the picked piece is named at the panel's right end, and the rings are calmer.
@@ -1158,7 +1170,7 @@ H is the figure from head to feet, never the sprite's canvas, which has empty ma
 
 **Still to be made before it is whole:**
 - **The relics' own pictures:** `v6/relics` in the assets repo, all 2,112 (pt 2646); the mock still shows v5's icons.
-- **The captives' ankle cuff:** `opening/samples/cuff.webp`, and its place in every pose of every captive's sheet. E-0650 has it for ten example people only; how: its `cuffs.py` and "Uncovered" above.
+- **The captives' ankle cuff:** `opening/samples/cuff.webp`, only for the reveal (pt 3754), so its place in the pictures shown there, angry and talking *(Claude's)*, not in every pose. E-0650 has it for ten example people only; how: its `cuffs.py` and "Uncovered" above.
 - **A look in motion:** only four of the 31 kinds have been seen moving (E-0656's demo).
 
 **Open, for the designer:** a ticket's star can differ from the person's own; the pictures show one star throughout. *Claude's reading:* the cover wears the ticket's star, the plate and the card the person's.
@@ -1298,7 +1310,7 @@ Accepted as working screens (D-1103 point 2403): open [the page](https://claude.
 - **Left:** the Prestige held and the week's change, which buildings earn it and how much, how much is in use and by which buildings, how much is free (pt 2391).
 - **Right:** one row a tier, scrolled up and down as in v5 (pts 2391, 2393): its painting, its name and level, its steps with their prizes on small loot cards. It opens at the tier held; future prizes are all seen; past tiers come with "Earlier", a pill leads back.
 - **The painting is the player's own fort** as it stood when the tier was reached, a picture the game takes at that moment (pt 2394); a click opens it large with its week. **A tier not reached is fully draped** (`pieces/cloth.webp` over `pieces/frame.webp`; pt 2393).
-- **"AI paint"** on an opened painting is still to be built (pt 3713): FT-120, a romantic oil (pt 2403); "Screenshot" brings the game's picture back.
+- **"AI paint"** on an opened painting comes after Early Access (pts 3713, 3742): FT-120, a romantic oil (pt 2403); "Screenshot" brings the game's picture back.
 
 **A small step:** a small popup over the screen the player is on, its prize on a loot card, manpower as a number that goes up (pts 2391, 2393). **It is a printed sheet, one for each of the twenty Prestige tiers (pts 2507, 2509, 2550):** `prestige/papers/NN-NAME.webp` (2048 square, ready to use; the plain middle two thirds hold the facts), poor grey twigs for Unknown to gold phoenixes for Legendary. Code: E-0669 `mock/play/step.html` (`#1` to `#20`, `#all`). Tiers past 20 have no paper yet.
 

@@ -467,6 +467,8 @@ The designer, verbatim: "btw add todo for enemy types: there should be a "suprem
 
 **Status:** for the real game, not designed · **Reported:** 2026-11-28 (D-1103 point 650)
 
+**Changed (point 3744): no "times 10" on the screen.** Numbers are rounded there and exact in the details; only the storage is whole, times 10 or 100.
+
 The designer, verbatim: "pls add todo for final game to "integerize" most things like xp, goods maount, etc. probably just multiply by 10/100 etc". So the real game shows whole numbers wherever it can: XP, goods amounts, WP and the like are scaled (by 10 or 100, whatever makes the common values whole) so the player rarely reads a decimal. Gold, Morale and Prestige already show WP x 10 (R13); this extends the idea to the rest.
 
 ## FT-053 — Design character names
@@ -667,6 +669,8 @@ The designer, verbatim: "add a todo for v5 where you need to playtest the quest 
 
 **Status:** (1) v5, to do; (2) final version (v6, the real game) · **Reported:** 2026-12-06 (D-1103 point 1091)
 
+**Changed (point 3744), for (2):** 9.2 bread reads 9, and 9.2 in its popup; no scaling on the screen. (2b) stands.
+
 The designer, verbatim: "the goods screen on the left is way too crowded i think. (1) remove the names, just icons should do (2) in full game, i think we want to get rid of partials (eg. 9.2) and just multiply them into integers and round things."
 
 - **(1) Icons only (built, D-1103 point 1105, grouped by the producing building):** the left goods panel (shell.tsx, redone in point 1076) drops each good's name and shows its icon, the stock and the ⛔/⚠ marks (point 1066); the name moves to the icon's hover and click, and the text UI keeps its names (text-UI parity). Check every good has an icon that reads apart from its neighbours at the panel's size (Haiku on 1:1 crops) before the names go.
@@ -696,6 +700,8 @@ No text inside images (D-1103 point 2804; ui-language.md principle 15).
 ## FT-079 — Plain names for the geeky words (Steam players)
 
 **Status:** final version (v6, the real game) · **Reported:** 2026-12-06 (D-1103 point 1108)
+
+**On the screen only (point 3745):** what goes to the AI can still use the fan words.
 
 **Done in v5 for the archetypes and body types (D-1103 point 1142):** `ARCHETYPE_SHOWN` and `BODY_SHOWN`, display only. Left: any other fandom word a player reads (check the art table's style and look words).
 
@@ -835,13 +841,13 @@ Today a relic has one of 34 subtypes under its six Types (`RELIC_SUBTYPES`, data
 
 ## FT-094 — v6: rename "manpower" to "command limit"
 
-**Status:** open · **Reported:** 2026-12-10
+**Status:** turned down (2026-12-29, point 3745: "manpower i think is fine") · **Reported:** 2026-12-10
 
 The designer, verbatim: "add small todo for v6 to rename manpower to command limit". The player-facing name of the company's size limit (the Prestige ladder's +1 manpower, the Dormitory rooms, the roster's cap) becomes "command limit" in v6; v5 keeps "manpower".
 
 ## FT-095 — v6: players can share the unit art they generate with other players
 
-**Status:** open (v6, the AI server's job, FT-064) · **Reported:** 2026-12-10
+**Status:** after Early Access (point 3742; the AI server's job, FT-064) · **Reported:** 2026-12-10
 
 The designer, verbatim: "for v6, add a todo: ability for users to allow images they generated to be used by other players -- this is the ai server's job. specifically, requests made by user carrying a certain flag that asks to draw both pose and splash arts can be flagged so it allows the art to be used by other players too."
 
@@ -906,7 +912,7 @@ The quest's flavor (its card hook, the run call's intro and room lines, the stoc
 
 ## FT-102 — Quest flavor text of its own for a quest from a conflict
 
-**Status:** open · **Reported:** 2026-12-14
+**Status:** done for v6: a war's quests have their own 1,440 texts (E-0683, the enemy is the other faction's people); trade and cold wars and alliances need none, their work is contracts (points 2598, 3764, 3768) · **Reported:** 2026-12-14
 
 The designer, verbatim: "add todo: quest flavor text should also be different if the quest originates from a conflict".
 
@@ -1015,7 +1021,7 @@ The designer (2026-12-25), verbatim: "small cards looks best for quest board, an
 
 ## FT-120 — v6: the AI paints your fort for a Prestige tier
 
-**Status:** open, v6 · **Reported:** 2026-12-25 (D-1103 point 2394)
+**Status:** after Early Access (point 3742) · **Reported:** 2026-12-25 (D-1103 point 2394)
 
 The designer (D-1103 point 2394, 2026-12-25): "add a v6 todo: there is an option to "ai paint" it, so have the AI paint your fort instead" / "(given your fort layout, give it creative freedom)".
 
@@ -1090,6 +1096,8 @@ The designer (2026-12-25), on whether every level-up should have its own picture
 ## FT-130 — v6: undo a purchase that costs Prestige
 
 **Status:** open, v6 · **Reported:** 2026-12-25 (D-1103 point 2533)
+
+**Changed (point 3738): only toggles can be undone.** Everything else bought with Prestige stays; what is said below about Prestige, gold and goods holds for toggles.
 
 The designer (2026-12-25), verbatim: "v6 needs to add the ability to undo a purchase that costs prestige, except tier increases or goods unlock. for example, they can undo the toggles they bought, rendering them unusable. just add notes".
 
@@ -1184,6 +1192,8 @@ The designer: "after we finalize the top bar and embassy concept arts, we should
 
 **Status:** v6 (the real game) · **Reported:** 2026-12-26 (D-1103 point 2721)
 
+**Changed (point 3737): of the buildings only a Dormitory or a Prison, from the second one on; nothing comes back.** Empty foundations and dug rooms as below.
+
 The designer, verbatim: "add note for v6: allow demolishing foundation as long as its empty. same for mines".
 
 - An empty **foundation** (above ground) can be taken down, and an empty **dug room** (below ground) filled in. Since point 2855 a **building** can be demolished too ("btw you can also demolish foundaint/buildings … its a RARE case."): it leaves its empty foundation. Shown in the Build layer's mock (E-0685): a small button beside "Where does it go?", asked twice. An animation is optional, the implementor's choice, and needs no concept art (for example the drape and the squash of the other animations, with dust).
@@ -1220,6 +1230,8 @@ The designer, on the middle of the building tree: "just put our FLAG there or so
 
 **Status:** a note for when v6's buildings are made · **Reported:** 2026-12-26
 
+**Settled (point 3736): for looks only.**
+
 The designer, verbatim: "btw add note for building later when we do the buildings: building can have decoration slots too." **One slot a room, the same system as the job slots** (D-1103 point 2894; tried in E-0691 round 2). What goes in it (*Claude's reading:* the pieces of the Decorate chest) and whether it does anything is not said yet: ask then. Near it: the trophies from achievements (FT-062) and the hold's decoration layer (D-1195), both cosmetic.
 
 ## FT-145 — v6: the 48 decorations drawn again, in the fort's style
@@ -1240,14 +1252,14 @@ The designer, verbatim: "pls add note for v6: when in shortage goods priority sh
 
 ## FT-147 — v6: many more newspaper pictures, so adverts and small news are drawn by chance
 
-**Status:** to plan and draw · **Reported:** 2026-12-27 (D-1103 point 2895)
+**Status:** 21 adverts, 9 small news, 6 large pictures accepted; drawing up to 400, 200, 100 · **Reported:** 2026-12-27 (D-1103 point 2895)
 
 The designer: "newspaper engraving is NOT done generating, we want way more so the ads are randomly picked not the same vo erna dn over".
 
 - **What:** the paper's filler (points 2000, 2001, 2017): boxed adverts and unrelated small news, each a Newspaper Engraving with one line of text; and the large picture of a week with no events. The game picks by chance and does not repeat one until the pool is through *(Claude's)*.
-- **How many (point 3720, over 2896):** about ten adverts for now, more when they are needed (E-0735, `adverts.txt`); the 200, 100 and 50 are no longer asked for.
-- **Style:** Newspaper Engraving ([woodcuts.md](design/woodcuts.md), section 4); the sample is `docs/img/concept-art/paper/style-newspaper-engraving.jpg`, the words are in E-0615 `prompts/FPE.txt`.
-- **First:** a table, one plain sentence a picture with its line of text (docs/design/tables.md); then size, why and price to the designer; one picture; then the rest. No children, no young animals; nothing that reads as real company news.
+- **How many (point 3766, over 3727 and 2896):** 400 adverts, 200 small news, 100 large pictures.
+- **Done (point 3734):** 21 adverts and 9 small news, assets `v6/newspaper/` with `newspaper.json`. How they are drawn and shown: [woodcuts.md](design/woodcuts.md) section 4, E-0735.
+- **To make more:** E-0735 `HOWTO.md`.
 
 ## FT-148 — v6: a warning before building something nobody can work in
 
@@ -1366,6 +1378,7 @@ The designer, verbatim: "add todo for v6 that the auto calculation for the quest
 - **No lag comes first.** The budgets and rules are [D-1268](decisions/D-1268-v6-has-no-perceptible-lag-a-responsiveness-budget-and-the-en.md)'s: worked out off the interface thread, a first answer at once and then refined, only what changed worked out again, dropped when the squad changes. Choosing a squad and packing an item go into its performance gate, on the late-game save.
 - **What v5 does:** a quest card with no squad chosen shows the chance of the squad Auto-pick would send, which is the units with the most Power, whatever the quest asks for (`quest/index.ts` autoSquad). The chance itself plays the fights out up to 64 times and reads every skill check as passed (`fight/index.ts` playOut). Those test fights are what lagged (points 1570 and 2209).
 - **Smarter (*Claude's reading*, to settle when v6's quests are designed):** the squad behind the number is chosen for this quest: its checks, its foes and their mods, battle items, who is hurt; and the chance counts the checks. Auto-pick sends that same squad, so the card and the button agree.
+- **A heuristic is fine (point 3749):** "doesnt have to be optimal".
 - **Cheap (*Claude's idea*):** a quick score per unit and quest narrows the roster to a few squads, and only those are played out.
 
 ## FT-158: the Wasteland, the 14th land (D-1103 point 3182)
@@ -1455,7 +1468,7 @@ The designer, verbatim: "add note for v6: polish. for example, newspaper should 
 
 ## FT-171 — v6: the sprite pass also reads each pair's offset, so a unit never jumps
 
-**Status:** to do, v6, with the sprite sheets' one vision read (height, effect anchors) · **Reported:** 2026-12-29
+**Status:** running since 2026-12-29 (E-0737, 20 units shown moving) · **Reported:** 2026-12-29
 
 The designer, verbatim: "btw add todo when haiku later does the sprite pass to do particles etc, it should also check if the work sprites are misaligned and should be offsetted so the unit doesnt teleport"; "(same for attack / windup)" (D-1103 point 3686).
 
@@ -1487,9 +1500,10 @@ The designer, verbatim: "also add todo: for every apri of archetype we want a na
 
 ## FT-174 — v6: what a faction's envoy says at the quest's start, and the merc's answer
 
-**Status:** the envoys' personalities, 36 lines and the reply bubble accepted (point 3712); the 8,505 merc replies written and accepted (point 3722); next, the envoys' own 6,300 lines; v6 content (v6-todo.md B24) · **Reported:** 2026-12-29 (D-1103 point 3696)
+**Status:** the envoys' personalities, 36 lines and the reply bubble accepted (point 3712); the 8,505 merc replies written and accepted (point 3722); the envoys' own 6,300 lines written and accepted (points 3759, 3761); left: to build it in v6 (v6-todo.md C11) · **Reported:** 2026-12-29 (D-1103 point 3696)
 
 The designer, verbatim: "add todo after this: the envoy dialogue at quest start should be different than quest text. its the envoy DIRECTLY speaking, so shorter". "the ultimate goal is, for every quest text, we have the corresponding "opening dialogue". it should be short and like a normal quest dialgoue thing. for example, "The undead are weak to fire" etc." (point 3701) "when talking it should be the envoy personality showing" (point 3702) "the texts should reflect that the company is taking up on their offer, as context. in game, the merc will reply too, if ai is on ai will also write both the envoy and the reply dialogue. with no ai, the merc should have a dialogue for replying to them, e.g., several options per combination of (archetype, gender, faction) maybe?" (point 3704) "ahve one writer writes MOST of it instead of one per writer, to make them varied" (point 3712)
 
 - **The rules, the accepted lines, how many and how to write them:** [E-0725 README](../experiments/E-0725-faction-envoys-and-leaders-for-v6-who-they-are-then-their-pi/README.md) step 4. **The personalities:** [factions.artifact.html](design/factions.artifact.html). **The scene:** [concept-art.md](design/concept-art.md), "The envoy speaks".
-- **To build in v6:** the envoy speaks, then a merc of the squad answers, before the first stop. AI on: one call writes both, from the quest's text, the envoy's personality and the merc's archetype entry.
+- **The lines:** the envoys' in E-0725 `openings.jsonl` (by place, in the order of its quest texts), the mercs' in E-0684 `final/`.
+- **To build in v6:** the envoy speaks, then a merc of the squad answers, before the first stop. A quest of ordinary people has no envoy and no such scene (point 3761). AI on: one call writes both, from the quest's text, the envoy's personality and the merc's archetype entry.

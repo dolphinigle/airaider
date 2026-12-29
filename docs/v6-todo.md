@@ -12,7 +12,7 @@ Left:
 
 | | What | Where it stands |
 |---|---|---|
-| A7 | **The Achievement page:** the 106 epithets, each "have a mercenary or thrall with this epithet", 1 creation point each | mock first, then painted (pt 3723) |
+| A8 | **The Goods page:** a page of its own for all goods | to conceptualize, next after the rules (pt 3747); there are the goods bar, the list that opens from it and a good's popup |
 | A3 | **The key art:** the one big picture of the game | last of all |
 | A4 | **The game's logo:** Fort Misfits | last of all |
 | A5 | **The Steam page's pictures,** made from the key art | last of all |
@@ -25,22 +25,24 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 | | What | How many | Where it stands |
 |---|---|---|---|
+<<<<<<< HEAD
 | B1 | **Sprites of the mercs and thralls** | mercs and fighting thralls drawn; about 1,360 sheets of working thralls left | in work ([E-0710](../experiments/E-0710-the-cast-mended-varied-work-pictures-fewer-bells-the-missing/README.md)) |
-| B6 | **Newspaper pictures:** adverts, small news, large pictures for quiet weeks, each with its line of text | about 10 adverts for now, more when needed (pt 3720) | drawn; waits for the designer ([E-0735](../experiments/E-0735-newspaper-adverts-for-v6-the-first-ten/README.md)) |
+| B6 | **More newspaper pictures: 400 adverts, 200 small news, 100 large pictures** (pt 3766; 21, 9 and 6 are accepted) | 664 | tables written, being drawn (E-0735) |
+=======
+| B1 | **Sprites of the mercs and thralls:** all drawn and accepted (pt 3733) but nine heavy men, whose splash is drawn once more first | 9 | to do ([late-fixes.md](../experiments/E-0710-the-cast-mended-varied-work-pictures-fewer-bells-the-missing/body/late-fixes.md)) |
+| B6 | **The newspaper's large picture for a week with no events** (21 adverts and 9 small news are done, pt 3734; more when needed) | a few | to do: only the one on the accepted page exists (FT-147) |
+>>>>>>> f19a2d1ee (v6 list: the merc and thrall sprites are drawn, nine men left (B1))
 | B7 | **Decorations for the fort,** in the fort's own style | 48 or more | to do (FT-145) |
 | B25 | **A second picture for every event,** so a man and a woman lead in turn; after it one with men only | 6,081, then about 5,000 | the first in work, the second paused (pt 3693, [E-0553](../experiments/E-0553-the-event-list-from-scratch-4-000-events-dealt-by-place-tone/README.md)) |
-| B26 | **The open rooms in other seasons:** Farm, Pasture, Garden and Captive Yard in all four, the other rooms with a large open back in winter | about 80 (*Claude's count* from `rooms.json`) | the designer arranges it: none drawn (pts 2253, 2258, 3724; [place-art.md](design/place-art.md)) |
+| B26 | **The open rooms in other seasons:** 12 rooms in all four, 49 with a winter picture beside the usual one; which is which: [place-art.md](design/place-art.md), "Seasons" | 85 new (*Claude's list*), 8 drawn | the concept-art session, folder 5: a pilot of four rooms waits for the designer's look, then the full table, then the rest (pts 3755, 3756, 3760; [E-0739](../experiments/E-0739-the-open-rooms-of-the-fort-in-other-seasons/README.md)) |
 
 ### Texts
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B16 | **Quest texts for a trade war, a cold war and an alliance** | 5 a pair of factions and kind: 720 without the alliance; whether a war needs more than its general ones is to settle | to do (FT-102, pts 2579, 2580) |
 | B17 | **What a merc says at each curio** | every curio, by personality | parked: one line a personality serves for now (point 2881, E-0689) |
 | B22 | **Background stories for the game without AI:** a unit's bio, written beforehand | a huge number, to settle | to do (FT-172) |
 | B23 | **A name for every pair of archetypes,** for the game without AI ("Stoic himbo") | up to 13,490 | to do (FT-173) |
-| B24 | **What a faction's envoy says at the quest's start:** he speaks to the squad himself, so shorter than the quest's text | 6,300, one a quest text | The 8,505 replies are done (pt 3722); 36 envoy lines accepted, next the other 6,264 (E-0725 step 4, FT-174). Open: how the 1,440 quests of ordinary people start, who have no envoy |
-| B29 | **Five quest texts** still name the old leaf letter and fang token | 5 | to do (pt 3600, E-0725) |
 
 ### Sounds
 
@@ -53,7 +55,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | | What | How many | Where it stands |
 |---|---|---|---|
 | B30 | **The 13 new personalities and 3 dispositions in the rules:** the traits that deal them, a temperament for their art | 16 | to do ([archetypes.md](design/archetypes.md), "For v6 they also need") |
-| B31 | **One look by Haiku over every sprite sheet:** height, where an effect starts, whether the second picture jumps, loose parts that sway, a captive's ankle cuff | every sheet | to do, once the sheets are drawn; a trial on 20 first (FT-171, FT-091, FT-117) |
+| B32 | **MAJOR: the particle system for Godot, and one Haiku pass over all art that needs effect points:** sprites (with height, no jumping between two pictures, loose parts), rooms, curios, the fort, the lands | about 20,000 pictures and sheets in 12 sets | after the Goods page (A8); the full list, a draft for the designer: [effect-points.md](design/effect-points.md) (pt 3752). The sprites' part is to pause until the designer has ruled on the list, the curios are done |
 
 ## C. Future work
 
@@ -65,7 +67,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | C2 | **Prestige tiers 21 to 30:** the late game and its events | for the late game (FT-104) |
 | C3 | **More scenarios** beside the mercenary company | Early Access has one ([new-company.md](design/new-company.md)) |
 | C5 | **A bedroom of its own for each merc,** drawn from its luxury goods | to do (FT-046, FT-047) |
-| C6 | **Decoration slots inside buildings:** every room has one (pt 2894), its place is known; what goes in, and whether it does anything | to do (FT-144) |
+| C6 | **Decoration slots inside buildings:** every room has one (pt 2894), its place is known, it is for looks only (pt 3736); what goes in | to do (FT-144) |
 | C7 | **Translation:** which languages first | to do; the game is built ready for it (FT-078) |
 | C23 | **Small questions to settle when they are built:** which drawing the page of a unit with several skills gets, leans for the Contracts Office, whether body type is a trait with an effect | FT-127, FT-020, FT-008 |
 
@@ -75,12 +77,11 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 
 | | What | Notes |
 |---|---|---|
-| C8 | **The AI server,** with sharing drawn mercs between players, a switch for every use of the AI, and the AI painting your fort | FT-064, FT-095, FT-086, FT-120 |
-| C9 | **Rules that change from v5:** people leave and sales happen at End week, no Power number, undo a Prestige purchase, demolish, toggles take goods before needs, a warning before a building nobody can work in, all requests from the Contracts Office, the Bestiaries and new bonuses for eight Prestige buildings | FT-113, FT-114, FT-123, FT-130, FT-139, FT-146, FT-148, FT-125, FT-149 |
-| C24 | **More rules that change:** a season lasts 4 weeks, so a year 16; the year's first week has no events; two lessons at once in each training building, one pupil and one teacher each; the Contracts Office always has one request for goods and one for a loan; relics by their 66 effects, never by the AI; only real quests have texts; the first epithet of a kind brings an event and is news, later ones are small news; an improvised attack loses a third, not half | pts 2001, 3419, 3420, 3274, 2595; FT-134, FT-150; pt 3334 |
-| C25 | **The balance once more,** for all of C9 and C24 | after v5's balance; [balance.md](design/balance.md) |
-| C10 | **Words and numbers:** no decimals on the screen (9.2 bread reads 92) and whole numbers in the save, "command limit" for manpower, "treasure chest" for lootbox, ordinary words for fan slang such as "bara", every building's description right | FT-052, FT-076, FT-094, FT-081, FT-079, E-0730 `notes.md` |
-| C11 | **Quests:** a faster and smarter success chance, a "skip battle" button, one music a quest, firearms and other shots | FT-157, FT-169, FT-111, FT-083 |
+| C8 | **The AI server,** with a switch for every use of the AI; what it makes follows our own rules for the same thing (pt 3746) | FT-064, FT-086 |
+| C9 | **Every rule that changes from v5** (approved, pt 3748): 84 lines, each with its source | the core document: [v6-rules.md](design/v6-rules.md) |
+| C25 | **The balance once more,** for all of C9 | after v5's balance; [balance.md](design/balance.md) |
+| C10 | **Words and numbers:** rounded numbers on the screen, exact ones in the details, whole ones inside (pt 3744), "treasure chest" for lootbox, ordinary words on the screen for fan slang such as "bara", every building's description right | FT-052, FT-076, FT-081, FT-079, E-0730 `notes.md` |
+| C11 | **Quests:** a faster and smarter success chance, "Skip battle" beside "Skip quest", one music a quest, firearms and other shots, the envoy's opening scene | FT-157, FT-169, FT-111, FT-083, FT-174 |
 | C12 | **Polish:** things move as they would by hand (the paper unfurls), building is animated, a build shows at once | FT-170, FT-057, FT-069 |
 | C26 | **Sound in the fort and at the openings:** louder the nearer the camera, the week's weather heard, the reveal's sounds by star | all made, never heard in play; [sound.md](design/sound.md), FT-066, FT-085, FT-106 |
 | C27 | **Settings of our own:** men or women can be switched off in the game's pictures, credits for music and fonts | FT-034 (it also wants two versions of every curio), FT-129 |
@@ -113,4 +114,5 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C20 | **PeriTune's newest music** | once the game's files are encrypted (FT-155) |
 | C34 | **Mercs recall their memories** in bubbles | FT-050 |
 | C35 | **More than one view a land** | with free credits (pt 3078) |
+| C38 | **Players share the pictures they had made; the AI paints your fort** | pt 3742; FT-095, FT-120 |
 | C36 | **Colour-blind support, fewer effects in crowded fights** | when needed (FT-033) |

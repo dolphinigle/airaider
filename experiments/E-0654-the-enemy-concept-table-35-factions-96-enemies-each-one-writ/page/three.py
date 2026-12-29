@@ -1,9 +1,10 @@
 """the pilot page of table 4, whole factions -> /mnt/work/airaider-splash/pages/enemy2-three/p: four drawn enemies each, then all 96 texts"""
 import json, os, sys
 from PIL import Image
+import webp_open   # a finished picture may be WebP only
 H = os.path.dirname(os.path.abspath(__file__)); W = '/mnt/work/airaider-splash/pages/enemy2-three'; O = W + '/p'; os.makedirs(O, exist_ok=True); J = lambda f: json.load(open(f'{H}/../{f}')); T = ['devils', 'ensorcelled-thralls', 'eldritch', 'mermen']; D = []
 OUT = [f'/mnt/work/airaider-splash/pages/enemy2{r}/out' for r in ('-three', '-splash', '-sheets', '-poses', '-four', '-again', '-kinds', '-types', '-dead', '')]; KEEP = '/mnt/work/airaider-enemies-v6/splash'
-def splash(k): return next((f for f in [f'{KEEP}/{k}.png'] + [f'{o}/splash-{k}.png' for o in OUT] if os.path.exists(f)), None)
+def splash(k): return next((f for f in [f'{KEEP}/{k}.png', f'{KEEP}/{k}.webp'] + [f'{o}/splash-{k}.png' for o in OUT] if os.path.exists(f)), None)
 def pic(i, n, k):
     f = splash(k); o = f'{O}/{i}-{n:02}.webp'
     if f and not (os.path.exists(o) and os.path.getmtime(o) > os.path.getmtime(f)): Image.open(f).convert('RGB').save(o, quality=82, method=4)
