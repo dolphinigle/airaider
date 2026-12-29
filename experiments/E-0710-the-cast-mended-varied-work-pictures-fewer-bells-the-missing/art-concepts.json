@@ -3295,16 +3295,6 @@
   "artConcept": "He leaps at his fleeing keepers with the snare trap raised, his chest chain yanked taut from a post, snarling, eyes on them. On a frosty morning, outside a timber trapper's shed, by neat stacks of clean pale furs."
  },
  {
-  "id": "catkin-woman~crafting-1",
-  "concept": "A big, soft-spoken catkin who builds sturdy chairs and tests that each one is comfortable.",
-  "artConcept": "She sinks back into her newly finished armchair, mallet resting on her lap, smiling with slow contentment, her soft eyes on the viewer In warm evening light, in a chair maker's workshop deep in wood shavings."
- },
- {
-  "id": "orc-woman~thrall-animal-handling-3",
-  "concept": "A caring orc duck keeper who calls every animal and every guard her dear.",
-  "artConcept": "She holds the grain pan high overhead as hungry ducks flap and climb up her smock, laughing warmly, eyes on the viewer. On a misty morning, in a muddy duck pen inside a guarded palisade."
- },
- {
   "id": "southerner-woman~spirit-nature-4",
   "concept": "A warm, teasing Island shaman whose octopus spirit pulls her friends out of harm's way.",
   "artConcept": "She stands with a hand on her hip, laughing, while her octopus spirit dangles a rescued soldier by the belt, eyes on the viewer. After a warm rain, in flooded taro fields below a green mountain."
@@ -3315,11 +3305,6 @@
   "artConcept": "She breaks one great round loaf into two even halves, smiling kindly, her calm face turned to the viewer, eyes on the viewer. On a cold evening, in a timber granary, before a waiting line of hungry chained thralls."
  },
  {
-  "id": "easterner-woman~thrall-tailoring-3",
-  "concept": "A grumbling Korean sail mender who curses the thread, the light and whoever bought her.",
-  "artConcept": "She bites through a waxed thread stretched from a mountain of patched canvas, scowling heavily, her face and sideways glare on the viewer. On a dim stormy afternoon, in a cramped plaster sewing room with an iron-barred door."
- },
- {
   "id": "dragonkin-woman~thrall-smithing-1",
   "concept": "A sour dragonkin pot mender who complains about every dent and leaves no leak behind.",
   "artConcept": "She holds a brimming mended pot high over a cowering guard's head, scowling in sour triumph, her eyes on the guard. On a cold, clear morning, by the well in the hold's walled yard, chained water carriers watching."
@@ -3328,16 +3313,6 @@
   "id": "westerner-woman~faith-1",
   "concept": "A big, soft-voiced European almoner who carries a heavy relic chest and shelters anyone frightened.",
   "artConcept": "She kneels with one arm around her glowing relic chest, holding out an open hand, smiling with deep dimples, eyes on the viewer. On a snowy night, under the stone porch of a village chapel."
- },
- {
-  "id": "catkin-man~thrall-artistry-1",
-  "concept": "A cheerful, round catkin jester who keeps everyone laughing through the hardest days.",
-  "artConcept": "He struts chest-out behind a pompous guard, mocking his march, a juggling pin shouldered like a sword, grinning, eyes on the viewer. In warm evening light, in a cobbled barracks courtyard, chained thralls in line smothering their laughter."
- },
- {
-  "id": "northerner-man~thrall-holy-1",
-  "concept": "A bitter Slavic fallen paladin with a cracked sun disc who curses his old order and heals captives with dimmed light.",
-  "artConcept": "He kneels with his cracked staff, amber light falling on a sick thrall asleep in straw, scowling sidelong, his eyes on the viewer At rainy dusk, in a leaking timber barn where the field thralls sleep."
  },
  {
   "id": "westerner-woman~thrall-athletics-3",
@@ -3390,6 +3365,66 @@
   "artConcept": "She lifts both palms as her great crimson hands carry a kicking bully through the air, her blushing smile turned to the viewer. In the evening, in a crowded timber barracks where ragged captives watch from straw bunks."
  },
  {
+  "id": "orc-man~thrall-animal-handling-3",
+  "concept": "A kindly orc dairyman who milks his cows before dawn and likes his peaceful barn.",
+  "artConcept": "He stands hugging the neck of a big brown cow, his cheek against hers, a grey barn cat on his shoulder, smiling warmly, eyes on the viewer. Before dawn, in a lantern-lit cow barn with thralls' straw beds and barred windows."
+ },
+ {
+  "id": "westerner-woman~thrall-cooking-1",
+  "concept": "A motherly European coaching-inn cook who roasts generous suppers and is happy with her big kitchen.",
+  "artConcept": "She whirls the loaded roasting pan out of a sneaking guard's reach, dimples deep in a teasing smile, eyes on the viewer. At suppertime, in a smoky cellar kitchen, with thralls waiting at long tables with bowls."
+ },
+ {
+  "id": "easterner-woman~thrall-tailoring-3",
+  "concept": "A grumbling Korean sail mender who curses the thread, the light and whoever bought her.",
+  "artConcept": "She bites through a waxed thread stretched from a mountain of patched canvas, scowling heavily, her face and sideways glare on the viewer. On a dim stormy afternoon, in a cramped plaster sewing room with an iron-barred door."
+ },
+ {
+  "id": "orc-woman~thrall-animal-handling-3",
+  "concept": "A caring orc duck keeper who calls every animal and every guard her dear.",
+  "artConcept": "She holds the grain pan high overhead as hungry ducks flap and climb up her smock, laughing warmly, eyes on the viewer. On a misty morning, in a muddy duck pen inside a guarded palisade."
+ },
+ {
+  "id": "catkin-woman~crafting-1",
+  "concept": "A big, soft-spoken catkin who builds sturdy chairs and tests that each one is comfortable.",
+  "artConcept": "She sinks back into her newly finished armchair, mallet resting on her lap, smiling with slow contentment, her soft eyes on the viewer In warm evening light, in a chair maker's workshop deep in wood shavings."
+ },
+ {
+  "id": "elf-woman~spirit-nature-2",
+  "concept": "A generous elf druid who calls flowers from the ground and mothers every lost creature.",
+  "artConcept": "She kneels among flowers springing from the soil, cradling a lost fawn while her vine spirit crowns it, smiling tenderly down at it. In the soft early morning, after rain, in walled garden beds full of seedlings."
+ },
+ {
+  "id": "catkin-woman~survival-2",
+  "concept": "A brazen catkin poacher who hunts in lords' forests and shares the venison with villagers.",
+  "artConcept": "She squats brazenly atop the wall, twirling a cord snare beside her bulging game sack, her crooked grin and eyes on the viewer On a misty, moonlit night, on a lord's mossy stone forest wall."
+ },
+ {
+  "id": "dragonkin-woman~artistry-4",
+  "concept": "A drowsy dragonkin who plucks her long-necked lute from a cushion and makes the whole evening slow down.",
+  "artConcept": "She lies back on heaped cushions, lazily plucking the lute resting across her belly, smiling slowly, her half-closed eyes on the viewer. On a warm, starry night, on a flat clay rooftop above a sleeping town."
+ },
+ {
+  "id": "orc-woman~fire-3",
+  "concept": "A whooping orc who rides her own fire bursts across the field and lands laughing.",
+  "artConcept": "She rockets through the air on roaring fire from her palms and boots, whooping with a huge grin, her blazing eyes on the viewer. On a clear, blazing afternoon, high above a wide white salt flat."
+ },
+ {
+  "id": "easterner-woman~bow-3",
+  "concept": "A friendly Chinese archer who shoots from any saddle or rooftop and bets drinks on it.",
+  "artConcept": "She twists backward on a galloping pony with her short bow at full draw, grinning broadly, her face and eyes on the viewer In late golden sun, in wind, on an open grassy plain"
+ },
+ {
+  "id": "northerner-woman~nature-5",
+  "concept": "A hard-headed Nordic who runs the rye fields by numbers and wastes neither water nor words.",
+  "artConcept": "She heaves up a heavy wooden sluice gate as water bursts through beneath it, her cool, measuring face turned to the viewer. On a hot, dry early morning, at a timber sluice beside green rye fields."
+ },
+ {
+  "id": "southerner-woman~crafting-5",
+  "concept": "A dignified Mediterranean shipwright who shapes oak ribs and tests each joint with care.",
+  "artConcept": "She leans her ear against a great oak ship's rib, tapping the joint and listening, half-smiling calmly, her eyes on the viewer. In soft early light, inside the bare oak ribs of an unfinished ship."
+ },
+ {
   "id": "orc-man~thrall-melee-3",
   "concept": "A thunderous orc tundra raider who swings a double-bladed axe and bellows at the stands.",
   "artConcept": "He whips his head up from an icy trough, wet braids flinging water in a great arc, bellowing through a threatening grin, eyes on the viewer. On a snowy morning, at a frozen stone trough outside the gladiators' barred barracks."
@@ -3410,13 +3445,13 @@
   "artConcept": "He carries his stone weight on one shoulder, a cat riding it, more cats trotting behind, his deep glare on the viewer. At first light, in a narrow stone passage lined with the fighters' barred pens."
  },
  {
-  "id": "orc-man~thrall-animal-handling-3",
-  "concept": "A kindly orc dairyman who milks his cows before dawn and likes his peaceful barn.",
-  "artConcept": "He stands hugging the neck of a big brown cow, his cheek against hers, a grey barn cat on his shoulder, smiling warmly, eyes on the viewer. Before dawn, in a lantern-lit cow barn with thralls' straw beds and barred windows."
+  "id": "catkin-man~thrall-artistry-1",
+  "concept": "A cheerful, round catkin jester who keeps everyone laughing through the hardest days.",
+  "artConcept": "He struts chest-out behind a pompous guard, mocking his march, a juggling pin shouldered like a sword, grinning, eyes on the viewer. In warm evening light, in a cobbled barracks courtyard, chained thralls in line smothering their laughter."
  },
  {
-  "id": "westerner-woman~thrall-cooking-1",
-  "concept": "A motherly European coaching-inn cook who roasts generous suppers and is happy with her big kitchen.",
-  "artConcept": "She whirls the loaded roasting pan out of a sneaking guard's reach, dimples deep in a teasing smile, eyes on the viewer. At suppertime, in a smoky cellar kitchen, with thralls waiting at long tables with bowls."
+  "id": "northerner-man~thrall-holy-1",
+  "concept": "A bitter Slavic fallen paladin with a cracked sun disc who curses his old order and heals captives with dimmed light.",
+  "artConcept": "He kneels with his cracked staff, amber light falling on a sick thrall asleep in straw, scowling sidelong, his eyes on the viewer At rainy dusk, in a leaking timber barn where the field thralls sleep."
  }
 ]
