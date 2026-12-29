@@ -1,5 +1,6 @@
 """Large copies for the zoom: the entries a page opens with (raw/page/big.json, pick.mjs) and all Wolfkin men -> raw/page/b/*.webp and raw/page/big.js. nice python3 mock/big.py"""
 import json, os, shutil; from multiprocessing import Pool; from PIL import Image; import numpy as np
+import webp_open   # a finished picture may be WebP only
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); KEY = dict(events='ev', enemies='en', relics='re', curios='cu', places='pl', people='pe'); P = {k: json.load(open(f'raw/page/paths-{k}.json')) for k in KEY.values()}
 S = {(KEY[a], int(i)) for a, i in (x.split('-') for x in json.load(open('raw/page/big.json'))) if a in KEY} | {('pe', i) for i, f in enumerate(P['pe']) if '/wolfkin-man/' in f and '/thrall' not in f}
 CELL = dict(pe=(612, 816), en=(640, 640), ev=(840, 560), pl=(840, 480), re=(440, 440), cu=(440, 440))
