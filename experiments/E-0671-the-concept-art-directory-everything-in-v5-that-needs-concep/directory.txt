@@ -15,6 +15,7 @@ D | The goals' drawings | A woodcut for each of the 51 goals, and the points sta
 D | Top bar | Date and next event, gold, Prestige, Morale, manpower, Terror, Control, captives, warnings, End Week | screens/top-bar.jpg | Accepted (pt 2715) | shell.tsx:270
 D | Menus | Icons down the left, the word slides out; locked ones with a padlock and why | screens/fort-3-starter.jpg | | Hold.tsx:340
 D | Goods bar | A row a building with the week's change; what is out or short always shows | screens/fort-7-goods-bar.jpg, screens/fort-8-goods-bar-late.jpg | | shell.tsx:403
+T | The Goods page | A page of its own for all goods | | To conceptualize after the rules (pt 3747) |
 D | Full goods list | All 122 goods by the building that makes them, on paper | screens/fort-2-goods-expanded.jpg | v5's Stock screen and goods table are in it | shell.tsx:499, Stock.tsx:68
 D | A good's popup | Its flavor text, the week as a sum, everything it does, what is not bought yet in grey | good-guide/*.jpg | Accepted (pt 3663, E-0731) | goodcard.tsx:71
 D | Unit tray | Cards along the bottom, filters, one sort, one or two rows | screens/fort-1-busy.jpg, screens/fort-4-one-row.jpg | | tray/Tray.tsx:161

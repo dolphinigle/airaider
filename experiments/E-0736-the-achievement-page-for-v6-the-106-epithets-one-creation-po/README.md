@@ -17,7 +17,7 @@ The designer (D-1103 point 3723): the epithets become an Achievement page, 1 cre
 ## Setup
 
 - **The Achievement page, to click:** https://claude.ai/artifact/BGEdRiHbyHk6NBVmmNsNS7. `mock/build.py` (names and deeds from `docs/design/epithets.md`, the look of the Goals menu from E-0701, icons from E-0670, the epithet events' own pictures from E-0553), then `mock/pack.py` for the page online. Checks: `look.mjs` (what is cut, pictures of each page), `web.mjs` (the packed page).
-- **The rules page:** https://claude.ai/artifact/1JX3CyAxH4KSPqvpXU3KhN, source `rules/index.html` (also in `airaider-splash/pages/v6-rules/`). 80 rules in 11 groups, 18 of them with a gap filled by Claude, three questions. Not in the implementor's notes until the designer says yes.
+- **The rules page:** https://claude.ai/artifact/1JX3CyAxH4KSPqvpXU3KhN, source `rules/index.html` (also in `airaider-splash/pages/v6-rules/`). read by the designer on 29 December; the corrections (points 3736 to 3746) are in it, marked "Changed". Not in the implementor's notes until the designer says yes.
 
 ## Result
 

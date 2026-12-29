@@ -12,6 +12,7 @@ Left:
 
 | | What | Where it stands |
 |---|---|---|
+| A8 | **The Goods page:** a page of its own for all goods | to conceptualize, next after the rules (pt 3747); there are the goods bar, the list that opens from it and a good's popup |
 | A3 | **The key art:** the one big picture of the game | last of all |
 | A4 | **The game's logo:** Fort Misfits | last of all |
 | A5 | **The Steam page's pictures,** made from the key art | last of all |
@@ -64,7 +65,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | C2 | **Prestige tiers 21 to 30:** the late game and its events | for the late game (FT-104) |
 | C3 | **More scenarios** beside the mercenary company | Early Access has one ([new-company.md](design/new-company.md)) |
 | C5 | **A bedroom of its own for each merc,** drawn from its luxury goods | to do (FT-046, FT-047) |
-| C6 | **Decoration slots inside buildings:** every room has one (pt 2894), its place is known; what goes in, and whether it does anything | to do (FT-144) |
+| C6 | **Decoration slots inside buildings:** every room has one (pt 2894), its place is known, it is for looks only (pt 3736); what goes in | to do (FT-144) |
 | C7 | **Translation:** which languages first | to do; the game is built ready for it (FT-078) |
 | C23 | **Small questions to settle when they are built:** which drawing the page of a unit with several skills gets, leans for the Contracts Office, whether body type is a trait with an effect | FT-127, FT-020, FT-008 |
 
@@ -76,12 +77,12 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 
 | | What | Notes |
 |---|---|---|
-| C8 | **The AI server,** with sharing drawn mercs between players, a switch for every use of the AI, and the AI painting your fort | FT-064, FT-095, FT-086, FT-120 |
-| C9 | **Rules that change from v5:** people leave and sales happen at End week, no Power number, undo a Prestige purchase, demolish, toggles take goods before needs, a warning before a building nobody can work in, all requests from the Contracts Office, the Bestiaries and new bonuses for eight Prestige buildings | FT-113, FT-114, FT-123, FT-130, FT-139, FT-146, FT-148, FT-125, FT-149 |
+| C8 | **The AI server,** with a switch for every use of the AI; what it makes follows our own rules for the same thing (pt 3746) | FT-064, FT-086 |
+| C9 | **Rules that change from v5:** people leave and sales happen at End week, no Power number, undo a toggle bought with Prestige, demolish a second Dormitory or Prison, toggles take goods before needs, a warning before a building nobody can work in, all requests from the Contracts Office, the Bestiaries and new bonuses for eight Prestige buildings | FT-113, FT-114, FT-123, FT-130, FT-139, FT-146, FT-148, FT-125, FT-149 |
 | C24 | **More rules that change:** a season lasts 4 weeks, so a year 16; the year's first week has no events; two lessons at once in each training building, one pupil and one teacher each; the Contracts Office always has one request for goods and one for a loan; relics by their 66 effects, never by the AI; only real quests have texts; the first epithet of a kind brings an event and is news, later ones are small news; an improvised attack loses a third, not half | pts 2001, 3419, 3420, 3274, 2595; FT-134, FT-150; pt 3334 |
 | C25 | **The balance once more,** for all of C9 and C24 | after v5's balance; [balance.md](design/balance.md) |
-| C10 | **Words and numbers:** no decimals on the screen (9.2 bread reads 92) and whole numbers in the save, "command limit" for manpower, "treasure chest" for lootbox, ordinary words for fan slang such as "bara", every building's description right | FT-052, FT-076, FT-094, FT-081, FT-079, E-0730 `notes.md` |
-| C11 | **Quests:** a faster and smarter success chance, a "skip battle" button, one music a quest, firearms and other shots | FT-157, FT-169, FT-111, FT-083 |
+| C10 | **Words and numbers:** rounded numbers on the screen, exact ones in the details, whole ones inside (pt 3744), "treasure chest" for lootbox, ordinary words on the screen for fan slang such as "bara", every building's description right | FT-052, FT-076, FT-081, FT-079, E-0730 `notes.md` |
+| C11 | **Quests:** a faster and smarter success chance, "Skip battle" beside "Skip quest", one music a quest, firearms and other shots | FT-157, FT-169, FT-111, FT-083 |
 | C12 | **Polish:** things move as they would by hand (the paper unfurls), building is animated, a build shows at once | FT-170, FT-057, FT-069 |
 | C26 | **Sound in the fort and at the openings:** louder the nearer the camera, the week's weather heard, the reveal's sounds by star | all made, never heard in play; [sound.md](design/sound.md), FT-066, FT-085, FT-106 |
 | C27 | **Settings of our own:** men or women can be switched off in the game's pictures, credits for music and fonts | FT-034 (it also wants two versions of every curio), FT-129 |
@@ -114,4 +115,5 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C20 | **PeriTune's newest music** | once the game's files are encrypted (FT-155) |
 | C34 | **Mercs recall their memories** in bubbles | FT-050 |
 | C35 | **More than one view a land** | with free credits (pt 3078) |
+| C38 | **Players share the pictures they had made; the AI paints your fort** | pt 3742; FT-095, FT-120 |
 | C36 | **Colour-blind support, fewer effects in crowded fights** | when needed (FT-033) |
