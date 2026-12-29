@@ -7345,3 +7345,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3686. **The sprite pass also checks that a unit does not jump between the two pictures of a pair** (2026-12-29, the designer; FT-171). Verbatim: "btw add todo when haiku later does the sprite pass to do particles etc, it should also check if the work sprites are misaligned and should be offsetted so the unit doesnt teleport"; "(same for attack / windup)". A to-do for the one vision read of the sprite sheets.
 
 3684. **The five demo buildings' background woodcuts are accepted; all the others follow** (2026-12-29, the designer; FT-141, E-0692). Verbatim: "looks fine. go ahead and do everything." Farm, Tavern, Prison, Museum and War Room, at the strengths of woodcuts.md. *Claude's reading:* the plan as told, the table of the other 45 first, shown before it is drawn.
+
+3688. **The table of the buildings' background woodcuts is accepted; the 90 are drawn** (2026-12-29, the designer; FT-141, E-0692). Verbatim: "its fine. go ahead", on the table of the other 45 buildings (page "Building woodcuts", first tab).
