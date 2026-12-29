@@ -26,7 +26,7 @@
 | Done | Menus | Icons down the left, the word slides out; locked ones with a padlock and why | `screens/fort-3-starter.jpg` |  | Hold.tsx:340 |
 | Done | Goods column | Every good in stock with the week's change and what runs short | `screens/fort-1-busy.jpg` |  | shell.tsx:403 |
 | Done | Full goods list | All 122 goods by the building that makes them, on paper | `screens/fort-2-goods-expanded.jpg` | v5's Stock screen and goods table are in it | shell.tsx:499, Stock.tsx:68 |
-| Done | A good's popup | Its flavor text, the week as a sum, everything it does, what is not bought yet in grey | `good-guide/*.jpg` | Accepted (pt 3663, E-0731) | goodcard.tsx:71 |
+| Done | A good's popup | Its flavor text, the week as a sum, everything it does, what is not bought yet in grey | `good-guide/01-not-bought-yet.jpg` and 4 more | Accepted (pt 3663, E-0731) | goodcard.tsx:71 |
 | Done | Unit tray | Cards along the bottom, filters, one sort, one or two rows | `screens/fort-1-busy.jpg`, `screens/fort-4-one-row.jpg` |  | tray/Tray.tsx:161 |
 | Done | Dragging a unit | The person in the hand, swinging; the places that fit lit, the best one gold, a refusal with its reason; the landing | `drag-guide/01-fort.jpg` and 6 more | Accepted (pt 3286, E-0713); playable: https://claude.ai/artifact/EQ1r8Bji5pzbbfsJBkVULj | tray/drag.tsx:191 |
 | Needs none | Toasts | Small notes in the corner: gold, a good, an injury, a level, a rare find, an error |  | No concept art (pt 3284) | kit/toast.tsx:75 |
@@ -186,9 +186,9 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| Done | A merc's page | Everything about one | `merc/unit-page-1-merc.jpg`, `merc/unit-page-2-merc-with-everything.jpg` |  | Merc.tsx:552 |
-| Done | A thrall's page |  | `merc/unit-page-3-thrall.jpg`, `merc/unit-page-4-thrall-with-everything.jpg` |  |  |
-| Done | A captive's page |  | `merc/unit-page-5-captive.jpg`, `merc/unit-page-6-captive-wolfkin.jpg` |  | Merc.tsx:455 |
+| Done | A merc's page | Everything about one | `merc/unit-page-1-merc.jpg` |  | Merc.tsx:552 |
+| Done | A thrall's page |  | `merc/unit-page-3-thrall.jpg` |  |  |
+| Done | A captive's page |  | `merc/unit-page-5-captive.jpg` |  | Merc.tsx:455 |
 | Done | Roster | Everybody in one list, by any skill, attribute or workplace; mercs and thralls; the highlighted one large at the right | `roster-guide/01-painted.jpg` and 8 more | Accepted (pt 3314, E-0715); the painting for the look, the playable mock for the rest: https://claude.ai/artifact/6qdnmeSyxj86tiAszExeYQ | Roster.tsx:133 |
 | Done | Captive list | Every captive in one list: attributes, skills, traits, training and price; sold, trained first, made a thrall, won over or let go; requests at the foot | `captives-guide/01-list.jpg` and 7 more | Accepted (pt 3459, E-0723); the playable mock is the look and the guide: https://claude.ai/artifact/CEso4sh45ypq6CHB6VDpFw | Roster.tsx:24, Pens.tsx |
 | Needs none | Relations | Family, friends, rivals, lovers, what they think of each other |  | Was part of the company history, which the year's papers replace (pt 3462); no screen of its own (pt 3484, Claude's reading) | Relations.tsx:41 |
@@ -262,7 +262,7 @@
 |---|---|---|---|---|---|
 | Done | The journal (Bestiary) | One book with a bookmark a collection: enemies, locations, curios, relics, events, goods, buildings, characters, traits, items; what is met and what is unknown | `screens/journal-1-portraits.jpg` and 13 more | Accepted (pt 3251, E-0708): Portraits painted as the sample, the mock is the UI guide for every other page. Kept from game to game; each option opened by a Prestige building (FT-149; pt 2996) |  |
 | Done | Opening story | Why the company wants a name | `screens/start-8-opening-story.jpg` | A popup with a picture and a few lines. Accepted (pt 2954, E-0694) |  |
-| Done | AI credit | How much is left, the prices, every use, buying and returning a pack, running out | `ai-credit-guide/01-on-the-bar.jpg` and 10 more | Accepted (pt 3476, E-0724), a clickable mock, no painting: https://claude.ai/artifact/Fuu3yXZCVkXKYG4NBG2big |  |
+| Done | AI credit | How much is left, the prices, every use, buying and returning a pack, running out | `ai-credit-guide/01-on-the-bar.jpg` and 10 more | Accepted (pt 3476, E-0724), a clickable mock, no painting: https://claude.ai/artifact/NxosByDH3MqXz8xj6c2gmG |  |
 | Needs none | Loading | What stands on the screen while the game loads |  | Claude's. No more concept art needed (pt 3308) |  |
 | Later | The ending | The Prestige that ends the game |  | FT-039 |  |
 
