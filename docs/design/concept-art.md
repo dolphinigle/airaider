@@ -775,7 +775,7 @@ Accepted (point 3415; E-0720): "very rarely used so its good enough", so build i
 
 - One year on one screen, four painted season bands. **Past weeks show their event's picture** (pt 3394); coming weeks show what is already known as an icon with a few words: a lesson ends, a side quest is due.
 - *Claude's:* the arrows beside "Year One" turn to other years. A press on a past week opens it as a card: its main event large, up to two smaller ones, arrows to the week before and after.
-- **The year has 12 weeks, three a season** (D-0426): the picture draws four a season; follow the rule, not the picture.
+- **v6's year has 16 weeks, four a season** (pt 2001), as the picture draws it; v5 has 12.
 - **The year shown opens its paper too** (pt 3447; *Claude's* place for it): a button at "Year One", for every year that is over. Not in the picture.
 - When a week is open there is one close button, the card's own, and the calendar behind is clearly darker (the picture shows two and darkens little).
 
