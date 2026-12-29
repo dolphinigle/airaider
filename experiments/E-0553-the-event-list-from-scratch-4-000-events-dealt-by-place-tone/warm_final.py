@@ -80,12 +80,13 @@ def when(cond, R, T):  # one condition in words -> the game's parts; None when i
     if c in R['needs']: return [dict(p) for p in R['needs'][c]]
     if l in ('spring', 'summer', 'autumn', 'winter'): return [dict(t='season', **{'is': l})]
     if m := re.fullmatch(r"(?:our fort stands (?:in|on|by|among) (?:the |a )?|the land around (?:the|our) fort is (?:the |a )?)(.+?)(?: land)?", l): x = {'water': 'waterside', 'coast': 'waterside', 'sea': 'waterside', 'river lands': 'riverlands'}.get(m[1], m[1]); return [dict(t='land', **{'is': x})] if x in W_LAND else None
+    if l == '{a} and {b} are lovers, both mercs': return [dict(t='bond', **{'is': 'lovers'})] + [dict(t='kind', u=u, **{'is': 'merc'}) for u in 'AB']
     m = re.fullmatch(r'\{([ab])\} is (.+)', l)
     if not m: return None
     u, x = m[1].upper(), m[2]; kind = 'thrall' if re.search(r'\bthrall\b(?!, )', x.replace('freed thrall', '')) or 'a thrall,' in x else 'merc'; P = [dict(t='kind', u=u, **{'is': kind})]
     x = re.sub(r"^(?:a|an) ", '', x); x = re.sub(r'^thrall, (?:a |an )?|^thrall who (?:is|was) (?:a |an )?|^thrall whose disposition is |^merc who (?:is|was) (?:a |an )?| (?:merc|thrall)$', '', x).strip('" ')
     if x == 'freed': x = 'freed thrall'
-    LIFE = {'without a job this week': 'no work this week', 'merc without a job this week': 'no work this week', 'merc and a newcomer': 'newcomer', 'newcomer': 'newcomer', 'merc in low spirits': 'low spirits', 'in low spirits': 'low spirits', 'merc in high spirits': 'high spirits', 'in high spirits': 'high spirits', 'a year with us today': 'a year with us', 'merc a year with us today': 'a year with us', 'here a year today': 'a year with us', 'the only one of their people here': 'only one of their people', 'merc and the only one of their people here': 'only one of their people'}
+    LIFE = {'without a job this week': 'no work this week', 'merc without a job this week': 'no work this week', 'merc and a newcomer': 'newcomer', 'newcomer': 'newcomer', 'merc in low spirits': 'low spirits', 'in low spirits': 'low spirits', 'merc in high spirits': 'high spirits', 'in high spirits': 'high spirits', 'a year with us today': 'a year with us', 'year with us today': 'a year with us', 'year with us': 'a year with us', 'a year with us': 'a year with us', 'merc a year with us today': 'a year with us', 'here a year today': 'a year with us', 'the only one of their people here': 'only one of their people', 'merc and the only one of their people here': 'only one of their people'}
     if x in LIFE: return P + [dict(t='life', u=u, **{'is': LIFE[x]})]
     for y in [x] + ([z.strip() for z in x.rsplit(' ', 1)] if ' ' in x and x not in T else []):
         if y not in T: return None
@@ -94,12 +95,17 @@ def when(cond, R, T):  # one condition in words -> the game's parts; None when i
 W_LAND = 'forest jungle marsh taiga tundra desert savanna plains hills mountains riverlands waterside volcanic wasteland'.split()
 def does(e, R, OLD):
     out = []
-    for c in (x.strip() for x in e.split(';')):
+    for c in (x.strip() for x in re.split(r';|, (?=Morale)', e)):
         if c in OLD: P = OLD[c]
         elif c in R['effects']: P = R['effects'][c]
         elif 'met for free' in c:
             n = next((v for k, v in (('leisure', 'leisure'), ('quarters', 'quarters'), ('cloth', 'clothing'), ('medicine', 'medicine'), ('hygiene', 'hygiene'), ('wash', 'hygiene'), ('food', 'food'), ('drink', 'drink'), ('care', 'care'), ('discipline', 'discipline')) if k in c), None); th = 'thrall' in c
             P = [dict(t='need', who='thralls' if th else 'mercs', need=(n if n in ('food', 'discipline') else 'care') if th else n, **{'is': 'free'})] if n else None
+        elif 'used up slower' in c and 'thrall' in c: P = [dict(t='need', who='thralls', need='food' if 'food' in c else 'care', **{'is': 'slower'})]
+        elif m := re.match(r'\{A\} and \{B\} (?:fall in love|become (?:best )?friends)$', c): P = [dict(t='bond', **{'is': 'lovers' if 'love' in c else 'friends'})]
+        elif m := re.match(r'\{A\} and \{B\} (?:both )?work (?:much|a lot) less', c): P = [dict(t='work', who='A and B', by='down')]
+        elif m := re.match(r'favour (?:up|greatly up)(?: a lot| a great deal)? with (?:the |a )?(.+)$', c): f = m[1].lower(); P = [dict(t='favour', f='of our land' if 'this land' in f else 'any' if f == 'faction' else f, by='up')]
+        elif m := re.match(r'\{([AB])\}: Morale up', c): P = [dict(t='morale', who=m[1], by='up')]
         elif re.match(r'Morale up', c): P = [dict(t='morale', who='A and B' if 'both' in c or '{A}' in c and '{B}' in c else 'A' if '{A}' in c else 'mercs', by='up')]
         else: P = None
         if not P: return None
@@ -113,9 +119,9 @@ def ids():  # {(table, number): id}, fixed by the deal, whatever is finished fir
             for s in json.load(open(f)): out[n, s['n']] = f'e{k}'; k += 1
     assert k == 5787 + 751; return out
 def join():
-    import four; T = terms(); R = json.load(open(D + 'words.json')); F = [e for e in rd('table/final/four.jsonl') if not e['src'].startswith('warm/')]; OLD = {e['effect']: e['does'] for e in F if ';' not in e['effect']}; X = [{**x} for x in rd('table/warm/pilot.jsonl')]; bad = collections.Counter(); ID = ids()
+    import four; T = terms(); R = json.load(open(D + 'words.json')); F = [e for e in rd('table/final/four.jsonl') if not e['src'].startswith('warm/')]; OLD = {e['effect']: e['does'] for e in F if ';' not in e['effect']}; X = [{**x} for x in rd('table/warm/pilot.jsonl')]; bad = collections.Counter(); ID = ids(); LAST = json.load(open('table/warm/last.json')) if os.path.exists('table/warm/last.json') else {}
     for n in sorted(os.path.basename(f)[:-6] for f in glob.glob('table/warm/clear/h??.jsonl')):
-        E, S, _ = load(n); C = collections.defaultdict(list); [C[c['n']].append(c) for c in rd(f'table/warm/clear/{n}.jsonl')]
+        E, S, _ = load(n); C = collections.defaultdict(list); [C[c['n']].append({**c, **LAST.get(f"{n}/{c['n']}.{c['v']}", {})}) for c in rd(f'table/warm/clear/{n}.jsonl')]
         for i, e in sorted(E.items()): s = S[i]; X.append(dict(id=ID[n, i], src=f'warm/{n}/{i}', kind='drawn', cat=s['cat'], row=s['row'], thing=s['thing'], star=e['star'], side=e['side'], needs=e['needs'], general=e['general'], effect=e['effect'], cards=[dict(v=c['v'], who=four.sexes(s)[c['v'] - 1], title=c['title'], text=c['text'], sprites=c['sprites']) for c in sorted(C[i], key=lambda c: c['v'])], slot='random'))
     out = []
     for x in X:
@@ -131,6 +137,6 @@ def join():
         out.append(dict(id=x['id'], src=x['src'], kind=x['kind'], cat=x['cat'], row=x['row'], thing=x['thing'], star=x['star'], side=x['side'], needs=x['needs'], when=w, general=x['general'], effect=x['effect'], does=d or [], cards=x['cards'], slot='random'))
     open('table/warm/new.jsonl', 'w').writelines(json.dumps(x, ensure_ascii=False) + '\n' for x in out); print(len(out), 'events', collections.Counter(x['star'] for x in out), 'need a thrall', sum(any(w.get('is') == 'thrall' for w in x['when']) for x in out), '; to look at', len(bad)); [print('  !', b, n) for b, n in bad.most_common(60)]
 def put_in():  # called by finalize.py after dispo_new; safe to run twice
-    N = rd('table/warm/new.jsonl'); p = 'table/final/four.jsonl'; L = [e for e in rd(p) if not e.get('src', '').startswith('warm/')]; top = max(e['id'] for e in L if e['id'][1:].isdigit()); assert top == 'e5777', top
+    N = rd('table/warm/new.jsonl'); p = 'table/final/four.jsonl'; L = [e for e in rd(p) if not e.get('src', '').startswith('warm/')]; ids_ = {e['id'] for e in L}; assert not ids_ & {e['id'] for e in N}, 'an id is taken'
     open(p, 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in L + N); print(len(N), 'heartwarming events in')
 if __name__ == '__main__': globals()[sys.argv[1]](*sys.argv[2:])

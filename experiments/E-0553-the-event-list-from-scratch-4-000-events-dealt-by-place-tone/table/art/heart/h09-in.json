@@ -1,0 +1,386 @@
+[
+ {
+  "id": "e5979-3",
+  "why": "Two thralls, any mix. defiant. {A} is a defiant thrall; {B} is a docile thrall",
+  "v": 3,
+  "who": "{A} a man, {B} a woman",
+  "title": "Away from the Drafty Door",
+  "text": "{B}, a docile thrall, slept by the drafty door because a guard had once told her to. {A}, who defies every order, swaps places with her after dark. The two are friends now."
+ },
+ {
+  "id": "e5979-4",
+  "why": "Two thralls, any mix. defiant. {A} is a defiant thrall; {B} is a docile thrall",
+  "v": 4,
+  "who": "{A} a woman, {B} a man",
+  "title": "Learning to Say No",
+  "text": "{B}, a docile thrall, had never refused anybody. {A}, who defies every guard, made him practise saying no in whispers at night. Today he said it to a bully who wanted his supper, and they are friends."
+ },
+ {
+  "id": "e5980-3",
+  "why": "Personality. quiet. {A} is a quiet merc",
+  "v": 3,
+  "who": "{A} a man",
+  "title": "His Bunk Against the Door",
+  "text": "Since an ambush, a merc sat up every night with her sword, watching the door. Quiet {A} said nothing, and pushed his own bunk in front of it. Now she sleeps, like everybody else."
+ },
+ {
+  "id": "e5980-4",
+  "why": "Personality. quiet. {A} is a quiet merc",
+  "v": 4,
+  "who": "{A} a woman",
+  "title": "The Dog That Howled",
+  "text": "A merc's old dog howled whenever he was on night watch. {A}, the quiet one, said nothing and lifted it into her own bunk. It slept on her feet until he came back, and the whole room slept too."
+ },
+ {
+  "id": "e5981-3",
+  "why": "What they were before. soldier. {A} is a merc who was a soldier",
+  "v": 3,
+  "who": "{A} a man",
+  "title": "Too Stout for Her Coat",
+  "text": "A merc had grown too stout for her coat, and was ashamed to come to supper. {A}, who grew stout himself as a soldier, let it out and mended everybody's coats too. Last night she had seconds."
+ },
+ {
+  "id": "e5981-4",
+  "why": "What they were before. soldier. {A} is a merc who was a soldier",
+  "v": 4,
+  "who": "{A} a woman",
+  "title": "Dry Clothes After the Watch",
+  "text": "{A} remembers from her years as a soldier how miserable a wet night watch is. So she stays up and warms dry clothes by the fire until the last guard is back and has changed."
+ },
+ {
+  "id": "e5982-3",
+  "why": "Where they are in life. a year with us today. {A} is a merc who is a year with us today",
+  "v": 3,
+  "who": "{A} a man",
+  "title": "They Once Shared One Pie",
+  "text": "{A} and another recruit came to us a year ago today, so poor that they shared one pie. Today they cooked a whole feast together, and still split the first pie in half."
+ },
+ {
+  "id": "e5982-4",
+  "why": "Where they are in life. a year with us today. {A} is a merc who is a year with us today",
+  "v": 4,
+  "who": "{A} a woman",
+  "title": "The Day in the Gate Book",
+  "text": "{A} has been with us for a year today, and thought that nobody knew. But the old gate guard had written the day in his book. He had a feast cooked, and saved her the seat beside him."
+ },
+ {
+  "id": "e5983-3",
+  "why": "Two mercs, any mix that makes a good story. official. {A} is a merc who was an official; {B} is a merc who was an outlaw",
+  "v": 3,
+  "who": "{A} a man, {B} a woman",
+  "title": "Her Father's House",
+  "text": "When {B} was an outlaw, the city took her father's house. {A}, a former official, knew that was unlawful, and filled our parchment with complaints until it gave in. Today {B} helped her father move home."
+ },
+ {
+  "id": "e5983-4",
+  "why": "Two mercs, any mix that makes a good story. official. {A} is a merc who was an official; {B} is a merc who was an outlaw",
+  "v": 4,
+  "who": "{A} a woman, {B} a man",
+  "title": "Every Good Thing He Did",
+  "text": "The only paper with {B}'s name on it was a warrant from his outlaw days. {A}, once an official, filled our best parchment with every good thing he has done here. It hangs above his bunk now."
+ },
+ {
+  "id": "e5984-3",
+  "why": "Two mercs, any mix that makes a good story. tailor. {A} is a merc who was a tailor; {B} is a merc who was a sailor",
+  "v": 3,
+  "who": "{A} a man, {B} a woman",
+  "title": "Awake at Midnight",
+  "text": "{B}, once a sailor, still wakes at midnight, when her watch used to start. {A}, who was a tailor, gets up too now, and they sew shirts together until she is sleepy. The first one is hers."
+ },
+ {
+  "id": "e5984-4",
+  "why": "Two mercs, any mix that makes a good story. tailor. {A} is a merc who was a tailor; {B} is a merc who was a sailor",
+  "v": 4,
+  "who": "{A} a woman, {B} a man",
+  "title": "Big Sailor's Stitches",
+  "text": "Everybody laughed at the big stitches {B} learned as a sailor. {A}, once a tailor, pulled at his seam and could not tear it. She asked him to teach her, and they sew shirts together now."
+ },
+ {
+  "id": "e5985-3",
+  "why": "Two mercs, any mix that makes a good story. tall. {A} is a tall merc; {B} is a craven merc",
+  "v": 3,
+  "who": "{A} a man, {B} a woman",
+  "title": "Spiders Above Her Bunk",
+  "text": "{B}, who is afraid of everything, could not sleep for the spiders above her bunk. {A} is so tall that he can reach the beams, and he carries them out every evening. Now they are friends."
+ },
+ {
+  "id": "e5985-4",
+  "why": "Two mercs, any mix that makes a good story. tall. {A} is a tall merc; {B} is a craven merc",
+  "v": 4,
+  "who": "{A} a woman, {B} a man",
+  "title": "Padding on the Beams",
+  "text": "{A} is so tall that she kept hitting her head on the beams at night. {B}, a coward who lies awake at every noise, heard it and padded them all. Now they are friends."
+ },
+ {
+  "id": "e5986-3",
+  "why": "Body and looks. scarred. {A} is a scarred merc",
+  "v": 3,
+  "who": "{A} a man",
+  "title": "The Stranger in the Fire",
+  "text": "{A} got his scars carrying a stranger out of a fire, and never gave his name. She was the ruler's mother, and searched for years. This week she kissed his scars before the whole city."
+ },
+ {
+  "id": "e5986-4",
+  "why": "Body and looks. scarred. {A} is a scarred merc",
+  "v": 4,
+  "who": "{A} a woman",
+  "title": "The King Without a Mask",
+  "text": "The new king's face was burned in the war, and he would not let his people see it. {A}, badly scarred herself, sat with him all evening. In the morning he went out to be crowned, with {A} beside him."
+ },
+ {
+  "id": "e5987-3",
+  "why": "Body and looks. frail. {A} is a frail merc",
+  "v": 3,
+  "who": "{A} a man",
+  "title": "Cushions for the Old Dog",
+  "text": "Our old guard dog only sleeps when {A} sits beside it, but {A} is frail, and the hard floor hurts his bones. So he sewed a pile of cushions, and now they share them."
+ },
+ {
+  "id": "e5987-4",
+  "why": "Body and looks. frail. {A} is a frail merc",
+  "v": 4,
+  "who": "{A} a woman",
+  "title": "Too Sore to Sit",
+  "text": "A merc who was learning to ride got so sore that she ate standing up, all alone. {A}, so frail that every bench hurts her, sewed a pile of cushions. Now the two sit on them together."
+ },
+ {
+  "id": "e5988-3",
+  "why": "The land around the fort. desert. our fort stands in the desert; {A} is a brave merc",
+  "v": 3,
+  "who": "{A} a man",
+  "title": "Lost in the Sandstorm",
+  "text": "An old water seller's wife was lost in a sandstorm. Brave {A} tied a rope around himself, walked in and led her back. The couple filled our waterskins, and held hands all evening."
+ },
+ {
+  "id": "e5988-4",
+  "why": "The land around the fort. desert. our fort stands in the desert; {A} is a brave merc",
+  "v": 4,
+  "who": "{A} a woman",
+  "title": "A Chair at the Well",
+  "text": "People call an old man's desert well cursed, and nobody visits him. {A}, too brave to care, sat down and drank with him. Now she fetches our water there, and he keeps a chair for her."
+ },
+ {
+  "id": "e5989-3",
+  "why": "What two units are to each other. siblings. {A} and {B} are siblings and both mercs",
+  "v": 3,
+  "who": "{A} a man, {B} a woman",
+  "title": "She Held the String",
+  "text": "{B} was stuck in the yard with a sprained ankle. Her brother {A} built a kite like the ones they flew at home, and she held the string. Soon half the company was flying kites with them."
+ },
+ {
+  "id": "e5989-4",
+  "why": "What two units are to each other. siblings. {A} and {B} are siblings and both mercs",
+  "v": 4,
+  "who": "{A} a woman, {B} a man",
+  "title": "The Puppets from Home",
+  "text": "Their mother sent {A} and her brother {B} the puppets they had made together at home. {B} still knew all the voices, and {A} laughed until she cried. Tonight they play for all of us."
+ },
+ {
+  "id": "e5990-3",
+  "why": "A merc and a thrall, by the thrall's disposition. repentant. {A} is a merc who was a farmer; {B} is a repentant thrall",
+  "v": 3,
+  "who": "{A} a man, {B} a woman",
+  "title": "The First from Every Row",
+  "text": "{B}, a thrall sorry for the harm she did, gave away all her food. {A}, once a farmer, let her grow vegetables for us on one condition. The first from every row she eats herself, sitting next to him."
+ },
+ {
+  "id": "e5990-4",
+  "why": "A merc and a thrall, by the thrall's disposition. repentant. {A} is a merc who was a farmer; {B} is a repentant thrall",
+  "v": 4,
+  "who": "{A} a woman, {B} a man",
+  "title": "The Weakest Seedlings",
+  "text": "{B}, a thrall who is sorry for his past, believed he could only ruin things. {A}, once a farmer, gave him her weakest seedlings to look after. Today he showed her a whole basket of vegetables."
+ },
+ {
+  "id": "e5991-3",
+  "why": "Two mercs, any mix that makes a good story. nomad. {A} is a merc who was a nomad; {B} is a merc who was a healer",
+  "v": 3,
+  "who": "{A} a man, {B} a woman",
+  "title": "He Stayed in the Tent",
+  "text": "{B}, once a healer, cured a steppe camp of a plague, then caught it herself. {A}, once a nomad, stayed in her tent for two weeks when nobody else dared. The camp gave them horses, and they rode home together."
+ },
+ {
+  "id": "e5991-4",
+  "why": "Two mercs, any mix that makes a good story. nomad. {A} is a merc who was a nomad; {B} is a merc who was a healer",
+  "v": 4,
+  "who": "{A} a woman, {B} a man",
+  "title": "Back Through the Smoke",
+  "text": "The steppe was burning, but {B}, once a healer, would not leave an injured old herder. {A}, once a nomad, rode back through the smoke for them both. The herder lives with us now, goats and all."
+ },
+ {
+  "id": "e5992-3",
+  "why": "Two thralls, any mix. nimble. {A} is a nimble thrall; {B} is a thrall, longing for home",
+  "v": 3,
+  "who": "{A} a man, {B} a woman",
+  "title": "Her Sister Answered",
+  "text": "Travellers from the home that {B}, a thrall, misses so much camped below our wall. {A}, a nimble thrall, climbed up and called her name until her sister answered. {B} and {A} have been friends since that night."
+ },
+ {
+  "id": "e5992-4",
+  "why": "Two thralls, any mix. nimble. {A} is a nimble thrall; {B} is a thrall, longing for home",
+  "v": 4,
+  "who": "{A} a woman, {B} a man",
+  "title": "Thyme from the Wall",
+  "text": "{B}, a thrall, is homesick for the hills, where thyme grows. {A}, a nimble thrall, saw some high on the wall, and climbed past the guards to pick it. He sleeps with it under his head, and they are friends."
+ },
+ {
+  "id": "e5993-3",
+  "why": "Two mercs, any mix that makes a good story. proud. {A} is a proud merc; {B} is a merc who was a laborer",
+  "v": 3,
+  "who": "{A} a man, {B} a woman",
+  "title": "Not by the Back Door",
+  "text": "A tailor sent {B}, once a laborer, to the back door. {A}, too proud to enter without her, sat outside with her until the tailor apologized. She chose the finest gown, and he carried it home."
+ },
+ {
+  "id": "e5993-4",
+  "why": "Two mercs, any mix that makes a good story. proud. {A} is a proud merc; {B} is a merc who was a laborer",
+  "v": 4,
+  "who": "{A} a woman, {B} a man",
+  "title": "The Coat Came Back",
+  "text": "{B}, once a laborer, gave back {A}'s present, a fine coat, as too good for him. {A}, too proud to take it back, hung it on his bunk every morning. Now he wears it every evening."
+ },
+ {
+  "id": "e5994-3",
+  "why": "Two mercs, any mix that makes a good story. merchant. {A} is a merc who was a merchant; {B} is an easterner merc",
+  "v": 3,
+  "who": "{A} a man, {B} a woman",
+  "title": "Her Mother's Teapot",
+  "text": "{B} had sold her mother's teapot to pay for her journey from the east. {A}, once a merchant, traced it from dealer to dealer, and brought it back full of tea. She poured him the first cup."
+ },
+ {
+  "id": "e5994-4",
+  "why": "Two mercs, any mix that makes a good story. merchant. {A} is a merc who was a merchant; {B} is an easterner merc",
+  "v": 4,
+  "who": "{A} a woman, {B} a man",
+  "title": "A Night with the Tea Traders",
+  "text": "{B}, an easterner, had not spoken his own language in years. {A}, once a merchant, knew where eastern tea traders camped, and took him. They came home at dawn with tea, and he was still talking."
+ },
+ {
+  "id": "e5995-3",
+  "why": "What two units are to each other. engaged. {A} and {B} are engaged and both mercs",
+  "v": 3,
+  "who": "{A} a man, {B} a woman",
+  "title": "Nearly His Dog Too",
+  "text": "{B}'s old dog was lost. {A}, her betrothed, said that it was nearly his dog too, and both left their work to search. After three days they found it, and he carried it home."
+ },
+ {
+  "id": "e5995-4",
+  "why": "What two units are to each other. engaged. {A} and {B} are engaged and both mercs",
+  "v": 4,
+  "who": "{A} a woman, {B} a man",
+  "title": "He Could Not Dance",
+  "text": "{B} was dreading his own wedding, because he cannot dance. {A}, his betrothed, pulled him away from work every day this week to practise with her. He still steps on her feet, and neither of them minds."
+ },
+ {
+  "id": "e5996-3",
+  "why": "Personality. zealous. {A} is a zealous merc",
+  "v": 3,
+  "who": "{A} a man",
+  "title": "A Charm for Every Night",
+  "text": "An old woman feared for her son at war. Every night {A}, firm in his faith, prayed and made a charm with her. Now her son is home, and they came to hand us the charms together."
+ },
+ {
+  "id": "e5996-4",
+  "why": "Personality. zealous. {A} is a zealous merc",
+  "v": 4,
+  "who": "{A} a woman",
+  "title": "A Hundred Charms",
+  "text": "When the old guard had a bad fever, {A}, who believes with all her heart, vowed to make the gods a hundred charms if he lived. The fever broke, and now he sits beside her and helps to thread them."
+ },
+ {
+  "id": "e5997-3",
+  "why": "Personality. diligent. {A} is a diligent merc",
+  "v": 3,
+  "who": "{A} a man",
+  "title": "Hammering at Midnight",
+  "text": "Two newcomers had no beds, and {A} never leaves work for tomorrow. He was still hammering at midnight when the others came down in their nightshirts to help. Both newcomers slept in new beds."
+ },
+ {
+  "id": "e5997-4",
+  "why": "Personality. diligent. {A} is a diligent merc",
+  "v": 4,
+  "who": "{A} a woman",
+  "title": "Lower Shelves for the Cook",
+  "text": "Our cook is very short, and had to climb on a bucket to reach her shelves. {A}, who can never sit idle, spent her free day building lower ones. Now the cook reaches everything herself."
+ },
+ {
+  "id": "e5998-3",
+  "why": "Two mercs, any mix that makes a good story. gregarious. {A} is a gregarious merc; {B} is a merc who was an assassin",
+  "v": 3,
+  "who": "{A} a man, {B} a woman",
+  "title": "Asleep on His Shoulder",
+  "text": "{B}, once an assassin, could not sleep at night. {A}, who loves company, sat up and talked with her for weeks. One night she fell asleep on his shoulder, and now they are lovers."
+ },
+ {
+  "id": "e5998-4",
+  "why": "Two mercs, any mix that makes a good story. gregarious. {A} is a gregarious merc; {B} is a merc who was an assassin",
+  "v": 4,
+  "who": "{A} a woman, {B} a man",
+  "title": "He Saved Her a Chair",
+  "text": "{B}, once an assassin, always ate alone in a corner. {A}, who loves company, carried her plate over to him every evening. After months he saved her a chair, and now they are lovers."
+ },
+ {
+  "id": "e5999-3",
+  "why": "A merc and a thrall, any mix. traveler. {A} is a merc who was a traveler; {B} is a thrall who was a nomad",
+  "v": 3,
+  "who": "{A} a man, {B} a woman",
+  "title": "He Got Her Pipe Back",
+  "text": "Guards had taken the pipe of {B}, a thrall who was a nomad. {A}, a former traveler whom nomads once sheltered, got it back, filled with our pipeweed. She smoked half, and passed it to him."
+ },
+ {
+  "id": "e5999-4",
+  "why": "A merc and a thrall, any mix. traveler. {A} is a merc who was a traveler; {B} is a thrall who was a nomad",
+  "v": 4,
+  "who": "{A} a woman, {B} a man",
+  "title": "He Missed His Horses",
+  "text": "{B}, a thrall who was a nomad, missed his horses. {A}, who rode with nomads as a traveler, gave the guards our pipeweed to look away. Now the two brush her horse together every evening."
+ },
+ {
+  "id": "e6000-3",
+  "why": "One thrall, by disposition. dramatic. {A} is a dramatic thrall",
+  "v": 3,
+  "who": "{A} a man",
+  "title": "Two Wrapped-Up Faces",
+  "text": "A thrall was too ashamed of her rash to see the healer. {A}, a dramatic thrall, wrapped up his own face and staggered in beside her. She had to laugh, and the rash is healing now."
+ },
+ {
+  "id": "e6000-4",
+  "why": "One thrall, by disposition. dramatic. {A} is a dramatic thrall",
+  "v": 4,
+  "who": "{A} a woman",
+  "title": "Syrup for the Next Bed",
+  "text": "{A}, a dramatic thrall, wailed about her throat until the healer gave her syrup. It was for the old thrall in the next bed, who never complains of his cough. He slept through the night."
+ },
+ {
+  "id": "e6001-3",
+  "why": "A merc and a thrall, by the thrall's disposition. perfectly trained. {A} is a merc who was an attendant; {B} is a perfectly trained thrall",
+  "v": 3,
+  "who": "{A} a man, {B} a woman",
+  "title": "He Answered Every Call",
+  "text": "{B}, a perfectly trained thrall, jumps up at every call, and was worn out. {A}, once an attendant, knows how that is, so he answered every call himself one night. She slept until morning, and they are friends now."
+ },
+ {
+  "id": "e6001-4",
+  "why": "A merc and a thrall, by the thrall's disposition. perfectly trained. {A} is a merc who was an attendant; {B} is a perfectly trained thrall",
+  "v": 4,
+  "who": "{A} a woman, {B} a man",
+  "title": "The Dropped Tray",
+  "text": "{B}, a perfectly trained thrall, was so tired that he dropped a full tray. {A}, who once did the same as an attendant, said she had bumped into him. They are friends now."
+ },
+ {
+  "id": "e6002-3",
+  "why": "Two mercs, any mix that makes a good story. reckless. {A} is a reckless merc; {B} is a merc who was a scholar",
+  "v": 3,
+  "who": "{A} a man, {B} a woman",
+  "title": "A Fight for Her Books",
+  "text": "{B}, once a scholar, had pawned her books in hard times. {A}, reckless as ever, wrestled the strongest man in town for the money, and came home bruised with all of them. She reads to him every evening."
+ },
+ {
+  "id": "e6002-4",
+  "why": "Two mercs, any mix that makes a good story. reckless. {A} is a reckless merc; {B} is a merc who was a scholar",
+  "v": 4,
+  "who": "{A} a woman, {B} a man",
+  "title": "He Waited at the Gate",
+  "text": "{B}, once a scholar, missed the books he had left in bandit country. {A}, reckless as ever, rode off for them that night. He waited at the gate, and checked her for wounds before the books."
+ }
+]

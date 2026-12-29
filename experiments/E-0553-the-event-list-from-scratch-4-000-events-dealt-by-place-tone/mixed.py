@@ -57,7 +57,9 @@ def readnew(): L = rows(); readers(L, NEW + 'read', 30, 0, len(L) // 30 + 1, MOR
 def lead(r, s):  # {A} and {B} have the sex their variant says
     for L in 'AB':
         g = re.search(r'\{%s\} a (man|woman)' % L, s['who']); n = (r['names'] or {}).get(L)
-        if g and n and any((n.split()[0] in p[0] or '{%s}' % L in p[0]) and p[2] != g[1] for p in r['people']): return f'{L} is a {g[1]}'
+        if g and n and any(isme(p[0], L, n) and p[2] != g[1] for p in r['people']): return f'{L} is a {g[1]}'
+def isme(t, L, n):  # the person called so; "Hana's brother" and "the mother of Hana" are not Hana
+    n = n.split()[0]; t = t.replace('{%s}' % L, n); return n in t and not re.search(rf"{re.escape(n)}['’]s?\b|\b(of|to|for) {re.escape(n)}\b", t.split(',')[0])
 def bad(r, s):
     f = RU.fault(r, s) or lead(r, s)
     if f: return f

@@ -1,0 +1,35 @@
+[
+ {
+  "id": "e6142-4",
+  "fault": "The story turns on Maris keeping the guard talking while Felix eats, but the guard is missing from people and the view has him turned away from both, so nobody is being distracted.",
+  "set": {
+   "view": "medium, Felix chewing in front, Maris talking to the guard, whose back is to Felix",
+   "behind": "nobody",
+   "others": [],
+   "people": [
+    [
+     "Maris, the merc and former thief, chatting to the guard",
+     "dragonkin",
+     "woman",
+     "slender",
+     "long black hair, silver dragon horns and a thick teal dragon tail covered in scales, with a low crest along the top"
+    ],
+    [
+     "Felix, the thrall with full cheeks, behind the guard's back",
+     "catfolk",
+     "man",
+     "lean",
+     "grey house cat"
+    ],
+    [
+     "the guard, facing Maris, his back to Felix",
+     "westerner",
+     "man",
+     "hunk",
+     ""
+    ]
+   ]
+  },
+  "serious": 2
+ }
+]
