@@ -35,11 +35,9 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B16 | **Quest texts for a trade war, a cold war and an alliance** | 5 a pair of factions and kind: 720 without the alliance; whether a war needs more than its general ones is to settle | to do (FT-102, pts 2579, 2580); each also gets its envoy's opening line (E-0725 `openings.py`) |
 | B17 | **What a merc says at each curio** | every curio, by personality | parked: one line a personality serves for now (point 2881, E-0689) |
 | B22 | **Background stories for the game without AI:** a unit's bio, written beforehand | a huge number, to settle | to do (FT-172) |
 | B23 | **A name for every pair of archetypes,** for the game without AI ("Stoic himbo") | up to 13,490 | to do (FT-173) |
-| B29 | **Five quest texts** still name the old leaf letter and fang token | 5 | to do (pt 3600, E-0725) |
 
 ### Sounds
 

@@ -912,7 +912,7 @@ The quest's flavor (its card hook, the run call's intro and room lines, the stoc
 
 ## FT-102 — Quest flavor text of its own for a quest from a conflict
 
-**Status:** open · **Reported:** 2026-12-14
+**Status:** done for v6: a war's quests have their own 1,440 texts (E-0683, the enemy is the other faction's people); trade and cold wars and alliances need none (points 2598, 3764) · **Reported:** 2026-12-14
 
 The designer, verbatim: "add todo: quest flavor text should also be different if the quest originates from a conflict".
 
