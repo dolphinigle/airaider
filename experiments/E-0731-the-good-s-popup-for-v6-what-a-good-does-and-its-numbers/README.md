@@ -31,6 +31,8 @@ Round 2 (point 3655): one popup. The flavor text under the name; "This week" add
 
 Round 3 (point 3658): information only. No switches, no Buy button; what is not bought yet is a grey dashed card, what the company has a cream one. In the example Firewood and Lye are not bought.
 
+Round 4 (point 3660): the flavor texts of round 2 were "terrible"; all 121 are now one short line with a basic fact, after the designer's own line for flowers.
+
 ## Verdict
 
 Open.
