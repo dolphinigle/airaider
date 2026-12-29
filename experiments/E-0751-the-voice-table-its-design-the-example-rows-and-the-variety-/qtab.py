@@ -11,12 +11,14 @@ def said(x):  # what code measured against the plain voice, in words; the bounds
     if x['length'] >= 1.15: o.append('slower')
     if x['length'] <= .87: o.append('faster')
     return ', '.join(o) or 'almost no change'
-def rows(secs):
+def rows(secs, more=False):
     M = json.loads((Q.O/'measure.json').read_text()); R = {}
-    for k, (w, g, d, L) in Q.V.items(): R.setdefault(w, []).append((k, g, d, L))
+    for k, (w, g, d, L) in Q.V.items():
+        if w != 'Plain' and (w in Q.MORE) != more: continue
+        R.setdefault(w, []).append((k, g, d, L))
     out = []
     for w, V in R.items():
         own = any(w == c[0] for c in Q.CH); s = {'man': 'Him', 'woman': 'Her'}
-        n = f'Asked for: "{V[0][2]}"' if own else 'No word at all: compare the others with this one.' if w == 'Plain' else 'Measured: '+'; '.join(f"{s[g].lower()} {said(M.get(k))}" for k, g, _, _ in V)
+        n = f'Asked for: "{V[0][2]}"' if own else 'No word at all: compare the others with this one.' if w == 'Plain' else (f'Asked for: "{V[0][2]}" ' if w in ('Full-voiced', 'Vocal fry') else '')+'Measured: '+'; '.join(f"{s[g].lower()} {said(M.get(k))}" for k, g, _, _ in V)
         out.append(dict(name=w, note=n, c=[dict(id=f'{k}_{i+1}', label=s[g], text=t, dir=x, s=secs(f'{k}_{i+1}')) for k, g, _, L in V for i, (t, x) in enumerate(L)]))
     return out
