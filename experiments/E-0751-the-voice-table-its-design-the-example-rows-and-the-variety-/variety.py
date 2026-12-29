@@ -33,7 +33,7 @@ def between(S):
     for t, W in own.items():
         fam = collections.Counter(map(family, W))
         if len(W) > OWNMAX or max(fam.values()) > 1: out.append(f'own line "{t}" in {len(W)} sets: {sorted(W)}')
-    cap = max(3, round(SHARE*n)); out += [f'"{t}" in {len(W)} of {n} sets (at most {cap})' for t, W in sorted(use.items(), key=lambda x: -len(x[1])) if len(W) > cap and not bare(t)]
+    cap = max(3, round(SHARE*n)); out += [f'"{t}" in {len(W)} of {n} sets (at most {cap})' for t, W in sorted(use.items(), key=lambda x: -len(x[1])) if len(W) > cap and not bare(t) and t not in ('thank you', 'thanks')]   # a plain thanks is free: the designer's own example
     dia = {w: {norm(t) for k in KINDS if k not in FIGHT for t, _ in m.get(k, []) if not bare(t)} for w, m in S.items()}
     A = sorted(((len(dia[a] & dia[b]), a, b, dia[a] & dia[b]) for a, b in itertools.combinations(S, 2)), key=lambda x: -x[0])
     out += [f'alike: {a} and {b} share {k}: {x}' for k, a, b, x in A if k > ALIKE]
@@ -56,6 +56,6 @@ if __name__ == '__main__':
     S = old | new; print(len(old), 'accepted and', len(new), 'new sets')
     for w, m in S.items(): x = one(w, m)+(direction(w, m) if w in new else []); print(' ', w, x or 'ok')
     o, A = between(S); print('between sets:', *(o or ['ok']), sep='\n  '); print('most alike:', *[(k, a, b, sorted(x)) for k, a, b, x in A[:5]], sep='\n  ')
-    print('voices of these sets:', *(voice({w: m['Voice'] for w, m in new.items()}) or ['ok']), sep='\n  ')
+    print('voices of these sets:', *(voice({w: m['Voice'] for w, m in new.items() if 'Voice' in m}) or ['ok']), sep='\n  ')
     d = [d for w in new for k, L in new[w].items() if k != 'Voice' and k not in FIGHT | {'Attacking', 'Knocked out'} for _, d in L]; print('no direction:', f'{sum(not x for x in d)} of {len(d)} dialogue clips')
     import keywords; x = keywords.check(keywords.read())[0]; print(f'all {sum(bool(y) for p in voices.V.values() for y in p)} voices: {len(x)} findings', *x, sep='\n  ')   # by keywords since point 3857: pairs, not the first word
