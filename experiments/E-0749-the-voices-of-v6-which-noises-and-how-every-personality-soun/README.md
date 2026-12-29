@@ -39,6 +39,6 @@ The designer, 2026-12-29 (D-1103 point 3824): "pls propose in that artifact ALL 
 
 **The tsundere in full** (`record.py`, tab "Hear the tsundere"): 50 of 50 clips, $0.0065, about 6 minutes in the batch; none silent, 0.3 to 2.6 seconds each. A second Gemini wrote down the words: right in nearly all, but it is no judge of noises. To listen to: "But..." (0.3 s, heard as music) and "N-no..." (heard as laughing). Waits for the designer's ear.
 
-**Heard** (point 3833): the fight noises are bad, "probably because you did not give context"; "Ow!" extremely bad; knocked out must be words. **Round 4** (`attack.py send`, `get`): the fight noises again with what is happening in the direction, two ways each, 26 clips, on the tab "Fight noises again". In the batch since 23:15; not heard yet.
+**Heard** (point 3833): the fight noises are bad, "probably because you did not give context"; "Ow!" extremely bad; knocked out must be words. **Round 4** (`attack.py send`, `get`): the fight noises again with what is happening in the direction, two ways each, 26 clips, on the tab "Fight noises again". 26 of 26 made, none silent; the first long battle cry runs 5.8 s, too long for a blow. Waits for the designer's ear.
 
 After it is heard: the lines of the others.
