@@ -1,0 +1,185 @@
+{
+ "ids": [
+  "e3618-4",
+  "e3619-4",
+  "e3620-4",
+  "e3621-3",
+  "e3622-3",
+  "e3623-3",
+  "e3624-3",
+  "e3625-4",
+  "e3626-3",
+  "e3627-3",
+  "e3628-3",
+  "e3629-3",
+  "e3630-4",
+  "e3631-3",
+  "e3632-3",
+  "e3633-3",
+  "e3634-3",
+  "e3635-4",
+  "e3636-4",
+  "e3637-3",
+  "e3638-4",
+  "e3639-4",
+  "e3640-4",
+  "e3641-3",
+  "e3642-4",
+  "e3643-3",
+  "e3644-3",
+  "e3645-4",
+  "e3646-3",
+  "e3647-3",
+  "e3648-4",
+  "e3649-4",
+  "e3650-3",
+  "e3651-4",
+  "e3652-4",
+  "e3653-3",
+  "e3654-4",
+  "e3655-3",
+  "e3656-3",
+  "e3657-3",
+  "e3658-4",
+  "e3659-3",
+  "e3660-3",
+  "e3661-4",
+  "e3662-4",
+  "e3663-4",
+  "e3664-3",
+  "e3665-3",
+  "e3666-3",
+  "e3667-3",
+  "e3668-3",
+  "e3669-3",
+  "e3670-3",
+  "e3671-3",
+  "e3672-3",
+  "e3673-3",
+  "e3674-3",
+  "e3675-3",
+  "e3676-4",
+  "e3677-4",
+  "e3678-4",
+  "e3679-4",
+  "e3680-3",
+  "e3681-3",
+  "e3682-3",
+  "e3683-3",
+  "e3684-3",
+  "e3685-3",
+  "e3686-3",
+  "e3687-3",
+  "e3688-3",
+  "e3689-4",
+  "e3690-4",
+  "e3691-4",
+  "e3692-4",
+  "e3693-4",
+  "e3694-4",
+  "e3695-4",
+  "e3696-3",
+  "e3697-4",
+  "e3698-3",
+  "e3699-3",
+  "e3700-3",
+  "e3701-3",
+  "e3702-3",
+  "e3703-4",
+  "e3704-3",
+  "e3705-4",
+  "e3706-3",
+  "e3707-4",
+  "e3708-4",
+  "e3709-4",
+  "e3710-3",
+  "e3711-3",
+  "e3712-3",
+  "e3713-3",
+  "e3714-4",
+  "e3715-3",
+  "e3716-3",
+  "e3717-3"
+ ],
+ "faults": [
+  {
+   "id": "e3621-3",
+   "fault": "The plan shows another scene: a records room, a desk and a frightened seller, with nobody behind. The story is a lesson in the Obedience Classroom, where a fine gentleman kneels among the captives at the handler's shout.",
+   "set": {
+    "place": "an obedience classroom with rows of floor mats",
+    "view": "medium, the kneeling gentleman in front, the handler standing over him",
+    "hour": "stormy afternoon, lamplight",
+    "mood": "startled, comic",
+    "behind": "a few",
+    "others": [
+     "northerner",
+     "elf"
+    ],
+    "people": [
+     [
+      "Rashid, the handler",
+      "catfolk",
+      "man",
+      "bara",
+      "blue-grey tiger"
+     ],
+     [
+      "the kneeling gentleman, a runaway captive in fine stolen clothes",
+      "westerner",
+      "man",
+      "hunk",
+      ""
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e3636-4",
+   "fault": "The story takes place in the Training Hall, but the plan puts it on an open drill ground above a valley.",
+   "set": {
+    "place": "a timber training hall with wide open windows",
+    "hour": "near sunset, orange light through the windows"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e3637-3",
+   "fault": "The squad gives up its weapons to the celestials, but no celestial is anywhere in the plan, so the mercs seem to lay them down for nobody.",
+   "set": {
+    "view": "low, across the weapons, winged celestials standing beyond"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e3674-3",
+   "fault": "The story turns on the client who gets the wrong statue, but he is missing from the people.",
+   "set": {
+    "people": [
+     [
+      "the disappointed client",
+      "westerner",
+      "man",
+      "mature",
+      ""
+     ],
+     [
+      "a merc holding the ropes",
+      "elf",
+      "man",
+      "bara",
+      ""
+     ],
+     [
+      "a merc shrugging",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

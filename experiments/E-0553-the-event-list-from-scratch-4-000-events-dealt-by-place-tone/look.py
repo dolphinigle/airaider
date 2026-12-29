@@ -4,7 +4,7 @@ from concurrent.futures import ThreadPoolExecutor
 from final_pic import final
 seed, n = int(sys.argv[1]), int(sys.argv[2]); B = '/mnt/work/airaider-events/'; os.makedirs('raw/look', exist_ok=True); W = os.path.abspath('raw/look')
 seen = {i for f in os.listdir(W) if f.endswith('.json') for i in json.load(open(f'{W}/{f}'))}
-L = [i for i, v in json.load(open('table/art/drawn.json')).items() if v in ('run', 'men') and i not in seen]; L = random.Random(seed).sample(L, min(n, len(L)))
+L = [i for i, v in json.load(open('table/art/drawn.json')).items() if v in ('run', 'men', 'mixed') and i not in seen]; L = random.Random(seed).sample(L, min(n, len(L)))
 if sys.argv[3:]: L = sys.argv[3:]  # these stories instead
 CHILD = '''Read the picture %s. Is there a child in it, in front or behind? Judge by the body, not by a smooth or pretty anime face, which every grown woman here has: a child is clearly shorter than the grown-ups standing at the same distance, with a large head on a small body, narrow shoulders and no grown-up figure. Somebody who is sitting, kneeling, bending, far away or half hidden is not a child for that reason. Answer first CHILD or NO CHILD, then who and where in at most 25 words.'''  # never ask Haiku for an age (point 2193); tested: 8 of 8 on two pictures with a child, 0 of 20 false alarms
 def ask(q): return subprocess.run(['claude', '-p', q, '--model', 'haiku', '--allowedTools', 'Read', '--add-dir', B], stdin=subprocess.DEVNULL, capture_output=True, text=True, cwd=W, timeout=240).stdout.strip()

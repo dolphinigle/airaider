@@ -1,0 +1,161 @@
+{
+ "ids": [
+  "e0303-3",
+  "e0304-4",
+  "e0305-3",
+  "e0306-4",
+  "e0307-4",
+  "e0308-3",
+  "e0309-4",
+  "e0310-4",
+  "e0311-3",
+  "e0312-4",
+  "e0313-3",
+  "e0314-4",
+  "e0315-3",
+  "e0316-3",
+  "e0317-3",
+  "e0318-3",
+  "e0319-4",
+  "e0320-3",
+  "e0321-3",
+  "e0322-4",
+  "e0323-3",
+  "e0324-4",
+  "e0325-3",
+  "e0326-4",
+  "e0327-4",
+  "e0328-4",
+  "e0329-3",
+  "e0330-4",
+  "e0331-3",
+  "e0332-3",
+  "e0333-3",
+  "e0334-4",
+  "e0335-4",
+  "e0336-3",
+  "e0337-4",
+  "e0338-3",
+  "e0339-3",
+  "e0340-3",
+  "e0341-3",
+  "e0342-3",
+  "e0343-4",
+  "e0344-3",
+  "e0345-3",
+  "e0346-3",
+  "e0347-3",
+  "e0348-4",
+  "e0349-3",
+  "e0350-4",
+  "e0351-3",
+  "e0352-3",
+  "e0353-3",
+  "e0354-4",
+  "e0355-3",
+  "e0356-4",
+  "e0357-4",
+  "e0358-3",
+  "e0359-4",
+  "e0360-3",
+  "e0361-3",
+  "e0362-4",
+  "e0363-3",
+  "e0364-3",
+  "e0365-4",
+  "e0366-3",
+  "e0367-4",
+  "e0368-4",
+  "e0369-3",
+  "e0370-3",
+  "e0371-3",
+  "e0372-4",
+  "e0373-4",
+  "e0374-4",
+  "e0375-3",
+  "e0376-3",
+  "e0377-3",
+  "e0378-4",
+  "e0379-4",
+  "e0380-4",
+  "e0381-3",
+  "e0382-3",
+  "e0383-4",
+  "e0384-3",
+  "e0385-3",
+  "e0386-3",
+  "e0387-4",
+  "e0388-4",
+  "e0389-4",
+  "e0390-4",
+  "e0391-3",
+  "e0392-3",
+  "e0393-3",
+  "e0394-3",
+  "e0395-3",
+  "e0396-4",
+  "e0397-4",
+  "e0398-4",
+  "e0399-4",
+  "e0400-3",
+  "e0401-4",
+  "e0402-3"
+ ],
+ "faults": [
+  {
+   "id": "e0310-4",
+   "fault": "The spirit of the sun, who sits resting on the wall and is the whole point of the story, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "the tired spirit of the sun, sitting on the wall",
+      "southerner",
+      "woman",
+      "voluptuous",
+      "glowing golden skin, long hair of flame, a halo of sunrays"
+     ],
+     [
+      "a guard shading his eyes",
+      "elf",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "a merc basking in the glow",
+      "catfolk",
+      "woman",
+      "voluptuous",
+      "lion, long golden hair"
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e0336-3",
+   "fault": "The dragon that the mercs charge and drive off is nowhere in the plan, so they charge at nothing.",
+   "set": {
+    "view": "wide, from a rooftop, the huge dragon taking flight before the charging mercs"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0355-3",
+   "fault": "The place is a courtyard in the Broker's Hall, but the story happens in our Obedience Classroom.",
+   "set": {
+    "place": "our Obedience Classroom, a plain stone schoolroom with rows of benches"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0365-4",
+   "fault": "The place is an underground mine tunnel, but the story happens in our Quarry, which is an open stone pit.",
+   "set": {
+    "place": "a sharp bend of cart rails in an open stone quarry",
+    "hour": "bright forenoon, stone dust in the air"
+   },
+   "serious": 4
+  }
+ ]
+}

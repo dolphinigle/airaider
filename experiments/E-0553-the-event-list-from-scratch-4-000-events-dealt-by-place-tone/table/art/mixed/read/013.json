@@ -1,0 +1,172 @@
+{
+ "ids": [
+  "e1308-4",
+  "e1309-3",
+  "e1310-3",
+  "e1311-3",
+  "e1312-4",
+  "e1313-3",
+  "e1314-4",
+  "e1315-4",
+  "e1316-3",
+  "e1317-4",
+  "e1318-3",
+  "e1319-3",
+  "e1320-4",
+  "e1321-3",
+  "e1322-4",
+  "e1323-3",
+  "e1324-4",
+  "e1325-4",
+  "e1326-3",
+  "e1327-3",
+  "e1328-3",
+  "e1329-3",
+  "e1330-4",
+  "e1331-3",
+  "e1332-3",
+  "e1333-4",
+  "e1334-3",
+  "e1335-4",
+  "e1336-3",
+  "e1337-4",
+  "e1338-3",
+  "e1339-3",
+  "e1340-3",
+  "e1341-3",
+  "e1342-3",
+  "e1343-3",
+  "e1344-3",
+  "e1345-4",
+  "e1346-4",
+  "e1347-3",
+  "e1348-3",
+  "e1349-3",
+  "e1350-3",
+  "e1351-3",
+  "e1352-3",
+  "e1353-4",
+  "e1354-4",
+  "e1355-4",
+  "e1356-3",
+  "e1357-4",
+  "e1358-4",
+  "e1359-4",
+  "e1360-3",
+  "e1361-3",
+  "e1362-4",
+  "e1363-4",
+  "e1364-3",
+  "e1365-3",
+  "e1366-4",
+  "e1367-3",
+  "e1368-4",
+  "e1369-3",
+  "e1370-3",
+  "e1371-4",
+  "e1372-4",
+  "e1373-4",
+  "e1374-3",
+  "e1375-3",
+  "e1376-4",
+  "e1377-3",
+  "e1378-3",
+  "e1379-4",
+  "e1380-4",
+  "e1381-3",
+  "e1382-4",
+  "e1383-4",
+  "e1384-4",
+  "e1385-3",
+  "e1386-3",
+  "e1387-3",
+  "e1388-3",
+  "e1389-3",
+  "e1390-3",
+  "e1391-3",
+  "e1392-4",
+  "e1393-3",
+  "e1394-4",
+  "e1395-3",
+  "e1396-4",
+  "e1397-4",
+  "e1398-3",
+  "e1399-4",
+  "e1400-4",
+  "e1401-4",
+  "e1402-3",
+  "e1403-3",
+  "e1404-4",
+  "e1405-4",
+  "e1406-4",
+  "e1407-4"
+ ],
+ "faults": [
+  {
+   "id": "e1318-3",
+   "fault": "The raiders who take the animals are missing from people, so the farmer gives up his goat to nobody.",
+   "set": {
+    "people": [
+     [
+      "a farmer giving up his goat",
+      "easterner",
+      "man",
+      "lean",
+      ""
+     ],
+     [
+      "a tribal raider seizing the goat's rope",
+      "orc",
+      "man",
+      "bara",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1322-4",
+   "fault": "The place still has the old name Inn; the story is set in our Hostel.",
+   "set": {
+    "place": "a round corner table at the Hostel, stools stacked behind"
+   },
+   "serious": 1
+  },
+  {
+   "id": "e1326-3",
+   "fault": "The story is at a dried-up puddle in our Quarry, but the plan shows an underground mine gallery.",
+   "set": {
+    "place": "an open stone quarry with a dried-up puddle ringed in white salt crust",
+    "hour": "noon, bright sun on pale rock"
+   },
+   "serious": 4
+  },
+  {
+   "id": "e1327-3",
+   "fault": "The story is in our Whipping Yard, but the plan shows an indoor domed hall.",
+   "set": {
+    "place": "a walled open-air whipping yard with a chained pillory",
+    "hour": "night, thunderclouds and lightning overhead, torches"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1363-4",
+   "fault": "The dummies stand in our Training Hall, but the plan shows an outdoor training ground.",
+   "set": {
+    "place": "a training hall with a row of straw dummies in hats and scarves, wide doors open to the barracks path",
+    "hour": "clear night, full moon shining in through the open doors"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1384-4",
+   "fault": "The place still has the old name embassy; the story is at our new Envoy's Office.",
+   "set": {
+    "place": "the front gate of the new Envoy's Office with fresh garlands"
+   },
+   "serious": 1
+  }
+ ]
+}

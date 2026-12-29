@@ -1,0 +1,197 @@
+{
+ "ids": [
+  "e0605-4",
+  "e0606-3",
+  "e0607-4",
+  "e0608-3",
+  "e0609-3",
+  "e0610-3",
+  "e0611-3",
+  "e0612-3",
+  "e0613-3",
+  "e0614-3",
+  "e0615-3",
+  "e0616-4",
+  "e0617-3",
+  "e0618-4",
+  "e0619-3",
+  "e0620-4",
+  "e0621-4",
+  "e0622-3",
+  "e0623-3",
+  "e0624-3",
+  "e0625-3",
+  "e0626-3",
+  "e0627-4",
+  "e0628-3",
+  "e0629-4",
+  "e0630-4",
+  "e0631-3",
+  "e0632-3",
+  "e0633-4",
+  "e0634-4",
+  "e0635-3",
+  "e0636-4",
+  "e0637-3",
+  "e0638-4",
+  "e0639-4",
+  "e0640-3",
+  "e0641-3",
+  "e0642-4",
+  "e0643-3",
+  "e0644-4",
+  "e0645-3",
+  "e0646-3",
+  "e0647-3",
+  "e0648-3",
+  "e0649-4",
+  "e0650-3",
+  "e0651-3",
+  "e0652-3",
+  "e0653-3",
+  "e0654-4",
+  "e0655-3",
+  "e0656-4",
+  "e0657-4",
+  "e0658-4",
+  "e0659-3",
+  "e0660-3",
+  "e0661-3",
+  "e0662-4",
+  "e0663-4",
+  "e0664-3",
+  "e0665-4",
+  "e0666-4",
+  "e0667-3",
+  "e0668-4",
+  "e0669-3",
+  "e0670-3",
+  "e0671-3",
+  "e0672-4",
+  "e0673-3",
+  "e0674-3",
+  "e0675-4",
+  "e0676-3",
+  "e0677-4",
+  "e0678-3",
+  "e0679-4",
+  "e0680-3",
+  "e0681-4",
+  "e0682-3",
+  "e0683-4",
+  "e0684-3",
+  "e0685-4",
+  "e0686-4",
+  "e0687-3",
+  "e0688-3",
+  "e0689-4",
+  "e0690-4",
+  "e0691-4",
+  "e0692-3",
+  "e0693-3",
+  "e0694-4",
+  "e0695-3",
+  "e0696-4",
+  "e0697-3",
+  "e0698-4",
+  "e0699-3",
+  "e0700-4",
+  "e0701-4",
+  "e0702-4",
+  "e0703-3",
+  "e0704-4"
+ ],
+ "faults": [
+  {
+   "id": "e0629-4",
+   "fault": "The squad steals the fire from demons asleep around it, but no demons are in the plan: the people and those behind are only mercs.",
+   "set": {
+    "place": "a low cave hung with stalactites, horned demons lying asleep around a fire pit"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e0643-3",
+   "fault": "The story is a race between the tailor and the shoemaker, but the shoemaker is missing from people, so the second bench has no rival.",
+   "set": {
+    "people": [
+     [
+      "Pim, the tailor",
+      "catfolk",
+      "man",
+      "lean",
+      "orange tabby house cat"
+     ],
+     [
+      "the rival shoemaker",
+      "westerner",
+      "man",
+      "bear",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0645-3",
+   "fault": "The guest who snapped his fingers and has to apologize is missing from people, so the two mercs stand up to nobody.",
+   "set": {
+    "people": [
+     [
+      "Torvek, the merc standing up",
+      "wolfkin",
+      "man",
+      "bara",
+      "grey wolf"
+     ],
+     [
+      "Liriel, the merc beside him",
+      "elf",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the rude guest",
+      "westerner",
+      "man",
+      "chubby",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e0671-3",
+   "fault": "The pedlar who trades the candle for the box of charms is missing: he is not in people and nobody is behind, so his cart stands empty.",
+   "set": {
+    "people": [
+     [
+      "Sten, the zealous merc",
+      "northerner",
+      "man",
+      "bara",
+      ""
+     ],
+     [
+      "Sylvaine, the former witch",
+      "elf",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the pedlar with the box of charms",
+      "easterner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

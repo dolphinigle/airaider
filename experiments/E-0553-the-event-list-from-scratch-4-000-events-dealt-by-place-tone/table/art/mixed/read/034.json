@@ -1,0 +1,238 @@
+{
+ "ids": [
+  "e3416-4",
+  "e3417-3",
+  "e3418-3",
+  "e3419-3",
+  "e3420-3",
+  "e3421-4",
+  "e3422-3",
+  "e3423-4",
+  "e3424-3",
+  "e3425-3",
+  "e3426-3",
+  "e3427-4",
+  "e3428-3",
+  "e3429-3",
+  "e3430-4",
+  "e3431-4",
+  "e3432-3",
+  "e3433-4",
+  "e3434-3",
+  "e3435-3",
+  "e3436-3",
+  "e3437-4",
+  "e3438-4",
+  "e3439-4",
+  "e3440-3",
+  "e3441-3",
+  "e3442-3",
+  "e3443-4",
+  "e3444-3",
+  "e3445-4",
+  "e3446-4",
+  "e3447-4",
+  "e3448-3",
+  "e3449-3",
+  "e3450-3",
+  "e3451-4",
+  "e3452-3",
+  "e3453-3",
+  "e3454-3",
+  "e3455-4",
+  "e3456-3",
+  "e3457-4",
+  "e3458-4",
+  "e3459-4",
+  "e3460-3",
+  "e3461-4",
+  "e3462-3",
+  "e3463-3",
+  "e3464-4",
+  "e3465-3",
+  "e3466-4",
+  "e3467-3",
+  "e3468-4",
+  "e3469-4",
+  "e3470-4",
+  "e3471-4",
+  "e3472-4",
+  "e3473-4",
+  "e3474-3",
+  "e3475-3",
+  "e3476-4",
+  "e3477-4",
+  "e3478-3",
+  "e3479-4",
+  "e3480-4",
+  "e3481-3",
+  "e3482-4",
+  "e3483-4",
+  "e3484-4",
+  "e3485-3",
+  "e3486-4",
+  "e3487-3",
+  "e3488-4",
+  "e3489-4",
+  "e3490-4",
+  "e3491-3",
+  "e3492-4",
+  "e3493-4",
+  "e3494-4",
+  "e3495-4",
+  "e3496-4",
+  "e3497-4",
+  "e3498-3",
+  "e3499-4",
+  "e3501-4",
+  "e3502-4",
+  "e3503-3",
+  "e3504-3",
+  "e3505-3",
+  "e3506-4",
+  "e3507-3",
+  "e3508-3",
+  "e3509-4",
+  "e3510-4",
+  "e3511-3",
+  "e3512-3",
+  "e3513-3",
+  "e3514-4",
+  "e3515-3",
+  "e3516-4"
+ ],
+ "faults": [
+  {
+   "id": "e3421-4",
+   "fault": "The story is set at our Quarry, but the plan shows the timbered mouth of a mine.",
+   "set": {
+    "place": "an open stone quarry with cut rock ledges and a grog table"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e3440-3",
+   "fault": "The punisher comes out of the Whipping Yard, but the plan shows a quarry path outside a stone hall and no yard.",
+   "set": {
+    "place": "outside the open gate of a fenced whipping yard, its posts visible inside"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e3444-3",
+   "fault": "The plan shows two buyers at a counter with ledgers, not guests being served tea in the Obedience Classroom, and the pupil who pours the tea is missing.",
+   "set": {
+    "place": "a training classroom with a low tea table and cushions for guests",
+    "view": "medium, tea spilling over the silk robe in front",
+    "people": [
+     [
+      "Fenn, the handler",
+      "wolfkin",
+      "man",
+      "hunk",
+      "black wolf"
+     ],
+     [
+      "the clumsy pupil with the teapot",
+      "westerner",
+      "man",
+      "slender",
+      ""
+     ],
+     [
+      "the Bazaar guest in the silk robe",
+      "catfolk",
+      "woman",
+      "voluptuous",
+      "white tiger, long white hair"
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e3447-4",
+   "fault": "The fairy queen, on whom the whole story turns, is missing from the people.",
+   "set": {
+    "people": [
+     [
+      "Seraphe, the merc and former courtier",
+      "dragonkin",
+      "woman",
+      "curvy",
+      "long dark teal hair, silver dragon horns and a heavy dark teal dragon tail, scaled, with a fairy-light glowing tip"
+     ],
+     [
+      "the fairy queen holding court",
+      "elf",
+      "woman",
+      "slender",
+      "large glowing fairy wings, a crown of light"
+     ]
+    ],
+    "view": "low, over Seraphe's shoulder, looking up at the fairy queen"
+   },
+   "serious": 4
+  },
+  {
+   "id": "e3482-4",
+   "fault": "The King and the cousin who tried to poison him are missing from the people, so the wrong seating cannot be seen.",
+   "set": {
+    "people": [
+     [
+      "Meilin, the mortified courtier",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the King of the Western Kingdom, crowned, rising from his seat",
+      "westerner",
+      "man",
+      "mature",
+      ""
+     ],
+     [
+      "the King's cousin in the next seat",
+      "westerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e3489-4",
+   "fault": "The squad brought home the brother and two cousins, but only one cousin is in the plan.",
+   "set": {
+    "people": [
+     [
+      "the rescued brother",
+      "catfolk",
+      "man",
+      "musclegut",
+      "lion"
+     ],
+     [
+      "the first rescued cousin",
+      "catfolk",
+      "woman",
+      "slender",
+      "lion, long golden hair"
+     ],
+     [
+      "the second rescued cousin",
+      "catfolk",
+      "man",
+      "lean",
+      "lion"
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

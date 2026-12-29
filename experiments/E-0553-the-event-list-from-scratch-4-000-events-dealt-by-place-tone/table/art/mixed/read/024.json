@@ -1,0 +1,199 @@
+{
+ "ids": [
+  "e2412-3",
+  "e2413-3",
+  "e2414-4",
+  "e2415-4",
+  "e2416-3",
+  "e2417-3",
+  "e2418-4",
+  "e2419-3",
+  "e2420-3",
+  "e2421-3",
+  "e2422-4",
+  "e2423-3",
+  "e2424-4",
+  "e2425-3",
+  "e2426-3",
+  "e2427-4",
+  "e2428-4",
+  "e2429-3",
+  "e2430-3",
+  "e2431-4",
+  "e2432-4",
+  "e2433-3",
+  "e2434-4",
+  "e2435-4",
+  "e2436-3",
+  "e2437-4",
+  "e2438-4",
+  "e2439-4",
+  "e2440-3",
+  "e2441-4",
+  "e2442-3",
+  "e2443-4",
+  "e2444-3",
+  "e2445-4",
+  "e2446-4",
+  "e2447-3",
+  "e2448-4",
+  "e2449-3",
+  "e2450-3",
+  "e2451-3",
+  "e2452-3",
+  "e2453-4",
+  "e2454-3",
+  "e2455-3",
+  "e2456-4",
+  "e2457-4",
+  "e2458-3",
+  "e2459-4",
+  "e2460-4",
+  "e2461-4",
+  "e2462-4",
+  "e2463-4",
+  "e2464-3",
+  "e2465-3",
+  "e2466-4",
+  "e2467-3",
+  "e2468-3",
+  "e2469-4",
+  "e2470-3",
+  "e2471-3",
+  "e2472-3",
+  "e2473-3",
+  "e2475-3",
+  "e2476-3",
+  "e2477-4",
+  "e2478-3",
+  "e2479-3",
+  "e2480-4",
+  "e2481-3",
+  "e2482-4",
+  "e2483-3",
+  "e2484-4",
+  "e2485-3",
+  "e2486-4",
+  "e2487-4",
+  "e2488-4",
+  "e2489-3",
+  "e2490-3",
+  "e2491-4",
+  "e2492-4",
+  "e2493-4",
+  "e2494-3",
+  "e2495-4",
+  "e2496-3",
+  "e2497-4",
+  "e2498-3",
+  "e2499-4",
+  "e2500-3",
+  "e2501-3",
+  "e2502-4",
+  "e2503-3",
+  "e2504-3",
+  "e2505-4",
+  "e2506-3",
+  "e2507-4",
+  "e2508-3",
+  "e2509-3",
+  "e2510-4",
+  "e2511-4",
+  "e2512-3"
+ ],
+ "faults": [
+  {
+   "id": "e2458-3",
+   "fault": "The collector who had to have the book is missing, though the swap is made with him in his own library.",
+   "set": {
+    "people": [
+     [
+      "Grisander, the former scholar",
+      "dragonkin",
+      "man",
+      "hunk",
+      "grey dragon, tail with fins"
+     ],
+     [
+      "Lan, the former merchant",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the eager book collector",
+      "westerner",
+      "man",
+      "chubby",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2490-3",
+   "fault": "The armour trader who is caught cheating is missing from the people.",
+   "set": {
+    "people": [
+     [
+      "Naima, the former smith",
+      "southerner",
+      "woman",
+      "muscular",
+      ""
+     ],
+     [
+      "Roland, the former knight",
+      "westerner",
+      "man",
+      "bara",
+      ""
+     ],
+     [
+      "the caught armour trader",
+      "northerner",
+      "man",
+      "chubby",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2497-4",
+   "fault": "The story says the easterner merc who writes is a man (\"He asked every merc\"), but the plan makes him a woman, and the view says \"her shoulder\".",
+   "set": {
+    "people": [
+     [
+      "the merc writing it down",
+      "easterner",
+      "man",
+      "lean",
+      ""
+     ],
+     [
+      "an old merc telling his story",
+      "orc",
+      "man",
+      "mature",
+      ""
+     ]
+    ],
+    "view": "over the writer's shoulder, at the old orc"
+   },
+   "serious": 4
+  },
+  {
+   "id": "e2507-4",
+   "fault": "The story is at the haunted manor, but the place is a stone circle in the woods, and the view names the circle too.",
+   "set": {
+    "place": "the ruined great hall of a haunted manor",
+    "view": "wide, from the hall's doorway"
+   },
+   "serious": 4
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "ids": [
+  "e2312-3",
+  "e2313-3",
+  "e2314-4",
+  "e2315-4",
+  "e2316-4",
+  "e2317-4",
+  "e2318-3",
+  "e2319-3",
+  "e2320-3",
+  "e2321-3",
+  "e2322-3",
+  "e2323-4",
+  "e2324-3",
+  "e2325-4",
+  "e2326-4",
+  "e2327-3",
+  "e2328-4",
+  "e2329-4",
+  "e2330-4",
+  "e2331-3",
+  "e2332-3",
+  "e2333-3",
+  "e2334-3",
+  "e2335-4",
+  "e2336-3",
+  "e2337-4",
+  "e2338-4",
+  "e2339-3",
+  "e2340-4",
+  "e2341-3",
+  "e2342-3",
+  "e2343-3",
+  "e2344-3",
+  "e2345-3",
+  "e2346-4",
+  "e2347-3",
+  "e2348-3",
+  "e2349-3",
+  "e2350-3",
+  "e2351-4",
+  "e2352-3",
+  "e2353-3",
+  "e2354-3",
+  "e2355-3",
+  "e2356-4",
+  "e2357-3",
+  "e2358-3",
+  "e2359-4",
+  "e2360-3",
+  "e2361-3",
+  "e2362-3",
+  "e2363-3",
+  "e2364-3",
+  "e2365-4",
+  "e2366-4",
+  "e2367-3",
+  "e2368-3",
+  "e2369-3",
+  "e2370-3",
+  "e2371-3",
+  "e2372-4",
+  "e2373-3",
+  "e2374-4",
+  "e2375-4",
+  "e2376-3",
+  "e2377-3",
+  "e2378-4",
+  "e2379-3",
+  "e2380-3",
+  "e2381-4",
+  "e2382-3",
+  "e2383-4",
+  "e2384-4",
+  "e2385-3",
+  "e2386-3",
+  "e2387-4",
+  "e2388-3",
+  "e2389-3",
+  "e2390-4",
+  "e2391-3",
+  "e2392-3",
+  "e2393-3",
+  "e2394-4",
+  "e2395-4",
+  "e2396-3",
+  "e2397-4",
+  "e2398-4",
+  "e2399-4",
+  "e2400-4",
+  "e2401-3",
+  "e2402-3",
+  "e2403-4",
+  "e2404-4",
+  "e2405-3",
+  "e2406-3",
+  "e2407-3",
+  "e2408-4",
+  "e2409-3",
+  "e2410-3",
+  "e2411-4"
+ ],
+ "faults": [
+  {
+   "id": "e2331-3",
+   "fault": "The buyer who brings the captive back and gets his gold returned is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Rurik, the trafficker",
+      "wolfkin",
+      "man",
+      "bara",
+      "red wolf"
+     ],
+     [
+      "the snoring captive",
+      "southerner",
+      "man",
+      "musclegut",
+      ""
+     ],
+     [
+      "the tired buyer taking his gold back",
+      "elf",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2378-4",
+   "fault": "The buyer who overhears her and pays only half is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Thessaly, the pessimist",
+      "elf",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "Kavan, the former merchant",
+      "catfolk",
+      "man",
+      "hunk",
+      "black tiger"
+     ],
+     [
+      "the doubtful buyer",
+      "easterner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2379-3",
+   "fault": "The story turns on the stranger who puts on a priest's robe, but the plan shows our captain, who is not in the story.",
+   "set": {
+    "people": [
+     [
+      "the stranger from the bench, now in a priest's robe",
+      "catfolk",
+      "man",
+      "bara",
+      "lion"
+     ],
+     [
+      "the new merc",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e2389-3",
+   "fault": "The place is the tournament grounds, but the story is set at our Archery Range.",
+   "set": {
+    "place": "our Archery Range, a long fence hung with painted shields beside the straw targets"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2410-3",
+   "fault": "The one cutting straws is a merc, but the story says thralls do it; the place is a Training Pit instead of the Thrall Exercise Yard, and the trainer is not on his ladder.",
+   "set": {
+    "place": "the Thrall Exercise Yard, open ground with a tall ladder in the middle",
+    "people": [
+     [
+      "a thrall in mid-cut with a masterwork sword",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "short red hair, black dragon horns and a thick scaled red dragon tail, a bright flame dancing at its tip"
+     ],
+     [
+      "the trainer on the ladder, dropping straws",
+      "easterner",
+      "man",
+      "bara",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  }
+ ]
+}
