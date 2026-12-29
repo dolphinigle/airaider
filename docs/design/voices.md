@@ -84,11 +84,13 @@ One set for every personality and disposition, him and her.
 - **One or two sentences, specific and short.** Long or contradictory ones give a worse, less even voice. Its examples: "A crisp, energetic sports announcer in her 30s with a slight Midwestern accent"; "A warm, thoughtful astronomer in his late 60s with a gentle British accent, speaking with quiet wonder."
 - **It gives no list of words for a voice:** anything can be written, and only listening shows what Gemini plays.
 
-**Which words work** (the designer's ears on 44 voices, 132 clips, E-0751; point 3850):
+**Which words work** (the designer's ears on 68 voices, 204 clips, E-0751; points 3850, 3855):
 
 | | Words |
 |---|---|
 | **Work** | breathy, raspy (best on men, fine on women), husky, nasal, velvety, smoky, airy, crisp, deep, thin, booming, whispery ("very well"), high, monotone, lazy and drawling, fast, unhurried; silky **for women** |
+| **Work very well** | rich and intimate ("very very good"); resonant (it sounds cheerful), full-voiced, excitable, animated, soft-spoken; vocal fry ("great"; write "a touch of vocal fry") |
+| **Work too** | textured (the rough voice, in place of hoarse and gravelly), commanding, firm; hard-hitting ("decent") |
 | **Work best: a whole character** | "ara, ara" (velvety, mellow, amused, gently teasing), the noble lady's "Ohohoho!" ("stupid well"), sleepy and tipsy ("amazing"), old and crackly ("stupid well") |
 | **Only half** | sing-song; a gagged "Mmph!" |
 | **Do not work** | hoarse, gravelly, throaty; mumbling (better as a direction) |

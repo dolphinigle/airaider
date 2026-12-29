@@ -1,7 +1,7 @@
 # The voice table. One entry a person: ## name | man or woman, the voice (what Gemini makes the voice from), then a row a kind of noise.
 # A row: kind | words [direction] / words [direction]. No direction where the words say it all. The fights' directions are added by code.
 ## sweetheart | man
-Voice | A man in his thirties with a soft, slightly husky voice, tender and kind.
+Voice | A man in his thirties with a soft-spoken, slightly husky voice, tender and kind.
 Telling | Here's the thing. / Well, friend... / I was thinking...
 Asking | What's wrong? / Hm? [kindly]
 Thinking | Hmm... [thinking] / Let's have a look.
@@ -28,7 +28,7 @@ Attacking | I'm sorry! / Not my friends!
 Hurt | Ngh! / Argh! / Oof!
 Knocked out | It's all right... I forgive you...
 ## sweetheart | woman
-Voice | A woman in her twenties with a soft, breathy voice, tender and kind.
+Voice | A woman in her twenties with a soft-spoken, breathy voice, tender and kind.
 Telling | You know... / Listen, dear. / Well, now...
 Asking | Are you all right? / Hm? [gently curious]
 Thinking | Hmm... [thinking] / Let me see...
@@ -109,7 +109,7 @@ Attacking | Face me! / You chose this!
 Hurt | Ngh! / Agh! / Gah!
 Knocked out | It is only... a wound...
 ## thrall: Cheerful survivor | man
-Voice | A man in his thirties with a raspy, sunny voice, chatty, stubbornly cheerful.
+Voice | A man in his thirties with a resonant, sunny voice, chatty, stubbornly cheerful.
 Telling | Here's a good one. / Oh, before I forget! / Funny thing...
 Asking | How come? / Go on, then what?
 Thinking | Hmm... [thinking] / Give me a second.
@@ -136,7 +136,7 @@ Attacking | Nothing personal! / Here goes nothing!
 Hurt | Ngh! / Argh! / Oof!
 Knocked out | Worth... the trip...
 ## thrall: Cheerful survivor | woman
-Voice | A woman in her twenties with a bright, sunny voice, chatty, stubbornly cheerful.
+Voice | A woman in her twenties with a resonant, sunny voice, chatty, stubbornly cheerful.
 Telling | Guess what! / So, so... / You'll like this!
 Asking | Ooh, what's that? / Really, truly?
 Thinking | Hmm... [thinking] / Let me think, let me think.
