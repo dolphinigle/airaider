@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Planning v6</title>
-<meta name="claude:search" content="The plan for building v6 of a fantasy colony game, in tabs: the seven steps of the work with what is playable after each, how the game is built so that nothing lags, and the questions about its rules with their answers. Paper look with pictures of a growing fort. Also: production roadmap, build order, architecture overview.">
+<meta name="claude:search" content="The plan for building v6 of a fantasy colony game, in tabs: the seven steps of the work, foundations first, how the game is built so that nothing lags, and the questions about its rules with their answers. Paper look with pictures of a growing fort. Also: production roadmap, build order, architecture overview.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Old+Standard+TT:wght@700&display=swap">
 <style>
@@ -21,7 +21,6 @@ nav a.on{background:var(--bg);color:var(--ink)}nav a:focus-visible{outline:3px s
 .road{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 22px;margin-top:22px}
 .road img{width:100%;display:block;border:3px solid #f4ecd9;aspect-ratio:2016/1533;object-fit:cover}
 .road h3{font-size:19px;margin-top:12px}.road p{font-size:15px;margin:0 0 6px}
-.gate{border-top:1px solid #8b9a84;padding-top:6px}.gate b{color:#f2c879}
 .last{grid-column:1/-1;border-top:2px solid #8b9a84;padding-top:4px}
 .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:4px 28px;padding:14px 0;border-bottom:1px solid var(--line)}
 .row p{font-size:15px;margin:0}.row.h{padding:8px 0;border-bottom:2px solid var(--ink);font-weight:700}
@@ -44,21 +43,21 @@ section[hidden],main>div[hidden]{display:none}
 <p class="lead" style="margin-top:14px"><span>No vertical slice: v5 has shown that the game works, and the look is accepted. v6 is written from scratch in Godot, and nothing in it may lag.</span></p>
 <ul class="do">
 <li><b class="s ok">Done</b><b>How it’s built</b> (second tab)</li>
-<li><b class="s">You read</b><b>In what order</b> (right below)</li>
 <li><b class="s ok">Done</b><b>Open questions</b> (third tab)</li>
-<li><b class="s ok">Then</b><b>We start building.</b> No more planning after this.</li>
+<li><b class="s ok">Done</b><b>The foundations</b> (step 1 below)</li>
+<li><b class="s">Next</b><b>We build the core</b> (step 2)</li>
 </ul>
 </section>
 <section class="b dark">
 <h2>The order</h2>
-<p class="t"><span>After each step you can play what is there.</span></p>
+<p class="t"><span>Each step stands on the ones before it. Claude plays after each step from the third on; you play from the end of step 6.</span></p>
 <div class="road" id="road"></div>
 </section>
 <section class="b pale">
 <h2>Beside the steps</h2>
 <div class="two">
-<div><h3>The AI, in on release day</h3><p>It needs a server of our own, accounts and payments. So it is built at the same time as the game, from step 2 on, not at the end.</p></div>
-<div><h3>Steam</h3><p>The account and its papers come early: they take weeks, and we can’t test selling AI credit without them. The Steam page comes from step 5 on, when there is something to show.</p></div>
+<div><h3>The AI, in on release day</h3><p>It needs a server of our own, accounts and payments. So it is built at the same time as the game, from step 3 on, not at the end.</p></div>
+<div><h3>Steam</h3><p>The account and its papers come early: they take weeks, and we can’t test selling AI credit without them. The Steam page comes from step 6 on, when there is something to show.</p></div>
 </div>
 </section>
 </div>
@@ -73,9 +72,12 @@ section[hidden],main>div[hidden]{display:none}
 <h2>A solid base, no spaghetti</h2>
 <p class="t"><span>v5 is as tangled as you guessed: 54 of the 135 files of its rules all hang on each other. None of them can be made faster alone.</span></p>
 <ul class="fix">
-<li><b>The systems stand in one order.</b> Each may only ask those before it: units, then buildings, then quests, then the world, then the week.</li>
-<li><b>A tangle doesn’t build.</b> The computer refuses it; nobody has to notice it.</li>
-<li><b>After each of the seven steps,</b> somebody who hasn’t seen the code checks the whole structure before we go on.</li>
+<li><b>Every system is a module of its own,</b> 25 in all, in one order. Each may only use those below it. A tangle doesn’t build.</li>
+<li><b>Each fact has one owner.</b> v5 kept about 90 things in one record for a unit, and nearly every system wrote into it. Now the job belongs to Work, Morale to Needs, love to Relations.</li>
+<li><b>Built once, used everywhere.</b> Relics, traits, factions and buildings give their bonuses in the same way; events, curios and goals give their gifts in the same way.</li>
+<li><b>A new good, trait, relic or event is a new row,</b> not new code.</li>
+<li><b>Tried in a small sketch:</b> trying a unit out in all 80 rooms takes three thousandths of a second. In v5 it froze the game for about a whole one.</li>
+<li><b>After each of the seven steps,</b> somebody who hasn’t seen the code checks the whole structure.</li>
 </ul>
 </section>
 <section class="b dark">
@@ -116,13 +118,13 @@ section[hidden],main>div[hidden]{display:none}
 <script>{
 const $=i=>document.getElementById(i);
 const road=[
-['The base','The parts everything else stands on: saving, loading pictures, the pieces of the screens, and the lag test.','a full fort stands on the screen, and you can drag people about in it.'],
-['A week at home','Buildings, tiles, jobs, goods, needs, Morale, End Week and the report.','weeks at home.'],
-['Quests','The board, the squad, the walk, checks, fights with their effects, coming home, loot.','the week as it is meant to be.'],
-['People','Recruits, Fortune, relics, items, training, thralls, relations, epithets.','a company that grows and changes.'],
-['The world','Prestige, the Market, contracts, factions, the map, events, the newspaper, raids.','all of v5, with the rules of v6.'],
-['Beginning and goals','The title, a new company, goals, achievements, the Journal, options.','the game as a stranger would, from its first minute.']];
-$('road').innerHTML=road.map((r,i)=>`<div><img src="t${i+1}.webp" alt="The fort at tier ${i+1}"><h3>${i+1}. ${r[0]}</h3><p>${r[1]}</p><p class="gate"><b>You can play:</b> ${r[2]}</p></div>`).join('')+`<div class="last"><h3>7. Finishing</h3><p>The balance, seasons and weather, decorations, polish. Strangers play it. Then Early Access.</p></div>`;
+['The foundations','Done: which modules and classes there are, what each may know, and how a new thing is added. Written down and tried out in a small sketch.'],
+['The core','The code everything stands on: the state of the game, content, saving, pictures, the pieces of the screens, the lag test.'],
+['The fort and its people','Units, rooms, jobs, goods, needs, Morale, items, relics.'],
+['Life in it','Lessons, captives and thralls, relations.'],
+['Quests','Fights, the board, the squad, the walk, loot and Fortune.'],
+['The world','Prestige, the Market, contracts, factions, events, raids, the newspaper, epithets. Then you play.']];
+$('road').innerHTML=road.map((r,i)=>`<div><img src="t${i+1}.webp" alt="The fort at tier ${i+1}"><h3>${i+1}. ${r[0]}</h3><p>${r[1]}</p></div>`).join('')+`<div class="last"><h3>7. Beginning and finishing</h3><p>The title, a new company, goals, the Journal, options; the balance, weather, decorations, polish. Strangers play it. Then Early Access.</p></div>`;
 const rows=(id,h,a)=>$(id).innerHTML=`<div class="row h"><span>${h[0]}</span><span>${h[1]}</span></div>`+a.map(r=>`<div class="row"><h3>${r[0]}</h3><p>${r[1]}</p></div>`).join('');
 rows('lag',['v5','v6'],[
 ['Dragging a unit froze the game for about a second: it tried out every place on a full copy of the game.','It never copies the game. A place’s preview is one small sum.'],
@@ -136,12 +138,12 @@ rows('rest',['What','How'],[
 ['Pictures','Only those near the screen are open. The likely next ones are opened early, in the background.'],
 ['Saves and versions','Every build has a number. Older saves still open after an update. Goals, achievements and the Journal have a file of their own, so a lost company never takes them along.'],
 ['The AI','Every text also exists written beforehand. If the AI is late or off, the game goes on.'],
-['Several sessions at once','One builds the base alone. After that, each takes a whole system, and nobody touches another’s.']]);
+['Several sessions at once','One builds the core alone. After that, each takes a whole system, and nobody touches another’s.']]);
 rows('risk',['Danger','When we’ll know'],[
-['It lags after all','In step 1, with the full fort.'],
-['Godot can’t show our paper screens as they were painted','In step 1. The hardest screen comes first.'],
+['It lags after all','From step 2 on: the lag test is there before the first system.'],
+['Godot can’t show our paper screens as they were painted','In step 2. The hardest screen comes first.'],
 ['The game gets too big to download','Its size is counted with every build. About 50 GB of pictures and sound lie on the disk today, drafts among them.'],
-['The AI server isn’t ready for the release','Early, because it starts in step 2.']]);
+['The AI server isn’t ready for the release','Early, because it starts in step 3.']]);
 const Q=[[
 ['Do the other buildings still wait for the first Prestige building?','In v5 they do. For v6 you freed only the Prestige buildings and the Market.','No.'],
 ['Who likes whom: where does the player see it?','Friends, rivals, lovers and family are in the game, but no screen shows them.','On the unit’s page or in a popup of it, like RimWorld’s.'],

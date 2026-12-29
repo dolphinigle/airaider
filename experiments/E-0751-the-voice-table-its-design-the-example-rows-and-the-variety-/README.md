@@ -38,7 +38,11 @@ Google's library of 2,150 ready voices (`library.py`) shows the words Google use
 
 **Google's 2,150 ready voices read** (point 3851): only 71 different phrases among 2,120 of them; the ideas are in voices.md section 5.
 
-**Twelve of Google's keywords, second listening test** (`MORE` in `qualities.py`, `run_more.sh`; tab "More words"): 24 voices, 72 clips, about $0.40; waits for the designer.
+**Twelve of Google's keywords, second listening test** (`MORE` in `qualities.py`, `run_more.sh`; tab "More words"): 24 voices, 72 clips, about $0.40. All twelve work (point 3855; voices.md section 5). The table done again: 118 of the 383 voices changed, `variety.py` finds nothing (the version before: `raw/voices-draft2.txt`).
+
+**From scratch, by keywords** (point 3857): the versions above were changed word by word; now `keywords.txt` gives each person an age, two or three heard keywords and the personality, chosen anew; `keywords.py` checks and makes the sentences. This is the version on the page. A fresh reader (Opus) then found 27 to cast better, mostly pairs who would sound the same; all 27 changed.
+
+**Ten to hear** (2026-12-30, the designer: "ok demo a few first.", "by demo i mean 3-4 voicelines each / demo like 10"): `demo.py`, ten voices far apart, five him and five her, four lines each; all 40 clips made, none refused, about $0.16. Tab "Ten voices"; waits for the designer's ears. "Robotic" is heard here for the first time (thrall: Brainwashed, her).
 
 ## Next
 

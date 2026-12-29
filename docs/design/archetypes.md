@@ -1530,7 +1530,7 @@ One or two a week. By what the event does.
 
 **Who:** Has never asked to be in charge, and has never been in a room where they were not. Carries everyone's worries under their own coat.
 
-**Talks:** Steady and sure. Short clear orders, then checks on people one by one. ("by name of the job" is unclear)
+**Talks:** Steady and sure. Short clear orders, then checks on people one by one.
 
 **Voice, him:** A man in his forties with a deep, strong, steady voice, calm and sure, easy to follow.\
 **Voice, her:** A woman in her thirties with a full, steady voice, calm and sure, easy to follow.
