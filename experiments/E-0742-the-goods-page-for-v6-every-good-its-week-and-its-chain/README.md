@@ -2,10 +2,10 @@
 id: E-0742
 title: The Goods page for v6: every good, its week and its chain
 date: 2026-12-29
-status: running           # planned | running | done | abandoned
+status: done           # planned | running | done | abandoned
 type: playtest                 # sim | playtest | lab | judge | research
 question: "What should the Goods page look like, so that a player sees what is missing this week, and why?"
-verdict:                  # one line, filled in when done: the answer
+verdict: "One list of all goods by building, each building with its week, sorted and filtered at the top; the chain belongs in the good's popup. Accepted (point 3809)."
 decisions: [D-1103]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -38,3 +38,4 @@ Round 3 (point 3803): a sort button (workplace, tier, name, stock, weekly change
 
 ## Verdict
 
+**Accepted (point 3809): "looks fine. saven and record."** Of three layouts the plainest one won, a filterable list by building; the chain was liked as a picture but moved into the good's popup. `node mock/save.mjs PAGEFOLDER` took the pictures `screens/goods-1..5`. The rules: concept-art.md "The Goods page".

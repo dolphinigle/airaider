@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 1 | 0 | 126 | 6 | 8 | 43 | 184 |
+| 0 | 0 | 127 | 6 | 8 | 43 | 184 |
 
 ## Starting the game
 
@@ -25,8 +25,8 @@
 |---|---|---|---|---|---|
 | Done | Top bar | Date and next event, gold, Prestige, Morale, manpower, Terror, Control, captives, warnings, End Week | `screens/top-bar.jpg` | Accepted (pt 2715) | shell.tsx:270 |
 | Done | Menus | Icons down the left, the word slides out; locked ones with a padlock and why | `screens/fort-3-starter.jpg` |  | Hold.tsx:340 |
-| Done | Goods bar | A row a building with the week's change; what is out or short always shows | `screens/fort-7-goods-bar.jpg`, `screens/fort-8-goods-bar-late.jpg` |  | shell.tsx:403 |
-| **To do** | The Goods page | A page of its own for all goods |  | To conceptualize after the rules (pt 3747) |  |
+| Done | Goods bar | A row a building with the week's change; what is out or short always shows | `screens/fort-7-goods-bar.jpg`, `screens/fort-8-goods-bar-late.jpg`, `screens/fort-9-goods-bar-all-open.jpg` |  | shell.tsx:403 |
+| Done | The Goods page | One list of all goods by building, tier, name, stock or weekly change; filters; the chain in a good's popup | `screens/goods-1-by-workplace.jpg` and 4 more | Accepted (pt 3809, E-0742); playable: https://claude.ai/artifact/CpbumEhtNkUQdZ7mR8VxAD |  |
 | Done | Full goods list | All 122 goods by the building that makes them, on paper | `screens/fort-2-goods-expanded.jpg` | v5's Stock screen and goods table are in it | shell.tsx:499, Stock.tsx:68 |
 | Done | A good's popup | Its flavor text, the week as a sum, everything it does, what is not bought yet in grey | `good-guide/01-not-bought-yet.jpg` and 4 more | Accepted (pt 3663, E-0731) | goodcard.tsx:71 |
 | Done | Unit tray | Cards along the bottom, filters, one sort, one or two rows | `screens/fort-1-busy.jpg`, `screens/fort-4-one-row.jpg` |  | tray/Tray.tsx:161 |
@@ -53,7 +53,7 @@
 | Done | The building tree | All 53 buildings in seven families: colour = built, sepia = can be built, greyscale = locked; vivid woodcuts between the families | `screens/build-2-building-tree.jpg` | pt 2820. The flag in the middle is a stand-in (FT-143) | BuildMenu.tsx:139 |
 | Done | The fort's animations | A new place and its roofs, a building moved, a new building, digging underground: four painted storyboards | `screens/build-anim-1-new-place.jpg`, `screens/build-anim-2-move.jpg`, `screens/build-anim-3-new-building.jpg`, `screens/build-anim-4-dig.jpg` | pt 2828; playable in E-0685. To draw for the game: the drape, a pickaxe, the raw hole | hold/raise.tsx:43 |
 | Done | A new building stands | "Smithy built!": what it makes, who can work there, the company celebrating in woodcuts on both sides | `screens/build-1-it-stands.jpg` | pt 2814; the picture still shows the older title | Research.tsx:259 |
-| Done | Decorating | The fort without people, a room icon at each room's top left, a chest for many decorations | `screens/build-4-decorate.jpg` | pt 2835. The 157 decorations are drawn ([decorations.md](decorations.md)); trophies later (FT-062) | Hold.tsx:138, 160 |
+| Done | Decorating | The fort without people, a room icon at each room's top left, a chest for many decorations | `screens/build-4-decorate.jpg` | pt 2835. Not drawn: the 48 decorations in the fort's style (FT-145); trophies later (FT-062) | Hold.tsx:138, 160 |
 | Done | Seasons and weather at the fort | Spring to winter outside, rain, snow, fog, a storm, day and night | `screens/fort-1-busy.jpg`, `screens/fort-3-starter.jpg` | Made by the game's code, no picture (pt 3067); designed in land-and-sky.md; working scene in the forest: https://claude.ai/artifact/TfyEr3ia6qsRdmaTD6KtTV | hold/Backdrop.tsx:13 |
 | Done | The land round the fort | Fourteen kinds of country behind it and under it, each in four seasons: forest, desert, coast, tundra... | `hold/land/desert.jpg` and 12 more | All finished (pts 3576, 3585, E-0700); left: building it in Godot | hold/art.ts:29 |
 | Needs none | Life in the fort | Work, walk, rest, chat | `hold/detail-6-work-sprites-in-rooms-mixed-T3.jpg`, `hold/detail-1-zoom-2x3-mixed-T3.jpg` | Missing: patients in bed, sparring, a lesson, the squad waiting in the War Room, arrivals on the road. No more concept art needed (pt 3308) | hold/Life.tsx:62 |

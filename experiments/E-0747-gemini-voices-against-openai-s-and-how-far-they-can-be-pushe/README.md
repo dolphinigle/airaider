@@ -16,6 +16,16 @@ The designer, 2026-12-29, verbatim: "since its cheap, lets try this: first we fi
 
 ## Setup
 
-- `gem.py`: the calls (a voice from a description, a line with a `style`); the key is `GEMINI_API_KEY` in `.env`. `pilot.py`: the first plan, stopped before any clip for the research; it is rewritten from the findings.
-- Seven voices made (about $0.07). "crybaby woman" was refused by the safety filter: "Generated voice prompt was flagged by safety policies."
-- The pilot: about 20 voices and 260 clips, about $0.30. Nine personalities with the twelve clips, six of them beside OpenAI's; one line in ten feelings; whole sentences; sounds by tag; what failed on OpenAI (fast speech, age, accents, screams).
+- `gem.py`: the calls (a voice from a description, a line with a `style`); the key is `GEMINI_API_KEY` in `.env`.
+- `pilot.py --slow`: 20 voices, 380 clips, resumes what is missing: Gemini 3.8 Flash TTS with voices made from a description, Gemini 3.1 Flash TTS (preview) with its stock voices, the same words as OpenAI's clips. `check.py`: length, silence, the words heard (Gemini Flash writes them down). `page.py`: the listening page, https://claude.ai/artifact/5QGVeiQSgd6JbCw1q2WL2S (slug `23a435b8-9957-4d34-9fea-f9fe4b7f2d97`).
+- **Limits met:** free tier 3 requests a minute and 10 a day for each model; tier 1 (billing on) 10 a minute for 3.8. Google publishes no table; the refusal names the number. 381 sets are about 4,600 clips, near 8 hours at that pace. Batch has limits of its own (not tried).
+
+## Research: how to ask
+
+- **The voice's description** is one or two short sentences: age (adult, "late twenties"), gender, accent, timbre, pace, who they are; never a passing mood; a long one gives a generic voice. Child-like words are refused: the crybaby was, with "high, wobbly", and passed as "a woman in her late twenties with a light, breathy voice and a natural tremble".
+- **The style** is empty or 3 to 5 words. No age, accent or names in it, nothing negative; long directions make the voice drift. A flat voice belongs in the description.
+- **The words carry the feeling:** "furious" on a neutral line did not sound angry in others' tests.
+- **Tags** are in angle brackets for 3.8, square ones for 3.1, English only: laugh, chuckle, giggle, cackle, sob, cry, whimper, gasp, groan, grunt, growl, argh, scream, shriek, shout, sigh, pant, exhales, heavy breath, tsk, snort, yawn, cough, sneeze, cheer, hiss, whispers, short pause. There are no tags for emotions.
+- **Known faults:** the voice differs in about 1 call of 10 (one user), sometimes invented words or a long silence; bytes after the wav's data play as noise. So every clip is checked.
+- **3.1 beside 3.8:** a blind listening test by Hume gave acting 3.97 to 3.1 and 3.69 to 3.8 (ElevenLabs v4 3.52, OpenAI gpt-4o-mini-tts 2.88). 3.1 closes on 2027-01-30.
+- **More situations, if it is good:** attack (light, heavy, battle cry), block, dodge, hurt (light, heavy), death, jump, lift, laughs by mood, sob, sigh, taunt, threat, enemy spotted, warning, order taken, ally down, low health, victory.
