@@ -629,4 +629,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0750](E-0750-planning-the-plan-for-v6-what-the-usual-steps-of-game-making/) | "Planning the plan for v6: what the usual steps of game making are, and which we still need after v5" | research | done | "No vertical slice: v6 is built whole, system by system, by what builds on what, and its first step is the design of the foundations, which a sketch has proved" | 2026-12-29 |
 | [E-0751](E-0751-the-voice-table-its-design-the-example-rows-and-the-variety-/) | The voice table: its design, the example rows and the variety checks | lab | running |  | 2026-12-29 |
 | [E-0752](E-0752-every-module-of-v6-on-paper-before-any-code/) | Every module of v6 on paper before any code | research | running |  | 2026-12-30 |
+| [E-0753](E-0753-the-envoys-talk-on-the-embassy-s-faction-page-100-lines-for-/) | The envoys talk on the Embassy's faction page: 100 lines for each faction and step of favour | lab | running |  | 2026-12-30 |
 <!-- index:end -->

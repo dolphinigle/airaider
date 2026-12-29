@@ -79,7 +79,10 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **The Contracts Office gives out every request, those for captives too. None for captives comes before the Obedience Classroom stands.** *v5: Captive requests come from the Broker’s Hall.* (2437)
 - **Once the office has two requests, one is always for goods and one is always for a loan.** *v5: Each is random.* (3274)
 - **Only real quests have texts. A request shows only who asks and what.** *v5: Requests have a sentence too.* (2598)
-- **Every step of favour has a name: Acknowledged at 10, Trusted at 20, and so on** *(the names are not final)*. *v5: Only the number.* (3863)
+- **Every step of favour has a name: Acknowledged at 10, Trusted at 20; from 40 on each faction has its own names** *v5: Only the number.* (3863, 3865, 3869)
+- **On a faction’s page its envoy greets you, with a line picked at random from about 100 for that faction and step of favour.** (3865, 3869)
+- **When you open a faction, its home shows first, then the envoy comes in, then the words pop out.** (3872)
+- **The name of your standing ("Shipmate") stands big on the sheet, on the faction's own coloured woodcut.** (3873, 3875, 3878)
 
 ## Quests and fights
 

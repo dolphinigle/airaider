@@ -8,7 +8,7 @@ Read this before asking for, drawing or placing any woodcut in v6. It names the 
 
 | Name | Use it for | Style | What is left |
 |---|---|---|---|
-| **Vivid Woodcut, colour** | Decoration that serves as interface: dividers on a page that is a map or a game board (the research tree), the tug of war on Terror | A late Gothic book woodcut, hand-coloured | Drawn when a screen needs one |
+| **Vivid Woodcut, colour** | Decoration that serves as interface: dividers on a page that is a map or a game board (the research tree), the tug of war on Terror, the name of trust on the Embassy's sheet | A late Gothic book woodcut, hand-coloured | Drawn when a screen needs one |
 | ~~World map~~ | Not a woodcut any more: the world map is in the sprite style (point 3138, E-0704) | | |
 | **Vivid Woodcut, sepia** | Plain decoration: empty space on a sheet, a quiet week, the end of a short list; separators on a report (the end of the week) | The same drawing in one light brown ink | Drawn when a screen needs one |
 | **Background Woodcut** | Faint, behind the facts, on a few pages only: a unit's page, a building's page | The merc card's fine airy line drawing with long curving plants | Units: [art-on-paper.md](art-on-paper.md). **Buildings: done, all 53 (point 3688)** |
@@ -47,6 +47,8 @@ The designer picked it from six medieval styles (E-0690 round 8): "E looks the b
 - **Colour** says "bold carved dark brown outlines" and ends: "filled with a few flat matte inks: brick red, ochre yellow, leaf green, dull blue, a little violet. No gradients, no shine. Plain white ground. No words, no letters."
 
 The research tree, Terror's tug of war, Morale and "Smithy built!" were painted in an earlier woodcut. Those pictures stay; the game's real pieces are drawn in this style (point 2895).
+
+**The nine headings of the Embassy (points 3875 to 3878), done:** a scene of the faction's people at the left and the right, the middle open for the name of the step of favour, about 3:1, 2,172 px wide, shown across the whole sheet (658 of a screen 1,672 wide). Assets `v6/faction-woodcuts/<faction>.webp`, white ground, laid on the paper with multiply; `middle.json` says where the open middle is and the ink of the name. The name is live text, Merriweather 900, as large as fits, on one line or two; never wider than the open middle. Scenes, prompts and drawing: [E-0753](../../experiments/E-0753-the-envoys-talk-on-the-embassy-s-faction-page-100-lines-for-/README.md) `friezes.txt`, `friezes.py`, `friezes.sh`, `file_woods.py`.
 
 ## 2. Background Woodcut on a building's page
 

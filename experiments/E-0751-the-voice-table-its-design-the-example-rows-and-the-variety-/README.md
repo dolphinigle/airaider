@@ -52,6 +52,20 @@ Google's library of 2,150 ready voices (`library.py`) shows the words Google use
 
 **Quips that fit any text** (point 3864): the ten more voices are "very good"; the nervous and thankful lines were too specific. `awakening_quips.py` (the script counted again: one clip in front of 18 different lines, median); the rule is in voices.md section 6. `quips.py`: Thankful, Flustered, Worried, Scared, Sad, Surprised on eight voices already made, 64 of 64 clips, $0.0075, 0.2 to 2.4 s; tab "Quips". Shortest: the crybaby's "But..." (0.2 s). `table.txt`: the three example personalities written again the same way (73 rows).
 
+**Four full sets** (point 3867): `full.txt` (paper tiger him, smug tease her, thrall Fearful her) and the Cheerful survivor, him, from `table.txt`; `full.py voices | send | get`; 200 of 200 clips, $0.030 and one new voice ($0.015), a tab each, first on the page. Long ones: the survivor's sigh (4.5 s), the tease's laugh (3.9 s). Waits for the designer's ear.
+
+**Never bare** (point 3868): `oneword.py` records the bare lines of the four sets again with the word of their kind; 108 clips, and the two long ones asked for again (the tease's laugh, the survivor's sigh); the four tabs play the new ones ("ok redo all four with this").
+
+**Bare is better** (point 3870): heard both ways, the designer takes the first recording: "ok fine u win, previuos one is better". `oneword.USE = False`: the four tabs play the clips of `full.py` again. The told clips stay in `raw/demo/clips` (`*-word.wav`).
+
+**All texts written** (2026-12-30; brief `raw/write/brief.md`). 370 new sets in `sets/01.txt` to `15.txt` (with E-0749 `sets.txt`, `table.txt` and `full.txt`: 383), each with a line of its *own sounds*. Awakening's script counted once more (`awakening_quips.py` and its openings a character): each of its people has two or three sounds of their own, the rest is plain; the last line is the most personal. Its battle shouts are not in the script and were not found as text. 15 writers (Opus), a group each, `write.py deal | check NN | all`. The first group brought things and little stories into the click answers ("I've put salt in your pockets."); a table of wrong and right in the brief mended that for all.
+
+**A stranger's read** (`sense.py deal | apply`, brief `raw/sense/brief.md`): 15 fresh readers saw every set beside real lines its person says on the screen at that moment (E-0684) and changed about 1,600 of 18,500 clips. Commonest faults: an Asking clip that is itself another question or a reply ("Says who?"), a clip that takes an event for granted, a joke that tires in Hello.
+
+**Checks:** `write.py all`: no fault in any set; between sets only the two gagged ones share their muffles. `common.py`: 1,071 different Hellos of 1,137, 1,108 different quest answers, 377 different last lines of 379. 77% of the dialogue clips have no direction. **Guess who** (`guess.py`, Haiku, names hidden, chosen from the 8 to 24 of their group; the gagged left out): 369 of 379 right at the first pick, 377 among the first two. Missed: the beast friend her (taken for a deredere), the sweetheart him (a nice guy).
+
+Not checked: how any of the new sets sounds. Page: tab "All texts" (`texts.py`).
+
 ## Next
 
-The designer looks over the voices -> copied into archetypes.md (`python3 voices.py write`); hear a few; then the texts.
+The designer reads over the texts -> a few sets heard -> all recorded by Batch (about $8 until 31 December 2026, then $16).

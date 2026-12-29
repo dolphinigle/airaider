@@ -128,19 +128,22 @@ All 383 stand in [archetypes.md](archetypes.md), "Voice, him / her": **the final
 5. **Short.** One to four words in dialogue, up to six when the player clicks.
 6. **Noises that work:** "Hah!", "Yah!", "Hyah!", "Hrah!"; "Ngh!", "Agh!", "Argh!", "Gah!", "Oof!"; "Hmm...", "Haah...", "Heh heh.". **Bad:** "Ow!", "Uhh...", "Haaah!" and every long scream.
 7. **No tags** beside a spelled noise (`<grunt> Ngh!`, `<sob>`): the sound comes twice.
-8. **Variety:** [`pool.txt`](../../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/pool.txt) has 428 everyday words and noises by kind and manner of speaking (plain, soft, rough, grand). More of one noise: another spelling, or the same request sent twice.
+8. **Two or three sounds of their own, the rest plain:** what keeps Awakening's 45 people apart ("Oy!", "Nya ha!", "Fascinating."). How they laugh, say yes and start a sentence differs most; the last line is the most personal.
+9. **Never a thing, a reason or a little story, in the click answers too:** "Fingers crossed, everyone.", not "I've put salt in your pockets."; "Do I have to?", not "My leg hurts." An Asking clip starts any question: not a question of its own, not a reply ("Says who?"). A joke in Hello tires.
+10. **Variety:** [`pool.txt`](../../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/pool.txt) has 428 everyday words and noises by kind and manner of speaking (plain, soft, rough, grand). More of one noise: another spelling, or the same request sent twice.
 
 ## 7. Writing the direction
 
 | Line | Direction |
 |---|---|
-| The words say it all: "Shut the door.", "How thoughtful." | **none** |
+| The words say it all: "Boring.", "Much obliged!", "Shut the door." | **none** (point 3870) |
 | A feeling the words leave open: "Fine.", "What?!" | one to four words: *grudging*, *shocked*, *touched, hiding it* |
 | A bare noise or a sigh | what it is: *thinking*, *a weary sigh*, *laughing* |
 | Attack, Attacking | *attacking an enemy* |
 | Hurt | *hit by an enemy* |
 | Knocked out | *struck down by an enemy* |
 
+- **Never add the word of its kind** ("annoyed", "thankful") to a line that says it already: 108 lines of four sets were heard both ways, and bare is better (point 3870).
 - **As few words as possible** (point 3834). Google's guide: "most requests need no style instruction at all", and extra words make the voice drift; a long scream with a long direction came out as another person.
 - **A noise needs to know what is happening** (point 3833), and no more. Never "a cry of effort", never "short, sharp".
 - **One way of speaking for the whole line.** Laughing all through it works; "the end breaks up into sobs" is not played.
@@ -208,6 +211,6 @@ Leave `speechMetadata` out where there is no direction. Whole code: E-0747 [`gem
 
 ## 10. Still open
 
-- **The other 379 descriptions and sets** ([v6-todo.md](../v6-todo.md) B18), in the designer's order (point 3840): **design the table first** (the character voice, which is the description of section 5, then all the texts of section 4), **design the variety checks** (what may not repeat, within a set and between sets), show both; then fill it from scratch, show a few, record.
+- **All 383 sets are written** (2026-12-30; E-0751 `sets/`, with E-0749 `sets.txt`, E-0751 `table.txt` and `full.txt`; to read: tab "All texts" of the page) and wait for the designer; then the recording. Checked by code (`write.py all`), by a fresh reader against the real lines of E-0684 (`sense.py`) and by a guesser without the names (`guess.py`: 369 of 379 right at once).
 - **Enemies** (B36): the same way; an orc and a goblin were tried in E-0748.
 - **A voice for one merc, made in the game's menu** and paid from the AI credit (C43): Gemini too *(Claude's reading)*.
