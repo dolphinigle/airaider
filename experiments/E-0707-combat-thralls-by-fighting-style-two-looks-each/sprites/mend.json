@@ -511,7 +511,13 @@
   "a": "He squats with both arms locked round a brimming water barrel, cheek against its staves, calm.",
   "b": "He heaves the brimming barrel up against his chest, back arched, water slopping over the rim, calm.",
   "other": "",
-  "celebrate": "He drums a merry beat on an upturned barrel with both broad palms, tail swaying."
+  "celebrate": "He drums a merry beat on an upturned barrel with both broad palms, tail swaying.",
+  "who": "Catkin lion man, big and powerful with a round bare belly, brown-gold fur, full dark-chestnut mane, green and barley striped hose, iron wrist cuffs",
+  "idle": "He sticks out his round belly and pats it, offering a free punch, smiling faintly.",
+  "rest": "He sleeps sitting up, chin on his chest, both hands folded on his belly, content.",
+  "surprised": "He doubles over his belly, clutching his popped waistband, eyebrows shot up.",
+  "windup": "He leans far back to the left, both arms drawn back, his belly pulled in, smiling.",
+  "attack": "He throws his whole weight to the right, belly first, arms flung out behind him, chuckling."
  },
  "orc-woman/thrall-single-weapon-2": {
   "a": "She sits beside a sleeping comrade, bent low, pushing a whetstone along her notched falchion, weary.",
@@ -1517,7 +1523,8 @@
   "a": "He reaches up and hooks his fire pike round a burning wicker giant's arm, steady-eyed.",
   "b": "He hauls the pike back, tearing the wicker arm loose in a shower of sparks, reassuringly firm.",
   "other": "",
-  "rest": "He sits on an upturned fire bucket, letting his belt out a notch, puffing with tired contentment."
+  "rest": "He sits on an upturned fire bucket, letting his belt out a notch, puffing with tired contentment.",
+  "who": "Roman man, big-muscled with a round belly, short salt-and-pepper curls, thick dark grey moustache, copper breastplate and one domed shoulder guard"
  },
  "westerner-woman/thrall-two-handed-heavy-1": {
   "a": "She grips the giant mallet low, a giggling admirer seated on its oak head, winking.",
@@ -1698,7 +1705,7 @@
   "a": "He raises his battered blue shield against a snapping griffin, a loaf speared on his drawn-back falchion, hopeful.",
   "b": "He lowers the shield and stretches out the falchion, the griffin's beak closing on the loaf, beaming.",
   "other": "",
-  "windup": "He leans far back behind his big belly, the falchion raised high behind his head.",
+  "windup": "He leans far back behind his belly, the falchion raised high behind his head.",
   "attack": "He bounds forward belly first and chops the falchion down at full reach, roaring cheerfully.",
   "carry": "Falchion on the right shoulder, shield on back",
   "swing": "left",
@@ -1709,7 +1716,8 @@
   "b": "He throws his weight back, and the anchor rips the bull's chest open, wooden cogs spilling, unimpressed.",
   "other": "",
   "rest": "He squats on his anchor's crossbar, tearing at a strip of dried fish, blankly tired.",
-  "celebrate": "He heaves the anchor onto his shoulder and gives it two approving slaps, almost grinning."
+  "celebrate": "He heaves the anchor onto his shoulder and gives it two approving slaps, almost grinning.",
+  "who": "Nordic man, big and muscular with a round belly, short-cropped sand-blond hair, blunt-cut thick blond beard, bare hairy arms, rusted ship's anchor on a chain"
  },
  "orc-man/thrall-polearm-2": {
   "a": "He holds his pole hammer's head above an open bear trap, a skinny captive leaning in, scowling.",
@@ -1769,7 +1777,8 @@
   "a": "He lifts both clasped fists overhead above a plump sandbag lying on a low table, chuckling.",
   "b": "He thumps his clasped fists deep into the sandbag, which folds up like dough, beaming.",
   "other": "",
-  "talk": "He kneads invisible dough in the air, explaining the trick with a hearty grin."
+  "talk": "He kneads invisible dough in the air, explaining the trick with a hearty grin.",
+  "who": "Mediterranean man, hearty and heavy, with a round bare belly, large curled black moustache, long quilted white oven sleeves and a broad iron collar."
  },
  "elf-man/thrall-melee-unorthodox-2": {
   "a": "He holds his giant shears wide open around a thick leather strap hanging from a hook, focused.",
@@ -2174,7 +2183,8 @@
   "b": "She raises her palms slowly, and the crimson hands lift the sloshing flask to head height, tenderly careful.",
   "other": "",
   "rest": "She sits with her head lolling forward while the giant crimson hands knead her sore shoulders, blissful.",
-  "leisure": "She stretches a loop of string between her own fingers and the giant crimson ones, shyly amused."
+  "leisure": "She stretches a loop of string between her own fingers and the giant crimson ones, shyly amused.",
+  "carry": "Hands clasped at her lap, crimson hands floating behind"
  },
  "westerner-woman/thrall-lightning-2": {
   "a": "She holds a square copper nail well away from another gripped in a small bench clamp, cold-eyed.",
@@ -2318,7 +2328,8 @@
   "b": "He bends as the rod dips hard, and muddy water spouts up his chin, shyly pleased.",
   "other": "",
   "surprised": "He drops to his armpits into a sudden mudhole, shirt torn, clinging to his rod, ears flat.",
-  "angry": "He spreads his arms wide like a gate, tail bristling, brown mud rearing behind him, growling."
+  "angry": "He spreads his arms wide like a gate, tail bristling, brown mud rearing behind him, growling.",
+  "who": "Catkin tiger man, big and muscular with a round belly, orange fur with wide dark stripes, forked divining rod, short chain between his ankles"
  },
  "southerner-man/thrall-magic-unorthodox-2": {
   "a": "He holds a herring high in both chained hands, two ink sharks circling his knees, grave.",
@@ -2693,7 +2704,8 @@
   "a": "He slumps on a stool, chin on chest, as two shadow paws lift a pestle above its mortar, dozing.",
   "b": "He lolls back on the stool as the shadow paws thump the pestle down, puffing purple dust, yawning.",
   "other": "",
-  "rest": "He sleeps on his feet, sagging forward over one huge shadow paw that props him up, peaceful."
+  "rest": "He sleeps on his feet, sagging forward over one huge shadow paw that props him up, peaceful.",
+  "who": "An orc man, big-muscled with a round belly, dusky olive-grey skin, messy dark-teal hair, open dusk-purple shirt, two huge soft black shadow paws."
  },
  "westerner-man/thrall-frost-2": {
   "a": "He hugs his frosty bronze jug upright beside a tin tub holding a glowing, grumpy fire salamander, nervous.",
@@ -3052,7 +3064,8 @@
  "catkin-man/thrall-fire-1": {
   "a": "He swings both fire baskets out wide on their chains, orange flames streaming behind them, laughing loudly.",
   "b": "He crosses his burly arms and the baskets whirl past each other, drawing two fiery loops, roaring with laughter.",
-  "other": ""
+  "other": "",
+  "who": "Catkin man, a burly honey-furred lion with a round belly, huge fluffy bright-orange mane, bare chest, two round iron fire baskets on short chains"
  },
  "catkin-man/thrall-blood-2": {
   "a": "He raises his open palm, a glowing crimson rope holding a big glass flask above a cushion, careful.",
@@ -3254,7 +3267,8 @@
   "b": "He straightens and hauls the line high, a fat fish dangling from the arrow, beaming.",
   "other": "",
   "rest": "He sits hunched, gnawing a fish grilled on his own arrow, tail wrapped round his ankles, weary.",
-  "leisure": "He weaves a small fish trap from willow twigs, peering through it with one merry eye."
+  "leisure": "He weaves a small fish trap from willow twigs, peering through it with one merry eye.",
+  "who": "Catkin orange tiger man, musclegut build with a round cream belly, light apricot striped fur, tall wooden fishing bow, carved cork float on a cord"
  },
  "catkin-man/thrall-throwing-1": {
   "a": "He heaves both knobbed clubs high above his head over a small, battered barrel, teeth bared.",
@@ -3617,8 +3631,9 @@
  },
  "northerner-woman/thrall-crossbow-2": {
   "a": "She sits on an ale keg, feet against her crossbow's pale limbs, both hands gripping the string, scowling.",
-  "b": "She leans far back on the keg, hauling the string to her belly, teeth gritted, stubborn.",
-  "other": ""
+  "b": "She leans far back on the keg, hauling the string to her waist, teeth gritted, stubborn.",
+  "other": "",
+  "who": "Nordic woman, chubby and soft, with full cheeks and a thick soft waist, thick wavy copper hair under a green cloth band, long malt-red gown with balloon sleeves, chained wrists"
  },
  "westerner-man/thrall-ranged-unorthodox-2": {
   "who": "Roman man, older, lean and rangy with tight wiry muscle, a patch over the right eye, grey stubble, a long green coat, a garlic braid and a bronze stake-thrower",
@@ -4036,7 +4051,8 @@
  "orc-man/thrall-spirit-unorthodox-2": {
   "a": "He draws back a broom behind three tiny sulking ghosts, floating gauntlets holding a dustpan ready, face gloomy.",
   "b": "He sweeps the tiny ghosts tumbling into the dustpan the gauntlets hold, shoulders sagging, face resigned.",
-  "other": ""
+  "other": "",
+  "who": "Orc man, thick and broad-backed with a round belly, drooping brown moustache, dull-steel plates, chained wrists, two ghostlit steel gauntlets floating beside him"
  },
  "dragonkin-woman/thrall-holy-2": {
   "a": "She holds a white dove on her raised palm between wide-open golden bars of light, smiling sweetly.",
@@ -4089,7 +4105,8 @@
   "b": "He squeezes the bunch in his huge fists, juice streaming into the bowl as the fairies cheer, smiling gently.",
   "other": "",
   "angry": "He folds his huge arms and turns his face away, frowning, while his fairies copy him exactly.",
-  "celebrate": "He dances daintily on his toes, a fairy holding each of his little fingers, shyly overjoyed."
+  "celebrate": "He dances daintily on his toes, a fairy holding each of his little fingers, shyly overjoyed.",
+  "who": "Mediterranean man, towering and heavily muscled with a round belly, shaggy dark auburn hair, full short beard, grape-purple tunic, leafy grapevine staff, tiny fairies"
  },
  "wolfkin-woman/thrall-holy-2": {
   "a": "She stretches on tiptoe, pressing a rag to the top of a floating pane of coloured light, wobbling nervously.",
@@ -4602,7 +4619,9 @@
   "b": "He drags the rake down its broad back, and the dragon's hind leg kicks happily, his eyes full of affection.",
   "other": "",
   "rest": "He lies flat on the ground, tired legs propped up on his sleeping dragon's back, sighing.",
-  "surprised": "He snatches his huge dragon up in both arms, his tunic torn, staring in alarm."
+  "surprised": "He snatches his huge dragon up in both arms, his tunic torn, staring in alarm.",
+  "who": "An orc man, enormous shoulders and round bare belly, pale blue-green skin, long white-blond low tail, shaggy white sheepskin leggings, coral-pink short-winged dragon.",
+  "celebrate": "He bumps his round belly against his upright dragon's belly, arms thrown high, laughing."
  },
  "westerner-man/thrall-spirit-unorthodox-2": {
   "a": "He clasps a round bronze mirror to his chest, studying one floating ancestor mask, two others behind, intense.",
@@ -4822,7 +4841,7 @@
   "grip": "right hand"
  },
  "catkin-man/thrall-fae-2": {
-  "who": "Catkin man, a red-brown striped tiger with big muscles and a big round cream belly, shoulder-length light-brown hair, a shaggy smock and a clover-twined crook",
+  "who": "Catkin man, a red-brown striped tiger with big muscles and a round cream belly, shoulder-length light-brown hair, a shaggy smock and a clover-twined crook",
   "idle": "He leans on his crook with a sleepy smile while tiny fairies sit on his round belly.",
   "sad": "He sits looking down, winding his ankle cord round one finger, ears drooping.",
   "leisure": "He sits playing a reed pipe with closed eyes while three tiny fairies dance before him.",
@@ -4836,7 +4855,7 @@
   "b": "He lowers the honeycomb into a clay pot by the hive, the fairies diving after it, sleepily smiling.",
   "other": "",
   "windup": "He rocks back to the left, head lowered, crook raised high behind him, one foot scraping.",
-  "attack": "He charges right, big belly first, crook thrust out ahead, ankle cord flying behind.",
+  "attack": "He charges right, belly first, crook thrust out ahead, ankle cord flying behind.",
   "carry": "Tether post under left arm, crook in right",
   "swing": "none",
   "grip": "right hand"
@@ -4945,5 +4964,19 @@
  "wolfkin-man/thrall-animal-companion-2": {
   "torn": "velvet curtain ripped off the chest and stomach, one trouser leg torn open",
   "who": "Wolfkin man, a tall, athletic, broad-shouldered black wolf with hard, clear muscle, white muzzle and slicked-back white hair, wrapped in a magenta stage curtain, with a giant golden python"
+ },
+ "wolfkin-man/thrall-elemental-2": {
+  "who": "Wolfkin man, big muscles and a round belly, light grey fur, fluffy brown hair, loose white bath shirt open over the chest, long cedar ladle"
+ },
+ "wolfkin-man/thrall-dual-wield-2": {
+  "who": "Saint Bernard wolfkin man, big muscles and a round belly, russet-and-white fur, floppy ears, one hop-green shoulder strap, iron cuffs, two sickles",
+  "windup": "He twists his belly to the left, both sickles drawn back high, grinning eagerly."
+ },
+ "wolfkin-man/thrall-melee-unorthodox-1": {
+  "who": "Wolfkin man like a malamute, broad with a round belly, grey fur, white face and chest, shaggy sand-blond mop, curled tail, loose brown smock, huge wooden cartwheel",
+  "idle": "He yawns enormously, propping the upright cartwheel against his round belly."
+ },
+ "wolfkin-man/thrall-natural-weapons-2": {
+  "who": "Wolfkin man, massive and heavy with a round belly, jet-black fur, three pale claw marks across the muzzle, mauve blanket strip, chained wrists"
  }
 }
