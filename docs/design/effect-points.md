@@ -6,7 +6,7 @@ One cheap look by Haiku at every picture that needs it, once, so that the game k
 
 ## Before the pass starts
 
-1. **The list of effect kinds is closed first.** 39 kinds and 10 weathers stand in `v5/src/web/stage/particles.js`. A kind added later would mean a second look at everything. To do: hold it against the rooms, curios, lands and buildings of v6, and add what is missing.
+1. **The list of effect kinds is closed first: [particles.md](particles.md) (58 kinds, proposed, point 3791).** v5's 39 kinds and 10 weathers stand in `v5/src/web/stage/particles.js`. A kind added later would mean a second look at everything. To do: hold it against the rooms, curios, lands and buildings of v6, and add what is missing.
 2. **What each kind looks like in Godot** is made and shown to the designer (below). The look can still change after the pass; the kinds and points cannot.
 3. **A pilot of about 20 a set, drawn onto the pictures and moving,** before each bulk run. Known to check: Haiku gave 2,557 of 4,680 curios a "breath" and 1,212 a "glint", which looks like far too many; code can drop them without a new look.
 
@@ -14,11 +14,11 @@ One cheap look by Haiku at every picture that needs it, once, so that the game k
 
 | Set | How many | What is asked | State |
 |---|---|---|---|
-| **Sprites of mercs and thralls** | 6,212 sheets of 14 pictures | height; body points (head, mouth, neck, chest, hands, belt, ground, crown, shoulders, feet); held things (grip, tip, where the blow swings, where it glows); its own effect sources; what hangs and swings (hair, cape, tail); what stands still beside the person; **how far the second picture of a pair moves so nobody jumps** (work, wind-up and attack; FT-171) | **accepted and running (29 December, point 3787)**: columns by folder 4 (E-0738 `columns.py`), read by folder 1 (`final.py`); its first 130 sheets, and 922 in the earlier test, are read again ([E-0737](../../experiments/E-0737-the-sprite-pass-every-v6-sprite-sheet-cut-out-measured-and-i/README.md)); its pilot of 20 is accepted |
+| **Sprites of mercs and thralls** | 6,212 sheets of 14 pictures | height; body points (head, mouth, neck, chest, hands, belt, ground, crown, shoulders, feet); held things (grip, tip, where the blow swings, where it glows); its own effect sources; what hangs and swings (hair, cape, tail); what stands still beside the person; **how far the second picture of a pair moves so nobody jumps** (work, wind-up and attack; FT-171) | **accepted (point 3787), stopped until the list of effects is accepted (point 3791, [particles.md](particles.md))**: columns by folder 4 (E-0738 `columns.py`), read by folder 1 (`final.py`); its first 130 sheets, and 922 in the earlier test, are read again ([E-0737](../../experiments/E-0737-the-sprite-pass-every-v6-sprite-sheet-cut-out-measured-and-i/README.md)); its pilot of 20 is accepted |
 | **Enemy sprites** | 4,608 sheets | as the mercs, for their own layout; the only pair is wind-up and attack | next in E-0737 |
 | **Envoy sprites** | 72 sheets of 14 pictures | as the mercs; the pair is the two of giving the job | in no pass yet |
 | **Quest curios** | 4,680, before and after | effect sources; where each skill touches it; the ground for its shadow | **done** (E-0676 `points.json`); the "breath" and "glint" above to be checked |
-| **Quest rooms** | 4,320 | effect sources; lamps and fires that light the room; shafts of light; water; where the sky or the outside shows, so weather falls there and nowhere else; plants, cloth and chains that sway; what can crumble or drip overhead | to do |
+| **Quest rooms** | 4,320 | effect sources; what hangs and sways (the exact question: [particles.md](particles.md) section 3; no mark for weather, point 3791) | to do |
 | **Fort rooms, tiers 1 to 4** | 404 and 34 front pieces | the same as quest rooms; also the fire, forge, still or trough that works only while somebody works there | to do; the places for people and the decoration are known (`rooms.json`) |
 | **Fort rooms in other seasons** | 85 | only what differs from the same room (snow, bare trees, a frozen pond) | to do; drawn, `seasons` in `rooms.json` (E-0739) |
 | **The fort's outside** | the pieces of six tiers | chimneys, lit windows, the flag's place: known (`kit.json`). To add: roof edges for rain, snow and icicles (by code, from the outline); torches | mostly done |

@@ -617,4 +617,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0738](E-0738-the-sprite-question-second-version-left-and-right-waist-hidd/) | "The sprite question, second version: left and right, waist, hidden points, work contact, throw and spell starts, others, eyes" | lab | running |  | 2026-12-29 |
 | [E-0739](E-0739-the-open-rooms-of-the-fort-in-other-seasons/) | The open rooms of the fort in other seasons | lab | done | yes, 85 pictures of 61 rooms; nothing moves (0 or 1 pixel) when the usual picture is attached and the row names every plant, stored fruit and open water that would stay summer | 2026-12-29 |
 | [E-0740](E-0740-fort-decorations-for-v6-the-art-style-then-one-for-every-goa/) | "Fort decorations for v6: the art style, then one for every goal and achievement" | lab | running |  | 2026-12-29 |
+| [E-0741](E-0741-the-effects-of-v6-one-list-of-kinds-and-what-is-asked-on-roo/) | "The effects of v6: one list of kinds, and what is asked on rooms, curios and things" | research | running |  | 2026-12-29 |
 <!-- index:end -->

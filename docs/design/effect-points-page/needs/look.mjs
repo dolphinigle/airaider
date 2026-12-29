@@ -1,0 +1,4 @@
+import { createRequire } from 'module'; const { chromium } = createRequire('/mnt/work/airaider/4/v5/package.json')('playwright');
+const b=await chromium.launch({executablePath:'/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell'});
+for(const w of [1200,390]){const p=await b.newPage({viewport:{width:w,height:w>500?3600:3000}});p.on('pageerror',e=>console.log('ERR',e.message));await p.route('**/*',r=>/^(file|data)/.test(r.request().url())?r.continue():r.abort());await p.goto('file://'+process.cwd()+'/index.html');await p.waitForTimeout(700);
+for(const t of ['t1','t2','t3']){await p.click(`[data-t=${t}]`);if(t==='t2')await p.click('#bx');await p.waitForTimeout(500);console.log(w,t,'overflow',await p.evaluate(()=>document.documentElement.scrollWidth-innerWidth));await p.screenshot({path:`${process.env.T}/ef-${w}-${t}.png`})}}await b.close()

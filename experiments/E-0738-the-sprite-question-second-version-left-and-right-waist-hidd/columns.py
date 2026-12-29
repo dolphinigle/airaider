@@ -4,7 +4,7 @@ told(u, g): the lines the sprite question is given for the pictures g.
   python3 -B columns.py export             raw/columns -> columns/<race-gender>.json"""
 import os, json, re, sys, time, glob, threading
 from fxlib import *; import question as Q
-HERE = os.path.dirname(os.path.abspath(__file__)); OUT = HERE + '/raw/columns'; os.makedirs(OUT, exist_ok=True)
+HERE = os.path.dirname(os.path.abspath(__file__)); OUT = HERE + '/raw/' + os.environ.get('COLUMNS', 'columns'); os.makedirs(OUT, exist_ok=True)
 CELLS = ['idle', 'sad', 'leisure', 'rest', 'surprised', 'angry', 'talk', 'celebrate', 'work', 'work-b', 'windup', 'attack']
 SHAPES = {'blade': 'sword, dagger, saw, scythe', 'haft': 'axe, hammer, club, pick, broom, shovel, crook, a staff that is swung', 'point': 'spear, rapier, needle, quill, a bar that stabs', 'flexible': 'whip, chain, flail, rope', 'launcher': 'bow, crossbow, gun, sling', 'focus': 'staff, wand, orb, book or symbol used for magic', 'shield': '', 'thrown': 'bomb, throwing knife, star', 'vessel': 'bottle, jug, pot, cup, ladle, lantern, horn, flute', 'flat': 'book, tray, basket, board, cloth and anything that fits no other', 'unarmed': 'fist, foot, open casting hand', 'natural': 'claws, jaws, horns, a breath from the mouth', 'companion': 'an animal or spirit fighting beside the person'}
 ATTACKS = {'swing': '', 'thrust': '', 'slam': 'down onto the ground', 'lash': 'a whip or chain', 'push': 'a shield or something big shoved', 'strike': 'a fist, foot, horn or the body', 'claw': '', 'bite': '', 'shoot': '', 'throw': '', 'cast': '', 'breathe': '', 'creature': 'an animal or a spirit does it'}

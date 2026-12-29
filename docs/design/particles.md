@@ -1,0 +1,309 @@
+# Particles: the core document
+
+Every effect the game lays over a picture or plays in a fight, in one place: the list, what is asked of each kind of art, how the effects play, and how they sound. Asked for by the designer ("you definitely need a core particles document for this", D-1103 point 3791).
+
+**State: a proposal, waiting for the designer (29 December 2026).** Everything moving: [Every effect in the game](https://claude.ai/artifact/WgrYCm2c75AzUqHUaoV1A7). Until the list is accepted no picture is read for effects: the read of the merc and thrall sprites (E-0737, E-0738) is paused, since the list is part of its question.
+
+**Where the rest is:** which art gets its look and how far it is: [effect-points.md](effect-points.md). The columns of the sprites' table: [sprite-columns.md](sprite-columns.md). Weapon trails and what flies: effect-points.md and [presentation.md](presentation.md) "Effects". The six damage colours: [damage-types.md](damage-types.md). How a hit becomes a timed beat (trails, projectiles, impacts, attachments): [unit-effects-system](unit-effects-system.artifact.html), still right for v6. v5's stand-ins: `v5/src/web/stage/particles.js`.
+
+## 1. The rules
+
+1. **One list** (point 236). Tables, vision questions and the game use the same words from [`particles.json`](particles.json); there is never a second list. A row is changed in E-0741 `list.py`, which writes the json and the tables below.
+2. **The table says what, a cheap look says where, code does the rest** (point 3779).
+3. **A kind is one motion.** Its colour, size and strength (faint, normal, bright) come from the picture (point 259), so blue fire is `flame` in blue and honey is `drips` in gold.
+4. **All the while, or in a burst.** A burst belongs to a stroke, a touch or a landing. On a still picture code drops a kind that only bursts, unless it is marked "while somebody works".
+5. **What gives light, lights the room.** The list says which kinds do; no separate question about lamps. Flames and glows grow stronger towards night.
+6. **Most pictures need little.** Plain metal, cloth and skin have nothing. `glint` is for treasure, `breath` for the cold only: without these limits Haiku gave them to 1,315 and 4,820 of the curios' effects.
+7. **A word of its own.** When nothing on the list fits, the AI writes "other: " and one or two words, and it is looked at before the set is finished.
+8. **Pictures are never drawn for the effects** (point 229), and what the game adds is not painted in ([sprite-columns.md](sprite-columns.md) part 1).
+
+## 2. The list an AI picks from
+
+<!-- kinds -->
+
+**Fire and heat**
+
+| Kind | On a picture | What moves | Plays | Light | On people | Sound |
+|---|---|---|---|---|---|---|
+| `flame` | a torch, candle, campfire, anything on fire | flickering tongues and a warm light | all the while | yes | yes | `room-fire` |
+| `embers` | glowing coals, a stirred fire, a forge | small glowing bits rise and go out | both | yes | yes | `room-fire` |
+| `sparks` | metal on metal or stone, a grindstone | bright bits fly and die at once | both | yes | yes |  |
+| `smoke` | a pipe, incense, a fire just out, something smouldering | a slow plume that spreads | all the while |  | yes |  |
+| `steam` | hot food or drink, a kettle, a hot bath | white puffs, quick and soon gone | all the while |  | yes | `room-steam` |
+| `ash` | a burnt or burning place | grey flakes sink slowly | all the while |  |  |  |
+| `lava` | molten rock or metal | a breathing glow, slow blobs | all the while | yes |  | `room-lava` |
+| `heat` | the air over a furnace, lava or desert | the picture behind wavers | all the while |  |  |  |
+
+**Light**
+
+| Kind | On a picture | What moves | Plays | Light | On people | Sound |
+|---|---|---|---|---|---|---|
+| `glow` | something that is itself a light: a lantern, a lit window, a halo, a rune, a glowing plant or crystal | a steady light that breathes a little | all the while | yes | yes |  |
+| `rays` | a beam of sun, moon or coloured light falling in | slanting light with dust floating in it | all the while | yes |  |  |
+| `glint` | treasure or a gem that is the point of the picture, never plain metal | a small star flashes here and there | all the while | yes | yes |  |
+| `stars` | a night sky, or little stars as magic or decoration | they twinkle | all the while | yes | yes |  |
+
+**Water**
+
+| Kind | On a picture | What moves | Plays | Light | On people | Sound |
+|---|---|---|---|---|---|---|
+| `ripples` | a pool, pond, sea or basin that is still | light plays on the surface | all the while |  |  | `room-water` |
+| `flow` | a stream, a river, a waterfall, a running tap or fountain | streaks run along with the water | all the while |  |  | `room-water` |
+| `spray` | the foot of a waterfall, waves on rocks | white drops thrown up | all the while |  |  | `room-water` |
+| `drips` | water, wax, honey, ink, slime or any liquid that drips | drops form, fall and land | all the while |  | yes | `room-drips` |
+| `splash` | a liquid that is hit, stirred, poured into or stepped in | drops leap up once | burst |  | yes |  |
+| `bubbles` | soap, a brew, a bog, beer foam | they rise and pop | all the while |  | yes | `room-bubbles` |
+| `mist` | fog over water, a cave or a graveyard floor | a pale band drifts low | all the while |  |  |  |
+
+**Cold**
+
+| Kind | On a picture | What moves | Plays | Light | On people | Sound |
+|---|---|---|---|---|---|---|
+| `frost` | ice or something icy | cold air sinks from it, tiny glitter | all the while |  | yes |  |
+| `snow` | snow blown off something, or stirred | flakes whirl | both |  | yes |  |
+| `breath` | breath that can be seen in the cold, never otherwise | a small puff, in and out | all the while |  | yes |  |
+
+**Plants and animals**
+
+| Kind | On a picture | What moves | Plays | Light | On people | Sound |
+|---|---|---|---|---|---|---|
+| `leaves` | a tree, a bush, herbs being cut | leaves sail down | both |  | yes |  |
+| `petals` | flowers, a blossoming tree | petals sail down | both |  | yes |  |
+| `straw` | hay, straw, grass, chaff | light stalks scatter | burst |  | yes |  |
+| `seeds` | grain, rice, nuts, beans, beads | small hard bits bounce and roll | burst |  | yes |  |
+| `feathers` | a bird, a pillow, feathered clothes shaken | they rock from side to side as they sink | both |  | yes |  |
+| `hair` | hair being cut, fur or wool being combed | tufts drift down | burst |  | yes |  |
+| `spores` | mushrooms, pollen, rot | tiny dots float up | all the while |  | yes |  |
+| `fireflies` | a meadow, reeds or a garden in the dark | tiny lights blink and wander | all the while | yes | yes |  |
+| `flies` | bees, wasps, flies, gnats | dark dots buzz round one spot | all the while |  | yes | `room-swarm` |
+| `butterflies` | butterflies, moths | two or three flutter about | all the while |  | yes |  |
+| `birds` | bats, crows or gulls far off | small dark shapes cross | all the while |  |  |  |
+
+**Dust and bits**
+
+| Kind | On a picture | What moves | Plays | Light | On people | Sound |
+|---|---|---|---|---|---|---|
+| `dust` | sweeping, beating, stamping, landing, an old dry place | a soft puff that settles | both |  | yes |  |
+| `sand` | dry sand that is poured, dug or blown | fine grains run and trail | both |  | yes |  |
+| `earth` | digging, mud, a plant pulled up | clods jump and fall back | burst |  | yes |  |
+| `flour` | flour, powder, salt, sugar, chalk | a white cloud | burst |  | yes |  |
+| `wood chips` | an axe, saw, plane or knife on wood | chips and curls fly off | burst |  | yes |  |
+| `stone chips` | a pick or chisel on rock | chips fly off | burst |  | yes |  |
+| `grit` | a cracked ceiling, a leaning wall, a loose rock heap | a little falls now and then | all the while |  |  |  |
+| `shards` | glass, pottery or ice that breaks | sharp bits fly and fall | burst |  | yes |  |
+| `threads` | cloth, yarn, lace or rope being cut, torn or shaken | short ends float down | burst |  | yes |  |
+| `paper` | loose pages, cards, confetti, ribbons | sheets turn over as they fall | both |  | yes |  |
+| `coins` | coins tossed, poured or counted | they spin, fall and bounce | burst |  | yes |  |
+| `crumbs` | food being eaten, cut or thrown | bits drop | burst |  | yes |  |
+
+**Magic**
+
+| Kind | On a picture | What moves | Plays | Light | On people | Sound |
+|---|---|---|---|---|---|---|
+| `magic` | a spell, a blessing, an enchanted thing | sparkles in the colour of the magic | both | yes | yes |  |
+| `lightning` | storm magic, a charged coil | small arcs jump | both | yes | yes | `room-arcs` |
+| `wisps` | a ghost, a soul, a will-o'-the-wisp | pale lights swim about | all the while | yes | yes |  |
+| `shadow` | living darkness, a rift, a dark altar | dark smoke seeps out | all the while |  | yes |  |
+| `curse` | a spell that binds or controls, a cursed thing | dark signs turn round it | all the while |  | yes |  |
+
+**Body and feelings**
+
+| Kind | On a picture | What moves | Plays | Light | On people | Sound |
+|---|---|---|---|---|---|---|
+| `sleep` | somebody asleep | Z, z, z over the head | all the while |  | yes |  |
+| `music` | somebody sings or plays, a music box | notes float up | all the while |  | yes |  |
+| `hearts` | a kiss, somebody plainly in love | small hearts float up | all the while |  | yes |  |
+| `dizzy` | somebody dizzy or knocked silly | little stars circle the head | all the while |  | yes |  |
+| `tears` | somebody crying | drops run and fall | all the while |  | yes |  |
+| `sweat` | heavy work, great heat, fear | a drop or two fly off | all the while |  | yes |  |
+
+**Danger**
+
+| Kind | On a picture | What moves | Plays | Light | On people | Sound |
+|---|---|---|---|---|---|---|
+| `poison` | poison, acid, a foul smell, a toxic vat | sick green vapour curls | all the while |  | yes |  |
+| `blood` | a fresh wound, a butcher's hook | slow dark drops | all the while |  | yes |  |
+
+<!-- /kinds -->
+
+*Left out:* explosions and hits (made by the game, section 4), portals and cobwebs (too rare in the texts), blushes and anger marks (the artist draws faces).
+
+**How it was made (E-0741):** v5's 39 kinds and the 37 of the sprites merged; words counted in 93,489 texts (sprites, rooms, curios, fort rooms, decorations); 1,000 texts by chance read by Haiku with no list shown, to see what it names by itself (new from that: threads, shards, straw, seeds); the lists of Minecraft, Terraria and Darkest Dungeon 2 (new: stars, butterflies, hearts, dizzy). RimWorld's and Stardew's own lists could not be read. Tried on 32 people and 19 rooms and curios: nothing fell outside it.
+
+## 3. What is asked of each kind of art
+
+| Art | The table says | The look marks |
+|---|---|---|
+| Mercs and thralls | held, struck, thrown, poured, others, in the air, heard; which effects | [effect-points.md](effect-points.md): body, hands, ends of weapons, trails, eyes, what hangs, each effect's place |
+| Envoys | the same (the designer: "envoys only the sprite i think and its just a merc sprite so use the same rule") | the same, on the sprite only |
+| Enemies | the same | the same, for their own layout |
+| Quest rooms | which effects | each effect's place, size, colour, strength; up to four things that sway |
+| Fort rooms | which effects; which run only while somebody works | the same as quest rooms; in other seasons only what differs |
+| Curios | which effects before and after; what each skill sets off | only pictures where the table names one that is not marked yet; marks the table does not know are dropped |
+| Decorations | which effects (already in their list) | their place |
+| Backgrounds of the reveal, title, world map | nothing | as quest rooms |
+| The fort's outside | nothing | torches; chimneys, windows and the flag are known, roof edges are code |
+| Lands | what lives there ([land-and-sky.md](land-and-sky.md) "Polish for v6") | painted masks |
+
+- **Where rain and snow fall is not asked** (the designer: "id ont think its necessary? its already magenta right so itll just be in panorama?"). In the fort the openings are cut out and the weather is the panorama's. In a quest room the table's `cover` decides: outdoors it falls over the whole room, indoors not at all, half covered only behind the people (*Claude's*).
+- **The question for rooms and things:** `LOOK` in E-0741 `places.py`, with a grid of percents over the picture. Tried on 8 rooms: about 5 of 48 places wrong, a few lamps missed. To add before the big read: up to 14 places instead of 8, and code that checks a light is brighter than what is round it.
+
+## 4. What the game plays by itself
+
+No picture is looked at for these; the places are known. *The looks are Claude's; the designer sees them moving before they are final.*
+
+### In a fight
+
+<!-- states -->
+
+| What happens | Where | What is seen | Sound |
+|---|---|---|---|
+| **Hit** | chest | a burst in the damage type's colour (steel, orange-red, ice blue, strong blue, purple, gold) | `land-<weapon>` |
+| **Critical hit** | chest | the same, with the accepted comic lines | `crit` |
+| **Blocked** | the shield or front hand | sparks, no burst | `hit-metal` |
+| **Harm over time** | chest | by damage type: bleeding, burning, freezing, crackling, withering, a gold brand | `debuff-poison` |
+| **Stunned** | over the head | dizzy stars | `debuff-stun` |
+| **Weakened** | round the body | a dull violet haze sinks down | `debuff-weaken` |
+| **Marked** | over the head | a red mark | `debuff-mark` |
+| **Guarded, warded** | in front of the body | a pale shield of light, flashes when hit | `ward` |
+| **Stronger, faster** | the ground and up | gold streaks rise | `buff` |
+| **Healed** | chest | green-gold sparkles rise | `heal` |
+| **Stands up again** | the ground | a gold ring and a column of light | `heal` |
+| **Falls** | the ground | a puff of dust; coins if it had any | `voice, body` |
+
+<!-- /states -->
+
+### What a quest's enemies can do
+
+<!-- traits -->
+
+| Trait | Where | What is seen | Sound |
+|---|---|---|---|
+| **Regenerating** | chest | green sparkles, always |  |
+| **Vampiric** | from the victim to the enemy | red drops fly back on each hit |  |
+| **Evasive** | the whole body | leaves an afterimage while its dodge is ready |  |
+| **Thorns** | round the body | a ring of thorns flashes when hit up close |  |
+| **Mirrored** | in front | a glassy pane flashes when hit by magic |  |
+| **Volatile** | chest | an unsteady orange glow, a blast on death | `bomb` |
+| **Ethereal** | the whole body | half see-through, trailing mist |  |
+| **Venomous** | its weapon | green drips; the victim gets the harm over time | `debuff-poison` |
+| **Ambush** | the squad's feet | dark hands of shadow hold them for the first seconds | `debuff-weaken` |
+| **Boss** | the ground | a slow dark-red ring | `boss-death` |
+| **Undying** | chest | a violet flame that lights again when it rises |  |
+| **Ironclad** | the outline | dull steel shine, sparks on every hit | `hit-metal` |
+| **Frenzied** | the head | red steam |  |
+| **Herculean** | the ground | cracks and dust at each step |  |
+| **Fire-, Frost-, Storm-touched** | its weapon | the weapon glows in that colour |  |
+| **Iron-, Hex-, Radiant-skinned** | the outline | a thin shine: steel, purple, gold |  |
+
+<!-- /traits -->
+
+### Battle items
+
+<!-- items -->
+
+| Item | Where | What is seen | Sound |
+|---|---|---|---|
+| **Climbing rope, Map** | before a check | no particles; the item's card shows | `rustle` |
+| **Whetstone** | the weapon, once as the first fight opens | sparks run along the edge | `work-grind` |
+| **Padded jack** | chest, once as the first fight opens | a puff of dust | `work-cloth` |
+| **Healing draught** | the drinker | green-gold sparkles rise | `heal` |
+| **Smelling salts** | the head of the fallen | a white puff, then stands up again | `heal` |
+| **4 coatings: Venom, Corrosive, Soulbane, Melting** | the weapon, all quest | slow drips: green, yellow, pale blue, orange | `debuff-poison` |
+| **Withering rite, Null ward, Vigil charm** | over the squad, as the fight opens | a ring of signs that closes: black-green, silver, gold | `ward` |
+| **3 ward scrolls: Fire, Frost, Storm** | in front of the squad | a pane of light in that colour, flashes when it stops a hit | `ward` |
+| **3 bombs: Shrapnel, Spirit, Dark** | from the thrower's hand to every enemy | one arc, one blast: iron bits and smoke, gold light, purple smoke | `bomb` |
+| **Turn undead scroll** | over the enemies, as the fight opens | a beam of gold light | `cast-spirit` |
+| **Chilling elixir** | over the enemies | frost sinks on them | `cast-frost` |
+| **Blinding smoke** | over the enemies | a cloud of dark smoke that thins | `bomb` |
+
+<!-- /items -->
+
+### Weather
+
+<!-- weather -->
+
+| Weather | Where | What is seen | Sound |
+|---|---|---|---|
+| **Rain** | outdoors and roofs | slanting streaks, splashes, drips from the edges | `wx:rain` |
+| **Downpour** | outdoors and roofs | thick streaks, puddles jump, a grey light | `wx:downpour` |
+| **Thunderstorm** | outdoors and roofs | a downpour with lightning far off | `wx:storm` |
+| **Snow** | outdoors and roofs | slow flakes, breath shows | `wx:snowfall` |
+| **Blizzard** | outdoors and roofs | flakes driven sideways, far things vanish | `wx:blizzard` |
+| **Cold snap** | everywhere | glitter in the air, breath shows | `wx:cold` |
+| **Fog** | outdoors | a pale veil, thicker far away | `wx:fog` |
+| **Sandstorm** | outdoors | sand streams sideways, ochre light | `wx:sandstorm` |
+| **Ashfall** | outdoors | grey flakes, smoky light | `wx:ashfall` |
+| **Dust** | quests only | dust blows low over the ground | `wx:dusty` |
+| **Smoke** | quests only | smoke drifts across, warm light | `wx:smoky` |
+| **Gloom** | quests only | dark mist creeps along the ground | `wx:gloom` |
+
+<!-- /weather -->
+
+### Footsteps, by the room's ground
+
+<!-- footsteps -->
+
+| Ground | Where | What is seen | Sound |
+|---|---|---|---|
+| **Stone, wood, metal, cloth** | the feet | nothing | `step-<ground>` |
+| **Dirt, gravel** | the feet | a little dust | `step-<ground>` |
+| **Sand** | the feet | grains kicked back | `step-<ground>` |
+| **Grass** | the feet | a blade or two | `step-<ground>` |
+| **Mud** | the feet | a small dark splash | `step-<ground>` |
+| **Water** | the feet | a splash and a ring | `step-<ground>` |
+| **Snow** | the feet | a puff of snow | `step-<ground>` |
+
+<!-- /footsteps -->
+
+### Building and digging
+
+<!-- building -->
+
+| What | Where | What is seen | Sound |
+|---|---|---|---|
+| **Building a room** | its frame | wood chips and dust while they hammer; dust as the cloth comes off | `build-tools, build-off` |
+| **A room, floor or roof lands** | its lower edge | dust to both sides | `build-land` |
+| **Digging a room out** | the rock face | stone chips, then earth bursts out | `work-pick, build-earth` |
+| **Raising a room's tier** | its frame | as building, then a glint over the new room | `build-tools, level-up` |
+| **Setting down a decoration** | its foot | a small puff | `assign` |
+
+<!-- /building -->
+
+### Moments on the screen
+
+<!-- moments -->
+
+| Moment | Where | What is seen | Sound |
+|---|---|---|---|
+| **Level up, a skill grows** | the unit's card and the unit | gold streaks rise | `level-up` |
+| **Coins come in or go out** | from the thing to the counter | coins fly over | `coins` |
+| **A goal is finished** | its picture | confetti, once | `pass` |
+| **A chest opens** | the chest | light and glints in the colour of its stars | `loot-<stars>` |
+| **Opening an unknown** | the cover | the drawn cover bursts, then dust | `cover-burst-<stuff>` |
+| **The paper arrives** | the newspaper | no particles: it unfurls | `paper` |
+| **A stamp or a signature** | the paper | ink dots | `stamp` |
+| **A couple is formed** | between the two | hearts, once | `heal` |
+| **Somebody leaves or dies** | their card | petals sink, once | `fail` |
+| **A raid is coming** | the edge of the screen | smoke and embers from the side it comes from | `thunder` |
+
+<!-- /moments -->
+
+## 5. Sound
+
+- **A fort room is heard only when the camera is close to it, or while its building's menu is open** (the designer: "sound effects in particular should work like in rimworld, its only when you zoom in there or opening their production buildings"). From afar only the land and the weather. Details: [sound.md](sound.md) "The fort".
+- **A room's own sound comes from its effects** (the Sound column above): at most one, the first of lava, fire, water, steam, bubbles, drips, swarm, arcs, as on the quests. The people working there sound by their own word, each blow, there and back, or all the while.
+- An effect with no sound in the list is silent.
+
+## 6. In Godot
+
+- One particle scene for each kind, taking a box, a colour and a strength; textured GPU particles, bloom, as E-0397 (point 195). An effect lies on its own picture's layer, under whatever stands in front (point 241).
+- **Settings** (*Claude's*): effects full, half or off; half also halves the numbers. The states of a fight stay readable with effects off, by their pills.
+- **Limits** (*Claude's*, to be measured): only what is on the screen runs; from afar the fort keeps its lights and smoke and drops the rest.
+
+## 7. Next
+
+1. The designer accepts the list and section 3.
+2. The sprites' columns and the read start again (E-0738, folder 1), with the new list.
+3. Columns, then the look, for quest rooms and fort rooms; then curios.
+4. Section 4 as a moving demo, with the weapons' effects.

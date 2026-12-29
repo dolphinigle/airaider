@@ -1,0 +1,1217 @@
+{
+ "note": "The one list of effects of v6 (docs/design/particles.md). kinds: what an AI may name on a picture; the rest is played by the game at places it knows.",
+ "kinds": [
+  {
+   "name": "flame",
+   "family": "Fire and heat",
+   "hint": "a torch, candle, campfire, anything on fire",
+   "seen": "flickering tongues and a warm light",
+   "sprites": true,
+   "places": true,
+   "plays": "all the while",
+   "light": true,
+   "sound": "room-fire",
+   "color": "#ff9a3c",
+   "demo": "flame"
+  },
+  {
+   "name": "embers",
+   "family": "Fire and heat",
+   "hint": "glowing coals, a stirred fire, a forge",
+   "seen": "small glowing bits rise and go out",
+   "sprites": true,
+   "places": true,
+   "plays": "both",
+   "light": true,
+   "sound": "room-fire",
+   "color": "#ff6a2a",
+   "demo": "rise"
+  },
+  {
+   "name": "sparks",
+   "family": "Fire and heat",
+   "hint": "metal on metal or stone, a grindstone",
+   "seen": "bright bits fly and die at once",
+   "sprites": true,
+   "places": true,
+   "plays": "both",
+   "light": true,
+   "sound": "",
+   "color": "#ffd27a",
+   "demo": "burst"
+  },
+  {
+   "name": "smoke",
+   "family": "Fire and heat",
+   "hint": "a pipe, incense, a fire just out, something smouldering",
+   "seen": "a slow plume that spreads",
+   "sprites": true,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "",
+   "color": "#9b9b9b",
+   "demo": "plume"
+  },
+  {
+   "name": "steam",
+   "family": "Fire and heat",
+   "hint": "hot food or drink, a kettle, a hot bath",
+   "seen": "white puffs, quick and soon gone",
+   "sprites": true,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "room-steam",
+   "color": "#eef2f5",
+   "demo": "plume"
+  },
+  {
+   "name": "ash",
+   "family": "Fire and heat",
+   "hint": "a burnt or burning place",
+   "seen": "grey flakes sink slowly",
+   "sprites": false,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "",
+   "color": "#b0a59d",
+   "demo": "fall"
+  },
+  {
+   "name": "lava",
+   "family": "Fire and heat",
+   "hint": "molten rock or metal",
+   "seen": "a breathing glow, slow blobs",
+   "sprites": false,
+   "places": true,
+   "plays": "all the while",
+   "light": true,
+   "sound": "room-lava",
+   "color": "#ff5a1a",
+   "demo": "blob"
+  },
+  {
+   "name": "heat",
+   "family": "Fire and heat",
+   "hint": "the air over a furnace, lava or desert",
+   "seen": "the picture behind wavers",
+   "sprites": false,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "",
+   "color": "#ffe3b8",
+   "demo": "waver"
+  },
+  {
+   "name": "glow",
+   "family": "Light",
+   "hint": "something that is itself a light: a lantern, a lit window, a halo, a rune, a glowing plant or crystal",
+   "seen": "a steady light that breathes a little",
+   "sprites": true,
+   "places": true,
+   "plays": "all the while",
+   "light": true,
+   "sound": "",
+   "color": "#ffc874",
+   "demo": "glow"
+  },
+  {
+   "name": "rays",
+   "family": "Light",
+   "hint": "a beam of sun, moon or coloured light falling in",
+   "seen": "slanting light with dust floating in it",
+   "sprites": false,
+   "places": true,
+   "plays": "all the while",
+   "light": true,
+   "sound": "",
+   "color": "#fff1c4",
+   "demo": "beam"
+  },
+  {
+   "name": "glint",
+   "family": "Light",
+   "hint": "treasure or a gem that is the point of the picture, never plain metal",
+   "seen": "a small star flashes here and there",
+   "sprites": true,
+   "places": true,
+   "plays": "all the while",
+   "light": true,
+   "sound": "",
+   "color": "#fff4c2",
+   "demo": "twinkle"
+  },
+  {
+   "name": "stars",
+   "family": "Light",
+   "hint": "a night sky, or little stars as magic or decoration",
+   "seen": "they twinkle",
+   "sprites": true,
+   "places": true,
+   "plays": "all the while",
+   "light": true,
+   "sound": "",
+   "color": "#e8ecff",
+   "demo": "twinkle"
+  },
+  {
+   "name": "ripples",
+   "family": "Water",
+   "hint": "a pool, pond, sea or basin that is still",
+   "seen": "light plays on the surface",
+   "sprites": false,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "room-water",
+   "color": "#d9f2ff",
+   "demo": "ripple"
+  },
+  {
+   "name": "flow",
+   "family": "Water",
+   "hint": "a stream, a river, a waterfall, a running tap or fountain",
+   "seen": "streaks run along with the water",
+   "sprites": false,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "room-water",
+   "color": "#cfeeff",
+   "demo": "stream"
+  },
+  {
+   "name": "spray",
+   "family": "Water",
+   "hint": "the foot of a waterfall, waves on rocks",
+   "seen": "white drops thrown up",
+   "sprites": false,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "room-water",
+   "color": "#ffffff",
+   "demo": "fountain"
+  },
+  {
+   "name": "drips",
+   "family": "Water",
+   "hint": "water, wax, honey, ink, slime or any liquid that drips",
+   "seen": "drops form, fall and land",
+   "sprites": true,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "room-drips",
+   "color": "#bfe3ff",
+   "demo": "drip"
+  },
+  {
+   "name": "splash",
+   "family": "Water",
+   "hint": "a liquid that is hit, stirred, poured into or stepped in",
+   "seen": "drops leap up once",
+   "sprites": true,
+   "places": true,
+   "plays": "burst",
+   "light": false,
+   "sound": "",
+   "color": "#bfe3ff",
+   "demo": "burst"
+  },
+  {
+   "name": "bubbles",
+   "family": "Water",
+   "hint": "soap, a brew, a bog, beer foam",
+   "seen": "they rise and pop",
+   "sprites": true,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "room-bubbles",
+   "color": "#d5f0ff",
+   "demo": "bubble"
+  },
+  {
+   "name": "mist",
+   "family": "Water",
+   "hint": "fog over water, a cave or a graveyard floor",
+   "seen": "a pale band drifts low",
+   "sprites": false,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "",
+   "color": "#dfe8f0",
+   "demo": "band"
+  },
+  {
+   "name": "frost",
+   "family": "Cold",
+   "hint": "ice or something icy",
+   "seen": "cold air sinks from it, tiny glitter",
+   "sprites": true,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "",
+   "color": "#cfeeff",
+   "demo": "sink"
+  },
+  {
+   "name": "snow",
+   "family": "Cold",
+   "hint": "snow blown off something, or stirred",
+   "seen": "flakes whirl",
+   "sprites": true,
+   "places": true,
+   "plays": "both",
+   "light": false,
+   "sound": "",
+   "color": "#ffffff",
+   "demo": "fall"
+  },
+  {
+   "name": "breath",
+   "family": "Cold",
+   "hint": "breath that can be seen in the cold, never otherwise",
+   "seen": "a small puff, in and out",
+   "sprites": true,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "",
+   "color": "#ffffff",
+   "demo": "puff"
+  },
+  {
+   "name": "leaves",
+   "family": "Plants and animals",
+   "hint": "a tree, a bush, herbs being cut",
+   "seen": "leaves sail down",
+   "sprites": true,
+   "places": true,
+   "plays": "both",
+   "light": false,
+   "sound": "",
+   "color": "#9bb35a",
+   "demo": "fall"
+  },
+  {
+   "name": "petals",
+   "family": "Plants and animals",
+   "hint": "flowers, a blossoming tree",
+   "seen": "petals sail down",
+   "sprites": true,
+   "places": true,
+   "plays": "both",
+   "light": false,
+   "sound": "",
+   "color": "#f4a9c8",
+   "demo": "fall"
+  },
+  {
+   "name": "straw",
+   "family": "Plants and animals",
+   "hint": "hay, straw, grass, chaff",
+   "seen": "light stalks scatter",
+   "sprites": true,
+   "places": true,
+   "plays": "burst",
+   "light": false,
+   "sound": "",
+   "color": "#d8bf6a",
+   "demo": "fall"
+  },
+  {
+   "name": "seeds",
+   "family": "Plants and animals",
+   "hint": "grain, rice, nuts, beans, beads",
+   "seen": "small hard bits bounce and roll",
+   "sprites": true,
+   "places": true,
+   "plays": "burst",
+   "light": false,
+   "sound": "",
+   "color": "#c9a25a",
+   "demo": "bounce"
+  },
+  {
+   "name": "feathers",
+   "family": "Plants and animals",
+   "hint": "a bird, a pillow, feathered clothes shaken",
+   "seen": "they rock from side to side as they sink",
+   "sprites": true,
+   "places": true,
+   "plays": "both",
+   "light": false,
+   "sound": "",
+   "color": "#f3efe6",
+   "demo": "fall"
+  },
+  {
+   "name": "hair",
+   "family": "Plants and animals",
+   "hint": "hair being cut, fur or wool being combed",
+   "seen": "tufts drift down",
+   "sprites": true,
+   "places": true,
+   "plays": "burst",
+   "light": false,
+   "sound": "",
+   "color": "#a9805a",
+   "demo": "fall"
+  },
+  {
+   "name": "spores",
+   "family": "Plants and animals",
+   "hint": "mushrooms, pollen, rot",
+   "seen": "tiny dots float up",
+   "sprites": true,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "",
+   "color": "#d7e38a",
+   "demo": "rise"
+  },
+  {
+   "name": "fireflies",
+   "family": "Plants and animals",
+   "hint": "a meadow, reeds or a garden in the dark",
+   "seen": "tiny lights blink and wander",
+   "sprites": true,
+   "places": true,
+   "plays": "all the while",
+   "light": true,
+   "sound": "",
+   "color": "#e6ff7a",
+   "demo": "wander"
+  },
+  {
+   "name": "flies",
+   "family": "Plants and animals",
+   "hint": "bees, wasps, flies, gnats",
+   "seen": "dark dots buzz round one spot",
+   "sprites": true,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "room-swarm",
+   "color": "#2a2622",
+   "demo": "swarm"
+  },
+  {
+   "name": "butterflies",
+   "family": "Plants and animals",
+   "hint": "butterflies, moths",
+   "seen": "two or three flutter about",
+   "sprites": true,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "",
+   "color": "#e8944a",
+   "demo": "wander"
+  },
+  {
+   "name": "birds",
+   "family": "Plants and animals",
+   "hint": "bats, crows or gulls far off",
+   "seen": "small dark shapes cross",
+   "sprites": false,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "",
+   "color": "#1f1f26",
+   "demo": "flock"
+  },
+  {
+   "name": "dust",
+   "family": "Dust and bits",
+   "hint": "sweeping, beating, stamping, landing, an old dry place",
+   "seen": "a soft puff that settles",
+   "sprites": true,
+   "places": true,
+   "plays": "both",
+   "light": false,
+   "sound": "",
+   "color": "#cdb89a",
+   "demo": "puff"
+  },
+  {
+   "name": "sand",
+   "family": "Dust and bits",
+   "hint": "dry sand that is poured, dug or blown",
+   "seen": "fine grains run and trail",
+   "sprites": true,
+   "places": true,
+   "plays": "both",
+   "light": false,
+   "sound": "",
+   "color": "#dcbc7c",
+   "demo": "fall"
+  },
+  {
+   "name": "earth",
+   "family": "Dust and bits",
+   "hint": "digging, mud, a plant pulled up",
+   "seen": "clods jump and fall back",
+   "sprites": true,
+   "places": true,
+   "plays": "burst",
+   "light": false,
+   "sound": "",
+   "color": "#6b4a2e",
+   "demo": "bounce"
+  },
+  {
+   "name": "flour",
+   "family": "Dust and bits",
+   "hint": "flour, powder, salt, sugar, chalk",
+   "seen": "a white cloud",
+   "sprites": true,
+   "places": true,
+   "plays": "burst",
+   "light": false,
+   "sound": "",
+   "color": "#fbf7ee",
+   "demo": "puff"
+  },
+  {
+   "name": "wood chips",
+   "family": "Dust and bits",
+   "hint": "an axe, saw, plane or knife on wood",
+   "seen": "chips and curls fly off",
+   "sprites": true,
+   "places": true,
+   "plays": "burst",
+   "light": false,
+   "sound": "",
+   "color": "#c98f52",
+   "demo": "bounce"
+  },
+  {
+   "name": "stone chips",
+   "family": "Dust and bits",
+   "hint": "a pick or chisel on rock",
+   "seen": "chips fly off",
+   "sprites": true,
+   "places": true,
+   "plays": "burst",
+   "light": false,
+   "sound": "",
+   "color": "#9a958c",
+   "demo": "bounce"
+  },
+  {
+   "name": "grit",
+   "family": "Dust and bits",
+   "hint": "a cracked ceiling, a leaning wall, a loose rock heap",
+   "seen": "a little falls now and then",
+   "sprites": false,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "",
+   "color": "#8a7f72",
+   "demo": "drip"
+  },
+  {
+   "name": "shards",
+   "family": "Dust and bits",
+   "hint": "glass, pottery or ice that breaks",
+   "seen": "sharp bits fly and fall",
+   "sprites": true,
+   "places": true,
+   "plays": "burst",
+   "light": false,
+   "sound": "",
+   "color": "#cfe9f2",
+   "demo": "bounce"
+  },
+  {
+   "name": "threads",
+   "family": "Dust and bits",
+   "hint": "cloth, yarn, lace or rope being cut, torn or shaken",
+   "seen": "short ends float down",
+   "sprites": true,
+   "places": true,
+   "plays": "burst",
+   "light": false,
+   "sound": "",
+   "color": "#c86a7a",
+   "demo": "fall"
+  },
+  {
+   "name": "paper",
+   "family": "Dust and bits",
+   "hint": "loose pages, cards, confetti, ribbons",
+   "seen": "sheets turn over as they fall",
+   "sprites": true,
+   "places": true,
+   "plays": "both",
+   "light": false,
+   "sound": "",
+   "color": "#f6efdc",
+   "demo": "fall"
+  },
+  {
+   "name": "coins",
+   "family": "Dust and bits",
+   "hint": "coins tossed, poured or counted",
+   "seen": "they spin, fall and bounce",
+   "sprites": true,
+   "places": true,
+   "plays": "burst",
+   "light": false,
+   "sound": "",
+   "color": "#f2c14a",
+   "demo": "bounce"
+  },
+  {
+   "name": "crumbs",
+   "family": "Dust and bits",
+   "hint": "food being eaten, cut or thrown",
+   "seen": "bits drop",
+   "sprites": true,
+   "places": true,
+   "plays": "burst",
+   "light": false,
+   "sound": "",
+   "color": "#b98549",
+   "demo": "bounce"
+  },
+  {
+   "name": "magic",
+   "family": "Magic",
+   "hint": "a spell, a blessing, an enchanted thing",
+   "seen": "sparkles in the colour of the magic",
+   "sprites": true,
+   "places": true,
+   "plays": "both",
+   "light": true,
+   "sound": "",
+   "color": "#8fd3ff",
+   "demo": "rise"
+  },
+  {
+   "name": "lightning",
+   "family": "Magic",
+   "hint": "storm magic, a charged coil",
+   "seen": "small arcs jump",
+   "sprites": true,
+   "places": true,
+   "plays": "both",
+   "light": true,
+   "sound": "room-arcs",
+   "color": "#5b83ff",
+   "demo": "arc"
+  },
+  {
+   "name": "wisps",
+   "family": "Magic",
+   "hint": "a ghost, a soul, a will-o'-the-wisp",
+   "seen": "pale lights swim about",
+   "sprites": true,
+   "places": true,
+   "plays": "all the while",
+   "light": true,
+   "sound": "",
+   "color": "#c8f0ff",
+   "demo": "wander"
+  },
+  {
+   "name": "shadow",
+   "family": "Magic",
+   "hint": "living darkness, a rift, a dark altar",
+   "seen": "dark smoke seeps out",
+   "sprites": true,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "",
+   "color": "#4b2a66",
+   "demo": "plume"
+  },
+  {
+   "name": "curse",
+   "family": "Magic",
+   "hint": "a spell that binds or controls, a cursed thing",
+   "seen": "dark signs turn round it",
+   "sprites": true,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "",
+   "color": "#8a4fb0",
+   "demo": "orbit"
+  },
+  {
+   "name": "sleep",
+   "family": "Body and feelings",
+   "hint": "somebody asleep",
+   "seen": "Z, z, z over the head",
+   "sprites": true,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "",
+   "color": "#f4f6ff",
+   "demo": "letters"
+  },
+  {
+   "name": "music",
+   "family": "Body and feelings",
+   "hint": "somebody sings or plays, a music box",
+   "seen": "notes float up",
+   "sprites": true,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "",
+   "color": "#f6e7b2",
+   "demo": "letters"
+  },
+  {
+   "name": "hearts",
+   "family": "Body and feelings",
+   "hint": "a kiss, somebody plainly in love",
+   "seen": "small hearts float up",
+   "sprites": true,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "",
+   "color": "#ef6a86",
+   "demo": "letters"
+  },
+  {
+   "name": "dizzy",
+   "family": "Body and feelings",
+   "hint": "somebody dizzy or knocked silly",
+   "seen": "little stars circle the head",
+   "sprites": true,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "",
+   "color": "#ffe27a",
+   "demo": "orbit"
+  },
+  {
+   "name": "tears",
+   "family": "Body and feelings",
+   "hint": "somebody crying",
+   "seen": "drops run and fall",
+   "sprites": true,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "",
+   "color": "#a9dcff",
+   "demo": "drip"
+  },
+  {
+   "name": "sweat",
+   "family": "Body and feelings",
+   "hint": "heavy work, great heat, fear",
+   "seen": "a drop or two fly off",
+   "sprites": true,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "",
+   "color": "#cfeeff",
+   "demo": "burst"
+  },
+  {
+   "name": "poison",
+   "family": "Danger",
+   "hint": "poison, acid, a foul smell, a toxic vat",
+   "seen": "sick green vapour curls",
+   "sprites": true,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "",
+   "color": "#a9cf5a",
+   "demo": "plume"
+  },
+  {
+   "name": "blood",
+   "family": "Danger",
+   "hint": "a fresh wound, a butcher's hook",
+   "seen": "slow dark drops",
+   "sprites": true,
+   "places": true,
+   "plays": "all the while",
+   "light": false,
+   "sound": "",
+   "color": "#8a1016",
+   "demo": "drip"
+  }
+ ],
+ "weather": [
+  {
+   "name": "Rain",
+   "where": "outdoors and roofs",
+   "seen": "slanting streaks, splashes, drips from the edges",
+   "sound": "wx:rain"
+  },
+  {
+   "name": "Downpour",
+   "where": "outdoors and roofs",
+   "seen": "thick streaks, puddles jump, a grey light",
+   "sound": "wx:downpour"
+  },
+  {
+   "name": "Thunderstorm",
+   "where": "outdoors and roofs",
+   "seen": "a downpour with lightning far off",
+   "sound": "wx:storm"
+  },
+  {
+   "name": "Snow",
+   "where": "outdoors and roofs",
+   "seen": "slow flakes, breath shows",
+   "sound": "wx:snowfall"
+  },
+  {
+   "name": "Blizzard",
+   "where": "outdoors and roofs",
+   "seen": "flakes driven sideways, far things vanish",
+   "sound": "wx:blizzard"
+  },
+  {
+   "name": "Cold snap",
+   "where": "everywhere",
+   "seen": "glitter in the air, breath shows",
+   "sound": "wx:cold"
+  },
+  {
+   "name": "Fog",
+   "where": "outdoors",
+   "seen": "a pale veil, thicker far away",
+   "sound": "wx:fog"
+  },
+  {
+   "name": "Sandstorm",
+   "where": "outdoors",
+   "seen": "sand streams sideways, ochre light",
+   "sound": "wx:sandstorm"
+  },
+  {
+   "name": "Ashfall",
+   "where": "outdoors",
+   "seen": "grey flakes, smoky light",
+   "sound": "wx:ashfall"
+  },
+  {
+   "name": "Dust",
+   "where": "quests only",
+   "seen": "dust blows low over the ground",
+   "sound": "wx:dusty"
+  },
+  {
+   "name": "Smoke",
+   "where": "quests only",
+   "seen": "smoke drifts across, warm light",
+   "sound": "wx:smoky"
+  },
+  {
+   "name": "Gloom",
+   "where": "quests only",
+   "seen": "dark mist creeps along the ground",
+   "sound": "wx:gloom"
+  }
+ ],
+ "states": [
+  {
+   "name": "Hit",
+   "where": "chest",
+   "seen": "a burst in the damage type's colour (steel, orange-red, ice blue, strong blue, purple, gold)",
+   "sound": "land-<weapon>"
+  },
+  {
+   "name": "Critical hit",
+   "where": "chest",
+   "seen": "the same, with the accepted comic lines",
+   "sound": "crit"
+  },
+  {
+   "name": "Blocked",
+   "where": "the shield or front hand",
+   "seen": "sparks, no burst",
+   "sound": "hit-metal"
+  },
+  {
+   "name": "Harm over time",
+   "where": "chest",
+   "seen": "by damage type: bleeding, burning, freezing, crackling, withering, a gold brand",
+   "sound": "debuff-poison"
+  },
+  {
+   "name": "Stunned",
+   "where": "over the head",
+   "seen": "dizzy stars",
+   "sound": "debuff-stun"
+  },
+  {
+   "name": "Weakened",
+   "where": "round the body",
+   "seen": "a dull violet haze sinks down",
+   "sound": "debuff-weaken"
+  },
+  {
+   "name": "Marked",
+   "where": "over the head",
+   "seen": "a red mark",
+   "sound": "debuff-mark"
+  },
+  {
+   "name": "Guarded, warded",
+   "where": "in front of the body",
+   "seen": "a pale shield of light, flashes when hit",
+   "sound": "ward"
+  },
+  {
+   "name": "Stronger, faster",
+   "where": "the ground and up",
+   "seen": "gold streaks rise",
+   "sound": "buff"
+  },
+  {
+   "name": "Healed",
+   "where": "chest",
+   "seen": "green-gold sparkles rise",
+   "sound": "heal"
+  },
+  {
+   "name": "Stands up again",
+   "where": "the ground",
+   "seen": "a gold ring and a column of light",
+   "sound": "heal"
+  },
+  {
+   "name": "Falls",
+   "where": "the ground",
+   "seen": "a puff of dust; coins if it had any",
+   "sound": "voice, body"
+  }
+ ],
+ "traits": [
+  {
+   "name": "Regenerating",
+   "where": "chest",
+   "seen": "green sparkles, always",
+   "sound": ""
+  },
+  {
+   "name": "Vampiric",
+   "where": "from the victim to the enemy",
+   "seen": "red drops fly back on each hit",
+   "sound": ""
+  },
+  {
+   "name": "Evasive",
+   "where": "the whole body",
+   "seen": "leaves an afterimage while its dodge is ready",
+   "sound": ""
+  },
+  {
+   "name": "Thorns",
+   "where": "round the body",
+   "seen": "a ring of thorns flashes when hit up close",
+   "sound": ""
+  },
+  {
+   "name": "Mirrored",
+   "where": "in front",
+   "seen": "a glassy pane flashes when hit by magic",
+   "sound": ""
+  },
+  {
+   "name": "Volatile",
+   "where": "chest",
+   "seen": "an unsteady orange glow, a blast on death",
+   "sound": "bomb"
+  },
+  {
+   "name": "Ethereal",
+   "where": "the whole body",
+   "seen": "half see-through, trailing mist",
+   "sound": ""
+  },
+  {
+   "name": "Venomous",
+   "where": "its weapon",
+   "seen": "green drips; the victim gets the harm over time",
+   "sound": "debuff-poison"
+  },
+  {
+   "name": "Ambush",
+   "where": "the squad's feet",
+   "seen": "dark hands of shadow hold them for the first seconds",
+   "sound": "debuff-weaken"
+  },
+  {
+   "name": "Boss",
+   "where": "the ground",
+   "seen": "a slow dark-red ring",
+   "sound": "boss-death"
+  },
+  {
+   "name": "Undying",
+   "where": "chest",
+   "seen": "a violet flame that lights again when it rises",
+   "sound": ""
+  },
+  {
+   "name": "Ironclad",
+   "where": "the outline",
+   "seen": "dull steel shine, sparks on every hit",
+   "sound": "hit-metal"
+  },
+  {
+   "name": "Frenzied",
+   "where": "the head",
+   "seen": "red steam",
+   "sound": ""
+  },
+  {
+   "name": "Herculean",
+   "where": "the ground",
+   "seen": "cracks and dust at each step",
+   "sound": ""
+  },
+  {
+   "name": "Fire-, Frost-, Storm-touched",
+   "where": "its weapon",
+   "seen": "the weapon glows in that colour",
+   "sound": ""
+  },
+  {
+   "name": "Iron-, Hex-, Radiant-skinned",
+   "where": "the outline",
+   "seen": "a thin shine: steel, purple, gold",
+   "sound": ""
+  }
+ ],
+ "items": [
+  {
+   "name": "Climbing rope, Map",
+   "where": "before a check",
+   "seen": "no particles; the item's card shows",
+   "sound": "rustle"
+  },
+  {
+   "name": "Whetstone",
+   "where": "the weapon, once as the first fight opens",
+   "seen": "sparks run along the edge",
+   "sound": "work-grind"
+  },
+  {
+   "name": "Padded jack",
+   "where": "chest, once as the first fight opens",
+   "seen": "a puff of dust",
+   "sound": "work-cloth"
+  },
+  {
+   "name": "Healing draught",
+   "where": "the drinker",
+   "seen": "green-gold sparkles rise",
+   "sound": "heal"
+  },
+  {
+   "name": "Smelling salts",
+   "where": "the head of the fallen",
+   "seen": "a white puff, then stands up again",
+   "sound": "heal"
+  },
+  {
+   "name": "4 coatings: Venom, Corrosive, Soulbane, Melting",
+   "where": "the weapon, all quest",
+   "seen": "slow drips: green, yellow, pale blue, orange",
+   "sound": "debuff-poison"
+  },
+  {
+   "name": "Withering rite, Null ward, Vigil charm",
+   "where": "over the squad, as the fight opens",
+   "seen": "a ring of signs that closes: black-green, silver, gold",
+   "sound": "ward"
+  },
+  {
+   "name": "3 ward scrolls: Fire, Frost, Storm",
+   "where": "in front of the squad",
+   "seen": "a pane of light in that colour, flashes when it stops a hit",
+   "sound": "ward"
+  },
+  {
+   "name": "3 bombs: Shrapnel, Spirit, Dark",
+   "where": "from the thrower's hand to every enemy",
+   "seen": "one arc, one blast: iron bits and smoke, gold light, purple smoke",
+   "sound": "bomb"
+  },
+  {
+   "name": "Turn undead scroll",
+   "where": "over the enemies, as the fight opens",
+   "seen": "a beam of gold light",
+   "sound": "cast-spirit"
+  },
+  {
+   "name": "Chilling elixir",
+   "where": "over the enemies",
+   "seen": "frost sinks on them",
+   "sound": "cast-frost"
+  },
+  {
+   "name": "Blinding smoke",
+   "where": "over the enemies",
+   "seen": "a cloud of dark smoke that thins",
+   "sound": "bomb"
+  }
+ ],
+ "footsteps": [
+  {
+   "name": "Stone, wood, metal, cloth",
+   "where": "the feet",
+   "seen": "nothing",
+   "sound": "step-<ground>"
+  },
+  {
+   "name": "Dirt, gravel",
+   "where": "the feet",
+   "seen": "a little dust",
+   "sound": "step-<ground>"
+  },
+  {
+   "name": "Sand",
+   "where": "the feet",
+   "seen": "grains kicked back",
+   "sound": "step-<ground>"
+  },
+  {
+   "name": "Grass",
+   "where": "the feet",
+   "seen": "a blade or two",
+   "sound": "step-<ground>"
+  },
+  {
+   "name": "Mud",
+   "where": "the feet",
+   "seen": "a small dark splash",
+   "sound": "step-<ground>"
+  },
+  {
+   "name": "Water",
+   "where": "the feet",
+   "seen": "a splash and a ring",
+   "sound": "step-<ground>"
+  },
+  {
+   "name": "Snow",
+   "where": "the feet",
+   "seen": "a puff of snow",
+   "sound": "step-<ground>"
+  }
+ ],
+ "building": [
+  {
+   "name": "Building a room",
+   "where": "its frame",
+   "seen": "wood chips and dust while they hammer; dust as the cloth comes off",
+   "sound": "build-tools, build-off"
+  },
+  {
+   "name": "A room, floor or roof lands",
+   "where": "its lower edge",
+   "seen": "dust to both sides",
+   "sound": "build-land"
+  },
+  {
+   "name": "Digging a room out",
+   "where": "the rock face",
+   "seen": "stone chips, then earth bursts out",
+   "sound": "work-pick, build-earth"
+  },
+  {
+   "name": "Raising a room's tier",
+   "where": "its frame",
+   "seen": "as building, then a glint over the new room",
+   "sound": "build-tools, level-up"
+  },
+  {
+   "name": "Setting down a decoration",
+   "where": "its foot",
+   "seen": "a small puff",
+   "sound": "assign"
+  }
+ ],
+ "moments": [
+  {
+   "name": "Level up, a skill grows",
+   "where": "the unit's card and the unit",
+   "seen": "gold streaks rise",
+   "sound": "level-up"
+  },
+  {
+   "name": "Coins come in or go out",
+   "where": "from the thing to the counter",
+   "seen": "coins fly over",
+   "sound": "coins"
+  },
+  {
+   "name": "A goal is finished",
+   "where": "its picture",
+   "seen": "confetti, once",
+   "sound": "pass"
+  },
+  {
+   "name": "A chest opens",
+   "where": "the chest",
+   "seen": "light and glints in the colour of its stars",
+   "sound": "loot-<stars>"
+  },
+  {
+   "name": "Opening an unknown",
+   "where": "the cover",
+   "seen": "the drawn cover bursts, then dust",
+   "sound": "cover-burst-<stuff>"
+  },
+  {
+   "name": "The paper arrives",
+   "where": "the newspaper",
+   "seen": "no particles: it unfurls",
+   "sound": "paper"
+  },
+  {
+   "name": "A stamp or a signature",
+   "where": "the paper",
+   "seen": "ink dots",
+   "sound": "stamp"
+  },
+  {
+   "name": "A couple is formed",
+   "where": "between the two",
+   "seen": "hearts, once",
+   "sound": "heal"
+  },
+  {
+   "name": "Somebody leaves or dies",
+   "where": "their card",
+   "seen": "petals sink, once",
+   "sound": "fail"
+  },
+  {
+   "name": "A raid is coming",
+   "where": "the edge of the screen",
+   "seen": "smoke and embers from the side it comes from",
+   "sound": "thunder"
+  }
+ ]
+}

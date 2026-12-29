@@ -52,7 +52,7 @@ The game draws, moves and repeats these itself. Painted in as well, they would h
 
 ## Part 3. The lists, the wording and the tools
 
-- **The exact words an AI gets:** [`columns.md`](../../experiments/E-0738-the-sprite-question-second-version-left-and-right-waist-hidd/columns.md); the lists (kinds, attacks, flying things, 37 effects, weapon sounds, sounds), the answer's form and the code that checks every word: `columns.py` beside it. A word is added there and nowhere else.
+- **The exact words an AI gets:** [`columns.md`](../../experiments/E-0738-the-sprite-question-second-version-left-and-right-waist-hidd/columns.md); the lists (kinds, attacks, flying things, the 48 effects a person can have ([particles.md](particles.md)), weapon sounds, sounds), the answer's form and the code that checks every word: `columns.py` beside it. A word is added there and nowhere else.
 - **In the game:** the writer of the poses gets these rules with its own and answers both at once; when the player edits a pose, `columns.md` alone goes to the text model with the changed lines.
 - **Drawn already:** no sheet is drawn again for this. The archer's three arrows were lifted off her sheet by code (`lift.py`; it takes only pieces that touch nothing).
 - **How it did:** 32 people taken by chance, one Haiku call each (about 1,300 words in): all complete, every word on a list but 4 names of held things.
