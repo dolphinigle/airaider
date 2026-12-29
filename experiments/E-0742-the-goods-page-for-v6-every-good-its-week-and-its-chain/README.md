@@ -32,5 +32,7 @@ All three: a press opens the good's popup, small icons light up what is used for
 
 Measured: no overlap and nothing over its box in any layout at any week, all 198 chains. Two blind looks by Haiku: marks that covered names in a full company became symbols; after that no fault.
 
+Round 2 (point 3798), the same page: one list by building, each building with its week's sum; filters on top (out or short, running out, growing, steady, not used; the tier; what it is used for); the chain at the foot of the popup of every good. The three layouts of round 1 are in git (`git log -- mock/play`). `mock/look.mjs` measures the list under 17 filters, with and without the locked goods, and all 121 popups at the three weeks.
+
 ## Verdict
 

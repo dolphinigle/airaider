@@ -14,7 +14,12 @@ s=open(M+'/art.js').read();j=json.loads(s[s.index('{',s.index(',')):s.index('});
 g=open(P+'/mock/play/game.js').read();i=g.index("const EX=");e=g.index('const tm=');w=g.index('const uses=');body=g[:i].replace("const $=q=>document.querySelector(q),","const ")+"let good,past=[];const G=new Proxy({},{get:(_,k)=>window.G[k]});"+g[e:w]
 d=g[g.index('<div class="d w"'):];d=d[:d.index('</div></div></div>`')+len('</div></div></div>')]
 css=open(P+'/mock/play/style.css').read();css=css[css.index('#box{'):css.index('/* the goods document */')]
+css+='\n'+open('mock/play/cards.css').read()+open('mock/play/chain.css').read()
+# round 2: each kind of use a block of its own, so that they stand in two columns
+a="return l.length?`<div class=\"k\">${n}</div>`+l.map(u=>row(u,x)).join(''):''";assert a in body;body=body.replace(a,"return l.length?`<div><div class=\"k\">${n}</div>`+l.map(u=>row(u,x)).join('')+'</div>':''")
+for q,z in(("m.length?`<div class=\"k\">Made into","m.length?`<div><div class=\"k\">Made into"),("${m.map(tile).join('')}</div>`","${m.map(tile).join('')}</div></div>`"),("x.bt.length?`<div class=\"k\">Building","x.bt.length?`<div><div class=\"k\">Building"),("</span><span></span></div>`:'')","</span><span></span></div></div>`:'')")): assert body.count(q)==1,(body.count(q),q);body=body.replace(q,z)
+assert '${does(x)}' in d;d=d.replace('${does(x)}','<div class="dos">${does(x)}</div>')
 open(O+'/popup.js','w').write('(()=>{'+body+';window.POP=(g,p)=>{good=g;past=p;const x=G[good];return`'+d+'`}})();window.POPCSS='+json.dumps(css))
-for f in('data.js','page.js','style.css'): shutil.copy('mock/play/'+f,f'{O}/{f}')
+for f in('data.js','page.js','style.css','cards.css'): shutil.copy('mock/play/'+f,f'{O}/{f}')
 shutil.copy(P+'/raw/page/mw.woff2',O);shutil.copy(P+'/raw/page/i/ground.webp',O+'/i/')
 h=open('mock/play/index.html').read();open(O+'/index.html','w').write(h.replace('<script src="data.js">',''.join(f'<script src="p{n}.js"></script>' for n in range(3))+'<script src="bar.js"></script><script src="data.js">'));print(sum(os.path.getsize(O+'/'+f) for f in os.listdir(O))//1000,'KB')
