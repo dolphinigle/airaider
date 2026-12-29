@@ -470,6 +470,16 @@ No picture is looked at for these; the places are known. *The looks are Claude's
 
 ## 7. In Godot
 
+**The structure first, then the looks** (point 3800; *the parts are Claude's*):
+
+1. **One effect player for the whole game.** Fort, quests, fights, reveals and menus all ask it: this kind, here, this size, colour and strength, for this long. No screen makes particles of its own.
+2. **It reads two things:** the list (`particles.json`) and the marks of a picture (section 8). A new picture or a new enemy needs data, never code.
+3. **A fight's effects follow the record of the fight.** The simulation says who hit whom with what and what came of it; the player turns each line into a timed beat (wind-up, flight, burst, after) by section 3. Effects never decide anything, and their dice are never the simulation's.
+4. **Light, sound and motion hang on the same call:** a kind that gives light lights the room, its sound plays by section 6.
+5. **Then one fight and one room,** moving, to the designer; then all the kinds.
+
+The details:
+
 - One particle scene for each kind, taking a box, a colour and a strength; textured GPU particles, bloom, as E-0397 (point 195). An effect lies on its own picture's layer, under whatever stands in front (point 241).
 - **Settings** (*Claude's*): effects full, half or off; half also halves the numbers. The states of a fight stay readable with effects off, by their pills.
 - **Limits** (*Claude's*, to be measured): only what is on the screen runs; from afar the fort keeps its lights and smoke and drops the rest.

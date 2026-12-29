@@ -67,6 +67,13 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 ### To build
 
+**For the implementor: start with the architecture, not with a screen or an effect** (the designer, pt 3800). *The steps are Claude's, from the records they name.*
+
+1. **Read:** [D-1230](decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) (what runs where, the folders, saving, the first milestone), [D-1268](decisions/D-1268-v6-has-no-perceptible-lag-a-responsiveness-budget-and-the-en.md) (nothing ever lags), [v6-rules.md](design/v6-rules.md) (the rules), [concept-art.md](design/concept-art.md) (the screens).
+2. **Write the architecture down before the code:** the parts and what each may know, the form of every data file (pictures, places, effects, sounds, texts, balance), how pictures are loaded and let go (C40), how a screen is built from shared pieces. Then look for what is missing or does not fit together, and ask the designer only what changes the game.
+3. **Build D-1230's first milestone:** one whole week, from the fort to the report, in the game and in the text version, with final art and few contents. Its four checks decide whether to go on.
+4. **Then the rows below, one system at a time.** The effects (C42) are one system like the others: [particles.md](design/particles.md) section 7.
+
 The game itself, from the accepted screens and rules. The designer's notes that no screen shows:
 
 | | What | Notes |
