@@ -124,6 +124,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **A setting turns men or women off in the game’s pictures.** It covers enemies and curios. Your own mercs stay as they are. (273)
 - **The game is ready for translation. No text is part of a picture.** (1106, 2804)
 - **Nothing the player does may lag. This is one of v6’s main principles.** *v5: Buying tiles and placing workers lag.* (1326, 2209, 3740)
+- **Pictures that look drawn on paper never have effects: the world map, the title screen, woodcuts.** (3822)
 
 ## Already in v5, and staying
 

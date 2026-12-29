@@ -313,7 +313,8 @@ All 29 abilities of the game, for mercs and enemies alike.
 | Fort rooms | which effects; which run only while somebody works | the same as quest rooms; in other seasons only what differs |
 | Curios | which effects before and after; what each skill sets off | only pictures where the table names one that is not marked yet; marks the table does not know are dropped |
 | Decorations | done: drawn and marked by v5's names ([decorations.md](decorations.md), point 3790) | nothing more; the old names are read by the table below |
-| Backgrounds of the reveal, title, world map | nothing | as quest rooms |
+| Backgrounds of the reveal | nothing | by hand, section 9 |
+| **Art that looks drawn on paper:** the world map, the title screen, the opening story, every woodcut and drawing of the journal and the guides | nothing | **never any effect** (point 3822) |
 | The fort's outside | nothing | torches; chimneys, windows and the flag are known, roof edges are code |
 | Lands | what lives there ([land-and-sky.md](land-and-sky.md) "Polish for v6") | painted masks |
 
