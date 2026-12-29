@@ -2,6 +2,7 @@
 nice python3 mock/full.py [events enemies relics curios places people]   (sources as in packs.py; three processes, a sheet that exists is kept)"""
 import sys, os; sys.argv, A = [sys.argv[0]], sys.argv[1:]
 from packs import *; from multiprocessing import Pool
+import webp_open   # a finished picture may be WebP only
 os.makedirs('raw/page/s', exist_ok=True)
 def day(im):   # an outdoor place's sky is cut out (the game puts its own behind it): a plain pale one here
     if im.mode != 'RGBA': return im
@@ -85,7 +86,7 @@ def curios():
     o = []; P = []; bad = 0
     for p in MAP:
         q = Q[p['name']]; F = {}
-        for f in glob.glob(f'{E6}raw/cuts/{q}-[cw]*a.png'): m = re.match(r'.*-([cw])(\d+)(?:-(\d+))?-(\d)a\.png$', f); F[int(m[2] if m[4] == '1' else m[3])] = f
+        for f in glob.glob(f'{E6}raw/cuts/{q}-[cw]*a.[pw]*'): m = re.match(r'.*-([cw])(\d+)(?:-(\d+))?-(\d)a\.(?:png|webp)$', f); F[int(m[2] if m[4] == '1' else m[3])] = f
         C = LOCS[p['name']]['curios'][:13]; bad += sum(i + 1 not in F for i in range(len(C))); o.append([[c['name'], c['concept'], HOLD[c['holds'][0]][0], [[s[0], s[1]] for s in c['skills']]] for c in C]); P.append([F.get(i + 1) for i in range(13)])
     print('curios without a picture', bad); put('curios', o); paths('cu', sum(P, [])); run([(f'cu{i}', 13, 4, 150, 150, 1, 56, sum(q, [])) for i, q in enumerate(cut(P, 4))])
 STY = {'weapon-and-shield': 'Weapon and shield', 'dual-wield': 'Dual wield', 'single-weapon': 'Single weapon', 'two-handed-heavy': 'Two-handed, heavy', 'two-handed-graceful': 'Two-handed, graceful', 'animal-companion': 'Animal companion', 'spirit-nature': 'Nature'}

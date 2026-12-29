@@ -3,7 +3,7 @@ What drawn/ holds stays: the first rounds' own pictures went to the archive on 2
 import json, os, shutil
 H = os.path.dirname(os.path.abspath(__file__)); P = '/mnt/work/airaider-splash/pages/enemy2'; O = '/mnt/work/airaider-enemies-v6'
 def rows():
-    o = __import__('drawn').load(); gone = [i for i in o if not os.path.exists(f'{O}/splash/{i}.png')]; assert not gone, ('accepted pictures are missing', gone[:5])
+    o = __import__('drawn').load(); gone = [i for i in o if not any(os.path.exists(f'{O}/splash/{i}.{e}') for e in ('png', 'webp'))]; assert not gone, ('accepted pictures are missing', gone[:5])
     for d in ('pilot-fae', 'pilot-fae2', 'pilot-fae3'):   # accepted with the splash alone (D-1103 point 2735)
         T = {k: {x['id']: x for x in json.load(open(f'{H}/{d}/table/{k}.json'))} for k in ('concept', 'splash')}
         for i, x in T['concept'].items(): o.setdefault(i, {'round': d, 'concept': x, 'splash': {a: b for a, b in T['splash'][i].items() if a != 'id'}, 'sprite': {}, 'art': {}})
@@ -24,7 +24,7 @@ if __name__ == '__main__':
         os.makedirs(f'{O}/{k}', exist_ok=True)
         for i, x in R.items():
             q = f"{P}{(k == 'sheet' and x.get('sheet') or x['round'])[5:]}/out/{k}-{i}.png"
-            if (k == 'splash' or x['art']) and not os.path.exists(f'{O}/{k}/{i}.png'): shutil.copy2(q, f'{O}/{k}/{i}.png')
+            if (k == 'splash' or x['art']) and not any(os.path.exists(f'{O}/{k}/{i}.{e}') for e in ('png', 'webp')): shutil.copy2(q, f'{O}/{k}/{i}.png')
     import faction as F   # the table holds an enemy as it was drawn
     for y in F.E.DATA:
         T = F.J(f"{H}/table/{y['id']}.json"); c = 0

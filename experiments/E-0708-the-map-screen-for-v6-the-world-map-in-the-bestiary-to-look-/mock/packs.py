@@ -1,6 +1,7 @@
 """The book's chapters -> raw/page/p-<chapter>.js, all real art and texts. python3 mock/packs.py [chapter ...]  (nice; about two minutes for all)
 What the sample player has found is dealt here with a fixed seed. Sources: enemies E-0654, places and curios E-0676, relics E-0660, events E-0553, rooms E-0691, icons E-0670, people airaider-splash-v6."""
 import base64, collections, glob, io, json, os, random, re, sys; from concurrent.futures import ThreadPoolExecutor; from PIL import Image; import numpy as np
+import webp_open   # a finished picture may be WebP only
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); X = lambda n: glob.glob(f'../E-{n}-*')[0] + '/'; AR = '/mnt/work/airaider/'; V = '/home/irvan/airaider/1/v5/src/engine/data/'
 def uri(im, w, h=None, q=68, top=None):   # cover-crop to w x h, or fit into w x w when h is None
     im = im.convert('RGBA') if 'A' in im.mode else im.convert('RGB')
@@ -33,12 +34,12 @@ def curios():
     P = []
     for i in OPEN_P:
         p = MAP[i]; q = Q[p['name']]; F = {}
-        for f in glob.glob(f'{E6}raw/cuts/{q}-[cw]*a.png'):
-            m = re.match(r'.*-([cw])(\d+)(?:-(\d+))?-(\d)a\.png$', f); F[int(m[2] if m[4] == '1' else m[3])] = f
+        for f in glob.glob(f'{E6}raw/cuts/{q}-[cw]*a.[pw]*'):
+            m = re.match(r'.*-([cw])(\d+)(?:-(\d+))?-(\d)a\.(?:png|webp)$', f); F[int(m[2] if m[4] == '1' else m[3])] = f
         C = LOCS[p['name']]['curios']; P += [(i, C[n - 1], F[n]) for n in rnd(i + 9).sample(sorted(F), min(len(F), rnd(i).choice([1, 2, 2, 3])))]
     rnd(5).shuffle(P)
     def one(t):
-        i, c, f = t; return dict(n=c['name'], d=c['concept'], h=HOLD[c['holds'][0]][0], g=c['holds'][0], sk=[[s[0], s[1]] for s in c['skills']], p=i, a=uri(Image.open(f), 250, q=52), b=uri(Image.open(f[:-5] + 'b.png'), 250, q=52))
+        i, c, f = t; return dict(n=c['name'], d=c['concept'], h=HOLD[c['holds'][0]][0], g=c['holds'][0], sk=[[s[0], s[1]] for s in c['skills']], p=i, a=uri(Image.open(f), 250, q=52), b=uri(Image.open(re.sub(r'a\.(png|webp)$', r'b.\1', f)), 250, q=52))
     return par(one, P[:180])
 def enemies():
     D = json.load(open(X('0654') + 'drawn.json')); T = collections.OrderedDict(); r = rnd(6)
