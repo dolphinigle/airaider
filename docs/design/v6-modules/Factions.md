@@ -210,20 +210,22 @@ Every worked example is worked out by hand from v5's code and numbers.
 
 ## 13. Questions for the designer
 
-1. **The names of the steps of favour.** 10 *Acknowledged* and 20 *Trusted* are the designer's ("maybe", 3863), the others Claude's proposal:
+1. **The names of the steps of favour.** Acknowledged and Trusted are the designer's (3863); from 40 on each faction has its own (3865). *Claude's proposal, second round:*
 
-| Favour | Name | The events' word (90 events) |
-|---|---|---|
-| −10 or less | Hostile | hates us |
-| below 0 | Cold | cold |
-| 0 | Stranger | |
-| 10 | Acknowledged | friendly |
-| 20 | Trusted | trusts us |
-| 40 | Befriended | |
-| 80 | Allied | |
-| 160 | Honored | honours us |
-| 320 | Cherished | |
-| 640 | Exalted | |
-| 1,000 | Kindred | |
+| Favour | −10 | below 0 | 0 | 10 | 20 |
+|---|---|---|---|---|---|
+| Every faction | Hostile | Cold | Neutral | Acknowledged | Trusted |
 
-An event's word holds from its step upward.
+| | 40 | 80 | 160 | 320 | 640 | 1,000 |
+|---|---|---|---|---|---|---|
+| Northern Jarldom | Hall Guest | Shipmate | Shieldmate | Housecarl | Thane | Jarl's Kin |
+| Western Kingdom | Guest of the Court | Friend of the Crown | Ally of the Crown | Defender of the Realm | Pillar of the Realm | King's Right Hand |
+| Eastern Empire | Invited Guest | Bronze Seal | Silver Seal | Gold Seal | Jade Seal | Imperial Seal |
+| Southern Isles | Deckhand | Crewmate | Boatswain | First Mate | Captain | Admiral |
+| Wolfkin Tribes | Camp Guest | Fellow Hunter | Packmate | Lead Hunter | Pack Elder | Chieftain's Pack |
+| Catfolk Bazaar | Regular | Good Customer | Insider | Partner | Silent Partner | Keyholder |
+| Elven Woods | Seed | Sprout | Sapling | Young Oak | Great Oak | Heartwood |
+| Dragon Throne | Useful | Reliable | Valuable | Rare | Precious | Priceless |
+| Orc Horde | Tough One | Bruiser | Raider | Skull-Taker | Big Boss | Warchief's Fist |
+
+The 90 events' words: "hates us" Hostile, "cold" Cold, "friendly" from 10, "trusts us" from 20, "honours us" from 160; each holds from its step upward.

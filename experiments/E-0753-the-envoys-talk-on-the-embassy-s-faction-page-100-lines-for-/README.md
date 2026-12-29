@@ -1,0 +1,31 @@
+---
+id: E-0753
+title: The envoys talk on the Embassy's faction page: 100 lines for each faction and step of favour
+date: 2026-12-30
+status: running
+type: lab
+question: What does each faction's envoy say when its page is opened, at each of the eleven steps of favour?
+verdict:
+decisions: [D-1103]
+commit:
+---
+
+## Question
+
+Point 3865: about 100 lines for each faction and step, one picked at random when the page is opened. The envoy speaks, never the ruler.
+
+## Setup
+
+- `embassy.py`: one Opus writer a faction (medium effort, the subscription), a step at a time, that sees all its own lines. The envoys' personalities, stories and accepted lines come from E-0725 (`openings.py`, points 3709, 3712).
+- Eleven steps: Hostile (−10), Cold, Neutral (0), 10, 20, 40, 80, 160, 320, 640, 1,000. What each means for the envoy: `STEPS`.
+- A line must be true whenever it is shown: no certain quest, gift, season, or room that not every fort has.
+- Code turns down wrong lengths, signs, figures, a man's or a woman's words, other factions' names, near-copies.
+
+## Result
+
+- **Trial** (`raw/pilot`, 270 lines: Hostile, 20, 1,000; 10 each): the nine voices are plainly different, and the step is heard. **Fault: the writers did not see each other,** and at 1,000 most envoys had the same ideas ("my mother asks if you eat well", "a chair at the ruler's table", "you tell my family if I die"). Mended: each writer also sees what the others have at that step, and the factions start at different steps, so no two write the same one at the same time.
+- **The full set:** in work (`raw/lines`, `raw/write.log`; `python3 embassy.py write` goes on after a stop).
+
+## Next
+
+A reader without context over a part of it, the repeated ideas counted across factions; samples to the designer; then `lines.json` for the game.
