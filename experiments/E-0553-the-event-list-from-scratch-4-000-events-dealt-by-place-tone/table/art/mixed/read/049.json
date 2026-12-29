@@ -1,0 +1,183 @@
+{
+ "ids": [
+  "e4923-3",
+  "e4924-4",
+  "e4925-4",
+  "e4926-4",
+  "e4927-3",
+  "e4928-4",
+  "e4929-3",
+  "e4930-4",
+  "e4931-3",
+  "e4932-4",
+  "e4933-4",
+  "e4934-4",
+  "e4935-3",
+  "e4936-4",
+  "e4937-4",
+  "e4938-4",
+  "e4939-3",
+  "e4940-3",
+  "e4941-3",
+  "e4942-4",
+  "e4943-3",
+  "e4944-4",
+  "e4945-4",
+  "e4946-4",
+  "e4947-4",
+  "e4948-3",
+  "e4949-3",
+  "e4950-3",
+  "e4951-3",
+  "e4952-3",
+  "e4953-3",
+  "e4954-4",
+  "e4955-4",
+  "e4956-4",
+  "e4957-4",
+  "e4958-4",
+  "e4959-3",
+  "e4960-3",
+  "e4961-4",
+  "e4963-3",
+  "e4964-4",
+  "e4965-4",
+  "e4966-3",
+  "e4967-3",
+  "e4968-3",
+  "e4969-3",
+  "e4970-4",
+  "e4971-3",
+  "e4972-3",
+  "e4973-4",
+  "e4974-3",
+  "e4975-4",
+  "e4976-3",
+  "e4977-4",
+  "e4978-4",
+  "e4979-3",
+  "e4980-3",
+  "e4981-4",
+  "e4982-3",
+  "e4983-4",
+  "e4984-3",
+  "e4985-4",
+  "e4986-3",
+  "e4987-4",
+  "e4988-4",
+  "e4989-3",
+  "e4990-3",
+  "e4991-4",
+  "e4992-3",
+  "e4993-4",
+  "e4994-3",
+  "e4995-3",
+  "e4996-4",
+  "e4997-3",
+  "e4998-4",
+  "e4999-3",
+  "e5000-3",
+  "e5001-4",
+  "e5002-3",
+  "e5003-3",
+  "e5004-3",
+  "e5005-4",
+  "e5006-4",
+  "e5007-3",
+  "e5008-4",
+  "e5009-3",
+  "e5010-3",
+  "e5011-3",
+  "e5012-3",
+  "e5013-4",
+  "e5014-4",
+  "e5015-3",
+  "e5016-4",
+  "e5017-3",
+  "e5018-4",
+  "e5019-3",
+  "e5020-4",
+  "e5021-3",
+  "e5022-3",
+  "e5023-3"
+ ],
+ "faults": [
+  {
+   "id": "e4941-3",
+   "fault": "The merchant sits at the campfire when the letter is found, but he only comes into the story later, after his deal is lost. Two moments are mixed in one picture.",
+   "set": {
+    "people": [
+     [
+      "Ulf, the former hunter",
+      "northerner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4949-3",
+   "fault": "The story turns on the horse standing on his foot, but a waist-up view cuts off the foot and the hoof.",
+   "set": {
+    "view": "low, full figure, the horse's hoof on his foot"
+   },
+   "serious": 4
+  },
+  {
+   "id": "e4988-4",
+   "fault": "The friend who leads the animals away during the story is missing, and the yard behind them is empty, so the trick cannot be seen.",
+   "set": {
+    "people": [
+     [
+      "Tazira, the merc",
+      "southerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "Reynard, the thrall",
+      "wolfkin",
+      "man",
+      "hunk",
+      "red fox"
+     ],
+     [
+      "his friend, leading the animals away in the yard behind",
+      "westerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e5020-4",
+   "fault": "The leader is a man, but the cast puts a woman in the lead and the story does not say otherwise.",
+   "set": {
+    "people": [
+     [
+      "the listening leader",
+      "catfolk",
+      "woman",
+      "slender",
+      "black panther, short black hair"
+     ],
+     [
+      "a crouching scout",
+      "easterner",
+      "man",
+      "hunk",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  }
+ ]
+}

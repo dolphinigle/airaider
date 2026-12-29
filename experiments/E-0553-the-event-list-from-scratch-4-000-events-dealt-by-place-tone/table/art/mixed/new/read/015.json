@@ -1,0 +1,99 @@
+{
+ "ids": [
+  "n0034t4b-3",
+  "n0043t2-4",
+  "n0043t2b-3",
+  "n0043t3-4",
+  "n0043t3b-3",
+  "n0043t4-3",
+  "n0043t4b-3",
+  "n0065t2-3",
+  "n0065t2b-3",
+  "n0065t3-4",
+  "n0065t3b-3",
+  "n0065t4-3",
+  "n0065t4b-3",
+  "n0069t2-4",
+  "n0069t2b-3",
+  "n0069t3-4",
+  "n0069t3b-3",
+  "n0069t4-4",
+  "n0069t4b-3",
+  "n0083t2-4",
+  "n0083t2b-3",
+  "n0083t3-4",
+  "n0083t3b-3",
+  "n0083t4-3",
+  "n0083t4b-3",
+  "n0084t2-4",
+  "n0084t2b-3",
+  "n0084t3-3",
+  "n0084t3b-3",
+  "n0084t4-4"
+ ],
+ "faults": [
+  {
+   "id": "n0065t4-3",
+   "fault": "The story has only three cushions, but the plan puts three in front and also an armful with the friend, so too many would be drawn.",
+   "set": {
+    "place": "a sparkling white brick arcade, rose walls with gold trim, a great round window at the back, shopfronts hung with bright silk and colored glass on both sides of it, tea chests and bright glass lamps piled into a pyramid on the right",
+    "people": [
+     [
+      "the merc showing his empty hands, aged 30",
+      "westerner",
+      "man",
+      "bara",
+      ""
+     ],
+     [
+      "his friend, exactly three plump cushions in her arms, aged 31",
+      "orc",
+      "woman",
+      "voluptuous",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "n0069t3b-3",
+   "fault": "The view from behind the clerk's desk hides her astonished face, and the desk front and the shelves behind it cannot be seen from there.",
+   "set": {
+    "view": "from the side of the tall desk, both faces in view, the scroll shelves behind her"
+   },
+   "serious": 3
+  },
+  {
+   "id": "n0084t2-4",
+   "fault": "The fighter is a thrall, but the plan gives her no iron collar.",
+   "set": {
+    "people": [
+     [
+      "the thrall fighter with an iron collar round her neck and a wooden sword, age 30",
+      "wolfkin",
+      "woman",
+      "toned",
+      "wolf, short brown hair"
+     ],
+     [
+      "the cheering guard on the front bench, age 35",
+      "easterner",
+      "man",
+      "hunk",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "n0084t3b-3",
+   "fault": "The iron doors and fire bowls are across the sand from the two, so a close view from the front would have them behind the painter.",
+   "set": {
+    "view": "close on the two from the side, along the front row, the sand and the iron doors beyond them"
+   },
+   "serious": 2
+  }
+ ]
+}

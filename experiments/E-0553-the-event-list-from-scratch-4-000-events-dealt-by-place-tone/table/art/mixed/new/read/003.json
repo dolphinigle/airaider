@@ -1,0 +1,52 @@
+{
+ "ids": [
+  "e5570-3",
+  "e5571-3",
+  "e5572-4",
+  "e5573-4",
+  "e5574-4",
+  "e5575-3",
+  "e5576-3",
+  "e5577-3",
+  "e5578-4",
+  "e5579-4",
+  "e5580-3",
+  "e5581-4",
+  "e5582-3",
+  "e5583-3",
+  "e5584-3",
+  "e5585-4",
+  "e5586-3",
+  "e5587-3",
+  "e5588-4",
+  "e5589-4",
+  "e5590-3",
+  "e5591-3",
+  "e5592-4",
+  "e5593-4",
+  "e5594-3",
+  "e5595-3",
+  "e5596-4",
+  "e5597-4",
+  "e5598-3",
+  "e5599-3"
+ ],
+ "faults": [
+  {
+   "id": "e5580-3",
+   "fault": "The story turns on three ladies at supper, but only two are in the plan's people and nothing places the third at the table, so the picture would show two.",
+   "set": {
+    "place": "the fort's dining room, a candlelit supper table with three ladies seated at it, the third an elf lady in a green gown, laughing between the other two"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e5595-3",
+   "fault": "The story says his rival travelled here, to the fort, to celebrate with him, but the place is a town inn.",
+   "set": {
+    "place": "a rooftop terrace of the fort, cushions and a low table with wine, the battlements behind"
+   },
+   "serious": 3
+  }
+ ]
+}

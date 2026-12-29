@@ -37,7 +37,8 @@ if __name__ == '__main__':
             if bad > 5: say('gave up after six tries; nothing was removed'); sys.exit(1)
             continue
         L = ready(); go = running()
-        if len(L) >= SIZE or (L and not go):
+        young = [n for n in os.listdir(H) if n.endswith('.png') and time.time() - os.stat(f'{H}/{n}').st_mtime < 900]
+        if len(L) >= SIZE or (L and not go and not young):
             d = f'{H}/men-{max([int(x[4:]) for x in D], default=0) + 1}'; os.makedirs(d); [os.replace(f'{H}/{n}', f'{d}/{n}') for n in L[:SIZE + 200]]; continue
         if not go and not [n for n in os.listdir(H) if n.endswith('.png')]: say('END, everything is in Google Drive'); break
         time.sleep(120)

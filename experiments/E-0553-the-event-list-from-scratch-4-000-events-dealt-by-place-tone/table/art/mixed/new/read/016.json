@@ -1,0 +1,205 @@
+{
+ "ids": [
+  "n0084t4b-3",
+  "n0089t2-4",
+  "n0089t2b-3",
+  "n0089t3-3",
+  "n0089t3b-3",
+  "n0089t4-4",
+  "n0089t4b-3",
+  "n0098t2-4",
+  "n0098t2b-3",
+  "n0098t3-4",
+  "n0098t3b-3",
+  "n0098t4-4",
+  "n0098t4b-3",
+  "n0110t2-4",
+  "n0110t2b-3",
+  "n0110t3-4",
+  "n0110t3b-3",
+  "n0110t4-4",
+  "n0110t4b-3",
+  "n0120t2-4",
+  "n0120t2b-3",
+  "n0120t3-3",
+  "n0120t3b-3",
+  "n0120t4-4",
+  "n0120t4b-3",
+  "n0124t2-4",
+  "n0124t2b-3",
+  "n0124t3-4",
+  "n0124t3b-3",
+  "n0124t4-4"
+ ],
+ "faults": [
+  {
+   "id": "n0084t4b-3",
+   "fault": "The winning thrall has no iron collar in the plan.",
+   "set": {
+    "people": [
+     [
+      "the old trainer, age 58",
+      "orc",
+      "man",
+      "mature",
+      ""
+     ],
+     [
+      "the winning thrall in an iron collar, with a victory wreath, age 30",
+      "dragonkin",
+      "woman",
+      "curvy",
+      "short black hair, dark dragon horns and a thick red dragon tail covered in smooth scales"
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "n0110t2-4",
+   "fault": "The thrall with the mug has no iron collar in the plan.",
+   "set": {
+    "people": [
+     [
+      "the thrall in an iron collar, with the mug, age 33",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "long copper hair, brown dragon horns and a heavy bronze dragon tail covered in scales, with small spikes along the top"
+     ],
+     [
+      "the guard, age 43",
+      "northerner",
+      "man",
+      "bear",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "n0110t2b-3",
+   "fault": "The thrall has no iron collar in the plan.",
+   "set": {
+    "people": [
+     [
+      "the thrall in an iron collar, age 34",
+      "easterner",
+      "man",
+      "slender",
+      ""
+     ],
+     [
+      "the guard, age 36",
+      "wolfkin",
+      "woman",
+      "curvy",
+      "wolf, long black braid"
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "n0110t3-4",
+   "fault": "The thrall at the end of the queue has no iron collar in the plan.",
+   "set": {
+    "people": [
+     [
+      "the thrall in an iron collar at the end of the queue, age 35",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the guard with the bread knife, age 37",
+      "southerner",
+      "man",
+      "bara",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "n0110t3b-3",
+   "fault": "The running thrall has no iron collar in the plan.",
+   "set": {
+    "people": [
+     [
+      "the running thrall in an iron collar, age 32",
+      "elf",
+      "man",
+      "slender",
+      ""
+     ],
+     [
+      "the cook, age 45",
+      "northerner",
+      "woman",
+      "plump",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "n0110t4-4",
+   "fault": "Neither of the two thralls has an iron collar in the plan.",
+   "set": {
+    "people": [
+     [
+      "the winning thrall in an iron collar, age 31",
+      "southerner",
+      "woman",
+      "toned",
+      ""
+     ],
+     [
+      "the thrall in an iron collar who came second, age 35",
+      "dragonkin",
+      "man",
+      "bara",
+      "crocodile, slate blue scales, a cream belly, a heavy ridged tail"
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "n0110t4b-3",
+   "fault": "Neither of the two thralls has an iron collar in the plan.",
+   "set": {
+    "people": [
+     [
+      "the thrall in an iron collar with the full mouth, age 30",
+      "westerner",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "the laughing thrall in an iron collar opposite, age 33",
+      "catfolk",
+      "woman",
+      "curvy",
+      "leopard, curly brown hair"
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "n0120t2-4",
+   "fault": "The story turns on the dummy's fine blue and white shield, but the place gives that dummy only a sword.",
+   "set": {
+    "place": "a roomy brown stone training hall, brick orange walls scarred by blades, a deep sand floor, tall straw dummies in iron helmets on posts across the back, each with a different weapon, the nearest one holding a sword and a fine bright blue and white shield"
+   },
+   "serious": 4
+  }
+ ]
+}

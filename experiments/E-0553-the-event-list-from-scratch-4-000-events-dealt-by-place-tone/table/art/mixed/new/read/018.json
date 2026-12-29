@@ -1,0 +1,66 @@
+{
+ "ids": [
+  "n0152t4b-3",
+  "n0161t2-4",
+  "n0161t2b-3",
+  "n0161t3-4",
+  "n0161t3b-3",
+  "n0161t4-3",
+  "n0161t4b-3",
+  "n0176t2-4",
+  "n0176t2b-3",
+  "n0176t3-4",
+  "n0176t3b-3",
+  "n0176t4-4",
+  "n0176t4b-3",
+  "n0178t2-4",
+  "n0178t2b-3",
+  "n0178t3-4",
+  "n0178t3b-3",
+  "n0178t4-3",
+  "n0178t4b-3",
+  "n0183t2-4",
+  "n0183t2b-3",
+  "n0183t3-3",
+  "n0183t3b-3",
+  "n0183t4-4",
+  "n0183t4b-3",
+  "n0199t2-4",
+  "n0199t2b-3",
+  "n0199t3-4",
+  "n0199t3b-3",
+  "n0199t4-4"
+ ],
+ "faults": [
+  {
+   "id": "n0176t4b-3",
+   "fault": "The friend the merc is playing against, who gets the overseer's signals, is missing from people, so she seems to play cards alone.",
+   "set": {
+    "people": [
+     [
+      "the overseer, about 30, up on the battlement with a bronze spyglass, caught waving",
+      "easterner",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "a merc, about 30, at the table, cards in hand, glaring up at him",
+      "catfolk",
+      "woman",
+      "voluptuous",
+      "lynx, short brown hair"
+     ],
+     [
+      "the friend she is playing against, about 32, across the table with cards in hand, peeking up at the battlement guiltily",
+      "southerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}
