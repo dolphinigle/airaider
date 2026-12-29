@@ -62,7 +62,6 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 **Healing wounds**: unlocked the first time somebody comes home hurt; any order. Appears: the first time somebody comes home hurt.
 "Injured units have decreased attributes."
 - Build the Infirmary. *Build the Mess Hall, Taproom and Wash House first.*
-- Buy the Patient Beds in the Infirmary
 - Heal an injury in the Infirmary
 - Heal an injury with a healing potion
 

@@ -21,7 +21,7 @@ for i,p in P.items():
             if n in t:
                 t=t.replace(n,'')
                 if n not in have: bad+=1; print('NOT BUILT YET:',p[1],'|',s,'|',n)
-UP={'Heal an injury in the Infirmary':'Patient Beds','Win a quest with a battle item':'Unlock a battle item','Beat a complication':'Bombs, Scrolls, Coatings or Blessings','Sell a captive to a client':'Captive Buyers’ Board','Combine two relics':'Relic Combining Bench','Lend a merc':'Contracts Office to tier II'} # deeds that need an upgrade first (point 3051)
+UP={'Win a quest with a battle item':'Unlock a battle item','Beat a complication':'Bombs, Scrolls, Coatings or Blessings','Sell a captive to a client':'Captive Buyers’ Board','Combine two relics':'Relic Combining Bench','Lend a merc':'Contracts Office to tier II'} # deeds that need an upgrade first (point 3051)
 for d,u in UP.items():
     for p in P.values():
         s=[x[0] for x in p[5]]; k=[i for i,x in enumerate(s) if x.startswith(d)]

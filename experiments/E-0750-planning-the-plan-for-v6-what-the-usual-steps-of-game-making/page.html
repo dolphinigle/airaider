@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Planning v6</title>
-<meta name="claude:search" content="The plan for building v6 of a fantasy colony game, in tabs: the seven steps of the work with what is playable after each, how the game is built so that nothing lags, and the open questions found in its rules. Paper look with pictures of a growing fort. Also: production roadmap, build order, architecture overview.">
+<meta name="claude:search" content="The plan for building v6 of a fantasy colony game, in tabs: the seven steps of the work with what is playable after each, how the game is built so that nothing lags, and the questions about its rules with their answers. Paper look with pictures of a growing fort. Also: production roadmap, build order, architecture overview.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Old+Standard+TT:wght@700&display=swap">
 <style>
@@ -36,7 +36,7 @@ section[hidden],main>div[hidden]{display:none}
 @media(max-width:820px){.road{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.road,.two,.row,.fort{grid-template-columns:minmax(0,1fr)}.row.h{display:none}ul.do li{padding-left:0}ul.do b.s{position:static;display:block}}
 </style></head><body>
-<nav id="nav"><a href="#plan">The plan</a><a href="#build">How it’s built</a><a href="#holes">Open questions</a></nav>
+<nav id="nav"><a href="#plan">The plan</a><a href="#build">How it’s built</a><a href="#holes">Questions</a></nav>
 <main>
 <div id="p-plan">
 <section class="b">
@@ -45,7 +45,7 @@ section[hidden],main>div[hidden]{display:none}
 <ul class="do">
 <li><b class="s">You read</b><b>How it’s built</b> (second tab)</li>
 <li><b class="s">You read</b><b>In what order</b> (right below)</li>
-<li><b class="s">You answer</b><b>Open questions</b> (third tab): what the rules don’t say yet, eleven, each with a suggestion</li>
+<li><b class="s ok">Done</b><b>Open questions</b> (third tab)</li>
 <li><b class="s ok">Then</b><b>We start building.</b> No more planning after this.</li>
 </ul>
 </section>
@@ -85,8 +85,8 @@ section[hidden],main>div[hidden]{display:none}
 
 <div id="p-holes" hidden>
 <section class="b">
-<h1>Eleven questions, each with a suggestion</h1>
-<p class="lead" style="margin-top:14px"><span>All the rules were read against each other and against v5. These are the places where they say nothing, or two different things. If the suggestions suit you, “all fine” is enough.</span></p>
+<h1>All eleven questions are answered</h1>
+<p class="lead" style="margin-top:14px"><span>Your answers stand in the rules of v6.</span></p>
 <h2 style="margin-top:30px">How it plays</h2>
 <div id="q1"></div>
 <h2 style="margin-top:38px">Small things</h2>
@@ -96,7 +96,7 @@ section[hidden],main>div[hidden]{display:none}
 <h2>Already put right</h2>
 <p class="t"><span>Small mistakes that follow from what you had decided:</span></p>
 <ul class="fix">
-<li>A year now has 16 weeks, but four texts still counted 12. Three are corrected; the fourth is question 6.</li>
+<li>A year now has 16 weeks, but four texts still counted 12. Three are corrected; the twenty years stay.</li>
 <li>The goal “The first items” now says to build the Relic Room first, since the Warehouse needs it.</li>
 <li>Treasure chests open together with the other unopened things, up to five. One page still said one at a time.</li>
 <li>When an old page and v5 disagree: your v6 rules win, then your newest word, then v5 as it was at the end.</li>
@@ -134,18 +134,18 @@ rows('risk',['Danger','When we’ll know'],[
 ['The game gets too big to download','Its size is counted with every build. About 50 GB of pictures and sound lie on the disk today, drafts among them.'],
 ['The AI server isn’t ready for the release','Early, because it starts in step 2.']]);
 const Q=[[
-['Do the other buildings still wait for the first Prestige building?','In v5 they do. For v6 you freed only the Prestige buildings and the Market.','No, nothing waits any more. The goals teach the order.'],
-['Who likes whom: where does the player see it?','Friends, rivals, lovers and family are in the game, but no screen shows them.','A short list on the unit’s own page.'],
-['Men or women switched off: what about curios that show people?','There is only one version of each curio. Roughly 900 of the 4,680 show a man or a woman.','Those simply don’t come up. Event pictures stay as they are, and the switch says so.'],
-['Two goals can’t be finished at release.','“A great name” asks for Legends Tier 2 to 5, which stay locked until the late game is made. “A bigger company” asks for 40 manpower, which is out of reach too.','End them at Legends Tier 1 and at 30 manpower for now.'],
-['Does opening a treasure chest still need the Warehouse?','You said yes on 25 December. Two days later chests moved to Fortune.','No.'],
-['The epithet for twenty years in the company','With the longer year, that is 320 weeks. A whole game has about 350.','Fifteen years, which is the old 240 weeks.'],
-['The Infirmary’s Patient Beds upgrade: in or out?','On 9 December you wanted it gone (“very annoying”). On 27 December you asked for a goal step to buy it.','Out, and the goal step with it.']],[
-['How does the player get to “Who stays”?','The button on the reveal screen is gone, and nothing took its place.','A number on Fortune’s icon, and a button in Fortune while somebody waits.'],
-['“Forget a skill” needs three skills','Everybody has Nature, Athletics and Survival, so the rule stops nobody.','Count only the other skills.'],
-['Does a captive speak?','Not in v5. The accepted pictures give them a line.','Yes, one line when they are revealed.'],
-['The player changes how common an orientation is, in the middle of a game','Does it change people already in the company?','No, only those who come later.']]];
-let m=0;['q1','q2'].forEach((id,k)=>$(id).innerHTML='<div class="row h"><span>Question</span><span>I suggest</span></div>'+Q[k].map(q=>`<div class="row"><div><h3><span class="n">${++m}</span>${q[0]}</h3><p>${q[1]}</p></div><p class="sug">${q[2]}</p></div>`).join(''));
+['Do the other buildings still wait for the first Prestige building?','In v5 they do. For v6 you freed only the Prestige buildings and the Market.','No.'],
+['Who likes whom: where does the player see it?','Friends, rivals, lovers and family are in the game, but no screen shows them.','On the unit’s page or in a popup of it, like RimWorld’s.'],
+['Men or women switched off: what about curios that show people?','There is only one version of each curio. Roughly 900 of the 4,680 show a man or a woman.','Every recruit and captive curio gets both a man’s and a woman’s version. 721 are to be drawn.'],
+['Two goals can’t be finished at release.','“A great name” asks for Legends Tier 2 to 5, which stay locked until the late game is made. “A bigger company” asks for 40 manpower, which is out of reach too.','They stay as they are. It is Early Access.'],
+['Does opening a treasure chest still need the Warehouse?','You said yes on 25 December. Two days later chests moved to Fortune.','No. Only the Inventory needs it.'],
+['The epithet for twenty years in the company','With the longer year, that is 320 weeks. A whole game has about 350.','Twenty years stay.'],
+['The Infirmary’s Patient Beds upgrade: in or out?','On 9 December you wanted it gone (“very annoying”). On 27 December you asked for a goal step to buy it.','Out. The Infirmary heals as soon as it is built.']],[
+['How does the player get to “Who stays”?','The button on the reveal screen is gone, and nothing took its place.','With a button in Fortune, and a number on its icon.'],
+['“Forget a skill” needs three skills','Everybody has Nature, Athletics and Survival, so the rule stops nobody.','Count only skills of 1½★ or more. The three basic ones can’t be forgotten.'],
+['Does a captive speak?','Not in v5. The accepted pictures give them a line.','Yes, one line when revealed.'],
+['The player changes how common an orientation is, in the middle of a game','Does it change people already in the company?','No.']]];
+let m=0;['q1','q2'].forEach((id,k)=>$(id).innerHTML='<div class="row h"><span>Question</span><span>Your answer</span></div>'+Q[k].map(q=>`<div class="row"><div><h3><span class="n">${++m}</span>${q[0]}</h3><p>${q[1]}</p></div><p class="sug">${q[2]}</p></div>`).join(''));
 const show=()=>{const n=['plan','build','holes'].includes(location.hash.slice(1))?location.hash.slice(1):'plan';for(const k of['plan','build','holes'])$('p-'+k).hidden=k!==n;for(const a of $('nav').children){const on=a.hash==='#'+n;a.className=on?'on':'';on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')}scrollTo(0,0)};
 addEventListener('hashchange',show);show();
 }</script>

@@ -141,7 +141,7 @@ Each owns its part of the state, its tables, its commands, its views and its tes
 | Captives | captives | `roster/captives.ts`, `contracts/broker.ts` | 4 |
 | Lessons | training | `base/training.ts` | 4 |
 | Relics | relics | `roster/relics.ts` | 4 |
-| Relations | none for v6: v5's code | `relations`, `chronicle` | 4 |
+| Relations | v6-rules, v5's code | `relations`, `chronicle` | 4 |
 | Epithets, achievements | epithets | `names/epithets.ts` | 4 |
 | Prestige, the ten own bonuses, the Journal | prestige | `base/ladder.ts`, `base/tree.ts` | 5 |
 | Contracts, Market | requests, base | `contracts`, `base/stall.ts` | 5 |
@@ -155,7 +155,7 @@ Each owns its part of the state, its tables, its commands, its views and its tes
 
 - An empty foundation or dug room can be removed only when nothing above it or beyond it depends on it.
 - The epithet "Lucky Boot" needs a Mythic prize from a skill check. v5 caps such a prize at 40% of the quest's reward; a Mythic find ignores the cap.
-- The questions that wait for the designer: the third tab of https://claude.ai/artifact/KhmRM6VULTD9xCxFKe4P1n (E-0750).
+- The other questions of 29 December are answered (3845, 3847) and stand in v6-rules.md.
 
 ## 9. Saves and versions
 

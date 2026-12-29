@@ -24,7 +24,7 @@ PATHS=[
 ('q3','Three together','q2 b2',0,1,[('Buy the Region Map in the Map Room',''),('Beat the boss of a Medium quest',''),('Buy the Scout Reports in the Map Room','')]),
 ('q4','Hard quests','q3 b3',0,1,[('Buy the Danger Map in the Map Room',''),('Buy Bombs, Scrolls, Coatings or Blessings in the Supply Room',''),('Win a Hard quest',''),('Use the right item against an enemy’s complication','')]),
 ('q5','The nightmare','q4',1,1,[('Buy the Nightmare Map in the Map Room',''),('Win a Nightmare quest',''),('Win a Nightmare quest with nobody injured','')]),
-('q6','Healing wounds','p1',0,0,[('Build the Infirmary','Build the Mess Hall, Taproom and Wash House first.'),('Buy the Patient Beds in the Infirmary',''),('Heal an injury in the Infirmary',''),('Heal an injury with a healing potion','')]),
+('q6','Healing wounds','p1',0,0,[('Build the Infirmary','Build the Mess Hall, Taproom and Wash House first.'),('Heal an injury in the Infirmary',''),('Heal an injury with a healing potion','')]),
 ('q7','Defend the fort','p1',0,1,[('Choose a squad to fight the raiders',''),('Beat the raiders','')]),
 ('q8','Runaways','c1',0,0,[('Catch a captive or thrall who ran away',''),('Buy an upgrade against escapes','The Torture Room, Whipping Yard and Guard Post have one each.')]),
 ('s1','The first contract','q1',0,1,[('Build the Contracts Office',''),('Complete a contract for a client','')]),

@@ -298,7 +298,7 @@ Also later, the designer, verbatim: "colour blind support is overcoding, later".
 
 ## FT-034 — Two versions of every sprite and curio, labelled for a settings toggle
 
-**Status:** production, not v5 (D-1103 point 273) · **Reported:** 2026-11-24
+**Status:** enemies have both; the recruit and captive curios get their second version (point 3845, v6-todo B38); production, not v5 (D-1103 point 273) · **Reported:** 2026-11-24
 
 The designer, verbatim: "i think for real version we want male/female versions for EVERYTHING that has gender (including curios, monsters, etc). for v5 its fine to just have one", then: "pls write: for production we want TWO versions of each. if its genderless (eg spiders) then just two versions distinct. if its gendered (eg bandit) then one male one female. for v5 no need though. and this is the same for curios too, eg captive curios. and should be labeled so it can be toggled on/off in settings too."
 
@@ -795,7 +795,7 @@ Every event (events.md: the random events, milestones, the calendar's, threats a
 
 ## FT-090 — Remove the Infirmary's Patient Beds upgrade
 
-**Status:** open · **Reported:** 2026-12-09
+**Status:** done for v6: it is out (D-1103 point 3845, [design/v6-rules.md](design/v6-rules.md)) · **Reported:** 2026-12-09
 
 The designer, verbatim: “pls add todo to remove the patient beds upgrade -- verya nnoying”.
 

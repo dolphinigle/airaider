@@ -36,13 +36,16 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **An archetype never goes to a merc with the opposite of one of its traits** *(Claude’s)*. A Lazy merc is never a workaholic. *v5: Only the few clashes written for each.* (3817)
 - **A thrall’s first archetype decides its disposition: what being locked up does to that person.** The player can still change it. Perfectly trained, Gagged defiant, Gagged obedient and Seasoned come only that way. *v5: Another table; all ten dispositions made by captivity, but Brainwashed, came only by the player.* (3813, 3817)
 - **New dispositions: Protector (speaks up for the other thralls, takes the blame), Snitch (tells on them), Oathbound, Repentant, Seasoned. Captured noble is now Still in charge: acts as if you were the thrall. Willing is out.** (2776, 2777, 3813)
-- **A setting chooses how common each sexual orientation is, in plain steps such as Default, More and Lots. The player never types a percentage.** The steps: None, Fewer, Default, More and Lots, for each orientation. *v5: Fixed.* (436, 3739)
+- **A setting chooses how common each sexual orientation is, in plain steps such as Default, More and Lots. The player never types a percentage.** The steps: None, Fewer, Default, More and Lots, for each orientation. *v5: Fixed.* (436, 3739) A change counts only for people who come later. (3847)
+- **The player can see who likes whom, on the unit’s page or in a popup of it: friends, rivals, lovers, family, and how each feels about the other. The model is RimWorld’s social list.** *v5: Nowhere in one place.* (3845)
+- **A captive says one line when revealed.** *v5: Captives are silent.* (3847)
 - **A merc has one or two archetypes, and their order matters: the first one is the dominant one.** So A × B is another person than B × A, with another name. The first gives the voice and the lines *(Claude’s reading)*. *v5: The AI picks the one that leads the voice; the order means nothing.* (3793)
 
 ## Buildings and Prestige
 
 - **No building costs Prestige to build. That Prestige moves into its upgrades.** (2793)
-- **All Prestige buildings and the Market can be built from the start. The Warehouse needs the Relic Room, the Contracts Office needs the Map Room.** *v5: Some of them wait for another building first.* (2798)
+- **All Prestige buildings and the Market can be built from the start. The Warehouse needs the Relic Room, the Contracts Office needs the Map Room. No other building waits for the first Prestige building.** *v5: Some of them wait for another building first, and all others for the first Prestige building.* (2798, 3845)
+- **The Infirmary heals as soon as it is built, for its fee. The Patient Beds upgrade is gone.** *v5: An upgrade opens the beds.* (3845)
 - **A toggle bought with Prestige can be undone. The Prestige comes back, the gold and goods don’t, and buying it again is free. Nothing else can be undone.** So these stay for good: tiers, goods, battle item supplies and the gold levels that cost Prestige. *v5: Nothing can be undone.* (2533, 3738)
 - **Only a Dormitory or a Prison can be demolished, and only while another one of the same kind stands. Nothing comes back. It is there so that nobody gets stuck.** *v5: The same, but the last Prison can go too.* (2841, 3737)
 - **An empty foundation and an empty dug room can be removed.** Nothing comes back here either. *v5: No.* (2721)
@@ -91,8 +94,8 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **Damage, HP, Morale and Thrifty are as likely on a relic as its other strong effects.** *v5: They are rarer.* (2561)
 - **Every relic is written beforehand, never by the AI. A rerolled relic turns into a different thing.** *v5: The AI writes them.* (2595)
 - **At most five unopened recruits, captives, relics or treasure chests are opened at once.** *v5: Ten.* (2356, 2956)
-- **A won treasure chest waits in Fortune until the player opens it, alone or with others.** *v5: Opens at once.* (2356, 2956) Open: whether that still needs the Warehouse (2381).
-- **“Forget a skill” works only on somebody with three skills or more.** *v5: On anybody.* (3262)
+- **A won treasure chest waits in Fortune until the player opens it, alone or with others.** *v5: Opens at once.* (2356, 2956) It needs no building; the Inventory needs the Warehouse. (3845)
+- **“Forget a skill” works only on somebody with three skills of 1½★ or more. Nature, Athletics and Survival can never be forgotten.** *v5: On anybody.* (3262, 3847)
 
 ## Starting a new game
 
@@ -121,7 +124,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **A lootbox is called a treasure chest. Manpower keeps its name.** (FT-081, 3745)
 - **Fan words such as “bara” or “tsundere” get ordinary names on the screen only. What we send to the AI can still use them.** *v5: Done for personalities and bodies.* (1108, 3745)
 - **Buildings use the new names, one for each tier.** *v5: Old names.* (2431)
-- **A setting turns men or women off in the game’s pictures.** It covers enemies and curios. Your own mercs stay as they are. (273)
+- **A setting turns men or women off in the game’s pictures.** It covers enemies and curios. Your own mercs stay as they are. (273) Every recruit and captive curio has a man’s and a woman’s version. Other curios with a person of the switched-off sex don’t come up *(Claude’s)*. (3845)
 - **The game is ready for translation. No text is part of a picture.** (1106, 2804)
 - **Nothing the player does may lag. This is one of v6’s main principles.** *v5: Buying tiles and placing workers lag.* (1326, 2209, 3740)
 - **Pictures that look drawn on paper never have effects: the world map, the title screen, woodcuts.** (3822)
