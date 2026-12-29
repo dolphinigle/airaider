@@ -474,10 +474,42 @@ No picture is looked at for these; the places are known. *The looks are Claude's
 - **Settings** (*Claude's*): effects full, half or off; half also halves the numbers. The states of a fight stay readable with effects off, by their pills.
 - **Limits** (*Claude's*, to be measured): only what is on the screen runs; from afar the fort keeps its lights and smoke and drops the rest.
 
-## 8. Next
+## 8. The data the game reads
 
-**What a v6 implementor can use now:** the words, the rules, `particles.json`, the marks of the curios and the decorations. **What is still missing before this can be built without guessing:**
+*Claude's.* One form for every picture, whatever the set. The sets were read in forms of their own (sprites in pixels, curios with `sources`, decorations with `type`); each is turned into this one when it is finished, and the game knows only this one.
 
-1. **The looks, seen moving by the designer:** each kind of section 2, and all of section 5. The page's effects are stand-ins. Then the accepted looks are written down with their numbers (how many, how long, how big).
-2. **One description of the data file** a picture comes with (kind, place, size, colour, strength, in front or behind, when it plays), the same for sprites, rooms, curios and decorations. Today each set has its own form.
-3. **The marks themselves:** the sprites' columns (running, E-0738) and read (folder 1); then the enemies, the envoys, the quest rooms and the fort rooms, columns first; the curios' table; the reveal's backgrounds; the last of the lands.
+```json
+{
+  "effects": [
+    {"kind": "embers", "x": 0.41, "y": 0.62, "w": 0.12, "h": 0.08,
+     "start": [0.41, 0.66], "color": "#ff8a3c", "strength": 2,
+     "when": "works", "behind": false}
+  ],
+  "motion": [
+    {"kind": "sway", "x": 0.5, "y": 0.21, "w": 0.2, "h": 0.39, "pivot": "top", "seconds": 3.4, "amount": 2.5}
+  ]
+}
+```
+
+| Field | Meaning |
+|---|---|
+| `kind` | a name from `particles.json`; the old names are changed when the file is made, so the game never meets them |
+| `x`, `y`, `w`, `h` | the middle of the place and its size, 0 to 1 of the picture's own width and height (of that one pose on a sprite) |
+| `start` | the spot inside the place where it begins; the middle when left out |
+| `color` | hex, from the picture; left out for an effect that has its own (tears, hearts, sleep) |
+| `strength` | 1 faint, 2 normal, 3 bright |
+| `when` | `always` (when left out), `works` (only while somebody works there), `burst` (on the blow, touch or landing of that picture) |
+| `behind` | true when it is drawn behind the thing or person |
+| `motion` | what moves by itself: `sway` from its `pivot` (`top` or `bottom`), or `turn` with its cut-out parts, as in [decorations.md](decorations.md) |
+
+- **Curios:** the form twice, `before` and `after`, with where each skill touches it (`hits`) and what that sets off.
+- **Rooms in another season:** only what differs.
+- **Sprites:** the form for each of the 14 poses, and beside it the body's points, held things and trails as E-0737 writes them; the attack once a person: `{"way", "flies": {"what", "count", "together", "path"}, "sheds", "colour"}` in the words of section 3.
+- **A name the game does not know, or a place outside the picture,** is left out and written in the log; it never stops a picture from showing.
+
+## 9. Next
+
+**No design is left open.** The words, the colours of the elements and what is seen for each thing are written above. What remains is work, a row each in [v6-todo.md](../v6-todo.md):
+
+1. **B32, B33, B34:** the marks on the pictures. **B35:** all of them in the form of section 8.
+2. **C42:** the effects built in Godot. The designer sees one fight and one room moving first: whether it is pretty, too much or too little can only be judged moving. The page's effects are stand-ins; the accepted ones are written down here with their numbers (how many, how long, how big).
