@@ -50,6 +50,8 @@ Google's library of 2,150 ready voices (`library.py`) shows the words Google use
 
 **Ten more to hear** (point 3861): dumb muscle and sweetheart (second try) are good. `demo.py` `W3`: yandere, nemuidere, smug tease, crybaby, kanedere (her); chuunibyou, zen master, paper tiger, laid-back, sweetheart (him). Tab "Ten more voices". All 40 clips made, none refused. One is far too long: "Is it over yet?" with the direction *yawning* lasts 8.7 s (sleepy voice and yawn together).
 
+**Quips that fit any text** (point 3864): the ten more voices are "very good"; the nervous and thankful lines were too specific. `awakening_quips.py` (the script counted again: one clip in front of 18 different lines, median); the rule is in voices.md section 6. `quips.py`: Thankful, Flustered, Worried, Scared, Sad, Surprised on eight voices already made, 64 of 64 clips, $0.0075, 0.2 to 2.4 s; tab "Quips". Shortest: the crybaby's "But..." (0.2 s). `table.txt`: the three example personalities written again the same way (73 rows).
+
 ## Next
 
 The designer looks over the voices -> copied into archetypes.md (`python3 voices.py write`); hear a few; then the texts.
