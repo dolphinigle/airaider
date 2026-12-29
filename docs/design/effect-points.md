@@ -33,10 +33,11 @@ One cheap look by Haiku at every picture that needs it, once, so that the game k
 
 **Later, when drawn:** rooms of tiers 5 and 6 (v6-todo C1), the nine men whose splash is drawn again.
 
-## Suggested for the sprites, not ruled on
+## Added to the sprites (point 3758)
 
-*Claude's and folder 1's ideas, yellow on the page. A yes means that the 1,052 sheets read so far are read again, or get a small extra call.*
+*Accepted by the designer. The words of the question: [E-0738](../../experiments/E-0738-the-sprite-question-second-version-left-and-right-waist-hidd/README.md). Points are named left and right as seen in the picture, the belt is the waist, and "hidden" is an answer, so nothing is placed where it can't be seen. The sheets read before this are read again.*
 
+- Where something leaves the person through the air: a thrown knife, an arrow, a spell, a breath. Two held things each have their own trail.
 - Where the work happens (the anvil, the log, the dough), and what flies off it. Today only the tool's own end is asked.
 - In front of or behind the body: each hand and the held thing, so that a glow or a trail is drawn on the right side.
 - Whether the weapon changes hands between wind-up and attack (seen on about 10 of 40 sheets).

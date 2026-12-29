@@ -33,7 +33,7 @@ What changed:
 
 **Page:** https://claude.ai/artifact/SrXR6qyfZ9uSSfFD8BQzPH (`page.py`; 60 at random a voice, and 36 places, one an enemy, with all their texts).
 
-**After acceptance (point 3495):** the envoy who says a text can be a man or a woman; six texts that gave it away are reworded (E-0725 has the search).
+**After acceptance (point 3495):** the envoy who says a text can be a man or a woman; six texts that gave it away are reworded (E-0725 has the search). Five more that named the old leaf letters and fang tokens reworded (points 3600, 3764): the alchemist's laboratory and the misty gorge (Woods), the great sphinx, the orc fortress and the tomb of traps (Tribes).
 
 ## Verdict
 

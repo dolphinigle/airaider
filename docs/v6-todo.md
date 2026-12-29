@@ -35,12 +35,9 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B16 | **Quest texts for a trade war, a cold war and an alliance** | 5 a pair of factions and kind: 720 without the alliance; whether a war needs more than its general ones is to settle | to do (FT-102, pts 2579, 2580) |
 | B17 | **What a merc says at each curio** | every curio, by personality | parked: one line a personality serves for now (point 2881, E-0689) |
 | B22 | **Background stories for the game without AI:** a unit's bio, written beforehand | a huge number, to settle | to do (FT-172) |
 | B23 | **A name for every pair of archetypes,** for the game without AI ("Stoic himbo") | up to 13,490 | to do (FT-173) |
-| B24 | **What a faction's envoy says at the quest's start:** he speaks to the squad himself, so shorter than the quest's text | 6,300, one a quest text | The 8,505 replies are done (pt 3722); 36 envoy lines accepted, next the other 6,264 (E-0725 step 4, FT-174). Open: how the 1,440 quests of ordinary people start, who have no envoy |
-| B29 | **Five quest texts** still name the old leaf letter and fang token | 5 | to do (pt 3600, E-0725) |
 
 ### Sounds
 
@@ -79,7 +76,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C9 | **Every rule that changes from v5** (approved, pt 3748): 84 lines, each with its source | the core document: [v6-rules.md](design/v6-rules.md) |
 | C25 | **The balance once more,** for all of C9 | after v5's balance; [balance.md](design/balance.md) |
 | C10 | **Words and numbers:** rounded numbers on the screen, exact ones in the details, whole ones inside (pt 3744), "treasure chest" for lootbox, ordinary words on the screen for fan slang such as "bara", every building's description right | FT-052, FT-076, FT-081, FT-079, E-0730 `notes.md` |
-| C11 | **Quests:** a faster and smarter success chance, "Skip battle" beside "Skip quest", one music a quest, firearms and other shots | FT-157, FT-169, FT-111, FT-083 |
+| C11 | **Quests:** a faster and smarter success chance, "Skip battle" beside "Skip quest", one music a quest, firearms and other shots, the envoy's opening scene | FT-157, FT-169, FT-111, FT-083, FT-174 |
 | C12 | **Polish:** things move as they would by hand (the paper unfurls), building is animated, a build shows at once | FT-170, FT-057, FT-069 |
 | C26 | **Sound in the fort and at the openings:** louder the nearer the camera, the week's weather heard, the reveal's sounds by star | all made, never heard in play; [sound.md](design/sound.md), FT-066, FT-085, FT-106 |
 | C27 | **Settings of our own:** men or women can be switched off in the game's pictures, credits for music and fonts | FT-034 (it also wants two versions of every curio), FT-129 |
