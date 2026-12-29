@@ -53,7 +53,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | | What | How many | Where it stands |
 |---|---|---|---|
 | B30 | **The 13 new personalities and 3 dispositions in the rules:** the traits that deal them, a temperament for their art | 16 | to do ([archetypes.md](design/archetypes.md), "For v6 they also need") |
-| B31 | **One look by Haiku over every sprite sheet:** height, where an effect starts, whether the second picture jumps, loose parts that sway, a captive's ankle cuff | every sheet | to do, once the sheets are drawn; a trial on 20 first (FT-171, FT-091, FT-117) |
+| B32 | **MAJOR: the particle system for Godot, and one Haiku pass over all art that needs effect points:** sprites (with height, no jumping between two pictures, loose parts, the captive's ankle cuff), rooms, curios, the fort, the lands | about 20,000 pictures and sheets in 13 sets | after the Goods page (A8); the full list, a draft for the designer: [effect-points.md](design/effect-points.md) (pt 3752). The mercs' and thralls' sprites are running, the curios are done |
 
 ## C. Future work
 
