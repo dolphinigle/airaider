@@ -2,10 +2,10 @@
 id: E-0741
 title: "The effects of v6: one list of kinds, and what is asked on rooms, curios and things"
 date: 2026-12-29
-status: running
+status: done
 type: research
 question: Which effects does v6 need, in one closed list, and does a cheap look place them on rooms and things?
-verdict:
+verdict: The final list, accepted (59 kinds for pictures; 14 ways, 29 flying things and 6 paths for attacks); on 2,416 fresh texts one kind was missing and was added; Haiku picks what flies the same twice on 9 of 10.
 decisions: [D-1103]
 commit:
 ---
@@ -47,4 +47,4 @@ Page: https://claude.ai/artifact/WgrYCm2c75AzUqHUaoV1A7 (source `docs/design/eff
 
 ## Next
 
-The designer's word on the list and on what is asked. Then E-0738's columns and folder 1's read start again with it.
+Accepted (D-1103 point 3796). E-0738's columns and folder 1's read run with it; then rooms and curios with `places.py`.

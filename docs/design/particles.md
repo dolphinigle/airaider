@@ -4,7 +4,7 @@
 
 Every effect the game lays over a picture or plays in a fight, in one place: the list, what is asked of each kind of art, how the effects play, and how they sound. Asked for by the designer ("you definitely need a core particles document for this", D-1103 point 3791).
 
-**State: a proposal, second round, waiting for the designer (29 December 2026).** The first round left the attacks out; the designer: "we want this to be the final set of particle effects to be added that youll use to ask haiku/yoursel fto classify / which obviously includes attacks? / which reminds me attacks can have elements" (point 3795). Everything moving: [Every effect in the game](https://claude.ai/artifact/WgrYCm2c75AzUqHUaoV1A7). Until the list is accepted no picture is read for effects: the read of the merc and thrall sprites (E-0737, E-0738) is paused, since the list is part of its question.
+**State: the list is final (accepted 29 December 2026, point 3796: "ok looks great!").** Sections 2 to 4 rule every table and every look. Section 5's looks are Claude's, to be seen moving. The designer on what it had to be: "the final set of particle effects to be added that youll use to ask haiku/yoursel fto classify / which obviously includes attacks? / which reminds me attacks can have elements" (point 3795). Everything moving: [Every effect in the game](https://claude.ai/artifact/WgrYCm2c75AzUqHUaoV1A7).
 
 **Where the rest is:** which art gets its look and how far it is: [effect-points.md](effect-points.md). The columns of the sprites' table: [sprite-columns.md](sprite-columns.md). Weapon trails and what flies: effect-points.md and [presentation.md](presentation.md) "Effects". The six damage colours: [damage-types.md](damage-types.md). How a hit becomes a timed beat (trails, projectiles, impacts, attachments): [unit-effects-system](unit-effects-system.artifact.html), still right for v6. v5's stand-ins: `v5/src/web/stage/particles.js`.
 
@@ -476,7 +476,7 @@ No picture is looked at for these; the places are known. *The looks are Claude's
 
 ## 8. Next
 
-1. The designer accepts sections 2 to 4.
-2. The sprites' columns and the read start again (E-0738, folder 1), with the new list.
+1. Running: the sprites' columns (E-0738) and the read (folder 1), with the final list.
+2. The enemies' columns and read, the same way.
 3. Columns, then the look, for quest rooms and fort rooms; then curios.
 4. Section 5 as a moving demo, with the weapons' effects.
