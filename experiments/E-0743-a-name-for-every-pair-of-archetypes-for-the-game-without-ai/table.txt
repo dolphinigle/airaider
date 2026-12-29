@@ -1,0 +1,180 @@
+# One line per archetype: name | who can have it | describing word, used in FRONT (this archetype is the dominant one) | noun, used at the END (this one comes second)
+# "x / y" = for a man / for a woman. A line that starts with # is ignored. After a change: python3 names.py
+# --- Kind hearts
+sweetheart | any | Sweet | sweetheart
+innocent | any | Innocent | innocent
+gentle giant | any | Gentle | gentle giant
+team mom/dad | any | Doting / Motherly | team dad / team mom
+onee-san | woman | Sisterly | big sister
+big brother | man | Brotherly | big brother
+daddy | man | Fatherly | daddy
+nice guy/girl | any | Helpful | nice guy / nice girl
+yamato nadeshiko | woman | Graceful | lady
+gentleman | man | Gentlemanly | gentleman
+saint | any | Saintly | saint
+silent protector | any | Protective | protector
+the reliable one | any | Reliable | go-to guy / go-to girl
+scary softie | any | Scary | softie
+deredere | any | Loving | hugger
+inudere | any | Puppy-eyed | tagalong
+country soul | any | Country | villager
+beast friend | any | Beast-taming | beast tamer
+# --- Eager and earnest
+workaholic | any | Workaholic | workaholic
+earnest rookie | any | Earnest | try-hard
+rookie | any | Rookie | rookie
+idealist | any | Idealistic | idealist
+hero worshipper | any | Starstruck | fanboy / fangirl
+loyal retainer | any | Loyal | squire
+blind loyalist | any | Obedient | yes-man / yes-woman
+by-the-book | any | By-the-book | stickler
+doormat | any | Meek | doormat
+klutz | any | Clumsy | klutz
+nerd | any | Nerdy | nerd
+brainwashed | any | Brainwashed | puppet
+reformed villain | any | Once-evil | ex-villain
+# --- Shy and worried
+dandere | any | Shy | introvert
+shrinking violet | any | Timid | wallflower
+hajidere | any | Blushing | blushing mess
+recluse | any | Reclusive | recluse
+coward | any | Cowardly | coward
+nervous wreck | any | Nervous | nervous wreck
+paranoid | any | Paranoid | conspiracy nut
+superstitious | any | Superstitious | omen reader
+reluctant hero | any | Reluctant | reluctant hero
+# --- Loud and cheerful
+genki | any | Energetic | live wire
+hot-blooded | any | Hot-blooded | firebrand
+boisterous bruiser | any | Rowdy | bruiser
+himbo | man | Himbo | himbo
+bimbo | woman | Bimbo | bimbo
+airhead | any | Ditzy | airhead
+gyaru | woman | Party-loving | party girl
+tomboy | woman | Tomboy | tomboy
+dumb muscle | any | Musclebound | meathead
+wild barbarian | any | Wild | barbarian
+joker | any | Goofy | joker
+cloudcuckoolander | any | Kooky | oddball
+free spirit | any | Carefree | free spirit
+thrill-seeker | any | Daredevil | thrill-seeker
+showman | any | Theatrical | showman / performer
+chatterbox | any | Chatty | chatterbox
+# --- Proud
+tsundere | any | Prickly | secret softie
+ojou-sama | woman | Highborn | noblewoman
+himedere | woman | Princessy | princess
+kamidere | any | Almighty | would-be god / would-be goddess
+narcissist | any | Vain | narcissist
+aloof prince | man | Aloof | prince
+proud warrior | any | Glory-seeking | warrior
+know-it-all | any | Know-it-all | know-it-all
+genius | any | Brilliant | genius
+smug | any | Smug | smart aleck
+snob | any | Snooty | snob
+queen bee | woman | Bossy | queen bee
+spoiled rich | any | Spoiled | heir / heiress
+rival | any | Competitive | rival
+born leader | any | Commanding | born leader
+ambitious | any | Ambitious | social climber
+aesthete | any | Artsy | art lover
+perfectionist | any | Perfectionist | perfectionist
+control freak | any | Controlling | control freak
+disciplinarian | any | Strict | drill sergeant
+# --- Cool and quiet
+kuudere | any | Poker-faced | silent type
+ice queen/king | any | Icy | ice king / ice queen
+lone wolf | any | Loner | lone wolf
+mysterious | any | Mysterious | enigma
+cool guy/girl | any | Cool | cool guy / cool girl
+the stoic | any | Stoic | stoic
+consummate professional | any | Efficient | professional
+zen master | any | Serene | zen master
+tough survivor | any | Tough | survivor
+old hand | any | Grizzled | old hand
+haunted veteran | any | Haunted | veteran
+penitent | any | Guilt-ridden | guilty soul
+death seeker | any | Death-seeking | death seeker
+jaded | any | Jaded | seen-it-all
+outsider | any | Out-of-place | outsider
+empty one | any | Emotionless | empty shell
+ancient one | any | Ancient | ancient one
+# --- Grumbling and sharp
+jerk | any | Rude | jerk
+grump | any | Grumpy | grump
+hinedere | any | Sneering | critic
+blunt | any | Blunt | truth-teller
+bad boy | man | Rebellious | bad boy
+bully | any | Mean | bully
+sourpuss | any | Sour | sourpuss
+cynic | any | Cynical | cynic
+deadpan snarker | any | Deadpan | snarker
+curmudgeon | any | Old-fashioned | curmudgeon
+shundere | any | Gloomy | moper
+delinquent | any | Delinquent | delinquent
+smug tease | any | Cheeky | heckler
+tease | any | Teasing | tease
+hothead | any | Short-fused | hothead
+envious one | any | Envious | jealous type
+# --- Dangerous
+sadist | any | Sadistic | sadist
+yandere | any | Possessive | crazed lover
+psycho | any | Unhinged | psycho
+blood knight | any | Battle-hungry | blood knight
+masochist | any | Masochistic | masochist
+affably evil | any | Evil | villain
+vengeful | any | Vengeful | avenger
+berserker | any | Berserk | berserker
+loose cannon | any | Reckless | loose cannon
+ruthless pragmatist | any | Ruthless | pragmatist
+knight templar | any | Righteous | fanatic
+mad scientist | any | Mad-science | mad scientist
+obsessive | any | Obsessive | one-track mind
+# --- Sly
+trickster | any | Mischievous | trickster
+schemer | any | Scheming | schemer
+manipulator | any | Manipulative | manipulator
+rogue | any | Thieving | rogue
+flatterer | any | Bootlicking | flatterer
+two-faced | any | Two-faced | backstabber
+smooth talker | any | Fast-talking | smooth talker
+opportunist | any | Opportunistic | opportunist
+# --- Coin and comfort
+heartless sellsword | any | Heartless | sellsword
+mercenary professional | any | Businesslike | hired sword
+miser | any | Stingy | miser
+kanedere | any | Gold-digging | gold digger
+freeloader | any | Freeloading | freeloader
+gambler | any | Gambling | gambler
+spendthrift | any | Free-spending | big spender
+glutton | any | Ever-hungry | glutton
+foodie | any | Food-loving | foodie
+slacker | any | Lazy | slacker
+laid-back | any | Laid-back | slowpoke
+nemuidere | any | Sleepy | sleepyhead
+drunkard | any | Drunken | drunkard
+soft-hearted sellsword | any | Soft-hearted | do-gooder
+# --- Faith and honour
+zealot | any | Preachy | zealot
+crusader | any | Crusading | crusader
+knight in shining armor | any | Knightly | knight
+honor-bound | any | Honorable | oath-keeper
+# --- Drama
+braggart | any | Boastful | braggart
+paper tiger | any | All-talk | paper tiger
+chuunibyou | any | Delusional | edgelord
+chuunibyou hero | any | Heroic | chosen one
+chuunibyou villain | any | Sinister | dark lord / dark lady
+mood swinger | any | Moody | drama king / drama queen
+stepford smiler | any | Ever-smiling | smiler
+crybaby | any | Weepy | crybaby
+bard | any | Singing | bard
+# --- Charmers
+lecher | any | Lecherous | lecher
+lusty | any | Lusty | hedonist
+casanova | any | Romantic | casanova / heartbreaker
+femme fatale | woman | Seductive | femme fatale
+yottadere | any | Tipsy | drinking buddy
+kekkondere | any | Wedding-mad | groom-to-be / bride-to-be
+shameless flirt | any | Flirty | flirt
+secret pervert | any | Naughty | secret pervert
