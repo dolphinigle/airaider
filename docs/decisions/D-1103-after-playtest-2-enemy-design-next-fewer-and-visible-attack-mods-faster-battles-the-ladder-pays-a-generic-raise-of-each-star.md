@@ -7367,3 +7367,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3696. **To do: what the envoy says at the quest's start is its own line, shorter than the quest's text** (2026-12-29, the designer; E-0725, on point 3682). Verbatim: "add todo after this: the envoy dialogue at quest start should be different than quest text. its the envoy DIRECTLY speaking, so shorter" In [future-todo.md](../future-todo.md) as FT-174.
 
 3697. **The painted redesign of the unit's page is far better; the workplace is a bigger icon without a box** (2026-12-29, the designer; E-0732). Verbatim: "that redesign is way cleaner and better."; "the workplace icon should be bigger though / and remove the box around it". The merc's painting is mended so, and a thrall and a captive are painted in the same look, waiting for the word to save all three.
+
+3700. **The 72 envoys' sprites and the nine flags are accepted; next, a pilot of the envoys' own lines** (2026-12-29, the designer; E-0725, on points 3690, 3695; FT-174). Verbatim: "ok looks fine now. save and record an dreayd for /compact first. then we can pilot some of their texts."
