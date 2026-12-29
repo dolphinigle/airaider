@@ -33,6 +33,7 @@ The first round of the same events, written before the rules below, is kept unde
 8. **Low stakes are welcome.** Small, everyday slices of life (a dragonkin moving his bunk next to the kitchen fire in winter) are the heart of the 1★ events (points 1723-1725: "the dragonkin in winter one struck me really great", "because its very rpg ey").
 9. **The tone is the designer's** (D-0339). Agree two or three short ideal samples first, then tune the prompt toward that level; the designer reads about five at a time. Dark is a look, never a sad story (point 1663).
 10. **As long as its sample, and it ends plainly** (points 2589, 2594). A writer fills whatever length it is given, so each voice gets the length of its own agreed sample, never one limit for all. A joke tacked on at the end reads as weird ("and to step on nobody's bones"): the trouble itself may be funny; the text ends on the request, the pay or the plain consequence.
+11. **A speaker's personality has several sides, never a habit** (points 3702, 3704). "Worries whether you have eaten" or "slips away from every question" makes a person one-dimensional: the writer brings it back in every line. Give three or four plain traits, how they see the listener, and how they speak. And a person talking is not a paper: a contract's words are for the contract.
 
 ### How a prompt is built
 
@@ -48,6 +49,8 @@ The first round of the same events, written before the rules below, is kept unde
 5. **The output shape:** JSON lines, the fields, their word counts.
 
 **Deal the broad inputs in code; leave the writer free** (point 1730: "let writer has freedom. only deal vague tags like tone, etc. dont deal too detailed tags like what kind of restraints, animals etc"). Code deals what spreads a set without adding to the story: the tone, the cast (genders, peoples, builds), the picture's hour and view. Variety comes from these dealt inputs, never from wording (E-0552, findings). **Every dealt input pulls the story, so deal nothing the story would hang on** (point 1742): a dealt place or kind of story (a bet, a find, an omen) bent the stories even as a "hint" (the writer kept the dealt place in 21 of 29 tellings); the writer decides what happens, then the place where it would really happen. Where a dealt input would still bend the story, the writer trades it and says so (point 1735). Details (which restraint, which animal, which prop) are the writer's.
+
+**One writer writes most of a set** (point 3712: "ahve one writer writes MOST of it instead of one per writer, to make them varied"). A writer that sees its own lines does not repeat them; many writers with a few lines each all find the same first idea. Give one writer a whole voice, or as much of it as one call holds.
 
 **Every writer gets every rule it needs.** A brief cut short to reuse it for another family dropped all the writing rules for the faction, Prestige and opening events (point 1735). When one brief feeds several writers, check that each rendered prompt still holds the rules.
 
