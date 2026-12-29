@@ -60,7 +60,7 @@ The sheet is only drawn from a splash the player has kept: it copies that splash
 
 ## 5. Measuring: one look by a cheap vision model
 
-**The question is final** (points 3758 to 3787): [E-0738](../../experiments/E-0738-the-sprite-question-second-version-left-and-right-waist-hidd/README.md) `question.py`, told the columns of [sprite-columns.md](sprite-columns.md); `final.py` runs it and builds the data. What holds whatever is asked:
+**The question is accepted but for the list of effects, which the designer is still settling** (points 3758 to 3787): [E-0738](../../experiments/E-0738-the-sprite-question-second-version-left-and-right-waist-hidd/README.md) `question.py`, told the columns of [sprite-columns.md](sprite-columns.md); `final.py` runs it and builds the data. What holds whatever is asked:
 
 - **One call a row of the sheet** (5, 5 and 4 pictures). Eight pictures a call was clearly worse: 25 pixels off instead of 19 on a figure of 430.
 - **One ruler over the whole picture,** numbered in the picture's own pixels, at most 1.15 megapixels so that the model does not shrink it. The answer in pixels, not in shares of a cell.
