@@ -37,4 +37,6 @@ The designer, 2026-12-29 (D-1103 point 3824): "pls propose in that artifact ALL 
 
 **Round 3** (point 3828): goodbye, first meeting, clicked too often and Proud out, "Leave it to me" in, Given a gift merged into Thankful: 25 kinds, 50 clips; "the rest looks fine". Price, from what 60 batch clips cost ($0.00024 each) and $0.0149 a voice: 383 voices $5.7 and 19,150 clips $4.7, about $10.4 before 1 January 2027 and twice that after. `record.py` records one whole set (the tsundere first).
 
-After it: one character recorded in full, heard, and only then the lines of the others.
+**The tsundere in full** (`record.py`, tab "Hear the tsundere"): 50 of 50 clips, $0.0065, about 6 minutes in the batch; none silent, 0.3 to 2.6 seconds each. A second Gemini wrote down the words: right in nearly all, but it is no judge of noises. To listen to: "But..." (0.3 s, heard as music) and "N-no..." (heard as laughing). Waits for the designer's ear.
+
+After it is heard: the lines of the others.
