@@ -45,7 +45,7 @@ if __name__ == '__main__':
     import fcntl; hold = open(R + 'lock', 'w'); fcntl.flock(hold, fcntl.LOCK_EX | fcntl.LOCK_NB); hold2 = open(B + 'lock', 'a'); fcntl.flock(hold2, fcntl.LOCK_EX | fcntl.LOCK_NB)
     os.makedirs(PNG, exist_ok=True); MAX = int(sys.argv[2]) if len(sys.argv) > 2 else 10**9; threading.Thread(target=guard, daemon=True).start()
     while True:
-        D = load(F); bad = load(FAIL); first = open(R + 'first.txt').read().split() if os.path.exists(R + 'first.txt') else []; L = [x[:-4] for x in os.listdir(P) if x[:-4] not in D and x[:-4] not in bad]; random.shuffle(L); L.sort(key=lambda i: i not in first)
+        D = load(F); bad = load(FAIL); first = open(R + 'first.txt').read().split() if os.path.exists(R + 'first.txt') else []; L = [x[:-4] for x in os.listdir(P) if x.endswith('.txt') and x[:-4] not in D and x[:-4] not in bad]; random.shuffle(L); L.sort(key=lambda i: i not in first)
         if not L or os.path.exists(STOP) or out[0] >= MAX: break
         say(len(L), 'to draw'); 
         with ThreadPoolExecutor(int(sys.argv[1])) as ex: list(ex.map(one, L[:600]))

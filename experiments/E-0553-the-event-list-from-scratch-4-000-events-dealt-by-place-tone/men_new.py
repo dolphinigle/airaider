@@ -67,6 +67,15 @@ def read():
         else: left.append(x)
     for n in names(): E = json.load(open(f'{O}{n}-in.json')); open(f'{O}{n}.jsonl', 'w').write('\n'.join(json.dumps(I[e['id']][0], ensure_ascii=False) for e in E if e['id'] in I) + '\n')
     json.dump(left, open(O + 'left.json', 'w'), ensure_ascii=False, indent=1); print(len(L), 'read,', len(Z), 'faults,', len(M), 'mended, left', len(left)); [print(json.dumps(x, ensure_ascii=False)) for x in left]
+def join():  # the read concepts join the run: table, gate, prompts
+    from epithets2_art import FLAG
+    L = rows(); skip = {x['id'] for x in json.load(open(O + 'left.json'))} if os.path.exists(O + 'left.json') else set(); L = [(r, s) for r, s in L if r['id'] not in skip]; assert not (x := [r['id'] for r, s in L if bad(r, s) and not (len(r['people']) == 4 and bad({**r, 'people': r['people'][:3]}, s) is None)]), x
+    men.put('new-men', [r for r, _ in L], [s for _, s in L]); P = 'raw/men/prompts/'; ids = {r['id'] for r, _ in L}; A.prompts('men/new-men', '', ids, P + '{id}.part'); G = json.load(open(men.O + 'gate.json')); G = [g for g in G if g['id'] not in ids]
+    for r, s in L:
+        t = open(P + r['id'] + '.part').read(); assert t.count('\n\nThe people: ') == 1; t = re.sub(r'\{((?:their|our|the|its|an?) [a-z ]+)\}', r'\1', t).replace('\n\nThe people: ', '\n\n' + FLAG + '\n\nThe people: ', 1); assert not re.search(r'\{\w', t), t
+        G.append(dict(id=r['id'], concept=f"{s['title']}: {s['text']}", artConcept=f"{r['place']}; {'; '.join(', '.join(filter(None, p)) for p in r['people'])}; behind: {r['behind']}; {r['mood']}; {r['hour']}; {r['view']}")); open(P + r['id'] + '.part', 'w').write(t)
+    json.dump(G, open(men.O + 'gate.tmp', 'w'), ensure_ascii=False, indent=1); os.replace(men.O + 'gate.tmp', men.O + 'gate.json'); a = json.load(open('art-table.json')); a['part']['ids'] = sorted({g['id'] for g in G}); a['reader'] = a['reader'].split(' The 726')[0] + ' The stories that had no concept: written and read by fresh readers the same day (table/art/men/new/read.json).'; json.dump(a, open('art-table.tmp', 'w'), indent=0, ensure_ascii=False); os.replace('art-table.tmp', 'art-table.json')
+    [os.replace(P + i + '.part', P + i + '.txt') for i in ids]; print(len(ids), 'joined,', len(G), 'in all, left out', sorted(skip))
 def show(n):
     for r, s in random.sample(rows(), n): print('\n' + r['id'], bad(r, s) or 'ok', '|', s['title'] + ':', s['text'], '\n  ', r['place'], '|', '; '.join(', '.join(filter(None, p)) for p in r['people']), '|', r['behind'], r['others'], '|', r['tone'], '|', r['mood'], '|', r['hour'], '|', r['view'])
 if __name__ == '__main__': a = sys.argv[1:]; globals()[a[0]](*map(int, a[1:]))
