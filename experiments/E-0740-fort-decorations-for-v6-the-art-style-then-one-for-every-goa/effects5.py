@@ -3,8 +3,8 @@ import json
 P = json.load(open('points5.json')); P['globe'] = json.load(open('points.json'))['3']
 def s(t, p, c, k=2, dx=0, dy=0, w=1, h=1): return {'type': t, 'x': round((p['x']+dx*p['w'])/100, 4), 'y': round((p['y']+dy*p['h'])/100, 4), 'w': round(p['w']*w/100, 4), 'h': round(p['h']*h/100, 4), 'color': c, 'strength': k}
 def row(t, p, c, k, n, up=True, **q): return [s(t, p, c, k, **({'dy': (i+.5)/n-.5, 'h': 1/n} if up else {'dx': (i+.5)/n-.5, 'w': 1/n}), **q) for i in range(n)]
-def one(f):
-    k = f.replace('-2', ''); q = lambda n: [p for p in P[f] if p['name'].startswith(n)]; a = lambda n: q(n)[0]
+def one(f, L=None):
+    k = f.replace('-2', ''); q = lambda n: [p for p in (L or P[f]) if p['name'].startswith(n)] or [p for p in P[f] if p['name'].startswith(n)]; a = lambda n: q(n)[0]
     if k == 'sword': return row('flame', a('blade'), '#ff7a1e', 1, 5, w=.45)+[s('embers', a('blade'), '#ffb04a', 3, w=.6)]
     if k == 'cauldron': return [s('flame', p, '#ff7a22', 2, w=.7, h=.6) for p in q('fire')]+[s('embers', p, '#ffb04a', 1) for p in q('fire')]+[s('steam', a('stew'), '#fff3dc', 2, w=.7), s('bubbles', a('stew'), '#ffe08a', 2, w=.8), s('glint', a('stew'), '#ffe9a8', 2)]
     if k == 'globe': return [s('magic', a('ball'), '#4f86ff', 3, w=.7, h=.7), s('glint', a('ball'), '#ffe39a', 3, w=.85, h=.85), s('fireflies', a('ball'), '#ffd86a', 3, w=1.4, h=1.4), s('wisps', a('ball'), '#ffc13a', 3, w=1.1)]
