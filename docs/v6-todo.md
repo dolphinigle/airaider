@@ -69,7 +69,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 **For the implementor: start with the architecture, not with a screen or an effect** (the designer, pt 3800). *The steps are Claude's, from the records they name.*
 
-1. **Read [v6-build.md](design/v6-build.md)** (a draft until the designer has approved it): the parts, how nothing lags, the data, the checks, the order of the seven steps. It rests on [D-1230](decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) and [D-1268](decisions/D-1268-v6-has-no-perceptible-lag-a-responsiveness-budget-and-the-en.md). Then [v6-rules.md](design/v6-rules.md) (the rules) and [concept-art.md](design/concept-art.md) (the screens).
+1. **Read [v6-build.md](design/v6-build.md)** (approved, pt 3848): the parts, how nothing lags, the data, the checks, the order of the seven steps. It rests on [D-1230](decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) and [D-1268](decisions/D-1268-v6-has-no-perceptible-lag-a-responsiveness-budget-and-the-en.md). Then [v6-rules.md](design/v6-rules.md) (the rules) and [concept-art.md](design/concept-art.md) (the screens).
 2. **Build the base first** (its step 1), with the biggest possible fort and its lag test. **No vertical slice** (the designer, pt 3842).
 3. **Then the rows below, one system at a time,** in its order; the AI server beside them, since the AI is in on release day (pt 3842). The effects (C42) are one system like the others: [particles.md](design/particles.md) section 7.
 

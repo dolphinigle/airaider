@@ -2,11 +2,12 @@
 
 **How the code of v6 is put together, and in what order it is built.** From scratch, in another engine than v5 (the designer, D-1103 point 3842). What the game does stands in [v6-rules.md](v6-rules.md) and the design pages; how it looks in [concept-art.md](concept-art.md); what is left in [v6-todo.md](../v6-todo.md).
 
-**Status: a draft** (2026-12-29, E-0750). The structure is Claude's; the four rulings under it are the designer's:
+**Status: approved by the designer (2026-12-30, 3848)**, but for the order of section 12, which waits for a yes (E-0750). The structure is Claude's; the rulings under it are the designer's:
 
 - **From scratch, no code of v5 is carried over** (3842). v5 stands still since 2026-12-29 (3844, tag `v5-final`) and shows what a rule does; its formulas are followed, never its way of working them out.
 - **v5's key problem was lag** (3842). When two ways are open, the one that can't lag wins.
 - **No vertical slice** (3842): the whole game is built, system by system.
+- **No lag comes from a solid structure** (3848), not from repairs afterwards.
 - **The AI is in on release day** (3842), so its server is built beside the game, not after it.
 
 It fills in [D-1230](../decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) (what runs where) and [D-1268](../decisions/D-1268-v6-has-no-perceptible-lag-a-responsiveness-budget-and-the-en.md) (nothing lags).
@@ -50,6 +51,17 @@ A middling fort is no proof. v5 was fast for its first weeks too.
 | `tools` | Turn tables and pictures into game files, and check them | |
 | `services/ai`, `packages/contracts`, `packages/generation` | The AI server, the form of every request, our recipes for pictures and texts | Never the state of a game, only what a request brings |
 
+**No knots.** In v5, 54 of the 135 files of the rules depend on each other in one ring: none of them can be understood, changed or made faster alone. In v6 the systems stand in one order, and each may only ask those before it:
+
+1. content, numbers, dice
+2. units, goods, items, relics
+3. buildings, jobs, needs, lessons, captives
+4. fights, quests, loot
+5. Prestige, Market, contracts, factions, relations, events
+6. the week, which calls them all in turn; goals, epithets, chronicle, newspaper, which only read what happened
+
+A system that needs something from a later one does not call it: it writes down what happened, and the later one reads it. **A ring does not build.** Before a system is written, its border comes first: what it owns, what it can be asked, what it reports. **After every step of section 12 a fresh reader looks at the whole structure,** before the next step starts.
+
 **The build enforces this,** not a text: the simulation is a project without a reference to Godot, so a wrong use does not compile.
 
 **Versions** (checked 2026-12-29): Godot 4.8 with .NET 10. C# games can't be exported to the web, which we don't need.
@@ -92,7 +104,13 @@ apply(state, command)         a refusal with its reason, or the new state and wh
 
 - **A number worked out from others is kept with what it was made from.** When those are unchanged, it is not worked out again. One helper does this for the whole game; no screen keeps its own.
 - **What takes longer than a frame runs in the background:** the success chance, End Week, preparing the next week, saving, opening pictures. The screen shows the last answer, marked as being worked out, until the new one is there. An answer that comes too late is thrown away.
-- **The success chance** (point 3125): a quick score of every unit for this quest picks a few squads (foes, checks, wounds, items); a few test fights for the best one give the number. The card and Auto use the same squad. An estimate is enough (3749).
+- **The success chance** (point 3125) *(tried on a copy of v5, E-0750 "The estimate")*:
+  1. A quick score of every unit for this quest picks a few squads (foes, checks, wounds, items). The card and Auto use the same squad.
+  2. **One average fight first,** without luck, tells whether the quest is clearly safe, clearly hopeless or close. It is no answer by itself: on close quests it was off by 16 points on average.
+  3. **Only close quests get real test fights,** in the background, and only until the number is good enough. An estimate is enough (3749).
+  4. **A fight jumps from one action to the next.** v5 went through it in tenths of a second, mostly with nothing happening.
+  5. The checks need no trying: their chances are known and are multiplied in.
+  6. The answer stays until the squad, its items, its wounds or the quest change.
 - **The next week is made while the player watches this one** (D-0720). A thing is shown only when it is complete. A number the player has seen never changes because an answer came late.
 
 ## 6. Content
@@ -181,6 +199,7 @@ Each owns its part of the state, its tables, its commands, its views and its tes
 | **Rules** | each rule of v6-rules.md, by its line; what stands in two places follows the order written at its top | every change |
 | **Against v5** | where a rule has not changed: the same numbers in give the same numbers out. v5 writes the lists once, v6's tests read them | every change to a rule |
 | **Same game, same result** | a recorded game gives the same result in the picture game, the text game and after saving and loading | every change |
+| **Structure** | the order of section 2, no rings | every change; a fresh reader after each step |
 | **The full fort** | no limit of section 1 is broken | every change |
 | **Content** | section 6 | every change |
 | **Look** | screens beside their accepted pictures (cheap vision model) | when a screen changes |

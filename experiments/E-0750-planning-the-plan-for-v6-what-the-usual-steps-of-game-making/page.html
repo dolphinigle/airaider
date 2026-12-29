@@ -43,7 +43,7 @@ section[hidden],main>div[hidden]{display:none}
 <h1>We build the whole game, system by system</h1>
 <p class="lead" style="margin-top:14px"><span>No vertical slice: v5 has shown that the game works, and the look is accepted. v6 is written from scratch in Godot, and nothing in it may lag.</span></p>
 <ul class="do">
-<li><b class="s">You read</b><b>How it’s built</b> (second tab)</li>
+<li><b class="s ok">Done</b><b>How it’s built</b> (second tab)</li>
 <li><b class="s">You read</b><b>In what order</b> (right below)</li>
 <li><b class="s ok">Done</b><b>Open questions</b> (third tab)</li>
 <li><b class="s ok">Then</b><b>We start building.</b> No more planning after this.</li>
@@ -68,6 +68,15 @@ section[hidden],main>div[hidden]{display:none}
 <h1>Built so that it can’t lag</h1>
 <p class="lead" style="margin-top:14px"><span>v5 was slow because of how it worked things out, and a new engine alone would not cure that. So these things are done in another way:</span></p>
 <div id="lag" style="margin-top:20px"></div>
+</section>
+<section class="b pale">
+<h2>A solid base, no spaghetti</h2>
+<p class="t"><span>v5 is as tangled as you guessed: 54 of the 135 files of its rules all hang on each other. None of them can be made faster alone.</span></p>
+<ul class="fix">
+<li><b>The systems stand in one order.</b> Each may only ask those before it: units, then buildings, then quests, then the world, then the week.</li>
+<li><b>A tangle doesn’t build.</b> The computer refuses it; nobody has to notice it.</li>
+<li><b>After each of the seven steps,</b> somebody who hasn’t seen the code checks the whole structure before we go on.</li>
+</ul>
 </section>
 <section class="b dark">
 <h2>The full fort</h2>
@@ -117,7 +126,7 @@ $('road').innerHTML=road.map((r,i)=>`<div><img src="t${i+1}.webp" alt="The fort 
 const rows=(id,h,a)=>$(id).innerHTML=`<div class="row h"><span>${h[0]}</span><span>${h[1]}</span></div>`+a.map(r=>`<div class="row"><h3>${r[0]}</h3><p>${r[1]}</p></div>`).join('');
 rows('lag',['v5','v6'],[
 ['Dragging a unit froze the game for about a second: it tried out every place on a full copy of the game.','It never copies the game. A place’s preview is one small sum.'],
-['Every quest card played 64 test fights, again after each change.','A quick estimate first. A few test fights run in the background, while the screen goes on.'],
+['Every quest card played 64 test fights, again after each change.','One average fight sorts the quests into safe, hopeless and close. Only the close ones get test fights, in the background. I tried it on v5: most quests are clearly one or the other.'],
 ['One change redrew nearly the whole screen.','Only what changed is redrawn.'],
 ['Buying a tile worked out the whole fort anew.','Only the tiles beside it are worked out.']]);
 rows('rest',['What','How'],[

@@ -35,6 +35,16 @@ Weak spot: apart from Steam's pages these are makers' opinions, not measurements
 
 **The holes (an Opus reader over all rules, screens and v5's code; the main ones checked by hand):** 17 found. Six put right at once (which source wins, whole numbers against rates, the longer year in three texts, the Relic Room before the Warehouse in the goals, chests opening together, decorations give no bonus); "Lucky Boot" (a Mythic prize from a skill check, which v5's cap of 40% of the reward may rule out: let a Mythic find ignore the cap) and removing a foundation that others stand on (only when nothing depends on it) are the builder's, noted in v6-build.md; eleven went to the designer and are answered (points 3845, 3847).
 
+**The estimate** (`estimate/`; the designer asked for a better way): on a copy of v5, the only luck in a fight is the critical hits, each enemy's first strike and (off in the game) its form. So one fight without luck was tried in place of 64, and the enemy strength at which it tips from won to lost was looked for.
+
+- **As the answer it fails.** 180 squads and quests of two games, half to fit and half to test: on the 10 quests that were really open (5 to 95%), off by 16 points on average, 34 at worst; 64 test fights: 4 and 8. True chance: 400 fights.
+- **As a sorter it is useful.** 41 others, enemies 40% too strong for the tipping point: 2% won on average, 25% at most; 40% weaker: 95% on average, with one odd case at 12%. So the edge must be wide, and anything doubtful is played out.
+- **Most quests are not open:** 80 of 90 in the test half were above 95% or under 5%.
+- **Cost under load** (the machine was busy): 64 fights 18 to 22 ms a card in v5, one 1 ms.
+- *Weak spot:* the automatic player got only to easy quests of one fight with one or two mercs. To be tried again on v6's own fights in step 3.
+
+**v5's structure:** 54 of the 135 files in `v5/src/engine` import each other in one ring (value imports, types left out).
+
 ## Verdict
 
 Open until the designer has read the page.
