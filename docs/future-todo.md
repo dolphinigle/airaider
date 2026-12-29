@@ -1452,3 +1452,14 @@ The designer, verbatim: "add note for v6: polish. for example, newspaper should 
 - **Already asked for:** the faction pennant unfurls like a flag (point 2670), the sprites' own sounds (FT-066), rain bouncing off the roofs (point 3076).
 - **Never annoying, *Claude's* measure until the designer sets one:** under half a second for anything opened often; the player never waits for it (a press finishes it at once, and the content can be read and pressed meanwhile); the bigger moves only for things seen once a week or less; one switch in the settings turns them down.
 - **Next, in v6:** one pass over every screen with a list of its things and the one movement each gets, shown to the designer before it is built.
+
+## FT-171 — v6: the sprite pass also reads each pair's offset, so a unit never jumps
+
+**Status:** to do, v6, with the sprite sheets' one vision read (height, effect anchors) · **Reported:** 2026-12-29
+
+The designer, verbatim: "btw add todo when haiku later does the sprite pass to do particles etc, it should also check if the work sprites are misaligned and should be offsetted so the unit doesnt teleport"; "(same for attack / windup)" (D-1103 point 3686).
+
+- **The pairs:** the two work pictures (the movement starts, the same movement finished), and the wind-up and the attack.
+- **The question for Haiku:** when the game swaps the first picture for the second, does the body jump? If it does, how far must the second picture move, across and up or down, so the unit stays where it stood?
+- **What is saved:** one offset (x, y) for each pair, beside the anchors; the game moves the picture by it.
+- *Claude's:* what should stay put is whatever does not move in the act: the planted foot, else the hips or the seat. A real step, lunge or leap is the pose and stays. Haiku marks that one spot in both pictures and code takes the difference; first tried on about 20 sheets and shown to the designer as moving pictures.
