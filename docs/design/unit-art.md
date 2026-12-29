@@ -519,6 +519,7 @@ The four face lines are written with the poses, after the character table, from 
 
 - **Finish** follows [Shaded Mini G and the shared Idle B instruction](art.md#prompt-lines) (pts 1797, 1802, 1923, E-0586, E-0608). Keep the sheet opaque on flat magenta with a bold near-black outline around every figure. Keep magenta off the character and put the Background line last (D-1245).
 - **No drawn effects:** attacks are the pose and the weapon alone; the game adds effects (`NO_FX`; D-1245).
+- **A faction's envoy has the merc's fourteen pictures** (D-1103 points 3668, 3682); only work A and work B differ: the envoy giving us the job, the way that faction brings its message ([concept-art.md](concept-art.md), the envoys; lines in E-0725 `sheets.json`, drawn with `sheets.py` and `drawsheets.sh`).
 - **An enemy's sheet has seven pictures** (section 13); everything else in this section about finish, words, torn clothes, the blow and the animation holds for it.
 - **14 frames, for v6 (points 2043, 2045, 2054, 2055):** idle, **sad**, leisure, rest, **talk** | **angry**, **surprised**, **celebrate**, work A, work B | walk A (near leg in front), walk B (far leg in front; point 2123), wind-up, attack (the wide cell). What changed from D-0565's fourteen:
 
