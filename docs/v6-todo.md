@@ -12,7 +12,6 @@ Left:
 
 | | What | Where it stands |
 |---|---|---|
-| A8 | **The Goods page:** a page of its own for all goods | one filterable list by building, and the chain in the popup, wait for the designer (E-0742; pt 3798): https://claude.ai/artifact/CpbumEhtNkUQdZ7mR8VxAD; there are the goods bar, the list that opens from it and a good's popup |
 | A3 | **The key art:** the one big picture of the game | once the game is playable (pt 3792) |
 | A4 | **The game's logo:** Fort Misfits | once the game is playable (pt 3792) |
 | A5 | **The Steam page's pictures,** made from the key art | once the game is playable (pt 3792) |
