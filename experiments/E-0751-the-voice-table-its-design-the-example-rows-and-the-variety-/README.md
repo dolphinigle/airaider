@@ -1,0 +1,43 @@
+---
+id: E-0751
+title: The voice table: its design, the example rows and the variety checks
+date: 2026-12-29
+status: running
+type: lab
+question: How should the table of all 383 voices and their texts be made, and which checks keep it varied?
+verdict:
+decisions: [D-1103]
+commit:
+---
+
+## Question
+
+Point 3843: design the table (the character voice first, then all the texts) and the variety checks, before anything is filled. Settled rules: [voices.md](../../docs/design/voices.md), [tables.md](../../docs/design/tables.md).
+
+## Setup
+
+- `table.txt`: one entry a person: `## name | man`, `Voice | the sentence Gemini gets`, then a row a kind of noise, as in E-0749 `sets.txt`. The fights' directions are not written: code adds them.
+- `variety.py`: the checks code can do; its limits stand at the top (*Claude's numbers*).
+- `blind.py SEED`: "guess who": the sets without names, and everybody of their groups to choose from, for a reader (Haiku) -> `raw/blind.txt`.
+- `tab.py`: the tab "The table" of https://claude.ai/artifact/FcBcK6gW4qDBqBZcP5Ddnz, built by E-0749 `page.py`.
+
+## Result
+
+**Proposed, nothing accepted yet.** Filled in two passes: all 383 voices side by side, then the texts. Three personalities as examples, him and her: sweetheart, the stoic, Cheerful survivor (thrall).
+
+- **The draft voices are too alike:** 45 findings, such as 15 women in their thirties with a "low" voice. They are written again in pass 1.
+- **Guess who, round 1:** 7 of 10 right. Wrong: the sweetheart him (scarves and supper belong to the team dad) and both stoics (duty lines any professional would say). Those three written again.
+
+**Guess who, round 2:** 7 of 10 again. The sweetheart him now right; her taken for the team mom, the stoic her for a kuudere (both right as second pick), the stoic him for a penitent. Proposed: the right one among the first two picks.
+
+**Which words for a voice does Gemini play?** (point 3846; `qualities.py`, `measure.py`, `qtab.py`; tab "Which words work".) 44 voices, three lines each: the plain person, 12 textures for him and her, 12 ways of speaking, 6 whole characters. None refused; 44 voices in five minutes (about ten a minute) on a day that had already made others, so voices do not seem to share the clips' 100 a day; 132 clips by Batch for $0.024, the voices about $0.66. Measured against the plain voice (one voice a word, so chance plays in): nasal, raspy, crisp, booming, high clearly change something; hoarse, husky on him hardly anything. **Waits for the designer's ears.**
+
+Google's library of 2,150 ready voices (`library.py`) shows the words Google uses itself: voices.md section 5.
+
+**The designer's verdicts on the words:** voices.md section 5. **Then all 383 voices written with the words that work** (E-0749 `voices.txt`; the first draft in `raw/voices-draft1.txt`): `variety.py` found 45 faults in the old draft, none in the new one; a fresh reader (Opus) set each beside Who and Talks and found 31, 29 of them mended (the crybaby stays tender: she sobs only when scared). Shown in the tab "The voices", waiting.
+
+**Google's 2,150 ready voices read** (point 3851): only 71 different phrases among 2,120 of them; the ideas are in voices.md section 5.
+
+## Next
+
+The designer looks over the voices -> copied into archetypes.md (`python3 voices.py write`); hear a few; then the texts.
