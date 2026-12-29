@@ -1,44 +1,178 @@
 # Voices (core document)
 
-**All voices of v6 are made with Gemini: `gemini-3.8-flash-tts`. OpenAI's voices are dropped** (point 3810; the designer: "gemini is FAR FAR better than openai. ok that settles it. i think 3.8 is fine actually, it smore consistent"). v5 keeps its OpenAI clips; v6 records every set anew. When each clip plays: [sound.md](sound.md), "The mercs' and thralls' recorded voices".
+**Read this before writing or recording any voice.** How every merc, thrall and enemy of v6 gets a voice: the model, the price, what a set holds, how to write the three texts Gemini gets, and how to record. Accepted by the designer on 2026-12-29 ("ok all sounds good! pls record and save the principles", point 3839) after six rounds of listening (E-0747, E-0748, [E-0749](../../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/README.md)). When a clip plays in the game: [sound.md](sound.md).
 
-## What a set is
+## 1. In short
 
-- **A set for every personality and disposition, him and her:** 383 sets, 50 clips each, 25 kinds of noise (points 3826, 3828, 3833, 3834, 3837). The kinds, where each is used and how often: [`noises.py`](../../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/noises.py) in E-0749. Page: https://claude.ai/artifact/FcBcK6gW4qDBqBZcP5Ddnz.
-- **Dialogue (18 kinds, 32 clips), as in Fire Emblem Awakening:** one clip as somebody starts to speak, none for the rest. It is chosen by what the line does (asking, agreeing, annoyed, worried, "leave it to me"), so it is **generic**: it must fit in front of any line of that kind.
-- **Answers to the player (3 kinds, 9 clips):** hello, given a job, sent on a quest. These are little lines of their own, as much in character as can be. A gift plays Thankful; clicking again and again plays Annoyed.
-- **Fights (4 kinds, 9 clips):** Attack and Hurt are noises; Attacking (the big move, and in dialogue) and Knocked out are words; Knocked out is one clip, a last line.
+- **Model:** Gemini 3.8 Flash TTS, `gemini-3.8-flash-tts`. Not OpenAI, not Gemini 3.1 (section 2).
+- **Three texts make a clip:** the **description** of the voice (once a person), the **words**, the **direction** (often none).
+- **The personality goes into the description, the feeling into the words, and the direction stays as short as it can be.**
+- **50 clips a set, 25 kinds of noise, 383 sets:** about $8 for everything until 31 December 2026, twice that after.
+- **Always through Batch.** One set first, heard by the designer, then many.
+
+## 2. The model
+
+| | Verdict |
+|---|---|
+| **Gemini 3.8 Flash TTS** | **Used for all.** "gemini is FAR FAR better than openai ... i think 3.8 is fine actually, it smore consistent" (point 3810) |
+| Gemini 3.1 Flash TTS preview | "more expressive", but reads noises out as words and is less even |
+| OpenAI's realtime voice | dropped for v6; v5 keeps its clips |
+| Gemini 3.8 Flash-Lite TTS | not tried; Google means it for bulk speech, not for acting |
+
+It makes a voice from a written description, takes a short direction with each line, and can do stammers, very fast speech, an orc's war cry.
+
+## 3. The price
+
+| | Until 31 December 2026 | From 1 January 2027 |
+|---|---|---|
+| Making a voice | $0.015 | $0.03 |
+| A clip through Batch (about a second) | $0.00013 | $0.00026 |
+| A set: voice and 50 clips | $0.02 | $0.04 |
+| **All 383 sets** | **about $8** | **about $16** |
+
+Measured on 23 voices and about 250 short clips. Google's rates now: $0.50 a million tokens of text in, $9 a million of sound out; Batch is half. A clip asked for alone costs twice the Batch price.
+
+**Limits** (the account's first paid tier): 10 single calls a minute and **100 a day**, so clips go through Batch, which has limits of its own and brought back 50 clips in 2 to 8 minutes (Google promises a day). Making a voice is always a single call: 383 voices may take **four days** at 100 a day *(not tested: whether voices count against the same 100)*. Google keeps 200 voices a project, each for a year after its last use, so a set is recorded soon after its voice is made.
+
+## 4. What a set holds
+
+One set for every personality and disposition, him and her.
+
+| Noise | Clips | Where it is used | How often |
+|---|---|---|---|
+| **Telling** | 3 | Any plain line | Most of all |
+| **Asking** | 2 | The line is a question | Very often |
+| **Thinking** | 2 | Not sure, weighing it, looking closely | Often |
+| **Agreeing** | 2 | Yes, all right, will do | Often |
+| **Leave it to me** | 2 | Stepping up to a curio, taking on something they are good at | Often: once a curio |
+| **Refusing** | 1 | No, never, stop that | Sometimes |
+| **Calling out** | 2 | Turning to somebody, saying hello | Often |
+| **Pleased** | 2 | Good news, praise, a good day, something done well | Very often |
+| **Laughing** | 1 | A joke, a win | Often |
+| **Thankful** | 3 | A thank-you in a line; and each time you give them something: a relic, a battle item, a bed in the Infirmary | Often |
+| **Flustered** | 2 | Praise, love, caught at something | Sometimes |
+| **Annoyed** | 2 | Grumbling, teasing, a small complaint; and when you click them again and again | Often |
+| **Angry** | 1 | Real anger, a threat | Sometimes |
+| **Surprised** | 2 | Did not expect that | Often |
+| **Worried** | 2 | Unsure, sorry, afraid for somebody | Often |
+| **Sighing** | 1 | Tired, giving up, hurt in bed | Sometimes |
+| **Sad** | 1 | Somebody left, a quest failed, low spirits | Sometimes |
+| **Scared** | 1 | Real fear. The one place where the crybaby sobs | Rare |
+| **Hello** | 3 | You open their own page | Often |
+| **Given a job** | 3 | Put to work, in a lesson, or set to teach | Very often: every time |
+| **Sent on a quest** | 3 | Put into a squad, or lent to a client | Very often: every time |
+| **Attack** | 3 | Their own blow | Constantly: 3 blows in 10 |
+| **Attacking** | 2 | Words: their big move, with their picture across the screen; and in a dialogue, as they go for somebody | Often: every big move |
+| **Hurt** | 3 | A blow lands on them | Constantly: half of the blows |
+| **Knocked out** | 1 | They fall: a short last line in words, as in Fire Emblem Awakening | Rare: every time |
+
+- **Dialogue works as in Fire Emblem Awakening** (its whole script counted, E-0749): one clip as somebody starts to speak, none for the rest. The clip is chosen by what the line does, so its words are **generic**: they must fit in front of any line of that kind.
+- **Hello, Given a job, Sent on a quest** answer the player's click and stand alone, so they are as much in character as can be.
+- **Attack and Hurt are noises; Attacking and Knocked out are words.** Knocked out is one clip, a last line (point 3838).
+- **Which kind a line gets** *(Claude's plan)*: the written moments get theirs once, by hand; with the AI on, the writer names the kind in the same answer as the line.
 - **Turned down:** a fight begins, a friend falls, we won, hit hard, nearly beaten, goodbye, first meeting, clicked too often, proud.
-- **How each of the 383 sounds** is in [archetypes.md](archetypes.md), "Voice, him / her" (`voices.txt` in E-0749). **Not accepted yet.**
-- **A voice is made from its description,** never picked from a stock list, and kept by its id. Google keeps 200 a project, each for a year after its last use, so a set is recorded soon after its voice is made.
-- **A voice for one merc, made in the game** (D-0781's second use), is Gemini too *(Claude's reading)*.
 
-## The description: who speaks
+## 5. Writing the description
 
-- **One short sentence:** adult age, gender, texture of the voice, and the personality. The personality in it "works super well" (the designer).
-- **Natural, not exaggerated** (point 3824): Gemini takes "low" for very deep. A crybaby sobs only when scared.
-- **Texture, not accents** (point 3826): raspy, husky, breathy, nasal. An accent only for somebody who comes from far away or lives by it (the outsider, the country soul).
-- No passing mood. No child-like words: they are refused.
+> A man in his fifties with a gravelly, gruff, grumbling voice, short-tempered and good at heart.
 
-## The words: what they say
+1. **One sentence:** an adult age, the gender, the texture of the voice, the personality.
+2. **The personality belongs in it:** it "works super well" (the designer).
+3. **Texture:** raspy, husky, hoarse, gravelly, breathy, nasal, silky, throaty. **An accent only where it makes sense:** the outsider, the country soul (point 3826).
+4. **Natural, never exaggerated** (point 3824). Gemini takes "low" for very deep. The old descriptions were pushed because OpenAI needed it.
+5. **Who they always are, not a mood.** A crybaby has a tender voice; she sobs only when scared.
+6. **No child-like words:** they are refused.
 
-- **The words carry the feeling;** an angry direction on a neutral line stays weak. A stronger wish belongs in the words.
-- **What must be heard is spelled out:** a stammer ("I-it's nothing!", "W-whatever!"), a pause ("Not... like this..."). A direction adds no words or noises.
-- **Noises that work:** "Hah!", "Yah!", "Hyah!"; "Ngh!", "Agh!", "Gah!". **Bad:** "Ow!", "Haaah!" and every long scream, "Uhh...".
-- **No tag beside a spelled noise** (`<grunt> Ngh!`): the sound comes twice.
-- **From who they are first,** then from the pool for variety: [`pool.txt`](../../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/pool.txt) has 428 everyday words and noises by kind and manner of speaking (plain, soft, rough, grand).
-- More clips of the same noise: another spelling, or the same request sent twice.
+All 383 stand in [archetypes.md](archetypes.md), "Voice, him / her", written in E-0749 `voices.txt`. **Four are heard and accepted; the others are a draft.**
 
-## The direction: as little as possible
+## 6. Writing the words
 
-- **None where the words say it all.** Google's guide: "most requests need no style instruction at all", and extra words make the voice drift; a long "HAAAH!" with a long direction came out as another person (point 3834).
-- **Otherwise a few words:** "flustered", "grudging", "touched, hiding it". One sentence on how it sounds gives the most expression, where a line needs it (point 3819).
-- **A noise gets what is happening,** barely (point 3833): "attacking an enemy", "hit by an enemy", "struck down by an enemy". Never "a cry of effort", never "short, sharp".
-- **One way of speaking for the whole line.** Laughing all through it, very fast, a huff before the first word: all work. A change on the way ("the end breaks up into sobs") is not played.
+1. **From who they are.** Read the entry in archetypes.md (Who, Talks, its lines), then write.
+2. **The words carry the feeling.** An angry direction on a neutral line stays weak: make the line angrier.
+3. **Spell out what must be heard:** a stammer ("I-it's nothing!"), a halting breath ("I won't... kneel..."), a huff ("Hmph. Thanks.").
+4. **Short.** One to four words in dialogue, up to six when the player clicks.
+5. **Noises that work:** "Hah!", "Yah!", "Hyah!", "Hrah!"; "Ngh!", "Agh!", "Argh!", "Gah!", "Oof!"; "Hmm...", "Haah...", "Heh heh.". **Bad:** "Ow!", "Uhh...", "Haaah!" and every long scream.
+6. **No tags** beside a spelled noise (`<grunt> Ngh!`, `<sob>`): the sound comes twice.
+7. **Variety:** [`pool.txt`](../../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/pool.txt) has 428 everyday words and noises by kind and manner of speaking (plain, soft, rough, grand). More of one noise: another spelling, or the same request sent twice.
 
-## Making them
+## 7. Writing the direction
 
-- **The steps:** the set in `sets.txt` (E-0749), `python3 sets.py` (checks the kinds and counts), `voices` (one call each), `send`, `get`.
-- **Price:** a voice $0.015, a clip about $0.00013 through Batch: all 383 sets **about $8 until 31 December 2026, twice that after.**
-- **Batch for everything, experiments too** (point 3816): half the price, a few minutes for 50 clips though Google promises only a day. Single calls stop at 10 a minute and **100 a day**. A voice is made by a call of its own, outside Batch.
-- **Every clip is checked:** length, silence, the words heard (E-0747 `check.py`); a clip under 0.2 s or a noise over 2 s is asked for again. A second Gemini is no judge of noises: it writes "[laughter]" for a sob or a shout. One volume for a character, so a whisper stays quiet.
+| Line | Direction |
+|---|---|
+| The words say it all: "Shut the door.", "How thoughtful." | **none** |
+| A feeling the words leave open: "Fine.", "What?!" | one to four words: *grudging*, *shocked*, *touched, hiding it* |
+| A bare noise or a sigh | what it is: *thinking*, *a weary sigh*, *laughing* |
+| Attack, Attacking | *attacking an enemy* |
+| Hurt | *hit by an enemy* |
+| Knocked out | *struck down by an enemy* |
+
+- **As few words as possible** (point 3834). Google's guide: "most requests need no style instruction at all", and extra words make the voice drift; a long scream with a long direction came out as another person.
+- **A noise needs to know what is happening** (point 3833), and no more. Never "a cry of effort", never "short, sharp".
+- **One way of speaking for the whole line.** Laughing all through it works; "the end breaks up into sobs" is not played.
+- **Never the age, the gender or the accent:** those belong to the voice.
+
+## 8. Four accepted sets
+
+The bar for all others. The direction stands in brackets; the fights have those of section 7.
+
+| Noise | Tsundere, her | Grump, him | Still in charge, him (thrall) | Defiant, her (thrall) |
+|---|---|---|---|---|
+| Telling | "So." *(brisk, to the point)* "Well..." *(a little reluctant)* "Listen." *(bossy)* | "Look." "Well..." "Listen up." | "Now then." "Do pay attention." "As I was saying..." | "Look." "Listen." "Let's be clear." |
+| Asking | "Hm?" *(curious, trying not to show it)* "What is it?" *(impatient)* | "What?" *(impatient)* "Eh?" | "Yes?" "Is that so?" | "What?" *(sharp)* "Oh, really?" |
+| Thinking | "Hmm..." *(thinking it over)* "Let me see." *(serious, focused)* | "Hmm..." *(thinking)* "Let me see." | "Hmm..." *(thinking)* "Let me consider." | "Hmm..." *(thinking)* "Let me think." |
+| Agreeing | "Fine." *(giving in)* "Obviously." *(proud)* | "Fine." *(grudging)* "Yeah, yeah." | "Very well." "You may." | "Fine." *(through her teeth)* "If I must." |
+| Leave it to me | "Leave it to me." *(confident, brisk)* "Move. I'll do it." *(bossy, sure of herself)* | "Give it here." "Move over." | "Allow me." "Watch and learn." | "I'll do it." "Watch me." |
+| Refusing | "No way!" *(sharp)* | "Not a chance." | "Out of the question." | "Never!" |
+| Calling out | "Hey." *(casual)* "Hey, you!" *(sharp, wanting attention)* | "Oy." "You there." | "You there!" "Ah, there you are." | "Hey!" "You!" |
+| Pleased | "Heh." *(a small, pleased laugh)* "Not bad." *(trying to hide a smile)* | "Not bad." *(grudging)* "That'll do." | "Splendid." "You're learning." | "Hah. Good." "That's better." |
+| Laughing | "Haha!" *(a laugh that slips out)* | "Heh heh." *(chuckling)* | "Ho ho ho!" *(laughing)* | "Ha ha ha!" *(laughing)* |
+| Thankful | "I-it's nothing!" *(flustered, voice cracking)* "Th-thanks." *(embarrassed, very small)* "For me? Hmph." *(touched, hiding it)* | "You shouldn't have." *(touched, hiding it)* "Hmph. Thanks." "What's this for?" *(suspicious)* | "How thoughtful." "At last." "For me? Naturally." | "You can't buy me." "Thanks... I guess." *(reluctant)* "What's the catch?" |
+| Flustered | "W-what?!" *(flustered)* "I-I mean..." *(flustered, looking for words)* | "Wh-what?" *(embarrassed)* "N-none of that." *(embarrassed)* | "W-well! I never!" *(flustered)* "I b-beg your pardon?" *(flustered)* | "Wh-what?!" *(flustered)* "Sh-shut up!" *(flustered)* |
+| Annoyed | "Hmph." *(an offended huff)* "Ugh." *(fed up)* | "Bah!" "Here we go again." | "How tiresome." "Must I do everything?" | "Ugh." *(annoyed)* "Oh, please." |
+| Angry | "Enough!" *(furious)* | "Enough!" *(furious)* | "Silence!" *(furious)* | "That's enough!" *(furious)* |
+| Surprised | "What?!" *(shocked)* "Oh!" *(a small gasp)* | "What?!" *(shocked)* "Well, I'll be." | "Good heavens!" "Oh!" *(surprised)* | "What?!" *(shocked)* "No way." |
+| Worried | "Um..." *(unsure, quiet)* "But..." *(worried)* | "Hm..." *(worried)* "Careful." | "Oh dear." *(worried)* "This won't do." | "Wait..." *(worried)* "This is bad." |
+| Sighing | "Haah..." *(a long, weary sigh)* | "Haah..." *(a weary sigh)* | "Haah..." *(a weary sigh)* | "Haah..." *(a weary sigh)* |
+| Sad | "Oh..." *(quiet, sad)* | "Ah, well..." *(sad, quiet)* | "What a pity..." *(sad, quiet)* | "Whatever..." *(hurt, quiet)* |
+| Scared | "N-no..." *(frightened, voice shaking)* | "S-stay back!" *(frightened)* | "G-guards! Guards!" *(frightened)* | "S-stay back!" *(frightened)* |
+| Hello | "What? I'm busy." *(annoyed, secretly glad)* "Oh. You again." *(cool, then softer)* "H-hi." *(caught off guard, flustered)* | "What now?" "Shut the door." "Oh. It's you." | "You're late." "Ah. My tea?" "You may come in." | "Back again?" "I still won't bow." "What do you want?" |
+| Given a job | "Fine! I'll do it." *(offended, with a huff before the first word)* "It's not for you!" *(too loud, too fast, defensive)* "Must I?" *(haughty, not really against it)* | "Again? Fine." "My poor back." "Somebody has to." | "Me? Work?" *(astonished)* "I shall supervise." "Just this once." | "Fine! Happy now?" "This changes nothing." "I won't enjoy it." |
+| Sent on a quest | "Me? Well, obviously." *(haughty, pleased)* "W-whatever!" *(flustered)* "Don't slow me down." *(cocky, brisk)* | "Too early for this." "I'll get my boots." "Let's get it over with." | "You carry the bags." "Is my carriage ready?" "Do keep up." | "Finally, some air." "Aren't you afraid I'll run?" "Give me a sword." |
+| Attack | "Hah!" "Yah!" "Hyah!" | "Hah!" "Hrah!" "Hyah!" | "Hah!" "Ho!" "Hyah!" | "Hah!" "Yah!" "Raah!" |
+| Attacking | "Take this!" "Here I come!" | "Out of my way!" "Take that!" | "Have at you!" "Know your place!" | "Come on!" "Eat this!" |
+| Hurt | "Ngh!" "Agh!" "Gah!" | "Ngh!" "Argh!" "Gah!" | "Ngh!" "Argh!" "Oof!" | "Ngh!" "Agh!" "Gah!" |
+| Knocked out | "This isn't... over..." | "Told you... so..." | "Fetch... my doctor..." | "I won't... kneel..." |
+
+Hear them: https://claude.ai/artifact/FcBcK6gW4qDBqBZcP5Ddnz
+
+## 9. Recording
+
+1. **Write** the set in E-0749 `sets.txt`: `## name | man`, then a row a kind, `Kind | words [direction] / words`.
+2. **Check:** `python3 sets.py` counts the kinds and clips and finds words used twice in a set.
+3. **Make the voice:** `python3 sets.py voices`. The id is kept in `raw/sets/voices.json`.
+4. **Record:** `python3 sets.py send`, a few minutes later `python3 sets.py get`.
+5. **Listen by code:** length, silence, the words heard (E-0747 [`check.py`](../../experiments/E-0747-gemini-voices-against-openai-s-and-how-far-they-can-be-pushe/check.py)). *Claude's bounds:* a clip under 0.2 s, or a noise over 2 s, is asked for again. A second Gemini judges words, not noises: it writes "[laughter]" for a shout.
+6. **One volume for a character,** so a whisper stays quiet.
+7. **Show the designer** a few sets of every batch.
+
+**The requests.** The key is `GEMINI_API_KEY` in `.env`; address `https://generativelanguage.googleapis.com/v1beta/`.
+
+```
+POST voices                                          (a voice from its description)
+{"store": true, "voice": {"model": "gemini-3.8-flash-tts", "type": "prompted",
+  "display_name": "grump-man", "gender": "male", "language_code": "en-US",
+  "prompted": {"input": "A man in his fifties with a gravelly, gruff, grumbling voice, ..."}}}
+
+POST models/gemini-3.8-flash-tts:batchGenerateContent     (one request a clip)
+{"contents": [{"role": "user", "parts": [{"text": "Ngh!", "speechMetadata": {"style": "hit by an enemy"}}]}],
+ "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig":
+   {"prebuiltVoiceConfig": {"voiceName": "voice_..."}}}}}
+```
+
+Leave `speechMetadata` out where there is no direction. Whole code: E-0747 [`gem.py`](../../experiments/E-0747-gemini-voices-against-openai-s-and-how-far-they-can-be-pushe/gem.py), E-0749 [`gbatch.py`](../../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/gbatch.py), [`sets.py`](../../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/sets.py). Google's guide: https://ai.google.dev/gemini-api/docs/speech-generation
+
+## 10. Still open
+
+- **The other 379 descriptions and sets** ([v6-todo.md](../v6-todo.md) B18), in the designer's order (point 3840): **design the table first** (the character voice, which is the description of section 5, then all the texts of section 4), **design the variety checks** (what may not repeat, within a set and between sets), show both; then fill it from scratch, show a few, record.
+- **Enemies** (B36): the same way; an orc and a goblin were tried in E-0748.
+- **A voice for one merc, made in the game's menu** and paid from the AI credit (C43): Gemini too *(Claude's reading)*.
