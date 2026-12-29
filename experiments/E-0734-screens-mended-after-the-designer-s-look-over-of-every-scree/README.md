@@ -47,7 +47,7 @@ Haiku read every stamp and reason right on the Roster and took them for "not ava
 - The upgrade "A second trainer" is gone, as a lesson has one teacher (point 3420).
 - **The Warehouse:** the tab with the chests is gone; a big button opens the Inventory (point 3716; it led to Fortune at first).
 
-### 3. The reveal on paper; the early quest board (wait for the designer)
+### 3. The early quest board: accepted (point 3718); the reveal (waits for the designer)
 
 `python3 mock/reveal/build.py; python3 mock/board/build.py; python3 page.py`; check: `bash ../E-0674-*/heavy.sh node mock/reveal/look.cjs`. The accepted pictures stay; only what lies on them is new. *Claude's:*
 
