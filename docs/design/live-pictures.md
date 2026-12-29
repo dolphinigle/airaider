@@ -60,12 +60,13 @@ The sheet is only drawn from a splash the player has kept: it copies that splash
 
 ## 5. Measuring: one look by a cheap vision model
 
-**The question is accepted but for the list of effects, which the designer is still settling** (points 3758 to 3787): [E-0738](../../experiments/E-0738-the-sprite-question-second-version-left-and-right-waist-hidd/README.md) `question.py`, told the columns of [sprite-columns.md](sprite-columns.md); `final.py` runs it and builds the data. What holds whatever is asked:
+**The question is final** (points 3758 to 3787; the effects it may name: [particles.md](particles.md)): [E-0738](../../experiments/E-0738-the-sprite-question-second-version-left-and-right-waist-hidd/README.md) `question.py`, told the columns of [sprite-columns.md](sprite-columns.md); `final.py` runs it and builds the data. What holds whatever is asked:
 
 - **One call a row of the sheet** (5, 5 and 4 pictures). Eight pictures a call was clearly worse: 25 pixels off instead of 19 on a figure of 430.
 - **One ruler over the whole picture,** numbered in the picture's own pixels, at most 1.15 megapixels so that the model does not shrink it. The answer in pixels, not in shares of a cell.
 - **Height:** only the idle, 700 pixels tall, on its own ruler: top of the skull (hair counted; not ears, horns or hat) and soles. Code compares it with the outline, with the crown point of the other call, and with talk and the walk when the idle sits or crouches. Two reads agree within 3 in 100.
 - **Tell it who this is and what each picture was meant to show** (name, gear, the sheet's lines, the writer's columns). Where the drawing differs, the drawing wins; what it leaves out and the columns know, the columns fill in.
+- **A place with a size is asked as a box** (left, top, right, bottom), never as a point with a width and height: the model gives the corner one time and the middle the next.
 - **Left and right as seen in the picture,** and "hidden" is an allowed answer.
 - **A point that is missing or makes no sense** gives a plain effect at the middle of the body or weapon.
 - **Keep the answer as it came,** and make the data from it by code. Then a better rule needs no new look.
