@@ -182,11 +182,12 @@ From Godot's own documentation (4.8, read 2026-12-27); not yet tried in our proj
 | Wasteland | the dead city glows at night: windows and lamps come on, faint lights drift between the ruins |
 | Volcanic | the lava glows and flows; sparks and embers rise from it, heat shimmers over it, ash drifts |
 | Marsh | fireflies at night, small bubbles, wisps of mist |
-| Forest, Jungle | pollen and small insects in the light by day, fireflies at night |
+| Forest | falling leaves, a few of them close and larger (point 3829); fireflies at night |
+| Jungle | pollen and small insects in the light by day, fireflies at night |
 | Desert, Savanna | thin blowing sand or dust |
 | Tundra, Mountains, Taiga | glittering ice dust on cold days; northern lights at night over the Tundra |
 | Waterside, Riverlands | glints on the water, spray where waves or falls break |
 
-In Godot: `GPUParticles2D` on the layer the thing stands in, so it moves with that layer; glowing places from a mask of the painting (the Volcanic land has its own, `...-glow.webp`; the Wasteland's city still needs one). They follow the setting for weather effects (C).
+In Godot: `GPUParticles2D` on the layer the thing stands in, so it moves with that layer; glowing places from a mask of the painting (the Volcanic land has its own, `...-glow.webp`: **each is drawn right with its own layer and cut-out, under what stands before it,** or the lake shines through the cliff, point 3829; the Wasteland's city has 48 windows, E-0744 `raw/wasteland-windows.json`). Where the falls, surf, crystals and blossom are: E-0744 `raw/lands-ok.json`; all of it moving, by day and night: [the effects page](https://claude.ai/artifact/NRSyhY2L1rdV8phrH3MJLn), tab "Lands". They follow the setting for weather effects (C).
 
 What was taken out of the paintings, moving: ships and gulls, deer, sheep and elephants, parrots and herons, a camel caravan, the volcano's smoke (pt 3086). Splashes and drips; smoke and flags that bend with the wind; trees that sway; puddles; snow puffs; lightning on the roofs' edges; soft moving fog in place of the demo's flat veil; birds on clear days; the weather's sound ([sound.md](sound.md)). Settings: weather effects full, less or off, and lightning flashes off (C).

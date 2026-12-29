@@ -72,9 +72,9 @@
    "gender": "any",
    "races": [],
    "traits": [
+    "Cruel",
     "Calm",
-    "Gregarious",
-    "Cruel"
+    "Gregarious"
    ],
    "clashes": [
     "Kind",
@@ -104,9 +104,10 @@
    "gender": "man",
    "races": [],
    "traits": [
-    "Quiet",
     "Proud",
-    "Chaste"
+    "Quiet",
+    "Chaste",
+    "Temperate"
    ],
    "clashes": [
     "Humble",
@@ -121,9 +122,9 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Deceitful",
     "Greedy",
-    "Diligent"
+    "Diligent",
+    "Proud"
    ],
    "clashes": [
     "Lazy",
@@ -141,9 +142,8 @@
     "dragonkin"
    ],
    "traits": [
-    "Calm",
     "Patient",
-    "Lazy"
+    "Calm"
    ],
    "clashes": [
     "Wrathful",
@@ -158,8 +158,9 @@
    "gender": "man",
    "races": [],
    "traits": [
+    "Lustful",
     "Reckless",
-    "Lustful"
+    "Fickle"
    ],
    "clashes": [
     "Humble",
@@ -175,13 +176,14 @@
    "races": [],
    "traits": [
     "Gregarious",
-    "Deceitful"
+    "Deceitful",
+    "Lustful"
    ],
    "clashes": [
     "Quiet"
    ],
-   "disposition": "Cheerful survivor",
-   "why": "Sings about everything while it happens, and prison is happening"
+   "disposition": "Dramatic",
+   "why": "Sings their own captivity, loudly and in verse"
   },
   {
    "name": "beast friend",
@@ -205,9 +207,10 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Brave",
     "Wrathful",
-    "Reckless"
+    "Reckless",
+    "Brave",
+    "Cruel"
    ],
    "clashes": [
     "Calm",
@@ -222,9 +225,9 @@
    "gender": "man",
    "races": [],
    "traits": [
+    "Kind",
     "Brave",
-    "Gregarious",
-    "Kind"
+    "Gregarious"
    ],
    "clashes": [
     "Craven",
@@ -240,9 +243,10 @@
    "gender": "woman",
    "races": [],
    "traits": [
-    "Gregarious",
     "Lustful",
-    "Kind"
+    "Gregarious",
+    "Kind",
+    "Lazy"
    ],
    "clashes": [
     "Cruel",
@@ -259,8 +263,8 @@
    "races": [],
    "traits": [
     "Zealous",
-    "Diligent",
-    "Humble"
+    "Humble",
+    "Diligent"
    ],
    "clashes": [
     "Cynical",
@@ -277,7 +281,7 @@
    "traits": [
     "Brave",
     "Reckless",
-    "Cruel"
+    "Wrathful"
    ],
    "clashes": [
     "Craven"
@@ -306,8 +310,9 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Brave",
+    "Wrathful",
     "Gregarious",
+    "Brave",
     "Reckless"
    ],
    "clashes": [
@@ -324,8 +329,8 @@
    "races": [],
    "traits": [
     "Brave",
-    "Gregarious",
-    "Honest"
+    "Calm",
+    "Diligent"
    ],
    "clashes": [
     "Craven",
@@ -340,16 +345,17 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Craven",
     "Proud",
-    "Deceitful"
+    "Deceitful",
+    "Craven",
+    "Gregarious"
    ],
    "clashes": [
     "Humble",
     "Quiet"
    ],
-   "disposition": "Dramatic",
-   "why": "Their capture grows grander every time they tell it"
+   "disposition": "Snitch",
+   "why": "Was always behind the wagon, and now somebody else can take the blame"
   },
   {
    "name": "brainwashed",
@@ -358,8 +364,8 @@
    "races": [],
    "traits": [
     "Calm",
-    "Zealous",
-    "Diligent"
+    "Quiet",
+    "Zealous"
    ],
    "clashes": [
     "Cynical",
@@ -374,8 +380,8 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Wrathful",
     "Cruel",
+    "Wrathful",
     "Craven"
    ],
    "clashes": [
@@ -392,8 +398,9 @@
    "races": [],
    "traits": [
     "Diligent",
-    "Humble",
-    "Temperate"
+    "Stubborn",
+    "Temperate",
+    "Honest"
    ],
    "clashes": [
     "Fickle",
@@ -409,8 +416,9 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Fickle",
     "Lustful",
+    "Fickle",
+    "Gregarious",
     "Deceitful"
    ],
    "clashes": [
@@ -427,8 +435,7 @@
    "races": [],
    "traits": [
     "Gregarious",
-    "Fickle",
-    "Honest"
+    "Fickle"
    ],
    "clashes": [
     "Quiet"
@@ -443,7 +450,9 @@
    "races": [],
    "traits": [
     "Proud",
-    "Zealous"
+    "Zealous",
+    "Deceitful",
+    "Stubborn"
    ],
    "clashes": [
     "Cynical",
@@ -458,8 +467,9 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Brave",
     "Zealous",
+    "Brave",
+    "Reckless",
     "Proud"
    ],
    "clashes": [
@@ -475,9 +485,8 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Proud",
     "Zealous",
-    "Deceitful"
+    "Proud"
    ],
    "clashes": [
     "Cynical",
@@ -493,7 +502,7 @@
    "races": [],
    "traits": [
     "Fickle",
-    "Calm"
+    "Honest"
    ],
    "clashes": [
     "Cynical"
@@ -507,9 +516,10 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Temperate",
     "Diligent",
-    "Quiet"
+    "Calm",
+    "Temperate",
+    "Proud"
    ],
    "clashes": [
     "Reckless",
@@ -524,9 +534,9 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Wrathful",
     "Stubborn",
-    "Diligent"
+    "Diligent",
+    "Temperate"
    ],
    "clashes": [
     "Lazy",
@@ -541,9 +551,8 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Brave",
     "Calm",
-    "Humble"
+    "Quiet"
    ],
    "clashes": [
     "Craven",
@@ -558,8 +567,9 @@
    "gender": "any",
    "races": [],
    "traits": [
+    "Honest",
+    "Diligent",
     "Humble",
-    "Patient",
     "Temperate"
    ],
    "clashes": [
@@ -590,9 +600,10 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Brave",
     "Zealous",
-    "Chaste"
+    "Brave",
+    "Chaste",
+    "Wrathful"
    ],
    "clashes": [
     "Craven",
@@ -623,15 +634,16 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Wrathful",
+    "Cynical",
     "Stubborn",
-    "Cynical"
+    "Wrathful",
+    "Honest"
    ],
    "clashes": [
     "Fickle"
    ],
-   "disposition": "Defiant",
-   "why": "Tells the guards every day how badly this prison is run"
+   "disposition": "Resentful",
+   "why": "Everything is done wrong here, and it is your doing"
   },
   {
    "name": "cynic",
@@ -640,7 +652,7 @@
    "races": [],
    "traits": [
     "Cynical",
-    "Honest"
+    "Stubborn"
    ],
    "clashes": [
     "Zealous"
@@ -654,8 +666,9 @@
    "gender": "man",
    "races": [],
    "traits": [
-    "Patient",
+    "Calm",
     "Kind",
+    "Patient",
     "Temperate"
    ],
    "clashes": [
@@ -671,9 +684,9 @@
    "gender": "any",
    "races": [],
    "traits": [
+    "Quiet",
     "Craven",
-    "Humble",
-    "Quiet"
+    "Chaste"
    ],
    "clashes": [
     "Gregarious",
@@ -688,8 +701,9 @@
    "gender": "any",
    "races": [],
    "traits": [
+    "Cynical",
     "Calm",
-    "Cynical"
+    "Gregarious"
    ],
    "clashes": [
     "Zealous"
@@ -704,8 +718,9 @@
    "races": [],
    "traits": [
     "Reckless",
-    "Cynical",
-    "Brave"
+    "Brave",
+    "Quiet",
+    "Cynical"
    ],
    "clashes": [
     "Craven"
@@ -720,8 +735,9 @@
    "races": [],
    "traits": [
     "Wrathful",
-    "Kind",
-    "Reckless"
+    "Reckless",
+    "Brave",
+    "Lazy"
    ],
    "clashes": [
     "Calm",
@@ -754,10 +770,10 @@
    "gender": "any",
    "races": [],
    "traits": [
+    "Diligent",
     "Stubborn",
-    "Chaste",
     "Temperate",
-    "Diligent"
+    "Wrathful"
    ],
    "clashes": [
     "Lazy",
@@ -772,9 +788,10 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Craven",
     "Humble",
-    "Kind"
+    "Kind",
+    "Craven",
+    "Diligent"
    ],
    "clashes": [
     "Proud",
@@ -790,8 +807,8 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Greedy",
     "Gregarious",
+    "Greedy",
     "Lazy"
    ],
    "clashes": [
@@ -806,6 +823,7 @@
    "gender": "any",
    "races": [],
    "traits": [
+    "Reckless",
     "Brave",
     "Honest"
    ],
@@ -822,9 +840,10 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Humble",
     "Diligent",
-    "Brave"
+    "Humble",
+    "Brave",
+    "Stubborn"
    ],
    "clashes": [
     "Lazy",
@@ -841,6 +860,7 @@
    "traits": [
     "Calm",
     "Quiet",
+    "Deceitful",
     "Chaste"
    ],
    "clashes": [
@@ -858,8 +878,8 @@
    "races": [],
    "traits": [
     "Greedy",
-    "Deceitful",
-    "Cynical"
+    "Cruel",
+    "Wrathful"
    ],
    "clashes": [
     "Kind",
@@ -876,6 +896,7 @@
    "traits": [
     "Deceitful",
     "Lustful",
+    "Cynical",
     "Cruel"
    ],
    "clashes": [
@@ -891,9 +912,10 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Craven",
     "Deceitful",
-    "Greedy"
+    "Craven",
+    "Greedy",
+    "Humble"
    ],
    "clashes": [
     "Proud",
@@ -909,7 +931,9 @@
    "races": [],
    "traits": [
     "Greedy",
-    "Patient"
+    "Gregarious",
+    "Zealous",
+    "Lazy"
    ],
    "clashes": [
     "Temperate"
@@ -923,8 +947,10 @@
    "gender": "any",
    "races": [],
    "traits": [
+    "Fickle",
     "Reckless",
-    "Fickle"
+    "Lazy",
+    "Temperate"
    ],
    "clashes": [
     "Stubborn"
@@ -939,8 +965,8 @@
    "races": [],
    "traits": [
     "Lazy",
-    "Gregarious",
-    "Greedy"
+    "Greedy",
+    "Gregarious"
    ],
    "clashes": [
     "Diligent"
@@ -954,8 +980,10 @@
    "gender": "any",
    "races": [],
    "traits": [
+    "Reckless",
     "Greedy",
-    "Reckless"
+    "Lazy",
+    "Fickle"
    ],
    "clashes": [
     "Patient",
@@ -971,7 +999,7 @@
    "races": [],
    "traits": [
     "Proud",
-    "Honest"
+    "Lazy"
    ],
    "clashes": [],
    "disposition": "Schemer",
@@ -983,9 +1011,8 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Reckless",
     "Gregarious",
-    "Diligent"
+    "Reckless"
    ],
    "clashes": [
     "Quiet",
@@ -1001,9 +1028,10 @@
    "gender": "any",
    "races": [],
    "traits": [
+    "Kind",
+    "Humble",
     "Calm",
-    "Patient",
-    "Kind"
+    "Patient"
    ],
    "clashes": [
     "Cruel",
@@ -1018,9 +1046,10 @@
    "gender": "man",
    "races": [],
    "traits": [
-    "Chaste",
+    "Kind",
     "Temperate",
-    "Honest"
+    "Honest",
+    "Chaste"
    ],
    "clashes": [
     "Reckless"
@@ -1050,8 +1079,9 @@
    "gender": "any",
    "races": [],
    "traits": [
+    "Cynical",
+    "Stubborn",
     "Wrathful",
-    "Honest",
     "Diligent"
    ],
    "clashes": [
@@ -1068,8 +1098,9 @@
    "races": [],
    "traits": [
     "Gregarious",
-    "Fickle",
-    "Lustful"
+    "Lustful",
+    "Kind",
+    "Fickle"
    ],
    "clashes": [
     "Quiet",
@@ -1101,8 +1132,8 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Brave",
     "Quiet",
+    "Brave",
     "Cynical"
    ],
    "clashes": [
@@ -1117,9 +1148,10 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Cruel",
+    "Greedy",
     "Cynical",
-    "Greedy"
+    "Cruel",
+    "Quiet"
    ],
    "clashes": [
     "Zealous",
@@ -1134,15 +1166,16 @@
    "gender": "any",
    "races": [],
    "traits": [
+    "Zealous",
     "Humble",
-    "Zealous"
+    "Brave"
    ],
    "clashes": [
     "Cynical",
     "Proud"
    ],
-   "disposition": "Blind loyalty",
-   "why": "You are the hero they copy, so you must be right"
+   "disposition": "Devoted",
+   "why": "Their hero holds the key, and being useful to them was always the dream"
   },
   {
    "name": "himbo",
@@ -1152,6 +1185,7 @@
    "traits": [
     "Kind",
     "Honest",
+    "Gregarious",
     "Reckless"
    ],
    "clashes": [
@@ -1169,8 +1203,9 @@
    "races": [],
    "traits": [
     "Proud",
-    "Lazy",
-    "Fickle"
+    "Greedy",
+    "Stubborn",
+    "Lazy"
    ],
    "clashes": [
     "Humble",
@@ -1185,8 +1220,8 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Proud",
-    "Cynical"
+    "Cynical",
+    "Proud"
    ],
    "clashes": [
     "Humble",
@@ -1201,9 +1236,9 @@
    "gender": "any",
    "races": [],
    "traits": [
+    "Honest",
     "Stubborn",
-    "Chaste",
-    "Honest"
+    "Brave"
    ],
    "clashes": [
     "Deceitful",
@@ -1218,9 +1253,10 @@
    "gender": "any",
    "races": [],
    "traits": [
+    "Zealous",
     "Brave",
-    "Wrathful",
-    "Zealous"
+    "Reckless",
+    "Wrathful"
    ],
    "clashes": [
     "Craven",
@@ -1236,8 +1272,8 @@
    "races": [],
    "traits": [
     "Wrathful",
-    "Proud",
-    "Reckless"
+    "Reckless",
+    "Honest"
    ],
    "clashes": [
     "Calm",
@@ -1253,8 +1289,9 @@
    "races": [],
    "traits": [
     "Proud",
-    "Cruel",
-    "Chaste"
+    "Quiet",
+    "Chaste",
+    "Cynical"
    ],
    "clashes": [
     "Gregarious",
@@ -1270,7 +1307,8 @@
    "races": [],
    "traits": [
     "Zealous",
-    "Honest"
+    "Honest",
+    "Stubborn"
    ],
    "clashes": [
     "Cynical",
@@ -1285,9 +1323,9 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Humble",
+    "Honest",
     "Chaste",
-    "Honest"
+    "Kind"
    ],
    "clashes": [
     "Cynical",
@@ -1303,7 +1341,8 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Honest",
+    "Kind",
+    "Gregarious",
     "Zealous",
     "Humble"
    ],
@@ -1321,9 +1360,10 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Calm",
     "Cynical",
-    "Lazy"
+    "Calm",
+    "Lazy",
+    "Honest"
    ],
    "clashes": [
     "Zealous"
@@ -1337,9 +1377,10 @@
    "gender": "any",
    "races": [],
    "traits": [
+    "Cruel",
     "Wrathful",
     "Cynical",
-    "Cruel"
+    "Honest"
    ],
    "clashes": [
     "Deceitful"
@@ -1354,7 +1395,7 @@
    "races": [],
    "traits": [
     "Gregarious",
-    "Fickle"
+    "Reckless"
    ],
    "clashes": [
     "Quiet"
@@ -1369,8 +1410,9 @@
    "races": [],
    "traits": [
     "Proud",
-    "Zealous",
-    "Lazy"
+    "Greedy",
+    "Lazy",
+    "Chaste"
    ],
    "clashes": [
     "Humble",
@@ -1385,8 +1427,8 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Lustful",
     "Greedy",
+    "Lustful",
     "Honest"
    ],
    "clashes": [
@@ -1403,7 +1445,9 @@
    "races": [],
    "traits": [
     "Zealous",
-    "Reckless"
+    "Lustful",
+    "Reckless",
+    "Stubborn"
    ],
    "clashes": [
     "Cynical"
@@ -1417,8 +1461,8 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Reckless",
     "Diligent",
+    "Reckless",
     "Humble"
    ],
    "clashes": [
@@ -1435,8 +1479,9 @@
    "races": [],
    "traits": [
     "Brave",
-    "Chaste",
-    "Kind"
+    "Kind",
+    "Honest",
+    "Chaste"
    ],
    "clashes": [
     "Craven",
@@ -1452,10 +1497,10 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Cruel",
     "Zealous",
-    "Chaste",
-    "Stubborn"
+    "Stubborn",
+    "Cruel",
+    "Chaste"
    ],
    "clashes": [
     "Cynical",
@@ -1470,15 +1515,14 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Stubborn",
     "Proud",
-    "Honest"
+    "Stubborn"
    ],
    "clashes": [
     "Humble"
    ],
-   "disposition": "Defiant",
-   "why": "Obeys the order, then explains what was wrong with it"
+   "disposition": "Still in charge",
+   "why": "Corrects the guards, and waits for them to do it properly"
   },
   {
    "name": "kuudere",
@@ -1488,15 +1532,15 @@
    "traits": [
     "Calm",
     "Quiet",
-    "Kind"
+    "Patient"
    ],
    "clashes": [
     "Gregarious",
     "Fickle",
     "Wrathful"
    ],
-   "disposition": "Enduring",
-   "why": "Feels all of it, and sees no use in saying so"
+   "disposition": "Cold",
+   "why": "Showed nothing before, and shows you even less now"
   },
   {
    "name": "laid-back",
@@ -1505,8 +1549,9 @@
    "races": [],
    "traits": [
     "Calm",
+    "Lazy",
     "Patient",
-    "Lazy"
+    "Temperate"
    ],
    "clashes": [
     "Wrathful",
@@ -1522,8 +1567,7 @@
    "races": [],
    "traits": [
     "Lustful",
-    "Reckless",
-    "Stubborn"
+    "Reckless"
    ],
    "clashes": [
     "Chaste"
@@ -1570,9 +1614,10 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Stubborn",
-    "Zealous",
-    "Honest"
+    "Honest",
+    "Diligent",
+    "Humble",
+    "Brave"
    ],
    "clashes": [
     "Fickle",
@@ -1588,15 +1633,15 @@
    "races": [],
    "traits": [
     "Lustful",
-    "Honest",
-    "Gregarious"
+    "Gregarious",
+    "Greedy"
    ],
    "clashes": [
     "Chaste",
     "Quiet"
    ],
-   "disposition": "Cheerful survivor",
-   "why": "Loves life too loudly for a wall to quiet it"
+   "disposition": "Charmer",
+   "why": "Loves love, and the guards are people too"
   },
   {
    "name": "mad scientist",
@@ -1606,13 +1651,14 @@
    "traits": [
     "Reckless",
     "Zealous",
-    "Diligent"
+    "Diligent",
+    "Stubborn"
    ],
    "clashes": [
     "Lazy"
    ],
-   "disposition": "Dramatic",
-   "why": "\"They called me mad!\" And now they have chained the genius"
+   "disposition": "Schemer",
+   "why": "Is building something from spoons, and it is not for eating"
   },
   {
    "name": "manipulator",
@@ -1620,10 +1666,10 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Calm",
-    "Patient",
+    "Deceitful",
     "Cruel",
-    "Deceitful"
+    "Patient",
+    "Temperate"
    ],
    "clashes": [
     "Honest",
@@ -1638,8 +1684,8 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Reckless",
     "Lustful",
+    "Humble",
     "Diligent"
    ],
    "clashes": [
@@ -1655,9 +1701,10 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Honest",
+    "Diligent",
+    "Calm",
     "Greedy",
-    "Calm"
+    "Fickle"
    ],
    "clashes": [
     "Zealous"
@@ -1672,8 +1719,9 @@
    "races": [],
    "traits": [
     "Greedy",
+    "Cynical",
     "Stubborn",
-    "Cynical"
+    "Patient"
    ],
    "clashes": [
     "Reckless"
@@ -1687,8 +1735,8 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Wrathful",
-    "Fickle"
+    "Fickle",
+    "Wrathful"
    ],
    "clashes": [
     "Calm",
@@ -1703,9 +1751,9 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Patient",
     "Quiet",
-    "Deceitful"
+    "Deceitful",
+    "Fickle"
    ],
    "clashes": [
     "Gregarious",
@@ -1722,7 +1770,7 @@
    "traits": [
     "Proud",
     "Lustful",
-    "Gregarious"
+    "Greedy"
    ],
    "clashes": [
     "Humble"
@@ -1736,9 +1784,9 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Quiet",
     "Lazy",
-    "Calm"
+    "Calm",
+    "Quiet"
    ],
    "clashes": [
     "Reckless",
@@ -1755,7 +1803,9 @@
    "races": [],
    "traits": [
     "Zealous",
-    "Diligent"
+    "Diligent",
+    "Chaste",
+    "Quiet"
    ],
    "clashes": [
     "Cynical",
@@ -1771,7 +1821,8 @@
    "races": [],
    "traits": [
     "Craven",
-    "Fickle"
+    "Cynical",
+    "Humble"
    ],
    "clashes": [
     "Calm",
@@ -1789,7 +1840,7 @@
    "traits": [
     "Kind",
     "Humble",
-    "Diligent"
+    "Patient"
    ],
    "clashes": [
     "Cruel",
@@ -1805,9 +1856,10 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Diligent",
+    "Zealous",
     "Stubborn",
-    "Zealous"
+    "Quiet",
+    "Patient"
    ],
    "clashes": [
     "Fickle",
@@ -1822,9 +1874,9 @@
    "gender": "woman",
    "races": [],
    "traits": [
-    "Brave",
     "Proud",
-    "Stubborn"
+    "Brave",
+    "Chaste"
    ],
    "clashes": [
     "Humble"
@@ -1838,16 +1890,17 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Calm",
     "Patient",
-    "Diligent"
+    "Diligent",
+    "Calm",
+    "Stubborn"
    ],
    "clashes": [
     "Reckless",
     "Fickle"
    ],
-   "disposition": "Protector",
-   "why": "Grumbles at the young captives, and counts them twice"
+   "disposition": "Enduring",
+   "why": "Has outlived worse than this, and will outlive this"
   },
   {
    "name": "onee-san",
@@ -1855,9 +1908,10 @@
    "gender": "woman",
    "races": [],
    "traits": [
-    "Calm",
+    "Kind",
     "Lustful",
-    "Kind"
+    "Calm",
+    "Patient"
    ],
    "clashes": [
     "Craven",
@@ -1873,8 +1927,9 @@
    "races": [],
    "traits": [
     "Fickle",
+    "Deceitful",
     "Greedy",
-    "Craven"
+    "Cynical"
    ],
    "clashes": [
     "Stubborn",
@@ -1890,14 +1945,13 @@
    "races": [],
    "traits": [
     "Honest",
-    "Diligent",
-    "Patient"
+    "Quiet"
    ],
    "clashes": [
     "Deceitful"
    ],
-   "disposition": "Unruffled",
-   "why": "Finds prison one more strange custom to write down"
+   "disposition": "Longing",
+   "why": "Home was very far away already, and now nobody is taking them back"
   },
   {
    "name": "paper tiger",
@@ -1905,9 +1959,9 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Wrathful",
     "Craven",
-    "Deceitful"
+    "Deceitful",
+    "Wrathful"
    ],
    "clashes": [
     "Calm",
@@ -1923,7 +1977,8 @@
    "races": [],
    "traits": [
     "Craven",
-    "Cynical"
+    "Cynical",
+    "Temperate"
    ],
    "clashes": [
     "Gregarious"
@@ -1938,8 +1993,9 @@
    "races": [],
    "traits": [
     "Humble",
+    "Temperate",
     "Quiet",
-    "Temperate"
+    "Chaste"
    ],
    "clashes": [
     "Proud",
@@ -1954,9 +2010,10 @@
    "gender": "any",
    "races": [],
    "traits": [
+    "Diligent",
+    "Stubborn",
     "Proud",
-    "Patient",
-    "Diligent"
+    "Patient"
    ],
    "clashes": [
     "Lazy",
@@ -1971,8 +2028,8 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Brave",
     "Proud",
+    "Brave",
     "Honest"
    ],
    "clashes": [
@@ -1988,8 +2045,9 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Reckless",
     "Cruel",
+    "Reckless",
+    "Wrathful",
     "Fickle"
    ],
    "clashes": [
@@ -2005,9 +2063,10 @@
    "gender": "woman",
    "races": [],
    "traits": [
-    "Gregarious",
     "Proud",
-    "Cruel"
+    "Cruel",
+    "Gregarious",
+    "Lazy"
    ],
    "clashes": [
     "Humble",
@@ -2023,6 +2082,7 @@
    "races": [],
    "traits": [
     "Quiet",
+    "Chaste",
     "Temperate"
    ],
    "clashes": [
@@ -2037,8 +2097,8 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Zealous",
-    "Diligent"
+    "Diligent",
+    "Humble"
    ],
    "clashes": [
     "Cynical"
@@ -2054,6 +2114,7 @@
    "traits": [
     "Brave",
     "Humble",
+    "Kind",
     "Lazy"
    ],
    "clashes": [
@@ -2088,7 +2149,8 @@
    "traits": [
     "Deceitful",
     "Greedy",
-    "Kind"
+    "Reckless",
+    "Brave"
    ],
    "clashes": [
     "Cruel"
@@ -2102,15 +2164,14 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Craven",
     "Humble",
-    "Honest"
+    "Craven"
    ],
    "clashes": [
     "Cynical"
    ],
-   "disposition": "Docile",
-   "why": "Does not know how anything works here, so does what they are told"
+   "disposition": "Fearful",
+   "why": "Was new to all of it, and then this happened"
   },
   {
    "name": "ruthless pragmatist",
@@ -2118,9 +2179,10 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Calm",
     "Cynical",
-    "Cruel"
+    "Cruel",
+    "Calm",
+    "Diligent"
    ],
    "clashes": [
     "Kind",
@@ -2135,9 +2197,9 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Patient",
     "Cruel",
-    "Calm"
+    "Patient",
+    "Lustful"
    ],
    "clashes": [
     "Kind"
@@ -2152,8 +2214,9 @@
    "races": [],
    "traits": [
     "Kind",
-    "Chaste",
-    "Temperate"
+    "Humble",
+    "Temperate",
+    "Chaste"
    ],
    "clashes": [
     "Cruel",
@@ -2168,7 +2231,6 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Wrathful",
     "Kind",
     "Quiet"
    ],
@@ -2184,8 +2246,10 @@
    "gender": "any",
    "races": [],
    "traits": [
+    "Deceitful",
     "Patient",
-    "Deceitful"
+    "Cynical",
+    "Diligent"
    ],
    "clashes": [
     "Honest",
@@ -2202,6 +2266,7 @@
    "traits": [
     "Lustful",
     "Deceitful",
+    "Craven",
     "Quiet"
    ],
    "clashes": [
@@ -2216,8 +2281,9 @@
    "gender": "any",
    "races": [],
    "traits": [
+    "Lustful",
     "Gregarious",
-    "Lustful"
+    "Fickle"
    ],
    "clashes": [
     "Chaste",
@@ -2232,9 +2298,8 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Proud",
     "Gregarious",
-    "Brave"
+    "Proud"
    ],
    "clashes": [
     "Quiet",
@@ -2249,9 +2314,10 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Craven",
+    "Quiet",
     "Humble",
-    "Quiet"
+    "Craven",
+    "Chaste"
    ],
    "clashes": [
     "Proud",
@@ -2267,9 +2333,9 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Humble",
     "Quiet",
-    "Cynical"
+    "Humble",
+    "Craven"
    ],
    "clashes": [
     "Gregarious",
@@ -2285,9 +2351,9 @@
    "races": [],
    "traits": [
     "Quiet",
-    "Kind",
     "Brave",
-    "Patient"
+    "Patient",
+    "Kind"
    ],
    "clashes": [
     "Craven"
@@ -2317,9 +2383,8 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Gregarious",
     "Deceitful",
-    "Calm"
+    "Gregarious"
    ],
    "clashes": [
     "Quiet",
@@ -2335,15 +2400,14 @@
    "races": [],
    "traits": [
     "Proud",
-    "Lazy",
     "Stubborn"
    ],
    "clashes": [
     "Humble",
     "Honest"
    ],
-   "disposition": "Schemer",
-   "why": "Sure they are cleverer than every guard, so plots an escape"
+   "disposition": "Still in charge",
+   "why": "The cleverest person in the room can hardly be the thrall"
   },
   {
    "name": "smug tease",
@@ -2352,8 +2416,7 @@
    "races": [],
    "traits": [
     "Proud",
-    "Lustful",
-    "Calm"
+    "Lustful"
    ],
    "clashes": [
     "Humble",
@@ -2369,8 +2432,7 @@
    "races": [],
    "traits": [
     "Proud",
-    "Cruel",
-    "Deceitful"
+    "Cruel"
    ],
    "clashes": [
     "Humble",
@@ -2387,7 +2449,8 @@
    "traits": [
     "Kind",
     "Brave",
-    "Cynical"
+    "Cynical",
+    "Deceitful"
    ],
    "clashes": [
     "Cruel"
@@ -2401,8 +2464,8 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Stubborn",
     "Cynical",
+    "Stubborn",
     "Temperate"
    ],
    "clashes": [
@@ -2434,9 +2497,10 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Greedy",
+    "Proud",
     "Lazy",
-    "Proud"
+    "Greedy",
+    "Fickle"
    ],
    "clashes": [
     "Humble",
@@ -2451,8 +2515,9 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Gregarious",
-    "Deceitful"
+    "Deceitful",
+    "Patient",
+    "Craven"
    ],
    "clashes": [
     "Wrathful",
@@ -2468,7 +2533,8 @@
    "races": [],
    "traits": [
     "Craven",
-    "Zealous"
+    "Zealous",
+    "Stubborn"
    ],
    "clashes": [
     "Cynical"
@@ -2484,7 +2550,8 @@
    "traits": [
     "Kind",
     "Patient",
-    "Stubborn"
+    "Gregarious",
+    "Honest"
    ],
    "clashes": [
     "Cruel",
@@ -2500,9 +2567,10 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Gregarious",
     "Kind",
-    "Diligent"
+    "Diligent",
+    "Gregarious",
+    "Stubborn"
    ],
    "clashes": [
     "Cruel",
@@ -2518,13 +2586,13 @@
    "races": [],
    "traits": [
     "Gregarious",
-    "Fickle"
+    "Lustful"
    ],
    "clashes": [
     "Quiet"
    ],
-   "disposition": "Cheerful survivor",
-   "why": "Likes people, so keeps everyone laughing, guards too"
+   "disposition": "Charmer",
+   "why": "Teases the guards until they smile, half for a plan and half for fun"
   },
   {
    "name": "the reliable one",
@@ -2533,8 +2601,9 @@
    "races": [],
    "traits": [
     "Calm",
+    "Diligent",
     "Honest",
-    "Diligent"
+    "Humble"
    ],
    "clashes": [
     "Fickle",
@@ -2552,7 +2621,8 @@
    "traits": [
     "Calm",
     "Quiet",
-    "Temperate"
+    "Temperate",
+    "Chaste"
    ],
    "clashes": [
     "Fickle",
@@ -2569,7 +2639,8 @@
    "races": [],
    "traits": [
     "Reckless",
-    "Brave"
+    "Brave",
+    "Fickle"
    ],
    "clashes": [
     "Craven",
@@ -2585,8 +2656,8 @@
    "races": [],
    "traits": [
     "Brave",
-    "Stubborn",
-    "Reckless"
+    "Reckless",
+    "Chaste"
    ],
    "clashes": [
     "Craven",
@@ -2601,9 +2672,9 @@
    "gender": "any",
    "races": [],
    "traits": [
+    "Stubborn",
     "Brave",
-    "Temperate",
-    "Stubborn"
+    "Temperate"
    ],
    "clashes": [
     "Craven"
@@ -2617,9 +2688,10 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Fickle",
     "Deceitful",
-    "Gregarious"
+    "Gregarious",
+    "Reckless",
+    "Fickle"
    ],
    "clashes": [
     "Honest"
@@ -2633,8 +2705,9 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Wrathful",
     "Proud",
+    "Stubborn",
+    "Wrathful",
     "Kind"
    ],
    "clashes": [
@@ -2650,9 +2723,10 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Cruel",
     "Deceitful",
-    "Gregarious"
+    "Fickle",
+    "Cruel",
+    "Craven"
    ],
    "clashes": [
     "Honest"
@@ -2667,8 +2741,9 @@
    "races": [],
    "traits": [
     "Wrathful",
+    "Stubborn",
     "Patient",
-    "Cruel"
+    "Quiet"
    ],
    "clashes": [
     "Kind",
@@ -2683,16 +2758,17 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Brave",
     "Reckless",
+    "Brave",
+    "Wrathful",
     "Lustful"
    ],
    "clashes": [
     "Calm",
     "Craven"
    ],
-   "disposition": "Violent",
-   "why": "Walls make them itch until they hit something"
+   "disposition": "Defiant",
+   "why": "Walls make them itch and rules make them laugh, yours too"
   },
   {
    "name": "workaholic",
@@ -2702,7 +2778,7 @@
    "traits": [
     "Diligent",
     "Temperate",
-    "Humble"
+    "Zealous"
    ],
    "clashes": [
     "Lazy"
@@ -2716,8 +2792,9 @@
    "gender": "woman",
    "races": [],
    "traits": [
-    "Humble",
+    "Patient",
     "Chaste",
+    "Humble",
     "Temperate"
    ],
    "clashes": [
@@ -2735,8 +2812,9 @@
    "races": [],
    "traits": [
     "Zealous",
-    "Lustful",
-    "Cruel"
+    "Cruel",
+    "Wrathful",
+    "Lustful"
    ],
    "clashes": [
     "Fickle",
@@ -2751,8 +2829,8 @@
    "gender": "any",
    "races": [],
    "traits": [
+    "Gregarious",
     "Kind",
-    "Greedy",
     "Lustful"
    ],
    "clashes": [
@@ -2768,9 +2846,10 @@
    "gender": "any",
    "races": [],
    "traits": [
-    "Stubborn",
     "Zealous",
-    "Chaste"
+    "Stubborn",
+    "Chaste",
+    "Cruel"
    ],
    "clashes": [
     "Cynical",
@@ -2788,7 +2867,7 @@
     "Calm",
     "Patient",
     "Temperate",
-    "Chaste"
+    "Humble"
    ],
    "clashes": [
     "Wrathful",

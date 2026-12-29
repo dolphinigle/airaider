@@ -518,7 +518,8 @@ The details:
 - **`motion` is only for cut-out pictures** (point 3806): decorations, curios, hair and capes; never for a painted room.
 - **What a curio gets** (point 3811): only what its text says in words that can be quoted ("hot steam shooting out"), or fire, smoke, steam, embers, lava and glow that are plainly painted and pass a strict look. What a thing could do, or does when touched, is no reason: most curios are still. (E-0744 `curio2.py`.)
 - **Curios:** the form twice, `before` and `after`, with where each skill touches it (`hits`) and what that sets off.
-- **Rooms in another season:** only what differs.
+- **Rooms in another season:** a list of their own, under the picture's name (`watchtower-t1-winter`). `layer: "front"`: it lies on the room's front picture. `on`: the thing it comes from, for people who read the file.
+- **Files,** made by E-0744 `export.py`, never by hand: `v6/fort/rooms/effects.json`, `v6/land/effects.json` (by land and layer; `seasons` says when a mark shows: the Tundra's falls freeze in winter, blossom falls in spring only).
 - **Sprites:** the form for each of the 14 poses, and beside it the body's points, held things and trails as E-0737 writes them; the attack once a person: `{"way", "flies": {"what", "count", "together", "path"}, "sheds", "colour"}` in the words of section 3.
 - **A name the game does not know, or a place outside the picture,** is left out and written in the log; it never stops a picture from showing.
 

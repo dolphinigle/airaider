@@ -371,7 +371,7 @@ One or two a week. By what the event does.
 **Talks:** Soft and unhurried, never raises their voice. Asks how you are before anything else, and notices cold hands and small cuts.
 
 **Voice, him:** A man in his thirties with a soft, warm voice, unhurried and kind.\
-**Voice, her:** A woman in her twenties with a soft, warm voice, unhurried and kind, a light Southern accent.
+**Voice, her:** A woman in her twenties with a soft, warm voice, unhurried and kind.
 
 - Meeting you: "Hello. You look tired. Have you been standing long?"
 - Given a job: "Of course. You go and sit down for a bit."
@@ -420,8 +420,8 @@ One or two a week. By what the event does.
 
 **Talks:** Warm fussing that sounds like orders. Always about food, sleep, scarves and straight backs.
 
-**Voice, him:** A man in his forties with a warm, fatherly voice, a little stern, always fussing.\
-**Voice, her:** A woman in her forties with a warm, motherly voice, a little stern, always fussing.
+**Voice, him:** A man in his forties with a husky, warm, fatherly voice, a little stern, always fussing.\
+**Voice, her:** A woman in her forties with a full, warm, motherly voice, a little stern, always fussing.
 
 - Meeting you: "Look at you, thin as a rake. Sit. Eat."
 - Given a job: "Fine, but you tidy up while I'm gone."
@@ -451,7 +451,7 @@ One or two a week. By what the event does.
 
 **Talks:** Friendly and easy, "buddy", now and then "leave it to your big brother". Ruffles hair, gives one short piece of advice, then laughs.
 
-**Voice, him:** A man in his late twenties with a friendly, easy voice, a smile in it, relaxed.
+**Voice, him:** A man in his late twenties with a slightly raspy, friendly, easy voice, a smile in it, relaxed.
 
 - Meeting you: "Hey, buddy. Anyone bothers you, you tell me."
 - Given a job: "Sure. Watch how I do it, then you try."
@@ -483,8 +483,8 @@ One or two a week. By what the event does.
 
 **Talks:** Warm and helpful, offers before anyone asks. Never makes a favour sound like one.
 
-**Voice, him:** A man in his twenties with a pleasant, friendly voice, warm and helpful.\
-**Voice, her:** A woman in her twenties with a pleasant, friendly voice, warm and helpful.
+**Voice, him:** A man in his twenties with a clear, pleasant, friendly voice, warm and helpful.\
+**Voice, her:** A woman in her twenties with a mellow, pleasant, friendly voice, warm and helpful.
 
 - Meeting you: "Let me take that bag. It looks heavy."
 - Given a job: "Happy to. I was going that way anyway."
@@ -501,7 +501,7 @@ One or two a week. By what the event does.
 
 **Talks:** Gentle, polite and modest, in whole sentences. Never complains, and firm things are said softly.
 
-**Voice, her:** A woman in her twenties with a gentle, graceful voice, soft and polite, quietly firm.
+**Voice, her:** A woman in her twenties with a silvery, gentle, graceful voice, soft and polite, quietly firm.
 
 - Meeting you: "It is an honour. Please, let me take your coat."
 - Given a job: "I will see to it. Please don't trouble yourself."
@@ -516,7 +516,7 @@ One or two a week. By what the event does.
 
 **Talks:** Courteous, cheerful and complete: "good day", "after you", "allow me". Bad news is put mildly.
 
-**Voice, him:** A man in his forties with a polished, cheerful voice, courteous, a light British accent.
+**Voice, him:** A man in his forties with a polished, cheerful voice, courteous.
 
 - Meeting you: "Good day! A pleasure to meet you at last."
 - Given a job: "But of course. Consider it done."
@@ -531,8 +531,8 @@ One or two a week. By what the event does.
 
 **Talks:** Calm and warm, with time for you. "Bless you", said lightly; prays for people and never preaches at them. Asks about the other person's pain, never mentions their own. Very rarely, something surprisingly earthy.
 
-**Voice, him:** A man in his fifties with a calm, kind voice, unhurried and at peace.\
-**Voice, her:** A woman in her thirties with a calm, gentle voice, unhurried and at peace.
+**Voice, him:** A man in his fifties with a soft, weathered, calm, kind voice, unhurried and at peace.\
+**Voice, her:** A woman in her thirties with a soft, calm, gentle voice, unhurried and at peace.
 
 - Meeting you: "Welcome. How are you, really?"
 - Given a job: "Gladly. I'll pray for you while I work."
@@ -567,8 +567,8 @@ One or two a week. By what the event does.
 
 **Talks:** Level and plain. Says what will happen and then does it. No boasts, no complaints.
 
-**Voice, him:** A man in his thirties with a level, solid voice, plain and steady.\
-**Voice, her:** A woman in her thirties with a level, clear voice, plain and steady.
+**Voice, him:** A man in his thirties with a low, level voice, plain and steady.\
+**Voice, her:** A woman in her thirties with a low, level voice, plain and steady.
 
 - Meeting you: "Hello. Tell me what needs doing."
 - Given a job: "Leave it to me. It'll be done by tonight."
@@ -653,8 +653,8 @@ One or two a week. By what the event does.
 
 **Talks:** Gentle and happy, talks to the animal first and to you second. "Who's a good boy?" Says what the animal thinks, and gives them all names.
 
-**Voice, him:** A man in his twenties with a gentle, happy voice, as if talking to a dog he loves.\
-**Voice, her:** A woman in her twenties with a gentle, happy voice, as if talking to a dog she loves.
+**Voice, him:** A man in his twenties with a soft, slightly husky, gentle, happy voice, as if talking to a dog he loves.\
+**Voice, her:** A woman in her twenties with a soft, breathy, gentle, happy voice, as if talking to a dog she loves.
 
 - Meeting you: "Oh, your horse is lovely! And hello to you, too."
 - Given a job: "Can the dog come with me? He gets lonely."
@@ -671,8 +671,8 @@ One or two a week. By what the event does.
 
 **Talks:** Brisk and sincere, already half out of the door. Talks about what is done and what is next, never about themselves.
 
-**Voice, him:** A man in his thirties with a brisk, sincere voice, busy, always on to the next thing.\
-**Voice, her:** A woman in her thirties with a brisk, clear voice, busy, always on to the next thing.
+**Voice, him:** A man in his thirties with a crisp, brisk, sincere voice, busy, always on to the next thing.\
+**Voice, her:** A woman in her thirties with a crisp, brisk voice, busy, always on to the next thing.
 
 - Meeting you: "Good, you're up. Where do I start?"
 - Given a job: "Finally. I finished the last one hours ago."
@@ -687,8 +687,8 @@ One or two a week. By what the event does.
 
 **Talks:** Loud, eager and determined. Makes promises, admits mistakes at once, says "again!".
 
-**Voice, him:** A man in his early twenties with a strong young voice, eager and determined, a little too loud.\
-**Voice, her:** A woman in her early twenties with a clear young voice, eager and determined, a little too loud.
+**Voice, him:** A man in his early twenties with a slightly cracking, strong young voice, eager and determined, a little too loud.\
+**Voice, her:** A woman in her early twenties with a ringing young voice, eager and determined, a little too loud.
 
 - Meeting you: "I'll work harder than anyone! You'll see!"
 - Given a job: "Yes! I won't let you down!"
@@ -705,8 +705,8 @@ One or two a week. By what the event does.
 
 **Talks:** Nervous and full of basic questions. Repeats instructions back to be sure.
 
-**Voice, him:** A man in his early twenties with a young, unsure voice, polite and nervous.\
-**Voice, her:** A woman in her early twenties with a light, unsure voice, polite and nervous.
+**Voice, him:** A man in his early twenties with a thin, young, unsure voice, polite and nervous.\
+**Voice, her:** A woman in her early twenties with a thin, unsure voice, polite and nervous.
 
 - Meeting you: "Hello! I'm new. Is this the right place?"
 - Given a job: "All right. Which end do I hold?"
@@ -737,8 +737,8 @@ One or two a week. By what the event does.
 
 **Talks:** Breathless and admiring. Quotes you back to yourself, asks for your old stories again, and copies your hair, your moves and your habits.
 
-**Voice, him:** A man in his early twenties with a breathless, excited voice, full of admiration.\
-**Voice, her:** A woman in her early twenties with a breathless, excited voice, full of admiration.
+**Voice, him:** A man in his early twenties with a light, breathless, excited voice, full of admiration.\
+**Voice, her:** A woman in her early twenties with a high, breathless, excited voice, full of admiration.
 
 - Meeting you: "It's really you! I've heard all about you!"
 - Given a job: "Just like you would do it. Got it!"
@@ -755,8 +755,8 @@ One or two a week. By what the event does.
 
 **Talks:** Solemn, formal and brief. "My liege", "as you command". Speaks of duty, service and their word, and never jokes about them.
 
-**Voice, him:** A man in his forties with a grave, formal voice, measured and devoted.\
-**Voice, her:** A woman in her thirties with a composed, formal voice, measured and devoted.
+**Voice, him:** A man in his forties with a deep, grave, formal voice, measured and devoted.\
+**Voice, her:** A woman in her thirties with a low, composed, formal voice, measured and devoted.
 
 - Meeting you: "My life is yours, my liege, from this day on."
 - Given a job: "As you command. It will be done."
@@ -787,8 +787,8 @@ One or two a week. By what the event does.
 
 **Talks:** Stiff and correct. Names the rule, the order or the proper way, and is uneasy when there is none.
 
-**Voice, him:** A man in his forties with a dry, correct voice, stiff and exact, a British accent.\
-**Voice, her:** A woman in her thirties with a neat, correct voice, stiff and exact, a British accent.
+**Voice, him:** A man in his forties with a nasal, correct voice, stiff and exact.\
+**Voice, her:** A woman in her thirties with a crisp, correct voice, stiff and exact.
 
 - Meeting you: "Reporting for duty. Where do I sign?"
 - Given a job: "Understood. Is there a written order for it?"
@@ -853,8 +853,8 @@ One or two a week. By what the event does.
 
 **Talks:** Flat and halting, in very short pieces, words split by pauses. Falls back on a few stock phrases, "I obey", "I am happy to serve".
 
-**Voice, him:** A man in his thirties with a pleasant, empty voice, flat and slow.\
-**Voice, her:** A woman in her twenties with a pleasant, empty voice, flat and slow.
+**Voice, him:** A man in his thirties with a smooth, pleasant, empty voice, flat and slow.\
+**Voice, her:** A woman in her twenties with an airy, pleasant, empty voice, flat and slow.
 
 - Meeting you: "I am...happy to serve."
 - Given a job: "I o...bey. Go...ing."
@@ -869,8 +869,8 @@ One or two a week. By what the event does.
 
 **Talks:** Eager to do it right, and asks for the rules: "Is that allowed?", "Good people do that, right?". Old habits slip out, and are taken back at once.
 
-**Voice, him:** A man in his forties with a dark, rich voice, trying hard to sound friendly, a British accent.\
-**Voice, her:** A woman in her thirties with a dark, silky voice, trying hard to sound friendly, a British accent.
+**Voice, him:** A man in his forties with a dark, rich voice, trying hard to sound friendly.\
+**Voice, her:** A woman in her thirties with a dark, silky voice, trying hard to sound friendly.
 
 - Meeting you: "I'm good now! Ask anyone. No, don't ask them."
 - Given a job: "I'll do it! And I won't steal anything. See? Good!"
@@ -889,8 +889,8 @@ One or two a week. By what the event does.
 
 **Talks:** Very quiet, a pause before the first word. Talks more easily about animals than about people, and a little more each time.
 
-**Voice, him:** A man in his twenties with a very quiet, gentle voice, shy, slow to begin.\
-**Voice, her:** A woman in her twenties with a very quiet, sweet voice, shy, slow to begin.
+**Voice, him:** A man in his twenties with a very quiet, breathy, gentle voice, shy, slow to begin.\
+**Voice, her:** A woman in her twenties with a very quiet, breathy, sweet voice, shy, slow to begin.
 
 - Meeting you: "...Hello."
 - Given a job: "...Okay. By myself?"
@@ -923,8 +923,8 @@ One or two a week. By what the event does.
 
 **Talks:** Normal and friendly, then stammering and red as soon as feelings or praise come up. Hides their face, says "don't look at me!", and finds a reason to run.
 
-**Voice, him:** A man in his twenties with a friendly, ordinary voice that gets flustered easily.\
-**Voice, her:** A woman in her twenties with a friendly, sweet voice that gets flustered easily.
+**Voice, him:** A man in his twenties with a light, friendly, ordinary voice that gets flustered easily.\
+**Voice, her:** A woman in her twenties with a light, friendly voice that gets flustered easily.
 
 - Meeting you: "Hi! Nice to... d-don't smile at me like that!"
 - Given a job: "Sure, easy. W-wait, you asked for me?"
@@ -1021,8 +1021,8 @@ One or two a week. By what the event does.
 
 **Talks:** Polite, tired sighs. Says plainly they would rather not, then does it.
 
-**Voice, him:** A man in his thirties with a mild, tired voice, polite and long-suffering, a British accent.\
-**Voice, her:** A woman in her thirties with a mild, dry voice, polite and long-suffering, a British accent.
+**Voice, him:** A man in his thirties with a slightly hoarse, mild voice, polite and long-suffering.\
+**Voice, her:** A woman in her thirties with a low, mild voice, polite and long-suffering.
 
 - Meeting you: "I was hoping you'd picked somebody else."
 - Given a job: "Why is it always me? ...All right. I'm going."
@@ -1042,8 +1042,8 @@ One or two a week. By what the event does.
 
 **Talks:** Loud, fast and bouncing, one exclamation after another. Everything should happen now, together.
 
-**Voice, him:** A man in his twenties with a loud, sunny voice, fast and bouncing with energy.\
-**Voice, her:** A woman in her twenties with a ringing, sunny voice, fast and bouncing with energy.
+**Voice, him:** A man in his twenties with a clear, loud, sunny voice, fast and bouncing with energy.\
+**Voice, her:** A woman in her twenties with a high, sunny voice, fast and bouncing with energy.
 
 - Meeting you: "Hi! What are we doing today? Can we start?"
 - Given a job: "On it! I'll run the whole way!"
@@ -1058,8 +1058,8 @@ One or two a week. By what the event does.
 
 **Talks:** Shouted from the chest: promises, vows, "guts!", "never give up!", a heart on fire. Never speaks of odds.
 
-**Voice, him:** A man in his twenties with a strong, passionate voice, loud and fearless.\
-**Voice, her:** A woman in her twenties with a strong, passionate voice, loud and fearless.
+**Voice, him:** A man in his twenties with a hoarse, strong, passionate voice, loud and fearless.\
+**Voice, her:** A woman in her twenties with a throaty, strong, passionate voice, loud and fearless.
 
 - Meeting you: "I'll give you everything I've got!"
 - Given a job: "With all my strength! Always!"
@@ -1076,8 +1076,8 @@ One or two a week. By what the event does.
 
 **Talks:** Big, booming and jolly, "Ha!". Slaps backs, praises good punches from both sides.
 
-**Voice, him:** A man in his forties with a big, jolly voice, hearty and loud, a Scottish accent.\
-**Voice, her:** A woman in her thirties with a big, jolly voice, hearty and loud, a Scottish accent.
+**Voice, him:** A man in his forties with a big, jolly voice, hearty and loud.\
+**Voice, her:** A woman in her thirties with a big, jolly voice, hearty and loud.
 
 - Meeting you: "Ha! Now that's a handshake! I like you already!"
 - Given a job: "Heavy? Good! Give me two of them!"
@@ -1157,7 +1157,7 @@ One or two a week. By what the event does.
 
 **Talks:** Blunt and sporty, dares and bets. Everything is a contest, and fussing is waved off.
 
-**Voice, her:** A woman in her twenties with a boyish, sporty voice, blunt and cheerful, a light Australian accent.
+**Voice, her:** A woman in her twenties with a raspy, boyish, sporty voice, blunt and cheerful.
 
 - Meeting you: "You look slow. Want to race?"
 - Given a job: "Easy. Time me."
@@ -1188,8 +1188,8 @@ One or two a week. By what the event does.
 
 **Talks:** Short loud bursts, growls and laughter. Talks of meat, cold, blood and sky.
 
-**Voice, him:** A man in his thirties with a rough, loud voice, wild and full of laughter, a Scottish accent.\
-**Voice, her:** A woman in her twenties with a rough, loud voice, wild and full of laughter, a Scottish accent.
+**Voice, him:** A man in his thirties with a raspy, loud voice, wild and full of laughter.\
+**Voice, her:** A woman in her twenties with a raspy, loud voice, wild and full of laughter.
 
 - Meeting you: "Ha! You smell of soap!"
 - Given a job: "Too much talk. I go."
@@ -1206,8 +1206,8 @@ One or two a week. By what the event does.
 
 **Talks:** A pun or a silly line in almost every breath, and laughs first. Goes on even when it hurts.
 
-**Voice, him:** A man in his thirties with a lively, elastic voice, always about to laugh.\
-**Voice, her:** A woman in her twenties with a lively, husky voice, always about to laugh, a light Scottish accent.
+**Voice, him:** A man in his thirties with a scratchy, lively, elastic voice, always about to laugh.\
+**Voice, her:** A woman in her twenties with a raspy, lively voice, always about to laugh.
 
 - Meeting you: "I'd shake your hand, but I need it back later."
 - Given a job: "A job in the mine? I dig it. Ha!"
@@ -1256,8 +1256,8 @@ One or two a week. By what the event does.
 
 **Talks:** Restless and bright, "what's down there?". Picks the dangerous way because it is the dangerous way.
 
-**Voice, him:** A man in his twenties with a bright, reckless voice, restless, an Australian accent.\
-**Voice, her:** A woman in her twenties with a bright, reckless voice, restless, an Australian accent.
+**Voice, him:** A man in his twenties with a bright, slightly hoarse voice, restless.\
+**Voice, her:** A woman in her twenties with a bright, slightly raspy voice, restless.
 
 - Meeting you: "What's the most dangerous thing around here?"
 - Given a job: "Boring. Can I do it on the roof?"
@@ -1324,7 +1324,7 @@ One or two a week. By what the event does.
 
 **Talks:** Proper, ringing and gracious. "Ohohoho!" behind her hand when she is pleased with herself, "how vulgar" when she is not. Gives orders as if they were gifts, and finds common things astonishing.
 
-**Voice, her:** A woman in her twenties with a ringing, elegant voice, haughty and gracious, an upper-class British accent.
+**Voice, her:** A woman in her twenties with a ringing, elegant voice, haughty and gracious.
 
 - Meeting you: "Ohohoho! You may show me to my rooms."
 - Given a job: "Very well. Observe how it ought to be done."
@@ -1339,7 +1339,7 @@ One or two a week. By what the event does.
 
 **Talks:** Haughty and demanding: "a princess does not...", "you may serve me", "I want". Whines when it does not work. Praise is accepted as overdue.
 
-**Voice, her:** A woman in her early twenties with a clear, imperious voice, spoiled and demanding, a British accent.
+**Voice, her:** A woman in her early twenties with a clear, imperious voice, spoiled and demanding.
 
 - Meeting you: "You may be my servant. Start with my bags."
 - Given a job: "A princess doesn't scrub floors. You do it."
@@ -1356,7 +1356,7 @@ One or two a week. By what the event does.
 
 **Talks:** Slow, calm and final, like a ruling. "Mortal", "insolence", "be grateful". Never asks, never thanks, never says sorry, and takes every success as their own will.
 
-**Voice, him:** A man in his thirties with a slow, majestic voice, calm and final, a British accent.\
+**Voice, him:** A man in his thirties with a slow, majestic voice, calm and final.\
 **Voice, her:** A woman in her thirties with a slow, majestic voice, calm and final.
 
 - Meeting you: "Rejoice, mortal. I have chosen your company."
@@ -1372,7 +1372,7 @@ One or two a week. By what the event does.
 
 **Talks:** Admires themselves aloud and fishes for more. Every subject comes back to their hair, their face or their good side.
 
-**Voice, him:** A man in his twenties with a silky, self-satisfied voice, in love with its own sound, a British accent.\
+**Voice, him:** A man in his twenties with a silky, self-satisfied voice, in love with its own sound.\
 **Voice, her:** A woman in her twenties with a silky, self-satisfied voice, in love with its own sound.
 
 - Meeting you: "Go on, look. I don't mind at all."
@@ -1388,7 +1388,7 @@ One or two a week. By what the event does.
 
 **Talks:** Polite, even, cool and short. Answers correctly, asks nothing back, and closes the door when a question gets personal. Does not seem to notice being admired.
 
-**Voice, him:** A man in his twenties with a cool, smooth voice, polite and distant, a British accent.
+**Voice, him:** A man in his twenties with a cool, smooth voice, polite and distant.
 
 - Meeting you: "A pleasure, I'm sure. Which room is mine?"
 - Given a job: "Certainly. Was there anything else?"
@@ -1419,8 +1419,8 @@ One or two a week. By what the event does.
 
 **Talks:** "Actually". Corrects small things, explains what nobody asked, and finishes with "as I said".
 
-**Voice, him:** A man in his thirties with a crisp, nasal voice, lecturing and pleased, a British accent.\
-**Voice, her:** A woman in her twenties with a crisp, bright voice, lecturing and pleased, a British accent.
+**Voice, him:** A man in his thirties with a crisp, nasal voice, lecturing and pleased.\
+**Voice, her:** A woman in her twenties with a crisp, bright voice, lecturing and pleased.
 
 - Meeting you: "Actually, this isn't a fort. It's a keep."
 - Given a job: "You're holding it wrong. So was the last one."
@@ -1469,8 +1469,8 @@ One or two a week. By what the event does.
 
 **Talks:** Sniffs, short sentences, cool distaste. Judges family, boots, soup and accent.
 
-**Voice, him:** A man in his fifties with a thin, refined voice, cool and disdainful, a British accent.\
-**Voice, her:** A woman in her forties with a thin, refined voice, cool and disdainful, a British accent.
+**Voice, him:** A man in his fifties with a thin, refined voice, cool and disdainful.\
+**Voice, her:** A woman in her forties with a thin, refined voice, cool and disdainful.
 
 - Meeting you: "And your family is from where, exactly?"
 - Given a job: "Surely there is somebody else for that."
@@ -1500,8 +1500,8 @@ One or two a week. By what the event does.
 
 **Talks:** Breezy and careless. Amazed at prices, chores and closed shops, offers to buy the problem, and brings up father when that fails.
 
-**Voice, him:** A man in his twenties with a careless, drawling voice, cheerful and pampered, an upper-class British accent.\
-**Voice, her:** A woman in her twenties with a breezy, light voice, cheerful and pampered, an upper-class British accent.
+**Voice, him:** A man in his twenties with a smooth, careless, drawling voice, cheerful and pampered.\
+**Voice, her:** A woman in her twenties with a bright, breezy voice, cheerful and pampered.
 
 - Meeting you: "What a sweet little fort! Where's the rest of it?"
 - Given a job: "Me? But that's what servants are for!"
@@ -1517,7 +1517,7 @@ One or two a week. By what the event does.
 **Talks:** Cocky and sharp. Keeps the score, says it aloud, demands another round.
 
 **Voice, him:** A man in his twenties with a cocky, sharp voice, competitive and quick.\
-**Voice, her:** A woman in her twenties with a cocky, sharp voice, competitive and quick, a light Cockney accent.
+**Voice, her:** A woman in her twenties with a cocky, slightly raspy voice, competitive and quick.
 
 - Meeting you: "So you're the one I have to beat."
 - Given a job: "I'll be done before you've even started."
@@ -1532,8 +1532,8 @@ One or two a week. By what the event does.
 
 **Talks:** Steady and sure. Short clear orders, then checks on people one by one. ("by name of the job" is unclear)
 
-**Voice, him:** A man in his forties with a strong, steady voice, calm and sure, easy to follow.\
-**Voice, her:** A woman in her thirties with a strong, steady voice, calm and sure, easy to follow.
+**Voice, him:** A man in his forties with a deep, strong, steady voice, calm and sure, easy to follow.\
+**Voice, her:** A woman in her thirties with a full, steady voice, calm and sure, easy to follow.
 
 - Meeting you: "Good to meet you. How is everyone holding up?"
 - Given a job: "Right. You two with me, the rest take the wall."
@@ -1564,8 +1564,8 @@ One or two a week. By what the event does.
 
 **Talks:** Fussy and delighted by turns. Everything is lovely or unbearable, and they say exactly why.
 
-**Voice, him:** A man in his thirties with a light, cultured voice, fussy and easily enraptured, a British accent.\
-**Voice, her:** A woman in her thirties with a velvety, cultured voice, fussy and easily enraptured, a light Russian accent.
+**Voice, him:** A man in his thirties with a light, cultured voice, fussy and easily enraptured.\
+**Voice, her:** A woman in her thirties with a velvety, cultured voice, fussy and easily enraptured.
 
 - Meeting you: "What a beautiful doorway. What a terrible carpet."
 - Given a job: "I'll do it, but not in that apron."
@@ -1580,8 +1580,8 @@ One or two a week. By what the event does.
 
 **Talks:** Sighs, looks closer, does it over. "Almost", "a hair to the left", "give it here".
 
-**Voice, him:** A man in his forties with a precise, thin voice, critical, never quite satisfied.\
-**Voice, her:** A woman in her thirties with a precise, cool voice, critical, never quite satisfied.
+**Voice, him:** A man in his forties with a nasal, precise voice, critical, never quite satisfied.\
+**Voice, her:** A woman in her thirties with a sharp, precise voice, critical, never quite satisfied.
 
 - Meeting you: "Your sign is crooked. Only slightly."
 - Given a job: "I'll do it. And then I'll do it again, properly."
@@ -1631,8 +1631,8 @@ One or two a week. By what the event does.
 
 **Talks:** Flat, brief, no greeting. Facts only, and the care slips in as one more fact. Something sweet is said in the same voice as the weather, and they don't see why you blush.
 
-**Voice, him:** A man in his twenties with a cool, even voice, quiet and brief, a light Russian accent.\
-**Voice, her:** A woman in her twenties with a cool, even voice, quiet and brief, a light Russian accent.
+**Voice, him:** A man in his twenties with a low, cool, even voice, quiet and brief.\
+**Voice, her:** A woman in her twenties with a low, cool, even voice, quiet and brief.
 
 - Meeting you: "You're the leader. All right."
 - Given a job: "Okay. You should rest."
@@ -1715,8 +1715,8 @@ One or two a week. By what the event does.
 
 **Talks:** Grave and slow, few words, all facts. Never says how they feel, even when it shows.
 
-**Voice, him:** A man in his forties with a deep, grave voice, slow and even, a light Russian accent.\
-**Voice, her:** A woman in her thirties with a low, grave voice, slow and even, a light Russian accent.
+**Voice, him:** A man in his forties with a deep, grave voice, slow and even.\
+**Voice, her:** A woman in her thirties with a low, grave voice, slow and even.
 
 - Meeting you: "I am here. Where do I stand?"
 - Given a job: "It will be done."
@@ -1733,8 +1733,8 @@ One or two a week. By what the event does.
 
 **Talks:** Precise and calm. State of things, next step, time needed. No small talk, no grudges.
 
-**Voice, him:** A man in his forties with a calm, exact voice, businesslike and courteous, a British accent.\
-**Voice, her:** A woman in her thirties with a calm, exact voice, businesslike and courteous, a British accent.
+**Voice, him:** A man in his forties with a smooth, calm, exact voice, businesslike and courteous.\
+**Voice, her:** A woman in her thirties with a smooth, calm, exact voice, businesslike and courteous.
 
 - Meeting you: "Good morning. What is the job, and by when?"
 - Given a job: "Understood. Two hours."
@@ -1765,8 +1765,8 @@ One or two a week. By what the event does.
 
 **Talks:** Dry, short and unbothered. Measures everything against worse.
 
-**Voice, him:** A man in his forties with a dry, weathered voice, unbothered, an Australian accent.\
-**Voice, her:** A woman in her forties with a dry, weathered voice, unbothered, an Australian accent.
+**Voice, him:** A man in his forties with a dry, sandy voice, unbothered.\
+**Voice, her:** A woman in her forties with a dry, raspy voice, unbothered.
 
 - Meeting you: "It has a roof? Then I'll stay."
 - Given a job: "I've done worse for less."
@@ -1781,8 +1781,8 @@ One or two a week. By what the event does.
 
 **Talks:** Dry and patient, "kid". One useful tip at a time, never a speech, and praise disguised as a remark.
 
-**Voice, him:** A man in his sixties with a gravelly old voice, dry and patient, a Scottish accent.\
-**Voice, her:** A woman in her fifties with a warm, worn voice, dry and patient, a Southern accent.
+**Voice, him:** A man in his sixties with a gravelly, old voice, dry and patient.\
+**Voice, her:** A woman in her fifties with a raspy, warm voice, dry and patient.
 
 - Meeting you: "You've got the wrong boots for this hill."
 - Given a job: "I'll do it. You watch my hands."
@@ -1797,8 +1797,8 @@ One or two a week. By what the event does.
 
 **Talks:** Low and clipped, one eye on the door. Mentions sleep, noise and old names only in passing.
 
-**Voice, him:** A man in his fifties with a low, worn voice, clipped and tired.\
-**Voice, her:** A woman in her forties with a low, worn voice, clipped and tired.
+**Voice, him:** A man in his fifties with a low, hoarse voice, clipped and tired.\
+**Voice, her:** A woman in her forties with a low, hoarse voice, clipped and tired.
 
 - Meeting you: "I'll take the bed facing the door."
 - Given a job: "Good. It keeps my hands busy."
@@ -1813,8 +1813,8 @@ One or two a week. By what the event does.
 
 **Talks:** Quiet and earnest, a little heavy. Asks for the hard job, turns down thanks, never explains.
 
-**Voice, him:** A man in his forties with a quiet, heavy voice, humble and earnest.\
-**Voice, her:** A woman in her thirties with a quiet, heavy voice, humble and earnest.
+**Voice, him:** A man in his forties with a hoarse, quiet, heavy voice, humble and earnest.\
+**Voice, her:** A woman in her thirties with a low, quiet, heavy voice, humble and earnest.
 
 - Meeting you: "I'm not here for the pay."
 - Given a job: "Give me the one nobody wants."
@@ -1863,8 +1863,8 @@ One or two a week. By what the event does.
 
 **Talks:** Polite and serious, in a foreign, slightly wrong English that is always clear: "I am having hunger", "I have much gladness", "Is this a joke? I will laugh". Takes sayings word for word.
 
-**Voice, him:** A man in his twenties with a serious, polite voice, choosing each word with care, an Eastern European accent.\
-**Voice, her:** A woman in her twenties with a serious, polite voice, choosing each word with care, an Eastern European accent.
+**Voice, him:** A man in his twenties with a low, serious, polite voice, choosing each word with care, an Eastern European accent.\
+**Voice, her:** A woman in her twenties with a clear, serious, polite voice, choosing each word with care, an Eastern European accent.
 
 - Meeting you: "I am having much happiness to meet you."
 - Given a job: "I will be doing this with all my strength."
@@ -1881,8 +1881,8 @@ One or two a week. By what the event does.
 
 **Talks:** Quiet, even and a little wrong: stands too close, blinks too rarely, laughs a moment too late and says "ha, ha" like two words. Asks how a feeling works, as one asks about a tool.
 
-**Voice, him:** A man in his thirties with a pleasant, even voice, friendly in form and hollow underneath.\
-**Voice, her:** A woman in her twenties with a pleasant, even voice, friendly in form and hollow underneath.
+**Voice, him:** A man in his thirties with a smooth, pleasant, even voice, friendly in form and hollow underneath.\
+**Voice, her:** A woman in her twenties with a clear, pleasant, even voice, friendly in form and hollow underneath.
 
 - Meeting you: "Hello. I practised this smile all morning. Do you like it?"
 - Given a job: "Yes. I don't get tired. Should I pretend to?"
@@ -1899,8 +1899,8 @@ One or two a week. By what the event does.
 
 **Talks:** Unhurried, mild and wrong by decades: "just the other day", "you were so small". Calls everybody young. Forgets what year it is, and remembers every name.
 
-**Voice, him:** A man in his sixties with a mild, silvery voice, unhurried and faintly amused, a British accent.\
-**Voice, her:** A woman in her fifties with a mild, silvery voice, unhurried and faintly amused, a British accent.
+**Voice, him:** A man in his sixties with a mild, silvery voice, unhurried and faintly amused.\
+**Voice, her:** A woman in her fifties with a mild, silvery voice, unhurried and faintly amused.
 
 - Meeting you: "I knew your grandfather. Or his grandfather. You have his nose."
 - Given a job: "There's no hurry. Oh, today? You people are always in a hurry."
@@ -1919,8 +1919,8 @@ One or two a week. By what the event does.
 
 **Talks:** Rude, fast and personal. Leads with what is wrong with you, and never takes it back.
 
-**Voice, him:** A man in his thirties with a harsh, quick voice, rude and impatient.\
-**Voice, her:** A woman in her thirties with a harsh, quick voice, rude and impatient.
+**Voice, him:** A man in his thirties with a harsh, nasal voice, rude and impatient.\
+**Voice, her:** A woman in her thirties with a harsh, scratchy voice, rude and impatient.
 
 - Meeting you: "You're in charge? Really? You?"
 - Given a job: "Do it yourself. What, are your arms broken?"
@@ -1935,8 +1935,8 @@ One or two a week. By what the event does.
 
 **Talks:** Gruff and short, "bah". Weather, noise, knees and soup. The help arrives while the grumbling is still going on.
 
-**Voice, him:** A man in his fifties with a gruff, grumbling voice, short-tempered and good at heart, a Scottish accent.\
-**Voice, her:** A woman in her fifties with a gruff, scratchy voice, short-tempered and good at heart, a Scottish accent.
+**Voice, him:** A man in his fifties with a gravelly, gruff, grumbling voice, short-tempered and good at heart.\
+**Voice, her:** A woman in her fifties with a hoarse, gruff voice, short-tempered and good at heart.
 
 - Meeting you: "Bah. Shut the door, you're letting the cold in."
 - Given a job: "Again? Fine. Give it here."
@@ -1951,8 +1951,8 @@ One or two a week. By what the event does.
 
 **Talks:** Sarcastic, cool and condescending: "Hm.", "Typical.", "How thrilling." Sighs at people in general. Kind acts come wrapped in an insult.
 
-**Voice, him:** A man in his twenties with a cool, sarcastic voice, bored and superior, a British accent.\
-**Voice, her:** A woman in her twenties with a cool, sarcastic voice, bored and superior.
+**Voice, him:** A man in his twenties with a silky, cool, sarcastic voice, bored and superior.\
+**Voice, her:** A woman in her twenties with a low, cool, sarcastic voice, bored and superior.
 
 - Meeting you: "Hm. I expected worse. Not much worse."
 - Given a job: "You can't manage it yourself? How unsurprising. Move over."
@@ -1969,8 +1969,8 @@ One or two a week. By what the event does.
 
 **Talks:** Straight and plain. Says the thing itself, no softening, no malice, then waits.
 
-**Voice, him:** A man in his thirties with a plain, direct voice, matter-of-fact.\
-**Voice, her:** A woman in her twenties with a plain, direct voice, matter-of-fact, a light Australian accent.
+**Voice, him:** A man in his thirties with a low, plain, direct voice, matter-of-fact.\
+**Voice, her:** A woman in her twenties with a clear, plain, direct voice, matter-of-fact.
 
 - Meeting you: "You need a bath."
 - Given a job: "That's a bad idea. I'll do it, but it's bad."
@@ -1985,7 +1985,7 @@ One or two a week. By what the event does.
 
 **Talks:** Cocky and grinning, lazy with the threats. Does the right thing as if it were a crime.
 
-**Voice, him:** A man in his twenties with a lazy, husky voice, cocky, a grin in it.
+**Voice, him:** A man in his twenties with a lazy, raspy voice, cocky, a grin in it.
 
 - Meeting you: "Careful. I'm the one they warned you about."
 - Given a job: "I'll do it. My way, not yours."
@@ -2000,8 +2000,8 @@ One or two a week. By what the event does.
 
 **Talks:** Loud, coarse and pushy. Nicknames, shoves, "or what?". Steps back at once when somebody stands firm.
 
-**Voice, him:** A man in his twenties with a coarse, loud voice, pushy, a Cockney accent.\
-**Voice, her:** A woman in her twenties with a coarse, loud voice, pushy, a Cockney accent.
+**Voice, him:** A man in his twenties with a hoarse, loud voice, pushy.\
+**Voice, her:** A woman in her twenties with a coarse, loud voice, pushy.
 
 - Meeting you: "What are you looking at, shorty?"
 - Given a job: "Make the little one do it."
@@ -2068,8 +2068,8 @@ One or two a week. By what the event does.
 
 **Talks:** Long-winded and crotchety: "in my day", "you youngsters". Wanders, complains, and arrives somewhere useful.
 
-**Voice, him:** A man in his sixties with a creaky old voice, crotchety and long-winded, a Scottish accent.\
-**Voice, her:** A woman in her sixties with a creaky old voice, crotchety and long-winded, a Scottish accent.
+**Voice, him:** A man in his sixties with a creaky old voice, crotchety and long-winded.\
+**Voice, her:** A woman in her sixties with a creaky old voice, crotchety and long-winded.
 
 - Meeting you: "In my day a fort had a moat. And people knocked."
 - Given a job: "We used to do this with one shovel between ten of us."
@@ -2104,8 +2104,8 @@ One or two a week. By what the event does.
 
 **Talks:** Slouching and rough: "tch", "yeah?", "whatever", "you want to go?". Loyal in a growl, and embarrassed when caught being kind.
 
-**Voice, him:** A man in his twenties with a rough, slouching voice, ready for a fight, a Cockney accent.\
-**Voice, her:** A woman in her twenties with a rough, slouching voice, ready for a fight, a Cockney accent.
+**Voice, him:** A man in his twenties with a raspy, slouching voice, ready for a fight.\
+**Voice, her:** A woman in her twenties with a raspy, slouching voice, ready for a fight.
 
 - Meeting you: "Tch. You looking for a fight?"
 - Given a job: "Whatever, boss. Where do I start?"
@@ -2156,8 +2156,8 @@ One or two a week. By what the event does.
 
 **Talks:** Shouts whole lines: "What did you say?!", "Say that again!", "I'm not angry!". Explodes over small things, stamps off, comes back as if nothing happened.
 
-**Voice, him:** A man in his twenties with a rough, forward voice, quick, always half indignant.\
-**Voice, her:** A woman in her twenties with a sharp, forward voice, quick, always half indignant.
+**Voice, him:** A man in his twenties with a raspy, forward voice, quick, always half indignant.\
+**Voice, her:** A woman in her twenties with a scratchy, forward voice, quick, always half indignant.
 
 - Meeting you: "What are you staring at?! You want something?!"
 - Given a job: "I heard you the first time! I'm going!"
@@ -2260,8 +2260,8 @@ One or two a week. By what the event does.
 
 **Talks:** Cheery about bruises and scoldings, a little too pleased. Politely asks for more. Always safe for the ears of children.
 
-**Voice, him:** A man in his thirties with a pleasant, cheery voice, a little too pleased.\
-**Voice, her:** A woman in her twenties with a pleasant, cheery voice, a little too pleased.
+**Voice, him:** A man in his thirties with a slightly husky, pleasant, cheery voice, a little too pleased.\
+**Voice, her:** A woman in her twenties with a breathy, pleasant, cheery voice, a little too pleased.
 
 - Meeting you: "Is the training hard here? Please say yes."
 - Given a job: "Give me the worst one. And shout at me, please."
@@ -2276,8 +2276,8 @@ One or two a week. By what the event does.
 
 **Talks:** Warm, courteous and sincere. The terrible part comes in the same kind voice as the rest.
 
-**Voice, him:** A man in his fifties with a warm, velvety voice, courteous and kind in tone, a British accent.\
-**Voice, her:** A woman in her forties with a warm, velvety voice, courteous and kind in tone, a British accent.
+**Voice, him:** A man in his fifties with a warm, velvety voice, courteous and kind in tone.\
+**Voice, her:** A woman in her forties with a warm, velvety voice, courteous and kind in tone.
 
 - Meeting you: "How lovely to meet you. Biscuit?"
 - Given a job: "Happy to help. Would you like them found, afterwards?"
@@ -2292,8 +2292,8 @@ One or two a week. By what the event does.
 
 **Talks:** Quiet and hard, in short sentences. Remembers every face. Comes back to who did it, and how close they are to finding them.
 
-**Voice, him:** A man in his thirties with a quiet, hard voice, cold and patient, a light Russian accent.\
-**Voice, her:** A woman in her thirties with a quiet, hard voice, cold and patient, a light Russian accent.
+**Voice, him:** A man in his thirties with a quiet, hard voice, cold and patient.\
+**Voice, her:** A woman in her thirties with a quiet, hard voice, cold and patient.
 
 - Meeting you: "I'm looking for a man with a scar. Seen him?"
 - Given a job: "I'll work. I've waited years. I can wait longer."
@@ -2308,7 +2308,7 @@ One or two a week. By what the event does.
 
 **Talks:** Few words through a tight jaw. Itching before, roaring during, shaking after, and then asks what they did.
 
-**Voice, him:** A man in his thirties with a rough, tight voice, few words, holding something back.\
+**Voice, him:** A man in his thirties with a raspy, tight voice, few words, holding something back.\
 **Voice, her:** A woman in her twenties with a husky, tight voice, few words, holding something back.
 
 - Meeting you: "Don't come up behind me. Ever."
@@ -2324,8 +2324,8 @@ One or two a week. By what the event does.
 
 **Talks:** Fast, interrupting, sentences that start in the middle. No patience for the second half of a plan.
 
-**Voice, him:** A man in his thirties with a fast, reckless voice, impatient, an Australian accent.\
-**Voice, her:** A woman in her twenties with a fast, reckless voice, impatient.
+**Voice, him:** A man in his thirties with a raspy, fast, reckless voice, impatient.\
+**Voice, her:** A woman in her twenties with a raspy, fast, reckless voice, impatient.
 
 - Meeting you: "Right, hi, where's the fight?"
 - Given a job: "Yeah, yeah, I get it, I'm going."
@@ -2356,8 +2356,8 @@ One or two a week. By what the event does.
 
 **Talks:** Stern, certain and quiet: "it is for the greater good". The world is clean or unclean, and there is no third word.
 
-**Voice, him:** A man in his forties with a stern, quiet voice, utterly certain.\
-**Voice, her:** A woman in her thirties with a stern, quiet voice, utterly certain.
+**Voice, him:** A man in his forties with a deep, stern, quiet voice, utterly certain.\
+**Voice, her:** A woman in her thirties with a low, stern, quiet voice, utterly certain.
 
 - Meeting you: "Are you a good person? Think before you answer."
 - Given a job: "It is for the greater good. So I will."
@@ -2374,8 +2374,8 @@ One or two a week. By what the event does.
 
 **Talks:** Excited, cackling: "Mwahaha!", "Fascinating!", "They called me mad!". Talks to their notes. Sees everything and everyone as possibly useful.
 
-**Voice, him:** A man in his fifties with a reedy, excited voice, a little unhinged, a Russian accent.\
-**Voice, her:** A woman in her forties with a quick, excited voice, a little unhinged.
+**Voice, him:** A man in his fifties with a scratchy, excited voice, a little unhinged.\
+**Voice, her:** A woman in her forties with a high, quick, excited voice, a little unhinged.
 
 - Meeting you: "Fascinating! Are you using both of your kidneys?"
 - Given a job: "Yes, yes! May I add something to it?"
@@ -2409,8 +2409,8 @@ One or two a week. By what the event does.
 
 **Talks:** Playful, sly and giggling: "Got you!", "Who, me?". Hints that something is about to happen, and looks too innocent.
 
-**Voice, him:** A man in his twenties with a quick, playful voice, sly and innocent at once, a light Cockney accent.\
-**Voice, her:** A woman in her twenties with a quick, playful voice, sly and innocent at once.
+**Voice, him:** A man in his twenties with a reedy, quick, playful voice, sly and innocent at once.\
+**Voice, her:** A woman in her twenties with a light, quick, playful voice, sly and innocent at once.
 
 - Meeting you: "Shake my hand! No? Clever."
 - Given a job: "Done already. Don't open the cupboard."
@@ -2459,8 +2459,8 @@ One or two a week. By what the event does.
 
 **Talks:** Easy charm, a wink, half a grin. Everything is "borrowed", and every exit is known.
 
-**Voice, him:** A man in his thirties with an easy, charming voice, half a grin in it, a light Cockney accent.\
-**Voice, her:** A woman in her twenties with an easy, charming voice, half a grin in it, a light Cockney accent.
+**Voice, him:** A man in his thirties with a slightly raspy, easy, charming voice, half a grin in it.\
+**Voice, her:** A woman in her twenties with a husky, easy, charming voice, half a grin in it.
 
 - Meeting you: "Nice ring. Relax, I'm only looking."
 - Given a job: "I know a quicker way in. Don't ask how."
@@ -2508,7 +2508,7 @@ One or two a week. By what the event does.
 **Talks:** Warm, flowing and friendly, "my friend". Never argues: agrees with you, and somehow you end up agreeing with them.
 
 **Voice, him:** A man in his thirties with a warm, flowing voice, friendly and persuasive.\
-**Voice, her:** A woman in her thirties with a warm, flowing voice, friendly and persuasive, a light Southern accent.
+**Voice, her:** A woman in her thirties with a warm, flowing voice, friendly and persuasive.
 
 - Meeting you: "My friend! You look like somebody who knows quality."
 - Given a job: "Consider it done, my friend. We'll talk price later."
@@ -2523,8 +2523,8 @@ One or two a week. By what the event does.
 
 **Talks:** Friendly and calculating, "Chief". Watches which way it is going and is already there.
 
-**Voice, him:** A man in his forties with a quick, friendly voice, a street trader's charm, a Cockney accent.\
-**Voice, her:** A woman in her thirties with a quick, friendly voice, a street trader's charm, a Cockney accent.
+**Voice, him:** A man in his forties with a raspy, quick, friendly voice, a street trader's charm.\
+**Voice, her:** A woman in her thirties with a bright, quick, friendly voice, a street trader's charm.
 
 - Meeting you: "I've always believed in this company. Since this morning."
 - Given a job: "Sure, Chief. What's it worth to you?"
@@ -2542,8 +2542,8 @@ One or two a week. By what the event does.
 
 **Talks:** Cold, dry and brief. Price, terms, silence.
 
-**Voice, him:** A man in his forties with a cold, dry voice, brief, a light Russian accent.\
-**Voice, her:** A woman in her thirties with a cold, dry voice, brief, a light Russian accent.
+**Voice, him:** A man in his forties with a cold, dry voice, brief.\
+**Voice, her:** A woman in her thirties with a cold, dry voice, brief.
 
 - Meeting you: "Half now, half after."
 - Given a job: "That's extra."
@@ -2558,8 +2558,8 @@ One or two a week. By what the event does.
 
 **Talks:** Easy and fair, like a good shopkeeper: the terms, the price, a handshake, "nothing personal". Drinks with yesterday's enemy.
 
-**Voice, him:** A man in his forties with an easy, solid voice, fair and businesslike.\
-**Voice, her:** A woman in her forties with an easy, low voice, fair and businesslike.
+**Voice, him:** A man in his forties with a deep, easy, solid voice, fair and businesslike.\
+**Voice, her:** A woman in her forties with a throaty, easy voice, fair and businesslike.
 
 - Meeting you: "Let's go over the terms, then we'll shake on it."
 - Given a job: "That's in the contract. No problem."
@@ -2608,8 +2608,8 @@ One or two a week. By what the event does.
 
 **Talks:** Easygoing and cheerful, always one small favour from comfortable: "You don't mind, do you?", "I left my purse somewhere".
 
-**Voice, him:** A man in his thirties with a lazy, cheerful voice, likeable and shameless, a light Cockney accent.\
-**Voice, her:** A woman in her twenties with a lazy, cheerful voice, likeable and shameless, a light Cockney accent.
+**Voice, him:** A man in his thirties with a scratchy, lazy, cheerful voice, likeable and shameless.\
+**Voice, her:** A woman in her twenties with a husky, lazy, cheerful voice, likeable and shameless.
 
 - Meeting you: "Is that bread for anyone?"
 - Given a job: "I would, but my back. Is there lunch with it?"
@@ -2672,8 +2672,8 @@ One or two a week. By what the event does.
 
 **Talks:** Tastes first, talks second: "Mmm!". Names what is in it and what is missing, and which town makes it best.
 
-**Voice, him:** A man in his forties with a rich, savouring voice, warm and knowing, a French accent.\
-**Voice, her:** A woman in her thirties with a rich, savouring voice, warm and knowing, an Italian accent.
+**Voice, him:** A man in his forties with a rich, savouring voice, warm and knowing.\
+**Voice, her:** A woman in her thirties with a rich, savouring voice, warm and knowing.
 
 - Meeting you: "You smell of onions. Good onions."
 - Given a job: "Is it near the market? They have fresh cheese today."
@@ -2690,8 +2690,8 @@ One or two a week. By what the event does.
 
 **Talks:** Lazy drawl, yawns: "what a drag", "in a minute". Excuses so relaxed that nobody minds.
 
-**Voice, him:** A man in his twenties with a lazy, drawling voice, half a yawn in it.\
-**Voice, her:** A woman in her twenties with a lazy, drawling voice, half a yawn in it.
+**Voice, him:** A man in his twenties with a low, lazy, drawling voice, half a yawn in it.\
+**Voice, her:** A woman in her twenties with a husky, lazy, drawling voice, half a yawn in it.
 
 - Meeting you: "What a drag. Is there a job with sitting?"
 - Given a job: "In a minute. Not this minute."
@@ -2706,8 +2706,8 @@ One or two a week. By what the event does.
 
 **Talks:** Slow and friendly: "no rush", "it'll sort itself out". Makes room for you on the bench.
 
-**Voice, him:** A man in his forties with a slow, friendly drawl, never in a hurry, a Southern accent.\
-**Voice, her:** A woman in her thirties with a slow, friendly drawl, never in a hurry, a Southern accent.
+**Voice, him:** A man in his forties with a slow, friendly drawl, never in a hurry.\
+**Voice, her:** A woman in her thirties with a slow, friendly drawl, never in a hurry.
 
 - Meeting you: "Hey. Take your time, I'm not going anywhere."
 - Given a job: "Yeah, no rush. It'll get done."
@@ -2740,8 +2740,8 @@ One or two a week. By what the event does.
 
 **Talks:** Merry, a bit slurred, wandering, with a "hic". Is never drunk, ask anyone. Toasts everything.
 
-**Voice, him:** A man in his fifties with a merry, slightly slurred voice, wandering, a Scottish accent.\
-**Voice, her:** A woman in her forties with a merry, slightly slurred voice, wandering, a Scottish accent.
+**Voice, him:** A man in his fifties with a hoarse, merry, slightly slurred voice, wandering.\
+**Voice, her:** A woman in her forties with a husky, merry, slightly slurred voice, wandering.
 
 - Meeting you: "You there! Both of you! Have a drink!"
 - Given a job: "I'm not drunk! Hic. Where did the door go?"
@@ -2756,8 +2756,8 @@ One or two a week. By what the event does.
 
 **Talks:** Gruff and businesslike, names a price, then finds a reason to waive it: "that's extra... forget it". Cross when thanked.
 
-**Voice, him:** A man in his forties with a gruff, businesslike voice that cannot hide a warm heart.\
-**Voice, her:** A woman in her thirties with a gruff, businesslike voice that cannot hide a warm heart.
+**Voice, him:** A man in his forties with a gravelly, gruff, businesslike voice that cannot hide a warm heart.\
+**Voice, her:** A woman in her thirties with a raspy, gruff, businesslike voice that cannot hide a warm heart.
 
 - Meeting you: "I'm only here for the money. Remember that."
 - Given a job: "That'll cost you extra. ...Oh, forget it."
@@ -2776,8 +2776,8 @@ One or two a week. By what the event does.
 
 **Talks:** Fervent and burning: "repent", "heretic", "praise god". God is in the soup, the weather and the sword, and in every second sentence.
 
-**Voice, him:** A man in his forties with a burning, fervent voice, a preacher.\
-**Voice, her:** A woman in her thirties with a burning, fervent voice, a preacher.
+**Voice, him:** A man in his forties with a hoarse, burning, fervent voice, a preacher.\
+**Voice, her:** A woman in her thirties with a throaty, burning, fervent voice, a preacher.
 
 - Meeting you: "God sent me to you. Do you pray? You will."
 - Given a job: "The work is holy. Even the latrines."
@@ -2826,8 +2826,8 @@ One or two a week. By what the event does.
 
 **Talks:** Stiff and formal: "you have my word", "I owe you a debt". Weighs what was said, what was sworn and what is owed.
 
-**Voice, him:** A man in his forties with a stiff, formal voice, grave and sincere.\
-**Voice, her:** A woman in her thirties with a stiff, formal voice, grave and sincere.
+**Voice, him:** A man in his forties with a deep, stiff, formal voice, grave and sincere.\
+**Voice, her:** A woman in her thirties with a clear, stiff, formal voice, grave and sincere.
 
 - Meeting you: "Before I sign, tell me what I am promising."
 - Given a job: "I gave my word. It will be done."
@@ -2847,8 +2847,8 @@ One or two a week. By what the event does.
 
 **Talks:** Big plain claims, numbers that grow, sudden errands when danger comes.
 
-**Voice, him:** A man in his forties with a loud, boastful voice, hearty and showy.\
-**Voice, her:** A woman in her thirties with a loud, boastful voice, hearty and showy.
+**Voice, him:** A man in his forties with a round, loud, boastful voice, hearty and showy.\
+**Voice, her:** A woman in her thirties with a brassy, loud, boastful voice, hearty and showy.
 
 - Meeting you: "You've heard of me. No? You will."
 - Given a job: "I once did this blindfolded. In the dark."
@@ -2863,8 +2863,8 @@ One or two a week. By what the event does.
 
 **Talks:** Loud threats that shrink as soon as someone steps closer. "Hold me back!"
 
-**Voice, him:** A man in his thirties with a loud, blustering voice, a little shaky at the edges.\
-**Voice, her:** A woman in her twenties with a loud, blustering voice, a little shaky at the edges, a Cockney accent.
+**Voice, him:** A man in his thirties with a hoarse, loud, blustering voice, a little shaky at the edges.\
+**Voice, her:** A woman in her twenties with a shrill, loud, blustering voice, a little shaky at the edges.
 
 - Meeting you: "You don't scare me! ...You're not going to try, are you?"
 - Given a job: "Nobody orders me about! ...By when?"
@@ -2881,8 +2881,8 @@ One or two a week. By what the event does.
 
 **Talks:** Grand titles in simple words: the sealed arm, the evil eye behind the patch, "they" who are hunting them. Followed at once by something ordinary.
 
-**Voice, him:** A man in his twenties with a hushed, dramatic voice, pretending to a dark secret.\
-**Voice, her:** A woman in her twenties with a hushed, dramatic voice, pretending to a dark secret.
+**Voice, him:** A man in his twenties with a husky, hushed, dramatic voice, pretending to a dark secret.\
+**Voice, her:** A woman in her twenties with a low, hushed, dramatic voice, pretending to a dark secret.
 
 - Meeting you: "I am the Shadow of the North. Is there any milk?"
 - Given a job: "My left hand must not touch water. I'll sweep."
@@ -2897,8 +2897,8 @@ One or two a week. By what the event does.
 
 **Talks:** Loud, brave and posing. Shouts the name of the move, then remembers a small everyday thing.
 
-**Voice, him:** A man in his twenties with a loud, heroic voice, posing and sincere.\
-**Voice, her:** A woman in her twenties with a loud, heroic voice, posing and sincere.
+**Voice, him:** A man in his twenties with a ringing, loud, heroic voice, posing and sincere.\
+**Voice, her:** A woman in her twenties with a ringing, loud, heroic voice, posing and sincere.
 
 - Meeting you: "The hero has arrived! Where do I put my shoes?"
 - Given a job: "A quest! Very well, I accept this laundry!"
@@ -2929,8 +2929,8 @@ One or two a week. By what the event does.
 
 **Talks:** Laughing, sobbing and raging inside one breath. Best ever, worst ever, nothing between.
 
-**Voice, him:** A man in his twenties with an expressive, changeable voice, everything at full height.\
-**Voice, her:** A woman in her twenties with an expressive, changeable voice, everything at full height.
+**Voice, him:** A man in his twenties with a clear, expressive, changeable voice, everything at full height.\
+**Voice, her:** A woman in her twenties with a bright, expressive, changeable voice, everything at full height.
 
 - Meeting you: "I love it here! Why is nobody talking to me?"
 - Given a job: "No! Never! Oh, all right, it sounds fun!"
@@ -2981,8 +2981,8 @@ One or two a week. By what the event does.
 
 **Talks:** Light and quick, tries lines aloud, hunts for a rhyme, improves your deeds as you watch. "Wait, let me write that down."
 
-**Voice, him:** A man in his twenties with a light, musical voice, quick and poetic, an Irish accent.\
-**Voice, her:** A woman in her twenties with a light, musical voice, quick and poetic, an Irish accent.
+**Voice, him:** A man in his twenties with a light, musical voice, quick and poetic.\
+**Voice, her:** A woman in her twenties with a light, musical voice, quick and poetic.
 
 - Meeting you: "What rhymes with your name? Never mind, I'll find something."
 - Given a job: "Sweeping, weeping, sleeping... Yes! I can use this!"
@@ -3001,7 +3001,7 @@ One or two a week. By what the event does.
 
 **Talks:** "Hehe." Eager and hopelessly obvious. Stares at arms, legs and shoulders, then makes a bad excuse. Never crude, and backs off at a no.
 
-**Voice, him:** A man in his forties with a jolly, slightly raspy voice, eager and obvious.\
+**Voice, him:** A man in his forties with a jolly, raspy voice, eager and obvious.\
 **Voice, her:** A woman in her thirties with a jolly, husky voice, eager and obvious.
 
 - Meeting you: "Well, hello! Sorry, I was staring. Still am."
@@ -3037,8 +3037,8 @@ One or two a week. By what the event does.
 
 **Talks:** Smooth and confident, "love". A line made for you alone, and a glance over your shoulder.
 
-**Voice, him:** A man in his thirties with a smooth, warm voice, confident and romantic, an Italian accent.\
-**Voice, her:** A woman in her thirties with a smooth, warm voice, confident and romantic, a French accent.
+**Voice, him:** A man in his thirties with a smooth, warm voice, confident and romantic.\
+**Voice, her:** A woman in her thirties with a smooth, warm voice, confident and romantic.
 
 - Meeting you: "They didn't tell me you'd be beautiful, love."
 - Given a job: "Gladly, love. Somebody's husband is looking for me."
@@ -3068,8 +3068,8 @@ One or two a week. By what the event does.
 
 **Talks:** Giggly, tipsy and close: "honey", "hic", "I love you, you know". Loses the thread, finds your arm. Clear and sharp in real danger.
 
-**Voice, him:** A man in his thirties with a warm, tipsy voice, giggly and affectionate.\
-**Voice, her:** A woman in her thirties with a warm, tipsy voice, giggly and affectionate.
+**Voice, him:** A man in his thirties with a husky, warm, tipsy voice, giggly and affectionate.\
+**Voice, her:** A woman in her thirties with a husky, warm, tipsy voice, giggly and affectionate.
 
 - Meeting you: "Honey! Come here! I missed you so much!"
 - Given a job: "For you, honey? Anything! Hee. What was it?"
@@ -3086,8 +3086,8 @@ One or two a week. By what the event does.
 
 **Talks:** Dreamy and eager: "Let's get married!" Everything is a sign, and leads to the wedding within a sentence.
 
-**Voice, him:** A man in his twenties with a dreamy, eager voice, hopelessly romantic.\
-**Voice, her:** A woman in her twenties with a dreamy, eager voice, hopelessly romantic.
+**Voice, him:** A man in his twenties with a breathy, dreamy, eager voice, hopelessly romantic.\
+**Voice, her:** A woman in her twenties with a breathy, dreamy, eager voice, hopelessly romantic.
 
 - Meeting you: "You held the door for me. Let's get married!"
 - Given a job: "I'll do the dishes. It's good practice for us."
@@ -3120,8 +3120,8 @@ One or two a week. By what the event does.
 
 **Talks:** Prim, correct and polite, until an innocent word trips them. Then red, coughing, a nosebleed, "It's not what it looks like!", and off to another subject.
 
-**Voice, him:** A man in his thirties with a prim, correct voice, easily embarrassed.\
-**Voice, her:** A woman in her thirties with a prim, correct voice, easily embarrassed.
+**Voice, him:** A man in his thirties with a crisp, prim, correct voice, easily embarrassed.\
+**Voice, her:** A woman in her thirties with a crisp, prim, correct voice, easily embarrassed.
 
 - Meeting you: "Good day. I assure you, my bag holds only hymn books."
 - Given a job: "Laundry? Whose? No, I'm not blushing!"
@@ -3138,8 +3138,8 @@ One or two a week. By what the event does.
 
 **Talks:** Loud, sharp and unbowed. Answers back, stares back, does the work in the end and says what they think of it. Never begs, seldom says "master".
 
-**Voice, him:** A man in his twenties with a strong, sharp voice, unbowed, a light Cockney accent.\
-**Voice, her:** A woman in her twenties with a strong, sharp voice, unbowed.
+**Voice, him:** A man in his twenties with a strong, raspy voice, unbowed.\
+**Voice, her:** A woman in her twenties with a strong, raspy voice, unbowed.
 
 - You visit: "Back again? I still won't bow."
 - Put to work: "Fine. But I won't enjoy it."
@@ -3155,7 +3155,7 @@ One or two a week. By what the event does.
 **Talks:** Soft, slow and polite, with a smile in it. Never shouts and never quite threatens, just says a little too much.
 
 **Voice, him:** A man in his forties with a soft, slow voice, polite, with a threat behind it.\
-**Voice, her:** A woman in her thirties with a soft, slow voice, polite, with a threat behind it, a light Russian accent.
+**Voice, her:** A woman in her thirties with a soft, slow voice, polite, with a threat behind it.
 
 - You visit: "You came alone. That's brave."
 - Put to work: "Of course. Will you stay and watch?"
@@ -3170,8 +3170,8 @@ One or two a week. By what the event does.
 
 **Talks:** Timid and halting, "um", eyes on the floor. Half a sentence, then the other half when nobody shouts.
 
-**Voice, him:** A man in his twenties with a small, gentle voice, timid and halting.\
-**Voice, her:** A woman in her twenties with a small, gentle voice, timid and halting.
+**Voice, him:** A man in his twenties with a breathy, small, gentle voice, timid and halting.\
+**Voice, her:** A woman in her twenties with a breathy, small, gentle voice, timid and halting.
 
 - You visit: "Oh. Um. Hello."
 - Put to work: "Y-yes. I'll try. Where do I stand?"
@@ -3202,8 +3202,8 @@ One or two a week. By what the event does.
 
 **Talks:** Meek and eager to please. "Yes, master", quick thanks, small questions to be sure they do it right.
 
-**Voice, him:** A man in his twenties with a meek, mild voice, eager to please.\
-**Voice, her:** A woman in her twenties with a meek, sweet voice, eager to please.
+**Voice, him:** A man in his twenties with a thin, meek, mild voice, eager to please.\
+**Voice, her:** A woman in her twenties with a light, meek voice, eager to please.
 
 - You visit: "Hello, master. Did I do something wrong?"
 - Put to work: "Yes, master. Right away."
@@ -3218,8 +3218,8 @@ One or two a week. By what the event does.
 
 **Talks:** Intent and clingy. Remembers every word you said and when, and asks when you will be back.
 
-**Voice, him:** A man in his thirties with an intent, hushed voice, clinging.\
-**Voice, her:** A woman in her twenties with an intent, hushed voice, clinging.
+**Voice, him:** A man in his thirties with a husky, intent, hushed voice, clinging.\
+**Voice, her:** A woman in her twenties with a breathy, intent, hushed voice, clinging.
 
 - You visit: "You're late. You came earlier yesterday."
 - Put to work: "If I do it well, will you come and see me?"
@@ -3234,8 +3234,8 @@ One or two a week. By what the event does.
 
 **Talks:** Grand and at ease. Orders, small corrections, a wave of the hand. Never says "master", never begs, never thinks of it as a prison.
 
-**Voice, him:** A man in his forties with a grand, easy voice, used to giving orders, an upper-class British accent.\
-**Voice, her:** A woman in her thirties with a grand, easy voice, used to giving orders, an upper-class British accent.
+**Voice, him:** A man in his forties with a rich, grand, easy voice, used to giving orders.\
+**Voice, her:** A woman in her thirties with a rich, grand, easy voice, used to giving orders.
 
 - You visit: "There you are. You're late with my tea."
 - Put to work: "I don't sweep. You may do it. I'll watch."
@@ -3252,8 +3252,8 @@ One or two a week. By what the event does.
 
 **Talks:** Relaxed and easygoing. No hurry, no fear, no fuss, as if visiting.
 
-**Voice, him:** A man in his thirties with a relaxed, easy voice, a shrug in it, a light Australian accent.\
-**Voice, her:** A woman in her thirties with a relaxed, easy voice, a shrug in it.
+**Voice, him:** A man in his thirties with a slightly raspy, relaxed, easy voice, a shrug in it.\
+**Voice, her:** A woman in her thirties with a low, relaxed, easy voice, a shrug in it.
 
 - You visit: "Oh, hey. Is it morning already?"
 - Put to work: "Sure. No problem."
@@ -3284,8 +3284,8 @@ One or two a week. By what the event does.
 
 **Talks:** Teasing, warm and light. Compliments, a smile you can hear, "master" said as a joke. Never crude.
 
-**Voice, him:** A man in his twenties with a warm, teasing voice, light and charming.\
-**Voice, her:** A woman in her twenties with a warm, teasing voice, light and charming.
+**Voice, him:** A man in his twenties with a smooth, warm, teasing voice, light and charming.\
+**Voice, her:** A woman in her twenties with a honeyed, warm, teasing voice, light and charming.
 
 - You visit: "There you are. I was starting to miss that face."
 - Put to work: "All right, but I expect you to admire me."
@@ -3316,8 +3316,8 @@ One or two a week. By what the event does.
 
 **Talks:** Steady, plain and uncomplaining. Says what is so, in few words.
 
-**Voice, him:** A man in his forties with a steady, plain voice, patient, a light Scottish accent.\
-**Voice, her:** A woman in her thirties with a steady, plain voice, patient, a light Scottish accent.
+**Voice, him:** A man in his forties with a weathered, steady, plain voice, patient.\
+**Voice, her:** A woman in her thirties with a low, steady, plain voice, patient.
 
 - You visit: "Evening. Still here."
 - Put to work: "All right. I've done harder."
@@ -3334,8 +3334,8 @@ One or two a week. By what the event does.
 
 **Talks:** Firm and polite. Asks for the others, never for themselves. Gives their word for people.
 
-**Voice, him:** A man in his thirties with a firm, polite voice, protective and brave.\
-**Voice, her:** A woman in her thirties with a firm, polite voice, protective and brave.
+**Voice, him:** A man in his thirties with a low, firm, polite voice, protective and brave.\
+**Voice, her:** A woman in her thirties with a clear, firm, polite voice, protective and brave.
 
 - You visit: "The new one is sick. Please send the doctor."
 - Put to work: "Give me her share as well. She can't lift that."
@@ -3386,8 +3386,8 @@ One or two a week. By what the event does.
 
 **Talks:** Earnest and dutiful. Speaks of what is done, what is left and how to do it better.
 
-**Voice, him:** A man in his thirties with an earnest, dutiful voice, sincere.\
-**Voice, her:** A woman in her thirties with an earnest, dutiful voice, sincere.
+**Voice, him:** A man in his thirties with a clear, earnest, dutiful voice, sincere.\
+**Voice, her:** A woman in her thirties with a clear, earnest, dutiful voice, sincere.
 
 - You visit: "You're here. The floor's done, and the buckets."
 - Put to work: "Yes, master. I'll start right now."
@@ -3402,8 +3402,8 @@ One or two a week. By what the event does.
 
 **Talks:** Calm and gentle, never bitter. Speaks of peace, morning light and other people's troubles.
 
-**Voice, him:** A man in his fifties with a calm, gentle voice, at peace.\
-**Voice, her:** A woman in her thirties with a calm, gentle voice, at peace.
+**Voice, him:** A man in his fifties with a soft, weathered, calm, gentle voice, at peace.\
+**Voice, her:** A woman in her thirties with a soft, calm, gentle voice, at peace.
 
 - You visit: "Good evening. You look worried."
 - Put to work: "Gladly. Work quiets the mind."
@@ -3418,8 +3418,8 @@ One or two a week. By what the event does.
 
 **Talks:** Grand and theatrical. Sighs, swoons and speeches over small things, delighted by an audience.
 
-**Voice, him:** A man in his thirties with a grand, theatrical voice, full of sighs and flourishes.\
-**Voice, her:** A woman in her thirties with a grand, theatrical voice, full of sighs and flourishes.
+**Voice, him:** A man in his thirties with a resonant, grand, theatrical voice, full of sighs and flourishes.\
+**Voice, her:** A woman in her thirties with a throaty, grand, theatrical voice, full of sighs and flourishes.
 
 - You visit: "You came! I was about to perish of boredom!"
 - Put to work: "Me? Scrubbing? Oh, the tragedy!"
@@ -3434,8 +3434,8 @@ One or two a week. By what the event does.
 
 **Talks:** Curt and flat. Answers what was asked, thanks nobody unless they mean it.
 
-**Voice, him:** A man in his thirties with a flat, cool voice, curt, a light Russian accent.\
-**Voice, her:** A woman in her thirties with a flat, cool voice, curt, a light Russian accent.
+**Voice, him:** A man in his thirties with a flat, cool voice, curt.\
+**Voice, her:** A woman in her thirties with a flat, cool voice, curt.
 
 - You visit: "You're here. What is it?"
 - Put to work: "Understood."
@@ -3466,8 +3466,8 @@ One or two a week. By what the event does.
 
 **Talks:** Bitter and short. Remarks under the breath, and a grudge in every answer.
 
-**Voice, him:** A man in his thirties with a bitter, low voice, short.\
-**Voice, her:** A woman in her thirties with a bitter, low voice, short, a light Cockney accent.
+**Voice, him:** A man in his thirties with a bitter, raspy voice, short.\
+**Voice, her:** A woman in her thirties with a bitter, husky voice, short.
 
 - You visit: "Come to look at what you own?"
 - Put to work: "Of course. What else am I for?"
@@ -3482,8 +3482,8 @@ One or two a week. By what the event does.
 
 **Talks:** Keen and cheerful about hard work, a bit disappointed by easy days. Asks for more of it. Never crude.
 
-**Voice, him:** A man in his thirties with a keen, cheerful voice, a little too pleased.\
-**Voice, her:** A woman in her twenties with a keen, cheerful voice, a little too pleased.
+**Voice, him:** A man in his thirties with a slightly husky, keen, cheerful voice, a little too pleased.\
+**Voice, her:** A woman in her twenties with a bright, keen, cheerful voice, a little too pleased.
 
 - You visit: "You're here! Is there something hard to do?"
 - Put to work: "Is that all? I can carry twice as much."
@@ -3552,8 +3552,8 @@ One or two a week. By what the event does.
 
 **Talks:** Crisp, formal and exact. "Yes, master", "at once", "it is done". Announces, never chats.
 
-**Voice, him:** A man in his forties with a crisp, formal voice, a perfect butler, a British accent.\
-**Voice, her:** A woman in her thirties with a crisp, formal voice, a perfect head maid, a British accent.
+**Voice, him:** A man in his forties with a crisp, formal voice, a perfect butler.\
+**Voice, her:** A woman in her thirties with a crisp, formal voice, a perfect head maid.
 
 - You visit: "Good evening, master. Everything is in order."
 - Put to work: "At once, master."
@@ -3568,8 +3568,8 @@ One or two a week. By what the event does.
 
 **Talks:** Easy and contented, like somebody at home. Talks of supper, sleep and small comforts.
 
-**Voice, him:** A man in his forties with an easy, contented voice, homely and warm.\
-**Voice, her:** A woman in her thirties with an easy, contented voice, homely and warm.
+**Voice, him:** A man in his forties with a round, easy, contented voice, homely and warm.\
+**Voice, her:** A woman in her thirties with a mellow, easy, contented voice, homely and warm.
 
 - You visit: "Morning, master. I slept like a log."
 - Put to work: "Oh good, something to do."
@@ -3584,8 +3584,8 @@ One or two a week. By what the event does.
 
 **Talks:** Quiet and wistful. Drifts to a house, a river or a voice from before, then comes back and says sorry.
 
-**Voice, him:** A man in his thirties with a quiet, wistful voice, far away in thought, a light Scottish accent.\
-**Voice, her:** A woman in her twenties with a quiet, wistful voice, far away in thought.
+**Voice, him:** A man in his thirties with a husky, quiet, wistful voice, far away in thought.\
+**Voice, her:** A woman in her twenties with a soft, quiet, wistful voice, far away in thought.
 
 - You visit: "Oh. I was thinking of home."
 - Put to work: "Yes. We had one like this at home."
@@ -3616,8 +3616,8 @@ One or two a week. By what the event does.
 
 **Talks:** Eager and adoring, "master" in every other breath. Repeats your words as law, and is shocked when others grumble.
 
-**Voice, him:** A man in his twenties with an adoring, eager voice, breathless with faith.\
-**Voice, her:** A woman in her twenties with an adoring, eager voice, breathless with faith.
+**Voice, him:** A man in his twenties with a light, adoring, eager voice, breathless with faith.\
+**Voice, her:** A woman in her twenties with a high, adoring, eager voice, breathless with faith.
 
 - You visit: "You're here! I stood up as soon as I heard you!"
 - Put to work: "Yes, master! If you say so, it's right!"
@@ -3632,8 +3632,8 @@ One or two a week. By what the event does.
 
 **Talks:** Harsh and sudden. Short threats said straight, growls, then silence.
 
-**Voice, him:** A man in his thirties with a harsh, growling voice, sudden.\
-**Voice, her:** A woman in her twenties with a harsh, growling voice, sudden.
+**Voice, him:** A man in his thirties with a hoarse, growling voice, sudden.\
+**Voice, her:** A woman in her twenties with a raspy, growling voice, sudden.
 
 - You visit: "Stay back. I mean it."
 - Put to work: "Give it here. And get out of my way."
@@ -3648,8 +3648,8 @@ One or two a week. By what the event does.
 
 **Talks:** Only muffled sounds, angry and loud, with plenty of them. Never a word.
 
-**Voice, him:** A man in his twenties with a strong, stubborn voice.\
-**Voice, her:** A woman in her twenties with a strong, stubborn voice.
+**Voice, him:** A man in his twenties with a rough, strong, stubborn voice.\
+**Voice, her:** A woman in her twenties with a throaty, strong, stubborn voice.
 
 - You visit: "Mmph! Mm-mmph!"
 - Put to work: "Mm-mm!"
@@ -3680,8 +3680,8 @@ One or two a week. By what the event does.
 
 **Talks:** Slow, easy and practical, with small tips. Talks of years as others talk of days, and of the life before as if it were someone else's.
 
-**Voice, him:** A man in his fifties with a slow, easy voice, practical and wise, a light Australian accent.\
-**Voice, her:** A woman in her forties with a slow, easy voice, practical and wise.
+**Voice, him:** A man in his fifties with a slow, gravelly voice, practical and wise.\
+**Voice, her:** A woman in her forties with a slow, husky voice, practical and wise.
 
 - You visit: "Morning, master. You're up early. You never are."
 - Put to work: "I know, I know. The bucket's behind the door."
@@ -3694,176 +3694,176 @@ One or two a week. By what the event does.
 
 ## The traits of each, and what each is as a thrall
 
-**The thrall side is accepted, 2026-12-29 (D-1103 points 3813, 3817). The traits were done again after it (point 3818) and wait for the designer.** Made by E-0746 `build.py` from its `remap.txt`: change that file, never this table. The same as data for the game: [archetypes-data.json](archetypes-data.json).
+**The thrall side is accepted, 2026-12-29 (D-1103 points 3813, 3817). The traits, done again, and 14 thralls changed in a last check are accepted too (points 3818 to 3830).** Made by E-0746 `build.py` from its `remap.txt`: change that file, never this table. The same as data for the game: [archetypes-data.json](archetypes-data.json).
 
-- **The traits** are the first things you would say about the person, two to four each. They decide who can get an archetype: a merc's first archetype matches two of their traits when one does, else one. It never goes to a merc with a trait under "Never with", or with the opposite of one of its own traits.
+- **The traits** are the first things you would say about the person, two to four each, never more; each trait leads to 16 to 30 archetypes. They decide who can get an archetype: the game tries to find a first archetype that matches two of a merc's traits; when none does, it deals one that matches one. It never goes to a merc with a trait under "Never with", or with the opposite of one of its own traits.
 - **As a thrall:** what being locked up does to this person, never how they talk. That is how a new archetype gets its disposition too.
 - **Four dispositions come only when the player picks them:** Perfectly trained, Gagged defiant, Gagged obedient, Seasoned.
 
 | Archetype | Traits | Never with | As a thrall | Why |
 |---|---|---|---|---|
 | aesthete | Proud, Zealous | Humble | Dramatic | If they must suffer in an ugly cell, it will be beautiful |
-| affably evil | Calm, Gregarious, Cruel | Kind, Wrathful | Menacing | Perfectly polite to guards they mean to bury later |
+| affably evil | Cruel, Calm, Gregarious | Kind, Wrathful | Menacing | Perfectly polite to guards they mean to bury later |
 | airhead | Fickle, Lazy | Deceitful | Unruffled | Keeps forgetting that this is a prison |
-| aloof prince (man only) | Quiet, Proud, Chaste | Humble, Gregarious | Cold | Was close to nobody before, and now even less |
-| ambitious | Deceitful, Greedy, Diligent | Lazy, Humble | Schemer | Swore never to be nobody again, so plans the climb out |
-| ancient one (elf and dragonkin only) | Calm, Patient, Lazy | Wrathful, Reckless | Unruffled | A few years in a cell is an afternoon to them |
-| bad boy (man only) | Reckless, Lustful | Humble, Craven | Defiant | Never respected a rule, and will not start with these |
-| bard | Gregarious, Deceitful | Quiet | Cheerful survivor | Sings about everything while it happens, and prison is happening |
+| aloof prince (man only) | Proud, Quiet, Chaste, Temperate | Humble, Gregarious | Cold | Was close to nobody before, and now even less |
+| ambitious | Greedy, Diligent, Proud | Lazy, Humble | Schemer | Swore never to be nobody again, so plans the climb out |
+| ancient one (elf and dragonkin only) | Patient, Calm | Wrathful, Reckless | Unruffled | A few years in a cell is an afternoon to them |
+| bad boy (man only) | Lustful, Reckless, Fickle | Humble, Craven | Defiant | Never respected a rule, and will not start with these |
+| bard | Gregarious, Deceitful, Lustful | Quiet | Dramatic | Sings their own captivity, loudly and in verse |
 | beast friend | Kind, Quiet, Patient | Cruel | Longing | Misses the horses and the open fields more than any person |
-| berserker | Brave, Wrathful, Reckless | Calm, Craven | Violent | The red thing gets out, and walls do not calm it |
-| big brother (man only) | Brave, Gregarious, Kind | Craven, Deceitful, Cruel | Protector | The older one looks after the others, in the cells too |
-| bimbo (woman only) | Gregarious, Lustful, Kind | Cruel, Cynical, Chaste | Docile | Too sweet to fight, and one compliment makes the day |
-| blind loyalist | Zealous, Diligent, Humble | Cynical, Fickle | Blind loyalty | Finds it restful that somebody else decides, so you are right |
-| blood knight | Brave, Reckless, Cruel | Craven | Violent | Needs a fight to be happy, so starts them |
+| berserker | Wrathful, Reckless, Brave, Cruel | Calm, Craven | Violent | The red thing gets out, and walls do not calm it |
+| big brother (man only) | Kind, Brave, Gregarious | Craven, Deceitful, Cruel | Protector | The older one looks after the others, in the cells too |
+| bimbo (woman only) | Lustful, Gregarious, Kind, Lazy | Cruel, Cynical, Chaste | Docile | Too sweet to fight, and one compliment makes the day |
+| blind loyalist | Zealous, Humble, Diligent | Cynical, Fickle | Blind loyalty | Finds it restful that somebody else decides, so you are right |
+| blood knight | Brave, Reckless, Wrathful | Craven | Violent | Needs a fight to be happy, so starts them |
 | blunt | Honest, Stubborn | Deceitful | Defiant | Tells you to your face that this is wrong |
-| boisterous bruiser | Brave, Gregarious, Reckless | Quiet, Craven | Defiant | Loves a good fight, and you just gave them one every day |
-| born leader | Brave, Gregarious, Honest | Craven, Lazy | Protector | Carries the worries of everyone in the cells |
-| braggart | Craven, Proud, Deceitful | Humble, Quiet | Dramatic | Their capture grows grander every time they tell it |
-| brainwashed | Calm, Zealous, Diligent | Cynical, Wrathful | Brainwashed | The will was gone and the smile fixed before the capture |
-| bully | Wrathful, Cruel, Craven | Kind, Humble | Violent | Made small again, and hits so nobody dares think it |
-| by-the-book | Diligent, Humble, Temperate | Fickle, Reckless, Deceitful | Docile | Follows the rules given, and these are the rules now |
-| casanova | Fickle, Lustful, Deceitful | Chaste, Quiet | Charmer | One more town, one more heart, and this one has keys |
-| chatterbox | Gregarious, Fickle, Honest | Quiet | Cheerful survivor | Fills the silent cell with talk |
-| chuunibyou | Proud, Zealous | Cynical, Humble | Dramatic | The dark power is sealed in a dungeon, exactly as foretold |
-| chuunibyou hero | Brave, Zealous, Proud | Cynical, Craven | Dramatic | Every chosen one is imprisoned before the great battle |
-| chuunibyou villain | Proud, Zealous, Deceitful | Cynical, Humble | Dramatic | The dark lord in chains is their best role yet |
-| cloudcuckoolander | Fickle, Calm | Cynical | Unruffled | Lives next door to the world, so the cell hardly reaches them |
-| consummate professional | Temperate, Diligent, Quiet | Reckless, Lazy | Earnest worker | Doing it right without being asked is their one pride |
-| control freak | Wrathful, Stubborn, Diligent | Lazy, Humble | Still in charge | Cannot let others handle it, so tells the guards how to guard |
-| cool guy/girl | Brave, Calm, Humble | Craven, Wrathful | Unruffled | Shrugs at chains as at everything else |
-| country soul | Humble, Patient, Temperate | Proud, Cruel | Longing | Writes home every week, and always meant to go back |
+| boisterous bruiser | Wrathful, Gregarious, Brave, Reckless | Quiet, Craven | Defiant | Loves a good fight, and you just gave them one every day |
+| born leader | Brave, Calm, Diligent | Craven, Lazy | Protector | Carries the worries of everyone in the cells |
+| braggart | Proud, Deceitful, Craven, Gregarious | Humble, Quiet | Snitch | Was always behind the wagon, and now somebody else can take the blame |
+| brainwashed | Calm, Quiet, Zealous | Cynical, Wrathful | Brainwashed | The will was gone and the smile fixed before the capture |
+| bully | Cruel, Wrathful, Craven | Kind, Humble | Violent | Made small again, and hits so nobody dares think it |
+| by-the-book | Diligent, Stubborn, Temperate, Honest | Fickle, Reckless, Deceitful | Docile | Follows the rules given, and these are the rules now |
+| casanova | Lustful, Fickle, Gregarious, Deceitful | Chaste, Quiet | Charmer | One more town, one more heart, and this one has keys |
+| chatterbox | Gregarious, Fickle | Quiet | Cheerful survivor | Fills the silent cell with talk |
+| chuunibyou | Proud, Zealous, Deceitful, Stubborn | Cynical, Humble | Dramatic | The dark power is sealed in a dungeon, exactly as foretold |
+| chuunibyou hero | Zealous, Brave, Reckless, Proud | Cynical, Craven | Dramatic | Every chosen one is imprisoned before the great battle |
+| chuunibyou villain | Zealous, Proud | Cynical, Humble | Dramatic | The dark lord in chains is their best role yet |
+| cloudcuckoolander | Fickle, Honest | Cynical | Unruffled | Lives next door to the world, so the cell hardly reaches them |
+| consummate professional | Diligent, Calm, Temperate, Proud | Reckless, Lazy | Earnest worker | Doing it right without being asked is their one pride |
+| control freak | Stubborn, Diligent, Temperate | Lazy, Humble | Still in charge | Cannot let others handle it, so tells the guards how to guard |
+| cool guy/girl | Calm, Quiet | Craven, Wrathful | Unruffled | Shrugs at chains as at everything else |
+| country soul | Honest, Diligent, Humble, Temperate | Proud, Cruel | Longing | Writes home every week, and always meant to go back |
 | coward | Craven, Lazy | Brave | Snitch | Tells on anybody, as long as nobody hurts them |
-| crusader | Brave, Zealous, Chaste | Craven, Cynical | Defiant | The holy fight is not over because they were taken |
+| crusader | Zealous, Brave, Chaste, Wrathful | Craven, Cynical | Defiant | The holy fight is not over because they were taken |
 | crybaby | Craven, Honest | Calm, Cruel | Dramatic | Cries aloud at everything, so certainly at this |
-| curmudgeon | Wrathful, Stubborn, Cynical | Fickle | Defiant | Tells the guards every day how badly this prison is run |
-| cynic | Cynical, Honest | Zealous | Resigned | Always expected the worst, and here it is |
-| daddy (man only) | Patient, Kind, Temperate | Fickle, Craven | Protector | Has the whole cell to feed, scold and keep safe |
-| dandere | Craven, Humble, Quiet | Gregarious, Proud | Shy | Has much to say, and only strangers around to hear it |
-| deadpan snarker | Calm, Cynical | Zealous | Unruffled | Shouting never helped, so makes a dry remark and carries on |
-| death seeker | Reckless, Cynical, Brave | Craven | Resigned | Stopped hoping and fearing long before the cell |
-| delinquent | Wrathful, Kind, Reckless | Calm, Craven | Defiant | Was always told they were no good, and never bowed to anyone yet |
+| curmudgeon | Cynical, Stubborn, Wrathful, Honest | Fickle | Resentful | Everything is done wrong here, and it is your doing |
+| cynic | Cynical, Stubborn | Zealous | Resigned | Always expected the worst, and here it is |
+| daddy (man only) | Calm, Kind, Patient, Temperate | Fickle, Craven | Protector | Has the whole cell to feed, scold and keep safe |
+| dandere | Quiet, Craven, Chaste | Gregarious, Proud | Shy | Has much to say, and only strangers around to hear it |
+| deadpan snarker | Cynical, Calm, Gregarious | Zealous | Unruffled | Shouting never helped, so makes a dry remark and carries on |
+| death seeker | Reckless, Brave, Quiet, Cynical | Craven | Resigned | Stopped hoping and fearing long before the cell |
+| delinquent | Wrathful, Reckless, Brave, Lazy | Calm, Craven | Defiant | Was always told they were no good, and never bowed to anyone yet |
 | deredere | Kind, Gregarious, Honest | Cruel, Cynical, Quiet | Cheerful survivor | Likes everyone here already, and is happy again by breakfast |
-| disciplinarian | Stubborn, Chaste, Temperate, Diligent | Lazy, Fickle | Enduring | Order kept them alive before, and will do it again |
-| doormat | Craven, Humble, Kind | Proud, Stubborn, Cruel | Docile | Never dared say no when free, and dares less now |
-| drunkard | Greedy, Gregarious, Lazy | Temperate | Longing | The tavern and the friends are on the other side of the wall |
-| dumb muscle | Brave, Honest | Deceitful, Patient | Docile | Happy to push whatever you point at |
-| earnest rookie | Humble, Diligent, Brave | Lazy, Cynical | Earnest worker | Being knocked down only makes them try harder |
-| empty one | Calm, Quiet, Chaste | Wrathful, Kind, Zealous | Cold | Felt nothing before, and feels nothing about this |
-| envious one | Greedy, Deceitful, Cynical | Kind, Humble | Resentful | Others are free, and that is the worst thing to count |
-| femme fatale (woman only) | Deceitful, Lustful, Cruel | Chaste, Honest | Charmer | One smile has always made armed men put down their swords |
-| flatterer | Craven, Deceitful, Greedy | Proud, Honest | Snitch | Has always eaten well by pleasing whoever is biggest |
-| foodie | Greedy, Patient | Temperate | Longing | Eats gruel, and dreams of a soup three days away |
-| free spirit | Reckless, Fickle | Stubborn | Longing | Stayed only where no door was locked. This one is |
-| freeloader | Lazy, Gregarious, Greedy | Diligent | Content in slavery | A free bed and free meals, just as before |
-| gambler | Greedy, Reckless | Patient, Temperate | Unruffled | Has lost everything before, and the coin will turn again |
-| genius | Proud, Honest |  | Schemer | Already sees the way out, and waits for the moment |
-| genki | Reckless, Gregarious, Diligent | Quiet, Calm, Lazy | Cheerful survivor | Too much life to sit and mope: runs laps in the yard |
-| gentle giant | Calm, Patient, Kind | Cruel, Wrathful | Docile | Too afraid of hurting someone to fight, so carries things |
-| gentleman (man only) | Chaste, Temperate, Honest | Reckless | Oathbound | Loses with grace, and keeps his word even to enemies |
+| disciplinarian | Diligent, Stubborn, Temperate, Wrathful | Lazy, Fickle | Enduring | Order kept them alive before, and will do it again |
+| doormat | Humble, Kind, Craven, Diligent | Proud, Stubborn, Cruel | Docile | Never dared say no when free, and dares less now |
+| drunkard | Gregarious, Greedy, Lazy | Temperate | Longing | The tavern and the friends are on the other side of the wall |
+| dumb muscle | Reckless, Brave, Honest | Deceitful, Patient | Docile | Happy to push whatever you point at |
+| earnest rookie | Diligent, Humble, Brave, Stubborn | Lazy, Cynical | Earnest worker | Being knocked down only makes them try harder |
+| empty one | Calm, Quiet, Deceitful, Chaste | Wrathful, Kind, Zealous | Cold | Felt nothing before, and feels nothing about this |
+| envious one | Greedy, Cruel, Wrathful | Kind, Humble | Resentful | Others are free, and that is the worst thing to count |
+| femme fatale (woman only) | Deceitful, Lustful, Cynical, Cruel | Chaste, Honest | Charmer | One smile has always made armed men put down their swords |
+| flatterer | Deceitful, Craven, Greedy, Humble | Proud, Honest | Snitch | Has always eaten well by pleasing whoever is biggest |
+| foodie | Greedy, Gregarious, Zealous, Lazy | Temperate | Longing | Eats gruel, and dreams of a soup three days away |
+| free spirit | Fickle, Reckless, Lazy, Temperate | Stubborn | Longing | Stayed only where no door was locked. This one is |
+| freeloader | Lazy, Greedy, Gregarious | Diligent | Content in slavery | A free bed and free meals, just as before |
+| gambler | Reckless, Greedy, Lazy, Fickle | Patient, Temperate | Unruffled | Has lost everything before, and the coin will turn again |
+| genius | Proud, Lazy |  | Schemer | Already sees the way out, and waits for the moment |
+| genki | Gregarious, Reckless | Quiet, Calm, Lazy | Cheerful survivor | Too much life to sit and mope: runs laps in the yard |
+| gentle giant | Kind, Humble, Calm, Patient | Cruel, Wrathful | Docile | Too afraid of hurting someone to fight, so carries things |
+| gentleman (man only) | Kind, Temperate, Honest, Chaste | Reckless | Oathbound | Loses with grace, and keeps his word even to enemies |
 | glutton | Greedy, Lazy | Temperate, Chaste | Content in slavery | Went hungry once, and here somebody brings food every day |
-| grump | Wrathful, Honest, Diligent | Fickle, Deceitful | Earnest worker | Grumbles all day, and has never once let the work slip |
-| gyaru (woman only) | Gregarious, Fickle, Lustful | Quiet, Chaste | Cheerful survivor | Decided that life is for fun, and befriends the grumpiest guard |
+| grump | Cynical, Stubborn, Wrathful, Diligent | Fickle, Deceitful | Earnest worker | Grumbles all day, and has never once let the work slip |
+| gyaru (woman only) | Gregarious, Lustful, Kind, Fickle | Quiet, Chaste | Cheerful survivor | Decided that life is for fun, and befriends the grumpiest guard |
 | hajidere | Humble, Chaste, Craven | Lustful, Proud | Shy | A single kind word from the guard leaves them speechless |
-| haunted veteran | Brave, Quiet, Cynical | Fickle | Broken will | Already worn out by one war, and here doors slam all day |
-| heartless sellsword | Cruel, Cynical, Greedy | Zealous, Kind | Cold | You get the sword arm, and nothing else is for sale |
-| hero worshipper | Humble, Zealous | Cynical, Proud | Blind loyalty | You are the hero they copy, so you must be right |
-| himbo (man only) | Kind, Honest, Reckless | Deceitful, Cruel, Cynical | Docile | Loves to help, never worries, and does it for a "thank you" |
-| himedere (woman only) | Proud, Lazy, Fickle | Humble, Diligent | Still in charge | Is a princess whatever anyone says, and the guards are her court |
-| hinedere | Proud, Cynical | Humble, Zealous | Resentful | Always expected better of people, and you proved them wrong |
-| honor-bound | Stubborn, Chaste, Honest | Deceitful, Fickle | Oathbound | Would hang for a promise to a goat, so keeps this one |
-| hot-blooded | Brave, Wrathful, Zealous | Craven, Calm | Defiant | Would sooner burn out than accept a cage |
-| hothead | Wrathful, Proud, Reckless | Calm, Patient | Violent | Short fuse, and being locked up presses the sore spot daily |
-| ice queen/king | Proud, Cruel, Chaste | Gregarious, Reckless | Cold | Kept everyone at a distance, and now goes further inside |
-| idealist | Zealous, Honest | Cynical, Cruel | Serene | Still sure that people are good, the guards too |
-| innocent | Humble, Chaste, Honest | Cynical, Deceitful, Cruel | Docile | Sees the best in you, and does as told |
-| inudere | Honest, Zealous, Humble | Cynical, Deceitful, Quiet | Devoted | Picks one person to follow, and wants a "well done" |
-| jaded | Calm, Cynical, Lazy | Zealous | Resigned | Has heard every promise, and goes on only from habit |
-| jerk | Wrathful, Cynical, Cruel | Deceitful | Resentful | Hurts first with words, now more than ever |
-| joker | Gregarious, Fickle | Quiet | Cheerful survivor | Learned young that people who laugh stop crying |
-| kamidere | Proud, Zealous, Lazy | Humble, Craven | Still in charge | A god does not stop being served because of a cell |
-| kanedere | Lustful, Greedy, Honest | Temperate, Humble | Charmer | You hold the purse, so you are worth sweet words |
-| kekkondere | Zealous, Reckless | Cynical | Devoted | The one with the key is clearly the one to marry |
-| klutz | Reckless, Diligent, Humble | Calm, Proud | Earnest worker | Tries twice as hard, and is ashamed of every spill |
-| knight in shining armor | Brave, Chaste, Kind | Craven, Deceitful, Cruel | Protector | There are weak people in the cells, and protecting them is right |
-| knight templar | Cruel, Zealous, Chaste, Stubborn | Cynical, Fickle | Defiant | Knows they are right, so you must be wrong |
-| know-it-all | Stubborn, Proud, Honest | Humble | Defiant | Obeys the order, then explains what was wrong with it |
-| kuudere | Calm, Quiet, Kind | Gregarious, Fickle, Wrathful | Enduring | Feels all of it, and sees no use in saying so |
-| laid-back | Calm, Patient, Lazy | Wrathful, Zealous | Unruffled | Never saw that worrying makes anything better |
-| lecher | Lustful, Reckless, Stubborn | Chaste | Charmer | Still looks, still tries, and thinks it is worth the trouble |
+| haunted veteran | Quiet, Brave, Cynical | Fickle | Broken will | Already worn out by one war, and here doors slam all day |
+| heartless sellsword | Greedy, Cynical, Cruel, Quiet | Zealous, Kind | Cold | You get the sword arm, and nothing else is for sale |
+| hero worshipper | Zealous, Humble, Brave | Cynical, Proud | Devoted | Their hero holds the key, and being useful to them was always the dream |
+| himbo (man only) | Kind, Honest, Gregarious, Reckless | Deceitful, Cruel, Cynical | Docile | Loves to help, never worries, and does it for a "thank you" |
+| himedere (woman only) | Proud, Greedy, Stubborn, Lazy | Humble, Diligent | Still in charge | Is a princess whatever anyone says, and the guards are her court |
+| hinedere | Cynical, Proud | Humble, Zealous | Resentful | Always expected better of people, and you proved them wrong |
+| honor-bound | Honest, Stubborn, Brave | Deceitful, Fickle | Oathbound | Would hang for a promise to a goat, so keeps this one |
+| hot-blooded | Zealous, Brave, Reckless, Wrathful | Craven, Calm | Defiant | Would sooner burn out than accept a cage |
+| hothead | Wrathful, Reckless, Honest | Calm, Patient | Violent | Short fuse, and being locked up presses the sore spot daily |
+| ice queen/king | Proud, Quiet, Chaste, Cynical | Gregarious, Reckless | Cold | Kept everyone at a distance, and now goes further inside |
+| idealist | Zealous, Honest, Stubborn | Cynical, Cruel | Serene | Still sure that people are good, the guards too |
+| innocent | Honest, Chaste, Kind | Cynical, Deceitful, Cruel | Docile | Sees the best in you, and does as told |
+| inudere | Kind, Gregarious, Zealous, Humble | Cynical, Deceitful, Quiet | Devoted | Picks one person to follow, and wants a "well done" |
+| jaded | Cynical, Calm, Lazy, Honest | Zealous | Resigned | Has heard every promise, and goes on only from habit |
+| jerk | Cruel, Wrathful, Cynical, Honest | Deceitful | Resentful | Hurts first with words, now more than ever |
+| joker | Gregarious, Reckless | Quiet | Cheerful survivor | Learned young that people who laugh stop crying |
+| kamidere | Proud, Greedy, Lazy, Chaste | Humble, Craven | Still in charge | A god does not stop being served because of a cell |
+| kanedere | Greedy, Lustful, Honest | Temperate, Humble | Charmer | You hold the purse, so you are worth sweet words |
+| kekkondere | Zealous, Lustful, Reckless, Stubborn | Cynical | Devoted | The one with the key is clearly the one to marry |
+| klutz | Diligent, Reckless, Humble | Calm, Proud | Earnest worker | Tries twice as hard, and is ashamed of every spill |
+| knight in shining armor | Brave, Kind, Honest, Chaste | Craven, Deceitful, Cruel | Protector | There are weak people in the cells, and protecting them is right |
+| knight templar | Zealous, Stubborn, Cruel, Chaste | Cynical, Fickle | Defiant | Knows they are right, so you must be wrong |
+| know-it-all | Proud, Stubborn | Humble | Still in charge | Corrects the guards, and waits for them to do it properly |
+| kuudere | Calm, Quiet, Patient | Gregarious, Fickle, Wrathful | Cold | Showed nothing before, and shows you even less now |
+| laid-back | Calm, Lazy, Patient, Temperate | Wrathful, Zealous | Unruffled | Never saw that worrying makes anything better |
+| lecher | Lustful, Reckless | Chaste | Charmer | Still looks, still tries, and thinks it is worth the trouble |
 | lone wolf | Quiet, Stubborn, Cynical | Gregarious | Cold | Says they need nobody, and shuts everyone out |
 | loose cannon | Reckless, Wrathful, Fickle | Patient, Calm | Violent | The blow lands before the thought does |
-| loyal retainer | Stubborn, Zealous, Honest | Fickle, Deceitful | Oathbound | A life built on a given word keeps this one too |
-| lusty | Lustful, Honest, Gregarious | Chaste, Quiet | Cheerful survivor | Loves life too loudly for a wall to quiet it |
-| mad scientist | Reckless, Zealous, Diligent | Lazy | Dramatic | "They called me mad!" And now they have chained the genius |
-| manipulator | Calm, Patient, Cruel, Deceitful | Honest, Reckless | Schemer | Every guard is a door, and every door has a handle |
-| masochist | Reckless, Lustful, Diligent | Craven, Chaste | Masochistic | Asks for the rough work, and glows after it |
-| mercenary professional | Honest, Greedy, Calm | Zealous | Unruffled | Part of the trade: no grudge, and you may be hiring |
-| miser | Greedy, Stubborn, Cynical | Reckless | Resentful | Knows to the last candle what was taken, and by whom |
-| mood swinger | Wrathful, Fickle | Calm, Patient | Dramatic | Feels it at full height, a different way each hour |
-| mysterious | Patient, Quiet, Deceitful | Gregarious, Reckless | Schemer | Keeps a secret, and lets you wonder what they are planning |
-| narcissist | Proud, Lustful, Gregarious | Humble | Dramatic | Needs somebody watching, so gives the guards a show |
-| nemuidere | Quiet, Lazy, Calm | Reckless, Diligent, Wrathful | Unruffled | A cell is a quiet place to sleep |
-| nerd | Zealous, Diligent | Cynical, Proud | Longing | The body is here, the mind is with the books they had to leave |
-| nervous wreck | Craven, Fickle | Calm, Reckless, Brave | Fearful | Waited all their life for the worst, and it came |
-| nice guy/girl | Kind, Humble, Diligent | Cruel, Deceitful, Greedy | Protector | Cannot pass a sad face, and the cells are full of them |
-| obsessive | Diligent, Stubborn, Zealous | Fickle, Lazy | Obsessive | Needs one thing to think about, and here it is you |
-| ojou-sama (woman only) | Brave, Proud, Stubborn | Humble | Still in charge | Raised to command a great house, and commands this cell |
-| old hand | Calm, Patient, Diligent | Reckless, Fickle | Protector | Grumbles at the young captives, and counts them twice |
-| onee-san (woman only) | Calm, Lustful, Kind | Craven, Fickle | Protector | Big sister of every place she lives in, this one too |
-| opportunist | Fickle, Greedy, Craven | Stubborn, Zealous | Snitch | You are the winning side now |
-| outsider | Honest, Diligent, Patient | Deceitful | Unruffled | Finds prison one more strange custom to write down |
-| paper tiger | Wrathful, Craven, Deceitful | Calm, Brave | Fearful | Someone called the bluff, and only the fear is left |
-| paranoid | Craven, Cynical | Gregarious | Fearful | Always knew kindness wanted something, and sees it everywhere now |
-| penitent | Humble, Quiet, Temperate | Proud, Cruel | Repentant | Already paying for an old wrong: the cell is part of it |
-| perfectionist | Proud, Patient, Diligent | Lazy, Reckless | Earnest worker | Even forced work must be done without a fault |
-| proud warrior | Brave, Proud, Honest | Craven, Deceitful | Oathbound | Beaten fairly by someone better, and forgets no debt |
-| psycho | Reckless, Cruel, Fickle | Calm, Kind | Menacing | Behaves only because you asked nicely, and everyone feels it |
-| queen bee (woman only) | Gregarious, Proud, Cruel | Humble, Quiet | Still in charge | Runs every place within a week: the guards already fetch her tea |
-| recluse | Quiet, Temperate | Gregarious | Shy | Wanted a closed door, and got a cell full of strangers |
-| reformed villain | Zealous, Diligent | Cynical | Repentant | Really was bad once, and sees this as part of paying |
-| reluctant hero | Brave, Humble, Lazy | Reckless, Cruel | Longing | Only ever wanted a small house and a garden |
+| loyal retainer | Honest, Diligent, Humble, Brave | Fickle, Deceitful | Oathbound | A life built on a given word keeps this one too |
+| lusty | Lustful, Gregarious, Greedy | Chaste, Quiet | Charmer | Loves love, and the guards are people too |
+| mad scientist | Reckless, Zealous, Diligent, Stubborn | Lazy | Schemer | Is building something from spoons, and it is not for eating |
+| manipulator | Deceitful, Cruel, Patient, Temperate | Honest, Reckless | Schemer | Every guard is a door, and every door has a handle |
+| masochist | Lustful, Humble, Diligent | Craven, Chaste | Masochistic | Asks for the rough work, and glows after it |
+| mercenary professional | Diligent, Calm, Greedy, Fickle | Zealous | Unruffled | Part of the trade: no grudge, and you may be hiring |
+| miser | Greedy, Cynical, Stubborn, Patient | Reckless | Resentful | Knows to the last candle what was taken, and by whom |
+| mood swinger | Fickle, Wrathful | Calm, Patient | Dramatic | Feels it at full height, a different way each hour |
+| mysterious | Quiet, Deceitful, Fickle | Gregarious, Reckless | Schemer | Keeps a secret, and lets you wonder what they are planning |
+| narcissist | Proud, Lustful, Greedy | Humble | Dramatic | Needs somebody watching, so gives the guards a show |
+| nemuidere | Lazy, Calm, Quiet | Reckless, Diligent, Wrathful | Unruffled | A cell is a quiet place to sleep |
+| nerd | Zealous, Diligent, Chaste, Quiet | Cynical, Proud | Longing | The body is here, the mind is with the books they had to leave |
+| nervous wreck | Craven, Cynical, Humble | Calm, Reckless, Brave | Fearful | Waited all their life for the worst, and it came |
+| nice guy/girl | Kind, Humble, Patient | Cruel, Deceitful, Greedy | Protector | Cannot pass a sad face, and the cells are full of them |
+| obsessive | Zealous, Stubborn, Quiet, Patient | Fickle, Lazy | Obsessive | Needs one thing to think about, and here it is you |
+| ojou-sama (woman only) | Proud, Brave, Chaste | Humble | Still in charge | Raised to command a great house, and commands this cell |
+| old hand | Patient, Diligent, Calm, Stubborn | Reckless, Fickle | Enduring | Has outlived worse than this, and will outlive this |
+| onee-san (woman only) | Kind, Lustful, Calm, Patient | Craven, Fickle | Protector | Big sister of every place she lives in, this one too |
+| opportunist | Fickle, Deceitful, Greedy, Cynical | Stubborn, Zealous | Snitch | You are the winning side now |
+| outsider | Honest, Quiet | Deceitful | Longing | Home was very far away already, and now nobody is taking them back |
+| paper tiger | Craven, Deceitful, Wrathful | Calm, Brave | Fearful | Someone called the bluff, and only the fear is left |
+| paranoid | Craven, Cynical, Temperate | Gregarious | Fearful | Always knew kindness wanted something, and sees it everywhere now |
+| penitent | Humble, Temperate, Quiet, Chaste | Proud, Cruel | Repentant | Already paying for an old wrong: the cell is part of it |
+| perfectionist | Diligent, Stubborn, Proud, Patient | Lazy, Reckless | Earnest worker | Even forced work must be done without a fault |
+| proud warrior | Proud, Brave, Honest | Craven, Deceitful | Oathbound | Beaten fairly by someone better, and forgets no debt |
+| psycho | Cruel, Reckless, Wrathful, Fickle | Calm, Kind | Menacing | Behaves only because you asked nicely, and everyone feels it |
+| queen bee (woman only) | Proud, Cruel, Gregarious, Lazy | Humble, Quiet | Still in charge | Runs every place within a week: the guards already fetch her tea |
+| recluse | Quiet, Chaste, Temperate | Gregarious | Shy | Wanted a closed door, and got a cell full of strangers |
+| reformed villain | Diligent, Humble | Cynical | Repentant | Really was bad once, and sees this as part of paying |
+| reluctant hero | Brave, Humble, Kind, Lazy | Reckless, Cruel | Longing | Only ever wanted a small house and a garden |
 | rival | Proud, Stubborn, Diligent | Humble, Lazy | Defiant | Lost to you once, and wants the next round |
-| rogue | Deceitful, Greedy, Kind | Cruel | Schemer | A lifetime of studying locks and guards |
-| rookie | Craven, Humble, Honest | Cynical | Docile | Does not know how anything works here, so does what they are told |
-| ruthless pragmatist | Calm, Cynical, Cruel | Kind, Zealous | Schemer | Does what works, and being polite works until a door opens |
-| sadist | Patient, Cruel, Calm | Kind | Menacing | Patient and tidy, waiting for the day you squirm |
-| saint | Kind, Chaste, Temperate | Cruel, Wrathful | Serene | Wants nothing, and has already forgiven you |
-| scary softie | Wrathful, Kind, Quiet | Cruel | Protector | Scares the guards, and gives the blanket to the smallest one |
-| schemer | Patient, Deceitful | Honest, Reckless | Schemer | Being caught is only one move in a long game |
-| secret pervert | Lustful, Deceitful, Quiet | Chaste | Masochistic | Being held captive is in that book they read eleven times |
-| shameless flirt | Gregarious, Lustful | Chaste, Quiet | Charmer | Flirts as others whistle, and guards are people too |
-| showman | Proud, Gregarious, Brave | Quiet, Humble | Dramatic | Fears only an empty room, so makes the cell a stage |
-| shrinking violet | Craven, Humble, Quiet | Proud, Gregarious, Reckless | Shy | Felt in the way before, and now is among strangers |
-| shundere | Humble, Quiet, Cynical | Gregarious, Reckless | Obsessive | One kind look lights up the day, so waits for your visit |
-| silent protector | Quiet, Kind, Brave, Patient | Craven | Protector | Failed someone once, so watches over everyone here |
+| rogue | Deceitful, Greedy, Reckless, Brave | Cruel | Schemer | A lifetime of studying locks and guards |
+| rookie | Humble, Craven | Cynical | Fearful | Was new to all of it, and then this happened |
+| ruthless pragmatist | Cynical, Cruel, Calm, Diligent | Kind, Zealous | Schemer | Does what works, and being polite works until a door opens |
+| sadist | Cruel, Patient, Lustful | Kind | Menacing | Patient and tidy, waiting for the day you squirm |
+| saint | Kind, Humble, Temperate, Chaste | Cruel, Wrathful | Serene | Wants nothing, and has already forgiven you |
+| scary softie | Kind, Quiet | Cruel | Protector | Scares the guards, and gives the blanket to the smallest one |
+| schemer | Deceitful, Patient, Cynical, Diligent | Honest, Reckless | Schemer | Being caught is only one move in a long game |
+| secret pervert | Lustful, Deceitful, Craven, Quiet | Chaste | Masochistic | Being held captive is in that book they read eleven times |
+| shameless flirt | Lustful, Gregarious, Fickle | Chaste, Quiet | Charmer | Flirts as others whistle, and guards are people too |
+| showman | Gregarious, Proud | Quiet, Humble | Dramatic | Fears only an empty room, so makes the cell a stage |
+| shrinking violet | Quiet, Humble, Craven, Chaste | Proud, Gregarious, Reckless | Shy | Felt in the way before, and now is among strangers |
+| shundere | Quiet, Humble, Craven | Gregarious, Reckless | Obsessive | One kind look lights up the day, so waits for your visit |
+| silent protector | Quiet, Brave, Patient, Kind | Craven | Protector | Failed someone once, so watches over everyone here |
 | slacker | Lazy, Deceitful | Diligent, Zealous | Unruffled | Lying about while others do the guarding suits them fine |
-| smooth talker | Gregarious, Deceitful, Calm | Quiet, Honest | Charmer | Believes the right words will open this door too |
-| smug | Proud, Lazy, Stubborn | Humble, Honest | Schemer | Sure they are cleverer than every guard, so plots an escape |
-| smug tease | Proud, Lustful, Calm | Humble, Quiet | Charmer | Still wins every time a guard blushes |
-| snob | Proud, Cruel, Deceitful | Humble, Kind | Still in charge | Sends the soup back, and asks who your parents were |
-| soft-hearted sellsword | Kind, Brave, Cynical | Cruel | Protector | Says they don't care, then gives the hungry their bread |
-| sourpuss | Stubborn, Cynical, Temperate | Gregarious | Resentful | Nothing was ever right, and now there is someone to blame |
+| smooth talker | Deceitful, Gregarious | Quiet, Honest | Charmer | Believes the right words will open this door too |
+| smug | Proud, Stubborn | Humble, Honest | Still in charge | The cleverest person in the room can hardly be the thrall |
+| smug tease | Proud, Lustful | Humble, Quiet | Charmer | Still wins every time a guard blushes |
+| snob | Proud, Cruel | Humble, Kind | Still in charge | Sends the soup back, and asks who your parents were |
+| soft-hearted sellsword | Kind, Brave, Cynical, Deceitful | Cruel | Protector | Says they don't care, then gives the hungry their bread |
+| sourpuss | Cynical, Stubborn, Temperate | Gregarious | Resentful | Nothing was ever right, and now there is someone to blame |
 | spendthrift | Reckless, Gregarious, Fickle | Temperate, Patient | Unruffled | Is used to having nothing by the end of the month |
-| spoiled rich | Greedy, Lazy, Proud | Humble, Temperate | Still in charge | Still waits for a servant to open the door |
-| stepford smiler | Gregarious, Deceitful | Wrathful, Honest | Cheerful survivor | Has always smiled through it, and dares not stop now |
-| superstitious | Craven, Zealous | Cynical | Fearful | Every creak is a bad sign, and the last one came true |
-| sweetheart | Kind, Patient, Stubborn | Cruel, Wrathful, Deceitful | Protector | Kind to all, and stubborn when the others are in danger |
-| team mom/dad | Gregarious, Kind, Diligent | Cruel, Lazy | Protector | Whoever shares the cell is family, and family eats |
-| tease | Gregarious, Fickle | Quiet | Cheerful survivor | Likes people, so keeps everyone laughing, guards too |
-| the reliable one | Calm, Honest, Diligent | Fickle, Reckless, Lazy | Enduring | Never saw the point of panic, and does not now |
-| the stoic | Calm, Quiet, Temperate | Fickle, Wrathful, Gregarious | Enduring | Feelings are for later. First, live through this |
-| thrill-seeker | Reckless, Brave | Craven, Lazy | Defiant | Safe walls are the worst fate, so keeps trying to run |
-| tomboy (woman only) | Brave, Stubborn, Reckless | Craven, Deceitful | Defiant | Nobody ever outran her, and a lock won't stop her |
-| tough survivor | Brave, Temperate, Stubborn | Craven | Enduring | Has been colder and hungrier than this, and lived |
-| trickster | Fickle, Deceitful, Gregarious | Honest | Cheerful survivor | A day without a prank is wasted, prison days too |
-| tsundere | Wrathful, Proud, Kind | Humble, Calm | Defiant | Would rather look rude than admit they like you |
-| two-faced | Cruel, Deceitful, Gregarious | Honest | Snitch | Best friend of the whole cell, until you visit |
-| vengeful | Wrathful, Patient, Cruel | Kind, Fickle | Resentful | Has a list of names, and yours is on it now |
-| wild barbarian | Brave, Reckless, Lustful | Calm, Craven | Violent | Walls make them itch until they hit something |
-| workaholic | Diligent, Temperate, Humble | Lazy | Earnest worker | Felt guilty sitting down before, and an idle cell is worse |
-| yamato nadeshiko (woman only) | Humble, Chaste, Temperate | Lustful, Reckless, Wrathful | Enduring | Never complains, and does not break |
-| yandere | Zealous, Lustful, Cruel | Fickle, Cynical | Obsessive | Only one person matters, and that person comes to the door |
-| yottadere | Kind, Greedy, Lustful | Temperate, Chaste | Protector | Loves everyone in the cells, and is wide awake when one is hurt |
-| zealot | Stubborn, Zealous, Chaste | Cynical, Fickle | Serene | God is in the cell too, with new doubters to save |
-| zen master | Calm, Patient, Temperate, Chaste | Wrathful, Reckless, Greedy | Serene | Lost everything before, and learned the morning still comes |
+| spoiled rich | Proud, Lazy, Greedy, Fickle | Humble, Temperate | Still in charge | Still waits for a servant to open the door |
+| stepford smiler | Deceitful, Patient, Craven | Wrathful, Honest | Cheerful survivor | Has always smiled through it, and dares not stop now |
+| superstitious | Craven, Zealous, Stubborn | Cynical | Fearful | Every creak is a bad sign, and the last one came true |
+| sweetheart | Kind, Patient, Gregarious, Honest | Cruel, Wrathful, Deceitful | Protector | Kind to all, and stubborn when the others are in danger |
+| team mom/dad | Kind, Diligent, Gregarious, Stubborn | Cruel, Lazy | Protector | Whoever shares the cell is family, and family eats |
+| tease | Gregarious, Lustful | Quiet | Charmer | Teases the guards until they smile, half for a plan and half for fun |
+| the reliable one | Calm, Diligent, Honest, Humble | Fickle, Reckless, Lazy | Enduring | Never saw the point of panic, and does not now |
+| the stoic | Calm, Quiet, Temperate, Chaste | Fickle, Wrathful, Gregarious | Enduring | Feelings are for later. First, live through this |
+| thrill-seeker | Reckless, Brave, Fickle | Craven, Lazy | Defiant | Safe walls are the worst fate, so keeps trying to run |
+| tomboy (woman only) | Brave, Reckless, Chaste | Craven, Deceitful | Defiant | Nobody ever outran her, and a lock won't stop her |
+| tough survivor | Stubborn, Brave, Temperate | Craven | Enduring | Has been colder and hungrier than this, and lived |
+| trickster | Deceitful, Gregarious, Reckless, Fickle | Honest | Cheerful survivor | A day without a prank is wasted, prison days too |
+| tsundere | Proud, Stubborn, Wrathful, Kind | Humble, Calm | Defiant | Would rather look rude than admit they like you |
+| two-faced | Deceitful, Fickle, Cruel, Craven | Honest | Snitch | Best friend of the whole cell, until you visit |
+| vengeful | Wrathful, Stubborn, Patient, Quiet | Kind, Fickle | Resentful | Has a list of names, and yours is on it now |
+| wild barbarian | Reckless, Brave, Wrathful, Lustful | Calm, Craven | Defiant | Walls make them itch and rules make them laugh, yours too |
+| workaholic | Diligent, Temperate, Zealous | Lazy | Earnest worker | Felt guilty sitting down before, and an idle cell is worse |
+| yamato nadeshiko (woman only) | Patient, Chaste, Humble, Temperate | Lustful, Reckless, Wrathful | Enduring | Never complains, and does not break |
+| yandere | Zealous, Cruel, Wrathful, Lustful | Fickle, Cynical | Obsessive | Only one person matters, and that person comes to the door |
+| yottadere | Gregarious, Kind, Lustful | Temperate, Chaste | Protector | Loves everyone in the cells, and is wide awake when one is hurt |
+| zealot | Zealous, Stubborn, Chaste, Cruel | Cynical, Fickle | Serene | God is in the cell too, with new doubters to save |
+| zen master | Calm, Patient, Temperate, Humble | Wrathful, Reckless, Greedy | Serene | Lost everything before, and learned the morning still comes |
