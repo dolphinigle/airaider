@@ -13,6 +13,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Raider",
     "id": "envoy-jarldom-i2"
    },
@@ -28,6 +29,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Raider",
     "id": "envoy-jarldom-man2"
    },
@@ -43,6 +45,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Chieftain",
     "id": "envoy-jarldom-man3"
    },
@@ -58,6 +61,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Chieftain",
     "id": "envoy-jarldom-man4"
    }
@@ -75,6 +79,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Raider",
     "id": "envoy-jarldom-woman1"
    },
@@ -90,6 +95,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Chieftain",
     "id": "envoy-jarldom-woman2"
    },
@@ -105,6 +111,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Chieftain",
     "id": "envoy-jarldom-woman3"
    },
@@ -120,6 +127,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Raider",
     "id": "envoy-jarldom-woman4"
    }
@@ -139,6 +147,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Noble",
     "id": "envoy-kingdom-man1"
    },
@@ -154,6 +163,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Knight",
     "id": "envoy-kingdom-g2"
    },
@@ -169,6 +179,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Noble",
     "id": "envoy-kingdom-man3"
    },
@@ -184,6 +195,7 @@
     "bear": "{He} is the King's envoy and the guardian of his gate, strictly by the book: a proud, upright bearing, unmoved as stone.",
     "hold": "{his} whole face clearly visible, both eyes on the viewer",
     "build": "",
+    "mark": "",
     "two": "Knight",
     "id": "envoy-kingdom-man4"
    }
@@ -201,6 +213,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Knight",
     "id": "envoy-kingdom-w2"
    },
@@ -216,21 +229,23 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Noble",
     "id": "envoy-kingdom-woman2"
    },
    {
-    "body": "voluptuous",
+    "body": "curvy",
     "type": "Ojou-sama",
     "who": "A duke’s daughter who was born to give orders.",
     "look": "fair skin, bright golden-blonde hair in big, perfect spiral drill ringlets at both sides of her face and down her back, a large blue ribbon in it, emerald eyes, pink lips, a proud chin",
-    "clothes": "the grandest court gown you can design, white and gold with royal blue ribbons and rows of frills, long sleeves, a high lace collar at her throat, its bodice one solid piece that covers her fully, with no corset, so that the gown follows her soft, full middle without pulling it in, a broad royal blue sash lies loosely round it, and the skirt falls from there in soft, straight folds, white gloves",
+    "clothes": "the grandest court gown you can design, white and gold with royal blue ribbons and rows of frills, a wide bell skirt, long sleeves, its bodice one solid piece that covers her fully up to a high lace collar at her throat, white gloves",
     "act": "She holds the open letter up at the left between two fingers of one gloved hand, daintily, close before her face, the back of her other hand at her cheek, a proud little smile. We see the back of the parchment, with the King's red wax seal hanging from its lower edge. {His} eyelids are lowered: both {his} eyes look at the lines on the page, not at the viewer. {His} lips are softly parted.",
     "pic": null,
-    "new": 4,
+    "new": 5,
     "bear": "",
     "hold": "",
-    "build": "a full, soft, womanly build: a very full bust, a thick, soft waist nearly as wide as her ribs, full hips",
+    "build": "",
+    "mark": "",
     "two": "Noble",
     "id": "envoy-kingdom-woman3"
    },
@@ -246,6 +261,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Knight",
     "id": "envoy-kingdom-woman4"
    }
@@ -265,6 +281,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Court",
     "id": "envoy-empire-man1"
    },
@@ -280,6 +297,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Ninja",
     "id": "envoy-empire-man2"
    },
@@ -295,6 +313,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Court",
     "id": "envoy-empire-man3"
    },
@@ -310,6 +329,7 @@
     "bear": "{He} is a master ninja of the Empress and her envoy: he appears without a sound, polite in a lazy, teasing way.",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Ninja",
     "id": "envoy-empire-man4"
    }
@@ -327,6 +347,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Court",
     "id": "envoy-empire-woman1"
    },
@@ -342,6 +363,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Court",
     "id": "envoy-empire-woman2"
    },
@@ -357,6 +379,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Ninja",
     "id": "envoy-empire-woman3"
    },
@@ -372,6 +395,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Shrine_maiden",
     "id": "envoy-empire-woman4"
    }
@@ -391,6 +415,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Merchant",
     "id": "envoy-isles-man1"
    },
@@ -406,6 +431,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Merchant",
     "id": "envoy-isles-man2"
    },
@@ -421,6 +447,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Pirate",
     "id": "envoy-isles-man3"
    },
@@ -436,6 +463,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Pirate",
     "id": "envoy-isles-man4"
    }
@@ -453,6 +481,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Merchant",
     "id": "envoy-isles-woman1"
    },
@@ -468,6 +497,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Pirate",
     "id": "envoy-isles-woman2"
    },
@@ -483,6 +513,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Merchant",
     "id": "envoy-isles-woman3"
    },
@@ -498,6 +529,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Pirate",
     "id": "envoy-isles-woman4"
    }
@@ -517,6 +549,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Hunter",
     "id": "envoy-tribes-f8"
    },
@@ -532,6 +565,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Hunter",
     "id": "envoy-tribes-man2"
    },
@@ -543,10 +577,11 @@
     "clothes": "practical leather armour of a fantasy adventurer, sturdy and well made: a hardened dark brown leather breastplate over a thick, padded green-grey tunic, simple layered leather shoulder guards, laced leather forearm guards, a skirt of broad leather strips to the knee, one wide belt with a pouch and a hunting knife, thick wool trousers, plain, heavy leather boots with fur at the top; a big wooden club with an iron-bound head",
     "act": "He leans on his standing club and holds his other big hand out to the left, palm up, waiting for a yes or a no, grave, calm and steady.",
     "pic": null,
-    "new": 4,
+    "new": 5,
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "On his breastplate is the sign of his tribe, a howling wolf's head, primitive tribal art made by his own people: hacked into the thick leather with a knife in a few deep, uneven, jagged cuts, with old white clay left in the grooves, cracked and mostly worn away, crossed by scratches and claw marks. No clean outline anywhere.",
     "two": "Warrior",
     "id": "envoy-tribes-man3"
    },
@@ -562,6 +597,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Warrior",
     "id": "envoy-tribes-man4"
    }
@@ -579,6 +615,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Hunter",
     "id": "envoy-tribes-woman1"
    },
@@ -594,6 +631,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Warrior",
     "id": "envoy-tribes-woman2"
    },
@@ -609,6 +647,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Hunter",
     "id": "envoy-tribes-woman3"
    },
@@ -620,10 +659,11 @@
     "clothes": "cool fighter’s leather armour, light and practical: a close, sleeveless dark red-brown leather cuirass that covers her chest and stomach, buckled at one side, one spiked leather shoulder guard held by a single strap, her toned arms bare, one belt slung low on her hips, plain, tight leather trousers with a knee guard, sturdy, smooth leather boots to the knee with fur at the top; a pair of great iron claws strapped to her hands",
     "act": "She has said it, and waits in a loose fighter’s stance, one clawed hand half raised to the left, her mouth closed, her stare calm and hard.",
     "pic": null,
-    "new": 4,
+    "new": 5,
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "On the leather over her chest is the sign of her tribe, a howling wolf's head, the way her people would really make it: cut roughly with a knife from a scrap of shaggy white fur and sewn on with thick, uneven stitches of sinew, its edges ragged and tufted, a little crooked, matted and worn from many hunts.",
     "two": "Warrior",
     "id": "envoy-tribes-woman4"
    }
@@ -643,6 +683,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Suit",
     "id": "envoy-bazaar-man1b"
    },
@@ -658,6 +699,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Suit",
     "id": "envoy-bazaar-h2"
    },
@@ -673,6 +715,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Thief",
     "id": "envoy-bazaar-man3"
    },
@@ -688,6 +731,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Thief",
     "id": "envoy-bazaar-man4"
    }
@@ -705,6 +749,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Suit",
     "id": "envoy-bazaar-woman1"
    },
@@ -720,6 +765,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Thief",
     "id": "envoy-bazaar-woman2"
    },
@@ -735,6 +781,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Suit",
     "id": "envoy-bazaar-woman3"
    },
@@ -750,6 +797,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Thief",
     "id": "envoy-bazaar-woman4"
    }
@@ -769,6 +817,7 @@
     "bear": "{He} is the envoy of the woods, quiet and mysterious as a forest spirit, who speaks only in verse. {He} is in the middle of speaking a prophecy, almost under {his} breath, {his} lips a little parted, {his} wide open, gorgeous eyes shining and fixed on the viewer: the most beautiful eyes you can design, large and jewel-bright, with long lashes.",
     "hold": "{his} whole face clearly visible, both eyes on the viewer",
     "build": "",
+    "mark": "",
     "two": "Noble",
     "id": "envoy-woods-man1"
    },
@@ -784,6 +833,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Knight",
     "id": "envoy-woods-man2"
    },
@@ -799,6 +849,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Noble",
     "id": "envoy-woods-man3"
    },
@@ -814,6 +865,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Knight",
     "id": "envoy-woods-man4"
    }
@@ -831,6 +883,7 @@
     "bear": "{He} is the envoy of the woods, quiet and mysterious as a forest spirit, who speaks only in verse. {He} is in the middle of speaking a prophecy, almost under {his} breath, {his} lips a little parted, {his} wide open, gorgeous eyes shining and fixed on the viewer: the most beautiful eyes you can design, large and jewel-bright, with long lashes.",
     "hold": "{his} whole face clearly visible, both eyes on the viewer",
     "build": "",
+    "mark": "",
     "two": "Knight",
     "id": "envoy-woods-woman1"
    },
@@ -846,6 +899,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Noble",
     "id": "envoy-woods-woman2"
    },
@@ -861,6 +915,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Noble",
     "id": "envoy-woods-woman3"
    },
@@ -876,6 +931,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Knight",
     "id": "envoy-woods-woman4"
    }
@@ -895,6 +951,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Official",
     "id": "envoy-throne-man1"
    },
@@ -910,6 +967,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Dark_knight",
     "id": "envoy-throne-n1"
    },
@@ -925,6 +983,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Dark_knight",
     "id": "envoy-throne-man3"
    },
@@ -940,6 +999,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Official",
     "id": "envoy-throne-man4"
    }
@@ -957,6 +1017,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Official",
     "id": "envoy-throne-woman1"
    },
@@ -972,6 +1033,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Dark_knight",
     "id": "envoy-throne-woman2"
    },
@@ -987,6 +1049,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Dark_knight",
     "id": "envoy-throne-woman3"
    },
@@ -1002,6 +1065,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Official",
     "id": "envoy-throne-woman4"
    }
@@ -1021,6 +1085,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Raider",
     "id": "envoy-horde-p1m"
    },
@@ -1036,6 +1101,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Slaver",
     "id": "envoy-horde-man2"
    },
@@ -1051,6 +1117,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Slaver",
     "id": "envoy-horde-man3"
    },
@@ -1066,6 +1133,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Raider",
     "id": "envoy-horde-man4"
    }
@@ -1083,6 +1151,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Raider",
     "id": "envoy-horde-woman1"
    },
@@ -1098,6 +1167,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Slaver",
     "id": "envoy-horde-woman2"
    },
@@ -1113,6 +1183,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Slaver",
     "id": "envoy-horde-woman3"
    },
@@ -1128,6 +1199,7 @@
     "bear": "",
     "hold": "",
     "build": "",
+    "mark": "",
     "two": "Raider",
     "id": "envoy-horde-woman4"
    }
