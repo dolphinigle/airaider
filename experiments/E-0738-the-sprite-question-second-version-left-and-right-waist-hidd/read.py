@@ -4,7 +4,7 @@ FX/raw, turned into data by code (build), so a better rule never needs a new rea
   python3 -B read.py build [names]             FX/raw -> FX/data/<sheet>.json, FX/points.json (all), FX/failed.json
   python3 -B read.py overlay names             FX/overlay/<sheet>.jpg"""
 import glob, queue, random, threading; from fxlib import *; from cuts import load
-F.END.update(vessel='emit', flat='tip'); F.SWINGERS.add('flat')
+F.END.update(vessel='emit', flat='tip'); F.SWINGERS.update(('flat', 'vessel'))
 G = [NM[:5], NM[5:10], NM[10:]]; RAW, DATA, OVER = FX + '/raw', FX + '/data', FX + '/overlay'; [os.makedirs(d, exist_ok=True) for d in (RAW, DATA, OVER)]
 ART = {'work': 'a', 'work-b': 'b'}; EXTRA = ['crown', 'shoulderF', 'shoulderB', 'footR', 'footL']; CORE = {'crown': .06, 'head': .24, 'neck': .42, 'chest': .5, 'belt': .68}   # E-0634 endtoend.py: where they are on a standing chibi
 UP = {'idle', 'talk', 'walk', 'walk-b', 'windup'}; _T = {}; SLOTS = threading.Semaphore(int(os.environ.get('SLOTS', 6)))     # never more than 3 calls at once; two more threads make the next pictures ready
@@ -82,7 +82,7 @@ def frame(n, c, fr, at, flags, tmp):
             if p: P[k] = p
     fx = {'points': {k: [P[k][0] / W, P[k][1] / H] for k in F.BODY if k in P}, 'items': [], 'sources': []}; ih = []
     for it in [i for i in c.get('items') or [] if isinstance(i, dict)][:2]:
-        q = {'slot': 'off' if fx['items'] and fx['items'][0]['slot'] == 'main' else 'main', 'shape': it.get('shape')} if it.get('slot') not in ('main', 'off') or any(i['slot'] == it['slot'] for i in fx['items']) else {'slot': it['slot'], 'shape': it.get('shape')}; mine = {'hand': it.get('hand') if it.get('hand') in ('L', 'R', 'both', 'body', 'none') else None, 'rests': put(it.get('rests'), 'rests', .1)}; how.pop('rests', None)
+        q = {'slot': 'off' if fx['items'] and fx['items'][0]['slot'] == 'main' else 'main', 'shape': it.get('shape')} if it.get('slot') not in ('main', 'off') or any(i['slot'] == it['slot'] for i in fx['items']) else {'slot': it['slot'], 'shape': it.get('shape')}; mine = {'hand': it.get('hand') if it.get('hand') in ('L', 'R', 'both', 'body', 'none') else None, }
         for k in ('grip', 'base', 'tip', 'head', 'emit', 'face', 'rim', 'strike', 'swing'):
             v = it.get(k)
             if not num(v): continue
@@ -105,7 +105,7 @@ def frame(n, c, fr, at, flags, tmp):
         e = F.END[q['shape']]
         if m.get(e) == 'failed': m[e] = 'moved' if any(x.startswith(f'{n}: {q["shape"]} {e} pulled') for x in fl) else 'failed'
         if q.get('baseFrom') == 'code': m['base'] = 'code'
-        q['hand'] = m.pop('hand', None); w = m.pop('rests', None); w and q.update(rests=w); q['from'] = m
+        q['hand'] = m.pop('hand', None); q['from'] = m
     Q = f['points']
     top, h = bx[1], bx[3] - bx[1]
     # a head read under its own crown's place, a belt above the neck, on a standing figure: the wrong thing was read
@@ -135,10 +135,11 @@ def frame(n, c, fr, at, flags, tmp):
         if A and B: lo.append({'name': str(l.get('name'))[:40], 'root': A, 'end': B, 'from': 'moved' if 'moved' in w else 'read'})
     many = lambda v, name, reach=.06: [z for z in (put(p, name, reach) for p in (v if isinstance(v, list) else [])[:2]) if z]
     ct = c.get('contact') if isinstance(c.get('contact'), dict) else None; cp = put(ct.get('at'), 'contact', .1) if ct else None; w = how.pop('contact', None); f['contact'] = {'at': cp, 'flies': str(ct.get('flies') or 'nothing')[:40], 'from': w} if cp else None
-    E = [e for e in c.get('eyes') or [] if isinstance(e, list) and len(e) in (2, 3)]; f['eyes'] = many([e[:2] for e in E if len(e) == 2], 'eyes', .03); f['shut'] = many([e[:2] for e in E if len(e) == 3], 'eyes', .03); f['leaves'] = many(c.get('leaves'), 'leaves', .1); [how.pop(k, None) for k in ('eyes', 'leaves')]; f['behind'] = [z for z in c.get('behind') or [] if z in ('handL', 'handR', 'main', 'off')]; f['others'] = []; f['guess'] = guess
-    for o in [i for i in c.get('others') or [] if isinstance(i, dict) and num(i.get('box'), 4)][:4]:
+    E = [e for e in c.get('eyes') or [] if isinstance(e, list) and len(e) in (2, 3)]; f['eyes'] = many([e[:2] for e in E if len(e) == 2], 'eyes', .03); f['shut'] = many([e[:2] for e in E if len(e) == 3], 'eyes', .03); f['leaves'] = [{'at': p, 'what': str(z.get('what'))[:30]} for z in (c.get('leaves') or [])[:4] if isinstance(z, dict) and (p := put(z.get('at'), 'leaves', .1))]; f['attack'] = c.get('attack'); X = Q.get('chest') or Q.get('head') or Q['ground']; [flags.append(f'{n}: {z["what"]} leaves from behind the body') for z in f['leaves'] if z['at'][0] < X[0] - .05 * W]; [how.pop(k, None) for k in ('eyes', 'leaves')]; f['behind'] = [z for z in c.get('behind') or [] if z in ('handL', 'handR', 'main', 'off')]; f['others'] = []; f['guess'] = guess
+    f['air'] = []; st = c.get('stream') if isinstance(c.get('stream'), dict) else {}; f['stream'] = {'what': str(st.get('what'))[:30], 'path': [[(p[0] - x0) / s, (p[1] - y0) / s] for p in st['path']]} if isinstance(st.get('path'), list) and len(st['path']) == 3 and all(map(num, st['path'])) else None
+    for key, o in [(z, i) for z in ('others', 'air') for i in [i for i in c.get(z) or [] if isinstance(i, dict) and num(i.get('box'), 4)][:4]]:
         B = [(o['box'][i] - (x0, y0)[i % 2]) / s for i in range(4)]; B = [min(max(B[i], 0), (W, H)[i % 2]) for i in range(4)]
-        if B[2] - B[0] > 6 and B[3] - B[1] > 6: f['others'].append({'what': str(o.get('what'))[:30], 'box': B})
+        if B[2] - B[0] > 6 and B[3] - B[1] > 6: f[key].append({'what': str(o.get('what'))[:30], 'box': B})
     f.update(at=fr['at'], cell=fr['cell'], loose=lo, still=still, how={k: v for k, v in how.items() if k in Q or v == 'failed'}, hidden=[k for k in F.BODY + EXTRA if k not in Q and how.get(k) != 'failed'], anchor=[torso_x(a), float(bx[3])]); return f
 def arcs_of(fs, flags):
     """fx-read's derive() for the main thing and the off one apart: with two alike swords both trails started at the same one"""
@@ -146,6 +147,13 @@ def arcs_of(fs, flags):
     for sl in ('main', 'off'):
         for k, v in F.derive({n: {**f, 'points': {**f.get('guess', {}), **f['points']}, 'items': [i for i in f['items'] if i['ok'] and i['slot'] == sl]} for n, f in fs.items()}, flags).items(): A[k.split(':')[0] + ':' + sl] = v
     return A
+def planted(f):
+    """held things whose lower end stands on the ground (the designer, point 3776: that is just the ground point): the lowest of the end and of the silhouette straight on past the grip"""
+    h = f['box'][3] - f['box'][1]
+    for i in f['items']:
+        e = i.get(F.END[i['shape']]); g = i.get('grip')
+        if i['ok'] and e and i['shape'] in ('blade', 'point', 'haft', 'focus') and e[1] > f['box'][3] - .05 * h: i['rests'] = e
+        elif i['ok'] and e and g and i['shape'] in ('haft', 'point', 'focus') and e[1] < g[1] - .15 * h and abs(e[0] - g[0]) < .35 * (g[1] - e[1]): i['rests'] = [g[0] + (g[0] - e[0]) * (f['box'][3] - g[1]) / (g[1] - e[1]), float(f['box'][3])]
 def height(u, d, fr, f, cm, z):
     """v5's height read and its check (unit-redraw.md step 8); a read it throws away is kept when the crown read on the other picture says the same (tall hats), else that crown, else the outline"""
     a = np.asarray(fr['idle']['im'])[..., 3] > 40; ys = np.where(a.any(1))[0]; t, b = int(ys.min()), int(ys.max()); r = {'alpha_top_px': t, 'alpha_bottom_px': b, 'wide_top_px': CUT.wide_top(a, CUT.HEAD_WIDE * (b - t + 1)), 'height_cm': cm}
@@ -186,6 +194,7 @@ def build(u, tag='', fr=None):
         low = re.search(r'^(He|She)\W+(\w+ly\W+)?(sits|squats|crouches|kneels|perches|lounges|lies)\b', art['idle']); q = H['idle_to_standing']; H['idle_px_per_cm'] = H['px_per_cm']
         if q and (low or not .88 <= q <= 1.12): H.update(source='standing', px_per_cm=round(float(np.median(S)) / cm, 4)); flags.append('height: ' + ('the idle does not stand' if low else 'the idle is drawn at another size') + ', taken from talk and the walk')
     if notes: flags += notes
+    for f in fs.values(): planted(f)
     fs = {k: new(f) for k, f in fs.items()}; flags = [re.sub(r'\b(belt|handF|handB|shoulderF|shoulderB)\b', lambda m: NEW[m[0]], x) for x in flags]
     D = rnd({'v': 1, 'sheet': u, 'size': size, 'height': H, 'px_per_cm': H and H['px_per_cm'], 'frames': fs, 'arcs': arcs, 'sameHand': same, 'wrong': wrong, 'missing': miss, 'flags': flags, 'usd': round(cost, 4)})
     if D['height']: D['height']['px_per_cm'] = D['px_per_cm'] = H['px_per_cm']
@@ -213,11 +222,12 @@ def overlay(u, out=None, only=None, z=2.0):
             for l in f['loose']: d.line([xy(l['root']), xy(l['end'])], fill=(190, 120, 255), width=3); dot(l['end'], (190, 120, 255), l['name'], 4)
             for p in f['still']: dot(p, (160, 160, 160), '', 4)
             for e in f['shut']: dot(e, (90, 160, 255), 'shut', 4)
-            for i in f['items']: i.get('rests') and dot(i['rests'], (255, 255, 0), 'RESTS', 7)
+            for o in f['air']: d.rectangle([v * z for v in o['box']], outline=(90, 200, 255), width=2); d.text((o['box'][0] * z + 3, o['box'][1] * z + 2), 'AIR ' + o['what'], fill=(120, 210, 255), font=fo, stroke_width=2, stroke_fill=(0, 0, 0))
+            if f['stream']: d.line([xy(p) for p in f['stream']['path']], fill=(80, 160, 255), width=4); d.text(xy(f['stream']['path'][1]), 'POURS ' + f['stream']['what'], fill=(150, 200, 255), font=fo, stroke_width=2, stroke_fill=(0, 0, 0))
             for e in f['eyes']: dot(e, (255, 255, 255), '', 3)
             for o in f['others']: d.rectangle([v * z for v in o['box']], outline=(255, 60, 60), width=2); d.text((o['box'][0] * z + 3, o['box'][1] * z + 2), o['what'], fill=(255, 90, 90), font=fo, stroke_width=2, stroke_fill=(0, 0, 0))
             if f['contact']: dot(f['contact']['at'], (255, 120, 0), 'WORK: ' + f['contact']['flies'], 8)
-            for p in f['leaves']: dot(p, (0, 255, 160), 'LEAVES', 8)
+            for p in f['leaves']: dot(p['at'], (0, 255, 160), 'LEAVES: ' + p['what'], 8)
             for k, p in f['points'].items(): dot(p, COL.get(f['how'].get(k), COL['fallback']), k)
         T.append((n, b))
     W = 1900; rs, row, x = [], [], 0

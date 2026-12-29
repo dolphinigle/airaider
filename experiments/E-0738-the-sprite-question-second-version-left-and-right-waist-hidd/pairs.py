@@ -12,11 +12,11 @@ def match(A, B, pa, pb, H):
     if t.shape[:2] != (2 * r + 1,) * 2 or w.shape[0] < t.shape[0] or w.shape[1] < t.shape[1] or t.std() < 6: return None, 0
     t = t.astype(float); w = w.astype(float); t -= t.mean((0, 1)); n = t.shape[0] * t.shape[1]; num_ = sum(fftconvolve(w[..., c], t[::-1, ::-1, c], 'valid') for c in range(3)); one = np.ones(t.shape[:2]); var = sum(fftconvolve(w[..., c] ** 2, one, 'valid') - fftconvolve(w[..., c], one, 'valid') ** 2 / n for c in range(3))
     q = num_ / np.sqrt(np.maximum(var, 1e3) * (t ** 2).sum()); y, x = np.unravel_index(int(np.argmax(q)), q.shape); return [bx - s + int(x) - m, by - s + int(y) - m], float(q[y, x])
-def pair(u, fr=None, D=None):
+def pair(u, fr=None, D=None, tag=''):
     fr = fr or load(u)[0]; out = {}
     if D is None and os.path.exists(f'{DATA}/{u}.json'): D = json.load(open(f'{DATA}/{u}.json'))['frames']
     for k, (a, b, g) in PAIRS.items():
-        f = f'{RAW}/{u}-{g}-stay.json'; f = f if os.path.exists(f) else f'{RAW}/{u}-{g}.json'
+        f = f'{RAW}/{u}-{g}-stay.json'; f = f if os.path.exists(f) and not tag else f'{RAW}/{u}-{g}{tag}.json'
         if not os.path.exists(f): continue
         r = json.load(open(f)); st = (r['answer'] or {}).get('stay') or {}; M = {n: np.asarray(fr[n]['im'].getchannel('A')) > 40 for n in (a, b)}; an = {n: [torso_x(M[n]), float(np.where(M[n].any(1))[0].max())] for n in (a, b)}; base = [an[a][i] - an[b][i] for i in (0, 1)]; H = float(np.median([fr[n]['im'].height for n in ('idle', 'talk', 'walk') if n in fr]))
         p = {}

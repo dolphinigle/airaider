@@ -42,7 +42,12 @@ One cheap look by Haiku at every picture that needs it, once, so that the game k
 - In front of or behind the body: each hand and the held thing, so that a glow or a trail is drawn on the right side.
 - Whether the weapon changes hands between wind-up and attack (seen on about 10 of 40 sheets).
 - Others in the picture (a dog, a patient): their place, so that they get their own shadow and no effect starts on them.
-- The eyes, for a glow.
+- The eyes, open or shut, for a glow and for tears.
+- One optional contact point in any picture but walking and fighting, with the effect that fits (point 3776).
+- What pours: where it starts, its middle and where it lands. Bottles, jugs, lanterns and horns: where they pour, shine or sound (point 3776).
+- Things in the air: a word and a box for each (point 3776). Wings, chains and hanging things swing as hair does.
+- How the attack is done and what flies, one word each: *Claude's, waiting with [the effects by weapon](https://claude.ai/artifact/Yc45oLY33J6fromo2o8tMC)*. When the picture already shows the thing flying, the game's own one starts from there.
+- Not asked: a sword's tip or a staff's end on the floor; code knows the ground (point 3776).
 - Work kinds beside the 39: wood chips, stone chips, clods, splashes, flour, feathers.
 
 ## Asked in the same look, whatever the set

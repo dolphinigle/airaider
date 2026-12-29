@@ -29,6 +29,10 @@ Every sheet gets one look, so the question must be complete before the bulk read
 - **Twelve people through the question with the additions** (`ex.py`, 36 calls, all answered): a sword's end on the floor, a jug's mouth, shut eyes, stone chips where an axe butt hits, suds under a brush, all marked. Weak: the foot of the thing worked at was not the same spot in both pictures on 1 of 7 (the melon, then the block), and it slid by 2% of the height or less on 5 of 7 already. The three before are in `raw/v2` (first wording).
 - Shown to the designer as moving pictures: the first tab of [One pass over all art](https://claude.ai/artifact/Yc45oLY33J6fromo2o8tMC) (source `docs/design/effect-points-page/`).
 
+- **After point 3776** (`question.py` as it stands): the end on the floor is code (`planted()`), one optional contact point, a stream's three points, a box for each thing in the air. The answers before it: `raw/v3`.
+- **The trial: the 30 of `pilot.json` read twice** (`trial.py`, 180 calls, none failed, 7 to 10 s apart in pairs of 8; the wording just before "attack" and "what flies" were added). Between the two reads the body points differ by 1 to 4% of the height (median); by over a tenth on 1 to 6% of the pictures, the hands 9 to 10%. The held thing's end: median 2%, but over a tenth on 22%, and a second item comes in only one read on 32 of 75. The contact point is in only one of the two reads on 45% (33 pictures).
+- **Weapons** (`weapons.py`, 19 fighters, one for each way of attacking, answers `-w`): the way of attacking right on all 19, both weapons found on both who use two and on the one with two whips. A thrower's hand was marked behind her: the drawing shows it there, the stars already in front; the boxes of "air" gave all four to within a few pixels of code's loose pieces. Shown moving on the page's first tab.
+
 ## Next
 
-The designer picks from the additions; then the question is finished and the 30 of `pilot.json` are read once.
+The designer's word on the weapon effects; then the finished question goes over the 30 once more and to folder 1's session for the bulk read.
