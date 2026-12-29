@@ -1,0 +1,161 @@
+{
+ "ids": [
+  "e3215-4",
+  "e3216-3",
+  "e3217-4",
+  "e3218-4",
+  "e3219-3",
+  "e3220-3",
+  "e3221-3",
+  "e3222-3",
+  "e3223-3",
+  "e3224-4",
+  "e3225-3",
+  "e3226-4",
+  "e3227-3",
+  "e3228-4",
+  "e3229-4",
+  "e3230-4",
+  "e3231-4",
+  "e3232-4",
+  "e3233-3",
+  "e3234-4",
+  "e3235-4",
+  "e3236-4",
+  "e3237-4",
+  "e3238-3",
+  "e3239-4",
+  "e3240-3",
+  "e3241-4",
+  "e3242-4",
+  "e3243-3",
+  "e3244-4",
+  "e3245-4",
+  "e3246-3",
+  "e3247-3",
+  "e3248-3",
+  "e3249-4",
+  "e3250-3",
+  "e3251-4",
+  "e3252-4",
+  "e3253-3",
+  "e3254-4",
+  "e3255-3",
+  "e3256-3",
+  "e3257-3",
+  "e3258-3",
+  "e3259-4",
+  "e3260-3",
+  "e3261-3",
+  "e3262-4",
+  "e3263-3",
+  "e3264-4",
+  "e3265-3",
+  "e3266-4",
+  "e3267-3",
+  "e3268-4",
+  "e3269-4",
+  "e3270-4",
+  "e3271-3",
+  "e3272-4",
+  "e3273-3",
+  "e3274-4",
+  "e3275-4",
+  "e3276-3",
+  "e3277-3",
+  "e3278-3",
+  "e3279-3",
+  "e3280-4",
+  "e3281-3",
+  "e3282-4",
+  "e3283-3",
+  "e3284-3",
+  "e3285-4",
+  "e3286-3",
+  "e3287-4",
+  "e3288-3",
+  "e3289-3",
+  "e3290-3",
+  "e3291-3",
+  "e3292-4",
+  "e3293-3",
+  "e3294-3",
+  "e3295-3",
+  "e3296-3",
+  "e3297-3",
+  "e3298-4",
+  "e3299-3",
+  "e3300-4",
+  "e3301-3",
+  "e3302-3",
+  "e3303-4",
+  "e3304-4",
+  "e3305-4",
+  "e3306-4",
+  "e3307-4",
+  "e3308-3",
+  "e3309-3",
+  "e3310-4",
+  "e3311-3",
+  "e3312-3",
+  "e3313-3",
+  "e3314-3"
+ ],
+ "faults": [
+  {
+   "id": "e3229-4",
+   "fault": "The two mercs who have just parted and must act out the love scene are missing from people; only the entertainer is there",
+   "set": {
+    "people": [
+     [
+      "Marisol, the entertainer",
+      "southerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "a merc in tears on the stage",
+      "westerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "her former lover, a merc turning away from her",
+      "northerner",
+      "man",
+      "hunk",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e3239-4",
+   "fault": "The place holds an old name, the embassy's study; the story is set in our Envoy's Office",
+   "set": {
+    "place": "the Envoy's Office with a tall writing desk"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e3247-3",
+   "fault": "The place is a fighting pit, but the story happens in the Thrall Exercise Yard",
+   "set": {
+    "place": "an open, sandy exercise yard for thralls, with a wooden fence"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e3291-3",
+   "fault": "The stars show through the glass in the story, so the Garden is under a glass roof, but the plan shows an open garden under open sky",
+   "set": {
+    "place": "a flowering garden under a great glass roof, with lawns and fruit trees",
+    "view": "wide, upper half the glass roof with the sky beyond"
+   },
+   "serious": 3
+  }
+ ]
+}

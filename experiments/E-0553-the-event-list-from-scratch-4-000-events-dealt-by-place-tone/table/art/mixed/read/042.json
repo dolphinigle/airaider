@@ -1,0 +1,232 @@
+{
+ "ids": [
+  "e4219-4",
+  "e4220-4",
+  "e4221-3",
+  "e4222-3",
+  "e4223-3",
+  "e4224-3",
+  "e4225-4",
+  "e4226-4",
+  "e4227-3",
+  "e4228-4",
+  "e4229-4",
+  "e4230-4",
+  "e4231-3",
+  "e4232-3",
+  "e4233-3",
+  "e4234-4",
+  "e4235-3",
+  "e4236-4",
+  "e4237-3",
+  "e4238-3",
+  "e4239-4",
+  "e4240-4",
+  "e4241-3",
+  "e4242-4",
+  "e4243-3",
+  "e4244-3",
+  "e4245-3",
+  "e4246-3",
+  "e4247-3",
+  "e4248-4",
+  "e4249-4",
+  "e4250-3",
+  "e4251-3",
+  "e4252-4",
+  "e4254-4",
+  "e4255-3",
+  "e4256-4",
+  "e4257-4",
+  "e4258-3",
+  "e4259-3",
+  "e4260-4",
+  "e4261-4",
+  "e4262-3",
+  "e4263-4",
+  "e4264-4",
+  "e4265-3",
+  "e4266-3",
+  "e4267-4",
+  "e4268-3",
+  "e4269-3",
+  "e4270-3",
+  "e4271-4",
+  "e4272-3",
+  "e4273-4",
+  "e4274-4",
+  "e4275-3",
+  "e4276-3",
+  "e4277-4",
+  "e4278-3",
+  "e4279-4",
+  "e4280-3",
+  "e4281-3",
+  "e4282-4",
+  "e4283-3",
+  "e4284-4",
+  "e4285-4",
+  "e4286-3",
+  "e4287-3",
+  "e4288-4",
+  "e4289-3",
+  "e4290-4",
+  "e4291-4",
+  "e4292-4",
+  "e4293-4",
+  "e4294-4",
+  "e4295-4",
+  "e4296-4",
+  "e4297-4",
+  "e4298-4",
+  "e4299-3",
+  "e4300-4",
+  "e4301-3",
+  "e4302-3",
+  "e4303-3",
+  "e4304-3",
+  "e4305-3",
+  "e4306-3",
+  "e4307-3",
+  "e4308-3",
+  "e4309-4",
+  "e4310-3",
+  "e4311-4",
+  "e4312-3",
+  "e4313-3",
+  "e4314-4",
+  "e4315-3",
+  "e4316-3",
+  "e4317-3",
+  "e4318-4",
+  "e4319-3"
+ ],
+ "faults": [
+  {
+   "id": "e4220-4",
+   "fault": "The plan shows a broker and a buyer in a showroom; the story has the teacher (a man) falling through the top of a Detention Cage in the Obedience Classroom, with the captive woman jumping aside. Neither of them is in the picture.",
+   "set": {
+    "place": "a classroom with a blackboard and an iron cage, its top caved in",
+    "view": "medium, the broken cage in the middle",
+    "mood": "startled, comic",
+    "people": [
+     [
+      "the teacher, fallen through the cage top",
+      "westerner",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "the captive woman jumping aside in the cage",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "sleek purple hair, dark dragon horns and a thick purple dragon tail with smooth, haughty dark scales"
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e4228-4",
+   "fault": "The niches are empty, but in the story the swapped copies are still standing there and she is turning them over.",
+   "set": {
+    "place": "an exhibit room with old vases on stands"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4235-3",
+   "fault": "The outlaw, who runs out of the barn straight into Krug, is missing.",
+   "set": {
+    "people": [
+     [
+      "Krug, the former assassin, waiting at the barn door",
+      "orc",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "Liriel, the former entertainer, howling on the roof",
+      "elf",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the outlaw running out in fright",
+      "westerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e4237-3",
+   "fault": "The tomb has a colossal gate, but the story turns on an opening far too small for any thief.",
+   "set": {
+    "place": "a desert cliff tomb with one tiny opening at its foot",
+    "view": "wide, he beside the tiny opening"
+   },
+   "serious": 4
+  },
+  {
+   "id": "e4247-3",
+   "fault": "The ghost king, whom Urzok fights, is missing, though the view has swords crossed.",
+   "set": {
+    "people": [
+     [
+      "Urzok, the challenger, with the king's sword",
+      "orc",
+      "man",
+      "bara",
+      ""
+     ],
+     [
+      "the ghost king, pale and see-through, crowned",
+      "northerner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e4296-4",
+   "fault": "The baker and his wife are missing, though the story turns on Odo asking him in front of her.",
+   "set": {
+    "people": [
+     [
+      "Odo, the dim thrall, asking the baker",
+      "westerner",
+      "man",
+      "bara",
+      ""
+     ],
+     [
+      "Roswyn, the lustful merc, hiding in shame",
+      "wolfkin",
+      "woman",
+      "voluptuous",
+      "wolf, wild dark red hair"
+     ],
+     [
+      "the handsome baker, his angry wife beside him",
+      "southerner",
+      "man",
+      "hunk",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  }
+ ]
+}

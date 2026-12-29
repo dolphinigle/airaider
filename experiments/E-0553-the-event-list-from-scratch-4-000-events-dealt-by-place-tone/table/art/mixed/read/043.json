@@ -1,0 +1,161 @@
+{
+ "ids": [
+  "e4320-4",
+  "e4321-4",
+  "e4322-3",
+  "e4323-4",
+  "e4324-3",
+  "e4325-3",
+  "e4326-3",
+  "e4327-4",
+  "e4328-4",
+  "e4329-4",
+  "e4330-4",
+  "e4331-3",
+  "e4332-3",
+  "e4333-3",
+  "e4334-4",
+  "e4335-4",
+  "e4336-4",
+  "e4337-4",
+  "e4338-4",
+  "e4339-4",
+  "e4340-3",
+  "e4341-4",
+  "e4342-3",
+  "e4343-3",
+  "e4344-3",
+  "e4345-4",
+  "e4346-3",
+  "e4347-3",
+  "e4348-4",
+  "e4349-3",
+  "e4350-3",
+  "e4351-4",
+  "e4352-4",
+  "e4353-3",
+  "e4354-4",
+  "e4355-3",
+  "e4356-4",
+  "e4357-4",
+  "e4358-3",
+  "e4359-3",
+  "e4360-3",
+  "e4361-4",
+  "e4362-3",
+  "e4363-3",
+  "e4364-3",
+  "e4365-4",
+  "e4366-3",
+  "e4367-3",
+  "e4368-4",
+  "e4369-4",
+  "e4370-3",
+  "e4371-3",
+  "e4372-3",
+  "e4373-3",
+  "e4374-3",
+  "e4375-4",
+  "e4376-4",
+  "e4377-4",
+  "e4378-4",
+  "e4379-4",
+  "e4380-4",
+  "e4381-4",
+  "e4382-3",
+  "e4383-4",
+  "e4384-4",
+  "e4385-3",
+  "e4386-3",
+  "e4387-3",
+  "e4388-4",
+  "e4389-3",
+  "e4390-3",
+  "e4391-4",
+  "e4392-4",
+  "e4393-3",
+  "e4394-3",
+  "e4395-4",
+  "e4396-4",
+  "e4397-3",
+  "e4398-4",
+  "e4399-4",
+  "e4400-3",
+  "e4401-3",
+  "e4402-4",
+  "e4403-4",
+  "e4404-3",
+  "e4405-3",
+  "e4406-3",
+  "e4407-3",
+  "e4408-4",
+  "e4409-3",
+  "e4410-3",
+  "e4411-3",
+  "e4412-4",
+  "e4413-3",
+  "e4414-4",
+  "e4415-4",
+  "e4416-4",
+  "e4417-4",
+  "e4418-3",
+  "e4419-3"
+ ],
+ "faults": [
+  {
+   "id": "e4337-4",
+   "fault": "The story is set at our Archery Range, but the place is a round arena with stone seats.",
+   "set": {
+    "place": "the fort's open archery range, straw targets at the far end"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4346-3",
+   "fault": "The rope is pulled across the Thrall Exercise Yard, but the place is a round training pit with stands.",
+   "set": {
+    "place": "the fort's open thrall exercise yard, bare trodden ground"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e4348-4",
+   "fault": "The story is set in the open Whipping Yard, where the platform dried in the sun, but the plan shows an indoor pillory hall with window light.",
+   "set": {
+    "place": "the fort's open whipping yard, its plank platform warped into waves",
+    "hour": "early morning, pale sunshine"
+   },
+   "serious": 4
+  },
+  {
+   "id": "e4369-4",
+   "fault": "Death, who plays and loses the game, is missing from the people.",
+   "set": {
+    "people": [
+     [
+      "the old traveller, winning the game",
+      "easterner",
+      "man",
+      "mature",
+      ""
+     ],
+     [
+      "Death, the angry loser in a black hooded robe",
+      "northerner",
+      "man",
+      "lean",
+      ""
+     ],
+     [
+      "a merc looking on",
+      "westerner",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 5
+  }
+ ]
+}

@@ -1194,7 +1194,7 @@ The designer, verbatim: "add note for v6: allow demolishing foundation as long a
 
 ## FT-141 — v6: two background woodcuts for each building's sheet
 
-**Status:** ready to start with the table, by another session, not the concept-art one · **Reported:** 2026-12-26 (D-1103 points 2750, 2892, 2895, 2899)
+**Status:** done 2026-12-29 (points 3684, 3688): 106 drawings in the assets repo, `v6/building-woodcuts` · **Reported:** 2026-12-26 (D-1103 points 2750, 2892, 2895, 2899)
 
 The designer: "pls add todo to draw the woodchips too"; "for the background ones, we want the style to mimic the one we use for merc cards"; "for building background go with two."
 
@@ -1484,3 +1484,13 @@ The designer, verbatim: "also add todo: for every apri of archetype we want a na
 - **How many:** 165 archetypes ([archetypes.md](design/archetypes.md)), 13 of them for one gender, make at most 13,490 pairs; pairs that can never be dealt together drop out.
 - **Where it shows:** at the bottom right of the unit's page, in quiet grey, no label (E-0732).
 - *Claude's:* a name reads as a kind of person, never as a title or an epithet. A few dozen to the designer first.
+
+## FT-174 — v6: what a faction's envoy says at the quest's start
+
+**Status:** to do, v6 content (v6-todo.md B24) · **Reported:** 2026-12-29 (D-1103 point 3696)
+
+The designer, verbatim: "add todo after this: the envoy dialogue at quest start should be different than quest text. its the envoy DIRECTLY speaking, so shorter".
+
+- **What:** on the quest screen before the first stop the envoy speaks in the bubble ([concept-art.md](design/concept-art.md), "The envoy speaks"). Until these lines are written the bubble shows the quest's own text (E-0683), which is written for the quest board. The envoy stands before the squad and talks to them, so it is a new line, and shorter.
+- **How many:** to settle: at the most one for each of the 6300 faction texts in E-0683, so that what he says fits the quest just taken.
+- *Claude's:* it keeps to the quest's story, in the faction's voice, and fits the two "work" pictures (he points, reads, hands over, names a price). A few to the designer first, then the bulk ([prompts.md](design/prompts.md)).

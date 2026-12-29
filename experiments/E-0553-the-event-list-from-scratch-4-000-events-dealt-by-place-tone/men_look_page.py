@@ -1,8 +1,8 @@
-"""The page of the men-only pictures: python3 men_look_page.py IDS.. -> raw/men/page/index.html and small JPEGs"""
+"""The page of the men-only pictures: python3 men_look_page.py IDS.. (SET=mixed: the other mixed ones) -> raw/men/page/index.html and small JPEGs"""
 import html, json, os, sys
 from PIL import Image
 import art_lean as A, buildings, final_pic as FP
-O = 'raw/men/page/'; os.makedirs(O, exist_ok=True); T = {e['id']: e for f in ('men/men', 'men/new-men') if os.path.exists(A.D + f + '-in.json') for e in json.load(open(A.D + f + '-in.json'))}; R = {r['id']: r for f in ('men/men', 'men/new-men') if os.path.exists(A.D + f + '.jsonl') for r in A.load(A.D + f + '.jsonl')}; H = []
+SET = os.environ.get('SET', 'men'); NAMES = ('men/men', 'men/new-men') if SET == 'men' else ('mixed/mixed',); O = f'raw/{SET}/page/'; os.makedirs(O, exist_ok=True); T = {e['id']: e for f in NAMES if os.path.exists(A.D + f + '-in.json') for e in json.load(open(A.D + f + '-in.json'))}; R = {r['id']: r for f in NAMES if os.path.exists(A.D + f + '.jsonl') for r in A.load(A.D + f + '.jsonl')}; H = []
 for i in sys.argv[1:]:
     m = Image.open(FP.final(i)).convert('RGB'); m.thumbnail((1200, 1200)); m.save(O + i + '.jpg', quality=86); N = (R[i].get('names') or {}); s = buildings.show(T[i]['title'] + '\n' + T[i]['text'])
     for k in 'AB': s = s.replace('{%s}' % k, N.get(k, k))

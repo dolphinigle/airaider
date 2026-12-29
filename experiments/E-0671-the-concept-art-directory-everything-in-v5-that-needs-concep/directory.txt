@@ -73,7 +73,7 @@ D | The end of a lesson | A row in the week's report: every lesson, finished or 
 D | War Room | The mix of quests, Hunt for, Do not drop | screens/building-14-war-room.jpg | | Building.tsx:196, 216
 D | Embassy | Wagons of gifts, nine factions' favour, one's steps; one screen with the factions | screens/building-13-embassy.jpg, screens/building-13-embassy-faction.jpg, screens/building-13-embassy-upgrades.jpg | On paper, one screen with the factions (pt 2715) | Embassy.tsx:123
 D | Warehouse | What spoils, the relic combinator | screens/building-5-warehouse.jpg | | Building.tsx:428
-X | Woodcuts behind the buildings' sheets | Each building's own engraved drawing; three of 53 drawn |  | FT-141: 100 to draw |
+D | Woodcuts behind the buildings' sheets | Two drawings a building, faint behind the facts |  | All 53 done (pt 3688, E-0692), in the assets repo v6/building-woodcuts |
 D | Warehouse: lootboxes | The boxes waiting | screens/building-5-warehouse-lootboxes.jpg, lootbox/warehouse-list.jpg | Replaced by Fortune (point 2956) |
 D | Arsenal | The 22 battle items, unlocked or locked, who can carry each, what it takes and does | screens/building-19-arsenal.jpg | Read only; unlocking is on the Upgrades tab. Accepted (pt 2993, E-0697) | Building.tsx:450
 N | Inn and Captive Market | Whom the notices look for: a skill, a race, a gender |  | One picture for both (pt 2567). No more concept art needed (pt 3308) | Building.tsx:240, 266

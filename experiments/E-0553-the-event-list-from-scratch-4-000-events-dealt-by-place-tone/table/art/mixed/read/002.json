@@ -1,0 +1,283 @@
+{
+ "ids": [
+  "e0203-4",
+  "e0204-4",
+  "e0205-4",
+  "e0206-3",
+  "e0207-3",
+  "e0208-3",
+  "e0209-3",
+  "e0210-3",
+  "e0211-4",
+  "e0212-4",
+  "e0213-3",
+  "e0214-3",
+  "e0215-3",
+  "e0216-4",
+  "e0217-4",
+  "e0218-3",
+  "e0219-3",
+  "e0220-4",
+  "e0221-4",
+  "e0222-4",
+  "e0223-4",
+  "e0224-3",
+  "e0225-3",
+  "e0226-4",
+  "e0227-4",
+  "e0228-4",
+  "e0229-3",
+  "e0230-3",
+  "e0231-3",
+  "e0232-3",
+  "e0233-3",
+  "e0234-3",
+  "e0235-4",
+  "e0236-3",
+  "e0237-3",
+  "e0238-4",
+  "e0239-3",
+  "e0240-4",
+  "e0241-4",
+  "e0242-3",
+  "e0243-3",
+  "e0244-3",
+  "e0245-4",
+  "e0246-4",
+  "e0247-3",
+  "e0248-3",
+  "e0249-4",
+  "e0250-3",
+  "e0251-3",
+  "e0252-3",
+  "e0253-4",
+  "e0254-3",
+  "e0255-3",
+  "e0256-4",
+  "e0257-3",
+  "e0258-3",
+  "e0259-4",
+  "e0260-3",
+  "e0261-3",
+  "e0262-3",
+  "e0263-4",
+  "e0264-4",
+  "e0265-3",
+  "e0266-3",
+  "e0267-4",
+  "e0268-4",
+  "e0269-3",
+  "e0270-3",
+  "e0271-4",
+  "e0272-3",
+  "e0273-4",
+  "e0274-3",
+  "e0275-4",
+  "e0276-4",
+  "e0277-3",
+  "e0278-3",
+  "e0279-3",
+  "e0280-4",
+  "e0281-4",
+  "e0282-3",
+  "e0283-3",
+  "e0284-3",
+  "e0285-3",
+  "e0286-4",
+  "e0287-4",
+  "e0288-3",
+  "e0289-3",
+  "e0290-4",
+  "e0291-3",
+  "e0292-4",
+  "e0293-4",
+  "e0294-3",
+  "e0295-4",
+  "e0296-4",
+  "e0297-3",
+  "e0298-3",
+  "e0299-4",
+  "e0300-4",
+  "e0301-3",
+  "e0302-3"
+ ],
+ "faults": [
+  {
+   "id": "e0208-3",
+   "fault": "The runaway prisoner, whom Obrax pulls out from under the bridge, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Obrax, the former jailer, pulling the runaway out",
+      "dragonkin",
+      "man",
+      "bara",
+      "crocodile, dull bronze scales, a smoky grey belly, a heavy tail with blunt ridges"
+     ],
+     [
+      "Suki, the former thief",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the runaway prisoner",
+      "westerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e0211-4",
+   "fault": "The grateful tribeswoman stands by the abandoned cart in the forest, but the patrol found it there without the tribe and thanks came only when it was brought back.",
+   "set": {
+    "place": "a wolfkin village at the forest's edge, with a returned cart full of hides",
+    "view": "wide, the cart in the middle"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e0214-3",
+   "fault": "The place is an old pillory hall, but the story happens in the Whipping Yard.",
+   "set": {
+    "place": "a walled whipping yard with an old, worm-eaten pillory"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0220-4",
+   "fault": "The place is an inn with a taproom, but the story is about our new Hostel.",
+   "set": {
+    "place": "the upstairs gallery and common room of our new hostel"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0226-4",
+   "fault": "The squad leader is a man, but the cast puts a woman in the lead.",
+   "set": {
+    "people": [
+     [
+      "the squad leader",
+      "orc",
+      "woman",
+      "mature",
+      ""
+     ],
+     [
+      "a squad mate holding a jar",
+      "elf",
+      "man",
+      "hunk",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0253-4",
+   "fault": "The ruler, who is given the puppy and loves it, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Meilin, the former courtier",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the delighted ruler with the puppy",
+      "westerner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0266-3",
+   "fault": "A colosseum is open to the sky, but the story turns on the leaking roof of our Arena.",
+   "set": {
+    "place": "a roofed fort arena, its sand ring a brown pond under a leaking roof"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e0268-4",
+   "fault": "The village smith with the broken arm, whom the story and its title turn on, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Amina, the former smith",
+      "southerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "Nero, the strong thrall, swinging the hammer",
+      "catfolk",
+      "man",
+      "bara",
+      "black panther"
+     ],
+     [
+      "the village smith with his arm in a sling",
+      "northerner",
+      "man",
+      "musclegut",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e0269-3",
+   "fault": "The man-eating beast the mercs fight is nowhere in the plan.",
+   "set": {
+    "view": "wide, from deep in the cave, the huge beast rearing up in front of the mercs"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0290-4",
+   "fault": "The ragman, whose bundle Mei buys, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Mei, the former merchant",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "Kasimir, the sharp-eyed merc",
+      "catfolk",
+      "man",
+      "lean",
+      "black panther"
+     ],
+     [
+      "the ragman with his dirty bundle",
+      "westerner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  }
+ ]
+}

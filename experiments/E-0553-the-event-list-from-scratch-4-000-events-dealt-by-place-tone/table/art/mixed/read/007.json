@@ -1,0 +1,161 @@
+{
+ "ids": [
+  "e0705-4",
+  "e0706-3",
+  "e0707-3",
+  "e0708-4",
+  "e0709-4",
+  "e0710-3",
+  "e0711-3",
+  "e0712-4",
+  "e0713-4",
+  "e0714-3",
+  "e0715-3",
+  "e0716-4",
+  "e0717-4",
+  "e0718-3",
+  "e0719-3",
+  "e0720-3",
+  "e0721-3",
+  "e0722-3",
+  "e0723-3",
+  "e0724-3",
+  "e0725-4",
+  "e0726-3",
+  "e0727-4",
+  "e0728-3",
+  "e0729-4",
+  "e0730-4",
+  "e0731-3",
+  "e0732-4",
+  "e0733-3",
+  "e0734-4",
+  "e0735-4",
+  "e0736-3",
+  "e0737-3",
+  "e0738-3",
+  "e0739-3",
+  "e0740-3",
+  "e0741-4",
+  "e0742-4",
+  "e0743-4",
+  "e0744-3",
+  "e0745-3",
+  "e0746-4",
+  "e0747-4",
+  "e0748-4",
+  "e0749-3",
+  "e0750-3",
+  "e0751-4",
+  "e0752-3",
+  "e0753-4",
+  "e0754-4",
+  "e0755-4",
+  "e0756-3",
+  "e0757-3",
+  "e0758-3",
+  "e0759-4",
+  "e0760-4",
+  "e0761-3",
+  "e0762-3",
+  "e0763-4",
+  "e0764-3",
+  "e0765-3",
+  "e0766-3",
+  "e0767-4",
+  "e0768-4",
+  "e0769-3",
+  "e0770-3",
+  "e0771-4",
+  "e0772-3",
+  "e0773-4",
+  "e0774-4",
+  "e0775-3",
+  "e0776-4",
+  "e0777-4",
+  "e0778-3",
+  "e0779-3",
+  "e0781-3",
+  "e0782-4",
+  "e0783-4",
+  "e0784-3",
+  "e0785-3",
+  "e0786-4",
+  "e0787-3",
+  "e0788-4",
+  "e0789-3",
+  "e0790-3",
+  "e0791-3",
+  "e0792-3",
+  "e0793-4",
+  "e0794-3",
+  "e0795-3",
+  "e0796-4",
+  "e0797-4",
+  "e0798-3",
+  "e0799-4",
+  "e0800-4",
+  "e0801-3",
+  "e0802-4",
+  "e0803-4",
+  "e0804-3",
+  "e0805-3"
+ ],
+ "faults": [
+  {
+   "id": "e0728-3",
+   "fault": "The story puts Osric on the roof of the fort, but the plan puts him on a laundry roof.",
+   "set": {
+    "place": "the high roof of a fort in endless floodwater, linen floating away"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0778-3",
+   "fault": "The story calls the trade captain \"he\", but the plan makes the captain a woman.",
+   "set": {
+    "people": [
+     [
+      "the merc with the bowl",
+      "dragonkin",
+      "man",
+      "musclegut",
+      "blue dragon, tail with fins"
+     ],
+     [
+      "the trade captain",
+      "southerner",
+      "man",
+      "bara",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e0782-4",
+   "fault": "The story is about animals painted at the bottom of bowls, but the plan shows plates.",
+   "set": {
+    "view": "from above, over the painted bowls",
+    "people": [
+     [
+      "a merc finishing a bowl",
+      "elf",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "a merc showing the animal in her bowl",
+      "westerner",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

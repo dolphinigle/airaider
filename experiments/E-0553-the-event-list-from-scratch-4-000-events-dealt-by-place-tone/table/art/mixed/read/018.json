@@ -1,0 +1,177 @@
+{
+ "ids": [
+  "e1809-4",
+  "e1810-3",
+  "e1811-4",
+  "e1812-3",
+  "e1813-3",
+  "e1814-4",
+  "e1815-3",
+  "e1816-4",
+  "e1817-4",
+  "e1818-4",
+  "e1819-3",
+  "e1820-4",
+  "e1821-3",
+  "e1822-4",
+  "e1823-4",
+  "e1824-3",
+  "e1825-3",
+  "e1827-4",
+  "e1828-3",
+  "e1829-4",
+  "e1830-4",
+  "e1831-3",
+  "e1832-3",
+  "e1833-4",
+  "e1834-4",
+  "e1835-4",
+  "e1836-3",
+  "e1837-4",
+  "e1838-3",
+  "e1839-3",
+  "e1840-3",
+  "e1841-4",
+  "e1842-3",
+  "e1843-3",
+  "e1844-3",
+  "e1845-4",
+  "e1846-3",
+  "e1847-3",
+  "e1848-4",
+  "e1849-4",
+  "e1850-3",
+  "e1851-3",
+  "e1852-4",
+  "e1853-3",
+  "e1854-4",
+  "e1855-3",
+  "e1856-4",
+  "e1857-3",
+  "e1858-3",
+  "e1859-3",
+  "e1860-3",
+  "e1861-3",
+  "e1862-4",
+  "e1863-4",
+  "e1864-4",
+  "e1865-4",
+  "e1866-3",
+  "e1867-3",
+  "e1868-3",
+  "e1869-3",
+  "e1870-4",
+  "e1871-3",
+  "e1872-4",
+  "e1873-4",
+  "e1874-4",
+  "e1875-4",
+  "e1876-4",
+  "e1877-4",
+  "e1878-3",
+  "e1879-4",
+  "e1880-3",
+  "e1881-4",
+  "e1882-3",
+  "e1883-4",
+  "e1884-4",
+  "e1885-3",
+  "e1886-4",
+  "e1887-4",
+  "e1888-3",
+  "e1889-4",
+  "e1890-3",
+  "e1891-4",
+  "e1892-3",
+  "e1893-3",
+  "e1894-4",
+  "e1895-4",
+  "e1896-4",
+  "e1897-3",
+  "e1898-3",
+  "e1899-4",
+  "e1900-4",
+  "e1901-3",
+  "e1902-3",
+  "e1903-4",
+  "e1904-3",
+  "e1905-4",
+  "e1906-4",
+  "e1907-3",
+  "e1908-4",
+  "e1909-3"
+ ],
+ "faults": [
+  {
+   "id": "e1824-3",
+   "fault": "The story turns on a captive who kneels at a single word, but the plan shows a 'boastful buyer in cuffs' instead, and the slaver who lost the bet is missing. He knelt after a long day, by evening, not in the afternoon.",
+   "set": {
+    "people": [
+     [
+      "Isvarn, the handler",
+      "dragonkin",
+      "man",
+      "bara",
+      "white dragon, tail with plates along the top"
+     ],
+     [
+      "the kneeling captive in cuffs",
+      "northerner",
+      "man",
+      "musclegut",
+      ""
+     ],
+     [
+      "the slaver who lost the bet",
+      "southerner",
+      "man",
+      "chubby",
+      ""
+     ]
+    ],
+    "hour": "rainy evening, lamplight"
+   },
+   "serious": 4
+  },
+  {
+   "id": "e1855-3",
+   "fault": "Each merc went to the client alone, but the plan has both bargaining in front of him together, one undercutting the other face to face.",
+   "set": {
+    "view": "from the client's chair, one merc before him, the other outside the window",
+    "people": [
+     [
+      "a merc bargaining alone with the client",
+      "catfolk",
+      "man",
+      "bear",
+      "black panther"
+     ],
+     [
+      "a merc waiting outside for her own turn",
+      "elf",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1870-4",
+   "fault": "The view is from far off with the fort small, so the people on the wall looking at the fog, who are the front figures, could not be seen. It cannot be one clear picture.",
+   "set": {
+    "view": "from the wall walk, people in front, fog-filled valleys beyond"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e1875-4",
+   "fault": "He pushes with his back against the wagon, so a view from behind his back is blocked by the wagon or shows him pushing the wrong way round.",
+   "set": {
+    "view": "from the side, his back braced against the wagon, shirt bursting"
+   },
+   "serious": 2
+  }
+ ]
+}

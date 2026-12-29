@@ -1,0 +1,217 @@
+{
+ "ids": [
+  "e4823-4",
+  "e4824-4",
+  "e4825-4",
+  "e4826-4",
+  "e4827-3",
+  "e4828-4",
+  "e4829-3",
+  "e4830-3",
+  "e4831-4",
+  "e4832-4",
+  "e4833-3",
+  "e4834-3",
+  "e4835-3",
+  "e4836-3",
+  "e4837-4",
+  "e4838-4",
+  "e4839-3",
+  "e4840-3",
+  "e4841-4",
+  "e4842-3",
+  "e4843-3",
+  "e4844-3",
+  "e4845-4",
+  "e4846-4",
+  "e4847-4",
+  "e4848-4",
+  "e4849-3",
+  "e4850-4",
+  "e4851-3",
+  "e4852-4",
+  "e4853-4",
+  "e4854-3",
+  "e4855-3",
+  "e4856-4",
+  "e4857-4",
+  "e4858-3",
+  "e4859-3",
+  "e4860-4",
+  "e4861-4",
+  "e4862-4",
+  "e4863-4",
+  "e4864-3",
+  "e4865-3",
+  "e4866-3",
+  "e4867-4",
+  "e4868-4",
+  "e4869-3",
+  "e4870-4",
+  "e4871-3",
+  "e4872-3",
+  "e4873-3",
+  "e4874-3",
+  "e4875-3",
+  "e4876-4",
+  "e4877-3",
+  "e4878-3",
+  "e4879-4",
+  "e4880-4",
+  "e4881-3",
+  "e4882-3",
+  "e4883-4",
+  "e4884-3",
+  "e4885-3",
+  "e4886-4",
+  "e4887-4",
+  "e4888-3",
+  "e4889-4",
+  "e4890-3",
+  "e4891-4",
+  "e4892-4",
+  "e4893-3",
+  "e4894-4",
+  "e4895-3",
+  "e4896-3",
+  "e4897-3",
+  "e4898-3",
+  "e4899-4",
+  "e4900-4",
+  "e4901-3",
+  "e4902-4",
+  "e4903-4",
+  "e4904-3",
+  "e4905-4",
+  "e4906-3",
+  "e4907-3",
+  "e4908-3",
+  "e4909-4",
+  "e4910-3",
+  "e4911-3",
+  "e4912-4",
+  "e4913-3",
+  "e4914-3",
+  "e4915-4",
+  "e4916-4",
+  "e4917-4",
+  "e4918-3",
+  "e4919-4",
+  "e4920-3",
+  "e4921-4",
+  "e4922-4"
+ ],
+ "faults": [
+  {
+   "id": "e4835-3",
+   "fault": "Death, whom Eirik plays against, is missing from people",
+   "set": {
+    "people": [
+     [
+      "Eirik, the northerner merc",
+      "northerner",
+      "man",
+      "bara",
+      ""
+     ],
+     [
+      "Death, the losing dice player across the table",
+      "westerner",
+      "man",
+      "slender",
+      "bare skull face, bony hands, hooded black robe"
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e4843-3",
+   "fault": "the thief who runs into the father's arms is missing from people",
+   "set": {
+    "people": [
+     [
+      "Azuram, the waiting father",
+      "dragonkin",
+      "man",
+      "bara",
+      "blue dragon, tail with plates along the top"
+     ],
+     [
+      "Lazuli, his grown daughter, chasing the thief",
+      "dragonkin",
+      "woman",
+      "slender",
+      "short blue hair, silver dragon horns and a heavy lapis-blue dragon tail covered in smooth jewel-like scales"
+     ],
+     [
+      "the fleeing thief, running towards the father",
+      "westerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e4845-4",
+   "fault": "the story is a match of two old archers at the Archery Range, the plan shows two knights at tournament lists",
+   "set": {
+    "place": "an archery range with straw targets, full benches and two towns' banners",
+    "view": "on both archers, side by side at the shooting line",
+    "people": [
+     [
+      "an old archer drawing his bow",
+      "dragonkin",
+      "man",
+      "mature",
+      "grey dragon, tail ridged like a crocodile's"
+     ],
+     [
+      "the other old archer, bow in hand",
+      "northerner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e4893-3",
+   "fault": "the hired killer he struck down is missing from people",
+   "set": {
+    "people": [
+     [
+      "Azurion, the merc",
+      "dragonkin",
+      "man",
+      "hunk",
+      "blue dragon, tail with a hooked tip"
+     ],
+     [
+      "the hired killer, struck down by the window",
+      "westerner",
+      "man",
+      "lean",
+      "dark hood and mask"
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e4908-3",
+   "fault": "the place is a counting room and the view is from inside a chest, but the story is about the Obedience Classroom and a chalk donkey on the handler's back",
+   "set": {
+    "place": "an obedience classroom with benches and a chalkboard",
+    "view": "from behind him, the chalk donkey on his back in plain sight",
+    "mood": "mocking, stifled laughter"
+   },
+   "serious": 5
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "ids": [
+  "e2010-3",
+  "e2011-4",
+  "e2012-4",
+  "e2013-3",
+  "e2014-3",
+  "e2015-4",
+  "e2016-3",
+  "e2017-3",
+  "e2018-4",
+  "e2019-3",
+  "e2020-3",
+  "e2021-3",
+  "e2022-3",
+  "e2023-4",
+  "e2024-4",
+  "e2025-4",
+  "e2026-4",
+  "e2027-4",
+  "e2028-4",
+  "e2029-4",
+  "e2030-3",
+  "e2031-3",
+  "e2032-3",
+  "e2033-4",
+  "e2034-4",
+  "e2035-4",
+  "e2036-4",
+  "e2037-3",
+  "e2038-3",
+  "e2039-4",
+  "e2040-3",
+  "e2041-4",
+  "e2042-4",
+  "e2043-3",
+  "e2044-3",
+  "e2045-3",
+  "e2046-3",
+  "e2047-3",
+  "e2048-3",
+  "e2049-3",
+  "e2050-4",
+  "e2051-3",
+  "e2052-3",
+  "e2053-4",
+  "e2054-4",
+  "e2055-4",
+  "e2056-4",
+  "e2057-4",
+  "e2058-3",
+  "e2059-3",
+  "e2060-4",
+  "e2061-3",
+  "e2062-4",
+  "e2063-4",
+  "e2064-4",
+  "e2065-4",
+  "e2066-3",
+  "e2067-4",
+  "e2068-3",
+  "e2069-4",
+  "e2070-4",
+  "e2071-4",
+  "e2072-3",
+  "e2073-3",
+  "e2074-3",
+  "e2075-3",
+  "e2076-4",
+  "e2077-4",
+  "e2078-3",
+  "e2079-4",
+  "e2080-3",
+  "e2081-4",
+  "e2082-4",
+  "e2083-4",
+  "e2084-4",
+  "e2085-3",
+  "e2086-4",
+  "e2087-3",
+  "e2088-4",
+  "e2089-3",
+  "e2090-4",
+  "e2091-3",
+  "e2092-3",
+  "e2093-4",
+  "e2094-3",
+  "e2095-3",
+  "e2096-3",
+  "e2097-4",
+  "e2098-3",
+  "e2099-3",
+  "e2100-3",
+  "e2101-4",
+  "e2102-3",
+  "e2103-4",
+  "e2104-4",
+  "e2105-3",
+  "e2106-4",
+  "e2107-3",
+  "e2108-4",
+  "e2109-4"
+ ],
+ "faults": [
+  {
+   "id": "e2048-3",
+   "fault": "The story is at our Hunter's Hut, but the place is a hunting lodge, a bigger and different building.",
+   "set": {
+    "place": "a small wooden hunter's hut at the forest edge"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e2102-3",
+   "fault": "The old swordsman whom the supper is for is missing: he is not in people and nobody is behind, so the merc would serve an empty room.",
+   "set": {
+    "people": [
+     [
+      "Thokk, the fearless merc",
+      "orc",
+      "man",
+      "bara",
+      ""
+     ],
+     [
+      "Dalia, the thrall",
+      "catfolk",
+      "woman",
+      "slender",
+      "leopard, curly blonde hair"
+     ],
+     [
+      "the bad-tempered old swordsman",
+      "westerner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e2106-4",
+   "fault": "The Frost King, on whom the whole story turns, is missing from people; the view only speaks of a rider.",
+   "set": {
+    "people": [
+     [
+      "the merc laying down furs",
+      "catfolk",
+      "man",
+      "hunk",
+      "snow leopard"
+     ],
+     [
+      "the merc kneeling beside him",
+      "southerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the Frost King on his horse",
+      "northerner",
+      "man",
+      "bara",
+      ""
+     ]
+    ],
+    "view": "low, the Frost King towering on horseback"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2108-4",
+   "fault": "The story is at the Sewing Room, but the place still names a tailor shop with an attic over it.",
+   "set": {
+    "place": "a cluttered storage corner of the sewing room"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e2109-4",
+   "fault": "The chains hung outside the Whipping Yard, but the place is the wall of a pillory hall, another building.",
+   "set": {
+    "place": "the outer wall of the whipping yard"
+   },
+   "serious": 3
+  }
+ ]
+}

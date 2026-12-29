@@ -1,0 +1,191 @@
+{
+ "ids": [
+  "e2211-4",
+  "e2212-4",
+  "e2213-4",
+  "e2214-3",
+  "e2215-3",
+  "e2216-3",
+  "e2217-4",
+  "e2218-4",
+  "e2219-4",
+  "e2220-4",
+  "e2221-3",
+  "e2222-4",
+  "e2223-3",
+  "e2224-3",
+  "e2225-3",
+  "e2226-3",
+  "e2227-4",
+  "e2228-3",
+  "e2229-3",
+  "e2230-3",
+  "e2231-3",
+  "e2232-4",
+  "e2233-3",
+  "e2234-4",
+  "e2235-4",
+  "e2236-3",
+  "e2237-3",
+  "e2238-3",
+  "e2239-4",
+  "e2240-4",
+  "e2241-4",
+  "e2242-4",
+  "e2243-4",
+  "e2244-3",
+  "e2245-4",
+  "e2246-3",
+  "e2247-3",
+  "e2248-4",
+  "e2249-3",
+  "e2250-4",
+  "e2251-3",
+  "e2252-4",
+  "e2253-4",
+  "e2254-3",
+  "e2255-3",
+  "e2256-3",
+  "e2257-4",
+  "e2258-3",
+  "e2259-4",
+  "e2260-4",
+  "e2261-4",
+  "e2262-3",
+  "e2263-4",
+  "e2264-3",
+  "e2265-3",
+  "e2266-4",
+  "e2267-4",
+  "e2268-4",
+  "e2269-3",
+  "e2270-3",
+  "e2271-3",
+  "e2272-4",
+  "e2273-3",
+  "e2274-3",
+  "e2275-3",
+  "e2276-4",
+  "e2277-4",
+  "e2278-4",
+  "e2279-3",
+  "e2280-3",
+  "e2281-3",
+  "e2282-3",
+  "e2283-4",
+  "e2284-3",
+  "e2285-4",
+  "e2286-4",
+  "e2287-4",
+  "e2288-3",
+  "e2289-3",
+  "e2290-3",
+  "e2291-4",
+  "e2292-3",
+  "e2293-3",
+  "e2294-4",
+  "e2295-4",
+  "e2297-4",
+  "e2298-4",
+  "e2299-3",
+  "e2300-3",
+  "e2301-4",
+  "e2302-4",
+  "e2303-4",
+  "e2304-4",
+  "e2305-3",
+  "e2306-3",
+  "e2307-4",
+  "e2308-4",
+  "e2309-4",
+  "e2310-3",
+  "e2311-4"
+ ],
+ "faults": [
+  {
+   "id": "e2264-3",
+   "fault": "The hot-tempered cook he is afraid of is missing: the view puts the cook behind him, but people holds only Aurix and behind is nobody.",
+   "set": {
+    "people": [
+     [
+      "Aurix, the scared merc",
+      "dragonkin",
+      "man",
+      "hunk",
+      "gold dragon, smooth tail"
+     ],
+     [
+      "the hot-tempered cook",
+      "orc",
+      "man",
+      "musclegut",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e2272-4",
+   "fault": "The farmer who gets his purse back is missing: the view puts him behind, but he is not in people and behind is nobody.",
+   "set": {
+    "people": [
+     [
+      "Haruto, the honest merc",
+      "easterner",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "Nyra, the former bandit",
+      "catfolk",
+      "woman",
+      "slender",
+      "black panther, long black hair"
+     ],
+     [
+      "the robbed farmer",
+      "westerner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e2278-4",
+   "fault": "The story is at the burial mounds, but the place is a sunken forest graveyard, with light through tree trunks and no mounds.",
+   "set": {
+    "place": "grassy burial mounds with old stone tombs",
+    "hour": "sunset, red light over the mounds"
+   },
+   "serious": 4
+  },
+  {
+   "id": "e2304-4",
+   "fault": "The story says \"his silk\", so the merchant is a man, but the plan makes the merchant a woman.",
+   "set": {
+    "people": [
+     [
+      "a sheepish merc",
+      "orc",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the silk merchant",
+      "elf",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

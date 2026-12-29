@@ -1,0 +1,167 @@
+{
+ "ids": [
+  "e0906-4",
+  "e0907-3",
+  "e0908-4",
+  "e0909-4",
+  "e0910-4",
+  "e0911-4",
+  "e0912-3",
+  "e0913-3",
+  "e0914-3",
+  "e0915-3",
+  "e0916-4",
+  "e0917-3",
+  "e0918-3",
+  "e0919-4",
+  "e0920-4",
+  "e0921-4",
+  "e0922-4",
+  "e0923-3",
+  "e0924-4",
+  "e0925-4",
+  "e0926-4",
+  "e0927-4",
+  "e0928-3",
+  "e0929-4",
+  "e0930-3",
+  "e0931-3",
+  "e0932-4",
+  "e0933-4",
+  "e0934-3",
+  "e0935-4",
+  "e0936-4",
+  "e0937-3",
+  "e0938-4",
+  "e0939-4",
+  "e0940-4",
+  "e0941-3",
+  "e0942-4",
+  "e0943-4",
+  "e0944-4",
+  "e0945-3",
+  "e0946-3",
+  "e0947-4",
+  "e0948-3",
+  "e0949-3",
+  "e0950-3",
+  "e0951-3",
+  "e0952-3",
+  "e0953-4",
+  "e0954-4",
+  "e0955-3",
+  "e0956-4",
+  "e0957-4",
+  "e0958-4",
+  "e0959-3",
+  "e0960-3",
+  "e0961-3",
+  "e0962-3",
+  "e0963-4",
+  "e0964-3",
+  "e0965-4",
+  "e0966-3",
+  "e0967-3",
+  "e0968-3",
+  "e0969-4",
+  "e0970-3",
+  "e0971-4",
+  "e0972-3",
+  "e0973-3",
+  "e0974-3",
+  "e0975-3",
+  "e0976-3",
+  "e0977-3",
+  "e0978-3",
+  "e0979-3",
+  "e0980-3",
+  "e0981-3",
+  "e0982-4",
+  "e0983-3",
+  "e0984-3",
+  "e0985-4",
+  "e0986-4",
+  "e0987-4",
+  "e0988-3",
+  "e0989-4",
+  "e0990-3",
+  "e0991-4",
+  "e0993-4",
+  "e0994-3",
+  "e0995-3",
+  "e0996-4",
+  "e0997-3",
+  "e0998-3",
+  "e0999-3",
+  "e1000-3",
+  "e1001-4",
+  "e1002-4",
+  "e1003-3",
+  "e1004-3",
+  "e1005-3",
+  "e1006-4"
+ ],
+ "faults": [
+  {
+   "id": "e0921-4",
+   "fault": "The homeless spirits the priest welcomes are missing from people, so the crowd would read as ordinary visitors.",
+   "set": {
+    "people": [
+     [
+      "Ushka, the priest",
+      "orc",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "a homeless temple spirit, pale and see-through",
+      "elf",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "another homeless temple spirit, pale and see-through",
+      "easterner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0952-3",
+   "fault": "The place is a stone cairn, but the story happens at the mountain altar.",
+   "set": {
+    "place": "a stone altar on a mountain top, inside a great ring of candles"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0989-4",
+   "fault": "The king, who knew the truth and gives her the gold, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Amara, the honest merc",
+      "southerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the king, amused",
+      "westerner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

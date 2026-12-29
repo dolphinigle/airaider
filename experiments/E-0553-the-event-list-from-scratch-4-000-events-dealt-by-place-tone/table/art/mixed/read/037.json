@@ -1,0 +1,175 @@
+{
+ "ids": [
+  "e3718-3",
+  "e3719-4",
+  "e3720-4",
+  "e3721-4",
+  "e3722-4",
+  "e3723-4",
+  "e3724-3",
+  "e3725-3",
+  "e3726-3",
+  "e3727-3",
+  "e3728-3",
+  "e3729-3",
+  "e3730-3",
+  "e3731-3",
+  "e3732-4",
+  "e3733-3",
+  "e3734-4",
+  "e3735-4",
+  "e3736-4",
+  "e3737-3",
+  "e3738-3",
+  "e3739-3",
+  "e3740-3",
+  "e3741-3",
+  "e3742-3",
+  "e3743-4",
+  "e3744-4",
+  "e3745-4",
+  "e3746-4",
+  "e3747-3",
+  "e3748-3",
+  "e3749-4",
+  "e3750-3",
+  "e3751-3",
+  "e3752-3",
+  "e3753-3",
+  "e3754-3",
+  "e3755-3",
+  "e3756-4",
+  "e3757-4",
+  "e3758-4",
+  "e3759-3",
+  "e3760-3",
+  "e3761-4",
+  "e3762-4",
+  "e3763-3",
+  "e3764-4",
+  "e3765-3",
+  "e3766-4",
+  "e3767-4",
+  "e3768-4",
+  "e3769-3",
+  "e3770-4",
+  "e3771-4",
+  "e3772-4",
+  "e3773-4",
+  "e3774-4",
+  "e3775-4",
+  "e3776-3",
+  "e3777-3",
+  "e3778-3",
+  "e3779-3",
+  "e3780-3",
+  "e3781-4",
+  "e3782-4",
+  "e3783-4",
+  "e3784-3",
+  "e3785-4",
+  "e3786-3",
+  "e3787-3",
+  "e3788-4",
+  "e3789-3",
+  "e3790-4",
+  "e3791-3",
+  "e3792-3",
+  "e3793-4",
+  "e3794-4",
+  "e3795-4",
+  "e3796-3",
+  "e3797-3",
+  "e3798-3",
+  "e3799-4",
+  "e3800-3",
+  "e3801-4",
+  "e3802-3",
+  "e3803-4",
+  "e3804-4",
+  "e3805-3",
+  "e3806-3",
+  "e3807-3",
+  "e3808-3",
+  "e3809-3",
+  "e3810-4",
+  "e3811-4",
+  "e3812-3",
+  "e3813-4",
+  "e3814-3",
+  "e3815-3",
+  "e3816-3",
+  "e3817-4"
+ ],
+ "faults": [
+  {
+   "id": "e3722-4",
+   "fault": "The killers she stops are missing from people, so she seems to be the one lurking above the queen",
+   "set": {
+    "people": [
+     [
+      "Akane, the former outlaw",
+      "easterner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "a hidden killer she is stopping",
+      "westerner",
+      "man",
+      "lean",
+      ""
+     ],
+     [
+      "the new queen",
+      "westerner",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ],
+    "view": "from the gallery, Akane and the killer near, the queen far below"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e3736-4",
+   "fault": "The place holds the old name Watchtower, but the story is at the Guard Post",
+   "set": {
+    "place": "the open wooden platform of the Guard Post, a beast pen below"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e3810-4",
+   "fault": "The cast wants a woman in the lead, but all three people are men, our merc as judge too",
+   "set": {
+    "people": [
+     [
+      "our merc as judge",
+      "elf",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the first trader",
+      "catfolk",
+      "man",
+      "bear",
+      "orange tiger"
+     ],
+     [
+      "the second trader",
+      "catfolk",
+      "man",
+      "hunk",
+      "white tiger"
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

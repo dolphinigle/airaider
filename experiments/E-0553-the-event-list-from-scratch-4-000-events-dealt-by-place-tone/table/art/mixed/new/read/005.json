@@ -1,0 +1,66 @@
+{
+ "ids": [
+  "e5630-4",
+  "e5631-4",
+  "e5632-3",
+  "e5633-3",
+  "e5634-4",
+  "e5635-4",
+  "e5636-3",
+  "e5637-3",
+  "e5638-4",
+  "e5639-3",
+  "e5640-4",
+  "e5641-3",
+  "e5642-3",
+  "e5643-4",
+  "e5644-3",
+  "e5645-3",
+  "e5646-4",
+  "e5647-4",
+  "e5648-3",
+  "e5649-3",
+  "e5650-4",
+  "e5651-4",
+  "e5652-3",
+  "e5653-3",
+  "e5654-4",
+  "e5655-4",
+  "e5656-3",
+  "e5657-4",
+  "e5658-3",
+  "e5659-3"
+ ],
+ "faults": [
+  {
+   "id": "e5642-3",
+   "fault": "The visitor whose question starts the story is missing from the people, so the captain points Bram out to nobody and his wave has no one to go to.",
+   "set": {
+    "people": [
+     [
+      "Bram, a thrall with an iron collar, 36, waving over a big plate, his mouth full",
+      "wolfkin",
+      "man",
+      "bara",
+      "brown wolf"
+     ],
+     [
+      "the captain, 37, standing beside the visitor and pointing to Bram",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the visitor, 45, in a travelling cloak, looking at Bram in surprise",
+      "westerner",
+      "man",
+      "hunk",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  }
+ ]
+}
