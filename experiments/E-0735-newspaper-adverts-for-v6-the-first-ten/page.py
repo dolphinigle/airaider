@@ -7,7 +7,7 @@ e = html.escape; C = '../../docs/img/concept-art/screens/'; q, n, w = (Image.ope
 for k in D: shutil.copy(f'raw/ink/{k}.webp', O)
 shutil.copy('fonts/OldStandard-Bold.ttf', O + '/os.ttf')
 q.crop([int(v * s) for v, s in zip((.7315, .728, .9935, .891), (W, H, W, H))]).resize((1314, 459), Image.LANCZOS).save(O + '/old.jpg', quality=92) # the accepted pair, 3x
-q.paste((250, 229, 195), tuple(int(v * s) for v, s in zip((.7315, .728, .9935, .891), (W, H, W, H)))); q.save(O + '/p1.jpg', quality=92)
+q.paste((250, 229, 195), tuple(int(v * s) for v, s in zip((.7315, .7245, .9935, .891), (W, H, W, H)))); q.save(O + '/p1.jpg', quality=92)
 n.paste(n.getpixel((14, 640)), (12, 328, 402, 932)); n.paste(w.crop((14, 320, 384, 928)), (22, 326)); n.save(O + '/p3.jpg', quality=92) # the News column: two small events of paper-2 with their comments
 alt = lambda k: e(M.T[k][1]); ad = lambda k, c='', s='': f'<figure class="ad {c}"{s}><img src="{k}.webp" alt="{alt(k)}"><b>{e(M.T[k][0])}</b></figure>'
 on = lambda k, l, t, r, b: ad(k, 'on', f' style="left:{l * 100}%;top:{t * 100}%;width:{(r - l) * 100}%;height:{(b - t) * 100}%"')
