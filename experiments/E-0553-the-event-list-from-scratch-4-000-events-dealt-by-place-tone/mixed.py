@@ -104,12 +104,20 @@ def prompts():
             elif not r['others']: r['behind'] = r['behind']
             if lead(r, s) and i not in HAND: left.append(dict(id=i, fault=lead(r, s), text=s['text'])); hurt.add(i)
             if i not in hurt: ok.append((r, s))
+    BO = J(O + 'body.json') if os.path.exists(O + 'body.json') else dict(change={}, figure={}); FIG = {}  # mixed_bodies.py: the shares, last of all
+    for r, s in ok:
+        for k, p in enumerate(r['people']):
+            c = BO['change'].get(f"{r['id']}#{k}")
+            if c and p[3] == c[0]: p[3] = c[1]
+            if p[2] == 'woman' and p[3] == 'mature': FIG.setdefault(r['id'], []).append(BO['figure'].get(f"{r['id']}#{k}", 'curvy'))
     ok.sort(key=lambda x: x[0]['id']); dump(O + 'mixed.jsonl', LINE(r for r, _ in ok)); dump(O + 'mixed-in.json', [s for _, s in ok]); dump(O + 'left.json', left); new = {r['id'] for r, _ in ok if r['id'] not in D}; A.prompts('mixed/mixed', '', new, P + '{id}.part')
     for r, s in ok:
         if r['id'] not in new: continue
         f = P + r['id']; t = open(f + '.part').read(); assert t.count('\n\nThe people: ') == 1, r['id']; t = re.sub(r'\{((?:[Tt]heir|[Oo]ur|[Tt]he|[Ii]ts|[Aa]n?) [a-z ]+)\}', r'\1', t)
         if re.search(r'\b(carr\w+|haul\w*|lift\w*|shoulders?|balanc\w+|climb\w*)\b', s['text']) and re.search(r'\b(logs?|beams?|planks?|poles?|ladders?|tree trunk|masts?)\b', s['text']): t = t.replace('\n\nThe people: ', ' ' + STIFF + '\n\nThe people: ', 1)
-        t = t.replace('\n\nThe people: ', '\n\n' + FLAG + '\n\nThe people: ', 1); assert not re.search(r'\{\w', t), (r['id'], t); open(f + '.part', 'w').write(t)
+        t = t.replace('\n\nThe people: ', '\n\n' + FLAG + '\n\nThe people: ', 1)
+        for x in FIG.get(r['id'], []): assert A.OWN in t, r['id']; t = t.replace(A.OWN, 'her figure: ' + A.WORDS['woman'][x].partition(': ')[2], 1)
+        assert not re.search(r'\{\w', t) and 'her own figure' not in t, (r['id'], t); open(f + '.part', 'w').write(t)
     dump(O + 'gate.json', [dict(id=r['id'], concept=f"{s['title']}: {s['text']}", artConcept=f"{r['place']}; {'; '.join(', '.join(filter(None, p)) for p in r['people'])}; behind: {r['behind']}; {r['mood']}; {r['hour']}; {r['view']}") for r, s in ok])
     a = J('art-table.json'); K = 'table/art/men/art-gate-men.json'
     if 'mixed' not in a['table']: dump(K, a, 0)
