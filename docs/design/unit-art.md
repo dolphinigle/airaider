@@ -694,7 +694,7 @@ The designer is revisiting every restriction (pt 1692: "we want to revisit ALL r
 
 ## 12. Adding entries (pt 1719)
 
-**The set is done: ADD ONLY (pt 3802).** The designer: "from now since theyre done its going to be ADD ONLY, no longer replace". No finished merc or thrall is drawn over, swapped or taken out. A better or mended picture comes in as a new look with the next free number in its group, with its own rows, splash and sprites; taking one out is only on the designer's word.
+**The set is done: ADD ONLY (pt 3802).** The designer: "from now since theyre done its going to be ADD ONLY, no longer replace". No finished merc or thrall is drawn over, swapped or taken out. A better or mended picture comes in as a new look with the next free number in its group, with its own rows, splash and sprites; taking one out is only on the designer's word. A picture with a real fault does not stay in the game: it goes out once the mended one is in (pt 3805).
 
 The designer, verbatim: "in particular add instruction if someone wants to add new entries". Every addition keeps the table varied: it is dealt and checked like the rest, never written in by hand around the deal.
 

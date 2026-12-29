@@ -3,55 +3,6 @@
   "kind": "thrall",
   "group": "thrall-melee",
   "job": "Melee (top skill of a combat thrall: a gladiator)",
-  "id": "thrall-melee-1",
-  "name": "European fallen-knight thrall",
-  "archetypeFamily": "bishop cynic",
-  "twist": "A bitter European knight who despises his old lords and shields weaker fighters with his morningstar.",
-  "personality": "bitter, proud, sharp-tongued, protective",
-  "expression": "a scornful sidelong glare, mouth set hard",
-  "face": "a European face, fair skin with a ruddy nose, greying dark red hair brushed back to the collar, a coarse dark red beard with grey at the chin, heavy brows, a broad strong nose, deep-set scornful blue eyes",
-  "body": "musclegut",
-  "bodyText": "big muscles with a round belly, thick arms and heavy shoulders, fair skin reddened at the neck and forearms",
-  "mark": "",
-  "heightCm": 182,
-  "bulge": "large",
-  "clothingFamily": "armored, heavy",
-  "clothingSubtype": "full plate, fallen knight's quartered plate, western dress",
-  "clothes": "a fallen knight's battered full plate in dented steel, its deep breastplate and rounded belly plate painted in four large quarters, two dull crimson and two bare steel, the paint scraped and flaking, buckled shut at the sides with faded tan hide straps, a large round shoulder plate on the left and the right one gone to show a crimson padded sleeve, plated arms with both gauntlets missing, steel plates strapped round the thighs, knees and shins over tight grey padded breeches with nothing over the front, dented steel shoes",
-  "palette": [
-   [
-    "dented steel",
-    "#8c8f91"
-   ],
-   [
-    "dull crimson",
-    "#7f3b3e"
-   ],
-   [
-    "faded tan",
-    "#a08863"
-   ]
-  ],
-  "kit": "a spiked iron morningstar on a thick tan-wrapped wooden shaft",
-  "variant": "spiked morningstar",
-  "work": "Smithing: quartermaster, scours rust from an old helmet with sand and a rag",
-  "heritage": "european",
-  "skin": "fair",
-  "dress": "western",
-  "disposition": "Resentful",
-  "before": "A sworn knight betrayed by his own lords",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
-  "restraintWeight": "middle",
-  "restraint": "A rough dark iron cuff on each wrist, the two joined by a long slack chain, and a rough iron collar round his neck, its front plain all the way round.",
-  "jobPiece": "a spiked morningstar",
-  "keepsake": "",
-  "lowerGarment": "tight grey padded breeches"
- },
- {
-  "kind": "thrall",
-  "group": "thrall-melee",
-  "job": "Melee (top skill of a combat thrall: a gladiator)",
   "id": "thrall-melee-2",
   "name": "European village-swordsman thrall",
   "archetypeFamily": "hot-blooded hero",

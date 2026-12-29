@@ -42,7 +42,6 @@ The whole procedure, for v6's live pictures: [live-pictures.md](../../docs/desig
 
 ## Next
 
-0. The nine heavy men added on 29 December (point 3802) are in `raw/people.json` and cut, but the running read took its list before them: start `go.sh` once more when it ends (6,221 people in all).
 1. When the cutting ends: `lines.py`, `lost.py`, `gaps.py` over all, and the bad ones again.
 2. When the read ends: `final.py build`; the pairs over all; read once more what failed.
 3. The enemies: their own columns first, their own layout (four over three), no pair but wind-up and attack.
