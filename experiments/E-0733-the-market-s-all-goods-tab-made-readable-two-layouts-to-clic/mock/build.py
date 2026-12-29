@@ -15,4 +15,11 @@ r("Math.max(...[...document.querySelectorAll('.co')].map(c=>c.lastElementChild.o
 r("S.v==='short'?list(sh):", "S.v==='short'?slist(sh):")
 r("c||!sh.length?'':sws()+addAll(sh,()=>true)", "c||!sh.length||S.v!=='short'?'':addAll(sh,buys)")
 r("if($('#sw')){", "if(0){")
+r("const sh=shorts().filter(lack),", "const sh=shorts(),")
+r("addAll(sh,buys)}</div>", "addAll(sh.filter(lack),buys)}</div>")
+r("Short this week${sh.length", "Running short${sh.length")
 open('play/menu.html', 'w').write(h); print('ok')
+
+# the fort behind its goods bar: the accepted picture with the painted bar blurred away (a stand-in for the painting there)
+from PIL import Image, ImageFilter
+im = Image.open('../../../docs/img/concept-art/screens/fort-1-busy.jpg').convert('RGB'); L = im.crop((0, 860, 90, 1080)).resize((223, 545)); c = Image.new('RGB', (223, 940)); c.paste(L, (0, 0)); c.paste(L.transpose(1), (0, 545)); im.paste(c.filter(ImageFilter.GaussianBlur(3)), (1697, 142)); im.save('play/fort.webp', quality=90); shutil.copy('fort.html', 'play/')

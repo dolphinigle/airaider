@@ -31,6 +31,10 @@ Nothing cut or over the edge in either, from tier I to all six tiers and in wint
 
 **Round 2 (point 3703): divided by tier it is, "have x need y" is too wordy, the "+16" beside the gold goes, "Short this week" is not good either.** One card for a good on both tabs: picture, name, "2/12" with the 2 in red when short, the bare number when nothing uses it. "Short this week" has a block a tier with that tier's switch at its head (moved off the crowded top row), and a button with the gold alone; "Add all" stands on that tab only. A press on a card under "All goods" puts the good in the basket. Long names are set smaller, never cut. Measured: 31, 60 and 75 short at once, six tiers, winter, closed, a full basket: nothing cut or overlapping. Haiku read "2/12" as have and need on every screen, unasked. Layout A is out of the mock (in git, first commit).
 
+**Round 3 (point 3706): "should indicate the shortage and run out goods, see v5".** v5's three marks on every card of both tabs, on its upper left edge: OUT (red), SHORT (amber), the weeks left with an hourglass when under three. "Running short" (v5's name) lists all three, out first; "Add all" still buys only what this week lacks. A tier's tab counts its goods out (red) and short (amber). Past about 60 cards the words become symbols.
+
+**The fort's goods bar** (`mock/fort.html`, `node mock/fort.cjs 3 4 3:6 4:6`; the fort behind it is the accepted picture, its painted bar blurred away): a row a building with its stock and the week's change; a closed building still shows its goods that are out (red, crossed circle) or short (yellow triangle); a press opens it in its place, a hover says the name and the numbers. *Claude's:* in the late game (31 at once) those goods shrink to pictures with their mark, and a press opens the building's goods beside the bar, so it never scrolls. Measured: nothing cut, 868 of 1,080 px used in week 14, 1,012 late. Haiku read every number and mark right on both.
+
 ## Verdict
 
 Waits for the designer.
