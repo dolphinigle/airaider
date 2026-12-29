@@ -2,10 +2,10 @@
 id: E-0735
 title: Newspaper adverts for v6, the first ten
 date: 2026-12-29
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: How are the adverts and small news of the v6 newspaper drawn and lettered so that they match the accepted ones?
-verdict:                  # one line, filled in when done: the answer
+verdict: Tiny, few strong lines, drawn nine to a sheet; an advert stands free, a small news fills its frame; Old Standard Bold; 21 adverts and 9 news accepted (point 3734)
 decisions: [D-1103]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -23,7 +23,7 @@ Run from this folder. `adverts.txt` is the table, at most nine rows to a sheet: 
 3. `python3 make.py cut`: `raw/ink/<key>.webp`, the paper's brown on a clear ground, about 430 x 270.
 4. `python3 page.py OUT`, `node look.mjs OUT`: the page and its pictures. Haiku looks.
 
-The lettering: `fonts/OldStandard-Bold.ttf` (Old Standard TT Bold, SIL OFL, licence beside it; Latin, Russian, Vietnamese), brown `#73512f`.
+The lettering: `v6/apps/game/fonts/old-standard/OldStandard-Bold.ttf` (Old Standard TT Bold, SIL OFL, licence beside it; Latin, Russian, Vietnamese), brown `#73512f`.
 
 ## Result
 
@@ -39,8 +39,8 @@ Page: https://claude.ai/artifact/XrYVU7oUpWdCqTad8pDkPt.
 
 ## Verdict
 
-The adverts' style and font are accepted (point 3732). 21 adverts and 9 small news are drawn and checked; the news and the whole set wait for the designer's look.
+Accepted (point 3734): "yes they match now, very good." 21 adverts and 9 small news, in the assets repo `v6/newspaper/`, with `newspaper.json` (id, kind, line, picture). How the game shows them: woodcuts.md section 4.
 
 ## Next
 
-After the yes: the files to the assets repo with their lines, and FT-147, woodcuts.md section 4, `paper-3` in concept-art.md and v6-todo B6 brought up to date.
+More when they are needed: new lines in `adverts.txt`, steps 1 to 3, then copy `raw/ink` and the lines to `v6/newspaper/`. The large picture of a week with no events has no file for the game yet (FT-147).

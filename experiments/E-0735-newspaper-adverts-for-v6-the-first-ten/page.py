@@ -3,10 +3,10 @@ import html, os, shutil, sys
 from PIL import Image
 os.chdir(os.path.dirname(os.path.abspath(__file__))); O = sys.argv[1]; shutil.rmtree(O, ignore_errors=True); os.makedirs(O)
 import make as M
-e = html.escape; C = '../../docs/img/concept-art/screens/'; q, n = (Image.open(C + f).convert('RGB') for f in ('paper-1-quiet-week.jpg', 'paper-3-no-events-week.jpg')); W, H = q.size
+e = html.escape; C = '../../docs/img/concept-art/screens/'; q = Image.open(C + 'paper-1-quiet-week.jpg').convert('RGB'); W, H = q.size
 for k in M.K: shutil.copy(f'raw/ink/{k}.webp', O)
-shutil.copy('fonts/OldStandard-Bold.ttf', O + '/os.ttf')
-n.crop((20, 664, 401, 926)).resize((762, 524), Image.LANCZOS).save(O + '/old.jpg', quality=92) # the accepted small news, 2x
+shutil.copy('../../v6/apps/game/fonts/old-standard/OldStandard-Bold.ttf', O + '/os.ttf')
+Image.open('samples/accepted-small-news.png').resize((762, 524), Image.LANCZOS).save(O + '/old.jpg', quality=92) # the accepted small news, 2x
 q.paste((250, 229, 195), tuple(int(v * s) for v, s in zip((.7315, .7245, .9935, .891), (W, H, W, H)))); q.save(O + '/p1.jpg', quality=92)
 box = lambda k, c='', s='': f'<figure class="ad {M.kind(k)} {c}"{s}><img src="{k}.webp" alt="{e(M.T[k][1])}"><b>{e(M.T[k][0])}</b></figure>'
 on = lambda k, l, t, r, b: box(k, 'on', f' style="left:{l * 100}%;top:{t * 100}%;width:{(r - l) * 100}%;height:{(b - t) * 100}%"')
