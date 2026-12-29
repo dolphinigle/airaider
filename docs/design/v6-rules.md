@@ -47,6 +47,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **Every room has one slot for a decoration. It is only for looks. Every completed goal and achievement gives one decoration.** *v5: Decorations stand on the walkways and come from Prestige prizes.* (2894, 3736, 3769, 3770) All of them, sizes and effects: [decorations.md](decorations.md)
 - **Every wall between two rooms has a decoration slot too. The decoration stands right in front of the wall and people walk in front of it. The wall behind it turns into the tier’s plain wall.** *v5: No.* (3785)
 - **Some decorations have unlimited copies.** *v5: No.* (3785)
+- **A decoration can be flipped left/right when it is placed.** *v5: No.* (3794)
 - **The first Fortune ticket or treasure chest opens the Fortune menu.** (3717)
 - **An unopened recruit, captive or relic says where it comes from.** *v5: Only on the shelf.* (2685)
 

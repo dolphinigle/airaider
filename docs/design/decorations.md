@@ -1,6 +1,6 @@
 # Decorations: the core document (v6)
 
-**For the implementor.** The list, the pictures and the wall slot are accepted (2026-12-29, the designer, D-1103 points 3786, 3790). 157 decorations, one for every goal and every achievement. They are for looks only. See them move: [Fort decorations](https://claude.ai/artifact/WeaVgrgmcYryWr7Vz4wqBi). How they were made: [E-0740](../../experiments/E-0740-fort-decorations-for-v6-the-art-style-then-one-for-every-goa/README.md).
+**For the implementor.** The list, the pictures and the wall slot are accepted (2026-12-29, the designer, D-1103 points 3786, 3790, 3794). 157 decorations, one for every goal and every achievement. They are for looks only. See them move: [Fort decorations](https://claude.ai/artifact/WeaVgrgmcYryWr7Vz4wqBi). How they were made: [E-0740](../../experiments/E-0740-fort-decorations-for-v6-the-art-style-then-one-for-every-goa/README.md).
 
 **The files:** the assets repo's `v6/decorations/` (linked in every folder): `<id>.webp` and `decorations.json`, one line a decoration. Never typed in twice: names, texts, places and effects come from that file.
 
@@ -12,6 +12,7 @@
 - **In front of a wall, the wall turns into the tier's plain wall** while something stands there, and gets its own look back when the slot is empty again. (3785)
 - **People on the walkway pass in front of a wall's decoration.** (3785)
 - **Some have unlimited copies** (`copies: "unlimited"`, 33 of them): once won, the player can put up as many as they like. All others are one of a kind: put it somewhere else and it leaves its old place. (3785)
+- **The player can flip a decoration left/right.** (3794)
 - **Every decoration has a moving effect,** so that it stands out. (3775)
 - Decorate hides the people and shows the free slots as rings of light: [the Decorate screen](concept-art.md#the-build-layer-and-decorate-notes-for-the-v6-implementor).
 
@@ -39,13 +40,14 @@
 | `inRoom`, `inWall` | the size to draw it at, width and height, where a room is 1440 x 720 |
 | `effects` | where its effects are (below) |
 | `motion` | which part of the picture moves, and how (below) |
-| `flag` | only on two: a bare rod where the company's own flag hangs (below) |
+| `beam` | only on the Spotlight (below) |
+| `flag` | only on Company Banner: a bare rod where the company's own flag hangs (below) |
 
 Every place in it (`x`, `y`, `w`, `h`) is a share of the picture's width and height from its upper left corner; `x`, `y` is the **middle** of the box.
 
 ## Where it stands
 
-**In a room.** `decoration` in `v6/fort/rooms/rooms.json` gives [middle x, height, ground line, mirrored] in hundredths of the room. Use x and the ground line; the size is `inRoom`. Put `foot` on x, then move it in until it is at least 6 from the room's edge. It is never mirrored.
+**In a room.** `decoration` in `v6/fort/rooms/rooms.json` gives [middle x, height, ground line, mirrored] in hundredths of the room. Use x and the ground line; the size is `inRoom`. Put `foot` on x, then move it in until it is at least 6 from the room's edge. Only the player mirrors it.
 
 - `inRoom` is as large as fits into 420 x 505: as tall as a person, or, for a wide thing, 29% of the room's width.
 - **From back to front:** the room, the people whose ground line is higher in the picture than the decoration's, the decoration and its effect, the other people, the room's front piece.
@@ -67,28 +69,41 @@ Every place in it (`x`, `y`, `w`, `h`) is a share of the picture's width and hei
 
 ## Motion
 
-22 decorations have a part that moves. `motion` gives its box, `seconds` for one full round, `amount`, and for some `pivot` (`top` or `bottom`, the edge that stays still).
+23 decorations have a part that moves. `motion` gives its box, `seconds` for one full round, `amount`, and for some `pivot` (`top` or `bottom`, the edge that stays still).
 
 | Kind | What it does | `amount` |
 |---|---|---|
-| `sway` | cloth, feathers, branches lean from side to side | degrees to each side |
+| `sway` | cloth, feathers, branches lean from side to side, more the farther from the pivot | degrees to each side |
 | `swing` | hangs and swings from its top | degrees to each side |
 | `rock` | the whole thing rocks on its foot | degrees to each side |
 | `bob` | floats up and down | % of the picture's height, up and down |
-| `turn` | a wheel seen from the front turns; the circle with the shorter side of the box as its width | 360 |
+| `turn` | a wheel seen from the front turns round its middle | 360, or -360 for the other way |
 
-The part is not a picture of its own: a shader moves the pixels inside the box (the page does it with cut-outs of the same picture). Parts that would need drawings of their own, such as the music box's dancers, the chess pieces, the brass planets, the fish or the songbirds, stand still for now: only light plays on them.
+**Never cut a moving part out of the finished picture along a box or a circle** (3794: "the circle cut is wrong"). There are two ways:
 
-## The company's flag on two of them
+1. **A drawing of its own** (`motion` has `part` and `still`): Little Water Wheel, Golden Sunrise, Golden Pendulum Clock, Wheel of Fortune. From back to front: `<id>--still.webp`, the part at its box (behind the still picture when `behind` is true), and `<id>--front.webp` if named, which covers the part again (the water the wheel dips into, the pointer of the Wheel of Fortune). `<id>.webp` is the whole thing at rest, for the chest and the lists.
+2. **A soft bend** (all others): a shader moves the picture's own pixels, fully inside the box and fading out to nothing within 6% of the picture's height around it, so there is no edge. The page's shader (`WARP` in E-0740 `page8.py`, 12 lines) can be taken over as it is.
 
-Company Banner and Company Fireplace have a bare rod. `flag`: the middle of the rod and the cloth's width; hang the player's own banner there as on any rod ([flag-art.md](flag-art.md)).
+Parts that would need drawings of their own, such as the music box's dancers, the chess pieces, the brass planets, the fish or the songbirds, stand still for now: only light plays on them.
+
+## The spotlight's beam
+
+`beam`, on the Spotlight only: where it starts (`x`, `y`), `angle` in degrees (0 = to the right, -90 = straight up), `length` as a share of the picture's height, its width at the lens and at the far end (`from`, `to`, shares of the length) and its colour. It is light, soft at the edges and fading to nothing, over the room and the people in it.
+
+## Flipping left/right
+
+The player can flip every decoration when placing it, and later (3794). It is kept with the slot. Mirrored are the picture with all its parts and their movement, `foot` (1 - `foot`), every effect's `x` (1 - `x`) and the beam (`x` and angle). **The company's flag is not:** it hangs at the mirrored place and is itself never mirrored.
+
+## The company's flag on one of them
+
+Company Banner has a bare rod. `flag`: the middle of the rod and the cloth's width; hang the player's own banner there as on any rod ([flag-art.md](flag-art.md)).
 
 ## Drawing one again, or a new one
 
 1. The concept, one plain sentence, in E-0740 `list.txt` (or `skills.txt`); its name, effects and motion in `game.txt`; its tab in `tabs.py`.
 2. `table.py sheets` writes the prompts: nine on a square sheet. **Nine, not five:** larger drawings came out too sharp beside the people (3774).
 3. **The line:** "solid near-black outlines, slim and even, only a little thicker around the outer silhouette". `linecheck.py` measures it: 3 to 4 px outside and about 2 inside, at the size seen (3786). The people have 5; the designer chose the slimmer line for decorations.
-4. `draw.sh`, then `finish.py cut`, `look`, `points`, then `export.py`, which writes the game's files. Never edit those by hand.
+4. `draw.sh`, then `finish.py cut`, `look`, `points`, for a wheel, a pendulum or the like `layers.py` (the part is drawn alone, seen exactly from the front), then `export.py`, which writes the game's files. Never edit those by hand.
 5. What makes a good one: something people would love to have in their room; no joke or souvenir of the deed (3772); a goal gives an everyday thing (3785), an enemy's achievement a thing in that enemy's own style, a skill's achievement the legend of that trade (3778).
 
 ## All 157
@@ -183,7 +198,7 @@ Written by E-0740 `doctable.py` from `decorations.json`; change it there. The na
 | Sorry, Grandfather | Totem Pole | A tall painted totem pole, small spirit lights around it. | one | room, wall |
 | Slept in a Tent | Dream Catcher | A big dream catcher of feathers and glowing beads on a wooden frame. | one | room, wall |
 | the Right Form | Dragon Lanterns | Red paper lanterns hanging from a pole carved like a dragon. | unlimited | room, wall |
-| Stole the Show | Lantern Palm | A palm tree in a pot, hung with colorful lanterns. | unlimited | room |
+| Stole the Show | Spotlight | A red and golden theatre spotlight, throwing a beam of light. | unlimited | room, wall |
 | Everyone’s a Critic | Gargoyle Fountain | A stone gargoyle spouting water into a basin. | one | room |
 | Overdressed | Elven Light Tree | A slender silver tree whose leaves are little lights. | one | room, wall |
 | Stand Up Straight | Goblin War Drum | A huge goblin war drum of painted hide, small torches around its rim. | one | room |
@@ -212,7 +227,7 @@ Written by E-0740 `doctable.py` from `decorations.json`; change it there. The na
 | Never Good at It | Mountain Pine | A strong little pine growing out of bare rock. | one | room |
 | Late Bloomer | Moonflower | A tall white moonflower that has just opened. | one | room, wall |
 | the Genius | Rainbow Prism | A great glass prism that turns a ray of light into a rainbow. | one | room, wall |
-| Twenty years of service | Company Fireplace | A white marble fireplace with a roaring fire and the company’s banner over it. | one | room |
+| Twenty years of service | Golden Pendulum Clock | A tall carved clock with a golden sun and moon on its face, its pendulum always swinging. | one | room, wall |
 | Nowhere to Run | Lonely Portal | A stone gate standing all alone, a whirl of blue light in it. | one | room |
 | the Big Speech | Golden Organ | A small organ with golden pipes that plays by itself. | one | room |
 | Had a Thought | Little Lighthouse | A little stone lighthouse, its light always turning. | one | room, wall |
