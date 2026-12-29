@@ -39,4 +39,4 @@ Every one of the 251 screens can be reached; the browser test has no errors at 1
 
 ## Verdict
 
-Waits for the designer's own click through.
+The designer clicked through on 2026-12-29: their notes, word for word, are in [notes.md](notes.md) (point 3666), with what is done of them. The page keeps notes only in the reader's own browser: they have to be copied out (My notes, Copy all).
