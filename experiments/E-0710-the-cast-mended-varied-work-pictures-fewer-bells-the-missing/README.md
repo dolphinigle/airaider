@@ -161,3 +161,5 @@ D-1103 point 3602. 210 men and 41 women change body, 20 mature women are new (12
 - 20 sheets by chance (`sheetlook.py`): no missing or extra limb.
 - `milder.py`: eight sheets and one splash the image tool refused (`safety_violations`: sexual, violence, self-harm) have truly milder scenes.
 - `after_reset.sh`: the 12 splashes, then the rest of the run. The refused ones are in the plan by themselves.
+
+**The words in every row (29 December 2026, point 3665).** `round_belly.py` (242 Beefy men), `heavy_rows.py` (240 Burly, 62 Chubby), `apply_plump.py` (33 Plump women) and `sprite_belly.py` (the sprite sheets' lines) put the final words into the tables, so any session may read a row's `bodyText`. `count_old.py` counts the finished pictures drawn with the old words: 535 men (239 Beefy, 237 Burly, 59 Chubby), 501 of them with a sprite sheet; `raw/hold.json` keeps the other 34 out of the run until the designer says whether they are redrawn.
