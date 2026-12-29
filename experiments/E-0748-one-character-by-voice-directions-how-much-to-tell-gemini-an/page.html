@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>One voice, directed</title>
+<meta name="claude:search" content="A listening page for one game character, a proud and prickly young woman: the same lines spoken with four kinds of voice direction, wordless sounds asked for in four ways, and her twelve clips. Every direction is written beside its clip.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700;800&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17191c);--ink:light-dark(#1c1d20,#ecebe6);--dim:light-dark(#5b5e66,#a9abb0);--line:light-dark(#d9dade,#363a40);--top:#1f4a4a;--say:light-dark(#e9f1f0,#22302f);--hot:light-dark(#0f6a66,#8fd6cf)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.4 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--top);color:#fff;padding:24px max(4vw,16px) 20px}h1{font:800 clamp(30px,5vw,44px)/1.05 Alegreya,Georgia,serif;margin:0 0 6px}header p{margin:0;max-width:74ch;color:#d3e6e4}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:9px max(4vw,16px);display:flex;gap:6px;flex-wrap:wrap}
+nav a{font-weight:700;min-height:44px;padding:9px 13px;border:1px solid var(--line);border-radius:6px;color:var(--ink);text-decoration:none}nav a[aria-current]{background:var(--top);color:#fff}
+main{padding:4px max(4vw,16px) 70px;max-width:1240px;margin:auto}.lead{margin:20px 0 6px;max-width:74ch}h2{font:700 22px/1.2 Alegreya,serif;margin:22px 0 6px}
+.g{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:0 18px;border-bottom:1px solid var(--line);padding-bottom:16px}.c p{margin:6px 0 0;color:var(--dim);font-size:16px}.c b{display:block;font-weight:500;color:var(--dim);font-size:15px;margin-bottom:4px}
+button{font:700 16px "Alegreya Sans",sans-serif;min-height:44px;width:100%;padding:6px 12px;border:1px solid var(--line);border-radius:6px;background:var(--say);color:var(--ink);cursor:pointer;text-align:left;display:flex;justify-content:space-between;gap:8px;align-items:center}button i{font-style:normal;font-weight:400;color:var(--dim);white-space:nowrap}
+button.on{background:var(--hot);color:var(--bg)}button.on i{color:inherit}:focus-visible{outline:3px solid var(--hot);outline-offset:1px}.all{width:auto;display:inline-flex;margin:4px 6px 0 0}
+[hidden]{display:none!important}@media(max-width:820px){.g{grid-template-columns:1fr 1fr;gap:14px}}@media(max-width:460px){.g{grid-template-columns:1fr}}
+</style></head><body><header><h1>One voice, directed</h1><p>The tsundere. No tags inside her lines; under each button is the exact direction it was given. First takes, nothing picked.</p></header>
+<nav aria-label="Parts" id="nav"></nav><main id="out"></main>
+<script>{
+const D=/*DATA*/,$=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const B={},au=new Audio();let list=[],live=null;const load=t=>B[t]??=fetch(t+'.json').then(r=>r.json());
+const mark=id=>document.querySelectorAll('button').forEach(b=>b.classList.toggle('on',!!id&&b.dataset.id===id));
+async function next(){const x=list.shift();if(!x){live=null;return mark()}mark(x.id);const c=(await load(x.t))[x.id];if(!c)return next();au.src='data:audio/mpeg;base64,'+c;au.play().catch(()=>mark())}
+au.onended=()=>setTimeout(()=>{if(live)next()},list.length?350:0);const stop=()=>{au.pause();list=[];live=null;mark()};
+function tab(){const t=D.find(t=>'#'+t.id===location.hash)||D[0];stop();$('nav').innerHTML=D.map(x=>`<a href="#${x.id}"${x===t?' aria-current="page"':''}>${e(x.name)}</a>`).join('');
+ $('out').innerHTML=`<p class="lead">${e(t.lead)}</p>${t.cols.map((c,i)=>`<button class="all" data-all="${i}">Play all: ${e(c)}</button>`).join('')}`+t.rows.map(r=>`<h2>${e(r.name)}</h2><div class="g" style="--n:${t.cols.length}">${r.c.map((x,i)=>`<div class="c"><b>${e(t.cols[i])}</b>${x.s?`<button data-id="${x.id}"><span>${e(x.text)}</span><i>${x.s.toFixed(1)} s</i></button>`:'not made'}<p>${e(x.dir)}</p></div>`).join('')}</div>`).join('');
+ $('out').onclick=v=>{const b=v.target.closest('button');if(!b)return;const k=b.dataset.id||'all'+b.dataset.all;if(live===k)return stop();stop();live=k;list=b.dataset.id?[{t:t.id,id:k}]:t.rows.map(r=>r.c[b.dataset.all]).filter(x=>x.s).map(x=>({t:t.id,id:x.id}));next()};load(t.id)}
+addEventListener('hashchange',()=>{tab();scrollTo(0,0)});tab()}</script></body></html>

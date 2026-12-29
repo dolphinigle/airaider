@@ -37,16 +37,17 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B18 | **Voices for the new personalities:** 13 of mercs, 3 of thralls, the missing gender of three older ones, and the berserker | 36 sets | the lines are written; waits for the designer: which voice model (a trial is proposed), then recording ([E-0745](../experiments/E-0745-voices-for-the-13-new-personalities-3-new-dispositions-and-3/README.md)) |
+| B18 | **Voices:** every set recorded anew with Gemini 3.8 (point 3810), with 36 new ones: 13 personalities of mercs, 3 of thralls, the missing gender of three older ones, the berserker | about 381 sets | how to direct a line is on trial with one character ([E-0748](../experiments/E-0748-one-character-by-voice-directions-how-much-to-tell-gemini-an/README.md)); then the lines of all sets are made to fit and recorded; [voices.md](design/voices.md) |
+| B36 | **Enemy noises made with Gemini too:** battle cries, threats, hurt and death cries of orcs, goblins, demons and beasts | to settle | an idea of the designer (pt 3811), after B18; today's cries are library sounds ([sound.md](design/sound.md)) |
 
 ### Data
 
 | | What | How many | Where it stands |
 |---|---|---|---|
 | B30 | **The archetypes in the rules:** the traits that deal all 165, and what each is as a thrall; then lines, voices and faces for Protector and Snitch, and new ones for Enduring and Still in charge (pt 3813) | 165; 4 | proposed, waits for the designer: https://claude.ai/artifact/Vkqgr1d93cpp2iF79Cz24X ([E-0746](../experiments/E-0746-which-traits-lead-to-the-13-new-personalities-and-the-dispos/README.md)) |
-| B32 | **Effect marks on the unit pictures:** where effects, trails and shots start | 6,212 merc and thrall sheets, 4,608 enemies, 72 envoys | *in work*: mercs and thralls (E-0738, folder 1's E-0737); then the enemies, then the envoys; [effect-points.md](design/effect-points.md) |
-| B33 | **Effect marks on the places:** the table says which, one look says where | 4,320 quest rooms, 438 fort rooms and front pieces, 85 in other seasons, 6 foyers of the reveal, title and world map, the last of the 14 lands | rooms and foyers: full run on since 29 December (E-0744 `bulk.py`, point 3807); title, world map and lands to do |
-| B34 | **The curios' effects by the table:** what moves before and after, what each skill sets off; clears the false "breath" and "glint" marks | 4,680 | full run on, after the rooms (E-0744) |
+| B32 | **Effect marks on the unit pictures:** where effects, trails and shots start | 6,212 merc and thrall sheets, 4,608 enemies, 72 envoys | *in work*: mercs and thralls (E-0738, folder 1's E-0737); envoys and enemies: full run on since 29 December (E-0744 `bulk_units.py`, point 3811); [effect-points.md](design/effect-points.md) |
+| B33 | **Effect marks on the places:** the table says which, one look says where | 4,320 quest rooms, 438 fort rooms and front pieces, 85 in other seasons, 6 foyers of the reveal, title and world map, the last of the 14 lands | rooms: full run on since 29 December (E-0744 `bulk.py`, point 3811); the foyers done by hand; title, world map and lands to do |
+| B34 | **The curios' effects by the table:** what moves before and after, what each skill sets off; clears the false "breath" and "glint" marks | 4,680 | strict rule accepted (point 3814), full run queued behind the rooms (E-0744 `bulk.py curio`) |
 | B35 | **All marks in one data form,** old names turned into the new ones | every set above, and the 157 decorations | the form is written: [particles.md](design/particles.md) section 8; the converter when a set is finished |
 
 ## C. Future work
@@ -92,6 +93,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C21 | **The land round the fort in Godot:** the finished pictures (assets `v6/land`) moving in depth, running water, snow, rain, sandstorm, blizzard and falling ash, lights in the cities at night, ships and birds; and the Gate view for the squad's return | [land-and-sky.md](design/land-and-sky.md) (pts 3086, 3406); every step in E-0700's [HOWTO.md](../experiments/E-0700-the-land-round-the-fort-for-v6-ground-background-and-weather/HOWTO.md) |
 | C41 | **Decorations in the fort:** 157, won by goals and achievements; a slot in every room and in front of every wall between two rooms (the wall turns plain), unlimited copies of some, flipped left/right by the player, a moving effect on each | drawn, with their data in the assets repo `v6/decorations`; everything to know: [decorations.md](design/decorations.md) (pts 3785, 3790, 3797); the water wheel needs real moving water |
 | C42 | **The effects in Godot:** 59 kinds, the attacks with their elements, abilities, mods, enemy traits, battle items, weather, footsteps, building, moments | the list is final (pt 3796) and every look is described in words: [particles.md](design/particles.md) sections 2, 3, 5 and 7. One fight and one room first, moving, for the designer's eye; then the rest |
+| C43 | **Making a unit's own voice in the game's menu,** paid from the same AI credit as texts and pictures | the designer, pt 3812; FT-176: [voices.md](design/voices.md), [ai-credit.md](design/ai-credit.md), [unit-redraw.md](design/unit-redraw.md) |
 
 ### To release
 
