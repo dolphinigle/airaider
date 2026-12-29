@@ -4,10 +4,10 @@
 
 ## What a set is
 
-- **A set for every personality and disposition, him and her:** 383 sets, 51 clips each, 25 kinds of noise (points 3826, 3828, 3833, 3834, 3837). The kinds, where each is used and how often: [`noises.py`](../../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/noises.py) in E-0749. Page: https://claude.ai/artifact/FcBcK6gW4qDBqBZcP5Ddnz.
+- **A set for every personality and disposition, him and her:** 383 sets, 50 clips each, 25 kinds of noise (points 3826, 3828, 3833, 3834, 3837). The kinds, where each is used and how often: [`noises.py`](../../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/noises.py) in E-0749. Page: https://claude.ai/artifact/FcBcK6gW4qDBqBZcP5Ddnz.
 - **Dialogue (18 kinds, 32 clips), as in Fire Emblem Awakening:** one clip as somebody starts to speak, none for the rest. It is chosen by what the line does (asking, agreeing, annoyed, worried, "leave it to me"), so it is **generic**: it must fit in front of any line of that kind.
 - **Answers to the player (3 kinds, 9 clips):** hello, given a job, sent on a quest. These are little lines of their own, as much in character as can be. A gift plays Thankful; clicking again and again plays Annoyed.
-- **Fights (4 kinds, 10 clips):** Attack and Hurt are noises; Attacking (the big move, and in dialogue) and Knocked out are words.
+- **Fights (4 kinds, 9 clips):** Attack and Hurt are noises; Attacking (the big move, and in dialogue) and Knocked out are words; Knocked out is one clip, a last line.
 - **Turned down:** a fight begins, a friend falls, we won, hit hard, nearly beaten, goodbye, first meeting, clicked too often, proud.
 - **How each of the 383 sounds** is in [archetypes.md](archetypes.md), "Voice, him / her" (`voices.txt` in E-0749). **Not accepted yet.**
 - **A voice is made from its description,** never picked from a stock list, and kept by its id. Google keeps 200 a project, each for a year after its last use, so a set is recorded soon after its voice is made.

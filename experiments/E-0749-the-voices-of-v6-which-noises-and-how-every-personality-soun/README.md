@@ -49,4 +49,6 @@ The designer, 2026-12-29 (D-1103 point 3824): "pls propose in that artifact ALL 
 
 **Round 6** (`sets.txt`; `sets.py voices`, `send`, `get`): three whole sets by the settled rules, written from their entries: the grump (him), Still in charge (him), Defiant (her); 153 clips, voices made from `voices.txt` as they stand. A tab each on the page. All 153 made, $0.0191 for the sound (about $0.006 a set), none silent, 0.2 to 3.2 s; the words heard are right in nearly all. To listen to: the grump's "Oy." (heard as "Hi") and "Oh. It's you." (garbled for the second Gemini), Defiant's "Listen.". Waits for the designer's ear.
 
+Knocked out is one clip (point 3838): 50 a set.
+
 After it is heard: the principles are final, then the lines of all the others.

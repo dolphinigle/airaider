@@ -30,7 +30,7 @@ N = [
   ('Attack', 0, 'Their own blow', 'Constantly: 3 blows in 10', 3, [('Hah!', 'attacking an enemy'), ('Yah!', 'attacking an enemy'), ('Hyah!', 'attacking an enemy')]),
   ('Attacking', 1, 'Words: their big move, with their picture across the screen; and in a dialogue, as they go for somebody', 'Often: every big move', 2, [('Take this!', 'attacking an enemy'), ('Here I come!', 'attacking an enemy')]),
   ('Hurt', 0, 'A blow lands on them', 'Constantly: half of the blows', 3, [('Ngh!', 'hit by an enemy'), ('Agh!', 'hit by an enemy'), ('Gah!', 'hit by an enemy')]),
-  ('Knocked out', 1, 'They fall: a short last line in words, as in Fire Emblem Awakening', 'Rare: every time', 2, [("This isn't... over...", 'struck down by an enemy'), ('Not... like this...', 'struck down by an enemy')]),
+  ('Knocked out', 1, 'They fall: a short last line in words, as in Fire Emblem Awakening', 'Rare: every time', 1, [("This isn't... over...", 'struck down by an enemy')]),
  ]),
 ]
 C = [r for g in N for r in g[2] if r[1] < 2]; CLIPS = sum(r[4] for r in C); KINDS = len(C)
