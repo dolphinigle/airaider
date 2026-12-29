@@ -13,6 +13,10 @@
    "Hurt": "It's only a small cut. Is everybody else all right?",
    "A win": "We all came home. That's what I wanted.",
    "At the fort": "I made tea. There's enough for everyone."
+  },
+  "voice": {
+   "man": "A man in his thirties with a soft, warm voice, unhurried and kind.",
+   "woman": "A woman in her twenties with a soft, warm voice, unhurried and kind, a light Southern accent."
   }
  },
  "innocent": {
@@ -29,6 +33,10 @@
    "Hurt": "He said he wouldn't hit me. He promised.",
    "A win": "We won! Can we be friends with them now?",
    "At the fort": "Someone told me the moon is made of cheese. Is it?"
+  },
+  "voice": {
+   "man": "A man in his early twenties with a clear, open voice, trusting and easily delighted.",
+   "woman": "A woman in her early twenties with a light, clear voice, trusting and easily delighted."
   }
  },
  "gentle giant": {
@@ -45,6 +53,10 @@
    "Hurt": "It takes more than that. Don't worry.",
    "A win": "I didn't hurt them too badly, did I?",
    "At the fort": "A bird sat on my arm all evening. So I sat still."
+  },
+  "voice": {
+   "man": "A man in his thirties with a low, soft voice, slow and careful, a little shy.",
+   "woman": "A woman in her thirties with a low, warm voice, slow and careful, a little shy."
   }
  },
  "team mom/dad": {
@@ -61,6 +73,10 @@
    "Hurt": "Never mind me. Who else is bleeding?",
    "A win": "Well done, all of you. Now wash your hands.",
    "At the fort": "Bed, the lot of you. I won't say it twice."
+  },
+  "voice": {
+   "man": "A man in his forties with a warm, fatherly voice, a little stern, always fussing.",
+   "woman": "A woman in her forties with a warm, motherly voice, a little stern, always fussing."
   }
  },
  "onee-san": {
@@ -77,6 +93,9 @@
    "Hurt": "Ara... how careless of me. Don't look so worried.",
    "A win": "Well done. Come here, let me pat your head.",
    "At the fort": "Tired? You can rest your head on my lap."
+  },
+  "voice": {
+   "woman": "A woman in her late twenties with a smooth, mellow voice, slow and amused, gently teasing."
   }
  },
  "big brother": {
@@ -93,6 +112,9 @@
    "Hurt": "Ow. All right, that one was my own fault.",
    "A win": "That's how it's done! You did great.",
    "At the fort": "Arm wrestle? Loser does the dishes."
+  },
+  "voice": {
+   "man": "A man in his late twenties with a friendly, easy voice, a smile in it, relaxed."
   }
  },
  "daddy": {
@@ -109,6 +131,9 @@
    "Hurt": "I'm fine, kiddo. Go check on the others.",
    "A win": "I'm proud of you. All of you.",
    "At the fort": "It's late, kiddo. Put the lamp out and sleep."
+  },
+  "voice": {
+   "man": "A man in his forties with a deep, warm voice, calm and sure, fatherly."
   }
  },
  "nice guy/girl": {
@@ -125,6 +150,10 @@
    "Hurt": "I'm okay. Maybe a little help standing up?",
    "A win": "Great work, everyone. I'll carry the packs home.",
    "At the fort": "You two, stop fighting. You're both a bit right."
+  },
+  "voice": {
+   "man": "A man in his twenties with a pleasant, friendly voice, warm and helpful.",
+   "woman": "A woman in her twenties with a pleasant, friendly voice, warm and helpful."
   }
  },
  "yamato nadeshiko": {
@@ -141,6 +170,9 @@
    "Hurt": "Forgive me. I was a little careless.",
    "A win": "I am glad everyone is safe. Shall I make tea?",
    "At the fort": "Welcome home. I kept your supper warm."
+  },
+  "voice": {
+   "woman": "A woman in her twenties with a gentle, graceful voice, soft and polite, quietly firm."
   }
  },
  "gentleman": {
@@ -157,6 +189,9 @@
    "Hurt": "A fair hit. My compliments to him.",
    "A win": "Well fought, everyone. Do see to their wounded.",
    "At the fort": "After you, please. I insist."
+  },
+  "voice": {
+   "man": "A man in his forties with a polished, cheerful voice, courteous, a light British accent."
   }
  },
  "saint": {
@@ -173,6 +208,10 @@
    "Hurt": "I forgive him. Is he hurt too?",
    "A win": "Bring their wounded in as well. They're in pain.",
    "At the fort": "I gave my blanket away. They looked so cold."
+  },
+  "voice": {
+   "man": "A man in his fifties with a calm, kind voice, unhurried and at peace.",
+   "woman": "A woman in her thirties with a calm, gentle voice, unhurried and at peace."
   }
  },
  "silent protector": {
@@ -189,6 +228,10 @@
    "Hurt": "It hit me. Not you. That's fine.",
    "A win": "Everyone's here. I counted.",
    "At the fort": "Go to sleep. I'm awake."
+  },
+  "voice": {
+   "man": "A man in his thirties with a low, quiet voice, sparing with words, watchful.",
+   "woman": "A woman in her thirties with a low, quiet voice, sparing with words, watchful."
   }
  },
  "the reliable one": {
@@ -205,6 +248,10 @@
    "Hurt": "I can still walk. Let's get everyone home.",
    "A win": "Good. That went the way it should.",
    "At the fort": "I locked the gate and fed the horses."
+  },
+  "voice": {
+   "man": "A man in his thirties with a level, solid voice, plain and steady.",
+   "woman": "A woman in her thirties with a level, clear voice, plain and steady."
   }
  },
  "scary softie": {
@@ -221,6 +268,10 @@
    "Hurt": "It's nothing. Did the dog get away safe?",
    "A win": "I'm not crying. There's dust in my eye.",
    "At the fort": "It's not my kitten. It just sleeps on me."
+  },
+  "voice": {
+   "man": "A man in his forties with a rough, gravelly voice, gruff, with something soft under it.",
+   "woman": "A woman in her thirties with a husky, gruff voice, with something soft under it."
   }
  },
  "deredere": {
@@ -237,6 +288,10 @@
    "Hurt": "Ouch! A hug would help. Just saying.",
    "A win": "I knew it! I love this company!",
    "At the fort": "Tell me about your day. All of it!"
+  },
+  "voice": {
+   "man": "A man in his twenties with a bright, warm voice, open and full of affection.",
+   "woman": "A woman in her twenties with a bright, sweet voice, open and full of affection."
   }
  },
  "inudere": {
@@ -253,6 +308,10 @@
    "Hurt": "I still did well, though? A little bit?",
    "A win": "I did well, right? Will you pat my head?",
    "At the fort": "I waited by the gate until you came back."
+  },
+  "voice": {
+   "man": "A man in his early twenties with an eager, light voice, quick and hopeful, always wanting praise.",
+   "woman": "A woman in her early twenties with an eager, sweet voice, quick and hopeful, always wanting praise."
   }
  },
  "country soul": {
@@ -269,6 +328,10 @@
    "Hurt": "It's nothing. Our old goat kicks harder than that.",
    "A win": "Well done, all of us. Gran won't believe this one.",
    "At the fort": "Smell that? It'll rain by morning."
+  },
+  "voice": {
+   "man": "A man in his thirties with a warm, easy voice, sunny and sensible, a Southern accent.",
+   "woman": "A woman in her twenties with a warm, easy voice, sunny and sensible, a Southern accent."
   }
  },
  "beast friend": {
@@ -285,6 +348,10 @@
    "Hurt": "He only bit me because he was scared. Good boy.",
    "A win": "We won! Are the horses all right?",
    "At the fort": "There's a fox in my bed. She was cold."
+  },
+  "voice": {
+   "man": "A man in his twenties with a gentle, happy voice, as if talking to a dog he loves.",
+   "woman": "A woman in her twenties with a gentle, happy voice, as if talking to a dog she loves."
   }
  },
  "workaholic": {
@@ -301,6 +368,10 @@
    "Hurt": "I can still use the other hand.",
    "A win": "Good. What's next?",
    "At the fort": "I can't sleep with the shelf half finished."
+  },
+  "voice": {
+   "man": "A man in his thirties with a brisk, sincere voice, busy, always on to the next thing.",
+   "woman": "A woman in her thirties with a brisk, clear voice, busy, always on to the next thing."
   }
  },
  "earnest rookie": {
@@ -317,6 +388,10 @@
    "Hurt": "Again! I can still go again!",
    "A win": "I did it! I actually did it!",
    "At the fort": "Will you show me that move one more time?"
+  },
+  "voice": {
+   "man": "A man in his early twenties with a strong young voice, eager and determined, a little too loud.",
+   "woman": "A woman in her early twenties with a clear young voice, eager and determined, a little too loud."
   }
  },
  "rookie": {
@@ -333,6 +408,10 @@
    "Hurt": "Is it supposed to hurt this much?",
    "A win": "That was us? We won? What happens now?",
    "At the fort": "Can I sit here? Or is this somebody's chair?"
+  },
+  "voice": {
+   "man": "A man in his early twenties with a young, unsure voice, polite and nervous.",
+   "woman": "A woman in her early twenties with a light, unsure voice, polite and nervous."
   }
  },
  "idealist": {
@@ -349,6 +428,10 @@
    "Hurt": "They were only scared. I'm not angry with them.",
    "A win": "You see? Things can get better.",
    "At the fort": "What if every village had its own school?"
+  },
+  "voice": {
+   "man": "A man in his twenties with a bright, hopeful voice, sincere, easily carried away.",
+   "woman": "A woman in her twenties with a clear, hopeful voice, sincere, easily carried away."
   }
  },
  "hero worshipper": {
@@ -365,6 +448,10 @@
    "Hurt": "You would have dodged that. I need to train more.",
    "A win": "Did you see? I did it just like you!",
    "At the fort": "I cut my hair like yours. Do you like it?"
+  },
+  "voice": {
+   "man": "A man in his early twenties with a breathless, excited voice, full of admiration.",
+   "woman": "A woman in her early twenties with a breathless, excited voice, full of admiration."
   }
  },
  "loyal retainer": {
@@ -381,6 +468,10 @@
    "Hurt": "I have failed you. It will not happen twice.",
    "A win": "The honour is yours. I only did my part.",
    "At the fort": "I will keep watch until you sleep."
+  },
+  "voice": {
+   "man": "A man in his forties with a grave, formal voice, measured and devoted.",
+   "woman": "A woman in her thirties with a composed, formal voice, measured and devoted."
   }
  },
  "blind loyalist": {
@@ -397,6 +488,10 @@
    "Hurt": "I held on because you said to hold.",
    "A win": "You said we'd win, so we won.",
    "At the fort": "You haven't given me an order since lunch."
+  },
+  "voice": {
+   "man": "A man in his twenties with a crisp, ready voice, a soldier who never doubts an order.",
+   "woman": "A woman in her twenties with a crisp, ready voice, a soldier who never doubts an order."
   }
  },
  "by-the-book": {
@@ -413,6 +508,10 @@
    "Hurt": "I followed the plan. The plan was wrong.",
    "A win": "Done as ordered. I'll write the report.",
    "At the fort": "Lamps go out at ten. It's on the board."
+  },
+  "voice": {
+   "man": "A man in his forties with a dry, correct voice, stiff and exact, a British accent.",
+   "woman": "A woman in her thirties with a neat, correct voice, stiff and exact, a British accent."
   }
  },
  "doormat": {
@@ -429,6 +528,10 @@
    "Hurt": "Sorry. I think I bled on your boots.",
    "A win": "Oh, no, you take the credit. Really.",
    "At the fort": "I'm washing everyone's socks tonight. No, it's fine."
+  },
+  "voice": {
+   "man": "A man in his twenties with a mild, soft voice, quick to agree, apologetic.",
+   "woman": "A woman in her twenties with a small, soft voice, quick to agree, apologetic."
   }
  },
  "klutz": {
@@ -445,6 +548,10 @@
    "Hurt": "Oops. That wasn't them. I hit myself.",
    "A win": "We won! And I only fell over once!",
    "At the fort": "Don't come in! There's soup on the floor."
+  },
+  "voice": {
+   "man": "A man in his twenties with a light, flustered voice, well-meaning, always a little out of breath.",
+   "woman": "A woman in her twenties with a bright, flustered voice, well-meaning, always a little out of breath."
   }
  },
  "nerd": {
@@ -461,6 +568,10 @@
    "Hurt": "I was looking at his sword. It's really rare!",
    "A win": "That worked just like it does in the book!",
    "At the fort": "Did I eat today? I was reading. What day is it?"
+  },
+  "voice": {
+   "man": "A man in his twenties with a slightly nasal voice, fast and excited, tripping over details.",
+   "woman": "A woman in her twenties with a light, slightly nasal voice, fast and excited, tripping over details."
   }
  },
  "brainwashed": {
@@ -477,6 +588,10 @@
    "Hurt": "It hurts. That is...fine.",
    "A win": "We have...won. I will smile now.",
    "At the fort": "I like...the rain. Is that...allowed?"
+  },
+  "voice": {
+   "man": "A man in his thirties with a pleasant, empty voice, flat and slow.",
+   "woman": "A woman in her twenties with a pleasant, empty voice, flat and slow."
   }
  },
  "reformed villain": {
@@ -493,6 +608,10 @@
    "Hurt": "In the old days, I'd have his head for this.",
    "A win": "We won, and nobody begged for mercy! Is that normal?",
    "At the fort": "I helped an old lady today. She only screamed a little."
+  },
+  "voice": {
+   "man": "A man in his forties with a dark, rich voice, trying hard to sound friendly, a British accent.",
+   "woman": "A woman in her thirties with a dark, silky voice, trying hard to sound friendly, a British accent."
   }
  },
  "dandere": {
@@ -509,6 +628,10 @@
    "Hurt": "...It's not so bad. Really.",
    "A win": "...We did well. I think.",
    "At the fort": "...The grey horse likes you. I can tell."
+  },
+  "voice": {
+   "man": "A man in his twenties with a very quiet, gentle voice, shy, slow to begin.",
+   "woman": "A woman in her twenties with a very quiet, sweet voice, shy, slow to begin."
   }
  },
  "shrinking violet": {
@@ -525,6 +648,10 @@
    "Hurt": "It's nothing. You don't have to look at it...",
    "A win": "Oh. That was me? No, I don't think so...",
    "At the fort": "Um, I ate in the kitchen. The table looked full..."
+  },
+  "voice": {
+   "man": "A man in his twenties with a thin, soft voice, hesitant, trailing off.",
+   "woman": "A woman in her twenties with a tiny, breathy voice, hesitant, trailing off."
   }
  },
  "hajidere": {
@@ -541,6 +668,10 @@
    "Hurt": "Don't hold my hand! I mean, you can.",
    "A win": "S-stop praising me! My face is burning!",
    "At the fort": "You saved me a seat? M-me? I have to go!"
+  },
+  "voice": {
+   "man": "A man in his twenties with a friendly, ordinary voice that gets flustered easily.",
+   "woman": "A woman in her twenties with a friendly, sweet voice that gets flustered easily."
   }
  },
  "recluse": {
@@ -557,6 +688,10 @@
    "Hurt": "I'll be in my room. For a week.",
    "A win": "Good. Can we go home now?",
    "At the fort": "I left some soup at your door. Don't mention it."
+  },
+  "voice": {
+   "man": "A man in his thirties with a low, mumbling voice, awkward and dry.",
+   "woman": "A woman in her thirties with a low, mumbling voice, awkward and soft."
   }
  },
  "coward": {
@@ -573,6 +708,10 @@
    "Hurt": "I'm dying! Oh. It's just a scratch.",
    "A win": "Is it over? Can I come out now?",
    "At the fort": "I counted the steps from my bed to the gate."
+  },
+  "voice": {
+   "man": "A man in his thirties with a thin, quick voice, nervous and pleading.",
+   "woman": "A woman in her twenties with a high, quick voice, nervous and pleading."
   }
  },
  "nervous wreck": {
@@ -589,6 +728,10 @@
    "Hurt": "I knew it! I said so! I said so this morning!",
    "A win": "We won? Are you sure? Did you check?",
    "At the fort": "I can't sleep. The roof is making that sound again."
+  },
+  "voice": {
+   "man": "A man in his thirties with a tight, jumpy voice, hurried and anxious.",
+   "woman": "A woman in her thirties with a tight, jumpy voice, hurried and anxious."
   }
  },
  "paranoid": {
@@ -605,6 +748,10 @@
    "Hurt": "Somebody told them. Think about it.",
    "A win": "Too easy. What did they want us to see?",
    "At the fort": "Who moved my cup?"
+  },
+  "voice": {
+   "man": "A man in his forties with a low, dry voice, hushed and suspicious.",
+   "woman": "A woman in her thirties with a low, sharp voice, hushed and suspicious."
   }
  },
  "superstitious": {
@@ -621,6 +768,10 @@
    "Hurt": "I knew it. I left my lucky coin at home.",
    "A win": "It's the salt I threw. You can laugh.",
    "At the fort": "Don't whistle indoors. You'll whistle up a storm."
+  },
+  "voice": {
+   "man": "A man in his fifties with a worn, worried voice, well-meaning and confiding.",
+   "woman": "A woman in her forties with a husky, worried voice, well-meaning and confiding."
   }
  },
  "reluctant hero": {
@@ -637,6 +788,10 @@
    "Hurt": "This is why I wanted to stay at home.",
    "A win": "It's done, then. Can I go back to my garden?",
    "At the fort": "One quiet evening. That's all I ask for."
+  },
+  "voice": {
+   "man": "A man in his thirties with a mild, tired voice, polite and long-suffering, a British accent.",
+   "woman": "A woman in her thirties with a mild, dry voice, polite and long-suffering, a British accent."
   }
  },
  "genki": {
@@ -653,6 +808,10 @@
    "Hurt": "I'm fine! Look, I can still jump! Ow!",
    "A win": "We did it! Again! Let's do it again!",
    "At the fort": "Who's still awake? Let's race on the stairs!"
+  },
+  "voice": {
+   "man": "A man in his twenties with a loud, sunny voice, fast and bouncing with energy.",
+   "woman": "A woman in her twenties with a ringing, sunny voice, fast and bouncing with energy."
   }
  },
  "hot-blooded": {
@@ -669,6 +828,10 @@
    "Hurt": "I'm still standing! That means it's not over!",
    "A win": "That's what happens when nobody gives up!",
    "At the fort": "How can you sleep? My heart is still on fire!"
+  },
+  "voice": {
+   "man": "A man in his twenties with a strong, passionate voice, loud and fearless.",
+   "woman": "A woman in her twenties with a strong, passionate voice, loud and fearless."
   }
  },
  "boisterous bruiser": {
@@ -685,6 +848,10 @@
    "Hurt": "Ha! Good punch! Do that again!",
    "A win": "Drinks for everyone! For them as well!",
    "At the fort": "Come on, one round! Nobody uses chairs this time!"
+  },
+  "voice": {
+   "man": "A man in his forties with a big, jolly voice, hearty and loud, a Scottish accent.",
+   "woman": "A woman in her thirties with a big, jolly voice, hearty and loud, a Scottish accent."
   }
  },
  "himbo": {
@@ -701,6 +868,9 @@
    "Hurt": "Haha! I forgot to move.",
    "A win": "We won! I didn't follow all of it, but we won!",
    "At the fort": "You looked sad, so I brought you a pie."
+  },
+  "voice": {
+   "man": "A man in his twenties with a big, sunny voice, simple and friendly, a surfer's ease."
   }
  },
  "bimbo": {
@@ -717,6 +887,9 @@
    "Hurt": "Ow! Is it my face? Tell me it's not my face!",
    "A win": "We won! Presents for everybody! I'm buying!",
    "At the fort": "Somebody said strategy to me, honey. Is it a perfume?"
+  },
+  "voice": {
+   "woman": "A woman in her twenties with a bubbly, breathy voice, sweet and excitable."
   }
  },
  "airhead": {
@@ -733,6 +906,10 @@
    "Hurt": "Something flew past my ear. Was it a bird?",
    "A win": "Did we win? I was looking at the river.",
    "At the fort": "I went to fetch water. This is a turnip."
+  },
+  "voice": {
+   "man": "A man in his twenties with a dreamy, slow voice, always a little puzzled.",
+   "woman": "A woman in her twenties with a dreamy, airy voice, always a little puzzled."
   }
  },
  "gyaru": {
@@ -749,6 +926,9 @@
    "Hurt": "My hair! He got my hair!",
    "A win": "We were so good! Like, so good!",
    "At the fort": "Sit down, I'm doing your eyes. You'll look amazing."
+  },
+  "voice": {
+   "woman": "A woman in her twenties with a bright, breezy voice, stretching her words, fashionable and friendly."
   }
  },
  "tomboy": {
@@ -765,6 +945,9 @@
    "Hurt": "Don't you dare carry me. I can walk.",
    "A win": "I got one more than you! Count them!",
    "At the fort": "Me, in a dress? Don't you dare laugh."
+  },
+  "voice": {
+   "woman": "A woman in her twenties with a boyish, sporty voice, blunt and cheerful, a light Australian accent."
   }
  },
  "dumb muscle": {
@@ -781,6 +964,10 @@
    "Hurt": "Ow. Now I hit harder.",
    "A win": "He fell down. Good.",
    "At the fort": "Door was stuck. Now there's no door."
+  },
+  "voice": {
+   "man": "A man in his thirties with a thick, slow voice, plain and good-natured.",
+   "woman": "A woman in her thirties with a husky, slow voice, plain and good-natured."
   }
  },
  "wild barbarian": {
@@ -797,6 +984,10 @@
    "Hurt": "Bah! Wolves bite harder than that!",
    "A win": "They run! Ha! Look at them run!",
    "At the fort": "What's the little shovel for? Soup?"
+  },
+  "voice": {
+   "man": "A man in his thirties with a rough, loud voice, wild and full of laughter, a Scottish accent.",
+   "woman": "A woman in her twenties with a rough, loud voice, wild and full of laughter, a Scottish accent."
   }
  },
  "joker": {
@@ -813,6 +1004,10 @@
    "Hurt": "He really cracked me up. My rib, I mean.",
    "A win": "That was a hit! Well, several hits.",
    "At the fort": "Why did the chicken join us? No, wait, listen."
+  },
+  "voice": {
+   "man": "A man in his thirties with a lively, elastic voice, always about to laugh.",
+   "woman": "A woman in her twenties with a lively, husky voice, always about to laugh, a light Scottish accent."
   }
  },
  "cloudcuckoolander": {
@@ -829,6 +1024,10 @@
    "Hurt": "I'm fine. I know the floor here now.",
    "A win": "I hid the ladder yesterday. That's why they couldn't leave.",
    "At the fort": "I've named all the stairs. Don't step on the shy one."
+  },
+  "voice": {
+   "man": "A man in his thirties with a light, cheerful voice, sure of himself and somewhere else entirely.",
+   "woman": "A woman in her twenties with a light, sing-song voice, sure of herself and somewhere else entirely."
   }
  },
  "free spirit": {
@@ -845,6 +1044,10 @@
    "Hurt": "It'll heal on the road. It always does.",
    "A win": "Good. The road's open again.",
    "At the fort": "I'm sleeping outside tonight. Look at that sky."
+  },
+  "voice": {
+   "man": "A man in his thirties with a light, easy voice, carefree, a traveller's warmth.",
+   "woman": "A woman in her twenties with a light, airy voice, carefree and warm."
   }
  },
  "thrill-seeker": {
@@ -861,6 +1064,10 @@
    "Hurt": "That was close! Feel my heart!",
    "A win": "We nearly died! That was the best part!",
    "At the fort": "Bet you've never climbed the tower at night."
+  },
+  "voice": {
+   "man": "A man in his twenties with a bright, reckless voice, restless, an Australian accent.",
+   "woman": "A woman in her twenties with a bright, reckless voice, restless, an Australian accent."
   }
  },
  "showman": {
@@ -877,6 +1084,10 @@
    "Hurt": "I fell beautifully, though. Tell me you saw it.",
    "A win": "Thank you, thank you! We're here all week!",
    "At the fort": "Who wants to see me juggle knives? Real ones!"
+  },
+  "voice": {
+   "man": "A man in his forties with a rich stage voice, grand and playful, a ringmaster.",
+   "woman": "A woman in her thirties with a rich stage voice, grand and playful, a ringmaster."
   }
  },
  "chatterbox": {
@@ -893,6 +1104,10 @@
    "Hurt": "Ow! That reminds me of my cousin's wedding!",
    "A win": "We won! I was telling him a story when he fell over!",
    "At the fort": "Are you asleep? No? Good! So, where was I?"
+  },
+  "voice": {
+   "man": "A man in his twenties with a light, friendly voice, talking very fast without a pause.",
+   "woman": "A woman in her twenties with a light, friendly voice, talking very fast without a pause."
   }
  },
  "tsundere": {
@@ -909,6 +1124,10 @@
    "Hurt": "Why are you crying? I'm the one who's hurt!",
    "A win": "You weren't terrible today. Don't make me say it again.",
    "At the fort": "It's not like I cooked it for you. Just eat it!"
+  },
+  "voice": {
+   "man": "A man in his twenties with a sharp, proud voice, clipped, quick to take offence and quick to fluster.",
+   "woman": "A woman in her twenties with a bright, sharp-edged voice, clipped, haughty and quick to take offence."
   }
  },
  "ojou-sama": {
@@ -925,6 +1144,9 @@
    "Hurt": "My sleeve! How vulgar! They shall pay for this.",
    "A win": "Ohohoho! I expected nothing less of us.",
    "At the fort": "Who made this tea? Sit. I shall teach you."
+  },
+  "voice": {
+   "woman": "A woman in her twenties with a ringing, elegant voice, haughty and gracious, an upper-class British accent."
   }
  },
  "himedere": {
@@ -941,6 +1163,9 @@
    "Hurt": "It hurts! Everyone stop and look at it!",
    "A win": "Obviously we won. I was there.",
    "At the fort": "My pillow is too flat. Bring me yours."
+  },
+  "voice": {
+   "woman": "A woman in her early twenties with a clear, imperious voice, spoiled and demanding, a British accent."
   }
  },
  "kamidere": {
@@ -957,6 +1182,10 @@
    "Hurt": "They dared to touch me? Unforgivable.",
    "A win": "Of course we won. I willed it.",
    "At the fort": "You may sit near me tonight. Be grateful."
+  },
+  "voice": {
+   "man": "A man in his thirties with a slow, majestic voice, calm and final, a British accent.",
+   "woman": "A woman in her thirties with a slow, majestic voice, calm and final."
   }
  },
  "narcissist": {
@@ -973,6 +1202,10 @@
    "Hurt": "Not the face! Is it the face? Tell me!",
    "A win": "We looked wonderful. Well, I did.",
    "At the fort": "Where's my mirror? I've missed me."
+  },
+  "voice": {
+   "man": "A man in his twenties with a silky, self-satisfied voice, in love with its own sound, a British accent.",
+   "woman": "A woman in her twenties with a silky, self-satisfied voice, in love with its own sound."
   }
  },
  "aloof prince": {
@@ -989,6 +1222,9 @@
    "Hurt": "It is of no importance. Please, carry on.",
    "A win": "A satisfactory day. My congratulations to you all.",
    "At the fort": "I would rather read alone. Thank you for asking."
+  },
+  "voice": {
+   "man": "A man in his twenties with a cool, smooth voice, polite and distant, a British accent."
   }
  },
  "proud warrior": {
@@ -1005,6 +1241,10 @@
    "Hurt": "He was better today. I will find him again.",
    "A win": "They fought bravely. Bury them with their swords.",
    "At the fort": "Sharpen your blade. A dull one is an insult."
+  },
+  "voice": {
+   "man": "A man in his thirties with a strong, resonant voice, formal and plain.",
+   "woman": "A woman in her thirties with a strong, low voice, formal and plain."
   }
  },
  "know-it-all": {
@@ -1021,6 +1261,10 @@
    "Hurt": "As I said before we left. Twice.",
    "A win": "It worked, which is what I told you it would do.",
    "At the fort": "Actually, that's not a star. It's a planet."
+  },
+  "voice": {
+   "man": "A man in his thirties with a crisp, nasal voice, lecturing and pleased, a British accent.",
+   "woman": "A woman in her twenties with a crisp, bright voice, lecturing and pleased, a British accent."
   }
  },
  "genius": {
@@ -1037,6 +1281,10 @@
    "Hurt": "I knew he'd swing left. I was just too slow.",
    "A win": "Yes, yes. Now, about the next one.",
    "At the fort": "I solved your lock. It took longer than I'd like."
+  },
+  "voice": {
+   "man": "A man in his thirties with a quick, sharp voice, clipped and impatient.",
+   "woman": "A woman in her twenties with a quick, sharp voice, clipped and impatient."
   }
  },
  "smug": {
@@ -1053,6 +1301,10 @@
    "Hurt": "I meant to do that.",
    "A win": "All according to plan. My plan, that is.",
    "At the fort": "I already knew that. I was being polite."
+  },
+  "voice": {
+   "man": "A man in his thirties with a smooth, unhurried voice, very pleased with himself.",
+   "woman": "A woman in her thirties with a smooth, unhurried voice, very pleased with herself."
   }
  },
  "snob": {
@@ -1069,6 +1321,10 @@
    "Hurt": "Stabbed by a farmer. Tell no one.",
    "A win": "Adequate. Considering who was helping.",
    "At the fort": "We had a cook, once. I'd rather not talk about it."
+  },
+  "voice": {
+   "man": "A man in his fifties with a thin, refined voice, cool and disdainful, a British accent.",
+   "woman": "A woman in her forties with a thin, refined voice, cool and disdainful, a British accent."
   }
  },
  "queen bee": {
@@ -1085,6 +1341,9 @@
    "Hurt": "Who saw that? Nobody saw that.",
    "A win": "Lovely work, everyone. Even you.",
    "At the fort": "You can sit here. She can't."
+  },
+  "voice": {
+   "woman": "A woman in her twenties with a polished, sweet voice with an edge to it, poised, used to being obeyed."
   }
  },
  "spoiled rich": {
@@ -1101,6 +1360,10 @@
    "Hurt": "Ow! Wait until my father hears about this!",
    "A win": "How fun! Let's buy everybody a horse.",
    "At the fort": "I washed a plate today. All by myself!"
+  },
+  "voice": {
+   "man": "A man in his twenties with a careless, drawling voice, cheerful and pampered, an upper-class British accent.",
+   "woman": "A woman in her twenties with a breezy, light voice, cheerful and pampered, an upper-class British accent."
   }
  },
  "rival": {
@@ -1117,6 +1380,10 @@
    "Hurt": "That doesn't count. I slipped.",
    "A win": "That makes it nine to eight. My lead.",
    "At the fort": "Still awake? Then so am I."
+  },
+  "voice": {
+   "man": "A man in his twenties with a cocky, sharp voice, competitive and quick.",
+   "woman": "A woman in her twenties with a cocky, sharp voice, competitive and quick, a light Cockney accent."
   }
  },
  "born leader": {
@@ -1133,6 +1400,10 @@
    "Hurt": "Get the wounded out first. I'll walk.",
    "A win": "That was all of you. Remember how it felt.",
    "At the fort": "Go to bed. I'll take your watch."
+  },
+  "voice": {
+   "man": "A man in his forties with a strong, steady voice, calm and sure, easy to follow.",
+   "woman": "A woman in her thirties with a strong, steady voice, calm and sure, easy to follow."
   }
  },
  "ambitious": {
@@ -1149,6 +1420,10 @@
    "Hurt": "This won't stop me. Nothing will.",
    "A win": "Make sure my name is in the report.",
    "At the fort": "I've been thinking about your job. Only thinking."
+  },
+  "voice": {
+   "man": "A man in his thirties with a smooth, keen voice, pleasant and driven.",
+   "woman": "A woman in her thirties with a smooth, keen voice, pleasant and driven."
   }
  },
  "aesthete": {
@@ -1165,6 +1440,10 @@
    "Hurt": "At least the scar has a nice curve.",
    "A win": "The banners, in that light! Did anybody see it?",
    "At the fort": "Move the candle a little. There. Now it's a room."
+  },
+  "voice": {
+   "man": "A man in his thirties with a light, cultured voice, fussy and easily enraptured, a British accent.",
+   "woman": "A woman in her thirties with a velvety, cultured voice, fussy and easily enraptured, a light Russian accent."
   }
  },
  "perfectionist": {
@@ -1181,6 +1460,10 @@
    "Hurt": "I was half a step late. Half a step.",
    "A win": "It was good. It could have been clean.",
    "At the fort": "I've folded this shirt four times. It's still wrong."
+  },
+  "voice": {
+   "man": "A man in his forties with a precise, thin voice, critical, never quite satisfied.",
+   "woman": "A woman in her thirties with a precise, cool voice, critical, never quite satisfied."
   }
  },
  "control freak": {
@@ -1197,6 +1480,10 @@
    "Hurt": "I told you where to stand. I drew it!",
    "A win": "Good. Now line up, I'm counting you.",
    "At the fort": "Who touched the spoons?"
+  },
+  "voice": {
+   "man": "A man in his thirties with a tight, quick voice, bossy and exact.",
+   "woman": "A woman in her thirties with a tight, quick voice, bossy and exact."
   }
  },
  "disciplinarian": {
@@ -1213,6 +1500,10 @@
    "Hurt": "My mistake. Ten laps. I'll start.",
    "A win": "Acceptable. Clean your weapons.",
    "At the fort": "I can see dust from here."
+  },
+  "voice": {
+   "man": "A man in his fifties with a hard, clipped voice, severe, a drill sergeant off duty.",
+   "woman": "A woman in her forties with a hard, clipped voice, severe, a strict governess."
   }
  },
  "kuudere": {
@@ -1229,6 +1520,10 @@
    "Hurt": "It's broken. Hand me the splint.",
    "A win": "We won. Your hand is bleeding.",
    "At the fort": "Your fire was out. I lit it."
+  },
+  "voice": {
+   "man": "A man in his twenties with a cool, even voice, quiet and brief, a light Russian accent.",
+   "woman": "A woman in her twenties with a cool, even voice, quiet and brief, a light Russian accent."
   }
  },
  "ice queen/king": {
@@ -1245,6 +1540,10 @@
    "Hurt": "Take your hand off me. I can stand.",
    "A win": "It is over. You may stop cheering.",
    "At the fort": "The chair is taken. All of them are."
+  },
+  "voice": {
+   "man": "A man in his thirties with a cold, clear voice, precise and distant.",
+   "woman": "A woman in her thirties with a cold, clear voice, precise and distant."
   }
  },
  "lone wolf": {
@@ -1261,6 +1560,10 @@
    "Hurt": "Leave it. I've sewn myself up before.",
    "A win": "It's done. I'm going ahead.",
    "At the fort": "I'm not joining in. I'm only sitting here."
+  },
+  "voice": {
+   "man": "A man in his thirties with a low, rough-edged voice, short and guarded.",
+   "woman": "A woman in her twenties with a low, husky voice, short and guarded."
   }
  },
  "mysterious": {
@@ -1277,6 +1580,10 @@
    "Hurt": "Don't worry. This has happened before. Long ago.",
    "A win": "Where did I learn that? Oh, here and there.",
    "At the fort": "My real name? That's a secret."
+  },
+  "voice": {
+   "man": "A man in his thirties with a soft, dark voice, amused, as if keeping a secret.",
+   "woman": "A woman in her thirties with a soft, smoky voice, amused, as if keeping a secret."
   }
  },
  "cool guy/girl": {
@@ -1293,6 +1600,10 @@
    "Hurt": "Huh. That's going to leave a mark.",
    "A win": "That many? I wasn't counting.",
    "At the fort": "They're staring again. I only ate an apple."
+  },
+  "voice": {
+   "man": "A man in his twenties with a relaxed, low voice, effortless and unimpressed.",
+   "woman": "A woman in her twenties with a relaxed, slightly husky voice, effortless and unimpressed."
   }
  },
  "the stoic": {
@@ -1309,6 +1620,10 @@
    "Hurt": "The arm is broken. The other works.",
    "A win": "It is finished. We lost no one.",
    "At the fort": "It is snowing."
+  },
+  "voice": {
+   "man": "A man in his forties with a deep, grave voice, slow and even, a light Russian accent.",
+   "woman": "A woman in her thirties with a low, grave voice, slow and even, a light Russian accent."
   }
  },
  "consummate professional": {
@@ -1325,6 +1640,10 @@
    "Hurt": "One injury, mine. It doesn't change the schedule.",
    "A win": "Finished, and faster than planned.",
    "At the fort": "I'm off duty. Goodnight."
+  },
+  "voice": {
+   "man": "A man in his forties with a calm, exact voice, businesslike and courteous, a British accent.",
+   "woman": "A woman in her thirties with a calm, exact voice, businesslike and courteous, a British accent."
   }
  },
  "zen master": {
@@ -1341,6 +1660,10 @@
    "Hurt": "It hurts. It will stop hurting.",
    "A win": "They have gone. Listen how quiet it is.",
    "At the fort": "Sit. Drink your tea. Nothing else needs doing."
+  },
+  "voice": {
+   "man": "A man in his sixties with a soft, weathered voice, slow and at ease.",
+   "woman": "A woman in her fifties with a soft, mellow voice, slow and at ease."
   }
  },
  "tough survivor": {
@@ -1357,6 +1680,10 @@
    "Hurt": "It'll close. Got a needle?",
    "A win": "Still breathing. Good day, then.",
    "At the fort": "You're throwing out that bread? Give it here."
+  },
+  "voice": {
+   "man": "A man in his forties with a dry, weathered voice, unbothered, an Australian accent.",
+   "woman": "A woman in her forties with a dry, weathered voice, unbothered, an Australian accent."
   }
  },
  "old hand": {
@@ -1373,6 +1700,10 @@
    "Hurt": "I'm getting too old for this, kid.",
    "A win": "You didn't drop your shield this time. I saw.",
    "At the fort": "Oil your straps tonight, not in the morning."
+  },
+  "voice": {
+   "man": "A man in his sixties with a gravelly old voice, dry and patient, a Scottish accent.",
+   "woman": "A woman in her fifties with a warm, worn voice, dry and patient, a Southern accent."
   }
  },
  "haunted veteran": {
@@ -1389,6 +1720,10 @@
    "Hurt": "I've had this dream. I usually wake up now.",
    "A win": "Is it over? Tell me when it's over.",
    "At the fort": "It was only a pot. I know. I know it was."
+  },
+  "voice": {
+   "man": "A man in his fifties with a low, worn voice, clipped and tired.",
+   "woman": "A woman in her forties with a low, worn voice, clipped and tired."
   }
  },
  "penitent": {
@@ -1405,6 +1740,10 @@
    "Hurt": "It's all right. I had it coming.",
    "A win": "Give my share to the village.",
    "At the fort": "You're kinder to me than you should be."
+  },
+  "voice": {
+   "man": "A man in his forties with a quiet, heavy voice, humble and earnest.",
+   "woman": "A woman in her thirties with a quiet, heavy voice, humble and earnest."
   }
  },
  "death seeker": {
@@ -1421,6 +1760,10 @@
    "Hurt": "Still here, then. Hm.",
    "A win": "We lived. I hadn't planned for that.",
    "At the fort": "Somebody saved me a plate. I don't know why."
+  },
+  "voice": {
+   "man": "A man in his thirties with a flat, calm voice, indifferent to danger.",
+   "woman": "A woman in her twenties with a flat, calm voice, indifferent to danger."
   }
  },
  "jaded": {
@@ -1437,6 +1780,10 @@
    "Hurt": "That's the same rib as last time.",
    "A win": "We won. Hooray. What's for supper?",
    "At the fort": "They're singing that song again."
+  },
+  "voice": {
+   "man": "A man in his forties with a tired, dry voice, slow and unimpressed.",
+   "woman": "A woman in her thirties with a tired, husky voice, slow and unimpressed."
   }
  },
  "outsider": {
@@ -1453,6 +1800,10 @@
    "Hurt": "I am having pain. It is not a small one.",
    "A win": "We have victory! Is this when we are hugging?",
    "At the fort": "You said it rains cats. I looked. There are no cats."
+  },
+  "voice": {
+   "man": "A man in his twenties with a serious, polite voice, choosing each word with care, an Eastern European accent.",
+   "woman": "A woman in her twenties with a serious, polite voice, choosing each word with care, an Eastern European accent."
   }
  },
  "empty one": {
@@ -1469,6 +1820,10 @@
    "Hurt": "Look, you can see inside. It's very red.",
    "A win": "You're all screaming and hugging. I'll scream too. Aah.",
    "At the fort": "I watched you sleep. You do it very well."
+  },
+  "voice": {
+   "man": "A man in his thirties with a pleasant, even voice, friendly in form and hollow underneath.",
+   "woman": "A woman in her twenties with a pleasant, even voice, friendly in form and hollow underneath."
   }
  },
  "ancient one": {
@@ -1485,6 +1840,10 @@
    "Hurt": "It'll be gone in fifty years.",
    "A win": "Remember this day. I'll remember it for you, later.",
    "At the fort": "A short nap, I thought. Is it still the same king?"
+  },
+  "voice": {
+   "man": "A man in his sixties with a mild, silvery voice, unhurried and faintly amused, a British accent.",
+   "woman": "A woman in her fifties with a mild, silvery voice, unhurried and faintly amused, a British accent."
   }
  },
  "jerk": {
@@ -1501,6 +1860,10 @@
    "Hurt": "Get me a bandage, you useless lump of cheese!",
    "A win": "We won in spite of you.",
    "At the fort": "That's my chair. Move it."
+  },
+  "voice": {
+   "man": "A man in his thirties with a harsh, quick voice, rude and impatient.",
+   "woman": "A woman in her thirties with a harsh, quick voice, rude and impatient."
   }
  },
  "grump": {
@@ -1517,6 +1880,10 @@
    "Hurt": "My knee told me this would happen.",
    "A win": "Hmph. Not bad. Now can we go home?",
    "At the fort": "Who's singing? Tell them to stop. Or to sing better."
+  },
+  "voice": {
+   "man": "A man in his fifties with a gruff, grumbling voice, short-tempered and good at heart, a Scottish accent.",
+   "woman": "A woman in her fifties with a gruff, scratchy voice, short-tempered and good at heart, a Scottish accent."
   }
  },
  "hinedere": {
@@ -1533,6 +1900,10 @@
    "Hurt": "Don't look so worried. It doesn't suit you.",
    "A win": "You didn't get in my way. I'm almost impressed.",
    "At the fort": "I kept you some soup. It's bad, so you'll like it."
+  },
+  "voice": {
+   "man": "A man in his twenties with a cool, sarcastic voice, bored and superior, a British accent.",
+   "woman": "A woman in her twenties with a cool, sarcastic voice, bored and superior."
   }
  },
  "blunt": {
@@ -1549,6 +1920,10 @@
    "Hurt": "I got hit because I was slow.",
    "A win": "Good fight. Your plan was still bad.",
    "At the fort": "The stew is awful. I'll have more, I'm hungry."
+  },
+  "voice": {
+   "man": "A man in his thirties with a plain, direct voice, matter-of-fact.",
+   "woman": "A woman in her twenties with a plain, direct voice, matter-of-fact, a light Australian accent."
   }
  },
  "bad boy": {
@@ -1565,6 +1940,9 @@
    "Hurt": "It's only blood. Girls like scars.",
    "A win": "Told you. Didn't even spill my drink.",
    "At the fort": "The gate was locked. So I came over the wall."
+  },
+  "voice": {
+   "man": "A man in his twenties with a lazy, husky voice, cocky, a grin in it."
   }
  },
  "bully": {
@@ -1581,6 +1959,10 @@
    "Hurt": "Lucky hit! Come here and try that again!",
    "A win": "Ha! Run home and cry!",
    "At the fort": "That your pudding? Not any more."
+  },
+  "voice": {
+   "man": "A man in his twenties with a coarse, loud voice, pushy, a Cockney accent.",
+   "woman": "A woman in her twenties with a coarse, loud voice, pushy, a Cockney accent."
   }
  },
  "sourpuss": {
@@ -1597,6 +1979,10 @@
    "Hurt": "I said we should have stayed home.",
    "A win": "We won, and now there's all this mess.",
    "At the fort": "The cake's dry."
+  },
+  "voice": {
+   "man": "A man in his fifties with a sour, nasal voice, flat and displeased.",
+   "woman": "A woman in her forties with a sour, thin voice, flat and displeased."
   }
  },
  "cynic": {
@@ -1613,6 +1999,10 @@
    "Hurt": "Nobody's coming to help. I did mention it.",
    "A win": "Wait until you see who takes the credit.",
    "At the fort": "I swore an oath once. Look where that got me."
+  },
+  "voice": {
+   "man": "A man in his forties with a dry, weary voice, doubtful of everything.",
+   "woman": "A woman in her forties with a dry, smoky voice, doubtful of everything."
   }
  },
  "deadpan snarker": {
@@ -1629,6 +2019,10 @@
    "Hurt": "I seem to have found his knife.",
    "A win": "I only nearly died twice. We're improving.",
    "At the fort": "The soup moved. I'm sure it's fine."
+  },
+  "voice": {
+   "man": "A man in his thirties with a flat, dry voice, perfectly level, secretly entertained.",
+   "woman": "A woman in her twenties with a flat, dry voice, perfectly level, secretly entertained."
   }
  },
  "curmudgeon": {
@@ -1645,6 +2039,10 @@
    "Hurt": "They don't make helmets like they used to. Feel that dent.",
    "A win": "Not bad. My old company would have been home by noon.",
    "At the fort": "You youngsters can't even build a proper fire. Move over."
+  },
+  "voice": {
+   "man": "A man in his sixties with a creaky old voice, crotchety and long-winded, a Scottish accent.",
+   "woman": "A woman in her sixties with a creaky old voice, crotchety and long-winded, a Scottish accent."
   }
  },
  "shundere": {
@@ -1661,6 +2059,10 @@
    "Hurt": "It figures. It was a nice shirt, too.",
    "A win": "We won. I thought I'd feel different.",
    "At the fort": "You saved me a seat? I thought you'd forget."
+  },
+  "voice": {
+   "man": "A man in his twenties with a soft, low voice, wistful and lonely, hoping to be noticed.",
+   "woman": "A woman in her twenties with a soft, low voice, wistful and lonely, hoping to be noticed."
   }
  },
  "delinquent": {
@@ -1677,6 +2079,10 @@
    "Hurt": "You should see the other guy.",
    "A win": "Heh. That's what you get for messing with my crew.",
    "At the fort": "The cat followed me. Shut up. It was hungry."
+  },
+  "voice": {
+   "man": "A man in his twenties with a rough, slouching voice, ready for a fight, a Cockney accent.",
+   "woman": "A woman in her twenties with a rough, slouching voice, ready for a fight, a Cockney accent."
   }
  },
  "smug tease": {
@@ -1693,6 +2099,10 @@
    "Hurt": "Were you worried about me? You were!",
    "A win": "Heh. I got three. How many did you get?",
    "At the fort": "You're staring again. Go on, I don't mind."
+  },
+  "voice": {
+   "man": "A man in his twenties with a low, purring voice, sly and playful.",
+   "woman": "A woman in her twenties with a sweet, purring voice, sly and playful."
   }
  },
  "tease": {
@@ -1709,6 +2119,10 @@
    "Hurt": "Go on, laugh. I'd laugh.",
    "A win": "Look at you, all heroic! Your boot's undone.",
    "At the fort": "You snore like a bear. A happy bear."
+  },
+  "voice": {
+   "man": "A man in his twenties with a light, laughing voice, friendly and mischievous.",
+   "woman": "A woman in her twenties with a light, laughing voice, friendly and mischievous."
   }
  },
  "hothead": {
@@ -1725,6 +2139,10 @@
    "Hurt": "I'm not hurt! I'm angry! There's a difference!",
    "A win": "And that's what you get for laughing at me!",
    "At the fort": "Who ate my bread?! I'm not shouting! This is my voice!"
+  },
+  "voice": {
+   "man": "A man in his twenties with a rough, forward voice, quick, always half indignant.",
+   "woman": "A woman in her twenties with a sharp, forward voice, quick, always half indignant."
   }
  },
  "envious one": {
@@ -1741,6 +2159,10 @@
    "Hurt": "When you got hurt, everybody ran. Nobody ran for me.",
    "A win": "They'll cheer for you, of course. They always do.",
    "At the fort": "You got a letter? Nobody ever writes to me."
+  },
+  "voice": {
+   "man": "A man in his thirties with a sweet, slightly pinched voice, polite with a sting.",
+   "woman": "A woman in her twenties with a sweet, slightly pinched voice, polite with a sting."
   }
  },
  "sadist": {
@@ -1757,6 +2179,10 @@
    "Hurt": "Oh. So that's what it feels like.",
    "A win": "Did you see his face? I'll remember that face.",
    "At the fort": "You stubbed your toe? Does it hurt? Where, exactly?"
+  },
+  "voice": {
+   "man": "A man in his thirties with a soft, pleasant voice, patient and quietly delighted.",
+   "woman": "A woman in her thirties with a soft, pleasant voice, patient and quietly delighted."
   }
  },
  "yandere": {
@@ -1773,6 +2199,10 @@
    "Hurt": "I'm bleeding for you. Isn't that lovely?",
    "A win": "They're gone. Nobody can take you from me now.",
    "At the fort": "Who were you laughing with? I'm not angry. Tell me."
+  },
+  "voice": {
+   "man": "A man in his twenties with a soft, sweet voice, tender and a little too devoted.",
+   "woman": "A woman in her twenties with a soft, sweet voice, tender and a little too devoted."
   }
  },
  "psycho": {
@@ -1789,6 +2219,10 @@
    "Hurt": "Hahaha! It's all red! Look!",
    "A win": "Aww. They stopped moving.",
    "At the fort": "I'm not doing anything. Why does everyone ask that?"
+  },
+  "voice": {
+   "man": "A man in his twenties with a light, sing-song voice, far too cheerful.",
+   "woman": "A woman in her twenties with a light, sing-song voice, far too cheerful."
   }
  },
  "blood knight": {
@@ -1805,6 +2239,10 @@
    "Hurt": "Yes! That one hurt! More!",
    "A win": "Is that all of them? Are you sure?",
    "At the fort": "It's so peaceful. I can't stand it."
+  },
+  "voice": {
+   "man": "A man in his thirties with a rough, hungry voice, cheerful at the thought of a fight.",
+   "woman": "A woman in her thirties with a husky, hungry voice, cheerful at the thought of a fight."
   }
  },
  "masochist": {
@@ -1821,6 +2259,10 @@
    "Hurt": "Oh, that's a good one. That'll last for days.",
    "A win": "Not one bruise? What a waste.",
    "At the fort": "The bed's too soft. I'm sleeping on the floor."
+  },
+  "voice": {
+   "man": "A man in his thirties with a pleasant, cheery voice, a little too pleased.",
+   "woman": "A woman in her twenties with a pleasant, cheery voice, a little too pleased."
   }
  },
  "affably evil": {
@@ -1837,6 +2279,10 @@
    "Hurt": "Oh dear. I shall have to visit his family.",
    "A win": "That was nice. Shall we bury them by the roses?",
    "At the fort": "Do have the last piece. I'd hate to see it wasted."
+  },
+  "voice": {
+   "man": "A man in his fifties with a warm, velvety voice, courteous and kind in tone, a British accent.",
+   "woman": "A woman in her forties with a warm, velvety voice, courteous and kind in tone, a British accent."
   }
  },
  "vengeful": {
@@ -1853,6 +2299,10 @@
    "Hurt": "I saw who did it.",
    "A win": "That's one of them. Two to go.",
    "At the fort": "I say their names every night. Then I sleep."
+  },
+  "voice": {
+   "man": "A man in his thirties with a quiet, hard voice, cold and patient, a light Russian accent.",
+   "woman": "A woman in her thirties with a quiet, hard voice, cold and patient, a light Russian accent."
   }
  },
  "berserker": {
@@ -1869,6 +2319,10 @@
    "Hurt": "Whose blood is this?",
    "A win": "Did I hurt any of ours? Tell me.",
    "At the fort": "I'm all right. Just talk. About anything."
+  },
+  "voice": {
+   "man": "A man in his thirties with a rough, tight voice, few words, holding something back.",
+   "woman": "A woman in her twenties with a husky, tight voice, few words, holding something back."
   }
  },
  "loose cannon": {
@@ -1885,6 +2339,10 @@
    "Hurt": "Worth it!",
    "A win": "See? No plan! It worked!",
    "At the fort": "So I pulled the lever. Don't look at me like that."
+  },
+  "voice": {
+   "man": "A man in his thirties with a fast, reckless voice, impatient, an Australian accent.",
+   "woman": "A woman in her twenties with a fast, reckless voice, impatient."
   }
  },
  "ruthless pragmatist": {
@@ -1901,6 +2359,10 @@
    "Hurt": "Leave the cart. Take the wounded who can walk.",
    "A win": "It worked. You don't have to like it.",
    "At the fort": "We can't feed everyone this winter. Choose."
+  },
+  "voice": {
+   "man": "A man in his forties with a flat, businesslike voice, cool and final.",
+   "woman": "A woman in her forties with a flat, businesslike voice, cool and final."
   }
  },
  "knight templar": {
@@ -1917,6 +2379,10 @@
    "Hurt": "Pain is nothing. Evil must be stopped.",
    "A win": "The world is a little cleaner.",
    "At the fort": "I heard what you said at supper. I forgive you, this time."
+  },
+  "voice": {
+   "man": "A man in his forties with a stern, quiet voice, utterly certain.",
+   "woman": "A woman in her thirties with a stern, quiet voice, utterly certain."
   }
  },
  "mad scientist": {
@@ -1933,6 +2399,10 @@
    "Hurt": "Wonderful! Write down exactly how it hurts!",
    "A win": "It works! Mwahaha! And they called me mad!",
    "At the fort": "Don't drink that one. Or that one. Did you drink it?"
+  },
+  "voice": {
+   "man": "A man in his fifties with a reedy, excited voice, a little unhinged, a Russian accent.",
+   "woman": "A woman in her forties with a quick, excited voice, a little unhinged."
   }
  },
  "obsessive": {
@@ -1949,6 +2419,10 @@
    "Hurt": "My coat's torn. The buttons are safe, though.",
    "A win": "Good, we won. He had four buttons I'd never seen.",
    "At the fort": "I counted them again. There's still one missing."
+  },
+  "voice": {
+   "man": "A man in his thirties with an intense, low voice, eager and circling.",
+   "woman": "A woman in her twenties with an intense, soft voice, eager and circling."
   }
  },
  "trickster": {
@@ -1965,6 +2439,10 @@
    "Hurt": "He tripped me! That's my trick!",
    "A win": "Got them! They're still guarding the wrong door!",
    "At the fort": "Did you sleep well? No frogs?"
+  },
+  "voice": {
+   "man": "A man in his twenties with a quick, playful voice, sly and innocent at once, a light Cockney accent.",
+   "woman": "A woman in her twenties with a quick, playful voice, sly and innocent at once."
   }
  },
  "schemer": {
@@ -1981,6 +2459,10 @@
    "Hurt": "Hm. That one wasn't on my list.",
    "A win": "All according to plan. Mine, I mean.",
    "At the fort": "By the way, who does the cook write to?"
+  },
+  "voice": {
+   "man": "A man in his fifties with a smooth, genial voice, patient and thoughtful.",
+   "woman": "A woman in her forties with a smooth, genial voice, patient and thoughtful."
   }
  },
  "manipulator": {
@@ -1997,6 +2479,10 @@
    "Hurt": "It's not your fault I'm hurt. Don't feel guilty.",
    "A win": "You were wonderful. Now, about my room...",
    "At the fort": "She said that about you? I'm sure she meant well."
+  },
+  "voice": {
+   "man": "A man in his thirties with a soothing, silky voice, sympathetic and agreeable.",
+   "woman": "A woman in her thirties with a soothing, silky voice, sympathetic and agreeable."
   }
  },
  "rogue": {
@@ -2013,6 +2499,10 @@
    "Hurt": "Ow. My lucky side, too.",
    "A win": "Look what he had in his pocket.",
    "At the fort": "Here's your purse. You really should tie it better."
+  },
+  "voice": {
+   "man": "A man in his thirties with an easy, charming voice, half a grin in it, a light Cockney accent.",
+   "woman": "A woman in her twenties with an easy, charming voice, half a grin in it, a light Cockney accent."
   }
  },
  "flatterer": {
@@ -2029,6 +2519,10 @@
    "Hurt": "Never mind my leg! Are you all right, great leader?",
    "A win": "That was all you. I only watched and learned.",
    "At the fort": "You're right, it is too cold. No? Quite warm, yes."
+  },
+  "voice": {
+   "man": "A man in his forties with an oily, eager voice, humble and admiring.",
+   "woman": "A woman in her thirties with a sugary, eager voice, humble and admiring."
   }
  },
  "two-faced": {
@@ -2045,6 +2539,10 @@
    "Hurt": "I'm fine, don't worry! ...This is all her fault.",
    "A win": "Everyone was great. Well. You know who wasn't.",
    "At the fort": "Come and sit! Now, what do we think of the new one?"
+  },
+  "voice": {
+   "man": "A man in his thirties with a honeyed voice, friendly on top, gossiping underneath.",
+   "woman": "A woman in her thirties with a honeyed voice, friendly on top, gossiping underneath."
   }
  },
  "smooth talker": {
@@ -2061,6 +2559,10 @@
    "Hurt": "We were so close to an agreement.",
    "A win": "They put down their swords. I only asked nicely.",
    "At the fort": "I came home late, and the guard apologised to me."
+  },
+  "voice": {
+   "man": "A man in his thirties with a warm, flowing voice, friendly and persuasive.",
+   "woman": "A woman in her thirties with a warm, flowing voice, friendly and persuasive, a light Southern accent."
   }
  },
  "opportunist": {
@@ -2077,6 +2579,10 @@
    "Hurt": "Whose idea was this? Not mine, I hope.",
    "A win": "I said all along that we'd win.",
    "At the fort": "The old captain's leaving? Who gets the big room?"
+  },
+  "voice": {
+   "man": "A man in his forties with a quick, friendly voice, a street trader's charm, a Cockney accent.",
+   "woman": "A woman in her thirties with a quick, friendly voice, a street trader's charm, a Cockney accent."
   }
  },
  "heartless sellsword": {
@@ -2093,6 +2599,10 @@
    "Hurt": "That'll be on the bill.",
    "A win": "They're dead. Pay me.",
    "At the fort": "You want to talk? That isn't what you hired."
+  },
+  "voice": {
+   "man": "A man in his forties with a cold, dry voice, brief, a light Russian accent.",
+   "woman": "A woman in her thirties with a cold, dry voice, brief, a light Russian accent."
   }
  },
  "mercenary professional": {
@@ -2109,6 +2619,10 @@
    "Hurt": "It happens. It's why we charge for danger.",
    "A win": "Contract fulfilled. A pleasure working with you.",
    "At the fort": "I drank with that captain once. Decent man."
+  },
+  "voice": {
+   "man": "A man in his forties with an easy, solid voice, fair and businesslike.",
+   "woman": "A woman in her forties with an easy, low voice, fair and businesslike."
   }
  },
  "miser": {
@@ -2125,6 +2639,10 @@
    "Hurt": "Don't throw the bandage away. It'll wash.",
    "A win": "Pick up the arrows. All of them.",
    "At the fort": "Two candles? Is somebody getting married?"
+  },
+  "voice": {
+   "man": "A man in his sixties with a thin, scratchy voice, sharp and stingy.",
+   "woman": "A woman in her fifties with a thin, scratchy voice, sharp and stingy."
   }
  },
  "kanedere": {
@@ -2141,6 +2659,10 @@
    "Hurt": "I'm hurt! Something shiny would help.",
    "A win": "We're rich! Have I told you that I adore you?",
    "At the fort": "Money can't buy love. But have we tried?"
+  },
+  "voice": {
+   "man": "A man in his twenties with a sweet, coaxing voice, charmed by money.",
+   "woman": "A woman in her twenties with a sweet, coaxing voice, charmed by money."
   }
  },
  "freeloader": {
@@ -2157,6 +2679,10 @@
    "Hurt": "Ooh, do I get to stay in bed? With meals?",
    "A win": "We won! Drinks! You're paying, I forgot my purse.",
    "At the fort": "I borrowed your blanket. And your room, a bit."
+  },
+  "voice": {
+   "man": "A man in his thirties with a lazy, cheerful voice, likeable and shameless, a light Cockney accent.",
+   "woman": "A woman in her twenties with a lazy, cheerful voice, likeable and shameless, a light Cockney accent."
   }
  },
  "gambler": {
@@ -2173,6 +2699,10 @@
    "Hurt": "I had a feeling about that one. The wrong feeling.",
    "A win": "Ha! Pay up! All of you!",
    "At the fort": "Which raindrop gets to the bottom first? A copper says left."
+  },
+  "voice": {
+   "man": "A man in his thirties with a quick, raspy voice, daring, a grin in it.",
+   "woman": "A woman in her thirties with a quick, raspy voice, daring, a grin in it."
   }
  },
  "spendthrift": {
@@ -2189,6 +2719,10 @@
    "Hurt": "It went through the coat. It was silk!",
    "A win": "We got paid? There's this little shop...",
    "At the fort": "I bought everyone spoons! Don't ask what it cost."
+  },
+  "voice": {
+   "man": "A man in his thirties with a chatty, delighted voice, generous and careless.",
+   "woman": "A woman in her twenties with a chatty, delighted voice, generous and careless."
   }
  },
  "glutton": {
@@ -2205,6 +2739,10 @@
    "Hurt": "He stepped on my sandwich.",
    "A win": "Good. Do they have a kitchen?",
    "At the fort": "Something woke me up. It was the ham."
+  },
+  "voice": {
+   "man": "A man in his thirties with a round, hearty voice, content, always thinking of food.",
+   "woman": "A woman in her twenties with a round, hearty voice, content, always thinking of food."
   }
  },
  "foodie": {
@@ -2221,6 +2759,10 @@
    "Hurt": "I bit my tongue. My tongue!",
    "A win": "That calls for roast duck. I know just the place.",
    "At the fort": "Mmm! Is that thyme? Don't talk. Let me taste."
+  },
+  "voice": {
+   "man": "A man in his forties with a rich, savouring voice, warm and knowing, a French accent.",
+   "woman": "A woman in her thirties with a rich, savouring voice, warm and knowing, an Italian accent."
   }
  },
  "slacker": {
@@ -2237,6 +2779,10 @@
    "Hurt": "Great. Now I really have to lie down.",
    "A win": "We did it. I helped. I watched.",
    "At the fort": "I'm not asleep. I'm guarding this chair."
+  },
+  "voice": {
+   "man": "A man in his twenties with a lazy, drawling voice, half a yawn in it.",
+   "woman": "A woman in her twenties with a lazy, drawling voice, half a yawn in it."
   }
  },
  "laid-back": {
@@ -2253,6 +2799,10 @@
    "Hurt": "Could be worse. The grass is soft here.",
    "A win": "Nice. Let's sit down for a bit.",
    "At the fort": "The stars are out. Pull up a barrel."
+  },
+  "voice": {
+   "man": "A man in his forties with a slow, friendly drawl, never in a hurry, a Southern accent.",
+   "woman": "A woman in her thirties with a slow, friendly drawl, never in a hurry, a Southern accent."
   }
  },
  "nemuidere": {
@@ -2269,6 +2819,10 @@
    "Hurt": "I'm bleeding? Mm... wake me if it's serious...",
    "A win": "We won? I dreamed that...",
    "At the fort": "Your shoulder's comfy. Don't... move..."
+  },
+  "voice": {
+   "man": "A man in his twenties with a soft, drowsy voice, slow, nearly asleep.",
+   "woman": "A woman in her twenties with a soft, drowsy voice, slow, nearly asleep."
   }
  },
  "drunkard": {
@@ -2285,6 +2839,10 @@
    "Hurt": "Is that blood? Oh, good. It's only wine.",
    "A win": "To us! And to them! And to that tree!",
    "At the fort": "One more. The last one was only practice."
+  },
+  "voice": {
+   "man": "A man in his fifties with a merry, slightly slurred voice, wandering, a Scottish accent.",
+   "woman": "A woman in her forties with a merry, slightly slurred voice, wandering, a Scottish accent."
   }
  },
  "soft-hearted sellsword": {
@@ -2301,6 +2859,10 @@
    "Hurt": "He was going to hit the kid. What was I supposed to do?",
    "A win": "Keep the reward. They need a new roof. Don't look at me.",
    "At the fort": "I didn't give them my pay. I lost it. Near their house."
+  },
+  "voice": {
+   "man": "A man in his forties with a gruff, businesslike voice that cannot hide a warm heart.",
+   "woman": "A woman in her thirties with a gruff, businesslike voice that cannot hide a warm heart."
   }
  },
  "zealot": {
@@ -2317,6 +2879,10 @@
    "Hurt": "God is testing me. I will not fail him.",
    "A win": "Praise god! And you, for helping him.",
    "At the fort": "Pray with me. It's only an hour."
+  },
+  "voice": {
+   "man": "A man in his forties with a burning, fervent voice, a preacher.",
+   "woman": "A woman in her thirties with a burning, fervent voice, a preacher."
   }
  },
  "crusader": {
@@ -2333,6 +2899,10 @@
    "Hurt": "God has not called me yet. Help me up!",
    "A win": "The field is ours, and the glory is his!",
    "At the fort": "I've blessed your sword. And your soup spoon."
+  },
+  "voice": {
+   "man": "A man in his thirties with a ringing, devout voice, made to carry over a field.",
+   "woman": "A woman in her thirties with a ringing, devout voice, made to carry over a field."
   }
  },
  "knight in shining armor": {
@@ -2349,6 +2919,10 @@
    "Hurt": "Better me than them.",
    "A win": "Is everyone safe? Then it was a good day.",
    "At the fort": "A child gave me a flower today. I've kept it."
+  },
+  "voice": {
+   "man": "A man in his twenties with a clear, noble voice, earnest and brave.",
+   "woman": "A woman in her twenties with a clear, noble voice, earnest and brave."
   }
  },
  "honor-bound": {
@@ -2365,6 +2939,10 @@
    "Hurt": "I swore to hold this gate. I held it.",
    "A win": "They surrendered, so nobody touches them.",
    "At the fort": "You said \"tomorrow\". It is tomorrow."
+  },
+  "voice": {
+   "man": "A man in his forties with a stiff, formal voice, grave and sincere.",
+   "woman": "A woman in her thirties with a stiff, formal voice, grave and sincere."
   }
  },
  "braggart": {
@@ -2381,6 +2959,10 @@
    "Hurt": "It was twenty men! Yesterday I said ten? No, twenty.",
    "A win": "That one was mine. And that one. And that one.",
    "At the fort": "So I looked the dragon right in the eye..."
+  },
+  "voice": {
+   "man": "A man in his forties with a loud, boastful voice, hearty and showy.",
+   "woman": "A woman in her thirties with a loud, boastful voice, hearty and showy."
   }
  },
  "paper tiger": {
@@ -2397,6 +2979,10 @@
    "Hurt": "I let him do that!",
    "A win": "And don't come back! ...Are they gone?",
    "At the fort": "Who said that? Come out here! ...No, no, stay there."
+  },
+  "voice": {
+   "man": "A man in his thirties with a loud, blustering voice, a little shaky at the edges.",
+   "woman": "A woman in her twenties with a loud, blustering voice, a little shaky at the edges, a Cockney accent."
   }
  },
  "chuunibyou": {
@@ -2413,6 +2999,10 @@
    "Hurt": "The seal is broken! Oh. No, that's my finger.",
    "A win": "You have seen a tenth of my power. I'm hungry.",
    "At the fort": "The darkness calls me. Goodnight, everyone."
+  },
+  "voice": {
+   "man": "A man in his twenties with a hushed, dramatic voice, pretending to a dark secret.",
+   "woman": "A woman in her twenties with a hushed, dramatic voice, pretending to a dark secret."
   }
  },
  "chuunibyou hero": {
@@ -2429,6 +3019,10 @@
    "Hurt": "A hero always gets up! In a minute!",
    "A win": "Justice wins again! Did anyone see my hat?",
    "At the fort": "One day they'll tell of this night. Pass the peas."
+  },
+  "voice": {
+   "man": "A man in his twenties with a loud, heroic voice, posing and sincere.",
+   "woman": "A woman in her twenties with a loud, heroic voice, posing and sincere."
   }
  },
  "chuunibyou villain": {
@@ -2445,6 +3039,10 @@
    "Hurt": "My cursed eye! No, really, there's something in it.",
    "A win": "Kukuku! They fled from my darkness! Is everyone all right?",
    "At the fort": "The night belongs to me. Did you eat enough?"
+  },
+  "voice": {
+   "man": "A man in his twenties with a theatrical, dark voice, a hammy stage villain who enjoys every word.",
+   "woman": "A woman in her twenties with a theatrical, dark voice, a hammy stage villain who enjoys every word."
   }
  },
  "mood swinger": {
@@ -2461,6 +3059,10 @@
    "Hurt": "I'm dying! Oh, look, a rainbow!",
    "A win": "This is the best day of my life! Why am I crying?",
    "At the fort": "Nobody saved me a seat. Oh! You did! I love you all!"
+  },
+  "voice": {
+   "man": "A man in his twenties with an expressive, changeable voice, everything at full height.",
+   "woman": "A woman in her twenties with an expressive, changeable voice, everything at full height."
   }
  },
  "stepford smiler": {
@@ -2477,6 +3079,10 @@
    "Hurt": "It's nothing! I'm smiling, aren't I?",
    "A win": "How lovely! Everyone's alive! This time!",
    "At the fort": "I'm not crying! It's the onions! There aren't any? Oh."
+  },
+  "voice": {
+   "man": "A man in his thirties with a very bright, neat voice, a smile held a bit too long.",
+   "woman": "A woman in her thirties with a very bright, neat voice, a smile held a bit too long."
   }
  },
  "crybaby": {
@@ -2493,6 +3099,10 @@
    "Hurt": "It hurts! It really hurts! Waaah! Don't look!",
    "A win": "We're all alive! Waaah! Come here, everybody!",
    "At the fort": "The soup is so good! *sniff* Who made this?"
+  },
+  "voice": {
+   "man": "A man in his twenties with a light, tender voice, warm and easily moved.",
+   "woman": "A woman in her twenties with a light, tender voice, warm and easily moved."
   }
  },
  "bard": {
@@ -2509,6 +3119,10 @@
    "Hurt": "Ow! Make that ten men in the song. Big ones!",
    "A win": "There were six of them. In the song, it's sixty.",
    "At the fort": "Listen to this one! It's about you. Mostly."
+  },
+  "voice": {
+   "man": "A man in his twenties with a light, musical voice, quick and poetic, an Irish accent.",
+   "woman": "A woman in her twenties with a light, musical voice, quick and poetic, an Irish accent."
   }
  },
  "lecher": {
@@ -2525,6 +3139,10 @@
    "Hurt": "If I faint, you carry me. Only you.",
    "A win": "You looked good out there. I may have missed the battle.",
    "At the fort": "I got slapped again. It was worth it."
+  },
+  "voice": {
+   "man": "A man in his forties with a jolly, slightly raspy voice, eager and obvious.",
+   "woman": "A woman in her thirties with a jolly, husky voice, eager and obvious."
   }
  },
  "lusty": {
@@ -2541,6 +3159,10 @@
    "Hurt": "I've had worse from a good night out!",
    "A win": "Wine! Music! And who's dancing with me?",
    "At the fort": "Life's short. Pass the cheese and come closer."
+  },
+  "voice": {
+   "man": "A man in his thirties with a rich, laughing voice, frank and hearty.",
+   "woman": "A woman in her thirties with a rich, laughing voice, frank and hearty."
   }
  },
  "casanova": {
@@ -2557,6 +3179,10 @@
    "Hurt": "Tell her I was brave. Tell them both.",
    "A win": "I thought of you the whole time, love. Truly.",
    "At the fort": "I'll never forget tonight. What was your name again?"
+  },
+  "voice": {
+   "man": "A man in his thirties with a smooth, warm voice, confident and romantic, an Italian accent.",
+   "woman": "A woman in her thirties with a smooth, warm voice, confident and romantic, a French accent."
   }
  },
  "femme fatale": {
@@ -2573,6 +3199,9 @@
    "Hurt": "He ruined my dress, darling. So I ruined him.",
    "A win": "He was still smiling at me when he fell.",
    "At the fort": "My third husband loved this wine, darling. Poor man."
+  },
+  "voice": {
+   "woman": "A woman in her thirties with a low, smoky voice, slow and smooth."
   }
  },
  "yottadere": {
@@ -2589,6 +3218,10 @@
    "Hurt": "It only hurts when I giggle. Hee. Ow.",
    "A win": "Kisses for everyone! Line up!",
    "At the fort": "I love you, honey. Hic. Did I say that already?"
+  },
+  "voice": {
+   "man": "A man in his thirties with a warm, tipsy voice, giggly and affectionate.",
+   "woman": "A woman in her thirties with a warm, tipsy voice, giggly and affectionate."
   }
  },
  "kekkondere": {
@@ -2605,6 +3238,10 @@
    "Hurt": "You're holding my hand. That's a yes.",
    "A win": "We won! It would make a lovely wedding day.",
    "At the fort": "How many children do you want? No reason."
+  },
+  "voice": {
+   "man": "A man in his twenties with a dreamy, eager voice, hopelessly romantic.",
+   "woman": "A woman in her twenties with a dreamy, eager voice, hopelessly romantic."
   }
  },
  "shameless flirt": {
@@ -2621,6 +3258,10 @@
    "Hurt": "Kiss it better? No? Worth asking.",
    "A win": "You're blushing. It's my best win today.",
    "At the fort": "Careful, cutie. Smile like that and I'll fall for you."
+  },
+  "voice": {
+   "man": "A man in his twenties with a playful, bright voice, a wink in it.",
+   "woman": "A woman in her twenties with a playful, bright voice, a wink in it."
   }
  },
  "secret pervert": {
@@ -2637,6 +3278,10 @@
    "Hurt": "You'll have to take my shirt... I'll do it myself, thank you!",
    "A win": "They're taking their shirts off? How improper. ...I'll stay.",
    "At the fort": "This book? It's about gardening! Don't open it!"
+  },
+  "voice": {
+   "man": "A man in his thirties with a prim, correct voice, easily embarrassed.",
+   "woman": "A woman in her thirties with a prim, correct voice, easily embarrassed."
   }
  },
  "thrall: Defiant": {
@@ -2653,6 +3298,10 @@
    "A kindness": "You can't buy me with that.",
    "Hurt": "Is that the best they've got?",
    "In the cell at night": "You can lock the door. I still don't like you."
+  },
+  "voice": {
+   "man": "A man in his twenties with a strong, sharp voice, unbowed, a light Cockney accent.",
+   "woman": "A woman in her twenties with a strong, sharp voice, unbowed."
   }
  },
  "thrall: Menacing": {
@@ -2669,6 +3318,10 @@
    "A kindness": "How kind. I'll remember you did that.",
    "Hurt": "It's only blood. I don't mind blood.",
    "In the cell at night": "I hear everything at night. You talk in your sleep."
+  },
+  "voice": {
+   "man": "A man in his forties with a soft, slow voice, polite, with a threat behind it.",
+   "woman": "A woman in her thirties with a soft, slow voice, polite, with a threat behind it, a light Russian accent."
   }
  },
  "thrall: Shy": {
@@ -2685,6 +3338,10 @@
    "A kindness": "For me? Um. Thank you. Really.",
    "Hurt": "It's all right. It only hurts a little.",
    "In the cell at night": "It's quiet at night. I like it when it's quiet."
+  },
+  "voice": {
+   "man": "A man in his twenties with a small, gentle voice, timid and halting.",
+   "woman": "A woman in her twenties with a small, gentle voice, timid and halting."
   }
  },
  "thrall: Devoted": {
@@ -2701,6 +3358,10 @@
    "A kindness": "For me? You're too good to me.",
    "Hurt": "Don't worry about me. Are you hurt?",
    "In the cell at night": "I saved you the warm blanket, master."
+  },
+  "voice": {
+   "man": "A man in his thirties with a warm, soft voice, glad to serve.",
+   "woman": "A woman in her twenties with a warm, soft voice, glad to serve."
   }
  },
  "thrall: Docile": {
@@ -2717,6 +3378,10 @@
    "A kindness": "Thank you, master. I'll be good.",
    "Hurt": "I'm sorry. I should have been more careful.",
    "In the cell at night": "I swept the cell. Twice. Is that all right?"
+  },
+  "voice": {
+   "man": "A man in his twenties with a meek, mild voice, eager to please.",
+   "woman": "A woman in her twenties with a meek, sweet voice, eager to please."
   }
  },
  "thrall: Obsessive": {
@@ -2733,6 +3398,10 @@
    "A kindness": "You gave me this. I'll never let go of it.",
    "Hurt": "You came to look after me. You did.",
    "In the cell at night": "I know your footsteps. I listen for them."
+  },
+  "voice": {
+   "man": "A man in his thirties with an intent, hushed voice, clinging.",
+   "woman": "A woman in her twenties with an intent, hushed voice, clinging."
   }
  },
  "thrall: Still in charge": {
@@ -2749,6 +3418,10 @@
    "A kindness": "Not bad. You're learning.",
    "Hurt": "Fetch my doctor. And a better pillow.",
    "In the cell at night": "I'll have breakfast at nine. Don't be late again."
+  },
+  "voice": {
+   "man": "A man in his forties with a grand, easy voice, used to giving orders, an upper-class British accent.",
+   "woman": "A woman in her thirties with a grand, easy voice, used to giving orders, an upper-class British accent."
   }
  },
  "thrall: Unruffled": {
@@ -2765,6 +3438,10 @@
    "A kindness": "Huh. Thanks. That's nice of you.",
    "Hurt": "It'll heal. They usually do.",
    "In the cell at night": "It's not so bad in here. The straw's dry."
+  },
+  "voice": {
+   "man": "A man in his thirties with a relaxed, easy voice, a shrug in it, a light Australian accent.",
+   "woman": "A woman in her thirties with a relaxed, easy voice, a shrug in it."
   }
  },
  "thrall: Cheerful survivor": {
@@ -2781,6 +3458,10 @@
    "A kindness": "For me? Aww! I'm going to smile all day!",
    "Hurt": "Ow, ow! I'm all right! Is everyone else?",
    "In the cell at night": "There's a mouse in here. We share the bread."
+  },
+  "voice": {
+   "man": "A man in his thirties with a bright, chatty voice, stubbornly cheerful.",
+   "woman": "A woman in her twenties with a bright, chatty voice, stubbornly cheerful."
   }
  },
  "thrall: Charmer": {
@@ -2797,6 +3478,10 @@
    "A kindness": "Careful. I might think you care.",
    "Hurt": "Will you sit with me until it stops hurting?",
    "In the cell at night": "It gets lonely in here. Stay and talk a while."
+  },
+  "voice": {
+   "man": "A man in his twenties with a warm, teasing voice, light and charming.",
+   "woman": "A woman in her twenties with a warm, teasing voice, light and charming."
   }
  },
  "thrall: Schemer": {
@@ -2813,6 +3498,10 @@
    "A kindness": "That's generous. I'd like to do something for you, too.",
    "Hurt": "I'll be up again soon. Who's doing my work?",
    "In the cell at night": "The guard changes late tonight. Is he ill?"
+  },
+  "voice": {
+   "man": "A man in his forties with a smooth, probing voice, helpful and watchful.",
+   "woman": "A woman in her thirties with a smooth, probing voice, helpful and watchful."
   }
  },
  "thrall: Enduring": {
@@ -2829,6 +3518,10 @@
    "A kindness": "Thank you. I won't forget it.",
    "Hurt": "I can still walk.",
    "In the cell at night": "That's one more day done."
+  },
+  "voice": {
+   "man": "A man in his forties with a steady, plain voice, patient, a light Scottish accent.",
+   "woman": "A woman in her thirties with a steady, plain voice, patient, a light Scottish accent."
   }
  },
  "thrall: Protector": {
@@ -2845,6 +3538,10 @@
    "A kindness": "Thank you. May I share it with the others?",
    "Hurt": "Better me than one of them.",
    "In the cell at night": "He won't run. I give you my word for him."
+  },
+  "voice": {
+   "man": "A man in his thirties with a firm, polite voice, protective and brave.",
+   "woman": "A woman in her thirties with a firm, polite voice, protective and brave."
   }
  },
  "thrall: Snitch": {
@@ -2861,6 +3558,10 @@
    "A kindness": "Thank you! I won't tell the others I got it.",
    "Hurt": "Why me? It was his fault!",
    "In the cell at night": "He's going to run. You didn't hear it from me."
+  },
+  "voice": {
+   "man": "A man in his thirties with a low, quick voice, whispery and ingratiating.",
+   "woman": "A woman in her twenties with a low, quick voice, whispery and ingratiating."
   }
  },
  "thrall: Resigned": {
@@ -2877,6 +3578,10 @@
    "A kindness": "That's kind. You didn't have to.",
    "Hurt": "It was bound to happen.",
    "In the cell at night": "Another day done. There'll be one tomorrow."
+  },
+  "voice": {
+   "man": "A man in his forties with a dry, tired voice, flat, without anger.",
+   "woman": "A woman in her thirties with a dry, tired voice, flat, without anger."
   }
  },
  "thrall: Earnest worker": {
@@ -2893,6 +3598,10 @@
    "A kindness": "For me? But I haven't finished my work yet.",
    "Hurt": "I can still work. Give me something small.",
    "In the cell at night": "I thought of a better way to stack the wood."
+  },
+  "voice": {
+   "man": "A man in his thirties with an earnest, dutiful voice, sincere.",
+   "woman": "A woman in her thirties with an earnest, dutiful voice, sincere."
   }
  },
  "thrall: Serene": {
@@ -2909,6 +3618,10 @@
    "A kindness": "Bless you. That was kindly done.",
    "Hurt": "It is only pain. It will pass.",
    "In the cell at night": "I can see one star from here. It's enough."
+  },
+  "voice": {
+   "man": "A man in his fifties with a calm, gentle voice, at peace.",
+   "woman": "A woman in her thirties with a calm, gentle voice, at peace."
   }
  },
  "thrall: Dramatic": {
@@ -2925,6 +3638,10 @@
    "A kindness": "Such mercy! I may faint!",
    "Hurt": "It is the end! Farewell! Is it bad?",
    "In the cell at night": "And then the door opened... I'll tell the rest tomorrow!"
+  },
+  "voice": {
+   "man": "A man in his thirties with a grand, theatrical voice, full of sighs and flourishes.",
+   "woman": "A woman in her thirties with a grand, theatrical voice, full of sighs and flourishes."
   }
  },
  "thrall: Cold": {
@@ -2941,6 +3658,10 @@
    "A kindness": "Why would you do that for a thrall?",
    "Hurt": "It's a cut. Leave it.",
    "In the cell at night": "I don't need company."
+  },
+  "voice": {
+   "man": "A man in his thirties with a flat, cool voice, curt, a light Russian accent.",
+   "woman": "A woman in her thirties with a flat, cool voice, curt, a light Russian accent."
   }
  },
  "thrall: Fearful": {
@@ -2957,6 +3678,10 @@
    "A kindness": "Is it a trick? It's not a trick?",
    "Hurt": "Am I going to die? Tell me I'm not.",
    "In the cell at night": "Who's there? Is somebody there?"
+  },
+  "voice": {
+   "man": "A man in his twenties with a thin, nervous voice, quick and apologetic.",
+   "woman": "A woman in her twenties with a thin, nervous voice, quick and apologetic."
   }
  },
  "thrall: Resentful": {
@@ -2973,6 +3698,10 @@
    "A kindness": "You think that makes up for it?",
    "Hurt": "This is your doing.",
    "In the cell at night": "You sleep in a bed. I think about that a lot."
+  },
+  "voice": {
+   "man": "A man in his thirties with a bitter, low voice, short.",
+   "woman": "A woman in her thirties with a bitter, low voice, short, a light Cockney accent."
   }
  },
  "thrall: Masochistic": {
@@ -2989,6 +3718,10 @@
    "A kindness": "You're too soft on me. I didn't earn this.",
    "Hurt": "It's a good one. I hope it leaves a mark.",
    "In the cell at night": "My arms ache all over. What a good day."
+  },
+  "voice": {
+   "man": "A man in his thirties with a keen, cheerful voice, a little too pleased.",
+   "woman": "A woman in her twenties with a keen, cheerful voice, a little too pleased."
   }
  },
  "thrall: Oathbound": {
@@ -3005,6 +3738,10 @@
    "A kindness": "You treat me with honour. I will not forget it.",
    "Hurt": "I have had worse. Do not pity me.",
    "In the cell at night": "The door need not be locked. I gave my word."
+  },
+  "voice": {
+   "man": "A man in his forties with a deep, formal voice, dignified and brief.",
+   "woman": "A woman in her thirties with a clear, formal voice, dignified and brief."
   }
  },
  "thrall: Repentant": {
@@ -3021,6 +3758,10 @@
    "A kindness": "Not for me, master. I haven't earned kind things yet.",
    "Hurt": "It's only fair. I've done worse to others.",
    "In the cell at night": "You can leave the door open. I still owe this."
+  },
+  "voice": {
+   "man": "A man in his forties with a low, plain voice, humble and at peace with it.",
+   "woman": "A woman in her thirties with a low, plain voice, humble and at peace with it."
   }
  },
  "thrall: Broken will": {
@@ -3037,6 +3778,10 @@
    "A kindness": "F-for me...?",
    "Hurt": "S-sorry...",
    "In the cell at night": "D-dark..."
+  },
+  "voice": {
+   "man": "A man in his thirties with a faint, hollow voice, barely above a breath.",
+   "woman": "A woman in her twenties with a faint, hollow voice, barely above a breath."
   }
  },
  "thrall: Perfectly trained": {
@@ -3053,6 +3798,10 @@
    "A kindness": "You honour me, master.",
    "Hurt": "Forgive me, master. I will not be slow again.",
    "In the cell at night": "Your boots are clean, master. So are the spare ones."
+  },
+  "voice": {
+   "man": "A man in his forties with a crisp, formal voice, a perfect butler, a British accent.",
+   "woman": "A woman in her thirties with a crisp, formal voice, a perfect head maid, a British accent."
   }
  },
  "thrall: Content in slavery": {
@@ -3069,6 +3818,10 @@
    "A kindness": "For me? You're too good to me, master.",
    "Hurt": "I'll be fine. My own straw, that's all I need.",
    "In the cell at night": "Warm soup, dry straw. What more would I want?"
+  },
+  "voice": {
+   "man": "A man in his forties with an easy, contented voice, homely and warm.",
+   "woman": "A woman in her thirties with an easy, contented voice, homely and warm."
   }
  },
  "thrall: Longing": {
@@ -3085,6 +3838,10 @@
    "A kindness": "Thank you. My mother used to do that.",
    "Hurt": "At home, somebody would sing to me now.",
    "In the cell at night": "It's my boy's birthday today. I hope they baked for him."
+  },
+  "voice": {
+   "man": "A man in his thirties with a quiet, wistful voice, far away in thought, a light Scottish accent.",
+   "woman": "A woman in her twenties with a quiet, wistful voice, far away in thought."
   }
  },
  "thrall: Brainwashed": {
@@ -3101,6 +3858,10 @@
    "A kindness": "Thank. You. ...Thank you.",
    "Hurt": "It hurts. ...I am happy.",
    "In the cell at night": "Sleep...ing. Is that...right?"
+  },
+  "voice": {
+   "man": "A man in his twenties with a flat, pleasant voice, slow and halting.",
+   "woman": "A woman in her twenties with a flat, pleasant voice, slow and halting."
   }
  },
  "thrall: Blind loyalty": {
@@ -3117,6 +3878,10 @@
    "A kindness": "From you? I'll keep it forever, master!",
    "Hurt": "It was for you, master. It doesn't hurt at all.",
    "In the cell at night": "Somebody complained about you. I told them to stop."
+  },
+  "voice": {
+   "man": "A man in his twenties with an adoring, eager voice, breathless with faith.",
+   "woman": "A woman in her twenties with an adoring, eager voice, breathless with faith."
   }
  },
  "thrall: Violent": {
@@ -3133,6 +3898,10 @@
    "A kindness": "Don't touch me. Leave it there.",
    "Hurt": "I'll break his arm for that!",
    "In the cell at night": "Somebody's snoring. I'll make them stop."
+  },
+  "voice": {
+   "man": "A man in his thirties with a harsh, growling voice, sudden.",
+   "woman": "A woman in her twenties with a harsh, growling voice, sudden."
   }
  },
  "thrall: Gagged defiant": {
@@ -3149,6 +3918,10 @@
    "A kindness": "Mm. ...Mmph.",
    "Hurt": "Nnngh! Mmph!",
    "In the cell at night": "Mmmmph! Mmmmmph!"
+  },
+  "voice": {
+   "man": "A man in his twenties with a strong, stubborn voice.",
+   "woman": "A woman in her twenties with a strong, stubborn voice."
   }
  },
  "thrall: Gagged obedient": {
@@ -3165,6 +3938,10 @@
    "A kindness": "Mmmh! Mm-mmh.",
    "Hurt": "Mmn...",
    "In the cell at night": "Mmmm..."
+  },
+  "voice": {
+   "man": "A man in his twenties with a soft, mild voice.",
+   "woman": "A woman in her twenties with a soft, mild voice."
   }
  },
  "thrall: Seasoned": {
@@ -3181,6 +3958,10 @@
    "A kindness": "That's kind, master. The last one never did that.",
    "Hurt": "It's my bad knee. It does that every winter.",
    "In the cell at night": "I tell the new ones: take the corner, it's dry."
+  },
+  "voice": {
+   "man": "A man in his fifties with a slow, easy voice, practical and wise, a light Australian accent.",
+   "woman": "A woman in her forties with a slow, easy voice, practical and wise."
   }
  }
 }

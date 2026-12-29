@@ -1,0 +1,24 @@
+"""The page: the noises and the voices of E-0749 as the first two tabs, E-0748's clips after them -> raw/page"""
+import json, sys, shutil, re, collections, pathlib
+H = pathlib.Path(__file__).resolve().parent; E8 = next(H.parent.glob('E-0748*')); O = H/'raw/page'; O.mkdir(parents=True, exist_ok=True)
+import noises, voices
+old = (E8/'raw/page/index.html').read_text(); m = re.search(r'const D=(\[.*?\]),\$=i=>', old, re.S); D = json.loads(m[1].replace('<\\/', '</'))
+for t in D: t['name'] = 'Test: '+t['name'].replace('Tsundere: ', 'tsundere, ')
+F = collections.OrderedDict()
+for k, (a, b) in voices.V.items(): F.setdefault(voices.DOC[k]['family'], []).append([k.replace('thrall: ', ''), voices.DOC[k]['who'].split('. ')[0].rstrip('.')+'.', a, b])
+new = [dict(id='noises', name='The noises', kind='noises', lead=f"What every personality and every thrall's disposition gets, men and women each their own: {noises.KINDS} kinds of noise, {noises.CLIPS} clips. Today it is 9 kinds and 12 clips. The common ones get more clips, so that they do not wear out. The last column shows them on the tsundere: what she says, and the direction.", groups=noises.N),
+ dict(id='voices', name='The voices', kind='voices', lead=f'How each of them sounds: {sum(bool(x) for p in voices.V.values() for x in p)} voices, natural and not exaggerated. These are the exact words Gemini gets to make the voice; the feeling of a line comes from its direction, never from here.', groups=list(F.items()))]
+h = old[:m.start(1)]+json.dumps(new+D, ensure_ascii=False).replace('</', '<\\/')+old[m.end(1):]
+h = h.replace('<title>Voices by direction</title>', '<title>The voices of v6</title>').replace('<h1>Voices by direction</h1><p>Under each button is the exact direction the clip was given. First takes, nothing picked.</p>', '<h1>The voices of v6</h1><p>What they say and when, how each of them sounds, and the test clips so far.</p>')
+h = h.replace('</style>', '''table{border-collapse:collapse;width:100%}th{text-align:left;font-weight:500;color:var(--dim);font-size:15px}td,th{padding:9px 16px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}td>b{font-size:18px}td small{display:block;color:var(--dim);font-size:15px}.new{font-weight:700;font-size:14px;color:var(--hot);margin-left:7px}td q{display:block;font-weight:700;quotes:none}td q small{font-weight:400;display:inline;margin-left:6px}
+.find{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;min-height:44px;padding:6px 12px;width:min(340px,100%);margin-top:8px}.n td:nth-child(1){width:15%}.n td:nth-child(2){width:27%}.n td:nth-child(3){width:15%}.n td:nth-child(4){width:6%}.v td:nth-child(1){width:34%}.v td{width:33%}
+@media(max-width:720px){tbody,tr,td{display:block;width:auto!important}thead{display:none}tr{border-bottom:1px solid var(--line);padding:10px 0}td{border:0;padding:3px 0}td[data-l]:not(:empty)::before{content:attr(data-l)": ";color:var(--dim)}td q{display:block}}
+</style>''')
+h = h.replace("function tab(){", """const noises=t=>t.groups.map(g=>`<h2>${e(g[0])}</h2><p class="lead" style="margin:0 0 4px">${e(g[1])}</p><table class="n"><thead><tr><th>Noise</th><th>Where it is used</th><th>How often</th><th>Clips</th><th>The tsundere, as an example</th></tr></thead><tbody>${g[2].map(r=>`<tr><td><b>${e(r[0])}</b>${r[1]?'<span class="new">New</span>':''}</td><td>${e(r[2])}</td><td data-l="How often">${e(r[3])}</td><td data-l="Clips">${r[4]}</td><td>${r[5].map(x=>`<q>${e(x[0])}<small>${e(x[1])}</small></q>`).join('')}</td></tr>`).join('')}</tbody></table>`).join('');
+const voices=(t,f)=>t.groups.map(([n,L])=>[n,L.filter(r=>!f||r.join(' ').toLowerCase().includes(f))]).filter(g=>g[1].length).map(([n,L])=>`<h2>${e(n)}</h2><table class="v"><thead><tr><th>Who</th><th>Him</th><th>Her</th></tr></thead><tbody>${L.map(r=>`<tr><td><b>${e(r[0][0].toUpperCase()+r[0].slice(1))}</b><small>${e(r[1])}</small></td><td data-l="Him">${e(r[2])}</td><td data-l="Her">${e(r[3])}</td></tr>`).join('')}</tbody></table>`).join('')||'<p>Nothing found.</p>';
+function tab(){""")
+h = h.replace(" $('out').innerHTML=`<p class=\"lead\">${e(t.lead)}</p>${t.n?", " if(t.kind){$('out').onclick=null;$('out').innerHTML=`<p class=\"lead\">${e(t.lead)}</p>`+(t.kind==='noises'?noises(t):`<input class=\"find\" id=\"find\" type=\"search\" placeholder=\"Find a personality, a word, an accent\" aria-label=\"Find\"><div id=\"list\">${voices(t)}</div>`);if($('find'))$('find').oninput=v=>{$('list').innerHTML=voices(t,v.target.value.trim().toLowerCase())};return}\n $('out').innerHTML=`<p class=\"lead\">${e(t.lead)}</p>${t.n?")
+assert 'if(t.kind)' in h and 'const noises' in h and 'The voices of v6</h1>' in h
+(O/'index.html').write_text(h)
+for f in (E8/'raw/page').glob('*.json'): shutil.copy(f, O/f.name)
+print(len(h)//1024, 'KB', [t['name'] for t in new+D])

@@ -4,6 +4,7 @@
 
 ## What there is
 
+- **Proposed, not accepted (point 3824):** 19 kinds of noise, 36 clips a set, and how all 383 sound: E-0749, https://claude.ai/artifact/FcBcK6gW4qDBqBZcP5Ddnz.
 - **A set for every personality and gender,** the thralls' dispositions too: about 381. The clips of a set today: job, quest and thanks (two takes each), base, happy, angry, surprised, hurt, attack. More situations come once the way of asking is settled (E-0747 README has a menu).
 - **A voice is made from a description,** never picked from a stock list, and kept by its id. Google keeps 200 a project, each for a year after its last use, so a set is recorded soon after its voice is made.
 - **A voice for one merc, made in the game** (D-0781's second use) is Gemini too *(Claude's reading)*.
@@ -12,7 +13,7 @@
 
 *(Points 3810 and 3819; tried with the tsundere, E-0748.)*
 
-1. **The description says who:** one or two short sentences with age (adult), gender, accent, sound of the voice, pace, and the personality. The personality in it "works super well" (the designer). No passing mood. No child-like words: they are refused.
+1. **The description says who:** one or two short sentences with age (adult), gender, accent, sound of the voice, pace, and the personality. The personality in it "works super well" (the designer). **Natural, not exaggerated** (point 3824): the old descriptions were pushed because OpenAI needed it; Gemini takes "low" for very deep. A crybaby sobs only when scared. No passing mood. No child-like words: they are refused.
 2. **The direction says how this line is spoken,** in `style`: a few words ("smug, teasing") are the surest; one sentence on how it sounds gives the most expression. Both are good. What is happening to them (the story behind the line) is not needed.
 3. **One way of speaking for the whole line.** Laughing all through it, or a huff before the first word, is followed. A change on the way ("the end breaks up into sobs") is not played.
 4. **A sound is a spelled noise with its direction:** "Ngh!" with "a sharp grunt of pain", "Haah..." with "a long, weary sigh". No tags such as `<grunt>` or `<sob>`: beside a spelled noise the sound comes twice. Without a direction a noise is read out as a word.
