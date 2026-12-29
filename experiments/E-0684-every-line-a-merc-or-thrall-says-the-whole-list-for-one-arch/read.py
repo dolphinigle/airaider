@@ -21,7 +21,7 @@ Fail a line only for a real fault:
 - crafted: it is written to be quoted: a proverb, a wise saying, a clever turn or a joke that this person would not make
 - gender: this man or this woman would not say it (it is plainly the other's), it rests on a stock idea of what men or women are like, or the gender is dragged in to prove it
 - twin: it is the same thought or the same joke as another line of the same moment, in either set, only in other words (fail the later of the two; a shared subject is no fault, and neither is a very short plain cry)
-- person: it gives {n}, a newcomer, a captive or an enemy's leader a sex, or treats a grown member of the company as a child
+- person: it gives {n}, a newcomer, a captive, an envoy or an enemy's leader a sex, or treats a grown member of the company as a child
 - thrall: a thrall asks for freedom or pay, or forgets that they are one
 - english: a mistake that is not this person's own way of talking
 Plain lines, odd worries, vanity, sulking, dry humour and strange habits that come from who is speaking are wanted: they are no fault. Nor is it a fault that a line shows nothing of the speaker's gender; most do not. A line may fit other moments too, as long as it fits this one. Most lines are fine. Lines marked with a star are settled already: only there to compare with.

@@ -32,9 +32,10 @@ def bad(t, k, v):
     if ('{n}' in t) != (k in TWO): return 'no {n}' if k in TWO else 'stray {n}'
     if (x := GAME.search(t)) and x[0].lower() not in e: return 'game word'
     if SPELL.search(t): return 'spelling'
-    if (x := PRON.search(t)) and not ANTE.search(t) and (g in ('foes', 'boss') or k in TWO or OTHERS.search(k) or not re.search(r"\b(?:an?|my|our|one)(?: [a-z']+){1,3}", t[:x.start()], re.I)): return 'he or she'  # "my old master... he" is the speaker's own past
+    if (x := PRON.search(t)) and not ANTE.search(t) and (g in ('foes', 'boss', 'envoy') or k in TWO or OTHERS.search(k) or not re.search(r"\b(?:an?|my|our|one)(?: [a-z']+){1,3}", t[:x.start()], re.I)): return 'he or she'  # "my old master... he" is the speaker's own past
     if k in TWO and (PRON.search(t) and not re.search(r'\bmy (mother|father|sister|brother|gran\w*|mum|dad|aunt|uncle)\b', t) or SEXED.search(KIN.sub('', t))): return '{n} given a sex'
     if g == 'boss' and SEXED.search(re.sub(r'\b(kings?|queens?|jarls?)\b', '', KIN.sub('', t))): return 'leader given a sex'
+    if g == 'envoy' and (x := next((m for m in SEXED.finditer(SELF.sub('', KIN.sub('', t))) if m[0].lower() in ('sir', 'madam', 'lord', 'mister', 'missus') or m[0].lower() not in e), None)): return 'envoy given a sex'
     if not own and (x := CROWD.search(KIN.sub('', t))) and (x[1] or x[2]).lower() not in e: return 'crowd given a sex'
     if (x := SELF.search(t)) and re.search(WRONGSEX[me], x[0], re.I): return 'speaker given the other sex'
     if re.search(rf"\b(?:your|a) (?:big|older|little|old) {'sister' if me == 'man' else 'brother'}(?:'s)? (?:is|has|will|loves|wants|needs|says|here)\b|\bas an? (?:{WRONGSEX[me][3:-3]})\b", t, re.I): return 'speaker given the other sex'
@@ -77,24 +78,28 @@ STOP |= {st(w) for w in STOP}
 class Jokes:
     """the same idea in many voices at one moment: two uncommon words together, or the same first four words, by how many voices; full() at CAP voices, worn() is told to the writer from TELL voices"""
     CAP, TELL = 8, 4
+    WORD, WTELL = 24, 7  # at an envoy one uncommon word alone counts too (wrestling with every orc, flowers for every elf): 990 lines answer the same nine people
+    PLAIN = {st(w) for w in "you'll you'd look off down yes help job tell keep back need want mean little good better first last way thing people please thank thanks people's work today tonight tomorrow while once until before after sure right leave stay stand find bring call ask promise word listen hear speak talk talking friend friends nobody everybody somebody nice kind really always own old long big small time day name".split()}
+    LAND = {st(w) for w in "elf elves tree trees northerner north jarl trader cat sell buy bargain pay gold scholar book books read teacher castle court wolf wolves hunt hunter howl sea sail sailor captain orc shout roar hit strong quiet watch".split()}; LCAP = 60  # a land's own words are its colour, not an idea: up to 45 voices
+    cap = lambda s, b, p: s.LCAP if p[0] == 'word' and p[1] in s.LAND else s.WORD if p[0] == 'word' else 5 if b.startswith('envoy') and s.CAP < 9 else s.CAP
     def __init__(s): s.by = collections.defaultdict(lambda: collections.defaultdict(dict)); s.own = {}; s.lock = threading.Lock()
     def pairs(s, t, k):
         b = L.base(k)
         if b not in s.own: s.own[b] = {st(w) for w in W(b + ' ' + L.M[b.split('/')[0]][1].get(b.split('/', 1)[1], '') if b.split('/')[0] in L.M else b)}
         ws = sorted({st(w) for w in W(t)} - STOP - s.own[b] - {'', '{n}'}); w = [x.split("'")[0] for x in W(t)][:4]
-        return b, [(x, y) for i, x in enumerate(ws) for y in ws[i + 1:]] + ([('opens', ' '.join(w))] if len(w) == 4 else [])
+        return b, [(x, y) for i, x in enumerate(ws) for y in ws[i + 1:]] + ([('opens', ' '.join(w))] if len(w) == 4 else []) + ([('word', x) for x in ws if x not in s.PLAIN] if b.startswith('envoy') else [])
     def add(s, t, k, v):
         b, ps = s.pairs(t, k)
         with s.lock:
             for p in ps: s.by[b][p].setdefault(v, t)
     def full(s, t, k, v):
         b, ps = s.pairs(t, k)
-        with s.lock: return next((p for p in ps if len(s.by[b][p]) >= s.CAP and v not in s.by[b][p]), None)
+        with s.lock: return next((p for p in ps if len(s.by[b][p]) >= s.cap(b, p) and v not in s.by[b][p]), None)
     def worn(s, k, v, n=5):
-        out, had = [], set()
+        out, had = [], set(); envoy = k.startswith('envoy'); n = 14 if envoy else n
         with s.lock:
             for p, vs in sorted(s.by[L.base(k)].items(), key=lambda x: -len(x[1])):
-                if len(vs) < s.TELL or len(out) == n: break
-                if had & set(p): continue
-                had |= set(p) - {'opens'}; out.append(min(vs.values(), key=len))
+                if len(vs) < (3 if envoy else s.TELL) or len(out) == n: break
+                if had & set(p) or p[0] == 'word' and len(vs) < s.WTELL: continue
+                had |= set(p) - {'opens', 'word'}; out.append(min(vs.values(), key=len))
         return out

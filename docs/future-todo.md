@@ -1487,7 +1487,7 @@ The designer, verbatim: "also add todo: for every apri of archetype we want a na
 
 ## FT-174 — v6: what a faction's envoy says at the quest's start, and the merc's answer
 
-**Status:** the envoys' personalities, 36 lines and the reply bubble accepted (point 3712); next, the merc replies designed, then both written in bulk; v6 content (v6-todo.md B24) · **Reported:** 2026-12-29 (D-1103 point 3696)
+**Status:** the envoys' personalities, 36 lines and the reply bubble accepted (point 3712); the 8,505 merc replies written (point 3721), waiting for the designer's look; next, the envoys' own 6,300 lines; v6 content (v6-todo.md B24) · **Reported:** 2026-12-29 (D-1103 point 3696)
 
 The designer, verbatim: "add todo after this: the envoy dialogue at quest start should be different than quest text. its the envoy DIRECTLY speaking, so shorter". "the ultimate goal is, for every quest text, we have the corresponding "opening dialogue". it should be short and like a normal quest dialgoue thing. for example, "The undead are weak to fire" etc." (point 3701) "when talking it should be the envoy personality showing" (point 3702) "the texts should reflect that the company is taking up on their offer, as context. in game, the merc will reply too, if ai is on ai will also write both the envoy and the reply dialogue. with no ai, the merc should have a dialogue for replying to them, e.g., several options per combination of (archetype, gender, faction) maybe?" (point 3704) "ahve one writer writes MOST of it instead of one per writer, to make them varied" (point 3712)
 

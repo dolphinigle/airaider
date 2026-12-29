@@ -1,7 +1,7 @@
-"""Brings the runs of all.sh (raw/b3-GROUP) into raw/bulk: lines, dropped, calls, readings. python3 merge.py [try]   Each run is moved to raw/merged/ after; raw/bulk is copied to raw/bulk-before-merge first."""
+"""Brings the runs of all.sh (raw/b3-GROUP) and the envoys (raw/envoy) into raw/bulk: lines, dropped, calls, readings. python3 merge.py [try]   Each run is moved to raw/merged/ after; raw/bulk is copied to raw/bulk-before-merge first."""
 import json, glob, os, shutil, sys, lines as L
 from write import RAW, slug
-B = RAW / 'bulk'; D = sorted(glob.glob(str(RAW / 'b3-*'))); n = 0
+B = RAW / 'bulk'; D = sorted(glob.glob(str(RAW / 'b3-*')) + glob.glob(str(RAW / 'envoy'))); n = 0
 if 'try' not in sys.argv and not (RAW / 'bulk-before-merge').exists(): shutil.copytree(B, RAW / 'bulk-before-merge')
 for d in D:
     m = 0
