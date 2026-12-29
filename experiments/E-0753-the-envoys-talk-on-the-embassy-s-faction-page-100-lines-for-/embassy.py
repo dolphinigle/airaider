@@ -1,5 +1,5 @@
 """The envoys' talk on the Embassy's faction page: 100 lines a faction and step of favour (D-1103 point 3865). One Opus writer a faction, a step at a time, that sees all its own lines.
-python3 embassy.py prompt VOICE | write [--n 100] [--steps a,b] [--out DIR] [voice ..] (resumes) | sample N [seed] [--out DIR]"""
+python3 embassy.py prompt VOICE | write [--n 100] [--steps a,b] [--out DIR] [voice ..] (resumes) | read [voice ..] (then write again fills the gaps) | sample N [seed] [--out DIR]"""
 import json, os, re, sys, time, random, collections
 from concurrent.futures import ThreadPoolExecutor
 H = os.path.dirname(os.path.abspath(__file__)); A = sys.argv[1:]; sys.argv = ['x', 'prompt', 'jarldom']
@@ -81,11 +81,38 @@ def write(v):
                 seen.add(t); new.append(dict(f=f, t=t))
             with open(OUT + v + '.jsonl', 'a') as h: h.writelines(json.dumps(r, ensure_ascii=False) + '\n' for r in new)
             print(time.strftime('%H:%M:%S'), v, f, len(new), 'of', want, tok, 'tokens', round(time.time() - s), 's', dict(drop), flush=True)
+RS = '''You read the greetings of one character in a fantasy RPG for the first time, as a careful player and editor would. The envoy of {name} stands in the Embassy of the player, who runs a company of mercenaries. Each time the player comes, the game shows one of these lines, picked by chance; the number before a line is how much this faction likes the company at that time, from -10 (hated) over 0 (strangers) to 1000 (one of their own).
+
+The envoy: {who} {own}
+
+Fail a line only for a real fault:
+- greeting: it would not do as the first words when somebody walks up
+- sense: a player would stop and ask "what does that mean?", or nobody would say it
+- untrue: it states something that may well be false when it is shown: a wound or blood on the player, new clothes, a certain deed, gift, time of day, weather or season, something that just happened. A look ("you look tired", "you look well"), a question and what the envoy says of themself are fine
+- step: it is plainly too warm or too cold for its number
+- person: it shows that the envoy, the player or somebody of the company is a man or a woman; or a child is in it
+- english: a mistake that is not part of how this envoy talks{verse}
+Most lines are fine. Answer with JSON lines only, one for each FAILED line: {{"n": number, "fault": "greeting|sense|untrue|step|person|english", "why": "up to 10 words"}}. If none failed, answer {{"n": 0}}.'''
+def read(v):  # reads what was not read yet; failed lines go to dropped.jsonl, and write fills their places
+    f = OUT + 'read-' + v + '.txt'; done = set(open(f).read().split('\n')) if os.path.exists(f) else set(); R = [r for r in load(v) if r['t'] not in done]; tot = collections.Counter(read=len(R))
+    s = RS.format(name=o.NAME[v], who=o.WHO[v], own=OWN.get(v, ''), verse='; or its two lines do not rhyme fully, or it stumbles when read aloud' if v == 'woods' else ''); gone = {}
+    for a in range(0, len(R), 370):
+        part = R[a:a + 370]; out, tok = o.q.ask(s, '\n'.join(f"{k + 1}. ({r['f']}) {r['t']}" for k, r in enumerate(part)), 'low')
+        for l in out.splitlines():
+            try: d = json.loads(l.strip().rstrip(',')); k = int(d['n']) - 1
+            except Exception: continue
+            if 0 <= k < len(part): gone[part[k]['t']] = d; tot[d.get('fault')] += 1
+    A2 = load(v); open(OUT + v + '.tmp', 'w').writelines(json.dumps(r, ensure_ascii=False) + '\n' for r in A2 if r['t'] not in gone); os.replace(OUT + v + '.tmp', OUT + v + '.jsonl')
+    with open(OUT + 'dropped.jsonl', 'a') as h: h.writelines(json.dumps(r | dict(v=v, **{k: gone[r['t']].get(k) for k in ('fault', 'why')}), ensure_ascii=False) + '\n' for r in A2 if r['t'] in gone)
+    with open(f, 'a') as h: h.writelines(r['t'] + '\n' for r in R if r['t'] not in gone)
+    print(time.strftime('%H:%M:%S'), v, dict(tot), flush=True)
 if __name__ == '__main__':
     c = A.pop(0)
     if c == 'prompt': print(system(A[0]))
     if c == 'write':
         with ThreadPoolExecutor(int(os.environ.get('LANES', 5))) as ex: [x.result() for x in [ex.submit(write, v) for v in ([a for a in A if a in o.V] or o.V)]]
+    if c == 'read':
+        with ThreadPoolExecutor(int(os.environ.get('LANES', 4))) as ex: [x.result() for x in [ex.submit(read, v) for v in ([a for a in A if a in o.V] or o.V)]]
     if c == 'sample':
         g = random.Random(A[1] if len(A) > 1 else 1)
         for v in o.V:

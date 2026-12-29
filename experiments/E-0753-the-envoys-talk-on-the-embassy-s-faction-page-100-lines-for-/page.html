@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>What the envoys say</title>
-<meta name="claude:search" content="The Embassy screen of the game Fort Misfits with its envoy speaking, painted two ways, and the greetings of nine fantasy factions. Pick a faction and how much it likes you, and its envoy says a random line in front of a painted view of their home. A second tab lists the names of every trust level for each faction. Also known as faction reputation levels, envoy dialogue browser.">
+<meta name="claude:search" content="The Embassy screen of the game Fort Misfits with its envoy speaking, and the greetings of nine fantasy factions. Pick a faction and how much it likes you, and its envoy says a random line in front of a painted view of their home. A second tab lists the names of every trust level for each faction. Also known as faction reputation levels, envoy dialogue browser.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Alegreya+Sans:wght@400;500;700&display=swap">
 <style>
@@ -36,7 +36,7 @@ th,td{padding:12px;text-align:left;border:1px solid var(--line);line-height:1.2}
 @media(max-width:760px){.fac{grid-template-columns:repeat(3,minmax(0,1fr))}.fac button{border-radius:4px}.scene{height:560px}.scene .who{right:-12%;height:74%}.bub{top:16px;left:16px;width:calc(100% - 32px);font-size:20px}.bub::after{right:28%;top:100%;border:8px solid transparent;border-top:14px solid #493a29}.again{left:16px}.st{grid-template-columns:repeat(3,minmax(0,1fr))}.st button{border-bottom:1px solid var(--line)}.all{columns:1}table{font-size:14px;min-width:860px}}
 </style></head><body>
 <div class="w"><header><h1>What the envoys say</h1><nav class="tabs"><button id="t-screen">The screen</button><button id="t-talk">Greetings</button><button id="t-names">Names of trust</button></nav></header></div>
-<main id="screen" hidden><div class="w"><h2>A. A dialogue box along the bottom</h2><p class="sub">Press a picture to see it large.</p><button class="pic"><img src="img/screen-box.webp" alt="The Embassy with the Northern Jarldom open: the envoy greets the player in a dialogue box along the bottom of the painting"></button><h2>B. A bubble beside the head</h2><button class="pic"><img src="img/screen-bubble.webp" alt="The same screen with the greeting in a speech bubble beside the envoy's head"></button></div><dialog id="big"><button aria-label="Close"><img alt=""></button></dialog></main>
+<main id="screen" hidden><div class="w"><button class="pic"><img src="img/screen.webp" alt="The Embassy with the Northern Jarldom open. The envoy says in a bubble: Glad you came over. I’m no good at sitting around. Under the favour of 96 stands the name of the step, Shipmate"></button></div><dialog id="big"><button aria-label="Close"><img alt=""></button></dialog></main>
 <main id="talk"><div class="w"><div class="fac" id="fac"></div>
 <div class="scene"><img class="home" id="home" alt=""><img class="who" id="who" alt="The envoy"><div class="bub" aria-live="polite"><b id="rank"></b><span id="say">Loading the lines…</span></div><button class="again" id="again">Another line</button></div>
 <div class="st" id="st"></div>
