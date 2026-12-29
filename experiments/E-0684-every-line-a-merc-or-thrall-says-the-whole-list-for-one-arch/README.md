@@ -5,7 +5,7 @@ date: 2026-12-26
 status: done
 type: research
 question: At which moments does a merc or thrall speak, and how many lines does one archetype need?
-verdict: 304 moments, 1,440 lines for each gender of an archetype; all 534,360 written, read and in final/
+verdict: 313 moments, 1,467 lines for each gender of an archetype; all 542,865 written, read and in final/
 decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -24,6 +24,13 @@ Read in v5: `quest/dialogue.ts` (every stock table), `week/notes.ts`, `events/po
 - Round 2 (point 2781): 301 moments, the designer's cuts and additions in. Round 1 had 271. Curios: 4,680 with 9,398 skills: 56 pairs of kind and skill, 523 with what is at stake.
 - Speed: 100 kept lines take 28.3 s and about 3,100 tokens written, four calls at once (E-0680's trials): about 51,000 lines an hour, if the subscription's limit allows.
 - Point 2769's list missed: relationships by name (15), needs by name, the enemies, the lands, answers to hiring, sending away, lessons and loans, and that thralls comment too.
+
+## The envoys (2026-12-29, point 3721)
+
+Nine moments more, "envoy" in `lines.txt` and `moments.txt`: a merc of the squad answers the envoy at a quest's start (E-0725 step 4). Mercs only, three a set: **8,505 lines, in `final/`; no older line changed** (checked against the commit before). $48 by the CLI's prices, about 35 minutes, 14 calls at once.
+- One call wrote all nine envoys for one voice and gender, so a writer saw its whole set. 11,344 lines came back first, then 2,696 for the gaps; Sonnet read every line kept and failed 6.8% (voice 1.9, the same thought 1.6, sense 1.0, moment 0.8); planted wrong lines seen: 1,012 of 1,052. Three lines are Claude's own.
+- 165 voices answer the same nine people, so `rules.py` `Jokes` counts single words here too: an idea (wrestling the orc, flowers for the elf) at most 16 voices, 24 for the last gaps; a land's own words 45, then 60. At first those words were capped at 16 too, which refused a sixth of the lines for "elf" or "castle"; `back()` brought them back.
+- A habit seen only over all voices: a third of the answers to three envoys ended in ", hunter", ", sailor" or ", orc". `callname.py` took it out of most, and those lines were read again; `moments.txt` now asks for one in twelve at most.
 
 ## Next
 

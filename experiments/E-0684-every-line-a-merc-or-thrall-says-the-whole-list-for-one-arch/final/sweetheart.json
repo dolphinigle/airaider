@@ -541,6 +541,114 @@
 "Are you holding up? We're not giving them this fort."
 ]
 },
+"envoy/Jarldom envoy | Short and honest": {
+"man": [
+"Are you sleeping at all, up there in the snow?",
+"Your warriors can be frightened around me. I'd never think less of them.",
+"I'll bring my friends back. You go and get warm."
+],
+"woman": [
+"You spoke to me like a fighter. People usually pat my arm.",
+"Do you have somebody to hug, up in all that snow?",
+"How are you? Truly, not the brave answer."
+]
+},
+"envoy/Western Kingdom envoy | Gallant and formal": {
+"man": [
+"You thank everyone so nicely. I hope the crown thanks you.",
+"Safe journey back to your castle. Rest when you get there.",
+"If a knight's ever too worn out to be brave, send them to me."
+],
+"woman": [
+"I hope somebody hugs whoever wears that crown.",
+"Knights always want to rescue me. I'd sooner look out for them.",
+"My friends come first, even before your crown. Forgive me."
+]
+},
+"envoy/Eastern Empire envoy | Too polite to say it's bad": {
+"man": [
+"You can say the worst part plainly. I won't be upset.",
+"You've been so patient with us. Has this been worrying you long?",
+"When everyone's safe, I'd love to hear what you're studying."
+],
+"woman": [
+"I was never quick at lessons. You make me feel clever.",
+"Even an honoured guest gets stubborn. I'm staying beside my friends.",
+"Do your scholars remember to eat? Somebody should knock."
+]
+},
+"envoy/Isles envoy | A loud, cheerful sailor": {
+"man": [
+"You look after your whole crew. Who looks after you?",
+"All that shouting. Is your throat all right?",
+"I do get seasick, but I'd still love to visit your islands."
+],
+"woman": [
+"Do you get homesick? I know I would.",
+"Sailors say I'm too gentle for the sea. What do you think?",
+"Be careful out at sea, dear."
+]
+},
+"envoy/Wolfkin envoy | Calm, few words": {
+"man": [
+"My friends are my pack. I'm not leaving one behind.",
+"Is somebody keeping you company in that dark forest?",
+"Stay warm. We're going now."
+],
+"woman": [
+"People think I'm harmless. Not when my friends are in danger.",
+"Does your pack let you be tired sometimes?",
+"Your pack must miss you, hunter."
+]
+},
+"envoy/Catfolk envoy | A charming dealer": {
+"man": [
+"You said that so lightly. Are you all right, really?",
+"Drink plenty of water on that desert road home.",
+"You don't owe me a favour for this. I'd have worried anyway."
+],
+"woman": [
+"Does it get lonely, being so clever with everyone?",
+"Couldn't we be friends as well, not only partners in business?",
+"Get some rest, won't you? The bazaar can manage one evening."
+]
+},
+"envoy/Elven envoy | Gentle, in rhyme": {
+"man": [
+"You sound sad. Has it been a long time?",
+"Would you make a rhyme for my friends, when they're all safe?",
+"If something's hurting your woods, I'm not stopping until it's gone."
+],
+"woman": [
+"Do the trees comfort you, when you're sad?",
+"One day I'd love to hear you rhyme about something happy.",
+"They say I cry too easily. I think you'd understand."
+]
+},
+"envoy/Dragon Throne envoy | Very haughty": {
+"man": [
+"Does the Hoardlord ever ask how you are?",
+"Be as sharp as you like with me. Not with my friends.",
+"I hope somebody's kind to you today. Goodbye."
+],
+"woman": [
+"You could have a friend here, you know. Even me.",
+"You're forgiven, dear. We're going.",
+"My friends are worth more than all your Hoardlord's gold."
+]
+},
+"envoy/Orc envoy | Crude and good-humoured": {
+"man": [
+"Next time you fight, get your cuts cleaned after. Even the small ones.",
+"I don't like hitting people. For my friends, I will.",
+"Is it true orcs hug hard? I'd like one when we're back."
+],
+"woman": [
+"Orcs always ask if I'm lost. I'm not, dear. I'm fighting.",
+"Does your Warchief ever get scared? I'd sit with them.",
+"When my friends are in danger, I'm stubborn as any orc."
+]
+},
 "lands/Wilderness": {
 "man": [
 "Tell me if you get scratched. Even a little one.",
