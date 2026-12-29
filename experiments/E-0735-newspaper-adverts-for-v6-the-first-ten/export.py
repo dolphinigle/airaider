@@ -1,6 +1,6 @@
 """python3 export.py: every advert, small news and large picture of adverts.txt and large.txt into the game: assets v6/newspaper/<id>.webp and newspaper.json (id, kind, line, picture; a large picture has no line). Only after the designer accepted them: rows still open go in WAIT. Then commit and push in the assets repo."""
 import json, os, shutil, make, large
-WAIT = set() # ids drawn but not accepted yet: they stay out
+WAIT = {l.split('|')[0].strip() for l in open('tables/bad.txt')} # drawn badly: they stay out
 A = os.path.realpath('../../v6/newspaper') if os.path.isdir('../../v6/newspaper') else '/mnt/work/airaider/assets/v6/newspaper'
 rows = [(k, make.kind(k), make.T[k][0], f'raw/ink/{k}.webp') for k in make.K] + [(k, 'large', '', f'raw/large/{k}.webp') for k in large.T]
 rows = [r for r in rows if r[0] not in WAIT]; ids = [r[0] for r in rows]; assert len(set(ids)) == len(ids), 'an id is used twice'

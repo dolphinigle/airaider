@@ -20,13 +20,17 @@ Three kinds, all Newspaper Engraving ([woodcuts.md](../../docs/design/woodcuts.m
 6. **Draw** one or two sheets of each kind, look, then the rest: `bash bulk.sh sheet5 news2 large-sheet4 ...` (four at a time, skips what is drawn).
 7. **Cut:** `python3 make.py cut` → `raw/ink/<id>.webp`; `python3 large.py finish [id ...]` → `raw/large/<id>.webp`, with the thin frame. FAULT = a drawing touches its cell's edge.
 8. **Measure:** `python3 large_measure.py raw/large/*.webp`: strong 14 to 18, bare 35 to 56 (the mill: 15 and 44). `python3 small_measure.py`: adverts and news against the accepted ones; it names those far outside.
-9. **Look** (Haiku agents, on contact sheets with the ids): `python3 contact.py`. The right thing, whole, no words, no malformed bodies, everybody grown. A picture that fails is left out (`tables/bad.txt`, id and reason) or its row goes on a new sheet.
+9. **Look, blind:** `python3 blind.py OUT` makes sheets with numbers only; move `blind.json` out of the folder; Haiku agents write "number | what is drawn | anything wrong" for about 100 pictures each; `python3 compare.py blind.json see-*.txt` puts what they saw beside what was asked, and you read it all. Never show them what was asked for: then they see it. (`contact.py` has the ids and words, for the designer or yourself.)
+   A picture that does not read: write the row in plainer words on a new sheet, its old row renamed `old-<id> | | words | unused`. After two tries it goes out: `tables/bad.txt`, id and reason.
 10. **The page:** `python3 page.py OUT`, then `node look.mjs OUT`; link in the README.
 11. **When accepted:** `python3 export.py` puts them all in the assets `v6/newspaper/` with `newspaper.json`; commit and push there.
 
 The mill, the first large picture, is cut from the accepted page `raw/large/accepted-page.png` (E-0615 `FPEn2.png`; in Google Drive, `docs/archive.md`).
 
 ## Lessons
+
+- Ask for what is there, never for what is missing: "a dry river", "a pie dish without its pie", "half shorn" come out as a river, a pie, a sheep.
+- A thing that needs its colour or its size to be known does not read (a bale of furs, a dragon's scale): put a thing beside it that tells.
 
 - A sample's subject and colour are copied too: black on white, and the prompt says to take only the hand.
 - Adverts want "strong dark outlines"; small news and large pictures "thin clean outlines" and parallel lines.

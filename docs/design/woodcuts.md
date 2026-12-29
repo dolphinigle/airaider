@@ -13,7 +13,7 @@ Read this before asking for, drawing or placing any woodcut in v6. It names the 
 | **Vivid Woodcut, sepia** | Plain decoration: empty space on a sheet, a quiet week, the end of a short list; separators on a report (the end of the week) | The same drawing in one light brown ink | Drawn when a screen needs one |
 | **Background Woodcut** | Faint, behind the facts, on a few pages only: a unit's page, a building's page | The merc card's fine airy line drawing with long curving plants | Units: [art-on-paper.md](art-on-paper.md). **Buildings: done, all 53 (point 3688)** |
 | **Wood Carving** | The narrow strip beside a picture or at a row's left end | Cream ornament cut from a coloured ground: [wood-carvings.md](wood-carvings.md) | Nothing: 53 buildings, mercs, thralls, captives and relics are done |
-| **Newspaper Engraving** | The newspaper only | Thin even pen lines, a full scene in a frame | 21 adverts, 9 small news and 6 large pictures done; on the way to 400, 200 and 100 (point 3766, FT-147) |
+| **Newspaper Engraving** | The newspaper only | Thin even pen lines, a full scene in a frame | Nothing: 404 adverts, 200 small news, 105 large pictures |
 
 **Choosing, in order:** Is it the newspaper? Engraving. Does it stand behind words and numbers? Background Woodcut, and only on the pages named above; everywhere else the paper behind facts is clean. Does it separate or show something the player reads? Vivid, colour. Does it only fill a gap? Vivid, sepia. Does it stand beside a picture as a narrow strip? Wood Carving.
 
@@ -108,15 +108,15 @@ An animal with the thing of the unit's skill, in the unit's three colours, plant
 
 **Only in the newspaper** ("that style you used is exclusively for newspaper"). ![Newspaper Engraving](../img/concept-art/paper/style-newspaper-engraving.jpg)
 
-- **The large picture of a week with no events:** thin, even pen lines, shade by fine parallel lines over every surface, the sky too; one dark brown; a full scene in a thin frame. Nothing in it reads as news. Six accepted (point 3765): `newspaper.json`, kind `large`, 1536 × 1024, brown ink on a clear ground with its thin frame.
+- **The large picture of a week with no events:** thin, even pen lines, shade by fine parallel lines over every surface, the sky too; one dark brown; a full scene in a thin frame. Nothing in it reads as news. 105 (points 3765, 3766): `newspaper.json`, kind `large`, 1536 × 1024, brown ink on a clear ground with its thin frame.
 - **Adverts and small news are drawn far simpler** (points 3727, 3732, 3734): tiny, a few strong lines, half of it bare paper. **An advert** is one thing standing free on the paper. **A small news** is a whole scene that fills its frame, twice as wide as high.
-- **DONE: 21 adverts and 9 small news,** more when they are needed. Look: https://claude.ai/artifact/XrYVU7oUpWdCqTad8pDkPt. Files: assets `v6/newspaper/<id>.webp`, brown ink on a clear ground, and `newspaper.json` with each one's kind and line. **To make more of any of the three: [E-0735 HOWTO.md](../../experiments/E-0735-newspaper-adverts-for-v6-the-first-ten/HOWTO.md).**
+- **DONE: 404 adverts and 200 small news** (point 3766). Look: https://claude.ai/artifact/XrYVU7oUpWdCqTad8pDkPt. Files: assets `v6/newspaper/<id>.webp`, brown ink on a clear ground, and `newspaper.json` with each one's kind and line. **To make more of any of the three: [E-0735 HOWTO.md](../../experiments/E-0735-newspaper-adverts-for-v6-the-first-ten/HOWTO.md).**
 
 **On the page:**
 
 - **Only in spare space at the right,** under Coming Up; none when the page is full. **Never in the News column: that holds the small events only, each with its full colour picture** (point 3727).
 - A box with a thin brown line; the picture above, its line under it. The advert has a little room round it; the small news touches the box at the top and both sides.
-- **The words are live text, never in the picture:** Old Standard Bold (`v6/apps/game/fonts/old-standard/`, free licence, ship its `OFL.txt`; Latin, Russian, Vietnamese), brown `#73512f`, on one line, about 1.1% of the screen's width high. Only here; everything else is Merriweather.
+- **The words are live text, never in the picture:** Old Standard Bold (`v6/apps/game/fonts/old-standard/`, free licence, ship its `OFL.txt`; Latin, Russian, Vietnamese), brown `#73512f`, about 1.1% of the screen's width high; on one line, a long one on two lines of about the same length (*Claude's:* most are wider than the box). Only here; everything else is Merriweather.
 - *Claude's:* drawn by chance, none again until all have been shown; an advert and a small news side by side where two fit. A click does nothing.
 
 ## 5. Wood Carving

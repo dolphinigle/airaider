@@ -1,6 +1,6 @@
 """The newspaper's adverts (FT-147, woodcuts.md section 4), nine to a sheet (the designer: "generate several per prompt"). Run from this folder.
 make.py table     table.json for the art gate
-make.py prompts   prompts/sheet<N>.txt
+make.py prompts   prompts/sheet<N>.txt; one that is there stays
 make.py cut       every sheet cut into raw/ink/<key>.webp: the drawing in the paper's brown on a clear ground; FAULT where a drawing touches its cell's edge"""
 import json, os, sys
 import numpy as np
@@ -33,11 +33,15 @@ No people. No words, letters or numbers anywhere.'''
 if __name__ == '__main__':
     if sys.argv[1] == 'table': json.dump([dict(id=k, concept=T[k][0], artConcept=T[k][1]) for k in K], open('table.json', 'w'), indent=1); print(len(K), 'rows', {n: sum(kind(k) == n for k in K) for n in ('advert', 'news')})
     for n, ks in SHEETS.items():
+        if sys.argv[2:] and n not in sys.argv[2:]: continue # cut: only the sheets named, or all
         f = f'raw/pics/{n}.png'
-        if sys.argv[1] == 'prompts': open(f'prompts/{n}.txt', 'w').write(prompt(ks))
+        if sys.argv[1] == 'prompts' and not os.path.exists(f'prompts/{n}.txt'): open(f'prompts/{n}.txt', 'w').write(prompt(ks))
         elif sys.argv[1] == 'cut' and not os.path.exists(f): print('not drawn yet', n)
         elif sys.argv[1] == 'cut':
-            d = 255 - np.asarray(Image.open(f).convert('L')).astype(int); d[d < 12] = 0; H, W = d.shape; w = W // 3; full = np.flatnonzero((d > 60).any(1)); rows = np.split(full, np.flatnonzero(np.diff(full) > 14) + 1); print(n, (W, H), len(rows), 'rows') # rows are found, not reckoned
+            d = 255 - np.asarray(Image.open(f).convert('L')).astype(int); d[d < 12] = 0; H, W = d.shape; w = W // 3; full = np.flatnonzero((d > 60).any(1)); rows = np.split(full, np.flatnonzero(np.diff(full) > 14) + 1)
+            if len(rows) != (len(ks) + 2) // 3: # rows that touch: cut at the emptiest line near each third
+                q = (d > 60).mean(1); c = [0] + [int(t * H / 3 - 60 + np.argmin(q[int(t * H / 3 - 60):int(t * H / 3 + 60)])) for t in (1, 2)] + [H]; rows = [np.arange(c[i], c[i + 1]) for i in range(3)]; print('rows touch', n)
+            print(n, (W, H), len(rows), 'rows') # rows are found, not reckoned
             for i, k in enumerate(ks):
                 if kind(k) == 'unused': continue
                 R = rows[i // 3]; c = np.pad(d[R[0]:R[-1] + 1, i % 3 * w:(i % 3 + 1) * w], ((8, 8), (0, 0))); e = max((c[:, :4] > 60).mean(), (c[:, -4:] > 60).mean()); g = 6

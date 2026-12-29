@@ -43,4 +43,13 @@ Accepted (point 3734): "yes they match now, very good." 21 adverts and 9 small n
 
 ## Next
 
-**The large pictures: six accepted (points 3762, 3765),** four to a sheet, in the assets as kind `large`. **Now: 400 adverts, 200 small news, 100 large (point 3766)**: tables in `tables/`, then drawn. How to make more, step by step: [HOWTO.md](HOWTO.md).
+**The large pictures: six accepted (points 3762, 3765),** four to a sheet, in the assets as kind `large`. 
+
+**DONE, 29 December: 404 adverts, 200 small news, 105 large pictures (point 3766),** in the assets `v6/newspaper/`. All on the page above, a tab for each kind.
+
+- One writer wrote all three tables (732 rows); a fresh reader dropped 68 and mended 31 (`tables/drop.txt`). Nothing was dealt: the variety is the writer's.
+- 97 sheets on Codex, $0, about half an hour. Dark line and bare paper stay in the accepted ones' range (`small_measure.py`, `large_measure.py`); night scenes are darker.
+- **A look that knows what was asked for finds nothing:** seven Haiku agents found about ten "maybes" in 703 pictures. **A blind look** (numbers only, "what do you see?", `blind.py`, `compare.py`) found 55 that do not read: a bale of furs that is hay, a coin that is a bagel. 45 were drawn again in plainer words; 25 of those read, 20 went out. All that is out: `tables/bad.txt`, with why.
+- What Codex cannot draw this small: absence (a dry river, a frozen fall, no pie), a thing back to back, a "half" of something, a material nobody can guess without colour.
+
+How to make more, step by step: [HOWTO.md](HOWTO.md).
