@@ -51,7 +51,7 @@ Haiku read every stamp and reason right on the Roster and took them for "not ava
 
 `python3 mock/reveal/build.py; python3 mock/board/build.py; python3 page.py`; check: `bash ../E-0674-*/heavy.sh node mock/reveal/look.cjs`. The accepted pictures stay; only what lies on them is new. *Claude's:*
 
-- **The reveal** ("not yet consistent with the rest. not the balck, the texts, like the star count on skills etc."): the black plates and cards are the paper card of the other pages, edged in the star's colour; every skill has its row of stars, no "3" with a star; the finished icons, the kind's painted shield; the back button cream, "Uncover all" the green button.
+- **The reveal** ("not yet consistent with the rest. not the balck, the texts, like the star count on skills etc."). First tried as cream paper cards; the designer: "no the balck semit ransparent cardds is better, we want that. i just want to change the texts." Now the black see-through cards and both buttons stay as accepted, and only what is written on them is new: every skill with its row of stars (no "3" with a star), the finished icons with their paper rim, the kind's painted shield, the letters of the other pages.
 - **The quest board** ("this should be the core ui, since our map is portrait not landscape"): read as a slip, because the world map is wide (4000 x 2250) and quest-9 shows it wide, while the early board (quest-3) had a tall one. So the early board gets the wide map in the same corner, and bare planks above it until the Contracts Office is built.
 
 ## Verdict
