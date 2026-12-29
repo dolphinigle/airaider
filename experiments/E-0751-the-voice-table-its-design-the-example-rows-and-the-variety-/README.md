@@ -46,6 +46,8 @@ Google's library of 2,150 ready voices (`library.py`) shows the words Google use
 
 **The ears on the ten, and the tropes** (2026-12-30, point 3859): eight good; dumb muscle must be *lumbering*, sweetheart sounded like a big sister and breathy blurred her words. Both made again (tab "Ten voices", first three rows). Then all 199 entries read beside their trope pages by five readers (Opus): `tropes.txt` (which page), `tropes.py` (fetches from All The Tropes; tvtropes.org answers 403), `raw/tropes/brief.md`. **60 voices in 45 entries changed** (`changes.py`, tab "What changed"), mostly young women given breathy, silky, velvety or intimate, which sound like a grown-up seductress. Who and Talks changed in two entries only (dumb muscle, sweetheart). No reader found an example line that no longer fits.
 
+**One by one** (point 3860): the pass above read 40 entries at a time and was told most were fine: it found one text to mend. The second: `raw/tropes2/brief.md`, ten readers, 19 or 20 entries each, the trope's heart written down (`N-heart.txt`) before ours was opened, a verdict for every name (`answers.json`): about half had a real miss. `apply_tropes.py` puts them in, with Claude's overrules at its top. Both passes together: 122 of 199 entries, 76 Who, 81 Talks, 53 lines, 99 voices (`changes.py`). *Lesson:* a checker who sees our text first finds it fine; make them write what they expect first, and give no hint how many changes are wanted.
+
 ## Next
 
 The designer looks over the voices -> copied into archetypes.md (`python3 voices.py write`); hear a few; then the texts.

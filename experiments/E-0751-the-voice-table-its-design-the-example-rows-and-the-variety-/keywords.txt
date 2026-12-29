@@ -1,14 +1,14 @@
 # The voices: name | him | her, each: age / keywords / personality. "=" = the same personality as his. "accepted" = heard and accepted, kept word for word.
 # Keywords only from KEYWORDS in keywords.py: every one heard and approved by the designer. python3 keywords.py checks and writes E-0749 voices.txt
-sweetheart | 30 / soft-spoken, husky / sweet and kind, quick to worry about others | e20 / soft-spoken, high / =
+sweetheart | 20 / soft-spoken, crisp / sweet and kind, quick to worry about others | e20 / soft-spoken, high / =
 innocent | e20 / airy, animated / trusting, easily delighted by everything | e20 / airy, high / =
-gentle giant | 30 / deep, soft-spoken / big, slow and gentle, careful not to scare anyone | 30 / deep, soft-spoken / =
+gentle giant | 30 / deep, soft-spoken / big, warm and gentle, careful not to scare anyone | 30 / deep, soft-spoken / =
 team mom/dad | 40 / rich, husky / fatherly and fussing, a little stern | 40 / rich, firm / motherly and fussing, a little stern
 onee-san | | l20 / velvety, mellow / amused and gently teasing
 big brother | l20 / textured, resonant / easygoing and friendly, always joking |
 daddy | 40 / deep, rich / calm and fatherly, sure and protective |
 nice guy/girl | 20 / resonant, soft-spoken / friendly, helpful and sincere | 20 / resonant, soft-spoken / =
-yamato nadeshiko |  | 20 / soft-spoken, crisp / graceful, modest and polite, quietly firm
+yamato nadeshiko |  | 20 / soft-spoken, crisp / warm and gentle, graceful and modest, quietly firm
 gentleman | 40 / rich, crisp / courteous and cheerful, with perfect manners |
 saint | 50 / soft-spoken, textured / kind, humble and at peace | 30 / soft-spoken, airy / =
 silent protector | 30 / textured, firm / watchful, sparing with words | 30 / smoky, firm / =
@@ -20,32 +20,32 @@ country soul | 30 / mellow, resonant / sunny and sensible, a Southern accent | 2
 beast friend | 20 / husky, airy / gentle and happy, as if talking to a dog | 20 / airy, animated / =
 workaholic | 30 / crisp, fast-paced / busy and sincere, already on to the next thing | 30 / crisp, fast-paced / =
 earnest rookie | e20 / excitable, full-voiced / eager and determined, a little too loud | e20 / high, full-voiced / =
-rookie | e20 / thin, soft-spoken / polite, nervous and unsure | e20 / thin, airy / =
+rookie | e20 / crisp, excitable / eager and polite, nervous underneath | e20 / thin, excitable / =
 idealist | 20 / resonant, crisp / hopeful and sincere, easily carried away | 20 / resonant, airy / =
 hero worshipper | e20 / excitable, fast-paced / starstruck, full of admiration | e20 / excitable, fast-paced / =
-loyal retainer | 40 / deep, firm / formal and solemn, deeply devoted | 30 / deep, firm / =
+loyal retainer | 50 / deep, firm / formal and solemn, deeply devoted | 40 / deep, firm / =
 blind loyalist | 20 / crisp, firm / a soldier who never doubts an order | 20 / crisp, firm / =
 by-the-book | 40 / nasal, crisp / stiff, correct and exact | 40 / nasal, crisp / =
 doormat | 20 / soft-spoken, airy / apologetic, quick to agree | 20 / soft-spoken, thin / =
-klutz | 20 / animated, thin / flustered and apologetic, well-meaning | 20 / thin, animated / =
+klutz | 20 / animated, thin / flustered and apologetic, well-meaning | 20 / high, animated / =
 nerd | 20 / nasal, fast-paced / excited, tripping over details | 20 / nasal, excitable / quick and clever, tripping over details
 brainwashed | 30 / monotone, airy / pleasant and empty | 20 / monotone, airy / =
 reformed villain | 40 / smoky, rich / a former villain trying hard to sound nice | 30 / smoky, animated / =
 dandere | 20 / whispery, husky / gentle and shy, hardly daring to speak | 20 / whispery, airy / =
 shrinking violet | 20 / thin, airy / timid, sure of being in the way | 20 / thin, high / =
-hajidere | 20 / husky, animated / friendly but shy, flustered and embarrassed at once | 20 / soft-spoken, animated / =
+hajidere | 20 / excitable, thin / friendly, then flustered and terribly embarrassed | 20 / thin, excitable / =
 recluse | 30 / husky, monotone / awkward, out of practice with people | 30 / soft-spoken, smoky / =
 coward | 30 / nasal, thin / nervous and pleading | 20 / nasal, high / =
 nervous wreck | 30 / thin, fast-paced / jumpy and anxious | 30 / high, fast-paced / =
-paranoid | 40 / textured, whispery / tense, suspicious of everyone | 30 / smoky, whispery / =
+paranoid | 40 / textured, whispery / tense, suspicious of everyone | 30 / whispery, crisp / =
 superstitious | 50 / crackly, soft-spoken / worried, well-meaning and confiding | 40 / textured, soft-spoken / =
 reluctant hero | 30 / mellow, vocal fry / polite and weary, always about to sigh | 30 / mellow, vocal fry / =
 genki | 20 / excitable, fast-paced / bouncing with energy | 20 / excitable, high, fast-paced / =
 hot-blooded | 20 / raspy, full-voiced / burning with spirit, always near shouting | 20 / ringing, full-voiced / =
 boisterous bruiser | 40 / booming, rich / jolly and rough, full of laughter | 30 / booming, husky / =
 himbo | 20 / deep, resonant / sunny, simple and good-hearted |
-bimbo |  | 20 / high, animated / bubbly and giggly, delighted by everything
-airhead | 20 / airy, mellow / dreamy and absent-minded | 20 / airy, soft-spoken / =
+bimbo |  | 20 / high, animated / bubbly, sugary and giggly, delighted by everything
+airhead | 20 / airy, husky / dreamy, sweet and absent-minded | 20 / airy, soft-spoken / dreamy and absent-minded
 gyaru | | 20 / high, vocal fry / breezy and bold, stretching her words
 tomboy | | 20 / textured, crisp / sporty, blunt and cheerful
 dumb muscle | 30 / deep, lumbering / simple, proud and good-natured | 30 / husky, lumbering / =
@@ -57,7 +57,7 @@ thrill-seeker | 20 / excitable, crisp / daring and restless | 20 / excitable, hu
 showman | 40 / rich, full-voiced / theatrical, playing to a crowd | 30 / rich, full-voiced / =
 chatterbox | 20 / animated, fast-paced / friendly, never stopping for breath | 30 / animated, fast-paced / =
 tsundere | 20 / crisp, firm / prickly and proud, easily flustered | accepted
-ojou-sama | | 20 / ringing, rich / grand, proper and proud
+ojou-sama |  | 20 / ringing, crisp / grand, polished and haughty
 himedere |  | 20 / high, crisp / haughty, spoiled and demanding, quick to whine
 kamidere | 30 / commanding, rich / lofty, as if speaking from a throne | 30 / commanding, rich / =
 narcissist | 30 / velvety, rich / vain, admiring every word | 20 / silky, velvety / =
@@ -68,7 +68,7 @@ genius | 20 / crisp, fast-paced / brilliant, clipped and impatient | 30 / textur
 smug | 30 / smoky, velvety / self-satisfied, with a chuckle | 30 / rich, silky / =
 snob | 50 / nasal, thin / cool and disdainful | 40 / nasal, velvety / =
 queen bee |  | 30 / silky, firm / poised and sweet, with a sting
-spoiled rich | 20 / airy, resonant / pampered and careless, surprised by everything | 20 / high, airy / =
+spoiled rich | 20 / airy, nasal / pampered and careless, pouting when refused | 20 / high, airy / =
 rival | 20 / raspy, crisp / cocky and competitive, eager to win | 20 / raspy, animated / =
 born leader | 40 / commanding, resonant / sure, steady and caring | 40 / commanding, husky / =
 ambitious | 30 / velvety, firm / polished, pleasant and hungry | 30 / crisp, rich / =
@@ -76,26 +76,26 @@ aesthete | 40 / airy, velvety / refined and fussy, easily enraptured | 40 / airy
 perfectionist | 30 / crisp, thin / critical, never quite satisfied | 30 / crisp, thin / =
 control freak | 40 / firm, fast-paced / bossy and detailed | 40 / firm, fast-paced / =
 disciplinarian | 50 / hard-hitting, firm / severe and exact | 40 / hard-hitting, crisp / =
-kuudere | 20 / monotone, crisp / cool and brief, giving nothing away | 20 / monotone, silky / =
+kuudere | 20 / monotone, crisp / cool and brief, giving nothing away | 20 / monotone, soft-spoken / =
 ice queen/king | 30 / crisp, deep / cold, distant and final | 30 / crisp, silky / =
 lone wolf | 30 / raspy, smoky / guarded and wary | 20 / raspy, husky / =
 mysterious | 30 / intimate, smoky / amused, keeping a secret | 30 / intimate, smoky / =
 cool guy/girl | 20 / smoky, vocal fry / relaxed, effortless and faintly amused | 20 / husky, vocal fry / =
 the stoic | 50 / deep, monotone / grave and solemn | 40 / deep, monotone / =
 consummate professional | 40 / firm, crisp / calm, precise and businesslike | 30 / firm, crisp / =
-zen master | 60 / mellow, unhurried / at ease with everything | 50 / soft-spoken, unhurried / =
+zen master | 70 / mellow, unhurried / a wise old master, kindly and quietly amused | 60 / soft-spoken, unhurried / =
 tough survivor | 40 / textured, raspy / dry, tough and unbothered | 40 / textured, raspy / =
 old hand | 60 / crackly, deep / dry, patient and gruffly kind | 50 / textured, husky / =
 haunted veteran | 50 / smoky, textured / tired and tense, never off guard | 40 / smoky, textured / =
 penitent | 40 / soft-spoken, deep / heavy-hearted, earnest and humble | 30 / soft-spoken, husky / =
-death seeker | 30 / monotone, smoky / calm and empty, past caring | 30 / monotone, thin / =
+death seeker | 30 / monotone, smoky / calm and empty, past caring | 30 / husky, monotone / calm, grim and weary, past caring
 jaded | 40 / monotone, vocal fry / tired, bored by everything | 30 / monotone, vocal fry / =
 outsider | 30 / deep, firm / polite, serious and puzzled, an Eastern European accent | 20 / rich, firm / =
-empty one | 30 / velvety, monotone / friendly but hollow, never quite right | 20 / soft-spoken, monotone / =
+empty one | 30 / soft-spoken, monotone / friendly but hollow, never quite right | 20 / monotone, thin / =
 ancient one | 40 / velvety, unhurried / mild, fond and old-fashioned | 40 / velvety, unhurried / =
-jerk | 30 / nasal, hard-hitting / rude and contemptuous | 20 / nasal, hard-hitting / =
-grump | accepted | 40 / husky, raspy / gruff and grumbling, good at heart
-hinedere | 20 / velvety, vocal fry / sarcastic, condescending and bored | 20 / velvety, vocal fry / =
+jerk | 30 / nasal, hard-hitting / smug, rude and contemptuous | 20 / nasal, hard-hitting / =
+grump | accepted | 50 / raspy, textured / short-tempered, gruff and grumbling, good at heart
+hinedere | l20 / crisp, vocal fry / sarcastic, condescending and coldly amused | l20 / crisp, vocal fry / =
 blunt | 30 / firm, textured / plain and direct, without malice | 30 / firm, textured / =
 bad boy | 20 / smoky, drawling / cocky, with a grin |
 bully | 30 / hard-hitting, booming / loud, coarse and pushy | 20 / hard-hitting, raspy / =
@@ -103,14 +103,14 @@ sourpuss | 50 / nasal, monotone / sour and joyless | 40 / nasal, monotone / =
 cynic | 40 / smoky, vocal fry / dry, doubtful and worn | 40 / smoky, firm / =
 deadpan snarker | 30 / monotone, crisp / dry, secretly amused | 30 / monotone, textured / =
 curmudgeon | 70 / crackly, thin / crotchety and long-winded, warm underneath | 60 / crackly, nasal / =
-shundere | 20 / soft-spoken, smoky / sad, lonely and hopeful | 20 / soft-spoken, airy / sad and lonely, shyly hopeful
+shundere | 20 / soft-spoken, thin / sad, lonely and hopeful | 20 / soft-spoken, airy / sad and lonely, shyly hopeful
 delinquent | 20 / raspy, drawling / rough and defensive, ready to pick a fight | 20 / raspy, vocal fry / =
-smug tease | 20 / smoky, nasal / sassy and mocking, a smirk in every word | 20 / crisp, animated / =
-tease | 20 / husky, animated / friendly and playful, always near a laugh | 20 / husky, animated / =
+smug tease | 20 / nasal, animated / sassy and mocking, a smirk in every word | 20 / crisp, animated / =
+tease | 20 / husky, animated / friendly and playful, always near a laugh | 20 / resonant, animated / =
 hothead | 20 / hard-hitting, excitable / hot-tempered, always about to explode | 20 / excitable, full-voiced / =
-envious one | 30 / thin, velvety / sweet on top and sour underneath | 20 / thin, nasal / sweet on top and sour underneath, always a little hurt
+envious one | 30 / nasal, crisp / sweet on top and sour underneath | 20 / thin, nasal / sweet on top and sour underneath, always a little hurt
 sadist | 30 / velvety, soft-spoken / pleasant and amused, enjoying this too much | 30 / silky, soft-spoken / =
-yandere | 20 / soft-spoken, airy / loving and sweet, much too intense | 20 / high, soft-spoken / sweet, giggling and lovestruck, much too intense
+yandere | 20 / soft-spoken, resonant / loving and sweet, much too intense | 20 / high, soft-spoken / sweet, giggling and lovestruck, much too intense
 psycho | 20 / animated, thin / giggling and far too cheerful | 20 / excitable, high / =
 blood knight | 30 / husky, resonant / cheerful, hungry for a fight | 30 / textured, resonant / =
 masochist | 30 / excitable, nasal / cheerful, strangely pleased by hard knocks | 20 / excitable, resonant / =
@@ -123,38 +123,38 @@ knight templar | 40 / commanding, deep / stern and certain, quietly sorrowful | 
 mad scientist | 50 / crackly, excitable / fast and feverish, always near a cackle | 30 / nasal, excitable / =
 obsessive | 30 / whispery, fast-paced / intense, circling one thought | 20 / whispery, fast-paced / =
 trickster | 20 / nasal, excitable / mischievous, holding back a giggle | 20 / airy, animated / =
-schemer | 50 / rich, mellow / genial, patient and quietly knowing | 40 / velvety, mellow / =
+schemer | 50 / mellow, velvety / calm, sly and quietly amused | 40 / velvety, mellow / =
 manipulator | 30 / intimate, mellow / soothing, agreeable and false | 30 / silky, mellow / =
 rogue | 30 / textured, smoky / charming and roguish, with a grin | 20 / husky, smoky / =
 flatterer | 40 / nasal, mellow / fawning and oily, quick to agree | 30 / high, nasal / =
-two-faced | 30 / resonant, airy / a little too friendly, gossiping | 20 / high, resonant / sugary sweet, a little too friendly, gossiping
+two-faced | 30 / resonant, airy / a little too friendly, with something mean underneath | 20 / high, resonant / sugary sweet and false, with something mean underneath
 smooth talker | 40 / rich, velvety / friendly, flowing and persuasive | 30 / rich, velvety / =
 opportunist | 30 / crisp, mellow / chummy and calculating | 30 / firm, animated / =
 heartless sellsword | 40 / textured, monotone / cold, hard and brief | 30 / smoky, monotone / =
 mercenary professional | 40 / resonant, textured / fair, easygoing and businesslike | 30 / resonant, husky / =
-miser | 50 / thin, crackly / sharp and stingy, suspicious about every coin | 50 / thin, nasal / =
-kanedere | 20 / husky, excitable / sugary, flattering and openly greedy | 20 / high, animated / =
+miser | 60 / thin, crackly / sharp, stingy and grumbling, suspicious about every coin | 60 / thin, nasal / =
+kanedere | 20 / husky, excitable / sugary, flattering and openly greedy | 20 / nasal, animated / =
 freeloader | 30 / mellow, animated / cheerful and shameless, always asking a favour | 20 / mellow, animated / =
 gambler | 30 / raspy, animated / daring and restless, with a grin | 30 / textured, animated / =
 spendthrift | 20 / animated, airy / chatty, delighted and careless | 30 / animated, ringing / =
 glutton | 40 / rich, full-voiced / hearty and good-natured, always hungry | 30 / husky, full-voiced / =
 foodie | 30 / rich, mellow / delighted, savouring every word | 20 / rich, animated / =
 slacker | 20 / drawling, vocal fry / lazy, always about to yawn | 20 / drawling, airy / =
-laid-back | 30 / mellow, deep / relaxed and friendly, never worried | 30 / mellow, smoky / =
-nemuidere | 20 / drowsy, soft-spoken / always half asleep | 20 / drowsy, airy / =
+laid-back | 30 / textured, drawling / easygoing and friendly, a smile in the voice, never worried | 30 / husky, drawling / =
+nemuidere | 20 / drowsy, soft-spoken / always half asleep, sweet and clingy | 20 / drowsy, airy / =
 drunkard | 40 / slurred, raspy / merry, always a little drunk | 30 / slurred, husky / =
 soft-hearted sellsword | 40 / raspy, firm / gruff and businesslike, secretly generous | 30 / textured, firm / =
-zealot | 50 / raspy, commanding / fervent, always preaching | 30 / ringing, excitable / =
+zealot | 50 / raspy, commanding / fervent, always preaching | 30 / ringing, hard-hitting / =
 crusader | 30 / booming, commanding / devout and rousing, made for a battlefield | 30 / commanding, full-voiced / =
 knight in shining armor | 20 / resonant, full-voiced / noble, earnest and brave | 20 / resonant, ringing / =
 honor-bound | 50 / deep, textured / formal and stiff, weighing every word | 40 / firm, textured / =
 braggart | 40 / booming, animated / boastful, always exaggerating | 30 / booming, ringing / =
-paper tiger | 30 / raspy, nasal / loud and blustering, close to cracking | 20 / high, raspy / =
+paper tiger | 40 / booming, raspy / loud tough threats, nervous underneath, close to cracking | 20 / raspy, full-voiced / =
 chuunibyou | 20 / deep, animated / theatrical, putting on a dark and mysterious voice | 20 / husky, animated / =
 chuunibyou hero | 20 / ringing, full-voiced / heroic and posing, completely serious | 20 / high, commanding / =
 chuunibyou villain | 20 / rich, smoky / gloating and villainous, enjoying the role | 20 / ringing, animated / gloating and villainous, over-acting the role
 mood swinger | 20 / animated, full-voiced / dramatic, never in one mood for long | 20 / animated, full-voiced / =
-stepford smiler | 30 / resonant, crisp / too cheerful, stretched thin | 30 / resonant, crisp / =
+stepford smiler | 30 / resonant, crisp / too cheerful, stretched thin | 30 / resonant, ringing / =
 crybaby | 20 / thin, nasal / tender, voice always a little wobbly, easily moved to tears | 20 / high, thin / =
 bard | 30 / rich, animated / lilting, quick and charming | 20 / ringing, airy / =
 lecher | 40 / nasal, excitable / eager and hopelessly obvious | 30 / smoky, excitable / =
@@ -163,7 +163,7 @@ casanova | 30 / intimate, velvety / romantic and very sure of himself | 30 / int
 femme fatale | | 30 / smoky, silky / elegant, amused and dangerous
 yottadere | 30 / slurred, mellow / tipsy and very affectionate | 20 / slurred, animated / tipsy, giggly and very affectionate
 kekkondere | 20 / resonant, animated / dreamy, eager and romantic | 20 / airy, excitable / =
-shameless flirt | 20 / velvety, animated / playful, light and teasing | 20 / resonant, animated / playful, cheeky and teasing
+shameless flirt | 20 / velvety, animated / playful, light and teasing | 20 / husky, animated / playful, cheeky and teasing
 secret pervert | 30 / crisp, nasal / prim and proper, very easily flustered | 30 / crisp, high / =
 thrall: Defiant | 20 / raspy, firm / unbowed, loud and stubborn | accepted
 thrall: Menacing | 40 / deep, velvety / polite and calm, with a threat underneath | 30 / silky, whispery / =
@@ -181,21 +181,21 @@ thrall: Protector | 40 / firm, rich / polite and brave, speaking up for others |
 thrall: Snitch | 30 / nasal, whispery / quick and sneaky | 20 / nasal, whispery / =
 thrall: Resigned | 50 / monotone, soft-spoken / tired, past hoping | 40 / monotone, smoky / =
 thrall: Earnest worker | 20 / crisp, resonant / dutiful, sincere and busy | 20 / crisp, resonant / =
-thrall: Serene | 40 / airy, mellow / peaceful and gentle, never bitter | 30 / airy, mellow / =
-thrall: Dramatic | 40 / velvety, full-voiced / theatrical and full of sighs, suffering aloud | 40 / rich, full-voiced / =
+thrall: Serene | 40 / airy, mellow / peaceful and gentle, never bitter | 30 / airy, resonant / peaceful and kind, a small smile, never bitter
+thrall: Dramatic | 40 / full-voiced, animated / theatrical, in despair one moment and delighted the next | 40 / rich, animated / =
 thrall: Cold | 30 / monotone, smoky / curt and closed | 30 / monotone, crisp / =
 thrall: Fearful | 20 / thin, fast-paced / frightened and apologetic | 20 / thin, fast-paced / =
 thrall: Resentful | 30 / raspy, vocal fry / bitter, always holding a grudge | 30 / raspy, smoky / =
-thrall: Masochistic | 30 / excitable, textured / keen and cheerful about hard work | 30 / excitable, crisp / =
+thrall: Masochistic | 30 / excitable, textured / keen and cheerful, thrilled by hard work and scoldings | 30 / excitable, crisp / =
 thrall: Oathbound | 50 / deep, firm / formal, proud and honest | 30 / deep, firm / =
 thrall: Repentant | 50 / smoky, soft-spoken / humble and plain, at peace | 40 / soft-spoken, smoky / =
 thrall: Broken will | 30 / whispery, monotone / worn out, hardly able to speak | 20 / whispery, monotone / =
 thrall: Perfectly trained | 30 / crisp, velvety / formal, exact and proud | 20 / crisp, soft-spoken / =
-thrall: Content in slavery | 40 / mellow, rich / contented and cosy, at home | 30 / mellow, rich / =
+thrall: Content in slavery | 40 / mellow, rich / contented and cosy, at home | 30 / rich, resonant / =
 thrall: Longing | 30 / airy, soft-spoken / wistful and homesick | 30 / airy, soft-spoken / =
 thrall: Brainwashed | 30 / robotic, monotone / pleasant and empty, happy to serve | 20 / robotic, monotone / =
-thrall: Blind loyalty | 20 / excitable, airy / adoring and fervent | 20 / ringing, animated / =
+thrall: Blind loyalty | 20 / ringing, excitable / adoring and fervent, completely sure | 20 / ringing, animated / adoring and fervent
 thrall: Violent | 30 / hard-hitting, raspy / harsh and sudden, close to a growl | 20 / hard-hitting, textured / =
 thrall: Gagged defiant | 20 / raspy, full-voiced / angry and stubborn | 20 / raspy, full-voiced / =
-thrall: Gagged obedient | 20 / mellow, soft-spoken / gentle and agreeable | 20 / mellow, soft-spoken / =
-thrall: Seasoned | 50 / textured, mellow / practical, patient and easygoing | 40 / textured, mellow / =
+thrall: Gagged obedient | 20 / mellow, soft-spoken / meek, gentle and agreeable | 20 / soft-spoken, thin / =
+thrall: Seasoned | 50 / textured, mellow / practical, patient and easygoing | 50 / textured, mellow / =
