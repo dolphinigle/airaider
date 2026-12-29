@@ -148,6 +148,10 @@ D-1103 point 3602. 210 men and 41 women change body, 20 mature women are new (12
 - All 176 sheets drawn and looked at (`sheetlook.py`, no missing or extra limb; walk doubted on 28%, pose and blow as often as on accepted sheets). `four_fix.py`: a kitten, ankle bells, dried blood and badges like crosses mended in the lines, those four drawn again. `southerner-man/spirit-nature-3` still has his elephant calf: he is one of the about 60 people with a young animal who wait for the designer (asked 29 December 2026).
 - `apply_bodies.py dry|go`, then `merge46.py`: written into the tables; `body_check.py` counts them fresh. Drawing: `body/draw.json` (224 splashes, 176 sheets), `body_run.sh`; the pictures of the old bodies are in `raw/old-body/`. The 27 changed combat thralls not drawn before have their new prompts in E-0707 `prompts/`.
 
+## Plump, Beefy, Burly and Chubby again (29 December 2026, points 3650 and 3651)
+
+"A round belly" in the words drew a slim woman with a ball in front. Now the softness is named part by part (cheeks, arms, waist, hips, thighs), and `body_prompt.py` `soft()` takes "over his big belly" out of the clothes too, which pulled just as hard. "Modest" and "sturdy legs" made Chubby men strong instead of soft: say "soft" and "no visible muscle". `body/plump.json`: the 33 women; `apply_plump.py go`: into the tables; drawings `raw/pics/plump-*`, `men-*`; first tries `raw/try1/`. Page: https://claude.ai/artifact/GkKeEz4dp5hct9GXZwBE8M (source: the scratchpad's `plumppage/build.py`).
+
 ## The big run, first part (29 December 2026)
 
 1,243 pictures in two hours (02:05 to 04:15), stopped at 90% of the Codex week: 468 combat thrall splashes (into E-0707), about 775 sheets. Left: about 1,360 work thrall sheets.

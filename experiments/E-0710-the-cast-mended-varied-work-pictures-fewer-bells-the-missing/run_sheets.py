@@ -4,7 +4,7 @@ Order: mercs, combat thralls' splashes, their sheets, work thralls. Log raw/run.
 import json,os,sys,random,shutil,subprocess,threading,time,glob,re
 from concurrent.futures import ThreadPoolExecutor
 ME=os.path.dirname(os.path.abspath(__file__)); W=int(sys.argv[1]); X=sys.argv[2] if len(sys.argv)>2 else ''; N=int(X) if X.isdigit() else None
-P=json.load(open(ME+'/raw/plan.json')); first=P['ready'][0]; json.dump([first],open(ME+'/raw/one-sheet-'+str(os.getpid())+'.json','w'))
+P={'splash':[],**json.load(open(ME+'/raw/plan.json'))}; first=P['ready'][0]; json.dump([first],open(ME+'/raw/one-sheet-'+str(os.getpid())+'.json','w'))
 G={'__name__':'pilot_sheets','__file__':ME+'/pilot.py'}; sys.argv=['pilot.py','sheet','list',ME+'/raw/one-sheet-'+str(os.getpid())+'.json']; exec(compile(open(ME+'/pilot.py').read(),ME+'/pilot.py','exec'),G); T,ART,W7,V6=G['T'],G['ART'],G['W7'],G['V6']
 STOP=ME+'/raw/sp/STOP'; os.path.exists(STOP) and os.remove(STOP); LK=threading.Lock(); LG=threading.Lock(); bad=[]; n=[0]; run_bad=[0]
 nm=lambda i:i.replace('/','~')
