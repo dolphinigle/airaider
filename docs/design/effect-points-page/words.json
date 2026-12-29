@@ -1,0 +1,259 @@
+{
+"poses": "Standing, sad, leisure, resting, surprised, angry, talking, celebrating, work (2), walking (2), wind-up and attack.",
+"sprites": [
+[
+"The cut-out",
+"Takes the pink background away and splits the sheet into its 14 pictures.",
+"Code"
+],
+[
+"Height",
+"Everybody is drawn at their true size beside each other: a dwarf is short, an ogre is tall.",
+"Haiku, then code"
+],
+[
+"Where the feet stand",
+"The person stands on the floor, not above it, and gets a shadow in the right place.",
+"Haiku, then code"
+],
+[
+"No jumping between two pictures",
+"The part that stays still (a planted foot, a seat) is marked in both pictures, and the second one is moved to fit. For work, and for wind-up and attack.",
+"Haiku, then code"
+],
+[
+"Body points",
+"Hits land on the chest, a bubble points at the mouth, stars circle the head when stunned, spells leave the hand, breath shows in the cold.",
+"Haiku"
+],
+[
+"Points for breathing",
+"Shoulders, belt, feet and the top of the head let one picture breathe softly without its feet moving.",
+"Haiku"
+],
+[
+"What is held",
+"Which kind of thing it is (blade, axe or hammer, spear, whip, bow or gun, staff, shield, bomb, bare fist, claw) and where the hand holds it, where the blade or head begins, and its tip.",
+"Haiku"
+],
+[
+"The swing",
+"The way the tip travels from the first picture to the second, for the trail behind it.",
+"Haiku, then code"
+],
+[
+"Where a weapon glows",
+"A fire axe smoulders on its head, never on the handle or the hand.",
+"Haiku"
+],
+[
+"Where a shot or spell leaves",
+"Arrows, bullets, flasks and spells start at the right place.",
+"Haiku"
+],
+[
+"What already burns, glows or smokes",
+"A lantern, a pipe, a glowing collar, a pot's steam: a real effect goes on top.",
+"Haiku"
+],
+[
+"Loose things",
+"Up to four hanging things sway: hair, a braid, a tail, a cape.",
+"Haiku"
+],
+[
+"Things standing beside the person",
+"A stool, a pot or an anvil stays still while the person breathes.",
+"Haiku"
+],
+[
+"Mistakes",
+"Something plainly wrong is noted, such as a third arm. Never a look for this alone.",
+"Haiku"
+],
+[
+"Where the work happens, and what flies off it",
+"Sparks from the anvil, chips from the tree, splashes from the tub, flour from the dough. Today the game would guess this from the tool's tip, which is wrong for work done by hand.",
+"Haiku",
+"+"
+],
+[
+"In front of or behind the body",
+"Whether each hand and the thing it holds is in front or behind, so that a glow or a trail is drawn on the right side of the person.",
+"Haiku",
+"+"
+],
+[
+"The weapon changing hands",
+"On some sheets the weapon seems to be in the other hand when the blow lands. A yes or no keeps the trail from going wrong.",
+"Haiku",
+"+"
+],
+[
+"Others in the picture",
+"A dog beside its handler, or a patient: gets its own shadow, does not breathe along with the person, and no effect starts on it by mistake.",
+"Haiku",
+"+"
+],
+[
+"The eyes",
+"For a glow in the eyes of a frenzied boss, a ghost or somebody under a spell.",
+"Haiku",
+"+"
+]
+],
+"who": [
+[
+"Mercs and thralls",
+"6,212 sheets, 14 pictures each",
+"Paused. 130 read under today's questions, 922 more in an earlier test."
+],
+[
+"Enemies",
+"4,608 sheets",
+"Not started. Same questions; their only pair is wind-up and attack."
+],
+[
+"Envoys",
+"153 pictures",
+"Not started. Same questions; their pair is giving us the job."
+]
+],
+"art": [
+[
+"Quest curios",
+"4,680, each before and after",
+"Effects; the spot each skill touches; the ground, for its shadow",
+"Done. Haiku marked too much “breath” and “glint”; code can take that out."
+],
+[
+"Quest rooms",
+"4,320",
+"Effects; lamps and fires that light the room; beams of light; water; where the outside shows, so rain and snow fall only there; what sways; what drips or crumbles from above",
+"To do"
+],
+[
+"Fort rooms, tiers 1 to 4",
+"404, and 34 front pieces",
+"The same; also the forge, oven or still that runs only while somebody works there",
+"To do. Places for people and the decoration are known."
+],
+[
+"Open rooms in other seasons",
+"about 80",
+"Only what differs: snow, bare trees, a frozen pond",
+"Not drawn yet"
+],
+[
+"The fort's outside",
+"the pieces of six tiers",
+"Torches; roof edges for rain, snow and icicles (code)",
+"Mostly done: chimneys, lit windows and the flag are known"
+],
+[
+"Fort decorations",
+"48 or more",
+"Effects; what sways; where it stands",
+"Not drawn yet"
+],
+[
+"The lands round the fort",
+"14",
+"What glows at night; running and glinting water; falls; smoke; swaying trees; where birds and ships pass",
+"Partly done: the water is marked in every land, the glow in one"
+],
+[
+"Backgrounds of the reveal screen",
+"6",
+"Torches, lamps, beams of light",
+"To do"
+],
+[
+"Title screen, world map, the gate",
+"a handful",
+"The same, by hand",
+"When their final pictures stand"
+]
+],
+"kinds": [
+[
+"Fire and heat (7)",
+"Flame, Embers, Smoke, Ash, Lava, Haze, Steam"
+],
+[
+"Light (5)",
+"Lit window, Rays, Glint (treasure only), Sparks, Dust in the light"
+],
+[
+"Water and cold (8)",
+"Water, Running water, Spray, Drips, Bubbles, Mist, Frost, Blown snow"
+],
+[
+"Plants and animals (7)",
+"Leaves, Petals, Spores, Glowing mushrooms, Fireflies, Swarm, Flock"
+],
+[
+"Magic (6)",
+"Magic, Wisps, Shadow, Hex, Lightning arcs, Frost magic"
+],
+[
+"Ruin and danger (4)",
+"Dust, Falling grit, Blood, Poison fumes"
+],
+[
+"Living things (2)",
+"Sleep, Breath"
+],
+[
+"Work (new)",
+"Wood chips, stone chips, clods of earth, splashes, flour, feathers. Sparks, steam and dust are there already.",
+"+"
+],
+[
+"Weather (10), laid over the whole scene",
+"Rain, Storm, Snowfall, Fog, Sandstorm, Ashfall, Gloom, Dust, Smoke, Cold snap"
+]
+],
+"code": [
+[
+"Hits and crits, in the colours of the six damage types",
+"the chest of the one who is hit"
+],
+[
+"Trails behind weapons",
+"the swing"
+],
+[
+"Arrows, bullets, bombs, beams, orbs and other spells",
+"where they leave, and the other's chest"
+],
+[
+"States: burning, bleeding, poisoned, stunned, weakened, guarded, stronger",
+"head, chest and ground"
+],
+[
+"Auras: a boost, a curse, an elite, a boss",
+"the outline and the ground"
+],
+[
+"Death, and coins dropped by the fallen",
+"the ground"
+],
+[
+"Dust under walking feet",
+"the feet"
+],
+[
+"Building in the fort: dust, splinters, clods, sparks",
+"the room's frame"
+],
+[
+"Opening an unknown: the cover bursts and flies off",
+"nothing; its pieces are drawn"
+],
+[
+"Level up, a goal finished, a chest opened, falling paper",
+"nothing"
+]
+]
+}

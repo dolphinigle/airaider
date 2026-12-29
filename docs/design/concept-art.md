@@ -1170,7 +1170,7 @@ H is the figure from head to feet, never the sprite's canvas, which has empty ma
 
 **Still to be made before it is whole:**
 - **The relics' own pictures:** `v6/relics` in the assets repo, all 2,112 (pt 2646); the mock still shows v5's icons.
-- **The captives' ankle cuff:** `opening/samples/cuff.webp`, and its place in every pose of every captive's sheet. E-0650 has it for ten example people only; how: its `cuffs.py` and "Uncovered" above.
+- **The captives' ankle cuff:** `opening/samples/cuff.webp`, only for the reveal (pt 3754), so its place in the pictures shown there, angry and talking *(Claude's)*, not in every pose. E-0650 has it for ten example people only; how: its `cuffs.py` and "Uncovered" above.
 - **A look in motion:** only four of the 31 kinds have been seen moving (E-0656's demo).
 
 **Open, for the designer:** a ticket's star can differ from the person's own; the pictures show one star throughout. *Claude's reading:* the cover wears the ticket's star, the plate and the card the person's.
