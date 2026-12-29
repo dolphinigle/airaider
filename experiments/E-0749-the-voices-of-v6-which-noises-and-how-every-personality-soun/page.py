@@ -26,6 +26,15 @@ if C:
         top = max(m for _, m, _ in C.values())
         new.append(dict(id='fight', name='Fight noises', lead='Bare directions now: "attacking an enemy", "hit by an enemy". The same words asked for twice, to hear how much two takes differ.', cols=[], n=4, rows=[dict(name=r[0], c=[dict(id=k, label=f'Take {t}', text=x[0], dir=x[1], s=secs(k)) for i, x in enumerate(r[5]) for t in (1, 2) for k in [f"s-{r[0].lower().replace(' ', '-')}-{i+1}-{t}"]]) for r in fight.G[2]]))
         (O/'fight.json').write_text(json.dumps({k: mp3(k) for k in fight.J}))
+import sets
+for w, L in sets.S.items():  # a tab for each recorded set
+    n = sets.slug(w); K = {k: sets.O/'clips'/f'{k}.wav' for k in sets.J if k.startswith(n+'_')}
+    if not all(f.exists() for f in K.values()): continue
+    for k, f in K.items(): a, r = check.pcm(f); C[k] = (*check.trim(a, r), r)
+    top = max(C[k][1] for k in K)
+    (O/f'{n}.json').write_text(json.dumps({k: mp3(k) for k in K}))
+    name = w[0].replace('thrall: ', ''); name = name[0].upper()+name[1:]
+    new.append(dict(id=n, name=name, lead=f"{'A thrall' if 'thrall' in w[0] else 'A merc'}, {'him' if w[1] == 'man' else 'her'}. The voice was asked for with: \"{voices.V[w[0]][w[1] == 'woman']}\" First takes, nothing picked.", cols=[], n=4, rows=[dict(name=g[0], c=[dict(id=k, label=r[0], text=x[0], dir=x[1] or 'No direction.', s=secs(k)) for r in g[2] for i, x in enumerate(L[r[0]]) for k in [f"{n}_{r[0].lower().replace(' ', '-')}-{i+1}"]]) for g in noises.N]))
 import pool
 new.insert(2, dict(id='pool', name='The pool', kind='pool', lead=f'{pool.COUNT} short words and noises to deal from when the table is filled, by kind and by manner of speaking. From the whole script of Fire Emblem Awakening: everyday words people open with, none of its lines. A + is mine, not found there.', groups=[[k, list(m.items())] for k, m in pool.P.items()]))
 h = old[:m.start(1)]+json.dumps(new+D, ensure_ascii=False).replace('</', '<\\/')+old[m.end(1):]

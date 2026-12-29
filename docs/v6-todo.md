@@ -37,7 +37,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B18 | **Voices:** every set recorded anew with Gemini 3.8 (point 3810), with 36 new ones: 13 personalities of mercs, 3 of thralls, the missing gender of three older ones, the berserker | about 381 sets | how to direct a line is on trial with one character ([E-0748](../experiments/E-0748-one-character-by-voice-directions-how-much-to-tell-gemini-an/README.md)); then the lines of all sets are made to fit and recorded; [voices.md](design/voices.md) |
+| B18 | **Voices:** every set recorded anew with Gemini 3.8 (point 3810): the lines of all 383 sets written from scratch from archetypes.md, 51 clips each, then recorded, best before the price doubles on 1 January 2027 | 383 sets, about 19,500 clips, about $8 | rules, kinds of noise and the way of asking settled on demos ([voices.md](design/voices.md), [E-0749](../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/README.md)); three more being heard (point 3837) |
 | B36 | **Enemy noises made with Gemini too:** battle cries, threats, hurt and death cries of orcs, goblins, demons and beasts | to settle | an idea of the designer (pt 3811), after B18; today's cries are library sounds ([sound.md](design/sound.md)) |
 
 ### Data
