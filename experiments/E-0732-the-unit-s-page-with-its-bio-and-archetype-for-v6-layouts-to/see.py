@@ -3,11 +3,10 @@ import glob,os,sys
 from concurrent.futures import ThreadPoolExecutor
 from ask import ask
 os.makedirs('raw/see',exist_ok=True)
-Q="""This is a 1920x1080 mock screen of a fantasy game: one character's page. Left a painting with the name on it, right a paper with facts, below a row of faces.
-1. Copy out the character's archetype (one or a few words of character, such as "Smooth Talker") and the first six words of the bio, or say you cannot find one.
-2. Is any text or icon cut off, overlapping, covered, or hard to read against what is behind it? Name each and where. Say "none" if none.
-3. Does the bio cover the painted person's face or upper body?
-4. Score 0-10: how easily a new player finds who this person is. And 0-10: how tidy and evenly filled the page looks. One reason each.
+Q="""This is a 1920x1080 mock screen of a fantasy game: one character's page. Left a painting, right a paper with facts, at the foot of the paper a quiet grey line "Archetype: ..." and a short grey story.
+1. Copy out the archetype line and the first six words of the grey story.
+2. Does the grey text touch, overlap or get covered by anything? Is it readable? Does it stand back behind the facts, as quiet flavour text should?
+3. On the paper only: is any text or icon cut off or overlapping? Is there a big empty hole? Say "none" if none.
 Be short."""
 def one(f):
     n=os.path.basename(f)[:-4]; r=ask([f],Q); open(f'raw/see/{n}.txt','w').write(r); return n,r

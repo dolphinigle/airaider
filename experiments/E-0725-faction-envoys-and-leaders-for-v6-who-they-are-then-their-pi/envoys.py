@@ -124,5 +124,5 @@ article{{background:var(--c);color:var(--t);padding:34px max(5vw,16px) 40px}}art
 <dialog id="big"><div><img alt=""></div></dialog>
 <script>{{const d=document.getElementById('big'),v=d.firstChild,E=b=>b.closest('.demo')||document.body.classList.contains('emb');document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{{v.style.cssText=b.style.cssText;v.className=E(b)?'st':'';v.firstChild.src=b.firstChild.src;d.showModal()}});d.onclick=()=>d.close();const w=[...document.querySelectorAll('.all .sw button')];w.forEach((b,i)=>b.onclick=()=>{{document.body.classList.toggle('emb',i==1);w.forEach(x=>x.setAttribute('aria-pressed',x==b))}})}}{quest.JS}</script>
 </body></html>'''
-for f in quest.files(): html=html.replace(f'src="{f}"','src="data:image/webp;base64,'+base64.b64encode(open(RAW+'/envoys/'+f,'rb').read()).decode()+'"')   # the demo's 62 pictures travel inside the page
+for f in quest.files(): html=html.replace(f'src="{f}"','src="data:image/webp;base64,'+base64.b64encode(open(RAW+'/envoys/'+f,'rb').read()).decode()+'"')   # the plate travels inside the page
 open(RAW+'/envoys/index.html','w').write(html); print({g:{x:(round(want[g][x],1),got[g].get(x,0)) for x in want[g]} for g in G}); print(len(missing),'not drawn yet',missing[:5])
