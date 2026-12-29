@@ -22,4 +22,5 @@ How long a direction should be, and how to get a sound without words, is on tria
 
 - **Price:** measured on 20 voices and 196 clips: making a voice $0.015; a set of 12 clips $0.008 one by one, $0.003 to $0.004 through Batch. All 381 sets with their voices: about $7 until 31 December 2026, double after. Only clips go through Batch, a voice is made by a call of its own.
 - **Pace:** the account's first paid tier allows 10 clips a minute and **100 a day** for each model, so 4,600 clips cannot be made one by one. Google's Batch has limits of its own, costs half, and answers within a day at the latest; it takes made voices and directions (E-0748 `batch.py`).
+- **Batch is for the final recording only; experiments use single calls** (the designer, point 3815), so an experiment stays under 100 clips a day.
 - **Every clip is checked:** length, silence, and the words heard ([E-0747](../../experiments/E-0747-gemini-voices-against-openai-s-and-how-far-they-can-be-pushe/README.md) `check.py`). One volume for a character, so a whisper stays quiet.
