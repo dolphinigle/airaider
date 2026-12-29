@@ -1,5 +1,5 @@
 """The tables are written side by side, so one idea can come back in another table. Table by table, in the order they are edited: every story is compared with all the cleared ones and the pilot, a fresh reader says which tell the same thing, those get another idea. table/warm/edit/NAME.jsonl -> table/warm/clear/NAME.jsonl
-RUN=1 EVD=table/run/ python3 warm_twins.py follow | pairs"""
+RUN=1 EVD=table/run/ python3 warm_twins.py follow   (three tables side by side)"""
 import collections, glob, json, math, os, re, subprocess, sys, time
 os.environ.setdefault('EVD', 'table/run/')
 import warm_final as W
@@ -11,7 +11,9 @@ def vectors(L):
     for t in T:
         v = {w: (1 + math.log(k)) * math.log(n / df[w]) for w, k in t.items()}; z = math.sqrt(sum(x * x for x in v.values())) or 1; out.append({w: x / z for w, x in v.items()})
     return out
-def told(skip=''): return [(f"{e['id']}.{c['v']}", c['title'], c['text']) for e in rd('table/warm/pilot.jsonl') for c in e['cards']] + [(f"{f[-9:-6]}/{c['n']}.{c['v']}", c['title'], c['text']) for f in sorted(glob.glob(C + 'h??.jsonl')) if f[-9:-6] != skip for c in rd(f)]
+def told(skip=''):  # the pilot, every cleared table, and the earlier ones that are cleared beside this one, as they stand
+    F = {f[-9:-6]: f for f in glob.glob(f'{W.O}h??.jsonl') if f[-9:-6] < skip}; F.update({f[-9:-6]: f for f in glob.glob(C + 'h??.jsonl')}); F.pop(skip, 0)
+    return [(f"{e['id']}.{c['v']}", c['title'], c['text']) for e in rd('table/warm/pilot.jsonl') for c in e['cards']] + [(f"{n}/{c['n']}.{c['v']}", c['title'], c['text']) for n, f in sorted(F.items()) for c in rd(f)]
 def near(name, T, only=None):  # {(n, v): [told ones that share the most rare words]}, the same event's own four left out
     O = told(name); own = [(f"{name}/{c['n']}.{c['v']}", c['title'], c['text']) for c in T]; L = O + own; V = vectors(L); out = {}
     for k, c in enumerate(T):
@@ -47,16 +49,17 @@ def clear(name):
         only = set(M)
     for k, x in X.items(): K[k]['doubt'] = K[k].get('doubt', []) + [f"as {x.get('as')}: {x.get('what')}"]
     open(f'{C}{name}.jsonl', 'w').writelines(json.dumps(c, ensure_ascii=False) + '\n' for c in T); print(time.strftime('%H:%M'), name, '(told before, weak) by turn', hist, 'renewed', sum('renewed' in c for c in T), 'doubt left', sum(bool(c.get('doubt')) for c in T), flush=True)
+def lane(k):
+    for turn in range(5):
+        try: return clear(k)
+        except Exception as x: print(k, 'AGAIN', repr(x)[:200], flush=True)
 def follow():
-    bad = 0
+    from concurrent.futures import ThreadPoolExecutor
     while True:
         on = subprocess.run(['systemctl', '--user', '-q', 'is-active', 'airaider-warm-edit']).returncode == 0
         N = [n for n in W.names() if os.path.exists(f'{W.O}{n}.jsonl') and not os.path.exists(f'{C}{n}.jsonl')]
         if N:
-            try: clear(N[0]); bad = 0
-            except Exception as x:
-                bad += 1; print(N[0], 'AGAIN', repr(x)[:200], flush=True)
-                if bad > 4: raise
+            with ThreadPoolExecutor(3) as ex: list(ex.map(lane, N[:3]))
         elif not on: break
         else: time.sleep(15)
 if __name__ == '__main__': globals()[sys.argv[1]](*sys.argv[2:])
