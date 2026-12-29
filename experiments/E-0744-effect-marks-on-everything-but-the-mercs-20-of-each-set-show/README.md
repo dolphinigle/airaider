@@ -54,6 +54,12 @@ The designer (D-1103 point 3804): "oversee particle work. specifically, marking 
 - **The reveal hall, by hand** (`hall/`): asked on the whole picture, Haiku gave one box a chandelier; asked on pieces enlarged five times, it found every flame twice at the same spot, 45 flames. `flames2.py` checks each in close-up; `data.py` sizes and groups; `hall.js` plays it (6 to 22 ms a frame at full size without a graphics card).
 - **The ghost with three arms:** Haiku said "two arms" for all eight pictures on the small cut-outs; enlarged and told that a third had been seen, it found the hand behind the staff in "weakened". So an arm count needs an enlarged picture. Drawn again (E-0654 `again4.py`), the old sheet is `raw/ghost-old.png`.
 
+## Mercs, world map (29 December, evening)
+
+- **Fort rooms and seasons are finished** (404 and 85). 20 new rooms and 5 in other seasons, by chance from the finished run, are on the page. Fault found by reading the names of all 1,300 glows: "lantern by window" was taken for daylight, "lantern by flower vase" for magic; a lamp's word now goes first (`page.py` `light()`).
+- **12 mercs and thralls** from the first 388 of folder 1's read (`mercs.py`, read only; the enemies' second look: 46 yes, 11 near, 9 out of 66).
+- **World map and title: tried and refused** (`worldmap.py`, `title.py`, kept as a record only): paper-style art never gets effects (point 3822). Lesson: ask whether a picture's STYLE wants effects before marking it.
+
 ## The full run
 
 - **Rooms:** `bulk.py fort season quest`, user unit `airaider-effect-marks`, 5 slots, log `raw/bulk.log`, answers `raw/bulk/<set>/<n>.json` (60 pictures a file, wrong marks out). About 5 minutes a file, 81 files.
@@ -62,5 +68,6 @@ The designer (D-1103 point 3804): "oversee particle work. specifically, marking 
 
 ## Next
 
-- Title, world map and the last of the lands, by hand with Haiku's help.
+- **Lands:** `lands.py` running (user unit `airaider-land-marks`, log `raw/lands.log`, result `raw/lands.json`): each layer in summer and the deep ground, in pieces. Then a moving demo, and what only shows at night or in winter.
+- The designer's word on the mercs.
 - When a set is finished: 20 by chance shown, then all marks into the one data form with `light` (v6-todo B35).

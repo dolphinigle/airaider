@@ -21,6 +21,7 @@
 
 ## Rules
 
+- **Nothing moves on it, no effects:** it is a drawing on paper (point 3822).
 - **The picture carries no text** (point 2804). Names, borders, the fort and the quests are drawn over it by the game, from the data.
 - **The style is the sprite style** (point 3138), not a woodcut.
 - **The elves' city has no wall;** its houses are woven into the trees (point 3168).

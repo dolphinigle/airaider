@@ -647,6 +647,8 @@ Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7)
 
 ![The title screen](../img/concept-art/screens/title.jpg)
 
+**No particles on the title screen or in the opening story:** art drawn on paper stays still (point 3822).
+
 | Picture | What it shows |
 |---|---|
 | ![The story and how hard](../img/concept-art/screens/start-1-story.jpg) `screens/start-1-story.jpg` | The story and how hard |

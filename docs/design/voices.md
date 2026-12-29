@@ -4,19 +4,22 @@
 
 ## What there is
 
+- **Proposed, not accepted (point 3824):** 19 kinds of noise, 36 clips a set, and how all 383 sound: E-0749, https://claude.ai/artifact/FcBcK6gW4qDBqBZcP5Ddnz.
 - **A set for every personality and gender,** the thralls' dispositions too: about 381. The clips of a set today: job, quest and thanks (two takes each), base, happy, angry, surprised, hurt, attack. More situations come once the way of asking is settled (E-0747 README has a menu).
 - **A voice is made from a description,** never picked from a stock list, and kept by its id. Google keeps 200 a project, each for a year after its last use, so a set is recorded soon after its voice is made.
 - **A voice for one merc, made in the game** (D-0781's second use) is Gemini too *(Claude's reading)*.
 
 ## How to ask
 
-1. **The description says who:** one or two short sentences with age (adult), gender, accent, sound of the voice, pace, and the personality. The personality in it "works super well" (the designer). No passing mood. No child-like words: they are refused.
-2. **The direction says how this line is spoken.** It goes into `style`. Crying, laughing, a grunt or a whisper is **a direction, never a tag in the line** (the designer: "in general the <sob> thing should be voice direction not that"). A tag beside a spelled sound is heard twice: `<grunt> Ngh!` gives a grunt, then "ngh".
-3. **The line is what a person really says.** Spelled noises such as "Wah" and "Eh" are read out as words and sound odd. A stammer works very well: "I-it's nothing!", "W-whatever!".
-4. **The words carry the feeling:** an angry direction on a neutral line stays weak.
-5. **What it can also do** (heard and liked): very fast speech, an orc's threat and war cry.
+*(Points 3810 and 3819; tried with the tsundere, E-0748.)*
 
-How long a direction should be, and how to get a sound without words, is on trial with one character: [E-0748](../../experiments/E-0748-one-character-by-voice-directions-how-much-to-tell-gemini-an/README.md).
+1. **The description says who:** one or two short sentences with age (adult), gender, accent, sound of the voice, pace, and the personality. The personality in it "works super well" (the designer). **Natural, not exaggerated** (point 3824): the old descriptions were pushed because OpenAI needed it; Gemini takes "low" for very deep. A crybaby sobs only when scared. No passing mood. No child-like words: they are refused.
+2. **The direction says how this line is spoken,** in `style`: a few words ("smug, teasing") are the surest; one sentence on how it sounds gives the most expression. Both are good. What is happening to them (the story behind the line) is not needed.
+3. **One way of speaking for the whole line.** Laughing all through it, or a huff before the first word, is followed. A change on the way ("the end breaks up into sobs") is not played.
+4. **A sound is a spelled noise with its direction:** "Ngh!" with "a sharp grunt of pain", "Haah..." with "a long, weary sigh". No tags such as `<grunt>` or `<sob>`: beside a spelled noise the sound comes twice. Without a direction a noise is read out as a word.
+5. **What must be heard stands in the line:** a stammer is spelled out ("I-it's nothing!", "W-whatever!"); a direction does not add words or noises.
+6. **The words carry the feeling:** an angry direction on a neutral line stays weak.
+7. **It can also do** very fast speech, an orc's threat and war cry.
 
 ## Making them
 

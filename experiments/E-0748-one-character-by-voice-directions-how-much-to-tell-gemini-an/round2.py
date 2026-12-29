@@ -1,0 +1,25 @@
+"""Round 2: the settled way of asking on harder characters, new situations, and enemies.   python3 round2.py send | get"""
+import sys, json
+A = ['Given a job', 'Given a job, 2', 'Sent on a quest', 'Sent on a quest, 2', 'Given a gift', 'Given a gift, 2', 'Speaking', 'Happy', 'Angry', 'Shocked', 'Hurt', 'Attack']
+N = ['A big blow', 'Hit hard', 'Knocked out', 'Nearly beaten', 'A friend falls', 'Victory', 'Taunt', 'Tired']
+R = {
+ 'crybaby': ('crybaby--woman', 'Crybaby', A+N, [("Hic... okay! I'll try!", 'sobbing, but brave'), ('S-so kind...', 'moved to tears, sniffling'), ('M-me? Really?', 'trembling, about to cry with joy'), ("I'm not crying!", 'plainly crying, tearful all through'), ('For me? Uwaaah!', 'loud, happy sobbing'), ('Th-thank you...', 'sobbing with happiness'), ('Hm?', 'a tearful little hum, sniffling'), ('Hehe... hic!', 'giggling through tears'), ('Mmh!', 'a sulky, tearful whine'), ('Hah?!', 'a sharp gasp, close to tears'), ('Ngh... ow...', 'whimpering with pain'), ('Haaah!', 'a tearful battle cry at full force'),
+   ('Yaaah!', 'screaming with all her strength, in tears'), ('Aaagh!', 'a loud cry of pain'), ('Uhh...', 'a weak, fading moan'), ("I can't... I can't...", 'panting, exhausted, in tears'), ('No! Get up, please!', 'screaming in panic, sobbing'), ("We did it! We're alive!", 'crying and laughing with joy'), ("D-don't come closer!", 'trembling, trying to sound brave'), ('Haaah...', 'a long, tearful sigh')]),
+ 'giant': ('gentle-giant--man', 'Gentle giant', A+N, [('Mm. Okay.', 'warm and slow, with a hum before the first word'), ('Sure thing.', 'soft, steady, smiling'), ('Me? All right.', 'shy, pleased'), ("I'll carry it.", 'calm and kind'), ('Oh... for me?', 'deeply touched, almost whispering'), ('Thank you, friend.', 'slow and warm'), ('Hmm.', 'a low, thoughtful hum'), ('Heh heh.', 'a deep, warm chuckle'), ('Hrrm.', 'a low growl, holding his anger back'), ('Oh!', 'a soft gasp, startled'), ('Oof.', 'a deep grunt, winded'), ('Hrrah!', 'a mighty heave of effort'),
+   ('HRAAAH!', 'roaring, lifting a boulder over his head'), ('Guhh!', 'a deep grunt of pain, the air knocked out of him'), ('Nngh...', 'a long, low, fading groan'), ('Still... standing.', 'breathing hard, in pain, calm'), ('No. Not them.', 'quiet, shaking with anger'), ('Everyone all right?', 'out of breath, gentle, relieved'), ('Please go home.', 'calm, sorry for them'), ('Haaah...', 'a long, deep sigh')]),
+ 'orc': ('orc--man', 'Orc', ['War cry', 'Charge', 'Threat', 'Taunt', 'Laugh', 'Growl', 'Attack', 'A big blow', 'Hurt', 'Hit hard', 'Dies', 'Flees'], [('GRAAAH!', 'a roaring war cry at full volume'), ('For the clan!', 'roaring, leading a charge'), ('You die here.', 'low, slow, threatening'), ('Is that all?', 'mocking, amused'), ('Hah hah hah!', 'a cruel, booming laugh'), ('Grrrr...', 'a low, menacing growl'), ('Hrah!', 'a short, brutal grunt of effort'), ('RAAAGH!', 'a furious roar, striking with all his weight'), ('Ngh!', 'a short grunt of pain'), ('Gaaah!', 'a bellow of pain'), ('Uuurgh...', 'a long, dying groan'), ('Fall back!', 'shouting in alarm')]),
+ 'goblin': ('goblin--man', 'Goblin', ['War cry', 'Greedy', 'Laugh', 'Attack', 'Hurt', 'Scared', 'Dies', 'Curse'], [('Yaaaah!', 'a shrill, wild battle cry'), ('Shiny! Mine!', 'greedy, gleeful'), ('Hee hee hee!', 'a nasty, high cackle'), ('Hyah!', 'a quick, vicious snarl of effort'), ('Eek!', 'a high squeal of pain'), ('No no no!', 'panicking, begging'), ('Uhhh...', 'a wheezing, fading groan'), ('Stupid humans!', 'spitting with rage')]),
+}
+J = {f'r2-{c}-{i}': (t, s) for c, (_, _, _, L) in R.items() for i, (t, s) in enumerate(L)}
+for c, (_, _, K, L) in R.items(): assert len(K) == len(L), c
+if __name__ == '__main__':
+    import trial, gem, base64; O, F = trial.O, trial.O.parent/'batch2.json'; ids = json.load(open(trial.pilot.O/'voices.json'))
+    if sys.argv[1] == 'send':
+        def req(k): t, s = J[k]; return dict(request=dict(contents=[dict(role='user', parts=[dict(text=t, speechMetadata=dict(style=s))])], generationConfig=dict(responseModalities=['AUDIO'], speechConfig=dict(voiceConfig=dict(prebuiltVoiceConfig=dict(voiceName=ids[R[k.split('-')[1]][0]]))))), metadata=dict(key=k))
+        K = [k for k in J if not (O/f'{k}.wav').exists()]; r = gem.call(f'models/{gem.MODEL}:batchGenerateContent', dict(batch=dict(displayName='round 2', inputConfig=dict(requests=dict(requests=[req(k) for k in K])))), tries=1); F.write_text(json.dumps(r['name'])); print(r['name'], len(K))
+    else:
+        r = gem.call(json.loads(F.read_text())); print(r['metadata']['state'], r['metadata'].get('batchStats'))
+        for y in (r.get('response') or {}).get('inlinedResponses', {}).get('inlinedResponses', []):
+            k = y['metadata']['key']
+            try: raw = b''.join(base64.b64decode(p['inlineData']['data']) for p in y['response']['candidates'][0]['content']['parts'] if 'inlineData' in p); (O/f'{k}.wav').write_bytes(raw if raw[:4] == b'RIFF' else trial.pilot.pcm_wav(raw))
+            except Exception: print('FAILED', k, J[k], str(y)[:250])

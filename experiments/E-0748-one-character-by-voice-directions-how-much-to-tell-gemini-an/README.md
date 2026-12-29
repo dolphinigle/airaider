@@ -30,3 +30,7 @@ Page, waits for the designer: https://claude.ai/artifact/FcBcK6gW4qDBqBZcP5Ddnz 
 
 - **Batch works for this:** 88 of 88 clips in about five minutes, made voice and directions kept, $0.02 for the sound.
 - What a second Gemini wrote down on hearing them (it is no judge of acting): three of the 24 directed lines gained a word, all under "how it sounds" ("Oh," twice, "I can't" in the laughing one); "how it sounds" brings the most laughs, sighs and stammers, "what is happening" fewer; a noise spelled out was heard as a word twice of eight ("God!" for "Ngh!", "Yeah" for "Haaah!"); sobs are often written down as laughter, on the pilot's crybaby too.
+
+**Round 1, the designer (point 3819):** "direction definitely works. a few words looks best. how it sounds have the most expression"; a spelled noise with a direction is best; a change within a line is not played; stammers are spelled out. The rules: [voices.md](../../docs/design/voices.md), "How to ask".
+
+**Round 2** (`round2.py`, 60 clips, Batch, about two minutes): these rules on the crybaby and the gentle giant, the twelve clips and eight new situations each; twelve noises of an orc, eight of a goblin. On the same page, waits for the designer. Two of the crybaby's noises came out very short (Shocked 0.1 s, Angry 0.3 s), one of the giant's long (Knocked out 7 s): the final run checks lengths and records such clips again.
