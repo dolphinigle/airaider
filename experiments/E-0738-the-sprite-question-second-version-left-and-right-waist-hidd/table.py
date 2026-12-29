@@ -14,12 +14,12 @@ Answer with only JSON:
 - "things": each thing the character ever holds or strikes with, up to 6: {{"name": 1 to 3 words, "shape": one of {shape}, "working end": in a few words the end that hits, cuts, shoots, pours or shines, "" for a flat thing}}. Two alike are two entries ("left club", "right club"). Not clothes, not things only standing there.
 - "attack": how the attack is done, one word: {how}.
 - "flies": what flies through the air at the enemy in the attack, one word of: {fly}; "" when nothing leaves the character.
-- "cells": an object with the {n} picture names as keys, each {{"holds": the names of the things held in it, the weapon or main tool first, [] when none, "struck": the thing that is struck, pressed, dug or worked on at that very moment, "" when none or when the tool is only raised, "flies up": the effect that fits there: {flies}; "" when none, "pours": what liquid or sand runs, "" when none, "others": every other person, animal or ghost in it, "in the air": things in the air that nobody holds}}."""
-os.makedirs(FX + '/table', exist_ok=True)
+- "cells": an object with the {n} picture names as keys, each {{"holds": the names of the things held in it, the weapon or main tool first, [] when none, "struck": the thing that is struck, pressed, dug or worked on at that very moment, "" when none or when the tool is only raised, "flies up": the effect that fits there: {flies}; "" when none, "effects": every kind of particle effect that the picture calls for besides that one, whatever would keep moving, shining, drifting, dripping or falling by itself, from the same list (sleep over a dozing head, music from a flute, glow from a lantern), [] when none, "pours": what liquid or sand runs, "" when none, "others": every other person, animal or ghost in it, "in the air": things in the air that nobody holds}}."""
+os.makedirs(FX + '/table2', exist_ok=True)
 def text(u):
-    p = json.load(open(FX + '/people.json'))[u.replace('--', '/', 1)]; a = p['art']; return p, {n: a.get({'work': 'a', 'work-b': 'b'}.get(n, n)) or '' for n in CELLS}
+    p = PEOPLE[u.replace('--', '/', 1)]; a = p['art']; return p, {n: a.get({'work': 'a', 'work-b': 'b'}.get(n, n)) or '' for n in CELLS}
 def fields(u):
-    f = f'{FX}/table/{u}.json'
+    f = f'{FX}/table2/{u}.json'
     if os.path.exists(f): return json.load(open(f))
     p, T = text(u); q = FILL.format(who=f"The character: {p['name']}. Carries: {p['kit']}." + (f" Also there while working: {p['art']['other']}." if p['art'].get('other') else ''), cells='\n'.join(f'{n}: {t}' for n, t in T.items()), shape=SHAPE, how=Q.HOW, fly=Q.FLIES, flies=', '.join(Q.WORKFX), n=len(CELLS))
     for _ in range(3):
@@ -30,7 +30,7 @@ def told(u, g):
     d = fields(u); S = {t['name']: t for t in d['things']}; L = []; al = lambda v: ', '.join(map(str, v)) if isinstance(v, list) else str(v or '')
     for n in g:
         c = d['cells'].get(n) or (d['cells']['idle'] if n[:4] == 'walk' else {}); b = ['holds ' + ('; '.join(f"{x} ({S[x]['shape']}" + (f", its far end is {S[x]['working end']}" if S[x].get('working end') else '') + ')' for x in c.get('holds') or [] if x in S) or 'nothing')]
-        for k, t in (('struck', 'works on or strikes'), ('flies up', 'effect there'), ('pours', 'pours'), ('others', 'also there'), ('in the air', 'in the air')):
+        for k, t in (('struck', 'works on or strikes'), ('flies up', 'effect there'), ('pours', 'pours'), ('effects', 'needs effects'), ('others', 'also there'), ('in the air', 'in the air')):
             if al(c.get(k)): b.append(f'{t}: {al(c[k])}')
         L.append(f'  {n}: ' + '. '.join(b) + '.')
     return '\nWhat was ordered for each cell is below. It tells you WHAT to look for; you find WHERE it is. The drawing decides: leave out what is not in it, add what is in it and not in the list. The first thing held is "main", the second "off"; mark the end that the list names as the far end.\n' + '\n'.join(L) + (f"\n  The attack: {d['attack']}" + (f", {d['flies']} flies at the enemy" if d.get('flies') else ', nothing flies') + '.' if 'attack' in g else '')

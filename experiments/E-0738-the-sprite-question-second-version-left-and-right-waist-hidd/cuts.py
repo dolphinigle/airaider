@@ -1,7 +1,7 @@
 """From E-0658: every sheet keyed once, in read.py's order: FX/cut/<sheet>.png is the whole sheet with a clear background, <sheet>.json the box of each frame in it.
   python3 -B cuts.py [WORKERS]   resumable; load(u) gives fxlib.cut()'s frames back (and makes them when missing)"""
 from fxlib import *
-C = FX + '/cut'; os.makedirs(C, exist_ok=True)
+C = FX + '/' + os.environ.get('CUT', 'cut'); os.makedirs(C, exist_ok=True)
 def make(u):
     if os.path.exists(f'{C}/{u}.json'): return
     fr, size, notes = cut(PEOPLE[u.replace('--', '/', 1)]['sheet']); S = Image.new('RGBA', tuple(size)); B = {}
