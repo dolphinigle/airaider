@@ -541,6 +541,114 @@
 "If they tread on my herbs, I'll scream!"
 ]
 },
+"envoy/Jarldom envoy | Short and honest": {
+"man": [
+"Mmm, Jarldom smoked trout. I'd march for that alone.",
+"Does your Jarl take barley in the broth?",
+"Go and eat something hot, warrior. With dill."
+],
+"woman": [
+"Plain words, no sauce. Good.",
+"Does anyone up north still smoke cheese over birch?",
+"Are the cloudberries ripe up north? I'll hurry."
+]
+},
+"envoy/Western Kingdom envoy | Gallant and formal": {
+"man": [
+"Please tell the royal cook I'm a great admirer.",
+"Mmm, Western butter! Your kingdom deserves our best.",
+"You talk to me like a guest at high table."
+],
+"woman": [
+"Such manners! Nobody ever passes me the salt first.",
+"Do your knights get hot pies on the road?",
+"Mmm, kind words. Like leek soup with cream. Thank you."
+]
+},
+"envoy/Eastern Empire envoy | Too polite to say it's bad": {
+"man": [
+"Is it sour news or bitter news? You can say.",
+"I walked three days for an Empire noodle soup.",
+"What did your first emperors eat? I've always wondered."
+],
+"woman": [
+"You've sweetened it beautifully. I can still taste the worry.",
+"Mmm, Empire dumplings. Thin skins, plenty of ginger. We'll hurry.",
+"You'd notice one pinch too much salt. I like that."
+]
+},
+"envoy/Isles envoy | A loud, cheerful sailor": {
+"man": [
+"Squid wants lemon. Have some ready for us!",
+"Mmm! Isles crab, with just a little chilli. Let's hurry!",
+"Don't let your crew overcook the prawns."
+],
+"woman": [
+"Mmm! Salt, lime, grilled mackerel. That's your Isles to me.",
+"I'll swap you my pepper for your nutmeg after.",
+"Save me the fish cheeks!"
+]
+},
+"envoy/Wolfkin envoy | Calm, few words": {
+"man": [
+"Try juniper with your venison. Only a little.",
+"Your pack shares every kill. I like that.",
+"Which do your hunters eat first, heart or liver?"
+],
+"woman": [
+"Few words. More room for tasting.",
+"I chew slowly. I work fast.",
+"Your dried elk got me through a bad winter. Thank you."
+]
+},
+"envoy/Catfolk envoy | A charming dealer": {
+"man": [
+"Which stall has the good cumin? Just between us.",
+"Put some dates aside for me. The soft ones.",
+"Mmm, bazaar lamb with apricots. Now I'm in a hurry."
+],
+"woman": [
+"Save me a pomegranate. A heavy one.",
+"Real saffron after. Not dyed.",
+"People call me fussy. You'd call me a good customer."
+]
+},
+"envoy/Elven envoy | Gentle, in rhyme": {
+"man": [
+"We'll step around your wild strawberries, I promise.",
+"I still dream about your woodland mushrooms. We'll be careful.",
+"I gulped my first elven nettle soup. Forgive me, friend."
+],
+"woman": [
+"Mmm. Your rhyme tastes of rain and chestnuts.",
+"Elven acorn bread made me cry. We'll help you.",
+"Why is elven watercress so peppery? Mine never is."
+]
+},
+"envoy/Dragon Throne envoy | Very haughty": {
+"man": [
+"You sound like you've had a bad lunch.",
+"Tell the Hoardlord's cook those fire peppers were perfect.",
+"Gold leaf on a roast? It tastes of nothing."
+],
+"woman": [
+"Your chilli oil, I'll miss. Goodbye.",
+"Who tastes the Hoardlord's sauces? I'd be very honest.",
+"The help has a finer tongue than you, Your Grandness."
+]
+},
+"envoy/Orc envoy | Crude and good-humoured": {
+"man": [
+"Who does your Warchief trust with the roast?",
+"Mmm, Horde boar! You lot really understand smoke.",
+"I weep over good gravy. Don't you dare laugh."
+],
+"woman": [
+"Find me your hottest pepper for after. I won't even blink.",
+"Mmm, Horde blood sausage! It wants more marjoram, though. Tell them.",
+"Orcs never hand me the lean cut. I'll fight for you!"
+]
+},
 "lands/Wilderness": {
 "man": [
 "Wild garlic loves places like this. Noses open, everyone!",

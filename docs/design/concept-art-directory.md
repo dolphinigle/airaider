@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 1 | 0 | 120 | 10 | 8 | 43 | 182 |
+| 0 | 0 | 125 | 6 | 8 | 43 | 182 |
 
 ## Starting the game
 
@@ -53,11 +53,11 @@
 | Done | A new building stands | "Smithy built!": what it makes, who can work there, the company celebrating in woodcuts on both sides | `screens/build-1-it-stands.jpg` | pt 2814; the picture still shows the older title | Research.tsx:259 |
 | Done | Decorating | The fort without people, a room icon at each room's top left, a chest for many decorations | `screens/build-4-decorate.jpg` | pt 2835. Not drawn: the 48 decorations in the fort's style (FT-145); trophies later (FT-062) | Hold.tsx:138, 160 |
 | Done | Seasons and weather at the fort | Spring to winter outside, rain, snow, fog, a storm, day and night | `screens/fort-1-busy.jpg`, `screens/fort-3-starter.jpg` | Made by the game's code, no picture (pt 3067); designed in land-and-sky.md; working scene in the forest: https://claude.ai/artifact/TfyEr3ia6qsRdmaTD6KtTV | hold/Backdrop.tsx:13 |
-| Done | The land round the fort | Thirteen kinds of country behind it and under it, in summer: forest, desert, coast, tundra... | `hold/land/desert.jpg` and 12 more | Accepted (pt 3092, E-0700). For the game: four strips a country in four seasons, made from these | hold/art.ts:29 |
+| Done | The land round the fort | Fourteen kinds of country behind it and under it, each in four seasons: forest, desert, coast, tundra... | `hold/land/desert.jpg` and 12 more | All finished (pts 3576, 3585, E-0700); left: building it in Godot | hold/art.ts:29 |
 | Needs none | Life in the fort | Work, walk, rest, chat | `hold/detail-6-work-sprites-in-rooms-mixed-T3.jpg`, `hold/detail-1-zoom-2x3-mixed-T3.jpg` | Missing: patients in bed, sparring, a lesson, the squad waiting in the War Room, arrivals on the road. No more concept art needed (pt 3308) | hold/Life.tsx:62 |
 | Needs none | A room with an event in it | The room lit up, its people in the scene |  | No more concept art needed (pt 3308) | Hold.tsx:116 |
 | Needs none | Pops at the week's end | "+2 Morale", "Level 9!" over the heads in the fort |  | No more concept art needed (pt 3308) | hold/Life.tsx:178 |
-| In other work | The rooms | 53 buildings, six tiers | `rooms/increase-tier-brewery.jpg` and 21 more | All tiers 1 to 4 drawn and accepted (E-0691, pt 3228) | hold/art.ts:21 |
+| Done | The rooms | 53 buildings, six tiers | `rooms/increase-tier-brewery.jpg` and 21 more | All tiers 1 to 4 drawn and accepted (E-0691, pt 3228); V and VI wait for their upgrades (FT-072) | hold/art.ts:21 |
 | Done | How a room is built from layers | Facade, walkway, rail, foreground | `hold/detail-9-smithy-foreground-in-room-mixed-T3.jpg`, `hold/detail-11-broker-foreground-in-room-mixed.jpg` | Tiers 3 and 4 have their piece sheets |  |
 | In other work | Piece sheets for tiers 1, 2, 5 and 6 | Facade, stair, walkway, rail and decorations, cut out |  | The fort's own work (E-0674) | hold/scene.ts:111 |
 | Needs none | Simple view | Tiny houses with face tokens in place of the rooms |  | The data view took its place (Claude's reading) | Hold.tsx:134 |
@@ -73,7 +73,7 @@
 | Needs none | How the numbers add up | The work of a building, line by line |  | No more concept art needed (pt 3308) | Building.tsx:59 |
 | Needs none | Who works here | The list to fill a seat: skill, work before and after, where they come from |  | No more concept art needed (pt 3308) | JobSlots.tsx:155 |
 | Done | Upgrades | A row a tier, the next one big; V and VI at the end of the game | `screens/building-2-farm-upgrades.jpg`, `screens/building-2-farm-upgrades-tier-v.jpg`, `screens/building-3-smithy-upgrades.jpg` | On paper (pts 2645, 2649) | Research.tsx:193 |
-| In other work | The "increase tier" picture | The whole building as a small island of land, one a tier | `screens/building-2-farm-upgrades-tier-v.jpg` | Tiers 1 to 4 done for all 53 (pt 3252, E-0709) | Research.tsx:193 |
+| Done | The "increase tier" picture | The whole building as a small island of land, one a tier | `screens/building-2-farm-upgrades-tier-v.jpg` | Tiers 1 to 4 done for all 53 (pt 3252, E-0709) | Research.tsx:193 |
 | Needs none | A building not built yet | Its page greyed, with Build |  | Dropped: the shelf and the tree show it (pt 2795) | Research.tsx:166 |
 | Done | Morale buildings | What it serves, on, off, run out | `screens/building-4-tavern.jpg`, `screens/building-7-dormitory.jpg` |  |  |
 | Done | Dormitory's rooms | Each merc in their people's room | `screens/building-8-dormitory-rooms.jpg`, `screens/rooms-1.jpg`, `screens/rooms-2.jpg`, `screens/rooms-3.jpg` |  | Housing.tsx:52 |
@@ -189,7 +189,7 @@
 | Done | A thrall's page |  | `merc/unit-page-3-thrall.jpg` |  |  |
 | Done | A captive's page |  | `merc/unit-page-5-captive.jpg` |  | Merc.tsx:455 |
 | Done | Roster | Everybody in one list, by any skill, attribute or workplace; mercs and thralls; the highlighted one large at the right | `roster-guide/01-painted.jpg` and 9 more | Accepted (pt 3314, E-0715); the painting for the look, the playable mock for the rest: https://claude.ai/artifact/6qdnmeSyxj86tiAszExeYQ | Roster.tsx:133 |
-| Done | Captive list | Every captive in one list: attributes, skills, traits, training and price; sold, trained first, made a thrall, won over or let go; requests at the foot | `captives-guide/01-list.jpg` and 9 more | Accepted (pt 3459, E-0723); the playable mock is the look and the guide: https://claude.ai/artifact/CEso4sh45ypq6CHB6VDpFw | Roster.tsx:24, Pens.tsx |
+| Done | Captive list | Every captive in one list: attributes, skills, traits, training and price; sold, trained first, made a thrall, won over or let go; requests at the foot | `captives-guide/01-list.jpg` and 8 more | Accepted (pt 3459, E-0723); the playable mock is the look and the guide: https://claude.ai/artifact/CEso4sh45ypq6CHB6VDpFw | Roster.tsx:24, Pens.tsx |
 | Needs none | Relations | Family, friends, rivals, lovers, what they think of each other |  | Was part of the company history, which the year's papers replace (pt 3462); no screen of its own (pt 3484, Claude's reading) | Relations.tsx:41 |
 | Needs none | Memories | One unit's own story, entry by entry |  | The year's papers replace it (pt 3462) | Chronicle.tsx:27 |
 | Later | Talk | The AI conversation: the face changes, bubbles, Say or Do; the AI off |  | After v6 is released (pt 3050, FT-154) | chat.tsx:43 |
@@ -238,7 +238,7 @@
 | Done | A faction's marks | Banner, seal and paper for each of the nine | `screens/quest-1-selection.jpg`, `screens/building-13-embassy.jpg` | The nine marks in full colour are accepted (pt 2714) | Embassy.tsx:20, boardBits.tsx:24 |
 | In other work | In debt or out of favour | What a faction does then |  | Events with pictures (E-0553); a small mark on the Factions screen | events/data.ts:269 |
 | In other work | Between the factions | War, alliance, trade war, cold war: what is on and what is coming |  | 330 events with pictures (E-0553); a small mark on the Factions screen | factions/relations.ts:22 |
-| **To do** | Envoys and homes | For each faction its home, for the Embassy's screen, and four men and four women who bring its quests | `quest/snow-wastes/snow-wastes-1-faction-envoy.jpg` | Nine homes and nine marks done (pt 3567); 72 envoys, a cut-out splash and sprites: not started (pt 3500, E-0725, FT-135) | factions.ts |
+| Done | Envoys and homes | For each faction its home, for the Embassy's screen, and four men and four women who bring its quests | `quest/snow-wastes/snow-wastes-1-faction-envoy.jpg` | Nine homes and nine marks (pt 3567), all 72 envoys (pt 3668), their sprites and flags (pt 3700; E-0725) | factions.ts |
 | Later | Faction leaders | Nine named rulers |  | Not now (pt 3493); a kind of unit of their own is FT-042 | factions.ts |
 
 ## Pictures inside the game, drawn in other work
@@ -246,10 +246,10 @@
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
 | In other work | Merc and thrall pictures | The big picture, four faces, the poses |  | 5,482 big pictures drawn; the rest in unit-art.md | look.ts:62 |
-| In other work | Enemies, elites and bosses | 36 kinds, 16 fighting styles |  | Look agreed on 20; the rest in the last phase (FT-121) | stage/assets.ts:55 |
+| Done | Enemies, elites and bosses | 36 kinds, 16 fighting styles |  | All 4,608 big pictures and 4,608 sheets drawn (E-0654) | stage/assets.ts:55 |
 | Done | Icons on paper | 124 goods, 21 skills, 5 attributes, 121 traits, needs, 6 elements, statuses, 12 enemy mods, 22 battle items, 9 kinds of items | `paper/icons-on-paper.jpg` | Colour woodcuts (pt 2559); all 902 drawn (pt 2613, E-0670 where.json), accepted (pt 2624). In v5 most are emoji | engine/data/icons.ts |
 | Done | Building icons and tiles | One object each, never a house |  | The tool on a hanging sign, a sign for each family, pale with a coloured border (pts 2596, 2611, 2624); with and without the sign (pt 2617); tiles drawn (E-0670) | look.ts:33, 322 |
-| In other work | Relic pictures | One for each kind of thing |  | The relics' effects are settled first (E-0660) | look.ts:217 |
+| Done | Relic pictures | One for each kind of thing |  | All 2,112 drawn (pt 2646, E-0660) | look.ts:217 |
 | In other work | Event pictures | Weekly events, raids, winters, openings, the levels of buildings, each faction's first quest, recruit, gift and blueprint |  | 6,157 in v5; new ones in E-0666, FT-128. The factions' 90 first times and their wars have stories and pictures in v6's set (E-0553), not in v5 | common.tsx:104, events/firsts.ts:46 |
 | Done | Woodcuts behind the unit pages | One for each people and weapon | `paper/art-on-paper-wolf.jpg` | All 810 drawn (pt 2630, E-0668) |  |
 | Needs none | Two mercs talking | A scene on the paper or in the fort |  | The company's week on the paper shows it (pt 1978) | MomentScene.tsx:40 |

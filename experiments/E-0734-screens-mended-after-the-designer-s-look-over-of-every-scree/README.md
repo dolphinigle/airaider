@@ -2,10 +2,10 @@
 id: E-0734
 title: "Screens mended after the designer's look-over of every screen: the people screens in one UI, AWAY stamps, the Training Pit, the reveals, the Warehouse, the quest map"
 date: 2026-12-29
-status: running
+status: done
 type: lab
 question: What do the screens look like that the designer sent back in the look-over of every screen?
-verdict:
+verdict: "All accepted: AWAY, BUSY and SOLD stamps, the training buildings and the Warehouse as doors to their own screens, the reveal with new texts on its black cards, the early quest board with the wide map and bare planks above it."
 decisions: [D-1103]
 commit:
 ---
@@ -47,7 +47,7 @@ Haiku read every stamp and reason right on the Roster and took them for "not ava
 - The upgrade "A second trainer" is gone, as a lesson has one teacher (point 3420).
 - **The Warehouse:** the tab with the chests is gone; a big button opens the Inventory (point 3716; it led to Fortune at first).
 
-### 3. The early quest board: accepted (point 3718); the reveal (waits for the designer)
+### 3. The early quest board: accepted (point 3718); the reveal: accepted (point 3719)
 
 `python3 mock/reveal/build.py; python3 mock/board/build.py; python3 page.py`; check: `bash ../E-0674-*/heavy.sh node mock/reveal/look.cjs`. The accepted pictures stay; only what lies on them is new. *Claude's:*
 
@@ -56,4 +56,4 @@ Haiku read every stamp and reason right on the Roster and took them for "not ava
 
 ## Verdict
 
-None yet.
+**All accepted (points 3715, 3716, 3718, 3719).** Saved in concept-art.md: the stamps on the Roster and the captive list, the training buildings, the Warehouse, the early quest board, the reveal. Two of my readings of the notes were too wide and came back: one screen for mercs, thralls and captives (point 3714), and paper cards on the reveal (point 3719).
