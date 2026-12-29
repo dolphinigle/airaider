@@ -908,10 +908,10 @@
   "rest": "He dozes in a chair, hat over his face, boots propped on a barrel, chained hands on his belly.",
   "talk": "He leans in close with one hand on his heart, sharing a secret with a slow smile.",
   "angry": "He pulls his wrist chain taut between both fists, smiling thinly with hard eyes.",
-  "surprised": "He whips his cape across his torn breeches, hat flying off, both brows shooting up.",
-  "torn": "breeches ripped open along one thigh, shirt hanging off one shoulder, cape hem shredded",
+  "surprised": "He snatches at his flying hat with both chained hands, both brows shooting up.",
+  "torn": "one shirt sleeve ripped, the hem of the cape shredded",
   "celebrate": "He sweeps his hat low in a grand bow, cape flaring behind him, grinning.",
-  "a": "He lunges with his rapier, spearing a red rose pinned on a gowned straw dummy, dagger behind him, daring.",
+  "a": "He lunges with his rapier, spearing a red rose pinned on a straw target, dagger behind him, daring.",
   "b": "He leans back and brings the rose on his bent rapier arm to his lips, winking, flirtatious.",
   "other": "",
   "windup": "He leans far back on his rear leg, rapier drawn back, dagger raised, chain hanging between, smirking.",
@@ -3718,12 +3718,15 @@
   "other": ""
  },
  "dragonkin-woman/thrall-fae-2": {
-  "a": "She dunks a sponge in a small tub where a muddy frog spirit sits among water fairies, shy.",
+  "a": "She holds a sponge over a small tub where a muddy frog spirit sits, water fairies hovering round it, shy.",
   "b": "She squeezes the sponge over the frog spirit's head, and the water fairies splash her, blushing.",
   "other": "",
   "rest": "She kneels wringing water from her long headscarf, two tiny fairies yawning on her shoulder, weary.",
   "sad": "She holds her conch upside down, watching its last drop fall, a fairy hugging her thumb.",
-  "angry": "She clamps one hand over her conch, glaring and scarlet, as bubbles squeeze out between her fingers."
+  "angry": "She clamps one hand over her conch, glaring and scarlet, as bubbles squeeze out between her fingers.",
+  "leisure": "She polishes her big conch with a cloth while a tiny water fairy sits on its tip, softly smiling.",
+  "surprised": "She stumbles back from a splash out of her conch, scarlet-faced, two fairies clinging to her headscarf.",
+  "torn": "one sleeve hanging in shreds, the hem of the overdress ragged"
  },
  "northerner-man/thrall-spirit-unorthodox-2": {
   "who": "Nordic man, big and powerful with thick arms, floppy copper hair, freckles, a roomy knee-length smock and a broad long-handled shovel with small pale ghosts",

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """E-0676 round 11: what demo2.js needs -> raw/round3/pilot (mercs from E-0646's sheets with E-0658's points, voices, sounds) and the scenes' data. The words are samples: in the game the AI writes them."""
+from pic import PIC
 import base64, json, os, shutil
 from PIL import Image
 FX = '/mnt/work/airaider/airaider-splash/pages/fx/'; PUB = '/mnt/work/airaider/1/v5/public/'
@@ -9,7 +10,7 @@ SOUND = {'v-pay': V('smooth-talker--woman', 'base'), 'v-lead': V('born-leader--w
 def face(cut, skill): return next([h['x'], h['y']] for h in json.load(open(f'raw/cuts/{cut}.points.json'))['hits'] if h['skill'] == skill)
 def src(cut): return [s for s in json.load(open(f'raw/cuts/{cut}.points.json'))['sources'] if s['type'] == 'magic']
 def foot(cut):
-    a = Image.open(f'raw/cuts/{cut}.png').split()[3].point(lambda v: 255 * (v > 100)); b = a.crop((0, int(a.height * .9), *a.size)).getbbox(); return (b[0] + b[2]) / 2 / a.width   # the middle of the feet: both states stand on the same spot
+    a = Image.open(PIC(f'raw/cuts/{cut}.png')).split()[3].point(lambda v: 255 * (v > 100)); b = a.crop((0, int(a.height * .9), *a.size)).getbbox(); return (b[0] + b[2]) / 2 / a.width   # the middle of the feet: both states stand on the same spot
 def data(PD):
     json.dump({k: base64.b64encode(open(f, 'rb').read()).decode() for k, f in SOUND.items()}, open(PD + '/sounds2.json', 'w')); M = {}
     for u, s in MERC.items():

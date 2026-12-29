@@ -2,6 +2,7 @@
 """E-0676: Haiku looks at a curio ONCE and gives (1) its steady sources, as the game's own particle system asks (v5/src/web/stage/particles.js), and (2) NEW, for each way in the curio's row, the point the merc's hand,
 weapon or spell touches. Also (3) the ground: the middle, width and depth of the place where it touches the ground, for its shadow (the designer: "many of the shadow placement is wrong, like the cat"; "they can do it in the same haiku check that does particles etc").
 Saved beside the cut picture as <cut>.points.json, checked by code (the points must lie on the thing, the ground at its foot); a wrong answer is asked for once more. points.py <picture id> .. : both states; 'all' = every drawn curio of final/"""
+from pic import PIC
 import json, math, os, re, subprocess, sys, glob
 from PIL import Image, ImageDraw
 import final as F
@@ -20,7 +21,7 @@ def sets():   # the two sets' cuts: <sheet id>-<1 or 2> -> the curio's row
 PJ = '/mnt/work/airaider/1/v5/src/web/stage/particles.js'
 def read(cut, again=True):
     q = SETROW.get(cut[:-1]) or ROW[cut[:-1] if '-c' in cut else cut[:-3]]; W = q['skills']; row = {1: q['concept'], 6: q['after']}
-    im = Image.open(f'raw/cuts/{cut}.png').convert('RGBA'); b = Image.new('RGBA', im.size, (128, 128, 128, 255)); b.alpha_composite(im); k = 1000 / max(b.size); b = b.resize((round(b.width * k), round(b.height * k))); d = ImageDraw.Draw(b)
+    im = Image.open(PIC(f'raw/cuts/{cut}.png')).convert('RGBA'); b = Image.new('RGBA', im.size, (128, 128, 128, 255)); b.alpha_composite(im); k = 1000 / max(b.size); b = b.resize((round(b.width * k), round(b.height * k))); d = ImageDraw.Draw(b)
     for i in range(11):
         x, y = b.width * i / 10, b.height * i / 10; d.line((x, 0, x, b.height), fill=(255, 0, 255, 255)); d.line((0, y, b.width, y), fill=(255, 0, 255, 255)); d.text((x + 3, 2), str(i), fill=(255, 255, 0, 255), font_size=20); d.text((3, y + 2), str(i), fill=(255, 255, 0, 255), font_size=20)
     f = f'raw/play/grid-{cut}.png'; b.convert('RGB').save(f)
@@ -48,7 +49,7 @@ Answer with only JSON, no other text: {{"ground":{{"x":<middle>,"y":<middle>,"w"
     if g and 'ground' in j: d.ellipse(((g['x'] - g['w'] / 2) * m.width, (g['y'] - g['h'] / 2) * m.height, (g['x'] + g['w'] / 2) * m.width, (g['y'] + g['h'] / 2) * m.height), outline=(0, 0, 255, 255), width=5)
     m.convert('RGB').save(f'raw/play/mark-{cut}.jpg'); return f'{cut}: {json.dumps(j)} BAD {bad}'
 def grid(cut):
-    im = Image.open(f'raw/cuts/{cut}.png').convert('RGBA'); b = Image.new('RGBA', im.size, (128, 128, 128, 255)); b.alpha_composite(im); k = 1000 / max(b.size); b = b.resize((round(b.width * k), round(b.height * k))); d = ImageDraw.Draw(b)
+    im = Image.open(PIC(f'raw/cuts/{cut}.png')).convert('RGBA'); b = Image.new('RGBA', im.size, (128, 128, 128, 255)); b.alpha_composite(im); k = 1000 / max(b.size); b = b.resize((round(b.width * k), round(b.height * k))); d = ImageDraw.Draw(b)
     for i in range(11):
         x, y = b.width * i / 10, b.height * i / 10; d.line((x, 0, x, b.height), fill=(255, 0, 255, 255)); d.line((0, y, b.width, y), fill=(255, 0, 255, 255)); d.text((x + 3, 2), str(i), fill=(255, 255, 0, 255), font_size=20); d.text((3, y + 2), str(i), fill=(255, 255, 0, 255), font_size=20)
     f = f'raw/play/grid-{cut}.png'; b.convert('RGB').save(f); return im, f
@@ -81,7 +82,7 @@ Answer with only JSON, no other text: {{"first":{{"ground":{{"x":<middle>,"y":<m
     return f'{c}: {json.dumps(J)} BAD {bad}'
 def mark(c):   # the points drawn on both pictures, to be looked at
     for z in 'ab':
-        im = Image.open(f'raw/cuts/{c}{z}.png').convert('RGBA'); j = json.load(open(f'raw/cuts/{c}{z}.points.json')); m = Image.new('RGBA', im.size, (128, 128, 128, 255)); m.alpha_composite(im); d = ImageDraw.Draw(m); g = j.get('ground'); u = max(m.size) / 60
+        im = Image.open(PIC(f'raw/cuts/{c}{z}.png')).convert('RGBA'); j = json.load(open(f'raw/cuts/{c}{z}.points.json')); m = Image.new('RGBA', im.size, (128, 128, 128, 255)); m.alpha_composite(im); d = ImageDraw.Draw(m); g = j.get('ground'); u = max(m.size) / 60
         for h in j.get('hits', []): x, y = h['x'] * m.width, h['y'] * m.height; d.ellipse((x - u, y - u, x + u, y + u), outline=(255, 0, 0, 255), width=4)
         if g:   # tilt (ground_fix.py): a slanted barrier's shadow follows it
             e = Image.new('RGBA', m.size, (0, 0, 0, 0)); t = g.get('tilt', 0); cx, cy, w, h = g['x'] * m.width, g['y'] * m.height, g['w'] * m.width / math.cos(math.radians(t)), g['h'] * m.height
@@ -90,7 +91,7 @@ def mark(c):   # the points drawn on both pictures, to be looked at
 if __name__ == '__main__':
     A = sys.argv[1:]
     if A[0] == 'set':   # points.py set SECONDS WORKERS [N]: what has a cut and no newer points, for so long; N: only so many, by chance
-        import random, time; SETROW |= sets(); end = time.time() + float(A[1]); mt = os.path.getmtime; T = [c for c in SETROW if all(os.path.exists(f'raw/cuts/{c}{z}.png') for z in 'ab') and not all(os.path.exists(p := f'raw/cuts/{c}{z}.points.json') and mt(p) > mt(f'raw/cuts/{c}{z}.png') for z in 'ab')]; print(len(SETROW), 'curios,', len(T), 'wait', flush=True)
+        import random, time; SETROW |= sets(); end = time.time() + float(A[1]); mt = os.path.getmtime; T = [c for c in SETROW if all(os.path.exists(PIC(f'raw/cuts/{c}{z}.png')) for z in 'ab') and not all(os.path.exists(p := f'raw/cuts/{c}{z}.points.json') and mt(p) > mt(PIC(f'raw/cuts/{c}{z}.png')) for z in 'ab')]; print(len(SETROW), 'curios,', len(T), 'wait', flush=True)
         if len(A) > 3: random.Random(5).shuffle(T); T = T[:int(A[3])]
         def go(c):
             if time.time() > end: return
@@ -99,5 +100,5 @@ if __name__ == '__main__':
             print(o if len(A) > 3 or 'ERROR' in o else o.split(':')[0] + ' ' + o.split(' BAD ')[-1], flush=True)
         with ThreadPoolExecutor(int(A[2])) as ex: list(ex.map(go, T))
         sys.exit()
-    if A == ['all']: A = [p for p in ROW if os.path.exists(f"raw/cuts/{p if '-c' in p else p + '-1'}a.png")]
+    if A == ['all']: A = [p for p in ROW if os.path.exists(PIC(f"raw/cuts/{p if '-c' in p else p + '-1'}a.png"))]
     with ThreadPoolExecutor(8) as ex: print(*ex.map(read, [(p if '-c' in p else p + '-1') + z for p in A for z in 'ab']), sep='\n')

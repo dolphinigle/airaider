@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """E-0676: the FINAL rooms and curios of a location, one file each in final/*.yaml (what v6 reads). `python3 final.py [file ..]` (none: all) checks each file by the settled rules and writes final/<name>.json. A location that is not drawn yet has no `code`, `picture` and `words`."""
+from pic import PIC
 import yaml, os, glob, itertools, json, collections, re, sys
 import concepts as C
 GROUPS = {'prize': C.KEYS[:7], 'other': C.KEYS[7:]}
@@ -67,7 +68,7 @@ def prompts(d):
     for q in d['curios']: by[re.sub(r'(-c\d+)-\d$', r'\1', q.get('picture', ''))].append(q)
     out = {r['picture']: room(r, d) for r in d['rooms'] if 'words' in r} | {k: sheet(Q) for k, Q in by.items() if k and all('words' in q for q in Q) and not ('-c' in k and len(Q) == 1)}   # one curio left on a sheet of two: it is drawn, its prompt stays
     for k, v in out.items():
-        if not os.path.exists(f'raw/pics/{k}.png'): open(f'prompts/{k}.txt', 'w').write(v)   # a drawn picture keeps the prompt it was drawn with
+        if not os.path.exists(PIC(f'raw/pics/{k}.png')): open(f'prompts/{k}.txt', 'w').write(v)   # a drawn picture keeps the prompt it was drawn with
     return sorted(out)
 if __name__ == '__main__':
     n = 0; HT = json.load(open('final/heights.json'))

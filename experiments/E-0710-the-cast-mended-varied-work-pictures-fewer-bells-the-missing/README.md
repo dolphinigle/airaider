@@ -145,4 +145,15 @@ D-1103 point 3602. 210 men and 41 women change body, 20 mature women are new (12
 - Open: `southerner-man/thrall-melee-natural-or-beast-1` has a row but no splash or sprite lines at all (older than this round).
 - The 224 splashes are drawn (29 December 2026, no failures), the foreman with two arms among them; Haiku: `body_look.py`, then `body_ctl.py` with pictures of a known answer (all 35 Thick women 0 or 1 of 3 for belly, their old pictures mostly 2 or 3; 18 of 20 mature women look 40 to 55). Five drawn again with mended lines. "looks fine. continue" (the designer, on 20 by chance).
 - 20 of the new sheets by chance shown; the designer: "its fine. go ahead" (point 3636): the whole run goes on behind them.
+- All 176 sheets drawn and looked at (`sheetlook.py`, no missing or extra limb; walk doubted on 28%, pose and blow as often as on accepted sheets). `four_fix.py`: a kitten, ankle bells, dried blood and badges like crosses mended in the lines, those four drawn again. `southerner-man/spirit-nature-3` still has his elephant calf: he is one of the about 60 people with a young animal who wait for the designer (asked 29 December 2026).
 - `apply_bodies.py dry|go`, then `merge46.py`: written into the tables; `body_check.py` counts them fresh. Drawing: `body/draw.json` (224 splashes, 176 sheets), `body_run.sh`; the pictures of the old bodies are in `raw/old-body/`. The 27 changed combat thralls not drawn before have their new prompts in E-0707 `prompts/`.
+
+## The big run, first part (29 December 2026)
+
+1,243 pictures in two hours (02:05 to 04:15), stopped at 90% of the Codex week: 468 combat thrall splashes (into E-0707), about 775 sheets. Left: about 1,360 work thrall sheets.
+
+- `splashlook.py` (Haiku, all 468), then `splash2.py` (one question to each of the 45 doubts) and a look at eight faces. Real faults: 12 (`splash-redo.json`): four a child in the background, four wrong limbs, three a cut face, one topless fairies. They came from people the line did not describe ("hungry thralls", "a new captive"): say who stands there. `splash_redo.py` mended the lines and prompts.
+- **What is no fault (checked in the rules after Claude had first called it one):** blood on blades, clothes, the ground or a body (art.md "Blood"; only gore and a beaten face are out), a bell now and then (point 3238 asks for fewer), a nun's habit, a low neckline without a nipple. So the orc trapper, the blood mage's ankle bells and the hero-book reader's badges (`four_fix.py`) did not have to be redrawn; the new pictures are good and stay.
+- 20 sheets by chance (`sheetlook.py`): no missing or extra limb.
+- `milder.py`: eight sheets and one splash the image tool refused (`safety_violations`: sexual, violence, self-harm) have truly milder scenes.
+- `after_reset.sh`: the 12 splashes, then the rest of the run. The refused ones are in the plan by themselves.

@@ -6,6 +6,7 @@ first.py check FILE.json ..  what is wrong with them
 first.py put FILE.json ..   the written words into final/*.yaml and the prompts into prompts/ (words/*.json: {"q017": {"rooms": {name: {words, light}}, "curios": {name: {title, before, after, [height: of the whole left picture, in grown persons; a person curio needs none], [people, slant]}}}})
 first.py draw N q017 q018-w1 ..     draws what is not drawn yet, N at once (on the ChatGPT subscription); stops by itself when three in a row bring nothing
 first.py look q017 ..       cuts the sheets and lets Haiku look at every picture; first.py left: how many are still to draw"""
+from pic import PIC
 import json, sys, re, os, glob, collections, subprocess, threading, time, final as F
 from concurrent.futures import ThreadPoolExecutor
 PRIZE = ['gold', 'valuable item', 'material', 'goods', 'recruit', 'captive']; LOC = [l['name'] for l in json.load(open('locations.json'))]
@@ -13,7 +14,7 @@ FILE = {}
 def files():
     if not FILE: FILE.update({re.search(r'^location: (.*)$', open(f).read(3000), re.M)[1].strip('"\''): f for f in glob.glob('final/*.yaml')})
     return FILE
-sheet_of = lambda p: re.sub(r'(-c\d+)-\d$', r'\1', p or ''); drawn = lambda x: bool(x.get('picture')) and os.path.exists(f"raw/pics/{sheet_of(x['picture'])}.png")
+sheet_of = lambda p: re.sub(r'(-c\d+)-\d$', r'\1', p or ''); drawn = lambda x: bool(x.get('picture')) and os.path.exists(PIC(f"raw/pics/{sheet_of(x['picture'])}.png"))
 def pick():
     if os.path.exists('first.json'): sys.exit('first.json is there already')
     out, n = {}, collections.Counter()
@@ -80,24 +81,24 @@ def put(fs):
     json.dump(HT, open('final/heights.json', 'w'), indent=1); print(n, 'rows have their words')
 sheets = lambda c: list(dict.fromkeys(sheet_of(pic) for _, x, pic in rows(c)[2]))
 def draw(n, ids):
-    todo = [s for c in ids for s in ([c] if '-' in c else sheets(c)) if os.path.exists(f'prompts/{s}.txt') and not os.path.exists(f'raw/pics/{s}.png')]; bad = [0]; lock = threading.Lock(); t0 = time.time(); print(len(todo), 'to draw', flush=True)
+    todo = [s for c in ids for s in ([c] if '-' in c else sheets(c)) if os.path.exists(f'prompts/{s}.txt') and not os.path.exists(PIC(f'raw/pics/{s}.png'))]; bad = [0]; lock = threading.Lock(); t0 = time.time(); print(len(todo), 'to draw', flush=True)
     def go(s):
         if bad[0] >= 3: return
         o = subprocess.run(['bash', 'draw.sh', s], capture_output=True, text=True).stdout.strip()
-        with lock: ok = os.path.exists(f'raw/pics/{s}.png'); bad[0] = 0 if ok else bad[0] + 1; print(round(time.time() - t0), o[:300], flush=True)
+        with lock: ok = os.path.exists(PIC(f'raw/pics/{s}.png')); bad[0] = 0 if ok else bad[0] + 1; print(round(time.time() - t0), o[:300], flush=True)
     with ThreadPoolExecutor(n) as ex: list(ex.map(go, todo))
     print('STOPPED: three in a row brought nothing (the limit?)' if bad[0] >= 3 else 'done')
 def look(ids):
     import check_pics as K; os.makedirs('raw/play/check', exist_ok=True); J = []
     for c in ids:
-        _, d, T = rows(c); e = dict(rooms=[x for x in d['rooms'] if x.get('picture')], curios=[q for q in d['curios'] if q.get('picture')]); J += [(s, e) for s in sheets(c) if s.startswith('q') and os.path.exists(f'raw/pics/{s}.png')]
+        _, d, T = rows(c); e = dict(rooms=[x for x in d['rooms'] if x.get('picture')], curios=[q for q in d['curios'] if q.get('picture')]); J += [(s, e) for s in sheets(c) if s.startswith('q') and os.path.exists(PIC(f'raw/pics/{s}.png'))]
     with ThreadPoolExecutor(6) as ex: print(*ex.map(lambda j: K.look(*j), J), sep='\n')
 RACE = 'elf-woman orc-man easterner-woman catkin-man northerner-woman dragonkin-man southerner-woman wolfkin-man westerner-woman elf-man orc-woman easterner-man catkin-woman northerner-man dragonkin-woman southerner-man wolfkin-woman westerner-man'.split()
 def cast(FX):   # for stills.py: every drawn curio of this set in its place's drawn room, with a merc of its first skill; every merc comes about equally often
     out, n, names = {}, collections.Counter(), collections.defaultdict(list); A = {'Magic': 'fire', 'Melee': 'two-handed-heavy', 'Ranged': 'crossbow', 'Spirit': 'holy'}
     for x in sorted(os.listdir(FX + 'data')): m = re.match(r'(.+?)--(.+)-\d+\.json$', x); m and names[m[2]].append((m[1], x[:-5]))
     for i, c in enumerate(PK):
-        if not glob.glob(f'raw/pics/{c}-*.png'): continue
+        if not glob.glob(f'raw/pics/{c}-*.[pw][ne][gb]*'): continue
         _, d, T = rows(c)
         for j, (p, x, pic) in enumerate(T[2:]):
             if not pic.startswith('q') or not drawn(x): continue

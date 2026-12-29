@@ -1,4 +1,5 @@
 """E-0676: a finished location (final/*.yaml) as a section of the page: its rooms and its curios, a picture in every row. Used by build4.py."""
+from pic import PIC
 import os, re
 from PIL import Image
 from concurrent.futures import ThreadPoolExecutor
@@ -16,7 +17,7 @@ def pictures(H, PD, d, new):
         i = Image.open(s)
         if sk: i = i.convert('RGBA'); g = sky(*i.size).convert('RGBA'); g.alpha_composite(i); i = g
         i.convert('RGB').resize((1280, round(i.height * 1280 / i.width)), Image.LANCZOS).save(o, quality=86); new.append(o)
-    J = [(f"{H}/raw/pics/{r['picture']}.png", f"{PD}/{r['picture']}.webp", 1) for r in d['rooms']] + [(f"{H}/raw/play/final/{q['picture']}-{z}.jpg", f"{PD}/at-{q['picture']}-{z}.webp", 0) for q in d['curios'] for z in 'ab']
+    J = [(PIC(f"{H}/raw/pics/{r['picture']}.png"), f"{PD}/{r['picture']}.webp", 1) for r in d['rooms']] + [(f"{H}/raw/play/final/{q['picture']}-{z}.jpg", f"{PD}/at-{q['picture']}-{z}.webp", 0) for q in d['curios'] for z in 'ab']
     with ThreadPoolExecutor(3) as ex: list(ex.map(one, J))
 def section(d, concept, pic, S, cast, demo):
     here = lambda n: ', '.join(q['name'] for q in d['curios'] if n in q['rooms'])

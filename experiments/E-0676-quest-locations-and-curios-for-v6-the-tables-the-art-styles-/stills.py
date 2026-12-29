@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """E-0676: every curio of a final table in one of its rooms, before and after, with three v6 mercs, the front one doing the skill in its own pose.
 stills.py size [curio picture id ..]: Haiku gives each curio's height in mercs (three asks, the middle one) -> final/heights.json. stills.py [picture id ..]: -> raw/play/final/<id>-<a|b>.jpg"""
+from pic import PIC
 import sys, os, re, json, glob
 from PIL import Image, ImageDraw, ImageFilter
 from concurrent.futures import ThreadPoolExecutor
@@ -24,7 +25,7 @@ CAST = {'caves-c1-1': ('Webbed entrance', 'Tailoring', 'southerner-woman--tailor
  'doc-w1': ('Stone dog walk', 'Doctor', 'southerner-woman--doctor-?')}
 CAST = {k: (r, s, sorted(os.path.basename(x)[:-5] for x in glob.glob(FX + f'data/{u}.json'))[0]) for k, (r, s, u) in CAST.items()}
 import first; CAST.update(first.cast(FX))
-cut = lambda id, z: Image.open(f"raw/cuts/{id + z if re.search(r'-c.*-', id) else f'{id}-1{z}'}.png").convert('RGBA')
+cut = lambda id, z: Image.open(PIC(f"raw/cuts/{id + z if re.search(r'-c.*-', id) else f'{id}-1{z}'}.png")).convert('RGBA')
 D = [F.load(f) for f in sorted(glob.glob('final/*.yaml'))]; CUR = {q['picture']: (q, d) for d in D for q in d['curios'] if 'picture' in q}
 def frame(u, p):
     d = json.load(open(FX + f'data/{u}.json')); f = d['frames'][p]; x, y = f['at']; w, h = f['size']; k = CM / d['px_per_cm']
@@ -77,7 +78,7 @@ def groundshadow(o, c, at, g):   # Haiku's ground, and a narrow rim under every 
 def still(id, skill=None, u=None, pals=None, pose=None, out=None):   # skill, merc, the two others, pose and file name: only to show it another way than CAST does
     q, d = CUR[id]; room, s0, u0 = CAST[id]; skill, u = skill or s0, u or u0; r = next(r for r in d['rooms'] if r['name'] == room); assert id[0] == 'q' or room in q['rooms'], (id, room); pose = pose or next(p for s, _, p in q['skills'] if s == skill)
     act = {'Work': 'work-b', 'Work, then all Rest': 'work-b', 'Talk': 'talk', 'Reach': 'talk', 'Reach, then all Rest': 'talk', 'Angry': 'angry', 'Attack': 'attack', 'Walk': 'walk'}[pose]; others = [CAST[k][2] for k in CAST if k[:4] == id[:4] and k != id]; n = list(CAST).index(id); others = others if len(others) > 1 else others + [CAST[k][2] for k in list(CAST)[n - 3:n]]; pals = pals or [others[n % len(others)], others[(n + 5) % len(others)]]
-    bg = sky(W, H).convert('RGBA'); bg.alpha_composite(Image.open(f"raw/pics/{r['picture']}.png").convert('RGBA').resize((W, H), Image.LANCZOS))
+    bg = sky(W, H).convert('RGBA'); bg.alpha_composite(Image.open(PIC(f"raw/pics/{r['picture']}.png")).convert('RGBA').resize((W, H), Image.LANCZOS))
     a, b, left, far, dy = layout(id)
     for z, c in (('a', a), ('b', b)):
         o = bg.copy(); cx = left + a.width / 2; at = (round(max(0, min(W - c.width, cx - c.width / 2))), FL - c.height + 6 + dy); g = None if far else ground(id, z)
