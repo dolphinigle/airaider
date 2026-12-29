@@ -19,6 +19,10 @@ for g in P: V[f'plain-{g}'] = ('Plain', g, P[g][0]+'.', LINES)
 for w in TEX:
     for g in P: V[f'{w}-{g}'] = (w.capitalize(), g, f'{P[g][0]} with {AN(w)} {w} voice.', LINES)
 for w, g in ONE: V[f"{w.replace(', ', '-')}-{g}"] = (w.capitalize(), g, f'{P[g][0]} with {AN(w)} {w} voice.', LINES)
+MORE = {'Textured': '{p} with a textured voice.', 'Resonant': '{p} with a resonant voice.', 'Rich': '{p} with a rich voice.', 'Full-voiced': '{p} with a clear, full-voiced sound.', 'Vocal fry': '{p} with a voice that has a touch of vocal fry at the ends of phrases.',
+ 'Commanding': '{p} with a commanding voice.', 'Hard-hitting': '{p} with a hard-hitting voice.', 'Firm': '{p} with a firm voice.', 'Excitable': '{p} with an excitable voice.', 'Animated': '{p} with an animated voice.', 'Soft-spoken': '{p} with a soft-spoken voice.', 'Intimate': '{p} with an intimate voice.'}  # Google's own keywords
+for w, t in MORE.items():
+    for g in P: V[f"{w.lower().replace(' ', '-')}-{g}"] = (w, g, t.format(p=P[g][0]), LINES)
 for n, g, d, L in CH: V[f"{n.lower().replace(' ', '-')}-{g}"] = (n, g, d, L)
 J = {f'{k}_{i+1}': (k, *x) for k, v in V.items() for i, x in enumerate(v[3])}
 if __name__ == '__main__':
