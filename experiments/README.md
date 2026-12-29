@@ -615,6 +615,6 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0736](E-0736-the-achievement-page-for-v6-the-106-epithets-one-creation-po/) | The Achievement page for v6: the 106 epithets, one creation point each | lab | done | The painted Achievement page is accepted, and the 84 rules v6 changes are approved and stand in docs/design/v6-rules.md | 2026-12-29 |
 | [E-0737](E-0737-the-sprite-pass-every-v6-sprite-sheet-cut-out-measured-and-i/) | "The sprite pass: every v6 sprite sheet cut out, measured and its picture pairs lined up" | lab | running |  | 2026-12-29 |
 | [E-0738](E-0738-the-sprite-question-second-version-left-and-right-waist-hidd/) | "The sprite question, second version: left and right, waist, hidden points, work contact, throw and spell starts, others, eyes" | lab | running |  | 2026-12-29 |
-| [E-0739](E-0739-the-open-rooms-of-the-fort-in-other-seasons/) | The open rooms of the fort in other seasons | lab | running |  | 2026-12-29 |
+| [E-0739](E-0739-the-open-rooms-of-the-fort-in-other-seasons/) | The open rooms of the fort in other seasons | lab | done | yes, 85 pictures of 61 rooms; nothing moves (0 or 1 pixel) when the usual picture is attached and the row names every plant, stored fruit and open water that would stay summer | 2026-12-29 |
 | [E-0740](E-0740-fort-decorations-for-v6-the-art-style-then-one-for-every-goa/) | "Fort decorations for v6: the art style, then one for every goal and achievement" | lab | running |  | 2026-12-29 |
 <!-- index:end -->

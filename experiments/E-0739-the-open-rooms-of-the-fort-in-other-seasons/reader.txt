@@ -1,0 +1,7 @@
+You are a fresh reader of a table before its pictures are drawn. Read rows.txt in this folder (room | season | what is different) and, for each room, raw/say/<room>.txt (what a viewer saw in the usual, summer picture; it can be a little wrong). Read make.py for the words round each row. Change no files, start no other agents.
+
+A row is a painter's instruction: the usual picture is attached and painted again in that season; whatever the row does not name stays as in summer. Winter snow may lie only under the open sky, never on things under a roof, and the middle of the floor stays free for people to stand on.
+
+For every row ask: does the row name everything in the usual picture that would look wrong in that season (flowers, green leaves, ripe fruit and vegetables stored in the open, open water)? Does it name something the viewer did not see, or put it in the wrong place? Would a thing be wrong for the season (a crop, a flower)? Is anything unclear to a painter, or does it contradict itself or make.py? Is a real fault missing for the same reason in several rows?
+
+Answer only with the faults worth mending, one line each: room season | the fault | the mended wording. At most 40 lines, the worst first. No praise. End with one line: how many rows you read.

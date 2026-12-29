@@ -2,10 +2,10 @@
 id: E-0739
 title: The open rooms of the fort in other seasons
 date: 2026-12-29
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Can the accepted open rooms be painted again in other seasons without anything else changing?
-verdict:                  # one line, filled in when done: the answer
+verdict: yes, 85 pictures of 61 rooms; nothing moves (0 or 1 pixel) when the usual picture is attached and the row names every plant, stored fruit and open water that would stay summer
 decisions: [D-1103]       # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -16,23 +16,28 @@ v6-todo B26, D-1103 points 3755, 3756, 3760: rooms open to the sky need a pictur
 
 ## Setup
 
-1. `rows.txt`: room, season, what is different, in plain words from what the accepted picture shows. `python3 make.py` makes the prompts.
-2. `bash draw.sh <room>-<season> ...`: Codex, no money, four at once, 60 to 100 s each. Attached: the usual picture, outdoors still magenta (E-0691 `raw/final`).
-3. `python3 cut.py [ids]`: how far the picture moved, the outdoors cut away (E-0651 `open.py`), pink specks between twigs taken off (spring and winter), and a look over the Plains of that season.
-4. `python3 page.py OUT`, `node look.mjs OUT SHOTS`. Haiku looks.
+1. `python3 describe.py [room ..]`: Haiku lists what grows, what is stored and what lies under the open sky in each usual picture (`raw/say`).
+2. `rows.txt`: room, season, what is different, in plain words, from that list. A fresh reader (`reader.txt`, Opus) reads all rows beside the lists. `python3 make.py` makes the prompts and `table.json` for the art gate.
+3. `bash draw.sh <room>-<season> ...`: Codex, no money, three at once, about 80 s each. Attached: the usual picture, outdoors still magenta (E-0691 `raw/final`).
+4. `bash follow.sh` beside it: cuts each new picture (`cut.py`: how far it moved, the outdoors cut away, a look over the Plains of that season) and has Haiku compare it with the usual one (`check.py`).
+5. `python3 export.py`: into the assets, `v6/fort/rooms/<room>-<season>.webp`, and `seasons` in `rooms.json`. `python3 page.py OUT`, `node look.mjs OUT SHOTS`: the page.
+
+To draw one again: change its row, delete `raw/pics/<id>.png`, then 2 (`make.py`), 3, 4, 5.
 
 ## Result
 
-Pilot: Orchard Farm (tier 2) and Captive Yard 2 in four seasons, Watchtower 3 and Port 2 in winter. Page: https://claude.ai/artifact/Y5MT2Qh72QcqbSZLsvVYJm.
+**All 85 drawn and in the game's files** (the pilot of eight accepted and the rest ordered, point 3767; the designer has not looked at the other 77 yet): 12 rooms in spring, autumn and winter, 49 in winter. Page, every room beside its usual picture: https://claude.ai/artifact/Y5MT2Qh72QcqbSZLsvVYJm.
 
-- **Everything stays in place:** 0 or 1 pixel moved in all eight, at 1774 x 887.
-- **What the row does not name stays summer:** full fruit crates in spring, white flowers in the pots under the snow. Four pictures drawn again with these named. For every row: look for stored fruit, pots and flowers in the usual picture first.
-- **Blossom and twigs leave shaded pink specks** in the small gaps, and loose grey flecks in the sky. `cut.py` has its own cut for spring and winter: the share of magenta in a pixel is how see-through it is, and flecks that hang loose go. Measured after it: no pinkish pixel in the branches, one connected piece. Autumn keeps the usual cut, since the grapes are purple.
+- **Everything stays in place:** 0 or 1 pixel moved in all 85, at 1774 x 887. No picture of the 77 had to be drawn again; four of the pilot were.
+- **What the row does not name stays summer:** full fruit crates in spring, white flowers in the pots under the snow. So a viewer lists plants, stored food and water in the usual picture first, and a fresh reader holds each row against that list. The reader found about 45 rows to mend: flowers in pots, baskets of apples in the snow, tables without snow, snow under a roof.
+- **The cut:** blossom and twigs leave shaded pink specks in the small gaps, so spring and winter have their own (`cut.py`): the share of magenta in a pixel is how see-through it is. That also bleached violet walls, cloth and flowers near an opening (Laundry 2, Pillory Hall 3, Tournament Grounds 4), so what is violet or unchanged in the usual room keeps its colour. `pink.py` counts key colour left at the edges, `violet.py` violet that was lost. Autumn keeps the usual cut.
+- **People painted into a room** (Tournament Grounds 1 and 4, Colosseum 4, Salon 4, Tavern 3) keep their places; outdoors they wear cloaks.
+- **Left as it is:** a few green tufts and two potted seedlings in autumn and winter; pinkish smoke over the kiln of Work Yard 2, as in its usual picture; in the usual (summer) Tournament Grounds 1 the woman with the mug looks 15 to 19 to Haiku, in the winter one in her twenties.
 
 ## Verdict
 
-Waits for the designer's look.
+Yes. The method holds for any room with an opening.
 
 ## Next
 
-On their word: the full table of the 85 pictures (place-art.md, "Seasons"), read and shown, then the other 77.
+Nothing. A new open room: add its rows and follow the steps.
