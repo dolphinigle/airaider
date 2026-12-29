@@ -2,7 +2,7 @@
 
 Every rule in which v6 differs from the v5 prototype, read and approved by the designer (2026-12-29, D-1103 points 3724, 3748). Where another page still says v5's rule, this page wins for v6.
 
-- **What stands here:** how the game works. How a screen looks and what a press does stands with its accepted picture in [concept-art.md](concept-art.md). What is not here works as in v5: the other pages of this folder.
+- **What stands here:** how the game works. How a screen looks and what a press does stands with its accepted picture in [concept-art.md](concept-art.md). What is not here works as in v5. **When two sources disagree** *(Claude’s)*: this page first, then a newer ruling of the designer, then v5’s code as it stood at the end (tag `v5-final`), then the other pages of this folder, some of which are older than the code.
 - **Reading a line:** the rule in bold; then what belongs to it; what v5 does today; the points of D-1103 (a bare number) or the notes of [future-todo.md](../future-todo.md) (FT) it comes from. The designer's own words are there.
 - **What is still to build:** [v6-todo.md](../v6-todo.md), part C. **No number here is balanced for v6 yet** (its row C25).
 - **A new rule from the designer is written in here,** in its group, in the same commit as its point.
@@ -90,8 +90,8 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **A relic can help a building only if that building has toggles, and not the Exercise Yard.** *v5: Any of 42 buildings.* (2562, 2564)
 - **Damage, HP, Morale and Thrifty are as likely on a relic as its other strong effects.** *v5: They are rarer.* (2561)
 - **Every relic is written beforehand, never by the AI. A rerolled relic turns into a different thing.** *v5: The AI writes them.* (2595)
-- **At most five unopened recruits, captives or relics are opened at once.** *v5: Ten.* (2356)
-- **A won treasure chest waits until the player opens it, one at a time. That needs the Warehouse.** *v5: Opens at once.* (2356, 2366, 2381)
+- **At most five unopened recruits, captives, relics or treasure chests are opened at once.** *v5: Ten.* (2356, 2956)
+- **A won treasure chest waits in Fortune until the player opens it, alone or with others.** *v5: Opens at once.* (2356, 2956) Open: whether that still needs the Warehouse (2381).
 - **“Forget a skill” works only on somebody with three skills or more.** *v5: On anybody.* (3262)
 
 ## Starting a new game
@@ -117,7 +117,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 ## Words, numbers and settings
 
 - **Most screens show rounded numbers: 9.2 bread reads 9. The details show the exact number, for example when wood is pressed. The game still counts in tenths.** An amount above zero that would round to 0 reads “<1”, so it doesn’t look like nothing. *v5: Decimals everywhere.* (3744)
-- **Inside, every number is stored times 10 or times 100, so the game only ever adds and multiplies whole numbers.** *v5: Decimals.* (1112, 3744)
+- **Inside, every number is stored times 10 or times 100, so the game only ever adds and multiplies whole numbers.** Shares and rates are stored finer *(Claude’s, [v6-build.md](v6-build.md) section 3)*. *v5: Decimals.* (1112, 3744)
 - **A lootbox is called a treasure chest. Manpower keeps its name.** (FT-081, 3745)
 - **Fan words such as “bara” or “tsundere” get ordinary names on the screen only. What we send to the AI can still use them.** *v5: Done for personalities and bodies.* (1108, 3745)
 - **Buildings use the new names, one for each tier.** *v5: Old names.* (2431)

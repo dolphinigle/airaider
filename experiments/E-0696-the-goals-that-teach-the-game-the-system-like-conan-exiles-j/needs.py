@@ -10,11 +10,13 @@ def before(i,seen): # every path that must be done first
     return seen
 built=lambda s:[n for n in sorted(NAMES,key=len,reverse=True) if re.match('Build the '+n+r'\b',s)][:1]
 bad=0
+FIRST={'Warehouse':'Relic Room','Contracts Office':'Map Room'} # a building that waits for another one (point 2798)
 for i,p in P.items():
     have=set(START)
     for j in before(i,set()): have|={b for s,_ in P[j][5] for b in built(s)}
     for s,_ in p[5]:
         b=built(s); have|=set(b); t=s
+        if b and FIRST.get(b[0],b[0]) not in have: bad+=1; print('WAITS FOR ANOTHER:',p[1],'|',s,'|',FIRST[b[0]])
         for n in sorted(NAMES,key=len,reverse=True):
             if n in t:
                 t=t.replace(n,'')

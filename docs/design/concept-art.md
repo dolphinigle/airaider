@@ -773,7 +773,7 @@ Accepted (point 3494; E-0722). The front is a painting (`screens/paper-5-special
 
 Accepted (point 3540; E-0726). The cellar under the fort where the company's papers are stored; no windows (point 3512).
 
-- **One year on one screen:** twelve slots, a week each, three rows of four; the year on top with an arrow to each side. A press on a paper opens that week's paper as it was.
+- **One year on one screen:** sixteen slots, a week each, four rows of four, a season to a row (the picture still shows the twelve weeks of v5’s year); the year on top with an arrow to each side. A press on a paper opens that week's paper as it was.
 - **It opens when the first year is over** (pt 3713), from the menu at the left of the fort.
 - **Week 1 is a paper too** (point 3512): the special edition that came out that week, about the year before, with its READ MORE.
 - **The Year in Review at the left** opens the end of year report, the year's own page. It hangs there only once the year is over (point 3523).

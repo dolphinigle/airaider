@@ -31,6 +31,10 @@ Read: grand-plan.md, v6-todo.md, v6-rules.md, D-1230, D-1232, D-1268, the Final 
 
 Weak spot: apart from Steam's pages these are makers' opinions, not measurements.
 
+**Round 2 (point 3842):** the designer found six stages and twelve jobs inefficient, reminded that v5 exists and that its problem was lag, and dropped the slice; the AI is in on release day. The page became three tabs: the order (seven steps), how it is built, open questions. The first round is `page-round1.html`. The implementor's document: [v6-build.md](../../docs/design/v6-build.md).
+
+**The holes (an Opus reader over all rules, screens and v5's code; the main ones checked by hand):** 17 found. Six put right at once (which source wins, whole numbers against rates, the longer year in three texts, the Relic Room before the Warehouse in the goals, chests opening together, decorations give no bonus); "Lucky Boot" (a Mythic prize from a skill check, which v5's cap of 40% of the reward may rule out: let a Mythic find ignore the cap) and removing a foundation that others stand on (only when nothing depends on it) are the builder's, noted in v6-build.md; eleven questions wait for the designer on the third tab.
+
 ## Verdict
 
 Open until the designer has read the page.

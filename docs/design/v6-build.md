@@ -70,7 +70,7 @@ The rules that keep it whole:
 
 - **One system owns each part of the state** (section 8). The others read it, and ask its owner to change it.
 - **Things point at each other by id,** never by name or by place in a list.
-- **Whole numbers only.** Every number is kept times 10 or times 100 (v6-rules). No decimals in the simulation, so every computer gets the same result.
+- **Whole numbers only.** What the player has or sees is kept times 100. Rates and shares (goods that go bad at 0.575% a week, Morale by the Prestige held) are kept as hundred-thousandths. A sum multiplies first, divides once at the end, and always rounds the same way (half away from zero), in one helper. No decimals in the simulation, so every computer gets the same result. Against v5, which counts in decimals, a difference of the last place is allowed.
 - **Our own dice.** Every purpose has its own row of dice, made from the game's seed, the purpose and the subject. More dice in one system never change another's. Never .NET's `Random`.
 - **Always in the order of the ids.** Never go through a hash table: its order can differ from one start of the game to the next.
 - **Lists end.** Relations are kept only where there is one; old weeks keep only what a rule or a page still reads. A size limit for the save of the full fort is part of its test.
@@ -101,7 +101,7 @@ apply(state, command)         a refusal with its reason, or the new state and wh
 - **One file for each kind, in `content/`, each with a form it is checked against.** Today the tables lie in many places and forms (v5's data, the experiments, the assets repo, design pages). A script brings each over once; from then on the file in `content/` is the truth.
 - **The check runs before every build:** each reference exists, each picture and sound is there, each event can happen, no text is missing. It names the file and the line.
 - **The first scenario is loaded like any later one:** the base, then its changes. Difficulty is a small change on top.
-- **One language for every bonus:** who gives it, whom it touches, which number, plus or times how much, how long. Traits, relics, events, toggles, decorations and factions all speak it, and the "why" list on the screen is made from it.
+- **One language for every bonus:** who gives it, whom it touches, which number, plus or times how much, how long. Traits, relics, events, toggles and factions all speak it, and the "why" list on the screen is made from it.
 - **Balance:** the paper (`tools/balance`) stays the only place where numbers are made. It writes `content/balance.json`; nobody edits that by hand. v5's numbers stand until the balance pass (v6-todo C25), once every rule is in.
 - **Texts:** every word the player reads has a key in a text table, with room for numbers and plurals, never glued together from pieces. No text in pictures. One made-up long language shows every text that doesn't fit.
 
@@ -128,7 +128,34 @@ As written: [particles.md](particles.md) section 7 (one player for all effects),
 
 ## 8. The systems
 
-*Comes with the list of holes, which is being read together now.*
+Each owns its part of the state, its tables, its commands, its views and its tests. The pages are in this folder; v5's folders in `v5/src/engine/`.
+
+| System | Pages | In v5 | Step |
+|---|---|---|---|
+| Week, calendar, End Week | loop, base | `week`, `calendar.ts` | 2 |
+| Buildings, tiles, goods, needs, Morale and Terror | base, goods, place-rooms | `base`, `stock.ts` | 2 |
+| Quests: board, squad, chance, the walk, checks | quests, places | `quest` | 3 |
+| Fights | combat, enemy-types, damage-types, particles | `fight` | 3 |
+| Loot, Fortune, items | loot, currency | `loot`, `inventory`, `roster/tickets.ts` | 3, 4 |
+| Units: mercs and thralls, one kind | mercs, archetypes, backgrounds, body-types | `roster`, `names` | 2, 4 |
+| Captives | captives | `roster/captives.ts`, `contracts/broker.ts` | 4 |
+| Lessons | training | `base/training.ts` | 4 |
+| Relics | relics | `roster/relics.ts` | 4 |
+| Relations | none for v6: v5's code | `relations`, `chronicle` | 4 |
+| Epithets, achievements | epithets | `names/epithets.ts` | 4 |
+| Prestige, the ten own bonuses, the Journal | prestige | `base/ladder.ts`, `base/tree.ts` | 5 |
+| Contracts, Market | requests, base | `contracts`, `base/stall.ts` | 5 |
+| Factions, world map | world-map | `factions`, `world` | 5 |
+| Events, raids, newspaper | events | `events`, `week/notes.ts` | 5 |
+| New company, difficulty, goals | new-company, goals | `difficulty.ts` | 6 |
+| Decorations | decorations | none | 7 |
+| AI requests, credit, drawing | ai-credit, live-pictures, prompts, preload | `text/ai.ts`, `v5/src/ai` | beside |
+
+**Small gaps, settled for the builder** (*Claude's*):
+
+- An empty foundation or dug room can be removed only when nothing above it or beyond it depends on it.
+- The epithet "Lucky Boot" needs a Mythic prize from a skill check. v5 caps such a prize at 40% of the quest's reward; a Mythic find ignores the cap.
+- The questions that wait for the designer: the third tab of https://claude.ai/artifact/KhmRM6VULTD9xCxFKe4P1n (E-0750).
 
 ## 9. Saves and versions
 
@@ -151,7 +178,7 @@ As written: [particles.md](particles.md) section 7 (one player for all effects),
 
 | Check | What it proves | When |
 |---|---|---|
-| **Rules** | each rule of v6-rules.md and the design pages, by its line | every change |
+| **Rules** | each rule of v6-rules.md, by its line; what stands in two places follows the order written at its top | every change |
 | **Against v5** | where a rule has not changed: the same numbers in give the same numbers out. v5 writes the lists once, v6's tests read them | every change to a rule |
 | **Same game, same result** | a recorded game gives the same result in the picture game, the text game and after saving and loading | every change |
 | **The full fort** | no limit of section 1 is broken | every change |
