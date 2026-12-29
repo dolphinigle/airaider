@@ -12,7 +12,7 @@ def text():
 def plate():
     """the drawn plate only where something was taken out; every other pixel is the accepted screen's"""
     a=Image.open(RAW+'/in/quest-screen.png').convert('RGB'); b=Image.open(RAW+'/pics/quest-plate2.png').convert('RGB'); m=Image.new('L',a.size,0); d=ImageDraw.Draw(m)
-    for q in ((420,-20,1165,64),(-20,-20,185,170),(630,130,1300,370),(845,325,1330,831),(1290,86,1700,831)): d.rectangle(q,fill=255)
+    for q in ((420,-20,1165,64),(-20,-20,185,170),(630,130,1300,370),(845,325,1330,831),(1290,86,1700,831),(1296,74,1346,95)): d.rectangle(q,fill=255)
     m=m.filter(ImageFilter.GaussianBlur(3)); Image.composite(b,a,m).save(OUT+'/quest-plate.webp',quality=92)
 def text(k):
     r=next(x for x in map(json.loads,open(glob.glob(ME+'/../E-0683-*/quest-texts.jsonl')[0])) if x['id']==PLACE); return min(r[k],key=len).replace(' / ','<br>')   # the accepted texts of this place
@@ -30,13 +30,13 @@ def atlas(i,D):
 def files(): return ['quest-plate.webp']+[f'banner-{k}.webp' for k in NAMES]
 def sheets(): D=json.load(open(RAW+'/sprites/frames.json')); return [f'sp-{i}.webp' for k in NAMES for i in ids(k) if i in D]
 def html(F,mark,typ):
-    plate(); D=json.load(open(RAW+'/sprites/frames.json')); A={}
+    plate(); D=json.load(open(RAW+'/sprites/frames.json')); A={}; AL=json.load(open(RAW+'/sprites/align.json'))   # align.py: work B laid on work A
     for k,name,bg,ink in F:
         im=Image.open(f'{RAW}/pics/banner-{k}.png'); im.thumbnail((9999,820)); im.save(f'{OUT}/banner-{k}.webp',quality=90); E=[]
         for i,n in zip(ids(k),NAMES[k].split()):
-            if i not in D: continue
+            if i not in D or i not in os.environ.get('ONLY',i).split(): continue
             B,w,h=atlas(i,D); t=sorted(D[i][p][1] for p in('talk','work-a','walk-a'))[1]; big=typ(i).lower(); tall=(500 if '-man' in i else 474)*(1.05 if k in('tribes','throne','horde') and '-man' in i else 1)
-            E.append(dict(i=i,n=n,t=typ(i),z=round(tall/t,4),w=w,h=h,b=B))
+            E.append(dict(al=AL[i][:4],i=i,n=n,t=typ(i),z=round(min(tall/t,max(tall/t*.88,508/max(D[i]['work-a'][1],D[i]['work-b'][1]*AL[i][0]))),4),w=w,h=h,b=B))
         A[k]=dict(name=name,c=bg,t=ink,text=text(k),mark=mark(k),ban=f'banner-{k}.webp',e=E)
     return f'''<header><h1>Faction envoys</h1><div class="sw" id="quest" role="group" aria-label="Faction"></div><div class="sw" id="pick" role="group" aria-label="Which envoy"></div></header>
 <div class="wrap"><div class="stage"><img class="pl" src="quest-plate.webp" alt="The squad in the snow at the start of a quest"><div class="ti">{TITLE}<small>{SUB}</small></div><div class="env now"><i style="left:84.4%;width:6cqw"></i><img class="ban" alt=""><div class="shd"><img alt=""></div><i style="left:55%;width:20cqw"></i><div class="spr"><div class="ka"></div><div class="kb"></div></div><div class="bub"><b></b><p></p></div></div></div></div>
@@ -54,7 +54,7 @@ JS='''{const $=(q,r=document)=>r.querySelector(q),st=$('.stage'),cq=v=>(v/SW*100
 const crop=(e,p,z,u)=>{const [x,y,w,h]=e.b[p];return `background-image:url(sp-${e.i}.webp);width:${u(w*z)};height:${u(h*z)};background-size:${u(e.w*z)} ${u(e.h*z)};background-position:-${u(x*z)} -${u(y*z)};`};
 const btn=(box,L,on,go)=>{box.innerHTML='';L.forEach((t,i)=>{const b=document.createElement('button');b.textContent=t;b.setAttribute('aria-pressed',i==on);b.onclick=()=>go(i);box.append(b)})};
 const scene=()=>{const a=ENV[f],e=a.e[m];for(const r of [st,$('header')]){r.style.setProperty('--c',a.c);r.style.setProperty('--t',a.t)}
-$('.ban').src=a.ban;$('.shd img').src=a.mark;$('.shd img').alt=a.name;['work-a','work-b'].forEach((p,i)=>{const [,,w,h,o]=e.b[p],z=e.z;$(i?'.kb':'.ka').style.cssText=crop(e,p,z,cq)+`left:${cq(SX-o*z)};top:${cq(SG-h*z)};transform-origin:${(o/w*100).toFixed(1)}% 100%`});
+$('.ban').src=a.ban;$('.shd img').src=a.mark;$('.shd img').alt=a.name;['work-a','work-b'].forEach((p,i)=>{const [,,w,h]=e.b[p],[k,fa,fb,dy]=e.al,z=e.z*(i?k:1),o=i?fb/k:fa,d=i?dy*e.z:0;$(i?'.kb':'.ka').style.cssText=crop(e,p,z,cq)+`left:${cq(SX-o*z)};top:${cq(SG-h*z+d)};transform-origin:${(o/w*100).toFixed(1)}% 100%`});
 $('.bub b').textContent='Envoy '+e.n;$('.bub p').innerHTML=a.text;const v=$('.env');v.classList.remove('now');void v.offsetWidth;v.classList.add('now');n=0;btn($('#pick'),a.e.map(x=>x.t),m,i=>{m=i;scene()})};
 const all=()=>{const a=ENV[f];btn($('#quest'),K.map(k=>ENV[k].name),K.indexOf(f),i=>{f=K[i];m=0;all()});$('#sheets').innerHTML=a.e.map(e=>`<div class="set"><h3>${a.name}: ${e.t}</h3><div class="fr">`+ORD.map(([p,t])=>`<figure class="${p.startsWith('work')?'job':''}"><div role="img" aria-label="${t}" style="${crop(e,p,.62,v=>v.toFixed(1)+'px')}"></div><figcaption>${t}</figcaption></figure>`).join('')+'</div></div>').join('');scene()};all();
 setInterval(()=>{n=(n+1)%6;$('.spr').classList.toggle('two',n>=2&&n<5)},620);const s=$('.wrap');s.scrollLeft=s.scrollWidth*.45}'''
