@@ -345,7 +345,7 @@ The quest's watched screen with its interface, for v6, accepted as the final con
 | `screens/midquest-14-blood-moon.jpg` | A quest under a condition: Blood Moon (pt 3403): notes below. |
 | `screens/midquest-15-dread-fog.jpg` | The same: Dread Fog (pt 3403): notes below. |
 
-**To add in v6: a "skip battle" button that skips only the battle being watched; the quest plays on** (pt 3507, FT-169; not in the pictures yet).
+**To add in v6: a "Skip battle" button that skips only the battle being watched; the quest plays on. "Skip quest" goes to its end; both exist** (pts 3507, 3740, FT-169; not in the pictures yet).
 
 **The quest moments (8 to 11), notes for the v6 implementor** (accepted, pt 3045; E-0699; the choices are *Claude's*). The screen, its places and its sizes are pictures 1 and 2's; only what is named here changes.
 
@@ -592,7 +592,7 @@ Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7)
 - **The shelf** holds one family at a time, the building meant to be built first at the left (pt 2795); no hint lines.
 - **A warning when nobody can work in it** (pt 2963, FT-148): before a building with a Job is built and nobody in the company may take that Job, the game says so and names the missing skill; not drawn.
 - **A room is moved** by pressing it, then a green one; the drape falls over both (pt 2828).
-- **Demolishing is rare** (pts 2721, 2855; FT-139): a building pressed, or an empty place, has a small demolish button beside the question at the top right, asked once more in red. A building leaves its empty foundation; that can go when nothing stands on it. *The Gate and the last Dormitory stay (Claude's).* No animation is needed; one is welcome in v6, without concept art. The painting does not show the button.
+- **Demolishing is rare: only a Dormitory or a Prison, from the second one on, and nothing comes back** (pts 2721, 3737; FT-139). Such a building pressed, or an empty place, has a small demolish button beside the question at the top right, asked once more in red. A building leaves its empty foundation; that can go when nothing stands on it. No animation is needed; one is welcome in v6, without concept art. The painting does not show the button.
 - **Decorate hides the people only**; each room wears its building's icon at its top left, no name (pt 2794).
 - **The chest holds many** (pt 2833; v5 has 48, there can be far more): two rows of 17 a page, an arrow for the next, tabs by kind (*the kinds are Claude's*: `DK` in `game.js`). A kind with fewer than ten shows them large with their names. The picked one's name stands at the panel's right end.
 - **Rings of light on the walkways show the free places**, only while a decoration is in hand. Press one that stands to pick it up again. The painting shows the bust already on its place, in a bright glow: in the game the picked piece is named at the panel's right end, and the rings are calmer.
@@ -1310,7 +1310,7 @@ Accepted as working screens (D-1103 point 2403): open [the page](https://claude.
 - **Left:** the Prestige held and the week's change, which buildings earn it and how much, how much is in use and by which buildings, how much is free (pt 2391).
 - **Right:** one row a tier, scrolled up and down as in v5 (pts 2391, 2393): its painting, its name and level, its steps with their prizes on small loot cards. It opens at the tier held; future prizes are all seen; past tiers come with "Earlier", a pill leads back.
 - **The painting is the player's own fort** as it stood when the tier was reached, a picture the game takes at that moment (pt 2394); a click opens it large with its week. **A tier not reached is fully draped** (`pieces/cloth.webp` over `pieces/frame.webp`; pt 2393).
-- **"AI paint"** on an opened painting is still to be built (pt 3713): FT-120, a romantic oil (pt 2403); "Screenshot" brings the game's picture back.
+- **"AI paint"** on an opened painting comes after Early Access (pts 3713, 3742): FT-120, a romantic oil (pt 2403); "Screenshot" brings the game's picture back.
 
 **A small step:** a small popup over the screen the player is on, its prize on a loot card, manpower as a number that goes up (pts 2391, 2393). **It is a printed sheet, one for each of the twenty Prestige tiers (pts 2507, 2509, 2550):** `prestige/papers/NN-NAME.webp` (2048 square, ready to use; the plain middle two thirds hold the facts), poor grey twigs for Unknown to gold phoenixes for Legendary. Code: E-0669 `mock/play/step.html` (`#1` to `#20`, `#all`). Tiers past 20 have no paper yet.
 

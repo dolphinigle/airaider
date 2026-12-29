@@ -467,6 +467,8 @@ The designer, verbatim: "btw add todo for enemy types: there should be a "suprem
 
 **Status:** for the real game, not designed · **Reported:** 2026-11-28 (D-1103 point 650)
 
+**Changed (point 3744): no "times 10" on the screen.** Numbers are rounded there and exact in the details; only the storage is whole, times 10 or 100.
+
 The designer, verbatim: "pls add todo for final game to "integerize" most things like xp, goods maount, etc. probably just multiply by 10/100 etc". So the real game shows whole numbers wherever it can: XP, goods amounts, WP and the like are scaled (by 10 or 100, whatever makes the common values whole) so the player rarely reads a decimal. Gold, Morale and Prestige already show WP x 10 (R13); this extends the idea to the rest.
 
 ## FT-053 — Design character names
@@ -667,6 +669,8 @@ The designer, verbatim: "add a todo for v5 where you need to playtest the quest 
 
 **Status:** (1) v5, to do; (2) final version (v6, the real game) · **Reported:** 2026-12-06 (D-1103 point 1091)
 
+**Changed (point 3744), for (2):** 9.2 bread reads 9, and 9.2 in its popup; no scaling on the screen. (2b) stands.
+
 The designer, verbatim: "the goods screen on the left is way too crowded i think. (1) remove the names, just icons should do (2) in full game, i think we want to get rid of partials (eg. 9.2) and just multiply them into integers and round things."
 
 - **(1) Icons only (built, D-1103 point 1105, grouped by the producing building):** the left goods panel (shell.tsx, redone in point 1076) drops each good's name and shows its icon, the stock and the ⛔/⚠ marks (point 1066); the name moves to the icon's hover and click, and the text UI keeps its names (text-UI parity). Check every good has an icon that reads apart from its neighbours at the panel's size (Haiku on 1:1 crops) before the names go.
@@ -696,6 +700,8 @@ No text inside images (D-1103 point 2804; ui-language.md principle 15).
 ## FT-079 — Plain names for the geeky words (Steam players)
 
 **Status:** final version (v6, the real game) · **Reported:** 2026-12-06 (D-1103 point 1108)
+
+**On the screen only (point 3745):** what goes to the AI can still use the fan words.
 
 **Done in v5 for the archetypes and body types (D-1103 point 1142):** `ARCHETYPE_SHOWN` and `BODY_SHOWN`, display only. Left: any other fandom word a player reads (check the art table's style and look words).
 
@@ -835,13 +841,13 @@ Today a relic has one of 34 subtypes under its six Types (`RELIC_SUBTYPES`, data
 
 ## FT-094 — v6: rename "manpower" to "command limit"
 
-**Status:** open · **Reported:** 2026-12-10
+**Status:** turned down (2026-12-29, point 3745: "manpower i think is fine") · **Reported:** 2026-12-10
 
 The designer, verbatim: "add small todo for v6 to rename manpower to command limit". The player-facing name of the company's size limit (the Prestige ladder's +1 manpower, the Dormitory rooms, the roster's cap) becomes "command limit" in v6; v5 keeps "manpower".
 
 ## FT-095 — v6: players can share the unit art they generate with other players
 
-**Status:** open (v6, the AI server's job, FT-064) · **Reported:** 2026-12-10
+**Status:** after Early Access (point 3742; the AI server's job, FT-064) · **Reported:** 2026-12-10
 
 The designer, verbatim: "for v6, add a todo: ability for users to allow images they generated to be used by other players -- this is the ai server's job. specifically, requests made by user carrying a certain flag that asks to draw both pose and splash arts can be flagged so it allows the art to be used by other players too."
 
@@ -1015,7 +1021,7 @@ The designer (2026-12-25), verbatim: "small cards looks best for quest board, an
 
 ## FT-120 — v6: the AI paints your fort for a Prestige tier
 
-**Status:** open, v6 · **Reported:** 2026-12-25 (D-1103 point 2394)
+**Status:** after Early Access (point 3742) · **Reported:** 2026-12-25 (D-1103 point 2394)
 
 The designer (D-1103 point 2394, 2026-12-25): "add a v6 todo: there is an option to "ai paint" it, so have the AI paint your fort instead" / "(given your fort layout, give it creative freedom)".
 
@@ -1090,6 +1096,8 @@ The designer (2026-12-25), on whether every level-up should have its own picture
 ## FT-130 — v6: undo a purchase that costs Prestige
 
 **Status:** open, v6 · **Reported:** 2026-12-25 (D-1103 point 2533)
+
+**Changed (point 3738): only toggles can be undone.** Everything else bought with Prestige stays; what is said below about Prestige, gold and goods holds for toggles.
 
 The designer (2026-12-25), verbatim: "v6 needs to add the ability to undo a purchase that costs prestige, except tier increases or goods unlock. for example, they can undo the toggles they bought, rendering them unusable. just add notes".
 
@@ -1184,6 +1192,8 @@ The designer: "after we finalize the top bar and embassy concept arts, we should
 
 **Status:** v6 (the real game) · **Reported:** 2026-12-26 (D-1103 point 2721)
 
+**Changed (point 3737): of the buildings only a Dormitory or a Prison, from the second one on; nothing comes back.** Empty foundations and dug rooms as below.
+
 The designer, verbatim: "add note for v6: allow demolishing foundation as long as its empty. same for mines".
 
 - An empty **foundation** (above ground) can be taken down, and an empty **dug room** (below ground) filled in. Since point 2855 a **building** can be demolished too ("btw you can also demolish foundaint/buildings … its a RARE case."): it leaves its empty foundation. Shown in the Build layer's mock (E-0685): a small button beside "Where does it go?", asked twice. An animation is optional, the implementor's choice, and needs no concept art (for example the drape and the squash of the other animations, with dust).
@@ -1219,6 +1229,8 @@ The designer, on the middle of the building tree: "just put our FLAG there or so
 ## FT-144 — v6: buildings can have decoration slots too
 
 **Status:** a note for when v6's buildings are made · **Reported:** 2026-12-26
+
+**Settled (point 3736): for looks only.**
 
 The designer, verbatim: "btw add note for building later when we do the buildings: building can have decoration slots too." **One slot a room, the same system as the job slots** (D-1103 point 2894; tried in E-0691 round 2). What goes in it (*Claude's reading:* the pieces of the Decorate chest) and whether it does anything is not said yet: ask then. Near it: the trophies from achievements (FT-062) and the hold's decoration layer (D-1195), both cosmetic.
 

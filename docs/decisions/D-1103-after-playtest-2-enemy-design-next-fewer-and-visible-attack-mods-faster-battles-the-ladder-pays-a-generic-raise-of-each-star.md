@@ -7438,8 +7438,32 @@ Next: the remaining concept art (concept-art.md section 7).
 
 3731. **Epithets are checked only when the week ends** (2026-12-29, the designer; E-0736). Verbatim: "btw plsa dd rule that epithets should all be checked at the 'end of week' screen only, for efficiency." *Claude's reading:* one check a week for everybody, when End Week is pressed, its results ready for the screen after it; never during the week, a quest or a change of relic. What happens only for a moment (a check passed at 1%, a boss beaten with 1 HP left) leaves a mark when it happens, and the check reads the marks. What a person has or is (a relic, a skill's level) counts as it stands at that moment. The achievement counts from then too.
 
-3735. **The sprite pass runs on everyone** (2026-12-29, the designer, asked whether to start with a trial of 20: "do all"). E-0737: cut out, height, effect points, and the pairs lined up so nobody jumps (FT-171), 6,212 mercs and thralls, then 4,608 enemies. The nine men's splashes stay with the other session.
-
 3732. **The adverts' style and font are accepted; a small news item is a whole scene that fills its frame, as the accepted "Bridge Toll Up Again"** (2026-12-29, the designer; E-0735, on the three samples of point 3727). Verbatim: "small news still look differnet thatn the aerlier one style? small nes is uslaly the full screen thing yea not just image at center?" / "pls check how that intiial adversts were done" / "the ads is good".
 
 3734. **Accepted: the 21 adverts and 9 small news of the newspaper, with their lines and their font** (2026-12-29, the designer; E-0735, on point 3732). Verbatim: "yes they match now, very good.  save and record." In the assets repo `v6/newspaper/`; how the game shows them: [woodcuts.md](../design/woodcuts.md) section 4.
+
+3735. **The sprite pass runs on everyone** (2026-12-29, the designer, asked whether to start with a trial of 20: "do all"). E-0737: cut out, height, effect points, and the pairs lined up so nobody jumps (FT-171), 6,212 mercs and thralls, then 4,608 enemies. The nine men's splashes stay with the other session.
+
+3736. **A decoration inside a building is for looks only; the Farm rests all winter, as now** (2026-12-29, the designer; E-0736). Verbatim: "decoration is looks only. (2) yes farm rule doesnt change." So no food for all 4 winter weeks.
+
+3737. **Only a Dormitory or a Prison can be demolished, and only the second one on; nothing comes back** (2026-12-29, the designer; E-0736); changes point 2855. Verbatim: "building if demolished does not refund since only dorm and jail (and only 2nd copy+) can be demolished, its just to prevent softlock". *Claude's reading:* point 2721 stands, an empty foundation or dug room can still be removed, also for nothing.
+
+3738. **Only toggles bought with Prestige can be undone** (2026-12-29, the designer; E-0736); changes point 2533. Verbatim: "this is wrong, should be the other way around. "some bought with prestige can be undone, specifically Toggles". i think only toggles now?" *Claude's reading:* the rest of point 2533 holds for toggles (the Prestige comes back, gold and goods don't, buying again is free); tiers, goods, battle item supplies and gold levels stay for good, though they hold Prestige too.
+
+3739. **How common each sexual orientation is: broad choices, no percentages** (2026-12-29, the designer; E-0736), on point 436. Verbatim: "make this user friendly, i.e., instead of asking user to type the % just give broad choices. like Default, more, lots, etc." *Claude's:* None, Fewer, Default, More, Lots, for each.
+
+3740. **The success chance before a quest is cheap to work out; "Skip battle" and "Skip quest" both exist** (2026-12-29, the designer; E-0736), on points 3125 and 3507. Verbatim: "success chance shown before quest should be done efficiently or the computation should be done efficiently, no lag is a mjor v6 principle. have both skip battle and skip quest."
+
+3741. **299 points at most for making your own character is good** (2026-12-29, the designer; E-0736). Verbatim: "299 at most is good."
+
+3742. **After Early Access: players sharing the pictures they had made, and the AI painting the fort** (2026-12-29, the designer; E-0736). Verbatim: ""a player can let others use the pictures they had made" this is a future work AFTER early access. same with AI paint fort."
+
+3743. **The AI draws nothing explicit; sexy, hot and suggestive are fine, and OpenAI's filter is trusted for it** (2026-12-29, the designer; E-0736), as in points 1332 and 1346. Verbatim: "the ai never draws anything explicit: sexy, hot, or suggestive is fine though, but ultimately we rely on openai gpt and that has filters so we just trust its fitler."
+
+3744. **No "everything times 10" on the screen: numbers are rounded there, exact in the details, and whole inside** (2026-12-29, the designer; E-0736); changes points 650 and 1091. Verbatim: ""everything is times 10": this is reverted. instead, most UI should just round it. in the backend, we still do the ".1" computations. in the backend, it is actually stored as times 10 or times 100 so we only do integer arithmetic. in the frontend its rounded on most places, except the details place (eg the click woods and see woods detail)." So 9.2 bread reads 9, and 9.2 in its popup. Point 1112 (stored whole) stands. *Claude's:* what is above zero but would round to 0 reads "<1".
+
+3745. **Manpower keeps its name; fan words get ordinary names on the screen only** (2026-12-29, the designer; E-0736); takes back FT-094. Verbatim: "manpower i think is fine, remove that manpower -> command limit thing. fan words getting ordinary name is ONLY for interafce btw, when doing ai we can still use it."
+
+3746. **What the AI makes in the game follows the rules by which we make the same thing** (2026-12-29, the designer; E-0736). Verbatim: "add a new ruling: when designing AI generated stuffs, do check how we do it and mimic the rules/etc as close as possible. for exmaple when designing ai for making poses, check how we do poses and make it as close as possible."
+
+3747. **A dedicated Goods page is missing and gets concept art after the rules** (2026-12-29, the designer; E-0736). Verbatim: "also we are missing a dedicated GOODS page, need to conceptualize after this." What exists: the goods bar on the fort, the full goods list that opens from it (point 2504) and a good's popup (point 3663). v6-todo A8.
