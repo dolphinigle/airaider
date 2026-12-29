@@ -45,6 +45,8 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **When a good runs short, building toggles take it before people’s needs.** Food is no exception, and recipes don’t change: buildings work one after another, as now. *v5: Already so.* (2866)
 - **Buildings have six tiers. What tiers 5 and 6 do is designed later.** *v5: Four.* (2303, 981)
 - **Every room has one slot for a decoration. It is only for looks. Every completed goal and achievement gives one decoration.** *v5: Decorations stand on the walkways and come from Prestige prizes.* (2894, 3736, 3769, 3770)
+- **Every wall between two rooms has a decoration slot too. The decoration stands right in front of the wall and people walk in front of it. The wall behind it turns into the tier’s plain wall.** *v5: No.* (3785)
+- **Some decorations have unlimited copies.** *v5: No.* (3785)
 - **The first Fortune ticket or treasure chest opens the Fortune menu.** (3717)
 - **An unopened recruit, captive or relic says where it comes from.** *v5: Only on the shelf.* (2685)
 
