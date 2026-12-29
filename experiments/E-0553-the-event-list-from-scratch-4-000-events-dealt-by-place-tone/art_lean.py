@@ -7,7 +7,7 @@ import collections, json, os, random, re, sys, time
 from llm import ask, lines
 import art_table as T
 AP = T.AP; load = T.load; D = T.T
-TONES = {'slice': 'Everyday people in an everyday moment.', 'middle': 'Attractive people in an ordinary moment, in clothes that flatter them.', 'hot': 'Very attractive people, sexy and showing skin, still safe for work.'}
+TONES = {'slice': 'Everyday people in an everyday moment.', 'middle': 'Attractive people in an ordinary moment, in clothes that flatter them.', 'hot': 'Very attractive people, sexy and showing skin, still safe for work.', 'heartwarming': 'Appealing people who are close to each other or good to each other. Looking at them warms the heart: it shows in their faces, in how near they are and how they turn to each other, and in soft, warm light.'}
 PEOPLE = ' Everyone is drawn as appealingly as the heroes of a popular fantasy gacha game, dressed for who they are, the work and the weather, and every face shows what that person feels right now.{others} Draw only adults between twenty and sixty years old, in the background too, with grown-up faces and full adult height and build.'
 ANIMAL = {'wolfkin': 'wolf', 'catfolk': 'cat', 'dragonkin': 'dragon'}
 def animal(x, kind): return ANIMAL[x] if x != 'wolfkin' or not kind or re.search('wol(f|ves)\\b', kind.lower()) else next((a for a in ('fox', 'jackal') if a in kind.lower()), 'dog')  # the wolfkin men are also dogs and foxes (point 2090)
@@ -60,7 +60,7 @@ You see the whole table at once. Vary the pictures across it: the places, the pe
   - "a crowd": the moment itself is one: a feast, a fair, a market day, a match, a battle, a show, the whole company together.
   We are a mercenary company of many people: when a story is about the whole company ("our mercs", "everybody"), several people are in the picture, "a few" when some of them do it, "a crowd" when all of them do.
 - "others": which one to three peoples those behind are ("dragonkin" at the Dragon Throne's court; our own company is mixed); [] when "behind" is "nobody". For the three beast peoples write [people, three or four different kinds] by the shares in "The cast", and none like a main person's: the painter picks from them, so that no two people behind are the same animal (["catfolk", "orange tiger, black panther, lion"], ["wolfkin", "grey wolf, husky, red fox"], ["dragonkin", "red, black, teal"]).
-- "tone": "slice" (everyday people, an everyday moment), "middle" (attractive people in an ordinary moment) or "hot" (attractive people showing skin). Your choice, as the story suits; use all three readily. A thrall's picture is never hot. Two members of one family together are never hot.
+- "tone": "slice" (everyday people, an everyday moment), "middle" (attractive people in an ordinary moment) "hot" (attractive people showing skin) or "heartwarming" (people who are close or good to each other: comfort, gratitude, friendship, family, somebody taken care of, an animal loved; the picture catches the moment the player feels it). Your choice, as the story suits; use all four readily, "heartwarming" wherever that is what the story is about. A thrall's picture is never hot. Two members of one family together are never hot.
 - "mood": one or two words.
 - "hour": the time of day and the weather. Snow or autumn leaves only where the story or its trigger has them.
 - "view": two to six words ("close on the two faces", "wide, from the wall"). Where a story speaks of dung or droppings, choose a place and view that do not show them.
