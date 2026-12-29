@@ -37,7 +37,8 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B18 | **Voices for the new personalities:** 13 of mercs, 3 of thralls, the missing gender of three older ones, and the berserker | 36 sets | the lines are written; waits for the designer: which voice model (a trial is proposed), then recording ([E-0745](../experiments/E-0745-voices-for-the-13-new-personalities-3-new-dispositions-and-3/README.md)) |
+| B18 | **Voices:** every set recorded anew with Gemini 3.8 (point 3810), with 36 new ones: 13 personalities of mercs, 3 of thralls, the missing gender of three older ones, the berserker | about 381 sets | how to direct a line is on trial with one character ([E-0748](../experiments/E-0748-one-character-by-voice-directions-how-much-to-tell-gemini-an/README.md)); then the lines of all sets are made to fit and recorded; [voices.md](design/voices.md) |
+| B36 | **Enemy noises made with Gemini too:** battle cries, threats, hurt and death cries of orcs, goblins, demons and beasts | to settle | an idea of the designer (pt 3811), after B18; today's cries are library sounds ([sound.md](design/sound.md)) |
 
 ### Data
 
@@ -92,6 +93,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C21 | **The land round the fort in Godot:** the finished pictures (assets `v6/land`) moving in depth, running water, snow, rain, sandstorm, blizzard and falling ash, lights in the cities at night, ships and birds; and the Gate view for the squad's return | [land-and-sky.md](design/land-and-sky.md) (pts 3086, 3406); every step in E-0700's [HOWTO.md](../experiments/E-0700-the-land-round-the-fort-for-v6-ground-background-and-weather/HOWTO.md) |
 | C41 | **Decorations in the fort:** 157, won by goals and achievements; a slot in every room and in front of every wall between two rooms (the wall turns plain), unlimited copies of some, flipped left/right by the player, a moving effect on each | drawn, with their data in the assets repo `v6/decorations`; everything to know: [decorations.md](design/decorations.md) (pts 3785, 3790, 3797); the water wheel needs real moving water |
 | C42 | **The effects in Godot:** 59 kinds, the attacks with their elements, abilities, mods, enemy traits, battle items, weather, footsteps, building, moments | the list is final (pt 3796) and every look is described in words: [particles.md](design/particles.md) sections 2, 3, 5 and 7. One fight and one room first, moving, for the designer's eye; then the rest |
+| C43 | **Making a unit's own voice in the game's menu,** paid from the same AI credit as texts and pictures | the designer, pt 3812; FT-176: [voices.md](design/voices.md), [ai-credit.md](design/ai-credit.md), [unit-redraw.md](design/unit-redraw.md) |
 
 ### To release
 

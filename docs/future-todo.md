@@ -1517,3 +1517,11 @@ The designer (2026-12-29), verbatim: "also it seems lyria is pretty cheap and de
 
 - **Not now.** The game's music is chosen and stays; this is for a gap no licensed piece fills. Listen again when a better Lyria comes.
 - The models our Gemini key lists today: `lyria-3.5`, `lyria-4`, and two previews of `lyria-3`. Not tried, and the price and the terms for a sold game not checked. The other ways to make music with AI: [E-0377](../experiments/E-0377-ai-music-for-the-game-options-survey/README.md).
+
+## FT-176: A unit's own voice, made in the game
+
+The designer, 2026-12-29 (D-1103 point 3812): "(add todo to add this voice generation to the in-game menu too, charged in the same ai tokens)".
+
+- **What it is:** where the player remakes a unit's look and lines, also a new voice: described in words or taken from the unit's personality, then its clips recorded. Paid from the AI credit.
+- **The price** *(Claude's arithmetic, at Gemini's prices from January 2027 and ai-credit.md's rate)*: a voice about 4 credits, its 12 clips about 2, so about 6 for a whole new voice; a line said again about a sixth of a credit.
+- **To design:** hearing the voice before keeping it, and going back to the old one. **To settle before the build:** Google keeps 200 made voices a project, so a player's voice is made, recorded and let go; and the limits of requests a day for all players together.

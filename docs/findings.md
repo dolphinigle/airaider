@@ -10,6 +10,7 @@ Rules:
 
 ## Works
 
+- **Gemini 3.8 Flash TTS acts our merc lines far better than OpenAI's realtime voice.** A voice made from a two-sentence description with the personality in it; stammers and very fast speech work; 3.1 is more expressive, 3.8 more consistent. (E-0747, E-0292)
 - **A list too full to read: divide it, say what the group shares once at its head, and turn each sentence into a number and a mark.** 113 goods with a price on every tile became one tier at a time; "have 2, need 12" became "2/12" with OUT or SHORT on the corner, and was read right without a legend. (E-0733)
 - **To give a finished screen a new look, attach it whole and one sheet with the new part, and name each piece that changes.** Working screen to painting and new bars on four other screens came out in one or two tries with every word and number kept. (E-0732)
 - **An edit that changes only words still redraws the picture beside them.** A quarter of the picked woodcut's pixels moved; joining the new words into the old picture kept it exact. (E-0694)
@@ -420,6 +421,7 @@ Rules:
 
 ## Doesn't work
 
+- **Gemini reads spelled noises out as words, and a tag beside a spelled sound comes twice.** "Wah" and "Eh" sound odd; `<grunt> Ngh!` is a grunt, then "ngh". (E-0747)
 - **A divider position alone cannot set a splash canvas.** The offline worker omitted the square size. All 405 installed paintings from that path used taller originals. Ask for the full 1024 × 1024 square and the 768 × 1024 painted panel explicitly, then check the returned geometry and card crop independently of opacity. (E-0547)
 
 - **A tonal shortlist is not a cleared game-use recommendation.** Leading E-0531 with H/MIX mixed conditional/paid commercial licensing into a free-Steam proposal despite caveats. Check exact paid-game, edit and asset-distribution permissions before recommending a source as usable. (E-0531)
@@ -605,7 +607,6 @@ Rules:
 - **Are the pens and forge semi-optional (BT-011)?** They are on tuning seeds, not on fresh ones; designer question on the bound. (E-0108, E-0133, E-0139, E-0144, E-0147, E-0153, E-0155, E-0159, E-0160, D-0428)
 - **Does the quest spec out-earn spreading (BT-009) off the tuning seeds?** Ahead on two seed sets, behind on 101-104. (E-0155, E-0157, E-0159, E-0160)
 - **Does the Wanted notice price well when the Inn's odds row barely moves the recruit?** (E-0270)
-- **Is OpenAI's realtime voice the best for merc voices?** Others rank higher on a blind leaderboard; untested by our ears. (E-0292)
 - **The late game: gold idles over 2,000 on half the seed-weeks after week 120.** (E-0353)
 - **Can a markup make home goods the norm?** (E-0364, D-0916)
 - **Why do Squads of three cost 3-5 rungs by week 120?** (E-0367, D-0940; moot since D-1105: the upgrade is gone, medium and harder cards always take three)

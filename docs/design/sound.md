@@ -180,6 +180,8 @@ Each unit sounds like **its own look**, so two enemies of one type can differ. A
 
 ## The mercs' and thralls' recorded voices
 
+**How v6's voices are made (Gemini 3.8, no longer OpenAI): [voices.md](voices.md)** (point 3810).
+
 Every unit has a voice set: a merc by archetype and gender, a thrall by temperament and gender (D-0785, E-0365, E-0494). `job`, `quest` and `thanks` are words, two takes each; the rest are wordless.
 
 | When | Clip |
