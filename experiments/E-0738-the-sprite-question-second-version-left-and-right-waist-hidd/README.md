@@ -40,6 +40,8 @@ Every sheet gets one look, so the question must be complete before the bulk read
 - **Accepted (point 3782), and "what burns or smokes" made general.** Code searched the 74,544 pose texts: 37% name something that calls for an effect, most of it neither fire nor smoke (music, light, sleep, water, tears, dust, magic, ice, coins and paper, insects, petals). `KINDS` in `question.py` has 37; `effects` replaces `sources`. Clearer words for the end of a bow, a crossbow, a gun and a whip went in with it; not measured yet.
 - **The demo** (`demo16.py`, tag `-d`, 48 calls): 14 of the cast on E-0737's new cut-outs (`raw/cut2`; the first cutter made holes in plum clothes) and two characters v5 drew in the game, with the table's columns filled from the texts (`raw/table2`). All 16 complete, nothing put right by hand. Haiku left out one way of attacking; the table had it. Shown moving on the page's first tab.
 
+- **Sound (point 3783).** `sounds.py`: one text call a person gives a word for each picture (16 people, `raw/sounds`). Its work word is the one E-0729 had given on 10 of the 14 cast; the demo plays E-0729's. The demo plays the real v6 files with the three ways (each blow, there and back, all the while).
+
 ## Next
 
 The designer's word on the 16 people; whether the new words steady the ends of bows, guns and whips; then the finished question goes over the 30 once more and to folder 1's session for the bulk read.

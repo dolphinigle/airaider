@@ -54,7 +54,7 @@ One cheap look by Haiku at every picture that needs it, once, so that the game k
 
 *Accepted (point 3782). It must work on characters drawn in the game too. No picture is drawn again for it: the columns are added, filled from the pose texts, then corrected by what Haiku sees.* **The table says what is in a picture, Haiku says where it is**, because the table is written before anything is drawn. Haiku is given the columns, and where the drawing differs, the drawing wins.
 
-- **New columns of the pose table.** For the person: the things they own (kind, and which end does the work), how they attack, what flies at the enemy. For each picture: what is held, what is struck or worked on and the effect that fits, what needs a particle effect, what pours, who else is there, what is in the air.
+- **New columns of the pose table.** For the person: the things they own (kind, and which end does the work), how they attack, what flies at the enemy. For each picture: what is held, what is struck or worked on and the effect that fits, what needs a particle effect, what pours, who else is there, what is in the air, what is heard (point 3783).
 - **Haiku:** trails (grip, base, tip, the tip halfway through the swing), the hand that holds, the body points or "hidden", where a shot or spell leaves, what glows on the weapon, the contact point, the curve of what pours, the boxes of others and of flying things, in front or behind, the eyes open or shut (the text is wrong on about one in five), what hangs, **what needs a particle effect** (point 3782: anything that would keep moving, shining, drifting or falling by itself; 37 kinds from the pose texts, of which 37% have one: `KINDS` in E-0738 `question.py`; or a word of its own), what stands still, what the artist changed.
 - **Code:** the cut-out, the ground, the height in the game, the full sweep, an end resting on the floor, and that each point lies on the drawing.
 - **A character drawn in the game:** the AI that writes the 14 poses fills in the same columns in the same answer; when the player edits a pose, one small text call fills them in again; then the same question to the game's own cheap vision AI and the same code. A point that is missing or makes no sense gives a plain effect at the middle of the body or weapon. Tried on two that v5 drew (E-0738 `demo16.py`): both came through whole. What Haiku leaves out and the table knows (how the attack is done, what flies), the table fills in.
@@ -63,7 +63,7 @@ One cheap look by Haiku at every picture that needs it, once, so that the game k
 ## Asked in the same look, whatever the set
 
 - **Is something plainly wrong** (a third arm, a cut edge)? Only as a remark; never a look for this alone (art.md).
-- **Sound comes free:** the kind of an effect says what is heard (a fire crackles, water drips; [sound.md](sound.md)), so nothing extra is asked.
+- **Sound comes from the table, not from Haiku** (point 3783): one word a picture, filled from the pose text, and the word says how it plays ([sound.md](sound.md) "The fort"). In rooms and curios the kind of an effect says what is heard (a fire crackles, water drips).
 - **What code finds alone is not asked:** outlines, the soles on the ground, shadows under a standing person, empty borders.
 
 ## Who decides what about the effects (point 3753)
