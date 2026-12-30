@@ -78,6 +78,8 @@ Not checked: how any of the new sets sounds. Page: tab "All texts" (`texts.py`).
 
 **Google's limit on making voices:** after about 135 on 29 December (Pacific time) nearly every call was refused (429, "exceeded your current quota"), one got through every few minutes; clips by Batch went on. Probably a daily number that starts again at midnight Pacific (15:00 here). Voices made from a description cannot be made without storing them (only cloned ones can), so the 200 a project hold.
 
+**The four dispositions of B37 first** (2026-12-31, 01:08; log `raw/voices/b37.log`): their texts were already written from the new personalities, read once more, nothing changed. Marked `first` in `state.json`. In the ten minutes `bulk.py` keeps asking after the day's limit, four new voices got through: Enduring him and her, Protector him, Still in charge her (200 clips, none at fault, $0.10). Still in charge him is the accepted one. Left: Protector her, Snitch him and her, first in the queue at the next run.
+
 ## Next
 
 The rest of the voices, as Google lets them -> the page -> the designer hears -> the clips into the assets repo.
