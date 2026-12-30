@@ -65,3 +65,10 @@ The method holds and the designer accepted it for the buildings (point 3915): tw
 - **In the game's media:** all 34 rooms, `v6/fort/cloth` (`cloth.json` says how to draw them), written by `export_cloth.py`.
 - Season pictures: 14 of these rooms have a winter one (`pasture-t4` spring and autumn too); they need the same two paintings before their cloth can move.
 - Quest rooms: only one named by the designer, or one great sail or flag as the picture's subject.
+
+## The Port's weather, two more rooms with the player's flag, great flags in quest rooms (points 3917, 3926; 30 December 2026)
+
+- **The Port, tier 1, usual and winter, a demo, waiting for the designer.** Nothing of the room is painted again: Codex colours the accepted picture in (sky magenta, water green, land outside blue), `portview.py` cuts the sky out by it and writes how much of the day falls on each point (`raw/port/<room>-out.png`). The page's `portplay.js` (E-0744) puts the land page's own sky behind, then lights land, sea and cave. What it took: water must lose its painted midday turquoise and take the horizon's colour, or every grey day and night looks pasted in; a lamp may light the cave, never the sea. The other tiers wait for the designer's word; the rooms in the game are unchanged.
+- **Gate 4 and Guild Hall 2 and 3** (`gateflags.py ROOM..`): in the game's rooms and `flags.json`. The Guild Hall's painted banners are out of `v6/fort/cloth`.
+- **Great flags:** `big.py` asked of 24 rooms how big the biggest cloth is and whether it is the picture's subject; eight were drawn, seven are on the page (`great.json`), waiting. Left out: q324-r10, whose ropes over the sail break when it moves.
+- **Mended in `cut.py`:** the pieces in front of a cloth were cut from the picture on its magenta backing, so sky pixels came along as coloured patches.

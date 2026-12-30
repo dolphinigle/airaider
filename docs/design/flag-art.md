@@ -49,7 +49,8 @@ The six picks: pattern, emblem, two cloth colours, the emblem's colour, **the em
 |---|---|
 | The fort built from pieces ([page](https://claude.ai/artifact/S44wmXKRXAMP7t8VieGJ6z), E-0674): a pole in the yard, tier 1's roofs, tier 1's walls | on it now; places in E-0674 `raw/kit/flags.json`, drawn by `flags()` in `page4.html` |
 | The fort, tiers 2 to 6 | with each tier's bare poles; tiers 2 and 3 still have painted flags |
-| The Gate, tiers 1 to 3, usual and winter (point 3908) | bare rods and ropes, no flag of their own; **the long banner** hangs there (point 3909); places in `v6/fort/rooms/flags.json` (the cloth's upper edge, sheared on a slanted rod, and the wind there). Tier 4 has no rod |
+| The Gate, tiers 1 to 4, usual and winter (points 3908, 3926) | bare rods and ropes, no flag of their own; **the long banner** hangs there (point 3909); places in `v6/fort/rooms/flags.json` (the cloth's upper edge, sheared on a slanted rod, and the wind there). Tier 4 has two rods painted in since point 3926 |
+| The Guild Hall, tiers 2 and 3 (point 3926) | the player's flag in place of the painted company banners: tier 2 two long ones and a `flying` one over the fireplace, tier 3 four long ones. `flags.json` gives each its format and height; the underground versions have shields and a tapestry, no flags |
 | The middle of the building tree (E-0685) | a plain red stand-in; `test-on-pole.webp` can take its place |
 | New company screen: choosing the flag | designed ([new-company.md](new-company.md)); the picker is modelled on the flag page |
 

@@ -51,7 +51,7 @@ def cut(r):
     A4 = GA.astype(float); pa, pb = A4[..., 3:] / 255 * (1 - near), B4[..., 3:] / 255 * near; al = pa + pb; P2 = np.dstack([(A4[..., :3] * pa + B4[..., :3] * pb) / np.maximum(al, 1e-3), al * 255]).round().clip(0, 255).astype(np.uint8); P2 = clean(P2) if sky else P2
     Image.fromarray(g).save(f'{H}/raw/cut/{r}-edge.png'); Image.fromarray(plate).save(f'{H}/raw/cut/{r}-plate.png'); Image.fromarray(P2).save(f'{H}/raw/cut/{r}-bare.png')
     out = dict(room=r, size=[W, HH], still=url(GA, 88), plate=url(P2, 88), miss=miss, wind=WIND.get(r, 1), parts=[part(GA[..., :3], q, w, m=30, w2=ph, mode='wave', dir=[0, 1], A=round(min(8, max(2, ln * .02)), 1), k=round(pk, 2), sp=round(1.35 + (i * .37) % .5, 2), names=[o['name'] for o in own], ns=[o['n'] for o in own], z=1) for i, (own, q, w, ln, wide, ph, pk) in enumerate(G)])
-    front &= nd.binary_dilation(hole, iterations=12)
-    if front.sum() > 60: ys, xs = np.nonzero(front); bx = [max(0, int(xs.min()) - 6), max(0, int(ys.min()) - 6), min(W, int(xs.max()) + 7), min(HH, int(ys.max()) + 7)]; out['over'] = dict(box=bx, src=url(np.dstack([a, (soft(front, .7) * 255).astype(np.uint8)])[bx[1]:bx[3], bx[0]:bx[2]], 90))
+    front &= nd.binary_dilation(hole, iterations=12) & (GA[..., 3] > 128)      # never a bit of the open sky, whose colour under the picture is the key's
+    if front.sum() > 60: ys, xs = np.nonzero(front); bx = [max(0, int(xs.min()) - 6), max(0, int(ys.min()) - 6), min(W, int(xs.max()) + 7), min(HH, int(ys.max()) + 7)]; out['over'] = dict(box=bx, src=url(np.dstack([GA[..., :3], (soft(front, .7) * np.minimum(GA[..., 3], 255)).astype(np.uint8)])[bx[1]:bx[3], bx[0]:bx[2]], 90))
     json.dump(out, open(f"{H}/raw/{os.environ.get('OUTDIR', 'cut')}/{r}.json", 'w')); print('  ', os.path.getsize(f'{H}/raw/cut/{r}.json') // 1000, 'KB, in front', int(front.sum())); return out
 if __name__ == '__main__': [cut(r) for r in A]
