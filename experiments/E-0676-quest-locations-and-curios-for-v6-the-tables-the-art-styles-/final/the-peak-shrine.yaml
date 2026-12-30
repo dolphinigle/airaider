@@ -80,6 +80,14 @@ curios:
   rooms: ["Hermit's cave", Tea house terrace]
   after: She stands there laughing, with a travel bag over her shoulder and the board game under her arm.
   classic: hermit
+  other:
+    sex: man
+    name: "Lonely hermit"
+    concept: "A fit, dark-bearded hermit man in a patched robe at a small board game, waving and pointing hopefully at the empty cushion across from him."
+    skills:
+    - "tells him what the world and the company could do with his strength"
+    - "offers him good pay and somebody to talk to every day"
+    after: "He stands there laughing, with a travel bag over his shoulder and the board game under his arm."
 - name: False pilgrim
   concept: A sly man in a pilgrim's cloak, kneeling at a life-size wooden donkey and picking the silver bells off its harness.
   kind: person
@@ -92,6 +100,14 @@ curios:
   classic: sitting backwards on a donkey
   picture: q192-c1-1
   words: {title: "A man at a life-size wooden donkey with silver bells.", before: "a life-size donkey of grey painted wood on a flat wooden stand, with a red harness hung with little silver bells. Beside it kneels a thin grown human man with a pointed ginger beard and a sly smile, in a brown pilgrim's cloak and a wide straw hat, picking one bell off the harness with two fingers, a bulging sack of bells at his knee.", after: "the same wooden donkey on the same stand with the same red harness and bells. The same man with the same face, beard and cloak sits on its back the wrong way round, facing the tail, with a sour look, his hat hanging down his back, his wrists tied with rope to the wooden tail."}
+  other:
+    sex: woman
+    name: "False pilgrim"
+    concept: "A sly woman in a pilgrim's cloak, kneeling at a life-size wooden donkey and picking the silver bells off its harness."
+    skills:
+    - "grabs her from behind and ropes her onto the donkey before she can turn around"
+    - "roars at her, and in her fright she climbs onto the donkey the wrong way round"
+    after: "She sits backwards on the wooden donkey with a sour face, her hands roped to its tail."
 - name: Rattling prayer wheel
   concept: A copper prayer wheel as tall as a person on a wooden stand, gold coins shining through the slits in its side.
   kind: thing

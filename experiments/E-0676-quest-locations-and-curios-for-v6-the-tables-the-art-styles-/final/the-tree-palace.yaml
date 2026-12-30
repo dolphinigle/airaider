@@ -101,6 +101,14 @@ curios:
   after: He stands there beaming, his thin sword over his shoulder and one glove stuck in his belt.
   picture: q288-c1-2
   words: {title: "An elf man beside a heap of gloves.", before: "a grown, slim elf man with a handsome, sad face, long pointed ears and long black hair tied back, in a wide white duelling shirt, tight black trousers and high boots, a thin sword at his belt. He stands beside a knee-high heap of single white, brown and red gloves, leans forward and holds one white glove out with both hands, begging.", after: "the same man with the same face, hair and white shirt, standing in the same place beside the same heap of gloves and beaming, his thin sword over his shoulder, his other hand on his hip, one white glove stuck in his belt."}
+  other:
+    sex: woman
+    name: "Duellist with many gloves"
+    concept: "An elf woman in a white duelling shirt beside a heap of gloves, sadly holding one out to the squad and begging for a duel."
+    skills:
+    - "tells her that real enemies never say no"
+    - "takes a glove and crosses swords with her until both of them laugh"
+    after: "She stands there beaming, her thin sword over her shoulder and one glove stuck in her belt."
 - name: Traitor with secret plans
   concept: "A human nobleman in a red coat at a small table, spreading out his own king's war plans to sell them to the elves."
   kind: person
@@ -111,6 +119,14 @@ curios:
   rooms: [Green leaf gallery, Leaf dress room]
   after: He stands there glumly with his hands roped in front of him and his own rolled-up plan stuck in his mouth.
   classic: traitor; roped hands
+  other:
+    sex: woman
+    name: "Traitor with secret plans"
+    concept: "A human noblewoman in a red gown at a small table, spreading out her own king's war plans to sell them to the elves."
+    skills:
+    - "roars her name and her crime so loudly that she gives up"
+    - "reminds her of her holy oath, and she holds out her hands in shame"
+    after: "She stands there glumly with her hands roped in front of her and her own rolled-up plan stuck in her mouth."
 - name: Blooming antlers
   concept: A pair of huge antlers on a mossy rock, glittering like pure silver, with glowing white flowers on every tip.
   kind: thing

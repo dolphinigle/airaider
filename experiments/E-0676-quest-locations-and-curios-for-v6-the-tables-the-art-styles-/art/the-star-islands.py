@@ -29,3 +29,8 @@ C = {
 "Little black hole": ("A round black hole in the air above a short stone pillar, everything whirling into it: a boot, a lantern, leaves and stones.", "A round grey stone sits tight in the hole above the pillar. The boot and the lantern lie at its foot.", 1.8),
 "Broken portal stone": ("A tall stone portal, its opening shut by a wall of black glass. Three big pieces are broken out of its frame and lie at its foot.", "The stone frame is whole again. The black glass is gone, and the wide open portal shines bright blue.", 2.3),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Knight from another age": ('A lost-looking, handsome man in old-fashioned golden armour, sitting on a stone, one hand raised in greeting. Thick, glittering star dust lies on his shoulders and knees.', 'He sits up on the stone with a bright laugh, his golden armour wiped clean and his sword over his shoulder.', None),
+ "Prophet in a star cloak": ('A wolfkin man in a huge dark blue cloak full of shining stars, sitting on a stone. With a mad smile he beckons to a thick black tentacle that stands curled up close beside the stone, all of it in the picture.', 'He sits rolled up in his own star cloak with a rope around it, only his roped hands and his cross face looking out.', None),
+}

@@ -212,7 +212,17 @@
     "Low willow tunnel",
     "Sunken boat creek"
    ],
-   "after": "He sits on the stump barefoot and laughing, while the muddy hands hold two empty boots."
+   "after": "He sits on the stump barefoot and laughing, while the muddy hands hold two empty boots.",
+   "other": {
+    "sex": "woman",
+    "name": "Woman held by hands",
+    "concept": "An elf woman in fine riding clothes, sitting on a tree stump, while four muddy hands hold on tightly to her boots.",
+    "skills": [
+     "pulls her straight out of her boots",
+     "undoes her laces so softly that the hands notice nothing"
+    ],
+    "after": "She sits on the stump barefoot and laughing, while the muddy hands hold two empty boots."
+   }
   },
   {
    "name": "Witch with giant stocking",
@@ -238,7 +248,17 @@
     "Witch's crooked room"
    ],
    "after": "She sits on the stool stuck in the stocking up to her chest, her hands tied with wool and her hat over one eye, and the zombie hand is gone.",
-   "classic": "witch"
+   "classic": "witch",
+   "other": {
+    "sex": "man",
+    "name": "Warlock with giant stocking",
+    "concept": "A cackling warlock in a pointed hat on a stool, knitting a huge striped stocking, while a grey zombie hand holds the wool for him.",
+    "skills": [
+     "pulls the stocking over him and draws the wool tight",
+     "roars so loudly that he hides in the stocking, and ties it shut"
+    ],
+    "after": "He sits on the stool stuck in the stocking up to his chest, his hands tied with wool and his hat over one eye, and the zombie hand is gone."
+   }
   },
   {
    "name": "Cart of witch's jars",

@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: [Valley of sweets, Candy floss meadow]
   after: He sits up straight with pricked ears and a toothy smile, his axe over his shoulder.
+  other:
+    sex: woman
+    name: "Warrior with stomach ache"
+    concept: "A strong wolfkin woman with an axe, sitting among empty sweet papers with chocolate on her nose and holding her stomach."
+    skills:
+    - "gives her stomach drops and a day without sweets"
+    - "brews her a bitter tea of fennel and mint"
+    after: "She sits up straight with pricked ears and a toothy smile, her axe over her shoulder."
 - name: Candy witch
   concept: A grinning witch in a hat like a cupcake with a big sugar sack, dipping apples in purple syrup and marking them with little skulls.
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: ["Gingerbread witch's room", Cake cliff]
   after: She sits in the sugar sack up to her neck, her hands bound inside and a rope around it, looking sour.
   classic: in a sack to the neck
+  other:
+    sex: man
+    name: "Candy warlock"
+    concept: "A grinning warlock in a hat like a cupcake with a big sugar sack, dipping apples in purple syrup and marking them with little skulls."
+    skills:
+    - "creeps up and pulls the sugar sack over him from below"
+    - "makes the sack come alive and swallow him up to the neck"
+    after: "He sits in the sugar sack up to his neck, his hands bound inside and a rope around it, looking sour."
 - name: Candy floss bush
   concept: A bush as high as a person, made of silver and pink candy floss that shines like the finest silk.
   kind: thing

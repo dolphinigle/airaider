@@ -79,6 +79,14 @@ curios:
   holds: [recruit]
   rooms: ["Porters' ledge", Broken stairs]
   after: He stands with one foot on the basket and proudly shows off his strong leg, a small travel bag on his back.
+  other:
+    sex: woman
+    name: "Tired stair porter"
+    concept: "A pretty human woman with mighty, muscular legs, sitting on an upturned basket and holding her knees with a groan."
+    skills:
+    - "rubs a warming ointment into her poor knees"
+    - "tells her that the company marches on flat roads, most of the time"
+    after: "She stands with one foot on the basket and proudly shows off her strong leg, a small travel bag on her back."
 - name: Smuggler on a sledge
   concept: A wolfkin man in white furs on a long wooden sledge, looking around nervously and hiding stolen gold cups under his blankets.
   kind: person
@@ -88,6 +96,14 @@ curios:
   holds: [captive]
   rooms: [Foot of the stairs, First guardhouse]
   after: He lies strapped to his own sledge like a piece of luggage, his wrists tied on top of the blankets, and growls.
+  other:
+    sex: woman
+    name: "Smuggler on a sledge"
+    concept: "A wolfkin woman in white furs on a long wooden sledge, looking around nervously and hiding stolen gold cups under her blankets."
+    skills:
+    - "creeps up and pulls the luggage straps tight around her"
+    - "bellows at her to lie down flat on her sledge"
+    after: "She lies strapped to her own sledge like a piece of luggage, her wrists tied on top of the blankets, and growls."
 - name: Golden milestone
   concept: A red milestone as high as a person's chest, for the thousandth step, with a thick dragon's head of pure gold on it.
   kind: thing

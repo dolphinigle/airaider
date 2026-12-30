@@ -213,7 +213,17 @@
     "Huts on stilts"
    ],
    "after": "He stands in front of the rock with the open chains behind him, smiling and rubbing his wrists.",
-   "classic": "person chained to a rock"
+   "classic": "person chained to a rock",
+   "other": {
+    "sex": "woman",
+    "name": "Chained woman",
+    "concept": "A beautiful woman with a wreath of flowers on her head, chained to a tall rock as a gift for the demons, and very bored.",
+    "skills": [
+     "cuts the chains with a chisel",
+     "strikes the chains in two"
+    ],
+    "after": "She stands in front of the rock with the open chains behind her, smiling and rubbing her wrists."
+   }
   },
   {
    "name": "Bath house thief",
@@ -238,7 +248,17 @@
     "Bath changing room",
     "Soap cellar"
    ],
-   "after": "She kneels beside the coats, bound and wrapped in white towels like a mummy, only her annoyed face, ears and tail looking out."
+   "after": "She kneels beside the coats, bound and wrapped in white towels like a mummy, only her annoyed face, ears and tail looking out.",
+   "other": {
+    "sex": "man",
+    "name": "Bath house thief",
+    "concept": "A catfolk man in dark clothes, kneeling at a heap of bathers' coats and pulling a purse out of a pocket.",
+    "skills": [
+     "creeps up and wraps him in bath towels from behind",
+     "roars at him until he holds still and is wrapped up"
+    ],
+    "after": "He kneels beside the coats, bound and wrapped in white towels like a mummy, only his annoyed face, ears and tail looking out."
+   }
   },
   {
    "name": "Sulphur crystals",

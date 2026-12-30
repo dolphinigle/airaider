@@ -98,6 +98,14 @@ curios:
   holds: [recruit]
   rooms: [Misty lane, Little bell church]
   after: He sits up on his pack with wet eyes and a smile, the letter tucked into his coat over his heart.
+  other:
+    sex: woman
+    name: "Soldier home too late"
+    concept: "A strong orc woman in a faded soldier's coat, sitting on her pack with a letter from home in her hands."
+    skills:
+    - "tells her that she will not be alone in the company"
+    - "calls her dead family once more, so that they can say goodbye"
+    after: "She sits up on her pack with wet eyes and a smile, the letter tucked into her coat over her heart."
 - name: Tea leaf reader
   concept: A sly woman in bright shawls beside a big wicker basket, stolen rings on all her fingers, reading the future out of a teacup.
   kind: person
@@ -108,6 +116,14 @@ curios:
   rooms: [Painted wagon camp, Misty duck pond]
   after: Only her angry face looks out of the basket, over her roped hands, with the lid tied down on top of her head.
   classic: crooked fortune teller; in a basket with the lid tied
+  other:
+    sex: man
+    name: "Tea leaf reader"
+    concept: "A sly man in a bright waistcoat beside a big wicker basket, stolen rings on all his fingers, reading the future out of a teacup."
+    skills:
+    - "acts out such a terrible fortune for him that he hides in the basket"
+    - "roars at him until he climbs into the basket"
+    after: "Only his angry face looks out of the basket, over his roped hands, with the lid tied down on top of his head."
 - name: Hive of ghost bees
   concept: A round straw beehive, thick blue honey running out of it and glowing like liquid jewels, a few see-through bees asleep on top.
   kind: thing

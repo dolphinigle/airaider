@@ -28,3 +28,8 @@ C = {
 "Shivering yeti": ("A furious white yeti with a bald, shorn belly, blue with cold, stamping and throwing big lumps of ice.", "The yeti sits there with a blissful smile, wrapped up to the chin in a blanket of coloured flags.", 1.7),
 "Knot of flag ropes": ("Hundreds of torn prayer flags and ropes, tangled into one thick wall between two tall poles.", "The two tall poles stand there with a few flags hanging from them, and the way between them is open.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Lonely hermit": ("A fit, broad-shouldered man with a long dark beard, in a hermit's patched robe, sitting at a small board game, waving and pointing hopefully at the empty cushion across from him.", 'The broad-shouldered man with the long dark beard stands there laughing in his patched robe, a travel bag over his shoulder and the board game under his arm.', None),
+ "False pilgrim": ("A sly, beautiful woman with a long black braid, in a pilgrim's cloak, kneeling at a life-size wooden donkey and picking the silver bells off its harness.", "The woman with the long black braid sits backwards on the life-size wooden donkey in her pilgrim's cloak, her face sour, both her wrists tied with thick rope to the donkey's wooden tail in front of her.", 1.3),
+}

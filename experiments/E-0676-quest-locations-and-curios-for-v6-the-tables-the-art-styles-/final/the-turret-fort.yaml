@@ -100,6 +100,14 @@ curios:
   after: She stands tall with a fearless laugh, the battered shield on her arm and her sword raised.
   picture: q028-c1-2
   words: {title: "An elf woman in armour behind a round shield.", before: "a grown elf woman with long pointed ears and silver-blond hair in a loose braid, in battered, scratched steel armour over a blue tunic, crouching on the ground behind a big round wooden shield with an iron rim, full of dents and round holes. She holds it up with both hands, her shoulders drawn up, her eyes shut tight, her sword lying beside her.", after: "the same woman with the same face, ears, braid and armour, standing tall with her feet apart and a fearless laugh, the same battered round shield on one arm, her sword raised high in the other hand."}
+  other:
+    sex: man
+    name: "Knight behind a shield"
+    concept: "An elf man in battered armour, crouching behind a big round shield full of dents and holes, his eyes shut tight."
+    skills:
+    - "tells him that he does not have to face the cannons alone any more"
+    - "sings a bold marching song until he joins in"
+    after: "He stands tall with a fearless laugh, the battered shield on his arm and his sword raised."
 - name: "Shouting fort commander"
   concept: "A proud dragonkin woman in splendid plate armour, sitting on a stool and shouting orders through a brass speaking trumpet at a small walking cannon."
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: [Hall of empty armour, Unused barracks]
   after: "She sits stiff as a board in her armour, a padlock on every joint and her wrists chained together, her face furious, the little cannon asleep beside her."
   classic: stuck in a suit of armour
+  other:
+    sex: man
+    name: "Shouting fort commander"
+    concept: "A proud dragonkin man in splendid plate armour, sitting on a stool and shouting orders through a brass speaking trumpet at a small walking cannon."
+    skills:
+    - "praises his armour, and asks to see how all of it locks"
+    - "roars at him to lock himself up in his own armour"
+    after: "He sits stiff as a board in his armour, a padlock on every joint and his wrists chained together, his face furious, the little cannon asleep beside him."
 - name: Armour with copper ivy
   concept: An empty suit of armour on a stand, completely overgrown with magic ivy whose leaves are real shining copper.
   kind: thing

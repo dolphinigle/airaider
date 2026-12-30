@@ -28,3 +28,8 @@ C = {
 "Huge guard dog": ("A guard dog as big as a pony in a spiked iron collar, growling, a torn boot in its teeth, lashing out with its claws.", "The dog lies on the ground, its chin on its paws, its eyes closed, the torn boot beside it.", 1.1),
 "Gate with a giant cross": ("A black iron double gate between two brick posts, held shut by a huge iron bar in the shape of a cross.", "Both wings of the gate stand open between the brick posts, the iron cross leaning against one of them.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Unpaid bounty hunter": ('A gloomy, ruggedly handsome man with dark stubble, in a long leather coat, a crossbow on his back, sitting on a trunk with a tall pile of unpaid bills.', 'He sits on the trunk with a wide grin, the bills torn into little pieces around him.', None),
+ "Cage sweeper": ("A green orc man in a jailer's leather apron over a shirt and trousers, broad and strong, sweeping the inside of a big iron cage. Its door stands wide open behind him.", 'He stands behind the locked bars of the cage, his hands in irons, a sour face, the broom beside him.', 1.6),
+}

@@ -28,3 +28,8 @@ C = {
 "Whipping chain": ("A broken iron chain as thick as an arm, hooked to a stone post and whipping through the air like an angry snake.", "The chain is wound tightly around the stone post and does not move.", 1.4),
 "Whirlwind gate": ("A roaring grey whirlwind full of leaves and dust, spinning between two tall standing stones.", "The two standing stones stand alone, with only a few leaves on the ground between them.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman in a pillory": ('An angry wolfkin man, tall and muscular, in leather armour, locked in a wooden pillory by his neck and both wrists.', 'A wolfkin man, tall and muscular, in leather armour, leans on an open, empty wooden pillory with a fierce grin, rubbing one wrist.', 1.1),
+ "Fake dragon slayer": ('A grinning woman with a blonde ponytail, in tin armour with a wooden sword, one foot on a painted wooden dragon head. She stuffs golden cups into a sack.', 'A woman with a blonde ponytail, in tin armour, sits leaning back against a painted wooden dragon head, one long rope going around her and the dragon head together, her wrists tied and her lip pushed out, a sack and a wooden sword beside her.', None),
+}

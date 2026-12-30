@@ -1,0 +1,410 @@
+[
+{
+"kind": "drawn",
+"cat": "Favour up",
+"row": "Favour up",
+"star": 1,
+"side": "good",
+"cast": "{A}, a merc of ours",
+"seed": "The Wolfkin Tribes (Tribes of wolfkin, people with the ears, tail and often the whole head of a wolf, who follow the hunt through the deep forest and move camp with the seasons. Many are bone witches, who curse, heal and wake old bones, and the rest are mostly warriors and hunters, with a few hawk-masters, who send trained hawks and owls at their enemies, and a few outcasts and runaways who raid with them. The Chieftain leads because nobody hunts better. They say little, live and fight as one pack, and trust only those who have bled beside them.). Something happens between us and its people, and the whole faction likes us better. It comes from what one merc of ours, {A}, does because of who they are: choose one personality, past or people for {A}, and it is the trigger.",
+"pick": "",
+"own": "",
+"thing": "wolfkin tribes",
+"needs": "",
+"when": [],
+"effect": "favour up a little with the Wolfkin Tribes",
+"does": [
+{
+"t": "favour",
+"f": "wolfkin tribes",
+"by": "up"
+}
+],
+"open": true,
+"n": 1
+},
+{
+"kind": "drawn",
+"cat": "Favour up",
+"row": "Favour up",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Wolfkin Tribes (Tribes of wolfkin, people with the ears, tail and often the whole head of a wolf, who follow the hunt through the deep forest and move camp with the seasons. Many are bone witches, who curse, heal and wake old bones, and the rest are mostly warriors and hunters, with a few hawk-masters, who send trained hawks and owls at their enemies, and a few outcasts and runaways who raid with them. The Chieftain leads because nobody hunts better. They say little, live and fight as one pack, and trust only those who have bled beside them.). Something happens between us and its people, and the whole faction likes us better.",
+"pick": "",
+"own": "",
+"thing": "wolfkin tribes",
+"needs": "",
+"when": [],
+"effect": "favour up greatly with the Wolfkin Tribes",
+"does": [
+{
+"t": "favour",
+"f": "wolfkin tribes",
+"by": "up"
+}
+],
+"open": false,
+"n": 2
+},
+{
+"kind": "drawn",
+"cat": "Favour up",
+"row": "Favour up",
+"star": 1,
+"side": "good",
+"cast": "{A}, a merc of ours",
+"seed": "The Catfolk Bazaar (A huge market at a desert oasis, run by the catfolk: people with the ears, tail and often the whole head of a cat. Caravans stop there, and anything can be bought. Mostly quick knife fighters and guards in silks and gold, with poisoners, dancers, fortune-tellers and sellers of charms and djinn lamps, and a few spies and fences, who deal in stolen goods. The Bazaar Master takes a cut of every deal and knows every secret in it. They are sly and friendly, work after dark, and never say the whole thing out loud.). Something happens between us and its people, and the whole faction likes us better. It comes from what one merc of ours, {A}, does because of who they are: choose one personality, past or people for {A}, and it is the trigger.",
+"pick": "",
+"own": "",
+"thing": "catfolk bazaar",
+"needs": "",
+"when": [],
+"effect": "favour up a little with the Catfolk Bazaar",
+"does": [
+{
+"t": "favour",
+"f": "catfolk bazaar",
+"by": "up"
+}
+],
+"open": true,
+"n": 3
+},
+{
+"kind": "drawn",
+"cat": "Favour up",
+"row": "Favour up",
+"star": 2,
+"side": "good",
+"cast": "{A}, a merc of ours",
+"seed": "The Catfolk Bazaar (A huge market at a desert oasis, run by the catfolk: people with the ears, tail and often the whole head of a cat. Caravans stop there, and anything can be bought. Mostly quick knife fighters and guards in silks and gold, with poisoners, dancers, fortune-tellers and sellers of charms and djinn lamps, and a few spies and fences, who deal in stolen goods. The Bazaar Master takes a cut of every deal and knows every secret in it. They are sly and friendly, work after dark, and never say the whole thing out loud.). Something happens between us and its people, and the whole faction likes us better. It comes from what one merc of ours, {A}, does because of who they are: choose one personality, past or people for {A}, and it is the trigger.",
+"pick": "",
+"own": "",
+"thing": "catfolk bazaar",
+"needs": "",
+"when": [],
+"effect": "favour up with the Catfolk Bazaar",
+"does": [
+{
+"t": "favour",
+"f": "catfolk bazaar",
+"by": "up"
+}
+],
+"open": true,
+"n": 4
+},
+{
+"kind": "drawn",
+"cat": "Favour up",
+"row": "Favour up",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Catfolk Bazaar (A huge market at a desert oasis, run by the catfolk: people with the ears, tail and often the whole head of a cat. Caravans stop there, and anything can be bought. Mostly quick knife fighters and guards in silks and gold, with poisoners, dancers, fortune-tellers and sellers of charms and djinn lamps, and a few spies and fences, who deal in stolen goods. The Bazaar Master takes a cut of every deal and knows every secret in it. They are sly and friendly, work after dark, and never say the whole thing out loud.). Something happens between us and its people, and the whole faction likes us better.",
+"pick": "",
+"own": "",
+"thing": "catfolk bazaar",
+"needs": "",
+"when": [],
+"effect": "favour up greatly with the Catfolk Bazaar",
+"does": [
+{
+"t": "favour",
+"f": "catfolk bazaar",
+"by": "up"
+}
+],
+"open": false,
+"n": 5
+},
+{
+"kind": "drawn",
+"cat": "Favour up",
+"row": "Favour up",
+"star": 1,
+"side": "good",
+"cast": "{A}, a merc of ours",
+"seed": "The Elven Woods (The elves of a city built high in the branches of great trees. The Elder has led it for longer than anyone remembers. Mostly wardens, who are archers, sword dancers and guards in leaf-green leather, with druids and sages who keep the old lore, and a few emissaries, who appear where no guard saw them come, with a prophecy or a knife. They are quiet, beautiful and cold, and speak in riddles and old verses.). Something happens between us and its people, and the whole faction likes us better. It comes from what one merc of ours, {A}, does because of who they are: choose one personality, past or people for {A}, and it is the trigger.",
+"pick": "",
+"own": "",
+"thing": "elven woods",
+"needs": "",
+"when": [],
+"effect": "favour up a little with the Elven Woods",
+"does": [
+{
+"t": "favour",
+"f": "elven woods",
+"by": "up"
+}
+],
+"open": true,
+"n": 6
+},
+{
+"kind": "drawn",
+"cat": "Favour up",
+"row": "Favour up",
+"star": 1,
+"side": "good",
+"cast": "{A}, a merc of ours",
+"seed": "The Dragon Throne (Proud old houses of dragonkin, people with scales, horns and a tail, who live inside a mountain full of forges, fire shrines and vaults. Mostly vault guards in heavy gilded armour and fire priests with bowls of burning coals, with a few smiths and a few appraisers, who weigh and price everything. The Hoardlord rules because nobody has a deeper vault. They are greedy and exact, put everything in a written contract, and show no feelings about it.). Something happens between us and its people, and the whole faction likes us better. It comes from what one merc of ours, {A}, does because of who they are: choose one personality, past or people for {A}, and it is the trigger.",
+"pick": "",
+"own": "",
+"thing": "dragon throne",
+"needs": "",
+"when": [],
+"effect": "favour up a little with the Dragon Throne",
+"does": [
+{
+"t": "favour",
+"f": "dragon throne",
+"by": "up"
+}
+],
+"open": true,
+"n": 7
+},
+{
+"kind": "drawn",
+"cat": "Favour up",
+"row": "Favour up",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Dragon Throne (Proud old houses of dragonkin, people with scales, horns and a tail, who live inside a mountain full of forges, fire shrines and vaults. Mostly vault guards in heavy gilded armour and fire priests with bowls of burning coals, with a few smiths and a few appraisers, who weigh and price everything. The Hoardlord rules because nobody has a deeper vault. They are greedy and exact, put everything in a written contract, and show no feelings about it.). Something happens between us and its people, and the whole faction likes us better.",
+"pick": "",
+"own": "",
+"thing": "dragon throne",
+"needs": "",
+"when": [],
+"effect": "favour up greatly with the Dragon Throne",
+"does": [
+{
+"t": "favour",
+"f": "dragon throne",
+"by": "up"
+}
+],
+"open": false,
+"n": 8
+},
+{
+"kind": "drawn",
+"cat": "Favour up",
+"row": "Favour up",
+"star": 1,
+"side": "good",
+"cast": "{A}, a merc of ours",
+"seed": "The Orc Horde (Orc warbands that raid and roam under one Warchief, who keeps the title by winning. Their home is a war camp that is always on the move. Mostly raiders in black iron and red war paint, with many slave-catchers with nets, chains and cages, and some blood-shamans, who cast spells with blood, and war-drummers. They make villages pay tribute, sell what they take, people included, and respect anybody who fights well. They are crude, loud and all business.). Something happens between us and its people, and the whole faction likes us better. It comes from what one merc of ours, {A}, does because of who they are: choose one personality, past or people for {A}, and it is the trigger.",
+"pick": "",
+"own": "",
+"thing": "orc horde",
+"needs": "",
+"when": [],
+"effect": "favour up a little with the Orc Horde",
+"does": [
+{
+"t": "favour",
+"f": "orc horde",
+"by": "up"
+}
+],
+"open": true,
+"n": 9
+},
+{
+"kind": "drawn",
+"cat": "Favour up",
+"row": "Favour up",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Orc Horde (Orc warbands that raid and roam under one Warchief, who keeps the title by winning. Their home is a war camp that is always on the move. Mostly raiders in black iron and red war paint, with many slave-catchers with nets, chains and cages, and some blood-shamans, who cast spells with blood, and war-drummers. They make villages pay tribute, sell what they take, people included, and respect anybody who fights well. They are crude, loud and all business.). Something happens between us and its people, and the whole faction likes us better.",
+"pick": "",
+"own": "",
+"thing": "orc horde",
+"needs": "",
+"when": [],
+"effect": "favour up a good deal with the Orc Horde",
+"does": [
+{
+"t": "favour",
+"f": "orc horde",
+"by": "up"
+}
+],
+"open": false,
+"n": 10
+},
+{
+"kind": "drawn",
+"cat": "Favour up",
+"row": "Favour up",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Orc Horde (Orc warbands that raid and roam under one Warchief, who keeps the title by winning. Their home is a war camp that is always on the move. Mostly raiders in black iron and red war paint, with many slave-catchers with nets, chains and cages, and some blood-shamans, who cast spells with blood, and war-drummers. They make villages pay tribute, sell what they take, people included, and respect anybody who fights well. They are crude, loud and all business.). Something happens between us and its people, and the whole faction likes us better.",
+"pick": "",
+"own": "",
+"thing": "orc horde",
+"needs": "",
+"when": [],
+"effect": "favour up greatly with the Orc Horde",
+"does": [
+{
+"t": "favour",
+"f": "orc horde",
+"by": "up"
+}
+],
+"open": false,
+"n": 11
+},
+{
+"kind": "drawn",
+"cat": "Favour up",
+"row": "Favour up",
+"star": 1,
+"side": "good",
+"cast": "{A}, a merc of ours",
+"seed": "The Northern Jarldom (Northern humans from a cold mountain city, ruled by their Jarl from a great timber hall. They are sailors, soldiers and fighters who settle quarrels with steel and keep their word. Mostly the Jarl's own axemen, shieldmaidens and the raiders of the longships, with many rune-callers, who fight with magic signs cut in wood and stone, and a few keepers of war beasts, such as a snow bear and an elk. They are tough, brave and blunt, and loud when they feast.). Something happens between us and its people, and the whole faction likes us better. It comes from what one merc of ours, {A}, does because of who they are: choose one personality, past or people for {A}, and it is the trigger.",
+"pick": "",
+"own": "",
+"thing": "northern jarldom",
+"needs": "",
+"when": [],
+"effect": "favour up a little with the Northern Jarldom",
+"does": [
+{
+"t": "favour",
+"f": "northern jarldom",
+"by": "up"
+}
+],
+"open": true,
+"n": 12
+},
+{
+"kind": "drawn",
+"cat": "Favour up",
+"row": "Favour up",
+"star": 1,
+"side": "good",
+"cast": "{A}, a merc of ours",
+"seed": "The Western Kingdom (An old kingdom of western humans, with castles, knights and noble houses. The King rules from the royal castle, with a court that loves fine clothes, good manners and long talks. Mostly knights, court mages in velvet, and common soldiers with bows and halberds, with some courtiers, who fight with duels and poison, and a few royal hunters with boars and falcons. They do everything formally, by royal decree and under seal, and are proud of their rank.). Something happens between us and its people, and the whole faction likes us better. It comes from what one merc of ours, {A}, does because of who they are: choose one personality, past or people for {A}, and it is the trigger.",
+"pick": "",
+"own": "",
+"thing": "western kingdom",
+"needs": "",
+"when": [],
+"effect": "favour up a little with the Western Kingdom",
+"does": [
+{
+"t": "favour",
+"f": "western kingdom",
+"by": "up"
+}
+],
+"open": true,
+"n": 13
+},
+{
+"kind": "drawn",
+"cat": "Favour up",
+"row": "Favour up",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Eastern Empire (A vast and very old empire of eastern humans, ruled by the Empress from the imperial palace. Its court is full of scholars, physicians and mages, and nothing happens there without a letter. Mostly drilled palace guards and court sorcerers with fans, brushes, mirrors and lanterns, with alchemists and physicians who fight with needles, poisons and rockets, a few masked spies and killers, and a few masters of bare-handed fighting. They are calm, clever and very polite, even when they are threatening you.). Something happens between us and its people, and the whole faction likes us better.",
+"pick": "",
+"own": "",
+"thing": "eastern empire",
+"needs": "",
+"when": [],
+"effect": "favour up greatly with the Eastern Empire",
+"does": [
+{
+"t": "favour",
+"f": "eastern empire",
+"by": "up"
+}
+],
+"open": false,
+"n": 14
+},
+{
+"kind": "drawn",
+"cat": "Favour up",
+"row": "Favour up",
+"star": 2,
+"side": "good",
+"cast": "{A}, a merc of ours",
+"seed": "The Southern Isles (Southern humans from sunny island cities with busy harbours, big markets and bigger feasts, ruled by the Prince of the Isles from the largest port. Mostly ship crews with cutlasses and pistols, sea witches who call the tide and the storm, and the Prince's guard in shining gold, with some reef hunters, who hunt whales and sharks with harpoons, and a few makers of fire pots. They are traders who talk like pirates: loud, cheerful and generous, and quick to draw a blade.). Something happens between us and its people, and the whole faction likes us better. It comes from what one merc of ours, {A}, does because of who they are: choose one personality, past or people for {A}, and it is the trigger.",
+"pick": "",
+"own": "",
+"thing": "southern isles",
+"needs": "",
+"when": [],
+"effect": "favour up with the Southern Isles",
+"does": [
+{
+"t": "favour",
+"f": "southern isles",
+"by": "up"
+}
+],
+"open": true,
+"n": 15
+},
+{
+"kind": "drawn",
+"cat": "Favour up",
+"row": "Favour up",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Southern Isles (Southern humans from sunny island cities with busy harbours, big markets and bigger feasts, ruled by the Prince of the Isles from the largest port. Mostly ship crews with cutlasses and pistols, sea witches who call the tide and the storm, and the Prince's guard in shining gold, with some reef hunters, who hunt whales and sharks with harpoons, and a few makers of fire pots. They are traders who talk like pirates: loud, cheerful and generous, and quick to draw a blade.). Something happens between us and its people, and the whole faction likes us better.",
+"pick": "",
+"own": "",
+"thing": "southern isles",
+"needs": "",
+"when": [],
+"effect": "favour up a good deal with the Southern Isles",
+"does": [
+{
+"t": "favour",
+"f": "southern isles",
+"by": "up"
+}
+],
+"open": false,
+"n": 16
+},
+{
+"kind": "drawn",
+"cat": "Favour up",
+"row": "Favour up",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Southern Isles (Southern humans from sunny island cities with busy harbours, big markets and bigger feasts, ruled by the Prince of the Isles from the largest port. Mostly ship crews with cutlasses and pistols, sea witches who call the tide and the storm, and the Prince's guard in shining gold, with some reef hunters, who hunt whales and sharks with harpoons, and a few makers of fire pots. They are traders who talk like pirates: loud, cheerful and generous, and quick to draw a blade.). Something happens between us and its people, and the whole faction likes us better.",
+"pick": "",
+"own": "",
+"thing": "southern isles",
+"needs": "",
+"when": [],
+"effect": "favour up greatly with the Southern Isles",
+"does": [
+{
+"t": "favour",
+"f": "southern isles",
+"by": "up"
+}
+],
+"open": false,
+"n": 17
+}
+]

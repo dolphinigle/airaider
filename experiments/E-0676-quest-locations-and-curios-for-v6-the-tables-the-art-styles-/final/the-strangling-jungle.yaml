@@ -99,6 +99,14 @@ curios:
   rooms: [Jungle edge, Vine tunnel, "Vine cutters' camp"]
   after: He stands there free and laughing with both fists in the air, the torn vines lying around his boots.
   classic: person wrapped in vines
+  other:
+    sex: woman
+    name: "Woman wrapped in vines"
+    concept: "A tall, strong orc woman in woodcutter's clothes, standing wrapped in green vines from her boots up to her chin, very annoyed."
+    skills:
+    - "chops the vines through with a few careful blows"
+    - "cheers her on until she bursts the vines herself"
+    after: "She stands there free and laughing with both fists in the air, the torn vines lying around her boots."
 - name: Druid with stolen saws
   concept: A wild elf druid in a dress of leaves, sneakily taking the vine cutters' saws off the hooks of a tall wooden post.
   kind: person
@@ -109,6 +117,14 @@ curios:
   rooms: ["Vine cutters' camp", Jungle edge]
   after: She stands tied to the post with thick rope, her hands behind it, and sulks under the saws.
   classic: tied to a post
+  other:
+    sex: man
+    name: "Druid with stolen saws"
+    concept: "A wild elf man, a druid in a tunic of leaves, sneakily taking the vine cutters' saws off the hooks of a tall wooden post."
+    skills:
+    - "creeps up and ties him to the post"
+    - "politely asks him to hold a rope for a moment, and walks around the post with it"
+    after: "He stands tied to the post with thick rope, his hands behind it, and sulks under the saws."
 - name: Beating vine knot
   concept: A knot of thick green vines as big as a barrel, a heart of shining emerald beating slowly in its middle.
   kind: thing

@@ -28,3 +28,8 @@ C = {
 "Upside-down skeleton": ("A skeleton pirate stuck head first in a heap of sand, kicking wildly in the air with both heavy boots.", "The skeleton pirate sits beside a hole in the heap of sand and pours the sand out of his boots.", 1.0),
 "Wall of driftwood": ("A wall of ships' beams, broken planks and tangled ropes, piled up twice as high as a person.", "The wall of driftwood has a wide gap in it, big enough to walk through.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Stranded pirate": ("A dragonkin man, broad and strong, in a pirate's hat and striped shirt, sitting on a keg and looking sadly at his broken wooden leg.", "A dragonkin man, broad and strong, in a striped shirt, sits on the keg with a sound wooden leg stretched out, grinning widely, his pirate's hat waving in the air.", None),
+ "Wreck looter": ("An elf man with short silver-blond hair, in a loose shirt and wet trousers, kneeling beside an upright iron anchor and greedily pulling jewels and clothes out of a drowned passenger's suitcase.", 'An elf man with short silver-blond hair, in a loose shirt and wet trousers, kneels there hugging the upright iron anchor, his wrists chained together around it, and pouts.', 1.2),
+}

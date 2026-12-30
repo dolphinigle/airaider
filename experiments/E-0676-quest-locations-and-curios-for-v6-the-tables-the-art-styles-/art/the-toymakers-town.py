@@ -28,3 +28,8 @@ C = {
 "Jack-in-the-box": ("A big painted wooden box, a grinning clown shooting far out of it on a spring and punching with two red boxing gloves.", "The lid of the painted box is shut tight, with a heavy stone on top of it.", 1.4),
 "Wall of toy blocks": ("A high wall of coloured wooden building blocks as big as barrels, piled up without a gap.", "There is a gap in the wall of blocks, wide enough to walk through, some blocks lying beside it.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Tangled puppeteer": ('A dragonkin man, slim and handsome, in a colourful waistcoat and rolled-up shirt sleeves, hopelessly tangled in the strings of a wooden knight puppet as big as himself.', 'A dragonkin man in a colourful waistcoat and rolled-up shirt sleeves stands free and laughing with all the puppet strings in his hand, and a wooden knight puppet as big as himself bows beside him.', None),
+ "Thief with a doll": ("A catfolk woman, tall and muscular, in a black mask, dark shirt and trousers, sitting on a bulging sack of stolen toys and tenderly combing a doll's hair.", 'A catfolk woman, tall and muscular, in a black mask, dark shirt and trousers, sits sour-faced on a bulging sack, tied up like a present with wide pink ribbon, her wrists too, a big bow on her chest.', None),
+}

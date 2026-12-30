@@ -100,6 +100,14 @@ curios:
   rooms: [Arrow wood, River of wagons]
   after: She sits up straight on the saddlebag with a bright smile, the letter tucked into her belt.
   classic: wounded messenger
+  other:
+    sex: man
+    name: "Wounded messenger"
+    concept: "A catfolk man in a messenger's red cloak, sitting on a saddlebag with a hurt leg and a sealed letter in his hand."
+    skills:
+    - "sets his leg, so that he can walk again"
+    - "promises to carry him until the letter is delivered"
+    after: "He sits up straight on the saddlebag with a bright smile, the letter tucked into his belt."
 - name: Boot thief
   concept: A big orc man sitting on an army saddle on a wooden stand and pulling on the fur boots of a dead soldier.
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: [Field of siege machines, Black mountain fort]
   after: He hangs over the saddle like wet washing with only one boot on, his wrists and ankles roped to the stand, very grumpy.
   classic: tied over a saddle or barrel
+  other:
+    sex: woman
+    name: "Boot thief"
+    concept: "A strong orc woman sitting on an army saddle on a wooden stand and pulling on the fur boots of a dead soldier."
+    skills:
+    - "creeps up and ropes her to the saddle before she can jump up"
+    - "roars at her like her old sergeant until she gives up"
+    after: "She hangs over the saddle like wet washing with only one boot on, her wrists and ankles roped to the stand, very grumpy."
 - name: Frozen lightning
   concept: A bolt of lightning turned to clear blue crystal, twice as high as a person, sparkling like a giant jewel in a heap of snow.
   kind: thing

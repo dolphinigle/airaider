@@ -98,6 +98,14 @@ curios:
   holds: [recruit]
   rooms: [Fallen stone unicorn, Oak of rusty swords]
   after: He stands there grinning, the axe over his shoulder and the wreath still on his horns.
+  other:
+    sex: woman
+    name: "Dragonkin with daisies"
+    concept: "A scarred dragonkin woman with a huge axe, sitting on her travel bag, a wreath of daisies on her horns, shyly waving to the squad."
+    skills:
+    - "swears that nobody in the company will ever laugh at her"
+    - "puts on a wreath of daisies too and plays her a cheerful tune"
+    after: "She stands there grinning, the axe over her shoulder and the wreath still on her horns."
 - name: Poacher with a sack
   concept: "A wolfkin woman in a hunter's coat, holding a big sack open behind a carrot and waiting for a unicorn."
   kind: person
@@ -110,6 +118,14 @@ curios:
   classic: poacher; in a sack to the neck
   picture: q289-c1-2
   words: {title: "A wolfkin woman with a big sack and a carrot.", before: "a grown, sturdy wolfkin woman with a human face, brown wolf ears, wild brown hair and a bushy brown tail, in a long, worn green hunter's coat and high boots, bent forward with a sly grin. She holds a very big, brown, open sack in both hands before her, and in front of its opening one long orange carrot hangs from a string on a short stick.", after: "the same woman with the same face, ears and hair, sitting on the ground inside her own big brown sack, which is tied shut with rope around her neck, so that only her head looks out, with a very sour face, the orange carrot lying beside her."}
+  other:
+    sex: man
+    name: "Poacher with a sack"
+    concept: "A wolfkin man in a hunter's coat, holding a big sack open behind a carrot and waiting for a unicorn."
+    skills:
+    - "creeps up and pulls the sack over him from behind"
+    - "roars so loudly that he jumps into his own sack"
+    after: "He sits in his own sack, which is tied shut around his neck, with a sour face and the carrot beside him."
 - name: Unicorn hair bush
   concept: A hawthorn bush with long silver-white hairs caught in its thorns, shining like moonlight.
   kind: thing

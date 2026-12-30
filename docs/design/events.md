@@ -31,8 +31,10 @@ The design of every event: what writes its words, how one is valued against the 
 **Every event is one of four kinds** (the designer, 2026-12-28: "each event has three catgoeries: MUST, QUEUED, and RANDOM"; "minor events does not apply"). For v6; the final list says it in the field `slot` (E-0553 `slots.py`). At the start of each week the game goes down this list and stops at the first line that gives something:
 
 1. **MUST: everything due this week is shown, and nothing else.** Two at once are both shown, side by side and equally large, and every MUST story carries a red BREAKING stamp, also alone (points 3511, 3519). They never wait. Raiders are coming, the raid hit us, a faction comes to collect, a captive or thrall escapes.
-2. **QUEUED: the first in the queue is shown, one a week.** The rest wait. A building opens, the Embassy opens, a new Prestige tier, a faction's first times (favour, blueprint, recruit, gift), a faction may start raiding us, everything about a conflict or an alliance between factions (brewing, start, end), and the first time ever for each epithet.
-3. **RANDOM: only now is the roll made** (its chance and shares: "The values" above). Most events are these: 5,316 of the list.
+2. **QUEUED: the first in the queue is shown, one a week.** The rest wait. A building opens, the Embassy opens, a new Prestige tier, a faction's first times (favour, blueprint, recruit, gift), a faction may start raiding us, everything about a conflict or an alliance between factions (brewing, start, end), the first time ever for each epithet, and a couple's child: pregnancy, birth and return ([family.md](family.md)).
+3. **RANDOM: only now is the roll made** (its chance and shares: "The values" above). Most events are these: 6,103 of the list. After the star and the side, every event whose trigger is met is equally likely, except that outliers carry a lower weight in the event table: goods, gained or lost, come to 25% of the good (bad) events of every star, and the other outliers are kept to their limits ("Planning new events" below). No reward is rolled (D-1103 point 3984; the limits: point 3979).
+
+**How much of the paper the event takes goes by its stars** (point 4019): half the middle part at 1★, 60% at 2★, all of it at 3★, the same with a black headline at 4★, the whole page beside the right column at 5★: [concept-art.md](concept-art.md) "The paper by the stars of its event".
 
 **MINOR news stands outside this:** as many a week as happen, in the newspaper's left column ("The small news" in Part 2).
 
@@ -83,8 +85,23 @@ The rest, *Claude's* unless a point is named:
   - **Unknowns and recruits span every star**, several a star, from a common Unknown at 1★ to a rare one at 5★.
 - **Many events may give the same reward** (the designer: "its fimne for multiple events to give the same reward, as designed earlier"). An event's variety is its trigger, its cast, its words and its picture; its effect is a row of the reward list at its star, so a new event needs no tuning of its own.
 - **Repeats** (Claude's gaps; the designer: no "once per playthrough"): any event may come again, just not soon: no 1-2★ event again within about 20 weeks, no 3-5★ within about 50. With 100 events a rare star, a repeat there is already rare. About half of each star's list fits any company from week 10, so the early game draws from a wide list.
-- **How the list is written: ideas first, completeness second** (the designer, 2026-12-13: "the way you design events should be a combination of completeness and idea. i.e. dont force events by enforcing "must have event for X", but rather, "ooh, an event like X could be fun / make sense lets put it in""). Each event exists because it is a fun or fitting moment for this world (a cook proud of a stew, two zealots of rival gods at one shrine), never to fill a grid. The reward and trigger lists are a map for spotting gaps and sparking ideas, not a quota: a trigger or a reward with no event is fine, and no event is written just to cover a row.
+- **How the list is written: ideas first, completeness second** (the designer, 2026-12-13: "the way you design events should be a combination of completeness and idea. i.e. dont force events by enforcing "must have event for X", but rather, "ooh, an event like X could be fun / make sense lets put it in""). Each event exists because it is a fun or fitting moment for this world (a cook proud of a stew, two zealots of rival gods at one shrine), never to fill a grid. (Since point 3993 new events are planned in sets, "Planning new events" below; the story of each still has to be such a moment.) The reward and trigger lists are a map for spotting gaps and sparking ideas, not a quota: a trigger or a reward with no event is fine, and no event is written just to cover a row.
 - **Staging** (Claude's): the event system is built with a first batch of about 200 (100 / 40 / 20 / 20 / 20) to playtest how events feel and come; the rest fill to the target with the pool tool (about 100 a call, so a batch repeats nothing), with the designer reading a sample of each star. Pictures: four a event, 4,000 at the target, about $32 on the Batch API; 1-2★ skip the per-image check (art budget by visibility).
+
+### Planning new events: the reward table first, then sets (point 3993)
+
+**Read this before planning any new events.** In 2026 the writers chose each event's reward themselves, and 37 to 54% of the good events from 2★ up gave goods, 33 to 70% of the bad ones took them. The rules that came of it:
+
+1. **The reward table stays balanced.** Before new events are planned, count what the random events of each star give and take (must, queued and small news don't count), and show the designer the table as it is and as it will be with the new ones. No effect is more than **25% of a star's good (or bad) events at 1★, 20% at 2★, about 15% from 3★ up (20% at most)**; 1★ matters least, its effects are small (points 3979, 3982). Friends or lovers are never the only reward from 3★ up.
+2. **New events are planned as sets (categories), not as a number for each share.** A set is one event for each thing of a kind, at named stars: "for each of the 9 factions, one at 2★, 3★ and 4★ that raises its favour". The sets are what the designer reads and settles; the reward table is only the check afterwards (point 3989).
+3. **The effect, side, star and trigger of every event are fixed in the deal, before anybody writes.** A writer never chooses the reward.
+4. **Each event is still a moment that makes sense.** The set says what it gives and for whom; the story is found as an idea is, and the effect comes out of it. A place in a set that has no believable story is told to the designer, never forced.
+5. **New events neither give nor take goods, if at all possible** (point 3983).
+6. **An outlier is weighted down, not rolled for.** All events are equally likely; only an effect over its limit gets a lower weight (point 3984). Run `weights.py` again whenever the list grows.
+7. **A text may be changed to another effect with its picture kept,** when the story, the picture and the effect still fit without a doubt, in all four variants (point 3979).
+8. **Nothing is written before the list of sets is final** (point 3987); then a pilot of about 20 is shown, then the rest.
+
+How: E-0553 `category_page.py` holds the sets and prints the reward table with them in; `weights.py`, the weights; `fill.py`, deal, write, check. The sets of 2026-12-30: E-0553 README, "CATEGORY EVENTS".
 
 ### Faction conflicts are events too
 
@@ -167,9 +184,9 @@ V is in WP. Values at the four tier middles where the paper has the inputs. A pe
 
 | # | Reward (or penalty) | Value V (WP) | T1 / T2 / T3 / T4 | Note |
 |---|---|---|---|---|
-| 1 | **Goods** (qty of one good) | qty × the good's value | — | balance.json's values; a Windfall Cart is 1.5 × M today (3.1 / 9.8 / 20.6 / 43.9) |
+| 1 | **Goods** (qty of one good) | qty × the good's value | — | **not for new events, if at all possible, gained or lost** (D-1103 point 3983); balance.json's values; a Windfall Cart is 1.5 × M today (3.1 / 9.8 / 20.6 / 43.9) |
 | 2 | **Gold** g | g ÷ 10 | — | WP_TO_GOLD |
-| 3 | **A building's output ±x%**, n weeks | x × B × n | 1% of B: 0.02 / 0.05 / 0.12 / 0.37 | its own week for a building off the row |
+| 3 | **A building's output ±x%**, n weeks (multiplies the output after Effectiveness, at any building where people work: point 3985) | x × B × n | 1% of B: 0.02 / 0.05 / 0.12 / 0.37 | its own week for a building off the row |
 | 4 | **A building's Effectiveness ±x points**, n weeks | B × x ÷ (1 + E) × n | +10 pts: 0.17 / 0.38 / 0.67 / 1.26 | E multiplies the base |
 | 5 | **One unit's work ±x%**, n weeks | x × M × n (0 if it works no Job) | +10%: 0.21 / 0.65 / 1.37 / 2.93 | "+10% effectiveness by <merc>" |
 | 6 | **A group's work ±x%** (everyone at one building, one race, the newcomers) | x × M × the units it touches | — | the cast can be one unit or many |
@@ -178,8 +195,12 @@ V is in WP. Values at the four tier middles where the paper has the inputs. A pe
 | 9 | **A good's use ±x%** (one item, not the whole need) | x × that item's week of goods | — | finer than a whole need |
 | 10 | **The weekly quest's gold ±x%** | x × the quest's gold part | — | the gold half of R43's loot (the loot block's "Gold") |
 | 11 | **The weekly quest's rewards ±x%** (loot budget) | x × the loot part | +10%: 0.26 / 2.5 / 8.6 / 40.1 | loot block, at Lv 3 / 9 / 14 / 19 |
-| 12 | **Quest foes ±x% with rewards ±x%** | 0 answered; −Q if it keeps the squad home | — | R117 |
-| 13 | **The squad starts at s HP** (Dread Fog) | priced by its pay rise, as R117 | — | |
+| 12 | **All quests: foes +x% and rewards +x%** (Blood Moon: +40% both) | 0 answered; −Q if it keeps the squad home | — | R117; 2★ bad (D-1103 point 3974), a 5★ lasts 4 weeks |
+| 13 | **All quests: the squad starts at half health, rewards +100%** (Dread Fog) | priced by its pay rise, as R117 | — | 2★ bad (point 3974), a 5★ lasts 4 weeks |
+| 41 | **A land in danger: quests in one land, foes +25% and rewards +25%** | as row 12, for that land's cards | — | 2★ bad (point 3971); the board surely has a card there (point 1012) |
+| 42 | **A land's good week: quests in one land, gold +40%** | x × the quest's gold part, if the squad goes there | — | 2★ good (point 3971); the board surely has a card there; 40% as every 2★ rise of a quest's gold (*Claude's;* it was 25% at 1½★). From point 3989: one event for each of the 14 kinds of land at 2★, 3★ and 4★, and so for row 41; the game names one of the 44 lands of that kind |
+| 43 | **A faction's region: quests there give extra favour with that faction** | the extra favour ÷ 0.5, if the squad goes there | — | 2★, 3★, 4★ good, one for each of the 9 factions (point 3989); at least one card of the week is there, sure; the size is still to set |
+| 44 | **All of the week's quests come from one faction** | 0 answered | — | 2★ good, one for each of the 9 factions (point 3989) |
 | 14 | **A free Healing potion** at star s | its gold ÷ 10: 2 / 7.4 / 28 / 105 / 394 at 1-5★ | the tier's own star (mine: the star a down deals on the weekly quest): T1 1½★ 3.8 (35% of C), T2 3★ 28 (33%), T3 3½★ 54 (19%), T4 4½★ 204 (24%) | at the tier's top star a potion is a 5★ event; a common potion event gives a potion two or three stars below |
 | 15 | **A free Skill XP item** | its R66 value (the easy reward at its level × the form's scale: Specific 3.39, Random 4.41, Generic 2.46) | from the loot tables | |
 | 16 | **Raise / Add / Annul a skill, Reroll an attack, Attribute trade** | their R66 item value | from Lv 11 / 16 | permanent gains: allowed as gifts (like an Unknown) |
@@ -228,7 +249,7 @@ A good trigger is **visible**: the unit's card already shows it, a chip or a fac
 | **Mood trait** (4) | Depressive, Pessimist, Optimist, Sanguine |
 | **Race** (9) | northerner, westerner, easterner, southerner, wolfkin, catfolk, elf, dragonkin, orc |
 | **Archetype** (152) | the voice archetypes (sweetheart, gentle giant, workaholic, hot-blooded …) |
-| **A thrall's disposition** | the 34 of [archetypes.md](archetypes.md): who they still are (Defiant, Docile, Protector, Snitch, Oathbound, Still in charge …) and what being held made of them (Broken will, Content in slavery, Longing, Violent …). A new one gets about four events; Protector, a common one, nine (points 3820, 3821) |
+| **A thrall's disposition** | the 31 (points 4044, 4045) of [archetypes.md](archetypes.md): who they still are (Defiant, Docile, Protector, Snitch, Oathbound, Still in charge …) and what being held made of them (Content in slavery, Longing, Brainwashed by a spell, Violent …). A new one gets about four events; Protector, a common one, nine (points 3820, 3821) |
 | **Level, stars, a skill's level** | "a 5★ smith", "the newest Lv 1", a skill at its cap |
 | **Morale or Terror state** | high, held at its cap, a need unmet, a moodlet held (Raided, Homesick) |
 | **Time in the company** | a newcomer (under 4 weeks), N weeks in, a year in (today's "A year with the company"), the only one of its race 12+ weeks in (Homesick today) |
@@ -274,6 +295,10 @@ A good trigger is **visible**: the unit's card already shows it, a chip or a fac
 #### Life events, weddings among them
 
 The relationships system (D-1123) already makes the milestones: engaged, the wedding's week, divorced, kin born into chains. They post as notices today ("the wedding the headline"). Under this design they are caused events, outside the roll, priced like the rest. A wedding is a Morale event (0 WP); a gift with it (the company's feast, a +x% week) is priced by part 2. They need their cast (the two units), their location (sprites on location, below) and their AI flavor line.
+
+#### Weddings, pregnancy, birth and the child's return (v6, points 3998, 4001, 4007)
+
+**The core document: [family.md](family.md).** QUEUED events, set off by the count of weeks, never by the roll: 81 for a pregnancy (father's people × mother's people), 18 for a birth, 9 for the first birthday (the child is sent to their own people's land), 18 for the return as a grown merc of 20; and 45 for a wedding (one a pair of peoples, four stories each), the mercs' and the player's alike. **Marriage is for mercs only, never a thrall.** **Kin never have romance: no event that makes lovers or needs a couple is cast with two people who are kin, and never with the avatar.**
 
 ---
 
@@ -438,7 +463,7 @@ What surely follows from what the player did or the week brought: a building sta
 - **The effect's size follows from the story.** What happened must plainly bring or cost that much, that week: a week of lost sleep halves a week's work; one roll in the snow does not.
 - **Triggers:** zero to three, each a row of "Every trigger", with the game's own names (backgrounds, personalities, races, mood traits, buildings, biomes, factions as `{faction}` and `{other}`). Each category keeps to its own kind of trigger.
 - **Effects:** one or two rows of the reward list, together worth the star as a share of the company's week: 1★ up to 4.5% (aim 3%), 2★ 4-8.5% (6%), 3★ 8.5-17% (12%), 4★ 17-35% (25%), 5★ 35-70% (50%). The rows are sized by "The row values used throughout". Row 34 is 1-2★ only, and row 40 is 2-3★ only.
-- **Cast:** `A`, `A+B`, `nobody named` or `nobody in the picture`. The four variations follow the four versions table above, in its order, and {A} and {B} take the he or she of their version. Everyone else is named by what they are (the guards, the cook, two buyers), never by gender. Everyone is an adult: no children in any text. `roles` says who {A} and {B} can be: merc or thrall, merc, thrall, or free merc.
+- **Cast:** `A`, `A+B`, `nobody named` or `nobody in the picture`. The four variations follow the four versions table above, in its order, and {A} and {B} take the he or she of their version. Everyone else is named by what they are (the guards, the cook, two buyers), never by gender. Everyone is an adult: no children in any text. `roles` says who {A} and {B} can be: merc or thrall, merc, thrall, or free merc. **The one exception: the family events** ([family.md](family.md); point 4017), where a birth and a first birthday have a baby, wrapped up in somebody's arms.
 - **The general line:** one plain line of 6-18 words, true of all four variations. The in-game AI is given it to retell.
 - **Card text:** titles two to five words, unique in the whole table; text 15-40 words; no numbers in figures; no game terms (Morale, Terror, XP and the like).
 - **Tone is the writer's own,** varied across the batch. Only the slots are dealt: never a place, plot kind or tone (point 1742).

@@ -28,3 +28,8 @@ C = {
 "Moving scarecrow": ("A scarecrow on a pole, its old coat bulging with live locusts, its straw arms swinging a rusty pitchfork in a wide sweep.", "The scarecrow hangs limp and thin on its pole, the pitchfork on the ground.", 1.5, "figure"),
 "Drift of dead locusts": ("A drift of dead brown locusts, higher than a person, filling the whole space between two stone gateposts.", "The two stone gateposts stand free, with a clear path between two heaps of dead locusts.", 1.6),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Farmer in a harness": ("A tall, strong wolfkin woman in a farmer's patched blouse and long skirt, sitting on the ground in the leather harness of her own iron plough and staring sadly at her empty hands.", 'A tall, strong wolfkin woman in a patched blouse and long skirt stands beside the iron plough with a broad smile, her sleeves rolled up, the harness thrown over her shoulder.', None),
+ "Greedy seed dealer": ('A smug, handsome man with slick blond hair and a trim moustache, in a fine green coat, sitting on a wheelbarrow full of seed sacks and biting on a gold coin.', 'A man with slick blond hair and a trim moustache sits in the wheelbarrow, stuffed up to his neck into a sack and roped to the handles, glaring.', None),
+}

@@ -28,3 +28,8 @@ C = {
 "Moon dancer with sickles": ("A wolfkin woman in a flowing white dress, whirling in a dream with closed eyes. The two bone sickles in her hands slash wildly all around her.", "She stands still and blinks in surprise, her hands empty. The two sickles lie on the ground beside her.", None),
 "Web of bone charms": ("Two tall standing stones, the whole gap between them closed by a thick wall of knotted cords and bone charms. Blue sparks jump all over it.", "The two stones stand with nothing between them. The cords and charms lie in a heap on the ground, without sparks.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Werewolf with chewed boots": ('A tall, strong wolfkin woman, a werewolf in a torn shirt and torn trousers, sitting on a stone and hanging her head in shame. In front of her lies a heap of chewed boots.', 'A tall, strong wolfkin woman, a werewolf in a torn shirt and torn trousers, sits on a stone with a wide, toothy grin and hugs a big bone. A heap of chewed boots still lies in front of her.', None),
+ "Charm-tying bone witch": ('A lean, striking wolfkin man in dark trousers and a cloak of black feathers, sitting on a rock with a sly smile. He ties bone charms to a long wooden pole.', 'A lean wolfkin man in dark trousers and a cloak of black feathers kneels scowling beside a rock, a long wooden pole across his shoulders. Both his wrists are roped to it, and bone charms hang down from it.', None),
+}

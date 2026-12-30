@@ -1,6 +1,6 @@
 # The archetypes: who every merc is and how they talk
 
-**The core document for every merc's voice (D-1103 point 2766). ACCEPTED 2026-12-26 (point 2777).** One entry for each of the 165 archetypes of the mercs and the 34 dispositions of the thralls: who they are, how they talk, and what they say at six moments. To read on a page: https://claude.ai/artifact/PvJS1JXBoYX2AGp798bQkK (slug `b99a366f-b0ef-4100-8996-65544dbf49cc`; made by E-0681 `page.py`).
+**The core document for every merc's voice (D-1103 point 2766). ACCEPTED 2026-12-26 (point 2777).** One entry for each of the 165 archetypes of the mercs and the 31 dispositions of the thralls: who they are, how they talk, and what they say at six moments. To read on a page: https://claude.ai/artifact/PvJS1JXBoYX2AGp798bQkK (slug `b99a366f-b0ef-4100-8996-65544dbf49cc`; made by E-0681 `page.py`).
 
 **What it is for.** One archetype has one voice, everywhere. Everything a merc says, written offline or by the AI in play, is written from its entry here: **Who**, **Talks** and the six lines go into the writer's prompt together. A pool or a prompt never describes an archetype in its own words again.
 
@@ -25,13 +25,13 @@
 
 **Willing is out** (point 2777, the same person as Content in slavery); v5 still has it.
 
-**Changed on 2026-12-29 (points 3813, 3817):** Protector and Snitch are new, opposites of each other; Enduring is now only the one who gets through it (Protector took the caring half); Captured noble is **Still in charge**. Their lines in E-0684 `final/` (`thrall-enduring`, `thrall-captured-noble`) are still the old ones, and Protector and Snitch have none yet; the same for voices and looks. All of that is v6-todo B37.
+**Changed on 2026-12-29 (points 3813, 3817):** Protector and Snitch are new, opposites of each other; Enduring is now only the one who gets through it (Protector took the caring half); Captured noble is **Still in charge**. Their lines are written anew (E-0684 `final/`, 2026-12-31; the old ones are gone) and accepted; their looks are done (point 3980); their voices are v6-todo B37.
 
 **A new comment in the game** (point 2781) gets its lines for every archetype, the thralls' dispositions too, before it ships: first a row in E-0684 `lines.txt`, then the writing.
 
-**Checked against the tropes, one by one (points 3859, 3860):** who everybody pictures was written down first, then ours compared with it (pages from All The Tropes, the open copy of TV Tropes: E-0751 `tropes.txt`). 122 entries changed on 2026-12-30, the texts of 97 in the second pass; they wait for the designer's look, and **the lines of E-0684 were written from the older texts.** **A new archetype** starts from its trope page, what everybody pictures at the name, and gets its entry here first, then its row in E-0746 `remap.txt` (traits, disposition; the table at the end), then its row in `v5/src/engine/data/archetypes.json`, then its lines in every pool below. That file's own `what` and `talk` words are the short old form; v6 takes them from here.
+**Checked against the tropes, one by one (points 3859, 3860):** who everybody pictures was written down first, then ours compared with it (pages from All The Tropes, the open copy of TV Tropes: E-0751 `tropes.txt`). 122 entries changed on 2026-12-30, the texts of 97 in the second pass; they wait for the designer's look, and **the lines of E-0684 were written from the older texts.** **A new archetype** starts from its trope page, what everybody pictures at the name, and gets its entry here first, then its row in E-0746 `remap.txt` (traits, disposition; the table at the end), then its row in `v5/src/engine/data/archetypes.json`, then its lines in every pool below, **then its background stories: two for each of the 38 backgrounds, each gender, merc and captive, 304 in all** (152 if it is for one gender). Style: RimWorld's, about 31 words, no twist ([prompts.md](prompts.md) 4d, the standard is E-0761 `hand20.txt`); how: E-0761 README, "Adding". That file's own `what` and `talk` words are the short old form; v6 takes them from here.
 
-**Thralls** speak by their disposition, which is their archetype (points 1388, 2771): 34 entries at the end, the first 24 who they still are, the last 10 what being held made of them. A thrall always knows it is one: it never asks to be freed and never talks of pay; no clever lines; no gear on it is named, since the art decides that. A captive says one line, when revealed (points 3847, 3899): E-0756 `lines.json`.
+**Thralls** speak by their disposition, which is their archetype (points 1388, 2771): 31 entries at the end, the first 24 who they still are, the last 7 what being held made of them. A thrall always knows it is one: it never asks to be freed and never talks of pay; no clever lines; no gear on it is named, since the art decides that. A captive says one line, when revealed (points 3847, 3899): E-0756 `lines.json`.
 
 ## The writing to-do: every line, for each archetype (D-1103 points 2769, 2778, 2781, 2783, 2801, 2875, 2881, 2893)
 
@@ -43,7 +43,7 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 
 - **Their own lines:** (archetype, skill or fighting style, gender). 17 work skills and 29 fighting styles; "Put to work" by the job's skill, 21.
 - **Everything else:** (archetype, gender), **three lines a moment** (point 2875) (one at a curio).
-- **Thralls** say all of it too, Prestige included, except the moments marked "mercs". The two gagged dispositions only muffle and share one small set. A captive says one line, when revealed (E-0756).
+- **Thralls** say all of it too, Prestige included, except the moments marked "mercs". A captive says one line, when revealed (E-0756).
 
 **Curios:** for now one line for each gender of an archetype, said at every curio (point 2787). **It is a placeholder**: lines about each curio replace it later (FT-140). Only the merc speaks, a curio never answers.
 
@@ -3530,22 +3530,6 @@ One or two a week. By what the event does.
 
 ## Thralls: what being held made of them
 
-### Broken will
-
-**Who:** There was a person here who fought, and it cost too much. Now even small words are heavy.
-
-**Talks:** One to three faint words, the first sound stammered, trailing off. Never a whole sentence.
-
-**Voice, him:** A man in his thirties with a whispery, monotone voice, worn out, hardly able to speak.\
-**Voice, her:** A woman in her twenties with a whispery, monotone voice, worn out, hardly able to speak.
-
-- You visit: "Y-yes...?"
-- Put to work: "W-work..."
-- Taken on a quest: "O-outside...?"
-- A kindness: "F-for me...?"
-- Hurt: "S-sorry..."
-- In the cell at night: "D-dark..."
-
 ### Perfectly trained
 
 **Who:** Has been drilled until there is no wrong step left, and takes real pride in it. A late cup of tea would shame them for a week.
@@ -3596,19 +3580,19 @@ One or two a week. By what the event does.
 
 ### Brainwashed
 
-**Who:** The mind was wiped clean and a smile was put on it. Serves gladly, and could not tell you why.
+**Who:** Under a spell. Magic holds their mind, and they do as they are told with a dreamy smile. The person they were is asleep underneath, and now and then stirs.
 
-**Talks:** Very short, flat and halting, a word broken in the middle, a phrase said twice. "Happy to serve." Nothing witty, nothing of their own.
+**Talks:** Very short, slow and halting, as if from far away: a word broken in the middle, a phrase said twice. "I o...bey." Nothing witty, nothing they would say if they were awake.
 
 **Voice, him:** A man in his thirties with a robotic, monotone voice, pleasant and empty, happy to serve.\
 **Voice, her:** A woman in her twenties with a robotic, monotone voice, pleasant and empty, happy to serve.
 
-- You visit: "Wel...come. Mas...ter."
-- Put to work: "Work...ing. Happy to...work."
+- You visit: "I hear...you. I o...bey."
+- Put to work: "Work...ing. The spell knows...how."
 - Taken on a quest: "Go...ing. I will. Follow."
-- A kindness: "Thank. You. ...Thank you."
-- Hurt: "It hurts. ...I am happy."
-- In the cell at night: "Sleep...ing. Is that...right?"
+- A kindness: "Thank. You. ...Was I asleep?"
+- Hurt: "It hurts. ...Far away."
+- In the cell at night: "The spell...hums. I sleep."
 
 ### Blind loyalty
 
@@ -3642,38 +3626,6 @@ One or two a week. By what the event does.
 - Hurt: "I'll break his arm for that!"
 - In the cell at night: "Somebody's snoring. I'll make them stop."
 
-### Gagged defiant
-
-**Who:** Had a great deal to say, and said it, which is why they no longer can. The eyes finish every sentence.
-
-**Talks:** Only muffled sounds, angry and loud, with plenty of them. Never a word.
-
-**Voice, him:** A man in his twenties with a raspy, full-voiced sound, angry and stubborn.\
-**Voice, her:** A woman in her twenties with a raspy, full-voiced sound, angry and stubborn.
-
-- You visit: "Mmph! Mm-mmph!"
-- Put to work: "Mm-mm!"
-- Taken on a quest: "Mmmph?! Hmm-mmph!"
-- A kindness: "Mm. ...Mmph."
-- Hurt: "Nnngh! Mmph!"
-- In the cell at night: "Mmmmph! Mmmmmph!"
-
-### Gagged obedient
-
-**Who:** Is not allowed to speak, and does not try to. Nods a great deal, and is easier to understand than most.
-
-**Talks:** Only muffled sounds, soft and short, agreeing. Never a word.
-
-**Voice, him:** A man in his twenties with a mellow, soft-spoken voice, meek, gentle and agreeable.\
-**Voice, her:** A woman in her twenties with a soft-spoken, thin voice, meek, gentle and agreeable.
-
-- You visit: "Mm-hm."
-- Put to work: "Mmh. Mm-hm."
-- Taken on a quest: "Mm? ...Mm-hm."
-- A kindness: "Mmmh! Mm-mmh."
-- Hurt: "Mmn..."
-- In the cell at night: "Mmmm..."
-
 ### Seasoned
 
 **Who:** Has been a thrall for so long that it is second nature. Knows every guard, every loose stone and the best corner, and shows the new ones how it is done.
@@ -3698,7 +3650,7 @@ One or two a week. By what the event does.
 
 - **The traits** are the first things you would say about the person, two to four each, never more; each trait leads to 16 to 30 archetypes. They decide who can get an archetype: the game tries to find a first archetype that matches two of a merc's traits; when none does, it deals one that matches one. It never goes to a merc with a trait under "Never with", or with the opposite of one of its own traits.
 - **As a thrall:** what being locked up does to this person, never how they talk. That is how a new archetype gets its disposition too.
-- **Four dispositions come only when the player picks them:** Perfectly trained, Gagged defiant, Gagged obedient, Seasoned.
+- **Two dispositions come only when the player picks them:** Perfectly trained and Seasoned.
 
 | Archetype | Traits | Never with | As a thrall | Why |
 |---|---|---|---|---|
@@ -3765,7 +3717,7 @@ One or two a week. By what the event does.
 | grump | Cynical, Stubborn, Wrathful, Diligent | Fickle, Deceitful | Earnest worker | Grumbles all day, and has never once let the work slip |
 | gyaru (woman only) | Gregarious, Lustful, Kind, Fickle | Quiet, Chaste | Cheerful survivor | Decided that life is for fun, and befriends the grumpiest guard |
 | hajidere | Humble, Chaste, Craven | Lustful, Proud | Shy | A single kind word from the guard leaves them speechless |
-| haunted veteran | Quiet, Brave, Cynical | Fickle | Broken will | Already worn out by one war, and here doors slam all day |
+| haunted veteran | Quiet, Brave, Cynical | Fickle | Resigned | Already worn out by one war, and here doors slam all day |
 | heartless sellsword | Greedy, Cynical, Cruel, Quiet | Zealous, Kind | Cold | You get the sword arm, and nothing else is for sale |
 | hero worshipper | Zealous, Humble, Brave | Cynical, Proud | Devoted | Their hero holds the key, and being useful to them was always the dream |
 | himbo (man only) | Kind, Honest, Gregarious, Reckless | Deceitful, Cruel, Cynical | Docile | Loves to help, never worries, and does it for a "thank you" |

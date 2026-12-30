@@ -188,8 +188,7 @@ E-0718, the first 107 towards a hundred (point 3339); the designer picked ten. T
 | the Worst Week | Was knocked out, lost the quest and was left by the one they love, all in one week |
 | the Slavers’ Mistake | A thrall struck down the Nightmare boss of the Slavers |
 | Could Have Opened the Gate | A thrall beat raiders at the fort as the last one standing |
-| Mmf! | A gagged thrall passed a Negotiation check on a Nightmare quest |
-| Something Woke Up | A thrall with a broken will struck down a Nightmare boss |
+| Something Woke Up | A thrall under the Brainwashed spell struck down a Nightmare boss |
 | the Mouse Roared | A shy or fearful thrall passed an Intimidation check on a Nightmare quest |
 | Taking Orders from a Thrall | A thrall passed a Leadership check on a Nightmare quest |
 | the Keeper’s Keeper | A thrall won a Nightmare quest after the merc who keeps the thralls in line was knocked out beside them |

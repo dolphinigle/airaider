@@ -62,8 +62,8 @@ The method holds and the designer accepted it for the buildings (point 3915): tw
 
 ## Next
 
-- **In the game's media:** all 34 rooms, `v6/fort/cloth` (`cloth.json` says how to draw them), written by `export_cloth.py`.
-- Season pictures: 14 of these rooms have a winter one (`pasture-t4` spring and autumn too); they need the same two paintings before their cloth can move.
+- **In the game's media:** 44 pictures: 32 rooms and 12 of them in another season, `v6/fort/cloth` (`cloth.json` says how to draw them), written by `export_cloth.py`.
+- **Season pictures (point 4002): 24 drawn for 12 rooms (`todo-season.txt`), 30 December, ACCEPTED ("looks good") and in the game's files.** `season.py` takes the usual room's list of cloth and has Haiku look at each piece in the season's picture; then `go-season.sh` draws, cuts and has Haiku see them move. None BAD, a dozen or so flaws seen only close up; whole rooms: all 12 good. `laundry-t1-winter` drops out: its washing is frozen stiff. Each has its own entry in `cloth.json` (`<room>-winter` ..); a season picture without one hangs still. The Ports' two are opened to the sky by `portgame.py` as the usual ones.
 - Quest rooms: only one named by the designer, or one great sail or flag as the picture's subject.
 
 ## The Port's weather, two more rooms with the player's flag, great flags in quest rooms (points 3917, 3926; 30 December 2026)

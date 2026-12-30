@@ -1,0 +1,2852 @@
+{
+"aesthete": {
+"mw": [
+"temple dancer",
+"funeral priestess"
+],
+"mm": [
+"relic keeper",
+"hymn master"
+],
+"cw": [
+"high priestess",
+"temple sweeper"
+],
+"cm": [
+"cathedral canon",
+"bell-ringer"
+]
+},
+"affably evil": {
+"mw": [
+"cult leader",
+"wedding priestess"
+],
+"mm": [
+"reaper",
+"village priest"
+],
+"cw": [
+"inquisitor",
+"harvest priestess"
+],
+"cm": [
+"sacrifice priest",
+"confessor"
+]
+},
+"airhead": {
+"mw": [
+"shrine maiden",
+"doomsayer"
+],
+"mm": [
+"flame keeper",
+"wandering preacher"
+],
+"cw": [
+"oracle",
+"temple lamplighter"
+],
+"cm": [
+"temple acolyte",
+"sea priest"
+]
+},
+"aloof prince": {
+"mm": [
+"sun priest",
+"talisman priest"
+],
+"cm": [
+"moon priest",
+"army chaplain"
+]
+},
+"ambitious": {
+"mw": [
+"nun",
+"false prophet"
+],
+"mm": [
+"bishop",
+"cult recruiter"
+],
+"cw": [
+"temple priestess",
+"cultist"
+],
+"cm": [
+"shrine keeper",
+"court priest"
+]
+},
+"ancient one": {
+"mw": [
+"reaper",
+"shrine keeper"
+],
+"mm": [
+"dragon priest",
+"vigil keeper"
+],
+"cw": [
+"oracle",
+"nun"
+],
+"cm": [
+"living saint",
+"sacred grove keeper"
+]
+},
+"bad boy": {
+"mm": [
+"street preacher",
+"exorcist"
+],
+"cm": [
+"cultist",
+"wedding priest"
+]
+},
+"bard": {
+"mw": [
+"funeral mourner",
+"wandering preacher"
+],
+"mm": [
+"hymn master",
+"doomsayer"
+],
+"cw": [
+"temple singer",
+"omen reader"
+],
+"cm": [
+"bell-ringer",
+"army chaplain"
+]
+},
+"beast friend": {
+"mw": [
+"snake priestess",
+"village priestess"
+],
+"mm": [
+"spring keeper",
+"relic bearer"
+],
+"cw": [
+"shrine maiden",
+"dragon priestess"
+],
+"cm": [
+"harvest priest",
+"beggar-priest"
+]
+},
+"berserker": {
+"mw": [
+"war priestess",
+"temple healer"
+],
+"mm": [
+"temple drummer",
+"confessor"
+],
+"cw": [
+"flame keeper",
+"high priestess"
+],
+"cm": [
+"talisman priest",
+"volcano priest"
+]
+},
+"big brother": {
+"mm": [
+"temple priest",
+"ship's chaplain"
+],
+"cm": [
+"funeral priest",
+"shrine keeper"
+]
+},
+"bimbo": {
+"mw": [
+"sun priestess",
+"cultist"
+],
+"cw": [
+"shrine maiden",
+"relic keeper"
+]
+},
+"blind loyalist": {
+"mw": [
+"nun",
+"cult recruiter"
+],
+"mm": [
+"inquisitor",
+"temple lamplighter"
+],
+"cw": [
+"god's vessel",
+"temple sweeper"
+],
+"cm": [
+"cultist",
+"censer bearer"
+]
+},
+"blood knight": {
+"mw": [
+"exorcist",
+"harvest priestess"
+],
+"mm": [
+"army chaplain",
+"missionary"
+],
+"cw": [
+"reaper",
+"temple dancer"
+],
+"cm": [
+"shrine guardian",
+"fire walker"
+]
+},
+"blunt": {
+"mw": [
+"oracle",
+"wedding priestess"
+],
+"mm": [
+"confessor",
+"street preacher"
+],
+"cw": [
+"high priestess",
+"temple healer"
+],
+"cm": [
+"village priest",
+"prophet"
+]
+},
+"boisterous bruiser": {
+"mw": [
+"bell-ringer",
+"abbess"
+],
+"mm": [
+"festival priest",
+"ship's chaplain"
+],
+"cw": [
+"storm priestess",
+"relic keeper"
+],
+"cm": [
+"temple drummer",
+"village priest"
+]
+},
+"born leader": {
+"mw": [
+"army chaplain",
+"shrine maiden"
+],
+"mm": [
+"cult leader",
+"rain priest"
+],
+"cw": [
+"abbess",
+"flame keeper"
+],
+"cm": [
+"high priest",
+"beggar-priest"
+]
+},
+"braggart": {
+"mw": [
+"dragon priestess",
+"living saint"
+],
+"mm": [
+"wandering preacher",
+"talisman priest"
+],
+"cw": [
+"exorcist",
+"sea priestess"
+],
+"cm": [
+"false prophet",
+"fire walker"
+]
+},
+"brainwashed": {
+"mw": [
+"cultist",
+"temple lamplighter"
+],
+"mm": [
+"temple acolyte",
+"doomsayer"
+],
+"cw": [
+"nun",
+"star priestess"
+],
+"cm": [
+"sacrifice priest",
+"temple singer"
+]
+},
+"bully": {
+"mw": [
+"inquisitor",
+"shrine keeper"
+],
+"mm": [
+"alms collector",
+"temple priest"
+],
+"cw": [
+"moon priestess",
+"cult recruiter"
+],
+"cm": [
+"sacristan",
+"army chaplain"
+]
+},
+"by-the-book": {
+"mw": [
+"funeral priestess",
+"exorcist"
+],
+"mm": [
+"sacristan",
+"oracle"
+],
+"cw": [
+"temple treasurer",
+"shrine maiden"
+],
+"cm": [
+"reaper",
+"wedding priest"
+]
+},
+"casanova": {
+"mw": [
+"wandering preacher",
+"moon priestess"
+],
+"mm": [
+"confessor",
+"missionary"
+],
+"cw": [
+"temple singer",
+"sea priestess"
+],
+"cm": [
+"temple priest",
+"funeral mourner"
+]
+},
+"chatterbox": {
+"mw": [
+"oracle",
+"bell-ringer"
+],
+"mm": [
+"street preacher",
+"vigil keeper"
+],
+"cw": [
+"nun",
+"confessor"
+],
+"cm": [
+"relic keeper",
+"harvest priest"
+]
+},
+"chuunibyou": {
+"mw": [
+"cultist",
+"spring keeper"
+],
+"mm": [
+"exorcist",
+"village priest"
+],
+"cw": [
+"talisman priestess",
+"almoner"
+],
+"cm": [
+"doomsayer",
+"dragon priest"
+]
+},
+"chuunibyou hero": {
+"mw": [
+"sun priestess",
+"shrine maiden"
+],
+"mm": [
+"flame keeper",
+"prophet"
+],
+"cw": [
+"god's vessel",
+"omen reader"
+],
+"cm": [
+"army chaplain",
+"temple sweeper"
+]
+},
+"chuunibyou villain": {
+"mw": [
+"cult leader",
+"temple healer"
+],
+"mm": [
+"cultist",
+"harvest priest"
+],
+"cw": [
+"high priestess",
+"wedding priestess"
+],
+"cm": [
+"volcano priest",
+"almoner"
+]
+},
+"cloudcuckoolander": {
+"mw": [
+"dream priestess",
+"relic keeper"
+],
+"mm": [
+"oracle",
+"bell-ringer"
+],
+"cw": [
+"omen reader",
+"wandering preacher"
+],
+"cm": [
+"star priest",
+"village priest"
+]
+},
+"consummate professional": {
+"mw": [
+"reaper",
+"nun"
+],
+"mm": [
+"talisman priest",
+"funeral priest"
+],
+"cw": [
+"exorcist",
+"temple lamplighter"
+],
+"cm": [
+"inquisitor",
+"spring keeper"
+]
+},
+"control freak": {
+"mw": [
+"abbess",
+"doomsayer"
+],
+"mm": [
+"festival priest",
+"temple treasurer"
+],
+"cw": [
+"flame keeper",
+"temple dancer"
+],
+"cm": [
+"high priest",
+"rain priest"
+]
+},
+"cool guy/girl": {
+"mw": [
+"shrine maiden",
+"fire walker"
+],
+"mm": [
+"reaper",
+"ship's chaplain"
+],
+"cw": [
+"snake priestess",
+"temple drummer"
+],
+"cm": [
+"exorcist",
+"temple singer"
+]
+},
+"country soul": {
+"mw": [
+"harvest priestess",
+"shrine keeper"
+],
+"mm": [
+"village priest",
+"relic bearer"
+],
+"cw": [
+"rain priestess",
+"nun"
+],
+"cm": [
+"sacred grove keeper",
+"bishop"
+]
+},
+"coward": {
+"mw": [
+"exorcist",
+"temple acolyte"
+],
+"mm": [
+"army chaplain",
+"sea priest"
+],
+"cw": [
+"dragon priestess",
+"shrine maiden"
+],
+"cm": [
+"festival priest",
+"sacristan"
+]
+},
+"crusader": {
+"mw": [
+"war priestess",
+"missionary"
+],
+"mm": [
+"inquisitor",
+"temple healer"
+],
+"cw": [
+"sun priestess",
+"army chaplain"
+],
+"cm": [
+"wandering preacher",
+"shrine guardian"
+]
+},
+"crybaby": {
+"mw": [
+"funeral mourner",
+"oracle"
+],
+"mm": [
+"wedding priest",
+"doomsayer"
+],
+"cw": [
+"reaper",
+"temple singer"
+],
+"cm": [
+"funeral priest",
+"flame keeper"
+]
+},
+"curmudgeon": {
+"mw": [
+"temple priestess",
+"omen reader"
+],
+"mm": [
+"bell-ringer",
+"confessor"
+],
+"cw": [
+"abbess",
+"temple sweeper"
+],
+"cm": [
+"relic keeper",
+"prison chaplain"
+]
+},
+"cynic": {
+"mw": [
+"false prophet",
+"nun"
+],
+"mm": [
+"prison chaplain",
+"exorcist"
+],
+"cw": [
+"high priestess",
+"alms collector"
+],
+"cm": [
+"pardon seller",
+"cultist"
+]
+},
+"daddy": {
+"mm": [
+"temple priest",
+"army chaplain"
+],
+"cm": [
+"bishop",
+"shrine keeper"
+]
+},
+"dandere": {
+"mw": [
+"oracle",
+"temple sweeper"
+],
+"mm": [
+"temple lamplighter",
+"wandering preacher"
+],
+"cw": [
+"shrine maiden",
+"confessor"
+],
+"cm": [
+"talisman priest",
+"temple singer"
+]
+},
+"deadpan snarker": {
+"mw": [
+"reaper",
+"harvest priestess"
+],
+"mm": [
+"funeral priest",
+"prophet"
+],
+"cw": [
+"cultist",
+"bell-ringer"
+],
+"cm": [
+"inquisitor",
+"wedding priest"
+]
+},
+"death seeker": {
+"mw": [
+"volcano priestess",
+"shrine keeper"
+],
+"mm": [
+"plague priest",
+"vigil keeper"
+],
+"cw": [
+"flame keeper",
+"sin eater"
+],
+"cm": [
+"storm priest",
+"doomsayer"
+]
+},
+"delinquent": {
+"mw": [
+"shrine maiden",
+"street preacher"
+],
+"mm": [
+"cultist",
+"temple sweeper"
+],
+"cw": [
+"talisman priestess",
+"abbess"
+],
+"cm": [
+"bell-ringer",
+"temple acolyte"
+]
+},
+"deredere": {
+"mw": [
+"sun priestess",
+"cult recruiter"
+],
+"mm": [
+"festival priest",
+"temple acolyte"
+],
+"cw": [
+"village priestess",
+"temple dancer"
+],
+"cm": [
+"missionary",
+"funeral priest"
+]
+},
+"disciplinarian": {
+"mw": [
+"abbess",
+"temple treasurer"
+],
+"mm": [
+"hymn master",
+"army chaplain"
+],
+"cw": [
+"inquisitor",
+"rain priestess"
+],
+"cm": [
+"high priest",
+"shrine keeper"
+]
+},
+"doormat": {
+"mw": [
+"nun",
+"almoner"
+],
+"mm": [
+"relic bearer",
+"sin eater"
+],
+"cw": [
+"god's vessel",
+"shrine keeper"
+],
+"cm": [
+"temple priest",
+"cultist"
+]
+},
+"drunkard": {
+"mw": [
+"oracle",
+"wedding priestess"
+],
+"mm": [
+"village priest",
+"ship's chaplain"
+],
+"cw": [
+"moon priestess",
+"relic keeper"
+],
+"cm": [
+"beggar-priest",
+"abbot"
+]
+},
+"dumb muscle": {
+"mw": [
+"bell-ringer",
+"temple healer"
+],
+"mm": [
+"shrine guardian",
+"omen reader"
+],
+"cw": [
+"temple drummer",
+"dragon priestess"
+],
+"cm": [
+"relic bearer",
+"doomsayer"
+]
+},
+"earnest rookie": {
+"mw": [
+"temple acolyte",
+"talisman priestess"
+],
+"mm": [
+"exorcist",
+"temple lamplighter"
+],
+"cw": [
+"reaper",
+"nun"
+],
+"cm": [
+"missionary",
+"flame keeper"
+]
+},
+"empty one": {
+"mw": [
+"funeral mourner",
+"cult leader"
+],
+"mm": [
+"confessor",
+"reaper"
+],
+"cw": [
+"oracle",
+"wedding priestess"
+],
+"cm": [
+"inquisitor",
+"village priest"
+]
+},
+"envious one": {
+"mw": [
+"shrine maiden",
+"alms collector"
+],
+"mm": [
+"false prophet",
+"temple singer"
+],
+"cw": [
+"temple dancer",
+"relic keeper"
+],
+"cm": [
+"cathedral canon",
+"wandering preacher"
+]
+},
+"femme fatale": {
+"mw": [
+"snake priestess",
+"funeral priestess"
+],
+"cw": [
+"cult leader",
+"nun"
+]
+},
+"flatterer": {
+"mw": [
+"high priestess",
+"wedding priestess"
+],
+"mm": [
+"court priest",
+"cultist"
+],
+"cw": [
+"temple priestess",
+"cult recruiter"
+],
+"cm": [
+"dragon priest",
+"pardon seller"
+]
+},
+"foodie": {
+"mw": [
+"harvest priestess",
+"shrine keeper"
+],
+"mm": [
+"wandering preacher",
+"sacrifice priest"
+],
+"cw": [
+"shrine maiden",
+"ship's chaplain"
+],
+"cm": [
+"village priest",
+"sin eater"
+]
+},
+"free spirit": {
+"mw": [
+"sea priestess",
+"wandering preacher"
+],
+"mm": [
+"beggar-priest",
+"bell-ringer"
+],
+"cw": [
+"moon priestess",
+"relic bearer"
+],
+"cm": [
+"storm priest",
+"flame keeper"
+]
+},
+"freeloader": {
+"mw": [
+"false prophet",
+"nun"
+],
+"mm": [
+"cult leader",
+"funeral mourner"
+],
+"cw": [
+"oracle",
+"beggar-priestess"
+],
+"cm": [
+"abbot",
+"army chaplain"
+]
+},
+"gambler": {
+"mw": [
+"omen reader",
+"reaper"
+],
+"mm": [
+"rain priest",
+"pardon seller"
+],
+"cw": [
+"talisman priestess",
+"doomsayer"
+],
+"cm": [
+"temple treasurer",
+"prophet"
+]
+},
+"genius": {
+"mw": [
+"star priestess",
+"inquisitor"
+],
+"mm": [
+"oracle",
+"hymn master"
+],
+"cw": [
+"cult leader",
+"temple sweeper"
+],
+"cm": [
+"relic keeper",
+"street preacher"
+]
+},
+"genki": {
+"mw": [
+"shrine maiden",
+"temple drummer"
+],
+"mm": [
+"bell-ringer",
+"missionary"
+],
+"cw": [
+"sun priestess",
+"vigil keeper"
+],
+"cm": [
+"fire walker",
+"temple acolyte"
+]
+},
+"gentle giant": {
+"mw": [
+"sacred grove keeper",
+"army chaplain"
+],
+"mm": [
+"shrine keeper",
+"wedding priest"
+],
+"cw": [
+"temple healer",
+"reaper"
+],
+"cm": [
+"funeral priest",
+"relic bearer"
+]
+},
+"gentleman": {
+"mm": [
+"reaper",
+"confessor"
+],
+"cm": [
+"high priest",
+"cultist"
+]
+},
+"glutton": {
+"mw": [
+"nun",
+"sacrifice priestess"
+],
+"mm": [
+"harvest priest",
+"alms collector"
+],
+"cw": [
+"cultist",
+"spring keeper"
+],
+"cm": [
+"temple priest",
+"doomsayer"
+]
+},
+"grump": {
+"mw": [
+"village priestess",
+"temple lamplighter"
+],
+"mm": [
+"flame keeper",
+"wedding priest"
+],
+"cw": [
+"doomsayer",
+"temple healer"
+],
+"cm": [
+"shrine keeper",
+"hymn master"
+]
+},
+"gyaru": {
+"mw": [
+"shrine maiden",
+"sea priestess"
+],
+"cw": [
+"sun priestess",
+"cultist"
+]
+},
+"hajidere": {
+"mw": [
+"temple singer",
+"relic keeper"
+],
+"mm": [
+"talisman priest",
+"temple dancer"
+],
+"cw": [
+"nun",
+"oracle"
+],
+"cm": [
+"sea priest",
+"confessor"
+]
+},
+"haunted veteran": {
+"mw": [
+"war priestess",
+"spring keeper"
+],
+"mm": [
+"army chaplain",
+"bell-ringer"
+],
+"cw": [
+"funeral priestess",
+"vigil keeper"
+],
+"cm": [
+"exorcist",
+"sacred grove keeper"
+]
+},
+"heartless sellsword": {
+"mw": [
+"reaper",
+"temple treasurer"
+],
+"mm": [
+"inquisitor",
+"funeral mourner"
+],
+"cw": [
+"cult recruiter",
+"plague priestess"
+],
+"cm": [
+"pardon seller",
+"high priest"
+]
+},
+"hero worshipper": {
+"mw": [
+"temple acolyte",
+"dragon priestess"
+],
+"mm": [
+"relic keeper",
+"temple drummer"
+],
+"cw": [
+"shrine maiden",
+"wandering preacher"
+],
+"cm": [
+"army chaplain",
+"omen reader"
+]
+},
+"himbo": {
+"mm": [
+"sun priest",
+"relic bearer"
+],
+"cm": [
+"shrine keeper",
+"cult leader"
+]
+},
+"himedere": {
+"mw": [
+"moon priestess",
+"nun"
+],
+"cw": [
+"god's vessel",
+"bell-ringer"
+]
+},
+"hinedere": {
+"mw": [
+"oracle",
+"beggar-priestess"
+],
+"mm": [
+"inquisitor",
+"almoner"
+],
+"cw": [
+"talisman priestess",
+"abbess"
+],
+"cm": [
+"cathedral canon",
+"reaper"
+]
+},
+"honor-bound": {
+"mw": [
+"flame keeper",
+"funeral priestess"
+],
+"mm": [
+"temple priest",
+"prison chaplain"
+],
+"cw": [
+"spring keeper",
+"exorcist"
+],
+"cm": [
+"vigil keeper",
+"relic bearer"
+]
+},
+"hot-blooded": {
+"mw": [
+"fire walker",
+"wandering preacher"
+],
+"mm": [
+"volcano priest",
+"wedding priest"
+],
+"cw": [
+"war priestess",
+"temple singer"
+],
+"cm": [
+"storm priest",
+"temple drummer"
+]
+},
+"hothead": {
+"mw": [
+"storm priestess",
+"confessor"
+],
+"mm": [
+"street preacher",
+"flame keeper"
+],
+"cw": [
+"inquisitor",
+"temple dancer"
+],
+"cm": [
+"village priest",
+"doomsayer"
+]
+},
+"ice queen/king": {
+"mw": [
+"high priestess",
+"reaper"
+],
+"mm": [
+"moon priest",
+"funeral priest"
+],
+"cw": [
+"nun",
+"snake priestess"
+],
+"cm": [
+"cult leader",
+"relic keeper"
+]
+},
+"idealist": {
+"mw": [
+"missionary",
+"shrine keeper"
+],
+"mm": [
+"prophet",
+"temple healer"
+],
+"cw": [
+"almoner",
+"rain priestess"
+],
+"cm": [
+"temple priest",
+"prison chaplain"
+]
+},
+"innocent": {
+"mw": [
+"shrine maiden",
+"cult recruiter"
+],
+"mm": [
+"cultist",
+"temple singer"
+],
+"cw": [
+"oracle",
+"harvest priestess"
+],
+"cm": [
+"bell-ringer",
+"false prophet"
+]
+},
+"inudere": {
+"mw": [
+"temple acolyte",
+"shrine guardian"
+],
+"mm": [
+"talisman priest",
+"temple lamplighter"
+],
+"cw": [
+"cultist",
+"shrine maiden"
+],
+"cm": [
+"army chaplain",
+"censer bearer"
+]
+},
+"jaded": {
+"mw": [
+"oracle",
+"temple treasurer"
+],
+"mm": [
+"exorcist",
+"sea priest"
+],
+"cw": [
+"high priestess",
+"ship's chaplain"
+],
+"cm": [
+"wandering preacher",
+"sacrifice priest"
+]
+},
+"jerk": {
+"mw": [
+"doomsayer",
+"temple healer"
+],
+"mm": [
+"shrine keeper",
+"confessor"
+],
+"cw": [
+"abbess",
+"omen reader"
+],
+"cm": [
+"street preacher",
+"relic keeper"
+]
+},
+"joker": {
+"mw": [
+"funeral mourner",
+"bell-ringer"
+],
+"mm": [
+"festival priest",
+"funeral priest"
+],
+"cw": [
+"nun",
+"snake priestess"
+],
+"cm": [
+"false prophet",
+"village priest"
+]
+},
+"kamidere": {
+"mw": [
+"living saint",
+"cult leader"
+],
+"mm": [
+"sun priest",
+"flame keeper"
+],
+"cw": [
+"dragon priestess",
+"temple sweeper"
+],
+"cm": [
+"god's vessel",
+"beggar-priest"
+]
+},
+"kanedere": {
+"mw": [
+"alms collector",
+"talisman priestess"
+],
+"mm": [
+"pardon seller",
+"harvest priest"
+],
+"cw": [
+"temple priestess",
+"relic keeper"
+],
+"cm": [
+"temple treasurer",
+"wedding priest"
+]
+},
+"kekkondere": {
+"mw": [
+"wedding priestess",
+"cultist"
+],
+"mm": [
+"village priest",
+"oracle"
+],
+"cw": [
+"shrine maiden",
+"funeral priestess"
+],
+"cm": [
+"missionary",
+"spring keeper"
+]
+},
+"klutz": {
+"mw": [
+"flame keeper",
+"bell-ringer"
+],
+"mm": [
+"relic bearer",
+"wedding priest"
+],
+"cw": [
+"temple dancer",
+"doomsayer"
+],
+"cm": [
+"censer bearer",
+"rain priest"
+]
+},
+"knight in shining armor": {
+"mw": [
+"shrine guardian",
+"nun"
+],
+"mm": [
+"army chaplain",
+"dragon priest"
+],
+"cw": [
+"exorcist",
+"almoner"
+],
+"cm": [
+"wandering preacher",
+"vigil keeper"
+]
+},
+"knight templar": {
+"mw": [
+"inquisitor",
+"sun priestess"
+],
+"mm": [
+"high priest",
+"sin eater"
+],
+"cw": [
+"cult leader",
+"confessor"
+],
+"cm": [
+"sacrifice priest",
+"shrine keeper"
+]
+},
+"know-it-all": {
+"mw": [
+"omen reader",
+"temple priestess"
+],
+"mm": [
+"relic keeper",
+"missionary"
+],
+"cw": [
+"abbess",
+"star priestess"
+],
+"cm": [
+"oracle",
+"hymn master"
+]
+},
+"kuudere": {
+"mw": [
+"shrine maiden",
+"reaper"
+],
+"mm": [
+"flame keeper",
+"ship's chaplain"
+],
+"cw": [
+"moon priestess",
+"temple healer"
+],
+"cm": [
+"funeral priest",
+"sacristan"
+]
+},
+"laid-back": {
+"mw": [
+"spring keeper",
+"doomsayer"
+],
+"mm": [
+"sea priest",
+"bell-ringer"
+],
+"cw": [
+"shrine keeper",
+"false prophet"
+],
+"cm": [
+"village priest",
+"vigil keeper"
+]
+},
+"lecher": {
+"mw": [
+"confessor",
+"cultist"
+],
+"mm": [
+"wedding priest",
+"beggar-priest"
+],
+"cw": [
+"nun",
+"sun priestess"
+],
+"cm": [
+"wandering preacher",
+"temple drummer"
+]
+},
+"lone wolf": {
+"mw": [
+"talisman priestess",
+"sacred grove keeper"
+],
+"mm": [
+"prophet",
+"army chaplain"
+],
+"cw": [
+"inquisitor",
+"harvest priestess"
+],
+"cm": [
+"exorcist",
+"almoner"
+]
+},
+"loose cannon": {
+"mw": [
+"exorcist",
+"rain priestess"
+],
+"mm": [
+"doomsayer",
+"temple lamplighter"
+],
+"cw": [
+"volcano priestess",
+"nun"
+],
+"cm": [
+"fire walker",
+"inquisitor"
+]
+},
+"loyal retainer": {
+"mw": [
+"relic bearer",
+"shrine maiden"
+],
+"mm": [
+"court priest",
+"vigil keeper"
+],
+"cw": [
+"flame keeper",
+"funeral mourner"
+],
+"cm": [
+"temple priest",
+"censer bearer"
+]
+},
+"lusty": {
+"mw": [
+"harvest priestess",
+"funeral priestess"
+],
+"mm": [
+"festival priest",
+"wandering preacher"
+],
+"cw": [
+"temple dancer",
+"army chaplain"
+],
+"cm": [
+"abbot",
+"sea priest"
+]
+},
+"mad scientist": {
+"mw": [
+"talisman priestess",
+"bell-ringer"
+],
+"mm": [
+"volcano priest",
+"relic keeper"
+],
+"cw": [
+"cultist",
+"spring keeper"
+],
+"cm": [
+"star priest",
+"plague priest"
+]
+},
+"manipulator": {
+"mw": [
+"oracle",
+"almoner"
+],
+"mm": [
+"cult leader",
+"confessor"
+],
+"cw": [
+"high priestess",
+"missionary"
+],
+"cm": [
+"false prophet",
+"village priest"
+]
+},
+"masochist": {
+"mw": [
+"fire walker",
+"nun"
+],
+"mm": [
+"sin eater",
+"temple sweeper"
+],
+"cw": [
+"sacrifice priestess",
+"shrine keeper"
+],
+"cm": [
+"beggar-priest",
+"temple drummer"
+]
+},
+"mercenary professional": {
+"mw": [
+"funeral mourner",
+"inquisitor"
+],
+"mm": [
+"reaper",
+"temple priest"
+],
+"cw": [
+"talisman priestess",
+"wedding priestess"
+],
+"cm": [
+"army chaplain",
+"rain priest"
+]
+},
+"miser": {
+"mw": [
+"temple treasurer",
+"village priestess"
+],
+"mm": [
+"temple lamplighter",
+"alms collector"
+],
+"cw": [
+"relic keeper",
+"almoner"
+],
+"cm": [
+"flame keeper",
+"high priest"
+]
+},
+"mood swinger": {
+"mw": [
+"storm priestess",
+"temple singer"
+],
+"mm": [
+"doomsayer",
+"wedding priest"
+],
+"cw": [
+"oracle",
+"temple dancer"
+],
+"cm": [
+"street preacher",
+"bell-ringer"
+]
+},
+"mysterious": {
+"mw": [
+"moon priestess",
+"exorcist"
+],
+"mm": [
+"cultist",
+"omen reader"
+],
+"cw": [
+"dream priestess",
+"reaper"
+],
+"cm": [
+"wandering preacher",
+"sacred grove keeper"
+]
+},
+"narcissist": {
+"mw": [
+"sun priestess",
+"funeral mourner"
+],
+"mm": [
+"cult leader",
+"temple singer"
+],
+"cw": [
+"living saint",
+"shrine maiden"
+],
+"cm": [
+"high priest",
+"missionary"
+]
+},
+"nemuidere": {
+"mw": [
+"oracle",
+"temple sweeper"
+],
+"mm": [
+"vigil keeper",
+"sea priest"
+],
+"cw": [
+"dream priestess",
+"bell-ringer"
+],
+"cm": [
+"funeral priest",
+"temple lamplighter"
+]
+},
+"nerd": {
+"mw": [
+"relic keeper",
+"snake priestess"
+],
+"mm": [
+"dragon priest",
+"hymn master"
+],
+"cw": [
+"star priestess",
+"talisman priestess"
+],
+"cm": [
+"omen reader",
+"cultist"
+]
+},
+"nervous wreck": {
+"mw": [
+"shrine keeper",
+"doomsayer"
+],
+"mm": [
+"exorcist",
+"confessor"
+],
+"cw": [
+"flame keeper",
+"sacrifice priestess"
+],
+"cm": [
+"reaper",
+"army chaplain"
+]
+},
+"nice guy/girl": {
+"mw": [
+"nun",
+"temple healer"
+],
+"mm": [
+"village priest",
+"inquisitor"
+],
+"cw": [
+"wandering preacher",
+"harvest priestess"
+],
+"cm": [
+"almoner",
+"temple priest"
+]
+},
+"obsessive": {
+"mw": [
+"talisman priestess",
+"temple dancer"
+],
+"mm": [
+"relic keeper",
+"prophet"
+],
+"cw": [
+"inquisitor",
+"spring keeper"
+],
+"cm": [
+"bell-ringer",
+"cultist"
+]
+},
+"ojou-sama": {
+"mw": [
+"high priestess",
+"army chaplain"
+],
+"cw": [
+"abbess",
+"shrine maiden"
+]
+},
+"old hand": {
+"mw": [
+"reaper",
+"village priestess"
+],
+"mm": [
+"exorcist",
+"sacristan"
+],
+"cw": [
+"funeral priestess",
+"relic bearer"
+],
+"cm": [
+"sacred grove keeper",
+"ship's chaplain"
+]
+},
+"onee-san": {
+"mw": [
+"temple priestess",
+"confessor"
+],
+"cw": [
+"nun",
+"moon priestess"
+]
+},
+"opportunist": {
+"mw": [
+"cult recruiter",
+"oracle"
+],
+"mm": [
+"false prophet",
+"funeral priest"
+],
+"cw": [
+"cultist",
+"wedding priestess"
+],
+"cm": [
+"cult leader",
+"pardon seller"
+]
+},
+"outsider": {
+"mw": [
+"missionary",
+"shrine maiden"
+],
+"mm": [
+"star priest",
+"village priest"
+],
+"cw": [
+"sea priestess",
+"reaper"
+],
+"cm": [
+"prison chaplain",
+"relic keeper"
+]
+},
+"paper tiger": {
+"mw": [
+"doomsayer",
+"dragon priestess"
+],
+"mm": [
+"exorcist",
+"temple drummer"
+],
+"cw": [
+"storm priestess",
+"temple acolyte"
+],
+"cm": [
+"army chaplain",
+"shrine guardian"
+]
+},
+"paranoid": {
+"mw": [
+"talisman priestess",
+"nun"
+],
+"mm": [
+"inquisitor",
+"sacrifice priest"
+],
+"cw": [
+"omen reader",
+"temple treasurer"
+],
+"cm": [
+"cultist",
+"shrine keeper"
+]
+},
+"penitent": {
+"mw": [
+"beggar-priestess",
+"flame keeper"
+],
+"mm": [
+"temple sweeper",
+"wandering preacher"
+],
+"cw": [
+"plague priestess",
+"bell-ringer"
+],
+"cm": [
+"confessor",
+"rain priest"
+]
+},
+"perfectionist": {
+"mw": [
+"temple dancer",
+"funeral priestess"
+],
+"mm": [
+"hymn master",
+"oracle"
+],
+"cw": [
+"temple priestess",
+"temple lamplighter"
+],
+"cm": [
+"high priest",
+"harvest priest"
+]
+},
+"proud warrior": {
+"mw": [
+"war priestess",
+"shrine maiden"
+],
+"mm": [
+"dragon priest",
+"army chaplain"
+],
+"cw": [
+"shrine guardian",
+"sun priestess"
+],
+"cm": [
+"fire walker",
+"temple healer"
+]
+},
+"psycho": {
+"mw": [
+"cultist",
+"nun"
+],
+"mm": [
+"sacrifice priest",
+"doomsayer"
+],
+"cw": [
+"reaper",
+"wedding priestess"
+],
+"cm": [
+"funeral priest",
+"snake priest"
+]
+},
+"queen bee": {
+"mw": [
+"cult leader",
+"abbess"
+],
+"cw": [
+"high priestess",
+"shrine keeper"
+]
+},
+"recluse": {
+"mw": [
+"sacred grove keeper",
+"oracle"
+],
+"mm": [
+"relic keeper",
+"confessor"
+],
+"cw": [
+"spring keeper",
+"temple singer"
+],
+"cm": [
+"bell-ringer",
+"missionary"
+]
+},
+"reformed villain": {
+"mw": [
+"inquisitor",
+"almoner"
+],
+"mm": [
+"temple priest",
+"false prophet"
+],
+"cw": [
+"flame keeper",
+"cult recruiter"
+],
+"cm": [
+"volcano priest",
+"village priest"
+]
+},
+"reluctant hero": {
+"mw": [
+"village priestess",
+"exorcist"
+],
+"mm": [
+"harvest priest",
+"shrine guardian"
+],
+"cw": [
+"nun",
+"dragon priestess"
+],
+"cm": [
+"prophet",
+"shrine keeper"
+]
+},
+"rival": {
+"mw": [
+"shrine maiden",
+"temple drummer"
+],
+"mm": [
+"rain priest",
+"talisman priest"
+],
+"cw": [
+"sun priestess",
+"confessor"
+],
+"cm": [
+"street preacher",
+"bell-ringer"
+]
+},
+"rogue": {
+"mw": [
+"relic keeper",
+"false prophet"
+],
+"mm": [
+"cultist",
+"alms collector"
+],
+"cw": [
+"temple priestess",
+"pardon seller"
+],
+"cm": [
+"wandering preacher",
+"sin eater"
+]
+},
+"rookie": {
+"mw": [
+"temple acolyte",
+"doomsayer"
+],
+"mm": [
+"flame keeper",
+"funeral mourner"
+],
+"cw": [
+"oracle",
+"temple sweeper"
+],
+"cm": [
+"army chaplain",
+"sacristan"
+]
+},
+"ruthless pragmatist": {
+"mw": [
+"inquisitor",
+"spring keeper"
+],
+"mm": [
+"cult leader",
+"abbot"
+],
+"cw": [
+"funeral priestess",
+"almoner"
+],
+"cm": [
+"plague priest",
+"high priest"
+]
+},
+"sadist": {
+"mw": [
+"confessor",
+"reaper"
+],
+"mm": [
+"inquisitor",
+"hymn master"
+],
+"cw": [
+"doomsayer",
+"nun"
+],
+"cm": [
+"sacrifice priest",
+"exorcist"
+]
+},
+"saint": {
+"mw": [
+"temple healer",
+"funeral priestess"
+],
+"mm": [
+"beggar-priest",
+"flame keeper"
+],
+"cw": [
+"living saint",
+"temple sweeper"
+],
+"cm": [
+"prison chaplain",
+"village priest"
+]
+},
+"scary softie": {
+"mw": [
+"cultist",
+"sacred grove keeper"
+],
+"mm": [
+"reaper",
+"harvest priest"
+],
+"cw": [
+"exorcist",
+"shrine maiden"
+],
+"cm": [
+"volcano priest",
+"temple singer"
+]
+},
+"schemer": {
+"mw": [
+"high priestess",
+"omen reader"
+],
+"mm": [
+"court priest",
+"oracle"
+],
+"cw": [
+"cult leader",
+"alms collector"
+],
+"cm": [
+"bishop",
+"talisman priest"
+]
+},
+"secret pervert": {
+"mw": [
+"abbess",
+"relic keeper"
+],
+"mm": [
+"temple priest",
+"spring keeper"
+],
+"cw": [
+"inquisitor",
+"temple dancer"
+],
+"cm": [
+"army chaplain",
+"wedding priest"
+]
+},
+"shameless flirt": {
+"mw": [
+"shrine maiden",
+"temple dancer"
+],
+"mm": [
+"sea priest",
+"inquisitor"
+],
+"cw": [
+"harvest priestess",
+"wedding priestess"
+],
+"cm": [
+"funeral priest",
+"confessor"
+]
+},
+"showman": {
+"mw": [
+"fire walker",
+"oracle"
+],
+"mm": [
+"street preacher",
+"temple healer"
+],
+"cw": [
+"cult leader",
+"temple drummer"
+],
+"cm": [
+"festival priest",
+"doomsayer"
+]
+},
+"shrinking violet": {
+"mw": [
+"temple lamplighter",
+"high priestess"
+],
+"mm": [
+"bell-ringer",
+"missionary"
+],
+"cw": [
+"shrine keeper",
+"temple singer"
+],
+"cm": [
+"sacristan",
+"cultist"
+]
+},
+"shundere": {
+"mw": [
+"funeral mourner",
+"village priestess"
+],
+"mm": [
+"vigil keeper",
+"wandering preacher"
+],
+"cw": [
+"nun",
+"rain priestess"
+],
+"cm": [
+"flame keeper",
+"ship's chaplain"
+]
+},
+"silent protector": {
+"mw": [
+"talisman priestess",
+"relic bearer"
+],
+"mm": [
+"shrine guardian",
+"temple priest"
+],
+"cw": [
+"army chaplain",
+"moon priestess"
+],
+"cm": [
+"relic keeper",
+"exorcist"
+]
+},
+"slacker": {
+"mw": [
+"shrine keeper",
+"abbess"
+],
+"mm": [
+"rain priest",
+"vigil keeper"
+],
+"cw": [
+"nun",
+"omen reader"
+],
+"cm": [
+"bell-ringer",
+"sacrifice priest"
+]
+},
+"smooth talker": {
+"mw": [
+"false prophet",
+"alms collector"
+],
+"mm": [
+"missionary",
+"court priest"
+],
+"cw": [
+"cult recruiter",
+"funeral priestess"
+],
+"cm": [
+"wandering preacher",
+"bishop"
+]
+},
+"smug": {
+"mw": [
+"oracle",
+"inquisitor"
+],
+"mm": [
+"prophet",
+"relic keeper"
+],
+"cw": [
+"star priestess",
+"beggar-priestess"
+],
+"cm": [
+"dragon priest",
+"doomsayer"
+]
+},
+"smug tease": {
+"mw": [
+"snake priestess",
+"shrine maiden"
+],
+"mm": [
+"confessor",
+"cultist"
+],
+"cw": [
+"moon priestess",
+"flame keeper"
+],
+"cm": [
+"talisman priest",
+"temple dancer"
+]
+},
+"snob": {
+"mw": [
+"high priestess",
+"almoner"
+],
+"mm": [
+"cathedral canon",
+"village priest"
+],
+"cw": [
+"temple priestess",
+"temple sweeper"
+],
+"cm": [
+"court priest",
+"army chaplain"
+]
+},
+"soft-hearted sellsword": {
+"mw": [
+"alms collector",
+"army chaplain"
+],
+"mm": [
+"exorcist",
+"almoner"
+],
+"cw": [
+"reaper",
+"temple healer"
+],
+"cm": [
+"cult recruiter",
+"shrine keeper"
+]
+},
+"sourpuss": {
+"mw": [
+"wedding priestess",
+"doomsayer"
+],
+"mm": [
+"bishop",
+"flame keeper"
+],
+"cw": [
+"nun",
+"temple drummer"
+],
+"cm": [
+"festival priest",
+"inquisitor"
+]
+},
+"spendthrift": {
+"mw": [
+"temple treasurer",
+"harvest priestess"
+],
+"mm": [
+"high priest",
+"beggar-priest"
+],
+"cw": [
+"sea priestess",
+"relic keeper"
+],
+"cm": [
+"temple priest",
+"false prophet"
+]
+},
+"spoiled rich": {
+"mw": [
+"shrine maiden",
+"missionary"
+],
+"mm": [
+"sun priest",
+"bell-ringer"
+],
+"cw": [
+"abbess",
+"wandering preacher"
+],
+"cm": [
+"cult leader",
+"temple acolyte"
+]
+},
+"stepford smiler": {
+"mw": [
+"cultist",
+"temple singer"
+],
+"mm": [
+"funeral priest",
+"confessor"
+],
+"cw": [
+"oracle",
+"village priestess"
+],
+"cm": [
+"god's vessel",
+"temple lamplighter"
+]
+},
+"superstitious": {
+"mw": [
+"omen reader",
+"shrine maiden"
+],
+"mm": [
+"talisman priest",
+"sea priest"
+],
+"cw": [
+"bell-ringer",
+"moon priestess"
+],
+"cm": [
+"doomsayer",
+"relic keeper"
+]
+},
+"sweetheart": {
+"mw": [
+"village priestess",
+"cultist"
+],
+"mm": [
+"temple healer",
+"beggar-priest"
+],
+"cw": [
+"spring keeper",
+"wedding priestess"
+],
+"cm": [
+"inquisitor",
+"harvest priest"
+]
+},
+"team mom/dad": {
+"mw": [
+"abbess",
+"ship's chaplain"
+],
+"mm": [
+"shrine keeper",
+"cult leader"
+],
+"cw": [
+"nun",
+"army chaplain"
+],
+"cm": [
+"temple priest",
+"prison chaplain"
+]
+},
+"tease": {
+"mw": [
+"oracle",
+"dragon priestess"
+],
+"mm": [
+"temple singer",
+"funeral priest"
+],
+"cw": [
+"confessor",
+"temple acolyte"
+],
+"cm": [
+"wandering preacher",
+"fire walker"
+]
+},
+"the reliable one": {
+"mw": [
+"flame keeper",
+"relic bearer"
+],
+"mm": [
+"sacred grove keeper",
+"high priest"
+],
+"cw": [
+"funeral mourner",
+"temple priestess"
+],
+"cm": [
+"prison chaplain",
+"temple lamplighter"
+]
+},
+"the stoic": {
+"mw": [
+"funeral priestess",
+"war priestess"
+],
+"mm": [
+"inquisitor",
+"spring keeper"
+],
+"cw": [
+"vigil keeper",
+"oracle"
+],
+"cm": [
+"reaper",
+"village priest"
+]
+},
+"thrill-seeker": {
+"mw": [
+"volcano priestess",
+"exorcist"
+],
+"mm": [
+"storm priest",
+"relic bearer"
+],
+"cw": [
+"fire walker",
+"cultist"
+],
+"cm": [
+"ship's chaplain",
+"snake priest"
+]
+},
+"tomboy": {
+"mw": [
+"shrine maiden",
+"bell-ringer"
+],
+"cw": [
+"nun",
+"temple drummer"
+]
+},
+"tough survivor": {
+"mw": [
+"beggar-priestess",
+"shrine keeper"
+],
+"mm": [
+"plague priest",
+"wandering preacher"
+],
+"cw": [
+"god's vessel",
+"flame keeper"
+],
+"cm": [
+"army chaplain",
+"missionary"
+]
+},
+"trickster": {
+"mw": [
+"false prophet",
+"temple priestess"
+],
+"mm": [
+"talisman priest",
+"doomsayer"
+],
+"cw": [
+"high priestess",
+"exorcist"
+],
+"cm": [
+"relic keeper",
+"festival priest"
+]
+},
+"tsundere": {
+"mw": [
+"shrine maiden",
+"temple healer"
+],
+"mm": [
+"exorcist",
+"wedding priest"
+],
+"cw": [
+"dragon priestess",
+"almoner"
+],
+"cm": [
+"reaper",
+"temple priest"
+]
+},
+"two-faced": {
+"mw": [
+"confessor",
+"cult leader"
+],
+"mm": [
+"bishop",
+"cultist"
+],
+"cw": [
+"nun",
+"inquisitor"
+],
+"cm": [
+"court priest",
+"missionary"
+]
+},
+"vengeful": {
+"mw": [
+"storm priestess",
+"funeral priestess"
+],
+"mm": [
+"wandering preacher",
+"volcano priest"
+],
+"cw": [
+"oracle",
+"prison chaplain"
+],
+"cm": [
+"talisman priest",
+"hymn master"
+]
+},
+"wild barbarian": {
+"mw": [
+"sacrifice priestess",
+"village priestess"
+],
+"mm": [
+"sacred grove keeper",
+"temple singer"
+],
+"cw": [
+"moon priestess",
+"relic keeper"
+],
+"cm": [
+"sea priest",
+"temple acolyte"
+]
+},
+"workaholic": {
+"mw": [
+"bell-ringer",
+"harvest priestess"
+],
+"mm": [
+"flame keeper",
+"army chaplain"
+],
+"cw": [
+"shrine keeper",
+"wedding priestess"
+],
+"cm": [
+"high priest",
+"temple sweeper"
+]
+},
+"yamato nadeshiko": {
+"mw": [
+"temple priestess",
+"exorcist"
+],
+"cw": [
+"shrine maiden",
+"vigil keeper"
+]
+},
+"yandere": {
+"mw": [
+"nun",
+"reaper"
+],
+"mm": [
+"flame keeper",
+"confessor"
+],
+"cw": [
+"oracle",
+"funeral mourner"
+],
+"cm": [
+"moon priest",
+"cult recruiter"
+]
+},
+"yottadere": {
+"mw": [
+"sea priestess",
+"army chaplain"
+],
+"mm": [
+"village priest",
+"temple drummer"
+],
+"cw": [
+"harvest priestess",
+"talisman priestess"
+],
+"cm": [
+"abbot",
+"doomsayer"
+]
+},
+"zealot": {
+"mw": [
+"street preacher",
+"high priestess"
+],
+"mm": [
+"cult leader",
+"missionary"
+],
+"cw": [
+"cultist",
+"flame keeper"
+],
+"cm": [
+"prophet",
+"exorcist"
+]
+},
+"zen master": {
+"mw": [
+"spring keeper",
+"funeral priestess"
+],
+"mm": [
+"shrine keeper",
+"beggar-priest"
+],
+"cw": [
+"sacred grove keeper",
+"bell-ringer"
+],
+"cm": [
+"reaper",
+"sacristan"
+]
+}
+}

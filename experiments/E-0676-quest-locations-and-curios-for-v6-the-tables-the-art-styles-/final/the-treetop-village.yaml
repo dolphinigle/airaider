@@ -102,6 +102,14 @@ curios:
   classic: person up a tree
   picture: q287-c1-2
   words: {title: "A catkin woman at the top of a small tree.", before: "a small, thin tree with a few green leaves, a little higher than a person. To its very top clings a grown, slim catkin woman with a human face, black cat ears, a black bob of hair and a black cat tail, in a yellow silk vest and wide trousers, her arms and legs wrapped around the thin trunk, her tail fluffed up like a bottle brush, looking down with wide, frightened eyes.", after: "the same woman with the same face, ears, hair and clothes, standing on the ground beside the same small tree, one hand on her hip, her nose in the air, smiling coolly, her tail smooth again."}
+  other:
+    sex: man
+    name: "Catfolk man in tree"
+    concept: "A catfolk man clinging to the top of a small tree with his tail fluffed up, for he cannot get down again."
+    skills:
+    - "climbs up and carries him down"
+    - "talks him down branch by branch, in a calm voice"
+    after: "He stands beside the small tree with his nose in the air, smiling, as if nothing had happened."
 - name: Archer with long hair
   concept: An elf archer in leaf-green leather, combing his floor-long golden hair beside a target with a painted mercenary, which he has shot full of arrows.
   kind: person
@@ -111,6 +119,14 @@ curios:
   holds: [captive]
   rooms: [Round tree houses, Swinging target range]
   after: He sits on the stool, furious, his wrists tied together with his own long golden braid and the comb stuck on top.
+  other:
+    sex: woman
+    name: "Archer with long hair"
+    concept: "An elf woman in leaf-green leather, combing her floor-long copper-red hair beside a target with a painted mercenary, which she has shot full of arrows."
+    skills:
+    - "creeps up and ties her hands with her own hair"
+    - "offers to braid her hair, and braids her hands into it"
+    after: "She sits on the stool, furious, her wrists tied together with her own long copper-red braid and the comb stuck on top."
 - name: Glowing bow wood
   concept: "A thick branch of white, softly glowing wood, clamped into a bow maker's bench."
   kind: thing

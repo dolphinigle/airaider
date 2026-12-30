@@ -79,6 +79,14 @@ curios:
   holds: [recruit]
   rooms: [Field of eggs, Eggshell huts]
   after: He stands laughing among the broken shells, wiping the yolk out of his hair.
+  other:
+    sex: woman
+    name: "Cook in an egg"
+    concept: "A tall, strong orc woman in a cook's apron, stuck up to her chest in a giant cracked egg, with yolk in her hair."
+    skills:
+    - "breaks the shell with one good blow"
+    - "pulls her out by both arms with a loud pop"
+    after: "She stands laughing among the broken shells, wiping the yolk out of her hair."
 - name: Egg thief
   concept: A sly woman in a yellow fisherman's coat, polishing a stolen blue egg beside a big open herring barrel.
   kind: person
@@ -89,6 +97,14 @@ curios:
   rooms: [Egg-hung pier, Eggshell huts]
   after: She sits in the herring barrel, with only her sour face and her roped hands looking out, and a herring on her head.
   classic: in a barrel with the head out
+  other:
+    sex: man
+    name: "Egg thief"
+    concept: "A sly man in a yellow fisherman's coat, polishing a stolen blue egg beside a big open herring barrel."
+    skills:
+    - "screeches like an angry giant wasp, and he hides in the barrel and is caught"
+    - "creeps up, tips him into the barrel and ties his hands"
+    after: "He sits in the herring barrel, with only his sour face and his roped hands looking out, and a herring on his head."
 - name: Egg-crusted sea chest
   concept: "An old sea chest, its lid glued shut by a crust of little white eggs, gold coins trickling out of a hole in its side."
   kind: thing

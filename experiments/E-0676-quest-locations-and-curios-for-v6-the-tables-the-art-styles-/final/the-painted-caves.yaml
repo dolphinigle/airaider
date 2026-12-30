@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: ["Painters' cave", Hall of red bulls]
   after: She sits there laughing, her brushes stuck in her belt and a packed bag on her knees.
+  other:
+    sex: man
+    name: "Painter without a wall"
+    concept: "An elf man with paint on his arms and nose, sitting sadly on an upturned pot, for every wall here is full."
+    skills:
+    - "tells him how many bare walls there are out in the world"
+    - "offers him good pay and all the company's shields to paint"
+    after: "He sits there laughing, his brushes stuck in his belt and a packed bag on his knees."
 - name: Vain warrior
   concept: A muscular orc man with one half of his face painted red, admiring himself in a big bowl of water.
   kind: person
@@ -109,6 +117,14 @@ curios:
   holds: [captive]
   rooms: [Hide tent cave, Painted dripstones]
   after: He sits beside the bowl with half a painted face, his hands roped behind him and his feet tied to a heavy stone.
+  other:
+    sex: woman
+    name: "Vain warrior"
+    concept: "A strong, fit orc woman with one half of her face painted red, admiring herself in a big bowl of water."
+    skills:
+    - "offers to paint her back, and ties her hands there"
+    - "roars at her until she sits down and gives up"
+    after: "She sits beside the bowl with half a painted face, her hands roped behind her and her feet tied to a heavy stone."
 - name: Block of black flint
   concept: A block of black flint as high as a person, shining like glass where its white crust has broken off.
   kind: thing

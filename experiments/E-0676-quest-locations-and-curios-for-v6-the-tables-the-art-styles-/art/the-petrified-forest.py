@@ -28,3 +28,8 @@ C = {
 "Green basilisk": ("A big green lizard with a red rooster's comb, a yellow beam shooting from its eyes. A little bush in the beam is turning to grey stone.", "The green lizard lies curled up with a thick cloth over its eyes, fast asleep.", 1.1),
 "Stone thorn hedge": ("A high, thick thorn hedge turned to grey stone, all spikes, between two stone tree stumps.", "The stone hedge has a wide gap in its middle, with a few stone thorns on the ground.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Stone wolfkin warrior": ('A wolfkin man in armour, turned all over to grey stone, crouching behind his shield. Only his curious eyes look over its edge.', 'He stands there alive and laughing in a cloud of grey dust, his shield on his back.', None),
+ "Blindfolded warden": ('An elf man in leaf-green leather, standing guard with a spear beside a stone block. A cloth is tied over his own eyes.', 'He sits against the stone block, the cloth still over his eyes. His wrists are in irons, one ankle chained to the block.', None),
+}

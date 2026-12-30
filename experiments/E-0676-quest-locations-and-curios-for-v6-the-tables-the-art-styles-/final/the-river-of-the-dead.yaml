@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: [Hall of waiting benches, White willow wood]
   after: She sits on the stone and plays the mended harp with closed eyes and a smile.
+  other:
+    sex: man
+    name: "Harper with broken strings"
+    concept: "An elf man in a green tunic, who came to sing a friend back to life, sitting on a stone with a broken harp."
+    skills:
+    - "puts new strings on the harp and tightens the pegs"
+    - "strings the harp again and tunes it for him"
+    after: "He sits on the stone and plays the mended harp with closed eyes and a smile."
 - name: Coin thief
   concept: A wolfkin woman with wet sleeves, kneeling at a big stone bowl and stealing the ferry coins of the dead.
   kind: person
@@ -111,6 +119,14 @@ curios:
   after: She kneels at the full bowl, a cork life ring stuck tightly around her arms, her wrists roped and her face sour.
   picture: q160-c1-2
   words: {title: "A wolfkin woman at a stone bowl of coins.", before: "a grown, lean wolfkin woman with a woman's face, brown wolf ears, a bushy brown tail and a long brown braid, in a grey shirt with wet sleeves and a dark leather vest, kneeling at a wide, waist-high stone bowl on a short foot, full of water and silver coins. With a greedy smile she scoops up coins with both hands, water running down her arms.", after: "the same woman with the same face, ears, hair and clothes, kneeling at the same stone bowl, full of coins, an old white and red cork ring stuck tightly around her chest and both her arms, her wrists tied together in front of her with rope, looking sour."}
+  other:
+    sex: man
+    name: "Coin thief"
+    concept: "A wolfkin man with wet sleeves, kneeling at a big stone bowl and stealing the ferry coins of the dead."
+    skills:
+    - "throws an old cork ring over his arms from ten steps away"
+    - "creeps up and pushes an old cork ring down over his arms"
+    after: "He kneels at the full bowl, a cork life ring stuck tightly around his arms, his wrists roped and his face sour."
 - name: Glowing eel skins
   concept: A wicker basket heaped with shimmering eel skins that glow bright blue and sparkle like stars.
   kind: thing

@@ -155,7 +155,17 @@
     "Long chain line"
    ],
    "after": "He sits on the edge of the well, dusty and laughing, his arms stretched out to the sky.",
-   "classic": "person in a pit or well"
+   "classic": "person in a pit or well",
+   "other": {
+    "sex": "woman",
+    "name": "Woman in a well",
+    "concept": "A low round well without water, the slavers' punishment hole, with a dusty woman looking out over its edge.",
+    "skills": [
+     "pulls her up by both arms",
+     "knots a rope ladder and lets it down to her"
+    ],
+    "after": "She sits on the edge of the well, dusty and laughing, her arms stretched out to the sky."
+   }
   },
   {
    "name": "Water seller",
@@ -180,7 +190,17 @@
     "Camel posts",
     "The only well"
    ],
-   "after": "He is stuck in his own water jar, only his sour face and his roped hands looking out, the tiny cup on his head like a hat."
+   "after": "He is stuck in his own water jar, only his sour face and his roped hands looking out, the tiny cup on his head like a hat.",
+   "other": {
+    "sex": "woman",
+    "name": "Water seller",
+    "concept": "A sly slaver woman with a whip and shackles on her belt, selling one tiny cup of water from a jar as high as her chest.",
+    "skills": [
+     "roars at her until she climbs into her own jar",
+     "creeps up, takes her by the belt and drops her into the jar"
+    ],
+    "after": "She is stuck in her own water jar, only her sour face and her roped hands looking out, the tiny cup on her head like a hat."
+   }
   },
   {
    "name": "Beetle and gold ball",

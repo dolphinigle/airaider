@@ -99,6 +99,14 @@ curios:
   holds: [recruit]
   rooms: [Terrace of wind heads, Dolphin landing]
   after: She stands laughing under a clear sky and wrings the water out of her long hair.
+  other:
+    sex: man
+    name: "Man with rain cloud"
+    concept: "A soaking wet wolfkin man with a small grey cloud raining on him alone, because he once called the sea god a big fish."
+    skills:
+    - "blows the little cloud apart with a warm wind"
+    - "asks the sea god to forgive him, and the cloud melts away"
+    after: "He stands laughing under a clear sky and wrings the water out of his cloak."
 - name: Ship driller
   concept: A wolfkin man in a priest's robe, sitting on an anchor holding a ship's drill, six drowned captains' hats on his head.
   kind: person
@@ -109,6 +117,14 @@ curios:
   rooms: [Dolphin landing, Glass float cave]
   after: He sits chained to the anchor by his waist and both wrists, the drill at his feet and the lowest hat down over his eyes.
   classic: ship wrecker; chained to an anchor
+  other:
+    sex: woman
+    name: "Ship driller"
+    concept: "A wolfkin woman in a priestess's robe, sitting on an anchor holding a ship's drill, six drowned captains' hats on her head."
+    skills:
+    - "roars at her to drop the drill and hold out her hands"
+    - "throws the anchor chain around her and hammers the last link shut"
+    after: "She sits chained to the anchor by her waist and both wrists, the drill at her feet and the lowest hat down over her eyes."
 - name: Blue bronze hand
   concept: A giant bronze hand, taller than a person, its magic metal shining deep blue like a polished sapphire, with golden sparks in it.
   kind: thing

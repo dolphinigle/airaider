@@ -28,3 +28,8 @@ C = {
 "Statue with jelly arms": ("A marble hero on a low base with two huge red jelly arms, slamming their fists down with a splash.", "The marble hero stands there without arms, bits of red jelly around his feet.", 1.6),
 "Giant jelly cube": ("A clear green cube of jelly, twice as high as a person, squeezed tightly between two stone columns, an old helmet floating in it.", "The jelly lies in pieces at the foot of both columns, a clear path between them.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Archer in two buckets": ("A lean, handsome catfolk man in a green archer's tunic and trousers, a bow on his back, wobbling with each foot in a wooden bucket, his arms waving for help.", "A lean, handsome catfolk man in a green archer's tunic stands beside two empty wooden buckets in high new boots, beaming, a travel bag in his hand.", None),
+ "Temple looter": ('A sly elf woman with a short black bob, in a shirt and leather trousers, hammering together a big diving barrel with a round glass window, stolen silver temple cups and plates at her feet.', 'An elf woman with a short black bob is stuck in a big barrel with a round glass window, only her sour face and her roped hands looking out at the top.', None),
+}

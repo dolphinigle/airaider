@@ -28,3 +28,8 @@ C = {
 "Stone with crystal teeth": ("A hollow grey stone like a huge open mouth, long sharp crystal teeth snapping shut in its upper and lower jaw.", "A thick wooden beam stands upright between the stone jaws and holds them wide open.", 1.5),
 "Crossed giant crystals": ("Four clear crystals as thick as tree trunks, fallen across each other into a high tangle.", "The crystals lie broken in two heaps, with a clear path between them.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Miner with sore ears": ("A wolfkin woman in miner's clothes, sitting on her toolbox beside a humming, trembling crystal. She presses both hands over her ears and squeezes her eyes shut.", "A wolfkin woman in miner's clothes sits on her toolbox beside a crystal with a wide grin, thick wool in both ears and her pickaxe over her shoulder.", None),
+ "Gem swallower": ("An orc man with broad shoulders and a black topknot, in miner's clothes, sitting with a bowl of coloured gems on his lap and swallowing them with a big spoon.", "An orc man with broad shoulders, in miner's clothes, sits holding his sore belly, his hands in irons and an empty bowl on his head like a hat.", None),
+}

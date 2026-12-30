@@ -28,3 +28,8 @@ C = {
 "Whirling round shield": ("A round painted shield with a sharp iron rim, spinning on its edge like a top, sparks flying from the ground.", "The painted shield lies flat on the ground.", 1.2),
 "Grave door slab": ("A heavy grey stone slab with a carved ship on it, closing a doorway of three big stones.", "The slab leans beside the doorway of big stones, and the way through is open.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Rower on dry land": ('A tired orc man with broad shoulders and a black topknot, in a sleeveless tunic, on a rowing bench, calling for help. Two blue ghost hands hold his own hands fast to a long wooden oar.', 'He sits free on the bench, leaning on his oar, laughing and wiping his forehead.', None),
+ "Shield thief": ('A grinning catfolk woman in a short leather jacket and trousers, six painted shields strapped to her back. She pulls a seventh out of the bony hands of a sitting skeleton in a rusty helmet.', 'She lies on her heap of shields like a turtle on its back, hands and feet roped. The skeleton hugs its shield.', None),
+}

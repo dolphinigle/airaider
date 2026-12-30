@@ -28,3 +28,8 @@ C = {
 "Water woman": ("A woman of glowing water rising from a round marble basin, pounding down with two giant watery fists. She looks furious.", "The water woman rests in her marble basin with her arms on its edge and a gentle smile.", 1.9),
 "Rolled marble bowl": ("A giant marble fountain bowl standing on its edge between two birch trunks, filling the whole gap.", "The marble bowl leans against the outside of one birch trunk, the gap between the two trunks open.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Old champion": ("A strong, beautiful old woman with a thick white braid, a leather tunic and a golden champion's belt, sitting bent over a full cup of glowing water. She looks at it doubtfully.", 'She stands tall in her leather tunic and laughs, her hands on her golden belt, the cup empty at her feet.', None),
+ "Man with false beard": ("A sly, pretty woman with red curls in a doctor's coat beside a table of little bottles, holding one up for sale. Her long white false beard hangs half off her smooth chin.", "She kneels in her doctor's coat beside her table of little bottles with a sour face, her wrists tied together with her own long white false beard.", None),
+}

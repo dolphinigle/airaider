@@ -28,3 +28,8 @@ C = {
 "Blindfolded stone lady": ("A living stone statue of a blindfolded woman in a long robe, swinging a long sword in a wide sweep.", "The stone woman stands still without her blindfold, the sword lowered, and looks rather embarrassed.", 1.4, "figure"),
 "Fallen stone hammer": ("A fallen judge's hammer of black stone, as long as a wagon and higher than a person.", "The black stone hammer lies there in two halves, with a wide gap between them.", 1.3),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Judge with two purses": ('A human man, a tall, square-jawed judge in a black robe and a white wig, weighing two fat purses in his hands with a greedy smile, beside an open iron cage.', 'A human man, a square-jawed judge in a black robe, sits in a locked iron cage with his white wig crooked and his hands bound, glaring through the bars.', None),
+ "Clerk with a paper tower": ('A tired, handsome human man with tousled brown hair and a grey waistcoat, red words glowing on his hands, swaying under a tower of paper forms taller than himself.', 'A handsome human man with tousled brown hair and a grey waistcoat stands laughing up to his knees in fallen paper forms and stretches both arms.', 2.0),
+}

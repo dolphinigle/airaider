@@ -213,7 +213,17 @@
     "Silver vine tunnel"
    ],
    "after": "He sits on top of the branch with both legs free, laughing and swinging his hat.",
-   "classic": "treasure hunter"
+   "classic": "treasure hunter",
+   "other": {
+    "sex": "woman",
+    "name": "Trapped treasure hunter",
+    "concept": "A beautiful woman in a dusty leather jacket, sitting with one leg caught under a fallen tree branch full of rubies.",
+    "skills": [
+     "levers the heavy branch up with a pickaxe",
+     "lifts the branch off her leg"
+    ],
+    "after": "She sits on top of the branch with both legs free, laughing and swinging her hat."
+   }
   },
   {
    "name": "Jewel tree robber",
@@ -238,7 +248,17 @@
     "Jewel orchard",
     "Cave palm pool"
    ],
-   "after": "She sits hugging the trunk with both arms, her wrists chained together around it, and glares at the emeralds."
+   "after": "She sits hugging the trunk with both arms, her wrists chained together around it, and glares at the emeralds.",
+   "other": {
+    "sex": "man",
+    "name": "Jewel tree robber",
+    "concept": "A masked orc man hacking the emeralds off a small golden tree with a crowbar, stolen jewels spilling out of his full apron.",
+    "skills": [
+     "bets that his arms cannot reach round the trunk, and chains his wrists together",
+     "creeps up behind the tree and chains his wrists together around it"
+    ],
+    "after": "He sits hugging the trunk with both arms, his wrists chained together around it, and glares at the emeralds."
+   }
   },
   {
    "name": "Cactus of green gems",

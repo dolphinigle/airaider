@@ -28,3 +28,8 @@ C = {
 "Sleepwalking cultist": ("An elf woman in a long red nightgown, walking in her sleep with closed eyes and wildly swinging a heavy iron candlestick.", "She sits on the ground fast asleep and smiles, the iron candlestick beside her.", None),
 "Wall of candle wax": ("Thousands of melted candles, run together into one thick white wall of wax between two tall iron candle stands. A few of them still burn.", "The wall of wax has a big round hole in it, high enough to walk through.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman on an altar": ('A big orc man with a black topknot, in a leather vest and trousers, tied with ropes to a small stone altar. He lies there looking bored, his feet hanging over its end.', 'The big orc man with a black topknot, in a leather vest and trousers, sits on the small stone altar and stretches his strong arms with a grin, the cut ropes around him.', 0.9),
+ "Cult champion": ('A tall, muscular dragonkin woman, a champion in a short leather top and skirt, with red war paint and seals of red wax on her skin. One foot on a dented shield, she admires her own raised, bulging arm.', 'The muscular dragonkin woman in a short leather top and skirt sits on the ground and sulks, her arms around her knees and her wrists shackled together before them.', None),
+}

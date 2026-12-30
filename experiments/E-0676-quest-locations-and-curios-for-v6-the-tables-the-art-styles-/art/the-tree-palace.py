@@ -28,3 +28,8 @@ C = {
 "Bow bush": ("A bush grown out of a dozen living bows, their strings drawn tight, shooting one long thorn after another.", "The bush of bows stands still, all its strings hanging down loose.", 1.4),
 "Harp between two trees": ("Dozens of tight silver strings stretched between two silver-barked trees like a giant harp, close together like the bars of a cage.", "The silver strings lie in a shining coil at the foot of one tree, the gap between the two trees open.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Duellist with many gloves": ('An elf woman with short black hair, in a white duelling shirt and dark trousers beside a heap of gloves, a thin sword at her side. Sadly she holds one glove out.', 'She stands there beaming, her thin sword over her shoulder and one glove stuck in her belt.', None),
+ "Traitor with secret plans": ("A human noblewoman in a red gown at a small table, sneaking a look over her shoulder. She spreads out her king's big war map with its red royal seal.", 'She stands there glumly, her hands roped in front of her and her own rolled-up map stuck in her mouth.', None),
+}

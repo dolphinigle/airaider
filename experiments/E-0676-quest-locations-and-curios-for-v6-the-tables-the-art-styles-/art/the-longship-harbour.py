@@ -28,3 +28,8 @@ C = {
 "Biting dragon head": ("The carved wooden dragon head of a longship, alive on its long neck, lunging forward and snapping its sharp teeth.", "The dragon's mouth is stuck wide open, a thick piece of oar wedged upright between its teeth.", 1.9),
 "Gate of ship halves": ("The two halves of an old wooden longship standing on end as the two wings of a gate, tied together with a giant tarred knot.", "The two ship halves stand wide apart, loose rope hanging from both.", 2.4),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Seasick raider": ("A tall, strong wolfkin woman in a raider's leather, sick and miserable, sitting on a coil of rope and hugging a bucket.", 'She sits on the coil of rope with a wide, healthy grin, the bucket upside down beside her.', None),
+ "Raider with a rope": ("A brawny man with a braided blond beard in raider's leather beside a short mast in a wooden block. He ties up a golden church bell with a long rope.", 'He stands with his back to the mast, very annoyed, wound up in the rope from shoulders to knees. The bell stands at his feet.', 2.0),
+}

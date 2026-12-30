@@ -104,6 +104,14 @@ curios:
   rooms: [Pirate pier, Pirate shipyard, Gun deck]
   after: He stands grinning beside the tub with free hands, and the shark looks very disappointed.
   classic: walking the plank
+  other:
+    sex: woman
+    name: "Sailor on the plank"
+    concept: "A strong orc woman with roped hands, standing at the end of a plank that sticks out from stacked barrels over a shark's tub."
+    skills:
+    - "tells her to jump, and catches her as a good captain does"
+    - "runs up the plank, throws her over one shoulder and carries her down"
+    after: "She stands grinning beside the tub with free hands, and the shark looks very disappointed."
 - name: Pirate on an anchor
   concept: A dragonkin woman with an eyepatch and a red headscarf, sitting on a big iron anchor and drinking rum from the bottle.
   kind: person
@@ -114,6 +122,14 @@ curios:
   rooms: [Pirate pier, Pirate shipyard]
   after: She sits on the anchor and sulks, a heavy chain around her waist and the anchor, her wrists in irons.
   classic: chained to an anchor
+  other:
+    sex: man
+    name: "Pirate on an anchor"
+    concept: "A dragonkin man with an eyepatch and a red headscarf, sitting on a big iron anchor and drinking rum from the bottle."
+    skills:
+    - "creeps up and chains him to the anchor before he looks up"
+    - "roars at him until he drops the bottle and holds out his hands"
+    after: "He sits on the anchor and sulks, a heavy chain around his waist and the anchor, his wrists in irons."
 - name: Ghost ship's wheel
   concept: A ghost ship's steering wheel of glowing green crystal, sparkling on a wooden post and turning slowly by itself.
   kind: thing

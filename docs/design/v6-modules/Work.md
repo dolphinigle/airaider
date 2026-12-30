@@ -28,9 +28,9 @@ All happen at once and cost nothing. All can be done again another way until End
 
 | Command | Refused when |
 |---|---|
-| `GiveJob(unit, building, job)` | captive (0428); laid up with three injuries, for any job but a bed (1422); mercs only or thralls only; the skill isn't there; no free seat; for a bed: no injury |
+| `GiveJob(unit, building, job)` | captive (0428); on the run; laid up with three injuries, for any job but a bed (1422); mercs only or thralls only; the skill isn't there; no free seat; for a bed: no injury |
 | the same, `inPlaceOf` another | the same; the other then takes the first one's old seat if they can, else none (2853) |
-| `TakeOffJob(unit)` | no job |
+| `TakeOffJob(unit)` | no job; on the run |
 | `Paint(building, tile, recipe or none)` | no such tile; the building is on Auto; its good isn't unlocked |
 | `SetAuto(building, by hand or Auto)` | Auto isn't bought |
 | `MakeUntil(building, good, number or none)` | the good isn't unlocked; under 0 |
@@ -38,10 +38,10 @@ All happen at once and cost nothing. All can be done again another way until End
 | `LowerLimit`, `Priority` | Auto II isn't bought; under 0; not 1 to 3 |
 
 - **Nobody is put into the two training buildings.** A lesson does that (1472; Training).
-- **Somebody away can be given a job:** they begin when they are back. (v5 actions.ts:959)
+- **Somebody away can be given a job:** they begin when they are back. (v5 actions.ts:959) Not somebody on the run (1080).
 - **More people at work than the manpower allows is not refused here** (1121). End week looks at `OverManpower`.
 
-**It forbids, of modules below:** Fort's `Demolish` when fewer than 4 beds (cells) of that kind are free (the pens: Captives). Units' `Join` has no refusal: whoever takes somebody in asks `FreeBed` first.
+**It forbids, of modules below:** Fort's `Demolish` when fewer than 4 beds (cells) of that kind are free (the pens: Captives); **Units' `Dismiss` and `LetGo` of somebody on the run** (`Duty` *escaped*; 1080), as Units can't know it. Modules above ask `WhyAway`. Units' `Join` has no refusal: whoever takes somebody in asks `FreeBed` first. **Only a child of ours who comes home is never turned away:** their event brings them, bed or not *(Claude's)*. Without a free bed they have no row in `Bed` and take the next that is free, the longest here first; `WithoutBed` says so. It changes nothing else.
 
 ## 4. Calls
 
@@ -66,12 +66,13 @@ Conditions it adds: `HasJob`, `WorksIn` (a building), `IsAwayFor` (the kind of `
 
 | Fact | From | What it does |
 |---|---|---|
-| `UnitJoined` | Units | a bed for a merc, a cell for a thrall |
+| `UnitJoined` | Units | a bed for a merc, a cell for a thrall. Somebody `Unmet` has told nothing yet, so they have no bed, cell or seat, and are in no list here |
 | `StandingChanged` | Units | leaves the job if the kind no longer fits; changes the bed |
-| `UnitLeft` | Units | clears seat, duty, bed |
+| `UnitLeft` | Units | clears seat, duty, bed; a merc without a bed gets it |
 | `LaidUp` | Units | leaves the job; takes a free Patient bed (roster/index.ts:1526) |
 | `Healed` | Units | without injuries left, leaves the Patient bed |
 | `RoomDemolished` | Fort | those who slept there move over; four beds are free by then |
+| `RoomAdded` | Fort | whoever has no bed gets one |
 | `TilesBought` | Fort | each new tile gets the last painted tile's recipe, else the building's first (tiles.ts `lastGood`); the Embassy's stay empty |
 | `AutoBought` | Fort | the building goes on Auto at once (1256) |
 
@@ -80,8 +81,9 @@ Conditions it adds: `HasJob`, `WorksIn` (a building), `IsAwayFor` (the kind of `
 | `Stat` | Of | Basis | Limits | Raised today by |
 |---|---|---|---|---|
 | `UnitWork` | one unit in one building | 1 + 0.5 × (working level − 1), at least 1 (`P.base.wpBase`, `wpPerLevel`) | never under 0 | Diligent +10%, Lazy −10% (traits); a relic for this building; Relations: a friend at work there +1%, a rival +3%; events (somebody's work) |
-| `Effectiveness` | one building | 100% | never under 0 | Fort: tiers, gold levels, T5; its running toggles; Prestige: a building's own bonus; events, at a building that makes no goods |
-| `GoodsMade` | one building that makes goods | 100% | never under 0 | the land (Factions: ±10%); events |
+| `Effectiveness` | one building | 100% | never under 0 | Fort: tiers, gold levels, T5; its running toggles; Prestige: a building's own bonus |
+| `GoodsMade` | one building that makes goods | 100% | never under 0 | the land (Factions: ±10%) |
+| `OutputTimes` | one building where people work, whatever it puts out: goods, favour, recruiting, gold, Prestige, care, training | 100% | never under 0 | events (a building makes more, makes less) |
 | `Manpower` | the fort | 5 (`P.prestige.manpower.base`) | | Prestige: the rungs that count (it alone knows about grace); NewGame: Easy +2, Normal +1 |
 
 - **"Whoms" of a unit's work:** this unit, everybody, mercs, thralls, this building's workers. **Of a building:** this one, all of its category, all.
@@ -90,6 +92,7 @@ Conditions it adds: `HasJob`, `WorksIn` (a building), `IsAwayFor` (the kind of `
 ## 7. Worked out
 
 - `CanWork(unit, building, job)`: the reason, or none. `Candidates(building, job)`: who adds the most, best first.
+- `WithoutBed`: mercs who have none (a child just home; part 3).
 - `WithoutJob`: mercs and thralls with no seat who could work and are not away (a line on "End the week?").
 - `NobodyCanWorkThere(kind of building)`: the missing skill (part 10).
 - `Workers(building)`: the seats' people who are not away (a full planned squad counts as away), and teachers with a `Duty` there.
@@ -144,9 +147,9 @@ Numbers worked out by hand from the code.
 
 **What somebody puts out.** (rules.ts:271) Working level 3 is 1 + 0.5 × 2 = 2.00; level 21 is 11.00. Test: Diligent, a friend beside them, level 3: 2 × (100 + 10 + 1)% = 2.22. *The working level (attributes, relic, what Morale carries) is Units'.*
 
-**A building's output is its people's work × its Effectiveness.** (wp.ts:123) A building without a job counts as 1 worker's work of 1.00. A building with a job and nobody there gives 0.
+**A building's output is its people's work × its Effectiveness × `OutputTimes`.** (wp.ts:123; the last factor: D-1103 point 3985) So an event's "+100%" doubles what the building puts out, however high its Effectiveness is. *Test:* the Embassy, work of 10.00, Effectiveness 160%: 16.00; with an event's +100%: 32.00, not 26.00. A building without a job counts as 1 worker's work of 1.00. A building with a job and nobody there gives 0.
 
-**A tile takes 1 WP a week, first to last.** (tiles.ts:130) Units = part filled × Effectiveness × `GoodsMade` ÷ work a unit, rounded once a tile.
+**A tile takes 1 WP a week, first to last.** (tiles.ts:130) Units = part filled × Effectiveness × `GoodsMade` × `OutputTimes` ÷ work a unit, rounded once a tile.
 
 > Test: the Farm, tier 1, one farmer of 2.00, two tiles of vegetables (0.1905): 1 ÷ 0.1905 = 5.25 a tile, **10.50**. Tier 2: 5.77 and 5.77, 11.54.
 
@@ -198,7 +201,11 @@ Numbers worked out by hand from the code.
 - Test: limit 5; four mercs and three thralls with seats: 5.5, half too much; End week waits. One thrall off: 5.0. A merc of the four goes on a quest: still 5.0.
 - Too many people never stops anybody from joining (D-0839).
 
+**An expecting merc works as always;** only quests are closed to her in the last three weeks (Relations' `OffQuests`; [family.md](../family.md)). No row in `Duty`.
+
 **Beds.** (manpower.ts:221; 1014) A merc needs a bed (4 a Dormitory), a thrall a cell (4 a Prison), a captive a pen (Captives counts those). Test: one Dormitory, four mercs: `FreeBed` none.
+
+> *Test:* one Dormitory, four mercs, a child comes home: five mercs, `WithoutBed` one. A second Dormitory room, or a merc who leaves: they have the bed.
 
 **The job stays.** (foundations 3; 3428) Test: Ann cooks, goes on a quest: no bread this week; next week she cooks, nobody had to do anything. The same after a lesson.
 
@@ -215,7 +222,7 @@ Numbers worked out by hand from the code.
 | The Patient beds waited for an upgrade | open from the start |
 | Teachers sat in two seats a building | a lesson's `Duty` |
 | The preview had its own estimate of the toggles | the week itself, on the side |
-| Land and event were multiplied one after the other | both are shares of `GoodsMade`, added: land +10% and an event's +50% make 160%, in v5 165% |
+| Land and event were multiplied one after the other | the same: land +10% and an event's +50% make 165% (D-1103 point 3985) |
 | A Morale building without people gave a basic service (`needStanding`, now 0); themes, wanted traits; room variants | gone |
 | Building names in the rules (Training Pit, Embassy, Infirmary, Control) | abilities and content rows |
 

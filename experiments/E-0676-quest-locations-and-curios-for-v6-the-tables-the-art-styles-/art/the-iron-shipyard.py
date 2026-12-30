@@ -28,3 +28,8 @@ C = {
 "Wild ship's saw": ("A tall wooden frame with a saw blade as long as a man, racing up and down in a cloud of sawdust.", "The saw blade stands still at the top of its wooden frame, held by a thick iron bar, the way under it free.", 2.1),
 "Gate of dragon heads": ("A closed gate of two red wooden ship's bows, their dragon heads pinned together nose to nose with an iron pin.", "The two red bows stand wide apart like open doors, the dragon heads looking away from each other.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Carver in dragon's mouth": ('A catfolk woman in a work shirt and trousers, stuck up to her waist between the teeth of a big wooden dragon head on a stand, kicking and waving her chisel.', 'A catfolk woman in a work shirt and trousers sits on the lower jaw of a big wooden dragon head on a stand, swinging her legs and laughing, one big wooden tooth in her hand.', 1.5),
+ "Sleeping shipyard guard": ('A dragonkin woman, tall and athletic, in heavy gilded armour, asleep on an iron keg with her chin on her chest and her gloved hands together.', 'A tall, athletic dragonkin woman in heavy gilded armour sits on an iron keg, awake and speechless, her two iron gloves riveted together and her ankle chained to the keg.', None),
+}

@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: [Cabbage garden, Angel washroom, "Monks' bakery"]
   after: He sits there with a wide grin and one fist raised, a travel bag beside him, the washing thrown on the ground.
+  other:
+    sex: woman
+    name: "Unhappy nun"
+    concept: "A tall, strong wolfkin nun on a bench, squeezing her prayer beads and looking up for help, the soldiers' dirty washing heaped on her lap."
+    skills:
+    - "prays with her, and they agree that some anger is holy"
+    - "tells her that the company has fights worth being angry for"
+    after: "She sits there with a wide grin and one fist raised, a travel bag beside her, the washing thrown on the ground."
 - name: False monk
   concept: An elf man kneeling on a prayer bench in a monk's robe far too short, his blue uniform and army boots showing under it.
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: [Halberd crypt, Canteen in a chapel, Cannonball library]
   after: He kneels there with his hood pulled down and tied shut over his whole face, his wrists roped together and his shoulders drooping.
   classic: hood over the head
+  other:
+    sex: woman
+    name: "False nun"
+    concept: "An elf woman kneeling on a prayer bench in a nun's robe far too short, her blue uniform and army boots showing under it."
+    skills:
+    - "promises not to tell her sergeant if she holds still"
+    - "roars at her like her sergeant, and she hides under her own hood"
+    after: "She kneels there with her hood pulled down and tied shut over her whole face, her wrists roped together and her shoulders drooping."
 - name: Golden horse blanket
   concept: A wooden saddle stand with an old altar cloth of pure gold thread thrown over it as a horse blanket.
   kind: thing

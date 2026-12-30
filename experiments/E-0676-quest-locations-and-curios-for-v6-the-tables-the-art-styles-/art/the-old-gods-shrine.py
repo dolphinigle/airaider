@@ -28,3 +28,8 @@ C = {
 "Tea kettle with paws": ("An iron tea kettle with a badger's paws and tail, hopping about angrily and spitting boiling tea from its spout.", "The kettle squats there quietly with its paws folded and a cork in its spout.", .7),
 "Fallen stone gate": ("A fallen stone gate, its broken pillars and thick beam lying crosswise over each other in one high heap.", "The broken stones lie in two heaps, with a clear way between them.", 1.6),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman paid with leaves": ('An unhappy, handsome elf man with long auburn hair, in travelling clothes, sitting on a stone and holding out his open purse, nothing but dry leaves falling out of it.', 'The elf man with long auburn hair stands there laughing, in travelling clothes, a travel bag on his back and dry leaves scattered around his feet.', None),
+ "Fox mask priestess": ("A sly, lean man with a black topknot, in a priest's red robe and a white fox mask, kneeling at a whetstone and sharpening a long curved knife.", 'The lean man in the red robe kneels there, his white fox mask pushed up over his black topknot, his face sour, his neck and both wrists locked in a wooden yoke.', None),
+}

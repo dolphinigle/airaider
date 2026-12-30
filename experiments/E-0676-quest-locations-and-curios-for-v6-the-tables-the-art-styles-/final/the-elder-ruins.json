@@ -219,6 +219,16 @@
     "before": "a grown dragonkin woman with a woman's face, two short curved dark horns, messy red hair and a dark green scaly tail, in a brown explorer's jacket, trousers and laced boots, sitting on her big travel pack. She is pale, with dark rings under her eyes, and props her tired eyes wide open with two little wooden matches, looking frightened.",
     "after": "the same woman with the same face, horns, red hair and clothes, standing in front of her pack, stretching both arms high and laughing, her eyes clear and rested, the two little matches lying at her feet."
    },
+   "other": {
+    "sex": "man",
+    "name": "Man afraid to sleep",
+    "concept": "A frightened, worn-out dragonkin man in explorer's clothes, sitting on his pack and propping his eyes open with two matches.",
+    "skills": [
+     "gives him drops for a short, deep sleep without any dreams",
+     "lets him sleep for an hour and keeps watch over him"
+    ],
+    "after": "He stands there stretching both arms and laughing with bright eyes, the matches on the ground."
+   },
    "height": null
   },
   {
@@ -245,7 +255,17 @@
     "Octopus statues"
    ],
    "after": "He kneels on his cushion with drooping shoulders, the hood tied shut over his whole face and his wrists roped together.",
-   "classic": "hood over the head"
+   "classic": "hood over the head",
+   "other": {
+    "sex": "woman",
+    "name": "Priestess with a big hood",
+    "concept": "A woman in a black robe with a very big hood, kneeling on a purple cushion and praying to the thing in the deep.",
+    "skills": [
+     "asks to pray with her, and pulls her hood down over her face",
+     "roars at her until she pulls the hood over her own face"
+    ],
+    "after": "She kneels on her cushion with drooping shoulders, the hood tied shut over her whole face and her wrists roped together."
+   }
   },
   {
    "name": "Octopus dripping oil",

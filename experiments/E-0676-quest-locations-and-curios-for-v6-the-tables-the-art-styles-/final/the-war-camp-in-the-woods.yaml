@@ -100,6 +100,14 @@ curios:
   after: He sits up on the log with a wide grin and one arm flexed, the crushed crown thrown on the ground.
   picture: q101-c1-2
   words: {title: "A big orc man on a log.", before: "a huge, grown orc man with green skin, two thick tusks, a black topknot and one swollen, dark blue eye, in a sleeveless fur vest and leather trousers, sitting slumped on a thick log. A crown of white bones sits crooked and crushed on his head. He looks up sadly like a scolded dog and reaches out one big open hand for help.", after: "the same orc man with the same face, topknot and fur vest, sitting up straight on the same log, grinning from ear to ear, one arm raised and bent to show its enormous muscle, his eye almost healed. The crushed bone crown lies on the ground by his feet."}
+  other:
+    sex: woman
+    name: "Beaten orc chief"
+    concept: "A sad strong orc woman with a black eye and a crushed crown of bones, sitting on a log and reaching out for help."
+    skills:
+    - "tells her that every good fighter has lost once"
+    - "cools her black eye and sets her sore jaw"
+    after: "She sits up on the log with a wide grin and one arm flexed, the crushed crown thrown on the ground."
 - name: Camp cook
   concept: A strong orc woman in a war helmet and stained apron, leaning on a post and plucking a chicken beside a sack of stolen hens.
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: [Camp kitchen, Rows of hide tents]
   after: She stands roped to the post from her shoulders to her knees, her wrists bound, with a sour face and feathers in her hair.
   classic: enemy cook; tied to a post
+  other:
+    sex: man
+    name: "Camp cook"
+    concept: "A strong orc man in a war helmet and stained apron, leaning on a post and plucking a chicken beside a sack of stolen hens."
+    skills:
+    - "asks for his secret recipe, and ties him to the post while he shuts his eyes to remember it"
+    - "roars at him to drop the chicken and stand still"
+    after: "He stands roped to the post from his shoulders to his knees, his wrists bound, with a sour face and feathers in his hair."
 - name: Giant boar's head
   concept: The head of a giant boar on a thick stake, its eyes shut, its long curved tusks shining and glittering like crystal.
   kind: thing

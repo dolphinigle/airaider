@@ -28,3 +28,8 @@ C = {
 "Ghost with a lasso": ("The pale blue ghost of a man in hunter's hides, whirling a long lasso of light high above his head.", "He sits on the ground with a crooked smile, his lasso of light coiled up beside him.", 1.6),
 "Wall of golden grass": ("A high wall of golden grass, its thick stalks plaited together like a giant mat.", "A clear, wide way leads through the high golden grass.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Huntress with a bow": ('A dragonkin man, a broad-shouldered hunter with a bow, sitting helplessly on a rock. A cheeky ghost hare of blue light sits on his knee, his arrow right through it.', 'A dragonkin man, a broad-shouldered hunter, sits on the rock with a wide grin, his bow over his shoulder, a full quiver on his back.', None),
+ "Elegant big-game hunter": ('An elf man, a handsome gentleman in a white hunting coat and a feathered hat, sawing at the tall glowing antlers of a sad ghost stag on a rope.', 'An elf man in a white hunting coat kneels scowling with roped hands. Beside him stands the ghost stag, free, with his feathered hat on its antlers.', 1.5),
+}

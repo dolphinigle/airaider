@@ -222,7 +222,17 @@
     "Manor porch",
     "Dust sheet parlour"
    ],
-   "after": "He sits up straight and grins, his lantern held high and the sheet around his shoulders like a cape."
+   "after": "He sits up straight and grins, his lantern held high and the sheet around his shoulders like a cape.",
+   "other": {
+    "sex": "woman",
+    "name": "Watchwoman under a sheet",
+    "concept": "A tall, strong wolfkin woman in a watchman's coat, trembling under a white bed sheet, her frightened face peeping out at the squad.",
+    "skills": [
+     "tells her that brave people are afraid too, and go on all the same",
+     "offers her good pay and work by daylight"
+    ],
+    "after": "She sits up straight and grins, her lantern held high and the sheet around her shoulders like a cape."
+   }
   },
   {
    "name": "Ghost caller",
@@ -247,7 +257,17 @@
     "Old music room",
     "Portrait gallery"
    ],
-   "after": "She kneels at the table with an offended face, her arms and wrists wound up tightly in her own long pearl necklace."
+   "after": "She kneels at the table with an offended face, her arms and wrists wound up tightly in her own long pearl necklace.",
+   "other": {
+    "sex": "man",
+    "name": "Ghost caller",
+    "concept": "A proud man in black velvet with a long pearl necklace, kneeling at a low table and calling pale mist out of a crystal ball.",
+    "skills": [
+     "sneaks up behind him and winds his long pearls around his wrists",
+     "asks the ghost in the mist for help, and it ties him up with his own pearls"
+    ],
+    "after": "He kneels at the table with an offended face, his arms and wrists wound up tightly in his own long pearl necklace."
+   }
   },
   {
    "name": "Ghost orchid",

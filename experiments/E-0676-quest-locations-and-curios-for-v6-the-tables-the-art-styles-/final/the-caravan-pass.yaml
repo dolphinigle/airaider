@@ -101,6 +101,14 @@ curios:
   holds: [recruit]
   rooms: [Road of painted stones, Ledge of frozen waterfalls]
   after: She kneels there stretching her arms with a happy smile, and the tower of bales stands beside her.
+  other:
+    sex: man
+    name: "Overloaded porter"
+    concept: "A strong wolfkin man on his knees under a tower of bales three times his own size, tied to his back."
+    skills:
+    - "lifts the whole tower off his back"
+    - "offers him better pay for carrying less, and unties the load"
+    after: "He kneels there stretching his arms with a happy smile, and the tower of bales stands beside him."
 - name: Robbers' spy on a carpet
   concept: A catfolk man lying on his belly on a spread blue carpet, watching the caravans through a brass spyglass and taking notes.
   kind: person
@@ -111,6 +119,14 @@ curios:
   rooms: [Caravan camp, Ledge of frozen waterfalls]
   after: He lies rolled up in the blue carpet with a rope around it, only his cross face and his roped hands looking out.
   classic: rolled in a carpet
+  other:
+    sex: woman
+    name: "Robbers' spy on a carpet"
+    concept: "A catfolk woman lying on her belly on a spread blue carpet, watching the caravans through a brass spyglass and taking notes."
+    skills:
+    - "creeps up from behind and rolls her up in the carpet"
+    - "grabs the edge of the carpet and rolls her up with one strong pull"
+    after: "She lies rolled up in the blue carpet with a rope around it, only her cross face and her roped hands looking out."
 - name: Golden stone snail
   concept: A grey boulder with the coiled shell of an ancient giant snail in it, which has turned to shining golden stone.
   kind: thing

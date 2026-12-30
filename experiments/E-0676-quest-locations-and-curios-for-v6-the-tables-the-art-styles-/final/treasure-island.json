@@ -214,7 +214,17 @@
     "Field of holes",
     "Giant red cross"
    ],
-   "after": "She stands on the heap with a big grin and her shovel over her shoulder."
+   "after": "She stands on the heap with a big grin and her shovel over her shoulder.",
+   "other": {
+    "sex": "man",
+    "name": "Tired treasure digger",
+    "concept": "A strong catfolk man with blisters on his hands, sitting on a heap of sand beside his shovel and an empty chest.",
+    "skills": [
+     "cools and bandages his sore hands",
+     "offers him pay every week, which no hole has ever given him"
+    ],
+    "after": "He stands on the heap with a big grin and his shovel over his shoulder."
+   }
   },
   {
    "name": "Pirate with a sieve",
@@ -240,7 +250,17 @@
     "Diggers' sail camp"
    ],
    "after": "Only his furious head and his roped hands look out of the heap of sand, the sieve on his head like a helmet.",
-   "classic": "pirate; buried in sand to the neck"
+   "classic": "pirate; buried in sand to the neck",
+   "other": {
+    "sex": "woman",
+    "name": "Pirate with a sieve",
+    "concept": "A tall orc woman with golden earrings, a pirate kneeling and shaking the whole beach through a kitchen sieve, a high heap of sand behind her.",
+    "skills": [
+     "shovels the whole heap down on her in one go, then ties her hands",
+     "creeps around the heap and pushes it over on her, then ties her hands"
+    ],
+    "after": "Only her furious head and her roped hands look out of the heap of sand, the sieve on her head like a helmet."
+   }
   },
   {
    "name": "Lump of whale wax",

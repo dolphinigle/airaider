@@ -28,3 +28,8 @@ C = {
 "Tipsy axe thrower": ("A drunk, laughing woman in a shieldmaiden's leather armour, a mug in one hand, hurling an axe. Three more axes stick askew in a round wooden target on legs.", "She sits beside the target and hugs her mug. One axe sticks in its very middle.", None),
 "Wall of barrels": ("A wall of heavy oak barrels, stacked four high between two thick timber posts.", "The wall has a wide gap down to the ground, with barrels still stacked at both posts.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Drunk mercenary": ('A tall, strong dragonkin woman in dented armour, sitting at a barrel with nine empty mugs on it. She holds her aching head and a very long strip of paper, her bill.', 'She sits at the barrel wide awake with a thankful grin, a glass of water in her hand.', None),
+ "Beer thief with a straw": ('A wolfkin man in his prime, broad-shouldered, crouching in an open barrel with a sly grin. He drinks through a very long straw from the beer keg beside it.', 'The barrel has a wooden lid with two holes. His sour face looks out of one, his roped hands out of the other.', 1.2),
+}

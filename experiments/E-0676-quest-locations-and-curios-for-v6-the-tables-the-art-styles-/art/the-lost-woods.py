@@ -28,3 +28,8 @@ C = {
 "Owlbear": ("A huge brown bear with an owl's beak, round eyes and feathers, reared up and striking down with its long claws.", "The owl-headed bear sits peacefully on its bottom, its head turned all the way round to the back.", 1.7),
 "Rolled-up path": ("A forest path rolled up like a giant carpet, earth inside, grass and flowers outside. It is jammed between two tree trunks.", "The path lies rolled out flat between the two tree trunks, with flowers along both its edges.", 1.7),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Explorer with a string": ("An orc woman in explorer's clothes, sitting on her backpack in a tangle of string. She stares helplessly at both ends of it in her hands.", 'She sits there laughing, the string rolled up into a neat ball in her hand.', None),
+ "False forest guide": ("A sly catfolk woman in a big green guide's hat, sweetly beckoning with one hand. Behind her back she hides a rope and an open sack.", 'She stands there offended, her wrists roped together and a big cowbell around her neck.', None),
+}

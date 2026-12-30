@@ -218,7 +218,17 @@
     "Field of hide frames",
     "Healer's herb hut"
    ],
-   "after": "He sits on the log and breathes in deeply with a smile, the headdress lying on the ground."
+   "after": "He sits on the log and breathes in deeply with a smile, the headdress lying on the ground.",
+   "other": {
+    "sex": "woman",
+    "name": "Sneezing warrior",
+    "concept": "A catfolk woman on a log with a huge feather headdress and a red nose, sneezing into a cloth.",
+    "skills": [
+     "finds out that feathers make her sneeze, and takes them off her",
+     "tells her that the company wears helmets and no feathers"
+    ],
+    "after": "She sits on the log and breathes in deeply with a smile, the headdress lying on the ground."
+   }
   },
   {
    "name": "Greedy woman chief",
@@ -244,7 +254,17 @@
     "Council elm"
    ],
    "after": "She sits there outraged, her arms and legs roped to the carved chair, her fur cloak over one eye.",
-   "classic": "tied to a chair"
+   "classic": "tied to a chair",
+   "other": {
+    "sex": "man",
+    "name": "Greedy chief",
+    "concept": "A strong dragonkin man in a cloak of bear fur, sitting on a carved wooden chair and gnawing at a whole roast goose.",
+    "skills": [
+     "creeps up and ties him to the chair while he gnaws",
+     "sings a song about his great deeds, and ties him up while he listens with closed eyes"
+    ],
+    "after": "He sits there outraged, his arms and legs roped to the carved chair, his fur cloak over one eye."
+   }
   },
   {
    "name": "Lump of red copper",

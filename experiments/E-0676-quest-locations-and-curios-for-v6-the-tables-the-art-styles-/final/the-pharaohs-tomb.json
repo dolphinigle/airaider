@@ -212,7 +212,17 @@
     "Court of flower pillars",
     "Sand-filled stairway"
    ],
-   "after": "The pillar lies on the ground, and she stands behind it, laughing and showing her muscles."
+   "after": "The pillar lies on the ground, and she stands behind it, laughing and showing her muscles.",
+   "other": {
+    "sex": "man",
+    "name": "Man under a pillar",
+    "concept": "A big, strong orc man bent under a fallen stone pillar, holding it up on his shoulders with his last strength.",
+    "skills": [
+     "takes half of the weight, and they throw it off together",
+     "sets a strong beam under it, so that he can step out"
+    ],
+    "after": "The pillar lies on the ground, and he stands behind it, laughing and showing his muscles."
+   }
   },
   {
    "name": "Mummy maker",
@@ -238,7 +248,17 @@
     "Room of false doors"
    ],
    "after": "He sits on the stool wrapped in his own bandages from his neck to his toes, only his sour face looking out.",
-   "classic": "wrapped in bandages like a mummy"
+   "classic": "wrapped in bandages like a mummy",
+   "other": {
+    "sex": "woman",
+    "name": "Mummy maker",
+    "concept": "A slender woman in a leopard skin dress, sitting on a stool with a heap of bandages and measuring the squad with her eyes.",
+    "skills": [
+     "asks to be shown how to wrap a mummy, and practises on her",
+     "roars at her to sit still, and wraps her up"
+    ],
+    "after": "She sits on the stool wrapped in her own bandages from her neck to her toes, only her sour face looking out."
+   }
   },
   {
    "name": "Mummy jars",

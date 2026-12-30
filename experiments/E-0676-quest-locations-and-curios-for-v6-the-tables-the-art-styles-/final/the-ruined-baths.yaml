@@ -101,6 +101,14 @@ curios:
   holds: [recruit]
   rooms: [Rug-filled bathhouse, Headless statue corridor]
   after: He stands there beaming in a coat and trousers made of red carpet, the towel over his shoulder.
+  other:
+    sex: woman
+    name: "Woman in towels"
+    concept: "A strong, fit wolfkin woman in nothing but a short top and skirt of white towels, very embarrassed, because her clothes were stolen."
+    skills:
+    - "sews her a coat and trousers out of an old red carpet"
+    - "gets her a coat and trousers of carpet cloth for half the price"
+    after: "She stands there beaming in a coat and trousers made of red carpet, a towel over her shoulder."
 - name: Assassin painting daggers
   concept: An elf woman in black silk with a cloth over her mouth, sitting on a cushion and painting green poison onto small daggers.
   kind: person
@@ -111,6 +119,14 @@ curios:
   rooms: ["Lamp sellers' steam room", Low brick pillar cellar]
   after: She sits on the cushion with a furious look, roped from her shoulders to her knees, wrists too, with green paint on her nose.
   classic: assassin; rope from shoulders to knees
+  other:
+    sex: man
+    name: "Assassin painting daggers"
+    concept: "An elf man in black silk with a cloth over his mouth, sitting on a cushion and painting green poison onto small daggers."
+    skills:
+    - "throws a weighted rope from far away, and it winds itself around him"
+    - "roars at him to drop the brush, and ties him up"
+    after: "He sits on the cushion with a furious look, roped from his shoulders to his knees, wrists too, with green paint on his nose."
 - name: Fish of golden tiles
   concept: A piece of broken wall standing on its edge, higher than a person, with a big fish on it made of tiny golden tiles.
   kind: thing

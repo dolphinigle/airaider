@@ -1,0 +1,275 @@
+[
+ {
+  "id": "rd01",
+  "kind": "Return",
+  "thing": [
+   "northerner",
+   "northerner"
+  ],
+  "facts": "The father {A} is a northerner; the grown child {C} is a northerner, twenty years old. The place {C} comes from: the hall of the old gods above the clouds, where one feast lasts a year, in the region of the Northern Jarldom.",
+  "who": [
+   "{A} a man, the father; {C} a woman, the daughter",
+   "{A} a man, the father; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rd05",
+  "kind": "Return",
+  "thing": [
+   "northerner",
+   "wolfkin"
+  ],
+  "facts": "The father {A} is a northerner; the grown child {C} is a wolfkin, twenty years old. The place {C} comes from: the forest of the ancestors, which only the bone witches can enter, in the region of the Wolfkin Tribes.",
+  "who": [
+   "{A} a man, the father; {C} a woman, the daughter",
+   "{A} a man, the father; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rd09",
+  "kind": "Return",
+  "thing": [
+   "northerner",
+   "orc"
+  ],
+  "facts": "The father {A} is a northerner; the grown child {C} is an orc, twenty years old. The place {C} comes from: the war camp of the ancestors, which the blood-shamans open with drums, in the region of the Orc Horde.",
+  "who": [
+   "{A} a man, the father; {C} a woman, the daughter",
+   "{A} a man, the father; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rd13",
+  "kind": "Return",
+  "thing": [
+   "westerner",
+   "southerner"
+  ],
+  "facts": "The father {A} is a westerner; the grown child {C} is a southerner, twenty years old. The place {C} comes from: an island that rises from the sea only at high tide, kept by the sea witches, in the region of the Southern Isles.",
+  "who": [
+   "{A} a man, the father; {C} a woman, the daughter",
+   "{A} a man, the father; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rd17",
+  "kind": "Return",
+  "thing": [
+   "westerner",
+   "dragonkin"
+  ],
+  "facts": "The father {A} is a westerner; the grown child {C} is a dragonkin, twenty years old. The place {C} comes from: a valley inside the mountain, where the oldest dragon sleeps and dreams, in the region of the Dragon Throne.",
+  "who": [
+   "{A} a man, the father; {C} a woman, the daughter",
+   "{A} a man, the father; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rd21",
+  "kind": "Return",
+  "thing": [
+   "easterner",
+   "easterner"
+  ],
+  "facts": "The father {A} is an easterner; the grown child {C} is an easterner, twenty years old. The place {C} comes from: a school of the immortals on a mountain in the mist, in the region of the Eastern Empire.",
+  "who": [
+   "{A} a man, the father; {C} a woman, the daughter",
+   "{A} a man, the father; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rd25",
+  "kind": "Return",
+  "thing": [
+   "easterner",
+   "elf"
+  ],
+  "facts": "The father {A} is an easterner; the grown child {C} is an elf, twenty years old. The place {C} comes from: a grove at the heart of the oldest tree, in the region of the Elven Woods.",
+  "who": [
+   "{A} a man, the father; {C} a woman, the daughter",
+   "{A} a man, the father; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rd29",
+  "kind": "Return",
+  "thing": [
+   "southerner",
+   "westerner"
+  ],
+  "facts": "The father {A} is a southerner; the grown child {C} is a westerner, twenty years old. The place {C} comes from: an enchanted castle behind a hedge of roses, in the region of the Western Kingdom.",
+  "who": [
+   "{A} a man, the father; {C} a woman, the daughter",
+   "{A} a man, the father; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rd33",
+  "kind": "Return",
+  "thing": [
+   "southerner",
+   "catfolk"
+  ],
+  "facts": "The father {A} is a southerner; the grown child {C} is a catfolk, twenty years old. The place {C} comes from: a palace inside a djinn's lamp, in the region of the Catfolk Bazaar.",
+  "who": [
+   "{A} a man, the father; {C} a woman, the daughter",
+   "{A} a man, the father; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rd37",
+  "kind": "Return",
+  "thing": [
+   "wolfkin",
+   "northerner"
+  ],
+  "facts": "The father {A} is a wolfkin; the grown child {C} is a northerner, twenty years old. The place {C} comes from: the hall of the old gods above the clouds, where one feast lasts a year, in the region of the Northern Jarldom.",
+  "who": [
+   "{A} a man, the father; {C} a woman, the daughter",
+   "{A} a man, the father; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rd41",
+  "kind": "Return",
+  "thing": [
+   "wolfkin",
+   "wolfkin"
+  ],
+  "facts": "The father {A} is a wolfkin; the grown child {C} is a wolfkin, twenty years old. The place {C} comes from: the forest of the ancestors, which only the bone witches can enter, in the region of the Wolfkin Tribes.",
+  "who": [
+   "{A} a man, the father; {C} a woman, the daughter",
+   "{A} a man, the father; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rd45",
+  "kind": "Return",
+  "thing": [
+   "wolfkin",
+   "orc"
+  ],
+  "facts": "The father {A} is a wolfkin; the grown child {C} is an orc, twenty years old. The place {C} comes from: the war camp of the ancestors, which the blood-shamans open with drums, in the region of the Orc Horde.",
+  "who": [
+   "{A} a man, the father; {C} a woman, the daughter",
+   "{A} a man, the father; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rd49",
+  "kind": "Return",
+  "thing": [
+   "catfolk",
+   "southerner"
+  ],
+  "facts": "The father {A} is a catfolk; the grown child {C} is a southerner, twenty years old. The place {C} comes from: an island that rises from the sea only at high tide, kept by the sea witches, in the region of the Southern Isles.",
+  "who": [
+   "{A} a man, the father; {C} a woman, the daughter",
+   "{A} a man, the father; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rd53",
+  "kind": "Return",
+  "thing": [
+   "catfolk",
+   "dragonkin"
+  ],
+  "facts": "The father {A} is a catfolk; the grown child {C} is a dragonkin, twenty years old. The place {C} comes from: a valley inside the mountain, where the oldest dragon sleeps and dreams, in the region of the Dragon Throne.",
+  "who": [
+   "{A} a man, the father; {C} a woman, the daughter",
+   "{A} a man, the father; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rd57",
+  "kind": "Return",
+  "thing": [
+   "elf",
+   "easterner"
+  ],
+  "facts": "The father {A} is an elf; the grown child {C} is an easterner, twenty years old. The place {C} comes from: a school of the immortals on a mountain in the mist, in the region of the Eastern Empire.",
+  "who": [
+   "{A} a man, the father; {C} a woman, the daughter",
+   "{A} a man, the father; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rd61",
+  "kind": "Return",
+  "thing": [
+   "elf",
+   "elf"
+  ],
+  "facts": "The father {A} is an elf; the grown child {C} is an elf, twenty years old. The place {C} comes from: a grove at the heart of the oldest tree, in the region of the Elven Woods.",
+  "who": [
+   "{A} a man, the father; {C} a woman, the daughter",
+   "{A} a man, the father; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rd65",
+  "kind": "Return",
+  "thing": [
+   "dragonkin",
+   "westerner"
+  ],
+  "facts": "The father {A} is a dragonkin; the grown child {C} is a westerner, twenty years old. The place {C} comes from: an enchanted castle behind a hedge of roses, in the region of the Western Kingdom.",
+  "who": [
+   "{A} a man, the father; {C} a woman, the daughter",
+   "{A} a man, the father; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rd69",
+  "kind": "Return",
+  "thing": [
+   "dragonkin",
+   "catfolk"
+  ],
+  "facts": "The father {A} is a dragonkin; the grown child {C} is a catfolk, twenty years old. The place {C} comes from: a palace inside a djinn's lamp, in the region of the Catfolk Bazaar.",
+  "who": [
+   "{A} a man, the father; {C} a woman, the daughter",
+   "{A} a man, the father; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rd73",
+  "kind": "Return",
+  "thing": [
+   "orc",
+   "northerner"
+  ],
+  "facts": "The father {A} is an orc; the grown child {C} is a northerner, twenty years old. The place {C} comes from: the hall of the old gods above the clouds, where one feast lasts a year, in the region of the Northern Jarldom.",
+  "who": [
+   "{A} a man, the father; {C} a woman, the daughter",
+   "{A} a man, the father; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rd77",
+  "kind": "Return",
+  "thing": [
+   "orc",
+   "wolfkin"
+  ],
+  "facts": "The father {A} is an orc; the grown child {C} is a wolfkin, twenty years old. The place {C} comes from: the forest of the ancestors, which only the bone witches can enter, in the region of the Wolfkin Tribes.",
+  "who": [
+   "{A} a man, the father; {C} a woman, the daughter",
+   "{A} a man, the father; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rd81",
+  "kind": "Return",
+  "thing": [
+   "orc",
+   "orc"
+  ],
+  "facts": "The father {A} is an orc; the grown child {C} is an orc, twenty years old. The place {C} comes from: the war camp of the ancestors, which the blood-shamans open with drums, in the region of the Orc Horde.",
+  "who": [
+   "{A} a man, the father; {C} a woman, the daughter",
+   "{A} a man, the father; {C} a man, the son"
+  ]
+ }
+]

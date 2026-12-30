@@ -28,3 +28,8 @@ C = {
 "Wicked jester": ("A lanky fairy man in a jester's clothes and a cap with bells, grinning nastily. He stands on his hands and hurls knives with his feet.", "He sits on the ground with his mouth open in wonder, his knives lying around him.", 1.2),
 "Door on its head": ("A heavy oak door, shut tight, standing upside down in its stone frame with the arch at the bottom. The big bronze lion face on it is upside down too, and scowls.", "The upside-down door stands wide open in its frame, and the lion face on it smiles.", 2.0, "thing"),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Dizzy explorer": ("A dragonkin woman in explorer's clothes, slim and athletic, sitting on the ground and clinging with both arms to a big iron anvil, terrified.", "A dragonkin woman in explorer's clothes, slim and athletic, sits beside a big iron anvil with her hands free, laughing at herself.", None),
+ "Fairy knight getting dressed": ('A tall, angry fairy woman with a long white-blonde plait, a knight only half in her silver armour over a padded tunic and trousers. She holds a leg plate under one arm and shakes her fist.', 'A tall fairy woman with a long white-blonde plait, a knight, stands in closed silver armour as stiff as a statue, her iron gloves chained together, her angry face in the open helmet and the plait hanging out over her shoulder.', None),
+}

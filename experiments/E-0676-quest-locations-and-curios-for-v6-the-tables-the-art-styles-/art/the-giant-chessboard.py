@@ -28,3 +28,8 @@ C = {
 "Strict stone bishop": ("A big living stone bishop with a pointed chess bishop's hat, beating down hard with his heavy staff, a strict frown on his face.", "The stone bishop nods contentedly, his staff standing on the ground beside him.", 1.9),
 "Row of black pawns": ("Five black stone chess pawns with grim faces, standing shoulder to shoulder like a wall.", "The middle pawn has stepped out of the row, leaving a wide open gap between the other four.", 1.1, "thing"),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Horse-headed knight": ("A tired, broad-shouldered man in shining knight's armour, a big wooden horse's head over his own, standing on a round chess base. He waves for help.", "A handsome, broad-shouldered man in shining knight's armour stands on a round chess base with a big wooden horse's head under his arm, laughing, his short blond hair a mess.", None),
+ "Bribed referee": ('An orc man with a black topknot and a black and white checkered coat, a whistle around his neck, sitting on the edge of a hollow chess tower. He counts a double handful of coins.', 'An orc man with a black topknot and a black and white checkered coat is stuck in a hollow chess tower up to his chest, his hands roped together and his own whistle in his mouth.', 1.9),
+}

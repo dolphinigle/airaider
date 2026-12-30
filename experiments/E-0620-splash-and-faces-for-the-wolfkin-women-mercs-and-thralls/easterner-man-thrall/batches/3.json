@@ -60,26 +60,6 @@
   ]
  },
  {
-  "id": "thrall-athletics-3",
-  "plan": "Hollow water hauler finds the moon in his bucket",
-  "kind": "quiet",
-  "shape": "kneel or crouch",
-  "low": true,
-  "eyes": "away",
-  "pose": "He kneels over his full water bucket, lips parted, face softly lit, his eyes lowered to the moon reflected in the water.",
-  "place": "On a clear moonlit night, beside the stone well in a walled work yard.",
-  "out": "a worn loose smoke-grey blanket coat wrapped across the chest and falling to the shins, long frayed sleeves, faded-rust patches, plain ash belt, loose ash trousers, feet wrapped in ash cloth",
-  "res": "a single rough cord knotted round his left wrist",
-  "kit": "a full wooden water bucket with a rope handle",
-  "look": "pale skin, long loose ash-black hair falling over the cheeks, dull grey-brown eyes with tired shadows, a long fine-boned face",
-  "faces": [
-   "lowered empty gaze, lips parted",
-   "lips barely lift, eyes down",
-   "brow creased hard, hollow stare darkening",
-   "dull eyes lift, breath caught"
-  ]
- },
- {
   "id": "thrall-cooking-3",
   "plan": "Eel griller whirls supper to the masters' tables",
   "kind": "movement",
@@ -197,26 +177,6 @@
    "bright-eyed, breathless grin of discovery",
    "tight lips, sharp correcting glare",
    "blinking wide, lips silently recounting"
-  ]
- },
- {
-  "id": "thrall-magic-3",
-  "plan": "Numb smoke mage looses a giant he doesn't watch",
-  "kind": "movement",
-  "shape": "cast",
-  "low": false,
-  "eyes": "viewer",
-  "pose": "He drags his smoking censer through a slow arc with bound hands, a huge smoke dragon rising behind, his empty eyes on the viewer.",
-  "place": "Under a white midday sun, on the sand of a roaring stone arena.",
-  "out": "a worn burnt-grey layered sackcloth gown falling to the ankles, crossed at the chest, smoke-grey under-layer at the ragged hem, long scorched trailing sleeves, frayed dead-leaf-brown rope belt, bare feet",
-  "res": "a hinged rough iron collar with a short chain hanging at its front, and wrists tied together with slightly slack rope",
-  "kit": "a small round bronze censer on a short cord",
-  "look": "sallow light skin, long uncombed black-grey hair past the shoulders, empty brown eyes with tired shadows, patchy dark stubble",
-  "faces": [
-   "drained stare, slack brows",
-   "mouth corner stirs, eyes empty",
-   "slow bitter look, jaw set",
-   "tired eyes widen, then blank"
   ]
  },
  {

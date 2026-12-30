@@ -11,9 +11,10 @@
 - **Apprentice** only when learning is what they are; a young smith who works for himself is a Smith.
 - **Freed Thrall** only when their own story says they were freed or escaped. A thrall has the background of the life before.
 - A god known for a trade takes the trade: a forge god is a Smith. Other gods are Nobles.
+- **A new background needs its stories:** two old jobs and two stories for each archetype, gender, and merc or captive, 1,260 in all, in the style of [prompts.md](prompts.md) 4d (E-0761 README, "Adding"). A new person in the unit table needs none: the stories go by archetype and background, and the picture gives only its own line.
 - **No new background for a trade that one of these covers** (the designer, points 3361, 3364): guards are Soldiers, gladiators Fighters, miners Laborers, fishers and monster hunters Hunters, innkeepers Cooks, alchemists Scientists.
 
-**Who has which.** All 6,192 mercs and thralls are sorted by these rules: 5,774 are right at once, 417 pass, 1 fit none well. The list, by id: E-0710 `backgrounds/map.json`. New people get theirs from this page.
+**Who has which.** All 6,192 mercs and thralls are sorted by these rules: 5,774 are right at once, 417 pass, 1 fit none well. Everybody added later (39 by 30 December 2026) is in the list too. The list, by id: E-0710 `backgrounds/map.json`. New people get theirs from this page.
 
 **Changed from v5:** Beast Handler is new, and Thug and Bandit are one, Outlaw (point 3372). Wanderer is called Traveler (point 3377). So v6 has 38 too, though not the same 38.
 

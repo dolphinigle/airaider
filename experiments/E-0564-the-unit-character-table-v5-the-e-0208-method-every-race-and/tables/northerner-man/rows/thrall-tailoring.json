@@ -101,55 +101,6 @@
   "kind": "thrall",
   "group": "thrall-tailoring",
   "job": "Tailoring (top skill of a thrall)",
-  "id": "thrall-tailoring-3",
-  "name": "Slavic standard-bearer thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A hollow Slavic standard-bearer who mends old banners in silence and no longer hopes for much.",
-  "personality": "silent, mournful, gentle, worn down",
-  "expression": "a distant, empty gaze, lids low, mouth still",
-  "face": "a Slavic face, handsome and mature, with pale drawn skin, high broad cheekbones over hollow cheeks, a long straight nose, deep-set tired pale-blue eyes and a lined brow; long lank grey hair hanging from a centre parting, an unkempt grey beard",
-  "body": "mature",
-  "bodyText": "a tall older soldier's build, broad shoulders, still firm but leaner than it once was, pale skin, strong veined hands",
-  "mark": "",
-  "heightCm": 187,
-  "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a dust-brown wool blanket wrapped and pinned as a long hooded cloak to the ankles, its edges frayed and its hood pushed half back, over a plain loose dead-leaf-brown shift that reaches his shins, with worn cloth foot wraps",
-  "palette": [
-   [
-    "dust brown",
-    "#7d6a57"
-   ],
-   [
-    "dead leaf",
-    "#8f7448"
-   ],
-   [
-    "faded scarlet",
-    "#8e4742"
-   ]
-  ],
-  "kit": "a torn old war banner with a plain faded stag picture, folded over one arm, and a long mending needle",
-  "variant": "banner mending",
-  "work": "Tailoring: mends banners, blankets and cloaks",
-  "heritage": "slavic",
-  "skin": "fair, pale",
-  "dress": "northern",
-  "bodyHair": "none",
-  "disposition": "Broken will",
-  "before": "A standard-bearer whose regiment was destroyed",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "middle",
-  "restraint": "His wrists are tied in front with a short slack length of rough rope between them, and a rope leash hangs loose from the broad rough-hide collar round his neck.",
-  "jobPiece": "a torn banner folded over one arm, with a mending needle",
-  "keepsake": "a small scrap of faded scarlet banner pinned inside the fold of his cloak at the chest"
- },
- {
-  "kind": "thrall",
-  "group": "thrall-tailoring",
-  "job": "Tailoring (top skill of a thrall)",
   "id": "thrall-tailoring-4",
   "name": "Nordic glove-maker thrall",
   "archetypeFamily": "earnest rookie",

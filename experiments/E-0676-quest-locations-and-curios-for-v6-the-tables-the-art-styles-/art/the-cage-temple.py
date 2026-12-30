@@ -28,3 +28,8 @@ C = {
 "Falling cage": ("A heavy iron cage crashing down from a high wooden frame on its loose chain, dust and stone chips flying up under it.", "The iron cage hangs still, high up in its wooden frame, the way under it free.", 2.2),
 "Heap of broken gods": ("A high heap of broken white marble gods, with heads, arms and wings, piled up between two marble pillars.", "The way between the two pillars is free, the pieces of marble stacked beside them.", 1.7),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Priest in a cage": ("An elf woman in a priestess's white robe, with a long silver braid, kneeling in a round iron cage and stretching one hand out through the bars for help.", "An elf woman in a priestess's white robe, with a long silver braid, stands in the open door of a round iron cage with a thankful smile, a walking staff in her hand.", 1.3),
+ "Kidnapper with a cup": ("A handsome man with dark curls in a pilgrim's cloak beside a stone block, offering a cup of wine with a false smile. Behind his back he hides a sack and iron shackles.", "A handsome man with dark curls in a pilgrim's cloak sits yawning and cross against a stone block, chained to it by an iron collar, his wrists roped together.", None),
+}

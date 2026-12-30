@@ -1,0 +1,48 @@
+{
+ "table": "art-rows.json",
+ "reader": "Claude read every man's pose, place and outfit on 31 December (build.py --check): four whose pose hid the front were swapped (README)",
+ "pilot": {
+  "ids": [
+   "westerner-man~frost-5",
+   "orc-man~single-weapon-5",
+   "dragonkin-man~leadership-6",
+   "northerner-man~thrall-ranged-unorthodox-3",
+   "wolfkin-man~thrall-dual-wield-3"
+  ],
+  "point": 4038,
+  "words": "ok pilot 5 splashes whenever ready"
+ },
+ "part": {
+  "ids": [
+   "northerner-man~dark-5",
+   "westerner-man~draconic-5",
+   "westerner-man~leadership-7",
+   "easterner-man~single-weapon-5",
+   "southerner-man~crossbow-5",
+   "southerner-man~spirit-nature-5",
+   "elf-man~animal-handling-6",
+   "dragonkin-man~unarmed-6",
+   "orc-man~thrall-dark-3",
+   "orc-man~thrall-firearm-3",
+   "wolfkin-man~leadership-6",
+   "wolfkin-man~negotiation-6",
+   "orc-man~thrall-crossbow-3",
+   "dragonkin-man~thrall-lightning-3",
+   "northerner-man~leadership-6",
+   "easterner-man~magic-unorthodox-5",
+   "wolfkin-man~thrall-two-handed-heavy-3",
+   "catkin-man~athletics-6",
+   "dragonkin-man~lightning-5",
+   "westerner-man~crossbow-5",
+   "westerner-man~thrall-frost-3",
+   "wolfkin-man~roguery-6",
+   "catkin-man~animal-companion-5",
+   "catkin-man~weapon-and-shield-5",
+   "dragonkin-man~weapon-and-shield-6",
+   "elf-man~athletics-6",
+   "westerner-man~magic-unorthodox-5"
+  ],
+  "point": 4043,
+  "words": "yes"
+ }
+}

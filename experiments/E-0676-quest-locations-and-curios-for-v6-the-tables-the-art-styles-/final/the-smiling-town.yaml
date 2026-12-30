@@ -102,6 +102,14 @@ curios:
   after: "He grins with all his real teeth, and the wooden smile lies broken in two at his feet."
   picture: q077-c1-2
   words: {title: "A wolfkin man in a flowery apron.", before: "a grown furry wolfkin man with a wolf's head and snout, brown fur all over and a bushy tail, in a white shirt and a pink apron with a pattern of flowers. He holds a flat painted wooden mouth, a wide red smile with white teeth, on a little stick in front of his own snout. Above it his eyes are wide, wet and worried.", after: "the same man with the same wolf's face, brown fur and flowery apron, standing with his fists on his hips and grinning broadly with his own real teeth, his eyes happy, the painted wooden smile lying broken in two at his feet."}
+  other:
+    sex: woman
+    name: "Woman with a false smile"
+    concept: "A wolfkin woman in a flowery apron with worried eyes, holding a painted wooden smile on a stick in front of her mouth."
+    skills:
+    - "tells her that in the company she may frown as much as she likes"
+    - "offers her honest pay and a way out of town"
+    after: "She grins with all her real teeth, and the wooden smile lies broken in two at her feet."
 - name: Lucky necklace seller
   concept: "A slick man in a checked coat between the shafts of a handcart, selling glowing silver collars from it as lucky necklaces."
   kind: person
@@ -112,6 +120,14 @@ curios:
   rooms: [Behind the house fronts, Grinning fountain square]
   after: "He stands between the shafts like a donkey, his wrists tied to them and a carrot in his mouth, and rolls his eyes."
   classic: crooked merchant
+  other:
+    sex: woman
+    name: "Lucky necklace seller"
+    concept: "A slick woman in a checked coat between the shafts of a handcart, selling glowing silver collars from it as lucky necklaces."
+    skills:
+    - "grabs her by the coat and ties her between the shafts"
+    - "buys the whole cart if she will pull it home herself, and ties her to it"
+    after: "She stands between the shafts like a donkey, her wrists tied to them and a carrot in her mouth, and rolls her eyes."
 - name: Smiling sunflower
   concept: "A sunflower twice as high as a person with a smiling face, its seeds glowing like gold."
   kind: thing

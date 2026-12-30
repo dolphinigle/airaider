@@ -82,6 +82,14 @@ curios:
   after: She stands beside her trunk in her mended coat with an eyeglass in one eye, almost smiling.
   picture: q267-c1-1
   words: {title: "A dragonkin woman on her trunk.", before: "a grown dragonkin woman with a severe human face, two short golden horns, smooth black hair in a tight knot and a slim golden tail, in a long gilded coat with a big torn shoulder and a hanging sleeve, sitting very straight on a brown travelling trunk, her arms folded, hurt and proud.", after: "the same woman with the same face, horns and hair, standing beside the same trunk in the same gilded coat, now whole, with a neat seam at the shoulder, a round eyeglass in one eye, one corner of her mouth almost smiling."}
+  other:
+    sex: man
+    name: "Honest appraiser"
+    concept: "A dragonkin man in a torn gilded coat, sitting on his trunk in the street, thrown out because he told customers the truth."
+    skills:
+    - "mends his torn coat, and he wants to work with people who care"
+    - "says that the company needs somebody who tells the truth about loot"
+    after: "He stands beside his trunk in his mended coat with an eyeglass in one eye, almost smiling."
 - name: Forger
   concept: An elf man in a fine waistcoat, sitting on the bench of the town stocks and painting lead coins with gold paint.
   kind: person
@@ -92,6 +100,14 @@ curios:
   rooms: [Dragon fountain market, Coal yard]
   after: He sits with his ankles and wrists locked in the stocks and golden paint on the tip of his nose, looking offended.
   classic: forger; stocks
+  other:
+    sex: woman
+    name: "Forger"
+    concept: "An elf woman in a fine waistcoat, sitting on the bench of the town stocks and painting lead coins with gold paint."
+    skills:
+    - "shows her the spelling mistake on her coins, and she gives up, deeply ashamed"
+    - "creeps up and shuts the stocks on her"
+    after: "She sits with her ankles and wrists locked in the stocks and golden paint on the tip of her nose, looking offended."
 - name: Barrel of gold sweepings
   concept: A barrel full of grey dust swept up from the goldsmiths' floors, with thousands of tiny specks of gold glittering in it.
   kind: thing

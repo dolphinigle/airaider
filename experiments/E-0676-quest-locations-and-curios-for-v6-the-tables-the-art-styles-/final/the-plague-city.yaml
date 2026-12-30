@@ -99,6 +99,14 @@ curios:
   holds: [recruit]
   rooms: [Plague hospital, Bird mask room]
   after: He sits up on his bag with clear eyes and a small smile, his sleeves rolled up.
+  other:
+    sex: woman
+    name: "Tired plague doctor"
+    concept: "A dragonkin woman in a long black coat, sitting on her doctor's bag with a bird mask in her hands, her head hanging."
+    skills:
+    - "tells her that nobody could have saved more people"
+    - "offers her a place where her patients can still get well"
+    after: "She sits up on her bag with clear eyes and a small smile, her sleeves rolled up."
 - name: Ring thief in a wheelbarrow
   concept: A wolfkin man sitting in a wheelbarrow, breathing on the dead people's rings on all his fingers and polishing them.
   kind: person
@@ -109,6 +117,14 @@ curios:
   rooms: [Deep back courtyard, Green canal]
   after: He lies in the wheelbarrow and glares, his hands tied and a washing line wound around him and the barrow.
   classic: tied up in a wheelbarrow
+  other:
+    sex: woman
+    name: "Ring thief in a wheelbarrow"
+    concept: "A wolfkin woman sitting in a wheelbarrow, breathing on the dead people's rings on all her fingers and polishing them."
+    skills:
+    - "creeps up and ties her into the wheelbarrow from behind"
+    - "tells her what happens to people who wear the rings of the plague dead, and she lies down faint"
+    after: "She lies in the wheelbarrow and glares, her hands tied and a washing line wound around her and the barrow."
 - name: Unicorn horn
   concept: A long white twisted unicorn horn standing upright in a narrow locked glass case on iron feet.
   kind: thing

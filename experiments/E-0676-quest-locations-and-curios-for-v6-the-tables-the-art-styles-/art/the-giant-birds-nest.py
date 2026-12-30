@@ -28,3 +28,8 @@ C = {
 "Giant bird's flea": ("A brown flea as big as a dog in mid-jump, stabbing forward with its long sharp trunk.", "The giant flea lies flat on its belly with all six legs stretched out, quite worn out.", .8),
 "Giant empty eggshell": ("The empty, speckled blue shell of a giant egg, jammed tight between two rocks.", "A hole as big as a door leads right through the giant shell between the two rocks, a few broken pieces beside it.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Explorer with a map": ('A woman with curly dark hair in a thick climbing coat, sitting on her rucksack, scratching her head over a big map and looking up for help.', 'She sits on her rucksack in her thick climbing coat with a wide smile, the map rolled up under her arm.', None),
+ "Feather thief": ('An elf man, lean, with short black hair, in a grey climbing suit and a half-mask, kneeling at a tall carrying basket and hastily stuffing it with giant feathers. He is plainly a man of about forty: a long face with a square jaw and stubble, narrow eyes and lines beside the mouth, broad shoulders.', 'He sits in the basket up to his shoulders, feathers in his short black hair, his roped hands hanging out over its edge. He is plainly a man of about forty: a long face with a square jaw and stubble, narrow eyes and lines beside the mouth.', None),
+}

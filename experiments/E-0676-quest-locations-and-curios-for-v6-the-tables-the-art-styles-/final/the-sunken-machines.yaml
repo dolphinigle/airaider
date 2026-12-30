@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: [Engine with a tree, Giant rusty pipe]
   after: She sits beside the gears and laughs, wiggling her bare toes, with her empty boot still stuck between them.
+  other:
+    sex: man
+    name: "Trapped scrap collector"
+    concept: "A wolfkin man in patched work clothes, sitting on the ground, one boot caught between the teeth of two rusty gears."
+    skills:
+    - "smears lard into his boot until his foot slips out"
+    - "levers the gears apart with a pickaxe so that he can pull his foot out"
+    after: "He sits beside the gears and laughs, wiggling his bare toes, with his empty boot still stuck between them."
 - name: Copper pipe thief
   concept: A catfolk woman with a scarf over her nose, kneeling beside a broken wagon wheel and stuffing copper pipes into a sack.
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: ["Scrap hunters' camp", Fallen chimneys]
   after: She sits with her back against the wagon wheel, both wrists roped to its spokes, her ears flat and her face sour.
   classic: tied to a wagon wheel
+  other:
+    sex: man
+    name: "Copper pipe thief"
+    concept: "A catfolk man with a scarf over his nose, kneeling beside a broken wagon wheel and stuffing copper pipes into a sack."
+    skills:
+    - "creeps up behind him and ties him to the wheel"
+    - "roars at him to put the sack down and his hands up"
+    after: "He sits with his back against the wagon wheel, both wrists roped to its spokes, his ears flat and his face sour."
 - name: Glowing moss
   concept: A rusty gear as tall as a person, standing upright, covered in thick moss that glows bright orange.
   kind: thing

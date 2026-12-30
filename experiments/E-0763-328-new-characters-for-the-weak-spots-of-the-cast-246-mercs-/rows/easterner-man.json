@@ -1,0 +1,842 @@
+{
+ "single-weapon-5": {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-5",
+  "name": "Korean blushing cudgel fighter",
+  "archetypeFamily": "lecher",
+  "twist": "A lustful Korean cudgel fighter who cannot stop staring at handsome men and blushes whenever they catch him.",
+  "personality": "lustful, bashful, warm, honest, brave",
+  "expression": "a burning blush, eyes sliding down, a guilty bitten smile",
+  "face": "a Korean face with fair, easily reddened skin, a strong rounded jaw, clean-shaven, a straight nose with a soft tip, full lips, round dark brown eyes under thick straight brows, soft black hair cut short with a side-swept fringe",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, fair skin that flushes pink across the chest",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, fitted riding coat",
+  "clothes": "a fitted kingfisher-teal riding coat held by one button at the waist, its wide dark-cherry lapels framing a bare chest, sleeves close over his thick arms, dark-cherry turned-back cuffs, snug shell-pink riding breeches and tall dark-cherry boots; the pecs and upper abs show between the lapels",
+  "palette": [
+   [
+    "kingfisher teal",
+    "#0f9aa0"
+   ],
+   [
+    "dark cherry",
+    "#5a1024"
+   ],
+   [
+    "shell pink",
+    "#f6c9c0"
+   ]
+  ],
+  "kit": "a stout six-sided hardwood cudgel with a polished copper cap and a dark-cherry leather grip",
+  "variant": "six-sided copper-capped cudgel",
+  "work": "Doctor: heats the baths and scrubs the backs of tired mercenaries in the bathhouse",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "leadership-6": {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-6",
+  "name": "Japanese rebel drill trainer",
+  "archetypeFamily": "bad boy",
+  "twist": "A rebellious Japanese drill trainer who takes the outcasts nobody wanted and defies every officer for them.",
+  "personality": "defiant, rough, proud, fiercely loyal",
+  "expression": "chin up, a hard glare and a crooked smirk",
+  "face": "a Japanese face with light tan skin, a hard square jaw, high cheekbones, a strong straight nose, a healed slash scar from the left cheekbone to the jaw, narrow dark brown eyes under sharp angled brows, brassy blond hair swept high off the brow, shaved sides",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, light tan skin",
+  "mark": "face scar: healed slash from left cheekbone to jaw",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "long regimental coat worn open",
+  "clothes": "a shin-length chalk-white regimental coat with the collar turned up and an acid-lime lining, thrown open over a tight oxblood undershirt that stretches across his huge chest and abs, a wide oxblood cloth belt, very wide chalk-white trousers gathered at the ankles and heavy oxblood boots",
+  "palette": [
+   [
+    "chalk white",
+    "#f1eee6"
+   ],
+   [
+    "oxblood",
+    "#5c1522"
+   ],
+   [
+    "acid lime",
+    "#b9dc2e"
+   ]
+  ],
+  "kit": "a large conch signal horn on an acid-lime cord and a worn wooden training sword",
+  "variant": "conch horn and training sword",
+  "work": "Leadership: drill trainer, turns the recruits other officers rejected into one loyal squad",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ "weapon-and-shield-5": {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-5",
+  "name": "Chinese extravagant shield swordsman",
+  "archetypeFamily": "aesthete",
+  "twist": "An impulsive Chinese swordsman who buys every beautiful thing he sees and is always sheepishly out of money.",
+  "personality": "extravagant, impulsive, generous, sheepish",
+  "expression": "a sheepish smile, eyes caught by something shiny",
+  "face": "a Chinese face with fair skin, a slim adult jaw, clean-shaven, fine cheekbones, a narrow high-bridged nose, a wide expressive mouth, soft grey-green eyes under slender arched brows, glossy blue-black hair in loose chin-length curls held by several jewelled pins",
+  "body": "lean",
+  "bodyText": "a thin, wiry build, the lean rogue archetype: narrow shoulders, thin sinewy arms, a flat chest, long limbs, fair skin",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare shoulders, separate silk sleeves",
+  "clothes": "a close bright-jade brocade top cut straight across below his bare shoulders, separate flowing vermilion silk sleeves tied at the upper arms, too many new silk sashes in pale gold, vermilion and jade wound round his narrow waist, slim pale-gold trousers, soft vermilion slippers and rings on every finger",
+  "palette": [
+   [
+    "bright jade",
+    "#1fae8c"
+   ],
+   [
+    "vermilion",
+    "#f0472e"
+   ],
+   [
+    "pale gold",
+    "#f3dc8c"
+   ]
+  ],
+  "kit": "a slim short sword with a carved jade hilt and a small round shield inlaid with pearl",
+  "variant": "jade-hilted short sword, pearl-inlaid shield",
+  "work": "Negotiation: trader who picks out fine silks, jewels and porcelain and sells them to rich customers",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ "blood-5": {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-5",
+  "name": "Chinese reckless blood mage",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A reckless Chinese blood mage who throws bursting crimson light before he thinks and grins sheepishly afterwards.",
+  "personality": "impulsive, reckless, warm-hearted, loud",
+  "expression": "wild wide eyes and an excited open-mouthed grin",
+  "face": "a Chinese face with light tan skin, a firm angular jaw, clean-shaven, a short straight nose, strong cheekbones, bright ember-orange eyes under thick upswept brows, dark cherry-red hair in short wild spikes with one thin braid at the nape",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, light tan skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with flame-like silk ruff",
+  "clothes": "a wide ruff of ragged marigold silk strips standing up like flames around his neck and shoulders, a completely bare chest and stomach, a broad crimson cloth wrap tied tight round the waist, tight slate-teal breeches cropped below the knee, marigold cloth bands at the wrists and flat slate-teal cloth shoes",
+  "palette": [
+   [
+    "marigold",
+    "#f2b705"
+   ],
+   [
+    "crimson",
+    "#c4162e"
+   ],
+   [
+    "slate teal",
+    "#1f3f4a"
+   ]
+  ],
+  "kit": "three fist-sized orbs of crimson light, crackling and ready to burst, floating above his open palms",
+  "variant": "bursting crimson orbs",
+  "work": "Athletics: splits logs and hauls water at full speed in the work yard",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ "unarmed-5": {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-5",
+  "name": "Korean white-gloved gentleman fighter",
+  "archetypeFamily": "aloof prince",
+  "twist": "A haughty Korean gentleman fighter who judges everyone's manners and defeats them with gloved slaps and wrist throws.",
+  "personality": "snobbish, refined, scornful, secretly insecure",
+  "expression": "one raised brow, looking down his nose",
+  "face": "a Korean face with fair, clear skin, a long refined shape, a high straight nose, fine arched brows and a clean-shaven, elegant jaw; straight ash silver hair cut to the chin with an exact side parting, cold grey-violet eyes",
+  "body": "slender",
+  "bodyText": "a slender build, the bishounen archetype: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs, fair, clear skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long loose frock coat",
+  "clothes": "a long, loose powder-lilac frock coat falling in clean folds to the calves, wide claret cuffs turned back at the wrists, a full ivory lace neckcloth folded high at the throat, straight ivory trousers, polished claret shoes, spotless white gloves",
+  "palette": [
+   [
+    "powder lilac",
+    "#cbbbe0"
+   ],
+   [
+    "claret",
+    "#6d1530"
+   ],
+   [
+    "ivory",
+    "#f4eedd"
+   ]
+  ],
+  "kit": "a pair of spotless white gloves on empty hands, no weapon",
+  "variant": "gloved backhand slaps and wrist throws",
+  "work": "Roguery: receives noble guests at the Salon and corrects the other courtiers' manners",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "holy-5": {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-5",
+  "name": "Japanese light-needle healer",
+  "archetypeFamily": "kuudere",
+  "twist": "A rugged Japanese healer who feels nothing, studies people closely and answers them with slightly wrong expressions.",
+  "personality": "empty, observant, curious, harmless",
+  "expression": "head tilted, smiling mouth under mismatched sad brows",
+  "face": "a Japanese face with light tan skin, a rugged square jaw under light stubble, a strong straight nose, firm lips and thick dark brows; wild, thick black hair to the jaw, still light brown eyes that hardly blink",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, light tan skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "quilted padded gambeson",
+  "clothes": "a cheerful candy-pink padded gambeson shut to the chin, quilted in narrow slanting rows and shaped to his broad shoulders and narrow waist, pale-lime piping along the seams and hem, soot-brown hide sleeves and gloves, fitted soot-brown trousers, plain soot-brown hide boots",
+  "palette": [
+   [
+    "candy pink",
+    "#f58fb0"
+   ],
+   [
+    "soot brown",
+    "#2e1d18"
+   ],
+   [
+    "pale lime",
+    "#d3ea8a"
+   ]
+  ],
+  "kit": "long, thin needles of golden light trailing bright threads that stitch wounds",
+  "variant": "long needles of golden light",
+  "work": "Doctor: watches over the sick in the infirmary and notes every small change",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "western"
+ },
+ "spirit-nature-5": {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-5",
+  "name": "Korean spider-spirit geomancer",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A charming older Korean geomancer who advises lords where to build, always to his own gain, beside his spider spirit.",
+  "personality": "manipulative, charming, patient, perceptive",
+  "expression": "warm, knowing smile, eyes measuring you",
+  "face": "a Korean face with fair, finely lined skin, high cheekbones, a straight refined nose and a firm jaw; black hair with silver temples swept back from the brow, a trimmed moustache and short beard, warm amber eyes under smooth dark brows",
+  "body": "mature",
+  "bodyText": "a mature build, the handsome older man archetype: an older, solid, strong body, fair, finely lined skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "side-fastened campaign coat with cape",
+  "clothes": "a warm cocoa campaign coat fastened down one side, cut close over the chest and flaring to the knee with a flash of bright cobalt lining, a broad cocoa shoulder cape embroidered with silver-mint webs, a plain cocoa belt, dark cocoa trousers, tall polished boots",
+  "palette": [
+   [
+    "warm cocoa",
+    "#5a3424"
+   ],
+   [
+    "silver mint",
+    "#cfe6dc"
+   ],
+   [
+    "bright cobalt",
+    "#2f5fe0"
+   ]
+  ],
+  "kit": "a glowing cat-sized spider spirit with fine threads of light, and a round brass geomancer's compass",
+  "variant": "spider spirit",
+  "work": "Negotiation: brokers land and building deals for the company, with a share for himself",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ "ranged-unorthodox-5": {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-5",
+  "name": "Chinese whirling-diabolo trickster",
+  "archetypeFamily": "sly rogue",
+  "twist": "A straight-faced Chinese trickster who fights with a whirling diabolo and always looks perfectly innocent after his pranks.",
+  "personality": "prankish, sly, composed, kind-hearted",
+  "expression": "wide innocent eyes, lips pressed over a smirk",
+  "face": "a Chinese face with fair skin, smooth high cheekbones, a neat straight nose, soft straight brows, well-shaped lips and a clean-shaven, defined adult jaw; silky pale ash brown hair, ear-length and parted in the middle, large clear hazel eyes",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, fair skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "patchwork tunic with diamond cutouts",
+  "clothes": "a close-fitting hip-length tunic of periwinkle and butter-yellow diamond patchwork, several diamonds cut out to show bare skin over the chest and abs, a high tomato-red collar, long fitted sleeves, a narrow tomato-red sash, trim periwinkle trousers, soft butter-yellow ankle boots",
+  "palette": [
+   [
+    "periwinkle",
+    "#7f8cf0"
+   ],
+   [
+    "tomato red",
+    "#e8452c"
+   ],
+   [
+    "butter yellow",
+    "#f7e08a"
+   ]
+  ],
+  "kit": "a heavy brass-rimmed diabolo on a strong cord strung between two wooden hand sticks",
+  "variant": "brass-rimmed war diabolo",
+  "work": "Artistry: juggles and performs straight-faced conjuring tricks for the company's evening shows",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ "nature-6": {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-6",
+  "name": "Japanese watermelon grower",
+  "archetypeFamily": "cool guy",
+  "twist": "A cool Japanese watermelon grower who bets his whole field on one throw of dice and never blinks.",
+  "personality": "risk-loving, unshakable, quiet, proud, fair in defeat",
+  "expression": "an unreadable calm, burning eyes, one corner of the mouth smiling",
+  "face": "a Japanese face with fair skin, high cheekbones, a straight narrow nose, a firm clean-shaven jaw and burning dark gold single-lidded eyes under level brows; sleek violet-black hair slicked back, one loose strand falling over the brow",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; smooth-toned fair skin over the bare chest and arms",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with split-colour knee breeches",
+  "clothes": "a short collar of big rind-lime dice beads sitting close around the neck, the chest, abs and arms bare, snug cotton knee breeches split down the middle, one leg midnight violet and the other melon red, a flat violet waistband with nothing hanging from it, bare calves and plain straw sandals",
+  "palette": [
+   [
+    "midnight violet",
+    "#2a1b4a"
+   ],
+   [
+    "melon red",
+    "#f0475a"
+   ],
+   [
+    "rind lime",
+    "#9fd45a"
+   ]
+  ],
+  "kit": "a curved melon knife and a bamboo dice cup in his hands, a striped watermelon on the ground at his feet",
+  "variant": "melon knife and dice cup",
+  "work": "Nature: grows, cuts and stacks watermelons for the farm",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ "draconic-5": {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-5",
+  "name": "Japanese copper-dragon sellsword",
+  "archetypeFamily": "tsundere",
+  "twist": "A gruff Japanese hireling who talks only of money, yet lets his copper dragon spirit guard the poor for free.",
+  "personality": "gruff, soft-hearted, embarrassed, dependable",
+  "expression": "a sideways scowl with a faint blush",
+  "face": "a Japanese face with light tan skin, a strong angular jaw under rough stubble, a straight nose, a faint blush over the cheekbones and narrow steel-blue eyes under thick, low brows; shaggy charcoal-black hair falling to the nape",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; light tan skin, the muscled arms bare",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "sleeveless studded hide jack",
+  "clothes": "a bright lichen-green sleeveless hide jack, closed to the throat, shaped to the chest and waist and set with burnt-copper studs, shaggy black-plum fur over both shoulders, a broad belt with several flat coin pouches, fitted black-plum hide trousers, copper-buckled wrist guards and fur-topped boots; the arms are bare",
+  "palette": [
+   [
+    "bright lichen",
+    "#a9c23f"
+   ],
+   [
+    "burnt copper",
+    "#b8541f"
+   ],
+   [
+    "black plum",
+    "#3a1f33"
+   ]
+  ],
+  "kit": "a hound-sized dragon spirit with round, coin-like copper scales and watchful bright eyes",
+  "variant": "coin-scaled copper dragon spirit",
+  "work": "Negotiation: haggles over hire fees and supply prices as the camp's broker",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "wolfkin"
+ },
+ "magic-unorthodox-5": {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-5",
+  "name": "Korean gong-wave mage",
+  "archetypeFamily": "golden himbo",
+  "twist": "A blunt, slow-thinking Korean who pushes down walls and doors with the ringing waves of his enchanted gong.",
+  "personality": "simple, blunt, strong, proud, helpful",
+  "expression": "a slow, proud grin under a puzzled brow",
+  "face": "a Korean face with light tan skin, a heavy brow, a broad flat nose, wide cheekbones, a big square clean-shaven jaw and small dark brown single-lidded eyes under thick straight brows; black hair cropped very short",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a round belly, heavy shoulders, thick forearms; warm light tan skin, the big arms bare",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "strapped sleeveless suede jerkin",
+  "clothes": "a chocolate-brown suede sleeveless jerkin with a low collar, buckled tight round the chest and round belly by three broad ice-blue leather straps, snug warm-coral wool breeches tucked into heavy chocolate-brown boots with pale fur cuffs, and ice-blue cloth wraps around the knuckles and wrists; the thick arms are bare",
+  "palette": [
+   [
+    "chocolate brown",
+    "#4a2c1d"
+   ],
+   [
+    "ice blue",
+    "#a9dcf0"
+   ],
+   [
+    "warm coral",
+    "#ff6f52"
+   ]
+  ],
+  "kit": "a broad enchanted bronze gong struck with his cloth-wrapped fist, sending out pushing rings of ice-blue sound",
+  "variant": "fist-struck enchanted gong",
+  "work": "Athletics: hauls logs and splits firewood in the Work Yard",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "northern"
+ },
+ "roguery-6": {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-6",
+  "name": "Chinese Salon pain devotee",
+  "archetypeFamily": "zealot",
+  "twist": "A devoted Chinese courtier who enjoys pain, invites strict treatment from Salon guests and thanks them with shining eyes.",
+  "personality": "pain-loving, devoted, intense, polite",
+  "expression": "deeply flushed, a bitten lip and grateful, shining eyes",
+  "face": "a Chinese face with fair skin deeply flushed over high cheekbones, a fine straight nose, full lips, a clean strong jaw and shining dark rose-brown eyes with long lashes; blue-black hair in one long smooth braid, loose strands at the temples",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; fair skin that flushes easily",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "belted high-collared silk shirt",
+  "clothes": "a skintight black-cherry silk shirt with long tight sleeves and a buckled high collar, moulded to the chest and abs, three broad hide belts with pale steel-blue iron buckles cinched hard around the waist, hot-scarlet cord wound round both forearms, close-fitting black-cherry trousers and tall iron-buckled hide boots",
+  "palette": [
+   [
+    "black cherry",
+    "#4a0f23"
+   ],
+   [
+    "hot scarlet",
+    "#ff2e3f"
+   ],
+   [
+    "pale steel blue",
+    "#a9c4dc"
+   ]
+  ],
+  "kit": "a slim black leather riding crop laid on a pale steel-blue velvet cushion with scarlet tassels",
+  "variant": "riding crop on a cushion",
+  "work": "Roguery: Salon courtier who entertains strict guests with devoted manners and intense, courtly flattery",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "orcish"
+ },
+ "lightning-5": {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-5",
+  "name": "Japanese storm-broom house servant",
+  "archetypeFamily": "nice guy",
+  "twist": "An overworked Japanese house servant who cannot refuse any chore and sweeps crackling lightning over enemies with his broom.",
+  "personality": "obliging, anxious, hard-working, kind",
+  "expression": "strained eager smile, worried brows, tired eyes",
+  "face": "a Japanese face with light tan skin, a strong rounded jaw, a straight nose, tired soft green eyes and thick brows drawn up in worry; a short ash-brown chin beard; short ash-brown hair neatly side-combed, with strands slipping loose over the forehead",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, light tan skin on the neck and bare forearms",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "servant's robe with layered aprons",
+  "clothes": "roomy servant-teal robe crossed at the chest and falling straight to the shins, three different work aprons tied one over another at the waist, a long buttercream one, a shorter dusty-rose one and a small teal pocketed one, wide sleeves bound back with cream cord off his thick forearms, plain cloth shoes",
+  "palette": [
+   [
+    "servant teal",
+    "#2f7f86"
+   ],
+   [
+    "buttercream",
+    "#f3e3b5"
+   ],
+   [
+    "dusty rose",
+    "#d58a94"
+   ]
+  ],
+  "kit": "a long twig broom with a plain wooden handle, low waves of blue-white lightning crackling from its bristles",
+  "variant": "broom-swept lightning waves",
+  "work": "Cooking: cooks, serves and washes up in the mess hall",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ "polearm-5": {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-5",
+  "name": "Chinese guandao gate guard",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A dry, unimpressed Chinese gate guard who comments flatly on every disaster while holding the line with his guandao.",
+  "personality": "deadpan, sarcastic, steady, quietly amused",
+  "expression": "flat stare, one eyebrow slightly raised",
+  "face": "a Chinese face with light tan skin, a long heavy jaw under short full stubble, a straight broad-bridged nose, strong cheekbones, half-lidded dark grey eyes and thick level brows, one set slightly higher; greying black hair tied in a loose low knot",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, light tan skin on the neck and hands",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "closed mountain-scale coat",
+  "clothes": "a plain pewter coat of interlocking mountain-shaped scales, closed over chest and belly and falling to the knees, laced with dull mustard cord, plain pewter shoulder guards, a broad mustard belt drawn tight at the waist, padded dusty-wine sleeves bound into pewter forearm guards, dusty-wine trousers, black cloth boots",
+  "palette": [
+   [
+    "pewter",
+    "#7d8288"
+   ],
+   [
+    "dull mustard",
+    "#a08a2e"
+   ],
+   [
+    "dusty wine",
+    "#7a3146"
+   ]
+  ],
+  "kit": "a heavy guandao with a broad curved steel blade, a plain pewter collar and a dusty-wine shaft",
+  "variant": "broad-bladed guandao",
+  "work": "Lore: barkeep who pours the drinks and hears out everyone's troubles",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ "animal-handling-7": {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-7",
+  "name": "Korean silk-goat comber",
+  "archetypeFamily": "sly rogue",
+  "twist": "An affectionate, money-loving Korean who combs precious silk-fleeced goats and saves his sweetest smiles for paying customers.",
+  "personality": "greedy, affectionate, honest, charming",
+  "expression": "adoring smile, eyes bright at a purse",
+  "face": "a Korean face with fair skin, a slim tapered jaw, high soft cheekbones, a neat straight nose, a wide sweet mouth and warm golden-brown eyes under fine brows; silky honey-brown hair to the shoulders, half pinned up with a gold hairpin; clean-shaven",
+  "body": "lean",
+  "bodyText": "a thin, wiry build, the lean rogue archetype: narrow shoulders, thin sinewy arms, a flat chest, long limbs, fair skin on the neck and hands",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted sleeveless brocade coat",
+  "clothes": "close-fitting sleeveless rose-copper brocade coat to the knee, cut tight along his slim chest and narrow waist with a smooth hidden front closing, a thick pale-champagne goat-fleece collar, tight bottle-green sleeves to the wrist, slim bottle-green trousers, soft champagne leather ankle boots",
+  "palette": [
+   [
+    "rose copper",
+    "#d9776a"
+   ],
+   [
+    "bottle green",
+    "#12402f"
+   ],
+   [
+    "pale champagne",
+    "#f2e2b8"
+   ]
+  ],
+  "kit": "a long-toothed wooden fleece comb and a fat bottle-green coin purse",
+  "variant": "fleece comb and coin purse",
+  "work": "Animal Handling: combs, shears and feeds the silk-fleeced goats in the livestock pens",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ "thrall-natural-weapons-3": {
+  "kind": "thrall",
+  "group": "thrall-natural-weapons",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-natural-weapons-3",
+  "name": "Japanese castle-hairdresser thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A resigned Japanese hairdresser who fights with his own living hair and no longer hopes for anything.",
+  "personality": "resigned, quiet, gentle, tired",
+  "expression": "an empty half-smile with heavy-lidded eyes looking past you",
+  "face": "a Japanese face with very fair skin, a long narrow jaw, a slim straight nose and a soft, finely cut mouth; dim lilac-grey eyes under thin level brows; straight, loose, knee-length black hair fading to dull silver at the ends; clean-shaven",
+  "body": "slender",
+  "bodyText": "a slender build, the bishounen archetype: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs, very fair skin all over",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sheer summer coat",
+  "clothes": "a limp knee-length coat of sheer washed ink-green summer gauze, hanging open from neck to hem over his bare chest and stomach, its wide sleeves worn thin and its dull-lilac edging frayed; loose pale-ash trousers sitting low on the waist under a narrow dull-lilac cord; flat straw sandals",
+  "palette": [
+   [
+    "washed ink green",
+    "#4f6a5e"
+   ],
+   [
+    "pale ash",
+    "#c9c7be"
+   ],
+   [
+    "dull lilac",
+    "#8f7f9c"
+   ]
+  ],
+  "kit": "his own knee-length living hair, which lashes like whips and grips like ropes",
+  "variant": "living hair, lashing and gripping like whips",
+  "work": "Roguery: courtier, combs and pins up the hair of noble guests with quiet, careful hands",
+  "heritage": "japanese",
+  "skin": "very fair",
+  "dress": "eastern",
+  "disposition": "Resigned",
+  "before": "A castle hairdresser whose noble house was destroyed",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "his own long living hair",
+  "keepsake": ""
+ },
+ "thrall-throwing-3": {
+  "kind": "thrall",
+  "group": "thrall-throwing",
+  "job": "Ranged (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-throwing-3",
+  "name": "Chinese grain-merchant thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A repentant Chinese grain merchant who throws iron scale weights, gives his comforts away and accepts no thanks.",
+  "personality": "repentant, honest, generous, strict with himself",
+  "expression": "earnest, ashamed eyes with a humble, closed-mouth half-smile",
+  "face": "a Chinese face with fair skin, a strong square chin, a straight high-bridged nose and broad smooth cheekbones; steady dark brown eyes under straight full brows; dark honey-blond hair combed straight back into a small tight bun; clean-shaven",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, fair skin on the neck, forearms and calves",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose calf-length robe of faded leek-green cotton, crossed over the chest and tied at the side with dull-brick cloth ties, its wide cuffs turned back over strong forearms, big chalk-blue patches at the shoulder, hip and skirt, the hem frayed; plain straw sandals",
+  "palette": [
+   [
+    "faded leek green",
+    "#6f8a5a"
+   ],
+   [
+    "chalk blue",
+    "#a9bccb"
+   ],
+   [
+    "dull brick",
+    "#96523f"
+   ]
+  ],
+  "kit": "heavy iron scale weights with ring tops, with more in a small, rough grain sack",
+  "variant": "heavy iron scale weights with ring tops",
+  "work": "Negotiation: trader, weighs out grain for buyers and always gives the full measure",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Repentant",
+  "before": "A grain merchant who sold short measures through a famine",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Thick rope hobbles both ankles, wound round each one with a short length between them, and a flat hinged iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a heavy iron scale weight with a ring top",
+  "keepsake": "a small dented brass scale pan on a cord"
+ },
+ "thrall-fire-3": {
+  "kind": "thrall",
+  "group": "thrall-fire",
+  "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fire-3",
+  "name": "Chinese kickball-champion thrall",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A violent Chinese kickball champion who kicks blazing fireballs at people first and only thinks about it afterwards.",
+  "personality": "violent, hot-headed, impatient, fearless",
+  "expression": "a furious scowl with a clenched jaw and eyes locked on you",
+  "face": "a Chinese face with light tan skin, a wide hard jaw, a strong crooked nose and sharp cheekbones; bright hazel eyes under low, thick dark brows; sand-blond hair with dark roots, cropped very short; a full lower lip; clean-shaven",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, light tan skin on the bare chest, arms and calves",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, player's tunic burst open to the navel",
+  "clothes": "a short faded-raspberry player's tunic, its laced neckline burst open to the navel over his chest and abs, the torn cords dangling, its short sleeves ripped back to the shoulder; a wide worn-white sash wound flat round the waist; charred-blue calf-length trousers with singed hems; scuffed dark cloth shoes",
+  "palette": [
+   [
+    "faded raspberry",
+    "#a8405f"
+   ],
+   [
+    "worn white",
+    "#e4ddd0"
+   ],
+   [
+    "charred blue",
+    "#2c3544"
+   ]
+  ],
+  "kit": "fire magic: blazing fireballs as big as a kickball, driven by his kicks",
+  "variant": "blazing fireballs driven by his kicks",
+  "work": "Mage: kicks fireballs into the tower's cold furnaces until every one of them roars",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Violent",
+  "before": "A kickball champion banned for beating rival players",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A thick riveted iron collar sits round his neck, a rough dark iron cuff on each wrist is chained up close to it by a short, taut chain, and a rough iron band grips each flexed upper arm.",
+  "jobPiece": "a blazing fireball at his foot",
+  "keepsake": ""
+ },
+ "thrall-two-handed-heavy-3": {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Melee (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-3",
+  "name": "Chinese barley-thresher thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A shy, powerful Chinese barley thresher who swings a huge iron-bound flail and blushes when anybody speaks to him.",
+  "personality": "shy, kind, grateful, easily flustered",
+  "expression": "a deep blush, eyes peeking up and a tiny, uncertain smile",
+  "face": "a Chinese face with light tan skin, a broad, strong jaw, a straight rounded nose, full lips and wide cheekbones; soft hazel eyes under thick, gentle brows; thick walnut-brown hair with a long fringe over one eye and a short low tail; clean-shaven",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, light tan skin all over",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an oversized knee-length smock of faded barley-gold hemp hanging from his huge shoulders, its big folded collar pulled up to his chin, its overlong sleeves falling over his knuckles, dull-plum patches on the chest, elbow and hem; a washed sky-grey cloth belt and matching leg wraps; worn straw shoes",
+  "palette": [
+   [
+    "faded barley gold",
+    "#d0b272"
+   ],
+   [
+    "dull plum",
+    "#6f4a62"
+   ],
+   [
+    "washed sky grey",
+    "#9fb0b8"
+   ]
+  ],
+  "kit": "a huge two-handed threshing flail, its long wooden pole and heavy beater bound with iron",
+  "variant": "huge two-handed iron-bound threshing flail",
+  "work": "Nature: farmer, threshes the barley harvest and carries the full sacks to the barn",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Shy",
+  "before": "A barley thresher from a lonely hill farm",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a huge iron-bound threshing flail",
+  "keepsake": "a small sky-blue cloth pouch at his belt"
+ },
+ "thrall-polearm-3": {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-3",
+  "name": "Korean ice-cutter thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cold Korean ice cutter who fights with a saw-bladed polearm and answers every kindness with silence.",
+  "personality": "cold, closed, silent, hard-working",
+  "expression": "blank, distant eyes that look straight through you, the mouth unmoving",
+  "face": "a Korean face with fair, wind-flushed skin, a long narrow shape, high flat cheekbones, a slim straight nose and thin, still lips; flat pale brown single-lidded eyes; blue-black hair in a heavy straight fringe to the brows and a long thin low tail",
+  "body": "lean",
+  "bodyText": "a thin, wiry build, the lean rogue archetype: narrow shoulders, thin sinewy arms, a flat chest, long limbs, fair skin flushed by the wind at the throat and hands",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug, thigh-length quilted jacket in faded blackberry, frayed at the hem and tied at the side with a cloth ribbon, fitted close to his narrow waist; its slim sleeves bound from wrist to elbow with frost-white rag strips; tight washed-teal trousers with mended knees; worn straw-lined hide boots",
+  "palette": [
+   [
+    "faded blackberry",
+    "#5b4460"
+   ],
+   [
+    "frost white",
+    "#dfe5e6"
+   ],
+   [
+    "washed teal",
+    "#5f8a8c"
+   ]
+  ],
+  "kit": "a man-high pole of pale worn wood with a long, saw-toothed ice-cutting blade of dull steel",
+  "variant": "saw-toothed ice-cutting blade",
+  "work": "Gladiator: wears armed opponents down in silence with long, exact sweeps of the blade",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Cold",
+  "before": "An ice cutter who worked alone on a frozen river",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope tied round each wrist with a long slack length between them, and a hinged dark iron collar with a short chain hanging loose from its front.",
+  "jobPiece": "a saw-bladed ice cutter's polearm",
+  "keepsake": ""
+ }
+}

@@ -29,3 +29,8 @@ C = {
 "Gremlin in an engine": ("A skinny, wrinkled old imp with goggles and huge round ears, sitting in an open brass engine and hurling big screws in all directions.", "The lid of the brass engine is shut, and the imp looks out sulkily through its little round window.", 1.2),
 "Raised gangway": ("A long wooden gangway pulled up on end between two posts, held by two tight ropes and a rusted iron winch.", "The gangway lies flat on the ground between its two posts, like a low bridge.", 2.4),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Crashed pilot": ('A catfolk woman in goggles, a short leather jacket and a long yellow scarf, sitting sadly beside her small wooden flying machine. Its propeller is badly bent. She is plainly a woman of about forty: a long face with strong cheekbones and chin, narrow eyes and laugh lines, a tall, grown-up build.', 'She stands beside her small wooden flying machine with its straight propeller, in goggles, a short leather jacket and a long yellow scarf, both thumbs up and a big grin on her face. She is plainly a woman of about forty: a long face with strong cheekbones and chin, narrow eyes and laugh lines.', 1.1),
+ "Mutineer": ("A vain, beautiful sky pirate woman with long black curls and a cutlass in her belt, posing at the foot of a short mast. She tries on a captain's hat that is far too big.", "She stands tied to the mast with rope from her shoulders to her knees, the big captain's hat down over one angry eye, her black curls sticking out below it.", None),
+}

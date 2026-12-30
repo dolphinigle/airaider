@@ -213,7 +213,17 @@
     "Deep pit cell"
    ],
    "after": "A handsome man with a wild beard sits there laughing, the open iron mask on his knee.",
-   "classic": "person in an iron mask"
+   "classic": "person in an iron mask",
+   "other": {
+    "sex": "woman",
+    "name": "Woman in an iron mask",
+    "concept": "A woman in a torn fine gown sitting on a stool, her whole head locked into an iron mask with two eye holes.",
+    "skills": [
+     "knocks out the rivets one by one",
+     "drips acid into the rusty lock until it falls off"
+    ],
+    "after": "A beautiful woman with a wild mane of red hair sits there laughing, the open iron mask on her knee."
+   }
   },
   {
    "name": "Collar maker",
@@ -239,7 +249,17 @@
     "Mask store"
    ],
    "after": "He sits against his bench in one of his own collars, chained to its leg, his wrists in cuffs and his ears flat.",
-   "classic": "iron collar and chain"
+   "classic": "iron collar and chain",
+   "other": {
+    "sex": "woman",
+    "name": "Collar maker",
+    "concept": "A smug wolfkin woman in a leather apron and a velvet cap, polishing silver collars at a small heavy workbench.",
+    "skills": [
+     "creeps up and snaps one of her own collars around her neck",
+     "roars at her to try on her own collar"
+    ],
+    "after": "She sits against her bench in one of her own collars, chained to its leg, her wrists in cuffs and her ears flat."
+   }
   },
   {
    "name": "Barrel of broken collars",

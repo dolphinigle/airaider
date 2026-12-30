@@ -28,3 +28,8 @@ C = {
 "Headless suit of armour": ("An empty suit of steel armour, walking without a head, its helmet under one arm. With the other it swings a great axe in a wild chop.", "The armour lies in a heap of loose steel pieces, with the great axe on top.", 1.2),
 "Guards with crossed halberds": ("Two stern, see-through ghost guards, men in old armour, before a stone archway. Their long halberds are crossed and block the opening.", "The two ghost guards stand one on each side of the open stone archway, their halberds upright.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Tired jester": ("A graceful catfolk woman in a jester's suit with bells, slumped on a wooden stool, worn out, her juggling knives drooping from her hands.", "A graceful catfolk woman in a jester's suit with bells sits on the edge of a wooden stool with a wide grin, keeping four knives in the air.", None),
+ "Silver spoon thief": ("A sly dragonkin man, tall and strong, with a servant's white apron over his dark clothes, sitting on a laundry basket of clean white aprons and stuffing silver spoons into his sleeves.", "A tall, strong dragonkin man in dark clothes and a servant's white apron sulks on a laundry basket, tied up from shoulders to knees in a string of knotted white aprons. Silver spoons lie on the ground.", None),
+}

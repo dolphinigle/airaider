@@ -28,3 +28,8 @@ C = {
 "Rat in a saucepan helmet": ("A giant rat on its hind legs with a saucepan on its head, stabbing forward with a long iron roasting fork.", "The giant rat sits there dizzily with the saucepan down over its eyes. The fork lies on the ground.", .8),
 "Cracked brick wall": ("A thin brick wall between two pillars, with a big jagged crack through its middle and bright light shining through it.", "There is a hole as big as a door in the wall between the pillars, broken bricks lying beside it.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Rat catcher": ('A catfolk woman, slim and beautiful, in a long leather coat, sitting on a crate in pain, one boot caught in a giant iron rat trap.', 'She sits on the crate with a wide grin, her foot free and the rat trap open beside her.', None),
+ "Convict in a cupboard": ('A pretty woman with a straight black bob in striped prison clothes, a broken chain on her ankle, eating a stolen sausage in an open wooden cupboard. Its door has two round rat holes. She is plainly a woman of about forty: a long face with strong cheekbones and chin, narrow eyes and laugh lines, a tall, grown-up build.', 'The cupboard is locked, her sour face looking out of one rat hole and her roped hands out of the other. She is plainly a woman of about forty: a long face with strong cheekbones and chin, narrow eyes and laugh lines.', 1.3),
+}

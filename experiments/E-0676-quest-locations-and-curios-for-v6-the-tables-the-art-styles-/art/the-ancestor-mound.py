@@ -28,3 +28,8 @@ C = {
 "Snapping raven totem": ("A tall painted totem pole carved as a raven, snapping fiercely with its long wooden beak.", "The raven totem stands still, the lower half of its beak hanging down loosely.", 2.0),
 "Ghost in the doorway": ("The pale blue ghost of a broad old man, a chief in a feather crown, filling a stone doorway with his arms crossed.", "The stone doorway is free. He stands beside it with a friendly smile, pointing in.", 1.6),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Drummer who cannot stop": ('A dead tired woman in body paint, a short hide top and a hide skirt, beating a big war drum, looking around for help. Two angry little ghosts of blue light pull at her ears.', 'A woman in body paint, a short hide top and a hide skirt leans on the silent drum with a blissful smile, the drumsticks on the ground, the little ghosts gone.', None),
+ "Thief with twenty necklaces": ('A slim woman in black with a long dark braid and twenty bead and gold necklaces around her neck, pulling one more out of a big burial jar. A wooden mask lies beside her.', 'A slim woman in black with a long dark braid kneels at the burial jar with roped hands, the wooden mask tied over her face back to front.', None),
+}

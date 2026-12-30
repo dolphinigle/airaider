@@ -101,6 +101,14 @@ curios:
   holds: [recruit]
   rooms: [Dead cornfield, Crow tree, Flattened corn circle]
   after: "She stands on the heap of corn with a wide grin, the scythe over her shoulder."
+  other:
+    sex: man
+    name: "Unpaid reaper"
+    concept: "A strong, friendly orc man with a big scythe, sitting on a heap of mown corn and showing the squad his empty purse."
+    skills:
+    - "offers him better pay than a dead farmer"
+    - "tells him that the harvest is over and the company needs him"
+    after: "He stands on the heap of corn with a wide grin, the scythe over his shoulder."
 - name: Woman watering a grave
   concept: "A grinning elf witch in a black robe, watering a small grave from which a grey hand grows, beside an empty scarecrow post."
   kind: person
@@ -112,6 +120,14 @@ curios:
   after: "She stands roped to the scarecrow post with a sour face, her wrists tied and straw sticking out of her sleeves."
   picture: q351-c1-2
   words: {title: "An elf witch with a watering can at a small grave.", before: "a slim, grown elf woman with long pointed ears, white hair and a black robe with a wide pointed hat, grinning secretively and pouring water from a tin watering can on a small mound of brown earth, out of which one grey hand grows like a flower. Close behind her stands an empty scarecrow post, a tall wooden pole with a crossbar.", after: "the same woman with the same face, white hair and black robe, standing with her back against the same post with a sour face, thick rope wound around her and the post, her wrists tied together in front of her and yellow straw sticking out of her sleeves. The can lies on its side at her feet, beside the mound with the grey hand."}
+  other:
+    sex: man
+    name: "Man watering a grave"
+    concept: "A grinning elf warlock in a black robe, watering a small grave from which a grey hand grows, beside an empty scarecrow post."
+    skills:
+    - "roars at him until he drops the can and backs up against the post"
+    - "hangs on the post like a scarecrow, and grabs him when he turns around"
+    after: "He stands roped to the scarecrow post with a sour face, his wrists tied and straw sticking out of his sleeves."
 - name: Ruby corn
   concept: "One tall green corn plant that is still alive, its fat cobs full of dark red grains that shine like rubies."
   kind: thing

@@ -103,6 +103,14 @@ curios:
   classic: stranded sailor
   picture: q054-c1-2
   words: {title: "A catkin woman on an empty crate.", before: "a grown catkin woman with a woman's face, sand-coloured cat ears, a wet, thin sand-coloured tail and dripping blond hair down to her shoulders, in a torn, soaked blue and white striped sailor's shirt and ragged dark trousers, barefoot. She sits on an empty wooden crate, her arms wrapped tightly around herself, shivering, her ears laid flat.", after: "the same woman with the same face, ears, tail and hair, sitting on the same crate in a long, thick, warm coat of white sailcloth with big stitches and rope buttons, buttoned up to her chin, her ears up, saluting with one hand at her brow and a big grin."}
+  other:
+    sex: man
+    name: "Stranded sailor"
+    concept: "A catfolk man in torn, wet sailor's clothes, sitting on an empty crate and shivering."
+    skills:
+    - "sews him a warm coat out of sailcloth"
+    - "welcomes him to the crew and gives him a coat of sailcloth"
+    after: "He sits on the crate in a warm coat of white sailcloth and salutes with a big grin."
 - name: Wrecker with a false lamp
   concept: An orc woman in a stolen captain's coat, sitting under a small boat propped up on an oar, with a lamp that lures ships onto the rocks.
   kind: person
@@ -112,6 +120,14 @@ curios:
   holds: [captive]
   rooms: [Bitten lighthouse, "Wreckers' huts"]
   after: The boat has clapped down over her like a shell, only her sour face and her roped hands looking out, the lamp dark.
+  other:
+    sex: man
+    name: "Wrecker with a false lamp"
+    concept: "An orc man in a stolen captain's coat, sitting under a small boat propped up on an oar, with a lamp that lures ships onto the rocks."
+    skills:
+    - "kicks the oar away, and the boat claps down over him"
+    - "roars so loudly that he kicks the oar away himself in his fright"
+    after: "The boat has clapped down over him like a shell, only his sour face and his roped hands looking out, the lamp dark."
 - name: Giant serpent tooth
   concept: A serpent's tooth as long as a person, clear as ice and glowing sea-blue, stuck in a small broken piece of a ship's side.
   kind: thing

@@ -144,53 +144,6 @@
   "kind": "thrall",
   "group": "thrall-magic",
   "job": "Magic (top skill of a combat thrall: a gladiator)",
-  "id": "thrall-magic-4",
-  "name": "Nordic bonfire-mage thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "An empty-eyed Nordic bonfire mage who lost her village and lights her flames only when ordered.",
-  "personality": "silent, weary, obedient, sorrowful",
-  "expression": "a blank, downcast look, lips slightly parted",
-  "face": "a Nordic face with ashen fair skin, strong wide cheekbones, a straight nose, faint shadows under the eyes and a full, unsmiling mouth; dull blue eyes; faded red hair with grey strands, limp and shoulder-length",
-  "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips under the heavy cloth; ashen fair skin on her hands and calves",
-  "mark": "",
-  "heightCm": 170,
-  "clothingFamily": "",
-  "clothingSubtype": "cloak wrapped as a long dress",
-  "clothes": "a heavy ash-grey wool cloak wrapped round her as a long dress, with a high folded collar, long trailing sleeves and small burnt holes edged in ember brown, belted at the waist with a wide ember-brown cloth strip over a soot-black underskirt, with soot-black foot wraps; only her face, hands and lower calves show",
-  "palette": [
-   [
-    "ash grey",
-    "#8B8782"
-   ],
-   [
-    "ember brown",
-    "#7A452F"
-   ],
-   [
-    "soot",
-    "#393637"
-   ]
-  ],
-  "kit": "a short wooden torch with a charred head, smouldering with low orange flame and drifting sparks",
-  "variant": "short smouldering torch",
-  "work": "Cooking: cook, draws round loaves from the glowing oven on a long wooden peel",
-  "heritage": "nordic",
-  "skin": "fair",
-  "dress": "northern",
-  "disposition": "Broken will",
-  "before": "A village fire mage who lit the festival bonfires",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "middle",
-  "restraint": "A rough hide cuff on each wrist, worn over the sleeves and tied together in front by a short rope, and a dark iron collar over the folded cloth at her neck, its front smooth and plain all the way round.",
-  "jobPiece": "short smouldering torch",
-  "keepsake": ""
- },
- {
-  "kind": "thrall",
-  "group": "thrall-magic",
-  "job": "Magic (top skill of a combat thrall: a gladiator)",
   "id": "thrall-magic-5",
   "name": "Nordic frost-flower mage thrall",
   "archetypeFamily": "sweetheart",

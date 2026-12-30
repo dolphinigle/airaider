@@ -101,6 +101,14 @@ curios:
   holds: [recruit]
   rooms: [Hut in stone hand, Under the stone knee]
   after: She sits there beaming, both drumsticks raised high over her drum, a travel bag on her back and the chain on the ground.
+  other:
+    sex: man
+    name: "Drummer with chained drum"
+    concept: "A sad catfolk man on a tree stump, a heavy chain and padlock around his big drum, stretching out his hands for help."
+    skills:
+    - "breaks the chain and promises him battles in which he can drum loudly"
+    - "buys the key from him and offers him good pay to drum"
+    after: "He sits there beaming, both drumsticks raised high over his drum, a travel bag on his back and the chain on the ground."
 - name: Rune painter
   concept: A grinning elf woman in a paint-spotted apron, painting an evil eye in glowing red on a boulder, a giant's old belt beside her.
   kind: person
@@ -110,6 +118,14 @@ curios:
   holds: [captive]
   rooms: [Stone arm path, "Rune painters' camp"]
   after: She sits buckled to the boulder with the giant's belt, arms and all, her wrists tied and her sour face spotted with red paint.
+  other:
+    sex: man
+    name: "Rune painter"
+    concept: "A grinning elf man in a paint-spotted apron, painting an evil eye in glowing red on a boulder, a giant's old belt beside him."
+    skills:
+    - "creeps up and buckles him to the boulder with the giant's belt"
+    - "punches a new hole in the giant's belt and buckles him to the boulder"
+    after: "He sits buckled to the boulder with the giant's belt, arms and all, his wrists tied and his sour face spotted with red paint."
 - name: "Lump of giant's earwax"
   concept: A lump of giant's earwax, as high as a person's chest, honey yellow and shining like amber.
   kind: thing

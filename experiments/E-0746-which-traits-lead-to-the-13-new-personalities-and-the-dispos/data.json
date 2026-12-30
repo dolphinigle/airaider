@@ -70,7 +70,7 @@
    "move": "Keeps forgetting that this is a prison",
    "gender": "any",
    "family": "Loud and cheerful",
-   "who": "Floats through life and somehow lands softly. Forgets where they are going and enjoys the way there.",
+   "who": "Floats through life and somehow lands softly. Forgets where they are going, loses what they are holding and misses what everyone else can see. Means well, and is never upset about any of it.",
    "races": [],
    "per1000": 2.5
   },
@@ -97,7 +97,7 @@
    "move": "Was close to nobody before, and now even less",
    "gender": "man",
    "family": "Proud",
-   "who": "Everyone looks at him, and he looks at no one. Was taught to be correct with all people and close to none, and has been lonely so long that it feels like good posture.",
+   "who": "Born to a great house and admired wherever he goes: everyone looks at him, and he looks at no one. Was taught to be correct with all people and close to none, and has been lonely so long that it feels like good posture.",
    "races": [],
    "per1000": 3.9
   },
@@ -179,7 +179,7 @@
    "move": "Never respected a rule, and will not start with these",
    "gender": "man",
    "family": "Grumbling and sharp",
-   "who": "Has charm, a grin and no respect for any rule. Everybody was warned about him, and they come anyway.",
+   "who": "Has charm, a grin and no respect for any rule. Everybody was warned about him, and they come anyway. Something hurt him once, and he jokes when you ask.",
    "races": [],
    "per1000": 2.2
   },
@@ -257,7 +257,7 @@
    "move": "The red thing gets out, and walls do not calm it",
    "gender": "any",
    "family": "Dangerous",
-   "who": "Something red gets out when the fighting starts, and they never remember enough of it. Keeps their hands folded at supper.",
+   "who": "Something red gets out when the fighting starts, and they never remember enough of it. While it lasts they feel no wound, know no friend and never turn back. Keeps their hands folded at supper.",
    "races": [],
    "per1000": 7.9
   },
@@ -284,7 +284,7 @@
    "move": "The older one looks after the others, in the cells too",
    "gender": "man",
    "family": "Kind hearts",
-   "who": "Thinks looking after the others is simply what the older one does. Teaches by joking, and by a punch on the shoulder.",
+   "who": "Thinks looking after the others is simply what the older one does. Teaches by joking, and by a punch on the shoulder. Steps in front when it gets dangerous, and gives you an earful afterwards if you were reckless.",
    "races": [],
    "per1000": 2.1
   },
@@ -339,7 +339,7 @@
    "move": "Finds it restful that somebody else decides, so you are right",
    "gender": "any",
    "family": "Eager and earnest",
-   "who": "Finds it restful that somebody else decides. If you ordered it, it was right.",
+   "who": "Finds it restful that somebody else decides. If you ordered it, it was right, even when everyone else says it was wrong.",
    "races": [],
    "per1000": 3.7
   },
@@ -365,7 +365,7 @@
    "move": "Needs a fight to be happy, so starts them",
    "gender": "any",
    "family": "Dangerous",
-   "who": "Is only truly happy with somebody trying to kill them. Bears no grudge against the people who try.",
+   "who": "Is only truly happy in a good fight, and is always looking for somebody strong enough to give them one. Bears no grudge against the people who try to kill them.",
    "races": [],
    "per1000": 2.8
   },
@@ -417,7 +417,7 @@
    "move": "Loves a good fight, and you just gave them one every day",
    "gender": "any",
    "family": "Loud and cheerful",
-   "who": "Likes a fight the way others like a dance, and the drink with the losers even more. Has never disliked anybody they have hit.",
+   "who": "Likes a fight the way others like a dance, and the drink with the losers even more. Hugs hard enough to crack a rib. Has never disliked anybody they have hit.",
    "races": [],
    "per1000": 8.0
   },
@@ -525,7 +525,7 @@
    "move": "Made small again, and hits so nobody dares think it",
    "gender": "any",
    "family": "Grumbling and sharp",
-   "who": "Was the small one, once. Has made sure that nobody will ever think so again.",
+   "who": "Picks on anyone smaller, because it is easy and people laugh. Was the small one, once, and has made sure that nobody will ever think so again.",
    "races": [],
    "per1000": 5.5
   },
@@ -553,7 +553,7 @@
    "move": "Follows the rules given, and these are the rules now",
    "gender": "any",
    "family": "Eager and earnest",
-   "who": "Once saw what happens when people skip a step. Keeps to the rules so firmly that nobody knows what they would like themselves.",
+   "who": "Knows the rulebook by heart and keeps to every line of it. Once saw what happens when people skip a step.",
    "races": [],
    "per1000": 6.2
   },
@@ -735,7 +735,7 @@
    "move": "Doing it right without being asked is their one pride",
    "gender": "any",
    "family": "Cool and quiet",
-   "who": "Takes pride in one thing: it was done right, and nobody had to ask twice. What they do after work is nobody's concern.",
+   "who": "Takes pride in one thing: it was done right, and nobody had to ask twice. Keeps to a strict code, can't stand sloppy work, and never lets a job get personal. What they do after work is nobody's concern.",
    "races": [],
    "per1000": 9.3
   },
@@ -865,7 +865,7 @@
    "move": "The holy fight is not over because they were taken",
    "gender": "any",
    "family": "Faith and honour",
-   "who": "Carries the faith into battle, because somebody must. Prays best with a sword in hand, and sleeps well the night before.",
+   "who": "Swore before god to fight evil wherever it stands. Carries the faith into battle, because somebody must. Prays best with a sword in hand, and sleeps well the night before.",
    "races": [],
    "per1000": 9.4
   },
@@ -887,10 +887,10 @@
     "Honest"
    ],
    "was": "",
-   "move": "Cries aloud at everything, so certainly at this",
+   "move": "Easily scared, and the scare comes out loud",
    "gender": "any",
    "family": "Drama",
-   "who": "Has tears for everything: goodbyes, puppies, a really good soup. Cries through the whole fight, and is still standing at the end of it.",
+   "who": "A normal, friendly person who is very easily scared. A noise in the dark or a big spider is enough, and only then come the tears and the wailing.",
    "races": [],
    "per1000": 3.9
   },
@@ -916,7 +916,7 @@
    "move": "Everything is done wrong here, and it is your doing",
    "gender": "any",
    "family": "Grumbling and sharp",
-   "who": "Remembers when things were done properly, and will tell you about it. There is good advice in there, if you wait for the end.",
+   "who": "Old, cross, and certain that everything was better before: the walls, the bread, the young. There is good advice in there, if you wait for the end. Would never admit to liking you.",
    "races": [],
    "per1000": 7.1
   },
@@ -1046,7 +1046,7 @@
    "move": "Stopped hoping and fearing long before the cell",
    "gender": "any",
    "family": "Cool and quiet",
-   "who": "Stopped being afraid some time ago, along with most other things. Would be surprised, and a little annoyed, to find something worth staying for.",
+   "who": "Lost everything once, and has looked for a good last fight ever since. Is far too good with a weapon to find it. Would be surprised, and a little annoyed, to find something worth staying for.",
    "races": [],
    "per1000": 9.9
   },
@@ -1099,7 +1099,7 @@
    "move": "Likes everyone here already, and is happy again by breakfast",
    "gender": "any",
    "family": "Kind hearts",
-   "who": "Likes people, all of them, right away, and sees no reason to hide it. A bad mood never lasts past breakfast.",
+   "who": "Full of love, and sees no reason to hide it. Likes everybody right away, and you most of all. A bad mood never lasts past breakfast.",
    "races": [],
    "per1000": 4.1
   },
@@ -1204,7 +1204,7 @@
    "move": "Happy to push whatever you point at",
    "gender": "any",
    "family": "Loud and cheerful",
-   "who": "Has met few problems that did not give way when pushed. Is a little proud of that, and happy to push for you.",
+   "who": "Big, strong and slow to think: a thought takes a while to arrive. Has met few problems that did not give way when pushed, is a little proud of that, and happy to push for you.",
    "races": [],
    "per1000": 3.7
   },
@@ -1260,7 +1260,7 @@
    "move": "Felt nothing before, and feels nothing about this",
    "gender": "any",
    "family": "Cool and quiet",
-   "who": "Feels nothing at all, and has known it since childhood. Studies what others do with their faces and copies it, never quite right. Means no harm, which is hard to believe at night.",
+   "who": "Feels nothing at all and wants nothing, and has known it since childhood. Studies what others do with their faces and copies it, never quite right. Means no harm, which is hard to believe at night.",
    "races": [],
    "per1000": 10.2
   },
@@ -1313,7 +1313,7 @@
    "move": "One smile has always made armed men put down their swords",
    "gender": "woman",
    "family": "Charmers",
-   "who": "Learned that men with swords will put them down for the right smile. Has not needed her own knife in years, and keeps it sharp.",
+   "who": "Learned that men with swords will put them down for the right smile. Always keeps a secret, and nobody is sure whose side she is on. Has not needed her own knife in years, and keeps it sharp.",
    "races": [],
    "per1000": 4.7
   },
@@ -1392,7 +1392,7 @@
    "move": "Stayed only where no door was locked. This one is",
    "gender": "any",
    "family": "Loud and cheerful",
-   "who": "Left home on the first warm day and never wrote down the way back. Stays with the company because nobody here has locked a door.",
+   "who": "Does what the day feels like, with no plans, no clock and no master. Left home on the first warm day and never wrote down the way back. Stays with the company because nobody here has locked a door.",
    "races": [],
    "per1000": 12.1
   },
@@ -1491,7 +1491,7 @@
    "move": "Too much life to sit and mope: runs laps in the yard",
    "gender": "any",
    "family": "Loud and cheerful",
-   "who": "Has more energy than one body can hold. Thinks a day without running somewhere is a day lost.",
+   "who": "Has more energy than one body can hold, and never runs out. Drags everybody along, and is ready for more when they are all worn out. Thinks a day without running somewhere is a day lost.",
    "races": [],
    "per1000": 1.7
   },
@@ -1519,7 +1519,7 @@
    "move": "Too afraid of hurting someone to fight, so carries things",
    "gender": "any",
    "family": "Kind hearts",
-   "who": "Has been too big for every chair and doorway, and is afraid of breaking what they touch. Would rather be thanked for carrying something than feared for hitting it.",
+   "who": "Too big for every chair and doorway. Strangers step back at the sight of them; children and kittens never do. Is afraid of breaking what they touch, and would rather be thanked for carrying something than feared for hitting it.",
    "races": [],
    "per1000": 7.6
   },
@@ -1545,7 +1545,7 @@
    "move": "Loses with grace, and keeps his word even to enemies",
    "gender": "man",
    "family": "Kind hearts",
-   "who": "Believes good manners cost nothing and are owed to everyone, enemies too. Would rather lose than be rude.",
+   "who": "Believes good manners cost nothing and are owed to everyone, enemies too. Keeps his word whatever it costs. Would rather lose than be rude or fight dirty.",
    "races": [],
    "per1000": 3.6
   },
@@ -1569,7 +1569,7 @@
    "move": "Went hungry once, and here somebody brings food every day",
    "gender": "any",
    "family": "Coin and comfort",
-   "who": "Went hungry once and has been making up for it ever since. Would share anything with you, except this.",
+   "who": "Eats enough for a whole table, and is hungry again an hour later. Would share anything with you, except this.",
    "races": [],
    "per1000": 1.8
   },
@@ -1625,7 +1625,7 @@
    "move": "Decided that life is for fun, and befriends the grumpiest guard",
    "gender": "woman",
    "family": "Loud and cheerful",
-   "who": "Decided that life is for looking good and having fun, and was right about both. Judges nobody, and makes friends with the grumpiest person in the room.",
+   "who": "Has perfect hair, nails and clothes, even here. Decided that life is for looking good and having fun, and was right about both. Judges outfits, never people, and makes friends with the grumpiest person in the room.",
    "races": [],
    "per1000": 4.3
   },
@@ -1651,7 +1651,7 @@
    "move": "A single kind word from the guard leaves them speechless",
    "gender": "any",
    "family": "Shy and worried",
-   "who": "Is good company until somebody says something nice. Then every word they know leaves the room.",
+   "who": "Is sweet on you, and far too embarrassed to say so. Is good company until somebody says something nice. Then every word they know leaves the room.",
    "races": [],
    "per1000": 4.7
   },
@@ -1665,7 +1665,7 @@
    "clashes": [
     "Fickle"
    ],
-   "thrall": "Broken will",
+   "thrall": "Resigned",
    "new": false,
    "why": "",
    "before": [
@@ -1677,7 +1677,7 @@
    "move": "Already worn out by one war, and here doors slam all day",
    "gender": "any",
    "family": "Cool and quiet",
-   "who": "The war ended years ago, for everybody else. Is steady as a wall until a door slams.",
+   "who": "The war ended years ago, for everybody else. Is steady as a wall until a door slams. Still counts the ones who did not come home.",
    "races": [],
    "per1000": 3.9
   },
@@ -1705,7 +1705,7 @@
    "move": "You get the sword arm, and nothing else is for sale",
    "gender": "any",
    "family": "Coin and comfort",
-   "who": "Sells a sword arm by the day, and nothing else is for sale. Has seen what happens to people who fight for more than money.",
+   "who": "Kills for pay and feels nothing about it, before or after. No pity, no side, and no loyalty past the last coin.",
    "races": [],
    "per1000": 11.4
   },
@@ -1732,7 +1732,7 @@
    "move": "Their hero holds the key, and being useful to them was always the dream",
    "gender": "any",
    "family": "Eager and earnest",
-   "who": "Once saw somebody do something brave, and has tried to be that person ever since. In this company, that person is you.",
+   "who": "Once saw somebody do something brave, and has tried to be that person ever since. In this company, that person is you. Knows every one of your fights by heart.",
    "races": [],
    "per1000": 4.5
   },
@@ -1812,7 +1812,7 @@
    "move": "Always expected better of people, and you proved them wrong",
    "gender": "any",
    "family": "Grumbling and sharp",
-   "who": "Expected better of the world and will not let it forget. Looks down on everyone, and somehow is always there when needed.",
+   "who": "Expected better of the world and will not let it forget. Looks down on everyone and believes nobody is kind for free. Somehow is always there when needed.",
    "races": [],
    "per1000": 2.5
   },
@@ -1866,7 +1866,7 @@
    "move": "Would sooner burn out than accept a cage",
    "gender": "any",
    "family": "Loud and cheerful",
-   "who": "Lives with the whole heart at the front. Would rather burn out for a good cause than sit safely beside it.",
+   "who": "Lives with the whole heart at the front, and gives all of it to everything, even the sweeping. Believes that guts can beat any odds. Would rather burn out than give up.",
    "races": [],
    "per1000": 6.0
   },
@@ -1920,7 +1920,7 @@
    "move": "Kept everyone at a distance, and now goes further inside",
    "gender": "any",
    "family": "Cool and quiet",
-   "who": "Let somebody close once, and decided against a second time. Is proud of the distance, and measures it daily.",
+   "who": "Let somebody close once, and decided against a second time. Turns away everyone who tries, and thinks less of them for trying. Is proud of the distance, and measures it daily.",
    "races": [],
    "per1000": 9.7
   },
@@ -2054,7 +2054,7 @@
    "move": "Hurts first with words, now more than ever",
    "gender": "any",
    "family": "Grumbling and sharp",
-   "who": "Hits first with words, so that nobody gets close enough to do it to them. Would be hurt to know how few people mind.",
+   "who": "Selfish, smug and always right, and laughs when others trip. Hits first with words, so that nobody gets close enough to do it to them.",
    "races": [],
    "per1000": 9.8
   },
@@ -2078,7 +2078,7 @@
    "move": "Learned young that people who laugh stop crying",
    "gender": "any",
    "family": "Loud and cheerful",
-   "who": "Found out young that people who laugh stop crying. Is never quite sure anyone would stay if the jokes stopped.",
+   "who": "Cannot be serious, not even with a sword at the throat. Lives for the laugh, and takes a groan as one. Is never quite sure anyone would stay if the jokes stopped.",
    "races": [],
    "per1000": 1.8
   },
@@ -2130,7 +2130,7 @@
    "move": "You hold the purse, so you are worth sweet words",
    "gender": "any",
    "family": "Coin and comfort",
-   "who": "Loves you, and loves you more on payday. Is honest enough to find that perfectly romantic.",
+   "who": "Loves you, and loves you more on payday. Is bored by anyone with an empty purse, and honest enough to find that perfectly romantic.",
    "races": [],
    "per1000": 8.0
   },
@@ -2236,7 +2236,7 @@
    "move": "Knows they are right, so you must be wrong",
    "gender": "any",
    "family": "Dangerous",
-   "who": "Knows what is right, and has stopped checking. Weeps for the guilty, and does it anyway.",
+   "who": "Knows what is right, and has stopped checking. No wrong is too small to punish. Weeps for the guilty, and does it anyway.",
    "races": [],
    "per1000": 8.9
   },
@@ -2391,7 +2391,7 @@
    "move": "The blow lands before the thought does",
    "gender": "any",
    "family": "Dangerous",
-   "who": "The idea and the deed arrive at the same time. Is sorry about half of it, and would do it again.",
+   "who": "Never waits for the order, and does not follow it when it comes. The idea and the deed arrive at the same time. Is sorry about half of it, and would do it again.",
    "races": [],
    "per1000": 4.1
   },
@@ -2418,7 +2418,7 @@
    "move": "A life built on a given word keeps this one too",
    "gender": "any",
    "family": "Eager and earnest",
-   "who": "Gave their word to serve and has built a life on it. Would die for the one they serve, but would never lie for them.",
+   "who": "Has served all their life, and now serves you. Gave their word and has built a life on it. Would die for the one they serve, but would never lie for them.",
    "races": [],
    "per1000": 6.4
   },
@@ -2444,7 +2444,7 @@
    "move": "Loves love, and the guards are people too",
    "gender": "any",
    "family": "Charmers",
-   "who": "Loves food, wine, laughter and love, and has never seen why any of it should be done quietly.",
+   "who": "Loves love first, then wine, food and laughter, and has never seen why any of it should be done quietly.",
    "races": [],
    "per1000": 4.1
   },
@@ -2471,7 +2471,7 @@
    "move": "Is building something from spoons, and it is not for eating",
    "gender": "any",
    "family": "Dangerous",
-   "who": "Is one experiment away from changing everything, and has been for years. Eyebrows grow back.",
+   "who": "A brilliant mind with no brakes, always one experiment away from changing everything. Will test it on anybody who stands still, themselves included. Eyebrows grow back.",
    "races": [],
    "per1000": 7.2
   },
@@ -2499,7 +2499,7 @@
    "move": "Every guard is a door, and every door has a handle",
    "gender": "any",
    "family": "Sly",
-   "who": "Sees people as doors, and always finds the handle. Nobody has ever caught them asking for what they really wanted.",
+   "who": "Finds out what you fear, want or feel guilty about, and pulls on it like a string. Seems to care more than anyone, and feels nothing. You always think it was your own idea.",
    "races": [],
    "per1000": 12.1
   },
@@ -2579,7 +2579,7 @@
    "move": "Knows to the last candle what was taken, and by whom",
    "gender": "any",
    "family": "Coin and comfort",
-   "who": "Was poor, and still is, every night, in dreams. Can tell you what each candle in this room costs.",
+   "who": "Has a chest full of gold and lives on crusts. Counts it every night, and suffers over every coin that leaves. Can tell you what each candle in this room costs.",
    "races": [],
    "per1000": 10.3
   },
@@ -2656,7 +2656,7 @@
    "move": "Needs somebody watching, so gives the guards a show",
    "gender": "any",
    "family": "Proud",
-   "who": "Is in love, and the mirror loves them back. Without somebody watching, they are not quite sure they are there.",
+   "who": "Is in love with their own face, and sure that everybody else is too. Without somebody watching, they are not quite sure they are there.",
    "races": [],
    "per1000": 5.1
   },
@@ -2683,7 +2683,7 @@
    "move": "A cell is a quiet place to sleep",
    "gender": "any",
    "family": "Coin and comfort",
-   "who": "Is awake for about an hour a day, spread thinly. The best naps are next to people they trust.",
+   "who": "Is awake for about an hour a day, spread thinly. The best naps are next to people they trust. Too sleepy to hide it when they like somebody, and uses them as a pillow.",
    "races": [],
    "per1000": 5.8
   },
@@ -2710,7 +2710,7 @@
    "move": "The body is here, the mind is with the books they had to leave",
    "gender": "any",
    "family": "Eager and earnest",
-   "who": "Loves one subject more than food, and cannot believe that others don't. Lights up when somebody finally asks.",
+   "who": "Loves one subject more than food, and cannot believe that others don't. Is lost in small talk, and lights up when somebody finally asks.",
    "races": [],
    "per1000": 9.8
   },
@@ -2764,7 +2764,7 @@
    "move": "Cannot pass a sad face, and the cells are full of them",
    "gender": "any",
    "family": "Kind hearts",
-   "who": "Cannot pass a broken chair or a sad face without doing something about it. Finds it hard to say when they need help themselves.",
+   "who": "Ordinary, friendly and easy to like, and gets on with everybody. Cannot pass a broken chair or a sad face without doing something about it, and never learned to say no. Finds it hard to say when they need help themselves.",
    "races": [],
    "per1000": 3.9
   },
@@ -2790,7 +2790,7 @@
    "move": "Needs one thing to think about, and here it is you",
    "gender": "any",
    "family": "Dangerous",
-   "who": "Has one thing. Everything else is what happens between thinking about it.",
+   "who": "Has one thing, knows everything about it, and cannot leave it alone. Everything else is what happens between thinking about it. Goes too far for it, and sees nothing odd in that.",
    "races": [],
    "per1000": 7.9
   },
@@ -2816,7 +2816,7 @@
    "move": "Raised to command a great house, and commands this cell",
    "gender": "woman",
    "family": "Proud",
-   "who": "Was raised to command a great house, and commands this one instead. Behind the fan is somebody who would never leave the field before her people do.",
+   "who": "Was born to a great, rich house, raised by servants, and has never held a broom. Was brought up to command, so she commands this house instead. Behind the fan is somebody who would never leave the field before her people do.",
    "races": [],
    "per1000": 2.3
   },
@@ -2897,7 +2897,7 @@
    "move": "You are the winning side now",
    "gender": "any",
    "family": "Sly",
-   "who": "Has never backed a loser for longer than it took to notice. Likes you very much, as things stand.",
+   "who": "Is always on the winning side, and changes sides the moment the luck does. Sees a chance in everything, other people's bad luck too. Likes you very much, as things stand.",
    "races": [],
    "per1000": 9.6
   },
@@ -2946,7 +2946,7 @@
    "move": "Someone called the bluff, and only the fear is left",
    "gender": "any",
    "family": "Drama",
-   "who": "Shouts because it has always worked so far. Is begging, under all of it, that nobody asks them to prove it.",
+   "who": "Looks and sounds like trouble, and shouts because it has always worked so far. Is begging, under all of it, that nobody asks them to prove it.",
    "races": [],
    "per1000": 6.3
   },
@@ -2972,7 +2972,7 @@
    "move": "Always knew kindness wanted something, and sees it everywhere now",
    "gender": "any",
    "family": "Shy and worried",
-   "who": "Learned early that kindness usually wants something. Checks the lock, checks it again, and then checks who is watching.",
+   "who": "Is sure that somebody is out to get them, and that everyone else is too trusting to see it. Checks the lock, checks it again, and then checks who is watching.",
    "races": [],
    "per1000": 7.2
   },
@@ -3052,7 +3052,7 @@
    "move": "Beaten fairly by someone better, and forgets no debt",
    "gender": "any",
    "family": "Proud",
-   "who": "Lives for the day somebody better stands across the field. Takes nothing that was not earned, and forgets no debt.",
+   "who": "Fights for honour, their own and their people's, and would sooner die than shame it. Lives for the day somebody better stands across the field. Takes nothing that was not earned, and forgets no debt.",
    "races": [],
    "per1000": 5.8
   },
@@ -3079,7 +3079,7 @@
    "move": "Behaves only because you asked nicely, and everyone feels it",
    "gender": "any",
    "family": "Dangerous",
-   "who": "Something is missing, and they had a lot of fun losing it. Follows the rules of the house, roughly, because you asked nicely.",
+   "who": "Something is missing in there, and they had a lot of fun losing it. Hurts things because it is funny, and nobody can tell what sets them off. Follows the rules of the house, roughly, because you asked nicely.",
    "races": [],
    "per1000": 8.2
   },
@@ -3106,7 +3106,7 @@
    "move": "Runs every place within a week: the guards already fetch her tea",
    "gender": "woman",
    "family": "Proud",
-   "who": "Has run every place she ever lived in within a week. Is sweet to those who know their place, and lonely at the top of it.",
+   "who": "Has run every place she ever lived in within a week. Always has a circle around her, and decides who is in it and who is out. Is sweet to those who know their place, and lonely at the top of it.",
    "races": [],
    "per1000": 4.7
   },
@@ -3262,7 +3262,7 @@
    "move": "Was new to all of it, and then this happened",
    "gender": "any",
    "family": "Eager and earnest",
-   "who": "Signed up a very short while ago and is starting to wonder how anything here works. Asks, because not asking went badly once.",
+   "who": "Signed up a very short while ago, and badly wants to do it right. Is starting to wonder how anything here works. Asks, because not asking went badly once.",
    "races": [],
    "per1000": 2.0
   },
@@ -3315,7 +3315,7 @@
    "move": "Patient and tidy, waiting for the day you squirm",
    "gender": "any",
    "family": "Dangerous",
-   "who": "Finds other people's little misfortunes the best part of the day. Is patient, tidy and very good company until something squirms.",
+   "who": "Enjoys other people's pain, from a stubbed toe upward, and likes to be the cause of it. Is patient, tidy and very good company until something squirms.",
    "races": [],
    "per1000": 7.1
   },
@@ -3393,7 +3393,7 @@
    "move": "Being caught is only one move in a long game",
    "gender": "any",
    "family": "Sly",
-   "who": "Plays a longer game than anyone at the table, and is truly fond of the pieces. Hates surprises, except as a gift to others.",
+   "who": "Always has a plan, and another plan behind it. Moves people like chess pieces, and is truly fond of the pieces. Hates surprises, except as a gift to others.",
    "races": [],
    "per1000": 10.0
   },
@@ -3549,7 +3549,7 @@
    "move": "Failed someone once, so watches over everyone here",
    "gender": "any",
    "family": "Kind hearts",
-   "who": "Failed to look out for someone once, or came very close. Watches the door so that others don't have to.",
+   "who": "Is always a step away from you, ready to stand between you and the danger, and hardly says a word about it. Failed to look out for someone once, or came very close. Watches the door so that others don't have to.",
    "races": [],
    "per1000": 8.9
   },
@@ -3623,7 +3623,7 @@
    "move": "The cleverest person in the room can hardly be the thrall",
    "gender": "any",
    "family": "Proud",
-   "who": "Has decided they are the cleverest person in the room, and checks the evidence no further. Is wrong about as often as anyone.",
+   "who": "Has decided they are the cleverest person in the room, and checks the evidence no further. Enjoys your mistakes even more than their own wins. Is wrong about as often as anyone.",
    "races": [],
    "per1000": 1.4
   },
@@ -3649,7 +3649,7 @@
    "move": "Still wins every time a guard blushes",
    "gender": "any",
    "family": "Grumbling and sharp",
-   "who": "Wins every time you blush. Has noticed that you never quite tell them to stop.",
+   "who": "Looks down on you, grinning, and wins every time you blush. Has noticed that you never quite tell them to stop. Has no idea what to do when somebody teases back.",
    "races": [],
    "per1000": 2.6
   },
@@ -3780,7 +3780,7 @@
    "move": "Still waits for a servant to open the door",
    "gender": "any",
    "family": "Proud",
-   "who": "Grew up with a servant for every door. Is not unkind, only surprised, several times a day.",
+   "who": "Grew up with a servant for every door, and has hardly ever heard the word no. Is not unkind, only surprised, several times a day.",
    "races": [],
    "per1000": 9.1
   },
@@ -3911,7 +3911,7 @@
    "move": "Teases the guards until they smile, half for a plan and half for fun",
    "gender": "any",
    "family": "Grumbling and sharp",
-   "who": "Pokes fun at people because they like them. Stops the moment it stops being funny.",
+   "who": "Pokes fun at people because they like them. Will say anything to see you go red, then laugh and take it back. Stops the moment it stops being funny.",
    "races": [],
    "per1000": 1.8
   },
@@ -4044,7 +4044,7 @@
    "move": "Has been colder and hungrier than this, and lived",
    "gender": "any",
    "family": "Cool and quiet",
-   "who": "Has been colder, hungrier and closer to dead than this. Owns three things and trusts all of them.",
+   "who": "Has been colder, hungrier and closer to dead than this. Owns three things, and trusts them more than people.",
    "races": [],
    "per1000": 5.6
   },
@@ -4124,7 +4124,7 @@
    "move": "Best friend of the whole cell, until you visit",
    "gender": "any",
    "family": "Sly",
-   "who": "Is everybody's best friend until the door closes. Truly cannot remember any more which face came first.",
+   "who": "Is everybody's best friend until the door closes, and then has something nasty to say about each of them. Truly cannot remember any more which face came first.",
    "races": [],
    "per1000": 10.8
   },
@@ -4178,7 +4178,7 @@
    "move": "Walls make them itch and rules make them laugh, yours too",
    "gender": "any",
    "family": "Loud and cheerful",
-   "who": "Walls make them itch and rules make them laugh. Trusts hunger, weather and their own two hands.",
+   "who": "Grew up in furs, in a tribe where the strongest speaks first, and finds city people soft. Walls make them itch and rules make them laugh. Trusts hunger, weather and their own two hands.",
    "races": [],
    "per1000": 8.1
   },
@@ -4205,7 +4205,7 @@
    "move": "Felt guilty sitting down before, and an idle cell is worse",
    "gender": "any",
    "family": "Eager and earnest",
-   "who": "Feels guilty sitting down. Believes that a thing worth doing is worth doing before sunrise.",
+   "who": "Feels guilty sitting down, and believes that a thing worth doing is worth doing before sunrise. Skips meals, sleep and every free day. Always means to rest after the next job, and never does.",
    "races": [],
    "per1000": 5.7
   },
@@ -4234,7 +4234,7 @@
    "move": "Never complains, and does not break",
    "gender": "woman",
    "family": "Kind hearts",
-   "who": "Was taught that grace is a kind of strength, and has never been seen to lose either. Gives without a word, and does not break.",
+   "who": "Was raised to be graceful, modest and devoted, and looks after the home and everyone in it before herself. Gives without a word, and does not break. Under the gentle smile there is iron.",
    "races": [],
    "per1000": 4.4
   },
@@ -4261,7 +4261,7 @@
    "move": "Only one person matters, and that person comes to the door",
    "gender": "any",
    "family": "Dangerous",
-   "who": "Has found the one person who matters, and it is you. Everybody else is weather.",
+   "who": "Has found the one person who matters, and it is you. Is as sweet as honey until somebody else gets close to you. Then somebody else has an accident.",
    "races": [],
    "per1000": 9.3
   },
@@ -4286,7 +4286,7 @@
    "move": "Loves everyone in the cells, and is wide awake when one is hurt",
    "gender": "any",
    "family": "Charmers",
-   "who": "Is two cups past careful and loves you all very much. Is stone sober the moment one of you is hurt.",
+   "who": "Is two cups past careful and loves you all very much. Sober, is stiff and shy, and swears none of it happened. Is clear-headed the moment one of you is hurt.",
    "races": [],
    "per1000": 4.5
   },
@@ -4314,7 +4314,7 @@
    "move": "God is in the cell too, with new doubters to save",
    "gender": "any",
    "family": "Faith and honour",
-   "who": "Asked one question, long ago, and god was the answer to all the others as well. Can't rest while somebody nearby still doubts.",
+   "who": "Asked one question, long ago, and god was the answer to all the others as well. Whoever disagrees is a heretic. Can't rest while somebody nearby still doubts.",
    "races": [],
    "per1000": 9.0
   },
@@ -4343,7 +4343,7 @@
    "move": "Lost everything before, and learned the morning still comes",
    "gender": "any",
    "family": "Cool and quiet",
-   "who": "Lost a great deal and found out that the morning came anyway. Has time for everybody, ants included.",
+   "who": "An old master who lost a great deal and found out that the morning came anyway. Teaches anyone who will sit still, and wins fights hardly moving. Has time for everybody, ants included.",
    "races": [],
    "per1000": 7.5
   }
@@ -4507,28 +4507,25 @@
   "Masochistic",
   "Oathbound",
   "Repentant",
-  "Broken will",
   "Perfectly trained",
   "Content in slavery",
   "Longing",
   "Brainwashed",
   "Blind loyalty",
   "Violent",
-  "Gagged defiant",
-  "Gagged obedient",
   "Seasoned"
  ],
  "dwho": {
   "Defiant": "Lost the fight and has not agreed to it. Obeys because there is no choice, and makes sure you notice.",
   "Menacing": "Is waiting, and is not in a hurry. Behaves perfectly, which is what worries the guards.",
-  "Shy": "Was afraid of strangers even before this, and now lives among them. A kind word is remembered for weeks.",
-  "Devoted": "Gave their heart to the one who holds the key, and means it. Being useful to you is the best part of the day.",
-  "Docile": "Finds it easier to say yes, and has found that yes keeps the days calm. Wants only to be told they did well.",
-  "Obsessive": "Has turned the one person who comes to the door into the whole world. Counts the hours between your visits.",
+  "Shy": "Was afraid of strangers even before this, and now lives among them. Would rather nobody looked their way. A kind word is remembered for weeks.",
+  "Devoted": "Gave their heart to the one who holds the key, and means it. Would not leave if the door stood open. Being useful to you is the best part of the day.",
+  "Docile": "Finds it easier to say yes, and has found that yes keeps the days calm. Ask what they want themselves, and there is no answer. Is glad to be told they did well.",
+  "Obsessive": "Has turned the one person who comes to the door into the whole world. Counts the hours between your visits, and hates whoever else gets one.",
   "Still in charge": "Does not act like a thrall at all. Acts as if you were the thrall: gives the orders, and is surprised when nobody runs.",
   "Unruffled": "Shrugged when they were caught, and has been shrugging since. Sleeps better here than most of the guards.",
   "Cheerful survivor": "Decided on the first night that crying would not open the door, so they may as well sing. Some nights it takes more work than others.",
-  "Charmer": "Has talked their way out of worse, and is working on this one. Half of the flirting is a plan, and the other half is fun.",
+  "Charmer": "Has talked their way out of worse, and into many a second supper. Half of the flirting is a plan, and the other half is fun.",
   "Schemer": "Is counting: guards, doors, days, favours. Has never once been rude to you, and you should wonder why.",
   "Enduring": "Has decided to live through this, one day at a time. Asks for nothing, and does not break.",
   "Protector": "Speaks up for the other thralls, and takes the blame for them. If somebody has to be punished, steps forward first.",
@@ -4540,18 +4537,15 @@
   "Cold": "Has gone somewhere inside where nobody can follow. Gives you the work and not one thing more.",
   "Fearful": "Flinches first and listens after. Is sure that every kindness is the start of something bad.",
   "Resentful": "Knows exactly who took what from them, and says so with every look. Does the work as if each stroke were aimed at you.",
-  "Masochistic": "Is happiest when the work is hardest, and is proud of every blister. Takes strictness for attention, and thrives on it.",
+  "Masochistic": "Likes everything hard: the heaviest load, the coldest water, the sharpest scolding. A threat sounds like a treat to them, and mercy is a let-down.",
   "Oathbound": "Lost a fair fight, gave their word, and keeps it. Has lost the freedom and not the honour, and stands straight at work.",
   "Repentant": "Did something terrible once, as a free person, and believes that being a thrall is the right price for it. Would not leave if the door stood open: it isn't paid off yet.",
-  "Broken will": "There was a person here who fought, and it cost too much. Now even small words are heavy.",
   "Perfectly trained": "Has been drilled until there is no wrong step left, and takes real pride in it. A late cup of tea would shame them for a week.",
   "Content in slavery": "Had a harder life before this one: colder, hungrier, and with nobody to share it. Would not leave if you held the door.",
   "Longing": "Is here in body and at home in every other way. Never complains, only looks out of the window for a long time.",
-  "Brainwashed": "The mind was wiped clean and a smile was put on it. Serves gladly, and could not tell you why.",
+  "Brainwashed": "Under a spell. Magic holds their mind, and they do as they are told with a dreamy smile. The person they were is asleep underneath, and now and then stirs.",
   "Blind loyalty": "You are right. If you were wrong, you would still be right.",
   "Violent": "Hits first, bites second and thinks some time after that. Even the other thralls sit on the far side.",
-  "Gagged defiant": "Had a great deal to say, and said it, which is why they no longer can. The eyes finish every sentence.",
-  "Gagged obedient": "Is not allowed to speak, and does not try to. Nods a great deal, and is easier to understand than most.",
   "Seasoned": "Has been a thrall for so long that it is second nature. Knows every guard, every loose stone and the best corner, and shows the new ones how it is done."
  }
 }

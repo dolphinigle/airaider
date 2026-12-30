@@ -1,0 +1,466 @@
+{
+ "faith-5": {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-5",
+  "name": "Catkin temple bell brawler",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A loud, merry catkin temple brawler who fights with a great bronze bell and hugs the losers.",
+  "personality": "boisterous, hearty, fearless, friendly, never bears a grudge",
+  "expression": "a huge open laugh, eager for a fight",
+  "face": "ruddy sun-browned skin, a broad, handsome adult face with strong cheekbones, a short straight nose and a wide full mouth; bright blue eyes with slit pupils under thick brows; wild waist-long dark chocolate-brown curls, half tied up; ginger tabby cat ears",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; ruddy sun-browned skin, strong round shoulders, a thick ringed ginger tabby tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "satin halter bikini with bell-rope belt",
+  "clothes": "a marigold satin halter bikini, its lined top tied firmly at the neck and back, the matching bottoms cut high at the sides, a thick cobalt bell-rope belt knotted low around the hips and hung with cobalt and cream votive ribbons, bare arms, midriff and thighs, tall warm cream leather boots topped with thick cream fur",
+  "palette": [
+   [
+    "marigold",
+    "#f2a81d"
+   ],
+   [
+    "cobalt",
+    "#2450a8"
+   ],
+   [
+    "warm cream",
+    "#f3e6c8"
+   ]
+  ],
+  "kit": "a heavy bronze temple bell on a thick cobalt prayer rope, humming with soft golden light",
+  "variant": "temple bell on a prayer rope",
+  "work": "Athletics: chops firewood and hauls heavy water barrels in the Work Yard"
+ },
+ "holy-5": {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-5",
+  "name": "Catkin golden-hand light mage",
+  "archetypeFamily": "sadist",
+  "twist": "A sneering, imposing catkin light mage who crushes weaker fighters to their knees with a giant golden hand.",
+  "personality": "domineering, mocking, proud, tough, secretly afraid of looking weak",
+  "expression": "a contemptuous smirk, chin raised, eyes looking down",
+  "face": "deep brown skin, a striking adult face with high, sculpted cheekbones, a straight broad nose, a strong jaw and full dark lips; hard gold eyes with slit pupils under sharply arched brows; hip-length platinum hair, perfectly straight with a blunt fringe; sleek black cat ears",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; smooth deep brown skin, a long sleek black cat tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "plunging coat-gown over a corset",
+  "clothes": "a floor-length burnt amber velvet coat-gown with huge stiff shoulders, long tight sleeves and a gleaming ice-white satin lining, its neckline plunging open over a boned jet-black corset, closed at the waist by a wide black belt, the skirt slit on one side to mid-thigh, black stockings and high-heeled black leather boots",
+  "palette": [
+   [
+    "burnt amber",
+    "#b8691b"
+   ],
+   [
+    "jet black",
+    "#17151a"
+   ],
+   [
+    "ice white",
+    "#eaf2f5"
+   ]
+  ],
+  "kit": "one jewelled gold glove that commands a giant crushing hand of radiant golden light",
+  "variant": "jewelled glove and giant light hand",
+  "work": "Intimidation: breaks in unruly thralls as the hard trainer of the Training Pit"
+ },
+ "animal-companion-5": {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-5",
+  "name": "Catkin dragon-sworn lizard keeper",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A booming, joyful catkin who swears a dark dragon sleeps inside her and fights beside a huge monitor lizard.",
+  "personality": "grandiose, imaginative, sincere, brave, loyal",
+  "expression": "blazing eyes and a triumphant, fanged grin",
+  "face": "warm tan skin, a bold, angular adult face with a defined jaw, a slim high-bridged nose and a wide mouth with small fangs; bright yellow-green eyes with slit pupils under strong slanting brows; crimson hair in long jagged layers to the waist, swept off the brow; sooty black cat ears",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; warm tan skin, a smooth bare back, a long sooty black cat tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless wide-legged halter one-piece",
+  "clothes": "a venom-green halter one-piece of heavy silk, fastened at the neck by a high ash-grey collar band, with a keyhole neckline and a fully bare back, fitted to the hips and falling into wide flowing trouser legs, a jagged-edged oxblood waist-cape hanging behind from a broad oxblood leather belt, ash-grey wrist wraps and pointed oxblood boots",
+  "palette": [
+   [
+    "venom green",
+    "#7fbf2a"
+   ],
+   [
+    "oxblood",
+    "#5e1420"
+   ],
+   [
+    "ash grey",
+    "#a9a7a3"
+   ]
+  ],
+  "kit": "a huge grown black monitor lizard in a horned oxblood leather harness with a sturdy grip",
+  "variant": "black monitor lizard in horned harness",
+  "work": "Artistry: performs grand dragon tales with song and drum for the evening crowd"
+ },
+ "blood-5": {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-5",
+  "name": "Catkin crimson-gem heiress",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A pampered, sweet-natured catkin heiress who scatters crimson light gems in battle and expects servants to do everything.",
+  "personality": "spoiled, sheltered, good-natured, generous, easily surprised",
+  "expression": "wide, astonished eyes, parted lips and politely lifted brows",
+  "face": "light brown skin, a soft oval adult face with a small straight nose and full glossy lips; bright amber-orange eyes with slit pupils and long lashes; rose-gold hair in loose, brushed-out waves to the hips, half pinned up with a jewelled comb; fluffy silver-blue cat ears",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; smooth light brown skin, bare thighs, a thick plumed silver-blue cat tail",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "brocade leotard with a trailing bow",
+  "clothes": "a high-cut periwinkle brocade leotard, boned and lined, with a low square neckline edged in fine raspberry piping and long close sleeves, a huge raspberry taffeta bow tied at the back of the waist with wide tails trailing to the floor, bare thighs, and heeled bottle-green leather boots laced to the knee",
+  "palette": [
+   [
+    "periwinkle",
+    "#7d84ea"
+   ],
+   [
+    "raspberry",
+    "#c2235a"
+   ],
+   [
+    "bottle green",
+    "#14523f"
+   ]
+  ],
+  "kit": "a handful of large, ruby-like gems of glowing crimson light, floating over her open palm",
+  "variant": "crimson light gems",
+  "work": "Negotiation: trades jewels, silks and fine goods with wealthy merchants for the company"
+ },
+ "crossbow-5": {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-5",
+  "name": "Catkin dragon-crossbow champion",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A bold catkin who believes she is the chosen hero and shields everyone with her great crossbow.",
+  "personality": "heroic, grandiose, brave, selfless, utterly sincere",
+  "expression": "blazing eyes and a proud, fearless smile",
+  "face": "a striking long oval adult face with freckled tan skin, high cheekbones, a straight narrow nose and a firm chin; vivid green eyes with slit pupils under bold, lifted brows; bright turquoise hair, windswept and layered to the shoulders; golden-sand cat ears",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, freckled tan skin, bare arms and thighs, a sleek golden-sand cat tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "skin-close sleeveless knight's surcoat",
+  "clothes": "a sleeveless lemon-yellow knight's surcoat cut skin-close from the shoulders to the hips, a high gilded collar closed with a lion-head clasp, long front and back panels falling to the knee and leaving the thighs bare at the sides, tall chestnut leather boots and a long ultramarine-violet cape",
+  "palette": [
+   [
+    "lemon yellow",
+    "#f5d63d"
+   ],
+   [
+    "ultramarine violet",
+    "#5b4be0"
+   ],
+   [
+    "chestnut",
+    "#7a3b1e"
+   ]
+  ],
+  "kit": "a big dragon-hunting crossbow with a gilded lion-head stock, a chestnut leather case of long, heavy bolts",
+  "variant": "dragon-hunting crossbow",
+  "work": "Artistry: sings rousing ballads of heroes and dragons for the castle's guests"
+ },
+ "fire-5": {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-5",
+  "name": "Catkin white-coal stoker",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, quiet catkin camp stoker who fights with white-hot coals and warms everyone's tents without a word.",
+  "personality": "cool, silent, observant, dependable, secretly caring",
+  "expression": "a blank, level gaze with closed lips",
+  "face": "a finely cut, narrow adult face with pale beige skin, smooth flat cheeks, a slim straight nose and a small, well-shaped mouth; pale amber eyes with slit pupils under straight, thin brows; very straight blue-black hair in a low, waist-long tail; cream cat ears with dark smoky tips",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, smooth pale beige skin, a long cream cat tail with a dark smoky tip",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "stoker's jacket and wide pleated trousers",
+  "clothes": "a short, boxy iron-brown stoker's jacket of thick wool, double-breasted with two rows of dark horn buttons and a closed stand collar, ending at the narrow waist above wide, high-waisted ice-blue trousers in crisp pleats to the ankle, sulphur-yellow leather gloves and plain iron-brown ankle boots",
+  "palette": [
+   [
+    "iron brown",
+    "#5a4238"
+   ],
+   [
+    "ice blue",
+    "#b9dcea"
+   ],
+   [
+    "sulphur yellow",
+    "#c9d64a"
+   ]
+  ],
+  "kit": "a pair of long iron tongs and a handful of white-hot coals floating in the air around her",
+  "variant": "tongs and white-hot coals",
+  "work": "Smithing: stokes the forge fires and keeps them at an even heat for the smiths"
+ },
+ "doctor-6": {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-6",
+  "name": "Catkin tincture-mixing physician",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely competitive catkin physician who mixes stronger medicines every day to beat one celebrated fellow doctor.",
+  "personality": "competitive, driven, proud, quick-tempered, skilled",
+  "expression": "a challenging grin with one brow raised",
+  "face": "a vivid, diamond-shaped adult face with warm brown skin, sharp cheekbones, a slightly arched nose and full lips; bright lime-green eyes with slit pupils under strongly angled brows; glossy burgundy hair in a sleek high ponytail; calico cat ears patched in white, black and orange",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, smooth warm brown skin, bare shoulders and arms, a calico cat tail in white, black and orange",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "keyhole physician's dress with laced sides",
+  "clothes": "a sleeveless ink-navy physician's dress of firm cotton with a high collar, a keyhole neckline and a fitted bodice, both sides open from the ribs to the hips and crossed with laces, a knee-length skirt lined in bright tangerine, a wide fresh-mint sash at the waist and low ink-navy leather shoes",
+  "palette": [
+   [
+    "ink navy",
+    "#1c2747"
+   ],
+   [
+    "tangerine",
+    "#f47b20"
+   ],
+   [
+    "fresh mint",
+    "#a9e2c6"
+   ]
+  ],
+  "kit": "a brass pill press with a turning handle and a wooden rack of stoppered tincture bottles with blank labels",
+  "variant": "pill press and tinctures",
+  "work": "Doctor: presses pills and mixes strong tinctures for the sick in the infirmary"
+ },
+ "leadership-6": {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-6",
+  "name": "Catkin storming-party leader",
+  "archetypeFamily": "berserker",
+  "twist": "A soft-spoken catkin storming-party leader who goes over every wall first in a red fury, ashamed afterwards.",
+  "personality": "frenzied in battle, fearless, soft-spoken, restrained, ashamed of her rage",
+  "expression": "a wild, red-glinting stare with bared teeth",
+  "face": "a fierce, beautiful adult face with light olive skin, broad cheekbones, a firm angular jaw and a short straight nose; wild pale grey eyes with slit pupils and a red glint; ash-brown hair bursting loose from tight coiled braids, wild strands around the face; tufted lynx-grey ears",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms, light olive skin, a short, thick lynx-grey tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "loose marshal's dress with slashed skirt",
+  "clothes": "a loose willow-green wool marshal's dress with long sleeves and a row of plain horn buttons, its oat-coloured collar torn open at the throat, the full calf-length skirt slashed all around to show rust-red pleats beneath, a broad brown leather belt drawing it in at the waist and sturdy laced brown boots",
+  "palette": [
+   [
+    "willow green",
+    "#8fa56b"
+   ],
+   [
+    "oat",
+    "#e4d8bd"
+   ],
+   [
+    "rust red",
+    "#97331f"
+   ]
+  ],
+  "kit": "a heavy iron-bound wooden storming mallet and a leather belt hung with iron climbing spikes",
+  "variant": "storming mallet, climbing spikes",
+  "work": "Leadership: drill trainer, teaches recruits to raise ladders, climb walls and keep together"
+ },
+ "thrall-polearm-3": {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-3",
+  "name": "Catkin parade-guard thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "A melodramatic catkin palace parade guard who laments every scratch aloud and fights beautifully with her gilded poleaxe.",
+  "personality": "dramatic, vain, expressive, passionate, easily wounded",
+  "expression": "tear-bright eyes, a trembling lip and a nobly raised chin",
+  "face": "a noble oval adult face with light olive skin, a high-bridged nose and full lips; large, tear-bright sea-blue eyes with slit pupils; raspberry-red hair piled high and half fallen, one thick wavy lock over her bare shoulder; cream cat ears with dark brown tips",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; smooth light olive skin on one bare shoulder and arm; a cream tail with a dark brown tip",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "satin parade suit with a keyhole neckline and laced sides",
+  "clothes": "a faded flamingo satin parade suit fitted close from chest to ankle, with a keyhole neckline in a firm, lined bodice and smoke-blue lacing down both sides, one enormous torn puffed sleeve, the other shoulder and arm bare, a limp old-lace ruff at the throat, scuffed smoke-blue ankle boots",
+  "palette": [
+   [
+    "faded flamingo",
+    "#d48a84"
+   ],
+   [
+    "smoke blue",
+    "#5b6c7f"
+   ],
+   [
+    "old lace ivory",
+    "#dfd3bb"
+   ]
+  ],
+  "kit": "a slender gilded parade poleaxe with a frayed smoke-blue tassel below the blade",
+  "variant": "gilded parade poleaxe",
+  "disposition": "Dramatic",
+  "before": "A palace guard who led the royal parades",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rope cuff is tied round each wrist, the two joined by a short rope, and a thin hammered iron collar sits round her neck just above the ruff.",
+  "jobPiece": "a gilded parade poleaxe",
+  "keepsake": "",
+  "work": "Gladiator: fights graceful show bouts with sweeping poleaxe turns and bows deeply to the crowd"
+ },
+ "thrall-natural-weapons-3": {
+  "kind": "thrall",
+  "group": "thrall-natural-weapons",
+  "job": "Natural weapons (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-natural-weapons-3",
+  "name": "Catkin crypt-guard thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A remote catkin crypt guard who stills her opponents with an inborn stare and gives nobody a word.",
+  "personality": "cold, silent, distant, exact, unreachable",
+  "expression": "an empty, level stare with closed lips",
+  "face": "a narrow adult face with deep bronze skin, sharp high cheekbones, a long straight nose and the tips of two ivory fangs at her closed lips; coldly glowing pale silver eyes with slit pupils; smoke-white hair in a blunt chin-length bob; snow leopard ears",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; smooth deep bronze skin on her bare waist and one thigh; a very thick, spotted snow leopard tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a dull verdigris sackcloth top, close to the body, with long narrow sleeves and a high neck, torn off in a ragged edge below the ribs; the waist bare; narrow charcoal sackcloth trousers tied with a bone-grey cord, one thigh ripped wide open, the hems frayed; feet bare",
+  "palette": [
+   [
+    "dull verdigris",
+    "#6c8778"
+   ],
+   [
+    "charcoal",
+    "#35383d"
+   ],
+   [
+    "bone grey",
+    "#c4beb1"
+   ]
+  ],
+  "kit": "an inborn paralysing stare from her glowing silver eyes and her own long ivory fangs, no other weapon",
+  "variant": "paralysing stare and long fangs",
+  "disposition": "Cold",
+  "before": "A night guard in a royal mountain crypt",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron cuff sits on each ankle, the two joined by a short chain, and an iron collar, riveted shut at the back, closes round her neck, its front smooth and plain.",
+  "jobPiece": "her own glowing stare and long fangs",
+  "keepsake": "",
+  "work": "Gladiator: stills her rival with one long stare and ends the bout in silence"
+ },
+ "thrall-lightning-3": {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-3",
+  "name": "Catkin royal-spy thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A flirtatious catkin spy who fights with lightning from her silver pipe and playfully charms every guard.",
+  "personality": "charming, flirtatious, playful, quick-witted, always planning",
+  "expression": "half-lidded eyes and a slow, knowing smile",
+  "face": "a glamorous adult face with caramel skin, a softly squared jaw, a small rounded nose and full, curving lips; half-lidded warm green eyes with slit pupils; honey-gold hair in long loose waves falling over one eye; leopard-spotted cat ears",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; smooth caramel skin on her bare shoulders, arms and midriff; a long leopard-spotted tail",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "boned bandeau with a short wrap skirt",
+  "clothes": "a faded cyan satin bandeau, boned and lined, with a dull gold edge worn thin; a short, lined wrap skirt in the same satin, slung low on the hips and trimmed with sparse dull-gold fringe; sagging soft-black stockings with small ladders and scuffed black cloth slippers; shoulders, arms and midriff bare",
+  "palette": [
+   [
+    "faded cyan",
+    "#5fa9b3"
+   ],
+   [
+    "dull gold",
+    "#b8964a"
+   ],
+   [
+    "soft black",
+    "#2c2a30"
+   ]
+  ],
+  "kit": "a long silver pipe breathing small dark thunderclouds, with thin lightning curling through them",
+  "variant": "silver thundercloud pipe",
+  "disposition": "Charmer",
+  "before": "A royal spy who charmed secrets out of generals",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin silk cord is tied in a bow round her left wrist.",
+  "jobPiece": "a long silver pipe",
+  "keepsake": "",
+  "work": "Mage: fills glass jars with small thunderclouds from her pipe while sweetly questioning the other mages"
+ },
+ "thrall-ranged-unorthodox-3": {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Ranged (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-3",
+  "name": "Catkin estate-owner thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "An imperious catkin estate owner who fires weighted nets at her opponents and treats her captors as her servants.",
+  "personality": "commanding, entitled, unshakable, impatient, generous to good workers",
+  "expression": "a cool, expectant look down her nose",
+  "face": "a stately adult face with light brown skin, a long, slightly arched nose, high cheekbones and firm, full lips; pale turquoise eyes with slit pupils under thin arched brows; jet-black hair in a high, smooth rolled chignon with a sharp widow's peak; tortoiseshell cat ears",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; smooth light brown skin on her collarbones and one thigh; a sleek tortoiseshell tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "velvet sheath dress with a fur stole",
+  "clothes": "a faded persimmon velvet sheath dress, close from bust to ankle, with a square neckline over a firm, lined bodice and a slit to mid-thigh, the velvet rubbed bare at the hips and seams; a moulting black fur stole, long scuffed cream gloves past the elbow and worn black heeled shoes",
+  "palette": [
+   [
+    "faded persimmon",
+    "#c06a42"
+   ],
+   [
+    "soft black",
+    "#2b2729"
+   ],
+   [
+    "worn cream",
+    "#d8ccb2"
+   ]
+  ],
+  "kit": "a bell-mouthed brass net gun with a walnut stock, loaded with a weighted net",
+  "variant": "brass net gun",
+  "disposition": "Still in charge",
+  "before": "A landowner who netted wild beasts for her private menagerie",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a brass net gun",
+  "keepsake": "",
+  "work": "Animal Handling: keeper, feeds the zoo's rare beasts by hand and gives the other keepers orders"
+ }
+}

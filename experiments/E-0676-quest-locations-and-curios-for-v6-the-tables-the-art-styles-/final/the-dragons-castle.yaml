@@ -102,6 +102,14 @@ curios:
   classic: squire without a knight
   picture: q058-c1-2
   words: {title: "An elf man on a wooden box with a big helmet.", before: "a slim, grown elf man with a narrow, adult face, long pointed ears and chestnut-brown hair tied at his neck, in a squire's red tunic with a white cross belt, grey hose and boots, sitting on a plain wooden box. He hugs a knight's big, dented steel helmet with a blue plume in his lap, his cheek against it, his eyes sad.", after: "the same man with the same face, brown hair and red tunic, sitting very straight on the same box, one fist on his chest. The same helmet, now polished and without a dent, sits on his head, its visor up and its blue plume standing tall, a big proud smile under it."}
+  other:
+    sex: woman
+    name: "Squire without a knight"
+    concept: "An elf woman in a squire's red tunic, sitting on a wooden box and sadly hugging a knight's big helmet."
+    skills:
+    - "hammers the helmet into shape until it fits her"
+    - "makes her a knight on the spot"
+    after: "She sits up proudly on the box with the shining helmet on her head and a big smile under it."
 - name: Robber stuck in armour
   concept: A big orc robber in a stolen suit of armour far too small for him, unable to bend an arm or a leg.
   kind: person
@@ -112,6 +120,14 @@ curios:
   rooms: [Melted armoury, Clawed courtyard]
   after: He stands stiff in the armour with a sour face, his iron gloves locked together by a big padlock.
   classic: stuck in a suit of armour
+  other:
+    sex: woman
+    name: "Robber stuck in armour"
+    concept: "A tall, strong orc woman, a robber in a stolen suit of armour far too small for her, unable to bend an arm or a leg."
+    skills:
+    - "hammers the joints shut and locks the iron gloves together"
+    - "promises to get her out later if she gives herself up now"
+    after: "She stands stiff in the armour with a sour face, her iron gloves locked together by a big padlock."
 - name: Dragon's blood
   concept: A broken lance standing in a block of stone, with glowing red dragon's blood running down it into an upturned helmet.
   kind: thing

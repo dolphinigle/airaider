@@ -101,6 +101,14 @@ curios:
   classic: last guard at the post
   picture: q185-c1-2
   words: {title: "An orc man in a sentry box full of sand.", before: "a narrow wooden sentry box with blue and white slanting stripes and a pointed roof, filled with yellow sand, which spills out in a heap at its open front. A big, grown green-skinned orc man with short tusks, a grey-black beard and a faded blue army coat and cap is stuck in it, buried in the sand up to his chest, and stretches both arms out for help with a desperate look.", after: "the same striped sentry box with only a low heap of kicked-away sand at its foot. The same orc man with the same face, coat and cap stands in it and leans out of the front, laughing, a full brown army pack on his back."}
+  other:
+    sex: woman
+    name: "Last fort guard"
+    concept: "An orc woman in a faded blue coat in a striped sentry box, buried in sand up to her chest, reaching out for help."
+    skills:
+    - "relieves her of her watch with a proper salute"
+    - "works out ten years of unpaid wages with her, and hires her for more"
+    after: "She leans out of the sentry box and laughs, the sand kicked away and her army pack on her back."
 - name: Card cheat
   concept: A catfolk woman in a blue coat, sitting on an iron ball and playing cards on a barrel, with aces sticking out of both sleeves.
   kind: person
@@ -111,6 +119,14 @@ curios:
   rooms: [Smoky canteen, Hot punishment cells, Cool noon cellar]
   after: She sits on the iron ball with a sour face, chained to it by her ankle, her wrists in irons and her aces on the ground.
   classic: ball and chain
+  other:
+    sex: man
+    name: "Card cheat"
+    concept: "A catfolk man in a blue coat, sitting on an iron ball and playing cards on a barrel, with aces sticking out of both sleeves."
+    skills:
+    - "creeps up and snaps the chain of the ball around his ankle"
+    - "cheats even better than he does, and wins his freedom from him"
+    after: "He sits on the iron ball with a sour face, chained to it by his ankle, his wrists in irons and his aces on the ground."
 - name: Golden resin tree
   concept: A small, crooked thorn tree with golden drops of sweet-smelling resin all over its bark.
   kind: thing

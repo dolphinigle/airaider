@@ -28,3 +28,8 @@ C = {
 "Bull made of stars": ("A great bull made of white stars joined by thin lines of light, tossing its long horns furiously from side to side.", "The star bull lies there quietly with folded legs, its stars glowing faintly.", 1.6),
 "Fallen spiral staircase": ("A crashed iron spiral staircase, lying on its side like a giant corkscrew, its rusty steps bent and its railing torn.", "The iron staircase lies there in two pieces, with a wide gap between them.", 1.6),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Knight covered in owls": ('A handsome man, a knight in full armour with wavy black hair, buried under white owls with halos that pull at his hair, stretching out one hand for help.', 'A handsome man, a knight in full armour with wavy black hair, stands there free and laughing, a few white feathers left on his armour.', None),
+ "Star globe thief": ('A masked dragonkin man of about forty, tall and broad-shouldered with a grey chin beard, in dark clothes, a sack of loot on his back. He leans far into a man-high globe of brass rings and reaches for its golden ball. The whole globe is in the picture.', 'The masked dragonkin man of about forty, tall and broad-shouldered with the grey chin beard, sits in his dark clothes stuck between the brass rings of the man-high globe, his hands roped together and his face sour.', 1.5),
+}

@@ -156,7 +156,17 @@
     "Charcoal burners' huts",
     "Half-built mound"
    ],
-   "after": "She stands beside the fallen stool, wide awake and laughing, a rolled-up blanket over her shoulder."
+   "after": "She stands beside the fallen stool, wide awake and laughing, a rolled-up blanket over her shoulder.",
+   "other": {
+    "sex": "man",
+    "name": "Sleepless charcoal burner",
+    "concept": "A sooty, broad-shouldered orc man with dark rings under his eyes, swaying on a one-legged stool and reaching out to the squad for help.",
+    "skills": [
+     "promises him a company where everyone gets a full night's sleep",
+     "brews him a coffee so strong that he can pack his things at once"
+    ],
+    "after": "He stands beside the fallen stool, wide awake and laughing, a rolled-up blanket over his shoulder."
+   }
   },
   {
    "name": "Charcoal weigher",
@@ -182,7 +192,17 @@
     "Charcoal burners' huts"
    ],
    "after": "She sits in the wheelbarrow with a sour face, her wrists roped to its handles and the tiny scales hanging from one of her horns.",
-   "classic": "tied up in a wheelbarrow"
+   "classic": "tied up in a wheelbarrow",
+   "other": {
+    "sex": "man",
+    "name": "Charcoal weigher",
+    "concept": "A sly dragonkin man in a gilded coat in a wheelbarrow of charcoal, secretly pressing down his tiny golden scales with one thumb.",
+    "skills": [
+     "creeps up and ropes him to the wheelbarrow while he counts",
+     "proves that his scales are false, and he is so shocked that he holds out his hands"
+    ],
+    "after": "He sits in the wheelbarrow with a sour face, his wrists roped to its handles and the tiny scales hanging from one of his horns."
+   }
   },
   {
    "name": "Shrine dragon with coins",

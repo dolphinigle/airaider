@@ -28,3 +28,8 @@ C = {
 "Fan dancer": ("A smiling elf woman in flowing red silk, whirling in a dance. She slashes with two open fans edged with sharp knives.", "She bows gracefully with empty hands, both fans on the ground.", None),
 "Locked street gate": ("A red wooden double gate between two posts, with a little tiled roof. A big brass lock shaped like a fish holds it shut.", "Both halves of the gate stand wide open, the brass fish hanging loose from one of them.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Lonely chair bearer": ('A strong wolfkin man in his prime, sitting on the front pole of a red sedan chair as high as a man. He smiles hopefully and points at its empty back poles.', 'A strong wolfkin man in his prime stands beside the same red sedan chair, which is as high as he is, with a big smile, stretching his arms, a bag on his back.', None),
+ "Masked assassin": ('A masked woman in black eastern clothes, her dark hair in a high ponytail, sitting on a stool and dripping green poison on long needles. Beside her stands a giant red paper lantern.', 'A woman with dark hair in a high ponytail is stuck in a giant red paper lantern. Her sour face, unmasked, looks out at the top and her roped hands at the bottom.', 1.2),
+}

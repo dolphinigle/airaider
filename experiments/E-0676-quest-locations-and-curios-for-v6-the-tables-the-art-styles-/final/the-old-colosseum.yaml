@@ -101,6 +101,14 @@ curios:
   rooms: [Cage cellar, Chapel of red hands]
   after: He stands on the broken column with both arms in the air, the open chain below him.
   classic: gladiator
+  other:
+    sex: woman
+    name: "Gladiator on a chain"
+    concept: "An orc woman in old gladiator's armour, a withered winner's wreath on her head, sitting on a broken column with one ankle chained to it."
+    skills:
+    - "picks the lock at her ankle"
+    - "breaks the iron ring out of the stone"
+    after: "She stands on the broken column with both arms in the air, the open chain below her."
 - name: Vain arena champion
   concept: A muscular human man in gilded armour, smiling at himself in a tall polished shield and secretly dripping green poison onto his sword.
   kind: person
@@ -110,6 +118,14 @@ curios:
   holds: [captive]
   rooms: [Emperors in orc helmets, Ramp to the sand]
   after: He kneels before the shield, his wrists shackled to its two handles, and has to look at his own sour face.
+  other:
+    sex: woman
+    name: "Vain arena champion"
+    concept: "A muscular human woman in gilded armour, smiling at herself in a tall polished shield and secretly dripping green poison onto her sword."
+    skills:
+    - "asks her to hold still for a portrait, and she does"
+    - "sneaks up while she kisses her own arm and shackles her"
+    after: "She kneels before the shield, her wrists shackled to its two handles, and has to look at her own sour face."
 - name: Manticore's tail
   concept: The dried tail of a manticore, as thick as a tree branch, on an iron stand, its big sting glowing violet like a jewel.
   kind: thing

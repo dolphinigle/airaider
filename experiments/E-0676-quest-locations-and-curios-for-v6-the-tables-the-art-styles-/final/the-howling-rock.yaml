@@ -99,6 +99,14 @@ curios:
   rooms: [Ring of lit dens, Moonlit cleft]
   after: He sits there with pricked ears and a toothy grin, hugging a big bone.
   classic: werewolf with regrets
+  other:
+    sex: woman
+    name: "Werewolf with chewed boots"
+    concept: "A werewolf woman in a torn shirt and trousers, sitting on a stone and hanging her head, a heap of chewed boots in front of her."
+    skills:
+    - "offers her good pay, and a big bone to chew every full moon"
+    - "tells her that the company forgives her, and gives her a big bone to chew"
+    after: "She sits there with pricked ears and a toothy grin, hugging a big bone."
 - name: Charm-tying bone witch
   concept: A wolfkin woman in a bone witch's black feathers, sitting on a rock and tying new bone charms to a long pole.
   kind: person
@@ -110,6 +118,14 @@ curios:
   after: She kneels there scowling, the long pole across her shoulders, both wrists tied to it and the charms hanging down.
   picture: q349-c1-2
   words: {title: "A wolfkin woman in black feathers on a rock with a charm pole.", before: "a slim, grown wolfkin woman with a human face, dark grey wolf ears, a grey tail and long tangled black hair, white painted lines on her cheeks, in a long dress and cloak of black feathers, sitting on a low grey rock. A long wooden pole lies across her knees, and with a secretive smile she ties a small bird's skull to the row of bone charms that already hang on it.", after: "the same woman with the same face, ears, hair and black feathers, kneeling in front of the same rock and scowling. The same long pole lies across her shoulders behind her neck, both her wrists are tied to it with rope, and the bone charms dangle down from it on both sides."}
+  other:
+    sex: man
+    name: "Charm-tying bone warlock"
+    concept: "A wolfkin man in a bone warlock's black feathers, sitting on a rock and tying new bone charms to a long pole."
+    skills:
+    - "creeps up and ties both his wrists to his own pole"
+    - "breaks his magic with a holy light, and he gives himself up"
+    after: "He kneels there scowling, the long pole across his shoulders, both wrists tied to it and the charms hanging down."
 - name: Skull with silver fangs
   concept: The skull of a giant wolf, as big as a cart, with four long fangs of pure silver.
   kind: thing

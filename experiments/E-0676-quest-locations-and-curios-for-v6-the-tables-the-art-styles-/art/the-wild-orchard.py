@@ -28,3 +28,8 @@ C = {
 "Drunk boar": ("A drunk wild boar with red eyes and a crooked grin, charging with lowered tusks, its legs crossing.", "The boar lies on its back and snores, all four legs in the air.", .9),
 "Giant pumpkin": ("An orange pumpkin twice as high as a person, grown tightly between two stone gateposts.", "A neat doorway leads straight through the giant pumpkin between its two gateposts.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Stung beekeeper": ("A wolfkin woman in a beekeeper's veiled hat, a linen blouse and a long skirt, sitting on an upturned crate and unhappily holding up her fat, swollen thumb.", "She sits on the upturned crate laughing, her beekeeper's hat pushed back and both thumbs up.", None),
+ "Pear thief": ('A pretty elf woman with short, light blonde hair, in a patched coat and trousers, sitting on top of a wooden stepladder and eating a pear, a basket of stolen fruit hanging beside her.', 'She stands tied to the wooden stepladder with her hands bound, the empty basket pushed down over her ears.', 1.9),
+}

@@ -220,7 +220,17 @@
     "Sky stables",
     "Floating island"
    ],
-   "after": "A catfolk man in light armour sits on the haystack, laughing, with hay in his hair and his boots crossed."
+   "after": "A catfolk man in light armour sits on the haystack, laughing, with hay in his hair and his boots crossed.",
+   "other": {
+    "sex": "woman",
+    "name": "Boots in a haystack",
+    "concept": "A haystack with a woman's two kicking boots and a striped tail sticking out of it, for a catapult has shot her up here.",
+    "skills": [
+     "pulls her out by both boots",
+     "holds a hot sausage to the hay until she digs herself out"
+    ],
+    "after": "A catfolk woman in light armour sits on the haystack, laughing, with hay in her hair and her boots crossed."
+   }
   },
   {
    "name": "Angel with wet wings",
@@ -246,7 +256,17 @@
     "Cells of light"
    ],
    "after": "She sits on the stool, roped from her shoulders to her knees over her folded wings, wet hair hanging in her angry face.",
-   "classic": "rope from shoulders to knees"
+   "classic": "rope from shoulders to knees",
+   "other": {
+    "sex": "man",
+    "name": "Angel with wet wings",
+    "concept": "A proud angel man with a jailer's keys at his belt, sitting on a stool and wringing out his wings, too wet to fly.",
+    "skills": [
+     "creeps up and winds a rope around him, wings and all",
+     "stretches a line to dry his wings on, and winds it around him"
+    ],
+    "after": "He sits on the stool, roped from his shoulders to his knees over his folded wings, wet hair hanging in his angry face."
+   }
   },
   {
    "name": "End of the rainbow",

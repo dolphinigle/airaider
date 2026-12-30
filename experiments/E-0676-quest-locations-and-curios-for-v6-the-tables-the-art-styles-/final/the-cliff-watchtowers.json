@@ -220,6 +220,16 @@
     "before": "a lean grown dragonkin man with a dragon's face, faded bronze scales and one chipped horn, in a ragged, patched old blue uniform coat buttoned up to his neck and an old three-cornered hat, standing stiffly beside a wooden flagpole with a torn little flag. The whole pole is covered with rows of small scratched strokes. He salutes, with tired, pleading eyes.",
     "after": "the same man with the same bronze scales, chipped horn and ragged blue coat, leaning with his back against the same scratched flagpole and laughing with relief, his coat hanging open over a white shirt, waving his three-cornered hat in one hand."
    },
+   "other": {
+    "sex": "woman",
+    "name": "Last guard at the post",
+    "concept": "A dragonkin woman in a ragged old guard's uniform beside a flagpole full of scratched day marks, saluting the squad with pleading, tired eyes.",
+    "skills": [
+     "thanks her for her long service and dismisses her with a proper order",
+     "tells her which king rules now, and that the old war is long won"
+    ],
+    "after": "She leans on the flagpole and laughs with relief, her coat open over her shirt and her hat waving in her hand."
+   },
    "height": null
   },
   {
@@ -246,7 +256,17 @@
     "Round guards' room"
    ],
    "after": "She sits on the cage with roped hands and roped ankles and a sour face, the pigeon sitting on her head.",
-   "classic": "roped hands"
+   "classic": "roped hands",
+   "other": {
+    "sex": "man",
+    "name": "Pigeon post spy",
+    "concept": "An elf man in a false moustache and a far too big guard's coat, sitting on a cage, tying a map to a pigeon's leg.",
+    "skills": [
+     "roars at him to drop the letter and hold out his hands",
+     "tells him that his masters have sold him for three silver coins, and he gives up"
+    ],
+    "after": "He sits on the cage with roped hands and roped ankles and a sour face, the pigeon sitting on his head."
+   }
   },
   {
    "name": "Broken gargoyle",

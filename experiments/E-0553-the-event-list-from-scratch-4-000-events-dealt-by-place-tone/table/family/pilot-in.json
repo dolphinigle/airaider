@@ -1,0 +1,132 @@
+[
+ {
+  "id": "fp43",
+  "kind": "Pregnancy",
+  "thing": [
+   "wolfkin",
+   "elf"
+  ],
+  "facts": "The father {A} is a wolfkin; the mother {B} is an elf.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp36",
+  "kind": "Pregnancy",
+  "thing": [
+   "southerner",
+   "orc"
+  ],
+  "facts": "The father {A} is a southerner; the mother {B} is an orc.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fb06",
+  "kind": "Birth",
+  "thing": [
+   "girl",
+   "catfolk"
+  ],
+  "facts": "{C} is born: a girl, a catfolk.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fb10",
+  "kind": "Birth",
+  "thing": [
+   "boy",
+   "northerner"
+  ],
+  "facts": "{C} is born: a boy, a northerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fy08",
+  "kind": "First birthday",
+  "thing": [
+   "dragonkin"
+  ],
+  "facts": "{C} is a dragonkin, one year old today. The place: a valley inside the mountain, where the oldest dragon sleeps and dreams, in the region of the Dragon Throne.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother; {C} a girl",
+   "{A} a man, the father; {B} a woman, the mother; {C} a boy"
+  ]
+ },
+ {
+  "id": "fy03",
+  "kind": "First birthday",
+  "thing": [
+   "easterner"
+  ],
+  "facts": "{C} is an easterner, one year old today. The place: a school of the immortals on a mountain in the mist, in the region of the Eastern Empire.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother; {C} a girl",
+   "{A} a man, the father; {B} a woman, the mother; {C} a boy"
+  ]
+ },
+ {
+  "id": "fr09",
+  "kind": "Return",
+  "thing": [
+   "woman",
+   "orc"
+  ],
+  "facts": "{C} is a woman, an orc, twenty years old. The place they come from: the war camp of the ancestors, which the blood-shamans open with drums, in the region of the Orc Horde.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fr14",
+  "kind": "Return",
+  "thing": [
+   "man",
+   "wolfkin"
+  ],
+  "facts": "{C} is a man, a wolfkin, twenty years old. The place they come from: the forest of the ancestors, which only the bone witches can enter, in the region of the Wolfkin Tribes.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fw38",
+  "kind": "Wedding",
+  "thing": [
+   "catfolk",
+   "dragonkin"
+  ],
+  "facts": "{A} is a catfolk; {B} is a dragonkin.",
+  "who": [
+   "{A} a man, {B} a man",
+   "{A} a woman, {B} a woman",
+   "{A} a man, {B} a woman",
+   "{A} a woman, {B} a man"
+  ]
+ },
+ {
+  "id": "fw10",
+  "kind": "Wedding",
+  "thing": [
+   "westerner",
+   "westerner"
+  ],
+  "facts": "{A} is a westerner; {B} is a westerner.",
+  "who": [
+   "{A} a man, {B} a man",
+   "{A} a woman, {B} a woman",
+   "{A} a man, {B} a woman",
+   "{A} a woman, {B} a man"
+  ]
+ }
+]

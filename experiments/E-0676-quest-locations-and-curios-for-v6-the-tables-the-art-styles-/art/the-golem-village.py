@@ -28,3 +28,8 @@ C = {
 "Stubborn kicking mule": ("A bad-tempered grey mule with its ears laid back, kicking out hard with both hind legs.", "The mule stands on all four feet with its ears up, chewing a carrot.", 1.2),
 "Golem door guard": ("A broad iron golem standing in a stone gateway and filling it completely, one hand held up to stop everybody.", "The golem stands beside the gateway and salutes, the gateway wide open.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman on giant chair": ('A burly dragonkin man in his fifties with a full grey beard, thick arms and a big chest in travel armour, sitting on a giant stone chair far too high for him. He grips its armrests and peers down anxiously.', 'The burly dragonkin man in his fifties with the full grey beard and travel armour stands in front of the giant stone chair, his hands on his hips, laughing.', 2.2),
+ "Rune-binder at work": ('A grinning wolfkin man in a thick work coat, sitting in the open stone hand of a broken golem. He carves glowing red runes into it with a chisel.', 'The stone hand of a broken golem is closed around a wolfkin man like a fist, only his furious face and his roped hands looking out, his chisel on the ground.', 1.5),
+}

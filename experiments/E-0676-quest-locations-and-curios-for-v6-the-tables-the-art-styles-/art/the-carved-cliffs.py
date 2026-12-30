@@ -28,3 +28,8 @@ C = {
 "Nodding stone idol": ("A fat, sitting stone idol with a giant loose head, which swings down on its neck like a hammer.", "The idol's giant head stands upright and still, a thick wooden wedge under its chin.", 1.6),
 "Door with four animals": ("A shut stone door in a heavy stone frame, with four carved handles: a fish, a lion, an owl and a snake.", "The stone door stands wide open in its frame, its owl handle pulled down.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Patient monk": ("An orc man with a black topknot in an orange monk's robe, sitting with crossed legs on a flat rock. Thick vines have grown over him up to his chest, and he stretches out one hand for help.", 'The orc man with the black topknot sits laughing on the rock in his orange robe and stretches both arms, a travel bag on his shoulder and the loose vines around him.', None),
+ "Dashing treasure hunter": ('A dashing woman with short dark curls, in a spotless white trouser suit and a very long yellow scarf, kneeling and stuffing golden cups into a picnic basket.', 'The woman in the white suit kneels beside her basket with roped hands, her own yellow scarf wound tightly around her from her knees to her nose.', None),
+}

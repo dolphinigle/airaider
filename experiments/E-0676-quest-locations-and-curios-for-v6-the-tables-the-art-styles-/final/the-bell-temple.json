@@ -155,7 +155,17 @@
     "Walkway of bells",
     "Bell foundry"
    ],
-   "after": "The bell lies on its side, and a grinning orc man sits in its opening with a finger in his ear."
+   "after": "The bell lies on its side, and a grinning orc man sits in its opening with a finger in his ear.",
+   "other": {
+    "sex": "woman",
+    "name": "Woman under a bell",
+    "concept": "A big bronze bell on the ground, a good-natured orc woman caught under its edge, her head and one arm out, waving for help.",
+    "skills": [
+     "tips the bell over with a strong shoulder",
+     "levers the edge up with a pickaxe until the bell tips over"
+    ],
+    "after": "The bell lies on its side, and a grinning orc woman sits in its opening with a finger in her ear."
+   }
   },
   {
    "name": "Bell metal dealer",
@@ -181,7 +191,17 @@
     "Silent prayer hall"
    ],
    "after": "She lies rolled up in the red carpet, tied with a rope, only her sour face and her bound hands looking out.",
-   "classic": "rolled in a carpet"
+   "classic": "rolled in a carpet",
+   "other": {
+    "sex": "man",
+    "name": "Bell metal dealer",
+    "concept": "A greedy man with a fat money belt, kneeling on a rolled-out red carpet and pulling socks over stolen bells, so that none rings.",
+    "skills": [
+     "buys the carpet from him, and rolls it up with him still on it",
+     "roars so loudly that he rolls himself up in the carpet to hide"
+    ],
+    "after": "He lies rolled up in the red carpet, tied with a rope, only his sour face and his bound hands looking out."
+   }
   },
   {
    "name": "Upside-down bell",

@@ -28,3 +28,8 @@ C = {
 "Snapping camp bed": ("A soldiers' folding bed of wood and canvas, snapping shut like a giant clam, a flattened helmet between its boards.", "The bed stands open and firm on its four legs, the flattened helmet beside it.", 1.2),
 "Broken chapel wagon": ("A little white wooden chapel on wagon wheels, tilted over on its side where it has lost one wheel. The lost wheel lies beside it.", "The little chapel stands straight on all four wheels, rolled aside, and the way is free.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Reading knight": ('A frightened, handsome man with curly brown hair, in white armour and round glasses, crouching behind his shield. He hugs a half-burned book and waves for help. He is plainly a man of about forty: a long face with a square jaw and stubble, narrow eyes and lines beside the mouth, broad shoulders.', 'He stands there smiling in his white armour and round glasses, his shield on his back, the book held tightly under his arm. He is plainly a man of about forty: a long face with a square jaw and stubble, narrow eyes and lines beside the mouth.', None),
+ "Book burner": ('A burly man with rolled-up sleeves and a white apron, soot on his face, happily shovelling books from a heap into a burning iron fire basket.', 'He kneels beside the heap of books in his white apron, a cloth hood over his head, his wrists roped together.', None),
+}

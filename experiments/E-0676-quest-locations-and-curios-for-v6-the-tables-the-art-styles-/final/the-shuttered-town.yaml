@@ -99,6 +99,14 @@ curios:
   rooms: [Boarded-up tavern, Chained graveyard]
   after: She sits there with a fearless grin and a clean white bandage around her neck, a wooden stake ready in her hand.
   classic: vampire hunter
+  other:
+    sex: man
+    name: "Bitten vampire hunter"
+    concept: "A man in a long leather coat and wide hat, sitting on a crate and pressing a hand to a fresh bite on his neck."
+    skills:
+    - "cleans the bite and bandages it"
+    - "burns the curse out of the bite with holy light, then bandages it"
+    after: "He sits there with a fearless grin and a clean white bandage around his neck, a wooden stake ready in his hand."
 - name: False garlic seller
   concept: A sly red-haired woman at a small stall, painting turnips white and tying them up to sell as garlic.
   kind: person
@@ -111,6 +119,14 @@ curios:
   classic: roped hands
   picture: q227-c1-2
   words: {title: "A red-haired woman painting turnips white at a stall.", before: "a small wooden market stall with a green awning, on its table a heap of round purple turnips, a pot of white paint and a bundle of white-painted turnips with their stalks tied together. Behind it stands a slim grown human woman with curly red hair, a sly smile and a brown dress with an apron, painting one turnip white with a brush.", after: "the same stall with the same turnips and paint pot. The same woman with the same face, red hair and dress stands beside it at the front with a sour face, her hands tied together in front of her with rope, a long string of white-painted turnips hanging around her neck."}
+  other:
+    sex: man
+    name: "False garlic seller"
+    concept: "A sly man with black curls at a small stall, painting turnips white and tying them up to sell as garlic."
+    skills:
+    - "roars at him until he drops the brush and puts his hands up"
+    - "pins his sleeve to the stall with an arrow before he can run"
+    after: "He stands at his stall with a sour face, his hands roped together and a string of his own turnips around his neck."
 - name: Pot of melted silver
   concept: A small clay furnace with a pot of shining melted silver on top, spoons and candlesticks sticking out of it.
   kind: thing

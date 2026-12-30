@@ -81,6 +81,14 @@ curios:
   classic: raft to mend
   picture: q194-c1-1
   words: {title: "A wolfkin woman on a small, broken raft.", before: "a grown, athletic wolfkin woman with a woman's face, tanned human skin, grey wolf ears, a bushy grey tail and long dark hair, in a short blue jacket, wide trousers and a sash, sitting with a worried look on a small raft of six logs. The logs have drifted apart at odd angles, held only by a few torn ropes, and a long bamboo pole lies across her knees.", after: "the same woman with the same face, ears, tail and clothes, standing upright on the same raft with a happy laugh, the long pole held upright in one hand, the six logs now lying straight side by side, bound tightly together with new yellow rope."}
+  other:
+    sex: man
+    name: "Man on a broken raft"
+    concept: "A wolfkin man sitting on a small raft with torn ropes and loose logs, a long pole across his knees."
+    skills:
+    - "ties the logs together again with new rope"
+    - "pushes the logs together and pulls the ropes tight"
+    after: "He stands laughing on the raft with the pole in his hand, its logs straight and tightly roped."
 - name: Candle boat robber
   concept: A sly woman with wet trousers, kneeling at a heap of stranded candle boats and picking the silver coins out of them.
   kind: person
@@ -91,6 +99,14 @@ curios:
   rooms: [Candle boat shore, Gate in the lake]
   after: She kneels there with a sour face, a fishing net wound around her from shoulders to knees and her wrists roped together.
   classic: wrapped in a net
+  other:
+    sex: man
+    name: "Candle boat robber"
+    concept: "A sly man with wet trousers, kneeling at a heap of stranded candle boats and picking the silver coins out of them."
+    skills:
+    - "creeps up from behind and throws a fishing net over him"
+    - "wails like a drowned ghost, and he runs straight into a net"
+    after: "He kneels there with a sour face, a fishing net wound around him from shoulders to knees and his wrists roped together."
 - name: Boat with a golden sail
   concept: A candle boat as long as a person, propped up on two blocks, its white sail sewn all over with gold coins.
   kind: thing

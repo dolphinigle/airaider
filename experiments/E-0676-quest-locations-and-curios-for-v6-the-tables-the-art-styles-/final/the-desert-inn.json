@@ -213,7 +213,17 @@
     "Buried caravan road",
     "Caravan courtyard"
    ],
-   "after": "He sits up on the bale with a wide smile, holding up a whole and shining sword."
+   "after": "He sits up on the bale with a wide smile, holding up a whole and shining sword.",
+   "other": {
+    "sex": "woman",
+    "name": "Last caravan guard",
+    "concept": "A catfolk woman in a guard's blue coat, sitting on a bale and looking sadly at her broken curved sword.",
+    "skills": [
+     "joins the two halves of her sword again",
+     "hires her and gives her a new sword"
+    ],
+    "after": "She sits up on the bale with a wide smile, holding up a whole and shining sword."
+   }
   },
   {
    "name": "Sleeping bandit",
@@ -245,6 +255,16 @@
     "title": "An orc bandit asleep over a saddle on a rack.",
     "before": "a strong, low wooden rack with four legs, on which lies a big camel saddle of red leather. A big, heavy grown orc man with green skin, short tusks, a black beard and a red headscarf, in brown bandit leathers, lies on his belly over the saddle and snores with an open mouth, his arms and legs hanging down. Purses and golden necklaces spill out of the open bag at his hip.",
     "after": "the same orc man with the same face, beard, headscarf and leathers lying over the same saddle on the same rack, awake, with a grumpy frown, his wrists tied to the front legs of the rack and his ankles tied to its back legs with thick rope, his bag closed."
+   },
+   "other": {
+    "sex": "woman",
+    "name": "Sleeping bandit",
+    "concept": "A strong orc woman in bandit leathers, snoring over a camel saddle on a wooden rack, stolen purses and necklaces spilling out of her bag.",
+    "skills": [
+     "creeps up and ties her to the saddle before she wakes",
+     "barks orders like her chief, and half asleep she obeys and is tied up"
+    ],
+    "after": "She lies over the saddle like a sack of flour, awake and grumpy, her wrists and ankles roped to the rack."
    },
    "height": null
   },

@@ -29,3 +29,8 @@ C = {
 "Whirling star globe": ("A big star globe on a stand, its sharp bronze rings spinning wildly around it like blades.", "The bronze rings of the star globe stand still.", 1.4),
 "Gate with five moons": ("A closed white double gate in a round frame of green jade. Five silver moons on it, thin, half and full, hang in a muddle.", "The white gate stands open in its jade frame. Its silver moons run in order from thin to full.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Moon woodcutter": ('An exhausted, strong woman with a black braid, a short linen top and trousers, holding an axe beside a little golden tree. The cuts in its trunk close again with a golden glow, and her eyes beg for help.', 'Only a stump is left of the little golden tree. A strong woman with a black braid, a short linen top and trousers sits on it laughing, the axe over her shoulder.', 1.3),
+ "Spy with a telescope": ('A handsome man with a neat black topknot, a court spy in silver eastern silk, sitting on a jade chair and peering down through a long brass telescope. He scribbles eagerly in a notebook.', 'A handsome man with a neat black topknot and silver eastern silk sits tied to a jade chair, his hands behind it, his notebook stuck in his sour mouth.', None),
+}

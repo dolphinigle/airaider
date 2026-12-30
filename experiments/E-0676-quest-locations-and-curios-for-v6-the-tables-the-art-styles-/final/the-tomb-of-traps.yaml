@@ -101,6 +101,14 @@ curios:
   holds: [recruit]
   rooms: [Tomb doorway, Corridor of arrows, Spike pit hall]
   after: She stands beside the stone plate and laughs, wiping the sweat off her forehead.
+  other:
+    sex: man
+    name: "Man on a trap plate"
+    concept: "A catfolk man standing stiffly on a stone plate that has sunk under his foot, not daring to move a whisker."
+    skills:
+    - "rolls a heavy stone onto the plate in his place"
+    - "counts to three with him until he dares to jump"
+    after: "He stands beside the stone plate and laughs, wiping the sweat off his forehead."
 - name: Trap maker
   concept: A woman with a full tool belt, crouching under an iron cage propped up on a stick, and laying out a coin as bait.
   kind: person
@@ -110,6 +118,14 @@ curios:
   holds: [captive]
   rooms: [Trap machine room, "Unlucky robbers' hall"]
   after: The cage has dropped over her, and she sits in it with a sour face, her wrists tied to its bars.
+  other:
+    sex: man
+    name: "Trap maker"
+    concept: "A man with a full tool belt, crouching under an iron cage propped up on a stick, and laying out a coin as bait."
+    skills:
+    - "shoots the stick away, and the cage drops over him"
+    - "roars so suddenly that he kicks the stick away himself"
+    after: "The cage has dropped over him, and he sits in it with a sour face, his wrists tied to its bars."
 - name: Trap wheel on rubies
   concept: A stone wheel as high as a person in a low frame, turning without a sound on an axle of big red rubies.
   kind: thing

@@ -28,3 +28,8 @@ C = {
 "Monkey with a staff": ("A big golden monkey in a red waistcoat, squatting on a wooden post and whirling a long staff wildly around itself.", "The golden monkey squats on the post and scratches its head, the long staff lying on the ground.", 1.7),
 "Stone lifting gate": ("A closed gate between two stone posts, its door one heavy slab of grey stone with two iron handles low down.", "The stone slab is raised high between its posts on two stone blocks, the way under it wide open.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Old fist champion": ("A strong, handsome old man with a silver topknot and short beard, bandaged fists and a champion's broad golden belt, sitting on a stool. He waves eagerly with a hopeful smile.", "A strong old man with a silver topknot and short beard stands in front of a stool, laughing, the champion's golden belt around his waist and a bag over his shoulder.", None),
+ "Cheating fighter": ('A boastful, athletic wolfkin woman in a sleeveless training jacket and trousers on a bench, tucking a horseshoe into the bandage of her fist. A square wooden neck yoke leans beside her.', 'An athletic wolfkin woman in a training jacket and trousers sits with her neck in a wide wooden yoke and her wrists roped. A steamed bun lies on it, too far away to bite.', None),
+}

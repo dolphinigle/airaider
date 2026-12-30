@@ -213,7 +213,17 @@
     "Lake landing",
     "Sluice gates"
    ],
-   "after": "He sits on the crate with a red, laughing face and wild hair, the brass helmet in his lap."
+   "after": "He sits on the crate with a red, laughing face and wild hair, the brass helmet in his lap.",
+   "other": {
+    "sex": "woman",
+    "name": "Stuck diver",
+    "concept": "A tall, athletic woman in a heavy diving suit, sitting on a crate and pulling with both hands at her round brass helmet.",
+    "skills": [
+     "loosens the rusted screws at her neck",
+     "braces one foot against the crate and pulls the helmet off"
+    ],
+    "after": "She sits on the crate with a red, laughing face and wild hair, the brass helmet in her lap."
+   }
   },
   {
    "name": "Saboteur with a fuse",
@@ -239,7 +249,17 @@
     "Tunnel in the dam"
    ],
    "after": "He sits on the barrel with a sour face, wound up in his own fuse from his chest to his knees, his hands bound.",
-   "classic": "saboteur"
+   "classic": "saboteur",
+   "other": {
+    "sex": "woman",
+    "name": "Saboteur with a fuse",
+    "concept": "A big orc woman with a sooty face, sitting on a small powder barrel with a huge coil of fuse on her knees.",
+    "skills": [
+     "points out that the dam would fall on her own head first",
+     "tells her about the villages down the river until she is ashamed"
+    ],
+    "after": "She sits on the barrel with a sour face, wound up in her own fuse from her chest to her knees, her hands bound."
+   }
   },
   {
    "name": "Rainbow stone slab",

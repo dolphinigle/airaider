@@ -28,3 +28,8 @@ C = {
 "Wild violinist": ("A pale vampire woman with fangs, in a torn black silk gown, playing the violin so wildly that her long, pointed bow stabs out.", "All the strings of her violin have snapped, and she looks at it with sad eyes.", None),
 "Fallen balcony": ("A crashed stone balcony, a high heap of big carved blocks with its bent iron railing on top.", "The stone blocks lie in two heaps with a clear path between them.", 1.5),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Last of the family": ('A beautiful elf woman with pinned-up dark hair, in a worn, long velvet gown with moth holes in its sleeves and hem, sitting sadly on a suitcase, a fine old sword on her knees.', 'A beautiful elf woman with pinned-up dark hair, in a long velvet gown, sits up proudly on a suitcase, smiling, with a fine old sword over her shoulder.', None),
+ "Jewel thief": ("A masked catfolk man, lean and agile, in dark thief's clothes, kneeling on a red carpet and stuffing diamond necklaces into a bag.", 'A masked catfolk man is rolled up tightly in a red carpet with a rope around it, only his annoyed face and his feet looking out.', None),
+}

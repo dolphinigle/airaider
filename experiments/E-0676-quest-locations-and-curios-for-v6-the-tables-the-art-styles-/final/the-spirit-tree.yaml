@@ -80,6 +80,14 @@ curios:
   holds: [recruit]
   rooms: [Broad branch road, Bridge between branches]
   after: He stands beside the post with open eyes and a proud grin, both thumbs up.
+  other:
+    sex: woman
+    name: "Woman afraid of heights"
+    concept: "A tall, strong wolfkin woman clinging to a stout wooden post with arms and legs, her eyes squeezed shut."
+    skills:
+    - "talks her through it calmly, one breath after the other"
+    - "gives her calming drops against dizziness"
+    after: "She stands beside the post with open eyes and a proud grin, both thumbs up."
 - name: Songbird catcher
   concept: An elf man in a green hat, kneeling at a cut branch and painting it with glue to catch songbirds.
   kind: person
@@ -89,6 +97,14 @@ curios:
   holds: [captive]
   rooms: [Green leaf tunnel, White blossom branches]
   after: He sits stuck to his own branch with roped hands, white feathers glued all over him, looking like a very cross hen.
+  other:
+    sex: woman
+    name: "Songbird catcher"
+    concept: "An elf woman in a green hat, kneeling at a cut branch and painting it with glue to catch songbirds."
+    skills:
+    - "shoots the glue pot over, and she slips and sticks fast to the branch"
+    - "whistles like a golden songbird, and in her hurry she sits down on her own glue"
+    after: "She sits stuck to her own branch with roped hands, white feathers glued all over her, looking like a very cross hen."
 - name: Peach with a golden stone
   concept: A giant half-eaten peach, as high as a person's chest, its stone a big lump of pure gold.
   kind: thing

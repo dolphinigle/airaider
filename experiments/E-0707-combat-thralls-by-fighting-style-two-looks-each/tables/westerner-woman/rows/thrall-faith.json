@@ -45,52 +45,5 @@
   "jobPiece": "a great iron abbey key",
   "keepsake": "a plain silver ring on a neck cord",
   "work": "Priest: welcomes each visitor at the shrine door and prays for them by name"
- },
- {
-  "kind": "thrall",
-  "group": "thrall-faith",
-  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
-  "id": "thrall-faith-2",
-  "name": "European convent-sister thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "The war left this European convent sister silent and hollow, but her old prayers still protect others.",
-  "personality": "silent, hollow, obedient, protective",
-  "expression": "a still, empty face with a distant, lowered gaze",
-  "face": "a European face, a grown woman's long oval with very pale skin, fine high cheekbones, slightly hollow cheeks, a narrow straight nose and soft colourless lips; distant grey eyes with faint shadows beneath; dull chestnut hair cut unevenly at the chin, a few strands across her brow",
-  "body": "slender",
-  "bodyText": "tall and willowy with long legs, a narrow waist and slim shoulders under the cape; very pale skin on her long fingers and face",
-  "mark": "",
-  "heightCm": 175,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a deep-hooded ash-white sackcloth cape falling to the hip, sewn shut down the front with coarse charcoal stitches, its hood loose over her hair; narrow charcoal linen sleeves to the knuckles beneath; a long, loose skirt of four ragged tiers in ash-white and dull-blue patches, its lowest tier singed; flat charcoal cloth shoes",
-  "palette": [
-   [
-    "ash white",
-    "#cfcac0"
-   ],
-   [
-    "faded charcoal",
-    "#5b585c"
-   ],
-   [
-    "dull blue",
-    "#6f8299"
-   ]
-  ],
-  "kit": "a scorched dull-blue convent prayer banner, its cloth plain and unmarked, on a short dark wooden staff",
-  "variant": "scorched prayer banner",
-  "heritage": "european",
-  "skin": "fair, very pale",
-  "dress": "western",
-  "disposition": "Broken will",
-  "before": "A convent sister who survived a long siege",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "middle",
-  "restraint": "A rough dark iron cuff closes over the narrow sleeve at each wrist, the two joined by a short iron chain, and a rawhide collar tied with cord sits round her throat inside the open hood.",
-  "jobPiece": "a scorched prayer banner",
-  "keepsake": "",
-  "work": "Priest: keeps silent vigil for the dead and lights a candle for each"
  }
 ]

@@ -1,7 +1,8 @@
 """When each event comes (D-1103 point 3433; docs/design/events.md "When an event comes"): every row of the final list gets "slot": must | queued | random | minor. put_in() is called last by finalize.py; python3 slots.py = the counts"""
 import collections, json
+import family_events
 MUST = {'Raiders are coming', 'The raid hit us', 'A faction comes to collect', 'A captive or thrall escapes'}
-QUEUED = {'A building opens', 'The Embassy opens', 'A faction does something for us for the first time', 'A faction may start raiding us', 'Something is brewing between two factions', 'Two factions start a conflict or an alliance', 'A conflict or an alliance ends', 'The first time somebody earns an epithet'}
+QUEUED = {*family_events.ROW.values(), 'A building opens', 'The Embassy opens', 'A faction does something for us for the first time', 'A faction may start raiding us', 'Something is brewing between two factions', 'Two factions start a conflict or an alliance', 'A conflict or an alliance ends', 'The first time somebody earns an epithet'}
 def slot(e, f): return 'queued' if f == 'fame' else 'minor' if e['kind'] == 'small' else 'must' if e['row'] in MUST else 'queued' if e['row'] in QUEUED else 'random'
 def put_in():
     n = collections.Counter(); seen = set()

@@ -33,7 +33,7 @@ def check(d):
         if set(r) - {'words', 'light', 'picture', 'tall', 'classic'} != {'name', 'concept', 'ground', 'cover', 'holds'} or r['cover'] not in ('outdoors', 'half covered', 'indoors') or sorted(r['holds']) not in (['curio', 'fight'], ['boss', 'fight'], ['curio']): bad.append(f"{r['name']}: fields, cover or holds")
         if len(r['concept'].split()) > 32: bad.append(f"{r['name']}: long concept")
     for q in Q:
-        if set(q) - {'words', 'picture', 'classic'} != {'name', 'concept', 'kind', 'skills', 'holds', 'rooms', 'after'} or not 1 <= len(q['skills']) <= 3 or len(q['after'].split()) > 32: bad.append(f"{q['name']}: fields, skills or a long after")
+        if set(q) - {'words', 'picture', 'classic', 'other'} != {'name', 'concept', 'kind', 'skills', 'holds', 'rooms', 'after'} or not 1 <= len(q['skills']) <= 3 or len(q['after'].split()) > 32: bad.append(f"{q['name']}: fields, skills or a long after")
     sk = collections.Counter(s for q in Q for s, *_ in q['skills'])
     if len(sk) < 17 or max(sk.values()) > 3: bad.append(f'skills: {len(sk)} different (17 or more), none over 3: {[k for k, v in sk.items() if v > 3]}')
     at = collections.Counter(r for q in Q for r in q['rooms']); bad += [f"{r['name']}: {at[r['name']]} curios" for r in R if 'curio' in r['holds'] and at[r['name']] < 2]

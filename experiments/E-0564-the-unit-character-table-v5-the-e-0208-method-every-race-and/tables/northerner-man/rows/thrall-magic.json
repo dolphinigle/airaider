@@ -101,55 +101,6 @@
   "kind": "thrall",
   "group": "thrall-magic",
   "job": "Magic (top skill of a combat thrall: a gladiator)",
-  "id": "thrall-magic-3",
-  "name": "Slavic shadow-mage thrall",
-  "archetypeFamily": "jaded cynic",
-  "twist": "A worn-out Slavic shadow mage who has lost all hope and lets his lantern fight.",
-  "personality": "hopeless, bitter, tired, quiet",
-  "expression": "a hollow, downcast look with heavy eyelids",
-  "face": "a rugged, handsome adult Slavic face with greyish-pale skin, deep-set dull violet-grey eyes with dark shadows beneath them, a strong broad nose and heavy brows; long unkempt black-grey hair falling past the shoulders and a thick tangled black-grey beard",
-  "body": "bear",
-  "bodyText": "large, heavy bear build with wide sloping shoulders, thick arms and a wide, firm, solid middle, greyish-pale skin with a light dusting of dark hair on the chest",
-  "mark": "",
-  "heightCm": 188,
-  "bulge": "none",
-  "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "wizard's robe",
-  "clothes": "a sagging floor-length ink-purple wool wizard's robe with wide drooping sleeves, unravelling dull-silver moon embroidery along the edges, dust-grey patches at the elbows and a loose cord at the waist, hanging heavy and loose over his big frame",
-  "palette": [
-   [
-    "ink purple",
-    "#45385a"
-   ],
-   [
-    "dull moon silver",
-    "#a4a4a8"
-   ],
-   [
-    "dust",
-    "#8b8076"
-   ]
-  ],
-  "kit": "an old iron lantern filled with curling black shadow instead of flame",
-  "variant": "shadow lantern",
-  "work": "Mining: miner, chips coal from a dark seam with slow, weary swings",
-  "heritage": "slavic",
-  "skin": "fair, greyish-pale",
-  "dress": "western",
-  "bodyHair": "light",
-  "disposition": "Broken will",
-  "before": "A court wizard whose lord lost his lands",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
-  "restraintWeight": "light",
-  "restraint": "A wide rough hide collar tied at the back with cord, its front smooth and plain all the way round.",
-  "jobPiece": "a shadow-filled iron lantern",
-  "keepsake": ""
- },
- {
-  "kind": "thrall",
-  "group": "thrall-magic",
-  "job": "Magic (top skill of a combat thrall: a gladiator)",
   "id": "thrall-magic-4",
   "name": "Nordic aurora-prince thrall",
   "archetypeFamily": "aloof prince",

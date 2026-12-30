@@ -94,52 +94,6 @@
   "kind": "thrall",
   "group": "thrall-artistry",
   "job": "Artistry (top skill of a thrall)",
-  "id": "thrall-artistry-3",
-  "name": "Elf court fiddler thrall",
-  "archetypeFamily": "jaded cynic",
-  "twist": "A worn-out elf fiddler who once played for kings and now plays whatever he is told.",
-  "personality": "weary, bitter, quiet, obedient",
-  "expression": "hollow and empty, eyes downcast, mouth slack",
-  "face": "a gaunt, handsome mature elf face with pale fair skin, pointed ears drooping low, fine lines at the eyes, sharp sunken cheekbones, a thin aquiline nose and a thin mouth turned down at the corners, deep-set dull blue-grey eyes, long ash-silver hair hanging loose and straight past the shoulders, a short silver stubble along a long jaw",
-  "body": "mature",
-  "bodyText": "tall, spare mature build, pale fair skin, long sinewy arms, a lean chest and narrow hips",
-  "mark": "",
-  "heightCm": 188,
-  "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a long threadbare grey wool tunic to the shins with long loose sleeves fraying at the cuffs, patched in brown cloth at the elbows and hem, cinched by a narrow faded wine-red cloth belt, bare ankles and worn grey cloth shoes",
-  "palette": [
-   [
-    "threadbare grey",
-    "#8e8a86"
-   ],
-   [
-    "faded wine",
-    "#7c4a52"
-   ],
-   [
-    "patch brown",
-    "#745a44"
-   ]
-  ],
-  "kit": "a scuffed old fiddle of dark wood with a worn horsehair bow",
-  "variant": "fiddle",
-  "work": "Artistry: plays the fiddle for the company's meals and dances",
-  "disposition": "Broken will",
-  "before": "A court fiddler who played for kings",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "middle",
-  "restraint": "Rough dark iron cuffs close round both his ankles, joined by a short iron chain, and a thin collar of rough hide tied with cord sits round his neck.",
-  "jobPiece": "a scuffed old fiddle and bow",
-  "keepsake": "",
-  "lowerGarment": ""
- },
- {
-  "kind": "thrall",
-  "group": "thrall-artistry",
-  "job": "Artistry (top skill of a thrall)",
   "id": "thrall-artistry-4",
   "name": "Elf bronze-chime player thrall",
   "archetypeFamily": "cool guy",

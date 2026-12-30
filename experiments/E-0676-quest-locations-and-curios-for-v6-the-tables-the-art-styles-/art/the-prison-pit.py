@@ -28,3 +28,8 @@ C = {
 "Crying pit devil": ("An ugly red pit devil as big as an ox, with horns and goat legs. He howls over a torn cloth rabbit and rings a big alarm bell.", "He hugs his mended cloth rabbit and smiles blissfully, and the big bell hangs still.", 1.6),
 "Imp with a calendar": ("A closed gate of thick red iron bars between two stone posts. A little red imp with horns and a cap stands before it, pointing sternly at a big calendar.", "The red gate stands wide open between its posts, and the imp waves its cap in welcome.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Convict in a hole": ('A dragonkin man in striped prison clothes with rolled-up sleeves, broad-shouldered, stuck up to his waist in a mound of earth, a bent spoon in one hand, the other stretched out for help.', 'A dragonkin man in striped prison clothes stands laughing on top of the mound of earth, the bent spoon held high like a sword.', 1.0),
+ "Seller of false keys": ('A sly wolfkin woman in a blouse, laced waistcoat and trousers, holding her long coat wide open, dozens of false keys hanging in its lining, a pair of iron shackles at her belt.', 'A wolfkin woman in a long coat, laced waistcoat and trousers stands shackled hand and foot with a sour face, her keys scattered all around her.', None),
+}

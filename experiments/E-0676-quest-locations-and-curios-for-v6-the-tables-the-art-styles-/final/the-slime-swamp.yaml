@@ -100,6 +100,14 @@ curios:
   rooms: [Narrow plank path, Field of giant bubbles]
   after: She stands beside the mound of mud and laughs, green up to her hips and without her boots.
   classic: person in quicksand
+  other:
+    sex: man
+    name: "Man stuck in mud"
+    concept: "A strong orc man with a basket of swamp herbs on his back, stuck up to his hips in a low mound of green mud."
+    skills:
+    - "pulls him out with one long heave"
+    - "lays branches around him, so that he can climb out"
+    after: "He stands beside the mound of mud and laughs, green up to his hips and without his boots."
 - name: Plank thief
   concept: A sly woman in high boots, sitting on a stack of planks stolen from the swamp path, next to a thick wooden post.
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: [Narrow plank path, Fallen tree bridge]
   after: She stands tied to the post with thick rope, her hands bound and her face sour, the planks at her feet.
   classic: tied to a post
+  other:
+    sex: man
+    name: "Plank thief"
+    concept: "A sly man in high boots, sitting on a stack of planks stolen from the swamp path, next to a thick wooden post."
+    skills:
+    - "roars at him until he puts his hands up"
+    - "beats him in a short fight with planks"
+    after: "He stands tied to the post with thick rope, his hands bound and his face sour, the planks at his feet."
 - name: Giant jar of slime
   concept: A corked glass jar as high as a person's chest, full of glowing green slime that glitters with golden sparks.
   kind: thing

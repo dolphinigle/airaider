@@ -28,3 +28,8 @@ C = {
 "Ghost rat catcher": ("A wild-eyed, see-through ghost rat catcher, a man hung with cages, swinging a huge iron-rimmed net down with both hands.", "He kneels there beaming, a fat ghost rat wriggling in his net.", 1.3),
 "Red cross fence": ("A high fence of rough boards nailed between two thick posts, a big red cross painted across it.", "Four boards are gone from the fence between its posts, and there is room to walk through.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Tired plague doctor": ("A slender dragonkin woman in a long black coat, sitting on her doctor's bag, worn out, her head hanging. She holds a white bird mask in her hands.", "A slender dragonkin woman in a long black coat sits up on her doctor's bag with clear eyes and a small smile, her sleeves rolled up.", None),
+ "Ring thief in a wheelbarrow": ('A smug, wiry wolfkin woman in a shabby blouse and patched skirt, sitting in a wooden wheelbarrow. She has stolen golden rings on all her fingers and polishes them on her sleeve. She is plainly a woman of about forty: a long face with strong cheekbones and chin, narrow eyes and laugh lines, a tall, grown-up build.', 'A wiry wolfkin woman in a shabby blouse and patched skirt lies in a wooden wheelbarrow and glares, her hands tied, a washing line wound around her and the barrow. She is plainly a woman of about forty: a long face with strong cheekbones and chin, narrow eyes and laugh lines.', None),
+}

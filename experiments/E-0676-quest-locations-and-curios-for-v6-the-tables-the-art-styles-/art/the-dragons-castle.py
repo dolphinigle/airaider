@@ -28,3 +28,8 @@ C = {
 "Kobold with fishing rod": ("A giggling little lizard kobold on a heap of stones, swinging a long fishing rod with a big, sharp iron hook.", "The kobold sits on the stones and happily gnaws a thick sausage off its own hook.", 1.5),
 "Fallen roof beams": ("A high heap of charred roof beams and broken tiles between two stumps of wall, wedged together and smoking.", "The charred beams lie in two heaps, with a clear path between them.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Squire without a knight": ("An elf woman with a long blonde braid, in a squire's red tunic and trousers, sitting on a wooden box and sadly hugging a knight's big dented helmet.", "An elf woman in a squire's red tunic sits up proudly on a wooden box, a shining helmet on her head, a long blonde braid and a big smile under it.", None),
+ "Robber stuck in armour": ('A tall, strong orc woman with a black ponytail, in a shining suit of armour far too small for her, her arms and legs sticking out stiffly. A sack of stolen silver lies beside her.', 'A tall, strong orc woman with a black ponytail stands stiff in a tight suit of armour with a sour face, her iron gloves locked together by a big padlock.', None),
+}

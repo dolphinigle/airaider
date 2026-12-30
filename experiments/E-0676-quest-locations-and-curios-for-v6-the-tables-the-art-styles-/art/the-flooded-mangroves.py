@@ -28,3 +28,8 @@ C = {
 "Quicksand sign": ("A crooked wooden warning sign with a sinking man on it, beside a wide patch of bubbling brown mud. Muddy hands reach up out of the mud, grabbing.", "A row of firm planks lies across the brown mud beside the crooked sign. The hands are gone.", 1.3),
 "Folded root gate": ("Two short mangrove trees whose thick roots have grown into each other like folded fingers, closing the way between them.", "The thick roots of the two trees are spread wide open like two hands, with a clear way between them.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Orc in a crab trap": ('A big, strong orc woman with a dark ponytail, in a leather top and trousers, squeezed into a giant wicker crab trap, her knees at her ears, a sausage in her hand.', 'She stands laughing beside the open wicker trap, bits of wicker in her dark ponytail and the half-eaten sausage held up in her hand.', 1.0),
+ "Thief on stilts": ('An elf woman with short silver-blonde hair, in dark clothes and a mask, standing on two high wooden stilts, a sack of silver spoons over her shoulder.', 'She sits on the ground in her dark clothes, muddy and sour, her wrists roped together and her ankles tied to her own two stilts.', 1.9),
+}

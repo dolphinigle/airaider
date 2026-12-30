@@ -212,7 +212,17 @@
     "Dwarf tree hollow"
    ],
    "after": "She sits there laughing, the mammoth mask pushed up on her horns and a long spear over her shoulder.",
-   "classic": "monster hunter"
+   "classic": "monster hunter",
+   "other": {
+    "sex": "man",
+    "name": "Hunter in mammoth suit",
+    "concept": "A dragonkin man, a hunter in the front half of a shaggy mammoth suit, sitting on a rock, because his back half has run away.",
+    "skills": [
+     "tells him that in this company nobody runs away",
+     "offers him good pay, even for half a mammoth"
+    ],
+    "after": "He sits there laughing, the mammoth mask pushed up on his horns and a long spear over his shoulder."
+   }
   },
   {
    "name": "Proud mammoth rider",
@@ -237,7 +247,17 @@
     "Mammoth combing stands",
     "Huts on runners"
    ],
-   "after": "He sits on the stone with the heavy chain locked around his ankles, his wrists roped and his face as red as his coat."
+   "after": "He sits on the stone with the heavy chain locked around his ankles, his wrists roped and his face as red as his coat.",
+   "other": {
+    "sex": "woman",
+    "name": "Proud mammoth rider",
+    "concept": "A proud wolfkin woman in a rider's red leather coat, sitting on a round stone and oiling the lock of her mammoth's heavy foot chain.",
+    "skills": [
+     "creeps up and snaps the chain shut around her ankles",
+     "asks her how the chain is locked, and she proudly shows it on her own ankles"
+    ],
+    "after": "She sits on the stone with the heavy chain locked around her ankles, her wrists roped and her face as red as her coat."
+   }
   },
   {
    "name": "Curled mammoth tusk",

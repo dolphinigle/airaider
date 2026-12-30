@@ -6732,42 +6732,6 @@
   }
  },
  {
-  "id": "thrall-animal-handling-4",
-  "concept": {
-   "idle": "lets the horse brush hang from slack fingers",
-   "sad": "winds the violet ribbon round his empty fingers",
-   "leisure": "scratches a galloping horse onto a flat stone",
-   "rest": "lies awake on his back, forearm across brow",
-   "talk": "speaks sideways, turning the brush over",
-   "angry": "grips the brush until its bristles bend",
-   "surprised": "stumbles over his wrist rope, jerkin in shreds",
-   "celebrate": "presses the violet ribbon to a faint smile",
-   "work": "rakes up autumn leaves that keep on falling",
-   "walk": "brush in left hand, wrist rope trailing low",
-   "blow": "lashes out with the slack wrist rope"
-  },
-  "art": {
-   "who": "Orc man, lean-waisted and well-muscled, pale grey-sage skin, lank dark-red hair, stubble, violet ribbon on one bare arm, long slack rope between his wrists.",
-   "idle": "He stands with his weight on one leg, a horse brush dangling from slack fingers, staring wearily.",
-   "sad": "He bows his head over his hand, winding the violet ribbon round his fingers, grieving.",
-   "leisure": "He sits scratching a galloping horse onto a flat stone propped on his knee, quietly absorbed.",
-   "rest": "He lies awake on his back, knees drawn up, one forearm across his brow, exhausted.",
-   "talk": "He speaks over his shoulder, half turned away, turning the horse brush in his hands, bitter.",
-   "angry": "He crushes the horse brush in both fists until its bristles bend, head lowered, glowering.",
-   "surprised": "He stumbles forward over his own wrist rope, arms flying out, eyes wide open.",
-   "torn": "the jerkin in shreds off one shoulder, one breeches leg ripped to the thigh",
-   "celebrate": "He presses the violet ribbon to his lips with both hands, eyes closed, faintly smiling.",
-   "a": "He stands stretching a long wooden rake far out over scattered red leaves, shoulders drooping, hollow-eyed.",
-   "b": "He stands drawing the rake back to his feet, leaves heaped there, one more drifting down, bleakly weary.",
-   "other": "",
-   "windup": "He coils away to the left, the loop of wrist rope drawn high behind his head, teeth clenched.",
-   "attack": "He lunges to the right, both arms thrown forward, the wrist rope lashing out ahead, shouting.",
-   "carry": "Horse brush in the left hand, wrist rope trailing low",
-   "swing": "right",
-   "grip": "both hands"
-  }
- },
- {
   "id": "thrall-animal-handling-5",
   "concept": {
    "idle": "holds out his beast-horn like a royal sceptre",
@@ -9753,42 +9717,6 @@
    "carry": "Straw hive tucked under the left arm",
    "swing": "right",
    "grip": "both hands"
-  }
- },
- {
-  "id": "thrall-spirit-3",
-  "concept": {
-   "idle": "stands slack, raven perched on his manacle chain",
-   "sad": "sits wrapped in his own gathered chain",
-   "leisure": "makes raven shadows with his two hands",
-   "rest": "lets the raven drop berries into his mouth",
-   "talk": "lifts one chained hand, raven finishing his sentence",
-   "angry": "crushes a black feather, raven screaming above him",
-   "surprised": "falls backwards, raven hauling him by torn tabard",
-   "celebrate": "lifts his face, raven nuzzling his stubbled cheek",
-   "work": "brushing a curse off a man with feathers",
-   "walk": "fan hanging in right hand, chain looped over left",
-   "blow": "slashes the fan down, raven diving along it"
-  },
-  "art": {
-   "who": "Orc man, heavily muscled, dusky slate-green skin, ragged black hair, left eye scarred shut, short ash-blue tabard, long chain between his wrists, grey raven.",
-   "idle": "He stands slack and empty-eyed, his grey raven perched on the chain hanging between his wrists.",
-   "sad": "He sits hunched with his long chain gathered round him like a blanket, staring at nothing.",
-   "leisure": "He blows one soft note on a small bone flute, his long chain hanging still, almost peaceful.",
-   "rest": "He sits with his knees drawn up, head tipped back, as his raven drops berries into his mouth.",
-   "talk": "He lifts one chained hand and trails off, the raven on his shoulder cawing the rest.",
-   "angry": "He crushes a black feather in his raised fist, glowering, the raven screaming above him.",
-   "surprised": "He falls backwards, arms flung out, his raven hauling him up by the torn tabard.",
-   "torn": "tabard ripped off one shoulder and stretched to shreds, one breeches leg torn to the thigh",
-   "celebrate": "He lifts his face with closed eyes, the raven nuzzling his cheek with spread wings.",
-   "a": "He rests his raven-feather fan on a kneeling man's cursed, black-smoking shoulder, the grey raven waiting, numb.",
-   "b": "He sweeps the fan down the kneeling man's back, the raven dragging the black smoke away, hollow-eyed.",
-   "other": "kneeling man",
-   "windup": "He coils back to the left, feather fan raised high behind him, the raven hovering above it.",
-   "attack": "He slashes the feather fan down far to the right, the raven diving along it, chain flying.",
-   "carry": "Feather fan hanging in the right hand, chain looped over the left",
-   "swing": "right",
-   "grip": "right hand"
   }
  },
  {

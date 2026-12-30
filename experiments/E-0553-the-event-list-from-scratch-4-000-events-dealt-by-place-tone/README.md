@@ -431,3 +431,32 @@ Page: https://claude.ai/artifact/A1H4YWh59gqdZ5RGvZJ7Kj (`lands_page2.py`): the 
 - **THE WOMEN-ONLY PICTURES (2026-12-30, points 3836, 3862): `women.py`** (`build`, `read`, `prompts`), first the 868 events whose men-only picture is drawn and whose women-only plan stood (74 of them now heartwarming); their bodies are at the shares. Left out until later: 101 with a man in the plan, 129 without a plan. Drawn by `SET=women GATE=table/art/women python3 men_draw.py 14` (units `airaider-women-draw`, `-watch`, `-archive`; stop: `raw/women/STOP`; ends at 95% of the Codex week). `men_draw.py` takes the gate's folder from `GATE`.
 - **THE MEN-ONLY AND WOMEN-ONLY PICTURES TOGETHER (2026-12-30, 11:09, point 3886): `same.py` (`build | read | write | prompts | count | show`), drawn by `pair_draw.sh` (`SET=pair`).** 5,755 men's and 5,973 women's pictures were missing. 9,234 had a sound plan (the men's 4,954 read on 29 December, their prompts rebuilt from today's text and rules; the women's read now, 100 a call); 2,496 plans are written new in 54 tables, both pictures of an event in one table, each table read by a fresh reader. One sex in a picture, except somebody whom the story itself calls he or she. `men_draw.py` draws an event only when both its pictures are ready; events with one of them already come first.
 - **The heartwarming events are ACCEPTED (2026-12-30, point 3892: "the heartwarming events look fine"); `four.jsonl` with them in is in git (point 3889).**
+- **CATEGORY EVENTS (2026-12-30, D-1103 points 3971 to 3989): what is written next; NOTHING IS WRITTEN YET, the designer finalizes the list first.** The random events gave goods in 40 to 70% of the cases, because the writers chose the rewards. Done: 755 events got another reward with their picture kept (`swap.py`, `swap2.py`, `swap3.py`, `retrofit.py`, `retro_apply.py`: in `four.jsonl`, marked `retro`); weights in `table/final/weights.json` (`weights.py`: every event equally likely, goods weighted to 25%, gold to 15% at 4★ and 5★; run again when the list grows). **The new rule: the effect, star, side and trigger of every event are fixed in the deal before anybody writes** (`fill.py`: deal, write, check, judge; its pilot of 20 was stopped after its plan, `table/run/b00-*`, make it anew). New events neither give nor take goods (point 3983).
+
+| Category (the designer) | Events | Stars |
+|---|---|---|
+| A building makes more, a building makes less (25 buildings: no Morale, no Prestige ones) | 189 missing | one each at 1★ to 5★ |
+| A faction's favour up, down (9 factions) | 52 missing | one each at 1★ to 5★ |
+| A land's good week (14 kinds of land) | 42 | one each at 2★, 3★, 4★ |
+| A land in danger (14 kinds of land) | 42 | the same (*Claude's reading* of "one each for the in danger") |
+| Quests in a faction's region give extra favour with it, and one is sure to be on the board (9 factions) | 27 | one each at 2★, 3★, 4★ |
+| All of this week's quests come from one faction (9 factions) | 9 | 2★ |
+
+| Category (proposed by Claude, the designer's yes, point 3990) | Events | Stars |
+|---|---|---|
+| A bounty: quests against one kind of enemy pay more, one is sure to be on the board (36 enemy factions) | 36 | 2★ good |
+| One kind of enemy is stronger, its quests pay more (36) | 36 | 3★ bad |
+| A book for one skill (21 skills) | 21 | 2★ |
+| Everybody with one skill gains XP in it (21) | 21 | 2★ |
+| A recruit from one people (9 peoples) | 18 | 4★, 5★ |
+| A captive from one people (9) | 18 | 4★, 5★ |
+| One need of the mercs is free (7 needs) | 15 missing | one each at 1★ to 5★ |
+| One need of the mercs is used up faster (7) | 15 missing | one each at 1★ to 5★ |
+| One need of the mercs is used up slower (7; point 3993) | 11 missing | one each at 2★, 3★ (1★ is full) |
+| Blood Moon, Dread Fog | 8 | one each at 2★ to 5★ |
+| A faction's treasure: a relic or a lootbox (9) | 18 | 4★, 5★ |
+
+  - Agreed: 578. The principles behind it: `docs/design/events.md`, "Planning new events". Both lists by star, on a page: `category_page.py`, https://claude.ai/artifact/PE9ocsLLGahA3muVUzUV3U (it replaced the table of shares of `final_need.py`).
+  - When the list is final: a pilot of about 20 from all categories, shown; then the rest; each with four stories (men, women, man and woman, woman and man) and its two mixed pictures. The four condition stories in `table/conditions/draft.json` (Blood Moon, Dread Fog, a land in danger, a land's good week) can fill one place each.
+  - **The pilot (2026-12-30, point 3995): 40 events, two of each of the 20 categories, 160 stories: `category.py deal | write | check | judge | mend | show k00`; page `cat_pilot_page.py`, https://claude.ai/artifact/6DKvGVp7ftrQx3iXTA4NPP; WAITS FOR THE DESIGNER.** One writer planned all 40 (six incidents each), five calls wrote the cards, two rounds of readers and mending; then a last editor (`mend`): a strict judge marks every story, whatever is 3 or less of 5 is written again and the better one stays. 23 loose at first, 3 after two rounds (those three written by hand); the other 157: 91 with 5, 66 with 4. About 25 minutes in all.
+  - *Learned:* the loose ones were nearly all of two kinds: the length of the effect ("for two weeks") stood there without a reason, because the cause was one that lasts for good; and "every quest pays double" was added at the end of a Dread Fog story. The story needs a cause that ends when the effect ends.

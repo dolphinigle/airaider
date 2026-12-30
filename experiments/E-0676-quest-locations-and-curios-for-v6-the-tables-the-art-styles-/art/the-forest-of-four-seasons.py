@@ -28,3 +28,8 @@ C = {
 "Swinging pumpkin": ("A giant pumpkin on a thick vine, swinging like an iron ball from a bent tree.", "The pumpkin lies under the bent tree, burst into two halves, a cut end of vine hanging above it.", 2.3),
 "Snowdrift in blossom": ("A high snowdrift between two cherry trees in pink blossom, filling the whole gap like a wall.", "A wide path runs right through the snow between the two cherry trees.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Bride in the leaves": ('An orc man in a white top hat and a white wedding suit with lace cuffs and long lace-trimmed coat-tails, hiding up to his waist in a heap of red leaves. The coat-tails trail out over the leaves behind him. He peers around anxiously.', 'He stands laughing on the scattered leaves with fists on his hips, his white wedding coat cut short and his white top hat thrown off.', None),
+ "Dancer at ribbon pole": ('An elf man in leaf-green leather, a lean sword dancer with a black ponytail, whirling around a pole of coloured ribbons. His two swords slash a straw soldier to pieces.', 'He stands tied to the pole in coloured ribbons from his shoulders to his knees, wrists too, and sulks.', 2.0),
+}

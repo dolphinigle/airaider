@@ -28,3 +28,8 @@ C = {
 "Bristly caterpillar": ("A fat striped caterpillar as long as a cart, rearing up and whipping its long poisonous bristles forward.", "The striped caterpillar lies rolled up in a ball, its bristles smooth and flat.", 1.1),
 "Closed petals": ("Two thick pink petals, twice as high as a person, grown tightly together like a closed door.", "The two pink petals stand wide apart, with an open way between them.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man stuck in nectar": ('A beautiful elf woman with long dark hair, in travelling clothes, stuck up to her hips in a big golden lump of sticky nectar and pulling in vain.', 'She stands free beside a low golden heap of nectar, licking her fingers and laughing.', 1.2),
+ "Flower robber": ('A sly, lean catfolk man in dark clothes, standing up to his waist in a big open flower and stuffing its golden threads into his bag. He is a grown man of about thirty: a lean face with a strong jaw and narrow eyes, broad shoulders.', 'The big flower is shut tightly around him, only his sour face and his roped hands looking out. He is a grown man of about thirty: a lean face with a strong jaw and narrow eyes.', 1.3),
+}

@@ -33,6 +33,12 @@ def pick(s, n, seed):
             for c in d['curios']:
                 m = p.get(c['name'])
                 if m: O.append(dict(id=m['sheet'], name=c['name'], text=c['concept'], after=c['after'], skills=[[a, b] for a, b, *_ in c['skills']], pic=f"{Q}/raw/cuts/{m['sheet']}a.webp", pic2=f"{Q}/raw/cuts/{m['sheet']}b.webp", marks=m))
+    if s == 'other':      # the other sex of every recruit and captive curio (point 3966), and the one of the first version that was redrawn (3968)
+        for i, d, p in quests():
+            for c in d['curios']:
+                m, z = p.get(c['name']) or {}, c.get('other') or {}
+                if m.get('other') and z: v = m['other']; O.append(dict(id=v['sheet'], name=z['name'], text=z['concept'], after=z['after'], skills=[[a[0], b if isinstance(b, str) else b[1] if len(b) > 1 and b[0] == a[0] else b[0]] for a, b in zip(c['skills'], z['skills'])], pic=f"{Q}/raw/cuts/{v['sheet']}a.webp", pic2=f"{Q}/raw/cuts/{v['sheet']}b.webp", marks=v))
+                if m.get('sheet') == 'q069-c1-3-2': O.append(dict(id=m['sheet'], name=c['name'], text=c['concept'], after=c['after'], skills=[[a, b] for a, b, *_ in c['skills']], pic=f"{Q}/raw/cuts/{m['sheet']}a.webp", pic2=f"{Q}/raw/cuts/{m['sheet']}b.webp", marks=m))
     if s == 'back': O = [dict(id=f'foyer-T{t}', name=f'the entrance hall of the fort, tier {t}', text='', pic=f'{W}docs/img/concept-art/opening/foyer-T{t}.jpg') for t in range(1, 7)]
     O = [o for o in O if os.path.exists(o['pic'])]; print(s, len(O), 'in the set'); return random.sample(O, min(n, len(O)))
 # ---------- what (the table)

@@ -215,7 +215,17 @@
     "Street of stone houses"
    ],
    "after": "She sits up straight on the anvil with a broad grin, her sleeves rolled up and the hammer over her shoulder.",
-   "classic": "blacksmith without a forge"
+   "classic": "blacksmith without a forge",
+   "other": {
+    "sex": "man",
+    "name": "Smith without a forge",
+    "concept": "A strong orc man in a smith's leather apron, sitting sadly on a cold anvil with his hammer in his lap.",
+    "skills": [
+     "offers him a hot forge of his own and good pay",
+     "tells him that a whole company is waiting for a smith like him"
+    ],
+    "after": "He sits up straight on the anvil with a broad grin, his sleeves rolled up and the hammer over his shoulder."
+   }
   },
   {
    "name": "Mine cart thief",
@@ -240,7 +250,17 @@
     "Mine lift shaft",
     "Glittering gem tunnel"
    ],
-   "after": "She sits in the cart with crooked hair and a sour face, her roped wrists tied to its front edge and her ankles roped too."
+   "after": "She sits in the cart with crooked hair and a sour face, her roped wrists tied to its front edge and her ankles roped too.",
+   "other": {
+    "sex": "man",
+    "name": "Mine cart thief",
+    "concept": "A sly man with a miner's lamp on his head, sitting in an iron mine cart on a heap of stolen silver plates.",
+    "skills": [
+     "wedges a rock under the wheels, and he cannot roll away",
+     "rolls the cart to and fro until he is far too dizzy to run"
+    ],
+    "after": "He sits in the cart with tousled hair and a sour face, his roped wrists tied to its front edge and his ankles roped too."
+   }
   },
   {
    "name": "Crystal boulder",

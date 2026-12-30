@@ -91,15 +91,23 @@ curios:
   after: There is a square hole between the little drawers where the box was.
   picture: q069-c1-1
   words: {title: "A tall wooden cabinet with a hundred little drawers, one and a half times as high as a grown person.", before: "a tall, dark wooden cabinet on four short feet, its whole front made of a hundred little square drawers with round brass knobs, row above row. In the middle, where one drawer should be, a small locked iron box sits instead, a tight fit, its grey front and its lock plainly different from the wood around it.", after: "the same tall cabinet with the same little drawers in the same place, three of them pulled out a little, and in the middle, where the box was, only a square, dark, empty hole."}
-- name: Woman stuck in a book
-  concept: An orc woman in leather armour, stuck up to her waist in the pages of a giant open book.
+- name: Woman buried under books
+  concept: An orc woman in leather armour, buried up to her chest under a big heap of fallen books.
   kind: person
   skills:
-  - [Athletics, takes both her hands and pulls her out, Work]
-  - [Artistry, "reads the story aloud to its happy end, and the book lets her go", Work]
+  - [Athletics, lifts the heavy books off her and pulls her out, Work]
+  - [Artistry, "piles the books into a neat tower beside her, until she is free", Work]
   holds: [recruit]
   rooms: [Upside-down study, Tower of floating books]
-  after: She sits on the edge of the giant book, laughing, with torn bits of paper in her hair.
+  after: She sits on the heap of books, laughing, with an open book on her head like a hat.
+  other:
+    sex: man
+    name: "Man buried under books"
+    concept: "An orc man in leather armour, buried up to his chest under a big heap of fallen books."
+    skills:
+    - "lifts the heavy books off him and pulls him out"
+    - "piles the books into a neat tower beside him, until he is free"
+    after: "He sits on the heap of books, laughing, with an open book on his head like a hat."
 - name: Map thief
   concept: An elf man in fine black gloves, standing at a reading desk and cutting a map out of an old book with a tiny knife.
   kind: person
@@ -109,6 +117,14 @@ curios:
   holds: [captive]
   rooms: [Map room, Cellar of chained books]
   after: He stands chained to the desk by both wrists, with a sour face and his empty pockets turned out.
+  other:
+    sex: woman
+    name: "Map thief"
+    concept: "An elf woman in fine black gloves, standing at a reading desk and cutting a map out of an old book with a tiny knife."
+    skills:
+    - "orders her hands onto the desk in the voice of a head librarian"
+    - "sneaks up and closes the book's own chain around her wrists"
+    after: "She stands chained to the desk by both wrists, with a sour face and her empty pockets turned out."
 - name: Paper tree
   concept: A small white tree growing out of a heap of old books, its leaves golden pages covered with glowing letters.
   kind: thing

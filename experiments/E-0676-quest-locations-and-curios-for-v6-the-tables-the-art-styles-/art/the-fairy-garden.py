@@ -28,3 +28,8 @@ C = {
 "Giant garden rake": ("A giant iron garden rake as long as a boat, lying with its teeth up, its long wooden handle flying up with a mighty swing.", "The rake lies flat and still, its teeth stuck deep in a heap of earth.", 1.5),
 "Walking wall of thorns": ("A high hedge of thorny red roses, walking on thick roots like legs, its thorny branches spread wide.", "The hedge stands still on its roots, with a gap in it that is wide enough to walk through.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man in a teacup": ("A tiny woman with short red hair, in adventurer's clothes, no bigger than a hand, sitting crossly in a china teacup on a small table.", "A woman with short red hair, in adventurer's clothes, sits on a small table, now as big as anybody else, laughing, the teacup in her hand.", 0.6),
+ "Butterfly thief": ('A wolfkin man, sly, lean and in his prime, in a black mask and a dark jerkin, creeping along with a huge butterfly net. The big jars on his belt are crammed with stolen glowing butterflies.', 'A wolfkin man in a black mask and a dark jerkin stands with his own butterfly net pulled over him down to the elbows, his wrists roped to its handle, sulking.', None),
+}

@@ -1,0 +1,358 @@
+{
+ "nature-6": {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-6",
+  "name": "Dragonkin golden-peach orchard mistress",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A serenely arrogant dragonkin who waters golden peach orchards and rewards everyone who worships her as a goddess.",
+  "personality": "godlike, certain, commanding, generous to worshippers",
+  "expression": "a serene downward gaze with a faint, gracious smile",
+  "face": "clear bronze skin; a long, regal adult face, high cheekbones, a slender nose and full lips; pale gold slit-pupilled eyes; perfectly straight sapphire-blue hair, centre-parted, hip-length, under a gold leaf circlet; tall, slim polished gold horns sweeping up and back like a crown",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; clear bronze skin; a heavy sapphire dragon tail covered in smooth scales, thick at the base",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-cut gilded leaf leotard with train",
+  "clothes": "a high-cut leotard of overlapping gilded peach leaves, fitted close from neck to hip, a tall stiff collar of gold leaves, one long close ripe-apricot silk sleeve with the other arm bare, a floor-length apricot train falling behind from the waist and lined in deep orchard teal, bare legs and flat gold sandals",
+  "palette": [
+   [
+    "ripe apricot",
+    "#f0a064"
+   ],
+   [
+    "leaf gold",
+    "#c99a2e"
+   ],
+   [
+    "deep orchard teal",
+    "#17565a"
+   ]
+  ],
+  "kit": "a gilded long-spouted watering urn and a small gold basket of ripe golden peaches",
+  "variant": "gilded watering urn, golden peaches",
+  "work": "Nature: waters and prunes the farm's peach trees and picks the ripe fruit"
+ },
+ "weapon-and-shield-5": {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-5",
+  "name": "Dragonkin rapier-and-buckler duellist",
+  "archetypeFamily": "schemer",
+  "twist": "A sweetly domineering dragonkin who fights with rapier and shell buckler and expects the whole company to obey.",
+  "personality": "domineering, charming, sharp-eyed, proud, secretly lonely",
+  "expression": "a sweet smile with cool, judging eyes",
+  "face": "clear deep brown skin; a smooth, full-cheeked adult face with a pointed chin, a rounded nose and plush lips; cool violet slit-pupilled eyes under sleek arched brows; big glossy honey-blonde curls swept over one shoulder; polished black sabre-curved horns with gold tips",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; clear deep brown skin; a heavy black dragon tail covered in glossy scales, thick at the base, with a neat crest along the top",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "velvet coat-dress with diamond neckline opening",
+  "clothes": "a lacquer-black velvet coat-dress with a high closed collar, a wide diamond-shaped opening at the neckline below it, a bare back, long close sleeves, a nipped waist fastened with honey-gold buttons, a full-length skirt slit to mid-thigh at both sides over deep magenta lining, and black heeled boots",
+  "palette": [
+   [
+    "lacquer black",
+    "#1f1a22"
+   ],
+   [
+    "honey gold",
+    "#d9a021"
+   ],
+   [
+    "deep magenta",
+    "#b0127e"
+   ]
+  ],
+  "kit": "a slender court rapier with a jewelled gold hilt and a small scalloped shell-shaped buckler in honey gold",
+  "variant": "jewelled court rapier, shell buckler",
+  "work": "Leadership: runs the household as steward, handing out the day's duties and checking each one"
+ },
+ "animal-companion-5": {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-5",
+  "name": "Dragonkin cassowary fighter",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A reckless dragonkin who leaps before she thinks and fights beside a cassowary as explosive as herself.",
+  "personality": "reckless, impulsive, fearless, warm, quickly sorry",
+  "expression": "a wild, open grin with blazing eyes",
+  "face": "clear warm brown skin; an angular adult face with wide cheekbones, a short upturned nose, a broad mouth and dark brows; vivid yellow slit-pupilled eyes; thick, choppy bright turquoise hair to the shoulders, windblown in every direction; short, sharp matt black horns raked back",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; clear warm brown skin; a heavy cobalt dragon tail covered in scales, thick at the base, with a row of orange-tipped spikes along the top",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "single wound cloth with side-knotted skirt",
+  "clothes": "one long flame-orange cloth striped in soot black, wound firmly round the chest as a broad strapless band, crossing the bare waist in one diagonal sash and wrapping into a short skirt knotted at one side, bare shoulders, arms and legs, cobalt cloth ankle wraps and flat soot-black leather sandals",
+  "palette": [
+   [
+    "flame orange",
+    "#f2601d"
+   ],
+   [
+    "cassowary cobalt",
+    "#1f4fc4"
+   ],
+   [
+    "soot black",
+    "#26242a"
+   ]
+  ],
+  "kit": "a grown cassowary with a tall horn crest, a cobalt neck and long claws; no weapon in hand",
+  "variant": "grown cassowary with a tall horn crest",
+  "work": "Athletics: chops firewood, hauls water and stacks heavy logs in the Work Yard"
+ },
+ "spirit-nature-5": {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-5",
+  "name": "Dragonkin rooster-spirit brawler",
+  "archetypeFamily": "tomboy",
+  "twist": "A boisterous dragonkin shaman who brawls beside her glowing rooster spirit and buys drinks for the losers.",
+  "personality": "boisterous, brawling, hearty, friendly, generous",
+  "expression": "a huge, laughing grin with her chin up",
+  "face": "clear ruddy tan skin; a broad, merry adult face with apple cheeks, a square chin and a sturdy nose; bright blue slit-pupilled eyes; straw-blonde hair in two thick, messy braids tied with red rooster feathers; short, thick cream horns curving up and back",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; clear ruddy tan skin; a heavy brick-red dragon tail covered in scales, thick at the base, with broad plates along the top",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder shirt with feather-fringed kilt",
+  "clothes": "a loose foam-cream linen shirt with a low gathered neckline, slipping off one shoulder, sleeves rolled to the elbow, tucked into a broad grape-violet sash; a knee-length barn-red wool kilt with a fringe of rooster feathers along the hem, cream cloth wraps round the fists, and sturdy brown leather boots",
+  "palette": [
+   [
+    "barn red",
+    "#a8372c"
+   ],
+   [
+    "foam cream",
+    "#f3e4c3"
+   ],
+   [
+    "grape violet",
+    "#6b3fa0"
+   ]
+  ],
+  "kit": "a glowing ember-gold fighting rooster spirit with a long, flame-bright tail and sharp spurs; bare wrapped fists",
+  "variant": "fighting rooster spirit",
+  "work": "Lore: keeps the tavern bar, pours the ale and tells the company old stories"
+ },
+ "faith-5": {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-5",
+  "name": "Dragonkin love-shrine priestess",
+  "archetypeFamily": "lusty",
+  "twist": "A lusty dragonkin priestess of a love shrine who fights with a blessed vow cord and flirts loudly.",
+  "personality": "lusty, merry, frank, warm-hearted, unashamed",
+  "expression": "hot flush, inviting open smile, hungry half-lidded eyes",
+  "face": "a sultry heart-shaped adult face with deep warm brown skin, a hot flush over the cheeks and nose, a full wide mouth and bright rose-pink slit-pupilled eyes; very long cinnamon-red hair in thick tousled waves slipping from a loose high knot; polished olive-green horns sweeping back to sharp points",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; clear deep warm brown skin, a heavy olive-green dragon tail covered in smooth scales, thick at the base, with a neat crest along the top",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "side-laced silk slip dress",
+  "clothes": "a very short hot rose-red silk slip dress on thin shoulder straps, with a plunging neckline, both sides cut open from underarm to hip and crossed with pale lilac lacing, a pale lilac silk hem, olive ribbons wound and tied around both bare thighs, and flat olive ribbon-tied sandals",
+  "palette": [
+   [
+    "hot rose red",
+    "#dc1e50"
+   ],
+   [
+    "pale lilac",
+    "#cdb6f2"
+   ],
+   [
+    "olive leaf",
+    "#5c6b2a"
+   ]
+  ],
+  "kit": "a long, thick red silk vow cord, blessed at the shrine, weighted at both ends with heavy bronze knots",
+  "variant": "weighted silk vow cord",
+  "work": "Doctor: runs the bathhouse, warming the pools and rubbing scented oil into sore backs"
+ },
+ "thrall-blood-3": {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-3",
+  "name": "Dragonkin mountain-rebel thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A defiant dragonkin mountain rebel who fights with thorned crimson light and glares at everyone who commands her.",
+  "personality": "defiant, proud, angry, stubborn, brave",
+  "expression": "a hard glare with one fang bared and the chin raised",
+  "face": "a striking adult face with clear deep brown skin, sharp cheekbones, full lips and a small fang; red-orange eyes with slit pupils; bright white hair in a rough, jaw-length shag swept off the brow; matt iron-grey horns raked straight back, one tip snapped",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms; clear deep brown skin, a heavy iron-grey dragon tail covered in scales, thick at the base, with a row of short spikes",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "side-laced wool sheath dress with hose",
+  "clothes": "a close-fitting sheath of scuffed, faded-ochre wool jersey to mid-thigh, laced down one side with washed brick-red cord, its long sleeves worn thin at the elbows and one shoulder torn bare; snug, darned hose of dull violet-black wool and flat, battered brick-red ankle boots",
+  "palette": [
+   [
+    "faded ochre",
+    "#b08a3e"
+   ],
+   [
+    "dull violet-black",
+    "#3a3342"
+   ],
+   [
+    "washed brick red",
+    "#96493f"
+   ]
+  ],
+  "kit": "long, thorned vines of glowing crimson light rising from her open palm",
+  "variant": "thorned crimson vines",
+  "disposition": "Defiant",
+  "before": "A mountain guide who led raids to free captives",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between her shoulder blades, an iron cuff is locked on each wrist, and a hinged iron collar with a short broken chain sits round her neck.",
+  "jobPiece": "thorned vines of crimson light",
+  "keepsake": "",
+  "work": "Mage: grows thorned vines of crimson light to seal the tower's storeroom doors, scowling throughout"
+ },
+ "thrall-animal-companion-3": {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-3",
+  "name": "Dragonkin funeral-mourner thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "A dramatic dragonkin mourner who laments her captivity aloud and fights beside her great black-maned lion.",
+  "personality": "dramatic, eloquent, vain, passionate, easily hurt",
+  "expression": "tear-bright eyes with raised brows and trembling lips",
+  "face": "a refined, beautiful adult face with clear porcelain skin, a narrow high-bridged nose and soft, curved lips; pale aqua eyes with slit pupils; jet-black hair with wine-red ends in high, loose coils, long tendrils round the face; slim polished black horns curving up and back",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; clear porcelain skin, a heavy dark violet dragon tail covered in scales, thick at the base, with a tall crest along the top",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-shouldered gown with open back and slit skirt",
+  "clothes": "a faded violet-black funeral gown of worn crape, fitted to the waist, with bare shoulders, a straight firm neckline and an open back; torn, trailing lace sleeves tied at the upper arms with washed-crimson ribbon; a long skirt with a frayed hem, slit to mid-thigh, and a tarnished-silver sash",
+  "palette": [
+   [
+    "faded violet-black",
+    "#43364d"
+   ],
+   [
+    "tarnished silver",
+    "#a7a4a0"
+   ],
+   [
+    "washed crimson",
+    "#9c4648"
+   ]
+  ],
+  "kit": "a large grown lion with a tawny coat, a thick black mane and a plain rope collar",
+  "variant": "grown black-maned lion",
+  "disposition": "Dramatic",
+  "before": "A hired mourner who wept beautifully at noble funerals",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar sits round her neck, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "a grown black-maned lion",
+  "keepsake": "",
+  "work": "Priest: leads the funeral songs at the shrine and lights candles for the dead"
+ },
+ "thrall-ranged-unorthodox-3": {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Ranged (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-3",
+  "name": "Dragonkin royal-assassin thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A repentant dragonkin assassin who fires her silent air gun without pride and accepts captivity as deserved.",
+  "personality": "repentant, humble, quiet, dutiful, sorrowful",
+  "expression": "sad, steady eyes with a bowed head and closed lips",
+  "face": "a noble adult face with clear light brown skin, an arched nose and full lips; soft gold eyes with slit pupils; dark forest-green hair in one thick, loose braid over the shoulder to the waist; short, smooth dark brown horns raked closely back",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; clear light brown skin, a heavy bronze-green dragon tail covered in scales, thick at the base, with broad plates along the top",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a straight, ankle-length coat-gown of undyed bone sackcloth, closed high at the throat and fastened down the front with small cloth knots, a wide faded-umber shawl collar over the shoulders, its long sleeves bound at the wrists with dull-wine cord; a narrow dull-wine cloth belt and plain umber cloth shoes",
+  "palette": [
+   [
+    "undyed bone",
+    "#cbbfa6"
+   ],
+   [
+    "faded umber",
+    "#75543d"
+   ],
+   [
+    "dull wine",
+    "#74404a"
+   ]
+  ],
+  "kit": "a long copper air gun with a round air flask under the barrel and a plain wooden stock",
+  "variant": "copper air gun",
+  "disposition": "Repentant",
+  "before": "A royal assassin who shot an innocent man",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle sits on each wrist, the two joined by a long chain, and a thin rawhide cord collar is tied round her neck.",
+  "jobPiece": "her long copper air gun",
+  "keepsake": "",
+  "work": "Marksman: snuffs out rows of candles with silent puffs of air, taking no bows"
+ },
+ "thrall-melee-unorthodox-3": {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-3",
+  "name": "Dragonkin billiard-hustler thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A silver-tongued dragonkin billiard player who flirts with every guard for favours and fights with her heavy cue.",
+  "personality": "charming, flirtatious, persuasive, playful, calculating",
+  "expression": "a slow, warm smile with one brow raised and half-lidded eyes",
+  "face": "a striking adult face with clear golden olive skin, high cheekbones, a slim straight nose and full lips; bright green slit-pupilled eyes; long, sleek rose-gold hair parted deep on one side and tucked behind one ear; slim polished dark red horns curving up and back",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; clear golden olive skin, a heavy dark red dragon tail covered in smooth scales, thick at the base",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-sleeved satin dress with laced waist cutouts",
+  "clothes": "a fitted long dress of faded felt-green satin, scuffed and mended at the hem, with one long sleeve and the other shoulder bare; cutouts at both sides of the waist laced with dulled raspberry cord, a slit to mid-thigh showing the worn ivory lining; flat raspberry cloth shoes",
+  "palette": [
+   [
+    "faded felt green",
+    "#5d8764"
+   ],
+   [
+    "worn ivory",
+    "#ddd2b8"
+   ],
+   [
+    "dulled raspberry",
+    "#a24a66"
+   ]
+  ],
+  "kit": "a long, heavy wooden billiard cue with a thick brass butt",
+  "variant": "brass-butted billiard cue",
+  "disposition": "Charmer",
+  "before": "A billiard hustler who charmed rich nobles out of fortunes",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a heavy brass-butted billiard cue",
+  "keepsake": "",
+  "work": "Gladiator: charms the crowd with a smile, then trips and strikes fighters with her cue"
+ }
+}

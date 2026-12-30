@@ -28,3 +28,8 @@ C = {
 "Monster under a bed": ("A small white bed with two glowing eyes in the dark under it. Two long furry blue arms shoot out from there with grabbing claws.", "Only two furry blue paws lie limp under the edge of the small white bed. The glowing eyes are gone.", .8, "figure"),
 "Wall of giant pillows": ("A high wall of giant white pillows, piled up tightly between two marble columns.", "The wall of pillows has a wide gap in it, with white feathers all around it.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Enchanted sleeper": ('A beautiful elf woman with long black hair, in a long white nightgown, fast asleep on a stone bed, a veil of pink mist lying over her.', 'The elf woman with long black hair, in a long white nightgown, sits on the edge of the stone bed, stretching both arms and smiling. The mist is gone.', 0.7),
+ "Dream thief": ('A sly dragonkin man, lean and handsome, in a dark blue robe, stuffing small glowing pink dreams into a big white pillowcase. He is plainly a man of about forty: a long face with a square jaw and stubble, narrow eyes and lines beside the mouth, broad shoulders.', 'The dragonkin man in the dark blue robe sits there grumpily, tied up in the white pillowcase to his waist, his hands roped together. He is plainly a man of about forty: a long face with a square jaw and stubble, narrow eyes and lines beside the mouth.', None),
+}

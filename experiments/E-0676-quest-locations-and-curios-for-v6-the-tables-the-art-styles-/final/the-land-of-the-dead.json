@@ -213,7 +213,17 @@
     "Ticket hall",
     "Hall of names"
    ],
-   "after": "She sits there laughing with her arms wide open, the torn ticket at her feet."
+   "after": "She sits there laughing with her arms wide open, the torn ticket at her feet.",
+   "other": {
+    "sex": "man",
+    "name": "Man who is not dead",
+    "concept": "A rosy wolfkin man in travel leathers on a white bench, the ticket of the dead in his hand and a furious face.",
+    "skills": [
+     "feels his pulse and tells everyone that he is alive",
+     "finds the mistake with his name in the list of the dead"
+    ],
+    "after": "He sits there laughing with his arms wide open, the torn ticket at his feet."
+   }
   },
   {
    "name": "Soul catcher",
@@ -238,7 +248,17 @@
     "Lantern road",
     "Cave of soul jars"
    ],
-   "after": "She kneels there sulking, her arms and wrists bound by a string of shining lanterns, and the jars are open and empty."
+   "after": "She kneels there sulking, her arms and wrists bound by a string of shining lanterns, and the jars are open and empty.",
+   "other": {
+    "sex": "man",
+    "name": "Soul catcher",
+    "concept": "A grinning elf man in a dark hooded cloak, kneeling beside a heap of lantern strings and stuffing little crying ghosts into glass jars.",
+    "skills": [
+     "makes the lantern strings wind themselves around him",
+     "roars at him to let the souls go, and ties him up"
+    ],
+    "after": "He kneels there sulking, his arms and wrists bound by a string of shining lanterns, and the jars are open and empty."
+   }
   },
   {
    "name": "Piece of the black sky",

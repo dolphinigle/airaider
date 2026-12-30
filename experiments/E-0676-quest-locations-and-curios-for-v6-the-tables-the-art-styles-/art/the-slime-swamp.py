@@ -28,3 +28,8 @@ C = {
 "Slime with bear trap": ("A fat green slime with an iron bear trap for a mouth, its toothed jaws wide open to snap.", "The iron trap has snapped shut on top of the slime, which looks very surprised.", .8),
 "Curtain of slime": ("A thick curtain of green slime hanging between two dead trees, down to the ground.", "The curtain of slime hangs in two halves, roped back to the two trees, a wide way between them.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman stuck in mud": ('A strong orc man in a linen shirt, with a basket of herbs on his back, stuck up to his hips in a low mound of green mud and stretching out both arms.', 'A strong orc man in a linen shirt and trousers stands barefoot beside a low mound of green mud and laughs, green up to his hips.', 1.0),
+ "Plank thief": ('A sly, lean man with dark curls, in high boots, sitting on a stack of stolen planks beside a thick wooden post, a crowbar and pulled nails in his hands.', 'A lean man with dark curls, in high boots, stands tied to a thick wooden post with thick rope, his hands bound and his face sour, a stack of planks at his feet.', 1.2),
+}

@@ -28,3 +28,8 @@ C = {
 "Crab in a boat": ("A giant red crab wearing an old wooden rowing boat upside down as its shell, snapping one huge claw low above the ground.", "The upturned boat sits flat on the ground, only the tips of the crab's legs showing under its edge.", 1.1),
 "Wall of eggs": ("A high wall of grey eggs as big as barrels, piled up between two tall rocks.", "The grey eggs lie in two neat heaps at the two tall rocks, with a wide path between them.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Cook in an egg": ("A tall, strong orc woman with a thick black braid, in a shirt and white cook's apron, stuck up to her chest in a giant cracked egg and struggling, with yolk in her hair.", "A tall, strong orc woman in a shirt, trousers and white cook's apron stands laughing among the broken shells, wiping the yolk out of her thick black braid.", 1.3),
+ "Egg thief": ("A sly, handsome man with black curls in a yellow fisherman's coat, sitting beside a big open herring barrel and polishing a stolen blue egg as big as a pumpkin.", 'A man with black curls sits in the herring barrel, only his sour face and his roped hands looking out over its edge, a herring on his head.', 1.1),
+}

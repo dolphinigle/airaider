@@ -221,7 +221,17 @@
     "Street turned canal",
     "Row of houseboats"
    ],
-   "after": "He stands on his stool with a proud smile, the life ring over his shoulder and both thumbs up."
+   "after": "He stands on his stool with a proud smile, the life ring over his shoulder and both thumbs up.",
+   "other": {
+    "sex": "woman",
+    "name": "Swimming teacher",
+    "concept": "A dragonkin woman in a striped bathing suit with a life ring, sitting on a stool, without pupils since the sharks came.",
+    "skills": [
+     "tells her that the company has many heroes who cannot swim",
+     "asks for a lesson and learns so fast that she is proud again"
+    ],
+    "after": "She stands on her stool with a proud smile, the life ring over her shoulder and both thumbs up."
+   }
   },
   {
    "name": "Smuggler in a wide skirt",
@@ -247,7 +257,17 @@
     "Brick warehouse"
    ],
    "after": "She stands there in striped trousers, the hoops of her skirt tight around her arms, her wrists tied and her nose in the air.",
-   "classic": "smuggler"
+   "classic": "smuggler",
+   "other": {
+    "sex": "man",
+    "name": "Smuggler in a wide cloak",
+    "concept": "A sly elf man in an enormous round cloak on hoops, looking over his shoulder and stuffing stolen clocks, hams and silver spoons under it.",
+    "skills": [
+     "pulls the right cord, and the hoops of the cloak snap shut around him",
+     "roars that this is a search, and in his fright he snaps the hoops shut around himself"
+    ],
+    "after": "He stands there in striped trousers, the hoops of his cloak tight around his arms, his wrists tied and his nose in the air."
+   }
   },
   {
    "name": "Silver swordfish",

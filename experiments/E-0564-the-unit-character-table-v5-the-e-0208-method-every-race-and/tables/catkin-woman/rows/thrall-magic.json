@@ -47,50 +47,6 @@
   "kind": "thrall",
   "group": "thrall-magic",
   "job": "Magic (top skill of a combat thrall: a gladiator)",
-  "id": "thrall-magic-2",
-  "name": "Catkin stone-mage thrall",
-  "archetypeFamily": "stoic warrior",
-  "twist": "A crushed catkin stone mage who once held a mountain pass and now raises walls on command.",
-  "personality": "silent, worn down, obedient, dignified",
-  "expression": "a still, weary face with lowered, distant eyes",
-  "face": "a strong, handsome adult woman's face with dark brown skin, high wide cheekbones, a broad nose, a square jaw and full, closed lips; dark grey hair in short thick twists falling to the cheekbones; granite-grey cat ears tilted low; dim amber eyes with slit pupils",
-  "body": "toned",
-  "bodyText": "a tall, powerful, toned build with firm shoulders, defined arms and strong thighs; dark brown skin dusted with pale stone powder; a heavy, drooping granite-grey tail",
-  "mark": "",
-  "heightCm": 178,
-  "clothingFamily": "",
-  "clothingSubtype": "cord-bound sleeveless tunic",
-  "clothes": "a rough rock-grey sackcloth tunic, sleeveless and high-necked, bound snug to the body with flat dust-beige cloth cord crossed over the front, its armholes ragged; a heavy clay-red split skirt with a torn hem over close, patched rock-grey leggings; bare feet",
-  "palette": [
-   [
-    "rock grey",
-    "#797a78"
-   ],
-   [
-    "clay red",
-    "#95604d"
-   ],
-   [
-    "dust beige",
-    "#c1b296"
-   ]
-  ],
-  "kit": "a fist-sized carved stone cut with plain spiral grooves, small pebbles floating round it",
-  "variant": "carved stone",
-  "work": "Mining: miner, splits a slab of grey stone along its seam with hammer and wedge",
-  "disposition": "Broken will",
-  "before": "A battle mage who guarded a mountain pass",
-  "clothesKind": "rags",
-  "ragsCut": "fitted",
-  "restraintWeight": "heavy",
-  "restraint": "A broad flat band of rough dark iron circles her neck, an iron cuff on each wrist is chained up close to the collar so her flexed arms stay high at her chest, and an iron fetter on each ankle is joined to the other by a short chain.",
-  "jobPiece": "fist-sized carved stone",
-  "keepsake": ""
- },
- {
-  "kind": "thrall",
-  "group": "thrall-magic",
-  "job": "Magic (top skill of a combat thrall: a gladiator)",
   "id": "thrall-magic-3",
   "name": "Catkin lightning-mage thrall",
   "archetypeFamily": "earnest hard worker",

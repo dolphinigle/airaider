@@ -28,3 +28,8 @@ C = {
 "Grabbing washing": ("A washing line between two posts, its wet shirts and long underpants alive, grabbing wildly with their empty sleeves and legs.", "The shirts and long underpants hang still on the line between the two posts, dripping quietly.", 1.9),
 "Angry landlady": ("A broad orc woman in hair curlers and a flowered apron, holding her broom crosswise before a narrow closed iron gate. She scowls.", "She holds the iron gate wide open with a smile, her broom leaning on the post.", 1.7),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Retired assassin": ('A handsome, lean man with swept-back silver hair and a short beard, in worn black leathers, lying bored in a deck chair, six daggers stuck in the tomato pot beside him. He waves eagerly.', 'A lean, silver-bearded man in worn black leathers sits up in the deck chair with a sharp smile, all six daggers back in his belt.', None),
+ "Cat burglar": ('A catfolk woman in tight black clothes and a dark red headscarf, sitting on the edge of a wide brick chimney. Grinning, she empties a jewel box into her sack. She is plainly a woman of about forty: a long face with strong cheekbones and chin, narrow eyes and laugh lines, a tall, grown-up build.', 'The catfolk woman in tight black clothes and a dark red headscarf is stuck in the brick chimney up to her chest, her hands roped together, with soot on her nose and a sour face. She is plainly a woman of about forty: a long face with strong cheekbones and chin, narrow eyes and laugh lines.', 1.6),
+}

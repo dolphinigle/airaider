@@ -213,7 +213,17 @@
     "Giant wheel yard",
     "Plain of wheel tracks"
    ],
-   "after": "She stands with one foot on the broken yoke, grinning and rolling her free shoulders."
+   "after": "She stands with one foot on the broken yoke, grinning and rolling her free shoulders.",
+   "other": {
+    "sex": "man",
+    "name": "Man under a yoke",
+    "concept": "A tall muscular dragonkin man with a heavy ox yoke on his shoulders, sitting in the dust and glaring.",
+    "skills": [
+     "knocks the pegs out, and the yoke falls apart",
+     "asks if he really wants to pull for others, and he breaks it himself"
+    ],
+    "after": "He stands with one foot on the broken yoke, grinning and rolling his free shoulders."
+   }
   },
   {
    "name": "Wheel thief",
@@ -239,7 +249,17 @@
     "Giant wheel yard"
    ],
    "after": "He is tied to the spokes of the wheel by his wrists and ankles, arms spread, looking very annoyed.",
-   "classic": "tied to a wagon wheel"
+   "classic": "tied to a wagon wheel",
+   "other": {
+    "sex": "woman",
+    "name": "Wheel thief",
+    "concept": "A masked wolfkin woman in dark clothes, sneaking away with a huge stolen wagon wheel in both arms.",
+    "skills": [
+     "offers to help her with the wheel, and ties her to it",
+     "roars at her to stay right where she is"
+    ],
+    "after": "She is tied to the spokes of the wheel by her wrists and ankles, arms spread, looking very annoyed."
+   }
   },
   {
    "name": "Blue lizard hide",

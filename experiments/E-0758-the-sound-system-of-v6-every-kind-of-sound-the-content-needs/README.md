@@ -2,11 +2,11 @@
 id: E-0758
 title: The sound system of v6: every kind of sound the content needs, and one burn for all weapons against one for each
 date: 2026-12-30
-status: running
+status: done
 type: lab
 question: Which closed lists let every sound of the content be put together, and does an element need its own sound for each kind of blow?
-verdict:
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: Yes, 174 effects, 148 ambience sounds and the layers of an attack cover all 20,907 things; all 463 recordings are made, unheard. An element needs its own sound for each of five kinds of hit.
+decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -80,7 +80,16 @@ The page, tabs Demo and The system: https://claude.ai/artifact/NPi2mm6FmUbRP1L5c
 4. **To make** (12, and what nothing free fits): built from others first; a paid service (FT-180) only on the designer's word.
 5. **Into the game:** Ogg in the assets repo (`v6/sound`), one table name → file, takes and how it plays; the build check that every listed name has one.
 
-**The first group of 20 is up (30 December):** the tab "Recordings" of the page above; **the designer trusts the choice and won't listen first (point 3961): all the rest is cut now**, what is missing goes on their download list. How it is made:
+**DONE, 30 December: all 463 sounds are cut, measured and filed**, 990 files, 33 MB, in the assets repo `v6/sound/<pool>/`, pools `effect`, `ambience`, `start`, `blow`, `struck`, `along`, `air`, `element`. **`sounds.json` there is the table:** name → files, how it plays, loop, seconds, what it should be like, made of which recordings, their licences. The designer trusts the choice and doesn't listen first (point 3961): **nobody has heard them.**
+
+- **The designer's packs** (30 December): 23 downloads from BigSoundBank, about 260 sounds; kept whole, by theme, with `CONTENTS.txt` in `airaider-assets/sound/bigsoundbank-packs/` and on Drive (set `bigsoundbank-packs`): **look there first when a sound is wanted.** What the cuts use is `raw/lib/sound/by-hand/NNNN name.wav` (the number is the page: `https://bigsoundbank.com/sNNNN.html`; every page read whose sound is used says "Free and Royalty Free"). From them: cows, gulls, owls, cat, horses, goats and sheep, hens, scissors and shears, saws, ropes, kitchen knives, whetstone, creaking wood, and a music box playing our own tune on real notes. **Not used on purpose:** 0465, a music box with "White Christmas": the song is under copyright. The hymns of its church services were not taken either (whose songs they are is unknown). A swap that the ear model liked less than the old take was undone (bow, banners, rope whip, lockpick, juggling). Second round, for what was made with code: jaw harp (real ones, their "Boing cartoon"), pigeons (a dove in the dawn recording 0222, from second 59.6, its low notes only), the choir (`synth.py` `sung`: one man's six long notes, 3033 to 3038, laid into our own chords), wings, corks, cracking ice.
+- **The elephant is built** (`eleph.py`: a bent trumpet over a beast's growl); a real one would be https://freesound.org/s/437949.
+- **To cut one again:** `raw/ears/venv/bin/python cut.py NAME`, `measure.py`, `store.py put`, `python3 store.py check`, commit the assets.
+- **How sure:** by the ear model about 300 fit clearly, 125 likely, 40 it doubts; of those 40 the files are what their names say (a rope, a cloth, a click: it knows such small sounds badly). First to replace when one sounds wrong in play: the elephant (built from a trumpet), the lockpick, the bow string, a knife through rope or something soft.
+- **Chosen by the model alone, about 100 of 322 were plainly wrong with a good mark** (a red deer for cows, a door knock for floorboards): every pick was read by name and given a recipe by hand where it was not what it says.
+- **To change one sound:** its line in `recipes.py` (the last one of a name counts), then the commands above.
+
+How it is made:
 - `recipes.py`: what each sound should be like and the files to look in; `cut.py`: finds the separate acts in each file, scores them and cuts up to three takes, or the steadiest stretch as a loop; `listen.py`: the tab, built by E-0757 `page.py`.
 - **Claude cannot hear, so a small model listens** (`ears.py`: CLAP, runs here in `raw/ears/venv`): how well a recording fits a text. It knew frying, thunder, a snake and a harp at once and missed a bell: a help for choosing, no judge. `index` and `find 'text'` search the whole library by sound.
-- **Where recordings may come from** (checked 30 December): our archive on Drive (3,564 files), Kenney. **BigSoundBank asks AI helpers not to fetch its audio files** (its robots.txt and ai.txt), though the sounds stay free to use: what we still lack goes on one list of links, the designer adds them to the favourites of a free account and gets one zip. The Sonniss download server (whose list of 7,145 more recordings is E-0405 `sonniss-cd.tsv`) now stops programs with a check too: the designer's browser can still fetch the bundles.
+- **Where recordings may come from** (checked 30 December): our archive on Drive (3,564 files), Kenney, the US National Park Service's sound libraries (public domain, credit wished; the wolves). **BigSoundBank asks AI helpers not to fetch its audio files** (its robots.txt and ai.txt), though the sounds stay free to use: what we still lack goes on one list of links, the designer adds them to the favourites of a free account and gets one zip. The Sonniss download server (whose list of 7,145 more recordings is E-0405 `sonniss-cd.tsv`) now stops programs with a check too: the designer's browser can still fetch the bundles.

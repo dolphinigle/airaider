@@ -28,3 +28,8 @@ C = {
 "Statue with burning swords": ("A bronze statue of a dragonkin man with four arms on a low block, swinging four burning swords in turn.", "The bronze statue stands still with its four arms hanging down, four broken, cold swords at its feet.", 1.9, "figure"),
 "Dragon mouth door": ("A door like a giant black stone dragon head, its jaws closed tightly, a red glow between its teeth.", "The black stone jaws stand wide open like a doorway, the way leading through between the teeth.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Limping fire dancer": ('A handsome, lean wolfkin man in wide red dancing trousers and a short open waistcoat, sitting on a drum and blowing on his burnt bare foot.', 'A lean wolfkin man in wide red dancing trousers and a short open waistcoat stands on tiptoe beside a drum, a neat white bandage on his foot, both arms high in the air.', None),
+ "Praying fire priest": ('A graceful dragonkin woman in a long red robe, kneeling with closed eyes before a small bowl of glowing coals, iron shackles at her belt.', 'A graceful dragonkin woman in a long red robe kneels before a small bowl of glowing coals with open eyes and a stony face, shackled hand and foot with iron shackles.', None),
+}

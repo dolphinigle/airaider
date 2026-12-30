@@ -28,3 +28,8 @@ C = {
 "Stone hammer guard": ("A stone guard beating a huge stone hammer down on a cracked stone plate, chips flying.", "The hammer lies on the cracked plate, and the stone guard leans on it without moving.", 1.5),
 "Gate with four levers": ("A thick stone gate, shut between two posts, a machine of four big iron levers built onto one post.", "All four iron levers point down, and the stone gate stands wide open between its posts.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Explorer in the ice": ('A dragonkin woman, slender and beautiful, in a long fur-trimmed coat, frozen inside a big clear block of ice, only one waving hand sticking out.', 'A dragonkin woman in a long fur-trimmed coat stands in a puddle with a few bits of ice around her boots, dripping wet, laughing and waving with both hands.', 1.2),
+ "Climber with a chisel": ('A beautiful elf woman of about forty with a long silver-blonde braid, red lips, high cheekbones and an hourglass figure in a snug quilted climbing jacket, with a coil of rope and a bulging sack. She glances around guiltily as she chisels silver stars out of a stone block.', 'The beautiful elf woman of about forty with the long silver-blonde braid, red lips and high cheekbones, in the snug quilted climbing jacket, sits sour-faced beside the stone block, arms and all wound into her own rope from her shoulders to her knees.', None),
+}

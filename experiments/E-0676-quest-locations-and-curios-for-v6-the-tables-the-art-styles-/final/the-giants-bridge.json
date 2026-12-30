@@ -220,6 +220,16 @@
     "before": "a grown, slim, wiry elf man with long pointed ears and short curly red hair, in a tight costume of red and yellow diamonds with small bells, sitting on a thick coil of brown rope as high as a stool, whose torn, frayed end he holds in one hand. A very long, thin balancing pole lies across his knees, and he looks very disappointed.",
     "after": "the same man with the same face, hair and costume, balancing on the toes of one foot on top of the same coil of rope, the other leg stretched out behind him, the long pole held level in both hands, laughing."
    },
+   "other": {
+    "sex": "woman",
+    "name": "Tightrope walker",
+    "concept": "A slim elf woman in a bright costume, sitting on a coil of torn rope with a long balancing pole, looking very disappointed.",
+    "skills": [
+     "joins the torn rope with a knot that will hold",
+     "tells her that the company needs somebody who is afraid of no height"
+    ],
+    "after": "She stands on one toe on the coil of rope, the pole in both hands, and laughs."
+   },
    "height": null
   },
   {
@@ -246,7 +256,17 @@
     "Shops on the bridge"
    ],
    "after": "He sits locked in the giant stocks, both feet in one hole and both hands in the other, his paper hat over his eyes.",
-   "classic": "stocks"
+   "classic": "stocks",
+   "other": {
+    "sex": "woman",
+    "name": "False toll collector",
+    "concept": "A smug woman in a homemade paper uniform hat, counting coins on the bench of a pair of wooden stocks made for giants.",
+    "skills": [
+     "roars at her until she puts herself in the stocks",
+     "plays a simple farmer, until she proudly shows how the stocks work"
+    ],
+    "after": "She sits locked in the giant stocks, both feet in one hole and both hands in the other, her paper hat over her eyes."
+   }
   },
   {
    "name": "Shining bridge stone",

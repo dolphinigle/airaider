@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: [Water theatre, Siren rocks]
   after: He stands on the stone and sings at the top of his voice, the scarf thrown off and one arm in the air.
+  other:
+    sex: woman
+    name: "Bard without a voice"
+    concept: "A catfolk woman with a lute and a scarf around her neck, hoarse from trying to sing like a siren, sitting on a stone."
+    skills:
+    - "paints her sore throat with a healing syrup"
+    - "brews her hot lemon with a lot of honey"
+    after: "She stands on the stone and sings at the top of her voice, the scarf thrown off and one arm in the air."
 - name: False mermaid
   concept: A big orc man in a wig of seaweed and a sewn fish tail, lying on a flat rock with a bag of stolen combs.
   kind: person
@@ -109,6 +117,14 @@ curios:
   holds: [captive]
   rooms: [Smooth white rocks, "Mermaids' hairdressing grotto"]
   after: He sits there with roped hands and a crooked wig, his own fish tail pulled up to his armpits and tied with a cord.
+  other:
+    sex: woman
+    name: "False mermaid"
+    concept: "A big orc woman in a wig of seaweed and a sewn fish tail, lying on a flat rock with a bag of stolen combs."
+    skills:
+    - "roars at her, and she cannot run away in her tail"
+    - "jumps on her, for she cannot run away in her tail"
+    after: "She sits there with roped hands and a crooked wig, her own fish tail pulled up to her armpits and tied with a cord."
 - name: Rack of mermaid hair
   concept: A wooden rack with thick, long locks of shining blue-green mermaid hair hanging on it like yarn, as strong as steel.
   kind: thing

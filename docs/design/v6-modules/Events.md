@@ -1,6 +1,6 @@
 # Events
 
-*On paper, before any code (E-0752). What a page holds: [README.md](README.md). Where a line and [v6-rules.md](../v6-rules.md) disagree, the rules win. "v5 `x`" means a file in `v5/src/engine`; "`P.x`" a key in its `params.ts`; "the list" is `experiments/E-0553-*/table/final`, counted by hand for this page. A bare number is a point of D-1103.*
+*On paper, before any code (E-0752). What a page holds: [README.md](README.md). Where a line and [v6-rules.md](../v6-rules.md) disagree, the rules win. "v5 `x`" means a file in `v5/src/engine`; "`P.x`" a key in its `params.ts`; "the list" is `experiments/E-0553-*/table`, counted anew on 31 December. A bare number is a point of D-1103.*
 
 Uses: all modules above it in the foundations' table.
 
@@ -12,9 +12,9 @@ Every week the newspaper brings one kind of news: what must come (raiders, debt 
 
 | Part or table | Fields | Why it is kept |
 |---|---|---|
-| `Queue` (by number) | the event, or the group it is drawn from; who and what it is about (faction, second faction, tier, epithet, unit); the week it came in | waits for weeks |
-| `Shown` (by number) | week, event, which of its stories, cast (`A`, `B`), faction, good; what it did, in amounts | "not again for 20 weeks"; the paper and the Library's Journal chapter |
-| `Running` (by number) | the effect, whom or what, how much, from week, to week | bonuses that hold for the week |
+| `Queue` (by number) | the event, or the group it is drawn from; who and what it is about (faction, second faction, tier, epithet, unit, the two who marry, the row of a child); the week it came in; to the front or not (the player's own wedding). In order: those to the front, then by week, then by rule 2's order of kinds, then by number | waits for weeks |
+| `Shown` (by number) | week, event, which of its stories, cast (`A`, `B`, and `C` for a child's name), faction, good, land; what it did, in amounts | "not again for 20 weeks"; the paper and the Library's Journal chapter |
+| `Running` (by number) | the effect, whom or what (a unit, a group, a building, a need, this week's quest), how much, from week, last week | bonuses that hold for some weeks. What lies on the quests of the board (Blood Moon, a land in danger, a bounty ...) stands in Quests' `QuestConditions`, not here |
 | `Threats` (by number) | kind (raid, debt, escape), who, the quest card's id, last week, how it ended | the card is Quests'; what follows is here |
 | `Clocks` (part) | the week the next raid comes, or none; the week of the last escape | thrown once, then waits |
 
@@ -51,6 +51,8 @@ Every week the newspaper brings one kind of news: what must come (raiders, debt 
 | `FirstReady` | Factions | that first time; `mayraid` |
 | `RelationBrews`, `RelationDue`, `RelationOver` | Factions | brewing, start, end |
 | `EpithetEarned`, the first of its kind in this game | Epithets | that epithet's event |
+| `WeddingDue` | Relations | the wedding of these two, by their two peoples (45); the player's own to the front of the queue. Effect `Marry` |
+| `PregnancyDue`, `BirthDue`, `BirthdayDue`, `ReturnDue` | Relations | that event, by the peoples rule 10 names. Effect `ChildGoesOn` |
 | `QuestGone` | Quests | a threat's card was won, lost or left |
 
 ## 6. Numbers others may raise
@@ -63,10 +65,10 @@ Every week the newspaper brings one kind of news: what must come (raiders, debt 
 
 | Effect | Whose `Stat` | Limits |
 |---|---|---|
-| a building's output | Work's `GoodsMade`, whom = the building; at a building that makes no goods its `Effectiveness` | never below −100% or above +300% |
+| a building's output | Work's `OutputTimes`, whom = the building: any building where people work (a farm, the Embassy, the Inn ...). It multiplies what comes out after Effectiveness; it is never added to Effectiveness (D-1103 point 3985) | never below −100% or above +300% |
 | somebody's work | Work's `UnitWork`, whom = one, two, mercs, thralls, squad, guards, everybody | the same |
 | a need free, slower, faster | Needs' `Takes`, whom = mercs or thralls; free: Needs' `MeetFree` | not below 0 |
-| a quest's pay; stronger foes for more pay | Quests' `QuestGold`; `FoeHp` and `Reward` | the card is dealt with it |
+| the pay of this week's quest; its foes stronger for more pay | Quests' `QuestGold`; `FoeHp` and `Reward`, whom = the quest the squad goes on, whichever it is | one week |
 
 ## 7. Worked out
 
@@ -76,14 +78,15 @@ Every week the newspaper brings one kind of news: what must come (raiders, debt 
 | `RaidClockRuns`, `MayRaid` | rules 15, 19 |
 | `EscapeOpen` | rule 20 |
 | `QueueLength` | for tests; the player isn't told what waits *(Claude's)* |
-| `Fits(event)` → who could be `A`, `B`, which faction, which good | its conditions |
+| `Fits(event)` → who could be `A`, `B`, which faction, which good | rule 9 |
+| `Weight(event)` | rule 8: the field `weight` of its row, 1 where there is none |
 
 ## 8. In the week
 
 | Step | What | After | Dice |
 |---|---|---|---|
 | `ThreatsSettled` (end of the week) | a card won, lost, or left on its last week: rules 16 to 21 | the quest is home, wages paid | no |
-| `RunningOver` | effects whose last week this was go | all that read them | no |
+| `RunningOver` | effects of `Running` whose last week this was go | all that read them | no |
 | `ThreatsComing` (next week) | raid clock, debt collectors, escapes | the new week began; Factions, Prestige and escapes' numbers stand | yes |
 | `EventsCome` | rule 1; each does what it does, at once | `ThreatsComing`; before Quests deals its board and Trade its requests | yes |
 
@@ -93,57 +96,66 @@ Every week the newspaper brings one kind of news: what must come (raiders, debt 
 
 | Table | Rows today | Fields |
 |---|---|---|
-| `four.jsonl` | 5,759: 61 must, 355 queued, 5,343 random | id, slot, star, good or bad, conditions (`when`), effects (`does`), four stories |
-| `one.jsonl`, queued part | 369: epithets, brewing and others | the same with one or two stories |
-| `fame.jsonl` | 342: tiers 2 to 20 × 9 countries × kind faction or other | tier, country, stories |
-| `one.jsonl`, small news | 747 | **Records'**, not here |
+| `final/four.jsonl` | 6,519: 61 must, 355 queued, 6,103 random | id, slot, star, good or bad, conditions (`when`), effects (`does`), four stories; `weight` *(comes with the import, rule 8)* |
+| `category.jsonl` | 578, all random, written and drawn (4020); not in `four.jsonl` yet. Then 6,681 random ones | the same |
+| `final/one.jsonl`, queued part | 369: epithets, brewing and others | the same with one or two stories |
+| `family/*.jsonl` | being written and drawn (4020, 4022, 4025), queued, not in the list yet: 594 events with 972 stories (4028): pregnancy 162 stories, birth 153, first birthday 153, return 324, wedding 180 | id, which story, title, text, faces |
+| `final/fame.jsonl` | 342: tiers 2 to 20 × 9 countries × kind faction or other | tier, country, stories |
+| `final/one.jsonl`, small news | 747 | **Records'**, not here |
 | Sizes by star | below | today in v5 `data/events-list.json` |
 
-A story: who it is written for (men, women, both; `A` and `B` a man or a woman), title, text, picture, each one's face. **Cast:** none (whole company), `A`, or `A` and `B`; each a merc or a thrall. (No captive, 1632.)
+A story: who it is written for (men, women, both; `A` and `B` a man or a woman), title, text, picture, each one's face. **Cast:** none (whole company), `A`, or `A` and `B`; each a merc or a thrall. A captive only in the five escapes (`e0059`, `e1045`, `e2496`, `e3853`, `e5104`); never in a random event (1632). **A story may be marked `off`** with the reason: it never comes again (4011), but stays in the list with its picture. Today one: the fourth of `e6501`, a wedding of two thralls.
 
-**The conditions these rows use** (0 to 6 a row, mostly 1 to 4). They are the words of the shared language; the number is how often.
+**The conditions these rows use** (0 to 6 a row, mostly 1 to 4). They are the words of the shared language; the number is how often, the 578 included.
 
 | Word in the list | Asks | Values | Word in v6, and its owner |
 |---|---|---|---|
-| `kind` 4,941 | what `A`, `B` is | merc, thrall | Units `StandingIs` |
-| `past` 1,722 | background | 38 | Units `HasBackground` |
-| `personality` 1,179, `temper` 73 | trait | 24, 4 | Units `HasTrait` |
-| `body` 557 | body, looks, type, mark | 26 | Units `HasTrait` |
-| `disposition` 514 | a thrall's | 34 | Units `HasDisposition` |
-| `people` 365, `have_people` 39 | race of `A`; any here | 9 | Units `IsOfPeople`, `PeopleHere` |
-| `job` 418 | works at | 42 buildings | Work `WorksIn` |
-| `life` 183 | in the squad, new here, no work this week, on a loan, in a lesson, has a job; high or low spirits; levelled up, master of a skill, five stars, first kill; badly hurt, knocked down on the quest; a year here, only one of their people; escaped | 18 | Quests `WasInSquad`, `FellOnQuest`; Units `IsNew`, `HereForWeeks`, `JustLevelledUp`, `HasMasteredSkill`, `HasStars`, `IsHurt`, `OnlyOneOfTheirPeople`; Work `HasJob`, `IsAwayFor` (a loan); Training `IsInLesson`; Needs `SpiritsAre`; Epithets `FirstKillJustNow`; own `JustEscaped` |
-| `epithet` 271 | was earned, first time | 106 | Epithets `HasEpithet` |
-| `bond` 110 | `A` and `B` are | friends, best friends, rivals, sworn enemies, lovers, engaged, married, exes, siblings, parent and grown child | Relations `AreTied` |
-| `building` 189, `opens` 24, `switch` 99 | stands, opens now, a toggle is on | 51, 4, toggles | Fort `BuildingStands`, `ToggleIsOn`; own `BuildingJustOpened` |
-| `have_thralls` 52, `many_thralls` 77, `captives_in_training` 47 | | | Units `PeopleHere`; Captives `HoldsCaptives` (in training) |
+| `kind` 6,146 | what `A`, `B` is | merc, thrall | Units `StandingIs` |
+| `past` 2,107 | background | 38 | Units `HasBackground` |
+| `personality` 1,494, `temper` 110 | trait | 24, 4 | Units `HasTrait` |
+| `body` 678 | body, looks, type, mark | 26 | Units `HasTrait` |
+| `disposition` 647 | a thrall's | 34 | Units `HasDisposition` |
+| `people` 458, `have_people` 39 | race of `A`; any here | 9 | Units `IsOfPeople`, `PeopleHere` |
+| `job` 607 | works at | 42 buildings | Work `WorksIn` |
+| `have_skill` 21 | anybody of ours, merc or thrall, knows it; nobody is named | 21 skills | Units `HasSkill`, in anybody |
+| `life` 213 | in the squad, new here, no work this week, on a loan, in a lesson, has a job; high or low spirits; levelled up, master of a skill, five stars, first kill; badly hurt, knocked down on the quest; a year here, only one of their people; escaped | 18 | Quests `WasInSquad`, `FellOnQuest`; Units `IsNew`, `HereForWeeks`, `JustLevelledUp`, `HasMasteredSkill`, `HasStars`, `IsHurt`, `OnlyOneOfTheirPeople`; Work `HasJob`, `IsAwayFor` (a loan); Training `IsInLesson`; Needs `SpiritsAre`; Epithets `FirstKillJustNow`; own `JustEscaped` |
+| `epithet` 271 | was earned, first time | 138: the 106, some by skill or people | Epithets `HasEpithet` |
+| `bond` 143 | `A` and `B` are | friends, best friends, rivals, sworn enemies, lovers, engaged, married, exes, siblings, parent and grown child | Relations `AreTied` |
+| `building` 196, `opens` 24, `switch` 99 | stands, opens now, a toggle is on | 51, 4, toggles | Fort `BuildingStands`, `ToggleIsOn`; own `BuildingJustOpened` |
+| `have_thralls` 46, `many_thralls` 77, `captives_in_training` 58 | | | Units `PeopleHere`; Captives `HoldsCaptives` (in training) |
 | `stock` 47, `gold` 25 | low, high; rich, nearly broke | goods | Stock `RunsLow`, `HasPile`; Needs `IsRich`, `IsNearlyBroke` |
 | `use` 109, `need` 41 | a need is met with this good; goes well or badly | | Needs `GoodIsUsed`, `NeedIs` |
-| `quest` 188, `quest_at` 360, `quest_against` 83 | this week's, won, lost; the place; the enemy | 360, 27 | Quests `QuestWas`, `QuestWasAt`, `QuestWasAgainst` |
-| `season` 204 | | 4 | Calendar `SeasonIs` |
+| `quest` 189, `quest_at` 360, `quest_against` 83 | this week's, won, lost; the place; the enemy | 360, 27 | Quests `QuestWas`, `QuestWasAt`, `QuestWasAgainst` |
+| `season` 240 | | 4 | Calendar `SeasonIs` |
 | `weather` 22 | where this week's quest was | 11 | Quests `QuestWeatherWas` |
 | `day` 29 | holy day, feast, fight night | 3 | own `DayIs`, always true: no such day exists in the game, the event itself says it is one *(Claude's)* |
-| `land` 140, `region` 18 | the fort's land kind, its country | 14, 9 | Factions `LandIs`, `CountryIs` |
+| `land` 174, `region` 18 | the fort's land kind, its country | 14, 9 | Factions `LandIs`, `CountryIs` |
 | `favour` 90, `debt` 9, `envoy` 11 | of faction `f` | hates us, cold, friendly, trusts us, honours us | Factions `LikesUs`, `MayCollect`, `SendsFirstEnvoy` |
 | `relation` 162, `brewing` 60 | between `f` and `g` | six shapes | Factions `InRelation`, `RelationIsBrewing` |
 | `famous` 25 | tier | | Prestige `TierAtLeast` |
 | `raid_coming` 30, `raid_lost` 12 | by whom | 6 raiders | own `RaidIsComing`, `RaidWasLost` |
 
-**The effects** (1,072 rows have none, 54 two, one nine). None names an amount: rule 11 works it out.
+**The effects** (325 rows have none, 66 two, one nine; the 578 included). None names an amount: rules 11 and 12 work it out.
 
 | Word in the list | Does | Word in v6, and its owner |
 |---|---|---|
-| `good` 2,538, `gold` 503 | up or down; one named good | Stock `Gain`, `TakeUpTo` |
-| `work` 679, `output` 101 | a week's work or output, up or down | own `BonusForAWhile` on Work's `UnitWork`, `GoodsMade` or `Effectiveness` |
-| `need` 230 | free, faster, slower | Needs `MeetFree`; own `BonusForAWhile` on Needs' `Takes` |
-| `morale` 453, `terror` 161 | a mood for one, both, mercs, thralls, squad | Needs `GiveMood` |
-| `bond` 203 | become friends, lovers, rivals | Relations `BecomeTied` |
-| `xp` 167, `training` 38 | skill or merc XP; captives' training sooner or later | Units `GiveXp`, Captives `AddObedience` |
-| `recruit` 126, `captive` 98, `relic` 66, `lootbox` 71 | one, unopened | Finds `AddCovered` |
-| `skill_item` 37, `potion` 31 | one | Items `GiveItem` |
-| `quest_pay` 126, `quest_harder` 8 | this week's quest | own `BonusForAWhile` on Quests' `QuestGold`; on `FoeHp` and `Reward` |
+| `good` 2,126, `gold` 708 | up or down; one named good | Stock `Gain`, `TakeUpTo` |
+| `work` 760, `output` 360 | a week's work or output, up or down | own `BonusForAWhile` on Work's `UnitWork` or `OutputTimes` |
+| `need` 636 | free, faster, slower | Needs `MeetFree`; own `BonusForAWhile` on Needs' `Takes` |
+| `morale` 587, `terror` 177 | a mood for one, both, mercs, thralls, squad | Needs `GiveMood` |
+| `bond` 425 | become friends, lovers, rivals | Relations `BecomeTied` |
+| the family events | a wedding; a child's next stage | Relations `Marry`, `ChildGoesOn` |
+| `xp` 201, `training` 39 | skill XP: in the skill the row names, for everybody who knows it (21 rows, `who: skill`), else in the main skill of whoever it names *(main skill: Claude's)*; captives' training sooner or later | Units `GiveXp`, Captives `AddObedience` |
+| `recruit` 162, `captive` 117, `relic` 77, `lootbox` 80 | one, unopened. 36 name the people: a sure lean. 18 name the faction it comes from | Finds `AddCovered` |
+| `skill_item` 62, `potion` 41 | one; 21 name the skill, else thrown | Items `GiveItem` |
+| `quest_pay` 146, `quest_harder` 8 | this week's quest, whichever the squad goes on | own `BonusForAWhile` on Quests' `QuestGold`; on `FoeHp` and `Reward` |
+| `quests_harder` 4 (Blood Moon), `quests_weary` 5 (Dread Fog) | all quests. **Not the same word as `quest_harder`:** the import keeps the two apart | Quests `BeginQuestCondition` |
+| `land_harder` 43, `land_pay` 42 | a land in danger, a land's good week. The row names a kind of land; the game picks one of the map's lands of that kind, never a city, all equally likely *(Claude's)*, and the text names it as `{land}` | the same |
+| `enemy_harder` 36, `enemy_pay` 36 | an enemy on the rise; a bounty on one enemy | the same |
+| `region_favour` 27 | won quests in that faction's region bring extra favour with it | the same; Factions pays (its rule 28) |
+| `faction_quests` 9 | every new card of this week's board comes from that faction | Factions `AllQuestsFrom` |
 | `extra_quest` 82, `raid_quest` 10 | a card beside the board, with a sure reward; a raid's card | Quests `AddCard`, Trade `AddRequest` |
-| `favour` 103, `blueprint` 23, `may_raid` 3 | one faction, any, the country's, all nine | Factions `AddFavour`, `GiveFirst` |
+| `favour` 175, `blueprint` 23, `may_raid` 3 | one faction, any, the country's, all nine | Factions `AddFavour`, `GiveFirst` |
 | `escape` 8 | `A` is gone, a card to catch them | own `Escape` |
 
 ## 10. Rules and tests
@@ -153,18 +165,35 @@ Every worked example is worked out by hand from the code, the list and its numbe
 **Which event comes** (3433)
 
 1. **At the start of the week the first line that gives something wins:** every MUST that is due, together; else the first in the queue; else one at random. *Test:* a raid and an escape due, three in the queue: both are shown, the queue still holds three.
-2. **MUST never waits. The queue is first come, first shown;** what comes in during the same week in this order: a building opens, the Embassy opens, a new tier, a faction's first times, a faction may raid, brewing, start, end, an epithet. *Test:* tier 3 and an epithet in one week: the tier this week, the epithet next.
+2. **MUST never waits. The queue is first come, first shown;** what comes in during the same week in this order: a building opens, the Embassy opens, a new tier, a faction's first times, a faction may raid, brewing, start, end, an epithet, a wedding, a child's event. *Test:* tier 3 and an epithet in one week: the tier this week, the epithet next.
 3. **What an event brings comes with it, never before.** (3435) *Test:* the first gift of the Elves is ready in week 12, two others wait before it: the chest lies in Fortune in week 15, not earlier.
-4. **When its facts are gone by then, it is dropped; what it held is handed over anyway** *(Claude's; "do whatever is simplest", 3435)*.
+4. **When its facts are gone by then, it is dropped; what it held is handed over anyway, but never a wedding or a child's step** *(Claude's; "do whatever is simplest", 3435)*. For these two Relations' `StillDue` is asked. *Test:* a birth waits; the mother leaves: the row is dropped, and the next in the queue is shown that same week.
 5. **In the year's first week (`FirstWeekOfYear`) only a MUST comes.** The queue waits, nothing is thrown. (3419, 3434)
 6. **At random only from Prestige tier 4 on, by the highest tier reached** *(highest: as v5's `reached`)*. (1631)
-7. **After an event that lasts several weeks the next week has no queued and no random one.** (1631) *It acts on those of 3★ and more that rule 12 lets last.*
+7. **After an event that lasts several weeks the next week has no queued and no random one.** (1631) *It acts on those of 3★ and more that rule 12 lets last. Test:* a land is in danger for three weeks from week 30, 4★: week 31 has a MUST or nothing, week 32 an event as usual, so two such things can run beside each other.
 
 **A random one**
 
-8. **Star: 50 / 25 / 12 / 6 / 3% for 1★ to 5★, and 4% nothing. Good 60%, bad 40%.** (`listShares`, `listGood`) Then all of that star and side in an order thrown by dice; the first that fits. None fits: the other side; then a star lower. (v5 `list/fire.ts`) *Test:* 5★ bad and none fits, 5★ good fits: that one.
-9. **It fits when all conditions are true and its cast can be found; and it is not one shown in the last 20 weeks (1★, 2★) or 50 (3★ to 5★).** (`listRepeat`) Also: a good is given only when a building that makes it stands (Work's `CanBeMade`; 1633); something is done to a building, need or job only while it is there (1557); a faction only once the Embassy stands (1579); **two become friends, rivals or lovers only when they are already halfway there** (3863; Relations). *Test:* a 1★ event of week 10 may come again in week 30.
-10. **Which of its four stories: by the sexes of `A` and `B`:** two men the 1st, two women the 2nd, a man and a woman the 3rd, a woman and a man the 4th. **With `A` alone** one other is drawn and counts as `B`; **with nobody** two are drawn. So a man alone gets the 1st or the 3rd. (1586, 1754) Which story of a new tier comes hangs on the country the fort stands in and whether its faction likes us (3322, FT-128).
+8. **Star: 50 / 25 / 12 / 6 / 3% for 1★ to 5★, and 4% nothing. Good 60%, bad 40%.** (`listShares`, `listGood`) **Then every event of that star and side that fits is equally likely, but for its weight** (3984, 3985). No reward is thrown, and no share of rewards kept.
+   - **`weight` stands in the event's row,** 1 or less. Only outliers have less: goods gained or lost come to 25% of the good (bad) events of every star, gold to 15% at 4★ and 5★, "a building makes more, less" and "a land in danger" to theirs ([events.md](../events.md) "Planning new events", 6). An event with two effects has the lower one. `weights.py` works them out from the whole list into `final/weights.json`; it is to be run again whenever the list grows, first for the 578.
+   - *(Claude's)* Built as: all of that star and side in an order thrown by weight; the first that fits. That is the same as weighing only those that fit, and asks few of them. Weights are whole hundredths.
+   - None fits: the other side; then a star lower. (v5 `list/fire.ts`) *Test:* 5★ bad and none fits, 5★ good fits: that one.
+   - *Test:* of good 4★ three fit: gold 0.27, goods 0.21, a recruit 1: they come in 18, 14 and 68 of 100 draws.
+9. **It fits when all conditions are true and its cast can be found; and it is not one shown in the last 20 weeks (1★, 2★) or 50 (3★ to 5★).** (`listRepeat`) Also: a good is given only when a building that makes it stands (Work's `CanBeMade`; 1633); something is done to a building, need or job only while it is there (1557); a faction only once the Embassy stands (1579), also as the enemy of a bounty *(Claude's)*; **two become friends, rivals or lovers only when they are already halfway there** (3863; Relations). *Test:* a 1★ event of week 10 may come again in week 30. **The avatar, their Love Interest and their spouse are never cast in a role marked as romantic** (4001; [E-0767](../../../experiments/E-0767-which-event-roles-are-romantic-so-that-the-player-s-own-char/README.md) `roles.json`: `roles` says which of `A` and `B`, 230 events today; `stories` which stories of five epithet events the avatar never gets: they get another that fits them). The family events have a fixed cast and are not asked. **Whoever is cast as lovers or a couple passes Relations' `MayPair`.** **A cast whose story is `off` doesn't fit:** another cast is tried. Marks and `off` go into the event's row when the list is made into the game's content. *Test:* `e6501` with a female merc and a male thrall never comes, with the other three pairs it does.
+10. **Which of its four stories: by the sexes of `A` and `B`:** two men the 1st, two women the 2nd, a man and a woman the 3rd, a woman and a man the 4th. **With `A` alone** one other is drawn and counts as `B`; **with nobody** two are drawn. So a man alone gets the 1st or the 3rd. (1586, 1754)
+   **The family events** (4011; [family.md](../family.md) "The events"; E-0553 `family_events.py`):
+
+   | | Chosen by | Stories | `A`, `B` |
+   |---|---|---|---|
+   | Pregnancy | people of the father × of the mother | 2, by dice (4022) | father, mother |
+   | Birth | peoples of the father × the mother × the child, 153 (4027) | 1; for a girl or a boy by its row | father, mother |
+   | First birthday | the same three, 153 (4028) | 1 | father, mother |
+   | Return | people of one parent × of the child: of the two parents, one by dice; if one has left, the other (4025) | the same | that parent |
+   | Wedding | the two peoples, in either order | 4, by the sexes, as above | `A` is the one of the event's first people; both of one people: the lower id *(Claude's)* |
+
+   `{C}` is the child's given name: the birth's story says it already, and it exists, since the baby is rolled just before `BirthDue` is told (4032). **At a birth of the avatar's child the opened event has the two name boxes** (Relations' `NameChild`, 4033); `{C}` follows what is typed, in the story and in every line about it. No child is ever cast or stands as a figure. *Test:* an orc man marries an elf woman: event `fw42`, elf and orc; so she is `A`, and the story is the 4th.
+
+   Which story of a new tier comes hangs on the country the fort stands in and whether its faction likes us (3322, FT-128).
 
 **How much**
 
@@ -178,10 +207,15 @@ Every worked example is worked out by hand from the code, the list and its numbe
 | two units' work, each | 15% | 35% | 70% | | |
 | everybody's work | | 6% | 12% | 12%, 2 weeks | 25%, 2 weeks |
 | a need free | | | 1 week | 2 weeks | 4 weeks |
-| a need slower, faster | 0.9, 1.1 | 0.5, 1.5 | times 2 | times 2, 2 weeks | times 2, 4 weeks |
+| a need slower | 0.9 | 0.5 | 0.5, 2 weeks | | |
+| a need faster | 1.1 | 1.5 | 2 | 2, 2 weeks | 2, 4 weeks |
 | the quest's gold | 20% | 40% | 80% | 160% | 300% |
 | one unit's skill XP at level 9 | 24 | 48 | 97 | 200 | 400 |
 | Morale, Terror | 2 or 3 | 2 or 3 | | | |
+| what lies on quests: weeks (3974, 3979) | | 1 | 2 | 3 | 4 |
+| extra favour for each quest won in the region, at level 9 | | 10 | 21 | 43 | |
+
+**How strong** a Blood Moon, a Dread Fog, a land in danger and the like are stands in Quests rule 7; the star only makes them last longer. The extra favour is rule 11's favour of that star *(Claude's; [events.md](../events.md) row 43: "the size is still to set")*. Skill XP for several is shared evenly among them *(Claude's: the star fixes what the event is worth)*. *Test:* 2★ at level 9, four of ours can cook: 12 XP each.
 
 Morale is worth nothing in rule 11's sense (events.md, rows 36 to 38). An unopened recruit, captive, relic or chest has the event's star. Captives' training moves by 1★ 3%, 2★ 6% of C; an extra quest is 2★ or 3★ only.
 13. **Nothing is taken that isn't there:** gold and goods end at 0. (D-0406) *Test:* 26 gold to lose, 10 held: 10 gone. **Never by an event:** Prestige, a finished relic, a wound, a trait, prices, a sale's pay. (events.md "Removed")
@@ -210,23 +244,25 @@ Morale is worth nothing in rule 11's sense (events.md, rows 36 to 38). An unopen
 
 ## 11. Changed from v5
 
-- **None of v5's events** come over (2308); texts are written, never by an AI.
+- **None of v5's events** come over (2308); every event has written texts; with the AI on, it retells them (1484; [Asks.md](Asks.md)).
 - MUST above the queue; in v5 a raid waited for a week without another event.
 - One threat a week: gone.
 - Single "moments" of mercs in the week's end: gone.
 - "Coming up", rumours and the Market shut by an event: not in the new list.
 - The raiders are v6's own six, Greenskins among them (2701).
+- Which event comes: v5 throws the reward first; v6 only star and side, then all alike but for the outliers (3984).
+- Weddings, pregnancy, birth, first birthday and return are events (4001 to 4017).
 
 ## 12. Doesn't fit yet
 
 1. **"On a loan" can't be true when events come** (5 rows). Loans end with the old week, and the new week's aren't given yet. *Smallest mend:* these five ask who was lent out in the week that ended, and Work keeps last week's `Duty` rows one week longer.
 2. **"High spirits" has no measure** (6 rows). No source says from which Morale or Terror on. *Smallest mend:* one number in Needs, set with the texts of those events.
 3. **"This week's quest has stronger foes and pays more" has no size** (8 rows): rule 12 has none, and no source either. To be set at the balancing.
-4. **No event brings Blood Moon, Dread Fog or a land's danger or boon** ([Quests.md](Quests.md) part 12), though they have pictures.
+4. **Two older rows need a look at the import.** `e1647` is a land in danger that names no land ("the plains of the Orc Horde"); the import gives it the land kind *Savanna*, which the Horde's two open plains are; its words fit no other land *(so the pick is held to the Horde's)*. `e5719` (Lustful) has no story left for the avatar: two more are to be written (E-0767). The reading of romantic roles is to be run again for the 578 and the 171.
 5. **The 12 "the raid hit us" stories mostly take gold; some take meat, bread, furniture or armaments.** The rule takes gold only. Mend *(Claude's)*: such a story takes goods of the same worth first, the rest in gold.
 6. **There is no story for a lost fight against debt collectors,** and the raid's stories speak of "this week" while the card stands four. To the todo of the texts.
 
-*(Claude's)* **More than 5,700 rows, asked every week:** they are sorted once by star and side; the order is thrown, then checked one by one until one fits, the rare conditions of each row first. **Hearing can't begin a step,** and the first card of a raid must come with its story: so everything a fact causes waits as a row until `EventsCome`, which asks the owners (Factions' `GiveFirst`, `BeginRelation`, `EndRelation`; Prestige's `GiveTierReward`).
+*(Claude's)* **More than 6,600 random rows, asked every week:** they are sorted once by star and side; the order is thrown, then checked one by one until one fits, the rare conditions of each row first. **Hearing can't begin a step,** and the first card of a raid must come with its story: so everything a fact causes waits as a row until `EventsCome`, which asks the owners (Factions' `GiveFirst`, `BeginRelation`, `EndRelation`; Prestige's `GiveTierReward`).
 
 ## 13. Questions for the designer
 

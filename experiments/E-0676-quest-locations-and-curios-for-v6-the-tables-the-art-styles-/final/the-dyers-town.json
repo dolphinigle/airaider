@@ -221,7 +221,17 @@
     "Foamy washhouse",
     "Red fountain square"
    ],
-   "after": "She stands in front of the washing with a big grin, flexing one arm, a wet sock on her head."
+   "after": "She stands in front of the washing with a big grin, flexing one arm, a wet sock on her head.",
+   "other": {
+    "sex": "man",
+    "name": "Strong washerman",
+    "concept": "A tall man with mighty arms, sunk up to his chest in a mountain of wet washing and stretching out one hand for help.",
+    "skills": [
+     "pulls him out with one strong heave",
+     "tells him that such arms are wasted on washing, and he fights his way out"
+    ],
+    "after": "He stands in front of the washing with a big grin, flexing one arm, a wet sock on his head."
+   }
   },
   {
    "name": "Vain cloth thief",
@@ -247,7 +257,17 @@
     "Street of long cloths"
    ],
    "after": "He stands wrapped in the violet cloth from his neck to his ankles, his hands tied inside it, with an offended face.",
-   "classic": "wrapped in own curtain or flag"
+   "classic": "wrapped in own curtain or flag",
+   "other": {
+    "sex": "woman",
+    "name": "Vain cloth thief",
+    "concept": "A dragonkin woman posing with a stolen violet cloth as a cloak, a heap of other stolen cloths at her feet.",
+    "skills": [
+     "asks to paint her in noble folds, and wraps her up while she poses",
+     "creeps up behind her and winds the cloth tightly around her"
+    ],
+    "after": "She stands wrapped in the violet cloth from her neck to her ankles, her hands tied inside it, with an offended face."
+   }
   },
   {
    "name": "Rainbow sheep",

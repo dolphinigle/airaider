@@ -215,7 +215,17 @@
     "Tea party lawn",
     "Tulip street"
    ],
-   "after": "He sits on the small table as big as anybody else, laughing, the teacup in his hand."
+   "after": "He sits on the small table as big as anybody else, laughing, the teacup in his hand.",
+   "other": {
+    "sex": "woman",
+    "name": "Woman in a teacup",
+    "concept": "A tiny woman in adventurer's clothes, no bigger than a hand, sitting crossly in a teacup on a small table.",
+    "skills": [
+     "mixes her a drink that makes her grow",
+     "knows which of the fairies' cakes makes people big again"
+    ],
+    "after": "She sits on the small table as big as anybody else, laughing, the teacup in her hand."
+   }
   },
   {
    "name": "Butterfly thief",
@@ -240,7 +250,17 @@
     "Butterfly stables",
     "Giant daisy meadow"
    ],
-   "after": "She stands with her own net pulled over her down to her elbows, her wrists roped to its handle and her ears flat."
+   "after": "She stands with her own net pulled over her down to her elbows, her wrists roped to its handle and her ears flat.",
+   "other": {
+    "sex": "man",
+    "name": "Butterfly thief",
+    "concept": "A sly wolfkin man in a black mask, creeping along with a huge butterfly net, big jars on his belt crammed with stolen glowing butterflies.",
+    "skills": [
+     "sneaks up on him and pulls his own net down over him",
+     "roars so suddenly that he drops the net, and claps it over him"
+    ],
+    "after": "He stands with his own net pulled over him down to his elbows, his wrists roped to its handle and his ears flat."
+   }
   },
   {
    "name": "Flower of seven colours",

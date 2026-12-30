@@ -28,3 +28,8 @@ C = {
 "Chariot with spinning knives": ("A war chariot propped up on two logs, long curved knives flashing on its fast spinning wheels.", "The chariot stands on its logs, its wheels still, a thick pole stuck between the spokes.", 1.3),
 "Gate with totem arms": ("A log gate between two painted totem poles with grim faces, their long wooden arms folded across it.", "The gate between the two totem poles stands wide open, their long wooden arms hanging down.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Banned log thrower": ('A strong orc man with a braided black beard and a kilt, sitting on his long throwing log, a torn piece of straw roof stuck on its end, looking up with big, pleading eyes.', 'The strong orc man with a braided black beard and a kilt stands there laughing, the long log on his shoulder and one fist raised.', None),
+ "Spy with a yoke": ("A lean, handsome man in a water carrier's plain tunic and trousers, sitting beside his wooden yoke and buckets and secretly drawing in a little book.", 'A lean, handsome man in a plain tunic and trousers kneels with the yoke across his shoulders, both wrists roped to its ends, and glares at the little book on the ground.', None),
+}

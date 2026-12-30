@@ -28,3 +28,8 @@ C = {
 "Ogre with a nail": ("A huge, roaring ogre man in rags, a long rusty nail in his bare foot, swinging an iron ball on a chain in wild circles.", "He sits there wiggling his toes with a happy smile, the rusty nail beside him.", 1.8),
 "Door with nine bolts": ("A thick wooden door in its stone frame, held shut by nine iron bolts that all end in one big lock.", "The door stands wide open in its frame, the big lock lying on the ground.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Executioner who quit": ("A huge orc man with a black topknot, in an executioner's black leather, sitting on a wooden chopping block beside his broken axe, crying and reaching out for help.", 'He sits on the wooden chopping block in his black leather with a broad grin, a packed travel bag on his knees.', None),
+ "False prisoner": ("A sly elf woman with a long copper braid, in a prisoner's ragged tunic and trousers and shiny new boots, sitting on a stool. She listens sideways and scribbles secretly in a notebook.", 'She sits on the stool in ragged tunic and trousers and shiny new boots with a scowl, shackled hand and foot, her notebook on the ground.', None),
+}

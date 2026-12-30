@@ -212,7 +212,17 @@
     "Dragon waterfall",
     "Rope bridges"
    ],
-   "after": "She sits on the rock laughing and stretching both arms, a travel bag on her shoulder and the loose vines around her."
+   "after": "She sits on the rock laughing and stretching both arms, a travel bag on her shoulder and the loose vines around her.",
+   "other": {
+    "sex": "man",
+    "name": "Patient monk",
+    "concept": "An orc man in an orange monk's robe on a flat rock, grown fast in vines up to his chest, asking the squad for help.",
+    "skills": [
+     "talks kindly to the vines until they let go of him",
+     "has the whole squad pull at once, and the vines tear"
+    ],
+    "after": "He sits on the rock laughing and stretching both arms, a travel bag on his shoulder and the loose vines around him."
+   }
   },
   {
    "name": "Dashing treasure hunter",
@@ -238,7 +248,17 @@
     "Doors in the bellies"
    ],
    "after": "He kneels beside his basket with roped hands, his own yellow scarf wound tightly around him from his knees to his nose.",
-   "classic": "treasure hunter"
+   "classic": "treasure hunter",
+   "other": {
+    "sex": "woman",
+    "name": "Dashing treasure hunter",
+    "concept": "A dashing woman in a spotless white suit and a very long yellow scarf, kneeling and stuffing stolen golden cups into a picnic basket.",
+    "skills": [
+     "creeps up and winds her own scarf around her",
+     "warns her that the cups are cursed, and she holds quite still to be tied up"
+    ],
+    "after": "She kneels beside her basket with roped hands, her own yellow scarf wound tightly around her from her knees to her nose."
+   }
   },
   {
    "name": "Block of jade",

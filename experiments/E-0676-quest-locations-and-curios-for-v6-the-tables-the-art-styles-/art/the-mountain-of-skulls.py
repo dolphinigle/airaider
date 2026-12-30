@@ -28,3 +28,8 @@ C = {
 "Butting ram skull": ("The skull of a giant ram on a long curved backbone that stands in the ground, ramming forward with its heavy horns.", "The ram skull lies on the ground beside the broken backbone.", 1.9),
 "Gate with a stone ear": ("A shut gate of giant tusks between two rocks, with a big stone orc face in it, a stone hand held behind its ear.", "The gate of tusks stands wide open, and the stone face on it smiles with its eyes shut.", 2.3, "thing"),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Scout among the skulls": ("A catfolk man, athletic and in his prime, in a scout's green leather, stuck up to his waist in a heap of skulls, stretching out both hands for help.", "The catfolk man in a scout's green leather stands on top of a heap of skulls, laughing, his hands on his hips.", 1.3),
+ "Horned helmet thief": ('A wolfkin man, tall and wiry, in a long leather coat, trying on a big horned helmet with a greedy grin and holding a sack with more horned helmets.', 'The wolfkin man in a long leather coat sits with a sour mouth, a big horned helmet down over his eyes, his hands and feet in shackles on one short chain.', None),
+}

@@ -28,3 +28,8 @@ C = {
 "Blindfolded sword dancer": ("A blindfolded woman in white, whirling like a top, her two curved swords slashing all around her.", "She kneels there quietly, still blindfolded, both swords laid on the ground in front of her.", None),
 "Door with a golden sun": ("A stone doorway closed from post to post by a round golden sun with thick rays.", "The golden sun has parted down the middle, and its two halves stand wide open in the stone doorway.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Warrior with blank eyes": ("A strong man with short fair hair and a stubbly chin in a mercenary's worn armour, one eye blank and glowing. He pulls at the halo on his head and reaches out for help.", "A strong man with short fair hair and a stubbly chin, in a mercenary's worn armour, grins, his eyes clear and brown again, a broken halo at his feet.", None),
+ "Fake priest with sausage": ("A big orc woman, strong and handsome, in a white priestess's robe far too small for her, stolen golden candlesticks under her arm, roasting a sausage over a stand of holy candles.", "A big, strong orc woman in a white priestess's robe far too small for her sits with her hands tied behind her to a stand of holy candles, a sausage lying just out of her reach.", None),
+}

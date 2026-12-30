@@ -28,3 +28,8 @@ C = {
 "Snake with two heads": ("A thick purple snake with a hissing head at each end of its body, both of them biting out with long fangs.", "The purple snake lies in a ring, and its two heads rub noses with closed eyes.", 1.1),
 "Trees tied in a knot": ("Two thick purple trees tied together into one huge, tight knot that fills the whole gap between them.", "The two purple trees stand upright and far apart, each with its own straight trunk and its own crown. The gap between them is empty.", 2.4),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Ranger in the vines": ("A wolfkin man in a forest ranger's green cloak, strong and broad-shouldered, wrapped tightly in thick purple vines from his ankles up to his shoulders, struggling to get free.", 'He stands there free and laughing, a bow on his back and the dead vines in a heap at his feet.', None),
+ "Tree worshipper": ('An elf man in a robe of purple leaves, slim and handsome, standing beside a big open basket. With a wicked grin he feeds a pair of boots to a thick root with teeth.', 'He sits in the basket with its lid tied down on him, only his sour face and his roped hands looking out.', None),
+}

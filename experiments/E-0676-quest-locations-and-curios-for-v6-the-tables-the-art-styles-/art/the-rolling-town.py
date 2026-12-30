@@ -28,3 +28,8 @@ C = {
 "Snatching cogwheels": ("Two big iron cogwheels turning fast against each other in an iron frame, a torn sleeve caught between their teeth.", "The cogwheels stand still, a thick old coat jammed between their teeth.", 1.9),
 "Gate without a crank": ("A shut iron shutter between two iron posts, with a big gear on one of them and a square hole in the gear.", "The shutter is rolled up to the top between its posts, a wooden handle sticking in the gear.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man in his own bed": ('An elf woman with tousled copper hair, in a long nightshirt, sitting up confused in her own wooden bed among pillows and a patchwork quilt.', 'The elf woman with tousled copper hair stands laughing beside her wooden bed in long nightshirt and boots, a bundle over her shoulder.', None),
+ "Slave-catcher with a net": ('An orc man, lean and striking with a black topknot, in black iron armour, a net over his shoulder and shackles at his belt, leaning on a big spare wagon wheel. He cracks nuts.', 'The orc man with a black topknot, in black iron armour, sits against a big spare wagon wheel with a net over his head, his arms spread and his wrists roped to the spokes.', None),
+}

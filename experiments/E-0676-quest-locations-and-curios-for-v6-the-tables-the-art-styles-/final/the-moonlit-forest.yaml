@@ -100,6 +100,14 @@ curios:
   after: He stands up straight with a happy grin and without a single cobweb, the spear over his shoulder and a bundle on its end.
   picture: q350-c1-2
   words: {title: "A worn-out orc night watchman with a spear.", before: "a grown, tired orc man with green skin, small tusks, deep rings under his eyes and a grey stubble beard, in a dented iron helmet, a brown coat and boots. He clings to a tall spear that stands upright, his knees bent, and stretches one open hand out for help. Grey cobwebs hang all over him, from his helmet to his shoulders and from his elbow to the spear.", after: "the same man with the same face, helmet and coat, standing up straight with a wide, happy grin, clean, without one single cobweb. He carries the same spear over his shoulder with a small tied-up checked bundle hanging on its end."}
+  other:
+    sex: woman
+    name: "Guard waiting for sunrise"
+    concept: "A worn-out orc woman on night watch, covered in cobwebs from her endless watch, clinging to her long spear and stretching one hand out for help."
+    skills:
+    - "relieves her of her watch in a captain's voice"
+    - "offers her a job in a land where the sun comes up every day"
+    after: "She stands up straight with a happy grin and without a single cobweb, the spear over her shoulder and a bundle on its end."
 - name: Werewolf trophy hunter
   concept: A vain man in a white hunting suit, nailing stolen wolf tails around the hole in a round trophy board made for a werewolf's head.
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: [Road of black stripes, "Werewolf's bedroom"]
   after: He kneels with roped hands and a very sour face, his own head sticking out of the hole in the trophy board.
   classic: big-game hunter
+  other:
+    sex: woman
+    name: "Werewolf trophy hunter"
+    concept: "A vain woman in a white hunting suit, nailing stolen wolf tails around the hole in a round trophy board made for a werewolf's head."
+    skills:
+    - "howls behind her like a werewolf, and she gives up at once"
+    - "lays false wolf tracks that lead her into a rope snare"
+    after: "She kneels with roped hands and a very sour face, her own head sticking out of the hole in the trophy board."
 - name: Piece of the moon
   concept: A white shining piece of the moon, as big as a barrel, stuck in the splintered top of a broken tree trunk.
   kind: thing

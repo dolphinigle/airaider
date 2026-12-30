@@ -28,3 +28,8 @@ C = {
 "Marble mermaid": ("A mermaid of white marble come to life on a stone block, angry, swinging her heavy stone tail in a wide sweep.", "The marble mermaid sits quite still with her chin on her hand, her tail curled around the stone block.", 1.6),
 "Doorway full of coral": ("A marble doorway overgrown with thick pink coral, until only a hole for a cat is left.", "The marble doorway is wide open, with only a thin edge of pink coral left around it.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Unwilling bridegroom": ('A beautiful woman with red curls, in a fine white wedding dress and veil, sitting glumly on a stone block and chained to it by one foot.', 'She stands on the stone block in her wedding dress with her arms in the air, laughing, the broken chain at her feet and her veil hanging crooked.', None),
+ "Temple thief at a barrel": ('A sneaky catfolk woman in a dark tunic, belt and trousers, beside a big open barrel of red wine, stuffing golden cups and silver candlesticks into her sack.', 'Only her sour, wet face and her roped hands look out of the wine barrel. Her sack lies empty beside it.', None),
+}

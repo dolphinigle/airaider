@@ -55,3 +55,13 @@ The designer: "yup go ahead. same thing, do it the cheap way". Each of these hap
 - **The whole run (the designer: "go", point 3622):** all 379 people, 51,160 names, 21,493 different, none missing; 9 minutes, $20.65 at the CLI price. `final/mercs-once.json` (315 people) and `final/thralls-once.json` (64): `{"deeds": [...], "names": {"<archetype>|<m or w>": {"<working name>": "Name|Name"}}}`.
 - **Taken out and written again:** 47 names, too suggestive or out of this world; the word list is `mend.txt`, used by `more.py mend TAG`.
 - **Shared on purpose:** the first name of a deed is often the same for many people ("Weed Puller" for 375 of 379). One game shows it at most once.
+
+## Protector, Snitch, Still in charge, and Enduring anew (2026-12-31, v6-todo B45, D-1103 point 4037)
+
+The designer: "ok go and make the epithet lines." The same two scripts, `--people` with these eight (4 dispositions, both genders): 11,008 names by skill and 1,040 of the newer deeds, about $2.50 at the CLI price, 3 minutes.
+
+- **Enduring was written again** (*Claude's choice*): its old names came from the text that still held the caring half, now Protector's. **Captured noble is out** of both thrall files; Still in charge is in its place. The old raw answers of both: `raw/before-b37/`.
+- **The totals now:** 383 people (34 dispositions, 68 with the gender); `thralls.json` 93,568 names, `thralls-once.json` 8,840; 527,008 by skill in all, none missing.
+- **Checked:** no gap, no worn word, the `mend.txt` list, and a wider list of doubtful words read by eye; eight names replaced by hand (seven that could be taken in a sexual way, one that spoke of age). About 180 names read by chance.
+- `fill` also closed one gap each for the men of death seeker and curmudgeon.
+- The designer has been shown about 20 by chance and has not judged them.

@@ -103,6 +103,14 @@ curios:
   classic: wandering monk
   picture: q242-c1-2
   words: {title: "A strong monk sitting on his bundle.", before: "a strong, broad-shouldered grown man, a monk with a shaved head under a wide straw hat, in a faded orange robe, sitting on a big tied cloth bundle, a long wooden staff leaning against his shoulder. He holds one worn straw sandal up in front of his face and looks sadly with one eye through the big hole in its sole; the other torn sandal is on his foot.", after: "the same man with the same face, hat and robe, standing upright and laughing, new, whole brown leather sandals on both feet, the big cloth bundle tied on his back and the long staff over his shoulder."}
+  other:
+    sex: woman
+    name: "Wandering nun"
+    concept: "A strong nun in a straw hat, sitting on her bundle with a long staff and looking sadly through the holes in her worn sandals."
+    skills:
+    - "cuts new soles and nails them under her sandals"
+    - "offers her new sandals, good food and good pay"
+    after: "She stands there laughing in whole new sandals, her bundle on her back and the staff over her shoulder."
 - name: Gold letter thief
   concept: A thin elf man in a stolen monk's robe, kneeling over a big holy book and cutting out its golden letters with scissors.
   kind: person
@@ -113,6 +121,14 @@ curios:
   rooms: [Scriptorium, Monastery cloister]
   after: He kneels beside the book, blindfolded and gagged with white cloth, his hands tied with the cord of his robe.
   classic: blindfold and cloth gag
+  other:
+    sex: woman
+    name: "Gold letter thief"
+    concept: "A slender elf woman in a stolen nun's robe, kneeling over a big holy book and cutting out its golden letters with scissors."
+    skills:
+    - "creeps up and pulls her hood down over her eyes"
+    - "asks her to read the smallest line aloud, and ties her while she squints"
+    after: "She kneels beside the book, blindfolded and gagged with white cloth, her hands tied with the cord of her robe."
 - name: Comb of golden cloud
   concept: A giant wooden comb standing upright on two feet, thick tufts of golden cloud caught in its teeth, glowing and glittering like spun gold.
   kind: thing

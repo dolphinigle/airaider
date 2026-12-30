@@ -212,7 +212,17 @@
     "Under the nests"
    ],
    "after": "He stands at the foot of the trunk with a proud smile, his chest out and his hands on his hips.",
-   "classic": "person up a tree"
+   "classic": "person up a tree",
+   "other": {
+    "sex": "woman",
+    "name": "Woman up a tree",
+    "concept": "A frightened catfolk woman clinging to the top of a thin, bare tree trunk, twice as high as a person.",
+    "skills": [
+     "climbs up and carries her down",
+     "talks her down calmly, one step after the other"
+    ],
+    "after": "She stands at the foot of the trunk with a proud smile, her chin up and her hands on her hips."
+   }
   },
   {
    "name": "Dragon's claw polisher",
@@ -238,7 +248,17 @@
     "Hollow tree hall"
    ],
    "after": "He sits on the stump with a sour face, shackled hand and foot, with white filing dust all over his nose.",
-   "classic": "shackled hand and foot"
+   "classic": "shackled hand and foot",
+   "other": {
+    "sex": "woman",
+    "name": "Dragon's claw polisher",
+    "concept": "A dragonkin woman with green scales in a servant's apron, sitting on a tree stump and filing a huge shed dragon claw smooth.",
+    "skills": [
+     "creeps up and snaps the shackles shut before she looks up",
+     "shackles her with two quick hammer blows while she files"
+    ],
+    "after": "She sits on the stump with a sour face, shackled hand and foot, with white filing dust all over her nose."
+   }
   },
   {
    "name": "Shed dragon skin",

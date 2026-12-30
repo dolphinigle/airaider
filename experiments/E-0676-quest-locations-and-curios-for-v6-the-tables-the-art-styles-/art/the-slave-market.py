@@ -28,3 +28,8 @@ C = {
 "Tiger for sale": ("A tiger with a price tag on its ear and a thin chain around its neck, roaring and slashing with its claws.", "The tiger lies there with crossed paws and dreamy eyes, chewing on its own price tag.", .9),
 "Coin slot gate": ("A high barred iron gate between two stone posts, a big iron box with a slot for one giant coin where its lock should be.", "The high barred gate stands wide open between its stone posts.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "False prince": ("A catfolk woman in a cheap princess's costume and a paper crown, sitting gloomily on a wooden crate, a price tag around her neck and shackles on her feet.", "A catfolk woman in a cheap princess's costume and a paper crown stands on the crate with a proud smile. The price tag lies torn on the ground beside the open shackles.", None),
+ "Pillory seller": ("An elf man in a shirt and merchant's apron, tall, with neat chestnut hair, proudly showing off a brand-new open wooden pillory with a ribbon on it. He is plainly a man of about forty: a long face with a square jaw and stubble, narrow eyes and lines beside the mouth, broad shoulders.", "An elf man in a shirt and merchant's apron, with neat chestnut hair, stands locked in his own wooden pillory by his neck and both wrists, with a very sour face. He is plainly a man of about forty: a long face with a square jaw and stubble, narrow eyes and lines beside the mouth.", 1.2),
+}

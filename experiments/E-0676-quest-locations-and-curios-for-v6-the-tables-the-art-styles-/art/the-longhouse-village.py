@@ -28,3 +28,8 @@ C = {
 "Moose in the washing": ("An angry moose charging with its head low, a torn washing line and three shirts tangled in its huge antlers.", "The moose stands there calmly with bare antlers, the shirts in a heap before its feet.", 1.5),
 "Hill of pumpkins": ("A hill of fat orange pumpkins, heaped up higher than a person.", "The pumpkins lie in two heaps, with a clear way between them.", 1.5),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Sneezing warrior": ('A tall, muscular catfolk woman in her fifties with long grey-streaked hair and a weathered, wrinkled face with war paint, in a long hide coat and a huge feather headdress, sitting on a log with a red nose, sneezing into a big cloth.', 'The tall, muscular catfolk woman in her fifties with long grey-streaked hair, war paint and a long hide coat sits on the log and breathes in deeply with a smile, the feather headdress on the ground.', None),
+ "Greedy woman chief": ("A strong dragonkin man in a chief's bear fur cloak and hide trousers, sitting on a carved wooden chair and gnawing at a whole roast goose.", 'The strong dragonkin man in hide trousers sits there outraged, his arms and legs roped to the carved chair, his bear fur cloak over one eye.', None),
+}

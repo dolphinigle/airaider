@@ -3764,26 +3764,6 @@
    "woman": "A woman in her forties with a soft-spoken, smoky voice, humble and plain, at peace."
   }
  },
- "thrall: Broken will": {
-  "kind": "thrall",
-  "who": "There was a person here who fought, and it cost too much. Now even small words are heavy.",
-  "talks": "One to three faint words, the first sound stammered, trailing off. Never a whole sentence.",
-  "apart": "",
-  "gender": "any",
-  "family": "Thralls: what being held made of them",
-  "lines": {
-   "You visit": "Y-yes...?",
-   "Put to work": "W-work...",
-   "Taken on a quest": "O-outside...?",
-   "A kindness": "F-for me...?",
-   "Hurt": "S-sorry...",
-   "In the cell at night": "D-dark..."
-  },
-  "voice": {
-   "man": "A man in his thirties with a whispery, monotone voice, worn out, hardly able to speak.",
-   "woman": "A woman in her twenties with a whispery, monotone voice, worn out, hardly able to speak."
-  }
- },
  "thrall: Perfectly trained": {
   "kind": "thrall",
   "who": "Has been drilled until there is no wrong step left, and takes real pride in it. A late cup of tea would shame them for a week.",
@@ -3846,18 +3826,18 @@
  },
  "thrall: Brainwashed": {
   "kind": "thrall",
-  "who": "The mind was wiped clean and a smile was put on it. Serves gladly, and could not tell you why.",
-  "talks": "Very short, flat and halting, a word broken in the middle, a phrase said twice. \"Happy to serve.\" Nothing witty, nothing of their own.",
+  "who": "Under a spell. Magic holds their mind, and they do as they are told with a dreamy smile. The person they were is asleep underneath, and now and then stirs.",
+  "talks": "Very short, slow and halting, as if from far away: a word broken in the middle, a phrase said twice. \"I o...bey.\" Nothing witty, nothing they would say if they were awake.",
   "apart": "",
   "gender": "any",
   "family": "Thralls: what being held made of them",
   "lines": {
-   "You visit": "Wel...come. Mas...ter.",
-   "Put to work": "Work...ing. Happy to...work.",
+   "You visit": "I hear...you. I o...bey.",
+   "Put to work": "Work...ing. The spell knows...how.",
    "Taken on a quest": "Go...ing. I will. Follow.",
-   "A kindness": "Thank. You. ...Thank you.",
-   "Hurt": "It hurts. ...I am happy.",
-   "In the cell at night": "Sleep...ing. Is that...right?"
+   "A kindness": "Thank. You. ...Was I asleep?",
+   "Hurt": "It hurts. ...Far away.",
+   "In the cell at night": "The spell...hums. I sleep."
   },
   "voice": {
    "man": "A man in his thirties with a robotic, monotone voice, pleasant and empty, happy to serve.",
@@ -3902,46 +3882,6 @@
   "voice": {
    "man": "A man in his thirties with a hard-hitting, raspy voice, harsh and sudden, close to a growl.",
    "woman": "A woman in her twenties with a hard-hitting, textured voice, harsh and sudden, close to a growl."
-  }
- },
- "thrall: Gagged defiant": {
-  "kind": "thrall",
-  "who": "Had a great deal to say, and said it, which is why they no longer can. The eyes finish every sentence.",
-  "talks": "Only muffled sounds, angry and loud, with plenty of them. Never a word.",
-  "apart": "",
-  "gender": "any",
-  "family": "Thralls: what being held made of them",
-  "lines": {
-   "You visit": "Mmph! Mm-mmph!",
-   "Put to work": "Mm-mm!",
-   "Taken on a quest": "Mmmph?! Hmm-mmph!",
-   "A kindness": "Mm. ...Mmph.",
-   "Hurt": "Nnngh! Mmph!",
-   "In the cell at night": "Mmmmph! Mmmmmph!"
-  },
-  "voice": {
-   "man": "A man in his twenties with a raspy, full-voiced sound, angry and stubborn.",
-   "woman": "A woman in her twenties with a raspy, full-voiced sound, angry and stubborn."
-  }
- },
- "thrall: Gagged obedient": {
-  "kind": "thrall",
-  "who": "Is not allowed to speak, and does not try to. Nods a great deal, and is easier to understand than most.",
-  "talks": "Only muffled sounds, soft and short, agreeing. Never a word.",
-  "apart": "",
-  "gender": "any",
-  "family": "Thralls: what being held made of them",
-  "lines": {
-   "You visit": "Mm-hm.",
-   "Put to work": "Mmh. Mm-hm.",
-   "Taken on a quest": "Mm? ...Mm-hm.",
-   "A kindness": "Mmmh! Mm-mmh.",
-   "Hurt": "Mmn...",
-   "In the cell at night": "Mmmm..."
-  },
-  "voice": {
-   "man": "A man in his twenties with a mellow, soft-spoken voice, meek, gentle and agreeable.",
-   "woman": "A woman in her twenties with a soft-spoken, thin voice, meek, gentle and agreeable."
   }
  },
  "thrall: Seasoned": {

@@ -101,6 +101,14 @@ curios:
   after: He sits up with rosy cheeks and a wide grin, the bucket upside down beside him.
   picture: q304-c1-2
   words: {title: "A big wolfkin man on a coil of rope with a bucket.", before: "a big, brawny grown furry wolfkin man with a wolf's head and snout, thick brown fur all over and a bushy tail, in a raider's studded leather, sitting bent over on a thick coil of ship's rope. His snout has a pale green tinge, his ears hang down, his eyes are half shut, and he hugs a wooden bucket with both arms.", after: "the same man with the same wolf's face, fur and leather, sitting up straight on the same coil of rope with pricked ears, clear eyes and a wide grin, the bucket standing upside down beside him."}
+  other:
+    sex: woman
+    name: "Seasick raider"
+    concept: "A strong wolfkin woman in a raider's leather, green in the face, sitting on a coil of rope and hugging a bucket."
+    skills:
+    - "gives her ginger drops that calm her stomach"
+    - "offers her a job that is entirely on dry land"
+    after: "She sits up with rosy cheeks and a wide grin, the bucket upside down beside her."
 - name: Raider with a rope
   concept: A raider woman with red braids at a short mast in a wooden block, tying up a stolen golden church bell with a long rope.
   kind: person
@@ -111,6 +119,14 @@ curios:
   rooms: [Grass-roofed boathouse, Shipyard]
   after: She stands with her back to the mast, wound up in her own rope from shoulders to knees, very annoyed, the bell at her feet.
   classic: tied to a mast
+  other:
+    sex: man
+    name: "Raider with a rope"
+    concept: "A raider man with a braided blond beard at a short mast in a wooden block, tying up a stolen golden church bell with a long rope."
+    skills:
+    - "creeps up behind the mast and winds the rope around him"
+    - "bets that he cannot get out of his own best knot"
+    after: "He stands with his back to the mast, wound up in his own rope from shoulders to knees, very annoyed, the bell at his feet."
 - name: Sea serpent's teeth
   concept: The old bare jaw bones of a sea serpent, as high as a person, their two rows of teeth glowing like blue jewels.
   kind: thing

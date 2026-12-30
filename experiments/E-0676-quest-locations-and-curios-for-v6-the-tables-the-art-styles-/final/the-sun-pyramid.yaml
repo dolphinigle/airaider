@@ -102,6 +102,14 @@ curios:
   holds: [recruit]
   rooms: [Pyramid terrace, Sacrifice well]
   after: He sits there wide awake with both fists raised, the garlands torn off and the cup thrown away.
+  other:
+    sex: woman
+    name: "Happy sacrifice"
+    concept: "A dazed wolfkin woman with a golden cup, tied to a painted chair with flower garlands, a big sacrifice knife lying ready beside her."
+    skills:
+    - "gives her bitter drops against the drink that made her so happy"
+    - "tells her plainly what she has been chosen for"
+    after: "She sits there wide awake with both fists raised, the garlands torn off and the cup thrown away."
 - name: Fake mummy
   concept: An elf man badly wrapped in bandages, standing stiff like a mummy, with a sack of stolen gold cups behind his back.
   kind: person
@@ -112,6 +120,14 @@ curios:
   rooms: [Painted passage, "Mummy makers' room"]
   after: He stands there sourly, his neck and wrists locked in a wooden yoke and his bandages hanging down.
   classic: wooden yoke
+  other:
+    sex: woman
+    name: "Fake mummy"
+    concept: "An elf woman badly wrapped in bandages, standing stiff like a mummy, with a sack of stolen gold cups behind her back."
+    skills:
+    - "feels her pulse, and mummies have none"
+    - "roars in her ear so suddenly that she jumps and drops the sack"
+    after: "She stands there sourly, her neck and wrists locked in a wooden yoke and her bandages hanging down."
 - name: Blue paint powder
   concept: A small stone table with a bowl full of shining blue powder, ground from gemstones for the wall paintings.
   kind: thing

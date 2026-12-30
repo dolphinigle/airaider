@@ -182,7 +182,17 @@
     "Pumpkin lantern stairs"
    ],
    "after": "She stands roped to the lantern post, her hands bound and her face sour, with the toad on top of her hat.",
-   "classic": "witch; tied to a post"
+   "classic": "witch; tied to a post",
+   "other": {
+    "sex": "man",
+    "name": "Warlock with a toad",
+    "concept": "A grinning warlock in a pointed hat beside a lantern post, a fat toad on his arm, dripping green poison onto a red apple.",
+    "skills": [
+     "sends a rope winding around him and the post with a spell",
+     "roars so loudly that he puts his hands up and lets himself be tied"
+    ],
+    "after": "He stands roped to the lantern post, his hands bound and his face sour, with the toad on top of his hat."
+   }
   },
   {
    "name": "Flying broom",
@@ -240,7 +250,17 @@
     "Broom landing ledge",
     "Red crack"
    ],
-   "after": "He stands there laughing with a travel bag on his back and the two halves of the broom under one arm."
+   "after": "He stands there laughing with a travel bag on his back and the two halves of the broom under one arm.",
+   "other": {
+    "sex": "woman",
+    "name": "Orc with a broken broom",
+    "concept": "A tall, strong orc woman in a pointed hat that is much too small, sitting sadly between the two halves of her broken broom.",
+    "skills": [
+     "tells her that nobody else in the company can fly either",
+     "offers her good pay for work on the ground"
+    ],
+    "after": "She stands there laughing with a travel bag on her back and the two halves of the broom under one arm."
+   }
   },
   {
    "name": "Hat full of gold",
@@ -483,7 +503,39 @@
     "before": "A tall gate woven of thick black thorn branches with long spikes, shut tight between two black, twisted thorn trunks, one at the far end and one at the near end. In front of it, close to the near trunk, an old woman with a long nose, long white hair, a black dress and a tall pointed black hat sits upright on a three-legged stool, facing the heroes with a strict look, one hand held up to stop them, the other pointing at her own pointed hat.",
     "after": "The same two thorn trunks, the two halves of the thorn gate swung wide open against them, and a free way between them. The same old woman with the same face, dress and pointed hat sits on the same stool beside the near trunk and waves the heroes through with a wide grin."
    },
-   "height": 1.8
+   "height": 1.8,
+   "sources": [
+    {
+     "type": "fumes",
+     "x": 0.78,
+     "y": 0.4,
+     "w": 0.22,
+     "h": 0.25,
+     "color": "#9be03a",
+     "strength": 2
+    },
+    {
+     "type": "bubbles",
+     "x": 0.72,
+     "y": 0.56,
+     "w": 0.32,
+     "h": 0.09,
+     "color": "#b6ff4a",
+     "strength": 2
+    }
+   ],
+   "hits": [
+    {
+     "skill": "Cooking",
+     "x": 0.72,
+     "y": 0.56
+    },
+    {
+     "skill": "Alchemy",
+     "x": 0.72,
+     "y": 0.87
+    }
+   ]
   }
  ]
 }

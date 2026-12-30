@@ -1,0 +1,922 @@
+[
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 2,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: snow and ice. The game puts one of these in the place of {land}: the fjords. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Snow and ice",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger this week, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Snow and ice"
+}
+],
+"n": 1
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: snow and ice. The game puts one of these in the place of {land}: the fjords. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Snow and ice",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for two weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Snow and ice"
+}
+],
+"n": 2
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: snow and ice. The game puts one of these in the place of {land}: the fjords. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Snow and ice",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for three weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Snow and ice"
+}
+],
+"n": 3
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: mountains. The game puts one of these in the place of {land}: the ice mountains, the high peaks, the red canyons. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Mountains",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for two weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Mountains"
+}
+],
+"n": 4
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: mountains. The game puts one of these in the place of {land}: the ice mountains, the high peaks, the red canyons. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Mountains",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for three weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Mountains"
+}
+],
+"n": 5
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 2,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: snowy pine forest. The game puts one of these in the place of {land}: the snowy pines, the birch woods. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Snowy pine forest",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger this week, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Snowy pine forest"
+}
+],
+"n": 6
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: snowy pine forest. The game puts one of these in the place of {land}: the snowy pines, the birch woods. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Snowy pine forest",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for two weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Snowy pine forest"
+}
+],
+"n": 7
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: snowy pine forest. The game puts one of these in the place of {land}: the snowy pines, the birch woods. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Snowy pine forest",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for three weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Snowy pine forest"
+}
+],
+"n": 8
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 2,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: coast. The game puts one of these in the place of {land}: the grey coast, the white cliffs, the palm coast. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Coast",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger this week, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Coast"
+}
+],
+"n": 9
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: coast. The game puts one of these in the place of {land}: the grey coast, the white cliffs, the palm coast. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Coast",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for two weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Coast"
+}
+],
+"n": 10
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: coast. The game puts one of these in the place of {land}: the grey coast, the white cliffs, the palm coast. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Coast",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for three weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Coast"
+}
+],
+"n": 11
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 2,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: hills. The game puts one of these in the place of {land}: the castle hills, the misty moors, the giants' hills, the white hills, the purple hills. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Hills",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger this week, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Hills"
+}
+],
+"n": 12
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: hills. The game puts one of these in the place of {land}: the castle hills, the misty moors, the giants' hills, the white hills, the purple hills. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Hills",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for two weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Hills"
+}
+],
+"n": 13
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: hills. The game puts one of these in the place of {land}: the castle hills, the misty moors, the giants' hills, the white hills, the purple hills. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Hills",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for three weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Hills"
+}
+],
+"n": 14
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 2,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: plains. The game puts one of these in the place of {land}: the farmlands. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Plains",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger this week, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Plains"
+}
+],
+"n": 15
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: plains. The game puts one of these in the place of {land}: the farmlands. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Plains",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for two weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Plains"
+}
+],
+"n": 16
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: plains. The game puts one of these in the place of {land}: the farmlands. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Plains",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for three weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Plains"
+}
+],
+"n": 17
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 2,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: forest. The game puts one of these in the place of {land}: the black woods, the great trees, the fairy woods, the spider woods. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Forest",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger this week, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Forest"
+}
+],
+"n": 18
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: forest. The game puts one of these in the place of {land}: the black woods, the great trees, the fairy woods, the spider woods. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Forest",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for two weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Forest"
+}
+],
+"n": 19
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: forest. The game puts one of these in the place of {land}: the black woods, the great trees, the fairy woods, the spider woods. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Forest",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for three weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Forest"
+}
+],
+"n": 20
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 2,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: wasteland. The game puts one of these in the place of {land}: the grave fields, the war plains. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Wasteland",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger this week, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Wasteland"
+}
+],
+"n": 21
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: wasteland. The game puts one of these in the place of {land}: the grave fields, the war plains. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Wasteland",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for two weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Wasteland"
+}
+],
+"n": 22
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: wasteland. The game puts one of these in the place of {land}: the grave fields, the war plains. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Wasteland",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for three weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Wasteland"
+}
+],
+"n": 23
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 2,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: riverlands. The game puts one of these in the place of {land}: the flower lakes, the red temples, the river lakes. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Riverlands",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger this week, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Riverlands"
+}
+],
+"n": 24
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: riverlands. The game puts one of these in the place of {land}: the flower lakes, the red temples, the river lakes. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Riverlands",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for two weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Riverlands"
+}
+],
+"n": 25
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: riverlands. The game puts one of these in the place of {land}: the flower lakes, the red temples, the river lakes. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Riverlands",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for three weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Riverlands"
+}
+],
+"n": 26
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 2,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: volcanic. The game puts one of these in the place of {land}: the gilded mountain, the burning lands. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Volcanic",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger this week, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Volcanic"
+}
+],
+"n": 27
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: volcanic. The game puts one of these in the place of {land}: the gilded mountain, the burning lands. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Volcanic",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for two weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Volcanic"
+}
+],
+"n": 28
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: volcanic. The game puts one of these in the place of {land}: the gilded mountain, the burning lands. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Volcanic",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for three weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Volcanic"
+}
+],
+"n": 29
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 2,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: marsh. The game puts one of these in the place of {land}: the slime swamp. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Marsh",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger this week, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Marsh"
+}
+],
+"n": 30
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: marsh. The game puts one of these in the place of {land}: the slime swamp. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Marsh",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for two weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Marsh"
+}
+],
+"n": 31
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: marsh. The game puts one of these in the place of {land}: the slime swamp. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Marsh",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for three weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Marsh"
+}
+],
+"n": 32
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 2,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: savanna. The game puts one of these in the place of {land}: the great steppe, the tar plains. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Savanna",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger this week, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Savanna"
+}
+],
+"n": 33
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: savanna. The game puts one of these in the place of {land}: the great steppe, the tar plains. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Savanna",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for two weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Savanna"
+}
+],
+"n": 34
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: savanna. The game puts one of these in the place of {land}: the great steppe, the tar plains. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Savanna",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for three weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Savanna"
+}
+],
+"n": 35
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 2,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: desert. The game puts one of these in the place of {land}: the oasis dunes, the lost desert. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Desert",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger this week, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Desert"
+}
+],
+"n": 36
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: desert. The game puts one of these in the place of {land}: the oasis dunes, the lost desert. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Desert",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for three weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Desert"
+}
+],
+"n": 37
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 2,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: jungle. The game puts one of these in the place of {land}: the jungle. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Jungle",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger this week, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Jungle"
+}
+],
+"n": 38
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: jungle. The game puts one of these in the place of {land}: the jungle. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Jungle",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for two weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Jungle"
+}
+],
+"n": 39
+},
+{
+"kind": "drawn",
+"cat": "A land in danger",
+"row": "A land in danger",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "One land of this kind: jungle. The game puts one of these in the place of {land}: the jungle. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+"pick": "",
+"own": "",
+"thing": "Jungle",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "in {land} all enemies are stronger for three weeks, and quests there pay more",
+"does": [
+{
+"t": "land_harder",
+"land": "Jungle"
+}
+],
+"n": 40
+}
+]

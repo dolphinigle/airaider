@@ -28,3 +28,8 @@ C = {
 "Coffin with teeth": ("A black wooden coffin standing upright, snapping its lid like a mouth full of long, sharp teeth.", "The coffin stands with its lid shut, a heap of big teeth lying at its foot.", 1.3),
 "Barrel with a door": ("A giant oak barrel lying on its side, with a small wooden door in its round end, shut with an iron lock.", "The little door in the giant barrel is open, and one can see straight through the barrel and out at its other end.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Walled-in man": ('A square pillar of fresh bricks with a big hole in it. The worried face of a pretty woman of about forty-five looks out, with greying red curls, strong cheekbones and wrinkles round her eyes.', 'The pretty woman of about forty-five with greying red curls, strong cheekbones and laugh lines, in a plain green dress, stands laughing and dusty in a low ring of loose bricks, her arms stretched out.', 1.3),
+ "Vampires' butler": ('A stiff, beautiful woman in a high-collared black dress, dark hair in a tight bun, bite marks on her neck, smiling cruelly, pouring blood from a decanter into crystal glasses. An open, empty barrel stands beside her.', 'A woman with dark hair in a tight bun stands in the barrel, only her sour face and her roped hands looking out over its edge.', None),
+}

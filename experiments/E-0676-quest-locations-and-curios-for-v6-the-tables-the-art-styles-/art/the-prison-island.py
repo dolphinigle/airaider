@@ -28,3 +28,8 @@ C = {
 "Prison cook with dumplings": ("An angry, stout woman in a cook's apron beside a big iron pot, hurling a grey, stone-hard dumpling, the next one ready in her other hand.", "She beams with pride and holds out a full plate of dumplings.", None),
 "Wall of broken rafts": ("Broken rafts, barrels, ropes and bed boards, jammed together into one high, solid wall.", "The wall of broken rafts has a wide gap in it, broken boards lying on each side.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Escaped convict": ('A strong, fit woman with short dark hair, in a wet, striped prison shirt and trousers, sitting on an upturned bucket and looking sadly at a broken oar. She is plainly a woman of about forty: a long face with strong cheekbones and chin, narrow eyes and laugh lines, a tall, grown-up build.', 'She sits up on the bucket in her striped prison clothes, laughing, one fist in the air, the oar thrown away. She is plainly a woman of about forty: a long face with strong cheekbones and chin, narrow eyes and laugh lines.', None),
+ "Corrupt guard": ("A wolfkin woman in a prison guard's cap, shirt and trousers with a sly smile, holding her long coat wide open. Keys, files and rolled rope ladders hang inside it.", "She stands there grumpy in her guard's cap, her coat closed, her hands in irons, a heavy iron ball chained to her ankle.", None),
+}

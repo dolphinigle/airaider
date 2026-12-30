@@ -79,6 +79,14 @@ curios:
   holds: [recruit]
   rooms: [Cliff of hanging coffins, "Boat haulers' path"]
   after: He sits on the jar and beams, the scroll rolled up under his arm and a travel bag on his back.
+  other:
+    sex: woman
+    name: "Stranded poet"
+    concept: "An elf woman in a wet silk robe, sitting on a wine jar and holding out her half-written scroll to the squad for help."
+    skills:
+    - "finds the last line for her"
+    - "offers her good pay for a poem about every battle"
+    after: "She sits on the jar and beams, the scroll rolled up under her arm and a travel bag on her back."
 - name: River pirate
   concept: A dragonkin woman with a red headscarf and a curved knife, kneeling at a giant bamboo steamer basket and stealing buns.
   kind: person
@@ -89,6 +97,14 @@ curios:
   rooms: [Kitchen boat, "Bird fishers' bank"]
   after: She sits in the basket with its lid tied down, only her sour face and her bound hands looking out.
   classic: pirate; in a basket with the lid tied
+  other:
+    sex: man
+    name: "River pirate"
+    concept: "A dragonkin man with a red headscarf and a curved knife, kneeling at a giant bamboo steamer basket and stealing buns."
+    skills:
+    - "creeps up, tips him into the basket and shuts the lid"
+    - "puts the best-smelling bun at the very bottom, and he climbs in after it"
+    after: "He sits in the basket with its lid tied down, only his sour face and his bound hands looking out."
 - name: Rice jar with gold
   concept: A big open clay jar full of white rice, in which somebody has hidden gold coins that glitter between the grains.
   kind: thing

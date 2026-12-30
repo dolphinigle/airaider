@@ -28,3 +28,8 @@ C = {
 "Giant centipede": ("A giant red centipede wound around a tall stone, darting its open poison jaws far forward.", "The red centipede lies at the foot of the tall stone, rolled up tight like a wheel, its jaws hidden.", 1.7),
 "Dead giant hornet": ("A dead red hornet as big as a wagon, lying there like a wall with stiff legs and broken wings.", "The dead hornet lies in two halves, with a wide path between them.", 1.3),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man in a rope snare": ('A graceful catfolk woman of about forty with long brown hair, strong cheekbones and a full bust in a buttoned climbing jacket and snug trousers. She hangs head down by one foot from the rope snare of a bent pine tree, her long hair hanging down, her arms folded.', 'The graceful catfolk woman of about forty with long brown hair and strong cheekbones, in the buttoned climbing jacket and snug trousers, stands under a straight pine tree with a wide grin, a bit of rope still round her ankle.', 2.0),
+ "Wasp tamer": ('A proud, brawny orc man with a black topknot, in padded leather, sitting on a crate and polishing a riding saddle for a giant wasp.', 'A brawny orc man with a black topknot, in padded leather, sits on a crate with a sour face, his wrists strapped together, a wasp saddle buckled to his own back.', None),
+}

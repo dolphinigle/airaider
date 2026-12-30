@@ -1,0 +1,1192 @@
+[
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 2,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {shrine}: Priests make honey, charms, candles, incense and holy water. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "shrine",
+"needs": "our {shrine} has a priest: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "shrine"
+}
+],
+"effect": "our {shrine} makes twice as much this week",
+"does": [
+{
+"t": "output",
+"is": "shrine",
+"by": "up"
+}
+],
+"n": 1
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 3,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {shrine}: Priests make honey, charms, candles, incense and holy water. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "shrine",
+"needs": "our {shrine} has a priest: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "shrine"
+}
+],
+"effect": "our {shrine} makes almost twice as much for two weeks",
+"does": [
+{
+"t": "output",
+"is": "shrine",
+"by": "up"
+}
+],
+"n": 2
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 4,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {shrine}: Priests make honey, charms, candles, incense and holy water. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "shrine",
+"needs": "our {shrine} has a priest: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "shrine"
+}
+],
+"effect": "our {shrine} makes twice as much for three weeks",
+"does": [
+{
+"t": "output",
+"is": "shrine",
+"by": "up"
+}
+],
+"n": 3
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 5,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {shrine}: Priests make honey, charms, candles, incense and holy water. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "shrine",
+"needs": "our {shrine} has a priest: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "shrine"
+}
+],
+"effect": "our {shrine} makes twice as much for six weeks",
+"does": [
+{
+"t": "output",
+"is": "shrine",
+"by": "up"
+}
+],
+"n": 4
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 2,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {smithy}: Smiths make iron, steel, tools, chains, arms and armor. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "smithy",
+"needs": "our {smithy} has a smith: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "smithy"
+}
+],
+"effect": "our {smithy} makes twice as much this week",
+"does": [
+{
+"t": "output",
+"is": "smithy",
+"by": "up"
+}
+],
+"n": 5
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 3,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {smithy}: Smiths make iron, steel, tools, chains, arms and armor. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "smithy",
+"needs": "our {smithy} has a smith: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "smithy"
+}
+],
+"effect": "our {smithy} makes almost twice as much for two weeks",
+"does": [
+{
+"t": "output",
+"is": "smithy",
+"by": "up"
+}
+],
+"n": 6
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 5,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {smithy}: Smiths make iron, steel, tools, chains, arms and armor. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "smithy",
+"needs": "our {smithy} has a smith: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "smithy"
+}
+],
+"effect": "our {smithy} makes twice as much for six weeks",
+"does": [
+{
+"t": "output",
+"is": "smithy",
+"by": "up"
+}
+],
+"n": 7
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 3,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {studio}: Artists make games, rugs, pottery, paintings, figurines and jewelry. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "studio",
+"needs": "our {studio} has an artist: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "studio"
+}
+],
+"effect": "our {studio} makes almost twice as much for two weeks",
+"does": [
+{
+"t": "output",
+"is": "studio",
+"by": "up"
+}
+],
+"n": 8
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 4,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {studio}: Artists make games, rugs, pottery, paintings, figurines and jewelry. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "studio",
+"needs": "our {studio} has an artist: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "studio"
+}
+],
+"effect": "our {studio} makes twice as much for three weeks",
+"does": [
+{
+"t": "output",
+"is": "studio",
+"by": "up"
+}
+],
+"n": 9
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 5,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {studio}: Artists make games, rugs, pottery, paintings, figurines and jewelry. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "studio",
+"needs": "our {studio} has an artist: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "studio"
+}
+],
+"effect": "our {studio} makes twice as much for six weeks",
+"does": [
+{
+"t": "output",
+"is": "studio",
+"by": "up"
+}
+],
+"n": 10
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 1,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {thrall exercise yard}: Trainers teach thralls here, and turn captives into thralls or mercs. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "thrall exercise yard",
+"needs": "our {thrall exercise yard} has a trainer: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "thrall exercise yard"
+}
+],
+"effect": "our {thrall exercise yard} makes a little more this week",
+"does": [
+{
+"t": "output",
+"is": "thrall exercise yard",
+"by": "up"
+}
+],
+"n": 11
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 2,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {thrall exercise yard}: Trainers teach thralls here, and turn captives into thralls or mercs. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "thrall exercise yard",
+"needs": "our {thrall exercise yard} has a trainer: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "thrall exercise yard"
+}
+],
+"effect": "our {thrall exercise yard} makes twice as much this week",
+"does": [
+{
+"t": "output",
+"is": "thrall exercise yard",
+"by": "up"
+}
+],
+"n": 12
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 3,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {thrall exercise yard}: Trainers teach thralls here, and turn captives into thralls or mercs. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "thrall exercise yard",
+"needs": "our {thrall exercise yard} has a trainer: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "thrall exercise yard"
+}
+],
+"effect": "our {thrall exercise yard} makes almost twice as much for two weeks",
+"does": [
+{
+"t": "output",
+"is": "thrall exercise yard",
+"by": "up"
+}
+],
+"n": 13
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 4,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {thrall exercise yard}: Trainers teach thralls here, and turn captives into thralls or mercs. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "thrall exercise yard",
+"needs": "our {thrall exercise yard} has a trainer: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "thrall exercise yard"
+}
+],
+"effect": "our {thrall exercise yard} makes twice as much for three weeks",
+"does": [
+{
+"t": "output",
+"is": "thrall exercise yard",
+"by": "up"
+}
+],
+"n": 14
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 5,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {thrall exercise yard}: Trainers teach thralls here, and turn captives into thralls or mercs. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "thrall exercise yard",
+"needs": "our {thrall exercise yard} has a trainer: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "thrall exercise yard"
+}
+],
+"effect": "our {thrall exercise yard} makes twice as much for six weeks",
+"does": [
+{
+"t": "output",
+"is": "thrall exercise yard",
+"by": "up"
+}
+],
+"n": 15
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 1,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {torture room}: Torturers keep the thralls in line, by fear. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "torture room",
+"needs": "our {torture room} has a torturer: {A}, a merc",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "torture room"
+},
+{
+"t": "kind",
+"u": "A",
+"is": "merc"
+}
+],
+"effect": "our {torture room} makes a little more this week",
+"does": [
+{
+"t": "output",
+"is": "torture room",
+"by": "up"
+}
+],
+"n": 16
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 2,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {torture room}: Torturers keep the thralls in line, by fear. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "torture room",
+"needs": "our {torture room} has a torturer: {A}, a merc",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "torture room"
+},
+{
+"t": "kind",
+"u": "A",
+"is": "merc"
+}
+],
+"effect": "our {torture room} makes twice as much this week",
+"does": [
+{
+"t": "output",
+"is": "torture room",
+"by": "up"
+}
+],
+"n": 17
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 3,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {torture room}: Torturers keep the thralls in line, by fear. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "torture room",
+"needs": "our {torture room} has a torturer: {A}, a merc",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "torture room"
+},
+{
+"t": "kind",
+"u": "A",
+"is": "merc"
+}
+],
+"effect": "our {torture room} makes almost twice as much for two weeks",
+"does": [
+{
+"t": "output",
+"is": "torture room",
+"by": "up"
+}
+],
+"n": 18
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 4,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {torture room}: Torturers keep the thralls in line, by fear. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "torture room",
+"needs": "our {torture room} has a torturer: {A}, a merc",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "torture room"
+},
+{
+"t": "kind",
+"u": "A",
+"is": "merc"
+}
+],
+"effect": "our {torture room} makes twice as much for three weeks",
+"does": [
+{
+"t": "output",
+"is": "torture room",
+"by": "up"
+}
+],
+"n": 19
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 5,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {torture room}: Torturers keep the thralls in line, by fear. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "torture room",
+"needs": "our {torture room} has a torturer: {A}, a merc",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "torture room"
+},
+{
+"t": "kind",
+"u": "A",
+"is": "merc"
+}
+],
+"effect": "our {torture room} makes twice as much for six weeks",
+"does": [
+{
+"t": "output",
+"is": "torture room",
+"by": "up"
+}
+],
+"n": 20
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 1,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {training hall}: Trainers teach your mercs here. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "training hall",
+"needs": "our {training hall} has a trainer: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "training hall"
+}
+],
+"effect": "our {training hall} makes a little more this week",
+"does": [
+{
+"t": "output",
+"is": "training hall",
+"by": "up"
+}
+],
+"n": 21
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 2,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {training hall}: Trainers teach your mercs here. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "training hall",
+"needs": "our {training hall} has a trainer: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "training hall"
+}
+],
+"effect": "our {training hall} makes twice as much this week",
+"does": [
+{
+"t": "output",
+"is": "training hall",
+"by": "up"
+}
+],
+"n": 22
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 3,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {training hall}: Trainers teach your mercs here. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "training hall",
+"needs": "our {training hall} has a trainer: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "training hall"
+}
+],
+"effect": "our {training hall} makes almost twice as much for two weeks",
+"does": [
+{
+"t": "output",
+"is": "training hall",
+"by": "up"
+}
+],
+"n": 23
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 4,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {training hall}: Trainers teach your mercs here. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "training hall",
+"needs": "our {training hall} has a trainer: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "training hall"
+}
+],
+"effect": "our {training hall} makes twice as much for three weeks",
+"does": [
+{
+"t": "output",
+"is": "training hall",
+"by": "up"
+}
+],
+"n": 24
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 5,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {training hall}: Trainers teach your mercs here. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "training hall",
+"needs": "our {training hall} has a trainer: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "training hall"
+}
+],
+"effect": "our {training hall} makes twice as much for six weeks",
+"does": [
+{
+"t": "output",
+"is": "training hall",
+"by": "up"
+}
+],
+"n": 25
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 1,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {whipping yard}: Punishers keep the thralls in line, in front of everyone. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "whipping yard",
+"needs": "our {whipping yard} has a punisher: {A}, a merc",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "whipping yard"
+},
+{
+"t": "kind",
+"u": "A",
+"is": "merc"
+}
+],
+"effect": "our {whipping yard} makes a little more this week",
+"does": [
+{
+"t": "output",
+"is": "whipping yard",
+"by": "up"
+}
+],
+"n": 26
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 2,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {whipping yard}: Punishers keep the thralls in line, in front of everyone. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "whipping yard",
+"needs": "our {whipping yard} has a punisher: {A}, a merc",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "whipping yard"
+},
+{
+"t": "kind",
+"u": "A",
+"is": "merc"
+}
+],
+"effect": "our {whipping yard} makes twice as much this week",
+"does": [
+{
+"t": "output",
+"is": "whipping yard",
+"by": "up"
+}
+],
+"n": 27
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 3,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {whipping yard}: Punishers keep the thralls in line, in front of everyone. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "whipping yard",
+"needs": "our {whipping yard} has a punisher: {A}, a merc",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "whipping yard"
+},
+{
+"t": "kind",
+"u": "A",
+"is": "merc"
+}
+],
+"effect": "our {whipping yard} makes almost twice as much for two weeks",
+"does": [
+{
+"t": "output",
+"is": "whipping yard",
+"by": "up"
+}
+],
+"n": 28
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 4,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {whipping yard}: Punishers keep the thralls in line, in front of everyone. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "whipping yard",
+"needs": "our {whipping yard} has a punisher: {A}, a merc",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "whipping yard"
+},
+{
+"t": "kind",
+"u": "A",
+"is": "merc"
+}
+],
+"effect": "our {whipping yard} makes twice as much for three weeks",
+"does": [
+{
+"t": "output",
+"is": "whipping yard",
+"by": "up"
+}
+],
+"n": 29
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 5,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {whipping yard}: Punishers keep the thralls in line, in front of everyone. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "whipping yard",
+"needs": "our {whipping yard} has a punisher: {A}, a merc",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "whipping yard"
+},
+{
+"t": "kind",
+"u": "A",
+"is": "merc"
+}
+],
+"effect": "our {whipping yard} makes twice as much for six weeks",
+"does": [
+{
+"t": "output",
+"is": "whipping yard",
+"by": "up"
+}
+],
+"n": 30
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 2,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {woodshop}: Carpenters make planks, rope, furniture and glassware. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "woodshop",
+"needs": "our {woodshop} has a carpenter: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "woodshop"
+}
+],
+"effect": "our {woodshop} makes twice as much this week",
+"does": [
+{
+"t": "output",
+"is": "woodshop",
+"by": "up"
+}
+],
+"n": 31
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 3,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {woodshop}: Carpenters make planks, rope, furniture and glassware. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "woodshop",
+"needs": "our {woodshop} has a carpenter: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "woodshop"
+}
+],
+"effect": "our {woodshop} makes almost twice as much for two weeks",
+"does": [
+{
+"t": "output",
+"is": "woodshop",
+"by": "up"
+}
+],
+"n": 32
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 4,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {woodshop}: Carpenters make planks, rope, furniture and glassware. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "woodshop",
+"needs": "our {woodshop} has a carpenter: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "woodshop"
+}
+],
+"effect": "our {woodshop} makes twice as much for three weeks",
+"does": [
+{
+"t": "output",
+"is": "woodshop",
+"by": "up"
+}
+],
+"n": 33
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 5,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {woodshop}: Carpenters make planks, rope, furniture and glassware. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "woodshop",
+"needs": "our {woodshop} has a carpenter: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "woodshop"
+}
+],
+"effect": "our {woodshop} makes twice as much for six weeks",
+"does": [
+{
+"t": "output",
+"is": "woodshop",
+"by": "up"
+}
+],
+"n": 34
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 2,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {work yard}: Laborers bring in wood, water, sand, clay, bricks and hardwood. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "work yard",
+"needs": "our {work yard} has a laborer: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "work yard"
+}
+],
+"effect": "our {work yard} makes twice as much this week",
+"does": [
+{
+"t": "output",
+"is": "work yard",
+"by": "up"
+}
+],
+"n": 35
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 3,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {work yard}: Laborers bring in wood, water, sand, clay, bricks and hardwood. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "work yard",
+"needs": "our {work yard} has a laborer: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "work yard"
+}
+],
+"effect": "our {work yard} makes almost twice as much for two weeks",
+"does": [
+{
+"t": "output",
+"is": "work yard",
+"by": "up"
+}
+],
+"n": 36
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 4,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {work yard}: Laborers bring in wood, water, sand, clay, bricks and hardwood. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "work yard",
+"needs": "our {work yard} has a laborer: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "work yard"
+}
+],
+"effect": "our {work yard} makes twice as much for three weeks",
+"does": [
+{
+"t": "output",
+"is": "work yard",
+"by": "up"
+}
+],
+"n": 37
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes more",
+"row": "A building makes more",
+"star": 5,
+"side": "good",
+"cast": "{A}, who works there",
+"seed": "Our {work yard}: Laborers bring in wood, water, sand, clay, bricks and hardwood. Something happens at work that makes it put out more.",
+"pick": "",
+"own": "",
+"thing": "work yard",
+"needs": "our {work yard} has a laborer: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "work yard"
+}
+],
+"effect": "our {work yard} makes twice as much for six weeks",
+"does": [
+{
+"t": "output",
+"is": "work yard",
+"by": "up"
+}
+],
+"n": 38
+}
+]

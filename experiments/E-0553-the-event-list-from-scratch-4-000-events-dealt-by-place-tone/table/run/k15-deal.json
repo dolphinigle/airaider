@@ -1,0 +1,770 @@
+[
+{
+"kind": "drawn",
+"cat": "A recruit from one people",
+"row": "A recruit from one people",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "A wolfkin who is one of the best of their people at what they do joins our company. Their people at home are the Wolfkin Tribes: Tribes of wolfkin, people with the ears, tail and often the whole head of a wolf, who follow the hunt through the deep forest and move camp with the seasons. Many are bone witches, who curse, heal and wake old bones, and the rest are mostly warriors and hunters, with a few hawk-masters, who send trained hawks and owls at their enemies, and a few outcasts and runaways who raid with them. The Chieftain leads because nobody hunts better. They say little, live and fight as one pack, and trust only those who have bled beside them.",
+"pick": "",
+"own": "",
+"thing": "wolfkin",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a wolfkin, one of the best of their people, joins us as a recruit",
+"does": [
+{
+"t": "recruit",
+"people": "wolfkin",
+"star": 4
+}
+],
+"n": 1
+},
+{
+"kind": "drawn",
+"cat": "A recruit from one people",
+"row": "A recruit from one people",
+"star": 5,
+"side": "good",
+"cast": "nobody named",
+"seed": "A wolfkin who is one of the greatest in the whole world at what they do joins our company. Their people at home are the Wolfkin Tribes: Tribes of wolfkin, people with the ears, tail and often the whole head of a wolf, who follow the hunt through the deep forest and move camp with the seasons. Many are bone witches, who curse, heal and wake old bones, and the rest are mostly warriors and hunters, with a few hawk-masters, who send trained hawks and owls at their enemies, and a few outcasts and runaways who raid with them. The Chieftain leads because nobody hunts better. They say little, live and fight as one pack, and trust only those who have bled beside them.",
+"pick": "",
+"own": "",
+"thing": "wolfkin",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a wolfkin, one of the greatest in the whole world, joins us as a recruit",
+"does": [
+{
+"t": "recruit",
+"people": "wolfkin",
+"star": 5
+}
+],
+"n": 2
+},
+{
+"kind": "drawn",
+"cat": "A recruit from one people",
+"row": "A recruit from one people",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "A catfolk who is one of the best of their people at what they do joins our company. Their people at home are the Catfolk Bazaar: A huge market at a desert oasis, run by the catfolk: people with the ears, tail and often the whole head of a cat. Caravans stop there, and anything can be bought. Mostly quick knife fighters and guards in silks and gold, with poisoners, dancers, fortune-tellers and sellers of charms and djinn lamps, and a few spies and fences, who deal in stolen goods. The Bazaar Master takes a cut of every deal and knows every secret in it. They are sly and friendly, work after dark, and never say the whole thing out loud.",
+"pick": "",
+"own": "",
+"thing": "catfolk",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a catfolk, one of the best of their people, joins us as a recruit",
+"does": [
+{
+"t": "recruit",
+"people": "catfolk",
+"star": 4
+}
+],
+"n": 3
+},
+{
+"kind": "drawn",
+"cat": "A recruit from one people",
+"row": "A recruit from one people",
+"star": 5,
+"side": "good",
+"cast": "nobody named",
+"seed": "A catfolk who is one of the greatest in the whole world at what they do joins our company. Their people at home are the Catfolk Bazaar: A huge market at a desert oasis, run by the catfolk: people with the ears, tail and often the whole head of a cat. Caravans stop there, and anything can be bought. Mostly quick knife fighters and guards in silks and gold, with poisoners, dancers, fortune-tellers and sellers of charms and djinn lamps, and a few spies and fences, who deal in stolen goods. The Bazaar Master takes a cut of every deal and knows every secret in it. They are sly and friendly, work after dark, and never say the whole thing out loud.",
+"pick": "",
+"own": "",
+"thing": "catfolk",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a catfolk, one of the greatest in the whole world, joins us as a recruit",
+"does": [
+{
+"t": "recruit",
+"people": "catfolk",
+"star": 5
+}
+],
+"n": 4
+},
+{
+"kind": "drawn",
+"cat": "A recruit from one people",
+"row": "A recruit from one people",
+"star": 5,
+"side": "good",
+"cast": "nobody named",
+"seed": "An elf who is one of the greatest in the whole world at what they do joins our company. Their people at home are the Elven Woods: The elves of a city built high in the branches of great trees. The Elder has led it for longer than anyone remembers. Mostly wardens, who are archers, sword dancers and guards in leaf-green leather, with druids and sages who keep the old lore, and a few emissaries, who appear where no guard saw them come, with a prophecy or a knife. They are quiet, beautiful and cold, and speak in riddles and old verses.",
+"pick": "",
+"own": "",
+"thing": "elf",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "an elf, one of the greatest in the whole world, joins us as a recruit",
+"does": [
+{
+"t": "recruit",
+"people": "elf",
+"star": 5
+}
+],
+"n": 5
+},
+{
+"kind": "drawn",
+"cat": "A recruit from one people",
+"row": "A recruit from one people",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "A dragonkin who is one of the best of their people at what they do joins our company. Their people at home are the Dragon Throne: Proud old houses of dragonkin, people with scales, horns and a tail, who live inside a mountain full of forges, fire shrines and vaults. Mostly vault guards in heavy gilded armour and fire priests with bowls of burning coals, with a few smiths and a few appraisers, who weigh and price everything. The Hoardlord rules because nobody has a deeper vault. They are greedy and exact, put everything in a written contract, and show no feelings about it.",
+"pick": "",
+"own": "",
+"thing": "dragonkin",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a dragonkin, one of the best of their people, joins us as a recruit",
+"does": [
+{
+"t": "recruit",
+"people": "dragonkin",
+"star": 4
+}
+],
+"n": 6
+},
+{
+"kind": "drawn",
+"cat": "A recruit from one people",
+"row": "A recruit from one people",
+"star": 5,
+"side": "good",
+"cast": "nobody named",
+"seed": "A dragonkin who is one of the greatest in the whole world at what they do joins our company. Their people at home are the Dragon Throne: Proud old houses of dragonkin, people with scales, horns and a tail, who live inside a mountain full of forges, fire shrines and vaults. Mostly vault guards in heavy gilded armour and fire priests with bowls of burning coals, with a few smiths and a few appraisers, who weigh and price everything. The Hoardlord rules because nobody has a deeper vault. They are greedy and exact, put everything in a written contract, and show no feelings about it.",
+"pick": "",
+"own": "",
+"thing": "dragonkin",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a dragonkin, one of the greatest in the whole world, joins us as a recruit",
+"does": [
+{
+"t": "recruit",
+"people": "dragonkin",
+"star": 5
+}
+],
+"n": 7
+},
+{
+"kind": "drawn",
+"cat": "A recruit from one people",
+"row": "A recruit from one people",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "An orc who is one of the best of their people at what they do joins our company. Their people at home are the Orc Horde: Orc warbands that raid and roam under one Warchief, who keeps the title by winning. Their home is a war camp that is always on the move. Mostly raiders in black iron and red war paint, with many slave-catchers with nets, chains and cages, and some blood-shamans, who cast spells with blood, and war-drummers. They make villages pay tribute, sell what they take, people included, and respect anybody who fights well. They are crude, loud and all business.",
+"pick": "",
+"own": "",
+"thing": "orc",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "an orc, one of the best of their people, joins us as a recruit",
+"does": [
+{
+"t": "recruit",
+"people": "orc",
+"star": 4
+}
+],
+"n": 8
+},
+{
+"kind": "drawn",
+"cat": "A recruit from one people",
+"row": "A recruit from one people",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "A northerner who is one of the best of their people at what they do joins our company. Their people at home are the Northern Jarldom: Northern humans from a cold mountain city, ruled by their Jarl from a great timber hall. They are sailors, soldiers and fighters who settle quarrels with steel and keep their word. Mostly the Jarl's own axemen, shieldmaidens and the raiders of the longships, with many rune-callers, who fight with magic signs cut in wood and stone, and a few keepers of war beasts, such as a snow bear and an elk. They are tough, brave and blunt, and loud when they feast.",
+"pick": "",
+"own": "",
+"thing": "northerner",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a northerner, one of the best of their people, joins us as a recruit",
+"does": [
+{
+"t": "recruit",
+"people": "northerner",
+"star": 4
+}
+],
+"n": 9
+},
+{
+"kind": "drawn",
+"cat": "A recruit from one people",
+"row": "A recruit from one people",
+"star": 5,
+"side": "good",
+"cast": "nobody named",
+"seed": "A northerner who is one of the greatest in the whole world at what they do joins our company. Their people at home are the Northern Jarldom: Northern humans from a cold mountain city, ruled by their Jarl from a great timber hall. They are sailors, soldiers and fighters who settle quarrels with steel and keep their word. Mostly the Jarl's own axemen, shieldmaidens and the raiders of the longships, with many rune-callers, who fight with magic signs cut in wood and stone, and a few keepers of war beasts, such as a snow bear and an elk. They are tough, brave and blunt, and loud when they feast.",
+"pick": "",
+"own": "",
+"thing": "northerner",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a northerner, one of the greatest in the whole world, joins us as a recruit",
+"does": [
+{
+"t": "recruit",
+"people": "northerner",
+"star": 5
+}
+],
+"n": 10
+},
+{
+"kind": "drawn",
+"cat": "A recruit from one people",
+"row": "A recruit from one people",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "A westerner who is one of the best of their people at what they do joins our company. Their people at home are the Western Kingdom: An old kingdom of western humans, with castles, knights and noble houses. The King rules from the royal castle, with a court that loves fine clothes, good manners and long talks. Mostly knights, court mages in velvet, and common soldiers with bows and halberds, with some courtiers, who fight with duels and poison, and a few royal hunters with boars and falcons. They do everything formally, by royal decree and under seal, and are proud of their rank.",
+"pick": "",
+"own": "",
+"thing": "westerner",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a westerner, one of the best of their people, joins us as a recruit",
+"does": [
+{
+"t": "recruit",
+"people": "westerner",
+"star": 4
+}
+],
+"n": 11
+},
+{
+"kind": "drawn",
+"cat": "A recruit from one people",
+"row": "A recruit from one people",
+"star": 5,
+"side": "good",
+"cast": "nobody named",
+"seed": "A westerner who is one of the greatest in the whole world at what they do joins our company. Their people at home are the Western Kingdom: An old kingdom of western humans, with castles, knights and noble houses. The King rules from the royal castle, with a court that loves fine clothes, good manners and long talks. Mostly knights, court mages in velvet, and common soldiers with bows and halberds, with some courtiers, who fight with duels and poison, and a few royal hunters with boars and falcons. They do everything formally, by royal decree and under seal, and are proud of their rank.",
+"pick": "",
+"own": "",
+"thing": "westerner",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a westerner, one of the greatest in the whole world, joins us as a recruit",
+"does": [
+{
+"t": "recruit",
+"people": "westerner",
+"star": 5
+}
+],
+"n": 12
+},
+{
+"kind": "drawn",
+"cat": "A recruit from one people",
+"row": "A recruit from one people",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "An easterner who is one of the best of their people at what they do joins our company. Their people at home are the Eastern Empire: A vast and very old empire of eastern humans, ruled by the Empress from the imperial palace. Its court is full of scholars, physicians and mages, and nothing happens there without a letter. Mostly drilled palace guards and court sorcerers with fans, brushes, mirrors and lanterns, with alchemists and physicians who fight with needles, poisons and rockets, a few masked spies and killers, and a few masters of bare-handed fighting. They are calm, clever and very polite, even when they are threatening you.",
+"pick": "",
+"own": "",
+"thing": "easterner",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "an easterner, one of the best of their people, joins us as a recruit",
+"does": [
+{
+"t": "recruit",
+"people": "easterner",
+"star": 4
+}
+],
+"n": 13
+},
+{
+"kind": "drawn",
+"cat": "A recruit from one people",
+"row": "A recruit from one people",
+"star": 5,
+"side": "good",
+"cast": "nobody named",
+"seed": "An easterner who is one of the greatest in the whole world at what they do joins our company. Their people at home are the Eastern Empire: A vast and very old empire of eastern humans, ruled by the Empress from the imperial palace. Its court is full of scholars, physicians and mages, and nothing happens there without a letter. Mostly drilled palace guards and court sorcerers with fans, brushes, mirrors and lanterns, with alchemists and physicians who fight with needles, poisons and rockets, a few masked spies and killers, and a few masters of bare-handed fighting. They are calm, clever and very polite, even when they are threatening you.",
+"pick": "",
+"own": "",
+"thing": "easterner",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "an easterner, one of the greatest in the whole world, joins us as a recruit",
+"does": [
+{
+"t": "recruit",
+"people": "easterner",
+"star": 5
+}
+],
+"n": 14
+},
+{
+"kind": "drawn",
+"cat": "A recruit from one people",
+"row": "A recruit from one people",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "A southerner who is one of the best of their people at what they do joins our company. Their people at home are the Southern Isles: Southern humans from sunny island cities with busy harbours, big markets and bigger feasts, ruled by the Prince of the Isles from the largest port. Mostly ship crews with cutlasses and pistols, sea witches who call the tide and the storm, and the Prince's guard in shining gold, with some reef hunters, who hunt whales and sharks with harpoons, and a few makers of fire pots. They are traders who talk like pirates: loud, cheerful and generous, and quick to draw a blade.",
+"pick": "",
+"own": "",
+"thing": "southerner",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a southerner, one of the best of their people, joins us as a recruit",
+"does": [
+{
+"t": "recruit",
+"people": "southerner",
+"star": 4
+}
+],
+"n": 15
+},
+{
+"kind": "drawn",
+"cat": "A recruit from one people",
+"row": "A recruit from one people",
+"star": 5,
+"side": "good",
+"cast": "nobody named",
+"seed": "A southerner who is one of the greatest in the whole world at what they do joins our company. Their people at home are the Southern Isles: Southern humans from sunny island cities with busy harbours, big markets and bigger feasts, ruled by the Prince of the Isles from the largest port. Mostly ship crews with cutlasses and pistols, sea witches who call the tide and the storm, and the Prince's guard in shining gold, with some reef hunters, who hunt whales and sharks with harpoons, and a few makers of fire pots. They are traders who talk like pirates: loud, cheerful and generous, and quick to draw a blade.",
+"pick": "",
+"own": "",
+"thing": "southerner",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a southerner, one of the greatest in the whole world, joins us as a recruit",
+"does": [
+{
+"t": "recruit",
+"people": "southerner",
+"star": 5
+}
+],
+"n": 16
+},
+{
+"kind": "drawn",
+"cat": "A captive from one people",
+"row": "A captive from one people",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "A wolfkin who is one of the best of their people at what they do becomes our captive. Their people at home are the Wolfkin Tribes: Tribes of wolfkin, people with the ears, tail and often the whole head of a wolf, who follow the hunt through the deep forest and move camp with the seasons. Many are bone witches, who curse, heal and wake old bones, and the rest are mostly warriors and hunters, with a few hawk-masters, who send trained hawks and owls at their enemies, and a few outcasts and runaways who raid with them. The Chieftain leads because nobody hunts better. They say little, live and fight as one pack, and trust only those who have bled beside them.",
+"pick": "",
+"own": "",
+"thing": "wolfkin",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a wolfkin, one of the best of their people, becomes our captive",
+"does": [
+{
+"t": "captive",
+"people": "wolfkin",
+"star": 4
+}
+],
+"n": 17
+},
+{
+"kind": "drawn",
+"cat": "A captive from one people",
+"row": "A captive from one people",
+"star": 5,
+"side": "good",
+"cast": "nobody named",
+"seed": "A wolfkin who is one of the greatest in the whole world at what they do becomes our captive. Their people at home are the Wolfkin Tribes: Tribes of wolfkin, people with the ears, tail and often the whole head of a wolf, who follow the hunt through the deep forest and move camp with the seasons. Many are bone witches, who curse, heal and wake old bones, and the rest are mostly warriors and hunters, with a few hawk-masters, who send trained hawks and owls at their enemies, and a few outcasts and runaways who raid with them. The Chieftain leads because nobody hunts better. They say little, live and fight as one pack, and trust only those who have bled beside them.",
+"pick": "",
+"own": "",
+"thing": "wolfkin",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a wolfkin, one of the greatest in the whole world, becomes our captive",
+"does": [
+{
+"t": "captive",
+"people": "wolfkin",
+"star": 5
+}
+],
+"n": 18
+},
+{
+"kind": "drawn",
+"cat": "A captive from one people",
+"row": "A captive from one people",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "A catfolk who is one of the best of their people at what they do becomes our captive. Their people at home are the Catfolk Bazaar: A huge market at a desert oasis, run by the catfolk: people with the ears, tail and often the whole head of a cat. Caravans stop there, and anything can be bought. Mostly quick knife fighters and guards in silks and gold, with poisoners, dancers, fortune-tellers and sellers of charms and djinn lamps, and a few spies and fences, who deal in stolen goods. The Bazaar Master takes a cut of every deal and knows every secret in it. They are sly and friendly, work after dark, and never say the whole thing out loud.",
+"pick": "",
+"own": "",
+"thing": "catfolk",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a catfolk, one of the best of their people, becomes our captive",
+"does": [
+{
+"t": "captive",
+"people": "catfolk",
+"star": 4
+}
+],
+"n": 19
+},
+{
+"kind": "drawn",
+"cat": "A captive from one people",
+"row": "A captive from one people",
+"star": 5,
+"side": "good",
+"cast": "nobody named",
+"seed": "A catfolk who is one of the greatest in the whole world at what they do becomes our captive. Their people at home are the Catfolk Bazaar: A huge market at a desert oasis, run by the catfolk: people with the ears, tail and often the whole head of a cat. Caravans stop there, and anything can be bought. Mostly quick knife fighters and guards in silks and gold, with poisoners, dancers, fortune-tellers and sellers of charms and djinn lamps, and a few spies and fences, who deal in stolen goods. The Bazaar Master takes a cut of every deal and knows every secret in it. They are sly and friendly, work after dark, and never say the whole thing out loud.",
+"pick": "",
+"own": "",
+"thing": "catfolk",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a catfolk, one of the greatest in the whole world, becomes our captive",
+"does": [
+{
+"t": "captive",
+"people": "catfolk",
+"star": 5
+}
+],
+"n": 20
+},
+{
+"kind": "drawn",
+"cat": "A captive from one people",
+"row": "A captive from one people",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "An elf who is one of the best of their people at what they do becomes our captive. Their people at home are the Elven Woods: The elves of a city built high in the branches of great trees. The Elder has led it for longer than anyone remembers. Mostly wardens, who are archers, sword dancers and guards in leaf-green leather, with druids and sages who keep the old lore, and a few emissaries, who appear where no guard saw them come, with a prophecy or a knife. They are quiet, beautiful and cold, and speak in riddles and old verses.",
+"pick": "",
+"own": "",
+"thing": "elf",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "an elf, one of the best of their people, becomes our captive",
+"does": [
+{
+"t": "captive",
+"people": "elf",
+"star": 4
+}
+],
+"n": 21
+},
+{
+"kind": "drawn",
+"cat": "A captive from one people",
+"row": "A captive from one people",
+"star": 5,
+"side": "good",
+"cast": "nobody named",
+"seed": "An elf who is one of the greatest in the whole world at what they do becomes our captive. Their people at home are the Elven Woods: The elves of a city built high in the branches of great trees. The Elder has led it for longer than anyone remembers. Mostly wardens, who are archers, sword dancers and guards in leaf-green leather, with druids and sages who keep the old lore, and a few emissaries, who appear where no guard saw them come, with a prophecy or a knife. They are quiet, beautiful and cold, and speak in riddles and old verses.",
+"pick": "",
+"own": "",
+"thing": "elf",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "an elf, one of the greatest in the whole world, becomes our captive",
+"does": [
+{
+"t": "captive",
+"people": "elf",
+"star": 5
+}
+],
+"n": 22
+},
+{
+"kind": "drawn",
+"cat": "A captive from one people",
+"row": "A captive from one people",
+"star": 5,
+"side": "good",
+"cast": "nobody named",
+"seed": "A dragonkin who is one of the greatest in the whole world at what they do becomes our captive. Their people at home are the Dragon Throne: Proud old houses of dragonkin, people with scales, horns and a tail, who live inside a mountain full of forges, fire shrines and vaults. Mostly vault guards in heavy gilded armour and fire priests with bowls of burning coals, with a few smiths and a few appraisers, who weigh and price everything. The Hoardlord rules because nobody has a deeper vault. They are greedy and exact, put everything in a written contract, and show no feelings about it.",
+"pick": "",
+"own": "",
+"thing": "dragonkin",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a dragonkin, one of the greatest in the whole world, becomes our captive",
+"does": [
+{
+"t": "captive",
+"people": "dragonkin",
+"star": 5
+}
+],
+"n": 23
+},
+{
+"kind": "drawn",
+"cat": "A captive from one people",
+"row": "A captive from one people",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "An orc who is one of the best of their people at what they do becomes our captive. Their people at home are the Orc Horde: Orc warbands that raid and roam under one Warchief, who keeps the title by winning. Their home is a war camp that is always on the move. Mostly raiders in black iron and red war paint, with many slave-catchers with nets, chains and cages, and some blood-shamans, who cast spells with blood, and war-drummers. They make villages pay tribute, sell what they take, people included, and respect anybody who fights well. They are crude, loud and all business.",
+"pick": "",
+"own": "",
+"thing": "orc",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "an orc, one of the best of their people, becomes our captive",
+"does": [
+{
+"t": "captive",
+"people": "orc",
+"star": 4
+}
+],
+"n": 24
+},
+{
+"kind": "drawn",
+"cat": "A captive from one people",
+"row": "A captive from one people",
+"star": 5,
+"side": "good",
+"cast": "nobody named",
+"seed": "An orc who is one of the greatest in the whole world at what they do becomes our captive. Their people at home are the Orc Horde: Orc warbands that raid and roam under one Warchief, who keeps the title by winning. Their home is a war camp that is always on the move. Mostly raiders in black iron and red war paint, with many slave-catchers with nets, chains and cages, and some blood-shamans, who cast spells with blood, and war-drummers. They make villages pay tribute, sell what they take, people included, and respect anybody who fights well. They are crude, loud and all business.",
+"pick": "",
+"own": "",
+"thing": "orc",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "an orc, one of the greatest in the whole world, becomes our captive",
+"does": [
+{
+"t": "captive",
+"people": "orc",
+"star": 5
+}
+],
+"n": 25
+},
+{
+"kind": "drawn",
+"cat": "A captive from one people",
+"row": "A captive from one people",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "A northerner who is one of the best of their people at what they do becomes our captive. Their people at home are the Northern Jarldom: Northern humans from a cold mountain city, ruled by their Jarl from a great timber hall. They are sailors, soldiers and fighters who settle quarrels with steel and keep their word. Mostly the Jarl's own axemen, shieldmaidens and the raiders of the longships, with many rune-callers, who fight with magic signs cut in wood and stone, and a few keepers of war beasts, such as a snow bear and an elk. They are tough, brave and blunt, and loud when they feast.",
+"pick": "",
+"own": "",
+"thing": "northerner",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a northerner, one of the best of their people, becomes our captive",
+"does": [
+{
+"t": "captive",
+"people": "northerner",
+"star": 4
+}
+],
+"n": 26
+},
+{
+"kind": "drawn",
+"cat": "A captive from one people",
+"row": "A captive from one people",
+"star": 5,
+"side": "good",
+"cast": "nobody named",
+"seed": "A northerner who is one of the greatest in the whole world at what they do becomes our captive. Their people at home are the Northern Jarldom: Northern humans from a cold mountain city, ruled by their Jarl from a great timber hall. They are sailors, soldiers and fighters who settle quarrels with steel and keep their word. Mostly the Jarl's own axemen, shieldmaidens and the raiders of the longships, with many rune-callers, who fight with magic signs cut in wood and stone, and a few keepers of war beasts, such as a snow bear and an elk. They are tough, brave and blunt, and loud when they feast.",
+"pick": "",
+"own": "",
+"thing": "northerner",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a northerner, one of the greatest in the whole world, becomes our captive",
+"does": [
+{
+"t": "captive",
+"people": "northerner",
+"star": 5
+}
+],
+"n": 27
+},
+{
+"kind": "drawn",
+"cat": "A captive from one people",
+"row": "A captive from one people",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "A westerner who is one of the best of their people at what they do becomes our captive. Their people at home are the Western Kingdom: An old kingdom of western humans, with castles, knights and noble houses. The King rules from the royal castle, with a court that loves fine clothes, good manners and long talks. Mostly knights, court mages in velvet, and common soldiers with bows and halberds, with some courtiers, who fight with duels and poison, and a few royal hunters with boars and falcons. They do everything formally, by royal decree and under seal, and are proud of their rank.",
+"pick": "",
+"own": "",
+"thing": "westerner",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a westerner, one of the best of their people, becomes our captive",
+"does": [
+{
+"t": "captive",
+"people": "westerner",
+"star": 4
+}
+],
+"n": 28
+},
+{
+"kind": "drawn",
+"cat": "A captive from one people",
+"row": "A captive from one people",
+"star": 5,
+"side": "good",
+"cast": "nobody named",
+"seed": "A westerner who is one of the greatest in the whole world at what they do becomes our captive. Their people at home are the Western Kingdom: An old kingdom of western humans, with castles, knights and noble houses. The King rules from the royal castle, with a court that loves fine clothes, good manners and long talks. Mostly knights, court mages in velvet, and common soldiers with bows and halberds, with some courtiers, who fight with duels and poison, and a few royal hunters with boars and falcons. They do everything formally, by royal decree and under seal, and are proud of their rank.",
+"pick": "",
+"own": "",
+"thing": "westerner",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a westerner, one of the greatest in the whole world, becomes our captive",
+"does": [
+{
+"t": "captive",
+"people": "westerner",
+"star": 5
+}
+],
+"n": 29
+},
+{
+"kind": "drawn",
+"cat": "A captive from one people",
+"row": "A captive from one people",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "An easterner who is one of the best of their people at what they do becomes our captive. Their people at home are the Eastern Empire: A vast and very old empire of eastern humans, ruled by the Empress from the imperial palace. Its court is full of scholars, physicians and mages, and nothing happens there without a letter. Mostly drilled palace guards and court sorcerers with fans, brushes, mirrors and lanterns, with alchemists and physicians who fight with needles, poisons and rockets, a few masked spies and killers, and a few masters of bare-handed fighting. They are calm, clever and very polite, even when they are threatening you.",
+"pick": "",
+"own": "",
+"thing": "easterner",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "an easterner, one of the best of their people, becomes our captive",
+"does": [
+{
+"t": "captive",
+"people": "easterner",
+"star": 4
+}
+],
+"n": 30
+},
+{
+"kind": "drawn",
+"cat": "A captive from one people",
+"row": "A captive from one people",
+"star": 5,
+"side": "good",
+"cast": "nobody named",
+"seed": "An easterner who is one of the greatest in the whole world at what they do becomes our captive. Their people at home are the Eastern Empire: A vast and very old empire of eastern humans, ruled by the Empress from the imperial palace. Its court is full of scholars, physicians and mages, and nothing happens there without a letter. Mostly drilled palace guards and court sorcerers with fans, brushes, mirrors and lanterns, with alchemists and physicians who fight with needles, poisons and rockets, a few masked spies and killers, and a few masters of bare-handed fighting. They are calm, clever and very polite, even when they are threatening you.",
+"pick": "",
+"own": "",
+"thing": "easterner",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "an easterner, one of the greatest in the whole world, becomes our captive",
+"does": [
+{
+"t": "captive",
+"people": "easterner",
+"star": 5
+}
+],
+"n": 31
+},
+{
+"kind": "drawn",
+"cat": "A captive from one people",
+"row": "A captive from one people",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "A southerner who is one of the best of their people at what they do becomes our captive. Their people at home are the Southern Isles: Southern humans from sunny island cities with busy harbours, big markets and bigger feasts, ruled by the Prince of the Isles from the largest port. Mostly ship crews with cutlasses and pistols, sea witches who call the tide and the storm, and the Prince's guard in shining gold, with some reef hunters, who hunt whales and sharks with harpoons, and a few makers of fire pots. They are traders who talk like pirates: loud, cheerful and generous, and quick to draw a blade.",
+"pick": "",
+"own": "",
+"thing": "southerner",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a southerner, one of the best of their people, becomes our captive",
+"does": [
+{
+"t": "captive",
+"people": "southerner",
+"star": 4
+}
+],
+"n": 32
+}
+]

@@ -214,7 +214,17 @@
     "Green copper dome"
    ],
    "after": "She sits up in the deck chair with a sharp smile, all six daggers back in her belt.",
-   "classic": "retired assassin"
+   "classic": "retired assassin",
+   "other": {
+    "sex": "man",
+    "name": "Retired assassin",
+    "concept": "A lean man with a silver beard and worn black leathers, bored to tears in a deck chair, six daggers in his tomato pot, waving eagerly to the squad.",
+    "skills": [
+     "offers him good pay and every winter off",
+     "asks him to teach the company all that he knows"
+    ],
+    "after": "He sits up in the deck chair with a sharp smile, all six daggers back in his belt."
+   }
   },
   {
    "name": "Cat burglar",
@@ -240,7 +250,17 @@
     "View over the roofs"
    ],
    "after": "He is stuck in the chimney up to his chest, his hands roped together, with soot on his nose and a sour face.",
-   "classic": "cat burglar"
+   "classic": "cat burglar",
+   "other": {
+    "sex": "woman",
+    "name": "Cat burglar",
+    "concept": "A catfolk woman in tight black clothes, sitting on the edge of a wide brick chimney and emptying a jewel box.",
+    "skills": [
+     "pushes her down into the chimney until she sticks fast, and ties her hands",
+     "roars so loudly that she slips into the chimney, and ties her hands"
+    ],
+    "after": "She is stuck in the chimney up to her chest, her hands roped together, with soot on her nose and a sour face."
+   }
   },
   {
    "name": "Lightning rod",

@@ -1,0 +1,294 @@
+{
+ "northerner-man": {
+  "merc": {
+   "armored, heavy": 2,
+   "military": 1,
+   "non-revealing, body-hugging": 3,
+   "non-revealing, plain": 2,
+   "revealing": 3,
+   "skimpy": 1,
+   "skintight": 2
+  },
+  "thrall": {
+   "rags, bare": 1,
+   "rags, covered": 1,
+   "rags, fitted": 1,
+   "rags, open": 2,
+   "worn-out, armored, heavy": 2,
+   "worn-out, revealing": 1
+  }
+ },
+ "westerner-man": {
+  "merc": {
+   "armored, heavy": 3,
+   "armored, light": 1,
+   "military": 1,
+   "non-revealing, body-hugging": 2,
+   "non-revealing, plain": 3,
+   "revealing": 3,
+   "skimpy": 3,
+   "skintight": 1,
+   "uniform, plain": 2
+  },
+  "thrall": {
+   "worn-out, armored, heavy": 1,
+   "worn-out, military": 1,
+   "worn-out, uniform, plain": 1
+  }
+ },
+ "easterner-man": {
+  "merc": {
+   "armored, heavy": 1,
+   "armored, light": 2,
+   "military": 2,
+   "non-revealing, body-hugging": 2,
+   "non-revealing, plain": 1,
+   "revealing": 3,
+   "skimpy": 2,
+   "skintight": 1,
+   "uniform, plain": 1
+  },
+  "thrall": {
+   "rags, covered": 2,
+   "rags, fitted": 1,
+   "worn-out, revealing": 2
+  }
+ },
+ "southerner-man": {
+  "merc": {
+   "armored, heavy": 1,
+   "costume": 1,
+   "military": 2,
+   "non-revealing, body-hugging": 2,
+   "non-revealing, plain": 2,
+   "revealing": 5,
+   "skimpy": 6,
+   "skintight": 1,
+   "uniform, plain": 1
+  },
+  "thrall": {
+   "worn-out, non-revealing, plain": 1,
+   "worn-out, skimpy": 2
+  }
+ },
+ "elf-man": {
+  "merc": {
+   "armored, heavy": 2,
+   "armored, light": 1,
+   "non-revealing, body-hugging": 2,
+   "non-revealing, plain": 3,
+   "revealing": 3,
+   "skimpy": 2,
+   "skintight": 3,
+   "uniform, body-hugging": 2
+  },
+  "thrall": {
+   "rags, covered": 2,
+   "rags, fitted": 2,
+   "rags, open": 1
+  }
+ },
+ "orc-man": {
+  "merc": {
+   "armored, heavy": 3,
+   "armored, light": 1,
+   "non-revealing, body-hugging": 2,
+   "non-revealing, plain": 1,
+   "revealing": 4,
+   "skimpy": 2,
+   "skintight": 1
+  },
+  "thrall": {
+   "rags, covered": 1,
+   "rags, fitted": 2,
+   "rags, open": 2,
+   "worn-out, non-revealing, plain": 2
+  }
+ },
+ "wolfkin-man": {
+  "merc": {
+   "armored, heavy": 2,
+   "armored, light": 1,
+   "non-revealing, body-hugging": 3,
+   "non-revealing, plain": 1,
+   "revealing": 5,
+   "skimpy": 2,
+   "skintight": 2,
+   "uniform, body-hugging": 1
+  },
+  "thrall": {
+   "rags, bare": 2,
+   "worn-out, non-revealing, body-hugging": 2,
+   "worn-out, skimpy": 1
+  }
+ },
+ "catkin-man": {
+  "merc": {
+   "armored, heavy": 3,
+   "armored, light": 1,
+   "non-revealing, body-hugging": 3,
+   "non-revealing, plain": 1,
+   "revealing": 2,
+   "skimpy": 2,
+   "skintight": 1
+  },
+  "thrall": {
+   "worn-out, armored, light": 1,
+   "worn-out, skintight": 2
+  }
+ },
+ "dragonkin-man": {
+  "merc": {
+   "armored, heavy": 2,
+   "armored, light": 2,
+   "non-revealing, body-hugging": 1,
+   "non-revealing, plain": 1,
+   "revealing": 2,
+   "skimpy": 3,
+   "skintight": 1
+  },
+  "thrall": {
+   "rags, bare": 1,
+   "rags, covered": 1,
+   "worn-out, non-revealing, body-hugging": 1,
+   "worn-out, revealing": 2
+  }
+ },
+ "northerner-woman": {
+  "merc": {
+   "armored, heavy": 1,
+   "revealing": 3,
+   "skintight": 2
+  },
+  "thrall": {
+   "worn-out, armored, heavy": 1
+  }
+ },
+ "westerner-woman": {
+  "merc": {
+   "armored, heavy": 1,
+   "armored, light": 2,
+   "military": 1,
+   "non-revealing, body-hugging": 1,
+   "non-revealing, plain": 2,
+   "revealing": 4,
+   "skimpy": 2,
+   "skintight": 4,
+   "uniform, body-hugging": 1,
+   "uniform, plain": 1
+  },
+  "thrall": {
+   "worn-out, armored, light": 1,
+   "worn-out, non-revealing, plain": 1,
+   "worn-out, uniform, body-hugging": 1
+  }
+ },
+ "easterner-woman": {
+  "merc": {
+   "armored, heavy": 2,
+   "military": 2,
+   "non-revealing, body-hugging": 1,
+   "revealing": 3,
+   "skimpy": 1,
+   "skintight": 3,
+   "uniform, body-hugging": 1,
+   "uniform, plain": 1
+  },
+  "thrall": {
+   "worn-out, military": 1,
+   "worn-out, non-revealing, body-hugging": 1
+  }
+ },
+ "southerner-woman": {
+  "merc": {
+   "armored, light": 1,
+   "non-revealing, body-hugging": 2,
+   "revealing": 3,
+   "skimpy": 3,
+   "skintight": 2,
+   "uniform, plain": 1
+  },
+  "thrall": {
+   "rags, bare": 1,
+   "rags, fitted": 1,
+   "rags, open": 2,
+   "worn-out, revealing": 1,
+   "worn-out, skimpy": 2
+  }
+ },
+ "elf-woman": {
+  "merc": {
+   "costume": 1,
+   "revealing": 2,
+   "skimpy": 3,
+   "skintight": 2,
+   "uniform, body-hugging": 2,
+   "uniform, plain": 1
+  },
+  "thrall": {
+   "rags, bare": 2,
+   "worn-out, uniform, plain": 1
+  }
+ },
+ "orc-woman": {
+  "merc": {
+   "armored, heavy": 2,
+   "non-revealing, body-hugging": 1,
+   "non-revealing, plain": 1,
+   "revealing": 3,
+   "skimpy": 2,
+   "skintight": 3,
+   "uniform, body-hugging": 2,
+   "uniform, plain": 1
+  },
+  "thrall": {
+   "rags, fitted": 2,
+   "rags, open": 1,
+   "worn-out, skintight": 1,
+   "worn-out, uniform, plain": 1
+  }
+ },
+ "wolfkin-woman": {
+  "merc": {
+   "armored, heavy": 1,
+   "military": 2,
+   "non-revealing, body-hugging": 2,
+   "revealing": 3,
+   "skimpy": 2,
+   "skintight": 2,
+   "uniform, plain": 1
+  },
+  "thrall": {
+   "rags, covered": 2,
+   "rags, fitted": 1,
+   "rags, open": 2,
+   "worn-out, revealing": 2
+  }
+ },
+ "catkin-woman": {
+  "merc": {
+   "revealing": 3,
+   "skimpy": 1,
+   "skintight": 2,
+   "uniform, plain": 2
+  },
+  "thrall": {
+   "rags, fitted": 2,
+   "worn-out, skimpy": 1,
+   "worn-out, skintight": 2
+  }
+ },
+ "dragonkin-woman": {
+  "merc": {
+   "revealing": 1,
+   "skimpy": 2,
+   "skintight": 1,
+   "uniform, plain": 1
+  },
+  "thrall": {
+   "rags, covered": 2,
+   "worn-out, revealing": 2,
+   "worn-out, skintight": 1
+  }
+ }
+}

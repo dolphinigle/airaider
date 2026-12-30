@@ -186,35 +186,18 @@
    ],
    "after": "He stands there grinning, with a packed travel bag over his shoulder.",
    "picture": "fest-c1-1",
-   "height": 1.02,
-   "sources": [
-    {
-     "type": "breath",
-     "x": 0.33,
-     "y": 0.13,
-     "w": 0.04,
-     "h": 0.03,
-     "color": "#cfe8ff",
-     "strength": 1
-    }
-   ],
-   "hits": [
-    {
-     "skill": "Melee",
-     "x": 0.5,
-     "y": 0.42
-    },
-    {
-     "skill": "Negotiation",
-     "x": 0.41,
-     "y": 0.15
-    },
-    {
-     "skill": "Leadership",
-     "x": 0.41,
-     "y": 0.15
-    }
-   ]
+   "other": {
+    "sex": "woman",
+    "name": "Village wrestler",
+    "concept": "A tall, strong woman in a short top and trousers, with a crown of flowers and her arms folded, waiting for somebody worth fighting.",
+    "skills": [
+     "beats her in a fair bout, and she asks to join",
+     "offers her good pay to come along",
+     "tells her about the company's battles until she wants to join"
+    ],
+    "after": "She stands there grinning, with a packed travel bag over her shoulder."
+   },
+   "height": 1.02
   },
   {
    "name": "Strength game",
@@ -245,30 +228,7 @@
     "before": "a strength game from a fair, a tall flat wooden post twice as high as a person, painted in red and cream stripes, with a small brass bell and a fat purse of coins at its top, a red wooden marker at its bottom, and a round striking pad at its foot with a big wooden hammer leaning on it.",
     "after": "the same post in the same place, the red marker all the way up at the bell, the purse gone, and the hammer lying on the striking pad."
    },
-   "height": 1.5,
-   "sources": [
-    {
-     "type": "glint",
-     "x": 0.64,
-     "y": 0.18,
-     "w": 0.2,
-     "h": 0.1,
-     "color": "#ffd84d",
-     "strength": 2
-    }
-   ],
-   "hits": [
-    {
-     "skill": "Athletics",
-     "x": 0.35,
-     "y": 0.95
-    },
-    {
-     "skill": "Melee",
-     "x": 0.35,
-     "y": 0.95
-    }
-   ]
+   "height": 1.5
   },
   {
    "name": "Owl totem",
@@ -299,20 +259,7 @@
     "before": "a thick wooden totem carved and painted like a great horned owl, a little taller than a person, its two jointed wooden wings folded tightly in front of its body around a small iron-bound box, only the lid and the lock of which can be seen.",
     "after": "the same owl totem in the same place, its two wings standing open like small cupboard doors, no wider than before, and the hollow behind them empty."
    },
-   "height": 1.15,
-   "sources": [],
-   "hits": [
-    {
-     "skill": "Lore",
-     "x": 0.49,
-     "y": 0.48
-    },
-    {
-     "skill": "Crafting",
-     "x": 0.44,
-     "y": 0.56
-    }
-   ]
+   "height": 1.15
   },
   {
    "name": "Drunk druid",
@@ -345,39 +292,17 @@
     "before": "a big, muscular adult man with a long dark beard with leaves in it, bare-chested, with swirling green body paint and a brown fur kilt. He sits on the ground with his legs out, leaning back against an upright ale barrel, fast asleep with his mouth open and an empty wooden mug in his hand.",
     "after": "the same man sitting against the same barrel in the same place, now a prisoner, awake, with a sour face. He wears a thick plain iron collar round his neck, below the beard, and a heavy iron chain runs from it to a big iron ring on the barrel. Wide iron shackles joined by a short chain hold his wrists together in front of him. The mug lies on the ground against his leg."
    },
-   "height": 0.8,
-   "sources": [
-    {
-     "type": "sleep",
-     "x": 0.6,
-     "y": 0.15,
-     "w": 0.2,
-     "h": 0.2,
-     "color": "#e8f0ff",
-     "strength": 2
-    },
-    {
-     "type": "breath",
-     "x": 0.52,
-     "y": 0.2,
-     "w": 0.06,
-     "h": 0.05,
-     "color": "#cfe8ff",
-     "strength": 1
-    }
-   ],
-   "hits": [
-    {
-     "skill": "Roguery",
-     "x": 0.6,
-     "y": 0.33
-    },
-    {
-     "skill": "Intimidation",
-     "x": 0.52,
-     "y": 0.18
-    }
-   ]
+   "other": {
+    "sex": "woman",
+    "name": "Drunk druid",
+    "concept": "A tall woman druid in green body paint, snoring against an ale barrel with a mug in her hand.",
+    "skills": [
+     "creeps up and locks an iron collar round her neck before she wakes",
+     "wakes her with a roar, and she gives herself up"
+    ],
+    "after": "She sits against the barrel awake and sour, chained to it by an iron collar, her wrists in irons."
+   },
+   "height": 0.8
   },
   {
    "name": "Flower of light",
@@ -408,30 +333,7 @@
     "before": "a single flower as tall as a person, growing out of a small round mound of moss, with a thick green stem, broad leaves, and one huge open bloom whose petals are made of shining pale blue light.",
     "after": "the same flower on the same mound, its bloom closed, grey and hanging down, all its light gone."
    },
-   "height": 1.05,
-   "sources": [
-    {
-     "type": "magic",
-     "x": 0.5,
-     "y": 0.31,
-     "w": 0.99,
-     "h": 0.62,
-     "color": "#8fd8ff",
-     "strength": 3
-    }
-   ],
-   "hits": [
-    {
-     "skill": "Alchemy",
-     "x": 0.48,
-     "y": 0.39
-    },
-    {
-     "skill": "Spirit",
-     "x": 0.5,
-     "y": 0.25
-    }
-   ]
+   "height": 1.05
   },
   {
    "name": "Giant cheese",
@@ -462,20 +364,7 @@
     "before": "one huge round wheel of yellow cheese with an orange rind, as tall as a person, standing upright on a low wooden sledge, with a wreath of spring flowers hung on it.",
     "after": "the same wooden sledge in the same place with only one thin wedge of the cheese left on it, a few crumbs, and the wreath of flowers lying beside the wedge."
    },
-   "height": 1.0,
-   "sources": [],
-   "hits": [
-    {
-     "skill": "Cooking",
-     "x": 0.2,
-     "y": 0.6
-    },
-    {
-     "skill": "Crafting",
-     "x": 0.3,
-     "y": 0.7
-    }
-   ]
+   "height": 1.0
   },
   {
    "name": "Haunted costume",
@@ -506,30 +395,7 @@
     "before": "a shaggy festival costume, a long thick coat of golden straw with red ribbons, as tall as a person, standing upright by itself with both its straw arms raised and nobody inside, and at its top a white wooden fox mask with small red patterns, blue ghost fire burning in its empty eye holes and curling up around it.",
     "after": "the same straw coat in the same place, hanging limp on a plain wooden stand with its arms down, with no mask and no fire."
    },
-   "height": 1.05,
-   "sources": [
-    {
-     "type": "wisps",
-     "x": 0.515,
-     "y": 0.15,
-     "w": 0.51,
-     "h": 0.29,
-     "color": "#3aa8ff",
-     "strength": 3
-    }
-   ],
-   "hits": [
-    {
-     "skill": "Spirit",
-     "x": 0.483,
-     "y": 0.23
-    },
-    {
-     "skill": "Artistry",
-     "x": 0.496,
-     "y": 0.27
-    }
-   ]
+   "height": 1.05
   },
   {
    "name": "Roast pig",
@@ -560,30 +426,7 @@
     "before": "a whole roast pig, golden brown and shining, on an iron spit with a turning handle, held up by two forked iron posts, as high as a person's waist, over a low bed of glowing red coals in a ring of stones.",
     "after": "the same iron posts and the same spit in the same place, bare, over the same ring of stones with only cold grey ashes in it."
    },
-   "height": 0.65,
-   "sources": [
-    {
-     "type": "embers",
-     "x": 0.45,
-     "y": 0.77,
-     "w": 0.5,
-     "h": 0.24,
-     "color": "#ff7a2e",
-     "strength": 2
-    }
-   ],
-   "hits": [
-    {
-     "skill": "Cooking",
-     "x": 0.45,
-     "y": 0.22
-    },
-    {
-     "skill": "Survival",
-     "x": 0.93,
-     "y": 0.36
-    }
-   ]
+   "height": 0.65
   },
   {
    "name": "Torch rack",
@@ -614,20 +457,7 @@
     "before": "a sturdy wooden rack like a weapon rack, as high as a person's chest, standing on its own feet, with coloured ribbons tied to its ends and six long wooden torches with thick heads of pitch-soaked cloth standing in it in a row, not burning.",
     "after": "the same rack with its ribbons in the same place, empty, with no torches in it."
    },
-   "height": 1.0,
-   "sources": [],
-   "hits": [
-    {
-     "skill": "Survival",
-     "x": 0.22,
-     "y": 0.11
-    },
-    {
-     "skill": "Magic",
-     "x": 0.5,
-     "y": 0.43
-    }
-   ]
+   "height": 1.0
   },
   {
    "name": "Firework cart",
@@ -660,30 +490,7 @@
     "before": "a small wooden handcart with two wheels and two short legs, packed full of paper festival rockets on sticks and round paper crackers in red, yellow and blue, with one long thick fuse hanging down from it on the left, its end burning with bright sparks.",
     "after": "the same cart with the same fireworks in the same place, the fuse only a short black stump with nothing burning."
    },
-   "height": 0.8,
-   "sources": [
-    {
-     "type": "sparks",
-     "x": 0.12,
-     "y": 0.89,
-     "w": 0.17,
-     "h": 0.18,
-     "color": "#ffd45c",
-     "strength": 2
-    }
-   ],
-   "hits": [
-    {
-     "skill": "Roguery",
-     "x": 0.16,
-     "y": 0.86
-    },
-    {
-     "skill": "Ranged",
-     "x": 0.12,
-     "y": 0.89
-    }
-   ]
+   "height": 0.8
   },
   {
    "name": "Chanting shaman",
@@ -710,39 +517,7 @@
    ],
    "after": "She stands quietly, the rattle lowered and one hand on her heart.",
    "picture": "fest-c1-2",
-   "height": 1.12,
-   "sources": [
-    {
-     "type": "wisps",
-     "x": 0.25,
-     "y": 0.15,
-     "w": 0.35,
-     "h": 0.25,
-     "color": "#a8ffe0",
-     "strength": 2
-    },
-    {
-     "type": "breath",
-     "x": 0.4,
-     "y": 0.27,
-     "w": 0.03,
-     "h": 0.02,
-     "color": "#e8f0ff",
-     "strength": 1
-    }
-   ],
-   "hits": [
-    {
-     "skill": "Intimidation",
-     "x": 0.39,
-     "y": 0.24
-    },
-    {
-     "skill": "Negotiation",
-     "x": 0.39,
-     "y": 0.24
-    }
-   ]
+   "height": 1.12
   },
   {
    "name": "Spirit stag",
@@ -769,39 +544,7 @@
    ],
    "after": "It stands calm with its head high, and white flowers have opened along its antlers.",
    "picture": "fest-w1",
-   "height": 1.15,
-   "sources": [
-    {
-     "type": "magic",
-     "x": 0.55,
-     "y": 0.5,
-     "w": 0.8,
-     "h": 0.7,
-     "color": "#ffe08a",
-     "strength": 2
-    },
-    {
-     "type": "breath",
-     "x": 0.15,
-     "y": 0.6,
-     "w": 0.03,
-     "h": 0.03,
-     "color": "#e8f4ff",
-     "strength": 1
-    }
-   ],
-   "hits": [
-    {
-     "skill": "Animal Handling",
-     "x": 0.2,
-     "y": 0.52
-    },
-    {
-     "skill": "Nature",
-     "x": 0.16,
-     "y": 0.58
-    }
-   ]
+   "height": 1.15
   },
   {
    "name": "Wall of roses",
@@ -834,57 +577,7 @@
     "before": "a high, thick hedge of twisted wild rose stems with long thorns and many red roses, so dense that nobody could pass.",
     "after": "the same hedge in the same place with a wide open gap in its middle down to the ground, big enough for a person to walk through, and the roses still standing on both sides of the gap."
    },
-   "height": 1.6,
-   "sources": [
-    {
-     "type": "petals",
-     "x": 0.707,
-     "y": 0.339,
-     "w": 0.109,
-     "h": 0.082,
-     "color": "#d7193a",
-     "strength": 2
-    },
-    {
-     "type": "petals",
-     "x": 0.372,
-     "y": 0.24,
-     "w": 0.082,
-     "h": 0.07,
-     "color": "#d7193a",
-     "strength": 1
-    },
-    {
-     "type": "petals",
-     "x": 0.795,
-     "y": 0.47,
-     "w": 0.15,
-     "h": 0.115,
-     "color": "#c8102e",
-     "strength": 2
-    },
-    {
-     "type": "petals",
-     "x": 0.866,
-     "y": 0.697,
-     "w": 0.158,
-     "h": 0.115,
-     "color": "#c8102e",
-     "strength": 2
-    }
-   ],
-   "hits": [
-    {
-     "skill": "Nature",
-     "x": 0.5,
-     "y": 0.5
-    },
-    {
-     "skill": "Magic",
-     "x": 0.58,
-     "y": 0.6
-    }
-   ]
+   "height": 1.6
   }
  ]
 }

@@ -28,3 +28,8 @@ C = {
 "Mummy in a coffin": ("A mummy leaning out of a painted, upright coffin, its long bandaged arms grabbing far out.", "The painted coffin stands shut, a long bandage tied around it in a neat bow.", 1.7, "figure"),
 "Stuffed mammoth": ("A huge stuffed mammoth with moth holes and glass eyes, wedged between two marble pillars.", "The mammoth between its pillars has a hole as big as a door through its belly, a heap of straw beside it.", 2.3),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Bone scholar": ('An orc woman, tall and strong with a long black braid, in round glasses and a brown jacket, before the crooked skeleton of a giant lizard. She holds its last bone in her hand and looks around helplessly.', 'The orc woman with round glasses and a long black braid stands beside the finished skeleton of a giant lizard, with both arms in the air and a beaming smile.', None),
+ "Crooked curator": ('A dragonkin woman in a fine velvet coat and a long skirt, kneeling in a tall, open glass case and dusting it with a sly smile. Beside her lies a sack of stolen golden masks.', 'The glass case is locked. The dragonkin woman in the velvet coat kneels in it like a part of the collection, her hands roped and her face sour.', 1.6),
+}

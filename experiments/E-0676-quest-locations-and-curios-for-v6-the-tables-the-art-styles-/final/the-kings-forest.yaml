@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: [Deer meadow, Royal picnic glade, Falcon house]
   after: She stands there laughing, her bow and bag on her back, and gives the stag a last pat.
+  other:
+    sex: man
+    name: "Hunter who never shoots"
+    concept: "A wolfkin man in a royal hunter's green coat on his packed bag, one arm around a big stag, waving to the squad."
+    skills:
+    - "tells him that the company only shoots at those who shoot first"
+    - "offers him good pay, for which no deer has to die"
+    after: "He stands there laughing, his bow and bag on his back, and gives the stag a last pat."
 - name: Poacher
   concept: A sly catfolk man in a ragged green hood, sitting against a tree stump and plucking one of the King's pheasants.
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: [Chestnut grove, Forest brook]
   after: He sits there with feathers in his hair and a sour face, both arms roped backwards around the stump.
   classic: poacher
+  other:
+    sex: woman
+    name: "Poacher"
+    concept: "A sly catfolk woman in a ragged green hood, sitting against a tree stump and plucking one of the King's pheasants."
+    skills:
+    - "creeps up behind the stump and ropes her arms around it"
+    - "roars at her like an angry gamekeeper until she gives up"
+    after: "She sits there with feathers in her hair and a sour face, both arms roped backwards around the stump."
 - name: Horn in a stump
   concept: The splintered stump of an oak, as high as a person, with a beast's huge black horn stuck through it, glittering with veins of gold.
   kind: thing

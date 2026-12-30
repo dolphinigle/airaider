@@ -28,3 +28,8 @@ C = {
 "Wild ship's wheel": ("A ship's big wooden steering wheel, spinning wildly on its stand, its long handles a whirling blur.", "The wheel stands still, tied fast to its stand with a thick rope.", 1.7),
 "Sailor with a mop": ("A stern dragonkin woman in a sailor's shirt, holding a mop like a spear on top of a high wall of benches, tubs and buckets.", "The wall has a wide gap in it. She stands beside it with her mop and waves everybody through.", 2.6),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Hungry mutineer": ("A broad-shouldered orc man in a sailor's shirt, sitting gloomily with his ankles in irons on a long bar. He holds up a ship's biscuit with a worm in it.", "A broad-shouldered orc man in a sailor's shirt stands beside open irons on a long bar, stretching his legs and grinning.", None),
+ "Officer at the cake": ("A handsome man with neat brown curls and a blue officer's coat with golden buttons, secretly eating a big cream cake off a little table with both hands.", "A handsome man with neat brown curls and a blue officer's coat sits beside a ruined cream cake, cream on his nose, his wrists in irons chained to the leg of a little table.", None),
+}

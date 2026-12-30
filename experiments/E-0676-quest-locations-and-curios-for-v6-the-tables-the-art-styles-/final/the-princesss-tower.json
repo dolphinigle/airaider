@@ -213,7 +213,17 @@
     "Winding stair hall"
    ],
    "after": "She laughs and shakes her short golden hair, and the cut-off braid lies in a heap beside her.",
-   "classic": "long-haired prisoner of a tower"
+   "classic": "long-haired prisoner of a tower",
+   "other": {
+    "sex": "man",
+    "name": "Long-haired prisoner",
+    "concept": "A bored man in a linen shirt on a stool, half buried in his own copper-red braid, which is as thick as an arm.",
+    "skills": [
+     "gives him a bold new haircut",
+     "cuts through the thick braid with iron shears"
+    ],
+    "after": "He laughs and shakes his short copper-red hair, and the cut-off braid lies in a heap beside him."
+   }
   },
   {
    "name": "Strict governess",
@@ -239,7 +249,17 @@
     "Tower cellar",
     "Winding stair hall"
    ],
-   "after": "She sits stiff and sour on her chair, her hands roped behind it, and the three books are still on her head."
+   "after": "She sits stiff and sour on her chair, her hands roped behind it, and the three books are still on her head.",
+   "other": {
+    "sex": "man",
+    "name": "Strict tutor",
+    "concept": "A stern man in a high-necked black coat, very straight on a chair, three books on his head, the tower keys at his belt.",
+    "skills": [
+     "creeps up and ties his hands behind the chair, for he cannot turn his head",
+     "asks if a true gentleman can do it with his hands tied, and he proves it"
+    ],
+    "after": "He sits stiff and sour on his chair, his hands roped behind it, and the three books are still on his head."
+   }
   },
   {
    "name": "Tooth in a shield",

@@ -28,3 +28,8 @@ C = {
 "High-kicking dancer": ("A fairy woman in a white dancer's skirt and silk shoes, her eyes closed, kicking one long leg out at head height.", "She stands on both feet with one hand on her heart, smiling and out of breath.", None),
 "Row of marble dancers": ("Five dancing ladies of white marble in a row, holding hands so tightly that nobody can get between them.", "The middle marble dancer stands to one side, and there is a wide gap in the row.", 1.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Prince in boatman's clothes": ("A beautiful woman with a loose chestnut braid, in a patched boatman's shirt and trousers, a princess in hiding, her hands folded in a plea. A small golden crown peeps out of her travel bag. She is plainly a woman of about forty: a long face with strong cheekbones and chin, narrow eyes and laugh lines, a tall, grown-up build.", "A beautiful woman with a loose chestnut braid, in a patched boatman's shirt and trousers, winks with a finger on her lips, a travel bag over her shoulder and no crown to be seen. She is plainly a woman of about forty: a long face with strong cheekbones and chin, narrow eyes and laugh lines.", None),
+ "Black swan dancer": ('A proud fairy man, a lean dancer with sleek dark hair, in a black feather doublet and black hose, on the tips of his toes, swinging a long red silk ribbon like a lasso.', 'A fairy man with sleek dark hair, in a black feather doublet and black hose, stands wrapped in his own red silk ribbon from shoulders to knees, arms and all, with a big bow and a cross face.', None),
+}

@@ -6696,42 +6696,6 @@
   }
  },
  {
-  "id": "thrall-animal-handling-1",
-  "concept": {
-   "idle": "hugs the feed bucket, one hand hanging open",
-   "sad": "holds an empty dog collar against her chest",
-   "leisure": "plaits a tug rope from sackcloth strips",
-   "rest": "leans on the kennel bucket, chewing a crust",
-   "talk": "lowers a flat palm, as if commanding \"stay\"",
-   "angry": "bares her tusks in a low, silent growl",
-   "surprised": "ducks under the upturned bucket, coat in rags",
-   "celebrate": "lifts her face and howls, softly, like her pack",
-   "work": "combs an old hound's back in long strokes",
-   "walk": "carries the bucket low in both chained hands",
-   "blow": "drives her knee up behind the swung feed bucket"
-  },
-  "art": {
-   "who": "Orc woman, tall and toned with firm shoulders and long thighs, dull moss-green skin, dark hair hanging over her brow, two tusks, chained wrists.",
-   "idle": "She hugs the feed bucket in one arm, the other hand hanging open, staring far away.",
-   "sad": "She bows over an empty dog collar, pressing it to her chest with both hands.",
-   "leisure": "She plaits a thick tug rope from sackcloth strips, one end held under her foot, quietly absorbed.",
-   "rest": "She sits curled against the kennel bucket, chewing a crust of bread with a faraway look.",
-   "talk": "She lowers a flat palm toward somebody, calm and stern, as if telling a dog to stay.",
-   "angry": "She hunches forward like a guard dog, baring her tusks in a low growl.",
-   "surprised": "She ducks low under the upturned bucket, peeking out from its rim, startled, her coat in rags.",
-   "torn": "both coat sleeves ripped open, the coat's hem in long rags up one thigh",
-   "celebrate": "She throws back her head and howls softly at the sky like a wolf, eyes closed.",
-   "a": "She kneels beside an old sitting hound, setting a wooden comb at its neck, silent and sorrowful.",
-   "b": "She kneels beside the old sitting hound, drawing the comb down to its tail, silent and sorrowful.",
-   "other": "",
-   "windup": "She twists far away to the left, the feed bucket drawn back high in both hands, glaring.",
-   "attack": "She slams the feed bucket out to the right with both hands, one knee driving up behind it.",
-   "carry": "Feed bucket held low in both chained hands",
-   "swing": "none",
-   "grip": "both hands"
-  }
- },
- {
   "id": "thrall-animal-handling-2",
   "concept": {
    "idle": "cuddles the fluffy brush like a baby rabbit",
@@ -7377,42 +7341,6 @@
    "carry": "Sausage string over the left forearm, right hand on hip",
    "swing": "none",
    "grip": "right hand"
-  }
- },
- {
-  "id": "thrall-cooking-5",
-  "concept": {
-   "idle": "stands at attention, ladle upright like a spear",
-   "sad": "sets out empty soup bowls in a row",
-   "leisure": "listens to a tiny music box, eyes closed",
-   "rest": "sleeps curled round ladle, jerkin pulled over head",
-   "talk": "mimes eating with cupped fingers, brows raised",
-   "angry": "bends ladle's iron handle in silent fists",
-   "surprised": "clutches torn jerkin and linen, eyes suddenly awake",
-   "celebrate": "swings her knees high in her regiment's march",
-   "work": "ladles soup up and pours it back",
-   "walk": "ladle trailing from right hand, left arm limp",
-   "blow": "brings ladle down two-handed, face utterly blank"
-  },
-  "art": {
-   "who": "Chubby, broad-shouldered orc woman with slate-green skin, limp iron-grey shoulder-length hair, thick short tusks, an iron collar and a drab blanket jerkin.",
-   "idle": "She stands at attention with her big ladle upright beside her like a spear, staring far away.",
-   "sad": "She kneels behind a short row of empty soup bowls, setting down the last one, forlorn.",
-   "leisure": "She holds a tiny playing music box to her ear, eyes closed, smiling faintly.",
-   "rest": "She sleeps curled up round her ladle, the jerkin pulled over her head like a blanket.",
-   "talk": "She lifts cupped fingers to her mouth, miming eating, brows raised in a gentle question.",
-   "angry": "She bends the iron handle of her ladle in both fists, head lowered, grimly silent.",
-   "surprised": "She staggers back clutching her torn jerkin closed, her eyes suddenly wide awake.",
-   "torn": "the jerkin at one shoulder and the side, the linen shift open up one thigh",
-   "celebrate": "She marches on the spot with one knee swung high, ladle on her shoulder, quietly proud.",
-   "a": "She bends over a small soup cauldron, her large iron ladle sunk deep in it, hollow-eyed.",
-   "b": "She stands upright at the small cauldron, ladle lifted to her chin, soup streaming back down, weary.",
-   "other": "",
-   "windup": "She leans back to the left, ladle raised high behind her head in both hands, face blank.",
-   "attack": "She brings the ladle down far to the right with both hands, her face still blank.",
-   "carry": "Ladle trailing low from the right hand",
-   "swing": "left",
-   "grip": "both hands"
   }
  },
  {

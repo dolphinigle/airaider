@@ -28,3 +28,8 @@ C = {
 "Grabbing stone tongs": ("Giant iron tongs hanging from a three-legged wooden frame, snapping shut on their chain, their two claws as big as a person.", "The iron tongs hang still in their frame, closed tightly around a block of stone.", 2.1),
 "Fallen crane": ("A big wooden crane, fallen on its side, a high tangle of beams, iron hooks and ropes.", "The wooden crane lies there in two halves, with a wide gap between them.", 1.6),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Rebel with a plan": ('A wolfkin woman in a torn fur coat, broken shackles on her wrists, kneeling at a stone block with a map laid out in pebbles. She waves eagerly for company.', 'A wolfkin woman in a torn fur coat, broken shackles on her wrists, stands behind the stone block with a fierce grin, a pickaxe over her shoulder.', 1.0),
+ "Overseer in a footbath": ('A dragonkin man, broad and strong, in white furs, a whip in his lap, sitting on a stone block with both feet in a wooden tub of steaming water.', 'A dragonkin man, broad and strong, in white furs, sits furious on a stone block, wound up in rope from shoulders to knees, his hands tied, his feet still in a wooden tub of steaming water.', None),
+}

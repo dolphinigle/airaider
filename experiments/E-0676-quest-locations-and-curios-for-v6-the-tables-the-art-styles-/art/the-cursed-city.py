@@ -28,3 +28,8 @@ C = {
 "Whirling weathercock": ("A big iron weathercock with burning eyes and a sharp beak on a broken brick chimney, whirling round and hacking in all directions.", "The iron weathercock stands still on its chimney, its eyes dark and its beak turned away.", 1.9),
 "Stone face gate": ("A stone gateway completely filled by one giant horned demon face of stone. Its huge mouth, the only door, is shut tight, and it scowls.", "The mouth of the giant stone face stands wide open like a doorway.", 2.1, "thing"),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Scholar at a tablet": ('A catfolk woman with round glasses, a neat long coat and a notebook before a tall stone tablet with red signs. She scratches her head and waves for help.', 'She sits beside the tablet in her long coat and round glasses and beams, holding her notebook high in the air.', 1.3),
+ "Looter with a sack": ('A masked elf man, lean and handsome with short dark hair, kneeling at an old wooden post, stuffing golden door handles into a fat sack and looking guiltily over his shoulder. He is plainly a man of about forty: a long face with a square jaw and stubble, narrow eyes and lines beside the mouth, broad shoulders.', 'He stands tied to the post, a rope wound around him many times, with a sour face. The sack lies at his feet. He is plainly a man of about forty: a long face with a square jaw and stubble, narrow eyes and lines beside the mouth.', 1.2),
+}

@@ -155,7 +155,17 @@
     "Court of clay pipes"
    ],
    "after": "She stands beside the stone lion with a big smile, dusty, the sketchbook under her arm.",
-   "classic": "person under rubble"
+   "classic": "person under rubble",
+   "other": {
+    "sex": "man",
+    "name": "Scholar under a lion",
+    "concept": "A dragonkin man sitting among broken bricks with a fallen stone lion across his legs, calmly drawing it in his sketchbook.",
+    "skills": [
+     "levers the lion up with an iron bar",
+     "lifts the lion just long enough"
+    ],
+    "after": "He stands beside the stone lion with a big smile, dusty, the sketchbook under his arm."
+   }
   },
   {
    "name": "Jewel thief with an eyeglass",
@@ -187,6 +197,16 @@
     "title": "An elegant elf man at the fallen stone head of a king.",
     "before": "a grown, slim elf man with pointed ears and smooth silver hair, in a dark red velvet coat with lace cuffs, a round eyeglass in one eye, kneeling beside the huge fallen stone head of a crowned king, as high as his chest. With greedy care he prises the big red ruby out of the stone crown with a small knife.",
     "after": "the same man with the same face, hair, eyeglass and coat, sitting on the ground with his back against the same stone head, thick rope wound tightly around him from his shoulders to his knees, looking offended, the big red ruby sitting in the stone crown again."
+   },
+   "other": {
+    "sex": "woman",
+    "name": "Jewel thief with an eyeglass",
+    "concept": "An elegant elf woman in a velvet coat, an eyeglass in one eye, prising the big ruby out of a fallen stone king's crown.",
+    "skills": [
+     "catches her with a lasso and winds the rest of the rope round her",
+     "roars at her to put the ruby back and hold still"
+    ],
+    "after": "She sits against the stone head, roped tightly from her shoulders to her knees, the ruby back in the crown."
    },
    "height": null
   },

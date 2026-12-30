@@ -28,3 +28,8 @@ C = {
 "Grabbing ivy": ("A broken stone column wrapped in dark ivy, its long shoots reaching out like arms and slashing with a rusty dagger.", "The ivy lies tightly around its stone column, and the rusty dagger lies on the ground.", 1.7),
 "Fallen turret": ("The round top of a stone castle turret with battlements and a small window, fallen down in one piece and lying on its side.", "An opening as big as a door leads right through the walls of the fallen turret.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Wounded knight": ("A tall, fair-haired man with a short beard, in badly dented knight's armour, sitting pale and weak against a broken stone column.", "A tall, fair-haired man with a short beard, in knight's armour, kneels on one knee before the broken column with his sword held upright, smiling and ready.", 1.1),
+ "False king": ('A smug woman with piled-up auburn curls, in a plain dress, a cloak made of a curtain and a paper crown, sitting like a queen on the bench of open wooden stocks, a box of coins on her knees.', 'A woman with piled-up auburn curls, in a plain dress and a cloak made of a curtain, sits on the bench, wrists and ankles locked in the stocks, the paper crown down over one eye.', None),
+}

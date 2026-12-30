@@ -213,7 +213,17 @@
     "Trees of lost lanterns"
    ],
    "after": "He sits there laughing, with the string rolled up into a neat ball in his hand.",
-   "classic": "lost explorer"
+   "classic": "lost explorer",
+   "other": {
+    "sex": "woman",
+    "name": "Explorer with a string",
+    "concept": "An orc woman in explorer's clothes on her backpack, staring at both ends of the string that she laid to find her way.",
+    "skills": [
+     "shows her how to find north by the moss on the trees",
+     "promises her that the company never leaves anybody behind"
+    ],
+    "after": "She sits there laughing, with the string rolled up into a neat ball in her hand."
+   }
   },
   {
    "name": "False forest guide",
@@ -239,7 +249,17 @@
     "Moss-covered tents"
    ],
    "after": "He stands there offended, his wrists roped together and a big cowbell around his neck so that he cannot get lost.",
-   "classic": "false guide"
+   "classic": "false guide",
+   "other": {
+    "sex": "woman",
+    "name": "False forest guide",
+    "concept": "A sly catfolk woman in a big green guide's hat, sweetly beckoning to the squad, a rope and an open sack hidden behind her back.",
+    "skills": [
+     "roars at her until she admits that she sells lost people to the wardens",
+     "asks how much the wardens would pay for a false guide, until she gives up"
+    ],
+    "after": "She stands there offended, her wrists roped together and a big cowbell around her neck so that she cannot get lost."
+   }
   },
   {
    "name": "Stump with feet",

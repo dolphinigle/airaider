@@ -29,3 +29,8 @@ C = {
 "Crocodile on chicken legs": ("A crocodile stitched onto two long chicken legs, snapping its huge jaws.", "The crocodile sits on the ground like a hen, its long head hidden under one little wing.", 1.4),
 "Fence of lightning": ("Two iron posts with a thick net of copper wires between them, blue lightning crackling all over it.", "The copper wires hang down cut and dark from the two iron posts, with nothing between them.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man with a toothache": ("A big, strong orc woman with a long black plait, in a leather top and trousers, strapped to a dentist's chair. A cloth is tied around her swollen cheek, her eyes wide with fear.", "A big, strong orc woman with a long black plait, in a leather top and trousers, sits on the edge of a dentist's chair, its straps hanging loose, and proudly holds up her own big tooth.", None),
+ "Mad golem maker": ('A beautiful, wild-eyed woman with a white streak in her towering red curls and long rubber gloves, giggling. She sews a third arm onto a cloth dummy.', 'A beautiful woman with a white streak in her towering red curls wears a tight white straitjacket, her own arms crossed and buckled in its long sleeves. She stands with an offended face beside a bare three-armed cloth dummy.', None),
+}

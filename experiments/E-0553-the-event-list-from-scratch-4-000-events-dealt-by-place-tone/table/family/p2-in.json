@@ -1,0 +1,1055 @@
+[
+ {
+  "id": "fp01",
+  "kind": "Pregnancy",
+  "thing": [
+   "northerner",
+   "northerner"
+  ],
+  "facts": "The father {A} is a northerner; the mother {B} is a northerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp02",
+  "kind": "Pregnancy",
+  "thing": [
+   "northerner",
+   "westerner"
+  ],
+  "facts": "The father {A} is a northerner; the mother {B} is a westerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp03",
+  "kind": "Pregnancy",
+  "thing": [
+   "northerner",
+   "easterner"
+  ],
+  "facts": "The father {A} is a northerner; the mother {B} is an easterner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp04",
+  "kind": "Pregnancy",
+  "thing": [
+   "northerner",
+   "southerner"
+  ],
+  "facts": "The father {A} is a northerner; the mother {B} is a southerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp05",
+  "kind": "Pregnancy",
+  "thing": [
+   "northerner",
+   "wolfkin"
+  ],
+  "facts": "The father {A} is a northerner; the mother {B} is a wolfkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp06",
+  "kind": "Pregnancy",
+  "thing": [
+   "northerner",
+   "catfolk"
+  ],
+  "facts": "The father {A} is a northerner; the mother {B} is a catfolk.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp07",
+  "kind": "Pregnancy",
+  "thing": [
+   "northerner",
+   "elf"
+  ],
+  "facts": "The father {A} is a northerner; the mother {B} is an elf.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp08",
+  "kind": "Pregnancy",
+  "thing": [
+   "northerner",
+   "dragonkin"
+  ],
+  "facts": "The father {A} is a northerner; the mother {B} is a dragonkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp09",
+  "kind": "Pregnancy",
+  "thing": [
+   "northerner",
+   "orc"
+  ],
+  "facts": "The father {A} is a northerner; the mother {B} is an orc.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp10",
+  "kind": "Pregnancy",
+  "thing": [
+   "westerner",
+   "northerner"
+  ],
+  "facts": "The father {A} is a westerner; the mother {B} is a northerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp11",
+  "kind": "Pregnancy",
+  "thing": [
+   "westerner",
+   "westerner"
+  ],
+  "facts": "The father {A} is a westerner; the mother {B} is a westerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp12",
+  "kind": "Pregnancy",
+  "thing": [
+   "westerner",
+   "easterner"
+  ],
+  "facts": "The father {A} is a westerner; the mother {B} is an easterner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp13",
+  "kind": "Pregnancy",
+  "thing": [
+   "westerner",
+   "southerner"
+  ],
+  "facts": "The father {A} is a westerner; the mother {B} is a southerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp14",
+  "kind": "Pregnancy",
+  "thing": [
+   "westerner",
+   "wolfkin"
+  ],
+  "facts": "The father {A} is a westerner; the mother {B} is a wolfkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp15",
+  "kind": "Pregnancy",
+  "thing": [
+   "westerner",
+   "catfolk"
+  ],
+  "facts": "The father {A} is a westerner; the mother {B} is a catfolk.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp16",
+  "kind": "Pregnancy",
+  "thing": [
+   "westerner",
+   "elf"
+  ],
+  "facts": "The father {A} is a westerner; the mother {B} is an elf.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp17",
+  "kind": "Pregnancy",
+  "thing": [
+   "westerner",
+   "dragonkin"
+  ],
+  "facts": "The father {A} is a westerner; the mother {B} is a dragonkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp18",
+  "kind": "Pregnancy",
+  "thing": [
+   "westerner",
+   "orc"
+  ],
+  "facts": "The father {A} is a westerner; the mother {B} is an orc.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp19",
+  "kind": "Pregnancy",
+  "thing": [
+   "easterner",
+   "northerner"
+  ],
+  "facts": "The father {A} is an easterner; the mother {B} is a northerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp20",
+  "kind": "Pregnancy",
+  "thing": [
+   "easterner",
+   "westerner"
+  ],
+  "facts": "The father {A} is an easterner; the mother {B} is a westerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp21",
+  "kind": "Pregnancy",
+  "thing": [
+   "easterner",
+   "easterner"
+  ],
+  "facts": "The father {A} is an easterner; the mother {B} is an easterner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp22",
+  "kind": "Pregnancy",
+  "thing": [
+   "easterner",
+   "southerner"
+  ],
+  "facts": "The father {A} is an easterner; the mother {B} is a southerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp23",
+  "kind": "Pregnancy",
+  "thing": [
+   "easterner",
+   "wolfkin"
+  ],
+  "facts": "The father {A} is an easterner; the mother {B} is a wolfkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp24",
+  "kind": "Pregnancy",
+  "thing": [
+   "easterner",
+   "catfolk"
+  ],
+  "facts": "The father {A} is an easterner; the mother {B} is a catfolk.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp25",
+  "kind": "Pregnancy",
+  "thing": [
+   "easterner",
+   "elf"
+  ],
+  "facts": "The father {A} is an easterner; the mother {B} is an elf.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp26",
+  "kind": "Pregnancy",
+  "thing": [
+   "easterner",
+   "dragonkin"
+  ],
+  "facts": "The father {A} is an easterner; the mother {B} is a dragonkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp27",
+  "kind": "Pregnancy",
+  "thing": [
+   "easterner",
+   "orc"
+  ],
+  "facts": "The father {A} is an easterner; the mother {B} is an orc.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp28",
+  "kind": "Pregnancy",
+  "thing": [
+   "southerner",
+   "northerner"
+  ],
+  "facts": "The father {A} is a southerner; the mother {B} is a northerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp29",
+  "kind": "Pregnancy",
+  "thing": [
+   "southerner",
+   "westerner"
+  ],
+  "facts": "The father {A} is a southerner; the mother {B} is a westerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp30",
+  "kind": "Pregnancy",
+  "thing": [
+   "southerner",
+   "easterner"
+  ],
+  "facts": "The father {A} is a southerner; the mother {B} is an easterner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp31",
+  "kind": "Pregnancy",
+  "thing": [
+   "southerner",
+   "southerner"
+  ],
+  "facts": "The father {A} is a southerner; the mother {B} is a southerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp32",
+  "kind": "Pregnancy",
+  "thing": [
+   "southerner",
+   "wolfkin"
+  ],
+  "facts": "The father {A} is a southerner; the mother {B} is a wolfkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp33",
+  "kind": "Pregnancy",
+  "thing": [
+   "southerner",
+   "catfolk"
+  ],
+  "facts": "The father {A} is a southerner; the mother {B} is a catfolk.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp34",
+  "kind": "Pregnancy",
+  "thing": [
+   "southerner",
+   "elf"
+  ],
+  "facts": "The father {A} is a southerner; the mother {B} is an elf.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp35",
+  "kind": "Pregnancy",
+  "thing": [
+   "southerner",
+   "dragonkin"
+  ],
+  "facts": "The father {A} is a southerner; the mother {B} is a dragonkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp36",
+  "kind": "Pregnancy",
+  "thing": [
+   "southerner",
+   "orc"
+  ],
+  "facts": "The father {A} is a southerner; the mother {B} is an orc.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp37",
+  "kind": "Pregnancy",
+  "thing": [
+   "wolfkin",
+   "northerner"
+  ],
+  "facts": "The father {A} is a wolfkin; the mother {B} is a northerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp38",
+  "kind": "Pregnancy",
+  "thing": [
+   "wolfkin",
+   "westerner"
+  ],
+  "facts": "The father {A} is a wolfkin; the mother {B} is a westerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp39",
+  "kind": "Pregnancy",
+  "thing": [
+   "wolfkin",
+   "easterner"
+  ],
+  "facts": "The father {A} is a wolfkin; the mother {B} is an easterner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp40",
+  "kind": "Pregnancy",
+  "thing": [
+   "wolfkin",
+   "southerner"
+  ],
+  "facts": "The father {A} is a wolfkin; the mother {B} is a southerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp41",
+  "kind": "Pregnancy",
+  "thing": [
+   "wolfkin",
+   "wolfkin"
+  ],
+  "facts": "The father {A} is a wolfkin; the mother {B} is a wolfkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp42",
+  "kind": "Pregnancy",
+  "thing": [
+   "wolfkin",
+   "catfolk"
+  ],
+  "facts": "The father {A} is a wolfkin; the mother {B} is a catfolk.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp43",
+  "kind": "Pregnancy",
+  "thing": [
+   "wolfkin",
+   "elf"
+  ],
+  "facts": "The father {A} is a wolfkin; the mother {B} is an elf.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp44",
+  "kind": "Pregnancy",
+  "thing": [
+   "wolfkin",
+   "dragonkin"
+  ],
+  "facts": "The father {A} is a wolfkin; the mother {B} is a dragonkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp45",
+  "kind": "Pregnancy",
+  "thing": [
+   "wolfkin",
+   "orc"
+  ],
+  "facts": "The father {A} is a wolfkin; the mother {B} is an orc.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp46",
+  "kind": "Pregnancy",
+  "thing": [
+   "catfolk",
+   "northerner"
+  ],
+  "facts": "The father {A} is a catfolk; the mother {B} is a northerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp47",
+  "kind": "Pregnancy",
+  "thing": [
+   "catfolk",
+   "westerner"
+  ],
+  "facts": "The father {A} is a catfolk; the mother {B} is a westerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp48",
+  "kind": "Pregnancy",
+  "thing": [
+   "catfolk",
+   "easterner"
+  ],
+  "facts": "The father {A} is a catfolk; the mother {B} is an easterner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp49",
+  "kind": "Pregnancy",
+  "thing": [
+   "catfolk",
+   "southerner"
+  ],
+  "facts": "The father {A} is a catfolk; the mother {B} is a southerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp50",
+  "kind": "Pregnancy",
+  "thing": [
+   "catfolk",
+   "wolfkin"
+  ],
+  "facts": "The father {A} is a catfolk; the mother {B} is a wolfkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp51",
+  "kind": "Pregnancy",
+  "thing": [
+   "catfolk",
+   "catfolk"
+  ],
+  "facts": "The father {A} is a catfolk; the mother {B} is a catfolk.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp52",
+  "kind": "Pregnancy",
+  "thing": [
+   "catfolk",
+   "elf"
+  ],
+  "facts": "The father {A} is a catfolk; the mother {B} is an elf.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp53",
+  "kind": "Pregnancy",
+  "thing": [
+   "catfolk",
+   "dragonkin"
+  ],
+  "facts": "The father {A} is a catfolk; the mother {B} is a dragonkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp54",
+  "kind": "Pregnancy",
+  "thing": [
+   "catfolk",
+   "orc"
+  ],
+  "facts": "The father {A} is a catfolk; the mother {B} is an orc.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp55",
+  "kind": "Pregnancy",
+  "thing": [
+   "elf",
+   "northerner"
+  ],
+  "facts": "The father {A} is an elf; the mother {B} is a northerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp56",
+  "kind": "Pregnancy",
+  "thing": [
+   "elf",
+   "westerner"
+  ],
+  "facts": "The father {A} is an elf; the mother {B} is a westerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp57",
+  "kind": "Pregnancy",
+  "thing": [
+   "elf",
+   "easterner"
+  ],
+  "facts": "The father {A} is an elf; the mother {B} is an easterner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp58",
+  "kind": "Pregnancy",
+  "thing": [
+   "elf",
+   "southerner"
+  ],
+  "facts": "The father {A} is an elf; the mother {B} is a southerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp59",
+  "kind": "Pregnancy",
+  "thing": [
+   "elf",
+   "wolfkin"
+  ],
+  "facts": "The father {A} is an elf; the mother {B} is a wolfkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp60",
+  "kind": "Pregnancy",
+  "thing": [
+   "elf",
+   "catfolk"
+  ],
+  "facts": "The father {A} is an elf; the mother {B} is a catfolk.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp61",
+  "kind": "Pregnancy",
+  "thing": [
+   "elf",
+   "elf"
+  ],
+  "facts": "The father {A} is an elf; the mother {B} is an elf.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp62",
+  "kind": "Pregnancy",
+  "thing": [
+   "elf",
+   "dragonkin"
+  ],
+  "facts": "The father {A} is an elf; the mother {B} is a dragonkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp63",
+  "kind": "Pregnancy",
+  "thing": [
+   "elf",
+   "orc"
+  ],
+  "facts": "The father {A} is an elf; the mother {B} is an orc.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp64",
+  "kind": "Pregnancy",
+  "thing": [
+   "dragonkin",
+   "northerner"
+  ],
+  "facts": "The father {A} is a dragonkin; the mother {B} is a northerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp65",
+  "kind": "Pregnancy",
+  "thing": [
+   "dragonkin",
+   "westerner"
+  ],
+  "facts": "The father {A} is a dragonkin; the mother {B} is a westerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp66",
+  "kind": "Pregnancy",
+  "thing": [
+   "dragonkin",
+   "easterner"
+  ],
+  "facts": "The father {A} is a dragonkin; the mother {B} is an easterner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp67",
+  "kind": "Pregnancy",
+  "thing": [
+   "dragonkin",
+   "southerner"
+  ],
+  "facts": "The father {A} is a dragonkin; the mother {B} is a southerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp68",
+  "kind": "Pregnancy",
+  "thing": [
+   "dragonkin",
+   "wolfkin"
+  ],
+  "facts": "The father {A} is a dragonkin; the mother {B} is a wolfkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp69",
+  "kind": "Pregnancy",
+  "thing": [
+   "dragonkin",
+   "catfolk"
+  ],
+  "facts": "The father {A} is a dragonkin; the mother {B} is a catfolk.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp70",
+  "kind": "Pregnancy",
+  "thing": [
+   "dragonkin",
+   "elf"
+  ],
+  "facts": "The father {A} is a dragonkin; the mother {B} is an elf.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp71",
+  "kind": "Pregnancy",
+  "thing": [
+   "dragonkin",
+   "dragonkin"
+  ],
+  "facts": "The father {A} is a dragonkin; the mother {B} is a dragonkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp72",
+  "kind": "Pregnancy",
+  "thing": [
+   "dragonkin",
+   "orc"
+  ],
+  "facts": "The father {A} is a dragonkin; the mother {B} is an orc.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp73",
+  "kind": "Pregnancy",
+  "thing": [
+   "orc",
+   "northerner"
+  ],
+  "facts": "The father {A} is an orc; the mother {B} is a northerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp74",
+  "kind": "Pregnancy",
+  "thing": [
+   "orc",
+   "westerner"
+  ],
+  "facts": "The father {A} is an orc; the mother {B} is a westerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp75",
+  "kind": "Pregnancy",
+  "thing": [
+   "orc",
+   "easterner"
+  ],
+  "facts": "The father {A} is an orc; the mother {B} is an easterner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp76",
+  "kind": "Pregnancy",
+  "thing": [
+   "orc",
+   "southerner"
+  ],
+  "facts": "The father {A} is an orc; the mother {B} is a southerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp77",
+  "kind": "Pregnancy",
+  "thing": [
+   "orc",
+   "wolfkin"
+  ],
+  "facts": "The father {A} is an orc; the mother {B} is a wolfkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp78",
+  "kind": "Pregnancy",
+  "thing": [
+   "orc",
+   "catfolk"
+  ],
+  "facts": "The father {A} is an orc; the mother {B} is a catfolk.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp79",
+  "kind": "Pregnancy",
+  "thing": [
+   "orc",
+   "elf"
+  ],
+  "facts": "The father {A} is an orc; the mother {B} is an elf.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp80",
+  "kind": "Pregnancy",
+  "thing": [
+   "orc",
+   "dragonkin"
+  ],
+  "facts": "The father {A} is an orc; the mother {B} is a dragonkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fp81",
+  "kind": "Pregnancy",
+  "thing": [
+   "orc",
+   "orc"
+  ],
+  "facts": "The father {A} is an orc; the mother {B} is an orc.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ }
+]

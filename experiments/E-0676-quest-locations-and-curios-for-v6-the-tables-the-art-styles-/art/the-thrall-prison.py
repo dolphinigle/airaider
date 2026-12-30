@@ -28,3 +28,8 @@ C = {
 "Wild sewing machine": ("An iron sewing machine as big as a horse, running wildly by itself, its needle as long as a sword stabbing down.", "The big sewing machine stands still, its leather belt hanging down in two pieces.", 1.5),
 "Corrupt guard": ("A high barred iron gate between two stone posts. A guard with a ring of keys leans on it, whistling, one open hand held out.", "The barred gate stands wide open. The guard beside it looks the other way, his hand closed.", 1.7),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Prisoner with wings": ('A handsome man with tousled blond hair, in grey prison clothes, big homemade wings of bed sheets and broomsticks on his arms, one of them torn and broken. He looks at it sadly.', 'A handsome man with tousled blond hair, in grey prison clothes, stands beaming, his homemade wings of bed sheets and broomsticks whole and spread wide, a small travel bag on his back.', None),
+ "Prison warden": ('A stiff, beautiful woman in a dark uniform with huge round glasses, a tight brown bun and many keys on her belt, sitting on a stool and counting the knots in a long rope of bed sheets.', 'A woman with huge round glasses and a tight brown bun sits on a stool wound up in bed sheets to her glasses, her hands tied, her keys on the ground.', None),
+}

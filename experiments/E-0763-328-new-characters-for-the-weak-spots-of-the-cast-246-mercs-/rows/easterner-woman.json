@@ -1,0 +1,648 @@
+{
+ "faith-5": {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-5",
+  "name": "Korean temple incense heiress",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A pampered Korean temple heiress who burns costly sacred incense and is politely amazed by ordinary hardship.",
+  "personality": "spoiled, sheltered, generous, easily surprised",
+  "expression": "raised brows and parted lips in polite, pampered surprise",
+  "face": "a Korean face, adult and lovely, fair, dewy skin, a smooth oval shape with high soft cheekbones, a delicate straight nose, glossy pink lips, large round hazel eyes, honey-brown hair in a thick crown braid set with pearl pins, loose lengths falling behind",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, fair, dewy skin at her throat and hands",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered brocade ceremonial robe",
+  "clothes": "a layered ceremonial robe of heavy lychee-pink brocade, crossed and closed at the chest under a broad pearl-sewn collar, huge wide sleeves lined in jade mint, a bright gold sash tied high to mark the waist, full skirts falling to a long trailing hem, pink silk slippers",
+  "palette": [
+   [
+    "lychee pink",
+    "#d9788f"
+   ],
+   [
+    "jade mint",
+    "#a9d6bd"
+   ],
+   [
+    "bright gold",
+    "#d8a93a"
+   ]
+  ],
+  "kit": "a long-handled gold incense burner with a pierced lid, trailing ribbons of fragrant, softly glowing smoke",
+  "variant": "long-handled gold incense burner",
+  "work": "artistry: plays the long silk-stringed zither and sings for the evening guests",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ "spirit-unorthodox-5": {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-5",
+  "name": "Chinese haunted-key thief",
+  "archetypeFamily": "trickster",
+  "twist": "A light-fingered Chinese thief who opens any lock with haunted keys and robs only the rich.",
+  "personality": "roguish, quick, charming, secretly conscientious",
+  "expression": "a crooked half-smile and a sly sideways glance",
+  "face": "a Chinese face with light tan skin, a lean adult shape with sharp cheekbones and a narrow chin, a slim, slightly upturned nose and a wide, mobile mouth; narrow bright green eyes under angled brows; ash-lilac hair, choppy and chin-length, tucked behind one ear",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, light tan skin on her bare shoulders and arms",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "boned suede corset with laced breeches",
+  "clothes": "a boned slate-blue suede corset laced firmly up the front, shoulders and arms bare, skin-close charcoal breeches laced down the outer thighs, two long slate-blue swallow-tails lined in marigold hanging from the back of the waist, a slim charcoal belt, soft charcoal knee boots with folded cuffs",
+  "palette": [
+   [
+    "slate blue",
+    "#4f6b8c"
+   ],
+   [
+    "marigold",
+    "#eba42c"
+   ],
+   [
+    "charcoal",
+    "#2e2f35"
+   ]
+  ],
+  "kit": "a large iron ring of old haunted keys, with a few thumb-sized key ghosts glowing pale marigold around it",
+  "variant": "ring of haunted keys",
+  "work": "Roguery: charms wealthy guests as a witty courtier in the Salon",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "western"
+ },
+ "leadership-6": {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-6",
+  "name": "Chinese full-plate camp warden",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A fearful Chinese camp warden who plans for every disaster and wears full armour to roll call.",
+  "personality": "nervous, watchful, conscientious, easily startled",
+  "expression": "wide, worried eyes and a bitten lower lip",
+  "face": "a Chinese face, an adult woman with pale fair skin, a soft diamond shape with gently marked cheekbones, a small rounded nose, thin upturned brows and full pale-pink lips; big light brown eyes with long lashes; chestnut hair in a long side braid that is working loose",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, pale fair skin at her face",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "full knight's plate with extra straps",
+  "clothes": "a full suit of pale steel knight's plate closed to the throat, the breastplate shaped to a clear waist, rounded shoulder plates, plated arms and gauntlets, hip plates and long plated legs, far too many dusty-violet leather straps buckled across it all, buttercup quilted lining showing at every joint, steel plate boots",
+  "palette": [
+   [
+    "pale steel",
+    "#aeb6bf"
+   ],
+   [
+    "buttercup",
+    "#f2d160"
+   ],
+   [
+    "dusty violet",
+    "#7c6592"
+   ]
+  ],
+  "kit": "a plate-sized brass alarm gong and its padded striker; rolled camp maps tucked in the strap at her hip",
+  "variant": "alarm gong and camp maps",
+  "work": "Leadership: camp warden, calling the roll, setting the watches and running the alarm drills",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "holy-5": {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-5",
+  "name": "Korean silver-tongued light mage",
+  "archetypeFamily": "schemer",
+  "twist": "A silver-tongued Korean light mage who talks enemies into surrender before drawing her shining rapier.",
+  "personality": "persuasive, confident, flirtatious, quick-witted",
+  "expression": "an easy, winning smile with one brow raised",
+  "face": "a Korean face, a grown woman in her late twenties with fair, warm-toned skin, a sleek, tapered face with a clean jawline, a high straight nose and curved claret lips; long amber eyes under sleek arched brows; caramel hair, short and wavy, swept to one side",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; fair, warm-toned skin at her throat and collarbones",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "patterned silk coat with low neckline",
+  "clothes": "a cornflower-blue silk coat patterned with apricot-gold pomegranates, cut to a low open neckline edged in apricot gold, wrapped firmly shut at the waist by a broad deep-claret sash, fitted sleeves flaring at the wrist, thigh-length skirts split at both sides over slim claret trousers, pointed apricot-gold ankle boots",
+  "palette": [
+   [
+    "cornflower blue",
+    "#5b8def"
+   ],
+   [
+    "apricot gold",
+    "#f2b866"
+   ],
+   [
+    "deep claret",
+    "#5e1830"
+   ]
+  ],
+  "kit": "a slim rapier with a blade of golden light and a curled gold hilt, its empty claret scabbard at her sash",
+  "variant": "slim rapier of golden light",
+  "work": "negotiation: brokers contracts and talks buyers and sellers into a fair-sounding price",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ "roguery-6": {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-6",
+  "name": "Japanese weeping Salon hostess",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender-hearted Japanese Salon hostess who weeps at every love song and comforts guests through her tears.",
+  "personality": "tearful, affectionate, sentimental, resilient",
+  "expression": "brimming eyes, a pink nose and a trembling smile",
+  "face": "a Japanese face, adult and softly rounded, with fair, rosy skin, smooth full cheeks, a small pink-tipped nose and soft full lips; large, wet blue-grey eyes with long damp lashes under gentle brows; pale strawberry hair in long soft waves, half pinned up",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; fair, rosy skin",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "loose hostess's kimono gown with apron",
+  "clothes": "a loose rain-blue hostess's kimono gown in soft matt silk, crossed neatly at the neck, with wide sleeves falling past the wrists and a long skirt to the ankles, a high apricot sash tied firmly under the bust, a raspberry apron cut in overlapping petal shapes over the skirt, white split-toed socks and flat sandals",
+  "palette": [
+   [
+    "rain blue",
+    "#4f7396"
+   ],
+   [
+    "apricot",
+    "#f2b48c"
+   ],
+   [
+    "raspberry",
+    "#c9476f"
+   ]
+  ],
+  "kit": "a few embroidered silk handkerchiefs and a round wicker basket of fresh roses",
+  "variant": "silk handkerchiefs and a basket of roses",
+  "work": "Roguery: comfort hostess of the Salon, giving roses to the guests and consoling the heartbroken",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ "spirit-nature-5": {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-5",
+  "name": "Japanese willow-spirit penitent",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful Japanese shaman, once an army officer, who serves a willow spirit to repay old wrongs.",
+  "personality": "remorseful, dutiful, humble, silent",
+  "expression": "lowered eyes, quiet grief and closed lips",
+  "face": "a Japanese face, adult and finely drawn, with pale fair skin, a long oval shape, high delicate cheekbones, a slim straight nose and pale, closed lips; downcast grey-green eyes with long lashes under straight, thin brows; dark moss-brown hair, long and straight, tied low with plain cord",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; pale fair skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "military",
+  "clothingSubtype": "long buttoned officer's coat",
+  "clothes": "a long ash-violet wool officer's coat buttoned to the chin, cut straight through the shoulders and narrow at the waist, darker patches showing where the badges were removed, belted with a willow-green cord wound twice and knotted at the side, the skirts falling to mid-calf over slim soft-black trousers and plain soft-black boots",
+  "palette": [
+   [
+    "ash violet",
+    "#6f6678"
+   ],
+   [
+    "willow green",
+    "#9fb56a"
+   ],
+   [
+    "soft black",
+    "#2c2a2e"
+   ]
+  ],
+  "kit": "a weeping willow spirit of pale green light with long, sweeping, glowing branches",
+  "variant": "weeping willow spirit",
+  "work": "Nature: plants young trees and tends the orchard rows on the farm",
+  "heritage": "japanese",
+  "skin": "pale fair",
+  "dress": "eastern"
+ },
+ "athletics-6": {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-6",
+  "name": "Chinese bark peeler",
+  "archetypeFamily": "yandere",
+  "twist": "A sweetly obsessive Chinese who strips bark from logs and smiles only for her one beloved.",
+  "personality": "obsessive, devoted, jealous, sweet-voiced",
+  "expression": "a tender, fixed smile and an unblinking, adoring stare",
+  "face": "a Chinese face, a grown woman in her late twenties; fair skin flushed at the cheeks, a smooth oval face with a neat, narrow chin, a delicate low-bridged nose and soft, curved lips; wide honey-gold eyes under thin, level brows; wine-red hair in two low, loose braids",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms; fair skin",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "laced wool overdress with linen sleeves",
+  "clothes": "a snug knee-length rose-red wool overdress, sleeveless and closely cut over the hips, laced at the waist with a dark bark-brown cord, over a pale-lilac linen shirt with a modest round neck and tight sleeves embroidered with small rose-red flowers from shoulder to wrist, dark bark-brown wool stockings and sturdy laced leather ankle boots",
+  "palette": [
+   [
+    "rose red",
+    "#d84a5c"
+   ],
+   [
+    "pale lilac",
+    "#cdb9e0"
+   ],
+   [
+    "dark bark",
+    "#4a3026"
+   ]
+  ],
+  "kit": "a broad steel bark-peeling drawknife with two worn wooden handles",
+  "variant": "two-handled bark-peeling drawknife",
+  "work": "Athletics: strips the bark from fresh logs in the Work Yard",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ "lightning-5": {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-5",
+  "name": "Korean lorgnette lightning mage",
+  "archetypeFamily": "aesthete",
+  "twist": "A snobbish Korean lightning mage who inspects everyone through her long-handled lorgnette and strikes whoever falls short.",
+  "personality": "snobbish, critical, fashionable, sharp-eyed, secretly insecure",
+  "expression": "one brow arched, lips pursed in faint distaste",
+  "face": "a Korean face, adult and chic, with light tan skin, a narrow angular shape, sculpted cheekbones, a slender straight nose and small, full lips in deep oxblood; sharp, upturned amber-brown eyes under thin, high brows; plum-black hair, short and glossy, set in sculpted waves close to the cheeks",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; light tan skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "narrow gown with keyhole and slit",
+  "clothes": "a narrow floor-length iris-violet taffeta gown, sleeveless and firmly boned through the bodice, with a tall stiff pale-lemon lace collar framing the neck, a neat cleavage keyhole below it, one slit to mid-thigh, long oxblood silk gloves to above the elbow and pointed oxblood heeled shoes",
+  "palette": [
+   [
+    "iris violet",
+    "#6a54b8"
+   ],
+   [
+    "oxblood",
+    "#6b1f2a"
+   ],
+   [
+    "pale lemon",
+    "#f3e79a"
+   ]
+  ],
+  "kit": "a long-handled lorgnette in oxblood enamel, its twin lenses throwing thin, precise threads of pale lightning",
+  "variant": "long-handled lorgnette, thin precise lightning",
+  "work": "Negotiation: appraises silks, jewels and fine art for the company's trader",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "western"
+ },
+ "elemental-5": {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-5",
+  "name": "Korean quicksand mage",
+  "archetypeFamily": "femme fatale",
+  "twist": "A seductive Korean sand mage who disarms soldiers with a smile while quicksand takes their boots.",
+  "personality": "seductive, patient, cunning, dangerous",
+  "expression": "slow inviting smile, heavy-lidded gaze",
+  "face": "a Korean face, a grown woman's, with sun-tanned skin, high sculpted cheekbones, a slim straight nose and full rosewood-painted lips; sultry dark green eyes, long and heavy-lidded, under smooth tapering brows; mahogany hair in long glossy curls gathered over one shoulder",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, smooth sun-tanned skin on the bare shoulders, sides and long legs",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-legged satin one-piece, ringed open sides",
+  "clothes": "a topaz satin one-piece with a low neckline, lined and closely fitted, its open sides joined by small gold rings from ribs to waist, the satin solid and full over the hips and seat, the arms and legs bare, a long rosewood silk scarf wound round one wrist, flat smoky-olive sandals laced at the ankle",
+  "palette": [
+   [
+    "topaz",
+    "#c98a2b"
+   ],
+   [
+    "rosewood",
+    "#7a2f3a"
+   ],
+   [
+    "smoky olive",
+    "#4a4a2a"
+   ]
+  ],
+  "kit": "a slow swirl of sinking golden quicksand and ribbons of warm, sand-laden desert wind",
+  "variant": "sinking quicksand and warm desert wind",
+  "work": "Roguery: charms wealthy guests as a courtier at the Salon",
+  "heritage": "korean",
+  "skin": "tan",
+  "dress": "southern"
+ },
+ "fae-5": {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-5",
+  "name": "Japanese fairy-mist guardian",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Japanese guardian who hides her comrades in fairy mist and stands watch outside it.",
+  "personality": "protective, silent, vigilant, selfless",
+  "expression": "steady guarded gaze, firm closed mouth",
+  "face": "a Japanese adult woman's face with light tan skin, a strong oval shape, a clean firm jaw, a straight high-bridged nose and well-shaped, closed lips; level steel-blue eyes under straight dark brows; smoky navy hair, thick and shoulder-length, half tied back",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, light tan skin, straight shoulders and steady, capable hands",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "long mail coat with a surcoat",
+  "clothes": "a calf-length, long-sleeved coat of blackened mail drawn in at the waist by a black leather belt, a high mail collar closed at the throat, a long heather-purple wool surcoat edged in wisp aqua, one tall black iron shoulder guard, black hide gloves and sturdy fur-lined black boots",
+  "palette": [
+   [
+    "black iron",
+    "#3b3f45"
+   ],
+   [
+    "wisp aqua",
+    "#8fe0d0"
+   ],
+   [
+    "heather purple",
+    "#8d6a8f"
+   ]
+  ],
+  "kit": "a drifting veil of pale aqua fairy mist, with three small glowing will-o'-the-wisps that keep guard",
+  "variant": "concealing fairy mist, guardian will-o'-the-wisps",
+  "work": "Doctor: watches over the wounded and changes their dressings in the infirmary",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "northern"
+ },
+ "smithing-6": {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-6",
+  "name": "Chinese tipsy axe smith",
+  "archetypeFamily": "lusty",
+  "twist": "A tipsy, affectionate Chinese axe smith who hammers cheerfully, hugs everyone and sobers instantly when danger comes.",
+  "personality": "tipsy, loving, bawdy, fiercely loyal",
+  "expression": "deep flush, hazy loving grin",
+  "face": "a Chinese face, a grown woman's, with fair skin deeply flushed across the cheeks and nose, a soft full oval shape, a rounded nose and a wide, generous mouth; glassy, narrow dark brown eyes under loose curved brows; straight glossy black hair slipping in long strands from a loose, high bun",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, fair skin flushed pink at the collarbones and firm smith's forearms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "low-necked blouse with a forge skirt",
+  "clothes": "a low round-necked apple-green cotton blouse, fully lined, its full sleeves tied up above the elbow, tucked into a high-waisted chestnut hide forge skirt that falls to mid-calf, a wide peony-pink sash knotted at the side, a peony-pink headscarf tied over her curls, sturdy laced chestnut boots",
+  "palette": [
+   [
+    "apple green",
+    "#8fbf3f"
+   ],
+   [
+    "peony pink",
+    "#d8628f"
+   ],
+   [
+    "chestnut brown",
+    "#5a3322"
+   ]
+  ],
+  "kit": "a heavy axe-head forging hammer and a newly forged bearded axe head; a round wine gourd hanging from her sash",
+  "variant": "axe-head forging hammer, wine gourd",
+  "work": "Smithing: forges and hardens axe heads for fighters and woodcutters at the forge",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "animal-handling-6": {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-6",
+  "name": "Chinese pack-donkey keeper",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cynical Chinese former dragoon who tends the army's pack donkeys and trusts them more than people.",
+  "personality": "cynical, disillusioned, dry, dependable, guarded",
+  "expression": "sour half-smile, one doubting raised eyebrow",
+  "face": "a Chinese face, a grown woman's, with tanned skin, an angular shape, lean cheeks, a narrow straight nose and a wry, well-cut mouth; tired, narrow dark brown eyes under sharply arched brows; straight black hair, short and tousled, with longer strands falling along the cheeks",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, tanned skin, a straight cavalry back and firm rider's legs",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "military",
+  "clothingSubtype": "half-open dragoon's jacket with tight breeches",
+  "clothes": "a waist-length drab-mustard wool dragoon's jacket with the collar turned down, plain brass buttons and cocoa cuffs, half unbuttoned over a brick-pink cotton shirt open at the throat, tight cocoa-brown riding breeches, a plain leather belt and scuffed knee-high cocoa riding boots",
+  "palette": [
+   [
+    "drab mustard",
+    "#a8893f"
+   ],
+   [
+    "cocoa brown",
+    "#4b342b"
+   ],
+   [
+    "brick pink",
+    "#b9665a"
+   ]
+  ],
+  "kit": "a short wooden hay fork and a rope donkey halter; coiled leather pack straps over one shoulder",
+  "variant": "wooden hay fork, donkey halter and pack straps",
+  "work": "Animal Handling: feeds, brushes and harnesses the army's pack donkeys",
+  "heritage": "chinese",
+  "skin": "tan",
+  "dress": "western"
+ },
+ "melee-natural-or-beast-5": {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-5",
+  "name": "Japanese living-hair fighter",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A clumsy, eager Japanese who fights with her living hair and keeps tripping over it.",
+  "personality": "clumsy, eager, kind, apologetic",
+  "expression": "a flustered, open-mouthed smile with apologetic brows",
+  "face": "a Japanese face, a grown woman with light, sun-warmed skin, a soft oval shape, high cheekbones, a small rounded nose and full lips; round violet-blue eyes under slanting brows; russet-brown hair, thick and ankle-length, loosely tied with red ribbons",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, with light, sun-warmed skin on her hands and smooth bare calves",
+  "mark": "",
+  "heightCm": 159,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "knitted one-piece with a capelet",
+  "clothes": "a cream one-piece of fine ribbed knit, skin-close from its round neckline to the knee, with long fitted sleeves and a row of tomato-red front buttons done up crookedly; a short periwinkle wool capelet tied at the collar with a cream cord; bare calves and flat periwinkle felt ankle boots",
+  "palette": [
+   [
+    "periwinkle",
+    "#8a93dc"
+   ],
+   [
+    "cream",
+    "#f4ead2"
+   ],
+   [
+    "tomato red",
+    "#d9482f"
+   ]
+  ],
+  "kit": "bare hands and her own ankle-length living hair, loosely tied with red ribbons",
+  "variant": "inborn living hair, whipping and grabbing locks",
+  "work": "Tailoring: winds wool, mends shirts and hangs the company's laundry with help from her hair",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "western",
+  "transform": "herself with her russet-brown hair grown huge and alive, its thick locks whipping and grabbing like many strong arms, the red ribbons still tied in it",
+  "form": "partial",
+  "animal": "Living hair"
+ },
+ "ranged-unorthodox-5": {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-5",
+  "name": "Chinese sleeve-dart assassin",
+  "archetypeFamily": "brainwashed",
+  "twist": "A blankly smiling Chinese assassin who serves a secret sect and fires sleeve darts at every order.",
+  "personality": "obedient, blank, calm, deadly, faintly lost",
+  "expression": "a fixed, gentle smile with empty, faraway eyes",
+  "face": "a Chinese face, a grown woman with light tan skin, a slim, finely cut jaw, smooth high cheekbones, a straight slender nose and soft rose lips; wide, dull lavender eyes; silver-blue hair in a sleek, blunt jaw-length bob with a straight fringe",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, with smooth light tan skin on her slim hands",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted sect jacket and slim trousers",
+  "clothes": "a tight milk-white sect jacket, closed up to its high collar and ending at the hip, with coral piping along the slanted front and seams; wide dart sleeves falling loose over the wrists; a narrow lacquer-black belt, slim lacquer-black trousers to the ankle and flat black cloth shoes",
+  "palette": [
+   [
+    "milk white",
+    "#f3efe6"
+   ],
+   [
+    "coral",
+    "#ee7560"
+   ],
+   [
+    "lacquer black",
+    "#1d1c20"
+   ]
+  ],
+  "kit": "a spring-driven sleeve-dart launcher strapped to each wrist and a flat black case of slim steel darts",
+  "variant": "spring-driven sleeve-dart launchers on both wrists",
+  "work": "doctor: rolls bandages and measures out medicines in the infirmary exactly as she is told",
+  "heritage": "chinese",
+  "skin": "tan",
+  "dress": "eastern",
+  "transform": "",
+  "form": "",
+  "animal": ""
+ },
+ "thrall-blood-3": {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-3",
+  "name": "Korean matchmaker thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A flirtatious Korean matchmaker who sweet-talks every guard and fights with a spray of crimson light needles.",
+  "personality": "charming, flirtatious, persuasive, playful, quick-witted",
+  "expression": "a playful wink with a warm, coaxing smile",
+  "face": "a Korean face, an adult woman with fair, peach-toned skin, high rounded cheekbones, a neat straight nose and full coral lips; sparkling olive-green eyes under soft arched brows; cinnamon-brown hair in a high, bouncy ponytail with curled ends, loose strands at the cheeks",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; fair, peach-toned skin, smooth shoulders and shapely calves",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "close-fitted striped cotton dress",
+  "clothes": "a close calf-length cotton dress in broad slanting stripes of faded watermelon pink and worn cream, with a wide boat neck, snug long sleeves darned at the elbows and a seamed bodice following the waist and hips, a large bottle-green bow tied at one hip, flat cream cloth shoes",
+  "palette": [
+   [
+    "faded watermelon pink",
+    "#cf7078"
+   ],
+   [
+    "worn cream",
+    "#eadfc8"
+   ],
+   [
+    "bottle green",
+    "#3f6650"
+   ]
+  ],
+  "kit": "a spray of long, slender needles of glowing crimson light, hovering above her open palm",
+  "variant": "crimson needle magic",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Charmer",
+  "before": "A town matchmaker who arranged weddings for wealthy families",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "She wears a thin, soft rawhide collar, its front smooth and plain all the way round.",
+  "jobPiece": "long needles of crimson light",
+  "keepsake": "a green glass hairpin",
+  "work": "Mage: pairs spell ingredients that suit each other and binds them with crimson needles"
+ },
+ "thrall-fae-3": {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-3",
+  "name": "Chinese river-admiral thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A high-handed Chinese admiral who gives her captors orders and commands jewel-beetle fairies like a fleet.",
+  "personality": "commanding, self-assured, demanding, dignified, impatient",
+  "expression": "an expectant stare, chin raised, one brow lifted",
+  "face": "a Chinese face, a grown woman's, fair skin, a strong angular jaw, high wide cheekbones, a straight high-bridged nose and firm wine-red lips; piercing pale gold eyes under bold dark brows; sleek shoulder-length blue-black hair with one white lock, swept straight back from the forehead",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; fair skin, straight shoulders and a long neck",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "military",
+  "clothingSubtype": "buttoned naval tailcoat",
+  "clothes": "a faded claret naval tailcoat, double-breasted and buttoned right up to its high stiff collar, cut close to the narrow waist, with tarnished gold epaulettes, dulled gold buttons and long frayed tails, over slim, scuffed ivory trousers that follow the length of her legs, and worn dark claret ankle boots",
+  "palette": [
+   [
+    "faded claret",
+    "#7d3b45"
+   ],
+   [
+    "worn ivory",
+    "#ddd3bd"
+   ],
+   [
+    "tarnished gold",
+    "#a58a4a"
+   ]
+  ],
+  "kit": "a squadron of thumb-sized jewel-beetle fairies with glossy green-gold wing cases, flying in neat ranks",
+  "variant": "jewel-beetle fairies",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Still in charge",
+  "before": "An admiral who commanded a great river fleet",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "She wears a rough, dark iron cuff on each wrist over her coat sleeves, the two not joined.",
+  "jobPiece": "ranks of jewel-beetle fairies",
+  "keepsake": "a brass bosun's whistle on a sea-green cord",
+  "work": "Priest: directs the shrine's processions while her beetle fairies light the lamps in order"
+ }
+}

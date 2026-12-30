@@ -28,3 +28,8 @@ C = {
 "Octopus with four swords": ("A big, angry purple octopus on a barrel, slashing wildly with four rusty swords.", "The octopus hugs the barrel with all its arms, and the four swords lie on the ground.", 1.4),
 "Sea snail in the gap": ("A giant sea snail with a high striped shell, stuck fast between two tall rocks and plugging the whole gap.", "The gap between the rocks is free. The giant snail sits beside it with both feelers out, munching seaweed.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Stranded sailor": ('A big, muscular catfolk man of about thirty-five with a full brown beard and hairy arms, in a dripping, torn white shirt and long trousers, sitting on an empty crate and shivering, his arms around himself.', 'The big, muscular catfolk man of about thirty-five with the full brown beard sits on the empty crate in a warm coat of white sailcloth and salutes with a big grin.', None),
+ "Wrecker with a false lamp": ("A sly orc man in a captain's coat, sitting under a small upturned boat propped up on an oar. He holds up a bright lamp and a stolen sack of loot lies beside him.", 'A small upturned boat has clapped down over an orc man like a shell, only his sour face and his roped hands looking out. The lamp beside him is dark.', 1.2),
+}

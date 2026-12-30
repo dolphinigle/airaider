@@ -213,7 +213,17 @@
     "Golden jaguar stairs",
     "Jungle market"
    ],
-   "after": "He sits on the edge of the seat in a plain grey cloak with a big grin, the flower chains on the ground."
+   "after": "He sits on the edge of the seat in a plain grey cloak with a big grin, the flower chains on the ground.",
+   "other": {
+    "sex": "woman",
+    "name": "Unhappy golden goddess",
+    "concept": "A dragonkin woman with golden scales on a stone seat, buried up to her chin in flower chains, stretching out both arms for help.",
+    "skills": [
+     "hands her a plain cloak and tells her that a mercenary may walk, fight and get dirty",
+     "sews her a plain cloak, so that nobody kneels to her any more"
+    ],
+    "after": "She sits on the edge of the seat in a plain grey cloak with a big grin, the flower chains on the ground."
+   }
   },
   {
    "name": "Rival adventurer",
@@ -239,7 +249,17 @@
     "Street of golden doors"
    ],
    "after": "She kneels beside her backpack and fumes, wrapped in green vines from her shoulders to her knees, her hands tied in front of her.",
-   "classic": "rival adventurer; wrapped in vines"
+   "classic": "rival adventurer; wrapped in vines",
+   "other": {
+    "sex": "man",
+    "name": "Rival adventurer",
+    "concept": "A smug man in an explorer's hat and shorts, kneeling and stuffing little golden statues into his backpack.",
+    "skills": [
+     "makes the vines grow all around him",
+     "creeps up and winds a long vine around him"
+    ],
+    "after": "He kneels beside his backpack and fumes, wrapped in green vines from his shoulders to his knees, his hands tied in front of him."
+   }
   },
   {
    "name": "Bird with rainbow tail",

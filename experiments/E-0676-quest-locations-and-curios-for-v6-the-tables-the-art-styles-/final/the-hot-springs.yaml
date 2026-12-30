@@ -103,6 +103,14 @@ curios:
   rooms: [Cold plunge pond, Steaming gully, Warm stream valley]
   after: He sits on the rock with a huge grin, wrapped up to the chin in a thick warm coat.
   classic: barbarian far from home
+  other:
+    sex: woman
+    name: "Shivering barbarian"
+    concept: "A tall orc barbarian woman from a hot country, in nothing but a short leather top, a leather skirt and sandals, sitting on a rock and shivering."
+    skills:
+    - "sews her a warm coat out of three blankets"
+    - "offers her a warm coat, good pay and a trip back to the sun"
+    after: "She sits on the rock with a huge grin, wrapped up to the chin in a thick warm coat."
 - name: Thief in a wet jumper
   concept: A grinning shieldmaiden in a huge, dripping wet woollen jumper, pulling purses and rings out of the bathers' clothes on a bench.
   kind: person
@@ -112,6 +120,14 @@ curios:
   holds: [captive]
   rooms: [Rest house, Blue hot spring]
   after: She stands in the jumper, which has shrunk tightly around her, her arms inside and its sleeves knotted in front of her, fuming.
+  other:
+    sex: man
+    name: "Thief in a wet jumper"
+    concept: "A grinning Viking man in a huge, dripping wet woollen jumper, pulling purses and rings out of the bathers' clothes on a bench."
+    skills:
+    - "creeps up and pulls the wet jumper up over his head and arms"
+    - "knows how fast hot wet wool shrinks, and keeps him talking until he is stuck in it"
+    after: "He stands in the jumper, which has shrunk tightly around him, his arms inside and its sleeves knotted in front of him, fuming."
 - name: Ever-warm stone
   concept: A stone that glows orange like an ember, lying in a heap of snow with green grass and flowers growing around it.
   kind: thing

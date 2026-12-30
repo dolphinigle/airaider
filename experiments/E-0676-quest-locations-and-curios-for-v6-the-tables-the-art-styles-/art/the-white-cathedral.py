@@ -28,3 +28,8 @@ C = {
 "Nun with a ruler": ("A strict old nun, a tall woman in black and white, slapping out fiercely with a wooden ruler as long as a spear.", "She nods with a small smile, the long ruler tucked under her arm.", None),
 "Door of twelve saints": ("A tall, closed bronze double door in its white stone frame, twelve little bronze saints on it, three of them upside down.", "Both wings of the bronze door stand wide open in their frame, all twelve little saints upright.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Orc with a tiny brush": ("A tall, strong orc woman in a white novice's robe, beautiful, with a long black braid, unhappy, on her knees beside a wooden bucket, scrubbing with a tiny brush.", 'She sits on the upturned bucket and laughs, the tiny brush broken in two.', None),
+ "Traitor with a raven": ('A shifty knight, a woman in white armour and cloak, with short copper hair, tying a letter to the leg of a black raven. An open wooden pillory stands beside her.', 'She stands locked in the pillory by her neck and wrists, the raven sitting on top of it.', 1.4),
+}

@@ -28,3 +28,9 @@ C = {
 "Trapdoor spider": ("A mound of brown earth with a round lid half open, hairy black legs and shining eyes darting out from under it.", "The round lid in the mound of earth is shut tight.", .8),
 "Wall of web": ("A thick white spider web stretched like a wall between two tall rocks.", "The two tall rocks stand alone, with a few rags of web hanging from them.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man in a cocoon": ('A worried, pretty woman with a long red braid and a linen blouse, sitting on the ground, wrapped tightly in white spider silk from her feet up to her chest.', 'A pretty woman with a long red braid, in a linen blouse and brown skirt, sits on the ground free and smiling, with torn white spider silk all around her.', None),
+ "Lost explorer": ("A tired, lean man with wavy brown hair, in dusty explorer's clothes, sitting on a flat rock with his head in his hands.", "A lean, handsome man with wavy brown hair, in dusty explorer's clothes, sits up straight on a flat rock with a big smile and one fist raised.", None),
+ "Cocoon robber": ('A sly, slender woman with short black hair, in a dark jacket and trousers, crouching over a torn, empty cocoon of white silk and stuffing silver cups into her sack.', 'A slender woman with short black hair, in a dark jacket and trousers, kneels at a torn white cocoon, blindfolded and gagged with cloth, her arms and wrists bound with rope. A full sack stands beside her.', None),
+}

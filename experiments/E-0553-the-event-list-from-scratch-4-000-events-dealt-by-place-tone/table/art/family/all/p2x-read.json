@@ -1,0 +1,18 @@
+[
+ {
+  "id": "e7142-2",
+  "fault": "The view is over the guard's shoulder, so his small smile cannot be seen; the plan asks for his back and his face at once.",
+  "set": {
+   "view": "from the side, along the corridor, all three faces visible"
+  },
+  "serious": 1
+ },
+ {
+  "id": "e7152-2",
+  "fault": "The view is from behind the sergeant, so his starting smile, the moment he guesses the news, cannot be seen.",
+  "set": {
+   "view": "from the side, medium, the sergeant facing Hilda, Fenn behind her, all three faces visible"
+  },
+  "serious": 2
+ }
+]

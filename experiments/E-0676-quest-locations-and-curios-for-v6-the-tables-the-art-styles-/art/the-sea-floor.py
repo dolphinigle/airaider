@@ -28,3 +28,8 @@ C = {
 "Giant crab with a tower": ("A giant red crab with a small tower of white coral on its back, snapping both raised claws.", "The giant red crab has sat down with its legs tucked in, both claws folded in front of its belly.", 1.7),
 "Sleeping giant sea slug": ("A giant pink sea slug with yellow spots, higher than a person, asleep and lying there like a soft wall.", "The giant pink sea slug sleeps on with its back arched high like a bridge, a wide way leading through under its belly.", 1.5),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Living scarecrow": ("A lean catfolk man in an old straw hat, shirt and trousers, tied to a wooden pole with ropes of seaweed, his arms spread out like a scarecrow's, very annoyed.", 'He leans on the bare pole with a big grin, the straw hat pushed back from his face and seaweed around his boots.', 1.2),
+ "Air hose cutter": ("A grinning, brawny orc man with a black braid and a big knife, cutting through a diver's long air hose, bubbles bursting out of it. A heap of brass diving helmets lies beside him.", 'He sits beside the heap of helmets with roped hands, his sour face looking out through the window of a locked brass diving helmet.', None),
+}

@@ -220,6 +220,16 @@
     "before": "a grown human woman with freckles and messy blonde hair pinned up under a scarf, in a grey dress with many patches, a little soot on her cheek, sitting on a big, round orange pumpkin with a doubtful look. She stretches out both feet: on one she wears a sparkling slipper of clear glass, the other one is bare.",
     "after": "the same woman with the same face, hair and patched grey dress on the same pumpkin, with a big grin, both feet in sturdy brown leather boots, holding the glass slipper up high in one hand like a trophy."
    },
+   "other": {
+    "sex": "man",
+    "name": "Man with one glass slipper",
+    "concept": "A handsome man in a patched grey shirt and breeches sitting on a big pumpkin, one foot in a glass slipper and the other one bare.",
+    "skills": [
+     "sews him a pair of good strong boots",
+     "offers him a pair of army boots and a place in the company"
+    ],
+    "after": "He sits on the pumpkin with a big grin, in sturdy boots, and holds the glass slipper up like a trophy."
+   },
    "height": null
   },
   {
@@ -245,7 +255,17 @@
     "Glassblowers' workshop",
     "Green bottle cellar"
    ],
-   "after": "He sits inside his own big glass bubble with roped wrists, his nose pressed flat against the glass."
+   "after": "He sits inside his own big glass bubble with roped wrists, his nose pressed flat against the glass.",
+   "other": {
+    "sex": "woman",
+    "name": "Cruel glassblower",
+    "concept": "A fairy woman with wasp wings and a long iron pipe, blowing a glass bubble that is big enough to lock somebody up in.",
+    "skills": [
+     "grabs the pipe and closes the bubble around her instead",
+     "bets that her bubble is not even big enough for herself, and she climbs in"
+    ],
+    "after": "She sits inside her own big glass bubble with roped wrists, her nose pressed flat against the glass."
+   }
   },
   {
    "name": "Lump of rainbow glass",

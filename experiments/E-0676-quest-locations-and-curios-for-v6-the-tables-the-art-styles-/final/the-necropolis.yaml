@@ -102,6 +102,14 @@ curios:
   rooms: [Black cypress avenue, Terraces of the rich]
   after: He stands beside the gravestone with his shield on his back, smiling and ready to go.
   classic: one who guards a grave
+  other:
+    sex: woman
+    name: "Loyal grave guard"
+    concept: "A strong wolfkin woman in an old cloak, sitting with her shield before her lord's gravestone, where she has kept watch for years."
+    skills:
+    - "tells her that she has kept her word and may go now"
+    - "calls her lord's spirit, which thanks her and sets her free"
+    after: "She stands beside the gravestone with her shield on her back, smiling and ready to go."
 - name: Necromancer's helper
   concept: A big orc woman in a patched black robe on a crate of bones, screwing an arm onto a skeleton, a sandwich between her teeth.
   kind: person
@@ -112,6 +120,14 @@ curios:
   rooms: [Street of tombs, Tower of urns]
   after: She sits on the crate shackled hand and foot, with crumbs on her chin and a sour face, the skeleton in pieces beside her.
   classic: necromancer's helper; shackled hand and foot
+  other:
+    sex: man
+    name: "Necromancer's helper"
+    concept: "A big orc man in a patched black robe on a crate of bones, screwing an arm onto a skeleton, a sandwich between his teeth."
+    skills:
+    - "holds out a hot pie, and shackles him when he reaches for it"
+    - "roars at him until he drops everything and gives up"
+    after: "He sits on the crate shackled hand and foot, with crumbs on his chin and a sour face, the skeleton in pieces beside him."
 - name: Angel with moonstone wings
   concept: A grey stone angel on a low base, whose two great wings are made of milky white moonstone and glow softly.
   kind: thing

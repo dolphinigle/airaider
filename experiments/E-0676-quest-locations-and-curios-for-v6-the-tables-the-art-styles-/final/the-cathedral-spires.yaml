@@ -103,6 +103,14 @@ curios:
   holds: [recruit]
   rooms: [Flying arches, "Gargoyle carvers' platform"]
   after: The gargoyle's stone arms stand wide open, and she sits on its knee, stretching and laughing.
+  other:
+    sex: man
+    name: "Man in a gargoyle's arms"
+    concept: "A wolfkin warrior man held tightly around the waist by a sleeping stone gargoyle, his feet dangling, very bored."
+    skills:
+    - "forces the stone arms apart with a long iron bar"
+    - "makes the stone arms soft for a moment and opens them"
+    after: "The gargoyle's stone arms stand wide open, and he sits on its knee, stretching and laughing."
 - name: Gargoyle keeper
   concept: An orc woman in a grey church robe, lovingly brushing the teeth of a small stone gargoyle with a long brush.
   kind: person
@@ -112,6 +120,14 @@ curios:
   holds: [captive]
   rooms: ["Gargoyle carvers' platform", "Devils' doorway"]
   after: She sits back to back with the gargoyle, a rope wound around them both, her wrists tied and the brush in its mouth.
+  other:
+    sex: man
+    name: "Gargoyle keeper"
+    concept: "An orc man in a grey church robe, lovingly brushing the teeth of a small stone gargoyle with a long brush."
+    skills:
+    - "throws a rope loop around them both and pulls it tight"
+    - "lets him pose with his darling for a drawing, and winds a rope around them both"
+    after: "He sits back to back with the gargoyle, a rope wound around them both, his wrists tied and the brush in its mouth."
 - name: Silver organ pipes
   concept: A tall wooden rack with nine silver organ pipes in it, from as long as an arm to twice as high as a person.
   kind: thing

@@ -221,7 +221,17 @@
     "Street of barrels"
    ],
    "after": "He sits at the barrel wide awake, with a glass of water and a thankful grin.",
-   "classic": "drunk mercenary"
+   "classic": "drunk mercenary",
+   "other": {
+    "sex": "woman",
+    "name": "Drunk mercenary",
+    "concept": "A tall dragonkin woman in dented armour behind nine empty mugs on a barrel, holding her aching head and showing everybody a very long bill.",
+    "skills": [
+     "gives her a cure for her headache and makes her drink a jug of water",
+     "pays her bill, orders her a water and gives her a job"
+    ],
+    "after": "She sits at the barrel wide awake, with a glass of water and a thankful grin."
+   }
   },
   {
    "name": "Beer thief with a straw",
@@ -247,7 +257,17 @@
     "Beer sledge shed"
    ],
    "after": "Only her sour face and her roped hands look out through two holes in the lid of the barrel.",
-   "classic": "in a barrel with the head out"
+   "classic": "in a barrel with the head out",
+   "other": {
+    "sex": "man",
+    "name": "Beer thief with a straw",
+    "concept": "A wolfkin man crouching in an empty barrel with no lid, drinking from the keg beside it through a very long straw.",
+    "skills": [
+     "claps a lid with two holes over him and nails it down",
+     "roars at him to stay in there, and puts a lid with two holes over him"
+    ],
+    "after": "Only his sour face and his roped hands look out through two holes in the lid of the barrel."
+   }
   },
   {
    "name": "Golden hop pole",

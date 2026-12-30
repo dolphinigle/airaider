@@ -219,7 +219,17 @@
     "Upside-down gatehouse",
     "Stairs across the ceiling"
    ],
-   "after": "He sits beside the anvil with his hands free, laughing at himself."
+   "after": "He sits beside the anvil with his hands free, laughing at himself.",
+   "other": {
+    "sex": "woman",
+    "name": "Dizzy explorer",
+    "concept": "A dragonkin woman in explorer's clothes sitting on the ground and clinging to a big anvil, terrified that she will fall up.",
+    "skills": [
+     "gives her ginger drops for her dizziness",
+     "explains to her slowly which way is down"
+    ],
+    "after": "She sits beside the anvil with her hands free, laughing at herself."
+   }
   },
   {
    "name": "Fairy knight getting dressed",
@@ -245,7 +255,17 @@
     "Upside-down bedroom"
    ],
    "after": "He stands in the closed armour as stiff as a statue, his iron gloves chained together and his angry face in the open helmet.",
-   "classic": "stuck in a suit of armour"
+   "classic": "stuck in a suit of armour",
+   "other": {
+    "sex": "woman",
+    "name": "Fairy knight getting dressed",
+    "concept": "An angry fairy woman, a knight of the castle guard, half in her silver armour, a leg plate on her arm, shaking her fist at the squad.",
+    "skills": [
+     "offers to help her and bolts every joint tight",
+     "plays her squire and locks all the buckles behind her back"
+    ],
+    "after": "She stands in the closed armour as stiff as a statue, her iron gloves chained together and her angry face in the open helmet."
+   }
   },
   {
    "name": "Tree with silver roots",

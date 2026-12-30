@@ -28,3 +28,8 @@ C = {
 "Striking stone paw": ("A giant stone cat's paw on a short stone pillar, raised high and slamming down.", "The giant stone paw lies flat beside its pillar.", 1.4),
 "Sphinx with a riddle": ("A sphinx, a lion with wings and a woman's beautiful face, lying between two stone pillars with a sly, waiting smile.", "The sphinx sits beside the two pillars with a pleased smile, and the way between them is free.", 1.5),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man with wool ball": ("A tired elf woman with a long loose braid, in a dusty traveller's tunic and trousers, sitting on the ground, tied by one foot to a giant ball of wool, stretching out her hands for help.", "An elf woman with a long loose braid, in a dusty traveller's tunic and trousers, sits on top of a giant ball of wool, laughing and swinging her legs.", 1.0),
+ "Holy sand seller": ("A sly, handsome catfolk man in a priest's white and gold robe, sitting on a high heap of sand and holding out a golden spoonful of it with a pious smile.", 'Only the sour face and the roped hands of a catfolk man look out of a high heap of sand, with a golden spoon stuck in it beside him.', 1.3),
+}

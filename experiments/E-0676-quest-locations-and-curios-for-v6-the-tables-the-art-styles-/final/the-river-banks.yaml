@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: [River ford, Rapids]
   after: He sits on the log with both boots on and a big tusked grin, his sword over his shoulder.
+  other:
+    sex: woman
+    name: "Soaked knight"
+    concept: "An orc woman in heavy armour, sitting shivering on a driftwood log and pouring water out of her boot."
+    skills:
+    - "offers her good pay and a pair of dry socks"
+    - "offers her a place in a company that uses bridges"
+    after: "She sits on the log with both boots on and a big tusked grin, her sword over her shoulder."
 - name: Fish poacher
   concept: A wolfkin woman in high waxed boots, kneeling beside a heap of net and counting stolen fish into a basket.
   kind: person
@@ -109,6 +117,14 @@ curios:
   holds: [captive]
   rooms: ["Fishermen's huts", Flattened reeds]
   after: She sits wrapped tightly in her own net beside the basket, her roped hands sticking out and her ears flat.
+  other:
+    sex: man
+    name: "Fish poacher"
+    concept: "A wolfkin man in high waxed boots, kneeling beside a heap of net and counting stolen fish into a basket."
+    skills:
+    - "offers to buy all his fish, and ropes his hands while he counts the money"
+    - "throws the net over him from far away and pulls it tight"
+    after: "He sits wrapped tightly in his own net beside the basket, his roped hands sticking out and his ears flat."
 - name: Blue crayfish shells
   concept: A waist-high heap of shed crayfish shells, as blue as sapphires and as hard as steel, left over from the otters' dinner.
   kind: thing

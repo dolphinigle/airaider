@@ -28,3 +28,8 @@ C = {
 "Kicking church bench": ("A long carved church bench come to life, bucking like a wild horse and kicking out with its wooden feet. Its two ends glow with angry red eyes.", "The long carved bench stands quite still on its four wooden feet. The red eyes are gone.", 1.2),
 "Fallen chandelier": ("A huge black iron chandelier that has crashed down, its rings bent and its chain broken, many of its candles still burning.", "The iron chandelier lies in two halves with a wide gap between them, its candles out.", 1.3),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Wounded cathedral knight": ('A tall man with shoulder-length blond hair, in dented silver armour, sitting on a church bench with a bleeding arm, his head bowed and his sword on the ground.', 'The tall man with shoulder-length blond hair, in dented silver armour, sits upright on the church bench with a fierce smile, a clean bandage on his arm and both hands on his sword.', None),
+ "Statue breaker": ('A grim, heavily muscled orc man with a shaved head and a thick black beard, in a red hooded robe, cutting the face off a small stone saint with a hammer and a chisel.', 'The heavily muscled orc man with a shaved head and a thick black beard, in a red hooded robe, kneels beside the small stone saint with a sour face, his wrists roped and a red banner wound tightly around his arms.', None),
+}

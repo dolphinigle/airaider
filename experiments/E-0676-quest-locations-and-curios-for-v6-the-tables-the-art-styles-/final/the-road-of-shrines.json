@@ -213,7 +213,17 @@
     "Slope of little bells"
    ],
    "after": "The cage hangs open and empty, and he stands beside it, bowing deeply with a big smile.",
-   "classic": "prisoner in a cage"
+   "classic": "prisoner in a cage",
+   "other": {
+    "sex": "woman",
+    "name": "Woman in a hanging cage",
+    "concept": "An elf woman in a torn red coat, sitting in an iron cage that hangs low from a thick wooden post.",
+    "skills": [
+     "takes the door of the cage off its hinges",
+     "shoots the rusty old lock off the door"
+    ],
+    "after": "The cage hangs open and empty, and she stands beside it, bowing deeply with a big smile."
+   }
   },
   {
    "name": "Seller of forgiveness",
@@ -238,7 +248,17 @@
     "Spring shrine",
     "Saints' arch"
    ],
-   "after": "She sits on the iron money box with a sulky face, chained to it by her ankle, her wrists in irons and her letters torn."
+   "after": "She sits on the iron money box with a sulky face, chained to it by her ankle, her wrists in irons and her letters torn.",
+   "other": {
+    "sex": "man",
+    "name": "Seller of forgiveness",
+    "concept": "A catfolk man in a white church coat, sitting on an iron money box and selling stamped letters that forgive every sin.",
+    "skills": [
+     "reads one of his letters aloud until even he is ashamed of the nonsense",
+     "buys forgiveness for tying somebody up, and then ties him up"
+    ],
+    "after": "He sits on the iron money box with a sulky face, chained to it by his ankle, his wrists in irons and his letters torn."
+   }
   },
   {
    "name": "Saint with a blue flower",

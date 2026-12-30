@@ -101,6 +101,14 @@ curios:
   rooms: [Locked cells, "Nuns' dining hall"]
   after: She stands behind the open stocks with her bag over her shoulder and her sleeves rolled up.
   classic: kind nun
+  other:
+    sex: man
+    name: "Kind monk"
+    concept: "A smiling monk with a healer's bag on his knees, sitting with both ankles locked in wooden stocks for helping the wrong people."
+    skills:
+    - "cuts through the bolt of the stocks"
+    - "picks the lock of the stocks"
+    after: "He stands behind the open stocks with his bag over his shoulder and his sleeves rolled up."
 - name: Fake priest
   concept: A sly man in a crooked priest's robe with playing cards in his belt, leaning on a wooden pillory and counting stolen coins.
   kind: person
@@ -113,6 +121,14 @@ curios:
   classic: fake priest; pillory
   picture: q229-c1-2
   words: {title: "A sly man in a priest's robe leaning on a pillory.", before: "an open wooden pillory, a thick post on a broad foot with two planks on its top that have a big hole and two small holes, the upper plank lifted. A thin grown human man with greasy brown hair, a thin moustache and a crooked black priest's robe with a white collar leans on it, playing cards stuck in his belt, and counts silver coins in his palm with a sly smile.", after: "the same pillory closed, the same man with the same face, moustache and robe standing bent behind it with a sour look, his neck in its big hole and both wrists in its two small holes, the playing cards still in his belt, the silver coins lying at his feet."}
+  other:
+    sex: woman
+    name: "Fake nun"
+    concept: "A sly woman in a crooked nun's habit with playing cards in her belt, leaning on a wooden pillory and counting stolen coins."
+    skills:
+    - "asks her for a simple prayer, and she does not know one"
+    - "roars at her to put her own head in the pillory"
+    after: "She stands locked in the pillory by her neck and both wrists, with a sour face and the coins at her feet."
 - name: Weeping statue
   concept: A white marble statue of a praying woman, with hard red tears like rubies all down her cheeks and robe.
   kind: thing

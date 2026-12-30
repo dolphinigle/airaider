@@ -212,7 +212,17 @@
     "Rim of the giant well",
     "First stairs down"
    ],
-   "after": "She stands there with both fists in the air and the bag on her back."
+   "after": "She stands there with both fists in the air and the bag on her back.",
+   "other": {
+    "sex": "man",
+    "name": "Man who wished for adventure",
+    "concept": "A strong orc man in farm clothes, sitting on his packed travel bag, chin in hand, waiting for his wish to come true.",
+    "skills": [
+     "tells him that his adventure is here and starts right now",
+     "looks through his bag with him and finds him ready for the road"
+    ],
+    "after": "He stands there with both fists in the air and the bag on his back."
+   }
   },
   {
    "name": "Lazy wish fairy",
@@ -238,7 +248,17 @@
     "Coin washing room"
    ],
    "after": "She sits there with roped hands and a sour face, the unopened letters piled up in her lap right to her chin.",
-   "classic": "roped hands"
+   "classic": "roped hands",
+   "other": {
+    "sex": "man",
+    "name": "Lazy wish fairy",
+    "concept": "A fairy man with pink wings in a soft armchair, laughing and tearing up wish letters, hundreds of unopened ones around his feet.",
+    "skills": [
+     "roars at him until he holds out his hands for the rope",
+     "creeps up from behind and ropes his hands before he can use his magic"
+    ],
+    "after": "He sits there with roped hands and a sour face, the unopened letters piled up in his lap right to his chin."
+   }
   },
   {
    "name": "Glowing lump of coins",

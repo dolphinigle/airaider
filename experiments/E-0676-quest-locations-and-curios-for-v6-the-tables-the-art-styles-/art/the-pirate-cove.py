@@ -28,3 +28,8 @@ C = {
 "Slapping figurehead": ("A ship's figurehead come to life on a wooden block: a painted wooden lady, cross, slapping all around her with very long wooden arms.", "The painted wooden lady stands on her block with folded arms, a silk shawl around her shoulders and a satisfied smile.", 1.6),
 "Whale bone gate": ("A gate of thick tarred planks between two standing whale jaw bones, held shut by a chain and a padlock as big as a head.", "The gate stands wide open between the jaw bones, the chain hanging down.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Sailor on the plank": ("A strong orc woman in a striped sailor's shirt and trousers, her hands roped, trembling on the end of a plank. It sticks out from stacked barrels over a wide tub, where a shark waits with its mouth open.", 'The sailor stands grinning beside the tub in her striped shirt and trousers, her hands free. The plank is empty, and the shark looks disappointed.', 2.1),
+ "Pirate on an anchor": ('A dragonkin man with broad shoulders, an eyepatch and a red headscarf, in an open sea coat and trousers, sitting on a big iron anchor and drinking rum from the bottle, a cutlass in his belt.', 'He sulks on a big iron anchor, chained to it around the waist, his wrists in irons. Cutlass and bottle lie on the ground.', None),
+}

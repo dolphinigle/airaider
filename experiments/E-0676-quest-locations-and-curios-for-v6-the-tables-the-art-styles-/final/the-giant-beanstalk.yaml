@@ -103,6 +103,14 @@ curios:
   holds: [recruit]
   rooms: [Lifted cottage, Foot of the beanstalk]
   after: She sits there with a wide grin, her sleeves rolled up and the halter thrown over her shoulder.
+  other:
+    sex: man
+    name: "Farmer without a cow"
+    concept: "A strong man in farm clothes, sitting on a milking stool and sadly holding up an empty cow's halter to the squad."
+    skills:
+    - "offers him pay enough for ten new cows"
+    - "tells him that the company needs strong arms like his"
+    after: "He sits there with a wide grin, his sleeves rolled up and the halter thrown over his shoulder."
 - name: Magic bean seller
   concept: A sly catfolk man in a checked coat, sitting on a giant's ball of red yarn and counting a farmer's coins.
   kind: person
@@ -112,6 +120,14 @@ curios:
   holds: [captive]
   rooms: ["Giant's table top", Cloud bean field]
   after: He sits on the ball with a sour face, wound up in red yarn from his shoulders to his knees.
+  other:
+    sex: woman
+    name: "Magic bean seller"
+    concept: "A sly catfolk woman in a checked coat, sitting on a giant's ball of red yarn and counting a farmer's coins."
+    skills:
+    - "roars at her until she holds still and is wound up in yarn"
+    - "sneaks around her with the loose end of the yarn"
+    after: "She sits on the ball with a sour face, wound up in red yarn from her shoulders to her knees."
 - name: Sack of magic beans
   concept: An open sack of big beans in red, blue and gold, glowing, with a few of them hopping out.
   kind: thing

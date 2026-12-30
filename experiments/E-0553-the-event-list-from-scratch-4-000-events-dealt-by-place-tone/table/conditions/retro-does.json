@@ -1,0 +1,5183 @@
+{
+"e0008": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e0009": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+],
+"e0017": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e0029": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e0030": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e0070": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e0092": [
+{
+"t": "quests_weary"
+}
+],
+"e0102": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e0103": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e0107": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e0121": [
+{
+"t": "need",
+"who": "thralls",
+"need": "food",
+"is": "faster"
+}
+],
+"e0134": [
+{
+"t": "output",
+"is": "quarry",
+"by": "up"
+}
+],
+"e0137": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e0150": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e0166": [
+{
+"t": "output",
+"is": "quarry",
+"by": "down"
+}
+],
+"e0174": [
+{
+"t": "work",
+"who": "A",
+"by": "down"
+}
+],
+"e0183": [
+{
+"t": "need",
+"who": "mercs",
+"need": "hygiene",
+"is": "faster"
+}
+],
+"e0187": [
+{
+"t": "morale",
+"who": "A",
+"by": "up"
+}
+],
+"e0191": [
+{
+"t": "terror",
+"who": "thralls",
+"by": "down"
+}
+],
+"e0205": [
+{
+"t": "need",
+"who": "mercs",
+"need": "clothing",
+"is": "faster"
+}
+],
+"e0207": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e0209": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e0213": [
+{
+"t": "morale",
+"who": "everybody",
+"by": "up"
+}
+],
+"e0225": [
+{
+"t": "morale",
+"who": "everybody",
+"by": "up"
+}
+],
+"e0244": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e0247": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e0252": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e0259": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e0263": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e0267": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e0274": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e0278": [
+{
+"t": "need",
+"who": "mercs",
+"need": "hygiene",
+"is": "faster"
+}
+],
+"e0285": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e0292": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e0293": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e0301": [
+{
+"t": "output",
+"is": "garden",
+"by": "down"
+}
+],
+"e0304": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e0322": [
+{
+"t": "need",
+"who": "mercs",
+"need": "quarters",
+"is": "slower"
+}
+],
+"e0323": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e0331": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e0332": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e0359": [
+{
+"t": "terror",
+"who": "thralls",
+"by": "down"
+}
+],
+"e0364": [
+{
+"t": "training",
+"by": "later"
+}
+],
+"e0366": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e0380": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e0385": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e0387": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e0388": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e0393": [
+{
+"t": "morale",
+"who": "mercs",
+"by": "up"
+}
+],
+"e0394": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e0398": [
+{
+"t": "relic"
+}
+],
+"e0433": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e0442": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e0466": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e0468": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e0475": [
+{
+"t": "terror",
+"who": "thralls",
+"by": "down"
+}
+],
+"e0483": [
+{
+"t": "morale",
+"who": "everybody",
+"by": "up"
+}
+],
+"e0488": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "faster"
+}
+],
+"e0492": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+],
+"e0509": [
+{
+"t": "output",
+"is": "training hall",
+"by": "down"
+}
+],
+"e0514": [
+{
+"t": "need",
+"who": "thralls",
+"need": "food",
+"is": "slower"
+}
+],
+"e0516": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e0517": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e0519": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e0520": [
+{
+"t": "work",
+"who": "everybody",
+"by": "down"
+}
+],
+"e0522": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e0527": [
+{
+"t": "potion"
+}
+],
+"e0542": [
+{
+"t": "morale",
+"who": "mercs",
+"by": "up"
+}
+],
+"e0555": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e0557": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e0559": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e0567": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "free"
+}
+],
+"e0571": [
+{
+"t": "morale",
+"who": "mercs",
+"by": "down"
+}
+],
+"e0583": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e0586": [
+{
+"t": "need",
+"who": "mercs",
+"need": "leisure",
+"is": "free"
+}
+],
+"e0593": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e0599": [
+{
+"t": "potion"
+}
+],
+"e0605": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e0614": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e0619": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e0624": [
+{
+"t": "terror",
+"who": "thralls",
+"by": "down"
+}
+],
+"e0636": [
+{
+"t": "work",
+"who": "everybody",
+"by": "down"
+}
+],
+"e0640": [
+{
+"t": "output",
+"is": "alchemy lab",
+"by": "down"
+}
+],
+"e0650": [
+{
+"t": "need",
+"who": "mercs",
+"need": "hygiene",
+"is": "faster"
+}
+],
+"e0658": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e0667": [
+{
+"t": "morale",
+"who": "mercs",
+"by": "up"
+}
+],
+"e0710": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e0711": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e0714": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e0717": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e0727": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e0740": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e0746": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e0754": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e0760": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e0764": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e0776": [
+{
+"t": "favour",
+"f": "elven woods",
+"by": "up"
+}
+],
+"e0786": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e0794": [
+{
+"t": "output",
+"is": "sewing room",
+"by": "up"
+}
+],
+"e0796": [
+{
+"t": "morale",
+"who": "mercs",
+"by": "up"
+}
+],
+"e0798": [
+{
+"t": "output",
+"is": "dock",
+"by": "down"
+}
+],
+"e0802": [
+{
+"t": "work",
+"who": "everybody",
+"by": "up"
+}
+],
+"e0813": [
+{
+"t": "need",
+"who": "mercs",
+"need": "quarters",
+"is": "free"
+}
+],
+"e0820": [
+{
+"t": "need",
+"who": "mercs",
+"need": "care",
+"is": "free"
+}
+],
+"e0828": [
+{
+"t": "output",
+"is": "scribe's room",
+"by": "up"
+}
+],
+"e0858": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e0867": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e0886": [
+{
+"t": "need",
+"who": "mercs",
+"need": "quarters",
+"is": "free"
+}
+],
+"e0894": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e0898": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e0927": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e0935": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e0960": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e0964": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "free"
+}
+],
+"e0965": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e0968": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e0978": [
+{
+"t": "morale",
+"who": "mercs",
+"by": "up"
+}
+],
+"e1004": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e1013": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e1035": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e1048": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e1049": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "free"
+}
+],
+"e1066": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e1068": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e1070": [
+{
+"t": "output",
+"is": "work yard",
+"by": "down"
+}
+],
+"e1076": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "faster"
+}
+],
+"e1077": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e1078": [
+{
+"t": "need",
+"who": "mercs",
+"need": "clothing",
+"is": "faster"
+}
+],
+"e1079": [
+{
+"t": "work",
+"who": "mercs",
+"by": "down"
+}
+],
+"e1081": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e1089": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e1101": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e1110": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e1118": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e1119": [
+{
+"t": "need",
+"who": "mercs",
+"need": "hygiene",
+"is": "slower"
+}
+],
+"e1121": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e1123": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e1128": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e1142": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e1148": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e1150": [
+{
+"t": "work",
+"who": "mercs",
+"by": "down"
+}
+],
+"e1156": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e1160": [
+{
+"t": "favour",
+"f": "orc horde",
+"by": "up"
+}
+],
+"e1162": [
+{
+"t": "output",
+"is": "quarry",
+"by": "up"
+}
+],
+"e1164": [
+{
+"t": "morale",
+"who": "A",
+"by": "up"
+}
+],
+"e1168": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e1177": [
+{
+"t": "xp",
+"who": "mercs"
+}
+],
+"e1198": [
+{
+"t": "need",
+"who": "mercs",
+"need": "hygiene",
+"is": "faster"
+}
+],
+"e1201": [
+{
+"t": "output",
+"is": "map room",
+"by": "down"
+}
+],
+"e1215": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+],
+"e1218": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e1221": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e1224": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e1228": [
+{
+"t": "need",
+"who": "mercs",
+"need": "leisure",
+"is": "free"
+}
+],
+"e1242": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e1252": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e1254": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "slower"
+}
+],
+"e1258": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e1287": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e1288": [
+{
+"t": "terror",
+"who": "thralls",
+"by": "down"
+}
+],
+"e1290": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e1291": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e1293": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e1301": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e1325": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e1331": [
+{
+"t": "need",
+"who": "mercs",
+"need": "hygiene",
+"is": "faster"
+}
+],
+"e1339": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e1362": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e1375": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e1391": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "free"
+}
+],
+"e1400": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e1407": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e1413": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e1417": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e1420": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e1422": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e1428": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e1431": [
+{
+"t": "terror",
+"who": "thralls",
+"by": "down"
+}
+],
+"e1447": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e1448": [
+{
+"t": "output",
+"is": "studio",
+"by": "down"
+}
+],
+"e1450": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e1454": [
+{
+"t": "output",
+"is": "woodshop",
+"by": "down"
+}
+],
+"e1461": [
+{
+"t": "output",
+"is": "sewing room",
+"by": "down"
+}
+],
+"e1464": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e1468": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "faster"
+}
+],
+"e1474": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "slower"
+}
+],
+"e1477": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e1483": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e1484": [
+{
+"t": "output",
+"is": "sewing room",
+"by": "up"
+}
+],
+"e1486": [
+{
+"t": "morale",
+"who": "A",
+"by": "up"
+}
+],
+"e1487": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e1509": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "faster"
+}
+],
+"e1512": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+],
+"e1521": [
+{
+"t": "output",
+"is": "garden",
+"by": "down"
+}
+],
+"e1527": [
+{
+"t": "work",
+"who": "A",
+"by": "down"
+}
+],
+"e1529": [
+{
+"t": "morale",
+"who": "mercs",
+"by": "up"
+}
+],
+"e1556": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e1558": [
+{
+"t": "need",
+"who": "mercs",
+"need": "hygiene",
+"is": "slower"
+}
+],
+"e1567": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e1577": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e1588": [
+{
+"t": "output",
+"is": "farm",
+"by": "up"
+}
+],
+"e1591": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e1604": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e1608": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e1612": [
+{
+"t": "skill_item"
+}
+],
+"e1614": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e1618": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+],
+"e1635": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e1647": [
+{
+"t": "land_harder"
+}
+],
+"e1658": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "free"
+}
+],
+"e1659": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e1660": [
+{
+"t": "output",
+"is": "mess hall",
+"by": "down"
+}
+],
+"e1666": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e1671": [
+{
+"t": "potion"
+}
+],
+"e1692": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e1702": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e1704": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e1706": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e1709": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "faster"
+}
+],
+"e1711": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+],
+"e1715": [
+{
+"t": "work",
+"who": "A",
+"by": "down"
+}
+],
+"e1736": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+],
+"e1743": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "free"
+}
+],
+"e1744": [
+{
+"t": "output",
+"is": "scribe's room",
+"by": "up"
+}
+],
+"e1748": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e1765": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e1770": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e1776": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e1784": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e1794": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e1800": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e1812": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e1833": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e1835": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e1839": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e1843": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e1850": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "free"
+}
+],
+"e1857": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e1862": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e1882": [
+{
+"t": "output",
+"is": "work yard",
+"by": "up"
+}
+],
+"e1884": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e1896": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e1904": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e1928": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "free"
+}
+],
+"e1932": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "free"
+}
+],
+"e1946": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e1952": [
+{
+"t": "morale",
+"who": "mercs",
+"by": "up"
+}
+],
+"e1959": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "free"
+}
+],
+"e1972": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e1982": [
+{
+"t": "morale",
+"who": "A",
+"by": "down"
+}
+],
+"e1988": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e2001": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e2045": [
+{
+"t": "output",
+"is": "smithy",
+"by": "down"
+}
+],
+"e2047": [
+{
+"t": "morale",
+"who": "A",
+"by": "up"
+}
+],
+"e2065": [
+{
+"t": "potion"
+}
+],
+"e2072": [
+{
+"t": "output",
+"is": "thrall exercise yard",
+"by": "down"
+}
+],
+"e2078": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e2083": [
+{
+"t": "need",
+"who": "mercs",
+"need": "leisure",
+"is": "faster"
+}
+],
+"e2086": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "free"
+}
+],
+"e2091": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e2098": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e2109": [
+{
+"t": "output",
+"is": "whipping yard",
+"by": "down"
+}
+],
+"e2113": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e2128": [
+{
+"t": "xp",
+"who": "mercs"
+}
+],
+"e2133": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "faster"
+}
+],
+"e2143": [
+{
+"t": "work",
+"who": "mercs",
+"by": "down"
+}
+],
+"e2151": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e2153": [
+{
+"t": "morale",
+"who": "everybody",
+"by": "up"
+}
+],
+"e2159": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e2183": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e2189": [
+{
+"t": "output",
+"is": "studio",
+"by": "down"
+}
+],
+"e2191": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "free"
+}
+],
+"e2209": [
+{
+"t": "output",
+"is": "mage's study",
+"by": "up"
+}
+],
+"e2217": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e2218": [
+{
+"t": "need",
+"who": "mercs",
+"need": "clothing",
+"is": "faster"
+}
+],
+"e2239": [
+{
+"t": "terror",
+"who": "thralls",
+"by": "down"
+}
+],
+"e2243": [
+{
+"t": "favour",
+"f": "dragon throne",
+"by": "down"
+}
+],
+"e2245": [
+{
+"t": "work",
+"who": "A",
+"by": "down"
+}
+],
+"e2248": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e2250": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e2257": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e2275": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e2284": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e2300": [
+{
+"t": "output",
+"is": "weapon room",
+"by": "up"
+}
+],
+"e2301": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e2303": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e2315": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e2319": [
+{
+"t": "terror",
+"who": "thralls",
+"by": "down"
+}
+],
+"e2328": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e2344": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "faster"
+}
+],
+"e2348": [
+{
+"t": "output",
+"is": "brewhouse",
+"by": "down"
+}
+],
+"e2352": [
+{
+"t": "need",
+"who": "mercs",
+"need": "quarters",
+"is": "slower"
+}
+],
+"e2356": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e2364": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e2365": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e2376": [
+{
+"t": "need",
+"who": "thralls",
+"need": "care",
+"is": "faster"
+}
+],
+"e2377": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e2380": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e2382": [
+{
+"t": "need",
+"who": "mercs",
+"need": "hygiene",
+"is": "faster"
+}
+],
+"e2384": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e2393": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e2399": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e2430": [
+{
+"t": "output",
+"is": "weapon room",
+"by": "up"
+}
+],
+"e2433": [
+{
+"t": "need",
+"who": "thralls",
+"need": "food",
+"is": "free"
+}
+],
+"e2440": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e2443": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+],
+"e2458": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e2459": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e2467": [
+{
+"t": "work",
+"who": "mercs",
+"by": "down"
+}
+],
+"e2487": [
+{
+"t": "favour",
+"f": "elven woods",
+"by": "up"
+}
+],
+"e2511": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e2520": [
+{
+"t": "need",
+"who": "mercs",
+"need": "quarters",
+"is": "slower"
+}
+],
+"e2524": [
+{
+"t": "work",
+"who": "A",
+"by": "down"
+}
+],
+"e2527": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e2528": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "faster"
+}
+],
+"e2546": [
+{
+"t": "need",
+"who": "thralls",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e2553": [
+{
+"t": "work",
+"who": "A",
+"by": "down"
+}
+],
+"e2558": [
+{
+"t": "morale",
+"who": "A",
+"by": "up"
+}
+],
+"e2567": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "slower"
+}
+],
+"e2568": [
+{
+"t": "work",
+"who": "A",
+"by": "down"
+}
+],
+"e2597": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e2598": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e2620": [
+{
+"t": "work",
+"who": "A",
+"by": "down"
+}
+],
+"e2627": [
+{
+"t": "need",
+"who": "thralls",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e2633": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e2637": [
+{
+"t": "morale",
+"who": "A and B",
+"by": "up"
+}
+],
+"e2640": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e2655": [
+{
+"t": "need",
+"who": "mercs",
+"need": "clothing",
+"is": "faster"
+}
+],
+"e2666": [
+{
+"t": "morale",
+"who": "A",
+"by": "up"
+}
+],
+"e2668": [
+{
+"t": "output",
+"is": "sewing room",
+"by": "up"
+}
+],
+"e2671": [
+{
+"t": "output",
+"is": "scribe's room",
+"by": "down"
+}
+],
+"e2674": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e2683": [
+{
+"t": "morale",
+"who": "A",
+"by": "up"
+}
+],
+"e2687": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e2751": [
+{
+"t": "output",
+"is": "infirmary",
+"by": "down"
+}
+],
+"e2775": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e2778": [
+{
+"t": "need",
+"who": "thralls",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e2787": [
+{
+"t": "need",
+"who": "mercs",
+"need": "hygiene",
+"is": "faster"
+}
+],
+"e2794": [
+{
+"t": "work",
+"who": "everybody",
+"by": "down"
+}
+],
+"e2810": [
+{
+"t": "terror",
+"who": "thralls",
+"by": "up"
+}
+],
+"e2830": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e2832": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e2837": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "free"
+}
+],
+"e2839": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e2844": [
+{
+"t": "work",
+"who": "A and B",
+"by": "down"
+}
+],
+"e2848": [
+{
+"t": "output",
+"is": "woodshop",
+"by": "down"
+}
+],
+"e2851": [
+{
+"t": "output",
+"is": "farm",
+"by": "down"
+}
+],
+"e2854": [
+{
+"t": "output",
+"is": "parlor",
+"by": "down"
+}
+],
+"e2857": [
+{
+"t": "output",
+"is": "quarry",
+"by": "up"
+}
+],
+"e2868": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e2882": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e2898": [
+{
+"t": "need",
+"who": "thralls",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e2901": [
+{
+"t": "work",
+"who": "everybody",
+"by": "down"
+}
+],
+"e2904": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e2910": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e2929": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+],
+"e2934": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e2945": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e2969": [
+{
+"t": "output",
+"is": "alchemy lab",
+"by": "down"
+}
+],
+"e3028": [
+{
+"t": "output",
+"is": "pasture",
+"by": "down"
+}
+],
+"e3034": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3050": [
+{
+"t": "morale",
+"who": "mercs",
+"by": "down"
+}
+],
+"e3099": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e3102": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3120": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e3133": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3139": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e3151": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e3154": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e3156": [
+{
+"t": "terror",
+"who": "thralls",
+"by": "down"
+}
+],
+"e3159": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e3164": [
+{
+"t": "morale",
+"who": "everybody",
+"by": "up"
+}
+],
+"e3173": [
+{
+"t": "output",
+"is": "mage's study",
+"by": "up"
+}
+],
+"e3174": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e3181": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "faster"
+}
+],
+"e3196": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3205": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3212": [
+{
+"t": "need",
+"who": "mercs",
+"need": "clothing",
+"is": "faster"
+}
+],
+"e3220": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3228": [
+{
+"t": "favour",
+"f": "northern jarldom",
+"by": "down"
+}
+],
+"e3230": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3233": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e3237": [
+{
+"t": "output",
+"is": "cookhouse",
+"by": "down"
+}
+],
+"e3238": [
+{
+"t": "favour",
+"f": "western kingdom",
+"by": "up"
+}
+],
+"e3240": [
+{
+"t": "work",
+"who": "thralls",
+"by": "down"
+}
+],
+"e3246": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e3248": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+],
+"e3261": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e3265": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "faster"
+}
+],
+"e3266": [
+{
+"t": "output",
+"is": "dormitory",
+"by": "down"
+}
+],
+"e3276": [
+{
+"t": "work",
+"who": "A",
+"by": "down"
+}
+],
+"e3288": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e3301": [
+{
+"t": "output",
+"is": "hunter's hut",
+"by": "down"
+}
+],
+"e3303": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e3316": [
+{
+"t": "terror",
+"who": "thralls",
+"by": "up"
+}
+],
+"e3334": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3339": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e3343": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3350": [
+{
+"t": "skill_item"
+}
+],
+"e3367": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e3371": [
+{
+"t": "morale",
+"who": "everybody",
+"by": "up"
+}
+],
+"e3384": [
+{
+"t": "work",
+"who": "A",
+"by": "down"
+}
+],
+"e3390": [
+{
+"t": "need",
+"who": "thralls",
+"need": "quarters",
+"is": "free"
+}
+],
+"e3391": [
+{
+"t": "morale",
+"who": "A",
+"by": "up"
+}
+],
+"e3395": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e3398": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e3414": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3419": [
+{
+"t": "output",
+"is": "mage's study",
+"by": "down"
+}
+],
+"e3428": [
+{
+"t": "xp",
+"who": "mercs"
+}
+],
+"e3429": [
+{
+"t": "need",
+"who": "thralls",
+"need": "care",
+"is": "faster"
+}
+],
+"e3432": [
+{
+"t": "morale",
+"who": "mercs",
+"by": "up"
+}
+],
+"e3436": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3457": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "faster"
+}
+],
+"e3459": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e3468": [
+{
+"t": "need",
+"who": "mercs",
+"need": "clothing",
+"is": "faster"
+}
+],
+"e3477": [
+{
+"t": "morale",
+"who": "mercs",
+"by": "up"
+}
+],
+"e3491": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e3492": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3509": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "free"
+}
+],
+"e3514": [
+{
+"t": "work",
+"who": "A",
+"by": "down"
+}
+],
+"e3516": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "faster"
+}
+],
+"e3518": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3525": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3530": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e3532": [
+{
+"t": "morale",
+"who": "everybody",
+"by": "up"
+}
+],
+"e3541": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3546": [
+{
+"t": "output",
+"is": "captive market",
+"by": "down"
+}
+],
+"e3555": [
+{
+"t": "terror",
+"who": "thralls",
+"by": "down"
+}
+],
+"e3578": [
+{
+"t": "output",
+"is": "weapon room",
+"by": "down"
+}
+],
+"e3586": [
+{
+"t": "output",
+"is": "farm",
+"by": "down"
+}
+],
+"e3591": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e3594": [
+{
+"t": "need",
+"who": "thralls",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e3611": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e3617": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e3626": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e3632": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e3634": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e3637": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+],
+"e3639": [
+{
+"t": "need",
+"who": "mercs",
+"need": "quarters",
+"is": "free"
+}
+],
+"e3651": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e3654": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e3655": [
+{
+"t": "morale",
+"who": "A and B",
+"by": "up"
+}
+],
+"e3661": [
+{
+"t": "morale",
+"who": "squad",
+"by": "down"
+}
+],
+"e3664": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e3667": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3684": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3701": [
+{
+"t": "need",
+"who": "mercs",
+"need": "leisure",
+"is": "free"
+}
+],
+"e3709": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e3721": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e3725": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e3728": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3734": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "free"
+}
+],
+"e3736": [
+{
+"t": "work",
+"who": "mercs",
+"by": "down"
+}
+],
+"e3746": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "faster"
+}
+],
+"e3748": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3757": [
+{
+"t": "output",
+"is": "farm",
+"by": "down"
+}
+],
+"e3762": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e3764": [
+{
+"t": "morale",
+"who": "everybody",
+"by": "up"
+}
+],
+"e3765": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e3777": [
+{
+"t": "need",
+"who": "thralls",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e3782": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e3789": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "faster"
+}
+],
+"e3796": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "slower"
+}
+],
+"e3799": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3805": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e3813": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+],
+"e3823": [
+{
+"t": "output",
+"is": "sewing room",
+"by": "down"
+}
+],
+"e3827": [
+{
+"t": "output",
+"is": "pasture",
+"by": "down"
+}
+],
+"e3829": [
+{
+"t": "need",
+"who": "mercs",
+"need": "quarters",
+"is": "free"
+}
+],
+"e3835": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e3840": [
+{
+"t": "morale",
+"who": "A",
+"by": "up"
+}
+],
+"e3845": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3847": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e3850": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3857": [
+{
+"t": "morale",
+"who": "A",
+"by": "up"
+}
+],
+"e3862": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3865": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e3880": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3891": [
+{
+"t": "output",
+"is": "exhibit room",
+"by": "up"
+},
+{
+"t": "relic"
+}
+],
+"e3899": [
+{
+"t": "need",
+"who": "mercs",
+"need": "quarters",
+"is": "slower"
+}
+],
+"e3915": [
+{
+"t": "output",
+"is": "studio",
+"by": "up"
+}
+],
+"e3919": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3929": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3931": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e3934": [
+{
+"t": "output",
+"is": "thrall exercise yard",
+"by": "down"
+}
+],
+"e3940": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e3941": [
+{
+"t": "output",
+"is": "farm",
+"by": "up"
+}
+],
+"e3942": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e3945": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e3957": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e3958": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e3962": [
+{
+"t": "output",
+"is": "mage's study",
+"by": "down"
+}
+],
+"e3967": [
+{
+"t": "morale",
+"who": "mercs",
+"by": "up"
+}
+],
+"e3992": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+],
+"e3995": [
+{
+"t": "output",
+"is": "smithy",
+"by": "down"
+}
+],
+"e3996": [
+{
+"t": "morale",
+"who": "A and B",
+"by": "up"
+}
+],
+"e4017": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e4018": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e4036": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e4037": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e4038": [
+{
+"t": "morale",
+"who": "mercs",
+"by": "up"
+}
+],
+"e4045": [
+{
+"t": "skill_item"
+}
+],
+"e4067": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e4074": [
+{
+"t": "output",
+"is": "common room",
+"by": "down"
+}
+],
+"e4106": [
+{
+"t": "output",
+"is": "scribe's room",
+"by": "down"
+}
+],
+"e4109": [
+{
+"t": "favour",
+"f": "western kingdom",
+"by": "up"
+}
+],
+"e4117": [
+{
+"t": "output",
+"is": "quarry",
+"by": "down"
+}
+],
+"e4119": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e4121": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e4125": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e4133": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e4134": [
+{
+"t": "morale",
+"who": "everybody",
+"by": "up"
+}
+],
+"e4139": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e4150": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e4160": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e4163": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e4164": [
+{
+"t": "terror",
+"who": "thralls",
+"by": "up"
+}
+],
+"e4166": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e4186": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e4193": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e4198": [
+{
+"t": "need",
+"who": "thralls",
+"need": "care",
+"is": "faster"
+}
+],
+"e4199": [
+{
+"t": "work",
+"who": "thralls",
+"by": "down"
+}
+],
+"e4213": [
+{
+"t": "output",
+"is": "smithy",
+"by": "down"
+}
+],
+"e4219": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+],
+"e4226": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e4228": [
+{
+"t": "output",
+"is": "exhibit room",
+"by": "down"
+}
+],
+"e4229": [
+{
+"t": "need",
+"who": "thralls",
+"need": "food",
+"is": "faster"
+}
+],
+"e4238": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "faster"
+}
+],
+"e4241": [
+{
+"t": "need",
+"who": "mercs",
+"need": "clothing",
+"is": "faster"
+}
+],
+"e4244": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e4249": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e4252": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e4256": [
+{
+"t": "need",
+"who": "mercs",
+"need": "leisure",
+"is": "free"
+}
+],
+"e4265": [
+{
+"t": "work",
+"who": "mercs",
+"by": "down"
+}
+],
+"e4276": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e4277": [
+{
+"t": "morale",
+"who": "everybody",
+"by": "up"
+}
+],
+"e4286": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e4309": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e4310": [
+{
+"t": "potion"
+},
+{
+"t": "favour",
+"f": "elven woods",
+"by": "up"
+}
+],
+"e4311": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e4314": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e4315": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e4350": [
+{
+"t": "favour",
+"f": "northern jarldom",
+"by": "up"
+}
+],
+"e4355": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "faster"
+}
+],
+"e4363": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "faster"
+}
+],
+"e4375": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e4380": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e4382": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e4384": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "faster"
+}
+],
+"e4399": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e4435": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e4436": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e4439": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+],
+"e4465": [
+{
+"t": "output",
+"is": "training hall",
+"by": "down"
+}
+],
+"e4470": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e4476": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e4477": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e4489": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e4491": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e4494": [
+{
+"t": "work",
+"who": "mercs",
+"by": "down"
+}
+],
+"e4500": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e4507": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e4508": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e4510": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e4515": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e4521": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e4527": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e4529": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e4531": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e4534": [
+{
+"t": "need",
+"who": "mercs",
+"need": "clothing",
+"is": "faster"
+}
+],
+"e4537": [
+{
+"t": "work",
+"who": "mercs",
+"by": "down"
+}
+],
+"e4542": [
+{
+"t": "output",
+"is": "taproom",
+"by": "down"
+}
+],
+"e4544": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e4581": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "free"
+}
+],
+"e4586": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "free"
+}
+],
+"e4592": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e4593": [
+{
+"t": "output",
+"is": "herbalist",
+"by": "down"
+}
+],
+"e4608": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e4613": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e4618": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "faster"
+}
+],
+"e4624": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "slower"
+}
+],
+"e4638": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e4639": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e4656": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e4660": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e4661": [
+{
+"t": "output",
+"is": "studio",
+"by": "down"
+}
+],
+"e4667": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e4674": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e4695": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e4707": [
+{
+"t": "output",
+"is": "alchemy lab",
+"by": "down"
+}
+],
+"e4711": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e4728": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e4745": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e4749": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e4752": [
+{
+"t": "morale",
+"who": "A",
+"by": "up"
+}
+],
+"e4753": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e4756": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e4758": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e4766": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e4777": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e4781": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e4783": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "faster"
+}
+],
+"e4784": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "free"
+}
+],
+"e4794": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e4797": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+],
+"e4806": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e4832": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e4861": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e4872": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "free"
+}
+],
+"e4895": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e4901": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e4902": [
+{
+"t": "work",
+"who": "mercs",
+"by": "up"
+},
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e4920": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e4932": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e4946": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e4948": [
+{
+"t": "need",
+"who": "mercs",
+"need": "leisure",
+"is": "faster"
+}
+],
+"e4949": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e4950": [
+{
+"t": "output",
+"is": "farm",
+"by": "down"
+}
+],
+"e4951": [
+{
+"t": "morale",
+"who": "A",
+"by": "up"
+}
+],
+"e4952": [
+{
+"t": "output",
+"is": "exhibit room",
+"by": "up"
+}
+],
+"e4961": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "faster"
+}
+],
+"e5000": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e5006": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e5013": [
+{
+"t": "terror",
+"who": "thralls",
+"by": "down"
+}
+],
+"e5014": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e5036": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e5049": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "free"
+}
+],
+"e5085": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e5094": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e5106": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e5114": [
+{
+"t": "work",
+"who": "mercs",
+"by": "down"
+}
+],
+"e5120": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e5130": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e5131": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e5141": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "free"
+}
+],
+"e5143": [
+{
+"t": "need",
+"who": "mercs",
+"need": "clothing",
+"is": "faster"
+}
+],
+"e5174": [
+{
+"t": "work",
+"who": "A",
+"by": "down"
+}
+],
+"e5179": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e5181": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e5197": [
+{
+"t": "morale",
+"who": "everybody",
+"by": "up"
+}
+],
+"e5216": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e5219": [
+{
+"t": "work",
+"who": "A and B",
+"by": "down"
+}
+],
+"e5220": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e5224": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e5227": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+],
+"e5230": [
+{
+"t": "output",
+"is": "hunter's hut",
+"by": "down"
+}
+],
+"e5236": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e5239": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e5243": [
+{
+"t": "skill_item"
+}
+],
+"e5253": [
+{
+"t": "work",
+"who": "A",
+"by": "down"
+}
+],
+"e5273": [
+{
+"t": "work",
+"who": "A",
+"by": "down"
+}
+],
+"e5275": [
+{
+"t": "output",
+"is": "farm",
+"by": "up"
+}
+],
+"e5277": [
+{
+"t": "bond",
+"is": "rivals"
+}
+],
+"e5286": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e5298": [
+{
+"t": "work",
+"who": "A and B",
+"by": "down"
+}
+],
+"e5323": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e5327": [
+{
+"t": "need",
+"who": "mercs",
+"need": "leisure",
+"is": "free"
+}
+],
+"e5328": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e5330": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+],
+"e5332": [
+{
+"t": "output",
+"is": "beast pens",
+"by": "down"
+}
+],
+"e5335": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e5364": [
+{
+"t": "need",
+"who": "mercs",
+"need": "clothing",
+"is": "free"
+}
+],
+"e5376": [
+{
+"t": "relic"
+}
+],
+"e5377": [
+{
+"t": "potion"
+}
+],
+"e5384": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e5385": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "free"
+}
+],
+"e5389": [
+{
+"t": "potion"
+}
+],
+"e5403": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e5404": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e5416": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e5418": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e5421": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e5428": [
+{
+"t": "favour",
+"f": "southern isles",
+"by": "up"
+}
+],
+"e5436": [
+{
+"t": "favour",
+"f": "elven woods",
+"by": "down"
+}
+],
+"e5449": [
+{
+"t": "gold",
+"by": "up"
+}
+],
+"e5454": [
+{
+"t": "morale",
+"who": "mercs",
+"by": "up"
+}
+],
+"e5475": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e5813": [
+{
+"t": "morale",
+"who": "mercs",
+"by": "up"
+}
+],
+"e5823": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e5831": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e5840": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e5855": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e5858": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e5867": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e5878": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e5903": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e5910": [
+{
+"t": "morale",
+"who": "A",
+"by": "up"
+}
+],
+"e5925": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e5941": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e5950": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e5951": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e5964": [
+{
+"t": "morale",
+"who": "A",
+"by": "up"
+}
+],
+"e5973": [
+{
+"t": "need",
+"who": "mercs",
+"need": "quarters",
+"is": "slower"
+}
+],
+"e5982": [
+{
+"t": "morale",
+"who": "A",
+"by": "up"
+}
+],
+"e5984": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e5987": [
+{
+"t": "morale",
+"who": "A",
+"by": "up"
+}
+],
+"e5994": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e6003": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "faster"
+}
+],
+"e6013": [
+{
+"t": "morale",
+"who": "everybody",
+"by": "up"
+}
+],
+"e6033": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e6041": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"e6047": [
+{
+"t": "morale",
+"who": "B",
+"by": "up"
+}
+],
+"e6053": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "faster"
+}
+],
+"e6059": [
+{
+"t": "work",
+"who": "mercs",
+"by": "down"
+}
+],
+"e6063": [
+{
+"t": "morale",
+"who": "A",
+"by": "up"
+}
+],
+"e6066": [
+{
+"t": "morale",
+"who": "A",
+"by": "up"
+}
+],
+"e6067": [
+{
+"t": "morale",
+"who": "A",
+"by": "up"
+}
+],
+"e6072": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e6074": [
+{
+"t": "work",
+"who": "A",
+"by": "down"
+}
+],
+"e6075": [
+{
+"t": "work",
+"who": "A",
+"by": "down"
+}
+],
+"e6080": [
+{
+"t": "bond",
+"is": "lovers"
+}
+],
+"e6085": [
+{
+"t": "output",
+"is": "smithy",
+"by": "down"
+}
+],
+"e6095": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "slower"
+}
+],
+"e6097": [
+{
+"t": "morale",
+"who": "A and B",
+"by": "up"
+}
+],
+"e6101": [
+{
+"t": "morale",
+"who": "A",
+"by": "up"
+}
+],
+"e6106": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e6116": [
+{
+"t": "morale",
+"who": "A",
+"by": "up"
+}
+],
+"e6122": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e6169": [
+{
+"t": "morale",
+"who": "A",
+"by": "up"
+}
+],
+"e6171": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e6185": [
+{
+"t": "need",
+"who": "mercs",
+"need": "quarters",
+"is": "slower"
+}
+],
+"e6186": [
+{
+"t": "xp",
+"who": "A and B"
+}
+],
+"e6187": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e6189": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e6190": [
+{
+"t": "morale",
+"who": "everybody",
+"by": "up"
+}
+],
+"e6192": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e6199": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e6203": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e6210": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e6213": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e6216": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e6222": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e6226": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e6234": [
+{
+"t": "bond",
+"is": "lovers"
+}
+],
+"e6244": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e6272": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e6289": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e6291": [
+{
+"t": "gold",
+"by": "down"
+}
+],
+"e6292": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e6303": [
+{
+"t": "morale",
+"who": "A and B",
+"by": "up"
+}
+],
+"e6324": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e6330": [
+{
+"t": "morale",
+"who": "B",
+"by": "up"
+}
+],
+"e6337": [
+{
+"t": "morale",
+"who": "A and B",
+"by": "up"
+}
+],
+"e6339": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e6342": [
+{
+"t": "potion"
+}
+],
+"e6350": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e6373": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e6406": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e6427": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"e6455": [
+{
+"t": "morale",
+"who": "A",
+"by": "up"
+}
+],
+"e6519": [
+{
+"t": "morale",
+"who": "mercs",
+"by": "up"
+}
+],
+"e6522": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e6524": [
+{
+"t": "bond",
+"is": "friends"
+}
+],
+"e6531": [
+{
+"t": "morale",
+"who": "A",
+"by": "up"
+}
+],
+"e6537": [
+{
+"t": "morale",
+"who": "A",
+"by": "up"
+}
+]
+}

@@ -28,3 +28,8 @@ C = {
 "Brass card dealer": ("A card dealer made of brass, with gears in his neck, behind a small table. He flings sharp steel cards out of his sleeves in a wide spray.", "The brass dealer hangs over his table with a smoking neck, among scattered steel cards.", 1.3),
 "Door with three dice": ("A closed red double door in a golden frame, three big dice set in it in a row, showing one, two and three dots.", "All three dice show six dots, and both wings of the red door stand wide open in the golden frame.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Gambler in debt": ("A catfolk woman in a fitted gambler's coat with card suits on it, long loose hair, up to her waist in a heap of unpaid bills, holding her head in despair.", "A catfolk woman with long loose hair, in a fitted gambler's coat with card suits on it, throws a big armful of torn bills into the air like confetti and laughs.", None),
+ "Loan shark": ("An orc man in a fur coat over a silk waistcoat, broad and handsome with slicked-back hair, lounging with his boots up on a golden pillory and greedily counting a heap of other people's rings.", 'A broad, handsome orc man with slicked-back hair, in a fur coat over a silk waistcoat, stands stooped with his head and hands locked in the golden pillory, scowling, the rings at his feet.', None),
+}

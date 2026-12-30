@@ -6,8 +6,8 @@ STEPS = [('done', 'Demo', '20 people with their sounds, and the layered attacks.
  ('done', 'New poses get their sounds at once', 'The AI that writes a person’s poses also picks the sounds, in the same answer. In the game too. There it may only pick from the finished list, and the game checks every name: a misspelt or different name becomes the right one from the list, and one it cannot place becomes a plain sound that suits the weapon, or silence for work.'),
  ('done', 'Fill in the old ones: all 10,902 mercs, thralls, enemies and envoys', 'Everybody who already has poses gets their sounds written into the pose tables. The picks come from the reading in step 2, with the names of the finished list.'),
  ('done', 'Fill in the rest: curios, rooms, places, decorations and lands', 'The same, into their own tables.'),
- ('now', 'The recordings', 'Each sound on the list: we have it, we find it in a free library, or we make it.')]
-NEXT = [('Hear the first twenty.', 'Under “Recordings”.'), ('Then the rest, in groups.', 'The most used first.')]
+ ('done', 'The recordings', 'Each sound on the list: we have it, we find it in a free library, or we make it.')]
+NEXT = [('Every sound has its recording.', 'All 463 are in the game’s folder.'), ('Tune by ear in play.', 'Name one that sounds wrong and it is replaced.')]
 P, A = 'people', 'ambience'
 KINDS = [('Mercs and thralls', '6,222', 'Attack, work, now and then ambience at leisure', 'Elf shipwright: she whacks a mallet onto an iron to close a spurting crack', [('Attack', 'heavy swing, stab, metal with wood, normal'), ('Work', 'hammer on metal, normal'), ('Beside it', 'trickle or fountain'), ('Leisure', 'quiet')]),
  ('Envoys', '72', 'The same as mercs', 'Dragonkin knight in black plate: she lets a long contract fall open', [('Attack', 'heavy swing, chop, metal with cloth, loud'), ('Work', 'page or letter unfolded, soft'), ('Leisure', 'quiet')]),

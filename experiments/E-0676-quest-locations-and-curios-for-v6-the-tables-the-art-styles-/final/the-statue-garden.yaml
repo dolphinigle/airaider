@@ -101,6 +101,14 @@ curios:
   holds: [recruit]
   rooms: [Round garden door, Stone face maze]
   after: He leans on the stone lion with a broad grin and wiggles all five fingers of his freed hand.
+  other:
+    sex: woman
+    name: "Woman stuck in a lion"
+    concept: "A tall, strong wolfkin woman with one arm stuck up to the shoulder in the mouth of a stone lion, trying to look relaxed."
+    skills:
+    - "rubs her arm with butter until it slips out"
+    - "turns her elbow the right way, and the arm slips out"
+    after: "She leans on the stone lion with a broad grin and wiggles all five fingers of her freed hand."
 - name: Orchid thief
   concept: An elf thief in a straw hat and a black mask, digging a rare orchid out of a big pot of vines, his sack full.
   kind: person
@@ -111,6 +119,14 @@ curios:
   rooms: [Old lemon house, "Gardener's yard"]
   after: He kneels there with bound hands, wrapped in green vines from his knees to his chin, a flower stuck in his hair.
   classic: wrapped in vines
+  other:
+    sex: woman
+    name: "Orchid thief"
+    concept: "An elf woman in a straw hat and a black mask, digging a rare orchid out of a big pot of vines, her sack full."
+    skills:
+    - "makes the vines grow around her until she cannot move"
+    - "creeps up and winds the longest vine around her"
+    after: "She kneels there with bound hands, wrapped in green vines from her knees to her chin, a flower stuck in her hair."
 - name: Marble roses
   concept: A rose bush in an old stone pot, every flower turned to thin white marble with glittering veins of pure gold.
   kind: thing

@@ -155,7 +155,17 @@
     "Dragon head carvers' hall",
     "Red paint yard"
    ],
-   "after": "He sits on the wooden lower jaw, swinging his legs and laughing, one big wooden tooth in his hand."
+   "after": "He sits on the wooden lower jaw, swinging his legs and laughing, one big wooden tooth in his hand.",
+   "other": {
+    "sex": "woman",
+    "name": "Carver in dragon's mouth",
+    "concept": "A catfolk woman stuck up to her waist between the teeth of a big wooden dragon head on a stand, still holding her chisel.",
+    "skills": [
+     "saws out one tooth, so that she can climb out",
+     "rubs her with butter and works the loose tooth out until she slips free"
+    ],
+    "after": "She sits on the wooden lower jaw, swinging her legs and laughing, one big wooden tooth in her hand."
+   }
   },
   {
    "name": "Sleeping shipyard guard",
@@ -181,7 +191,17 @@
     "Inside a half-built ship"
    ],
    "after": "He sits there awake and speechless, his two iron gloves riveted together and his ankle chained to the keg.",
-   "classic": "sleeping guard"
+   "classic": "sleeping guard",
+   "other": {
+    "sex": "woman",
+    "name": "Sleeping shipyard guard",
+    "concept": "A dragonkin woman in heavy gilded armour, asleep on an iron keg with her chin on her chest and her gloved hands together.",
+    "skills": [
+     "creeps up and rivets her iron gloves together before she wakes",
+     "wakes her with a roar and has her hold still for two rivets"
+    ],
+    "after": "She sits there awake and speechless, her two iron gloves riveted together and her ankle chained to the keg."
+   }
   },
   {
    "name": "Keg of golden nails",

@@ -101,6 +101,14 @@ curios:
   after: She sits on her basket beaming, her cook's hat straight and a big ladle held high.
   picture: q143-c1-2
   words: {title: "A catfolk woman on a mushroom basket.", before: "a grown, round-cheeked catfolk woman with a woman's face, brown tabby cat ears, a striped tail and curly brown hair, in a tall white cook's hat that sits crooked and a white cook's jacket, sitting on a sturdy, round wicker basket with a flat lid, brown mushrooms peeping out all around under the lid. She holds up a burnt-out candle stump and stretches out her other hand for help, with worried eyes.", after: "the same woman with the same face, ears, hair and jacket, sitting on the same basket and beaming, her white cook's hat straight, a big soup ladle held high in one hand, and no candle."}
+  other:
+    sex: man
+    name: "Lost cook"
+    concept: "A catfolk man in a white cook's hat, sitting on a full mushroom basket and holding up a burnt-out candle to the squad for help."
+    skills:
+    - "fries his mushrooms with him, and he wants to cook for the company"
+    - "offers him good pay and a kitchen of his own"
+    after: "He sits on his basket beaming, his cook's hat straight and a big ladle held high."
 - name: Drunk druid thief
   concept: A drunk druid with a mushroom cap for a hat, hugging a big mushroom and grinning over a heap of stolen purses and wine jugs.
   kind: person
@@ -111,6 +119,14 @@ curios:
   rooms: [Old mushroom farm, Mouldy wine cellar]
   after: He still hugs the mushroom, sober and sour now, his hands roped together around its stalk.
   classic: drunk druid; roped hands
+  other:
+    sex: woman
+    name: "Drunk druid thief"
+    concept: "A drunk druid woman with a mushroom cap for a hat, hugging a big mushroom and grinning over a heap of stolen purses and wine jugs."
+    skills:
+    - "roars at her to keep her arms right where they are"
+    - "sings a drinking song with her and ties her hands meanwhile"
+    after: "She still hugs the mushroom, sober and sour now, her hands roped together around its stalk."
 - name: Glowing mushroom
   concept: A blue mushroom as tall as a person, with drops of blue light running down from its cap.
   kind: thing

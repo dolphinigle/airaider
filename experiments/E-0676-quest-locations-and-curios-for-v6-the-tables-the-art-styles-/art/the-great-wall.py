@@ -28,3 +28,8 @@ C = {
 "Wild noodle maker": ("A cheerful catfolk man in a cook's apron, whirling a rope of noodle dough as thick as a leg through the air.", "He bows proudly beside a big heap of fine, thin noodles.", None),
 "Wall in the wrong place": ("A fresh wall of grey bricks, wet mortar oozing out of its joints and a forgotten trowel on top.", "The wall has a wide gap in its middle, a heap of bricks at each side of the gap.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Tired wall builder": ('A strong, handsome orc man in dusty work clothes, sitting worn out on a stack of bricks. With a pleading look he holds up a building plan so long that it trails on the ground.', 'A strong orc man in dusty work clothes sits on a stack of bricks and laughs, his trowel in his belt like a sword and the long plan torn in two.', None),
+ "Imperial messenger": ('A pretty woman, an eastern messenger with short black hair, in yellow with feathers on her cap, sitting on a milestone. She grins and secretly reads a very long silk scroll with a broken red seal.', 'A pretty woman with short black hair and a feathered yellow cap sits on a milestone, wound up in a silk scroll like a parcel, a red cord around her, her hands bound, looking sour.', None),
+}

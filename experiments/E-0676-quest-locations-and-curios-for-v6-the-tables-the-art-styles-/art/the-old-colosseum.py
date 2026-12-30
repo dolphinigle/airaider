@@ -28,3 +28,8 @@ C = {
 "Clockwork lion": ("A rusty iron lion on four wheels with a big key in its side, lunging and snapping its iron jaws.", "The iron lion stands still, its paw down and its jaws shut, a small empty keyhole in its side.", 1.4),
 "Gatekeeper with a scar": ("A burly orc man on a stool before a shut iron-barred gate between two stone posts, proudly pointing at the long scar on his bare chest.", "The barred gate behind him stands wide open, and he salutes from his stool.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Gladiator on a chain": ("An orc woman, tall and athletic with short red hair, in old gladiator's armour with a leather skirt, a withered wreath on her head, sitting gloomily on a broken column. One ankle is chained to it.", "The orc woman in old gladiator's armour and a withered wreath stands on a broken column with both arms in the air, the open chain below her.", 1.7),
+ "Vain arena champion": ('A muscular human woman, beautiful with long golden curls, in gilded armour, smiling at her reflection in a tall polished shield. Behind her back she drips green poison onto her sword.', 'The human woman in gilded armour kneels before a tall polished shield, her wrists shackled to its two handles, and stares at her own sour reflection.', None),
+}

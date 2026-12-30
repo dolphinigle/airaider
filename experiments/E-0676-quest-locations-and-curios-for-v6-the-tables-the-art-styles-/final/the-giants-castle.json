@@ -214,7 +214,17 @@
     "On the giant's table",
     "Giant's window sill"
    ],
-   "after": "She stands laughing in a ring of broken glass and stretches her arms."
+   "after": "She stands laughing in a ring of broken glass and stretches her arms.",
+   "other": {
+    "sex": "man",
+    "name": "Man under a glass",
+    "concept": "A tall warrior, a strong man, sitting locked up under a giant's upturned drinking glass, both hands flat against it.",
+    "skills": [
+     "sings one high note until the glass bursts",
+     "smashes the glass with a hammer"
+    ],
+    "after": "He stands laughing in a ring of broken glass and stretches his arms."
+   }
   },
   {
    "name": "Giant ring thief",
@@ -239,7 +249,17 @@
     "Mouse tunnel",
     "Giant's bedroom"
    ],
-   "after": "He stands there with a sour face, the golden ring jammed tight around his arms and chest, his wrists roped."
+   "after": "He stands there with a sour face, the golden ring jammed tight around his arms and chest, his wrists roped.",
+   "other": {
+    "sex": "woman",
+    "name": "Giant ring thief",
+    "concept": "A sly elf woman in a black mask and dark clothes, rolling away a giant's golden ring that reaches up to her knees.",
+    "skills": [
+     "roars at her until she climbs into the ring herself",
+     "lifts the ring and drops it over her shoulders"
+    ],
+    "after": "She stands there with a sour face, the golden ring jammed tight around her arms and waist, her wrists roped."
+   }
   },
   {
    "name": "Giant's pearl button",

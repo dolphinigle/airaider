@@ -156,7 +156,17 @@
     "Lane of stone blocks"
    ],
    "after": "He stands behind the block with a fierce grin and a pickaxe over his shoulder.",
-   "classic": "rebel leader"
+   "classic": "rebel leader",
+   "other": {
+    "sex": "woman",
+    "name": "Rebel with a plan",
+    "concept": "A wolfkin woman in a torn fur coat and broken shackles, kneeling at a stone block with a pebble map and waving the squad over.",
+    "skills": [
+     "promises her a whole company that will fight beside her",
+     "offers her good pay, and help for her people later"
+    ],
+    "after": "She stands behind the block with a fierce grin and a pickaxe over her shoulder."
+   }
   },
   {
    "name": "Overseer in a footbath",
@@ -182,7 +192,17 @@
     "Stone saw shed"
    ],
    "after": "She sits there furious, wound up in rope from her shoulders to her knees, her hands tied, her feet still in the tub.",
-   "classic": "rope from shoulders to knees"
+   "classic": "rope from shoulders to knees",
+   "other": {
+    "sex": "man",
+    "name": "Overseer in a footbath",
+    "concept": "A dragonkin man, an overseer in white furs with a whip in his lap, sitting on a stone block, both feet in a tub of hot water.",
+    "skills": [
+     "creeps up behind him and throws a loop of rope over him",
+     "holds him fast with one arm and winds the rope around him with the other"
+    ],
+    "after": "He sits there furious, wound up in rope from his shoulders to his knees, his hands tied, his feet still in the tub."
+   }
   },
   {
    "name": "Hollow stone block",

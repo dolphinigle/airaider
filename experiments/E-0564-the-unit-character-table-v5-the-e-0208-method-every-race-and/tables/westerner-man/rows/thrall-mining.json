@@ -52,54 +52,6 @@
   "kind": "thrall",
   "group": "thrall-mining",
   "job": "Mining (top skill of a thrall)",
-  "id": "thrall-mining-2",
-  "name": "Roman sulphur-miner thrall",
-  "archetypeFamily": "jaded cynic",
-  "twist": "A weary Roman sulphur miner who lost everything and no longer expects the sun to help.",
-  "personality": "weary, bitter, quiet, resigned",
-  "expression": "a tired, empty look, his mouth set flat",
-  "face": "a Roman face with fair, sallow skin, a high-bridged nose, deep-set eyes with dark shadows beneath and strong cheekbones; limp dark brown hair falling over the brow, an unkempt dark brown beard; dull grey eyes",
-  "body": "lean",
-  "bodyText": "a spare, work-hardened build with lean sloping shoulders, corded forearms, a taut narrow middle and long, tough legs, fair, sallow skin dusted with yellow",
-  "mark": "",
-  "heightCm": 177,
-  "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a loose ash-grey sackcloth gown down to the shins, blotched with sulphur-yellow stains and patched in umber, a torn grey cowl lying round the shoulders, wide frayed sleeves to the elbow, feet bound in umber rags",
-  "palette": [
-   [
-    "sulphur stain",
-    "#b3a653"
-   ],
-   [
-    "ash grey",
-    "#8a867c"
-   ],
-   [
-    "umber",
-    "#5d4b3a"
-   ]
-  ],
-  "kit": "a cracked wicker ore basket with lumps of yellow sulphur",
-  "variant": "ore basket",
-  "work": "Mining: gathers and hauls broken ore out of the mine",
-  "heritage": "roman",
-  "skin": "fair",
-  "dress": "western",
-  "disposition": "Broken will",
-  "before": "A sulphur miner who lost his home and family",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "middle",
-  "restraint": "A rough iron manacle on each wrist, joined by a short dark chain, and a rough flat iron collar, its front smooth and plain all the way round.",
-  "jobPiece": "a cracked ore basket",
-  "keepsake": ""
- },
- {
-  "kind": "thrall",
-  "group": "thrall-mining",
-  "job": "Mining (top skill of a thrall)",
   "id": "thrall-mining-3",
   "name": "European rock-driller thrall",
   "archetypeFamily": "nice guy",

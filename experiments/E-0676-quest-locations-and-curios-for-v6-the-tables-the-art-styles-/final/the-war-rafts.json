@@ -218,6 +218,16 @@
     "before": "a strong, tanned grown human woman with short dark curls, a sleeveless blue shirt, rolled-up brown trousers and bare feet, standing with an angry, tired look against a long wooden steering oar, which stands upright in a heavy wooden stand. Thick wet ropes with many tangled knots are wound around her waist and her wrists and tie her to the oar.",
     "after": "the same woman with the same face, curls and clothes, standing free beside the same oar in its stand with a warm smile, a brown travel bag on her back, one hand on the oar, the ropes lying in a loose heap at her feet."
    },
+   "other": {
+    "sex": "man",
+    "name": "River guide at the oar",
+    "concept": "A strong, tanned human man roped to a steering oar in its wooden stand, for only he knows this river.",
+    "skills": [
+     "undoes all the tangled knots",
+     "cuts the wet ropes with a hunting knife"
+    ],
+    "after": "He stands beside the oar, free and smiling, with the ropes at his feet and a travel bag on his back."
+   },
    "height": null
   },
   {
@@ -244,7 +254,17 @@
     "Muddy raft landing"
    ],
    "after": "He sits tied to the foot of the mast, his wrists roped, wearing his own map as a paper hat.",
-   "classic": "tied to a mast"
+   "classic": "tied to a mast",
+   "other": {
+    "sex": "woman",
+    "name": "Village traitor",
+    "concept": "A human woman in a mayor's fine coat, leaning on a short mast and marking the richest farms on a map for the orcs.",
+    "skills": [
+     "creeps up behind the mast and pulls a rope tight around her",
+     "buys her map, and ties her to the mast while she counts the coins"
+    ],
+    "after": "She sits tied to the foot of the mast, her wrists roped, wearing her own map as a paper hat."
+   }
   },
   {
    "name": "Giant catfish head",

@@ -211,7 +211,17 @@
     "Road of white blocks",
     "Ramp around the tower"
    ],
-   "after": "She sits on top of the block, laughing and showing the muscles of one arm."
+   "after": "She sits on top of the block, laughing and showing the muscles of one arm.",
+   "other": {
+    "sex": "man",
+    "name": "Proud stone carrier",
+    "concept": "A muscular orc man with a huge white stone block on his shoulders and trembling knees, too proud to put it down.",
+    "skills": [
+     "tells him that he has won, and that nobody will ever carry more",
+     "takes the other end and sets the block down with him"
+    ],
+    "after": "He sits on top of the block, laughing and showing the muscles of one arm."
+   }
   },
   {
    "name": "False prophet",
@@ -237,7 +247,17 @@
     "Village on the tower"
    ],
    "after": "He sits tied up in the wheelbarrow among his tickets, his hands and feet roped, the wire halo bent down over his nose.",
-   "classic": "false prophet; tied up in a wheelbarrow"
+   "classic": "false prophet; tied up in a wheelbarrow",
+   "other": {
+    "sex": "woman",
+    "name": "False prophetess",
+    "concept": "A woman with long dark braids and a golden wire halo on a stick behind her head, selling paper tickets to heaven, her wheelbarrow already full of purses.",
+    "skills": [
+     "asks how one rides to heaven in a wheelbarrow, and she sits down in it to show it",
+     "roars at her to climb into the wheelbarrow and hold out her hands"
+    ],
+    "after": "She sits tied up in the wheelbarrow among her tickets, her hands and feet roped, the wire halo bent down over her nose."
+   }
   },
   {
    "name": "Rope of angels' hair",

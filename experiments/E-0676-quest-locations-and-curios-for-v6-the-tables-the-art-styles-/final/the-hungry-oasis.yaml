@@ -99,6 +99,14 @@ curios:
   rooms: [Jug plant grove, Old caravan inn]
   after: The plant lies on its side, and he stands in front of it, dripping wet and grinning.
   classic: person in a pit or well
+  other:
+    sex: woman
+    name: "Woman in a jug plant"
+    concept: "A giant plant shaped like a jug with a wet, worried woman in it, only her head and arms above its edge."
+    skills:
+    - "knocks the plant over with one blow"
+    - "tells her how to rock the plant until it tips over"
+    after: "The plant lies on its side, and she stands in front of it, dripping wet and grinning."
 - name: Sunbathing plant keeper
   concept: A dragonkin man dozing in warm sand between robbed travellers' bags, stolen necklaces around his neck and slices of cucumber on his eyes.
   kind: person
@@ -109,6 +117,14 @@ curios:
   rooms: [Dune of lost bags, Blue oasis pool]
   after: Only his angry head sticks out of a firm heap of sand, one slice of cucumber still on his forehead.
   classic: buried in sand to the neck
+  other:
+    sex: woman
+    name: "Sunbathing plant keeper"
+    concept: "A dragonkin woman dozing in warm sand between robbed travellers' bags, stolen necklaces around her neck and slices of cucumber on her eyes."
+    skills:
+    - "creeps up and covers her with sand up to her neck"
+    - "shovels a whole hill of sand over her before she can get up"
+    after: "Only her angry head sticks out of a firm heap of sand, one slice of cucumber still on her forehead."
 - name: Flytrap with diamond teeth
   concept: A dead, dried-up flytrap on a brown stalk, its open mouth full of long teeth that sparkle like diamonds.
   kind: thing

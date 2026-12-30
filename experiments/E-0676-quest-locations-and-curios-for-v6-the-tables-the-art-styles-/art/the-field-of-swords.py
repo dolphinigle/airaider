@@ -28,3 +28,8 @@ C = {
 "Ghost at a grave": ("The pale blue, see-through ghost of a grim knight before a white gravestone, swinging his huge sword in a wide stroke.", "The pale ghost knight sits with his back against the gravestone and smiles. His sword lies on the ground beside him.", 1.2),
 "Kneeling stone knight": ("A big living knight of grey stone, kneeling between two tall standing stones. He holds his long sword level from one stone to the other like a barrier.", "The stone knight kneels beside one of the tall stones, his sword raised straight up in a salute. The gap between the stones is open.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Buried sword polisher": ("A wolfkin woman in a linen blouse and a worker's apron, buried up to her chest under a heap of rusty swords. She holds an oil can and stretches out one hand for help.", 'She stands grinning beside the heap of rusty swords, one shining sword on her shoulder.', 0.9),
+ "Holy sword seller": ('A grinning elf woman with auburn curls and a gaudy striped dress beside an old wooden pillory, which is hung full of shining golden-hilted swords with price tags.', 'She stands locked in the pillory by her neck and both wrists, with a sour face. The swords lie in a heap below.', 1.9),
+}

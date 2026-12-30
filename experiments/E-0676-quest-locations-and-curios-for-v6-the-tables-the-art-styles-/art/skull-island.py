@@ -28,3 +28,8 @@ C = {
 "Giant spider": ("A black spider as big as a cow, a white skull on its back, rearing up and striking with dripping fangs.", "The black spider lies on its back, all its eight legs folded together.", 1.2),
 "Giant ape": ("A giant black ape, sitting with folded arms and a very stubborn face.", "The giant black ape leans far over to one side and politely points the way with its huge hand.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Left-behind pirate": ("A sunburnt, lean man with a short black beard and a ragged captain's coat, sitting on the sand and playing cards against a coconut with a painted face.", "A sunburnt, lean man with a short black beard and a ragged captain's coat stands there grinning, a bag over his shoulder and a coconut with a painted face under his arm.", None),
+ "Giant ape hunter": ('A woman with a long blonde braid and grey shark leather, kneeling at a big heap of bananas. With a nasty smile she pours white powder on them from a pouch.', 'A woman with a long blonde braid and grey shark leather kneels sourly beside a heap of bananas, green vines wound around her from her shoulders to her knees and around her wrists.', None),
+}

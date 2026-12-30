@@ -102,6 +102,14 @@ curios:
   holds: [recruit]
   rooms: ["Sellers' cart park", Path of red lanterns]
   after: She sits up on the crate with a wide grin and a full purse in her hand, and the sign lies broken on the ground.
+  other:
+    sex: man
+    name: "Sword for hire"
+    concept: "A strong orc man with a sword on his back, yawning on a crate beside a sign with a sword and a coin."
+    skills:
+    - "agrees with him on a fair wage"
+    - "fights a friendly bout with him, and he likes what he sees"
+    after: "He sits up on the crate with a wide grin and a full purse in his hand, and the sign lies broken on the ground."
 - name: Pickpocket with long sleeves
   concept: A slim man in a robe with very long, wide sleeves, sitting on a barrel and pulling one stolen purse after another out of them.
   kind: person
@@ -114,6 +122,14 @@ curios:
   classic: pickpocket
   picture: q231-c1-2
   words: {title: "A slim man with very long sleeves on a barrel.", before: "a slim, clean-shaven grown human man with olive skin, black hair in a topknot and a sly grin, in a green silk robe whose very long, wide sleeves hang down to the ground, sitting on a wooden barrel. With one hand he pulls a red purse out of the other sleeve; more purses, brown and blue, bulge in the sleeves and lie in his lap.", after: "the same man with the same face, topknot and green robe on the same barrel, sulking with his lower lip pushed out, his two long sleeves pulled over his hands and tied to each other in one big, tight knot in front of his chest, so that his hands are caught inside, and no purse anywhere."}
+  other:
+    sex: woman
+    name: "Pickpocket with long sleeves"
+    concept: "A slim woman in a robe with very long, wide sleeves, sitting on a barrel and pulling one stolen purse after another out of them."
+    skills:
+    - "knots and sews her sleeves together while she counts her purses"
+    - "roars at her to hold out her arms, and ties her sleeves together"
+    after: "She sits on the barrel and sulks, her hands caught in her own two sleeves, which are knotted tightly together."
 - name: Lantern fruit tree
   concept: A small tree in a wooden tub, with round orange fruits that glow from inside like paper lanterns.
   kind: thing

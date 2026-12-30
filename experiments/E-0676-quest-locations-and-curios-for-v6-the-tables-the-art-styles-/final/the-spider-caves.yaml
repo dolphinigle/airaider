@@ -105,6 +105,14 @@ curios:
   rooms: [Webbed entrance, Cocoon hall]
   after: He sits there free and smiling, with torn silk all around him.
   picture: caves-c1-1
+  other:
+    sex: woman
+    name: "Woman in a cocoon"
+    concept: "A worried woman sitting on the ground, wrapped in white spider silk from her feet up to her chest."
+    skills:
+    - "snips the silk open with scissors"
+    - "cuts her loose with a hunting knife"
+    after: "She sits there free and smiling, with torn silk all around her."
 - name: Lost explorer
   concept: A tired woman in dusty explorer's clothes, sitting on a flat rock with her head in her hands.
   kind: person
@@ -118,6 +126,14 @@ curios:
   words:
     before: an adult woman, curvy and fit, with a long untidy blonde braid, in a dusty white blouse open at the collar, brown shorts, high boots and a red neckerchief. She sits on a low flat grey rock, her head in her hands, tired and without hope.
     after: the same woman sitting on the same rock in the same place, her back straight, with a big smile and one fist raised.
+  other:
+    sex: man
+    name: "Lost explorer"
+    concept: "A tired man in dusty explorer's clothes, sitting on a flat rock with his head in his hands."
+    skills:
+    - "gives him new courage to fight on beside them"
+    - "offers him pay and a place in the company"
+    after: "He sits up straight on the rock with a big smile and one fist raised."
 - name: Webbed treasure chest
   concept: An old iron-bound treasure chest wrapped in thick white webs.
   kind: thing
@@ -156,6 +172,14 @@ curios:
     ref: raw/cuts/caves-c3-1a.png
     before: a lean, muscular adult man with slick black hair and a thin moustache, in a dark sleeveless jacket open over his bare chest, dark trousers and soft boots. He crouches with his face and knees towards the left. In front of him, on the left, lies a big, empty, torn white silk cocoon, and he stuffs a silver cup into a brown sack with a greedy grin.
     after: the same man in the same place, now a prisoner, kneeling upright and still facing left. A dark red cloth is tied over his eyes as a blindfold, and a white cloth is tied across his open mouth as a gag. Thick brown rope is wound several times round his upper arms and chest over the jacket, and his wrists are tied together with rope in front of him. His eyebrows and shoulders show that he is annoyed. The same torn cocoon, just as big, still lies in front of him on the left, and the full brown sack stands beside him.
+  other:
+    sex: woman
+    name: "Cocoon robber"
+    concept: "A sly woman in dark clothes crouching over a torn, empty cocoon, stuffing silver cups into her sack."
+    skills:
+    - "roars at her to put her hands up"
+    - "sneaks up behind her and pulls a cloth over her eyes"
+    after: "She kneels at the torn cocoon, blindfolded and gagged with cloth, her arms and wrists bound with rope, the full sack beside her."
 - name: Giant beetle shell
   concept: The empty shell of a giant beetle, as big as a cart, shining green and gold like metal.
   kind: thing

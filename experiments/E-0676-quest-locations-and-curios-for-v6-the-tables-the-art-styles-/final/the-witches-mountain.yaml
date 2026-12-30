@@ -91,6 +91,14 @@ curios:
   rooms: ["Witch's hut", Pumpkin lantern stairs]
   after: She stands roped to the lantern post, her hands bound and her face sour, with the toad on top of her hat.
   classic: witch; tied to a post
+  other:
+    sex: man
+    name: "Warlock with a toad"
+    concept: "A grinning warlock in a pointed hat beside a lantern post, a fat toad on his arm, dripping green poison onto a red apple."
+    skills:
+    - "sends a rope winding around him and the post with a spell"
+    - "roars so loudly that he puts his hands up and lets himself be tied"
+    after: "He stands roped to the lantern post, his hands bound and his face sour, with the toad on top of his hat."
 - name: Flying broom
   concept: A broom with a silver handle, tied to a big stone and bucking in the air like a wild horse.
   kind: thing
@@ -112,6 +120,14 @@ curios:
   holds: [recruit]
   rooms: [Broom landing ledge, Red crack]
   after: He stands there laughing with a travel bag on his back and the two halves of the broom under one arm.
+  other:
+    sex: woman
+    name: "Orc with a broken broom"
+    concept: "A tall, strong orc woman in a pointed hat that is much too small, sitting sadly between the two halves of her broken broom."
+    skills:
+    - "tells her that nobody else in the company can fly either"
+    - "offers her good pay for work on the ground"
+    after: "She stands there laughing with a travel bag on her back and the two halves of the broom under one arm."
 - name: Hat full of gold
   concept: A giant pointed hat standing upside down in an iron stand, filled to the brim with gold coins for the devil.
   kind: thing

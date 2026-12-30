@@ -3,53 +3,6 @@
   "kind": "thrall",
   "group": "thrall-athletics",
   "job": "Athletics (top skill of a thrall)",
-  "id": "thrall-athletics-1",
-  "name": "European shield-bearer thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A weary, steady European former shield-bearer who stacks the camp's logs quietly and rarely lifts her gaze.",
-  "personality": "weary, steady, quiet, dutiful, withdrawn",
-  "expression": "a lowered, distant gaze with a still, closed mouth",
-  "face": "a European face, a handsome grown woman with fair skin, a broad clean jaw, a straight strong nose, full lips and low level brows; quiet grey eyes under heavy lids; dark-gold hair in a long loose braid over one shoulder, a few strands slipping free at the temple; an old burn scar running down her left cheek and along the jaw",
-  "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, with strong shoulders and arms from years of carrying a shield; fair skin on her bare arms",
-  "mark": "face scar: an old burn scar down her left cheek and jaw",
-  "heightCm": 170,
-  "clothingFamily": "armored, heavy",
-  "clothingSubtype": "riveted brigandine vest over a sleeveless shirt",
-  "clothes": "a dented faded-oxblood brigandine vest, cloth-covered and riveted with rows of dull iron studs, closed snug from collarbone to hip with rough hide side straps, over a faded washed-blue linen shirt with the sleeves torn off at the shoulder, fitted dull grey wool breeches, a worn hide belt with nothing hanging from it and scuffed hide boots to the calf; arms bare",
-  "palette": [
-   [
-    "faded oxblood",
-    "#7a4440"
-   ],
-   [
-    "dull iron",
-    "#6e7072"
-   ],
-   [
-    "washed blue",
-    "#7f93a6"
-   ]
-  ],
-  "kit": "a heavy iron log hook with a worn ash-wood handle",
-  "variant": "iron log hook",
-  "work": "Athletics: stacks split logs into the Work Yard's woodpiles",
-  "heritage": "european",
-  "skin": "fair",
-  "dress": "western",
-  "disposition": "Broken will",
-  "before": "Shield-bearer in a mercenary company's front line",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
-  "restraintWeight": "light",
-  "restraint": "A rough dark iron cuff closes round each wrist on its own, the two not joined, biting into her strong forearms.",
-  "jobPiece": "a log hook",
-  "keepsake": "a faded blue company ribbon tied round her upper arm"
- },
- {
-  "kind": "thrall",
-  "group": "thrall-athletics",
-  "job": "Athletics (top skill of a thrall)",
   "id": "thrall-athletics-2",
   "name": "European mast-raiser thrall",
   "archetypeFamily": "hot-blooded",

@@ -45,6 +45,8 @@ The designer, 2026-12-30: "we have just finalized voices in the game, specifical
 
 **Lines written again later:** the crybaby's, 69 of the coward's and 55 of the klutz's (points 3888, 3900) got their expressions anew on 2026-12-30, 2,004 lines, none missing. `run` knows a line by its place, not its words: before asking again, take the changed ones out of `raw/expr/<archetype>.jsonl`.
 
+**The four dispositions of B37 (2026-12-31):** their 6,552 lines that need one have their expressions too; no voice is left out any more (`OLD` in `expr.py`). `raw/expr` of the coward, crybaby and klutz is a second reading, made after `final/` was built: as good, and `final` would write it over the saved one, so put those three back after it (`git checkout`).
+
 ## Verdict
 
 Haiku should read every written line once. The places wait for the designer.

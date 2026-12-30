@@ -1,0 +1,697 @@
+[
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 1,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {hostel}: Recruiters find new mercs here and sign them. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "hostel",
+"needs": "our {hostel} has a recruiter: {A}, a merc",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "hostel"
+},
+{
+"t": "kind",
+"u": "A",
+"is": "merc"
+}
+],
+"effect": "our {hostel} makes a little less this week",
+"does": [
+{
+"t": "output",
+"is": "hostel",
+"by": "down"
+}
+],
+"n": 1
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 3,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {hostel}: Recruiters find new mercs here and sign them. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "hostel",
+"needs": "our {hostel} has a recruiter: {A}, a merc",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "hostel"
+},
+{
+"t": "kind",
+"u": "A",
+"is": "merc"
+}
+],
+"effect": "our {hostel} makes very little for two weeks",
+"does": [
+{
+"t": "output",
+"is": "hostel",
+"by": "down"
+}
+],
+"n": 2
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 4,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {hostel}: Recruiters find new mercs here and sign them. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "hostel",
+"needs": "our {hostel} has a recruiter: {A}, a merc",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "hostel"
+},
+{
+"t": "kind",
+"u": "A",
+"is": "merc"
+}
+],
+"effect": "our {hostel} makes nothing for three weeks",
+"does": [
+{
+"t": "output",
+"is": "hostel",
+"by": "down"
+}
+],
+"n": 3
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 5,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {hostel}: Recruiters find new mercs here and sign them. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "hostel",
+"needs": "our {hostel} has a recruiter: {A}, a merc",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "hostel"
+},
+{
+"t": "kind",
+"u": "A",
+"is": "merc"
+}
+],
+"effect": "our {hostel} makes nothing for six weeks",
+"does": [
+{
+"t": "output",
+"is": "hostel",
+"by": "down"
+}
+],
+"n": 4
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 4,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {hunter's hut}: In an open-fronted hut, hunters bring in hides, herbs, fish, mushrooms and wild beasts. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "hunter's hut",
+"needs": "our {hunter's hut} has a hunter: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "hunter's hut"
+}
+],
+"effect": "our {hunter's hut} makes nothing for three weeks",
+"does": [
+{
+"t": "output",
+"is": "hunter's hut",
+"by": "down"
+}
+],
+"n": 5
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 5,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {hunter's hut}: In an open-fronted hut, hunters bring in hides, herbs, fish, mushrooms and wild beasts. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "hunter's hut",
+"needs": "our {hunter's hut} has a hunter: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "hunter's hut"
+}
+],
+"effect": "our {hunter's hut} makes nothing for six weeks",
+"does": [
+{
+"t": "output",
+"is": "hunter's hut",
+"by": "down"
+}
+],
+"n": 6
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 4,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {mage's study}: Mages make mana, runestones, wands, scrolls and essences. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "mage's study",
+"needs": "our {mage's study} has a mage: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "mage's study"
+}
+],
+"effect": "our {mage's study} makes nothing for three weeks",
+"does": [
+{
+"t": "output",
+"is": "mage's study",
+"by": "down"
+}
+],
+"n": 7
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 5,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {mage's study}: Mages make mana, runestones, wands, scrolls and essences. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "mage's study",
+"needs": "our {mage's study} has a mage: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "mage's study"
+}
+],
+"effect": "our {mage's study} makes nothing for six weeks",
+"does": [
+{
+"t": "output",
+"is": "mage's study",
+"by": "down"
+}
+],
+"n": 8
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 1,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {obedience classroom}: Handlers, mercs with Intimidation, teach captives to obey here. A trained captive sells for gold. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "obedience classroom",
+"needs": "our {obedience classroom} has a handler: {A}; captives in training",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "obedience classroom"
+},
+{
+"t": "captives_in_training"
+}
+],
+"effect": "our {obedience classroom} makes a little less this week",
+"does": [
+{
+"t": "output",
+"is": "obedience classroom",
+"by": "down"
+}
+],
+"n": 9
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 2,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {obedience classroom}: Handlers, mercs with Intimidation, teach captives to obey here. A trained captive sells for gold. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "obedience classroom",
+"needs": "our {obedience classroom} has a handler: {A}; captives in training",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "obedience classroom"
+},
+{
+"t": "captives_in_training"
+}
+],
+"effect": "our {obedience classroom} makes almost nothing this week",
+"does": [
+{
+"t": "output",
+"is": "obedience classroom",
+"by": "down"
+}
+],
+"n": 10
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 3,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {obedience classroom}: Handlers, mercs with Intimidation, teach captives to obey here. A trained captive sells for gold. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "obedience classroom",
+"needs": "our {obedience classroom} has a handler: {A}; captives in training",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "obedience classroom"
+},
+{
+"t": "captives_in_training"
+}
+],
+"effect": "our {obedience classroom} makes very little for two weeks",
+"does": [
+{
+"t": "output",
+"is": "obedience classroom",
+"by": "down"
+}
+],
+"n": 11
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 4,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {obedience classroom}: Handlers, mercs with Intimidation, teach captives to obey here. A trained captive sells for gold. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "obedience classroom",
+"needs": "our {obedience classroom} has a handler: {A}; captives in training",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "obedience classroom"
+},
+{
+"t": "captives_in_training"
+}
+],
+"effect": "our {obedience classroom} makes nothing for three weeks",
+"does": [
+{
+"t": "output",
+"is": "obedience classroom",
+"by": "down"
+}
+],
+"n": 12
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 5,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {obedience classroom}: Handlers, mercs with Intimidation, teach captives to obey here. A trained captive sells for gold. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "obedience classroom",
+"needs": "our {obedience classroom} has a handler: {A}; captives in training",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "obedience classroom"
+},
+{
+"t": "captives_in_training"
+}
+],
+"effect": "our {obedience classroom} makes nothing for six weeks",
+"does": [
+{
+"t": "output",
+"is": "obedience classroom",
+"by": "down"
+}
+],
+"n": 13
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 4,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {pasture}: Herders keep animals for eggs, milk, meat, wool and silk. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "pasture",
+"needs": "our {pasture} has a herder: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "pasture"
+}
+],
+"effect": "our {pasture} makes nothing for three weeks",
+"does": [
+{
+"t": "output",
+"is": "pasture",
+"by": "down"
+}
+],
+"n": 14
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 5,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {pasture}: Herders keep animals for eggs, milk, meat, wool and silk. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "pasture",
+"needs": "our {pasture} has a herder: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "pasture"
+}
+],
+"effect": "our {pasture} makes nothing for six weeks",
+"does": [
+{
+"t": "output",
+"is": "pasture",
+"by": "down"
+}
+],
+"n": 15
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 5,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {quarry}: Miners dig stone, ore, salt, coal and gems. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "quarry",
+"needs": "our {quarry} has a miner: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "quarry"
+}
+],
+"effect": "our {quarry} makes nothing for six weeks",
+"does": [
+{
+"t": "output",
+"is": "quarry",
+"by": "down"
+}
+],
+"n": 16
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 3,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {scribe's room}: Scribes make parchment, ink, books and tomes. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "scribe's room",
+"needs": "our {scribe's room} has a scribe: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "scribe's room"
+}
+],
+"effect": "our {scribe's room} makes very little for two weeks",
+"does": [
+{
+"t": "output",
+"is": "scribe's room",
+"by": "down"
+}
+],
+"n": 17
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 4,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {scribe's room}: Scribes make parchment, ink, books and tomes. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "scribe's room",
+"needs": "our {scribe's room} has a scribe: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "scribe's room"
+}
+],
+"effect": "our {scribe's room} makes nothing for three weeks",
+"does": [
+{
+"t": "output",
+"is": "scribe's room",
+"by": "down"
+}
+],
+"n": 18
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 5,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {scribe's room}: Scribes make parchment, ink, books and tomes. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "scribe's room",
+"needs": "our {scribe's room} has a scribe: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "scribe's room"
+}
+],
+"effect": "our {scribe's room} makes nothing for six weeks",
+"does": [
+{
+"t": "output",
+"is": "scribe's room",
+"by": "down"
+}
+],
+"n": 19
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 3,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {sewing room}: Tailors make linen, clothes, boots and leather. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "sewing room",
+"needs": "our {sewing room} has a tailor: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "sewing room"
+}
+],
+"effect": "our {sewing room} makes very little for two weeks",
+"does": [
+{
+"t": "output",
+"is": "sewing room",
+"by": "down"
+}
+],
+"n": 20
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 4,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {sewing room}: Tailors make linen, clothes, boots and leather. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "sewing room",
+"needs": "our {sewing room} has a tailor: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "sewing room"
+}
+],
+"effect": "our {sewing room} makes nothing for three weeks",
+"does": [
+{
+"t": "output",
+"is": "sewing room",
+"by": "down"
+}
+],
+"n": 21
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 5,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {sewing room}: Tailors make linen, clothes, boots and leather. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "sewing room",
+"needs": "our {sewing room} has a tailor: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "sewing room"
+}
+],
+"effect": "our {sewing room} makes nothing for six weeks",
+"does": [
+{
+"t": "output",
+"is": "sewing room",
+"by": "down"
+}
+],
+"n": 22
+}
+]

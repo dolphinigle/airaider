@@ -212,7 +212,17 @@
     "Stone tablet library",
     "Split city gate"
    ],
-   "after": "He sits beside the tablet and beams, holding his full notebook high in the air."
+   "after": "He sits beside the tablet and beams, holding his full notebook high in the air.",
+   "other": {
+    "sex": "woman",
+    "name": "Scholar at a tablet",
+    "concept": "A catfolk woman with round glasses before a stone tablet with old signs, scratching her head and waving the squad over to help her.",
+    "skills": [
+     "reads the last line for her",
+     "asks her to come along as the company's own scholar"
+    ],
+    "after": "She sits beside the tablet and beams, holding her full notebook high in the air."
+   }
   },
   {
    "name": "Looter with a sack",
@@ -238,7 +248,17 @@
     "Square of stone people"
    ],
    "after": "She stands tied to the signpost with a rope wound around her many times, with a sour face, the sack lying at her feet.",
-   "classic": "looter; tied to a post"
+   "classic": "looter; tied to a post",
+   "other": {
+    "sex": "man",
+    "name": "Looter with a sack",
+    "concept": "A masked elf man kneeling at an old signpost, looking guiltily over his shoulder while he stuffs stolen golden door handles into a fat sack.",
+    "skills": [
+     "shoots a door handle out of his hand, and he gives up",
+     "roars at him to let the sack go"
+    ],
+    "after": "He stands tied to the signpost with a rope wound around him many times, with a sour face, the sack lying at his feet."
+   }
   },
   {
    "name": "Lamp of black fire",

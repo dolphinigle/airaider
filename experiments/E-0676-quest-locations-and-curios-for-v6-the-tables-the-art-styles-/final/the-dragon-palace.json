@@ -164,6 +164,16 @@
     "before": "a handsome, tall grown dragonkin man with a horned dragon's head, dark red scales and a long tail, in a fine coat of red velvet with a white lace collar, sitting on a pile of three packed leather trunks, his shoulders low and his face empty. The two ends of a broken golden chain hang from his collar.",
     "after": "the same man with the same face, scales and red velvet coat, standing upright beside the same three trunks, one small bag in his hand and a sword on his shoulder, one corner of his mouth smiling, the broken chain gone."
    },
+   "other": {
+    "sex": "woman",
+    "name": "Penniless noble",
+    "concept": "A beautiful dragonkin woman in a red velvet gown, sitting with an empty face on a pile of packed trunks, her golden chain broken.",
+    "skills": [
+     "tells her that in the company nobody asks what your family owns",
+     "offers her an honest share, written down to the last copper"
+    ],
+    "after": "She stands beside her trunks with one small bag and a sword on her shoulder, and one corner of her mouth is smiling."
+   },
    "height": null
   },
   {
@@ -190,7 +200,17 @@
     "Golden coin bedroom"
    ],
    "after": "She sits with her wrists in irons, the iron ball chained to her ankle, a price label stuck on her own nose.",
-   "classic": "ball and chain"
+   "classic": "ball and chain",
+   "other": {
+    "sex": "man",
+    "name": "Royal appraiser",
+    "concept": "A cool dragonkin man in black silk on a stool, sticking price labels on iron shackles, a big iron ball in his lap.",
+    "skills": [
+     "asks for the exact weight of the ball, and chains him to it while he counts",
+     "roars at him until he forgets all his numbers and holds out his hands"
+    ],
+    "after": "He sits with his wrists in irons, the iron ball chained to his ankle, a price label stuck on his own nose."
+   }
   },
   {
    "name": "Lord with coin tower",

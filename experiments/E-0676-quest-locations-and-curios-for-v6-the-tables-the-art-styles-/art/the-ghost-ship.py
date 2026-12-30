@@ -28,3 +28,8 @@ C = {
 "Angry albatross": ("A huge white albatross on a nest of old sailors' hats, wings spread, stabbing out angrily with its long hooked beak.", "The albatross sits peacefully on its nest of hats, its wings folded and its beak resting on its chest.", 1.3),
 "Fallen mast": ("A thick broken ship's mast in a tangle of ropes, spars and torn grey sails, higher than a person.", "The mast is cut in two, with a gap wide enough to walk through.", 1.4),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Stowaway on wrong ship": ('A chest-high coil of thick rope. A frightened wolfkin woman in a linen blouse peeps out of it with wide eyes and stretches out one hand for help.', 'A wolfkin woman in a linen blouse and long skirt sits on top of a chest-high coil of thick rope with a relieved grin, her travel bag over her shoulder.', 1.1),
+ "Looter in a captain's coat": ("A greedy catfolk man, broad and muscular, in a dead captain's hat and gold-braided coat, sitting at the stump of a mast. He pulls golden rings off a skeleton's hand.", "A broad, muscular catfolk man in a dead captain's hat and gold-braided coat sits there furious, roped to the stump of a mast by his waist and wrists, the hat down over one eye. A skeleton lies beside him.", None),
+}

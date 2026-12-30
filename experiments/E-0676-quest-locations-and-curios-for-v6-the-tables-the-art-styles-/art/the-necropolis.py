@@ -28,3 +28,8 @@ C = {
 "Widow with an umbrella": ("A furious skeleton widow in a black dress and veil, swinging her closed black umbrella over her head to strike.", "The skeleton widow sits on a small stone, the umbrella beside her, and dabs her eye holes with a handkerchief.", None),
 "Skeleton gatekeeper": ("A skeleton gatekeeper in an old blue uniform before a closed iron gate full of skulls, shaking its head, one hand raised to stop.", "The iron gate stands wide open, and the skeleton gatekeeper waves everyone through with a bow.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Loyal grave guard": ('A wolfkin woman, strong and fit, in an old, worn cloak over a leather breastplate and skirt, sitting faithfully before a tall gravestone, tired and sad, her shield on her knees. She is plainly a woman of about forty: a long face with strong cheekbones and chin, narrow eyes and laugh lines, a tall, grown-up build.', 'A wolfkin woman in an old, worn cloak over a leather breastplate and skirt stands beside the gravestone with her shield on her back, smiling and ready to go. She is plainly a woman of about forty: a long face with strong cheekbones and chin, narrow eyes and laugh lines.', 1.2),
+ "Necromancer's helper": ('A big, muscular orc man with a short black topknot, in a patched black robe, sitting on a crate of bones and screwing an arm onto a skeleton, a sandwich between his teeth.', 'A big, muscular orc man in a patched black robe sits on the crate in iron shackles, hand and foot, sour, with crumbs on his chin. The skeleton lies in pieces beside him.', None),
+}

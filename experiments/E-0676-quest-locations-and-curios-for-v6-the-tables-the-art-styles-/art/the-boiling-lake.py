@@ -28,3 +28,8 @@ C = {
 "Rough bath attendant": ("A huge demon with a boar's head and a white apron beside a stone massage bench, cracking a long wet towel like a whip.", "He sits on the stone bench with a happy grin, the wet towel folded in his lap.", 1.4),
 "Bath ticket seller": ("A stern demon woman with horns and glasses at a small desk with a roll of tickets, one hand raised. A locked iron turnstile stands beside her.", "She waves everybody on with a polite smile, and the iron turnstile stands open.", None),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Chained man": ('A beautiful woman with long dark curls, in a long white dress with a wreath of flowers on her head, chained to a tall rock and yawning with boredom.', 'She stands before the rock with the open chains behind her, smiling and rubbing her wrists.', 1.4),
+ "Bath house thief": ('A catfolk man, lithe and in his prime, in dark clothes, kneeling at a heap of rich coats. He pulls a fat purse out of a pocket and looks over his shoulder.', 'He kneels beside the coats, bound and wrapped in white towels like a mummy, only his annoyed face looking out.', None),
+}

@@ -7933,42 +7933,6 @@
   }
  },
  {
-  "id": "thrall-intimidation-5",
-  "concept": {
-   "idle": "stands planted behind the upright oak bar",
-   "sad": "covers both ears, shoulders hunched",
-   "leisure": "shelters a small sparrow in his huge hands",
-   "rest": "sleeps standing at his post, brow against the bar",
-   "talk": "begins a word, hand halfway to his throat",
-   "angry": "bars the way, bar held level, staring through you",
-   "surprised": "drops to a crouch, arms over head, coat shredded",
-   "celebrate": "ties a daisy into his dangling coat button",
-   "work": "drops the oak bar across a captive's cell door",
-   "walk": "shoulders the oak bar like a musket",
-   "blow": "heaves the oak bar crosswise up under a chin"
-  },
-  "art": {
-   "who": "European man, towering and very broad, with unevenly shorn light brown hair, a burn-scarred cheek and a grey-blue infantry coat with one bare arm",
-   "idle": "He stands planted behind the upright oak bar, both hands resting on its top, gazing far away.",
-   "sad": "He sits hunched with knees drawn up, both hands pressed over his ears, haunted.",
-   "leisure": "He shelters a candle stub's small flame between his huge hands, gazing into it, calm.",
-   "rest": "He sleeps standing, hugging the upright oak bar, his brow resting against it, peaceful at last.",
-   "talk": "He turns to the right, lips just parted, one hand halfway to his throat, hesitant.",
-   "angry": "He stands with feet wide, holding the oak bar level across his chest, jaw clenched, staring blankly.",
-   "surprised": "He crouches low with both arms over his head, eyes wide and haunted.",
-   "torn": "coat shredded open across chest and back, remaining sleeve hanging, trousers ripped at one thigh",
-   "celebrate": "He lays the oak bar down at his feet and opens his empty hands, faintly smiling.",
-   "a": "He holds the heavy oak bar chest-high before the small barred cell door, a captive peering out, solemn.",
-   "b": "He leans down, pressing the oak bar into its brackets while the captive shrinks back, solemn.",
-   "other": "captive",
-   "windup": "He crouches and twists to the left, oak bar drawn back upright in both hands, eyes empty.",
-   "attack": "He surges up to the right, heaving the oak bar crosswise to chin height, teeth clenched.",
-   "carry": "Oak bar on the right shoulder",
-   "swing": "none",
-   "grip": "both hands"
-  }
- },
- {
   "id": "thrall-leadership-1",
   "concept": {
    "idle": "taps the rolled roster against his cuffed palm",
@@ -8721,42 +8685,6 @@
    "attack": "He rams forward to the right, spiked collar first, both fists clenching his chain, roaring.",
    "carry": "Short timber prop on the left shoulder, little pony's lead in the right hand",
    "swing": "none",
-   "grip": "both hands"
-  }
- },
- {
-  "id": "thrall-mining-2",
-  "concept": {
-   "idle": "shades his eyes with a sulphur lump",
-   "sad": "sits with the empty ore basket over his head",
-   "leisure": "burns a sulphur crumb, watching its blue flame",
-   "rest": "sleeps slumped inside his cowl, cheek on basket",
-   "talk": "turns out empty palms, chain hanging slack",
-   "angry": "kicks his ore basket over, then sits on it",
-   "surprised": "topples into his basket, legs up, gown shredded",
-   "celebrate": "touches his own rusty smile with his fingertips",
-   "work": "loads yellow ore into his basket by the handful",
-   "walk": "drags the ore basket behind by its strap",
-   "blow": "heaves the full ore basket into a gut"
-  },
-  "art": {
-   "who": "Lean, wiry Roman man with sloping shoulders and corded forearms, sallow skin, limp dark hair and beard, a sulphur-stained grey gown and a wicker ore basket.",
-   "idle": "He shades his tired eyes with a yellow lump of sulphur, squinting wearily into the light.",
-   "sad": "He sits slumped on the ground with the empty ore basket upside down over his head.",
-   "leisure": "He crouches over a burning crumb of sulphur, watching its small blue flame with empty eyes.",
-   "rest": "He sleeps slumped deep inside his cowl, hugging the ore basket with his cheek on it.",
-   "talk": "He stands turning out his empty palms to the right, his chain hanging slack, resigned.",
-   "angry": "He sits heavily on his overturned ore basket, fists on his knees, scowling bitterly.",
-   "surprised": "He topples backward into his ore basket, legs in the air, staring in shock.",
-   "torn": "the gown is shredded open over chest and stomach, one sleeve torn off, the hem in ribbons",
-   "celebrate": "He touches his own small, rusty smile with his fingertips, astonished to find it there.",
-   "a": "He stands stooped over the wicker basket, lifting yellow ore lumps chest-high in both chained hands, weary.",
-   "b": "He bends down deep, both chained hands pressing the yellow ore lumps into the wicker basket, hopeless.",
-   "other": "",
-   "windup": "He twists far back to the left, the full ore basket hauled up high in both hands.",
-   "attack": "He slams the full ore basket forward at waist height with both hands, teeth bitterly clenched.",
-   "carry": "Ore basket dragged behind by its strap, left hand",
-   "swing": "right",
    "grip": "both hands"
   }
  },
