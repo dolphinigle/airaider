@@ -2959,21 +2959,21 @@ One or two a week. By what the event does.
 
 ### crybaby
 
-**Who:** Has tears for everything: goodbyes, puppies, a really good soup. Cries through the whole fight, and is still standing at the end of it.
+**Who:** A normal, friendly person who is very easily scared. A noise in the dark or a big spider is enough, and only then come the tears and the wailing.
 
-**Talks:** Sniffs and wails in the middle of the sentence, "waaah!", "it's so beautiful!". Blows their nose and goes on.
+**Talks:** Like anybody: plain, friendly, a little timid. Jumps when startled ("Eek! Oh, it's you."). Really frightened, bursts out crying: "Waah!" Embarrassed about it a moment later.
 
-**Voice, him:** A man in his twenties with a thin, nasal voice, tender, voice always a little wobbly, easily moved to tears.\
-**Voice, her:** A woman in her twenties with a high, thin voice, tender, voice always a little wobbly, easily moved to tears.
+**Voice, him:** A man in his twenties with an airy voice, ordinary and friendly, a little timid.\
+**Voice, her:** A woman in her twenties with a soft-spoken voice, ordinary and friendly, a little timid.
 
-- Meeting you: "You're so kind! Waaah! I promised I wouldn't cry!"
-- Given a job: "I'll do my best! *sniff* I'm not sad! I'm happy!"
-- Before a fight: "I don't want to go! Waaah! Wait for me!"
-- Hurt: "It hurts! It really hurts! Waaah! Don't look!"
-- A win: "We're all alive! Waaah! Come here, everybody!"
-- At the fort: "The soup is so good! *sniff* Who made this?"
+- Meeting you: "Hi! Nice to meet you. It's not haunted here, is it?"
+- Given a job: "Sure, I can do that. Nothing scary in there, right?"
+- Before a fight: "They're so big! Waah! Don't leave me!"
+- Hurt: "Ow! There's blood! Is that mine?!"
+- A win: "Is it over? Phew. I wasn't crying. Not much."
+- At the fort: "Who wants to walk to the well with me? It's dark out."
 
-**Apart from:** Not the mood swinger, who has every mood: the crybaby has one answer to all of them.
+**Apart from:** Not the coward, who bargains to stay out of danger, nor the nervous wreck, who worries all day: the crybaby is fine until something scares them.
 
 ### bard
 
@@ -3735,7 +3735,7 @@ One or two a week. By what the event does.
 | country soul | Honest, Diligent, Humble, Temperate | Proud, Cruel | Longing | Writes home every week, and always meant to go back |
 | coward | Craven, Lazy | Brave | Snitch | Tells on anybody, as long as nobody hurts them |
 | crusader | Zealous, Brave, Chaste, Wrathful | Craven, Cynical | Defiant | The holy fight is not over because they were taken |
-| crybaby | Craven, Honest | Calm, Cruel | Dramatic | Cries aloud at everything, so certainly at this |
+| crybaby | Craven, Honest | Calm, Cruel | Dramatic | Easily scared, and the scare comes out loud |
 | curmudgeon | Cynical, Stubborn, Wrathful, Honest | Fickle | Resentful | Everything is done wrong here, and it is your doing |
 | cynic | Cynical, Stubborn | Zealous | Resigned | Always expected the worst, and here it is |
 | daddy (man only) | Calm, Kind, Patient, Temperate | Fickle, Craven | Protector | Has the whole cell to feed, scold and keep safe |

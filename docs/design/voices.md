@@ -115,7 +115,7 @@ One set for every personality and disposition, him and her.
 5. **Careful with slow voices** (point 3846: "dont want to be anoying"): heard hundreds of times, they tire. "Unhurried" and "drawling" only where the person is made of it (the zen master, the slacker).
 6. **The heart of the trope first** (point 3859): what everybody pictures at its name. Read its trope page (E-0751 `tropes.txt`, `tropes.py`) and write down who, how they talk and how they sound **before** looking at what we have; at most 20 at a time. Dumb muscle is *lumbering*, not merely deep; a sweetheart is a sweet young woman, not a big sister.
 7. **The words must be understood** (point 3859): breathy blurs them, so only where the person is made of it.
-8. **Who they always are, not a mood.** A crybaby has a tender voice; she sobs only when scared.
+8. **Who they always are, not a mood.** The crybaby is a normal, friendly person who is easily scared (point 3888): an ordinary voice, plain words, and sobs only in Scared.
 9. **No child-like words:** they are refused.
 
 All 383 stand in [archetypes.md](archetypes.md), "Voice, him / her": **the final ones are copied there** (from E-0751 `keywords.txt`; then E-0749 `python3 voices.py write`; point 3846). **Four are accepted, eight more heard and good (point 3859); 99 changed after the tropes were read (points 3859, 3860) wait for the designer.** E-0751 `variety.py` finds voices that are too alike.
