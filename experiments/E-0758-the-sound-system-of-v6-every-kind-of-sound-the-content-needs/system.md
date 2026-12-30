@@ -1,5 +1,7 @@
 # The sound system of v6 (accepted, points 3920, 3922)
 
+**The note it grew from. What holds now stands in [sound.md](../../docs/design/sound.md) Part B,** how an attack plays too; where they differ (one finished sound in place of `act` and `on`, `meets` only for enemies, no walking), sound.md is right.
+
 The words: [`lists.py`](lists.py). Shown to the designer: the tab "The system" of https://claude.ai/artifact/NPi2mm6FmUbRP1L5c5mNq5. Accepted so far (point 3920): the layers, several shared sounds for each element, effects and ambience apart. When all is accepted it goes into [sound.md](../../docs/design/sound.md) Part B.
 
 **No human noises anywhere (point 3928). Being changed (point 3922):** pictures, and curios too if the designer agrees, get one finished sound by its name from `sounds.py` in place of `act` and `on`.

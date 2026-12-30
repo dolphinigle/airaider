@@ -397,6 +397,10 @@
 ],
 "other names": {
 "sounds": {
+"flare": "fire flares up",
+"sawing": "sawing wood",
+"hammering": "hammer on metal",
+"lute or harp": "plucked strings",
 "shovel into snow": "digging in snow",
 "paper tears": "cloth tears",
 "rope knots worked loose": "cloth tied or wrapped",
@@ -2320,6 +2324,12 @@
 "mallet taps an awl through leather": "hammer on wood"
 },
 "ambience": {
+"plucked strings": "lute or harp",
+"fire crackling": "hearth or campfire",
+"flute": "flute or pipes",
+"liquid boiling and bubbling": "pot boiling",
+"wind blowing": "breeze",
+"water dripping": "drips",
 "bamboo knocking": "hollow wood knocking",
 "bubbles rising": "pot boiling",
 "hammer on anvil": "hammer on metal",
@@ -2738,6 +2748,43 @@
 "shell horns": "horn far off",
 "coal sliding": "pebbles or dust trickling",
 "metal leaves tinkling": "wind chimes"
+},
+"start": {
+"swing": "light swing",
+"slash": "light swing",
+"weapon swished through the air": "light swing",
+"magic": "gather",
+"cast": "gather",
+"bowstring": "bow",
+"gunshot": "gun",
+"lunge": "thrust",
+"leap": "rush",
+"jump": "rush",
+"whip": "light swing"
+},
+"blow": {
+"slash": "cut",
+"slice": "cut",
+"pierce": "stab",
+"hit": "smash",
+"crush": "smash",
+"kick": "punch",
+"whip": "lash",
+"explode": "burst",
+"explosion": "burst",
+"scratch": "claw"
+},
+"material": {
+"steel": "metal",
+"iron": "metal",
+"chain": "loose metal",
+"chains": "loose metal",
+"fur": "flesh",
+"skin": "flesh",
+"silk": "cloth",
+"water": "liquid",
+"feathers": "cloth",
+"crystal": "glass"
 }
 },
 "stand-in": {
