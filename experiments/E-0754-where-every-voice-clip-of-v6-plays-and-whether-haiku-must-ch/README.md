@@ -43,6 +43,8 @@ The designer, 2026-12-30: "we have just finalized voices in the game, specifical
 
 **Speaking in turn (points 3890, 3891):** the page's tab `#turns` plays it on the accepted paper and report (`scenes.json`: the faces' places in the pictures and the kind for each comment). Browser check: one face at a time, in order, all quiet once the tab is left. The pause between two was 0.35 s, "way too fast"; then 1.5 s; then one at random instead of all in order (point 3894).
 
+**Lines written again later:** the crybaby's, 69 of the coward's and 55 of the klutz's (points 3888, 3900) got their expressions anew on 2026-12-30, 2,004 lines, none missing. `run` knows a line by its place, not its words: before asking again, take the changed ones out of `raw/expr/<archetype>.jsonl`.
+
 ## Verdict
 
 Haiku should read every written line once. The places wait for the designer.

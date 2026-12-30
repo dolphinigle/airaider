@@ -1541,3 +1541,10 @@ The designer, 2026-12-29 (D-1103 point 3812): "(add todo to add this voice gener
 
 - **The designer:** "also todo: need voices for the talking curios, voices for enemies".
 - *Claude's reading:* made with Gemini, as the mercs'. **Curios:** 1,457 of the 4,680 are people, and some others talk (to count); a shared stock of voices by kind of person, him and her, with the short noises of a text, not one voice a curio. **Enemies:** the idea of D-1103 point 3811 is now wanted. In the core list: [v6-todo.md](v6-todo.md) B41, B36.
+
+## FT-180: The sounds of the curios: wished freely first, then found or made (the designer, 2026-12-30)
+
+- **The designer:** "the key todo there is to map the sound effects. in particular, first i think we want haiku etc to map for each curio, action, etc., what its sounds shoudl be, freely. Then, once we have the FULL list of requested sounds, we figure out what sounds we want, from the free list, or if we need to create some."
+- So, in this order: (1) Haiku reads every curio and every action on it and writes in its own words what it should sound like, **not from the closed list of 16 materials**; (2) the wishes are gathered into one full list, alike ones together; (3) for each: a sound we have, one from the free libraries, or one to make. The closed list in [sound.md](design/sound.md) then follows from it.
+- *Looked up by Claude, nothing tried:* Gemini's pages name no sound effects (speech, and Lyria for music); Lyria's 30-second clip ($0.04) or the sound of an Omni video (about $0.07 a second) might still do. Made for effects: ElevenLabs (plans from about $6 a month, needed for commercial use; about $0.12 a minute, sources differ) and Stable Audio (reported free to download, its free licence up to $1M revenue a year). Check the licences at the source first. Claude can't hear: the designer judges new sounds.
+- In the core list: [v6-todo.md](v6-todo.md) B40.
