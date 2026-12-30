@@ -5,7 +5,7 @@
 | | **Part A. Interface** | **Part B. Content** |
 |---|---|---|
 | **What** | buttons, menus, boxes, rewards, the paper, the week | people, enemies, curios, rooms, places, decorations, lands |
-| **How many sounds** | one small set, the same everywhere | one shared library, as many as the content needs |
+| **How many sounds** | one small set, the same everywhere | two shared pools, ambience and effects, as many as the content needs |
 | **Who picks** | done, mostly the designer, by ear | Haiku, for every single thing, in one pass |
 | **State** | nothing to plan; a new screen takes from the set | **to do before the code** (v6-todo B40) |
 
@@ -91,43 +91,59 @@ Anything set down without a building time (a stair, a decoration) is `assign`.
 
 **The sounds that depend on which thing it is.** A curio, a person's work, a room, a fountain: Haiku reads each one and says what it should sound like. The designer: "we want to get the haiku sound effect pass one and done. this includes sprite sounds, curio, etc." (point 3910).
 
-## One library for everything
+## Two pools: ambience and effects
 
-**A fire is a fire,** whether it burns in a curio, a fort room, a quest room or a decoration; a hammer on iron is the same on a sprite in the Smithy and on a curio. So all content picks from **one library** of sounds with plain names, and the fort and the decorations need no set of their own. Each sound says how it plays:
+The designer: "feels like ther should be two pools, the "ambience" and the sound effect" (point 3911). **The test (*Claude's*): is it simply there, or does somebody do it?**
 
-| How | For | Examples |
-|---|---|---|
-| **once** | a thing gives way, a blow lands | glass bursting, a chest lid, a net thrown |
-| **on each blow** | work in single strokes | hammer, chop, dig |
-| **there and back** | work that goes to and fro | saw, scrub, write |
-| **all the while** | what runs on; fades in and out | a fire, a fountain, tavern talk |
-| **now and then** | what is heard every so often, at odd times | a hen, a parrot, a clock's chime |
+| Pool | What it is | Examples | How it plays |
+|---|---|---|---|
+| **Ambience** | what is simply there | wind, rain, a hearth, a fountain, tavern talk, a parrot | **all the while**, or **now and then** at odd times |
+| **Effects** | what somebody does, or what happens | a hammer blow, a sword hit, a chest lid, a footstep, water being poured | **once**; **on each blow** (hammer, chop); **there and back** (saw, scrub); **while they do it** (pour, play a lute) |
+
+- **Each pool is shared by everything that needs it.** A fire is a fire in a curio, a fort room, a quest room or a decoration; the fort and the decorations need no set of their own.
+- **Each has its own volume slider,** Effects and Ambience, as in v5.
+- **Two effects of one name can still differ:** a smith's hammer on the anvil is not a war hammer on a skull.
 
 ## What Haiku reads
 
 Each thing is asked once, for all its sounds together.
 
-| Kind | How many | What Haiku says for each | Today |
-|---|---|---|---|
-| **Mercs and thralls** | 6,212 | the attack; the sound of each picture (work, rest, leisure, joy ...), or quiet; what a blow on them sounds like | a word from a closed list of 45 (E-0738) |
-| **Enemies** | 4,608 | the attack; what they are made of when struck; how they move, if not on plain feet; what kind of cry | words from closed lists; cries are library sounds until B36 |
-| **Envoys** | 72 | as mercs | closed list |
-| **Curios** | 4,680 with 9,393 actions | what it sounds like while it waits, if anything; each skill's work on it; how it gives way; how it goes wrong; what is heard afterwards | v5's curios only, 16 materials and 20 actions |
-| **Quest rooms** | 4,320 | a step on its ground; up to 3 things heard in it | v5's rooms only |
-| **Quest places** | 360 | the background of the whole place: its air, its life, what is far off | 230 backgrounds, sorted by v5's names; 14 enemies borrow another's |
-| **Fort rooms** | 404, and tiers 5 and 6 from their one line | up to 3 things heard in it: fire, water, machines, guests, animals; which only while somebody works | one sound, from the painted effects |
-| **Decorations** | 157 | one sound, or quiet | none |
-| **Lands round the fort** | 14 | the background by season and at night; what calls or crashes now and then | 14, summer and winter only |
-| **Faction homes** (Embassy) | 9 | the background | none |
+| Kind | Pool | How many | What Haiku says for each | Today |
+|---|---|---|---|---|
+| **Mercs and thralls** | effects | 6,212 | the attack; the sound of each picture (work, rest, leisure, joy ...), or quiet; what a blow on them sounds like | a word from a closed list of 45 (E-0738) |
+| **Enemies** | effects | 4,608 | the attack; what they are made of when struck; how they move, if not on plain feet; what kind of cry | words from closed lists; cries are library sounds until B36 |
+| **Envoys** | effects | 72 | as mercs | closed list |
+| **Curios** | both: waiting is ambience, the rest effects | 4,680 with 9,393 actions | what it sounds like while it waits, if anything; each skill's work on it; how it gives way; how it goes wrong; what is heard afterwards | v5's curios only, 16 materials and 20 actions |
+| **Quest rooms** | ambience; the step is an effect | 4,320 | a step on its ground; up to 3 things heard in it | v5's rooms only |
+| **Quest places** | ambience | 360 | the background of the whole place: its air, its life, what is far off | 230 backgrounds, sorted by v5's names; 14 enemies borrow another's |
+| **Fort rooms** | ambience | 404, and tiers 5 and 6 from their one line | up to 3 things heard in it: fire, water, machines, guests, animals; which only while somebody works | one sound, from the painted effects |
+| **Decorations** | ambience | 157 | one sound, or quiet | none |
+| **Lands round the fort** | ambience | 14 | the background by season and at night; what calls or crashes now and then | 14, summer and winter only |
+| **Faction homes** (Embassy) | ambience | 9 | the background | none |
 
 - **Quiet is a good answer.** Somebody who stands and thinks makes no sound; a candle neither.
 - **Haiku gets what the picture has:** the name, the concept, what each action does, before and after, and the moving effects marked on it, so that a painted fire is not forgotten.
-- **Bodies and mouths:** laughing, sobbing, sighing and angry noises are the person's own recorded voice ([voices.md](voices.md)), not a sound from the library. Snoring, eating, drinking and singing are in the library (*Claude's*).
+- **Bodies and mouths:** laughing, sobbing, sighing and angry noises are the person's own recorded voice ([voices.md](voices.md)), not a sound from the pools. Snoring, eating, drinking and singing are effects (*Claude's*).
+
+## An attack is layers
+
+Never one sound for every combination: the layers play together (the designer: "yes we should have layers", point 3912). Eighteen weapons, six elements and nine bodies make every attack out of a few dozen sounds, and a new weapon works with every element at once.
+
+| Layer | When | Who picks it | A frost sword on a skeleton |
+|---|---|---|---|
+| **Weapon** | the swing, then the landing | Haiku, once for each person and enemy: "sword" brings both | the whoosh of a sword, the cut |
+| **Element** | on the landing, short and on top; plain Physical has none | the game, from the attack's element | a crack of ice |
+| **Body** | on the landing | Haiku, for the one who is struck: what they are made of | rattling bone |
+
+- **Haiku never names an element for a weapon:** a relic or an ability can change it during play.
+- **Magic** has its shape in place of the weapon (a ball, a beam, a wave, roots from the ground), said by Haiku, and the element on top in the same way.
+- **Harm that lasts** has the sound of its own element, softly: burning, freezing, crackling, withering, a holy brand; bleeding for Physical. Today all sound like poison. (*Claude's*)
+- **A critical hit** is one more layer, a block takes the body's place, and an enemy's cry comes only on heavy hits (below, "Fights").
 
 ## The pass, in order
 
 1. **Wish freely.** Haiku writes in its own words, 2 to 6 of them, what each sound should be, and how it plays. No list to pick from (the designer, point 3904: "map for each curio, action, etc., what its sounds shoudl be, freely").
-2. **One list.** All wishes together, alike ones joined under one plain name, with how many things want each. A wish that hardly anything shares takes its nearest neighbour, except on a showpiece.
+2. **One list for each pool.** All wishes together, alike ones joined under one plain name, with how many things want each. A wish that hardly anything shares takes its nearest neighbour, except on a showpiece.
 3. **Have, find or make.** For each: a sound we have (about 290 with the interface, beside the backgrounds), one from the free libraries, or one to make (FT-180). The designer hears the made ones.
 4. **It is assigned already:** every wish stands under a name of the list, so every thing has its sounds without a second reading. Haiku then checks 200 by chance.
 
@@ -143,11 +159,11 @@ Each thing is asked once, for all its sounds together.
 
 ## What Haiku is not asked
 
-Short fixed lists that belong to the game's rules, each picked once by hand from the same library (*Claude's*): the 12 weathers, the 6 elements, harm that lasts, the 29 abilities, 16 enemy traits and 16 battle items. They stand in [particles.md](particles.md), column "Sound", and below under "Fights".
+Short fixed lists that belong to the game's rules, each picked once by hand from the same pools (*Claude's*): the 12 weathers, the 6 elements, harm that lasts, the 29 abilities, 16 enemy traits and 16 battle items. They stand in [particles.md](particles.md), column "Sound", and below under "Fights".
 
 ## Made while the game runs
 
-A merc or thrall drawn anew in play brings new sounds. The AI that writes the look and the pictures picks each from the finished library, a closed list by then, in the same answer ([sprite-columns.md](sprite-columns.md)).
+A merc or thrall drawn anew in play brings new sounds. The AI that writes the look and the pictures picks each from the finished effects, a closed list by then, in the same answer ([sprite-columns.md](sprite-columns.md)).
 
 The designer: "since unit arts can be regenerated mid-game including unit sprites so their sound effects may depend on that" (point 1990).
 
@@ -247,7 +263,7 @@ Each unit sounds like **its own look**, so two enemies of one type can differ. A
 | A thrown weapon on several enemies | `bomb` in place of its landing |
 | A cut-in | `cutin`: the boss's introduction, and a merc's big move, at most one each 2.5 s of the fight |
 
-- **At most three sounds make a plain blow:** the swing, the weapon's landing, the body. The voice is a fourth on heavy hits only.
+- **A plain blow is the swing, the weapon's landing and the body;** an element adds its layer on the landing. The voice comes on heavy hits only.
 - **A blow on several enemies lands once,** on the first one struck.
 - **Force is volume:** a big blow lands at 1, a medium one at 0.85, a small one at 0.7. **Big** (also what "heavy" and "big move" mean here): it takes 30% of the struck unit's full HP, or is a critical hit on a weakness, or kills an elite, the boss or the last enemy. **Medium:** 15%, a critical hit, a weakness, any other kill, a boss's blow, or a rule that fires. **Small:** the rest.
 - **Bigger is lower:** the pitch of a unit's weapon, body and voice is × (180 / height in cm) ^ 0.6, kept between 0.72 and 1.25.
