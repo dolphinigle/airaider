@@ -163,6 +163,22 @@ Never one sound for every combination: the layers play together (the designer: "
 - **Harm that lasts** has the sound of its own element, softly: burning, freezing, crackling, withering, a holy brand; bleeding for Physical. Today all sound like poison. (*Claude's*)
 - **A critical hit** is one more layer, a block takes the body's place, and an enemy's cry comes only on heavy hits (below, "Fights").
 
+### How an attack plays
+
+*Claude's, accepted with the system (points 3920, 3922).*
+
+| When | What is heard |
+|---|---|
+| It leaves | `start`. Magic: the element's **cast** with it (plain magic for Physical) |
+| It flies longer than 0.3 s | what flies: whistle (arrow, bolt, spear), whirr (knife, axe, disc), tumble (stone, bottle), flutter (card, net), fizz (bomb), rush (wave, shards); magic: the element's **hold** |
+| It lands, all within 20 ms | `blow` at 1; the element's hit of that blow's kind at 0.9, with a longer tail; an **enemy's** body at 0.8 and what is under it at 0.4; `touches` at 0.7, **only for smash, slap, thump, lash, wrap, burst and swarm** (a cut or a stab sounds of its edge, not of its material); `along` at 0.4 |
+| After | critical, blocked and the other outcomes; the enemy's cry on a heavy hit; the element's **linger** while its harm lasts |
+
+- **Never twice:** `touches` is left out when the enemy's body is the same material (a fist on flesh); fire in `along` is left out when the element is fire.
+- **A block** has its own sound in place of the body's. **A beam or stream** holds as long as it is seen. **A song** strikes no body.
+- **Several at once:** three arrows let go together are one start; the first lands whole, the others only their blow, 60 ms apart. Several enemies: one blow, at most three bodies.
+- Which kind of element hit a blow takes, and what each flying thing does in the air: `SHAPE` and `FLIES` in E-0758 [`lists.py`](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/lists.py).
+
 ## The pass, in order
 
 The designer's order (point 3925):
@@ -231,29 +247,91 @@ Short fixed lists that belong to the game's rules, each picked once by hand from
 
 ## Made while the game runs
 
-A merc or thrall drawn anew in play brings new sounds: "since unit arts can be regenerated mid-game including unit sprites so their sound effects may depend on that" (point 1990). **To build in v6; this section is the whole description** (points 3920, 3929, 3934).
+A merc or thrall drawn anew in play brings new sounds: "since unit arts can be regenerated mid-game including unit sprites so their sound effects may depend on that" (point 1990). **To build in v6; this section is the whole description** (points 3920, 3929, 3934, 3947, 3957). *The steps are Claude's, the rules in them the designer's.*
 
-**Who picks.** The AI that writes the 14 poses gives the sounds in the same answer. One pose edited and read again: only that pose's sounds, again in its own answer. `alone()` in `pose_sounds.py` asks it, and only the changed pose's sounds are taken: read again, an untouched attack can come out a little different. The sounds belong to **the sprites**: a redraw that keeps the poses keeps them.
+**In one line:** the AI call that writes somebody's 14 poses has one more field, `sounds`; code turns every name in it into a listed one; the result is saved with the sprites.
 
-**What it is asked.** E-0758 [`pose-sounds.md`](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/pose-sounds.md), put behind the brief for the pose lines (E-0646 `table.py` does so): the people question of the full reading, with the finished lists in it. Tried on ten people of the table and ten new ones: every answer whole, 7 to 13 seconds for poses and sounds together. The answer:
+### The files
 
-| Field | From which list |
+All in [E-0758](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs); v6 takes them as they are.
+
+| File | What it is |
 |---|---|
-| attack: `start`, `blow`, `touches`, `along` (none to two), `loud` | how it starts, blow, material, material, loudness |
-| `work`, `work loud` | effects, loudness |
-| `work beside`, `leisure`, mostly empty | ambience |
+| [`pose-sounds.md`](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/pose-sounds.md) | the words added to the pose writer's instructions, with all lists in them |
+| [`pose-sounds-alone.md`](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/pose-sounds-alone.md) | the same question by itself, for a pose changed by hand |
+| [`pose-sounds.json`](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/pose-sounds.json) | the data for the check: the five lists (`sounds`, `ambience`, `start`, `blow`, `material`), `other names`, `stand-in` |
+| [`pose-sounds-cases.json`](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/pose-sounds-cases.json) | 21 answers with what the check must make of each: **v6's check is right when it gives the same for all of them** |
+| [`pose_sounds.py`](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/pose_sounds.py) | the check itself, `check()` and `name()`, to carry over; `make` writes the files above, never edit them by hand |
+| [`list.json`](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/list.json) | each sound's category (for the picker) and how an effect plays |
 
-**Every name is checked by code** before it is stored, never by a second AI call. An answer that lacks a field is asked again; it is never read as silence. For each field, the first that works:
+### New poses: step by step
 
-1. The name stands in that field's list.
-2. After small letters, trimmed spaces and a leading "new: " taken off, it does.
-3. The **table of other names** has it: every name the AI made up in the full reading, with the listed name it was joined to (in E-0758 `pose-sounds.json`, which ships with the lists). "Whisk beating in a bowl" is "stirring liquid".
-4. A listed name is spelled almost the same (`name()` in E-0758 `pose_sounds.py`: 95% alike for sounds, 88% for the short fixed lists).
-5. **The stand-in.** Attack: `start`, `blow` and `touches` that suit the weapon's skill, `loud` normal. Work, beside and leisure: silence.
+1. **The instructions** of the call that writes the poses are the poses' brief (E-0646 `art.md`), an empty line, then `pose-sounds.md` whole. Last, because the poses are written first and never bent to get a sound.
+2. **The message** is the one for the poses, unchanged. In its last line, which names the fields of the answer, `"sounds"` stands last.
+3. **The answer** has it beside the poses. For a Desert medicine grinder, whole:
+   `"sounds": {"attack": {"start": "heavy swing", "blow": "smash", "touches": "hollow metal", "along": [], "loud": "normal"}, "work": "pestle pounding in a mortar", "work loud": "normal", "work beside": "", "leisure": ""}`
+4. **Is it whole?** `attack`, `work`, `work loud`, `work beside` and `leisure` must be there. One missing: the call counts as failed and is asked again, like an answer without a pose. A missing field is never read as silence; an empty one is.
+5. **The check** (next heading) turns every name into a listed one.
+6. **Saved with the sprites** these poses belong to, in the same form as the example. So they go live when the player keeps the new figures, and go away with them if the player keeps the old ones.
 
-So a wrong name never stops the game and never plays something by chance. A name that reached step 5 goes into the log, so that the table can grow.
+| Field | From which list | Empty means |
+|---|---|---|
+| `start` | start | not allowed: the stand-in |
+| `blow` | blow | not allowed: the stand-in |
+| `touches` | material | pure light or force, no material is heard |
+| `along`, none to two | material | nothing rattles along |
+| `loud`, `work loud` | soft, normal, loud | normal; for work that is silent: empty |
+| `work` | effects (`sounds`) | silent work |
+| `work beside`, `leisure` | ambience | nothing, the usual case |
 
-**The same lists, tables and check serve the offline tables and the game:** one piece of code, one set of data files (`sounds`, `ambience`, `other names`), and the build check that every listed name has its recording.
+### The check, for each name
+
+Code only, no second AI call. The first that works:
+
+1. It stands in that field's list.
+2. In small letters, without spaces at the ends and without a leading "new:" or "other:", it does.
+3. `other names` of that list has it: 2,300 names that AIs made up, each with the listed one it means. "Whisk beating in a bowl" is "stirring liquid".
+4. A listed name is spelled almost the same: 95% alike for effects and ambience, 88% for the three short lists; the likest wins. "Alike" is 2 × the letters in matching stretches ÷ the letters of both (Python's `difflib`, Ratcliff and Obershelp).
+5. **The stand-in.** `start`, `blow`, `touches` by the person's fighting skill:
+
+| Fights with | start | blow | touches |
+|---|---|---|---|
+| Melee | light swing | cut | metal |
+| Ranged | throw | stab | metal |
+| Magic | gather | burst | (none) |
+| Spirit | gather | touch | (none) |
+| no fighter | light swing | thump | wood |
+
+   Anything else unknown is left out: silence, never a sound by chance.
+
+Then: `along` loses doubles and keeps two; an unknown loudness is normal; silent work has no loudness. **A name that came to step 5 goes into the log,** with the person's sentence, so that `other names` can grow.
+
+### When which sounds are used
+
+| What happens | The sounds |
+|---|---|
+| New look, or new poses for the same look | from the same answer as the poses |
+| The same poses drawn again | stay |
+| **The player rewrites a pose** | asked again with `pose-sounds-alone.md` (below); only that pose's are taken |
+| **The player picks a sound** (the picker) | theirs, until new poses are kept; "Back to the game's sounds" brings the saved answer back |
+| Units that come with the game | already picked, by id: [`sounds/people.json`](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/sounds/people.json) |
+| No AI | nothing is asked: a unit without an answer has the stand-in attack and silent work |
+
+**A pose rewritten:** instructions `pose-sounds-alone.md`; the message is the clothes and the thing carried, then five lines: `wind-up:`, `attack:`, `work, first picture:`, `work, second picture:`, `leisure:`, the changed sentences among them. The answer is the object of step 3 without its name `sounds` (take it with the name, too) and goes through the same check. **Take only what belongs to the changed pose:** wind-up or attack → `attack`; a work picture → `work`, `work loud`, `work beside`; leisure → `leisure`. Read again, an untouched attack can come out a little different. Any other pose has no sound: nothing is asked. (`alone()` in `pose_sounds.py`.)
+
+### How they are played
+
+- **Attack:** in layers, "How an attack plays" above, at the loudness of `loud`.
+- **Work:** by its `plays` in `list.json`: *on each blow* as the second work picture comes on; *back and forth* on every change of picture; *as long as they do it* runs on; *once* each time the second picture comes on. `work beside` runs on under it.
+- **Leisure:** runs on softly while they stand in that picture.
+- **Loudness:** soft 0.3, normal 0.65, loud 1.15 of the volume, as in the demo the designer heard.
+- Only close by ("The fort" below).
+
+### Does it work on the game's cheap writer?
+
+The offline tables were written by Opus. In the game gpt-6-luna writes, which has **not been tried yet**; Haiku and Sonnet stood in for it (`cheap.py`, 30 December): ten people each, poses and sounds in one answer, and the sounds alone. All 40 answers came whole at the first try, with 4 names from outside the lists (all four now in `other names`). Sonnet picks nearly as Opus did. Haiku is right on most attacks, but leaves more silent (a flute at leisure, two kinds of work), and asked for the sounds alone it once made an archer's shot a wooden thrust. **When the AI server stands, first run the ten people of `ten.py` on Luna** and read them: names from the lists, bows that sound like bows.
+
+**The same lists and the same check serve the offline tables and the game,** and the build check sees that every listed name has its recording.
 
 # When content plays
 
@@ -274,7 +352,7 @@ The fort's own sounds, only in v6 (FT-066, FT-106; point 3632, E-0729). The rule
 
 Both are muffled (below) while the camera is so close, or so deep underground, that no sky shows.
 
-**People at work** sound as their second work picture comes on, the moment of the stroke. Everybody has one word for it in `work.json` (by the id in the unit tables): 37 words such as `hammer`, `saw`, `pour`, `write`, played as `work-<word>`. `quiet` (talking, teaching, petting an animal) plays nothing.
+**People at work** sound as their second work picture comes on, the moment of the stroke. Everybody's is in E-0758 `sounds/people.json` (by the id in the unit tables): `work`, a name of the finished list, or empty for silence. *It takes the place of the 37 words of `work.json` (E-0729).*
 
 - **A room is heard only when the camera is close to it, or while its building's menu is open** (the designer, point 3791: "should work like in rimworld, its only when you zoom in there or opening their production buildings"). With the menu open its people and its own effects sound at full volume, wherever the camera is (*Claude's*).
 - **The room's own things sound too:** up to three at once, by the pass (*Claude's*; it was one, and 113 of 489 room pictures lost something, mostly behind a torch). Decorations are heard the same way.
@@ -285,7 +363,7 @@ Both are muffled (below) while the camera is so close, or so deep underground, t
   - **All the while,** one running sound that fades in and out with the work: pour, fire, strings, horn. *Their files are short takes of about a second: real loops are needed.*
 - At most four people at once, the nearest to the middle of the screen first.
 - **The calm pictures sound too** (*Claude's*), each with its own word or quiet, by the same ways, on each blow once as the picture comes on.
-- **A new look made in play** brings its word with its work pictures, from the same list, as its attack sound does (below). Without one: `work-cloth`.
+- **A new look made in play** brings its work sound with its poses ("Made while the game runs"). Without one: silence.
 
 ## On the way
 
