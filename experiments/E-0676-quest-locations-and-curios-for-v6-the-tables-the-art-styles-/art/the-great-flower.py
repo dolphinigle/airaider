@@ -31,5 +31,5 @@ C = {
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
  "Man stuck in nectar": ('A beautiful elf woman with long dark hair, in travelling clothes, stuck up to her hips in a big golden lump of sticky nectar and pulling in vain.', 'She stands free beside a low golden heap of nectar, licking her fingers and laughing.', 1.2),
- "Flower robber": ('A sly, lean catfolk man in dark clothes, standing up to his waist in a big open flower and stuffing its golden threads into his bag.', 'The big flower is shut tightly around him, only his sour face and his roped hands looking out.', 1.3),
+ "Flower robber": ('A sly, lean catfolk man in dark clothes, standing up to his waist in a big open flower and stuffing its golden threads into his bag. He is a grown man of about thirty: a lean face with a strong jaw and narrow eyes, broad shoulders.', 'The big flower is shut tightly around him, only his sour face and his roped hands looking out. He is a grown man of about thirty: a lean face with a strong jaw and narrow eyes.', 1.3),
 }

@@ -31,5 +31,5 @@ C = {
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
  "Spellbound dancer": ("An elf woman with a long copper braid, in a dancer's silk top and long skirt and a glowing collar, standing stiffly on one leg with her arms raised. Her purple eyes are blank.", 'She stands on both feet in her silk top and long skirt, with a big smile and clear eyes, the broken collar in her raised hand.', None),
- "Enchantress with glowing eyes": ('A dragonkin man in a black velvet robe and a long purple silk scarf, sitting on a stool. His eyes glow, his lips whisper and purple light curls around his raised hands.', 'He sits on the stool blindfolded and gagged with his own long purple scarf, his wrists tied with silk and his nose in the air.', None),
+ "Enchantress with glowing eyes": ('A dragonkin man in a black velvet robe and a long purple silk scarf, sitting on a stool. His eyes glow, his lips whisper and purple light curls around his raised hands.', 'He sits on the stool his own long purple scarf wound over his eyes and once more over his mouth, his wrists tied with silk and his nose in the air.', None),
 }

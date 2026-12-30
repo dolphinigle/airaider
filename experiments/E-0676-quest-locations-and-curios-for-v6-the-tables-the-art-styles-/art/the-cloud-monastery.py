@@ -31,5 +31,5 @@ C = {
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
  "Wandering monk": ('A strong, beautiful nun with a long black braid under a straw hat, sitting on her bundle with a long staff and looking sadly at her bare toes through the holes in her worn sandals.', 'A strong nun with a long black braid under a straw hat stands laughing in whole new sandals, her bundle on her back and the staff over her shoulder.', None),
- "Gold letter thief": ("A slender elf woman with copper-red hair in a stolen, hooded nun's robe, kneeling over a big holy book and cutting out its golden letters with scissors.", "An elf woman with copper-red hair in a nun's robe kneels beside a big holy book, blindfolded and gagged with white cloth, her hands tied with the cord of her robe.", None),
+ "Gold letter thief": ("A slender elf woman with copper-red hair in a stolen, hooded nun's robe, kneeling over a big holy book and cutting out its golden letters with scissors.", "An elf woman with copper-red hair in a nun's robe kneels beside a big holy book, with one white cloth tied over her eyes and a second one tied over her mouth, her hands tied with the cord of her robe.", None),
 }

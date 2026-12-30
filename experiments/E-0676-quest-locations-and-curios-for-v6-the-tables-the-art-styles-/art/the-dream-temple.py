@@ -31,5 +31,5 @@ C = {
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
  "Enchanted sleeper": ('A beautiful elf woman with long black hair, in a long white nightgown, fast asleep on a stone bed, a veil of pink mist lying over her.', 'The elf woman with long black hair, in a long white nightgown, sits on the edge of the stone bed, stretching both arms and smiling. The mist is gone.', 0.7),
- "Dream thief": ('A sly dragonkin man, lean and handsome, in a dark blue robe, stuffing small glowing pink dreams into a big white pillowcase.', 'The dragonkin man in the dark blue robe sits there grumpily, tied up in the white pillowcase to his waist, his hands roped together.', None),
+ "Dream thief": ('A sly dragonkin man, lean and handsome, in a dark blue robe, stuffing small glowing pink dreams into a big white pillowcase. He is plainly a man of about forty: a long face with a square jaw and stubble, narrow eyes and lines beside the mouth, broad shoulders.', 'The dragonkin man in the dark blue robe sits there grumpily, tied up in the white pillowcase to his waist, his hands roped together. He is plainly a man of about forty: a long face with a square jaw and stubble, narrow eyes and lines beside the mouth.', None),
 }

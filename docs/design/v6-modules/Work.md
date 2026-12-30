@@ -80,8 +80,9 @@ Conditions it adds: `HasJob`, `WorksIn` (a building), `IsAwayFor` (the kind of `
 | `Stat` | Of | Basis | Limits | Raised today by |
 |---|---|---|---|---|
 | `UnitWork` | one unit in one building | 1 + 0.5 × (working level − 1), at least 1 (`P.base.wpBase`, `wpPerLevel`) | never under 0 | Diligent +10%, Lazy −10% (traits); a relic for this building; Relations: a friend at work there +1%, a rival +3%; events (somebody's work) |
-| `Effectiveness` | one building | 100% | never under 0 | Fort: tiers, gold levels, T5; its running toggles; Prestige: a building's own bonus; events, at a building that makes no goods |
-| `GoodsMade` | one building that makes goods | 100% | never under 0 | the land (Factions: ±10%); events |
+| `Effectiveness` | one building | 100% | never under 0 | Fort: tiers, gold levels, T5; its running toggles; Prestige: a building's own bonus |
+| `GoodsMade` | one building that makes goods | 100% | never under 0 | the land (Factions: ±10%) |
+| `OutputTimes` | one building where people work, whatever it puts out: goods, favour, recruiting, gold, Prestige, care, training | 100% | never under 0 | events (a building makes more, makes less) |
 | `Manpower` | the fort | 5 (`P.prestige.manpower.base`) | | Prestige: the rungs that count (it alone knows about grace); NewGame: Easy +2, Normal +1 |
 
 - **"Whoms" of a unit's work:** this unit, everybody, mercs, thralls, this building's workers. **Of a building:** this one, all of its category, all.
@@ -144,9 +145,9 @@ Numbers worked out by hand from the code.
 
 **What somebody puts out.** (rules.ts:271) Working level 3 is 1 + 0.5 × 2 = 2.00; level 21 is 11.00. Test: Diligent, a friend beside them, level 3: 2 × (100 + 10 + 1)% = 2.22. *The working level (attributes, relic, what Morale carries) is Units'.*
 
-**A building's output is its people's work × its Effectiveness.** (wp.ts:123) A building without a job counts as 1 worker's work of 1.00. A building with a job and nobody there gives 0.
+**A building's output is its people's work × its Effectiveness × `OutputTimes`.** (wp.ts:123; the last factor: D-1103 point 3985) So an event's "+100%" doubles what the building puts out, however high its Effectiveness is. *Test:* the Embassy, work of 10.00, Effectiveness 160%: 16.00; with an event's +100%: 32.00, not 26.00. A building without a job counts as 1 worker's work of 1.00. A building with a job and nobody there gives 0.
 
-**A tile takes 1 WP a week, first to last.** (tiles.ts:130) Units = part filled × Effectiveness × `GoodsMade` ÷ work a unit, rounded once a tile.
+**A tile takes 1 WP a week, first to last.** (tiles.ts:130) Units = part filled × Effectiveness × `GoodsMade` × `OutputTimes` ÷ work a unit, rounded once a tile.
 
 > Test: the Farm, tier 1, one farmer of 2.00, two tiles of vegetables (0.1905): 1 ÷ 0.1905 = 5.25 a tile, **10.50**. Tier 2: 5.77 and 5.77, 11.54.
 
@@ -215,7 +216,7 @@ Numbers worked out by hand from the code.
 | The Patient beds waited for an upgrade | open from the start |
 | Teachers sat in two seats a building | a lesson's `Duty` |
 | The preview had its own estimate of the toggles | the week itself, on the side |
-| Land and event were multiplied one after the other | both are shares of `GoodsMade`, added: land +10% and an event's +50% make 160%, in v5 165% |
+| Land and event were multiplied one after the other | the same: land +10% and an event's +50% make 165% (D-1103 point 3985) |
 | A Morale building without people gave a basic service (`needStanding`, now 0); themes, wanted traits; room variants | gone |
 | Building names in the rules (Training Pit, Embassy, Infirmary, Control) | abilities and content rows |
 

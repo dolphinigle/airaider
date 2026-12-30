@@ -151,7 +151,9 @@ def finish(I):   # what passed look() and has no cut newer than its sheet: cut -
             c = f'{i}-{k}'; w = [f'raw/cuts/{c}{z}' for z in 'ab']
             if all(os.path.exists(x + '.points.json') and os.path.getmtime(x + '.points.json') > os.path.getmtime(p) for x in w): continue
             d = json.load(open(f"{O}/{r['id']}.json")); PT.SETROW[c] = dict(skills=[(s[0], t, '') for s, t in zip(r['c']['skills'], d['skills'])], concept=d['concept'], after=d['after']); T.append((i, c))
-    for i in dict.fromkeys(i for i, _ in T): cut(i)
+    for i in dict.fromkeys(i for i, _ in T):   # look() has cut them already
+        if not all(os.path.exists(f'raw/cuts/{c}{z}.png') and os.path.getmtime(f'raw/cuts/{c}{z}.png') > os.path.getmtime(PIC(f'raw/pics/{i}.png')) for j, c in T if j == i for z in 'ab'): cut(i)
+    print(len(T), 'to finish', flush=True)
     done(T, PT, GF)
     J = json.load(open('points.json')); n = 0
     for i, R in sheets().items():
@@ -167,7 +169,7 @@ def done(T, PT, GF):
     def go(x):
         c = x[1]
         for z in 'ab':
-            f = f'raw/cuts/{c}{z}'; im = Image.open(f + '.png'); im.save(f + '.webp', quality=95, method=6, exact=True); assert Image.open(f + '.webp').convert('RGBA').split()[3].tobytes() == im.convert('RGBA').split()[3].tobytes()
+            f = f'raw/cuts/{c}{z}'; im = Image.open(f + '.png'); im.save(f + '.webp', quality=95, method=4, exact=True); assert Image.open(f + '.webp').convert('RGBA').split()[3].tobytes() == im.convert('RGBA').split()[3].tobytes()
         try: o = PT.both(c)
         except Exception as e: print(c, 'ERROR', repr(e)[:160], flush=True); return
         for z in 'ab':

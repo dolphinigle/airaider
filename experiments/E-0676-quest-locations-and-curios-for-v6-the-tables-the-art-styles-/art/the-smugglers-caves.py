@@ -31,5 +31,5 @@ C = {
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
  "Tied customs officer": ("A broad-shouldered dragonkin man in a smart blue officer's coat, tied to a wooden post with thick rope and very angry about it.", "He stands free at the wooden post in his smart blue officer's coat, rolling up his sleeves with a grim smile, the ropes at his feet.", None),
- "Smuggler": ("A catfolk woman in a striped blouse, a red neckerchief and wide sailor's trousers, a cutlass at her belt, stuffing straw and bottles into a big open barrel.", 'She is stuck in the big barrel, only her grumpy head and her roped hands sticking out over the edge, straw in her hair.', None),
+ "Smuggler": ("A catfolk woman in a striped blouse, a red neckerchief and wide sailor's trousers, a cutlass at her belt, stuffing straw and bottles into a big open barrel. She is plainly a woman of about forty: a long face with strong cheekbones and chin, narrow eyes and laugh lines, a tall, grown-up build.", 'She is stuck in the big barrel, only her grumpy head and her roped hands sticking out over the edge, straw in her hair. She is plainly a woman of about forty: a long face with strong cheekbones and chin, narrow eyes and laugh lines.', None),
 }

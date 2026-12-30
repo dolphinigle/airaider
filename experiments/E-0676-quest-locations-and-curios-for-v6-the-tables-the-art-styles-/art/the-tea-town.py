@@ -30,6 +30,6 @@ C = {
 }
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
- "Lonely chair bearer": ('A strong wolfkin man in his prime, sitting on the front pole of a red sedan chair. He smiles hopefully and points at its empty back poles.', 'A strong wolfkin man in his prime stands beside a red sedan chair with a big smile, stretching his arms, a bag on his back.', None),
+ "Lonely chair bearer": ('A strong wolfkin man in his prime, sitting on the front pole of a red sedan chair as high as a man. He smiles hopefully and points at its empty back poles.', 'A strong wolfkin man in his prime stands beside the same red sedan chair, which is as high as he is, with a big smile, stretching his arms, a bag on his back.', None),
  "Masked assassin": ('A masked woman in black eastern clothes, her dark hair in a high ponytail, sitting on a stool and dripping green poison on long needles. Beside her stands a giant red paper lantern.', 'A woman with dark hair in a high ponytail is stuck in a giant red paper lantern. Her sour face, unmasked, looks out at the top and her roped hands at the bottom.', 1.2),
 }

@@ -31,5 +31,5 @@ C = {
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
  "Catfolk hawk tamer": ("A slender catfolk woman in a linen blouse and a hawk tamer's leather vest, sadly holding up her thick leather glove with no hawk on it.", "A slender catfolk woman in a linen blouse and a hawk tamer's leather vest beams with pride, a small brown hawk sitting on her thick leather glove.", None),
- "Hawk mistress": ('A stern, broad-shouldered wolfkin man in a dark leather coat with hawk feathers in his long tied-back hair, sitting on a stool and sewing a tiny leather hood.', 'A broad-shouldered wolfkin man in a dark leather coat, with hawk feathers in his long tied-back hair, sits on a stool blindfolded and gagged with cloth, his hands tied with rope, tiny leather hoods in his lap.', None),
+ "Hawk mistress": ('A stern, broad-shouldered wolfkin man in a dark leather coat with hawk feathers in his long tied-back hair, sitting on a stool and sewing a tiny leather hood.', 'A broad-shouldered wolfkin man in a dark leather coat, with hawk feathers in his long tied-back hair, sits on a stool with one white cloth tied over his eyes and a second one tied over his mouth, his hands tied with rope, tiny leather hoods in his lap.', None),
 }

@@ -34,9 +34,16 @@ def propose(jobs):
         q = f'''Rewards we need most; take one of these when it makes perfect sense:\n{say(wanted[s])}\n\nOther rewards, only when none of the first fits perfectly:\n{say(rest)}\n\nAnswer with one JSON line for EVERY event, in order. No change possible: {{"id":"..","to":"no"}}. Possible: {{"id":"..","to":"the reward's name exactly as above","what":"the reward in a few words","also":["other rewards of both lists that would make just as perfect sense"],"stories":[{{"v":1,"title":"..","text":"the whole new text"}}, ... all four]}}. Keep the title unless it names the goods.\n\n''' + '\n\n'.join(map(tell, L))
         return llm.ask(guide.text() + '\n\n---\n' + ROLE, q, 'medium')[0]
     run('propose', B, f, jobs)
-def fits():
+GOLD = '''The new reward is always GOLD. The goods stay in the story when the picture shows them: we found, made, won or were given them, and somebody buys them, or it is plain why gold comes in. When the goods were only the payment and are not drawn as the heart of the scene, the same person may simply pay us in gold. The gold must make as much sense as the goods did, or more; the best ones read as if the story had always been about gold. "We sold it" is fine only when selling is what these people would really do with it: nobody sells the food that they are eating, a gift between friends, or something the fort was desperate for. Never the same closing sentence twice in one event: say who bought, why, or what they paid for. Say no when it does not make perfect sense in all four stories.'''
+def gold(jobs):
+    B = []
+    for s in range(1, 6): L = [e for e in G if e['star'] == s]; B += [L[i:i+20] for i in range(0, len(L), 20)]
+    print(len(G), 'events', len(B), 'calls', flush=True); assert sum(map(len, B)) == len(G)
+    f = lambda L: llm.ask(guide.text() + '\n\n---\n' + ROLE + '\n\n' + GOLD, 'Answer with one JSON line for EVERY event, in order. No change possible: {"id":"..","to":"no"}. Possible: {"id":"..","to":"Gold gained","what":"where the gold comes from, in a few words","stories":[{"v":1,"title":"..","text":"the whole new text"}, ... all four]}. Keep the title unless it no longer fits.\n\n' + '\n\n'.join(map(tell, L)), 'medium')[0]
+    run('gold', B, f, jobs)
+def fits(src='propose'):
     out = {}
-    for r in got('propose'):
+    for r in got(src):
         e = E.get(r.get('id'))
         if e and r.get('to') in MEAN and len(r.get('stories') or []) == 4: out[r['id']] = r
     return out
@@ -45,17 +52,17 @@ JUDGE = '''You check stories of a game before they are printed. Each event has f
 4 = good, one small thing is a little loose.
 3 or less = the reward feels tacked on, needs explaining, the picture shows something else as the prize, or something that must be visible is missing from it.
 Be strict and honest; a 5 is rare. One JSON line an event: {"id":"..","marks":[m1,m2,m3,m4],"worst":"what is wrong with the weakest story, in a few words"}'''
-def judge(jobs):
-    F = list(fits().values()); B = [F[i:i+15] for i in range(0, len(F), 15)]; print(len(F), 'to judge', len(B), 'calls', flush=True)
+def judge(jobs, src='propose'):
+    F = list(fits(src).values()); B = [F[i:i+15] for i in range(0, len(F), 15)]; print(len(F), 'to judge', len(B), 'calls', flush=True)
     f = lambda L: llm.ask(JUDGE, '\n\n'.join(f"{r['id']} | {E[r['id']]['star']} stars: {SIZE[E[r['id']]['star']]} | when: {E[r['id']].get('needs') or 'any week'} | the reward: {r['to']}: {r['what']}\n" + '\n'.join(f"  {c['v']}. {n['title']}: {n['text']}\n     drawn from: {c['title']}: {c['text']}" for c, n in zip(E[r['id']]['cards'], sorted(r['stories'], key=lambda x: x['v']))) for r in L), 'medium', writes=False)[0]
-    run('judge', B, f, jobs)
-def count():
-    said = {r['id'] for r in got('propose') if r.get('id') in E}; F = fits(); J = {r['id']: r for r in got('judge') if len(r.get('marks', [])) == 4 and r['id'] in F}
+    run('judge' if src == 'propose' else 'judge-gold', B, f, jobs)
+def count(src='propose'):
+    said = {r['id'] for r in got(src) if r.get('id') in E}; F = fits(src); J = {r['id']: r for r in got('judge' if src == 'propose' else 'judge-gold') if len(r.get('marks', [])) == 4 and r['id'] in F}
     print('events', len(G), 'answered', len(said), 'missing', len({e['id'] for e in G} - said), 'proposed', len(F), 'judged', len(J)); best = {i: r for i, r in J.items() if min(r['marks']) >= 4}
     print('all four 4 or 5:', len(best), '| all four 5:', sum(min(r['marks']) == 5 for r in best.values())); C = collections.Counter((F[i]['to'], E[i]['star']) for i in best); C5 = collections.Counter((F[i]['to'], E[i]['star']) for i in best if sum(best[i]['marks']) >= 18)
     print('by star: all', {s: sum(e['star'] == s for e in G) for s in range(1, 6)}, 'can', {s: sum(E[i]['star'] == s for i in best) for s in range(1, 6)})
     for r in T.D['good']:
         row = [(C[r[0], s], max(0, r[6][s-1] - r[1][s-1])) for s in range(1, 6)]
         if any(a or b for a, b in row): print(f'{r[0]:30}', 'can, short:', row, sum(a for a, _ in row))
-    json.dump({i: dict(F[i], marks=J[i]['marks'], worst=J[i].get('worst', '')) for i in J}, open('table/conditions/swap.json', 'w'), indent=0, ensure_ascii=False)
-if __name__ == '__main__': dict(propose=lambda: propose(int(sys.argv[2])), judge=lambda: judge(int(sys.argv[2])), count=count)[sys.argv[1]]()
+    json.dump({i: dict(F[i], marks=J[i]['marks'], worst=J[i].get('worst', '')) for i in J}, open(f'table/conditions/swap{"" if src == "propose" else "-gold"}.json', 'w'), indent=0, ensure_ascii=False)
+if __name__ == '__main__': dict(propose=lambda: propose(int(sys.argv[2])), judge=lambda: judge(int(sys.argv[2])), gold=lambda: gold(int(sys.argv[2])), judgegold=lambda: judge(int(sys.argv[2]), 'gold'), count=count, countgold=lambda: count('gold'))[sys.argv[1]]()
