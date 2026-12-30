@@ -51,6 +51,7 @@ What made v5 hard to work with, and its answer here:
 - **Only a `Change` writes, only its owner's code holds the pen.** Another module asks: `Units.Wound(change, unit, wound)`.
 - **Checking and doing are two functions of one command.** `Choices` and `Apply` use the same check, so a button never promises what the game then refuses. A higher module may add a reason against a lower one's command (`Forbid`): Work forbids demolishing a Dormitory somebody sleeps in.
 - **A step is the smallest whole thing.** When it is over, the modules hear its facts in their order, and only then does the next one begin. So whoever takes something away does it in a step of its own, and each room of a quest is one. Whoever hears a fact can't begin a step. Facts without end stop with an error.
+- **After every command and every step each module may close up once** (`Settle`), in the order of the modules, when all facts are heard. That is the only moment at which something *worked out* can become something that *happened*: Records looks there which goal steps are true as things stand, marks them done for good and tells `StepDone`. It reads kept derived values, so a week in which nothing changed costs nothing. A fact told there is heard once, and nobody closes up a second time.
 - **A derived value is a pure function.** It carries nothing out, keeps nothing aside, and never needs itself (this is refused at once, with its name). A derived list is a `Seq`.
 - **A preview (`If`) happens on the side:** its values are kept apart from the real ones. **It has no dice,** or it would show the future. So what the player may see before the week ends must be made of steps without dice. `Week` keeps **one** list; each step has two marks, *throws dice* and *at home*. End week runs them all, the forecast in the same order only those at home.
 - **A small part of a step may throw although the step itself doesn't** (`Unseen`): the person behind a new cover is made, a new merc's own comforts are dealt, the Warehouse's first item is drawn. The part is marked as such; a preview and the forecast pass over it. Nothing they show may hang on it: never an amount, a level, or whether somebody stays. *(Newer than the sketch, so to be tried with the core.)*
@@ -73,7 +74,7 @@ Each may use the ones above it in this table, and only those named in its projec
 | **Calendar** | the week, the season | |
 | **Stock** | everything held in an amount: gold, goods, Prestige, favour; what is set aside, and for whom; spoiling | |
 | **Asks** | what was asked of the AI, its written stand-in, its frozen answer | |
-| **Units** | who somebody is: name, standing, attributes, skills, traits, wounds, archetypes, looks, voice; making a new one | Asks, Calendar |
+| **Units** | who somebody is: name, standing, attributes, skills, traits, wounds, archetypes, looks, their sounds, voice, life story; making a new one, also a child of two of ours who isn't here yet (`Unmet`) | Asks, Calendar |
 | **Fort** | tiles, rooms, tiers, toggles, decorations | Stock |
 | **Work** | jobs, **who is away this week and why** (`Duty`), who sleeps where, manpower, recipes, what is made | Calendar, Stock, Units, Fort |
 | **Items** | the inventory, battle items | Stock, Units, Fort |
@@ -81,25 +82,27 @@ Each may use the ones above it in this table, and only those named in its projec
 | **Needs** | needs, dreads, Morale, Terror, wages, hunger | Calendar, Stock, Units, Fort, Work |
 | **Training** | lessons | Calendar, Units, Fort, Work |
 | **Captives** | Obedience, converting, their price | Stock, Units, Fort, Work, Training |
-| **Relations** | who feels what for whom, families, moods from it | Calendar, Units, Work, Needs |
+| **Relations** | who feels what for whom, love and marriage, the player's own courting, family trees, children on the way and growing up; moods from it | Calendar, Units, Work, Needs |
 | **Fight** | a fight from its start to its end. Holds no state: fighters and foes in, a record of blows out | Units, Items |
 | **Finds** | unopened recruits, captives, relics and chests; opening them; loot | Calendar, Stock, Units, Fort, Work, Items, Relics, Captives |
-| **Quests** | places, the board, the squad, the walk, checks, the success chance, the level of the world | Calendar, Stock, Asks, Units, Fort, Work, Items, Relations, Fight, Finds |
-| **Factions** | the map, standing, wars and pacts, blueprints | Calendar, Stock, Units, Fort, Work, Finds, Quests |
+| **Quests** | places, the board, the squad, the walk, checks, the success chance, what lies on the quests for some weeks (a Blood Moon, a bounty), the level of the world | Calendar, Stock, Asks, Units, Fort, Work, Items, Relations, Fight, Finds |
+| **Factions** | the map, the weather over the fort, standing, wars and pacts, blueprints | Calendar, Stock, Units, Fort, Work, Finds, Quests |
 | **Trade** | the Market, contracts, loans | Calendar, Stock, Units, Fort, Work, Relics, Captives, Finds, Quests, Factions |
 | **Epithets** | deeds as they happen, epithets once a week | Calendar, Asks, Units, Work, Items, Relics, Training, Captives, Quests, Trade |
-| **Prestige** | how it is earned, the ten buildings' own bonuses | Calendar, Stock, Units, Fort, Work, Needs, Items, Finds, Quests, Factions, Epithets |
+| **Prestige** | how it is earned, the ten buildings' own bonuses | Calendar, Stock, Asks, Units, Fort, Work, Needs, Items, Finds, Quests, Factions, Epithets |
 | **Events** | which event comes and what it does, raids, escapes | all above |
 | **Records** | chronicle, goals, Journal, the report, the newspaper. It listens; it gives nothing but a goal's decoration | all above |
 | **Week** | the order of a week, written as a list | all above |
 | **NewGame** | scenario, difficulty, the first company | all above |
 | **Views** | what a whole screen shows, put together from the modules' own values. No rule stands here | all above |
 
-**A unit is spread over its systems.** `Units` keeps what everybody has. The job stands in Work, Morale in Needs, Obedience in Captives, love in Relations, each in a table by the unit's id. When somebody leaves, Units tells `UnitLeft`, and each system clears its own row. A mercenary, a captive and a thrall are one kind with a `Standing`, never three classes.
+**A unit is spread over its systems.** `Units` keeps what everybody has. The job stands in Work, Morale in Needs, Obedience in Captives, love in Relations, each in a table by the unit's id. When somebody leaves, Units tells `UnitLeft`, and each system clears its own row. A mercenary, a captive and a thrall are one kind with a `Standing`, never three classes. **Somebody `Unmet`** (behind a cover, or a child who grows up elsewhere) has a row in Units and nowhere else: no list, count or rule of another module sees them until `UnitJoined`.
 
 **Prestige and favour are amounts like gold.** A toggle that uses Prestige sets it aside; undoing it gives it back. What is set aside may be more than what is held: Prestige is counted anew each week and can fall. So Fort need not know how Prestige is earned.
 
-**The week is one command.** `EndWeek` plays the quest to its end, then the week, then deals the next one, all at once in the background. The screens go on showing the old state and play the facts one after another; at the end they move to the new state. A save made meanwhile holds the state before End week, the commands since, and how far the player has watched. So watching, skipping and loading in the middle of a quest are the same thing seen at another speed.
+**What goes on for many weeks** (a child, a wedding, a war between two factions, a raid) **is a row of its owner with its stage and its next week.** The owner tells the fact when it is due. Events lets it wait in the queue, asks the owner once more when its turn comes (`StillDue`), shows it and calls the owner back, and only that call moves the row on. So the owner knows nothing of newspapers, Events nothing of pregnancies, and a full queue delays a birth but never loses or doubles it. The worked example over 125 weeks: [Relations.md](v6-modules/Relations.md) part 10. Later chains (a unit's own story, an ending) are built the same way.
+
+**The week is one command.** `EndWeek` plays the quest to its end, then the week, then deals the next one, all at once in the background. The screens go on showing the old state and play the facts one after another; at the end they move to the new state. A save made meanwhile holds the state before End week, **the finished new state with its facts,** and how far the player has watched; so an update of the game in between never gives another ending than the one half seen. While the new state is still being worked out, it holds the old one and the command. So watching, skipping and loading in the middle of a quest are the same thing seen at another speed.
 
 **The job stays when somebody is away.** The squad, a loan, a lesson and an escape each write a `Duty` in Work; the seat stands empty for that week, and afterwards the unit is back at its job. A squad still being picked has one too, of the kind *planned*, so that Work and Trade know of it without knowing Quests.
 
@@ -122,12 +125,12 @@ Each has its core in `Core`, a few words in each module, and is written in conte
 - **Events, curios, goals, quest rewards and gifts all use the same effects and conditions.** A new kind of gift is one new effect, and all of them can use it.
 - **An effect has the name of the call it makes** (`GiveItem`, `AddCard`). **Conditions are checked by Core through the registry:** each module adds its words there, so a low module's content may use a higher module's word without knowing it (a loot row in Finds, a mix in Quests).
 - **What a condition speaks about is a small cast sheet:** two people `A` and `B`, two factions `f` and `g`. A condition checks who stands there or finds everybody who could. Curios, items and goals use it with a single `A`.
-- **Core has one word of its own, `Told`:** a fact of this kind was told, and its fields fit ("a quest was won, hard, nobody hurt"). Epithets and goals ask for deeds with it, so no module needs a word for each deed.
+- **Core has three words of its own.** `AnyOf` and `Not` join others. **`Told`:** a fact of this kind was told, and its fields fit ("a quest was won, hard, nobody hurt"). Epithets and goals ask for deeds with it, so no module needs a word for each deed.
 
 ## 5. Content
 
 - **One record type and one file for each kind of thing;** the file's form is made from the type.
-- **A reference is a `Key<T>`,** so the check before each build finds every dead one by itself, in every table, also in tables made later.
+- **A reference is a `Key<T>`,** so the check before each build finds every dead one by itself, in every table, also in tables made later. **The kind a key points at is declared in the lowest module that must name it,** also when the row and its fields belong to one higher up: Stock's favour names a faction, and so does the Embassy's recipe in Work, though the factions' rows are Factions' *(Claude's)*.
 - **What a building, trait or item can do is a list of abilities in its row,** each a small record a module knows (`Heals`, `Teaches`, `Opens the inventory`). **No name of content stands in code.** A check looks for it.
 - Content is read once at the start and never changes while the game runs.
 
@@ -135,9 +138,9 @@ Each has its core in `Core`, a few words in each module, and is written in conte
 
 | Part | Classes | Rule |
 |---|---|---|
-| `session` | `GameSession`: the state now, one command after another, saving. `Ask`: slow answers (the success chance, End week) are worked out beside the game on a reader of their own. The last answer stands until the new one is there; a change that has nothing to do with it does not make it start again. `Profile`: what stays across games, a file of its own. `Desk`: the screens' own choices that a save keeps (which tab, filters, sorting); it lies beside the state, and no module reads it | Knows no Godot |
+| `session` | `GameSession`: the state now, one command after another, saving. `Ask`: slow answers (the success chance, End week) are worked out beside the game on a reader of their own. The last answer stands until the new one is there; a change that has nothing to do with it does not make it start again. `Profile`: what stays across games, a file of its own, filled from the facts, each entry with company and week ([Records.md](v6-modules/Records.md) part 12). `Outbox`: what was sent to the AI server and what came back, a file of its own beside the save ([v6-ai.md](v6-ai.md) part 3). `Desk`: the screens' own choices that a save keeps (which tab, filters, sorting); it lies beside the state, and no module reads it | Knows no Godot |
 | `apps/cli` | reads a command, prints a view | Uses the session only |
-| `apps/game` | `Screen<TView>`: gets a view, draws it, and is called again only when that view is another. `Kit`: the pieces of paper, buttons, cards. `Pictures`: the loader. `Playback`: plays facts (a quest, a fight, the week) | A screen reads its view and sends commands. It works nothing out |
+| `apps/game` | `Screen<TView>`: gets a view, draws it, and is called again only when that view is another. `Kit`: the pieces of paper, buttons, cards. `Pictures`: the loader. `Playback`: plays facts (a quest, a fight, the week), sorted by scene and not by time, since it has the whole week before it starts; it also hears each accepted command, for some have a sound and no fact. **Dice for show** (which comment is heard, which greeting) are the app's own, never the game's. The app also takes the painting of the fort at `TierReached` and keeps it beside the save | A screen reads its view and sends commands. It works nothing out |
 | `services/ai` | the server | Knows only the forms of the requests |
 
 One step of inheritance is allowed, where a frame calls us back: `Module`, `Screen`. Everything else is put together from parts.
@@ -181,6 +184,7 @@ The test of the design: how many places does it touch?
 | a bonus on a number that had none | that number becomes a `Stat`: one line in its module |
 | a new kind of gift for events | one effect in its module; events, curios, goals can all use it |
 | a reaction to something ("when a merc dies, the lover grieves") | the module that reacts hears the fact. The one that tells it is not touched |
+| something that goes on for weeks and ends in an event | a stage and a next week in its owner's table, a fact, `StillDue`, an effect; the event is rows |
 | a step in the week | a function in its module, a line in `Week` |
 | a new system | a project, a line in the list of modules |
 | a field in the state | the record; from the first public build on, a step for older saves |

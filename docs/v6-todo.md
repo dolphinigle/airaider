@@ -50,6 +50,17 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | B32 | **Effect marks on the unit pictures:** where effects, trails and shots start | 6,212 merc and thrall sheets, 4,608 enemies, 72 envoys | *in work*: all three sets: the columns written again by Opus (point 3927), then the marks looked at again (folder 4, E-0738 `again.py`, E-0744 `bulk_units.py`); folder 1 packs them; new units: [unit-art.md](design/unit-art.md) section 8, "The effects of a sprite"; [effect-points.md](design/effect-points.md) |
 | B35 | **All marks in one data form,** old names turned into the new ones | every set above, and the 157 decorations | the form is written: [particles.md](design/particles.md) section 8; the converter is E-0744 `export.py`: fort rooms and lands done (`v6/fort/rooms/effects.json`, `v6/land/effects.json`), the others when each set is finished |
 
+### Small gaps found by the plan (E-0768; details: [v6-content.md](design/v6-content.md) part 7)
+
+| | What | How many | Where it stands |
+|---|---|---|---|
+| B43 | **Family stories for a child with only one parent here:** nearly every birth, birthday and return names both parents, but one may have left | 8 stories | to do, with the family events ([Relations](design/v6-modules/Relations.md) part 12) |
+| B44 | **Events with goods or needs that no longer exist** (wands, winterwear; a need of the other side), and a "land in danger" that names no land | about 40 events | to do, with C46 |
+| B45 | **Epithet names for Protector, Snitch and Still in charge** | 3 dispositions, both genders | to do, with B37 |
+| B46 | **Badges and banners for what lies on the quests:** drawn are Blood Moon and Dread Fog | 5 of 7 | to draw |
+| B47 | **Which events are meant to have no picture:** no list says | 1,548 stories, most of them small news | to settle, folder 2 |
+| B48 | **Sounds for the other sex of the recruit and captive curios;** the Wasteland's weathers; the Fae's own leans to the fighting classes | 721; 1; 1 | small, any session |
+
 ## C. Future work
 
 ### To design

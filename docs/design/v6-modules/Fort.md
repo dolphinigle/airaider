@@ -94,7 +94,7 @@ What a *running* toggle gives is Work's, because it depends on the goods being t
 - `PlacesFor(kind)`: open, empty and allowed; the first one, nearest the ground (0, 1, −1, 2, −2 …), then left to right.
 - `NextPrice(building, upgrade)`, `NextRoom`, `NextTile`, `NextGoldLevel`.
 - `Beds` = 4 × Dormitories; `Cells` = 4 × Prisons (`P.base.housing.beds`).
-- `Look(place)`: upper or underground picture, tier, plain wall or its own (3785).
+- `Look(place)`: upper or underground picture, tier, plain wall or its own (3785). Season, weather, hour, wind and the company's flag on the Gate and the Guild Hall (3908, 3926) the view adds; no rule reads them.
 - `FreeSlots(decoration)`; `Chest`: what was won and isn't up, unlimited ones always.
 - `Holds(building)`: Prestige set aside for it, from Stock.
 
@@ -108,10 +108,11 @@ No step. Nothing in the fort changes by itself.
 |---|---|---|---|
 | `Building`, 53 rows | names for six tiers, words; category; order of work; needs (buildings, or "one of these"); where it may stand; cost to build; abilities; jobs with seats and the tier of each further seat; bonuses | `v5/src/engine/data/ledger.json` (`buildings`), `research.json` (needs), [place-rooms.md](../place-rooms.md) (names) | `content/fort/buildings` |
 | `Upgrade` | building, tier, kind, goes after, copies, cost, abilities, bonuses; a toggle's good and what it says in the need or work language | `ledger.json` (`upgrades`), `base/tree.ts` `buildTree` | `content/fort/upgrades` |
-| `Decoration`, 157 rows | [decorations.md](../decorations.md) | assets `v6/decorations/decorations.json` | `content/fort/decorations`, made from that file |
+| `Decoration`, 157 rows | [decorations.md](../decorations.md); the one ambience it makes, or none | assets `v6/decorations/decorations.json`; sounds `experiments/E-0758…/sounds/decorations.json` | `content/fort/decorations`, made from both |
+| Rooms' sounds and pictures, for the view only | by building, tier, ground or below, season: pictures, step, what is heard, swaying cloth | assets `v6/fort/rooms`, `v6/fort/cloth/cloth.json`; `experiments/E-0758…/sounds/fort-rooms.json` | beside the pictures |
 | `FortNumbers`, 1 row | size, the growing prices below | `P.hold`, `P.base.housing`, `.tile`, `.goldBranch` | `content/fort` |
 
-**Costs are written out in each row** (goods, gold, Prestige held). v5 works them out from tables by half tiers (`tree.ts` `nodeCost`); in v6 the balance tool does that and writes the rows. *(Claude's)*
+**Costs are written out in each row** (goods, gold, Prestige held). v5 works them out from tables by half tiers (`tree.ts` `nodeCost`); in v6 the balance tool does that. They stand in `content/balance.json` under the row's key, not in the row ([v6-content.md](../v6-content.md) part 1). *(Claude's)*
 
 **Kinds of upgrade:** a good it can make (yield); a toggle that uses a good for more work; a toggle that is a need's item (Needs); a seat; the worker's place itself; supplies (a higher step for all its toggles); a special with an ability; the T5 upgrade; own comforts (Dormitory).
 

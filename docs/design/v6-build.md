@@ -36,7 +36,7 @@ On the weakest computer we promise, in **the full fort** (below):
 
 ### The full fort
 
-A save made by a script, as big as the rules allow: every building at its last tier, all tiles bought, every place for mercs and thralls taken, all relations between them, ten years of weeks in the chronicle. **It grows with each system and exists before that system's screens do.** A script plays on it with every change: drag a unit over all rooms, buy a tile, pack a battle item, open every screen, end a week. **A change that breaks a limit does not go in.**
+A save made by a script, as big as the rules allow: every building at its last tier, 36 tiles bought for each (there is no last tile, 2165; *36 is Claude's, as the pictures show*), 21 mercs and 42 thralls (all of the highest manpower, 42 on Easy, a thrall counting half), the Prison full, all relations between them, a child expected and one away, ten years of weeks in the chronicle. **It grows with each system and exists before that system's screens do.** A script plays on it with every change: drag a unit over all rooms, buy a tile, pack a battle item, open every screen, end a week. **A change that breaks a limit does not go in.**
 
 A middling fort is no proof. v5 was fast for its first weeks too.
 
@@ -106,6 +106,8 @@ apply(state, command)         a refusal with its reason, or the new state and wh
 
 ## 6. Content
 
+**Every table, its form, where its data lie today and what is missing: [v6-content.md](v6-content.md).** The principles:
+
 - **Everything that can be a table is one:** goods, buildings, places, enemies, items, relics, events, goals, epithets, looks, sounds, effects, texts, numbers. The code knows what a thing can do ("opens the inventory"), never its name.
 - **One file for each kind, in `content/`, each with a form it is checked against.** Today the tables lie in many places and forms (v5's data, the experiments, the assets repo, design pages). A script brings each over once; from then on the file in `content/` is the truth.
 - **The check runs before every build:** each reference exists, each picture and sound is there, each event can happen, no text is missing. It names the file and the line.
@@ -122,18 +124,19 @@ apply(state, command)         a refusal with its reason, or the new state and wh
 - **Opened in the background, handed to the graphics card in small portions.** Godot's own advice: don't make textures on other threads. So the opening of the file runs aside, and each frame takes over only as many as fit.
 - **A picture is small on the disk and large when open:** a room of 1774 × 887 takes 6 MB. So there is one limit for all open pictures; the ones unseen longest go first.
 - **The likely next ones come early:** the next room of the quest, the squad's poses, this week's paper, the building under the pointer. A loading screen only where that is not enough, found out by measuring (C40).
-- **How big the game becomes** is counted with every build. About 50 GB lie on the disk today, drafts and unfinished formats among them.
+- **How big the game becomes** is counted with every build: about 42 GB when all is finished, nearly half of it events ([v6-media.md](v6-media.md) part 2).
+- **Names, packs, what is loaded when, the limit for open pictures, what is measured first: [v6-media.md](v6-media.md).**
 
 ### Screens
 
-- **One set of pieces for all screens:** sheet of paper, button, tab, unit card, list, popup, tooltip, top bar, dialog. Built first, from the accepted pictures.
+- **One set of pieces for all screens,** built first, from the accepted pictures. Which pieces, every screen with its view and commands, and the way from one to the other: **[v6-screens.md](v6-screens.md).**
 - **Every screen is built from its view** (section 4) and takes no number from anywhere else.
 - **Drawn for 1920 × 1080,** scaled to the player's screen.
 - **A screen is done** when it stands beside its accepted picture and a fresh look finds no difference that matters, it can be used with a full fort without lag, and the made-up long language fits.
 
 ### Effects, sound, music
 
-As written: [particles.md](particles.md) section 7 (one player for all effects), [effect-points.md](effect-points.md), [sound.md](sound.md), [music.md](music.md). They follow what happened and never decide anything. **Voices** are Ogg Vorbis in `v6/voices`, one folder a person, with `index.json` ([voices.md](voices.md) section 10); which clip a written line takes: E-0754 `final/`.
+As written: [particles.md](particles.md) section 7 (one player for all effects), [effect-points.md](effect-points.md), [sound.md](sound.md), [music.md](music.md). They follow what happened and never decide anything. **Voices** are Ogg Vorbis in `v6/voices`, one folder a person, with `index.json` ([voices.md](voices.md) section 10); which clip a written line takes: E-0754 `final/`. How they join together: [v6-media.md](v6-media.md) parts 5 and 6.
 
 ## 8. The systems
 
@@ -150,7 +153,7 @@ Where each system's rules stand, and in which step it is built. The modules they
 | Captives | captives | `roster/captives.ts`, `contracts/broker.ts` | 4 |
 | Lessons | training | `base/training.ts` | 4 |
 | Relics | relics | `roster/relics.ts` | 3 |
-| Relations, with family: pregnancy, birth, children | v6-rules, [family.md](family.md), v5's code | `relations`, `chronicle` | 4 |
+| Relations: friends, rivals, love, family trees; the player's own marriage; pregnancy, birth, children who come home | [family.md](family.md), v6-rules, v5's code | `relations`, `chronicle` | 4; the family's events 6 |
 | Epithets, achievements | epithets | `names/epithets.ts` | 6 |
 | Prestige, the ten own bonuses, the Journal | prestige | `base/ladder.ts`, `base/tree.ts` | 6 |
 | Contracts, Market | requests, base | `contracts`, `base/stall.ts` | 6 |
@@ -169,16 +172,18 @@ Where each system's rules stand, and in which step it is built. The modules they
 ## 9. Saves and versions
 
 - **Every build has a number,** shown in the game, in every save and in every error report.
-- **A save holds:** the number of its form, the build, the content it was played with, the state, the frozen answers of the AI, and which drawn pictures belong to it. Written beside the old one, then swapped; the last good one is kept.
+- **A save holds:** the number of its form, the build, the content it was played with, the state (in the middle of a week that is being watched: the old and the new one, with the facts between them), the frozen answers of the AI, and which drawn pictures belong to it. Written beside the old one, then swapped; the last good one is kept.
 - **What stays across all games is a file of its own:** finished goals, achievements, points, the Journal's collections, won decorations, settings. A broken company never takes it along.
 - **Older saves open** from the first public build on: each change of the form brings its step from the one before, tested on real old saves. Before that, no old save needs to open.
 - **An error report** carries the build, the seed and the last commands, so the error can be played again.
 
 ## 10. The AI
 
+**Every use, the forms, the life of a request, the server, the money: [v6-ai.md](v6-ai.md).** The principles:
+
 - **Every request has a written answer in the game.** The AI may only replace it, in time and in the right form.
 - **A request says only what is needed.** The answer picks from what the game offered; it is checked, then frozen in the save.
-- **One switch for each use** (FT-086).
+- **Three switches, by group,** as on the accepted page (3476): *Quest stories*, *What your people say*, *Names and descriptions*. What is asked for by a button has none.
 - **The server is a program of its own:** Steam login, credit, our recipes, the calls. It alone writes the credit. A request sent twice is paid once.
 - **The forms of the requests are written first,** so that the game and the server can be built at the same time, each against test answers.
 - What it has to do on release day: texts, drawing a unit ([live-pictures.md](live-pictures.md)), a unit's own voice (C43), selling credit ([ai-credit.md](ai-credit.md)).
@@ -264,8 +269,8 @@ A rule that matters is a check. Texts are forgotten, by people and by AIs.
 |---|---|---|---|
 | 1 | **Every module on paper** *(done 2026-12-30, but for the designer's answers)* | what it owns, its commands, facts, raised numbers, steps, content and tests; which question about the game is still open | [v6-modules](v6-modules/README.md), E-0752 |
 | 2 | **The week and the numbers** *(done with it)* | the exact order of a week; every number others may raise, and who raises it; every command, fact, effect and condition | [all-words.md](v6-modules/all-words.md) |
-| 3 | **The content** | the form of every table, where today's data lie, what is missing | |
-| 4 | **The screens** | what each accepted screen reads and sends; the pieces they share | |
-| 5 | **Pictures, sound, effects** | names, packs, what is loaded when, how big the game gets | |
-| 6 | **The AI server** | the form of each request, credit, what happens when it is late or off | |
-| 7 | **The work** | the tasks in their order, each small enough for one session, each with its proof | |
+| 3 | **The content** *(done 2026-12-31)* | the form of every table, where today's data lie, what is missing | [v6-content.md](v6-content.md) |
+| 4 | **The screens** *(done 2026-12-31)* | what each accepted screen reads and sends; the pieces they share | [v6-screens.md](v6-screens.md) |
+| 5 | **Pictures, sound, effects** *(done 2026-12-31)* | names, packs, what is loaded when, how big the game gets | [v6-media.md](v6-media.md) |
+| 6 | **The AI server** *(done 2026-12-31)* | the form of each request, credit, what happens when it is late or off | [v6-ai.md](v6-ai.md) |
+| 7 | **The work** *(done 2026-12-31)* | the tasks in their order, each small enough for one session, each with its proof | [v6-work.md](v6-work.md) |

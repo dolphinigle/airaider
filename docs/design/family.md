@@ -9,7 +9,7 @@
 
 ## The steps
 
-A year is 12 weeks, so a week is about a month.
+**These times are in weeks.** They were reckoned with v5's year of 12 weeks; a year of v6 has 16 (2001). Whether they are to follow it is asked of the designer; until then the weeks below hold.
 
 | Step | When | What comes |
 |---|---|---|

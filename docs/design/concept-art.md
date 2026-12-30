@@ -410,7 +410,7 @@ The quest's watched screen with its interface, for v6, accepted as the final con
 - **Under them the small lines, two a row:** an empty need building, a lesson without a teacher; the line is the button. **A side quest that ends is only news:** a dashed box without a button: who asks, what for (green = in store, red = short, "12/40"), the gold.
 - **Nothing wrong:** "All is well" over a Sepia Woodcut. A short list has one under it. **No event next week: the woodcut alone, no word,** as "Quiet" read like an event's name.
 - **Right:** the quest's picture with its win chance on a red seal, the squad, injury, gold and prizes; next week's event; the End Week board.
-- **End Week always works,** and nothing says what the player should have done. Enter ends the week; the cross or Esc goes back to the fort.
+- **End Week always works,** but for one case: over the manpower limit it waits (1121, 1763); and nothing says what the player should have done. Enter ends the week; the cross or Esc goes back to the fort.
 - **Woodcuts:** [woodcuts.md](woodcuts.md). The three here: `prompts/goth-gate`, `goth-dog`, `goth-road`.
 - *In the pictures only:* the people, goods and numbers are one example; the injury icon is the game's own (the painter made it a broken heart), as is the top bar's.
 

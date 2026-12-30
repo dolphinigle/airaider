@@ -18,6 +18,7 @@ Lessons: one teacher, one pupil, one aim, in the Training Hall or the Exercise Y
 | `Skill` | only for `Skill` | |
 | `Target` | level, only for `Skill` | the player's choice |
 | `Begun` | week | the report |
+| `From` | the level the pupil had when it began, only for `Skill` | the report says "6 ▸ 11" (3443); `LessonFinished` tells it |
 
 Progress is not here: a skill's is its XP (Units); a conversion's is Captives'.
 
@@ -128,7 +129,7 @@ No table of its own. The two buildings carry the ability in Fort's table. Curves
 
 | Why |
 |---|
-| teacher or pupil is on a quest or on loan |
+| teacher or pupil is on a quest, on loan or on the run |
 | teacher or pupil lies in the Infirmary |
 | the pupil's level is at what Morale or Terror carries |
 | the teacher is no longer better |

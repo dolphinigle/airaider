@@ -1,0 +1,632 @@
+# The screens of v6
+
+Every screen of the game: how the player gets there, what it reads, what it sends, which pieces it is made of, and what is still missing. Item 4 of [v6-build.md](v6-build.md) section 14.
+
+**How to read it.** The look and the behaviour of a screen stand in [concept-art.md](concept-art.md); each entry links its notes there, and they are not copied here. What a screen reads and sends is settled in [Views.md](v6-modules/Views.md); what each command does in [all-words.md](v6-modules/all-words.md). This page joins the three and names the holes (section 6). "(n)" is a point of [D-1103](../decisions/). *(Claude's)* marks what I settled for the builder.
+
+**Pictures** are named without folder and ending: `screens/fort-1-busy` is `docs/img/concept-art/screens/fort-1-busy.jpg`. They are concept art, not a fixed direction: where two disagree, one rule holds for the whole game (3713). Where a playable mock is named in the notes, the mock decides what a press does.
+
+**Sections:** 1 [The map](#1-the-map-of-the-screens) · 2 [The screens one by one](#2-the-screens-one-by-one) · 3 [The Kit](#3-the-shared-pieces-the-kit) · 4 [Rules for all](#4-the-rules-for-all-screens) · 5 [The text game](#5-the-text-game) · 6 [Holes](#6-holes) · 7 [Questions](#7-questions-for-the-designer)
+
+## 1. The map of the screens
+
+### How screens lie on each other
+
+*(Claude's, from the accepted pictures.)* The app keeps one stack. Each thing opened lies on top; closing takes off the top and shows what was under it as it was: same tab, same person picked, same place in the list.
+
+| Layer | What is on it | How many at once | How it goes |
+|---|---|---|---|
+| **Ground** | The title, or the fort. The fort wears one of six dresses: plain, Data view, Build, Decorate, Jobs layer, Toggles layer | one | the other dress's button; the same button again gives the plain fort |
+| **Page** | Fills the screen under the top bar: a building, the Market, the quest board, the Roster ... | several, each on the one that opened it | its cross or back arrow; Escape |
+| **Drawer or panel** | Covers a part of its page, the rest stays live: the side quest's drawer, the battle items, the full goods list, a faction on the Embassy | one a page | its cross, a press outside, Escape |
+| **Popup** | A sheet made for one thing, over a darkened screen: a good, a goal's card, an opened story, a small step of Prestige, "Smithy built!" | one; a good opened inside a good replaces it and has Back | its cross or button; Escape |
+| **Dialog** | The general dialog: a question, a list, settings | a question may lie on a list | a button; Escape is the harmless answer |
+| **On top of all** | The person in the hand, the tooltip, the toast | one each | by themselves |
+
+- **A played scene** (leaving, mid-quest, homecoming, a reveal, a new tier) takes the whole screen without the top bar and gives it back at its end. A press skips a step, never the player's choice. *(Claude's: the top bar is off, as the accepted pictures of the quest and the reveal show none.)*
+- **The top bar is on every page and on the fort,** not before the game and not in played scenes.
+- **Escape** closes the top thing; with nothing open on the fort it opens the menu (3104).
+- **A page that leads to another page puts it on top** (3713). So "back" from the teaching screen returns to the captive it was opened for.
+- **What a save keeps of all this** is only the `Desk` ([v6-foundations.md](v6-foundations.md) section 6): the last tab and sorting of each page, the Market's tier switches, the opened rows of the goods bar. After loading, the player always stands on the fort *(Claude's)*.
+
+### The way in: from the fort
+
+| From | Leads to |
+|---|---|
+| **Left menu,** always there | Build, Goods page, Quests, People (Roster), Goals, Newspaper |
+| **Left menu,** with a padlock and "what opens it" until then (3713) | Captives (first captive) · Teaching (a lesson building) · Fortune, with a number (first ticket or chest, 3717) · Market, Inventory, Relics, Embassy, War Room, Contracts Office (their building) · Journal (a Prestige building with a chapter) · old papers (first year over) |
+| **Layer switch,** top right | plain, Data view, Jobs layer, Toggles layer, Decorate |
+| **Top bar** *(Claude's, but for the gems and the settings)* | season and week: Calendar · next raid: quest board, that card picked · shield, free Prestige: Prestige menu · gold: last week's report · manpower: Jobs screen · Morale: Morale · Terror, Control against Defiance: Terror · captives: captive list · injured, about to leave: Roster, filtered to them · gems: AI credit (3476) · settings: the menu |
+| **Goods bar** | a good's popup; its heading: the full goods list |
+| **A room pressed** | plain fort: that building's page. Jobs, Toggles: that room's details in the goods bar's place. Build: the room is picked up |
+| **A person,** in a room or on a card | press: into the hand, or their page *(see "Dragging")*; right-click: always their page (D-0545) |
+| **A goal's seal** | press: its step to do now; its line: the goal's card |
+| **The board "End Week"** | End the week? |
+
+*(Claude's)* The left menu drawn has twelve places; the list above has eighteen. Two pairs become one: **Newspaper** opens this week's paper in the first year and the old papers, this week's lying on top, from the second; **Contracts Office** is reached from the side quests on the quest board and by pressing its room. That leaves sixteen; the plates get smaller, the order stays.
+
+### The tree
+
+"Back" is one step up unless said. *Italic* = no accepted picture shows this way in, so it is *Claude's*.
+
+| Screen | Layer | Opened from |
+|---|---|---|
+| **Title** | ground | the start of the program; the menu's "Title screen" |
+| New company, seven pages | page | the title |
+| Opening story | popup | "Found the company"; closes onto the fort |
+| Menu, Save, Load, Options | dialog | Escape or the settings on the top bar; Load and Options also from the title |
+| AI credit and its boxes | dialog | the gems; Options; any button that paints; the first start |
+| **Fort** | ground | begin or load |
+| Goods bar | part of the fort | on the plain fort, Jobs and Toggles |
+| Full goods list | panel | *the goods bar's heading* |
+| Goods page | page | left menu |
+| A good's popup, its chain | popup | any good's icon anywhere (3713) |
+| Data view | dress | layer switch |
+| Build layer | dress | left menu "Build"; a goal's step; "Build one first" on other pages |
+| Building tree | page | *a button on the Build layer's shelf* |
+| "Smithy built!" | popup | by itself after a new building; Look inside, Later |
+| Decorate | dress | layer switch |
+| Jobs layer | dress | layer switch; by itself while a person is held on the fort (3286) |
+| Jobs screen | page | "View all jobs" on the Jobs layer; End the week?; *manpower on the top bar* |
+| Toggles layer | dress | layer switch |
+| **A building's page,** with its tabs | page | its room on the fort; Look inside; the Jobs screen shows its right half |
+| Market | page | left menu; the button on the Market's building |
+| **Quest board** | page | left menu; the threat on the top bar; a story that brings a quest; a runaway's "Catch him" |
+| Squad | page | "Choose Squad" on a notice |
+| Battle items | panel | an item box on the squad page |
+| Side quest's drawer | drawer | a side quest's note |
+| Leaving | scene | "Send" on the squad page; ends on the quest board |
+| Mid-quest, quest complete, homecoming | scene | End Week, when a squad goes; ends on the report |
+| **End the week?** | page over the darkened fort | "End Week" on the fort only (2732); the cross goes back |
+| Report | page | after End Week and the homecoming; *gold on the top bar*. "Next Week" goes on |
+| Small step of Prestige | popup | over the report, when a step was reached |
+| New tier | scene | after the report, when a tier was reached |
+| Newspaper | page | when the new week opens; left menu |
+| A story opened | popup | a small news story pressed; a story on old papers or the year's page |
+| Special edition | page | the newspaper of a year's first week |
+| The year's page | page, scrolls | READ MORE; the Year in Review on the old papers |
+| Old papers | page | left menu, from the second year |
+| Calendar | page | *season and week on the top bar* |
+| **Roster** | page | left menu "People" |
+| A unit's page | page | right-click on a face anywhere; "Open" on a list's right card |
+| Character | page | the pencil and "Character" on a unit's page |
+| Relations | popup | a unit's page (section 6) |
+| Teaching | page | left menu; the lesson buildings; "Make a thrall" |
+| Captive list | page | left menu; the Prison; the Obedience Classroom; captives on the top bar |
+| Morale, Terror | page | Morale and Terror on the top bar; the need buildings |
+| **Fortune** | page | left menu |
+| Reveal, treasure chests too | scene | "Open 5" or one card; the back arrow returns to Fortune |
+| Who stays | page | the button on Fortune while somebody waits (3847) |
+| Relics | page | left menu; the relic on a unit's page; the Reliquary |
+| Inventory, using an item | page | left menu; the Warehouse |
+| Any other prize | popup | wherever a thing is won outside a quest |
+| **Prestige menu,** a painting large | page | *shield on the top bar* |
+| Goals, Achievements | page with two tabs | left menu; a goal's card |
+| A goal's card | popup | a seal; by itself at most once a week (3014) |
+| A goal finished | popup | by itself |
+| Journal, map, a picture large | page | left menu; the Zoo opens its map (3224) |
+
+### What comes by itself, and in which order
+
+*(Claude's order; each part is accepted.)* After "End Week": leaving the fort → mid-quest → homecoming → **report** with the small step of Prestige over it → "Next Week" → **new tier**, if one was reached → **newspaper** → its special edition in a year's first week → the fort, with at most one goal finished and one goal's card. A part that has nothing to show is left out. Loading a save shows none of it.
+
+## 2. The screens one by one
+
+**An entry:** the step of [v6-build.md](v6-build.md) section 12 in which it is built · its pictures · its notes. **Reads** = what the view must hold for the picture (the modules it comes from: [Views.md](v6-modules/Views.md)). **Sends** = commands. **Moves** = what is animated beyond the pieces of the Kit. **Full** = what it must stand in the full fort.
+
+Every row of Views has its entry here, but "A unit's card", which is a piece of the Kit (section 3). Each is one view value and one `Screen<TView>` *(Claude's)*; tabs of a building's page are screens of their own inside one frame.
+
+### How full the full fort is
+
+| What | How many | Source |
+|---|---|---|
+| Mercs and thralls together | 50 | [D-1271](../decisions/D-1271-v6-screens-are-designed-for-the-endgame-company-up-to-50-mer.md) |
+| Captives | 4 a Prison room; no limit on rooms but the places and the tier | [Fort](v6-modules/Fort.md) |
+| Places | 5 columns × 21 floors (−10 to 10) = 105 | `P.hold` |
+| Buildings | 53 kinds, one of each; Dormitory and Prison have several rooms | v5 `data/ledger.json` |
+| People at work in a room | 5 | (2198) |
+| Tiles of a building | no last tile (2165); the sheet is drawn for 36 | `screens/building-3-smithy` |
+| Goods | 121; at most 12 in one building (Tailor) | v5 `data/balance.json` |
+| Recipes | 142 | the same |
+| Battle items | 22 | v5 `data/battleItems.ts` |
+| Decorations | 157 | assets `v6/decorations` |
+| Goals; achievements | 51; 106 | [goals.md](goals.md); [epithets.md](epithets.md) |
+| Relics, finds waiting, items | no limit in the rules | [Relics](v6-modules/Relics.md), [Finds](v6-modules/Finds.md), [Items](v6-modules/Items.md) |
+| Weeks behind | 160 (ten years) | [v6-build.md](v6-build.md) section 1; (2001) |
+
+**What is recycled** (a list that makes only the rows in sight and fills them anew): Roster, captive list, teaching list, unit picker, Who stays, relics and people on the relic page, the Inventory's people, Fortune's lower row, saves, AI credit's History, goals, the Prestige menu's tiers, the year's page. **Everything else shows all it has at once** and must be built for the number above.
+
+### On every screen
+
+**Top bar** · step 3, each group with its module · `screens/top-bar` · [The top bar, on every screen](concept-art.md#the-top-bar-on-every-screen)
+- **Reads:** week, season, weeks to the next raid; tier, gold, free Prestige with this week's change, its bar to the next prize, grace weeks; manpower used and limit; Morale, Terror; captives and pens; Control, Defiance; injured, leaving; AI credit left (the session's). What the company doesn't have yet is absent from the view, not zero.
+- **Sends:** nothing; opens (section 1).
+- **Moves:** numbers count to their new value; "<" turns red.
+- **Full:** two sizes of digits, by the width left.
+
+**A good's popup and its chain** · step 3 · `good-guide/01-not-bought-yet` to `good-guide/05-not-made-yet`, `screens/goods-5-potion-with-its-chain` · [A good's popup](concept-art.md#a-goods-popup-notes-for-the-v6-implementor), [The Goods page](concept-art.md#the-goods-page-notes-for-the-v6-implementor)
+- **Reads:** stock, weeks left, this week as a sum (made where +, used where −), the Market's price; every use by kind, also locked ones with their tier; the chain with what is missing.
+- **Sends:** nothing: it only informs (3658).
+- **Full:** the longest chain, and the goods with most uses in two columns.
+
+**Dragging a person** · step 3; squad 5, side quests 6 · `drag-guide/01-fort` to `drag-guide/07-on-a-quest` · [Dragging a unit](concept-art.md#dragging-a-unit-notes-for-the-v6-implementor)
+- **Reads:** for the one held, every place: free or taken, what they would add, the best one, or why not. Asked once when they are lifted (`If`), then again only for the worker pushed out.
+- **Sends:** `GiveJob` (also swaps), `TakeOffJob`; on their pages `Seat`, `Lend`, `GiveRelic`.
+- **Moves:** they hang and swing; rooms tint; land, cheer, a line in a bubble; fly back; the card shakes when they can't be lifted.
+- **Full:** 53 buildings answered in one frame (16 ms).
+
+**The general dialog** · step 2 · `screens/dialog-1-question-red`, `screens/dialog-2-question-gold` · [The general dialog](concept-art.md#the-general-dialog-notes-for-the-v6-implementor)
+- **Reads:** the title, one line of what follows, a picture, the deed's words; the loss comes from the command itself.
+- **Sends:** the command it asks about. **What asks:** selling an item or relic, `Dismiss`, `Demolish`, `LetGoRequest`, `LowerDifficulty`, `SellRelic`, deleting or writing over a save, loading in a game.
+
+**Toasts** · step 3 · no picture, none wanted (3284)
+- **Reads:** facts of the last command that have no place on the open screen ("A thrall has no bed"). *(Claude's)* Never for something the player just did and sees.
+
+### Before the game
+
+**Title** · step 7 · `screens/title` · [The title screen, a new company and its opening story](concept-art.md#the-title-screen-a-new-company-and-its-opening-story-notes-for-the-v6-implementor)
+- **Reads:** the last save: company, three faces, week, gold; the version number (C44, not drawn).
+- **Sends:** nothing. Continue, New company, Load, Options. **Moves:** nothing painted moves (3822).
+
+**New company,** seven pages · step 7 · `screens/start-1-story`, `screens/start-2-roll`, `screens/start-3-create`, `screens/start-4-companions`, `screens/start-5-home`, `screens/start-6-flag`, `screens/start-7-begin` · [The title screen, a new company and its opening story](concept-art.md#the-title-screen-a-new-company-and-its-opening-story-notes-for-the-v6-implementor); rules [new-company.md](new-company.md)
+- **Reads:** the draft: story, difficulty with what each changes; the avatar (rolled) or points left and every choice with its price; companions with every fact; places on the map with their land's bonus; name, flag motifs and emblems; `MayBegin` with its reason.
+- **Sends:** `NewCompany`, `PickScenario`, `PickDifficulty`, `ChooseWay`, `Wish`, `Roll`, `Choose`, `WriteSelf`, `PickHome`, `NameCompany`, `SetFlag`, `Begin`.
+- **Moves:** the flag waves; a rolled person steps in. **Full:** 100 motifs and 100 emblems ([new-company.md](new-company.md)), the voices, 21 skills: pages, not a scroll.
+
+**Opening story** · step 7 · `screens/start-8-opening-story` · [The title screen, a new company and its opening story](concept-art.md#the-title-screen-a-new-company-and-its-opening-story-notes-for-the-v6-implementor)
+- **Reads:** the scenario's text with the company's name. **Sends:** nothing.
+
+**Menu, Save, Load** · step 2 · `screens/dialog-5-menu`, `screens/dialog-3-load` · [The general dialog](concept-art.md#the-general-dialog-notes-for-the-v6-implementor)
+- **Reads:** the session: a row a save with fort, name, day, week, gold, mercs, version; automatic ones marked. **Sends:** nothing: the session's own doing. **Full:** the list is recycled; the pictures of the forts come from the loader.
+
+**Options** · step 2 the box, 7 whole · `screens/dialog-4-options` · [The general dialog](concept-art.md#the-general-dialog-notes-for-the-v6-implementor)
+- **Reads:** Profile; difficulty; how common each orientation is; whether men and women are shown.
+- **Sends:** `LowerDifficulty`, `NameCompany`, `SetFlag`, `SetOrientations`, `SetShownPeople`; all else goes to the Profile.
+
+**AI credit** · step 7 · `ai-credit-guide/01-on-the-bar` to `ai-credit-guide/11-first-start` · [AI credit](concept-art.md#ai-credit-notes-for-the-v6-implementor); prices [ai-credit.md](ai-credit.md)
+- **Reads:** credit left, what each kind used this week, the switches, packs, History (the session and the server; Asks for what is running).
+- **Sends:** nothing to the game. **Full:** History is recycled, one row a use.
+
+### The fort
+
+**The fort** · step 3; seals and the quest's marks later · `screens/fort-1-busy`, `screens/fort-3-starter`, `screens/fort-4-one-row` · [The fort screen](concept-art.md#the-fort-screen-6), [The fort's animations](concept-art.md#the-forts-animations-notes-for-the-v6-implementor)
+- **Reads:** every place: open or not, its building, tier, people and what each is doing, decorations; stairs; the flag; the land, season, weather and hour; the left menu's locks and numbers; goals on the list with their step; a card for everybody, sorted, with the sorted number; who is away.
+- **Sends:** `GiveJob`, `TakeOffJob` by dragging; opens the rest.
+- **Moves:** people work, walk, rest; the camera; flames, flag, weather ([land-and-sky.md](land-and-sky.md), [particles.md](particles.md)); the four building animations.
+- **Full:** 105 places and 50 people drawn; two rows of 27 cards. Rooms outside the camera don't animate *(Claude's)*.
+
+**Goods bar** · step 3 · `screens/fort-7-goods-bar`, `screens/fort-8-goods-bar-late`, `screens/fort-9-goods-bar-all-open` · [The fort screen](concept-art.md#the-fort-screen-6)
+- **Reads:** a row a building that makes goods: stock, week's change; its goods with marks out, short; on hover stock, need, weeks. **Sends:** nothing. **Full:** 121 goods, 16 buildings; it never scrolls.
+
+**Full goods list** · step 3 · `screens/fort-2-goods-expanded` · [The fort screen](concept-art.md#the-fort-screen-6)
+- **Reads:** every good by its building: stock, change, weeks left, out, locked. **Sends:** nothing. **Full:** all 121 at once.
+
+**Goods page** · step 3 · `screens/goods-1-by-workplace`, `screens/goods-2-sort`, `screens/goods-3-out-or-short`, `screens/goods-4-some-closed` · [The Goods page](concept-art.md#the-goods-page-notes-for-the-v6-implementor)
+- **Reads:** the same `GoodCard`s, with tier, trend and what each is used for. **Sends:** nothing. **Moves:** cards grow and regroup. **Full:** all 121 without scrolling; the cards take the largest size that fits.
+
+**Data view** · step 3; Prestige with its module in 6 · `screens/fort-5-data-view` · [The fort screen](concept-art.md#the-fort-screen-6)
+- **Reads:** for the chosen subject one colour and one number a room. **Sends:** nothing.
+
+**Build layer** · step 3 · `screens/build-3-layer`; animations `screens/build-anim-1-new-place`, `screens/build-anim-2-move`, `screens/build-anim-3-new-building`, `screens/build-anim-4-dig` · [The Build layer and Decorate](concept-art.md#the-build-layer-and-decorate-notes-for-the-v6-implementor), [The fort's animations](concept-art.md#the-forts-animations-notes-for-the-v6-implementor)
+- **Reads:** places that can be opened, with prices; the shelf by family: each building with its cost, what is short, locked by what; for the picked one every place, good or why not; whether anybody can work there (2963); what may be demolished or closed.
+- **Sends:** `OpenPlace`, `ClosePlace`, `Build`, `AddRoom`, `Demolish`, `MoveBuilding`; `BuyMissing`. **Full:** 105 places, no people.
+
+**Building tree** · step 3 · `screens/build-2-building-tree` · [The building tree and a building finished](concept-art.md#the-building-tree-and-a-building-finished-notes-for-the-v6-implementor)
+- **Reads:** every building: built with its tier, can be built, or locked by which; for the picked one what it does, makes, needs, costs. **Sends:** nothing; opens Build with it in hand. **Full:** 53 signs, one page.
+
+**"Smithy built!"** · step 3 · `screens/build-1-it-stands` · [The building tree and a building finished](concept-art.md#the-building-tree-and-a-building-finished-notes-for-the-v6-implementor)
+- **Reads:** what it makes, who can work there. **Sends:** nothing; Look inside, Later.
+
+**Decorate** · step 7 · `screens/build-4-decorate` · [The Build layer and Decorate](concept-art.md#the-build-layer-and-decorate-notes-for-the-v6-implementor); [decorations.md](decorations.md)
+- **Reads:** free and taken slots of both kinds; the chest by kind, how many of each are left, which fit a wall; the stairs. **Sends:** `PutUp`, `TakeDown`, `Flip`, `MoveStair`. **Full:** 157 decorations, 34 a page.
+
+**Jobs layer** · step 3 · `screens/jobs-layer-1` · [The Jobs layer over the fort](concept-art.md#the-jobs-layer-over-the-fort-notes-for-the-v6-implementor)
+- **Reads:** a `BuildingPlate` a room: tier, its one number, red or not; its workers and free places. A room pressed: its people, goods, who could work there. **Sends:** `GiveJob`, `TakeOffJob`; opens the Jobs screen. **Full:** 53 plates, up to five people on each.
+
+**Jobs screen** · step 3 · `screens/jobs-1-main` to `screens/jobs-7-free-place` · [The Jobs screen](concept-art.md#the-jobs-screen-notes-for-the-v6-implementor)
+- **Reads:** as the layer, for all buildings; a building pressed: its page's sheet and crew; a free place pressed: the people, who adds most first.
+- **Sends:** `GiveJob`, `TakeOffJob`; from the sheet `Paint`, `SetAuto`, `Priority`, `BuyTile`, `BuyTiles`, `Switch`, `SetStep`. **Full:** the list at the right scrolls, 53 workplaces.
+
+**Toggles layer** · step 3 · `screens/toggles-layer-1` · [The Toggles layer over the fort](concept-art.md#the-toggles-layer-over-the-fort-notes-for-the-v6-implementor)
+- **Reads:** a plate a room with its Effectiveness; its toggles, each in one of six states with strength and price; the goods they take, shortest-lived first. **Sends:** `Switch`, `SetStep`, `BuyUpgrade`; a dropped card `GiveJob`.
+
+### A building from inside
+
+**The frame** · step 3 · `screens/building-1-farm` · [The production buildings on paper (their new interface)](concept-art.md#the-production-buildings-on-paper-their-new-interface), [The other building screens](concept-art.md#the-other-building-screens-12-the-rooms-and-the-cells)
+- One frame for all 53: room with crew, workers' cards, carved strip, one great sheet with tabs. Only the sheet differs. **Reads:** name, tier, workers with what each does and adds, free places, the price of the next; the tabs with how many upgrades can be bought. **Sends:** `GiveJob`, `TakeOffJob`. **Moves:** the crew works in the room.
+
+**Upgrades,** a tab of every building · step 3 · `screens/building-2-farm-upgrades`, `screens/building-2-farm-upgrades-tier-v`, `screens/building-3-smithy-upgrades`, `screens/building-4-tavern-upgrades`, `screens/building-7-dormitory-upgrades`, `screens/building-13-embassy-upgrades` · [The other building screens](concept-art.md#the-other-building-screens-12-the-rooms-and-the-cells)
+- **Reads:** a row a tier: bought, to buy with gold and materials (red when short, "17 of 31"), Prestige it would hold, why locked; the next tier with its picture; V and VI only from the tier before.
+- **Sends:** `BuyUpgrade`, `RaiseTier`, `BuyMissing`; `Undo`, `RaiseGoldLevel`, `BuyAuto` have no picture (section 6).
+
+**The sheets.** What Upgrades and the workers' cards send is not repeated.
+
+| Sheet | Step | Picture | Reads | Sends |
+|---|---|---|---|---|
+| **Tiles:** the 5 gatherers and 11 workshops | 3 | `screens/building-1-farm`, `screens/building-3-smithy` | the sum in one line; toggles; tiles: recipe, how full, by whom, why not; goods made with stock and change; materials used; Auto's settings | `Paint`, `BuyTile`, `BuyTiles`, `Switch`, `SetStep`, `SetAuto`, `AutoMay`, `MakeUntil`, `LowerLimit`, `Priority` |
+| **A need:** Mess Hall, Tavern, Bathhouse, Laundry, Common Room, Infirmary's goods, Thrall Mess and the thralls' two | 3; thralls' 4 | `screens/building-4-tavern` | a plate a good: on, off, none left, for sale, locked; pressed: who gets it, what newcomers get | `Tick`, `SetMode`, `Newcomers`, `BuyUpgrade` |
+| **Dormitory,** with Rooms | 3 | `screens/building-7-dormitory`, `screens/building-8-dormitory-rooms`, `screens/rooms-1` to `screens/rooms-3` | as a need, the mercs' own wishes; a room a bed: merc, level, relic, Morale | as a need |
+| **Infirmary** | 3 | `screens/building-17-infirmary`, `screens/building-17-infirmary-bed` | doctors, patients: injury that heals, the next, the fee; who is hurt | `GiveJob`, `TakeOffJob` for beds |
+| **Prestige:** Museum and the other nine with workers | 6 | `screens/building-10-museum` | its Prestige as a sum; its bonus, what it counts and is worth | toggles |
+| **Gate** | 6; stands from 3 | `screens/building-15-gate` | the six gates, Prestige of each, the next one's materials | `RaiseTier` |
+| **Control:** Torture Chamber, Pillory Hall, Watchtower | 4 | `screens/building-11-torture-chamber` | Control of the three against Defiance, each thrall's share | toggles |
+| **Warehouse** | 3 | `screens/building-5-warehouse` | what spoils, the gold lost; the bench with two relics and what may come | `PutOnCombinator`, `TakeOffCombinator`; opens Inventory |
+| **Obedience Classroom** | 4 | `screens/building-6-obedience-classroom` | captives in their order: how far, weeks, price, mark | `SetMark`, `TrainFirst`; opens captive list |
+| **Prison** | 4 | `screens/building-9-prison`, `screens/cells-1` to `screens/cells-3` | a cell a thrall with Terror; captives in their pens | opens captive list |
+| **Lessons:** Exercise Yard, Training Hall | 4 | `screens/building-12-training-pit`, `screens/building-16-training-hall` | how much faster; two lessons: pupil, what, teacher, weeks | toggles; opens teaching. *No `StopLesson` here (3716): section 6* |
+| **War Room** | 5 | `screens/building-14-war-room` | seven mixes, chosen or locked; Hunt for, Do not drop; the squad waiting | `SetMix`, `Target`, `DoNotDrop` |
+| **Embassy** | 6 | `screens/building-13-embassy`, `screens/building-13-embassy-faction` | nine pennants: favour, change; one opened: step's name, how the change comes, what each step gives, greeting; the wagons. Its wars and alliances: section 6 | `Paint`, `BuyTile` |
+| **Arsenal** (Supply Room) | 5 | `screens/building-19-arsenal` | 22 battle items, there or locked | nothing (2970) |
+| **Market's building** | 6 | `screens/building-18-market` | its room, open or closed | opens Market |
+| **Recruit building, Captive Market** | 5 | none: section 6 | the notice: skill, people, gender; chance of a newcomer | `SetWish` |
+| **Contracts Office** | 6 | none: section 6 | work's gold, requests standing, who is lent | opens quest board |
+| **Reliquary** | 3 | none: section 6 | what all relics gain; who wears one | toggles; opens Relics |
+
+**Moves on the Embassy:** a pennant unfurls; home, envoy, bubble come one after another, a click finishes; the greeting is heard (3872). [The Embassy, with the factions](concept-art.md#the-embassy-with-the-factions), [The envoys](concept-art.md#the-envoys-the-first-eight-of-72)
+
+**Full:** the smithy's sheet: 36 tiles eight in a row, three toggles, nine goods, six materials. More than 36 tiles: the tiles' part gets pages *(Claude's; there is no last tile)*. The Tailor has twelve goods.
+
+### The Market
+
+**Market** · step 6 · `screens/market-1-short` to `screens/market-8-tiers-off` · [The Market](concept-art.md#the-market-notes-for-the-v6-implementor)
+- **Reads:** Running short: goods by tier with marks, the gold for what the week lacks; All goods by tier; the tier switches (from the Desk); the basket with gold now and after; closes in how many weeks, closed, Winter Stall.
+- **Sends:** `BuyGoods` with the whole basket, `StockUp`. The basket itself is the screen's own.
+- **Moves:** a picked good flies to the basket. **Full:** 75 cards at once on Running short, about 34 a tier on All goods; from 14 goods the basket shows small tiles.
+
+### Quests
+
+**Quest board** · step 5; side quests, map's countries 6 · `screens/quest-1-selection`, `screens/quest-3-early-board`, `screens/quest-4-complications` · [5. Screens](concept-art.md#5-screens-the-weeks-paper-and-the-quest-screens-15), [Battle items and the squad screen](concept-art.md#battle-items-and-the-squad-screen-3-notes-for-the-v6-implementor)
+- **Reads:** a `QuestNotice` each: place, enemy, weather, foes' mods, checks, reward, last week, faction, the conditions it was dealt under with what each changes (1167), the chance once a squad is set; side quests: who asks, what, pay, weeks, state; the map with the fort and the points.
+- **Sends:** `PickQuest`, `ClearSquad` ("Call Back"), `LetGoRequest`. **Moves:** the picked note glows. **Full:** 4 ordinary notices and those from outside, three across; from the seventh it scrolls.
+
+**Squad** · step 5 · `screens/quest-2-assignment`; `screens/quest-5-battle-items` · [Battle items and the squad screen](concept-art.md#battle-items-and-the-squad-screen-3-notes-for-the-v6-implementor)
+- **Reads:** the notice; one to three seats with merc, item, checks they would take; the two gauges (a slow answer, marked while the old one stands); everybody with why not; items by merc: useful here, in use, not enough goods.
+- **Sends:** `Seat`, `BringBack`, `MoveInSquad`, `ClearSquad`, `AutoSquad`; `Pack`, `Unpack`. The green button "Send" is no command (section 6).
+- **Moves:** the needles swing to the new chance; mercs step onto the stage. **Full:** 50 in the picker, recycled.
+
+**A side quest's drawer** · step 6 · `screens/quest-6-side-quest` · [Filling a side quest](concept-art.md#filling-a-side-quest-1-notes-for-the-v6-implementor)
+- **Reads:** who fits, best first, what each would earn; stock before and after for goods; who fits once trained and in how many weeks.
+- **Sends:** `Lend`, `KeepHome`, `HandOver`, `Keep`, `AimAt`, `Deliver`, `KeepGoods`, `LetGoRequest`. **Moves:** slides in 0.28 s, out 0.2 s.
+
+**Leaving** · step 5 · `screens/quest-7-shout`, `screens/quest-8-march`, `screens/quest-9-on-the-map` · [Leaving on a quest](concept-art.md#leaving-on-a-quest-3-notes-for-the-v6-implementor)
+- **Reads:** the squad in order, the line shouted, the road from the fort to the place. **Sends:** nothing; "Call Back" on the board sends `ClearSquad`. **Moves:** all of it, about four seconds; a press skips.
+
+**Mid-quest** · step 5 · `screens/midquest-1-fight`, `screens/midquest-2-curio-check`, `screens/midquest-3-boss-appears`, `screens/midquest-4-boss-impact-freeze`, `screens/midquest-5-boss-held-frame`, `screens/midquest-6-move-cut-in`, `screens/midquest-7-merc-speaks`, `screens/midquest-8-merc-goes-down`, `screens/midquest-9-check-fails-prize-lost`, `screens/midquest-10-check-fails-injury`, `screens/midquest-12-item-breaks-a-mod`, `screens/midquest-13-envoy-speaks`, `screens/midquest-14-blood-moon`, `screens/midquest-15-dread-fog`; hits `fight-guide/01-plain` to `fight-guide/06-crit-resist`; a fight at home `quest/fort/fort-raid-smithy`; a prize `loot/found-on-a-quest` · [The mid-quest screen](concept-art.md#the-mid-quest-screen-15)
+- **Reads:** the facts of the week, in order: room, speaker and line, foes, each blow of `Fight`'s record, checks, prizes, wounds, the chance to win now. Nothing is worked out here.
+- **Sends:** nothing. Its buttons are the playback's: Auto, speed, pause, log, Skip battle, Skip quest.
+- **Moves:** everything; one player for all effects ([particles.md](particles.md) section 7). No frame may be lost. **Full:** the most figures on the stage with the longest list of effects at double speed.
+
+**Quest complete, homecoming** · step 5 · `screens/midquest-11-quest-complete`, `loot/quest-end` · [The mid-quest screen](concept-art.md#the-mid-quest-screen-15), [Loot on cards everywhere](concept-art.md#loot-on-cards-everywhere-notes-for-the-v6-implementor-ft-119)
+- **Reads:** gold, prizes, who learned what and how far (told 14 steps later in the week: section 6), wounds, what each says. **Sends:** nothing; a prize's button opens its page.
+
+### The week's end
+
+**End the week?** · step 3; each line with its module · `screens/end-week-1-busy`, `screens/end-week-2-calm` · [End the week?](concept-art.md#end-the-week-2-notes-for-the-v6-implementor)
+- **Reads:** `EndOfWeek`: at most four big lines, worst first, each with faces or goods and its mending; small lines; the quest going out; next week's event.
+- **Sends:** `BuyMissing`, `Deliver`, `Tick`, `BuyTiles`, `EndWeek`; opens Jobs, quest board. **Moves:** a mended line goes away.
+- **Over the manpower limit** the first line says how many too many, its button opens the Jobs screen, and the board is grey (1121, 1763).
+
+**Report** · step 6 · `screens/week-1-merc-company`, `screens/week-2-thrall-company` · [The end-of-week screen](concept-art.md#the-end-of-week-screen-2)
+- **Reads:** gold and its sources, Prestige, Morale, Terror with ten weeks each; Control, Defiance; new levels, skills, held back and why; the buildings' net; quest, side quests, lessons, captives, goods running out; at most four comments.
+- **Sends:** nothing; Next Week. **Moves:** numbers count, one comment speaks. **Full:** fixed places, "…and N more"; 50 people, 16 production buildings.
+- *(Claude's)* Until step 6 End Week shows the week's facts as a plain list in the same page.
+
+**A small step of Prestige** · step 6 · `prestige/step-1-manpower`, `prestige/step-2-prize`, `prestige/step-3-two-steps`, `prestige/step-4-twenty-papers` · [The Prestige screens](concept-art.md#the-prestige-screens-notes-for-the-v6-implementor-ft-122)
+- **Reads:** the steps reached, prize, manpower from and to. **Sends:** nothing. **Moves:** the number goes up.
+
+**A new tier** · step 6 · `prestige/tier-1`, `prestige/tier-2-late` · [The Prestige screens](concept-art.md#the-prestige-screens-notes-for-the-v6-implementor-ft-122)
+- **Reads:** its name and level, manpower, everybody at home with height and comment. The painting is a picture the game takes. **Sends:** nothing. **Moves:** the cloth falls, all cheer. **Full:** 50 figures.
+
+**Newspaper, a story opened** · step 6 · `screens/paper-1-quiet-week`, `screens/paper-2-company-week`, `screens/paper-3-no-events-week`, `screens/paper-4-news-popup`, `screens/paper-6-two-must-events`, `screens/paper-stars-1-half` to `screens/paper-stars-5-whole-page` · [The paper by the stars of its event](concept-art.md#the-paper-by-the-stars-of-its-event-5-notes-for-the-v6-implementor), [5. Screens](concept-art.md#5-screens-the-weeks-paper-and-the-quest-screens-15)
+- **Reads:** the front with stars, cast, effects, whether it brings a quest; the small news; the week's engravings, as many as there is room for; comments; This Week, Coming Up. **Sends:** nothing; TO THE HOLD, or the quest. **Moves:** the sheet unfurls (3517), one speaker talks. **Full:** all small news of the week, the rarest on top; what doesn't fit is behind "…and N more" *(Claude's)*. The week tiles are sixteen.
+
+**Special edition; the year's page** · step 6 · `screens/paper-5-special-edition`, `screens/paper-7-special-edition-must-event`; `special-edition-guide/1-top` to `special-edition-guide/10-frames` · [The special edition and the company chronicle](concept-art.md#the-special-edition-and-the-company-chronicle-notes-for-the-v6-implementor)
+- **Reads:** six numbers, the awards, every week with its stories by stars, the boxes. **Sends:** nothing. **Full:** 16 weeks of pictures: recycled, the only page that is one long sheet (3463).
+
+**Old papers** · step 6 · `screens/old-papers-1-year-over`, `screens/old-papers-2-running-year` · [Reading old papers](concept-art.md#reading-old-papers-notes-for-the-v6-implementor)
+- **Reads:** a year's sixteen slots: the front's picture, stars, empty or not; is there a year before, after; is it over. **Sends:** nothing. **Moves:** the cat.
+
+**Calendar** · step 6 · `screens/calendar-1-year` · [The calendar](concept-art.md#the-calendar-notes-for-the-v6-implementor)
+- **Reads:** sixteen weeks: past ones with their event's picture, coming ones with what is known. **Sends:** nothing; a past week opens its paper. `screens/calendar-2-past-week` is not built (3713).
+
+### People
+
+**Roster** · step 3 · `roster-guide/01-painted` to `roster-guide/10-away-and-busy` · [The Roster](concept-art.md#the-roster-notes-for-the-v6-implementor)
+- **Reads:** a `UnitRow` for everybody: number sorted by, workplace, attributes, skills with cap, traits, Morale or Terror, relic, hurt, stamp with reason and weeks; the highlighted one's own values and bonuses. **Sends:** nothing. **Full:** 50 rows, ten in sight.
+
+**A unit's page** · step 3; thrall and captive 4 · `merc/unit-page-1-merc`, `merc/unit-page-3-thrall`, `merc/unit-page-5-captive` · [A unit's own page](concept-art.md#a-units-own-page-notes-for-the-v6-implementor-ft-124)
+- **Reads:** all of one person; what makes their Morale; what the next level needs; for a captive price, Obedience, who asks for them; each button or why not.
+- **Sends:** `Dismiss`, `LetGo`, `Stay`, `SendToPens`, `MakeThrall`, `WinOver`, `SellCaptive`, `TakeOffRelic`; `ShowEpithet`; `ChooseLoveInterest`, `Propose`, `ForgetLoveInterest` (section 6). **Moves:** greets, then idles. **Full:** 50 faces in the strip.
+
+**Character** · step 7; the texts from 3 *(Claude's)* · `character-guide/01-story` to `character-guide/12-thrall-voice` · [Character](concept-art.md#character-notes-for-the-v6-implementor); [unit-redraw.md](unit-redraw.md), [live-pictures.md](live-pictures.md)
+- **Reads:** every text with its longest length; voices; the 17 look lines, faces, 14 poses, colours; sounds; what is being drawn, its price, old beside new.
+- **Sends:** `Rename`, `SetTitle`, `SetArchetypes`, `SetDisposition`, `SetWords`, `SetBody`, `SetHeight`, `SetBackgroundShown`, `SetVoice`, `SetSounds`, `ShowEpithet`, `ShowNewestEpithet`, `SetTryForAChild`; `AskLook`, `AskPoses`, `AskPose`, `AskSplash`, `AskSheet`, `AskVoice`, `KeepLook`, `DropLook`, `WearLook`, `Drop`. `Answer` comes from the session, never from a button.
+- **Moves:** the figure plays the pose it speaks of. **Full:** 383 voices, 385 sounds: by category and page.
+
+**Teaching** · step 4 · `teaching-guide/01-painted` to `teaching-guide/09-few-people` · [The teaching screen](concept-art.md#the-teaching-screen-notes-for-the-v6-implementor)
+- **Reads:** a row each with "8 ▸ 11" per skill or why not; for the picked pupil the teachers with weeks and goal; four places; what it costs. **Sends:** `Teach`, `ChangeTeacher`, `ChangeTarget`, `StopLesson`, `MakeThrall`, `WinOver`. **Full:** 50 and the captives; the best lesson of everybody is needed on opening: a background answer if it takes over 16 ms *(Claude's)*.
+
+**Captive list** · step 4; requests 6 · `captives-guide/01-list` to `captives-guide/09-sold-stamped` · [The captive list](concept-art.md#the-captive-list-notes-for-the-v6-implementor)
+- **Reads:** a row each: state, training, weeks, price, the better buyer; pens; the requests; who leaves; a runaway with its weeks. **Sends:** `SellCaptive`, `HandOver`, `Keep`, `AimAt`, `SetMark`, `TrainFirst`, `LetGo`, `Stay`; Make a thrall leads to teaching. **Full:** recycled.
+
+**Morale; Terror** · step 3; 4 · `screens/mood-1-morale`, `screens/mood-3-morale-tier-vi`; `screens/mood-2-terror`, `screens/mood-4-terror-tier-vi` · [Morale and Terror](concept-art.md#morale-and-terror-2-notes-for-the-v6-implementor-ft-131)
+- **Reads:** average now and next week, levels it carries, what else adds; every good of every need in its state, who gets it; who is held back; everybody. **Sends:** `Tick`, `SetMode`, `Newcomers`. **Full:** 50 people, seven needs in six tiers.
+
+### Things and finds
+
+**Fortune** · step 5 · `opening/fortune` · [Fortune, where everything unopened waits](concept-art.md#fortune-where-everything-unopened-waits-1-notes-for-the-v6-implementor)
+- **Reads:** what waits, best first: cover or chest, stars, leans with chances, where from; how many people wait for an answer. **Sends:** `OpenFinds`. **Full:** five large, about six small, "+N".
+
+**Reveal** · step 5 · `opening/reveal-1-before` to `opening/reveal-6-end`; chests `opening/reveal-chest-1-before`, `opening/reveal-chest-2-burst`, `opening/reveal-chest-3-end`, `lootbox/open-1-lands` to `lootbox/open-9-one-star-only-gold`; rooms `opening/foyer-T1` to `opening/foyer-T6` · [Opening an unknown](concept-art.md#opening-an-unknown-the-reveal-screen-who-stays-the-covers-of-mercs-captives-and-relics-and-the-foyer-28), [The lootbox](concept-art.md#the-lootbox-notes-for-the-v6-implementor-ft-118)
+- **Reads:** the finds as facts: everybody's card, relics, a chest's contents; the Gate's tier. **Sends:** nothing. **Moves:** everything; times in the notes. **Full:** five at once, one with eight traits and six skills.
+
+**Who stays** · step 5 · `opening/stays-1-recruit`, `opening/stays-2-captive`, `opening/stays-3-marked`, `opening/stays-4-no-bed-free` · [Opening an unknown](concept-art.md#opening-an-unknown-the-reveal-screen-who-stays-the-covers-of-mercs-captives-and-relics-and-the-foyer-28)
+- The unit's page with other buttons and a list beside it (3699). **Reads:** the newcomers with weeks left, beds and pens free, manpower. **Sends:** `Hire`, `Capture`, `TurnAway`, `UndoTurnAway`. **Full:** recycled.
+
+**Relics** · step 3; orbs with Items · `relics/relic-page-1-relic-picked`, `relics/relic-page-2-person-picked` · [The relic page](concept-art.md#the-relic-page-notes-for-the-v6-implementor)
+- **Reads:** all relics; the picked one; for everybody the net change of the swap; for a picked person every relic's gain. **Sends:** `GiveRelic`, `TakeOffRelic`, `SellRelic`, `UseItem` (orbs). **Full:** both lists recycled; 50 changes are worked out per press.
+
+**Inventory, using an item** · step 3 · `inventory-guide/01-page` to `inventory-guide/09-selling` · [The Inventory, and using an item](concept-art.md#the-inventory-and-using-an-item-notes-for-the-v6-implementor)
+- **Reads:** a row a kind with its number; for the item in hand everybody, what it would do or why not, all that chance could pick. **Sends:** `UseItem`, `SellItem`. **Moves:** the item flies in, a light runs over the chances and stops. **Full:** 16 kinds by half stars, 50 people.
+
+**Any other prize** · step 5 · `loot/any-other-prize` · [Loot on cards everywhere](concept-art.md#loot-on-cards-everywhere-notes-for-the-v6-implementor-ft-119)
+- **Reads:** one `LootCard`, where it comes from. **Sends:** nothing: it is theirs already; "Take" closes.
+
+### Prestige, goals, the player's own
+
+**Prestige menu** · step 6 · `prestige/menu-1`, `prestige/menu-2-earlier`, `prestige/menu-3-future`, `prestige/menu-4-painting` · [The Prestige screens](concept-art.md#the-prestige-screens-notes-for-the-v6-implementor-ft-122)
+- **Reads:** held, change, who earns it, in use by which building, free; a row a tier with its steps, prizes, week reached. **Sends:** nothing. **Full:** 105 steps in 20 tiers, the paintings from the loader.
+- `prestige/menu-5-ai-painting` is for after Early Access (3713).
+
+**Goals: list, card, finished** · step 6 the rules, 7 the screens · `screens/goals-1-fort`, `screens/goals-2-card`, `screens/goals-3-menu`, `screens/goals-4-finished`, `screens/goals-5-drawings` · [The goals](concept-art.md#the-goals-4-and-52-small-drawings-notes-for-the-v6-implementor-ft-132)
+- **Reads:** the up to five, the other open ones, steps done and to do, where each leads, points; what a finished one opens. **Sends:** `FollowGoal`, `DropGoal`. **Moves:** falling paper. **Full:** the open cards scroll.
+
+**Achievements** · step 7 · `screens/goals-6-achievements` · [The achievements](concept-art.md#the-achievements-1-notes-for-the-v6-implementor)
+- **Reads:** 106 in five groups, earned or not; who first, in which company, when. **Sends:** nothing. **Full:** 18 a page.
+
+**Journal,** ten chapters and the map · step 7 · `screens/journal-1-portraits`; `journal-guide/01-portraits` to `journal-guide/13-picture-large`; `world/world-map` · [The journal with the map and all collections](concept-art.md#the-journal-with-the-map-and-all-collections-notes-for-the-v6-implementor), [The world map](concept-art.md#the-world-map-notes-for-the-v6-implementor)
+- **Reads:** which chapters are open or what to build; a contents, a section, a page of pictures; found, new; one thing large. **Sends:** nothing. **Moves:** pages turn *(Claude's)*. **Full:** thousands of entries, one page of pictures loaded at a time and the next.
+
+## 3. The shared pieces: the Kit
+
+Every piece that two or more screens use. It takes a part of a view and draws it; it knows no module. *(Claude's: the names, the cut and the order.)* Look, sizes and colours: [ui-language.md](ui-language.md), above all "Rarity"; the notes linked in section 2.
+
+**States every pressable piece has:** at rest, under the pointer, pressed, not possible (with its reason), and "working" when an answer is on its way.
+
+**Who draws.** *Have:* the picture is made, the path is given. *C37:* the implementor draws it on Codex when needed ([v6-todo.md](../v6-todo.md)). *Code:* nothing to draw.
+
+### First: before any screen (step 2)
+
+| Piece | Shows | States and sizes | Used on | Picture |
+|---|---|---|---|---|
+| **Words** | live text from the string table, in Merriweather (2770) | six sizes; flavor text small, dark grey; shrinks for a long name, never cut | all | have: `v6/apps/game/fonts/merriweather/` |
+| **Number** | a rounded number, "<1" above zero (3744); its change; from ▸ to | plain, green, red; counting up | all | code |
+| **Icon** | one word of the game as a woodcut | four sizes; plain or with a paper rim on dark; grey when locked | all | have: E-0670, listed in its `where.json` |
+| **Paper** | the sheet everything lies on; one colour (3713) | page, sheet, small card; with or without a woodcut behind it | all but the fort | C37; the woodcuts: [woodcuts.md](woodcuts.md) |
+| **Dark shade** | the see-through ground of what lies on the fort | plate, column, row | fort and its dresses, reveal cards (3719) | code |
+| **Button** | an icon and words that name the deed | rest, under, pressed, not possible, red; small, large, round; with a price | all | C37: one set, none black |
+| **Wooden board** | the one big step | End Week, Next Week; grey with its reason | fort, End the week?, report | have: E-0669 `raw/pics/button-a.png` |
+| **Tooltip** | a name, a sentence, where a number comes from | one; at the pointer, never outside the screen | all | paper |
+| **Why-list** | the reasons somebody can't, or the parts of a sum | one reason in line; several in the tooltip | all buttons, seats, Morale, prices | code |
+| **Dialog** | the general dialog | question, list, name, settings; red, gold, blue; three widths | section 2, "The general dialog" | have: `docs/img/concept-art/dialog-strips/` |
+| **Popup** | a sheet over a darkened screen | one to three sizes; with Back | a good, goal, story, step of Prestige | paper |
+| **Page** | the frame of a page: title, tabs, cross or back arrow | with carved strips or without; on the oak gallery | all pages | strips: have |
+| **Tabs** | the parts of a page | open, closed, with a number, locked | buildings, Market, goals, Character | C37 |
+| **List** | rows or cards that are recycled; keeps its place | rows, cards, pages with arrows; empty says so | section 2, "What is recycled" | scroll bar: C37 |
+| **Picture** | a place for a picture that the loader fills | waiting (quiet paper, no jump in size), there, missing | all | code |
+| **Working** | that something is being worked out | a small hourglass on the old answer; on a whole page a turning one | gauges, teaching, AI | C37 |
+| **Toast** | one short line at the edge | good, bad, plain; several wait in a row | all | paper |
+
+### Second: with the fort and its people (step 3)
+
+| Piece | Shows | States and sizes | Used on | Picture |
+|---|---|---|---|---|
+| **Top bar** | section 2 | two sizes of digits | all pages | have: E-0673 `raw/pics/bar-p.png`; the four season signs: E-0670, group Time *(Claude's; open in the notes)*; gems: C37 |
+| **Left menu, layer switch** | an icon, its word on the pointer | lit, locked, with a number | fort and its dresses | icons: have |
+| **Rarity frame** | the painted band and wash of a rarity, half ones striped | thirteen tiers; gold leaf from Legendary | unit, relic, item, loot, find | have: E-0670 `k1..5.webp` and E-0669 `dr-card-*.png` |
+| **Stars** | whole and half ones | row, with a grey cap; pop in | units, finds, quests' wounds, stories | have |
+| **Face** | a unit's cut-out face with a mood: plain, happy, angry, sad | strip, card, seat, large; grey; red at the edge when hurt | everywhere | have: the splash's four faces |
+| **Figure** | a unit's sprite at their height, in one of the frames | work, rest, talk, celebrate, angry, sad ...; walks | rooms, hand, quest, reveal, tier | have: the cast's figures, E-0737 ([v6-media.md](v6-media.md) part 1) |
+| **Unit card** | `UnitCard`: face, level, one number, workplace or mark | small (Jobs layer), row (fort), crew 134 × 182, lying (Morale); picked, held, away, stamped | fort, Jobs, buildings, squad, Morale, report | rarity frame |
+| **Unit row** | `UnitRow`: strip, face, name, attributes, skills, traits, Morale; the last columns are the screen's own (3714) | picked, faded with a reason, stamped | Roster, captives, teaching, Who stays, relics, Inventory | have: `docs/img/concept-art/merc/strips/` |
+| **Picker bar** | icon filters, a funnel, one sort button | filters on, off; the sorted column outlined in yellow | all lists of people | icons: have |
+| **Person sheet** | the splash, strip and facts of one person | merc, thrall, captive, newcomer | unit's page, Who stays, Character, right card of the lists | have: [art-on-paper.md](art-on-paper.md) |
+| **Attribute, skill, trait** | sign, number, stars, cap | tile, framed row; lit, at its cap (red), "11+3", "8 ▸ 11" | all of the above, reveal | have |
+| **Ruler** | a carved bar: how far, how much more this week, marks | long, short; Morale, Terror, XP, Obedience | Morale, unit's page, lessons, report | C37, after [ui-language.md](ui-language.md) section 4 |
+| **Good card** | `GoodCard`: picture, name, stock, change, mark; border by tier | OUT, SHORT, hourglass; locked; bar row, card, small | goods bar, list, page, Market, needs, popup | have: E-0670 |
+| **Price** | gold, goods, Prestige; what is short in red | on a button; as small pictures "17 of 31"; "not enough free Prestige" | upgrades, Build, Market, quests | icons: have |
+| **Plate** | a toggle or a need's good with its switch and strength | on, off, none left, nobody at work, for sale, locked | buildings, Toggles layer, Morale | C37 |
+| **Tier banner, tier strip** | a Roman numeral on its colour; the carved strip of a building | six colours | plates, buildings, tree | have: `docs/img/concept-art/building-strips/`, 53 |
+| **Building plate** | `BuildingPlate`: icon, name, tier, its one number | plain, red, lit, dark | Jobs, Toggles, data view, tree | icons: have |
+| **Building frame** | room, crew, strip, sheet | with or without crew | 53 buildings, Jobs screen | have |
+| **Upgrade tile** | what it is, its price | bought, to buy, short, tier not reached; the big next tier | Upgrades | tier pictures: [place-art.md](place-art.md#the-increase-tier-pictures) |
+| **Drag** | who or what is held, what every place says to it | place: green, gold, red, dark; note beside | fort, Jobs, squad, relics, battle items, tiles, wagons | dust: particles |
+| **Relic card** | `RelicCard`: picture, type, name, story, bonuses | large, row, small square; lit or faded bonuses | relics, unit's page, reveal, bench | have: assets `v6/relics` |
+| **Net change** | `EffectLine`: a sign, the number now, the change | green, red | relics, Inventory, dragging, upgrades, stories | code |
+
+### Third: with life, quests and the world (steps 4 to 7)
+
+| Piece | From step | Shows | Used on | Picture |
+|---|---|---|---|---|
+| **Stamp** | 3 plain, 4 all | AWAY, BUSY, SOLD, SENT, BREAKING; tilted red ink | lists, notices, newspaper | words live; the ring: C37 |
+| **Lesson** | 4 | pupil, teacher, what, how far, weeks | lesson buildings, teaching, report | rulers |
+| **Tug of war** | 4 | Control against Defiance | Terror, Control buildings, report | C37 |
+| **Speech bubble** | 5; dragging 3 | a line, its tail at the mouth; the voice plays | dragging, quest, reveal, report, paper, envoy, tier | C37 |
+| **Quest notice** | 5 | `QuestNotice` | board, squad, leaving, End the week? | have |
+| **Gauge** | 5 | a chance as a needle or a red seal; the old one marked while a new one is worked out | squad, board, mid-quest, End the week? | C37 |
+| **Battle item card** | 5 | picture, its good, what it does, "Beats" | squad, Arsenal | have |
+| **Loot card** | 5 | `LootCard`: gold, relic, item, good, decoration, manpower | quest, chest, prizes, Prestige | rarity frame |
+| **Reveal** | 5 | cover, burst, landing, card | Fortune, chests | have: assets `v6/covers`, `docs/img/concept-art/lootbox/boxes/` |
+| **Map** | 5 | the painted world with points and a road | quest board, leaving, home, Journal | have |
+| **Pay strip** | 6 | what a merc or captive would earn for whom | side quest's drawer, captive list | gold strip: C37 |
+| **Separator** | 6 | a vine with one small thing; comes and goes with its group | report, year's page | have: E-0669 `raw/pics/thin-*` |
+| **Chart** | 6 | ten weeks as one line with this week's end marked | report: Prestige, Morale, Terror | code |
+| **Story** | 6 | picture, headline, stars, text, effects, comment | newspaper, year's page, Journal, Calendar | [woodcuts.md](woodcuts.md) |
+| **Week tile** | 6 | a week: its picture small, stars, or what is known | old papers, Calendar | code |
+| **Goal card, seal** | 6 plain, 7 | drawing, steps with a green button, points | fort, goals, finished | have: `docs/img/concept-art/goals/` |
+| **Flag** | 7 | motif, emblem, waving | fort, tree, new company, decorations | [flag-art.md](flag-art.md) |
+| **Book** | 7 | bookmarks, two pages, Find, slider | Journal | C37, after `screens/journal-1-portraits` |
+| **Colour and sound pickers** | 7 | names and samples in groups | Character, new company | code |
+
+**The proof of the Kit:** one page that shows every piece in every state with the made-up long language, before the first screen is built *(Claude's)*. It is the first thing that is compared with the accepted pictures.
+
+## 4. The rules for all screens
+
+| Rule | Where |
+|---|---|
+| A screen shows its view and sends commands; it works nothing out | [v6-foundations.md](v6-foundations.md) section 6 |
+| In sight at once: 16 ms for a click, a drag, the pointer; slower work says so and the screen goes on | [v6-build.md](v6-build.md) section 1 |
+| What is slow: the win chance, the forecast after a change, the best lesson. The last answer stands with a small hourglass; what isn't known is never guessed | [v6-build.md](v6-build.md) section 5 |
+| Built for 50 people | D-1271 |
+| Rounding, "<1", the exact number in the details | [Views.md](v6-modules/Views.md), "Rules for every screen" (3744) |
+| No fact only on hover; hover says where a number comes from | [ui-language.md](ui-language.md) sections 5 and 11 |
+| One view without scrolling; lists may, pages don't. The exceptions are in section 2 | [ui-language.md](ui-language.md) section 11 |
+| A paper page, a dark see-through fort | [ui-language.md](ui-language.md) section 1; (2722) |
+| One set of buttons, one paper, one unit list, the finished building icons, any good's icon opens its popup, a page leads to its screen | [For every screen](concept-art.md#for-every-screen-notes-for-the-v6-implementor) |
+| No text in a picture, no turned text, contrast, sizes | [ui-language.md](ui-language.md) section 1 |
+| Rarity, goods' borders, tier colours | [ui-language.md](ui-language.md), "Rarity" |
+| Wording | [ui-language.md](ui-language.md) section 4 |
+| Dragging | [Dragging a unit](concept-art.md#dragging-a-unit-notes-for-the-v6-implementor) |
+| Painted paper stands still, no particles on it | (3822) |
+| The sound of a press, an opening, a stamp | [sound.md](sound.md), Part A |
+| Nothing says why somebody should do something | [Views.md](v6-modules/Views.md) |
+
+**Pointer and keys** *(Claude's where no point is given)*
+
+| | Does |
+|---|---|
+| Press | picks, opens, or lifts a person where people can be put; the next press puts them down (3286) |
+| Drag | the same in one move. **Everything that can be dragged can also be done with presses** |
+| Right-click on a face | that person's page, from any screen (D-0545). While something is held: puts it back |
+| Wheel | the fort: near and far; a list: scrolls |
+| Escape | puts back what is held; else closes the top thing; else the menu |
+| Enter | the page's main step: End Week on "End the week?", the harmless button in a dialog |
+| Arrow keys | the next person on a unit's page and in lists; the next picture in the Journal |
+| Space or a press in a scene | skips the step |
+
+**Asking before, undoing after.** A question comes only before what is lost for good (the list is at "The general dialog"). All else is taken back by the command beside it: `Stay`, `BringBack`, `Keep`, `KeepHome`, `KeepGoods`, `UndoTurnAway`, `TakeOffJob`. There is no general undo.
+
+**What is not in the state:** what is open, picked, held, filtered; the Market's basket; the pupil and teacher before Start; the item in hand; the sound just heard.
+
+## 5. The text game
+
+**One general way** *(Claude's)*
+
+1. **A screen's name opens it,** with what the app would pass: `quest-board`, `squad 412`, `unit Ann skills`. A page of the text game asks the session for the same view value as the picture game.
+2. **One printer for all views.** It walks through the value: a heading, a line a fact, a table for a list. A new field of a view is therefore printed without new code. A page has code of its own only to put its lines in a better order.
+3. **Under it the buttons, numbered:** each command the view gives, its price, and if it can't be pressed the reason. The number sends exactly that command; a command can also be typed whole.
+4. **A preview is a word before it:** `if GiveJob Ann Smithy` prints what would change, from `If`, as dragging does.
+5. **After a command** come the facts it told, one a line, then the page again.
+6. **Numbers are rounded as on the screen;** `exact` prints them whole, for tests.
+
+| Exception | In the text game |
+|---|---|
+| Played scenes: leaving, mid-quest, homecoming, reveal, new tier | their facts as lines, in the order the playback would play them; `log` prints every blow |
+| A slow answer | the page waits for it; `now` prints the old one with "being worked out" |
+| Fort, map, tree | tables: places by floor and column, points, buildings by family with what opens them |
+| Dragging | the list of all places with what each says about this person, best first |
+| Painting tiles | `Paint` with a list of tiles |
+| Long lists | whole, not in pages; filters and sorting are words after the name |
+| Pictures, sounds, colours, animations | the picture's or sound's key; nothing else |
+| Basket, lesson before Start, item in hand | built up by the words typed; nothing to open |
+| Menu, saves, AI credit, Options | lines from the session; buying credit isn't possible there |
+
+**Two checks** *(Claude's)*: every command of all-words.md is offered as a button by at least one page; every view can be printed on the starting fort and on the full fort.
+
+## 6. Holes
+
+Found by going through every command of [all-words.md](v6-modules/all-words.md), every row of [Views.md](v6-modules/Views.md), and every picture and note of [concept-art.md](concept-art.md). All mends are *Claude's*.
+
+### A. On an accepted picture, but no command or view gave it
+
+Nineteen, all mended on 31 December on the owners' pages ([v6-modules](v6-modules/README.md), [v6-foundations.md](v6-foundations.md) section 6). The one to know: the squad's green button **Send** only plays the leaving; the command that puts somebody into a place is `Seat`.
+
+### B. Commands that no accepted picture shows
+
+Each goes where Views has it. "No picture needed": it is made of Kit pieces and follows the page it stands on.
+
+| Command | Where it stands | How it looks |
+|---|---|---|
+| `Undo` | a bought toggle that holds Prestige, on Upgrades and on its plate; the Prestige menu's "in use" leads there | the plate shows its Prestige with a small arrow back; undone it is "for sale" at 0 gold |
+| `RaiseGoldLevel` | Upgrades, a row under the tiers | an upgrade tile with its number and next price |
+| `BuyAuto`, `SetAuto`, `AutoMay`, `MakeUntil`, `LowerLimit`, `Priority` | the Tiles sheet's button Auto | the goods' row grows a check, then number, limit, one to three; no art needed (2872) |
+| `Paint`, `BuyTile`, `BuyTiles` | the Tiles sheet | goods as brushes; a tile with its price; no art needed (2872) |
+| `Demolish`, `ClosePlace` | Build layer, with a room or an empty place picked | a small button beside the question, asked in red (3737) |
+| `AddRoom` | Build layer: the Dormitory and the Prison stay on the shelf, with "another room" | the same sign with a number |
+| `WriteSelf`: orientation, body type, life story, way of speaking (3996) | New company, the pages You and the last one | a button "Change" under the avatar's card opens Character's Story and Voice, all free |
+| `Flip` | Decorate | a small button beside the name of the piece in hand (3794) |
+| `ShowNewestEpithet` | the epithet list on Character | its first row: "Always the newest" |
+| `AskVoice` | Character, Voice, in Edit | a button with its price, as the one that paints (C43); the new clips beside the old |
+| `MoveStair` | Decorate | a stair is picked up like a decoration |
+| `PutOnCombinator` | the Warehouse's bench: a press on an empty place | the relic list as a panel |
+| `HandOver` of a relic | the side quest's drawer | relic rows in place of people |
+| `SetWish` | the notice on the Recruit building and the Captive Market | the picker's own signs for skill, people, gender; one of each lit |
+| `LetGo`, `Stay` on a captive; `Dismiss`, `Stay` on a merc | the button turns into the other, with the stamp | as on Who stays |
+| `ChooseLoveInterest`, `Propose`, `ForgetLoveInterest` | a merc's page, one button in one place | "Love Interest", then "Propose" with why not; a small heart when chosen |
+| `SetTryForAChild` | the avatar's Character page | one of its switches (4009) |
+| `SetOrientations`, `SetShownPeople` | Options | rows: five steps each; two switches |
+| `SetFlag`, `NameCompany` later | Options, "Company" | the page of the new company as a dialog |
+| `Drop` | Character, while something is drawn | "Stop" beside the progress |
+| `Answer` | none: only the session sends it | |
+
+### C. What the game tells, and no screen has a place for it
+
+| Told | Where it goes |
+|---|---|
+| `TreatmentUnpaid`, `ToggleStarved`, `TileStarved` | the building's red plate next week, and the goods running out on the report |
+| `RequestLapsed`, `RequestLetGo`, `UnitTiredOfWaiting`, `LessonWaited`, `ConversionWaits` | *needs a place:* the report's right side, one small line each under its group; first left out when it is full. End the week? warns of the first two before |
+| `ChildLost`: nobody is left a child away could come home to | *needs a place and words:* Records keeps it in `History`, but no small news and no screen says it |
+| `MarketShuts`, `MarketOpens`, `SeasonTurned` | the season's sign on the top bar; End the week?'s next event |
+| `EventEffectOver`, `RelationEnded`, `PrestigeShort` | the top bar (Prestige in red); the Embassy; nothing for an event's effect, which shows its last week where it works |
+| what works now from an event of some weeks: a need used up slower, a building that makes more | *no screen lists it.* A small sign beside the thing it changes, and in that number's why-list |
+| `RelationBegan`, wars and alliances of the factions | the newspaper; then a small sign at both pennants on the Embassy (the seven signs are drawn: E-0670, group Factions), with the weeks left on the opened faction |
+| the seven things that lie on quests for some weeks (Quests' `ConditionsNow`) | a small badge on the notice and a banner as the quest starts; five of the seven badges are still to draw ([Quests](v6-modules/Quests.md) part 12) |
+| pregnant, child away, off quests ([family.md](family.md)) | a line under the name on the unit's page and row, as "in a lesson, 2 weeks"; the squad picker's reason |
+
+### D. Screens nobody has drawn
+
+**They follow an accepted one; no concept picture first** (3308: nothing more was wanted):
+
+| Screen | Follows |
+|---|---|
+| Recruit building, Captive Market | the building frame; sheet: the notice at the top, toggles, who came lately; the button to Fortune |
+| Contracts Office | the building frame; sheet: requests as on the quest board, who is lent, the button to it |
+| Reliquary | the Prestige buildings' sum sheet: what all relics gain, then who wears one |
+| Discipline Yard, Captive Yard, Thrall Mess | the Tavern's sheet, with Terror for Morale |
+| Common Room, Bathhouse, Laundry, Mess Hall; ten Prestige buildings; Pillory Hall, Watchtower | Tavern; Museum; Torture Chamber |
+| Upgrades of the others | the Farm's and the Tavern's |
+| Quest: paused, log, an enemy's card, Skip battle | the mid-quest screen; the log a sheet at the left; the card a small paper as the good's popup |
+| A lost quest's end | quest complete without celebration; no picture (2389) |
+| Quest board with no card or no quest picked; way back | empty planks as on `screens/quest-3-early-board`; the reveal's back arrow |
+| First week of a new game's report and paper | the quiet ones |
+| Saving, loading a game, waiting for an answer | the "Working" piece on the picture of the fort |
+| "Nobody can work there" | the red line at the picked building's price |
+| Data view's other four | the first with another number |
+| Rooms' shading: whole, borders, off (C48) | three buttons in Options |
+| Credits, version, licences | a list in the general dialog, from the title |
+| An AI answer that was refused or failed | the general dialog in gold; the old look stays |
+
+**A concept picture comes first:** none for release day. **After Early Access** (3937): talking with a unit, bedrooms, an ending, Prestige tiers past 20 (no paper yet), more scenarios, the AI's painting of the fort.
+
+### E. Where pages disagree
+
+| | | Taken here |
+|---|---|---|
+| E1 | **Who likes whom:** v6-rules and Views have it on the unit's page (3845); v6-todo C45 has it after Early Access (3937, a reading of "all the C stuff") | Question 1. Until then a plain popup: rows of the unit list, partner, family, then by strength |
+| E2 | The full fort has "all tiles bought", but there is no last tile (2165) | 36 a building, as drawn |
+| E3 | "End Week always works" ([concept-art.md](concept-art.md)) but over the manpower limit it waits (1121, 1763) | it waits |
+| E4 | 122 goods on the full goods list's notes; the data have 121 | 121 |
+| E5 | The lootbox notes open chests from a list in the Warehouse; they wait and open on Fortune (2956), without a Warehouse (3845) | Fortune |
+| E6 | [family.md](family.md) reckons a child's times with v5's year of 12 weeks; v6 has 16 (2001) | the weeks as they stand there, until the designer answers ([Relations.md](v6-modules/Relations.md) part 13) |
+| E7 | The pictures of `screens/start-2-roll` and `screens/start-3-create` offer less than 3996 allows (v6-todo C53) | both have "Change", which opens the page Story of Character for the avatar, with the fields of `WriteSelf` |
+| E8 | The pictures of the old papers have twelve weeks, the Roster's strips are the pale ones, some buttons are black, building signs are made up | the notes win over the pictures |
+
+### F. Checked and whole
+
+Every command not named above has its button or its press in the notes of an accepted picture *(checked against the notes; the pictures themselves were not opened)*. Every row of Views has an entry in section 2, and every accepted screen of concept-art.md has a row in Views.
+
+## 7. Questions for the designer
+
+1. **Who likes whom:** in the first release or after it? *Proposed:* in it, as a plain list that opens from the unit's page. Friendships decide weddings and moods from the first day, and the player's own marriage needs "friends" to be seen. It is one popup of rows we already have.
+
+*Settled (Claude's):* what an event does for some weeks stays in sight as a small sign beside the number it changes, with the weeks left; no list.
