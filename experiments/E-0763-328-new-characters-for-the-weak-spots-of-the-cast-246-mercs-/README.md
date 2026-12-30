@@ -30,16 +30,17 @@ Four of the 328, drawn before the table is approved, on the designer's word: `pi
 
 ## Result
 
-The table is whole (30 December 2026), on the tab "New characters" of https://claude.ai/artifact/EEmRMet3cKyGhQWk6X99aH, waiting for the designer's yes.
+The table is whole (30 December 2026), on the tab "New characters" of https://claude.ai/artifact/EEmRMet3cKyGhQWk6X99aH, approved (point 4023) on condition that mix and variety hold; the checks after that yes are in here.
 
 - **Bodies:** exactly the plan. Men (187): hunk 65, bara 59, beefy 14, burly 14, lean 14, slender 9, mature 8, chubby 4. Women (141): curvy 52, slender 38, voluptuous 32, toned 13, thick 2, plump 2, muscular 1, mature 1.
-- **Variety:** the first read across the nine races named 111 lines and the second 34; all were rewritten, and nobody read the 34 again. No weapon or tool twice, no colour scheme too near. Two dike builders were found by hand.
+- **Variety:** reads across the nine races named 111 lines, then 34, 19 and 12, all rewritten; 12 more pairs were picked by hand from the full list of the fourth read, because the rule passes over pairs in which nobody has just changed. The fifth read, over everybody, named 11: three real ones mended by name, eight loose likenesses left (two proud ladies, two tired guards). Reads do not end at none: each new person can resemble somebody among some 3,200. No weapon or tool twice, no colour scheme too near.
+- **The mix against the finished cast (`mix.py`):** clothes within a few points everywhere; heritage, skin, dress, beards, hair of the furry men and marks near their targets; restraints none 19, very light 14, light 14, middle 18, heavy 17 of 82 (very light was 2 before it was mended). Families lean to what the cast lacked, but the whole merc cast hardly moves (ojou-sama 3.6% to 4.0%). Women with black hair 11% against 23% in the finished cast; no target says how many, and the whole cast stays at about 22%.
 - **Whom they suit:** personalities that nobody in the group suits: 41% to 26% in the 246 merc groups, 65% to 41% in the 82 thrall groups.
-- **Does each show its own personality?** The grader gave all 328 its top mark, which proves little: it is told a thrall's disposition ("Drawn as ..."), and the question suggests its answer. So `new.py blind`: a reader without the label picks from the whole list. With the sentence: first guess right for 327 of 328, but the sentences were written from that list's own words. With face and clothes only, as in a picture (`blind look`): 73 of 82 new thralls and 193 of 246 new mercs; finished thralls 52 of 82. Of the 16 whose personality was not among the three guesses, all were read as one that also suits them. One reading each; finished mercs have no single archetype to compare with.
+- **Does each show its own personality?** The grader gave all 328 its top mark, which proves little: it is told a thrall's disposition ("Drawn as ..."), and the question suggests its answer. So `new.py blind`: a reader without the label picks from the whole list. With the sentence: first guess right for 327 of 328, but the sentences were written from that list's own words. With face and clothes only, as in a picture (`blind look`): 75 of 82 new thralls and 190 of 246 new mercs; finished thralls 52 of 82. In the first round all 16 whose personality was not among the three guesses were read as one that also suits them; three lines changed after the last round. One reading each; finished mercs have no single archetype to compare with.
 - **A trap:** `likes.py grade` says `from llm import ask`; loaded beside the unit table it gets E-0553's `llm.py`. `new.py` hands it its own.
 
 ## Verdict
 
 ## Next
 
-1. The designer's yes to the table. 2. The rows written out in full, into the tables. 3. The list of the 91 bara, beefy, burly and chubby men with their full texts, for the designer's own bulge work. 4. The art concepts, shown; then the drawing.
+1. Done: the designer's yes to the table. 2. The rows written out in full, into the tables. 3. The list of the 91 bara, beefy, burly and chubby men with their full texts, for the designer's own bulge work. 4. The art concepts, shown; then the drawing.
