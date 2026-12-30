@@ -7,7 +7,7 @@
 | **What** | buttons, menus, boxes, rewards, the paper, the week | people, enemies, curios, rooms, places, decorations, lands |
 | **How many sounds** | one small set, the same everywhere | two shared pools, ambience and effects, as many as the content needs |
 | **Who picks** | done, mostly the designer, by ear | Opus, for every single thing, in one pass |
-| **State** | nothing to plan; a new screen takes from the set | the system, the lists and the picks for all content are done; **the recordings are being made** (v6-todo B40) |
+| **State** | nothing to plan; a new screen takes from the set | the system, the lists and the picks for all content are done; **all 463 recordings are made** (assets `v6/sound`; unheard) |
 
 **v6 coder:** read this page for what to build, then the [v6 sound guide](../../v6/tools/sound/README.md) for the data, the files and Godot. Names in `code` are sounds in `sounds.json` (`step-<ground>` stands for one sound a word). Lines marked *Claude's* are not the designer's rulings.
 
@@ -187,7 +187,7 @@ The designer's order (point 3925):
 2. **The full list** (*done, "The finished lists" below*), by reading the poses that exist: Opus at low effort picks each sound by its plain name from the list so far, or writes "new: " and a name when none fits. New names that mean the same are joined; the list grows as more is read.
 3. **The prompt that writes poses picks the sounds too,** in the same answer, for every pose to come, offline and in the game. **The game checks every name against the finished list** (point 3934): exact, else the near spelling, else the table of joined names from the full reading; what is left becomes a plain sound that suits the weapon, or silence for work. Code only, no second AI call.
 4. **The existing pose tables get their sounds afterwards.** Then curios, rooms, places, decorations and lands the same way. Not the faction homes, and no walking sound for enemies: they never walk (point 3933). **Done, 30 December:** the picks of the full reading are data by id, one file a kind (people, enemies, envoys, curios, quest rooms, places, fort rooms, decorations, lands), in E-0758 [`sounds/`](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/sounds), not copied into the tables: `fill.py` writes them, takes in the new people's answers from their rows, and checks every name against the lists (none unknown). v6 joins them to the content by id.
-5. **Have, find or make** each recording: from our own library, else built from others or with code, else on one list the designer downloads. They trust the choice and don't listen first (point 3961); Claude checks by an ear model and by measure (E-0758 `cut.py`).
+5. **Have, find or make** each recording: from our own library, else built from others or with code, else on one list the designer downloads. They trust the choice and don't listen first (point 3961); Claude checks by an ear model and by measure (E-0758 `cut.py`). **Done, 30 December, all 463:** the assets repo's `v6/sound/`, the table `sounds.json` there (name → files, `plays`, `loop`, licences); the build check is E-0758 `store.py check`: every listed name has its files, every file a licence. **The game's credits name** Joseph Sardin, BigSoundBank.com, and the National Park Service: both ask for it.
 
 **Example** (the wishes are *Claude's*):
 
@@ -234,7 +234,7 @@ The designer, point 3913: what exists gets its sounds afterwards, and from then 
 | Prompt | Asks for sounds today | After the pass |
 |---|---|---|
 | **New mercs and thralls,** offline and in play: the writer of their poses | yes, `pose-sounds.md` (E-0758) | stays |
-| **People and enemies that exist,** from the texts of their pictures: `columns.md`, `columns.py` (E-0738) | yes, from 45 words | its two sound columns leave; their sounds come from the full reading (B40 step 4) |
+| **People and enemies that exist,** from the texts of their pictures: `columns.md`, `columns.py` (E-0738) | yes, from 45 words | its two sound columns leave; their sounds come from the full reading (E-0758 `sounds/`). *To do once folder 4's enemy run has ended* |
 | **Rooms, curios and other things,** from their texts: `mark.py` (E-0744), `places.py` (E-0741) | no | the question is added, with both pools as its lists |
 | **Where an effect sits,** from the picture | no | stays without: a sound has no place in the picture |
 
@@ -479,7 +479,7 @@ The people's work was labelled the same way by one AI (E-0729 `label_work.py`; `
 
 ## Still open
 
-- **The recordings,** about 460 with the attack's layers (v6-todo B40, step 6).
+- **The recordings are unheard:** Claude chose them by name, by an ear model and by measure. First to listen for in play: the elephant, the lockpick, the bow string, a knife through rope or something soft (how to change one: E-0758 README "Next").
 - **Every moment that needs a sound,** 881 of them, interface and content apart, with what we have to listen to: https://claude.ai/artifact/NPi2mm6FmUbRP1L5c5mNq5 (E-0757).
 - **Nobody has judged the quest and fight sounds in play yet.** The designer is playing v5 and gives feedback if something is off (2026-12-22). Changes are made in v5 first, then carried to v6 by the export.
 - **Nobody has heard the opening's and the fort's sounds in the game yet**: Claude chose them by name and by measuring, and cannot hear. v5 has neither. One that sounds wrong is changed in E-0729 (`final.py`, `mix_work.py`), then exported.

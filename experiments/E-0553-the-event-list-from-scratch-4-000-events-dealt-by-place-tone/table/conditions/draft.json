@@ -1,0 +1,130 @@
+[
+ {
+  "key": "moon",
+  "row": "Blood Moon",
+  "star": 2,
+  "side": "bad",
+  "cards": [
+   {
+    "v": 1,
+    "who": "men only",
+    "title": "Howling on All Sides",
+    "text": "A Blood Moon rose last night, and every monster and bandit in the land grows fierce under it. The men on our wall heard howling from all sides until morning. Every quest is harder this week, and clients pay more."
+   },
+   {
+    "v": 2,
+    "who": "women only",
+    "title": "One Wolf at the Gate",
+    "text": "A Blood Moon hangs over the land, and everything wild is stronger under it. Last night a single wolf came at our gate, and four of our women could hardly drive it off. Every quest is harder this week, and clients pay more."
+   },
+   {
+    "v": 3,
+    "who": "men × women",
+    "title": "The Old Hunter Wants a Bed",
+    "text": "An old hunter who is afraid of nothing knocked at our gate last night and asked for a bed. There is a Blood Moon, he told the guard, and every beast and robber is wild. She let him in. Every quest is harder this week, and pays more."
+   },
+   {
+    "v": 4,
+    "who": "women × men",
+    "title": "She Stopped Haggling",
+    "text": "A merchant had haggled with our captain for days to get a quest done cheaply. Then the Blood Moon rose, and it makes every robber and monster fiercer. This morning she agreed to his price, and added to it. Every quest is harder this week, and pays more."
+   }
+  ]
+ },
+ {
+  "key": "fog",
+  "row": "Dread Fog",
+  "star": 2,
+  "side": "bad",
+  "cards": [
+   {
+    "v": 1,
+    "who": "men only",
+    "title": "Carried Back from the Well",
+    "text": "The Dread Fog has crept over the land, and it makes everybody who walks through it weak. Two men went out to the well this morning, and had to be carried back. Our squad will be worn out before any fight, so clients pay double."
+   },
+   {
+    "v": 2,
+    "who": "women only",
+    "title": "Two Women, One Sword",
+    "text": "The Dread Fog came over our wall this morning, and it takes the strength out of everybody. At training, two of our women had to hold up one sword together. Our squad will be worn out before any fight this week, so clients pay double."
+   },
+   {
+    "v": 3,
+    "who": "men × women",
+    "title": "Nothing Wrong with Him",
+    "text": "A messenger rode through the Dread Fog for a day, and fell off his horse at our gate. Our healer looked him over. She found no wound on him, only that the fog had taken all his strength. It will do the same to our squad, so clients pay double."
+   },
+   {
+    "v": 4,
+    "who": "women × men",
+    "title": "Five Companies Said No",
+    "text": "The Dread Fog is over the land, and it wears out everybody who walks through it. A merchant asked five companies for help, and all of them said no. Our captain said yes. His squad will be worn out before any fight, so she pays him double, like every client this week."
+   }
+  ]
+ },
+ {
+  "key": "danger",
+  "row": "A land in danger",
+  "star": 2,
+  "side": "bad",
+  "cards": [
+   {
+    "v": 1,
+    "who": "men only",
+    "title": "The Guards Went Home",
+    "text": "A lord in {land} had not paid his guards for months. This week the men hung up their spears and went home. Every robber and monster there has grown bold, so quests in that land are harder, and pay more."
+   },
+   {
+    "v": 2,
+    "who": "women only",
+    "title": "The Castle Was Empty",
+    "text": "An old countess in {land} moved in with her sister, and her maids forgot to lock the castle. A band of robber women found the gate open, and now they rob the whole land from behind its walls. Quests there are harder this week, and pay more."
+   },
+   {
+    "v": 3,
+    "who": "men × women",
+    "title": "A Very Polite Customer",
+    "text": "An old armourer in {land} sold every sword he had to one very polite lady, and was proud of the price. She was buying them for the robbers. They are all well armed now, so quests there are harder this week, and pay more."
+   },
+   {
+    "v": 4,
+    "who": "women × men",
+    "title": "The Song About a Treasure",
+    "text": "A singer in {land} made up a song about a buried treasure. She only wanted to cheer up an old man at the inn. Now robbers from three countries have come to dig for it. Quests there are harder this week, and pay more."
+   }
+  ]
+ },
+ {
+  "key": "boon",
+  "row": "A land's good week",
+  "star": 2,
+  "side": "good",
+  "cards": [
+   {
+    "v": 1,
+    "who": "men only",
+    "title": "The Tax Man Counted Wrong",
+    "text": "The tax collector in {land} had counted wrong for years, and this week he had to give the money back. The men there can pay for help at last. Quests in that land pay more this week."
+   },
+   {
+    "v": 2,
+    "who": "women only",
+    "title": "Before the Queen Comes",
+    "text": "A queen is going to travel through {land}, and her ladies do not want her to meet a single robber or monster on the way. They are adding their own gold to every reward. Quests there pay more this week."
+   },
+   {
+    "v": 3,
+    "who": "men × women",
+    "title": "The Miser and the Robbers",
+    "text": "The worst miser in {land} has died. A robber once took a coin from him, and he never got over it. So he left all his gold to pay for mercs, and his niece is handing it out. Quests there pay more this week."
+   },
+   {
+    "v": 4,
+    "who": "women × men",
+    "title": "The Princess Lost Her Shoes",
+    "text": "Robbers in {land} stopped a princess on the road and took everything, even her shoes. Her father told her to forget it. She is adding her own gold to every reward in that land instead. Quests there pay more this week."
+   }
+  ]
+ }
+]

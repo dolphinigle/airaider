@@ -63,7 +63,7 @@ Every week the newspaper brings one kind of news: what must come (raiders, debt 
 
 | Effect | Whose `Stat` | Limits |
 |---|---|---|
-| a building's output | Work's `GoodsMade`, whom = the building; at a building that makes no goods its `Effectiveness` | never below −100% or above +300% |
+| a building's output | Work's `OutputTimes`, whom = the building: any building where people work (a farm, the Embassy, the Inn ...). It multiplies what comes out after Effectiveness; it is never added to Effectiveness (D-1103 point 3985) | never below −100% or above +300% |
 | somebody's work | Work's `UnitWork`, whom = one, two, mercs, thralls, squad, guards, everybody | the same |
 | a need free, slower, faster | Needs' `Takes`, whom = mercs or thralls; free: Needs' `MeetFree` | not below 0 |
 | a quest's pay; stronger foes for more pay | Quests' `QuestGold`; `FoeHp` and `Reward` | the card is dealt with it |
@@ -134,7 +134,7 @@ A story: who it is written for (men, women, both; `A` and `B` a man or a woman),
 | Word in the list | Does | Word in v6, and its owner |
 |---|---|---|
 | `good` 2,538, `gold` 503 | up or down; one named good | Stock `Gain`, `TakeUpTo` |
-| `work` 679, `output` 101 | a week's work or output, up or down | own `BonusForAWhile` on Work's `UnitWork`, `GoodsMade` or `Effectiveness` |
+| `work` 679, `output` 101 | a week's work or output, up or down | own `BonusForAWhile` on Work's `UnitWork` or `OutputTimes` |
 | `need` 230 | free, faster, slower | Needs `MeetFree`; own `BonusForAWhile` on Needs' `Takes` |
 | `morale` 453, `terror` 161 | a mood for one, both, mercs, thralls, squad | Needs `GiveMood` |
 | `bond` 203 | become friends, lovers, rivals | Relations `BecomeTied` |
@@ -142,6 +142,8 @@ A story: who it is written for (men, women, both; `A` and `B` a man or a woman),
 | `recruit` 126, `captive` 98, `relic` 66, `lootbox` 71 | one, unopened | Finds `AddCovered` |
 | `skill_item` 37, `potion` 31 | one | Items `GiveItem` |
 | `quest_pay` 126, `quest_harder` 8 | this week's quest | own `BonusForAWhile` on Quests' `QuestGold`; on `FoeHp` and `Reward` |
+| `quests_harder`, `quests_weary` (new, point 3971) | all quests: foes +40%, pay +40%; the squad starts at half health, pay +100% | own `BonusForAWhile` on Quests' `FoeHp`, `StartHp`, `Reward` |
+| `land_harder`, `land_pay` (new, point 3971) | quests in one land, which the game picks and the text names as `{land}`: foes +25%, pay +25%; gold +40% | the same on that land's cards; Quests `EnsureLand` |
 | `extra_quest` 82, `raid_quest` 10 | a card beside the board, with a sure reward; a raid's card | Quests `AddCard`, Trade `AddRequest` |
 | `favour` 103, `blueprint` 23, `may_raid` 3 | one faction, any, the country's, all nine | Factions `AddFavour`, `GiveFirst` |
 | `escape` 8 | `A` is gone, a card to catch them | own `Escape` |
@@ -222,7 +224,7 @@ Morale is worth nothing in rule 11's sense (events.md, rows 36 to 38). An unopen
 1. **"On a loan" can't be true when events come** (5 rows). Loans end with the old week, and the new week's aren't given yet. *Smallest mend:* these five ask who was lent out in the week that ended, and Work keeps last week's `Duty` rows one week longer.
 2. **"High spirits" has no measure** (6 rows). No source says from which Morale or Terror on. *Smallest mend:* one number in Needs, set with the texts of those events.
 3. **"This week's quest has stronger foes and pays more" has no size** (8 rows): rule 12 has none, and no source either. To be set at the balancing.
-4. **No event brings Blood Moon, Dread Fog or a land's danger or boon** ([Quests.md](Quests.md) part 12), though they have pictures.
+4. **No event brings Blood Moon, Dread Fog or a land's danger or boon** ([Quests.md](Quests.md) part 12), though they have pictures. *Being mended (point 3971): one event each is written, and the effects have their words in part 9.*
 5. **The 12 "the raid hit us" stories mostly take gold; some take meat, bread, furniture or armaments.** The rule takes gold only. Mend *(Claude's)*: such a story takes goods of the same worth first, the rest in gold.
 6. **There is no story for a lost fight against debt collectors,** and the raid's stories speak of "this week" while the card stands four. To the todo of the texts.
 

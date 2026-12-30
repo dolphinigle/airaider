@@ -32,7 +32,7 @@ The design of every event: what writes its words, how one is valued against the 
 
 1. **MUST: everything due this week is shown, and nothing else.** Two at once are both shown, side by side and equally large, and every MUST story carries a red BREAKING stamp, also alone (points 3511, 3519). They never wait. Raiders are coming, the raid hit us, a faction comes to collect, a captive or thrall escapes.
 2. **QUEUED: the first in the queue is shown, one a week.** The rest wait. A building opens, the Embassy opens, a new Prestige tier, a faction's first times (favour, blueprint, recruit, gift), a faction may start raiding us, everything about a conflict or an alliance between factions (brewing, start, end), and the first time ever for each epithet.
-3. **RANDOM: only now is the roll made** (its chance and shares: "The values" above). Most events are these: 5,316 of the list.
+3. **RANDOM: only now is the roll made** (its chance and shares: "The values" above). Most events are these: 6,103 of the list. After the star and the side, every event whose trigger is met is equally likely, except that outliers carry a lower weight in the event table: goods, gained or lost, come to 25% of the good (bad) events of every star, and no other effect passes its limit (25% at 1★, 20% at 2★, 15% from 3★ up). No reward is rolled (D-1103 point 3984; the limits: point 3979).
 
 **MINOR news stands outside this:** as many a week as happen, in the newspaper's left column ("The small news" in Part 2).
 
@@ -167,9 +167,9 @@ V is in WP. Values at the four tier middles where the paper has the inputs. A pe
 
 | # | Reward (or penalty) | Value V (WP) | T1 / T2 / T3 / T4 | Note |
 |---|---|---|---|---|
-| 1 | **Goods** (qty of one good) | qty × the good's value | — | balance.json's values; a Windfall Cart is 1.5 × M today (3.1 / 9.8 / 20.6 / 43.9) |
+| 1 | **Goods** (qty of one good) | qty × the good's value | — | **not for new events, if at all possible, gained or lost** (D-1103 point 3983); balance.json's values; a Windfall Cart is 1.5 × M today (3.1 / 9.8 / 20.6 / 43.9) |
 | 2 | **Gold** g | g ÷ 10 | — | WP_TO_GOLD |
-| 3 | **A building's output ±x%**, n weeks | x × B × n | 1% of B: 0.02 / 0.05 / 0.12 / 0.37 | its own week for a building off the row |
+| 3 | **A building's output ±x%**, n weeks (multiplies the output after Effectiveness, at any building where people work: point 3985) | x × B × n | 1% of B: 0.02 / 0.05 / 0.12 / 0.37 | its own week for a building off the row |
 | 4 | **A building's Effectiveness ±x points**, n weeks | B × x ÷ (1 + E) × n | +10 pts: 0.17 / 0.38 / 0.67 / 1.26 | E multiplies the base |
 | 5 | **One unit's work ±x%**, n weeks | x × M × n (0 if it works no Job) | +10%: 0.21 / 0.65 / 1.37 / 2.93 | "+10% effectiveness by <merc>" |
 | 6 | **A group's work ±x%** (everyone at one building, one race, the newcomers) | x × M × the units it touches | — | the cast can be one unit or many |
@@ -178,8 +178,10 @@ V is in WP. Values at the four tier middles where the paper has the inputs. A pe
 | 9 | **A good's use ±x%** (one item, not the whole need) | x × that item's week of goods | — | finer than a whole need |
 | 10 | **The weekly quest's gold ±x%** | x × the quest's gold part | — | the gold half of R43's loot (the loot block's "Gold") |
 | 11 | **The weekly quest's rewards ±x%** (loot budget) | x × the loot part | +10%: 0.26 / 2.5 / 8.6 / 40.1 | loot block, at Lv 3 / 9 / 14 / 19 |
-| 12 | **Quest foes ±x% with rewards ±x%** | 0 answered; −Q if it keeps the squad home | — | R117 |
-| 13 | **The squad starts at s HP** (Dread Fog) | priced by its pay rise, as R117 | — | |
+| 12 | **All quests: foes +x% and rewards +x%** (Blood Moon: +40% both) | 0 answered; −Q if it keeps the squad home | — | R117; 2★ bad (D-1103 point 3974), a 5★ lasts 4 weeks |
+| 13 | **All quests: the squad starts at half health, rewards +100%** (Dread Fog) | priced by its pay rise, as R117 | — | 2★ bad (point 3974), a 5★ lasts 4 weeks |
+| 41 | **A land in danger: quests in one land, foes +25% and rewards +25%** | as row 12, for that land's cards | — | 2★ bad (point 3971); the board surely has a card there (point 1012) |
+| 42 | **A land's good week: quests in one land, gold +40%** | x × the quest's gold part, if the squad goes there | — | 2★ good (point 3971); the board surely has a card there; 40% as every 2★ rise of a quest's gold (*Claude's;* it was 25% at 1½★) |
 | 14 | **A free Healing potion** at star s | its gold ÷ 10: 2 / 7.4 / 28 / 105 / 394 at 1-5★ | the tier's own star (mine: the star a down deals on the weekly quest): T1 1½★ 3.8 (35% of C), T2 3★ 28 (33%), T3 3½★ 54 (19%), T4 4½★ 204 (24%) | at the tier's top star a potion is a 5★ event; a common potion event gives a potion two or three stars below |
 | 15 | **A free Skill XP item** | its R66 value (the easy reward at its level × the form's scale: Specific 3.39, Random 4.41, Generic 2.46) | from the loot tables | |
 | 16 | **Raise / Add / Annul a skill, Reroll an attack, Attribute trade** | their R66 item value | from Lv 11 / 16 | permanent gains: allowed as gifts (like an Unknown) |

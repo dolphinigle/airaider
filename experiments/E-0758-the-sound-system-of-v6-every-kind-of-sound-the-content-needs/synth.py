@@ -58,3 +58,15 @@ def coo(d):
             t = np.arange(int(L * SR)) / SR; h = f * f0 * (1 + .10 * np.sin(np.pi * t / L)); ph = 2 * np.pi * np.cumsum(h) / SR; roll = 1 - .55 * (.5 + .5 * np.sin(2 * np.pi * 27 * t)) if L > .5 else 1
             _lay(n, at + p, v * a * np.sin(np.pi * t / L)**.7 * roll * (np.sin(ph) + .22 * np.sin(2 * ph) + .06 * np.sin(3 * ph) + .05 * g.standard_normal(len(t))), y); p += L + .05
     return y
+def sung(d):
+    """a small choir of real voices: six long notes sung by one man (BigSoundBank 3033 to 3038), his whistled overtones taken off, many of him a little apart, on four slow chords of our own"""
+    import cut
+    g = np.random.default_rng(5); n = int(d * SR); y = np.zeros(n); q = d / 4; V = {}; P = {48: ('3033', 129.7), 50: ('3034', 149.1), 52: ('3035', 166.7), 53: ('3036', 173.3), 55: ('3037', 192.0), 57: ('3038', 216.2)}
+    for m, (k, f) in P.items(): x = cut.raw(cut.pick('by-hand/' + k)[0]); x = cut.band(x, 90, 1000)[:, 0]; V[m] = (x / np.sqrt((x**2).mean()), f)
+    for i, C in enumerate([(50, 53, 57, 62), (48, 52, 55, 60), (46, 53, 57, 58), (45, 52, 57, 60)]):
+        for m in C:
+            b = min(V, key=lambda z: abs(z - m) if abs(z - m) < 6 else 99); x, f = V[b]
+            for _ in range(4):
+                L = q + 1.5; r = 440 * 2**((m - 69) / 12) / f * 2**(g.normal(0, 9) / 1200); k = int(L * SR); a = g.uniform(2, max(2.1, len(x) / SR - L * r - 1)); p = a * SR + np.arange(k) * r; p = p[p < len(x) - 1]; t = np.arange(len(p)) / SR
+                z = np.interp(p, np.arange(len(x)), x); z /= np.sqrt(np.convolve(z**2, np.ones(4800) / 4800, 'same')) + .15; _lay(n, i * q + g.uniform(0, .2), z * np.minimum(1, t / 1.0) * np.minimum(1, (t[-1] - t) / 1.4) * (.7 if m > 57 else 1), y)
+    return y

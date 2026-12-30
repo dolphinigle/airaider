@@ -1,5 +1,5 @@
-"""The pilot of 20 (pilot.py 20, seed 5), each beside a splash of the same background, gender and merc/captive: python3 page8.py -> raw/page8/"""
-import html, os, re, subprocess
+"""The pilot of 20 (pilot.py 20, seed 5), each beside a splash of the same background, gender and merc/captive: python3 page8.py [RUN of lines.py] -> raw/page8/"""
+import html, os, re, subprocess, sys
 from PIL import Image
 from pilot3 import D, opening
 H = os.path.dirname(os.path.abspath(__file__)); O = H + '/raw/page8'; os.makedirs(O, exist_ok=True); S = '/mnt/work/airaider/airaider-splash-v6/keyed/'; e = html.escape
@@ -26,6 +26,8 @@ wolfkin-man/thrall-mining-4 Rolf""".splitlines()]
 f20 = H + '/raw/page8/pilot20.txt'
 if not os.path.exists(f20): open(f20, 'w').write(subprocess.run(['python3', H + '/pilot.py', '20'], capture_output=True, text=True, check=True).stdout)
 R = re.findall(r'^(\w[\w ]*): (.+?) \| (.+?), (..) \| (.+?) \|\| (.+)$', open(f20).read(), re.M); assert len(R) == len(PICK) == 20
+if sys.argv[1:] == ['hand']: R = [(*r[:4], *l.strip().split(' || ')) for r, l in zip(R, open(H + '/hand20.txt'))]
+elif len(sys.argv) > 1: from same20 import W; R = [(b, j, a, k, *W[b, j, a, k]) for b, j, a, k, *_ in R]
 def splash(pid, f):
     im = Image.open(S + pid + '.webp').convert('RGBA'); a = im.getchannel('A'); w, h = im.size
     c = [sum(v < 128 for v in a.crop((x, 0, x + 1, h)).getdata()) / h for x in range(w)]
@@ -38,8 +40,8 @@ for (bg, job, arch, k, story, end), (pid, name) in zip(R, PICK):
     if k != last: out += f'<h2>{heads[k]}</h2>'; last = k
     out += f'<article><img src="{f}" alt="{e(p["who"])}" width="{w}" height="{h}"><div><h3>{name}</h3><p class="who">{bg}: {e(job)}. {e(arch[0].upper() + arch[1:])}.</p><p>{e(opening(name, p["line"]))}</p><p>{e(story)} {"<em>" + e(end) + "</em>" if k[0] == "c" else e(end)}</p></div></article>'
 t = open(H + '/raw/page/index.html').read()
-t = re.sub(r'<header>.*</main>', lambda m: '<header><h1>Background stories: the pilot of 20</h1><p>Twenty of the new stories, taken by chance. The first paragraph is the picture’s own line, then comes the new story. A captive’s slanted sentence tells how they were captured; it shows only for some captives, such as those from the Captive Market. I chose a splash with the same background for each story. Names are samples.</p></header><main>' + out + '</main>', t, flags=re.S)
+t = re.sub(r'<header>.*</main>', lambda m: '<header><h1>Background stories: the pilot of 20</h1><p>The same twenty people, with simple, believable backgrounds, written by hand: the job, what it was like, and what they were like at it. The first line is the picture’s own. A captive’s slanted sentence tells how they were captured; it shows only for some captives, such as those from the Captive Market. Names are samples.</p></header><main>' + out + '</main>', t, flags=re.S)
 t = re.sub(r'<title>.*?</title>', '<title>Background stories, pilot of 20</title>', t)
-t = re.sub(r'(name="claude:search" content=")[^"]*', r'\1A page to read: twenty drawn characters of the fantasy mercenary game Fort Misfits, ten mercenaries and ten captives, each with a short background story beside a large picture, on brown and cream paper. A writing sample.', t)
+t = re.sub(r'(name="claude:search" content=")[^"]*', r'\1A page to read: twenty drawn characters of the fantasy mercenary game Fort Misfits, ten mercenaries and ten captives, each with a one-line background beside a large picture, on brown and cream paper. A writing sample.', t)
 t = t.replace('</style>', 'article{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center}img{max-height:none;border-radius:4px;display:block}h2{margin:18px 0 0;font-size:30px}h3{font-size:26px;line-height:1.1;margin:0}@media(max-width:680px){article{grid-template-columns:minmax(0,1fr)}img{max-height:none}}</style>')
 open(O + '/index.html', 'w').write(t); print(sum(os.path.getsize(f'{O}/{x}') for x in os.listdir(O)) >> 10, 'KB')

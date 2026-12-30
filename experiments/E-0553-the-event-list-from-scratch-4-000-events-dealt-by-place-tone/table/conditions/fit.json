@@ -1,0 +1,256 @@
+[
+ {
+  "id": "e0032",
+  "effect": "FOG",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "change": "last sentence",
+  "sure": 4,
+  "why": "Every river and well in the whole land is dry or salty, so any squad marches thirsty and arrives worn out; version 3 dries only the land below one river."
+ },
+ {
+  "id": "e0202",
+  "effect": "FOG",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "change": "more",
+  "sure": 3,
+  "why": "Deadly frost, darkness or a beast-filled fog over the whole land would wear out or hurt any squad on the road, but versions 1 and 2 must also lose the part where the cause goes away."
+ },
+ {
+  "id": "e0620",
+  "effect": "MOON",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "change": "more",
+  "sure": 3,
+  "why": "The dead rise all over the land, so every quest could meet stronger enemies, but versions 2 and 4 must also lose the part where the dead are beaten."
+ },
+ {
+  "id": "e0520",
+  "effect": "FOG",
+  "land": "",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "change": "last sentence",
+  "sure": 2,
+  "why": "Burning rocks, an earthquake or a nine-day storm across the land would leave any squad worn out or hurt on the road before its first fight, but the stories now focus on our walls."
+ },
+ {
+  "id": "e1746",
+  "effect": "FOG",
+  "land": "",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "change": "more",
+  "sure": 2,
+  "why": "A choking fog, an earthquake that leaves no roof to sleep under, or a blinding star over the whole land would wear out every squad before its first fight, but the stories now end with our linen helping, so version 4 (the star burns out) needs more than a new last sentence."
+ },
+ {
+  "id": "e2005",
+  "effect": "FOG",
+  "land": "",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "change": "last sentence",
+  "sure": 3,
+  "why": "Unnatural darkness covers the whole land, so with a new ending where it lasts, every squad stumbles, gets lost and arrives worn out; version 2 is about a ghost army instead and does not fit."
+ },
+ {
+  "id": "e2370",
+  "effect": "FOG",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "change": "last sentence",
+  "sure": 4,
+  "why": "A sleep curse or sleep magic covers the whole land and our mercs must stay awake for days, so every squad would set out exhausted."
+ },
+ {
+  "id": "e2152",
+  "effect": "MOON",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "change": "last sentence",
+  "sure": 3,
+  "why": "Broken seals stir demons or the dead all over the land, so enemies everywhere would be stronger if the ending no longer said that all was put right; version 3 is only a flood."
+ },
+ {
+  "id": "e3153",
+  "effect": "FOG",
+  "land": "",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "change": "more",
+  "sure": 2,
+  "why": "A land-wide curse would hit every squad before its first fight (lost for days in the fog, woken by the midnight bell, or wounds untreated because healers forgot their cures), but the stories speak of forgetting, not weariness, so the new endings must say it outright, and version 2 must also lose its third sentence, where people find their way home."
+ },
+ {
+  "id": "e3442",
+  "effect": "FOG",
+  "land": "",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "change": "last sentence",
+  "sure": 4,
+  "why": "Poisonous fog, poisoned rivers and cursed dancing music strike the whole land, so any squad would arrive sick or exhausted; version 2 (vampires everywhere) points to MOON instead."
+ },
+ {
+  "id": "e3529",
+  "effect": "FOG",
+  "land": "",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "change": "last sentence",
+  "sure": 3,
+  "why": "Poisoned rain, hot ash and deadly stinging flies over the land would hurt every squad on its way; the flood in version 1 is less clear."
+ },
+ {
+  "id": "e3217",
+  "effect": "FOG",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "change": "last sentence",
+  "sure": 3,
+  "why": "Falling ash, mud over half the land and a cursed fly swarm would wear down every squad before its first fight; the stinking serpent in version 3 is only local."
+ },
+ {
+  "id": "e3918",
+  "effect": "FOG",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "change": "last sentence",
+  "sure": 3,
+  "why": "The walking dead, a land-wide sleep demon or a flood over half the land would wear out any squad before its first fight, but version 4's repeating day does not clearly do so."
+ },
+ {
+  "id": "e4467",
+  "effect": "MOON",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "change": "none",
+  "sure": 5,
+  "why": "In every version a woken dark power makes every foe in the land stronger and hunting them pays far more, which is exactly MOON for all quests."
+ },
+ {
+  "id": "e4283",
+  "effect": "DANGER",
+  "land": "coast",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "change": "last sentence",
+  "sure": 3,
+  "why": "A sea serpent, sirens, a drowned fleet or a raging sea god makes the coast deadly for everybody and is still there at the end, but this only works if coast is one of the game's lands."
+ },
+ {
+  "id": "e4955",
+  "effect": "FOG",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "change": "more",
+  "sure": 3,
+  "why": "Harpies, a week of darkness with monsters, or hot ash over the whole land would hurt or wear out any squad on the way to any quest, but the lines about being shut in and past tense must change, and version 4 forbids going out at all."
+ },
+ {
+  "id": "e5242",
+  "effect": "BOON",
+  "land": "forest",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "change": "last sentence",
+  "sure": 3,
+  "why": "Our mercs save the whole people of the Elven Woods, so the grateful elves could pay more for every forest quest this week, but the last sentence must say so."
+ },
+ {
+  "id": "e4996",
+  "effect": "BOON",
+  "land": "islands",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "change": "last sentence",
+  "sure": 2,
+  "why": "All the islanders are saved and grateful, so they could pay more for every quest on the islands, but this works only if islands are a kind of land on the board and the last sentence says so."
+ },
+ {
+  "id": "e5383",
+  "effect": "FOG",
+  "land": "",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "change": "last sentence",
+  "sure": 2,
+  "why": "The restless dead by our fort wear out everybody who sets out (digging out the road, a long detour, no sleep), but nothing in the stories explains the double pay."
+ }
+]

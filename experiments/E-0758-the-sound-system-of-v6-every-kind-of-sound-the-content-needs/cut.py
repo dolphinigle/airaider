@@ -35,6 +35,7 @@ def shape(x, whoosh=False):
     x = x.copy(); q = max(240, int(len(x) * .35)); x[-q:] *= (np.linspace(1, 0, q)**1.5)[:, None]; r = 48 if not whoosh else 480; x[:r] *= np.linspace(0, 1, r)[:, None]; return x
 def soft(y): return np.where(np.abs(y) > .7, np.sign(y) * (.7 + .2 * np.tanh((np.abs(y) - .7) / .2)), y)
 def enc(y, f, q=5): f.parent.mkdir(parents=True, exist_ok=True); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', str(y.shape[1]), '-i', '-', '-c:a', 'libvorbis', '-q:a', str(q), '-ar', '44100', str(f)], input=y.astype('<f4').tobytes(), check=True)
+def loud(y): y = y / level(y) * .22; return y * min(1, 1.0 / (np.abs(y).max() + 1e-9))                     # to one loudness, but a click never so far up that it breaks
 def one(r):
     """best acts of all candidates, up to `n`, each a different one; scored by the ear model, cleanness and the order of the files"""
     C = []; whoosh = r.get('whoosh', False)
@@ -45,15 +46,15 @@ def one(r):
             C += [(p, a, d, i, sn, bool(at)) for a, d, _, sn in A if at or d >= r.get('least', 0)]
     if not C: return []
     X = [raw(p)[int(a * SR):int((a + d) * SR)] for p, a, d, *_ in C]; S = ears.ear([np.pad(x[:, 0], (0, 4800)) for x in X]) @ ears.text([r['say']]).T; S = S[:, 0]
-    sc = [float(s) + (.5 if set_ else 0) + min(c[4], 40) / 400 - .02 * c[3] for s, c, set_ in zip(S, C, [c[5] for c in C])]; o = []; used = {}; seen = []; best = -9; sd = spread(r['say']); GATE = 1.3
+    sc = [float(s) + (.5 if set_ else 0) + min(c[4], 40) / 400 - .02 * c[3] for s, c, set_ in zip(S, C, [c[5] for c in C])]; o = []; used = {}; seen = []; best = -9; sd = spread(r['say']); GATE = r.get('gate', 1.3)
     for j in sorted(range(len(C)), key=lambda j: -sc[j]):
         p = C[j][0]
         if used.get(p, 0) >= r.get('each', 2): continue
         if any(q == p and abs(t - C[j][1]) < .1 for q, t in seen) or (o and S[j] < best - GATE * sd): continue       # the same piece twice, or clearly less like it than the best
         seen.append((p, C[j][1])); best = max(best, S[j])
-        used[p] = used.get(p, 0) + 1; y = shape(X[j], whoosh); y = band(y, *r['band']) if 'band' in r else y; y = y / level(y) * .22; pk = np.abs(y).max(); y = soft(y)
+        used[p] = used.get(p, 0) + 1; y = shape(X[j], whoosh); y = band(y, *r['band']) if 'band' in r else y; y = loud(y); pk = np.abs(y).max(); y = soft(y)
         o.append((y, dict(file=p.name, at=round(C[j][1], 2), long=round(C[j][2], 2), ear=round(float(S[j]), 2), clean=round(C[j][4]), peak=round(float(pk), 1))))
-        if len(o) == r.get('n', 3): break
+        if len(o) == r.get('takes', 3): break
     return o
 def band(x, lo, hi):
     f = np.fft.rfftfreq(len(x), 1 / SR)[:, None]; g = np.ones_like(f); g = g / (1 + (lo / np.maximum(f, 1))**4) if lo else g; g = g / (1 + (f / hi)**4) if hi else g; return np.fft.irfft(np.fft.rfft(x, axis=0) * g, len(x), axis=0)
@@ -74,7 +75,7 @@ def loop(r):
             if B is None or sc > B[0]: B = (sc, y, dict(file=p.name, at=a / 10 + (at[0] if at else 0), ear=round(s, 2), moves=round(v, 1)))
     if B is None: return []
     _, y, d = B; k = int(min(2, len(y) / SR / 4) * SR); w = np.linspace(0, 1, k)[:, None]; y = y.copy(); y[:k] = y[:k] * np.sqrt(w) + y[-k:] * np.sqrt(1 - w); y = y[:-k]; y = band(np.concatenate([y, y, y]), 30, 0)[len(y):2 * len(y)]
-    rms = np.sqrt((y**2).mean()); y = soft(y * min(.06 / rms, 1.4 / np.abs(y).max())); d |= dict(long=round(len(y) / SR, 1), seam=round(float(np.abs(y[0] - y[-1]).max() / np.sqrt((y**2).mean())), 2)); return [(y, d)]
+    rms = np.sqrt((y**2).mean()); y = soft(y * min(.06 / rms, 1.0 / np.abs(y).max())); d |= dict(long=round(len(y) / SR, 1), seam=round(float(np.abs(y[0] - y[-1]).max() / np.sqrt((y**2).mean())), 2)); return [(y, d)]
 def piece(k, a, d, v=1.0, at=0.0, rate=1.0, lo=0, hi=0, tail=.35, far=0):
     """a piece of a recording for a mix: from second a, d seconds long, laid at `at`; or a function's own sound"""
     if k == 'boom': t = np.arange(int(d * SR)) / SR; f = np.maximum(34, a * (34 / a)**(t / (d * .7))); x = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / d * 5.5)      # a deep drum with a falling note
@@ -91,8 +92,8 @@ def mixed(r):
         S = [piece(*p) if isinstance(p, tuple) else piece(**p) for p in T]; n = max(a + len(x) for a, x in S); y = np.zeros((n, 1))
         for a, x in S: y[a:a + len(x)] += x
         d = dict(file=' + '.join(dict.fromkeys(str(getattr(q, '__name__', q))[:24] for q in (p['k'] if isinstance(p, dict) else p[0] for p in T))), at=0)
-        if r.get('loop'): m = int(r['loop'] * SR); z = np.zeros((m, 1)); [z.__iadd__(np.pad(y[i:i + m], ((0, m - len(y[i:i + m])), (0, 0)))) for i in range(0, n, m)]; y = z; y = soft(y * min(.06 / np.sqrt((y**2).mean()), 1.4 / np.abs(y).max()))
-        else: y = soft(y / level(y) * .22)
+        if r.get('loop'): m = int(r['loop'] * SR); z = np.zeros((m, 1)); [z.__iadd__(np.pad(y[i:i + m], ((0, m - len(y[i:i + m])), (0, 0)))) for i in range(0, n, m)]; y = z; y = soft(y * min(.06 / np.sqrt((y**2).mean()), 1.0 / np.abs(y).max()))
+        else: y = soft(loud(y))
         o.append((y, d | dict(long=round(len(y) / SR, 2))))
     return o
 def room(x, far, secs=1.6):
@@ -121,7 +122,7 @@ def built(r):
                 p, a, d = A[g.integers(len(A))]; SRC.add(p.name); x = raw(p)[int(a * SR):int((a + d) * SR)]; rt = g.uniform(*k.get('rate', (.94, 1.06))); i = np.arange(0, len(x) - 1, rt); x = shape(np.interp(i, np.arange(len(x)), x[:, 0])[:, None]); x = band(x, k.get('lo', 0), k.get('hi', 0)) if k.get('lo') or k.get('hi') else x; x = x / level(x) * .22; x = room(x, k['far']) if k.get('far') else x; x = x / level(x) * .22; lay(x, t % D, v * g.uniform(*k.get('soft', (.6, 1))))
         elif kind == 'notes': names.append(what); [lay(note(what, m, d), t, o[1] * .3) for t, m, d in o[0]]
     if r.get('far'): m = len(y); z = room(np.concatenate([y, y]), r['far'])[m:2 * m]; y = z
-    y = y * .06 / np.sqrt((y**2).mean()); y = soft(y * min(1, 1.4 / np.abs(y).max())); return [(y, dict(file=' + '.join(dict.fromkeys(names))[:200], at=0, long=round(D, 1)))]
+    y = y * .06 / np.sqrt((y**2).mean()); y = soft(y * min(1, 1.0 / np.abs(y).max())); return [(y, dict(file=' + '.join(dict.fromkeys(names))[:200], at=0, long=round(D, 1)))]
 SEMI = dict(zip('C C# D D# E F F# G G# A A# B'.split(), range(12))); INST = {'harp': r'KSHarp_([A-G]#?)(\d)', 'flute': r'LDFlute_susvib_([A-G]#?)(\d)', 'horn': r'MOHorn_sus_([A-G]#?)(\d)', 'fiddle': r'VlnEns_susVib_([A-G]#?)(\d)', 'pluck': r'pizzT_([A-G]#?)(\d)'}
 def note(inst, m, d):
     """one note of a recorded instrument, from the nearest one recorded"""
@@ -148,10 +149,11 @@ def again(J):
         r = R.get(k, {})
         for d in v:
             if d['loop'] or len(d['src']) != 1 or 'ear' not in d: continue
-            p = [p for p in allf() if p.name == d['file']][0]; a = max(0, int((d['at'] - .003) * SR)); y = shape(raw(p)[a:a + int((d['long'] + .003) * SR)], r.get('whoosh', False)); y = band(y, *r['band']) if 'band' in r else y; enc(soft(y / level(y) * .22), O / d['f'], 4)
+            p = [p for p in allf() if p.name == d['file']][0]; a = max(0, int((d['at'] - .003) * SR)); y = shape(raw(p)[a:a + int((d['long'] + .003) * SR)], r.get('whoosh', False)); y = band(y, *r['band']) if 'band' in r else y; enc(soft(loud(y)), O / d['f'], 4)
 def go(todo, J):
     for k in todo:
         r = R[k]
+        if r.get('made'): print(k, 'is made by', r['made']); continue
         try: D = make(*k.split('/', 1), r)
         except Exception as x: D = []; print(f'{k}: {type(x).__name__} {x}'[:200], flush=True)
         J[k] = D; [d.update(say=r['say'], loop=r['how'] == 'loop') for d in D]; print(f"{k:34}{'  NOTHING' if not D else ''}", ' | '.join(f"{d['file'][:38]} @{d['at']} {d['long']}s fit {d['fit']}" for d in D), flush=True)
