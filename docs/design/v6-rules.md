@@ -138,6 +138,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **Pictures that look drawn on paper never have effects: the world map, the title screen, woodcuts.** (3822)
 - **Hanging cloth sways: flags, sails, washing. Curtains and chains never do. The wind indoors is faint at most; light outdoors, breeze where it is windy, strong in a windstorm. On people only what is big and hangs free: a tail, a cape, long loose hair.** (3901, 3906, 3921)
 - **The Gate has no painted flags: the player's flag hangs there.** (3908)
+- **Through the Gate and the Port the player sees the real weather, hour and season.** (3916, 3927)
 
 ## Already in v5, and staying
 
