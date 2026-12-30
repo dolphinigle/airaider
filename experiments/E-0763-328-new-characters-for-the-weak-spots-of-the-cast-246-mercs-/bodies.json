@@ -1,0 +1,139 @@
+{
+ "northerner-man": {
+  "hunk": 5,
+  "bara": 8,
+  "musclegut": 2,
+  "bear": 3,
+  "lean": 1,
+  "slender": 1,
+  "mature": 1,
+  "chubby": 1
+ },
+ "westerner-man": {
+  "hunk": 7,
+  "bara": 7,
+  "musclegut": 1,
+  "bear": 2,
+  "lean": 2,
+  "slender": 1,
+  "mature": 2
+ },
+ "easterner-man": {
+  "hunk": 8,
+  "bara": 5,
+  "musclegut": 1,
+  "lean": 3,
+  "slender": 2,
+  "mature": 1
+ },
+ "southerner-man": {
+  "hunk": 9,
+  "bara": 7,
+  "musclegut": 1,
+  "bear": 2,
+  "lean": 2,
+  "slender": 1,
+  "mature": 1,
+  "chubby": 1
+ },
+ "elf-man": {
+  "hunk": 10,
+  "bara": 3,
+  "musclegut": 1,
+  "bear": 1,
+  "lean": 2,
+  "slender": 4,
+  "mature": 2
+ },
+ "orc-man": {
+  "hunk": 7,
+  "bara": 8,
+  "musclegut": 2,
+  "bear": 2,
+  "lean": 1,
+  "mature": 1
+ },
+ "wolfkin-man": {
+  "hunk": 7,
+  "bara": 9,
+  "musclegut": 2,
+  "bear": 2,
+  "lean": 1,
+  "chubby": 1
+ },
+ "catkin-man": {
+  "hunk": 6,
+  "bara": 5,
+  "musclegut": 2,
+  "bear": 1,
+  "lean": 1,
+  "chubby": 1
+ },
+ "dragonkin-man": {
+  "hunk": 6,
+  "bara": 7,
+  "musclegut": 2,
+  "bear": 1,
+  "lean": 1
+ },
+ "northerner-woman": {
+  "curvy": 2,
+  "slender": 1,
+  "voluptuous": 2,
+  "toned": 1,
+  "thick": 1
+ },
+ "westerner-woman": {
+  "curvy": 8,
+  "slender": 6,
+  "voluptuous": 5,
+  "toned": 1,
+  "plump": 1,
+  "mature": 1
+ },
+ "easterner-woman": {
+  "curvy": 6,
+  "slender": 6,
+  "voluptuous": 3,
+  "toned": 1
+ },
+ "southerner-woman": {
+  "curvy": 8,
+  "slender": 4,
+  "voluptuous": 4,
+  "toned": 3
+ },
+ "elf-woman": {
+  "curvy": 5,
+  "slender": 5,
+  "voluptuous": 3,
+  "toned": 1
+ },
+ "orc-woman": {
+  "curvy": 7,
+  "slender": 4,
+  "voluptuous": 4,
+  "toned": 2,
+  "thick": 1,
+  "plump": 1,
+  "muscular": 1
+ },
+ "wolfkin-woman": {
+  "curvy": 7,
+  "slender": 6,
+  "voluptuous": 5,
+  "toned": 2
+ },
+ "catkin-woman": {
+  "curvy": 5,
+  "slender": 4,
+  "voluptuous": 3,
+  "toned": 1
+ },
+ "dragonkin-woman": {
+  "curvy": 4,
+  "slender": 2,
+  "voluptuous": 3,
+  "toned": 1
+ }
+}

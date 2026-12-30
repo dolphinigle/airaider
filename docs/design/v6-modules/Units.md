@@ -152,7 +152,7 @@ Making a person throws dice under their own purpose and number, so it is the sam
 | Dispositions (34) | who, only when picked | the same file |
 | Pair names | two archetypes in order, name for man or woman | `experiments/E-0743…/names.json` (26,952) |
 | Archetype lines, each with its expression (3879) | moment, skill or style, gender, lines; the expressions in the same order | `experiments/E-0684…/final/`; `experiments/E-0754…/final/` |
-| Looks (6,212) | race, gender, group, pictures, background, body type, height | cast tables E-0564; backgrounds `experiments/E-0710…/backgrounds/map.json` |
+| Looks (6,222) | race, gender, group, pictures, background, body type, height, who gets it | cast tables E-0564 and E-0707; backgrounds `experiments/E-0710…/backgrounds/map.json`; who gets it `docs/design/look-likes/likes.jsonl` |
 | Voices (383) | clips by kind of noise | `docs/design/voices.md`, E-0751 |
 | Names | by people, given and family; five made races by parts | `v5/src/engine/data/names/` |
 | Moves, mods, passives, styles, elements | what each does in a fight | `v5/src/engine/fight` data, `docs/design/combat.md` |
@@ -228,7 +228,7 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 11. **Mark** 40%. **Personality** 1, 2, 3 at 25, 50, 25%, never both ends of a pair. **Mood** 30%.
 12. **Orientation:** Straight 90, Bisexual 5, Gay 4, Asexual 1 (437), changed by the settings, for later people only (3847).
 13. **Archetype:** one that has two of their traits; if none, one that has one. Never one that clashes or has the opposite of a trait of theirs. Traits are not rolled again (3817, 3830). *Proud and Zealous: "aesthete" can come. Humble and Zealous: it can't.*
-14. **Look** by the main skill or fighting style, race and gender; inside that group by the first archetype, else an even share. Then body, height, voice.
+14. **Look** by the main skill or fighting style, race and gender; inside that group the picture the table gives the first archetype, for a captive or thrall the disposition ([likes.jsonl](../look-likes/likes.jsonl); rules: [unit-art.md](../unit-art.md) section 2). Then body, height, voice. *A shy elf bowwoman gets another picture than a boastful one.*
 15. **Name:** human peoples from lists, given and family of one strand; the other five made from parts. Never one used in this game (D-1186).
 
 **Standing**
@@ -259,7 +259,6 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 ## 12. Doesn't fit yet
 
 - **A person carries a chosen body and height, and the look shows one.** Dealt apart they contradict each other. *Smallest mend:* the look's row holds body, height and background; see part 13.
-- **Which looks an archetype likes** exists only for v5's 152 and 30. *Mend:* the table is made again for 165 and 34 (content work).
 
 ## 13. Questions for the designer
 
