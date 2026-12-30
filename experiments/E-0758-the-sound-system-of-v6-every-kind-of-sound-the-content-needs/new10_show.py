@@ -6,7 +6,7 @@ sys.path.insert(0, E); os.chdir(E); import mercs; Un = mercs.Un; from unitjs imp
 O, I = [], {}; KN = {k['name'] for k in J(H + '/../../docs/design/particles.json')['kinds']}
 for i in ids:
     u = i.replace('/', '--'); o = Un.data(u); o['name'] = R[i]['name']; o['who'] = R[i]['twist']; s = Q[i]['art']['sounds']; a = s['attack']; o['sounds'] = ['Sounds of the attack: ' + ', '.join(x for x in (a['start'], a['blow'], a['touches'], *a['along'], a['loud']) if x), 'Of the work: ' + (f"{s['work']}, {s['work loud']}" if s['work'] else 'quiet') + (f"; beside it {s['work beside']}" if s['work beside'] else ''), 'Of the free time: ' + (s['leisure'] or 'quiet')]
-    o['el'] = {'northerner-woman/blood-5': 'Dark'}.get(i, o['el'])      # the page guesses the element from the words ("storm"); blood magic is dark
+    o['el'] = 'Physical'      # the engine deals the element; the page would guess it from the words ("storm" made the petals lightning)
     for f in o['f'].values(): f['fx'] = [e for e in f['fx'] if e['kind'] in KN]
     for n in o['f']: I[f'{u}-{n}'] = 'data:image/webp;base64,' + base64.b64encode(open(f'{PG}/i/{u}-{n}.webp', 'rb').read()).decode()
     k = f'{D}/{u}.png'; print(subprocess.run(['python3', '-B', X(619) + '/facekey.py', f"{X(710)}/raw/pics/{i.replace('/', '~')}.png", k], capture_output=True, text=True).stdout.strip()[:200]); Image.open(k).save(f'{D}/{u}.webp', quality=92); os.remove(k)
