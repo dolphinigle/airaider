@@ -26,7 +26,7 @@ Add only (point 3802): nobody finished changes. The instructions: unit-art.md (q
 
 ## The pilot splashes (point 4000)
 
-Four of the 328, drawn before the table is approved, on the designer's word: `pilot/lines.json` (their lines, locked: `new.py` never rewrites them). `python3 -B draw_pilot.py rows | splash | prompts`, then `./draw.sh ID` (Codex subscription). It writes the full rows, the moment and the prompt the way E-0758 `new10.py` and E-0707 did. Pictures: `raw/pics`; shown on the tab "Pilot splashes" of the page of E-0762 (`newtab.py`, `pilot()`). Haiku: no broken limb, no text, nobody childlike; the slender wolfkin woman came out fuller than slender and looks past the viewer. Waiting for the designer's look.
+Four of the 328, drawn before the table is approved, on the designer's word: `pilot/lines.json` (their lines, locked: `new.py` never rewrites them). `python3 -B draw_pilot.py rows | splash | prompts`, then `./draw.sh ID` (Codex subscription). It writes the full rows, the moment and the prompt the way E-0758 `new10.py` and E-0707 did. Pictures: `raw/pics`; shown on the tab "Pilot splashes" of the page of E-0762 (`newtab.py`, `pilot()`). Haiku: no broken limb, no text, nobody childlike; the slender wolfkin woman came out fuller than slender and looks past the viewer. The designer: "looks fine" (point 4005); all four stay.
 
 ## Result
 
