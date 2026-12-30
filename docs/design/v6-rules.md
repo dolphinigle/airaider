@@ -124,6 +124,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **After Early Access: the AI can paint your fort for a Prestige tier. Until then a screenshot hangs there.** (2394, 3742)
 - **The AI never makes anything explicit. Sexy, hot and suggestive are fine. For pictures we trust OpenAI’s own filter and add no check of ours.** For texts, the AI’s instructions say it, as in v5. (1332, 1346, 3743)
 - **Whenever something the AI makes in the game is designed, look first at how we make that thing ourselves, and copy those rules as closely as possible. For example, the AI’s poses follow our own rules for poses.** (3746)
+- **When the AI writes new poses for somebody, it picks their sounds in the same answer, from the finished list. The game turns every name into a listed one; what it cannot place becomes a plain sound that suits the weapon, or silence.** *v5: Two words, for the weapon and the armour.* (3920, 3934)
 
 ## Words, numbers and settings
 

@@ -139,7 +139,10 @@ def run(limit=None):
             try: make(s); left.pop(0); fail[0] = wait[0] = 0; ready.append(s)
             except Exception as e:
                 m = str(e)
-                if m.startswith('429') and 'quota' in m and 'maximum' not in m: wait[0] += 1; time.sleep(min(600, 7*max(1, wait[0]-3))); continue
+                if m.startswith('429') and 'quota' in m and 'maximum' not in m:
+                    wait[0] += 1
+                    if wait[0] >= 15: log("the day's limit: no new voice for 10 minutes; what is begun is finished, then the run ends"); return
+                    time.sleep(min(600, 7*max(1, wait[0]-3))); continue
                 log('voice', s, m[:260])
                 if 'maximum number' in m or '(200)' in m: hold.set(); continue
                 fail[0] += 1

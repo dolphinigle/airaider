@@ -151,7 +151,7 @@ The designer's order (point 3925):
 
 1. **The demo:** 16 people with every sound, by ear.
 2. **The full list,** by reading the poses that exist: Opus at low effort picks each sound by its plain name from the list so far, or writes "new: " and a name when none fits. New names that mean the same are joined; the list grows as more is read.
-3. **The prompt that writes poses picks the sounds too,** in the same answer, for every pose to come, offline and in the game.
+3. **The prompt that writes poses picks the sounds too,** in the same answer, for every pose to come, offline and in the game. **The game checks every name against the finished list** (point 3934): exact, else the near spelling, else the table of joined names from the full reading; what is left becomes a plain sound that suits the weapon, or silence for work. Code only, no second AI call.
 4. **The existing pose tables get their sounds afterwards.** Then curios, rooms, places, decorations and lands the same way. Not the faction homes, and no walking sound for enemies: they never walk (point 3933).
 5. **Have, find or make** each recording: ours, a free library's, or a made one (FT-180), which the designer hears.
 
@@ -182,13 +182,30 @@ Short fixed lists that belong to the game's rules, each picked once by hand from
 
 ## Made while the game runs
 
-A merc or thrall drawn anew in play brings new sounds. The AI that writes the look and the pictures picks each from the finished effects, a closed list by then, in the same answer ([sprite-columns.md](sprite-columns.md)).
+A merc or thrall drawn anew in play brings new sounds: "since unit arts can be regenerated mid-game including unit sprites so their sound effects may depend on that" (point 1990). **To build in v6; this section is the whole description** (points 3920, 3929, 3934).
 
-The designer: "since unit arts can be regenerated mid-game including unit sprites so their sound effects may depend on that" (point 1990).
+**Who picks.** The AI that writes the 14 poses gives the sounds in the same answer. One pose edited and read again: only that pose's sounds, again in its own answer. The sounds belong to **the sprites**: a redraw that keeps the poses keeps them.
 
-- The AI call that writes a new look, and the one that writes new poses, each answer two more fields: `attackSound` (one weapon word) and `hitSound` (armour or flesh).
-- The words belong to **the sprites**. New sprites bring theirs; a redraw that keeps the sprites keeps theirs.
-- When the word is missing or off the list, or the player has rewritten the gear or clothes since it was written, the gear line's own nouns give it ("a yew longbow" → bow), then the drawn weapon's shape.
+**What it is asked.** The people question of the full reading (E-0758 `read16.py`, `RULES`), with the finished lists in it and without its "new: " rule. The answer:
+
+| Field | From which list |
+|---|---|
+| attack: `start`, `blow`, `touches`, `along` (none to two), `loud` | how it starts, blow, material, material, loudness |
+| `struck`: what a blow on their chest meets | material |
+| `work`, `work loud` | effects, loudness |
+| `work beside`, `leisure`, mostly empty | ambience |
+
+**Every name is checked by code** before it is stored, never by a second AI call. For each field, the first that works:
+
+1. The name stands in that field's list.
+2. After small letters, trimmed spaces and a leading "new: " taken off, it does.
+3. The **table of other names** has it: every name the AI made up in the full reading, with the listed name it was joined to (E-0758 `raw/joined.json`, to ship with the lists as data). "Whisk beating in a bowl" is "stirring liquid".
+4. A listed name is spelled almost the same (`fix()` in E-0758 `pass.py`: 95% alike for sounds, 88% for the short fixed lists).
+5. **The stand-in.** Attack: `start`, `blow` and `touches` that suit the weapon's skill, `loud` normal. `struck`: cloth. Work, beside and leisure: silence.
+
+So a wrong name never stops the game and never plays something by chance. A name that reached step 5 goes into the log, so that the table can grow.
+
+**The same lists, tables and check serve the offline tables and the game:** one piece of code, one set of data files (`sounds`, `ambience`, `other names`), and the build check that every listed name has its recording.
 
 # When content plays
 
