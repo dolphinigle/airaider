@@ -2,7 +2,7 @@
 import collections, json, sys
 import retrofit as R
 T, E = R.T, R.E; P, out, c, n, goods = R.allot(); GOODS = 25; BIG = {'A recruit': [0, 0, 0, 10, 8], 'A captive': [0, 0, 0, 10, 8], 'An unknown relic': [0, 0, 0, 10, 8], 'A lootbox': [0, 0, 10, 10, 8], 'Dread Fog effect: squad at half health, double pay': [0, 0, 5, 5, 5], 'Blood Moon effect: stronger foes, higher pay': [0, 0, 5, 5, 5]};  # the memorable ones stay visible at the big stars
- LIM = [25, 20, 15, 15, 15]; FLOOR = 3
+LIM = [25, 20, 15, 15, 15]; FLOOR = 3
 C = json.load(open('raw/swap/cells.json')); L = json.load(open('table/buildings.json')); jobs = {w['is'] for e in E.values() for w in e['when'] if w['t'] == 'job'}; B = [b['first'].lower() for b in L if b['first'].lower() in jobs]
 tot = {}
 for s in ('good', 'bad'):
