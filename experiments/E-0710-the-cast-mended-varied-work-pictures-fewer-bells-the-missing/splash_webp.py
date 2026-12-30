@@ -1,14 +1,14 @@
 """The final unit splashes to one WebP each, in airaider-splash-v6 (the designer: 31 December 2026, 05:00).  python3 -B splash_webp.py gather | convert | keyed | check | all
-gather   the 1,647 redrawn splashes (this folder's raw/pics, then E-0707's) get a second name (hard link) in pics/, their prompts in prompts/; an older splash of the same name goes to replaced/E-0710-redrawn first
+gather   the 1,657 redrawn and new splashes (this folder's raw/pics, then E-0707's) get a second name (hard link) in pics/, their prompts in prompts/; an older splash of the same name goes to replaced/E-0710-redrawn first
 convert  tools/art-archive/to_webp.py over pics/ (quality 95, same size; the PNG stays until cold.py free)
 keyed    the four faces of the redrawn cut from the magenta (E-0619 facekey.py) -> keyed/, WebP with the PNG's time, like the others
 check    one picture a person: count, size, sources -> check.json
-Every step can be stopped and started again. V6, PEOPLE, SRC7, SRC10, SET: other places, for a test on a copy."""
+Every step can be stopped and started again. V6, PEOPLE, SRC7, SRC10, SET (lists, with a colon between): other places, for a test on a copy."""
 import filecmp,glob,hashlib,json,os,shutil,subprocess,sys,tempfile,time
 from concurrent.futures import ProcessPoolExecutor
 D='/mnt/work/airaider/airaider-data/'; X=D+'experiments/'; E=os.environ.get; one=lambda p:glob.glob(p)[0]; HERE=os.path.dirname(os.path.abspath(__file__)); REPO=HERE+'/../../'; OUT=E('OUT',D+'splash-webp')
 V=E('V6','/mnt/work/airaider/airaider-splash-v6'); P=list(json.load(open(E('PEOPLE',one(X+'E-0737-*')+'/raw/people.json')))); SRC=(('E-0710',E('SRC10',one(X+'E-0710-*')+'/raw/pics')),('E-0707',E('SRC7',one(X+'E-0707-*')+'/raw/pics')))
-SET=E('SET',os.path.expanduser('~/airaider-data/art-archive/cold/sets/v6-splash-redrawn-png-2026-12.json')); OLD=V+'/replaced/E-0710-redrawn'; nm=lambda i:i.replace('/','~')
+SETS=E('SET',':'.join(os.path.expanduser(f'~/airaider-data/art-archive/cold/sets/{s}.json') for s in ('v6-splash-redrawn-png-2026-12','v6-splash-redrawn-ten-mercs-png-2026-12'))).split(':'); OLD=V+'/replaced/E-0710-redrawn'; nm=lambda i:i.replace('/','~')
 def say(*a): print(time.strftime('%d %H:%M:%S'),*a,flush=True)
 def new():
     """id -> (experiment, PNG): kept in new.json, so a later start still knows it when the PNGs are gone"""
@@ -27,7 +27,7 @@ def aside(d,i,e):
     if not os.path.exists(a): return 0
     assert not os.path.exists(b),('already there',b); os.makedirs(os.path.dirname(b),exist_ok=True); os.rename(a,b); assert not os.path.exists(a) and os.path.exists(b),a; return 1
 def gather():
-    N=new(); S={f[0][:-4]:f[1] for f in json.load(open(SET))['files']}; assert not (m:=[i for i in N if i not in S]),('not in Drive',m[:3]); n=dict(linked=0,aside=0,before=0)
+    N=new(); S={f[0][:-4]:f[1] for s in SETS for f in json.load(open(s))['files']}; assert not (m:=[i for i in N if i not in S]),('not in Drive',m[:3]); n=dict(linked=0,aside=0,before=0)
     M=json.load(open(V+'/merged.json'))
     for i,(e,f) in N.items():
         p=f'{V}/pics/{i}.png'
