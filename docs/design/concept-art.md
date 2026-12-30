@@ -813,6 +813,7 @@ Accepted (point 3412; E-0720). The working mock is the guide (twelve pictures of
 - **Colours** (pt 3409): each of the three is a real colour with a name, from a grid or by typing a name; the unit table's palettes give 6,766 names, and an unknown name takes its last word's colour. The woodcut takes them at once; the AI painter gets name and colour.
 - **The price is a range** with the ink drop and nothing behind it (pt 3409). *Claude's stand-ins:* all the numbers.
 - *Claude's:* v5's speech samples are the "When you visit" lines; the avatar's title shows only on the player's own character; the other 300 moments of [archetypes.md](archetypes.md) are not edited here and follow the archetype. A captive (silent, never redrawn) is not in the mock.
+- **A switch "Try for a child"** on the player's own character once they are married (point 4009; [family.md](family.md)); not on the accepted picture, so it takes the look of the screen's other switches.
 
 #### The sounds of the figures (accepted 2026-12-30, point 3977; also 3939, 3940, 3947)
 

@@ -21,6 +21,7 @@ A year is 12 weeks, so a week is about a month.
 - **None of them is random:** they come by the count of weeks, never from the week's roll ("these should NOT be ranodm events, instead they are triggered by math"). They wait their turn in the queue as every queued event does, and what an event brings comes with it.
 - **Always 20 at the return,** however long it took: time in that place runs as fast as the story needs (*Claude's reading* of "5-10 years (random) with magical time skip"; at a fixed 4x they would be 21 to 41).
 - **Limits.** A couple has no new pregnancy until its child has returned and joined; then it may ("once the kid returna nd recruited they can get pernant again"). Among the mercs only one woman is pregnant at a time, and at most two couples have a child on the way or growing up (*Claude's reading* of "limit it to 1 consecutive "pregnancy" events, e.g., two coupls having babies at most"). **The player's own couple stands outside these limits,** but has only one child growing up at a time too. A couple that the limit holds back simply does not roll.
+- **Only two mercs can marry** (4008, the designer: "marriage is mercs only, cannot merc x thrall or thrall x thrall"). A merc and a thrall may be lovers and no more; two thralls have no romance.
 - **Same-sex couples have no children, for now** (the designer). Thralls and captives have none (*Claude's*).
 - **Quests** (*Claude's*): she works on as always, and stays off quests in the last 3 weeks.
 - **If a parent leaves the company** (*Claude's*): a pregnant merc who leaves takes the pregnancy with her. A child who was sent away still comes home to the parent who is here, divorced or not; with both gone, nobody comes.
@@ -85,10 +86,10 @@ The designer: "player (avatar) can also get married and player can choose their 
 2. **Love Interest.** On a merc's card the player names one merc as the avatar's Love Interest. It raises their chemistry and makes the two meet more at the end of the week. *Claude's numbers:* chemistry +5, and one sure meeting every week; an ordinary match is then friends in about 8 weeks, while two people who really clash may never be. One at a time; it can be moved or taken back at any time, at no cost.
 3. **Propose.** Once they are Friends (opinion 20), the button becomes Propose, and it skips straight to the wedding: no lovers, no engagement. *Claude's:* the answer is always yes, and the wedding is the next event in the queue.
 4. **No divorce for the player's couple, for now** ("Lets not implement divorce for now too complicated"; *Claude's reading:* the mercs' own divorce, built in v5, stays). The player's couple is never lovers, so there is no break-up either (the designer, 2026-12-30: "player skip the lover stage and just go to marraige. otherwise will have to do breakups etc which is anoying"): no trouble, no news of it, whatever their opinion. *Claude's:* only if the spouse leaves the company does the marriage end, and the avatar is single again.
-5. **Children** come as for the mercs, outside their limits.
+5. **Children only when the player wants them: the switch "Try for a child" on the Character screen** (the designer, 4009). Off: no chance of a pregnancy. On: the same chance as for the mercs, outside their limits. *Claude's:* off at the start; shown once the avatar is married to somebody of the other gender; switching it off changes nothing about a child already on the way.
 - **Marriage is for mercs only** (the designer, 4007: "marriage is mercs only, you cant marry thralls"): no thrall or captive can be the Love Interest, and none marries anybody.
 - *Claude's:* only a single merc can be chosen, never kin (rule 1); while chosen, that merc has no other romance.
-- **The same gender too** (the designer, 4006: "yes player can marry samge gender"). *Claude's:* the merc's orientation has to fit (straight, gay, bisexual; an asexual merc can be chosen by nobody), and the card says why when it does not; the wedding is the mercs' own wedding event, as for every couple (4007).
+- **The same gender too** (the designer, 4006: "yes player can marry samge gender"). *Claude's:* the merc's orientation has to fit (straight, gay, bisexual; an asexual merc can be chosen by nobody), and the card says why when it does not; their wedding is n0134, as for two mercs of one gender (4010).
 
 ## The events
 
@@ -98,9 +99,9 @@ The designer: "player (avatar) can also get married and player can choose their 
 | Birth | man or woman × people, of the child | 18 |
 | First birthday, the child is sent away | people of the child | 9 |
 | Return | man or woman × people, of the child | 18 |
-| Wedding | one event for everybody, the player included (point 4007): n0134 "the wedding", 20 stories | written |
+| Wedding | people of the husband × people of the wife; the same for mercs and the player (point 4010). Two men or two women: n0134 "the wedding", written | 81 |
 
-**The 126 events for the children are not written yet.** They are written as every event is ([prompts.md](prompts.md), [events.md](events.md)), with a pilot first. In a birth, a birthday or a return the event fixes only the child's people; the other parent may be of any people, and the story must fit that.
+**207 events, not written yet.** They are written as every event is ([prompts.md](prompts.md), [events.md](events.md)), with a pilot first. In a birth, a birthday or a return the event fixes only the child's people; the other parent may be of any people, and the story must fit that.
 
 ## What the engine must do
 
@@ -113,4 +114,4 @@ The designer: "player (avatar) can also get married and player can choose their 
 7. **A unit made from leans** by the same code that makes a recruit from a ticket; on the family tree at once.
 8. **The parents' cards** say that a child is growing up, and with whom.
 9. **What happens when a parent leaves,** as above.
-10. **The avatar:** out of every random romance and couple event; Love Interest, Propose, the wedding.
+10. **The avatar:** out of every random romance and couple event; Love Interest, Propose, the wedding, the switch "Try for a child".

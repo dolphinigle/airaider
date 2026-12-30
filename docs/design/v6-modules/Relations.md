@@ -221,7 +221,7 @@ A status is lost only 10 beyond its threshold; then the highest one below it tha
 
 > *Example:* lovers for 15 weeks, opinion 12; one Fickle, one Fickle and Wrathful: 10% × 1.5 × 2.25 = **33.75%** a week; the second one leaves.
 
-**Engagement and wedding:** lovers above +60 for 8 weeks in a row: 10% a week. The wedding is 4 weeks later; it never fails in between except by a break-up.
+**Engagement and wedding, two mercs only** (4008; a merc and a thrall stay lovers): lovers above +60 for 8 weeks in a row: 10% a week. The wedding is 4 weeks later; it never fails in between except by a break-up.
 
 **Kin** (448, 449): a merc who is hired, or a captive who is kept, is family of a merc of the same race and the same people with a chance of **8%** (`kinChance`). Which merc: evenly. As what: brother or sister 5, cousin 4, parent, child, uncle or aunt, nephew or niece 1 each, grandparent, grandchild ½ each. Missing relatives between them are made up, with names from Units (`DealName`). The newcomer takes the family's last name. No such merc in the company: nothing.
 
@@ -265,6 +265,7 @@ Thralls have them too; for them they count as Terror (1536). A mood of a kind re
 | v5 | v6 | |
 |---|---|---|
 | Shown only as a row on the card | The whole list, on the unit's page or a popup of it | 3845 |
+| A merc and a thrall may marry | Only two mercs may; a merc and a thrall can be lovers | 4008 |
 | Orientation has fixed shares | Five steps for each, in the settings | 436, 3739, 3847 |
 | New friends and rivals are in the paper | No news | 3484 |
 | The week's "moment" between two people, by the AI | Gone; events with two people do it | [events.md](../events.md) "What replaces the moment of the week" |
