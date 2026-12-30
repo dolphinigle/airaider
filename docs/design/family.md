@@ -105,7 +105,7 @@ The designer: "player (avatar) can also get married and player can choose their 
 
 ## What the engine must do
 
-**For the implementor: this page is the why, the module pages are the how.** Tables, commands, facts and tests: [Relations.md](v6-modules/Relations.md) (nearly all of it), [Units.md](v6-modules/Units.md) "A child of two mercs", [Events.md](v6-modules/Events.md) parts 5 and 10, [Quests.md](v6-modules/Quests.md) `Send`, [Views.md](v6-modules/Views.md) (the buttons and the switch).
+**For the implementor: this page is the why, the module pages are the how.** Tables, commands, facts and tests: [Relations.md](v6-modules/Relations.md) (nearly all of it), [Units.md](v6-modules/Units.md) "A child of two mercs", [Events.md](v6-modules/Events.md) parts 5 and 10, [Quests.md](v6-modules/Quests.md) `Seat`, [Views.md](v6-modules/Views.md) (the buttons and the switch).
 
 1. **Kin check** in one place, asked by romance, weddings, pregnancy, the Love Interest button, the casting of every event, and the facts the AI is given. A test tries every tie of the tree, step-family and those who knew the child as a baby included, and must find none that can pair up.
 2. **Pregnancy as a state of a couple:** mother, father, the week it began; the weekly chance; the limit: one couple of mercs and the avatar's own.

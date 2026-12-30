@@ -292,7 +292,7 @@ Every step is a short task of its own: it reads the job's row, does one thing, w
 | Figures, painted | paint · cut · checks by code · measure (three rows, two questions each, together) · line up · pack |
 | A voice | make the voice · send the clips as a batch · look every minute · bring them to one loudness and format · pack · delete the voice at Google |
 
-**Cutting and measuring are the server's work, not the game's.** The measuring needs the cut pictures, and a correction in the cutter reaches everybody at once; our own bulk runs use the same code (D-1230). About 8 s of one processor core a sheet; it is most of the server's work (D-1227). *live-pictures.md section 4 speaks of carrying the cutter over to C# for the player's machine: not needed.*
+**Cutting and measuring are the server's work, not the game's.** The measuring needs the cut pictures, and a correction in the cutter reaches everybody at once; our own bulk runs use the same code (D-1230). About 8 s of one processor core a sheet; it is most of the server's work (D-1227). *([live-pictures.md](live-pictures.md) section 4 says the same.)*
 
 ### The database *(Claude's)*
 

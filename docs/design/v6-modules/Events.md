@@ -52,7 +52,7 @@ Every week the newspaper brings one kind of news: what must come (raiders, debt 
 | `RelationBrews`, `RelationDue`, `RelationOver` | Factions | brewing, start, end |
 | `EpithetEarned`, the first of its kind in this game | Epithets | that epithet's event |
 | `WeddingDue` | Relations | the wedding of these two, by their two peoples (45); the player's own to the front of the queue. Effect `Marry` |
-| `PregnancyDue`, `BirthDue`, `BirthdayDue`, `ReturnDue` | Relations | that event, by the parents' peoples (81), the child's gender and people (18), people (9), gender and people (18). Effect `ChildGoesOn` |
+| `PregnancyDue`, `BirthDue`, `BirthdayDue`, `ReturnDue` | Relations | that event, by the peoples rule 10 names. Effect `ChildGoesOn` |
 | `QuestGone` | Quests | a threat's card was won, lost or left |
 
 ## 6. Numbers others may raise
@@ -99,7 +99,7 @@ Every week the newspaper brings one kind of news: what must come (raiders, debt 
 | `final/four.jsonl` | 6,519: 61 must, 355 queued, 6,103 random | id, slot, star, good or bad, conditions (`when`), effects (`does`), four stories; `weight` *(comes with the import, rule 8)* |
 | `category.jsonl` | 578, all random, written and drawn (4020); not in `four.jsonl` yet. Then 6,681 random ones | the same |
 | `final/one.jsonl`, queued part | 369: epithets, brewing and others | the same with one or two stories |
-| `family/*.jsonl` | 351 stories of 171 events, queued, written and drawn (4017, 4020); not in the list yet: pregnancy 81, birth 18, first birthday 9, return 18, wedding 45 | id, which story, title, text, faces |
+| `family/*.jsonl` | being written and drawn (4020, 4022, 4025), queued, not in the list yet: pregnancy 81 events with two stories each, birth 81, first birthday 81, return 162, wedding 45 with four each | id, which story, title, text, faces |
 | `final/fame.jsonl` | 342: tiers 2 to 20 × 9 countries × kind faction or other | tier, country, stories |
 | `final/one.jsonl`, small news | 747 | **Records'**, not here |
 | Sizes by star | below | today in v5 `data/events-list.json` |
@@ -144,7 +144,7 @@ A story: who it is written for (men, women, both; `A` and `B` a man or a woman),
 | `need` 636 | free, faster, slower | Needs `MeetFree`; own `BonusForAWhile` on Needs' `Takes` |
 | `morale` 587, `terror` 177 | a mood for one, both, mercs, thralls, squad | Needs `GiveMood` |
 | `bond` 425 | become friends, lovers, rivals | Relations `BecomeTied` |
-| the family events (171) | a wedding; a child's next stage | Relations `Marry`, `ChildGoesOn` |
+| the family events | a wedding; a child's next stage | Relations `Marry`, `ChildGoesOn` |
 | `xp` 201, `training` 39 | skill XP: in the skill the row names, for everybody who knows it (21 rows, `who: skill`), else in the main skill of whoever it names *(main skill: Claude's)*; captives' training sooner or later | Units `GiveXp`, Captives `AddObedience` |
 | `recruit` 162, `captive` 117, `relic` 77, `lootbox` 80 | one, unopened. 36 name the people: a sure lean. 18 name the faction it comes from | Finds `AddCovered` |
 | `skill_item` 62, `potion` 41 | one; 21 name the skill, else thrown | Items `GiveItem` |
@@ -185,10 +185,10 @@ Every worked example is worked out by hand from the code, the list and its numbe
 
    | | Chosen by | Stories | `A`, `B` |
    |---|---|---|---|
-   | Pregnancy | people of the father × of the mother | 1 | father, mother |
-   | Birth | girl or boy × people, of the child | 2, by dice | the same |
-   | First birthday | people of the child | 1st a girl, 2nd a boy | the same |
-   | Return | woman or man × people, of the child | 2, by dice | the same |
+   | Pregnancy | people of the father × of the mother | 2, by dice (4022) | father, mother |
+   | Birth | people of the mother × of the child (4025) | as many as the row has: one that fits the child's gender, by dice | the mother; `B` nobody |
+   | First birthday | people of the father × of the child (4025) | the same | the father. *Claude's:* if he has left, an older story that names only the mother, or the step without a story |
+   | Return | people of one parent × of the child: of the two parents, one by dice; if one has left, the other (4025) | the same | that parent |
    | Wedding | the two peoples, in either order | 4, by the sexes, as above | `A` is the one of the event's first people; both of one people: the lower id *(Claude's)* |
 
    `{C}` is the child's given name: the birth's story says it already, and it exists, since the child was made when the pregnancy was shown. No child is ever cast or stands as a figure. *Test:* an orc man marries an elf woman: event `fw42`, elf and orc; so she is `A`, and the story is the 4th.

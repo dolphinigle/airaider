@@ -89,7 +89,7 @@ The check runs over the result of 1 to 3. *Mercenary company* replaces nothing t
 | What can lie on the quests → `quests/conditions.json` | Quests | 7 | [Quests.md](v6-modules/Quests.md) rule 7 | md | | ready |
 | Factions → `factions/factions.json` | Factions | 9 | `v5:data/factions.ts` with the changes in [Factions.md](v6-modules/Factions.md) part 9 | ts | Bandit, Thug → Outlaw; steps, decay, relations from `P.factions`, `v5:factions/relations.ts` | ready |
 | Trade, contracts, prestige, epithet counts, training | their owners | small | the `P.` tables named on their pages | ts | the ladder as 105 finished rows ([Prestige.md](v6-modules/Prestige.md)) | ready |
-| Events → `events/events.jsonl` | Events | **6,519** and 369 | E-0553 `table/final/four.jsonl` (random 6,103, queued 355, must 61); `one.jsonl` (`slot` queued); then `table/category.jsonl` 578 (written, folder 2) | jsonl | part 3 and 5; `weight` from `weights.py` and `table/final/weights.json` | partly: conditions of the 369; 171 family events |
+| Events → `events/events.jsonl` | Events | **6,519** and 369 | E-0553 `table/final/four.jsonl` (random 6,103, queued 355, must 61); `one.jsonl` (`slot` queued); then `table/category.jsonl` 578 (written, folder 2) | jsonl | part 3 and 5; `weight` from `weights.py` and `table/final/weights.json` | partly: conditions of the 369; the family events |
 | Fame events → `events/fame.jsonl` | Events | 342 | E-0553 `table/final/fame.jsonl` | jsonl | `NW` … → the kingdom there (E-0553 `tiers.py` `LAND`); tier → `TierAtLeast` | ready |
 | Sizes of events → `balance.json` | Events | by star | the table "Sizes by star" in [Events.md](v6-modules/Events.md) part 9 | md | | ready |
 | Small news → `records/news.jsonl` | Records | **747** | E-0553 `table/final/one.jsonl` (`slot` minor) | jsonl | `row` + `thing` → the fact that brings it | partly: which fact |
@@ -375,7 +375,7 @@ Decorations' marks stay in the row, since people wrote them. The old field `type
 
 | Source | What is coming | Converter |
 |---|---|---|
-| Events | **578 category events,** written, their pictures to draw: the same form as `four.jsonl`, with the words `land_pay`, `enemy_harder`, `region_favour`, `faction_quests`, `have_skill` that Events.md part 9 lists. **171 family events** in `table/family/*.jsonl` (351 stories, 432 when each pregnancy has its second, 4022): only id, story, title, text, faces. Kind and peoples stand in `deal.json` under the id (`fw42`); they come by Relations' facts, not by conditions; `{C}` is the child's name | 10 |
+| Events | **578 category events,** written, being drawn (4020): the same form as `four.jsonl`, with the words `land_pay`, `enemy_harder`, `region_favour`, `faction_quests`, `have_skill` that Events.md part 9 lists. **The family events** in `table/family/*.jsonl` (450 by [family.md](family.md) "The events"; being written and drawn, 4025): only id, story, title, text, faces. Kind and peoples stand in `deal.json` under the id (`fw42`); they come by Relations' facts, not by conditions; `{C}` is the child's name | 10 |
 | Events' pictures | men only and women only (B25): a telling "both" gets two more pictures, not two more tellings | the check |
 | Looks | 328 new (246 mercs, 82 combat thralls; E-0763, table not yet accepted); then `tools/look-likes/likes.py update`, background, sounds, marks | 7 |
 | Marks | `raw:E-0737/data2` (3,599 of 6,222 today), enemies, envoys, curios; form B35 | the media tool |

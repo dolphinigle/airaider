@@ -54,7 +54,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B43 | **Family stories for a child with only one parent here:** nearly every birth, birthday and return names both parents, but one may have left | 8 stories | to do, with the family events ([Relations](design/v6-modules/Relations.md) part 12) |
+| B43 | ~~Family stories for a child with only one parent here~~: every birth, birthday and return now shows one parent and the child (4025) | 324 events | being written and drawn by folder 2, with C51 |
 | B44 | **Events with goods or needs that no longer exist** (wands, winterwear; a need of the other side), and a "land in danger" that names no land | about 40 events | to do, with C46 |
 | B45 | **Epithet names for Protector, Snitch and Still in charge** | 3 dispositions, both genders | to do, with B37 |
 | B46 | **Badges and banners for what lies on the quests:** drawn are Blood Moon and Dread Fog | 5 of 7 | to draw |
@@ -102,7 +102,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C47 | **In a shortage, building toggles take goods before needs;** the forecast and the screens say the same | FT-146 (pt 2866) |
 | C48 | **Switches for the rooms' shading in the fort screen:** whole room, borders only, off | FT-137 (pt 2660) |
 | C49 | **The game on the designer's Windows PC over the home network, with our AI server running on this PC** | accepted (pts 3935, 3943, 3948), to build in step 2; the throwaway trial worked (E-0760): [v6-build.md](design/v6-build.md) section 10a |
-| C51 | **Pregnancy, birth, the first birthday and the child's return:** 126 events written (81, 18, 9, 18), to draw, the rules are ready to build | rules: [Relations.md](design/v6-modules/Relations.md) part 10; why: [family.md](design/family.md) (pts 3998, 4001, FT-181) |
+| C51 | **Pregnancy, birth, the first birthday and the child's return:** 405 events (81, 81, 81, 162; pt 4025), being written and drawn, the rules are ready to build | rules: [Relations.md](design/v6-modules/Relations.md) part 10; why: [family.md](design/family.md) (pts 3998, 4001, FT-181) |
 | C52 | **The player's own marriage:** Love Interest and Propose on a merc's card, "Try for a child" on the Character screen, never a random romance; the same gender too. **45 wedding events written, to draw** (one a pair of peoples, four stories each), for the mercs and the player alike | rules, ready to build: [Relations.md](design/v6-modules/Relations.md) parts 3 and 10; why: [family.md](design/family.md) (pts 4001, 4006 to 4011, FT-182) |
 | C53 | **Character creation: every flavor text of the avatar can be changed freely** (background, name, sexual orientation, body type and so on); no points, no stats | [new-company.md](design/new-company.md) (pt 3996) |
 
