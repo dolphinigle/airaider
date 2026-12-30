@@ -19,9 +19,11 @@ W = {}
 for g, part in zip(('woman', 'man'), re.split(r'^## Men$', open(H + '/../../docs/design/body-types.md').read(), flags=re.M)):
     for m in re.finditer(r'^\| \*\*(\w+)\*\*(?: \(`(\w+)`\))? \|.*\| "(.*)" \|$', part, re.M): W[g, (m.group(2) or m.group(1)).lower()] = m.group(3)
 TH = lambda i: '/thrall-' in i; check = sys.argv[1] == '--check'; ids = sys.argv[2:] if check else sys.argv[1:]
-row = lambda i: J(f'{SRC}/rows/{i.split("/")[0]}.json')[i.split('/')[1]]
+OV = J(H + '/overrides.json') if os.path.exists(H + '/overrides.json') else {}  # the designer's changes to E-0763's texts, kept here (E-0763 is folder 5's)
+row = lambda i: {**J(f'{SRC}/rows/{i.split("/")[0]}.json')[i.split('/')[1]], **OV.get(i, {}).get('row', {})}
 def concept(i):
-    f = f'{SRC}/concepts/{i.split("/")[0]}.json'; return (J(f) if os.path.exists(f) else {}).get(i.split('/')[1]) or J(f'{SRC}/pilot/splash.json').get(i)  # the pilot's four stay
+    f = f'{SRC}/concepts/{i.split("/")[0]}.json'; c = (J(f) if os.path.exists(f) else {}).get(i.split('/')[1]) or J(f'{SRC}/pilot/splash.json').get(i)  # the pilot's four stay
+    return c and {**c, **OV.get(i, {}).get('concept', {})}
 if check:
     for i in ids:
         c = concept(i); print(f'\n{i} | {row(i)["name"]}')

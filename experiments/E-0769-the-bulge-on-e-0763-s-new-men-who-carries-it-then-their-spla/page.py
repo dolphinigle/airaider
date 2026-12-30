@@ -1,4 +1,4 @@
-"""E-0769: the page of drawn bulge splashes: python3 -B page.py ID... -> page/index.html (pictures inlined as WebP; click one to enlarge)"""
+"""E-0769: the page of drawn bulge splashes: python3 -B page.py ID... -> raw/page/index.html (pictures inlined as WebP; click one to enlarge)"""
 import sys, os, json, base64, io, html
 from PIL import Image
 H = os.path.dirname(os.path.abspath(__file__)); P = {p['id']: p for p in json.load(open(H + '/picks.json'))}
@@ -10,8 +10,8 @@ for i in sys.argv[1:]:
     if not os.path.exists(f): continue
     p = P[i]; cards.append(f'<figure><button type="button" aria-label="Enlarge {html.escape(p["name"])}"><img src="{uri(f)}" alt="{html.escape(p["name"])}"></button>'
                            f'<figcaption><b>{html.escape(p["name"])}</b><span>{html.escape(p["body"])}, {p["kind"]} · <code>{html.escape(i)}</code></span></figcaption></figure>')
-os.makedirs(H + '/page', exist_ok=True)
-open(H + '/page/index.html', 'w').write(f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+os.makedirs(H + '/raw/page', exist_ok=True)
+open(H + '/raw/page/index.html', 'w').write(f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bulge pilot: five bara men</title>
 <meta name="claude:search" content="A gallery of five anime game character splash pictures of muscular men, a pilot round for review. Each card shows one painted splash with four portrait close-ups; click a picture to see it full size.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;700&display=swap">
@@ -40,4 +40,4 @@ dialog img{{max-width:96vw;max-height:96vh;width:auto;cursor:zoom-out}}
 for(const x of document.querySelectorAll('figure button'))x.addEventListener('click',()=>{{const i=x.querySelector('img');b.src=i.src;b.alt=i.alt;d.showModal()}});
 d.addEventListener('click',()=>d.close())}}</script>
 </body></html>''')
-print(len(cards), 'pictures', os.path.getsize(H + '/page/index.html') // 1024, 'KB')
+print(len(cards), 'pictures', os.path.getsize(H + '/raw/page/index.html') // 1024, 'KB')

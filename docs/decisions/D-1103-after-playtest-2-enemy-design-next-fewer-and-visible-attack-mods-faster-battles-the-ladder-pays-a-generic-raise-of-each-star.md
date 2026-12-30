@@ -8046,3 +8046,7 @@ Next: the remaining concept art (concept-art.md section 7).
 4039. **The picture ideas of the 328 new characters are accepted; they may be drawn** (2026-12-31, the designer; E-0763). Verbatim, on the page's tab "Picture ideas" and the question whether the ideas are fine: "its fine. didnt i approve this before?" *Claude's:* a few first, then the rest, on Codex. The 32 people E-0769 picked (29 heavy men, 3 hunks) are drawn by that session alone; folder 5 draws the other 292 (4 pilots are done), the heavy men it did not pick last.
 
 4042. **The category events are accepted** (2026-12-31, the designer; E-0553). Verbatim, on 20 of the 538 new ones with all their stories and both pictures: "loosk fine".
+
+4040. **E-0769's bulge pilot: the Roman ice-breath mage drawn again, the dragonkin march leader without hair, the other three fine** (2026-12-31, the designer; E-0769, on point 4038). Verbatim: "redraw the roman ice breath mage. the rest are fine"; then "the crocodile: remove his hair from his concept. it makes him look weird." *Claude's:* the mage drawn again from the same prompt; the march leader's "long black braided mane" becomes "no head hair" in his face and look through E-0769 `overrides.json`, since E-0763's row and concept are folder 5's and still say the mane.
+
+4041. **The first nine splashes of the new characters are fine; the rest go on** (2026-12-31, the designer; E-0763). Verbatim, on the page's tab "First splashes" (one of each race): "looks fine".
