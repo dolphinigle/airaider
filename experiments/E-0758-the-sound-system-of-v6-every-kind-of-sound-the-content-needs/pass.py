@@ -19,7 +19,7 @@ i = r.RULES.index('For each person answer'); PER = r.RULES[i:r.RULES.index('LOUD
 END = '\n\nAnswer with only a JSON list, compact, one object a line, in order, each with its "n".\n\n'
 ASK = {
  'people': HEAD + '\n' + PER + LOUD + ATT + SOUNDS + '\n' + AMBI + f'\nSTART: {D(L.START)}\nBLOW: {D(L.BLOW)}\n{MAT}',
- 'enemies': HEAD + 'Each line is an enemy.\n\nFor each answer {"n": 0, "attack": {"start": "", "blow": "", "touches": "", "along": [], "loud": ""}, "struck": "", "under": "", "gait": "", "cry": ""}\n\n' + LOUD.replace('("loud", "work loud")', '("loud")') + ATT + f'"under": the MATERIAL under that, or "".\n"gait": how it moves, from GAIT.\n"cry": only for one that is no human being: its kind of cry, one of: {", ".join(L.CRY)}. Whoever looks and speaks like people (vampires, witches, elves, orcs, wolf and cat people too) gets "".\n\nSTART: {D(L.START)}\nBLOW: {D(L.BLOW)}\nGAIT: {D(L.GAIT)}\n{MAT}',
+ 'enemies': HEAD + 'Each line is an enemy.\n\nFor each answer {"n": 0, "attack": {"start": "", "blow": "", "touches": "", "along": [], "loud": ""}, "struck": "", "under": "", "cry": ""}\n\n' + LOUD.replace('("loud", "work loud")', '("loud")') + ATT + f'"under": the MATERIAL under that, or "".\n"cry": only for one that is no human being: its kind of cry, one of: {", ".join(L.CRY)}. Whoever looks and speaks like people (vampires, witches, elves, orcs, wolf and cat people too) gets "".\n\nSTART: {D(L.START)}\nBLOW: {D(L.BLOW)}\n{MAT}',
  'curios': HEAD + 'Each line is a curio: a thing, an animal or a person in the way on a quest, what is done to it with each skill, and how it looks afterwards. ' + NEW + VOICE + '''
 For each answer {"n": 0, "of": "", "waits": "", "cry": "", "skills": [{"work": "", "loud": "", "gives": ""}], "after": ""}
 "of": the MATERIAL it is mainly made of (a person or animal: "flesh").
@@ -53,12 +53,11 @@ def things():
     T['places'] = ('places', 20, [(l['name'], f"{l['name']}, held by {l['enemy']}, {l['land']}. {l['concept']}") for l in w.J(w.one('E-0676-*') + '/locations.json')])
     R = [l.rstrip('\n').split(' | ') for l in open(w.one('E-0700-*') + '/lands.txt') if l.strip() and l[0] != '#']; R = [x for x in R if x[0] != 'Wasteland'] + [['Wasteland', 'old battlefields and a dead cathedral city, desolate in every season', 'cracked bare earth', '', 'grey', 'grey and dry', 'grey', 'frost and ice, never snow', '']]
     T['lands'] = ('places', 14, [(f'{c[0]}/{s}', f"The open land round the player's fort, {c[0].lower()}, {t}. Behind the fort: {c[1]}. The ground: {c[2]}. {('Winter' if 'winter night' in t else 'Now') + ': ' + c[i] + '.' if i else ''}") for c in R for s, t, i in (('spring', 'a spring day', 4), ('summer', 'a summer day', 5), ('autumn', 'an autumn day', 6), ('winter', 'a winter day', 7), ('night', 'a night, not in winter', 0), ('winter night', 'a winter night', 7))])
-    P = collections.defaultdict(dict); [P[m[1]].__setitem__(int(m[2]), f) for f in glob.glob(w.one('E-0725-*') + '/prompts/home-*-*.txt') if (m := re.search(r'home-(\w+)-(\d+)\.txt', f))]
-    T['homes'] = ('places', 9, [(k, f'The home of a faction, seen from far. {open(v[max(v)]).read()[:1300]}'.replace('\n', ' ')) for k, v in sorted(P.items())])
+    # faction homes: left out, the designer ("faction homes ignore")
     T['decorations'] = ('decorations', 40, w.items()['decoration']); return T
-OK = {'start': list(L.START), 'blow': list(L.BLOW), 'touches': list(L.M), 'along': list(L.M), 'struck': list(L.M), 'under': list(L.M), 'of': list(L.M), 'gait': list(L.GAIT), 'cry': L.CRY, 'step': L.GROUND, 'loud': ['soft', 'normal', 'loud'], 'work loud': ['soft', 'normal', 'loud'],
-      'work': SL, 'gives': SL, 'work beside': AL, 'leisure': AL, 'waits': AL, 'after': AL, 'heard': AL, 'air': AL, 'life': AL, 'far': AL}; OPEN = {'work', 'gives', 'work beside', 'leisure', 'waits', 'after', 'heard', 'air', 'life', 'far'}; SHAPE = {'people': {'attack', 'struck', 'work', 'leisure'}, 'enemies': {'attack', 'struck', 'gait', 'cry'}, 'curios': {'of', 'skills', 'waits'}, 'rooms': {'step', 'heard'}, 'places': {'air', 'life'}, 'decorations': {'heard'}}
-odd = collections.Counter()
+OK = {'start': list(L.START), 'blow': list(L.BLOW), 'touches': list(L.M), 'along': list(L.M), 'struck': list(L.M), 'under': list(L.M), 'of': list(L.M), 'cry': L.CRY, 'step': L.GROUND, 'loud': ['soft', 'normal', 'loud'], 'work loud': ['soft', 'normal', 'loud'],
+      'work': SL, 'gives': SL, 'work beside': AL, 'leisure': AL, 'waits': AL, 'after': AL, 'heard': AL, 'air': AL, 'life': AL, 'far': AL}; OPEN = {'work', 'gives', 'work beside', 'leisure', 'waits', 'after', 'heard', 'air', 'life', 'far'}; SHAPE = {'people': {'attack', 'struck', 'work', 'leisure'}, 'enemies': {'attack', 'struck', 'cry'}, 'curios': {'of', 'skills', 'waits'}, 'rooms': {'step', 'heard'}, 'places': {'air', 'life'}, 'decorations': {'heard'}}
+odd = collections.Counter(); STEP = {'paper': 'carpet', 'ash': 'sand', 'wax': 'stone', 'salt crust': 'sand', 'salt': 'sand', 'bone': 'stone', 'bones': 'gravel', 'glass': 'tile', 'crystal': 'tile', 'cloth': 'carpet', 'straw': 'leaves', 'hay': 'leaves', 'moss': 'grass', 'coins': 'gravel', 'flesh': 'mud', 'rope': 'wood', 'cloud': 'snow'}
 def fix(x):   # every word one of its list, or "new: ..." where the list may grow; a near spelling is mended
     for k, v in list(x.items()):
         if isinstance(v, dict): fix(v)
@@ -68,7 +67,7 @@ def fix(x):   # every word one of its list, or "new: ..." where the list may gro
             for y in (v if isinstance(v, list) else [v]):
                 y = str(y or '').strip()
                 if not y or y in OK[k]: o.append(y); continue
-                n = re.sub(r'^(new|other): *', '', y.lower()); q = difflib.get_close_matches(n, OK[k], 1, .88) or [z for z in OK[k] if k not in OPEN and n and (z in n or n in z)][:1]
+                n = re.sub(r'^(new|other): *', '', y.lower()); q = difflib.get_close_matches(STEP.get(n, n) if k == 'step' else n, OK[k], 1, .95 if k in OPEN else .88) or [z for z in OK[k] if k not in OPEN and n and (z in n or n in z)][:1]
                 o.append(q[0] if q else 'new: ' + n if k in OPEN else ''); odd[k, y if not q else f'{y} = {q[0]}'] += k not in OPEN or bool(q)
             x[k] = [y for y in o if y] if isinstance(v, list) else o[0]
     return x

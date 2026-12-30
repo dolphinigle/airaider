@@ -69,7 +69,7 @@ HAND = {'weather, with rain dripping from a roof, snow sliding off, puddles': 15
 def variant(act, mat):
     v = ACT[act]['variants']; return next((k for k, m in v.items() if mat and mat in m.split(',')), next(iter(v)))
 def count():
-    n = {'starts': len(START), 'in the air': len(AIR), 'blows': len(BLOW), 'materials struck': len(M), 'materials breaking': len(HARD), 'materials stirring': len(LOOSE), 'elements': sum(map(len, ELEMENT.values())), 'steps: grounds and gaits': len(GROUND) + len(GAIT) - 2, 'cries (each: shout, hurt)': len(CRY) * 2,
+    n = {'starts': len(START), 'in the air': len(AIR), 'blows': len(BLOW), 'materials struck': len(M), 'materials breaking': len(HARD), 'materials stirring': len(LOOSE), 'elements': sum(map(len, ELEMENT.values())), 'steps': len(GROUND), 'cries (each: shout, hurt)': len(CRY) * 2,
      'acts': sum(len(v['variants']) for k, v in ACT.items() if k not in VOICE + ['animal']), 'ambience': sum(map(len, AMBIENCE.values())), 'by hand': sum(HAND.values())}; return n, sum(n.values())
 if __name__ == '__main__':
     n, t = count(); print(n, t); print({'M': len(M), 'START': len(START), 'BLOW': len(BLOW), 'ACT': len(ACT), 'AMB': n['ambience'], 'CRY': len(CRY)})
