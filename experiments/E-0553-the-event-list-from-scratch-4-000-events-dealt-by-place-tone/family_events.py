@@ -7,7 +7,7 @@ from llm import ask, lines
 O = 'table/family/'; rd = C.rd; J = lambda f: json.load(open(f)); dump = lambda f, x: json.dump(x, open(f, 'w'), ensure_ascii=False, indent=1)
 RACES = ['northerner', 'westerner', 'easterner', 'southerner', 'wolfkin', 'catfolk', 'elf', 'dragonkin', 'orc']
 WHERE = {m[1].lower(): (m[2], m[3]) for m in re.finditer(r'^\| (\w+) \| ([^|]+?) \| ([^|]+?) \|$', re.search(r'### Where each people sends.*?(?=\n## )', open('../../docs/design/family.md').read(), re.S)[0], re.M) if m[1].lower() in RACES}
-KIND = {'fp': ('Pregnancy', 1, ['{A} a man, the father; {B} a woman, the mother']), 'fb': ('Birth', 2, ['{A} a man, the father; {B} a woman, the mother'] * 2), 'fy': ('First birthday', 2, ['{A} a man, the father; {B} a woman, the mother; {C} a girl', '{A} a man, the father; {B} a woman, the mother; {C} a boy']),
+KIND = {'fp': ('Pregnancy', 2, ['{A} a man, the father; {B} a woman, the mother'] * 2), 'fb': ('Birth', 2, ['{A} a man, the father; {B} a woman, the mother'] * 2), 'fy': ('First birthday', 2, ['{A} a man, the father; {B} a woman, the mother; {C} a girl', '{A} a man, the father; {B} a woman, the mother; {C} a boy']),
         'fr': ('Return', 2, ['{A} a man, the father; {B} a woman, the mother'] * 2), 'fw': ('Wedding', 4, ['{A} a man, {B} a man', '{A} a woman, {B} a woman', '{A} a man, {B} a woman', '{A} a woman, {B} a man'])}
 def deal():
     a = lambda x: ('an ' if x[0] in 'aeo' else 'a ') + x; out = []
@@ -19,7 +19,7 @@ def deal():
     for n, (p, q) in enumerate(itertools.combinations_with_replacement(RACES, 2), 1): add('fw', n, [p, q], f'{{A}} is {a(p)}; {{B}} is {a(q)}.')
     dump(O + 'deal.json', out); print(collections.Counter(e['kind'] for e in out), len(out), 'events', sum(len(e['who']) for e in out), 'stories')
     pick = [('fp', ['wolfkin', 'elf']), ('fp', ['southerner', 'orc']), ('fb', ['girl', 'catfolk']), ('fb', ['boy', 'northerner']), ('fy', ['dragonkin']), ('fy', ['easterner']), ('fr', ['woman', 'orc']), ('fr', ['man', 'wolfkin']), ('fw', ['catfolk', 'dragonkin']), ('fw', ['westerner', 'westerner'])]
-    P = [next(e for e in out if e['id'][:2] == k and e['thing'] == t) for k, t in pick]; dump(O + 'pilot-in.json', P); print([e['id'] for e in P])
+    P = [next(e for e in out if e['id'][:2] == k and e['thing'] == t) for k, t in pick]; print([e['id'] for e in P])  # pilot-in.json stays as the pilot was read
 ABOUT = '\n'.join(f'- {r}: {C.WHO[C.PEOPLE[r]]}' for r in RACES)
 RULES = f'''These are the family events of the game: what happens to a couple of our mercs who marry and have a child. They are the warmest moments of the whole game, and the player has waited a long time for each. Every story makes the player happy for these people. It may be funny, tender, proud or a little sad at a goodbye; it is never sugary.
 
@@ -62,6 +62,20 @@ First think of three different incidents for every story, from the people in it,
 {"id":"fp01","v":1,"title":"...","text":"...","sprites":{"A":"celebrate","B":"talk"}}'''
     t, k = ask(SYS(), q, 'medium'); L = [c for c in lines(t) if c.get('id') in E]; W = L; L = L if not only else sorted([c for c in rd(f'{O}{name}.jsonl') if c['id'] not in E] + L, key=lambda c: (list(KIND).index(c['id'][:2]), c['id'], c['v'])); open(f'{O}{name}.jsonl', 'w').writelines(json.dumps(c, ensure_ascii=False) + '\n' for c in L)
     print(len(W), 'of', sum(len(e['who']) for e in S), k, 'tokens', round(time.time() - t0), 's'); [print(' !', c['id'], c['v'], fault(c, E)) for c in W if fault(c, E)]
+SECOND = '''
+Each of these events has one story already; you write the second, v 2, and a player may meet both. It must be another moment, not another object in the same scene:
+- In most of the first stories {B} tells {A} the news, and he is surprised. So in these somebody else often carries the story: {A}, who has known for a week and cannot keep it; both of them together, telling the hall; a friend, a cook, a smith or a guard of ours who sees it first; or it is a few weeks later, everybody knows, and the two get ready for the child. Spread these over the table, about as many of each. {B} telling {A} may stay in about one of six.
+- It is said plainly in every story that they are going to have a child.
+- About half of the stories need nothing of the two peoples; where one shows, take another trait than the first story did.
+The first stories of the same pairs stand under "Told already" too.
+'''
+def second():  # the second story of all 81 pregnancies, in three tables, each knowing the ones before (D-1103 point 4022)
+    A_ = [e for e in J(O + 'deal.json') if e['id'][:2] == 'fp']; dump(O + 'p2-in.json', A_); E = {e['id']: e for e in A_}; F1 = {c['id']: c for f in ('pilot', 'a1') for c in rd(f'{O}{f}.jsonl') if c['id'][:2] == 'fp'}; out = []
+    for k in range(3):
+        S = A_[k::3]; t0 = time.time()  # every third pair, so that each table has all the peoples
+        q = RULES + SECOND + '\nTold already; yours are other incidents, and share no title with these:\n' + '\n'.join(f"- {c['title']}: {c['text']}" for c in [*F1.values(), *out]) + '\n\nThe events:\n' + '\n'.join(f"{e['id']} | {e['facts']} | the first story: {F1[e['id']]['title']}" for e in S) + '\n\nFirst think of three different incidents for every story, from the people in it, and take the one that a player would tell a friend about and believe at once. Then answer with one JSON line a story, in order, nothing else. "sprites" is what each of {A} and {B} who stands in the text does on the screen: rest, talk, surprised, celebrate, sad, work, walk, leisure or idle.\n{"id":"fp01","v":2,"title":"...","text":"...","sprites":{"A":"celebrate","B":"talk"}}'
+        L = [{**c, 'v': 2} for c in lines(ask(SYS(), q, 'medium')[0]) if c.get('id') in {e['id'] for e in S}]; out += L; print(k, len(L), 'of', len(S), round(time.time() - t0), 's', [(c['id'], fault(c, E)) for c in L if fault(c, E)], flush=True)
+        open(O + 'p2.jsonl', 'w').writelines(json.dumps(c, ensure_ascii=False) + '\n' for c in sorted(out, key=lambda c: c['id']))
 def read(name):  # a fresh reader who knows only the facts
     S = {e['id']: e for e in J(f'{O}{name}-in.json')}; L = rd(f'{O}{name}.jsonl')
     q = '''Each line is a card of a game: an event in the life of a married couple of mercs. You see the facts and the story. Read it once, as a player. Give marks from 1 to 5:
@@ -125,7 +139,7 @@ def prompts(name):
     X.dump(A.D + 'family/gate.json', [dict(id=r['id'], concept=f"{S[r['id']]['title']}: {S[r['id']]['text']}", artConcept=f"{r['place']}; {'; '.join(', '.join(filter(None, p)) for p in r['people'])}; behind: {r['behind']} {r['others']}; {r['mood']}; {r['hour']}; {r['view']}") for r in R])
     X.dump(A.D + 'family/art-table.json', dict(table='gate.json', reader='Claude, all ten, 2026-12-30', approved=dict(point=int(os.environ['POINT']), words='go ahead and pilot the family events')), 0); print(len(R), 'prompts')
 # ---- every story drawn (D-1103 point 4019 or so: "draw all of them"); final ids; SET=fam men_draw.py ----
-FILES = ('pilot', 'a1', 'a2', 'w1', 'w2', 'w3', 'w4'); FIRST = 7116  # e6538 to e7115 are the category events (category.py)
+FILES = ('pilot', 'a1', 'a2', 'w1', 'w2', 'w3', 'w4', 'p2'); FIRST = 7116  # e6538 to e7115 are the category events (category.py)
 def ids(): return {e['id']: f'e{FIRST + k}' for k, e in enumerate(J(O + 'deal.json'))}
 def rows():
     N = ids(); S = {e['id']: e for e in J(O + 'deal.json')}; return [dict(id=f"{N[c['id']]}-{c['v']}", src=f"{c['id']}-{c['v']}", table=f, why=S[c['id']]['kind'] + ' in the family', facts=S[c['id']]['facts'], v=c['v'] if c['id'][:2] == 'fw' else 3, who=S[c['id']]['who'][c['v'] - 1], title=c['title'], text=c['text']) for f in FILES for c in rd(f'{O}{f}.jsonl')]
@@ -134,7 +148,7 @@ BABY = '\nIn these stories (birth, first birthday) there is a baby. That is righ
 def artplan():
     import art_lean as A, mixed as X; from concurrent.futures import ThreadPoolExecutor; Q = A.D + 'family/all/'; os.makedirs(Q, exist_ok=True); R = [r for r in rows() if not drawn(r)]; T = {}
     for f in FILES:
-        L = [r for r in R if r['table'] == f]; k = 2 if f in ('a1', 'a2') else 1; m = -(-len(L) // k)
+        L = [r for r in R if r['table'] == f]; k = 2 if f in ('a1', 'a2', 'p2') else 1; m = -(-len(L) // k)
         for j in range(k): T[f'{f}{"xy"[j] if k > 1 else ""}'] = L[j * m:(j + 1) * m]
     def no(got, e):
         if e['id'] not in got: return 'missing'
