@@ -1,6 +1,6 @@
 """The curios' marks, strict (D-1103 point 3811: "many are forced and make no sense"). An effect stays only when the text says so in words that can be quoted (code looks the quote up), or when it is plainly painted; then one strict look at the picture throws out what is forced.
   python3 -B curio2.py N [SEED]   -> raw/curio2.json      curio2.mark(o) is what bulk.py calls"""
-from mark import *
+from mark import *; import subprocess, shutil
 SAY = """Each line tells of a painted, still picture in a fantasy game: a thing, an animal or a person found on a quest, first as it is found, then after somebody has dealt with it. The game can lay one small moving effect on such a picture. Most of them are simply still, and [] is the right answer. For each line give:
 - "before": what the first text says goes on all the time by itself: fire burning, smoke or steam rising, water running or dripping, a light glowing, insects circling, somebody asleep. Each {{"kind": a word of the list, "on": the thing, 1 to 4 words, "says": the exact words of the text that say it}}. The words must name the fire, smoke, steam, water, light or whatever it is; what one could merely imagine there stays out. A person or an animal that moves, snaps, shouts or breathes is still a still picture.
 - "after": the same, from the text after "AFTER".
@@ -17,15 +17,20 @@ The game wants to lay moving effects on it:
 Be the strict art director. For each number answer "yes" only when a player would find it natural at first glance: it is plainly painted there (a real flame, real smoke, a real shine of its own) or the text says it in so many words, and the picture has the thing it comes from. Answer "no" when a player would ask why it is there. When in doubt, "no": a still picture is fine.
 Answer with only JSON: {{"1": "yes", ...}}"""
 flat = lambda s: re.sub(r'[^a-z0-9 ]', '', re.sub(r'\s+', ' ', str(s).lower())).strip()
+def opus(p):
+    """texts are read by Opus, never by Haiku (points 3925, 3927)"""
+    env = {k: v for k, v in os.environ.items() if k not in ('ANTHROPIC_API_KEY', 'OPENAI_API_KEY') and not k.startswith('CLAUDE')}
+    r = subprocess.run(['nice', '-n', '19', shutil.which('claude') or '/home/irvan/.local/bin/claude', '-p', '--model', 'opus', '--effort', 'medium', '--system-prompt', 'You read texts exactly and answer with only the JSON that is asked for.', '--output-format', 'json', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands'], input=p, capture_output=True, text=True, timeout=600, env=env, cwd=H + '/raw')
+    r = json.loads(r.stdout); r = r[-1] if isinstance(r, list) else r; s = str(r.get('result') or ''); assert not r.get('is_error') and '{' in s, s[:200]; return s
 def say(O):
     def ten(g):
         t = '\n'.join(f"{n}. {o['name']}: {o['text']} AFTER: {o['after']} SKILLS: " + '; '.join(f'{a} ({b})' for a, b in o['skills']) for n, o in enumerate(g, 1)); p = SAY.format(l=LIST, t=t)
         for _ in range(3):
-            try: r = js(call([], p, {})); assert all(str(n) in r for n in range(1, len(g) + 1)); return r
+            try: r = js(opus(p)); assert all(str(n) in r for n in range(1, len(g) + 1)); return r
             except Exception as e: err = e
         raise err
     G = [O[i:i + 10] for i in range(0, len(O), 10)]
-    with X(4) as ex: R = list(ex.map(lambda g: keep('s-' + hashlib.md5(('2|' + '|'.join(o['id'] for o in g)).encode()).hexdigest()[:12], lambda: ten(g)), G))
+    with X(4) as ex: R = list(ex.map(lambda g: keep('s-' + hashlib.md5(('opus|' + '|'.join(o['id'] for o in g)).encode()).hexdigest()[:12], lambda: ten(g)), G))
     for g, r in zip(G, R):
         for n, o in enumerate(g, 1):
             v = r[str(n)]; o['unsaid'] = []; T = {}
@@ -57,7 +62,7 @@ def mark(o):
         out[side] = {'effects': E, 'dropped': drop}
     out['hits'] = [dict(skill=h['skill'], x=h['x'], y=h['y'], burst=o['told']['skills'].get(h['skill'], '')) for h in o['marks']['before'].get('hits', [])]; return out
 if __name__ == '__main__':
-    O = pick('curio', int(sys.argv[1]), int(sys.argv[2]) if len(sys.argv) > 2 else 17); say(O)
+    O = pick(os.environ.get('SET', 'curio'), int(sys.argv[1]), int(sys.argv[2]) if len(sys.argv) > 2 else 17); say(O)
     with X(7) as ex: R = list(ex.map(mark, O))
     for o, r in zip(O, R): o['marks'] = r
     json.dump(O, open(f'{H}/raw/curio2.json', 'w'), indent=1, ensure_ascii=False); n = sum(bool(r['before']['effects'] or r['after']['effects']) for r in R); print(len(O), 'with something:', n, 'with a skill burst:', sum(any(h['burst'] for h in r['hits']) for r in R))
