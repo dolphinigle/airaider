@@ -452,8 +452,9 @@ Page: https://claude.ai/artifact/A1H4YWh59gqdZ5RGvZJ7Kj (`lands_page2.py`): the 
 | A captive from one people (9) | 18 | 4★, 5★ |
 | One need of the mercs is free (7 needs) | 15 missing | one each at 1★ to 5★ |
 | One need of the mercs is used up faster (7) | 15 missing | one each at 1★ to 5★ |
+| One need of the mercs is used up slower (7; point 3993) | 11 missing | one each at 2★, 3★ (1★ is full) |
 | Blood Moon, Dread Fog | 8 | one each at 2★ to 5★ |
 | A faction's treasure: a relic or a lootbox (9) | 18 | 4★, 5★ |
 
-  - Agreed: 567. Both lists by star, on a page: `category_page.py`, https://claude.ai/artifact/PE9ocsLLGahA3muVUzUV3U (it replaced the table of shares of `final_need.py`).
+  - Agreed: 578. The principles behind it: `docs/design/events.md`, "Planning new events". Both lists by star, on a page: `category_page.py`, https://claude.ai/artifact/PE9ocsLLGahA3muVUzUV3U (it replaced the table of shares of `final_need.py`).
   - When the list is final: a pilot of about 20 from all categories, shown; then the rest; each with four stories (men, women, man and woman, woman and man) and its two mixed pictures. The four condition stories in `table/conditions/draft.json` (Blood Moon, Dread Fog, a land in danger, a land's good week) can fill one place each.
