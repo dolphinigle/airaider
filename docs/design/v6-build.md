@@ -202,7 +202,7 @@ Where each system's rules stand, and in which step it is built. The modules they
 - **It always uses real AI** (3943), with our keys, which never leave this PC. *Claude's:* the automatic tests don't ask the server; they use written answers inside the game (section 10).
 - **A public build knows only the public address;** the test key and the test shop are not in it.
 - **What this can't prove:** Steam's login and payment, the way over the internet, many players at once.
-- **When:** a trial now, thrown away ([E-0760](../../experiments/E-0760-throwaway-a-windows-game-built-on-this-linux-pc-and-started-/README.md)); the real starter, written from scratch, in step 2, with the first thing that draws; the server from step 3, as section 12 says.
+- **When:** a throwaway trial worked on 30 December 2026 ([E-0760](../../experiments/E-0760-throwaway-a-windows-game-built-on-this-linux-pc-and-started-/README.md)); the real starter, written from scratch, in step 2, with the first thing that draws; the server from step 3, as section 12 says.
 - **Later:** Steam's beta branch takes the starter's place; the game itself doesn't change.
 
 ## 11. How it is checked
