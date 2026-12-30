@@ -2,10 +2,10 @@
 id: E-0769
 title: The bulge on E-0763's new men: who carries it, then their splashes with the line
 date: 2026-12-30
-status: running           # planned | running | done | abandoned
+status: done           # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Which of E-0763's 91 heavy men (and which hunks) carry the large bulge, and do their splashes draw it SFW with unit-art.md's line?
-verdict:                  # one line, filled in when done: the answer
+verdict: 32 of the 91 heavy men and hunks carry the bulge (a third where the clothes allow), all drawn SFW on Codex; a revealing one-piece with the line is refused by the image model.
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -64,6 +64,8 @@ E-0763 made 328 new characters; its 91 heavy men (59 bara, 14 beefy, 14 burly, 4
 
 **The poses of the other 27 (31 December), swaps:** four poses hide the front, so four men change in `picks.json` (the table above is the first pick): the catkin amber-polisher thrall (lies in a cage, ankle-length one-piece) for the orc falconer thrall (arm flung high); the orc cherry grower (cherry basket on his lap) for the dragonkin bear-hug wrestler (arms flung wide); the dragonkin graveyard-keeper thrall (kneels, a skull across his thigh) for the dragonkin palace-doorkeeper thrall (snug hose, braced); the Japanese watermelon grower, hunk (sits behind a watermelon) for the catkin broadsword-and-targe gallant, hunk (tight breeches, surfing his targe). The pilot is accepted ("allg ood").
 
+**The other 27 (point 4043), 31 December:** drawn on Codex with `run.sh rest.txt` (84% of the week before). The beach islander wrestler (`southerner-man/dark-5`: a high-cut knitted wrestling suit scooped to the navel) was refused by OpenAI's safety system as sexual; the prompt was not reworded to get past it, he leaves the list (drawn by folder 5 without the line) and the Roman wall-shattering singer (`westerner-man/magic-unorthodox-5`, standing, close breeches) takes his place. Haiku (`raw/look-27.txt`): all SFW; one fault, a small child in the crowd behind the Slavic black-star champion ("sheltering townsfolk"): his crowd made grown-up in `overrides.json` and drawn again (the first kept as `-child`); the new one turns his back, the front not in view, kept (D-0905). Page with all 32 (pictures as WebP files beside it): https://claude.ai/artifact/Kj3bWWsk544ZqhG5jLFjqW. Pictures: `raw/pics/<table>~<id>.png`.
+
 ## Verdict
 
-Pending.
+32 of E-0763's new men carry the bulge, all drawn SFW, splash only. A revealing one-piece plus the line is refused by the image model; the bulge suits trousers, breeches and loincloths. Their sheets are drawn without the line, with everybody else's.
