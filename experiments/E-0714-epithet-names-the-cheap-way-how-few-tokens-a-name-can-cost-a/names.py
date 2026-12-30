@@ -36,7 +36,7 @@ def entries():
         n += 1; name = re.sub(r'\s*\(.*', '', head).strip()
         out[name] = dict(who=who[1], talk=talk[1] if talk else '', only='m' if re.search(r'\((man)\b', head) or ', man only' in head else 'w' if 'woman only' in head else '', head=head)
     names = list(out)
-    for i, k in enumerate(names): out[k]['thrall'] = i >= len(names) - 32
+    for i, k in enumerate(names): out[k]['thrall'] = i >= len(names) - 34  # the dispositions stand last
     return out
 ENT = entries()
 PEOPLE = [f'{k}|{g}' for k, e in ENT.items() for g in 'mw' if e['only'] in ('', g)]

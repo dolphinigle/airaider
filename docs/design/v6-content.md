@@ -404,7 +404,7 @@ Known and listed in [v6-todo.md](../v6-todo.md): B17, B18, B25, B32, B35, B36, B
 
 | | What | Who | How big |
 |---|---|---|---|
-| 1 | **Epithet names** for Protector, Snitch and Still in charge: E-0714 `thralls.json` and `thralls-once.json` have 32 dispositions, *Captured noble* among them, but not these three | the writer of B37 | 3 dispositions × 2 genders in both files; those of Captured noble go, as its lines do |
+| 1 | *Done 31 December 2026:* the epithet names of Protector, Snitch and Still in charge (E-0714) | | |
 | 2 | **The conditions of 86 epithets and 171 goal steps,** and when each goal unlocks and appears: only sentences today | the implementor, with Epithets and Records | by hand, from the sentences |
 | 3 | **369 queued events and 747 small news have no conditions.** What brings them is only in `row` and `thing` ("Orc Horde / recruit20", "Wolfkin Tribes + Orc Horde + trade war", "5★") | the implementor: a list `row` → fact, 47 kinds of row (43 of them small news) | converter 10 |
 | 4 | **29 events name goods that are gone:** wands, fine wands, winterwear (e0345, e1047, e1151, e1471, e1993, e2082 …) | the writer of the events | 29 rows: another good, the text with it |

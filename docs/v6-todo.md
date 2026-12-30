@@ -56,7 +56,6 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 |---|---|---|---|
 | B43 | **A birth or first birthday with one parent gone** has no story: both show both parents (4027, 4028) | small news lines | the step goes on without an event ([Relations](design/v6-modules/Relations.md) part 12); more stories only if the designer wants them |
 | B44 | **Events with goods or needs that no longer exist** (wands, winterwear; a need of the other side), and a "land in danger" that names no land | about 40 events | to do, with C46 |
-| B45 | **Epithet names for Protector, Snitch and Still in charge** | 3 dispositions, both genders | to do, with B37 |
 | B46 | **Badges and banners for what lies on the quests:** drawn are Blood Moon and Dread Fog | 5 of 7 | to draw |
 | B47 | **Which events are meant to have no picture:** no list says | 1,548 stories, most of them small news | to settle, folder 2 |
 | B48 | **Sounds for the other sex of the recruit and captive curios;** the Wasteland's weathers; the Fae's own leans to the fighting classes | 721; 1; 1 | small, any session |
