@@ -224,6 +224,6 @@ None of them is a home step.
 
 ## 13. Questions for the designer
 
-**How big are a new Prestige tier and the family's events in the paper?** *Proposed:* a wedding, a birth, a child who comes home, and a new tier: 5 stars, the whole page, as the first of each epithet has. A pregnancy and a first birthday: 3 stars.
+**How big a new Prestige tier and the family's events stand in the paper: the designer sets it** (4030: "leave it to me"). One field in their rows; nothing waits for it.
 
 *(Settled: The week's tiny story goes: "i think just remove … nobody seems to read those", 1889.)*

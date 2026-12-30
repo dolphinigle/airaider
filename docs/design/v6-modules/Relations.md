@@ -285,7 +285,7 @@ A status is lost only 10 beyond its threshold; then the highest one below it tha
 | Stage | Begins when this event is shown | The next is due | Its fact |
 |---|---|---|---|
 | `Expected` | pregnancy | 9 weeks later | `BirthDue` |
-| `Baby` | birth | 12 weeks later | `BirthdayDue` |
+| `Baby` | birth | 16 weeks later, a year (4030) | `BirthdayDue` |
 | `Away` | first birthday; `SentAway` is this week | 60 to 120 weeks later, thrown now, all equally likely | `ReturnDue` |
 | joins | return | | |
 
@@ -328,8 +328,8 @@ A status is lost only 10 beyond its threshold; then the highest one below it tha
 > | 35 | the pregnancy is shown: `ChildGoesOn` | `Shown`; the child is made, `Unmet`; `Next` 44; chemistry +10, opinion +40 |
 > | 41 to 43 | Ann can't go on quests (`OffQuests`) | |
 > | end of 43 | `BirthDue` | `Next` none |
-> | 44 | the birth is shown | `Baby`, the child in `Kin`, `Next` 56; chemistry +3, opinion +20 |
-> | end of 55, then 56 | `BirthdayDue`; the first birthday is shown | `Away`, `SentAway` 56; 88 weeks are thrown: `Next` 144 |
+> | 44 | the birth is shown | `Baby`, the child in `Kin`, `Next` 60; chemistry +3, opinion +20 |
+> | end of 59, then 60 | `BirthdayDue`; the first birthday is shown | `Away`, `SentAway` 60; 84 weeks are thrown: `Next` 144 |
 > | 70 | Bob is dismissed and gone | the row stays, for Ann |
 > | end of 143 | `ComesHome` in Units, `ReturnDue` | `Next` none; the child has a look, still `Unmet` |
 > | 144 | the first week of Year 10: only a MUST comes, the queue waits | |
@@ -353,7 +353,7 @@ A status is lost only 10 beyond its threshold; then the highest one below it tha
 | Fell in love | 10 | 6 | Both |
 | Got married | 20 | 24 | Both |
 | At the wedding | 3 | 4 | All other mercs |
-| Expecting a child / Our child is born / Our child is one / Our child is home | 10 each, side by side | 12 | Both parents, those who are here (4029) |
+| Expecting a child / Our child is born / Our child is one / Our child is home | 10 each, side by side | 16, a year (4030) | Both parents, those who are here (4029) |
 | A birth in the company / A child came home | 3 each | 4 | All other mercs (4029) |
 | Dumped / Divorced | −15 / −20 | 12 / 24 | The one who was left |
 | Broke it off | −5 | 6 | The one who left |
@@ -398,6 +398,6 @@ Thralls have them too; for them they count as Terror (1536). A mood of a kind re
 
 ## 13. Questions for the designer
 
-**When is a first birthday?** [family.md](../family.md) counts a year as 12 weeks, but v6's year has 16 (2001), and the paper and the calendar show it. *Proposed:* the birthday comes 16 weeks after the birth; the 60 to 120 weeks until the return stay, since time runs differently there anyway. Until that is answered: 12.
+None. *(Settled: a year is 16 weeks, so the first birthday comes 16 weeks after the birth, 4030.)*
 
 *(Settled, 3863: one opinion for two people, the same both ways.)*

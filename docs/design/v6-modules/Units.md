@@ -247,7 +247,7 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 
 1. **Leans** of the order: each holds at its chance: guaranteed 100, near sure 99, very likely 95, likely 80, probably 75, maybe 40%.
 2. **Attributes:** a whole number by `attrOdds` (10 is 21.8%, 5 and 15 are 0.1%), then −0.5 to +0.4, kept in 5.0 to 15.0.
-3. **Race** by weight (all equal); gender even. The setting `Shown` does not touch it (your own people stay as they are, 273; see part 13).
+3. **Race** by weight (all equal); gender even. The setting `Shown` does not touch it: both sexes go on coming, and the player asks for one with the notices of the recruit building and the Captive Market (Finds' `SetWish`; 4030). *Claude's:* somebody found at a curio is of the sex the curio showed.
 4. **How many skills with stars:** 2 to 7 at 5, 55, 37, 2.7, 0.29, 0.01%. Of them 0, 1 or 2 combat ones at 50, 35, 15%; at least one is not.
 5. **Their stars:** 1½ to 5★, each half step 0.4 times as likely; a lean is a floor. A skill never gets less than its least star: 2★ Artistry, Leadership, Lore, Smithing, Roguery, Animal Handling, Doctor, Magic, Spirit; 3★ Alchemy; others 1½★.
 6. **Nature and Athletics** at 1★ for everybody (D-1080: not Survival). All levels 1.
@@ -358,6 +358,6 @@ Nothing.
 
 ## 13. Questions for the designer
 
-1. **With women (or men) switched off in the pictures, do new recruits and captives of that sex still come?** The curio they are found at would show a man, the card then a woman. *Proposed:* no: who is found from then on is of the sex that is shown; only the people you already have stay as they are. *Until answered: step 3 stays even.*
+None. *(Settled: men or women switched off in the pictures change nothing about who comes; that is what the notices are for, 4030.)*
 
 *(Settled: body and height come from the look (D-1212, 3938). Which look: by archetype and disposition (3980), no longer by background.)*
