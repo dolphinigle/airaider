@@ -16,14 +16,15 @@ def prompt(b):
 The background is **{b}**: {BG[b][0]} It covers: {BG[b][1]}, and jobs like them.
 The game's other backgrounds have jobs of their own, so stay out of theirs: {'; '.join(f'{x} ({BG[x][1]})' for x in BG if x != b)}.
 
-For inspiration, what the people of this background are in the game's own table of characters (their titles; take the job, not the person):
+The people of this background in the game's own table of characters (their titles; take the job and leave out the person, the weapon and the animal: "one-eyed butcher" is a butcher):
 {', '.join(cast(b))}.
 
 How to choose:
-- **A job is one to four plain, everyday words, such as "city guard" or "ship's cook".** A player who hears only the job can picture somebody doing it. Not a rank of skill, not a nickname, no name of a place or people.
+- **A job is what somebody answers when asked what they do: "city guard", "army scout", "innkeeper", "ship's cook".** One to three plain, everyday words; a player who hears only the job can picture somebody doing it.
+- **Not too particular.** A job is its own only when the life is another one: a ship's cook lives otherwise than a palace cook, and a bodyguard otherwise than a night watchman. But a guard of a museum, of a bank and of a cheese cellar are all just a guard, and the keepers of a forest inn and of a mountain inn are both innkeepers. The story writer will think of the particular place later.
+- **Start from the jobs of the people above: every real job among them is used.** Then add those that are missing and that a player would look for in a fantasy world, only where they give clearly another kind of story. Nothing odd, nothing modern, no school and no orphanage.
 - **It suits the archetype: a funny, warm or proud thing could easily happen to just this kind of person in just this job.** Sometimes the job fits them perfectly, sometimes it is the last job they should have. Both make good stories.
-- **It makes sense before it is different.** It is a job that somebody in a fantasy world would truly have. Nothing odd is made up to be unique.
-- **Plan the whole table together, for variety.** The two jobs of a cell are far apart from each other, and all the jobs in a row are different. Across the table use as many different jobs as this background truly has, 200 or more if it can. The ordinary ones come back more often, at most eight times in all, and an unusual one once or twice. Include the classics of fantasy that a player would look for.
+- **Plan the whole table together, for variety.** The two jobs of a cell are far apart from each other, and all the jobs in a row are different. A good job comes back often, up to about fifteen times, spread over very different archetypes; an unusual one a few times. No one kind of job (guards, innkeepers) takes over the table.
 - Merc and captive, woman and man: any job can be anybody's. No children.
 
 The archetypes ({len(A)}):
@@ -43,7 +44,7 @@ def ask(b):
 def check(b, R):
     J = Counter(j.lower() for r in R.values() for k in r for j in r[k]); bad = [a for a in A if a not in R or sorted(R[a]) != sorted(keys(a)) or any(len(v) != 2 for v in R[a].values())]
     twice = [a for a, r in R.items() if max(Counter(j.lower() for v in r.values() for j in v).values()) > 1]
-    print(f"{b}: {sum(J.values())} jobs, {len(J)} different; used most: {J.most_common(12)}; once: {sum(v == 1 for v in J.values())}; over 8: {sum(v > 8 for v in J.values())}; rows missing or wrong: {bad}; a job twice in a row: {len(twice)} {twice[:6]}; over 4 words: {[j for j in J if len(j.split()) > 4][:6]}")
+    print(f"{b}: {sum(J.values())} jobs, {len(J)} different; used most: {J.most_common(12)}; once: {sum(v == 1 for v in J.values())}; over 15: {sum(v > 15 for v in J.values())}; rows missing or wrong: {bad}; a job twice in a row: {len(twice)} {twice[:6]}; over 4 words: {[j for j in J if len(j.split()) > 4][:6]}")
 if __name__ == '__main__':
     B = [x for x in sys.argv[1:] if x[0] != '-']
     with ThreadPoolExecutor(4) as ex: R = dict(zip(B, ex.map(ask, B)))
