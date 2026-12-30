@@ -407,6 +407,15 @@ W('sawing wood', 'a hand saw cuts wood', BH('0559', '0016') + ['v6-work-saw'], .
 W('sharpening a blade', 'a sword blade is sharpened, metal scrape', BH('0832', '0327', '0329', '0330', '0833'), .9, whoosh=True, each=1)
 N('wood creaking', 'old wood creaks', BH('0605', '3208', '3207') + ['BasementDoor_04', 'Clean Wood Creek'], 2.4, least=.3, whoosh=True, each=1, takes=4)
 W('wood creaks under weight', 'old wood creaks under weight', BH('0605', '3206', '3207'), 1.4, least=.3, whoosh=True, each=2)
+X('bowstring', 'a bow string is pulled and released', [[P('by-hand/0554', a, .6, .35), P(k, b, d, 1, .5)] for a, k, b, d in ((8.44, 'v6-work-bow-1', 0, .54), (10.08, 'v6-swing-bow-1', 0, .6), (5.58, "Hawk's Arrow Flies", .64, .76))])           # 0554: the string of a bow under strain; 0549, a real shot, was tried and scored far worse
+GL('jaw harp', 'a jaw harp twangs', 8, [('now', BH(k), at, 1, dict(most=2, rate=(r, r), whoosh=True, each=1)) for k, at, r in (('2278', [0, 4], 1), ('2280', [.75, 4.75], 1), ('2279', [1.5, 5.5], 1), ('2284', [2.25, 2.5, 6.5], 1), ('2283', [3, 7], 1), ('2281', [3.5, 6.25], 1))])
+GL('choir', 'a choir sings softly, far away', 20, [('syn', Y.sung, 1)], far=.4)
+N('wings', 'a bird flaps its wings', BH('0841', '0840', '0476', '2891', '2892'), 1.6, whoosh=True, each=1, takes=4, gate=4)
+W('cork squeaks in tight', 'a cork squeaks into a bottle', BH('1720', '0273', '1719'), .9, whoosh=True, each=1)
+W('stirring something dry', 'stirring dry grains in a bowl', BH('2073', '2072') + ['BuckwheatHulls'], 1.2, whoosh=True, each=1)
+W('ice cracks', 'ice cracks', BH('2205', '2208', '2206') + ['ice, surface cracking'], 1.0, each=1)
+B('slap', 'a sharp slap', BH('0597', '1152') + ['Leather Hit Smack'], .35, each=2)
+GL('pigeons', 'pigeons coo', 18, [('now', [('by-hand/0222', x, 1.45) for x in (59.6, 61.1, 62.6, 64.1, 65.6)], [.3, 1.8, 3.3, 4.8, 9.2, 10.7, 12.2, 13.7], 1, dict(lo=230, hi=900, rate=(1, 1), whoosh=True)), ('now', ['by-hand/0840'], [7], .2, dict(most=1.5, whoosh=True))])          # a real dove, every 1.5 s, under the small birds of a country dawn
 # ---- everything else of the list, by its own name: the files own.json named, then what the ear model finds in the index
 import json, pathlib
 H = pathlib.Path(__file__).resolve().parent; L = json.loads((H / 'list.json').read_text()); OWN = json.loads((H / 'raw/own.json').read_text()); HOW = {'once': ('one', 2.0), 'on each blow': ('one', 1.2), 'back and forth': ('one', .9), 'as long as they do it': ('loop', 8), 'all the while': ('loop', 24), 'now and then': ('one', 3.5)}
