@@ -44,7 +44,7 @@ def weak():
         o += '<table class="stack"><thead><tr><th>Group</th><th>Badly placed, now and after</th><th>New character</th><th>Also suits</th></tr></thead><tbody>' + ''.join(f'<tr><td><b>{esc(title(r["group"]))}</b><br><small>{r["looks"]} pictures now</small></td><td><span class="bar"><i style="width:{pc(r["before"])}%"></i><i class="af" style="width:{pc(r["after"])}%"></i></span>{pc(r["before"])}% to {pc(r["after"])}%</td><td><b class="new">{esc(r["add"])}</b><br><small>or {esc(", ".join(r["or_"]))}</small></td><td>{esc(", ".join([x for x in r["helps"] if x != r["add"]][:9]))}</td></tr>' for r in R) + '</tbody></table></section>'
     return o
 if __name__ == '__main__':
-    READY = os.path.exists(newtab.ME + '/tables/ready'); IDEAS = os.path.exists(newtab.ME + '/concepts/ready'); TABS = [('ideas', 'Picture ideas')] * IDEAS + [('new', 'New characters')] * READY + [('pilot', 'Pilot splashes')] + [('weak', 'Weak spots'), ('sample', '20 groups by chance')]
+    READY = os.path.exists(newtab.ME + '/tables/ready'); IDEAS = os.path.exists(newtab.ME + '/concepts/ready'); TABS = [('ideas', 'Picture ideas')] * IDEAS + [('new', 'New characters')] * READY + [('pilot', 'First splashes')] + [('weak', 'Weak spots'), ('sample', '20 groups by chance')]
     P = pick(); h = collections.Counter(); m = collections.Counter()
     for k in G:
         for p, (i, _) in enumerate(G[k]):
