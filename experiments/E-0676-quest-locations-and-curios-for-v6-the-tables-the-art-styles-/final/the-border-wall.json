@@ -214,7 +214,17 @@
     "Foot of the wall",
     "Passport hall"
    ],
-   "after": "He sits on his trunk and laughs, the snow shaken off and his papers thrown up in the air."
+   "after": "He sits on his trunk and laughs, the snow shaken off and his papers thrown up in the air.",
+   "other": {
+    "sex": "woman",
+    "name": "Traveller without a stamp",
+    "concept": "A dragonkin woman with snow on her hat and shoulders, sitting on her trunk with a stack of papers, waiting for the last stamp.",
+    "skills": [
+     "offers her work for which she needs no stamp at all",
+     "paints her a stamp that looks far better than the real one"
+    ],
+    "after": "She sits on her trunk and laughs, the snow shaken off and her papers thrown up in the air."
+   }
   },
   {
    "name": "Army messenger",
@@ -241,7 +251,17 @@
     "Foot of the wall"
    ],
    "after": "She sits on her sledge with a sour face, roped from her shoulders to her knees, her hands tied, one foot still without its boot.",
-   "classic": "enemy messenger; rope from shoulders to knees"
+   "classic": "enemy messenger; rope from shoulders to knees",
+   "other": {
+    "sex": "man",
+    "name": "Army messenger",
+    "concept": "An elf man in the army's blue cape on a small sledge, hiding a letter with a big red seal in his empty boot.",
+    "skills": [
+     "roars at him to hold still while he is roped up",
+     "lights a fire for his cold foot, and ropes him up while he warms it"
+    ],
+    "after": "He sits on his sledge with a sour face, roped from his shoulders to his knees, his hands tied, one foot still without its boot."
+   }
   },
   {
    "name": "Giant's arrow",

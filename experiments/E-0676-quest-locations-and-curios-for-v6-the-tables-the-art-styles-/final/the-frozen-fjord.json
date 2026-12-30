@@ -219,6 +219,16 @@
     "before": "a grown, broad-shouldered human woman with a round, tired face and thick blond braids, in a brown fur vest, a red wool shirt and heavy boots, sitting on the edge of a small wooden rowing boat that is frozen up to its rim in a low block of blue ice. A long ice saw with big teeth lies across her knees, and her chin rests in one hand.",
     "after": "the same woman with the same face, braids and clothes, standing upright in front of the same frozen boat with a big grin, the long saw over one shoulder and a packed leather travel bag on her back."
    },
+   "other": {
+    "sex": "man",
+    "name": "Man with an ice saw",
+    "concept": "A tired, broad-shouldered man in a fur vest, a long ice saw on his knees, sitting on his little boat in a block of ice.",
+    "skills": [
+     "tells him that the company needs somebody who never gives up",
+     "promises him good pay, enough to buy a new boat"
+    ],
+    "after": "He stands in front of the frozen boat with a big grin, the saw over his shoulder and a travel bag on his back."
+   },
    "height": null
   },
   {
@@ -245,7 +255,17 @@
     "Red boathouses"
    ],
    "after": "She sits on the bucket with her hands roped together, the fur hat down over her eyes and her mouth sulky.",
-   "classic": "roped hands"
+   "classic": "roped hands",
+   "other": {
+    "sex": "man",
+    "name": "Bottle post spy",
+    "concept": "A dragonkin man in a fur hat on an upturned bucket, with notes in little bottles tied to his fishing line for the merfolk below.",
+    "skills": [
+     "creeps up and pulls the fur hat over his eyes",
+     "forges him a note from the merfolk, telling him to shut his eyes and hold out both hands"
+    ],
+    "after": "He sits on the bucket with his hands roped together, the fur hat down over his eyes and his mouth sulky."
+   }
   },
   {
    "name": "Northern light in ice",

@@ -155,7 +155,17 @@
     "Honey lake"
    ],
    "after": "She stands up straight beside the mead jug, wide awake, one hand at her brow in a salute.",
-   "classic": "drunk mercenary"
+   "classic": "drunk mercenary",
+   "other": {
+    "sex": "man",
+    "name": "Singing drunk mercenary",
+    "concept": "A wolfkin man in dented armour, sitting on the ground with a huge mead jug in his arms and singing to it.",
+    "skills": [
+     "gives him a spoonful of very bitter medicine",
+     "calls him to attention, and the old soldier in him wakes up"
+    ],
+    "after": "He stands up straight beside the mead jug, wide awake, one hand at his brow in a salute."
+   }
   },
   {
    "name": "Honey thief",
@@ -186,6 +196,16 @@
     "title": "A catfolk man at a block of golden wax.",
     "before": "a waist-high block of golden honeycomb wax with one big, open, six-sided cell in its top, and a grown, slim furry catfolk man with a cat's head, orange fur all over, an orange tail and a black cloth mask around his eyes, in a dark brown vest and trousers, standing at it and leaning into the cell with one arm. On his back he carries a bulging sack that drips with golden honey.",
     "after": "the same man with the same cat's face, orange fur, mask and vest, stuck in the same cell of the same wax block, so that only his chest, arms and head stick out of its top, his wrists tied together in front of him with rope, honey running through the fur of his head, a sour look, the dripping sack lying beside the block."
+   },
+   "other": {
+    "sex": "woman",
+    "name": "Honey thief",
+    "concept": "A masked catfolk woman leaning into an open cell in a block of golden wax, a dripping sack of stolen honey on her back.",
+    "skills": [
+     "pushes her in and closes the cell around her with warm wax",
+     "roars like a bear, and she jumps into the cell and sticks fast"
+    ],
+    "after": "She is stuck in the wax cell up to her chest, her hands tied in front of her and honey in her hair, looking sour."
    },
    "height": null
   },

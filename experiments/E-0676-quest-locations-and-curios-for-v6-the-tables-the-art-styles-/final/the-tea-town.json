@@ -156,7 +156,17 @@
     "Narrow stair street",
     "Tea market"
    ],
-   "after": "She stands beside the sedan chair with a big smile, stretching her arms, a bag on her back."
+   "after": "She stands beside the sedan chair with a big smile, stretching her arms, a bag on her back.",
+   "other": {
+    "sex": "man",
+    "name": "Lonely chair bearer",
+    "concept": "A strong wolfkin man sitting on the front pole of a red sedan chair, pointing hopefully from the squad to its empty back poles.",
+    "skills": [
+     "takes the back poles and carries the chair up the hill with him",
+     "offers him a whole company of partners, and better pay"
+    ],
+    "after": "He stands beside the sedan chair with a big smile, stretching his arms, a bag on his back."
+   }
   },
   {
    "name": "Masked assassin",
@@ -188,6 +198,16 @@
     "title": "A masked man in black beside a giant red lantern.",
     "before": "a grown, lean, black-haired man in tight black clothes, a black cloth mask over his nose and mouth, sitting on a low stool. He lets one green drop fall from a small bottle onto the long steel needles in his other hand. Close beside him stands a giant round lantern of red paper on bamboo rings, as high as he is, open at its top and bottom.",
     "after": "the same giant red paper lantern standing upright with the same man stuck inside it: his head with black hair and a sour face without a mask looks out at the top, his two hands, tied together with rope, stick out through a tear low in the paper, and his feet stand below it. The stool lies fallen beside it."
+   },
+   "other": {
+    "sex": "woman",
+    "name": "Masked assassin",
+    "concept": "A masked woman in black, sitting on a stool beside a giant red paper lantern and dripping poison on her needles.",
+    "skills": [
+     "creeps up and pulls the lantern over her",
+     "roars so loudly that she hides in the lantern"
+    ],
+    "after": "She is stuck in the red lantern, her sour face without its mask looking out at the top and her roped hands at the bottom."
    },
    "height": null
   },

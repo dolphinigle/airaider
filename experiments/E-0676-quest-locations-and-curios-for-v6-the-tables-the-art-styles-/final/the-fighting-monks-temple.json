@@ -156,7 +156,17 @@
     "Room of painted fighters"
    ],
    "after": "She stands in front of the stool, laughing, with her champion's belt on and a bag over her shoulder.",
-   "classic": "old champion who teaches"
+   "classic": "old champion who teaches",
+   "other": {
+    "sex": "man",
+    "name": "Old fist champion",
+    "concept": "A strong old man with a short silver beard, bandaged fists and a champion's belt, sitting on a stool and waving hopefully to the squad.",
+    "skills": [
+     "passes his test and stands on one hand until he nods",
+     "offers him good pay and a whole company of students"
+    ],
+    "after": "He stands in front of the stool, laughing, with his champion's belt on and a bag over his shoulder."
+   }
   },
   {
    "name": "Cheating fighter",
@@ -182,7 +192,17 @@
     "Long weapon hall"
    ],
    "after": "He sits with his neck in the wide yoke and his wrists roped, a steamed bun on it just too far away to bite.",
-   "classic": "wooden yoke"
+   "classic": "wooden yoke",
+   "other": {
+    "sex": "woman",
+    "name": "Cheating fighter",
+    "concept": "A boastful wolfkin woman on a bench, hiding a horseshoe in the bandage of her fist, a square wooden yoke leaning beside her.",
+    "skills": [
+     "roars at her until she drops the horseshoe and holds out her neck",
+     "orders her, just like her abbot, to put the yoke on herself"
+    ],
+    "after": "She sits with her neck in the wide yoke and her wrists roped, a steamed bun on it just too far away to bite."
+   }
   },
   {
    "name": "Pot of hot sand",

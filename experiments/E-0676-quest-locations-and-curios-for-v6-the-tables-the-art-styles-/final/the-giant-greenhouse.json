@@ -213,7 +213,17 @@
     "Seedling shelves",
     "Cactus room"
    ],
-   "after": "He stands in front of the pot with a spade over his shoulder and a brave grin."
+   "after": "He stands in front of the pot with a spade over his shoulder and a brave grin.",
+   "other": {
+    "sex": "woman",
+    "name": "Woman under a flower pot",
+    "concept": "A frightened woman in gardener's clothes, crouching under a giant flower pot and lifting its edge to peep out.",
+    "skills": [
+     "tells her that in the company nobody has to be afraid alone",
+     "offers her good pay and work without any plants"
+    ],
+    "after": "She stands in front of the pot with a spade over her shoulder and a brave grin."
+   }
   },
   {
    "name": "Head gardener",
@@ -239,7 +249,17 @@
     "Orange tree walk"
    ],
    "after": "She sits in the wheelbarrow, wound up in garden twine, her glasses crooked and her mouth tight.",
-   "classic": "tied up in a wheelbarrow"
+   "classic": "tied up in a wheelbarrow",
+   "other": {
+    "sex": "man",
+    "name": "Head gardener",
+    "concept": "A stern man in a green apron and round glasses, sitting on a wheelbarrow and feeding a sausage to a potted plant.",
+    "skills": [
+     "roars at him until he falls backwards into the wheelbarrow",
+     "sneaks up and winds garden twine around him"
+    ],
+    "after": "He sits in the wheelbarrow, wound up in garden twine, his glasses crooked and his mouth tight."
+   }
   },
   {
    "name": "Glowing bell flower",

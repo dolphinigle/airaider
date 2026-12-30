@@ -210,7 +210,17 @@
     "Mirror foyer"
    ],
    "after": "He is rolled up in the red curtain to the chin with a golden cord around it, looking deeply insulted, the candlesticks at his feet.",
-   "classic": "wrapped in own curtain or flag"
+   "classic": "wrapped in own curtain or flag",
+   "other": {
+    "sex": "woman",
+    "name": "Thieving soprano",
+    "concept": "A dragonkin woman with a tall collar, the old red stage curtain around her shoulders as a cloak, hiding stolen golden candlesticks under it.",
+    "skills": [
+     "steals up behind her and rolls her up in her cloak",
+     "boos so terribly that she hides in her cloak and lets herself be tied up"
+    ],
+    "after": "She is rolled up in the red curtain to the chin with a golden cord around it, looking deeply insulted, the candlesticks at her feet."
+   }
   },
   {
    "name": "Ballerina with a torn shoe",
@@ -235,7 +245,17 @@
     "Room of dancing shoes",
     "Hall of old costumes"
    ],
-   "after": "She stands on the tips of her toes beside the trunk, arms in a circle over her head, beaming."
+   "after": "She stands on the tips of her toes beside the trunk, arms in a circle over her head, beaming.",
+   "other": {
+    "sex": "man",
+    "name": "Ballet dancer with a torn shoe",
+    "concept": "A big strong orc man in a white ballet costume, sitting on a trunk and looking at his torn dancing shoe.",
+    "skills": [
+     "sews the shoe up with thread that would hold a horse",
+     "tells him that the company needs someone who can jump like that"
+    ],
+    "after": "He stands on the tips of his toes beside the trunk, arms in a circle over his head, beaming."
+   }
   },
   {
    "name": "Seats full of coins",
@@ -485,7 +505,39 @@
     "before": "A tall iron frame, with one thick iron post at its far end, one at its near end and a heavy iron beam with a big chain wheel across the top. A curtain of riveted grey iron plates, ribbed like a rolling shutter, fills the frame completely from the beam down to the ground, rusty at its edges, without any gap or door.",
     "after": "The same iron frame. The iron curtain is pulled up and hangs folded in one thick, narrow band close under the beam, a tight chain running up to the wheel, and the whole way below it from post to post is open, far higher than a person."
    },
-   "height": 2.3
+   "height": 2.3,
+   "sources": [
+    {
+     "type": "breath",
+     "x": 0.42,
+     "y": 0.38,
+     "w": 0.04,
+     "h": 0.04,
+     "color": "#e8e8e8",
+     "strength": 1
+    },
+    {
+     "type": "wisps",
+     "x": 0.5,
+     "y": 0.2,
+     "w": 0.5,
+     "h": 0.3,
+     "color": "#9fe8ff",
+     "strength": 2
+    }
+   ],
+   "hits": [
+    {
+     "skill": "Artistry",
+     "x": 0.42,
+     "y": 0.42
+    },
+    {
+     "skill": "Spirit",
+     "x": 0.5,
+     "y": 0.3
+    }
+   ]
   }
  ]
 }

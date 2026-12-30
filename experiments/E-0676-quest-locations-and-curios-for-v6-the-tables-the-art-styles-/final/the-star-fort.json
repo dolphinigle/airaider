@@ -214,7 +214,17 @@
     "Cannonball yard",
     "Zigzag gateway"
    ],
-   "after": "She stands on both legs in front of the stool, laughing out loud, the cannonball under her arm and her pack on her back."
+   "after": "She stands on both legs in front of the stool, laughing out loud, the cannonball under her arm and her pack on her back.",
+   "other": {
+    "sex": "man",
+    "name": "Soldier on one leg",
+    "concept": "A wolfkin man in a blue coat, standing on one leg on a stool with a cannonball on his head, punished for laughing on parade.",
+    "skills": [
+     "tells him that everybody in the company may laugh",
+     "tells him the joke about the general's trousers, and he jumps down laughing"
+    ],
+    "after": "He stands on both legs in front of the stool, laughing out loud, the cannonball under his arm and his pack on his back."
+   }
   },
   {
    "name": "Officer in golden chair",
@@ -241,7 +251,17 @@
     "Hall of model castles"
    ],
    "after": "He sits tied to the golden chair with his own golden cords, his hands behind it, his moustache drooping and his face sour.",
-   "classic": "enemy officer"
+   "classic": "enemy officer",
+   "other": {
+    "sex": "woman",
+    "name": "Officer in golden chair",
+    "concept": "A vain woman with a huge feathered hat and a blue coat full of medals, giving orders from a golden chair with a marshal's staff.",
+    "skills": [
+     "offers to paint her, and ties her hands behind the chair for the pose",
+     "creeps up behind the chair and winds a golden cord around her"
+    ],
+    "after": "She sits tied to the golden chair with her own golden cords, her hands behind it, her hat feathers drooping and her face sour."
+   }
   },
   {
    "name": "Frost cannonball",

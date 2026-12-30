@@ -162,6 +162,16 @@
     "before": "a grown, sturdy orc woman with green skin, small tusks and a dark braid, in a simple blue dress with a brown apron, sitting on a stool at a small wooden table. A long, glowing red sheet of parchment has wound itself around one of her arms from the wrist to the shoulder like a snake and pulls at it. Frightened, she stretches out her other hand for help.",
     "after": "the same woman with the same face, braid and clothes, sitting on the same stool at the same table and laughing, both her arms free, the red parchment lying before her on the table, dull and torn into two halves."
    },
+   "other": {
+    "sex": "man",
+    "name": "Demon's contract",
+    "concept": "A frightened orc man at a small table, reaching out for help while a demon's glowing red contract winds itself around his arm.",
+    "skills": [
+     "finds the lie in the small print and reads it out, and the contract lets go",
+     "offers to pay his debts for honest work, and the contract lets go"
+    ],
+    "after": "He sits there laughing, with the two halves of the torn contract on the table before him."
+   },
    "height": null
   },
   {
@@ -188,7 +198,17 @@
     "Strange money square"
    ],
    "after": "He stands wrapped in his own paper list from his feet to his chin, his hands bound, with a very sour face.",
-   "classic": "warlock"
+   "classic": "warlock",
+   "other": {
+    "sex": "woman",
+    "name": "Witch with a list",
+    "concept": "A grinning witch in a purple robe behind a small stand, a long paper list of people in one hand, iron shackles in the other.",
+    "skills": [
+     "reads her own name out from the list, and it wraps itself around her",
+     "roars at her until she gives up, and winds her up in her list"
+    ],
+    "after": "She stands wrapped in her own paper list from her feet to her chin, her hands bound, with a very sour face."
+   }
   },
   {
    "name": "Purse on four legs",

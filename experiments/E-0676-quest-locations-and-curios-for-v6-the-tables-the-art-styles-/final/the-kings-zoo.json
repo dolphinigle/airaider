@@ -220,7 +220,17 @@
     "Monkey rock",
     "Row of broken cages"
    ],
-   "after": "She stands on the stool with a beaming smile, the hoop held high."
+   "after": "She stands on the stool with a beaming smile, the hoop held high.",
+   "other": {
+    "sex": "man",
+    "name": "Lion tamer without lions",
+    "concept": "A wolfkin man in a red coat with gold buttons, sitting sadly on a lion's round stool, an empty hoop in his hand.",
+    "skills": [
+     "tells him that a battle is the greatest show of all",
+     "roars like a lion, and he wants to work again at once"
+    ],
+    "after": "He stands on the stool with a beaming smile, the hoop held high."
+   }
   },
   {
    "name": "Monster feeder",
@@ -246,7 +256,17 @@
     "Row of broken cages"
    ],
    "after": "She sits in the locked cage with roped hands and a sour face, and the bucket stands outside.",
-   "classic": "monster feeder; cage"
+   "classic": "monster feeder; cage",
+   "other": {
+    "sex": "man",
+    "name": "Monster feeder",
+    "concept": "A grinning man in a stained apron beside an open cage, stirring a traveller's boots and hat into a bucket of monster food.",
+    "skills": [
+     "puts a fresh pie in the cage, and he goes in after it",
+     "lifts him into the cage and shuts the door"
+    ],
+    "after": "He sits in the locked cage with roped hands and a sour face, and the bucket stands outside."
+   }
   },
   {
    "name": "Crystal tortoise",

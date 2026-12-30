@@ -212,7 +212,17 @@
     "Nectar pool",
     "Between two petals"
    ],
-   "after": "He stands free beside a low golden heap, licking his fingers and laughing."
+   "after": "He stands free beside a low golden heap, licking his fingers and laughing.",
+   "other": {
+    "sex": "woman",
+    "name": "Woman stuck in nectar",
+    "concept": "A beautiful elf woman in travelling clothes, stuck up to her hips in a big golden lump of sticky nectar.",
+    "skills": [
+     "pulls her out with a rope and both feet braced",
+     "thins the nectar with hot water and a pinch of soda"
+    ],
+    "after": "She stands free beside a low golden heap, licking her fingers and laughing."
+   }
   },
   {
    "name": "Flower robber",
@@ -237,7 +247,17 @@
     "Field of giant flowers",
     "Between two petals"
    ],
-   "after": "The flower is shut tightly around her, only her sour face and her roped hands looking out."
+   "after": "The flower is shut tightly around her, only her sour face and her roped hands looking out.",
+   "other": {
+    "sex": "man",
+    "name": "Flower robber",
+    "concept": "A catfolk man in dark clothes, standing up to his waist in a big open flower and stuffing its golden threads into his bag.",
+    "skills": [
+     "roars so loudly that the frightened flower snaps shut around him",
+     "makes the flower close around him with a spell"
+    ],
+    "after": "The flower is shut tightly around him, only his sour face and his roped hands looking out."
+   }
   },
   {
    "name": "Silver herb",

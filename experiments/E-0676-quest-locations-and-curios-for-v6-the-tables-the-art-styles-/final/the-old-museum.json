@@ -213,7 +213,17 @@
     "Giant bone hall",
     "Statue repair workshop"
    ],
-   "after": "He stands beside the finished skeleton with both arms in the air and a beaming smile."
+   "after": "He stands beside the finished skeleton with both arms in the air and a beaming smile.",
+   "other": {
+    "sex": "woman",
+    "name": "Bone scholar",
+    "concept": "A tall orc woman, a scholar in round glasses, before a crooked lizard skeleton, a last bone in her hand, looking helplessly at the squad.",
+    "skills": [
+     "knows where the last bone belongs and puts it in",
+     "wires the last bone into its place"
+    ],
+    "after": "She stands beside the finished skeleton with both arms in the air and a beaming smile."
+   }
   },
   {
    "name": "Crooked curator",
@@ -244,6 +254,16 @@
     "title": "A dragonkin man in a tall glass case.",
     "before": "a grown dragonkin man with a dragon's narrow face, dark blue scales, short swept-back horns and a small pair of golden glasses, in a wine-red velvet coat with a white lace collar, kneeling inside a tall museum case of clear glass panes in a brass frame, whose glass door stands wide open. He dusts an empty velvet cushion before him with a feather duster and smiles greedily.",
     "after": "the same man with the same blue scales, horns, glasses and velvet coat, kneeling in the same glass case, its glass door now shut with a big padlock on it. His wrists are tied together in front of him with thick rope, and he looks out through the clear glass with a sour face, the feather duster lying beside his knees."
+   },
+   "other": {
+    "sex": "woman",
+    "name": "Crooked curator",
+    "concept": "A dragonkin woman in a velvet coat, kneeling in a tall open glass case and dusting it for her next stolen treasure.",
+    "skills": [
+     "orders her in a judge's voice to hold out her hands and stay in there",
+     "creeps up, ties her hands and locks the case"
+    ],
+    "after": "The glass case is locked, and she kneels in it like a part of the collection, her hands roped and her face sour."
    },
    "height": null
   },

@@ -31,5 +31,5 @@ C = {
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
  "Stranded poet": ('An elf woman with loose black hair and a dripping wet silk robe, sitting on a wine jar. She bites her brush in despair and holds out a half-finished silk scroll for help.', 'An elf woman with loose black hair and a silk robe sits on a wine jar and beams, a silk scroll rolled up under her arm and a travel bag on her back.', None),
- "River pirate": ('A dragonkin man with a red headscarf and a curved knife in his belt, kneeling at a giant round bamboo steamer basket. He stuffs himself with stolen buns.', 'A dragonkin man with a red headscarf sits in a giant round bamboo steamer basket with its lid tied down, only his sour face and his bound hands looking out.', 1.0),
+ "River pirate": ('A dragonkin man with a red headscarf and a curved knife in his belt, kneeling at a giant round bamboo steamer basket. He stuffs himself with stolen buns.', 'A closed, giant round bamboo steamer basket with a rope around it. Through a gap under its lid look out only the sour face of a dragonkin man with a red headscarf and his two bound hands. The rest of him is inside the basket.', 1.0),
 }

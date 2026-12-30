@@ -156,7 +156,17 @@
     "Ferny cave mouth",
     "Pilgrims' warm pool"
    ],
-   "after": "He stands beside the tub and laughs, water running out of every joint of his armour, his helmet under his arm."
+   "after": "He stands beside the tub and laughs, water running out of every joint of his armour, his helmet under his arm.",
+   "other": {
+    "sex": "woman",
+    "name": "Knight in a tub",
+    "concept": "A woman knight in full armour sitting in a wooden tub of holy water, rust running down her breastplate, waiting to become invulnerable.",
+    "skills": [
+     "tells her that nobody is invulnerable, and that this is what comrades are for",
+     "rubs the rust off and rivets one more steel plate over her heart"
+    ],
+    "after": "She stands beside the tub and laughs, water running out of every joint of her armour, her helmet under her arm."
+   }
   },
   {
    "name": "Cake thief",
@@ -181,7 +191,17 @@
     "Cave of little offerings",
     "White curtain cave"
    ],
-   "after": "He sits among the empty bowls with a sour face, his wrists roped together and a rice cake stuck in his mouth."
+   "after": "He sits among the empty bowls with a sour face, his wrists roped together and a rice cake stuck in his mouth.",
+   "other": {
+    "sex": "woman",
+    "name": "Cake thief",
+    "concept": "A catfolk woman with full cheeks, sitting among offering bowls and eating the rice cakes meant for the spirits.",
+    "skills": [
+     "holds out an even better cake, and ropes her hands when she grabs it",
+     "roars at her until she holds out her hands to be tied"
+    ],
+    "after": "She sits among the empty bowls with a sour face, her wrists roped together and a rice cake stuck in her mouth."
+   }
   },
   {
    "name": "Toad on gold",

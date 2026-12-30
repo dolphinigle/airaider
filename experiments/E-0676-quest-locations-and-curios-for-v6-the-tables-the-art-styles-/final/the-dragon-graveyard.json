@@ -155,7 +155,17 @@
     "Half-buried dragon",
     "Rain-filled coffin"
    ],
-   "after": "She stands beside the skull with the saddle over her shoulder, wiping her eyes and smiling."
+   "after": "She stands beside the skull with the saddle over her shoulder, wiping her eyes and smiling.",
+   "other": {
+    "sex": "man",
+    "name": "Rider without a dragon",
+    "concept": "An elf man in worn leather armour, sitting beside a big moss-covered dragon skull with an empty saddle on his knees.",
+    "skills": [
+     "calls the dragon's spirit back for one last goodbye",
+     "plays the old riders' farewell song with him"
+    ],
+    "after": "He stands beside the skull with the saddle over his shoulder, wiping his eyes and smiling."
+   }
   },
   {
    "name": "Dragon tooth thief",
@@ -188,6 +198,16 @@
     "title": "A masked woman in the jaws of a dragon skull.",
     "before": "a grown, slim human woman with a black cloth mask over her mouth and nose, dark brown hair in a braid and a brown leather suit, kneeling inside the wide-open jaws of a huge pale dragon skull, whose upper jaw is propped up by a thick stick. She saws at one of its long teeth with a small saw, and a sack full of big teeth stands beside the skull.",
     "after": "the same skull with its jaws shut, the thick stick lying in front of it. Between the big front teeth the same woman looks out, the mask slipped down to her chin, with a furious face, and her two hands, tied together with rope, stick out between the teeth beside her. The sack still stands beside the skull."
+   },
+   "other": {
+    "sex": "man",
+    "name": "Dragon tooth thief",
+    "concept": "A masked man kneeling in the propped-open jaws of a dragon skull, sawing out a tooth, a sack of stolen teeth beside him.",
+    "skills": [
+     "kicks the stick away, and the jaws fall shut around him",
+     "roars like a living dragon, and he jumps right into the jaws to hide"
+    ],
+    "after": "The jaws are shut, and his furious face and his roped hands look out between the big teeth."
    },
    "height": null
   },

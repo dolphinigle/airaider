@@ -212,7 +212,17 @@
     "Bright jelly pools",
     "Oyster farm"
    ],
-   "after": "He sits there with a grin and a thumb up, clean white bandages around his arm and leg."
+   "after": "He sits there with a grin and a thumb up, clean white bandages around his arm and leg.",
+   "other": {
+    "sex": "woman",
+    "name": "Stung pearl diver",
+    "concept": "A dragonkin woman in a short top and short trousers, sitting on a rock with red jellyfish stings all over her arm and leg.",
+    "skills": [
+     "pulls out the stings and bandages her",
+     "lays warm healing hands on the burns, then bandages her"
+    ],
+    "after": "She sits there with a grin and a thumb up, clean white bandages around her arm and leg."
+   }
   },
   {
    "name": "Slime poacher",
@@ -238,7 +248,17 @@
     "Bathing huts"
    ],
    "after": "He kneels there wrapped tightly in his own net, his hands bound and his face sour, and the bucket is empty.",
-   "classic": "wrapped in a net"
+   "classic": "wrapped in a net",
+   "other": {
+    "sex": "woman",
+    "name": "Slime poacher",
+    "concept": "A sunburnt woman in a straw hat with a big fishing net, kneeling beside a bucket with three sad little slimes in it.",
+    "skills": [
+     "asks how such a net works, and she shows it on herself",
+     "roars so loudly that she stumbles into her own net"
+    ],
+    "after": "She kneels there wrapped tightly in her own net, her hands bound and her face sour, and the bucket is empty."
+   }
   },
   {
    "name": "Boulder of blue amber",

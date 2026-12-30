@@ -215,7 +215,17 @@
     "Farmyard"
    ],
    "after": "He stands there with a huge grin and a shining real helmet, the pitchfork over his shoulder.",
-   "classic": "farmhand who dreams of glory"
+   "classic": "farmhand who dreams of glory",
+   "other": {
+    "sex": "woman",
+    "name": "Farmhand with pot helmet",
+    "concept": "A strong woman in farm clothes with a cooking pot for a helmet, saluting the squad with a pitchfork and a hopeful grin.",
+    "skills": [
+     "hammers her pot into a real helmet",
+     "takes her into the company and hands her a real helmet"
+    ],
+    "after": "She stands there with a huge grin and a shining real helmet, the pitchfork over her shoulder."
+   }
   },
   {
    "name": "Farm looter",
@@ -240,7 +250,17 @@
     "Farmhouse kitchen",
     "Potato cellar"
    ],
-   "after": "She sits beside her bundle and glares, the horse collar jammed down over her arms and her wrists roped together."
+   "after": "She sits beside her bundle and glares, the horse collar jammed down over her arms and her wrists roped together.",
+   "other": {
+    "sex": "man",
+    "name": "Farm looter",
+    "concept": "An orc man tying the farmer's pans, candlesticks and wall clock into a tablecloth, a big horse collar leaning beside him.",
+    "skills": [
+     "tells him that the horse collar is the finest necklace on the farm, and he puts it on",
+     "roars so loudly that he holds quite still for the horse collar"
+    ],
+    "after": "He sits beside his bundle and glares, the horse collar jammed down over his arms and his wrists roped together."
+   }
   },
   {
    "name": "Fence with golden bristles",

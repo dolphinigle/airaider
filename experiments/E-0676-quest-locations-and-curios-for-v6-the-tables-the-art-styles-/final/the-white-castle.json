@@ -216,7 +216,17 @@
     "Guards' ready room"
    ],
    "after": "She laughs with a real sword raised high, and the broken fire poker lies at her feet.",
-   "classic": "princess who wants to fight"
+   "classic": "princess who wants to fight",
+   "other": {
+    "sex": "man",
+    "name": "Prince with straw knight",
+    "concept": "A prince in a blue silk ball suit and a knight's helmet, holding out his broken fire poker and begging the squad for a real sword.",
+    "skills": [
+     "gives him a real sword and shows him how to hold it",
+     "gives him a real sword and a place in the company"
+    ],
+    "after": "He laughs with a real sword raised high, and the broken fire poker lies at his feet."
+   }
   },
   {
    "name": "Evil royal adviser",
@@ -242,7 +252,17 @@
     "King's breakfast room"
    ],
    "after": "She sits sourly at her desk, her hands and waist tied to the chair with red ribbon, a big wax seal on the knot.",
-   "classic": "evil royal adviser"
+   "classic": "evil royal adviser",
+   "other": {
+    "sex": "man",
+    "name": "Evil royal adviser",
+    "concept": "A cold man in black velvet at a small desk, stamping the King's golden seal on one false order after another.",
+    "skills": [
+     "slips an order for his own arrest under the seal, and he stamps it",
+     "roars out his crimes for the whole castle to hear, and he gives up"
+    ],
+    "after": "He sits sourly at his desk, his hands and waist tied to the chair with red ribbon, a big wax seal on the knot."
+   }
   },
   {
    "name": "Velvet rose tree",

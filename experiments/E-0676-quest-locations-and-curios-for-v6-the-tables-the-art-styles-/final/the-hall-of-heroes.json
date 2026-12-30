@@ -214,7 +214,17 @@
     "Mead tub court"
    ],
    "after": "She stands before the bench laughing, her bag on her back and her old axe over her shoulder.",
-   "classic": "old champion"
+   "classic": "old champion",
+   "other": {
+    "sex": "man",
+    "name": "Yawning champion",
+    "concept": "A strong grey-bearded man with an eyepatch, sitting on a bench with his bag packed, bored to tears and waving hopefully at the squad.",
+    "skills": [
+     "promises him a battle that is not just for fun",
+     "puts his stiff back right with one jerk"
+    ],
+    "after": "He stands before the bench laughing, his bag on his back and his old axe over his shoulder."
+   }
   },
   {
    "name": "False hero",
@@ -245,6 +255,16 @@
     "title": "A dragonkin man in spotless armour, stuffing medals into his boots.",
     "before": "a grown, lean dragonkin man with a green-scaled dragon's head, two short horns and a scaled tail, in spotless, mirror-polished new armour, a red scar painted on his cheek with thick paint. He crouches on one knee, looks shiftily over his shoulder and stuffs a handful of golden medals into the top of his boot, more medals hanging out of the other boot. A shiny helmet lies beside him.",
     "after": "the same man with the same green head and armour, kneeling with a sour face, his wrists tied together in front of him with thick rope, the painted scar smeared all over his cheek, the shiny helmet jammed on his head back to front. The golden medals lie in a small heap before his knees."
+   },
+   "other": {
+    "sex": "woman",
+    "name": "False heroine",
+    "concept": "A shifty dragonkin woman in spotless new armour, a scar painted on her cheek, stuffing the dead heroes' golden medals into her boots.",
+    "skills": [
+     "asks her for the name of her battle, and she can think of none",
+     "gives one real battle cry, and she throws up her hands"
+    ],
+    "after": "She kneels with roped hands, the painted scar smeared over her face, her helmet jammed on backwards and the medals in a heap before her."
    },
    "height": null
   },

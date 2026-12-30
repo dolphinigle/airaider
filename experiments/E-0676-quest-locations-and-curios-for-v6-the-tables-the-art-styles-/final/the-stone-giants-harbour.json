@@ -219,6 +219,16 @@
     "before": "a huge, broad-shouldered, muscular grown man with a thick red beard and short red hair, in a blue and white striped shirt with rolled-up sleeves and patched brown trousers, sitting bent on a big wooden crate. The white linings of both his empty trouser pockets hang out, and he looks up sadly and a little hopefully.",
     "after": "the same man with the same beard, striped shirt and trousers, standing on top of the same wooden crate, both arms raised and bent to show his huge muscles, laughing out loud."
    },
+   "other": {
+    "sex": "woman",
+    "name": "Docker without work",
+    "concept": "A tall, strong woman with a blonde braid and a striped shirt, sitting sadly on a crate, her empty pockets turned out, looking up hopefully.",
+    "skills": [
+     "tells her that no golem has a heart like hers",
+     "lifts the crate together with her, and wins her respect"
+    ],
+    "after": "She stands on the crate, shows the muscles of both arms and laughs."
+   },
    "height": null
   },
   {
@@ -245,7 +255,17 @@
     "Stone foot quay"
    ],
    "after": "He sits on the anchor, its chain wound around his waist, his wrists in irons and the empty tray upside down on his head.",
-   "classic": "chained to an anchor"
+   "classic": "chained to an anchor",
+   "other": {
+    "sex": "woman",
+    "name": "Giant's toenail seller",
+    "concept": "A sly catfolk woman sitting on a small iron anchor, a tray of grey stone chips on her knees that she sells as giant's toenails.",
+    "skills": [
+     "creeps up and winds the anchor's chain around her",
+     "offers to buy them all, and closes the irons on her open hands"
+    ],
+    "after": "She sits on the anchor, its chain wound around her waist, her wrists in irons and the empty tray upside down on her head."
+   }
   },
   {
    "name": "Post of blue pearls",

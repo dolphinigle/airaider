@@ -211,7 +211,17 @@
     "Spiral hedge garden",
     "Sleepers' hall"
    ],
-   "after": "He stands in the straw with clear eyes and a red face, laughing at himself, a few feathers in his hair."
+   "after": "He stands in the straw with clear eyes and a red face, laughing at himself, a few feathers in his hair.",
+   "other": {
+    "sex": "woman",
+    "name": "Clucking orc",
+    "concept": "A tall, strong orc woman with an adventurer's backpack, sitting on a nest of eggs like a hen under a spell, looking at the squad for help.",
+    "skills": [
+     "wakes her up with a sharp smelling salt",
+     "shows her a roast chicken, and she wakes up with a scream"
+    ],
+    "after": "She stands in the straw with clear eyes and a red face, laughing at herself, a few feathers in her hair."
+   }
   },
   {
    "name": "Hypnotist",
@@ -237,7 +247,17 @@
     "Spiral corridor"
    ],
    "after": "She sits tied to her chair with thick rope, her watch chain around her head and the watch dangling before her crossed eyes.",
-   "classic": "hypnotist; tied to a chair"
+   "classic": "hypnotist; tied to a chair",
+   "other": {
+    "sex": "man",
+    "name": "Hypnotist",
+    "concept": "A handsome man with a pointed red beard and a black velvet coat on a high-backed chair, smiling and swinging a golden watch on a chain.",
+    "skills": [
+     "creeps up from behind and ties him to the chair",
+     "acts fast asleep until he comes close, then ties him to the chair"
+    ],
+    "after": "He sits tied to his chair with thick rope, his watch chain around his head and the watch dangling before his crossed eyes."
+   }
   },
   {
    "name": "Giant spiral shell",

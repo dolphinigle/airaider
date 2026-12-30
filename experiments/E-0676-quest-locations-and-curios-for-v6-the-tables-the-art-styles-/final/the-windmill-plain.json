@@ -221,6 +221,16 @@
     "before": "a tall, strong grown human woman with messy short blonde hair and a big bump on her forehead, in silver plate armour full of dents, sitting on the ground with her legs stretched out. Across her knees lies a long wooden lance that is bent in the middle like a hook, and she glares furiously up into the distance.",
     "after": "the same woman with the same face, hair and dented armour, sitting up very straight on the ground with shining eyes and a daring smile, saluting with the same bent lance, which she holds upright beside her."
    },
+   "other": {
+    "sex": "man",
+    "name": "Windmill fighter",
+    "concept": "A broad-shouldered man in dented knight's armour, sitting on the ground with a bent lance, glaring at the windmills that beat him.",
+    "skills": [
+     "tells him that the company fights real giants",
+     "cools the bump on his head, and he wants to try again"
+    ],
+    "after": "He sits up straight with shining eyes and salutes with his bent lance."
+   },
    "height": null
   },
   {
@@ -248,7 +258,17 @@
     "Row of windmills"
    ],
    "after": "He stands with spread arms, roped to the wagon wheel by both wrists, pouting at the cheese tooth on the ground.",
-   "classic": "fake hero; tied to a wagon wheel"
+   "classic": "fake hero; tied to a wagon wheel",
+   "other": {
+    "sex": "woman",
+    "name": "Fake giant slayer",
+    "concept": "A beautiful dragonkin woman in shiny golden armour, leaning on a tall wagon wheel and showing off a giant's tooth that is plainly made of cheese.",
+    "skills": [
+     "roars like a real giant, and she begs to be arrested",
+     "asks her what giants eat, and she does not know"
+    ],
+    "after": "She stands with spread arms, roped to the wagon wheel by both wrists, pouting at the cheese tooth on the ground."
+   }
   },
   {
    "name": "Starry millstone",

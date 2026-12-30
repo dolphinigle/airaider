@@ -157,7 +157,17 @@
     "Swallowed mud village"
    ],
    "after": "She stands on firm sand beside the wet patch, muddy up to her waist and laughing, the sunshade over her shoulder.",
-   "classic": "person in quicksand"
+   "classic": "person in quicksand",
+   "other": {
+    "sex": "man",
+    "name": "Guide in quicksand",
+    "concept": "A man in a blue desert headscarf, sunk up to his waist in wet quicksand and waiting patiently under a small sunshade.",
+    "skills": [
+     "lays tent poles flat over the sand, so that he can crawl out",
+     "calls out to him how to lie back and swim, and he works himself free"
+    ],
+    "after": "He stands on firm sand beside the wet patch, muddy up to his waist and laughing, the sunshade over his shoulder."
+   }
   },
   {
    "name": "Robber under a cactus",
@@ -183,7 +193,17 @@
     "Stone beetle porch"
    ],
    "after": "Only his sour face under the crooked cactus looks out of a hard heap of sand.",
-   "classic": "buried in sand to the neck"
+   "classic": "buried in sand to the neck",
+   "other": {
+    "sex": "woman",
+    "name": "Robber under a cactus",
+    "concept": "A woman robber lying in wait, dug into the sand up to her chest, with a small cactus tied on her head as a disguise.",
+    "skills": [
+     "creeps up from behind and quietly heaps the rest of the sand over her",
+     "makes the sand rise around her and turn as hard as stone"
+    ],
+    "after": "Only her sour face under the crooked cactus looks out of a hard heap of sand."
+   }
   },
   {
    "name": "Worm's spat-out ball",

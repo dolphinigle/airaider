@@ -220,7 +220,17 @@
     "Upside-down trees"
    ],
    "after": "She stands there free and laughing, with a bow on her back and the dead vines in a heap at her feet.",
-   "classic": "person wrapped in vines"
+   "classic": "person wrapped in vines",
+   "other": {
+    "sex": "man",
+    "name": "Ranger in the vines",
+    "concept": "A wolfkin man in a forest ranger's green cloak, wrapped in thick purple vines from his ankles up to his shoulders.",
+    "skills": [
+     "finds the root of the vines and makes them wither",
+     "cuts the vines off him with careful strokes"
+    ],
+    "after": "He stands there free and laughing, with a bow on his back and the dead vines in a heap at his feet."
+   }
   },
   {
    "name": "Tree worshipper",
@@ -245,7 +255,17 @@
     "Prophets' camp",
     "Chapel in a tree"
    ],
-   "after": "She sits in the basket with the lid tied down on it, only her sour face and her roped hands looking out."
+   "after": "She sits in the basket with the lid tied down on it, only her sour face and her roped hands looking out.",
+   "other": {
+    "sex": "man",
+    "name": "Tree worshipper",
+    "concept": "A wickedly grinning elf man in a robe of purple leaves, beside a big open basket, feeding a woodcutter's boots to a root with teeth.",
+    "skills": [
+     "orders him into the basket in the voice of a high priest, and he obeys",
+     "roars at him until he creeps into the basket to hide"
+    ],
+    "after": "He sits in the basket with the lid tied down on it, only his sour face and his roped hands looking out."
+   }
   },
   {
    "name": "Mandrake root",

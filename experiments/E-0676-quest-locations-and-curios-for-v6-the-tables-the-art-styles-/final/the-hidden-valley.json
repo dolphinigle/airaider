@@ -214,7 +214,17 @@
     "Guests' bedroom",
     "Water wall dining hall"
    ],
-   "after": "He sits there beaming, the silk sleeves torn off and his old sword on his knees."
+   "after": "He sits there beaming, the silk sleeves torn off and his old sword on his knees.",
+   "other": {
+    "sex": "woman",
+    "name": "Bored guest",
+    "concept": "A tall, strong warrior woman in a flowery silk robe far too small for her, sitting over a tiny teacup and dying of boredom.",
+    "skills": [
+     "gives her a good friendly fight, her first in ten years",
+     "tells her that she has been a guest of the elves for long enough"
+    ],
+    "after": "She sits there beaming, the silk sleeves torn off and her old sword on her knees."
+   }
   },
   {
    "name": "Druid with a vine",
@@ -240,7 +250,17 @@
     "Waterfall pavilion"
    ],
    "after": "She is wrapped in her own flowering vine from her shoulders to her knees, wrists and all, with a very sour face.",
-   "classic": "wrapped in vines"
+   "classic": "wrapped in vines",
+   "other": {
+    "sex": "man",
+    "name": "Druid with a vine",
+    "concept": "An elf man, a druid in a robe of leaves, smiling coldly and sending a flowering vine out like a snake to tie up the squad.",
+    "skills": [
+     "makes his own vine grow around him",
+     "roars so loudly that he loses control of the vine, and it grabs him"
+    ],
+    "after": "He is wrapped in his own flowering vine from his shoulders to his knees, wrists and all, with a very sour face."
+   }
   },
   {
    "name": "Silver edelweiss",

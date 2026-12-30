@@ -219,6 +219,16 @@
     "before": "a strong grown dragonkin woman with a woman's face, small curved horns, red scales on her cheeks and arms and a black braid, in a dented miner's helmet and a dusty brown shirt. She is stuck up to her waist in a heap of fallen red rocks, leans forward on one elbow and stretches out her other hand for help, with a wry, hopeful smile.",
     "after": "the same woman with the same face, horns, braid and helmet, standing free on both feet in front of the same heap of red rocks, laughing, in brown trousers and boots, a pickaxe over her shoulder, a leather travel bag on her back."
    },
+   "other": {
+    "sex": "man",
+    "name": "Miner under fallen rocks",
+    "concept": "A dragonkin man in a miner's helmet, stuck up to his waist under fallen red rocks and stretching out a hand to the squad.",
+    "skills": [
+     "levers the rocks away with a pickaxe",
+     "cheers him on until he bursts out of the rocks himself"
+    ],
+    "after": "He stands in front of the rocks, laughing, his pickaxe over his shoulder and a travel bag on his back."
+   },
    "height": null
   },
   {
@@ -245,7 +255,17 @@
     "Rock arch"
    ],
    "after": "He sits chained to the boulder by his waist and both wrists, his false maps out of reach and his smile gone.",
-   "classic": "false guide; chained to a boulder"
+   "classic": "false guide; chained to a boulder",
+   "other": {
+    "sex": "woman",
+    "name": "False guide",
+    "concept": "A smiling catfolk woman in a guide's blue scarf, sitting against a boulder and drawing false maps to sell.",
+    "skills": [
+     "makes her put on a safety chain first, like everybody in the group",
+     "roars at her until she admits that she has never been here before"
+    ],
+    "after": "She sits chained to the boulder by her waist and both wrists, her false maps out of reach and her smile gone."
+   }
   },
   {
    "name": "Heap of singing sand",

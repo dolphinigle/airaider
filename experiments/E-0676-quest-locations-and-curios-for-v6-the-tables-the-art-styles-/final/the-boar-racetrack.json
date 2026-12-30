@@ -220,6 +220,16 @@
     "before": "a slim, athletic grown elf woman with long pointed ears and a short, tousled red ponytail, in a dusty red leather racing suit with high boots, sitting on a wooden cartwheel that lies flat on the ground. She holds her scraped, swollen knee with both hands and pulls a pained face; round racing goggles with a cracked glass sit over her eyes.",
     "after": "the same woman with the same face, red ponytail and racing suit, standing upright in front of the same cartwheel, a clean white bandage around her knee, the goggles pushed up on her forehead, grinning with one thumb up."
    },
+   "other": {
+    "sex": "man",
+    "name": "Fallen boar racer",
+    "concept": "An elf man in a dusty red racing suit, sitting on a cartwheel with a hurt knee and cracked goggles.",
+    "skills": [
+     "sets his knee and bandages it",
+     "tells him that a fall is no reason to stop, and wraps up his knee"
+    ],
+    "after": "He stands on his bandaged leg with his goggles pushed up, grinning and ready to go."
+   },
    "height": null
   },
   {
@@ -246,7 +256,17 @@
     "Race cart workshop"
    ],
    "after": "He kneels beside the saddle and scowls, his wrists tied with reins and a sack of his own stones around his neck.",
-   "classic": "cheating gambler"
+   "classic": "cheating gambler",
+   "other": {
+    "sex": "woman",
+    "name": "Cheating gambler",
+    "concept": "A catfolk woman in a flashy striped coat, kneeling at another racer's saddle and stuffing heavy stones into it from a sack.",
+    "skills": [
+     "roars out what orcs do to cheats, and she gives herself up",
+     "bets that she cannot carry all the stones herself, and she hangs the sack around her neck"
+    ],
+    "after": "She kneels beside the saddle and scowls, her wrists tied with reins and a sack of her own stones around her neck."
+   }
   },
   {
    "name": "Lightning hooves",

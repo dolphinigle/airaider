@@ -30,6 +30,6 @@ C = {
 }
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
- "Man stuck in a lion": ("A wolfkin woman, tall and strong, in a sleeveless leather vest and trousers, one arm stuck up to the shoulder in a stone lion's mouth. She leans on it and tries to look relaxed, sweat on her forehead.", 'The tall, strong wolfkin woman in a sleeveless leather vest and trousers leans on the stone lion with a broad grin and wiggles all five fingers of her freed hand.', 1.1),
+ "Man stuck in a lion": ("A stone lion with its jaws closed on the arm of a tall, strong wolfkin woman: her whole arm is inside its mouth up to the shoulder. She wears a sleeveless leather vest and trousers, leans against the lion's head and tries to look relaxed, sweat on her forehead.", 'The tall, strong wolfkin woman in a sleeveless leather vest and trousers leans on the stone lion with a broad grin and wiggles all five fingers of her freed hand.', 1.1),
  "Orchid thief": ('An elf woman with a long copper braid, in a straw hat and a black mask, kneeling at a big stone pot of vines. She digs a glowing white orchid out of it, her sack full of flowers.', 'The elf woman with the long copper braid kneels there with bound hands, wrapped in green vines from her knees to her chin, a flower stuck in her hair.', None),
 }

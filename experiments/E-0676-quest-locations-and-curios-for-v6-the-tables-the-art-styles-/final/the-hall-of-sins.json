@@ -214,7 +214,17 @@
     "Endless writing room"
    ],
    "after": "He sits up straight with his sleeves rolled up and a confident smile, the cup upside down beside him.",
-   "classic": "priest who lost the faith"
+   "classic": "priest who lost the faith",
+   "other": {
+    "sex": "woman",
+    "name": "Nun with an empty cup",
+    "concept": "A tired nun with her veil pushed back, sitting on a stack of black books and staring into an empty wine cup.",
+    "skills": [
+     "tells her that good deeds count for more than black books",
+     "offers her a place where she can really help people"
+    ],
+    "after": "She sits up straight with her sleeves rolled up and a confident smile, the cup upside down beside her."
+   }
   },
   {
    "name": "Lady with a scraper",
@@ -239,7 +249,17 @@
     "Wall of drawers",
     "Cellar of lost files"
    ],
-   "after": "She sits at the desk wrapped in red tape up to her shoulders, her wrists tied in a neat bow, and pouts."
+   "after": "She sits at the desk wrapped in red tape up to her shoulders, her wrists tied in a neat bow, and pouts.",
+   "other": {
+    "sex": "man",
+    "name": "Lord with a scraper",
+    "concept": "An elegant elf lord at a small desk, secretly scraping his own sins out of a black book, beside a big roll of red tape.",
+    "skills": [
+     "winds the red tape around him before he looks up",
+     "roars at him to hold still, and ties him up in the red tape"
+    ],
+    "after": "He sits at the desk wrapped in red tape up to his shoulders, his wrists tied in a neat bow, and pouts."
+   }
   },
   {
    "name": "Jar of good deeds",

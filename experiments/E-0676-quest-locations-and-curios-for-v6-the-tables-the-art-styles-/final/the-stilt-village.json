@@ -213,7 +213,17 @@
     "Lake lookout",
     "Zigzag fish fences"
    ],
-   "after": "He stands upright beside the post with a brave grin and one fist raised."
+   "after": "He stands upright beside the post with a brave grin and one fist raised.",
+   "other": {
+    "sex": "woman",
+    "name": "Knight who cannot swim",
+    "concept": "A tall woman in full armour, sitting on the ground and hugging a mooring post, afraid of all the water around her.",
+    "skills": [
+     "shows her her first swimming strokes, safely on dry land",
+     "gives her courage and promises to keep hold of her hand"
+    ],
+    "after": "She stands upright beside the post with a brave grin and one fist raised."
+   }
   },
   {
    "name": "Thief in a basket",
@@ -239,7 +249,17 @@
     "Inside a reed hut"
    ],
    "after": "The lid is tied down on the basket, her angry eyes looking out below it and her roped hands hanging over the edge.",
-   "classic": "in a basket with the lid tied"
+   "classic": "in a basket with the lid tied",
+   "other": {
+    "sex": "man",
+    "name": "Thief in a basket",
+    "concept": "A sly catfolk man hiding in a tall reed basket, its lid on his head like a hat, stolen silver cups in his arms.",
+    "skills": [
+     "sneaks up and pushes the lid down on him",
+     "roars at him, and he ducks and pulls the lid shut himself"
+    ],
+    "after": "The lid is tied down on the basket, his angry eyes looking out below it and his roped hands hanging over the edge."
+   }
   },
   {
    "name": "Glowing waterweed",

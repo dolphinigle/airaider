@@ -214,7 +214,17 @@
     "Viewing room",
     "Packing cellar"
    ],
-   "after": "The vase stands safely beside him, and he shakes out his arms with a relieved smile."
+   "after": "The vase stands safely beside him, and he shakes out his arms with a relieved smile.",
+   "other": {
+    "sex": "woman",
+    "name": "Woman holding up a vase",
+    "concept": "A tall, strong orc woman with shaking arms and a pleading look, holding a huge porcelain vase above her head and about to drop it.",
+    "skills": [
+     "takes the vase from her and sets it down",
+     "knocks together a stand of the right size, and she sets it down"
+    ],
+    "after": "The vase stands safely beside her, and she shakes out her arms with a relieved smile."
+   }
   },
   {
    "name": "Lady who buys stolen crowns",
@@ -239,7 +249,17 @@
     "Secret bidders' balcony",
     "Guests' weapon cloakroom"
    ],
-   "after": "She sits with her nose in the air and her huge hat crooked, her wrists in irons and her number sign around her neck."
+   "after": "She sits with her nose in the air and her huge hat crooked, her wrists in irons and her number sign around her neck.",
+   "other": {
+    "sex": "man",
+    "name": "Lord who buys stolen crowns",
+    "concept": "A haughty lord in a huge feathered hat on a velvet stool, a number sign in his hand and three stolen crowns in his lap.",
+    "skills": [
+     "roars at him until he gives up the crowns",
+     "arrests him in the name of all three kings, and he obeys"
+    ],
+    "after": "He sits with his nose in the air and his huge hat crooked, his wrists in irons and his number sign around his neck."
+   }
   },
   {
    "name": "Dragon wing on a stand",

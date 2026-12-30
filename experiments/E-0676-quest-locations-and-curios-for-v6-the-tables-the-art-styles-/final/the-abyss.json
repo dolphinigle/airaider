@@ -213,7 +213,17 @@
     "Floating street",
     "Broken bridge"
    ],
-   "after": "She sits on the wall with a big smile, her helmet under her arm and a travel bag on her back."
+   "after": "She sits on the wall with a big smile, her helmet under her arm and a travel bag on her back.",
+   "other": {
+    "sex": "man",
+    "name": "Lost knight",
+    "concept": "A wolfkin man in dented armour, sitting on a broken piece of castle wall, into which he has scratched all his hundred days here.",
+    "skills": [
+     "tells him that a brave company needs him to fight its way home",
+     "offers him good pay and better company"
+    ],
+    "after": "He sits on the wall with a big smile, his helmet under his arm and a travel bag on his back."
+   }
   },
   {
    "name": "Warlock fishing for ghosts",
@@ -238,7 +248,17 @@
     "Edge of the Abyss",
     "Broken bridge"
    ],
-   "after": "She sits and sulks beside the empty net, wound up tightly in her own fishing line, her wrists tied to the rod."
+   "after": "She sits and sulks beside the empty net, wound up tightly in her own fishing line, her wrists tied to the rod.",
+   "other": {
+    "sex": "man",
+    "name": "Warlock fishing for ghosts",
+    "concept": "A grinning man in a dark robe, black veins on his arms, fishing in the deep, three crying ghosts caught in his net.",
+    "skills": [
+     "throws his own line around him with one good cast",
+     "roars at him until he drops the rod and gives up"
+    ],
+    "after": "He sits and sulks beside the empty net, wound up tightly in his own fishing line, his wrists tied to the rod."
+   }
   },
   {
    "name": "Giant demon horn",

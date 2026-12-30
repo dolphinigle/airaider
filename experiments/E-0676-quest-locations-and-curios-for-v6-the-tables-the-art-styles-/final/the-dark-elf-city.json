@@ -213,7 +213,17 @@
     "Road of purple lamps",
     "Street of silver doors"
    ],
-   "after": "She stands there beaming with her suitcase, her hat pushed back and the little picture pressed to her heart."
+   "after": "She stands there beaming with her suitcase, her hat pushed back and the little picture pressed to her heart.",
+   "other": {
+    "sex": "man",
+    "name": "Dark elf with sunhat",
+    "concept": "A dark elf man in a huge straw sunhat on a packed suitcase, holding up a little picture of the sun and beckoning.",
+    "skills": [
+     "sews a light veil to his hat, against the sunburn",
+     "promises to show him the sunrise"
+    ],
+    "after": "He stands there beaming with his suitcase, his hat pushed back and the little picture pressed to his heart."
+   }
   },
   {
    "name": "Dark elf painting nails",
@@ -245,6 +255,16 @@
     "title": "A dark elf man on a stool, painting his nails.",
     "before": "a grown, slender dark elf man with grey-violet skin, long pointed ears and long smooth white hair, in tight violet leather with silver buckles, sitting with crossed legs on a black stool. With a tiny brush he paints the nails of one hand purple and looks at them with great care. Beside him stands a wooden board with six small painted portraits, four of them crossed out with red paint.",
     "after": "the same man with the same violet leather and grey-violet hands, sitting on the same stool beside the same board, a black cloth hood pulled over his whole head, his wrists tied together with rope before his chest, all ten purple nails spread out carefully to dry."
+   },
+   "other": {
+    "sex": "woman",
+    "name": "Dark elf painting nails",
+    "concept": "A dark elf woman, an assassin in violet leather, on a stool, painting her nails purple beside a board of painted faces, most crossed out in red.",
+    "skills": [
+     "creeps up, pulls a hood over her head and ties her hands",
+     "paints her other hand for her, then ties both and pulls a hood over her"
+    ],
+    "after": "She sits with roped wrists and a black hood over her head, all ten purple nails spread out to dry."
    },
    "height": null
   },

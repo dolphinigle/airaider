@@ -156,7 +156,17 @@
     "Webbed log huts"
    ],
    "after": "She stands laughing in the torn halves of the cocoon, her bow over her shoulder.",
-   "classic": "person in a cocoon"
+   "classic": "person in a cocoon",
+   "other": {
+    "sex": "man",
+    "name": "Hunter in a cocoon",
+    "concept": "A white cocoon standing upright like a huge egg, the angry face of an elf man in a green hunter's hat looking out.",
+    "skills": [
+     "softens the sticky silk with strong spirits and peels it off",
+     "tears the cocoon open with both hands"
+    ],
+    "after": "He stands laughing in the torn halves of the cocoon, his bow over his shoulder."
+   }
   },
   {
    "name": "Signpost swindler",
@@ -188,6 +198,16 @@
     "title": "A catfolk woman at a wooden signpost.",
     "before": "a grown, slender catfolk woman with a woman's face, black cat ears, a black tail and short black hair, in a short white silk cape over a dark green travelling dress and boots, standing beside a wooden signpost a little taller than she is. With a sly smile she turns its two blank, pointed boards round with both hands.",
     "after": "the same woman with the same face, hair and clothes, standing at the same signpost and hugging it with both arms, her wrists tied together with rope on the other side of the post, her cheek pressed against the wood, looking sour."
+   },
+   "other": {
+    "sex": "man",
+    "name": "Signpost swindler",
+    "concept": "A sly catfolk man in a white silk scarf and waistcoat, turning a wooden signpost so that travellers will walk into the webs.",
+    "skills": [
+     "asks him the way, and ties him to the post while he points",
+     "orders him like a captain to hold the post steady, and ties his hands around it"
+    ],
+    "after": "He hugs the signpost with both arms, his wrists roped together on its other side and his cheek against the wood, looking sour."
    },
    "height": null
   },

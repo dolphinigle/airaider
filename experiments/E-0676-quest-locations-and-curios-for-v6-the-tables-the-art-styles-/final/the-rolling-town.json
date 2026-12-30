@@ -213,7 +213,17 @@
     "Lowered iron ramp",
     "Rattling iron street"
    ],
-   "after": "He stands beside the bed in nightshirt and boots, laughing, a bundle over his shoulder."
+   "after": "He stands beside the bed in nightshirt and boots, laughing, a bundle over his shoulder.",
+   "other": {
+    "sex": "woman",
+    "name": "Woman in her own bed",
+    "concept": "An elf woman in a long nightshirt, sitting up confused in her own bed, which the rolling town has scooped up in the night.",
+    "skills": [
+     "tells her that the company will be her home from now on",
+     "offers her good pay, and a bed that stays where it is"
+    ],
+    "after": "She stands beside the bed in nightshirt and boots, laughing, a bundle over her shoulder."
+   }
   },
   {
    "name": "Slave-catcher with a net",
@@ -239,7 +249,17 @@
     "Bridge between wagons"
    ],
    "after": "She sits against the wheel with her own net over her head, her arms spread and her wrists roped to the spokes.",
-   "classic": "tied to a wagon wheel"
+   "classic": "tied to a wagon wheel",
+   "other": {
+    "sex": "man",
+    "name": "Slave-catcher with a net",
+    "concept": "An orc man in black iron with a net over his shoulder, leaning on a big spare wagon wheel and cracking nuts.",
+    "skills": [
+     "plays the helpless runaway, and ties him up when he comes close",
+     "roars at him to sit down and stretch out his arms"
+    ],
+    "after": "He sits against the wheel with his own net over his head, his arms spread and his wrists roped to the spokes."
+   }
   },
   {
    "name": "Giant beast shoe",

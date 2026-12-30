@@ -188,30 +188,7 @@
     "before": "a wide, open, round wicker basket, as high as a person's knee, in which a thick bright green snake lies coiled tightly around a small locked brass box. Its head is raised over the rim and flicks a red tongue.",
     "after": "the same basket in the same place with the same green snake, coiled up loosely and asleep, its eyes shut and its head resting on the rim, and no box anywhere."
    },
-   "height": 0.5,
-   "sources": [
-    {
-     "type": "breath",
-     "x": 0.12,
-     "y": 0.145,
-     "w": 0.03,
-     "h": 0.03,
-     "color": "#e8f0ff",
-     "strength": 1
-    }
-   ],
-   "hits": [
-    {
-     "skill": "Animal Handling",
-     "x": 0.27,
-     "y": 0.1
-    },
-    {
-     "skill": "Nature",
-     "x": 0.19,
-     "y": 0.45
-    }
-   ]
+   "height": 0.5
   },
   {
    "name": "Man in a towel",
@@ -236,7 +213,17 @@
     "Rug-filled bathhouse",
     "Headless statue corridor"
    ],
-   "after": "He stands there beaming in a coat and trousers made of red carpet, the towel over his shoulder."
+   "after": "He stands there beaming in a coat and trousers made of red carpet, the towel over his shoulder.",
+   "other": {
+    "sex": "woman",
+    "name": "Woman in towels",
+    "concept": "A strong, fit wolfkin woman in nothing but a short top and skirt of white towels, very embarrassed, because her clothes were stolen.",
+    "skills": [
+     "sews her a coat and trousers out of an old red carpet",
+     "gets her a coat and trousers of carpet cloth for half the price"
+    ],
+    "after": "She stands there beaming in a coat and trousers made of red carpet, a towel over her shoulder."
+   }
   },
   {
    "name": "Assassin painting daggers",
@@ -262,7 +249,17 @@
     "Low brick pillar cellar"
    ],
    "after": "She sits on the cushion with a furious look, roped from her shoulders to her knees, wrists too, with green paint on her nose.",
-   "classic": "assassin; rope from shoulders to knees"
+   "classic": "assassin; rope from shoulders to knees",
+   "other": {
+    "sex": "man",
+    "name": "Assassin painting daggers",
+    "concept": "An elf man in black silk with a cloth over his mouth, sitting on a cushion and painting green poison onto small daggers.",
+    "skills": [
+     "throws a weighted rope from far away, and it winds itself around him",
+     "roars at him to drop the brush, and ties him up"
+    ],
+    "after": "He sits on the cushion with a furious look, roped from his shoulders to his knees, wrists too, with green paint on his nose."
+   }
   },
   {
    "name": "Fish of golden tiles",
@@ -294,30 +291,7 @@
     "before": "a thick piece of broken white plaster wall with ragged edges, standing upright by itself, a little higher than a person, with a big leaping fish on it, made of hundreds of tiny shining golden tiles, on a ground of small blue tiles.",
     "after": "the same piece of wall standing in the same place with the same blue tiles, but where the fish was there is only its flat, bare, grey outline in the old mortar, without a single golden tile."
    },
-   "height": 1.15,
-   "sources": [
-    {
-     "type": "glint",
-     "x": 0.5,
-     "y": 0.5,
-     "w": 0.5,
-     "h": 0.6,
-     "color": "#ffd84a",
-     "strength": 1
-    }
-   ],
-   "hits": [
-    {
-     "skill": "Mining",
-     "x": 0.5,
-     "y": 0.45
-    },
-    {
-     "skill": "Alchemy",
-     "x": 0.3,
-     "y": 0.76
-    }
-   ]
+   "height": 1.15
   },
   {
    "name": "Carpets in a fountain",

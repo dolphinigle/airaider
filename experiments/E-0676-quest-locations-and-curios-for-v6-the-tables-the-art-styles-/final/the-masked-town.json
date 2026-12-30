@@ -220,6 +220,16 @@
     "before": "a slim grown elf woman with long pointed ears and wavy copper-red hair, in a dark blue dress with puffed sleeves, standing bent forward and pulling with both hands at the edges of a white mask, painted with a silly grin and blue diamonds around the eyes. It sticks fast to her whole face and will not come off, one foot braced in front of her.",
     "after": "the same elf woman with the same ears, hair and dress, standing upright, her face free: a freckled grown woman's face with green eyes, laughing with relief. She holds the same painted mask in one lowered hand."
    },
+   "other": {
+    "sex": "man",
+    "name": "Man with a stuck mask",
+    "concept": "An elf man pulling with both hands at a painted mask that is stuck to his face.",
+    "skills": [
+     "dissolves the glue with a few drops",
+     "loosens it with a warm ointment"
+    ],
+    "after": "He holds the mask in one hand and laughs, his face free at last."
+   },
    "height": null
   },
   {
@@ -246,7 +256,17 @@
     "Market square"
    ],
    "after": "She kneels beside her basket, blindfolded and gagged with cloth, her wrists roped and her mask on the ground.",
-   "classic": "enemy in disguise; blindfold and cloth gag"
+   "classic": "enemy in disguise; blindfold and cloth gag",
+   "other": {
+    "sex": "man",
+    "name": "False flower seller",
+    "concept": "A man in a smiling mask with a big flower basket, a red cult robe and a dagger showing under his apron.",
+    "skills": [
+     "asks him what his flowers are called, and he does not know one",
+     "creeps up and turns his mask back to front, so that he sees nothing"
+    ],
+    "after": "He kneels beside his basket, blindfolded and gagged with cloth, his wrists roped and his mask on the ground."
+   }
   },
   {
    "name": "Firebird costume",

@@ -213,7 +213,17 @@
     "Rainbow logs"
    ],
    "after": "She stands there alive and laughing in a cloud of grey dust, her shield on her back.",
-   "classic": "person turned to stone"
+   "classic": "person turned to stone",
+   "other": {
+    "sex": "man",
+    "name": "Stone wolfkin warrior",
+    "concept": "A wolfkin man turned to stone, crouching behind his shield with only his curious eyes looking over its edge.",
+    "skills": [
+     "calls the life back into the stone with a holy light",
+     "rubs a softening ointment into the stone until it is skin again"
+    ],
+    "after": "He stands there alive and laughing in a cloud of grey dust, his shield on his back."
+   }
   },
   {
    "name": "Blindfolded warden",
@@ -244,6 +254,16 @@
     "title": "A blindfolded elf woman on guard beside a stone block.",
     "before": "a grown, slim elf woman with long pointed ears and a long copper-red braid, in leaf-green leather armour and high boots, standing very straight beside a knee-high square block of grey stone, a long spear upright in her hand. A dark green cloth is tied over her eyes, and she holds her head a little tilted, listening.",
     "after": "the same woman with the same braid and green armour, the same cloth still over her eyes, sitting on the ground with her back against the same stone block, her mouth annoyed, her wrists in iron shackles in her lap, an iron ring around one ankle with a short chain to the block, the spear gone."
+   },
+   "other": {
+    "sex": "man",
+    "name": "Blindfolded warden",
+    "concept": "An elf man in leaf-green leather, standing guard with a spear beside a stone block, his own eyes covered with a cloth.",
+    "skills": [
+     "creeps up without a sound and snaps the irons shut",
+     "orders him in the voice of his captain to hold out both hands"
+    ],
+    "after": "He sits against the stone block, the cloth still over his eyes, his wrists in irons and one ankle chained to the block."
    },
    "height": null
   },

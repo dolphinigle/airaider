@@ -214,7 +214,17 @@
     "Riverbank by the bridge"
    ],
    "after": "He stands dripping beside the pot with a big laugh, biting into a carrot, the chain hanging over the edge.",
-   "classic": "person in a cooking pot"
+   "classic": "person in a cooking pot",
+   "other": {
+    "sex": "woman",
+    "name": "Woman in cooking pot",
+    "concept": "A wolfkin woman chained in a big black pot of cold water with carrots and onions, her arms folded and her ears down.",
+    "skills": [
+     "opens the chain with a hammer and chisel",
+     "pulls her up out of the chain with one heave"
+    ],
+    "after": "She stands dripping beside the pot with a big laugh, biting into a carrot, the chain hanging over the edge."
+   }
   },
   {
    "name": "Ogres' spice seller",
@@ -245,6 +255,16 @@
     "title": "A catkin woman with a big sack of pepper.",
     "before": "a grown, curvy catkin woman with a woman's face, orange cat ears, long orange hair and a striped tail, in a yellow headscarf, a white blouse and a long green skirt, standing beside a big open sack of black peppercorns as high as her waist. A tray of small spice jars hangs before her on a strap. In one hand she holds up a little wooden sign with a simple painted stick man on a spit over a fire, and she smiles sweetly.",
     "after": "the same woman with the same face, cat ears, orange hair and yellow headscarf, standing inside the same pepper sack, which reaches up to her arms and is tied shut around her with a thick rope. Her wrists are bound together in front of her, her eyes are red and watering and her nose is wrinkled for a sneeze. The tray and the sign lie beside the sack."
+   },
+   "other": {
+    "sex": "man",
+    "name": "Ogres' spice seller",
+    "concept": "A smiling catfolk man beside a big sack of pepper, with a tray of spice jars and a sign showing a man on a spit.",
+    "skills": [
+     "blows his own pepper into his face, and ties him up while he sneezes",
+     "roars at him to climb into his own sack"
+    ],
+    "after": "He stands in the pepper sack, tied shut under his arms, his wrists bound, his eyes red and his nose wrinkled for a sneeze."
    },
    "height": null
   },

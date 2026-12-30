@@ -32,5 +32,5 @@ C = {
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
  "Man with a toothache": ("A big, strong orc woman with a long black plait, in a leather top and trousers, strapped to a dentist's chair. A cloth is tied around her swollen cheek, her eyes wide with fear.", "A big, strong orc woman with a long black plait, in a leather top and trousers, sits on the edge of a dentist's chair, its straps hanging loose, and proudly holds up her own big tooth.", None),
- "Mad golem maker": ('A beautiful, wild-eyed woman with a white streak in her towering red curls and long rubber gloves, giggling. She sews a third arm onto a cloth dummy.', 'A beautiful woman with a white streak in her towering red curls stands beside a three-armed cloth dummy in a tight white straitjacket, with an offended face.', None),
+ "Mad golem maker": ('A beautiful, wild-eyed woman with a white streak in her towering red curls and long rubber gloves, giggling. She sews a third arm onto a cloth dummy.', 'A beautiful woman with a white streak in her towering red curls wears a tight white straitjacket, her own arms crossed and buckled in its long sleeves. She stands with an offended face beside a bare three-armed cloth dummy.', None),
 }

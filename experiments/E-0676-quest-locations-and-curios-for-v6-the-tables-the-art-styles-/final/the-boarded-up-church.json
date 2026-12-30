@@ -214,7 +214,17 @@
     "Coloured light chapel"
    ],
    "after": "She sits up straight with a smile, the pendant around her neck and golden light shining from her hands.",
-   "classic": "priest who lost the faith"
+   "classic": "priest who lost the faith",
+   "other": {
+    "sex": "man",
+    "name": "Priest who lost faith",
+    "concept": "A strong man in a torn white priest's robe, slumped on a church bench, his golden sun pendant thrown on the ground.",
+    "skills": [
+     "prays with him until his hands begin to glow again",
+     "reminds him how many people he has kept alive in here"
+    ],
+    "after": "He sits up straight with a smile, the pendant around his neck and golden light shining from his hands."
+   }
   },
   {
    "name": "Traitor with a crowbar",
@@ -240,7 +250,17 @@
     "Barricaded church porch"
    ],
    "after": "She sits in front of the mended barricade with her hands roped in her lap, her shoulders hanging and a black hood over her head.",
-   "classic": "hood over the head"
+   "classic": "hood over the head",
+   "other": {
+    "sex": "man",
+    "name": "Traitor with a crowbar",
+    "concept": "A grinning corpse-caller man in a black robe, prying planks off a small barricade with a crowbar, while grey hands already reach through the gaps.",
+    "skills": [
+     "creeps up, pulls a black hood over his head and nails the planks back on",
+     "roars at him until he nails the planks back on, and puts a black hood over his head"
+    ],
+    "after": "He sits in front of the mended barricade with his hands roped in his lap, his shoulders hanging and a black hood over his head."
+   }
   },
   {
    "name": "Giant altar candle",

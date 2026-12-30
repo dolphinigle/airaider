@@ -214,7 +214,17 @@
     "Festival dragon yard"
    ],
    "after": "She sits on the crate with a wild grin, the ribbon torn off and the sword over her shoulder.",
-   "classic": "princess who wants to fight"
+   "classic": "princess who wants to fight",
+   "other": {
+    "sex": "man",
+    "name": "Prince with a sword",
+    "concept": "A prince in a pink silk suit, a big gift ribbon around his waist, sitting on a crate with a sword on his knees.",
+    "skills": [
+     "asks him to fight the dragon instead of waiting for it",
+     "fights a practice bout with him, and he is very good"
+    ],
+    "after": "He sits on the crate with a wild grin, the ribbon torn off and the sword over his shoulder."
+   }
   },
   {
    "name": "Dragon's tax collector",
@@ -240,7 +250,17 @@
     "Tribute counting room"
    ],
    "after": "She stands in her own money sack, tied tightly around her chest, her wrists roped in front of her and her glasses crooked.",
-   "classic": "tax collector"
+   "classic": "tax collector",
+   "other": {
+    "sex": "man",
+    "name": "Dragon's tax collector",
+    "concept": "A stern man in black with golden glasses, shaking the last coins out of a clay pig into a huge money sack.",
+    "skills": [
+     "finds so many mistakes in his tax bills that he gives himself up",
+     "roars at him until he climbs into the sack"
+    ],
+    "after": "He stands in his own money sack, tied tightly around his chest, his wrists roped in front of him and his glasses crooked."
+   }
   },
   {
    "name": "Heap of dragon dung",

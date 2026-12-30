@@ -212,7 +212,17 @@
     "Red maple road"
    ],
    "after": "She stands laughing on the scattered leaves with fists on her hips, the dress short and the veil thrown off.",
-   "classic": "runaway bride"
+   "classic": "runaway bride",
+   "other": {
+    "sex": "man",
+    "name": "Bridegroom in the leaves",
+    "concept": "An orc man in a white top hat and a white wedding suit with long lace-trimmed coat-tails, hiding up to his waist in a heap of red leaves.",
+    "skills": [
+     "cuts the long coat-tails short, so that he can run and fight in the suit",
+     "promises him that the company will stand between him and the bride"
+    ],
+    "after": "He stands laughing on the scattered leaves with fists on his hips, the coat-tails cut short and the top hat thrown off."
+   }
   },
   {
    "name": "Dancer at ribbon pole",
@@ -244,6 +254,16 @@
     "title": "An elf woman dancing at a pole with coloured ribbons.",
     "before": "a grown, athletic elf woman with long pointed ears and long honey-blonde hair flying behind her, in a short green jacket, a wide red sash and white trousers, whirling with a thin curved sword around a tall wooden pole, from whose top many long red, yellow, blue and green ribbons fly out. Beside the pole stands a mercenary made of straw with an iron helmet on a stick, slashed into pieces.",
     "after": "the same woman with the same face, hair and clothes, standing upright with her back against the same pole, wound tightly in the red, yellow, blue and green ribbons from her shoulders to her knees, her wrists tied before her with ribbons too, sulking. The curved sword lies on the ground beside the slashed straw man."
+   },
+   "other": {
+    "sex": "man",
+    "name": "Dancer at ribbon pole",
+    "concept": "An elf man, a sword dancer of the wardens, whirling around a pole of coloured ribbons and slashing a straw mercenary to pieces.",
+    "skills": [
+     "dances with him, round and round, until he is wound up in the ribbons",
+     "grabs the ribbons and runs round him faster than he can turn"
+    ],
+    "after": "He stands tied to the pole in coloured ribbons from his shoulders to his knees, wrists too, and sulks."
    },
    "height": null
   },

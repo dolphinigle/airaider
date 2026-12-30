@@ -212,7 +212,17 @@
     "Field of ice slabs"
    ],
    "after": "She sits on the boat with a big smile and a warm blanket, the oar over her shoulder like a spear.",
-   "classic": "stranded sailor"
+   "classic": "stranded sailor",
+   "other": {
+    "sex": "man",
+    "name": "Sailor with white flag",
+    "concept": "A catfolk man in a sailor's striped shirt, sitting on his upturned rowing boat and holding up an oar with a white flag.",
+    "skills": [
+     "wraps him in a blanket and rubs his frozen hands warm",
+     "hangs a blanket around him and welcomes him to the crew"
+    ],
+    "after": "He sits on the boat with a big smile and a warm blanket, the oar over his shoulder like a spear."
+   }
   },
   {
    "name": "Raider with dried fish",
@@ -238,7 +248,17 @@
     "Hide boat shore"
    ],
    "after": "He sits there with cuffed wrists, chained to the anchor beside the silver, the dried fish still stuck in his mouth.",
-   "classic": "chained to an anchor"
+   "classic": "chained to an anchor",
+   "other": {
+    "sex": "woman",
+    "name": "Raider with dried fish",
+    "concept": "A strong red-haired raider woman on an old iron anchor, guarding a heap of stolen church silver and gnawing at a rock-hard dried fish.",
+    "skills": [
+     "sneaks up while she gnaws and snaps the chain around her wrists",
+     "roars at her so suddenly that she holds out both hands"
+    ],
+    "after": "She sits there with cuffed wrists, chained to the anchor beside the silver, the dried fish still stuck in her mouth."
+   }
   },
   {
    "name": "Whale skull",
