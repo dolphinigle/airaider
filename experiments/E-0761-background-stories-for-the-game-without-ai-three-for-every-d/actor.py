@@ -1,7 +1,7 @@
 """One writer for each archetype, who plays that person (the designer: "one agent per archetype or something. so they know how to roleplay it properly"). It reads the whole entry of docs/design/archetypes.md, has hand20.txt as the standard, and writes all backgrounds of that archetype in one conversation, one turn a kind (mw, mm, cw, cm), so it sees what it wrote before.
 python3 actor.py RUN "ojou-sama:mw,grump" [--turns 1] [--effort medium] [--at 5] -> raw/actor/RUN/<archetype>-<kind>.txt; what is there is skipped
 python3 actor.py bulk: all 165 (service airaider-stories, go_stories.sh); python3 actor.py bulk --count: how far"""
-import argparse, json, os, random, re, subprocess, sys, tempfile, time, uuid
+import argparse, functools, json, os, random, re, subprocess, sys, tempfile, time, uuid
 from concurrent.futures import ThreadPoolExecutor
 H = os.path.dirname(os.path.abspath(__file__)); DOC = open(H + '/../../docs/design/archetypes.md').read()
 ENTRY = {re.sub(r' \(.*\)', '', m[1]).strip(): re.sub(r'\*\*Voice.*\n?', '', m[2]).strip() for m in re.finditer(r'^### (.+?)\n(.*?)(?=^#{1,3} )', DOC + '\n# ', re.M | re.S)}
@@ -30,9 +30,12 @@ The kind of person is felt in how they did the job, and it makes sense for that 
 The reasons at the end differ, and are the common ones of such a world: work that ended, a master who died, a war, a quarrel, a debt, a better offer, a wish to see more; for captives a lost battle, a raid, a ship taken, a court, a debt, a border, a bad employer, a trick, sold with the house they served. In one answer, no such reason carries more than about six of the lines, being arrested neither. Together the two parts are 24 to 36 words. Everybody is a grown-up, and so is everybody they deal with; say nothing of their childhood. No names, nothing of their looks or people; no husband, wife, lover, child, brother or sister; nothing grim.
 
 Answer with one line for each job and nothing else: the number, a full stop, the background, then " || ", then the last sentence."""
+@functools.lru_cache(None)
+def table(b): return json.load(open(f'{H}/table/jobs/{b}.json'))
+@functools.lru_cache(None)
 def jobs(a, k):
     """(background, which of the two, job)"""
-    return [(b, i, j[0].lower() + j[1:]) for b in BG for i, j in enumerate(json.load(open(f'{H}/table/jobs/{b}.json')).get(a, {}).get(k, []))]
+    return [(b, i, j[0].lower() + j[1:]) for b in BG for i, j in enumerate(table(b).get(a, {}).get(k, []))]
 def read(f, L):
     G = {}
     for l in open(f).read().splitlines():
