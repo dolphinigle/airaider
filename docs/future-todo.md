@@ -1485,13 +1485,13 @@ The designer, verbatim: "btw add todo when haiku later does the sprite pass to d
 
 ## FT-172 — v6: a huge number of background stories for the game without AI
 
-**Status:** to do, v6 content (v6-todo.md B22) · **Reported:** 2026-12-29 (D-1103 point 3689)
+**Status:** done, all 47,880 (D-1103 points 3972, 3973, E-0761 `final/`) · **Reported:** 2026-12-29 (D-1103 point 3689)
 
 The designer, verbatim: "btw add todo: we want for the offline version a HUGE number of background stories yea?"
 
 - **What:** the bio on a unit's page, written beforehand, so a company played without AI rarely meets the same life twice.
 - **What there is:** v5's `bios.json` (2,793) and `captive-bios.json` (2,781), about 100 for each of 28 backgrounds. They were written as examples for the AI and are one line each; ten newer backgrounds have none.
-- **To settle first:** how many, how long, and what a story hangs on (background, trade, archetype, how a captive was taken). First a few to read, in the tone the designer picks, then the bulk ([prompts.md](design/prompts.md)).
+- **Settled:** two for each archetype, background, gender, and merc or captive, in RimWorld's way, about 31 words ([prompts.md](design/prompts.md) 4d).
 
 ## FT-173 — v6: a name for every pair of archetypes, for the game without AI
 
