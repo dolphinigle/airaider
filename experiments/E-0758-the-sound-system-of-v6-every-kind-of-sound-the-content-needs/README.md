@@ -56,4 +56,6 @@ The page, tabs Demo and The system: https://claude.ai/artifact/NPi2mm6FmUbRP1L5c
 
 ## Next
 
+- **Step 3, in work (30 December):** the sound question of the pose writer is `pose-sounds.md` (made by `pose_sounds.py make` from `list.json`), the lists, other names and stand-ins `pose-sounds.json`, the check `pose_sounds.py check()`. E-0646 `table.py` puts it behind `art.md`, so new people get their sounds in the same answer. Tried on ten people posed afresh, one a call (`ten.py`, `raw/ten.json`): all ten came whole, 7 to 13 seconds each. **Waits for the designer:** ten new mercs, `new10.md` (point 3942).
+
 B40's steps 3 to 6: the pose writer's prompt picks from `list.json` (try it on 10 new people), the picks of `final.py` go into the pose tables (show 20 by chance) and into the tables of curios, rooms, places, decorations and lands, then the recordings (`raw/own.json`: what we seem to have). Folder 4's running read of the enemies must end before E-0738's prompts change.
