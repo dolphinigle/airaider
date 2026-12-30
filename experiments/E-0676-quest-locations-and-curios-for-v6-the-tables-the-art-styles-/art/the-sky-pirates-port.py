@@ -31,6 +31,6 @@ C = {
 }
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
- "Crashed pilot": ('A catfolk woman in goggles, a short leather jacket and a long yellow scarf, sitting sadly beside her small wooden flying machine. Its propeller is badly bent.', 'She stands beside her small wooden flying machine with its straight propeller, in goggles, a short leather jacket and a long yellow scarf, both thumbs up and a big grin on her face.', 1.1),
+ "Crashed pilot": ('A catfolk woman in goggles, a short leather jacket and a long yellow scarf, sitting sadly beside her small wooden flying machine. Its propeller is badly bent. She is plainly a woman of about forty: a long face with strong cheekbones and chin, narrow eyes and laugh lines, a tall, grown-up build.', 'She stands beside her small wooden flying machine with its straight propeller, in goggles, a short leather jacket and a long yellow scarf, both thumbs up and a big grin on her face. She is plainly a woman of about forty: a long face with strong cheekbones and chin, narrow eyes and laugh lines.', 1.1),
  "Mutineer": ("A vain, beautiful sky pirate woman with long black curls and a cutlass in her belt, posing at the foot of a short mast. She tries on a captain's hat that is far too big.", "She stands tied to the mast with rope from her shoulders to her knees, the big captain's hat down over one angry eye, her black curls sticking out below it.", None),
 }

@@ -31,5 +31,5 @@ C = {
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
  "Knight covered in owls": ('A handsome man, a knight in full armour with wavy black hair, buried under white owls with halos that pull at his hair, stretching out one hand for help.', 'A handsome man, a knight in full armour with wavy black hair, stands there free and laughing, a few white feathers left on his armour.', None),
- "Star globe thief": ('A masked dragonkin man, slim and agile, in dark clothes, with a sack of loot on his back, leaning far into a big globe of brass rings and reaching for its golden ball.', 'A masked dragonkin man, slim and agile, in dark clothes, sits stuck between the brass rings of a big globe, his hands roped together and his face sour.', 1.5),
+ "Star globe thief": ('A masked dragonkin man of about forty, tall and broad-shouldered with a grey chin beard, in dark clothes, a sack of loot on his back. He leans far into a man-high globe of brass rings and reaches for its golden ball. The whole globe is in the picture.', 'The masked dragonkin man of about forty, tall and broad-shouldered with the grey chin beard, sits in his dark clothes stuck between the brass rings of the man-high globe, his hands roped together and his face sour.', 1.5),
 }

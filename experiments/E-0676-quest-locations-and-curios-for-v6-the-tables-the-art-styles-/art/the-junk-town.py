@@ -30,6 +30,6 @@ C = {
 }
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
- "Knight with left boots": ('A beautiful knight, a human woman with short dark hair, in shining full armour with one bare foot, sitting helplessly before a big heap of old boots, every one a left boot.', 'A beautiful knight, a human woman with short dark hair, in shining full armour, stands there with a boot on each foot and a big grin, her helmet under her arm.', None),
+ "Knight with left boots": ('A tall, beautiful, broad-shouldered human woman knight of about forty-five with short grey-streaked hair, strong cheekbones and laugh lines, in shining full plate armour from neck to knee, one foot in a boot and one bare. She sits helplessly before a big heap of old boots, every one a left boot.', 'The tall, beautiful, broad-shouldered woman knight of about forty-five with short grey-streaked hair, strong cheekbones and laugh lines stands there in full plate armour, a boot on each foot, with a big grin, her helmet under her arm.', None),
  "Crooked merchant": ('A sly, handsome elf man with sleek black hair, in a gaudy coat, behind the striped curtain of his booth. He paints green scales on melons, a row of finished false dragon eggs before him.', 'A handsome elf man with sleek black hair stands beside a bare booth, tied up in the striped curtain like a parcel, half a melon on his head, his face sour.', 1.7),
 }

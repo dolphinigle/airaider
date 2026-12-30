@@ -30,6 +30,6 @@ C = {
 }
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
- "Sneezing warrior": ('A catfolk woman in war paint, a hide top and skirt and a huge feather headdress on a log, with a red nose and streaming eyes, sneezing into a cloth.', 'The catfolk woman in war paint, a hide top and skirt sits on the log and breathes in deeply with a smile, the feather headdress on the ground.', None),
+ "Sneezing warrior": ('A tall, muscular catfolk woman in her fifties with long grey-streaked hair and a weathered, wrinkled face with war paint, in a long hide coat and a huge feather headdress, sitting on a log with a red nose, sneezing into a big cloth.', 'The tall, muscular catfolk woman in her fifties with long grey-streaked hair, war paint and a long hide coat sits on the log and breathes in deeply with a smile, the feather headdress on the ground.', None),
  "Greedy woman chief": ("A strong dragonkin man in a chief's bear fur cloak and hide trousers, sitting on a carved wooden chair and gnawing at a whole roast goose.", 'The strong dragonkin man in hide trousers sits there outraged, his arms and legs roped to the carved chair, his bear fur cloak over one eye.', None),
 }

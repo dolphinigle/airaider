@@ -31,5 +31,5 @@ C = {
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
  "Woman at the stake": ('A frightened wolfkin man in a green tunic and brown trousers, strong and in his prime, tied to a wooden stake on a heap of unlit firewood.', 'He stands on the firewood with both arms in the air, laughing, the ropes at his feet.', 1.8),
- "Witch hunter at a post": ('A grim, beautiful woman with a long blonde braid, in a tall black hat and a long black coat, nailing the picture of a witch to a wooden post.', 'She stands tied to the post with thick rope, her wrists bound, her tall hat down over one eye.', 1.2),
+ "Witch hunter at a post": ('A grim, beautiful woman with a long blonde braid, in a tall black hat and a long black coat, nailing the picture of a witch to a short wooden post with its foot in the picture.', 'She stands tied to the short post, its foot in the picture, with thick rope, her wrists bound, her tall hat down over one eye.', 1.2),
 }

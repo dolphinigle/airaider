@@ -30,6 +30,6 @@ C = {
 }
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
- "Man in a well": ('A low round stone well without water, a dusty, tired woman with curly black hair looking out over its edge and stretching up one hand for help.', 'A dusty woman with curly black hair, in a simple tunic and trousers, sits on the edge of the stone well, laughing, her arms stretched out to the sky.', 0.8),
+ "Man in a well": ('A low round stone well without water. A dusty, tired woman of about forty-five with greying curly black hair, strong cheekbones and a lined brow looks out over its edge and stretches up one hand for help.', 'The dusty woman of about forty-five with greying curly black hair and laugh lines, in a simple tunic and trousers, sits on the edge of the stone well, laughing, her arms stretched out to the sky.', 0.8),
  "Water seller": ('A sly slaver woman with sleek red hair, a whip and shackles on her belt, holding out one tiny cup beside a clay water jar as high as her chest, the other hand open for money.', 'A slaver woman with sleek red hair is stuck in her own big clay jar, only her sour face and roped hands looking out, the tiny cup on her head.', None),
 }

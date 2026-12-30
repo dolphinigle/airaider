@@ -31,5 +31,5 @@ C = {
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
  "Woman raised by wolves": ('A lonely, handsome man with wild sandy-blond hair and a short blond beard, in wolf furs, crouching on a low rock beside a gnawed bone and shyly stretching out a hand.', 'He sits on the rock with a big grin, a travel bag over his shoulder and the bone in his belt.', None),
- "Wolf trainer": ('A strong, scarred orc woman with a high black ponytail and a studded leather coat, sitting on a bench and lacing a thick padded sleeve full of bite marks onto her arm.', 'She sulks on the bench, both her arms laced up to the elbows in the one padded sleeve, like in a muff.', None),
+ "Wolf trainer": ('A strong, scarred orc woman with a high black ponytail and a studded leather coat, sitting on a bench. Her left arm wears a thick padded sleeve full of bite marks, and her right hand pulls its lace tight.', 'She sulks on the bench, both her arms laced up to the elbows in the one padded sleeve, like in a muff.', None),
 }

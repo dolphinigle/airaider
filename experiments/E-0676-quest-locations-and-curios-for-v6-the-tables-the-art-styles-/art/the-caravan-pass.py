@@ -31,5 +31,5 @@ C = {
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
  "Overloaded porter": ('A strong wolfkin man in his prime, in a rough wool vest and trousers, on his knees under a swaying tower of roped bales three times his own size, tied to his back.', 'A strong wolfkin man in a rough wool vest and trousers kneels stretching his arms with a happy smile, a tall tower of roped bales standing beside him.', 1.8),
- "Robbers' spy on a carpet": ('A catfolk woman in a dark silk tunic and trousers, lying on her belly on a spread blue carpet and spying through a brass spyglass, a notebook beside her.', 'A catfolk woman lies rolled up in a blue carpet with a rope around it, only her cross face and her roped hands looking out.', None),
+ "Robbers' spy on a carpet": ('A catfolk woman in a dark silk tunic and trousers, lying on her belly on a spread blue carpet and spying through a brass spyglass, a notebook beside her. She is plainly a woman of about forty: a long face with strong cheekbones and chin, narrow eyes and laugh lines, a tall, grown-up build.', 'A stout catfolk woman in her fifties with grey-streaked hair, a double chin and wrinkles round her eyes lies rolled up in a blue carpet with a rope around it, only her cross face and her roped hands looking out.', None),
 }

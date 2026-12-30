@@ -31,5 +31,5 @@ C = {
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
  "Scholar at a tablet": ('A catfolk woman with round glasses, a neat long coat and a notebook before a tall stone tablet with red signs. She scratches her head and waves for help.', 'She sits beside the tablet in her long coat and round glasses and beams, holding her notebook high in the air.', 1.3),
- "Looter with a sack": ('A masked elf man, lean and handsome with short dark hair, kneeling at an old wooden post, stuffing golden door handles into a fat sack and looking guiltily over his shoulder.', 'He stands tied to the post, a rope wound around him many times, with a sour face. The sack lies at his feet.', 1.2),
+ "Looter with a sack": ('A masked elf man, lean and handsome with short dark hair, kneeling at an old wooden post, stuffing golden door handles into a fat sack and looking guiltily over his shoulder. He is plainly a man of about forty: a long face with a square jaw and stubble, narrow eyes and lines beside the mouth, broad shoulders.', 'He stands tied to the post, a rope wound around him many times, with a sour face. The sack lies at his feet. He is plainly a man of about forty: a long face with a square jaw and stubble, narrow eyes and lines beside the mouth.', 1.2),
 }
