@@ -78,8 +78,16 @@ The designer: "yea i think your list is a bit too specific sometimes" / "wedding
 
 How common each job is, against the people of the unit table: Soldier 75% and Cook 90% of the people with a real job have it in the table; guards 42% there, 39% here. But the table spread the jobs evenly (innkeeper 4.0% there, 1.2% here; barkeep 6.0% and 1.1%). So the brief now has the classics come back most. The designer: "yup i think the principles eresults are good now. pls save and record how you did this first of all" / "then go ahead and create everything the table". **The method is saved in prompts.md 4d.** `python3 jobs.py` writes all 38, Soldier and Cook again (their second versions: `raw/jobs/v2`); a stopped run goes on where it was. Log: `raw/jobs/all.log`.
 
+## The whole table: written, waits for the designer (2026-12-30)
+
+All 38 backgrounds, 47,880 jobs, 3,066 different: `table/jobs/`. To read: https://claude.ai/artifact/4BUAW3BhaaeQoUjUTFBs6k (`page7.py`; pick a background or an archetype).
+- **The writer went over the thirty** (blacksmith 97, miller 84, innkeeper and debt collector 81), so `mend.py` had a second call for each background give the surplus cells other jobs: about 3,100 cells changed. Now no job stands more than 38 times in its background, never twice for one archetype, no row missing.
+- All jobs with their counts read by Claude, all backgrounds before the mending (`readjobs.py`), 22 rows by chance after it. Taken out: "bride's escort", "potato digger" (Mercenary); jobs of a child: "page", "young king", "young queen"; "goose girl" is "gooseherd".
+- Cost, Claude tokens at list price: the tables about $18, the mending about $15.
+- **A git pull took away the emptied folder `table/jobs` while the run wrote to it:** the run stopped after seven, all recovered from the saved answers. It now writes to `raw/`, and `mend.py --keep` copies the end result here.
+
 ## Next
 
-1. The table of all 38 read (odd jobs, wrong backgrounds, repeats), shown to the designer.
+1. The designer looks at the whole table.
 2. After their yes: `story.py` made to take its jobs from the table, a batch to look at, then the 47,880 stories (about 10 hours at four at once, $320), about 20 by chance shown early.
 3. A reader over all of it for the same idea coming back; then the data for the v6 game.

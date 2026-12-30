@@ -4,7 +4,7 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from jobs import cast, H
 def ask(b):
-    f = f'{H}/raw/jobs/{b}-compare.json'; T = sorted({j.lower() for r in json.load(open(f'{H}/table/jobs/{b}.json')).values() for v in r.values() for j in v}); C = cast(b)
+    f = f'{H}/raw/jobs/{b}-compare.json'; T = sorted({j.lower() for r in json.load(open(f'{H}/raw/jobs/table/{b}.json')).values() for v in r.values() for j in v}); C = cast(b)
     if not os.path.exists(f):
         u = f"""List C: titles of characters in a game, all with the background {b}. List T: jobs in a new table for the same background.
 For each title in C give one mark:
