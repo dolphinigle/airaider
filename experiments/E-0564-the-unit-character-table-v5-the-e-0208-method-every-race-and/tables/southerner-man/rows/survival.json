@@ -200,5 +200,45 @@
   "skin": "brown",
   "dress": "southern",
   "lowerGarment": "snug monsoon-green trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-6",
+  "name": "Island castaway",
+  "archetypeFamily": "cool guy",
+  "twist": "A relaxed Island man who lived alone on a reef for years, lights a fire with two sticks and is never in a hurry.",
+  "personality": "calm, self-reliant, unhurried, quietly confident",
+  "expression": "a cool, easy look with relaxed eyes and a faint smile",
+  "face": "a Polynesian islander face, ruggedly handsome and adult, warm sun-browned skin, high wide cheekbones, a strong straight nose, full lips and a firm jaw with short black stubble; thick wavy black hair, the top tied in a loose knot and the rest falling to the jaw; relaxed hazel-green eyes under dark straight brows",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; warm sun-browned skin on his bare arms, shoulders and calves",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced sleeveless hide vest",
+  "clothes": "a sleeveless driftwood-brown hide vest laced tight down the front with ember-red cord, moulded to his chest and abs, a narrow line of brown skin showing between the laces, bare arms, sail-white canvas trousers fitted at the hips and rolled up to the knee, an ember-red cord belt knotted at the front, a braided ember-red cord around one wrist, bare feet",
+  "palette": [
+   [
+    "driftwood",
+    "#9c8b78"
+   ],
+   [
+    "sail white",
+    "#efe9da"
+   ],
+   [
+    "ember red",
+    "#c8432f"
+   ]
+  ],
+  "kit": "two dry wooden fire sticks, a bundle of coconut-fibre tinder and a small knife ground from a pearly shell",
+  "variant": "fire sticks, shell knife",
+  "work": "Survival: lights the camp's fires and gathers shellfish, fish and wild herbs",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
  }
 ]

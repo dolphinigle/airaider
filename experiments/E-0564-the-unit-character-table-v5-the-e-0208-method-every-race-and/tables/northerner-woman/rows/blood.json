@@ -154,5 +154,44 @@
   "heritage": "nordic",
   "skin": "fair",
   "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-5",
+  "name": "Slavic blood-rose lady",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud Slavic lady who commands a storm of razor-sharp crimson petals with perfect poise.",
+  "personality": "proud, poised, refined, passionate, unforgiving",
+  "expression": "a lofty, confident look with a faint smile",
+  "face": "a Slavic face, a noble long oval with broad high cheekbones, a delicate straight nose, a slender chin and full rose-red lips, very pale clear skin with a light dusting of freckles across the nose; large grey-green eyes, slightly tilted, under fine copper brows; rich copper-red hair braided in a thick crown around the head, the rest falling smooth and straight down her back",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; very pale smooth skin, elegant bare shoulders, a long neck and slim arms",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-shouldered velvet ball gown with a slit",
+  "clothes": "a deep red velvet ball gown that leaves the shoulders and upper back bare, its boned bodice embroidered with dark green Slavic rose vines and fitted closely to the waist, a sweeping floor-length skirt folded like rose petals and slit to mid-thigh at the front over blush silk layers, long blush silk gloves above the elbow, a garnet choker, garnet drop earrings and deep red heeled shoes laced at the ankle",
+  "palette": [
+   [
+    "blood rose",
+    "#a30f2d"
+   ],
+   [
+    "blush petal",
+    "#f3b9c2"
+   ],
+   [
+    "rose leaf",
+    "#234a36"
+   ]
+  ],
+  "kit": "a swirling storm of razor-sharp crimson rose petals made of glowing blood magic",
+  "variant": "crimson petal storm",
+  "work": "Mage: grows enchanted red roses and distils their magic into charms in the Mage Tower",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
  }
 ]

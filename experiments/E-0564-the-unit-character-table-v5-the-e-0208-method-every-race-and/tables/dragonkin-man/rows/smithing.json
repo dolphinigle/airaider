@@ -186,5 +186,42 @@
   "kit": "a small fine-grained grinding wheel on a wooden hand-cranked frame and a slim finished surgeon's blade",
   "variant": "fine grinding wheel",
   "work": "Smithing: forges and grinds surgeon's blades, razors and fine knives at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-6",
+  "name": "Dragonkin greatsword smith",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky dragonkin smith who forges greatswords bare-chested, heats the iron in his own breath and grins at whoever watches.",
+  "personality": "cocky, bold, flirtatious, hot-tempered, skilled",
+  "expression": "a crooked, knowing grin with one brow ridge raised",
+  "face": "a strikingly handsome adult dragonkin face with glossy crimson scales, a strong, straight, square-ended snout with a smoky black chin and throat, long polished black dragon horns raked back from the brow in one clean sweep to sharp points, smooth sides to his head, no ears, a hard angular jaw, sly molten-gold eyes under low sharp brow ridges; no head hair: a short row of black spines runs back over his crown between the horns",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; glossy crimson scales all over, a smoky black scaled chest and belly, a heavy crimson dragon tail with a row of sharp black plates along the top",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with low-slung leather trousers",
+  "clothes": "bare scaled chest, abs and arms, low-slung coal-black leather trousers cut close to his thighs and laced up the outer seams with ember-orange cord, a wide coal-black belt with a heavy molten-gold buckle, one long coal-black forge glove reaching above the elbow on his left arm with ember-orange stitching, a broad molten-gold band around his bare right upper arm, heavy coal-black buckled boots",
+  "palette": [
+   [
+    "coal black",
+    "#1f1d22"
+   ],
+   [
+    "ember orange",
+    "#f2641e"
+   ],
+   [
+    "molten gold",
+    "#f4b41a"
+   ]
+  ],
+  "kit": "a huge unfinished greatsword blade, still glowing orange along the edge, and a heavy square-headed forging hammer",
+  "variant": "greatsword blade, forging hammer",
+  "work": "Smithing: forges greatswords for the armoury and heats the iron with his own fire breath"
  }
 ]

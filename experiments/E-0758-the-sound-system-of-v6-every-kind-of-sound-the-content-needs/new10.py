@@ -1,5 +1,6 @@
 """The ten new mercs of point 3942, written out by the table's own briefs; nothing goes into the unit table before the designer's yes.
-  python3 -B new10.py rows | splash | poses | show     -> new10/rows.json, splash.json, poses.json"""
+  python3 -B new10.py rows | splash | poses | show     -> new10/rows.json, splash.json, poses.json
+  ... then, on the designer's yes: install (into the unit tables, once) | prompts (the splashes, ready to draw in E-0710)"""
 import sys, os, json, glob, re, importlib.util, concurrent.futures as cf; STEP = sys.argv[1]; H = os.path.dirname(os.path.abspath(__file__)); X = lambda n: glob.glob(f'{H}/../E-0{n}-*')[0]; O = H + '/new10/'
 J = lambda f: json.load(open(f)); dump = lambda o, f: json.dump(o, open(O + f, 'w'), indent=1, ensure_ascii=False)
 BODY = {l.split('|')[1].strip(' *`').split('*')[0].lower(): l.split('|')[-2].strip().strip('"') for l in open(H + '/../../docs/design/body-types.md') if l.startswith('| **')}
@@ -49,3 +50,32 @@ if STEP == 'poses':
 if STEP in ('poses', 'show'):
     R, Q = J(O + 'rows.json'), J(O + 'poses.json')
     for i, q in Q.items(): a = q['art']; print(f"\n## {R[i]['name']}"); [print(f'  {k}: {a[k]}') for k in ('idle', 'sad', 'leisure', 'rest', 'talk', 'angry', 'surprised', 'celebrate', 'a', 'b', 'other', 'windup', 'attack')]; print('  ', json.dumps(a['sounds'], ensure_ascii=False))
+
+def keep(o, f, raw): i = re.match(r'[\[{]\n( *)', raw); open(f, 'w').write(json.dumps(o, indent=len(i.group(1)) if i else None, ensure_ascii=False) + ('\n' if raw.endswith('\n') else ''))
+if STEP == 'install':
+    R, S, Q = J(O + 'rows.json'), J(O + 'splash.json'), J(O + 'poses.json')
+    for i in R:
+        t, r = i.split('/'); g, before = r.rsplit('-', 1)[0], f"{r.rsplit('-', 1)[0]}-{int(r.rsplit('-', 1)[1]) - 1}"
+        f = f'{X(564)}/tables/{t}/rows/{g}.json'; raw = open(f).read(); q = json.loads(raw); assert r not in {y['id'] for y in q}, i; q.append(R[i]); keep(q, f, raw)
+        for f in glob.glob(f'{X(620)}/{t}-merc/batches/*.json') + (glob.glob(X(614) + '/batches/*.json') if t == 'wolfkin-man' else []):
+            raw = open(f).read(); q = json.loads(raw); k = next((y for y in q if y['id'] == before), None)
+            if k: q.append({**{a: ('' if isinstance(v, str) else []) for a, v in k.items() if a not in S[i]}, **S[i], 'id': r}); keep(q, f, raw); break
+        else: raise SystemExit('no splash file ' + i)
+        f = f'{X(646)}/table/{t}.json'; raw = open(f).read(); q = json.loads(raw); k = next(n for n, y in enumerate(q) if y['id'] == before); a = dict(Q[i]['art']); snd = a.pop('sounds'); c = dict(Q[i]['concept']); c.pop('id', 0); a.pop('id', 0)
+        assert set(q[k]['art']) == set(a) and set(q[k]['concept']) == set(c), (i, set(q[k]['art']) ^ set(a), set(q[k]['concept']) ^ set(c)); q.insert(k + 1, {'id': r, 'concept': c, 'art': a, 'sounds': snd}); keep(q, f, raw); print('in', i)
+if STEP == 'prompts':
+    E = X(710); ids = list(J(O + 'rows.json')); R, S = J(O + 'rows.json'), J(O + 'splash.json'); nm = [i.replace('/', '~') for i in ids]
+    K = load('sp7', X(707) + '/splash.py', 'none'); K.H = E; K.mod = lambda t: load('w_' + t.replace('-', '_'), X(620) + '/write.py', t, 'merc'); hide = lambda x: {k: v.replace('leather', 'hide') if isinstance(v, str) else v for k, v in x.items()}
+    for i in ids:
+        g = i.split('/')[0].split('-')[1]; f0 = K.mod
+        def mod(t, g=g): m = f0(t); m.M.BODY.update({{'muscular': 'bara'}.get(b, b): w for (h, b), w in W.items() if h == g}); return m
+        K.mod = mod; K.ROW = {i: {**R[i], 'id': i}}; K.PICK = [i]; K.OUT = E + '/raw/lines/one-new10.json'; json.dump([{'res': '', 'ears': '', **hide(S[i]), 'id': i}], open(K.OUT, 'w'), ensure_ascii=False); K.prompts(); K.mod = f0
+    A = J(E + '/art-table.json'); A['part'] = {'ids': nm + ['sheet-' + n for n in nm], 'point': 3949, 'words': 'go ahead and generate everything then show me'}; json.dump(A, open(E + '/art-table.json', 'w'), indent=1, ensure_ascii=False); open(E + '/raw/new10.txt', 'w').write('\n'.join(nm) + '\n')
+if STEP == 'sheets':     # after the splashes: the sheet's prompt and its two inputs for each, then draw.sh, five at once
+    import shutil, subprocess, threading; E = X(710); T = load('t646', X(646) + '/table.py', 'none'); T.S.PICS = [E + '/raw/in/src']; T.S.HERE = E + '/raw/cut'; LK = threading.Lock(); os.makedirs(E + '/raw/cut/raw/inputs', exist_ok=True)
+    ids = sys.argv[2:] or list(J(O + 'rows.json')); A = {i: next(x['art'] for x in J(f"{X(646)}/table/{i.split('/')[0]}.json") if x['id'] == i.split('/')[1]) for i in ids}
+    def one(i):
+        n = i.replace('/', '~'); src = f'{E}/raw/in/src/{i}.png'
+        with LK: os.makedirs(os.path.dirname(src), exist_ok=True); shutil.copy(f'{E}/raw/pics/{n}.png', src); T.S.cut(i); shutil.move(f"{E}/raw/cut/raw/inputs/{i.replace('/', '--')}.png", f'{E}/raw/in/{n}.png'); os.remove(src); open(f'{E}/prompts/sheet-{n}.txt', 'w').write(T.text({'id': i, **A[i]}))
+        if 'dry' not in os.environ: print(subprocess.run(['nice', './draw.sh', 'sheet-' + n, 'raw/in/template.png', f'raw/in/{n}.png'], cwd=E, capture_output=True, text=True).stdout.strip(), flush=True)
+    with cf.ThreadPoolExecutor(5) as ex: list(ex.map(one, ids))

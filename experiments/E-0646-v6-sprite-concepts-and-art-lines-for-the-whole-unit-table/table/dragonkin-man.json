@@ -6156,6 +6156,55 @@
   }
  },
  {
+  "id": "smithing-6",
+  "concept": {
+   "idle": "shoulders the glowing greatsword blade, flexing his banded arm",
+   "sad": "coughs one feeble smoke puff at cold iron",
+   "leisure": "toasts a skewered sausage over his own nostrils",
+   "rest": "sleeps curled around his warm blade, snoring smoke rings",
+   "talk": "points his hammer at the listener, winking mid-boast",
+   "angry": "bites the hot blade, flames bursting between fangs",
+   "surprised": "clutches his snapped belt buckle over shredded trousers",
+   "celebrate": "breathes a fire plume skyward, juggling his hammer",
+   "work": "breathes fire along the blade, then hammers it",
+   "walk": "blade across both shoulders, hammer swinging from tail",
+   "blow": "heaves the unfinished greatsword overhead, cleaves it down"
+  },
+  "art": {
+   "who": "Dragonkin man, towering and hugely muscular, crimson scales with smoky black chest, long swept-back black horns, heavy black-plated tail, one long forge glove",
+   "idle": "He shoulders his huge glowing greatsword blade and flexes his banded arm, grinning crookedly.",
+   "sad": "He hunches over a cold grey blade, coughing one feeble puff of smoke, crestfallen.",
+   "leisure": "He toasts a skewered sausage over the little flames from his own nostrils, delighted.",
+   "rest": "He sits asleep, curled around his upright warm blade, snoring smoke rings contentedly.",
+   "talk": "He points his hammer off to the right, winking, chest puffed out in a cocky boast.",
+   "angry": "He bites down on the glowing blade in both fists, flames bursting between his fangs, furious.",
+   "surprised": "He clutches his snapped belt buckle to his hips, jaw dropped, a puff of fire escaping.",
+   "torn": "Trousers shredded along both thighs, belt snapped, forge glove ripped open, hips still covered",
+   "celebrate": "He throws his head back and breathes fire skyward, juggling his hammer, triumphant.",
+   "a": "He raises his hammer high and breathes fire along the greatsword blade on his small anvil.",
+   "b": "He slams his hammer down onto the glowing greatsword blade on his small anvil, grinning.",
+   "other": "",
+   "windup": "He leans far back to the left, heaving the huge unfinished greatsword high overhead, grinning fiercely.",
+   "attack": "He lunges far to the right, cleaving the huge unfinished greatsword down at full reach, roaring.",
+   "carry": "Greatsword blade across both shoulders, hammer hanging from tail",
+   "swing": "none",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "chop",
+    "touches": "metal",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": "frying and sizzling"
+  }
+ },
+ {
   "id": "spirit-nature-1",
   "concept": {
    "idle": "lets the carp circle his raised silver bowl",

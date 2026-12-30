@@ -6264,6 +6264,55 @@
   }
  },
  {
+  "id": "survival-6",
+  "concept": {
+   "idle": "twirls one fire stick slowly between his fingers",
+   "sad": "scratches another day-mark into driftwood with shell knife",
+   "leisure": "listens to a big conch, eyes closed",
+   "rest": "sleeps against a palm log, crab on belly",
+   "talk": "draws a map in sand with a stick",
+   "angry": "snaps a fire stick in one fist, staring flatly",
+   "surprised": "clutches his torn trousers up, vest in shreds",
+   "celebrate": "dances barefoot, clacking his fire sticks overhead",
+   "work": "spins the upright fire stick between his palms",
+   "walk": "fire sticks on one shoulder, tinder pouch swinging",
+   "blow": "whips both fire sticks down like drumsticks"
+  },
+  "art": {
+   "who": "Southern island man, athletic and hard-muscled, sun-browned, black jaw-length wavy hair in a loose topknot, laced hide vest, rolled white trousers, bare feet",
+   "idle": "He stands at ease, twirling one fire stick slowly between his fingers, smiling faintly.",
+   "sad": "He kneels and scratches another day-mark into an upright driftwood post with his shell knife, wistful.",
+   "leisure": "He stands holding a big conch shell to his ear, eyes closed, smiling dreamily.",
+   "rest": "He sits slumped asleep against a short palm log, a small crab perched on his belly.",
+   "talk": "He bends to draw a map in the sand with a long stick, glancing up to the right, calmly explaining.",
+   "angry": "He snaps a fire stick in one raised fist, staring flatly and coldly at the viewer.",
+   "surprised": "He clutches his torn trousers up with both hands, knees together, wide-eyed and blushing.",
+   "torn": "hide vest hanging in shreds, one trouser leg ripped open to the thigh, hips covered",
+   "celebrate": "He dances barefoot on one leg, clacking his two fire sticks together overhead, grinning.",
+   "a": "He kneels upright over a small wooden fireboard, palms high on the upright fire stick, starting to spin it.",
+   "b": "He kneels bent low over the small wooden fireboard, palms pressed far down the upright fire stick, spinning it.",
+   "other": "",
+   "windup": "He leans far back to the left, both fire sticks raised high behind his head, coolly focused.",
+   "attack": "He lunges far to the right, whipping both fire sticks down together like drumsticks, grinning fiercely.",
+   "carry": "Two fire sticks on the right shoulder",
+   "swing": "left",
+   "grip": "one weapon in each hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hand drill boring",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "waves on a shore"
+  }
+ },
+ {
   "id": "tailoring-1",
   "concept": {
    "idle": "winds crimson silk around his long fingers",

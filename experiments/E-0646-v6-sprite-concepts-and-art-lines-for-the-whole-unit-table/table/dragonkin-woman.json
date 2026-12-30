@@ -3276,6 +3276,55 @@
   }
  },
  {
+  "id": "holy-5",
+  "concept": {
+   "idle": "dangles the golden bell from two gloved fingers",
+   "sad": "muffles the bell's clapper inside her glove",
+   "leisure": "polishes her tail's gold plates with a silk puff",
+   "rest": "sleeps upright on her coiled tail, chin still high",
+   "talk": "delivers her verdict, counting points on gloved fingers",
+   "angry": "turns the bell slowly upside down, staring icily",
+   "surprised": "clutches her slipping torn gown, tail bristling straight",
+   "celebrate": "twirls under her own ringing bell, coat flying",
+   "work": "carves a wooden charm with her gold-tipped claw",
+   "walk": "bell held out front, other hand lifting her hem",
+   "blow": "swings the bell backhand like a falling gavel"
+  },
+  "art": {
+   "who": "Haughty dragonkin woman, curvy hourglass build, hip-long platinum curls in a high tail, gold-tipped ivory horns, heavy gold-plated ivory dragon tail, large golden handbell.",
+   "idle": "She dangles the golden bell from two gloved fingers, smiling down at the viewer.",
+   "sad": "She hugs the golden bell close, muffling its clapper in her glove, eyes downcast.",
+   "leisure": "She sits with her heavy tail across her lap, polishing its gold plates with a silk puff.",
+   "rest": "She sleeps sitting upright on her thick coiled tail, chin still held proudly high.",
+   "talk": "She delivers her verdict, counting the points on her gloved fingers, chin high and smug.",
+   "angry": "She slowly turns the golden bell upside down at arm's length, staring icily.",
+   "surprised": "She clutches her slipping torn gown to her chest, gasping, her tail bristling straight up.",
+   "torn": "The coat hangs in tatters off one shoulder, the long skirt ripped to the thigh",
+   "celebrate": "She twirls beneath her own ringing bell held high, coat and curls flying, smiling richly.",
+   "a": "She raises her gold-tipped claw high above the wooden charm on a small block, coolly focused.",
+   "b": "She leans in and drags her gold-tipped claw down the wooden charm on the small block.",
+   "other": "",
+   "windup": "She coils far back to the left, the golden bell drawn high behind her shoulder, smiling coldly.",
+   "attack": "She lunges far to the right, slamming the golden bell down backhand like a gavel, gloating.",
+   "carry": "Golden bell held out front, right hand",
+   "swing": "none",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "bell",
+    "blow": "smash",
+    "touches": "hollow metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "whittling wood",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
   "id": "intimidation-1",
   "concept": {
    "idle": "flexes one open hand, club on shoulder",

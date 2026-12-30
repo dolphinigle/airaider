@@ -23,6 +23,7 @@ E-0719 drew the last screens. The designer sent back the merc's look (no room fo
   - **Colours** (pt 3409): three real colours with names, from a grid of 89 or by typing one of 6,766 names (`names` and `grid` in `data.js`, made from E-0564's palettes); the paper's woodcut (E-0663's masks, art-on-paper.md) takes them at once. **Prices** are ranges, Claude's stand-ins.
   - **Fields:** all of v5's (`EditField`, `v5/src/engine/types/roster.ts`). New in v6: lines for "Taken into the company", "Now and then in the fort", "Put to bed hurt". v5's speech samples are now "When you visit", since v6 shows those lines on the unit's page (*Claude's*). Left out: the avatar's title (your own character only), Morale and skills (the unit's page), relations and memories (later, the company history).
   - Silvan's and Tala's stories, epithets and names for weapon and attack are Claude's examples.
+- `mock/look-sound/`: **the Character screen with the sounds of its figures** (30 December, point 3940): `clips.py` cuts the sounds, `nice python3 -B mock/look-sound/pack.py [code]` packs `raw/look-sound/`, `check.cjs <page dir> <shots dir>` presses every one of the 422 sounds (all good). Waits for the designer: https://claude.ai/artifact/WmeqfX3LFpx8Y8XiiU9eT9
 - `mock/teach/`: the teaching screen, a clickable mock. Left: who learns, with the usual picker. Top right: the Training Hall and the Exercise Yard, each with its running lesson. Middle: **the ladder**, levels 1 to 20, on which the pupil and all who could teach stand on their own level; press a teacher, press the level to reach. Below: who teaches, what comes of it, how many weeks. Captives: Make a thrall, or Win over. `python3 mock/pack_teach.py [code]`.
 - `prompts/`, `draw.sh` (Codex, 1672 x 941): Silvan's new art for the look mock, the end of week report with a finished lesson, the calendar with years to turn, and a past week opened.
 - `node mock/shot.cjs <page> <out> <steps.json>`: every state shot and measured for overflow; the shots read by Haiku. `python3 mock/page.py`: the page.
@@ -30,7 +31,7 @@ E-0719 drew the last screens. The designer sent back the merc's look (no room fo
 
 ## Result
 
-Page: https://claude.ai/artifact/CwrTd3mJZh6bN8vhW5fDmH (tabs: Character, Teaching, A lesson ends, Calendar, AI credit). **The Character screen is accepted (point 3412)**; pictures `mock/guide.json`, notes in concept-art.md "Character". **The calendar is accepted (point 3415)**, notes in concept-art.md "The calendar". Teaching, a lesson's end and AI credit wait (point 3405).
+(That page belongs to the other Claude account: from this one it is not found; made anew when needed.) Page: https://claude.ai/artifact/CwrTd3mJZh6bN8vhW5fDmH (tabs: Character, Teaching, A lesson ends, Calendar, AI credit). **The Character screen is accepted (point 3412)**; pictures `mock/guide.json`, notes in concept-art.md "Character". **The calendar is accepted (point 3415)**, notes in concept-art.md "The calendar". Teaching, a lesson's end and AI credit wait (point 3405).
 
 ## Next
 

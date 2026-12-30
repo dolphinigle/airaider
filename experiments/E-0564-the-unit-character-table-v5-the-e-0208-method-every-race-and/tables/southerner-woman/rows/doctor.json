@@ -193,5 +193,44 @@
   "heritage": "mediterranean",
   "skin": "olive",
   "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-6",
+  "name": "Desert medicine grinder",
+  "archetypeFamily": "tsundere",
+  "twist": "A sharp-tongued Desert doctor who grinds her own medicines, scolds every patient and stays beside them all night.",
+  "personality": "sharp-tongued, proud, diligent, devoted, easily flustered",
+  "expression": "a stern pout with a blush across her cheeks",
+  "face": "a Desert face, sun-bronzed skin, a slim adult face with sharp high cheekbones, a slender high-bridged nose, a neat pointed chin and full rosy-brown lips; fierce light-green almond eyes lined with kohl under straight, drawn brows; sleek, straight chestnut-brown hair in a high tail to the waist, with two long strands framing the face; small gold crescent earrings",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; smooth sun-bronzed skin, slim toned arms and a graceful neck",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted long desert dress with side slits",
+  "clothes": "a fitted teal cotton-silk dress to the ankle, cut close from shoulder to hip, with a small teardrop opening below the collar edged in pistachio embroidery, close sleeves buttoned back at the elbow and side slits to mid-thigh over slim pistachio-green trousers, a wide pomegranate-red sash wound tightly at the waist with small medicine pouches, a light pomegranate-red scarf loose around the neck and pointed pomegranate-red slippers",
+  "palette": [
+   [
+    "bright teal",
+    "#128a8c"
+   ],
+   [
+    "pomegranate",
+    "#a81e45"
+   ],
+   [
+    "pistachio",
+    "#c9e07a"
+   ]
+  ],
+  "kit": "a heavy brass mortar and pestle, with small stoppered glass bottles of powdered medicine at her sash",
+  "variant": "brass mortar and pestle",
+  "work": "Doctor: grinds herbs and minerals into medicines in the doctor building",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
  }
 ]
