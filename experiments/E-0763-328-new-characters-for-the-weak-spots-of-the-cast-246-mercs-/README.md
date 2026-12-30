@@ -49,4 +49,6 @@ The table is whole (30 December 2026), on the tab "New characters" of https://cl
 
 Done: the yes to the table; the rows in full (`rows/`); the list of the 91 heavy men (`bulge/men.md`), given to the designer; the art concepts (`concepts/`), shown on the page's first tab.
 
-1. The designer's yes to the picture ideas; who draws the 91 men is theirs to say. 2. The drawing on Codex, a few first. 3. The rows into the tables of E-0564 (mercs) and E-0707 (combat thralls), numbered by the next free id. 4. The sprites, the effects' `add.sh` (E-0738), `likes.py update`.
+The picture ideas are accepted (point 4039).
+
+1. The drawing on Codex: `draw_all.py` wrote all prompts and the lists (`raw/draw-first.txt`, `raw/draw-rest.txt`); 292 here, the other 32 are E-0769's picks and drawn there. 2. Each looked at by Haiku (three-leg question included), faulty ones again. 3. The rows into the tables of E-0564 (mercs) and E-0707 (combat thralls), numbered by the next free id. 4. The sprites, the effects' `add.sh` (E-0738), `likes.py update`.
