@@ -380,6 +380,33 @@ W('hooves on the ground', 'a horse walks and gallops', ['G4F SFX06', 'Hoof 2_Roc
 N('pigs', 'a pig grunts', ['Pig, Grunt, Breathe', 'Pig_Grunt_09', 'Pig Squeal and Snort', 'ANIMAL FARM Pig Groan'], 2, each=1)
 N('parrot', 'a parrot squawks', ['Macaw, Stressed', 'Macaw,Vocals'], 1.6, each=3)
 N('big cat or bear growling', 'a bear growls', ['bear_pain_hurt_groan', 'Mouthy,growl', 'Epona,growling'], 2.5, each=1)
+# ---- the packs the designer downloaded (BigSoundBank, 30 December; raw/lib/sound/by-hand, "NNNN name.wav"); a voice is cut from its first breath (whoosh)
+BH = lambda *n: ['by-hand/' + x for x in n]
+N('cows', 'a cow moos', BH('2382', '2383', '2384', '2385', '2386', '0546'), 3.2, whoosh=True, each=1, takes=4)
+N('gulls', 'gulls cry over a harbour', BH('2573', '0267'), 4, whoosh=True, each=2, takes=4, gate=3)
+N('owl', 'an owl hoots', BH('0429', '1763', '1764', '0936'), 3.5, whoosh=True, each=1, takes=4)
+G('cats purring', 'a cat purrs', BH('1010', '0981', '0436'), 10)
+N('sheep and goats', 'a goat or a sheep bleats', BH('0279', '2348', '2343', '2345') + ['goat_call_03'], 1.6, whoosh=True, each=1, takes=5)
+N('horses', 'a horse whinnies and snorts', BH('0859', '0863', '0284', '1541', '1542') + ['Pony Whinny Heavy_05'], 2.6, whoosh=True, each=1, takes=5)
+N('hens and geese', 'hens and geese in a farmyard', ['Gooses honking'] + BH('0975', '0282', '0978'), 3.5, whoosh=True, each=1, takes=4, gate=9)
+_MB = [1865, 1866, 1867, 1868, 1869, 1870, 1871, 1872, 1873, 1874, 1875, 1876, 1877, 1878, 1879]                    # a real music box's teeth, A flat up two octaves; our own little waltz on them
+_T = [9, None, 7, 8, 9, 10, 11, None, 9, 7, None, None, 8, None, 6, 7, 8, 9, 10, None, 8, 7, None, None]; _BASS = [0, 2, 4, 0, 1, 3, 4, 0]
+GL('music box or fair organ', 'a music box plays', 14, [('now', BH(str(_MB[g])), [i * 14 / 24 for i, x in enumerate(_T) if x == g], 1, dict(most=2.2, rate=(1, 1), each=1, whoosh=True)) for g in sorted({x for x in _T if x is not None})] + [('now', BH(str(_MB[g])), [i * 14 / 8 for i, x in enumerate(_BASS) if x == g], .5, dict(most=2.2, rate=(1, 1), each=1, whoosh=True)) for g in sorted(set(_BASS))])
+W('rope pulled tight', 'a rope stretches and creaks tight', BH('3419', '3418', '0554', '3417'), .9, least=.2, each=1)
+W('rope creaks under weight', 'a rope creaks under weight', BH('3419', '3426', '3418', '3417'), 1.4, least=.3, each=1)
+GL('rope creaking', 'ropes creak slowly to and fro', 14, [('now', BH('3419', '3418', '3417'), .5, 1, dict(most=1.2, rate=(.85, 1.05)))])
+A('rope', 'a thick rope hits', BH('3421', '3422', '3423', '3420', '1818', '1820'), .8, each=1)
+W('scissors through cloth', 'scissors cut through cloth', BH('0008'), .9, whoosh=True, each=3)
+W('shears through leaves', 'garden shears snip through leaves', ['Shears Slide'] + BH('0008'), .7, each=2)
+N('jaws or shears snapping', 'shears snap', BH('0008') + ['Shears Slide', 'v6-work-snip'], .6)
+W('knife slicing something soft', 'a knife slices something soft', BH('2068', '2070'), .5, least=.15, each=2, gate=3)
+W('knife slicing something hard', 'a knife cuts something hard and crunchy', BH('1598', '1599', '1600') + ['Slice_Crunchy'], .6, each=1)
+W('knife sawing through rope', 'a knife saws back and forth through a rope', BH('1248', '1249', '1247'), .9, whoosh=True, each=1)
+W('sawing metal', 'a hacksaw cuts metal', [('by-hand/0017', x, 1.3) for x in (3.74, 5.6, 7.4)], 1.3, each=3, gate=9)
+W('sawing wood', 'a hand saw cuts wood', BH('0559', '0016') + ['v6-work-saw'], .9)
+W('sharpening a blade', 'a sword blade is sharpened, metal scrape', BH('0832', '0327', '0329', '0330', '0833'), .9, whoosh=True, each=1)
+N('wood creaking', 'old wood creaks', BH('0605', '3208', '3207') + ['BasementDoor_04', 'Clean Wood Creek'], 2.4, least=.3, whoosh=True, each=1, takes=4)
+W('wood creaks under weight', 'old wood creaks under weight', BH('0605', '3206', '3207'), 1.4, least=.3, whoosh=True, each=2)
 # ---- everything else of the list, by its own name: the files own.json named, then what the ear model finds in the index
 import json, pathlib
 H = pathlib.Path(__file__).resolve().parent; L = json.loads((H / 'list.json').read_text()); OWN = json.loads((H / 'raw/own.json').read_text()); HOW = {'once': ('one', 2.0), 'on each blow': ('one', 1.2), 'back and forth': ('one', .9), 'as long as they do it': ('loop', 8), 'all the while': ('loop', 24), 'now and then': ('one', 3.5)}
