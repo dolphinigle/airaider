@@ -3,9 +3,9 @@
   "id": "rd03",
   "v": 1,
   "clear": 5,
-  "sense": 5,
+  "sense": 4,
   "warm": 5,
-  "fault": ""
+  "fault": "a hug knocking out every hairpin is a bit much"
  },
  {
   "id": "rd03",
@@ -13,7 +13,7 @@
   "clear": 4,
   "sense": 4,
   "warm": 4,
-  "fault": "\"had waited only a few years\" links loosely to the rockets"
+  "fault": "the link from the rockets to the waiting is loose"
  },
  {
   "id": "rd07",
@@ -26,26 +26,26 @@
  {
   "id": "rd07",
   "v": 2,
-  "clear": 4,
+  "clear": 5,
   "sense": 5,
   "warm": 5,
-  "fault": "\"The baby is twenty now\" is a little abrupt"
+  "fault": ""
  },
  {
   "id": "rd11",
   "v": 1,
-  "clear": 5,
+  "clear": 4,
   "sense": 4,
   "warm": 4,
-  "fault": "the court trumpet custom sounds made up for the joke"
+  "fault": "the court trumpet needs explaining first"
  },
  {
   "id": "rd11",
   "v": 2,
   "clear": 4,
-  "sense": 4,
+  "sense": 5,
   "warm": 4,
-  "fault": "where the son got the portrait is not said"
+  "fault": "not said how the son got the portrait"
  },
  {
   "id": "rd15",
@@ -58,30 +58,22 @@
  {
   "id": "rd15",
   "v": 2,
-  "clear": 5,
+  "clear": 4,
   "sense": 5,
   "warm": 4,
-  "fault": ""
+  "fault": "'our few years were nineteen in the lamp' is a knotty line"
  },
  {
   "id": "rd19",
   "v": 1,
   "clear": 4,
   "sense": 4,
-  "warm": 5,
-  "fault": "\"Our few years were nineteen\" needs a second look"
+  "warm": 4,
+  "fault": "'as northerners do with a hero' sounds like a made-up custom"
  },
  {
   "id": "rd19",
   "v": 2,
-  "clear": 5,
-  "sense": 5,
-  "warm": 4,
-  "fault": ""
- },
- {
-  "id": "rd23",
-  "v": 1,
   "clear": 5,
   "sense": 5,
   "warm": 5,
@@ -89,14 +81,54 @@
  },
  {
   "id": "rd23",
+  "v": 1,
+  "clear": 4,
+  "sense": 5,
+  "warm": 5,
+  "fault": "'pressed it there' is slightly vague"
+ },
+ {
+  "id": "rd23",
   "v": 2,
   "clear": 5,
   "sense": 5,
   "warm": 4,
-  "fault": "\"The forest made him twenty\" is a bit odd"
+  "fault": ""
  },
  {
   "id": "rd27",
+  "v": 1,
+  "clear": 3,
+  "sense": 3,
+  "warm": 4,
+  "fault": "unclear who holds the umbrella and why both stay dry"
+ },
+ {
+  "id": "rd27",
+  "v": 2,
+  "clear": 5,
+  "sense": 5,
+  "warm": 4,
+  "fault": "the time line is knotty"
+ },
+ {
+  "id": "rd31",
+  "v": 1,
+  "clear": 4,
+  "sense": 3,
+  "warm": 4,
+  "fault": "a baby's bundle left unopened for nineteen years is hard to believe"
+ },
+ {
+  "id": "rd31",
+  "v": 2,
+  "clear": 4,
+  "sense": 5,
+  "warm": 5,
+  "fault": "the reader must work out that the father made it up"
+ },
+ {
+  "id": "rd35",
   "v": 1,
   "clear": 5,
   "sense": 5,
@@ -104,52 +136,20 @@
   "fault": ""
  },
  {
-  "id": "rd27",
-  "v": 2,
-  "clear": 5,
-  "sense": 5,
-  "warm": 4,
-  "fault": "\"His baby of a few years ago is an orc of twenty\" is stiff"
- },
- {
-  "id": "rd31",
-  "v": 1,
-  "clear": 5,
-  "sense": 4,
-  "warm": 4,
-  "fault": "a bundle nobody opened for nineteen years is a stretch"
- },
- {
-  "id": "rd31",
-  "v": 2,
-  "clear": 4,
-  "sense": 4,
-  "warm": 5,
-  "fault": "the father's boast about a baby away from home needs a moment's thought"
- },
- {
-  "id": "rd35",
-  "v": 1,
-  "clear": 4,
-  "sense": 5,
-  "warm": 5,
-  "fault": "\"ten more for being late\": it is unclear who was late"
- },
- {
   "id": "rd35",
   "v": 2,
-  "clear": 5,
+  "clear": 4,
   "sense": 5,
   "warm": 4,
-  "fault": ""
+  "fault": "why he kept the coin is left unsaid"
  },
  {
   "id": "rd39",
   "v": 1,
-  "clear": 4,
+  "clear": 5,
   "sense": 5,
   "warm": 5,
-  "fault": "\"A few years at the school are nineteen\" is muddled"
+  "fault": ""
  },
  {
   "id": "rd39",
@@ -163,9 +163,9 @@
   "id": "rd43",
   "v": 1,
   "clear": 5,
-  "sense": 4,
-  "warm": 5,
-  "fault": "a wolfkin does not smell her in the tree"
+  "sense": 5,
+  "warm": 4,
+  "fault": ""
  },
  {
   "id": "rd43",
@@ -173,15 +173,15 @@
   "clear": 5,
   "sense": 5,
   "warm": 4,
-  "fault": ""
+  "fault": "'carefully' gave a sausage is odd"
  },
  {
   "id": "rd47",
   "v": 1,
-  "clear": 5,
+  "clear": 4,
   "sense": 5,
   "warm": 4,
-  "fault": ""
+  "fault": "the theft is only hinted at"
  },
  {
   "id": "rd47",
@@ -197,7 +197,7 @@
   "clear": 5,
   "sense": 5,
   "warm": 5,
-  "fault": ""
+  "fault": "'has such fast time' is clumsy"
  },
  {
   "id": "rd51",
@@ -210,10 +210,10 @@
  {
   "id": "rd55",
   "v": 1,
-  "clear": 5,
+  "clear": 4,
   "sense": 4,
   "warm": 4,
-  "fault": "why the quiet elf outdrinks her is not explained"
+  "fault": "no reason why the elf outdrinks a northerner"
  },
  {
   "id": "rd55",
@@ -235,9 +235,9 @@
   "id": "rd59",
   "v": 2,
   "clear": 5,
-  "sense": 5,
+  "sense": 4,
   "warm": 4,
-  "fault": ""
+  "fault": "thinking until the soup is cold is a stretch"
  },
  {
   "id": "rd63",
@@ -260,16 +260,16 @@
   "v": 1,
   "clear": 5,
   "sense": 4,
-  "warm": 4,
-  "fault": "the treasure line is a little sweet"
+  "warm": 5,
+  "fault": "a treasure map marking our fort comes a little from nowhere"
  },
  {
   "id": "rd67",
   "v": 2,
   "clear": 5,
-  "sense": 4,
-  "warm": 4,
-  "fault": "the last line of the bill is a little neat"
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
  },
  {
   "id": "rd71",
@@ -282,10 +282,10 @@
  {
   "id": "rd71",
   "v": 2,
-  "clear": 4,
+  "clear": 5,
   "sense": 5,
   "warm": 4,
-  "fault": "\"made nineteen years of our few\" is a twisted sentence"
+  "fault": "'Neither of them minded' spells out the point"
  },
  {
   "id": "rd75",
@@ -317,6 +317,6 @@
   "clear": 5,
   "sense": 5,
   "warm": 5,
-  "fault": ""
+  "fault": "'Time is so fast in the oldest tree that' is clumsy"
  }
 ]

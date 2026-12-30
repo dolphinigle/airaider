@@ -13,7 +13,7 @@
   "clear": 4,
   "sense": 4,
   "warm": 4,
-  "fault": "why a sailors' song is sung in the gods' hall is left loose"
+  "fault": "not said how the son knows the song"
  },
  {
   "id": "rd05",
@@ -29,7 +29,7 @@
   "clear": 5,
   "sense": 4,
   "warm": 4,
-  "fault": "how he got to the bedside unannounced is not said"
+  "fault": "how he got to the bedside unannounced is skipped"
  },
  {
   "id": "rd09",
@@ -42,6 +42,14 @@
  {
   "id": "rd09",
   "v": 2,
+  "clear": 4,
+  "sense": 5,
+  "warm": 5,
+  "fault": "'half of it' and 'wash it out' take a second look"
+ },
+ {
+  "id": "rd13",
+  "v": 1,
   "clear": 5,
   "sense": 5,
   "warm": 5,
@@ -49,18 +57,10 @@
  },
  {
   "id": "rd13",
-  "v": 1,
+  "v": 2,
   "clear": 5,
   "sense": 5,
   "warm": 4,
-  "fault": "a familiar joke"
- },
- {
-  "id": "rd13",
-  "v": 2,
-  "clear": 5,
-  "sense": 5,
-  "warm": 5,
   "fault": ""
  },
  {
@@ -68,7 +68,7 @@
   "v": 1,
   "clear": 5,
   "sense": 4,
-  "warm": 5,
+  "warm": 4,
   "fault": "a father forgetting his daughter's horns is a little odd"
  },
  {
@@ -84,23 +84,23 @@
   "v": 1,
   "clear": 5,
   "sense": 5,
-  "warm": 4,
-  "fault": "\"drank what was left\" is slightly unclear"
+  "warm": 5,
+  "fault": ""
  },
  {
   "id": "rd21",
   "v": 2,
   "clear": 4,
-  "sense": 5,
+  "sense": 4,
   "warm": 5,
-  "fault": "title's \"He\" is unclear until the end"
+  "fault": "title 'He' is unclear: father or son"
  },
  {
   "id": "rd25",
   "v": 1,
   "clear": 5,
   "sense": 5,
-  "warm": 5,
+  "warm": 4,
   "fault": ""
  },
  {
@@ -122,13 +122,61 @@
  {
   "id": "rd29",
   "v": 2,
-  "clear": 4,
+  "clear": 5,
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
+ },
+ {
+  "id": "rd33",
+  "v": 1,
+  "clear": 5,
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
+ },
+ {
+  "id": "rd33",
+  "v": 2,
+  "clear": 5,
+  "sense": 4,
+  "warm": 4,
+  "fault": "mud comes from nowhere"
+ },
+ {
+  "id": "rd37",
+  "v": 1,
+  "clear": 5,
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
+ },
+ {
+  "id": "rd37",
+  "v": 2,
+  "clear": 5,
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
+ },
+ {
+  "id": "rd41",
+  "v": 1,
+  "clear": 5,
   "sense": 4,
   "warm": 3,
-  "fault": "small event, the reunion is hardly felt"
+  "fault": "no real meeting, ends before the feeling"
  },
  {
-  "id": "rd33",
+  "id": "rd41",
+  "v": 2,
+  "clear": 5,
+  "sense": 5,
+  "warm": 4,
+  "fault": ""
+ },
+ {
+  "id": "rd45",
   "v": 1,
   "clear": 5,
   "sense": 5,
@@ -136,60 +184,12 @@
   "fault": ""
  },
  {
-  "id": "rd33",
+  "id": "rd45",
   "v": 2,
   "clear": 5,
   "sense": 4,
   "warm": 5,
-  "fault": "father is up and waiting, yet nobody opens the gate"
- },
- {
-  "id": "rd37",
-  "v": 1,
-  "clear": 5,
-  "sense": 5,
-  "warm": 5,
-  "fault": ""
- },
- {
-  "id": "rd37",
-  "v": 2,
-  "clear": 5,
-  "sense": 5,
-  "warm": 5,
-  "fault": ""
- },
- {
-  "id": "rd41",
-  "v": 1,
-  "clear": 5,
-  "sense": 5,
-  "warm": 4,
-  "fault": "the meeting itself is missing"
- },
- {
-  "id": "rd41",
-  "v": 2,
-  "clear": 5,
-  "sense": 5,
-  "warm": 5,
-  "fault": ""
- },
- {
-  "id": "rd45",
-  "v": 1,
-  "clear": 5,
-  "sense": 5,
-  "warm": 5,
-  "fault": ""
- },
- {
-  "id": "rd45",
-  "v": 2,
-  "clear": 5,
-  "sense": 5,
-  "warm": 5,
-  "fault": ""
+  "fault": "forgetting how big orcs grow is a little odd"
  },
  {
   "id": "rd49",
@@ -219,33 +219,33 @@
   "id": "rd53",
   "v": 2,
   "clear": 4,
+  "sense": 5,
+  "warm": 4,
+  "fault": "'as dragonkin look at gold' is vague"
+ },
+ {
+  "id": "rd57",
+  "v": 1,
+  "clear": 5,
+  "sense": 5,
+  "warm": 4,
+  "fault": ""
+ },
+ {
+  "id": "rd57",
+  "v": 2,
+  "clear": 5,
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
+ },
+ {
+  "id": "rd61",
+  "v": 1,
+  "clear": 4,
   "sense": 4,
   "warm": 4,
-  "fault": "\"as dragonkin look at gold\" is vague"
- },
- {
-  "id": "rd57",
-  "v": 1,
-  "clear": 5,
-  "sense": 5,
-  "warm": 4,
-  "fault": "a familiar joke"
- },
- {
-  "id": "rd57",
-  "v": 2,
-  "clear": 5,
-  "sense": 5,
-  "warm": 5,
-  "fault": ""
- },
- {
-  "id": "rd61",
-  "v": 1,
-  "clear": 5,
-  "sense": 5,
-  "warm": 5,
-  "fault": ""
+  "fault": "why they stay silent till dark is not said"
  },
  {
   "id": "rd61",
@@ -258,10 +258,10 @@
  {
   "id": "rd65",
   "v": 1,
-  "clear": 5,
+  "clear": 4,
   "sense": 5,
-  "warm": 4,
-  "fault": "a familiar image, like a prisoner's wall"
+  "warm": 5,
+  "fault": "'They were only a few years' reads awkwardly"
  },
  {
   "id": "rd65",
@@ -269,7 +269,7 @@
   "clear": 5,
   "sense": 5,
   "warm": 4,
-  "fault": "\"He drank with us\" could be father or son"
+  "fault": ""
  },
  {
   "id": "rd69",
@@ -277,7 +277,7 @@
   "clear": 5,
   "sense": 4,
   "warm": 5,
-  "fault": "why a trader brought her is not explained"
+  "fault": "the trader comes from nowhere"
  },
  {
   "id": "rd69",
@@ -292,7 +292,7 @@
   "v": 1,
   "clear": 5,
   "sense": 5,
-  "warm": 5,
+  "warm": 4,
   "fault": ""
  },
  {
@@ -309,15 +309,15 @@
   "clear": 4,
   "sense": 5,
   "warm": 5,
-  "fault": "title says \"Visit\" but she is here to stay"
+  "fault": "title says visit, but she is here to stay"
  },
  {
   "id": "rd77",
   "v": 2,
   "clear": 5,
   "sense": 5,
-  "warm": 5,
-  "fault": ""
+  "warm": 4,
+  "fault": "no meeting shown at the gate"
  },
  {
   "id": "rd81",

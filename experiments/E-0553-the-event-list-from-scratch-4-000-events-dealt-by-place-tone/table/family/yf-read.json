@@ -4,8 +4,8 @@
   "v": 1,
   "clear": 5,
   "sense": 4,
-  "warm": 3,
-  "fault": "plain toast, little of the two parents in it"
+  "warm": 4,
+  "fault": "baby is tucked in before we learn they live there"
  },
  {
   "id": "yf02",
@@ -27,9 +27,9 @@
   "id": "yf04",
   "v": 1,
   "clear": 5,
-  "sense": 4,
+  "sense": 5,
   "warm": 5,
-  "fault": "a one-year-old steering for an hour is a stretch"
+  "fault": ""
  },
  {
   "id": "yf05",
@@ -37,13 +37,13 @@
   "clear": 4,
   "sense": 5,
   "warm": 5,
-  "fault": "'she will not leave it' is unclear for a moment: fire or forest"
+  "fault": "'she will not leave it' is briefly unclear: fire or forest"
  },
  {
   "id": "yf06",
   "v": 1,
   "clear": 5,
-  "sense": 4,
+  "sense": 5,
   "warm": 5,
   "fault": ""
  },
@@ -61,7 +61,7 @@
   "clear": 5,
   "sense": 5,
   "warm": 4,
-  "fault": "a war camp as the safe place for children jars a little"
+  "fault": "a war camp as the safe place for children sounds odd"
  },
  {
   "id": "yf09",
@@ -69,7 +69,7 @@
   "clear": 4,
   "sense": 4,
   "warm": 4,
-  "fault": "'she taught him' is unclear: the father or the child"
+  "fault": "'she taught him' leaves out what she taught"
  },
  {
   "id": "yf10",
@@ -77,7 +77,7 @@
   "clear": 4,
   "sense": 4,
   "warm": 4,
-  "fault": "kneeling before the baby is not explained"
+  "fault": "'after a few springs' is less plain than years"
  },
  {
   "id": "yf11",
@@ -90,10 +90,10 @@
  {
   "id": "yf12",
   "v": 1,
-  "clear": 5,
+  "clear": 4,
   "sense": 5,
   "warm": 4,
-  "fault": "she warned him, yet the title says he forgot"
+  "fault": "she warned him, yet the title says he forgot; sunburn only implied"
  },
  {
   "id": "yf13",
@@ -101,7 +101,7 @@
   "clear": 5,
   "sense": 4,
   "warm": 5,
-  "fault": "'wolfkin babies must chew' sounds like a made-up rule"
+  "fault": ""
  },
  {
   "id": "yf14",
@@ -114,18 +114,18 @@
  {
   "id": "yf15",
   "v": 1,
-  "clear": 4,
+  "clear": 5,
   "sense": 5,
   "warm": 5,
-  "fault": "'Time hurries in that grove' is a bit poetic"
+  "fault": "'Time hurries in that grove' is a little poetic"
  },
  {
   "id": "yf16",
   "v": 1,
   "clear": 5,
-  "sense": 3,
-  "warm": 4,
-  "fault": "a baby sliding down a dragon's tail feels careless"
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
  },
  {
   "id": "yf17",
@@ -141,7 +141,7 @@
   "clear": 5,
   "sense": 4,
   "warm": 4,
-  "fault": "the baby eats paper and nobody minds"
+  "fault": "baby eating paper passes without worry"
  },
  {
   "id": "yf19",
@@ -154,10 +154,10 @@
  {
   "id": "yf20",
   "v": 1,
-  "clear": 3,
+  "clear": 4,
   "sense": 4,
   "warm": 5,
-  "fault": "told out of order; the goodbye must be worked out"
+  "fault": "who flies the kite is not said"
  },
  {
   "id": "yf21",
@@ -172,16 +172,16 @@
   "v": 1,
   "clear": 5,
   "sense": 5,
-  "warm": 4,
-  "fault": "the djinn arrives without introduction"
+  "warm": 5,
+  "fault": ""
  },
  {
   "id": "yf23",
   "v": 1,
-  "clear": 4,
-  "sense": 4,
-  "warm": 3,
-  "fault": "lighting it 'with a coal' is odd; little feeling between them"
+  "clear": 5,
+  "sense": 5,
+  "warm": 4,
+  "fault": ""
  },
  {
   "id": "yf24",
@@ -189,7 +189,7 @@
   "clear": 5,
   "sense": 4,
   "warm": 4,
-  "fault": "old gods having a quiet feast is hard to believe"
+  "fault": "old gods whose feast is too quiet is a surprise"
  },
  {
   "id": "yf25",
@@ -220,19 +220,27 @@
   "v": 1,
   "clear": 5,
   "sense": 5,
-  "warm": 5,
+  "warm": 4,
   "fault": ""
  },
  {
   "id": "yf29",
   "v": 1,
   "clear": 5,
-  "sense": 4,
-  "warm": 4,
-  "fault": "a baby sleeping through the loudest party is a stretch"
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
  },
  {
   "id": "yf30",
+  "v": 1,
+  "clear": 5,
+  "sense": 5,
+  "warm": 4,
+  "fault": "'because islanders are generous' explains too much"
+ },
+ {
+  "id": "yf31",
   "v": 1,
   "clear": 5,
   "sense": 5,
@@ -240,20 +248,12 @@
   "fault": ""
  },
  {
-  "id": "yf31",
+  "id": "yf32",
   "v": 1,
   "clear": 5,
   "sense": 5,
   "warm": 4,
-  "fault": "safe in a war camp jars a little"
- },
- {
-  "id": "yf32",
-  "v": 1,
-  "clear": 4,
-  "sense": 4,
-  "warm": 4,
-  "fault": "that he tastes for poison is left unsaid"
+  "fault": ""
  },
  {
   "id": "yf33",
@@ -261,23 +261,23 @@
   "clear": 5,
   "sense": 5,
   "warm": 5,
-  "fault": "'A wolfkin never forgets a smell' sounds like a saying"
+  "fault": ""
  },
  {
   "id": "yf34",
   "v": 1,
-  "clear": 5,
+  "clear": 4,
   "sense": 5,
   "warm": 4,
-  "fault": ""
+  "fault": "'she laughed too' could be the baby or the mother"
  },
  {
   "id": "yf35",
   "v": 1,
   "clear": 5,
   "sense": 5,
-  "warm": 3,
-  "fault": "a joke, but hardly a goodbye"
+  "warm": 5,
+  "fault": ""
  },
  {
   "id": "yf36",
@@ -301,7 +301,7 @@
   "clear": 5,
   "sense": 4,
   "warm": 4,
-  "fault": "'Wolfkin never climb trees' is a made-up rule"
+  "fault": "why she did not tell him about the stairs is not said"
  },
  {
   "id": "yf39",
@@ -324,7 +324,7 @@
   "v": 1,
   "clear": 5,
   "sense": 5,
-  "warm": 5,
+  "warm": 4,
   "fault": ""
  },
  {
@@ -333,15 +333,15 @@
   "clear": 5,
   "sense": 5,
   "warm": 4,
-  "fault": ""
+  "fault": "the reason for his sneaking in comes late"
  },
  {
   "id": "yf43",
   "v": 1,
   "clear": 4,
-  "sense": 4,
+  "sense": 5,
   "warm": 4,
-  "fault": "'Years are shorter there' is a confusing way to say time is faster"
+  "fault": "'Years are shorter there' is a less plain way to say time is faster"
  },
  {
   "id": "yf44",
@@ -365,7 +365,7 @@
   "clear": 5,
   "sense": 4,
   "warm": 5,
-  "fault": "hearing a small bell all the way home is a stretch"
+  "fault": "hearing a tiny bell all the way home is a stretch"
  },
  {
   "id": "yf47",
@@ -378,10 +378,10 @@
  {
   "id": "yf48",
   "v": 1,
-  "clear": 4,
-  "sense": 4,
+  "clear": 5,
+  "sense": 5,
   "warm": 4,
-  "fault": "'tonight' beside past tense stumbles a little"
+  "fault": ""
  },
  {
   "id": "yf49",
@@ -397,7 +397,7 @@
   "clear": 4,
   "sense": 5,
   "warm": 5,
-  "fault": "'his long ears' could be the baby's for a moment"
+  "fault": "'his long ears' takes a moment: whose ears"
  },
  {
   "id": "yf51",
@@ -405,7 +405,7 @@
   "clear": 5,
   "sense": 5,
   "warm": 5,
-  "fault": "'walks fast, as elves do' sounds made up"
+  "fault": ""
  },
  {
   "id": "yf52",
@@ -420,24 +420,24 @@
   "v": 1,
   "clear": 5,
   "sense": 5,
-  "warm": 4,
+  "warm": 5,
   "fault": ""
  },
  {
   "id": "yf54",
   "v": 1,
   "clear": 5,
-  "sense": 4,
+  "sense": 5,
   "warm": 4,
-  "fault": "a plain game of hide and seek, little that is their own"
+  "fault": "'Time hurries there' is a little poetic"
  },
  {
   "id": "yf55",
   "v": 1,
   "clear": 5,
-  "sense": 5,
+  "sense": 4,
   "warm": 5,
-  "fault": ""
+  "fault": "a father forgetting his baby's horns is a bit odd"
  },
  {
   "id": "yf56",
@@ -453,7 +453,7 @@
   "clear": 4,
   "sense": 5,
   "warm": 5,
-  "fault": "the point must be worked out from 'he had looked only at' the child"
+  "fault": "that he could not answer her is only implied"
  },
  {
   "id": "yf58",
@@ -469,7 +469,7 @@
   "clear": 5,
   "sense": 5,
   "warm": 4,
-  "fault": "a small scene, little happens"
+  "fault": ""
  },
  {
   "id": "yf60",
@@ -482,10 +482,10 @@
  {
   "id": "yf61",
   "v": 1,
-  "clear": 3,
+  "clear": 4,
   "sense": 4,
-  "warm": 4,
-  "fault": "'haggled to keep it here' is unclear; why buy the lamp is not said"
+  "warm": 5,
+  "fault": "how owning the lamp keeps the baby near needs a second thought"
  },
  {
   "id": "yf62",
@@ -501,7 +501,7 @@
   "clear": 4,
   "sense": 5,
   "warm": 5,
-  "fault": "the fire priests appear without explanation"
+  "fault": "fire priests appear without introduction"
  },
  {
   "id": "yf64",
@@ -523,9 +523,9 @@
   "id": "yf66",
   "v": 1,
   "clear": 5,
-  "sense": 4,
+  "sense": 5,
   "warm": 5,
-  "fault": "a one-year-old choosing a rose is a small stretch"
+  "fault": ""
  },
  {
   "id": "yf67",
@@ -539,9 +539,9 @@
   "id": "yf68",
   "v": 1,
   "clear": 5,
-  "sense": 4,
+  "sense": 5,
   "warm": 4,
-  "fault": "the crab joke has little to do with the goodbye"
+  "fault": "the goodbye itself is abrupt"
  },
  {
   "id": "yf69",
@@ -570,10 +570,10 @@
  {
   "id": "yf72",
   "v": 1,
-  "clear": 5,
+  "clear": 4,
   "sense": 4,
   "warm": 4,
-  "fault": "'happily' laying the baby down feels wrong at a goodbye"
+  "fault": "'happily' laying the baby down beside a huge dragon feels too easy"
  },
  {
   "id": "yf73",

@@ -156,6 +156,32 @@ def yours(*a):  # "your kid" (D-1103 point 4034): kw the wife, kh the husband, p
         R = [{**c, 'v': 1} for c in rd(O + 'yours-pilot.jsonl')]; done = {c['id'] for c in R}; open(O + 'k0.jsonl', 'w').writelines(json.dumps(c, ensure_ascii=False) + '\n' for c in R); dump(O + 'k0-in.json', [e for e in L if e['id'] in done]); Q = [[e for e in L if e['id'] not in done and e['id'][:2] == k][j::2] for k in ('kw', 'kh') for j in (0, 1)]
         [dump(f'{O}k{n}-in.json', q) for n, q in enumerate(Q, 1)]; print([len(q) for q in Q]); return
     if a[0] == 'pilot': R = table(P, told({'fb'})); open(O + 'yours-pilot.jsonl', 'w').writelines(json.dumps(c, ensure_ascii=False) + '\n' for c in R); F = {e['id']: e['facts'] for e in L}; [print(c['id'], F[c['id']], '|', c['title'], '|', c['text'], f(c)) for c in R]; return
+def retitle():  # a title that another story has already: a new one for the later story (never for one that is drawn)
+    T = {f: rd(f'{O}{f}.jsonl') for f in FILES if os.path.exists(f'{O}{f}.jsonl')}; seen = {c['title'].lower() for n in ('four', 'one') for e in rd(f'table/final/{n}.jsonl') if not e.get('src', '').startswith(('family/', 'category/')) for c in e['cards']} | {c['title'].lower() for e in rd('table/category.jsonl') for c in e['cards']}; X = []
+    for f, L in T.items():
+        for c in L:
+            if c['title'].lower() in seen and f in NEWF + ('p2',): X.append(c)
+            seen.add(c['title'].lower())
+    for turn in range(3):
+        if not X: break
+        t, _ = ask('You give titles to the stories of a fantasy game. Answer only with JSON lines.', 'Each of these small stories needs a new title, because another story has the one it has. Two to six plain words that say what happened in this story and nobody else\'s, never clever. One JSON line each: {"id":"rm01","v":1,"title":"..."}\n\n' + '\n'.join(f"{c['id']} v{c['v']} | old title: {c['title']} | {c['text']}" for c in X), 'medium', writes=False)
+        for x in lines(t):
+            c = next((c for c in X if (c['id'], c['v']) == (x.get('id'), x.get('v'))), None); n = str(x.get('title', ''))
+            if c and 1 < len(n.split()) < 8 and n.lower() not in seen: print(c['id'], c['title'], '->', n); c['title'] = n; seen.add(n.lower()); X.remove(c)
+    for f, L in T.items():
+        if f in NEWF + ('p2',): open(f'{O}{f}.jsonl', 'w').writelines(json.dumps(c, ensure_ascii=False) + '\n' for c in L)
+    print(len(X), 'double titles left')
+def who():  # is everybody in a planned picture of the people the facts give? new tables only
+    import art_lean as A; E = {e['id']: e for e in J(O + 'deal.json') + NEWIN()}; S = {r['id']: r for r in rows()}; n = 0
+    for f in sorted(glob.glob(A.D + 'family/all/*.jsonl')):
+        if f.endswith('set.jsonl'): continue
+        for r in A.load(f):
+            s = S[r['id']]['src']; k, th = s[:2], E[s[:4]]['thing']
+            if k not in ('fp', 'rm', 'rd', 'bf', 'bg', 'yf', 'yg', 'kw', 'kh'): continue
+            v = s[-1]; have = sorted((p[1], p[2]) for p in r['people']); want = {'fp': [(th[0], 'man'), (th[-1], 'woman')], 'rm': [(th[0], 'woman'), (th[1], 'woman' if v == '1' else 'man')], 'rd': [(th[0], 'man'), (th[1], 'woman' if v == '1' else 'man')], 'kw': [(th[0], 'woman')], 'kh': [(th[0], 'man')]}.get(k, [(th[0], 'man'), (th[1 if k[0] in 'by' else -1], 'woman')])
+            left = list(have); miss = [w for w in want if not (w in left and not left.remove(w))]; n += 1
+            if miss or left: print(r['id'], s, 'missing', miss, 'besides', left, [p[0] for p in r['people']])
+    print(n, 'looked at')
 def neutral():  # the 54 older births and birthdays: nothing in the words says girl or boy any more, the picture does not either
     T = {}
     for f in ('pilot', 'a2'): T[f] = rd(f'{O}{f}.jsonl')

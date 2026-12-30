@@ -10,10 +10,10 @@
  {
   "id": "rd04",
   "v": 2,
-  "clear": 5,
-  "sense": 5,
+  "clear": 4,
+  "sense": 4,
   "warm": 4,
-  "fault": "title is a little flat"
+  "fault": "title and guard's mistake matter less than the reunion"
  },
  {
   "id": "rd08",
@@ -21,15 +21,15 @@
   "clear": 5,
   "sense": 4,
   "warm": 5,
-  "fault": "warm beer for dragonkin sounds like a made-up custom"
+  "fault": "warm beer as a dragonkin habit feels made up"
  },
  {
   "id": "rd08",
   "v": 2,
-  "clear": 4,
+  "clear": 5,
   "sense": 5,
   "warm": 5,
-  "fault": "'Our few years were nineteen in that valley' is a bit tight"
+  "fault": ""
  },
  {
   "id": "rd12",
@@ -37,7 +37,7 @@
   "clear": 5,
   "sense": 5,
   "warm": 4,
-  "fault": "split trousers is a stock joke"
+  "fault": ""
  },
  {
   "id": "rd12",
@@ -50,17 +50,17 @@
  {
   "id": "rd16",
   "v": 1,
-  "clear": 4,
-  "sense": 5,
+  "clear": 5,
+  "sense": 4,
   "warm": 5,
-  "fault": "does not say outright that time is faster in the tree"
+  "fault": "he should know she goes barefoot"
  },
  {
   "id": "rd16",
   "v": 2,
   "clear": 5,
   "sense": 5,
-  "warm": 4,
+  "warm": 5,
   "fault": ""
  },
  {
@@ -69,15 +69,15 @@
   "clear": 4,
   "sense": 5,
   "warm": 5,
-  "fault": "'the enchanted castle made nineteen years of our few' sounds clever"
+  "fault": "\"made nineteen years of our few\" is awkward"
  },
  {
   "id": "rd20",
   "v": 2,
   "clear": 5,
   "sense": 5,
-  "warm": 4,
-  "fault": "no ending to the game, just midnight"
+  "warm": 5,
+  "fault": ""
  },
  {
   "id": "rd24",
@@ -90,50 +90,50 @@
  {
   "id": "rd24",
   "v": 2,
-  "clear": 4,
-  "sense": 5,
-  "warm": 5,
-  "fault": "'Our few years were nineteen' is a bit tight"
- },
- {
-  "id": "rd28",
-  "v": 1,
-  "clear": 5,
-  "sense": 5,
-  "warm": 4,
-  "fault": "'has faster time' is clumsy"
- },
- {
-  "id": "rd28",
-  "v": 2,
-  "clear": 5,
-  "sense": 5,
-  "warm": 4,
-  "fault": "hot pepper joke is familiar"
- },
- {
-  "id": "rd32",
-  "v": 1,
-  "clear": 4,
-  "sense": 3,
-  "warm": 4,
-  "fault": "sniffing out buried silver is a stretch"
- },
- {
-  "id": "rd32",
-  "v": 2,
-  "clear": 4,
-  "sense": 5,
-  "warm": 4,
-  "fault": "the line about the years is a bit roundabout"
- },
- {
-  "id": "rd36",
-  "v": 1,
   "clear": 5,
   "sense": 5,
   "warm": 5,
   "fault": ""
+ },
+ {
+  "id": "rd28",
+  "v": 1,
+  "clear": 5,
+  "sense": 5,
+  "warm": 4,
+  "fault": ""
+ },
+ {
+  "id": "rd28",
+  "v": 2,
+  "clear": 5,
+  "sense": 5,
+  "warm": 4,
+  "fault": "hot stew joke is familiar"
+ },
+ {
+  "id": "rd32",
+  "v": 1,
+  "clear": 5,
+  "sense": 5,
+  "warm": 4,
+  "fault": ""
+ },
+ {
+  "id": "rd32",
+  "v": 2,
+  "clear": 5,
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
+ },
+ {
+  "id": "rd36",
+  "v": 1,
+  "clear": 4,
+  "sense": 5,
+  "warm": 4,
+  "fault": "why the price fell is left to guess for a moment"
  },
  {
   "id": "rd36",
@@ -146,34 +146,34 @@
  {
   "id": "rd40",
   "v": 1,
-  "clear": 4,
-  "sense": 3,
-  "warm": 4,
-  "fault": "a whole ship's crew comes from nowhere"
+  "clear": 5,
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
  },
  {
   "id": "rd40",
   "v": 2,
-  "clear": 5,
+  "clear": 4,
   "sense": 5,
   "warm": 4,
-  "fault": "'the old wolfkin' though only a few years have passed"
+  "fault": "\"slept in it above him\" takes a second look"
  },
  {
   "id": "rd44",
   "v": 1,
-  "clear": 4,
+  "clear": 5,
   "sense": 4,
   "warm": 4,
-  "fault": "does not say plainly that time is faster there"
+  "fault": "growling at everyone is a bit thin as a story"
  },
  {
   "id": "rd44",
   "v": 2,
   "clear": 5,
-  "sense": 4,
+  "sense": 5,
   "warm": 5,
-  "fault": "a wolfkin hunter would tell him to leave the armour"
+  "fault": ""
  },
  {
   "id": "rd48",
@@ -195,9 +195,9 @@
   "id": "rd52",
   "v": 1,
   "clear": 4,
-  "sense": 5,
-  "warm": 5,
-  "fault": "'Time in the oldest tree made her twenty' is a bit odd"
+  "sense": 4,
+  "warm": 4,
+  "fault": "opens with a general rule about both peoples"
  },
  {
   "id": "rd52",
@@ -205,23 +205,23 @@
   "clear": 4,
   "sense": 4,
   "warm": 4,
-  "fault": "tells of their talk but shows none of it"
+  "fault": "\"never says the whole thing\" is vague"
  },
  {
   "id": "rd56",
   "v": 1,
   "clear": 5,
   "sense": 5,
-  "warm": 5,
+  "warm": 4,
   "fault": ""
  },
  {
   "id": "rd56",
   "v": 2,
-  "clear": 4,
+  "clear": 5,
   "sense": 5,
-  "warm": 5,
-  "fault": "'our few years were nineteen' is a bit tight"
+  "warm": 4,
+  "fault": ""
  },
  {
   "id": "rd60",
@@ -236,7 +236,7 @@
   "v": 2,
   "clear": 5,
   "sense": 5,
-  "warm": 4,
+  "warm": 5,
   "fault": ""
  },
  {
@@ -245,7 +245,7 @@
   "clear": 4,
   "sense": 4,
   "warm": 4,
-  "fault": "throwing the cup sounds like a made-up custom"
+  "fault": "throwing the cup for joy needs a reason"
  },
  {
   "id": "rd64",
@@ -260,32 +260,32 @@
   "v": 1,
   "clear": 5,
   "sense": 5,
-  "warm": 5,
+  "warm": 4,
   "fault": ""
  },
  {
   "id": "rd68",
   "v": 2,
   "clear": 5,
-  "sense": 4,
+  "sense": 5,
   "warm": 5,
-  "fault": "hard to believe neither noticed all day"
+  "fault": ""
  },
  {
   "id": "rd72",
   "v": 1,
   "clear": 5,
-  "sense": 5,
+  "sense": 4,
   "warm": 4,
-  "fault": "'has faster time' is clumsy"
+  "fault": "signed rules for a play fight come a little from nowhere"
  },
  {
   "id": "rd72",
   "v": 2,
   "clear": 5,
-  "sense": 4,
+  "sense": 5,
   "warm": 4,
-  "fault": "a fort gate falling from a knock is a stretch"
+  "fault": ""
  },
  {
   "id": "rd76",
@@ -298,10 +298,10 @@
  {
   "id": "rd76",
   "v": 2,
-  "clear": 4,
+  "clear": 5,
   "sense": 5,
   "warm": 5,
-  "fault": "'before he was ready' takes a second to place"
+  "fault": ""
  },
  {
   "id": "rd80",
@@ -309,7 +309,7 @@
   "clear": 4,
   "sense": 4,
   "warm": 4,
-  "fault": "polishing armour as an honour sounds like a made-up custom"
+  "fault": "why an orc is angry at shiny armour is not said"
  },
  {
   "id": "rd80",

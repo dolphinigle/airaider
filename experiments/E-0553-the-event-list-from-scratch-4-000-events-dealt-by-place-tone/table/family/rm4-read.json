@@ -2,10 +2,10 @@
  {
   "id": "rm04",
   "v": 1,
-  "clear": 4,
+  "clear": 5,
   "sense": 5,
   "warm": 5,
-  "fault": "\"After a few years\" is loose: does not say she left as a baby"
+  "fault": ""
  },
  {
   "id": "rm04",
@@ -13,15 +13,15 @@
   "clear": 4,
   "sense": 4,
   "warm": 5,
-  "fault": "unclear how a son who left as a baby knows the bear story"
+  "fault": "unclear how he knows the story, having left as a baby"
  },
  {
   "id": "rm08",
   "v": 1,
   "clear": 5,
-  "sense": 4,
+  "sense": 5,
   "warm": 5,
-  "fault": "the mother should already know her daughter's scales don't burn"
+  "fault": ""
  },
  {
   "id": "rm08",
@@ -29,7 +29,7 @@
   "clear": 4,
   "sense": 4,
   "warm": 5,
-  "fault": "does not say why his face did not move"
+  "fault": "his still face is never explained as a dragonkin trait"
  },
  {
   "id": "rm12",
@@ -37,15 +37,15 @@
   "clear": 4,
   "sense": 5,
   "warm": 4,
-  "fault": "the time sentence is clumsy"
+  "fault": "no real meeting between mother and daughter"
  },
  {
   "id": "rm12",
   "v": 2,
   "clear": 4,
-  "sense": 5,
-  "warm": 5,
-  "fault": "\"a few years here are nineteen\" needs a second read"
+  "sense": 4,
+  "warm": 4,
+  "fault": "'our few years were nineteen' is awkward"
  },
  {
   "id": "rm16",
@@ -53,15 +53,15 @@
   "clear": 4,
   "sense": 4,
   "warm": 4,
-  "fault": "the homecoming itself is missing"
+  "fault": "the return itself is missing; she is simply there"
  },
  {
   "id": "rm16",
   "v": 2,
   "clear": 4,
-  "sense": 5,
+  "sense": 4,
   "warm": 5,
-  "fault": "\"our few years were nineteen\" is awkward"
+  "fault": "'our few years were nineteen' is awkward"
  },
  {
   "id": "rm20",
@@ -74,16 +74,16 @@
  {
   "id": "rm20",
   "v": 2,
-  "clear": 4,
+  "clear": 5,
   "sense": 5,
-  "warm": 5,
-  "fault": "the return is only implied"
+  "warm": 4,
+  "fault": "a little sweet, no surprise"
  },
  {
   "id": "rm24",
   "v": 1,
   "clear": 5,
-  "sense": 5,
+  "sense": 4,
   "warm": 5,
   "fault": ""
  },
@@ -91,9 +91,9 @@
   "id": "rm24",
   "v": 2,
   "clear": 4,
-  "sense": 5,
-  "warm": 5,
-  "fault": "\"our few years were nineteen\" is awkward"
+  "sense": 4,
+  "warm": 4,
+  "fault": "'our few years were nineteen' is awkward"
  },
  {
   "id": "rm28",
@@ -101,21 +101,21 @@
   "clear": 4,
   "sense": 5,
   "warm": 4,
-  "fault": "the return is told after the swim, out of order"
+  "fault": "'She roared' could be mother or daughter"
  },
  {
   "id": "rm28",
   "v": 2,
   "clear": 4,
   "sense": 5,
-  "warm": 5,
-  "fault": "\"has faster time\" is stiff"
+  "warm": 4,
+  "fault": "'our few years were nineteen' is awkward"
  },
  {
   "id": "rm32",
   "v": 1,
   "clear": 5,
-  "sense": 5,
+  "sense": 4,
   "warm": 5,
   "fault": ""
  },
@@ -123,41 +123,41 @@
   "id": "rm32",
   "v": 2,
   "clear": 4,
-  "sense": 4,
+  "sense": 5,
   "warm": 5,
-  "fault": "unclear when he came home and whether she knew he was back"
+  "fault": "unclear whether she knew he was home"
  },
  {
   "id": "rm36",
   "v": 1,
-  "clear": 4,
+  "clear": 5,
   "sense": 5,
-  "warm": 5,
-  "fault": "\"it had never looked better\" is a little vague: one ring or the pair"
+  "warm": 4,
+  "fault": ""
  },
  {
   "id": "rm36",
   "v": 2,
   "clear": 4,
-  "sense": 5,
-  "warm": 5,
-  "fault": "leaves it to the player to guess that he stole the cow"
+  "sense": 4,
+  "warm": 4,
+  "fault": "the theft is only hinted at"
  },
  {
   "id": "rm40",
   "v": 1,
-  "clear": 4,
-  "sense": 4,
-  "warm": 5,
-  "fault": "\"our few years were nineteen\" is awkward"
- },
- {
-  "id": "rm40",
-  "v": 2,
   "clear": 5,
   "sense": 5,
   "warm": 5,
   "fault": ""
+ },
+ {
+  "id": "rm40",
+  "v": 2,
+  "clear": 3,
+  "sense": 3,
+  "warm": 4,
+  "fault": "unclear whether she wanted her furs sold"
  },
  {
   "id": "rm44",
@@ -170,10 +170,10 @@
  {
   "id": "rm44",
   "v": 2,
-  "clear": 5,
+  "clear": 4,
   "sense": 5,
   "warm": 5,
-  "fault": ""
+  "fault": "'our few years were nineteen' is awkward"
  },
  {
   "id": "rm48",
@@ -181,7 +181,7 @@
   "clear": 4,
   "sense": 4,
   "warm": 5,
-  "fault": "unclear how the mother came to be on the road behind her"
+  "fault": "must work out that the daughter knew she was followed"
  },
  {
   "id": "rm48",
@@ -189,63 +189,63 @@
   "clear": 4,
   "sense": 4,
   "warm": 5,
-  "fault": "unclear how he knows her face; \"turned our few years into nineteen\" is awkward"
+  "fault": "'turned our few years into nineteen' is awkward"
  },
  {
   "id": "rm52",
   "v": 1,
+  "clear": 4,
+  "sense": 4,
+  "warm": 5,
+  "fault": "'tied one to hers' needs a second look"
+ },
+ {
+  "id": "rm52",
+  "v": 2,
+  "clear": 5,
+  "sense": 5,
+  "warm": 4,
+  "fault": ""
+ },
+ {
+  "id": "rm56",
+  "v": 1,
+  "clear": 5,
+  "sense": 5,
+  "warm": 4,
+  "fault": "plain reunion, little that is special to these two"
+ },
+ {
+  "id": "rm56",
+  "v": 2,
   "clear": 5,
   "sense": 5,
   "warm": 5,
   "fault": ""
  },
  {
-  "id": "rm52",
+  "id": "rm60",
+  "v": 1,
+  "clear": 5,
+  "sense": 4,
+  "warm": 4,
+  "fault": "the hug feels tacked on"
+ },
+ {
+  "id": "rm60",
   "v": 2,
   "clear": 4,
   "sense": 5,
   "warm": 5,
-  "fault": "\"a few years here are nineteen\" is awkward"
- },
- {
-  "id": "rm56",
-  "v": 1,
-  "clear": 4,
-  "sense": 5,
-  "warm": 4,
-  "fault": "ends before they meet; the time sentence is crowded"
- },
- {
-  "id": "rm56",
-  "v": 2,
-  "clear": 4,
-  "sense": 5,
-  "warm": 4,
-  "fault": "the time sentence is long and clumsy"
- },
- {
-  "id": "rm60",
-  "v": 1,
-  "clear": 4,
-  "sense": 4,
-  "warm": 4,
-  "fault": "\"and so on\" skips the fun of the trades"
- },
- {
-  "id": "rm60",
-  "v": 2,
-  "clear": 4,
-  "sense": 4,
-  "warm": 4,
-  "fault": "the joke is kept from the player"
+  "fault": "'the djinn's lamp has faster time' is clumsy"
  },
  {
   "id": "rm64",
   "v": 1,
-  "clear": 4,
+  "clear": 5,
   "sense": 5,
   "warm": 5,
-  "fault": "\"our few years were nineteen\" is awkward"
+  "fault": ""
  },
  {
   "id": "rm64",
@@ -261,7 +261,7 @@
   "clear": 4,
   "sense": 4,
   "warm": 4,
-  "fault": "does not say why they stood silent"
+  "fault": "the silence is not explained"
  },
  {
   "id": "rm68",
@@ -274,18 +274,18 @@
  {
   "id": "rm72",
   "v": 1,
-  "clear": 4,
-  "sense": 5,
-  "warm": 5,
-  "fault": "the return is not told, and where the silver came from is unsaid"
+  "clear": 3,
+  "sense": 4,
+  "warm": 4,
+  "fault": "unclear why she shares her silver"
  },
  {
   "id": "rm72",
   "v": 2,
-  "clear": 4,
+  "clear": 5,
   "sense": 5,
   "warm": 5,
-  "fault": "\"our few years were nineteen\" is awkward"
+  "fault": ""
  },
  {
   "id": "rm76",
@@ -306,10 +306,10 @@
  {
   "id": "rm80",
   "v": 1,
-  "clear": 5,
+  "clear": 4,
   "sense": 5,
   "warm": 5,
-  "fault": ""
+  "fault": "never says outright that the daughter has horns"
  },
  {
   "id": "rm80",
@@ -317,6 +317,6 @@
   "clear": 4,
   "sense": 5,
   "warm": 5,
-  "fault": "\"has faster time\" is stiff"
+  "fault": "'she had to sit down' takes a moment to place"
  }
 ]

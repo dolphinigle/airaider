@@ -5,39 +5,39 @@
   "clear": 4,
   "sense": 5,
   "warm": 5,
-  "fault": "does not say outright that time is faster there"
+  "fault": "faster time only implied by the numbers"
  },
  {
   "id": "rm01",
   "v": 2,
-  "clear": 5,
-  "sense": 5,
+  "clear": 3,
+  "sense": 4,
   "warm": 4,
-  "fault": "blaming the wind for tears is a familiar joke"
+  "fault": "half the blade gone from sharpening must be worked out"
  },
  {
   "id": "rm05",
   "v": 1,
   "clear": 4,
-  "sense": 5,
-  "warm": 5,
-  "fault": "'a few years are nineteen' is a bit compressed"
+  "sense": 4,
+  "warm": 4,
+  "fault": "two people eating a whole sheep is a stretch"
  },
  {
   "id": "rm05",
   "v": 2,
-  "clear": 4,
+  "clear": 5,
   "sense": 5,
   "warm": 5,
-  "fault": "the time sentence is twisted: 'than here, where he was gone only a few years'"
+  "fault": ""
  },
  {
   "id": "rm09",
   "v": 1,
   "clear": 5,
-  "sense": 5,
-  "warm": 4,
-  "fault": ""
+  "sense": 4,
+  "warm": 5,
+  "fault": "the push test comes from nowhere"
  },
  {
   "id": "rm09",
@@ -50,18 +50,18 @@
  {
   "id": "rm13",
   "v": 1,
-  "clear": 5,
-  "sense": 5,
+  "clear": 4,
+  "sense": 4,
   "warm": 4,
-  "fault": ""
+  "fault": "velvet dress detail is tacked on"
  },
  {
   "id": "rm13",
   "v": 2,
-  "clear": 4,
-  "sense": 4,
+  "clear": 5,
+  "sense": 5,
   "warm": 4,
-  "fault": "the court dances come from nowhere"
+  "fault": ""
  },
  {
   "id": "rm17",
@@ -69,7 +69,7 @@
   "clear": 5,
   "sense": 4,
   "warm": 5,
-  "fault": "a mother would hardly forget her child's tail"
+  "fault": "she would have seen stars on the road home"
  },
  {
   "id": "rm17",
@@ -77,223 +77,223 @@
   "clear": 4,
   "sense": 5,
   "warm": 5,
-  "fault": "'while a few passed here' is a little clipped"
+  "fault": "time sentence is a little tangled"
  },
  {
   "id": "rm21",
-  "v": 1,
-  "clear": 5,
-  "sense": 5,
-  "warm": 5,
-  "fault": "'took leave of' is stiff"
- },
- {
-  "id": "rm21",
-  "v": 2,
-  "clear": 4,
-  "sense": 4,
-  "warm": 4,
-  "fault": "faster time is only hinted at"
- },
- {
-  "id": "rm25",
-  "v": 1,
-  "clear": 5,
-  "sense": 5,
-  "warm": 5,
-  "fault": ""
- },
- {
-  "id": "rm25",
-  "v": 2,
-  "clear": 5,
-  "sense": 5,
-  "warm": 4,
-  "fault": "the tree comparison is a little like a sum"
- },
- {
-  "id": "rm29",
-  "v": 1,
-  "clear": 4,
-  "sense": 5,
-  "warm": 5,
-  "fault": "unclear whose hat fell off"
- },
- {
-  "id": "rm29",
-  "v": 2,
-  "clear": 5,
-  "sense": 5,
-  "warm": 5,
-  "fault": ""
- },
- {
-  "id": "rm33",
-  "v": 1,
-  "clear": 5,
-  "sense": 4,
-  "warm": 5,
-  "fault": "she knows her grown daughter at once with no sign why"
- },
- {
-  "id": "rm33",
-  "v": 2,
-  "clear": 5,
-  "sense": 5,
-  "warm": 5,
-  "fault": ""
- },
- {
-  "id": "rm37",
-  "v": 1,
-  "clear": 4,
-  "sense": 4,
-  "warm": 4,
-  "fault": "not said how she knew the singer was her daughter"
- },
- {
-  "id": "rm37",
-  "v": 2,
-  "clear": 4,
-  "sense": 5,
-  "warm": 5,
-  "fault": "'only a few passed for her' takes a second look"
- },
- {
-  "id": "rm41",
-  "v": 1,
-  "clear": 5,
-  "sense": 5,
-  "warm": 4,
-  "fault": ""
- },
- {
-  "id": "rm41",
-  "v": 2,
-  "clear": 5,
-  "sense": 5,
-  "warm": 5,
-  "fault": ""
- },
- {
-  "id": "rm45",
-  "v": 1,
-  "clear": 5,
-  "sense": 5,
-  "warm": 5,
-  "fault": ""
- },
- {
-  "id": "rm45",
-  "v": 2,
-  "clear": 4,
-  "sense": 4,
-  "warm": 5,
-  "fault": "a huge grown man holding her tail is a little odd"
- },
- {
-  "id": "rm49",
-  "v": 1,
-  "clear": 5,
-  "sense": 5,
-  "warm": 5,
-  "fault": "'like many catfolk' is a general claim about the mother's people"
- },
- {
-  "id": "rm49",
-  "v": 2,
-  "clear": 5,
-  "sense": 5,
-  "warm": 5,
-  "fault": ""
- },
- {
-  "id": "rm53",
-  "v": 1,
-  "clear": 4,
-  "sense": 4,
-  "warm": 4,
-  "fault": "'bet half the company' can be misread as the stake"
- },
- {
-  "id": "rm53",
-  "v": 2,
-  "clear": 4,
-  "sense": 4,
-  "warm": 5,
-  "fault": "not said how she knew to wait that night"
- },
- {
-  "id": "rm57",
-  "v": 1,
-  "clear": 4,
-  "sense": 5,
-  "warm": 4,
-  "fault": "explains the mother's people to make the joke work"
- },
- {
-  "id": "rm57",
-  "v": 2,
-  "clear": 5,
-  "sense": 5,
-  "warm": 5,
-  "fault": ""
- },
- {
-  "id": "rm61",
-  "v": 1,
-  "clear": 4,
-  "sense": 4,
-  "warm": 5,
-  "fault": "not said how a baby came to know the second verse"
- },
- {
-  "id": "rm61",
-  "v": 2,
-  "clear": 4,
-  "sense": 5,
-  "warm": 5,
-  "fault": "faster time is only half explained"
- },
- {
-  "id": "rm65",
-  "v": 1,
-  "clear": 5,
-  "sense": 5,
-  "warm": 5,
-  "fault": ""
- },
- {
-  "id": "rm65",
-  "v": 2,
-  "clear": 5,
-  "sense": 4,
-  "warm": 4,
-  "fault": "weighing a grown man on flour scales is a stretch"
- },
- {
-  "id": "rm69",
   "v": 1,
   "clear": 4,
   "sense": 3,
+  "warm": 4,
+  "fault": "the same fan is too much of a coincidence"
+ },
+ {
+  "id": "rm21",
+  "v": 2,
+  "clear": 5,
+  "sense": 5,
   "warm": 5,
-  "fault": "not said why the mother is giving out rooms"
+  "fault": ""
+ },
+ {
+  "id": "rm25",
+  "v": 1,
+  "clear": 5,
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
+ },
+ {
+  "id": "rm25",
+  "v": 2,
+  "clear": 4,
+  "sense": 4,
+  "warm": 4,
+  "fault": "'her best teapot' is unclear for a moment"
+ },
+ {
+  "id": "rm29",
+  "v": 1,
+  "clear": 5,
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
+ },
+ {
+  "id": "rm29",
+  "v": 2,
+  "clear": 5,
+  "sense": 5,
+  "warm": 4,
+  "fault": "opens with a rule, not the event"
+ },
+ {
+  "id": "rm33",
+  "v": 1,
+  "clear": 5,
+  "sense": 4,
+  "warm": 5,
+  "fault": ""
+ },
+ {
+  "id": "rm33",
+  "v": 2,
+  "clear": 4,
+  "sense": 4,
+  "warm": 4,
+  "fault": "why he is late is not said"
+ },
+ {
+  "id": "rm37",
+  "v": 1,
+  "clear": 5,
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
+ },
+ {
+  "id": "rm37",
+  "v": 2,
+  "clear": 5,
+  "sense": 5,
+  "warm": 4,
+  "fault": ""
+ },
+ {
+  "id": "rm41",
+  "v": 1,
+  "clear": 5,
+  "sense": 5,
+  "warm": 4,
+  "fault": ""
+ },
+ {
+  "id": "rm41",
+  "v": 2,
+  "clear": 5,
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
+ },
+ {
+  "id": "rm45",
+  "v": 1,
+  "clear": 5,
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
+ },
+ {
+  "id": "rm45",
+  "v": 2,
+  "clear": 4,
+  "sense": 4,
+  "warm": 4,
+  "fault": "weapons rule at the gate seems made up for the joke"
+ },
+ {
+  "id": "rm49",
+  "v": 1,
+  "clear": 5,
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
+ },
+ {
+  "id": "rm49",
+  "v": 2,
+  "clear": 5,
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
+ },
+ {
+  "id": "rm53",
+  "v": 1,
+  "clear": 4,
+  "sense": 4,
+  "warm": 4,
+  "fault": "why she expected her this week is not said"
+ },
+ {
+  "id": "rm53",
+  "v": 2,
+  "clear": 5,
+  "sense": 4,
+  "warm": 4,
+  "fault": "seven locks and lost keys feel contrived"
+ },
+ {
+  "id": "rm57",
+  "v": 1,
+  "clear": 4,
+  "sense": 5,
+  "warm": 5,
+  "fault": "'painted all her years away' can be misread"
+ },
+ {
+  "id": "rm57",
+  "v": 2,
+  "clear": 5,
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
+ },
+ {
+  "id": "rm61",
+  "v": 1,
+  "clear": 5,
+  "sense": 4,
+  "warm": 4,
+  "fault": "shooting at the gate instead of knocking is odd"
+ },
+ {
+  "id": "rm61",
+  "v": 2,
+  "clear": 4,
+  "sense": 5,
+  "warm": 5,
+  "fault": "faster time is only hinted at"
+ },
+ {
+  "id": "rm65",
+  "v": 1,
+  "clear": 5,
+  "sense": 5,
+  "warm": 4,
+  "fault": ""
+ },
+ {
+  "id": "rm65",
+  "v": 2,
+  "clear": 4,
+  "sense": 4,
+  "warm": 4,
+  "fault": "a grown man on flour scales is a stretch"
+ },
+ {
+  "id": "rm69",
+  "v": 1,
+  "clear": 5,
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
  },
  {
   "id": "rm69",
   "v": 2,
   "clear": 5,
   "sense": 5,
-  "warm": 5,
+  "warm": 4,
   "fault": ""
  },
  {
   "id": "rm73",
   "v": 1,
-  "clear": 4,
-  "sense": 5,
-  "warm": 5,
-  "fault": "'That was a few years ago' points back loosely"
+  "clear": 5,
+  "sense": 4,
+  "warm": 4,
+  "fault": "'I've always carried her' is untrue after years apart"
  },
  {
   "id": "rm73",
@@ -314,10 +314,10 @@
  {
   "id": "rm77",
   "v": 2,
-  "clear": 5,
-  "sense": 5,
-  "warm": 5,
-  "fault": ""
+  "clear": 4,
+  "sense": 4,
+  "warm": 4,
+  "fault": "time explanation is long"
  },
  {
   "id": "rm81",
@@ -325,7 +325,7 @@
   "clear": 4,
   "sense": 5,
   "warm": 4,
-  "fault": "faster time is only implied"
+  "fault": "'him' in the title is unclear until the story"
  },
  {
   "id": "rm81",
@@ -333,6 +333,6 @@
   "clear": 5,
   "sense": 5,
   "warm": 5,
-  "fault": "the burnt meal praised by a loved one is a familiar joke"
+  "fault": ""
  }
 ]
