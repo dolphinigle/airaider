@@ -63,7 +63,7 @@ The method holds and the designer accepted it for the buildings (point 3915): tw
 ## Next
 
 - **In the game's media:** all 34 rooms, `v6/fort/cloth` (`cloth.json` says how to draw them), written by `export_cloth.py`.
-- **Season pictures (point 4002): prepared, 24 pictures for 12 rooms (`todo-season.txt`), to be drawn when the Codex week starts anew:** user timer `airaider-season-cloth`, 6 January 2027, 11:30 (a restart of the PC loses it; by hand: `bash go-season.sh >> raw/go-season.log 2>&1`). It draws one room, then the rest, cuts them and lets Haiku see them move. `season.py` takes the usual room's list of cloth and has Haiku look at each piece in the season's picture; `laundry-t1-winter` drops out: its washing is frozen stiff. Then: look at the log, draw again what is BAD, `export_cloth.py fort ROOM..`, the two Ports' pictures through `portgame.py`'s open sky as the usual ones, and show the designer a few.
+- **Season pictures (point 4002): 24 drawn for 12 rooms (`todo-season.txt`), 30 December, on the page's first tab, waiting for the designer's look.** `season.py` takes the usual room's list of cloth and has Haiku look at each piece in the season's picture; then `go-season.sh` draws, cuts and has Haiku see them move. None BAD, a dozen or so flaws seen only close up; whole rooms: all 12 good. `laundry-t1-winter` drops out: its washing is frozen stiff. After the word: `export_cloth.py fort ROOM..`, and the two Ports' rooms opened to the sky in `portgame.py` as the usual ones.
 - Quest rooms: only one named by the designer, or one great sail or flag as the picture's subject.
 
 ## The Port's weather, two more rooms with the player's flag, great flags in quest rooms (points 3917, 3926; 30 December 2026)
