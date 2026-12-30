@@ -162,12 +162,9 @@ Every merc, thrall and enemy has one attack, drawn as a wind-up and an attack. *
 
 ### Which way a swing goes (point 3954)
 
-The game draws the sweep between the weapon in the wind-up and the weapon in the attack, and there are always two ways round. In this order:
+The game draws the sweep between the weapon in the wind-up and the weapon in the attack, and there are always two ways round: over the head, or past the feet. **Haiku's mark decides:** it says where the tip is halfway through the swing (`via` of `attack:main` and `attack:off` under `arcs`; `swing` on the held thing). Work out both sweeps and take the one whose middle part passes nearer to that spot. Never simply the shorter way: a blade that hangs down behind the back would run past the feet, and some swings go nearly a full circle.
 
-1. **Less than a quarter turn:** the short way.
-2. **The hands are raised in the wind-up** (the grip higher than the lower shoulder): over the head, whichever way passes higher. The blade often hangs down behind the back there, so the short way would run past the feet.
-3. **Else past the spot Haiku marked** for the tip halfway through the swing (`via` of `attack:main` and `attack:off` under `arcs`): the way that passes nearer to it.
-4. **No such spot:** the short way; from two fifths of a full turn on, over the top.
+Only where there is no mark, or it lies as near to both (about one swing in ten): the short way; but for a blade that starts behind the back and turns more than a quarter, over the top.
 
 Worked example: `path()` in `docs/design/effect-points-page/weapons.html`.
 
