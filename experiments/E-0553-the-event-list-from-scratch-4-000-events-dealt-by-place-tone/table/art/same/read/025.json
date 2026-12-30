@@ -1,0 +1,333 @@
+{
+ "ids": [
+  "e3103-2",
+  "e3104-2",
+  "e3108-2",
+  "e3109-2",
+  "e3110-2",
+  "e3111-2",
+  "e3112-2",
+  "e3113-2",
+  "e3114-2",
+  "e3115-2",
+  "e3116-2",
+  "e3117-2",
+  "e3118-1",
+  "e3118-2",
+  "e3120-2",
+  "e3122-2",
+  "e3123-2",
+  "e3125-2",
+  "e3126-2",
+  "e3128-2",
+  "e3130-2",
+  "e3132-2",
+  "e3133-2",
+  "e3134-2",
+  "e3136-2",
+  "e3137-2",
+  "e3138-2",
+  "e3140-2",
+  "e3141-2",
+  "e3142-2",
+  "e3143-2",
+  "e3145-2",
+  "e3146-2",
+  "e3147-2",
+  "e3149-2",
+  "e3150-2",
+  "e3151-2",
+  "e3152-2",
+  "e3153-2",
+  "e3154-2",
+  "e3155-2",
+  "e3156-2",
+  "e3157-2",
+  "e3158-2",
+  "e3159-2",
+  "e3160-2",
+  "e3162-2",
+  "e3163-2",
+  "e3164-2",
+  "e3167-2",
+  "e3168-2",
+  "e3169-2",
+  "e3170-2",
+  "e3171-2",
+  "e3172-2",
+  "e3174-2",
+  "e3176-2",
+  "e3177-2",
+  "e3178-2",
+  "e3179-2",
+  "e3180-2",
+  "e3181-2",
+  "e3182-2",
+  "e3183-2",
+  "e3184-2",
+  "e3186-2",
+  "e3187-2",
+  "e3189-2",
+  "e3190-2",
+  "e3191-2",
+  "e3192-2",
+  "e3193-2",
+  "e3194-2",
+  "e3195-2",
+  "e3197-2",
+  "e3199-2",
+  "e3200-2",
+  "e3201-2",
+  "e3202-2",
+  "e3203-2",
+  "e3204-2",
+  "e3205-2",
+  "e3206-2",
+  "e3207-2",
+  "e3208-2",
+  "e3209-2",
+  "e3212-2",
+  "e3213-2",
+  "e3214-2",
+  "e3215-2",
+  "e3216-2",
+  "e3217-2",
+  "e3218-2",
+  "e3219-2",
+  "e3221-2",
+  "e3222-2",
+  "e3224-2",
+  "e3225-2",
+  "e3226-2",
+  "e3229-2"
+ ],
+ "faults": [
+  {
+   "id": "e3104-2",
+   "fault": "The enemy agent who offers the bribe is missing from people, so the purse is refused to nobody.",
+   "set": {
+    "people": [
+     [
+      "a merc pushing the purse away",
+      "southerner",
+      "woman",
+      "muscular",
+      ""
+     ],
+     [
+      "a merc with crossed arms",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the enemy agent holding out the purse",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e3108-2",
+   "fault": "The trader who sells the soap, a man in the story, is missing from people, so the mercs buy from nobody.",
+   "set": {
+    "people": [
+     [
+      "a merc buying soap",
+      "southerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "her fellow merc",
+      "elf",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the soap trader",
+      "westerner",
+      "man",
+      "musclegut",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e3151-2",
+   "fault": "The high priest who trips on the steps in his gold, the heart of the story, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "a merc with a sack",
+      "northerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "a merc catching a necklace",
+      "elf",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the high priest tripping on his long robe",
+      "southerner",
+      "man",
+      "musclegut",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e3180-2",
+   "fault": "The robber is a man, but the story never calls the robber he, and the cast makes everybody except Morvak a woman.",
+   "set": {
+    "people": [
+     [
+      "Morvak, the burly merc",
+      "dragonkin",
+      "man",
+      "bear",
+      "deep green dragon, a heavy tail with bony plates along the top"
+     ],
+     [
+      "the dazed robber",
+      "westerner",
+      "woman",
+      "toned",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e3199-2",
+   "fault": "The place still calls the building a bathhouse; the story names it the Wash House.",
+   "set": {
+    "place": "a stair from the wall to the wash house"
+   },
+   "serious": 1
+  },
+  {
+   "id": "e3202-2",
+   "fault": "The neighbour, a man whom Elowen tells about the cabbages, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Elowen, the honest merc",
+      "elf",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "Pipka, the thrall",
+      "catfolk",
+      "woman",
+      "slender",
+      "cat, messy brown hair"
+     ],
+     [
+      "the neighbour who owns the cabbages",
+      "northerner",
+      "man",
+      "musclegut",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e3213-2",
+   "fault": "The potter, a man whose cart is being rescued, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "the merc under the axle",
+      "northerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the merc at the wheel",
+      "catfolk",
+      "woman",
+      "toned",
+      "tiger, long black hair"
+     ],
+     [
+      "the relieved potter",
+      "westerner",
+      "man",
+      "musclegut",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e3221-2",
+   "fault": "The travelling healer, a man who receives the snakes and pays with the potion, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Drusa, the former hunter",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "long green hair, bronze dragon horns and a heavy green dragon tail with bronze plates and snake-patterned scales"
+     ],
+     [
+      "the travelling healer",
+      "easterner",
+      "man",
+      "musclegut",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e3225-2",
+   "fault": "Arwel is a thrall, but the plan calls her only the former attendant, so she would be painted as a free person.",
+   "set": {
+    "people": [
+     [
+      "Arwel, the thrall who was an attendant",
+      "elf",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "Goldie, the diligent thrall",
+      "wolfkin",
+      "woman",
+      "slender",
+      "golden wolf, blonde braids"
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

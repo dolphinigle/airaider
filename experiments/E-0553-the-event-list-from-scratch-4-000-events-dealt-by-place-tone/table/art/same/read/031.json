@@ -1,0 +1,198 @@
+{
+ "ids": [
+  "e3861-2",
+  "e3862-2",
+  "e3863-2",
+  "e3865-2",
+  "e3866-2",
+  "e3867-2",
+  "e3868-2",
+  "e3869-2",
+  "e3871-2",
+  "e3873-2",
+  "e3874-2",
+  "e3875-2",
+  "e3876-2",
+  "e3877-2",
+  "e3880-2",
+  "e3881-2",
+  "e3882-2",
+  "e3883-2",
+  "e3884-2",
+  "e3886-2",
+  "e3887-2",
+  "e3888-2",
+  "e3889-2",
+  "e3890-2",
+  "e3891-2",
+  "e3892-2",
+  "e3893-2",
+  "e3894-2",
+  "e3896-2",
+  "e3897-2",
+  "e3898-2",
+  "e3899-2",
+  "e3900-2",
+  "e3901-2",
+  "e3902-2",
+  "e3903-2",
+  "e3904-2",
+  "e3905-2",
+  "e3906-2",
+  "e3907-2",
+  "e3909-2",
+  "e3910-2",
+  "e3911-2",
+  "e3912-2",
+  "e3913-2",
+  "e3914-2",
+  "e3916-2",
+  "e3917-2",
+  "e3918-2",
+  "e3919-2",
+  "e3920-2",
+  "e3921-2",
+  "e3922-2",
+  "e3923-2",
+  "e3924-2",
+  "e3928-2",
+  "e3929-2",
+  "e3930-2",
+  "e3931-2",
+  "e3932-2",
+  "e3933-2",
+  "e3934-2",
+  "e3935-2",
+  "e3936-2",
+  "e3938-2",
+  "e3939-2",
+  "e3942-2",
+  "e3943-2",
+  "e3944-2",
+  "e3946-2",
+  "e3947-2",
+  "e3948-2",
+  "e3949-2",
+  "e3950-2",
+  "e3951-2",
+  "e3952-2",
+  "e3953-2",
+  "e3955-2",
+  "e3956-2",
+  "e3958-2",
+  "e3959-2",
+  "e3960-2",
+  "e3961-2",
+  "e3962-2",
+  "e3963-2",
+  "e3964-2",
+  "e3965-2",
+  "e3966-2",
+  "e3967-2",
+  "e3969-2",
+  "e3970-2",
+  "e3971-2",
+  "e3972-2",
+  "e3973-2",
+  "e3975-2",
+  "e3976-2",
+  "e3977-2",
+  "e3978-2",
+  "e3979-2",
+  "e3981-2"
+ ],
+ "faults": [
+  {
+   "id": "e3902-2",
+   "fault": "The thief both mercs catch is missing from people, and behind says nobody, though the view looks past the thief",
+   "set": {
+    "people": [
+     [
+      "Sigrun, the merc",
+      "northerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "Nadira, the merc",
+      "southerner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the thief creeping up the stairs",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e3966-2",
+   "fault": "The place is a chapel doorstep, but the story is at the field of swords; the sleeping knight, a man, is missing from people",
+   "set": {
+    "place": "the edge of a wide field of old swords stuck in the ground",
+    "people": [
+     [
+      "the merc with the box of candles",
+      "wolfkin",
+      "woman",
+      "voluptuous",
+      "German shepherd, long brown hair"
+     ],
+     [
+      "the merc with a finger to her lips",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the sleeping knight",
+      "westerner",
+      "man",
+      "hunk",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e3970-2",
+   "fault": "The two men at the gate are missing from people, so they may be left out or painted as women",
+   "set": {
+    "view": "medium, Layla in the gateway between the two men",
+    "people": [
+     [
+      "Layla, the honest merc",
+      "southerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the first suitor",
+      "westerner",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "the second suitor",
+      "northerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

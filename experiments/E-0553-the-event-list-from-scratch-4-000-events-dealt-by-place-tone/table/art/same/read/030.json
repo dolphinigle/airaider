@@ -1,0 +1,244 @@
+{
+ "ids": [
+  "e3742-2",
+  "e3743-2",
+  "e3744-2",
+  "e3745-2",
+  "e3746-2",
+  "e3747-2",
+  "e3749-2",
+  "e3751-2",
+  "e3752-2",
+  "e3753-2",
+  "e3754-2",
+  "e3756-2",
+  "e3757-2",
+  "e3758-2",
+  "e3759-2",
+  "e3760-2",
+  "e3762-2",
+  "e3763-2",
+  "e3764-2",
+  "e3765-2",
+  "e3766-2",
+  "e3767-2",
+  "e3768-2",
+  "e3770-2",
+  "e3771-2",
+  "e3772-2",
+  "e3773-2",
+  "e3774-2",
+  "e3775-2",
+  "e3776-2",
+  "e3777-2",
+  "e3779-2",
+  "e3781-2",
+  "e3783-2",
+  "e3784-2",
+  "e3785-2",
+  "e3786-2",
+  "e3787-2",
+  "e3788-2",
+  "e3789-2",
+  "e3790-2",
+  "e3792-2",
+  "e3794-2",
+  "e3795-2",
+  "e3796-2",
+  "e3797-2",
+  "e3798-2",
+  "e3799-2",
+  "e3800-2",
+  "e3801-2",
+  "e3802-2",
+  "e3803-2",
+  "e3804-2",
+  "e3805-2",
+  "e3807-2",
+  "e3808-2",
+  "e3809-2",
+  "e3810-2",
+  "e3811-2",
+  "e3812-2",
+  "e3813-2",
+  "e3814-2",
+  "e3815-2",
+  "e3816-2",
+  "e3817-2",
+  "e3818-2",
+  "e3820-2",
+  "e3821-2",
+  "e3822-2",
+  "e3824-2",
+  "e3825-2",
+  "e3826-2",
+  "e3827-2",
+  "e3829-2",
+  "e3830-2",
+  "e3831-2",
+  "e3833-2",
+  "e3834-2",
+  "e3835-2",
+  "e3836-2",
+  "e3837-2",
+  "e3838-2",
+  "e3839-2",
+  "e3840-2",
+  "e3841-2",
+  "e3842-2",
+  "e3844-2",
+  "e3846-2",
+  "e3847-2",
+  "e3848-2",
+  "e3849-2",
+  "e3851-2",
+  "e3852-2",
+  "e3853-2",
+  "e3854-2",
+  "e3855-2",
+  "e3856-2",
+  "e3857-2",
+  "e3858-2",
+  "e3859-2"
+ ],
+ "faults": [
+  {
+   "id": "e3746-2",
+   "fault": "The story is in the termite city, but the place is a stone hall in a burial mound.",
+   "set": {
+    "place": "a towering earthen hall inside the termite city, with a gnawed wooden beam above a termite nest"
+   },
+   "serious": 4
+  },
+  {
+   "id": "e3751-2",
+   "fault": "The imps, who hand over the reins and whose cart it is, are nowhere in the plan.",
+   "set": {
+    "view": "from the road, the cart of red dye leaving, small imps waving it off from the inn door"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e3760-2",
+   "fault": "Meilin stands at the ambush on the mountain road, but in the story she only told Kessa about it, and Kessa waited there alone.",
+   "set": {
+    "place": "the fort's gate, beside a cart loaded with bolts of silk",
+    "view": "medium, the silk between the two"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e3767-2",
+   "fault": "The grumbling client who pays the squad is missing from the people.",
+   "set": {
+    "people": [
+     [
+      "a merc of the squad",
+      "wolfkin",
+      "woman",
+      "slender",
+      "German shepherd, short dark brown hair"
+     ],
+     [
+      "another merc of the squad",
+      "westerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the grumbling client",
+      "southerner",
+      "man",
+      "musclegut",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e3825-2",
+   "fault": "The pickpocket whom the sisters grab is missing from the people, though the view puts the thief between them.",
+   "set": {
+    "people": [
+     [
+      "Vessa, the first sister",
+      "wolfkin",
+      "woman",
+      "slender",
+      "red fox, long copper hair"
+     ],
+     [
+      "Runa, the second sister",
+      "wolfkin",
+      "woman",
+      "curvy",
+      "red fox, short copper hair"
+     ],
+     [
+      "the caught pickpocket",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e3835-2",
+   "fault": "The ghostly huntsman, on whom the whole story turns, is missing from the people.",
+   "set": {
+    "people": [
+     [
+      "a merc riding a ghost horse",
+      "catfolk",
+      "woman",
+      "slender",
+      "snow leopard, silver braid"
+     ],
+     [
+      "a merc riding beside her",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the ghostly huntsman, huge, pale and see-through",
+      "northerner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e3851-2",
+   "fault": "The elf spy is a man, but the story never calls the spy he, so the spy must be a woman like the cast.",
+   "set": {
+    "people": [
+     [
+      "Yasmin, the craven merc",
+      "southerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the elf spy",
+      "elf",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  }
+ ]
+}

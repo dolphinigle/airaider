@@ -1,0 +1,90 @@
+{
+ "ids": [
+  "e0011-2",
+  "e0659-2",
+  "e0994-2",
+  "e0997-2",
+  "e1005-2",
+  "e1020-2",
+  "e1050-2",
+  "e1273-1",
+  "e1557-2",
+  "e1640-2",
+  "e1677-2",
+  "e1986-2",
+  "e2362-2",
+  "e2637-2",
+  "e3057-2",
+  "e3148-2",
+  "e3860-2",
+  "e4146-2",
+  "e4184-2",
+  "e4287-2",
+  "e4326-2",
+  "e4332-2",
+  "e4373-2",
+  "e4387-2",
+  "e4441-2",
+  "e4474-2",
+  "e4850-2",
+  "e4949-2",
+  "e5048-2",
+  "e5354-2",
+  "e5373-2",
+  "e5381-2",
+  "e5390-2",
+  "e5391-2",
+  "e5393-2",
+  "e5396-2",
+  "e5415-2",
+  "e5439-2",
+  "e5441-2",
+  "e5473-2",
+  "e5476-2",
+  "e5478-2",
+  "e5753-2",
+  "e5774-1",
+  "e5774-2"
+ ],
+ "faults": [
+  {
+   "id": "e5381-2",
+   "fault": "The story turns on the robbers with the stolen grain cart, but neither the robbers nor the cart are in the plan: only the guards ride, chasing nobody.",
+   "set": {
+    "people": [
+     [
+      "a guard on horseback, about thirty",
+      "catfolk",
+      "woman",
+      "toned",
+      "cheetah, short blond hair"
+     ],
+     [
+      "another mounted guard, in her thirties",
+      "northerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "a robber driving the stolen grain cart, in her thirties",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ],
+    "view": "low, the fleeing grain cart in front, mounted guards closing in behind it"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e3860-2",
+   "fault": "The story has three thugs stopping her, but the plan shows only two and nobody behind.",
+   "set": {
+    "view": "medium, over the shoulder of a third thug seen from behind, Ingrid facing us, the two other thugs beside her"
+   },
+   "serious": 2
+  }
+ ]
+}

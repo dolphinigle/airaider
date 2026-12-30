@@ -1,0 +1,94 @@
+{
+ "ids": [
+  "e0148-2",
+  "e0277-2",
+  "e0461-2",
+  "e0743-2",
+  "e0914-2",
+  "e0939-2",
+  "e1650-2",
+  "e2180-1",
+  "e2396-2",
+  "e2470-2",
+  "e2737-2",
+  "e2937-2",
+  "e3071-2",
+  "e3297-2",
+  "e3309-2",
+  "e3360-2",
+  "e3656-2",
+  "e3710-2",
+  "e3769-2",
+  "e3823-2",
+  "e3845-2",
+  "e4527-2",
+  "e5023-2",
+  "e5157-2",
+  "e5296-2",
+  "e5318-2",
+  "e5389-2",
+  "e5400-2",
+  "e5407-2",
+  "e5417-2",
+  "e5426-2",
+  "e5428-2",
+  "e5434-2",
+  "e5440-2",
+  "e5443-2",
+  "e5457-2",
+  "e5468-2",
+  "e5475-2",
+  "e5477-2",
+  "e5752-2",
+  "e5761-1",
+  "e5761-2",
+  "e5762-1",
+  "e5762-2",
+  "e5775-1",
+  "e5775-2"
+ ],
+ "faults": [
+  {
+   "id": "e0914-2",
+   "fault": "The story has the apple shot off the showman's head, so he is a man, but the plan shows a woman as head of the show.",
+   "set": {
+    "people": [
+     [
+      "Aurelith, the marksman, twenty-nine",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "long golden hair, ivory dragon horns and a thick golden dragon tail covered in scales, with small spikes along the top"
+     ],
+     [
+      "the showman with an apple on his head, forty",
+      "southerner",
+      "man",
+      "bear",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e3656-2",
+   "fault": "The mercs mend the roof while the temple floats high above the fort, but in the story it came down beside the fort, was mended there, and rose again only afterwards.",
+   "set": {
+    "place": "the broken roof of an ancient cloud temple that has come down on the grass beside a fort, wisps of cloud still clinging to its walls",
+    "view": "wide, from just above the roof, the fort's walls close beside it",
+    "hour": "golden late afternoon"
+   },
+   "serious": 4
+  },
+  {
+   "id": "e5443-2",
+   "fault": "The orc cook is helping out in our fort and using up our food, but the plan sets the table beside the orc war tents, as if in the warband's own camp.",
+   "set": {
+    "place": "a long serving table in our fort's mess hall, with big steaming pots",
+    "hour": "evening, red sun through the windows"
+   },
+   "serious": 3
+  }
+ ]
+}
