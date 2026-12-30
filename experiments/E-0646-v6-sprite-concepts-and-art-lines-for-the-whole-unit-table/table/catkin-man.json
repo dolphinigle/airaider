@@ -7236,42 +7236,6 @@
   }
  },
  {
-  "id": "thrall-cooking-2",
-  "concept": {
-   "idle": "holds a full soup bowl, ladle hanging low",
-   "sad": "turns his dented neck spoon face down, ears drooping",
-   "leisure": "whittles a small wooden spoon, ears soft",
-   "rest": "warms both hands around the bowl, eyes closing",
-   "talk": "holds his neck spoon, murmuring with lowered eyes",
-   "angry": "grips the ladle white-knuckled, staring in silence",
-   "surprised": "shields the soup bowl with his torn back",
-   "celebrate": "finally tastes his own soup, faintly smiling",
-   "work": "feeds a starved stray dog from his ladle",
-   "walk": "carries the bowl level, ladle under one arm",
-   "blow": "swings the iron ladle in a heavy backhand"
-  },
-  "art": {
-   "who": "Catkin man, a muscular, narrow-waisted cat with greyed white fur, hollow yellow eyes, patched sackcloth tunic and a tin spoon round his neck.",
-   "idle": "He stands holding a full soup bowl to his chest, ladle hanging low, gazing far away.",
-   "sad": "He bows his head over the tin spoon on his neck cord, turning it face down.",
-   "leisure": "He sits on a low stool whittling a small wooden spoon, quiet and at peace.",
-   "rest": "He kneels beside an empty cauldron, wiping his soup bowl clean with a last crust, worn out.",
-   "talk": "He holds the spoon on his neck cord to his heart, murmuring sadly with lowered eyes.",
-   "angry": "He stands rigid, gripping the iron ladle in both fists, staring darkly in silence.",
-   "surprised": "He hunches over his soup bowl to shield it, his tunic torn open across the back, flinching.",
-   "torn": "The tunic is torn wide open across the back, one sleeve gone, one trouser leg ripped to the thigh",
-   "celebrate": "He lifts a spoonful of his own soup to his lips, eyes closed, faintly smiling.",
-   "a": "He kneels before a skinny stray dog, holding his long soup ladle low under its nose, sorrowful.",
-   "b": "He kneels and tips the long ladle up, the skinny dog stretching its neck to lap greedily, softly smiling.",
-   "other": "",
-   "windup": "He coils away to the left, the iron ladle drawn back across his body, grim and silent.",
-   "attack": "He swings the iron ladle to the right in a heavy backhand, arm fully stretched, teeth bared.",
-   "carry": "Full soup bowl in right hand, ladle under left arm",
-   "swing": "none",
-   "grip": "right hand"
-  }
- },
- {
   "id": "thrall-cooking-3",
   "concept": {
    "idle": "plants the fish fork upright, beaming beside supper",
@@ -8564,42 +8528,6 @@
    "attack": "He vaults from his planted spear, body stretched out, both heels kicking far to the right.",
    "carry": "Spear low in right hand, left thumb in rope belt",
    "swing": "none",
-   "grip": "both hands"
-  }
- },
- {
-  "id": "thrall-melee-4",
-  "concept": {
-   "idle": "holds the flail slack, flower caught in his mane",
-   "sad": "cradles the flail's iron ball in his lap",
-   "leisure": "breathes the steam of a chipped wine cup",
-   "rest": "sleeps slumped in full plate, mane over face",
-   "talk": "lifts one heavy hand and lets it drop",
-   "angry": "lets the iron ball drop, stare lifting slowly",
-   "surprised": "topples sideways, breastplate burst open, padding torn",
-   "celebrate": "tucks a wilted flower behind his nicked ear",
-   "work": "bonking a show-off's helmet with his flail",
-   "walk": "flail over left shoulder, ball bumping his back",
-   "blow": "heaves the flail overhead, sagging after its weight"
-  },
-  "art": {
-   "who": "Catkin man, slim and wiry with long limbs and tight, hard muscle, faded gold lion fur, ragged ash-brown mane, battered brass plate armour, chained flail",
-   "idle": "He rests his flail on one shoulder, the iron ball hanging behind him, gazing past everyone.",
-   "sad": "He sits cradling the flail's iron ball in his lap, head bowed over it.",
-   "leisure": "He brushes the faded crest of his old champion's helmet, slow and almost tender.",
-   "rest": "He sleeps sitting slumped over his knees, his mane fallen across his face, exhausted.",
-   "talk": "He lifts one heavy open hand toward somebody, shoulders sagging, speaking without hope.",
-   "angry": "He lets the flail's iron ball drop to the ground, glaring up from under his mane.",
-   "surprised": "He topples sideways on one foot, arms thrown out, the flail flying loose, shocked.",
-   "torn": "the breastplate burst open over chest and taut stomach, the right sleeve padding in shreds",
-   "celebrate": "He slowly raises his flail to an imagined crowd, one corner of his mouth lifting.",
-   "a": "He lifts his flail lazily above a strutting gladiator's oversized bronze helmet, eyelids drooping, weary.",
-   "b": "He lets the iron ball drop, jamming the helmet down over the strutting gladiator's eyes, sighing, bored.",
-   "other": "strutting gladiator",
-   "windup": "He leans heavily back to the left, heaving the flail high overhead with both hands.",
-   "attack": "He slams the flail down far to the right with both hands, his body sagging after it.",
-   "carry": "Flail over left shoulder, ball hanging behind his back",
-   "swing": "right",
    "grip": "both hands"
   }
  },

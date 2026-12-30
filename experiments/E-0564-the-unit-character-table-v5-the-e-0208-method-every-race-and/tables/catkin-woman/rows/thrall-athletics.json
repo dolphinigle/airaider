@@ -47,50 +47,6 @@
   "kind": "thrall",
   "group": "thrall-athletics",
   "job": "Athletics (top skill of a thrall)",
-  "id": "thrall-athletics-2",
-  "name": "Catkin siege-sapper thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A broken catkin siege sapper who carries timber all day and speaks only when asked.",
-  "personality": "quiet, weary, obedient, withdrawn",
-  "expression": "a distant, tired look with lowered eyes",
-  "face": "a fine-boned adult face with pale skin, hollow cheeks, a long straight nose and faint shadows under the eyes; ash-blonde hair falling loose and uneven to the jaw; faded grey tabby cat ears held low; tired grey eyes with slit pupils",
-  "body": "slender",
-  "bodyText": "tall and willowy with long legs, a narrow waist and lean working muscle in the arms; pale skin; a thin faded grey tabby tail",
-  "mark": "",
-  "heightCm": 174,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a long slate sackcloth coat-shirt to the knee, closed with dull-bone wooden pegs, its wide shoulders drooping and its cuffs frayed, over loose dust-brown trousers with patched knees; only the neck, hands and bare feet show",
-  "palette": [
-   [
-    "slate",
-    "#626a70"
-   ],
-   [
-    "dust brown",
-    "#8c7e6a"
-   ],
-   [
-    "dull bone",
-    "#cfc6b0"
-   ]
-  ],
-  "kit": "a bundle of rough planks tied with cord",
-  "variant": "plank bundle",
-  "work": "Athletics: carries and stacks timber in the Work Yard",
-  "disposition": "Broken will",
-  "before": "An army sapper who dug tunnels under besieged walls",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "light",
-  "restraint": "A broad flat band of dark rough iron as a collar round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "bundle of rough planks",
-  "keepsake": "a small brass regimental button on a cord round her neck"
- },
- {
-  "kind": "thrall",
-  "group": "thrall-athletics",
-  "job": "Athletics (top skill of a thrall)",
   "id": "thrall-athletics-3",
   "name": "Catkin brewery-porter thrall",
   "archetypeFamily": "airhead",

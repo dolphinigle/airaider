@@ -175,11 +175,11 @@ Making a person throws dice under their own purpose and number, so it is the sam
 | Dispositions (34) | who, only when picked | the same file |
 | Pair names | two archetypes in order, name for man or woman | `experiments/E-0743…/names.json` (26,952) |
 | Archetype lines, each with its expression (3879) | moment, skill or style, gender, lines; the expressions in the same order | `experiments/E-0684…/final/`; `experiments/E-0754…/final/` |
-| Looks (6,222 today, 328 more are coming: E-0763) | race, gender, group, pictures, its own line ("… is an eager Slavic apprentice ranger who …"), background, body type, height, sounds of attack, work and leisure | cast tables E-0564 and E-0707; backgrounds `experiments/E-0710…/backgrounds/map.json`; sounds `experiments/E-0758…/sounds/people.json` |
+| Looks (6,186 today, 325 more are coming: E-0763) | race, gender, group, pictures, its own line ("… is an eager Slavic apprentice ranger who …"), background, body type, height, sounds of attack, work and leisure | cast tables E-0564 and E-0707; backgrounds `experiments/E-0710…/backgrounds/map.json`; sounds `experiments/E-0758…/sounds/people.json` |
 | Who gets which look, a row a group (1,620) | for each look its archetypes, in a thrall's group its dispositions | `docs/design/look-likes/likes.jsonl` |
 | How well each look suits each of them, 0 to 4 | a grade for each look of the group | `docs/design/look-likes/grades.jsonl` |
 | Sounds a figure can have | lists for each field, other names, stand-ins; the category of each | `experiments/E-0758…/pose-sounds.json`, `list.json` |
-| Voices (383: 165 archetypes, 34 dispositions, him and her where both exist) | clips by kind of noise | `docs/design/voices.md`; recorded so far 129, assets `v6/voices/index.json`. One not recorded is silent |
+| Voices (377: 165 archetypes, 31 dispositions, him and her where both exist) | clips by kind of noise | `docs/design/voices.md`; recorded so far 129, assets `v6/voices/index.json`. One not recorded is silent |
 | Names | by people, given and family; five made races by parts | `v5/src/engine/data/names/` |
 | Moves (the 29 abilities), mods, passives, styles, elements | what each does in a fight, as a list of parts that Fight knows ([Fight.md](Fight.md) part 9) | `v5/src/engine/fight` data, `docs/design/combat.md` |
 | Attack names | parts | `data/pools/move-modifiers.json`, `move-actions.json` |
@@ -325,7 +325,7 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 
 **Standing**
 
-- **A captive becomes a thrall:** the first archetype's disposition; Perfectly trained, Gagged defiant, Gagged obedient and Seasoned only when the player picks them (3817). *An aesthete becomes Dramatic.*
+- **A captive becomes a thrall:** the first archetype's disposition; Perfectly trained and Seasoned only when the player picks them (3817, 4044). *An aesthete becomes Dramatic.*
 - Changing standing keeps name, look, attributes, skills, stars, XP, traits, fighting style, attack and injuries.
 - **A captive says one line when revealed,** nothing else (3847): by the disposition they would get as a thrall, main skill or fighting style and gender (3899, 3902), `experiments/E-0756…/lines.json`, its expression in `voices.json` beside it. *A Defiant cook, her: that one line, on the reveal and on Who stays.*
 - **The avatar** draws no wage, has +2 Morale, is never dismissed and never leaves (904, 911).
@@ -341,7 +341,7 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 
 - No lists of mercs, thralls and pens: one table and a `Standing`.
 - Shares are added together, then applied; v5 multiplies them one by one. *HP above: v5 171.36, v6 171.0. The skill: v5 8.3325, v6 8.325.*
-- Improvised costs a third, not half. Three body traits are possible. 38 other backgrounds, 165 archetypes, 34 dispositions.
+- Improvised costs a third, not half. Three body traits are possible. 38 other backgrounds, 165 archetypes, 31 dispositions.
 - The order of the two archetypes matters.
 - Dismissing waits for End week.
 - No Power. No star for gold (D-0632 switched it off).

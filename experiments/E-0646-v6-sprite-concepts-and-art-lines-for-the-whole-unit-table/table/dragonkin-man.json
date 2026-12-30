@@ -7177,42 +7177,6 @@
   }
  },
  {
-  "id": "thrall-animal-handling-4",
-  "concept": {
-   "idle": "holds the grooming brush flat over his heart",
-   "sad": "winds one white mane hair round his finger",
-   "leisure": "gallops a small straw horse along his forearm",
-   "rest": "sits wrapped in his coat, chewing a raw carrot",
-   "talk": "opens an empty palm, barely moving his lips",
-   "angry": "turns his back, brush creaking in his fist",
-   "surprised": "rears back, forearms raised, coat split to rags",
-   "celebrate": "prances three silent steps, tail tuft flying",
-   "work": "picks a mare's raised hoof clean",
-   "walk": "brush hanging in left hand, right hand on rope belt",
-   "blow": "drives his lowered brow forward like a stallion"
-  },
-  "art": {
-   "who": "Dragonkin man, towering with massive shoulders, glossy dark red scales, long horse-like snout, long low swept-back black horns, black-tufted tail, long blue blanket coat.",
-   "idle": "He holds the grooming brush flat over his heart, head bowed, gazing quietly into the distance.",
-   "sad": "He winds a single long white mane hair round his finger, head hung low in grief.",
-   "leisure": "He gallops a small straw horse along his raised forearm, watching it with a faint smile.",
-   "rest": "He sits huddled in his long coat, knees drawn up, quietly chewing a raw carrot.",
-   "talk": "He holds out an empty open palm to the right, speaking shyly with lowered eyes.",
-   "angry": "He turns his back and glowers over his shoulder, crushing the brush in his fist.",
-   "surprised": "He rears back like a frightened horse, forearms raised, his coat flying apart in rags.",
-   "torn": "coat split open down the chest, one sleeve gone, its hem in long rags",
-   "celebrate": "He prances with one knee high and head tossed back, tail tuft flying, smiling shyly.",
-   "a": "He stands stooped with a small white mare's hoof across his thigh, setting a hoof pick in it, sorrowful.",
-   "b": "He stands stooped with the small mare's hoof across his thigh, flicking the pick outward with dirt, silent.",
-   "other": "",
-   "windup": "He rears back to the left, horns high and chest swelling, the brush clenched in his fist.",
-   "attack": "He charges to the right with lowered head, ramming brow first, brush arm flung out behind him.",
-   "carry": "Brush in left hand, right hand on belt",
-   "swing": "none",
-   "grip": "left hand"
-  }
- },
- {
   "id": "thrall-animal-handling-5",
   "concept": {
    "idle": "makes his wooden griffin charm swoop through the air",
@@ -7642,42 +7606,6 @@
    "carry": "Ladle over the right shoulder, left hand on belly",
    "swing": "none",
    "grip": "both hands"
-  }
- },
- {
-  "id": "thrall-cooking-2",
-  "concept": {
-   "idle": "peels a turnip in one unbroken curl",
-   "sad": "winds the long turnip peel round his fist",
-   "leisure": "carves a tiny fort tower from a turnip",
-   "rest": "sleeps sitting against a wall, knife still ready",
-   "talk": "mutters down to the turnip, knife paused",
-   "angry": "closes his fist slowly until the turnip cracks",
-   "surprised": "drops into a crouch, forearms shielding his horns",
-   "celebrate": "raises the turnip in a small soldier's toast",
-   "work": "peels a turnip in slow, steady strokes",
-   "walk": "knife low in right hand, turnip in left",
-   "blow": "drives the paring knife in, short soldier's thrust"
-  },
-  "art": {
-   "who": "Dragonkin man, tall muscular soldier's build, dull pewter-grey scales, long smooth dark horns swept high, narrow gaunt snout, long spiked tail, iron collar",
-   "idle": "He peels a turnip with his short knife in one long hanging curl, tired and absent.",
-   "sad": "He stands with bowed head, winding a long turnip peel round his fist, lost and empty.",
-   "leisure": "He holds up a turnip carved into a tiny fort tower and studies it, faintly smiling.",
-   "rest": "He sleeps sitting against a low wall, knees drawn up, the paring knife still in his fist.",
-   "talk": "He stands turned to the right, muttering down at the turnip in his hand, knife paused.",
-   "angry": "He crushes a turnip in his outstretched fist until it cracks, cold and silent.",
-   "surprised": "He drops into a low crouch with both forearms over his horns, eyes wide with fear.",
-   "torn": "the long tunic ripped open across the chest, one sleeve gone, the apron in shreds",
-   "celebrate": "He stands straight as a soldier and raises a turnip in a toast, barely smiling.",
-   "a": "He holds a half-peeled turnip at his chest, his short knife set against its top, eyes lowered, weary.",
-   "b": "He sweeps the short knife down and away from the turnip, a long peel dangling, still weary.",
-   "other": "",
-   "windup": "He crouches back to the left, the paring knife drawn behind his hip, eyes cold.",
-   "attack": "He lunges low to the right and drives the paring knife straight out at full reach, grim.",
-   "carry": "Knife low in right hand, turnip in left",
-   "swing": "right",
-   "grip": "right hand"
   }
  },
  {

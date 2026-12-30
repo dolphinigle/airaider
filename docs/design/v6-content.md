@@ -106,10 +106,10 @@ The check runs over the result of 1 to 3. *Mercenary company* replaces nothing t
 
 | Kind → file | Owner | Rows | Where now | Form | The converter changes | State |
 |---|---|---|---|---|---|---|
-| Looks → `units/looks.jsonl` | Units | 6,222 | the list and pose lines: `raw:E-0737/people.json`; the rest of the row: E-0564 `tables/<race-gender>/rows/` (5,556) and E-0707 `tables/<race-gender>/rows/` (666); background E-0710 `backgrounds/map.json`; who gets it `docs/design/look-likes/likes.jsonl` (1,620 groups); sounds E-0758 `sounds/people.json` | json | joined by key; absolute paths and the artist's fields go; `map.json` has nine people who no longer exist | partly: 328 new; marks (B32) |
+| Looks → `units/looks.jsonl` | Units | 6,186 | the list and pose lines: `raw:E-0737/people.json`; the rest of the row: E-0564 `tables/<race-gender>/rows/` (5,522) and E-0707 `tables/<race-gender>/rows/` (664); background E-0710 `backgrounds/map.json`; who gets it `docs/design/look-likes/likes.jsonl` (1,620 groups); sounds E-0758 `sounds/people.json` | json | joined by key; absolute paths and the artist's fields go; `map.json` has nine people who no longer exist | partly: 328 new; marks (B32) |
 | Enemies → `fight/enemies.jsonl` | Fight | 4,608 (36 × 128) | E-0654 `table/<kind>.json`; sounds E-0758 `sounds/enemies.json` | json | key `<kind>-<class>-<rank>-<letter>`; keep sex, who, member | partly: marks |
 | Envoys → `factions/envoys.json` | Factions | 72 | `assets:envoys/envoys.json`, `sprites.json`; sounds E-0758 `sounds/envoys.json` | json | | partly: marks, voices (B39) |
-| Voices → `units/voices.json` | Units | 133 of 383 sets, 50 clips each | `assets:voices/index.json` | json | "thrall: X" → the disposition's key | partly (B18, B37) |
+| Voices → `units/voices.json` | Units | 133 of 377 sets, 50 clips each | `assets:voices/index.json` | json | "thrall: X" → the disposition's key | partly (B18, B37) |
 | Sounds and ambiences → `sound/*.json` | the game | 174; 148; 463 recordings | E-0758 `list.json`, `pose-sounds.json`; `assets:sound/sounds.json` | json | a player's own look picks from them by name, so they are content | ready |
 | Particle kinds → `effects/kinds.json` | the game | 59 | `docs/design/particles.json` | json | the list `old` stays with the converters | ready |
 
@@ -275,6 +275,7 @@ Words: `"e0001-1": {"title": "A Fever He Never Had", "text": "{B}, a thrall, saw
 - The face stands beside its line, since E-0754 keeps them in the same order in other files; a wrong count stops the converter.
 - "orders/Hired | Kept in Who stays" → the moment's key `hired`; the words after the stroke are for the writer. **The moments are a kind of their own** (`units/moments.json`: key, when it is said), so no screen asks for a moment that has no lines.
 - **An archetype and a disposition can have the same name** (brainwashed, obsessive): two kinds, two keys; a disposition's file is `lines/thrall-obsessive.json`.
+- **Three dispositions are gone (point 4044): Broken will, Gagged defiant, Gagged obedient.** Lines (E-0684), captives' lines (E-0756), epithets' names (E-0714) and voices still hold them: take over only the 31 names of archetypes-data.json.
 
 ### An epithet
 
@@ -358,13 +359,13 @@ Decorations' marks stay in the row, since people wrote them. The old field `type
 
 | | Converter | Proves when it has run |
 |---|---|---|
-| 1 | `names`: old → new names: 53 buildings (v5, tier 1, woodcut, relic effect), 99 toggles, 34 dispositions, 9 peoples, factions, enemy kinds, land kinds (the map's *Coast, Snow and ice, Snowy pine forest* are *Waterside, Tundra, Taiga* in the pictures and weathers) | each list one to one. **Toggles:** v5's label and the name the events use meet by building and tier in E-0648 `upgrades.txt`, all 99; 7 there are spelled otherwise than in `ledger.json` (Copying, Feeding, Carpets, Fertilizing, Blasting, Iron Tools, Glassware) and are matched by building and tier |
+| 1 | `names`: old → new names: 53 buildings (v5, tier 1, woodcut, relic effect), 99 toggles, 31 dispositions, 9 peoples, factions, enemy kinds, land kinds (the map's *Coast, Snow and ice, Snowy pine forest* are *Waterside, Tundra, Taiga* in the pictures and weathers) | each list one to one. **Toggles:** v5's label and the name the events use meet by building and tier in E-0648 `upgrades.txt`, all 99; 7 there are spelled otherwise than in `ledger.json` (Copying, Feeding, Carpets, Fertilizing, Blasting, Iron Tools, Glassware) and are matched by building and tier |
 | 2 | `goods`, `recipes` | 121 and 142; no good without a recipe; each input exists |
 | 3 | `buildings`, `upgrades`, `needs`, `comforts` | 53; 195 + 108 + 41; each good that can be made has its upgrade; the tree reaches every building from the four of the start |
 | 4 | `units`: skills, peoples, traits, backgrounds, archetypes, dispositions, injuries | 21, 9, 38, 165, 34; both ends of the 12 pairs; each archetype's disposition exists and is none of the four that are only picked |
 | 5 | `fight`, `items`, `relics`, `finds` | 36 kinds, 16 classes, 29 abilities; 22 battle items; 66 and 2,112; every loot row's thing exists |
 | 6 | `map`, `factions`, `places` | 44, 360, 9; 4,320 and 4,680; ten rooms with a fight or curio and two with a boss a place; each of the 13 things in every place |
-| 7 | `looks` | 6,222 in all six sources, none left over (nine of `map.json` are); every archetype has a look of each group; every name in `suits` exists |
+| 7 | `looks` | 6,186 in all six sources; left over: nine of `map.json`, and the 36 of E-0763 `broken-out.json` (point 4044); every archetype has a look of each group; every name in `suits` exists |
 | 8 | `enemies`, `envoys`, `voices`, `sounds` | 4,608 (128 a kind), 72; 50 clips a set; every sound named in a row is in `sounds.json` |
 | 9 | `texts`: lines with faces, stories, names, quest texts, envoys' words | the counts of part 2; as many faces as lines; a story for every archetype, background, gender, merc and captive |
 | 10 | `events`, `fame`, `news` | 6,519 + 369, 342, 747; **how often each word is used, before and after, is the same;** every good, building, place, disposition exists; no free wording left |

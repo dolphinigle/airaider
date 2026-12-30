@@ -583,6 +583,7 @@ Rules:
 - **An image edit asked to change one mark repaints small things elsewhere; paste only the mark back.** E-0642: changing "T4" to a banner lost the smithy tiles' skill requirements; boxes measured from where the edit differs from the original, on both the old mark and the new, left no seam.
 - **Creative covers instead of a cloak: heavy gear with a hood, a coat with a blank mask, wrapped cloth and wondrous mantles, each drawn beside the accepted cloak in the same style.** The designer found heavy gear ugly and kept the cloak with a few features of the trade. (E-0655)
 - **A drawing queue that treats only image rate limits as limits burns its jobs when the account's weekly limit hits.** 70 jobs failed within four minutes and had to be proven unspent by hand; pause the whole queue at the first account-level refusal. (E-0536)
+- **The bulge line on a revealing one-piece is refused by the image model.** A high-cut knitted wrestling suit scooped to the navel plus unit-art.md's bulge line was blocked by OpenAI's safety system as sexual (Codex image tool); the same line on trousers, breeches, hose, shorts and loincloths drew 31 of 32 cleanly. Pick bulge carriers in covered lower garments, and never reword a refused prompt to get past the filter: swap the man. (E-0769)
 
 ## Open
 

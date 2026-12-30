@@ -91,50 +91,6 @@
   "kind": "thrall",
   "group": "thrall-spirit",
   "job": "Spirit (top skill of a combat thrall: a gladiator)",
-  "id": "thrall-spirit-3",
-  "name": "Elf wind-shaman thrall",
-  "archetypeFamily": "free spirit",
-  "twist": "A subdued elf wind shaman who once roamed everywhere and now barely answers her spirit's call.",
-  "personality": "subdued, distant, gentle, weary",
-  "expression": "a distant, unfocused gaze, lips softly closed, quiet sadness",
-  "face": "a long, striking adult elf face with pointed ears, sun-bronzed skin, sharp high cheekbones, a narrow high-bridged nose and a wide, quiet mouth; heavy-lidded blue-grey eyes; long dull-gold hair to the waist, half of it still in thin braids and the rest fallen loose in windblown strands",
-  "body": "slender",
-  "bodyText": "tall and willowy with very long legs, a narrow waist and lean traveller's muscle, sun-bronzed shoulders, arms and midriff",
-  "mark": "",
-  "heightCm": 179,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a long narrow weather-grey shawl crossed in two snug layers over the chest and tied behind the back, its ends fringed with worn pale-brown feathers, leaving the shoulders and a strip of midriff bare; a close pale-brown wrapped skirt to the ankle, patched at one hip in faded sea blue and belted with a twist of grey cloth; bare feet",
-  "palette": [
-   [
-    "weather grey",
-    "#9b9a90"
-   ],
-   [
-    "pale brown",
-    "#a68a6a"
-   ],
-   [
-    "faded sea blue",
-    "#648b95"
-   ]
-  ],
-  "kit": "a carved bone bullroarer with faded sea-blue feathers, a thin pale swirl of wind spirit curling round it",
-  "variant": "feathered bone bullroarer",
-  "work": "Animal Handling: herder, scatters hay for the sheep while a lamb nudges her knee",
-  "disposition": "Broken will",
-  "before": "A shaman who wandered with the mountain winds",
-  "clothesKind": "rags",
-  "ragsCut": "fitted",
-  "restraintWeight": "middle",
-  "restraint": "Coarse rope is wound several times round each wrist and joins the two with a short slack length, and a broad rough-hide collar tied with cord circles her neck.",
-  "jobPiece": "feathered bone bullroarer",
-  "keepsake": ""
- },
- {
-  "kind": "thrall",
-  "group": "thrall-spirit",
-  "job": "Spirit (top skill of a combat thrall: a gladiator)",
   "id": "thrall-spirit-4",
   "name": "Elf fairy-jester thrall",
   "archetypeFamily": "joker",

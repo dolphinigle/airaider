@@ -110,7 +110,7 @@ None. Epithets give no bonus; the Guild Hall reads the count.
 
 **Written names,** E-0714 `final/`: `mercs.json` 433,440 and `thralls.json` 93,568 (the first 18 deeds, by gender, skill or fighting style, archetype or disposition), `mercs-once.json` 42,840 and `thralls-once.json` 8,840 (the 68 others, by gender, archetype or disposition). Two names for each case. Half a million texts: *(Claude's)* read from the file when one is needed, never held open.
 
-**Whole** since 31 December 2026: all 165 archetypes and all 34 dispositions, Protector, Snitch and Still in charge too; "Captured noble" is out.
+**Whole** since 31 December 2026: all 165 archetypes and all 31 dispositions, Protector, Snitch and Still in charge too; "Captured noble" is out. The files also hold Broken will, Gagged defiant and Gagged obedient, which are gone (point 4044).
 
 **What each deed needs,** so that the conditions have all the words (the deeds in full: epithets.md):
 

@@ -48,51 +48,6 @@
   "kind": "thrall",
   "group": "thrall-cooking",
   "job": "Cooking (top skill of a thrall)",
-  "id": "thrall-cooking-2",
-  "name": "Catkin siege-cook thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A hollow-eyed catkin siege cook who stirs thin soup quietly and remembers the starving.",
-  "personality": "quiet, sorrowful, gentle, obedient",
-  "expression": "a tired, distant look with lowered eyes",
-  "face": "a handsome, gaunt-cheeked adult white tiger's face, greyed white fur with thin faded stripes, a silver muzzle, a straight nose, dull yellow eyes with dark hollows beneath them, rounded ears tilted low, short dull fur over his crown, no head hair",
-  "body": "hunk",
-  "bodyText": "muscular furry build, broad shoulders, a firm chest and a narrow waist, short greyed white fur with thin faded stripes, silver chest and belly, a long greyed white tail with faded rings",
-  "mark": "",
-  "heightCm": 182,
-  "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a close gunny-tan sackcloth tunic, buttoned askew and snug over the chest, with dull brick patches at the shoulder and ribs and tight cuffs bound with cord, over narrow smoke-grey trousers frayed at the ankles",
-  "palette": [
-   [
-    "gunny tan",
-    "#9c8867"
-   ],
-   [
-    "smoke grey",
-    "#67676a"
-   ],
-   [
-    "dull brick",
-    "#8a5546"
-   ]
-  ],
-  "kit": "a long-handled iron soup ladle",
-  "variant": "soup ladle",
-  "work": "Cooking: cooks and serves the soup in the mess hall",
-  "disposition": "Broken will",
-  "before": "An army cook in a starving besieged town",
-  "clothesKind": "rags",
-  "ragsCut": "fitted",
-  "restraintWeight": "light",
-  "restraint": "A rough dark ankle iron closed round each ankle, with no chain between them.",
-  "jobPiece": "an iron soup ladle",
-  "keepsake": "a dented tin spoon on a dull brick cord round his neck"
- },
- {
-  "kind": "thrall",
-  "group": "thrall-cooking",
-  "job": "Cooking (top skill of a thrall)",
   "id": "thrall-cooking-3",
   "name": "Catkin fish-cook thrall",
   "archetypeFamily": "golden himbo",

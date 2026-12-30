@@ -7141,42 +7141,6 @@
   }
  },
  {
-  "id": "thrall-athletics-3",
-  "concept": {
-   "idle": "stands holding the full bucket, gazing into it",
-   "sad": "lets his long hair hang into the bucket",
-   "leisure": "stirs the moon's reflection with one slow fingertip",
-   "rest": "sleeps curled around his bucket, coat pulled close",
-   "talk": "speaks to the listener's reflection in his bucket",
-   "angry": "grips the bucket rope until his knuckles whiten",
-   "surprised": "shields his face with one torn long sleeve",
-   "celebrate": "cups water, lets it trickle down his smiling face",
-   "work": "draws a water bucket up from the well",
-   "walk": "bucket hanging from right hand, left sleeve trailing",
-   "blow": "slings the full bucket upward by its rope"
-  },
-  "art": {
-   "who": "Lean, pale Chinese man with long loose ash-black hair, a long smoke-grey blanket coat with frayed sleeves and a wooden water bucket.",
-   "idle": "He stands holding the full bucket close in both arms, gazing down into the water, lost in thought.",
-   "sad": "He kneels bowed over the bucket, his long hair hanging down into the water, hiding his face.",
-   "leisure": "He crouches and stirs the moon's reflection in his bucket with one slow fingertip, almost smiling.",
-   "rest": "He sleeps sitting on his upturned bucket, long arms hanging between his knees, utterly spent.",
-   "talk": "He holds the bucket out to the right and speaks softly down to the water, eyes lowered.",
-   "angry": "He grips the bucket's rope tight in both fists, glaring darkly through his fallen hair.",
-   "surprised": "He shrinks back and shields his face with one long torn sleeve, his coat blown open.",
-   "torn": "the coat ripped open off one shoulder, one long sleeve in ribbons, the hem in tatters",
-   "celebrate": "He lifts his face and lets water trickle down on it from his cupped hands, smiling at last.",
-   "a": "He bends over a small stone well, arms reaching down the rope to the wooden bucket, hollow-eyed.",
-   "b": "He straightens beside the small stone well, pulling the dripping bucket up above its rim, eyes lowered, blank.",
-   "other": "",
-   "windup": "He sinks low and twists to the left, the full bucket drawn far back on its rope, staring emptily.",
-   "attack": "He slings the bucket up to the right on its long rope, water flying, coat and hair streaming.",
-   "carry": "Water bucket hanging from the right hand",
-   "swing": "left",
-   "grip": "both hands"
-  }
- },
- {
   "id": "thrall-athletics-4",
   "concept": {
    "idle": "leans on the upright saw, beckoning a challenger",
@@ -8398,42 +8362,6 @@
    "carry": "Hands clasped low, paper birds following in line",
    "swing": "none",
    "grip": "right hand"
-  }
- },
- {
-  "id": "thrall-magic-3",
-  "concept": {
-   "idle": "dangles his censer, smoke coiling round his shoulders",
-   "sad": "sinks down until his smoke covers him whole",
-   "leisure": "fingerpaints soot bamboo along his scorched sleeve",
-   "rest": "sleeps face down, hair spread, censer still smoking",
-   "talk": "shrugs with bound hands, smoke finishing his sentence",
-   "angry": "breathes smoke slowly out through clenched teeth",
-   "surprised": "folds around the blow, gown torn, smoke scattering",
-   "celebrate": "lets a little smoke dragon nuzzle his cheek",
-   "work": "swings a censer, smoking a dark mirror",
-   "walk": "trails the censer low from his roped hands",
-   "blow": "whirls the censer on its cord into the foe"
-  },
-  "art": {
-   "who": "Broad-shouldered, lean-muscled Chinese man with long uncombed black-grey hair, an ankle-length ragged sackcloth gown, roped wrists, and a small smoking bronze censer.",
-   "idle": "He dangles his censer from his bound hands, smoke coiling round his shoulders, staring emptily at the viewer.",
-   "sad": "He sits hugging his knees, head down, as smoke from his censer closes over him like a blanket.",
-   "leisure": "He sits painting bamboo along his long sleeve with one sooty fingertip, quietly absorbed.",
-   "rest": "He sleeps face down, curled over his knees, hair spread around him, the censer smoking beside him.",
-   "talk": "He shrugs wearily toward the right with bound hands raised, a curl of smoke drifting from his mouth.",
-   "angry": "He hunches forward, fists clenched together, breathing smoke slowly out through his gritted teeth.",
-   "surprised": "He folds in half around a blow to the belly, hair flying, the censer swinging loose, eyes wide.",
-   "torn": "Gown ripped open across the chest and one shoulder, skirt split up one thigh",
-   "celebrate": "He lifts his censer and a little smoke dragon rises from it to nuzzle his cheek, faintly smiling.",
-   "a": "He swings the smoking censer out to one side of a small round mirror on a stand, weary.",
-   "b": "He sways across, the censer swung to the mirror's other side, grey smoke trailing over it, weary.",
-   "other": "",
-   "windup": "He twists back to the left, the censer whirled up high behind him on its cord, grim.",
-   "attack": "He throws himself to the right, both arms outstretched, the censer flying out on its taut cord.",
-   "carry": "Censer hanging low from both roped hands",
-   "swing": "none",
-   "grip": "both hands"
   }
  },
  {

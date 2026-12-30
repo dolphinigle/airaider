@@ -655,53 +655,6 @@
   "keepsake": "",
   "work": "Marksman: splits every target dead centre, then glares at whoever ordered the shot"
  },
- "thrall-ranged-unorthodox-3": {
-  "kind": "thrall",
-  "group": "thrall-ranged-unorthodox",
-  "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
-  "id": "thrall-ranged-unorthodox-3",
-  "name": "Desert arena-champion thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A silent, broken Desert champion who still casts her rope dart beautifully and no longer looks up.",
-  "personality": "broken, silent, withdrawn, weary, obedient",
-  "expression": "empty lowered eyes, faintly parted lips",
-  "face": "a Desert face, fair ivory skin, a slender high-bridged nose, high cheekbones, pale blue eyes under long black lashes, full soft lips, long unbrushed black hair with silver-white front locks falling over one eye",
-  "body": "slender",
-  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, fair smooth skin on one bare shoulder, slim arms and a long bare back",
-  "mark": "",
-  "heightCm": 176,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "a one-shouldered gown with an open back",
-  "clothes": "a faded moon-grey silk champion's gown fastened over one shoulder, the other bare, its lined bodice fitted close and the back open to the waist, a belt of tarnished gold discs on the hips, a long skirt lined in dusky blue with a torn trailing hem, bare feet",
-  "palette": [
-   [
-    "moon grey",
-    "#b4b5ba"
-   ],
-   [
-    "tarnished gold",
-    "#a58a4f"
-   ],
-   [
-    "dusky blue",
-    "#55647d"
-   ]
-  ],
-  "kit": "a slim steel rope dart on a long dusky-blue silk cord",
-  "variant": "steel rope dart on a silk cord",
-  "heritage": "desert",
-  "skin": "fair",
-  "dress": "southern",
-  "disposition": "Broken will",
-  "before": "A celebrated arena champion with thousands of admirers",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
-  "restraintWeight": "none",
-  "restraint": "none",
-  "jobPiece": "a steel rope dart on a silk cord",
-  "keepsake": "",
-  "work": "Marksman: strikes small hanging rings with her rope dart, never missing and never bowing"
- },
  "thrall-polearm-3": {
   "kind": "thrall",
   "group": "thrall-polearm",

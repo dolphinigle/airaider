@@ -3,50 +3,6 @@
   "kind": "thrall",
   "group": "thrall-animal-handling",
   "job": "Animal Handling (top skill of a thrall)",
-  "id": "thrall-animal-handling-1",
-  "name": "Orc war-hound trainer thrall",
-  "archetypeFamily": "stoic warrior",
-  "twist": "A crushed orc war-hound trainer who lost her whole pack and feeds the kennels in silence.",
-  "personality": "silent, grieving, dutiful, gentle with dogs",
-  "expression": "an empty, faraway stare, lips closed",
-  "face": "a handsome adult orc face with dull moss-green skin, a strong square jaw, high cheekbones and a straight broad nose; two medium tusks, long pointed ears; dark brown hair, unkempt and shoulder length, falling across her brow; empty grey eyes with tired shadows under them",
-  "body": "toned",
-  "bodyText": "tall, toned build with firm shoulders, strong forearms and long powerful thighs, dull moss-green skin",
-  "mark": "",
-  "heightCm": 183,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a long rough kennel-brown sackcloth coat worn as a dress, toggled shut down the front to mid-thigh and open below over bare strong legs, with a drooping fog-grey collar, dull green patches at the elbows, lower sleeves bound close with grey cloth strips, and worn ankle boots",
-  "palette": [
-   [
-    "kennel brown",
-    "#6e5a47"
-   ],
-   [
-    "fog grey",
-    "#a09e99"
-   ],
-   [
-    "dull green",
-    "#5c6650"
-   ]
-  ],
-  "kit": "a wooden bucket of kennel feed with a rope handle",
-  "variant": "feed bucket",
-  "work": "Animal Handling: feeds and grooms the household's hounds in the kennels",
-  "disposition": "Broken will",
-  "before": "A war-hound trainer who lost her pack",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "middle",
-  "restraint": "A rough dark iron manacle on each wrist, joined by a short chain, and a wide rawhide collar round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a wooden bucket of kennel feed",
-  "keepsake": "an old brass dog tag, blank and worn smooth, on a cord round her neck"
- },
- {
-  "kind": "thrall",
-  "group": "thrall-animal-handling",
-  "job": "Animal Handling (top skill of a thrall)",
   "id": "thrall-animal-handling-2",
   "name": "Orc rabbit-breeder thrall",
   "archetypeFamily": "airhead",

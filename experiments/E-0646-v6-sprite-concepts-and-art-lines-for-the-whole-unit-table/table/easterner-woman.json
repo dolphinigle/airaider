@@ -8892,42 +8892,6 @@
   }
  },
  {
-  "id": "thrall-nature-3",
-  "concept": {
-   "idle": "stands sentry beside her bucket, eyes lowered",
-   "sad": "stands in her own puddle, bucket tipped over",
-   "leisure": "scratches an old fortress map into bucket wood",
-   "rest": "rewraps her wet foot cloths, seated on upturned bucket",
-   "talk": "murmurs a soldier's report to her own feet",
-   "angry": "turns slowly, one dark eye through her hair",
-   "surprised": "skids into a soldier's crouch, smock torn",
-   "celebrate": "splashes bucket water skyward, almost smiling",
-   "work": "waters a cabbage patch from her bucket",
-   "walk": "full bucket in right hand, left arm balancing",
-   "blow": "drives the bucket forward like a spear butt"
-  },
-  "art": {
-   "who": "Chinese woman, tall and willowy with light soldier's muscle, long straight ash-brown hair, long ash-grey quilted smock, iron collar, roped wrists, wooden bucket",
-   "idle": "She stands straight as a sentry beside her wooden bucket, her weary eyes lowered.",
-   "sad": "She stands with hanging head in a puddle, her bucket tipped over at her feet.",
-   "leisure": "She kneels over her bucket, scratching a map of a fortress into its side, absorbed.",
-   "rest": "She sits hunched on her upturned bucket, wrapping a wet cloth round one foot, tired.",
-   "talk": "She stands at attention and murmurs a report, her head bowed toward her own feet.",
-   "angry": "She turns slowly to look back over her shoulder, one dark eye glaring through her hair.",
-   "surprised": "She skids into a low soldier's crouch, smock torn, bucket rolling away, her eyes suddenly sharp.",
-   "torn": "the long smock ripped open up one side, one sleeve torn off, one trouser leg in shreds",
-   "celebrate": "She flings the water from her bucket high into the sky, face lifted, almost smiling.",
-   "a": "She stands stooped, holding the wooden bucket level at her waist before a small cabbage patch, eyes lowered.",
-   "b": "She stands bent lower, tipping the wooden bucket so water pours over the small cabbage patch, sorrowful.",
-   "other": "",
-   "windup": "She coils back to the left, the bucket drawn back beside her head in both hands, cold-eyed.",
-   "attack": "She lunges far to the right, driving the bucket straight out like a spear butt, fierce.",
-   "carry": "Full bucket in the right hand",
-   "swing": "left",
-   "grip": "both hands"
-  }
- },
- {
   "id": "thrall-nature-4",
   "concept": {
    "idle": "judges a peony at arm's length, shears ready",
@@ -9788,42 +9752,6 @@
    "attack": "She ducks low, oak branch thrust out to the right, as the badger's huge paw swings over her.",
    "carry": "Oak branch hugged upright in both hands",
    "swing": "none",
-   "grip": "both hands"
-  }
- },
- {
-  "id": "thrall-spirit-3",
-  "concept": {
-   "idle": "stands guard, shield lowered, thumbing her tarnished ring",
-   "sad": "kneels, forehead resting against the dimmed shield",
-   "leisure": "lets a moth circle her shield's faint glow",
-   "rest": "sleeps kneeling upright, arms folded over shield rim",
-   "talk": "speaks quietly, open gauntlet offered palm up",
-   "angry": "tightens gauntlet strap with teeth, staring hard",
-   "surprised": "drops to one knee, shield covering broken breastplate",
-   "celebrate": "warms her upturned face in the shield's light",
-   "work": "Rekindling faded wisps on her glowing shield",
-   "walk": "shield strapped on back, thumb through neck ring",
-   "blow": "rams shield rim upward under a chin"
-  },
-  "art": {
-   "who": "Korean woman with an hourglass figure and strong thighs, uneven shoulder-length ash-blonde hair, chipped white plate armour, ash-blue skirt, dented round steel shield.",
-   "idle": "She stands guard with her shield lowered at her side, thumbing the ring at her neck, faraway.",
-   "sad": "She kneels with her forehead resting against her upright, dimmed shield, worn out and hopeless.",
-   "leisure": "She makes a little hand-shadow horse trot across the glow of her shield, almost smiling.",
-   "rest": "She sleeps on her knees, arms folded over the shield's rim and her cheek on them.",
-   "talk": "She speaks quietly and earnestly, holding out one open gauntlet, the shield resting against her leg.",
-   "angry": "She pulls her gauntlet strap tight with her teeth, glaring hard over her raised fist.",
-   "surprised": "She drops to one knee, startled, hugging the shield over her broken breastplate, hair flying.",
-   "torn": "the breastplate cracked open at the waist, the quilted right sleeve, the skirt",
-   "celebrate": "She lifts the glowing shield overhead and turns her face up into its warmth, at peace.",
-   "a": "She kneels with her dented shield held flat like a tray, dim little wisps huddled on it, hollow-eyed.",
-   "b": "She raises the glowing shield overhead, and the wisps float up from it shining brightly, silently weary.",
-   "other": "",
-   "windup": "She crouches, coiled to the left, the shield drawn back behind her hip in both hands.",
-   "attack": "She drives up to the right with her whole body, ramming the shield's rim high.",
-   "carry": "Shield on the back, left thumb through neck ring",
-   "swing": "right",
    "grip": "both hands"
   }
  },

@@ -140,51 +140,6 @@
   "kind": "thrall",
   "group": "thrall-melee",
   "job": "Melee (top skill of a combat thrall: a gladiator)",
-  "id": "thrall-melee-4",
-  "name": "Catkin arena-veteran thrall",
-  "archetypeFamily": "jaded cynic",
-  "twist": "A spent catkin arena champion who swings his chained flail without hope of leaving.",
-  "personality": "weary, bitter, quiet, obedient",
-  "expression": "a tired, empty stare with a slack, closed mouth",
-  "face": "a rugged adult lion face, faded gold fur, a pale cream muzzle and chin, a long nose, hollow cheeks, heavy drooping lids over empty grey eyes, small nicks along both ears; a ragged ash-brown mane hanging in uneven locks to his shoulders",
-  "body": "lean",
-  "bodyText": "slim, wiry furry build, long rangy limbs corded with tight, hard muscle, a narrow waist and taut stomach, sinewy arms and a lean, straight back seasoned by years in the arena, faded gold fur with a cream furry chest, a long tail with an ash-brown tuft",
-  "mark": "",
-  "heightCm": 185,
-  "bulge": "none",
-  "clothingFamily": "armored, heavy",
-  "clothingSubtype": "full plate, fallen champion's laurel-wreathed plate",
-  "clothes": "a fallen knight's battered full plate in tarnished brass, a fitted breastplate with a large raised laurel wreath across the chest and one narrow, close-fitting stomach plate, deeply dented and buckled shut at both sides, a fluted fan-shaped guard on the left shoulder, plated left arm, thighs and shins and dull-iron plated boots; the neck guard and the whole right arm's plates gone, showing a torn faded-plum padded sleeve, and one knee plate missing over faded-plum padding",
-  "palette": [
-   [
-    "tarnished brass",
-    "#94793f"
-   ],
-   [
-    "faded plum",
-    "#694a60"
-   ],
-   [
-    "dull iron",
-    "#65666a"
-   ]
-  ],
-  "kit": "a one-handed flail with a worn wooden handle, a short chain and a ridged iron ball",
-  "variant": "chained flail",
-  "work": "Survival: launderer, wrings a soaked sheet over the washtub, staring at the dripping water",
-  "disposition": "Broken will",
-  "before": "A celebrated arena champion whose patron sold him",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
-  "restraintWeight": "light",
-  "restraint": "A heavy hinged collar of rough dark iron, its front smooth and plain all the way round.",
-  "jobPiece": "a chained flail",
-  "keepsake": ""
- },
- {
-  "kind": "thrall",
-  "group": "thrall-melee",
-  "job": "Melee (top skill of a combat thrall: a gladiator)",
   "id": "thrall-melee-5",
   "name": "Catkin sabre-prince thrall",
   "archetypeFamily": "aloof prince",

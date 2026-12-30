@@ -200,26 +200,6 @@
   ]
  },
  {
-  "id": "thrall-magic-3",
-  "plan": "His lantern's shadow fights while he stands empty",
-  "kind": "attitude",
-  "shape": "cast",
-  "low": false,
-  "eyes": "away",
-  "pose": "He stands slumped, the lantern hanging from one hand as a giant shadow wolf bursts from it, his hollow eyes on the sand.",
-  "place": "At night, on torchlit arena sand below a roaring crowd.",
-  "out": "a sagging, faded ink-purple wool robe falling to the floor, closed over the body, long drooping sleeves, unravelling dull-silver moon embroidery, dust-grey elbow patches, a loose waist cord",
-  "res": "a wide rough hide collar round his neck, its front smooth and plain",
-  "kit": "an old iron lantern spilling curling black shadow",
-  "look": "greyish-pale skin, long unkempt black-grey hair past the shoulders, thick tangled black-grey beard, dull violet-grey eyes with dark shadows beneath",
-  "faces": [
-   "heavy lids, hollow downcast stare",
-   "faint tired twitch of lips",
-   "bitter mouth, dull sunken glare",
-   "lids lift slowly, breath caught"
-  ]
- },
- {
   "id": "thrall-melee-3",
   "plan": "Strolling past the cages while hardened gladiators shrink back",
   "kind": "movement",
@@ -397,26 +377,6 @@
    "licking his teeth, pupils swallowing the iris",
    "deathly calm, tongue tip on canine",
    "nose wrinkled, head recoiling, eyes watering"
-  ]
- },
- {
-  "id": "thrall-tailoring-3",
-  "plan": "Threading his needle in the last barred light",
-  "kind": "quiet",
-  "shape": "work with the hands",
-  "low": false,
-  "eyes": "away",
-  "pose": "He stands in a thin beam of light, slowly threading the needle, the torn banner over his arm, his empty eyes on the thread.",
-  "place": "At sunset, in a bare stone mending room with one high barred window.",
-  "out": "a worn dust-brown wool blanket pinned as a long hooded cloak to the ankles, over a loose dead-leaf-brown shift falling to the shins, cloth foot wraps, a scarlet scrap at the chest",
-  "res": "wrists tied in front with a short slack rope, and a broad rough-hide collar with a loose hanging rope leash",
-  "kit": "a torn, faded stag banner and a long needle",
-  "look": "pale drawn skin, long lank grey hair from a centre parting, unkempt grey beard, deep-set tired pale-blue eyes, hollow cheeks",
-  "faces": [
-   "distant gaze, mouth still",
-   "eyes soften, lips barely curve",
-   "slow dark frown, silent hard gaze",
-   "blank stare, beard trembling faintly"
   ]
  }
 ]

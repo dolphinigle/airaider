@@ -341,7 +341,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 **Character** · step 7; the texts from 3 *(Claude's)* · `character-guide/01-story` to `character-guide/12-thrall-voice` · [Character](concept-art.md#character-notes-for-the-v6-implementor); [unit-redraw.md](unit-redraw.md), [live-pictures.md](live-pictures.md)
 - **Reads:** every text with its longest length; voices; the 17 look lines, faces, 14 poses, colours; sounds; what is being drawn, its price, old beside new.
 - **Sends:** `Rename`, `SetTitle`, `SetArchetypes`, `SetDisposition`, `SetWords`, `SetBody`, `SetHeight`, `SetBackgroundShown`, `SetVoice`, `SetSounds`, `ShowEpithet`, `ShowNewestEpithet`, `SetTryForAChild`; `AskLook`, `AskPoses`, `AskPose`, `AskSplash`, `AskSheet`, `AskVoice`, `KeepLook`, `DropLook`, `WearLook`, `Drop`. `Answer` comes from the session, never from a button.
-- **Moves:** the figure plays the pose it speaks of. **Full:** 383 voices, 385 sounds: by category and page.
+- **Moves:** the figure plays the pose it speaks of. **Full:** 377 voices, 385 sounds: by category and page.
 
 **Teaching** · step 4 · `teaching-guide/01-painted` to `teaching-guide/09-few-people` · [The teaching screen](concept-art.md#the-teaching-screen-notes-for-the-v6-implementor)
 - **Reads:** a row each with "8 ▸ 11" per skill or why not; for the picked pupil the teachers with weeks and goal; four places; what it costs. **Sends:** `Teach`, `ChangeTeacher`, `ChangeTarget`, `StopLesson`, `MakeThrall`, `WinOver`. **Full:** 50 and the captives; the best lesson of everybody is needed on opening: a background answer if it takes over 16 ms *(Claude's)*.

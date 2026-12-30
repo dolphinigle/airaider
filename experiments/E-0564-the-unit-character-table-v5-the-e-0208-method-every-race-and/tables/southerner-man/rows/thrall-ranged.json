@@ -191,53 +191,5 @@
   "restraint": "A thin rawhide cord collar tied snug at his throat, its front smooth and plain all the way round.",
   "jobPiece": "heavy windlass crossbow",
   "keepsake": ""
- },
- {
-  "kind": "thrall",
-  "group": "thrall-ranged",
-  "job": "Ranged (top skill of a combat thrall: a gladiator)",
-  "id": "thrall-ranged-5",
-  "name": "Desert fort-rifleman thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A shattered Desert musketeer who aims his long musket calmly and no longer hopes.",
-  "personality": "quiet, hollow, steady-handed, withdrawn",
-  "expression": "an empty, distant gaze",
-  "face": "a desert face, deep brown sun-weathered skin, a hooked nose, deep-set eyes, hollow cheeks, long grey-streaked black hair falling loose, empty dark eyes",
-  "body": "bara",
-  "bodyText": "heavy sculpted build, broad deep brown chest and shoulders, thick weathered arms",
-  "mark": "",
-  "heightCm": 184,
-  "bulge": "none",
-  "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "long caravan coat",
-  "clothes": "a long faded rifle-green desert coat closed with tarnished brass toggles to the shins, its hem torn and dusty, over loose dust-coloured trousers",
-  "palette": [
-   [
-    "faded rifle green",
-    "#4d5e45"
-   ],
-   [
-    "dust",
-    "#b4a283"
-   ],
-   [
-    "tarnished brass",
-    "#9b7f45"
-   ]
-  ],
-  "kit": "a long-barrelled musket with a brass-inlaid stock",
-  "variant": "long inlaid musket",
-  "work": "Nature: gardener, waters a row of young roses from a can, never spilling",
-  "heritage": "desert",
-  "skin": "brown",
-  "dress": "southern",
-  "disposition": "Broken will",
-  "before": "A desert fort rifleman whose garrison fell",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
-  "restraintWeight": "heavy",
-  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, over his coat, with a riveted iron band collar at his throat, its front smooth and plain all the way round.",
-  "jobPiece": "long-barrelled musket",
-  "keepsake": "a tarnished brass powder-measure on a cord"
  }
 ]

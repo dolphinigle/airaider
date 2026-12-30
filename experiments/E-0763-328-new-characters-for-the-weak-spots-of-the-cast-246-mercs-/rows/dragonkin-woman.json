@@ -223,50 +223,6 @@
   "keepsake": "",
   "work": "Mage: grows thorned vines of crimson light to seal the tower's storeroom doors, scowling throughout"
  },
- "thrall-natural-weapons-3": {
-  "kind": "thrall",
-  "group": "thrall-natural-weapons",
-  "job": "Natural weapons (Melee fighting style of a combat thrall: a gladiator)",
-  "id": "thrall-natural-weapons-3",
-  "name": "Dragonkin fire-warden thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A broken, silent dragonkin fire warden who breathes freezing air when told to and never looks up.",
-  "personality": "broken, silent, weary, obedient, gentle",
-  "expression": "lowered, empty eyes with the lips barely parted",
-  "face": "a soft, lovely oval adult face with clear fair olive skin, a slim straight nose and full pale lips; soft grey eyes with slit pupils; long, loose ink-blue hair, its heavy side fringe falling over one eye; smooth ivory horns sweeping low and back",
-  "body": "curvy",
-  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; clear fair olive skin, a heavy pale-blue dragon tail covered in smooth scales, thick at the base",
-  "mark": "",
-  "heightCm": 175,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a far-too-large work shirt of dull-heather sackcloth, hanging straight to the knee and buttoned to the collarbone, its long sleeves falling over her hands, with faded sky-blue patches at the elbow and hem; a frayed oatmeal wool shawl wrapped round her shoulders; bare legs and bare feet",
-  "palette": [
-   [
-    "dull heather",
-    "#8d7388"
-   ],
-   [
-    "oatmeal",
-    "#cdbf9f"
-   ],
-   [
-    "faded sky blue",
-    "#7f9db3"
-   ]
-  ],
-  "kit": "no weapon in hand, her own freezing breath flowing from her mouth in white, frosty clouds",
-  "variant": "freezing white breath",
-  "disposition": "Broken will",
-  "before": "A town fire warden who fought her captors until nothing was left",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "none",
-  "restraint": "none",
-  "jobPiece": "her own freezing breath",
-  "keepsake": "",
-  "work": "Gladiator: covers the arena floor with ice on command, so her opponents slip and fall"
- },
  "thrall-animal-companion-3": {
   "kind": "thrall",
   "group": "thrall-animal-companion",

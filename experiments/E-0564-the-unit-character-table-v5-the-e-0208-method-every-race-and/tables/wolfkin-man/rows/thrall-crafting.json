@@ -48,51 +48,6 @@
   "kind": "thrall",
   "group": "thrall-crafting",
   "job": "Crafting (top skill of a thrall)",
-  "id": "thrall-crafting-2",
-  "name": "Wolfkin gatewright thrall",
-  "archetypeFamily": "stoic warrior",
-  "twist": "A silent, broken wolfkin who lost his city and now carves wood without ever looking up.",
-  "personality": "silent, obedient, sorrowful, gentle",
-  "expression": "lowered, distant eyes, still mouth, quiet sorrow",
-  "face": "a noble, sombre wolfkin face with frost-white fur and a soft grey mask around the eyes, a white muzzle, long ash-grey hair growing from his crown fur and falling loose behind his ears, heavy-lidded pale blue eyes, a long straight muzzle and a thin old burn line across one cheek",
-  "body": "bara",
-  "bodyText": "bara furry build, massive shoulders, a deep chest and sculpted abs, thick arms, frost-white fur with a paler white furry chest and grey along the back",
-  "heightCm": 195,
-  "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a long dirt-brown sackcloth smock falling loose to mid-shin, its wide sleeves frayed at the wrists, bone-coloured linen patches at the elbows and hem, a frayed hood lying down on his back, and bone-coloured cloth strips bound round his feet and ankles",
-  "palette": [
-   [
-    "dirt brown",
-    "#6a5949"
-   ],
-   [
-    "bone",
-    "#cdbf9f"
-   ],
-   [
-    "frost fur",
-    "#c4cad0"
-   ]
-  ],
-  "kit": "a carving gouge with a curved steel blade and a pear-wood handle",
-  "variant": "carving gouge",
-  "work": "Crafting: carves bowls, spoons and cupboard doors",
-  "disposition": "Broken will",
-  "before": "A master gatewright whose city gates fell to the enemy",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "very light",
-  "restraint": "A single hemp cord is knotted round his left wrist, its short frayed end hanging loose.",
-  "jobPiece": "a carving gouge",
-  "keepsake": "",
-  "mark": ""
- },
- {
-  "kind": "thrall",
-  "group": "thrall-crafting",
-  "job": "Crafting (top skill of a thrall)",
   "id": "thrall-crafting-3",
   "name": "Wolfkin trick-chest maker thrall",
   "archetypeFamily": "sly rogue",
