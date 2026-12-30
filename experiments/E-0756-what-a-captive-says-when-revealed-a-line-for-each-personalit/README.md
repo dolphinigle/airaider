@@ -2,10 +2,10 @@
 id: E-0756
 title: "What a captive says when revealed: a line for each personality, skill and gender"
 date: 2026-12-30
-status: running
+status: done
 type: lab
 question: What does a captive say at the reveal, so that one hears who they are and what they can do?
-verdict:
+verdict: "2,760 lines, one for each personality, skill or fighting style and gender, with the kind of voice clip for each; the designer has seen samples only"
 decisions: [D-1103]
 commit:
 ---
@@ -22,7 +22,7 @@ Points 3847 and 3899: a captive says one line when revealed, keyed like a merc's
 
 ## Result
 
-1,260 lines, none twice, in under six minutes, about $4.60 by the CLI's prices, on the subscription. On the way 326 were failed, by code or the reader, and written again. The commonest opening, "I can", is 4%.
+**2,760 lines, none twice,** on the subscription. All but seven went through a fresh reader and the code checks. Those seven (such as blood magic, her, for the shy one) had 28 tries refused, mostly because his line and hers must both say "blood magic"; Claude chose them by hand from the refused ones, beside the other gender's line. The commonest opening, "I can", is 4%.
 
 - *Found in the first four dispositions:* lines blamed the leader's own people for the capture ("Your people broke every flask I had"), which is not known; the prompt and a check forbid it now.
 

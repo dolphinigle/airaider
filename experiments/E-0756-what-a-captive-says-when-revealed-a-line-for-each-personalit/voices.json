@@ -1,11 +1,11 @@
 {
  "Defiant": {
   "Nature": {
-   "man": "Angry",
+   "man": "Annoyed",
    "woman": "Asking"
   },
   "Athletics": {
-   "man": "Annoyed",
+   "man": "Leave it to me",
    "woman": "Leave it to me"
   },
   "Cooking": {
@@ -18,18 +18,18 @@
   },
   "Tailoring": {
    "man": "Angry",
-   "woman": "Annoyed"
+   "woman": "Angry"
   },
   "Mining": {
    "man": "Refusing",
    "woman": "Leave it to me"
   },
   "Artistry": {
-   "man": "Annoyed",
+   "man": "Refusing",
    "woman": "Annoyed"
   },
   "Negotiation": {
-   "man": "Leave it to me",
+   "man": "Annoyed",
    "woman": "Annoyed"
   },
   "Leadership": {
@@ -41,15 +41,15 @@
    "woman": "Angry"
   },
   "Lore": {
-   "man": "Angry",
+   "man": "Telling",
    "woman": "Annoyed"
   },
   "Smithing": {
-   "man": "Refusing",
+   "man": "Annoyed",
    "woman": "Annoyed"
   },
   "Roguery": {
-   "man": "Annoyed",
+   "man": "Laughing",
    "woman": "Leave it to me"
   },
   "Animal Handling": {
@@ -57,32 +57,132 @@
    "woman": "Annoyed"
   },
   "Doctor": {
-   "man": "Telling",
-   "woman": "Worried"
+   "man": "Agreeing",
+   "woman": "Asking"
   },
   "Alchemy": {
    "man": "Annoyed",
-   "woman": "Annoyed"
+   "woman": "Leave it to me"
   },
   "Survival": {
+   "man": "Annoyed",
+   "woman": "Leave it to me"
+  },
+  "Melee: Two-handed heavy": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Melee: Two-handed graceful": {
+   "man": "Annoyed",
+   "woman": "Telling"
+  },
+  "Melee: Polearm": {
    "man": "Angry",
    "woman": "Leave it to me"
   },
-  "Melee": {
+  "Melee: Weapon and shield": {
    "man": "Leave it to me",
    "woman": "Leave it to me"
   },
-  "Ranged": {
+  "Melee: Dual wield": {
    "man": "Leave it to me",
    "woman": "Leave it to me"
   },
-  "Magic": {
+  "Melee: Single weapon": {
+   "man": "Attacking",
+   "woman": "Refusing"
+  },
+  "Melee: Unarmed": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Melee: Natural weapons": {
+   "man": "Refusing",
+   "woman": "Leave it to me"
+  },
+  "Melee: Beast form": {
+   "man": "Angry",
+   "woman": "Angry"
+  },
+  "Melee: Unorthodox": {
+   "man": "Annoyed",
+   "woman": "Leave it to me"
+  },
+  "Ranged: Bow": {
+   "man": "Leave it to me",
+   "woman": "Annoyed"
+  },
+  "Ranged: Crossbow": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Ranged: Throwing": {
+   "man": "Laughing",
+   "woman": "Telling"
+  },
+  "Ranged: Firearm": {
+   "man": "Annoyed",
+   "woman": "Angry"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Leave it to me",
+   "woman": "Laughing"
+  },
+  "Magic: Fire": {
+   "man": "Laughing",
+   "woman": "Asking"
+  },
+  "Magic: Frost": {
+   "man": "Angry",
+   "woman": "Leave it to me"
+  },
+  "Magic: Lightning": {
+   "man": "Laughing",
+   "woman": "Angry"
+  },
+  "Magic: Dark": {
+   "man": "Angry",
+   "woman": "Leave it to me"
+  },
+  "Magic: Elemental": {
+   "man": "Leave it to me",
+   "woman": "Laughing"
+  },
+  "Magic: Blood": {
+   "man": "Angry",
+   "woman": "Leave it to me"
+  },
+  "Magic: Unorthodox": {
    "man": "Refusing",
    "woman": "Angry"
   },
-  "Spirit": {
+  "Spirit: Fae": {
+   "man": "Telling",
+   "woman": "Annoyed"
+  },
+  "Spirit: Holy": {
+   "man": "Annoyed",
+   "woman": "Laughing"
+  },
+  "Spirit: Nature": {
+   "man": "Telling",
+   "woman": "Annoyed"
+  },
+  "Spirit: Faith": {
    "man": "Refusing",
-   "woman": "Telling"
+   "woman": "Leave it to me"
+  },
+  "Spirit: Draconic": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Spirit: Animal companion": {
+   "man": "Telling",
+   "woman": "Angry"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Laughing",
+   "woman": "Laughing"
   }
  },
  "Menacing": {
@@ -91,7 +191,7 @@
    "woman": "Asking"
   },
   "Athletics": {
-   "man": "Leave it to me",
+   "man": "Telling",
    "woman": "Asking"
   },
   "Cooking": {
@@ -103,8 +203,8 @@
    "woman": "Asking"
   },
   "Tailoring": {
-   "man": "Leave it to me",
-   "woman": "Pleased"
+   "man": "Telling",
+   "woman": "Annoyed"
   },
   "Mining": {
    "man": "Telling",
@@ -116,7 +216,7 @@
   },
   "Negotiation": {
    "man": "Asking",
-   "woman": "Leave it to me"
+   "woman": "Telling"
   },
   "Leadership": {
    "man": "Thinking",
@@ -136,7 +236,7 @@
   },
   "Roguery": {
    "man": "Telling",
-   "woman": "Telling"
+   "woman": "Annoyed"
   },
   "Animal Handling": {
    "man": "Telling",
@@ -152,21 +252,121 @@
   },
   "Survival": {
    "man": "Telling",
-   "woman": "Thinking"
+   "woman": "Telling"
   },
-  "Melee": {
+  "Melee: Two-handed heavy": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Melee: Two-handed graceful": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Melee: Polearm": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Weapon and shield": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Dual wield": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Single weapon": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Unarmed": {
    "man": "Telling",
    "woman": "Annoyed"
   },
-  "Ranged": {
+  "Melee: Natural weapons": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Melee: Beast form": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Unorthodox": {
    "man": "Telling",
    "woman": "Leave it to me"
   },
-  "Magic": {
+  "Ranged: Bow": {
    "man": "Telling",
-   "woman": "Leave it to me"
+   "woman": "Telling"
   },
-  "Spirit": {
+  "Ranged: Crossbow": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Ranged: Throwing": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Ranged: Firearm": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Annoyed",
+   "woman": "Laughing"
+  },
+  "Magic: Fire": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Magic: Frost": {
+   "man": "Worried",
+   "woman": "Telling"
+  },
+  "Magic: Lightning": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Magic: Dark": {
+   "man": "Asking",
+   "woman": "Laughing"
+  },
+  "Magic: Elemental": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Magic: Blood": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Magic: Unorthodox": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Spirit: Fae": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Spirit: Holy": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Nature": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Faith": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Spirit: Draconic": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Spirit: Animal companion": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Unorthodox": {
    "man": "Telling",
    "woman": "Telling"
   }
@@ -202,11 +402,11 @@
   },
   "Negotiation": {
    "man": "Worried",
-   "woman": "Worried"
+   "woman": "Asking"
   },
   "Leadership": {
    "man": "Worried",
-   "woman": "Sad"
+   "woman": "Worried"
   },
   "Intimidation": {
    "man": "Worried",
@@ -222,7 +422,7 @@
   },
   "Roguery": {
    "man": "Worried",
-   "woman": "Sad"
+   "woman": "Worried"
   },
   "Animal Handling": {
    "man": "Asking",
@@ -230,7 +430,7 @@
   },
   "Doctor": {
    "man": "Worried",
-   "woman": "Telling"
+   "woman": "Pleased"
   },
   "Alchemy": {
    "man": "Worried",
@@ -240,26 +440,126 @@
    "man": "Sad",
    "woman": "Worried"
   },
-  "Melee": {
-   "man": "Refusing",
-   "woman": "Leave it to me"
-  },
-  "Ranged": {
-   "man": "Leave it to me",
-   "woman": "Scared"
-  },
-  "Magic": {
+  "Melee: Two-handed heavy": {
    "man": "Worried",
    "woman": "Worried"
   },
-  "Spirit": {
-   "man": "Flustered",
-   "woman": "Calling out"
+  "Melee: Two-handed graceful": {
+   "man": "Pleased",
+   "woman": "Pleased"
+  },
+  "Melee: Polearm": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Melee: Weapon and shield": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Melee: Dual wield": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Melee: Single weapon": {
+   "man": "Telling",
+   "woman": "Worried"
+  },
+  "Melee: Unarmed": {
+   "man": "Refusing",
+   "woman": "Worried"
+  },
+  "Melee: Natural weapons": {
+   "man": "Asking",
+   "woman": "Worried"
+  },
+  "Melee: Beast form": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Melee: Unorthodox": {
+   "man": "Worried",
+   "woman": "Telling"
+  },
+  "Ranged: Bow": {
+   "man": "Worried",
+   "woman": "Telling"
+  },
+  "Ranged: Crossbow": {
+   "man": "Worried",
+   "woman": "Telling"
+  },
+  "Ranged: Throwing": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Ranged: Firearm": {
+   "man": "Worried",
+   "woman": "Asking"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Magic: Fire": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Magic: Frost": {
+   "man": "Worried",
+   "woman": "Telling"
+  },
+  "Magic: Lightning": {
+   "man": "Refusing",
+   "woman": "Worried"
+  },
+  "Magic: Dark": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Magic: Elemental": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Magic: Blood": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Magic: Unorthodox": {
+   "man": "Asking",
+   "woman": "Worried"
+  },
+  "Spirit: Fae": {
+   "man": "Asking",
+   "woman": "Worried"
+  },
+  "Spirit: Holy": {
+   "man": "Worried",
+   "woman": "Asking"
+  },
+  "Spirit: Nature": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Faith": {
+   "man": "Telling",
+   "woman": "Worried"
+  },
+  "Spirit: Draconic": {
+   "man": "Laughing",
+   "woman": "Worried"
+  },
+  "Spirit: Animal companion": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Refusing",
+   "woman": "Worried"
   }
  },
  "Devoted": {
   "Nature": {
-   "man": "Leave it to me",
+   "man": "Asking",
    "woman": "Asking"
   },
   "Athletics": {
@@ -267,7 +567,7 @@
    "woman": "Leave it to me"
   },
   "Cooking": {
-   "man": "Worried",
+   "man": "Asking",
    "woman": "Asking"
   },
   "Crafting": {
@@ -276,7 +576,7 @@
   },
   "Tailoring": {
    "man": "Asking",
-   "woman": "Worried"
+   "woman": "Asking"
   },
   "Mining": {
    "man": "Agreeing",
@@ -295,7 +595,7 @@
    "woman": "Asking"
   },
   "Intimidation": {
-   "man": "Angry",
+   "man": "Asking",
    "woman": "Worried"
   },
   "Lore": {
@@ -303,7 +603,7 @@
    "woman": "Asking"
   },
   "Smithing": {
-   "man": "Worried",
+   "man": "Asking",
    "woman": "Asking"
   },
   "Roguery": {
@@ -312,7 +612,7 @@
   },
   "Animal Handling": {
    "man": "Asking",
-   "woman": "Telling"
+   "woman": "Pleased"
   },
   "Doctor": {
    "man": "Worried",
@@ -320,27 +620,127 @@
   },
   "Alchemy": {
    "man": "Asking",
-   "woman": "Worried"
+   "woman": "Asking"
   },
   "Survival": {
    "man": "Leave it to me",
    "woman": "Asking"
   },
-  "Melee": {
+  "Melee: Two-handed heavy": {
+   "man": "Attacking",
+   "woman": "Asking"
+  },
+  "Melee: Two-handed graceful": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Melee: Polearm": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Melee: Weapon and shield": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Melee: Dual wield": {
+   "man": "Flustered",
+   "woman": "Asking"
+  },
+  "Melee: Single weapon": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Melee: Unarmed": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Melee: Natural weapons": {
+   "man": "Laughing",
+   "woman": "Asking"
+  },
+  "Melee: Beast form": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Melee: Unorthodox": {
+   "man": "Laughing",
+   "woman": "Angry"
+  },
+  "Ranged: Bow": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Ranged: Crossbow": {
    "man": "Worried",
    "woman": "Asking"
   },
-  "Ranged": {
+  "Ranged: Throwing": {
    "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Ranged: Firearm": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Telling",
    "woman": "Laughing"
   },
-  "Magic": {
+  "Magic: Fire": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Magic: Frost": {
+   "man": "Asking",
+   "woman": "Pleased"
+  },
+  "Magic: Lightning": {
    "man": "Asking",
    "woman": "Worried"
   },
-  "Spirit": {
+  "Magic: Dark": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Magic: Elemental": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Magic: Blood": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Magic: Unorthodox": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Spirit: Fae": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Spirit: Holy": {
+   "man": "Flustered",
+   "woman": "Asking"
+  },
+  "Spirit: Nature": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Spirit: Faith": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Spirit: Draconic": {
    "man": "Telling",
-   "woman": "Flustered"
+   "woman": "Asking"
+  },
+  "Spirit: Animal companion": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Asking",
+   "woman": "Asking"
   }
  },
  "Docile": {
@@ -357,11 +757,11 @@
    "woman": "Telling"
   },
   "Crafting": {
-   "man": "Telling",
+   "man": "Agreeing",
    "woman": "Asking"
   },
   "Tailoring": {
-   "man": "Telling",
+   "man": "Agreeing",
    "woman": "Asking"
   },
   "Mining": {
@@ -374,10 +774,10 @@
   },
   "Negotiation": {
    "man": "Agreeing",
-   "woman": "Scared"
+   "woman": "Worried"
   },
   "Leadership": {
-   "man": "Telling",
+   "man": "Agreeing",
    "woman": "Asking"
   },
   "Intimidation": {
@@ -385,48 +785,148 @@
    "woman": "Telling"
   },
   "Lore": {
-   "man": "Telling",
-   "woman": "Telling"
+   "man": "Agreeing",
+   "woman": "Agreeing"
   },
   "Smithing": {
-   "man": "Telling",
-   "woman": "Telling"
+   "man": "Agreeing",
+   "woman": "Agreeing"
   },
   "Roguery": {
-   "man": "Telling",
-   "woman": "Telling"
+   "man": "Agreeing",
+   "woman": "Agreeing"
   },
   "Animal Handling": {
    "man": "Asking",
    "woman": "Telling"
   },
   "Doctor": {
-   "man": "Telling",
-   "woman": "Asking"
+   "man": "Worried",
+   "woman": "Worried"
   },
   "Alchemy": {
    "man": "Worried",
-   "woman": "Telling"
+   "woman": "Agreeing"
   },
   "Survival": {
+   "man": "Agreeing",
+   "woman": "Agreeing"
+  },
+  "Melee: Two-handed heavy": {
+   "man": "Agreeing",
+   "woman": "Telling"
+  },
+  "Melee: Two-handed graceful": {
+   "man": "Worried",
+   "woman": "Telling"
+  },
+  "Melee: Polearm": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Melee: Weapon and shield": {
+   "man": "Agreeing",
+   "woman": "Asking"
+  },
+  "Melee: Dual wield": {
+   "man": "Agreeing",
+   "woman": "Asking"
+  },
+  "Melee: Single weapon": {
+   "man": "Telling",
+   "woman": "Agreeing"
+  },
+  "Melee: Unarmed": {
+   "man": "Telling",
+   "woman": "Agreeing"
+  },
+  "Melee: Natural weapons": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Melee: Beast form": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Melee: Unorthodox": {
+   "man": "Laughing",
+   "woman": "Agreeing"
+  },
+  "Ranged: Bow": {
+   "man": "Agreeing",
+   "woman": "Agreeing"
+  },
+  "Ranged: Crossbow": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Ranged: Throwing": {
    "man": "Telling",
    "woman": "Telling"
   },
-  "Melee": {
+  "Ranged: Firearm": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Asking",
+   "woman": "Laughing"
+  },
+  "Magic: Fire": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Magic: Frost": {
+   "man": "Agreeing",
+   "woman": "Worried"
+  },
+  "Magic: Lightning": {
    "man": "Asking",
    "woman": "Worried"
   },
-  "Ranged": {
-   "man": "Telling",
-   "woman": "Leave it to me"
+  "Magic: Dark": {
+   "man": "Agreeing",
+   "woman": "Telling"
   },
-  "Magic": {
+  "Magic: Elemental": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Magic: Blood": {
+   "man": "Telling",
+   "woman": "Worried"
+  },
+  "Magic: Unorthodox": {
+   "man": "Asking",
+   "woman": "Agreeing"
+  },
+  "Spirit: Fae": {
+   "man": "Telling",
+   "woman": "Worried"
+  },
+  "Spirit: Holy": {
+   "man": "Agreeing",
+   "woman": "Worried"
+  },
+  "Spirit: Nature": {
+   "man": "Telling",
+   "woman": "Agreeing"
+  },
+  "Spirit: Faith": {
+   "man": "Agreeing",
+   "woman": "Asking"
+  },
+  "Spirit: Draconic": {
+   "man": "Agreeing",
+   "woman": "Worried"
+  },
+  "Spirit: Animal companion": {
    "man": "Telling",
    "woman": "Telling"
   },
-  "Spirit": {
+  "Spirit: Unorthodox": {
    "man": "Telling",
-   "woman": "Worried"
+   "woman": "Telling"
   }
  },
  "Obsessive": {
@@ -448,7 +948,7 @@
   },
   "Tailoring": {
    "man": "Leave it to me",
-   "woman": "Leave it to me"
+   "woman": "Telling"
   },
   "Mining": {
    "man": "Flustered",
@@ -456,7 +956,7 @@
   },
   "Artistry": {
    "man": "Leave it to me",
-   "woman": "Leave it to me"
+   "woman": "Thinking"
   },
   "Negotiation": {
    "man": "Leave it to me",
@@ -467,7 +967,7 @@
    "woman": "Asking"
   },
   "Intimidation": {
-   "man": "Asking",
+   "man": "Angry",
    "woman": "Flustered"
   },
   "Lore": {
@@ -495,24 +995,124 @@
    "woman": "Asking"
   },
   "Survival": {
-   "man": "Pleased",
+   "man": "Leave it to me",
    "woman": "Sad"
   },
-  "Melee": {
-   "man": "Leave it to me",
-   "woman": "Angry"
+  "Melee: Two-handed heavy": {
+   "man": "Flustered",
+   "woman": "Refusing"
   },
-  "Ranged": {
-   "man": "Leave it to me",
+  "Melee: Two-handed graceful": {
+   "man": "Calling out",
+   "woman": "Asking"
+  },
+  "Melee: Polearm": {
+   "man": "Flustered",
    "woman": "Leave it to me"
   },
-  "Magic": {
+  "Melee: Weapon and shield": {
+   "man": "Calling out",
+   "woman": "Sad"
+  },
+  "Melee: Dual wield": {
    "man": "Flustered",
    "woman": "Angry"
   },
-  "Spirit": {
-   "man": "Asking",
+  "Melee: Single weapon": {
+   "man": "Flustered",
    "woman": "Flustered"
+  },
+  "Melee: Unarmed": {
+   "man": "Telling",
+   "woman": "Leave it to me"
+  },
+  "Melee: Natural weapons": {
+   "man": "Laughing",
+   "woman": "Asking"
+  },
+  "Melee: Beast form": {
+   "man": "Worried",
+   "woman": "Flustered"
+  },
+  "Melee: Unorthodox": {
+   "man": "Worried",
+   "woman": "Laughing"
+  },
+  "Ranged: Bow": {
+   "man": "Flustered",
+   "woman": "Telling"
+  },
+  "Ranged: Crossbow": {
+   "man": "Flustered",
+   "woman": "Leave it to me"
+  },
+  "Ranged: Throwing": {
+   "man": "Leave it to me",
+   "woman": "Angry"
+  },
+  "Ranged: Firearm": {
+   "man": "Calling out",
+   "woman": "Leave it to me"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Leave it to me",
+   "woman": "Worried"
+  },
+  "Magic: Fire": {
+   "man": "Asking",
+   "woman": "Angry"
+  },
+  "Magic: Frost": {
+   "man": "Angry",
+   "woman": "Telling"
+  },
+  "Magic: Lightning": {
+   "man": "Asking",
+   "woman": "Sad"
+  },
+  "Magic: Dark": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Magic: Elemental": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Magic: Blood": {
+   "man": "Flustered",
+   "woman": "Leave it to me"
+  },
+  "Magic: Unorthodox": {
+   "man": "Asking",
+   "woman": "Worried"
+  },
+  "Spirit: Fae": {
+   "man": "Annoyed",
+   "woman": "Laughing"
+  },
+  "Spirit: Holy": {
+   "man": "Surprised",
+   "woman": "Flustered"
+  },
+  "Spirit: Nature": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Faith": {
+   "man": "Calling out",
+   "woman": "Telling"
+  },
+  "Spirit: Draconic": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Spirit: Animal companion": {
+   "man": "Annoyed",
+   "woman": "Sad"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Flustered",
+   "woman": "Asking"
   }
  },
  "Still in charge": {
@@ -533,7 +1133,7 @@
    "woman": "Annoyed"
   },
   "Tailoring": {
-   "man": "Telling",
+   "man": "Annoyed",
    "woman": "Telling"
   },
   "Mining": {
@@ -546,7 +1146,7 @@
   },
   "Negotiation": {
    "man": "Leave it to me",
-   "woman": "Leave it to me"
+   "woman": "Annoyed"
   },
   "Leadership": {
    "man": "Asking",
@@ -554,19 +1154,19 @@
   },
   "Intimidation": {
    "man": "Leave it to me",
-   "woman": "Annoyed"
+   "woman": "Telling"
   },
   "Lore": {
-   "man": "Annoyed",
-   "woman": "Annoyed"
+   "man": "Asking",
+   "woman": "Asking"
   },
   "Smithing": {
    "man": "Telling",
    "woman": "Annoyed"
   },
   "Roguery": {
-   "man": "Annoyed",
-   "woman": "Refusing"
+   "man": "Telling",
+   "woman": "Telling"
   },
   "Animal Handling": {
    "man": "Telling",
@@ -578,25 +1178,125 @@
   },
   "Alchemy": {
    "man": "Telling",
-   "woman": "Refusing"
+   "woman": "Telling"
   },
   "Survival": {
    "man": "Annoyed",
    "woman": "Telling"
   },
-  "Melee": {
-   "man": "Annoyed",
+  "Melee: Two-handed heavy": {
+   "man": "Telling",
    "woman": "Telling"
   },
-  "Ranged": {
-   "man": "Annoyed",
+  "Melee: Two-handed graceful": {
+   "man": "Telling",
    "woman": "Telling"
   },
-  "Magic": {
+  "Melee: Polearm": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Weapon and shield": {
+   "man": "Telling",
+   "woman": "Leave it to me"
+  },
+  "Melee: Dual wield": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Single weapon": {
+   "man": "Laughing",
+   "woman": "Laughing"
+  },
+  "Melee: Unarmed": {
+   "man": "Annoyed",
+   "woman": "Laughing"
+  },
+  "Melee: Natural weapons": {
+   "man": "Telling",
+   "woman": "Laughing"
+  },
+  "Melee: Beast form": {
+   "man": "Laughing",
+   "woman": "Telling"
+  },
+  "Melee: Unorthodox": {
+   "man": "Annoyed",
+   "woman": "Laughing"
+  },
+  "Ranged: Bow": {
+   "man": "Annoyed",
+   "woman": "Leave it to me"
+  },
+  "Ranged: Crossbow": {
    "man": "Telling",
    "woman": "Annoyed"
   },
-  "Spirit": {
+  "Ranged: Throwing": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Ranged: Firearm": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Laughing",
+   "woman": "Laughing"
+  },
+  "Magic: Fire": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Magic: Frost": {
+   "man": "Laughing",
+   "woman": "Telling"
+  },
+  "Magic: Lightning": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Magic: Dark": {
+   "man": "Laughing",
+   "woman": "Laughing"
+  },
+  "Magic: Elemental": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Magic: Blood": {
+   "man": "Annoyed",
+   "woman": "Telling"
+  },
+  "Magic: Unorthodox": {
+   "man": "Annoyed",
+   "woman": "Telling"
+  },
+  "Spirit: Fae": {
+   "man": "Annoyed",
+   "woman": "Laughing"
+  },
+  "Spirit: Holy": {
+   "man": "Laughing",
+   "woman": "Calling out"
+  },
+  "Spirit: Nature": {
+   "man": "Refusing",
+   "woman": "Telling"
+  },
+  "Spirit: Faith": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Draconic": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Animal companion": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Unorthodox": {
    "man": "Telling",
    "woman": "Telling"
   }
@@ -611,7 +1311,7 @@
    "woman": "Asking"
   },
   "Cooking": {
-   "man": "Calling out",
+   "man": "Leave it to me",
    "woman": "Leave it to me"
   },
   "Crafting": {
@@ -648,7 +1348,7 @@
   },
   "Smithing": {
    "man": "Asking",
-   "woman": "Calling out"
+   "woman": "Leave it to me"
   },
   "Roguery": {
    "man": "Asking",
@@ -656,11 +1356,11 @@
   },
   "Animal Handling": {
    "man": "Telling",
-   "woman": "Asking"
+   "woman": "Worried"
   },
   "Doctor": {
-   "man": "Asking",
-   "woman": "Laughing"
+   "man": "Leave it to me",
+   "woman": "Telling"
   },
   "Alchemy": {
    "man": "Asking",
@@ -670,21 +1370,121 @@
    "man": "Asking",
    "woman": "Leave it to me"
   },
-  "Melee": {
-   "man": "Sighing",
-   "woman": "Asking"
-  },
-  "Ranged": {
+  "Melee: Two-handed heavy": {
    "man": "Leave it to me",
-   "woman": "Annoyed"
+   "woman": "Leave it to me"
   },
-  "Magic": {
+  "Melee: Two-handed graceful": {
    "man": "Telling",
    "woman": "Telling"
   },
-  "Spirit": {
+  "Melee: Polearm": {
    "man": "Telling",
-   "woman": "Calling out"
+   "woman": "Telling"
+  },
+  "Melee: Weapon and shield": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Melee: Dual wield": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Single weapon": {
+   "man": "Laughing",
+   "woman": "Telling"
+  },
+  "Melee: Unarmed": {
+   "man": "Telling",
+   "woman": "Leave it to me"
+  },
+  "Melee: Natural weapons": {
+   "man": "Telling",
+   "woman": "Annoyed"
+  },
+  "Melee: Beast form": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Unorthodox": {
+   "man": "Laughing",
+   "woman": "Telling"
+  },
+  "Ranged: Bow": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Ranged: Crossbow": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Ranged: Throwing": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Ranged: Firearm": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Laughing",
+   "woman": "Telling"
+  },
+  "Magic: Fire": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Magic: Frost": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Magic: Lightning": {
+   "man": "Telling",
+   "woman": "Leave it to me"
+  },
+  "Magic: Dark": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Magic: Elemental": {
+   "man": "Telling",
+   "woman": "Laughing"
+  },
+  "Magic: Blood": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Magic: Unorthodox": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Fae": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Spirit: Holy": {
+   "man": "Telling",
+   "woman": "Pleased"
+  },
+  "Spirit: Nature": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Spirit: Faith": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Spirit: Draconic": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Animal companion": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Telling",
+   "woman": "Asking"
   }
  },
  "Cheerful survivor": {
@@ -693,16 +1493,16 @@
    "woman": "Asking"
   },
   "Athletics": {
-   "man": "Asking",
-   "woman": "Asking"
+   "man": "Pleased",
+   "woman": "Leave it to me"
   },
   "Cooking": {
-   "man": "Asking",
+   "man": "Calling out",
    "woman": "Leave it to me"
   },
   "Crafting": {
    "man": "Leave it to me",
-   "woman": "Asking"
+   "woman": "Annoyed"
   },
   "Tailoring": {
    "man": "Surprised",
@@ -721,12 +1521,12 @@
    "woman": "Asking"
   },
   "Leadership": {
-   "man": "Worried",
+   "man": "Leave it to me",
    "woman": "Calling out"
   },
   "Intimidation": {
-   "man": "Asking",
-   "woman": "Laughing"
+   "man": "Worried",
+   "woman": "Leave it to me"
   },
   "Lore": {
    "man": "Asking",
@@ -737,50 +1537,150 @@
    "woman": "Asking"
   },
   "Roguery": {
-   "man": "Asking",
-   "woman": "Asking"
+   "man": "Surprised",
+   "woman": "Leave it to me"
   },
   "Animal Handling": {
-   "man": "Asking",
+   "man": "Surprised",
    "woman": "Pleased"
   },
   "Doctor": {
    "man": "Worried",
-   "woman": "Asking"
+   "woman": "Worried"
   },
   "Alchemy": {
    "man": "Pleased",
-   "woman": "Asking"
+   "woman": "Laughing"
   },
   "Survival": {
-   "man": "Asking",
+   "man": "Leave it to me",
    "woman": "Pleased"
   },
-  "Melee": {
-   "man": "Flustered",
-   "woman": "Asking"
+  "Melee: Two-handed heavy": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
   },
-  "Ranged": {
-   "man": "Pleased",
-   "woman": "Asking"
-  },
-  "Magic": {
+  "Melee: Two-handed graceful": {
    "man": "Asking",
    "woman": "Laughing"
   },
-  "Spirit": {
-   "man": "Annoyed",
+  "Melee: Polearm": {
+   "man": "Laughing",
+   "woman": "Leave it to me"
+  },
+  "Melee: Weapon and shield": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Melee: Dual wield": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Melee: Single weapon": {
+   "man": "Laughing",
+   "woman": "Asking"
+  },
+  "Melee: Unarmed": {
+   "man": "Asking",
+   "woman": "Calling out"
+  },
+  "Melee: Natural weapons": {
+   "man": "Laughing",
+   "woman": "Laughing"
+  },
+  "Melee: Beast form": {
+   "man": "Worried",
+   "woman": "Scared"
+  },
+  "Melee: Unorthodox": {
+   "man": "Laughing",
+   "woman": "Laughing"
+  },
+  "Ranged: Bow": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Ranged: Crossbow": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Ranged: Throwing": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Ranged: Firearm": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Laughing",
+   "woman": "Asking"
+  },
+  "Magic: Fire": {
+   "man": "Asking",
    "woman": "Pleased"
+  },
+  "Magic: Frost": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Magic: Lightning": {
+   "man": "Worried",
+   "woman": "Leave it to me"
+  },
+  "Magic: Dark": {
+   "man": "Laughing",
+   "woman": "Telling"
+  },
+  "Magic: Elemental": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Magic: Blood": {
+   "man": "Worried",
+   "woman": "Laughing"
+  },
+  "Magic: Unorthodox": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Spirit: Fae": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Spirit: Holy": {
+   "man": "Pleased",
+   "woman": "Pleased"
+  },
+  "Spirit: Nature": {
+   "man": "Asking",
+   "woman": "Laughing"
+  },
+  "Spirit: Faith": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Spirit: Draconic": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Spirit: Animal companion": {
+   "man": "Laughing",
+   "woman": "Asking"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Laughing",
+   "woman": "Laughing"
   }
  },
  "Charmer": {
   "Nature": {
    "man": "Calling out",
-   "woman": "Laughing"
+   "woman": "Flustered"
   },
   "Athletics": {
-   "man": "Annoyed",
-   "woman": "Leave it to me"
+   "man": "Leave it to me",
+   "woman": "Asking"
   },
   "Cooking": {
    "man": "Leave it to me",
@@ -796,22 +1696,22 @@
   },
   "Mining": {
    "man": "Leave it to me",
-   "woman": "Flustered"
+   "woman": "Asking"
   },
   "Artistry": {
    "man": "Asking",
-   "woman": "Laughing"
+   "woman": "Asking"
   },
   "Negotiation": {
    "man": "Leave it to me",
    "woman": "Laughing"
   },
   "Leadership": {
-   "man": "Leave it to me",
-   "woman": "Annoyed"
+   "man": "Asking",
+   "woman": "Asking"
   },
   "Intimidation": {
-   "man": "Flustered",
+   "man": "Pleased",
    "woman": "Laughing"
   },
   "Lore": {
@@ -819,7 +1719,7 @@
    "woman": "Laughing"
   },
   "Smithing": {
-   "man": "Annoyed",
+   "man": "Pleased",
    "woman": "Leave it to me"
   },
   "Roguery": {
@@ -832,7 +1732,7 @@
   },
   "Doctor": {
    "man": "Flustered",
-   "woman": "Leave it to me"
+   "woman": "Worried"
   },
   "Alchemy": {
    "man": "Laughing",
@@ -840,115 +1740,315 @@
   },
   "Survival": {
    "man": "Asking",
-   "woman": "Sighing"
+   "woman": "Asking"
   },
-  "Melee": {
-   "man": "Flustered",
+  "Melee: Two-handed heavy": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Melee: Two-handed graceful": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Melee: Polearm": {
+   "man": "Telling",
    "woman": "Laughing"
   },
-  "Ranged": {
+  "Melee: Weapon and shield": {
+   "man": "Worried",
+   "woman": "Leave it to me"
+  },
+  "Melee: Dual wield": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Melee: Single weapon": {
+   "man": "Laughing",
+   "woman": "Asking"
+  },
+  "Melee: Unarmed": {
+   "man": "Telling",
+   "woman": "Laughing"
+  },
+  "Melee: Natural weapons": {
+   "man": "Asking",
+   "woman": "Laughing"
+  },
+  "Melee: Beast form": {
+   "man": "Laughing",
+   "woman": "Laughing"
+  },
+  "Melee: Unorthodox": {
+   "man": "Leave it to me",
+   "woman": "Laughing"
+  },
+  "Ranged: Bow": {
+   "man": "Flustered",
+   "woman": "Leave it to me"
+  },
+  "Ranged: Crossbow": {
    "man": "Asking",
    "woman": "Leave it to me"
   },
-  "Magic": {
+  "Ranged: Throwing": {
    "man": "Asking",
-   "woman": "Annoyed"
+   "woman": "Asking"
   },
-  "Spirit": {
+  "Ranged: Firearm": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Asking",
+   "woman": "Laughing"
+  },
+  "Magic: Fire": {
+   "man": "Asking",
+   "woman": "Flustered"
+  },
+  "Magic: Frost": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Magic: Lightning": {
+   "man": "Laughing",
+   "woman": "Asking"
+  },
+  "Magic: Dark": {
    "man": "Telling",
+   "woman": "Telling"
+  },
+  "Magic: Elemental": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Magic: Blood": {
+   "man": "Asking",
+   "woman": "Worried"
+  },
+  "Magic: Unorthodox": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Spirit: Fae": {
+   "man": "Asking",
+   "woman": "Laughing"
+  },
+  "Spirit: Holy": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Spirit: Nature": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Spirit: Faith": {
+   "man": "Laughing",
+   "woman": "Laughing"
+  },
+  "Spirit: Draconic": {
+   "man": "Flustered",
+   "woman": "Laughing"
+  },
+  "Spirit: Animal companion": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Laughing",
    "woman": "Asking"
   }
  },
  "Schemer": {
   "Nature": {
-   "man": "Leave it to me",
-   "woman": "Asking"
+   "man": "Thinking",
+   "woman": "Leave it to me"
   },
   "Athletics": {
    "man": "Leave it to me",
    "woman": "Leave it to me"
   },
   "Cooking": {
-   "man": "Asking",
-   "woman": "Asking"
+   "man": "Thinking",
+   "woman": "Pleased"
   },
   "Crafting": {
    "man": "Leave it to me",
-   "woman": "Asking"
+   "woman": "Leave it to me"
   },
   "Tailoring": {
-   "man": "Asking",
-   "woman": "Asking"
+   "man": "Leave it to me",
+   "woman": "Thinking"
   },
   "Mining": {
-   "man": "Asking",
+   "man": "Thinking",
    "woman": "Thinking"
   },
   "Artistry": {
    "man": "Calling out",
-   "woman": "Asking"
+   "woman": "Leave it to me"
   },
   "Negotiation": {
-   "man": "Leave it to me",
-   "woman": "Asking"
+   "man": "Thinking",
+   "woman": "Thinking"
   },
   "Leadership": {
-   "man": "Asking",
-   "woman": "Asking"
+   "man": "Thinking",
+   "woman": "Thinking"
   },
   "Intimidation": {
-   "man": "Surprised",
-   "woman": "Asking"
+   "man": "Thinking",
+   "woman": "Laughing"
   },
   "Lore": {
-   "man": "Asking",
-   "woman": "Asking"
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
   },
   "Smithing": {
-   "man": "Asking",
-   "woman": "Asking"
+   "man": "Leave it to me",
+   "woman": "Thinking"
   },
   "Roguery": {
    "man": "Calling out",
-   "woman": "Asking"
+   "woman": "Thinking"
   },
   "Animal Handling": {
-   "man": "Asking",
-   "woman": "Asking"
+   "man": "Thinking",
+   "woman": "Thinking"
   },
   "Doctor": {
    "man": "Worried",
-   "woman": "Asking"
+   "woman": "Thinking"
   },
   "Alchemy": {
-   "man": "Asking",
-   "woman": "Asking"
+   "man": "Laughing",
+   "woman": "Thinking"
   },
   "Survival": {
+   "man": "Thinking",
+   "woman": "Leave it to me"
+  },
+  "Melee: Two-handed heavy": {
+   "man": "Laughing",
+   "woman": "Laughing"
+  },
+  "Melee: Two-handed graceful": {
+   "man": "Thinking",
+   "woman": "Laughing"
+  },
+  "Melee: Polearm": {
+   "man": "Thinking",
+   "woman": "Thinking"
+  },
+  "Melee: Weapon and shield": {
+   "man": "Thinking",
+   "woman": "Leave it to me"
+  },
+  "Melee: Dual wield": {
    "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Melee: Single weapon": {
+   "man": "Thinking",
+   "woman": "Thinking"
+  },
+  "Melee: Unarmed": {
+   "man": "Thinking",
+   "woman": "Laughing"
+  },
+  "Melee: Natural weapons": {
+   "man": "Thinking",
+   "woman": "Thinking"
+  },
+  "Melee: Beast form": {
+   "man": "Worried",
+   "woman": "Laughing"
+  },
+  "Melee: Unorthodox": {
+   "man": "Annoyed",
+   "woman": "Laughing"
+  },
+  "Ranged: Bow": {
+   "man": "Thinking",
+   "woman": "Thinking"
+  },
+  "Ranged: Crossbow": {
+   "man": "Worried",
+   "woman": "Thinking"
+  },
+  "Ranged: Throwing": {
+   "man": "Leave it to me",
+   "woman": "Laughing"
+  },
+  "Ranged: Firearm": {
+   "man": "Thinking",
+   "woman": "Thinking"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Laughing",
+   "woman": "Thinking"
+  },
+  "Magic: Fire": {
+   "man": "Leave it to me",
+   "woman": "Thinking"
+  },
+  "Magic: Frost": {
+   "man": "Leave it to me",
+   "woman": "Laughing"
+  },
+  "Magic: Lightning": {
+   "man": "Leave it to me",
+   "woman": "Pleased"
+  },
+  "Magic: Dark": {
+   "man": "Thinking",
+   "woman": "Thinking"
+  },
+  "Magic: Elemental": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Magic: Blood": {
+   "man": "Thinking",
+   "woman": "Thinking"
+  },
+  "Magic: Unorthodox": {
+   "man": "Laughing",
+   "woman": "Thinking"
+  },
+  "Spirit: Fae": {
+   "man": "Thinking",
+   "woman": "Laughing"
+  },
+  "Spirit: Holy": {
+   "man": "Thinking",
+   "woman": "Thinking"
+  },
+  "Spirit: Nature": {
+   "man": "Thinking",
    "woman": "Asking"
   },
-  "Melee": {
-   "man": "Asking",
+  "Spirit: Faith": {
+   "man": "Thinking",
+   "woman": "Thinking"
+  },
+  "Spirit: Draconic": {
+   "man": "Thinking",
    "woman": "Asking"
   },
-  "Ranged": {
+  "Spirit: Animal companion": {
    "man": "Asking",
-   "woman": "Asking"
+   "woman": "Worried"
   },
-  "Magic": {
-   "man": "Asking",
-   "woman": "Asking"
-  },
-  "Spirit": {
-   "man": "Asking",
-   "woman": "Asking"
+  "Spirit: Unorthodox": {
+   "man": "Thinking",
+   "woman": "Thinking"
   }
  },
  "Enduring": {
   "Nature": {
-   "man": "Telling",
-   "woman": "Sighing"
+   "man": "Leave it to me",
+   "woman": "Telling"
   },
   "Athletics": {
    "man": "Leave it to me",
@@ -964,27 +2064,27 @@
   },
   "Tailoring": {
    "man": "Telling",
-   "woman": "Agreeing"
+   "woman": "Leave it to me"
   },
   "Mining": {
-   "man": "Leave it to me",
+   "man": "Telling",
    "woman": "Telling"
   },
   "Artistry": {
    "man": "Telling",
-   "woman": "Leave it to me"
+   "woman": "Agreeing"
   },
   "Negotiation": {
-   "man": "Leave it to me",
+   "man": "Agreeing",
    "woman": "Telling"
   },
   "Leadership": {
-   "man": "Telling",
+   "man": "Leave it to me",
    "woman": "Telling"
   },
   "Intimidation": {
-   "man": "Agreeing",
-   "woman": "Telling"
+   "man": "Telling",
+   "woman": "Agreeing"
   },
   "Lore": {
    "man": "Telling",
@@ -992,7 +2092,7 @@
   },
   "Smithing": {
    "man": "Telling",
-   "woman": "Sad"
+   "woman": "Annoyed"
   },
   "Roguery": {
    "man": "Telling",
@@ -1003,7 +2103,7 @@
    "woman": "Telling"
   },
   "Doctor": {
-   "man": "Telling",
+   "man": "Leave it to me",
    "woman": "Telling"
   },
   "Alchemy": {
@@ -1014,21 +2114,121 @@
    "man": "Telling",
    "woman": "Telling"
   },
-  "Melee": {
+  "Melee: Two-handed heavy": {
    "man": "Telling",
    "woman": "Telling"
   },
-  "Ranged": {
+  "Melee: Two-handed graceful": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Polearm": {
+   "man": "Telling",
+   "woman": "Leave it to me"
+  },
+  "Melee: Weapon and shield": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Dual wield": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Single weapon": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Unarmed": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Natural weapons": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Beast form": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Unorthodox": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Ranged: Bow": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Ranged: Crossbow": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Ranged: Throwing": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Ranged: Firearm": {
+   "man": "Agreeing",
+   "woman": "Telling"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Magic: Fire": {
    "man": "Leave it to me",
    "woman": "Telling"
   },
-  "Magic": {
+  "Magic: Frost": {
    "man": "Telling",
    "woman": "Telling"
   },
-  "Spirit": {
+  "Magic: Lightning": {
    "man": "Telling",
    "woman": "Telling"
+  },
+  "Magic: Dark": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Magic: Elemental": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Magic: Blood": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Magic: Unorthodox": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Fae": {
+   "man": "Telling",
+   "woman": "Annoyed"
+  },
+  "Spirit: Holy": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Spirit: Nature": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Faith": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Draconic": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Animal companion": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Telling",
+   "woman": "Sad"
   }
  },
  "Protector": {
@@ -1049,7 +2249,7 @@
    "woman": "Asking"
   },
   "Tailoring": {
-   "man": "Leave it to me",
+   "man": "Worried",
    "woman": "Asking"
   },
   "Mining": {
@@ -1074,14 +2274,14 @@
   },
   "Lore": {
    "man": "Leave it to me",
-   "woman": "Asking"
+   "woman": "Angry"
   },
   "Smithing": {
    "man": "Leave it to me",
    "woman": "Leave it to me"
   },
   "Roguery": {
-   "man": "Asking",
+   "man": "Leave it to me",
    "woman": "Leave it to me"
   },
   "Animal Handling": {
@@ -1094,45 +2294,145 @@
   },
   "Alchemy": {
    "man": "Leave it to me",
-   "woman": "Leave it to me"
+   "woman": "Telling"
   },
   "Survival": {
    "man": "Asking",
    "woman": "Leave it to me"
   },
-  "Melee": {
-   "man": "Angry",
+  "Melee: Two-handed heavy": {
+   "man": "Leave it to me",
    "woman": "Asking"
   },
-  "Ranged": {
+  "Melee: Two-handed graceful": {
    "man": "Leave it to me",
    "woman": "Leave it to me"
   },
-  "Magic": {
-   "man": "Refusing",
+  "Melee: Polearm": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Melee: Weapon and shield": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Melee: Dual wield": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Melee: Single weapon": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Melee: Unarmed": {
+   "man": "Leave it to me",
    "woman": "Asking"
   },
-  "Spirit": {
+  "Melee: Natural weapons": {
+   "man": "Worried",
+   "woman": "Leave it to me"
+  },
+  "Melee: Beast form": {
+   "man": "Worried",
+   "woman": "Telling"
+  },
+  "Melee: Unorthodox": {
+   "man": "Annoyed",
+   "woman": "Telling"
+  },
+  "Ranged: Bow": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Ranged: Crossbow": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Ranged: Throwing": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Ranged: Firearm": {
+   "man": "Worried",
+   "woman": "Leave it to me"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Laughing",
+   "woman": "Laughing"
+  },
+  "Magic: Fire": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Magic: Frost": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Magic: Lightning": {
+   "man": "Leave it to me",
+   "woman": "Agreeing"
+  },
+  "Magic: Dark": {
    "man": "Telling",
    "woman": "Asking"
+  },
+  "Magic: Elemental": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Magic: Blood": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Magic: Unorthodox": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Spirit: Fae": {
+   "man": "Telling",
+   "woman": "Worried"
+  },
+  "Spirit: Holy": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Spirit: Nature": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Spirit: Faith": {
+   "man": "Telling",
+   "woman": "Refusing"
+  },
+  "Spirit: Draconic": {
+   "man": "Telling",
+   "woman": "Angry"
+  },
+  "Spirit: Animal companion": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Worried",
+   "woman": "Laughing"
   }
  },
  "Snitch": {
   "Nature": {
    "man": "Pleased",
-   "woman": "Annoyed"
+   "woman": "Angry"
   },
   "Athletics": {
-   "man": "Worried",
+   "man": "Surprised",
    "woman": "Leave it to me"
   },
   "Cooking": {
-   "man": "Refusing",
+   "man": "Annoyed",
    "woman": "Leave it to me"
   },
   "Crafting": {
    "man": "Refusing",
-   "woman": "Flustered"
+   "woman": "Refusing"
   },
   "Tailoring": {
    "man": "Asking",
@@ -1147,8 +2447,8 @@
    "woman": "Leave it to me"
   },
   "Negotiation": {
-   "man": "Worried",
-   "woman": "Leave it to me"
+   "man": "Asking",
+   "woman": "Telling"
   },
   "Leadership": {
    "man": "Leave it to me",
@@ -1159,16 +2459,16 @@
    "woman": "Worried"
   },
   "Lore": {
-   "man": "Pleased",
-   "woman": "Annoyed"
+   "man": "Telling",
+   "woman": "Telling"
   },
   "Smithing": {
    "man": "Refusing",
-   "woman": "Annoyed"
+   "woman": "Refusing"
   },
   "Roguery": {
-   "man": "Asking",
-   "woman": "Laughing"
+   "man": "Refusing",
+   "woman": "Telling"
   },
   "Animal Handling": {
    "man": "Refusing",
@@ -1176,7 +2476,7 @@
   },
   "Doctor": {
    "man": "Pleased",
-   "woman": "Pleased"
+   "woman": "Telling"
   },
   "Alchemy": {
    "man": "Refusing",
@@ -1186,38 +2486,138 @@
    "man": "Asking",
    "woman": "Leave it to me"
   },
-  "Melee": {
-   "man": "Annoyed",
+  "Melee: Two-handed heavy": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Melee: Two-handed graceful": {
+   "man": "Angry",
+   "woman": "Annoyed"
+  },
+  "Melee: Polearm": {
+   "man": "Angry",
+   "woman": "Telling"
+  },
+  "Melee: Weapon and shield": {
+   "man": "Refusing",
+   "woman": "Angry"
+  },
+  "Melee: Dual wield": {
+   "man": "Telling",
    "woman": "Refusing"
   },
-  "Ranged": {
+  "Melee: Single weapon": {
+   "man": "Annoyed",
+   "woman": "Telling"
+  },
+  "Melee: Unarmed": {
+   "man": "Refusing",
+   "woman": "Refusing"
+  },
+  "Melee: Natural weapons": {
+   "man": "Refusing",
+   "woman": "Annoyed"
+  },
+  "Melee: Beast form": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Melee: Unorthodox": {
+   "man": "Annoyed",
+   "woman": "Angry"
+  },
+  "Ranged: Bow": {
+   "man": "Refusing",
+   "woman": "Refusing"
+  },
+  "Ranged: Crossbow": {
+   "man": "Refusing",
+   "woman": "Refusing"
+  },
+  "Ranged: Throwing": {
+   "man": "Refusing",
+   "woman": "Refusing"
+  },
+  "Ranged: Firearm": {
+   "man": "Angry",
+   "woman": "Refusing"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Asking",
+   "woman": "Angry"
+  },
+  "Magic: Fire": {
+   "man": "Asking",
+   "woman": "Refusing"
+  },
+  "Magic: Frost": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Magic: Lightning": {
    "man": "Pleased",
    "woman": "Annoyed"
   },
-  "Magic": {
-   "man": "Refusing",
-   "woman": "Leave it to me"
+  "Magic: Dark": {
+   "man": "Asking",
+   "woman": "Telling"
   },
-  "Spirit": {
+  "Magic: Elemental": {
+   "man": "Refusing",
+   "woman": "Laughing"
+  },
+  "Magic: Blood": {
    "man": "Telling",
-   "woman": "Pleased"
+   "woman": "Annoyed"
+  },
+  "Magic: Unorthodox": {
+   "man": "Angry",
+   "woman": "Angry"
+  },
+  "Spirit: Fae": {
+   "man": "Refusing",
+   "woman": "Laughing"
+  },
+  "Spirit: Holy": {
+   "man": "Telling",
+   "woman": "Angry"
+  },
+  "Spirit: Nature": {
+   "man": "Telling",
+   "woman": "Annoyed"
+  },
+  "Spirit: Faith": {
+   "man": "Refusing",
+   "woman": "Angry"
+  },
+  "Spirit: Draconic": {
+   "man": "Pleased",
+   "woman": "Refusing"
+  },
+  "Spirit: Animal companion": {
+   "man": "Refusing",
+   "woman": "Annoyed"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Telling",
+   "woman": "Angry"
   }
  },
  "Resigned": {
   "Nature": {
-   "man": "Agreeing",
-   "woman": "Telling"
+   "man": "Telling",
+   "woman": "Sighing"
   },
   "Athletics": {
-   "man": "Asking",
+   "man": "Sighing",
    "woman": "Sighing"
   },
   "Cooking": {
-   "man": "Agreeing",
+   "man": "Telling",
    "woman": "Sighing"
   },
   "Crafting": {
-   "man": "Agreeing",
+   "man": "Telling",
    "woman": "Telling"
   },
   "Tailoring": {
@@ -1226,14 +2626,14 @@
   },
   "Mining": {
    "man": "Agreeing",
-   "woman": "Thinking"
+   "woman": "Telling"
   },
   "Artistry": {
    "man": "Telling",
-   "woman": "Sighing"
+   "woman": "Telling"
   },
   "Negotiation": {
-   "man": "Agreeing",
+   "man": "Telling",
    "woman": "Telling"
   },
   "Leadership": {
@@ -1241,8 +2641,8 @@
    "woman": "Asking"
   },
   "Intimidation": {
-   "man": "Sighing",
-   "woman": "Agreeing"
+   "man": "Sad",
+   "woman": "Telling"
   },
   "Lore": {
    "man": "Agreeing",
@@ -1257,49 +2657,149 @@
    "woman": "Sighing"
   },
   "Animal Handling": {
-   "man": "Agreeing",
+   "man": "Telling",
    "woman": "Asking"
   },
   "Doctor": {
-   "man": "Worried",
+   "man": "Telling",
    "woman": "Asking"
   },
   "Alchemy": {
-   "man": "Worried",
+   "man": "Telling",
    "woman": "Telling"
   },
   "Survival": {
    "man": "Sad",
    "woman": "Sighing"
   },
-  "Melee": {
-   "man": "Sad",
-   "woman": "Sighing"
+  "Melee: Two-handed heavy": {
+   "man": "Telling",
+   "woman": "Telling"
   },
-  "Ranged": {
+  "Melee: Two-handed graceful": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Polearm": {
    "man": "Sighing",
+   "woman": "Telling"
+  },
+  "Melee: Weapon and shield": {
+   "man": "Telling",
    "woman": "Sighing"
   },
-  "Magic": {
+  "Melee: Dual wield": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Single weapon": {
+   "man": "Sad",
+   "woman": "Telling"
+  },
+  "Melee: Unarmed": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Natural weapons": {
+   "man": "Telling",
+   "woman": "Sighing"
+  },
+  "Melee: Beast form": {
+   "man": "Sighing",
+   "woman": "Worried"
+  },
+  "Melee: Unorthodox": {
+   "man": "Sighing",
+   "woman": "Telling"
+  },
+  "Ranged: Bow": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Ranged: Crossbow": {
+   "man": "Telling",
+   "woman": "Sighing"
+  },
+  "Ranged: Throwing": {
+   "man": "Sighing",
+   "woman": "Telling"
+  },
+  "Ranged: Firearm": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Telling",
+   "woman": "Laughing"
+  },
+  "Magic: Fire": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Magic: Frost": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Magic: Lightning": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Magic: Dark": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Magic: Elemental": {
+   "man": "Telling",
+   "woman": "Sighing"
+  },
+  "Magic: Blood": {
+   "man": "Telling",
+   "woman": "Sighing"
+  },
+  "Magic: Unorthodox": {
+   "man": "Telling",
+   "woman": "Sad"
+  },
+  "Spirit: Fae": {
    "man": "Asking",
    "woman": "Telling"
   },
-  "Spirit": {
-   "man": "Sighing",
+  "Spirit: Holy": {
+   "man": "Thinking",
+   "woman": "Telling"
+  },
+  "Spirit: Nature": {
+   "man": "Telling",
+   "woman": "Sad"
+  },
+  "Spirit: Faith": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Draconic": {
+   "man": "Telling",
    "woman": "Sighing"
+  },
+  "Spirit: Animal companion": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Telling",
+   "woman": "Telling"
   }
  },
  "Earnest worker": {
   "Nature": {
-   "man": "Worried",
+   "man": "Asking",
    "woman": "Leave it to me"
   },
   "Athletics": {
-   "man": "Leave it to me",
+   "man": "Asking",
    "woman": "Leave it to me"
   },
   "Cooking": {
-   "man": "Leave it to me",
+   "man": "Asking",
    "woman": "Worried"
   },
   "Crafting": {
@@ -1311,8 +2811,8 @@
    "woman": "Leave it to me"
   },
   "Mining": {
-   "man": "Leave it to me",
-   "woman": "Sad"
+   "man": "Asking",
+   "woman": "Sighing"
   },
   "Artistry": {
    "man": "Sad",
@@ -1324,15 +2824,15 @@
   },
   "Leadership": {
    "man": "Worried",
-   "woman": "Leave it to me"
+   "woman": "Asking"
   },
   "Intimidation": {
-   "man": "Leave it to me",
-   "woman": "Leave it to me"
+   "man": "Pleased",
+   "woman": "Pleased"
   },
   "Lore": {
    "man": "Worried",
-   "woman": "Leave it to me"
+   "woman": "Asking"
   },
   "Smithing": {
    "man": "Worried",
@@ -1344,10 +2844,10 @@
   },
   "Animal Handling": {
    "man": "Worried",
-   "woman": "Leave it to me"
+   "woman": "Asking"
   },
   "Doctor": {
-   "man": "Leave it to me",
+   "man": "Asking",
    "woman": "Worried"
   },
   "Alchemy": {
@@ -1355,23 +2855,123 @@
    "woman": "Leave it to me"
   },
   "Survival": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Melee: Two-handed heavy": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Melee: Two-handed graceful": {
+   "man": "Sighing",
+   "woman": "Pleased"
+  },
+  "Melee: Polearm": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Melee: Weapon and shield": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Melee: Dual wield": {
+   "man": "Telling",
+   "woman": "Leave it to me"
+  },
+  "Melee: Single weapon": {
    "man": "Worried",
    "woman": "Leave it to me"
   },
-  "Melee": {
+  "Melee: Unarmed": {
    "man": "Leave it to me",
-   "woman": "Sad"
+   "woman": "Asking"
   },
-  "Ranged": {
-   "man": "Sad",
+  "Melee: Natural weapons": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Melee: Beast form": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Melee: Unorthodox": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Ranged: Bow": {
+   "man": "Sighing",
+   "woman": "Asking"
+  },
+  "Ranged: Crossbow": {
+   "man": "Telling",
+   "woman": "Sighing"
+  },
+  "Ranged: Throwing": {
+   "man": "Telling",
+   "woman": "Worried"
+  },
+  "Ranged: Firearm": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Magic: Fire": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Magic: Frost": {
+   "man": "Telling",
+   "woman": "Worried"
+  },
+  "Magic: Lightning": {
+   "man": "Worried",
+   "woman": "Asking"
+  },
+  "Magic: Dark": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Magic: Elemental": {
+   "man": "Telling",
+   "woman": "Sighing"
+  },
+  "Magic: Blood": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Magic: Unorthodox": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Spirit: Fae": {
+   "man": "Worried",
+   "woman": "Asking"
+  },
+  "Spirit: Holy": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Spirit: Nature": {
+   "man": "Worried",
+   "woman": "Asking"
+  },
+  "Spirit: Faith": {
+   "man": "Worried",
    "woman": "Leave it to me"
   },
-  "Magic": {
-   "man": "Leave it to me",
-   "woman": "Leave it to me"
+  "Spirit: Draconic": {
+   "man": "Telling",
+   "woman": "Telling"
   },
-  "Spirit": {
-   "man": "Sad",
+  "Spirit: Animal companion": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Telling",
    "woman": "Worried"
   }
  },
@@ -1382,30 +2982,30 @@
   },
   "Athletics": {
    "man": "Leave it to me",
-   "woman": "Surprised"
+   "woman": "Sad"
   },
   "Cooking": {
-   "man": "Flustered",
+   "man": "Asking",
    "woman": "Asking"
   },
   "Crafting": {
-   "man": "Telling",
-   "woman": "Leave it to me"
+   "man": "Annoyed",
+   "woman": "Calling out"
   },
   "Tailoring": {
    "man": "Calling out",
-   "woman": "Telling"
+   "woman": "Thankful"
   },
   "Mining": {
-   "man": "Telling",
+   "man": "Pleased",
    "woman": "Surprised"
   },
   "Artistry": {
    "man": "Asking",
-   "woman": "Calling out"
+   "woman": "Pleased"
   },
   "Negotiation": {
-   "man": "Asking",
+   "man": "Calling out",
    "woman": "Worried"
   },
   "Leadership": {
@@ -1417,16 +3017,16 @@
    "woman": "Worried"
   },
   "Lore": {
-   "man": "Telling",
+   "man": "Leave it to me",
    "woman": "Asking"
   },
   "Smithing": {
    "man": "Asking",
-   "woman": "Telling"
+   "woman": "Pleased"
   },
   "Roguery": {
-   "man": "Telling",
-   "woman": "Sad"
+   "man": "Annoyed",
+   "woman": "Worried"
   },
   "Animal Handling": {
    "man": "Asking",
@@ -1434,31 +3034,131 @@
   },
   "Doctor": {
    "man": "Worried",
-   "woman": "Thankful"
+   "woman": "Worried"
   },
   "Alchemy": {
    "man": "Asking",
    "woman": "Worried"
   },
   "Survival": {
+   "man": "Pleased",
+   "woman": "Worried"
+  },
+  "Melee: Two-handed heavy": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Melee: Two-handed graceful": {
+   "man": "Calling out",
+   "woman": "Laughing"
+  },
+  "Melee: Polearm": {
+   "man": "Leave it to me",
+   "woman": "Laughing"
+  },
+  "Melee: Weapon and shield": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Melee: Dual wield": {
+   "man": "Leave it to me",
+   "woman": "Sad"
+  },
+  "Melee: Single weapon": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Melee: Unarmed": {
+   "man": "Worried",
+   "woman": "Laughing"
+  },
+  "Melee: Natural weapons": {
+   "man": "Laughing",
+   "woman": "Leave it to me"
+  },
+  "Melee: Beast form": {
+   "man": "Worried",
+   "woman": "Annoyed"
+  },
+  "Melee: Unorthodox": {
+   "man": "Laughing",
+   "woman": "Laughing"
+  },
+  "Ranged: Bow": {
+   "man": "Pleased",
+   "woman": "Calling out"
+  },
+  "Ranged: Crossbow": {
+   "man": "Pleased",
+   "woman": "Pleased"
+  },
+  "Ranged: Throwing": {
+   "man": "Pleased",
+   "woman": "Pleased"
+  },
+  "Ranged: Firearm": {
+   "man": "Worried",
+   "woman": "Leave it to me"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Annoyed",
+   "woman": "Flustered"
+  },
+  "Magic: Fire": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Magic: Frost": {
+   "man": "Asking",
+   "woman": "Laughing"
+  },
+  "Magic: Lightning": {
+   "man": "Worried",
+   "woman": "Pleased"
+  },
+  "Magic: Dark": {
    "man": "Telling",
    "woman": "Worried"
   },
-  "Melee": {
-   "man": "Leave it to me",
+  "Magic: Elemental": {
+   "man": "Telling",
    "woman": "Asking"
   },
-  "Ranged": {
+  "Magic: Blood": {
    "man": "Telling",
-   "woman": "Calling out"
+   "woman": "Worried"
   },
-  "Magic": {
-   "man": "Telling",
-   "woman": "Surprised"
+  "Magic: Unorthodox": {
+   "man": "Pleased",
+   "woman": "Asking"
   },
-  "Spirit": {
-   "man": "Telling",
+  "Spirit: Fae": {
+   "man": "Asking",
    "woman": "Telling"
+  },
+  "Spirit: Holy": {
+   "man": "Telling",
+   "woman": "Leave it to me"
+  },
+  "Spirit: Nature": {
+   "man": "Pleased",
+   "woman": "Worried"
+  },
+  "Spirit: Faith": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Spirit: Draconic": {
+   "man": "Worried",
+   "woman": "Telling"
+  },
+  "Spirit: Animal companion": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Annoyed",
+   "woman": "Surprised"
   }
  },
  "Dramatic": {
@@ -1479,7 +3179,7 @@
    "woman": "Sad"
   },
   "Tailoring": {
-   "man": "Annoyed",
+   "man": "Asking",
    "woman": "Sad"
   },
   "Mining": {
@@ -1508,14 +3208,14 @@
   },
   "Smithing": {
    "man": "Sad",
-   "woman": "Sighing"
+   "woman": "Annoyed"
   },
   "Roguery": {
    "man": "Worried",
    "woman": "Asking"
   },
   "Animal Handling": {
-   "man": "Pleased",
+   "man": "Annoyed",
    "woman": "Worried"
   },
   "Doctor": {
@@ -1530,46 +3230,146 @@
    "man": "Angry",
    "woman": "Sad"
   },
-  "Melee": {
-   "man": "Attacking",
+  "Melee: Two-handed heavy": {
+   "man": "Pleased",
    "woman": "Pleased"
   },
-  "Ranged": {
+  "Melee: Two-handed graceful": {
+   "man": "Annoyed",
+   "woman": "Laughing"
+  },
+  "Melee: Polearm": {
+   "man": "Refusing",
+   "woman": "Annoyed"
+  },
+  "Melee: Weapon and shield": {
+   "man": "Annoyed",
+   "woman": "Annoyed"
+  },
+  "Melee: Dual wield": {
+   "man": "Flustered",
+   "woman": "Pleased"
+  },
+  "Melee: Single weapon": {
+   "man": "Laughing",
+   "woman": "Leave it to me"
+  },
+  "Melee: Unarmed": {
+   "man": "Laughing",
+   "woman": "Laughing"
+  },
+  "Melee: Natural weapons": {
    "man": "Leave it to me",
    "woman": "Laughing"
   },
-  "Magic": {
-   "man": "Annoyed",
-   "woman": "Attacking"
-  },
-  "Spirit": {
-   "man": "Worried",
+  "Melee: Beast form": {
+   "man": "Angry",
    "woman": "Worried"
+  },
+  "Melee: Unorthodox": {
+   "man": "Laughing",
+   "woman": "Pleased"
+  },
+  "Ranged: Bow": {
+   "man": "Leave it to me",
+   "woman": "Sad"
+  },
+  "Ranged: Crossbow": {
+   "man": "Annoyed",
+   "woman": "Asking"
+  },
+  "Ranged: Throwing": {
+   "man": "Leave it to me",
+   "woman": "Laughing"
+  },
+  "Ranged: Firearm": {
+   "man": "Annoyed",
+   "woman": "Laughing"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Laughing",
+   "woman": "Laughing"
+  },
+  "Magic: Fire": {
+   "man": "Angry",
+   "woman": "Asking"
+  },
+  "Magic: Frost": {
+   "man": "Asking",
+   "woman": "Annoyed"
+  },
+  "Magic: Lightning": {
+   "man": "Asking",
+   "woman": "Worried"
+  },
+  "Magic: Dark": {
+   "man": "Laughing",
+   "woman": "Laughing"
+  },
+  "Magic: Elemental": {
+   "man": "Annoyed",
+   "woman": "Flustered"
+  },
+  "Magic: Blood": {
+   "man": "Pleased",
+   "woman": "Sighing"
+  },
+  "Magic: Unorthodox": {
+   "man": "Leave it to me",
+   "woman": "Laughing"
+  },
+  "Spirit: Fae": {
+   "man": "Worried",
+   "woman": "Sighing"
+  },
+  "Spirit: Holy": {
+   "man": "Calling out",
+   "woman": "Laughing"
+  },
+  "Spirit: Nature": {
+   "man": "Laughing",
+   "woman": "Laughing"
+  },
+  "Spirit: Faith": {
+   "man": "Asking",
+   "woman": "Laughing"
+  },
+  "Spirit: Draconic": {
+   "man": "Annoyed",
+   "woman": "Annoyed"
+  },
+  "Spirit: Animal companion": {
+   "man": "Annoyed",
+   "woman": "Angry"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Laughing",
+   "woman": "Laughing"
   }
  },
  "Cold": {
   "Nature": {
-   "man": "Telling",
+   "man": "Annoyed",
    "woman": "Leave it to me"
   },
   "Athletics": {
    "man": "Leave it to me",
-   "woman": "Telling"
+   "woman": "Annoyed"
   },
   "Cooking": {
    "man": "Leave it to me",
-   "woman": "Leave it to me"
+   "woman": "Annoyed"
   },
   "Crafting": {
    "man": "Telling",
    "woman": "Thinking"
   },
   "Tailoring": {
-   "man": "Telling",
-   "woman": "Telling"
+   "man": "Annoyed",
+   "woman": "Annoyed"
   },
   "Mining": {
-   "man": "Telling",
+   "man": "Sighing",
    "woman": "Leave it to me"
   },
   "Artistry": {
@@ -1577,11 +3377,11 @@
    "woman": "Refusing"
   },
   "Negotiation": {
-   "man": "Telling",
+   "man": "Annoyed",
    "woman": "Leave it to me"
   },
   "Leadership": {
-   "man": "Annoyed",
+   "man": "Sad",
    "woman": "Sad"
   },
   "Intimidation": {
@@ -1589,19 +3389,19 @@
    "woman": "Telling"
   },
   "Lore": {
-   "man": "Telling",
+   "man": "Annoyed",
    "woman": "Telling"
   },
   "Smithing": {
-   "man": "Telling",
+   "man": "Annoyed",
    "woman": "Telling"
   },
   "Roguery": {
-   "man": "Telling",
+   "man": "Annoyed",
    "woman": "Laughing"
   },
   "Animal Handling": {
-   "man": "Leave it to me",
+   "man": "Refusing",
    "woman": "Telling"
   },
   "Doctor": {
@@ -1609,28 +3409,128 @@
    "woman": "Telling"
   },
   "Alchemy": {
-   "man": "Telling",
+   "man": "Worried",
    "woman": "Annoyed"
   },
   "Survival": {
    "man": "Telling",
    "woman": "Sad"
   },
-  "Melee": {
+  "Melee: Two-handed heavy": {
+   "man": "Telling",
+   "woman": "Leave it to me"
+  },
+  "Melee: Two-handed graceful": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Polearm": {
+   "man": "Telling",
+   "woman": "Angry"
+  },
+  "Melee: Weapon and shield": {
    "man": "Leave it to me",
    "woman": "Leave it to me"
   },
-  "Ranged": {
-   "man": "Annoyed",
-   "woman": "Asking"
+  "Melee: Dual wield": {
+   "man": "Leave it to me",
+   "woman": "Attacking"
   },
-  "Magic": {
-   "man": "Telling",
-   "woman": "Refusing"
-  },
-  "Spirit": {
+  "Melee: Single weapon": {
    "man": "Telling",
    "woman": "Telling"
+  },
+  "Melee: Unarmed": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Melee: Natural weapons": {
+   "man": "Leave it to me",
+   "woman": "Angry"
+  },
+  "Melee: Beast form": {
+   "man": "Worried",
+   "woman": "Sad"
+  },
+  "Melee: Unorthodox": {
+   "man": "Annoyed",
+   "woman": "Annoyed"
+  },
+  "Ranged: Bow": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Ranged: Crossbow": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Ranged: Throwing": {
+   "man": "Annoyed",
+   "woman": "Telling"
+  },
+  "Ranged: Firearm": {
+   "man": "Telling",
+   "woman": "Worried"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Magic: Fire": {
+   "man": "Telling",
+   "woman": "Attacking"
+  },
+  "Magic: Frost": {
+   "man": "Annoyed",
+   "woman": "Telling"
+  },
+  "Magic: Lightning": {
+   "man": "Worried",
+   "woman": "Telling"
+  },
+  "Magic: Dark": {
+   "man": "Annoyed",
+   "woman": "Telling"
+  },
+  "Magic: Elemental": {
+   "man": "Annoyed",
+   "woman": "Sad"
+  },
+  "Magic: Blood": {
+   "man": "Annoyed",
+   "woman": "Worried"
+  },
+  "Magic: Unorthodox": {
+   "man": "Annoyed",
+   "woman": "Annoyed"
+  },
+  "Spirit: Fae": {
+   "man": "Annoyed",
+   "woman": "Annoyed"
+  },
+  "Spirit: Holy": {
+   "man": "Refusing",
+   "woman": "Telling"
+  },
+  "Spirit: Nature": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Spirit: Faith": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Draconic": {
+   "man": "Telling",
+   "woman": "Angry"
+  },
+  "Spirit: Animal companion": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Annoyed",
+   "woman": "Refusing"
   }
  },
  "Fearful": {
@@ -1640,7 +3540,7 @@
   },
   "Athletics": {
    "man": "Scared",
-   "woman": "Agreeing"
+   "woman": "Worried"
   },
   "Cooking": {
    "man": "Worried",
@@ -1672,23 +3572,23 @@
   },
   "Intimidation": {
    "man": "Worried",
-   "woman": "Refusing"
+   "woman": "Scared"
   },
   "Lore": {
    "man": "Scared",
-   "woman": "Worried"
+   "woman": "Flustered"
   },
   "Smithing": {
    "man": "Worried",
    "woman": "Worried"
   },
   "Roguery": {
-   "man": "Scared",
+   "man": "Worried",
    "woman": "Worried"
   },
   "Animal Handling": {
-   "man": "Scared",
-   "woman": "Worried"
+   "man": "Asking",
+   "woman": "Scared"
   },
   "Doctor": {
    "man": "Worried",
@@ -1696,44 +3596,144 @@
   },
   "Alchemy": {
    "man": "Worried",
-   "woman": "Worried"
+   "woman": "Scared"
   },
   "Survival": {
    "man": "Sad",
    "woman": "Worried"
   },
-  "Melee": {
-   "man": "Refusing",
+  "Melee: Two-handed heavy": {
+   "man": "Scared",
    "woman": "Scared"
   },
-  "Ranged": {
+  "Melee: Two-handed graceful": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Melee: Polearm": {
+   "man": "Worried",
+   "woman": "Scared"
+  },
+  "Melee: Weapon and shield": {
    "man": "Scared",
    "woman": "Worried"
   },
-  "Magic": {
-   "man": "Worried",
-   "woman": "Refusing"
-  },
-  "Spirit": {
+  "Melee: Dual wield": {
    "man": "Worried",
    "woman": "Scared"
+  },
+  "Melee: Single weapon": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Melee: Unarmed": {
+   "man": "Scared",
+   "woman": "Worried"
+  },
+  "Melee: Natural weapons": {
+   "man": "Scared",
+   "woman": "Worried"
+  },
+  "Melee: Beast form": {
+   "man": "Scared",
+   "woman": "Worried"
+  },
+  "Melee: Unorthodox": {
+   "man": "Scared",
+   "woman": "Surprised"
+  },
+  "Ranged: Bow": {
+   "man": "Worried",
+   "woman": "Scared"
+  },
+  "Ranged: Crossbow": {
+   "man": "Worried",
+   "woman": "Scared"
+  },
+  "Ranged: Throwing": {
+   "man": "Scared",
+   "woman": "Worried"
+  },
+  "Ranged: Firearm": {
+   "man": "Worried",
+   "woman": "Asking"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Magic: Fire": {
+   "man": "Scared",
+   "woman": "Worried"
+  },
+  "Magic: Frost": {
+   "man": "Worried",
+   "woman": "Scared"
+  },
+  "Magic: Lightning": {
+   "man": "Worried",
+   "woman": "Scared"
+  },
+  "Magic: Dark": {
+   "man": "Scared",
+   "woman": "Scared"
+  },
+  "Magic: Elemental": {
+   "man": "Worried",
+   "woman": "Scared"
+  },
+  "Magic: Blood": {
+   "man": "Scared",
+   "woman": "Worried"
+  },
+  "Magic: Unorthodox": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Spirit: Fae": {
+   "man": "Worried",
+   "woman": "Scared"
+  },
+  "Spirit: Holy": {
+   "man": "Surprised",
+   "woman": "Worried"
+  },
+  "Spirit: Nature": {
+   "man": "Scared",
+   "woman": "Worried"
+  },
+  "Spirit: Faith": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Spirit: Draconic": {
+   "man": "Telling",
+   "woman": "Surprised"
+  },
+  "Spirit: Animal companion": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Scared",
+   "woman": "Worried"
   }
  },
  "Resentful": {
   "Nature": {
    "man": "Sad",
-   "woman": "Angry"
+   "woman": "Annoyed"
   },
   "Athletics": {
    "man": "Annoyed",
-   "woman": "Annoyed"
+   "woman": "Leave it to me"
   },
   "Cooking": {
    "man": "Angry",
    "woman": "Annoyed"
   },
   "Crafting": {
-   "man": "Asking",
+   "man": "Annoyed",
    "woman": "Sad"
   },
   "Tailoring": {
@@ -1741,7 +3741,7 @@
    "woman": "Asking"
   },
   "Mining": {
-   "man": "Annoyed",
+   "man": "Angry",
    "woman": "Sad"
   },
   "Artistry": {
@@ -1774,7 +3774,7 @@
   },
   "Animal Handling": {
    "man": "Annoyed",
-   "woman": "Annoyed"
+   "woman": "Angry"
   },
   "Doctor": {
    "man": "Annoyed",
@@ -1785,38 +3785,138 @@
    "woman": "Sad"
   },
   "Survival": {
-   "man": "Sad",
+   "man": "Annoyed",
    "woman": "Annoyed"
   },
-  "Melee": {
-   "man": "Angry",
-   "woman": "Angry"
-  },
-  "Ranged": {
-   "man": "Angry",
-   "woman": "Annoyed"
-  },
-  "Magic": {
-   "man": "Sad",
+  "Melee: Two-handed heavy": {
+   "man": "Leave it to me",
    "woman": "Sighing"
   },
-  "Spirit": {
+  "Melee: Two-handed graceful": {
+   "man": "Sighing",
+   "woman": "Refusing"
+  },
+  "Melee: Polearm": {
+   "man": "Angry",
+   "woman": "Sad"
+  },
+  "Melee: Weapon and shield": {
+   "man": "Angry",
+   "woman": "Annoyed"
+  },
+  "Melee: Dual wield": {
+   "man": "Angry",
+   "woman": "Angry"
+  },
+  "Melee: Single weapon": {
+   "man": "Annoyed",
+   "woman": "Annoyed"
+  },
+  "Melee: Unarmed": {
+   "man": "Angry",
+   "woman": "Annoyed"
+  },
+  "Melee: Natural weapons": {
+   "man": "Annoyed",
+   "woman": "Sighing"
+  },
+  "Melee: Beast form": {
+   "man": "Angry",
+   "woman": "Angry"
+  },
+  "Melee: Unorthodox": {
+   "man": "Annoyed",
+   "woman": "Pleased"
+  },
+  "Ranged: Bow": {
+   "man": "Leave it to me",
+   "woman": "Annoyed"
+  },
+  "Ranged: Crossbow": {
+   "man": "Angry",
+   "woman": "Angry"
+  },
+  "Ranged: Throwing": {
+   "man": "Angry",
+   "woman": "Thinking"
+  },
+  "Ranged: Firearm": {
    "man": "Annoyed",
    "woman": "Angry"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Annoyed",
+   "woman": "Refusing"
+  },
+  "Magic: Fire": {
+   "man": "Annoyed",
+   "woman": "Annoyed"
+  },
+  "Magic: Frost": {
+   "man": "Sad",
+   "woman": "Angry"
+  },
+  "Magic: Lightning": {
+   "man": "Angry",
+   "woman": "Annoyed"
+  },
+  "Magic: Dark": {
+   "man": "Angry",
+   "woman": "Annoyed"
+  },
+  "Magic: Elemental": {
+   "man": "Asking",
+   "woman": "Angry"
+  },
+  "Magic: Blood": {
+   "man": "Refusing",
+   "woman": "Angry"
+  },
+  "Magic: Unorthodox": {
+   "man": "Annoyed",
+   "woman": "Refusing"
+  },
+  "Spirit: Fae": {
+   "man": "Asking",
+   "woman": "Annoyed"
+  },
+  "Spirit: Holy": {
+   "man": "Refusing",
+   "woman": "Sad"
+  },
+  "Spirit: Nature": {
+   "man": "Sad",
+   "woman": "Sad"
+  },
+  "Spirit: Faith": {
+   "man": "Angry",
+   "woman": "Worried"
+  },
+  "Spirit: Draconic": {
+   "man": "Angry",
+   "woman": "Annoyed"
+  },
+  "Spirit: Animal companion": {
+   "man": "Refusing",
+   "woman": "Annoyed"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Angry",
+   "woman": "Sad"
   }
  },
  "Masochistic": {
   "Nature": {
-   "man": "Leave it to me",
+   "man": "Asking",
    "woman": "Pleased"
   },
   "Athletics": {
    "man": "Asking",
-   "woman": "Annoyed"
+   "woman": "Leave it to me"
   },
   "Cooking": {
-   "man": "Leave it to me",
-   "woman": "Laughing"
+   "man": "Pleased",
+   "woman": "Pleased"
   },
   "Crafting": {
    "man": "Leave it to me",
@@ -1832,19 +3932,19 @@
   },
   "Artistry": {
    "man": "Asking",
-   "woman": "Leave it to me"
+   "woman": "Telling"
   },
   "Negotiation": {
-   "man": "Annoyed",
+   "man": "Calling out",
    "woman": "Laughing"
   },
   "Leadership": {
    "man": "Telling",
-   "woman": "Sighing"
+   "woman": "Annoyed"
   },
   "Intimidation": {
    "man": "Asking",
-   "woman": "Annoyed"
+   "woman": "Pleased"
   },
   "Lore": {
    "man": "Asking",
@@ -1856,14 +3956,14 @@
   },
   "Roguery": {
    "man": "Asking",
-   "woman": "Annoyed"
+   "woman": "Laughing"
   },
   "Animal Handling": {
    "man": "Asking",
    "woman": "Asking"
   },
   "Doctor": {
-   "man": "Pleased",
+   "man": "Telling",
    "woman": "Telling"
   },
   "Alchemy": {
@@ -1874,20 +3974,120 @@
    "man": "Asking",
    "woman": "Pleased"
   },
-  "Melee": {
+  "Melee: Two-handed heavy": {
+   "man": "Leave it to me",
+   "woman": "Pleased"
+  },
+  "Melee: Two-handed graceful": {
+   "man": "Sad",
+   "woman": "Telling"
+  },
+  "Melee: Polearm": {
+   "man": "Leave it to me",
+   "woman": "Sighing"
+  },
+  "Melee: Weapon and shield": {
+   "man": "Telling",
+   "woman": "Refusing"
+  },
+  "Melee: Dual wield": {
+   "man": "Pleased",
+   "woman": "Asking"
+  },
+  "Melee: Single weapon": {
    "man": "Asking",
    "woman": "Asking"
   },
-  "Ranged": {
-   "man": "Leave it to me",
+  "Melee: Unarmed": {
+   "man": "Pleased",
+   "woman": "Asking"
+  },
+  "Melee: Natural weapons": {
+   "man": "Pleased",
+   "woman": "Asking"
+  },
+  "Melee: Beast form": {
+   "man": "Asking",
+   "woman": "Pleased"
+  },
+  "Melee: Unorthodox": {
+   "man": "Laughing",
+   "woman": "Annoyed"
+  },
+  "Ranged: Bow": {
+   "man": "Laughing",
    "woman": "Leave it to me"
   },
-  "Magic": {
+  "Ranged: Crossbow": {
    "man": "Pleased",
    "woman": "Leave it to me"
   },
-  "Spirit": {
+  "Ranged: Throwing": {
+   "man": "Telling",
+   "woman": "Leave it to me"
+  },
+  "Ranged: Firearm": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Ranged: Unorthodox": {
    "man": "Laughing",
+   "woman": "Pleased"
+  },
+  "Magic: Fire": {
+   "man": "Asking",
+   "woman": "Calling out"
+  },
+  "Magic: Frost": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Magic: Lightning": {
+   "man": "Laughing",
+   "woman": "Laughing"
+  },
+  "Magic: Dark": {
+   "man": "Pleased",
+   "woman": "Laughing"
+  },
+  "Magic: Elemental": {
+   "man": "Laughing",
+   "woman": "Telling"
+  },
+  "Magic: Blood": {
+   "man": "Laughing",
+   "woman": "Pleased"
+  },
+  "Magic: Unorthodox": {
+   "man": "Asking",
+   "woman": "Pleased"
+  },
+  "Spirit: Fae": {
+   "man": "Laughing",
+   "woman": "Pleased"
+  },
+  "Spirit: Holy": {
+   "man": "Asking",
+   "woman": "Pleased"
+  },
+  "Spirit: Nature": {
+   "man": "Pleased",
+   "woman": "Pleased"
+  },
+  "Spirit: Faith": {
+   "man": "Laughing",
+   "woman": "Pleased"
+  },
+  "Spirit: Draconic": {
+   "man": "Pleased",
+   "woman": "Pleased"
+  },
+  "Spirit: Animal companion": {
+   "man": "Laughing",
+   "woman": "Pleased"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Asking",
    "woman": "Asking"
   }
  },
@@ -1902,7 +4102,7 @@
   },
   "Cooking": {
    "man": "Leave it to me",
-   "woman": "Agreeing"
+   "woman": "Asking"
   },
   "Crafting": {
    "man": "Leave it to me",
@@ -1925,8 +4125,8 @@
    "woman": "Leave it to me"
   },
   "Leadership": {
-   "man": "Sad",
-   "woman": "Sad"
+   "man": "Telling",
+   "woman": "Leave it to me"
   },
   "Intimidation": {
    "man": "Leave it to me",
@@ -1934,7 +4134,7 @@
   },
   "Lore": {
    "man": "Leave it to me",
-   "woman": "Leave it to me"
+   "woman": "Telling"
   },
   "Smithing": {
    "man": "Leave it to me",
@@ -1942,14 +4142,14 @@
   },
   "Roguery": {
    "man": "Refusing",
-   "woman": "Leave it to me"
+   "woman": "Worried"
   },
   "Animal Handling": {
    "man": "Asking",
    "woman": "Leave it to me"
   },
   "Doctor": {
-   "man": "Worried",
+   "man": "Leave it to me",
    "woman": "Leave it to me"
   },
   "Alchemy": {
@@ -1960,27 +4160,127 @@
    "man": "Agreeing",
    "woman": "Leave it to me"
   },
-  "Melee": {
-   "man": "Refusing",
+  "Melee: Two-handed heavy": {
+   "man": "Leave it to me",
    "woman": "Pleased"
   },
-  "Ranged": {
-   "man": "Sad",
+  "Melee: Two-handed graceful": {
+   "man": "Telling",
+   "woman": "Pleased"
+  },
+  "Melee: Polearm": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Melee: Weapon and shield": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Melee: Dual wield": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Single weapon": {
+   "man": "Telling",
+   "woman": "Agreeing"
+  },
+  "Melee: Unarmed": {
+   "man": "Telling",
+   "woman": "Agreeing"
+  },
+  "Melee: Natural weapons": {
+   "man": "Refusing",
+   "woman": "Telling"
+  },
+  "Melee: Beast form": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Unorthodox": {
+   "man": "Annoyed",
    "woman": "Leave it to me"
   },
-  "Magic": {
+  "Ranged: Bow": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Ranged: Crossbow": {
+   "man": "Telling",
+   "woman": "Leave it to me"
+  },
+  "Ranged: Throwing": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Ranged: Firearm": {
+   "man": "Sighing",
+   "woman": "Telling"
+  },
+  "Ranged: Unorthodox": {
    "man": "Leave it to me",
    "woman": "Leave it to me"
   },
-  "Spirit": {
+  "Magic: Fire": {
+   "man": "Telling",
+   "woman": "Leave it to me"
+  },
+  "Magic: Frost": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Magic: Lightning": {
+   "man": "Leave it to me",
+   "woman": "Pleased"
+  },
+  "Magic: Dark": {
+   "man": "Refusing",
+   "woman": "Telling"
+  },
+  "Magic: Elemental": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Magic: Blood": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Magic: Unorthodox": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Spirit: Fae": {
    "man": "Telling",
    "woman": "Telling"
+  },
+  "Spirit: Holy": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Nature": {
+   "man": "Telling",
+   "woman": "Sad"
+  },
+  "Spirit: Faith": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Draconic": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Animal companion": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Telling",
+   "woman": "Sad"
   }
  },
  "Repentant": {
   "Nature": {
    "man": "Leave it to me",
-   "woman": "Sad"
+   "woman": "Telling"
   },
   "Athletics": {
    "man": "Sad",
@@ -1999,12 +4299,12 @@
    "woman": "Telling"
   },
   "Mining": {
-   "man": "Sad",
+   "man": "Telling",
    "woman": "Sad"
   },
   "Artistry": {
    "man": "Sad",
-   "woman": "Refusing"
+   "woman": "Telling"
   },
   "Negotiation": {
    "man": "Refusing",
@@ -2012,14 +4312,14 @@
   },
   "Leadership": {
    "man": "Sad",
-   "woman": "Sad"
+   "woman": "Telling"
   },
   "Intimidation": {
    "man": "Sad",
    "woman": "Worried"
   },
   "Lore": {
-   "man": "Sad",
+   "man": "Telling",
    "woman": "Sad"
   },
   "Smithing": {
@@ -2027,8 +4327,8 @@
    "woman": "Sad"
   },
   "Roguery": {
-   "man": "Worried",
-   "woman": "Sad"
+   "man": "Telling",
+   "woman": "Telling"
   },
   "Animal Handling": {
    "man": "Sad",
@@ -2043,22 +4343,122 @@
    "woman": "Telling"
   },
   "Survival": {
-   "man": "Sad",
+   "man": "Telling",
    "woman": "Telling"
   },
-  "Melee": {
+  "Melee: Two-handed heavy": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Melee: Two-handed graceful": {
    "man": "Sad",
    "woman": "Sad"
   },
-  "Ranged": {
-   "man": "Refusing",
+  "Melee: Polearm": {
+   "man": "Leave it to me",
    "woman": "Telling"
   },
-  "Magic": {
+  "Melee: Weapon and shield": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Melee: Dual wield": {
+   "man": "Sad",
+   "woman": "Sad"
+  },
+  "Melee: Single weapon": {
+   "man": "Sad",
+   "woman": "Sad"
+  },
+  "Melee: Unarmed": {
+   "man": "Sad",
+   "woman": "Telling"
+  },
+  "Melee: Natural weapons": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Beast form": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Unorthodox": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Ranged: Bow": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Ranged: Crossbow": {
+   "man": "Sad",
+   "woman": "Sad"
+  },
+  "Ranged: Throwing": {
+   "man": "Sad",
+   "woman": "Leave it to me"
+  },
+  "Ranged: Firearm": {
+   "man": "Telling",
+   "woman": "Worried"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Sad",
+   "woman": "Telling"
+  },
+  "Magic: Fire": {
    "man": "Telling",
    "woman": "Sad"
   },
-  "Spirit": {
+  "Magic: Frost": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Magic: Lightning": {
+   "man": "Worried",
+   "woman": "Sad"
+  },
+  "Magic: Dark": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Magic: Elemental": {
+   "man": "Sad",
+   "woman": "Telling"
+  },
+  "Magic: Blood": {
+   "man": "Telling",
+   "woman": "Sad"
+  },
+  "Magic: Unorthodox": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Fae": {
+   "man": "Telling",
+   "woman": "Sad"
+  },
+  "Spirit: Holy": {
+   "man": "Telling",
+   "woman": "Thinking"
+  },
+  "Spirit: Nature": {
+   "man": "Telling",
+   "woman": "Sad"
+  },
+  "Spirit: Faith": {
+   "man": "Thinking",
+   "woman": "Telling"
+  },
+  "Spirit: Draconic": {
+   "man": "Sad",
+   "woman": "Telling"
+  },
+  "Spirit: Animal companion": {
+   "man": "Worried",
+   "woman": "Sad"
+  },
+  "Spirit: Unorthodox": {
    "man": "Telling",
    "woman": "Telling"
   }
@@ -2069,7 +4469,7 @@
    "woman": "Asking"
   },
   "Athletics": {
-   "man": "Worried",
+   "man": "Telling",
    "woman": "Telling"
   },
   "Cooking": {
@@ -2081,11 +4481,11 @@
    "woman": "Asking"
   },
   "Tailoring": {
-   "man": "Worried",
+   "man": "Asking",
    "woman": "Thinking"
   },
   "Mining": {
-   "man": "Sad",
+   "man": "Telling",
    "woman": "Asking"
   },
   "Artistry": {
@@ -2102,7 +4502,7 @@
   },
   "Intimidation": {
    "man": "Sad",
-   "woman": "Sad"
+   "woman": "Telling"
   },
   "Lore": {
    "man": "Asking",
@@ -2113,15 +4513,15 @@
    "woman": "Sad"
   },
   "Roguery": {
-   "man": "Refusing",
+   "man": "Worried",
    "woman": "Agreeing"
   },
   "Animal Handling": {
    "man": "Telling",
-   "woman": "Sad"
+   "woman": "Telling"
   },
   "Doctor": {
-   "man": "Worried",
+   "man": "Asking",
    "woman": "Telling"
   },
   "Alchemy": {
@@ -2132,21 +4532,121 @@
    "man": "Asking",
    "woman": "Telling"
   },
-  "Melee": {
-   "man": "Refusing",
-   "woman": "Sad"
-  },
-  "Ranged": {
+  "Melee: Two-handed heavy": {
    "man": "Telling",
-   "woman": "Scared"
+   "woman": "Telling"
   },
-  "Magic": {
-   "man": "Sad",
-   "woman": "Sad"
+  "Melee: Two-handed graceful": {
+   "man": "Telling",
+   "woman": "Telling"
   },
-  "Spirit": {
-   "man": "Sad",
-   "woman": "Sad"
+  "Melee: Polearm": {
+   "man": "Worried",
+   "woman": "Telling"
+  },
+  "Melee: Weapon and shield": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Melee: Dual wield": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Single weapon": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Unarmed": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Natural weapons": {
+   "man": "Telling",
+   "woman": "Agreeing"
+  },
+  "Melee: Beast form": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Unorthodox": {
+   "man": "Telling",
+   "woman": "Worried"
+  },
+  "Ranged: Bow": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Ranged: Crossbow": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Ranged: Throwing": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Ranged: Firearm": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Telling",
+   "woman": "Worried"
+  },
+  "Magic: Fire": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Magic: Frost": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Magic: Lightning": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Magic: Dark": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Magic: Elemental": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Magic: Blood": {
+   "man": "Worried",
+   "woman": "Telling"
+  },
+  "Magic: Unorthodox": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Fae": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Spirit: Holy": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Spirit: Nature": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Faith": {
+   "man": "Telling",
+   "woman": "Worried"
+  },
+  "Spirit: Draconic": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Animal companion": {
+   "man": "Worried",
+   "woman": "Asking"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Worried",
+   "woman": "Telling"
   }
  },
  "Content in slavery": {
@@ -2155,8 +4655,8 @@
    "woman": "Asking"
   },
   "Athletics": {
-   "man": "Leave it to me",
-   "woman": "Leave it to me"
+   "man": "Agreeing",
+   "woman": "Pleased"
   },
   "Cooking": {
    "man": "Telling",
@@ -2172,7 +4672,7 @@
   },
   "Mining": {
    "man": "Telling",
-   "woman": "Telling"
+   "woman": "Pleased"
   },
   "Artistry": {
    "man": "Asking",
@@ -2203,11 +4703,11 @@
    "woman": "Telling"
   },
   "Animal Handling": {
-   "man": "Telling",
+   "man": "Pleased",
    "woman": "Asking"
   },
   "Doctor": {
-   "man": "Worried",
+   "man": "Asking",
    "woman": "Worried"
   },
   "Alchemy": {
@@ -2218,21 +4718,121 @@
    "man": "Asking",
    "woman": "Asking"
   },
-  "Melee": {
-   "man": "Asking",
-   "woman": "Angry"
+  "Melee: Two-handed heavy": {
+   "man": "Leave it to me",
+   "woman": "Laughing"
   },
-  "Ranged": {
+  "Melee: Two-handed graceful": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Polearm": {
    "man": "Leave it to me",
    "woman": "Asking"
   },
-  "Magic": {
-   "man": "Telling",
+  "Melee: Weapon and shield": {
+   "man": "Leave it to me",
+   "woman": "Pleased"
+  },
+  "Melee: Dual wield": {
+   "man": "Asking",
+   "woman": "Laughing"
+  },
+  "Melee: Single weapon": {
+   "man": "Sad",
+   "woman": "Laughing"
+  },
+  "Melee: Unarmed": {
+   "man": "Laughing",
+   "woman": "Asking"
+  },
+  "Melee: Natural weapons": {
+   "man": "Laughing",
    "woman": "Leave it to me"
   },
-  "Spirit": {
+  "Melee: Beast form": {
    "man": "Asking",
    "woman": "Telling"
+  },
+  "Melee: Unorthodox": {
+   "man": "Telling",
+   "woman": "Refusing"
+  },
+  "Ranged: Bow": {
+   "man": "Asking",
+   "woman": "Sad"
+  },
+  "Ranged: Crossbow": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Ranged: Throwing": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Ranged: Firearm": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Magic: Fire": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Magic: Frost": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Magic: Lightning": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Magic: Dark": {
+   "man": "Laughing",
+   "woman": "Leave it to me"
+  },
+  "Magic: Elemental": {
+   "man": "Telling",
+   "woman": "Laughing"
+  },
+  "Magic: Blood": {
+   "man": "Telling",
+   "woman": "Laughing"
+  },
+  "Magic: Unorthodox": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Spirit: Fae": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Spirit: Holy": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Spirit: Nature": {
+   "man": "Laughing",
+   "woman": "Pleased"
+  },
+  "Spirit: Faith": {
+   "man": "Asking",
+   "woman": "Pleased"
+  },
+  "Spirit: Draconic": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Animal companion": {
+   "man": "Worried",
+   "woman": "Laughing"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Telling",
+   "woman": "Asking"
   }
  },
  "Longing": {
@@ -2242,7 +4842,7 @@
   },
   "Athletics": {
    "man": "Asking",
-   "woman": "Leave it to me"
+   "woman": "Sad"
   },
   "Cooking": {
    "man": "Worried",
@@ -2274,7 +4874,7 @@
   },
   "Intimidation": {
    "man": "Sad",
-   "woman": "Leave it to me"
+   "woman": "Worried"
   },
   "Lore": {
    "man": "Asking",
@@ -2294,7 +4894,7 @@
   },
   "Doctor": {
    "man": "Worried",
-   "woman": "Sad"
+   "woman": "Worried"
   },
   "Alchemy": {
    "man": "Sad",
@@ -2304,26 +4904,126 @@
    "man": "Asking",
    "woman": "Asking"
   },
-  "Melee": {
+  "Melee: Two-handed heavy": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Melee: Two-handed graceful": {
+   "man": "Pleased",
+   "woman": "Sad"
+  },
+  "Melee: Polearm": {
+   "man": "Worried",
+   "woman": "Sad"
+  },
+  "Melee: Weapon and shield": {
    "man": "Sad",
    "woman": "Sad"
   },
-  "Ranged": {
+  "Melee: Dual wield": {
+   "man": "Sad",
+   "woman": "Sad"
+  },
+  "Melee: Single weapon": {
+   "man": "Worried",
+   "woman": "Sad"
+  },
+  "Melee: Unarmed": {
    "man": "Asking",
-   "woman": "Leave it to me"
+   "woman": "Sad"
   },
-  "Magic": {
+  "Melee: Natural weapons": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Melee: Beast form": {
    "man": "Sad",
    "woman": "Sad"
   },
-  "Spirit": {
+  "Melee: Unorthodox": {
+   "man": "Sad",
+   "woman": "Telling"
+  },
+  "Ranged: Bow": {
+   "man": "Worried",
+   "woman": "Sad"
+  },
+  "Ranged: Crossbow": {
+   "man": "Sad",
+   "woman": "Telling"
+  },
+  "Ranged: Throwing": {
+   "man": "Telling",
+   "woman": "Pleased"
+  },
+  "Ranged: Firearm": {
+   "man": "Sad",
+   "woman": "Sad"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Sad",
+   "woman": "Pleased"
+  },
+  "Magic: Fire": {
+   "man": "Worried",
+   "woman": "Pleased"
+  },
+  "Magic: Frost": {
+   "man": "Worried",
+   "woman": "Sad"
+  },
+  "Magic: Lightning": {
+   "man": "Pleased",
+   "woman": "Sad"
+  },
+  "Magic: Dark": {
+   "man": "Sad",
+   "woman": "Sad"
+  },
+  "Magic: Elemental": {
+   "man": "Asking",
+   "woman": "Sad"
+  },
+  "Magic: Blood": {
+   "man": "Sad",
+   "woman": "Sad"
+  },
+  "Magic: Unorthodox": {
    "man": "Sad",
    "woman": "Asking"
+  },
+  "Spirit: Fae": {
+   "man": "Worried",
+   "woman": "Asking"
+  },
+  "Spirit: Holy": {
+   "man": "Asking",
+   "woman": "Sad"
+  },
+  "Spirit: Nature": {
+   "man": "Sad",
+   "woman": "Worried"
+  },
+  "Spirit: Faith": {
+   "man": "Worried",
+   "woman": "Sad"
+  },
+  "Spirit: Draconic": {
+   "man": "Sad",
+   "woman": "Asking"
+  },
+  "Spirit: Animal companion": {
+   "man": "Sad",
+   "woman": "Worried"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Sad",
+   "woman": "Telling"
   }
  },
  "Brainwashed": {
   "Nature": {
-   "man": "Pleased",
+   "man": "Telling",
    "woman": "Asking"
   },
   "Athletics": {
@@ -2332,11 +5032,11 @@
   },
   "Cooking": {
    "man": "Asking",
-   "woman": "Thinking"
+   "woman": "Telling"
   },
   "Crafting": {
-   "man": "Asking",
-   "woman": "Pleased"
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
   },
   "Tailoring": {
    "man": "Leave it to me",
@@ -2351,7 +5051,7 @@
    "woman": "Asking"
   },
   "Negotiation": {
-   "man": "Thinking",
+   "man": "Asking",
    "woman": "Asking"
   },
   "Leadership": {
@@ -2360,7 +5060,7 @@
   },
   "Intimidation": {
    "man": "Telling",
-   "woman": "Worried"
+   "woman": "Telling"
   },
   "Lore": {
    "man": "Sad",
@@ -2372,7 +5072,7 @@
   },
   "Roguery": {
    "man": "Telling",
-   "woman": "Pleased"
+   "woman": "Laughing"
   },
   "Animal Handling": {
    "man": "Pleased",
@@ -2383,28 +5083,128 @@
    "woman": "Asking"
   },
   "Alchemy": {
-   "man": "Pleased",
+   "man": "Laughing",
    "woman": "Pleased"
   },
   "Survival": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Melee: Two-handed heavy": {
    "man": "Leave it to me",
    "woman": "Asking"
   },
-  "Melee": {
+  "Melee: Two-handed graceful": {
+   "man": "Leave it to me",
+   "woman": "Calling out"
+  },
+  "Melee: Polearm": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Melee: Weapon and shield": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Melee: Dual wield": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Melee: Single weapon": {
+   "man": "Telling",
+   "woman": "Leave it to me"
+  },
+  "Melee: Unarmed": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Melee: Natural weapons": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Melee: Beast form": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee: Unorthodox": {
+   "man": "Annoyed",
+   "woman": "Leave it to me"
+  },
+  "Ranged: Bow": {
    "man": "Asking",
    "woman": "Leave it to me"
   },
-  "Ranged": {
-   "man": "Telling",
-   "woman": "Pleased"
-  },
-  "Magic": {
-   "man": "Pleased",
+  "Ranged: Crossbow": {
+   "man": "Leave it to me",
    "woman": "Worried"
   },
-  "Spirit": {
+  "Ranged: Throwing": {
+   "man": "Telling",
+   "woman": "Leave it to me"
+  },
+  "Ranged: Firearm": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Magic: Fire": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Magic: Frost": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Magic: Lightning": {
+   "man": "Telling",
+   "woman": "Worried"
+  },
+  "Magic: Dark": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Magic: Elemental": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Magic: Blood": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Magic: Unorthodox": {
    "man": "Pleased",
-   "woman": "Agreeing"
+   "woman": "Telling"
+  },
+  "Spirit: Fae": {
+   "man": "Telling",
+   "woman": "Worried"
+  },
+  "Spirit: Holy": {
+   "man": "Thinking",
+   "woman": "Asking"
+  },
+  "Spirit: Nature": {
+   "man": "Agreeing",
+   "woman": "Calling out"
+  },
+  "Spirit: Faith": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Spirit: Draconic": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Animal companion": {
+   "man": "Pleased",
+   "woman": "Asking"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Telling",
+   "woman": "Asking"
   }
  },
  "Blind loyalty": {
@@ -2426,11 +5226,11 @@
   },
   "Tailoring": {
    "man": "Leave it to me",
-   "woman": "Worried"
+   "woman": "Asking"
   },
   "Mining": {
    "man": "Agreeing",
-   "woman": "Agreeing"
+   "woman": "Telling"
   },
   "Artistry": {
    "man": "Asking",
@@ -2446,7 +5246,7 @@
   },
   "Intimidation": {
    "man": "Flustered",
-   "woman": "Annoyed"
+   "woman": "Telling"
   },
   "Lore": {
    "man": "Asking",
@@ -2458,7 +5258,7 @@
   },
   "Roguery": {
    "man": "Flustered",
-   "woman": "Agreeing"
+   "woman": "Telling"
   },
   "Animal Handling": {
    "man": "Flustered",
@@ -2470,27 +5270,127 @@
   },
   "Alchemy": {
    "man": "Asking",
-   "woman": "Laughing"
+   "woman": "Agreeing"
   },
   "Survival": {
-   "man": "Leave it to me",
-   "woman": "Flustered"
+   "man": "Telling",
+   "woman": "Telling"
   },
-  "Melee": {
-   "man": "Leave it to me",
-   "woman": "Attacking"
-  },
-  "Ranged": {
-   "man": "Leave it to me",
-   "woman": "Laughing"
-  },
-  "Magic": {
-   "man": "Flustered",
+  "Melee: Two-handed heavy": {
+   "man": "Asking",
    "woman": "Asking"
   },
-  "Spirit": {
-   "man": "Calling out",
-   "woman": "Pleased"
+  "Melee: Two-handed graceful": {
+   "man": "Agreeing",
+   "woman": "Asking"
+  },
+  "Melee: Polearm": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Melee: Weapon and shield": {
+   "man": "Flustered",
+   "woman": "Leave it to me"
+  },
+  "Melee: Dual wield": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Melee: Single weapon": {
+   "man": "Agreeing",
+   "woman": "Leave it to me"
+  },
+  "Melee: Unarmed": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Melee: Natural weapons": {
+   "man": "Refusing",
+   "woman": "Telling"
+  },
+  "Melee: Beast form": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Melee: Unorthodox": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Ranged: Bow": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Ranged: Crossbow": {
+   "man": "Telling",
+   "woman": "Leave it to me"
+  },
+  "Ranged: Throwing": {
+   "man": "Leave it to me",
+   "woman": "Refusing"
+  },
+  "Ranged: Firearm": {
+   "man": "Agreeing",
+   "woman": "Flustered"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Magic: Fire": {
+   "man": "Agreeing",
+   "woman": "Asking"
+  },
+  "Magic: Frost": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Magic: Lightning": {
+   "man": "Asking",
+   "woman": "Worried"
+  },
+  "Magic: Dark": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Magic: Elemental": {
+   "man": "Thinking",
+   "woman": "Worried"
+  },
+  "Magic: Blood": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Magic: Unorthodox": {
+   "man": "Worried",
+   "woman": "Asking"
+  },
+  "Spirit: Fae": {
+   "man": "Asking",
+   "woman": "Flustered"
+  },
+  "Spirit: Holy": {
+   "man": "Flustered",
+   "woman": "Telling"
+  },
+  "Spirit: Nature": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit: Faith": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Spirit: Draconic": {
+   "man": "Flustered",
+   "woman": "Leave it to me"
+  },
+  "Spirit: Animal companion": {
+   "man": "Agreeing",
+   "woman": "Worried"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Asking",
+   "woman": "Asking"
   }
  },
  "Violent": {
@@ -2499,12 +5399,12 @@
    "woman": "Angry"
   },
   "Athletics": {
-   "man": "Leave it to me",
-   "woman": "Refusing"
+   "man": "Annoyed",
+   "woman": "Angry"
   },
   "Cooking": {
    "man": "Angry",
-   "woman": "Telling"
+   "woman": "Annoyed"
   },
   "Crafting": {
    "man": "Leave it to me",
@@ -2527,11 +5427,11 @@
    "woman": "Refusing"
   },
   "Leadership": {
-   "man": "Leave it to me",
-   "woman": "Asking"
+   "man": "Telling",
+   "woman": "Angry"
   },
   "Intimidation": {
-   "man": "Annoyed",
+   "man": "Angry",
    "woman": "Leave it to me"
   },
   "Lore": {
@@ -2548,34 +5448,134 @@
   },
   "Animal Handling": {
    "man": "Telling",
-   "woman": "Asking"
+   "woman": "Leave it to me"
   },
   "Doctor": {
    "man": "Leave it to me",
-   "woman": "Leave it to me"
+   "woman": "Telling"
   },
   "Alchemy": {
-   "man": "Angry",
+   "man": "Annoyed",
    "woman": "Annoyed"
   },
   "Survival": {
+   "man": "Telling",
+   "woman": "Angry"
+  },
+  "Melee: Two-handed heavy": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Melee: Two-handed graceful": {
    "man": "Annoyed",
    "woman": "Leave it to me"
   },
-  "Melee": {
+  "Melee: Polearm": {
    "man": "Angry",
    "woman": "Leave it to me"
   },
-  "Ranged": {
+  "Melee: Weapon and shield": {
+   "man": "Angry",
+   "woman": "Telling"
+  },
+  "Melee: Dual wield": {
+   "man": "Annoyed",
+   "woman": "Attacking"
+  },
+  "Melee: Single weapon": {
+   "man": "Annoyed",
+   "woman": "Leave it to me"
+  },
+  "Melee: Unarmed": {
+   "man": "Attacking",
+   "woman": "Angry"
+  },
+  "Melee: Natural weapons": {
    "man": "Angry",
    "woman": "Angry"
   },
-  "Magic": {
+  "Melee: Beast form": {
    "man": "Angry",
    "woman": "Angry"
   },
-  "Spirit": {
+  "Melee: Unorthodox": {
    "man": "Angry",
+   "woman": "Annoyed"
+  },
+  "Ranged: Bow": {
+   "man": "Angry",
+   "woman": "Angry"
+  },
+  "Ranged: Crossbow": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Ranged: Throwing": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Ranged: Firearm": {
+   "man": "Annoyed",
+   "woman": "Annoyed"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Telling",
+   "woman": "Angry"
+  },
+  "Magic: Fire": {
+   "man": "Angry",
+   "woman": "Angry"
+  },
+  "Magic: Frost": {
+   "man": "Angry",
+   "woman": "Annoyed"
+  },
+  "Magic: Lightning": {
+   "man": "Attacking",
+   "woman": "Angry"
+  },
+  "Magic: Dark": {
+   "man": "Angry",
+   "woman": "Telling"
+  },
+  "Magic: Elemental": {
+   "man": "Attacking",
+   "woman": "Telling"
+  },
+  "Magic: Blood": {
+   "man": "Annoyed",
+   "woman": "Telling"
+  },
+  "Magic: Unorthodox": {
+   "man": "Angry",
+   "woman": "Annoyed"
+  },
+  "Spirit: Fae": {
+   "man": "Telling",
+   "woman": "Angry"
+  },
+  "Spirit: Holy": {
+   "man": "Annoyed",
+   "woman": "Telling"
+  },
+  "Spirit: Nature": {
+   "man": "Angry",
+   "woman": "Angry"
+  },
+  "Spirit: Faith": {
+   "man": "Leave it to me",
+   "woman": "Angry"
+  },
+  "Spirit: Draconic": {
+   "man": "Angry",
+   "woman": "Angry"
+  },
+  "Spirit: Animal companion": {
+   "man": "Worried",
+   "woman": "Telling"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Annoyed",
    "woman": "Angry"
   }
  }
