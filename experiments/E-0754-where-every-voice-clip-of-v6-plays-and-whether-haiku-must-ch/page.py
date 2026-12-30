@@ -61,6 +61,10 @@ for g, ps in P:
             if r['kind'] not in (None, LINE, 'Any'): use[r['kind']].append(f"{name}: {r['when'][0].lower() + r['when'][1:]}")
     places.append(dict(name=g, places=G))
 clips = [dict(k=k, n=n, use=use.get(k, []), share=round(100 * share[k] / N, 1) if k in trial.KINDS else None) for k, n in KINDS]
-data = dict(places=places, rules=RULES, none=NONE, who=[dict(id=w, name=n, what=t) for w, n, t, *_ in WHO], clips=clips)
+scenes = json.loads((H / 'scenes.json').read_text())
+for s in scenes:
+    out = O / 'img' / ('turn-' + s['img'] + '.webp'); s['img'] = 'img/' + out.name
+    if not out.exists(): subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', str(IMG / 'screens' / (out.stem[5:] + '.jpg')), '-quality', '86', str(out)], check=True)
+data = dict(scenes=scenes, places=places, rules=RULES, none=NONE, who=[dict(id=w, name=n, what=t) for w, n, t, *_ in WHO], clips=clips)
 (O / 'index.html').write_text((H / 'page.html').read_text().replace('/*DATA*/', json.dumps(data, ensure_ascii=False).replace('</', '<\\/')))
 print('ok', sum(len(G['rows']) for g in places for G in g['places']), 'rows', [f'{f.name} {f.stat().st_size//1024}K' for f in O.glob('*.*')]); print([c['k'] for c in clips if not c['use'] and not c['share']])
