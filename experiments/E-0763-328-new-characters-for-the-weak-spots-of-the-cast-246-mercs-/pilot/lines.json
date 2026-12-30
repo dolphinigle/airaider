@@ -1,0 +1,60 @@
+{
+ "elf-man/doctor-6": {
+  "id": "doctor-6",
+  "for": "braggart",
+  "who": "A boastful elf physician who tells grand battle stories and treats the wounded safely behind the lines.",
+  "family": "showman",
+  "nature": "boastful, cowardly, charming, theatrical, kind to patients",
+  "face": "chest out, proud smile, nervous sideways glance",
+  "body": "mature",
+  "clothing": "armored, heavy: gleaming, never-scratched gilded parade cuirass over a doctor's mint shirt, royal-blue shoulder sash with medals",
+  "colours": "parade gold #d0942a, royal blue #2447b8, infirmary mint #b9e3cc",
+  "variant": "gilded medicine chest and bandages",
+  "look": "tanned skin with laugh lines; steel-grey hair in a grand swept-back wave, large curled moustache; bright blue eyes",
+  "mark": "-"
+ },
+ "wolfkin-woman/athletics-6": {
+  "id": "athletics-6",
+  "for": "aesthete",
+  "who": "An elegant wolfkin who splits firewood with a gilded hatchet and cannot forgive an ugly woodpile.",
+  "family": "aesthete",
+  "nature": "refined, fastidious, critical, dramatic, graceful",
+  "face": "pained, delicate frown, chin lifted in judgement",
+  "body": "slender",
+  "clothing": "revealing: flowing ivory silk shirt open in a deep V to a celadon corset-belt, high-waisted black-cherry trousers, polished boots",
+  "colours": "ivory #f4eddc, celadon #9cc3a5, black cherry #4a1626",
+  "variant": "gilt-handled splitting hatchet, artfully stacked firewood",
+  "look": "light olive skin; silver-lilac hair in long, loose waves tied over one shoulder with a silk ribbon; silver-lilac ears and slender plumed tail; grey-violet eyes",
+  "mark": "-"
+ },
+ "orc-woman/cooking-6": {
+  "id": "cooking-6",
+  "for": "crybaby",
+  "who": "A big, tearful orc soup cook who weeps over every kind word and still feeds the whole camp.",
+  "family": "dandere",
+  "nature": "tearful, tender, easily moved, persevering",
+  "face": "trembling lip, shining tears, wobbly smile",
+  "body": "muscular",
+  "clothing": "uniform, plain: a loose short-sleeved sky-blue cook's smock to the knee, frilled white apron, large red-onion purple handkerchief at the belt",
+  "colours": "clear sky blue #6fb4e6, apron white #f7f5ef, red-onion purple #8a2d62",
+  "variant": "broad onion knife, deep onion-soup pot",
+  "look": "light apple-green skin, pink-tinged nose; fluffy caramel hair in two low, thick bunches; huge wet blue eyes",
+  "mark": "-"
+ },
+ "westerner-man/thrall-melee-unorthodox-3": {
+  "id": "thrall-melee-unorthodox-3",
+  "for": "Resentful",
+  "who": "A bitter European baron who swings an iron bear trap on a chain and glares at every captor.",
+  "family": "rival",
+  "nature": "resentful, bitter, proud, unforgiving, relentless",
+  "face": "burning sidelong glare, jaw clenched hard",
+  "body": "hunk",
+  "clothing": "worn-out, armored, heavy: rust-bitten pewter half-plate embossed with thorn branches, closed to the throat, one shoulder plate missing, torn raw-red quilted sleeves",
+  "colours": "rusted pewter #7d7a75, raw red #8e2f2b, dull mustard #a88a3a",
+  "restraint": "heavy: a chain looped round each shoulder to a ring between the blades, iron manacles, a riveted iron collar",
+  "keepsake": "a broken gold signet ring on a mustard cord",
+  "look": "European; pale fair; near-black brown, long, in one rough braid over the shoulder, dark stubble; fierce amber-hazel",
+  "variant": "great iron bear trap on a chain",
+  "before": "A forest baron robbed of his lands by his brother"
+ }
+}

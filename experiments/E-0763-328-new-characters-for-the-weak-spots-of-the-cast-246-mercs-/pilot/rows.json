@@ -1,0 +1,159 @@
+{
+ "elf-man/doctor-6": {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-6",
+  "name": "Elf parade physician",
+  "archetypeFamily": "showman",
+  "twist": "A boastful elf physician who tells grand battle stories and treats the wounded safely behind the lines.",
+  "personality": "boastful, cowardly, charming, theatrical, kind to patients",
+  "expression": "proud, beaming smile with a nervous sideways glance",
+  "face": "a tanned, handsome older elf face, pointed ears, laugh lines around bright blue eyes, a strong cleft chin, a bold straight nose, full arched grey brows, a large curled steel-grey moustache, steel-grey hair in a grand swept-back wave",
+  "body": "mature",
+  "bodyText": "a mature build, the handsome older man archetype: an older, solid, strong body, broad chest and shoulders, thick forearms, tanned skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armoured, heavy",
+  "clothingSubtype": "parade cuirass",
+  "clothes": "gleaming, never-scratched gilded parade cuirass moulded to the broad chest and trim waist, closed over an infirmary-mint doctor's shirt with full sleeves rolled to the elbow, wide royal-blue shoulder sash pinned with rows of plain gold medals, fitted royal-blue breeches, polished tall black boots",
+  "palette": [
+   [
+    "parade gold",
+    "#d0942a"
+   ],
+   [
+    "royal blue",
+    "#2447b8"
+   ],
+   [
+    "infirmary mint",
+    "#b9e3cc"
+   ]
+  ],
+  "kit": "a gilded wooden medicine chest with small stoppered bottles and neat rolls of clean linen bandage",
+  "variant": "gilded medicine chest and bandages",
+  "work": "Doctor: cleans and bandages wounds in the infirmary and cheers the patients with battle stories"
+ },
+ "wolfkin-woman/athletics-6": {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-6",
+  "name": "Wolfkin firewood splitter",
+  "archetypeFamily": "aesthete",
+  "twist": "An elegant wolfkin who splits firewood with a gilded hatchet and cannot forgive an ugly woodpile.",
+  "personality": "refined, fastidious, critical, dramatic, graceful",
+  "expression": "pained, delicate frown with the chin lifted in judgement",
+  "face": "an adult wolfkin woman's face with light olive human skin, a long refined shape, high sculpted cheekbones, a narrow high-bridged nose and a full, finely cut mouth; heavy-lidded grey-violet eyes under slim arched brows; silver-lilac hair in long, loose waves tied over one shoulder with a silk ribbon; slim, upright silver-lilac wolf ears",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; light olive skin, a long neck and fine collarbones; a slender, plumed silver-lilac wolf tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "deep-V silk shirt with a corset-belt and trousers",
+  "clothes": "a flowing ivory silk shirt with full sleeves gathered at the wrist, open in a deep V down to a fitted celadon corset-belt laced at the front, high-waisted black-cherry trousers cut close along the leg, and polished black-cherry knee boots; throat, collarbones and the centre of the chest bare",
+  "palette": [
+   [
+    "ivory",
+    "#f4eddc"
+   ],
+   [
+    "celadon",
+    "#9cc3a5"
+   ],
+   [
+    "black cherry",
+    "#4a1626"
+   ]
+  ],
+  "kit": "a gilt-handled splitting hatchet with a polished steel head and a small, artfully stacked pile of split firewood",
+  "variant": "gilt-handled splitting hatchet",
+  "work": "Athletics: splits firewood and stacks it in neat, even piles for the Work Yard"
+ },
+ "orc-woman/cooking-6": {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-6",
+  "name": "Orc onion-soup cook",
+  "archetypeFamily": "dandere",
+  "twist": "A big, tearful orc who cooks onion soup for the whole camp and weeps over every kind word.",
+  "personality": "tearful, tender, easily moved, persevering",
+  "expression": "a wobbly smile with a trembling lip and shining tears",
+  "face": "light apple-green skin with a pink-tinged nose, a soft, wide-cheeked adult face with a rounded jaw, a short upturned nose and a full, trembling lower lip, small neat rounded tusks, huge wet blue eyes with long dark lashes under upslanted caramel brows, fluffy caramel hair in two low, thick bunches behind the shoulders",
+  "body": "muscular",
+  "bodyText": "a muscular build, the amazon archetype: clean, clearly visible muscle on the arms and legs, defined abs, a sexy, feminine figure; tall and broad-shouldered, light apple-green skin",
+  "mark": "",
+  "heightCm": 185,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "loose cook's smock",
+  "clothes": "a loose clear sky-blue cook's smock to the knee with a wide scooped neck and short sleeves, a frilled apron-white apron tied in a big bow at the waist, a large red-onion purple handkerchief tucked in the belt, and flat brown leather shoes; strong bare forearms and calves show",
+  "palette": [
+   [
+    "clear sky blue",
+    "#6fb4e6"
+   ],
+   [
+    "apron white",
+    "#f7f5ef"
+   ],
+   [
+    "red-onion purple",
+    "#8a2d62"
+   ]
+  ],
+  "kit": "a broad onion knife and a deep iron onion-soup pot with two handles",
+  "variant": "broad onion knife",
+  "work": "Cooking: chops the onions and simmers the soup for the mess hall"
+ },
+ "westerner-man/thrall-melee-unorthodox-3": {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-3",
+  "name": "European robbed-baron thrall",
+  "archetypeFamily": "rival",
+  "twist": "A bitter European baron who swings an iron bear trap on a chain and glares at every captor.",
+  "personality": "resentful, bitter, proud, unforgiving, relentless",
+  "expression": "a burning sidelong glare, jaw clenched hard",
+  "face": "a European face, pale fair skin, long near-black brown hair in one rough braid over the shoulder, dark stubble along a hard square jaw, high sharp cheekbones, a straight narrow nose, low straight dark brows, fierce amber-hazel eyes",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, pale fair skin over the arms and chest",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "battered thorn-embossed half-plate with one shoulder plate missing, western dress",
+  "clothes": "a rust-bitten pewter half-plate embossed with thorn branches, closed to the throat and shaped close to his chest and narrow waist, one shoulder plate missing, torn raw-red quilted sleeves, fitted dull-mustard wool breeches, dented pewter greaves over scuffed dark boots",
+  "palette": [
+   [
+    "rusted pewter",
+    "#7d7a75"
+   ],
+   [
+    "raw red",
+    "#8e2f2b"
+   ],
+   [
+    "dull mustard",
+    "#a88a3a"
+   ]
+  ],
+  "kit": "a great iron bear trap with rusted jagged jaws, fixed to a long heavy chain",
+  "variant": "great iron bear trap on a chain",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Resentful",
+  "before": "A forest baron robbed of his lands by his brother",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, with a thick iron manacle on each wrist and a riveted iron collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "an iron bear trap on a chain",
+  "keepsake": "a broken gold signet ring on a mustard cord",
+  "work": "Gladiator: whirls his iron bear trap on its chain to catch shields and blades and wrench them away"
+ }
+}
