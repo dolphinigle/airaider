@@ -69,6 +69,16 @@ The designer (D-1103 point 3804): "oversee particle work. specifically, marking 
 
 - **The other seasons** (`landseasons.py`; the lands accepted, point 3831): each mark looked at again in the same place, 636 times. In winter 114 stay, 71 are frozen, 27 gone; the Tundra's falls all stand still. 107 places with trees in blossom added for spring. In the game's form: `v6/land/effects.json`.
 
+## Swaying (30 December, a demo that waits for the designer)
+
+The designer asked for the flag of the Terrace of broken weapons to sway, and for the mercs' tails (point 3887). Page tab "Swaying".
+
+- **The flag** (`swayflag.py`): five cloths cut out by colour inside an outline **drawn by hand by Claude**, the place behind filled in from around it (only a thin rim is ever seen), then waved by a shader. Only the cloth moves, so the fault of point 3806 (the wall bent too) is gone. 102 of 4,320 quest rooms name a flag, banner or pennant in their text, 80 a curtain or tapestry; the outlines there would have to come from Haiku, not tried yet.
+- **The old marks of loose things are not enough** (E-0737's read: root and end): on 160 people by chance 14% have an end more than 6 px off the figure, and there is no curve. Code's guess of the curve between the two points was mostly wrong.
+- **A look of its own** (`swaylook.py`): the standing picture alone, then a close-up of each thing: a curve of seven points and an outline of 10 to 16. The painted outline then decides the edge (`swaycut.py`). Ponytails, tails and capes come whole; small tassels often do not and are left still.
+- **Known faults:** small nicks at a few edges when the thing swings far; some tails take in a little of the hip.
+- `swayplay.js` is the shader (bend for what hangs, wave for a flag); the same can be written in Godot.
+
 ## The full run
 
 - **Rooms:** `bulk.py fort season quest`, user unit `airaider-effect-marks`, 9 slots since 23:46 (5 before), log `raw/bulk.log`, answers `raw/bulk/<set>/<n>.json` (60 pictures a file, wrong marks out). About 5 minutes a file, 81 files.
