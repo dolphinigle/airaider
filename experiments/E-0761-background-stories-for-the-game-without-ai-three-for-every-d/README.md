@@ -94,6 +94,8 @@ The designer: "you check yourself, too much i cant check. then rdy for /compact 
 - In the test 20 of 60 last sentences had slavers, four a cart: the brief now names other ways to be caught.
 - **Running as the service `airaider-stories`** (`go_stories.sh`): log `raw/stories/bulk.log`, answers `raw/stories/bulk/`, `python3 stories.py --count` says how far; a stopped run goes on; at a limit of the subscription it waits ten minutes and tries again. Stop: `systemctl --user stop airaider-stories`.
 
+**The price is about $280 after all.** In the service every call thinks for about 9,000 tokens ($0.34 for 60 stories, 190 s), in the first test it hardly did ($0.18, $0.14 for the same batch as one of the run). A blind reader (Opus, `blind.py`, 60 pairs of Cook 17, sides shuffled) liked the thinking version better in 42, the other in 18, and found 4 stories without sense in the other, none in this. So the thinking stays. What decides whether it thinks: not found (four environments tried, all think). The first 8 batches (483 stories, 22 read by chance, `sample.py`): every idea its own, slavers in 9% of the captures, no story over 53 words. "Looks for a company" came too often in the mercs' last sentences: the brief now says to word them in other ways (from batch 13 or so on). Six at once.
+
 ## Next
 
 1. Read the first batches from many backgrounds; about 20 stories by chance to the designer early.
