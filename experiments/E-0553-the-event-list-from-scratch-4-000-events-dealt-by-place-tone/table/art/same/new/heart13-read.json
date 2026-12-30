@@ -1,0 +1,61 @@
+{
+ "ids": [
+  "e6055-1",
+  "e6055-2",
+  "e6056-1",
+  "e6056-2",
+  "e6057-1",
+  "e6057-2",
+  "e6058-1",
+  "e6058-2",
+  "e6059-1",
+  "e6059-2",
+  "e6060-1",
+  "e6060-2",
+  "e6061-1",
+  "e6061-2",
+  "e6062-1",
+  "e6062-2",
+  "e6063-1",
+  "e6063-2",
+  "e6064-1",
+  "e6064-2",
+  "e6065-1",
+  "e6065-2",
+  "e6066-1",
+  "e6066-2",
+  "e6067-1",
+  "e6067-2",
+  "e6068-1",
+  "e6068-2",
+  "e6069-1",
+  "e6069-2",
+  "e6070-1",
+  "e6070-2",
+  "e6071-1",
+  "e6071-2",
+  "e6072-1",
+  "e6072-2",
+  "e6073-1",
+  "e6073-2",
+  "e6074-1",
+  "e6074-2",
+  "e6075-1",
+  "e6075-2",
+  "e6076-1",
+  "e6076-2",
+  "e6077-1",
+  "e6077-2"
+ ],
+ "faults": [
+  {
+   "id": "e6070-1",
+   "fault": "The story speaks of the north as Torsten's homeland, whose custom he brings to our mercs, but a fjord sets the picture in the north itself instead of at the fort",
+   "set": {
+    "place": "a vaulted castle washhouse with big wooden tubs",
+    "hour": "cool morning, pale light through small windows, steam over the tubs"
+   },
+   "serious": 2
+  }
+ ]
+}

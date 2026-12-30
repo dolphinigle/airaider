@@ -5,7 +5,7 @@ from PIL import Image
 SET = os.environ.get('SET', 'men'); H = '/home/irvan/airaider-events-png' + ('' if SET == 'men' else '-' + SET); F = '/mnt/work/airaider-events/pics/'; TOOL = os.path.abspath('../../tools/art-archive/cold.py'); SETS = os.path.expanduser('~/airaider-data/art-archive/cold/sets/'); SIZE = 600
 say = lambda *a: print(time.strftime('%d %H:%M'), *a, flush=True)
 def cold(*a):
-    p = subprocess.run(['nice', '-n', '19', 'ionice', '-c3', sys.executable, TOOL, *a], capture_output=True, text=True); return p.returncode, (p.stdout + p.stderr).strip()
+    p = subprocess.run(['nice', '-n', '19', 'ionice', '-c2', '-n7', sys.executable, TOOL, *a], capture_output=True, text=True); return p.returncode, (p.stdout + p.stderr).strip()
 def running():  # men_draw.py holds this lock while it draws the set
     import fcntl
     with open(f'raw/{SET}/lock', 'a') as f:
