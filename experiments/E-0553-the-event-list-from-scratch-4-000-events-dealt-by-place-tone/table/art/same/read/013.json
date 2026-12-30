@@ -1,0 +1,358 @@
+{
+ "ids": [
+  "e1636-2",
+  "e1637-2",
+  "e1639-2",
+  "e1641-2",
+  "e1642-2",
+  "e1643-2",
+  "e1644-2",
+  "e1645-2",
+  "e1646-2",
+  "e1647-2",
+  "e1648-2",
+  "e1649-2",
+  "e1654-2",
+  "e1655-2",
+  "e1656-2",
+  "e1657-2",
+  "e1659-2",
+  "e1660-2",
+  "e1661-2",
+  "e1664-2",
+  "e1665-2",
+  "e1666-2",
+  "e1667-2",
+  "e1668-2",
+  "e1669-2",
+  "e1670-2",
+  "e1671-2",
+  "e1672-2",
+  "e1673-2",
+  "e1674-2",
+  "e1676-2",
+  "e1679-2",
+  "e1681-2",
+  "e1682-2",
+  "e1683-2",
+  "e1684-2",
+  "e1685-2",
+  "e1687-2",
+  "e1689-2",
+  "e1690-2",
+  "e1691-2",
+  "e1693-2",
+  "e1694-2",
+  "e1695-2",
+  "e1696-2",
+  "e1697-2",
+  "e1699-2",
+  "e1700-2",
+  "e1701-2",
+  "e1702-2",
+  "e1703-2",
+  "e1704-2",
+  "e1706-2",
+  "e1707-2",
+  "e1708-2",
+  "e1710-2",
+  "e1711-2",
+  "e1713-2",
+  "e1714-2",
+  "e1715-2",
+  "e1716-2",
+  "e1718-2",
+  "e1719-2",
+  "e1720-2",
+  "e1721-2",
+  "e1722-2",
+  "e1723-2",
+  "e1724-2",
+  "e1725-2",
+  "e1726-2",
+  "e1727-2",
+  "e1729-2",
+  "e1730-2",
+  "e1731-2",
+  "e1732-2",
+  "e1733-2",
+  "e1734-2",
+  "e1735-2",
+  "e1736-2",
+  "e1737-2",
+  "e1738-2",
+  "e1739-2",
+  "e1741-2",
+  "e1743-2",
+  "e1744-2",
+  "e1745-2",
+  "e1746-2",
+  "e1747-2",
+  "e1748-2",
+  "e1749-2",
+  "e1750-2",
+  "e1751-2",
+  "e1752-2",
+  "e1753-2",
+  "e1754-2",
+  "e1755-2",
+  "e1756-2",
+  "e1757-2",
+  "e1758-2",
+  "e1760-2"
+ ],
+ "faults": [
+  {
+   "id": "e1636-2",
+   "fault": "The story is set inside the Mage's Study, under a ceiling of tiny magic lights; the plan shows an open tower roof with a telescope under the real sky.",
+   "set": {
+    "place": "the Mage's Study, its high ceiling filled with tiny magic lights like stars",
+    "view": "wide, low from the floor, the glowing ceiling above",
+    "hour": "late night, lit by the tiny lights on the ceiling",
+    "people": [
+     [
+      "a guard sitting in her cloak, pointing up",
+      "catfolk",
+      "woman",
+      "curvy",
+      "snow leopard, long white hair"
+     ],
+     [
+      "the guard sitting beside her in her cloak",
+      "southerner",
+      "woman",
+      "toned",
+      ""
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e1657-2",
+   "fault": "The plan belongs to another story: a counting room, scales and a cheating buyer. The Obedience Classroom, the captive with the tray of full cups and the watching wine merchant are missing.",
+   "set": {
+    "place": "the Obedience Classroom, a bare training room with benches along the walls",
+    "view": "medium, the tray of full cups in front",
+    "people": [
+     [
+      "Beatrix, the handler",
+      "westerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the captive carrying a tray of full cups",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the watching wine merchant",
+      "orc",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e1666-2",
+   "fault": "The Prince of the Southern Isles, on whom the whole story turns, is missing from the people.",
+   "set": {
+    "people": [
+     [
+      "the Prince of the Southern Isles, eating at the high table",
+      "southerner",
+      "man",
+      "lean",
+      ""
+     ],
+     [
+      "a merc beside him at the high table",
+      "elf",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "a cook of the Isles carrying a platter",
+      "southerner",
+      "woman",
+      "voluptuous",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e1669-2",
+   "fault": "The captive who refuses to eat is missing from the people; the story calls him he, so he would be left out or drawn as a woman.",
+   "set": {
+    "view": "medium, the bowl on the table between Elowen and the captive",
+    "people": [
+     [
+      "Elowen, the kind merc",
+      "elf",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the captive with the bowl",
+      "westerner",
+      "man",
+      "lean",
+      ""
+     ],
+     [
+      "Vasska, the former jailer",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "short silver hair, grey dragon horns and a thick iron-grey dragon tail, scaled and heavily plated on top"
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e1691-2",
+   "fault": "The snoring merc, a man in the story, is missing from the people, so the spell around his bunk has no target.",
+   "set": {
+    "people": [
+     [
+      "Tamsin, the former wizard, casting the spell",
+      "catfolk",
+      "woman",
+      "slender",
+      "lynx, braided brown hair"
+     ],
+     [
+      "the snoring merc asleep in his bunk",
+      "westerner",
+      "man",
+      "bara",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e1703-2",
+   "fault": "The lesson is held at the Training Hall, but the plan shows a muddy outdoor training ground in the rain.",
+   "set": {
+    "place": "the Training Hall, a large indoor hall with a wooden floor and weapon racks",
+    "view": "low, Ragnhild shouting in front of her trainees",
+    "hour": "dark afternoon, lamplight, rain at the windows"
+   },
+   "serious": 4
+  },
+  {
+   "id": "e1743-2",
+   "fault": "The old brewer, a man who is happy to meet the fighter, is missing from the people.",
+   "set": {
+    "view": "medium, the brewer and both women by the kettles",
+    "people": [
+     [
+      "Embra, the former fighter",
+      "dragonkin",
+      "woman",
+      "toned",
+      "short orange hair, black dragon horns and a heavy orange dragon tail with scales and battered black bony plates"
+     ],
+     [
+      "Josette, the gregarious one",
+      "westerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the happy old brewer",
+      "northerner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e1749-2",
+   "fault": "The honey gatherer hanging on the tearing rope, a man on whom the story turns, is missing from the people.",
+   "set": {
+    "people": [
+     [
+      "the honey gatherer hanging on the rope with full baskets",
+      "southerner",
+      "man",
+      "lean",
+      ""
+     ],
+     [
+      "the merc hauling the rope",
+      "easterner",
+      "woman",
+      "toned",
+      ""
+     ],
+     [
+      "the merc reaching down",
+      "elf",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e1758-2",
+   "fault": "The trader's angry brothers, whom the merc fights, are missing from the people, so the brawl would be against women.",
+   "set": {
+    "view": "medium, Runa fighting the two brothers",
+    "people": [
+     [
+      "Runa, the former outlaw",
+      "wolfkin",
+      "woman",
+      "curvy",
+      "wolf, short black hair"
+     ],
+     [
+      "an angry brother of the trader",
+      "westerner",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "another angry brother of the trader",
+      "westerner",
+      "man",
+      "bara",
+      ""
+     ]
+    ],
+    "others": [
+     "southerner",
+     "easterner",
+     [
+      "dragonkin",
+      "green, red, grey"
+     ]
+    ]
+   },
+   "serious": 4
+  }
+ ]
+}

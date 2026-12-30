@@ -1,0 +1,227 @@
+{
+ "ids": [
+  "e1887-2",
+  "e1888-2",
+  "e1889-2",
+  "e1890-2",
+  "e1891-2",
+  "e1892-2",
+  "e1893-2",
+  "e1894-2",
+  "e1895-2",
+  "e1896-2",
+  "e1897-2",
+  "e1898-2",
+  "e1899-2",
+  "e1900-2",
+  "e1901-2",
+  "e1902-2",
+  "e1903-2",
+  "e1904-2",
+  "e1905-2",
+  "e1906-2",
+  "e1907-2",
+  "e1908-2",
+  "e1909-2",
+  "e1910-2",
+  "e1911-2",
+  "e1912-2",
+  "e1914-2",
+  "e1915-2",
+  "e1916-2",
+  "e1917-2",
+  "e1918-2",
+  "e1919-2",
+  "e1920-2",
+  "e1921-2",
+  "e1922-2",
+  "e1924-2",
+  "e1925-2",
+  "e1926-2",
+  "e1927-2",
+  "e1928-2",
+  "e1929-2",
+  "e1931-2",
+  "e1932-2",
+  "e1933-2",
+  "e1936-2",
+  "e1937-2",
+  "e1938-2",
+  "e1939-2",
+  "e1940-2",
+  "e1942-2",
+  "e1943-2",
+  "e1944-2",
+  "e1945-2",
+  "e1946-2",
+  "e1947-2",
+  "e1948-2",
+  "e1949-2",
+  "e1950-2",
+  "e1951-2",
+  "e1952-2",
+  "e1953-2",
+  "e1956-2",
+  "e1957-2",
+  "e1958-2",
+  "e1959-2",
+  "e1960-2",
+  "e1961-2",
+  "e1962-2",
+  "e1963-2",
+  "e1964-2",
+  "e1965-2",
+  "e1966-2",
+  "e1967-2",
+  "e1968-2",
+  "e1970-2",
+  "e1971-2",
+  "e1972-2",
+  "e1973-2",
+  "e1974-2",
+  "e1975-2",
+  "e1977-2",
+  "e1978-2",
+  "e1979-2",
+  "e1980-2",
+  "e1981-2",
+  "e1982-2",
+  "e1983-2",
+  "e1984-2",
+  "e1985-2",
+  "e1987-2",
+  "e1988-2",
+  "e1989-2",
+  "e1990-2",
+  "e1991-2",
+  "e1992-2",
+  "e1993-2",
+  "e1994-2",
+  "e1996-2",
+  "e1997-2",
+  "e2000-2"
+ ],
+ "faults": [
+  {
+   "id": "e1892-2",
+   "fault": "Both women are thralls in the story, but the plan calls them only \"once a nomad\" and \"once a hunter\", so they would be painted as free people.",
+   "set": {
+    "people": [
+     [
+      "Amina, a thrall, once a nomad",
+      "southerner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "Vesna, a thrall, once a hunter",
+      "wolfkin",
+      "woman",
+      "curvy",
+      "wolf, long black braids"
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1916-2",
+   "fault": "The story happens inside the star fort, but the plan shows a camp with store tents and a camp clerk.",
+   "set": {
+    "place": "a clerk's table before the bomb store, inside a star-shaped stone fort",
+    "people": [
+     [
+      "a merc in an enemy coat, signing",
+      "southerner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "a merc in an enemy coat, on the wagon",
+      "wolfkin",
+      "woman",
+      "voluptuous",
+      "husky, white braided hair"
+     ],
+     [
+      "the fort's clerk",
+      "westerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e1921-2",
+   "fault": "The painter, a man whose choice the story turns on, is missing from the people.",
+   "set": {
+    "view": "over the painter's shoulder, past the easel",
+    "people": [
+     [
+      "Amira, the beauty",
+      "southerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "Celebris, in polished armour",
+      "elf",
+      "woman",
+      "toned",
+      ""
+     ],
+     [
+      "the painter at his easel",
+      "westerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1937-2",
+   "fault": "Runa is a thrall in the story, but the plan calls her only \"the cook\", so she would be painted as a free person.",
+   "set": {
+    "people": [
+     [
+      "Runa, a thrall who was once a cook",
+      "wolfkin",
+      "woman",
+      "curvy",
+      "wolf, long grey braid"
+     ],
+     [
+      "Gerda, the greedy thrall",
+      "northerner",
+      "woman",
+      "voluptuous",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1973-2",
+   "fault": "Only the wolfkin play this game and the thralls merely hear it, but the plan puts an easterner and catfolk in the dark yard with them.",
+   "set": {
+    "others": [
+     [
+      "wolfkin",
+      "grey wolf, black wolf, red fox"
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

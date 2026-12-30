@@ -60,12 +60,12 @@ P = [
  ('Coming home', 'loot/quest-end.jpg', [
   r('Each of the squad says a line, one after the other', LINE, 'home/A good quest')]),
  ('The week’s report', 'screens/week-1-merc-company.jpg', [
-  r('Up to four people comment', None, 'week/I went up a level', 1, 'Silent as it opens; press a face to hear them.')]),
+  r('Up to four people comment', LINE, 'week/I went up a level', 0, 'All comments are there to read. They speak in turn, and the face moves while it speaks.')]),
  ('The paper', 'screens/paper-1-quiet-week.jpg', [
-  r('A comment under the news, and in the special edition', None, 'paper/A wedding', 1, 'By the line too, when you press the face: print stays silent by itself.')]),
+  r('A comment under the news, and in the special edition', LINE, 'paper/A wedding', 0, 'The same: always there to read, spoken in turn, the speaking face moves.')]),
  ('A new Prestige tier', 'prestige/tier-1.jpg', [
-  r('Five to eight people in the hall', LINE, 'prestige/Tier 10 | Popular', 1, 'The first three are heard, one after the other. Press the others.')]),
+  r('Five to eight people in the hall', LINE, 'prestige/Tier 10 | Popular', 0, 'In turn, the speaker moving.')]),
  ('The Embassy', 'screens/building-13-embassy-faction.jpg', [
   r('The envoy greets you as the bubble pops out', 'Any', 'envoy', 0, 'One of ten clips of their own: five while favour is under 10, five from 10 on.')])])]
-RULES = ['One voice at a time. The next one waits, or is dropped if it would come late.', 'One clip as somebody starts to speak, none for the rest of the line.', 'Never the same take twice in a row.', 'By the line: Haiku gives every written line its expression beforehand, and that picks the clip, the face and the pose. When the AI writes a line in the game, it gives the expression with it.', 'Lines the player types: a question gets Asking, all others Telling.']
+RULES = ['One voice at a time. Where several people comment, they speak in turn, and the one who speaks moves.', 'In quests and other conversations the speaker is seen large in the talk pose, and their bubble pops out as they speak.', 'Leave the screen and the rest stay quiet. Press a face to hear it again.', 'One clip as somebody starts to speak, none for the rest of the line.', 'Never the same take twice in a row.', 'By the line: Haiku gives every written line its expression beforehand, and that picks the clip, the face and the pose. When the AI writes a line in the game, it gives the expression with it.', 'Lines the player types: a question gets Asking, all others Telling.']
 NONE = 'No voice at all: a fight begins, a friend falls, the fight is won (you turned these down). New: selling somebody, sending somebody away, End week, the calendar, goals and menus.'

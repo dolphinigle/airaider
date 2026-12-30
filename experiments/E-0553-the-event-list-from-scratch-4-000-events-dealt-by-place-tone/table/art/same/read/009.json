@@ -1,0 +1,314 @@
+{
+ "ids": [
+  "e1138-2",
+  "e1139-2",
+  "e1140-2",
+  "e1141-2",
+  "e1142-2",
+  "e1144-2",
+  "e1145-2",
+  "e1146-2",
+  "e1147-2",
+  "e1148-2",
+  "e1149-2",
+  "e1151-2",
+  "e1153-2",
+  "e1154-2",
+  "e1155-2",
+  "e1156-2",
+  "e1157-2",
+  "e1158-2",
+  "e1159-2",
+  "e1160-2",
+  "e1161-2",
+  "e1162-2",
+  "e1163-2",
+  "e1164-2",
+  "e1166-2",
+  "e1167-2",
+  "e1168-2",
+  "e1171-2",
+  "e1172-2",
+  "e1173-2",
+  "e1174-2",
+  "e1175-2",
+  "e1176-2",
+  "e1177-2",
+  "e1178-2",
+  "e1179-2",
+  "e1180-2",
+  "e1181-2",
+  "e1182-2",
+  "e1183-2",
+  "e1185-2",
+  "e1186-2",
+  "e1187-2",
+  "e1189-2",
+  "e1190-2",
+  "e1191-2",
+  "e1192-2",
+  "e1193-2",
+  "e1194-2",
+  "e1195-2",
+  "e1196-2",
+  "e1197-2",
+  "e1198-2",
+  "e1199-2",
+  "e1200-2",
+  "e1201-2",
+  "e1202-2",
+  "e1204-2",
+  "e1206-2",
+  "e1208-2",
+  "e1209-2",
+  "e1210-2",
+  "e1212-2",
+  "e1213-2",
+  "e1214-2",
+  "e1215-2",
+  "e1216-2",
+  "e1217-2",
+  "e1218-2",
+  "e1220-2",
+  "e1221-2",
+  "e1222-2",
+  "e1223-2",
+  "e1224-2",
+  "e1225-2",
+  "e1226-2",
+  "e1227-2",
+  "e1228-2",
+  "e1229-2",
+  "e1231-2",
+  "e1233-2",
+  "e1234-2",
+  "e1236-2",
+  "e1238-2",
+  "e1240-2",
+  "e1241-2",
+  "e1242-2",
+  "e1243-2",
+  "e1246-2",
+  "e1247-2",
+  "e1248-2",
+  "e1251-2",
+  "e1253-2",
+  "e1254-2",
+  "e1255-2",
+  "e1257-2",
+  "e1261-2",
+  "e1262-2",
+  "e1263-2",
+  "e1264-2"
+ ],
+ "faults": [
+  {
+   "id": "e1145-2",
+   "fault": "The sleeping necromancer, whom the story turns on and calls he, is missing from people; the sleeper would be left out or painted as a woman.",
+   "set": {
+    "people": [
+     [
+      "one of our mercs",
+      "wolfkin",
+      "woman",
+      "curvy",
+      "wolf, red braid"
+     ],
+     [
+      "another of our mercs",
+      "southerner",
+      "woman",
+      "toned",
+      ""
+     ],
+     [
+      "the necromancer asleep in his bed",
+      "northerner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e1155-2",
+   "fault": "The real thief, already locked up, is missing from people, so the cell may look empty and the point of the story is lost.",
+   "set": {
+    "people": [
+     [
+      "Vesna, dressed as the thief",
+      "wolfkin",
+      "woman",
+      "slender",
+      "red fox, long auburn hair"
+     ],
+     [
+      "Safiya, the greedy merc",
+      "southerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the real thief behind the cell bars",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e1171-2",
+   "fault": "The emperor's champion, whom Shagra lifts and throws, is missing from people; the story calls him he.",
+   "set": {
+    "people": [
+     [
+      "Shagra, the very strong merc, throwing the champion",
+      "orc",
+      "woman",
+      "toned",
+      ""
+     ],
+     [
+      "the emperor's champion, lifted off his feet",
+      "easterner",
+      "man",
+      "bara",
+      ""
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e1172-2",
+   "fault": "The travelling healer who is being threatened is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Zahra, the merc",
+      "southerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the robber",
+      "northerner",
+      "man",
+      "bara",
+      ""
+     ],
+     [
+      "the threatened travelling healer",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1187-2",
+   "fault": "The place has the old name Embassy where the story says Envoy's Office, and the envoy, the guest everybody bows to, is missing from people.",
+   "set": {
+    "place": "the bright entrance hall of the Envoy's Office",
+    "people": [
+     [
+      "the first merc in the row, bowing",
+      "westerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the merc bowing beside her",
+      "wolfkin",
+      "woman",
+      "slender",
+      "husky, long grey ponytail"
+     ],
+     [
+      "the envoy of the Eastern Empire",
+      "easterner",
+      "woman",
+      "voluptuous",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1201-2",
+   "fault": "The place is called the War Room, an old name; the story is set in the Map Room.",
+   "set": {
+    "place": "the Map Room with a great table covered in new maps"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e1206-2",
+   "fault": "The story is indoors, on the freshly washed floor of the Training Hall, but the plan shows a muddy field in pouring rain.",
+   "set": {
+    "place": "an indoor training hall with a sparring ring on a wet, freshly washed floor",
+    "view": "side-on, low across the shining wet floor",
+    "hour": "noon, window light on the wet floor"
+   },
+   "serious": 5
+  },
+  {
+   "id": "e1261-2",
+   "fault": "The guest with the dagger sewn into a badly hanging coat, whom the story turns on, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Liselle, the former tailor on guard",
+      "catfolk",
+      "woman",
+      "slender",
+      "cat, long white hair"
+     ],
+     [
+      "the wedding guest whose coat hangs wrongly",
+      "elf",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1262-2",
+   "fault": "Mina and Edith are both thralls, but the plan names them only as a former apprentice and a former craftsman, so they would look like free people.",
+   "set": {
+    "people": [
+     [
+      "Mina, the thrall who was an apprentice",
+      "catfolk",
+      "woman",
+      "slender",
+      "cat, grey hair in a braid"
+     ],
+     [
+      "Edith, the thrall who was a craftsman",
+      "westerner",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

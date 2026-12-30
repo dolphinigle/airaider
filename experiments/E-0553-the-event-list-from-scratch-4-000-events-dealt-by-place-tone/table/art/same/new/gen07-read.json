@@ -1,0 +1,76 @@
+{
+ "ids": [
+  "e0315-2",
+  "e0402-2",
+  "e0462-2",
+  "e0881-2",
+  "e1024-2",
+  "e1310-2",
+  "e1403-2",
+  "e1433-2",
+  "e1455-2",
+  "e2201-2",
+  "e2347-2",
+  "e2540-2",
+  "e2603-2",
+  "e2854-2",
+  "e3081-2",
+  "e3223-2",
+  "e3379-2",
+  "e3380-2",
+  "e3467-2",
+  "e3621-2",
+  "e4060-2",
+  "e4076-2",
+  "e4135-2",
+  "e4370-2",
+  "e4501-2",
+  "e5376-2",
+  "e5378-2",
+  "e5380-2",
+  "e5392-2",
+  "e5394-2",
+  "e5397-2",
+  "e5403-2",
+  "e5412-2",
+  "e5418-2",
+  "e5430-2",
+  "e5436-2",
+  "e5438-2",
+  "e5445-2",
+  "e5454-2",
+  "e5455-2",
+  "e5462-2",
+  "e5467-2",
+  "e5755-2",
+  "e5759-1",
+  "e5759-2",
+  "e5767-1",
+  "e5767-2"
+ ],
+ "faults": [
+  {
+   "id": "e3380-2",
+   "fault": "The letter bears the imperial seal and handing it over wins the favour of the Eastern Empire, so the governor should be an official of that empire, but the plan makes her a westerner and shows nobody eastern except Sayuri.",
+   "set": {
+    "people": [
+     [
+      "Sayuri, the merc, aged 35",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the governor, aged 44",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  }
+ ]
+}

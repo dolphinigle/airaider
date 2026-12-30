@@ -1,0 +1,283 @@
+{
+ "ids": [
+  "e5138-2",
+  "e5139-2",
+  "e5141-2",
+  "e5143-2",
+  "e5145-2",
+  "e5146-2",
+  "e5147-2",
+  "e5148-2",
+  "e5149-2",
+  "e5154-2",
+  "e5155-2",
+  "e5156-2",
+  "e5158-2",
+  "e5159-2",
+  "e5160-2",
+  "e5162-2",
+  "e5163-2",
+  "e5164-2",
+  "e5165-2",
+  "e5166-2",
+  "e5168-2",
+  "e5170-2",
+  "e5171-2",
+  "e5172-2",
+  "e5173-2",
+  "e5174-2",
+  "e5175-2",
+  "e5176-2",
+  "e5177-2",
+  "e5178-2",
+  "e5179-2",
+  "e5180-2",
+  "e5181-2",
+  "e5183-2",
+  "e5184-2",
+  "e5185-2",
+  "e5186-2",
+  "e5187-2",
+  "e5190-2",
+  "e5191-2",
+  "e5192-2",
+  "e5193-2",
+  "e5195-2",
+  "e5196-2",
+  "e5197-2",
+  "e5198-2",
+  "e5199-2",
+  "e5200-2",
+  "e5201-2",
+  "e5203-2",
+  "e5204-2",
+  "e5205-2",
+  "e5206-2",
+  "e5207-2",
+  "e5209-2",
+  "e5210-2",
+  "e5211-2",
+  "e5212-2",
+  "e5213-2",
+  "e5214-2",
+  "e5215-2",
+  "e5216-2",
+  "e5220-2",
+  "e5221-2",
+  "e5223-2",
+  "e5224-2",
+  "e5225-2",
+  "e5226-2",
+  "e5227-2",
+  "e5229-2",
+  "e5230-2",
+  "e5233-2",
+  "e5234-2",
+  "e5235-2",
+  "e5236-2",
+  "e5237-2",
+  "e5238-2",
+  "e5239-2",
+  "e5241-2",
+  "e5243-2",
+  "e5244-2",
+  "e5246-2",
+  "e5249-2",
+  "e5250-2",
+  "e5253-2",
+  "e5254-2",
+  "e5255-2",
+  "e5256-2",
+  "e5257-2",
+  "e5258-2",
+  "e5259-2",
+  "e5260-2",
+  "e5261-2",
+  "e5262-2",
+  "e5263-2",
+  "e5264-2",
+  "e5266-2",
+  "e5267-2",
+  "e5268-2",
+  "e5269-2"
+ ],
+ "faults": [
+  {
+   "id": "e5147-2",
+   "fault": "The brick maker, a man whom the story turns on and who pays her with bricks, is missing from people; those behind are all women.",
+   "set": {
+    "people": [
+     [
+      "Philippa, the former official",
+      "westerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the grateful brick maker",
+      "southerner",
+      "man",
+      "musclegut",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e5156-2",
+   "fault": "The swindler, whom the story turns on and who ends up a prisoner, is missing: nobody is behind and only the two mercs are in people.",
+   "set": {
+    "people": [
+     [
+      "Hana, the cynical merc",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "Nalani, the zealous merc",
+      "southerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the caught swindler",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e5176-2",
+   "fault": "The place has an old name: the plan says Atelier, the story says Studio.",
+   "set": {
+    "place": "our Studio with a scorched workbench"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e5199-2",
+   "fault": "The man in the story is the Dragon Throne spy who gets the tea and takes the note; the plan leaves him out and makes the Eastern Empire spy the man instead.",
+   "set": {
+    "people": [
+     [
+      "Ruska, the quiet merc",
+      "wolfkin",
+      "woman",
+      "slender",
+      "red fox, long red hair"
+     ],
+     [
+      "the Dragon Throne spy",
+      "dragonkin",
+      "man",
+      "lean",
+      "short black hair, dark dragon horns and a heavy black dragon tail covered in smooth scales"
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e5200-2",
+   "fault": "The Wolfkin hunter, a man who shares the supper and tells the secret, is missing from people; those behind are all women.",
+   "set": {
+    "people": [
+     [
+      "a merc",
+      "catfolk",
+      "woman",
+      "slender",
+      "lion, long golden hair"
+     ],
+     [
+      "a merc",
+      "northerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the Wolfkin hunter",
+      "wolfkin",
+      "man",
+      "lean",
+      "grey wolf, short grey hair"
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e5212-2",
+   "fault": "The story calls the charming knight he, but the plan makes the knight a woman.",
+   "set": {
+    "people": [
+     [
+      "the charming knight",
+      "westerner",
+      "man",
+      "lean",
+      ""
+     ],
+     [
+      "a merc telling the tale",
+      "southerner",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e5220-2",
+   "fault": "The cheese trader, a man whose lie the story turns on, is missing from people; those behind are all women.",
+   "set": {
+    "people": [
+     [
+      "Ingrid, the former monk",
+      "northerner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "Carmela, the former merchant",
+      "southerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the cheese trader",
+      "westerner",
+      "man",
+      "musclegut",
+      ""
+     ]
+    ],
+    "view": "close, across the cheeses"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e5256-2",
+   "fault": "The story has somebody singing in the yard, but the plan puts the singing merc on a gallery with the yard far below.",
+   "set": {
+    "place": "the open fort yard",
+    "view": "medium, across the yard"
+   },
+   "serious": 2
+  }
+ ]
+}

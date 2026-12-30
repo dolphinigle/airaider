@@ -1,0 +1,242 @@
+{
+ "ids": [
+  "e2979-2",
+  "e2980-2",
+  "e2981-2",
+  "e2982-2",
+  "e2983-2",
+  "e2984-2",
+  "e2985-2",
+  "e2986-2",
+  "e2988-2",
+  "e2989-2",
+  "e2990-2",
+  "e2991-2",
+  "e2992-2",
+  "e2993-2",
+  "e2994-2",
+  "e2995-2",
+  "e2996-2",
+  "e2997-2",
+  "e2998-2",
+  "e3000-2",
+  "e3001-2",
+  "e3003-2",
+  "e3004-2",
+  "e3006-2",
+  "e3008-2",
+  "e3009-2",
+  "e3010-2",
+  "e3011-2",
+  "e3012-2",
+  "e3013-2",
+  "e3014-2",
+  "e3015-2",
+  "e3016-2",
+  "e3017-2",
+  "e3018-2",
+  "e3021-2",
+  "e3022-2",
+  "e3024-2",
+  "e3025-2",
+  "e3026-2",
+  "e3027-2",
+  "e3029-2",
+  "e3030-2",
+  "e3031-2",
+  "e3032-2",
+  "e3033-2",
+  "e3034-2",
+  "e3035-2",
+  "e3036-2",
+  "e3037-2",
+  "e3039-2",
+  "e3041-2",
+  "e3042-2",
+  "e3043-2",
+  "e3044-1",
+  "e3044-2",
+  "e3045-2",
+  "e3046-2",
+  "e3047-2",
+  "e3048-2",
+  "e3049-2",
+  "e3050-2",
+  "e3051-2",
+  "e3052-2",
+  "e3053-2",
+  "e3054-2",
+  "e3055-2",
+  "e3056-2",
+  "e3058-2",
+  "e3059-2",
+  "e3060-2",
+  "e3061-2",
+  "e3063-2",
+  "e3066-2",
+  "e3067-2",
+  "e3069-2",
+  "e3070-2",
+  "e3072-2",
+  "e3073-2",
+  "e3074-2",
+  "e3075-2",
+  "e3077-2",
+  "e3078-2",
+  "e3080-2",
+  "e3083-2",
+  "e3085-2",
+  "e3086-2",
+  "e3087-2",
+  "e3088-2",
+  "e3089-2",
+  "e3090-2",
+  "e3091-2",
+  "e3092-2",
+  "e3093-2",
+  "e3096-2",
+  "e3097-2",
+  "e3098-2",
+  "e3099-2",
+  "e3101-2",
+  "e3102-2"
+ ],
+ "faults": [
+  {
+   "id": "e3010-2",
+   "fault": "Both women are thralls in the story, but the plan never calls either of them a thrall, so they can be drawn as free women.",
+   "set": {
+    "people": [
+     [
+      "Oriane, the thrall who fills to the brim",
+      "dragonkin",
+      "woman",
+      "curvy",
+      "braided golden hair, brown dragon horns and a long thick eastern dragon tail, golden scales, brown fur tuft"
+     ],
+     [
+      "Brynja, the thrall who hates a spill",
+      "northerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e3045-2",
+   "fault": "Both women are thralls in the story, but the plan calls them only 'the tailor' and 'the former attendant', which makes them free women.",
+   "set": {
+    "people": [
+     [
+      "Margot, the thrall, once a tailor",
+      "westerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "Urzha, the thrall, once an attendant",
+      "orc",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e3069-2",
+   "fault": "The story turns on the queen of the spirits and her wedding, but she is missing from the people.",
+   "set": {
+    "people": [
+     [
+      "the queen of the spirits, a glowing, see-through bride",
+      "elf",
+      "woman",
+      "slender",
+      "long flowing white hair"
+     ],
+     [
+      "a merc dancing with a spirit",
+      "wolfkin",
+      "woman",
+      "curvy",
+      "wolf, long white hair"
+     ],
+     [
+      "a dancing merc",
+      "southerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e3070-2",
+   "fault": "No celestial is in the plan: the captured captain, on whom the story turns, is missing, and only the squad would be seen.",
+   "set": {
+    "people": [
+     [
+      "the squad's leader",
+      "orc",
+      "woman",
+      "toned",
+      ""
+     ],
+     [
+      "the captured celestial captain, with large white feathered wings",
+      "westerner",
+      "woman",
+      "slender",
+      "long silver hair"
+     ],
+     [
+      "a celestial laying shining armour on the grass, with large white feathered wings",
+      "southerner",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e3093-2",
+   "fault": "The duke, whom the whole trick is meant to fool, is missing from the people, and with a cast of women he may be drawn as a woman.",
+   "set": {
+    "people": [
+     [
+      "a merc in a tight uniform",
+      "northerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "a merc keeping a straight face",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the duke inspecting the line",
+      "westerner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  }
+ ]
+}

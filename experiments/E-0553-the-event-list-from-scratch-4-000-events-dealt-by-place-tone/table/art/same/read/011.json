@@ -1,0 +1,266 @@
+{
+ "ids": [
+  "e1386-2",
+  "e1387-2",
+  "e1388-2",
+  "e1390-2",
+  "e1391-2",
+  "e1392-2",
+  "e1393-2",
+  "e1394-2",
+  "e1395-2",
+  "e1396-2",
+  "e1397-2",
+  "e1398-2",
+  "e1400-2",
+  "e1401-2",
+  "e1402-2",
+  "e1406-2",
+  "e1407-2",
+  "e1408-2",
+  "e1409-2",
+  "e1410-2",
+  "e1411-2",
+  "e1412-2",
+  "e1413-2",
+  "e1416-2",
+  "e1417-2",
+  "e1418-2",
+  "e1419-2",
+  "e1420-2",
+  "e1422-2",
+  "e1423-2",
+  "e1424-2",
+  "e1425-2",
+  "e1426-2",
+  "e1428-2",
+  "e1429-2",
+  "e1431-2",
+  "e1432-2",
+  "e1434-2",
+  "e1435-2",
+  "e1437-2",
+  "e1438-2",
+  "e1439-2",
+  "e1440-2",
+  "e1443-2",
+  "e1444-2",
+  "e1445-2",
+  "e1446-2",
+  "e1447-2",
+  "e1448-2",
+  "e1449-2",
+  "e1450-2",
+  "e1452-2",
+  "e1453-2",
+  "e1454-2",
+  "e1456-2",
+  "e1457-2",
+  "e1458-2",
+  "e1460-2",
+  "e1461-2",
+  "e1462-2",
+  "e1463-2",
+  "e1464-2",
+  "e1467-2",
+  "e1468-2",
+  "e1469-2",
+  "e1470-2",
+  "e1471-2",
+  "e1472-2",
+  "e1473-2",
+  "e1474-2",
+  "e1475-2",
+  "e1476-2",
+  "e1477-2",
+  "e1478-2",
+  "e1480-2",
+  "e1481-2",
+  "e1483-2",
+  "e1484-2",
+  "e1485-2",
+  "e1486-2",
+  "e1487-2",
+  "e1488-2",
+  "e1489-2",
+  "e1490-2",
+  "e1491-2",
+  "e1493-2",
+  "e1494-2",
+  "e1496-2",
+  "e1498-2",
+  "e1499-2",
+  "e1501-2",
+  "e1502-2",
+  "e1503-2",
+  "e1504-2",
+  "e1506-2",
+  "e1508-2",
+  "e1509-2",
+  "e1510-2",
+  "e1512-2",
+  "e1514-2"
+ ],
+ "faults": [
+  {
+   "id": "e1397-2",
+   "fault": "The spirits of the grove, who dance with the women, are missing from the people.",
+   "set": {
+    "people": [
+     [
+      "a dancing mercenary",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "a mercenary dancing in the shallows",
+      "catfolk",
+      "woman",
+      "voluptuous",
+      "white tiger, long silver hair"
+     ],
+     [
+      "a glowing spirit of the grove, dancing with them",
+      "elf",
+      "woman",
+      "slender",
+      "long moon-white hair, pale translucent shimmer"
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e1398-2",
+   "fault": "The guard who broke the jar, blamed the thrall and is laughed at is missing from the people.",
+   "set": {
+    "people": [
+     [
+      "Greta, the honest merc",
+      "wolfkin",
+      "woman",
+      "curvy",
+      "German shepherd, brown ponytail"
+     ],
+     [
+      "Aiko, the thrall",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the embarrassed guard who broke the jar",
+      "westerner",
+      "woman",
+      "toned",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1409-2",
+   "fault": "The story is in our Training Hall, but the plan shows an open training ground under a blue sky.",
+   "set": {
+    "place": "a timber training hall with weapon racks along the walls",
+    "hour": "brisk forenoon, sunlight through high windows"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1417-2",
+   "fault": "The arm wrestling needs an opponent, but no carter is among the people.",
+   "set": {
+    "people": [
+     [
+      "the winning merc",
+      "wolfkin",
+      "woman",
+      "toned",
+      "German shepherd, dark brown ponytail"
+     ],
+     [
+      "the losing carter, arm wrestling her",
+      "orc",
+      "woman",
+      "muscular",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1449-2",
+   "fault": "The story is at our own Archery Range, but the plan puts it at the Tournament Grounds.",
+   "set": {
+    "place": "a fort's archery range with a row of straw targets"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1453-2",
+   "fault": "The fairy king, a man and the centre of the story, is only in the view and missing from the people, so he may be drawn as a woman.",
+   "set": {
+    "people": [
+     [
+      "a merc laying down steel",
+      "northerner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "a merc standing watch",
+      "catfolk",
+      "woman",
+      "thick",
+      "white tiger, long white hair"
+     ],
+     [
+      "the fairy king, gigantic, beyond the fields",
+      "elf",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1458-2",
+   "fault": "The enemy spy, a man who runs through the stall and smashes the pots, is missing from the people.",
+   "set": {
+    "people": [
+     [
+      "a merc at the stall",
+      "catfolk",
+      "woman",
+      "curvy",
+      "calico cat, short wavy cream hair"
+     ],
+     [
+      "a merc catching a pot",
+      "orc",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the enemy spy crashing through the stall",
+      "westerner",
+      "man",
+      "hunk",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  }
+ ]
+}

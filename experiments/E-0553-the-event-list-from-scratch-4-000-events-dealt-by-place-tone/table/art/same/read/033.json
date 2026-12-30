@@ -1,0 +1,196 @@
+{
+ "ids": [
+  "e4104-2",
+  "e4105-2",
+  "e4106-2",
+  "e4107-2",
+  "e4108-2",
+  "e4109-2",
+  "e4110-2",
+  "e4111-2",
+  "e4112-2",
+  "e4113-2",
+  "e4114-2",
+  "e4115-2",
+  "e4116-2",
+  "e4117-2",
+  "e4118-2",
+  "e4119-2",
+  "e4120-2",
+  "e4121-2",
+  "e4122-2",
+  "e4123-2",
+  "e4124-2",
+  "e4125-2",
+  "e4127-2",
+  "e4130-2",
+  "e4133-2",
+  "e4134-2",
+  "e4136-2",
+  "e4137-2",
+  "e4138-2",
+  "e4139-2",
+  "e4140-2",
+  "e4141-2",
+  "e4142-2",
+  "e4143-2",
+  "e4144-2",
+  "e4145-2",
+  "e4147-2",
+  "e4148-2",
+  "e4149-2",
+  "e4151-2",
+  "e4153-2",
+  "e4154-2",
+  "e4156-2",
+  "e4158-2",
+  "e4159-2",
+  "e4160-2",
+  "e4161-2",
+  "e4162-2",
+  "e4163-1",
+  "e4163-2",
+  "e4166-2",
+  "e4168-2",
+  "e4169-2",
+  "e4170-2",
+  "e4171-2",
+  "e4172-2",
+  "e4173-2",
+  "e4174-2",
+  "e4175-2",
+  "e4177-2",
+  "e4178-2",
+  "e4180-2",
+  "e4181-2",
+  "e4182-2",
+  "e4183-2",
+  "e4185-2",
+  "e4186-2",
+  "e4187-2",
+  "e4188-2",
+  "e4189-2",
+  "e4194-2",
+  "e4195-2",
+  "e4196-2",
+  "e4198-2",
+  "e4200-2",
+  "e4201-2",
+  "e4202-2",
+  "e4204-2",
+  "e4205-2",
+  "e4206-2",
+  "e4207-2",
+  "e4208-2",
+  "e4211-2",
+  "e4212-2",
+  "e4213-2",
+  "e4215-2",
+  "e4216-2",
+  "e4217-2",
+  "e4218-2",
+  "e4219-2",
+  "e4222-2",
+  "e4223-2",
+  "e4224-2",
+  "e4225-2",
+  "e4226-2",
+  "e4227-2",
+  "e4229-2",
+  "e4230-2",
+  "e4231-2",
+  "e4232-2"
+ ],
+ "faults": [
+  {
+   "id": "e4133-2",
+   "fault": "The story happens in the petrified forest, where a merc pulls hidden flasks out of a hollow stone trunk. The plan shows a vaulted hall of shelves and seeds, with shooting sprouts and a merc who spilled something.",
+   "set": {
+    "place": "a petrified forest of grey stone trunks, one of them hollow",
+    "view": "close, on the hollow trunk and the flasks",
+    "hour": "daytime, pale light between the stone trunks",
+    "people": [
+     [
+      "the merc pulling flasks out of the hollow trunk",
+      "dragonkin",
+      "woman",
+      "curvy",
+      "wavy emerald hair, gold dragon horns and a slim emerald dragon tail with a fin at the tip"
+     ],
+     [
+      "another merc, holding the flasks already found",
+      "southerner",
+      "woman",
+      "voluptuous",
+      ""
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e4156-2",
+   "fault": "The false animal doctor, a man on whom the whole story turns, is missing from people, and nobody is behind. The plan also still calls the Beast Pens a zoo.",
+   "set": {
+    "place": "the front gate of the fort's beast pens, with a covered cart full of sick animals",
+    "view": "medium, the keeper and the false doctor beside the cart",
+    "people": [
+     [
+      "Safiya, the keeper of the Beast Pens",
+      "southerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the false animal doctor, a thief",
+      "westerner",
+      "man",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e4159-2",
+   "fault": "The burglar whom the two rivals catch climbing over the wall is missing from people, and nobody is behind, so the picture shows only two women on a wall.",
+   "set": {
+    "view": "from below, up at both women seizing the burglar at the top of the wall",
+    "people": [
+     [
+      "Sigrid, the merc",
+      "northerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "Ilwen, her rival",
+      "elf",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the burglar, caught climbing over the wall",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4163-1",
+   "fault": "The view shows runners strung out along the road, but in the story nobody runs a race: the men try to carry sacks of flour home as Imani did, and come back limping.",
+   "set": {
+    "view": "front on, Imani ahead with two flour sacks, men limping behind under theirs"
+   },
+   "serious": 3
+  }
+ ]
+}

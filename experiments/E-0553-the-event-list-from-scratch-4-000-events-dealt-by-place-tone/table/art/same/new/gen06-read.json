@@ -1,0 +1,60 @@
+{
+ "ids": [
+  "e0142-2",
+  "e0146-2",
+  "e0351-2",
+  "e0923-2",
+  "e1339-2",
+  "e1389-2",
+  "e1404-2",
+  "e1554-2",
+  "e1999-2",
+  "e2124-2",
+  "e2319-2",
+  "e2781-2",
+  "e2783-2",
+  "e3252-2",
+  "e3609-2",
+  "e4090-2",
+  "e4129-2",
+  "e4152-2",
+  "e4155-2",
+  "e4532-2",
+  "e4620-2",
+  "e5060-2",
+  "e5125-2",
+  "e5167-2",
+  "e5374-2",
+  "e5385-2",
+  "e5399-2",
+  "e5404-2",
+  "e5405-2",
+  "e5429-2",
+  "e5444-2",
+  "e5446-2",
+  "e5452-2",
+  "e5453-2",
+  "e5459-2",
+  "e5763-1",
+  "e5763-2",
+  "e5764-1",
+  "e5764-2",
+  "e5766-1",
+  "e5766-2",
+  "e5768-1",
+  "e5768-2",
+  "e5773-1",
+  "e5773-2"
+ ],
+ "faults": [
+  {
+   "id": "e5399-2",
+   "fault": "The marchers are a dead army of skeletons and only our two mercs are alive among them, but the plan puts a crowd of living westerner and orc women behind; the skeleton column is already in the place",
+   "set": {
+    "behind": "nobody",
+    "others": []
+   },
+   "serious": 3
+  }
+ ]
+}

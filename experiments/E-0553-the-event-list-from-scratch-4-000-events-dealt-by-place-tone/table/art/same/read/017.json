@@ -1,0 +1,286 @@
+{
+ "ids": [
+  "e2127-1",
+  "e2127-2",
+  "e2128-2",
+  "e2129-2",
+  "e2131-2",
+  "e2133-2",
+  "e2134-2",
+  "e2135-2",
+  "e2137-2",
+  "e2138-2",
+  "e2139-2",
+  "e2140-2",
+  "e2141-2",
+  "e2142-2",
+  "e2143-2",
+  "e2145-2",
+  "e2146-2",
+  "e2147-2",
+  "e2148-2",
+  "e2149-2",
+  "e2150-2",
+  "e2151-2",
+  "e2152-2",
+  "e2153-2",
+  "e2154-2",
+  "e2155-2",
+  "e2157-2",
+  "e2158-2",
+  "e2159-2",
+  "e2160-2",
+  "e2161-2",
+  "e2162-2",
+  "e2164-2",
+  "e2166-2",
+  "e2167-2",
+  "e2168-2",
+  "e2169-2",
+  "e2170-2",
+  "e2171-2",
+  "e2172-2",
+  "e2173-2",
+  "e2174-2",
+  "e2175-2",
+  "e2176-2",
+  "e2179-2",
+  "e2180-2",
+  "e2181-2",
+  "e2182-2",
+  "e2183-2",
+  "e2184-2",
+  "e2186-2",
+  "e2187-2",
+  "e2189-2",
+  "e2190-2",
+  "e2191-2",
+  "e2192-2",
+  "e2193-2",
+  "e2195-2",
+  "e2196-2",
+  "e2197-2",
+  "e2198-2",
+  "e2199-2",
+  "e2200-2",
+  "e2202-2",
+  "e2203-2",
+  "e2204-2",
+  "e2206-2",
+  "e2207-2",
+  "e2208-2",
+  "e2209-2",
+  "e2210-2",
+  "e2211-2",
+  "e2212-2",
+  "e2213-2",
+  "e2214-2",
+  "e2215-2",
+  "e2216-2",
+  "e2218-2",
+  "e2219-2",
+  "e2220-2",
+  "e2221-2",
+  "e2222-2",
+  "e2223-2",
+  "e2225-2",
+  "e2226-2",
+  "e2227-2",
+  "e2228-2",
+  "e2229-2",
+  "e2230-2",
+  "e2231-2",
+  "e2232-2",
+  "e2233-2",
+  "e2234-2",
+  "e2235-2",
+  "e2236-2",
+  "e2238-2",
+  "e2239-2",
+  "e2240-2",
+  "e2241-2",
+  "e2242-2"
+ ],
+ "faults": [
+  {
+   "id": "e2131-2",
+   "fault": "The captive threatened with the cold iron is missing from people, so the torturer has nobody to threaten.",
+   "set": {
+    "people": [
+     [
+      "Akemi, the torturer, holding the cold iron",
+      "easterner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the captive, chained and no longer afraid",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2160-2",
+   "fault": "The greenskins chasing the squad are missing: people has only the two mercs, and those behind are elves.",
+   "set": {
+    "people": [
+     [
+      "a merc throwing jerky",
+      "wolfkin",
+      "woman",
+      "toned",
+      "wolf, long blonde hair"
+     ],
+     [
+      "a merc running ahead",
+      "southerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "a hungry greenskin snatching up the jerky",
+      "orc",
+      "woman",
+      "muscular",
+      ""
+     ]
+    ],
+    "behind": "a crowd",
+    "others": [
+     "orc"
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e2162-2",
+   "fault": "The thief who cuts the purse is missing from people, so the picture shows only a merry evening and no robbery.",
+   "set": {
+    "people": [
+     [
+      "the merc singing loudest",
+      "southerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the merc with her arm round her",
+      "catfolk",
+      "woman",
+      "curvy",
+      "cat, long ginger hair"
+     ],
+     [
+      "the thief cutting the purse from the bench, unseen",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2170-2",
+   "fault": "The djinn who grants the wish is missing from people, and the place does not say that it is inside the cave.",
+   "set": {
+    "place": "a high rock ledge inside a vast cave, above jewel trees",
+    "people": [
+     [
+      "the merc in plain grey, holding the old lamp",
+      "elf",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the djinn rising from the lamp",
+      "southerner",
+      "man",
+      "muscular",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e2196-2",
+   "fault": "The place is a tournament field with stands, but the story happens at the Archery Range.",
+   "set": {
+    "place": "the fort's archery range, clean straw targets, arrows stuck in the fence and grass",
+    "view": "wide, from beside the targets"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2207-2",
+   "fault": "The queen of the mermaids, to whom the crown is given back, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "the merc holding out the crown",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the merc at the net",
+      "southerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the mermaid queen, rising from the water",
+      "elf",
+      "woman",
+      "voluptuous",
+      "long sea-green hair, a shimmering fish tail instead of legs, bare head without a crown"
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e2231-2",
+   "fault": "The guard who hears that the song mocks him is missing from people; the story calls him he, but the plan would make him a woman.",
+   "set": {
+    "people": [
+     [
+      "a thrall leading the song",
+      "southerner",
+      "woman",
+      "plump",
+      ""
+     ],
+     [
+      "a grinning thrall",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the guard who has just understood the words",
+      "westerner",
+      "man",
+      "musclegut",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

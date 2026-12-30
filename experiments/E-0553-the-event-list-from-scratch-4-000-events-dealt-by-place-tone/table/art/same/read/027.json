@@ -1,0 +1,347 @@
+{
+ "ids": [
+  "e3357-2",
+  "e3358-2",
+  "e3362-2",
+  "e3363-2",
+  "e3364-2",
+  "e3365-2",
+  "e3366-2",
+  "e3367-2",
+  "e3368-2",
+  "e3369-2",
+  "e3370-2",
+  "e3371-2",
+  "e3372-2",
+  "e3373-2",
+  "e3374-2",
+  "e3377-2",
+  "e3378-2",
+  "e3381-2",
+  "e3383-2",
+  "e3384-2",
+  "e3385-2",
+  "e3386-2",
+  "e3387-2",
+  "e3388-2",
+  "e3389-2",
+  "e3390-2",
+  "e3391-2",
+  "e3392-2",
+  "e3396-2",
+  "e3397-2",
+  "e3398-2",
+  "e3399-2",
+  "e3400-2",
+  "e3402-2",
+  "e3403-2",
+  "e3404-2",
+  "e3405-2",
+  "e3406-2",
+  "e3407-2",
+  "e3408-2",
+  "e3409-2",
+  "e3410-2",
+  "e3411-2",
+  "e3412-2",
+  "e3413-2",
+  "e3415-2",
+  "e3416-2",
+  "e3417-2",
+  "e3418-2",
+  "e3419-2",
+  "e3420-2",
+  "e3421-2",
+  "e3422-2",
+  "e3423-2",
+  "e3426-2",
+  "e3427-2",
+  "e3428-2",
+  "e3430-2",
+  "e3431-2",
+  "e3432-2",
+  "e3433-2",
+  "e3437-2",
+  "e3438-2",
+  "e3439-2",
+  "e3440-2",
+  "e3442-2",
+  "e3444-2",
+  "e3446-2",
+  "e3448-2",
+  "e3449-2",
+  "e3450-2",
+  "e3452-2",
+  "e3453-2",
+  "e3455-2",
+  "e3456-2",
+  "e3457-2",
+  "e3458-2",
+  "e3459-2",
+  "e3460-2",
+  "e3461-2",
+  "e3462-2",
+  "e3464-2",
+  "e3465-2",
+  "e3468-2",
+  "e3472-2",
+  "e3473-2",
+  "e3474-2",
+  "e3477-2",
+  "e3478-2",
+  "e3479-2",
+  "e3481-2",
+  "e3482-2",
+  "e3483-2",
+  "e3484-2",
+  "e3485-2",
+  "e3486-2",
+  "e3488-2",
+  "e3489-2",
+  "e3491-2",
+  "e3492-2"
+ ],
+ "faults": [
+  {
+   "id": "e3409-2",
+   "fault": "The demon stallholder who trades the charms for the pickles is missing from people, so no demon is seen at the demon bazaar.",
+   "set": {
+    "view": "over the stallholder's shoulder, across the stall",
+    "people": [
+     [
+      "a merc holding out the jar",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "a merc eyeing the charms",
+      "catfolk",
+      "woman",
+      "voluptuous",
+      "leopard, short black hair"
+     ],
+     [
+      "the stallholder with a box of charms",
+      "demon",
+      "woman",
+      "voluptuous",
+      "long dark red hair, curled black demon horns"
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e3421-2",
+   "fault": "The story is at our Quarry at noon, but the plan shows an underground mine cave by lamplight.",
+   "set": {
+    "place": "an open stone quarry with an upturned crate as race track",
+    "hour": "noon, bright sun"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e3423-2",
+   "fault": "The story calls the Jarl's shieldbearer he, but the plan makes him a woman.",
+   "set": {
+    "people": [
+     [
+      "the Jarl's shieldbearer",
+      "northerner",
+      "man",
+      "bear",
+      ""
+     ],
+     [
+      "a shivering merc",
+      "southerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e3426-2",
+   "fault": "The captain, whom the thrall curses and who thanks her, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Verdessa, the gagged thrall",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "long green hair, ivory dragon horns and a heavy green dragon tail with smooth leaf-bright scales"
+     ],
+     [
+      "the captain",
+      "westerner",
+      "woman",
+      "toned",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e3432-2",
+   "fault": "The sweet seller, a man who makes the bet and loses it, is missing from people.",
+   "set": {
+    "view": "over the sweet seller's shoulder, from behind the stall",
+    "people": [
+     [
+      "Viola, one of the sisters",
+      "dragonkin",
+      "woman",
+      "curvy",
+      "long violet hair, silver dragon horns and a thick violet dragon tail, scaled, a silver crest low on top"
+     ],
+     [
+      "Lavinia, her sister and near double",
+      "dragonkin",
+      "woman",
+      "curvy",
+      "long violet hair, silver dragon horns and a heavy violet dragon tail covered in smooth, silver-rimmed scales"
+     ],
+     [
+      "the sweet seller",
+      "westerner",
+      "man",
+      "bear",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e3440-2",
+   "fault": "The notice hangs at the Whipping Yard, but the plan shows the front door of a stone hall.",
+   "set": {
+    "place": "a walled whipping yard with a notice board and a pillory"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e3444-2",
+   "fault": "The story has a male merchant and his male thrall, but the plan shows a woman, the Bazaar Master's cousin, instead of the merchant, and the thrall is missing.",
+   "set": {
+    "people": [
+     [
+      "the furious merchant of the Catfolk Bazaar",
+      "catfolk",
+      "man",
+      "bear",
+      "cat, short black hair"
+     ],
+     [
+      "Maerwen, the handler",
+      "elf",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the stubborn thrall, obeying only Maerwen",
+      "westerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e3449-2",
+   "fault": "Snezana is the only trainee who came and has the teacher to herself, but the plan puts others behind her and leaves out the teacher.",
+   "set": {
+    "behind": "nobody",
+    "others": [],
+    "people": [
+     [
+      "Snezana, the trainee, dripping wet",
+      "wolfkin",
+      "woman",
+      "toned",
+      "wolf, long white hair"
+     ],
+     [
+      "the teacher",
+      "westerner",
+      "woman",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e3458-2",
+   "fault": "The captured hunter, a man whom the shaman buys back, is missing from people.",
+   "set": {
+    "view": "medium, baskets between them, the captive hunter beside the merc",
+    "people": [
+     [
+      "the merc striking the deal",
+      "wolfkin",
+      "woman",
+      "curvy",
+      "grey wolf, braided black hair"
+     ],
+     [
+      "the tribe's shaman",
+      "catfolk",
+      "woman",
+      "voluptuous",
+      "jaguar, long dark hair with beads"
+     ],
+     [
+      "the captured hunter of the tribe",
+      "catfolk",
+      "man",
+      "lean",
+      "jaguar, short dark hair"
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e3478-2",
+   "fault": "The judge is a man in the plan, but the story never calls the judge he, so by the cast she is a woman.",
+   "set": {
+    "people": [
+     [
+      "Layla, the honest merc",
+      "southerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the accused shopkeeper",
+      "wolfkin",
+      "man",
+      "bear",
+      "grey wolf"
+     ],
+     [
+      "the elderly judge",
+      "westerner",
+      "woman",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

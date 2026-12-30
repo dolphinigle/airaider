@@ -1,0 +1,252 @@
+{
+ "ids": [
+  "e3230-2",
+  "e3233-2",
+  "e3234-2",
+  "e3235-2",
+  "e3237-2",
+  "e3239-2",
+  "e3241-2",
+  "e3242-2",
+  "e3243-2",
+  "e3244-2",
+  "e3245-2",
+  "e3247-2",
+  "e3248-2",
+  "e3249-2",
+  "e3250-2",
+  "e3251-2",
+  "e3253-2",
+  "e3254-2",
+  "e3255-2",
+  "e3256-2",
+  "e3257-2",
+  "e3258-2",
+  "e3259-2",
+  "e3262-2",
+  "e3263-2",
+  "e3264-2",
+  "e3265-2",
+  "e3266-2",
+  "e3267-2",
+  "e3269-2",
+  "e3270-2",
+  "e3271-2",
+  "e3272-2",
+  "e3273-2",
+  "e3274-2",
+  "e3275-2",
+  "e3276-2",
+  "e3277-2",
+  "e3279-2",
+  "e3281-2",
+  "e3282-2",
+  "e3283-2",
+  "e3284-2",
+  "e3285-2",
+  "e3286-2",
+  "e3287-2",
+  "e3288-2",
+  "e3289-2",
+  "e3290-2",
+  "e3291-2",
+  "e3292-2",
+  "e3293-2",
+  "e3294-2",
+  "e3295-2",
+  "e3296-2",
+  "e3298-2",
+  "e3299-2",
+  "e3301-2",
+  "e3302-2",
+  "e3303-2",
+  "e3304-2",
+  "e3308-2",
+  "e3310-2",
+  "e3311-2",
+  "e3312-2",
+  "e3313-2",
+  "e3314-2",
+  "e3315-2",
+  "e3316-2",
+  "e3317-2",
+  "e3318-2",
+  "e3319-2",
+  "e3320-2",
+  "e3322-2",
+  "e3323-2",
+  "e3324-2",
+  "e3325-2",
+  "e3326-2",
+  "e3327-2",
+  "e3328-2",
+  "e3329-2",
+  "e3330-2",
+  "e3331-2",
+  "e3333-2",
+  "e3335-2",
+  "e3337-2",
+  "e3338-2",
+  "e3341-2",
+  "e3342-2",
+  "e3343-2",
+  "e3344-2",
+  "e3346-2",
+  "e3347-2",
+  "e3348-2",
+  "e3350-2",
+  "e3352-2",
+  "e3353-2",
+  "e3354-2",
+  "e3355-2",
+  "e3356-2"
+ ],
+ "faults": [
+  {
+   "id": "e3239-2",
+   "fault": "The two quarrelling merchants, on whom the story turns, are missing from people.",
+   "set": {
+    "people": [
+     [
+      "Lehua, the envoy",
+      "southerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "a stubborn merchant",
+      "northerner",
+      "woman",
+      "thick",
+      ""
+     ],
+     [
+      "the rival merchant",
+      "easterner",
+      "woman",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e3239-2",
+   "fault": "The place is an embassy, but the story is set in our Envoy's Office.",
+   "set": {
+    "place": "an envoy's office with a round table"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e3247-2",
+   "fault": "The place is a training pit, but the story is set in our Thrall Exercise Yard.",
+   "set": {
+    "place": "an open exercise yard lined with straw dummies in iron collars"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e3259-2",
+   "fault": "The shape changer in the captain's form is a man, but the cast is all women and the story never calls the prisoner or the captain he.",
+   "set": {
+    "people": [
+     [
+      "Grisha, the former jailer",
+      "orc",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the shape changer in the captain's form",
+      "northerner",
+      "woman",
+      "toned",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e3262-2",
+   "fault": "The view calls the deserters men, but the cast is all women and the story never calls them he.",
+   "set": {
+    "view": "from behind the fleeing women deserters, towards Lyska"
+   },
+   "serious": 4
+  },
+  {
+   "id": "e3282-2",
+   "fault": "Vaelis is called the merchant, which makes a thrall a free trader; she only used to be one, and nothing in the plan shows that the two are thralls.",
+   "set": {
+    "people": [
+     [
+      "Vaelis, the thrall who was once a merchant",
+      "elf",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "Gudrun, the dim thrall",
+      "northerner",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e3284-2",
+   "fault": "The trader who is being paid twice is missing: he is not in people, and nobody is behind.",
+   "set": {
+    "people": [
+     [
+      "Shirin, the beautiful merc",
+      "catfolk",
+      "woman",
+      "voluptuous",
+      "tiger, long wavy orange hair"
+     ],
+     [
+      "our clerk",
+      "westerner",
+      "man",
+      "lean",
+      ""
+     ],
+     [
+      "the trader being paid",
+      "southerner",
+      "man",
+      "bear",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e3329-2",
+   "fault": "The golem that the squad follows is nowhere in the plan.",
+   "set": {
+    "view": "from behind the line of mercs, the big golem walking ahead of them"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e3356-2",
+   "fault": "The two farmers who are getting married are nowhere in the plan, so the wedding cannot be seen.",
+   "set": {
+    "view": "low, from beside the milking stool, Ysolde marrying the two women farmers just behind the cow"
+   },
+   "serious": 2
+  }
+ ]
+}

@@ -3087,22 +3087,22 @@
  },
  "crybaby": {
   "kind": "merc",
-  "who": "Has tears for everything: goodbyes, puppies, a really good soup. Cries through the whole fight, and is still standing at the end of it.",
-  "talks": "Sniffs and wails in the middle of the sentence, \"waaah!\", \"it's so beautiful!\". Blows their nose and goes on.",
-  "apart": "Not the mood swinger, who has every mood: the crybaby has one answer to all of them.",
+  "who": "A normal, friendly person who is very easily scared. A noise in the dark or a big spider is enough, and only then come the tears and the wailing.",
+  "talks": "Like anybody: plain, friendly, a little timid. Jumps when startled (\"Eek! Oh, it's you.\"). Really frightened, bursts out crying: \"Waah!\" Embarrassed about it a moment later.",
+  "apart": "Not the coward, who bargains to stay out of danger, nor the nervous wreck, who worries all day: the crybaby is fine until something scares them.",
   "gender": "any",
   "family": "Drama",
   "lines": {
-   "Meeting you": "You're so kind! Waaah! I promised I wouldn't cry!",
-   "Given a job": "I'll do my best! *sniff* I'm not sad! I'm happy!",
-   "Before a fight": "I don't want to go! Waaah! Wait for me!",
-   "Hurt": "It hurts! It really hurts! Waaah! Don't look!",
-   "A win": "We're all alive! Waaah! Come here, everybody!",
-   "At the fort": "The soup is so good! *sniff* Who made this?"
+   "Meeting you": "Hi! Nice to meet you. It's not haunted here, is it?",
+   "Given a job": "Sure, I can do that. Nothing scary in there, right?",
+   "Before a fight": "They're so big! Waah! Don't leave me!",
+   "Hurt": "Ow! There's blood! Is that mine?!",
+   "A win": "Is it over? Phew. I wasn't crying. Not much.",
+   "At the fort": "Who wants to walk to the well with me? It's dark out."
   },
   "voice": {
-   "man": "A man in his twenties with a thin, nasal voice, tender, voice always a little wobbly, easily moved to tears.",
-   "woman": "A woman in her twenties with a high, thin voice, tender, voice always a little wobbly, easily moved to tears."
+   "man": "A man in his twenties with an airy voice, ordinary and friendly, a little timid.",
+   "woman": "A woman in her twenties with a soft-spoken voice, ordinary and friendly, a little timid."
   }
  },
  "bard": {

@@ -1,0 +1,229 @@
+{
+ "ids": [
+  "e2492-2",
+  "e2493-2",
+  "e2494-2",
+  "e2495-2",
+  "e2496-2",
+  "e2497-2",
+  "e2499-2",
+  "e2501-2",
+  "e2502-2",
+  "e2503-2",
+  "e2506-2",
+  "e2509-2",
+  "e2511-2",
+  "e2513-2",
+  "e2514-2",
+  "e2515-2",
+  "e2516-2",
+  "e2517-2",
+  "e2518-2",
+  "e2519-2",
+  "e2520-2",
+  "e2521-2",
+  "e2522-2",
+  "e2523-2",
+  "e2524-2",
+  "e2525-2",
+  "e2526-2",
+  "e2528-2",
+  "e2530-2",
+  "e2531-2",
+  "e2532-2",
+  "e2533-2",
+  "e2534-2",
+  "e2535-2",
+  "e2536-2",
+  "e2537-2",
+  "e2538-2",
+  "e2539-2",
+  "e2541-2",
+  "e2542-2",
+  "e2543-2",
+  "e2545-2",
+  "e2547-2",
+  "e2548-2",
+  "e2549-2",
+  "e2551-2",
+  "e2552-2",
+  "e2554-2",
+  "e2555-2",
+  "e2556-2",
+  "e2557-2",
+  "e2558-1",
+  "e2558-2",
+  "e2559-2",
+  "e2560-2",
+  "e2561-2",
+  "e2562-2",
+  "e2563-2",
+  "e2564-2",
+  "e2565-2",
+  "e2566-2",
+  "e2568-2",
+  "e2569-2",
+  "e2570-2",
+  "e2571-2",
+  "e2572-2",
+  "e2574-2",
+  "e2575-2",
+  "e2576-2",
+  "e2577-2",
+  "e2578-2",
+  "e2579-2",
+  "e2580-2",
+  "e2581-2",
+  "e2584-2",
+  "e2585-2",
+  "e2587-2",
+  "e2588-2",
+  "e2589-2",
+  "e2591-2",
+  "e2592-2",
+  "e2593-2",
+  "e2594-2",
+  "e2595-2",
+  "e2596-2",
+  "e2598-2",
+  "e2599-2",
+  "e2600-2",
+  "e2601-2",
+  "e2602-2",
+  "e2604-2",
+  "e2605-2",
+  "e2606-2",
+  "e2607-2",
+  "e2608-2",
+  "e2609-2",
+  "e2610-2",
+  "e2613-2",
+  "e2614-2",
+  "e2615-2"
+ ],
+ "faults": [
+  {
+   "id": "e2495-2",
+   "fault": "The story is set in our Quarry, but the plan shows a mine tunnel.",
+   "set": {
+    "place": "a low rock passage in a stone quarry, with cut stone blocks"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e2532-2",
+   "fault": "The money changer, a man who shakes his head over the coins, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "the merc with the coin bag",
+      "dragonkin",
+      "woman",
+      "curvy",
+      "short blue hair, black dragon horns and a heavy blue dragon tail, black plates riding above glinting scales"
+     ],
+     [
+      "the merc leaning on the counter",
+      "northerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the money changer shaking his head",
+      "easterner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2552-2",
+   "fault": "The story is set in the Whipping Yard, but the plan shows an indoor pillory hall.",
+   "set": {
+    "place": "an open-air whipping yard with pillories and chaining posts"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2562-2",
+   "fault": "The beggar whose crutch is twisted open is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Nimue, the former thief",
+      "elf",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "Shurga, the former craftsman",
+      "orc",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the beggar caught with the crutch",
+      "westerner",
+      "woman",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e2584-2",
+   "fault": "Both women are thralls, but the plan calls them only a former bandit and a former thief, so they look like free people.",
+   "set": {
+    "people": [
+     [
+      "Tessara, the thrall who was an outlaw",
+      "dragonkin",
+      "woman",
+      "slender",
+      "short teal hair, dark dragon horns and a heavy teal dragon tail bristling with dark spikes over rugged scales"
+     ],
+     [
+      "Nimue, the thrall who was a thief",
+      "elf",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2591-2",
+   "fault": "The imps who bring the merc furs are nowhere in the plan, which leaves her alone on the throne.",
+   "set": {
+    "view": "low, up at the throne, small imps offering her furs"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2609-2",
+   "fault": "The story is set in our Hostel, but the plan calls the place our inn.",
+   "set": {
+    "place": "a long table in our hostel"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e2613-2",
+   "fault": "The devils besieging the chapel are nowhere in the plan.",
+   "set": {
+    "view": "from the altar, towards the wet doorway, devils crowding outside"
+   },
+   "serious": 3
+  }
+ ]
+}

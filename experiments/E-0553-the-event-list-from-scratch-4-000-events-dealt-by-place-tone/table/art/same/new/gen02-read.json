@@ -1,0 +1,83 @@
+{
+ "ids": [
+  "e0027-2",
+  "e0352-2",
+  "e0483-2",
+  "e0758-2",
+  "e1134-2",
+  "e1276-2",
+  "e1367-2",
+  "e1495-2",
+  "e1653-2",
+  "e1662-2",
+  "e2064-2",
+  "e2802-2",
+  "e3722-2",
+  "e3885-2",
+  "e4073-2",
+  "e4176-2",
+  "e4250-2",
+  "e4269-2",
+  "e4469-2",
+  "e4799-2",
+  "e4927-2",
+  "e5150-2",
+  "e5248-2",
+  "e5295-2",
+  "e5367-2",
+  "e5371-2",
+  "e5377-2",
+  "e5379-2",
+  "e5382-2",
+  "e5383-2",
+  "e5395-2",
+  "e5411-2",
+  "e5425-2",
+  "e5433-2",
+  "e5450-2",
+  "e5460-2",
+  "e5464-2",
+  "e5466-2",
+  "e5469-2",
+  "e5756-1",
+  "e5756-2",
+  "e5757-2",
+  "e5770-1",
+  "e5770-2",
+  "e5771-1",
+  "e5771-2"
+ ],
+ "faults": [
+  {
+   "id": "e1662-2",
+   "fault": "The fisherman is missing: the story turns on Minseo being left alone in the boat with him, but the plan has only the two mercs, so she seems to be alone.",
+   "set": {
+    "people": [
+     [
+      "Minseo, the chaste merc in the boat, aged thirty-one",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the nice fisherman at the oars, aged thirty-five",
+      "westerner",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "Safiya, the sociable merc waving from the shore, aged twenty-eight",
+      "catfolk",
+      "woman",
+      "curvy",
+      "calico cat, long wavy ginger hair"
+     ]
+    ],
+    "view": "close on Minseo and the fisherman in the boat, Safiya small on the shore behind, waving"
+   },
+   "serious": 4
+  }
+ ]
+}

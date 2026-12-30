@@ -1,0 +1,170 @@
+{
+ "ids": [
+  "e4752-2",
+  "e4753-2",
+  "e4754-2",
+  "e4755-2",
+  "e4757-2",
+  "e4759-2",
+  "e4760-2",
+  "e4762-2",
+  "e4763-2",
+  "e4764-2",
+  "e4767-2",
+  "e4768-2",
+  "e4770-2",
+  "e4772-2",
+  "e4773-2",
+  "e4775-2",
+  "e4776-2",
+  "e4777-2",
+  "e4780-2",
+  "e4781-2",
+  "e4782-2",
+  "e4784-2",
+  "e4785-2",
+  "e4786-2",
+  "e4787-2",
+  "e4789-2",
+  "e4790-2",
+  "e4791-2",
+  "e4792-2",
+  "e4793-2",
+  "e4794-2",
+  "e4795-2",
+  "e4797-2",
+  "e4800-2",
+  "e4801-2",
+  "e4802-2",
+  "e4803-2",
+  "e4804-2",
+  "e4805-2",
+  "e4806-2",
+  "e4807-2",
+  "e4808-2",
+  "e4809-2",
+  "e4810-2",
+  "e4811-2",
+  "e4812-2",
+  "e4814-2",
+  "e4816-2",
+  "e4817-2",
+  "e4818-2",
+  "e4819-2",
+  "e4820-2",
+  "e4821-2",
+  "e4823-2",
+  "e4824-2",
+  "e4825-2",
+  "e4826-2",
+  "e4827-2",
+  "e4829-2",
+  "e4830-2",
+  "e4831-2",
+  "e4832-2",
+  "e4833-2",
+  "e4834-2",
+  "e4836-2",
+  "e4838-2",
+  "e4839-2",
+  "e4842-2",
+  "e4843-2",
+  "e4845-2",
+  "e4846-2",
+  "e4847-2",
+  "e4851-2",
+  "e4852-2",
+  "e4853-2",
+  "e4854-2",
+  "e4856-2",
+  "e4857-2",
+  "e4859-2",
+  "e4861-2",
+  "e4862-2",
+  "e4863-2",
+  "e4864-2",
+  "e4865-2",
+  "e4866-2",
+  "e4868-2",
+  "e4871-2",
+  "e4872-2",
+  "e4873-2",
+  "e4874-2",
+  "e4875-2",
+  "e4876-2",
+  "e4877-2",
+  "e4879-2",
+  "e4880-2",
+  "e4882-2",
+  "e4883-2",
+  "e4884-2",
+  "e4885-2",
+  "e4886-2"
+ ],
+ "faults": [
+  {
+   "id": "e4790-2",
+   "fault": "The place still has the old name: the story is set in our Hostel, the plan says our Inn.",
+   "set": {
+    "place": "the common room of our Hostel, by a big window"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e4803-2",
+   "fault": "The story happens in our Whipping Yard, but the plan shows a vaulted indoor hall.",
+   "set": {
+    "place": "a walled whipping yard with a pillory and iron lamps"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4845-2",
+   "fault": "The story is about a masked archer at our Archery Range, but the plan shows a masked rider on a jousting ground.",
+   "set": {
+    "place": "an archery range with straw targets and full wooden stands",
+    "view": "low, from beside the shooting line",
+    "people": [
+     [
+      "the masked archer drawing her bow",
+      "southerner",
+      "woman",
+      "toned",
+      ""
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e4879-2",
+   "fault": "The greedy king's ghost, who fills the sack and on whom the whole story turns, is missing from the people.",
+   "set": {
+    "people": [
+     [
+      "the merc with the sack",
+      "southerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "her friend",
+      "wolfkin",
+      "woman",
+      "curvy",
+      "wolf, short white hair"
+     ],
+     [
+      "the greedy king's ghost, pouring gems into the sack",
+      "westerner",
+      "man",
+      "mature",
+      "pale, see-through and glowing, with a crown"
+     ]
+    ]
+   },
+   "serious": 4
+  }
+ ]
+}

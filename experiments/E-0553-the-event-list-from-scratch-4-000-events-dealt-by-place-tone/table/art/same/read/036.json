@@ -1,0 +1,312 @@
+{
+ "ids": [
+  "e4504-2",
+  "e4505-2",
+  "e4506-2",
+  "e4507-2",
+  "e4508-2",
+  "e4509-2",
+  "e4510-2",
+  "e4511-2",
+  "e4512-2",
+  "e4513-2",
+  "e4514-2",
+  "e4515-2",
+  "e4516-2",
+  "e4517-2",
+  "e4518-2",
+  "e4519-2",
+  "e4520-2",
+  "e4521-2",
+  "e4522-2",
+  "e4523-2",
+  "e4524-2",
+  "e4525-2",
+  "e4529-2",
+  "e4531-2",
+  "e4534-2",
+  "e4535-2",
+  "e4536-2",
+  "e4538-2",
+  "e4540-2",
+  "e4541-2",
+  "e4543-2",
+  "e4544-2",
+  "e4545-2",
+  "e4546-2",
+  "e4547-2",
+  "e4548-2",
+  "e4549-2",
+  "e4550-2",
+  "e4551-2",
+  "e4552-2",
+  "e4553-2",
+  "e4554-2",
+  "e4555-2",
+  "e4556-2",
+  "e4557-2",
+  "e4558-2",
+  "e4559-2",
+  "e4560-2",
+  "e4561-2",
+  "e4562-2",
+  "e4563-2",
+  "e4565-2",
+  "e4566-2",
+  "e4568-2",
+  "e4569-2",
+  "e4571-2",
+  "e4573-2",
+  "e4574-2",
+  "e4575-2",
+  "e4576-2",
+  "e4577-2",
+  "e4578-2",
+  "e4579-2",
+  "e4580-2",
+  "e4582-2",
+  "e4584-2",
+  "e4585-2",
+  "e4586-2",
+  "e4587-2",
+  "e4588-2",
+  "e4589-2",
+  "e4590-2",
+  "e4591-2",
+  "e4592-2",
+  "e4593-2",
+  "e4594-2",
+  "e4595-2",
+  "e4596-2",
+  "e4597-2",
+  "e4599-2",
+  "e4600-2",
+  "e4601-2",
+  "e4603-2",
+  "e4604-2",
+  "e4605-2",
+  "e4606-2",
+  "e4609-2",
+  "e4610-2",
+  "e4611-2",
+  "e4612-2",
+  "e4614-2",
+  "e4615-2",
+  "e4618-2",
+  "e4621-2",
+  "e4624-2",
+  "e4625-2",
+  "e4626-2",
+  "e4627-2",
+  "e4628-2",
+  "e4629-2"
+ ],
+ "faults": [
+  {
+   "id": "e4514-2",
+   "fault": "Nyxara never came to the supper, but the plan puts her in front at the table with Ximena",
+   "set": {
+    "view": "close on Ximena, the empty chair across from her",
+    "people": [
+     [
+      "Ximena, the southern merc",
+      "southerner",
+      "woman",
+      "voluptuous",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e4531-2",
+   "fault": "the mushroom seller, a man in the story, is missing from people",
+   "set": {
+    "view": "at ground level, both picking up spilled mushrooms",
+    "people": [
+     [
+      "Sayuri, the clumsy merc",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the mushroom seller",
+      "westerner",
+      "man",
+      "chubby",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4535-2",
+   "fault": "Zora is a thrall who used to be a hunter, but the plan calls her simply the hunter, a free person",
+   "set": {
+    "people": [
+     [
+      "Thyra, riding with a spear",
+      "dragonkin",
+      "woman",
+      "curvy",
+      "green braided hair, brown dragon horns and a thick meadow-green dragon tail with scales and brown bony plates"
+     ],
+     [
+      "Zora, the thrall who was a hunter",
+      "wolfkin",
+      "woman",
+      "slender",
+      "wolf, long red hair"
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4553-2",
+   "fault": "the dead clerk, a man who reads the names and holds out the candles, is missing from people",
+   "set": {
+    "view": "from the side, the clerk at his desk holding out a candle",
+    "people": [
+     [
+      "the dead clerk reading his list",
+      "westerner",
+      "man",
+      "slender",
+      "deathly pale, thin white hair"
+     ],
+     [
+      "the merc taking a candle",
+      "southerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the merc with an armful of candles",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e4557-2",
+   "fault": "the view looks away from the wall, so the pinned blueprint the story is about cannot be seen",
+   "set": {
+    "view": "from the side, the blueprint on the wall and the women before it"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4578-2",
+   "fault": "the captive chained to her desk and the innkeeper are missing, a rich lady stands there instead, and the place is a hall with a rack of irons, not the Obedience Classroom",
+   "set": {
+    "place": "an obedience classroom with rows of wooden desks fitted with shackles",
+    "view": "medium, the captive at her desk in front",
+    "hour": "bright afternoon",
+    "people": [
+     [
+      "the captive chained to her desk, pouring wine",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the pleased innkeeper holding out her cup",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "short black hair, red dragon horns and a heavy black dragon tail, polished scales topped with lacquered red plates"
+     ],
+     [
+      "a proud guard",
+      "catfolk",
+      "woman",
+      "curvy",
+      "white tiger, long white hair"
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e4580-2",
+   "fault": "the client, a man who won the bet and pays the squad, is missing from people",
+   "set": {
+    "view": "medium, from the side, the client at his door paying the mercs",
+    "people": [
+     [
+      "the happy client with a purse",
+      "westerner",
+      "man",
+      "chubby",
+      ""
+     ],
+     [
+      "a merc of the squad",
+      "dragonkin",
+      "woman",
+      "curvy",
+      "teal hair in a ponytail, short white dragon horns and a heavy teal dragon tail in smooth, glossy scales"
+     ],
+     [
+      "a merc of the squad",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4586-2",
+   "fault": "the rude cousin, a man the story turns on, is missing from people",
+   "set": {
+    "view": "medium, the fighter in front, the cousin shrinking back",
+    "people": [
+     [
+      "Aurenza, the noble-born merc",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "long black hair in a high knot, golden dragon horns and a long eastern dragon tail, thick, gold-scaled, with a glossy black tuft"
+     ],
+     [
+      "Nyasha, the prize fighter",
+      "southerner",
+      "woman",
+      "toned",
+      ""
+     ],
+     [
+      "the rude cousin",
+      "dragonkin",
+      "man",
+      "slender",
+      "short black hair, golden dragon horns and a long eastern dragon tail, gold-scaled, with a black tuft"
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e4615-2",
+   "fault": "the story is set in the Mage's Study, but the plan shows a storeroom under a mage tower",
+   "set": {
+    "place": "a mage's study with bookshelves and an open crate of wands"
+   },
+   "serious": 2
+  }
+ ]
+}

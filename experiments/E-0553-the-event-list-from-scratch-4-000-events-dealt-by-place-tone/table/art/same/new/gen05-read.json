@@ -1,0 +1,60 @@
+{
+ "ids": [
+  "e0017-2",
+  "e0386-2",
+  "e0707-2",
+  "e0733-2",
+  "e0791-2",
+  "e0955-2",
+  "e1256-2",
+  "e2409-2",
+  "e2654-2",
+  "e2827-2",
+  "e2886-2",
+  "e3475-2",
+  "e3553-2",
+  "e3584-2",
+  "e3683-2",
+  "e4266-2",
+  "e4311-2",
+  "e4906-2",
+  "e4975-2",
+  "e5064-2",
+  "e5073-2",
+  "e5232-2",
+  "e5370-2",
+  "e5375-2",
+  "e5384-2",
+  "e5387-2",
+  "e5388-2",
+  "e5398-2",
+  "e5401-2",
+  "e5408-2",
+  "e5409-2",
+  "e5413-2",
+  "e5416-2",
+  "e5421-2",
+  "e5423-2",
+  "e5427-2",
+  "e5431-2",
+  "e5432-2",
+  "e5437-2",
+  "e5456-2",
+  "e5458-2",
+  "e5461-2",
+  "e5465-2",
+  "e5471-2",
+  "e5765-1",
+  "e5765-2"
+ ],
+ "faults": [
+  {
+   "id": "e5064-2",
+   "fault": "The story has two lost cheese dealers, but the plan shows only one and has nobody behind.",
+   "set": {
+    "view": "from the fog, over the shoulder of the second lost cheese dealer, a westerner woman, towards the lantern"
+   },
+   "serious": 2
+  }
+ ]
+}

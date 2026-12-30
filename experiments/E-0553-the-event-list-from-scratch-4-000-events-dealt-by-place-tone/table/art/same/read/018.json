@@ -1,0 +1,368 @@
+{
+ "ids": [
+  "e2243-2",
+  "e2244-2",
+  "e2245-2",
+  "e2246-2",
+  "e2247-2",
+  "e2248-2",
+  "e2249-2",
+  "e2250-2",
+  "e2252-2",
+  "e2255-2",
+  "e2256-2",
+  "e2257-2",
+  "e2258-2",
+  "e2259-2",
+  "e2260-2",
+  "e2261-2",
+  "e2264-2",
+  "e2266-2",
+  "e2267-2",
+  "e2268-2",
+  "e2269-2",
+  "e2270-2",
+  "e2272-2",
+  "e2273-2",
+  "e2275-2",
+  "e2276-2",
+  "e2278-2",
+  "e2279-2",
+  "e2280-2",
+  "e2282-2",
+  "e2283-2",
+  "e2284-2",
+  "e2285-2",
+  "e2286-2",
+  "e2287-2",
+  "e2288-2",
+  "e2289-2",
+  "e2290-2",
+  "e2292-2",
+  "e2293-2",
+  "e2294-2",
+  "e2297-2",
+  "e2298-2",
+  "e2299-2",
+  "e2300-2",
+  "e2301-2",
+  "e2303-2",
+  "e2305-2",
+  "e2307-2",
+  "e2308-2",
+  "e2309-2",
+  "e2310-2",
+  "e2311-2",
+  "e2312-2",
+  "e2313-2",
+  "e2314-2",
+  "e2315-2",
+  "e2316-2",
+  "e2317-2",
+  "e2318-2",
+  "e2320-2",
+  "e2321-2",
+  "e2322-2",
+  "e2323-2",
+  "e2325-2",
+  "e2326-2",
+  "e2327-2",
+  "e2328-2",
+  "e2329-2",
+  "e2330-2",
+  "e2332-2",
+  "e2334-2",
+  "e2335-2",
+  "e2337-2",
+  "e2338-2",
+  "e2339-2",
+  "e2340-2",
+  "e2341-2",
+  "e2342-2",
+  "e2344-2",
+  "e2345-2",
+  "e2346-2",
+  "e2348-2",
+  "e2349-2",
+  "e2350-2",
+  "e2351-2",
+  "e2352-2",
+  "e2353-2",
+  "e2354-2",
+  "e2355-2",
+  "e2356-2",
+  "e2357-2",
+  "e2358-2",
+  "e2359-2",
+  "e2360-2",
+  "e2361-2",
+  "e2364-2",
+  "e2365-2",
+  "e2366-2",
+  "e2367-2"
+ ],
+ "faults": [
+  {
+   "id": "e2268-2",
+   "fault": "The story never calls the young guard he, and the cast says everybody but Jinhai is a woman, but the plan makes the guard a man.",
+   "set": {
+    "people": [
+     [
+      "Jinhai, a grey-haired older merc",
+      "easterner",
+      "man",
+      "mature",
+      ""
+     ],
+     [
+      "a straining young guard",
+      "wolfkin",
+      "woman",
+      "muscular",
+      "husky"
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e2273-2",
+   "fault": "The only ferryman, a man on whom the story turns, is missing from people; the merc pays nobody.",
+   "set": {
+    "people": [
+     [
+      "the merc paying the fare",
+      "catfolk",
+      "woman",
+      "curvy",
+      "lynx, short sandy hair"
+     ],
+     [
+      "the merc beside her, arms crossed",
+      "orc",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the ferryman holding out his hand",
+      "westerner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e2286-2",
+   "fault": "Suyin is a thrall, but the plan calls her only the newcomer, so she can be drawn as a free person.",
+   "set": {
+    "people": [
+     [
+      "Suyin, the newest thrall",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "Maud, the cruel thrall",
+      "westerner",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e2321-2",
+   "fault": "The visiting lord, to whom Marga is introduced as a servant, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Marga, the former attendant",
+      "orc",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "Ysoline, the noble",
+      "elf",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the visiting lord",
+      "westerner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2328-2",
+   "fault": "The envoy who gets a second necklace, a man in the story, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "the embassy clerk",
+      "catfolk",
+      "woman",
+      "curvy",
+      "cat, curly brown hair"
+     ],
+     [
+      "the envoy with two necklaces",
+      "easterner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e2348-2",
+   "fault": "The place has an old name, the Brewery; the story calls it the Brewhouse.",
+   "set": {
+    "place": "the Brewhouse's grain store"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e2354-2",
+   "fault": "Both women are thralls, but the plan calls them only a former merchant and a former craftswoman, so they can be drawn as free people.",
+   "set": {
+    "people": [
+     [
+      "Zahira, the thrall who was a merchant",
+      "southerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "Hilde, the thrall who was a craftswoman",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e2355-2",
+   "fault": "The story has the women in the best seats in the afternoon, feet up with a bag of nuts; the plan puts them in the sand on a moonless night, in awed silence, seen from high above.",
+   "set": {
+    "place": "the cushioned best seats of an empty stone arena",
+    "view": "medium, from the front along the row of seats",
+    "hour": "sunny afternoon",
+    "mood": "lazy, content",
+    "people": [
+     [
+      "a merc with her feet up",
+      "catfolk",
+      "woman",
+      "voluptuous",
+      "black panther, long black hair"
+     ],
+     [
+      "a merc holding the bag of nuts",
+      "southerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "a merc lounging in her seat",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e2357-2",
+   "fault": "The enemy wizard who makes the blades glow, a man in the story, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "a merc of the squad",
+      "westerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "a merc of the squad",
+      "dragonkin",
+      "woman",
+      "curvy",
+      "long black hair, dark dragon horns and a heavy green dragon tail, scaled, its tip glowing dull red"
+     ],
+     [
+      "the enemy wizard casting his spell",
+      "easterner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2359-2",
+   "fault": "The goblins wearing the stolen coats on their wall, the whole point of the story, are nowhere in the plan.",
+   "set": {
+    "view": "from the camp, looking up at goblins on the wall in the stolen coats"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2366-2",
+   "fault": "The ghost of the chieftain who tells the stories, a man on whom the story turns, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "the ghost of the chieftain, telling his stories",
+      "northerner",
+      "man",
+      "mature",
+      ""
+     ],
+     [
+      "a tired merc",
+      "orc",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "a tired merc",
+      "westerner",
+      "woman",
+      "voluptuous",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  }
+ ]
+}

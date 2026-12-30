@@ -1,0 +1,111 @@
+{
+ "ids": [
+  "e0022-2",
+  "e0803-2",
+  "e0879-2",
+  "e0889-2",
+  "e1065-2",
+  "e1492-2",
+  "e1781-2",
+  "e1824-2",
+  "e1849-2",
+  "e1935-2",
+  "e2188-2",
+  "e2394-2",
+  "e3023-2",
+  "e3375-2",
+  "e3793-2",
+  "e3974-2",
+  "e3991-2",
+  "e3999-2",
+  "e4013-2",
+  "e4254-2",
+  "e4769-2",
+  "e4771-2",
+  "e4774-2",
+  "e4881-2",
+  "e4908-2",
+  "e4941-2",
+  "e5124-2",
+  "e5369-2",
+  "e5372-2",
+  "e5406-2",
+  "e5419-2",
+  "e5422-2",
+  "e5442-2",
+  "e5447-2",
+  "e5449-2",
+  "e5451-2",
+  "e5470-2",
+  "e5472-2",
+  "e5751-2",
+  "e5758-2",
+  "e5776-1",
+  "e5776-2",
+  "e5777-1",
+  "e5777-2"
+ ],
+ "faults": [
+  {
+   "id": "e5447-2",
+   "fault": "The trader, whose fruit is saved and who is made to pay double, is missing from the people.",
+   "set": {
+    "people": [
+     [
+      "Joan, the former beast handler, 33",
+      "westerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "Solveig, the former merchant, 38",
+      "northerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the trader paying up, 42",
+      "southerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1065-2",
+   "fault": "The two kings who shake hands and are being painted are missing from the people; the story calls them kings, so they must be men.",
+   "set": {
+    "view": "wide, low from the scaffold's foot, the painter at the canvas, the two kings shaking hands before her",
+    "people": [
+     [
+      "Zahira, the painter, a merc of about thirty",
+      "catfolk",
+      "woman",
+      "curvy",
+      "snow leopard, long wavy silver hair"
+     ],
+     [
+      "the richer king, 55",
+      "westerner",
+      "man",
+      "chubby",
+      ""
+     ],
+     [
+      "the other king, 48",
+      "easterner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  }
+ ]
+}

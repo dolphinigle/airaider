@@ -1,0 +1,238 @@
+{
+ "ids": [
+  "e4367-2",
+  "e4369-2",
+  "e4371-2",
+  "e4372-2",
+  "e4374-2",
+  "e4375-2",
+  "e4376-2",
+  "e4378-2",
+  "e4379-2",
+  "e4381-2",
+  "e4382-2",
+  "e4384-2",
+  "e4385-2",
+  "e4386-2",
+  "e4388-2",
+  "e4389-2",
+  "e4394-2",
+  "e4395-2",
+  "e4397-2",
+  "e4398-2",
+  "e4399-2",
+  "e4400-2",
+  "e4401-2",
+  "e4403-2",
+  "e4404-2",
+  "e4405-2",
+  "e4406-2",
+  "e4407-2",
+  "e4409-2",
+  "e4410-2",
+  "e4411-2",
+  "e4412-2",
+  "e4413-2",
+  "e4414-2",
+  "e4415-2",
+  "e4416-2",
+  "e4417-2",
+  "e4418-2",
+  "e4419-2",
+  "e4420-2",
+  "e4422-2",
+  "e4423-2",
+  "e4425-2",
+  "e4426-2",
+  "e4427-2",
+  "e4428-2",
+  "e4429-2",
+  "e4431-2",
+  "e4433-2",
+  "e4434-2",
+  "e4435-2",
+  "e4436-2",
+  "e4438-2",
+  "e4439-2",
+  "e4440-2",
+  "e4442-2",
+  "e4443-2",
+  "e4445-2",
+  "e4446-2",
+  "e4448-2",
+  "e4449-2",
+  "e4452-2",
+  "e4453-2",
+  "e4454-2",
+  "e4456-2",
+  "e4457-2",
+  "e4458-2",
+  "e4459-2",
+  "e4460-2",
+  "e4461-2",
+  "e4465-2",
+  "e4466-2",
+  "e4467-2",
+  "e4470-2",
+  "e4471-2",
+  "e4472-2",
+  "e4473-2",
+  "e4475-2",
+  "e4476-2",
+  "e4477-2",
+  "e4478-2",
+  "e4479-2",
+  "e4480-2",
+  "e4482-2",
+  "e4483-2",
+  "e4484-2",
+  "e4485-2",
+  "e4486-2",
+  "e4487-2",
+  "e4488-2",
+  "e4489-2",
+  "e4491-2",
+  "e4492-2",
+  "e4494-2",
+  "e4495-2",
+  "e4496-2",
+  "e4497-2",
+  "e4499-2",
+  "e4500-2",
+  "e4502-2"
+ ],
+ "faults": [
+  {
+   "id": "e4439-2",
+   "fault": "The merfolk who pull off the armour are missing from the plan; only mercs are in the picture, so nobody is robbing them.",
+   "set": {
+    "people": [
+     [
+      "the merc losing her breastplate",
+      "elf",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the merc grabbing for her helmet",
+      "wolfkin",
+      "woman",
+      "slender",
+      "wolf, short white hair"
+     ],
+     [
+      "a mermaid swimming off with the helmet",
+      "merfolk",
+      "woman",
+      "slender",
+      "long green hair, silver fish tail"
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e4475-2",
+   "fault": "The demons whom the women drive from the anvils are missing from the plan, so the merc charges at nobody.",
+   "set": {
+    "people": [
+     [
+      "the merc charging in front",
+      "wolfkin",
+      "woman",
+      "voluptuous",
+      "wolf, long red hair"
+     ],
+     [
+      "the merc with a shield",
+      "westerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "a demon driven back from the anvil, glowing sword in hand",
+      "demon",
+      "woman",
+      "toned",
+      "black horns, ember-red skin"
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e4477-2",
+   "fault": "The ghosts who pull off the coats are missing from the plan, so nobody is stealing them.",
+   "set": {
+    "people": [
+     [
+      "a merc clutching at her coat",
+      "catfolk",
+      "woman",
+      "voluptuous",
+      "white tiger, long white hair"
+     ],
+     [
+      "a merc waking up",
+      "westerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "a freezing ghost pulling the coat away",
+      "ghost",
+      "woman",
+      "slender",
+      "pale, see-through, frosted long hair"
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e4489-2",
+   "fault": "The view shows the friends leaving outside, but the plan has nobody behind, so Vesna would leave alone instead of taking everybody along.",
+   "set": {
+    "behind": "a few",
+    "others": [
+     "westerner",
+     "easterner"
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4499-2",
+   "fault": "The arms dealer, a man whom the story turns on, is missing from the people, though the view is over his shoulder.",
+   "set": {
+    "people": [
+     [
+      "Vexa, the deceitful merc",
+      "wolfkin",
+      "woman",
+      "voluptuous",
+      "red fox, long red hair"
+     ],
+     [
+      "Lian, the clever merc",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the crooked arms dealer, seen from behind",
+      "westerner",
+      "man",
+      "chubby",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

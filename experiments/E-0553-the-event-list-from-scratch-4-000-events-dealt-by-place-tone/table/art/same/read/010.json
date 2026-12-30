@@ -1,0 +1,211 @@
+{
+ "ids": [
+  "e1265-2",
+  "e1266-2",
+  "e1267-2",
+  "e1268-2",
+  "e1270-2",
+  "e1271-2",
+  "e1272-2",
+  "e1273-2",
+  "e1274-2",
+  "e1275-2",
+  "e1277-2",
+  "e1278-2",
+  "e1279-2",
+  "e1280-2",
+  "e1281-2",
+  "e1282-2",
+  "e1283-2",
+  "e1284-2",
+  "e1285-2",
+  "e1287-2",
+  "e1288-2",
+  "e1289-2",
+  "e1292-2",
+  "e1294-2",
+  "e1295-2",
+  "e1296-2",
+  "e1297-2",
+  "e1298-2",
+  "e1300-2",
+  "e1301-2",
+  "e1302-2",
+  "e1303-2",
+  "e1304-2",
+  "e1305-2",
+  "e1306-2",
+  "e1307-2",
+  "e1308-2",
+  "e1309-2",
+  "e1311-2",
+  "e1312-2",
+  "e1313-2",
+  "e1315-2",
+  "e1316-2",
+  "e1318-2",
+  "e1319-2",
+  "e1321-2",
+  "e1323-2",
+  "e1324-2",
+  "e1325-2",
+  "e1326-2",
+  "e1327-2",
+  "e1328-2",
+  "e1329-2",
+  "e1330-2",
+  "e1331-2",
+  "e1332-2",
+  "e1333-2",
+  "e1336-2",
+  "e1337-2",
+  "e1338-2",
+  "e1340-2",
+  "e1341-2",
+  "e1343-2",
+  "e1344-2",
+  "e1345-2",
+  "e1346-2",
+  "e1348-2",
+  "e1349-2",
+  "e1351-2",
+  "e1352-2",
+  "e1353-2",
+  "e1354-2",
+  "e1356-2",
+  "e1357-2",
+  "e1358-2",
+  "e1359-2",
+  "e1360-2",
+  "e1361-2",
+  "e1362-2",
+  "e1363-2",
+  "e1364-2",
+  "e1365-2",
+  "e1366-2",
+  "e1368-2",
+  "e1369-2",
+  "e1370-2",
+  "e1371-2",
+  "e1372-2",
+  "e1373-2",
+  "e1374-2",
+  "e1375-2",
+  "e1376-2",
+  "e1377-2",
+  "e1378-2",
+  "e1379-2",
+  "e1380-2",
+  "e1381-2",
+  "e1382-2",
+  "e1383-2",
+  "e1385-2"
+ ],
+ "faults": [
+  {
+   "id": "e1327-2",
+   "fault": "The story happens in our Whipping Yard, but the plan shows an indoor hall with high windows.",
+   "set": {
+    "place": "a packed open-air whipping yard with a raised pillory",
+    "hour": "afternoon, bright sun, open sky"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1344-2",
+   "fault": "The young man and his sweetheart, whom the story turns on, are missing from people. Only peeking mercs are listed, and there are others behind although the couple has the circle to themselves.",
+   "set": {
+    "people": [
+     [
+      "the young man proposing on one knee",
+      "southerner",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "his sweetheart, saying yes",
+      "southerner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "a merc peeking in at the door",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ],
+    "view": "medium, couple among the runestones, door behind",
+    "behind": "nobody",
+    "others": []
+   },
+   "serious": 4
+  },
+  {
+   "id": "e1363-2",
+   "fault": "The story has the women sitting in a row on the floor of the Training Hall, braiding each other's hair. The plan shows an outdoor grassy ground under a blue sky, with mercs who are only resting.",
+   "set": {
+    "place": "the wooden floor of an indoor training hall",
+    "view": "medium, from the side, along the seated row",
+    "hour": "late afternoon, warm light through high windows",
+    "people": [
+     [
+      "a merc sitting in front, having her hair braided",
+      "catfolk",
+      "woman",
+      "curvy",
+      "white tiger, long white hair"
+     ],
+     [
+      "a merc sitting behind her, braiding her hair",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "long green hair, brown dragon horns and a thick meadow-green dragon tail with smooth scales, heavy at the base"
+     ],
+     [
+      "a merc sitting last in the row, braiding the hair of the one in front",
+      "northerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e1374-2",
+   "fault": "The King, beside whom the women ride and whom the title names, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "the King on horseback, in the middle",
+      "westerner",
+      "man",
+      "mature",
+      ""
+     ],
+     [
+      "a merc in splendid new armour, riding beside the King",
+      "wolfkin",
+      "woman",
+      "curvy",
+      "wolf, long silver hair"
+     ],
+     [
+      "a merc in splendid new armour, riding on the King's other side",
+      "easterner",
+      "woman",
+      "voluptuous",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  }
+ ]
+}

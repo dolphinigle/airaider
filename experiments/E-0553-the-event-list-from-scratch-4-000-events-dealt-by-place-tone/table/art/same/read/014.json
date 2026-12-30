@@ -1,0 +1,220 @@
+{
+ "ids": [
+  "e1761-2",
+  "e1762-2",
+  "e1763-2",
+  "e1764-2",
+  "e1765-2",
+  "e1767-2",
+  "e1768-2",
+  "e1769-2",
+  "e1770-2",
+  "e1771-2",
+  "e1772-2",
+  "e1773-2",
+  "e1774-2",
+  "e1775-2",
+  "e1777-2",
+  "e1778-2",
+  "e1779-2",
+  "e1780-2",
+  "e1782-2",
+  "e1783-2",
+  "e1784-2",
+  "e1785-2",
+  "e1786-2",
+  "e1787-2",
+  "e1788-2",
+  "e1790-2",
+  "e1791-2",
+  "e1792-2",
+  "e1793-2",
+  "e1794-2",
+  "e1796-2",
+  "e1798-2",
+  "e1799-2",
+  "e1800-2",
+  "e1801-2",
+  "e1802-2",
+  "e1803-2",
+  "e1805-2",
+  "e1806-2",
+  "e1807-2",
+  "e1808-2",
+  "e1810-2",
+  "e1811-2",
+  "e1813-2",
+  "e1814-2",
+  "e1815-2",
+  "e1816-2",
+  "e1817-2",
+  "e1818-2",
+  "e1819-2",
+  "e1820-2",
+  "e1822-2",
+  "e1823-2",
+  "e1825-2",
+  "e1827-2",
+  "e1828-2",
+  "e1830-2",
+  "e1831-2",
+  "e1832-2",
+  "e1833-2",
+  "e1834-2",
+  "e1836-2",
+  "e1838-2",
+  "e1840-2",
+  "e1841-2",
+  "e1842-2",
+  "e1843-2",
+  "e1844-2",
+  "e1845-2",
+  "e1846-2",
+  "e1847-2",
+  "e1852-2",
+  "e1853-2",
+  "e1855-2",
+  "e1856-2",
+  "e1857-2",
+  "e1858-2",
+  "e1859-2",
+  "e1860-2",
+  "e1861-2",
+  "e1862-2",
+  "e1863-2",
+  "e1865-2",
+  "e1866-2",
+  "e1867-2",
+  "e1869-2",
+  "e1870-2",
+  "e1871-2",
+  "e1873-2",
+  "e1874-2",
+  "e1875-2",
+  "e1877-2",
+  "e1878-2",
+  "e1879-2",
+  "e1880-2",
+  "e1882-2",
+  "e1883-2",
+  "e1884-2",
+  "e1885-2",
+  "e1886-2"
+ ],
+ "faults": [
+  {
+   "id": "e1767-2",
+   "fault": "The story happens outdoors in the mud of the Whipping Yard, but the place is a tiled indoor hall with buckets.",
+   "set": {
+    "place": "a muddy, open-air whipping yard with wooden posts"
+   },
+   "serious": 5
+  },
+  {
+   "id": "e1786-2",
+   "fault": "The cast makes everybody except {A} a woman unless the story says he, and the story never calls the merchant he, but the plan has a man.",
+   "set": {
+    "people": [
+     [
+      "Silvan, the lean merc",
+      "elf",
+      "man",
+      "lean",
+      ""
+     ],
+     [
+      "the merchant",
+      "westerner",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e1841-2",
+   "fault": "The relieved client, a man who hands over the extra pay, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "the merc leading the squad",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "long blonde hair, golden dragon horns and a heavy gold dragon tail, scaled, commanding plates along the top"
+     ],
+     [
+      "the merc counting",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the relieved client handing over gold",
+      "westerner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1845-2",
+   "fault": "The court mage, a man whose spell rusts the armour away, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "one of our mercs",
+      "elf",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "another of our mercs",
+      "southerner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the court mage waving his hand",
+      "westerner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1875-2",
+   "fault": "The cast makes everybody except {A} a woman unless the story says he, and the story never calls the friend he, but the plan has a man.",
+   "set": {
+    "people": [
+     [
+      "Bronislav, the beefy merc",
+      "wolfkin",
+      "man",
+      "musclegut",
+      "brown wolf"
+     ],
+     [
+      "the friend lending shirts",
+      "elf",
+      "woman",
+      "toned",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  }
+ ]
+}

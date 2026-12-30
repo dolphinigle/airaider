@@ -1,0 +1,259 @@
+{
+ "ids": [
+  "e1013-2",
+  "e1014-2",
+  "e1015-2",
+  "e1016-2",
+  "e1017-2",
+  "e1018-2",
+  "e1019-2",
+  "e1022-2",
+  "e1023-2",
+  "e1026-2",
+  "e1027-2",
+  "e1028-2",
+  "e1029-2",
+  "e1030-2",
+  "e1031-2",
+  "e1032-2",
+  "e1033-2",
+  "e1034-2",
+  "e1035-2",
+  "e1036-2",
+  "e1038-2",
+  "e1039-2",
+  "e1040-2",
+  "e1041-2",
+  "e1042-2",
+  "e1043-2",
+  "e1044-2",
+  "e1047-2",
+  "e1048-2",
+  "e1049-2",
+  "e1051-2",
+  "e1052-2",
+  "e1053-2",
+  "e1054-2",
+  "e1055-2",
+  "e1056-2",
+  "e1057-2",
+  "e1058-2",
+  "e1059-2",
+  "e1060-2",
+  "e1061-2",
+  "e1062-2",
+  "e1064-2",
+  "e1066-2",
+  "e1067-2",
+  "e1069-2",
+  "e1070-2",
+  "e1071-2",
+  "e1072-2",
+  "e1073-2",
+  "e1077-2",
+  "e1078-2",
+  "e1079-2",
+  "e1080-2",
+  "e1081-2",
+  "e1082-2",
+  "e1083-2",
+  "e1084-2",
+  "e1085-2",
+  "e1086-2",
+  "e1087-2",
+  "e1088-2",
+  "e1090-2",
+  "e1091-2",
+  "e1092-2",
+  "e1093-2",
+  "e1094-2",
+  "e1095-2",
+  "e1096-2",
+  "e1097-2",
+  "e1098-2",
+  "e1099-2",
+  "e1100-2",
+  "e1101-2",
+  "e1102-2",
+  "e1103-2",
+  "e1104-2",
+  "e1105-2",
+  "e1107-2",
+  "e1108-2",
+  "e1109-2",
+  "e1110-2",
+  "e1111-2",
+  "e1112-2",
+  "e1113-2",
+  "e1115-2",
+  "e1116-2",
+  "e1117-2",
+  "e1119-2",
+  "e1120-2",
+  "e1121-2",
+  "e1123-2",
+  "e1125-2",
+  "e1127-2",
+  "e1128-2",
+  "e1129-2",
+  "e1130-2",
+  "e1132-2",
+  "e1133-2",
+  "e1136-2"
+ ],
+ "faults": [
+  {
+   "id": "e1013-2",
+   "fault": "Nimwen is a thrall, but the plan calls her only \"the former farmer\" and the story only \"once a farmer\", so the painter would draw a free woman; Altani's label does not say thrall either",
+   "set": {
+    "people": [
+     [
+      "Altani, the thrall who was a nomad",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "Nimwen, the thrall who was a farmer",
+      "elf",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1054-2",
+   "fault": "The story is in our Whipping Yard, but the place is an indoor stone hall",
+   "set": {
+    "place": "a torchlit walled stone yard with a thick wooden post, open to the night sky"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e1101-2",
+   "fault": "Hazel is a thrall, but the plan calls her just \"the craftsman\" beside \"the strong thrall\", which makes her look like a free worker",
+   "set": {
+    "people": [
+     [
+      "Thora, the strong thrall",
+      "northerner",
+      "woman",
+      "toned",
+      ""
+     ],
+     [
+      "Hazel, the thrall who was a craftsman",
+      "catfolk",
+      "woman",
+      "slender",
+      "cat, brown hair in a bun"
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e1102-2",
+   "fault": "The place still has the old name \"our Inn\"; the story is about our Hostel",
+   "set": {
+    "place": "the packed common room of our Hostel, with beer barrels"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e1111-2",
+   "fault": "The captain, whose shoulder is to be tapped, is missing from people",
+   "set": {
+    "people": [
+     [
+      "Pixie, the nimble merc, reaching for the captain's shoulder",
+      "catfolk",
+      "woman",
+      "slender",
+      "cat, short black hair"
+     ],
+     [
+      "Saelith, the former assassin, watching",
+      "elf",
+      "woman",
+      "toned",
+      ""
+     ],
+     [
+      "the captain, her back turned",
+      "orc",
+      "woman",
+      "thick",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1130-2",
+   "fault": "The noble aunt, whose torn gown is being mended, is missing from people",
+   "set": {
+    "people": [
+     [
+      "Sayuri, the former tailor, mending the gown",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "Aurelith, the noble's niece",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "long purple hair, silver dragon horns and a thick violet dragon tail covered in scales, with a silvery crystal tip"
+     ],
+     [
+      "the noble aunt in her torn gown",
+      "dragonkin",
+      "woman",
+      "mature",
+      "silver hair pinned up, silver dragon horns and a thick violet dragon tail covered in scales"
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e1136-2",
+   "fault": "The five mercs pulling at Halvar's clothes are missing from people; the plan has only him in front and a few women further back",
+   "set": {
+    "people": [
+     [
+      "Halvar, the immovable merc",
+      "northerner",
+      "man",
+      "bear",
+      ""
+     ],
+     [
+      "a merc pulling at his shirt",
+      "orc",
+      "woman",
+      "toned",
+      ""
+     ],
+     [
+      "a merc pulling at his trousers",
+      "southerner",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ],
+    "view": "wide, side on, five women in all tugging at his clothes"
+   },
+   "serious": 3
+  }
+ ]
+}

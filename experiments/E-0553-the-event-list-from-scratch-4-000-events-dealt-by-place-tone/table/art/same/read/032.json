@@ -1,0 +1,245 @@
+{
+ "ids": [
+  "e3982-2",
+  "e3983-2",
+  "e3984-2",
+  "e3985-2",
+  "e3986-2",
+  "e3987-2",
+  "e3989-2",
+  "e3992-2",
+  "e3993-2",
+  "e3994-2",
+  "e3995-2",
+  "e3996-2",
+  "e3997-2",
+  "e3998-2",
+  "e4000-1",
+  "e4000-2",
+  "e4001-2",
+  "e4003-2",
+  "e4004-2",
+  "e4005-2",
+  "e4006-2",
+  "e4007-2",
+  "e4008-2",
+  "e4010-2",
+  "e4011-2",
+  "e4012-2",
+  "e4014-2",
+  "e4015-2",
+  "e4016-2",
+  "e4017-2",
+  "e4018-2",
+  "e4020-2",
+  "e4021-2",
+  "e4022-2",
+  "e4023-2",
+  "e4024-2",
+  "e4026-2",
+  "e4027-2",
+  "e4028-2",
+  "e4030-2",
+  "e4031-2",
+  "e4032-2",
+  "e4033-2",
+  "e4035-2",
+  "e4036-2",
+  "e4037-2",
+  "e4038-2",
+  "e4039-2",
+  "e4040-2",
+  "e4041-2",
+  "e4042-2",
+  "e4043-2",
+  "e4045-2",
+  "e4046-2",
+  "e4048-2",
+  "e4049-2",
+  "e4050-2",
+  "e4051-2",
+  "e4052-2",
+  "e4053-2",
+  "e4054-2",
+  "e4056-2",
+  "e4057-2",
+  "e4058-2",
+  "e4059-2",
+  "e4061-2",
+  "e4062-2",
+  "e4064-2",
+  "e4065-2",
+  "e4066-2",
+  "e4068-2",
+  "e4069-2",
+  "e4070-2",
+  "e4071-2",
+  "e4072-2",
+  "e4075-2",
+  "e4077-2",
+  "e4078-2",
+  "e4079-2",
+  "e4080-2",
+  "e4082-2",
+  "e4083-2",
+  "e4084-2",
+  "e4085-2",
+  "e4086-2",
+  "e4087-2",
+  "e4088-2",
+  "e4089-2",
+  "e4091-2",
+  "e4092-2",
+  "e4093-2",
+  "e4095-2",
+  "e4096-2",
+  "e4097-2",
+  "e4098-2",
+  "e4099-2",
+  "e4100-2",
+  "e4101-2",
+  "e4102-2",
+  "e4103-2"
+ ],
+ "faults": [
+  {
+   "id": "e3982-2",
+   "fault": "none",
+   "set": {},
+   "serious": 1
+  },
+  {
+   "id": "e3987-2",
+   "fault": "The story is about thralls at weapons practice, but the plan shows three free mercs; pouring rain also hides that the mud came from a burst water barrel.",
+   "set": {
+    "people": [
+     [
+      "a thrall losing her footing",
+      "orc",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "a thrall with a chained practice spear",
+      "elf",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "a thrall getting up again",
+      "wolfkin",
+      "woman",
+      "voluptuous",
+      "wolf, short brown hair"
+     ]
+    ],
+    "place": "a fenced exercise yard turned to mud, a burst water barrel at its edge",
+    "hour": "grey morning, dry"
+   },
+   "serious": 5
+  },
+  {
+   "id": "e4016-2",
+   "fault": "The place is the gate of the tournament grounds, an old name; the story happens at the Archery Range.",
+   "set": {
+    "place": "the wooden gate of the fort's archery range"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4020-2",
+   "fault": "The beautiful demon whom she strikes down is missing from the people.",
+   "set": {
+    "people": [
+     [
+      "Astrid, the chaste merc",
+      "northerner",
+      "woman",
+      "toned",
+      ""
+     ],
+     [
+      "the beautiful demon",
+      "elf",
+      "man",
+      "lean",
+      "long black hair, curved black demon horns"
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e4032-2",
+   "fault": "The story's title calls the old friend him, but the plan makes the friend a woman.",
+   "set": {
+    "people": [
+     [
+      "Zaya, the chatty merc",
+      "catfolk",
+      "woman",
+      "voluptuous",
+      "leopard, long golden hair"
+     ],
+     [
+      "her old bandit friend",
+      "elf",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e4038-2",
+   "fault": "The place is the Watchtower, an old name; the story's signal fire is at the Guard Post.",
+   "set": {
+    "place": "the signal platform on top of the guard post"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e4069-2",
+   "fault": "The story calls the dragonkin captain he, but the plan makes the captain a woman.",
+   "set": {
+    "people": [
+     [
+      "the dragonkin captain",
+      "dragonkin",
+      "man",
+      "hunk",
+      "crimson dragon, black horns, thick crimson tail with black bony plates"
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e4097-2",
+   "fault": "The client's maid, to whom Tilly gives away the price, is missing, and Kassara, who ordered the secret kept, sits at the beer table instead.",
+   "set": {
+    "people": [
+     [
+      "Tilly, the chatty merc",
+      "westerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the client's maid",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  }
+ ]
+}

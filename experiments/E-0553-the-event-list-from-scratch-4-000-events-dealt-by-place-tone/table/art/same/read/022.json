@@ -1,0 +1,357 @@
+{
+ "ids": [
+  "e2732-2",
+  "e2734-2",
+  "e2735-2",
+  "e2738-2",
+  "e2739-2",
+  "e2740-2",
+  "e2741-2",
+  "e2742-2",
+  "e2744-2",
+  "e2745-2",
+  "e2746-2",
+  "e2747-2",
+  "e2749-2",
+  "e2751-2",
+  "e2752-2",
+  "e2753-2",
+  "e2754-2",
+  "e2755-2",
+  "e2756-2",
+  "e2757-2",
+  "e2758-2",
+  "e2759-2",
+  "e2760-2",
+  "e2761-2",
+  "e2762-2",
+  "e2763-2",
+  "e2764-2",
+  "e2766-2",
+  "e2767-2",
+  "e2768-2",
+  "e2769-2",
+  "e2770-2",
+  "e2771-2",
+  "e2772-2",
+  "e2773-2",
+  "e2774-1",
+  "e2774-2",
+  "e2775-2",
+  "e2777-2",
+  "e2778-2",
+  "e2779-2",
+  "e2780-2",
+  "e2782-2",
+  "e2784-2",
+  "e2785-2",
+  "e2786-2",
+  "e2788-2",
+  "e2789-2",
+  "e2790-2",
+  "e2791-2",
+  "e2794-2",
+  "e2795-2",
+  "e2796-2",
+  "e2798-2",
+  "e2799-2",
+  "e2800-2",
+  "e2801-2",
+  "e2803-2",
+  "e2804-2",
+  "e2805-2",
+  "e2807-2",
+  "e2808-2",
+  "e2809-2",
+  "e2810-2",
+  "e2811-2",
+  "e2812-2",
+  "e2813-2",
+  "e2815-2",
+  "e2816-2",
+  "e2818-2",
+  "e2819-2",
+  "e2822-2",
+  "e2823-2",
+  "e2825-2",
+  "e2826-2",
+  "e2828-2",
+  "e2829-2",
+  "e2830-2",
+  "e2831-2",
+  "e2833-2",
+  "e2834-2",
+  "e2835-2",
+  "e2837-2",
+  "e2839-2",
+  "e2840-2",
+  "e2841-2",
+  "e2842-2",
+  "e2843-2",
+  "e2844-2",
+  "e2845-2",
+  "e2847-2",
+  "e2848-2",
+  "e2849-2",
+  "e2850-2",
+  "e2851-2",
+  "e2852-2",
+  "e2853-2",
+  "e2855-2",
+  "e2856-2",
+  "e2857-2"
+ ],
+ "faults": [
+  {
+   "id": "e2738-2",
+   "fault": "The visiting monks are the heart of the story, but none is in people; only Ysmera is in front.",
+   "set": {
+    "people": [
+     [
+      "Ysmera, a merc and former monk",
+      "dragonkin",
+      "woman",
+      "slender",
+      "short brown hair, dark dragon horns and a long eastern green dragon tail, heavy, scaled, with a brown tuft"
+     ],
+     [
+      "an old friend, a travelling monk in a plain robe, handing her a wheel of cheese",
+      "easterner",
+      "woman",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e2747-2",
+   "fault": "The furious devil who runs the stall and loses the relic is missing from people.",
+   "set": {
+    "people": [
+     [
+      "the winning merc",
+      "southerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the furious devil who runs the stall, handing over a relic",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "long black hair, curved black devil horns and a long red devil tail with smooth scales"
+     ],
+     [
+      "her friend",
+      "dragonkin",
+      "woman",
+      "slender",
+      "short auburn hair, bronze dragon horns and a heavy bronze dragon tail covered in smooth scales"
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e2769-2",
+   "fault": "The view puts the squad inside the shed, but the thing is shut in there and the squad ties the door from outside and leaves.",
+   "set": {
+    "place": "the walkway outside the roped door of a dark boat shed on stilts",
+    "view": "outside, facing the door, many eyes through its cracks"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2774-2",
+   "fault": "The guard reaching for his whip is missing from people, and the story makes him a man, while everybody behind is a woman.",
+   "set": {
+    "people": [
+     [
+      "Elsie, the willing thrall, kneeling",
+      "westerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the defiant captive, standing",
+      "northerner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the guard reaching for his whip",
+      "orc",
+      "man",
+      "hunk",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2780-2",
+   "fault": "The deserters in army uniform, who carry off the gold, are missing from people, though the view wants them in front.",
+   "set": {
+    "people": [
+     [
+      "a deserter in army uniform, sneaking off with a sack of gold",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "a merc hauling water",
+      "southerner",
+      "woman",
+      "thick",
+      ""
+     ],
+     [
+      "a merc hurrying to the well",
+      "elf",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2785-2",
+   "fault": "The stable hand, whom Saffi seats at her table and feeds, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Saffi, the kind merc, sharing her stew",
+      "catfolk",
+      "woman",
+      "curvy",
+      "tiger, orange hair in braids"
+     ],
+     [
+      "the stable hand, seated at the table with a bowl of stew",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "Ingrith, the cruel merc, scowling from the doorway",
+      "northerner",
+      "woman",
+      "voluptuous",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e2822-2",
+   "fault": "The place is an embassy, but the story happens at our own Envoy's Office.",
+   "set": {
+    "place": "an elegant dining room in our Envoy's Office"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e2834-2",
+   "fault": "The sugar merchant is a man in the story (his ship, he paid), but a woman in the plan.",
+   "set": {
+    "people": [
+     [
+      "our captain at the wheel",
+      "catfolk",
+      "woman",
+      "curvy",
+      "tiger, long white hair"
+     ],
+     [
+      "the sugar merchant on the other ship",
+      "northerner",
+      "man",
+      "musclegut",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e2837-2",
+   "fault": "The ghost of the monk, who writes his last page, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "the ghost of the old monk, pale and see-through, writing at the desk",
+      "westerner",
+      "man",
+      "mature",
+      ""
+     ],
+     [
+      "the merc with the candle",
+      "catfolk",
+      "woman",
+      "voluptuous",
+      "snow leopard, long silver hair"
+     ],
+     [
+      "the merc watching the pen",
+      "dragonkin",
+      "woman",
+      "curvy",
+      "long white hair, dark dragon horns and a thick teal dragon tail, scaled, with a ghostly glowing tip"
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e2848-2",
+   "fault": "The view looks over the guilty mercs' shoulders, but no such merc is in people and nobody is behind.",
+   "set": {
+    "people": [
+     [
+      "Pella, the carpenter",
+      "catfolk",
+      "woman",
+      "curvy",
+      "cat, messy ginger hair"
+     ],
+     [
+      "a guilty merc holding out bent, broken chisels",
+      "orc",
+      "woman",
+      "toned",
+      ""
+     ],
+     [
+      "a second guilty merc",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2857-2",
+   "fault": "The place is a mine entrance with cart rails, but the story happens in our open Quarry, where a whole rock wall comes down.",
+   "set": {
+    "place": "an open stone quarry, its blasted rock wall collapsed and showing black coal"
+   },
+   "serious": 4
+  }
+ ]
+}

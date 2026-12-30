@@ -1,0 +1,101 @@
+[
+ {
+  "name": "The paper",
+  "what": "the paper",
+  "img": "paper-2-company-week",
+  "size": [
+   1672,
+   941
+  ],
+  "say": [
+   {
+    "face": [
+     826,
+     803,
+     968,
+     928
+    ],
+    "words": "Both of them are cleaning the pots for a week.",
+    "v": "defiant",
+    "k": "Annoyed"
+   },
+   {
+    "face": [
+     24,
+     540,
+     128,
+     638
+    ],
+    "words": "So that’s where Odo keeps going.",
+    "v": "grump",
+    "k": "Thinking"
+   },
+   {
+    "face": [
+     24,
+     825,
+     128,
+     924
+    ],
+    "words": "It only hurts when I laugh.",
+    "v": "tsundere",
+    "k": "Laughing"
+   }
+  ]
+ },
+ {
+  "name": "The week’s report",
+  "what": "the report",
+  "img": "week-1-merc-company",
+  "size": [
+   1672,
+   941
+  ],
+  "say": [
+   {
+    "face": [
+     457,
+     331,
+     528,
+     397
+    ],
+    "words": "Look at me go!",
+    "v": "tsundere",
+    "k": "Pleased"
+   },
+   {
+    "face": [
+     762,
+     548,
+     836,
+     620
+    ],
+    "words": "I’m sick of this.",
+    "v": "grump",
+    "k": "Annoyed"
+   },
+   {
+    "face": [
+     1144,
+     207,
+     1213,
+     274
+    ],
+    "words": "That bear was huge.",
+    "v": "defiant",
+    "k": "Surprised"
+   },
+   {
+    "face": [
+     1145,
+     525,
+     1213,
+     591
+    ],
+    "words": "The wood is going so fast!",
+    "v": "tsundere",
+    "k": "Worried"
+   }
+  ]
+ }
+]
