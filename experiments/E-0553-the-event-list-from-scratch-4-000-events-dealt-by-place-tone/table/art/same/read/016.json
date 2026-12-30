@@ -1,0 +1,243 @@
+{
+ "ids": [
+  "e2001-2",
+  "e2002-2",
+  "e2003-2",
+  "e2004-2",
+  "e2005-2",
+  "e2006-2",
+  "e2008-2",
+  "e2009-2",
+  "e2010-2",
+  "e2012-2",
+  "e2013-2",
+  "e2015-2",
+  "e2018-2",
+  "e2019-2",
+  "e2020-2",
+  "e2021-2",
+  "e2022-2",
+  "e2026-2",
+  "e2027-2",
+  "e2029-2",
+  "e2030-2",
+  "e2031-2",
+  "e2032-2",
+  "e2033-2",
+  "e2035-2",
+  "e2036-2",
+  "e2037-2",
+  "e2038-2",
+  "e2039-2",
+  "e2040-2",
+  "e2041-2",
+  "e2042-2",
+  "e2043-2",
+  "e2044-2",
+  "e2045-2",
+  "e2047-1",
+  "e2047-2",
+  "e2048-2",
+  "e2049-2",
+  "e2050-2",
+  "e2052-2",
+  "e2053-2",
+  "e2055-2",
+  "e2056-2",
+  "e2057-2",
+  "e2059-2",
+  "e2061-2",
+  "e2062-2",
+  "e2063-2",
+  "e2066-2",
+  "e2068-2",
+  "e2069-2",
+  "e2070-2",
+  "e2071-2",
+  "e2072-2",
+  "e2073-2",
+  "e2074-2",
+  "e2076-2",
+  "e2077-2",
+  "e2078-2",
+  "e2079-2",
+  "e2080-2",
+  "e2081-2",
+  "e2082-2",
+  "e2084-2",
+  "e2086-2",
+  "e2087-2",
+  "e2088-2",
+  "e2089-2",
+  "e2091-2",
+  "e2092-2",
+  "e2093-2",
+  "e2094-2",
+  "e2096-2",
+  "e2097-2",
+  "e2098-2",
+  "e2099-2",
+  "e2100-2",
+  "e2101-2",
+  "e2102-2",
+  "e2103-2",
+  "e2104-2",
+  "e2105-2",
+  "e2106-2",
+  "e2107-2",
+  "e2108-2",
+  "e2109-2",
+  "e2110-2",
+  "e2111-2",
+  "e2112-2",
+  "e2114-2",
+  "e2115-2",
+  "e2116-2",
+  "e2118-2",
+  "e2119-2",
+  "e2120-2",
+  "e2121-2",
+  "e2123-2",
+  "e2125-2",
+  "e2126-2"
+ ],
+ "faults": [
+  {
+   "id": "e2041-2",
+   "fault": "The mermen who throw the net and drag the weapons into the sea are missing from people.",
+   "set": {
+    "people": [
+     [
+      "the merc leaping up",
+      "westerner",
+      "woman",
+      "toned",
+      ""
+     ],
+     [
+      "the merc lying in the sand",
+      "wolfkin",
+      "woman",
+      "voluptuous",
+      "wolf, curly brown hair"
+     ],
+     [
+      "a merman dragging the net into the sea",
+      "merman",
+      "man",
+      "lean",
+      "fish tail, long wet green hair"
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e2042-2",
+   "fault": "Imara and Tessa are thralls, but the plan calls them only a former officer and a former soldier, so they may be drawn as free women; the guard who was to whip Tessa and gives up is missing too.",
+   "set": {
+    "people": [
+     [
+      "Imara, the thrall who was an officer, standing in front of Tessa",
+      "southerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "Tessa, the thrall who was a soldier",
+      "catfolk",
+      "woman",
+      "toned",
+      "lynx, short brown hair"
+     ],
+     [
+      "the guard lowering her whip",
+      "northerner",
+      "woman",
+      "muscular",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e2072-2",
+   "fault": "The story is set in the Thrall Exercise Yard, but the plan shows a training pit.",
+   "set": {
+    "place": "a puddled exercise yard in the fort",
+    "view": "from the edge of the yard, the bent wooden swords in front"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2086-2",
+   "fault": "The two robbers who run from the stolen wine cart are missing from people.",
+   "set": {
+    "people": [
+     [
+      "the merc in front",
+      "wolfkin",
+      "woman",
+      "toned",
+      "wolf, wild red hair"
+     ],
+     [
+      "the merc beside her",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "one of the two robbers, running from the cart",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2109-2",
+   "fault": "The story is set in the open Whipping Yard, but the plan shows an indoor pillory hall.",
+   "set": {
+    "place": "a wide, open whipping yard with a heavy wooden pillory"
+   },
+   "serious": 4
+  },
+  {
+   "id": "e2110-2",
+   "fault": "The story says a new emperor was chosen, but the plan shows an empress.",
+   "set": {
+    "people": [
+     [
+      "the new emperor",
+      "easterner",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "a ruler giving her vote",
+      "wolfkin",
+      "woman",
+      "plump",
+      "wolf, long silver hair"
+     ],
+     [
+      "a rival ruler",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "long white hair, ivory dragon horns and a royal eastern dragon tail, heavy, white-scaled, crowned with ivory fur tuft"
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

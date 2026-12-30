@@ -1,0 +1,334 @@
+{
+ "ids": [
+  "e2858-2",
+  "e2859-2",
+  "e2860-2",
+  "e2861-2",
+  "e2862-2",
+  "e2863-2",
+  "e2865-2",
+  "e2867-2",
+  "e2868-2",
+  "e2869-2",
+  "e2871-2",
+  "e2872-2",
+  "e2873-2",
+  "e2874-2",
+  "e2876-2",
+  "e2879-2",
+  "e2880-2",
+  "e2881-2",
+  "e2882-2",
+  "e2883-2",
+  "e2884-2",
+  "e2885-2",
+  "e2887-2",
+  "e2888-2",
+  "e2889-2",
+  "e2890-2",
+  "e2891-2",
+  "e2892-2",
+  "e2893-2",
+  "e2894-2",
+  "e2895-2",
+  "e2896-2",
+  "e2897-2",
+  "e2898-2",
+  "e2899-2",
+  "e2900-2",
+  "e2901-2",
+  "e2902-2",
+  "e2903-2",
+  "e2904-2",
+  "e2905-2",
+  "e2906-2",
+  "e2907-2",
+  "e2908-2",
+  "e2909-2",
+  "e2910-2",
+  "e2912-2",
+  "e2913-2",
+  "e2914-2",
+  "e2916-2",
+  "e2917-2",
+  "e2918-2",
+  "e2919-2",
+  "e2920-2",
+  "e2921-2",
+  "e2922-2",
+  "e2923-2",
+  "e2924-2",
+  "e2925-2",
+  "e2926-2",
+  "e2927-2",
+  "e2928-2",
+  "e2929-2",
+  "e2930-2",
+  "e2931-2",
+  "e2932-2",
+  "e2933-2",
+  "e2934-2",
+  "e2935-2",
+  "e2936-2",
+  "e2938-2",
+  "e2939-2",
+  "e2942-2",
+  "e2943-2",
+  "e2946-2",
+  "e2948-2",
+  "e2949-2",
+  "e2950-2",
+  "e2952-2",
+  "e2953-2",
+  "e2955-2",
+  "e2956-2",
+  "e2957-2",
+  "e2958-2",
+  "e2960-2",
+  "e2961-2",
+  "e2963-2",
+  "e2964-2",
+  "e2965-2",
+  "e2966-2",
+  "e2967-2",
+  "e2968-2",
+  "e2969-2",
+  "e2970-2",
+  "e2971-2",
+  "e2973-2",
+  "e2975-2",
+  "e2976-2",
+  "e2977-2",
+  "e2978-2"
+ ],
+ "faults": [
+  {
+   "id": "e2862-2",
+   "fault": "The constructs walking over the edge are the heart of the story, but nothing in the plan shows them.",
+   "set": {
+    "view": "over her shoulder, across the gorge, where iron constructs walk off the far edge"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2868-2",
+   "fault": "The smiling stranger who takes the meat is missing from people, and the story calls him he.",
+   "set": {
+    "people": [
+     [
+      "Amara, the carefree merc",
+      "southerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the smiling stranger carrying off the meat",
+      "westerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e2897-2",
+   "fault": "The trader is a man, but the story names no sex and the cast says everybody else is a woman.",
+   "set": {
+    "people": [
+     [
+      "Tansy, the proud merc",
+      "catfolk",
+      "woman",
+      "curvy",
+      "tiger, short orange hair"
+     ],
+     [
+      "the trader",
+      "wolfkin",
+      "woman",
+      "voluptuous",
+      "grey wolf, long grey hair"
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e2899-2",
+   "fault": "The bow maker who demands his gold is missing from people, and the story calls him he while those behind are women.",
+   "set": {
+    "people": [
+     [
+      "Soraya, the marksman",
+      "southerner",
+      "woman",
+      "toned",
+      ""
+     ],
+     [
+      "the bow maker holding out his hand for gold",
+      "westerner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e2900-2",
+   "fault": "Two devil clerks quarrel in the story, but the plan has only one, so there is no quarrel to see.",
+   "set": {
+    "people": [
+     [
+      "the merc packing iron weights into her bag",
+      "wolfkin",
+      "woman",
+      "curvy",
+      "grey wolf, long grey hair"
+     ],
+     [
+      "a quarreling devil clerk, with red skin and small horns",
+      "westerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the other quarreling devil clerk, with red skin and small horns",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2919-2",
+   "fault": "The sulky captive is a man, but the story names no sex and the cast says everybody else is a woman.",
+   "set": {
+    "people": [
+     [
+      "Sythara, our trafficker",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "short white hair, black dragon horns and a thick black dragon tail, scaled, with cold hard plates above"
+     ],
+     [
+      "the sulky captive",
+      "northerner",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e2927-2",
+   "fault": "The wild machine actors the squad fights are nowhere in the plan, so the mercs fight nobody on the stage.",
+   "set": {
+    "view": "from the front row, the mercs fighting brass machine actors on the stage"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2943-2",
+   "fault": "The guard who slips on the soap and falls flat is missing from people, though the whole story turns on her.",
+   "set": {
+    "people": [
+     [
+      "the guard fallen flat on the soapy stones",
+      "northerner",
+      "woman",
+      "thick",
+      ""
+     ],
+     [
+      "a laughing thrall",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "a laughing thrall",
+      "wolfkin",
+      "woman",
+      "voluptuous",
+      "wolf, short grey hair"
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e2948-2",
+   "fault": "The quarrel is between two traders, but the ally of the Dragon Throne trader is missing from people.",
+   "set": {
+    "people": [
+     [
+      "the merc at the scales",
+      "northerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the suspicious trader",
+      "dragonkin",
+      "woman",
+      "curvy",
+      "green braids, bronze dragon horns and a heavy green dragon tail, smooth scales edged in bronze"
+     ],
+     [
+      "the allied trader, just as suspicious",
+      "southerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e2952-2",
+   "fault": "The old hero who tells the story is missing from people, and the story calls him he while those behind are women.",
+   "set": {
+    "people": [
+     [
+      "the wide-awake merc, chin in her hands",
+      "catfolk",
+      "woman",
+      "voluptuous",
+      "orange cat, long ginger braids"
+     ],
+     [
+      "the merc under a shared blanket",
+      "westerner",
+      "woman",
+      "plump",
+      ""
+     ],
+     [
+      "the old hero telling his story, seen from behind",
+      "northerner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

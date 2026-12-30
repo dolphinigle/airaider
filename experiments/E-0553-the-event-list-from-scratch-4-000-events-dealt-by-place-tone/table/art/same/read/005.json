@@ -1,0 +1,309 @@
+{
+ "ids": [
+  "e0642-2",
+  "e0645-2",
+  "e0647-2",
+  "e0648-2",
+  "e0649-2",
+  "e0650-2",
+  "e0651-2",
+  "e0653-2",
+  "e0654-2",
+  "e0655-2",
+  "e0657-2",
+  "e0658-2",
+  "e0660-2",
+  "e0661-2",
+  "e0662-2",
+  "e0663-2",
+  "e0664-2",
+  "e0665-2",
+  "e0666-2",
+  "e0667-2",
+  "e0668-2",
+  "e0669-2",
+  "e0670-2",
+  "e0671-2",
+  "e0672-2",
+  "e0673-2",
+  "e0674-2",
+  "e0675-2",
+  "e0676-2",
+  "e0677-2",
+  "e0678-2",
+  "e0679-2",
+  "e0680-2",
+  "e0681-2",
+  "e0682-2",
+  "e0683-2",
+  "e0685-2",
+  "e0686-2",
+  "e0687-2",
+  "e0688-2",
+  "e0689-2",
+  "e0690-2",
+  "e0691-2",
+  "e0693-2",
+  "e0694-2",
+  "e0695-2",
+  "e0696-2",
+  "e0697-2",
+  "e0699-2",
+  "e0700-2",
+  "e0701-2",
+  "e0702-2",
+  "e0703-2",
+  "e0704-2",
+  "e0705-2",
+  "e0706-2",
+  "e0709-2",
+  "e0711-2",
+  "e0712-2",
+  "e0713-2",
+  "e0714-2",
+  "e0716-2",
+  "e0717-2",
+  "e0718-2",
+  "e0719-2",
+  "e0720-2",
+  "e0721-2",
+  "e0722-2",
+  "e0723-2",
+  "e0724-2",
+  "e0725-2",
+  "e0726-2",
+  "e0727-2",
+  "e0729-2",
+  "e0730-2",
+  "e0732-2",
+  "e0734-1",
+  "e0734-2",
+  "e0735-2",
+  "e0736-2",
+  "e0737-2",
+  "e0738-2",
+  "e0739-2",
+  "e0740-2",
+  "e0742-2",
+  "e0745-2",
+  "e0746-2",
+  "e0747-2",
+  "e0748-2",
+  "e0749-2",
+  "e0750-2",
+  "e0751-2",
+  "e0752-2",
+  "e0753-2",
+  "e0754-2",
+  "e0755-2",
+  "e0757-2",
+  "e0759-2",
+  "e0760-2",
+  "e0761-2"
+ ],
+ "faults": [
+  {
+   "id": "e0679-2",
+   "fault": "The captain is a man, but the story never calls the captain he, so by the cast she must be a woman.",
+   "set": {
+    "people": [
+     [
+      "Greta, the clumsy optimist",
+      "wolfkin",
+      "woman",
+      "curvy",
+      "German shepherd, brown hair in a ponytail"
+     ],
+     [
+      "the captain",
+      "southerner",
+      "woman",
+      "muscular",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e0681-2",
+   "fault": "Both women are thralls in the story, but the plan calls them only a former bandit and a former farmer, so they would be drawn as free people.",
+   "set": {
+    "people": [
+     [
+      "Scarla, a thrall, once a bandit",
+      "dragonkin",
+      "woman",
+      "toned",
+      "choppy red hair, black dragon horns and a heavy red dragon tail, scaled, uneven black spikes along the top"
+     ],
+     [
+      "Agnes, a thrall, once a farmer",
+      "westerner",
+      "woman",
+      "voluptuous",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e0688-2",
+   "fault": "The salt trader being rescued, a man, is missing from people, though a merc is pulling his arm.",
+   "set": {
+    "people": [
+     [
+      "the merc pulling the trader's arm",
+      "dragonkin",
+      "woman",
+      "curvy",
+      "short orange hair, brown dragon horns and a thick orange dragon tail covered in scales, with a flame at the tip"
+     ],
+     [
+      "the merc holding the gate",
+      "catfolk",
+      "woman",
+      "curvy",
+      "lion, thick golden hair"
+     ],
+     [
+      "the rescued salt trader",
+      "westerner",
+      "man",
+      "chubby",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e0716-2",
+   "fault": "The noble lady only sent her wardrobe to us, but the plan puts her in the room with the merc, in what looks like her own dressing room.",
+   "set": {
+    "place": "a fort bunk room with a tall mirror and open trunks of gowns",
+    "view": "into the tall mirror",
+    "hour": "rainy forenoon, soft window light",
+    "people": [
+     [
+      "the merc trying on a gown",
+      "orc",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "a merc holding up another gown",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e0720-2",
+   "fault": "The ensorcelled thralls who throw the treasure down the well are missing from people; only mercs are in front.",
+   "set": {
+    "people": [
+     [
+      "a merc fighting for the treasure",
+      "wolfkin",
+      "woman",
+      "curvy",
+      "wolf, silver ponytail"
+     ],
+     [
+      "a merc reaching over the well",
+      "dragonkin",
+      "woman",
+      "toned",
+      "black ponytail, ridged horns and a thick red dragon tail covered in scales, its tip a bright flame"
+     ],
+     [
+      "an ensorcelled thrall throwing treasure down the well",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0722-2",
+   "fault": "The champion is a man, but the story never calls the champion he, and the cast says everybody else is a woman.",
+   "set": {
+    "people": [
+     [
+      "Rufus, the chubby merc",
+      "catfolk",
+      "man",
+      "chubby",
+      "orange tiger"
+     ],
+     [
+      "the defeated champion",
+      "westerner",
+      "woman",
+      "plump",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0737-2",
+   "fault": "The man she glares at is missing from people, though the view looks past him; the onlooker would be drawn as a woman.",
+   "set": {
+    "people": [
+     [
+      "Caelith, the wrathful merc",
+      "elf",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the uneasy man she glares at",
+      "westerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0750-2",
+   "fault": "The enemy's best fighter, a man, is missing from people, and several others behind spoil the lone duel on the stairs.",
+   "set": {
+    "behind": "nobody",
+    "others": [],
+    "people": [
+     [
+      "Thyra, holding the stairs",
+      "northerner",
+      "woman",
+      "toned",
+      ""
+     ],
+     [
+      "the enemy's best fighter",
+      "orc",
+      "man",
+      "bara",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "ids": [
+  "e0002-2",
+  "e0003-2",
+  "e0004-2",
+  "e0005-2",
+  "e0006-2",
+  "e0007-2",
+  "e0008-2",
+  "e0009-2",
+  "e0010-2",
+  "e0013-2",
+  "e0014-2",
+  "e0015-2",
+  "e0018-2",
+  "e0019-2",
+  "e0020-1",
+  "e0020-2",
+  "e0021-2",
+  "e0023-2",
+  "e0024-2",
+  "e0025-2",
+  "e0026-2",
+  "e0028-2",
+  "e0029-2",
+  "e0030-2",
+  "e0031-2",
+  "e0032-2",
+  "e0033-2",
+  "e0034-2",
+  "e0036-2",
+  "e0037-2",
+  "e0038-2",
+  "e0039-2",
+  "e0040-2",
+  "e0041-2",
+  "e0042-2",
+  "e0043-2",
+  "e0044-2",
+  "e0045-2",
+  "e0046-2",
+  "e0048-2",
+  "e0049-2",
+  "e0050-2",
+  "e0051-2",
+  "e0053-2",
+  "e0055-2",
+  "e0058-2",
+  "e0059-2",
+  "e0060-2",
+  "e0062-2",
+  "e0063-2",
+  "e0064-2",
+  "e0065-2",
+  "e0066-2",
+  "e0067-2",
+  "e0068-2",
+  "e0069-2",
+  "e0070-2",
+  "e0071-2",
+  "e0072-2",
+  "e0073-2",
+  "e0074-2",
+  "e0075-2",
+  "e0076-2",
+  "e0077-2",
+  "e0078-2",
+  "e0079-2",
+  "e0080-2",
+  "e0081-1",
+  "e0081-2",
+  "e0082-2",
+  "e0083-2",
+  "e0085-2",
+  "e0086-2",
+  "e0088-2",
+  "e0089-2",
+  "e0090-2",
+  "e0091-2",
+  "e0092-2",
+  "e0094-2",
+  "e0095-2",
+  "e0096-2",
+  "e0098-2",
+  "e0100-2",
+  "e0101-2",
+  "e0102-2",
+  "e0103-2",
+  "e0104-2",
+  "e0105-2",
+  "e0106-2",
+  "e0107-2",
+  "e0108-2",
+  "e0109-2",
+  "e0110-2",
+  "e0111-2",
+  "e0112-2",
+  "e0113-2",
+  "e0115-2",
+  "e0117-2",
+  "e0118-2",
+  "e0119-2"
+ ],
+ "faults": [
+  {
+   "id": "e0026-2",
+   "fault": "The man who blinks at the peas is one of our thralls in the story, but the plan calls him a merc, so he would be drawn as a free fighter.",
+   "set": {
+    "people": [
+     [
+      "Gwen, the trainer",
+      "westerner",
+      "woman",
+      "toned",
+      ""
+     ],
+     [
+      "the blinking thrall",
+      "elf",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e0078-2",
+   "fault": "The landlord, whom the mercs threaten and who pays at once, is missing from people, while the widow, who only sent the mercs, stands in his room.",
+   "set": {
+    "people": [
+     [
+      "the frightened landlord",
+      "westerner",
+      "man",
+      "bear",
+      ""
+     ],
+     [
+      "the merc with the axe",
+      "catfolk",
+      "woman",
+      "toned",
+      "black panther, long black braid"
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e0096-2",
+   "fault": "The horse dealer, a man who recognises the mercs and doubles his prices, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "a famous merc",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "long red hair, ivory dragon horns and a thick red dragon tail, showy scales and a sparkling ruby crystal tip"
+     ],
+     [
+      "a famous merc holding the purse",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the greedy horse dealer",
+      "westerner",
+      "man",
+      "bear",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0105-2",
+   "fault": "The place still has the old name Embassy; the story calls it the Envoy's Office.",
+   "set": {
+    "place": "a forest road near the gate of the Envoy's Office"
+   },
+   "serious": 2
+  }
+ ]
+}

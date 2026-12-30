@@ -1,0 +1,174 @@
+{
+ "ids": [
+  "e0389-2",
+  "e0390-2",
+  "e0391-2",
+  "e0392-2",
+  "e0393-2",
+  "e0394-2",
+  "e0395-2",
+  "e0396-2",
+  "e0397-2",
+  "e0398-2",
+  "e0399-2",
+  "e0400-2",
+  "e0403-2",
+  "e0404-2",
+  "e0405-2",
+  "e0406-2",
+  "e0408-2",
+  "e0409-2",
+  "e0410-2",
+  "e0412-2",
+  "e0413-2",
+  "e0414-2",
+  "e0415-2",
+  "e0416-2",
+  "e0417-2",
+  "e0418-2",
+  "e0419-2",
+  "e0421-2",
+  "e0423-2",
+  "e0424-2",
+  "e0425-2",
+  "e0426-2",
+  "e0427-2",
+  "e0428-2",
+  "e0429-2",
+  "e0430-2",
+  "e0431-2",
+  "e0432-2",
+  "e0433-2",
+  "e0434-2",
+  "e0436-2",
+  "e0438-2",
+  "e0439-2",
+  "e0442-2",
+  "e0443-2",
+  "e0445-2",
+  "e0446-2",
+  "e0447-2",
+  "e0448-2",
+  "e0449-2",
+  "e0450-2",
+  "e0451-2",
+  "e0452-2",
+  "e0453-2",
+  "e0456-2",
+  "e0457-2",
+  "e0458-2",
+  "e0459-2",
+  "e0463-2",
+  "e0465-2",
+  "e0466-2",
+  "e0468-2",
+  "e0469-2",
+  "e0471-2",
+  "e0472-2",
+  "e0473-2",
+  "e0475-2",
+  "e0477-2",
+  "e0478-2",
+  "e0479-2",
+  "e0480-2",
+  "e0481-2",
+  "e0482-2",
+  "e0484-2",
+  "e0485-2",
+  "e0486-2",
+  "e0487-2",
+  "e0488-2",
+  "e0489-2",
+  "e0491-2",
+  "e0492-2",
+  "e0493-2",
+  "e0494-2",
+  "e0495-2",
+  "e0496-2",
+  "e0498-2",
+  "e0499-2",
+  "e0500-2",
+  "e0501-2",
+  "e0502-2",
+  "e0503-2",
+  "e0505-2",
+  "e0506-2",
+  "e0507-2",
+  "e0508-2",
+  "e0509-2",
+  "e0512-2",
+  "e0513-2",
+  "e0514-2",
+  "e0516-2"
+ ],
+ "faults": [
+  {
+   "id": "e0399-2",
+   "fault": "The owner of the purse, a man in the story ('told him so'), is missing from people. The moment turns on him asking and Sakura telling him, and anybody added behind would be a woman. The story also calls Joceline 'he' once ('he was too greedy'), though the cast makes her a woman; that slip is in the story text, not the plan.",
+   "set": {
+    "people": [
+     [
+      "Joceline, the greedy merc",
+      "westerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "Sakura, the honest merc",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the merchant asking for his purse",
+      "westerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e0448-2",
+   "fault": "The place still says 'our zoo', but the story is set in the fort's Beast Pens, so the picture may show a zoo instead.",
+   "set": {
+    "place": "a straw-lined den in the beast pens of our fort"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e0453-2",
+   "fault": "The badly wounded ally, a man in the story ('saved him'), is missing from people. He lies on the stretcher in front, and would be painted as a woman or left out.",
+   "set": {
+    "people": [
+     [
+      "the wounded ally on the stretcher",
+      "westerner",
+      "man",
+      "lean",
+      ""
+     ],
+     [
+      "an elven archer",
+      "elf",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "our healer",
+      "northerner",
+      "woman",
+      "voluptuous",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  }
+ ]
+}

@@ -22,7 +22,7 @@ def one(d):  # store, fetch one back, free; carries on after a stop
     s = f'v6-events-{SET}-png-{d.rsplit("-", 1)[1]}'; P = [n for n in os.listdir(d) if n.endswith('.png')]
     if not P: return True
     if not os.path.exists(SETS + s + '.json'):
-        say(s, len(P), 'pictures, storing'); r, o = cold('store', s, d, '--ext', 'png', '--note', 'Original PNGs of the ' + dict(men='men-only', mixed='second mixed (a man and a woman)', women='women-only', heart='heartwarming')[SET] + ' v6 event pictures of 29 December 2026 and after (E-0553); the set itself is WebP in airaider-events/pics. A name in a later set of this kind replaces the earlier one')
+        say(s, len(P), 'pictures, storing'); r, o = cold('store', s, d, '--ext', 'png', '--note', 'Original PNGs of the ' + dict(men='men-only', mixed='second mixed (a man and a woman)', women='women-only', heart='heartwarming', pair='men-only and women-only')[SET] + ' v6 event pictures of 29 December 2026 and after (E-0553); the set itself is WebP in airaider-events/pics. A name in a later set of this kind replaces the earlier one')
         if r or not os.path.exists(SETS + s + '.json'): say(s, 'NOT STORED', o[-400:]); return False
     n = random.choice(P); t = f'{H}/.back-{s}'; shutil.rmtree(t, ignore_errors=True); r, o = cold('restore', s, '--to', t, '--only', n); got = [f'{a}/{x}' for a, _, f in os.walk(t) for x in f if x == n]
     if not got or not filecmp.cmp(got[0], f'{d}/{n}', shallow=False): say(s, 'THE TEST FILE DID NOT COME BACK', n, o[-300:]); return False

@@ -1,0 +1,253 @@
+{
+ "ids": [
+  "e0120-2",
+  "e0121-2",
+  "e0122-2",
+  "e0123-2",
+  "e0125-2",
+  "e0126-2",
+  "e0127-2",
+  "e0128-2",
+  "e0129-2",
+  "e0130-2",
+  "e0131-1",
+  "e0131-2",
+  "e0132-2",
+  "e0133-2",
+  "e0134-2",
+  "e0135-2",
+  "e0136-2",
+  "e0137-2",
+  "e0138-2",
+  "e0139-2",
+  "e0141-2",
+  "e0143-2",
+  "e0144-2",
+  "e0145-2",
+  "e0149-2",
+  "e0150-2",
+  "e0151-2",
+  "e0152-2",
+  "e0154-2",
+  "e0155-2",
+  "e0156-2",
+  "e0158-2",
+  "e0159-2",
+  "e0161-2",
+  "e0162-2",
+  "e0163-2",
+  "e0164-2",
+  "e0165-2",
+  "e0166-2",
+  "e0168-2",
+  "e0169-2",
+  "e0170-2",
+  "e0171-2",
+  "e0172-2",
+  "e0173-2",
+  "e0175-2",
+  "e0176-2",
+  "e0177-2",
+  "e0178-2",
+  "e0179-2",
+  "e0180-2",
+  "e0181-2",
+  "e0182-2",
+  "e0183-2",
+  "e0185-2",
+  "e0188-2",
+  "e0190-2",
+  "e0194-2",
+  "e0195-2",
+  "e0196-2",
+  "e0197-2",
+  "e0198-2",
+  "e0199-2",
+  "e0201-2",
+  "e0202-2",
+  "e0204-2",
+  "e0205-2",
+  "e0207-2",
+  "e0208-2",
+  "e0209-2",
+  "e0210-2",
+  "e0211-2",
+  "e0212-2",
+  "e0214-2",
+  "e0215-2",
+  "e0216-2",
+  "e0217-2",
+  "e0219-2",
+  "e0220-2",
+  "e0221-2",
+  "e0223-2",
+  "e0224-2",
+  "e0226-2",
+  "e0227-2",
+  "e0228-2",
+  "e0229-2",
+  "e0230-2",
+  "e0232-2",
+  "e0233-2",
+  "e0234-2",
+  "e0235-2",
+  "e0236-2",
+  "e0237-2",
+  "e0238-2",
+  "e0239-2",
+  "e0240-2",
+  "e0241-2",
+  "e0242-2",
+  "e0243-2",
+  "e0249-2"
+ ],
+ "faults": [
+  {
+   "id": "e0127-2",
+   "fault": "The merfolk carver the squad poses for is missing from people; as the story calls him he, he must be a man.",
+   "set": {
+    "people": [
+     [
+      "the merc holding a proud pose",
+      "catfolk",
+      "woman",
+      "voluptuous",
+      "tiger, long black hair"
+     ],
+     [
+      "the merc lounging on a block",
+      "elf",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the carver at work",
+      "merfolk",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0132-2",
+   "fault": "The place is an arsenal storeroom, but the story is set in the Supply Room.",
+   "set": {
+    "place": "a dusty supply room with shelves and boxes of bandages"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e0134-2",
+   "fault": "The place is outside a mine, but the story's stone heaps lie outside the Quarry.",
+   "set": {
+    "place": "old grassy stone heaps outside an open quarry"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0166-2",
+   "fault": "The story races one ore hoist against a climber, but the plan shows two hoists and no climber.",
+   "set": {
+    "place": "an open quarry pit with one ore hoist beside a steep rock face",
+    "view": "wide, the rising hoist and the climber side by side",
+    "people": [
+     [
+      "a miner cranking the ore hoist",
+      "orc",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the fastest climber, racing up the rock face",
+      "westerner",
+      "woman",
+      "voluptuous",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e0178-2",
+   "fault": "The duellist who won and gives away his potion is missing from people; the story calls him he.",
+   "set": {
+    "people": [
+     [
+      "the merc holding the potion",
+      "wolfkin",
+      "woman",
+      "voluptuous",
+      "husky, short silver hair"
+     ],
+     [
+      "the merc beside her",
+      "southerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the cheerful, unhurt duellist",
+      "westerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0204-2",
+   "fault": "The ghost of the forgotten king, on whom the story turns, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "a night guard with a torch",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "a night guard kneeling",
+      "elf",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the pale, see-through ghost of the forgotten king",
+      "westerner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e0212-2",
+   "fault": "The place is the top room of a Mage Tower, but the story is set in the Mage's Study.",
+   "set": {
+    "place": "a mage's study full of books, with a fire burning"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e0237-2",
+   "fault": "The place names only a dragon head and not the longship graves, so it could be drawn as a real dragon's head with no graves or ships.",
+   "set": {
+    "place": "the longship graves, beside a tall carved dragon prow, already clean and dripping with suds"
+   },
+   "serious": 3
+  }
+ ]
+}

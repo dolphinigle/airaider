@@ -1,0 +1,168 @@
+{
+ "ids": [
+  "e0251-2",
+  "e0253-2",
+  "e0255-1",
+  "e0255-2",
+  "e0256-2",
+  "e0257-2",
+  "e0259-2",
+  "e0260-2",
+  "e0264-2",
+  "e0265-2",
+  "e0266-2",
+  "e0267-2",
+  "e0268-2",
+  "e0270-2",
+  "e0271-2",
+  "e0272-2",
+  "e0273-2",
+  "e0274-2",
+  "e0276-2",
+  "e0277-1",
+  "e0280-2",
+  "e0281-2",
+  "e0283-2",
+  "e0284-2",
+  "e0286-2",
+  "e0287-2",
+  "e0288-2",
+  "e0289-2",
+  "e0290-2",
+  "e0291-2",
+  "e0293-2",
+  "e0294-2",
+  "e0295-2",
+  "e0296-2",
+  "e0297-2",
+  "e0298-2",
+  "e0299-2",
+  "e0301-2",
+  "e0304-2",
+  "e0306-2",
+  "e0307-2",
+  "e0309-2",
+  "e0310-2",
+  "e0311-2",
+  "e0313-2",
+  "e0314-2",
+  "e0316-2",
+  "e0318-2",
+  "e0319-2",
+  "e0320-2",
+  "e0321-2",
+  "e0323-2",
+  "e0324-2",
+  "e0325-2",
+  "e0327-2",
+  "e0328-2",
+  "e0329-2",
+  "e0330-2",
+  "e0332-2",
+  "e0333-2",
+  "e0335-2",
+  "e0336-2",
+  "e0337-2",
+  "e0338-2",
+  "e0339-2",
+  "e0340-2",
+  "e0342-2",
+  "e0343-2",
+  "e0344-2",
+  "e0345-2",
+  "e0346-2",
+  "e0348-2",
+  "e0349-2",
+  "e0350-2",
+  "e0353-2",
+  "e0354-2",
+  "e0355-2",
+  "e0356-2",
+  "e0358-2",
+  "e0359-2",
+  "e0360-2",
+  "e0362-2",
+  "e0363-2",
+  "e0364-2",
+  "e0365-2",
+  "e0366-2",
+  "e0367-2",
+  "e0368-2",
+  "e0370-2",
+  "e0372-2",
+  "e0374-2",
+  "e0375-2",
+  "e0376-2",
+  "e0377-2",
+  "e0378-2",
+  "e0380-2",
+  "e0381-2",
+  "e0382-2",
+  "e0387-2",
+  "e0388-2"
+ ],
+ "faults": [
+  {
+   "id": "e0350-2",
+   "fault": "The mermen, whom the squad is fighting and whose song the story turns on, are missing from the plan; only the squad is shown.",
+   "set": {
+    "people": [
+     [
+      "a merc with wax in her ears",
+      "southerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "a merc beside her",
+      "dragonkin",
+      "woman",
+      "slender",
+      "short white hair, black dragon horns and a thick teal dragon tail, scaled, black spikes down the top"
+     ],
+     [
+      "a singing merman rising from the surf",
+      "merman",
+      "man",
+      "hunk",
+      "long wet dark hair, scaled blue-green fish tail"
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e0355-2",
+   "fault": "The place is the Broker's Hall, but the story happens at our Obedience Classroom.",
+   "set": {
+    "place": "a passage between cells in the Obedience Classroom"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0365-2",
+   "fault": "The place is a mine entrance with ore heaps and the people are miners, but the story is about the two shifts at our Quarry.",
+   "set": {
+    "place": "an open stone quarry with two big heaps of cut stone",
+    "people": [
+     [
+      "the day shift's quarry worker",
+      "southerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the night shift's quarry worker",
+      "northerner",
+      "woman",
+      "toned",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

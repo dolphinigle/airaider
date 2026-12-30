@@ -1,0 +1,250 @@
+{
+ "ids": [
+  "e0888-2",
+  "e0890-2",
+  "e0891-2",
+  "e0893-2",
+  "e0894-2",
+  "e0897-2",
+  "e0898-2",
+  "e0899-2",
+  "e0900-2",
+  "e0901-2",
+  "e0904-2",
+  "e0905-2",
+  "e0906-2",
+  "e0907-2",
+  "e0908-2",
+  "e0909-2",
+  "e0910-2",
+  "e0911-2",
+  "e0912-2",
+  "e0913-1",
+  "e0913-2",
+  "e0915-2",
+  "e0916-2",
+  "e0917-2",
+  "e0918-2",
+  "e0919-2",
+  "e0920-2",
+  "e0921-2",
+  "e0922-2",
+  "e0924-2",
+  "e0927-2",
+  "e0928-2",
+  "e0929-2",
+  "e0930-2",
+  "e0931-2",
+  "e0932-2",
+  "e0933-2",
+  "e0934-2",
+  "e0935-2",
+  "e0936-2",
+  "e0937-2",
+  "e0938-2",
+  "e0940-2",
+  "e0941-2",
+  "e0942-2",
+  "e0943-2",
+  "e0944-2",
+  "e0946-2",
+  "e0947-2",
+  "e0948-2",
+  "e0950-2",
+  "e0951-2",
+  "e0952-2",
+  "e0953-2",
+  "e0954-2",
+  "e0956-2",
+  "e0957-2",
+  "e0959-2",
+  "e0960-2",
+  "e0961-2",
+  "e0962-2",
+  "e0965-2",
+  "e0966-2",
+  "e0967-2",
+  "e0969-2",
+  "e0970-2",
+  "e0971-2",
+  "e0973-2",
+  "e0974-2",
+  "e0975-2",
+  "e0976-2",
+  "e0977-2",
+  "e0978-2",
+  "e0979-2",
+  "e0980-2",
+  "e0981-2",
+  "e0982-2",
+  "e0983-2",
+  "e0984-2",
+  "e0986-2",
+  "e0988-2",
+  "e0989-2",
+  "e0990-2",
+  "e0991-2",
+  "e0992-2",
+  "e0993-2",
+  "e0995-2",
+  "e0996-2",
+  "e0998-2",
+  "e0999-2",
+  "e1000-2",
+  "e1001-2",
+  "e1003-2",
+  "e1004-2",
+  "e1006-2",
+  "e1007-2",
+  "e1008-2",
+  "e1009-2",
+  "e1010-2",
+  "e1011-2"
+ ],
+ "faults": [
+  {
+   "id": "e0966-2",
+   "fault": "The story turns on three men who rush the gladiator and run into each other, but no man is in the plan, so her opponents would be missing or drawn as women.",
+   "set": {
+    "view": "low, from the sand, three men colliding beside her",
+    "people": [
+     [
+      "Sivra, the thrall gladiator",
+      "dragonkin",
+      "woman",
+      "toned",
+      "long white hair, black dragon horns and a heavy white dragon tail covered in scales, black arena-worn spikes above"
+     ],
+     [
+      "the first of the three men, crashing into the others",
+      "westerner",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "the second of the three men, knocked off his feet",
+      "southerner",
+      "man",
+      "bara",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e0999-2",
+   "fault": "The client, a man whom his mother scolds as a miser, is missing from the people, so nobody is there to be scolded.",
+   "set": {
+    "people": [
+     [
+      "the client's old mother",
+      "southerner",
+      "woman",
+      "mature",
+      ""
+     ],
+     [
+      "a merc of the squad",
+      "catfolk",
+      "woman",
+      "curvy",
+      "tiger, long copper braid"
+     ],
+     [
+      "the miserly client, her son",
+      "southerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e1003-2",
+   "fault": "The Dragon Throne's appraiser, a man who finds the scratches and sells the tools, is missing from the people; only women are planned.",
+   "set": {
+    "people": [
+     [
+      "the Dragon Throne's appraiser, frowning at a scratched tool",
+      "dragonkin",
+      "man",
+      "lean",
+      "short black hair, golden dragon horns and a thick red dragon tail covered in scales, golden plates along the top"
+     ],
+     [
+      "a merc",
+      "orc",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "a merc",
+      "catfolk",
+      "woman",
+      "curvy",
+      "black panther, long black braid"
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1008-2",
+   "fault": "The view needs the two foremen below, whom the story turns on, but they are not in the people and the plan says nobody is behind.",
+   "set": {
+    "people": [
+     [
+      "Leonie, the lazy merc",
+      "catfolk",
+      "woman",
+      "voluptuous",
+      "lion, wavy golden hair"
+     ],
+     [
+      "the stable foreman, below",
+      "northerner",
+      "woman",
+      "toned",
+      ""
+     ],
+     [
+      "the storeroom foreman, below",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1010-2",
+   "fault": "The view shows the sleepy cook behind her, but the cook is not in the people and the plan says nobody is behind.",
+   "set": {
+    "people": [
+     [
+      "Emberyn, the dragonkin",
+      "dragonkin",
+      "woman",
+      "curvy",
+      "loose copper hair, brown dragon horns and a thick copper-scaled dragon tail with a warm flame at the tip"
+     ],
+     [
+      "the sleepy cook, just getting up",
+      "westerner",
+      "woman",
+      "plump",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  }
+ ]
+}

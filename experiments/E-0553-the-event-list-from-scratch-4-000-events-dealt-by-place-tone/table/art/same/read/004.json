@@ -1,0 +1,234 @@
+{
+ "ids": [
+  "e0517-2",
+  "e0518-2",
+  "e0519-2",
+  "e0520-2",
+  "e0522-2",
+  "e0523-2",
+  "e0524-2",
+  "e0525-2",
+  "e0526-2",
+  "e0527-2",
+  "e0528-2",
+  "e0529-2",
+  "e0530-2",
+  "e0531-2",
+  "e0532-2",
+  "e0533-2",
+  "e0534-2",
+  "e0535-2",
+  "e0536-2",
+  "e0537-2",
+  "e0538-2",
+  "e0539-2",
+  "e0540-2",
+  "e0541-2",
+  "e0543-2",
+  "e0544-2",
+  "e0546-2",
+  "e0547-2",
+  "e0548-2",
+  "e0549-2",
+  "e0550-2",
+  "e0551-2",
+  "e0552-2",
+  "e0553-2",
+  "e0555-2",
+  "e0557-2",
+  "e0558-2",
+  "e0559-2",
+  "e0560-2",
+  "e0561-2",
+  "e0563-2",
+  "e0564-2",
+  "e0565-2",
+  "e0566-2",
+  "e0569-2",
+  "e0570-2",
+  "e0571-2",
+  "e0572-2",
+  "e0574-2",
+  "e0575-2",
+  "e0576-2",
+  "e0577-2",
+  "e0579-2",
+  "e0580-2",
+  "e0581-2",
+  "e0582-2",
+  "e0583-2",
+  "e0584-2",
+  "e0585-2",
+  "e0587-2",
+  "e0591-2",
+  "e0592-2",
+  "e0593-2",
+  "e0594-2",
+  "e0595-2",
+  "e0596-2",
+  "e0597-2",
+  "e0598-2",
+  "e0599-2",
+  "e0600-2",
+  "e0601-2",
+  "e0603-2",
+  "e0604-2",
+  "e0607-2",
+  "e0608-2",
+  "e0612-2",
+  "e0613-2",
+  "e0614-2",
+  "e0615-2",
+  "e0616-2",
+  "e0617-2",
+  "e0618-2",
+  "e0619-2",
+  "e0620-2",
+  "e0622-2",
+  "e0623-2",
+  "e0624-2",
+  "e0625-2",
+  "e0626-2",
+  "e0627-2",
+  "e0629-2",
+  "e0631-2",
+  "e0632-2",
+  "e0633-2",
+  "e0634-2",
+  "e0636-2",
+  "e0637-2",
+  "e0638-2",
+  "e0639-2",
+  "e0641-2"
+ ],
+ "faults": [
+  {
+   "id": "e0526-2",
+   "fault": "The officer who gambled away his banner, a man in the story, is missing; only the winner is planned.",
+   "set": {
+    "people": [
+     [
+      "the card player who won the banner",
+      "catfolk",
+      "woman",
+      "voluptuous",
+      "white tiger, long white hair"
+     ],
+     [
+      "the officer who lost his banner",
+      "westerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0527-2",
+   "fault": "The old witch who trades mandrake for the wolf teeth is missing from the people, though the scene is in her hut.",
+   "set": {
+    "people": [
+     [
+      "Sigrun, the former witch",
+      "northerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "Yuna, the former hunter",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the old witch",
+      "orc",
+      "woman",
+      "mature",
+      ""
+     ]
+    ],
+    "behind": "nobody",
+    "others": []
+   },
+   "serious": 4
+  },
+  {
+   "id": "e0549-2",
+   "fault": "The story is set in the Whipping Yard, but the place is an indoor pillory hall with timber beams.",
+   "set": {
+    "place": "an open-air whipping yard with wooden pillories"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0576-2",
+   "fault": "The rain falls on the glass of the Garden, but the plan shows an open garden with rain falling on the mercs.",
+   "set": {
+    "place": "a glass-roofed garden under one huge spreading tree",
+    "view": "wide, rain running down the glass roof above",
+    "hour": "soft grey afternoon, light warm rain outside the glass",
+    "people": [
+     [
+      "a merc leaning on the trunk",
+      "northerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "a merc looking up at the rain on the glass",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "a merc with closed eyes",
+      "dragonkin",
+      "woman",
+      "slender",
+      "short teal hair, pale dragon horns and a heavy teal dragon tail covered in smooth scales"
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e0594-2",
+   "fault": "The story is on the totem plain, but the place shows stone cairns and no totems.",
+   "set": {
+    "place": "a dry sandy plain dotted with tall carved totems",
+    "view": "wide, tiny among the totems"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0625-2",
+   "fault": "The rich catfolk man who gives her the sealed chest is missing from the people.",
+   "set": {
+    "people": [
+     [
+      "the merc with her hand raised",
+      "northerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the rich catfolk offering a sealed chest",
+      "catfolk",
+      "man",
+      "mature",
+      "lion, long golden mane"
+     ]
+    ]
+   },
+   "serious": 4
+  }
+ ]
+}
