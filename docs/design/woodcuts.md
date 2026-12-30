@@ -116,7 +116,7 @@ An animal with the thing of the unit's skill, in the unit's three colours, plant
 
 **On the page:**
 
-- **Only in spare space at the right,** under Coming Up; none when the page is full. **Never in the News column: that holds the small events only, each with its full colour picture** (point 3727).
+- **Beside a small story, in the middle part** (point 4019): next to a 1-star event two large engravings without words, next to a 2-star event three adverts with their lines. Else **only in spare space at the right,** under Coming Up; none when the page is full. **Never in the News column: that holds the small events only, each with its full colour picture** (point 3727).
 - A box with a thin brown line; the picture above, its line under it. The advert has a little room round it; the small news touches the box at the top and both sides.
 - **The words are live text, never in the picture:** Old Standard Bold (`v6/apps/game/fonts/old-standard/`, free licence, ship its `OFL.txt`; Latin, Russian, Vietnamese), brown `#73512f`, about 1.1% of the screen's width high; on one line, a long one on two lines of about the same length (*Claude's:* most are wider than the box). Only here; everything else is Merriweather.
 - *Claude's:* drawn by chance, none again until all have been shown; an advert and a small news side by side where two fit. A click does nothing.
