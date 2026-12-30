@@ -8,14 +8,22 @@ PIC = ('leisure',)
 RULES = f'''You pick the sound effects of a painted 2D fantasy game. Below are people of the player's company, each with the text of their pictures. In the game a picture comes alive and is seen close up: pick what would really be heard.
 
 For each person answer one JSON object:
-{{"id": "", "attack": {{"start": "", "blow": "", "touches": "", "along": []}}, "struck": "", "work": "", "leisure": "", "beside": {{}}}}
+{{"id": "", "attack": {{"start": "", "blow": "", "touches": "", "along": [], "loud": ""}}, "struck": "", "work": "", "work loud": "", "work beside": "", "leisure": ""}}
 
-PICTURES (work, leisure): the one main sound, by its exact name from SOUNDS.
-- Work is two pictures that alternate, one stroke of the job: name the sound of that stroke. Work is nearly always heard.
-- Leisure is mostly "" (quiet). Name a sound only when making that sound is the point of the picture, plainly heard from across a room: they play an instrument, hammer, chop, splash about. Small quiet hobbies (writing, sewing, brushing, whittling, spinning, threading beads) are "".
-- Never a noise of a human mouth or throat: no talking, laughing, gasping, sighing, growling, shouting, sobbing, snoring, singing, whistling, breathing, eating or drinking. Another system gives people their voices. A picture with nothing but such a noise is "".
+WORK: the one main sound of the job, by its exact name from SOUNDS. The two pictures alternate, one stroke of the job: name the sound of that stroke. Work is nearly always heard.
 - If nothing on the list is what you would hear, do not settle for a poor match: write "new: " and a short plain name in the style of the list (what is heard, no brand of magic). The list is meant to grow.
-"beside": only for a picture where something sounds even if the person did nothing (a fire, a pot on the boil, an animal): {{"work": "one name from AMBIENCE"}}. Mostly {{}}.
+- "work beside": one name from AMBIENCE, only when something in the work picture sounds even if the person did nothing (a fire, a pot on the boil, an animal). Mostly "".
+
+LEISURE is background, never an effect: one name from AMBIENCE for what softly goes on sounding in the picture: an instrument being played ("flute or pipes"), running water (a toy water wheel: "trickle or fountain"), a fire, an animal. Mostly "" (quiet): writing, sewing, carving, eating or admiring oneself have none.
+
+Never a noise of a human mouth or throat, not from any list: no talking, laughing, gasping, sighing, growling, shouting, sobbing, snoring, singing, whistling, breathing, eating or drinking. Another system gives people their voices.
+
+LOUDNESS ("loud", "work loud"): how loud it would be if you stood in the same room, one word:
+- soft: you must be near to notice it (a brush, a pen, cloth, stirring, a few coins, a fan)
+- normal: heard clearly across the room (chopping, digging, sawing, a sword's cut, most blows)
+- loud: it turns every head (a hammer on an anvil, a huge maul, a drum, a gun, an explosion)
+Judge this person's own size, force and tool: a giant's hammer is loud, a jeweller's hammer is soft. "" when there is no sound.
+An attack is compared with other attacks, on the same three words: soft (a fan, a wand, a scarf, a dart, a small knife, a book page), normal (a sword, a spear, a club, a fist), loud (a huge axe or maul, a chest or an anvil swung with the whole body, a gun, an explosion). Use all three.
 
 ATTACK is built of layers; the game itself adds the element and the body of the enemy.
 "start": how it leaves, from START. "blow": how it lands, from BLOW. "touches": what the part that touches the enemy is made of, from MATERIAL; "" for pure light or force. "along": 0 to 2 more MATERIALs that rattle or slosh along.

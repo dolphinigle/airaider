@@ -112,7 +112,7 @@ Each thing is asked once, for all its sounds together.
 
 | Kind | Pool | How many | What Opus says for each | Today |
 |---|---|---|---|---|
-| **Mercs and thralls** | effects | 6,212 | the attack (its layers) and the work; leisure only when the picture is plainly noisy (an instrument, a hammer); every other picture has none (point 3929); what a blow on them sounds like | a word from a closed list of 45 (E-0738) |
+| **Mercs and thralls** | effects; leisure is ambience | 6,212 | the attack (its layers) and the work; how loud each of the two is: soft, normal or loud (point 3930); leisure is ambience, mostly quiet (a flute, a toy water wheel); every other picture has none (point 3929); what a blow on them sounds like | a word from a closed list of 45 (E-0738) |
 | **Enemies** | effects | 4,608 | the attack; what they are made of when struck; how they move, if not on plain feet; what kind of cry | words from closed lists; cries are library sounds until B36 |
 | **Envoys** | effects | 72 | as mercs | closed list |
 | **Curios** | both: waiting is ambience, the rest effects | 4,680 with 9,393 actions | what it sounds like while it waits, if anything; each skill's work on it; how it gives way; how it goes wrong; what is heard afterwards | v5's curios only, 16 materials and 20 actions |
