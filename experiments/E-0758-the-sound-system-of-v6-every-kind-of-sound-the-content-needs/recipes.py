@@ -363,7 +363,7 @@ N('wolves', 'wolves howl', ['nps'], 6, each=3, whoosh=True)
 N('cows', 'a cow moos', ['by-hand/0546', 'by-hand/2384', 'by-hand/cow', 'distant_birds_cows'], 3)
 N('gulls', 'gulls cry over a harbour', ['by-hand/2573', 'by-hand/gull', 'by-hand/seagull'], 3, whoosh=True)
 N('pigs', 'a pig grunts', ['by-hand/158746', 'by-hand/pig'], 2)
-N('elephants', 'an elephant trumpets', ['by-hand/437949', 'by-hand/elephant'], 3, each=3)
+add('ambience', 'elephants', 'an elephant trumpets', [], made='eleph.py')                                    # built: a trumpet bent and roughened over a beast's growl
 XL('pouring grain or sand', 'grain is poured out of a sack', 6, [('now', ['BuckwheatHulls', 'Sand Trickle', 'sand falling on scrapwood'], 2.2, 1, dict(most=1.1, whoosh=True, soft=(.6, 1))), ('syn', Y.hiss, .25)])
 GL('wind chimes', 'wind chimes ring softly', 20, [('now', ['windchimes,Pacific', 'windchimes,mixed', 'windbell,Japanese'], .5, 1, dict(most=3, whoosh=True, soft=(.3, 1), each=8))])
 W('lockpick scratching in a lock', 'a thin pick scratches and clicks in a lock', ['Old Lock Fiddling', 'Tinkering Antique Lock', 'LOCK_Metal_shake', 'nails_on_metal'], .8, each=1)

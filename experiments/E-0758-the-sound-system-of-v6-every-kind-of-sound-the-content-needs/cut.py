@@ -153,6 +153,7 @@ def again(J):
 def go(todo, J):
     for k in todo:
         r = R[k]
+        if r.get('made'): print(k, 'is made by', r['made']); continue
         try: D = make(*k.split('/', 1), r)
         except Exception as x: D = []; print(f'{k}: {type(x).__name__} {x}'[:200], flush=True)
         J[k] = D; [d.update(say=r['say'], loop=r['how'] == 'loop') for d in D]; print(f"{k:34}{'  NOTHING' if not D else ''}", ' | '.join(f"{d['file'][:38]} @{d['at']} {d['long']}s fit {d['fit']}" for d in D), flush=True)
