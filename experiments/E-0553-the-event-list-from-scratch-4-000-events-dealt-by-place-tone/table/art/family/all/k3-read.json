@@ -1,0 +1,70 @@
+[
+ {
+  "id": "e7711-1",
+  "fault": "You won the thumb fight over who holds the baby, but the plan has the loser, Sigurd, holding it.",
+  "set": {
+   "view": "close, from the bed, slightly up at him, the baby in your arms at the lower edge",
+   "people": [
+    [
+     "Sigurd, the father, leaning in with one fist held out, thumb up, asking for another round, beside the baby, a little orc, wrapped up in a blanket in your arms",
+     "northerner",
+     "man",
+     "musclegut",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e7721-1",
+  "fault": "The story has the baby in your arms, which is why Jian feeds you, but the plan has Jian holding the baby.",
+  "set": {
+   "view": "very close, from your place, the baby in your arms at the lower edge",
+   "people": [
+    [
+     "Jian, the father, holding out noodles to you with chopsticks, a bowl in his other hand, leaning over the baby, a little northerner, wrapped up in a blanket in your arms, one noodle on its nose",
+     "easterner",
+     "man",
+     "hunk",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e7738-1",
+  "fault": "Joaquim was sent to the other side of the room and watches the baby from there through his spyglass, but the plan has him holding the baby.",
+  "set": {
+   "view": "from the bed, the baby in your arms in front, him across the room",
+   "people": [
+    [
+     "Joaquim, the father, standing at the far side of the room, a spyglass at his eye, pointed at the baby, a little orc, wrapped up in a blanket in your arms in the bed",
+     "southerner",
+     "man",
+     "hunk",
+     ""
+    ]
+   ]
+  },
+  "serious": 5
+ },
+ {
+  "id": "e7756-1",
+  "fault": "The baby lies in your lap, in Miro's usual place, and he lays his head on your feet, but the plan has him holding the baby at the foot of the bed.",
+  "set": {
+   "view": "from the headboard, looking down over the baby in your lap to him at your feet",
+   "people": [
+    [
+     "Miro, the father, curled up at the foot of the bed, his head on your feet, drowsy, looking up at the baby, a little orc, wrapped up in a blanket in your arms on your lap",
+     "catfolk",
+     "man",
+     "bara",
+     "white tiger"
+    ]
+   ]
+  },
+  "serious": 4
+ }
+]

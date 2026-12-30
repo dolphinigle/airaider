@@ -1,0 +1,97 @@
+[
+ {
+  "id": "e7611-1",
+  "fault": "The djinn, who sits down with the mother and waits, is missing from the people.",
+  "set": {
+   "people": [
+    [
+     "Leandro, the father, asleep on his back, holding the sleeping baby, wrapped up in a light blanket",
+     "catfolk",
+     "man",
+     "musclegut",
+     "lion"
+    ],
+    [
+     "Nadira, the mother, sitting beside them, a finger to her lips",
+     "catfolk",
+     "woman",
+     "voluptuous",
+     "leopard, long dark curly hair"
+    ],
+    [
+     "the djinn of the lamp, sitting quietly beside the mother, waiting",
+     "djinn",
+     "man",
+     "hunk",
+     "blue skin, a trail of smoke from the brass lamp"
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e7613-1",
+  "fault": "The dragon is fast asleep in the plan, but in the moment shown (father frozen, mother bowing) it has opened one eye.",
+  "set": {
+   "place": "a green valley inside a mountain, right beside the head of a huge dragon lying down, drowsy, with one eye open"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e7627-1",
+  "fault": "The djinn, who refuses to sell his lamp, is missing from the people, so the parents bargain with nobody.",
+  "set": {
+   "view": "from the side of the stall, the parents on one side and the djinn on the other",
+   "people": [
+    [
+     "Ignatius, the father, pushing forward an open chest of gold",
+     "dragonkin",
+     "man",
+     "musclegut",
+     "red dragon, tail with a hook tip"
+    ],
+    [
+     "Layla, the mother, holding the baby, wrapped up in a silk shawl, still bargaining",
+     "catfolk",
+     "woman",
+     "slender",
+     "black panther, short black hair"
+    ],
+    [
+     "the djinn, behind the stall with his brass lamp, kindly shaking his head",
+     "djinn",
+     "man",
+     "hunk",
+     "blue skin, a trail of smoke from the lamp"
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e7632-1",
+  "fault": "The baby already lives in the castle when the father comes home, but the plan shows the baby in the fort's yard.",
+  "set": {
+   "place": "in front of the tall rose hedge of an enchanted castle, its towers behind",
+   "behind": "nobody",
+   "others": [],
+   "people": [
+    [
+     "Ragash, the father, a scarred warrior, calm and proud, bending his head, a pink rose behind his ear",
+     "orc",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "Eleanor, the mother, holding the baby, wrapped up in a blanket, in one arm, her other hand at the rose",
+     "westerner",
+     "woman",
+     "voluptuous",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ }
+]

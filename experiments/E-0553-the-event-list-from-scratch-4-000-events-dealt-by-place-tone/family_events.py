@@ -317,19 +317,31 @@ def file():  # the pilot's ten into the final set
     os.environ['SET'] = 'fam'; import shutil, men_draw as M; os.makedirs(M.PNG, exist_ok=True); N = ids()
     for r in rows():
         if drawn(r) and r['id'] not in M.load(M.F): shutil.copy2(f"raw/family/pics/{r['src']}.png", f"{M.PNG}/{r['id']}.png"); shutil.copy2(f"raw/family/prompts/{r['src']}.txt", f"raw/fam/prompts/{r['id']}.txt"); M.finish(r['id']); print(r['src'], '->', r['id'])
-ROW = {'Pregnancy': 'A pregnancy, by the peoples of the parents', 'Birth': 'A birth, by the child\'s people and sex', 'First birthday': 'The first birthday, the child is sent away', 'Return': 'A child of ours comes home', 'Wedding': 'A wedding, by the two peoples'}
+ROW = {'Pregnancy': 'A pregnancy, by the peoples of the parents', 'Birth': 'A birth, by the peoples of the parents and the child', 'Your child': 'The birth of the player\'s own child, who gets a name', 'First birthday': 'The first birthday, the child is sent away', 'Return': 'A child of ours comes home', 'Wedding': 'A wedding, by the two peoples'}
 MOOD = lambda who, by, weeks: dict(t='mood', who=who, by=by, weeks=weeks)  # D-1103 point 4029
-GIVES = {'Pregnancy': [MOOD('parents', 10, 12)], 'Birth': [MOOD('parents', 10, 12), MOOD('others', 3, 4)], 'First birthday': [MOOD('parents', 10, 12)], 'Return': [MOOD('parents', 10, 12), MOOD('others', 3, 4)], 'Wedding': [MOOD('couple', 20, 24), MOOD('others', 3, 4)]}
-STARS = {'Pregnancy': 3, 'Birth': 4, 'First birthday': 3, 'Return': 5, 'Wedding': 4}  # the designer, D-1103 point 4031
-def put_in():  # called by finalize.py before slots; safe to run twice: 171 queued events, e7116 to e7286, into one.jsonl; n0134, the older wedding, never fires any more
-    N = ids(); T = {}; [T.setdefault(c['id'], []).append(c) for f in FILES for c in rd(f'{O}{f}.jsonl')]; p = 'table/final/one.jsonl'; L = [e for e in rd(p) if not e.get('src', '').startswith('family/')]; new = []
-    for e in J(O + 'deal.json'):
-        C = sorted(T[e['id']], key=lambda c: c['v']); assert len(C) == len(e['who']); new.append(dict(id=N[e['id']], src='family/' + e['id'], kind='big', cat='Family', row=ROW[e['kind']], thing=' and '.join(e['thing']) if e['kind'] in ('Pregnancy', 'Wedding') else ' '.join(e['thing']), star=STARS[e['kind']], does=GIVES[e['kind']], cards=[dict(v=c['v'], who=e['who'][c['v'] - 1], title=c['title'], text=c['text'], sprites=c['sprites']) for c in C], slot='queued'))
-    LIKE = {'fb06-2': 'B', 'fb10-1': 'A', 'fy03-1': 'A', 'fy08-1': 'A', 'fr09-1': 'A', 'fr14-1': 'B'}; PL = {r['id']: r for r in rd('table/art/family/all/set.jsonl')}; DE = {e['id']: e for e in J(O + 'deal.json')}
-    for e in new:  # "like": the parent whose people the child has in the picture (A the father, B the mother); the game takes the story that fits the couple (the designer, 31 December)
-        k = e['src'][7:]
-        for c in e['cards'] if k[:2] in ('fb', 'fy', 'fr') else []:
-            c['like'] = LIKE.get(f"{k}-{c['v']}") or next(u for u, g, w in (('A', 'man', 'father'), ('B', 'woman', 'mother')) if any(p[1] == DE[k]['thing'][-1] and p[2] == g and w in p[0] for p in PL[f"{e['id']}-{c['v']}"]['people']))
-    old = [e for e in L if e['id'] == 'n0134']; assert len(old) == 1; old[0]['off'] = 'the 45 weddings took its place (D-1103 point 4011)'; assert not {e['id'] for e in L} & {e['id'] for e in new}
-    open(p, 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in L + new); print(len(new), 'family events in')
+GIVES = {'Pregnancy': [MOOD('parents', 10, 12)], 'Birth': [MOOD('parents', 10, 12), MOOD('others', 3, 4)], 'Your child': [MOOD('parents', 10, 12), MOOD('others', 3, 4)], 'First birthday': [MOOD('parents', 10, 12)], 'Return': [MOOD('parents', 10, 12), MOOD('others', 3, 4)], 'Wedding': [MOOD('couple', 20, 24), MOOD('others', 3, 4)]}
+STARS = {'Pregnancy': 3, 'Birth': 4, 'Your child': 4, 'First birthday': 3, 'Return': 5, 'Wedding': 4}  # the designer, D-1103 point 4031
+def fits():  # story -> the peoples its picture shows: father, mother, child, and son or daughter where one can see it; what is not there does not matter to the game
+    import art_lean as A; E = {e['id']: e for e in J(O + 'deal.json') + NEWIN()}; PL = {r['id']: r for r in rd(A.D + 'family/all/set.jsonl')}; out = {}
+    HAND = {'fb06-2': ('elf', 'catfolk'), 'fb10-1': ('northerner', None), 'fy03-1': ('easterner', 'southerner'), 'fy08-1': ('dragonkin', 'northerner'), 'fr09-1': ('orc', 'easterner'), 'fr14-1': ('westerner', 'wolfkin')}
+    for r in rows():
+        i = r['src']; k = i[:2]; th = E[i[:4]]['thing']; f = m = c = s = None
+        if k in ('fp',): f, m = th
+        elif k == 'rm': m, c = th; s = 'daughter' if i[-1] == '1' else 'son'
+        elif k == 'rd': f, c = th; s = 'daughter' if i[-1] == '1' else 'son'
+        elif k in ('bf', 'bg', 'yf', 'yg'): f, m, c = th
+        elif k == 'kw': m, c = th
+        elif k == 'kh': f, c = th
+        elif k in ('fb', 'fy', 'fr'):
+            c = th[-1]; s = {'woman': 'daughter', 'man': 'son'}[th[0]] if k == 'fr' else None
+            if i in HAND: f, m = HAND[i]
+            else: P = PL[r['id']]['people']; f, m = (next((p[1] for p in P if p[2] == g and w in p[0]), None) for g, w in (('man', 'father'), ('woman', 'mother')))
+        out[i] = {a: b for a, b in (('father', f), ('mother', m), ('child', c), ('grown', s)) if b}
+    return out
+def put_in():  # called by finalize.py before slots; safe to run twice: every family event, e7116 on, into one.jsonl; n0134, the older wedding, never fires any more
+    N = ids(); F = fits(); T = {}; [T.setdefault(c['id'], []).append(c) for f in FILES for c in rd(f'{O}{f}.jsonl')]; p = 'table/final/one.jsonl'; L = [e for e in rd(p) if not e.get('src', '').startswith('family/')]; new = []
+    for e in J(O + 'deal.json') + NEWIN():
+        C = sorted(T[e['id']], key=lambda c: c['v']); assert len(C) == len(e['who']), e['id']; new.append(dict(id=N[e['id']], src='family/' + e['id'], kind='big', cat='Family', row=ROW[e['kind']], thing=', '.join(e['thing']), star=STARS[e['kind']], does=GIVES[e['kind']], cards=[dict(v=c['v'], who=e['who'][c['v'] - 1], title=c['title'], text=c['text'], sprites=c['sprites'], **({'fits': F[f"{e['id']}-{c['v']}"]} if e['kind'] != 'Wedding' else {})) for c in C], slot='queued'))
+    new.sort(key=lambda e: int(e['id'][1:])); old = [e for e in L if e['id'] == 'n0134']; assert len(old) == 1; old[0]['off'] = 'the 45 weddings took its place (D-1103 point 4011)'; assert not {e['id'] for e in L} & {e['id'] for e in new}
+    open(p, 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in L + new); print(len(new), 'family events in,', sum(len(e['cards']) for e in new), 'stories')
 if __name__ == '__main__': globals()[sys.argv[1]](*sys.argv[2:])
