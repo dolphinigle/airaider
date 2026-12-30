@@ -1,0 +1,40 @@
+"""Opus reads the poses of 16 people and picks every sound.  python3 -B read16.py low|medium -> raw/16-<effort>.json"""
+import sys, json, random, re, subprocess, shutil, os, time; EFF = (sys.argv + ['low'])[1]; sys.argv = ['x']
+import wish as w, lists as L
+from sounds import SOUNDS as S
+from concurrent.futures import ThreadPoolExecutor
+A = '\n'.join(f'  {g}: ' + ', '.join(v) for g, v in L.AMBIENCE.items()); D = lambda d: '; '.join(f'{k} ({v})' for k, v in d.items())
+PIC = ('rest', 'leisure', 'talk', 'celebrate', 'surprised', 'angry', 'sad')
+RULES = f'''You pick the sound effects of a painted 2D fantasy game. Below are people of the player's company, each with the text of their pictures. In the game a picture comes alive and is seen close up: pick what would really be heard.
+
+For each person answer one JSON object:
+{{"id": "", "attack": {{"start": "", "blow": "", "touches": "", "along": []}}, "struck": "", "work": "", "rest": "", "leisure": "", "talk": "", "celebrate": "", "surprised": "", "angry": "", "sad": "", "beside": {{}}}}
+
+PICTURES (work, rest ... sad): the one main sound, by its exact name from SOUNDS.
+- Work is two pictures that alternate, one stroke of the job: name the sound of that stroke. Work is nearly always heard.
+- In the other pictures name what the person does or what happens, if it is heard; else their own voice, if the text plainly has them laugh, shout, gasp or talk; else "" (quiet).
+- If nothing on the list is what you would hear, do not settle for a poor match: write "new: " and a short plain name in the style of the list (what is heard, no brand of magic). The list is meant to grow.
+"beside": only for a picture where something sounds even if the person did nothing (a fire, a pot on the boil, an animal): {{"rest": "one name from AMBIENCE"}}. Mostly {{}}.
+
+ATTACK is built of layers; the game itself adds the element and the body of the enemy.
+"start": how it leaves, from START. "blow": how it lands, from BLOW. "touches": what the part that touches the enemy is made of, from MATERIAL; "" for pure light or force. "along": 0 to 2 more MATERIALs that rattle or slosh along.
+"struck": what a blow to this person's own chest meets, from MATERIAL: the armour or thick clothes if worn, else flesh.
+
+SOUNDS
+''' + '\n'.join(f'  heard {k}: {v}' for k, v in S.items()) + f'\nAMBIENCE\n{A}\nSTART: {D(L.START)}\nBLOW: {D(L.BLOW)}\nMATERIAL: {D(L.M)}\n\nAnswer with only a JSON list, compact, one person a line.\n\n'
+def text(k):
+    p = w.PEOPLE[k]; q = p['art']; return f"id {k}: {p['name']}. Look: {q.get('who', '')} Carries: {p['kit']}.\n work: {q['a']} THEN {q['b']}\n" + '\n'.join(f' {c}: {q[c]}' for c in PIC) + f"\n wind-up: {q['windup']}\n attack: {q['attack']}"
+def call(q, eff):
+    env = {k: v for k, v in os.environ.items() if k not in ('ANTHROPIC_API_KEY', 'OPENAI_API_KEY') and not k.startswith('CLAUDE')}
+    p = subprocess.run(['nice', '-n', '19', shutil.which('claude'), '-p', '--model', 'opus', '--effort', eff, '--system-prompt', 'You answer with only the JSON that is asked for.', '--output-format', 'json', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands'], input=q, capture_output=True, text=True, timeout=400, env=env, cwd=w.H + '/raw')
+    r = json.loads(p.stdout); r = r[-1] if isinstance(r, list) else r; return json.loads(re.search(r'\[[\s\S]*\]', r['result'])[0]), r.get('total_cost_usd') or 0
+def pick():
+    random.seed(16); K = sorted(w.PEOPLE); o = []
+    for sex in ('-man/', '-woman/'):
+        for th in (False, True): R = {}; [R.setdefault(k.split('/')[0], k) for k in random.sample([k for k in K if sex in k and ('thrall' in w.PEOPLE[k]['name']) == th], 60)]; o += random.sample(sorted(R.values()), 4)
+    return o
+if __name__ == '__main__':
+    K = pick(); t = time.time(); print(len(RULES.split()), 'words of rules')
+    with ThreadPoolExecutor(2) as ex: R = list(ex.map(lambda i: call(RULES + '\n\n'.join(map(text, K[i:i + 8])), EFF), (0, 8)))
+    a = {x['id']: x for r, _ in R for x in r}; assert set(a) == set(K); json.dump([dict(a[k], name=w.PEOPLE[k]['name'], art=w.PEOPLE[k]['art']) for k in K], open(w.H + f'/raw/16-{EFF}.json', 'w'), indent=1)
+    print(EFF, round(time.time() - t), 's', round(sum(u for _, u in R), 2), 'USD')

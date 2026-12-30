@@ -6,7 +6,7 @@
 |---|---|---|
 | **What** | buttons, menus, boxes, rewards, the paper, the week | people, enemies, curios, rooms, places, decorations, lands |
 | **How many sounds** | one small set, the same everywhere | two shared pools, ambience and effects, as many as the content needs |
-| **Who picks** | done, mostly the designer, by ear | Haiku, for every single thing, in one pass |
+| **Who picks** | done, mostly the designer, by ear | Opus, for every single thing, in one pass |
 | **State** | nothing to plan; a new screen takes from the set | **to do before the code** (v6-todo B40) |
 
 **v6 coder:** read this page for what to build, then the [v6 sound guide](../../v6/tools/sound/README.md) for the data, the files and Godot. Names in `code` are sounds in `sounds.json` (`step-<ground>` stands for one sound a word). Lines marked *Claude's* are not the designer's rulings.
@@ -89,11 +89,11 @@ Anything set down without a building time (a stair, a decoration) is `assign`.
 
 # Part B. Content
 
-**The sounds that depend on which thing it is.** A curio, a person's work, a room, a fountain: Haiku reads each one and says what it should sound like. The designer: "we want to get the haiku sound effect pass one and done. this includes sprite sounds, curio, etc." (point 3910).
+**The sounds that depend on which thing it is.** A curio, a person's work, a room, a fountain: Opus reads each one and says what it should sound like. The designer: "we want to get the haiku sound effect pass one and done. this includes sprite sounds, curio, etc." (point 3910).
 
 ## Two pools: ambience and effects
 
-The designer: "feels like ther should be two pools, the "ambience" and the sound effect" (point 3911). **The test (*Claude's*): if nobody did anything, would it still be heard? Then it is ambience.** A hearth that crackles is ambience, lighting it is an effect (point 3920). Haiku never chooses between the two: each question allows only one pool. A person's picture has two questions: what they do (effect), and what sounds by itself beside them (ambience, mostly nothing).
+The designer: "feels like ther should be two pools, the "ambience" and the sound effect" (point 3911). **The test (*Claude's*): if nobody did anything, would it still be heard? Then it is ambience.** A hearth that crackles is ambience, lighting it is an effect (point 3920). Opus never chooses between the two: each question allows only one pool. A person's picture has two questions: what they do (effect), and what sounds by itself beside them (ambience, mostly nothing).
 
 | Pool | What it is | Examples | How it plays |
 |---|---|---|---|
@@ -104,13 +104,13 @@ The designer: "feels like ther should be two pools, the "ambience" and the sound
 - **Each has its own volume slider,** Effects and Ambience, as in v5.
 - **Two effects of one name can still differ:** a smith's hammer on the anvil is not a war hammer on a skull.
 
-## What Haiku reads
+## What Opus reads
 
 **Texts only, never pictures** (point 3922); what the marks of the moving effects found in a room's or curio's picture is handed over as words. In the game the poser gives the sounds in the same answer as the poses. For a person's picture the answer is the finished sound itself by its name, not an act and a material.
 
 Each thing is asked once, for all its sounds together.
 
-| Kind | Pool | How many | What Haiku says for each | Today |
+| Kind | Pool | How many | What Opus says for each | Today |
 |---|---|---|---|---|
 | **Mercs and thralls** | effects | 6,212 | the attack; the sound of each picture (work, rest, leisure, joy ...), or quiet; what a blow on them sounds like | a word from a closed list of 45 (E-0738) |
 | **Enemies** | effects | 4,608 | the attack; what they are made of when struck; how they move, if not on plain feet; what kind of cry | words from closed lists; cries are library sounds until B36 |
@@ -124,35 +124,36 @@ Each thing is asked once, for all its sounds together.
 | **Faction homes** (Embassy) | ambience | 9 | the background | none |
 
 - **Quiet is a good answer.** Somebody who stands and thinks makes no sound; a candle neither.
-- **Haiku gets what the picture has:** the name, the concept, what each action does, before and after, and the moving effects marked on it, so that a painted fire is not forgotten.
+- **Opus gets what the picture has:** the name, the concept, what each action does, before and after, and the moving effects marked on it, so that a painted fire is not forgotten.
 - **Bodies and mouths:** laughing, sobbing, sighing and angry noises are the person's own recorded voice ([voices.md](voices.md)), not a sound from the pools. Snoring, eating, drinking and singing are effects (*Claude's*).
 
 ## An attack is layers
 
-**A whole system is proposed and waits for the designer (point 3918, E-0758 [system.md](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/system.md)):** closed lists that combine, among them materials for weapons and bodies. If accepted, it takes the place of this section, "What Haiku reads" and "The pass". Settled already (point 3920): the layers; several sounds for each element, each shared by several blows; effects and ambience apart.
+**The whole system is accepted (points 3920, 3922): E-0758 [system.md](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/system.md):** closed lists that combine, among them materials for weapons and bodies; several sounds for each element, each shared by several blows; effects and ambience apart.
 
 Never one sound for every combination: the layers play together (the designer: "yes we should have layers", point 3912). Eighteen weapons, six elements and nine bodies make every attack out of a few dozen sounds, and a new weapon works with every element at once.
 
 | Layer | When | Who picks it | A frost sword on a skeleton |
 |---|---|---|---|
-| **Weapon** | the swing, then the landing | Haiku, once for each person and enemy: "sword" brings both | the whoosh of a sword, the cut |
+| **Weapon** | the swing, then the landing | Opus, once for each person and enemy: "sword" brings both | the whoosh of a sword, the cut |
 | **Element** | on the landing, short and on top; plain Physical has none | the game, from the attack's element | a crack of ice |
-| **Body** | on the landing | Haiku, for the one who is struck: what they are made of | rattling bone |
+| **Body** | on the landing | Opus, for the one who is struck: what they are made of | rattling bone |
 
 - **An element has several sounds, and each is shared by several blows** (the designer: "you want multiple fire effects but one fire can be used by several", point 3920). *Claude's five:* quick (cut, chop, claw, bite, slap, punch), piercing (stab, small shots, stings), big (smash, burst, out of the ground), snapping (whips, nets), long (beams, waves, curses). Louder and deeper on a heavy blow, by the rules under "Fights".
-- **Haiku never names an element for a weapon:** a relic or an ability can change it during play.
-- **Magic** has its shape in place of the weapon (a ball, a beam, a wave, roots from the ground), said by Haiku, and the element on top in the same way.
+- **Opus never names an element for a weapon:** a relic or an ability can change it during play.
+- **Magic** has its shape in place of the weapon (a ball, a beam, a wave, roots from the ground), said by Opus, and the element on top in the same way.
 - **Harm that lasts** has the sound of its own element, softly: burning, freezing, crackling, withering, a holy brand; bleeding for Physical. Today all sound like poison. (*Claude's*)
 - **A critical hit** is one more layer, a block takes the body's place, and an enemy's cry comes only on heavy hits (below, "Fights").
 
 ## The pass, in order
 
-1. **Wish freely.** Haiku writes in its own words, 2 to 6 of them, what each sound should be, and how it plays. No list to pick from (the designer, point 3904: "map for each curio, action, etc., what its sounds shoudl be, freely").
-2. **One list for each pool.** All wishes together, alike ones joined under one plain name, with how many things want each. A wish that hardly anything shares takes its nearest neighbour, except on a showpiece.
-3. **Have, find or make.** For each: a sound we have (about 290 with the interface, beside the backgrounds), one from the free libraries, or one to make (FT-180). The designer hears the made ones.
-4. **It is assigned already:** every wish stands under a name of the list, so every thing has its sounds without a second reading. Haiku then checks 200 by chance.
+The designer's order (point 3925):
 
-**First a pilot** of about 10 of each kind, shown to the designer, then all.
+1. **The demo:** 16 people with every sound, by ear.
+2. **The full list,** by reading the poses that exist: Opus at low effort picks each sound by its plain name from the list so far, or writes "new: " and a name when none fits. New names that mean the same are joined; the list grows as more is read.
+3. **The prompt that writes poses picks the sounds too,** in the same answer, for every pose to come, offline and in the game.
+4. **The existing pose tables get their sounds afterwards.** Then curios, rooms, places, decorations, lands and homes the same way.
+5. **Have, find or make** each recording: ours, a free library's, or a made one (FT-180), which the designer hears.
 
 **Example** (the wishes are *Claude's*):
 
@@ -175,7 +176,7 @@ The designer, point 3913: what exists gets its sounds afterwards, and from then 
 - **The lists are closed from then on:** only the first pass wishes freely. "other: " and a word is allowed, so that a missing sound shows up.
 - **Not before the enemies' run has ended** (E-0744, folder 4): it loads these files and stops when they change.
 
-## What Haiku is not asked
+## What Opus is not asked
 
 Short fixed lists that belong to the game's rules, each picked once by hand from the same pools (*Claude's*): the 12 weathers, the 6 elements, harm that lasts, the 29 abilities, 16 enemy traits and 16 battle items. They stand in [particles.md](particles.md), column "Sound", and below under "Fights".
 
