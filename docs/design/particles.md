@@ -172,7 +172,7 @@ Only where there is no mark, or it lies as near to both (about one swing in ten)
 2. `a0` and `a1` are the angles from grip to tip in the wind-up and in the attack; `d` is the turn between them the short way (at most half a circle), `o` the other way round (`d` less or more a full circle).
 3. For each of the two, move grip, length and angle evenly from start to end, and note how near the tip comes to the mark in the middle part (a fifth to four fifths of the way).
 4. The nearer one wins. A difference under a tenth of the weapon's length counts as no mark.
-5. Test it with [swing-cases.json](swing-cases.json): eight swings with the turn each must make. The first is the smith whose sword went past his feet.
+5. Test it with [swing-cases.json](swing-cases.json): twelve swings with the turn each must make, eight the long way round and four the short. The first is the smith whose sword went past his feet.
 
 Weapon in the off hand: the same, by its own mark. A thrust has no sweep. The accepted demo's code: `path()` in `docs/design/effect-points-page/weapons.html`. Units drawn during the game carry the same mark, for they are asked the same question.
 
