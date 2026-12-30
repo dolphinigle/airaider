@@ -219,5 +219,6 @@ The people's work was labelled the same way by one AI (E-0729 `label_work.py`; `
 
 ## Still open
 
+- **What this page does not cover yet:** 343 moments of v6 have no sound at all, 256 only a general one (E-0757, `list.json`; https://claude.ai/artifact/NPi2mm6FmUbRP1L5c5mNq5). The designer picks (point 3907).
 - **Nobody has judged the quest and fight sounds in play yet.** The designer is playing v5 and gives feedback if something is off (2026-12-22). Changes are made in v5 first, then carried to v6 by the export.
 - **Nobody has heard the opening's and the fort's sounds in the game yet**: Claude chose them by name and by measuring, and cannot hear. v5 has neither. One that sounds wrong is changed in E-0729 (`final.py`, `mix_work.py`), then exported.

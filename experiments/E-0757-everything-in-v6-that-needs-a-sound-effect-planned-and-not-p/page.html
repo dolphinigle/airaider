@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Every sound in the game</title>
+<meta name="claude:search" content="The full list of every moment in the game Fort Misfits that needs a sound effect: which have a planned sound that can be played here, which only make a general click today, which have nothing yet and which stay silent on purpose. Grouped by place in the game, with filters and a search box. Also known as sound effects list, SFX audit, audio gap list.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#efe9dc,#1d1813);--ink:light-dark(#23201b,#f2ead9);--mut:light-dark(#5c5549,#c3b69c);--card:light-dark(#fbfaf7,#2a231b);--line:light-dark(#cfc6b4,#4a3f33);--btn:light-dark(#2a221a,#e8c25a);--bi:light-dark(#fff9eb,#231c12);--planned:light-dark(#3f6b3a,#8fc07f);--general:light-dark(#8f5c00,#e3b04a);--missing:light-dark(#a8301d,#ec7f66);--silent:light-dark(#7a705f,#a5998a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.4 'Alegreya Sans',system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1180px;margin:auto;padding:0 16px}
+h1,h2,h3{font-family:Alegreya,Georgia,serif;font-weight:700;line-height:1.08;margin:0}h1{font-size:36px;padding-top:22px}h2{font-size:30px}h3{font-size:22px;margin:26px 0 6px}
+p{margin:6px 0;max-width:46em}button,input{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid #c98a1b;outline-offset:2px}
+.key{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0}
+.key button{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:6px;padding:10px 14px;text-align:left;line-height:1.2}
+.key b{display:block;font:700 34px/1 Alegreya,Georgia,serif}.key span{display:block;font-weight:700}.key small{color:var(--mut);font-size:15px}
+.key [aria-pressed=false]{opacity:.45}
+.ch{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr) 56px;gap:4px 14px;align-items:center;width:100%;padding:5px 8px;min-height:40px;text-align:left;border-radius:6px}
+.ch:hover,.ch[aria-pressed=true]{background:var(--card)}.ch[aria-pressed=true]{outline:2px solid var(--ink)}.ch b{font-weight:700}.ch i{display:flex;height:20px;gap:2px}.ch u{display:block;height:100%;background:var(--c)}.ch em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+.bar{position:sticky;top:0;z-index:4;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0;margin-top:26px}
+.bar .w{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}.bar h2{flex:1 1 260px}
+input[type=search]{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 12px;min-height:44px;width:270px;font-size:16px}
+.big{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;margin:20px 0}.big h2{font-size:24px}.big ul{margin:8px 0;padding-left:20px;columns:2 340px;column-gap:36px}.big li{margin:0 0 7px;break-inside:avoid}
+.r{display:grid;grid-template-columns:112px minmax(0,1.15fr) minmax(0,1fr) minmax(0,210px);gap:4px 16px;padding:9px 12px;background:var(--card);border:1px solid var(--line);border-bottom-width:0;border-left:6px solid var(--c)}
+.r:last-child{border-bottom-width:1px}.s{color:var(--c);font-weight:700;font-size:15px}.m{font-weight:700}.h{font-family:Alegreya,Georgia,serif;font-size:18px}.n{color:var(--mut);font-size:15px;display:block;font-family:'Alegreya Sans',system-ui,sans-serif;font-weight:400}
+.p{display:flex;flex-wrap:wrap;gap:5px;align-content:start}.p button{background:var(--btn);color:var(--bi);border-radius:5px;padding:4px 9px;font-size:14px;font-weight:700;min-height:32px;line-height:1.1}.p button::before{content:"▶ ";font-size:11px}.p button.on{outline:3px solid #c98a1b}
+.planned{--c:var(--planned)}.general{--c:var(--general)}.missing{--c:var(--missing)}.silent{--c:var(--silent)}
+#none{padding:30px 0;color:var(--mut)}footer{padding:30px 0 50px;color:var(--mut)}
+@media(max-width:760px){.key{grid-template-columns:1fr 1fr}.r{grid-template-columns:minmax(0,1fr)}.ch{grid-template-columns:minmax(0,1fr) 48px}.ch i{grid-row:2;grid-column:1/-1;height:12px}input[type=search]{width:100%}}
+</style></head><body>
+<header class="w"><h1>Every sound in the game</h1>
+<p>Every moment that needs a sound effect, from all accepted screens, the rules, the fights and the fort. Press ▶ to hear the sounds we already have. Spoken voices and music are not in this list.</p>
+<div class="key" id="key"></div>
+<div id="chs"></div>
+<section class="big"><h2>The biggest gaps</h2><ul id="gaps"></ul></section>
+<section class="big"><h2>What this changes in how the game is built</h2><ul id="build"></ul></section></header>
+<div class="bar"><div class="w"><h2 id="t"></h2><input type="search" id="q" placeholder="Search, for example: relic" aria-label="Search the list"></div></div>
+<main class="w" id="list"></main>
+<footer class="w">Not in the count: each of the 4,680 curios and what can be done to it (9,393 things). Here they stand only as kinds of moment. "What you would hear" is Claude's suggestion wherever no sound is planned.</footer>
+<script>{
+const L=/*LIST*/[],ST={planned:['Planned','has its own sound'],general:['Only a general sound','a click or another moment’s sound plays'],missing:['Nothing yet','not planned until now'],silent:['Silent on purpose','a sound would only disturb']};
+const GAPS=/*GAPS*/[],BUILD=/*BUILD*/[],$=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const CH=[...new Set(L.map(r=>r.ch))];let ch=CH[0],on=new Set(Object.keys(ST)),clips=null,au=new Audio(),cur=null;
+const cnt=(a,s)=>a.filter(r=>r.status===s).length,max=Math.max(...CH.map(c=>L.filter(r=>r.ch===c).length));
+$('gaps').innerHTML=GAPS.map(x=>`<li>${esc(x)}</li>`).join('');$('build').innerHTML=BUILD.map(x=>`<li>${esc(x)}</li>`).join('');
+function row(r){return `<div class="r ${r.status}"><span class="s">${ST[r.status][0]}</span><span class="m">${esc(r.moment)}</span><span class="h">${esc(r.sound||'')}${r.note?`<span class="n">${esc(r.note)}</span>`:''}</span><span class="p">${r.play.map(p=>`<button data-p="${esc(p)}">${esc(p.replace(/[:-]/g,' '))}</button>`).join('')}</span></div>`}
+function draw(){
+ $('key').innerHTML=Object.entries(ST).map(([k,[n,d]])=>`<button class="${k}" data-s="${k}" aria-pressed="${on.has(k)}"><b>${cnt(L,k)}</b><span>${n}</span><small>${d}</small></button>`).join('');
+ $('chs').innerHTML=CH.map(c=>{const a=L.filter(r=>r.ch===c);return `<button class="ch" data-c="${esc(c)}" aria-pressed="${c===ch}"><b>${esc(c)}</b><i>${Object.keys(ST).map(s=>`<u class="${s}" style="width:${cnt(a,s)/max*100}%"></u>`).join('')}</i><em>${a.length}</em></button>`}).join('');
+ list()}
+function list(){const q=$('q').value.trim().toLowerCase(),a=L.filter(r=>on.has(r.status)&&(q?(r.ch+' '+r.where+' '+r.moment+' '+r.sound+' '+r.now).toLowerCase().includes(q):r.ch===ch));
+ $('t').textContent=q?`${a.length} found`:ch;let o='',w='';for(const r of a){const k=(q?r.ch+': ':'')+r.where;if(k!==w){o+=(w?'</div>':'')+`<h3>${esc(k)}</h3><div>`;w=k}o+=row(r)}
+ $('list').innerHTML=a.length?o+'</div>':'<p id="none">Nothing here. Switch the four kinds at the top on, or search for something else.</p>'}
+$('key').onclick=e=>{const b=e.target.closest('[data-s]');if(!b)return;const s=b.dataset.s;if(on.size===4)on=new Set([s]);else if(on.has(s)){on.delete(s);if(!on.size)on=new Set(Object.keys(ST))}else on.add(s);draw()};
+const slug=c=>c.toLowerCase().replace(/[^a-z]+/g,'-');
+$('chs').onclick=e=>{const b=e.target.closest('[data-c]');if(!b)return;$('q').value='';location.hash=slug(b.dataset.c);go(b.dataset.c);document.querySelector('.bar').scrollIntoView()};
+function go(c){ch=c;draw()}
+onhashchange=()=>{const c=CH.find(c=>slug(c)===location.hash.slice(1));if(c&&c!==ch)go(c)};
+$('q').oninput=list;
+$('list').onclick=async e=>{const b=e.target.closest('[data-p]');if(!b)return;const stop=cur===b;au.pause();cur&&cur.classList.remove('on');cur=null;if(stop)return;cur=b;b.classList.add('on');
+ clips??=fetch('clips.json').then(r=>r.json());try{const c=(await clips)[b.dataset.p];if(cur!==b)return;au.src='data:audio/mpeg;base64,'+c[Math.floor(Math.random()*c.length)];au.onended=()=>{b.classList.remove('on');cur=null};await au.play()}catch{b.classList.remove('on')}};
+ch=CH.find(c=>slug(c)===location.hash.slice(1))||ch;draw()}</script></body></html>

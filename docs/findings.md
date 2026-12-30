@@ -420,6 +420,7 @@ Rules:
 - **A screen about money starts with how the money works.** The first AI credit pictures were drawn before the rules and were parked; with the price, what Steam allows and what a use costs settled first, the screens were accepted in one round. (E-0724)
 - **Rules spread over many notes are best read by the designer as one list.** Each beside what v5 does, with Claude's own gaps marked: one reading of 80 lines corrected about ten that had stood in the notes for days or weeks (E-0736)
 - **To paint a place again in another season, first list what would stay summer.** The accepted picture attached with "the very same place in winter" moves nothing (0 or 1 pixel in 85 pictures), but every flower, stored apple or open tub the words do not name stays as it was. A cheap viewer lists plants, stored food and water in each picture, the row names each of them, a fresh reader compares the two: 77 pictures in a row without one drawn again. (E-0739)
+- ****A sound plan made screen by screen forgets what merely happens.** Buttons, fights and openings were covered; news, results, seasons, crowds and decorations were not.** Go through the rules and the pictures as well as the screens, and let a fresh reader hold the merged list against the sources: 38 rows had been lost or marked wrong. (E-0757)
 
 ## Doesn't work
 
