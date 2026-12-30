@@ -34,6 +34,10 @@ Haiku on all ten (`look.py`, `raw/look/`): all story words right, the event's ow
 
 (Haiku's estimates.) B's 2, 3 and 4 differ by the headline (plain, large dark red, cream on a black band), hardly by size. In the pictures only: B marks the 15th tile on the papers of 1, 2 and 4 stars; the adverts' lines are small.
 
-**Round 2 (point 4004):** every star one step quieter: 1 star half the middle, three of the game's own adverts in the other half; 2 to 5 stars in the layouts that 1 to 4 had in set A; 5 stars also a second way, over the News column at the left (`c-5w`). Six edits, `prompts/c-*.txt`, `draw.sh`, side by side in 2.5 minutes. Haiku: all words, stars and the 14th tile right in all six; the story takes about 7, 26, 26, 32, 38% and 47% (`c-5w`). The 2 and 3 star papers are nearly the same size: only the headline differs. **Waits for the designer.**
+**Round 2 (point 4004):** every star one step quieter: 1 star half the middle, three of the game's own adverts in the other half; 2 to 5 stars in the layouts that 1 to 4 had in set A; 5 stars also a second way, over the News column at the left (`c-5w`). Six edits, `prompts/c-*.txt`, `draw.sh`, side by side in 2.5 minutes. Haiku: all words, stars and the 14th tile right in all six; the story takes about 7, 26, 26, 32, 38% and 47% (`c-5w`). The 2 and 3 star papers are nearly the same size: only the headline differs. 
+
+**Round 3 (point 4012):** all five edits of one paper (`raw/pics/base.png`, round 2's 4 stars; `prompts/d-*.txt`), then `join.py` lays that paper's masthead, week tiles and right column over each, to the pixel (`raw/pics/e-*.png`). News takes 28, 28, 23 and 18% of the width at 1 to 4 stars; at 5 it lies half see-through on the picture. Haiku: all words, stars and the 14th tile right, no seam. The empty strip in the right column above the button is there on every paper. 
+
+**Round 4 (point 4015):** `prompts/f-*.txt`, then `join.py f:1 ..` (the constant parts, and round 3's News column over 1 to 4) and `last.py` (the 1-star rule to the exact middle) -> `raw/pics/g-1..5.png`. The small news are the game's own (n-fallen, n-statueloses, n-pigeon). Haiku: all words, stars and the 14th tile right, no seam. In the picture only: the first two lines of the 5-star text are spaced wide. **Waits for the designer.**
 
 ## Verdict

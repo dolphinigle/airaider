@@ -294,9 +294,9 @@ A good trigger is **visible**: the unit's card already shows it, a chip or a fac
 
 The relationships system (D-1123) already makes the milestones: engaged, the wedding's week, divorced, kin born into chains. They post as notices today ("the wedding the headline"). Under this design they are caused events, outside the roll, priced like the rest. A wedding is a Morale event (0 WP); a gift with it (the company's feast, a +x% week) is priced by part 2. They need their cast (the two units), their location (sprites on location, below) and their AI flavor line.
 
-#### Pregnancy, birth, the child's return, and the player's wedding (v6, points 3998, 4001)
+#### Weddings, pregnancy, birth and the child's return (v6, points 3998, 4001, 4007)
 
-**The core document: [family.md](family.md).** QUEUED events, set off by the count of weeks, never by the roll: 81 for a pregnancy (father's people × mother's people), 18 for a birth, 9 for the first birthday (the child is sent to their own people's land), 18 for the return as a grown merc of 20; and 81 for the player's own wedding. **Kin never have romance: no event that makes lovers or needs a couple is cast with two people who are kin, and never with the avatar.**
+**The core document: [family.md](family.md).** QUEUED events, set off by the count of weeks, never by the roll: 81 for a pregnancy (father's people × mother's people), 18 for a birth, 9 for the first birthday (the child is sent to their own people's land), 18 for the return as a grown merc of 20; and 45 for a wedding (one a pair of peoples, four stories each), the mercs' and the player's alike. **Marriage is for mercs only, never a thrall.** **Kin never have romance: no event that makes lovers or needs a couple is cast with two people who are kin, and never with the avatar.**
 
 ---
 
@@ -461,7 +461,7 @@ What surely follows from what the player did or the week brought: a building sta
 - **The effect's size follows from the story.** What happened must plainly bring or cost that much, that week: a week of lost sleep halves a week's work; one roll in the snow does not.
 - **Triggers:** zero to three, each a row of "Every trigger", with the game's own names (backgrounds, personalities, races, mood traits, buildings, biomes, factions as `{faction}` and `{other}`). Each category keeps to its own kind of trigger.
 - **Effects:** one or two rows of the reward list, together worth the star as a share of the company's week: 1★ up to 4.5% (aim 3%), 2★ 4-8.5% (6%), 3★ 8.5-17% (12%), 4★ 17-35% (25%), 5★ 35-70% (50%). The rows are sized by "The row values used throughout". Row 34 is 1-2★ only, and row 40 is 2-3★ only.
-- **Cast:** `A`, `A+B`, `nobody named` or `nobody in the picture`. The four variations follow the four versions table above, in its order, and {A} and {B} take the he or she of their version. Everyone else is named by what they are (the guards, the cook, two buyers), never by gender. Everyone is an adult: no children in any text. `roles` says who {A} and {B} can be: merc or thrall, merc, thrall, or free merc.
+- **Cast:** `A`, `A+B`, `nobody named` or `nobody in the picture`. The four variations follow the four versions table above, in its order, and {A} and {B} take the he or she of their version. Everyone else is named by what they are (the guards, the cook, two buyers), never by gender. Everyone is an adult: no children in any text. `roles` says who {A} and {B} can be: merc or thrall, merc, thrall, or free merc. **The one exception: the family events** ([family.md](family.md); point 4017), where a birth and a first birthday have a baby, wrapped up in somebody's arms.
 - **The general line:** one plain line of 6-18 words, true of all four variations. The in-game AI is given it to retell.
 - **Card text:** titles two to five words, unique in the whole table; text 15-40 words; no numbers in figures; no game terms (Morale, Terror, XP and the like).
 - **Tone is the writer's own,** varied across the batch. Only the slots are dealt: never a place, plot kind or tone (point 1742).

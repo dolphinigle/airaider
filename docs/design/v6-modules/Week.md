@@ -80,7 +80,7 @@ None.
 | 11 | `Recount`: Prestige is counted from what ran; the grace week is used if it is short | Prestige | no | **yes** | It hangs on 6, and Morale hangs on it (1291) |
 | 12 | `Use`: needs and dreads draw their goods | Needs | no | **yes** | After 6 and 8 |
 | 13 | `CountHunger`: hunger and thirst are counted; whoever was short three weeks in a row leaves, one a week at most | Needs | no | **yes** | Straight after 12. Before the wages: who leaves draws none |
-| 14 | `PeopleMeet`: friends, rivals, couples; their moods | Relations | **yes** | no | After the quest and the work (who was together), before Morale, so the moods count now |
+| 14 | `PeopleMeet`: friends, rivals, couples, children on the way; their moods | Relations | **yes** | no | After the quest and the work (who was together), before Morale, so the moods count now |
 | 15 | `SetSpirits`: Morale and Terror; from them the level each unit may use (Units' `SetSupported`) | Needs | no | **yes** | After 11, 12 and 14. Before 17 to 19, which it limits |
 | 16 | `PayWages`, into debt if need be | Needs | no | **yes** | After all income of the week but the loans |
 | 17 | `Learn`: what people learned at work | Work | no | **yes** | After 15: a skill rises only as far as the new Morale allows |

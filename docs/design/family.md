@@ -5,7 +5,7 @@
 ## Two rules that never bend
 
 1. **No incest, in anything** (the designer: "per steam guidelines no incest"). Two people who are kin of any degree on the family tree (parent, child, sibling, half-sibling, grandparent, uncle, aunt, nephew, niece, cousin and further) never have romance, a wedding or a pregnancy. *Claude's reading:* the same for step-family, **and a child who came home never pairs with anybody who was in the company when they were a baby,** the avatar included. It holds everywhere: the roll for romance; **every event that makes two people lovers or needs a couple (the game never casts kin in it; 72 such events now)**; the Love Interest button; what the AI writes and says (kin are told to it as family, and never flirt); written texts and pictures.
-2. **Everybody who is a unit is an adult.** A child is never a unit, a sprite, a face or a name on a list while growing up. In the pictures of the birth and the first birthday it is a baby wrapped up in somebody's arms, and nothing more. The child comes home at 20 years of age, years that were really lived.
+2. **Everybody who is a unit is an adult.** A child is never a unit, a sprite, a face or a name on a list while growing up. **The family events are the one exception to the rule that no event has a child in it** (the designer, 4017: "this kind of events is the EXCEPTION to the no children rule"): in the texts and the pictures of the birth and the first birthday it is a baby, wrapped up in somebody's arms, and nothing more. The child comes home at 20 years of age, years that were really lived.
 
 ## The steps
 
@@ -20,7 +20,8 @@ A year is 12 weeks, so a week is about a month.
 
 - **None of them is random:** they come by the count of weeks, never from the week's roll ("these should NOT be ranodm events, instead they are triggered by math"). They wait their turn in the queue as every queued event does, and what an event brings comes with it.
 - **Always 20 at the return,** however long it took: time in that place runs as fast as the story needs (*Claude's reading* of "5-10 years (random) with magical time skip"; at a fixed 4x they would be 21 to 41).
-- **Limits.** A couple has no new pregnancy until its child has returned and joined; then it may ("once the kid returna nd recruited they can get pernant again"). Among the mercs only one woman is pregnant at a time, and at most two couples have a child on the way or growing up (*Claude's reading* of "limit it to 1 consecutive "pregnancy" events, e.g., two coupls having babies at most"). **The player's own couple stands outside these limits,** but has only one child growing up at a time too. A couple that the limit holds back simply does not roll.
+- **Limits.** A couple has no new pregnancy until its child has returned and joined; then it may ("once the kid returna nd recruited they can get pernant again"). **At most one couple of mercs has a child on the way or growing up, and beside it the player's own couple one** (the designer, 4013: "at most ONE couple hav a chile, in addition to player. the "two" is one player one non player"). So the next couple of mercs waits until that child is home. A couple that the limit holds back simply does not roll.
+- **Only two mercs can marry** (4008, the designer: "marriage is mercs only, cannot merc x thrall or thrall x thrall"). A merc and a thrall may be lovers and no more; two thralls have no romance.
 - **Same-sex couples have no children, for now** (the designer). Thralls and captives have none (*Claude's*).
 - **Quests** (*Claude's*): she works on as always, and stays off quests in the last 3 weeks.
 - **If a parent leaves the company** (*Claude's*): a pregnant merc who leaves takes the pregnancy with her. A child who was sent away still comes home to the parent who is here, divorced or not; with both gone, nobody comes.
@@ -45,7 +46,7 @@ One place for each people, in the region of its faction, with its own kind of ma
 
 **By how much they love each other** (the designer: "the chance: by how much they love ofc"). *The numbers are Claude's:* from 4 weeks after the wedding, each week **a tenth of the lower of their two opinions of each other, in percent**: a happy couple at 80 has 8% a week (about 12 weeks to wait), a cool one at 30 has 3%. Lustful doubles it, Chaste halves it, once for each of the two.
 
-**Romance starts from Friend (opinion 20), no longer from Good friend (40)** (the designer: "yes romance allow from friend sure, ill leave that mathing to you"). The other numbers of D-1123 stay. On a rough model of the relationship rules ([E-0765](../../experiments/E-0765-how-often-a-company-sees-a-wedding-and-a-child-come-home/README.md)): a wedding of a man and a woman in 97 to 100% of the games, the first about week 55 to 60 (from Good friend: 88 to 91%, about week 65 to 70); the first child home about week 180, in 96% of the games; about two children home in a game of 350 weeks. The avatar is not counted.
+**Romance starts from Friend (opinion 20), no longer from Good friend (40)** (the designer: "yes romance allow from friend sure, ill leave that mathing to you"). The other numbers of D-1123 stay. On a rough model of the relationship rules ([E-0765](../../experiments/E-0765-how-often-a-company-sees-a-wedding-and-a-child-come-home/README.md)): a wedding of a man and a woman in 97 to 100% of the games, the first about week 55 to 60 (from Good friend: 88 to 91%, about week 65 to 70); the first child home about week 180, in 96% of the games; just under two children of mercs home in a game of 350 weeks (1.8, with one couple at a time). The avatar is not counted.
 
 ## An expected child holds the couple together
 
@@ -84,9 +85,11 @@ The designer: "player (avatar) can also get married and player can choose their 
    - **One place in the code sets a romance,** and it refuses the avatar unless it comes from Propose. *Test:* long games played without Propose: the avatar is single in every week.
 2. **Love Interest.** On a merc's card the player names one merc as the avatar's Love Interest. It raises their chemistry and makes the two meet more at the end of the week. *Claude's numbers:* chemistry +5, and one sure meeting every week; an ordinary match is then friends in about 8 weeks, while two people who really clash may never be. One at a time; it can be moved or taken back at any time, at no cost.
 3. **Propose.** Once they are Friends (opinion 20), the button becomes Propose, and it skips straight to the wedding: no lovers, no engagement. *Claude's:* the answer is always yes, and the wedding is the next event in the queue.
-4. **No divorce for the player's couple, for now** ("Lets not implement divorce for now too complicated"; *Claude's reading:* the mercs' own divorce, built in v5, stays).
-5. **Children** come as for the mercs, outside their limits.
-- *Claude's:* only a single merc can be chosen, never kin (rule 1), a thrall or a captive; while chosen, that merc has no other romance. **Open:** whether the avatar may marry somebody of the same gender, and whether a merc whose orientation does not fit can be chosen.
+4. **No divorce for the player's couple, for now** ("Lets not implement divorce for now too complicated"; *Claude's reading:* the mercs' own divorce, built in v5, stays). The player's couple is never lovers, so there is no break-up either (the designer, 2026-12-30: "player skip the lover stage and just go to marraige. otherwise will have to do breakups etc which is anoying"): no trouble, no news of it, whatever their opinion. *Claude's:* only if the spouse leaves the company does the marriage end, and the avatar is single again.
+5. **Children only when the player wants them: the switch "Try for a child" on the Character screen** (the designer, 4009). Off: no chance of a pregnancy. On: the same chance as for the mercs, whether or not a couple of mercs has a child. *Claude's:* off at the start; shown once the avatar is married to somebody of the other gender; switching it off changes nothing about a child already on the way.
+- **Marriage is for mercs only** (the designer, 4007: "marriage is mercs only, you cant marry thralls"): no thrall or captive can be the Love Interest, and none marries anybody.
+- *Claude's:* only a single merc can be chosen, never kin (rule 1); while chosen, that merc has no other romance.
+- **The same gender too** (the designer, 4006: "yes player can marry samge gender"). *Claude's:* the merc's orientation has to fit (straight, gay, bisexual; an asexual merc can be chosen by nobody), and the card says why when it does not; the wedding events have a story for two men and one for two women (4011).
 
 ## The events
 
@@ -96,19 +99,21 @@ The designer: "player (avatar) can also get married and player can choose their 
 | Birth | man or woman × people, of the child | 18 |
 | First birthday, the child is sent away | people of the child | 9 |
 | Return | man or woman × people, of the child | 18 |
-| The player's wedding | people of the husband × people of the wife; the story fits whether the player is the husband or the wife | 81 |
+| Wedding | pair of peoples, in either order; the usual four stories (man and man, woman and woman, man and woman, woman and man); the same for mercs and the player (point 4011); n0134, the older one, stays in the list and no longer fires | 45 |
 
-**207 events, not written yet.** They are written as every event is ([prompts.md](prompts.md), [events.md](events.md)), with a pilot first. In a birth, a birthday or a return the event fixes only the child's people; the other parent may be of any people, and the story must fit that.
+**171 events; ten are written, drawn and accepted (4017), the other 161 are being written.** They are written as every event is ([prompts.md](prompts.md), [events.md](events.md)), with a pilot first. In a birth, a birthday or a return the event fixes only the child's people; the other parent may be of any people, and the story must fit that.
 
 ## What the engine must do
 
+**For the implementor: this page is the why, the module pages are the how.** Tables, commands, facts and tests: [Relations.md](v6-modules/Relations.md) (nearly all of it), [Units.md](v6-modules/Units.md) "A child of two mercs", [Events.md](v6-modules/Events.md) parts 5 and 10, [Quests.md](v6-modules/Quests.md) `Send`, [Views.md](v6-modules/Views.md) (the buttons and the switch).
+
 1. **Kin check** in one place, asked by romance, weddings, pregnancy, the Love Interest button, the casting of every event, and the facts the AI is given. A test tries every tie of the tree, step-family and those who knew the child as a baby included, and must find none that can pair up.
-2. **Pregnancy as a state of a couple:** mother, father, the week it began; the weekly chance; the limits, with the avatar's couple outside them.
-3. **The count of weeks:** birth at +9, first birthday at +12 more, return at +60 to 120 more, kept in the save, each put into the event queue on its week.
+2. **Pregnancy as a state of a couple:** mother, father, the week it began; the weekly chance; the limit: one couple of mercs and the avatar's own.
+3. **The count of weeks:** birth at +9, first birthday at +12 more, return at +60 to 120 more, kept in the save, each put into the event queue on its week, and counted from the week the event before was shown.
 4. **The bonus** to chemistry and opinion while pregnant, and the smaller one that stays.
 5. **Off quests** in the last 3 weeks, said on her card.
-6. **The child rolled at the birth** (gender, people, attributes, skills, traits: the birth event needs the first two), kept off every list until the return.
+6. **The child rolled when the pregnancy is shown,** while both parents are sure to be here (gender, people, attributes, skills, traits: the birth event needs the first two), kept off every list until the return.
 7. **A unit made from leans** by the same code that makes a recruit from a ticket; on the family tree at once.
 8. **The parents' cards** say that a child is growing up, and with whom.
 9. **What happens when a parent leaves,** as above.
-10. **The avatar:** out of every random romance and couple event; Love Interest, Propose, the wedding.
+10. **The avatar:** out of every random romance and couple event; Love Interest, Propose, the wedding, the switch "Try for a child".

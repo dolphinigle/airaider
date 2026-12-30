@@ -1,0 +1,167 @@
+[
+ {
+  "id": "fw03",
+  "kind": "Wedding",
+  "thing": [
+   "northerner",
+   "easterner"
+  ],
+  "facts": "{A} is a northerner; {B} is an easterner.",
+  "who": [
+   "{A} a man, {B} a man",
+   "{A} a woman, {B} a woman",
+   "{A} a man, {B} a woman",
+   "{A} a woman, {B} a man"
+  ]
+ },
+ {
+  "id": "fw07",
+  "kind": "Wedding",
+  "thing": [
+   "northerner",
+   "elf"
+  ],
+  "facts": "{A} is a northerner; {B} is an elf.",
+  "who": [
+   "{A} a man, {B} a man",
+   "{A} a woman, {B} a woman",
+   "{A} a man, {B} a woman",
+   "{A} a woman, {B} a man"
+  ]
+ },
+ {
+  "id": "fw12",
+  "kind": "Wedding",
+  "thing": [
+   "westerner",
+   "southerner"
+  ],
+  "facts": "{A} is a westerner; {B} is a southerner.",
+  "who": [
+   "{A} a man, {B} a man",
+   "{A} a woman, {B} a woman",
+   "{A} a man, {B} a woman",
+   "{A} a woman, {B} a man"
+  ]
+ },
+ {
+  "id": "fw16",
+  "kind": "Wedding",
+  "thing": [
+   "westerner",
+   "dragonkin"
+  ],
+  "facts": "{A} is a westerner; {B} is a dragonkin.",
+  "who": [
+   "{A} a man, {B} a man",
+   "{A} a woman, {B} a woman",
+   "{A} a man, {B} a woman",
+   "{A} a woman, {B} a man"
+  ]
+ },
+ {
+  "id": "fw20",
+  "kind": "Wedding",
+  "thing": [
+   "easterner",
+   "wolfkin"
+  ],
+  "facts": "{A} is an easterner; {B} is a wolfkin.",
+  "who": [
+   "{A} a man, {B} a man",
+   "{A} a woman, {B} a woman",
+   "{A} a man, {B} a woman",
+   "{A} a woman, {B} a man"
+  ]
+ },
+ {
+  "id": "fw24",
+  "kind": "Wedding",
+  "thing": [
+   "easterner",
+   "orc"
+  ],
+  "facts": "{A} is an easterner; {B} is an orc.",
+  "who": [
+   "{A} a man, {B} a man",
+   "{A} a woman, {B} a woman",
+   "{A} a man, {B} a woman",
+   "{A} a woman, {B} a man"
+  ]
+ },
+ {
+  "id": "fw28",
+  "kind": "Wedding",
+  "thing": [
+   "southerner",
+   "elf"
+  ],
+  "facts": "{A} is a southerner; {B} is an elf.",
+  "who": [
+   "{A} a man, {B} a man",
+   "{A} a woman, {B} a woman",
+   "{A} a man, {B} a woman",
+   "{A} a woman, {B} a man"
+  ]
+ },
+ {
+  "id": "fw32",
+  "kind": "Wedding",
+  "thing": [
+   "wolfkin",
+   "catfolk"
+  ],
+  "facts": "{A} is a wolfkin; {B} is a catfolk.",
+  "who": [
+   "{A} a man, {B} a man",
+   "{A} a woman, {B} a woman",
+   "{A} a man, {B} a woman",
+   "{A} a woman, {B} a man"
+  ]
+ },
+ {
+  "id": "fw36",
+  "kind": "Wedding",
+  "thing": [
+   "catfolk",
+   "catfolk"
+  ],
+  "facts": "{A} is a catfolk; {B} is a catfolk.",
+  "who": [
+   "{A} a man, {B} a man",
+   "{A} a woman, {B} a woman",
+   "{A} a man, {B} a woman",
+   "{A} a woman, {B} a man"
+  ]
+ },
+ {
+  "id": "fw41",
+  "kind": "Wedding",
+  "thing": [
+   "elf",
+   "dragonkin"
+  ],
+  "facts": "{A} is an elf; {B} is a dragonkin.",
+  "who": [
+   "{A} a man, {B} a man",
+   "{A} a woman, {B} a woman",
+   "{A} a man, {B} a woman",
+   "{A} a woman, {B} a man"
+  ]
+ },
+ {
+  "id": "fw45",
+  "kind": "Wedding",
+  "thing": [
+   "orc",
+   "orc"
+  ],
+  "facts": "{A} is an orc; {B} is an orc.",
+  "who": [
+   "{A} a man, {B} a man",
+   "{A} a woman, {B} a woman",
+   "{A} a man, {B} a woman",
+   "{A} a woman, {B} a man"
+  ]
+ }
+]
