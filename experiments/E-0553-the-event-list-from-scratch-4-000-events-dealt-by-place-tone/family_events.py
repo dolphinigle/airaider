@@ -138,7 +138,7 @@ def artplan():
         for j in range(k): T[f'{f}{"xy"[j] if k > 1 else ""}'] = L[j * m:(j + 1) * m]
     def no(got, e):
         if e['id'] not in got: return 'missing'
-        r = got[e['id']]; r = json.loads(re.sub(r'\\b[Bb]ab(y|ies)\\b', 'bundle', json.dumps(r, ensure_ascii=False))) if e['src'][:2] in ('fb', 'fy') else r; b = X.bad(r, e); return b if b and 'nobody' not in str(b) and 'one sex' not in str(b) else None
+        r = got[e['id']]; r = json.loads(re.sub(r'\b([Bb]ab(y|ies)|girl|boy)\b', 'bundle', json.dumps(r, ensure_ascii=False))) if e['src'][:2] in ('fb', 'fy') else r; b = X.bad(r, e); return b if b and 'nobody' not in str(b) and 'one sex' not in str(b) else None
     def one(n):
         E = T[n]; f = f'{Q}{n}.jsonl'; got = {r['id']: r for r in A.load(f)} if os.path.exists(f) else {}; t0 = time.time()
         for turn in range(3):
@@ -162,17 +162,29 @@ def artprompts(point):
             if s and all(X.good(k, w) for k, w in s.items()) and not X.lead({**R[i], **s}, S[i]): R[i].update(s); m += 1
             else: left.append(x)
         ok.update(R)
+    NC = {'northerner': ('Liv', 'Arvid'), 'westerner': ('Clara', 'Hugo'), 'easterner': ('Meilin', 'Jun'), 'southerner': ('Zuri', 'Kofi'), 'wolfkin': ('Vesna', 'Fenn'), 'catfolk': ('Suri', 'Rajan'), 'elf': ('Lirael', 'Elandor'), 'dragonkin': ('Embra', 'Karo'), 'orc': ('Urzha', 'Drogan')}; DEAL = {e['id']: e for e in J(O + 'deal.json')}
     for i, r in ok.items():
-        r.update(HAND.get(i, {}))
+        r.update(HAND.get(i, {})); src = S[i]['src']; e = DEAL[src[:4]]
+        if src[:2] in ('fb', 'fy', 'fr') and not (r['names'] or {}).get('C'): r['names'] = {**(r['names'] or {}), 'C': NC[e['thing'][-1]][0 if e['thing'][0] in ('girl', 'woman') or src[:2] == 'fy' and src[-1] == '1' else 1]}
+        if src[:2] in ('fb', 'fy'): r['people'] = [[re.sub(r'one-year-old (daughter|son|girl|boy)', r'baby \1', p[0]), *p[1:]] for p in r['people']]
         if r['behind'] == 'nobody': r['others'] = []
     X.dump(Q + 'set.jsonl', X.LINE(ok.values())); X.dump(Q + 'set-in.json', [S[i] for i in ok]); A.prompts('family/all/set', '', set(ok), P + '{id}.txt'); old = 'Draw only adults between twenty and sixty years old, in the background too, with grown-up faces and full adult height and build.'
     for i, r in ok.items():
         t = open(P + i + '.txt').read(); t = re.sub(r'\{((?:[Tt]heir|[Oo]ur|[Tt]he) [a-z ]+)\}', r'\1', t).replace('\n\nThe people: ', '\n\n' + FLAG + '\n\nThe people: ', 1); assert old in t, i
-        if S[i]['src'][:2] in ('fb', 'fy'): t = t.replace(old, f"The only child in the picture is the one baby{LOOK[TH[S[i]['src'][:4]]]}, wrapped up in a blanket in somebody's arms, only its face and tiny hands to be seen. Everybody else, in the background too, is an adult between twenty and sixty years old with a grown-up face and full adult height and build.")
-        assert not re.search(r'\{\w', t) and 'her own figure' not in t, (i, t); open(P + i + '.txt', 'w').write(t)
+        gone = not re.search('bab|wrapped', json.dumps([r['people'], r['place'], r['view']]))
+        if gone and S[i]['src'][:2] in ('fb', 'fy'): print('no baby in the picture:', i, S[i]['text'])
+        if S[i]['src'][:2] in ('fb', 'fy') and not gone: t = t.replace(old, f"The only child in the picture is the one baby{LOOK[TH[S[i]['src'][:4]]]}, wrapped up in a blanket in somebody's arms, only its face and tiny hands to be seen. Everybody else, in the background too, is an adult between twenty and sixty years old with a grown-up face and full adult height and build.")
+        t = t.replace('{C}', (r['names'] or {}).get('C', '{C}')); assert not re.search(r'\{\w', t) and 'her own figure' not in t, (i, t); open(P + i + '.txt', 'w').write(t)
     X.dump(Q + 'gate.json', [dict(id=i, concept=f"{S[i]['title']}: {S[i]['text']}", artConcept=f"{r['place']}; {'; '.join(', '.join(filter(None, p)) for p in r['people'])}; behind: {r['behind']} {r['others']}; {r['mood']}; {r['hour']}; {r['view']}") for i, r in ok.items()]); X.dump(Q + 'art-table.json', dict(table='gate.json', reader=f'A fresh Opus reader for every table, 2026-12-31: {m} mended.', approved=dict(point=int(point), words='draw all of them')), 0); print(len(ok), 'prompts,', m, 'mended, by hand:'); [print(x, S[x['id']]['text']) for x in left]
 def file():  # the pilot's ten into the final set
     os.environ['SET'] = 'fam'; import shutil, men_draw as M; os.makedirs(M.PNG, exist_ok=True); N = ids()
     for r in rows():
         if drawn(r) and r['id'] not in M.load(M.F): shutil.copy2(f"raw/family/pics/{r['src']}.png", f"{M.PNG}/{r['id']}.png"); shutil.copy2(f"raw/family/prompts/{r['src']}.txt", f"raw/fam/prompts/{r['id']}.txt"); M.finish(r['id']); print(r['src'], '->', r['id'])
+ROW = {'Pregnancy': 'A pregnancy, by the peoples of the parents', 'Birth': 'A birth, by the child\'s people and sex', 'First birthday': 'The first birthday, the child is sent away', 'Return': 'A child of ours comes home', 'Wedding': 'A wedding, by the two peoples'}
+def put_in():  # called by finalize.py before slots; safe to run twice: 171 queued events, e7116 to e7286, into one.jsonl; n0134, the older wedding, never fires any more
+    N = ids(); T = {}; [T.setdefault(c['id'], []).append(c) for f in FILES for c in rd(f'{O}{f}.jsonl')]; p = 'table/final/one.jsonl'; L = [e for e in rd(p) if not e.get('src', '').startswith('family/')]; new = []
+    for e in J(O + 'deal.json'):
+        C = sorted(T[e['id']], key=lambda c: c['v']); assert len(C) == len(e['who']); new.append(dict(id=N[e['id']], src='family/' + e['id'], kind='big', cat='Family', row=ROW[e['kind']], thing=' and '.join(e['thing']) if e['kind'] in ('Pregnancy', 'Wedding') else ' '.join(e['thing']), star=1, does=[], cards=[dict(v=c['v'], who=e['who'][c['v'] - 1], title=c['title'], text=c['text'], sprites=c['sprites']) for c in C], slot='queued'))
+    old = [e for e in L if e['id'] == 'n0134']; assert len(old) == 1; old[0]['off'] = 'the 45 weddings took its place (D-1103 point 4011)'; assert not {e['id'] for e in L} & {e['id'] for e in new}
+    open(p, 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in L + new); print(len(new), 'family events in')
 if __name__ == '__main__': globals()[sys.argv[1]](*sys.argv[2:])

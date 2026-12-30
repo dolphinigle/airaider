@@ -108,6 +108,8 @@ if __name__ == '__main__':
     import body_new; body_new.put_in()  # the eight new body type events, e5751 on
     import dispo_new; dispo_new.put_in()  # the 19 events and 5 small news of the new dispositions, e5759 on and n0892 on (D-1103 points 3820, 3821, 3832)
     import warm_final; warm_final.put_in()  # the 760 heartwarming events, e5778 to e6537 (D-1103 points 3853, 3862)
+    import cat_last; cat_last.put_in()  # the 578 category events, e6538 to e7115 (D-1103 points 3995, 4020)
+    import family_events; family_events.put_in()  # the 171 family events, e7116 to e7286 (D-1103 points 4011, 4017)
     import dispositions; dispositions.put_in()  # Willing and Captured noble are out, Still in charge and Protector are in (D-1103 point 3820)
     import slots; slots.put_in()  # when each comes: must, queued, random, minor (D-1103 point 3433); last
     import envoys; envoys.put_in()  # an envoy is they, a man or a woman (D-1103 point 3497)

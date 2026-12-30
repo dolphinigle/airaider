@@ -54,4 +54,22 @@ def titles():
             if k and 1 < len(t.split()) < 8 and t.lower() not in old | seen: K[k]['title'] = t; seen.add(t.lower()); X.pop(k)
         print(turn, 'left', len(X), flush=True)
     for n in T: open(f'{D}{n}-cards.jsonl', 'w').write(''.join(json.dumps(c, ensure_ascii=False) + '\n' for k, c in sorted(K.items()) if k[0] == n))
+def join():  # -> table/category.jsonl, in the final list's own form; {land} stays in the text, the game fills it with the land it picks
+    import re, cat_art as K, warm_final as F, four; T_ = F.terms(); R = J(F.D + 'words.json'); N = K.ids(); bad = collections.Counter(); out = []
+    for n in T:
+        S = {s['n']: s for s in J(f'{D}{n}-deal.json')}; PL = {p['n']: p for p in rd(f'{D}{n}-plan.jsonl')}; Z = collections.defaultdict(list); [Z[c['n']].append(c) for c in rd(f'{D}{n}-cards.jsonl')]
+        for i, s in S.items():
+            p = PL[i]; needs = p.get('needs') or s['needs']; w = [dict(q) for q in s['when']]
+            for c in ([] if needs == s['needs'] else needs.split(';')):
+                m = re.fullmatch(r'\{([AB])\} was once an? (.+)', c.strip()); q = [dict(t='past', u=m[1], **{'is': m[2]})] if m else F.when(c, R, T_)
+                if q is None: bad['trigger: ' + c.strip()] += 1
+                w += [x for x in q or [] if x not in w]
+            cards = [dict(v=c['v'], who=four.sexes(s)[c['v'] - 1], title=c['title'], text=c['text'], sprites=c['sprites']) for c in sorted(Z[i], key=lambda c: c['v'])]; assert [c['v'] for c in cards] == [1, 2, 3, 4], (n, i)
+            for u in 'AB':
+                if any('{%s}' % u in c['text'] for c in cards) and not any(x.get('u') == u or x['t'] == 'bond' for x in w): bad[f'{n}.{i} {{{u}}} is not in the trigger: {needs}'] += 1
+            out.append(dict(id=N[n, i], src=f'category/{n}/{i}', kind='drawn', cat='Category: ' + s['cat'], row=s['row'], thing=s['thing'], star=s['star'], side=s['side'], needs=needs, when=w, general=p.get('general', ''), effect=s['effect'], does=[{**d, 't': 'quest_harder'} if d['t'] == 'quests_harder' else d for d in s['does']], cards=cards, slot='random'))
+    out.sort(key=lambda e: int(e['id'][1:])); open('table/category.jsonl', 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in out); print(len(out), out[0]['id'], out[-1]['id'], 'to look at', len(bad)); [print('  !', b, k) for b, k in bad.most_common(80)]
+def put_in():  # called by finalize.py before slots; safe to run twice: the 578 category events, e6538 to e7115
+    N = rd('table/category.jsonl'); p = 'table/final/four.jsonl'; L = [e for e in rd(p) if not e.get('src', '').startswith('category/')]; assert not {e['id'] for e in L} & {e['id'] for e in N}
+    open(p, 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in L + N); print(len(N), 'category events in')
 if __name__ == '__main__': [globals()[a]() for a in sys.argv[1:]]
