@@ -98,6 +98,6 @@ The designer: "you check yourself, too much i cant check. then rdy for /compact 
 
 ## Next
 
-1. Read the first batches from many backgrounds; about 20 stories by chance to the designer early.
+1. **Paused at 970 stories (2026-12-30) on the designer's word: "do th epilot 20 first then show me".** The 20 (`pilot.py 20`, by chance from the 240 written with the last brief; 4 backgrounds) are shown each beside a splash of the same background, gender and merc or captive (`page8.py`): https://claude.ai/artifact/5FbtPXuw48XVZ9cEfQirN1. Not accepted yet. Seen by Claude: 5 of the 10 mercs' endings say "wants"; mend that in the brief first. On the designer's go: start the service again (above); about 7 hours and $280.
 2. When all are in: check by code (missing lines, too long, the job not named, the same openings and endings, children, names), a reader for ideas that come back, rewrite only those.
 3. The data for the v6 game: each story with its job as the background's style, a merc's last sentence, a captive's captured line apart.
