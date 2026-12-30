@@ -86,8 +86,9 @@ The designer: "player (avatar) can also get married and player can choose their 
 3. **Propose.** Once they are Friends (opinion 20), the button becomes Propose, and it skips straight to the wedding: no lovers, no engagement. *Claude's:* the answer is always yes, and the wedding is the next event in the queue.
 4. **No divorce for the player's couple, for now** ("Lets not implement divorce for now too complicated"; *Claude's reading:* the mercs' own divorce, built in v5, stays). The player's couple is never lovers, so there is no break-up either (the designer, 2026-12-30: "player skip the lover stage and just go to marraige. otherwise will have to do breakups etc which is anoying"): no trouble, no news of it, whatever their opinion. *Claude's:* only if the spouse leaves the company does the marriage end, and the avatar is single again.
 5. **Children** come as for the mercs, outside their limits.
-- *Claude's:* only a single merc can be chosen, never kin (rule 1), a thrall or a captive; while chosen, that merc has no other romance.
-- **The same gender too** (the designer, 4006: "yes player can marry samge gender"). *Claude's:* the merc's orientation has to fit (straight, gay, bisexual; an asexual merc can be chosen by nobody), and the card says why when it does not; the wedding is the mercs' own wedding event, as the 81 are for a man and a woman.
+- **Marriage is for mercs only** (the designer, 4007: "marriage is mercs only, you cant marry thralls"): no thrall or captive can be the Love Interest, and none marries anybody.
+- *Claude's:* only a single merc can be chosen, never kin (rule 1); while chosen, that merc has no other romance.
+- **The same gender too** (the designer, 4006: "yes player can marry samge gender"). *Claude's:* the merc's orientation has to fit (straight, gay, bisexual; an asexual merc can be chosen by nobody), and the card says why when it does not; the wedding is the mercs' own wedding event, as for every couple (4007).
 
 ## The events
 
@@ -97,9 +98,9 @@ The designer: "player (avatar) can also get married and player can choose their 
 | Birth | man or woman × people, of the child | 18 |
 | First birthday, the child is sent away | people of the child | 9 |
 | Return | man or woman × people, of the child | 18 |
-| The player's wedding | people of the husband × people of the wife; the story fits whether the player is the husband or the wife | 81 |
+| Wedding | one set for everybody, the player included; the usual four stories: two men, two women, a man and a woman, a woman and a man (point 4007) | open |
 
-**207 events, not written yet.** They are written as every event is ([prompts.md](prompts.md), [events.md](events.md)), with a pilot first. In a birth, a birthday or a return the event fixes only the child's people; the other parent may be of any people, and the story must fit that.
+**126 events for the children, and the weddings; none written yet.** They are written as every event is ([prompts.md](prompts.md), [events.md](events.md)), with a pilot first. In a birth, a birthday or a return the event fixes only the child's people; the other parent may be of any people, and the story must fit that.
 
 ## What the engine must do
 

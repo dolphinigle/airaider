@@ -1562,4 +1562,4 @@ The designer, 2026-12-29 (D-1103 point 3812): "(add todo to add this voice gener
 ## FT-182: The player's own marriage: Love Interest and Propose (the designer, 2026-12-30)
 
 - **The designer:** "add a todo that player (avatar) can also get married and player can choose their partner (a button or something to try and flirt with them or something) and that player (avatar) character should NEVER be participating in a random lover or marriage event" (the whole text: D-1103 point 4001).
-- The design: [family.md](design/family.md), "The player's own marriage". To write: 81 wedding events. To build: with Relations in v6.
+- The design: [family.md](design/family.md), "The player's own marriage". To write: the wedding event, one for the mercs and the player alike (point 4007). To build: with Relations in v6.

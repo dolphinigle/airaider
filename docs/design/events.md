@@ -294,9 +294,9 @@ A good trigger is **visible**: the unit's card already shows it, a chip or a fac
 
 The relationships system (D-1123) already makes the milestones: engaged, the wedding's week, divorced, kin born into chains. They post as notices today ("the wedding the headline"). Under this design they are caused events, outside the roll, priced like the rest. A wedding is a Morale event (0 WP); a gift with it (the company's feast, a +x% week) is priced by part 2. They need their cast (the two units), their location (sprites on location, below) and their AI flavor line.
 
-#### Pregnancy, birth, the child's return, and the player's wedding (v6, points 3998, 4001)
+#### Weddings, pregnancy, birth and the child's return (v6, points 3998, 4001, 4007)
 
-**The core document: [family.md](family.md).** QUEUED events, set off by the count of weeks, never by the roll: 81 for a pregnancy (father's people × mother's people), 18 for a birth, 9 for the first birthday (the child is sent to their own people's land), 18 for the return as a grown merc of 20; and 81 for the player's own wedding. **Kin never have romance: no event that makes lovers or needs a couple is cast with two people who are kin, and never with the avatar.**
+**The core document: [family.md](family.md).** QUEUED events, set off by the count of weeks, never by the roll: 81 for a pregnancy (father's people × mother's people), 18 for a birth, 9 for the first birthday (the child is sent to their own people's land), 18 for the return as a grown merc of 20; and the wedding, one set for every couple, the player's too. **Marriage is for mercs only, never a thrall.** **Kin never have romance: no event that makes lovers or needs a couple is cast with two people who are kin, and never with the avatar.**
 
 ---
 
