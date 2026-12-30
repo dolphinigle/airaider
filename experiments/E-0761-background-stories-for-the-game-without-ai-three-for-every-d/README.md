@@ -105,3 +105,12 @@ The designer: "you check yourself, too much i cant check. then rdy for /compact 
    **`p3`, the mended brief:** 532 stories, 25 to 39 words, 33 on average; the rookie's "ask" down to 20 of 76; ojou-sama's second turn (captives) as fresh as the first. "Arrested" ended 15 of 76 of hers, so the brief now caps any one reason (not tried yet). 20 by chance are the first tab of the page. **The designer's go: "sounds fine. go" (2026-12-30); the bulk runs since 20:27** as the service `airaider-stories` (`go_stories.sh`, log `raw/actor/bulk.log`, answers `raw/actor/bulk/`; stop: `systemctl --user stop airaider-stories`; on again: the command in `go_stories.sh`). 20 by chance early to the designer: `python3 page9.py bulk`. 630 turns, about 55 s each, $0.13 to $0.27 a turn (the later turns of a conversation cost more, or the figure adds up over the conversation: not sure), so $80 to $170 and about 2 hours at six at once. It retries, waits at a usage limit and skips what is there. Then the checks below.
 2. When all are in: check by code (missing lines, too long, the job not named, the same openings and endings, children, names), a reader for ideas that come back, rewrite only those.
 3. The data for the v6 game: each story with its job as the background's style, a merc's last sentence, a captive's captured line apart.
+
+## Adding
+
+A new unit needs no story: stories go by archetype, background, gender, and merc or captive; the picture gives only its own line.
+
+1. **The jobs first,** two for each new combination, in `table/jobs/<Background>.json`, by the rules of prompts.md 4d (points 2 to 6). For a new background `jobs.py` plans all of it. For a new archetype there is no script yet: one call that sees the background's jobs with their counts (`readjobs.py`) and gives the archetype its two in each of the 38.
+2. **The stories:** `python3 actor.py bulk "the archetype"`. It reads the archetype's entry in archetypes.md and the standard (`hand20.txt`), skips what is there. For a new background the kinds already written must not be written again: give it its own run name with only that background's jobs (`jobs()` in `actor.py`).
+3. **Check and mend:** `python3 flag.py`, `python3 remend.py N` (N a new round), read some by chance (`readactor.py bulk`).
+4. **Pack:** `python3 pack.py` writes `final/<Background>.json`, what the game takes.
