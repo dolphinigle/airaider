@@ -2,11 +2,11 @@
 id: E-0758
 title: The sound system of v6: every kind of sound the content needs, and one burn for all weapons against one for each
 date: 2026-12-30
-status: running
+status: done
 type: lab
 question: Which closed lists let every sound of the content be put together, and does an element need its own sound for each kind of blow?
-verdict:
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: Yes, 174 effects, 148 ambience sounds and the layers of an attack cover all 20,907 things; all 463 recordings are made, unheard. An element needs its own sound for each of five kinds of hit.
+decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
