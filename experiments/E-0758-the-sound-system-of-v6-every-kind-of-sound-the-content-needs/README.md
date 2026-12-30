@@ -52,6 +52,8 @@ The page, tabs Demo and The system: https://claude.ai/artifact/NPi2mm6FmUbRP1L5c
 
 **The full reading (points 3932, 3933): DONE, 30 December.** 20,897 things, 1,147 calls of Opus low, about $103 of the subscription's worth, none failed. `clothes.py` (what each person wears) → `pass.py` (`first`, `all`) → `raw/pass/<kind>/`; `join.py` after the first tenth, then `close.py propose | map | count`: 2,365 names Opus made up became 65 new sounds, the rest their nearest (`grown.json`, `raw/joined.json`: the table of other names for the game too). `final.py`: `load()` gives every answer in the closed names. **The lists: 174 effects, 148 ambience.** `judge.py`, a fresh reader on 250 by chance: 200 good, 43 passable, 7 wrong; curios are the weakest (21 of 45 good, 2 wrong), mostly "gives". `own.py`: by file name we own 229, 81 to find, 12 to make; nothing listened to. `every.py`: the tab "The sounds" of the page. Leisure has ambience for 1,210 of 6,212; 103 of 157 decorations sound.
 
+**The list is accepted (point 3939).** `categories.py`: 19 categories, checked for gaps and doubles, writes `list.json`, the finished lists as data.
+
 ## Next
 
-The designer listens to the 20. Then B40's steps 2 to 6: the full list from all pose texts, the pose writer's prompt, the tables. Folder 4's running read of the enemies must end before E-0738's prompts change.
+B40's steps 3 to 6: the pose writer's prompt picks from `list.json` (try it on 10 new people), the picks of `final.py` go into the pose tables (show 20 by chance) and into the tables of curios, rooms, places, decorations and lands, then the recordings (`raw/own.json`: what we seem to have). Folder 4's running read of the enemies must end before E-0738's prompts change.
