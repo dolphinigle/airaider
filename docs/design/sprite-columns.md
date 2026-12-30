@@ -51,6 +51,8 @@ The game draws, moves and repeats these itself. Painted in as well, they would h
 - **Wind-up and attack are quiet here:** the weapon sound is theirs.
 - **The word decides how the sound plays** (point 3783; [sound.md](sound.md) "The fort"): *each blow* (hammer, chop, thump), *there and back* (saw, scrub, stir), *all the while* (pour, fire, strings, horn).
 
+- **The sound words will change:** after the sound pass their list is the finished effects ([sound.md](sound.md) "After the pass", point 3913); the question stays in this prompt.
+
 ## Part 3. The lists, the wording and the tools
 
 - **The exact words an AI gets:** [`columns.md`](../../experiments/E-0738-the-sprite-question-second-version-left-and-right-waist-hidd/columns.md); the lists (kinds, attacks, flying things, the 49 effects a person can have ([particles.md](particles.md)), weapon sounds, sounds), the answer's form and the code that checks every word: `columns.py` beside it. A word is added there and nowhere else.
