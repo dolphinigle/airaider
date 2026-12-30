@@ -44,7 +44,7 @@ The peoples, and where most of them live:
 {ABOUT}
 '''
 SYS = lambda: 'You write the events of a fantasy game about a company of mercenaries. They are read once on a small card, by players for whom English may be a second language.\n\n' + guide.text()
-KD = {'bm': 'fb', 'yd': 'fy', 'rm': 'fr', 'rd': 'fr', 'bf': 'fb', 'bg': 'fb', 'yf': 'fy', 'yg': 'fy'}; ONLY = ('bm', 'yd', 'rm', 'rd'); kd = lambda i: KD.get(i[:2], i[:2])  # births by the mother, birthdays by the father, returns by the one or the other (D-1103 point 4025)
+KD = {'bm': 'fb', 'yd': 'fy', 'rm': 'fr', 'rd': 'fr', 'bf': 'fb', 'bg': 'fb', 'yf': 'fy', 'yg': 'fy', 'kw': 'fb', 'kh': 'fb'}; ONLY = ('bm', 'yd', 'rm', 'rd'); kd = lambda i: KD.get(i[:2], i[:2])  # births by the mother, birthdays by the father, returns by the one or the other (D-1103 point 4025)
 ONEP = '''
 In these events only ONE parent is in the story, the one given in the facts. It replaces what stands above about both parents and about the child's people:
 - A birth is told with {B}, the mother, and the baby {C}. A first birthday is told with {A}, the father, who brings {C} on the way. The other parent is not in the story, not by name and not as "they": we do not know whether the other one is still with us. (Where child and parent are of two peoples, the child has the other parent's people; one may say that the baby has the father's ears, or the mother's scales, and nothing more.)
@@ -57,16 +57,17 @@ BOTHP = '''
 In these births and first birthdays all three peoples are given: the father's, the mother's and the child's. Both parents are in the story (they are together; nobody else brings the child away than the ones the story names), and their peoples may be said. The baby is wholly of the one people given, and that is the people of one of the two; where the parents differ, one may say so in passing (the baby has its father's horns). The peoples are a good spring for a story, but about one in three needs none of them.
 We do not know whether the baby is a girl or a boy: say {C}, "the baby", "the little one", "their child". Never girl, boy, son, daughter, and never he, she, his, her of the baby. Build the sentences so that nobody misses it.
 '''
-def extra(I): return (ONEP if any(i[:2] in ONLY for i in I) else '') + (BOTHP if any(i[:2] in ('bf', 'bg', 'yf', 'yg') for i in I) else '')
+def extra(I): return (ONEP if any(i[:2] in ONLY for i in I) else '') + (BOTHP if any(i[:2] in ('bf', 'bg', 'yf', 'yg') for i in I) else '') + (YOURS if any(i[0] == 'k' for i in I) else '')
 def told(kinds, but=()):  # the stories of these kinds that exist, so that the new ones are others
     L = [('fw', c['title'], c['text']) for e in rd('table/final/one.jsonl') if e['id'] == 'n0134' for c in e['cards']] + [(c['id'][:2], c['title'], c['text']) for f in sorted(glob.glob(O + '*.jsonl')) for c in rd(f) if (c['id'], c['v']) not in but]
     return '\n'.join(f'- {a}: {b}' for k, a, b in L if kd(k) in {kd(x) for x in kinds})
 def fault(c, E):
     t = c['text']; n = len(t.split()); k = kd(c['id']); f = []; one = c['id'][:2] in ONLY
-    if c['id'][:2] in ('bm', 'yd', 'bf', 'bg', 'yf', 'yg') and (m := re.search(r'\b(girls?|boys?|sons?|daughters?)\b', t + c['title'], re.I)): f.append('the word ' + m[0])
+    if c['id'][:2] in ('bm', 'yd', 'bf', 'bg', 'yf', 'yg', 'kw', 'kh') and (m := re.search(r'\b(girls?|boys?|sons?|daughters?)\b', t + c['title'], re.I)): f.append('the word ' + m[0])
     if one and (u := '{A}' if c['id'][:2] in ('bm', 'rm') else '{B}') in t + c['title']: f.append(u + ' is not in it')
     if not (38 if k == 'fy' else 28 if k == 'fr' else 22) <= n <= (62 if k == 'fy' else 52 if k == 'fr' else 44): f.append(f'{n} words')
-    if any(u not in t for u in (['{A}', '{B}'] if k in ('fp', 'fw') else ['{A}', '{B}', '{C}'] if c['id'][:2] in ('bf', 'bg', 'yf', 'yg') else ['{C}'])): f.append('a name is missing')
+    if any(u not in t for u in (['{A}', '{B}'] if k in ('fp', 'fw') else ['{A}', '{B}', '{C}'] if c['id'][:2] in ('bf', 'bg', 'yf', 'yg') else ['{B}'] if c['id'][0] == 'k' else ['{C}'])): f.append('a name is missing')
+    if c['id'][0] == 'k' and re.search(r'\{[AC]\}', t + c['title']): f.append('only {B} has a name')
     if re.search(r'\d', t): f.append('a figure')
     if m := re.search(r'\b(favour|morale|terror|xp|lootbox|captain|grandmother|grandfather|giants?|as if|like an? )\b', t, re.I): f.append('the word ' + m[0])
     return f
@@ -135,6 +136,26 @@ def mothers():  # yf: the same incident with the mother in it, two halves side b
     def half(P): return [{**c, 'v': 1} for c in lines(ask(SYS(), RULES + BOTHP + '\nThe stories below were told with the father alone. Tell each again with the mother in it too, as somebody who does something: keep the incident and the title unless they no longer fit, and keep the length (42 to 60 words) and the three things every first birthday tells. She is not added at the end; she has a part in what happens.\n\n' + '\n'.join(f"{e['id']} | {e['facts']} | {M[e['from']]['title']}: {M[e['from']]['text']}" for e in P) + '\n\nOne JSON line a story, nothing else: {"id":"yf01","v":1,"title":"...","text":"...","sprites":{"A":"celebrate","B":"talk"}}', 'medium')[0]) if c.get('id') in E]
     with ThreadPoolExecutor(2) as ex: L = sorted([c for h in ex.map(half, (S[::2], S[1::2])) for c in h], key=lambda c: c['id'])
     open(O + 'yf.jsonl', 'w').writelines(json.dumps(c, ensure_ascii=False) + '\n' for c in L); print('yf', len(L), 'of', len(S), [(c['id'], fault(c, E)) for c in L if fault(c, E)], flush=True)
+YOURS = '''
+These births are the player's own: the player is one parent, and the other is {B}, the player's wife or husband, a merc of ours. They replace what stands above for a birth:
+- The story speaks to the player as "you". You are the other parent; we know nothing else about you (not your people, not your looks, not your post), so nothing in the story hangs on it.
+- {B} is a wife: she had your baby today. {B} is a husband: you had the baby today, and he is beside you. Nothing of the birth itself.
+- The moment is between {B}, the baby and you: what {B} does, says or shows you with the baby in the arms. It is told so that the player feels it is their child. You may do one small plain thing in it; never say what you feel or think.
+- The people of the baby is given, and of {B}. The baby has the people of one of its two parents, so where it is not {B}'s people, it is yours: then one may say that it takes after you.
+- The baby has no name yet, because the player gives it one right after reading, in a field below the story. So call it "the baby", "the little one", "your child", and never {C}. About one story in four may end with {B} asking you for the name; in the others nothing is said of it.
+- Nothing says whether it is a girl or a boy: never girl, boy, son, daughter, he, she, his, her, it's a ... of the baby.
+'''
+def yours(*a):  # "your kid" (D-1103 point 4034): kw the wife, kh the husband, people of the spouse x people of the child. yours pilot | yours all
+    an = lambda x: ('an ' if x[0] in 'aeo' else 'a ') + x; L = [dict(id=f'{k}{n:02d}', kind='Your child', thing=[p, c], facts=f'Your {w} {{B}} is {an(p)}; the baby, born today, is {an(c)}.', who=[f'{{B}} a {g}, your {w}; you, not described']) for k, w, g in (('kw', 'wife', 'woman'), ('kh', 'husband', 'man')) for n, (p, c) in enumerate(itertools.product(RACES, RACES), 1)]
+    dump(O + 'yours-in.json', L); random_ = __import__('random').Random(5); P = random_.sample(L[:81], 4) + random_.sample(L[81:], 4)
+    def table(S, told_):
+        q = RULES + YOURS + '\nTold already of other couples; yours are other incidents, and share no title with these:\n' + told_ + '\n\nThe events:\n' + '\n'.join(f"{e['id']} | {e['facts']}" for e in S) + '\n\nFirst think of three different incidents for every story and take the one that a player would remember. 25 to 42 words. Then answer with one JSON line a story, in order, nothing else. "sprites" is what {B} does on the screen: rest, talk, surprised, celebrate or idle.\n{"id":"kw01","v":1,"title":"...","text":"...","sprites":{"B":"talk"}}'
+        return [{**c, 'v': 1} for c in lines(ask(SYS(), q, 'medium')[0]) if c.get('id') in {e['id'] for e in S}]
+    f = lambda c: [m[0] for m in re.finditer(r'\b(girls?|boys?|sons?|daughters?|captain)\b|\{[AC]\}|\d', c['title'] + ' ' + c['text'], re.I)] + ([] if 22 <= len(c['text'].split()) <= 44 else [f"{len(c['text'].split())} words"])
+    if a[0] == 'all':  # the pilot is k0; the rest in four tables, two of them of wives
+        R = [{**c, 'v': 1} for c in rd(O + 'yours-pilot.jsonl')]; done = {c['id'] for c in R}; open(O + 'k0.jsonl', 'w').writelines(json.dumps(c, ensure_ascii=False) + '\n' for c in R); dump(O + 'k0-in.json', [e for e in L if e['id'] in done]); Q = [[e for e in L if e['id'] not in done and e['id'][:2] == k][j::2] for k in ('kw', 'kh') for j in (0, 1)]
+        [dump(f'{O}k{n}-in.json', q) for n, q in enumerate(Q, 1)]; print([len(q) for q in Q]); return
+    if a[0] == 'pilot': R = table(P, told({'fb'})); open(O + 'yours-pilot.jsonl', 'w').writelines(json.dumps(c, ensure_ascii=False) + '\n' for c in R); F = {e['id']: e['facts'] for e in L}; [print(c['id'], F[c['id']], '|', c['title'], '|', c['text'], f(c)) for c in R]; return
 def neutral():  # the 54 older births and birthdays: nothing in the words says girl or boy any more, the picture does not either
     T = {}
     for f in ('pilot', 'a2'): T[f] = rd(f'{O}{f}.jsonl')
@@ -169,7 +190,7 @@ def rest():  # the 161 after the pilot, in tables that one writer writes in one 
     for n, L in T.items(): dump(f'{O}{n}-in.json', L); print(n, len(L), 'events', sum(len(e['who']) for e in L), 'stories')
 def twins(names):  # stories of one kind that turn on the same thing: a reader sees all of them side by side; the later one goes back
     out = {}; new = {(c['id'], c['v']) for n in names for c in rd(f'{O}{n}.jsonl')}
-    for ks in (('fp',), ('fb', 'fy', 'fr', 'rm', 'rd', 'bf', 'bg', 'yf', 'yg'), ('fw',)):
+    for ks in (('fp',), ('fb', 'fy', 'fr', 'rm', 'rd', 'bf', 'bg', 'yf', 'yg', 'kw', 'kh'), ('fw',)):
         L = [(f"{c['id']}.{c['v']}", c) for f in sorted(glob.glob(O + '*.jsonl')) for c in rd(f) if c['id'][:2] in ks]
         if not any((c['id'], c['v']) in new for _, c in L): continue
         t, _ = ask('You look for repeats among the stories of a game. Answer only with JSON lines.', 'Below are all the stories of one kind. A player reads several of them in one game. Find the pairs that are the same story told twice: the same incident, the same joke, or the same object doing the same job. The same kind of day, the same people or the same ending is no repeat. One JSON line a pair, the clearest first, {"a":"fw01.2","b":"fw07.1","same":"a few words"}. Nothing where there is none.\n\n' + '\n'.join(f"{i} | {c['title']}: {c['text']}" for i, c in L), 'medium', writes=False)
@@ -215,8 +236,8 @@ def prompts(name):
     X.dump(A.D + 'family/gate.json', [dict(id=r['id'], concept=f"{S[r['id']]['title']}: {S[r['id']]['text']}", artConcept=f"{r['place']}; {'; '.join(', '.join(filter(None, p)) for p in r['people'])}; behind: {r['behind']} {r['others']}; {r['mood']}; {r['hour']}; {r['view']}") for r in R])
     X.dump(A.D + 'family/art-table.json', dict(table='gate.json', reader='Claude, all ten, 2026-12-30', approved=dict(point=int(os.environ['POINT']), words='go ahead and pilot the family events')), 0); print(len(R), 'prompts')
 # ---- every story drawn (D-1103 point 4019 or so: "draw all of them"); final ids; SET=fam men_draw.py ----
-NEWF = ('rm1', 'rm2', 'rm3', 'rm4', 'rd1', 'rd2', 'rd3', 'rd4', 'bf', 'bg1', 'bg2', 'yf', 'yg1', 'yg2'); FILES = ('pilot', 'a1', 'a2', 'w1', 'w2', 'w3', 'w4', 'p2') + NEWF; NEWIN = lambda: [e for f in NEWF for e in J(f'{O}{f}-in.json')]; FIRST = 7116  # e6538 to e7115 are the category events (category.py)
-def ids(): return {i: f'e{FIRST + k}' for k, i in enumerate([e['id'] for e in J(O + 'deal.json')] + [i for p in ('rm', 'rd', 'bf', 'bg', 'yf', 'yg') for i in sorted(e['id'] for f in NEWF if f[:2] == p and os.path.exists(f'{O}{f}-in.json') for e in J(f'{O}{f}-in.json'))])}  # e7287 on: points 4025 to 4028
+NEWF = ('rm1', 'rm2', 'rm3', 'rm4', 'rd1', 'rd2', 'rd3', 'rd4', 'bf', 'bg1', 'bg2', 'yf', 'yg1', 'yg2', 'k0', 'k1', 'k2', 'k3', 'k4'); FILES = ('pilot', 'a1', 'a2', 'w1', 'w2', 'w3', 'w4', 'p2') + NEWF; NEWIN = lambda: [e for f in NEWF for e in J(f'{O}{f}-in.json')]; FIRST = 7116  # e6538 to e7115 are the category events (category.py)
+def ids(): return {i: f'e{FIRST + k}' for k, i in enumerate([e['id'] for e in J(O + 'deal.json')] + [i for p in ('rm', 'rd', 'bf', 'bg', 'yf', 'yg', 'k') for i in sorted(e['id'] for f in NEWF if f.startswith(p) and os.path.exists(f'{O}{f}-in.json') for e in J(f'{O}{f}-in.json'))])}  # e7287 on: points 4025 to 4028
 def rows():
     N = ids(); S = {e['id']: e for e in J(O + 'deal.json') + NEWIN()}; return [dict(id=f"{N[c['id']]}-{c['v']}", src=f"{c['id']}-{c['v']}", table=f, why=S[c['id']]['kind'] + ' in the family', facts=S[c['id']]['facts'], v=c['v'] if c['id'][:2] == 'fw' else 3, who=S[c['id']]['who'][c['v'] - 1], title=c['title'], text=c['text']) for f in FILES if os.path.exists(f'{O}{f}.jsonl') for c in rd(f'{O}{f}.jsonl')]
 def drawn(r): return PICK.get(r['src'][:4]) == int(r['src'][5:]) and r['table'] == 'pilot'
@@ -234,7 +255,7 @@ def artplan(*only):
         for turn in range(3):
             need = [e for e in E if no(got, e)]
             if not need: break
-            t, _ = A.ask(A.SYS, A.RULES.replace('The stories:\n', NOTE + ('- Here the parents\' peoples are given too, and exactly the parents named in the facts are in the picture, with {C}; no picture shows another parent. A father or mother on a return is about forty. Friends of the company may stand behind.\n' if n[:2] in ('rm', 'rd', 'bf', 'bg', 'yf', 'yg') else '- The first picture of each of these pairs exists: vary places, hours and what they do; not everybody is in a bedroom or at a table.\n' if n[:2] == 'p2' else '') + '- Places are ours or on the way: our fort, its rooms, yard, wall and gate, the road, unless the story is somewhere else. No church and no cross.\n\nThe stories:\n') + '\n'.join(f"{e['id']} | {e['why']} | facts: {e['facts']} | who is in it: {e['who']} | {e['title']}: {e['text']}" for e in need), 'medium', 1500, writes=False)
+            t, _ = A.ask(A.SYS, A.RULES.replace('The stories:\n', NOTE + ('- Here the parents\' peoples are given too, and exactly the parents named in the facts are in the picture, with {C}; no picture shows another parent. A father or mother on a return is about forty. Friends of the company may stand behind.\n' if n[:2] in ('rm', 'rd', 'bf', 'bg', 'yf', 'yg') else '- The first picture of each of these pairs exists: vary places, hours and what they do; not everybody is in a bedroom or at a table.\n' if n[:2] == 'p2' else '') + ('- These births are the player\'s own. The player ("you") is NEVER in the picture: "people" holds {B} alone, holding the baby (say in the same words what people the baby is), who turns to us, the ones who look at the picture, with love; "view" is from close by, as if we stood or lay beside them. Friends of the company only far behind, if at all.\n' if n[0] == 'k' else '') + '- Places are ours or on the way: our fort, its rooms, yard, wall and gate, the road, unless the story is somewhere else. No church and no cross.\n\nThe stories:\n') + '\n'.join(f"{e['id']} | {e['why']} | facts: {e['facts']} | who is in it: {e['who']} | {e['title']}: {e['text']}" for e in need), 'medium', 1500, writes=False)
             for r in A.lines(t):
                 if r.get('id') in {e['id'] for e in need}: got[r['id']] = {**r, 'tone': 'heartwarming'}
         X.dump(f, X.LINE(got[e['id']] for e in E if e['id'] in got)); print(time.strftime('%H:%M'), n, len(E), 'planned; faulty', [(e['id'], no(got, e)) for e in E if no(got, e)], round(time.time() - t0), 's', flush=True)

@@ -108,9 +108,9 @@ None. Epithets give no bonus; the Guild Hall reads the count.
 | `NameBy` | which list of written names: by skill (the first 18), or not (the 68 others) |
 | `Group` | the achievements' page: Quests 16, Skills 28, Against their nature 18, Backgrounds 38, Life at the fort 6 |
 
-**Written names,** E-0714 `final/`: `mercs.json` 433,440 and `thralls.json` 88,064 (the first 18 deeds, by gender, skill or fighting style, archetype or disposition), `mercs-once.json` 42,840 and `thralls-once.json` 8,320 (the 68 others, by gender, archetype or disposition). Two names for each case. Half a million texts: *(Claude's)* read from the file when one is needed, never held open.
+**Written names,** E-0714 `final/`: `mercs.json` 433,440 and `thralls.json` 93,568 (the first 18 deeds, by gender, skill or fighting style, archetype or disposition), `mercs-once.json` 42,840 and `thralls-once.json` 8,840 (the 68 others, by gender, archetype or disposition). Two names for each case. Half a million texts: *(Claude's)* read from the file when one is needed, never held open.
 
-**Missing** *(found 31 December)*: names for the dispositions Protector, Snitch and Still in charge, for him and her; `thralls.json` and `thralls-once.json` still have "Captured noble". Until they are written such a thrall gets the working name *(Claude's stand-in)*. Mercs' names are whole: 165 archetypes.
+**Whole** since 31 December 2026: all 165 archetypes and all 34 dispositions, Protector, Snitch and Still in charge too; "Captured noble" is out.
 
 **What each deed needs,** so that the conditions have all the words (the deeds in full: epithets.md):
 

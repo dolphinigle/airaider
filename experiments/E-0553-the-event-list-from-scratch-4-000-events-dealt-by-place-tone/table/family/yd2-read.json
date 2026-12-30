@@ -3,17 +3,17 @@
   "id": "yd02",
   "v": 1,
   "clear": 4,
-  "sense": 4,
+  "sense": 5,
   "warm": 4,
-  "fault": "\"as they do here\" is a clumsy way to give the reason"
+  "fault": "title does not name whose knight; 'here' is vague"
  },
  {
   "id": "yd04",
   "v": 1,
-  "clear": 4,
+  "clear": 5,
   "sense": 4,
   "warm": 4,
-  "fault": "\"Its years are much shorter than ours\" makes you stop and think"
+  "fault": "'years much shorter than ours' is an indirect way to say time runs faster"
  },
  {
   "id": "yd07",
@@ -28,16 +28,16 @@
   "v": 1,
   "clear": 5,
   "sense": 4,
-  "warm": 5,
+  "warm": 4,
   "fault": "a one-year-old eats a whole big sausage"
  },
  {
   "id": "yd11",
   "v": 1,
-  "clear": 4,
+  "clear": 5,
   "sense": 5,
   "warm": 5,
-  "fault": "\"only a few springs\" is a little indirect about the time"
+  "fault": ""
  },
  {
   "id": "yd13",
@@ -50,18 +50,18 @@
  {
   "id": "yd15",
   "v": 1,
-  "clear": 4,
+  "clear": 5,
   "sense": 5,
   "warm": 5,
-  "fault": "\"his long life\" and \"He was so pleased\": he is the djinn, but it reads as the father at first"
+  "fault": ""
  },
  {
   "id": "yd17",
   "v": 1,
   "clear": 5,
-  "sense": 5,
+  "sense": 4,
   "warm": 5,
-  "fault": ""
+  "fault": "sliding down a sleeping dragon is a bit reckless"
  },
  {
   "id": "yd20",
@@ -69,31 +69,31 @@
   "clear": 4,
   "sense": 4,
   "warm": 4,
-  "fault": "jumps from the paper birds to the castle bed without a goodbye"
+  "fault": "jumps from the eaten bird to the castle bed without the journey"
  },
  {
   "id": "yd22",
   "v": 1,
-  "clear": 4,
-  "sense": 4,
-  "warm": 4,
-  "fault": "\"because it rises only at high tide\" is a weak reason why enemies cannot go there"
+  "clear": 5,
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
  },
  {
   "id": "yd24",
   "v": 1,
-  "clear": 5,
-  "sense": 5,
+  "clear": 3,
+  "sense": 4,
   "warm": 4,
-  "fault": ""
+  "fault": "'his lamp' and the djinn's coming are unexplained at first read"
  },
  {
   "id": "yd28",
   "v": 1,
   "clear": 5,
-  "sense": 4,
-  "warm": 4,
-  "fault": "the danger at home is only hinted at"
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
  },
  {
   "id": "yd31",
@@ -107,9 +107,9 @@
   "id": "yd33",
   "v": 1,
   "clear": 5,
-  "sense": 5,
+  "sense": 4,
   "warm": 5,
-  "fault": ""
+  "fault": "three free wishes, yet none used against the enemies"
  },
  {
   "id": "yd35",
@@ -124,47 +124,47 @@
   "v": 1,
   "clear": 5,
   "sense": 5,
-  "warm": 4,
+  "warm": 5,
   "fault": ""
  },
  {
   "id": "yd39",
   "v": 1,
   "clear": 5,
-  "sense": 4,
-  "warm": 4,
-  "fault": "the whole school laughing along is a bit sweet"
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
  },
  {
   "id": "yd41",
   "v": 1,
-  "clear": 4,
-  "sense": 4,
+  "clear": 5,
+  "sense": 5,
   "warm": 5,
-  "fault": "does not say why he told nobody, or how the company knew"
+  "fault": ""
  },
  {
   "id": "yd43",
   "v": 1,
-  "clear": 5,
+  "clear": 4,
   "sense": 4,
-  "warm": 5,
-  "fault": "\"Wolfkin do not climb trees\" is a made-up rule about a people"
+  "warm": 4,
+  "fault": "'Wolfkin never climb trees' is a claim about the father's people"
  },
  {
   "id": "yd45",
   "v": 1,
-  "clear": 4,
-  "sense": 4,
+  "clear": 5,
+  "sense": 5,
   "warm": 4,
-  "fault": "the drums are explained only after the joke"
+  "fault": ""
  },
  {
   "id": "yd47",
   "v": 1,
   "clear": 5,
   "sense": 5,
-  "warm": 4,
+  "warm": 5,
   "fault": ""
  },
  {
@@ -179,17 +179,17 @@
   "id": "yd52",
   "v": 1,
   "clear": 5,
-  "sense": 5,
+  "sense": 4,
   "warm": 5,
-  "fault": ""
+  "fault": "a bell for elves who like silence goes unanswered"
  },
  {
   "id": "yd54",
   "v": 1,
   "clear": 4,
   "sense": 5,
-  "warm": 4,
-  "fault": "\"They have already named {C} their favourite\" comes from nowhere"
+  "warm": 5,
+  "fault": "'in a few {C} returns' is easy to misread"
  },
  {
   "id": "yd56",
@@ -203,17 +203,17 @@
   "id": "yd59",
   "v": 1,
   "clear": 5,
-  "sense": 5,
-  "warm": 5,
-  "fault": ""
+  "sense": 4,
+  "warm": 4,
+  "fault": "'as elves do' speaks of the father's people"
  },
  {
   "id": "yd61",
   "v": 1,
-  "clear": 4,
+  "clear": 5,
   "sense": 5,
   "warm": 5,
-  "fault": "\"When {A} has counted a few years\" is a little awkward"
+  "fault": ""
  },
  {
   "id": "yd63",
@@ -221,15 +221,15 @@
   "clear": 5,
   "sense": 4,
   "warm": 4,
-  "fault": "two shamans needed for a baby's grip is a stretch"
+  "fault": "laughing while shamans pull the baby off his finger is a little cold"
  },
  {
   "id": "yd66",
   "v": 1,
   "clear": 5,
-  "sense": 4,
-  "warm": 3,
-  "fault": "the joke is about gold, and the child is hardly in it"
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
  },
  {
   "id": "yd68",
@@ -250,10 +250,10 @@
  {
   "id": "yd72",
   "v": 1,
-  "clear": 5,
+  "clear": 4,
   "sense": 5,
   "warm": 4,
-  "fault": ""
+  "fault": "the line on the price of dents sounds a little clever"
  },
  {
   "id": "yd74",
@@ -274,17 +274,17 @@
  {
   "id": "yd78",
   "v": 1,
-  "clear": 4,
+  "clear": 5,
   "sense": 5,
   "warm": 5,
-  "fault": "\"Nobody can attack it, as they attack our fort\" is clumsy"
+  "fault": ""
  },
  {
   "id": "yd80",
   "v": 1,
-  "clear": 4,
-  "sense": 4,
+  "clear": 5,
+  "sense": 5,
   "warm": 4,
-  "fault": "\"Time is faster here\" confuses, as \"here\" is the valley and not the fort"
+  "fault": ""
  }
 ]

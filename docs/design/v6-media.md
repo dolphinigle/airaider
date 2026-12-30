@@ -254,7 +254,7 @@ Width × height × 4 bytes, or a quarter of it in a format the graphics card rea
 
 ### The limit
 
-**No page promises a weakest computer.** D-1230 asks for a check on built-in graphics, D-1268 speaks of a "minimum-spec machine", neither says which. *Proposed (Claude's), the designer's to say, since it stands on the Steam page:* Windows 10, four cores, 8 GB of memory, graphics built into the processor, 1920 × 1080, a solid-state disk with 50 GB free.
+**No page promises a weakest computer.** D-1230 asks for a check on built-in graphics, D-1268 speaks of a "minimum-spec machine", neither says which. *Claude's working figure for the budgets; what Steam's page promises is settled after the game is built (4030):* Windows 10, four cores, 8 GB of memory, graphics built into the processor, 1920 × 1080, a solid-state disk with 50 GB free.
 
 | | Weakest | Others (16 GB, or a graphics card with 4 GB) |
 |---|---|---|
