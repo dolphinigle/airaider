@@ -135,6 +135,7 @@ Never one sound for every combination: the layers play together (the designer: "
 | **Element** | on the landing, short and on top; plain Physical has none | the game, from the attack's element | a crack of ice |
 | **Body** | on the landing | Haiku, for the one who is struck: what they are made of | rattling bone |
 
+- **An element sounds the same on every weapon:** a burning sword and a burning hammer share the fire, only the weapon under it differs. It has a few takes, and it is louder and deeper on a heavy blow, by the rules under "Fights" (*Claude's*).
 - **Haiku never names an element for a weapon:** a relic or an ability can change it during play.
 - **Magic** has its shape in place of the weapon (a ball, a beam, a wave, roots from the ground), said by Haiku, and the element on top in the same way.
 - **Harm that lasts** has the sound of its own element, softly: burning, freezing, crackling, withering, a holy brand; bleeding for Physical. Today all sound like poison. (*Claude's*)
