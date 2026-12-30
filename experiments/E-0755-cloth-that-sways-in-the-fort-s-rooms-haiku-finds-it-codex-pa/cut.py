@@ -53,5 +53,5 @@ def cut(r):
     out = dict(room=r, size=[W, HH], still=url(GA, 88), plate=url(P2, 88), miss=miss, wind=WIND.get(r, 1), parts=[part(GA[..., :3], q, w, m=30, w2=ph, mode='wave', dir=[0, 1], A=round(min(8, max(2, ln * .02)), 1), k=round(pk, 2), sp=round(1.35 + (i * .37) % .5, 2), names=[o['name'] for o in own], ns=[o['n'] for o in own], z=1) for i, (own, q, w, ln, wide, ph, pk) in enumerate(G)])
     front &= nd.binary_dilation(hole, iterations=12)
     if front.sum() > 60: ys, xs = np.nonzero(front); bx = [max(0, int(xs.min()) - 6), max(0, int(ys.min()) - 6), min(W, int(xs.max()) + 7), min(HH, int(ys.max()) + 7)]; out['over'] = dict(box=bx, src=url(np.dstack([a, (soft(front, .7) * 255).astype(np.uint8)])[bx[1]:bx[3], bx[0]:bx[2]], 90))
-    json.dump(out, open(f'{H}/raw/cut/{r}.json', 'w')); print('  ', os.path.getsize(f'{H}/raw/cut/{r}.json') // 1000, 'KB, in front', int(front.sum())); return out
+    json.dump(out, open(f"{H}/raw/{os.environ.get('OUTDIR', 'cut')}/{r}.json", 'w')); print('  ', os.path.getsize(f'{H}/raw/cut/{r}.json') // 1000, 'KB, in front', int(front.sum())); return out
 if __name__ == '__main__': [cut(r) for r in A]

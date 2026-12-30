@@ -52,10 +52,16 @@ Embassy 4 (nine banners and the drapes between them, one row), Laundry 3 (15 of 
 
 **The exact shape (`mask.py`, `go-mask.sh`):** the difference of the two paintings alone took bits of repainted wall along, and lost gold trim on a gold wall. So Codex paints the accepted room once more with the cloth flat green; that is the shape, the difference adds only a 6 px rim. Two pictures a room. `quest-all.sh ROOM..` does a quest room from start to end. **The last look is at the moving picture (`sway3.py`):** three moments in the room's own wind, half as hard again; what is BAD hangs still. The look at the edge (`look.py`) was far too strict: indoors the cloth moves 2 to 3 px. **Quest rooms:** only the eight biggest cloths (fourteen when it is washing); strings of little pennants smeared when they were taken down, so they stay as painted.
 
+**The fort rooms: done and ACCEPTED (point 3915: "looks fine on building, save it and record").** 34 rooms sway, 32 of them new: 107 of 127 looks clean, 18 a small flaw, 2 bad, both clean after one more green picture (Laundry 1 underground, Guild Hall 3). Laundry 4 stays still (its ribbon is too thin). The finished cuts: `raw/cut/<room>.json`.
+
+**Quest rooms: stopped (point 3917).** 18 were done; only q137-r12 (the shell ship) and q327-r1 (the fish sail) are kept. The list of 89 was far too wide: sway only where one great sail or flag is what the picture is about.
+
 ## Verdict
 
-The method holds. Waiting for the designer's eye.
+The method holds and the designer accepted it for the buildings (point 3915): two Codex paintings a room (without the cloth; with the cloth flat green), the cut from their difference, Haiku judging the moving picture.
 
 ## Next
 
-The 42 other rooms of `plan.json` on the designer's word, then their seasonal pictures. Quest rooms: 574 of 4,320 name some cloth, 126 as a main thing (E-0744 `flaglist.py`, `raw/flags.json`), 24 of them indoors; without windmills, nets, tents, canopies and such about 90 are left: proposed, not decided (point 3901). Lands: the same.
+- **In the game's media:** all 34 rooms, `v6/fort/cloth` (`cloth.json` says how to draw them), written by `export_cloth.py`.
+- Season pictures: 14 of these rooms have a winter one (`pasture-t4` spring and autumn too); they need the same two paintings before their cloth can move.
+- Quest rooms: only one named by the designer, or one great sail or flag as the picture's subject.
