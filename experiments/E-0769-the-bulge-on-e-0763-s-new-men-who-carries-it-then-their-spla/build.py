@@ -12,7 +12,8 @@ def add(t):
     if g[1].lower() in ('wrap', 'suit'):  # a hip wrap or a body suit counts only before any trousers; wrist, ankle, foot wraps never
         g2 = re.search(r'\b(trousers|breeches|trunks|loincloth|breechclout|shorts|hose)\b', cl, re.I)
         if g2 or re.search(r'(wrist|ankle|foot|shin|hand|head|leg|calf|forearm)\s+wraps?\b', cl[:g.end()], re.I): g = g2 or g
-    return t.replace(cl, cl[:g.end()] + LINE + ('' if cl[g.end():].startswith(',') else ',') + cl[g.end():], 1)
+    if g[1].lower() == 'one-piece': g = re.compile(r'\b(suit|one-piece)\b(?![\w-])', re.I).search(cl, g.end()) or g  # "a tight one-piece ... wrestling suit": after the garment's name
+    rest = cl[g.end():]; return t.replace(cl, cl[:g.end()] + LINE + ('' if not rest or rest.startswith(',') else ',') + rest, 1)
 def load(name, f, *argv):
     a = sys.argv; sys.argv = ['x', *argv]; s = importlib.util.spec_from_file_location(name, f); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); sys.argv = a; return m
 W = {}
