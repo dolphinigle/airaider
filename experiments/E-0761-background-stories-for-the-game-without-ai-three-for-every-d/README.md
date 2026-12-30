@@ -86,8 +86,18 @@ All 38 backgrounds, 47,880 jobs, 3,066 different: `table/jobs/`. To read: https:
 - Cost, Claude tokens at list price: the tables about $18, the mending about $15.
 - **A git pull took away the emptied folder `table/jobs` while the run wrote to it:** the run stopped after seven, all recovered from the saved answers. It now writes to `raw/`, and `mend.py --keep` copies the end result here.
 
+## The stories: being written since 2026-12-30, 19:40 (point 3967)
+
+The designer: "you check yourself, too much i cant check. then rdy for /compact and get writing. since this is a LOT of writing, make it efficient".
+- **The table checked by code:** no woman's word in a man's cell; in 632 of 23,940 cells the two jobs share a word (vampire huntress, big-game huntress), nearly all are different lives.
+- **`stories.py`, 824 calls of about 60 stories:** everybody with the same job stands in one call, merc and captive, so the writer sees 30 innkeepers side by side and makes them differ. Opus at low effort; the answer is bare lines ("12. story || last sentence"). $0.18 for 60, half of what `story.py` cost: **about $150, not $320.** Read on 34 stories of tavern bouncers: every idea its own, better than the pilot.
+- In the test 20 of 60 last sentences had slavers, four a cart: the brief now names other ways to be caught.
+- **Running as the service `airaider-stories`** (`go_stories.sh`): log `raw/stories/bulk.log`, answers `raw/stories/bulk/`, `python3 stories.py --count` says how far; a stopped run goes on; at a limit of the subscription it waits ten minutes and tries again. Stop: `systemctl --user stop airaider-stories`.
+
+**The price is about $280 after all.** In the service every call thinks for about 9,000 tokens ($0.34 for 60 stories, 190 s), in the first test it hardly did ($0.18, $0.14 for the same batch as one of the run). A blind reader (Opus, `blind.py`, 60 pairs of Cook 17, sides shuffled) liked the thinking version better in 42, the other in 18, and found 4 stories without sense in the other, none in this. So the thinking stays. What decides whether it thinks: not found (four environments tried, all think). The first 8 batches (483 stories, 22 read by chance, `sample.py`): every idea its own, slavers in 9% of the captures, no story over 53 words. "Looks for a company" came too often in the mercs' last sentences: the brief now says to word them in other ways (from batch 13 or so on). Six at once.
+
 ## Next
 
-1. The designer looks at the whole table.
-2. After their yes: `story.py` made to take its jobs from the table, a batch to look at, then the 47,880 stories (about 10 hours at four at once, $320), about 20 by chance shown early.
-3. A reader over all of it for the same idea coming back; then the data for the v6 game.
+1. Read the first batches from many backgrounds; about 20 stories by chance to the designer early.
+2. When all are in: check by code (missing lines, too long, the job not named, the same openings and endings, children, names), a reader for ideas that come back, rewrite only those.
+3. The data for the v6 game: each story with its job as the background's style, a merc's last sentence, a captive's captured line apart.
