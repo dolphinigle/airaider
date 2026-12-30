@@ -93,7 +93,7 @@ Anything set down without a building time (a stair, a decoration) is `assign`.
 
 ## Two pools: ambience and effects
 
-The designer: "feels like ther should be two pools, the "ambience" and the sound effect" (point 3911). **The test (*Claude's*): is it simply there, or does somebody do it?**
+The designer: "feels like ther should be two pools, the "ambience" and the sound effect" (point 3911). **The test (*Claude's*): if nobody did anything, would it still be heard? Then it is ambience.** A hearth that crackles is ambience, lighting it is an effect (point 3920). Haiku never chooses between the two: each question allows only one pool. A person's picture has two questions: what they do (effect), and what sounds by itself beside them (ambience, mostly nothing).
 
 | Pool | What it is | Examples | How it plays |
 |---|---|---|---|
@@ -127,7 +127,7 @@ Each thing is asked once, for all its sounds together.
 
 ## An attack is layers
 
-**A whole system is proposed and waits for the designer (point 3918, E-0758 [system.md](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/system.md)):** closed lists that combine, among them materials for weapons and bodies. If accepted, it takes the place of this section, "What Haiku reads" and "The pass". Open: one sound an element, or one for each kind of blow.
+**A whole system is proposed and waits for the designer (point 3918, E-0758 [system.md](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/system.md)):** closed lists that combine, among them materials for weapons and bodies. If accepted, it takes the place of this section, "What Haiku reads" and "The pass". Settled already (point 3920): the layers; several sounds for each element, each shared by several blows; effects and ambience apart.
 
 Never one sound for every combination: the layers play together (the designer: "yes we should have layers", point 3912). Eighteen weapons, six elements and nine bodies make every attack out of a few dozen sounds, and a new weapon works with every element at once.
 
@@ -137,7 +137,7 @@ Never one sound for every combination: the layers play together (the designer: "
 | **Element** | on the landing, short and on top; plain Physical has none | the game, from the attack's element | a crack of ice |
 | **Body** | on the landing | Haiku, for the one who is struck: what they are made of | rattling bone |
 
-- **An element sounds the same on every weapon:** a burning sword and a burning hammer share the fire, only the weapon under it differs. It has a few takes, and it is louder and deeper on a heavy blow, by the rules under "Fights" (*Claude's*).
+- **An element has several sounds, and each is shared by several blows** (the designer: "you want multiple fire effects but one fire can be used by several", point 3920). *Claude's five:* quick (cut, chop, claw, bite, slap, punch), piercing (stab, small shots, stings), big (smash, burst, out of the ground), snapping (whips, nets), long (beams, waves, curses). Louder and deeper on a heavy blow, by the rules under "Fights".
 - **Haiku never names an element for a weapon:** a relic or an ability can change it during play.
 - **Magic** has its shape in place of the weapon (a ball, a beam, a wave, roots from the ground), said by Haiku, and the element on top in the same way.
 - **Harm that lasts** has the sound of its own element, softly: burning, freezing, crackling, withering, a holy brand; bleeding for Physical. Today all sound like poison. (*Claude's*)

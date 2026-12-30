@@ -6,9 +6,15 @@ LOOSE = 'loose metal,coins,wood,leaves,earth,glass,bone,leather,cloth,rope,paper
 START = {k: v for k, v in O.START.items() if k != 'instrument'} | {'strings': 'a lute, harp or fiddle is played at them', 'horn': 'a horn or trumpet', 'drum': 'a drum', 'bell': 'a bell or gong'}
 BLOW = {k: v for k, v in O.BLOW.items()} | {'punch': 'a bare or gloved fist, palm, elbow, knee or foot', 'thump': 'something soft and heavy hits: a sack, a shoulder, a whole body', 'swarm': 'many small things hit: shards, thorns, needles, cards', 'insects': 'bees, wasps, flies, beetles all over them', 'smash': 'something hard hits: hammer, club, staff, stone, pot, ram, horned head'}
 VOICED = 'smash slap thump lash wrap burst swarm'.split()      # only these let the weapon's own material be heard; an edge or a point has it in the blow
-FAMILY = {'cut': 'cut chop claw bite', 'stab': 'stab', 'smash': 'smash punch thump slap', 'lash': 'lash wrap', 'shot': 'stab, after it flew'}   # version B: an element's own sound for each
-AIR = {'whistle': 'arrow bolt spear bullet', 'whirr': 'knife star axe disc', 'tumble': 'stone bottle thing', 'flutter': 'card net', 'fizz': 'bomb', 'rush': 'wave shards'}   # from what flies; magic (ball beam stream lightning ring cloud hand pillar) sounds with its element's "hold"; splash, whip, spikes, mark, creature: nothing
-ELEMENT = {e: ['cast', 'hold', 'hit', 'linger'] for e in 'fire frost lightning dark spirit'.split()} | {'plain magic': ['cast', 'hold', 'hit'], 'bleeding': ['linger'], 'poison': ['hit', 'linger']}
+SHAPE = {  # the five hits every element has, and the blows that share each (point 3920)
+'quick': 'cut chop claw bite slap punch ring', 'piercing': 'stab swarm insects', 'big': 'smash thump burst erupt', 'snapping': 'lash wrap', 'long': 'sear wave splash touch'}
+AIR = ['whistle', 'whirr', 'tumble', 'flutter', 'fizz', 'rush']      # in the air; 'element' = the element's own hold; '' = nothing
+FLIES = {  # every flying thing of particles.md: how it starts (as a rule), in the air, the blow it lands with
+'arrow': ('bow', 'whistle', 'stab'), 'bolt': ('crossbow', 'whistle', 'stab'), 'bullet': ('gun', '', 'stab'), 'knife': ('throw', 'whirr', 'stab'), 'star': ('throw', 'whirr', 'stab'), 'axe': ('throw', 'whirr', 'chop'), 'spear': ('throw', 'whistle', 'stab'), 'disc': ('throw', 'whirr', 'cut'), 'stone': ('throw', 'tumble', 'smash'), 'card': ('throw', 'flutter', 'cut'),
+'bottle': ('throw', 'tumble', 'burst'), 'bomb': ('throw', 'fizz', 'burst'), 'net': ('throw', 'flutter', 'wrap'), 'thing': ('throw', 'tumble', 'smash'),
+'ball': ('gather', 'element', 'burst'), 'shards': ('gather', 'rush', 'swarm'), 'beam': ('gather', '', 'sear'), 'stream': ('spray', '', 'sear'), 'lightning': ('gather', '', 'burst'), 'wave': ('gather', 'rush', 'wave'), 'ring': ('shout', 'rush', 'ring'), 'splash': ('throw', '', 'splash'), 'cloud': ('gather', 'element', 'wave'), 'whip': ('gather', '', 'lash'), 'hand': ('gather', '', 'wrap'),
+'creature': ('rush', '', 'bite'), 'pillar': ('gather', '', 'erupt'), 'spikes': ('stamp', '', 'erupt'), 'mark': ('gather', '', 'touch')}
+ELEMENT = {e: ['cast', 'hold', 'linger', *SHAPE] for e in 'fire frost lightning dark spirit'.split()} | {'plain magic': ['cast', 'hold', 'quick', 'big', 'long'], 'bleeding': ['linger'], 'poison': ['hit', 'linger']}
 GAIT = {'plain feet': 'shoes, boots, bare feet, paws: the ground alone', 'metal feet': 'plate boots, iron legs', 'hooves': 'hooves', 'claws': 'claws, bone feet, many hard legs ticking', 'stomps': 'huge or very heavy', 'drags': 'slithers, a dragged leg, tail or chain', 'squelches': 'wet, slimy', 'wheels': 'wheels, a rolling thing', 'wings': 'flies', 'floats': 'no sound at all'}
 CRY = 'brute imp undead ghost demon beast dog cat horse small-animal bird reptile dragon insect frog sea-creature plant slime bones stone machine'.split()   # and man, woman: the recorded voices
 A = lambda how, hint, **v: dict(how=how, hint=hint, variants=v)      # variants: name = the materials that take it; the first also takes every other
@@ -46,8 +52,8 @@ ACT = {
 'sew': A('back and forth', 'needle and thread, weave, spin', thread='*'),
 'write': A('back and forth', 'pen, chalk, brush', pen='*', chalk='stone,earth,wood'),
 'press a seal': A('once', 'seal, stamp, print', seal='*'),
-'cook': A('while it lasts', 'sizzle, fry, roast', pan='*'), 'boil': A('while it lasts', 'bubble, simmer, brew, fizz, dissolve, acid', water='*', acid='metal,stone,slime'),
-'fire': A('while it lasts', 'light it, a flame flares, burns', flame='*'), 'blow out': A('once', 'a puff, bellows, a hiss of steam, air rushes', air='*'), 'quench': A('once', 'hot meets wet', hiss='*'),
+'cook': A('while it lasts', 'sizzle, fry, roast', pan='*'), 'fizz': A('once', 'something dissolves, fizzes up, acid eats into it', acid='*'),
+'light': A('once', 'light a fire, a flame leaps up', flame='*'), 'blow out': A('once', 'a puff, bellows, a hiss of steam, air rushes', air='*'), 'quench': A('once', 'hot meets wet', hiss='*'),
 'eat': A('while it lasts', 'bite, chew, crunch', soft='*', crunch='bone,leaves,shell,wood,earth'), 'drink': A('while it lasts', 'sip, gulp, slurp', gulp='*'),
 'snore': A('while it lasts', 'snore, breathe asleep', man='*', woman='', beast=''), 'yawn': A('once', 'yawn, stretch', man='*', woman=''), 'sing': A('while it lasts', 'sing, hum, chant, pray aloud', man='*', woman=''), 'sob': A('while it lasts', 'cry, sniffle', man='*', woman=''),
 'whistle': A('once', 'lips or a whistle', lips='*'), 'clap': A('stroke', 'clap, slap hands, snap fingers', hands='*'), 'kiss': A('once', 'kiss, lick, nuzzle, stroke fur', soft='*'),
@@ -63,9 +69,11 @@ HAND = {'weather, with rain dripping from a roof, snow sliding off, puddles': 15
 def variant(act, mat):
     v = ACT[act]['variants']; return next((k for k, m in v.items() if mat and mat in m.split(',')), next(iter(v)))
 def count():
-    n = {'starts': len(START), 'in the air': len(AIR), 'blows': len(BLOW), 'materials struck': len(M), 'materials breaking': len(HARD), 'materials stirring': len(LOOSE), 'elements (A)': sum(map(len, ELEMENT.values())), 'steps: grounds and gaits': len(GROUND) + len(GAIT) - 2, 'cries (each: shout, hurt)': len(CRY) * 2,
+    n = {'starts': len(START), 'in the air': len(AIR), 'blows': len(BLOW), 'materials struck': len(M), 'materials breaking': len(HARD), 'materials stirring': len(LOOSE), 'elements': sum(map(len, ELEMENT.values())), 'steps: grounds and gaits': len(GROUND) + len(GAIT) - 2, 'cries (each: shout, hurt)': len(CRY) * 2,
      'acts': sum(len(v['variants']) for k, v in ACT.items() if k not in VOICE + ['animal']), 'ambience': sum(map(len, AMBIENCE.values())), 'by hand': sum(HAND.values())}; return n, sum(n.values())
 if __name__ == '__main__':
-    n, t = count(); print(n, t, 'B adds', 5 * (len(FAMILY) - 1)); print({'M': len(M), 'START': len(START), 'BLOW': len(BLOW), 'ACT': len(ACT), 'AMB': n['ambience'], 'CRY': len(CRY)})
+    n, t = count(); print(n, t); print({'M': len(M), 'START': len(START), 'BLOW': len(BLOW), 'ACT': len(ACT), 'AMB': n['ambience'], 'CRY': len(CRY)})
+    B = [b for v in SHAPE.values() for b in v.split()]; assert sorted(B) == sorted(BLOW), set(B) ^ set(BLOW)
+    for s, a, b in FLIES.values(): assert s in START and b in BLOW and a in AIR + ['', 'element'], (s, a, b)
     for k, v in ACT.items():
         for m in ','.join(v['variants'].values()).split(','): assert m in ('*', '', 'wax') or m in M, (k, m)

@@ -39,16 +39,22 @@ B = {('fire', 'sword'): mix(L('torch_whoosh_20', .28, .5, 1, 0, 1.6, 300), L('se
  ('spirit', 'sword'): mix(L('Light Saturation Crash', .24, .9, 1, 0, 1.1)), ('spirit', 'spear'): mix(L('Bell_10_b', .06, 1.0, 1, 0, 1.3), L('Impact_Creation20', .12, .7, .6)),
  ('spirit', 'hammer'): mix(L('impactBell_heavy_000', 0, 1.3, 1, 0, .75), L('Magic Light Spell', .9, 1.3, .55), L('boom', 80, .5, .7)), ('spirit', 'whip'): mix(L('BELL TREE', 1.15, 1.1), L('Impact_Creation20', .12, .6, .4)),
  ('spirit', 'bow'): mix(L('WindChimeKeys', 1.98, 1.0), L('Hit,Chime,Resonant', .05, 1.0, .8))}
+V = lambda k, a=0, d=2.5, v=1.0, **o: L('v6/' + SS[k]['files'][0], a, d, v, **o)
+LONG = {'fire': mix(L('Firestorm Flamer', 1.2, 1.6, .8, tail=.35), L('Swooshes - Burst', 6.2, 1.7, .7, tail=.4)), 'frost': mix(L('stream_wind_4', 7.6, 1.7, .9, tail=.4), L('Impact_Ice13', .3, 1.0, .5), L('GLASMvmt', 1.3, 1.0, .3, .5)), 'lightning': mix(L('ElectricityLoop33', 1.2, 1.7, 1, tail=.3)),
+ 'dark': mix(L('dark_portal', 2.0, 1.8, 1, tail=.4), L('Ghost_Whoosh_Male', 1.0, 1.4, .5, .1)), 'spirit': mix(L('Shimmer Loop', 34, 1.7, .5, tail=.4), L('Magic Light Spell', .7, 1.6, 1, tail=.4)), 'none': mix(V('land-spell-physical'), L('Swooshes - Burst', 6.2, 1.2, .3, lo=500))}
+STEP = {'air-whistle': mix(L('WHOOSH_Arrow', .16, .5)), 'air-whirr': mix(*[L('HKAP2 Spin', .1, .28, .7 + .1 * i, .13 * i, 1.15) for i in range(4)]), 'air-tumble': mix(*[L('HKAP2 Spin', .1, .3, .8, .2 * i, .75) for i in range(3)]), 'air-fizz': mix(L('Sizzle_Frying', 6.4, .75, 1, lo=2500, tail=.15)), 'air-rush': mix(L('Blast,Watery', .02, .7, 1, hi=1800)), 'air-flutter': mix(*[L('ROPE WHOOSH', .12, .14, .8, .11 * i, 1.1) for i in range(4)]),
+ 'x-burst': mix(V('bomb', d=1.6)), 'x-bottle': mix(L('bottle_smash_005', .05, 1.0), L('mud_splat_heavy', .08, .6, .5, .02)), 'x-wave': mix(L('Blast,Watery', .15, 1.3), L('boom', 70, .8, .6)), 'x-erupt': mix(L('Designed_7 Rocks', 0, 1.1), L('Collapsed Stone', 14.53, .6, .6, .12), L('boom', 60, .6, .7)),
+ 'x-swarm': mix(*[L('axe_ice', 0, .14, .6 + .1 * (i % 4), t, 1.5 + .13 * (i % 5), lo=900) for i, t in enumerate((0, .05, .09, .16, .2, .27, .33, .4))]), 'x-splash': mix(L('designed_water_impact', .1, 1.1), L('mud_splat_heavy', .08, .5, .4))}
 THUD = lambda v=.8: L('v6/' + SS['land-fists']['files'][0], 0, .35, v)                # the blow itself, the same under all seven
 M = {'hammer': mix(THUD(), L('v6/' + SS['land-blunt']['files'][0], 0, .7, .9)), 'staff': mix(THUD(), L('STICK HIT-13', .255, .3, 1)), 'pan': mix(THUD(), L('metalPot1', .09, 1.0, .9)), 'flail': mix(THUD(), L('Metal_Chain_Hit', .04, .8, .8)),
  'book': mix(THUD(.7), L('bookClose', .05, .16, 1, 0, .8)), 'bottle': mix(THUD(.6), L('bottle_smash_005', .05, 1.0, .9)), 'mud': mix(THUD(.6), L('mud_splat_heavy', .08, .7, 1))}
-S = json.loads((G / 'sounds.json').read_text()); GAME = [f'{a}-{w}' for a in ('swing', 'land') for w in ('blade', 'spear', 'blunt', 'whip', 'bow')] + ['body-' + b for b in ('flesh', 'armour', 'bone', 'stone', 'slime', 'plant')] + ['crit']
+S = json.loads((G / 'sounds.json').read_text()); GAME = [f'{a}-{w}' for a in ('swing', 'land') for w in ('blade', 'axe', 'claws', 'fists', 'spear', 'knife', 'blunt', 'slam', 'whip', 'net', 'bow', 'crossbow', 'gun', 'throw')] + ['land-bite', 'swing-song', 'voice-beast-cry', 'land-spell-physical', 'debuff-mark'] + ['cast-' + c for c in ('fire', 'frost', 'storm', 'dark', 'spirit', 'physical')] + ['body-' + b for b in ('flesh', 'armour', 'bone', 'stone', 'slime', 'plant')] + ['crit']
 def out(k, x):
     p = subprocess.run(['ffmpeg', '-loglevel', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-b:a', '80k', '-f', 'mp3', '-'], input=np.clip(x, -1, 1).astype('f4').tobytes(), capture_output=True, check=True).stdout
     h = 220; e = (x[:len(x) // h * h].reshape(-1, h)**2).mean(1); X = np.abs(np.fft.rfft(x)); c = (X * np.fft.rfftfreq(len(x), 1 / SR)).sum() / X.sum()
     return k, dict(b=base64.b64encode(p).decode(), p=round(float(e.argmax()) * h / SR, 3), d=round(len(x) / SR, 2), c=round(c / 1000, 1))
 if __name__ == '__main__':
-    J = [(f'A-{e}-{i}', x) for e, v in A.items() for i, x in enumerate(v)] + [(f'B-{e}-{w}', x) for (e, w), x in B.items()] + [(f'M-{k}', x) for k, x in M.items()] + [(k, raw('v6/' + S[k]['files'][0]) ) for k in GAME]
+    J = [(f'B-{e}-{w}', x) for (e, w), x in B.items()] + [(f'L-{k}', x) for k, x in LONG.items()] + list(STEP.items()) + [(f'M-{k}', x) for k, x in M.items()] + [(k, raw('v6/' + S[k]['files'][0]) ) for k in GAME]
     J = [(k, x / level(x) * .22 if k in GAME else x) for k, x in J]
     with ThreadPoolExecutor(3) as ex: D = dict(ex.map(lambda j: out(*j), J))
     (H / 'raw/demo.json').write_text(json.dumps(D)); print(len(D), (H / 'raw/demo.json').stat().st_size // 1024, 'KB')
