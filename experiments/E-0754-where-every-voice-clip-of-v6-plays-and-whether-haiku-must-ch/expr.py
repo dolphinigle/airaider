@@ -7,7 +7,7 @@ import trial; from trial import KINDS, LIST, H
 R = H / 'raw/expr'; R.mkdir(parents=True, exist_ok=True); FIN = next(H.parent.glob('E-0684*')) / 'final'; A = sys.argv
 opt = lambda n, d=None: A[A.index(n) + 1] if n in A else d
 FIXED = ('orders/Put to bed', 'curio/'); OWN = ('Greeting',)  # these always play one kind; the everyday remark is out for now (point of 2026-12-30)
-OLD = ('thrall: Enduring', 'thrall: Captured noble', 'thrall: Still in charge')  # their lines are written again (v6-todo B37)
+OLD = ()  # voices whose lines wait to be written again: left out
 DOC = {}
 for m in re.finditer(r'^### (.+?)\n(.*?)(?=^##)', (H.parents[1] / 'docs/design/archetypes.md').read_text() + '\n##', re.S | re.M):
     w, t = (re.search(r'\*\*%s:\*\* (.+)' % k, m[2]) for k in ('Who', 'Talks')); w and t and DOC.setdefault(re.sub(r'[^a-z]', '', m[1].split('(')[0].split(' · ')[0].lower()), w[1] + ' ' + t[1])

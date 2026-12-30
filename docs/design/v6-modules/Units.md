@@ -189,7 +189,7 @@ Making a person throws dice under their own purpose and number, so it is the sam
 
 **The content check** refuses *(Claude's)*: a look in no group or in two; a group where an archetype that people and gender can have, or a disposition, stands not exactly once; a look without background, body, height or sounds; a combination without two stories. **No code counts looks, voices, archetypes or dispositions:** a group has 2 to 9 looks today, and any number is right.
 
-**Still missing** (B37): the lines of Protector, Snitch and Still in charge, and new ones for Enduring, whose old lines go; the expressions of Enduring's. Until they are here the check only warns. *(Claude's stand-ins)* Enduring and Still in charge say their old lines (`thrall-enduring`, `thrall-captured-noble`), Protector and Snitch those of Defiant.
+**The lines and expressions of Protector, Snitch, Still in charge and Enduring** are written (2026-12-31, `thrall-protector`, `thrall-snitch`, `thrall-still-in-charge`, `thrall-enduring`); only their voices are missing (B37).
 
 **Trait shifts** (points of an attribute; mercs.md "Traits"):
 
