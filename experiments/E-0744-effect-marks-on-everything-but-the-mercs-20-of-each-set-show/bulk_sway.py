@@ -12,6 +12,11 @@ def todo():
     for f in glob.glob(H + '/raw/bulk/e*/*.json'):
         if '/enemy/' in f or '/envoy/' in f: U += [o['k'].replace('/', '--') for o in json.load(open(f)) if 'k' in o]
     return sorted({u for u in U if not os.path.exists(f'{H}/raw/a/loose2-{u}.json')})
+def second(P):
+    """cut, bend, look again; what is bad stays still (swaycheck.py), in three processes"""
+    Q = [u for u in P if os.path.exists(f'{H}/raw/a/loose2-{u}.json') and json.load(open(f'{H}/raw/a/loose2-{u}.json')) and not os.path.exists(f'{H}/raw/swaycut/{u}.json')]
+    R = [subprocess.Popen([sys.executable, '-B', H + '/swaycheck.py', *Q[i::3]], stdout=subprocess.DEVNULL, stderr=open(H + '/raw/sway-check.err', 'a')) for i in range(3) if Q[i::3]]; [r.wait() for r in R]
+    S = [json.load(open(f)) for u in Q for f in [f'{H}/raw/a/seen-{u}.json'] if os.path.exists(f)]; V = [v[:3].upper() for s in S for v in s.values()]; return len(Q), sum(os.path.exists(f'{H}/raw/swaycut/{u}.json') for u in Q), {k: V.count(k) for k in ('GOO', 'SMA', 'BAD')}
 def one(u):
     try: return len(L.loose(u))
     except Exception as e: print('FAILED', u, repr(e)[:120], flush=True); return None
@@ -27,5 +32,10 @@ if __name__ == '__main__':
         t = time.time(); P = U[:200]
         with X(SL) as ex: R = list(ex.map(one, P))
         bad = R.count(None); miss = miss + 1 if bad > 20 else 0; print(time.strftime('%d %H:%M'), len(P), 'looked at,', sum(r or 0 for r in R), 'loose things,', R.count(0), 'with none,', bad, 'failed,', round(time.time() - t), 's,', len(U) - len(P) + bad, 'left', flush=True)
+        t = time.time(); n, ok, v = second(P); print('   checked', ok, 'of', n, 'people', v, round(time.time() - t), 's', flush=True)
         if len(U) <= 200 and bad == len(U): break
+    L = [os.path.basename(f)[7:-5] for f in glob.glob(H + '/raw/a/loose2-*.json')]
+    for i in range(0, len(L), 300):      # whoever was looked at before the check existed, or fell out of it
+        if os.path.exists(H + '/raw/STOP-sway'): break
+        r = second(L[i:i + 300]); r[0] and print('   late', r, flush=True)
     print('done', len(todo()), 'left', flush=True)

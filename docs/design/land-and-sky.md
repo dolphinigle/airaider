@@ -128,7 +128,7 @@ They hold for any land drawn later, too.
 
 ## Water
 
-**The painted water stays, with its own mirror image; the game adds what moves on it:** glints, slow ripples, rings when it rains, paler in fog (C, as on the page). `water.webp` of each land says where. In winter `winter-water.webp` leaves only the open water; ice lies still.
+**The painted water stays, with its own mirror image; the game adds what moves on it:** glints, slow ripples, rings when it rains (**for v6 way finer** than on the page, on the Taiga's lakes for example: point 3901), paler in fog (C, as on the page). `water.webp` of each land says where. In winter `winter-water.webp` leaves only the open water; ice lies still.
 
 **The Marsh's water needs its own water effect in Godot (pt 3401).** The painted water stands still but for small lights in the demo, which is fine there. In v6 (C): slow ripples, a soft sway in the mirrored trees, mist drifting over it.
 
@@ -179,7 +179,9 @@ From Godot's own documentation (4.8, read 2026-12-27); not yet tried in our proj
 
 | Country | What lives in it |
 |---|---|
-| Wasteland | the dead city glows at night: windows and lamps come on, faint lights drift between the ruins |
+| Wasteland | at night one or two windows of the dead city are lit, very faint; nothing else (point 3901) |
+| Plains | at night the village lights up a bit: warm windows (point 3901) |
+| Riverlands | at night the city glows faintly: small warm windows (point 3901) |
 | Volcanic | the lava glows and flows; sparks and embers rise from it, heat shimmers over it, ash drifts |
 | Marsh | fireflies at night, small bubbles, wisps of mist |
 | Forest | falling leaves, a few of them close and larger (point 3829); fireflies at night |

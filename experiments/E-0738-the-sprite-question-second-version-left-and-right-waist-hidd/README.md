@@ -50,3 +50,5 @@ Every sheet gets one look, so the question must be complete before the bulk read
 ## Next
 
 The fill runs (systemd user unit `airaider-sprite-columns`, log `raw/columns.log`, `raw/STOP-columns` ends it); then `columns.py export`. The read is folder 1's: `SLOTS=8 python3 -u -B final.py bulk`.
+
+**Later (2026-12-30, D-1103 point 3901):** row 0 also asks what sways in the standing picture: side, curve and outline of each loose thing (`question.py` SWAY; tried in E-0744 `onelook.py`). Runs started before keep the old words; their people get E-0744 `bulk_sway.py`.
