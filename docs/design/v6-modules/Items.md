@@ -99,7 +99,7 @@ An item's row holds a list of **effects** of the shared language and a **conditi
 | **Attribute trade** | merc, thrall, captive | one attribute +1, another −1 |
 | **Healing potion** | merc, thrall with an injury of its star or less | that injury goes, whole; player picks |
 | **New attack** | merc, thrall | Units deals the attack again; a style stays |
-| **Forget a skill** | merc, thrall with three skills of 1½★ or more | one at random goes, never the main one, never Nature or Athletics (3262, 3847, D-1080) |
+| **Forget a skill** | merc, thrall with three skills of 1½★ or more | one at random goes, never the main one, never Nature or Athletics (3262, 3847, 3903) |
 | **Reroll orb** | relic (Relics decides) | all its effects are drawn again (`RerollRelic`) |
 | **Exalt orb** | relic with a free place | one more effect (`ExaltRelic`) |
 
