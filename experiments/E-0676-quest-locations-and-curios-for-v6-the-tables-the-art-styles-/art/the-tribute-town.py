@@ -28,3 +28,8 @@ C = {
 "Giant mousetrap": ("A wooden mousetrap as big as a bed with a lump of cheese on it, its heavy iron bar snapping down.", "The iron bar of the giant mousetrap lies still, and its broken spring lies beside it.", .9),
 "Worried mayoress": ("A small round woman with a heavy golden chain, standing with spread arms before a closed wooden gate between two posts. She looks worried.", "The gate stands wide open. The woman stands beside it, waving a white handkerchief.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Princess with a sword": ('A fierce grown man, a handsome prince in a pink silk suit, a big gift ribbon around his waist, sitting on a crate with a sword on his knees.', 'A grown man, a handsome prince in a pink silk suit, sits on a crate with a wild grin, a torn gift ribbon on the ground and a sword over his shoulder.', None),
+ "Dragon's tax collector": ('A stern, handsome man with neat dark hair, in black with golden glasses and a golden dragon brooch, shaking the last coins out of a clay pig into a huge money sack.', 'A stern, handsome man with neat dark hair, in black, stands in a huge money sack tied tightly around his chest, his wrists roped together and his golden glasses crooked.', None),
+}

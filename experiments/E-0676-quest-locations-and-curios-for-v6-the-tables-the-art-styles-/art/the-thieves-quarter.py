@@ -28,3 +28,8 @@ C = {
 "Angry debt collector": ("A huge orc man in a tight waistcoat and a small round hat, a thick book under one arm, swinging his big fist with a furious face.", "He lifts his small hat with an embarrassed smile, the book shut under his arm.", None),
 "Door with a peephole": ("A heavy bolted wooden door in its own brick frame, two suspicious eyes looking out of a narrow slot.", "The door stands wide open in its frame, and a skinny doorman beside it waves everyone through.", 2.0, "thing"),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Honest finder": ('A strong, handsome orc man with a black topknot, in a plain work shirt and leather apron, sitting on a crate and patiently holding up a lost purse full of coins.', 'He stands there laughing in his plain work shirt and leather apron with a travel bag on his back, a red purse at his belt.', None),
+ "Pickpocket": ('A lean catfolk man in a patched cloak, waistcoat and trousers, one careful hand in the pocket of a dressed-up dummy that is hung with little bells.', 'He stands in his patched cloak, tied arm in arm to the dressed-up dummy, his wrists roped together, with a sour face among all the little bells.', None),
+}

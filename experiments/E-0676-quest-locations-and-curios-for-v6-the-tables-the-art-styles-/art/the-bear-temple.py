@@ -28,3 +28,8 @@ C = {
 "Clapping stone paws": ("Two giant stone bear's paws standing upright, facing each other and clapping together with a crash, chips of stone flying.", "The two stone paws stand wide apart and still, a thick wooden wedge under each.", 1.7),
 "Giant sleeping bear": ("A brown bear as big as a haystack, fast asleep between two broken stone pillars and filling the whole gap.", "The bear snores on against one of the pillars, with a wide gap beside it.", 1.5),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man covered in honey": ('An elf woman in a blouse and long skirt, tied up with rope in a big stone bowl, golden honey running down her long auburn hair and clothes, looking about nervously.', 'She stands in the stone bowl free and laughing, honey in her long auburn hair, and licks the honey off her fingers.', 1.0),
+ "Beast master": ('A tall, stern man with broad shoulders and a short black beard, in a cloak of bear fur, sitting beside a heavy wooden yoke and plaiting a long leather whip.', 'He kneels in his cloak of bear fur with the wooden yoke across his neck, his wrists roped to both its ends, scowling.', None),
+}

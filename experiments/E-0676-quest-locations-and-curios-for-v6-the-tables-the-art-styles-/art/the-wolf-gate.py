@@ -28,3 +28,8 @@ C = {
 "Whirling clock hand": ("The long, sharp iron hand of a tower clock on top of a wooden post, whirling round and round like a scythe, so fast that it blurs.", "The iron clock hand stands still on its post, a stone stuck fast in its joint.", 1.3),
 "Door of stone teeth": ("A grey stone doorway carved like a wolf's mouth, its two rows of long stone teeth shut tight.", "The stone wolf's mouth stands wide open, with room to walk through between its teeth.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Archer in an oven": ('A round brick oven, and a catfolk man with a sooty face hiding inside it, peering anxiously out of its opening.', "A catfolk man in an archer's tunic and trousers sits on the edge of a round brick oven, sooty and grinning, a bow over his shoulder.", 1.3),
+ "Traitor with town key": ("A smug, beautiful human woman with sleek, chin-length black hair, in a councillor's velvet gown, sitting on the step of a wooden pillory with a big iron town key and a fat purse.", 'A human woman with sleek, chin-length black hair, in a velvet gown, stands locked in a wooden pillory by her neck and both wrists, sighing, with a big iron key lying just out of reach.', 1.8),
+}

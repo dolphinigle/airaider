@@ -28,3 +28,8 @@ C = {
 "Nurse with huge needle": ("A zombie nurse in a white cap and apron with a mad smile, stabbing forward with a syringe as long as an arm.", "She nods contentedly, the syringe lowered and a cork on its needle.", None),
 "Quarantine door": ("A heavy iron door in a stone frame, a yellow skull painted on it and three thick wooden beams across it.", "The iron door stands wide open in its frame, the broken beams on the ground.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man in plaster": ('A beautiful woman with short dark curls, standing stiff in white plaster from her neck to her toes, only her head free, her face pleading.', 'A fit, beautiful woman with short dark curls, in a short linen top and linen trousers, stands in a heap of broken white plaster, stretching her strong arms and laughing.', None),
+ "Quack with slime bucket": ("A grinning, slender dragonkin woman in a top hat, a stained doctor's coat and a long dark skirt, sitting on a stool and filling medicine bottles from a bucket of green slime.", 'A slender dragonkin woman in a long dark skirt sits on a stool in a tightly tied cloth straitjacket, her top hat crooked and her face sulky.', None),
+}

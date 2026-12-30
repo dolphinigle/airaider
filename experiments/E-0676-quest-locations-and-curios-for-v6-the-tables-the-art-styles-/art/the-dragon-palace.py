@@ -28,3 +28,8 @@ C = {
 "Short-sighted barber": ("An orc woman in a barber's apron beside an empty chair, squinting hard and snapping wildly at the air with giant scissors.", "She looks around in wonder through a pair of round glasses, the giant scissors lying closed on the chair.", None),
 "Door for dragons": ("A closed golden double door in a black stone frame, three times as high as a person, its big ring handle out of reach.", "Both golden doors stand wide open in the black stone frame, a rope hanging from the high handle.", 2.6),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Penniless noble": ('A beautiful dragonkin woman in a red velvet gown, sitting with an empty face on a pile of packed trunks, a broken golden chain in her hand.', 'A beautiful dragonkin woman in a red velvet gown stands beside packed trunks with one small bag and a sword on her shoulder, one corner of her mouth smiling.', None),
+ "Royal appraiser": ('A cool, tall dragonkin man in a high-collared black silk robe on a stool, sticking price labels on iron shackles, a big iron ball in his lap.', 'A tall dragonkin man in a high-collared black silk robe sits on a stool with his wrists in irons, an iron ball chained to his ankle, a price label on his own nose.', None),
+}

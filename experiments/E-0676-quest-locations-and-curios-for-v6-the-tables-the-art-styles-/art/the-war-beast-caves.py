@@ -28,3 +28,8 @@ C = {
 "Chained cave beast": ("A scaly green beast as big as a bull, leaping out on a long iron chain from an iron post, its jaws snapping.", "The scaly green beast lies on the ground, its chain slack, and gnaws on a huge bone.", 1.5),
 "Gate with a tree bar": ("A rusty iron gate between two rocks, barred with a whole thick tree trunk.", "The iron gate stands wide open between the rocks, the tree trunk on the ground beside it.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Bitten beast feeder": ('A beautiful human woman with a messy blonde ponytail, in shirt, trousers and leather apron, with torn sleeves and bite marks on her arms, sitting exhausted on an upturned bucket.', 'The human woman with a messy blonde ponytail stands laughing in shirt and trousers with one foot on an upturned bucket, her arms bandaged, her leather apron thrown away.', None),
+ "Beast keeper eating ham": ("An orc man, burly and handsome with a shaved head, in a keeper's leather vest and trousers, sitting in the straw of an open iron cage and eating a huge ham.", "The orc man with a shaved head, in a keeper's leather vest and trousers, sits in a locked iron cage with a sour face, his shackled hands sticking out between the bars.", 1.7),
+}

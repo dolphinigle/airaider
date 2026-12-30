@@ -103,6 +103,14 @@ curios:
   rooms: [Wolf rocks, Wolf kennels]
   after: He sits up straight on the log with pricked ears, a toothy smile and a travel bag on his back.
   classic: werewolf with regrets
+  other:
+    sex: woman
+    name: "Sorry werewolf"
+    concept: "A werewolf woman in a torn blouse and skirt, sitting on a log with drooping ears, chicken feathers all around her."
+    skills:
+    - "tells her that everybody deserves a second chance"
+    - "gives her calming drops for the nights of the full moon"
+    after: "She sits up straight on the log with pricked ears, a toothy smile and a travel bag on her back."
 - name: Vampires' huntress
   concept: An elf woman in the red coat of the vampires' hunt, sitting on a crate and polishing a round horn as big as a wheel.
   kind: person
@@ -112,6 +120,14 @@ curios:
   holds: [captive]
   rooms: [Hunting towers, "Hunters' weapon room"]
   after: She sits on the crate with a sour face, the brass horn jammed tightly around her arms and her wrists roped together.
+  other:
+    sex: man
+    name: "Vampires' huntsman"
+    concept: "An elf man in the red coat of the vampires' hunt, sitting on a crate and polishing a round horn as big as a wheel."
+    skills:
+    - "creeps up and pulls the big horn down over his shoulders"
+    - "asks to hear him play, and pulls the horn down over him when he draws breath"
+    after: "He sits on the crate with a sour face, the brass horn jammed tightly around his arms and his wrists roped together."
 - name: Bleeding pine
   concept: The broken trunk of a black pine, twice as high as a person, glowing red resin hanging from it in big drops like rubies.
   kind: thing

@@ -103,6 +103,14 @@ curios:
   classic: last survivor behind a barricade
   picture: q352-c1-2
   words: {title: "A wolfkin woman behind a barricade of mattresses.", before: "a grown, lively wolfkin woman with a human face, rosy cheeks, brown wolf ears and messy brown hair, in a thick, closed blue bathrobe, looking out over a chest-high barricade of three striped mattresses standing on their long sides and leaning on a chair. She waves a white towel high over her head with one hand and calls for help.", after: "the same woman with the same face, ears and hair, in the same blue bathrobe and brown fur boots, standing free in full view and laughing, a packed brown travel bag in her hand. The three striped mattresses lie flat in a pile close beside her."}
+  other:
+    sex: man
+    name: "Last living guest"
+    concept: "A wolfkin man in a bathrobe and fur boots behind a barricade of mattresses, waving a white towel to the squad for help."
+    skills:
+    - "wishes him a good morning, which no zombie would ever do"
+    - "sings him a merry verse, for zombies cannot sing"
+    after: "The mattresses are pushed aside, and he stands there laughing with a packed travel bag."
 - name: Greedy innkeeper
   concept: "A smug woman under a thick quilt in an armchair by a small iron stove, counting the purses of her dead guests."
   kind: person
@@ -112,6 +120,14 @@ curios:
   holds: [captive]
   rooms: [Barricaded taproom, Inn stable]
   after: "She sits scowling in the armchair, rolled up in her quilt with rope, her tied hands sticking out at the top."
+  other:
+    sex: man
+    name: "Greedy innkeeper"
+    concept: "A smug man under a thick quilt in an armchair by a small iron stove, counting the purses of his dead guests."
+    skills:
+    - "creeps up behind the armchair and ties the quilt tightly around him"
+    - "brings him hot spiced wine until he nods off, and ties the quilt around him"
+    after: "He sits scowling in the armchair, rolled up in his quilt with rope, his tied hands sticking out at the top."
 - name: Stuffed yeti
   concept: "A huge stuffed yeti on a wooden stand, its long silver fur glowing softly blue and glittering like fresh snow in the moonlight."
   kind: thing

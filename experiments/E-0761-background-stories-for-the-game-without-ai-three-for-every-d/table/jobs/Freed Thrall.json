@@ -1,0 +1,2852 @@
+{
+"aesthete": {
+"mw": [
+"silk weaver",
+"quarry thrall"
+],
+"mm": [
+"palace painter",
+"swineherd"
+],
+"cw": [
+"flower arranger",
+"laundress"
+],
+"cm": [
+"perfume maker",
+"gravedigger"
+]
+},
+"affably evil": {
+"mw": [
+"housekeeper",
+"pit fighter"
+],
+"mm": [
+"butler",
+"war thrall"
+],
+"cw": [
+"food taster",
+"overseer"
+],
+"cm": [
+"barber",
+"butcher"
+]
+},
+"airhead": {
+"mw": [
+"palace dancer",
+"goose herder"
+],
+"mm": [
+"messenger",
+"kitchen thrall"
+],
+"cw": [
+"water carrier",
+"temple servant"
+],
+"cm": [
+"shepherd",
+"lamplighter"
+]
+},
+"aloof prince": {
+"mm": [
+"cup-bearer",
+"mine thrall"
+],
+"cm": [
+"court musician",
+"stable thrall"
+]
+},
+"ambitious": {
+"mw": [
+"house thrall",
+"scribe"
+],
+"mm": [
+"water carrier",
+"steward"
+],
+"cw": [
+"lady's maid",
+"gladiator"
+],
+"cm": [
+"quarry thrall",
+"interpreter"
+]
+},
+"ancient one": {
+"mw": [
+"temple servant",
+"wine presser"
+],
+"mm": [
+"tomb builder",
+"tutor"
+],
+"cw": [
+"weaver",
+"nursemaid"
+],
+"cm": [
+"gardener",
+"war thrall"
+]
+},
+"bad boy": {
+"mm": [
+"pit fighter",
+"valet"
+],
+"cm": [
+"chain-gang thrall",
+"lute player"
+]
+},
+"bard": {
+"mw": [
+"palace singer",
+"field thrall"
+],
+"mm": [
+"galley rower",
+"storyteller"
+],
+"cw": [
+"harp player",
+"laundress"
+],
+"cm": [
+"court jester",
+"mine thrall"
+]
+},
+"beast friend": {
+"mw": [
+"stable thrall",
+"kitchen thrall"
+],
+"mm": [
+"elephant driver",
+"miller"
+],
+"cw": [
+"goose herder",
+"bath attendant"
+],
+"cm": [
+"hound keeper",
+"dock thrall"
+]
+},
+"berserker": {
+"mw": [
+"war thrall",
+"seamstress"
+],
+"mm": [
+"pit fighter",
+"baker"
+],
+"cw": [
+"gladiator",
+"dairymaid"
+],
+"cm": [
+"woodcutter",
+"litter bearer"
+]
+},
+"big brother": {
+"mm": [
+"quarry thrall",
+"tutor"
+],
+"cm": [
+"field thrall",
+"wrestler"
+]
+},
+"bimbo": {
+"mw": [
+"palace dancer",
+"fan bearer"
+],
+"cw": [
+"hairdresser",
+"tavern thrall"
+]
+},
+"blind loyalist": {
+"mw": [
+"lady's maid",
+"war thrall"
+],
+"mm": [
+"bodyguard",
+"road builder"
+],
+"cw": [
+"temple servant",
+"messenger"
+],
+"cm": [
+"food taster",
+"galley rower"
+]
+},
+"blood knight": {
+"mw": [
+"gladiator",
+"kitchen thrall"
+],
+"mm": [
+"war thrall",
+"gardener"
+],
+"cw": [
+"pit fighter",
+"weaver"
+],
+"cm": [
+"beast fighter",
+"ship's cook"
+]
+},
+"blunt": {
+"mw": [
+"seamstress",
+"mine thrall"
+],
+"mm": [
+"barber",
+"stable thrall"
+],
+"cw": [
+"interpreter",
+"field thrall"
+],
+"cm": [
+"food taster",
+"blacksmith"
+]
+},
+"boisterous bruiser": {
+"mw": [
+"pit fighter",
+"tavern thrall"
+],
+"mm": [
+"wrestler",
+"brewer"
+],
+"cw": [
+"dock thrall",
+"palace cook"
+],
+"cm": [
+"quarry thrall",
+"drummer"
+]
+},
+"braggart": {
+"mw": [
+"gladiator",
+"chambermaid"
+],
+"mm": [
+"chariot racer",
+"swineherd"
+],
+"cw": [
+"storyteller",
+"salt thrall"
+],
+"cm": [
+"pit fighter",
+"kitchen thrall"
+]
+},
+"brainwashed": {
+"mw": [
+"wizard's servant",
+"palace dancer"
+],
+"mm": [
+"war thrall",
+"bath attendant"
+],
+"cw": [
+"bodyguard",
+"candle maker"
+],
+"cm": [
+"temple servant",
+"mine thrall"
+]
+},
+"bully": {
+"mw": [
+"overseer",
+"laundress"
+],
+"mm": [
+"pit fighter",
+"cup-bearer"
+],
+"cw": [
+"kitchen thrall",
+"wrestler"
+],
+"cm": [
+"chain-gang thrall",
+"doorkeeper"
+]
+},
+"by-the-book": {
+"mw": [
+"scribe",
+"salt thrall"
+],
+"mm": [
+"steward",
+"galley rower"
+],
+"cw": [
+"housekeeper",
+"army porter"
+],
+"cm": [
+"bookkeeper",
+"potter"
+]
+},
+"casanova": {
+"mw": [
+"palace dancer",
+"messenger"
+],
+"mm": [
+"lute player",
+"vineyard thrall"
+],
+"cw": [
+"palace singer",
+"stable thrall"
+],
+"cm": [
+"valet",
+"road builder"
+]
+},
+"chatterbox": {
+"mw": [
+"hairdresser",
+"weaver"
+],
+"mm": [
+"barber",
+"mine thrall"
+],
+"cw": [
+"house thrall",
+"interpreter"
+],
+"cm": [
+"galley rower",
+"tavern thrall"
+]
+},
+"chuunibyou": {
+"mw": [
+"wizard's servant",
+"dairymaid"
+],
+"mm": [
+"alchemist's servant",
+"chain-gang thrall"
+],
+"cw": [
+"fortune teller",
+"kitchen thrall"
+],
+"cm": [
+"tomb builder",
+"lamplighter"
+]
+},
+"chuunibyou hero": {
+"mw": [
+"stable thrall",
+"gladiator"
+],
+"mm": [
+"swineherd",
+"blacksmith"
+],
+"cw": [
+"dragon keeper",
+"laundress"
+],
+"cm": [
+"quarry thrall",
+"actor"
+]
+},
+"chuunibyou villain": {
+"mw": [
+"house thrall",
+"acrobat"
+],
+"mm": [
+"wizard's servant",
+"baker"
+],
+"cw": [
+"alchemist's servant",
+"goose herder"
+],
+"cm": [
+"gravedigger",
+"cup-bearer"
+]
+},
+"cloudcuckoolander": {
+"mw": [
+"fortune teller",
+"rice planter"
+],
+"mm": [
+"gardener",
+"chain-gang thrall"
+],
+"cw": [
+"potter",
+"messenger"
+],
+"cm": [
+"shepherd",
+"court jester"
+]
+},
+"consummate professional": {
+"mw": [
+"lady's maid",
+"pearl diver"
+],
+"mm": [
+"butler",
+"blacksmith"
+],
+"cw": [
+"palace cook",
+"bodyguard"
+],
+"cm": [
+"surgeon",
+"stonemason"
+]
+},
+"control freak": {
+"mw": [
+"housekeeper",
+"quarry thrall"
+],
+"mm": [
+"steward",
+"elephant driver"
+],
+"cw": [
+"seamstress",
+"stable thrall"
+],
+"cm": [
+"palace cook",
+"road builder"
+]
+},
+"cool guy/girl": {
+"mw": [
+"acrobat",
+"tavern thrall"
+],
+"mm": [
+"chariot racer",
+"kitchen thrall"
+],
+"cw": [
+"horse trainer",
+"palace dancer"
+],
+"cm": [
+"pearl diver",
+"gladiator"
+]
+},
+"country soul": {
+"mw": [
+"field thrall",
+"lady's maid"
+],
+"mm": [
+"cowherd",
+"lamplighter"
+],
+"cw": [
+"dairymaid",
+"war thrall"
+],
+"cm": [
+"vineyard thrall",
+"doorkeeper"
+]
+},
+"coward": {
+"mw": [
+"food taster",
+"chambermaid"
+],
+"mm": [
+"war thrall",
+"scribe"
+],
+"cw": [
+"dragon keeper",
+"candle maker"
+],
+"cm": [
+"pit fighter",
+"cup-bearer"
+]
+},
+"crusader": {
+"mw": [
+"temple servant",
+"gladiator"
+],
+"mm": [
+"stonemason",
+"war thrall"
+],
+"cw": [
+"nurse",
+"chain-gang thrall"
+],
+"cm": [
+"bell ringer",
+"mine thrall"
+]
+},
+"crybaby": {
+"mw": [
+"kitchen thrall",
+"gladiator"
+],
+"mm": [
+"shepherd",
+"quarry thrall"
+],
+"cw": [
+"nursemaid",
+"palace singer"
+],
+"cm": [
+"laundry thrall",
+"war thrall"
+]
+},
+"curmudgeon": {
+"mw": [
+"palace cook",
+"weaver"
+],
+"mm": [
+"gardener",
+"road builder"
+],
+"cw": [
+"housekeeper",
+"salt thrall"
+],
+"cm": [
+"cobbler",
+"stable thrall"
+]
+},
+"cynic": {
+"mw": [
+"scribe",
+"tavern thrall"
+],
+"mm": [
+"gravedigger",
+"court jester"
+],
+"cw": [
+"mine thrall",
+"temple servant"
+],
+"cm": [
+"interpreter",
+"tomb builder"
+]
+},
+"daddy": {
+"mm": [
+"blacksmith",
+"field thrall"
+],
+"cm": [
+"bodyguard",
+"baker"
+]
+},
+"dandere": {
+"mw": [
+"weaver",
+"stable thrall"
+],
+"mm": [
+"librarian",
+"quarry thrall"
+],
+"cw": [
+"house thrall",
+"harp player"
+],
+"cm": [
+"potter",
+"messenger"
+]
+},
+"deadpan snarker": {
+"mw": [
+"lady's maid",
+"mine thrall"
+],
+"mm": [
+"butler",
+"galley rower"
+],
+"cw": [
+"laundress",
+"food taster"
+],
+"cm": [
+"scribe",
+"swineherd"
+]
+},
+"death seeker": {
+"mw": [
+"beast fighter",
+"nurse"
+],
+"mm": [
+"mine thrall",
+"food taster"
+],
+"cw": [
+"war thrall",
+"pearl diver"
+],
+"cm": [
+"gladiator",
+"gravedigger"
+]
+},
+"delinquent": {
+"mw": [
+"chain-gang thrall",
+"chambermaid"
+],
+"mm": [
+"dock thrall",
+"stable thrall"
+],
+"cw": [
+"pit fighter",
+"kitchen thrall"
+],
+"cm": [
+"quarry thrall",
+"temple servant"
+]
+},
+"deredere": {
+"mw": [
+"tavern thrall",
+"field thrall"
+],
+"mm": [
+"baker",
+"litter bearer"
+],
+"cw": [
+"dairymaid",
+"palace dancer"
+],
+"cm": [
+"bath attendant",
+"shepherd"
+]
+},
+"disciplinarian": {
+"mw": [
+"overseer",
+"nursemaid"
+],
+"mm": [
+"war thrall",
+"tutor"
+],
+"cw": [
+"dance teacher",
+"army porter"
+],
+"cm": [
+"rowing drummer",
+"palace cook"
+]
+},
+"doormat": {
+"mw": [
+"house thrall",
+"field thrall"
+],
+"mm": [
+"valet",
+"water carrier"
+],
+"cw": [
+"laundress",
+"army porter"
+],
+"cm": [
+"kitchen thrall",
+"scribe"
+]
+},
+"drunkard": {
+"mw": [
+"tavern thrall",
+"wine presser"
+],
+"mm": [
+"brewer",
+"galley rower"
+],
+"cw": [
+"vineyard thrall",
+"gladiator"
+],
+"cm": [
+"cup-bearer",
+"gravedigger"
+]
+},
+"dumb muscle": {
+"mw": [
+"quarry thrall",
+"bodyguard"
+],
+"mm": [
+"litter bearer",
+"miller"
+],
+"cw": [
+"pit fighter",
+"water carrier"
+],
+"cm": [
+"dock thrall",
+"strongman"
+]
+},
+"earnest rookie": {
+"mw": [
+"stable thrall",
+"seamstress"
+],
+"mm": [
+"messenger",
+"blacksmith"
+],
+"cw": [
+"kitchen thrall",
+"acrobat"
+],
+"cm": [
+"road builder",
+"scribe"
+]
+},
+"empty one": {
+"mw": [
+"wizard's servant",
+"harp player"
+],
+"mm": [
+"gravedigger",
+"actor"
+],
+"cw": [
+"lady's maid",
+"butcher"
+],
+"cm": [
+"war thrall",
+"doorkeeper"
+]
+},
+"envious one": {
+"mw": [
+"lady's maid",
+"palace dancer"
+],
+"mm": [
+"house thrall",
+"goldsmith"
+],
+"cw": [
+"seamstress",
+"field thrall"
+],
+"cm": [
+"cup-bearer",
+"chariot racer"
+]
+},
+"femme fatale": {
+"mw": [
+"palace dancer",
+"alchemist's servant"
+],
+"cw": [
+"palace singer",
+"food taster"
+]
+},
+"flatterer": {
+"mw": [
+"hairdresser",
+"house thrall"
+],
+"mm": [
+"valet",
+"chain-gang thrall"
+],
+"cw": [
+"fan bearer",
+"tavern thrall"
+],
+"cm": [
+"court poet",
+"steward"
+]
+},
+"foodie": {
+"mw": [
+"palace cook",
+"salt thrall"
+],
+"mm": [
+"food taster",
+"field thrall"
+],
+"cw": [
+"baker",
+"mine thrall"
+],
+"cm": [
+"ship's cook",
+"fishing thrall"
+]
+},
+"free spirit": {
+"mw": [
+"goose herder",
+"acrobat"
+],
+"mm": [
+"galley rower",
+"lute player"
+],
+"cw": [
+"palace dancer",
+"messenger"
+],
+"cm": [
+"horse trainer",
+"chain-gang thrall"
+]
+},
+"freeloader": {
+"mw": [
+"kitchen thrall",
+"fan bearer"
+],
+"mm": [
+"tavern thrall",
+"road builder"
+],
+"cw": [
+"house thrall",
+"vineyard thrall"
+],
+"cm": [
+"court jester",
+"litter bearer"
+]
+},
+"gambler": {
+"mw": [
+"pit fighter",
+"chambermaid"
+],
+"mm": [
+"chariot racer",
+"dock thrall"
+],
+"cw": [
+"tavern thrall",
+"pearl diver"
+],
+"cm": [
+"horse trainer",
+"bookkeeper"
+]
+},
+"genius": {
+"mw": [
+"alchemist's servant",
+"laundress"
+],
+"mm": [
+"tutor",
+"quarry thrall"
+],
+"cw": [
+"bookkeeper",
+"glassblower"
+],
+"cm": [
+"shipbuilder",
+"kitchen thrall"
+]
+},
+"genki": {
+"mw": [
+"messenger",
+"rice planter"
+],
+"mm": [
+"acrobat",
+"water carrier"
+],
+"cw": [
+"stable thrall",
+"tavern thrall"
+],
+"cm": [
+"galley rower",
+"drummer"
+]
+},
+"gentle giant": {
+"mw": [
+"quarry thrall",
+"nursemaid"
+],
+"mm": [
+"war thrall",
+"potter"
+],
+"cw": [
+"blacksmith",
+"goose herder"
+],
+"cm": [
+"litter bearer",
+"gardener"
+]
+},
+"gentleman": {
+"mm": [
+"butler",
+"pit fighter"
+],
+"cm": [
+"valet",
+"mine thrall"
+]
+},
+"glutton": {
+"mw": [
+"kitchen thrall",
+"road builder"
+],
+"mm": [
+"baker",
+"chain-gang thrall"
+],
+"cw": [
+"dairymaid",
+"food taster"
+],
+"cm": [
+"swineherd",
+"galley rower"
+]
+},
+"grump": {
+"mw": [
+"laundress",
+"stable thrall"
+],
+"mm": [
+"cobbler",
+"field thrall"
+],
+"cw": [
+"palace cook",
+"charcoal burner"
+],
+"cm": [
+"doorkeeper",
+"miller"
+]
+},
+"gyaru": {
+"mw": [
+"hairdresser",
+"field thrall"
+],
+"cw": [
+"dyer",
+"palace dancer"
+]
+},
+"hajidere": {
+"mw": [
+"bath attendant",
+"blacksmith"
+],
+"mm": [
+"valet",
+"quarry thrall"
+],
+"cw": [
+"palace singer",
+"kitchen thrall"
+],
+"cm": [
+"palace dancer",
+"scribe"
+]
+},
+"haunted veteran": {
+"mw": [
+"war thrall",
+"goose herder"
+],
+"mm": [
+"gladiator",
+"bell ringer"
+],
+"cw": [
+"nurse",
+"galley rower"
+],
+"cm": [
+"army porter",
+"gardener"
+]
+},
+"heartless sellsword": {
+"mw": [
+"gladiator",
+"salt thrall"
+],
+"mm": [
+"bodyguard",
+"mine thrall"
+],
+"cw": [
+"war thrall",
+"tavern thrall"
+],
+"cm": [
+"pit fighter",
+"butcher"
+]
+},
+"hero worshipper": {
+"mw": [
+"arena sweeper",
+"house thrall"
+],
+"mm": [
+"stable thrall",
+"storyteller"
+],
+"cw": [
+"war thrall",
+"seamstress"
+],
+"cm": [
+"blacksmith",
+"cup-bearer"
+]
+},
+"himbo": {
+"mm": [
+"gladiator",
+"bath attendant"
+],
+"cm": [
+"woodcutter",
+"palace dancer"
+]
+},
+"himedere": {
+"mw": [
+"lady's maid",
+"swineherd"
+],
+"cw": [
+"kitchen thrall",
+"palace dancer"
+]
+},
+"hinedere": {
+"mw": [
+"house thrall",
+"nurse"
+],
+"mm": [
+"scribe",
+"dock thrall"
+],
+"cw": [
+"librarian",
+"quarry thrall"
+],
+"cm": [
+"tutor",
+"salt thrall"
+]
+},
+"honor-bound": {
+"mw": [
+"bodyguard",
+"goatherd"
+],
+"mm": [
+"gladiator",
+"messenger"
+],
+"cw": [
+"doorkeeper",
+"field thrall"
+],
+"cm": [
+"galley rower",
+"steward"
+]
+},
+"hot-blooded": {
+"mw": [
+"pit fighter",
+"baker"
+],
+"mm": [
+"chain-gang thrall",
+"blacksmith"
+],
+"cw": [
+"galley rower",
+"palace dancer"
+],
+"cm": [
+"chariot racer",
+"quarry thrall"
+]
+},
+"hothead": {
+"mw": [
+"blacksmith",
+"bath attendant"
+],
+"mm": [
+"palace cook",
+"war thrall"
+],
+"cw": [
+"stable thrall",
+"weaver"
+],
+"cm": [
+"dock thrall",
+"house thrall"
+]
+},
+"ice queen/king": {
+"mw": [
+"palace dancer",
+"mine thrall"
+],
+"mm": [
+"cup-bearer",
+"stonemason"
+],
+"cw": [
+"harp player",
+"housekeeper"
+],
+"cm": [
+"surgeon",
+"falconer"
+]
+},
+"idealist": {
+"mw": [
+"nurse",
+"chain-gang thrall"
+],
+"mm": [
+"tutor",
+"mine thrall"
+],
+"cw": [
+"field thrall",
+"scribe"
+],
+"cm": [
+"temple servant",
+"pit fighter"
+]
+},
+"innocent": {
+"mw": [
+"dairymaid",
+"temple servant"
+],
+"mm": [
+"shepherd",
+"tavern thrall"
+],
+"cw": [
+"fan bearer",
+"goose herder"
+],
+"cm": [
+"house thrall",
+"war thrall"
+]
+},
+"inudere": {
+"mw": [
+"lady's maid",
+"stable thrall"
+],
+"mm": [
+"hound keeper",
+"bodyguard"
+],
+"cw": [
+"messenger",
+"kitchen thrall"
+],
+"cm": [
+"valet",
+"field thrall"
+]
+},
+"jaded": {
+"mw": [
+"palace dancer",
+"salt thrall"
+],
+"mm": [
+"court musician",
+"gravedigger"
+],
+"cw": [
+"food taster",
+"gladiator"
+],
+"cm": [
+"wizard's servant",
+"galley rower"
+]
+},
+"jerk": {
+"mw": [
+"kitchen thrall",
+"scribe"
+],
+"mm": [
+"pit fighter",
+"steward"
+],
+"cw": [
+"dyer",
+"horse trainer"
+],
+"cm": [
+"stable thrall",
+"tutor"
+]
+},
+"joker": {
+"mw": [
+"court jester",
+"mine thrall"
+],
+"mm": [
+"galley rower",
+"cup-bearer"
+],
+"cw": [
+"tavern thrall",
+"gravedigger"
+],
+"cm": [
+"chain-gang thrall",
+"actor"
+]
+},
+"kamidere": {
+"mw": [
+"temple dancer",
+"house thrall"
+],
+"mm": [
+"gladiator",
+"laundry thrall"
+],
+"cw": [
+"oracle",
+"quarry thrall"
+],
+"cm": [
+"court poet",
+"swineherd"
+]
+},
+"kanedere": {
+"mw": [
+"bookkeeper",
+"palace dancer"
+],
+"mm": [
+"goldsmith",
+"mine thrall"
+],
+"cw": [
+"pearl diver",
+"tavern thrall"
+],
+"cm": [
+"steward",
+"pit fighter"
+]
+},
+"kekkondere": {
+"mw": [
+"seamstress",
+"field thrall"
+],
+"mm": [
+"baker",
+"carpenter"
+],
+"cw": [
+"nursemaid",
+"house thrall"
+],
+"cm": [
+"gardener",
+"blacksmith"
+]
+},
+"klutz": {
+"mw": [
+"chambermaid",
+"potter"
+],
+"mm": [
+"kitchen thrall",
+"acrobat"
+],
+"cw": [
+"alchemist's servant",
+"stable thrall"
+],
+"cm": [
+"litter bearer",
+"glassblower"
+]
+},
+"knight in shining armor": {
+"mw": [
+"war thrall",
+"laundress"
+],
+"mm": [
+"stable thrall",
+"librarian"
+],
+"cw": [
+"bodyguard",
+"field thrall"
+],
+"cm": [
+"gladiator",
+"woodcutter"
+]
+},
+"knight templar": {
+"mw": [
+"overseer",
+"nurse"
+],
+"mm": [
+"temple servant",
+"war thrall"
+],
+"cw": [
+"scribe",
+"pit fighter"
+],
+"cm": [
+"doorkeeper",
+"quarry thrall"
+]
+},
+"know-it-all": {
+"mw": [
+"librarian",
+"kitchen thrall"
+],
+"mm": [
+"interpreter",
+"shipbuilder"
+],
+"cw": [
+"tutor",
+"rice planter"
+],
+"cm": [
+"scribe",
+"chain-gang thrall"
+]
+},
+"kuudere": {
+"mw": [
+"house thrall",
+"beast fighter"
+],
+"mm": [
+"cobbler",
+"stable thrall"
+],
+"cw": [
+"surgeon",
+"weaver"
+],
+"cm": [
+"blacksmith",
+"bath attendant"
+]
+},
+"laid-back": {
+"mw": [
+"goatherd",
+"bath attendant"
+],
+"mm": [
+"fishing thrall",
+"messenger"
+],
+"cw": [
+"elephant driver",
+"field thrall"
+],
+"cm": [
+"lute player",
+"mine thrall"
+]
+},
+"lecher": {
+"mw": [
+"bath attendant",
+"dock thrall"
+],
+"mm": [
+"tavern thrall",
+"temple servant"
+],
+"cw": [
+"laundress",
+"sculptor"
+],
+"cm": [
+"palace painter",
+"litter bearer"
+]
+},
+"lone wolf": {
+"mw": [
+"charcoal burner",
+"pit fighter"
+],
+"mm": [
+"shepherd",
+"galley rower"
+],
+"cw": [
+"messenger",
+"chain-gang thrall"
+],
+"cm": [
+"bodyguard",
+"salt thrall"
+]
+},
+"loose cannon": {
+"mw": [
+"war thrall",
+"palace cook"
+],
+"mm": [
+"alchemist's servant",
+"stable thrall"
+],
+"cw": [
+"chariot racer",
+"kitchen thrall"
+],
+"cm": [
+"mine thrall",
+"court jester"
+]
+},
+"loyal retainer": {
+"mw": [
+"lady's maid",
+"bodyguard"
+],
+"mm": [
+"butler",
+"war thrall"
+],
+"cw": [
+"housekeeper",
+"nurse"
+],
+"cm": [
+"valet",
+"falconer"
+]
+},
+"lusty": {
+"mw": [
+"wine presser",
+"palace dancer"
+],
+"mm": [
+"ship's cook",
+"wrestler"
+],
+"cw": [
+"tavern thrall",
+"drummer"
+],
+"cm": [
+"vineyard thrall",
+"quarry thrall"
+]
+},
+"mad scientist": {
+"mw": [
+"alchemist's servant",
+"dairymaid"
+],
+"mm": [
+"glassblower",
+"gravedigger"
+],
+"cw": [
+"wizard's servant",
+"palace cook"
+],
+"cm": [
+"blacksmith",
+"mine thrall"
+]
+},
+"manipulator": {
+"mw": [
+"house thrall",
+"interpreter"
+],
+"mm": [
+"steward",
+"horse trainer"
+],
+"cw": [
+"lady's maid",
+"fortune teller"
+],
+"cm": [
+"cup-bearer",
+"chain-gang thrall"
+]
+},
+"masochist": {
+"mw": [
+"quarry thrall",
+"house thrall"
+],
+"mm": [
+"pit fighter",
+"temple servant"
+],
+"cw": [
+"salt thrall",
+"acrobat"
+],
+"cm": [
+"galley rower",
+"charcoal burner"
+]
+},
+"mercenary professional": {
+"mw": [
+"bodyguard",
+"bookkeeper"
+],
+"mm": [
+"gladiator",
+"shipbuilder"
+],
+"cw": [
+"war thrall",
+"hairdresser"
+],
+"cm": [
+"interpreter",
+"pit fighter"
+]
+},
+"miser": {
+"mw": [
+"candle maker",
+"kitchen thrall"
+],
+"mm": [
+"bookkeeper",
+"salt thrall"
+],
+"cw": [
+"housekeeper",
+"mine thrall"
+],
+"cm": [
+"goldsmith",
+"miller"
+]
+},
+"mood swinger": {
+"mw": [
+"actress",
+"stable thrall"
+],
+"mm": [
+"palace singer",
+"chain-gang thrall"
+],
+"cw": [
+"palace dancer",
+"baker"
+],
+"cm": [
+"palace cook",
+"drummer"
+]
+},
+"mysterious": {
+"mw": [
+"fortune teller",
+"pearl diver"
+],
+"mm": [
+"wizard's servant",
+"stable thrall"
+],
+"cw": [
+"temple dancer",
+"messenger"
+],
+"cm": [
+"interpreter",
+"tomb builder"
+]
+},
+"narcissist": {
+"mw": [
+"palace dancer",
+"charcoal burner"
+],
+"mm": [
+"gladiator",
+"cup-bearer"
+],
+"cw": [
+"actress",
+"laundress"
+],
+"cm": [
+"palace singer",
+"swineherd"
+]
+},
+"nemuidere": {
+"mw": [
+"goose herder",
+"chambermaid"
+],
+"mm": [
+"doorkeeper",
+"field thrall"
+],
+"cw": [
+"shepherdess",
+"kitchen thrall"
+],
+"cm": [
+"lamplighter",
+"fishing thrall"
+]
+},
+"nerd": {
+"mw": [
+"librarian",
+"dragon keeper"
+],
+"mm": [
+"scribe",
+"vineyard thrall"
+],
+"cw": [
+"astrologer",
+"house thrall"
+],
+"cm": [
+"alchemist's servant",
+"quarry thrall"
+]
+},
+"nervous wreck": {
+"mw": [
+"food taster",
+"seamstress"
+],
+"mm": [
+"mine thrall",
+"barber"
+],
+"cw": [
+"glassblower",
+"war thrall"
+],
+"cm": [
+"beast keeper",
+"house thrall"
+]
+},
+"nice guy/girl": {
+"mw": [
+"nurse",
+"field thrall"
+],
+"mm": [
+"carpenter",
+"tavern thrall"
+],
+"cw": [
+"water carrier",
+"seamstress"
+],
+"cm": [
+"kitchen thrall",
+"elephant driver"
+]
+},
+"obsessive": {
+"mw": [
+"embroiderer",
+"dragon keeper"
+],
+"mm": [
+"swordsmith",
+"gardener"
+],
+"cw": [
+"palace dancer",
+"scribe"
+],
+"cm": [
+"sculptor",
+"mine thrall"
+]
+},
+"ojou-sama": {
+"mw": [
+"house thrall",
+"stable thrall"
+],
+"cw": [
+"fan bearer",
+"field thrall"
+]
+},
+"old hand": {
+"mw": [
+"galley rower",
+"weaver"
+],
+"mm": [
+"quarry thrall",
+"ship's cook"
+],
+"cw": [
+"gladiator",
+"midwife"
+],
+"cm": [
+"war thrall",
+"carpenter"
+]
+},
+"onee-san": {
+"mw": [
+"bath attendant",
+"chariot racer"
+],
+"cw": [
+"dance teacher",
+"tavern thrall"
+]
+},
+"opportunist": {
+"mw": [
+"tavern thrall",
+"war thrall"
+],
+"mm": [
+"interpreter",
+"dock thrall"
+],
+"cw": [
+"house thrall",
+"pearl diver"
+],
+"cm": [
+"valet",
+"chain-gang thrall"
+]
+},
+"outsider": {
+"mw": [
+"interpreter",
+"palace cook"
+],
+"mm": [
+"elephant driver",
+"tutor"
+],
+"cw": [
+"wizard's servant",
+"silk weaver"
+],
+"cm": [
+"house thrall",
+"beast fighter"
+]
+},
+"paper tiger": {
+"mw": [
+"overseer",
+"dairymaid"
+],
+"mm": [
+"gladiator",
+"tailor"
+],
+"cw": [
+"pit fighter",
+"candle maker"
+],
+"cm": [
+"doorkeeper",
+"kitchen thrall"
+]
+},
+"paranoid": {
+"mw": [
+"food taster",
+"mine thrall"
+],
+"mm": [
+"bodyguard",
+"scribe"
+],
+"cw": [
+"chambermaid",
+"chain-gang thrall"
+],
+"cm": [
+"locksmith",
+"hound keeper"
+]
+},
+"penitent": {
+"mw": [
+"temple servant",
+"pit fighter"
+],
+"mm": [
+"overseer",
+"gravedigger"
+],
+"cw": [
+"nurse",
+"quarry thrall"
+],
+"cm": [
+"galley rower",
+"baker"
+]
+},
+"perfectionist": {
+"mw": [
+"embroiderer",
+"palace cook"
+],
+"mm": [
+"stonemason",
+"valet"
+],
+"cw": [
+"palace dancer",
+"potter"
+],
+"cm": [
+"swordsmith",
+"court musician"
+]
+},
+"proud warrior": {
+"mw": [
+"gladiator",
+"dance teacher"
+],
+"mm": [
+"war thrall",
+"house thrall"
+],
+"cw": [
+"beast fighter",
+"water carrier"
+],
+"cm": [
+"wrestler",
+"shepherd"
+]
+},
+"psycho": {
+"mw": [
+"butcher",
+"palace dancer"
+],
+"mm": [
+"pit fighter",
+"candle maker"
+],
+"cw": [
+"beast keeper",
+"chambermaid"
+],
+"cm": [
+"surgeon",
+"chain-gang thrall"
+]
+},
+"queen bee": {
+"mw": [
+"housekeeper",
+"quarry thrall"
+],
+"cw": [
+"lady's maid",
+"laundress"
+]
+},
+"recluse": {
+"mw": [
+"weaver",
+"charcoal burner"
+],
+"mm": [
+"librarian",
+"stable thrall"
+],
+"cw": [
+"scribe",
+"salt thrall"
+],
+"cm": [
+"cobbler",
+"beast keeper"
+]
+},
+"reformed villain": {
+"mw": [
+"overseer",
+"nursemaid"
+],
+"mm": [
+"chain-gang thrall",
+"temple servant"
+],
+"cw": [
+"pit fighter",
+"midwife"
+],
+"cm": [
+"war thrall",
+"gardener"
+]
+},
+"reluctant hero": {
+"mw": [
+"gardener",
+"galley rower"
+],
+"mm": [
+"field thrall",
+"gladiator"
+],
+"cw": [
+"baker",
+"mine thrall"
+],
+"cm": [
+"miller",
+"bodyguard"
+]
+},
+"rival": {
+"mw": [
+"chariot racer",
+"weaver"
+],
+"mm": [
+"wrestler",
+"palace cook"
+],
+"cw": [
+"palace dancer",
+"gladiator"
+],
+"cm": [
+"galley rower",
+"swordsmith"
+]
+},
+"rogue": {
+"mw": [
+"house thrall",
+"dock thrall"
+],
+"mm": [
+"kitchen thrall",
+"acrobat"
+],
+"cw": [
+"tavern thrall",
+"chain-gang thrall"
+],
+"cm": [
+"valet",
+"vineyard thrall"
+]
+},
+"rookie": {
+"mw": [
+"kitchen thrall",
+"messenger"
+],
+"mm": [
+"field thrall",
+"beast keeper"
+],
+"cw": [
+"stable thrall",
+"chambermaid"
+],
+"cm": [
+"quarry thrall",
+"lamplighter"
+]
+},
+"ruthless pragmatist": {
+"mw": [
+"mine thrall",
+"surgeon"
+],
+"mm": [
+"overseer",
+"ship's cook"
+],
+"cw": [
+"butcher",
+"war thrall"
+],
+"cm": [
+"galley rower",
+"bookkeeper"
+]
+},
+"sadist": {
+"mw": [
+"overseer",
+"palace cook"
+],
+"mm": [
+"barber",
+"pit fighter"
+],
+"cw": [
+"dance teacher",
+"stable thrall"
+],
+"cm": [
+"tailor",
+"beast keeper"
+]
+},
+"saint": {
+"mw": [
+"nurse",
+"salt thrall"
+],
+"mm": [
+"temple servant",
+"baker"
+],
+"cw": [
+"midwife",
+"mine thrall"
+],
+"cm": [
+"water carrier",
+"shepherd"
+]
+},
+"scary softie": {
+"mw": [
+"pit fighter",
+"goose herder"
+],
+"mm": [
+"blacksmith",
+"shepherd"
+],
+"cw": [
+"butcher",
+"nursemaid"
+],
+"cm": [
+"bodyguard",
+"kitchen thrall"
+]
+},
+"schemer": {
+"mw": [
+"lady's maid",
+"chain-gang thrall"
+],
+"mm": [
+"steward",
+"quarry thrall"
+],
+"cw": [
+"scribe",
+"tavern thrall"
+],
+"cm": [
+"tutor",
+"war thrall"
+]
+},
+"secret pervert": {
+"mw": [
+"librarian",
+"bath attendant"
+],
+"mm": [
+"butler",
+"sculptor"
+],
+"cw": [
+"temple servant",
+"laundress"
+],
+"cm": [
+"scribe",
+"stable thrall"
+]
+},
+"shameless flirt": {
+"mw": [
+"tavern thrall",
+"stable thrall"
+],
+"mm": [
+"cup-bearer",
+"galley rower"
+],
+"cw": [
+"palace dancer",
+"vineyard thrall"
+],
+"cm": [
+"barber",
+"dock thrall"
+]
+},
+"showman": {
+"mw": [
+"gladiator",
+"fortune teller"
+],
+"mm": [
+"actor",
+"quarry thrall"
+],
+"cw": [
+"acrobat",
+"kitchen thrall"
+],
+"cm": [
+"fire eater",
+"pit fighter"
+]
+},
+"shrinking violet": {
+"mw": [
+"chambermaid",
+"embroiderer"
+],
+"mm": [
+"lamplighter",
+"field thrall"
+],
+"cw": [
+"palace singer",
+"dairymaid"
+],
+"cm": [
+"scribe",
+"charcoal burner"
+]
+},
+"shundere": {
+"mw": [
+"laundress",
+"harp player"
+],
+"mm": [
+"gravedigger",
+"house thrall"
+],
+"cw": [
+"kitchen thrall",
+"salt thrall"
+],
+"cm": [
+"bell ringer",
+"stable thrall"
+]
+},
+"silent protector": {
+"mw": [
+"bodyguard",
+"lamplighter"
+],
+"mm": [
+"doorkeeper",
+"quarry thrall"
+],
+"cw": [
+"nursemaid",
+"pit fighter"
+],
+"cm": [
+"litter bearer",
+"shepherd"
+]
+},
+"slacker": {
+"mw": [
+"fan bearer",
+"rice planter"
+],
+"mm": [
+"mine thrall",
+"tavern thrall"
+],
+"cw": [
+"house thrall",
+"road builder"
+],
+"cm": [
+"doorkeeper",
+"field thrall"
+]
+},
+"smooth talker": {
+"mw": [
+"interpreter",
+"mine thrall"
+],
+"mm": [
+"barber",
+"chain-gang thrall"
+],
+"cw": [
+"storyteller",
+"house thrall"
+],
+"cm": [
+"steward",
+"tavern thrall"
+]
+},
+"smug": {
+"mw": [
+"scribe",
+"acrobat"
+],
+"mm": [
+"valet",
+"chariot racer"
+],
+"cw": [
+"astrologer",
+"stable thrall"
+],
+"cm": [
+"tutor",
+"brickmaker"
+]
+},
+"smug tease": {
+"mw": [
+"bath attendant",
+"pit fighter"
+],
+"mm": [
+"court jester",
+"blacksmith"
+],
+"cw": [
+"palace dancer",
+"food taster"
+],
+"cm": [
+"lute player",
+"house thrall"
+]
+},
+"snob": {
+"mw": [
+"lady's maid",
+"brickmaker"
+],
+"mm": [
+"butler",
+"tanner"
+],
+"cw": [
+"housekeeper",
+"swineherd"
+],
+"cm": [
+"tailor",
+"charcoal burner"
+]
+},
+"soft-hearted sellsword": {
+"mw": [
+"war thrall",
+"kitchen thrall"
+],
+"mm": [
+"bodyguard",
+"goatherd"
+],
+"cw": [
+"gladiator",
+"water carrier"
+],
+"cm": [
+"pit fighter",
+"carpenter"
+]
+},
+"sourpuss": {
+"mw": [
+"dyer",
+"tavern thrall"
+],
+"mm": [
+"food taster",
+"quarry thrall"
+],
+"cw": [
+"laundress",
+"court musician"
+],
+"cm": [
+"tanner",
+"house thrall"
+]
+},
+"spendthrift": {
+"mw": [
+"tavern thrall",
+"pearl diver"
+],
+"mm": [
+"goldsmith",
+"ship's cook"
+],
+"cw": [
+"seamstress",
+"dock thrall"
+],
+"cm": [
+"chariot racer",
+"steward"
+]
+},
+"spoiled rich": {
+"mw": [
+"laundress",
+"field thrall"
+],
+"mm": [
+"kitchen thrall",
+"court poet"
+],
+"cw": [
+"mine thrall",
+"lady's maid"
+],
+"cm": [
+"stable thrall",
+"cup-bearer"
+]
+},
+"stepford smiler": {
+"mw": [
+"palace dancer",
+"house thrall"
+],
+"mm": [
+"butler",
+"salt thrall"
+],
+"cw": [
+"fan bearer",
+"nurse"
+],
+"cm": [
+"court jester",
+"field thrall"
+]
+},
+"superstitious": {
+"mw": [
+"fishing thrall",
+"temple servant"
+],
+"mm": [
+"mine thrall",
+"chariot racer"
+],
+"cw": [
+"midwife",
+"galley rower"
+],
+"cm": [
+"tomb builder",
+"stable thrall"
+]
+},
+"sweetheart": {
+"mw": [
+"nursemaid",
+"baker"
+],
+"mm": [
+"gardener",
+"war thrall"
+],
+"cw": [
+"nurse",
+"kitchen thrall"
+],
+"cm": [
+"cowherd",
+"chain-gang thrall"
+]
+},
+"team mom/dad": {
+"mw": [
+"palace cook",
+"field thrall"
+],
+"mm": [
+"ship's cook",
+"quarry thrall"
+],
+"cw": [
+"housekeeper",
+"chain-gang thrall"
+],
+"cm": [
+"cobbler",
+"beast keeper"
+]
+},
+"tease": {
+"mw": [
+"stable thrall",
+"palace singer"
+],
+"mm": [
+"barber",
+"galley rower"
+],
+"cw": [
+"hairdresser",
+"vineyard thrall"
+],
+"cm": [
+"tavern thrall",
+"wrestler"
+]
+},
+"the reliable one": {
+"mw": [
+"house thrall",
+"elephant driver"
+],
+"mm": [
+"carpenter",
+"army porter"
+],
+"cw": [
+"midwife",
+"field thrall"
+],
+"cm": [
+"blacksmith",
+"galley rower"
+]
+},
+"the stoic": {
+"mw": [
+"quarry thrall",
+"lady's maid"
+],
+"mm": [
+"gladiator",
+"rice planter"
+],
+"cw": [
+"mine thrall",
+"weaver"
+],
+"cm": [
+"woodcutter",
+"butler"
+]
+},
+"thrill-seeker": {
+"mw": [
+"acrobat",
+"food taster"
+],
+"mm": [
+"beast fighter",
+"pearl diver"
+],
+"cw": [
+"dragon keeper",
+"chariot racer"
+],
+"cm": [
+"war thrall",
+"messenger"
+]
+},
+"tomboy": {
+"mw": [
+"stable thrall",
+"palace dancer"
+],
+"cw": [
+"dock thrall",
+"chambermaid"
+]
+},
+"tough survivor": {
+"mw": [
+"salt thrall",
+"gladiator"
+],
+"mm": [
+"mine thrall",
+"woodcutter"
+],
+"cw": [
+"galley rower",
+"field thrall"
+],
+"cm": [
+"chain-gang thrall",
+"tanner"
+]
+},
+"trickster": {
+"mw": [
+"court jester",
+"house thrall"
+],
+"mm": [
+"kitchen thrall",
+"messenger"
+],
+"cw": [
+"wizard's servant",
+"stable thrall"
+],
+"cm": [
+"acrobat",
+"scribe"
+]
+},
+"tsundere": {
+"mw": [
+"nurse",
+"blacksmith"
+],
+"mm": [
+"bodyguard",
+"kitchen thrall"
+],
+"cw": [
+"lady's maid",
+"pit fighter"
+],
+"cm": [
+"tailor",
+"galley rower"
+]
+},
+"two-faced": {
+"mw": [
+"house thrall",
+"actress"
+],
+"mm": [
+"valet",
+"overseer"
+],
+"cw": [
+"hairdresser",
+"scribe"
+],
+"cm": [
+"interpreter",
+"cup-bearer"
+]
+},
+"vengeful": {
+"mw": [
+"mine thrall",
+"palace dancer"
+],
+"mm": [
+"galley rower",
+"barber"
+],
+"cw": [
+"gladiator",
+"food taster"
+],
+"cm": [
+"quarry thrall",
+"swordsmith"
+]
+},
+"wild barbarian": {
+"mw": [
+"pit fighter",
+"lady's maid"
+],
+"mm": [
+"beast fighter",
+"house thrall"
+],
+"cw": [
+"war thrall",
+"bath attendant"
+],
+"cm": [
+"horse trainer",
+"chain-gang thrall"
+]
+},
+"workaholic": {
+"mw": [
+"laundress",
+"brickmaker"
+],
+"mm": [
+"blacksmith",
+"steward"
+],
+"cw": [
+"kitchen thrall",
+"weaver"
+],
+"cm": [
+"miller",
+"road builder"
+]
+},
+"yamato nadeshiko": {
+"mw": [
+"silk weaver",
+"war thrall"
+],
+"cw": [
+"flower arranger",
+"rice planter"
+]
+},
+"yandere": {
+"mw": [
+"lady's maid",
+"butcher"
+],
+"mm": [
+"bodyguard",
+"gardener"
+],
+"cw": [
+"seamstress",
+"alchemist's servant"
+],
+"cm": [
+"valet",
+"stable thrall"
+]
+},
+"yottadere": {
+"mw": [
+"wine presser",
+"war thrall"
+],
+"mm": [
+"brewer",
+"bodyguard"
+],
+"cw": [
+"tavern thrall",
+"nurse"
+],
+"cm": [
+"vineyard thrall",
+"galley rower"
+]
+},
+"zealot": {
+"mw": [
+"temple servant",
+"mine thrall"
+],
+"mm": [
+"stonemason",
+"gladiator"
+],
+"cw": [
+"candle maker",
+"chain-gang thrall"
+],
+"cm": [
+"bell ringer",
+"field thrall"
+]
+},
+"zen master": {
+"mw": [
+"potter",
+"quarry thrall"
+],
+"mm": [
+"gardener",
+"pit fighter"
+],
+"cw": [
+"rice planter",
+"bath attendant"
+],
+"cm": [
+"water carrier",
+"galley rower"
+]
+},
+"born leader": {
+"mw": [
+"dock thrall",
+"midwife"
+],
+"mm": [
+"road builder",
+"butler"
+],
+"cw": [
+"housekeeper",
+"brickmaker"
+],
+"cm": [
+"rowing drummer",
+"shepherd"
+]
+}
+}

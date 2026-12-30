@@ -28,3 +28,8 @@ C = {
 "Goat with false horn": ("A vain white billy goat with a carved wooden unicorn's horn strapped to its forehead, stabbing with it like a fencer.", "The white goat stands there proudly with its head high, its wooden horn pointing at the sky.", 1.0),
 "Gate with spiral lock": ("A closed double gate of white stone between two posts. Its keyhole is a deep spiral, the shape of a unicorn's horn.", "Both halves of the white stone gate stand wide open between their posts.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Dragonkin with daisies": ('A scarred, strong dragonkin woman with a huge axe, sitting on her travel bag, a wreath of daisies on her horns. She waves shyly.', 'She stands there grinning, the axe over her shoulder and the wreath of daisies still on her horns.', None),
+ "Poacher with a sack": ("A wolfkin man in a hunter's coat, crouching and holding a big sack open behind a carrot, a greedy grin on his face.", 'He sits in his own sack, which is tied shut around his neck, with a sour face and the carrot beside him.', None),
+}

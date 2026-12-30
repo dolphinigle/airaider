@@ -103,6 +103,14 @@ curios:
   holds: [recruit]
   rooms: [Zombie drill yard, "Zombies' dining hall"]
   after: "He grins with half the green paint wiped off his face, a dirty towel over his shoulder."
+  other:
+    sex: woman
+    name: "False zombie"
+    concept: "A beautiful catfolk woman whose green zombie paint is running off, one arm still stretched out stiffly, the other waving to the squad for help."
+    skills:
+    - "whispers that she can stop now, and offers her a better job"
+    - "tells her that the squad will fight its way out with her"
+    after: "She grins with half the green paint wiped off her face, a dirty towel over her shoulder."
 - name: "Clumsy necromancer's helper"
   concept: "An elf man in a black robe, waving a bone wand at a skeleton on a chair, which does not move at all."
   kind: person
@@ -113,6 +121,14 @@ curios:
   rooms: [Field of open graves, "Necromancer's workshop"]
   after: "He sits tied back to back with the skeleton on its chair, his wrists roped and his hair standing on end."
   classic: "necromancer's helper"
+  other:
+    sex: woman
+    name: "Clumsy necromancer's helper"
+    concept: "An elf woman in a black robe, waving a bone wand at a skeleton on a chair, which does not move at all."
+    skills:
+    - "wakes the skeleton for a moment, and it grabs her"
+    - "roars at her until she drops the wand and gives up"
+    after: "She sits tied back to back with the skeleton on its chair, her wrists roped and her hair standing on end."
 - name: Green grave crystal
   concept: "A glowing green crystal as high as a person, growing out of a split gravestone."
   kind: thing

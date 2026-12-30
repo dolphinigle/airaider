@@ -101,6 +101,14 @@ curios:
   rooms: ["Commander's ruined office", "Goblins' armoury"]
   after: She stands laughing in front of the pushed-aside barricade with her army pack on her back.
   classic: last survivor behind a barricade
+  other:
+    sex: man
+    name: "Soldier behind a barricade"
+    concept: "A wolfkin man in a torn soldier's coat, looking over a low barricade of chairs and barrels, the last one still fighting."
+    skills:
+    - "calls out that help has come, and gives him his new orders"
+    - "sings the fort's old marching song, so that he knows his friends have come"
+    after: "He stands laughing in front of the pushed-aside barricade with his army pack on his back."
 - name: Orc with stolen medals
   concept: A proud orc woman with dozens of stolen medals pinned all over her leather armour, sitting on a drum and polishing one more.
   kind: person
@@ -110,6 +118,14 @@ curios:
   holds: [captive]
   rooms: ["Commander's ruined office", Tent-filled courtyard]
   after: She sits on the drum with a sour face, her wrists and ankles tied together with the long coloured ribbons of her medals.
+  other:
+    sex: man
+    name: "Orc with stolen medals"
+    concept: "A proud orc man with dozens of stolen medals pinned all over his leather armour, sitting on a drum and polishing one more."
+    skills:
+    - "holds a solemn ceremony, and he holds out both hands for a medal"
+    - "offers to sew the ribbons on properly, and ties him up with them"
+    after: "He sits on the drum with a sour face, his wrists and ankles tied together with the long coloured ribbons of his medals."
 - name: Burst cannon
   concept: A giant bronze cannon on wooden wheels, its barrel burst open like a flower, the rare blue bronze shining inside.
   kind: thing

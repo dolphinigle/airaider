@@ -104,6 +104,14 @@ curios:
   classic: iron collar and chain
   picture: q260-c1-1
   words: {title: "An elf man in a top hat beside a post with a chain.", before: "a grown, slim elf man with a cool face, long pointed ears and smooth silver hair, in a black top hat and a fine black tailcoat with a red waistcoat, standing beside a thick iron post, from which an open iron collar hangs on a chain. He holds a small glass bottle with a pale blue glowing wisp up to his eye, and a rack with a dozen more such bottles hangs on his arm.", after: "the same man with the same face, hair and tailcoat, standing against the same iron post with a very bored look, the iron collar closed around his neck and its chain fixed to the post, his wrists bound together in front of him with rope, his top hat crushed flat on his head, the rack of bottles gone."}
+  other:
+    sex: woman
+    name: "Soul banker"
+    concept: "An elf woman in a top hat and a fine tailcoat, counting stolen souls in bottles beside a post with a chain."
+    skills:
+    - "creeps up behind her and snaps the iron collar shut"
+    - "orders her to stand at the post at once, and she obeys before she can think"
+    after: "She stands chained to the post by an iron collar, her hands bound and her top hat crushed, looking very bored."
 - name: Servant with a suitcase
   concept: A wolfkin man in a servant's red jacket, sitting on his suitcase, the last glowing word of his contract still on his hand.
   kind: person
@@ -113,6 +121,14 @@ curios:
   holds: [recruit]
   rooms: ["Servants' lane", "Hell's gate"]
   after: He stands with the suitcase on his shoulder and holds up his bare hand with a big laugh.
+  other:
+    sex: woman
+    name: "Servant with a suitcase"
+    concept: "A wolfkin woman in a servant's red jacket, sitting on her suitcase, the last glowing word of her contract still on her hand."
+    skills:
+    - "works out that her hundred years were over yesterday, and the word goes out"
+    - "washes the last word away with holy light"
+    after: "She stands with the suitcase on her shoulder and holds up her bare hand with a big laugh."
 - name: Fountain of liquid gold
   concept: A small fountain with a fat bronze devil spitting a thin stream of liquid gold into a full basin.
   kind: thing

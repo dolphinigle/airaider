@@ -28,3 +28,8 @@ C = {
 "Bramble boar": ("A big boar made of thorny brambles, charging with its head low and its long thorns pointing forward.", "The bramble boar stands there chewing happily, its nose deep in a heap of acorns.", 1.1),
 "Talking tree": ("A broad old tree with a grumpy bearded face in its bark, its two thick branch arms crossed before it.", "The old tree smiles and holds both branch arms high, the way under them open.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Wizard in a trunk": ('An orc woman, a beautiful witch with wild dark curls, locked in a hollow tree trunk, her head and pointed hat looking out at the top and her boots at the bottom.', "The hollow trunk stands wide open. The orc woman with wild dark curls stands before it in a witch's dress and boots, laughing and waving her pointed hat.", 1.4),
+ "Holy wood thief": ('A smug, brawny man with short blond hair and rolled-up sleeves, holding a big saw, sitting on a stack of freshly cut branches that still have coloured ribbons on them.', 'The brawny man with short blond hair and rolled-up sleeves sits on a stack of cut branches with a sour face, his hands roped together, his arms tied to his sides with coloured ribbons.', None),
+}

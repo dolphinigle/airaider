@@ -28,3 +28,8 @@ C = {
 "Medusa with a veil": ("A beautiful woman with living snakes for hair, sitting on a stone chair and lifting her veil. A green ray shoots out of her eyes.", "She sits on the stone chair with a flattered smile, the thick veil hanging down over her eyes again.", 1.3),
 "Stone cows": ("Three big grey stone cows standing side by side, so close together that nobody can squeeze through.", "One stone cow has been moved forward out of the row, with a wide gap between the other two.", 1.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Half-stone man": ("A beautiful woman with a loose chestnut braid, in hunter's clothes, turned to grey stone from her feet up to her chest. She yawns with boredom.", "A beautiful woman with a loose chestnut braid, in hunter's clothes, dances in a ring of stone crumbs, alive from head to foot.", None),
+ "Seller of stone people": ("A wolfkin man, strong and in his prime, in a merchant's fur coat, sitting on the step of a wooden pillory. He ties a price tag to a frightened-looking stone dog.", "The wolfkin man in the merchant's fur coat stands locked in the wooden pillory by his neck and both wrists, with a sour face, the price tag on his ear.", 1.6),
+}

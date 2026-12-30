@@ -102,6 +102,14 @@ curios:
   after: He stands beside the empty barrel in a warm red coat, the helmet under his arm, and beams.
   picture: q002-c1-2
   words: {title: "A wolfkin man in a barrel.", before: "a grown, broad-shouldered furry wolfkin man with a wolf's head and snout, grey-brown fur all over and a grey tail, standing barefoot inside a big wooden barrel that covers him from his chest to his knees and hangs from his furry shoulders by two rope straps. On his head he wears an open steel helmet with two holes for his ears. He hugs himself, shivering, with a miserable look.", after: "the same man with the same wolf's face, fur and tail, standing beside the same barrel, which is now empty, in a long, thick, warm red coat with a fur collar, buttoned up and reaching to his ankles, his steel helmet under one arm, beaming with joy."}
+  other:
+    sex: woman
+    name: "Robbed knight"
+    concept: "A cold wolfkin woman standing in a wooden barrel with rope straps, for the robbers have left her nothing but her helmet and undershirt."
+    skills:
+    - "sews her a warm red coat"
+    - "hands her a red coat and a place in the company"
+    after: "She stands beside the empty barrel in a warm red coat, the helmet under her arm, and beams."
 - name: Highwaywoman
   concept: An elf woman in a black half-mask and a long coat, sitting on a heavy wooden ox yoke and counting stolen rings.
   kind: person
@@ -112,6 +120,14 @@ curios:
   rooms: [Mule cave, Ledge camp]
   after: She kneels there annoyed, her neck and both wrists locked in the ox yoke, the rings on the ground.
   classic: highwayman; wooden yoke
+  other:
+    sex: man
+    name: "Highwayman"
+    concept: "An elf man in a black half-mask and a long coat, sitting on a heavy wooden ox yoke and counting stolen rings."
+    skills:
+    - "catches him with a rope loop, as hunters do"
+    - "roars at him to drop the rings and kneel down"
+    after: "He kneels there annoyed, his neck and both wrists locked in the ox yoke, the rings on the ground."
 - name: Giant eagle's nest
   concept: A huge nest of branches on a flat rock, with three golden eagle feathers in it, each as long as a person.
   kind: thing

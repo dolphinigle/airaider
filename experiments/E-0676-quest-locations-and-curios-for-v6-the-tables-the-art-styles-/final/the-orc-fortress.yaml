@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: [Tusk gatehouse, Tribute cellar]
   after: She stands beside the sack with a hayfork in her hand and a fighting smile.
+  other:
+    sex: man
+    name: "Man who pays no more"
+    concept: "A strong human farmer, a broad man with a short beard, sitting on his last sack of grain with folded arms, for the orcs shall not have it."
+    skills:
+    - "tells him that together they can end the tribute for good"
+    - "buys his grain at a fair price and hires him as well"
+    after: "He stands beside the sack with a hayfork in his hand and a fighting smile."
 - name: Orc captain
   concept: A big orc man in black iron and a long red cape, bending over a table and moving little wooden soldiers.
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: [Smoking tower top, War paint room]
   after: He kneels at the table, rolled up in his own red cape with a rope around it, all his little soldiers fallen over.
   classic: enemy officer
+  other:
+    sex: woman
+    name: "Orc captain"
+    concept: "A tall, strong orc woman in black iron and a long red cape, bending over a table and moving little wooden soldiers."
+    skills:
+    - "barks orders like the Warchief, and she kneels before she looks up"
+    - "beats her in a fair duel, and by orc law she gives herself up"
+    after: "She kneels at the table, rolled up in her own red cape with a rope around it, all her little soldiers fallen over."
 - name: Griffin feather cloak
   concept: A cloak of long golden griffin feathers on a wooden cross, taken from a beaten general.
   kind: thing

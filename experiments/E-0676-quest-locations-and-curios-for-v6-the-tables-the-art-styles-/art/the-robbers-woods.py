@@ -28,3 +28,8 @@ C = {
 "Crook from hollow oak": ("The hollow trunk of a dead oak with a dark knothole low down. A long shepherd's crook darts out of the hole, its hook snatching at ankles.", "A big stone fills the knothole of the hollow trunk, and the crook lies on the ground.", 1.6),
 "Staff fighter on log": ("A huge laughing man standing with his legs apart on a narrow log bridge between two thick posts, a long wooden staff held crosswise in both fists.", "The log bridge between its posts is free. The huge man sits beside it, laughing and rubbing a bump on his head.", 1.5),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Noble outlaw": ("A beautiful elf woman with a long auburn braid, in a noblewoman's torn green velvet jacket and riding trousers, sitting alone and gloomy on a log with a longbow across her knees.", 'She stands at the log in her torn green velvet jacket with a bright smile, one hand on her heart, the bow over her shoulder.', None),
+ "Hare poacher": ('A sly, pretty woman with messy blonde hair under a hat of rabbit fur, in a brown bodice and patched skirt, sitting on the bench of open wooden stocks and tying stolen hares into a bundle.', 'She sits on the bench in her hat of rabbit fur with a sour face, her ankles and wrists locked in the wooden stocks, the bundle of hares beside her.', None),
+}

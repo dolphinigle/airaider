@@ -98,6 +98,14 @@ curios:
   holds: [recruit]
   rooms: [Muddy holy pool, Trampled temple garden]
   after: He stands beside the washtub with a wide smile and his holy staff in his hand, the wet apron thrown over the dishes.
+  other:
+    sex: woman
+    name: "Dishwashing priestess"
+    concept: "A beautiful catfolk priestess with rolled-up sleeves at a washtub, disgusted, behind a mountain of the orcs' dirty dishes."
+    skills:
+    - "prays with her until her courage comes back"
+    - "offers her a place in the company, without any dishes"
+    after: "She stands beside the washtub with a wide smile and her holy staff in her hand, the wet apron thrown over the dishes."
 - name: Looter among prayer flags
   concept: A dragonkin man with a bulging sack, sitting in a heap of torn-down prayer flags and scratching the gold off a picture frame.
   kind: person
@@ -108,6 +116,14 @@ curios:
   rooms: [Empty treasure room, Corridor of moustaches]
   after: He sits wrapped in the long string of colourful prayer flags from his shoulders to his knees, his hands tied and his face sour.
   classic: looter
+  other:
+    sex: woman
+    name: "Looter among prayer flags"
+    concept: "A dragonkin woman with a bulging sack, sitting in a heap of torn-down prayer flags and scratching the gold off a picture frame."
+    skills:
+    - "sneaks up and winds the long string of flags around her"
+    - "roars at her to drop the knife and hold still"
+    after: "She sits wrapped in the long string of colourful prayer flags from her shoulders to her knees, her hands tied and her face sour."
 - name: Silver firewood
   concept: A stack of firewood with shining silver bark beside a chopping block, all that is left of the temple's holy tree.
   kind: thing

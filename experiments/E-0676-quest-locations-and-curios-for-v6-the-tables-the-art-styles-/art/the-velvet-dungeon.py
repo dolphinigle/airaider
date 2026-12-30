@@ -28,3 +28,8 @@ C = {
 "Tell-tale prisoner": ("An elf woman sitting in a tall golden cage, both hands cupped around her mouth, shouting loudly with a spiteful look.", "She sits in the golden cage with full cheeks and a big sausage in her hand, winking.", 1.4),
 "Gate with a winch": ("A heavy iron grate let down between two thick stone posts, a big rusty winch on one of them.", "The iron grate is raised high up between its two stone posts, with a free way under it.", 2.4),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man in an iron mask": ('A woman in a torn fine green gown, sitting sadly on a stool, her whole head locked into an iron mask with two eye holes.', 'A beautiful woman with a wild mane of red hair, in a torn fine green gown, sits laughing on the stool, the open iron mask on her knee.', None),
+ "Collar maker": ('A smug wolfkin woman in a white blouse, a leather apron and a velvet cap, polishing a glowing silver collar at a small, heavy workbench. More collars lie beside it.', 'She sits against the leg of her workbench, chained to it by one of her own collars, her wrists in cuffs and her face glum.', None),
+}

@@ -99,6 +99,14 @@ curios:
   holds: [recruit]
   rooms: ["Rune carvers' camp", Wall of carved firs]
   after: He stands on the stone laughing, both boots free and dripping, his chisel raised high.
+  other:
+    sex: woman
+    name: "Carver with frozen boots"
+    concept: "A woman in an apron, a chisel in her hand, standing on a flat glowing rune stone, both boots frozen fast in ice."
+    skills:
+    - "finds the spelling mistake in the rune and corrects it, and the ice melts"
+    - "melts the ice with a warm spell"
+    after: "She stands on the stone laughing, both boots free and dripping, her chisel raised high."
 - name: Rune-caller at a stump
   concept: A rune-caller with blue painted arms and an evil grin, kneeling at a tree stump and nailing a straw doll of a mercenary to it.
   kind: person
@@ -108,6 +116,14 @@ curios:
   holds: [captive]
   rooms: [Fallen giant fir, Rune waterfall]
   after: He kneels at the stump with a sour face, its roots wound tightly around his wrists and ankles.
+  other:
+    sex: woman
+    name: "Rune-caller at a stump"
+    concept: "A woman, a rune-caller with blue painted arms and an evil grin, kneeling at a tree stump and nailing a straw doll of a mercenary to it."
+    skills:
+    - "makes the roots of the stump grow around her wrists and ankles"
+    - "turns her own curse against her, and the roots grab her"
+    after: "She kneels at the stump with a sour face, its roots wound tightly around her wrists and ankles."
 - name: Silver-needle fir
   concept: A little fir tree as high as a person, its needles made of real shining silver.
   kind: thing

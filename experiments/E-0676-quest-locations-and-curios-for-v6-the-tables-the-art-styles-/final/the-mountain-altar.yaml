@@ -99,6 +99,14 @@ curios:
   rooms: [Candle hall, Horn cave]
   after: She sits on the altar and stretches her strong arms with a grin, the cut ropes around her.
   classic: person tied to an altar
+  other:
+    sex: man
+    name: "Man on an altar"
+    concept: "A big orc man tied with ropes to a small stone altar, looking bored, his feet hanging over its end."
+    skills:
+    - "cuts the ropes with a hunting knife"
+    - "cuts the ropes with one clean blow"
+    after: "He sits on the altar and stretches his strong arms with a grin, the cut ropes around him."
 - name: Cult champion
   concept: A huge bare-chested dragonkin cult champion, seals of red wax on his skin, one foot on a beaten knight's shield, admiring his own muscles.
   kind: person
@@ -108,6 +116,14 @@ curios:
   holds: [captive]
   rooms: [Mountain gate, Sleeping niches]
   after: He sits on the ground and sulks, his arms around his own knees and his wrists shackled together in front of them.
+  other:
+    sex: woman
+    name: "Cult champion"
+    concept: "A tall, muscular dragonkin woman, the cult's champion, seals of red wax on her skin, one foot on a beaten knight's shield, admiring her own muscles."
+    skills:
+    - "beats her in a fair fist fight"
+    - "bets that she cannot break iron shackles, and she puts them on to try"
+    after: "She sits on the ground and sulks, her arms around her own knees and her wrists shackled together in front of them."
 - name: Heap of red snow
   concept: A waist-high heap of magic snow, glittering like crushed rubies, not melting at all under the burning candles stuck in it.
   kind: thing

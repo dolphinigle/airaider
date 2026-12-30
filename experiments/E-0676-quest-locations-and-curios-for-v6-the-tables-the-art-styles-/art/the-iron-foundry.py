@@ -28,3 +28,8 @@ C = {
 "Loose iron arm": ("A golem's huge iron arm without a golem, standing upright on its elbow and punching wildly with its fist.", "The iron arm lies flat on its back, its fingers limp and open.", 1.3, "figure"),
 "Red-hot iron gate": ("A heavy iron double gate between two stone posts, glowing red with heat from top to bottom.", "The iron gate is black and cold, both its wings standing wide open.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Tired stoker": ('An exhausted, muscular orc man with cropped hair, a sleeveless work shirt and soot on his face, sitting on a heap of coal beside a shovel. He holds out his empty water cup.', 'A muscular orc man with cropped hair, a sleeveless work shirt and soot on his face stands on a heap of coal with a shovel over his shoulder and a wide white grin.', None),
+ "Rune smith": ('A strong, fit dragonkin woman in a scorched leather apron over a work shirt and trousers, hammering a glowing rune into a huge iron hand on her anvil.', 'A strong, fit dragonkin woman in a scorched leather apron over a work shirt and trousers stands at an anvil with a sour face, her wrists in irons, a big iron ball chained to her ankle.', None),
+}

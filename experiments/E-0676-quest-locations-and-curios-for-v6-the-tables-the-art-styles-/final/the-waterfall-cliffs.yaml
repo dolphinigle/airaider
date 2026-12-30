@@ -101,6 +101,14 @@ curios:
   holds: [recruit]
   rooms: [Hidden boat cave, Cliff of many waterfalls, Green moss tunnel]
   after: He stands there with a huge grin, a travel bag on his back and one foot on the barrel.
+  other:
+    sex: woman
+    name: "Nervous barrel rider"
+    concept: "A strong, fit wolfkin woman, sitting on the padded barrel in which she wants to ride down a waterfall, and biting her nails."
+    skills:
+    - "tells her that the company is dangerous enough for anybody"
+    - "offers her good pay for being brave on dry land"
+    after: "She stands there with a huge grin, a travel bag on her back and one foot on the barrel."
 - name: Rival with a flag
   concept: A smug elf woman in spotless explorer's clothes, planting a flag with her own face on it in a sack of stolen golden idols.
   kind: person
@@ -111,6 +119,14 @@ curios:
   rooms: ["Divers' boards", Upward waterfall]
   after: She stands tied to her own flagpole with her hands behind it, her hat over one eye, and fumes.
   classic: rival adventurer
+  other:
+    sex: man
+    name: "Rival with a flag"
+    concept: "A smug elf man in spotless explorer's clothes, planting a flag with his own face on it in a sack of stolen golden idols."
+    skills:
+    - "roars that the squad was here first, and he gives up"
+    - "sings a song in praise of him, and ties him up while he bows to all sides"
+    after: "He stands tied to his own flagpole with his hands behind it, his hat over one eye, and fumes."
 - name: Silver thread creeper
   concept: A thick green creeper wound around a dead tree stump, its torn end full of fine threads like silver wire, stronger than steel.
   kind: thing

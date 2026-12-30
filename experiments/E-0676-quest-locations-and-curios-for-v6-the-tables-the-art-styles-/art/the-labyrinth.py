@@ -28,3 +28,8 @@ C = {
 "Harpy on a column": ("A harpy, a wild-haired woman with big brown wings and an eagle's legs, on a broken column. She slashes with her long claws.", "The harpy sits on the column with her claws folded and smooths her shining feathers with a flattered smile.", 2.0),
 "Minotaur in an archway": ("A huge muscular minotaur, a man with a bull's head, standing with folded arms in a narrow stone archway and filling it completely.", "The archway is free. The minotaur sits beside it, rubbing his head, little stars whirling around it.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Desperate map maker": ('A catfolk woman in a green waistcoat and rolled-up sleeves, a pencil behind each ear, sitting in a heap of crumpled maps and tearing at her hair.', 'A catfolk woman in a green waistcoat and rolled-up sleeves stands in a heap of crumpled paper and proudly holds up one big finished map.', None),
+ "False arrow painter": ('A lean, handsome man with a short black beard and a red headscarf, chalking an arrow on a stone block with a sly grin. Beside him lies a sack of stolen purses.', 'A lean man with a short black beard and a red headscarf sits on the ground, a rope snare tight around his ankles, its rope wound around his wrists, chalk all over his face.', None),
+}

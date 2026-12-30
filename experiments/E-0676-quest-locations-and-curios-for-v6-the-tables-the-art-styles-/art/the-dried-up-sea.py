@@ -28,3 +28,8 @@ C = {
 "Sunburnt sharkman": ("A huge sharkfolk man, his skin burnt as red as a lobster, punching furiously left and right.", "The sharkfolk man stands there smeared with white cream from his nose to his toes, and smiles with all his teeth.", 1.2),
 "Heap of hooked anchors": ("A heap of giant rusty anchors, higher than a person, all hooked into each other like a wall.", "The rusty anchors lie in two heaps, with a wide free way between them.", 1.6),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Sand sailor": ('A wolfkin man in goggles, a linen shirt and a leather waistcoat, sitting on his little sailing ship on wheels, holding its broken wheel in his hands. The sail hangs down limp.', 'He stands on his mended little ship on wheels, the goggles pushed up, laughing and waving a packed travel bag.', 1.8),
+ "Water poisoner": ('A sly, beautiful woman with a long black braid, in fine silk robes, beside a boulder, tipping a black bottle with a skull on it into a barrel of drinking water.', 'She sits in her silk robes, chained to the boulder by her waist and both wrists, the cork of her bottle stuck on the tip of her nose.', None),
+}

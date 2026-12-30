@@ -100,6 +100,14 @@ curios:
   rooms: [Wide animal trail, Mossy gully]
   after: She sits there smiling, her ankle neatly splinted, her bow over her shoulder and her bag packed.
   classic: forest ranger
+  other:
+    sex: man
+    name: "Hurt forest ranger"
+    concept: "An elf man in a green ranger's cloak, sitting against a mossy log with one boot off and a badly swollen ankle."
+    skills:
+    - "sets the ankle right and splints it, so that he can walk"
+    - "splints the ankle with two straight birch sticks"
+    after: "He sits there smiling, his ankle neatly splinted, his bow over his shoulder and his bag packed."
 - name: Big-game hunter
   concept: A vain man with a big moustache and a hunting jacket, laughing between a post hung with horns and a cage full of frightened rabbits.
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: ["Hunter's lodge", "Trappers' camp"]
   after: He stands roped to his own post from his shoulders to his knees, his moustache drooping, and the cage is open and empty.
   classic: big-game hunter; tied to a post
+  other:
+    sex: woman
+    name: "Big-game hunter"
+    concept: "A vain woman with a big feathered hat and a hunting jacket, laughing between a post hung with horns and a cage full of frightened rabbits."
+    skills:
+    - "asks her to play the stag in her best hunting story, and ties her to the post"
+    - "roars behind her like a bear, and she clings to the post in fear"
+    after: "She stands roped to her own post from her shoulders to her knees, her hat feather drooping, and the cage is open and empty."
 - name: Silver antlers
   concept: A pair of huge antlers, shining like silver, stuck deep in a broken birch trunk.
   kind: thing

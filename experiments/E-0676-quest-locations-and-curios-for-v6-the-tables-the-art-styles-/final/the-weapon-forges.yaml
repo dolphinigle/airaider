@@ -102,6 +102,14 @@ curios:
   classic: blacksmith without a forge
   picture: q312-c1-2
   words: {title: "A dragonkin blacksmith with his handcart.", before: "a muscular grown dragonkin man with a copper-red scaled dragon's head, short black horns and a thick scaled tail, bare-armed in a long brown leather apron, sitting on the ground with a gloomy look, his chin in his hand, one hand wrapped in a cloth. Beside him, close at his shoulder, stands a wooden two-wheeled handcart with a heavy black anvil and a hammer on it.", after: "the same man with the same copper-red head and apron, standing upright between the two shafts of the same handcart with the anvil and the hammer on it, both hands on the shafts, with a wide, toothy, happy smile."}
+  other:
+    sex: woman
+    name: "Travelling blacksmith"
+    concept: "A muscular dragonkin woman in a leather apron, sitting beside a handcart with her anvil on it, looking for a forge."
+    skills:
+    - "tells her that the company has a forge and needs a smith"
+    - "treats her burned hand, and hears that she needs work"
+    after: "She stands between the shafts of the handcart, ready to go, with a wide toothy smile."
 - name: Shackle buyer
   concept: A rich human woman in a fur collar, sitting at an anvil and testing one iron shackle after another.
   kind: person
@@ -111,6 +119,14 @@ curios:
   holds: [captive]
   rooms: [Open smithy ledge, Weapon chutes]
   after: She sits at the anvil with a sour face, both her wrists locked in shackles that are chained to its foot.
+  other:
+    sex: man
+    name: "Shackle buyer"
+    concept: "A rich human man in a fur collar, sitting at an anvil and testing one iron shackle after another."
+    skills:
+    - "asks him to show how well they close, and he puts both hands in"
+    - "roars at him to put them on himself"
+    after: "He sits at the anvil with a sour face, both his wrists locked in shackles that are chained to its foot."
 - name: Red crystal furnace
   concept: A small old brick furnace, cold for years, with thick red crystals growing out of its door.
   kind: thing

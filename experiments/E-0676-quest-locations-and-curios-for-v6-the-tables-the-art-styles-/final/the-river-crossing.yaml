@@ -102,6 +102,14 @@ curios:
   classic: wounded enemy
   picture: q184-c1-2
   words: {title: "A wounded soldier against a broken wheel.", before: "a grown human man with short brown hair, stubble and a tired, pained face, in a torn blue army coat, white trousers and boots, sitting on the ground and leaning back against a big broken wagon wheel that lies tilted on its hub. One trouser leg is torn open at the shin with a dark red scratch on it, and he holds the leg with both hands.", after: "the same man with the same face and the same torn blue coat, sitting up straight against the same wheel with a wide grin, one hand at his brow in a salute, a clean white bandage wound firmly around his shin."}
+  other:
+    sex: woman
+    name: "Wounded soldier"
+    concept: "A woman in a torn blue coat, left behind by her own army, sitting against a broken wheel with a wounded leg."
+    skills:
+    - "cleans the wound and puts a firm bandage on her leg"
+    - "closes the wound with holy light and puts a bandage on it"
+    after: "She sits up straight against the wheel, grinning and saluting, with a clean white bandage around her leg."
 - name: Stuck scout
   concept: A scowling wolfkin scout in a blue coat covered with reeds, stuck in mud up to her knees and hiding a spyglass behind her back.
   kind: person
@@ -112,6 +120,14 @@ curios:
   rooms: [Muddy reed bay, Flagged river ford]
   after: She stands there with a sour face, still up to her knees in the mud, her hands roped together and a frog on her head.
   classic: scout up to the knees in mud
+  other:
+    sex: man
+    name: "Stuck scout"
+    concept: "A scowling wolfkin man in a blue coat covered with reeds, stuck in mud up to his knees, hiding a spyglass behind his back."
+    skills:
+    - "offers him a pair of dry socks if he gives himself up"
+    - "roars at him to hold out his hands, for he cannot run away"
+    after: "He stands there with a sour face, still up to his knees in the mud, his hands roped together and a frog on his head."
 - name: Magic cannon shell
   concept: A mage's cannon shell of thick glass in a crate of sand, sparkling like a huge purple jewel, soft light swirling inside it.
   kind: thing

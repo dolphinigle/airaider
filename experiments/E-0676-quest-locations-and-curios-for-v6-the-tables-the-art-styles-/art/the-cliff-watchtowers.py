@@ -28,3 +28,8 @@ C = {
 "Hurt griffin": ("A golden griffin with one bleeding wing, rearing up in pain and striking out with its claws.", "The golden griffin lies there quietly, a clean bandage around its wing, its beak resting on its claws.", 1.7),
 "Sleeping stone guard": ("A huge stone guard sitting fast asleep against a shut wooden door in a stone frame, his helmet over his eyes.", "The huge stone guard stands at attention beside the stone frame, and its door is wide open.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Last guard at the post": ("A dragonkin woman, tall and slender, in a ragged old guard's uniform, standing beside a flagpole covered all over with scratched day marks. She salutes with pleading, tired eyes.", 'The dragonkin woman leans on the flagpole and laughs with relief, her ragged uniform coat open over a linen shirt, waving her hat.', None),
+ "Pigeon post spy": ("An elf man, slim with long blond hair, in a crooked false moustache and a far too big guard's coat, sitting on a wooden pigeon cage. He ties a rolled map to a pigeon's leg.", "The elf man in the far too big guard's coat sits on the cage with roped hands, roped ankles and a sour face, the pigeon on his head.", None),
+}

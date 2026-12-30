@@ -102,6 +102,14 @@ curios:
   holds: [recruit]
   rooms: [Street of den houses, Broken wine cellar]
   after: She sits on the edge of the oven, sooty and grinning, a bow over her shoulder.
+  other:
+    sex: man
+    name: "Archer in an oven"
+    concept: "A catfolk man with a sooty face, looking out of a round brick oven, where he hides from the wolfkin's noses."
+    skills:
+    - "rubs him with garlic, so that no nose can smell a cat"
+    - "rubs him with wild mint, so that no nose can smell a cat"
+    after: "He sits on the edge of the oven, sooty and grinning, a bow over his shoulder."
 - name: Traitor with town key
   concept: A smug man in a councillor's velvet coat, sitting on the step of a pillory with the big town key and a fat purse.
   kind: person
@@ -112,6 +120,14 @@ curios:
   rooms: [Crooked clock square, Hide-hung market hall]
   after: He stands locked in the pillory by his neck and both wrists, sighing, with the town key just out of reach.
   classic: traitor; pillory
+  other:
+    sex: woman
+    name: "Traitor with town key"
+    concept: "A smug woman in a councillor's velvet gown, sitting on the step of a pillory with the big town key and a fat purse."
+    skills:
+    - "roars at her in the name of the whole town"
+    - "reads her the old town law, page after page, until she gives up"
+    after: "She stands locked in the pillory by her neck and both wrists, sighing, with the town key just out of reach."
 - name: Fallen wolf's eye
   concept: The stone wolf's missing eye, a ball of yellow amber as high as a person's chest, set in a ring of broken stone.
   kind: thing

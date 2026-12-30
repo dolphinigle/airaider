@@ -80,6 +80,14 @@ curios:
   rooms: [Green bamboo path, Teahouse garden]
   after: He sits up straight with his hat pushed back, a broad smile on his face and both swords in his belt.
   classic: masterless swordsman
+  other:
+    sex: woman
+    name: "Masterless swordswoman"
+    concept: "A beautiful woman in a worn robe and wide straw hat, kneeling and holding out her two swords to the squad with a hopeful look."
+    skills:
+    - "gives her a company that is worth serving"
+    - "crosses swords with her until she knows that she has found her equals"
+    after: "She sits up straight with her hat pushed back, a broad smile on her face and both swords in her belt."
 - name: Sorceress on a mat
   concept: A court sorceress in purple silk, kneeling on a big bamboo mat and practising spells with two paper fans.
   kind: person
@@ -89,6 +97,14 @@ curios:
   holds: [captive]
   rooms: [Teahouse garden, Plain tea room]
   after: She lies rolled up in the mat like a rice roll, tied with string, only her sour face and her bound hands looking out.
+  other:
+    sex: man
+    name: "Sorcerer on a mat"
+    concept: "A court sorcerer in purple silk, kneeling on a big bamboo mat and practising spells with two paper fans."
+    skills:
+    - "creeps up from behind and rolls him up in the mat"
+    - "roars at him to drop the fans and lie down on the mat"
+    after: "He lies rolled up in the mat like a rice roll, tied with string, only his sour face and his bound hands looking out."
 - name: Umbrella full of coins
   concept: A big red paper umbrella standing upside down in a bamboo stand, full of gold coins that travellers have thrown in for luck.
   kind: thing

@@ -28,3 +28,8 @@ C = {
 "Half-awake enchanter": ("A handsome man in a purple velvet coat, sitting up on a velvet couch, stretching and yawning. One eye is already open and glows purple.", "He sleeps deeply on the velvet couch with his mouth open and one arm hanging down.", None),
 "Silk ribbons with a seal": ("A stone archway closed by broad crossed ribbons of purple silk, a seal of glowing purple wax as big as a plate where they meet.", "The silk ribbons hang down at both sides of the open archway. The seal lies on the ground, dark and broken.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Spellbound dancer": ("An elf woman with a long copper braid, in a dancer's silk top and long skirt and a glowing collar, standing stiffly on one leg with her arms raised. Her purple eyes are blank.", 'She stands on both feet in her silk top and long skirt, with a big smile and clear eyes, the broken collar in her raised hand.', None),
+ "Enchantress with glowing eyes": ('A dragonkin man in a black velvet robe and a long purple silk scarf, sitting on a stool. His eyes glow, his lips whisper and purple light curls around his raised hands.', 'He sits on the stool blindfolded and gagged with his own long purple scarf, his wrists tied with silk and his nose in the air.', None),
+}

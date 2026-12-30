@@ -28,3 +28,8 @@ C = {
 "Knocking stone": ("A round grey stone as big as a head, floating in the air by itself and banging hard to and fro.", "The round stone lies still on the ground, a small empty cup before it.", 1.2),
 "Dripstone bars": ("A row of thick white dripstones between two rocks, grown together from top to bottom like the bars of a cage.", "The row of white dripstones between the two rocks has a wide gap, broken stumps above and below.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Knight in a tub": ("A woman with short dark hair, in full knight's armour, sitting proudly in a wooden tub of glowing holy water, brown rust running down her breastplate.", "The woman with short dark hair, in full knight's armour, stands beside the wooden tub and laughs, water running out of every joint of her armour, her helmet under her arm.", None),
+ "Cake thief": ('A slender catfolk woman with full cheeks, in a wrapped blue tunic with a sash, sitting among little clay offering bowls and stuffing herself with rice cakes.', 'The slender catfolk woman in a wrapped blue tunic sits among the empty clay bowls with a sour face, her wrists roped together and a rice cake stuck in her mouth.', None),
+}

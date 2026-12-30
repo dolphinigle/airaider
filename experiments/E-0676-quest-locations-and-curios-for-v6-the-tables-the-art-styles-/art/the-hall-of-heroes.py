@@ -28,3 +28,8 @@ C = {
 "Horse with eight legs": ("A great grey horse with eight legs, kicking out wildly in all directions. One of its horseshoes hangs loose.", "The grey horse stands still on all eight legs, with eight good horseshoes, and looks gentle.", 1.7),
 "Winged gatekeeper": ("A tall woman in silver armour with great white wings spread wide, one hand held up. Behind her a golden gate is shut between two golden posts.", "She bows her head and holds the golden gate wide open, her wings folded.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Yawning champion": ('A strong, handsome grey-bearded man with an eyepatch and old leather armour, sitting on a bench beside his packed bag. He yawns and waves hopefully.', 'He stands laughing before the bench, his bag on his back and an old axe over his shoulder.', None),
+ "False hero": ('A shifty, slender dragonkin woman in spotless new armour, a red scar badly painted on her cheek. She is stuffing golden medals into her boots.', 'She kneels with roped hands, the painted scar smeared, her helmet on backwards. The medals lie in a heap before her.', None),
+}

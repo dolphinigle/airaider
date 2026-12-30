@@ -28,3 +28,8 @@ C = {
 "Swinging blade": ("A huge curved steel blade on a long shaft in a tall iron frame, swinging like the pendulum of a clock.", "The blade hangs still at one end of its iron frame, tied to it with thick rope.", 1.8),
 "Wall of organ pipes": ("A wall of tall silver organ pipes standing close together, a little keyboard built into it.", "The two middle pipes lie on the ground, and there is a gap in the wall of pipes, wide enough to walk through.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Rusted knight": ('A wolfkin man, tall and in his prime, standing stiffly in a full suit of badly rusted armour, unable to move, his unhappy face looking out of the open helmet.', 'A wolfkin man in a full suit of armour with an open helmet stretches both arms high above his head and laughs, the joints of his armour shining.', None),
+ "Castle jailer": ('A broad, strong orc man with a shaved head, bite marks on his neck and a ring of keys at his belt, sitting on a big iron ball and polishing a heavy iron collar.', 'A broad orc man with a shaved head sits on a big iron ball and sulks, chained to it by the heavy iron collar around his neck, his wrists in irons.', None),
+}

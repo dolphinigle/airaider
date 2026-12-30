@@ -78,6 +78,14 @@ curios:
   holds: [recruit]
   rooms: [Hall of eaten tapestries, Cocoon gallery]
   after: He stands there stretching his back and smiling, the candle burning tall and bright in front of him.
+  other:
+    sex: woman
+    name: "Keeper of the last candle"
+    concept: "A tired elf woman in a dark blue guard's cloak, kneeling with both hands around one last tiny candle flame."
+    skills:
+    - "blesses the flame, so that it can never go out"
+    - "feeds the flame with a spell, so that it can never go out"
+    after: "She stands there stretching her back and smiling, the candle burning tall and bright in front of her."
 - name: Priest with a silk spool
   concept: A handsome priest with false feelers and a big fur collar, winding white spider silk onto a wooden spool as high as his waist.
   kind: person
@@ -88,6 +96,14 @@ curios:
   rooms: [Silk spinning room, Cocoon gallery]
   after: He stands beside the empty spool with bound hands, wrapped in white silk from his ankles to his chin, looking sour.
   classic: wrapped in spider silk
+  other:
+    sex: woman
+    name: "Priestess with a silk spool"
+    concept: "A beautiful priestess with false feelers and a big fur collar, winding white spider silk onto a wooden spool as high as her waist."
+    skills:
+    - "winds the silk around her instead of around the spool"
+    - "spins her like a top until all the silk is wound around her"
+    after: "She stands beside the empty spool with bound hands, wrapped in white silk from her ankles to her chin, looking sour."
 - name: Gold under moths
   concept: A wide stone bowl of gold coins on a thick foot, almost hidden under hundreds of sleeping white moths.
   kind: thing

@@ -100,6 +100,14 @@ curios:
   rooms: [Black beach, Tide pools]
   after: He sits on the rock with a broad smile, the loose chains hanging down beside him.
   classic: person chained to a rock
+  other:
+    sex: woman
+    name: "Woman chained to a rock"
+    concept: "A dragonkin woman with blue scales and a torn shirt, chained to a sea rock by her wrists, with seaweed on her horns."
+    skills:
+    - "picks the locks of her chains"
+    - "breaks the chains with one hard blow"
+    after: "She sits on the rock with a broad smile, the loose chains hanging down beside her."
 - name: Pirate woman
   concept: "A woman in a long captain's coat, sitting on an old anchor and counting the coins that the cult pays for prisoners."
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: [Split ship, Stilt huts]
   after: She sits on the anchor with a sour face, her wrists in irons and a heavy chain holding her to it.
   classic: chained to an anchor
+  other:
+    sex: man
+    name: "Pirate captain"
+    concept: "A man in a long captain's coat, sitting on an old anchor and counting the coins that the cult pays for prisoners."
+    skills:
+    - "roars at him to put his own irons on"
+    - "buys his weapons from him one by one, until he has none left"
+    after: "He sits on the anchor with a sour face, his wrists in irons and a heavy chain holding him to it."
 - name: Heap of glowing sea glass
   concept: A waist-high heap of green glass lumps, ground smooth by the sea, with a small cold light in each of them.
   kind: thing

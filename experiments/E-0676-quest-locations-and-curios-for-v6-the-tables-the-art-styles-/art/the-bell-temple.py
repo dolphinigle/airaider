@@ -28,3 +28,8 @@ C = {
 "Tiger of red leaves": ("A tiger made all of red maple leaves, snarling and slashing with long claws of sharp bark.", "The leaf tiger lies on its back with all four paws in the air, purring with closed eyes.", 1.1),
 "Red wooden guardian": ("A fierce giant carved of red wood, with bulging muscles, sitting with crossed arms before a small closed gate between two posts.", "The giant sits beside the gate with a broad smile and holds it wide open.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man under a bell": ('A big bronze bell standing on the ground, a good-natured orc woman with a long dark braid caught under its edge, her head and one arm out, waving for help.', 'A big bronze bell lies on its side. An orc woman with a long dark braid, in a linen shirt and trousers, sits in its opening, grinning, a finger in her ear.', 1.4),
+ "Bell metal dealer": ('A greedy, handsome man with a trimmed black beard and a fat money belt, kneeling on a red carpet and pulling woollen socks over a heap of stolen bronze bells.', 'The man with a trimmed black beard lies rolled up in the red carpet, tied with a rope, only his sour face and his bound hands looking out.', None),
+}

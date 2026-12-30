@@ -28,3 +28,8 @@ C = {
 "Frightened baker": ("A frightened woman in a baker's apron, white with flour, swinging a long wooden bread shovel wildly around her.", "She leans on her bread shovel and laughs with relief.", None),
 "Barricade": ("A high barricade of carts, doors, chairs and church benches, all piled up and wedged together.", "There is a wide gap in the barricade, big enough to walk through.", 1.6),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Bitten vampire hunter": ('A rugged, handsome man with dark stubble, in a long leather coat and a wide hat, sitting on a crate and pressing a hand to a fresh, bleeding bite on his neck.', 'A rugged man with dark stubble, in a long leather coat and a wide hat, sits on a crate with a fearless grin, a clean white bandage around his neck and a wooden stake in his hand.', None),
+ "False garlic seller": ('A sly, handsome man with black curls and a thin moustache, at a small wooden stall, painting purple turnips white. Finished ones hang beside him, tied up like garlic.', 'A man with black curls and a thin moustache stands at a small wooden stall with a sour face, his hands roped together and a string of white-painted turnips around his neck.', None),
+}

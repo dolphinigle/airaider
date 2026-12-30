@@ -28,3 +28,8 @@ C = {
 "Giant crossbow": ("A wooden crossbow as big as a cart on a stand, shooting one bolt after another, as long as spears.", "The cut string of the giant crossbow hangs down, and one last long bolt lies on the ground.", 1.3),
 "Spiked turnstile": ("A tall iron turnstile between two posts, its many spiked arms closing the whole way from top to bottom.", "All the spiked arms of the iron turnstile are folded up against one post, and the way beside them is free.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Knight behind a shield": ('An elf man with short blond hair and broad shoulders, in battered armour, crouching behind a big round shield full of dents and holes, his eyes shut tight.', 'An elf man with short blond hair, in battered armour, stands tall with a fearless laugh, a dented round shield on his arm and his sword raised.', None),
+ "Shouting fort commander": ('A dragonkin man, proud and powerfully built, in splendid plate armour, sitting on a stool and shouting through a brass speaking trumpet at a small cannon on four iron legs.', 'A dragonkin man sits stiff and furious in splendid plate armour, a padlock on every joint and his wrists chained together. A little cannon on four iron legs sleeps beside him.', None),
+}

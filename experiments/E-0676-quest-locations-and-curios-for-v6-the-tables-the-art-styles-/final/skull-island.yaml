@@ -101,6 +101,14 @@ curios:
   rooms: [Beach below the skull, Ship in the jungle]
   after: She stands there grinning, with her bag over her shoulder and the coconut under her arm.
   classic: pirate left behind
+  other:
+    sex: man
+    name: "Left-behind pirate"
+    concept: "A sunburnt man in a ragged captain's coat, playing cards against a coconut with a painted face, and losing."
+    skills:
+    - "offers him a crew that can talk back"
+    - "beats even the coconut at cards, and he joins the winner"
+    after: "He stands there grinning, with his bag over his shoulder and the coconut under his arm."
 - name: Giant ape hunter
   concept: A man in a reef hunter's shark leather, kneeling at a heap of bananas and pouring sleeping powder on them to catch the giant ape.
   kind: person
@@ -113,6 +121,14 @@ curios:
   classic: wrapped in vines
   picture: q321-c1-2
   words: {title: "A hunter kneeling at a heap of bananas.", before: "a lean, tanned grown human man with a thin black moustache, in a grey vest and trousers of shark leather with a necklace of shark teeth, kneeling behind a knee-high heap of yellow bananas with a sly grin and pouring white powder on them from a small paper bag.", after: "the same man with the same face, moustache and clothes, kneeling behind the same heap of bananas with a sour face. Thick green vines with small leaves are wound around him from his shoulders to his knees and tie his wrists together, and the paper bag lies empty beside him."}
+  other:
+    sex: woman
+    name: "Giant ape hunter"
+    concept: "A woman in a reef hunter's shark leather, kneeling at a heap of bananas and pouring sleeping powder on them to catch the giant ape."
+    skills:
+    - "makes the creepers at her feet grow up around her"
+    - "creeps up behind her and winds a creeper around her arms"
+    after: "She kneels beside the bananas with a sour face, green vines wound around her from her shoulders to her knees and around her wrists."
 - name: Dripping rubber tree
   concept: A smooth grey tree trunk with slanting cuts in its bark, thick milk that shimmers like liquid pearl running down into three wooden cups.
   kind: thing

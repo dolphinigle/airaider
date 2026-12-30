@@ -28,3 +28,8 @@ C = {
 "Overstretched hide": ("A wet cowhide laced far too tightly into a frame of bent wooden poles, its torn laces lashing out like whips.", "The hide hangs loosely in its frame like a blanket, the poles straight again.", 1.7),
 "Gatekeeper with a shield": ("A big green orc woman sitting in front of a closed log gate, holding out a dented iron shield with a challenging grin.", "The log gate stands open. She looks with wide eyes through a big hole in her shield.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Beaten orc chief": ('A tall, strong, sad green orc woman in a hide top and skirt, with a black eye and a crushed crown of bones, sitting on a log and reaching out one hand for help.', 'A tall, strong green orc woman in a hide top and skirt sits up on a log with a wide grin, one arm flexed, a crushed crown of bones thrown on the ground.', None),
+ "Camp cook": ('A strong green orc man in a war helmet, shirt, trousers and stained apron, leaning on a wooden post and plucking a chicken. A sack of stolen hens lies beside him.', 'A strong green orc man in a shirt, trousers and stained apron stands roped to a wooden post from his shoulders to his knees, his wrists bound, a sour face, feathers in his hair.', 1.3),
+}

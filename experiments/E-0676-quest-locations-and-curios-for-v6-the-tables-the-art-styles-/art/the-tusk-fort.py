@@ -28,3 +28,8 @@ C = {
 "Dog in skull hut": ("A huge, shaggy guard dog with a collar of boar's tusks, lunging out of a mammoth's skull with snapping jaws.", "The dog lies in its skull hut with its nose on its paws.", 1.3),
 "Gate with giant bone": ("A closed gate of white tusks tied with cords, between two thick wooden posts. A giant thigh bone, as long as a wagon, bars it.", "The gate of tusks stands wide open, and the giant bone leans against one of the posts.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Chained tusk carver": ('A strong, beautiful elf woman with a thick braid, in a work shirt and leather apron, holding a chisel, white with bone dust, chained by one ankle to a half-carved mammoth tusk. She looks weary and angry.', 'An elf woman with a thick braid, in a work shirt and leather apron, stands with a wide smile, one foot on a broken chain and a chisel over her shoulder.', 1.3),
+ "Messenger with sore feet": ('A lean wolfkin man in a belted tunic, with a war flag on his back and a red message stick in his belt. He sits barefoot against a thick wooden post and rubs his sore feet.', 'A lean wolfkin man in a belted tunic stands tied to a wooden post with thick rope, his hands behind it, barefoot and furious, a red message stick at his feet.', 1.5),
+}

@@ -28,3 +28,8 @@ C = {
 "Giant rooster": ("A giant red rooster, kicking out with spurs as long as knives, its wings spread and its beak wide open.", "The giant rooster sits on the ground with a drooping comb and its head pulled in.", 1.3),
 "Bull in the gateway": ("A huge black bull with a ring in its nose, standing between two wooden gateposts and filling the whole way through.", "The black bull stands calmly beside the gateposts, and the way between them is free.", 1.4),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Farmhand with pot helmet": ('A strong, fit woman with thick blonde braids, in farm clothes with a cooking pot for a helmet, saluting with a pitchfork and a hopeful grin.', 'She stands there with a huge grin, blonde braids under a shining steel helmet, the pitchfork over her shoulder.', None),
+ "Farm looter": ("An orc man, brawny, in a robber's hood and patched vest, tying pans and silver candlesticks into a bulging tablecloth, with a guilty grin. A big leather horse collar leans beside him.", 'He sits glaring beside his bulging bundle, the horse collar jammed down over his arms and his wrists roped together.', None),
+}

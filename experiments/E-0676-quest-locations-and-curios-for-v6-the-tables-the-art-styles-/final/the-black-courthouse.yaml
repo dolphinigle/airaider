@@ -81,6 +81,14 @@ curios:
   rooms: [Hall of the broken clock, "Judges' dining room"]
   after: She sits in the locked cage with her wig crooked and her hands bound, glaring through the bars.
   classic: corrupt judge; prisoner in a cage
+  other:
+    sex: man
+    name: "Judge with two purses"
+    concept: "A human man, a judge in a black robe and a white wig, weighing two fat purses in his hands beside an open iron cage."
+    skills:
+    - "offers him a third purse, which lies at the very back of the cage"
+    - "thunders the charges at him, until he backs into the cage"
+    after: "He sits in the locked cage with his wig crooked and his hands bound, glaring through the bars."
 - name: Clerk with a paper tower
   concept: A human woman in a grey dress, red words glowing on her hands, swaying under a tower of forms taller than herself.
   kind: person
@@ -91,6 +99,14 @@ curios:
   rooms: [Hall of the broken clock, Red law library]
   after: She stands laughing up to her knees in fallen forms and stretches both arms.
   classic: clerk with too many forms
+  other:
+    sex: man
+    name: "Clerk with a paper tower"
+    concept: "A human man in a grey waistcoat, red words glowing on his hands, swaying under a tower of forms taller than himself."
+    skills:
+    - "orders him to drop everything and come along"
+    - "prescribes him a long holiday, starting this minute"
+    after: "He stands laughing up to his knees in fallen forms and stretches both arms."
 - name: Hollow law book
   concept: A red law book as high as a person, standing upright and locked with brass, gold coins squeezing out between its covers.
   kind: thing

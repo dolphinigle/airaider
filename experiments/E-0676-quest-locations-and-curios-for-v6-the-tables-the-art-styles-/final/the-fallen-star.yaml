@@ -101,6 +101,14 @@ curios:
   rooms: ["Pilgrims' tent camp", "Cult's dining tent"]
   after: She kneels beside the bucket with a clean forehead and a bright smile, her purple hood thrown back.
   classic: cultist who wants out
+  other:
+    sex: man
+    name: "Cultist with painted eye"
+    concept: "An elf man in a purple cult robe, kneeling at a bucket of water and scrubbing in vain at the eye painted on his forehead."
+    skills:
+    - "mixes a lotion that takes the paint off"
+    - "takes the paint off with a little butter"
+    after: "He kneels beside the bucket with a clean forehead and a bright smile, his purple hood thrown back."
 - name: Star stone thief
   concept: A sly orc in a dusty coat, kneeling at a big open sack and filling it with glowing purple stones.
   kind: person
@@ -111,6 +119,14 @@ curios:
   rooms: ["Diggers' scaffold", Crystal spikes]
   after: He sits tied up in the sack to his neck, hands and all, with a sour face and the purple stones around him.
   classic: in a sack to the neck
+  other:
+    sex: woman
+    name: "Star stone thief"
+    concept: "A sly orc woman in a dusty coat, kneeling at a big open sack and filling it with glowing purple stones."
+    skills:
+    - "knocks her over, straight into her own sack"
+    - "sneaks up from behind and pulls the sack over her"
+    after: "She sits tied up in the sack to her neck, hands and all, with a sour face and the purple stones around her."
 - name: Small fallen star
   concept: A five-pointed star of glowing purple crystal, as high as a person's chest, glittering like a jewel in a ring of burnt earth.
   kind: thing

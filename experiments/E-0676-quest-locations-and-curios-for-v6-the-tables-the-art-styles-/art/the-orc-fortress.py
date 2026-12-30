@@ -28,3 +28,8 @@ C = {
 "Orc with an iron handshake": ("A huge orc man with a nasty grin, stretching out his hand. In the other he squeezes an iron cup flat, more crushed cups around his feet.", "He shakes his own sore hand and grins with respect.", None),
 "Crossed tusks": ("Two giant tusks crossed between two thick log posts, chained together with a heavy iron chain.", "The tusks stand upright beside the two posts, the broken chain hanging down.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman who pays no more": ('A strong, handsome human farm man with a short brown beard, in braces and rolled-up sleeves, sitting on a sack of grain with folded arms and a stubborn face.', 'The human farm man with a short brown beard, in braces and rolled-up sleeves, stands beside a sack of grain with a hayfork in his hand and a fighting smile.', None),
+ "Orc captain": ('A tall, strong orc woman with chin-length black hair, in black iron and a long red cape, bending over a table and moving little wooden soldiers.', 'The orc woman with chin-length black hair, in black iron, kneels at a table, rolled up in her own long red cape with a rope around it. All the little wooden soldiers have fallen over.', None),
+}

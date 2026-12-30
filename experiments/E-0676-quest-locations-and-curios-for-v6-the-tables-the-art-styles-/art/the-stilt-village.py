@@ -28,3 +28,8 @@ C = {
 "Claws in a barrel": ("A big rain barrel with a giant crayfish in it, its two huge red claws reaching out over the edge and snapping.", "The two red claws hang limply over the edge of the barrel, tied shut with cord.", 1.3),
 "Host with raw eel": ("A broad, smiling man in body paint before a closed reed gate between two posts, holding out a plate with a slimy raw eel.", "The reed gate between its posts stands wide open. He bows beside it with an empty plate.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Knight who cannot swim": ("A tall, beautiful woman with short red hair in full knight's armour, sitting on the ground and hugging a wooden mooring post in fear, a puddle around her.", "The tall, beautiful woman with short red hair in full knight's armour stands upright beside the wooden post with a brave grin and one fist raised.", None),
+ "Thief in a basket": ('A sly catfolk man in a dark vest hiding in a tall reed basket, its lid on his head like a hat, stolen silver cups in his arms.', 'The lid is tied down on the reed basket with a catfolk man inside, his angry eyes looking out below it, his roped hands hanging over the edge.', 1.1),
+}

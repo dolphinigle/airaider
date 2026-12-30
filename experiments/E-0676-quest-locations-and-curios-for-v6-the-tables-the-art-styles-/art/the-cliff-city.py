@@ -28,3 +28,8 @@ C = {
 "Woman with humming board": ("A smiling orc woman in body paint, whirling a flat wooden board around herself on a long cord, so fast that it blurs.", "She sits on the ground with closed eyes and hums, the wooden board in her lap.", None),
 "Wall without a ladder": ("A high wall of red clay, its only door high up under the top, a ladder pulled up beside it on a rope.", "The ladder leans on the red wall with its feet on the ground, leading up to the open door.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Failed rain dancer": ('A wolfkin man, strong and in his prime, in a costume of blue feathers, sitting sadly beside a dry clay bowl, a rattle in his lap.', 'A wolfkin man, strong and in his prime, in a costume of blue feathers, sits up laughing beside the dry clay bowl, the rattle high in the air.', None),
+ "Boastful knot maker": ('A grinning, fit woman with cropped blonde hair, in red body paint, a short leather top and a leather skirt, sitting against a painted post with coils of rope around her neck and holding up an enormous knot.', 'A fit woman with cropped blonde hair, in red body paint, a short leather top and a leather skirt, sits tied to the painted post with all her own ropes, her hands behind it, looking glum.', 1.3),
+}

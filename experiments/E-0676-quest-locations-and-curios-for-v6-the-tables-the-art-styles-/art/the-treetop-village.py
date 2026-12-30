@@ -28,3 +28,8 @@ C = {
 "Elf duellist": ("An elf woman in green silk, lunging forward and slashing with a thin, flashing sword, a challenging smile on her lips.", "She bows low with a small smile, her sword in its sheath.", None),
 "Fallen rope bridge": ("A fallen rope bridge caught between two wooden posts, a high wall of knotted ropes and broken planks.", "The ropes and planks lie in two heaps beside the posts, the gap between them wide open.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Catfolk woman in tree": ('A catfolk man clinging to the top of a small tree with arms and legs, looking down in terror.', 'He stands beside the small tree with folded arms and his chin in the air, smiling proudly.', 2.1),
+ "Archer with long hair": ('An elf woman in leaf-green leather on a stool, combing her floor-long copper-red hair. Beside her is a target with a painted soldier, stuck full of arrows.', 'She sits on the stool, furious, her wrists tied together with her own long copper-red braid. The comb sticks on top of her head.', None),
+}

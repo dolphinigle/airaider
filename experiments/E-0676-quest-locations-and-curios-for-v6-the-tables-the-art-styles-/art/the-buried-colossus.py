@@ -28,3 +28,8 @@ C = {
 "Scrubbing machine": ("A bronze machine as big as a cow, thrusting out three fast spinning brushes of sharp wire, sparks flying.", "The bronze machine stands still, a thick rope wound tightly around all three brushes.", 1.2),
 "Giant bronze hand": ("A giant bronze hand, its fingertips set on the ground and its fingers standing close together like the bars of a fence.", "Two fingers of the giant bronze hand lie on the ground, and the gap between the others is wide enough to walk through.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Inventor with broken machine": ('A catfolk man, lean and handsome, in a work vest and trousers, goggles on his head, kneeling in despair before a two-legged brass riding machine. One of its legs has come off and lies beside it.', 'A two-legged brass riding machine stands on both legs, and a catfolk man in a work vest and trousers, goggles on his head, stands beside it with both arms in the air, cheering.', 1.3),
+ "Bronze thief": ('A wolfkin woman in a black mask, dark tunic and trousers, roping up a stack of bronze nuts as big as horse collars and glancing guiltily over her shoulder.', 'A wolfkin woman in a black mask, dark tunic and trousers kneels unhappily beside a stack of huge bronze nuts with roped hands, one of the heavy nuts around her neck.', None),
+}

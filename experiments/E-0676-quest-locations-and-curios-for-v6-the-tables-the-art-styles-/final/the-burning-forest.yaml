@@ -99,6 +99,14 @@ curios:
   holds: [recruit]
   rooms: ["Forester's house", Edge of the fire]
   after: She kneels beside the green sapling with a brave smile, her axe over her shoulder.
+  other:
+    sex: man
+    name: "Sad forester"
+    concept: "An elf man in a sooty forester's coat, kneeling sadly beside the last green sapling in a ring of stones."
+    skills:
+    - "shows him that the roots are alive and the forest will grow again"
+    - "promises him to hunt down those who lit the fire"
+    after: "He kneels beside the green sapling with a brave smile, his axe over his shoulder."
 - name: Grinning arsonist
   concept: A grinning red-haired man with a burning torch in his hand, sitting on the edge of a forester's big water tub.
   kind: person
@@ -109,6 +117,14 @@ curios:
   rooms: [Edge of the fire, Burning watchtower, "Fire fighters' clearing"]
   after: He sits in the tub, dripping wet and sour, his hands roped together and the burnt-out torch on the ground.
   classic: arsonist
+  other:
+    sex: woman
+    name: "Grinning arsonist"
+    concept: "A grinning red-haired woman with a burning torch in her hand, sitting on the edge of a forester's big water tub."
+    skills:
+    - "shoots the torch out of her hand, and she falls backwards into the tub"
+    - "pushes her backwards into the tub with one shove"
+    after: "She sits in the tub, dripping wet and sour, her hands roped together and the burnt-out torch on the ground."
 - name: Phoenix
   concept: A proud phoenix with burning red and gold wings on a broken black tree trunk, its long tail feathers glowing.
   kind: animal

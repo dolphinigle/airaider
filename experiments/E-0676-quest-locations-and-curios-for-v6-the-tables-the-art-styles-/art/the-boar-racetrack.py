@@ -28,3 +28,8 @@ C = {
 "Bad-tempered champion boar": ("A huge black boar with a winner's wreath around its neck, charging with lowered head and long tusks, its eyes wild.", "The huge black boar lies on its side with half-closed eyes, the wreath slipped over one ear.", 1.5),
 "Giant track roller": ("A giant stone roller, as wide as a road, in a heavy wooden frame with a long shaft.", "The stone roller is turned aside, its long shaft on the ground and wide open space beside it.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Fallen boar racer": ('An elf man, lean and handsome with a short blond ponytail, in a dusty red leather racing suit with cracked goggles, sitting on a cartwheel and holding his hurt knee.', 'The elf man in a dusty red leather racing suit stands grinning on his bandaged leg, his goggles pushed up, ready to go.', None),
+ "Cheating gambler": ('A catfolk woman, slim and elegant, in a flashy striped coat and trousers, kneeling at a racing saddle on the ground. She looks over her shoulder and stuffs heavy stones into it from a sack.', 'The catfolk woman in a flashy striped coat kneels scowling beside a racing saddle, her wrists tied with leather reins, a sack of stones around her neck.', None),
+}

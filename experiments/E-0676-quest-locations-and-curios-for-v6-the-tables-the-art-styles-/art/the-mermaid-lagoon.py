@@ -28,3 +28,8 @@ C = {
 "Lion with a fish tail": ("A golden lion with a long blue fish tail for its hind part, roaring and slashing with its huge claws.", "The golden lion with the fish tail lies on its back and pats the air with its paws like a playful cat.", 1.2),
 "Gate of two shells": ("Two giant white shells shut like a double door between two stone posts.", "The two giant white shells stand wide open between their stone posts.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Bard without a voice": ("A catfolk woman in a colourful bard's dress with a lute, sitting unhappily on a stone, a thick scarf around her neck, one hand at her sore throat.", "She stands on the stone in her colourful bard's dress and sings with her mouth wide open, the scarf thrown off and one arm in the air.", None),
+ "False mermaid": ('A big, strong orc woman in a wig of green seaweed, a short cloth top and a sewn cloth fish tail, lying on a flat rock with a bag of stolen golden combs.', 'She sits with roped hands and a crooked wig of green seaweed, her own cloth fish tail pulled up to her armpits and tied with a cord.', None),
+}

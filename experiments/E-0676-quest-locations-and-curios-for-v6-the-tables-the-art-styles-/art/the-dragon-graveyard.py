@@ -28,3 +28,8 @@ C = {
 "Lashing tail bone": ("A dragon's long bony tail growing out of a mound of earth, its spiked tip whipping wildly through the air.", "The bony tail is bent into a ring, its spiked tip tied to the mound of earth with a rope.", 1.5),
 "Wall of dragon bones": ("A high wall of round bones from a dragon's back, each as big as a barrel, piled up between two rocks.", "The wall is broken through, with a wide gap between two heaps of giant round bones.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Rider without a dragon": ('A handsome elf man with a long braid, in worn leather armour, sitting in tears beside a big moss-covered dragon skull with an empty saddle on his knees.', 'An elf man with a long braid, in worn leather armour, stands beside a big mossy dragon skull with a saddle over his shoulder, wiping his eyes and smiling.', None),
+ "Dragon tooth thief": ('A masked, wiry human man in dark clothes kneeling in the open jaws of a dragon skull, propped up with a stick, sawing out a tooth. A sack of stolen teeth beside him.', 'The jaws of a huge dragon skull are shut, the furious face and roped hands of a masked human man looking out between the big teeth.', 1.4),
+}

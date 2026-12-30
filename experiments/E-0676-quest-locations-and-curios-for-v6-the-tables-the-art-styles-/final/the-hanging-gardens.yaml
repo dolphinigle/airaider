@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: [Street of flower pots, Flower-hung gate]
   after: She stands beside the bush with a wide grin, the shears over her shoulder and the broken chain at her feet.
+  other:
+    sex: man
+    name: "Gardener in chains"
+    concept: "An elf man with garden shears, chained to a bush cut into a fat angel with donkey's ears, waving to the squad for help."
+    skills:
+    - "breaks his chain open with pincers"
+    - "offers him good pay in a company where jokes are allowed, and he cuts himself free"
+    after: "He stands beside the bush with a wide grin, the shears over his shoulder and the broken chain at his feet."
 - name: Tell-tale lady
   concept: A rich lady in white silk on a stone bench with a back, writing her neighbours' sins into a little book for the angels.
   kind: person
@@ -111,6 +119,14 @@ curios:
   after: She sits tied to the back of the bench with long green ivy, her hands bound and her lips pressed together.
   picture: q247-c1-2
   words: {title: "A rich lady on a stone bench.", before: "a grown, slim woman with a haughty face and high-piled dark hair with pearls, in a long dress of white silk with golden borders, sitting very straight on a white stone bench with a high back. She looks slyly out of the corners of her eyes and writes with a feather pen into a little golden book.", after: "the same woman with the same face, hair and dress, sitting on the same bench, tied to its high back with many turns of long green ivy around her arms and waist, her wrists bound together with ivy in her lap, her lips pressed together, the little book lying shut on the ground."}
+  other:
+    sex: man
+    name: "Tell-tale lord"
+    concept: "A rich lord in white silk on a stone bench with a back, writing his neighbours' sins into a little book for the angels."
+    skills:
+    - "makes the ivy grow around him and the bench"
+    - "roars at him to sit still while he is tied up with ivy"
+    after: "He sits tied to the back of the bench with long green ivy, his hands bound and his lips pressed together."
 - name: Hundred-year-old honey
   concept: A cracked old clay jar as high as a person, full of honey so old that it is as golden and hard as amber.
   kind: thing

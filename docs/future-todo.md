@@ -717,7 +717,7 @@ The art and personality tables use fandom words a general Steam player won't kno
 
 ## FT-080 — A proper name for the game
 
-**Status:** before v6 (the real game's store page) · **Reported:** 2026-12-06 (D-1103 point 1138)
+**Status:** after Early Access (D-1103 point 3963: the domain and the registers) · before v6 (the real game's store page) · **Reported:** 2026-12-06 (D-1103 point 1138)
 
 The designer, verbatim: "pls also add a todo before v6 to give this game a proper name."
 

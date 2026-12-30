@@ -104,6 +104,14 @@ curios:
   rooms: [Goblin soup cave, Tunnel of stolen shoes]
   after: A laughing elf man with messy hair sits in the open sack, his arms stretched out.
   classic: bag that wriggles
+  other:
+    sex: woman
+    name: "Wriggling sack"
+    concept: "A big wriggling sack closed with a chain and a padlock, a woman's two kicking legs in fine riding boots sticking out of a hole in it."
+    skills:
+    - "picks the padlock"
+    - "breaks the chain with a hammer and chisel"
+    after: "A laughing elf woman with tousled hair sits in the open sack, her arms stretched out."
 - name: Orc foreman
   concept: A muscular orc man on a heap of rope ladders, a whip in his fist, shouting orders and counting on his fingers.
   kind: person
@@ -113,6 +121,14 @@ curios:
   holds: [captive]
   rooms: [Crooked goblin mine, Rope bridge shaft]
   after: He sits wrapped in a rope ladder from his shoulders to his knees, his hands tied, still frowning at his fingers.
+  other:
+    sex: woman
+    name: "Orc forewoman"
+    concept: "A muscular orc woman on a heap of rope ladders, a whip in her fist, shouting orders and counting on her fingers."
+    skills:
+    - "sets her a hard sum, and wraps her up while she counts"
+    - "throws a rope ladder around her and pulls it tight"
+    after: "She sits wrapped in a rope ladder from her shoulders to her knees, her hands tied, still frowning at her fingers."
 - name: Troll with silver hair
   concept: A big troll sitting under a mane of real silver hair, which shines and glitters and hangs down over his face to his feet.
   kind: person

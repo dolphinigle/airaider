@@ -28,3 +28,8 @@ C = {
 "Ghost mower": ("A see-through ghost farmer in a straw hat, swinging a long scythe in wide, careless sweeps, his eyes on the grass.", "He leans on his scythe, his straw hat pushed back, and rests.", None),
 "Ghost cow": ("A huge see-through ghost cow with a big bell and a full udder, standing between two wooden gateposts and filling the whole gap. She moos impatiently.", "The cow lies beside the two gateposts, chewing with closed eyes. The gap between them is free.", 1.4),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Soldier home too late": ("A strong, fit orc woman with a thick dark braid, in a faded soldier's coat, sitting on her army pack with a crumpled old letter in her hands, sad and lost.", "A strong, fit orc woman with a thick dark braid sits up on her army pack with wet eyes and a smile, an old letter tucked into her faded soldier's coat over her heart.", None),
+ "Tea leaf reader": ('A sly, handsome human man with brown curls, in a bright waistcoat and sash, stolen rings on all his fingers, peering into a teacup with a false smile. Beside him stands a big wicker basket with a lid.', 'Only the angry face of a handsome human man with brown curls looks out of a big wicker basket, over his roped hands, the lid tied down on top of his head.', None),
+}

@@ -28,3 +28,8 @@ C = {
 "Bather with birch twigs": ("A steaming, red-faced man in a towel, whipping wildly all around him with a thick bundle of birch twigs.", "He sits there as red as a crab with a blissful smile, the birch twigs in his lap.", None),
 "Swollen door": ("A thick wooden door, swollen until it bulges out of its log frame, wet and stuck fast.", "The door stands wide open in its log frame.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Shivering barbarian": ('A tall, strong, fit orc woman in a short leather top, a short leather skirt and sandals, sitting on a rock and shivering, her arms around herself.', 'She sits on the rock with a huge grin, wrapped up to the chin in a thick patchwork coat.', None),
+ "Thief in a wet jumper": ('A grinning man, a handsome Viking warrior with a short blond beard, in a huge, dripping wet woollen jumper and trousers, pulling purses and rings out of a heap of clothes on a bench.', 'He stands fuming in the jumper, now shrunk tightly around him. His arms are inside, its sleeves knotted in front of him.', None),
+}

@@ -28,3 +28,8 @@ C = {
 "Biting poisoned apple": ("A huge, shiny red apple on a little wooden table, dripping green poison. Its wide mouth full of sharp teeth snaps greedily.", "Only a good red half of the apple lies on the little table, without teeth or poison.", 1.3),
 "Locked giant book": ("A giant closed book standing upright like a wall, its red leather cover held shut by a heavy iron clasp with a keyhole.", "The giant book stands open, an archway cut right through its pages.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman without colours": ('A strong elf man, a warrior, all black and white like an unpainted drawing, sitting sadly beside an open box of bright paints.', 'He sits there laughing in full colour, with golden hair, green clothes and rosy cheeks, the box of paints beside him.', None),
+ "Wicked queen": ('A handsome, cold king with a short black beard, in a purple robe and a high paper crown, dipping a red apple into a small pot of bubbling green poison.', 'He stands rolled up in a big sheet of paper tied with ribbon. Only his furious face with its short black beard and his roped hands look out.', None),
+}

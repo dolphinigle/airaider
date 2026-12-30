@@ -101,6 +101,14 @@ curios:
   rooms: ["Trolls' kitchen", Milk cave]
   after: The fire is out, and she sits laughing on the edge of the pot, the ladle over her shoulder.
   classic: person in a cooking pot
+  other:
+    sex: man
+    name: "Cook in the soup"
+    concept: "An elf man in a cook's cap standing waist-deep in a steaming soup pot, tasting the soup with a ladle and pulling a face."
+    skills:
+    - "rakes the fire out from under the pot"
+    - "kicks the fire apart and pulls him up onto the edge"
+    after: "The fire is out, and he sits laughing on the edge of the pot, the ladle over his shoulder."
 - name: Trolls' satyr cook
   concept: A grinning satyr cook, chopping onions beside a cookbook picture of a knight in a soup pot, an empty potato sack at his feet.
   kind: person
@@ -111,6 +119,14 @@ curios:
   rooms: ["Trolls' kitchen", Milk cave]
   after: He stands in the potato sack, which is tied around his neck, with a sour face and wet eyes.
   classic: in a sack to the neck
+  other:
+    sex: woman
+    name: "Trolls' satyr cook"
+    concept: "A grinning satyr woman, the trolls' cook, chopping onions beside a cookbook picture of a knight in a soup pot, an empty potato sack at her feet."
+    skills:
+    - "creeps up while she wipes her eyes and pulls the sack up over her"
+    - "roars at her to climb into the sack herself"
+    after: "She stands in the potato sack, which is tied around her neck, with a sour face and wet eyes."
 - name: Arm of a stone troll
   concept: The broken-off arm of a stone troll, as big as a horse, its hollow inside full of sparkling red crystals.
   kind: thing

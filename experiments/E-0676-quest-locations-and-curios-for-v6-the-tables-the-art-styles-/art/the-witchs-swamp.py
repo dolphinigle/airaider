@@ -28,3 +28,8 @@ C = {
 "Sticky sundew": ("A giant red sundew plant with long, curling arms full of sticky, shining drops, reaching out greedily in all directions.", "All the arms of the sundew are curled tightly around a big ham.", 1.6),
 "Five-headed hydra": ("A big green swamp hydra lying there like a scaly wall, its five heads on long necks hissing in five directions.", "The hydra sits sulking, its five necks tied in one big knot, an open way beside it.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man held by hands": ('A frightened elf woman with a dark brown ponytail, in a fine riding jacket and trousers, sitting on a tree stump. Four muddy grey hands reach out of the ground and hold on tightly to her boots.', 'An elf woman with a dark brown ponytail, in a fine riding jacket and trousers, sits on a tree stump barefoot and laughing, while four muddy grey hands from the ground hold two empty boots.', None),
+ "Witch with giant stocking": ("A cackling man with a pointed blond beard and a warlock's pointed hat, on a stool, knitting a huge striped stocking. A grey zombie hand sticking out of the ground holds the wool for him.", "A man with a pointed blond beard, a warlock's pointed hat over one eye, sits on a stool stuck in a huge striped stocking up to his chest, his hands tied with wool.", None),
+}

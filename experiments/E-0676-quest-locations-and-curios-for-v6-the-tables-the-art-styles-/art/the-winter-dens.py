@@ -28,3 +28,8 @@ C = {
 "Woken warrior": ("A huge wolfkin woman with tangled hair, sitting up in her fur blanket, furious and bleary-eyed, and swinging both fists.", "She is asleep again, still sitting, with the blanket pulled up to her chin.", None),
 "Man stuck in doorway": ("A round doorway of thick logs, and stuck fast in it a big, broad wolfkin man, who fills it completely, embarrassed, with a chicken leg in his hand.", "He sits beside the round doorway and pats his belly. The doorway is open and empty.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Singer in a cage": ('A slim, handsome elf man with wavy, shoulder-length hair and a lute, in a colourful doublet, sitting bored in a cage of thick bones tied with cords, its door locked.', 'A slim elf man with wavy, shoulder-length hair, in a colourful doublet, stands in the open door of a bone cage with a wide smile, a lute on his back.', 1.5),
+ "Sausage thief": ('A tall, strong orc woman with short, spiky red hair, in a black mask, dark shirt and trousers, and a fur coat too short for her. She stuffs long strings of sausages into her sack and into her mouth.', 'An orc woman with short, spiky red hair, in a black mask and fur coat, sits with roped hands, long strings of sausages wound around her up to her sour face, an empty sack beside her.', None),
+}

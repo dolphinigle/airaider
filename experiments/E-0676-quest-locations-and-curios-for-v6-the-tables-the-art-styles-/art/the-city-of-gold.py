@@ -28,3 +28,8 @@ C = {
 "Champion ball player": ("A tall orc woman in leather pads, hurling a heavy black rubber ball with all her might.", "She sits smiling on the rubber ball with her hands on her knees.", None),
 "Solid gold door": ("A heavy double door of solid gold between two stone posts, shut tight.", "Both wings of the golden door stand wide open between the stone posts.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Unhappy golden god": ('A dragonkin woman with golden scales on a stone seat, buried up to her chin in flower chains, stretching out both arms for help.', 'A dragonkin woman with golden scales sits on the edge of the stone seat in a plain grey cloak with a big grin, the flower chains on the ground.', None),
+ "Rival adventurer": ("A smug, handsome man with a neat moustache, in an explorer's hat, shirt and shorts, kneeling and stuffing little golden statues into his bulging backpack.", "A handsome man with a neat moustache, in an explorer's hat, kneels fuming beside his backpack, wrapped in green vines from shoulders to knees, his hands tied before him.", None),
+}

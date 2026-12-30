@@ -28,3 +28,8 @@ C = {
 "Marble discus thrower": ("A living white marble athlete on a round base, a stack of stone discs beside him. He spins and hurls one disc after the other.", "He stands proudly on his base beside the stack, the last disc under one arm, and waves.", 1.6),
 "Overgrown gate": ("A tall iron garden gate between two stone posts, sewn shut all over by ivy stems as thick as an arm.", "Both wings of the iron gate stand open between the stone posts, rags of ivy hanging down from them.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man stuck in a lion": ("A wolfkin woman, tall and strong, in a sleeveless leather vest and trousers, one arm stuck up to the shoulder in a stone lion's mouth. She leans on it and tries to look relaxed, sweat on her forehead.", 'The tall, strong wolfkin woman in a sleeveless leather vest and trousers leans on the stone lion with a broad grin and wiggles all five fingers of her freed hand.', 1.1),
+ "Orchid thief": ('An elf woman with a long copper braid, in a straw hat and a black mask, kneeling at a big stone pot of vines. She digs a glowing white orchid out of it, her sack full of flowers.', 'The elf woman with the long copper braid kneels there with bound hands, wrapped in green vines from her knees to her chin, a flower stuck in her hair.', None),
+}

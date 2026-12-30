@@ -28,3 +28,8 @@ C = {
 "Wax man with mallet": ("A grinning little man of yellow wax, leaning out of a hole in a big stone block and hammering away with a wooden mallet.", "The wax man hangs over the edge of his hole like a soft candle, with a silly face, the mallet on the ground.", 1.0),
 "Golem toll keeper": ("A broad stone golem between two stone posts, one arm stretched out like a barrier. Its other hand holds out a toll dish.", "The stone golem stands outside the two posts and bows, the dish pressed to its chest, the way between the posts free.", 1.7),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Tightrope walker": ('A slim elf woman with red hair in a bun, in a bright circus tunic and leggings, sitting on a coil of torn rope with a long balancing pole. She looks very disappointed.', 'A slim elf woman with red hair in a bun, in a bright circus tunic and leggings, stands on one toe on a coil of rope, a long balancing pole in both hands, and laughs.', None),
+ "False toll collector": ('A smug, curvy woman with chestnut curls, a buttoned blue jacket and long skirt, and a homemade paper uniform hat, counting coins on the bench of open wooden stocks, made for giants.', 'A curvy woman with chestnut curls, a blue jacket and long skirt sits locked in giant wooden stocks, both feet in one hole and both hands in the other, her homemade paper hat over her eyes.', None),
+}

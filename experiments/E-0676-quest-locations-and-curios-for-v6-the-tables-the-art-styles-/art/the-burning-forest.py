@@ -28,3 +28,8 @@ C = {
 "Bear with burnt paws": ("A huge brown bear with smoking red paws, reared up and roaring with pain, lashing out with its claws.", "The bear sits there quietly and looks at its paws, each one wrapped in clean white cloth.", 1.6),
 "Wall of fire": ("A high, roaring wall of flames between two charred black tree trunks.", "The two black trunks stand alone, with only a strip of grey ash between them.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Sad forester": ("An elf man, tall and handsome with long fair hair, in a sooty green forester's coat, kneeling sadly beside one small green sapling in a ring of stones.", 'He kneels beside the green sapling with a brave smile, his axe over his shoulder.', None),
+ "Grinning arsonist": ('A grinning woman with a wild red braid, in a leather jacket and trousers, with sooty hands and a burning torch, sitting on the edge of a big wooden tub of water.', 'She sits in the tub in her leather jacket and trousers, dripping wet and sour, her hands roped together and the burnt-out torch on the ground.', None),
+}

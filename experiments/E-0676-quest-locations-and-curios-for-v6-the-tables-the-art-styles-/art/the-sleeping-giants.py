@@ -28,3 +28,8 @@ C = {
 "Golem shepherd": ("A mossy stone golem in a straw hat, swinging a long shepherd's crook in a wide circle.", "The stone golem leans peacefully on its crook, chewing a blade of grass.", 1.6),
 "Great stone block": ("A huge square stone block between two tall rocks, filling the gap completely, deep drag marks on the ground before it.", "The stone block stands behind one of the two rocks, the gap between them wide open.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Drummer with chained drum": ('A sad, broad-shouldered catfolk man in a blue waistcoat on a tree stump beside his big drum, a heavy chain and padlock wound around it. He stretches out his hands for help.', 'A broad-shouldered catfolk man in a blue waistcoat sits beaming on a tree stump, both drumsticks raised high over his big drum, a travel bag on his back, a heavy chain on the ground.', None),
+ "Rune painter": ("A grinning elf man with long silver hair, in a shirt and paint-spotted apron, painting an evil eye in glowing red on a boulder. A giant's old leather belt lies beside him.", "An elf man with long silver hair, in a shirt and paint-spotted apron, sits buckled to a boulder with a giant's leather belt, his wrists tied, his sour face spotted with red paint.", 1.1),
+}

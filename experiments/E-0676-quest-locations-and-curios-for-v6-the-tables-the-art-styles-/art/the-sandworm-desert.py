@@ -28,3 +28,8 @@ C = {
 "Jaws in the sand": ("A low round crater of sand, two giant curved black jaws shooting up out of its middle and snapping shut.", "The crater is filled up to its rim with smooth sand. The jaws are gone.", 1.1),
 "Sandworm across the way": ("The thick, ringed body of a giant sandworm lying there like a wall, both its ends deep in the sand.", "The worm is gone. Two heaps of sand are left where its ends were, with an open way between them.", 1.5),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Guide in quicksand": ('A broad-shouldered man with a short black beard, in a blue desert headscarf and loose linen shirt, sunk up to his waist in a patch of wet quicksand and waiting patiently under a small sunshade.', 'A broad-shouldered man with a short black beard, in a blue desert headscarf, stands on firm sand beside a wet patch, muddy up to his waist and laughing, a small sunshade over his shoulder.', 1.0),
+ "Robber under a cactus": ('A sly, beautiful woman with dark curls and a brown tunic, holding a curved dagger, lying in wait, dug into the sand up to her chest, a small cactus tied on her head as a disguise.', 'Only the sour face of a beautiful woman with dark curls, under a crooked little cactus, looks out of a hard heap of sand.', 0.7),
+}

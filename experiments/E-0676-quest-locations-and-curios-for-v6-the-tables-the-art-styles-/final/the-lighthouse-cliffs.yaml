@@ -99,6 +99,14 @@ curios:
   holds: [recruit]
   rooms: [Sea arch, Wreck rocks]
   after: She stands there with a fearless grin, one hand raised in a salute, the wheel slung over her back.
+  other:
+    sex: man
+    name: "Captain without a ship"
+    concept: "A man in a wet captain's coat, standing with both hands on a ship's wheel, all that is left of his ship."
+    skills:
+    - "tells him that the company needs somebody who never leaves his post"
+    - "offers him good pay until he can buy a new ship"
+    after: "He stands there with a fearless grin, one hand raised in a salute, the wheel slung over his back."
 - name: Ship wrecker
   concept: A dragonkin woman in an oilskin coat, sitting on a heap of old net and trying on the rings of wrecked sailors.
   kind: person
@@ -109,6 +117,14 @@ curios:
   rooms: [Great fog horn, Windy cliff top]
   after: She sits there wrapped tightly in the old net up to her chin, her roped hands sticking out and a cork float on her head.
   classic: ship wrecker; wrapped in a net
+  other:
+    sex: man
+    name: "Ship wrecker"
+    concept: "A dragonkin man in an oilskin coat, sitting on a heap of old net and trying on the rings of wrecked sailors."
+    skills:
+    - "pulls the net up from under him and ties it shut"
+    - "rolls a gold ring into the net, and pulls it shut when he crawls in after it"
+    after: "He sits there wrapped tightly in the old net up to his chin, his roped hands sticking out and a cork float on his head."
 - name: Narwhal skull
   concept: The white skull of a narwhal on a driftwood stand, its long twisted horn glittering in all colours like mother-of-pearl.
   kind: thing

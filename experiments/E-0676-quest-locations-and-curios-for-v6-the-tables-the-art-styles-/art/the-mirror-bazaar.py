@@ -28,3 +28,8 @@ C = {
 "Crocodile in a mirror": ("A golden mirror with a green swamp behind the glass, a huge crocodile leaning halfway out of it and snapping its jaws.", "The mirror's glass is whole and smooth, and the crocodile lies far back in the swamp behind it.", 1.5, "figure"),
 "Door with a mirrored handle": ("A tall mirror door shut in its silver frame, without any handle on it. Only deep in its glass a golden handle can be seen.", "The mirror door stands wide open in its silver frame.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman in a snow globe": ('A giant glass ball on a golden foot, snow whirling inside it, a handsome elf man with shoulder-length dark hair, in furs, knocking for help on the glass from within.', 'An elf man with shoulder-length dark hair, in winter furs, stands laughing on a golden foot with snow on his hair, the glass ball gone.', 1.4),
+ "Blackmailer with letters": ('An elegant elf woman with pinned-up red hair, in a long velvet dress and a silk scarf, sitting on a trunk full of folded letters and reading one of them aloud with a nasty smile.', 'An elegant elf woman with pinned-up red hair, in a long velvet dress, sits on a closed trunk, gagged with her own silk scarf, her wrists tied with a pink ribbon, and rolls her eyes.', None),
+}

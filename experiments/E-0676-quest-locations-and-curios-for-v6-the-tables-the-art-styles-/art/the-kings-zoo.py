@@ -28,3 +28,8 @@ C = {
 "Chained ape": ("A huge black ape chained to an iron post by its tight collar, roaring and punching all around with its long arms.", "The ape sits there calmly and rubs its neck, the open collar and chain lying beside it.", 1.5),
 "Python after lunch": ("An enormous spotted python lying in high coils between two wooden posts, a thick bulge in its belly, its eyes half shut.", "The python lies fast asleep in a neat coil beside one post, and the way between the posts is free.", 1.3),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Lion tamer without lions": ("A wolfkin man, broad-shouldered and in his prime, in a red coat with gold buttons, sitting sadly on a lion's round stool, an empty hoop in his hand.", 'He stands on the round stool with a beaming smile, the hoop held high.', None),
+ "Monster feeder": ("A cruelly grinning, handsome man with rolled-up sleeves and a stained apron beside an open iron cage, stirring a traveller's boots and hat into a bucket of red slop.", 'He sits in the locked iron cage with roped hands and a sour face, and the bucket stands outside.', 1.3),
+}

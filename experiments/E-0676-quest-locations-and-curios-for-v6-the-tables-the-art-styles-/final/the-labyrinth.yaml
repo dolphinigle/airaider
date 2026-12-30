@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: [Dead end of arrows, "Lost travellers' camp"]
   after: He stands in the heap of paper and proudly holds up one big finished map.
+  other:
+    sex: woman
+    name: "Desperate map maker"
+    concept: "A catfolk woman with a pencil behind each ear, sitting in a heap of crumpled maps and tearing at her hair."
+    skills:
+    - "draws the last missing corner of her map with her"
+    - "tells her that the company needs somebody who never stops searching"
+    after: "She stands in the heap of paper and proudly holds up one big finished map."
 - name: False arrow painter
   concept: A woman in a red headscarf with a sack of stolen purses, drawing a false arrow on a stone block to lead travellers astray.
   kind: person
@@ -109,6 +117,14 @@ curios:
   holds: [captive]
   rooms: [Dead end of arrows, Crossing of stone bulls]
   after: She sits on the ground with a rope snare tight around her ankles, its rope wound around her wrists and chalk all over her face.
+  other:
+    sex: man
+    name: "False arrow painter"
+    concept: "A man in a red headscarf with a sack of stolen purses, drawing a false arrow on a stone block to lead travellers astray."
+    skills:
+    - "lays a rope snare behind him and pulls it tight"
+    - "lays a rope snare behind him and roars, and he jumps back into it"
+    after: "He sits on the ground with a rope snare tight around his ankles, its rope wound around his wrists and chalk all over his face."
 - name: Glowing chalk rock
   concept: A white rock as high as a person's chest, made of chalk that glows softly like the moon.
   kind: thing

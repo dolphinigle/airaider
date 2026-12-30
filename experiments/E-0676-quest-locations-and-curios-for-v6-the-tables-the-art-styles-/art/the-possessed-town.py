@@ -28,3 +28,8 @@ C = {
 "Wardrobe with an arm": ("A big old wooden wardrobe, a long red demon arm shooting out between its doors and swiping with sharp claws.", "The wardrobe stands there quietly, both its doors shut tight.", 1.5),
 "Gate with teeth": ("A wooden double gate between two posts, shut tight and gnashing two rows of long wooden teeth.", "Both halves of the gate stand wide open, each held fast by a thick beam, their teeth still.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Possessed blacksmith": ("A frightened, strong man in a shirt and blacksmith's apron, floating above his chair and stretching out his hands. A ghostly red demon with horns rides on his back.", 'He sits on the chair with clear eyes and wild hair, laughing and rolling up his sleeves. The demon is gone.', 1.6),
+ "Horseshoe thief": ("A sly, handsome man in a dark hooded coat with a small demon's mark on his cheek, stuffing iron horseshoes into a big flour sack.", 'He stands in the flour sack, tied up at his neck, only his sour, floury face looking out. The horseshoes lie on the ground.', None),
+}

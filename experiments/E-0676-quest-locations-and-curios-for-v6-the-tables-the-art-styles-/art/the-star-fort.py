@@ -28,3 +28,8 @@ C = {
 "Singing cannon cleaner": ("A singing woman in a gunner's blue coat, pushing a very long brush in and out of a cannon, its back end shooting out far behind her.", "She sits on the cannon with the long brush across her knees and swings her legs.", None),
 "Row of chained cannons": ("Three heavy black cannons standing wheel to wheel, held together by one thick iron chain.", "Two heavy cannons stand far apart, a wide gap between them, the thick chain on the ground.", 1.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Soldier on one leg": ('A broad-shouldered wolfkin man in a blue coat, wobbling on one leg on a stool, a cannonball balanced on his head, biting back a laugh.', 'He stands on both legs before the stool, broad-shouldered in his blue coat, laughing out loud, the cannonball under his arm and a pack on his back.', 1.5),
+ "Officer in golden chair": ("A vain, beautiful woman with long auburn curls, a huge feathered hat and a blue coat full of medals, sitting in a golden chair and pointing with a marshal's staff.", 'She sits tied to the golden chair with golden cords, her hands behind it, the feathers of her huge hat drooping over her auburn curls and her face sour.', None),
+}

@@ -28,3 +28,8 @@ C = {
 "Branding woman": ("A strong woman in a red hood and a leather apron beside a bucket of water, jabbing with a long, glowing branding iron.", "She smiles and waves everybody through, the iron standing cold in the bucket of water.", None),
 "Stove in the archway": ("A big black iron kitchen stove, pushed into a brick archway between its two pillars and filling it completely, a bent stovepipe on top.", "The brick archway is free and open. The black stove stands beside it.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Angry cellar owner": ('A cross, broad-shouldered catfolk man in a shirt with rolled-up sleeves, trousers and an apron, a frying pan in one hand. He holds one ear shut and waves for help.', 'The broad-shouldered catfolk man in a shirt with rolled-up sleeves, trousers and an apron grins, the frying pan over his shoulder and a travel bag on his back.', None),
+ "Praying cultist": ('A woman with long dark curls, in a red hooded robe, kneeling at a wooden prayer bench with her eyes closed and her hands folded, a small horned idol before her.', 'The woman with long dark curls, in a red hooded robe, kneels at the wooden prayer bench with an annoyed face, her folded hands roped together and tied to the bench.', None),
+}

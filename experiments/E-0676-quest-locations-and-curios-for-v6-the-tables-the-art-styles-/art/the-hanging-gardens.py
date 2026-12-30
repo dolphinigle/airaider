@@ -28,3 +28,8 @@ C = {
 "Angry angel gardener": ("An angry angel with white wings and a halo over his straw hat, swinging a rake wildly from side to side, a trampled flower bed behind him.", "He leans on his rake and smiles at a flower bed full of fresh flowers.", None),
 "Gate with falling water": ("A stone gate with a roaring curtain of water falling inside it from post to post, and a rusty iron wheel at its side.", "The stone gate stands open and dripping, with only a few last drops falling inside it.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Gardener in chains": ("A handsome elf man with tied-back brown hair, a green apron and garden shears, chained by one ankle to a green bush cut into a fat angel with donkey's ears, waving for help.", "An elf man in a green apron stands with a wide grin beside a bush cut into a fat angel with donkey's ears, garden shears over his shoulder, a broken chain at his feet.", None),
+ "Tell-tale lady": ('A rich, handsome lord with a neat black beard, in a white silk coat, on a stone bench with a back, peering sideways with a sly smile while he scribbles in a little book.', 'A rich lord with a neat black beard, in a white silk coat, sits tied to the back of a stone bench with long green ivy, his hands bound and his lips pressed together.', None),
+}

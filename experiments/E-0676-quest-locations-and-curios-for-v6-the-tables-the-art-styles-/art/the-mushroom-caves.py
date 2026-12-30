@@ -28,3 +28,8 @@ C = {
 "Needle mushroom": ("A round mushroom as high as a person's chest, bristling with long needles and shooting them off to all sides.", "The mushroom stands there round and bald, without a single needle.", .8),
 "Grumpy mushroom people": ("Three stout walking mushrooms with broad brown caps, arms and wrinkled, grumpy faces, standing hand in hand like a fence.", "The three stout mushrooms stand in a neat row, one behind the other, and bow with their broad caps.", 1.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Lost cook": ("A broad-shouldered catfolk man in a white cook's hat, rolled-up shirt and apron, sitting unhappily on a full mushroom basket and holding up a burnt-out candle.", "He sits on his full mushroom basket beaming, his cook's hat straight, a big ladle held high.", None),
+ "Drunk druid thief": ("A drunk, pretty woman in druid's robes, with long red curls and a mushroom cap for a hat, hugging a big mushroom and grinning over a heap of stolen purses and wine jugs.", 'She still hugs the big mushroom, sober and sour now, her hands roped together around its stalk.', 1.2),
+}

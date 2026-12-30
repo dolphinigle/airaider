@@ -99,6 +99,14 @@ curios:
   holds: [recruit]
   rooms: [Street of kicked-in doors, Boarded-up church]
   after: She still sits on the orc, laughing, with bandaged knuckles, a travel bag and her frying pan over her shoulder.
+  other:
+    sex: man
+    name: "Farmer with a pan"
+    concept: "A broad-shouldered farmer, a man with bleeding knuckles, sitting on a knocked-out orc and waving to the squad for help with his frying pan."
+    skills:
+    - "bandages his knuckles, and he asks where the next orcs are"
+    - "binds up his hand and offers him good pay for that frying pan"
+    after: "He still sits on the orc, laughing, with bandaged knuckles, a travel bag and his frying pan over his shoulder."
 - name: Bribed watchman
   concept: A human man in a village watchman's coat, sitting in a wheelbarrow and counting the coins that the orcs gave him.
   kind: person
@@ -111,6 +119,14 @@ curios:
   classic: tied up in a wheelbarrow
   picture: q107-c1-2
   words: {title: "A man in a watchman's coat in a wheelbarrow.", before: "a stout, grown human man with a round red face, a brown moustache and a bald head, in a long dark blue village watchman's coat with brass buttons and a yellow scarf, a lantern at his belt, sitting comfortably in a big wooden wheelbarrow and counting gold coins from one hand into the other with a sly, happy smile.", after: "the same man with the same face, moustache and blue coat, lying on his back in the same wheelbarrow with his knees up, his two wrists bound to its two handles with his own yellow scarf, his eyes turned down in shame. The coins are gone."}
+  other:
+    sex: woman
+    name: "Bribed watchwoman"
+    concept: "A human woman in a village watchwoman's coat, sitting in a wheelbarrow and counting the coins that the orcs gave her."
+    skills:
+    - "roars at her, and she puts her hands up"
+    - "speaks to her conscience until she holds out her hands"
+    after: "She lies in the wheelbarrow with her knees up, her wrists bound to its handles with her own scarf, looking ashamed."
 - name: Ogre's splintered club
   concept: An ogre's splintered club, as high as a person, stuck in the ground, veins of pure silver glittering all through its night-black wood.
   kind: thing

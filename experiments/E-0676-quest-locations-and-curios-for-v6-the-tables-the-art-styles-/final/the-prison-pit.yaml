@@ -92,6 +92,14 @@ curios:
   rooms: [Tunnel of spoons, Bottle-shaped cell]
   after: She stands laughing on top of the mound of earth, the bent spoon held high like a sword.
   classic: escaped convict
+  other:
+    sex: man
+    name: "Convict in a hole"
+    concept: "A dragonkin man in striped prison clothes, stuck up to his waist in a mound of earth, a bent spoon in his hand."
+    skills:
+    - "widens his tunnel with a few blows of a pickaxe"
+    - "pulls him out by both arms"
+    after: "He stands laughing on top of the mound of earth, the bent spoon held high like a sword."
 - name: Seller of false keys
   concept: A sly wolfkin man holding his long coat open, with fifty false keys hanging in it for desperate prisoners.
   kind: person
@@ -104,6 +112,14 @@ curios:
   classic: shackled hand and foot
   picture: q253-c1-1
   words: {title: "A sly wolfkin man with keys in his coat.", before: "a grown, lean furry wolfkin man with a sly wolf's head and snout, shaggy brown fur all over and a bushy tail, in a long, worn, dark green coat. He holds the coat wide open with both hands and winks, and on its red lining hang rows and rows of iron and brass keys, about fifty, on little hooks.", after: "the same man with the same wolf's face, fur and coat, standing with a sour face, his wrists in iron shackles in front of him and his ankles in iron shackles joined by a short chain, a key still in his fingers, and dozens of keys scattered on the ground around his feet."}
+  other:
+    sex: woman
+    name: "Seller of false keys"
+    concept: "A sly wolfkin woman holding her long coat open, with fifty false keys hanging in it for desperate prisoners."
+    skills:
+    - "asks to see one of the keys work, and she locks herself in shackles to show it"
+    - "barks at her like the prison master, and she steps into the shackles"
+    after: "She stands there shackled hand and foot with a sour face, her keys all around her, and none of them fits."
 - name: Money bag in chains
   concept: A leather money bag as tall as a person, locked in heavy chains like a prisoner, gold shining through a burst seam.
   kind: thing

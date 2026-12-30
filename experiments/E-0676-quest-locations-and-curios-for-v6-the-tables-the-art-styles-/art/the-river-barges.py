@@ -28,3 +28,8 @@ C = {
 "Purple signal lamp": ("A big brass ship's lamp on an iron post, flashing dazzling purple light in broad beams.", "The brass lamp on its post is dark, with a round hole in its glass.", 1.7),
 "Stranded paddle wheel": ("An old wooden paddle wheel from a barge, wedged tightly between two tall wooden posts.", "The wheel between its two posts has a wide gap right through it, the broken-out paddles lying beside it.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Runaway thrall": ('A lean, handsome catfolk man in a simple linen tunic, peeping anxiously out of a big round basket, its lid on his head like a hat. He has a dark silver collar around his neck.', 'He stands up in the basket in a simple linen tunic, with a bare neck and a cheeky grin, holding the lid like a shield.', 1.0),
+ "Drum master": ('A burly orc man with a bald head and a thick black beard, in purple and gold, beating a great drum with one fist and cracking a whip with the other.', 'The burly orc man with a bald head and a thick black beard, in purple and gold, stands stuck in his own great drum up to his armpits, his hands roped together before him, and snorts with anger.', None),
+}

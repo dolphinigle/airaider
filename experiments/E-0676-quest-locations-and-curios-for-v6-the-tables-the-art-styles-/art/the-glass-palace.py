@@ -28,3 +28,8 @@ C = {
 "Fairy with glass marbles": ("A laughing fairy man in a red coat, kneeling on the ground and rolling out heaps of coloured glass marbles.", "He sits there wiping tears of laughter from his eyes, all his marbles in a glass bowl before him.", None),
 "Invisible glass wall": ("A wall of clear glass between two golden posts, so clean that only the nose prints and hand prints on it and a faint gleam can be seen.", "There is an opening as high as a person in the glass between the posts, and the broken pieces lie below it.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman with one glass slipper": ('A handsome man with tousled dark hair, in a patched grey shirt and breeches, sitting on a big orange pumpkin, one foot in a glass slipper and the other one bare.', 'A man with tousled dark hair, in a patched grey shirt and breeches, sits on a big orange pumpkin with a big grin, in sturdy boots, and holds a glass slipper up like a trophy.', None),
+ "Cruel glassblower": ('A fairy woman with wasp wings, grown up and beautiful, with a cruel smile, a black bun and a leather apron over a work dress. Through a long iron pipe she blows a glass bubble big enough to lock somebody up in.', 'A fairy woman with wasp wings, a black bun and a leather apron over a work dress sits inside her own big glass bubble with roped wrists, her nose pressed flat against the glass.', None),
+}

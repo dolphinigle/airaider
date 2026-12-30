@@ -28,3 +28,8 @@ C = {
 "Devil with a paint box": ("A thin red devil with horns, painting a monster's face onto a guard with a brush. The guard's painted fangs and claws have already become long, sharp and real.", "The guard has a plain clean face and no claws, and the devil looks into his empty paint box.", None),
 "Iron stage curtain": ("A heavy iron stage curtain with rusty rivets, let down to the ground in a tall iron frame.", "The iron curtain hangs rolled up at the top of its tall frame, and the way under it is open.", 2.3),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Thieving tenor": ('A dragonkin woman in a dark opera gown with a tall collar, an old red stage curtain around her shoulders as a cloak, sneaking stolen golden candlesticks under it.', 'A dragonkin woman is rolled up in the red curtain to the chin with a golden cord around it, deeply insulted, the candlesticks at her feet.', None),
+ "Ballerina with a torn shoe": ('A big strong orc man in a white ballet doublet and white tights, short dark curls, sitting on a trunk and looking sadly at his torn pink dancing shoe.', 'A big strong orc man with short dark curls, in a white ballet doublet and white tights, stands on the tips of his toes beside the trunk, arms in a circle over his head, beaming.', None),
+}

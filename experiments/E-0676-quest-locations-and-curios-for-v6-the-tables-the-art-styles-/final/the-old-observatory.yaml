@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: [Owl loft, Telescope roof]
   after: She stands there free and laughing, with a few white feathers left on her armour.
+  other:
+    sex: man
+    name: "Knight covered in owls"
+    concept: "A knight, a handsome man in full armour, buried under white owls with halos that pull at his hair, stretching out one hand for help."
+    skills:
+    - "squeaks like a mouse in the grass, and all the owls fly off"
+    - "screams like an eagle, and all the owls take flight"
+    after: "He stands there free and laughing, with a few white feathers left on his armour."
 - name: Star globe thief
   concept: A masked dragonkin woman with a sack of loot on her back, leaning far into a globe of brass rings to steal its golden ball.
   kind: person
@@ -111,6 +119,14 @@ curios:
   after: She sits stuck between the brass rings, her hands roped together and her face sour.
   picture: q246-c1-2
   words: {title: "A masked dragonkin woman at a globe of brass rings.", before: "a grown dragonkin woman with a human face, two curved black horns, long black hair and a slim dark red tail, a black mask over her eyes, in a tight grey thief's jacket and trousers, a bulging sack on her back. She leans with her head and both arms deep into a big globe made of open brass rings on a brass foot, as high as she is, and grabs the golden ball in its middle.", after: "the same woman with the same horns, hair and clothes, stuck up to her waist inside the same globe, its brass rings closed tightly around her, her face sour, the mask hanging around her neck, her wrists tied together with rope in front of her, the golden ball above her head and the sack on the ground beside the foot."}
+  other:
+    sex: man
+    name: "Star globe thief"
+    concept: "A masked dragonkin man with a sack of loot on his back, leaning far into a globe of brass rings to steal its golden ball."
+    skills:
+    - "turns the crank, and the rings close around him"
+    - "creeps up from behind and gives the rings a good push"
+    after: "He sits stuck between the brass rings, his hands roped together and his face sour."
 - name: Fallen star
   concept: A small white star lying in a cracked stone basin, glittering and shining like a diamond as big as a head.
   kind: thing

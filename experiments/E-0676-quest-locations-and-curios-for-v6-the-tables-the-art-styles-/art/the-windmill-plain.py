@@ -28,3 +28,8 @@ C = {
 "Goat in a helmet": ("A stubborn billy goat with a red-plumed knight's helmet stuck on its horns, charging with its head down.", "The goat stands there peacefully and chews on the red plume of the helmet, which lies before it.", .8),
 "Windmill across the road": ("A small windmill with an open doorway right through its foot. Its four sails whirl so fast across the doorway that they are one blur.", "The sails of the windmill stand still in a cross, and the doorway between them is free.", 2.3),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Windmill fighter": ("A handsome, broad-shouldered man with curly brown hair in dented knight's armour, sitting on the ground with a bent lance and a bump on his head, glaring angrily upwards.", 'He sits up straight in his dented armour with shining eyes and salutes with his bent lance.', None),
+ "Fake giant slayer": ("A beautiful, slim dragonkin woman in shiny golden armour, leaning on a wagon wheel as tall as she is. Vainly she shows off a giant's tooth of yellow cheese, full of holes.", 'She stands with spread arms in front of the same wagon wheel, as tall as she is, roped to it by both wrists, and pouts. The cheese tooth lies on the ground.', None),
+}

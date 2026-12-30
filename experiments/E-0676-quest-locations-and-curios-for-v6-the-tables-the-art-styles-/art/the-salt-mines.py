@@ -28,3 +28,8 @@ C = {
 "Miner mad with thirst": ("A ragged miner with cracked lips and wild eyes, an iron ring on his ankle, swinging his pickaxe in a wide stroke.", "He sits on the ground with a peaceful smile, a full cup in his hands, the pickaxe beside him.", None),
 "Wall of salt blocks": ("A high wall of big white salt blocks, stacked tightly between two wooden props.", "The salt wall has a hole in it, big enough to walk through.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Runaway in the salt": ('A small wooden mine cart heaped with white salt. A frightened catfolk man hides in it, only his eyes, cat ears and fingertips looking out of the salt.', 'A catfolk man, lean and handsome, in a ragged shirt and trousers, stands in the cart with a wide smile, shaking the salt out of his shaggy hair.', 0.9),
+ "Saboteur": ('An elf woman in black clothes, slim, with a long dark braid, kneeling at a thick wooden roof prop and secretly sawing it through.', 'An elf woman in black clothes, with a long dark braid, sits roped to the wooden prop by her chest and wrists, looking up with a very worried face.', 1.7),
+}

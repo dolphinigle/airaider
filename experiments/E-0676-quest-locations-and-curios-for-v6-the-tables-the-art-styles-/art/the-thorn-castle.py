@@ -28,3 +28,8 @@ C = {
 "Cursed spinning wheel": ("A black wooden spinning wheel whirling by itself, its long, glowing needle stabbing forward like a lance.", "The black spinning wheel stands still, a silver thimble on the tip of its needle.", 1.2),
 "Wall of thorns": ("A wall of black thorn branches, twice as high as a person, stuck full of rusty swords.", "The wall of black thorns has a wide gap in it, rusty swords still hanging in both halves.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Sleeping princess": ("A handsome elf man with long golden hair, in shining armour with a prince's small crown, asleep in a tall chair, his sword on his knees, roses growing around his feet.", 'He sits in the tall chair wide awake with a huge grin, his sword raised high.', 1.3),
+ "Thief in slippers": ("A slim orc woman with a long black braid, in dark clothes and soft felt slippers, sitting on a full sack with silver candlesticks sticking out, and trying on a king's long nightcap.", 'She sits on the sack and pouts, the long nightcap pulled down over her eyes, her wrists tied with a curtain cord.', None),
+}

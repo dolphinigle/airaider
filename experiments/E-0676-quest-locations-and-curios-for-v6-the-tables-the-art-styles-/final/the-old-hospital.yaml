@@ -99,6 +99,14 @@ curios:
   holds: [recruit]
   rooms: [Hall of iron beds, Old operating room, Broken sun hall]
   after: "He stands in a heap of broken plaster, stretching his strong arms and laughing."
+  other:
+    sex: woman
+    name: "Woman in plaster"
+    concept: "A woman standing stiff in white plaster from her neck to her toes, only her face looking out and begging the squad for help."
+    skills:
+    - "cracks the plaster all over with a small hammer"
+    - "chisels her free like a sculptor with a statue"
+    after: "She stands in a heap of broken plaster, stretching her strong arms and laughing."
 - name: "Quack with slime bucket"
   concept: "A grinning dragonkin man in a top hat and stained doctor's coat, sitting on a stool, filling medicine bottles from a slime bucket."
   kind: person
@@ -109,6 +117,14 @@ curios:
   rooms: [Cold waiting hall, Hospital pharmacy]
   after: "He sits on the stool in a tightly tied straitjacket, his top hat crooked and his face sulky."
   classic: quack doctor; straitjacket
+  other:
+    sex: woman
+    name: "Quack with slime bucket"
+    concept: "A grinning dragonkin woman in a top hat and stained doctor's coat, sitting on a stool, filling medicine bottles from a slime bucket."
+    skills:
+    - "gives her her own green medicine to drink, and she turns too dizzy to run"
+    - "holds out a straitjacket for her like a fine new coat, and she slips into it"
+    after: "She sits on the stool in a tightly tied straitjacket, her top hat crooked and her face sulky."
 - name: Mould under glass
   concept: "A loaf of bread under a glass dome on a small table, grown over with mould that glows blue and glitters like diamonds."
   kind: thing

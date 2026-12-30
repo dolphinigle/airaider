@@ -99,6 +99,14 @@ curios:
   rooms: [Root stairway, Mossy library]
   after: She sits there grinning, a new map rolled up under her arm and the shovel over her shoulder.
   classic: treasure hunter
+  other:
+    sex: man
+    name: "Treasure hunter"
+    concept: "A dragonkin man with rope and shovel on his back, sitting on a broken column, a fat snail eating the last corner of his map."
+    skills:
+    - "knows how the old city was built and draws him a new map"
+    - "offers him a new map and a fair share of every treasure"
+    after: "He sits there grinning, a new map rolled up under his arm and the shovel over his shoulder."
 - name: Statue head thief
   concept: A wolfkin woman bending deep into a big wicker basket, hiding the marble heads of statues in it.
   kind: person
@@ -109,6 +117,14 @@ curios:
   rooms: [Overgrown market hall, Flowering dining room]
   after: The lid of the basket is tied down with thick rope, and her two angry eyes look out from under it.
   classic: in a basket with the lid tied
+  other:
+    sex: man
+    name: "Statue head thief"
+    concept: "A wolfkin man bending deep into a big wicker basket, hiding the marble heads of statues in it."
+    skills:
+    - "sneaks up, tips him in and shuts the lid"
+    - "roars behind him, and he jumps into the basket to hide"
+    after: "The lid of the basket is tied down with thick rope, and his two angry eyes look out from under it."
 - name: Silver birch
   concept: A young birch growing out of a broken marble tub, its bark of real silver peeling off in rolls.
   kind: thing

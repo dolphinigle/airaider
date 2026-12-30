@@ -28,3 +28,8 @@ C = {
 "Burning wheel": ("A big burning wooden wheel swinging on a long iron arm from a tall post, sparks and flames flying off it.", "The wheel hangs still on its iron arm, black and smoking.", 2.0),
 "Door with a stone block": ("A heavy stone door, shut tight in its rough stone frame. Beside it stand a big square stone block and a sunken square stone plate of the same size.", "The square block stands on the plate, and the stone door is wide open.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Miner without light": ("A dragonkin man, broad and strong, in a miner's helmet and work vest, sitting on a rock with a pickaxe across his knees. He frowns and shakes a lamp that has gone out.", "He sits on the rock in his miner's helmet and laughs, holding up the brightly burning lamp.", None),
+ "False demon": ('An elf woman badly painted red, in a short ragged top and skirt, with paper horns and a rope tail, frying a sausage on a stick over a small fire.', 'She sits there, painted red, with a sour face, her wrists and ankles tied together with her own rope tail, one paper horn bent.', None),
+}

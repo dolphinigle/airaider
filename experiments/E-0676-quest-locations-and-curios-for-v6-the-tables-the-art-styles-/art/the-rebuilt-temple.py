@@ -28,3 +28,8 @@ C = {
 "Stonecutter with hiccups": ("A dusty, unhappy stonecutter on a marble block, shaken by a mighty hiccup, his cheeks puffed out. A mallet flies from his hand, and a heap of more lies beside him.", "He sits calmly on his marble block with his eyes half closed, a mallet safe in his lap.", None),
 "Hungry stone face": ("A giant grey stone face between two broken columns, its lips pressed together and its brows drawn down. A big empty stone bowl stands before its chin.", "The mouth of the giant stone face is wide open like a doorway, and it looks content.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Unpaid stonemason": ('A strong, broad-shouldered man with a short red beard, in dusty work clothes, sitting on a marble block with a grim face and turning his empty purse upside down.', 'The strong, broad-shouldered man with a short red beard, in dusty work clothes, sits on the marble block with a big smile, a stone hammer over his shoulder.', None),
+ "Prophet with a turnip": ('An orc woman with a long black braid, in a long white robe with a red demon mark on it, standing on an upturned bucket. With burning eyes she holds up a big turnip in both hands.', 'The orc woman with a long black braid, in a long white robe with a red demon mark on it, sits on the upturned bucket with a sour face, her wrists roped together and the turnip on a string around her neck.', 1.3),
+}

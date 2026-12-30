@@ -28,3 +28,8 @@ C = {
 "Rolling boulder": ("A huge round boulder with one angry eye, rolling along at full speed, stones and dust flying up around it.", "The boulder stands still and sulks, four big stones jammed under it.", 2.0),
 "Gate with an eye": ("A closed stone gate with two heavy doors and a big living eye above them, red, sore and in a very bad mood.", "Both stone doors stand wide open, and the big eye above them is clear and friendly.", 2.4),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man caught by an eye": ("A catfolk woman in a thick climber's coat, held stiff in the glowing yellow ray from a boulder with one huge eye. She cries for help, one arm stretched out.", "The boulder's huge eye is squeezed shut and watering. The woman stands beside it and throws both arms in the air for joy.", 1.1),
+ "Mad astronomer": ('A grinning, handsome man with a pointed black beard, in a starry robe and a very long scarf, leaning back in a big swivel chair like a villain. He strokes the little eyeball monster in his lap.', 'He sits tied to his chair with his own long scarf, his wrists roped and his bearded face offended. The little monster sleeps beneath it.', None),
+}

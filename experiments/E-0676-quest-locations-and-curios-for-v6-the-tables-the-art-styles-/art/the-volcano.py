@@ -28,3 +28,8 @@ C = {
 "Lava snake": ("A giant snake of glowing lava, as thick as a tree, shooting out of a cracked black rock with its jaws wide open.", "The snake is dull grey stone, curled up on its rock with its jaws still open. A little steam rises from it.", 1.7),
 "Fat lava toad": ("A giant fat toad of black lava rock with red fire glowing in its cracks, squeezed tightly between two tall rocks and glaring.", "The way between the two rocks is free. The toad sits beside one of them, chewing with closed eyes.", 1.7),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Monster hunter": ('A wolfkin woman, tall and fit, in leathers hung with claws and teeth, sitting sadly on a rock with her giant crossbow broken in two on her knees.', 'She sits on the rock with a wide grin and hugs her giant crossbow, which is whole again.', None),
+ "Fire worshipper": ("A dragonkin man, tall and lean, in a red robe with flame patterns, holding a torch to a knight of straw. Behind him is a boulder painted with a demon's face.", 'He sits against the painted boulder with a sour face, a thick chain around him and the rock, his hands in irons.', 1.3),
+}

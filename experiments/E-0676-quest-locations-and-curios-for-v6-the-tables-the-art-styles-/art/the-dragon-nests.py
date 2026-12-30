@@ -28,3 +28,8 @@ C = {
 "Spiked tree trap": ("A young tree bent down by a tight rope, slamming a board full of long iron spikes down onto the ground.", "The tree stands up straight, with the spiked board high in the air and the loose rope hanging down.", 1.9),
 "Drake stuck between trees": ("A fat green drake, a small dragon stuck fast by its round belly between two huge tree trunks, paddling helplessly with all four legs.", "The gap between the two trunks is free. The green drake sits beside them and licks its scraped belly.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man up a tree": ('A frightened catfolk woman in a short tunic and trousers, clinging with arms and legs to the top of a thin, bare tree trunk.', 'A catfolk woman in a short tunic and trousers stands at the foot of a thin, bare tree trunk with a proud smile, her chin up and her hands on her hips.', 2.1),
+ "Dragon's claw polisher": ("A green-scaled dragonkin woman in a servant's dress and apron, sitting on a tree stump and filing a huge dragon claw smooth. A small golden dragon hangs around her neck.", "A green-scaled dragonkin woman in a servant's dress and apron sits on a tree stump with a sour face, shackled hand and foot, white dust all over her nose.", None),
+}

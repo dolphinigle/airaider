@@ -103,6 +103,14 @@ curios:
   after: She stands there laughing with the long log on her shoulder and one fist raised.
   picture: q208-c1-2
   words: {title: "An orc woman sitting on a long log.", before: "a tall, very strong grown orc woman with green skin, short lower tusks and a red-brown ponytail, in a sleeveless leather top, a checked wool skirt and boots, sitting on a long, smooth, round throwing log that lies on the ground. A broken piece of a thatched roof with a bit of its beam is stuck on one end of the log. She looks up with big, pleading eyes, her hands folded.", after: "the same woman with the same face, ponytail and clothes, standing upright and laughing, the same long log, now clean, balanced on her shoulder and held with one arm, her other fist raised high."}
+  other:
+    sex: man
+    name: "Banned log thrower"
+    concept: "A strong orc man sitting on his long throwing log, a piece of somebody's roof still stuck on it, looking up with big, pleading eyes."
+    skills:
+    - "challenges him to a log-throwing match, and gladly loses"
+    - "tells him that enemies have roofs too"
+    after: "He stands there laughing with the long log on his shoulder and one fist raised."
 - name: Spy with a yoke
   concept: A woman dressed as a water carrier, sitting beside her wooden yoke and secretly drawing the walls in a little book.
   kind: person
@@ -113,6 +121,14 @@ curios:
   rooms: [Below the green hill, Thatched round houses]
   after: She kneels with the yoke across her shoulders, both wrists roped to its ends, and glares at the little book on the ground.
   classic: wooden yoke
+  other:
+    sex: man
+    name: "Spy with a yoke"
+    concept: "A man dressed as a water carrier, sitting beside his wooden yoke and secretly drawing the walls in a little book."
+    skills:
+    - "roars at him until he drops the book"
+    - "promises that nobody will feed him to the chief's boars if he gives himself up"
+    after: "He kneels with the yoke across his shoulders, both wrists roped to its ends, and glares at the little book on the ground."
 - name: Boar with silver bristles
   concept: A huge war boar dozing on its belly, its back full of long bristles of pure shining silver, some of them lying loose around it.
   kind: animal

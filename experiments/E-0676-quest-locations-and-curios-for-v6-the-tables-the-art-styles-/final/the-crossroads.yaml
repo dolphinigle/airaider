@@ -92,6 +92,14 @@ curios:
   rooms: [Hill of broken wheels, Lonely inn]
   after: He stands there proudly in his armour and a checked kilt, one hand on his hip.
   classic: knight who lost a bet
+  other:
+    sex: woman
+    name: "Knight without trousers"
+    concept: "A human woman, a knight on a milestone, in shining armour above and striped bloomers below, blushing and waving to the squad for help."
+    skills:
+    - "sews her a fine checked kilt from a blanket"
+    - "lends her a checked blanket and tells her that heroes wear kilts"
+    after: "She stands there proudly in her armour and a checked kilt, one hand on her hip."
 - name: Soul salesman
   concept: A smiling man in a loud checked suit beside a huge open trunk full of sample contracts, luring travellers into signing.
   kind: person
@@ -101,6 +109,14 @@ curios:
   holds: [captive]
   rooms: [Lonely inn, Hill of broken wheels]
   after: He is strapped into the upright trunk like a coat, with only his sour face and his tied hands sticking out.
+  other:
+    sex: woman
+    name: "Soul saleswoman"
+    concept: "A smiling human woman in a loud checked suit beside a huge open trunk full of sample contracts, luring travellers into signing."
+    skills:
+    - "asks whether a whole person fits in the trunk, and she climbs in to show it"
+    - "cracks every single knuckle, and she hides in her own trunk"
+    after: "She is strapped into the upright trunk like a coat, with only her sour face and her tied hands sticking out."
 - name: Purse on a small gallows
   concept: A small wooden gallows, no taller than a person, with a fat purse dangling from its rope as bait.
   kind: thing

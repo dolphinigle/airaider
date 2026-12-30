@@ -28,3 +28,8 @@ C = {
 "Sneezing stone king": ("A sitting stone king with sand streaming out of his nose, bent forward in a mighty sneeze. His long stone sceptre crashes down before him.", "The stone king sits upright with a clean nose and a wide, happy smile, his sceptre beside him, a heap of sand at his feet.", 1.8),
 "Door with a sand sack": ("A heavy carved stone slab, closed tight between two stone posts. A rope runs from it over a wooden wheel to a half-empty sack of sand.", "The slab hangs high up between its two posts, and the way under it is open. The heavy sack has sunk to the ground.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Happy sacrifice": ('A dazed, smiling wolfkin woman in a white linen dress with a golden cup, tied to a painted chair with flower garlands. A big curved knife lies ready on a small stone altar beside her.', 'The wolfkin woman in the white linen dress sits on the painted chair, wide awake with both fists raised, the garlands torn off and the cup thrown away.', None),
+ "Fake mummy": ('An elf woman badly wrapped in bandages, her pointed ears, long auburn hair, blouse and trousers sticking out, standing stiff like a mummy. She hides a sack of golden cups behind her back.', 'The elf woman with long auburn hair, in a blouse and trousers, stands there sourly, her neck and wrists locked in a wooden yoke, her bandages hanging down.', None),
+}

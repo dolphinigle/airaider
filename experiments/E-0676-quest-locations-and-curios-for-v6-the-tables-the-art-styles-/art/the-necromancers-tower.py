@@ -28,3 +28,8 @@ C = {
 "Zombie waiter with tray": ("A stiff zombie waiter in a black tailcoat, whirling round and round with a heavy silver tray at the end of his outstretched arm.", "He stands quite still and carefully balances a full bowl of soup on his silver tray.", None),
 "Door held by arms": ("A heavy black door in a stone frame. Six long grey zombie arms grow out of the frame and hold it tightly shut.", "The black door stands wide open, and the six grey arms hang down limp from the frame.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "False zombie": ("A catfolk woman, beautiful and curvy, in a ragged dress, her green face paint running off. One arm is stretched out stiffly like a zombie's, the other waves for help.", 'A catfolk woman in a ragged dress grins with half the green paint wiped off, a dirty towel over her shoulder.', None),
+ "Clumsy necromancer's helper": ('A baffled elf woman with chin-length silver hair, slender and pretty, in a black robe too big for her, waving a bone wand at a skeleton that sits slumped on a chair.', 'An elf woman in a black robe too big for her sits tied back to back with the skeleton on its chair, her wrists roped and her silver hair standing on end.', None),
+}

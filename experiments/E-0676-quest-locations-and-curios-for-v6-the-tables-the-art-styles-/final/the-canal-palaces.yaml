@@ -92,6 +92,14 @@ curios:
   rooms: [Palace roof terrace, Snail stair courtyard]
   after: Her sour face looks out of a hole in the painting, the frame sits tight around her arms, and her wrists are tied.
   classic: blackmailer
+  other:
+    sex: man
+    name: "Blackmailing painter"
+    concept: "An elf man at an easel, grinning as he paints two nobles in a secret kiss, to sell the picture to them."
+    skills:
+    - "shouts so suddenly that he jumps head first into his own painting"
+    - "creeps up and pulls the painting down over his head"
+    after: "His sour face looks out of a hole in the painting, the frame sits tight around his arms, and his wrists are tied."
 - name: Lady with poisoned wine
   concept: A laughing lady in a black silk gown, splashing smoking green wine from a big jug at everybody who passes.
   kind: person
@@ -111,6 +119,14 @@ curios:
   holds: [recruit]
   rooms: [Dark canal, Narrow back canal, Palace boathouse]
   after: She dances barefoot beside the broken tub and laughs.
+  other:
+    sex: man
+    name: "Man in a mortar tub"
+    concept: "A human man in a sailor's shirt, stuck with both feet in a tub of hard mortar and scolding loudly."
+    skills:
+    - "splits the mortar with one well-placed blow"
+    - "pours on vinegar until the mortar is soft again"
+    after: "He dances barefoot beside the broken tub and laughs."
 - name: Giant powdered wig
   concept: A white powdered wig as tall as a person on a wooden stand, the corner of a small locked box peeping out of its curls.
   kind: thing

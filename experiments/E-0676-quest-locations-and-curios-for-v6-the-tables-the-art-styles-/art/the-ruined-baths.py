@@ -28,3 +28,8 @@ C = {
 "Attacking carpet": ("A striped carpet rearing up like a cobra, whipping its fringed end forward.", "The striped carpet stands there as a tight, quiet roll, with a cord tied around it.", 1.4),
 "Curtain of hot lamps": ("Hundreds of burning brass lamps hanging on long chains from a beam between two marble columns, a dense, glowing curtain.", "The lamps hang high up under the beam between the two columns, and the way below them is free.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man in a towel": ('A strong, fit wolfkin woman in a short top and a skirt, both wrapped from big white towels, very embarrassed, holding them tight.', 'A strong, fit wolfkin woman stands beaming in a coat and trousers made of red carpet, a white towel over her shoulder.', None),
+ "Assassin painting daggers": ('A lean elf man with a long silver ponytail, in black silk with a cloth over his mouth, sitting on a cushion and painting green poison onto small daggers.', 'A lean elf man with a long silver ponytail, in black silk with a cloth over his mouth, sits on a cushion with a furious look, roped from his shoulders to his knees, wrists too, with green paint on his nose.', None),
+}

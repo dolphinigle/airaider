@@ -28,3 +28,8 @@ C = {
 "Lady putting on a collar": ("An old woman in purple silk, closing a silver collar around the neck of a big knight with a sword. One of his eyes already glows purple.", "The collar lies open on the ground. The knight rubs his neck, his eyes clear, and the old woman looks the other way.", None),
 "Footmen at the door": ("Two tall, blank-eyed footmen in purple tailcoats and silver collars. They lean with their backs against a closed double door of dark wood in its frame.", "The double door is wide open in its frame. The two footmen bow deeply, one on each side of it.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Exiled noble": ('A proud dragonkin man, broad-shouldered, in a royal coat with torn-off badges, sitting on a stool and polishing a black boot. He looks up with pleading eyes.', 'He sits on the stool as proud as a king, shining badges on his coat, the black boots kicked over.', None),
+ "Queen with a mirror": ('A cold, handsome king with a short black beard, in black velvet and gold, sitting on a stool. He holds a hand mirror in one hand and a glowing purple collar ready in the other.', 'He sits there with a measuring tape wound tightly around his wrists, his crown slipped down over his eyes.', None),
+}

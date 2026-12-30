@@ -28,3 +28,8 @@ C = {
 "Crocodile in a pit": ("A square pit edged with stones, a torn straw mat over it. A big crocodile shoots up out of it with snapping jaws.", "A firm lid of tied wooden poles covers the pit, and two sad yellow eyes look out between them.", 1.5),
 "Curtain of snakes": ("A stone gateway with dozens of long green snakes hanging down in it, side by side like a curtain.", "The snakes hang peacefully from the two gateposts, like a curtain drawn aside, and the gateway is free.", 2.3),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Explorer full of darts": ("A sweating elf woman with a loose copper-red ponytail and explorer's clothes, sitting with her arms over her head, thirty little feathered darts stuck in her hat and her backpack.", "An elf woman with a loose copper-red ponytail and explorer's clothes stands there laughing and holds up her hat, which is full of little holes.", None),
+ "False snake god": ('A woman in a short green top and a long green skirt, wearing a huge painted snake mask with a long red cloth tongue, sitting cross-legged behind a bowl of fruit and gold.', 'A woman with short black hair, a short green top and a long green skirt sits there with a red face, a huge snake mask beside her, its long red cloth tongue tied around her arms and wrists.', None),
+}

@@ -28,3 +28,8 @@ C = {
 "Iron crab": ("A rusty iron crab as big as a cow with one glowing red eye, snapping forward with claws as long as swords.", "The iron crab lies on its back with its legs in the air, its red eye dark and its claws still.", 1.1),
 "Broken bridge machine": ("An iron drawbridge standing straight up between two rusty posts, its chain and crank jammed with thick roots.", "The iron bridge lies flat on the ground between its two rusty posts.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Trapped scrap collector": ('A wolfkin man, strong and broad-shouldered, in patched work clothes, sitting on the ground in pain, one boot caught between the teeth of two big rusty gears.', 'A wolfkin man in patched work clothes sits beside two big rusty gears and laughs, wiggling his bare toes, his empty boot still stuck between them.', None),
+ "Copper pipe thief": ('A catfolk man, lean and wiry, in a sleeveless leather jerkin, with a scarf over his nose, kneeling beside a broken wagon wheel and stuffing copper pipes into a sack.', 'A catfolk man in a sleeveless leather jerkin, with a scarf over his nose, sits sour-faced with his back against a broken wagon wheel, both wrists roped to its spokes.', None),
+}

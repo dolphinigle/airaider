@@ -101,6 +101,14 @@ curios:
   rooms: [Icicle hall, Glacier mouth]
   after: She stands in a puddle, dripping and laughing, both arms stretched up high.
   classic: person frozen in ice
+  other:
+    sex: man
+    name: "Man frozen in ice"
+    concept: "A dragonkin man in a traveller's coat, frozen up to his neck in a block of clear ice and calling to the squad for help."
+    skills:
+    - "melts the block with a slow, warm spell"
+    - "lights small fires all around the block and thaws him gently"
+    after: "He stands in a puddle, dripping and laughing, both arms stretched up high."
 - name: Looter in sleeping bag
   concept: A slim elf man in white furs, sitting in a thick fur sleeping bag and counting stolen silver cups.
   kind: person
@@ -110,6 +118,14 @@ curios:
   holds: [captive]
   rooms: [Ice shaft, Forest under the ice]
   after: He sits laced up to his chin in his own sleeping bag like a caterpillar, his roped hands sticking out at the top, looking sour.
+  other:
+    sex: woman
+    name: "Looter in sleeping bag"
+    concept: "A graceful elf woman in white furs, sitting in a thick fur sleeping bag and counting stolen silver cups."
+    skills:
+    - "roars like a snow bear, and she hides in her sleeping bag and is laced in"
+    - "sneaks up from behind and pulls all the laces tight"
+    after: "She sits laced up to her chin in her own sleeping bag like a caterpillar, her roped hands sticking out at the top, looking sour."
 - name: Frost crystal
   concept: A single giant snowflake of glowing, glittering blue crystal, as high as a person, standing upright in a lump of ice.
   kind: thing

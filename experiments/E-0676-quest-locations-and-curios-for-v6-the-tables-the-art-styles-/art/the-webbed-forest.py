@@ -28,3 +28,8 @@ C = {
 "Praying mantis": ("A green mantis, taller than a person, slashing with both its sickle arms.", "The green mantis stands there with its arms folded and its head bowed, as if praying.", 1.3),
 "Webbed forest gate": ("A wooden forest gate between two thick posts, held shut under layers of white web as thick as blankets.", "The wooden gate stands wide open, with a few rags of web on its two posts.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Huntress in a cocoon": ("A white silk cocoon standing upright like a huge egg, the angry, handsome face of an elf man with blond hair and a green hunter's hat looking out of it.", "An athletic elf man with blond hair, in a green hunter's hat and leather jerkin, stands laughing in the torn halves of a white silk cocoon, his bow over his shoulder.", 1.15),
+ "Signpost swindler": ('A catfolk man, sly, lean and handsome, in a white silk scarf, dark waistcoat and trousers, twisting a wooden signpost with two blank arrow boards the wrong way round, a finger on his smiling lips.', 'A catfolk man in a white silk scarf, dark waistcoat and trousers hugs a wooden signpost with both arms, his wrists roped together on its other side, his cheek against the wood, looking sour.', 1.3),
+}

@@ -81,6 +81,14 @@ curios:
   rooms: ["Losers' sofa room", Loan office, "Cheaters' cellar"]
   after: He throws a big armful of torn bills into the air like confetti and laughs.
   classic: gambler in debt
+  other:
+    sex: woman
+    name: "Gambler in debt"
+    concept: "A catfolk woman in a gambler's coat with card suits on it, up to her waist in a heap of unpaid bills."
+    skills:
+    - "reads through the bills, and most of them were paid long ago"
+    - "haggles her debts down to one copper coin and pays it"
+    after: "She throws a big armful of torn bills into the air like confetti and laughs."
 - name: Loan shark
   concept: An orc woman in a fur coat, putting her boots up on a golden pillory and counting other people's rings.
   kind: person
@@ -91,6 +99,14 @@ curios:
   rooms: [Loan office, Pawn room]
   after: She stands stooped with her head and hands locked in the golden pillory, scowling, and the rings lie at her feet.
   classic: loan shark; pillory
+  other:
+    sex: man
+    name: "Loan shark"
+    concept: "An orc man in a fur coat, putting his boots up on a golden pillory and counting other people's rings."
+    skills:
+    - "creeps up behind him and claps the pillory shut over him"
+    - "demands every ring back with interest, until he lays his neck in the pillory himself"
+    after: "He stands stooped with his head and hands locked in the golden pillory, scowling, and the rings lie at his feet."
 - name: Guard caught in a card
   concept: A giant glowing card of fate on a golden stand, a horned devil guard sunk into it up to his chest, stuck and struggling.
   kind: thing

@@ -28,3 +28,8 @@ C = {
 "Vain architect": ("An annoyed elf man in a purple coat, chiselling an armed guard out of a stone block. The guard's head and spear arm are already alive, the rest is still stone.", "He measures the guard's nose with a folding ruler, his chisel on the ground. The guard is stiff grey stone all over.", None),
 "Fallen stone ear": ("A giant carved ear of yellow stone, standing upright on the ground like a wall.", "The giant stone ear has a hole as big as a door right through it, with rubble beside it.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Spellbound stone carver": ('A tired dragonkin woman in a dusty sleeveless top and work trousers, her hands bound to a hammer by glowing purple threads, hammering at a stone stump. She looks up, begging for help.', 'She leans on the stone stump in a dusty sleeveless top and work trousers, laughing with clear eyes, her hammer over her shoulder and the threads gone.', None),
+ "Jailer lifting iron balls": ('A strong, grinning woman jailer with a tight blonde plait, in black leather, cracking a whip with one hand. With the other she lifts a big iron ball on a chain like a weight.', 'She sits on the ground with a sour face, her wrists in irons and the big iron ball chained to her ankle.', None),
+}

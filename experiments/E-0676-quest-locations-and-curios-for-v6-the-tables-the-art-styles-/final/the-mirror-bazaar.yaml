@@ -101,6 +101,14 @@ curios:
   rooms: [Snow mirror row, Market under the mirror roof]
   after: The glass is gone, and she stands laughing on the golden foot with snow on her hair.
   classic: person in a crystal ball or mirror
+  other:
+    sex: man
+    name: "Man in a snow globe"
+    concept: "A glass ball higher than a person on a golden foot, an elf man in winter furs knocking for help from inside the whirling snow."
+    skills:
+    - "breaks the glass with one well-aimed blow"
+    - "makes the glass ball burst like a soap bubble"
+    after: "The glass is gone, and he stands laughing on the golden foot with snow on his hair."
 - name: Blackmailer with letters
   concept: An elegant elf man on a trunk full of other people's love letters, reading one of them aloud with a nasty smile.
   kind: person
@@ -111,6 +119,14 @@ curios:
   rooms: [Flower mirror arcade, Lane of empty frames]
   after: He sits on the closed trunk, gagged with his own silk scarf, his wrists tied with a pink letter ribbon, and rolls his eyes.
   classic: blackmailer
+  other:
+    sex: woman
+    name: "Blackmailer with letters"
+    concept: "An elegant elf woman on a trunk full of other people's love letters, reading one of them aloud with a nasty smile."
+    skills:
+    - "creeps up behind her and ties a scarf over her mouth"
+    - "knows her own darkest secret, and she goes quiet and gives herself up"
+    after: "She sits on the closed trunk, gagged with her own silk scarf, her wrists tied with a pink letter ribbon, and rolls her eyes."
 - name: Pot of liquid mirror
   concept: A black iron pot on three legs, full of bubbling liquid silver that mirrors everything around it.
   kind: thing

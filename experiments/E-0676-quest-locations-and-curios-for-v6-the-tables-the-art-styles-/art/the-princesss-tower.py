@@ -28,3 +28,8 @@ C = {
 "Collapsing homemade ladder": ("A tall, crooked stepladder nailed together from odd sticks, tottering to one side. Its joints burst, and broken rungs rain down from it.", "The stepladder stands firm and straight, thick rope wound around every joint.", 2.1),
 "Black knight": ("A giant knight in black armour with a tiny pink ribbon on his helmet, standing between two stone pillars. His shield, as wide as a door, fills the whole gap.", "He kneels beside one pillar with his helmet off, his shield on the ground. The gap between the pillars is open.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Long-haired prisoner": ('A bored, handsome man in a linen shirt and trousers on a stool, chin on his hand. He is half buried in his own copper-red braid, thick as an arm and coiled all around him.', 'He laughs and shakes his short copper-red hair. The cut-off braid lies in a heap beside him.', None),
+ "Strict governess": ('A stern, striking man, clean-shaven, in a high-necked black coat, sitting very straight on a chair with three books on his head. A ring of big iron keys hangs at his belt.', 'He sits stiff and sour on his chair, his hands roped behind it, the three books still on his head.', None),
+}

@@ -28,3 +28,8 @@ C = {
 "Angry glassblower": ("A furious bare-chested orc man in a leather apron, swinging a glowing ball of glass on a long pipe.", "He sits on an upturned bucket, breathing calmly, the long pipe across his knees and the glass on it cold.", None),
 "Golden dragon on cart": ("A huge golden dragon statue on a wooden cart with a broken wheel, tilted and stuck fast.", "The cart with the golden dragon stands level on four good wheels, turned lengthwise, with plenty of room beside it.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Honest appraiser": ('A stocky, broad-shouldered dragonkin man in a torn gilded coat over a plain white shirt, sitting on his trunk with a stiff, sad face, his small golden scales in his lap.', 'A stocky, broad-shouldered dragonkin man in a neatly mended gilded coat over a plain white shirt stands beside his trunk with an eyeglass in one eye, almost smiling.', None),
+ "Forger": ('An elf woman with pinned-up auburn hair, in a fine waistcoat, blouse and long skirt, sitting on the bench of open wooden stocks and painting grey lead coins with gold paint.', 'An elf woman with pinned-up auburn hair, in a fine waistcoat, blouse and long skirt, sits with her ankles and wrists locked in wooden stocks and golden paint on the tip of her nose, looking offended.', None),
+}

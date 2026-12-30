@@ -28,3 +28,8 @@ C = {
 "Furious log splitter": ("A furious orc woman at a chopping block, swinging a big axe, the halves of split logs flying in all directions.", "She sits on her chopping block and wipes her forehead, the split logs neatly stacked beside her.", None),
 "Wall of burning logs": ("A high stack of thick red logs, burning from end to end with roaring flames.", "The black, burnt-out logs have fallen apart, with a wide gap between two low heaps.", 1.6),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Sleepless charcoal burner": ('A broad-shouldered, sooty orc man with dark rings under his eyes, in a leather apron and rolled-up sleeves, swaying half asleep on a one-legged stool and reaching out for help.', 'A sooty orc man in a leather apron stands beside a fallen one-legged stool, wide awake and laughing, a rolled-up blanket over his shoulder.', None),
+ "Charcoal weigher": ('A sly, slim dragonkin man in a gilded coat, sitting in a wheelbarrow of charcoal and secretly pressing down his tiny golden scales with one thumb.', 'A slim dragonkin man in a gilded coat sits in a wheelbarrow of charcoal with a sour face, his wrists roped to its handles, tiny golden scales dangling over his forehead.', None),
+}

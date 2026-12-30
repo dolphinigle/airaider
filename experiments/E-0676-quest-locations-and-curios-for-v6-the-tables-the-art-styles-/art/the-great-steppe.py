@@ -28,3 +28,8 @@ C = {
 "Steppe wrestler": ("A giant, bare-chested orc man shining with oil, lunging forward with wide open arms for a crushing hug.", "He sits on the ground laughing and holds up one thumb.", None),
 "Tent in the way": ("A big round tent of white felt, pitched tightly between two tall standing stones, its red door flaps laced shut.", "The tent still stands between its two stones, its red flaps tied back, an empty way leading right through it.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Horse tamer without horses": ('A sad wolfkin man, broad-shouldered and in his prime, in riding clothes with a lasso, sitting beside an empty saddle and holding up the cut end of a rope.', 'The wolfkin man in riding clothes stands grinning with a saddle over his shoulder and swings his lasso.', None),
+ "Thirsty tribute collector": ('An orc woman, strong and beautiful with a long black plait, in full black iron armour, lying belly down over a big barrel and sucking white milk out of it through a straw.', 'The orc woman in full black iron armour lies belly down over a big barrel, wrists and ankles roped together under it, a straw just out of reach.', 1.2),
+}

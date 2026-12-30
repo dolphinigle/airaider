@@ -102,6 +102,14 @@ curios:
   rooms: [Fairy ring, Tavern under the roots]
   after: He sits on the log with his own handsome face again, laughing and feeling his ears.
   classic: person cursed into an animal
+  other:
+    sex: woman
+    name: "Woman with a donkey's head"
+    concept: "A strong woman in a weaver's apron with the grey head of a donkey, sitting on a log and staring sadly at a carrot."
+    skills:
+    - "breaks the fairies' curse with a counter spell"
+    - "knows the old rhyme that undoes this joke, and says it aloud"
+    after: "She sits on the log with her own beautiful face again, laughing and feeling her ears."
 - name: Fairy key thief
   concept: A smug fairy woman with brown moth wings, sitting on a thick root and threading stolen keys on a long string.
   kind: person
@@ -111,6 +119,14 @@ curios:
   holds: [captive]
   rooms: [Hollow tree of keys, Street of little doors]
   after: She sits there sulking with her wrists in iron cuffs, her long string of keys wound around her from shoulders to waist.
+  other:
+    sex: man
+    name: "Fairy key thief"
+    concept: "A smug fairy man with brown moth wings, sitting on a thick root and threading stolen keys on a long string."
+    skills:
+    - "snaps a pair of iron cuffs around his wrists before he can blink"
+    - "roars at him to hold out his hands for the cuffs"
+    after: "He sits there sulking with his wrists in iron cuffs, his long string of keys wound around him from shoulders to waist."
 - name: Mushroom with golden dust
   concept: A beautiful mushroom as tall as a person, its cap thick with glittering gold dust, a little heap of gold already under it.
   kind: thing

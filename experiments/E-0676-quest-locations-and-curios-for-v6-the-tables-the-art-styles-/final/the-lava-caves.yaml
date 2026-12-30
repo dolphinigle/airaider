@@ -102,6 +102,14 @@ curios:
   holds: [recruit]
   rooms: [Fire worm tunnels, Endless stair, Chain cave]
   after: She sits on the rock and laughs, holding up the brightly burning lamp.
+  other:
+    sex: man
+    name: "Miner without light"
+    concept: "A dragonkin man with a miner's helmet and pickaxe, sitting on a rock in the dark and shaking a lamp that has gone out."
+    skills:
+    - "lights the lamp with flint and shows him the way"
+    - "fills the lamp with fresh oil and lights it"
+    after: "He sits on the rock and laughs, holding up the brightly burning lamp."
 - name: False demon
   concept: An elf man painted red, with paper horns and a rope tail, frying himself a stolen sausage over a small fire.
   kind: person
@@ -111,6 +119,14 @@ curios:
   holds: [captive]
   rooms: ["Demons' kitchen cave", "Brutes' sleeping cave"]
   after: He sits there with a sour face, his wrists and ankles tied together with his own rope tail, one paper horn bent.
+  other:
+    sex: woman
+    name: "False demon"
+    concept: "An elf woman painted red, with paper horns and a rope tail, frying herself a stolen sausage over a small fire."
+    skills:
+    - "greets her in the demons' language, and she does not understand a word"
+    - "creeps up and ties her with her own tail"
+    after: "She sits there with a sour face, her wrists and ankles tied together with her own rope tail, one paper horn bent."
 - name: Shed fire worm skin
   concept: The empty skin of a giant worm, red and shining like copper, lying in folds over a low rock.
   kind: thing

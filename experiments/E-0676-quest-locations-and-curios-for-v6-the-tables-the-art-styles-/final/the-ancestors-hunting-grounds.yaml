@@ -101,6 +101,14 @@ curios:
   after: She sits on the rock with a wide grin, her bow over her shoulder and all her arrows back in the quiver.
   picture: q210-c1-2
   words: {title: "A dragonkin huntress on a rock with a ghost hare on her knee.", before: "a slim grown dragonkin woman with a woman's face, light brown skin, two short curved green horns, a scaled green tail and a long black braid, in a leather hunting vest and trousers, sitting on a low grey rock, a bow in one hand, the other hand raised helplessly, looking around for help. On her knee sits a cheeky, see-through, pale blue glowing ghost hare with long ears, a wooden arrow stuck harmlessly through its misty body.", after: "the same woman with the same face, horns, tail and clothes on the same rock with a wide grin, her bow over her shoulder, all her arrows with red feathers standing neatly in the quiver at her hip, and no hare anywhere."}
+  other:
+    sex: man
+    name: "Hunter with a bow"
+    concept: "A dragonkin hunter, a man, sitting helplessly on a rock, looking around for help, a cheeky ghost hare on his knee with his arrow right through it."
+    skills:
+    - "blesses his arrows, so that they can hit even a ghost, and the hare runs"
+    - "offers him good pay and enemies that arrows do hit"
+    after: "He sits on the rock with a wide grin, his bow over his shoulder and all his arrows back in the quiver."
 - name: Elegant big-game hunter
   concept: An elf lady in a white hunting coat and a feathered hat, sawing the tall glowing antlers off a sad ghost stag on a rope.
   kind: person
@@ -111,6 +119,14 @@ curios:
   rooms: [Ancestors' tents, Painted hide gate]
   after: She kneels there scowling with roped hands, and beside her stands the ghost stag, free, with her feathered hat on its antlers.
   classic: big-game hunter
+  other:
+    sex: man
+    name: "Elegant big-game hunter"
+    concept: "An elf gentleman in a white hunting coat and a feathered hat, sawing the tall glowing antlers off a sad ghost stag on a rope."
+    skills:
+    - "roars like a lion right behind him"
+    - "shoots the hat off his head, and he gives up"
+    after: "He kneels there scowling with roped hands, and beside him stands the ghost stag, free, with his feathered hat on its antlers."
 - name: Bear made of stars
   concept: A big dark blue bear dozing on its belly, its fur full of loose stars that glitter like diamonds, some fallen to the ground.
   kind: animal

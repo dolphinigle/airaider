@@ -99,6 +99,14 @@ curios:
   holds: [recruit]
   rooms: [Hall of stone coffins, "Stone knights' hall"]
   after: She sits on the edge of the stone coffin, wide awake and smiling, her sword across her knees.
+  other:
+    sex: man
+    name: "Knight who overslept"
+    concept: "An elf man in old silver armour, sitting in a stone coffin, cobwebs in his hair, looking lost and stretching out a hand for help."
+    skills:
+    - "tells him gently that three hundred years have passed"
+    - "brings him a very big and very late breakfast"
+    after: "He sits on the edge of the stone coffin, wide awake and smiling, his sword across his knees."
 - name: Grave robber
   concept: A wolfkin woman with a shovel on her back, kneeling beside a huge open sack and stuffing silver candlesticks into it.
   kind: person
@@ -111,6 +119,14 @@ curios:
   classic: grave robber; in a sack to the neck
   picture: q009-c1-2
   words: {title: "A wolfkin woman with a sack.", before: "a grown, wiry wolfkin woman with a woman's face, brown wolf ears, a brown tail and a messy brown braid, in a patched dark green coat and trousers, a shovel strapped to her back. She kneels beside a huge open brown sack, as high as her chest, and with a greedy grin stuffs silver candlesticks into it.", after: "the same woman with the same face, braid and ears, sitting inside the same huge brown sack, which is pulled up and tied with a thick rope around her neck like a collar, so that only her head looks out at the top, with a furious face. The shovel lies on the ground beside the sack."}
+  other:
+    sex: man
+    name: "Grave robber"
+    concept: "A wolfkin man with a shovel on his back, kneeling beside a huge open sack and stuffing silver candlesticks into it."
+    skills:
+    - "plays a risen corpse so well that he hides in his own sack"
+    - "howls like the dead until he hides in his own sack"
+    after: "He sits in the sack, which is tied tightly around his neck, only his furious face and his ears looking out."
 - name: Wreath that never withers
   concept: A funeral wreath on a stone stand, laid there a thousand years ago, its white flowers still fresh and softly glowing.
   kind: thing

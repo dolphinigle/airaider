@@ -100,6 +100,14 @@ curios:
   after: She stands beside the stump laughing, the axe over her shoulder and one fist raised.
   picture: q341-c1-2
   words: {title: "An orc woman pulling at an axe in a stump.", before: "a tall, muscular grown orc woman with green skin, small tusks and a thick black plait, in a brown woodcutter's vest with fur at the collar, dark trousers and boots, pulling with both hands and gritted teeth at the long handle of a big axe. Its blade is stuck in a thick, knee-high pine stump and frozen fast under a lump of clear blue ice.", after: "the same woman with the same face, plait and clothes, standing beside the same stump and laughing, the big axe over her shoulder and her other fist raised high. In the top of the stump is only a deep cut with a few splinters of ice."}
+  other:
+    sex: man
+    name: "Man with stuck axe"
+    concept: "A broad orc man in a woodcutter's vest, pulling with both hands at an axe that is frozen fast in a thick pine stump."
+    skills:
+    - "pours strong spirits over the ice, and the axe comes loose"
+    - "grips the axe with him and pulls until it comes loose"
+    after: "He stands beside the stump laughing, the axe over his shoulder and one fist raised."
 - name: Scout in a snowman
   concept: A snowman with a carrot nose, but with real grey wolf ears and two angry eyes that follow the squad.
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: [Snowed-in road, Snow-capped stumps]
   after: A wolfkin man sits in a heap of snow, roped from his shoulders to his knees, his hands tied and the carrot behind one ear.
   classic: rope from shoulders to knees
+  other:
+    sex: woman
+    name: "Scout in a snowman"
+    concept: "A snowman with a carrot nose, but with a wolfkin woman's real grey ears and two angry eyes that follow the squad."
+    skills:
+    - "roars so loudly that all the snow falls off her"
+    - "creeps up from behind and winds a rope around the whole snowman"
+    after: "A wolfkin woman sits in a heap of snow, roped from her shoulders to her knees, her hands tied and the carrot behind one ear."
 - name: Glowing blue lichen
   concept: A small dead pine, hung all over with long threads of magic lichen that glitter as blue as sapphires.
   kind: thing

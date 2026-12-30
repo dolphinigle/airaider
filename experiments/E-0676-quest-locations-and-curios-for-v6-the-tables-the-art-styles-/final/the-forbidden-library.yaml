@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: [Upside-down study, Tower of floating books]
   after: She sits on the edge of the giant book, laughing, with torn bits of paper in her hair.
+  other:
+    sex: man
+    name: "Man buried under books"
+    concept: "An orc man in leather armour, buried up to his chest under a big heap of fallen books."
+    skills:
+    - "lifts the heavy books off him and pulls him out"
+    - "piles the books into a neat tower beside him, until he is free"
+    after: "He sits on the heap of books, laughing, with an open book on his head like a hat."
 - name: Map thief
   concept: An elf man in fine black gloves, standing at a reading desk and cutting a map out of an old book with a tiny knife.
   kind: person
@@ -109,6 +117,14 @@ curios:
   holds: [captive]
   rooms: [Map room, Cellar of chained books]
   after: He stands chained to the desk by both wrists, with a sour face and his empty pockets turned out.
+  other:
+    sex: woman
+    name: "Map thief"
+    concept: "An elf woman in fine black gloves, standing at a reading desk and cutting a map out of an old book with a tiny knife."
+    skills:
+    - "orders her hands onto the desk in the voice of a head librarian"
+    - "sneaks up and closes the book's own chain around her wrists"
+    after: "She stands chained to the desk by both wrists, with a sour face and her empty pockets turned out."
 - name: Paper tree
   concept: A small white tree growing out of a heap of old books, its leaves golden pages covered with glowing letters.
   kind: thing

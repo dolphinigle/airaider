@@ -28,3 +28,8 @@ C = {
 "Dragon with a fishhook": ("A small green river dragon with a long snaky body, a big iron fishhook stuck in its lip. It thrashes about in pain and snaps its jaws.", "The little river dragon lies there peacefully with its chin on the ground, without any hook in its lip.", 1.1),
 "Ferrywoman wants a coin": ("A broad orc woman in a straw rain cape before her big bamboo raft, which stands upright on its long edge like a wall. She holds one hand out for a coin.", "The raft lies flat on the ground, and she stands beside it, waving with a friendly grin.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Stranded poet": ('An elf woman with loose black hair and a dripping wet silk robe, sitting on a wine jar. She bites her brush in despair and holds out a half-finished silk scroll for help.', 'An elf woman with loose black hair and a silk robe sits on a wine jar and beams, a silk scroll rolled up under her arm and a travel bag on her back.', None),
+ "River pirate": ('A dragonkin man with a red headscarf and a curved knife in his belt, kneeling at a giant round bamboo steamer basket. He stuffs himself with stolen buns.', 'A dragonkin man with a red headscarf sits in a giant round bamboo steamer basket with its lid tied down, only his sour face and his bound hands looking out.', 1.0),
+}

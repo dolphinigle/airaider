@@ -28,3 +28,8 @@ C = {
 "Boxing hare": ("A brown hare as tall as a person, standing on its hind legs and punching hard with both front paws.", "The big hare sits on the ground with its paws down and its long ears hanging.", 1.1),
 "Much too small door": ("A thick, high wall of woven branches between two tree trunks, with only one door in it, a painted one no higher than a knee.", "Above the little door there is now an opening in the woven wall, as high as a person.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man with a donkey's head": ("A strong woman in a plain dress and a weaver's apron with the grey head of a donkey, sitting on a log and staring sadly at a carrot in her hand.", "A strong woman in a plain dress and a weaver's apron sits on a log with her own beautiful human face again, chestnut hair falling loose, laughing and feeling her ears.", None),
+ "Fairy key thief": ('A fairy man with brown moth wings, grown up, smug and handsome, in a dark, close-fitting doublet and hose, sitting on a thick root and threading stolen keys on a long string.', 'A fairy man with brown moth wings, in a dark doublet and hose, sits there sulking, his wrists in iron cuffs, his long string of keys wound around him from shoulders to waist.', None),
+}

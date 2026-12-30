@@ -102,6 +102,14 @@ curios:
   rooms: [Room of magnifying glasses, Contract corridor]
   after: She sits on her chair, wrapped in rope from her shoulders to her knees, with a blot of ink on her sulky face.
   classic: forger; rope from shoulders to knees
+  other:
+    sex: man
+    name: "Forger with ten pens"
+    concept: "A catfolk man with ten pens stuck in his hair, grinning at a desk as he practises other people's signatures."
+    skills:
+    - "sneaks up behind his chair with a very long rope"
+    - "proves to him that all his signatures have the same mistake, until he gives himself up"
+    after: "He sits on his chair, wrapped in rope from his shoulders to his knees, with a blot of ink on his sulky face."
 - name: Man bound by a contract
   concept: A dragonkin man in a white shirt, wrapped tightly in a long contract whose glowing golden words bind his arms.
   kind: person
@@ -111,6 +119,14 @@ curios:
   holds: [recruit]
   rooms: [Contract corridor, Court of the paper tree, Paper-wrapped columns]
   after: He stands there with his arms spread wide, laughing, with the torn dark contract around his feet.
+  other:
+    sex: woman
+    name: "Woman bound by a contract"
+    concept: "A dragonkin woman in a white blouse, wrapped tightly in a long contract whose glowing golden words bind her arms."
+    skills:
+    - "puts out the golden words with a counterspell, and it is only paper again"
+    - "pulls it off in one go, like an old plaster"
+    after: "She stands there with her arms spread wide, laughing, with the torn dark contract around her feet."
 - name: Sack on a contract
   concept: A fat open sack of gold on a small table, on top of a glowing contract with an empty line for a name.
   kind: thing

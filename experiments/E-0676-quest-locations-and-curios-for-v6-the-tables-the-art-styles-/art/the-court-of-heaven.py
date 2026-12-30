@@ -28,3 +28,8 @@ C = {
 "Sword without a hand": ("A golden sword fencing furiously in the air all by itself, its empty sheath on a marble pillar beside it.", "The golden sword sits quietly in its sheath on the marble pillar, tied down with a cord.", 1.7),
 "Angel with burning sword": ("A tall angel with white wings and a halo between two white posts. He holds out a burning sword whose flames reach like a wall from one post to the other.", "He bows beside one of the two white posts, his sword only smoking, and the way between them is free.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Fallen angel": ('A beautiful angel woman with short dark curls, a long white dress and ragged grey wings, sitting sadly on a broken column, her halo in two pieces in her hands.', 'An angel woman with short dark curls, a long white dress and ragged grey wings sits up straight on a broken column and grins, a crooked halo above her head.', None),
+ "Halo thief": ('A catfolk woman in a black tunic, trousers and soft boots, sneaking along on tiptoe with a whole stack of stolen golden halos over each arm.', 'A catfolk woman in a black tunic and trousers stands there sulking with her hands roped, three golden halos pushed down over her arms like barrel hoops.', None),
+}

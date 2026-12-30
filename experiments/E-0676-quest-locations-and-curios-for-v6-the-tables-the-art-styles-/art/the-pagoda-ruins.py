@@ -28,3 +28,8 @@ C = {
 "Duelist at her tea": ("An eastern swordswoman in white, kneeling beside a small tea tray. A cup in one hand, she slashes with a very long sword in the other.", "She bows low beside her tea tray, the long sword lying in its sheath on the ground.", None),
 "Turtle across the road": ("A living turtle of grey stone as big as a hut, a tall stone tablet on its back, fast asleep with its belly on the ground.", "The stone turtle stands up high on its four stone legs, with room to walk through under its belly.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Pagoda counter": ('A dragonkin woman on a camp stool, hopelessly tangled up in long paper lists, a big wooden abacus on her knees. She looks up and begs for help.', 'A dragonkin woman sits on a camp stool laughing, a big wooden abacus under her arm and a packed bag on her back.', None),
+ "Roof dragon thief": ("An elf man in a black mask and dark clothes, lean and handsome, sitting on the ground. He ties a rope around a heavy stone dragon from a pagoda's roof.", "A lean elf man in a black mask and dark clothes sits on the ground with roped hands and a sour face, the heavy stone dragon from a pagoda's roof in his lap holding him down.", None),
+}

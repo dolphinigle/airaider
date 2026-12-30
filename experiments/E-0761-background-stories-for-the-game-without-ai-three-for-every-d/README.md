@@ -74,6 +74,28 @@ Verbatim: "ok 2 each is fine then. i think you want to start with a table though
 
 The designer: "yea i think your list is a bit too specific sometimes" / "wedding guard for example is just wtf". The brief of `jobs.py` now says: a job is what somebody answers when asked what they do; a guard of a museum and of a cheese cellar are both a guard; every real job of the unit table first; nothing odd or modern, no school or orphanage; a good job up to about 15 times. Soldier and Cook again: 103 and 96 different jobs (were 299 and 252), no job twice in a row of the table. Soldier: 39% guards, now the plain ones, and 31 jobs over 15 times (night guard 31, gatekeeper 30). The first versions are in `raw/jobs/v1`. Cook took 233 s, Soldier 122 s, $0.46 to $0.76.
 
+## The job table: accepted, all 38 (point 3962)
+
+How common each job is, against the people of the unit table: Soldier 75% and Cook 90% of the people with a real job have it in the table; guards 42% there, 39% here. But the table spread the jobs evenly (innkeeper 4.0% there, 1.2% here; barkeep 6.0% and 1.1%). So the brief now has the classics come back most. The designer: "yup i think the principles eresults are good now. pls save and record how you did this first of all" / "then go ahead and create everything the table". **The method is saved in prompts.md 4d.** `python3 jobs.py` writes all 38, Soldier and Cook again (their second versions: `raw/jobs/v2`); a stopped run goes on where it was. Log: `raw/jobs/all.log`.
+
+## The whole table: written, waits for the designer (2026-12-30)
+
+All 38 backgrounds, 47,880 jobs, 3,066 different: `table/jobs/`. To read: https://claude.ai/artifact/4BUAW3BhaaeQoUjUTFBs6k (`page7.py`; pick a background or an archetype).
+- **The writer went over the thirty** (blacksmith 97, miller 84, innkeeper and debt collector 81), so `mend.py` had a second call for each background give the surplus cells other jobs: about 3,100 cells changed. Now no job stands more than 38 times in its background, never twice for one archetype, no row missing.
+- All jobs with their counts read by Claude, all backgrounds before the mending (`readjobs.py`), 22 rows by chance after it. Taken out: "bride's escort", "potato digger" (Mercenary); jobs of a child: "page", "young king", "young queen"; "goose girl" is "gooseherd".
+- Cost, Claude tokens at list price: the tables about $18, the mending about $15.
+- **A git pull took away the emptied folder `table/jobs` while the run wrote to it:** the run stopped after seven, all recovered from the saved answers. It now writes to `raw/`, and `mend.py --keep` copies the end result here.
+
+## The stories: being written since 2026-12-30, 19:40 (point 3967)
+
+The designer: "you check yourself, too much i cant check. then rdy for /compact and get writing. since this is a LOT of writing, make it efficient".
+- **The table checked by code:** no woman's word in a man's cell; in 632 of 23,940 cells the two jobs share a word (vampire huntress, big-game huntress), nearly all are different lives.
+- **`stories.py`, 824 calls of about 60 stories:** everybody with the same job stands in one call, merc and captive, so the writer sees 30 innkeepers side by side and makes them differ. Opus at low effort; the answer is bare lines ("12. story || last sentence"). $0.18 for 60, half of what `story.py` cost: **about $150, not $320.** Read on 34 stories of tavern bouncers: every idea its own, better than the pilot.
+- In the test 20 of 60 last sentences had slavers, four a cart: the brief now names other ways to be caught.
+- **Running as the service `airaider-stories`** (`go_stories.sh`): log `raw/stories/bulk.log`, answers `raw/stories/bulk/`, `python3 stories.py --count` says how far; a stopped run goes on; at a limit of the subscription it waits ten minutes and tries again. Stop: `systemctl --user stop airaider-stories`.
+
 ## Next
 
-The designer's word on the ten. Then the pasts (one call a background and ten archetypes) and the join reasons (100 a call, so that no idea comes back); a reader over all of it for the same idea coming back.
+1. Read the first batches from many backgrounds; about 20 stories by chance to the designer early.
+2. When all are in: check by code (missing lines, too long, the job not named, the same openings and endings, children, names), a reader for ideas that come back, rewrite only those.
+3. The data for the v6 game: each story with its job as the background's style, a merc's last sentence, a captive's captured line apart.

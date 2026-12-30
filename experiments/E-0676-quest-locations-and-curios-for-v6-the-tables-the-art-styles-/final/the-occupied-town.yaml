@@ -99,6 +99,14 @@ curios:
   holds: [recruit]
   rooms: [Secret cellar, Street of sandbags, Poster printing shop]
   after: He sits there and grins with a smooth chin, the false beard hanging on the post and a travel bag on his back.
+  other:
+    sex: woman
+    name: "Woman in false beard"
+    concept: "An elf woman with a crooked false beard, crouching behind a post with a wanted poster of her own face, begging for help."
+    skills:
+    - "tells her that a woman like her should fight and not hide"
+    - "offers her more gold than the soldiers offer for her head"
+    after: "She sits there and grins with a smooth chin, the false beard hanging on the post and a travel bag on her back."
 - name: Spy with a loaf
   concept: A man in a long coat on the bench of the town stocks, looking through a spyglass hidden in a long loaf of bread.
   kind: person
@@ -111,6 +119,14 @@ curios:
   classic: spy; stocks
   picture: q187-c1-2
   words: {title: "A man with a spyglass in a loaf of bread, sitting in open stocks.", before: "a slim grown human man with a thin black moustache and a wide grey hat, in a long grey coat with the collar turned up, sitting on a wooden bench. Before the bench stand low wooden foot stocks, their upper plank lifted open. He holds a long brown loaf of bread to one eye with both hands; the round glass lens of a spyglass looks out of the end of the loaf.", after: "the same man with the same face, moustache, hat and coat on the same bench with a sour face, both his ankles locked in the holes of the closed wooden stocks, his wrists tied together with rope, the loaf with the spyglass clamped under his arm."}
+  other:
+    sex: woman
+    name: "Spy with a loaf"
+    concept: "A woman in a long coat on the bench of the town stocks, looking through a spyglass hidden in a long loaf of bread."
+    skills:
+    - "creeps up and claps the stocks shut around her ankles"
+    - "roars at her to put her own feet into the stocks"
+    after: "She sits with both ankles locked in the stocks, her hands roped together, her loaf under her arm and a sour face."
 - name: Case of silver letters
   concept: A slanted wooden case with many small boxes, all full of little printing letters of shining silver.
   kind: thing

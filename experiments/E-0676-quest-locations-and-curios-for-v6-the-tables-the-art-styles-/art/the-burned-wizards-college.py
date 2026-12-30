@@ -28,3 +28,8 @@ C = {
 "Angry fire spirit": ("A living flame with furious glowing eyes in a wide iron bowl, striking out with long burning fists.", "Only a small flame with sleepy eyes sits in the iron bowl.", 1.5),
 "Ghost professor": ("The pale blue, see-through ghost of a strict old professor, a man in a robe with a pointer in his raised hand, floating in front of a locked door in its frame.", "He floats beside the wide open door with a polite bow.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Failed wizard": ("A dragonkin woman in a wizard's robe that is far too big, its sleeves hanging over her hands, sitting on a burnt desk with a broken wand and a smoking pointed hat, crushed and sad.", "She sits on the desk in her far too big wizard's robe, beaming, throwing her pointed hat into the air.", None),
+ "Magic hunter": ("A stern, handsome man with a trimmed black beard, in an inquisitor's white coat and tall hat, kneeling. He peers through a huge magnifying glass at a little glowing blue mushroom.", 'He kneels there furious in his white coat, two tight rings of blue light holding his arms to his body and his wrists together.', None),
+}

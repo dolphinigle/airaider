@@ -102,6 +102,14 @@ curios:
   classic: stranger who lost all memory
   picture: q068-c1-2
   words: {title: "An elf man on a stool with a sword.", before: "a handsome grown elf man with long black hair and pointed ears, a clean white bandage around his forehead, in a long plain grey patient's shirt and grey trousers, sitting on a low wooden stool. A fine sword with a golden crest on its hilt lies across his knees, and he bends over it, one hand at his chin, puzzled and lost.", after: "the same man with the same face, hair, bandage and grey clothes, sitting up straight on the same stool with a proud smile, holding the same sword high above his head."}
+  other:
+    sex: woman
+    name: "Woman without a memory"
+    concept: "A beautiful elf woman in a grey patient's shirt and trousers with a bandaged head, sitting on a stool and puzzling over the sword on her knees."
+    skills:
+    - "crosses blades with her, and her hands remember everything"
+    - "knows the crest on the sword and tells her who she is"
+    after: "She sits up straight on the stool with a proud smile and holds the sword up high."
 - name: Quack doctor
   concept: A smug man in a doctor's coat, sitting on a crate and painting himself a seventh doctor's diploma.
   kind: person
@@ -112,6 +120,14 @@ curios:
   rooms: [Asylum gate, Asylum entrance hall]
   after: He sits on the crate in a tight white straitjacket, his arms strapped around him, sulking, his diplomas scattered on the ground.
   classic: quack doctor; straitjacket
+  other:
+    sex: woman
+    name: "Quack doctor"
+    concept: "A smug woman in a doctor's coat, sitting on a crate and painting herself a seventh doctor's diploma."
+    skills:
+    - "declares that she is very ill, and straps her into a straitjacket"
+    - "roars at her until she puts the straitjacket on herself"
+    after: "She sits on the crate in a tight white straitjacket, her arms strapped around her, sulking, her diplomas scattered on the ground."
 - name: Pot of purple paint
   concept: A big open pot of glowing purple paint on a stool, glittering with gold and silver like a sky full of stars.
   kind: thing

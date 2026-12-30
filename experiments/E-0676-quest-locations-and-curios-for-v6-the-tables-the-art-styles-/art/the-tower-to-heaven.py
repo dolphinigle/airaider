@@ -28,3 +28,8 @@ C = {
 "Dizzy builder on stilts": ("A dizzy builder on high wooden stilts, reeling to and fro with rolling eyes and waving arms, the stilts stamping down hard.", "He sits on a stone block with the wooden stilts beside him and smiles in relief.", 1.7),
 "Broken lift": ("A broken wooden lift between two tall posts, its big platform hanging down on edge from one chain like a wall.", "The platform hangs level on two whole chains, high up between the tall posts, and the way below it is free.", 2.3),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Proud stone carrier": ('A muscular orc man with a shaved head and a thick red beard, in a sleeveless linen tunic, a huge white stone block on his shoulders, sweating, his teeth clenched and his knees trembling.', 'A muscular orc man with a shaved head and a thick red beard, in a sleeveless linen tunic, sits on top of a huge white stone block, laughing and showing the muscles of one arm.', None),
+ "False prophet": ('A beautiful woman with long dark braids and a flowing robe, a golden wire halo on a stick behind her head, holding out paper tickets, her wheelbarrow full of stolen purses.', 'A woman with long dark braids and a flowing robe sits tied up in a wheelbarrow among her paper tickets, hands and feet roped, a golden wire halo bent down over her nose.', None),
+}

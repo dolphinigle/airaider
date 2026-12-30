@@ -28,3 +28,8 @@ C = {
 "Preacher with heavy book": ("A red-faced preacher, a man in black standing on a stone, swinging a huge book down with both hands in a rage.", "He sits on the stone, the huge book open on his knees, and reads peacefully.", 1.4),
 "Fallen stone saint": ("A giant grey stone saint, fallen over and lying on its side.", "The stone saint lies broken in two, with a wide path between the pieces.", 1.3),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man in a hanging cage": ('An iron cage hanging low from a thick wooden post, an elf woman in a torn red coat and brown trousers sitting in it with a pleading look.', 'The cage hangs open and empty. She stands beside it, bowing deeply with a big smile.', 2.2),
+ "Seller of forgiveness": ('A catfolk man in a white church coat, sleek and handsome, sitting on an iron money box with a sugary smile, holding out a fan of papers with red wax seals.', 'He sits on the money box with a sulky face, chained to it by his ankle, his wrists in irons, his papers torn.', None),
+}

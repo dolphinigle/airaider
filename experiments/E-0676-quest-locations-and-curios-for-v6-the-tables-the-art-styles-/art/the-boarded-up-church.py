@@ -28,3 +28,8 @@ C = {
 "Frying pan trap": ("A springy wooden pole on a thick block, held by strings, whipping round with a heavy iron frying pan tied to its end.", "The pole stands up straight and still on its block, and the frying pan lies on the ground.", 1.5),
 "Nailed-up church door": ("A heavy oak church door in its stone frame, closed with a dozen thick planks nailed across it.", "The church door stands wide open in its stone frame, the broken planks on the ground.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Priestess who lost faith": ("A strong, broad-shouldered man with a short dark beard, in a torn white priest's robe, slumped on a wooden bench in despair. His golden sun pendant lies on the ground.", "A strong, broad-shouldered man with a short dark beard, in a torn white priest's robe, sits up straight on a wooden bench with a smile, his golden sun pendant around his neck and golden light shining from his hands.", None),
+ "Traitor with a crowbar": ("A grinning, lean man with slicked-back black hair, in a corpse-caller's black robe, prying planks off a small wooden barricade with a crowbar. Grey zombie hands already reach through the gaps.", 'A lean man in a black robe sits slumped before the mended barricade, his hands roped in his lap and a black hood over his head.', 1.4),
+}

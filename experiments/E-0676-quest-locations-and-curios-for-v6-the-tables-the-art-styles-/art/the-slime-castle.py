@@ -28,3 +28,8 @@ C = {
 "Well with jelly hand": ("A round stone well, a giant green jelly hand reaching far out of it with grabbing fingers.", "A heavy wooden lid lies on the stone well, with a big stone on top.", 1.7),
 "Drawbridge with a winch": ("A small wooden drawbridge pulled up tight between two stone posts, a rusty winch with a broken handle on one of them.", "The wooden bridge lies flat between its two stone posts, its chains hanging loose.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Castle maid with mop": ("An elf man, slim and handsome, in a servant's waistcoat, rolled-up shirt sleeves and a soldier's helmet, splashed with green slime, leaning on his mop, worn out.", "A slim, handsome elf man in a servant's waistcoat, rolled-up shirt sleeves and a soldier's helmet salutes with a big grin, his mop over his shoulder like a spear.", None),
+ "Slime trainer": ('An orc woman with a long black braid, in a red circus coat and trousers, on a bench, holding out a hoop for a small green slime to jump through, her feet up on open wooden stocks.', 'An orc woman with a long black braid, in a red circus coat and trousers, sits on a bench with both feet locked in wooden stocks, her hands roped together and her own hoop around her neck.', None),
+}

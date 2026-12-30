@@ -28,3 +28,8 @@ C = {
 "Headless horseman": ("A tall man without a head, in a long black riding coat and spurred boots, swinging his sword in a wide stroke at neck height.", "He bows politely, a grinning pumpkin for a head, his sword in its sheath.", None),
 "Rusty graveyard gate": ("A high iron graveyard gate, red with rust, shut between two stone posts with stone skulls on top. A thick chain holds its two wings together.", "Both wings of the gate stand wide open between the stone posts. The chain lies on the ground.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Tired gravedigger": ('A strong, freckled woman with a thick brown braid, in muddy work clothes, slumped on a heap of earth, worn out, leaning on her spade.', 'A strong, freckled woman with a thick brown braid, in muddy work clothes, stands on the heap of earth with the spade over her shoulder and a broad grin.', 1.1),
+ "False widow": ('A catfolk man in a black mourning suit, sobbing loudly on a bench with one sly eye open, while he fills his top hat with silver candlesticks.', 'A catfolk man in a black mourning suit sulks on the bench, a big funeral wreath stuck around his arms, his wrists bound with black ribbon, his top hat crooked.', None),
+}

@@ -104,6 +104,14 @@ curios:
   classic: failed wizard
   picture: q116-c1-2
   words: {title: "A dragonkin man in a short wizard's robe on a burnt desk.", before: "a tall, lanky, grown dragonkin man with a dragon's face, light green scales and long thin horns, sitting with hanging shoulders on a charred black wooden desk. His dark blue wizard's robe with silver stars is far too short and shows his scaly shins and big clawed feet, his pointed blue hat smokes at its tip, and he looks sadly at a wand in his hand that is snapped in the middle.", after: "the same man with the same green scales, horns and short starry robe, sitting on the same burnt desk and beaming with joy, his mouth open in a cheer, one arm flung up, his pointed blue hat just thrown up and still touching his fingertips."}
+  other:
+    sex: woman
+    name: "Failed wizard"
+    concept: "A dragonkin woman in a wizard's robe that is far too big, sitting on a burnt desk with a broken wand and a smoking hat."
+    skills:
+    - "shows her the spell once more, and this time it works"
+    - "tells her that the company needs courage and not good marks"
+    after: "She sits on the desk beaming, throwing her pointed hat into the air."
 - name: Magic hunter
   concept: A stern woman in an inquisitor's white coat, kneeling with a huge magnifying glass over a little glowing blue mushroom.
   kind: person
@@ -113,6 +121,14 @@ curios:
   holds: [captive]
   rooms: [Broken glasshouse, "Students' bedroom"]
   after: She kneels there furious, two tight rings of blue light holding her arms to her body and her wrists together.
+  other:
+    sex: man
+    name: "Magic hunter"
+    concept: "A stern man in an inquisitor's white coat, kneeling with a huge magnifying glass over a little glowing blue mushroom."
+    skills:
+    - "speaks the college's old spell for holding burglars"
+    - "closes two rings of light around him"
+    after: "He kneels there furious, two tight rings of blue light holding his arms to his body and his wrists together."
 - name: Melted cauldron
   concept: A big cauldron melted into a shining lump of metal in all colours of the rainbow, on a cracked brick stove.
   kind: thing

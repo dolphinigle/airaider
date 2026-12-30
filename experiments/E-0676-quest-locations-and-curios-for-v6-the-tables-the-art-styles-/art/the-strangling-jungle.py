@@ -28,3 +28,8 @@ C = {
 "Rope snare": ("A thin young tree whipping down like a fishing rod, a wide open rope loop at its top snatching low above the ground.", "The thin tree stands still, a heavy log dangling in its rope loop.", 2.0),
 "Wall of vines": ("Thick green vines woven tightly like a wall between two leaning trees, twisting like snakes.", "The wall of vines between the two trees has a wide hole in it, their short ends hanging limp.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man wrapped in vines": ("A tall, strong orc woman in woodcutter's clothes, her dark hair in a high ponytail, standing wrapped in green vines from her boots up to her chin, very annoyed.", 'She stands there free and laughing with both fists in the air, torn vines around her boots.', None),
+ "Druid with stolen saws": ('A wild elf man with tousled brown hair, in a tunic of green leaves and trousers, sneakily taking big saws off the hooks of a tall wooden post, two more already under his arm.', 'He stands tied to the tall post with thick rope, his hands behind it, and sulks under the hanging saws.', 1.4),
+}

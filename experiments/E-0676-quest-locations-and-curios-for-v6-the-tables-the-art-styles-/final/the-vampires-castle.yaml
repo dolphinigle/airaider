@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: [Black courtyard, Cliff road, Castle drawbridge]
   after: She stretches both arms high above her head and laughs, the joints of her armour shining.
+  other:
+    sex: man
+    name: "Rusted knight"
+    concept: "A wolfkin man standing in a full suit of rusty armour, unable to move, his unhappy face looking out of the open helmet."
+    skills:
+    - "brushes the joints with a drink that eats rust"
+    - "taps the joints loose and oils them"
+    after: "He stretches both arms high above his head and laughs, the joints of his armour shining."
 - name: Castle jailer
   concept: A broad orc woman with a ring of keys at her belt, sitting on an iron ball and polishing a big iron collar.
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: [Castle guard room, Spiral stair tower, Castle kitchen]
   after: She sits on the iron ball and sulks, chained to it by the collar around her neck, her wrists in irons.
   classic: iron collar and chain
+  other:
+    sex: man
+    name: "Castle jailer"
+    concept: "A broad orc man with a ring of keys at his belt, sitting on an iron ball and polishing a big iron collar."
+    skills:
+    - "doubts that the collar still locks, and he proves it on his own neck"
+    - "roars at him until he puts his own collar on"
+    after: "He sits on the iron ball and sulks, chained to it by the collar around his neck, his wrists in irons."
 - name: Vampire dust
   concept: A vampire's fine clothes in a red armchair, a stake through the waistcoat, filled to the collar with silver dust that glitters like stars.
   kind: thing

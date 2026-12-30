@@ -99,6 +99,14 @@ curios:
   holds: [recruit]
   rooms: [Hall under the streets, Canal of folding bridges]
   after: He stands beside the machine with a huge grin, its broken-off crank over his shoulder.
+  other:
+    sex: woman
+    name: "Woman at a crank"
+    concept: "A muscular orc woman with short black hair, dripping with sweat, leaning tiredly on the crank of a brass machine as tall as herself."
+    skills:
+    - "offers her good pay, for nobody has ever paid her here"
+    - "tells her that strength like hers is wasted on a crank"
+    after: "She stands beside the machine with a huge grin, its broken-off crank over her shoulder."
 - name: Mad inventor
   concept: A woman with wild red hair standing on end and a burnt white coat, laughing over a smoking little machine on a stand.
   kind: person
@@ -109,6 +117,14 @@ curios:
   rooms: ["Inventor's loft", Enchanted forge]
   after: She sits beside the dead little machine with an offended face, her wrists in irons and a big iron ball chained to her ankle.
   classic: mad inventor; ball and chain
+  other:
+    sex: man
+    name: "Mad inventor"
+    concept: "A man with wild blond hair standing on end and a burnt white coat, laughing over a smoking little machine on a stand."
+    skills:
+    - "asks him how it works, and he explains it while the irons snap shut"
+    - "shouts even louder than he laughs, until he gives up"
+    after: "He sits beside the dead little machine with an offended face, his wrists in irons and a big iron ball chained to his ankle."
 - name: Clockwork parts
   concept: "An open iron-bound crate as high as a person's waist, heaped with glittering gears, springs and screws that glow softly blue."
   kind: thing
