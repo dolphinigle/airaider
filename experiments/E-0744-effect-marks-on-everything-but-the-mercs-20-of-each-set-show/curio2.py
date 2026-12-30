@@ -32,9 +32,9 @@ def say(O):
             for side, txt in (('before', o['text']), ('after', o['after'])):
                 T[side] = []
                 for q in v.get(side) or []:
-                    if not isinstance(q, dict): continue
+                    if not isinstance(q, dict) or not isinstance(q.get('kind'), str): continue
                     k = OLD.get(q.get('kind'), q.get('kind')); w = flat(q.get('says')); ok = k in K and K[k]['plays'] != 'burst' and len(w) > 3 and w in flat(txt) and (k not in VOC or bool(re.search(VOC[k], str(q.get('says')).lower() + ' '))); (T[side] if ok else o['unsaid']).append(dict(q, kind=k))
-            o['told'] = {'effects': T['before'], 'after': T['after'], 'skills': {a: b for a, b in (v.get('skills') or {}).items() if b in K}}
+            o['told'] = {'effects': T['before'], 'after': T['after'], 'skills': {a: b for a, b in (v.get('skills') or {}).items() if isinstance(b, str) and b in K}}
 PAINTED = 'flame embers smoke steam lava glow'.split()     # an old mark of these may stay unnamed, if the strict look sees it painted
 VOC = dict(flame='flam|fire|burn|blaz|torch|candle|lit |alight', embers='ember|coal|glowing|hot |fire|burn|spark', smoke='smok|fum|burn|fire', steam='steam|boil|hot ', glow='glow|shin|light|lit |gleam|radian|lamp|lantern|bright', lava='lava|molten', drips='drip|drop|rain|wring|wet|leak|soak', ripples='water|puddle|pool|basin|ripple|pond', flow='pour|flow|stream|running|waterfall|gush', spray='spray|splash|fountain|spout', bubbles='bubbl|boil|foam|fizz', flies='flies|fly|bee|mosquit|swarm|gnat|wasp', fireflies='firefl|glowworm', sleep='sleep|asleep|snor|nap|doz', tears='cry|weep|tear|sob', music='sing|play|music|song|drum|tune|melod', wisps='ghost|spirit|see-through|soul|wisp', lightning='lightning|spark|crackl|electric', magic='magic|enchant|spell|rune', dust='dust', sand='sand', frost='frost|ice|icy|frozen|cold', mist='mist|fog|steam', snow='snow', petals='petal|blossom', leaves='leaves|leaf', spores='spore|puff', poison='poison|toxic|fume|stink|gas', heat='hot|heat|glowing|burn', glint='sparkl|glitter|twinkl', rays='ray|beam|shaft of', butterflies='butterfl|moth', birds='birds|gull|pigeon|crow', feathers='feathers fly|feathers drift')     # the words that really say it
 def mark(o):
