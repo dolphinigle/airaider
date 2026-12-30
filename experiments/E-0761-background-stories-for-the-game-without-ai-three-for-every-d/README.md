@@ -54,6 +54,12 @@ For the bulk: 38 x 165 = 6,270 pairs, 18,810 pasts, about $75 and two hours at f
 
 **Sizes now.** 150 archetypes go for both genders, 9 for women, 6 for men: 315 pairs of archetype and gender. Pasts: 315 x 38 backgrounds x 3 = 35,910, about $170, five hours at four at once. Joins: 11 written ways (free: the start, quest, Inn, faction, Prestige, request; captive: quest, Captive Market, faction, Prestige, request) x 315 x 3 = 10,395. Events (126 give a recruit, 98 a captive) tell their own story, so a general reason would contradict it: proposed, one sentence for each such event instead.
 
+## Whole stories, merc and captive apart (point 3959)
+
+`story.py s1 Cook merc` and `story.py s1 Hunter captive`: ten people a call (five archetypes, both genders), 3 stories each, plain he and she. A merc's story ends with why they look for a company; a captive has a separate `captured` line. Claude read all 60: 30 different jobs in each 30, one clear event each, endings that grow out of the story. Weak: the mercs' endings often use the same words ("join mercenaries"). $0.20 and about 90 s a call of 30, more than the earlier shape ($0.14, 60 s). The page: `page5.py`.
+
+**Size:** 315 x 38 x 2 = 23,940 combinations. One story each: about 800 calls, $160, five hours at four at once; three each: $480, fifteen hours. A game meets well under a hundred people, so the same combination hardly ever comes twice: proposed, one round over all combinations, then a second and third if wanted.
+
 ## Next
 
 The designer's word on the ten. Then the pasts (one call a background and ten archetypes) and the join reasons (100 a call, so that no idea comes back); a reader over all of it for the same idea coming back.
