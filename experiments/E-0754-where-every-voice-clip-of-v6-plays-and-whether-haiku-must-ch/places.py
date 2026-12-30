@@ -21,7 +21,7 @@ P = [
 ('New people', [
  ('You uncover them', 'opening/reveal-5-five-star-recruit.jpg', [
   r('A recruit greets you on the big card', LINE, 'own:greet', 1, 'Never the Hello clips: 1 in 7 of those already knows you (“You again?!”).'),
-  r('A captive says one line', LINE, '', 1, 'These lines aren’t written yet. The captive uses the voice they would have as a thrall, so it doesn’t change later.'),
+  r('A captive says one line', LINE, '', 0, 'By personality, skill and gender, like a recruit’s greeting. The voice is the one they would have as a thrall, so it doesn’t change later.'),
   r('The end, with five bubbles at once', None, '', 1, 'Press a bubble to hear it.')]),
  ('Who stays', 'opening/stays-1-recruit.jpg', [
   r('You press Hire', LINE, 'orders/Hired | Kept in Who stays'),

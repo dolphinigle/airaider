@@ -1,0 +1,2582 @@
+{
+ "Defiant": {
+  "Nature": {
+   "man": "I had beans to pick today. You've ruined that, and I won't forget it.",
+   "woman": "Who's going to water my seedlings now? You?"
+  },
+  "Athletics": {
+   "man": "You needed a whole gang to stop me running. Remember that.",
+   "woman": "I can walk by myself! I could walk all day, and carry you too."
+  },
+  "Cooking": {
+   "man": "I'll cook if I must. Don't expect me to smile when I serve it.",
+   "woman": "Nobody tells me what to do in a kitchen. You won't either."
+  },
+  "Crafting": {
+   "man": "So you're the leader? I'm not impressed.",
+   "woman": "I build good, solid carts. I never said I'd build any for you."
+  },
+  "Tailoring": {
+   "man": "Your people tore my good coat. I'll mend it myself, don't touch it!",
+   "woman": "What are you staring at? You won't see me cry."
+  },
+  "Mining": {
+   "man": "I found silver last week. No, I won't tell you where.",
+   "woman": "Lock me up and I'll dig my way out. I know how."
+  },
+  "Artistry": {
+   "man": "I sing when I feel like it. I don't feel like it.",
+   "woman": "You want a song? I know a very rude one about people like you."
+  },
+  "Negotiation": {
+   "man": "You want something from me. I can tell, and it won't come cheap.",
+   "woman": "You haven't even asked what I want. That's a terrible way to bargain."
+  },
+  "Leadership": {
+   "man": "People used to follow my orders. I'm not about to enjoy yours.",
+   "woman": "Is this how you run things? I'd have done it better."
+  },
+  "Intimidation": {
+   "man": "Go on, look me in the eye. Most people can't.",
+   "woman": "When I shout, grown men run. I'm this close to shouting."
+  },
+  "Lore": {
+   "man": "I've read about people like you. They never came out of it well.",
+   "woman": "Take my books away and I'll still know more than you."
+  },
+  "Smithing": {
+   "man": "Whoever sharpens your swords is useless. And no, I'm not offering.",
+   "woman": "My forge was hot when they grabbed me. That's good iron wasted!"
+  },
+  "Roguery": {
+   "man": "Better count your keys tonight. I'm only being fair.",
+   "woman": "I nearly got away, you know. Next time I won't trip."
+  },
+  "Animal Handling": {
+   "man": "Horses don't like being grabbed either. At least they're allowed to kick.",
+   "woman": "I get on with any animal. It's people like you I can't stand."
+  },
+  "Doctor": {
+   "man": "If you're hurt, I'll treat you. It doesn't mean I forgive you.",
+   "woman": "There are sick people waiting for me. Did anyone think of that?"
+  },
+  "Alchemy": {
+   "man": "I left a pot bubbling back home. When it goes bang, that's your fault!",
+   "woman": "I know what blows up and what doesn't. You don't, so be polite."
+  },
+  "Survival": {
+   "man": "I had a deer in sight, and your lot scared it off!",
+   "woman": "Leave me in any forest and I'll manage. I don't need your roof."
+  },
+  "Melee": {
+   "man": "That fight isn't over. I only stopped because there were too many of you.",
+   "woman": "Did they tell you how many of them I knocked down?"
+  },
+  "Ranged": {
+   "man": "If I'd seen you coming, you'd never have got near me.",
+   "woman": "I never miss. Think about that before you hand me anything."
+  },
+  "Magic": {
+   "man": "Yes, I do magic. No, I won't do tricks for you.",
+   "woman": "My magic is mine. You can't just pull a cover off and own it."
+  },
+  "Spirit": {
+   "man": "I pray every morning, and you won't stop me.",
+   "woman": "The spirits come when I ask nicely. They won't come for you."
+  }
+ },
+ "Menacing": {
+  "Nature": {
+   "man": "Do you have a garden? I know which berries not to eat.",
+   "woman": "What lovely dark soil you have. Is it deep?"
+  },
+  "Athletics": {
+   "man": "I could run now. I'd rather stay and meet you.",
+   "woman": "I'm not tired at all. Are your guards?"
+  },
+  "Cooking": {
+   "man": "Let me cook for you tonight. You'll be hungry, won't you?",
+   "woman": "Who cooks for you here? I hope you trust them."
+  },
+  "Crafting": {
+   "man": "I tie very good knots. Yours are a little loose.",
+   "woman": "Did somebody here build that door? I'd have made it stronger."
+  },
+  "Tailoring": {
+   "man": "I'm good with a needle. I never hurry a stitch.",
+   "woman": "What a nice coat. I could take your measurements, if you'd stand still."
+  },
+  "Mining": {
+   "man": "I like it underground. Nobody hears a thing down there.",
+   "woman": "I dig very quietly. People are always so surprised."
+  },
+  "Artistry": {
+   "man": "I'd love to sing for you. Something slow, when the lamps are out.",
+   "woman": "I paint faces, mostly. I'm already learning yours."
+  },
+  "Negotiation": {
+   "man": "Tell me what you want most. I'm only curious.",
+   "woman": "We should have a little talk, you and I. You'll agree with me."
+  },
+  "Leadership": {
+   "man": "Your guards do as they're told. I wonder if they'd do it for me.",
+   "woman": "Which of these people are yours? They keep looking at me."
+  },
+  "Intimidation": {
+   "man": "Oh, don't step back. I haven't said anything yet.",
+   "woman": "Such a big, strong guard. Why won't he look at me?"
+  },
+  "Lore": {
+   "man": "I'd like to read about this place. Who had it before you?",
+   "woman": "May I have your name? I like to write things down."
+  },
+  "Smithing": {
+   "man": "Is there a forge here? I like to keep things sharp.",
+   "woman": "I miss my hammer. You'll let me have one, won't you?"
+  },
+  "Roguery": {
+   "man": "That's a simple lock on your gate. I do like simple locks.",
+   "woman": "Do check your pockets, dear. I've been good so far."
+  },
+  "Animal Handling": {
+   "man": "Your dogs have stopped barking. They're clever animals.",
+   "woman": "I've calmed far worse tempers than yours. Horses, mostly."
+  },
+  "Doctor": {
+   "man": "I'm a doctor. People tell me everything once the fever starts.",
+   "woman": "I know just where it hurts, and how to stop it. Usually."
+  },
+  "Alchemy": {
+   "man": "I mix things. Most of them don't smell of anything at all.",
+   "woman": "Would you keep me away from the lamp oil? Just to be safe."
+  },
+  "Survival": {
+   "man": "I can wait days beside a snare. This is no trouble.",
+   "woman": "You came through wet grass this morning. You leave such clear tracks."
+  },
+  "Melee": {
+   "man": "You're standing very close to me. I don't mind if you don't.",
+   "woman": "You've put your best fighter by the door. That's sweet of you."
+  },
+  "Ranged": {
+   "man": "What a long, open yard. You can see everyone from here.",
+   "woman": "I never miss, you know. I just like to take my time."
+  },
+  "Magic": {
+   "man": "Please, don't be nervous. I only use magic when I mean to.",
+   "woman": "I can light a candle from across the room. Candles are only practice."
+  },
+  "Spirit": {
+   "man": "I said a little prayer for you just now. You'll notice it.",
+   "woman": "Somebody is standing behind you. No, you won't see them."
+  }
+ },
+ "Shy": {
+  "Nature": {
+   "man": "Um. Is there a garden? I could just... stay in the garden.",
+   "woman": "Oh. It smells like rain. Um. Sorry. That's good for the beans."
+  },
+  "Athletics": {
+   "man": "I can carry things. Heavy things. Um. You needn't talk to me.",
+   "woman": "I could chop your wood. Um. Out the back, where it's quiet."
+  },
+  "Cooking": {
+   "man": "Sorry. Um. I make soup. People mostly like the soup.",
+   "woman": "Have you eaten? Um. Sorry. I ask that when I'm frightened."
+  },
+  "Crafting": {
+   "man": "Sorry, I... I mend chairs. If you've got any broken ones.",
+   "woman": "I make nets. Um. And rope. I'm no trouble, really."
+  },
+  "Tailoring": {
+   "man": "Um. I sew. I only need a corner and some light.",
+   "woman": "Your sleeve's coming loose. Sorry. I... I could stitch it."
+  },
+  "Mining": {
+   "man": "I'm a digger. Um. I don't mind the dark. It's people, mostly.",
+   "woman": "Everyone's staring. Um. Have you got a mine I could go down?"
+  },
+  "Artistry": {
+   "man": "Please don't make me sing. Not with everyone looking.",
+   "woman": "I paint. Um. Small things. You don't have to look at them."
+  },
+  "Negotiation": {
+   "man": "Um. Sorry. Whatever they're asking for me, it's... it's too much.",
+   "woman": "Um. You want something from me. Could you... just say what?"
+  },
+  "Leadership": {
+   "man": "Sorry. Could everyone step back a bit? Um. Please?",
+   "woman": "I used to lead a crew. Um. I never had to shout."
+  },
+  "Intimidation": {
+   "man": "Sorry. People say I look angry. I'm... I'm only nervous.",
+   "woman": "Don't shout at me. Please. I... I can shout much louder."
+  },
+  "Lore": {
+   "man": "Do you have books here? Um. Sorry. I shouldn't ask.",
+   "woman": "I can read old writing. Um. Out loud is harder. Sorry."
+  },
+  "Smithing": {
+   "man": "I'm a smith. Um. It's loud, so nobody tries to chat.",
+   "woman": "Um. Have you got a forge? I'm better with iron than people."
+  },
+  "Roguery": {
+   "man": "I open locks. Um. Only when people are out. Sorry.",
+   "woman": "Sorry. I'm usually good at... um. At not being found."
+  },
+  "Animal Handling": {
+   "man": "Is that a dog barking? Um. Could I go and see him?",
+   "woman": "Horses don't mind me. Um. Could I sleep in the stable?"
+  },
+  "Doctor": {
+   "man": "Sorry, um... is anybody hurt? I can help, if they are.",
+   "woman": "Um. I look after sick people. They're mostly asleep. It's nice."
+  },
+  "Alchemy": {
+   "man": "Um. I mix potions. If something goes bang, that's... that's me. Sorry.",
+   "woman": "Is there a room with a window? Um. My potions smell awful. Sorry."
+  },
+  "Survival": {
+   "man": "I lived in the woods. Um. There weren't so many faces.",
+   "woman": "I can light a fire in the rain. Um. That's... that's all. Sorry."
+  },
+  "Melee": {
+   "man": "Please don't come closer. I... I do know how to fight. Sorry.",
+   "woman": "I can hold a gate alone. Um. I... I'd like it better alone."
+  },
+  "Ranged": {
+   "man": "I'm a good shot. Um. From far away. I like far away.",
+   "woman": "Sorry, I'm shaking. Um. It stops when I'm holding a bow."
+  },
+  "Magic": {
+   "man": "Um. Please stand back. My magic gets jumpy when I'm scared.",
+   "woman": "I can do magic. Um. Sorry. I should have said that first."
+  },
+  "Spirit": {
+   "man": "Sorry, I was praying. Um. I didn't know anyone was there.",
+   "woman": "The spirits say you're... um. Sorry. They say hello."
+  }
+ },
+ "Devoted": {
+  "Nature": {
+   "man": "Do your fields grow well, master? I'm good with poor soil.",
+   "woman": "Do you have a garden, master? I'd love to grow you some flowers."
+  },
+  "Athletics": {
+   "man": "Is there anything heavy, master? Please, let me carry it.",
+   "woman": "If you're ever too tired to walk, master, I'll carry you."
+  },
+  "Cooking": {
+   "man": "Have you eaten today, master? I could make you some broth.",
+   "woman": "Who cooks for you, master? Would you let me?"
+  },
+  "Crafting": {
+   "man": "Do you have a good chair, master? I'd love to build you one.",
+   "woman": "Does your roof leak, master? I can fix that for you."
+  },
+  "Tailoring": {
+   "man": "What's your favourite colour, master? I'll sew you a shirt in it.",
+   "woman": "Are your boots warm enough, master? I'll line them with wool."
+  },
+  "Mining": {
+   "man": "I'll dig wherever you like, master. Just show me the spot.",
+   "woman": "I'm not afraid of the dark, master. Send me down for your ore."
+  },
+  "Artistry": {
+   "man": "What songs do you like, master? I'll sing you any of them.",
+   "woman": "You have a kind face, master. May I paint it?"
+  },
+  "Negotiation": {
+   "man": "Let me do the haggling, master. You'll never be cheated.",
+   "woman": "Tell me what you want most, master. I'll get you a good price."
+  },
+  "Leadership": {
+   "man": "Oh, it's you I'll be following? Then I'm glad.",
+   "woman": "Is it hard to lead so many people, master? I could help you."
+  },
+  "Intimidation": {
+   "man": "Is anyone rude to you, master? One look from me and they'll stop.",
+   "woman": "I'm sorry, did I scare you? I only want to scare your enemies."
+  },
+  "Lore": {
+   "man": "Do you like stories, master? I could read to you in the evenings.",
+   "woman": "I want to know all about you, master. May I write it down?"
+  },
+  "Smithing": {
+   "man": "Is your blade sharp enough, master? I'd hate for it to fail you.",
+   "woman": "I'd love to make something for you, master. Do you need a sword?"
+  },
+  "Roguery": {
+   "man": "Do you play cards, master? I'll always let you win.",
+   "woman": "People always tell me their secrets, master. I'll pass them all on to you."
+  },
+  "Animal Handling": {
+   "man": "Do you have a horse, master? I'll take good care of it for you.",
+   "woman": "Dogs always know who's kind, master. I think they'd love you."
+  },
+  "Doctor": {
+   "man": "You look tired, master. Are you sleeping well?",
+   "woman": "Does anything hurt, master? Let me have a look at it."
+  },
+  "Alchemy": {
+   "man": "Which smells do you like, master? I'll make you a nice soap.",
+   "woman": "Do you get headaches, master? I can mix something for that."
+  },
+  "Survival": {
+   "man": "You'll never be cold on the road, master. I can light a fire anywhere.",
+   "woman": "Do you like rabbit, master? I'll catch you one for supper."
+  },
+  "Melee": {
+   "man": "Stay behind me if there's trouble, master. Please.",
+   "woman": "Do you train in the mornings, master? I'd love to spar with you."
+  },
+  "Ranged": {
+   "man": "I'll keep watch for you, master. I can see a long way.",
+   "woman": "Do you like fairs, master? I'd win you every prize at the shooting."
+  },
+  "Magic": {
+   "man": "Who fights beside you, master? I know a few spells that would help.",
+   "woman": "Don't be afraid of my magic, master. I'd never hurt you."
+  },
+  "Spirit": {
+   "man": "I'll ask the spirits to look after you, master. Every night.",
+   "woman": "I prayed for someone to belong to. Is it you?"
+  }
+ },
+ "Docile": {
+  "Nature": {
+   "man": "I can dig you a garden, master. Beans or cabbages, whichever you like.",
+   "woman": "Whatever you want grown, I'll grow it. Even turnips, master."
+  },
+  "Athletics": {
+   "man": "Is there something to carry, master? I don't tire easily.",
+   "woman": "Nobody has to carry me, master. I can walk all day, even uphill."
+  },
+  "Cooking": {
+   "man": "Are you hungry, master? I can make soup out of nearly anything.",
+   "woman": "I'm a cook, master. I'll eat last, when everybody's had enough."
+  },
+  "Crafting": {
+   "man": "If a chair wobbles, I can fix it. Only if you want it fixed.",
+   "woman": "I make nets and baskets, master. What size would please you?"
+  },
+  "Tailoring": {
+   "man": "I sew, master. Small stitches or big ones, just as you prefer.",
+   "woman": "Anything torn, master? I'll mend it so you can't see where."
+  },
+  "Mining": {
+   "man": "Show me where to dig, master, and I'll dig.",
+   "woman": "I don't mind the dark, master. I've dug tunnels since I was small."
+  },
+  "Artistry": {
+   "man": "I'm sorry I frowned. Should I sing something, master? Something cheerful?",
+   "woman": "I can dance, master. Fast or slow? You say."
+  },
+  "Negotiation": {
+   "man": "Whatever price you set, master, I'll get it for you. Politely.",
+   "woman": "Are you going to sell me, master? I'm good at bargaining. I could help."
+  },
+  "Leadership": {
+   "man": "People do listen to me, master. I'd only tell them what you say.",
+   "woman": "I kept twenty farmhands working, master. Kindly. Would that suit you?"
+  },
+  "Intimidation": {
+   "man": "Sorry, master. My face scares people. Should I look down?",
+   "woman": "I can shout for you, master. People usually do as they're told then."
+  },
+  "Lore": {
+   "man": "I can read to you, master. I'll stop whenever you're bored.",
+   "woman": "I write neatly, master. If it's too small, I'll write it bigger."
+  },
+  "Smithing": {
+   "man": "I'm a smith, master. Tell me how sharp you like your knives.",
+   "woman": "I can work the forge, master. I'll try not to hammer too loudly."
+  },
+  "Roguery": {
+   "man": "I can open locks, master. But only the ones you say.",
+   "woman": "I'm good at cards, master. I'll let you win, if you like."
+  },
+  "Animal Handling": {
+   "man": "Do you keep cows, master? I could milk them before you're up.",
+   "woman": "Yes, master, I'm good with horses. Even the ones that bite."
+  },
+  "Doctor": {
+   "man": "You look tired, master. I know a good tea for that.",
+   "woman": "Is anyone poorly, master? I can sit up with them all night."
+  },
+  "Alchemy": {
+   "man": "Sorry about the smell, master. It's only sulphur. I mix powders.",
+   "woman": "I mix potions, master. I can make them taste nicer, if that helps."
+  },
+  "Survival": {
+   "man": "I can sleep outside, master. I'll make a fire, rain's no trouble.",
+   "woman": "I can catch us a rabbit, master. Or two, if you're very hungry."
+  },
+  "Melee": {
+   "man": "I'll fight whoever you point at, master. Is it anyone here?",
+   "woman": "Sorry, was I glaring? I only fight when I'm told to, master."
+  },
+  "Ranged": {
+   "man": "Yes, master, I can shoot. You choose the target.",
+   "woman": "I hardly ever miss, master. I'll try to do even better for you."
+  },
+  "Magic": {
+   "man": "I know some magic, master. I won't do any until you say.",
+   "woman": "My spells are quite loud, master. I can do the quieter ones."
+  },
+  "Spirit": {
+   "man": "I say my prayers at night, master. I can whisper them, if that's better.",
+   "woman": "The spirits are cross about this, master. I'll ask them to be nice."
+  }
+ },
+ "Obsessive": {
+  "Nature": {
+   "man": "You looked at me first. I'll grow you a garden, just you.",
+   "woman": "What's your favourite flower? I'll plant it where you walk."
+  },
+  "Athletics": {
+   "man": "I can carry you anywhere. Don't let anybody else do it.",
+   "woman": "Wherever you're going, I can keep up. I never get tired."
+  },
+  "Cooking": {
+   "man": "What do you like to eat? Tell me. I'll remember all of it.",
+   "woman": "Who cooks for you now? No, don't tell me. I'll do it."
+  },
+  "Crafting": {
+   "man": "I'll build you a chair. Nobody else is to sit in it.",
+   "woman": "Give me some wood and I'll make you something. You'd keep it, wouldn't you?"
+  },
+  "Tailoring": {
+   "man": "You've a loose button. Let me sew it, nobody else.",
+   "woman": "Let me measure you for a coat. It'll take ages. I'll go slowly."
+  },
+  "Mining": {
+   "man": "It was so dark under there. Then it was you.",
+   "woman": "I'll dig you a room deep down, where nobody else can bother us."
+  },
+  "Artistry": {
+   "man": "I'll sing for you. Not for them, send them out.",
+   "woman": "Hold still, let me look. I want to paint you properly."
+  },
+  "Negotiation": {
+   "man": "Don't let anyone else buy me. I'll haggle for you, only ever for you.",
+   "woman": "You want to keep me. I can always tell what people want."
+  },
+  "Leadership": {
+   "man": "People always listened to me. I only want you to.",
+   "woman": "Are all those people yours? I'd keep them in order for you."
+  },
+  "Intimidation": {
+   "man": "Who's that behind you? I can make them go away.",
+   "woman": "I was going to scream at you. Now I just want you to stay."
+  },
+  "Lore": {
+   "man": "What's your name? I'll write it down, and everything you say after it.",
+   "woman": "I've read hundreds of books. I'd rather know everything about you."
+  },
+  "Smithing": {
+   "man": "Don't go yet! You've only just seen me.",
+   "woman": "I'll make a new lock for your door. Just two keys, yours and mine."
+  },
+  "Roguery": {
+   "man": "I could open any door you shut. I'd only come to find you.",
+   "woman": "I tell lies to everybody. I won't ever tell you one. Ask me something."
+  },
+  "Animal Handling": {
+   "man": "Let me look after your horse. Then you'd have to come by every day.",
+   "woman": "I raised a lamb once that followed me everywhere. Can I follow you?"
+  },
+  "Doctor": {
+   "man": "You look tired. Who looks after you? It should be me.",
+   "woman": "If you're ever ill, send for me. Only me. Promise?"
+  },
+  "Alchemy": {
+   "man": "You smell of smoke and something sweet. Wait, I'll work out what it is.",
+   "woman": "What scent do you like? I can mix it. I'll wear it every day."
+  },
+  "Survival": {
+   "man": "Let's go and live in the woods, just us. I'd catch all your dinners.",
+   "woman": "I've lived alone in the woods. I don't want to be alone now."
+  },
+  "Melee": {
+   "man": "Stand close to me. Nobody gets past me to you.",
+   "woman": "Has anybody hurt you? Tell me who. I'll fight them."
+  },
+  "Ranged": {
+   "man": "I've got good eyes. I'll see you coming from miles off.",
+   "woman": "Give me a bow. Anyone who creeps up on you, I'll drop them."
+  },
+  "Magic": {
+   "man": "My hands are sparking. They only do that when I really like somebody.",
+   "woman": "I could burn this whole place down. But you're in it, so I won't."
+  },
+  "Spirit": {
+   "man": "I prayed for somebody to come. It was you, wasn't it?",
+   "woman": "The spirits said somebody would come. They never said you'd be so lovely."
+  }
+ },
+ "Still in charge": {
+  "Nature": {
+   "man": "Somebody must water my roses while I'm here. You'll do.",
+   "woman": "Who looks after your garden? Send them to me, and bring a spade."
+  },
+  "Athletics": {
+   "man": "I run before breakfast. Have the gate open, and try to keep up.",
+   "woman": "I could walk another ten miles. You look tired, so we'll stop here."
+  },
+  "Cooking": {
+   "man": "Show me your kitchen. I'll taste everything, and you'll write down what's wrong.",
+   "woman": "You look underfed. Light the stove, and I'll tell you what to chop."
+  },
+  "Crafting": {
+   "man": "Bring me a chair. No, bring me wood. I'll make a better one.",
+   "woman": "I asked for a quiet journey. Who do I speak to about that?"
+  },
+  "Tailoring": {
+   "man": "Stand up straight. I can't measure you for a decent coat like that.",
+   "woman": "Put any mending on my table. Neatly folded, please, not in a heap."
+  },
+  "Mining": {
+   "man": "We'll start digging tomorrow. I'll choose the spot, you carry the stone.",
+   "woman": "I'll inspect your mine today. Have the lamps filled, and tell the diggers."
+  },
+  "Artistry": {
+   "man": "You may sit. I sing better when people are comfortable.",
+   "woman": "My performance is at eight. Put out the chairs, and sit at the front."
+  },
+  "Negotiation": {
+   "man": "Let's settle the terms. I'll talk, and you'll agree.",
+   "woman": "From now on, I do the buying. You'd only let them cheat you."
+  },
+  "Leadership": {
+   "man": "Are you the one in charge here? Good. You can be my second.",
+   "woman": "Gather everybody in the yard. I'll say a few words, and you'll clap."
+  },
+  "Intimidation": {
+   "man": "Bring me your worst troublemakers. I'll have a word, and they'll behave.",
+   "woman": "People usually step back when I frown. You'll learn, dear."
+  },
+  "Lore": {
+   "man": "My books go on a dry shelf, in order. You can read, I hope?",
+   "woman": "Which of you keeps the maps? I expect they're wrong. Bring them all."
+  },
+  "Smithing": {
+   "man": "Get the coals hot. I won't touch iron in a cold forge.",
+   "woman": "Your knives are blunt, I'm sure. Bring them, and work the bellows for me."
+  },
+  "Roguery": {
+   "man": "Hide your keys better. I'd hate to have to dismiss you.",
+   "woman": "Don't bother with a key to my room. I never use them."
+  },
+  "Animal Handling": {
+   "man": "Have the horses fed first. Then you can see about me.",
+   "woman": "Let the dogs in, all of them. I won't have them sleeping outside."
+  },
+  "Doctor": {
+   "man": "You look pale. Put out your tongue, and don't argue with me.",
+   "woman": "I see patients after lunch. Tell them to wash first, and queue quietly."
+  },
+  "Alchemy": {
+   "man": "My workroom needs a big window. The last one blew out.",
+   "woman": "Nobody touches my flasks. If you smell burning, open a window."
+  },
+  "Survival": {
+   "man": "Too much noise. You'd frighten off every deer. Walk behind me.",
+   "woman": "Tonight I'll sleep outdoors. Get a fire going, and don't use wet wood."
+  },
+  "Melee": {
+   "man": "I'm not fond of this welcome. Go out and do it again.",
+   "woman": "I spar before lunch. Find me three people who don't bruise easily."
+  },
+  "Ranged": {
+   "man": "Move to the left, please. You're blocking my view.",
+   "woman": "Clear the yard, please. I always do my target practice at this hour."
+  },
+  "Magic": {
+   "man": "Stand well back when I cast. I can't keep replacing staff.",
+   "woman": "Was that cover your idea? Don't do it again."
+  },
+  "Spirit": {
+   "man": "You may show me to my room now. The sunny one.",
+   "woman": "I pray at dawn. Keep everyone quiet, and that includes the chickens."
+  }
+ },
+ "Unruffled": {
+  "Nature": {
+   "man": "Oh, hello. Smells like rain. The beans will like that.",
+   "woman": "Hello. Got a garden here? I'd be happy with a garden."
+  },
+  "Athletics": {
+   "man": "That was a long ride. I'd have been fine walking.",
+   "woman": "Are we there? Good, I fancy a run. Just around the yard."
+  },
+  "Cooking": {
+   "man": "Hey. If anyone's hungry, I can put some soup on.",
+   "woman": "Mm, somebody's burning the onions. It's fine, I can fix that."
+  },
+  "Crafting": {
+   "man": "Huh, nice cart, that. One wheel's a bit loose, though.",
+   "woman": "Got any rope? I'll make myself a hammock."
+  },
+  "Tailoring": {
+   "man": "Hi there. If you've got socks to mend, I don't mind.",
+   "woman": "Oh, hi. I had a lovely nap. Is there any sewing to do?"
+  },
+  "Mining": {
+   "man": "Bright out here. I'm more used to tunnels, really.",
+   "woman": "Is it underground, where I'm sleeping? I like it underground."
+  },
+  "Artistry": {
+   "man": "Oh, an audience. I was just humming to myself.",
+   "woman": "You look like you've had a long day. Want a song?"
+  },
+  "Negotiation": {
+   "man": "So, what are you after? I'm sure we can sort something out.",
+   "woman": "You want something from me, I guess. Go on, I'm listening."
+  },
+  "Leadership": {
+   "man": "Everybody all right? Good. No need to rush, then.",
+   "woman": "So you're in charge? Good. I could do with a rest from it."
+  },
+  "Intimidation": {
+   "man": "People usually step back when I stand up. You're all right.",
+   "woman": "Don't mind my face. I'm not cross, it just does that."
+  },
+  "Lore": {
+   "man": "Oh, a real fort. I've only read about those.",
+   "woman": "I was halfway through a good book. Got any here?"
+  },
+  "Smithing": {
+   "man": "Is that a forge I smell? That's nice. Feels like home.",
+   "woman": "Morning. If your axes are blunt, I can see to them."
+  },
+  "Roguery": {
+   "man": "Anyone for cards? I cheat a bit, but I'm good company.",
+   "woman": "Lost the key to anything? I'm good with locks. No rush."
+  },
+  "Animal Handling": {
+   "man": "Your dogs can come over, if they like. They usually do.",
+   "woman": "Has somebody fed the horses? They pulled all day, poor things."
+  },
+  "Doctor": {
+   "man": "Hey. Anyone feeling poorly? I can take a look.",
+   "woman": "I'm a healer. Mostly I tell people to have a lie down."
+  },
+  "Alchemy": {
+   "man": "Got a spare shed? I mix potions. Best not indoors, really.",
+   "woman": "Don't mind the smell. That's just my last batch of soap."
+  },
+  "Survival": {
+   "man": "Oh, there's a roof? I mostly sleep under trees.",
+   "woman": "Looks like snow tonight. I can get a fire going, if you want."
+  },
+  "Melee": {
+   "man": "I could fight you, I suppose. Seems like a lot of bother.",
+   "woman": "Oh, are we fighting? No? That's fine too."
+  },
+  "Ranged": {
+   "man": "I'm a good shot, if that helps. I can do it sitting down.",
+   "woman": "You're standing very close. I'm better with things far away."
+  },
+  "Magic": {
+   "man": "I could've magicked my way out. I was comfy, though.",
+   "woman": "If I sneeze, stand back a bit. Magic does that."
+  },
+  "Spirit": {
+   "man": "The spirits said I'd be going somewhere. This must be it.",
+   "woman": "Give me a minute, I'm just finishing a prayer. There. Hello."
+  }
+ },
+ "Cheerful survivor": {
+  "Nature": {
+   "man": "Daylight, finally! Is that good soil over there? I could grow beans in that!",
+   "woman": "My poor cabbages will be wondering where I am! Do you have a garden?"
+  },
+  "Athletics": {
+   "man": "Phew, I can stretch! Got anything heavy? I love carrying things!",
+   "woman": "Ooh, my legs want a run! Once round the walls? I'll come back!"
+  },
+  "Cooking": {
+   "man": "Hello! Is that soup I smell? It needs onion, but I'm so happy!",
+   "woman": "You look hungry! Me too! Show me the kitchen and I'll make us dumplings!"
+  },
+  "Crafting": {
+   "man": "You've got a wobbly gate! Lovely! I can fix that!",
+   "woman": "That was a bumpy cart! I build better ones. Want me to show you?"
+  },
+  "Tailoring": {
+   "man": "Oh, a face! Hello! Anyone here need their socks darned?",
+   "woman": "Hello, you! There's a button loose on you. I can sew that!"
+  },
+  "Mining": {
+   "man": "That was dark! I'm a miner though, so it felt like home!",
+   "woman": "Ooh, are there tunnels under here? If not, I'd love to dig some!"
+  },
+  "Artistry": {
+   "man": "I sang the whole way here! Did you hear the last one?",
+   "woman": "An audience! Give me a moment, I know a really silly dance!"
+  },
+  "Negotiation": {
+   "man": "Well, hello! Let's make a deal. You start with breakfast!",
+   "woman": "So, what do you need most? I bet I can get it cheaper!"
+  },
+  "Leadership": {
+   "man": "Right, I'm up! Is everyone else all right? Let's get them some water!",
+   "woman": "Good morning, everybody! Who's hungry? Hands up! See, we're friends already!"
+  },
+  "Intimidation": {
+   "man": "Did my scowl scare you? It scares everyone! I'm nice, really!",
+   "woman": "Need somebody to shout at bandits? I'm ever so scary, and I love it!"
+  },
+  "Lore": {
+   "man": "Ooh, where are we? I've read about forts, but never been in one!",
+   "woman": "Is this the old border fort? I've only seen it on maps! How exciting!"
+  },
+  "Smithing": {
+   "man": "Is that a hammer I hear? Oh, that's cheered me right up!",
+   "woman": "Brr! Have you got a forge? I'd love to stand by some hot coals!"
+  },
+  "Roguery": {
+   "man": "Surprise! It's me! Do you like card tricks? I know loads!",
+   "woman": "Have you lost the key to anything? I'll open it, locks are my favourite!"
+  },
+  "Animal Handling": {
+   "man": "Was that a horse just now? Can I say hello to it?",
+   "woman": "Hear that dog barking? That's a happy bark! I like it here already!"
+  },
+  "Doctor": {
+   "man": "Nothing broken, I checked twice! How about you? You look a bit tired.",
+   "woman": "Is anybody poorly here? I'm good with fevers, and I tell funny stories!"
+  },
+  "Alchemy": {
+   "man": "Fresh air! Lovely! I make soap, you know. We could all use some!",
+   "woman": "Something smells of sulphur! Is that you or me? Oh, I've missed it!"
+  },
+  "Survival": {
+   "man": "Look at that sky! Rain by tonight. I'll get a fire going, shall I?",
+   "woman": "I've slept in a hollow tree in the snow. This is nice!"
+  },
+  "Melee": {
+   "man": "I was all set to punch somebody! But you've got a friendly face!",
+   "woman": "Oof, I'm stiff! Anyone fancy a friendly fight? I'll go easy on you!"
+  },
+  "Ranged": {
+   "man": "I can see a bird's nest on that far tower! Three chicks!",
+   "woman": "Hello! Can we set up some targets? I haven't missed one in years!"
+  },
+  "Magic": {
+   "man": "I can blast a bucket right over that wall with magic! Want to see?",
+   "woman": "Stand back a bit, I might sneeze magic! Only joking! Well, mostly."
+  },
+  "Spirit": {
+   "man": "The spirits said I'd meet someone today! They never said it'd be you!",
+   "woman": "I said a prayer for some sunshine, and look! Isn't it gorgeous?"
+  }
+ },
+ "Charmer": {
+  "Nature": {
+   "man": "Oh, hello. Do you have a garden? I'm much sweeter outdoors.",
+   "woman": "My roses only bloom when I flatter them. You look lovely, by the way."
+  },
+  "Athletics": {
+   "man": "I could carry you up a hill, you know. Just ask nicely.",
+   "woman": "I could outrun everyone here. Would you chase me, though?"
+  },
+  "Cooking": {
+   "man": "You look hungry. Show me a kitchen and I'll make you smile.",
+   "woman": "Do you like honey cake? Say yes, and we'll get along beautifully."
+  },
+  "Crafting": {
+   "man": "I make a lovely chair, master. Big enough for two, if you like.",
+   "woman": "Be nice to me and I'll build you a swing. I'm good at those."
+  },
+  "Tailoring": {
+   "man": "Is that a loose button? Come closer, I'll sew it on for you.",
+   "woman": "Let me make you a shirt. I'd need to measure you, of course."
+  },
+  "Mining": {
+   "man": "I'll dig you a whole mine, if you'll come and hold the lamp.",
+   "woman": "I've dug up gold that didn't shine like you. Any chance of a drink?"
+  },
+  "Artistry": {
+   "man": "I was cross, but now I want to sing for you. May I?",
+   "woman": "At last, an audience! Do you dance, or do you only stare?"
+  },
+  "Negotiation": {
+   "man": "Let's make a bargain. You find me supper, I'll be delightful.",
+   "woman": "Take me to market, darling. I get everything half price with this smile."
+  },
+  "Leadership": {
+   "man": "People tend to do what I say. Shall we see if you do?",
+   "woman": "I'm used to giving the orders. Fetch me a cushion, would you, darling?"
+  },
+  "Intimidation": {
+   "man": "Most people back away when I scowl. You came closer. I like you.",
+   "woman": "I can make big tough soldiers cry. You, I'd rather make blush."
+  },
+  "Lore": {
+   "man": "I've read a hundred love poems. Would you like to hear the best one?",
+   "woman": "I speak five languages, and I can flirt in all of them."
+  },
+  "Smithing": {
+   "man": "I've been missing my warm forge, but you'll do nicely.",
+   "woman": "I'll put a lovely edge on your blade. Just keep me company meanwhile."
+  },
+  "Roguery": {
+   "man": "I'd planned to slip away tonight. Now I'm not so sure.",
+   "woman": "Pick a card, any card. Oh, wait, I'll need a pack. Have you one?"
+  },
+  "Animal Handling": {
+   "man": "Horses adore me, and they're fussy. Give me a day with you.",
+   "woman": "Every stray dog follows me home. I wouldn't mind if you did, too."
+  },
+  "Doctor": {
+   "man": "My heart's beating rather fast. I'm a healer, and I blame you.",
+   "woman": "You look tired, sweetheart. Sit down and let me fuss over you."
+  },
+  "Alchemy": {
+   "man": "I could mix you a perfume. I'd have to stand closer, though.",
+   "woman": "I make a soap that smells of summer. You'd be irresistible."
+  },
+  "Survival": {
+   "man": "I'll light us a fire, even in the rain. Will you sit with me?",
+   "woman": "I've slept in the woods for weeks. Please say you have a pillow."
+  },
+  "Melee": {
+   "man": "I was ready to fight whoever pulled that off. Then you smiled.",
+   "woman": "Fight me for my freedom? I promise to be gentle with you."
+  },
+  "Ranged": {
+   "man": "I always win the shooting at the fair. What prize would you like?",
+   "woman": "I can hit anything from a hundred paces. But do come closer, won't you?"
+  },
+  "Magic": {
+   "man": "I do real magic, master. Would you like to see some, just us two?",
+   "woman": "Careful, I throw spells when I'm cross. Say something nice to me."
+  },
+  "Spirit": {
+   "man": "I asked the spirits for good company. They've been very kind.",
+   "woman": "I'll say a prayer for you tonight. What's your name, handsome stranger?"
+  }
+ },
+ "Schemer": {
+  "Nature": {
+   "man": "I'm good with gardens. Is yours inside the walls, or outside?",
+   "woman": "I could grow you fresh herbs. Would I have a little shed for tools?"
+  },
+  "Athletics": {
+   "man": "I can carry all day. How far is it to your well?",
+   "woman": "I'm a good climber, if something needs fixing. How high is your roof?"
+  },
+  "Cooking": {
+   "man": "I'd be glad to cook for you. Who tastes your food first?",
+   "woman": "You'll want a good supper after all this. How many are we feeding?"
+  },
+  "Crafting": {
+   "man": "I build good, solid doors. Who made yours?",
+   "woman": "I make strong rope, if that's useful. How much would you need?"
+  },
+  "Tailoring": {
+   "man": "I could mend your people's coats. How many would that be?",
+   "woman": "Your people must tear a lot of clothes. Who sews for them now?"
+  },
+  "Mining": {
+   "man": "I've dug tunnels for years. Is it soft ground under here?",
+   "woman": "I know good stone when I see it. How thick are these walls?"
+  },
+  "Artistry": {
+   "man": "Ah, at last, a face. Do you enjoy music in the evenings?",
+   "woman": "I'd happily sing for everyone. Would the guards come and listen too?"
+  },
+  "Negotiation": {
+   "man": "I'm sure we both want something. Shall I guess yours first?",
+   "woman": "I get on well with merchants. Do many of them call here?"
+  },
+  "Leadership": {
+   "man": "You must have a lot of people to look after. Do they all listen?",
+   "woman": "I'm used to running things, so I do sympathise. Who's your second?"
+  },
+  "Intimidation": {
+   "man": "People usually step back when I look at them. You didn't. Why is that?",
+   "woman": "I've been told I frighten people. Would that be useful to you?"
+  },
+  "Lore": {
+   "man": "I read old maps rather well. Do you have one of this place?",
+   "woman": "I'd gladly put your books in order. Do you keep letters as well?"
+  },
+  "Smithing": {
+   "man": "I can put a fine edge on anything. Where do you keep your blades?",
+   "woman": "I know iron, so I could check your locks. Are they very old?"
+  },
+  "Roguery": {
+   "man": "A pleasure to meet you. Do you play cards, by any chance?",
+   "woman": "I'm good at finding things people have lost. Is anything missing?"
+  },
+  "Animal Handling": {
+   "man": "Dogs take to me very quickly. Do you keep any here at night?",
+   "woman": "I'm very good with nervous horses. Are your stables far?"
+  },
+  "Doctor": {
+   "man": "You look a little tired. Has anyone here been ill lately?",
+   "woman": "I can treat fevers and bad wounds. Who do you trust with that now?"
+  },
+  "Alchemy": {
+   "man": "I make a lovely soap. Would anyone mind a few odd smells?",
+   "woman": "I mix a very gentle sleeping potion. Do you sleep well?"
+  },
+  "Survival": {
+   "man": "It smells like rain. Are there woods close by?",
+   "woman": "I never get lost, even in deep forest. What's north of here?"
+  },
+  "Melee": {
+   "man": "I'd make a decent sparring partner. Who trains with you at the moment?",
+   "woman": "I could teach your fighters a thing or two. Who's your best?"
+  },
+  "Ranged": {
+   "man": "I have very good eyes. Could you use me up on the wall?",
+   "woman": "I could bring in some game for you. Would I hunt alone?"
+  },
+  "Magic": {
+   "man": "I should mention that I know some magic. Does that worry you?",
+   "woman": "I'll keep my magic to myself, of course. Does anyone else here have any?"
+  },
+  "Spirit": {
+   "man": "I'd like to say my prayers at dawn. Which way is east?",
+   "woman": "The spirits are very curious about you. Has someone died here recently?"
+  }
+ },
+ "Enduring": {
+  "Nature": {
+   "man": "I've farmed bad soil all my life. I'll manage here.",
+   "woman": "I had beans to pick this week. Well, I'm here now."
+  },
+  "Athletics": {
+   "man": "I can carry all day. Just point me at it.",
+   "woman": "My legs are stiff, that's all. I can work."
+  },
+  "Cooking": {
+   "man": "I'll cook, if that's the work. I've fed more with less.",
+   "woman": "I burnt my hands plenty, learning to cook. I didn't quit then either."
+  },
+  "Crafting": {
+   "man": "I build carts. I suppose I can build them here.",
+   "woman": "Roofs, carts, fences, I've mended them all. I'll do yours."
+  },
+  "Tailoring": {
+   "man": "I can sew. My hands are still steady.",
+   "woman": "If there's mending, I'll do it. I'd rather keep busy."
+  },
+  "Mining": {
+   "man": "I've spent years down in the mines. This won't finish me.",
+   "woman": "It was dark under there. I'm a miner, I don't mind."
+  },
+  "Artistry": {
+   "man": "I still have all my songs. That'll do me.",
+   "woman": "You won't see me cry. I'll sing, if you want singing."
+  },
+  "Negotiation": {
+   "man": "I've traded in worse places than this. Tell me what you need.",
+   "woman": "I sold fish outdoors every winter. I can stand this."
+  },
+  "Leadership": {
+   "man": "I got twenty people through a bad winter once. I'll get through this.",
+   "woman": "People used to look to me. I won't fall apart now."
+  },
+  "Intimidation": {
+   "man": "Most people step back from me. You didn't. All right.",
+   "woman": "I'm not going to shout. Say what you want from me."
+  },
+  "Lore": {
+   "man": "I've read about places like this. People lived through them.",
+   "woman": "What day is it? I'd like to keep count."
+  },
+  "Smithing": {
+   "man": "I'm a smith. Heat and long days don't bother me.",
+   "woman": "They took my good hammer. I can work iron with another."
+  },
+  "Roguery": {
+   "man": "I've been caught stealing before. I got through that, too.",
+   "woman": "I looked for a way out. There wasn't one today."
+  },
+  "Animal Handling": {
+   "man": "So this is the place. I'm good with horses.",
+   "woman": "I've sat up whole nights with sick cows. I'm used to it."
+  },
+  "Doctor": {
+   "man": "I'm a healer. I've looked myself over, and I'll mend.",
+   "woman": "I've told plenty of patients to hang on. Now it's my turn."
+  },
+  "Alchemy": {
+   "man": "I've had flasks blow up in my face. I'm all right.",
+   "woman": "That cover stinks. I make soap, so I've smelled worse."
+  },
+  "Survival": {
+   "man": "I've slept out in the snow. I can sleep here.",
+   "woman": "I've lived on roots and rainwater. I don't need much."
+  },
+  "Melee": {
+   "man": "I lost that fight. I'm still on my feet.",
+   "woman": "I've been knocked down in plenty of fights. I always got up."
+  },
+  "Ranged": {
+   "man": "I'm a good shot, if you ever need one.",
+   "woman": "It's bright out here. Give my eyes a moment, they're good ones."
+  },
+  "Magic": {
+   "man": "My magic's all used up today. It'll come back.",
+   "woman": "I have magic. Better you hear it from me."
+  },
+  "Spirit": {
+   "man": "I still pray every morning. I'll do it here too.",
+   "woman": "The spirits came along with me. That's enough for now."
+  }
+ },
+ "Protector": {
+  "Nature": {
+   "man": "Put me in the fields, please. Let the older ones work in the shade.",
+   "woman": "Is there a sick room? I know which herbs bring a fever down."
+  },
+  "Athletics": {
+   "man": "Whatever is heavy, I'll carry it. Leave the weak ones be.",
+   "woman": "I can chop wood all day. Please let the tired ones sit down."
+  },
+  "Cooking": {
+   "man": "Have the other captives eaten? Give me a pot and I'll feed them.",
+   "woman": "I'll cook for you, gladly. But the captives get the same soup."
+  },
+  "Crafting": {
+   "man": "Do your captives sleep on the floor? Let me build them beds.",
+   "woman": "Do you have old people here? I'll make them proper chairs, with backs."
+  },
+  "Tailoring": {
+   "man": "It gets cold at night. Let me sew blankets for the others first.",
+   "woman": "Does everyone here have warm boots? I can mend the ones that leak."
+  },
+  "Mining": {
+   "man": "Don't send any youngsters down a mine. I can dig, so send me.",
+   "woman": "Let me check your tunnels before anybody else goes in. I know bad rock."
+  },
+  "Artistry": {
+   "man": "If anyone here is frightened, let me sing to them. Please.",
+   "woman": "I'll dance for your guests. Don't make the shy ones do it."
+  },
+  "Negotiation": {
+   "man": "Let's bargain. I'll stay, and you let somebody else go home.",
+   "woman": "What do you want for letting the youngest go? Name it, we'll talk."
+  },
+  "Leadership": {
+   "man": "If the others make mistakes, come to me. I'll answer for them.",
+   "woman": "People listen to me. Treat them fairly, and I'll keep them calm."
+  },
+  "Intimidation": {
+   "man": "Shout at me if you like. Shout at them, and I'll shout back.",
+   "woman": "Who picks on the weak ones here? One look from me and they'll stop."
+  },
+  "Lore": {
+   "man": "Be patient if someone doesn't understand you. I speak five languages, I'll help.",
+   "woman": "Which law lets you keep us? I've read plenty, and I'll speak for everyone."
+  },
+  "Smithing": {
+   "man": "Keep the children away from the forge. I'll do the hammering.",
+   "woman": "Give me the hot work. I'm used to burns, and the others aren't."
+  },
+  "Roguery": {
+   "man": "Need something stolen? Send me. Don't make a thief of anyone else.",
+   "woman": "If anything goes missing here, blame me. I'm the one with quick fingers."
+  },
+  "Animal Handling": {
+   "man": "If you've got a bad-tempered horse, give it to me. Nobody else gets kicked.",
+   "woman": "Did you catch any animals too? They'll be scared. Let me see them first."
+  },
+  "Doctor": {
+   "man": "Is anybody hurt? I'm a doctor. I can wait, they can't.",
+   "woman": "See to the others before me. Better still, let me do it."
+  },
+  "Alchemy": {
+   "man": "I can mix your potions. Just keep the others well away from the smoke.",
+   "woman": "I make good soap. Let everyone wash, and fewer of them will fall ill."
+  },
+  "Survival": {
+   "man": "Is anyone going hungry here? Let me out to the woods, I'll catch supper.",
+   "woman": "Don't send anyone out hungry. I'll show them which berries are safe."
+  },
+  "Melee": {
+   "man": "You'll have to get past me before you hurt anyone here.",
+   "woman": "Need someone to fight? Pick me, and leave the gentle ones at home."
+  },
+  "Ranged": {
+   "man": "Let me keep watch tonight. I see far, and the others need sleep.",
+   "woman": "I never miss. So put me on the wall, and keep everyone else inside."
+  },
+  "Magic": {
+   "man": "My magic is for keeping people safe. I won't turn it on captives.",
+   "woman": "Are you afraid of magic? Then watch me, and let the others be."
+  },
+  "Spirit": {
+   "man": "I've asked the spirits to watch over everyone here. Even you.",
+   "woman": "May I say a prayer for the others? They must be frightened."
+  }
+ },
+ "Snitch": {
+  "Nature": {
+   "man": "The weeds were my brother's half of the garden! Mine grew beautifully.",
+   "woman": "The whole village steals apples at night! I grew those trees, I know who."
+  },
+  "Athletics": {
+   "man": "Why grab me? My brother's the lazy one! I carried everything.",
+   "woman": "If anyone runs off, send me. I'll catch them and tell you why."
+  },
+  "Cooking": {
+   "man": "The burnt bread was never mine. The baker's boy kept falling asleep!",
+   "woman": "Somebody always steals from the larder. Give me the kitchen, and you'll know who."
+  },
+  "Crafting": {
+   "man": "My uncle paints over rotten planks. I'd never sell you one.",
+   "woman": "Don't look at me! I make good rope. It's my cousin's that snaps."
+  },
+  "Tailoring": {
+   "man": "People talk while I sew their buttons on. Want to know what they say?",
+   "woman": "People sew all sorts into their coats. I can show you where to look."
+  },
+  "Mining": {
+   "man": "It wasn't my tunnel that fell in! Ask who put up the beams.",
+   "woman": "The other diggers hide the best stones in their socks. I never did!"
+  },
+  "Artistry": {
+   "man": "Half the singers I know steal their songs. I'll give you names.",
+   "woman": "I can draw you anyone's face. Just tell me who you're looking for."
+  },
+  "Negotiation": {
+   "man": "Let's trade. You go easy on me, and I'll tell you who cheats you.",
+   "woman": "The other merchants all agree their prices in secret. I was there, I'll talk."
+  },
+  "Leadership": {
+   "man": "Put me in charge of the others. You'll hear about every one of them.",
+   "woman": "I led twenty people, and I know which ones grumbled. Want to hear?"
+  },
+  "Intimidation": {
+   "man": "People tell me everything when I stand close enough. Who do you want asked?",
+   "woman": "Don't frown at me! I only scared people. My friend took their purses."
+  },
+  "Lore": {
+   "man": "I write it all down, who said what and when. You'd like my notes.",
+   "woman": "My teacher copied his famous book from an older one. I can prove it."
+  },
+  "Smithing": {
+   "man": "My old partner makes keys for thieves. I only ever made horseshoes!",
+   "woman": "It was the other smith who made bad swords! I kept count of them."
+  },
+  "Roguery": {
+   "man": "I only opened the lock! The other two did the stealing. Want their names?",
+   "woman": "You'll want to know who can pick your locks. Besides me, I mean."
+  },
+  "Animal Handling": {
+   "man": "My cousin sells lame horses as sound ones. I only brushed them!",
+   "woman": "My sister leaves the gate open, and I get blamed for the cows!"
+  },
+  "Doctor": {
+   "man": "The other healer in our village waters his medicine. Mine's properly bitter.",
+   "woman": "People lie about how they got hurt. I see the wound, I know better."
+  },
+  "Alchemy": {
+   "man": "That explosion wasn't me! My partner mixed the powder. I only told him how.",
+   "woman": "My sister makes the poisons. I only do soap! Go and ask her."
+  },
+  "Survival": {
+   "man": "Someone's been poaching in your woods. I found his snares. Shall I show you?",
+   "woman": "There were others camping out there. I can follow their tracks for you."
+  },
+  "Melee": {
+   "man": "He hit first! I just hit better. You should be holding him.",
+   "woman": "I'd never hit you from behind. I know a few who would, though."
+  },
+  "Ranged": {
+   "man": "I see a long way, and I see who sneaks off. Useful, isn't it?",
+   "woman": "It was my brother who shot at the tax man. I wouldn't have missed!"
+  },
+  "Magic": {
+   "man": "The fire was my teacher's fault! I only cast what he taught me.",
+   "woman": "Most of us hide our magic. I can point them out for you."
+  },
+  "Spirit": {
+   "man": "The dead tell me things. You'd be surprised who's been lying to you.",
+   "woman": "Our priest sleeps through his prayers. I say every word, out loud!"
+  }
+ },
+ "Resigned": {
+  "Nature": {
+   "man": "I can grow you beans, I suppose. If it rains.",
+   "woman": "The carrots will be ready about now. Somebody else can have them."
+  },
+  "Athletics": {
+   "man": "Need something carried? It's usually me.",
+   "woman": "I could run. I'd only end up somewhere else."
+  },
+  "Cooking": {
+   "man": "I'll cook, if you like. It'll be soup.",
+   "woman": "You look hungry. I suppose that's my job now."
+  },
+  "Crafting": {
+   "man": "Give me some planks and I'll make you a chair.",
+   "woman": "Your cart squeaks. I can fix that, if you want."
+  },
+  "Tailoring": {
+   "man": "You'll have mending, I expect. Everybody does.",
+   "woman": "I can sew. Boots, shirts, sacks, it's all the same to me."
+  },
+  "Mining": {
+   "man": "Back down a tunnel, is it? Fine.",
+   "woman": "So that's daylight. I'm more used to a lamp."
+  },
+  "Artistry": {
+   "man": "I can sing, if you want. Mostly slow ones.",
+   "woman": "You'll want a song, I suppose. People generally do."
+  },
+  "Negotiation": {
+   "man": "I sold pots, mostly. I could sell something for you, I suppose.",
+   "woman": "You'll be selling me on, I expect. Don't take the first offer."
+  },
+  "Leadership": {
+   "man": "People used to do what I said. I never knew why.",
+   "woman": "You're in charge, then? Better you than me."
+  },
+  "Intimidation": {
+   "man": "Most people step back when they see me. Suit yourself.",
+   "woman": "If somebody owes you money, I can go and ask. They usually pay."
+  },
+  "Lore": {
+   "man": "I've read about places like this. Go on, then.",
+   "woman": "If you've got any old maps, I can read them. They're usually wrong."
+  },
+  "Smithing": {
+   "man": "If there's a forge, I can work it. If not, all right.",
+   "woman": "I've made plenty of swords. Horseshoes are less bother."
+  },
+  "Roguery": {
+   "man": "I'm a thief. I might as well tell you now.",
+   "woman": "I had a good lie ready. Never mind."
+  },
+  "Animal Handling": {
+   "man": "Put me in with the horses, if it's all the same.",
+   "woman": "Got any animals here? I'd sooner talk to them."
+  },
+  "Doctor": {
+   "man": "If anyone's ill, I'll take a look. No promises.",
+   "woman": "Nothing's broken, I checked. So, what now?"
+  },
+  "Alchemy": {
+   "man": "Potions, that's what I do. The smell gets everywhere, I'm afraid.",
+   "woman": "Don't expect gold. I can do you a cough syrup."
+  },
+  "Survival": {
+   "man": "I'd only just got a fire going, too.",
+   "woman": "Out there, in here... I'll sleep either way."
+  },
+  "Melee": {
+   "man": "I did fight back. You can see how that went.",
+   "woman": "You want a fighter, I suppose. They always do."
+  },
+  "Ranged": {
+   "man": "I saw them coming a mile off. Didn't help.",
+   "woman": "I don't miss, as a rule. It never got me anywhere."
+  },
+  "Magic": {
+   "man": "Yes, I do magic. It didn't change much, did it?",
+   "woman": "I won't throw any spells at you. I can't see the point."
+  },
+  "Spirit": {
+   "man": "I stopped asking the spirits for help. They still talk.",
+   "woman": "I did pray about this. Well, here we are."
+  }
+ },
+ "Earnest worker": {
+  "Nature": {
+   "man": "I left half a field unsown. Have you got ground that needs doing?",
+   "woman": "I know herbs, and I weed properly, roots and all. Let me be useful."
+  },
+  "Athletics": {
+   "man": "Is there anything here that needs carrying? I'm strong, and I don't dawdle.",
+   "woman": "I'm not tired. I can chop wood until it's dark."
+  },
+  "Cooking": {
+   "man": "Has anyone started supper? I can have broth on before dark.",
+   "woman": "My dough will have risen by now, and nobody's there to bake it."
+  },
+  "Crafting": {
+   "man": "If you've a broken cart, I'd sooner mend it than stand here.",
+   "woman": "I can make you a chair that doesn't wobble. I check every leg."
+  },
+  "Tailoring": {
+   "man": "I had eleven shirts left to hem. Who's going to finish them?",
+   "woman": "Give me your mending. All of it, I don't like sitting still."
+  },
+  "Mining": {
+   "man": "I dig straight and I prop as I go. Where do I start?",
+   "woman": "I was nearly through to the ore. Two more days, that's all it needed."
+  },
+  "Artistry": {
+   "man": "I practise my scales every morning. I missed them today.",
+   "woman": "I'd only the sky left to paint. I hate leaving a thing half done."
+  },
+  "Negotiation": {
+   "man": "I had a wool order to settle today. I've never been late before.",
+   "woman": "Let me do your buying. I check every price twice."
+  },
+  "Leadership": {
+   "man": "My crew will be standing about without orders. That's what bothers me.",
+   "woman": "Who sets the work here? I can keep twenty people busy and fed."
+  },
+  "Intimidation": {
+   "man": "I kept a gate for years. Nobody got past me, and I never dozed.",
+   "woman": "I collected debts, and I never had to ask twice. I did it well."
+  },
+  "Lore": {
+   "man": "I was halfway through copying a book. Please, let me finish it.",
+   "woman": "Are your records in order? I could start on them today."
+  },
+  "Smithing": {
+   "man": "I left my coals burning. A good smith never does that.",
+   "woman": "Blunt tools slow everybody down. Let me see to yours."
+  },
+  "Roguery": {
+   "man": "I do locks, and I do them properly. No scratches, nothing broken.",
+   "woman": "I pick pockets, and I work hard at it. I practise every night."
+  },
+  "Animal Handling": {
+   "man": "Somebody has to milk my cows tonight. Do you have animals here?",
+   "woman": "Have your horses been brushed today? I can do it now."
+  },
+  "Doctor": {
+   "man": "Is anybody here hurt? Let me see to them first.",
+   "woman": "I've got patients waiting on me. Who's changing their bandages?"
+  },
+  "Alchemy": {
+   "man": "I make good soap. I could start a batch today, if you've got ash.",
+   "woman": "I label every bottle and I measure twice. Let me mix something for you."
+  },
+  "Survival": {
+   "man": "I had snares to check this morning. You don't leave an animal waiting.",
+   "woman": "I can tan hides so they stay soft. Have you any waiting?"
+  },
+  "Melee": {
+   "man": "I train every day, even feast days. Where can I do that here?",
+   "woman": "I was on guard when they took me. I'd never failed a watch before."
+  },
+  "Ranged": {
+   "man": "I haven't practised since they took me. My aim will be slipping.",
+   "woman": "Put me up on your wall. I've good eyes and I don't get bored."
+  },
+  "Magic": {
+   "man": "My magic's no use sitting idle. Tell me what needs doing.",
+   "woman": "I did my spells before breakfast every day. I won't get lazy now."
+  },
+  "Spirit": {
+   "man": "The morning prayers weren't said today. That was my job.",
+   "woman": "The spirits expect me at dusk. I've never once kept them waiting."
+  }
+ },
+ "Serene": {
+  "Nature": {
+   "man": "Ah, daylight. Is that rain I smell? Your fields will be glad.",
+   "woman": "Is there a garden here? I'd love to see it in the morning."
+  },
+  "Athletics": {
+   "man": "My legs are strong and my heart is quiet. Where do you need me?",
+   "woman": "Someone carried me all this way? Poor soul. I could have walked."
+  },
+  "Cooking": {
+   "man": "You've a kind face. Have you eaten today? I could put some lentils on.",
+   "woman": "Who bakes your bread? I'm up before the sun anyway, I'd gladly help."
+  },
+  "Crafting": {
+   "man": "I was angry just now. Give me some wood to plane, and it'll pass.",
+   "woman": "Good morning. Is anyone here sleeping on the floor? I'll build them a bed."
+  },
+  "Tailoring": {
+   "man": "Peace to you. Your sleeve is torn, I could mend that.",
+   "woman": "I forgive whoever brought me. Now, does anyone here need warm blankets?"
+  },
+  "Mining": {
+   "man": "I've dug in the dark for years. I always found it peaceful.",
+   "woman": "So bright! Give me a moment. I'm more used to lamps and stone."
+  },
+  "Artistry": {
+   "man": "May I sing a little? It would calm us both.",
+   "woman": "I'd like to paint this light. Look how softly it falls on you."
+  },
+  "Negotiation": {
+   "man": "Let's talk gently, you and I. What is it you need?",
+   "woman": "Something is weighing on you. Tell me, and we'll find terms that suit everyone."
+  },
+  "Leadership": {
+   "man": "Are there others like me here? Let me talk to them, they'll be frightened.",
+   "woman": "People tend to follow me. I'll only ever lead them to peace."
+  },
+  "Intimidation": {
+   "man": "People go quiet when I stand up. Please, don't be afraid of me.",
+   "woman": "Forgive that look. It has sent grown men running, and I'm sorry for it."
+  },
+  "Lore": {
+   "man": "I know the old prayers in four languages. I'll say one for you.",
+   "woman": "Do you have books here? I'd happily read to anyone who can't sleep."
+  },
+  "Smithing": {
+   "man": "Good morning. Is there a forge here? I pray best beside warm coals.",
+   "woman": "I've hammered iron all my life. It left me very patient."
+  },
+  "Roguery": {
+   "man": "I could open most of your doors. I'm in no hurry to.",
+   "woman": "I picked pockets once. Now I pray for everyone I took from."
+  },
+  "Animal Handling": {
+   "man": "Are your horses well? I can sit with them if they're restless.",
+   "woman": "I hear a dog whining. Let me sit with him, he'll settle."
+  },
+  "Doctor": {
+   "man": "You're holding your side. Sit down, please, and let me have a look.",
+   "woman": "I'm not hurt, thank you. Is anyone here ill? I'd like to see them."
+  },
+  "Alchemy": {
+   "man": "Is that lavender growing somewhere? I could make you something for restful sleep.",
+   "woman": "Do I smell of sulphur? I'm sorry. I was mixing something for a cough."
+  },
+  "Survival": {
+   "man": "I've slept in the rain and woken happy. I'll be all right here.",
+   "woman": "The birds have gone quiet. There's rain coming, get your people indoors."
+  },
+  "Melee": {
+   "man": "If trouble comes to your gate, I'll stand there. You can sleep peacefully.",
+   "woman": "I could fight you, but I'd rather not. Shall we have peace?"
+  },
+  "Ranged": {
+   "man": "What a long way I can see from here. It's a beautiful morning.",
+   "woman": "There's a heron, far off by the water. Can you see her? So still."
+  },
+  "Magic": {
+   "man": "Don't be troubled by my magic. It's as calm as I am.",
+   "woman": "I asked for a little light under there, and it came to my hand."
+  },
+  "Spirit": {
+   "man": "The spirits came with me. They mean you no harm, and neither do I.",
+   "woman": "I prayed for you under that cover, before I knew your face."
+  }
+ },
+ "Dramatic": {
+  "Nature": {
+   "man": "My poor seedlings! Who will water them now? Who?",
+   "woman": "My roses open this week, and I shall miss it! Cruel world!"
+  },
+  "Athletics": {
+   "man": "I ran like the wind! Oh, you should have seen me run!",
+   "woman": "Give me something heavy! I must lift something or I shall scream!"
+  },
+  "Cooking": {
+   "man": "My soup is still on the fire! It will burn without me!",
+   "woman": "I'm starving! Show me your kitchen before we all perish!"
+  },
+  "Crafting": {
+   "man": "Planks! Rope! Bring me some, and I'll build you a throne!",
+   "woman": "I was building a stage! A real stage! Now who will finish it?"
+  },
+  "Tailoring": {
+   "man": "What dreadful cloth to hide me under! Who wove that?",
+   "woman": "Half a ball gown is lying on my table! Half! I could weep!"
+  },
+  "Mining": {
+   "man": "Light! Sweet light! Even my deepest tunnel was never so dark!",
+   "woman": "I once dug through a whole hill, and nobody clapped then either!"
+  },
+  "Artistry": {
+   "man": "No applause? Then I shall sing, and you will weep!",
+   "woman": "Wait, wait! Cover me again, I can make a better entrance!"
+  },
+  "Negotiation": {
+   "man": "Whatever price they told you, it is an insult to me!",
+   "woman": "Let us bargain! I warn you, I shall cry, and it works!"
+  },
+  "Leadership": {
+   "man": "Gather round, everybody! I have a speech, and nobody leaves before the end!",
+   "woman": "You lead these people? Then speak up, so the back row can hear!"
+  },
+  "Intimidation": {
+   "man": "Tremble! Go on! Grown men have fainted at this voice!",
+   "woman": "Look into my eyes! There! Now you won't sleep for a week!"
+  },
+  "Lore": {
+   "man": "I have read a hundred tragedies, and now I am in one!",
+   "woman": "Somebody write this down! Oh, give me the ink, I'll do it!"
+  },
+  "Smithing": {
+   "man": "My forge will be stone cold by now! Oh, my poor fire!",
+   "woman": "Not one hammer ringing! How can anybody live in such silence?"
+  },
+  "Roguery": {
+   "man": "I am innocent! Completely innocent! Why does nobody ever believe me?",
+   "woman": "Oh, I'm only a poor, helpless girl! Was that too much?"
+  },
+  "Animal Handling": {
+   "man": "Wild horses bow to me! They bow! And you just stand there!",
+   "woman": "That horse outside is limping, I can hear it! Oh, my poor heart!"
+  },
+  "Doctor": {
+   "man": "I'm a healer, and I tell you, I am dying of outrage!",
+   "woman": "Feel my pulse! It's galloping! I'd send any patient straight to bed!"
+  },
+  "Alchemy": {
+   "man": "One more minute and my potion would have turned gold! One minute!",
+   "woman": "I can fill this whole place with purple smoke! Just say the word!"
+  },
+  "Survival": {
+   "man": "I have slept in snow and storms, but never have I been so insulted!",
+   "woman": "Give me back my forest! The rain, the owls, all of it!"
+  },
+  "Melee": {
+   "man": "Face me! One fair fight, and let everybody watch!",
+   "woman": "I fought magnificently! Did nobody tell you? I was magnificent!"
+  },
+  "Ranged": {
+   "man": "I never miss! Never! Put something far away and I'll show you!",
+   "woman": "From across a valley, I am deadly! This close, I may cry!"
+  },
+  "Magic": {
+   "man": "Do not upset me! My magic gets terribly loud when I'm upset!",
+   "woman": "Stand back! I feel a spell coming, and it's a big one!"
+  },
+  "Spirit": {
+   "man": "The spirits warned me about today! Oh, why didn't I listen?",
+   "woman": "Hush! The spirits are furious for me! Can't you feel it?"
+  }
+ },
+ "Cold": {
+  "Nature": {
+   "man": "I grow things. Don't talk to me.",
+   "woman": "Give me seeds and a field. I'll do the rest."
+  },
+  "Athletics": {
+   "man": "I can carry. Point.",
+   "woman": "I don't tire. Don't ask how I feel."
+  },
+  "Cooking": {
+   "man": "I'll cook. Eat it or don't.",
+   "woman": "I can cook. Keep everyone out of the kitchen."
+  },
+  "Crafting": {
+   "man": "Give me wood. Then go.",
+   "woman": "Something's broken here, I expect. Show me."
+  },
+  "Tailoring": {
+   "man": "I sew. That's all you get.",
+   "woman": "Bring the mending. Don't stay."
+  },
+  "Mining": {
+   "man": "Put me underground. It's quiet there.",
+   "woman": "I dig. Give me a lamp."
+  },
+  "Artistry": {
+   "man": "I sing. Not today.",
+   "woman": "I won't dance for you."
+  },
+  "Negotiation": {
+   "man": "You want something. Say it.",
+   "woman": "Name your terms. I'll name mine."
+  },
+  "Leadership": {
+   "man": "People listen to me. I never asked them to.",
+   "woman": "I gave the orders, before. Now you do."
+  },
+  "Intimidation": {
+   "man": "Most people look away by now.",
+   "woman": "I scare people. It saves talking."
+  },
+  "Lore": {
+   "man": "I read. Alone.",
+   "woman": "I can copy old maps. I'll need ink."
+  },
+  "Smithing": {
+   "man": "I work iron. I don't chat.",
+   "woman": "I'm a smith. Coal and a hammer, nothing else."
+  },
+  "Roguery": {
+   "man": "I open locks. Don't ask where I learned.",
+   "woman": "I cheat at cards. Now you know."
+  },
+  "Animal Handling": {
+   "man": "I'll take the stables. Not the people.",
+   "woman": "Dogs like me. You don't have to."
+  },
+  "Doctor": {
+   "man": "Who's hurt? Otherwise, leave me be.",
+   "woman": "I can set bones. Don't expect comforting."
+  },
+  "Alchemy": {
+   "man": "I mix powders. Stand further back.",
+   "woman": "I brew potions. They smell. Get used to it."
+  },
+  "Survival": {
+   "man": "I lived alone. It suited me.",
+   "woman": "I slept in the woods. I'd rather be there."
+  },
+  "Melee": {
+   "man": "I fight. You needn't know more.",
+   "woman": "I've lost fights before. I'm still standing."
+  },
+  "Ranged": {
+   "man": "You're standing too close.",
+   "woman": "I don't miss. Is that enough?"
+  },
+  "Magic": {
+   "man": "I use magic. I won't explain it.",
+   "woman": "Don't be kind to me. Just decide."
+  },
+  "Spirit": {
+   "man": "There are spirits with me. Leave them be.",
+   "woman": "I pray. Not for you."
+  }
+ },
+ "Fearful": {
+  "Nature": {
+   "man": "Sorry! Am I in trouble? I only grow beans!",
+   "woman": "Are you angry? I'd be no trouble, just put me in the garden."
+  },
+  "Athletics": {
+   "man": "Don't chase me! I'll only run, and I run for ages!",
+   "woman": "Is there something heavy? I'll carry it! Just don't be cross!"
+  },
+  "Cooking": {
+   "man": "You're not hungry, are you? I can make soup! Quickly!",
+   "woman": "How many do I have to cook for? Please don't say hundreds!"
+  },
+  "Crafting": {
+   "man": "Whatever's broken, it wasn't me! I could mend it, though.",
+   "woman": "Oh no, what is this place? What did I do?"
+  },
+  "Tailoring": {
+   "man": "Please don't shout. I sew, and my hands go all shaky.",
+   "woman": "You're staring. Is it a button? I can sew it back on!"
+  },
+  "Mining": {
+   "man": "Is it a mine? I can dig, just don't leave me there alone!",
+   "woman": "Is that roof safe? Sorry, I dig tunnels, I always check."
+  },
+  "Artistry": {
+   "man": "Do I have to sing? I always feel sick before I sing.",
+   "woman": "Please don't laugh at me. I dance much better when nobody's cross."
+  },
+  "Negotiation": {
+   "man": "What do you want? Everybody wants something, just tell me!",
+   "woman": "Can we talk about this? I'm good at talking, please let me talk!"
+  },
+  "Leadership": {
+   "man": "Why me? People follow me, and I don't even know why!",
+   "woman": "Were there others? Are they all right? I always count everybody!"
+  },
+  "Intimidation": {
+   "man": "Sorry, was I glaring? My face does that! People always run away!",
+   "woman": "Don't come closer! I can be horrible! Sorry, was that too loud?"
+  },
+  "Lore": {
+   "man": "I've read about places like this. It never ends well!",
+   "woman": "Is this about a book? I was going to give it back!"
+  },
+  "Smithing": {
+   "man": "Was it a bad blade? I test every one twice, I swear!",
+   "woman": "Sorry, I jump at everything! Except hammers. I'm all right with hammers."
+  },
+  "Roguery": {
+   "man": "It's a lock you want opened, isn't it? I'll get caught, I know it!",
+   "woman": "Where's the door? I'm not going anywhere! I just like to know!"
+  },
+  "Animal Handling": {
+   "man": "Have you got dogs? Dogs are fine. It's people that scare me.",
+   "woman": "Slowly, please! You wouldn't rush up to a frightened horse like that!"
+  },
+  "Doctor": {
+   "man": "Is somebody ill? Is that why I'm here? I'll do my best!",
+   "woman": "You're not hurt, are you? Please don't be hurt, I'll get blamed!"
+  },
+  "Alchemy": {
+   "man": "That smell isn't me! Well, it might be. Nothing's going to explode!",
+   "woman": "You want poison, don't you? I only know how to make soap!"
+  },
+  "Survival": {
+   "man": "Can't I just go back to the woods? Nobody shouts there.",
+   "woman": "I heard you coming! I hear everything, I hardly ever sleep!"
+  },
+  "Melee": {
+   "man": "Stay there! I hit people when they make me jump!",
+   "woman": "Are you going to make me fight? I always win, and I hate it!"
+  },
+  "Ranged": {
+   "man": "You're too close! I'm only any good from far away!",
+   "woman": "Would I have to shoot people? I've only ever shot at apples!"
+  },
+  "Magic": {
+   "man": "Is it because I can do magic? I never asked for it!",
+   "woman": "Don't ask me to show you any magic! People always scream!"
+  },
+  "Spirit": {
+   "man": "I'm praying, sorry! I can do it quietly!",
+   "woman": "Did somebody die here? Sorry, the spirits are all talking at once!"
+  }
+ },
+ "Resentful": {
+  "Nature": {
+   "man": "My beans were ready to pick this week. Now they'll just rot.",
+   "woman": "I planted those apple trees myself. Now some stranger gets the apples."
+  },
+  "Athletics": {
+   "man": "Let me guess. You've got something heavy that needs carrying.",
+   "woman": "With a fair start, I'd have outrun every one of them."
+  },
+  "Cooking": {
+   "man": "I had bread in the oven. Someone will answer for that.",
+   "woman": "You'll want feeding, I suppose. Don't expect me to ask if it's nice."
+  },
+  "Crafting": {
+   "man": "There's half a cart in my yard. Who finishes it now, you?",
+   "woman": "I'd just sold my first boat. It hasn't even touched the water."
+  },
+  "Tailoring": {
+   "man": "I've sewn for people like you before. Never got a thank you then, either.",
+   "woman": "There's a wedding dress half sewn on my table. Will you tell the bride?"
+  },
+  "Mining": {
+   "man": "All those years I dug for myself. Now I dig for you, do I?",
+   "woman": "I'd just found silver. After all that digging, and now this."
+  },
+  "Artistry": {
+   "man": "Don't ask me for a song. You won't like the words.",
+   "woman": "I was meant to be on stage tonight. Not like this."
+  },
+  "Negotiation": {
+   "man": "And what do you get out of this? Somebody always gets something.",
+   "woman": "Whatever they told you I'm worth, it was too little."
+  },
+  "Leadership": {
+   "man": "People used to do what I said. Now I listen to you, I suppose.",
+   "woman": "I had good people relying on me. Who's looking after them now?"
+  },
+  "Intimidation": {
+   "man": "Look me in the eye and tell me this is fair. Nobody else dared.",
+   "woman": "Grown men cross the road when they see me. You'll find out why."
+  },
+  "Lore": {
+   "man": "One day I'll write all this down. You'll be in it.",
+   "woman": "I was halfway through a book. Nobody asked if I'd finished."
+  },
+  "Smithing": {
+   "man": "My forge will be cold by now. Does that bother you at all?",
+   "woman": "It'll be swords you're after. It's always swords."
+  },
+  "Roguery": {
+   "man": "I've stolen plenty. Even I never stole a person.",
+   "woman": "I could have talked my way out, if anyone had bothered to listen."
+  },
+  "Animal Handling": {
+   "man": "Who's feeding my horses tonight? No, you hadn't thought of that.",
+   "woman": "My old dog will be waiting at the door. Happy now?"
+  },
+  "Doctor": {
+   "man": "I had sick people waiting for me. You look perfectly healthy.",
+   "woman": "If you're ill, I'll treat you. I won't be gentle about it."
+  },
+  "Alchemy": {
+   "man": "Every flask in my workshop had its place. They'll all be smashed now.",
+   "woman": "Three years I worked on that potion. One more day, that's all I needed."
+  },
+  "Survival": {
+   "man": "I was fine out in the woods. I bothered nobody.",
+   "woman": "I've slept near wolves. I'd trust them long before I trusted you."
+  },
+  "Melee": {
+   "man": "One at a time, I'd have flattened the lot. They knew it, too.",
+   "woman": "It took a lot of them to get me here. Ask how they're feeling."
+  },
+  "Ranged": {
+   "man": "I don't miss, you know. And I've had a good look at you.",
+   "woman": "I'm to shoot your enemies now, am I? They never did anything to me."
+  },
+  "Magic": {
+   "man": "It's the magic you want, isn't it? Nobody ever just wants me.",
+   "woman": "So I studied magic half my life to end up in front of you."
+  },
+  "Spirit": {
+   "man": "I said a prayer on the way here. It wasn't a kind one.",
+   "woman": "The spirits saw who did this. So did I."
+  }
+ },
+ "Masochistic": {
+  "Nature": {
+   "man": "Got a field full of stones? Let me clear it by hand.",
+   "woman": "Nettles, thistles, brambles... please tell me your garden's a mess!"
+  },
+  "Athletics": {
+   "man": "Is it uphill to your place? Please say it's uphill.",
+   "woman": "I've been still far too long. Give me something heavy, quick!"
+  },
+  "Cooking": {
+   "man": "Give me the hottest corner of your kitchen. And do shout at me.",
+   "woman": "Onions by the sackful, please. I love a good cry."
+  },
+  "Crafting": {
+   "man": "I'll build you a cart, then let me pull it. Fully loaded!",
+   "woman": "Splinters, rope burns, I love it all. What needs building?"
+  },
+  "Tailoring": {
+   "man": "Thick leather is murder on my fingers. Any boots to mend?",
+   "woman": "I sew best when I'm told it's all wrong. Are you fussy?"
+  },
+  "Mining": {
+   "man": "Which of your tunnels is the worst one? I'd like that.",
+   "woman": "Hard rock, I hope? Soft ground is no fun to dig."
+  },
+  "Artistry": {
+   "man": "Will you boo if I sing badly? I love a rude crowd.",
+   "woman": "I dance until my feet give out. Then I want one more song."
+  },
+  "Negotiation": {
+   "man": "Drive a hard bargain with me. Go on, be really unfair!",
+   "woman": "Whatever you've planned for me, I bet I can talk you into worse."
+  },
+  "Leadership": {
+   "man": "I always gave myself the worst job. My men never understood it.",
+   "woman": "I'm tired of giving the orders. You do it, and be strict!"
+  },
+  "Intimidation": {
+   "man": "People run when I shout. Nobody ever shouts back... would you?",
+   "woman": "Ooh, what a nasty glare! I thought mine was the best."
+  },
+  "Lore": {
+   "man": "My old teacher made me copy whole books twice. Are you that strict?",
+   "woman": "Any dull old books nobody can read? The duller the better!"
+  },
+  "Smithing": {
+   "man": "How hot is your forge? I don't mind a few sparks. I like them.",
+   "woman": "I'm a smith. Need a hundred swords by morning? Oh, please say yes!"
+  },
+  "Roguery": {
+   "man": "I cheat at cards, you know. Shouldn't you be furious?",
+   "woman": "No lock keeps me in, you know. You'd better be very stern."
+  },
+  "Animal Handling": {
+   "man": "Got a horse that kicks? Oh, let me have that one!",
+   "woman": "Big dogs always drag me through the mud. Have you got any?"
+  },
+  "Doctor": {
+   "man": "I taste all my own medicine. The bitter ones are lovely.",
+   "woman": "I stitched up my own arm once. I was sorry to finish."
+  },
+  "Alchemy": {
+   "man": "My last potion blew me across the room. I'd love another go!",
+   "woman": "My potions smell dreadful. Can I brew them somewhere with no windows?"
+  },
+  "Survival": {
+   "man": "Must I sleep indoors? I'm happiest out in the sleet.",
+   "woman": "I once tracked a deer for three days in pouring rain. Bliss!"
+  },
+  "Melee": {
+   "man": "You look strong. Shall we fight? Don't you dare hold back!",
+   "woman": "How many of you are there? I love a fight when I'm outnumbered."
+  },
+  "Ranged": {
+   "man": "Put me on watch in the snow. I shoot straight, even shivering.",
+   "woman": "Make the target tiny, and the wind awful. Then I'll enjoy myself."
+  },
+  "Magic": {
+   "man": "My own spells knock me flat. That's the best part!",
+   "woman": "I know plenty of battle spells. Send me wherever the fighting's worst, please!"
+  },
+  "Spirit": {
+   "man": "The spirits scold me every time I call. So I call them a lot.",
+   "woman": "I pray all night on cold stone. Is your floor nice and cold?"
+  }
+ },
+ "Oathbound": {
+  "Nature": {
+   "man": "I lost fairly. Show me your fields, and I will work them.",
+   "woman": "I lost, and I accept it. Is your soil good here?"
+  },
+  "Athletics": {
+   "man": "I gave my word. Give me the heaviest load you have.",
+   "woman": "I can carry all day. You will not hear me complain."
+  },
+  "Cooking": {
+   "man": "Your people will eat well. I swore to serve, and I cook.",
+   "woman": "I lost, so I serve. Tell me how many I must feed."
+  },
+  "Crafting": {
+   "man": "You need not watch me. Give me wood, and I will build.",
+   "woman": "Whatever you need built, I will build properly. That is my promise."
+  },
+  "Tailoring": {
+   "man": "I promised honest work. I sew, and I sew well.",
+   "woman": "Bring me your mending. I said I would serve, and I meant it."
+  },
+  "Mining": {
+   "man": "Send me underground if you like. I promised not to run.",
+   "woman": "I yielded, so I will dig for you. I know stone well."
+  },
+  "Artistry": {
+   "man": "I will sing of the one who beat me, and sing it truthfully.",
+   "woman": "I promised to serve. If your people like dancing, I can teach them."
+  },
+  "Negotiation": {
+   "man": "I made a bargain when I lost. I will not haggle over it now.",
+   "woman": "I always kept my word to buyers. I will keep it to you."
+  },
+  "Leadership": {
+   "man": "My people followed me. Now I follow you. I swore it.",
+   "woman": "I gave the order to yield. I will answer for it myself."
+  },
+  "Intimidation": {
+   "man": "I swore to serve you. Put me where people cause trouble.",
+   "woman": "Do not be afraid of me. I have sworn to obey you."
+  },
+  "Lore": {
+   "man": "I know the old laws of surrender. I will keep every one.",
+   "woman": "My oath is not written down. I remember every word of it."
+  },
+  "Smithing": {
+   "man": "You can trust me with a hammer. I gave my word.",
+   "woman": "I yielded, and I stand by it. Is your forge hot?"
+  },
+  "Roguery": {
+   "man": "I could open any lock you have. I swore I would not.",
+   "woman": "I have lied to many people. This promise I will keep."
+  },
+  "Animal Handling": {
+   "man": "Is there a stable here? I would work there, and work honestly.",
+   "woman": "Give me the animal nobody can handle. I said I would serve."
+  },
+  "Doctor": {
+   "man": "If you have wounded, take me to them. I promised to be useful.",
+   "woman": "I will treat your sick as I would my own. I swear it."
+  },
+  "Alchemy": {
+   "man": "I know which powders burn. On my oath, none will harm you.",
+   "woman": "My potions will be what I say they are. You have my oath."
+  },
+  "Survival": {
+   "man": "I could live in the woods for years. I will stay. I promised.",
+   "woman": "Send me out to hunt. I will come back by nightfall, I promise."
+  },
+  "Melee": {
+   "man": "It was a fair fight. My hand will not rise against you.",
+   "woman": "Someone better beat me. So I stand here, and I serve."
+  },
+  "Ranged": {
+   "man": "I missed once, and I lost. I will keep my promise.",
+   "woman": "Put me on your wall. I see far, and I keep my word."
+  },
+  "Magic": {
+   "man": "My magic was beaten fairly. It serves you now, as I do.",
+   "woman": "If danger comes, my magic will protect you. I have sworn it."
+  },
+  "Spirit": {
+   "man": "I swore before the spirits. They will hold me to it.",
+   "woman": "I pray at sunrise. Then I will work, as I promised."
+  }
+ },
+ "Repentant": {
+  "Nature": {
+   "man": "Give me your worst field, the stony one. I'll make it grow.",
+   "woman": "Give me the weeding, even in the rain. I've earned worse."
+  },
+  "Athletics": {
+   "man": "I'm strong, and I used it badly. Let me haul your firewood.",
+   "woman": "Does your water come from far off? I'll carry it. I owe that much."
+  },
+  "Cooking": {
+   "man": "I'll cook for everyone here. Just let me eat last.",
+   "woman": "Somebody must be hungry here. Let me feed them, it's only right."
+  },
+  "Crafting": {
+   "man": "I broke a lot of things once. Let me build you something useful.",
+   "woman": "Let me saw planks for you. I've a lot to pay back."
+  },
+  "Tailoring": {
+   "man": "Bring me everyone's torn boots. Mending is the least I can do.",
+   "woman": "Keep the good blankets for the others. I'll sew myself something from scraps."
+  },
+  "Mining": {
+   "man": "Send me down the deepest tunnel you have. That's where I belong.",
+   "woman": "I dug up silver and only thought of myself. I'll dig for you now."
+  },
+  "Artistry": {
+   "man": "I used to sing for applause. I don't deserve that any more.",
+   "woman": "I can paint your walls. Just don't thank me for it."
+  },
+  "Negotiation": {
+   "man": "I could talk you into letting me go. I won't. I should be here.",
+   "woman": "Whatever you want from me, I won't bargain. I've got this coming."
+  },
+  "Leadership": {
+   "man": "People followed me once, and they shouldn't have. You give the orders now.",
+   "woman": "I used to send others to do the hard jobs. Now send me."
+  },
+  "Intimidation": {
+   "man": "You're right to stare. People were afraid of me, and they had good reason.",
+   "woman": "I'm sorry, I didn't mean to glare. I've scared enough people already."
+  },
+  "Lore": {
+   "man": "I've read plenty of law books. All of them would put me here.",
+   "woman": "Let me copy out your old books. I ruined enough good things before."
+  },
+  "Smithing": {
+   "man": "Is there a forge? Give me the hottest, dirtiest work in it.",
+   "woman": "My work hurt a lot of people. Let me make ploughs this time."
+  },
+  "Roguery": {
+   "man": "Don't trust me with your keys. I haven't earned that.",
+   "woman": "I've lied to everyone I ever met. Not to you. I deserve this."
+  },
+  "Animal Handling": {
+   "man": "Let me muck out your stables. Animals never did anything wrong.",
+   "woman": "I was kind to horses and cruel to people. This is fair."
+  },
+  "Doctor": {
+   "man": "I'm a doctor, and I still hurt people. I owe for that.",
+   "woman": "Put me with your sickest, the ones nobody dares touch. I owe that much."
+  },
+  "Alchemy": {
+   "man": "Got any foul pots to scrub? I can mix a soap for that.",
+   "woman": "I've mixed some terrible things. It's only right I lost my freedom."
+  },
+  "Survival": {
+   "man": "I hid in the woods for years. I'm done hiding from what I did.",
+   "woman": "Scraping hides is filthy work. Give it to me, I've earned it."
+  },
+  "Melee": {
+   "man": "I'm good in a fight. I wish I'd never been proud of it.",
+   "woman": "You won't have to fight me. I've won enough, and I'm sorry for it."
+  },
+  "Ranged": {
+   "man": "Please don't hand me a bow. I did enough harm with one.",
+   "woman": "I've got good eyes. Give me the coldest watch, I deserve it."
+  },
+  "Magic": {
+   "man": "I shouldn't be free, not with my magic. It's better this way.",
+   "woman": "I thought magic put me above people. I belong at the bottom."
+  },
+  "Spirit": {
+   "man": "I prayed for a fair punishment. I think you're it.",
+   "woman": "The spirits know what I did. They told me not to run from you."
+  }
+ },
+ "Broken will": {
+  "Nature": {
+   "man": "R-rain... soon...",
+   "woman": "G-garden...? Small one...?"
+  },
+  "Athletics": {
+   "man": "C-can carry...",
+   "woman": "L-legs... still strong..."
+  },
+  "Cooking": {
+   "man": "Y-you... hungry...?",
+   "woman": "K-kitchen...? Please...?"
+  },
+  "Crafting": {
+   "man": "M-mend chairs...?",
+   "woman": "B-build... something...?"
+  },
+  "Tailoring": {
+   "man": "N-needle... please...",
+   "woman": "Q-quiet sewing... maybe..."
+  },
+  "Mining": {
+   "man": "T-too bright...",
+   "woman": "D-dig... where...?"
+  },
+  "Artistry": {
+   "man": "P-paint... walls, maybe...?",
+   "woman": "U-used to sing..."
+  },
+  "Negotiation": {
+   "man": "S-selling me...?",
+   "woman": "Y-you want... what...?"
+  },
+  "Leadership": {
+   "man": "M-my people...?",
+   "woman": "F-follow... you now...?"
+  },
+  "Intimidation": {
+   "man": "W-was feared... once...",
+   "woman": "N-not shouting... anymore..."
+  },
+  "Lore": {
+   "man": "B-books... here...?",
+   "woman": "I-ink... a little...?"
+  },
+  "Smithing": {
+   "man": "A-any forge...?",
+   "woman": "H-hot coals... miss them..."
+  },
+  "Roguery": {
+   "man": "D-didn't steal...",
+   "woman": "W-won't sneak... off..."
+  },
+  "Animal Handling": {
+   "man": "G-gentle... with animals...",
+   "woman": "D-dogs... like me..."
+  },
+  "Doctor": {
+   "man": "A-anyone hurt...?",
+   "woman": "C-can treat... fevers..."
+  },
+  "Alchemy": {
+   "man": "P-powders... can mix...",
+   "woman": "M-my flasks... broken...?"
+  },
+  "Survival": {
+   "man": "W-which woods...?",
+   "woman": "R-rabbits... can snare..."
+  },
+  "Melee": {
+   "man": "N-no more fighting...",
+   "woman": "L-lost... that fight..."
+  },
+  "Ranged": {
+   "man": "E-eyes... still good...",
+   "woman": "T-too close..."
+  },
+  "Magic": {
+   "man": "M-magic... all gone...",
+   "woman": "O-one spell... left..."
+  },
+  "Spirit": {
+   "man": "P-prayed... for light...",
+   "woman": "S-spirits... gone quiet..."
+  }
+ },
+ "Content in slavery": {
+  "Nature": {
+   "man": "Is there a garden here? I'd be happy with just a bean patch.",
+   "woman": "Smells like rain. Can we go in? I'll see to your garden tomorrow."
+  },
+  "Athletics": {
+   "man": "I'll carry whatever you like, master. Then I sleep like a log.",
+   "woman": "I'll haul the firewood, master. Let's have a really big fire."
+  },
+  "Cooking": {
+   "man": "I save all the crusts, master. They make a lovely pudding.",
+   "woman": "Who does your cooking? I'd love a kitchen with a proper oven."
+  },
+  "Crafting": {
+   "man": "Got any spare planks? I'd like to make myself a little bed.",
+   "woman": "Have you got enough chairs, master? I can make some more."
+  },
+  "Tailoring": {
+   "man": "I was asleep under there! Good thick cloth, too. Don't cut it up.",
+   "woman": "Oh, it's bright! Have you any mending I could sit down with?"
+  },
+  "Mining": {
+   "man": "Digging suits me. It's never cold down a mine.",
+   "woman": "A little lamp and a pick, master, and I'm happy all day."
+  },
+  "Artistry": {
+   "man": "Do you like a song after supper, master? I know plenty.",
+   "woman": "Do people dance here? I've only ever danced to keep warm."
+  },
+  "Negotiation": {
+   "man": "You won't have to bargain with me. A bed and supper, and I'm yours.",
+   "woman": "Whatever they're asking for me, say yes. I'd like to stay."
+  },
+  "Leadership": {
+   "man": "I can run a crew, master. Everybody fed, and nobody shouting.",
+   "woman": "Are there others? I'll get them washed, fed and off to bed."
+  },
+  "Intimidation": {
+   "man": "People see my face and run off. You'll still let me in, won't you?",
+   "woman": "Sorry, did I scare you? I always look like this before supper."
+  },
+  "Lore": {
+   "man": "You've got a roof and a fire? I could read to you all winter.",
+   "woman": "Do you have any books, master? I'd dust them and read every one."
+  },
+  "Smithing": {
+   "man": "Let me work by the forge, master. I've been cold long enough.",
+   "woman": "You've got a forge, haven't you? I can smell the coals. How cosy!"
+  },
+  "Roguery": {
+   "man": "I used to steal my suppers. Do you just... give them out?",
+   "woman": "I could have slipped away twice. But they said there'd be stew."
+  },
+  "Animal Handling": {
+   "man": "I can sleep in with the cows, master. They're lovely and warm.",
+   "woman": "Is that a dog I can hear? Can it sleep by me?"
+  },
+  "Doctor": {
+   "man": "Anybody poorly here? I'll sit up with them, I don't mind.",
+   "woman": "You look tired, master. Sit down, I'll make you something hot for that."
+  },
+  "Alchemy": {
+   "man": "I make soap, master. Wouldn't you like a nice hot bath?",
+   "woman": "I only need a shelf for my bottles, and somewhere soft to sleep."
+  },
+  "Survival": {
+   "man": "I've slept in enough wet woods. Have you got a dry corner?",
+   "woman": "I know which berries are safe, master. Shall we have some with supper?"
+  },
+  "Melee": {
+   "man": "You want somebody to fight? All right. Is there breakfast first?",
+   "woman": "I'll fight anybody who tries to take me away from here, master."
+  },
+  "Ranged": {
+   "man": "Put me up on your wall, master. Nobody will get near our supper.",
+   "woman": "I can see smoke from your chimney. Is somebody baking?"
+  },
+  "Magic": {
+   "man": "Don't be scared of the magic, master. Mostly I just want a warm bed.",
+   "woman": "I know fighting magic, master. Nobody will wake you up at night."
+  },
+  "Spirit": {
+   "man": "I prayed for a warm place to sleep. Is it this one?",
+   "woman": "My spirits have gone all quiet. They must like it here, master."
+  }
+ },
+ "Longing": {
+  "Nature": {
+   "man": "Is it raining out? My beans needed rain.",
+   "woman": "The apples will be ripe this week. I should be there."
+  },
+  "Athletics": {
+   "man": "I could run home from here. Is it far?",
+   "woman": "I carried water up our hill every morning. I'd do it now, gladly."
+  },
+  "Cooking": {
+   "man": "There's bread in my oven at home. Somebody has to take it out.",
+   "woman": "It's soup night at home. They'll have set my bowl out."
+  },
+  "Crafting": {
+   "man": "I was halfway through a chair for my father. It only has three legs.",
+   "woman": "My brother and I were building a boat. He can't do the ropes alone."
+  },
+  "Tailoring": {
+   "man": "My sister's coat still needs its buttons. Sorry. You were saying?",
+   "woman": "I left my needle in the cloth. I thought I'd be right back."
+  },
+  "Mining": {
+   "man": "We always left a lamp lit at home. Who's lighting it now?",
+   "woman": "It's quiet here. At home you could hear the picks all day."
+  },
+  "Artistry": {
+   "man": "There was a song we sang by the river... Sorry. Who are you?",
+   "woman": "They'll be dancing in our village tonight. I was meant to play."
+  },
+  "Negotiation": {
+   "man": "Name your price for letting me go home. Please, I'll find it.",
+   "woman": "Tell me what you want. Then can we talk about me going home?"
+  },
+  "Leadership": {
+   "man": "My crew will be arguing by now. They need me home.",
+   "woman": "I told everyone to stay together. Did they all get home?"
+  },
+  "Intimidation": {
+   "man": "People step back when I look at them. At home they never did.",
+   "woman": "At home, even the wolves ran when I shouted. Sorry. I'm listening."
+  },
+  "Lore": {
+   "man": "Do you have a map? I only want to see my village on it.",
+   "woman": "I was in the middle of a book. It's still open by my window."
+  },
+  "Smithing": {
+   "man": "My fire will be out by now. It never went out before.",
+   "woman": "I can still hear my father's hammer. We shared one anvil."
+  },
+  "Roguery": {
+   "man": "My gran taught me to cheat at cards. I miss her.",
+   "woman": "I always sneaked out to see the river. Nobody ever heard me."
+  },
+  "Animal Handling": {
+   "man": "Who's feeding my horse? She won't eat for strangers.",
+   "woman": "My dog will be sitting at the gate. He always waits for me."
+  },
+  "Doctor": {
+   "man": "Old Gran next door needs her medicine tonight. Who'll take it to her?",
+   "woman": "There's a baby due in our village. I promised I'd be there."
+  },
+  "Alchemy": {
+   "man": "That smell... No. I thought it was my mother's soap.",
+   "woman": "I made the fireworks for our village. They'll have none this year."
+  },
+  "Survival": {
+   "man": "Which way is north? I can find my way home from that.",
+   "woman": "The geese fly over our house about now. Did you hear any?"
+  },
+  "Melee": {
+   "man": "I fought hard, you know. I just wanted to get home.",
+   "woman": "I won every fight at our summer fair. I miss that field."
+  },
+  "Ranged": {
+   "man": "Are there hills here? I learned to shoot on ours.",
+   "woman": "I never miss, you know. My father taught me, out behind our house."
+  },
+  "Magic": {
+   "man": "I used to light the whole house with magic. It was so warm.",
+   "woman": "My magic feels different here. It was always stronger by our river."
+  },
+  "Spirit": {
+   "man": "The spirits at home knew my voice. I don't know the ones here.",
+   "woman": "May I say a prayer? It's the one we say at home."
+  }
+ },
+ "Brainwashed": {
+  "Nature": {
+   "man": "Seeds go...down. Then rain. I am happy.",
+   "woman": "Is there a gar...den? I will water it."
+  },
+  "Athletics": {
+   "man": "I can car...ry. I can carry.",
+   "woman": "Not...tired. I am never tired."
+  },
+  "Cooking": {
+   "man": "Are you...hungry? I will cook.",
+   "woman": "Stir the...pot. Stir the pot. I remember that."
+  },
+  "Crafting": {
+   "man": "Broken chair? I will...mend. Happy to mend.",
+   "woman": "Give me...rope. I make nets. Good nets."
+  },
+  "Tailoring": {
+   "man": "Your but...ton. It is loose. I will sew.",
+   "woman": "Nee...dle. Thread. I need nothing else."
+  },
+  "Mining": {
+   "man": "Dig...ging. I am for digging.",
+   "woman": "I break...stone. Give me a pick. I break stone."
+  },
+  "Artistry": {
+   "man": "Shall I...sing? I know one song. One song.",
+   "woman": "Do I...dance now? I will dance. Smiling."
+  },
+  "Negotiation": {
+   "man": "A fair...price. I say that. Why?",
+   "woman": "What do you...want? I will get it. Good price."
+  },
+  "Leadership": {
+   "man": "I gave or...ders once. People listened. I forget why.",
+   "woman": "Do your people quar...rel? I will talk. They will stop."
+  },
+  "Intimidation": {
+   "man": "People step...back. I smile. They step back.",
+   "woman": "Do not be...afraid. I am smiling."
+  },
+  "Lore": {
+   "man": "I can...read. I read. I forget who taught me.",
+   "woman": "Old...words. I know old words. Not my name."
+  },
+  "Smithing": {
+   "man": "Is there a...hammer? My hand wants a hammer.",
+   "woman": "Iron must be...red. Then hit. Then hit."
+  },
+  "Roguery": {
+   "man": "Locks o...pen. I touch them. They open.",
+   "woman": "I can...lie. I lie well. I am happy."
+  },
+  "Animal Handling": {
+   "man": "Dogs come...to me. Good dogs. Good dogs.",
+   "woman": "Hor...ses. Are there horses? I will feed them."
+  },
+  "Doctor": {
+   "man": "Are you...hurt? Sit. I will help.",
+   "woman": "Is any...one sick? I make medicine. Bitter. It helps."
+  },
+  "Alchemy": {
+   "man": "I mix pow...ders. Some go bang. I am happy.",
+   "woman": "I mix...soap. It smells nice. I am happy."
+  },
+  "Survival": {
+   "man": "It will...rain. I can make fire.",
+   "woman": "Tracks. I fol...low tracks. Shall I follow?"
+  },
+  "Melee": {
+   "man": "Do I...fight you? No? I am happy.",
+   "woman": "I can fi...ght. I do not get angry. I just fight."
+  },
+  "Ranged": {
+   "man": "I see...far. Tell me where to look.",
+   "woman": "My hand is...steady. See. It is steady."
+  },
+  "Magic": {
+   "man": "My hands get...warm. It is magic. I am happy.",
+   "woman": "Stand...back. Magic comes. Stand back, please."
+  },
+  "Spirit": {
+   "man": "I still...pray. Someone answers. I am happy.",
+   "woman": "The spi...rits talk. I say yes. I say yes."
+  }
+ },
+ "Blind loyalty": {
+  "Nature": {
+   "man": "Tell me what to plant, master. If you say turnips, it's turnips!",
+   "woman": "If you like dandelions, master, I'll never call them weeds again!"
+  },
+  "Athletics": {
+   "man": "Are you the master here? Point at something heavy, I'll carry it!",
+   "woman": "I can run all day, master! Just say which way."
+  },
+  "Cooking": {
+   "man": "You look hungry, master! Where's the kitchen? I'll run!",
+   "woman": "Do you like your soup salty, master? Then salty is how soup should be!"
+  },
+  "Crafting": {
+   "man": "Do you need a cart, master? A boat? Say the word, I'll start sawing!",
+   "woman": "Does your roof leak, master? I can't have you getting wet!"
+  },
+  "Tailoring": {
+   "man": "If you've lost a button, master, I'll sew it on right now!",
+   "woman": "Are your socks warm enough, master? I could knit you some by morning!"
+  },
+  "Mining": {
+   "man": "Tell me where to dig, master. I won't stop until you say so!",
+   "woman": "Any gold I dig up is yours, master. I wouldn't keep a crumb!"
+  },
+  "Artistry": {
+   "man": "I only want to sing songs you like, master. Which ones are those?",
+   "woman": "Please, may I paint you, master? I'll get your eyes right, I promise!"
+  },
+  "Negotiation": {
+   "man": "Name your price for anything, master. I'll tell everyone it's a fair one!",
+   "woman": "I always haggle, master, but not with you. Whatever you say, I agree!"
+  },
+  "Leadership": {
+   "man": "You give the order, master, and I'll make sure everybody hears it!",
+   "woman": "Everyone should be standing up straight for you! Shall I tell them, master?"
+  },
+  "Intimidation": {
+   "man": "I can scare anybody, master, but look at you and my knees go wobbly!",
+   "woman": "I'm not cross with you, master! This face is for everybody else."
+  },
+  "Lore": {
+   "man": "I'm starting a book about you, master! How do you spell your name?",
+   "woman": "All those books about great leaders, and not one mentions you? They're wrong!"
+  },
+  "Smithing": {
+   "man": "I'll make you a sword, master! If it's not perfect, I'll melt it down.",
+   "woman": "Is your blade sharp, master? Let me see to it, please, I'm good!"
+  },
+  "Roguery": {
+   "man": "I lie to everybody, master, but never to you! I couldn't!",
+   "woman": "Any door you want open, master, just nod at it!"
+  },
+  "Animal Handling": {
+   "man": "Dogs always know who's in charge, master. So do I. It's you!",
+   "woman": "Have you got a horse, master? I'll brush it until it shines!"
+  },
+  "Doctor": {
+   "man": "I'll taste all your medicine first, master! Even the really bitter ones!",
+   "woman": "You're not hurt, are you, master? Never mind me, let me look at you!"
+  },
+  "Alchemy": {
+   "man": "What's your favourite smell, master? I'll make a soap of it!",
+   "woman": "Tell me what to mix, master! If it goes bang, you meant it to."
+  },
+  "Survival": {
+   "man": "Sleep well tonight, master. I'll keep the fire going, even if it rains!",
+   "woman": "I've slept in ditches, master. Anywhere near you will be a palace!"
+  },
+  "Melee": {
+   "man": "Stand behind me, master! Nobody gets near you now.",
+   "woman": "Finally, somebody worth fighting for! Who's first, master?"
+  },
+  "Ranged": {
+   "man": "Pick any apple on any tree, master. I'll hit it from here!",
+   "woman": "I never miss, master. But if you say I missed, I missed!"
+  },
+  "Magic": {
+   "man": "I was furious, and then I saw you! My magic's all yours, master!",
+   "woman": "You're the master? Then tell me what to burn, and what not to!"
+  },
+  "Spirit": {
+   "man": "I prayed for somebody to follow, and here you are! Master!",
+   "woman": "The spirits went quiet when you looked at me. They respect you too, master!"
+  }
+ },
+ "Violent": {
+  "Nature": {
+   "man": "It's planting time and I'm stuck here. Don't talk to me.",
+   "woman": "Who's watering my beans now? Somebody had better be!"
+  },
+  "Athletics": {
+   "man": "I can run all day. You can't. Think about that.",
+   "woman": "I'll carry it myself. Help me and I'll drop it on your foot."
+  },
+  "Cooking": {
+   "man": "Nobody touches my pot. The last one who did lost a tooth.",
+   "woman": "Hungry? Then sit, eat what I give you, and don't moan."
+  },
+  "Crafting": {
+   "man": "Got wood that needs splitting? Good. I need to hit something.",
+   "woman": "I build things. Carts, chairs, anything. Just don't stand there and watch me."
+  },
+  "Tailoring": {
+   "man": "Laugh. Go on. I sew, and I'll flatten anyone who finds it funny.",
+   "woman": "I've got a needle and a bad temper. Stand still or get pricked."
+  },
+  "Mining": {
+   "man": "Put me at a rock face and keep everyone else out of my tunnel.",
+   "woman": "Too bright out here. Give me a pick and a dark hole."
+  },
+  "Artistry": {
+   "man": "I sing. Nobody tells me to keep it down. Nobody.",
+   "woman": "I dance. Grab my arm and you'll get an elbow in the face."
+  },
+  "Negotiation": {
+   "man": "You want something. Say what, say it fast, and don't try to cheat me.",
+   "woman": "No. Whatever you're offering, it's too little. Try again."
+  },
+  "Leadership": {
+   "man": "My lot did what I said, first time. Yours will too.",
+   "woman": "Stop gawping, all of you! Who's in charge here? You?"
+  },
+  "Intimidation": {
+   "man": "What are you staring at? Most people have run by now.",
+   "woman": "Got somebody who won't listen? Leave me alone with them. They'll listen."
+  },
+  "Lore": {
+   "man": "I know maps. Show me where I am, or I'll start breaking things.",
+   "woman": "I was in the middle of a book! I'll bite whoever lost my page."
+  },
+  "Smithing": {
+   "man": "I'm a smith. I bend iron all day. Your arm's no trouble.",
+   "woman": "Your blade's probably blunt. I'd fix it. I might not give it back."
+  },
+  "Roguery": {
+   "man": "Don't turn your back on me. I'm quick, and I take things.",
+   "woman": "No door keeps me in. Lock one on me and I'll get angry."
+  },
+  "Animal Handling": {
+   "man": "Dogs like me. People don't. Suits me fine.",
+   "woman": "Got a horse nobody can ride? Give it to me. Then go away."
+  },
+  "Doctor": {
+   "man": "If you're bleeding, sit down and shut up. I'll fix it.",
+   "woman": "I'm a healer. I can set bones. I can break them too."
+  },
+  "Alchemy": {
+   "man": "I mix things that blow up. So don't rush me, and don't shout.",
+   "woman": "One of my powders would've taken your eyebrows off. Shame."
+  },
+  "Survival": {
+   "man": "Leave me in the woods. I'll eat. You'd starve.",
+   "woman": "I slept out in the snow for years. You don't scare me."
+  },
+  "Melee": {
+   "man": "Come closer. One step. I only need one.",
+   "woman": "Pick your biggest. I'll put them on the floor. Then we'll talk."
+  },
+  "Ranged": {
+   "man": "Go on, back away. I can still hit you from over there.",
+   "woman": "I don't miss. Remember that before you open your mouth."
+  },
+  "Magic": {
+   "man": "I know magic. The kind that hurts. Stay where you are.",
+   "woman": "My hands are getting hot. You should move. Now."
+  },
+  "Spirit": {
+   "man": "Quiet! The spirits are talking, and they don't like you either.",
+   "woman": "I talk to the old powers. Not to you. Back off."
+  }
+ }
+}

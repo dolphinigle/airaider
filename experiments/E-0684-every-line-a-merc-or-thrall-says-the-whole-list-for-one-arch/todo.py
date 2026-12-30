@@ -17,7 +17,7 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 
 - **Their own lines:** (archetype, skill or fighting style, gender). 17 work skills and 29 fighting styles; "Put to work" by the job's skill, 21.
 - **Everything else:** (archetype, gender), **three lines a moment** (point 2875) (one at a curio).
-- **Thralls** say all of it too, Prestige included, except the moments marked "mercs". The two gagged dispositions only muffle and share one small set. Captives say nothing.
+- **Thralls** say all of it too, Prestige included, except the moments marked "mercs". The two gagged dispositions only muffle and share one small set. A captive says one line, when revealed (E-0756).
 
 **Curios:** for now one line for each gender of an archetype, said at every curio (point 2787). **It is a placeholder**: lines about each curio replace it later (FT-140). Only the merc speaks, a curio never answers.
 

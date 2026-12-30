@@ -31,7 +31,7 @@
 
 **Checked against the tropes, one by one (points 3859, 3860):** who everybody pictures was written down first, then ours compared with it (pages from All The Tropes, the open copy of TV Tropes: E-0751 `tropes.txt`). 122 entries changed on 2026-12-30, the texts of 97 in the second pass; they wait for the designer's look, and **the lines of E-0684 were written from the older texts.** **A new archetype** starts from its trope page, what everybody pictures at the name, and gets its entry here first, then its row in E-0746 `remap.txt` (traits, disposition; the table at the end), then its row in `v5/src/engine/data/archetypes.json`, then its lines in every pool below. That file's own `what` and `talk` words are the short old form; v6 takes them from here.
 
-**Thralls** speak by their disposition, which is their archetype (points 1388, 2771): 34 entries at the end, the first 24 who they still are, the last 10 what being held made of them. A thrall always knows it is one: it never asks to be freed and never talks of pay; no clever lines; no gear on it is named, since the art decides that. Captives say nothing.
+**Thralls** speak by their disposition, which is their archetype (points 1388, 2771): 34 entries at the end, the first 24 who they still are, the last 10 what being held made of them. A thrall always knows it is one: it never asks to be freed and never talks of pay; no clever lines; no gear on it is named, since the art decides that. A captive says one line, when revealed (points 3847, 3899): E-0756 `lines.json`.
 
 ## The writing to-do: every line, for each archetype (D-1103 points 2769, 2778, 2781, 2783, 2801, 2875, 2881, 2893)
 
@@ -43,7 +43,7 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 
 - **Their own lines:** (archetype, skill or fighting style, gender). 17 work skills and 29 fighting styles; "Put to work" by the job's skill, 21.
 - **Everything else:** (archetype, gender), **three lines a moment** (point 2875) (one at a curio).
-- **Thralls** say all of it too, Prestige included, except the moments marked "mercs". The two gagged dispositions only muffle and share one small set. Captives say nothing.
+- **Thralls** say all of it too, Prestige included, except the moments marked "mercs". The two gagged dispositions only muffle and share one small set. A captive says one line, when revealed (E-0756).
 
 **Curios:** for now one line for each gender of an archetype, said at every curio (point 2787). **It is a placeholder**: lines about each curio replace it later (FT-140). Only the merc speaks, a curio never answers.
 
