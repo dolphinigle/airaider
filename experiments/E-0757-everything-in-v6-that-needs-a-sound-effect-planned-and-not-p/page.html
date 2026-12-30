@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Every sound in the game</title>
-<meta name="claude:search" content="The sound effects of the game Fort Misfits in two parts: content sounds that Haiku picks for every person, enemy, curio, room, place and decoration, and one small interface set that can be played here; behind them the full list of moments that need a sound, planned or not, with filters and a search box. Also known as sound effects list, SFX audit, audio gap list.">
+<meta name="claude:search" content="The sound effects of the game Fort Misfits in two parts: content sounds that the AI picks for every person, enemy, curio, room, place and decoration, and one small interface set that can be played here; behind them the full list of moments that need a sound, planned or not, with filters and a search box. Also known as sound effects list, SFX audit, audio gap list.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Alegreya+Sans:wght@400;500;700&display=swap">
 <style>
@@ -36,9 +36,11 @@ input[type=search]{background:var(--card);border:1px solid var(--line);border-ra
 #five>div{display:grid;grid-template-columns:110px minmax(0,250px) minmax(0,1fr);gap:8px 14px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}#five>div>b{font:700 20px/1.1 Alegreya,Georgia,serif}#five p{margin:0;display:flex;flex-wrap:wrap;gap:6px;max-width:none}#five button,#mat button,#fly button{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 12px;min-height:44px;text-align:left;line-height:1.2}#five p button{font-weight:700}#five button::before,#fly b::before,#mat b::before{content:"▶ ";font-size:12px}#five .on,#fly .on,#mat .on{outline:3px solid #c98a1b}#five small{font-size:16px}#fly b,#mat b{display:block}#fly small{color:var(--mut);font-size:15px;display:block;margin-top:3px}#fly{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}#mat{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;max-width:860px}
 @media(max-width:760px){#five>div{grid-template-columns:90px minmax(0,1fr)}#five p{grid-column:1/-1}.k{grid-template-columns:minmax(0,1fr) auto}.k>div{grid-column:1/-1}#tabs button{padding:9px 10px}.key{grid-template-columns:1fr 1fr}.r{grid-template-columns:minmax(0,1fr)}.ch{grid-template-columns:minmax(0,1fr) 48px}.ch i{grid-row:2;grid-column:1/-1;height:12px}input[type=search]{width:100%}}
 /*SYSCSS*/
+/*SPRCSS*/
 </style></head><body>
 <header class="w"><h1>Every sound in the game</h1>
-<nav id="tabs"><button data-t="demo">Demo</button><button data-t="system">The system</button><button data-t="content">Content</button><button data-t="interface">Interface</button><button data-t="list">The full list</button></nav></header>
+<nav id="tabs"><button data-t="sprites">16 people</button><button data-t="demo">Attacks</button><button data-t="system">The system</button><button data-t="content">Content</button><button data-t="interface">Interface</button><button data-t="list">The full list</button></nav></header>
+<div id="sprites" class="w tab"><!--SPRITES--></div>
 <div id="demo" class="w tab">
 <p class="lead">Each element has five sounds. Every weapon and spell takes the one that suits its blow, so several share each.</p>
 <div id="els" role="group" aria-label="Element"></div>
@@ -53,14 +55,14 @@ input[type=search]{background:var(--card);border:1px solid var(--line);border-ra
 <p class="mut">Rough mixes from the sound library, chosen by name: Claude can't hear them.</p></div>
 <div id="system" class="w tab"><!--SYSTEM--></div>
 <div id="content" class="w tab">
-<p class="lead">Sounds that depend on which thing it is. Haiku reads every one of them once and says what it should sound like.</p>
+<p class="lead">Sounds that depend on which thing it is. The AI reads every one of them once and says what it should sound like.</p>
 <div id="kinds"></div>
 <h2>Two pools</h2>
 <p><b>Ambience</b> is what is simply there: wind, a hearth, a fountain, tavern talk. Rooms, places, lands and decorations take from it.</p>
 <p><b>Effects</b> are what somebody does: a hammer blow, a sword hit, a chest lid. People and enemies take from them.</p>
 <p>Curios take from both: a pot that bubbles is ambience, smashing it is an effect. A fire is the same fire everywhere.</p>
 <h2>How the pass runs</h2>
-<ol><li><b>Pick.</b> Haiku picks each sound from the lists under “The system”. When none fits, it writes its own word.</li><li><b>Close the lists.</b> Words that many things asked for are added, the rest take the nearest.</li><li><b>Have, find or make.</b> We have the sound, a free library has it, or we make it.</li></ol>
+<ol><li><b>Pick.</b> The AI picks each sound from the lists under “The system”. When none fits, it writes its own word.</li><li><b>Close the lists.</b> Words that many things asked for are added, the rest take the nearest.</li><li><b>Have, find or make.</b> We have the sound, a free library has it, or we make it.</li></ol>
 <p>First a trial with about ten of each kind.</p>
 <p class="mut">Spoken voices, laughs and sobs come from each person's recorded voice. Weather, magic and abilities are short fixed lists, picked by hand from the same pools. The wishes shown here are Claude's examples.</p></div>
 <div id="interface" class="w tab">
@@ -125,6 +127,6 @@ const stopAll=()=>{live.forEach(s=>{try{s.stop()}catch{}});live=[];document.quer
 $('demo').addEventListener('click',async ev=>{const b=ev.target.closest('button');if(!b)return;if(b.dataset.el){el=b.dataset.el;run++;stopAll();dd();return}if(b.id){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');return}
  const me=++run;stopAll();b.classList.add('on');try{const D=await load();if(me!==run)return;let t=ac.currentTime+.04;if(b.dataset.m){at(D,'swing-blunt',t,.5);at(D,'M-'+b.dataset.m,t+.17,1.15);at(D,'body-flesh',t+.18,.35);t+=1.3}else if(b.dataset.e){at(D,EK(+b.dataset.e+1),t,1);t+=1.6}else t=play(D,b.dataset.r,t);
  setTimeout(()=>{if(me===run)b.classList.remove('on')},(t-ac.currentTime)*1000)}catch(e){console.error(e);b.classList.remove('on')}});
-const TABS=['demo','system','content','interface','list'];function tab(t){for(const x of TABS)$(x==='list'?'listtab':x).classList.toggle('on',x===t);for(const b of $('tabs').children)b.setAttribute('aria-selected',b.dataset.t===t)}
+const TABS=['sprites','demo','system','content','interface','list'];function tab(t){for(const x of TABS)$(x==='list'?'listtab':x).classList.toggle('on',x===t);for(const b of $('tabs').children)b.setAttribute('aria-selected',b.dataset.t===t)}
 $('tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(b){tab(b.dataset.t);history.replaceState(null,'','#'+b.dataset.t);scrollTo(0,0)}};
-const h0=location.hash.slice(1),c0=CH.find(c=>slug(c)===h0);if(c0)ch=c0;draw();tab(c0?'list':TABS.includes(h0)?h0:'demo')}</script></body></html>
+const h0=location.hash.slice(1),c0=CH.find(c=>slug(c)===h0);if(c0)ch=c0;draw();tab(c0?'list':TABS.includes(h0)?h0:'sprites')}</script></body></html>

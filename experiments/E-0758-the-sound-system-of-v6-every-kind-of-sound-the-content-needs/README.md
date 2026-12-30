@@ -40,6 +40,10 @@ The page, tabs Demo and The system: https://claude.ai/artifact/NPi2mm6FmUbRP1L5c
 
 - **An act and a material for each picture was a poor answer** (the designer, point 3922): "throw, food" loses what is heard. `sounds.py` has 135 finished sounds by plain names, and `one2.py` asks for one of them: on four people every answer reads as the sound itself (cough drops: "crunching hard food"). Still open there: "work" is left silent too easily (syrup stirred: nothing), it sometimes answers for a picture nobody asked about, and `system.md` still has the old way for pictures and curios.
 
+**Opus reads the poses, not Haiku** (point 3925; `read16.py`, 30 December 2026): 16 people by chance (4 men and 4 women of the company, 4 and 4 thralls), 8 a call, every picture's sound, the attack's layers and what is heard beside them. 11 seconds and $0.19 for the 16. Low and medium effort gave the same word on 111 of 128 pictures, so low. Work is no longer left silent. 21 of the 67 names it used were new ("new: "), most for one odd thing (heels clicked, a wand on wood); some were the listed sound in other words (a drummed spade blade: "tapping metal" on medium).
+
+**Shown** in the page's first tab, "16 people" (`sprites.py`: the cut pictures of E-0737, 58 library recordings by `want16.txt`, voices already recorded, given by chance). Every one of the 133 sounding pictures checked to play. `hunt.py` searches the archive's file names.
+
 ## Next
 
-The designer: the magic and projectiles by ear; the lists as a whole; and that the full pass picks from these lists instead of wishing freely (point 3904), with its own word when none fits. Then sound.md is rewritten to it, and the pilot of about ten of each kind runs (B40).
+The designer listens to the 16. Then B40's steps 2 to 6: the full list from all pose texts, the pose writer's prompt, the tables. Folder 4's running read of the enemies must end before E-0738's prompts change.
