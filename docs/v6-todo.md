@@ -105,6 +105,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C51 | **Pregnancy, birth, the first birthday and the child's return:** pregnancy 162 stories, birth 153, first birthday 153, return 324 (pt 4028), being written and drawn, the rules are ready to build | rules: [Relations.md](design/v6-modules/Relations.md) part 10; why: [family.md](design/family.md) (pts 3998, 4001, FT-181) |
 | C52 | **The player's own marriage:** Love Interest and Propose on a merc's card, "Try for a child" on the Character screen, never a random romance; the same gender too. **45 wedding events written, to draw** (one a pair of peoples, four stories each), for the mercs and the player alike | rules, ready to build: [Relations.md](design/v6-modules/Relations.md) parts 3 and 10; why: [family.md](design/family.md) (pts 4001, 4006 to 4011, FT-182) |
 | C53 | **Character creation: every flavor text of the avatar can be changed freely** (background, name, sexual orientation, body type and so on); no points, no stats | [new-company.md](design/new-company.md) (pt 3996) |
+| C45 | **Who likes whom:** a list on the unit's page, read only, after RimWorld's social list; no concept art | rules: [Relations.md](design/v6-modules/Relations.md) part 10, "The list on the unit's page" (pts 3845, 4035) |
 
 ### To release
 
@@ -123,7 +124,6 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C1 | **Tiers 5 and 6 of the buildings:** what they do, their rooms, their 106 level-up events | after (pt 3937; FT-072, FT-128) |
 | C2 | **Prestige tiers 21 to 30:** the late game and its events | after (pt 3937; FT-104) |
 | C3 | **More scenarios** beside the mercenary company | Early Access has one ([new-company.md](design/new-company.md)) |
-| C45 | **Who likes whom:** a part or a popup of the unit’s page, after RimWorld’s social list | pts 3845, 3937 |
 | C5 | **A bedroom of its own for each merc,** drawn from its luxury goods | FT-046, FT-047 |
 | C7 | **Other languages.** Early Access is in English; the game is built ready for more | FT-078, pt 3937 |
 | C13 | **Talking with a unit,** with the feeling shown behind its face | FT-154, FT-097, FT-116 |

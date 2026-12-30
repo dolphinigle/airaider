@@ -612,7 +612,6 @@ Each goes where Views has it. "No picture needed": it is made of Kit pieces and 
 
 | | | Taken here |
 |---|---|---|
-| E1 | **Who likes whom:** v6-rules and Views have it on the unit's page (3845); v6-todo C45 has it after Early Access (3937, a reading of "all the C stuff") | Question 1. Until then a plain popup: rows of the unit list, partner, family, then by strength |
 | E2 | The full fort has "all tiles bought", but there is no last tile (2165) | 36 a building, as drawn |
 | E3 | "End Week always works" ([concept-art.md](concept-art.md)) but over the manpower limit it waits (1121, 1763) | it waits |
 | E4 | 122 goods on the full goods list's notes; the data have 121 | 121 |
@@ -626,6 +625,6 @@ Every command not named above has its button or its press in the notes of an acc
 
 ## 7. Questions for the designer
 
-1. **Who likes whom:** in the first release or after it? *Proposed:* in it, as a plain list that opens from the unit's page. Friendships decide weddings and moods from the first day, and the player's own marriage needs "friends" to be seen. It is one popup of rows we already have.
+None. *(Settled: who likes whom is in the first release, a plain list on the unit's page, read only, no picture needed: partner, family, then by strength; 3845, 4035.)*
 
 *Settled (Claude's):* what an event does for some weeks stays in sight as a small sign beside the number it changes, with the weeks left; no list.
