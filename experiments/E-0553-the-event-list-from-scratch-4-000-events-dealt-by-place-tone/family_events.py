@@ -273,10 +273,11 @@ def file():  # the pilot's ten into the final set
 ROW = {'Pregnancy': 'A pregnancy, by the peoples of the parents', 'Birth': 'A birth, by the child\'s people and sex', 'First birthday': 'The first birthday, the child is sent away', 'Return': 'A child of ours comes home', 'Wedding': 'A wedding, by the two peoples'}
 MOOD = lambda who, by, weeks: dict(t='mood', who=who, by=by, weeks=weeks)  # D-1103 point 4029
 GIVES = {'Pregnancy': [MOOD('parents', 10, 12)], 'Birth': [MOOD('parents', 10, 12), MOOD('others', 3, 4)], 'First birthday': [MOOD('parents', 10, 12)], 'Return': [MOOD('parents', 10, 12), MOOD('others', 3, 4)], 'Wedding': [MOOD('couple', 20, 24), MOOD('others', 3, 4)]}
+STARS = {'Pregnancy': 3, 'Birth': 4, 'First birthday': 3, 'Return': 5, 'Wedding': 3}  # the designer, D-1103 point 4031
 def put_in():  # called by finalize.py before slots; safe to run twice: 171 queued events, e7116 to e7286, into one.jsonl; n0134, the older wedding, never fires any more
     N = ids(); T = {}; [T.setdefault(c['id'], []).append(c) for f in FILES for c in rd(f'{O}{f}.jsonl')]; p = 'table/final/one.jsonl'; L = [e for e in rd(p) if not e.get('src', '').startswith('family/')]; new = []
     for e in J(O + 'deal.json'):
-        C = sorted(T[e['id']], key=lambda c: c['v']); assert len(C) == len(e['who']); new.append(dict(id=N[e['id']], src='family/' + e['id'], kind='big', cat='Family', row=ROW[e['kind']], thing=' and '.join(e['thing']) if e['kind'] in ('Pregnancy', 'Wedding') else ' '.join(e['thing']), star=1, does=GIVES[e['kind']], cards=[dict(v=c['v'], who=e['who'][c['v'] - 1], title=c['title'], text=c['text'], sprites=c['sprites']) for c in C], slot='queued'))
+        C = sorted(T[e['id']], key=lambda c: c['v']); assert len(C) == len(e['who']); new.append(dict(id=N[e['id']], src='family/' + e['id'], kind='big', cat='Family', row=ROW[e['kind']], thing=' and '.join(e['thing']) if e['kind'] in ('Pregnancy', 'Wedding') else ' '.join(e['thing']), star=STARS[e['kind']], does=GIVES[e['kind']], cards=[dict(v=c['v'], who=e['who'][c['v'] - 1], title=c['title'], text=c['text'], sprites=c['sprites']) for c in C], slot='queued'))
     LIKE = {'fb06-2': 'B', 'fb10-1': 'A', 'fy03-1': 'A', 'fy08-1': 'A', 'fr09-1': 'A', 'fr14-1': 'B'}; PL = {r['id']: r for r in rd('table/art/family/all/set.jsonl')}; DE = {e['id']: e for e in J(O + 'deal.json')}
     for e in new:  # "like": the parent whose people the child has in the picture (A the father, B the mother); the game takes the story that fits the couple (the designer, 31 December)
         k = e['src'][7:]
