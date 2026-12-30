@@ -212,7 +212,17 @@
     "Rope maker's hut"
    ],
    "after": "She stands laughing under the tripod with her climbing rope over her shoulder, the net in a heap at her feet.",
-   "classic": "person in a net"
+   "classic": "person in a net",
+   "other": {
+    "sex": "man",
+    "name": "Man in a net",
+    "concept": "A catfolk man in climbing clothes, hanging in a net from a wooden tripod with his arms crossed and an annoyed face.",
+    "skills": [
+     "undoes the knots of the net one by one",
+     "cuts him down with a hunting knife"
+    ],
+    "after": "He stands laughing under the tripod with his climbing rope over his shoulder, the net in a heap at his feet."
+   }
   },
   {
    "name": "Arrow seller",
@@ -245,6 +255,16 @@
     "title": "A man with a tall basket full of arrows.",
     "before": "a stout, grown human man with a pointed blond beard and rosy cheeks, in a fine tall brown fur hat, a red coat with fur edges and polished boots, sitting on the edge of a tall, wide wicker basket full of upright arrows with white feathers, its round lid leaning against it. He holds up one arrow and smiles like a clever merchant.",
     "after": "the same man with the same beard, fur hat and red coat, stuck inside the same tall wicker basket. Its round lid is pressed down behind his neck and tied to the basket with rope, so that only his sour face and his two hands, bound together at the wrists, look out over the front edge. The arrows lie in a bundle beside it."
+   },
+   "other": {
+    "sex": "woman",
+    "name": "Arrow seller",
+    "concept": "A human woman in a fine fur hat, who sells arrows to the goblins, sitting on the edge of a tall basket full of them.",
+    "skills": [
+     "asks for the arrows at the very bottom, and shuts the lid behind her",
+     "tips her into the basket and ties the lid down"
+    ],
+    "after": "She sits in the basket under its tied-down lid, with only her sour face and her bound hands looking out."
    },
    "height": null
   },

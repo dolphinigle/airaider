@@ -30,6 +30,6 @@ C = {
 }
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
- "Man in a rope snare": ('A graceful catfolk woman in a climbing jacket and snug trousers, hanging head down by one foot from the rope snare of a bent pine tree, her arms folded.', 'A graceful catfolk woman in a climbing jacket and snug trousers stands under a straight pine tree with a wide grin, a bit of rope still round her ankle.', 2.0),
+ "Man in a rope snare": ('A graceful catfolk woman of about forty with long brown hair, strong cheekbones and a full bust in a buttoned climbing jacket and snug trousers. She hangs head down by one foot from the rope snare of a bent pine tree, her long hair hanging down, her arms folded.', 'The graceful catfolk woman of about forty with long brown hair and strong cheekbones, in the buttoned climbing jacket and snug trousers, stands under a straight pine tree with a wide grin, a bit of rope still round her ankle.', 2.0),
  "Wasp tamer": ('A proud, brawny orc man with a black topknot, in padded leather, sitting on a crate and polishing a riding saddle for a giant wasp.', 'A brawny orc man with a black topknot, in padded leather, sits on a crate with a sour face, his wrists strapped together, a wasp saddle buckled to his own back.', None),
 }

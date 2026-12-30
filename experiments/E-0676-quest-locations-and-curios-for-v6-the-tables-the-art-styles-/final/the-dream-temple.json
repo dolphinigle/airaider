@@ -220,7 +220,17 @@
     "Wall of closed eyes"
    ],
    "after": "He sits on the edge of the bed, stretching both arms and smiling.",
-   "classic": "enchanted sleeper"
+   "classic": "enchanted sleeper",
+   "other": {
+    "sex": "woman",
+    "name": "Enchanted sleeper",
+    "concept": "A beautiful elf woman in a long white nightgown, fast asleep on a stone bed under a veil of pink mist.",
+    "skills": [
+     "fries bacon beside her until the smell wakes her",
+     "breaks the sleeping spell"
+    ],
+    "after": "She sits on the edge of the bed, stretching both arms and smiling."
+   }
   },
   {
    "name": "Dream thief",
@@ -245,7 +255,17 @@
     "Room of caged dreams",
     "Hall of beds"
    ],
-   "after": "She sits there grumpily with roped hands, tied up in the pillowcase to her waist."
+   "after": "She sits there grumpily with roped hands, tied up in the pillowcase to her waist.",
+   "other": {
+    "sex": "man",
+    "name": "Dream thief",
+    "concept": "A dragonkin man in a dark blue robe, stuffing small glowing dreams into a big white pillowcase.",
+    "skills": [
+     "pulls the pillowcase over his legs and sews it shut around him",
+     "roars at him to climb into his own pillowcase"
+    ],
+    "after": "He sits there grumpily with roped hands, tied up in the pillowcase to his waist."
+   }
   },
   {
    "name": "Melting clock",

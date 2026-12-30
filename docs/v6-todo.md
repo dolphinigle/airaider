@@ -25,14 +25,12 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | | What | How many | Where it stands |
 |---|---|---|---|
 | B25 | **Every event with men only and with women only,** both drawn together | about 11,700 | *in work* since 30 December (pt 3886, folder 2, [E-0553](../experiments/E-0553-the-event-list-from-scratch-4-000-events-dealt-by-place-tone/README.md)); the second mixed pictures are done (pt 3693) |
-| B38 | **The other sex of every recruit and captive curio:** each place has one of either kind, drawn as a man or as a woman only | 721 curios, before and after, about 361 sheets of two; then their effect marks (E-0744) | *in work*, folder 1 (pt 3963): all drawn and passed 30 December; next the cuts and touch points, then folder 4's particles (pt 3845, FT-034; [E-0676](../experiments/E-0676-quest-locations-and-curios-for-v6-the-tables-the-art-styles-/README.md)) |
 
 ### Texts
 
 | | What | How many | Where it stands |
 |---|---|---|---|
 | B17 | **What a merc says at each curio** | every curio, by personality | parked: one line a personality serves for now (point 2881, E-0689) |
-| B22 | **Background stories for the game without AI:** a unit's bio, written beforehand | two for each of the 23,940 combinations of archetype, background, gender, and merc or captive; the first sentence is the picture's own line | in work, folder 3: [pilot](https://claude.ai/artifact/9KmR7o1tFP2ZxoQeSZAEMA) with the designer (E-0761, FT-172) |
 | C46 | **Leftovers in the 6,600 events,** found when they were given their v6 words: five ask for somebody "on a loan", which is never true when events come; eight promise "stronger foes, more pay" without a size; "high spirits" (6) has no measure; no text for losing to debt collectors; the raid texts say "this week" though the card stands four; about 30 from 3★ up say "this week" where the effect lasts two to six weeks (point 3863); v5's names of regions; no event brings Blood Moon or Dread Fog, though they are drawn | about 50 | to do; E-0752; [Events](design/v6-modules/Events.md), "Doesn't fit yet" |
 
 ### Sounds
@@ -80,7 +78,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C11 | **Quests:** a faster and smarter success chance, "Skip battle" beside "Skip quest", one music a quest, firearms and other shots, the envoy's opening scene | FT-157, FT-169, FT-111, FT-083, FT-174 |
 | C12 | **Polish:** things move as they would by hand (the paper unfurls), building is animated, a build shows at once | FT-170, FT-057, FT-069 |
 | C26 | **Sound in the fort and at the openings:** louder the nearer the camera, the week's weather heard, the reveal's sounds by star | all made, never heard in play; [sound.md](design/sound.md), FT-066, FT-085, FT-106 |
-| C27 | **Settings of our own:** men or women can be switched off in the game's pictures, credits for music and fonts | FT-034 (the second versions: B38), FT-129 |
+| C27 | **Settings of our own:** men or women can be switched off in the game's pictures, credits for music and fonts | FT-034 (the second versions are made: pt 3963, E-0676), FT-129 |
 | C28 | **All finished art into the game's files:** icons, big pictures, enemies, quest rooms and curios, events, goals, chests, the map lie in their own folders | [archive.md](archive.md); icons FT-129 |
 | C37 | **Drawn on Codex by the implementor when needed:** the interface's own pieces (one set of buttons for every menu, none black: at rest, under the mouse, pressed, not possible, red; paper, bars, frames, stamps, plates, boards) and the small drawings (the AI credit's gems as a woodcut, the digits 0 to 9 of the week's title, the drape, pickaxe and raw hole, the bolder carved strips for mercs and thralls) | pts 3713, 3724, 3699; the look: the unit's page, [concept-art.md](design/concept-art.md) |
 | C29 | **How it is built:** nothing ever lags, one code for mercs and thralls, one unit list, every screen in the text game too | [D-1268](decisions/D-1268-v6-has-no-perceptible-lag-a-responsiveness-budget-and-the-en.md), [D-1230](decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md), [grand-plan.md](grand-plan.md) |
@@ -93,6 +91,9 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C47 | **In a shortage, building toggles take goods before needs;** the forecast and the screens say the same | FT-146 (pt 2866) |
 | C48 | **Switches for the rooms' shading in the fort screen:** whole room, borders only, off | FT-137 (pt 2660) |
 | C49 | **The game on the designer's Windows PC over the home network, with our AI server running on this PC** | accepted (pts 3935, 3943, 3948), to build in step 2; the throwaway trial worked (E-0760): [v6-build.md](design/v6-build.md) section 10a |
+| C51 | **Pregnancy, birth, the first birthday and the child's return:** 126 events to write (81, 18, 9, 18), the rules built with Relations | [family.md](design/family.md) (pts 3998, 4001, FT-181) |
+| C52 | **The player's own marriage:** Love Interest and Propose on a merc's card, never a random romance; 81 wedding events to write; open: the same gender | [family.md](design/family.md) (pt 4001, FT-182) |
+| C53 | **Character creation: every flavor text of the avatar can be changed freely** (background, name, sexual orientation, body type and so on); no points, no stats | [new-company.md](design/new-company.md) (pt 3996) |
 
 ### To release
 

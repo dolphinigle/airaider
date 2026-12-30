@@ -212,7 +212,17 @@
     "Haunted bedroom"
    ],
    "after": "She sits on the chair with clear eyes and wild hair, laughing and rolling up her sleeves.",
-   "classic": "possessed person"
+   "classic": "possessed person",
+   "other": {
+    "sex": "man",
+    "name": "Possessed blacksmith",
+    "concept": "A frightened blacksmith in a leather apron, a big strong man, floating above his chair, a ghostly red demon riding on his back, stretching out his hands for help.",
+    "skills": [
+     "drives the demon out of him with holy light",
+     "gives him salt water, and he burps the demon out"
+    ],
+    "after": "He sits on the chair with clear eyes and wild hair, laughing and rolling up his sleeves."
+   }
   },
   {
    "name": "Horseshoe thief",
@@ -244,6 +254,16 @@
     "title": "A woman with a flour sack full of horseshoes.",
     "before": "a thin grown human woman with a sharp nose and straight brown hair, in a long dark grey dress with a hood, bending over a huge white cloth flour sack that stands open in front of her, as high as her hips. She drops an iron horseshoe into it, holds three more in her other arm, and glances over her shoulder with a guilty look. Some flour dust hangs around the sack.",
     "after": "the same woman with the same face and hair, standing upright inside the same huge flour sack, which is pulled up to her neck and tied there with a rope, so that only her head looks out, her sour face and hair white with flour. A small heap of iron horseshoes lies on the ground beside the sack."
+   },
+   "other": {
+    "sex": "man",
+    "name": "Horseshoe thief",
+    "concept": "A man in a dark hooded coat, secretly gathering the horseshoes that keep demons out of the houses into a big flour sack.",
+    "skills": [
+     "creeps up and pulls the flour sack over him from below",
+     "roars at him until he climbs into the flour sack himself"
+    ],
+    "after": "He stands in the flour sack, tied up at his neck, only his sour face looking out, white with flour, the horseshoes on the ground."
    },
    "height": null
   },

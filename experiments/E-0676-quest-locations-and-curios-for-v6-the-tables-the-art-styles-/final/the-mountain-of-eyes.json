@@ -212,7 +212,17 @@
     "Sleeping cliff eye",
     "Wall of little eyes"
    ],
-   "after": "The big eye is shut and watering, and he stands beside the boulder with both arms in the air."
+   "after": "The big eye is shut and watering, and he stands beside the boulder with both arms in the air.",
+   "other": {
+    "sex": "woman",
+    "name": "Woman caught by an eye",
+    "concept": "A catfolk woman in a thick climber's coat, held fast in the glowing stare of a boulder with one big eye, calling for help.",
+    "skills": [
+     "cuts an onion in front of the big eye until it blinks",
+     "blows a handful of pollen at the big eye until it blinks"
+    ],
+    "after": "The big eye is shut and watering, and she stands beside the boulder with both arms in the air."
+   }
   },
   {
    "name": "Mad astronomer",
@@ -237,7 +247,17 @@
     "Star map hall",
     "Lens grinder's workshop"
    ],
-   "after": "She sits tied to her chair with her own long scarf, her wrists roped together and her face offended, the little monster asleep under it."
+   "after": "She sits tied to her chair with her own long scarf, her wrists roped together and her face offended, the little monster asleep under it.",
+   "other": {
+    "sex": "man",
+    "name": "Mad astronomer",
+    "concept": "A grinning man in a starry robe and a very long scarf, in a swivel chair like a villain, stroking a little eyeball monster.",
+    "skills": [
+     "asks about his theory, and he is still explaining it when he is tied up",
+     "winds his own scarf around him and the chair, and knots it well"
+    ],
+    "after": "He sits tied to his chair with his own long scarf, his wrists roped together and his face offended, the little monster asleep under it."
+   }
   },
   {
    "name": "Silver goat",

@@ -211,7 +211,17 @@
     "Hall of wrong answers",
     "Three doors in the chest"
    ],
-   "after": "He sits on top of the giant ball of wool, laughing and swinging his legs."
+   "after": "He sits on top of the giant ball of wool, laughing and swinging his legs.",
+   "other": {
+    "sex": "woman",
+    "name": "Woman with wool ball",
+    "concept": "A tired elf woman in traveller's clothes, tied by one foot to a ball of wool as high as herself, begging for help.",
+    "skills": [
+     "whispers the answer to the sphinx's riddle to her, and the knot opens",
+     "unpicks the endless knot at her foot"
+    ],
+    "after": "She sits on top of the giant ball of wool, laughing and swinging her legs."
+   }
   },
   {
    "name": "Holy sand seller",
@@ -237,7 +247,17 @@
     "Market between the paws"
    ],
    "after": "Only her sour face and her roped hands look out of the heap, with the spoon stuck in the sand beside her.",
-   "classic": "buried in sand to the neck"
+   "classic": "buried in sand to the neck",
+   "other": {
+    "sex": "man",
+    "name": "Holy sand seller",
+    "concept": "A sly catfolk man in a false priest's robe, sitting on a high heap of sand and selling it by the spoon as holy.",
+    "skills": [
+     "digs the sand out from under him until he sinks in to his neck",
+     "roars at him until he digs himself in up to his neck"
+    ],
+    "after": "Only his sour face and his roped hands look out of the heap, with the spoon stuck in the sand beside him."
+   }
   },
   {
    "name": "Fallen black claw",

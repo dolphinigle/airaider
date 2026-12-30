@@ -212,7 +212,17 @@
     "Bathtub fountain",
     "Tower of carts"
    ],
-   "after": "He stands there with a boot on each foot and a big grin, his helmet under his arm."
+   "after": "He stands there with a boot on each foot and a big grin, his helmet under his arm.",
+   "other": {
+    "sex": "woman",
+    "name": "Knight with left boots",
+    "concept": "A beautiful woman knight with one bare foot, sitting before a big heap of old boots, and every single one of them is a left boot.",
+    "skills": [
+     "cuts one of the boots open and sews it into a right one",
+     "swaps ten left boots with a goblin for one right boot"
+    ],
+    "after": "She stands there with a boot on each foot and a big grin, her helmet under her arm."
+   }
   },
   {
    "name": "Crooked merchant",
@@ -238,7 +248,17 @@
     "Street of old doors"
    ],
    "after": "She stands beside the bare booth, tied up in the striped curtain like a parcel, half a melon on her head like a helmet.",
-   "classic": "crooked merchant; wrapped in own curtain or flag"
+   "classic": "crooked merchant; wrapped in own curtain or flag",
+   "other": {
+    "sex": "man",
+    "name": "Crooked merchant",
+    "concept": "A sly elf man in a gaudy coat behind the striped curtain of his booth, painting scales on melons to sell them as dragon eggs.",
+    "skills": [
+     "proves that his dragon eggs are melons, and wraps him in his own curtain",
+     "roars at him to stand still while the curtain comes down"
+    ],
+    "after": "He stands beside the bare booth, tied up in the striped curtain like a parcel, half a melon on his head like a helmet."
+   }
   },
   {
    "name": "Barrel of broken wands",

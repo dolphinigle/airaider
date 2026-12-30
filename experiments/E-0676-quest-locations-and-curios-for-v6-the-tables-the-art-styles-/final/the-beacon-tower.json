@@ -156,7 +156,17 @@
     "Walls of firewood",
     "Winding wall stairs"
    ],
-   "after": "She stands there with a clean face and a big smile, the brush over her shoulder."
+   "after": "She stands there with a clean face and a big smile, the brush over her shoulder.",
+   "other": {
+    "sex": "man",
+    "name": "Weary chimney sweep",
+    "concept": "A strong dragonkin man, black with soot from his horns to his tail, sitting with a worn-out brush, for an eternal fire makes eternal soot.",
+    "skills": [
+     "offers him better pay, and fires that go out in the morning",
+     "promises him work that is finished now and then"
+    ],
+    "after": "He stands there with a clean face and a big smile, the brush over his shoulder."
+   }
   },
   {
    "name": "Sleeping tower guard",
@@ -188,6 +198,16 @@
     "title": "An orc woman asleep on a stool.",
     "before": "a big, broad-shouldered grown orc woman with green skin, short lower tusks and two thick black braids, in a long, heavy dark blue wool cloak that hangs open over leather armour, asleep on a wooden stool, her chin on her chest, her mouth a little open, a long spear leaning in the crook of her arm.",
     "after": "the same woman with the same face and braids on the same stool, awake, with a grumpy look, her blue cloak now sewn shut from her neck to her ankles like a tight sack, only her head and her two hands looking out at the front, the wrists tied together with rope, the spear lying on the ground beside the stool."
+   },
+   "other": {
+    "sex": "man",
+    "name": "Sleeping tower guard",
+    "concept": "A big orc man in a long thick cloak, asleep on a stool with his chin on his chest and his spear in his arm.",
+    "skills": [
+     "creeps up and ties his cloak shut around him before he wakes",
+     "quietly sews his cloak shut from top to bottom"
+    ],
+    "after": "He sits on the stool awake and grumpy, stuck in his closed cloak like a sack, only his head and his roped hands looking out."
    },
    "height": null
   },

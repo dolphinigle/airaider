@@ -221,6 +221,16 @@
     "before": "a pretty grown dragonkin woman with a woman's face, light skin, two slim, curved white horns, a scaled white tail and long red hair, in a white wedding dress with lace and muddy brown boots, a veil on her head, sitting on a big, leather-bound travel trunk with straps and looking back over her shoulder with worry.",
     "after": "the same woman with the same face, horns, tail and red hair in the same white dress and muddy boots on the same trunk, now with a big grin, her sleeves rolled up, one fist raised, her veil lying in a crumpled heap beside the trunk."
    },
+   "other": {
+    "sex": "man",
+    "name": "Runaway bridegroom",
+    "concept": "A dragonkin man in a white wedding suit and muddy boots, sitting on his travel trunk and looking over his shoulder.",
+    "skills": [
+     "promises that the company will stand by him",
+     "offers him a place with good pay and no wife"
+    ],
+    "after": "He sits on the trunk with a big grin, his bow tie thrown off and his sleeves rolled up."
+   },
    "height": null
   },
   {
@@ -246,7 +256,17 @@
     "Black jetty",
     "Boathouse"
    ],
-   "after": "He sits on the coil of rope and growls, the oar across his shoulders and both wrists tied to it."
+   "after": "He sits on the coil of rope and growls, the oar across his shoulders and both wrists tied to it.",
+   "other": {
+    "sex": "woman",
+    "name": "Ferrywoman with long oar",
+    "concept": "A wolfkin woman in the vampires' black ferry coat, sitting on a coil of rope and painting a white skull on her long oar.",
+    "skills": [
+     "creeps up and ties her to her oar from behind",
+     "takes the oar from her, lays it over her shoulders and ties her to it"
+    ],
+    "after": "She sits on the coil of rope and growls, the oar across her shoulders and both wrists tied to it."
+   }
   },
   {
    "name": "Giant silver pike",

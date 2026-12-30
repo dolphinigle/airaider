@@ -212,7 +212,17 @@
     "Crystal organ cave",
     "Crystal miners' tracks"
    ],
-   "after": "He sits on the toolbox with a wide grin, thick wool in both ears and his pickaxe over his shoulder."
+   "after": "He sits on the toolbox with a wide grin, thick wool in both ears and his pickaxe over his shoulder.",
+   "other": {
+    "sex": "woman",
+    "name": "Miner with sore ears",
+    "concept": "A wolfkin woman in miner's clothes, sitting on her toolbox with both hands pressed over her big ears, because the crystals never stop ringing.",
+    "skills": [
+     "rolls soft wool into plugs that fit her ears",
+     "soothes her ears with warm oil and plugs them with wool"
+    ],
+    "after": "She sits on the toolbox with a wide grin, thick wool in both ears and her pickaxe over her shoulder."
+   }
   },
   {
    "name": "Gem swallower",
@@ -237,7 +247,17 @@
     "Purple hollow",
     "Crystal cutters' workshop"
    ],
-   "after": "She sits there holding her sore belly, her hands in irons and the empty bowl on her head like a hat."
+   "after": "She sits there holding her sore belly, her hands in irons and the empty bowl on her head like a hat.",
+   "other": {
+    "sex": "man",
+    "name": "Gem swallower",
+    "concept": "An orc man in miner's clothes, swallowing gems from a bowl with a big spoon to smuggle them out.",
+    "skills": [
+     "tells him how those stones will have to come out, and he gives up",
+     "roars at him to put down the spoon"
+    ],
+    "after": "He sits there holding his sore belly, his hands in irons and the empty bowl on his head like a hat."
+   }
   },
   {
    "name": "Gem cluster",

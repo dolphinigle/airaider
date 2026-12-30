@@ -221,7 +221,17 @@
     "Chained pass"
    ],
    "after": "He stands in a puddle with a few bits of ice around his boots, dripping wet, laughing and waving with both hands.",
-   "classic": "person frozen in ice"
+   "classic": "person frozen in ice",
+   "other": {
+    "sex": "woman",
+    "name": "Explorer in the ice",
+    "concept": "A dragonkin woman in a long fur-trimmed coat, frozen inside a clear block of ice, with only one waving hand sticking out.",
+    "skills": [
+     "melts the ice with a gentle flame",
+     "pours one kettle of hot soup after another over the ice"
+    ],
+    "after": "She stands in a puddle with a few bits of ice around her boots, dripping wet, laughing and waving with both hands."
+   }
   },
   {
    "name": "Climber with a chisel",
@@ -246,7 +256,17 @@
     "Fallen stone guard",
     "Great sealed door"
    ],
-   "after": "He sits beside the stone block, sour-faced, arms and all wound into his own rope from his shoulders to his knees."
+   "after": "He sits beside the stone block, sour-faced, arms and all wound into his own rope from his shoulders to his knees.",
+   "other": {
+    "sex": "woman",
+    "name": "Climber with a chisel",
+    "concept": "An elf woman with a coil of rope and a bulging sack, glancing around guiltily, chiselling the silver stars out of a stone block.",
+    "skills": [
+     "sneaks up and winds her into her own rope, like thread on a bobbin",
+     "tells her so calmly that she is surrounded that she believes it"
+    ],
+    "after": "She sits beside the stone block, sour-faced, arms and all wound into her own rope from her shoulders to her knees."
+   }
   },
   {
    "name": "Iron from the sky",

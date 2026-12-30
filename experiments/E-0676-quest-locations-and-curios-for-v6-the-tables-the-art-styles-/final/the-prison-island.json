@@ -216,7 +216,17 @@
     "Windy graveyard"
    ],
    "after": "He sits up on the bucket, laughing, with one fist in the air and the oar thrown away.",
-   "classic": "escaped convict"
+   "classic": "escaped convict",
+   "other": {
+    "sex": "woman",
+    "name": "Escaped convict",
+    "concept": "A strong woman in wet striped prison clothes, sitting on an upturned bucket and looking sadly at a broken oar.",
+    "skills": [
+     "gives her hot tea and tells her of a safe way off the island",
+     "promises her that the company leaves nobody behind"
+    ],
+    "after": "She sits up on the bucket, laughing, with one fist in the air and the oar thrown away."
+   }
   },
   {
    "name": "Corrupt guard",
@@ -242,7 +252,17 @@
     "Prison laundry"
    ],
    "after": "He stands there grumpy, his coat closed, his hands in irons and a heavy iron ball chained to his ankle.",
-   "classic": "corrupt guard; ball and chain"
+   "classic": "corrupt guard; ball and chain",
+   "other": {
+    "sex": "woman",
+    "name": "Corrupt guard",
+    "concept": "A wolfkin woman in a prison guard's cap with a sly smile, holding her long coat open to show the keys, files and rope ladders for sale inside.",
+    "skills": [
+     "haggles so long that she does not notice the iron ring closing around her ankle",
+     "roars that the governor will hear of this, and she gives herself up"
+    ],
+    "after": "She stands there grumpy, her coat closed, her hands in irons and a heavy iron ball chained to her ankle."
+   }
   },
   {
    "name": "Giant sea urchin",

@@ -219,7 +219,17 @@
     "Beehive meadow",
     "Lane of rotting fruit"
    ],
-   "after": "He sits there laughing, his beekeeper's hat pushed back and both thumbs up."
+   "after": "He sits there laughing, his beekeeper's hat pushed back and both thumbs up.",
+   "other": {
+    "sex": "woman",
+    "name": "Stung beekeeper",
+    "concept": "A wolfkin woman in a beekeeper's hat, sitting on an upturned crate and holding up her fat, swollen thumb.",
+    "skills": [
+     "pulls the stings out and cools her thumb",
+     "offers her good pay and work without bees"
+    ],
+    "after": "She sits there laughing, her beekeeper's hat pushed back and both thumbs up."
+   }
   },
   {
    "name": "Pear thief",
@@ -244,7 +254,17 @@
     "Runaway orchard",
     "Vineyard hill"
    ],
-   "after": "He stands tied to the stepladder with his hands bound, the empty basket pushed down over his ears."
+   "after": "He stands tied to the stepladder with his hands bound, the empty basket pushed down over his ears.",
+   "other": {
+    "sex": "woman",
+    "name": "Pear thief",
+    "concept": "An elf woman in a patched coat, sitting on top of a stepladder and eating a pear, a basket of stolen fruit beside her.",
+    "skills": [
+     "roars at her until she climbs down with her hands up",
+     "shoots the pear out of her hand, and she gives up"
+    ],
+    "after": "She stands tied to the stepladder with her hands bound, the empty basket pushed down over her ears."
+   }
   },
   {
    "name": "Rainbow fruit tree",

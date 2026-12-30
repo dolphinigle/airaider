@@ -225,7 +225,18 @@
     "Yard of sawn blocks",
     "Sculptor's workshop"
    ],
-   "after": "He leans on the stump, laughing with clear eyes, his hammer over his shoulder."
+   "after": "He leans on the stump, laughing with clear eyes, his hammer over his shoulder.",
+   "other": {
+    "sex": "woman",
+    "name": "Spellbound stone carver",
+    "concept": "A tired dragonkin woman, her hands bound to a hammer by glowing purple threads, hammering at a stone stump and begging the squad for help.",
+    "skills": [
+     "scratches a silly face into the stump, and she laughs herself free",
+     "tells her that her work is done, and the spell lets her go",
+     "burns the purple threads away with a holy light"
+    ],
+    "after": "She leans on the stump, laughing with clear eyes, her hammer over her shoulder."
+   }
   },
   {
    "name": "Jailer lifting iron balls",
@@ -251,7 +262,17 @@
     "Tool cave"
    ],
    "after": "He sits on the ground with a sour face, his wrists in irons and one of his own iron balls chained to his ankle.",
-   "classic": "cruel jailer; ball and chain"
+   "classic": "cruel jailer; ball and chain",
+   "other": {
+    "sex": "woman",
+    "name": "Jailer lifting iron balls",
+    "concept": "A strong, grinning woman jailer in black leather, cracking a whip with one hand and lifting a thrall's iron ball like a weight with the other.",
+    "skills": [
+     "closes her own irons on her with two quick hammer blows",
+     "roars at her until she puts on her own irons"
+    ],
+    "after": "She sits on the ground with a sour face, her wrists in irons and one of her own iron balls chained to her ankle."
+   }
   },
   {
    "name": "Saw with diamond teeth",

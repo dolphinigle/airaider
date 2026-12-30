@@ -156,7 +156,17 @@
     "Old pillar cave",
     "Walkway wall"
    ],
-   "after": "He kneels beside the boulder with a relieved laugh, wiggling the fingers of his free hand."
+   "after": "He kneels beside the boulder with a relieved laugh, wiggling the fingers of his free hand.",
+   "other": {
+    "sex": "woman",
+    "name": "Miner with stuck hand",
+    "concept": "A muscular human woman kneeling at a boulder, her arm stuck in a narrow hole, for her fist will not let go of a ruby.",
+    "skills": [
+     "widens the hole with a small chisel",
+     "persuades her to let go and earn her rubies with the company"
+    ],
+    "after": "She kneels beside the boulder with a relieved laugh, wiggling the fingers of her free hand."
+   }
   },
   {
    "name": "Ruby thief",
@@ -182,7 +192,17 @@
     "Ruby cart tunnel"
    ],
    "after": "She sits there like a scarecrow, a pickaxe handle through both her sleeves, her wrists roped to it, the loaf at her feet.",
-   "classic": "thief in the act"
+   "classic": "thief in the act",
+   "other": {
+    "sex": "man",
+    "name": "Ruby thief",
+    "concept": "An orc man in dusty work clothes, sitting on a crate and hiding rubies in a hollow loaf of bread.",
+    "skills": [
+     "roars at him to stretch out both arms",
+     "creeps up and pushes the handle through his sleeves before he can turn"
+    ],
+    "after": "He sits there like a scarecrow, a pickaxe handle through both his sleeves, his wrists roped to it, the loaf at his feet."
+   }
   },
   {
    "name": "Ruby buyer",

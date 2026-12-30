@@ -213,7 +213,17 @@
     "Captives' camp"
    ],
    "after": "She sits high on the heap of rocks with one fist raised, the broken chain hanging from her wrists.",
-   "classic": "rebel leader"
+   "classic": "rebel leader",
+   "other": {
+    "sex": "man",
+    "name": "Rebel leader",
+    "concept": "A strong orc man in torn clothes and a red headband, sitting on a heap of rocks, his wrists chained but his fists clenched.",
+    "skills": [
+     "cuts the chain with hammer and chisel",
+     "tells him that all the captives are waiting for him, and he tears the chain in two"
+    ],
+    "after": "He sits high on the heap of rocks with one fist raised, the broken chain hanging from his wrists."
+   }
   },
   {
    "name": "Cruel jailer",
@@ -239,7 +249,17 @@
     "Captives' camp"
    ],
    "after": "He sits on the crate with a sour face, shackled hand and foot, and cannot reach his chicken any more.",
-   "classic": "cruel jailer; shackled hand and foot"
+   "classic": "cruel jailer; shackled hand and foot",
+   "other": {
+    "sex": "woman",
+    "name": "Cruel jailer",
+    "concept": "A tall dragonkin woman with a whip and keys on her belt, sitting on a crate of shackles and eating a whole roast chicken.",
+    "skills": [
+     "haggles with her until she puts the shackles on for a second chicken",
+     "creeps up and snaps her own shackles shut on her"
+    ],
+    "after": "She sits on the crate with a sour face, shackled hand and foot, and cannot reach her chicken any more."
+   }
   },
   {
    "name": "Fire cactus",

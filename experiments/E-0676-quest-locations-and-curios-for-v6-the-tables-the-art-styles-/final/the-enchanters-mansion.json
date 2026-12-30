@@ -215,7 +215,17 @@
     "Silver tray kitchen"
    ],
    "after": "She sits up as proud as a queen on the stool, shining badges on her coat and the boots kicked over.",
-   "classic": "exiled noble"
+   "classic": "exiled noble",
+   "other": {
+    "sex": "man",
+    "name": "Exiled noble",
+    "concept": "A proud dragonkin man in a royal coat with torn-off badges on a stool, polishing black boots and looking to the squad for help.",
+    "skills": [
+     "sews new badges on his coat",
+     "gives him an officer's badges and a place in the company"
+    ],
+    "after": "He sits up as proud as a king on the stool, shining badges on his coat and the boots kicked over."
+   }
   },
   {
    "name": "Queen with a mirror",
@@ -241,7 +251,17 @@
     "Hall of mirrors"
    ],
    "after": "She sits there with a measuring tape wound tightly around her wrists and her crown slipped down over her eyes.",
-   "classic": "wicked queen"
+   "classic": "wicked queen",
+   "other": {
+    "sex": "man",
+    "name": "King with a mirror",
+    "concept": "A cold, handsome king in black and gold on a stool, a mirror in one hand and a glowing thrall's collar ready in the other.",
+    "skills": [
+     "measures him for a new robe and ties his hands with the tape",
+     "says that he looks pale, feels the pulse in both his wrists and ties them with a measuring tape"
+    ],
+    "after": "He sits there with a measuring tape wound tightly around his wrists and his crown slipped down over his eyes."
+   }
   },
   {
    "name": "Humming tuning fork",

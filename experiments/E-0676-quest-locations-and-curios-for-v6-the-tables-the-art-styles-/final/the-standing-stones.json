@@ -214,7 +214,17 @@
     "Heather path"
    ],
    "after": "He sits on the suitcase in a plain shirt and laughs, the red robe thrown on the ground.",
-   "classic": "cultist who wants out"
+   "classic": "cultist who wants out",
+   "other": {
+    "sex": "woman",
+    "name": "Cultist who wants out",
+    "concept": "A nervous woman in a red robe, sitting on a packed suitcase and biting her nails.",
+    "skills": [
+     "tells her that she may simply leave, and that they will go with her",
+     "offers her a job with better pay and no chanting"
+    ],
+    "after": "She sits on the suitcase in a plain blouse and skirt and laughs, the red robe thrown on the ground."
+   }
   },
   {
    "name": "Sign painter",
@@ -246,6 +256,16 @@
     "title": "A wolfkin woman painting a stone.",
     "before": "a grown wolfkin woman with a woman's face, black wolf ears, a bushy black tail and long black hair, in a long dark red robe with its hood thrown back, kneeling before a rough grey standing stone as high as her waist when she stands. With a thick brush she paints a wet red spiral on it, her tongue at the corner of her mouth in concentration, a small wooden bucket of red paint beside her.",
     "after": "the same woman with the same black hair and red robe, kneeling beside the same stone with its red spiral, her wrists tied together in front of her with rope, the hood of her robe pulled down over her eyes and nose and tied with a cord, only her angry mouth and chin showing. The brush lies on the ground."
+   },
+   "other": {
+    "sex": "man",
+    "name": "Sign painter",
+    "concept": "A wolfkin man in a red hooded robe, painting red signs on a waist-high stone with a thick brush.",
+    "skills": [
+     "creeps up behind him, pulls his hood over his face and ties it",
+     "roars so loudly that he hides in his own hood and gives up"
+    ],
+    "after": "He kneels beside the stone, his wrists roped together and his own hood tied down over his face."
    },
    "height": null
   },

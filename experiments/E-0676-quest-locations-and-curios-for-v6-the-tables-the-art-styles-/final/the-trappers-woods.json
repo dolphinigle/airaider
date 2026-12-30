@@ -155,7 +155,17 @@
     "Birches with nets"
    ],
    "after": "She sits on top of the heap of traps, laughing, her bow over her shoulder and a travel bag on her back.",
-   "classic": "forest ranger"
+   "classic": "forest ranger",
+   "other": {
+    "sex": "man",
+    "name": "Ranger with dug-up traps",
+    "concept": "An elf man in ranger's green, sitting worn out beside a man-high heap of iron traps that he has dug up all alone.",
+    "skills": [
+     "tells him that a whole company clears a forest faster than one man",
+     "helps him to hammer the last traps to pieces"
+    ],
+    "after": "He sits on top of the heap of traps, laughing, his bow over his shoulder and a travel bag on his back."
+   }
   },
   {
    "name": "Trapper with bird whistles",
@@ -180,7 +190,17 @@
     "Funnel of fences",
     "Net maker's hut"
    ],
-   "after": "He sits tied to the stump with his own snare ropes, hands and feet, a wooden whistle stuck in his sour mouth."
+   "after": "He sits tied to the stump with his own snare ropes, hands and feet, a wooden whistle stuck in his sour mouth.",
+   "other": {
+    "sex": "woman",
+    "name": "Trapper with bird whistles",
+    "concept": "A catfolk woman in trapper's leathers, sitting on a tree stump and trying out a row of wooden bird whistles.",
+    "skills": [
+     "roars behind her like a bear until she gives up",
+     "answers with bird calls from all sides, and while she looks for the birds she is tied up"
+    ],
+    "after": "She sits tied to the stump with her own snare ropes, hands and feet, a wooden whistle stuck in her sour mouth."
+   }
   },
   {
    "name": "Straw traveller",

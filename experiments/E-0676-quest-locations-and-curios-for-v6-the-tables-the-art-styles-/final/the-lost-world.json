@@ -218,7 +218,18 @@
     "Crashed balloon camp"
    ],
    "after": "She leans against the foot of the palm trunk with a sheepish grin, her bag over her shoulder, and the lizard is gone.",
-   "classic": "person up a tree"
+   "classic": "person up a tree",
+   "other": {
+    "sex": "man",
+    "name": "Man up a tree",
+    "concept": "A big orc man in explorer's clothes, sitting in the top of a short palm, because a lizard no bigger than a cat waits at its foot.",
+    "skills": [
+     "climbs up and carries him down past the lizard",
+     "tells him calmly that this lizard only eats leaves",
+     "promises never to tell anybody, and he dares to climb down"
+    ],
+    "after": "He leans against the foot of the palm trunk with a sheepish grin, his bag over his shoulder, and the lizard is gone."
+   }
   },
   {
    "name": "Lizard worshipper",
@@ -244,7 +255,17 @@
     "Valley ledge"
    ],
    "after": "He kneels there wrapped in green vines up to his chin, his wrists bound, and the chicken sits free on his crooked crown.",
-   "classic": "wrapped in vines"
+   "classic": "wrapped in vines",
+   "other": {
+    "sex": "woman",
+    "name": "Lizard worshipper",
+    "concept": "A dragonkin woman in a crown of feathers, kneeling before a clay lizard idol with a curved knife, a frightened chicken tied up beside her.",
+    "skills": [
+     "makes vines grow up around her while she prays",
+     "orders her, in the great lizard's voice, to let herself be wrapped in holy vines"
+    ],
+    "after": "She kneels there wrapped in green vines up to her chin, her wrists bound, and the chicken sits free on her crooked crown."
+   }
   },
   {
    "name": "Giant tooth",

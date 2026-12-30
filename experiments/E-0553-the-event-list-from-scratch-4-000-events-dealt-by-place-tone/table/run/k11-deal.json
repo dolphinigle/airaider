@@ -1,0 +1,738 @@
+[
+{
+"kind": "drawn",
+"cat": "Work in a faction's region counts more",
+"row": "Work in a faction's region counts more",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Wolfkin Tribes: Tribes of wolfkin, people with the ears, tail and often the whole head of a wolf, who follow the hunt through the deep forest and move camp with the seasons. Many are bone witches, who curse, heal and wake old bones, and the rest are mostly warriors and hunters, with a few hawk-masters, who send trained hawks and owls at their enemies, and a few outcasts and runaways who raid with them. The Chieftain leads because nobody hunts better. They say little, live and fight as one pack, and trust only those who have bled beside them. Something happens because of which the Wolfkin Tribes are more grateful than usual for every quest we do in their region. At least one quest there is sure to be on our board.",
+"pick": "",
+"own": "",
+"thing": "wolfkin tribes",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in the region of the Wolfkin Tribes earn us extra favour with them this week; at least one is on our board",
+"does": [
+{
+"t": "region_favour",
+"f": "wolfkin tribes"
+}
+],
+"n": 1
+},
+{
+"kind": "drawn",
+"cat": "Work in a faction's region counts more",
+"row": "Work in a faction's region counts more",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Wolfkin Tribes: Tribes of wolfkin, people with the ears, tail and often the whole head of a wolf, who follow the hunt through the deep forest and move camp with the seasons. Many are bone witches, who curse, heal and wake old bones, and the rest are mostly warriors and hunters, with a few hawk-masters, who send trained hawks and owls at their enemies, and a few outcasts and runaways who raid with them. The Chieftain leads because nobody hunts better. They say little, live and fight as one pack, and trust only those who have bled beside them. Something happens because of which the Wolfkin Tribes are more grateful than usual for every quest we do in their region. At least one quest there is sure to be on our board.",
+"pick": "",
+"own": "",
+"thing": "wolfkin tribes",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in the region of the Wolfkin Tribes earn us much extra favour with them for two weeks; at least one is on our board",
+"does": [
+{
+"t": "region_favour",
+"f": "wolfkin tribes"
+}
+],
+"n": 2
+},
+{
+"kind": "drawn",
+"cat": "Work in a faction's region counts more",
+"row": "Work in a faction's region counts more",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Wolfkin Tribes: Tribes of wolfkin, people with the ears, tail and often the whole head of a wolf, who follow the hunt through the deep forest and move camp with the seasons. Many are bone witches, who curse, heal and wake old bones, and the rest are mostly warriors and hunters, with a few hawk-masters, who send trained hawks and owls at their enemies, and a few outcasts and runaways who raid with them. The Chieftain leads because nobody hunts better. They say little, live and fight as one pack, and trust only those who have bled beside them. Something happens because of which the Wolfkin Tribes are more grateful than usual for every quest we do in their region. At least one quest there is sure to be on our board.",
+"pick": "",
+"own": "",
+"thing": "wolfkin tribes",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in the region of the Wolfkin Tribes earn us much extra favour with them for three weeks; at least one is on our board",
+"does": [
+{
+"t": "region_favour",
+"f": "wolfkin tribes"
+}
+],
+"n": 3
+},
+{
+"kind": "drawn",
+"cat": "Work in a faction's region counts more",
+"row": "Work in a faction's region counts more",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Catfolk Bazaar: A huge market at a desert oasis, run by the catfolk: people with the ears, tail and often the whole head of a cat. Caravans stop there, and anything can be bought. Mostly quick knife fighters and guards in silks and gold, with poisoners, dancers, fortune-tellers and sellers of charms and djinn lamps, and a few spies and fences, who deal in stolen goods. The Bazaar Master takes a cut of every deal and knows every secret in it. They are sly and friendly, work after dark, and never say the whole thing out loud. Something happens because of which the Catfolk Bazaar is more grateful than usual for every quest we do in its region. At least one quest there is sure to be on our board.",
+"pick": "",
+"own": "",
+"thing": "catfolk bazaar",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in the region of the Catfolk Bazaar earn us extra favour with it this week; at least one is on our board",
+"does": [
+{
+"t": "region_favour",
+"f": "catfolk bazaar"
+}
+],
+"n": 4
+},
+{
+"kind": "drawn",
+"cat": "Work in a faction's region counts more",
+"row": "Work in a faction's region counts more",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Catfolk Bazaar: A huge market at a desert oasis, run by the catfolk: people with the ears, tail and often the whole head of a cat. Caravans stop there, and anything can be bought. Mostly quick knife fighters and guards in silks and gold, with poisoners, dancers, fortune-tellers and sellers of charms and djinn lamps, and a few spies and fences, who deal in stolen goods. The Bazaar Master takes a cut of every deal and knows every secret in it. They are sly and friendly, work after dark, and never say the whole thing out loud. Something happens because of which the Catfolk Bazaar is more grateful than usual for every quest we do in its region. At least one quest there is sure to be on our board.",
+"pick": "",
+"own": "",
+"thing": "catfolk bazaar",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in the region of the Catfolk Bazaar earn us much extra favour with it for two weeks; at least one is on our board",
+"does": [
+{
+"t": "region_favour",
+"f": "catfolk bazaar"
+}
+],
+"n": 5
+},
+{
+"kind": "drawn",
+"cat": "Work in a faction's region counts more",
+"row": "Work in a faction's region counts more",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Catfolk Bazaar: A huge market at a desert oasis, run by the catfolk: people with the ears, tail and often the whole head of a cat. Caravans stop there, and anything can be bought. Mostly quick knife fighters and guards in silks and gold, with poisoners, dancers, fortune-tellers and sellers of charms and djinn lamps, and a few spies and fences, who deal in stolen goods. The Bazaar Master takes a cut of every deal and knows every secret in it. They are sly and friendly, work after dark, and never say the whole thing out loud. Something happens because of which the Catfolk Bazaar is more grateful than usual for every quest we do in its region. At least one quest there is sure to be on our board.",
+"pick": "",
+"own": "",
+"thing": "catfolk bazaar",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in the region of the Catfolk Bazaar earn us much extra favour with it for three weeks; at least one is on our board",
+"does": [
+{
+"t": "region_favour",
+"f": "catfolk bazaar"
+}
+],
+"n": 6
+},
+{
+"kind": "drawn",
+"cat": "Work in a faction's region counts more",
+"row": "Work in a faction's region counts more",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Elven Woods: The elves of a city built high in the branches of great trees. The Elder has led it for longer than anyone remembers. Mostly wardens, who are archers, sword dancers and guards in leaf-green leather, with druids and sages who keep the old lore, and a few emissaries, who appear where no guard saw them come, with a prophecy or a knife. They are quiet, beautiful and cold, and speak in riddles and old verses. Something happens because of which the Elven Woods are more grateful than usual for every quest we do in their region. At least one quest there is sure to be on our board.",
+"pick": "",
+"own": "",
+"thing": "elven woods",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in the region of the Elven Woods earn us extra favour with them this week; at least one is on our board",
+"does": [
+{
+"t": "region_favour",
+"f": "elven woods"
+}
+],
+"n": 7
+},
+{
+"kind": "drawn",
+"cat": "Work in a faction's region counts more",
+"row": "Work in a faction's region counts more",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Elven Woods: The elves of a city built high in the branches of great trees. The Elder has led it for longer than anyone remembers. Mostly wardens, who are archers, sword dancers and guards in leaf-green leather, with druids and sages who keep the old lore, and a few emissaries, who appear where no guard saw them come, with a prophecy or a knife. They are quiet, beautiful and cold, and speak in riddles and old verses. Something happens because of which the Elven Woods are more grateful than usual for every quest we do in their region. At least one quest there is sure to be on our board.",
+"pick": "",
+"own": "",
+"thing": "elven woods",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in the region of the Elven Woods earn us much extra favour with them for two weeks; at least one is on our board",
+"does": [
+{
+"t": "region_favour",
+"f": "elven woods"
+}
+],
+"n": 8
+},
+{
+"kind": "drawn",
+"cat": "Work in a faction's region counts more",
+"row": "Work in a faction's region counts more",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Elven Woods: The elves of a city built high in the branches of great trees. The Elder has led it for longer than anyone remembers. Mostly wardens, who are archers, sword dancers and guards in leaf-green leather, with druids and sages who keep the old lore, and a few emissaries, who appear where no guard saw them come, with a prophecy or a knife. They are quiet, beautiful and cold, and speak in riddles and old verses. Something happens because of which the Elven Woods are more grateful than usual for every quest we do in their region. At least one quest there is sure to be on our board.",
+"pick": "",
+"own": "",
+"thing": "elven woods",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in the region of the Elven Woods earn us much extra favour with them for three weeks; at least one is on our board",
+"does": [
+{
+"t": "region_favour",
+"f": "elven woods"
+}
+],
+"n": 9
+},
+{
+"kind": "drawn",
+"cat": "Work in a faction's region counts more",
+"row": "Work in a faction's region counts more",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Dragon Throne: Proud old houses of dragonkin, people with scales, horns and a tail, who live inside a mountain full of forges, fire shrines and vaults. Mostly vault guards in heavy gilded armour and fire priests with bowls of burning coals, with a few smiths and a few appraisers, who weigh and price everything. The Hoardlord rules because nobody has a deeper vault. They are greedy and exact, put everything in a written contract, and show no feelings about it. Something happens because of which the Dragon Throne is more grateful than usual for every quest we do in its region. At least one quest there is sure to be on our board.",
+"pick": "",
+"own": "",
+"thing": "dragon throne",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in the region of the Dragon Throne earn us extra favour with it this week; at least one is on our board",
+"does": [
+{
+"t": "region_favour",
+"f": "dragon throne"
+}
+],
+"n": 10
+},
+{
+"kind": "drawn",
+"cat": "Work in a faction's region counts more",
+"row": "Work in a faction's region counts more",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Dragon Throne: Proud old houses of dragonkin, people with scales, horns and a tail, who live inside a mountain full of forges, fire shrines and vaults. Mostly vault guards in heavy gilded armour and fire priests with bowls of burning coals, with a few smiths and a few appraisers, who weigh and price everything. The Hoardlord rules because nobody has a deeper vault. They are greedy and exact, put everything in a written contract, and show no feelings about it. Something happens because of which the Dragon Throne is more grateful than usual for every quest we do in its region. At least one quest there is sure to be on our board.",
+"pick": "",
+"own": "",
+"thing": "dragon throne",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in the region of the Dragon Throne earn us much extra favour with it for two weeks; at least one is on our board",
+"does": [
+{
+"t": "region_favour",
+"f": "dragon throne"
+}
+],
+"n": 11
+},
+{
+"kind": "drawn",
+"cat": "Work in a faction's region counts more",
+"row": "Work in a faction's region counts more",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Dragon Throne: Proud old houses of dragonkin, people with scales, horns and a tail, who live inside a mountain full of forges, fire shrines and vaults. Mostly vault guards in heavy gilded armour and fire priests with bowls of burning coals, with a few smiths and a few appraisers, who weigh and price everything. The Hoardlord rules because nobody has a deeper vault. They are greedy and exact, put everything in a written contract, and show no feelings about it. Something happens because of which the Dragon Throne is more grateful than usual for every quest we do in its region. At least one quest there is sure to be on our board.",
+"pick": "",
+"own": "",
+"thing": "dragon throne",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in the region of the Dragon Throne earn us much extra favour with it for three weeks; at least one is on our board",
+"does": [
+{
+"t": "region_favour",
+"f": "dragon throne"
+}
+],
+"n": 12
+},
+{
+"kind": "drawn",
+"cat": "Work in a faction's region counts more",
+"row": "Work in a faction's region counts more",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Orc Horde: Orc warbands that raid and roam under one Warchief, who keeps the title by winning. Their home is a war camp that is always on the move. Mostly raiders in black iron and red war paint, with many slave-catchers with nets, chains and cages, and some blood-shamans, who cast spells with blood, and war-drummers. They make villages pay tribute, sell what they take, people included, and respect anybody who fights well. They are crude, loud and all business. Something happens because of which the Orc Horde is more grateful than usual for every quest we do in its region. At least one quest there is sure to be on our board.",
+"pick": "",
+"own": "",
+"thing": "orc horde",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in the region of the Orc Horde earn us much extra favour with it for two weeks; at least one is on our board",
+"does": [
+{
+"t": "region_favour",
+"f": "orc horde"
+}
+],
+"n": 13
+},
+{
+"kind": "drawn",
+"cat": "Work in a faction's region counts more",
+"row": "Work in a faction's region counts more",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Orc Horde: Orc warbands that raid and roam under one Warchief, who keeps the title by winning. Their home is a war camp that is always on the move. Mostly raiders in black iron and red war paint, with many slave-catchers with nets, chains and cages, and some blood-shamans, who cast spells with blood, and war-drummers. They make villages pay tribute, sell what they take, people included, and respect anybody who fights well. They are crude, loud and all business. Something happens because of which the Orc Horde is more grateful than usual for every quest we do in its region. At least one quest there is sure to be on our board.",
+"pick": "",
+"own": "",
+"thing": "orc horde",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in the region of the Orc Horde earn us much extra favour with it for three weeks; at least one is on our board",
+"does": [
+{
+"t": "region_favour",
+"f": "orc horde"
+}
+],
+"n": 14
+},
+{
+"kind": "drawn",
+"cat": "Work in a faction's region counts more",
+"row": "Work in a faction's region counts more",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Northern Jarldom: Northern humans from a cold mountain city, ruled by their Jarl from a great timber hall. They are sailors, soldiers and fighters who settle quarrels with steel and keep their word. Mostly the Jarl's own axemen, shieldmaidens and the raiders of the longships, with many rune-callers, who fight with magic signs cut in wood and stone, and a few keepers of war beasts, such as a snow bear and an elk. They are tough, brave and blunt, and loud when they feast. Something happens because of which the Northern Jarldom is more grateful than usual for every quest we do in its region. At least one quest there is sure to be on our board.",
+"pick": "",
+"own": "",
+"thing": "northern jarldom",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in the region of the Northern Jarldom earn us extra favour with it this week; at least one is on our board",
+"does": [
+{
+"t": "region_favour",
+"f": "northern jarldom"
+}
+],
+"n": 15
+},
+{
+"kind": "drawn",
+"cat": "Work in a faction's region counts more",
+"row": "Work in a faction's region counts more",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Northern Jarldom: Northern humans from a cold mountain city, ruled by their Jarl from a great timber hall. They are sailors, soldiers and fighters who settle quarrels with steel and keep their word. Mostly the Jarl's own axemen, shieldmaidens and the raiders of the longships, with many rune-callers, who fight with magic signs cut in wood and stone, and a few keepers of war beasts, such as a snow bear and an elk. They are tough, brave and blunt, and loud when they feast. Something happens because of which the Northern Jarldom is more grateful than usual for every quest we do in its region. At least one quest there is sure to be on our board.",
+"pick": "",
+"own": "",
+"thing": "northern jarldom",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in the region of the Northern Jarldom earn us much extra favour with it for two weeks; at least one is on our board",
+"does": [
+{
+"t": "region_favour",
+"f": "northern jarldom"
+}
+],
+"n": 16
+},
+{
+"kind": "drawn",
+"cat": "Work in a faction's region counts more",
+"row": "Work in a faction's region counts more",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Northern Jarldom: Northern humans from a cold mountain city, ruled by their Jarl from a great timber hall. They are sailors, soldiers and fighters who settle quarrels with steel and keep their word. Mostly the Jarl's own axemen, shieldmaidens and the raiders of the longships, with many rune-callers, who fight with magic signs cut in wood and stone, and a few keepers of war beasts, such as a snow bear and an elk. They are tough, brave and blunt, and loud when they feast. Something happens because of which the Northern Jarldom is more grateful than usual for every quest we do in its region. At least one quest there is sure to be on our board.",
+"pick": "",
+"own": "",
+"thing": "northern jarldom",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in the region of the Northern Jarldom earn us much extra favour with it for three weeks; at least one is on our board",
+"does": [
+{
+"t": "region_favour",
+"f": "northern jarldom"
+}
+],
+"n": 17
+},
+{
+"kind": "drawn",
+"cat": "Work in a faction's region counts more",
+"row": "Work in a faction's region counts more",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Western Kingdom: An old kingdom of western humans, with castles, knights and noble houses. The King rules from the royal castle, with a court that loves fine clothes, good manners and long talks. Mostly knights, court mages in velvet, and common soldiers with bows and halberds, with some courtiers, who fight with duels and poison, and a few royal hunters with boars and falcons. They do everything formally, by royal decree and under seal, and are proud of their rank. Something happens because of which the Western Kingdom is more grateful than usual for every quest we do in its region. At least one quest there is sure to be on our board.",
+"pick": "",
+"own": "",
+"thing": "western kingdom",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in the region of the Western Kingdom earn us extra favour with it this week; at least one is on our board",
+"does": [
+{
+"t": "region_favour",
+"f": "western kingdom"
+}
+],
+"n": 18
+},
+{
+"kind": "drawn",
+"cat": "Work in a faction's region counts more",
+"row": "Work in a faction's region counts more",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Western Kingdom: An old kingdom of western humans, with castles, knights and noble houses. The King rules from the royal castle, with a court that loves fine clothes, good manners and long talks. Mostly knights, court mages in velvet, and common soldiers with bows and halberds, with some courtiers, who fight with duels and poison, and a few royal hunters with boars and falcons. They do everything formally, by royal decree and under seal, and are proud of their rank. Something happens because of which the Western Kingdom is more grateful than usual for every quest we do in its region. At least one quest there is sure to be on our board.",
+"pick": "",
+"own": "",
+"thing": "western kingdom",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in the region of the Western Kingdom earn us much extra favour with it for two weeks; at least one is on our board",
+"does": [
+{
+"t": "region_favour",
+"f": "western kingdom"
+}
+],
+"n": 19
+},
+{
+"kind": "drawn",
+"cat": "Work in a faction's region counts more",
+"row": "Work in a faction's region counts more",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Western Kingdom: An old kingdom of western humans, with castles, knights and noble houses. The King rules from the royal castle, with a court that loves fine clothes, good manners and long talks. Mostly knights, court mages in velvet, and common soldiers with bows and halberds, with some courtiers, who fight with duels and poison, and a few royal hunters with boars and falcons. They do everything formally, by royal decree and under seal, and are proud of their rank. Something happens because of which the Western Kingdom is more grateful than usual for every quest we do in its region. At least one quest there is sure to be on our board.",
+"pick": "",
+"own": "",
+"thing": "western kingdom",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in the region of the Western Kingdom earn us much extra favour with it for three weeks; at least one is on our board",
+"does": [
+{
+"t": "region_favour",
+"f": "western kingdom"
+}
+],
+"n": 20
+},
+{
+"kind": "drawn",
+"cat": "Work in a faction's region counts more",
+"row": "Work in a faction's region counts more",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Eastern Empire: A vast and very old empire of eastern humans, ruled by the Empress from the imperial palace. Its court is full of scholars, physicians and mages, and nothing happens there without a letter. Mostly drilled palace guards and court sorcerers with fans, brushes, mirrors and lanterns, with alchemists and physicians who fight with needles, poisons and rockets, a few masked spies and killers, and a few masters of bare-handed fighting. They are calm, clever and very polite, even when they are threatening you. Something happens because of which the Eastern Empire is more grateful than usual for every quest we do in its region. At least one quest there is sure to be on our board.",
+"pick": "",
+"own": "",
+"thing": "eastern empire",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in the region of the Eastern Empire earn us extra favour with it this week; at least one is on our board",
+"does": [
+{
+"t": "region_favour",
+"f": "eastern empire"
+}
+],
+"n": 21
+},
+{
+"kind": "drawn",
+"cat": "Work in a faction's region counts more",
+"row": "Work in a faction's region counts more",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Eastern Empire: A vast and very old empire of eastern humans, ruled by the Empress from the imperial palace. Its court is full of scholars, physicians and mages, and nothing happens there without a letter. Mostly drilled palace guards and court sorcerers with fans, brushes, mirrors and lanterns, with alchemists and physicians who fight with needles, poisons and rockets, a few masked spies and killers, and a few masters of bare-handed fighting. They are calm, clever and very polite, even when they are threatening you. Something happens because of which the Eastern Empire is more grateful than usual for every quest we do in its region. At least one quest there is sure to be on our board.",
+"pick": "",
+"own": "",
+"thing": "eastern empire",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in the region of the Eastern Empire earn us much extra favour with it for two weeks; at least one is on our board",
+"does": [
+{
+"t": "region_favour",
+"f": "eastern empire"
+}
+],
+"n": 22
+},
+{
+"kind": "drawn",
+"cat": "Work in a faction's region counts more",
+"row": "Work in a faction's region counts more",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Eastern Empire: A vast and very old empire of eastern humans, ruled by the Empress from the imperial palace. Its court is full of scholars, physicians and mages, and nothing happens there without a letter. Mostly drilled palace guards and court sorcerers with fans, brushes, mirrors and lanterns, with alchemists and physicians who fight with needles, poisons and rockets, a few masked spies and killers, and a few masters of bare-handed fighting. They are calm, clever and very polite, even when they are threatening you. Something happens because of which the Eastern Empire is more grateful than usual for every quest we do in its region. At least one quest there is sure to be on our board.",
+"pick": "",
+"own": "",
+"thing": "eastern empire",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in the region of the Eastern Empire earn us much extra favour with it for three weeks; at least one is on our board",
+"does": [
+{
+"t": "region_favour",
+"f": "eastern empire"
+}
+],
+"n": 23
+},
+{
+"kind": "drawn",
+"cat": "Work in a faction's region counts more",
+"row": "Work in a faction's region counts more",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Southern Isles: Southern humans from sunny island cities with busy harbours, big markets and bigger feasts, ruled by the Prince of the Isles from the largest port. Mostly ship crews with cutlasses and pistols, sea witches who call the tide and the storm, and the Prince's guard in shining gold, with some reef hunters, who hunt whales and sharks with harpoons, and a few makers of fire pots. They are traders who talk like pirates: loud, cheerful and generous, and quick to draw a blade. Something happens because of which the Southern Isles are more grateful than usual for every quest we do in their region. At least one quest there is sure to be on our board.",
+"pick": "",
+"own": "",
+"thing": "southern isles",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in the region of the Southern Isles earn us extra favour with them this week; at least one is on our board",
+"does": [
+{
+"t": "region_favour",
+"f": "southern isles"
+}
+],
+"n": 24
+},
+{
+"kind": "drawn",
+"cat": "Work in a faction's region counts more",
+"row": "Work in a faction's region counts more",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Southern Isles: Southern humans from sunny island cities with busy harbours, big markets and bigger feasts, ruled by the Prince of the Isles from the largest port. Mostly ship crews with cutlasses and pistols, sea witches who call the tide and the storm, and the Prince's guard in shining gold, with some reef hunters, who hunt whales and sharks with harpoons, and a few makers of fire pots. They are traders who talk like pirates: loud, cheerful and generous, and quick to draw a blade. Something happens because of which the Southern Isles are more grateful than usual for every quest we do in their region. At least one quest there is sure to be on our board.",
+"pick": "",
+"own": "",
+"thing": "southern isles",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in the region of the Southern Isles earn us much extra favour with them for two weeks; at least one is on our board",
+"does": [
+{
+"t": "region_favour",
+"f": "southern isles"
+}
+],
+"n": 25
+},
+{
+"kind": "drawn",
+"cat": "All quests come from one faction",
+"row": "All quests come from one faction",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Wolfkin Tribes: Tribes of wolfkin, people with the ears, tail and often the whole head of a wolf, who follow the hunt through the deep forest and move camp with the seasons. Many are bone witches, who curse, heal and wake old bones, and the rest are mostly warriors and hunters, with a few hawk-masters, who send trained hawks and owls at their enemies, and a few outcasts and runaways who raid with them. The Chieftain leads because nobody hunts better. They say little, live and fight as one pack, and trust only those who have bled beside them. Something happens because of which every quest on our board this week comes from the Wolfkin Tribes.",
+"pick": "",
+"own": "",
+"thing": "wolfkin tribes",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "every quest on our board this week comes from the Wolfkin Tribes",
+"does": [
+{
+"t": "faction_quests",
+"f": "wolfkin tribes"
+}
+],
+"n": 26
+},
+{
+"kind": "drawn",
+"cat": "All quests come from one faction",
+"row": "All quests come from one faction",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Catfolk Bazaar: A huge market at a desert oasis, run by the catfolk: people with the ears, tail and often the whole head of a cat. Caravans stop there, and anything can be bought. Mostly quick knife fighters and guards in silks and gold, with poisoners, dancers, fortune-tellers and sellers of charms and djinn lamps, and a few spies and fences, who deal in stolen goods. The Bazaar Master takes a cut of every deal and knows every secret in it. They are sly and friendly, work after dark, and never say the whole thing out loud. Something happens because of which every quest on our board this week comes from the Catfolk Bazaar.",
+"pick": "",
+"own": "",
+"thing": "catfolk bazaar",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "every quest on our board this week comes from the Catfolk Bazaar",
+"does": [
+{
+"t": "faction_quests",
+"f": "catfolk bazaar"
+}
+],
+"n": 27
+},
+{
+"kind": "drawn",
+"cat": "All quests come from one faction",
+"row": "All quests come from one faction",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Orc Horde: Orc warbands that raid and roam under one Warchief, who keeps the title by winning. Their home is a war camp that is always on the move. Mostly raiders in black iron and red war paint, with many slave-catchers with nets, chains and cages, and some blood-shamans, who cast spells with blood, and war-drummers. They make villages pay tribute, sell what they take, people included, and respect anybody who fights well. They are crude, loud and all business. Something happens because of which every quest on our board this week comes from the Orc Horde.",
+"pick": "",
+"own": "",
+"thing": "orc horde",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "every quest on our board this week comes from the Orc Horde",
+"does": [
+{
+"t": "faction_quests",
+"f": "orc horde"
+}
+],
+"n": 28
+},
+{
+"kind": "drawn",
+"cat": "All quests come from one faction",
+"row": "All quests come from one faction",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Northern Jarldom: Northern humans from a cold mountain city, ruled by their Jarl from a great timber hall. They are sailors, soldiers and fighters who settle quarrels with steel and keep their word. Mostly the Jarl's own axemen, shieldmaidens and the raiders of the longships, with many rune-callers, who fight with magic signs cut in wood and stone, and a few keepers of war beasts, such as a snow bear and an elk. They are tough, brave and blunt, and loud when they feast. Something happens because of which every quest on our board this week comes from the Northern Jarldom.",
+"pick": "",
+"own": "",
+"thing": "northern jarldom",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "every quest on our board this week comes from the Northern Jarldom",
+"does": [
+{
+"t": "faction_quests",
+"f": "northern jarldom"
+}
+],
+"n": 29
+},
+{
+"kind": "drawn",
+"cat": "All quests come from one faction",
+"row": "All quests come from one faction",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Western Kingdom: An old kingdom of western humans, with castles, knights and noble houses. The King rules from the royal castle, with a court that loves fine clothes, good manners and long talks. Mostly knights, court mages in velvet, and common soldiers with bows and halberds, with some courtiers, who fight with duels and poison, and a few royal hunters with boars and falcons. They do everything formally, by royal decree and under seal, and are proud of their rank. Something happens because of which every quest on our board this week comes from the Western Kingdom.",
+"pick": "",
+"own": "",
+"thing": "western kingdom",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "every quest on our board this week comes from the Western Kingdom",
+"does": [
+{
+"t": "faction_quests",
+"f": "western kingdom"
+}
+],
+"n": 30
+},
+{
+"kind": "drawn",
+"cat": "All quests come from one faction",
+"row": "All quests come from one faction",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Eastern Empire: A vast and very old empire of eastern humans, ruled by the Empress from the imperial palace. Its court is full of scholars, physicians and mages, and nothing happens there without a letter. Mostly drilled palace guards and court sorcerers with fans, brushes, mirrors and lanterns, with alchemists and physicians who fight with needles, poisons and rockets, a few masked spies and killers, and a few masters of bare-handed fighting. They are calm, clever and very polite, even when they are threatening you. Something happens because of which every quest on our board this week comes from the Eastern Empire.",
+"pick": "",
+"own": "",
+"thing": "eastern empire",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "every quest on our board this week comes from the Eastern Empire",
+"does": [
+{
+"t": "faction_quests",
+"f": "eastern empire"
+}
+],
+"n": 31
+},
+{
+"kind": "drawn",
+"cat": "All quests come from one faction",
+"row": "All quests come from one faction",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The Southern Isles: Southern humans from sunny island cities with busy harbours, big markets and bigger feasts, ruled by the Prince of the Isles from the largest port. Mostly ship crews with cutlasses and pistols, sea witches who call the tide and the storm, and the Prince's guard in shining gold, with some reef hunters, who hunt whales and sharks with harpoons, and a few makers of fire pots. They are traders who talk like pirates: loud, cheerful and generous, and quick to draw a blade. Something happens because of which every quest on our board this week comes from the Southern Isles.",
+"pick": "",
+"own": "",
+"thing": "southern isles",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "every quest on our board this week comes from the Southern Isles",
+"does": [
+{
+"t": "faction_quests",
+"f": "southern isles"
+}
+],
+"n": 32
+}
+]

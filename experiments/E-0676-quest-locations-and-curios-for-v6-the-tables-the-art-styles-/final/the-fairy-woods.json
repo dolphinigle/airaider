@@ -188,30 +188,7 @@
     "before": "a flat, round tree stump, as high as a person's waist, with a small iron treasure box with a golden lock on top of it. Hundreds of fine silver threads run over the box and down to dozens of tiny wooden pegs, which are stuck into the bark all around, and tie it down tightly.",
     "after": "the same stump in the same place with nothing on its top but a loose tangle of silver threads, more loose threads hanging down its bark, and a few tiny pegs lying on it."
    },
-   "height": 0.7,
-   "sources": [
-    {
-     "type": "glint",
-     "x": 0.465,
-     "y": 0.217,
-     "w": 0.07,
-     "h": 0.14,
-     "color": "#ffd76a",
-     "strength": 1
-    }
-   ],
-   "hits": [
-    {
-     "skill": "Roguery",
-     "x": 0.46,
-     "y": 0.22
-    },
-    {
-     "skill": "Crafting",
-     "x": 0.4,
-     "y": 0.74
-    }
-   ]
+   "height": 0.7
   },
   {
    "name": "Man with a donkey's head",
@@ -237,7 +214,17 @@
     "Tavern under the roots"
    ],
    "after": "He sits on the log with his own handsome face again, laughing and feeling his ears.",
-   "classic": "person cursed into an animal"
+   "classic": "person cursed into an animal",
+   "other": {
+    "sex": "woman",
+    "name": "Woman with a donkey's head",
+    "concept": "A strong woman in a weaver's apron with the grey head of a donkey, sitting on a log and staring sadly at a carrot.",
+    "skills": [
+     "breaks the fairies' curse with a counter spell",
+     "knows the old rhyme that undoes this joke, and says it aloud"
+    ],
+    "after": "She sits on the log with her own beautiful face again, laughing and feeling her ears."
+   }
   },
   {
    "name": "Fairy key thief",
@@ -262,7 +249,17 @@
     "Hollow tree of keys",
     "Street of little doors"
    ],
-   "after": "She sits there sulking with her wrists in iron cuffs, her long string of keys wound around her from shoulders to waist."
+   "after": "She sits there sulking with her wrists in iron cuffs, her long string of keys wound around her from shoulders to waist.",
+   "other": {
+    "sex": "man",
+    "name": "Fairy key thief",
+    "concept": "A smug fairy man with brown moth wings, sitting on a thick root and threading stolen keys on a long string.",
+    "skills": [
+     "snaps a pair of iron cuffs around his wrists before he can blink",
+     "roars at him to hold out his hands for the cuffs"
+    ],
+    "after": "He sits there sulking with his wrists in iron cuffs, his long string of keys wound around him from shoulders to waist."
+   }
   },
   {
    "name": "Mushroom with golden dust",
@@ -319,20 +316,7 @@
     "before": "a big round wicker basket with two handles, as high as a person's waist, heaped high with hundreds of tiny silk shirts, dresses and trousers in all colours, none of them bigger than a hand, a few hanging over its rim.",
     "after": "the same basket in the same place, empty, so that one looks at its bare woven inside over the rim, with one tiny red and white striped sock hanging over the rim."
    },
-   "height": 0.65,
-   "sources": [],
-   "hits": [
-    {
-     "skill": "Tailoring",
-     "x": 0.5,
-     "y": 0.2
-    },
-    {
-     "skill": "Artistry",
-     "x": 0.7,
-     "y": 0.45
-    }
-   ]
+   "height": 0.65
   },
   {
    "name": "Beetles with a golden coach",

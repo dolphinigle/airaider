@@ -221,6 +221,16 @@
     "before": "a grown, athletic elf woman with long pointed ears, a blonde plait and a small bump on her forehead, in a green travelling jacket, brown trousers and bare feet, sitting on the edge of a plain white stone table with one foot drawn up on her knee. A small blank paper tag hangs on a string from her big toe, and she turns it in her fingers with a puzzled frown.",
     "after": "the same woman with the same face, plait and clothes, sitting on the edge of the same stone table, brown boots on both her feet now, laughing and waving the small paper tag on its string in her raised hand."
    },
+   "other": {
+    "sex": "man",
+    "name": "Man with toe tag",
+    "concept": "An elf man in travelling clothes, sitting barefoot on a stone table and puzzling over the name tag on his own toe.",
+    "skills": [
+     "treats the bump on his head, and he remembers who he is",
+     "reads the tag and tells him what a famous fighter he is"
+    ],
+    "after": "He sits on the table with his boots on, laughing and waving the name tag."
+   },
    "height": null
   },
   {
@@ -247,7 +257,17 @@
     "Coffin boat canal"
    ],
    "after": "He sits on the coffin wrapped in bandages like a mummy, arms and all, with only his sour face showing.",
-   "classic": "gravedigger; wrapped in bandages like a mummy"
+   "classic": "gravedigger; wrapped in bandages like a mummy",
+   "other": {
+    "sex": "woman",
+    "name": "Gravedigger with price tags",
+    "concept": "A sly gravedigger woman sitting on a coffin with two grey feet sticking out of it, tying a price tag to one big toe.",
+    "skills": [
+     "creeps up behind her with a roll of bandage and winds it around her",
+     "tells her that she looks very ill, and bandages her until she cannot move"
+    ],
+    "after": "She sits on the coffin wrapped in bandages like a mummy, arms and all, with only her sour face showing."
+   }
   },
   {
    "name": "Vat of blue fluid",

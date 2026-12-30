@@ -214,7 +214,17 @@
     "Hedge dancer lawn"
    ],
    "after": "She stands on the pedestal grinning and showing her muscles, her eyes clear and the broken collar at her feet.",
-   "classic": "mind-controlled fighter"
+   "classic": "mind-controlled fighter",
+   "other": {
+    "sex": "man",
+    "name": "Spellbound fighter",
+    "concept": "A strong orc man in armour standing on a stone pedestal as stiff as a statue, with blank purple eyes and a glowing collar.",
+    "skills": [
+     "cracks the collar open with a chisel",
+     "breaks the spell with a holy light, and the collar bursts"
+    ],
+    "after": "He stands on the pedestal grinning and showing his muscles, his eyes clear and the broken collar at his feet."
+   }
   },
   {
    "name": "Enchantress at a rose pole",
@@ -239,7 +249,17 @@
     "Rose tunnel",
     "Garden pavilion"
    ],
-   "after": "She stands tied to the pole like a climbing rose, green garden string wound around her from her shoulders to her knees, and pouts."
+   "after": "She stands tied to the pole like a climbing rose, green garden string wound around her from her shoulders to her knees, and pouts.",
+   "other": {
+    "sex": "man",
+    "name": "Enchanter at a rose pole",
+    "concept": "A vain elf man in black velvet with glowing purple eyes, hanging glowing thralls' collars on a tall rose pole like ripe fruit.",
+    "skills": [
+     "creeps up and throws a loop of garden string around him and the pole",
+     "asks him to pose at the pole as the fairest rose of all, and ties him to it"
+    ],
+    "after": "He stands tied to the pole like a climbing rose, green garden string wound around him from his shoulders to his knees, and pouts."
+   }
   },
   {
    "name": "Giant dream poppy",

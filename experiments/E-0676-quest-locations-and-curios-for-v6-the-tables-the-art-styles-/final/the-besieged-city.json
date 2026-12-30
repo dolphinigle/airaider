@@ -214,7 +214,17 @@
     "Homemade catapult roof"
    ],
    "after": "She sits on top of her low wall and laughs, her helmet pushed back and a travel bag on her shoulder.",
-   "classic": "last survivor behind a barricade"
+   "classic": "last survivor behind a barricade",
+   "other": {
+    "sex": "man",
+    "name": "Last defender",
+    "concept": "A catfolk man in a dented helmet, sitting behind a low wall of chairs and flour sacks, thin and tired but unbeaten.",
+    "skills": [
+     "cooks him the first hot meal in a month",
+     "tells him that he has held out for long enough, and that he is not alone now"
+    ],
+    "after": "He sits on top of his low wall and laughs, his helmet pushed back and a travel bag on his shoulder."
+   }
   },
   {
    "name": "Ladder captain",
@@ -239,7 +249,17 @@
     "Ladder-covered wall",
     "Siege camp"
    ],
-   "after": "She kneels there with her head and both wrists tied between the rungs of the ladder, her plume bent and her face sour."
+   "after": "She kneels there with her head and both wrists tied between the rungs of the ladder, her plume bent and her face sour.",
+   "other": {
+    "sex": "man",
+    "name": "Ladder captain",
+    "concept": "An orc man in an officer's blue coat and a plumed hat, kneeling on the ground and painting a short siege ladder.",
+    "skills": [
+     "creeps up and drops the ladder over his head and arms",
+     "orders him to test the rungs, and he sticks his own head through"
+    ],
+    "after": "He kneels there with his head and both wrists tied between the rungs of the ladder, his plume bent and his face sour."
+   }
   },
   {
    "name": "Firework maker's cabinet",

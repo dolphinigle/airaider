@@ -213,7 +213,17 @@
     "Timbered tunnel",
     "Listening room"
    ],
-   "after": "She sits there and laughs at herself, the plan rolled up under her arm and a pencil behind her ear."
+   "after": "She sits there and laughs at herself, the plan rolled up under her arm and a pencil behind her ear.",
+   "other": {
+    "sex": "man",
+    "name": "Embarrassed engineer",
+    "concept": "An elf man in an engineer's leather coat, sitting on a crate and blushing over a plan, for his tunnel runs in a circle.",
+    "skills": [
+     "finds the mistake in his plan and shows it to him",
+     "offers him better pay than the army, and a compass"
+    ],
+    "after": "He sits there and laughs at himself, the plan rolled up under his arm and a pencil behind his ear."
+   }
   },
   {
    "name": "Saboteur with a bomb",
@@ -239,7 +249,17 @@
     "Gunpowder cave"
    ],
    "after": "He is stuck in the basket like a folded chair, with only his feet, his roped hands and his sour face looking out.",
-   "classic": "saboteur"
+   "classic": "saboteur",
+   "other": {
+    "sex": "woman",
+    "name": "Saboteur with a bomb",
+    "concept": "A dragonkin woman dressed in black, sitting on the edge of a tall earth basket and tying a long fuse to a round black bomb.",
+    "skills": [
+     "roars so suddenly that she falls backwards into the basket",
+     "tips her backwards into the basket with one push"
+    ],
+    "after": "She is stuck in the basket like a folded chair, with only her feet, her roped hands and her sour face looking out."
+   }
   },
   {
    "name": "Block of blue clay",

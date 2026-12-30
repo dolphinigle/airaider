@@ -212,7 +212,17 @@
     "Giant mushroom forest",
     "Glowing brook"
    ],
-   "after": "She sits there with clear skin and a happy smile, her full herb basket on her back."
+   "after": "She sits there with clear skin and a happy smile, her full herb basket on her back.",
+   "other": {
+    "sex": "man",
+    "name": "Man with red spots",
+    "concept": "An elf man with a herb basket and bright red spots all over his face and arms, sitting on a small mushroom.",
+    "skills": [
+     "puts a cool ointment on his spots",
+     "mixes him a drink against mushroom poison"
+    ],
+    "after": "He sits there with clear skin and a happy smile, his full herb basket on his back."
+   }
   },
   {
    "name": "Witch in a hammock",
@@ -238,7 +248,17 @@
     "Under the giant cap"
    ],
    "after": "Only her cross face and her hat look out of the hammock, which is closed around her from her neck to her feet.",
-   "classic": "witch"
+   "classic": "witch",
+   "other": {
+    "sex": "man",
+    "name": "Warlock in a hammock",
+    "concept": "A human warlock in a pointed hat, who brews the goblins' magic drinks, asleep in a hammock between two posts.",
+    "skills": [
+     "sews the hammock shut around him before he wakes",
+     "folds the hammock over him and ties it up before he wakes"
+    ],
+    "after": "Only his cross face and his hat look out of the hammock, which is closed around him from his neck to his feet."
+   }
   },
   {
    "name": "Giant silver moth",

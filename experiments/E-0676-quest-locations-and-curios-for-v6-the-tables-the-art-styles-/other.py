@@ -125,6 +125,14 @@ def cut(i, old=None):   # stage.cut, and for a sheet of one row only 1a and 1b
     im = Image.open(PIC(f'raw/pics/{i}.png')).convert('RGBA'); a = np.asarray(im.split()[3]) > 60; W = im.width; c = a.sum(0); x = min(range(int(W * .35), int(W * .65)), key=lambda k: c[k])
     for k, (x0, x1) in zip('ab', ((0, x), (x, W))): q = im.crop((x0, 0, x1, im.height)); q.crop(q.split()[3].point(lambda v: 255 * (v > 60)).getbbox()).save(f'raw/cuts/{i}-1{k}.png')
     print(i, 'one row, pixels on the cut line:', int(c[x]))
+def splice(i, top, bottom):   # a sheet whose two rows came out right in two different drawings: the upper half of one, the lower half of the other; the present sheet goes to raw/pics/first/
+    import numpy as np; from PIL import Image
+    A, B = (Image.open(x).convert('RGBA') for x in (top, bottom)); assert A.size == B.size, (A.size, B.size); W, H = A.size
+    def gap(im): r = (np.asarray(im.split()[3]) > 60).sum(1); m = min(range(int(H * .38), int(H * .62)), key=lambda y: (r[y], abs(y - H // 2))); assert r[m] == 0, r[m]; return m
+    a, b = gap(A), gap(B); s = Image.new('RGBA', (W, a + H - b)); s.paste(A.crop((0, 0, W, a)), (0, 0)); s.paste(B.crop((0, b, W, H)), (0, a)); n = 1
+    while os.path.exists(f'raw/pics/first/{i}-{n}.png'): n += 1
+    if os.path.exists(f'raw/pics/{i}.png'): shutil.move(f'raw/pics/{i}.png', f'raw/pics/first/{i}-{n}.png')
+    s.save(f'raw/pics/{i}.png'); print(i, 'spliced', s.size)
 def look(I):   # Haiku's look (watch.py's question, twice before it is a fault), a free description, every person's age (pictures 1a to 2b), a clear background -> raw/play/check/other.json, saved after each sheet
     import watch as W, artprompt as AP, set1; from PIL import Image; from pic import PIC
     W.X.sheet_of = lambda p: p; W.stage.cut = cut; os.makedirs('raw/play/check', exist_ok=True); f = 'raw/play/check/other.json'; S = json.load(open(f)) if os.path.exists(f) else {}; L = threading.Lock(); C = TX(int(os.environ.get('SLOTS', 8)))

@@ -215,7 +215,17 @@
     "Thorn stair tower"
    ],
    "after": "She sits there wide awake with a huge grin, her sword raised high.",
-   "classic": "enchanted sleeper"
+   "classic": "enchanted sleeper",
+   "other": {
+    "sex": "man",
+    "name": "Sleeping prince",
+    "concept": "An elf prince in shining armour, asleep in a tall chair with his sword on his knees, roses growing around his feet.",
+    "skills": [
+     "breaks the sleeping curse with holy light",
+     "holds a bottle of strong smelling salts under his nose"
+    ],
+    "after": "He sits there wide awake with a huge grin, his sword raised high."
+   }
   },
   {
    "name": "Thief in slippers",
@@ -246,6 +256,16 @@
     "title": "An orc man on a sack, with a king's nightcap.",
     "before": "a grown, heavy orc man with green skin, two short tusks and a bald head, in a black shirt, dark trousers and soft grey felt slippers, sitting on a full, lumpy brown sack out of which a silver candlestick sticks. Delighted, he pulls a king's very long, purple velvet nightcap with a golden tassel onto his head with both hands.",
     "after": "the same man with the same clothes and slippers, sitting on the same full sack and pouting, the long purple nightcap pulled down over his eyes to his nose, his wrists tied together in front of him with a golden curtain cord."
+   },
+   "other": {
+    "sex": "woman",
+    "name": "Thief in slippers",
+    "concept": "An orc woman, a thief in soft felt slippers, sitting on a full sack and trying on a king's long nightcap.",
+    "skills": [
+     "creeps up and pulls the nightcap down over her eyes",
+     "calls out like the king himself, and she gives up in fright"
+    ],
+    "after": "She sits on the sack and pouts, the nightcap pulled down over her eyes and her wrists tied with a curtain cord."
    },
    "height": null
   },

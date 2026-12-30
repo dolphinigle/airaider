@@ -155,7 +155,17 @@
     "White crater plain",
     "Moon hares' village"
    ],
-   "after": "Only a stump is left of the little tree, and he sits on it laughing, the axe over his shoulder."
+   "after": "Only a stump is left of the little tree, and he sits on it laughing, the axe over his shoulder.",
+   "other": {
+    "sex": "woman",
+    "name": "Moon woodcutter",
+    "concept": "An exhausted, strong woman with an axe, looking to the squad for help beside a little golden tree whose cuts close again at once.",
+    "skills": [
+     "finds the one root that always heals the tree, and cuts it",
+     "breaks the spell on the tree"
+    ],
+    "after": "Only a stump is left of the little tree, and she sits on it laughing, the axe over her shoulder."
+   }
   },
   {
    "name": "Spy with a telescope",
@@ -181,7 +191,17 @@
     "Corridor of moon windows"
    ],
    "after": "She sits tied to the chair, her hands behind it, her own notebook stuck in her sour mouth.",
-   "classic": "spy; tied to a chair"
+   "classic": "spy; tied to a chair",
+   "other": {
+    "sex": "man",
+    "name": "Spy with a telescope",
+    "concept": "A court spy, a man in silver silk on a jade chair, looking down at the earth through a long telescope and writing everything down.",
+    "skills": [
+     "creeps up and ties him to the chair",
+     "tells him that the Empress wants him to sit quite still, and ties him up"
+    ],
+    "after": "He sits tied to the chair, his hands behind it, his own notebook stuck in his sour mouth."
+   }
   },
   {
    "name": "Giant moon cakes",

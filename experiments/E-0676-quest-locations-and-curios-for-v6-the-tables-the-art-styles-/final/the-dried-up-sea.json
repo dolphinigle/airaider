@@ -221,6 +221,16 @@
     "before": "a grown, athletic wolfkin woman with a woman's face, grey wolf ears, a bushy grey tail and short, wild grey hair, brass goggles over her eyes, in a sand-coloured jacket, baggy trousers and boots, sitting on the edge of a small wooden sailing ship on three wheels. Its fourth wheel lies broken in her hands, the ship leans to that corner, and its white sail hangs down limply. She looks worried.",
     "after": "the same woman with the same face, hair and clothes, her goggles pushed up on her forehead, standing on the same small ship, which stands level on four whole wheels with its white sail pulled up tight. She laughs and waves a packed travel bag over her head."
    },
+   "other": {
+    "sex": "man",
+    "name": "Sand sailor",
+    "concept": "A wolfkin man in goggles, sitting on his little ship on wheels, its broken wheel in his hands and its sail hanging down.",
+    "skills": [
+     "mends the broken wheel with new spokes",
+     "has the whole squad help him mend the wheel, and wins him over"
+    ],
+    "after": "He stands on his mended little ship with his goggles pushed up, laughing and waving a packed travel bag."
+   },
    "height": null
   },
   {
@@ -247,7 +257,17 @@
     "Camp under a ship"
    ],
    "after": "He sits chained to the boulder by his waist and both wrists, the cork of his bottle stuck on the tip of his nose.",
-   "classic": "chained to a boulder"
+   "classic": "chained to a boulder",
+   "other": {
+    "sex": "woman",
+    "name": "Water poisoner",
+    "concept": "A sly woman in fine silk robes beside a boulder, tipping a bottle with a skull on it into a barrel of drinking water.",
+    "skills": [
+     "creeps around the boulder and snaps a chain on her from behind",
+     "pretends to buy her poison, and chains her while she counts the coins"
+    ],
+    "after": "She sits chained to the boulder by her waist and both wrists, the cork of her bottle stuck on the tip of her nose."
+   }
   },
   {
    "name": "Glowing whale rib",

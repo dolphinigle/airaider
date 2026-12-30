@@ -213,7 +213,17 @@
     "Cold sword forge",
     "Pilgrims' resting place"
    ],
-   "after": "He stands beside the heap of rusty swords and grins, one shining sword on his shoulder."
+   "after": "He stands beside the heap of rusty swords and grins, one shining sword on his shoulder.",
+   "other": {
+    "sex": "woman",
+    "name": "Buried sword polisher",
+    "concept": "A wolfkin woman with an oil can, buried up to her chest under a heap of rusty swords, stretching out one hand for help.",
+    "skills": [
+     "has everyone lift the swords off her, and she wants to stay with such people",
+     "frees her, and promises that she will only ever have to polish one sword"
+    ],
+    "after": "She stands beside the heap of rusty swords and grins, one shining sword on her shoulder."
+   }
   },
   {
    "name": "Holy sword seller",
@@ -239,7 +249,17 @@
     "Gate of crossed swords"
    ],
    "after": "He stands locked in the pillory by his neck and both wrists, with a very sour face, his swords in a heap at his feet.",
-   "classic": "pillory"
+   "classic": "pillory",
+   "other": {
+    "sex": "woman",
+    "name": "Holy sword seller",
+    "concept": "A grinning elf woman beside an old wooden pillory, which she has hung full of stolen holy swords with price tags.",
+    "skills": [
+     "creeps up and shuts the pillory over her neck and hands",
+     "asks for the sword at the very back, and shuts the pillory when she reaches through"
+    ],
+    "after": "She stands locked in the pillory by her neck and both wrists, with a very sour face, her swords in a heap at her feet."
+   }
   },
   {
    "name": "Giant's sword point",

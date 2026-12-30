@@ -31,7 +31,7 @@ The design of every event: what writes its words, how one is valued against the 
 **Every event is one of four kinds** (the designer, 2026-12-28: "each event has three catgoeries: MUST, QUEUED, and RANDOM"; "minor events does not apply"). For v6; the final list says it in the field `slot` (E-0553 `slots.py`). At the start of each week the game goes down this list and stops at the first line that gives something:
 
 1. **MUST: everything due this week is shown, and nothing else.** Two at once are both shown, side by side and equally large, and every MUST story carries a red BREAKING stamp, also alone (points 3511, 3519). They never wait. Raiders are coming, the raid hit us, a faction comes to collect, a captive or thrall escapes.
-2. **QUEUED: the first in the queue is shown, one a week.** The rest wait. A building opens, the Embassy opens, a new Prestige tier, a faction's first times (favour, blueprint, recruit, gift), a faction may start raiding us, everything about a conflict or an alliance between factions (brewing, start, end), and the first time ever for each epithet.
+2. **QUEUED: the first in the queue is shown, one a week.** The rest wait. A building opens, the Embassy opens, a new Prestige tier, a faction's first times (favour, blueprint, recruit, gift), a faction may start raiding us, everything about a conflict or an alliance between factions (brewing, start, end), the first time ever for each epithet, and a couple's child: pregnancy, birth and return ([family.md](family.md)).
 3. **RANDOM: only now is the roll made** (its chance and shares: "The values" above). Most events are these: 6,103 of the list. After the star and the side, every event whose trigger is met is equally likely, except that outliers carry a lower weight in the event table: goods, gained or lost, come to 25% of the good (bad) events of every star, and the other outliers are kept to their limits ("Planning new events" below). No reward is rolled (D-1103 point 3984; the limits: point 3979).
 
 **MINOR news stands outside this:** as many a week as happen, in the newspaper's left column ("The small news" in Part 2).
@@ -293,6 +293,10 @@ A good trigger is **visible**: the unit's card already shows it, a chip or a fac
 #### Life events, weddings among them
 
 The relationships system (D-1123) already makes the milestones: engaged, the wedding's week, divorced, kin born into chains. They post as notices today ("the wedding the headline"). Under this design they are caused events, outside the roll, priced like the rest. A wedding is a Morale event (0 WP); a gift with it (the company's feast, a +x% week) is priced by part 2. They need their cast (the two units), their location (sprites on location, below) and their AI flavor line.
+
+#### Pregnancy, birth, the child's return, and the player's wedding (v6, points 3998, 4001)
+
+**The core document: [family.md](family.md).** QUEUED events, set off by the count of weeks, never by the roll: 81 for a pregnancy (father's people × mother's people), 18 for a birth, 9 for the first birthday (the child is sent to their own people's land), 18 for the return as a grown merc of 20; and 81 for the player's own wedding. **Kin never have romance: no event that makes lovers or needs a couple is cast with two people who are kin, and never with the avatar.**
 
 ---
 

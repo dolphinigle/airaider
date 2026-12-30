@@ -155,7 +155,17 @@
     "Wall builders' camp",
     "Crumbled stretch"
    ],
-   "after": "She sits on the bricks and laughs, the trowel in her belt like a sword and the plan torn in two."
+   "after": "She sits on the bricks and laughs, the trowel in her belt like a sword and the plan torn in two.",
+   "other": {
+    "sex": "man",
+    "name": "Tired wall builder",
+    "concept": "A strong orc man sitting worn out on a stack of bricks, holding up an endless building plan to the squad with a pleading look.",
+    "skills": [
+     "lays his last row of bricks together with him",
+     "promises him work that is finished some day"
+    ],
+    "after": "He sits on the bricks and laughs, the trowel in his belt like a sword and the plan torn in two."
+   }
   },
   {
    "name": "Imperial messenger",
@@ -181,7 +191,17 @@
     "Endless wall top"
    ],
    "after": "He sits on the milestone wound up in the silk letter like a parcel, his hands bound and a red cord around him, looking sour.",
-   "classic": "enemy messenger"
+   "classic": "enemy messenger",
+   "other": {
+    "sex": "woman",
+    "name": "Imperial messenger",
+    "concept": "A woman messenger in yellow with feathers on her cap, sitting on a milestone and secretly reading the Empress's letter, a very long silk scroll.",
+    "skills": [
+     "creeps up and winds her up in the letter",
+     "roars that reading it is treason, and she lets herself be tied up"
+    ],
+    "after": "She sits on the milestone wound up in the silk letter like a parcel, her hands bound and a red cord around her, looking sour."
+   }
   },
   {
    "name": "Painted gold bricks",

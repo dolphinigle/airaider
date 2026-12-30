@@ -220,7 +220,17 @@
     "Rotting trunk end"
    ],
    "after": "She sits by the fire with a big smile, the sceptre over her shoulder and a packed bag beside her.",
-   "classic": "exiled noble"
+   "classic": "exiled noble",
+   "other": {
+    "sex": "man",
+    "name": "Exiled elf lord",
+    "concept": "An elf lord in a torn court coat by a small fire, roasting a mushroom on his silver sceptre and waving to the squad.",
+    "skills": [
+     "cooks him the first proper dinner since he was banished",
+     "tells him that the company does not care what he was banished for"
+    ],
+    "after": "He sits by the fire with a big smile, the sceptre over his shoulder and a packed bag beside him."
+   }
   },
   {
    "name": "Bark picture thief",
@@ -245,7 +255,17 @@
     "Knothole square",
     "Wall of round beds"
    ],
-   "after": "She stands there rolled up in the painted bark with a rope around it, only her cross face and her boots showing."
+   "after": "She stands there rolled up in the painted bark with a rope around it, only her cross face and her boots showing.",
+   "other": {
+    "sex": "man",
+    "name": "Bark picture thief",
+    "concept": "A dragonkin man in dark leathers, peeling a sheet of old painted bark as big as a carpet off a carved post.",
+    "skills": [
+     "grabs the other end of the bark and rolls him up in it",
+     "sneaks up from behind and rolls him up in the bark"
+    ],
+    "after": "He stands there rolled up in the painted bark with a rope around it, only his cross face and his boots showing."
+   }
   },
   {
    "name": "Giant leaf of silver",

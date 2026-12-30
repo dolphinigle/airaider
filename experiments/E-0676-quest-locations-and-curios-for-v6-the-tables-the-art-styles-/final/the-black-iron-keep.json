@@ -219,6 +219,16 @@
     "before": "a huge, muscular, grown green-skinned orc man with short tusks and a black topknot, in a gladiator's brown leather harness with one shoulder plate, a leather kilt and sandals. He is squeezed into a round standing cage of black iron bars, much too small for him, so that he has to crouch with bent knees and bowed head, his elbows sticking out between the bars, looking glum. The cage door is shut with a padlock.",
     "after": "the same man with the same face, topknot and harness, standing at full height in front of the same round cage and stretching his back with a happy grin, both fists pressed to his hips. The cage door behind him hangs open, the cage is empty, and the padlock lies on the ground."
    },
+   "other": {
+    "sex": "woman",
+    "name": "Gladiator in a cage",
+    "concept": "A tall, strong orc woman in a gladiator's leather top and skirt, squeezed into a round standing iron cage, much too small for her.",
+    "skills": [
+     "picks the lock",
+     "strikes the lock off"
+    ],
+    "after": "The cage door hangs open, and she stands in front of it, stretching her back with a happy grin."
+   },
    "height": null
   },
   {
@@ -245,7 +255,17 @@
     "Demon barracks"
    ],
    "after": "He sits in the armchair with a sour face, pink wool wound around his wrists, an iron ball chained to his foot.",
-   "classic": "torturer off duty; ball and chain"
+   "classic": "torturer off duty; ball and chain",
+   "other": {
+    "sex": "woman",
+    "name": "Torturer off duty",
+    "concept": "A strong red demon woman in a torturer's black hood and leather apron, knitting a pink sock in her armchair, her whips and red-hot pincers hanging beside her.",
+    "skills": [
+     "helps her wind her wool, around her own wrists",
+     "roars at her to hold out her hands"
+    ],
+    "after": "She sits in the armchair with a sour face, pink wool wound around her wrists, an iron ball chained to her foot."
+   }
   },
   {
    "name": "Basket of blue coals",

@@ -221,7 +221,17 @@
     "Minstrels' room",
     "Great chandelier hall"
    ],
-   "after": "He sits on the edge of his stool with a wide grin, keeping four knives in the air."
+   "after": "He sits on the edge of his stool with a wide grin, keeping four knives in the air.",
+   "other": {
+    "sex": "woman",
+    "name": "Tired jester",
+    "concept": "A catfolk woman in a jester's suit with bells, slumped on a stool with her juggling knives, after a hundred nights without a break.",
+    "skills": [
+     "plays the fool for the ghosts in her place, so that she can leave",
+     "offers her real pay instead of ghosts' applause"
+    ],
+    "after": "She sits on the edge of her stool with a wide grin, keeping four knives in the air."
+   }
   },
   {
    "name": "Silver spoon thief",
@@ -246,7 +256,17 @@
     "Servants' hall",
     "Great roasting kitchen"
    ],
-   "after": "She sulks on the basket, tied up in a long string of white aprons from her shoulders to her knees, the spoons on the ground."
+   "after": "She sulks on the basket, tied up in a long string of white aprons from her shoulders to her knees, the spoons on the ground.",
+   "other": {
+    "sex": "man",
+    "name": "Silver spoon thief",
+    "concept": "A dragonkin man in a stolen apron, sitting on a laundry basket of clean white aprons and stuffing silver spoons into his sleeves.",
+    "skills": [
+     "knots the aprons together and winds them around him",
+     "makes the aprons fly up and tie themselves around him"
+    ],
+    "after": "He sulks on the basket, tied up in a long string of white aprons from his shoulders to his knees, the spoons on the ground."
+   }
   },
   {
    "name": "Unicorn hair tapestry",

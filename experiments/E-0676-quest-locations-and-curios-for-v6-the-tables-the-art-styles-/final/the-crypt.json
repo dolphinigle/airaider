@@ -219,6 +219,16 @@
     "before": "a grown, strong, tall dragonkin man with a horned dragon's head, bronze scales all over and a thick scaled tail, in a white priest's robe with a golden sash, a big closed holy book under one arm. He is caught in the middle of a hiccup: shoulders jerked up, one hand over his mouth, eyes wide, his face red with shame.",
     "after": "the same man with the same face, horns and robe, standing tall and straight, holding his holy book up in one hand, the other hand on his heart, with a calm, relieved smile."
    },
+   "other": {
+    "sex": "woman",
+    "name": "Priestess with hiccups",
+    "concept": "A tall dragonkin woman in a white robe with a holy book, who gets the hiccups in the middle of every prayer.",
+    "skills": [
+     "cures the hiccups with one sudden, terrible roar",
+     "gives her a spoonful of sugar with vinegar"
+    ],
+    "after": "She stands tall with her holy book raised, one hand on her heart and a relieved smile."
+   },
    "height": null
   },
   {
@@ -244,7 +254,17 @@
     "Coffin chamber",
     "Shroud room"
    ],
-   "after": "He is wide awake and very cross, strapped into the coffin with his wrists tied together, his skull staff broken in two."
+   "after": "He is wide awake and very cross, strapped into the coffin with his wrists tied together, his skull staff broken in two.",
+   "other": {
+    "sex": "woman",
+    "name": "Necromancer in a coffin",
+    "concept": "An elf woman, a necromancer in a black robe and a nightcap, napping in an open coffin and hugging her glowing green skull staff.",
+    "skills": [
+     "creeps up and buckles three straps around her and her coffin",
+     "lets her sniff sleeping drops and straps her into her coffin"
+    ],
+    "after": "She is wide awake and very cross, strapped into the coffin with her wrists tied together, her skull staff broken in two."
+   }
   },
   {
    "name": "Silver cobwebs",

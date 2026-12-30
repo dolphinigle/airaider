@@ -1,0 +1,877 @@
+[
+{
+"kind": "drawn",
+"cat": "A need met free",
+"row": "A need met free",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "The need is hygiene (what they wash with). Something happens because of which it costs us nothing for all our mercs.",
+"pick": "",
+"own": "",
+"thing": "hygiene",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the hygiene of all our mercs costs nothing this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "hygiene",
+"is": "free"
+}
+],
+"n": 1
+},
+{
+"kind": "drawn",
+"cat": "A need met free",
+"row": "A need met free",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "The need is clothing (clothes). Something happens because of which it costs us nothing for all our mercs.",
+"pick": "",
+"own": "",
+"thing": "clothing",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the clothing of all our mercs costs nothing this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "clothing",
+"is": "free"
+}
+],
+"n": 2
+},
+{
+"kind": "drawn",
+"cat": "A need met free",
+"row": "A need met free",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "The need is leisure (what they play, smoke and listen to after work). Something happens because of which it costs us nothing for all our mercs.",
+"pick": "",
+"own": "",
+"thing": "leisure",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the leisure of all our mercs costs nothing this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "leisure",
+"is": "free"
+}
+],
+"n": 3
+},
+{
+"kind": "drawn",
+"cat": "A need met free",
+"row": "A need met free",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "The need is medicine (medicine). Something happens because of which it costs us nothing for all our mercs.",
+"pick": "",
+"own": "",
+"thing": "medicine",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the medicine of all our mercs costs nothing this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "free"
+}
+],
+"n": 4
+},
+{
+"kind": "drawn",
+"cat": "A need met free",
+"row": "A need met free",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "The need is hygiene (what they wash with). Something happens because of which it costs us nothing for all our mercs.",
+"pick": "",
+"own": "",
+"thing": "hygiene",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the hygiene of all our mercs costs nothing for two weeks",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "hygiene",
+"is": "free"
+}
+],
+"n": 5
+},
+{
+"kind": "drawn",
+"cat": "A need met free",
+"row": "A need met free",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "The need is clothing (clothes). Something happens because of which it costs us nothing for all our mercs.",
+"pick": "",
+"own": "",
+"thing": "clothing",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the clothing of all our mercs costs nothing for two weeks",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "clothing",
+"is": "free"
+}
+],
+"n": 6
+},
+{
+"kind": "drawn",
+"cat": "A need met free",
+"row": "A need met free",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "The need is leisure (what they play, smoke and listen to after work). Something happens because of which it costs us nothing for all our mercs.",
+"pick": "",
+"own": "",
+"thing": "leisure",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the leisure of all our mercs costs nothing for two weeks",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "leisure",
+"is": "free"
+}
+],
+"n": 7
+},
+{
+"kind": "drawn",
+"cat": "A need met free",
+"row": "A need met free",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "The need is quarters (what makes their sleeping places comfortable). Something happens because of which it costs us nothing for all our mercs.",
+"pick": "",
+"own": "",
+"thing": "quarters",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the quarters of all our mercs cost nothing for two weeks",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "quarters",
+"is": "free"
+}
+],
+"n": 8
+},
+{
+"kind": "drawn",
+"cat": "A need met free",
+"row": "A need met free",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "The need is medicine (medicine). Something happens because of which it costs us nothing for all our mercs.",
+"pick": "",
+"own": "",
+"thing": "medicine",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the medicine of all our mercs costs nothing for two weeks",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "free"
+}
+],
+"n": 9
+},
+{
+"kind": "drawn",
+"cat": "A need met free",
+"row": "A need met free",
+"star": 5,
+"side": "good",
+"cast": "nobody named",
+"seed": "The need is drink (drink). Something happens because of which it costs us nothing for all our mercs.",
+"pick": "",
+"own": "",
+"thing": "drink",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the drink of all our mercs costs nothing for a month",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "free"
+}
+],
+"n": 10
+},
+{
+"kind": "drawn",
+"cat": "A need met free",
+"row": "A need met free",
+"star": 5,
+"side": "good",
+"cast": "nobody named",
+"seed": "The need is hygiene (what they wash with). Something happens because of which it costs us nothing for all our mercs.",
+"pick": "",
+"own": "",
+"thing": "hygiene",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the hygiene of all our mercs costs nothing for a month",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "hygiene",
+"is": "free"
+}
+],
+"n": 11
+},
+{
+"kind": "drawn",
+"cat": "A need met free",
+"row": "A need met free",
+"star": 5,
+"side": "good",
+"cast": "nobody named",
+"seed": "The need is clothing (clothes). Something happens because of which it costs us nothing for all our mercs.",
+"pick": "",
+"own": "",
+"thing": "clothing",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the clothing of all our mercs costs nothing for a month",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "clothing",
+"is": "free"
+}
+],
+"n": 12
+},
+{
+"kind": "drawn",
+"cat": "A need met free",
+"row": "A need met free",
+"star": 5,
+"side": "good",
+"cast": "nobody named",
+"seed": "The need is quarters (what makes their sleeping places comfortable). Something happens because of which it costs us nothing for all our mercs.",
+"pick": "",
+"own": "",
+"thing": "quarters",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the quarters of all our mercs cost nothing for a month",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "quarters",
+"is": "free"
+}
+],
+"n": 13
+},
+{
+"kind": "drawn",
+"cat": "A need used up faster",
+"row": "A need used up faster",
+"star": 2,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The need is leisure (what they play, smoke and listen to after work). Something happens because of which our mercs use up far more of it.",
+"pick": "",
+"own": "",
+"thing": "leisure",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the mercs' leisure is used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "leisure",
+"is": "faster"
+}
+],
+"n": 14
+},
+{
+"kind": "drawn",
+"cat": "A need used up faster",
+"row": "A need used up faster",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The need is drink (drink). Something happens because of which our mercs use up far more of it.",
+"pick": "",
+"own": "",
+"thing": "drink",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the mercs' drink is used up twice as fast this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "faster"
+}
+],
+"n": 15
+},
+{
+"kind": "drawn",
+"cat": "A need used up faster",
+"row": "A need used up faster",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The need is hygiene (what they wash with). Something happens because of which our mercs use up far more of it.",
+"pick": "",
+"own": "",
+"thing": "hygiene",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the mercs' hygiene is used up twice as fast this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "hygiene",
+"is": "faster"
+}
+],
+"n": 16
+},
+{
+"kind": "drawn",
+"cat": "A need used up faster",
+"row": "A need used up faster",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The need is leisure (what they play, smoke and listen to after work). Something happens because of which our mercs use up far more of it.",
+"pick": "",
+"own": "",
+"thing": "leisure",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the mercs' leisure is used up twice as fast this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "leisure",
+"is": "faster"
+}
+],
+"n": 17
+},
+{
+"kind": "drawn",
+"cat": "A need used up faster",
+"row": "A need used up faster",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The need is quarters (what makes their sleeping places comfortable). Something happens because of which our mercs use up far more of it.",
+"pick": "",
+"own": "",
+"thing": "quarters",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the mercs' quarters are used up twice as fast this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "quarters",
+"is": "faster"
+}
+],
+"n": 18
+},
+{
+"kind": "drawn",
+"cat": "A need used up faster",
+"row": "A need used up faster",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The need is food (food). Something happens because of which our mercs use up far more of it.",
+"pick": "",
+"own": "",
+"thing": "food",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the mercs' food is used up twice as fast for two weeks",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "faster"
+}
+],
+"n": 19
+},
+{
+"kind": "drawn",
+"cat": "A need used up faster",
+"row": "A need used up faster",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The need is hygiene (what they wash with). Something happens because of which our mercs use up far more of it.",
+"pick": "",
+"own": "",
+"thing": "hygiene",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the mercs' hygiene is used up twice as fast for two weeks",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "hygiene",
+"is": "faster"
+}
+],
+"n": 20
+},
+{
+"kind": "drawn",
+"cat": "A need used up faster",
+"row": "A need used up faster",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The need is clothing (clothes). Something happens because of which our mercs use up far more of it.",
+"pick": "",
+"own": "",
+"thing": "clothing",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the mercs' clothing is used up twice as fast for two weeks",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "clothing",
+"is": "faster"
+}
+],
+"n": 21
+},
+{
+"kind": "drawn",
+"cat": "A need used up faster",
+"row": "A need used up faster",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The need is leisure (what they play, smoke and listen to after work). Something happens because of which our mercs use up far more of it.",
+"pick": "",
+"own": "",
+"thing": "leisure",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the mercs' leisure is used up twice as fast for two weeks",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "leisure",
+"is": "faster"
+}
+],
+"n": 22
+},
+{
+"kind": "drawn",
+"cat": "A need used up faster",
+"row": "A need used up faster",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The need is quarters (what makes their sleeping places comfortable). Something happens because of which our mercs use up far more of it.",
+"pick": "",
+"own": "",
+"thing": "quarters",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the mercs' quarters are used up twice as fast for two weeks",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "quarters",
+"is": "faster"
+}
+],
+"n": 23
+},
+{
+"kind": "drawn",
+"cat": "A need used up faster",
+"row": "A need used up faster",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The need is medicine (medicine). Something happens because of which our mercs use up far more of it.",
+"pick": "",
+"own": "",
+"thing": "medicine",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the mercs' medicine is used up twice as fast for two weeks",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+],
+"n": 24
+},
+{
+"kind": "drawn",
+"cat": "A need used up faster",
+"row": "A need used up faster",
+"star": 5,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The need is food (food). Something happens because of which our mercs use up far more of it.",
+"pick": "",
+"own": "",
+"thing": "food",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the mercs' food is used up twice as fast for a month",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "faster"
+}
+],
+"n": 25
+},
+{
+"kind": "drawn",
+"cat": "A need used up faster",
+"row": "A need used up faster",
+"star": 5,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The need is drink (drink). Something happens because of which our mercs use up far more of it.",
+"pick": "",
+"own": "",
+"thing": "drink",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the mercs' drink is used up twice as fast for a month",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "faster"
+}
+],
+"n": 26
+},
+{
+"kind": "drawn",
+"cat": "A need used up slower",
+"row": "A need used up slower",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The need is hygiene (what they wash with). Something happens because of which our mercs need far less of it.",
+"pick": "",
+"own": "",
+"thing": "hygiene",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the mercs' hygiene is used up half as fast this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "hygiene",
+"is": "slower"
+}
+],
+"n": 27
+},
+{
+"kind": "drawn",
+"cat": "A need used up slower",
+"row": "A need used up slower",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The need is leisure (what they play, smoke and listen to after work). Something happens because of which our mercs need far less of it.",
+"pick": "",
+"own": "",
+"thing": "leisure",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the mercs' leisure is used up half as fast this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "leisure",
+"is": "slower"
+}
+],
+"n": 28
+},
+{
+"kind": "drawn",
+"cat": "A need used up slower",
+"row": "A need used up slower",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The need is quarters (what makes their sleeping places comfortable). Something happens because of which our mercs need far less of it.",
+"pick": "",
+"own": "",
+"thing": "quarters",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the mercs' quarters are used up half as fast this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "quarters",
+"is": "slower"
+}
+],
+"n": 29
+},
+{
+"kind": "drawn",
+"cat": "A need used up slower",
+"row": "A need used up slower",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "The need is food (food). Something happens because of which our mercs need far less of it.",
+"pick": "",
+"own": "",
+"thing": "food",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the mercs' food is used up half as fast for two weeks",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "slower"
+}
+],
+"n": 30
+},
+{
+"kind": "drawn",
+"cat": "A need used up slower",
+"row": "A need used up slower",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "The need is drink (drink). Something happens because of which our mercs need far less of it.",
+"pick": "",
+"own": "",
+"thing": "drink",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the mercs' drink is used up half as fast for two weeks",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "slower"
+}
+],
+"n": 31
+},
+{
+"kind": "drawn",
+"cat": "A need used up slower",
+"row": "A need used up slower",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "The need is hygiene (what they wash with). Something happens because of which our mercs need far less of it.",
+"pick": "",
+"own": "",
+"thing": "hygiene",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the mercs' hygiene is used up half as fast for two weeks",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "hygiene",
+"is": "slower"
+}
+],
+"n": 32
+},
+{
+"kind": "drawn",
+"cat": "A need used up slower",
+"row": "A need used up slower",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "The need is clothing (clothes). Something happens because of which our mercs need far less of it.",
+"pick": "",
+"own": "",
+"thing": "clothing",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the mercs' clothing is used up half as fast for two weeks",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "clothing",
+"is": "slower"
+}
+],
+"n": 33
+},
+{
+"kind": "drawn",
+"cat": "A need used up slower",
+"row": "A need used up slower",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "The need is leisure (what they play, smoke and listen to after work). Something happens because of which our mercs need far less of it.",
+"pick": "",
+"own": "",
+"thing": "leisure",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the mercs' leisure is used up half as fast for two weeks",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "leisure",
+"is": "slower"
+}
+],
+"n": 34
+},
+{
+"kind": "drawn",
+"cat": "A need used up slower",
+"row": "A need used up slower",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "The need is quarters (what makes their sleeping places comfortable). Something happens because of which our mercs need far less of it.",
+"pick": "",
+"own": "",
+"thing": "quarters",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "the mercs' quarters are used up half as fast for two weeks",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "quarters",
+"is": "slower"
+}
+],
+"n": 35
+}
+]

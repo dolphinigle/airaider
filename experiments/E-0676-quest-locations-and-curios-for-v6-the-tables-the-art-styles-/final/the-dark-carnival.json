@@ -184,7 +184,17 @@
     "Circus stable tent"
    ],
    "after": "She stands beside the three stacked chairs with both arms thrown up and a beaming smile.",
-   "classic": "acrobat"
+   "classic": "acrobat",
+   "other": {
+    "sex": "man",
+    "name": "Acrobat on chairs",
+    "concept": "A catfolk man in an acrobat's silver suit, sitting on top of three stacked chairs and not daring to look down.",
+    "skills": [
+     "holds the chairs steady, so that he can climb down",
+     "counts to three with him, and he jumps"
+    ],
+    "after": "He stands beside the three stacked chairs with both arms thrown up and a beaming smile."
+   }
   },
   {
    "name": "Carnival swindler",
@@ -209,7 +219,17 @@
     "Fairground",
     "Lane of prize stalls"
    ],
-   "after": "His sour face is stuck in the hole above the fat ballerina's body, and his wrists are roped to the edges of the board."
+   "after": "His sour face is stuck in the hole above the fat ballerina's body, and his wrists are roped to the edges of the board.",
+   "other": {
+    "sex": "woman",
+    "name": "Carnival swindler",
+    "concept": "A grinning woman in a straw hat, stuffing stolen purses into her jacket beside a painted board of a fat strongman with a face hole.",
+    "skills": [
+     "sneaks up, pushes her head through the hole and ties her wrists to the board",
+     "chases her round the board until she gets stuck in the hole, and ties her wrists"
+    ],
+    "after": "Her sour face is stuck in the hole above the fat strongman's body, and her wrists are roped to the edges of the board."
+   }
   },
   {
    "name": "Fortune-telling machine",

@@ -218,6 +218,16 @@
     "before": "a huge, broad grown dragonkin man with a horned dragon's head, dark blue scales all over and a thick tail, in a brown leather vest and grey trousers, crouching behind one very thin white tree trunk with silver leaves, which hides only a narrow strip of him. He clutches a big axe to his chest, his eyes are wide with fear, and one hand waves for help.",
     "after": "the same man with the same face, scales and clothes, standing upright beside the same thin white tree with a big toothy grin, his chest out, the axe over his shoulder."
    },
+   "other": {
+    "sex": "woman",
+    "name": "Dragonkin behind a tree",
+    "concept": "A huge, strong dragonkin woman with an axe, hiding in fear behind a far too thin white tree and waving to the squad for help.",
+    "skills": [
+     "tells her that nobody in this company has to hide",
+     "offers her good pay and comrades to stand beside her"
+    ],
+    "after": "She stands beside the thin tree with a big toothy grin and the axe over her shoulder."
+   },
    "height": null
   },
   {
@@ -244,7 +254,17 @@
     "Grove of swings"
    ],
    "after": "She sits on the ground with a sour face, her roped hands tied to the neck of her own fat sack.",
-   "classic": "roped hands"
+   "classic": "roped hands",
+   "other": {
+    "sex": "man",
+    "name": "Leaf thief",
+    "concept": "A sly wolfkin man in dark leather, stuffing silver leaves into a fat sack with both hands.",
+    "skills": [
+     "creeps up from behind and pulls a rope tight around his wrists",
+     "roars at him to drop the leaves and hold out his hands"
+    ],
+    "after": "He sits on the ground with a sour face, his roped hands tied to the neck of his own fat sack."
+   }
   },
   {
    "name": "Nest of unicorn hair",

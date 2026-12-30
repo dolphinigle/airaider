@@ -214,7 +214,17 @@
     "Pool of lost ships"
    ],
    "after": "He stands on the old raft with a big grin, a sea bag over his shoulder.",
-   "classic": "stranded sailor"
+   "classic": "stranded sailor",
+   "other": {
+    "sex": "woman",
+    "name": "Sailor with long braid",
+    "concept": "A strong, ragged sailor woman with a tangled braid down to her knees, kneeling on an old raft and stretching out both arms to the squad.",
+    "skills": [
+     "offers her good pay and a dry bed",
+     "tells her that the squad is leaving this belly, and needs a sailor"
+    ],
+    "after": "She stands on the old raft with a big grin, a sea bag over her shoulder."
+   }
   },
   {
    "name": "Priest who feeds monster",
@@ -245,6 +255,16 @@
     "title": "A catkin man in a red robe beside a wooden mermaid.",
     "before": "a grown, thin catkin man with a cat's face, short grey fur and long whiskers, in a wet, slimy dark red priest's robe, sitting beside a ship's carved wooden mermaid with yellow painted hair, which stands upright on its broken base. A wooden bucket of fish stands between his knees, and he tosses a silver fish into the air with a loving, dreamy smile.",
     "after": "the same man with the same cat's face, grey fur and red robe, sitting tied to the same wooden mermaid, thick rope wound around his chest and hers, his wrists bound in front of him, his cheek pressed against her wooden cheek, with a sour look and one fish lying in his lap. The bucket stands beside him."
+   },
+   "other": {
+    "sex": "woman",
+    "name": "Priestess who feeds monster",
+    "concept": "A catfolk woman in a slimy red robe, sitting beside a swallowed wooden mermaid and tossing fish from a bucket to her beloved monster.",
+    "skills": [
+     "roars at her until she drops the fish and holds out her hands",
+     "sneaks up and ties her to the mermaid from behind"
+    ],
+    "after": "She sits roped to the wooden mermaid by her chest and wrists, cheek to cheek, with a sour face and a fish in her lap."
    },
    "height": null
   },

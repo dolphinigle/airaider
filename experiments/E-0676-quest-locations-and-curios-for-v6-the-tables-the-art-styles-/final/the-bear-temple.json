@@ -212,7 +212,17 @@
     "Overgrown temple",
     "Green pool court"
    ],
-   "after": "He stands in the bowl free and laughing, and licks the honey off his fingers."
+   "after": "He stands in the bowl free and laughing, and licks the honey off his fingers.",
+   "other": {
+    "sex": "woman",
+    "name": "Woman covered in honey",
+    "concept": "An elf woman tied up in a big stone bowl, honey running down her long hair and blouse, left as a snack for the bears.",
+    "skills": [
+     "cuts her ropes with one clean stroke",
+     "cuts her loose with a hunting knife"
+    ],
+    "after": "She stands in the bowl free and laughing, and licks the honey off her fingers."
+   }
   },
   {
    "name": "Beast master",
@@ -238,7 +248,17 @@
     "Roofless pillar hall"
    ],
    "after": "She kneels with the yoke across her own neck, her wrists roped to both its ends, scowling.",
-   "classic": "beast master"
+   "classic": "beast master",
+   "other": {
+    "sex": "man",
+    "name": "Beast master",
+    "concept": "A tall man in a cloak of bear fur, sitting beside a heavy wooden yoke for his beasts and plaiting a whip.",
+    "skills": [
+     "asks if he could carry what his beasts carry, and he has to prove it",
+     "sneaks up and lifts the yoke onto his neck"
+    ],
+    "after": "He kneels with the yoke across his own neck, his wrists roped to both its ends, scowling."
+   }
   },
   {
    "name": "Bear skeleton",

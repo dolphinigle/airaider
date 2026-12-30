@@ -212,7 +212,17 @@
     "Skull post dunes",
     "Palm grove"
    ],
-   "after": "She stands laughing on the flattened heap in dusty travelling clothes, and shakes the sand out of her hair."
+   "after": "She stands laughing on the flattened heap in dusty travelling clothes, and shakes the sand out of her hair.",
+   "other": {
+    "sex": "man",
+    "name": "Man buried in sand",
+    "concept": "A catfolk man buried up to his neck in a high heap of sand, with flat ears and a very annoyed face.",
+    "skills": [
+     "digs him out with a shovel",
+     "pulls him out with both arms"
+    ],
+    "after": "He stands laughing on the flattened heap in dusty travelling clothes, and shakes the sand out of his hair."
+   }
   },
   {
    "name": "Buyer of stolen goods",
@@ -238,7 +248,17 @@
     "Loot hill"
    ],
    "after": "He lies rolled up in the red carpet with a rope around it, only his turban, his cross face and his slippers looking out.",
-   "classic": "rolled in a carpet"
+   "classic": "rolled in a carpet",
+   "other": {
+    "sex": "woman",
+    "name": "Buyer of stolen goods",
+    "concept": "A dragonkin woman in a big turban and silk dress, sitting on a red carpet and weighing stolen jewels on a small scale.",
+    "skills": [
+     "asks how soft the carpet is until she lies down to show it",
+     "roars at her to lie down on her carpet and be rolled up"
+    ],
+    "after": "She lies rolled up in the red carpet with a rope around it, only her turban, her cross face and her slippers looking out."
+   }
   },
   {
    "name": "Giant snake skin",

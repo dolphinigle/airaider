@@ -1485,13 +1485,13 @@ The designer, verbatim: "btw add todo when haiku later does the sprite pass to d
 
 ## FT-172 — v6: a huge number of background stories for the game without AI
 
-**Status:** to do, v6 content (v6-todo.md B22) · **Reported:** 2026-12-29 (D-1103 point 3689)
+**Status:** done, accepted, all 47,880 (D-1103 points 3972, 3973, 3999, E-0761 `final/`) · **Reported:** 2026-12-29 (D-1103 point 3689)
 
 The designer, verbatim: "btw add todo: we want for the offline version a HUGE number of background stories yea?"
 
 - **What:** the bio on a unit's page, written beforehand, so a company played without AI rarely meets the same life twice.
 - **What there is:** v5's `bios.json` (2,793) and `captive-bios.json` (2,781), about 100 for each of 28 backgrounds. They were written as examples for the AI and are one line each; ten newer backgrounds have none.
-- **To settle first:** how many, how long, and what a story hangs on (background, trade, archetype, how a captive was taken). First a few to read, in the tone the designer picks, then the bulk ([prompts.md](design/prompts.md)).
+- **Settled:** two for each archetype, background, gender, and merc or captive, in RimWorld's way, about 31 words ([prompts.md](design/prompts.md) 4d).
 
 ## FT-173 — v6: a name for every pair of archetypes, for the game without AI
 
@@ -1553,3 +1553,13 @@ The designer, 2026-12-29 (D-1103 point 3812): "(add todo to add this voice gener
 - *Looked up by Claude, nothing tried:* Gemini's pages name no sound effects (speech, and Lyria for music); Lyria's 30-second clip ($0.04) or the sound of an Omni video (about $0.07 a second) might still do. Made for effects: ElevenLabs (plans from about $6 a month, needed for commercial use; about $0.12 a minute, sources differ) and Stable Audio (reported free to download, its free licence up to $1M revenue a year). Check the licences at the source first. Claude can't hear: the designer judges new sounds.
 - **Widened to all content (point 3910):** sprites, enemies, rooms, places and decorations in the same pass; how it runs: [sound.md](design/sound.md) Part B.
 - **Done 2026-12-30** (E-0758, point 3977): the lists, the picks for all content and the 463 recordings: [sound.md](design/sound.md) Part B.
+
+## FT-181: A couple's child, raised by the fairies (the designer, 2026-12-30)
+
+- **The designer:** "a married man/female couple can get a pregnancy, which queues two events: in 9 months a birth event, and in 16 years a coming of age event"; then "magically grown or something"; "ok lets do this. it should also add a very strong compaitblity bonus making it difficult to get divorced when pregnant".
+- Changed the same day (point 3998): a core document of its own: [family.md](design/family.md), and again with point 4001 (sent to their own people's land on the first birthday; 126 events for the children). To build: with Relations in v6.
+
+## FT-182: The player's own marriage: Love Interest and Propose (the designer, 2026-12-30)
+
+- **The designer:** "add a todo that player (avatar) can also get married and player can choose their partner (a button or something to try and flirt with them or something) and that player (avatar) character should NEVER be participating in a random lover or marriage event" (the whole text: D-1103 point 4001).
+- The design: [family.md](design/family.md), "The player's own marriage". To write: 81 wedding events. To build: with Relations in v6.

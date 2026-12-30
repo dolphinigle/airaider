@@ -214,7 +214,17 @@
     "Giant chess clock"
    ],
    "after": "She stands on the round base with the wooden horse's head under her arm, laughing, her hair a mess.",
-   "classic": "knight who lost a bet"
+   "classic": "knight who lost a bet",
+   "other": {
+    "sex": "man",
+    "name": "Horse-headed knight",
+    "concept": "A tired man in shining knight's armour, a wooden horse's head over his own, standing on a round chess base and waving for help.",
+    "skills": [
+     "buys him out of his lost bet",
+     "tells him that a real knight must not stand around as a chess piece"
+    ],
+    "after": "He stands on the round base with the wooden horse's head under his arm, laughing, his hair a mess."
+   }
   },
   {
    "name": "Bribed referee",
@@ -239,7 +249,17 @@
     "Black and white camp",
     "Giant chess clock"
    ],
-   "after": "She is stuck in the chess tower up to her chest, her hands roped together and her own whistle in her mouth."
+   "after": "She is stuck in the chess tower up to her chest, her hands roped together and her own whistle in her mouth.",
+   "other": {
+    "sex": "man",
+    "name": "Bribed referee",
+    "concept": "An orc man in a checkered coat with a whistle, sitting on the edge of a hollow chess tower and counting coins from both sides.",
+    "skills": [
+     "roars so suddenly that he falls backwards into the tower",
+     "creeps up and tips him backwards into the tower"
+    ],
+    "after": "He is stuck in the chess tower up to his chest, his hands roped together and his own whistle in his mouth."
+   }
   },
   {
    "name": "Fallen ivory crown",

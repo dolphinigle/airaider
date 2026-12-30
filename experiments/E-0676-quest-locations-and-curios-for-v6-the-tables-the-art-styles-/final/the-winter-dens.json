@@ -213,7 +213,17 @@
     "Village of round doors"
    ],
    "after": "She stands in the open door of the cage with a wide smile, the lute on her back.",
-   "classic": "cage"
+   "classic": "cage",
+   "other": {
+    "sex": "man",
+    "name": "Singer in a cage",
+    "concept": "An elf man with a lute, sitting bored in a cage of tied bones, locked up for singing while the tribe slept.",
+    "skills": [
+     "picks the bone lock with a hairpin",
+     "unties the cords that hold the door of the cage"
+    ],
+    "after": "He stands in the open door of the cage with a wide smile, the lute on his back."
+   }
   },
   {
    "name": "Sausage thief",
@@ -238,7 +248,17 @@
     "Winter store cave",
     "Winter coat cave"
    ],
-   "after": "He sits there with roped hands, the long string of sausages wound around him up to his sour face, the sack empty beside him."
+   "after": "He sits there with roped hands, the long string of sausages wound around him up to his sour face, the sack empty beside him.",
+   "other": {
+    "sex": "woman",
+    "name": "Sausage thief",
+    "concept": "A tall orc woman in a black mask and a stolen fur coat, stuffing long strings of sausages into her sack and into her mouth.",
+    "skills": [
+     "roars at her, and she puts up her greasy hands",
+     "holds out a pot of mustard and ties her hands when she reaches for it"
+    ],
+    "after": "She sits there with roped hands, the long string of sausages wound around her up to her sour face, the sack empty beside her."
+   }
   },
   {
    "name": "Snow bear pelt",

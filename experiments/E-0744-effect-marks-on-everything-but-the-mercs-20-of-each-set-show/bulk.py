@@ -1,5 +1,5 @@
 """The bulk run of the accepted sets (D-1103 points 3804, 3806): mark.py's words, look and checks, then verify.py's close-up look; "no" goes out.
-  python3 -B bulk.py fort season back quest curio     -> raw/bulk/<set>/<n>.json, 60 pictures a file; goes on after a stop; raw/STOP-bulk ends it
+  python3 -B bulk.py fort season back quest curio other     -> raw/bulk/<set>/<n>.json, 60 pictures a file; goes on after a stop; raw/STOP-bulk ends it
   python3 -B bulk.py --count fort ..                  what is done, no call made
 A picture whose look failed is never kept: its file waits and is tried again, so a used-up limit only pauses the run."""
 import sys, time; from mark import *; import mark, verify; N, SL = 60, int(os.environ.get('SLOTS', '5')); STOP = H + '/raw/STOP-bulk'
@@ -9,13 +9,13 @@ def good(k, f):     # as keep(), but a failed answer is not written down
     r = f(); assert not r.get('failed'), k; json.dump(r, open(p + '.part', 'w')); os.replace(p + '.part', p); return r
 mark.keep = good
 def look(s, o):
-    if s == 'curio': import curio2; return curio2.mark(o)
+    if s in ('curio', 'other'): import curio2; return curio2.mark(o)
     return check(o, good('l-' + o['id'], lambda: ask(s, o)))
-def sides(s, o): m = o['marks']; return [('pic', m)] if s != 'curio' else [('pic', m['before']), ('pic2', m['after'])]
+def sides(s, o): m = o['marks']; return [('pic', m)] if s not in ('curio', 'other') else [('pic', m['before']), ('pic2', m['after'])]
 def chunk(s, n, O):
     f = f'{H}/raw/bulk/{s}/{n:03}.json'
     if s == 'back': [o.update(told={'effects': [], 'sways': []}) for o in O]
-    elif s == 'curio': import curio2; curio2.say(O)
+    elif s in ('curio', 'other'): import curio2; curio2.say(O)
     else: words(s, O)
     with X(SL) as ex:
         for o, r in zip(O, ex.map(lambda o: look(s, o), O)): o['marks'] = r
@@ -25,7 +25,7 @@ def chunk(s, n, O):
     for (_, _, e), v in zip(A, V): e['seen'] = v
     for o in O:
         for _, m in sides(s, o): m['dropped'] += [(e['kind'] + ' on ' + str(e.get('on')), 'not there, second look') for e in m['effects'] if e['seen'] == 'no']; m['effects'] = [e for e in m['effects'] if e['seen'] != 'no']
-        o.pop('off', None); [o.update({k: os.path.relpath(o[k], W)}) for k in ('pic', 'pic2', 'front') if o.get(k)]; s == 'curio' and o.update(marks=o['marks'])
+        o.pop('off', None); [o.update({k: os.path.relpath(o[k], W)}) for k in ('pic', 'pic2', 'front') if o.get(k)]; s in ('curio', 'other') and o.update(marks=o['marks'])
     json.dump(O, open(f + '.part', 'w'), ensure_ascii=False); os.replace(f + '.part', f); return len(V), sum(v == 'no' for v in V)
 if __name__ == '__main__':
     A = sys.argv[1:]; cnt = '--count' in A
